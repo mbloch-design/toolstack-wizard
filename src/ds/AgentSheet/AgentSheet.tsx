@@ -187,14 +187,14 @@ function Disclosure({ label, children }: { label: string; children: ReactNode })
  * site in small, an arrow out. « Signaler une erreur » below, apart.
  */
 /** The vendor's pages under their short French or English names, each name once (19/11, « Présentation 4 fois »). */
-function pageTitles(sources: { label: string; url: string }[], lang: Lang) {
+export function pageTitles(sources: { label: string; url: string }[], lang: Lang) {
   const seen = new Set<string>();
   return sourceLinks(sources, lang).filter((link) => !seen.has(link.label) && seen.add(link.label));
 }
 
 const siteOf = (url: string) => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return ""; } };
 
-function Sources({ lang, groups, reportHref }: { lang: Lang; groups: { title: string; links: { label: string; url: string; title?: string }[] }[]; reportHref: string }) {
+export function Sources({ lang, groups, reportHref }: { lang: Lang; groups: { title: string; links: { label: string; url: string; title?: string }[] }[]; reportHref: string }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   return (
     <div className={styles.sources} data-chapter-part="sources">
@@ -425,7 +425,7 @@ function Preview({ action, lang }: { action: CopyAction; lang: Lang }) {
 }
 
 /** A block to copy, with a button named after what it copies and a « Copié » said to screen readers. */
-function CopyBlock({ value, type, label, lang }: { value: string; type: InstallRow["type"]; label: string; lang: Lang }) {
+export function CopyBlock({ value, type, label, lang }: { value: string; type: InstallRow["type"]; label: string; lang: Lang }) {
   const [copied, setCopied] = useState(false);
   const shown = type === "config" ? indent(value) : value;
   const done = lang === "en" ? "Copied" : "Copié";
@@ -567,7 +567,7 @@ function SkillAdviceSheet({ skill, advice, lang, logo, reportHref, related, serv
         </Chapter>
 
         <Chapter id={`${skill.slug}-avoir`} chapter="plug" width="wide" title={t("Comment l'avoir", "How to get it")}
-          lead={everyone ? t("Rien à installer : il vient avec le branchement.", "Nothing to install: it comes with the connection.") : t(`Un outil de code, une commande : ${named.join(", ")}, d'après l'éditeur.`, `A coding tool, one command: ${named.join(", ")}, per the vendor.`)}>
+          lead={!skill.install.length ? t("Rien à installer : il vient avec le branchement.", "Nothing to install: it comes with the connection.") : everyone ? t(`Quelques réglages, d'après l'éditeur : ${named.join(", ")}.`, `A few settings, per the vendor: ${named.join(", ")}.`) : t(`Un outil de code, une commande : ${named.join(", ")}, d'après l'éditeur.`, `A coding tool, one command: ${named.join(", ")}, per the vendor.`)}>
           <SkillPlug skill={skill} advice={advice} lang={lang} serverLink={serverLink} serverName={serverName} />
         </Chapter>
 
@@ -618,7 +618,7 @@ function SkillAdviceSheet({ skill, advice, lang, logo, reportHref, related, serv
  * (the line under the name); the before and after in two marked lines; three short markers (what it is, what it takes,
  * the install) on one line under a hairline.
  */
-function SkillBrief({ advice, lang }: { advice: Pick<NonNullable<SkillSheet["advice"]>, "tagline" | "without" | "with" | "facts">; lang: Lang }) {
+export function SkillBrief({ advice, lang }: { advice: Pick<NonNullable<SkillSheet["advice"]>, "tagline" | "without" | "with" | "facts">; lang: Lang }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   return (
     <div className={styles.brief} data-skill-brief="">
@@ -641,7 +641,7 @@ function SkillBrief({ advice, lang }: { advice: Pick<NonNullable<SkillSheet["adv
 }
 
 /** « Comment l'avoir »: what it takes first, then numbered steps per assistant (tabs), the last one to check it is active. */
-function SkillPlug({ skill, advice, lang, serverLink, serverName }: { skill: SkillSheet; advice: NonNullable<SkillSheet["advice"]>; lang: Lang; serverLink?: (className: string, content: ReactNode) => ReactNode; serverName?: string }) {
+export function SkillPlug({ skill, advice, lang, serverLink, serverName }: { skill: SkillSheet; advice: NonNullable<SkillSheet["advice"]>; lang: Lang; serverLink?: (className: string, content: ReactNode) => ReactNode; serverName?: string }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const clients = [...new Set(skill.agents.map((a) => AGENT_CLIENT[a.toLowerCase().replace(/ /g, "-")]).filter(Boolean))] as ClientId[];
   const others = skill.agents.filter((a) => a !== "any" && !AGENT_CLIENT[a.toLowerCase().replace(/ /g, "-")]).map((a) => clientName(a, lang));

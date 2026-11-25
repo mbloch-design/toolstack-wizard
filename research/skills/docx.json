@@ -1,0 +1,235 @@
+{
+  "slug": "docx",
+  "name": "docx",
+  "display_name": {
+    "fr": "Word (docx)",
+    "en": "Word (docx)"
+  },
+  "publisher": "Anthropic",
+  "official": true,
+  "host_tool": "claude",
+  "server": null,
+  "category": "documents",
+  "summary": {
+    "fr": "Créer et modifier des documents Word.",
+    "en": "Create and edit Word documents."
+  },
+  "use_case": {
+    "fr": "Crée des documents Word avec titres, listes et tableaux, modifie un fichier existant et vérifie le rendu.",
+    "en": "Creates Word documents with headings, lists and tables, edits an existing file and checks the rendering."
+  },
+  "example": {
+    "fr": "Rédige une proposition pour le client Dupont, dans un document Word.",
+    "en": "Write a proposal for the client Dupont, in a Word document."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Ouvrez Customize > Skills et activez ce skill avec son interrupteur : il y figure déjà.",
+        "en": "Open Customize > Skills and turn this skill on with its toggle: it is already listed."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "steps",
+      "value": {
+        "fr": "Copiez le dossier du skill (skills/docx du dépôt d'Anthropic) dans ~/.claude/skills/ pour vous, ou .claude/skills/ pour un projet.",
+        "en": "Copy the skill's folder (skills/docx from Anthropic's repository) into ~/.claude/skills/ for yourself, or .claude/skills/ for a project."
+      }
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude, sur un forfait individuel : le réglage « Create and edit files » activé (Settings > Capabilities).",
+    "en": "In Claude, on an individual plan: the “Create and edit files” setting turned on (Settings > Capabilities)."
+  },
+  "verified_on": "2026-11-26",
+  "docs_url": "https://github.com/anthropics/skills/tree/main/skills/docx",
+  "sources": [
+    {
+      "label": "Anthropic — skill docx",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/docx"
+    },
+    {
+      "label": "Aide Claude — utiliser les skills",
+      "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    },
+    {
+      "label": "Claude Code — skills",
+      "url": "https://code.claude.com/docs/en/skills"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Le jour où un client veut « un Word » et pas un copier-coller, c'est lui qui vous évite la soirée de mise en page. Pour du texte brut, inutile de le convoquer.",
+      "en": "The day a client wants “a Word file” and not a copy-paste, this is what saves you the evening of layout. For plain text, no need to call it in.",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/docx"
+    },
+    "what": {
+      "fr": "Quand vous demandez un document Word (une proposition, un devis, un compte rendu), l'assistant crée le fichier avec titres, listes et tableaux, ou retouche le vôtre.",
+      "en": "When you ask for a Word document (a proposal, a quote, a report), the assistant builds the file with headings, lists and tables, or edits yours."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que votre assistant relit avant de travailler. Celui-ci lui explique comment fabriquer un fichier Word propre : vous demandez un document, il vous rend un fichier à ouvrir.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one explains how to build a clean Word file: you ask for a document, it hands you a file to open."
+    },
+    "tagline": {
+      "fr": "Votre assistant livre un vrai fichier Word, pas du texte à mettre en page.",
+      "en": "Your assistant hands you a real Word file, not text to lay out."
+    },
+    "without": {
+      "fr": "vous copiez la réponse dans Word et refaites les titres, les tableaux, les marges.",
+      "en": "you paste the answer into Word and redo the headings, tables and margins."
+    },
+    "with": {
+      "fr": "vous demandez une proposition ou un devis, l'assistant vous rend le fichier .docx, mis en forme.",
+      "en": "you ask for a proposal or a quote and the assistant hands you the .docx file, formatted."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Anthropic",
+        "en": "Published by Anthropic"
+      },
+      {
+        "fr": "Déjà dans Claude, sans coder",
+        "en": "Already in Claude, no code"
+      },
+      {
+        "fr": "Aussi pour Claude Code",
+        "en": "Also for Claude Code"
+      }
+    ],
+    "verify": {
+      "fr": "Demandez un document Word d'une page : vous devez recevoir un fichier .docx à ouvrir.",
+      "en": "Ask for a one-page Word document: you should get a .docx file to open."
+    },
+    "for": {
+      "fr": "Vos clients vous demandent des propositions, devis ou rapports au format Word.",
+      "en": "Your clients ask you for proposals, quotes or reports in Word format."
+    },
+    "not_for": {
+      "fr": "Vous n'avez besoin que de texte à coller dans un e-mail.",
+      "en": "All you need is text to paste into an email."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Anthropic : skills/docx",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/docx"
+    },
+    "contains": [
+      {
+        "fr": "Créer un document Word avec titres, listes, tableaux et taille de page.",
+        "en": "Create a Word document with headings, lists, tables and page size."
+      },
+      {
+        "fr": "Modifier un document existant, avec modifications suivies et commentaires.",
+        "en": "Edit an existing document, with tracked changes and comments."
+      },
+      {
+        "fr": "Lire le contenu d'un fichier Word pour le résumer ou le reprendre.",
+        "en": "Read a Word file's content to summarise or reuse it."
+      },
+      {
+        "fr": "Vérifier le rendu en convertissant le document en PDF, puis en images.",
+        "en": "Check the rendering by converting the document to PDF, then to images."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Les anciens fichiers .doc doivent d'abord être convertis en .docx.",
+        "en": "Old .doc files must be converted to .docx first."
+      },
+      {
+        "fr": "Les PDF, les tableurs et Google Docs ne sont pas son travail.",
+        "en": "PDFs, spreadsheets and Google Docs are not its job."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Une proposition commerciale",
+          "en": "A sales proposal"
+        },
+        "ask": {
+          "fr": "Rédige une proposition pour le client Dupont : contexte, trois offres en tableau et conditions, dans un document Word.",
+          "en": "Write a proposal for the client Dupont: context, three offers in a table and terms, in a Word document."
+        },
+        "gain": {
+          "fr": "Un Word prêt à envoyer au client.",
+          "en": "A Word file ready for the client."
+        },
+        "source": "https://github.com/anthropics/skills/tree/main/skills/docx",
+        "icon": "doc"
+      },
+      {
+        "title": {
+          "fr": "Retoucher un Word reçu",
+          "en": "Edit a Word file you received"
+        },
+        "ask": {
+          "fr": "Reprends le document Word joint, corrige le ton des deux premières parties et garde tes changements en suivi de modifications.",
+          "en": "Take the attached Word document, fix the tone of the first two parts and keep your changes as tracked changes."
+        },
+        "gain": {
+          "fr": "Vos retouches, sans tout refaire.",
+          "en": "Your edits, without redoing it all."
+        },
+        "source": "https://github.com/anthropics/skills/tree/main/skills/docx",
+        "icon": "feedback"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Précisez le format voulu",
+          "en": "Say the format you want"
+        },
+        "fr": "Dites si c'est une proposition, un devis ou un rapport, et qui le lira : l'assistant choisit la mise en page en conséquence.",
+        "en": "Say whether it is a proposal, a quote or a report, and who will read it: the assistant picks the layout accordingly.",
+        "source": "https://github.com/anthropics/skills/tree/main/skills/docx",
+        "icon": "brief"
+      },
+      {
+        "title": {
+          "fr": "Relisez avant d'envoyer",
+          "en": "Reread before sending"
+        },
+        "fr": "Le skill vérifie le rendu en images, mais c'est vous qui connaissez votre client : ouvrez le fichier et relisez-le.",
+        "en": "The skill checks the rendering as images, but you are the one who knows your client: open the file and reread it.",
+        "source": "https://github.com/anthropics/skills/tree/main/skills/docx",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Un ancien fichier .doc",
+          "en": "An old .doc file"
+        },
+        "fr": "Le skill travaille sur le format .docx ; un vieux fichier .doc doit d'abord être converti.",
+        "en": "The skill works on the .docx format; an old .doc file must be converted first.",
+        "source": "https://github.com/anthropics/skills/tree/main/skills/docx",
+        "icon": "blocked",
+        "workaround": {
+          "fr": "Enregistrez-le en .docx depuis Word avant de le confier à l'assistant.",
+          "en": "Save it as .docx from Word before handing it to the assistant."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anthropic — skill docx",
+        "url": "https://github.com/anthropics/skills/tree/main/skills/docx"
+      },
+      {
+        "label": "Aide Claude — utiliser les skills",
+        "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+      }
+    ]
+  }
+}

@@ -32,6 +32,9 @@ const CategoryPage = lazy(() => import("@/pages/CategoryPage"));
 const HostPage = lazy(() => import("@/pages/HostPage"));
 const AgentsIndexPage = lazy(() => import("@/pages/AgentsIndexPage"));
 const AgentSheetPage = lazy(() => import("@/pages/AgentSheetPage"));
+const SkillsEntryPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillsEntryPage })));
+const SkillNeedPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillNeedPage })));
+const SkillVendorPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillVendorPage })));
 const CategoriesIndexPage = lazy(() => import("@/pages/CategoriesIndexPage"));
 const GuidesPage = lazy(() => import("@/pages/GuidesPage"));
 const StacksPage = lazy(() => import("@/pages/StacksPage"));
@@ -235,7 +238,11 @@ export const AppRoutes = () => {
       <Route path="agents" element={<AgentsIndexPage view="all" />} />
       <Route path="mcp" element={<AgentsIndexPage view="mcp" />} />
       <Route path="mcp/:slug" element={<AgentSheetPage kind="mcp" />} />
-      <Route path="skills" element={<AgentsIndexPage view="skills" />} />
+      {/* R4 (26/11/2026) : /skills est la page d'entrée « Les skills, en clair » ; la liste des skills des éditeurs est /skills/all. */}
+      <Route path="skills" element={<SkillsEntryPage />} />
+      <Route path="skills/all" element={<AgentsIndexPage view="skills-all" />} />
+      <Route path="skills/needs/:id" element={<SkillNeedPage />} />
+      <Route path="skills/vendors/:id" element={<SkillVendorPage />} />
       <Route path="skills/:slug" element={<AgentSheetPage kind="skill" />} />
       <Route path="guides" element={<GuidesPage />} />
       <Route path="stories" element={<RedirectStoriesToGuides />} />

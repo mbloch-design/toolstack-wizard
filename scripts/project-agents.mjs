@@ -15,7 +15,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import { validateMcpSheet, validateNeeds, validateRecipes, validateSkillSheet } from "./lib/agent-access.mjs";
+import { validateMcpSheet, validateNeeds, validateRecipes, validateSkillGuides, validateSkillSheet } from "./lib/agent-access.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const CHECK = process.argv.includes("--check");
@@ -28,6 +28,7 @@ const catalogSlugs = new Set(tools.map((t) => t.slug || t.id));
 const serverSlugs = new Set(servers.map((s) => s.slug));
 const skillSlugs = new Set(skills.map((s) => s.slug));
 const needsTable = JSON.parse(fs.readFileSync(path.join(ROOT, "research/agents/needs.json"), "utf8"));
+const guidesTable = JSON.parse(fs.readFileSync(path.join(ROOT, "research/agents/skill-guides.json"), "utf8"));
 const recipesTable = JSON.parse(fs.readFileSync(path.join(ROOT, "research/agents/recipes.json"), "utf8"));
 // How many of the catalogue's stacks hold each tool (step 8, 18/11): the hub's « À la une » order.
 const catalogStacks = JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/stacks-catalog-index.json"), "utf8")).stacks;
@@ -38,6 +39,7 @@ const errors = [
   ...skills.flatMap((s) => validateSkillSheet(s, { catalogSlugs, serverSlugs })),
   ...validateNeeds(needsTable, servers),
   ...validateRecipes(recipesTable, servers),
+  ...validateSkillGuides(guidesTable, skills),
 ];
 for (const server of servers) for (const skill of skills.filter((k) => k.server === server.slug)) {
   if (!(server.skills ?? []).includes(skill.slug)) errors.push(`${server.slug} : ne liste pas son skill ${skill.slug}`);
@@ -74,7 +76,9 @@ const skillsIndex = skills.map((k) => ({
   slug: k.slug, name: k.name, publisher: k.publisher, host_tool: k.host_tool, server: k.server, category: k.category,
   summary: k.summary, agents: k.agents, verified_on: k.verified_on, ...(k.display_name ? { display_name: k.display_name } : {}),
   // Usable without a coding tool: nothing to install, it ships with the connected server (step 5, 17/11; forEveryone in src/lib/agents.ts).
-  everyone: !(k.install ?? []).length,
+  everyone: k.audience === "everyone" || !(k.install ?? []).length,
+  // Nothing to install at all (it ships with the server) versus steps a non-developer follows.
+  installless: !(k.install ?? []).length,
 }));
 
 const bySlug = new Map(servers.map((s) => [s.slug, s]));
@@ -107,6 +111,8 @@ const outputs = {
   "src/data/agents/needs.json": needs,
   "src/data/agents/advice.json": advice,
   "src/data/agents/recipes.json": recipes,
+  // R4 (26/11/2026): the skills' needs and vendor guides; the pages read the skills themselves in catalog.json.
+  "src/data/agents/guides.json": guidesTable,
   "src/data/agents/checked_none.json": tools.filter((t) => t.agentAccess?.mcp === "none").map((t) => t.slug || t.id).sort(),
 };
 for (const error of errors) console.log(`✗ ${error}`);

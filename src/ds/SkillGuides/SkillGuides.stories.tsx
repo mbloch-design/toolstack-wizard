@@ -1,0 +1,58 @@
+import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect } from "storybook/test";
+import { SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
+import catalog from "@/data/agents/catalog.json";
+import guides from "@/data/agents/guides.json";
+import type { SkillSheet } from "@/lib/agents";
+
+// R4 (26/11/2026): the skills section's guides on the sheets' chapters and cards: the entry page, a need, a vendor's guide.
+const meta: Meta<typeof SkillsEntryView> = {
+  title: "Agents/Guides des skills",
+  component: SkillsEntryView,
+  tags: ["a-valider"],
+  decorators: [(Story) => <div style={{ maxWidth: 1080 }}><Story /></div>],
+  beforeEach: () => { try { window.localStorage.removeItem("tooltrim.agents.client"); } catch { /* none */ } },
+};
+export default meta;
+type Story = StoryObj<typeof SkillsEntryView>;
+
+const SKILLS = catalog.skills as unknown as SkillSheet[];
+const NEEDS = guides.needs as unknown as GuideNeed[];
+const VENDORS = guides.vendors as unknown as GuideVendor[];
+const HOWTO = guides.howto as unknown as HowToTable;
+const link: GuideLink = (to, className, content) => <a href={`/fr${to}`} className={className}>{content}</a>;
+const chapters = (root: HTMLElement) => [...root.querySelectorAll<HTMLElement>("[data-chapter]")].map((el) => el.dataset.chapter);
+
+/** « Les skills, en clair »: what a skill is with a before and after, how to add one, where to start, by need, by tool. */
+export const Entry: Story = {
+  render: (_args, context) => <SkillsEntryView lang={context.globals.lang} howto={HOWTO} needs={NEEDS} link={link} allHref="/fr/skills/all"
+    publishers={[{ name: "Webflow", count: 22, id: "webflow" }, { name: "Stripe", count: 7 }, { name: "Figma", count: 11 }]} />,
+  play: async ({ canvas, canvasElement, globals }) => {
+    const fr = globals.lang !== "en";
+    await expect(chapters(canvasElement)).toEqual(["head", "plug", "start", "needs", "vendors", "annex"]);
+    await expect(canvas.getByRole("heading", { level: 1, name: fr ? "Les skills, en clair" : "Skills, plainly" })).toBeVisible();
+    await expect(canvas.getByText(fr ? "Sans" : "Without")).toBeVisible();
+    await expect(canvas.getAllByText(fr ? "Bientôt" : "Coming soon").length).toBeGreaterThan(0);
+  },
+};
+
+/** A need: each skill with its header (benefit line, Sans / Avec, three markers), how to get it, a free's view. */
+export const Need: Story = {
+  render: (_args, context) => {
+    const need = NEEDS.find((n) => n.id === "documents")!;
+    return <SkillNeedView lang={context.globals.lang} need={need} skills={need.skills.map((slug) => SKILLS.find((skill) => skill.slug === slug)!)} link={link} reportHref="/fr/contact" />;
+  },
+  play: async ({ canvasElement }) => {
+    await expect(chapters(canvasElement)).toEqual(["head", "skill", "skill", "skill", "annex"]);
+    await expect(canvasElement.querySelectorAll("[data-skill-brief]")).toHaveLength(3);
+  },
+};
+
+/** A vendor's guide: its skills sorted by use, and what takes code. */
+export const Vendor: Story = {
+  render: (_args, context) => <SkillVendorView lang={context.globals.lang} vendor={VENDORS[0]} skills={SKILLS.filter((skill) => skill.publisher === VENDORS[0].publisher)} link={link} />,
+  play: async ({ canvasElement }) => {
+    await expect(chapters(canvasElement)[0]).toBe("head");
+    await expect(canvasElement.querySelectorAll("[data-chapter=group]").length).toBe(VENDORS[0].groups.length);
+  },
+};

@@ -217,7 +217,7 @@ const SKILL_KEYS = new Set(["slug", "name", "publisher", "official", "host_tool"
   // Step 9 (18/11/2026), from the vendors' pages: what it does for you, a request to try, the search snippet, a readable name.
   "use_case", "example", "meta_description", "display_name",
   // R4 (25/11/2026): the lighter freelancer's advice, a verdict, one or two situations, two or three tips.
-  "advice"]);
+  "advice", "audience"]);
 const isPair = (value) => value && isText(value.fr) && isText(value.en);
 
 function validateInstall(rows, at, errors) {
@@ -320,6 +320,8 @@ export function validateSkillSheet(skill, { catalogSlugs, serverSlugs } = {}) {
   if (skill?.official !== true) errors.push(`${at} : seuls les skills officiels entrent`);
   if (!isPair(skill?.summary)) errors.push(`${at} : summary fr/en requis`);
   if (skill?.requires && !isPair(skill.requires)) errors.push(`${at} : requires fr/en`);
+  // A skill with install steps that a non-developer still follows (Claude's settings): audience "everyone".
+  if ("audience" in (skill || {}) && skill.audience !== "everyone") errors.push(`${at} : audience, « everyone » ou absent`);
   if ("status" in (skill || {}) && !AGENT_VOCAB.status.includes(skill.status)) errors.push(`${at} : status hors vocabulaire`);
   if (!DATE.test(skill?.verified_on || "")) errors.push(`${at} : verified_on requis`);
   if (!Array.isArray(skill?.agents) || !skill.agents.length) errors.push(`${at} : agents attestés requis`);
@@ -370,6 +372,50 @@ function validateSkillAdvice(a, at) {
   const listed = new Set((a?.sources ?? []).map((x) => x.url));
   for (const url of [a?.verdict?.source, a?.origin?.url, ...(a?.situations ?? []).map((x) => x.source), ...(a?.tips ?? []).map((x) => x.source), ...(a?.pitfalls ?? []).map((x) => x.source)])
     if (url && !listed.has(url)) errors.push(`${at} : advice, source non listée ${url}`);
+  return errors;
+}
+
+/**
+ * R4 (26/11/2026): the skills' guides. Five needs (a ready one lists two or three skills, each with a full advice), and a guide
+ * per vendor whose groups cover every skill of that vendor exactly once, each group saying whether it takes code.
+ */
+export function validateSkillGuides(table, skills) {
+  const errors = [];
+  const bySlug = new Map(skills.map((skill) => [skill.slug, skill]));
+  const ids = new Set();
+  const needs = table?.needs;
+  if (!Array.isArray(needs) || needs.length !== 5) errors.push("skill-guides : 5 besoins attendus");
+  for (const need of needs ?? []) {
+    const at = `besoin ${need?.id ?? "?"}`;
+    if (!/^[a-z-]+$/.test(need?.id || "") || ids.has(need.id)) errors.push(`${at} : id unique requis`);
+    ids.add(need?.id);
+    if (!isPair(need?.title) || !isPair(need?.lead)) errors.push(`${at} : title et lead fr/en`);
+    if (!["ready", "soon"].includes(need?.status)) errors.push(`${at} : status ready ou soon`);
+    if (need?.status === "ready") {
+      if (!isPair(need?.intro)) errors.push(`${at} : intro fr/en`);
+      if (!Array.isArray(need.skills) || need.skills.length < 2 || need.skills.length > 3) errors.push(`${at} : 2 ou 3 skills`);
+      for (const slug of need.skills ?? []) if (!bySlug.get(slug)?.advice) errors.push(`${at} : skill sans fiche complète (${slug})`);
+    }
+  }
+  for (const [client, how] of Object.entries(table?.howto ?? {})) {
+    if (!isUrl(how?.source) || !Array.isArray(how?.steps) || how.steps.length < 2 || how.steps.length > 5 || !how.steps.every(isPair)) errors.push(`howto ${client} : source https et 2 à 5 étapes fr/en`);
+  }
+  for (const vendor of table?.vendors ?? []) {
+    const at = `éditeur ${vendor?.id ?? "?"}`;
+    if (!isText(vendor?.id) || !isText(vendor?.publisher)) errors.push(`${at} : id et publisher requis`);
+    if (!isPair(vendor?.title) || !isPair(vendor?.tagline) || !isPair(vendor?.intro)) errors.push(`${at} : title, tagline et intro fr/en`);
+    const seen = new Set();
+    for (const group of vendor?.groups ?? []) {
+      if (!isPair(group?.title) || !isPair(group?.lead) || typeof group?.code !== "boolean") errors.push(`${at} : groupe ${group?.id} (title, lead fr/en, code booléen)`);
+      for (const slug of group?.skills ?? []) {
+        if (!bySlug.has(slug)) errors.push(`${at} : skill inconnu (${slug})`);
+        else if (bySlug.get(slug).publisher !== vendor.publisher) errors.push(`${at} : ${slug} n'est pas publié par ${vendor.publisher}`);
+        if (seen.has(slug)) errors.push(`${at} : ${slug} classé deux fois`);
+        seen.add(slug);
+      }
+    }
+    for (const skill of skills) if (skill.publisher === vendor.publisher && !seen.has(skill.slug)) errors.push(`${at} : ${skill.slug} n'est dans aucun groupe`);
+  }
   return errors;
 }
 

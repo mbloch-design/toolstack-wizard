@@ -141,6 +141,8 @@ export interface SkillSheet {
   use_case?: Pair; example?: Pair; meta_description?: Pair; display_name?: Pair;
   /** R4 (25/11/2026): the lighter freelancer's advice, a verdict, one or two situations, two or three tips. */
   advice?: SkillAdvice;
+  /** « everyone »: a non-developer follows its steps (settings in Claude), though it has install rows. */
+  audience?: "everyone";
 }
 
 /** A skill's name for people: its readable name when it has one, else its own. */
@@ -150,17 +152,17 @@ export const skillTitle = (skill: Pick<SkillSheet, "name" | "display_name">, lan
  * A skill a non-developer can use (step 5, 17/11): nothing to install, it ships with the connected server (Notion
  * Skills, Zapier's). The others go through a coding tool (a command, a plugin, a file): they are « pour développeurs ».
  */
-export const forEveryone = (skill: Pick<SkillSheet, "install">) => !skill.install.length;
+export const forEveryone = (skill: Pick<SkillSheet, "install"> & { audience?: "everyone" }) => skill.audience === "everyone" || !skill.install.length;
 
 /**
  * A skill card's foot (step 5, 17/11): where it goes, the decision a reader makes. « Sans installation » when it ships
  * with the server; otherwise the coding tools the vendor documents (« Dans Claude Code, Codex, Cursor »), four named
  * at most. Never « Skill » or the vendor, already on the card.
  */
-export function skillFoot(skill: { everyone?: boolean; install?: InstallRow[]; agents: string[] }, lang: Lang): CardFact[] {
+export function skillFoot(skill: { everyone?: boolean; installless?: boolean; install?: InstallRow[]; agents: string[] }, lang: Lang): CardFact[] {
   const en = lang === "en";
   const everyone = skill.everyone ?? (skill.install ? forEveryone({ install: skill.install }) : false);
-  if (everyone) return [{ kind: "ready", text: en ? "No install" : "Sans installation" }];
+  if (everyone) return [{ kind: "ready", text: skill.installless === false ? (en ? "No code needed" : "Sans coder") : (en ? "No install" : "Sans installation") }];
   const tools = skill.agents.filter((a) => a !== "any").map((a) => clientName(a, lang));
   // Four or fewer are all named; past that, three and how many more (« et 3 autres »).
   const more = tools.length - 3;

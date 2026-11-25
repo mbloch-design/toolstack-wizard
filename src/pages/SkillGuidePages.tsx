@@ -1,0 +1,89 @@
+import { useEffect } from "react";
+import { useParams } from "react-router-dom";
+import { Link } from "@/lib/routerLinks";
+import { useLang } from "@/hooks/useLang";
+import Breadcrumb from "@/components/Breadcrumb";
+import Page from "@/ds/Page/Page";
+import NotFound from "@/pages/NotFound";
+import { SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
+import { applyAgentsSeo, cleanupSeo } from "@/lib/seo";
+import { AGENTS_JSONLD_ID, AGENT_SHEET_JSONLD_ID, agentsIndexSeo, agentsTrail, skillGuideSeo, type AgentsSeo } from "@/lib/agentsSeo";
+import type { Lang, SkillSheet } from "@/lib/agents";
+import catalog from "@/data/agents/catalog.json";
+import guides from "@/data/agents/guides.json";
+
+/*
+ * The skills section's guides (R4, 26/11/2026): the entry page « Les skills, en clair » (/skills), a need
+ * (/skills/needs/:id) and a vendor's guide (/skills/vendors/:id). The sheets /skills/:slug stay as the links' targets.
+ */
+const SKILLS = catalog.skills as unknown as SkillSheet[];
+const NEEDS = guides.needs as unknown as GuideNeed[];
+const VENDORS = guides.vendors as unknown as GuideVendor[];
+const HOWTO = guides.howto as unknown as HowToTable;
+
+function useGuideSeo(seo: AgentsSeo | undefined, id: string, lang: Lang) {
+  useEffect(() => {
+    if (!seo) return;
+    applyAgentsSeo(seo, id, lang);
+    return () => cleanupSeo([id]);
+  }, [seo?.url, lang]); // eslint-disable-line react-hooks/exhaustive-deps
+}
+
+function useGuide() {
+  const { lang: rawLang, prefix, t } = useLang();
+  const lang: Lang = rawLang === "en" ? "en" : "fr";
+  const link: GuideLink = (to, className, content) => <Link to={`${prefix}${to}`} className={className}>{content}</Link>;
+  const trail = (steps: { label: string; path?: string }[]) => steps.map((step) => ({ label: step.label, ...(step.path ? { href: `${prefix}${step.path}` } : {}) }));
+  return { lang, prefix, t, link, trail };
+}
+
+export const SkillsEntryPage = () => {
+  const { lang, link, trail } = useGuide();
+  const seo = agentsIndexSeo("skills", lang, { servers: [], skills: SKILLS });
+  useGuideSeo(seo, AGENTS_JSONLD_ID, lang);
+  const counts = new Map<string, number>();
+  for (const skill of SKILLS) counts.set(skill.publisher, (counts.get(skill.publisher) ?? 0) + 1);
+  const guided = new Map(VENDORS.map((vendor) => [vendor.publisher, vendor.id]));
+  // Vendors' skills only: the generalist ones are « by need ». Biggest first.
+  const publishers = [...counts].filter(([name]) => name !== "Anthropic").sort((a, b) => b[1] - a[1]).map(([name, count]) => ({ name, count, ...(guided.has(name) ? { id: guided.get(name) } : {}) }));
+  return (
+    <Page>
+      <Breadcrumb includeSchema={false} items={trail(agentsTrail(lang, "skills"))} />
+      <SkillsEntryView lang={lang} howto={HOWTO} needs={NEEDS} publishers={publishers} link={link} allHref="/skills/all" />
+    </Page>
+  );
+};
+
+export const SkillNeedPage = () => {
+  const { id = "" } = useParams();
+  const { lang, prefix, t, link, trail } = useGuide();
+  const need = NEEDS.find((n) => n.id === id && n.status === "ready");
+  const seo = need ? skillGuideSeo("need", need, lang) : undefined;
+  useGuideSeo(seo, AGENT_SHEET_JSONLD_ID, lang);
+  if (!need || !seo) return <NotFound />;
+  const skills = need.skills.map((slug) => SKILLS.find((skill) => skill.slug === slug)).filter((skill): skill is SkillSheet => !!skill);
+  const reportHref = `${prefix}/contact?subject=${encodeURIComponent(t(`Correction de page : ${need.title.fr} (${seo.url})`, `Page correction: ${need.title.en} (${seo.url})`) as string)}`;
+  return (
+    <Page>
+      <Breadcrumb includeSchema={false} items={trail(seo.trail)} />
+      <SkillNeedView lang={lang} need={need} skills={skills} link={link} reportHref={reportHref} />
+    </Page>
+  );
+};
+
+export const SkillVendorPage = () => {
+  const { id = "" } = useParams();
+  const { lang, link, trail } = useGuide();
+  const vendor = VENDORS.find((v) => v.id === id);
+  const seo = vendor ? skillGuideSeo("vendor", vendor, lang) : undefined;
+  useGuideSeo(seo, AGENT_SHEET_JSONLD_ID, lang);
+  if (!vendor || !seo) return <NotFound />;
+  return (
+    <Page>
+      <Breadcrumb includeSchema={false} items={trail(seo.trail)} />
+      <SkillVendorView lang={lang} vendor={vendor} skills={SKILLS.filter((skill) => skill.publisher === vendor.publisher)} link={link} />
+    </Page>
+  );
+};
+
+

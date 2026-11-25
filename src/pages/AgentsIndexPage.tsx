@@ -41,11 +41,12 @@ export type { AgentsView };
 const SKILLS = skillsIndex as SkillCard[];
 
 // The names are the SEO module's, so that the H1, the breadcrumb and the JSON-LD say the same (step 9).
-const TITLES = Object.fromEntries((["all", "mcp", "skills"] as const).map((view) => [view, [AGENTS_LABELS[view].fr, AGENTS_LABELS[view].en]])) as Record<AgentsView, [string, string]>;
+const TITLES = Object.fromEntries((["all", "mcp", "skills", "skills-all"] as const).map((view) => [view, [AGENTS_LABELS[view].fr, AGENTS_LABELS[view].en]])) as Record<AgentsView, [string, string]>;
 const LEADS: Record<AgentsView, [string, string]> = {
+  skills: ["", ""],
   all: ["Les outils qui se branchent officiellement à votre assistant, et ce qu'il peut y faire.", "The tools that officially plug into your assistant, and what it can do there."],
   mcp: ["Les serveurs officiels que les éditeurs du catalogue ouvrent à votre assistant IA, côte à côte : ce qu'il peut y faire, le forfait demandé, les assistants qui le branchent directement.", "The official servers the catalogue's vendors open to your AI assistant, side by side: what it can do there, the plan it needs, the assistants that plug it in directly."],
-  skills: ["Pour développeurs : des modes d'emploi publiés par les éditeurs, que votre assistant de code suit pour mieux travailler dans leur outil. Ceux de Notion et de Zapier s'utilisent sans rien installer.", "For developers: instructions published by vendors that your coding assistant follows to work better in their tool. Notion's and Zapier's need nothing installed."],
+  "skills-all": ["Les modes d'emploi publiés par les éditeurs, que votre assistant suit pour mieux travailler dans leur outil, du plus simple à installer au plus technique. Ceux de Notion et de Zapier s'utilisent sans rien installer.","Instructions vendors publish, that your assistant follows to work better in their tool. Notion's and Zapier's need nothing installed."],
 };
 const GUIDE = { fr: "mcp-freelances-non-developpeurs", en: "mcp-for-non-developer-freelancers" };
 const ASSISTANT_LABELS: Record<HubAssistant, [string, string]> = { claude: ["Claude", "Claude"], chatgpt: ["ChatGPT", "ChatGPT"], gemini: ["Gemini", "Gemini"], copilot: ["Copilot", "Copilot"], other: ["Autre", "Other"] };
@@ -116,7 +117,7 @@ const AgentsIndexPage = ({ view }: { view: AgentsView }) => {
       renderMain={(className, content) => <Link to={`${prefix}/skills/${skill.slug}`} className={className}>{content}</Link>} />;
   };
 
-  if (view === "skills") {
+  if (view === "skills-all") {
     // /skills by tool: those that need nothing installed first (Notion, Zapier), then the others by size.
     const skillShelves = [...new Set(SKILLS.map((skill) => skill.host_tool))]
       .map((tool) => ({ tool, name: toolName(tool), skills: SKILLS.filter((skill) => skill.host_tool === tool) }))
@@ -124,7 +125,7 @@ const AgentsIndexPage = ({ view }: { view: AgentsView }) => {
     return (
       <Page>
         <Breadcrumb includeSchema={false} items={trail} />
-        <CatalogTitle title={t(...TITLES.skills) as string} count={SKILLS.length} countLabel={t("fiches", "sheets") as string} lead={t(...LEADS.skills) as string} />
+        <CatalogTitle title={t(...TITLES["skills-all"]) as string} count={SKILLS.length} countLabel={t("fiches", "sheets") as string} lead={t(...LEADS["skills-all"]) as string} />
         {skillShelves.map((shelf) => (
           <CatalogSection key={shelf.tool} id={`skills-shelf-${shelf.tool}`} title={shelf.name} count={shelf.skills.length}>
             <ToolRows>{shelf.skills.map(skillRow)}</ToolRows>
@@ -176,7 +177,7 @@ const AgentsIndexPage = ({ view }: { view: AgentsView }) => {
             "Start with a tool you open every day and with reading requests: summarise, find, list. Keep what deletes, sends or pays for later, and check on the sheet how to cut access.")}
           <p className={atoms.text}><Link to={`${prefix}/guide/${lang === "en" ? GUIDE.en : GUIDE.fr}`} className={linkClass()}>{t("Le guide pour freelances non développeurs", "The guide for non-developer freelancers")}<LinkArrow shown /></Link></p>
           <p className={atoms.text}><Link to={`${prefix}/agents`} className={linkClass()}>{t("Choisir par besoin, avec votre stack", "Choose by need, with your stack")}<LinkArrow shown /></Link></p>
-          <p className={atoms.text}><Link to={`${prefix}/skills`} className={linkClass()}>{t("Les skills officiels, pour développeurs", "Official skills, for developers")}<LinkArrow shown /></Link></p>
+          <p className={atoms.text}><Link to={`${prefix}/skills`} className={linkClass()}>{t("Les skills, en clair", "Skills, plainly")}<LinkArrow shown /></Link></p>
         </CatalogSection>
       </Page>
     );
@@ -237,7 +238,7 @@ const AgentsIndexPage = ({ view }: { view: AgentsView }) => {
         {/* The section's other pages (step 9): the servers compared, the skills, the guide. */}
         <p className={atoms.text}><Link to={`${prefix}/guide/${lang === "en" ? GUIDE.en : GUIDE.fr}`} className={linkClass()}>{t("Le guide pour bien commencer", "The guide to get started")}<LinkArrow shown /></Link></p>
         <p className={atoms.text}><Link to={`${prefix}/mcp`} className={linkClass()}>{t(`Comparer les ${SERVERS.length} serveurs MCP officiels`, `Compare the ${SERVERS.length} official MCP servers`)}<LinkArrow shown /></Link></p>
-        <p className={atoms.text}><Link to={`${prefix}/skills`} className={linkClass()}>{t("Les skills officiels, pour développeurs", "Official skills, for developers")}<LinkArrow shown /></Link></p>
+        <p className={atoms.text}><Link to={`${prefix}/skills`} className={linkClass()}>{t("Les skills, en clair", "Skills, plainly")}<LinkArrow shown /></Link></p>
       </Page>
     </div>
   );

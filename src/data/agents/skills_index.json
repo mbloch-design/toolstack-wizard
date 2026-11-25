@@ -16,7 +16,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "bulk-cms-update",
@@ -35,7 +36,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "connect-recommend",
@@ -61,7 +63,8 @@
       "fr": "Recommandations Stripe Connect",
       "en": "Stripe Connect recommendations"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "connect-required-verification-information",
@@ -87,7 +90,31 @@
       "fr": "Informations de vérification Stripe Connect",
       "en": "Stripe Connect verification information"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
+  },
+  {
+    "slug": "docx",
+    "name": "docx",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "documents",
+    "summary": {
+      "fr": "Créer et modifier des documents Word.",
+      "en": "Create and edit Word documents."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "Word (docx)",
+      "en": "Word (docx)"
+    },
+    "everyone": true,
+    "installless": false
   },
   {
     "slug": "figma-code-connect",
@@ -110,7 +137,8 @@
       "fr": "Relier les composants Figma à leur code",
       "en": "Link Figma components to code"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "figma-code-workflows",
@@ -133,7 +161,8 @@
       "fr": "Importer un projet local dans Figma",
       "en": "Import a local project into Figma"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "figma-create-new-file",
@@ -156,7 +185,8 @@
       "fr": "Créer un fichier Figma vierge",
       "en": "Create a blank Figma file"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "figma-generate-design",
@@ -179,7 +209,8 @@
       "fr": "Générer des écrans Figma depuis le code",
       "en": "Generate Figma screens from code"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "figma-generate-diagram",
@@ -202,7 +233,8 @@
       "fr": "Générer un diagramme FigJam",
       "en": "Generate a FigJam diagram"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "figma-generate-library",
@@ -225,7 +257,8 @@
       "fr": "Construire une bibliothèque Figma depuis le code",
       "en": "Build a Figma library from code"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "figma-spec",
@@ -248,7 +281,8 @@
       "fr": "Spécifications Figma",
       "en": "Figma Specs"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "figma-swiftui",
@@ -271,7 +305,8 @@
       "fr": "Figma vers SwiftUI",
       "en": "Figma to SwiftUI"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "figma-use-figjam",
@@ -294,7 +329,8 @@
       "fr": "Modifier un tableau FigJam",
       "en": "Edit a FigJam board"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "figma-use-slides",
@@ -317,7 +353,8 @@
       "fr": "Modifier une présentation Figma Slides",
       "en": "Edit a Figma Slides deck"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "figma-use",
@@ -340,7 +377,8 @@
       "fr": "Écrire dans un fichier Figma",
       "en": "Write to a Figma file"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "google-analytics-admin-api-basics",
@@ -364,7 +402,8 @@
       "fr": "Google Analytics : API d'administration",
       "en": "Google Analytics: Admin API basics"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "google-analytics-data-api-basics",
@@ -388,7 +427,8 @@
       "fr": "Google Analytics : API Data",
       "en": "Google Analytics: Data API basics"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "make-credential-requests",
@@ -411,7 +451,8 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "make-endpoints",
@@ -434,7 +475,8 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "make-functions-v2",
@@ -457,7 +499,8 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "make-scenario-building",
@@ -480,7 +523,8 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "make-scenario-explore",
@@ -503,7 +547,8 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "make-scenario-operations",
@@ -526,7 +571,8 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "make-scenario-reference",
@@ -549,7 +595,8 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "metronome",
@@ -571,7 +618,8 @@
       "OpenClaw"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "miro-code-explain-on-board",
@@ -595,7 +643,8 @@
       "fr": "Expliquer le code sur un tableau Miro",
       "en": "Explain code on a Miro board"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "miro-code-review",
@@ -619,7 +668,8 @@
       "fr": "Relecture de code sur tableau Miro",
       "en": "Miro code review"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "miro-code-spec",
@@ -643,7 +693,8 @@
       "fr": "Extraire les spécifications d'un tableau Miro",
       "en": "Extract specs from a Miro board"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "notion-skills",
@@ -660,7 +711,31 @@
       "any"
     ],
     "verified_on": "2026-11-18",
-    "everyone": true
+    "everyone": true,
+    "installless": true
+  },
+  {
+    "slug": "pptx",
+    "name": "pptx",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "documents",
+    "summary": {
+      "fr": "Créer et modifier des présentations PowerPoint.",
+      "en": "Create and edit PowerPoint presentations."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "PowerPoint (pptx)",
+      "en": "PowerPoint (pptx)"
+    },
+    "everyone": true,
+    "installless": false
   },
   {
     "slug": "shopify-ai-toolkit",
@@ -681,7 +756,8 @@
       "Antigravity"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "site-audit",
@@ -700,7 +776,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "stripe-apps",
@@ -726,7 +803,8 @@
       "fr": "Applications et extensions Stripe",
       "en": "Stripe Apps and extensions"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "stripe-best-practices",
@@ -752,7 +830,8 @@
       "fr": "Bonnes pratiques Stripe",
       "en": "Stripe best practices"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "stripe-directory",
@@ -778,7 +857,8 @@
       "fr": "Annuaire de prestataires Stripe",
       "en": "Stripe provider directory"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "stripe-docs",
@@ -804,7 +884,8 @@
       "fr": "Documentation Stripe",
       "en": "Stripe documentation"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "stripe-implementation-planner",
@@ -830,7 +911,8 @@
       "fr": "Planification d'intégration Stripe",
       "en": "Stripe integration planning"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "stripe-pay",
@@ -856,7 +938,8 @@
       "fr": "Payer une entreprise Stripe",
       "en": "Pay a Stripe business"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "stripe-projects",
@@ -882,7 +965,8 @@
       "fr": "Services via Stripe Projects",
       "en": "Services through Stripe Projects"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "upgrade-stripe",
@@ -908,7 +992,8 @@
       "fr": "Mise à niveau Stripe",
       "en": "Stripe upgrades"
     },
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-asset-audit",
@@ -927,7 +1012,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-cli-troubleshooter",
@@ -946,7 +1032,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-cloud-commands",
@@ -965,7 +1052,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-cms-best-practices",
@@ -984,7 +1072,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-cms-collection-setup",
@@ -1003,7 +1092,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-code-component-deployment-guide",
@@ -1022,7 +1112,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-code-component-dev-environment",
@@ -1041,7 +1132,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-code-components",
@@ -1060,7 +1152,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-component-scaffold",
@@ -1079,7 +1172,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-convert-component",
@@ -1098,7 +1192,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-custom-code-management",
@@ -1117,7 +1212,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-designer-extensions",
@@ -1136,7 +1232,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-devlink-commands",
@@ -1155,7 +1252,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-flowkit-naming",
@@ -1174,7 +1272,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-link-checker",
@@ -1193,7 +1292,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-safe-publish",
@@ -1212,7 +1312,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-site-activity-log",
@@ -1231,7 +1332,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-troubleshoot-code-component-deployment",
@@ -1250,7 +1352,8 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
   },
   {
     "slug": "webflow-validate-code-components",
@@ -1269,7 +1372,31 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "everyone": false,
+    "installless": false
+  },
+  {
+    "slug": "xlsx",
+    "name": "xlsx",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "documents",
+    "summary": {
+      "fr": "Créer et modifier des classeurs Excel avec formules.",
+      "en": "Create and edit Excel workbooks with formulas."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "Excel (xlsx)",
+      "en": "Excel (xlsx)"
+    },
+    "everyone": true,
+    "installless": false
   },
   {
     "slug": "zapier-build-workflows",
@@ -1286,7 +1413,8 @@
       "any"
     ],
     "verified_on": "2026-11-16",
-    "everyone": true
+    "everyone": true,
+    "installless": true
   },
   {
     "slug": "zapier-onboarding",
@@ -1303,6 +1431,7 @@
       "any"
     ],
     "verified_on": "2026-11-18",
-    "everyone": true
+    "everyone": true,
+    "installless": true
   }
 ]

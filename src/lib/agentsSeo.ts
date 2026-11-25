@@ -7,8 +7,9 @@ import { fitBrandedTitle, TITLE_MAX_CHARS } from "./seoTitle";
 import type { Lang, McpSheet, Pair, SkillSheet } from "./agents";
 
 export const AGENTS_SEO_BASE = "https://tooltrim.com";
-export type AgentsView = "all" | "mcp" | "skills";
-export const AGENTS_PATHS: Record<AgentsView, string> = { all: "agents", mcp: "mcp", skills: "skills" };
+export type AgentsView = "all" | "mcp" | "skills" | "skills-all";
+/** « skills » is the guide's entry page (R4, 26/11/2026); « skills-all » is the list of the vendors' skills. */
+export const AGENTS_PATHS: Record<AgentsView, string> = { all: "agents", mcp: "mcp", skills: "skills", "skills-all": "skills/all" };
 /** The script ids the prerender writes and the pages replace. */
 export const AGENTS_JSONLD_ID = "agents-jsonld";
 export const AGENT_SHEET_JSONLD_ID = "agent-sheet-jsonld";
@@ -20,7 +21,8 @@ const two = (lang: Lang, fr: string, en: string) => (lang === "en" ? en : fr);
 export const AGENTS_LABELS: Record<AgentsView, Pair> = {
   all: { fr: "Outils pour l'IA", en: "Tools for AI" },
   mcp: { fr: "Serveurs MCP officiels", en: "Official MCP servers" },
-  skills: { fr: "Skills pour développeurs", en: "Skills for developers" },
+  skills: { fr: "Les skills, en clair", en: "Skills, plainly" },
+  "skills-all": { fr: "Tous les skills des éditeurs", en: "Every vendor skill" },
 };
 
 /** « de Notion », « d'Ahrefs »: French elision before a vowel or a mute h. */
@@ -37,7 +39,8 @@ type IndexData = { servers: Pick<McpSheet, "slug" | "name" | "host_tool" | "host
 const INDEX_TITLES: Record<AgentsView, (n: number) => Pair> = {
   all: () => ({ fr: "Outils pour l'IA : serveurs MCP et skills officiels", en: "Tools for AI: official MCP servers and skills" }),
   mcp: (n) => ({ fr: `Serveurs MCP officiels : ${n} outils comparés`, en: `Official MCP servers: ${n} tools compared` }),
-  skills: () => ({ fr: "Skills officiels des éditeurs pour agents IA", en: "Official vendor skills for AI agents" }),
+  skills: () => ({ fr: "Les skills, en clair : par besoin ou par outil", en: "Skills, plainly: by need or by tool" }),
+  "skills-all": () => ({ fr: "Skills officiels des éditeurs pour agents IA", en: "Official vendor skills for AI agents" }),
 };
 const INDEX_DESCRIPTIONS: Record<AgentsView, (n: number) => Pair> = {
   all: () => ({
@@ -48,7 +51,11 @@ const INDEX_DESCRIPTIONS: Record<AgentsView, (n: number) => Pair> = {
     fr: `${n} serveurs MCP officiels comparés : lecture, écriture, suppression, paiement, forfait requis et assistants compatibles, vérifiés chez l'éditeur.`,
     en: `${n} official MCP servers compared: read, write, delete, pay, required plan and supported assistants, each checked against the vendor's own docs.`,
   }),
-  skills: (n) => ({
+  skills: () => ({
+    fr: "Un skill ajoute une compétence à votre assistant IA. Comment en ajouter un, par où commencer, et les skills triés par besoin ou par outil.",
+    en: "A skill adds an ability to your AI assistant. How to add one, where to start, and skills sorted by need or by tool.",
+  }),
+  "skills-all": (n) => ({
     fr: `${n} skills officiels publiés par les éditeurs : des modes d'emploi que Claude Code, Cursor ou Codex suivent pour mieux travailler dans leur outil.`,
     en: `${n} official skills published by vendors: instructions that Claude Code, Cursor or Codex follow to work better in their tool, with how to add each.`,
   }),
@@ -60,6 +67,7 @@ export type TrailStep = { label: string; path?: string };
 export function agentsTrail(lang: Lang, view: AgentsView, leaf?: string): TrailStep[] {
   const hub = { label: pick(lang, AGENTS_LABELS.all), path: "/agents" };
   if (view === "all") return [{ label: hub.label }];
+  if (view === "skills-all") return [hub, { label: pick(lang, AGENTS_LABELS.skills), path: "/skills" }, { label: pick(lang, AGENTS_LABELS["skills-all"]) }];
   const index = { label: pick(lang, AGENTS_LABELS[view]), path: `/${AGENTS_PATHS[view]}` };
   return leaf ? [hub, index, { label: leaf }] : [hub, { label: index.label }];
 }
@@ -78,11 +86,14 @@ const breadcrumbLd = (lang: Lang, trail: TrailStep[], here: string) => {
 export type AgentsSeo = { title: string; description: string; url: string; jsonLd: Record<string, unknown>; ogImage?: string; trail: TrailStep[] };
 
 export function agentsIndexSeo(view: AgentsView, lang: Lang, data: IndexData): AgentsSeo {
-  const count = view === "skills" ? data.skills.length : data.servers.length;
+  const listsSkills = view === "skills" || view === "skills-all";
+  const count = listsSkills ? data.skills.length : data.servers.length;
   const title = fitBrandedTitle(pick(lang, INDEX_TITLES[view](count)));
   const description = pick(lang, INDEX_DESCRIPTIONS[view](count));
   const url = `${AGENTS_SEO_BASE}/${lang}/${AGENTS_PATHS[view]}`;
   const items = view === "skills"
+    ? [] as { name: string; url: string }[]
+    : view === "skills-all"
     ? data.skills.map((k) => ({ name: k.display_name ? pick(lang, k.display_name) : k.name, url: `${AGENTS_SEO_BASE}/${lang}/skills/${k.slug}` }))
     : data.servers.map((s) => ({ name: s.name, url: `${AGENTS_SEO_BASE}/${lang}/mcp/${s.slug}` }));
   const jsonLd = {
@@ -199,6 +210,17 @@ export function skillSeo(skill: SkillInput, lang: Lang): AgentsSeo {
     if (description.length < 120) description = clip(`${description} ${two(lang, "Installation, assistants compatibles et sources.", "How to add it, supported assistants and sources.")}`, 155);
   }
   const url = `${AGENTS_SEO_BASE}/${lang}/skills/${skill.slug}`;
+  const trail = agentsTrail(lang, "skills", name);
+  const jsonLd = { "@context": "https://schema.org", "@graph": [breadcrumbLd(lang, trail, url)] };
+  return { title, description, url, jsonLd, trail };
+}
+
+/** The guides' pages (R4, 26/11/2026): a need (« Documents et livrables ») and a vendor's guide, trail hub > skills > page. */
+export function skillGuideSeo(kind: "need" | "vendor", guide: { id: string; title: Pair; lead?: Pair; tagline?: Pair; publisher?: string }, lang: Lang): AgentsSeo {
+  const name = pick(lang, guide.title);
+  const title = firstFit([name, kind === "need" ? two(lang, "Skills pour vos livrables", "Skills for your deliverables") : name]);
+  const description = clip(pick(lang, (kind === "need" ? guide.lead : guide.tagline) as Pair), 155);
+  const url = `${AGENTS_SEO_BASE}/${lang}/skills/${kind === "need" ? "needs" : "vendors"}/${guide.id}`;
   const trail = agentsTrail(lang, "skills", name);
   const jsonLd = { "@context": "https://schema.org", "@graph": [breadcrumbLd(lang, trail, url)] };
   return { title, description, url, jsonLd, trail };
