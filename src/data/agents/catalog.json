@@ -12865,7 +12865,33 @@
         "intro": {
           "fr": "Un skill, c'est une fiche de consignes que votre assistant sait relire. Ici, c'est une simple page de votre espace Notion : vous y écrivez comment le travail doit être fait, et il la suit quand vous lui demandez cette tâche.",
           "en": "A skill is a sheet of instructions your assistant knows how to reread. Here it is a plain page in your Notion workspace: you write how the work should be done, and it follows the page when you ask for that task."
-        }
+        },
+        "tagline": {
+          "fr": "Apprenez vos méthodes de travail à votre assistant IA, une fois pour toutes.",
+          "en": "Teach your AI assistant your ways of working, once and for all."
+        },
+        "without": {
+          "fr": "à chaque compte rendu, vous réexpliquez à Claude ou ChatGPT votre format, vos rubriques, votre ton.",
+          "en": "for every meeting summary, you explain your format, sections and tone to Claude or ChatGPT all over again."
+        },
+        "with": {
+          "fr": "vous écrivez ces consignes une fois dans une page Notion ; l'assistant les retrouve et les applique chaque fois que vous lui demandez un compte rendu.",
+          "en": "you write these instructions once in a Notion page; the assistant finds them and applies them whenever you ask for a meeting summary."
+        },
+        "facts": [
+          {
+            "fr": "Une fonction de Notion",
+            "en": "A Notion feature"
+          },
+          {
+            "fr": "Il faut Notion branché à votre assistant",
+            "en": "Needs Notion plugged into your assistant"
+          },
+          {
+            "fr": "Rien à installer",
+            "en": "Nothing to install"
+          }
+        ]
       },
       "host_name": "Notion"
     },
@@ -13259,7 +13285,33 @@
         "intro": {
           "fr": "Un skill, c'est un guide que votre assistant de code relit avant de travailler. Celui-ci vient de Stripe : vous l'ajoutez avec une commande, et l'assistant l'applique quand vous lui demandez de brancher des paiements.",
           "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe: you add it with one command, and the assistant applies it when you ask it to wire up payments."
-        }
+        },
+        "tagline": {
+          "fr": "Les règles de Stripe pour coder un paiement sans se tromper.",
+          "en": "Stripe's own rules for coding a payment without getting it wrong."
+        },
+        "without": {
+          "fr": "votre assistant de code devine comment brancher Stripe.",
+          "en": "your coding assistant guesses how to wire up Stripe."
+        },
+        "with": {
+          "fr": "il suit les bonnes pratiques de Stripe : la bonne API, les taxes, les clés à l'abri.",
+          "en": "it follows Stripe's best practices: the right API, tax, keys kept safe."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Stripe",
+            "en": "Published by Stripe"
+          },
+          {
+            "fr": "Il faut un outil de code comme Claude Code",
+            "en": "Needs a coding tool like Claude Code"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
       },
       "host_name": "Stripe"
     },
@@ -14756,7 +14808,33 @@
         "intro": {
           "fr": "Un skill, c'est une marche à suivre que votre assistant applique à votre place. Celui-ci en a une pour publier : il vous montre les changements, lance des contrôles, puis attend votre accord. Il s'ajoute avec une commande, dans un outil de code.",
           "en": "A skill is a procedure your assistant follows for you. This one covers publishing: it shows the changes, runs checks, then waits for your agreement. You add it with one command, in a coding tool."
-        }
+        },
+        "tagline": {
+          "fr": "Une relecture avant chaque mise en ligne.",
+          "en": "A last look before every publish."
+        },
+        "without": {
+          "fr": "l'assistant publie dès que vous le demandez.",
+          "en": "the assistant publishes as soon as you ask."
+        },
+        "with": {
+          "fr": "il vous montre les changements et attend votre oui.",
+          "en": "it shows you the changes and waits for your yes."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Il faut Webflow MCP et un outil de code",
+            "en": "Needs Webflow MCP and a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
       },
       "host_name": "Webflow"
     },

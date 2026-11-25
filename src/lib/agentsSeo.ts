@@ -20,7 +20,7 @@ const two = (lang: Lang, fr: string, en: string) => (lang === "en" ? en : fr);
 export const AGENTS_LABELS: Record<AgentsView, Pair> = {
   all: { fr: "Outils pour l'IA", en: "Tools for AI" },
   mcp: { fr: "Serveurs MCP officiels", en: "Official MCP servers" },
-  skills: { fr: "Savoir-faire pour développeurs", en: "Know-how for developers" },
+  skills: { fr: "Skills pour développeurs", en: "Skills for developers" },
 };
 
 /** « de Notion », « d'Ahrefs »: French elision before a vowel or a mute h. */

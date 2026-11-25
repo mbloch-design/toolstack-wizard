@@ -195,6 +195,32 @@
     "intro": {
       "fr": "Un skill, c'est une marche à suivre que votre assistant applique à votre place. Celui-ci en a une pour publier : il vous montre les changements, lance des contrôles, puis attend votre accord. Il s'ajoute avec une commande, dans un outil de code.",
       "en": "A skill is a procedure your assistant follows for you. This one covers publishing: it shows the changes, runs checks, then waits for your agreement. You add it with one command, in a coding tool."
-    }
+    },
+    "tagline": {
+      "fr": "Une relecture avant chaque mise en ligne.",
+      "en": "A last look before every publish."
+    },
+    "without": {
+      "fr": "l'assistant publie dès que vous le demandez.",
+      "en": "the assistant publishes as soon as you ask."
+    },
+    "with": {
+      "fr": "il vous montre les changements et attend votre oui.",
+      "en": "it shows you the changes and waits for your yes."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Il faut Webflow MCP et un outil de code",
+        "en": "Needs Webflow MCP and a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
   }
 }

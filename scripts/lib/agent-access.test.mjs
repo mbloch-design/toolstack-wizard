@@ -150,7 +150,7 @@ describe("validateSkillSheet advice (R4)", () => {
   });
   const tip = (fr) => ({ ...pair(fr), title: pair("Partir d'un modèle"), source: src, icon: "brief" });
   const good = () => ({
-    verdict: { ...pair("Un avis net."), source: src }, what: pair("Il apprend une procédure."), intro: pair("Une fiche de consignes."), verify: pair("Demandez la liste des skills."),
+    verdict: { ...pair("Un avis net."), source: src }, what: pair("Il apprend une procédure."), intro: pair("Une fiche de consignes."), tagline: pair("Une ligne."), without: pair("vous répétez."), with: pair("vous écrivez une fois."), facts: [pair("a"), pair("b"), pair("c")], verify: pair("Demandez la liste des skills."),
     for: pair("Vous répétez la même tâche."), not_for: pair("Vous faites du sur-mesure."), origin: { label: "Dépôt", url: src },
     contains: [pair("a"), pair("b"), pair("c")], limits: [pair("Ne fait pas X.")],
     situations: [{ title: pair("Un lundi chargé"), ask: pair("Fais le point."), gain: pair("Le lundi en deux minutes"), source: src, icon: "week" },

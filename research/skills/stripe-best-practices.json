@@ -205,6 +205,32 @@
     "intro": {
       "fr": "Un skill, c'est un guide que votre assistant de code relit avant de travailler. Celui-ci vient de Stripe : vous l'ajoutez avec une commande, et l'assistant l'applique quand vous lui demandez de brancher des paiements.",
       "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe: you add it with one command, and the assistant applies it when you ask it to wire up payments."
-    }
+    },
+    "tagline": {
+      "fr": "Les règles de Stripe pour coder un paiement sans se tromper.",
+      "en": "Stripe's own rules for coding a payment without getting it wrong."
+    },
+    "without": {
+      "fr": "votre assistant de code devine comment brancher Stripe.",
+      "en": "your coding assistant guesses how to wire up Stripe."
+    },
+    "with": {
+      "fr": "il suit les bonnes pratiques de Stripe : la bonne API, les taxes, les clés à l'abri.",
+      "en": "it follows Stripe's best practices: the right API, tax, keys kept safe."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Stripe",
+        "en": "Published by Stripe"
+      },
+      {
+        "fr": "Il faut un outil de code comme Claude Code",
+        "en": "Needs a coding tool like Claude Code"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
   }
 }

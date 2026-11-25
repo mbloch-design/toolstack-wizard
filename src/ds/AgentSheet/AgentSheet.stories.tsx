@@ -235,7 +235,7 @@ export const SkillNothingToInstall: Story = {
   play: async ({ canvas, globals }) => {
     const fr = globals.lang !== "en";
     await expect(canvas.queryByText(fr ? /pour développeurs/i : /for developers/i)).toBeNull();
-    await expect(canvas.getByText(fr ? /^Rien à installer/ : /^Nothing to install/)).toBeVisible();
+    await expect(canvas.getAllByText(fr ? /^Rien à installer/ : /^Nothing to install/).length).toBeGreaterThan(0);
   },
 };
 
@@ -255,7 +255,7 @@ export const FicheComplete: Story = {
             add={{ state: "idle", onAdd: () => {} }} renderLink={(className, content) => <a className={className} href="/fr/tool/notion">{content}</a>} />
           <MediaCard size="s" lang={lang} localLogosOnly tool={{ name: "Buffer", slug: "buffer" }} category={lang === "en" ? "Plugs in too" : "Se branche aussi"}
             reason={alt.card ? say(lang, alt.card) : undefined} renderLink={(className, content) => <a className={className} href="/fr/mcp/buffer-mcp">{content}</a>} />
-          <MediaCard size="s" lang={lang} localLogosOnly tool={{ name: "Notion Skills", slug: "notion" }} category={lang === "en" ? "Know-how" : "Savoir-faire"}
+          <MediaCard size="s" lang={lang} localLogosOnly tool={{ name: "Notion Skills", slug: "notion" }} category={lang === "en" ? "Skill" : "Skill"}
             renderLink={(className, content) => <a className={className} href="/fr/skills/notion-skills">{content}</a>} />
         </MediaCards>
       </CatalogSection>} />;
@@ -310,7 +310,12 @@ export const SkillWithAdvice: Story = {
     const fr = globals.lang !== "en";
     await expect(chapters(canvasElement)).toEqual(["head", "what", "plug", "ask", "contains", "advice", "view", "annex"]);
     await expect(canvas.getByRole("heading", { level: 2, name: fr ? /D'un free à l'autre/ : /From one freelancer to another/ })).toBeVisible();
+    // The header: a benefit line, « Sans / Avec », three markers; the verdict sits in « Notre avis ».
+    await expect(canvas.getByText(fr ? "Sans" : "Without")).toBeVisible();
+    await expect(canvas.getByText(fr ? "Avec" : "With")).toBeVisible();
+    await expect(canvasElement.querySelectorAll("[data-skill-brief] li")).toHaveLength(3);
     await expect(canvas.getByRole("heading", { level: 2, name: fr ? /C'est quoi, ce skill/ : /What is this skill/ })).toBeVisible();
     await expect(canvas.getByRole("heading", { level: 2, name: fr ? /Comment l'avoir/ : /How to get it/ })).toBeVisible();
   },
 };
+

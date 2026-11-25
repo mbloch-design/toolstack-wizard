@@ -173,6 +173,32 @@
     "intro": {
       "fr": "Un skill, c'est une fiche de consignes que votre assistant sait relire. Ici, c'est une simple page de votre espace Notion : vous y écrivez comment le travail doit être fait, et il la suit quand vous lui demandez cette tâche.",
       "en": "A skill is a sheet of instructions your assistant knows how to reread. Here it is a plain page in your Notion workspace: you write how the work should be done, and it follows the page when you ask for that task."
-    }
+    },
+    "tagline": {
+      "fr": "Apprenez vos méthodes de travail à votre assistant IA, une fois pour toutes.",
+      "en": "Teach your AI assistant your ways of working, once and for all."
+    },
+    "without": {
+      "fr": "à chaque compte rendu, vous réexpliquez à Claude ou ChatGPT votre format, vos rubriques, votre ton.",
+      "en": "for every meeting summary, you explain your format, sections and tone to Claude or ChatGPT all over again."
+    },
+    "with": {
+      "fr": "vous écrivez ces consignes une fois dans une page Notion ; l'assistant les retrouve et les applique chaque fois que vous lui demandez un compte rendu.",
+      "en": "you write these instructions once in a Notion page; the assistant finds them and applies them whenever you ask for a meeting summary."
+    },
+    "facts": [
+      {
+        "fr": "Une fonction de Notion",
+        "en": "A Notion feature"
+      },
+      {
+        "fr": "Il faut Notion branché à votre assistant",
+        "en": "Needs Notion plugged into your assistant"
+      },
+      {
+        "fr": "Rien à installer",
+        "en": "Nothing to install"
+      }
+    ]
   }
 }

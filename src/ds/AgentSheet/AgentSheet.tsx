@@ -454,7 +454,7 @@ export function SkillSheetView({ skill, lang, logo, reportHref, related, serverL
   /** The tool's logo beside the title (the system's Logo, 40 px). */
   logo?: ReactNode;
   reportHref: string;
-  /** The server and the tool, the vendor's other know-how (the page composes it). */
+  /** The server and the tool, the vendor's other skills (the page composes it). */
   related?: ReactNode;
 }) {
   if (skill.advice) return <SkillAdviceSheet skill={skill} advice={skill.advice} lang={lang} logo={logo} reportHref={reportHref} related={related} serverLink={serverLink} serverName={serverName} />;
@@ -472,8 +472,8 @@ export function SkillSheetView({ skill, lang, logo, reportHref, related, serverL
           {/* The technical name stays at hand (step 9): the slug the coding tool knows, copied in one click. */}
           {skill.display_name && <p className={styles.meta}>{t("Nom technique : ", "Technical name: ")}<CopyText value={skill.name} lang={lang} /></p>}
           <p className={styles.lead}>{everyone
-            ? t(`Un savoir-faire officiel de ${skill.publisher}, sans rien installer : il vient avec le branchement.`, `Official know-how from ${skill.publisher}, nothing to install: it comes with the connection.`)
-            : t(`Pour développeurs : un savoir-faire officiel de ${skill.publisher}, à installer dans votre outil de code.`, `For developers: official know-how from ${skill.publisher}, to install in your coding tool.`)}</p>
+            ? t(`Un skill officiel de ${skill.publisher}, sans rien installer : il vient avec le branchement.`, `An official skill from ${skill.publisher}, nothing to install: it comes with the connection.`)
+            : t(`Pour développeurs : un skill officiel de ${skill.publisher}, à installer dans votre outil de code.`, `For developers: an official skill from ${skill.publisher}, to install in your coding tool.`)}</p>
           <p className={styles.trust}>{t(`Officiel, publié par ${skill.publisher} · vérifié le ${longDate(skill.verified_on, lang)}`, `Official, published by ${skill.publisher} · checked on ${longDate(skill.verified_on, lang)}`)}</p>
         </Chapter>
 
@@ -537,8 +537,7 @@ function SkillAdviceSheet({ skill, advice, lang, logo, reportHref, related, serv
             <h1 className={styles.title}>{everyone ? skillTitle(skill, lang) : t(`${skillTitle(skill, lang)}, pour développeurs`, `${skillTitle(skill, lang)}, for developers`)}</h1>
           </div>
           {skill.display_name && <p className={styles.meta}>{t("Nom technique : ", "Technical name: ")}<CopyText value={skill.name} lang={lang} /></p>}
-          <p className={styles.lead}>{raise(say(lang, advice.what))}</p>
-          <p className={styles.reading} data-verdict="">{raise(say(lang, advice.verdict))}</p>
+          <SkillBrief advice={advice} lang={lang} />
           <p className={styles.trust}>{t(`Officiel, publié par ${skill.publisher} · vérifié le ${longDate(skill.verified_on, lang)}`, `Official, published by ${skill.publisher} · checked on ${longDate(skill.verified_on, lang)}`)}</p>
         </Chapter>
 
@@ -596,6 +595,7 @@ function SkillAdviceSheet({ skill, advice, lang, logo, reportHref, related, serv
 
         <Chapter chapter="view" width="wide" title={t("Notre avis", "Our view")}>
           <div className={styles.view}>
+            <p className={styles.lead} data-verdict="">{raise(say(lang, advice.verdict))}</p>
             <ToneCards>
               <ToneCard tone="gain" icon={<Check />} title={t("Utile si", "Useful if")}>{raise(say(lang, advice.for))}</ToneCard>
               <ToneCard tone="caution" icon={<X />} title={t("Moins utile si", "Less useful if")}>{raise(say(lang, advice.not_for))}</ToneCard>
@@ -609,6 +609,33 @@ function SkillAdviceSheet({ skill, advice, lang, logo, reportHref, related, serv
           <Sources lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${skill.publisher}`, `At ${skill.publisher}`), links: pageTitles(sources, lang) }]} />
         </Chapter>
       </Chapters>
+    </div>
+  );
+}
+
+/**
+ * A skill's header (26/11/2026): three answers in order, with no box on the white sheet. What it is, said as a benefit
+ * (the line under the name); the before and after in two marked lines; three short markers (what it is, what it takes,
+ * the install) on one line under a hairline.
+ */
+function SkillBrief({ advice, lang }: { advice: Pick<NonNullable<SkillSheet["advice"]>, "tagline" | "without" | "with" | "facts">; lang: Lang }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  return (
+    <div className={styles.brief} data-skill-brief="">
+      <p className={styles.lead}>{raise(say(lang, advice.tagline))}</p>
+      <dl className={styles.beforeAfter}>
+        <div className={styles.beforeAfterRow} data-side="without">
+          <dt className={styles.beforeAfterLabel}>{t("Sans", "Without")}</dt>
+          <dd className={styles.beforeAfterText}>{raise(say(lang, advice.without))}</dd>
+        </div>
+        <div className={styles.beforeAfterRow} data-side="with">
+          <dt className={styles.beforeAfterLabel}>{t("Avec", "With")}</dt>
+          <dd className={styles.beforeAfterText}>{raise(say(lang, advice.with))}</dd>
+        </div>
+      </dl>
+      <ul className={styles.facts} aria-label={t("En bref", "At a glance")}>
+        {advice.facts.map((fact) => <li key={fact.fr} className={styles.fact}>{say(lang, fact)}</li>)}
+      </ul>
     </div>
   );
 }

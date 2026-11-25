@@ -346,6 +346,10 @@ function validateSkillAdvice(a, at) {
   const errors = [];
   const sourced = (item) => isUrl(item?.source);
   if (!a || !isPair(a.verdict) || !isUrl(a.verdict.source)) errors.push(`${at} : advice.verdict fr/en et sa source`);
+  // The header (26/11/2026): a benefit line, a before/after in two lines, three short markers (what it is, what it takes, the install).
+  for (const key of ["tagline", "without", "with"]) if (!isPair(a?.[key])) errors.push(`${at} : advice.${key} fr/en (en-tête)`);
+  if (!Array.isArray(a?.facts) || a.facts.length !== 3 || !a.facts.every((x) => isPair(x) && [x.fr, x.en].every((text) => text.length <= 45)))
+    errors.push(`${at} : advice.facts, 3 repères fr/en de 45 signes au plus (de quoi il s'agit, ce qu'il faut, l'installation)`);
   if (!isPair(a?.what)) errors.push(`${at} : advice.what fr/en (ce que fait le skill)`);
   if (!isPair(a?.intro)) errors.push(`${at} : advice.intro fr/en (« C'est quoi, ce skill ? », en mots simples)`);
   if (!isPair(a?.verify)) errors.push(`${at} : advice.verify fr/en (comment vérifier qu'il est actif)`);

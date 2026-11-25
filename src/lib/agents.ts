@@ -115,6 +115,8 @@ export interface SkillAdvice {
   verdict: Pair & { source: string };
   /** What the skill does, in one or two sentences, for someone who does not know what a skill is. */
   what: Pair;
+  /** The header (26/11/2026): a benefit line, a before/after, three short markers (what it is, what it takes, the install). */
+  tagline: Pair; without: Pair; with: Pair; facts: Pair[];
   /** The lead of « C'est quoi, ce skill ? »: what a skill is, here, in plain words. */
   intro: Pair;
   /** How to check it is active (or, once added, that the assistant sees it). */
@@ -153,7 +155,7 @@ export const forEveryone = (skill: Pick<SkillSheet, "install">) => !skill.instal
 /**
  * A skill card's foot (step 5, 17/11): where it goes, the decision a reader makes. « Sans installation » when it ships
  * with the server; otherwise the coding tools the vendor documents (« Dans Claude Code, Codex, Cursor »), four named
- * at most. Never « Savoir-faire » or the vendor, already on the card.
+ * at most. Never « Skill » or the vendor, already on the card.
  */
 export function skillFoot(skill: { everyone?: boolean; install?: InstallRow[]; agents: string[] }, lang: Lang): CardFact[] {
   const en = lang === "en";

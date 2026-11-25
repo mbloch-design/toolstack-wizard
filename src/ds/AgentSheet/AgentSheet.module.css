@@ -747,3 +747,66 @@
   display: grid;
   gap: var(--tt-gap-head);
 }
+
+/* A skill's header (26/11/2026): the benefit line, the before and after on two marked lines (a label column of 64, the
+   sentence beside it; 16 between them, a hairline above), then three markers on one line, 8 between them. No box. */
+.brief {
+  display: grid;
+  gap: var(--tt-space-6);
+  max-width: 720px;
+}
+
+.beforeAfter {
+  display: grid;
+  gap: var(--tt-space-4);
+  margin: 0;
+  padding-top: var(--tt-space-6);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.beforeAfterRow {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: var(--tt-space-4);
+  align-items: baseline;
+}
+
+.beforeAfterLabel {
+  composes: eyebrow from "../atoms.module.css";
+}
+
+.beforeAfterText {
+  composes: text from "../atoms.module.css";
+  margin: 0;
+  font-size: var(--tt-lead-size);
+  overflow-wrap: break-word;
+}
+
+.beforeAfterRow[data-side="with"] .beforeAfterText {
+  font-weight: var(--tt-w-em);
+}
+
+.facts {
+  composes: note from "../atoms.module.css";
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-1) var(--tt-space-4);
+  padding: 0;
+  list-style: none;
+}
+
+.fact:not(:last-child)::after {
+  content: "·";
+  margin-left: var(--tt-space-4);
+}
+
+/* On a phone the three markers stack, no dangling dot at a line's end. */
+@media (max-width: 640px) {
+  .facts {
+    flex-direction: column;
+  }
+
+  .fact:not(:last-child)::after {
+    content: none;
+  }
+}

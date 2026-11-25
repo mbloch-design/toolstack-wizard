@@ -26,7 +26,7 @@ import { serverFoot } from "@/lib/agentReport";
 
 /*
  * A sheet of the agents section: /mcp/:slug (an official MCP server, « brancher Notion à votre assistant ») or
- * /skills/:slug (an official skill, « savoir-faire »). The sheet tells a story in chapters (S1 bis); « MCP » stays
+ * /skills/:slug (an official skill; the word « skill » is never translated). The sheet tells a story in chapters (S1 bis); « MCP » stays
  * in the SEO title.
  * The server sheet lists its skills and the tool's alternatives that also have a server; the skill sheet
  * leads back to its server and to the tool page.
@@ -82,12 +82,12 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
 
   let related;
   if (server) {
-    // A know-how is offered here only when a non-developer can use it: nothing to install (step 5, 17/11).
+    // A skill is offered here only when a non-developer can use it: nothing to install (step 5, 17/11).
     const skills = SKILLS.filter((k) => server.skills?.includes(k.slug) && forEveryone(k));
     const siblings = SERVERS.filter((s) => s.host_tool === server.host_tool && s.slug !== server.slug);
     const alternatives = ((host as { alternatives?: string[] } | undefined)?.alternatives ?? [])
       .flatMap((alt) => SERVERS.filter((s) => s.host_tool === alt)).slice(0, 6);
-    // « Pour aller plus loin »: the tool, an alternative that plugs in, a know-how of the vendor, on one card template;
+    // « Pour aller plus loin »: the tool, an alternative that plugs in, a skill of the vendor, on one card template;
     // empty places take other alternatives, then the tool's other server. Sentences are written for cards, never cut.
     const short = (text?: string) => { if (!text) return undefined; const first = cardSentence(text); return text.length <= 110 ? text : first.length <= 110 ? first : undefined; };
     // Step 8b (18/11/2026): the catalogue's media cards, as on /fr/tools — the tag says what the card is, the tool's card
@@ -102,11 +102,11 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
     const toolRelated = media(server.host_tool, hostName, t("La fiche de l'outil", "The tool's page") as string,
       toolTagline(server.host_tool, lang) || short((lang === "en" ? hostTool?.shortDescriptionEn : undefined) ?? hostTool?.shortDescription), `${prefix}/tool/${server.host_tool}`);
     const altRelated = (s: McpSheet) => media(s.host_tool, nameOf(s), t("Se branche aussi", "Plugs in too") as string, s.card ? say(lang, s.card) : short(say(lang, s.summary)), `${prefix}/mcp/${s.slug}`);
-    // A know-how is not a tool to add: the system's plain media card, its vendor's mark on a raised tile, no bookmark.
+    // A skill is not a tool to add: the system's plain media card, its vendor's mark on a raised tile, no bookmark.
     const skillRelated = (k: SkillSheet) => {
       const tool = toolOf(k.host_tool);
       const reason = short(say(lang, k.summary));
-      return tool ? <MediaCard key={k.slug} size="s" lang={lang} tool={{ ...tool, name: skillTitle(k, lang) }} category={t("Savoir-faire", "Know-how") as string} {...(reason ? { reason } : {})}
+      return tool ? <MediaCard key={k.slug} size="s" lang={lang} tool={{ ...tool, name: skillTitle(k, lang) }} category={t("Skill", "Skill") as string} {...(reason ? { reason } : {})}
         renderLink={(className, content) => <Link to={`${prefix}/skills/${k.slug}`} className={className}>{content}</Link>} /> : null;
     };
     const row = [toolRelated, ...alternatives.slice(0, 1).map(altRelated), ...(skills.length ? [skillRelated(skills[0])] : []),
@@ -123,7 +123,7 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
     related = <>
       <ToolRows>{parent && serverCard(parent)}{toolCard(skill.host_tool, hostName)}</ToolRows>
       {others.length > 0 && (
-        <CatalogSection id="skill-others-title" title={t(`Autres savoir-faire de ${skill.publisher}`, `Other ${skill.publisher} know-how`) as string} count={others.length}>
+        <CatalogSection id="skill-others-title" title={t(`Autres skills de ${skill.publisher}`, `Other ${skill.publisher} skills`) as string} count={others.length}>
           <ToolRows>{others.map(skillCard)}</ToolRows>
         </CatalogSection>
       )}
