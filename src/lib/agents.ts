@@ -115,6 +115,8 @@ export interface SkillAdvice {
   verdict: Pair & { source: string };
   /** What the skill does, in one or two sentences, for someone who does not know what a skill is. */
   what: Pair;
+  /** The lead of « C'est quoi, ce skill ? »: what a skill is, here, in plain words. */
+  intro: Pair;
   /** How to check it is active (or, once added, that the assistant sees it). */
   verify: Pair;
   /** Our view: who it is for, who it is not for. */

@@ -347,6 +347,7 @@ function validateSkillAdvice(a, at) {
   const sourced = (item) => isUrl(item?.source);
   if (!a || !isPair(a.verdict) || !isUrl(a.verdict.source)) errors.push(`${at} : advice.verdict fr/en et sa source`);
   if (!isPair(a?.what)) errors.push(`${at} : advice.what fr/en (ce que fait le skill)`);
+  if (!isPair(a?.intro)) errors.push(`${at} : advice.intro fr/en (« C'est quoi, ce skill ? », en mots simples)`);
   if (!isPair(a?.verify)) errors.push(`${at} : advice.verify fr/en (comment vérifier qu'il est actif)`);
   if (!isPair(a?.for) || !isPair(a?.not_for)) errors.push(`${at} : advice.for et advice.not_for fr/en (notre avis)`);
   if (!isText(a?.origin?.label) || !isUrl(a?.origin?.url)) errors.push(`${at} : advice.origin (label et url de la page ou du dépôt d'origine)`);

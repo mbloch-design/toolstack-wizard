@@ -64,13 +64,13 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Avant de brancher les paiements, cette fiche aide l'assistant à choisir la bonne voie : Checkout ou PaymentIntents, abonnements, taxes, et clés qui ne se montrent jamais.",
-      "en": "Before wiring up payments, this skill helps the assistant pick the right path: Checkout or PaymentIntents, subscriptions, tax, and keys that never get shown.",
+      "fr": "Si vous codez vous-même votre encaissement, c'est le relecteur que vous n'avez pas : il pose les bonnes questions avant le premier paiement de test. Sans code de votre côté, ce n'est pas pour vous.",
+      "en": "If you code your own checkout, this is the reviewer you do not have: it asks the right questions before the first test payment. If you do not write code, it is not for you.",
       "source": "https://docs.stripe.com/skills.md"
     },
     "what": {
-      "fr": "Guide l'assistant dans les choix d'intégration Stripe : environnement de test, Checkout ou PaymentIntents, abonnements, taxes et sécurité des clés.",
-      "en": "Guides the assistant through Stripe integration choices: test environment, Checkout or PaymentIntents, subscriptions, tax and key security."
+      "fr": "Quand votre assistant de code construit vos paiements Stripe, il s'appuie sur les bonnes pratiques de Stripe : quelle API choisir, comment gérer abonnements et taxes, où ranger vos clés secrètes.",
+      "en": "When your coding assistant builds your Stripe payments, it leans on Stripe's own best practices: which API to pick, how to handle subscriptions and tax, where to keep your secret keys."
     },
     "verify": {
       "fr": "Demandez à votre assistant quels skills il connaît : stripe-best-practices doit figurer dans sa réponse.",
@@ -201,6 +201,10 @@
         "label": "Stripe : index des skills",
         "url": "https://docs.stripe.com/.well-known/skills/index.json"
       }
-    ]
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que votre assistant de code relit avant de travailler. Celui-ci vient de Stripe : vous l'ajoutez avec une commande, et l'assistant l'applique quand vous lui demandez de brancher des paiements.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe: you add it with one command, and the assistant applies it when you ask it to wire up payments."
+    }
   }
 }

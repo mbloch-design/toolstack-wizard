@@ -543,7 +543,7 @@ function SkillAdviceSheet({ skill, advice, lang, logo, reportHref, related, serv
         </Chapter>
 
         <Chapter chapter="what" width="wide" title={t("C'est quoi, ce skill ?", "What is this skill?")}
-          lead={t("Un skill, ce sont des instructions empaquetées qui apprennent une procédure à votre assistant. Il la suit au lieu que vous la lui réexpliquiez à chaque fois.", "A skill is a package of instructions that teaches your assistant a procedure. It follows it so you do not have to explain it again each time.")}>
+          lead={say(lang, advice.intro)}>
           <ul className={styles.adviceCards}>
             <li className={styles.adviceCard}>
               <span className={styles.adviceIcon} data-palette="sky" aria-hidden="true"><ShieldCheck /></span>

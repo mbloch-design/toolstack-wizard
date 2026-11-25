@@ -58,21 +58,21 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Quand vous mettez un site en ligne, cette fiche place un aperçu et une confirmation avant le lancement, pour que rien ne parte sans votre regard.",
-      "en": "When you put a site live, this skill places a preview and a confirmation before the launch, so nothing goes out without your eye on it.",
+      "fr": "Une coquille en ligne un vendredi soir, on connaît : ce skill remet une pause avant le bouton. Récapitulatif des changements, puis votre « oui », sinon rien ne part.",
+      "en": "A typo live on a Friday night, we know the feeling: this skill puts a pause back before the button. A recap of the changes, then your yes, or nothing goes out.",
       "source": "https://developers.webflow.com/mcp/reference/skills"
     },
     "what": {
-      "fr": "Montre ce qui a changé depuis la dernière publication, lance des contrôles, puis publie seulement après votre accord.",
-      "en": "Shows what changed since the last publish, runs checks, then publishes only after you agree."
+      "fr": "Quand vous demandez à votre assistant de publier votre site Webflow, il vous montre d'abord ce qui a changé et ne publie qu'après votre accord. Plus de mise en ligne qui part sans relecture.",
+      "en": "When you ask your assistant to publish your Webflow site, it first shows what changed and only publishes once you agree. No more going live without a last look."
     },
     "verify": {
       "fr": "Demandez à votre assistant « Publie mon site » : il doit d'abord montrer les changements et attendre votre accord.",
       "en": "Ask your assistant to publish your site: it should first show the changes and wait for your approval."
     },
     "for": {
-      "fr": "Vous avez déjà publié une coquille en plein milieu de la nuit et vous ne voulez plus recommencer.",
-      "en": "You once published a typo in the middle of the night and do not want to repeat it."
+      "fr": "Vous publiez des modifications de site pour vos clients et voulez les relire avant qu'elles partent.",
+      "en": "You publish site changes for clients and want to review them before they go out."
     },
     "not_for": {
       "fr": "Vous ne demandez jamais un audit du site avec cette fiche : elle ne fait que préparer la publication.",
@@ -84,20 +84,20 @@
     },
     "contains": [
       {
-        "fr": "Lire le plan : ce qui a changé depuis la dernière publication.",
-        "en": "Reading the plan: what changed since the last publish."
+        "fr": "Vous montrer ce qui a changé depuis la dernière mise en ligne.",
+        "en": "Show you what changed since the last publish."
       },
       {
-        "fr": "Lancer les contrôles avant la mise en ligne.",
-        "en": "Running the checks before going live."
+        "fr": "Lancer des contrôles avant la mise en ligne.",
+        "en": "Run checks before going live."
       },
       {
-        "fr": "Attendre une confirmation explicite avant de publier.",
-        "en": "Waiting for an explicit confirmation before publishing."
+        "fr": "Attendre votre confirmation explicite avant de publier.",
+        "en": "Wait for your explicit confirmation before publishing."
       },
       {
-        "fr": "Ne pas toucher à votre configuration MCP.",
-        "en": "Leaving your MCP setup alone."
+        "fr": "Laisser votre configuration MCP telle quelle.",
+        "en": "Leave your MCP configuration as it is."
       }
     ],
     "limits": [
@@ -191,6 +191,10 @@
         "label": "Dépôt GitHub de Webflow",
         "url": "https://github.com/webflow/webflow-skills"
       }
-    ]
+    ],
+    "intro": {
+      "fr": "Un skill, c'est une marche à suivre que votre assistant applique à votre place. Celui-ci en a une pour publier : il vous montre les changements, lance des contrôles, puis attend votre accord. Il s'ajoute avec une commande, dans un outil de code.",
+      "en": "A skill is a procedure your assistant follows for you. This one covers publishing: it shows the changes, runs checks, then waits for your agreement. You add it with one command, in a coding tool."
+    }
   }
 }

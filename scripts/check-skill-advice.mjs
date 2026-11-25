@@ -19,7 +19,7 @@ for (const [slug, a] of Object.entries(drafts)) {
   const open = a.verdict.fr.split(/\s+/).slice(0, 2).join(" ").toLowerCase();
   if (openings.has(open)) errors.push(`${slug} : verdict ouvert comme ${openings.get(open)} (« ${open} »)`); else openings.set(open, slug);
   const bad = (msg) => errors.push(`${slug} : ${msg}`);
-  const texts = [["verdict", a.verdict], ["what", a.what], ["verify", a.verify], ["for", a.for], ["not_for", a.not_for],
+  const texts = [["verdict", a.verdict], ["what", a.what], ["intro", a.intro], ["verify", a.verify], ["for", a.for], ["not_for", a.not_for],
     ...a.contains.map((x, i) => [`contains[${i}]`, x]), ...a.limits.map((x, i) => [`limits[${i}]`, x]),
     ...a.pitfalls.flatMap((x, i) => [[`pitfalls[${i}].title`, x.title], [`pitfalls[${i}]`, x], [`pitfalls[${i}].workaround`, x.workaround]]), ...a.situations.flatMap((x, i) => [[`situations[${i}].title`, x.title], [`situations[${i}].gain`, x.gain], [`situations[${i}].ask`, x.ask]]),
     ...a.tips.flatMap((x, i) => [[`tips[${i}].title`, x.title], [`tips[${i}]`, x]])];
@@ -39,6 +39,8 @@ for (const [slug, a] of Object.entries(drafts)) {
       if (words(x.gain[lang]) > 8) bad(`situations[${i}].gain.${lang} : 8 mots au plus`);
       if (x.ask[lang].length > 160) bad(`situations[${i}].ask.${lang} : 160 signes au plus`);
     });
+    if (a.intro[lang].length > 300 || sentences(a.intro[lang]) > 3) bad(`intro.${lang} : 3 phrases et 300 signes au plus`);
+    if (/marqu[ée]e|la demande le justifie|déclench|trigger|contexte/i.test(a.what[lang] + a.verdict[lang] + a.intro[lang])) bad(`en-tête ${lang} : jargon (marquée, déclencher, contexte, « la demande le justifie »)`);
     if (a.what[lang].length > 240 || sentences(a.what[lang]) > 2) bad(`what.${lang} : 2 phrases et 240 signes au plus`);
     if (/passez votre tour|skip it\b/i.test(a.verdict[lang]) || /^(utile si|useful if)/i.test(a.verdict[lang])) bad(`verdict.${lang} : tournure interdite (moule « Utile si / passez votre tour »)`);
     a.contains.forEach((x, i) => { if (x[lang].length > 150) bad(`contains[${i}].${lang} : 150 signes au plus`); });
