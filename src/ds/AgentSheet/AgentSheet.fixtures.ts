@@ -31,4 +31,6 @@ export const skillStates = {
   figmaUse: skill("figma-use"),
   /** Nothing to install: a page in the workspace. */
   notionSkills: skill("notion-skills"),
+  /** R4 (26/11/2026): a complete skill sheet, with its ToolTrim analysis and its SKILL.md. */
+  wordSkill: skill("docx"),
 };

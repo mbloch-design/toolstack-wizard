@@ -219,7 +219,9 @@ const SKILL_KEYS = new Set(["slug", "name", "publisher", "official", "host_tool"
   // R4 (25/11/2026): the lighter freelancer's advice, a verdict, one or two situations, two or three tips.
   "advice", "audience",
   // R4 v3 (26/11/2026): the five decision cues.
-  "provenance", "works_with", "setup_minutes", "risk", "checked_on"]);
+  "provenance", "works_with", "setup_minutes", "risk", "checked_on",
+  // The complete sheet (26/11/2026): ToolTrim's script analysis, signs of life, where it installs, the SKILL.md we may show.
+  "analysis", "vitality", "install_where", "skill_md"]);
 const isPair = (value) => value && isText(value.fr) && isText(value.en);
 
 function validateInstall(rows, at, errors) {
@@ -330,6 +332,18 @@ export function validateSkillSheet(skill, { catalogSlugs, serverSlugs } = {}) {
   if ("setup_minutes" in (skill || {}) && !(Number.isInteger(skill.setup_minutes) && skill.setup_minutes >= 1 && skill.setup_minutes <= 30)) errors.push(`${at} : setup_minutes, entier de 1 à 30`);
   if ("risk" in (skill || {}) && (!["read_only", "runs_code", "network"].includes(skill.risk?.level) || !isPair(skill.risk))) errors.push(`${at} : risk (level read_only, runs_code ou network, phrase fr/en)`);
   if ("checked_on" in (skill || {}) && !DATE.test(skill.checked_on || "")) errors.push(`${at} : checked_on, date`);
+  if ("analysis" in (skill || {})) {
+    const a = skill.analysis, names = (x) => Array.isArray(x) && x.every(isText);
+    if (!DATE.test(a?.checked_on || "") || !names(a?.scripts) || !names(a?.packages) || !names(a?.network) || !isText(a?.license?.id) || typeof a?.license?.redistribute !== "boolean") errors.push(`${at} : analysis (checked_on, scripts, packages, network, license {id, redistribute})`);
+  }
+  if ("vitality" in (skill || {}) && !(Number.isInteger(skill.vitality?.stars) && skill.vitality.stars >= 0 && DATE.test(skill.vitality?.last_update || "") && DATE.test(skill.vitality?.read_on || ""))) errors.push(`${at} : vitality (stars, last_update, read_on)`);
+  if ("install_where" in (skill || {}) && !isPair(skill.install_where)) errors.push(`${at} : install_where fr/en`);
+  // The SKILL.md is shown and copied only when the licence lets anyone redistribute it.
+  if ("skill_md" in (skill || {})) {
+    const m = skill.skill_md;
+    if (!/^\/skill-files\/[\w-]+\/SKILL\.md$/.test(m?.path || "") || !isUrl(m?.source) || !isText(m?.license)) errors.push(`${at} : skill_md (path, source, license)`);
+    if (skill.analysis?.license?.redistribute !== true) errors.push(`${at} : skill_md sans licence qui permet la redistribution`);
+  }
   if (skill?.provenance === "community" && !("risk" in skill)) errors.push(`${at} : un skill communautaire dit son risque`);
   if ("status" in (skill || {}) && !AGENT_VOCAB.status.includes(skill.status)) errors.push(`${at} : status hors vocabulaire`);
   if (!DATE.test(skill?.verified_on || "")) errors.push(`${at} : verified_on requis`);

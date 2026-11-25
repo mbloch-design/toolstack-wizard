@@ -146,6 +146,12 @@ export interface SkillSheet {
   /** R4 v3: the five decision cues. */
   provenance?: "official" | "vendor" | "community"; works_with?: ("claude_web" | "chatgpt" | "code_tool")[]; setup_minutes?: number;
   risk?: Pair & { level: "read_only" | "runs_code" | "network" }; checked_on?: string;
+  /** « Analyse ToolTrim »: found by a script in the SKILL.md, never a guarantee. */
+  analysis?: { checked_on: string; scripts: string[]; runs?: string[]; packages: string[]; network: string[]; license: { id: string; redistribute: boolean } };
+  vitality?: { stars: number; last_update: string; read_on: string };
+  install_where?: Pair;
+  /** The SKILL.md we serve (only under a licence that allows it), and where it comes from. */
+  skill_md?: { path: string; source: string; license: string; lines: number };
 }
 
 /** A skill's name for people: its readable name when it has one, else its own. */

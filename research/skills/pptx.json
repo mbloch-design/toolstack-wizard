@@ -247,5 +247,49 @@
     "level": "runs_code",
     "fr": "Il fait tourner du code pour fabriquer le fichier : relisez le résultat avant de l'envoyer.",
     "en": "It runs code to build the file: reread the result before sending it."
+  },
+  "analysis": {
+    "checked_on": "2026-11-26",
+    "scripts": [
+      "scripts/add_slide.py",
+      "scripts/apply_theme.js",
+      "scripts/clean.py",
+      "scripts/office/soffice.py",
+      "scripts/office/validate.py",
+      "scripts/slide_text.py",
+      "scripts/thumbnail.py"
+    ],
+    "runs": [
+      "pdftoppm",
+      "python",
+      "python3"
+    ],
+    "packages": [
+      "pptxgenjs",
+      "react",
+      "react-dom",
+      "react-icons",
+      "sharp"
+    ],
+    "network": [],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    }
+  },
+  "vitality": {
+    "stars": 200311,
+    "last_update": "2026-11-16",
+    "read_on": "2026-11-26"
+  },
+  "skill_md": {
+    "path": "/skill-files/pptx/SKILL.md",
+    "source": "https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 272
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : pour vous (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
+    "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: for you (~/.claude/skills/) or for a single project (.claude/skills/)."
   }
 }

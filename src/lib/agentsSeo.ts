@@ -37,15 +37,15 @@ const firstFit = (candidates: string[]) => {
 type IndexData = { servers: Pick<McpSheet, "slug" | "name" | "host_tool" | "host_name">[]; skills: Pick<SkillSheet, "slug" | "name" | "display_name">[] };
 
 const INDEX_TITLES: Record<AgentsView, (n: number) => Pair> = {
-  all: () => ({ fr: "Outils pour l'IA : serveurs MCP et skills officiels", en: "Tools for AI: official MCP servers and skills" }),
+  all: () => ({ fr: "Outils pour l'IA : brancher vos outils ou ajouter des skills", en: "Tools for AI: plug in your tools or add skills" }),
   mcp: (n) => ({ fr: `Serveurs MCP officiels : ${n} outils comparés`, en: `Official MCP servers: ${n} tools compared` }),
   skills: () => ({ fr: "Les skills, en clair : par besoin ou par outil", en: "Skills, plainly: by need or by tool" }),
   "skills-all": () => ({ fr: "Skills officiels des éditeurs pour agents IA", en: "Official vendor skills for AI agents" }),
 };
 const INDEX_DESCRIPTIONS: Record<AgentsView, (n: number) => Pair> = {
   all: () => ({
-    fr: "Les outils qui se branchent officiellement à Claude, ChatGPT ou Gemini : ce que l'assistant peut y lire, modifier ou payer, et comment le brancher.",
-    en: "The tools that officially plug into Claude, ChatGPT or Gemini: what the assistant can read, change or pay in them, and how to plug each one in.",
+    fr: "Deux façons d'aider votre assistant IA : le brancher à vos outils avec un serveur MCP, ou lui ajouter des skills qui lui apprennent une méthode.",
+    en: "Two ways to help your AI assistant: plug it into your tools with an MCP server, or add skills that teach it a method.",
   }),
   mcp: (n) => ({
     fr: `${n} serveurs MCP officiels comparés : lecture, écriture, suppression, paiement, forfait requis et assistants compatibles, vérifiés chez l'éditeur.`,

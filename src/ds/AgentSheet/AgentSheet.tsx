@@ -549,6 +549,7 @@ function SkillAdviceSheet({ skill, advice, lang, logo, reportHref, related, serv
               <span className={styles.adviceIcon} data-palette="sky" aria-hidden="true"><ShieldCheck /></span>
               <p className={styles.adviceTitle}>{t("D'où il vient", "Where it comes from")}</p>
               <p className={styles.text}>{t(`Publié par ${skill.publisher}, éditeur officiel, vérifié le ${longDate(skill.verified_on, lang)}.`, `Published by ${skill.publisher}, the official vendor, checked on ${longDate(skill.verified_on, lang)}.`)}</p>
+              {skill.vitality && <p className={styles.text}>{t(`${skill.vitality.stars.toLocaleString("fr-FR")} étoiles sur GitHub, dernière mise à jour le ${longDate(skill.vitality.last_update, lang)}.`, `${skill.vitality.stars.toLocaleString("en-US")} stars on GitHub, last updated on ${longDate(skill.vitality.last_update, lang)}.`)}</p>}
               <a className={styles.cardSource} href={advice.origin.url} target="_blank" rel="noopener noreferrer">{advice.origin.label}<ArrowUpRight aria-hidden="true" /></a>
             </li>
             <li className={styles.adviceCard}>
@@ -571,6 +572,20 @@ function SkillAdviceSheet({ skill, advice, lang, logo, reportHref, related, serv
           lead={!skill.install.length ? t("Rien à installer : il vient avec le branchement.", "Nothing to install: it comes with the connection.") : everyone ? t(`Quelques réglages, d'après l'éditeur : ${named.join(", ")}.`, `A few settings, per the vendor: ${named.join(", ")}.`) : t(`Un outil de code, une commande : ${named.join(", ")}, d'après l'éditeur.`, `A coding tool, one command: ${named.join(", ")}, per the vendor.`)}>
           <SkillPlug skill={skill} advice={advice} lang={lang} serverLink={serverLink} serverName={serverName} />
         </Chapter>
+
+        {skill.skill_md && (
+          <Chapter chapter="get" width="wide" title={t("Récupérer le skill", "Get the skill")}
+            lead={t("Le skill est un dossier ; son fichier principal, SKILL.md, se copie ici.", "A skill is a folder; its main file, SKILL.md, can be copied here.")}>
+            <SkillGet skill={skill} lang={lang} />
+          </Chapter>
+        )}
+
+        {skill.analysis && (
+          <Chapter chapter="analysis" width="wide" title={t("Analyse ToolTrim", "ToolTrim's analysis")}
+            lead={t("Ce que le skill demande de faire tourner, d'installer ou de joindre sur internet, relevé par un script dans son SKILL.md.", "What the skill asks to run, install or reach on the internet, found by a script in its SKILL.md.")}>
+            <SkillAnalysis skill={skill} lang={lang} />
+          </Chapter>
+        )}
 
         <Chapter chapter="ask" width="wide" title={t("Ce que ça change pour vous", "What changes for you")}
           lead={t("Des situations de tous les jours, et ce qu'il suffit d'écrire à votre assistant.", "Everyday situations, and what to write to your assistant.")}>
@@ -668,6 +683,57 @@ export function SkillCues({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
   );
 }
 
+/** « Récupérer le skill »: copy the SKILL.md (fetched when asked), the source, the licence; the whole folder when it runs scripts. */
+function SkillGet({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  const md = skill.skill_md!;
+  const [state, setState] = useState<"idle" | "copied" | "failed">("idle");
+  const [text, setText] = useState<string | undefined>();
+  const [open, setOpen] = useState(false);
+  const load = async () => {
+    if (text !== undefined) return text;
+    const response = await fetch(md.path);
+    if (!response.ok) throw new Error("skill_md");
+    const body = await response.text();
+    setText(body);
+    return body;
+  };
+  const copy = () => { void load().then((body) => navigator.clipboard?.writeText(body)).then(() => { setState("copied"); window.setTimeout(() => setState("idle"), 2000); }).catch(() => setState("failed")); };
+  const toggle = () => { setOpen((value) => !value); if (!open) void load().catch(() => setState("failed")); };
+  return (
+    <div className={styles.plugPanel}>
+      <p className={styles.reading}>{t(`Sous licence ${md.license} : vous pouvez le copier et le partager en gardant la licence d'origine.`, `Under the ${md.license} licence: you may copy and share it, keeping the original licence.`)}</p>
+      <div className={styles.actions}>
+        <Button variant="primary" icon={state === "copied" ? <Check /> : <Copy />} onClick={copy}>{state === "copied" ? t("Copié", "Copied") : t("Copier le SKILL.md", "Copy the SKILL.md")}</Button>
+        <a className={linkClass()} href={md.source} target="_blank" rel="noopener noreferrer">{t("Voir la source sur GitHub", "See the source on GitHub")}<ArrowUpRight aria-hidden="true" /></a>
+      </div>
+      {state === "failed" && <p className={styles.meta}>{t("Le fichier n'a pas pu être chargé : ouvrez la source.", "The file could not be loaded: open the source.")}</p>}
+      <p className={styles.meta}>{skill.analysis?.scripts.length ? t("Il appelle ses propres scripts : pour l'utiliser dans un outil de code, récupérez le dossier entier du skill depuis le dépôt, pas seulement le SKILL.md.", "It calls its own scripts: to use it in a coding tool, get the skill's whole folder from the repository, not only the SKILL.md.") : ""}</p>
+      <div><TextButton tone="quiet" onClick={toggle}>{open ? t("Masquer le contenu du skill", "Hide the skill's content") : t("Voir le contenu du skill", "See the skill's content")}</TextButton></div>
+      {open && <pre className={styles.skillMd} tabIndex={0} aria-label={t("Contenu du SKILL.md", "SKILL.md content")}>{text ?? t("Chargement…", "Loading…")}</pre>}
+    </div>
+  );
+}
+
+/** « Analyse ToolTrim »: four findings in plain words and the method, never a guarantee. */
+function SkillAnalysis({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  const a = skill.analysis!;
+  const list = (items: string[], max = 4) => items.slice(0, max).join(", ") + (items.length > max ? "…" : "");
+  const rows = [
+    { id: "scripts", label: t("Scripts", "Scripts"), value: a.scripts.length ? t(`Oui : il fait appel à ${a.scripts.length} scripts (${list(a.scripts.map((s) => s.replace(/^scripts\//, "")), 3)}).`, `Yes: it calls ${a.scripts.length} scripts (${list(a.scripts.map((s) => s.replace(/^scripts\//, "")), 3)}).`) : t("Aucun script repéré.", "No script found.") },
+    { id: "packages", label: t("Paquets", "Packages"), value: a.packages.length ? t(`Il cite des paquets à installer : ${list(a.packages)}.`, `It mentions packages to install: ${list(a.packages)}.`) : t("Aucun paquet à installer repéré.", "No package to install found.") },
+    { id: "network", label: t("Internet", "Internet"), value: a.network.length ? t(`Il contient des appels réseau (${list(a.network)}).`, `It contains network calls (${list(a.network)}).`) : t("Aucun appel réseau repéré dans le SKILL.md.", "No network call found in the SKILL.md.") },
+    { id: "license", label: t("Licence", "Licence"), value: a.license.redistribute ? t(`${a.license.id} : copie et partage permis.`, `${a.license.id}: copying and sharing allowed.`) : t(`${a.license.id} : pas de redistribution assurée.`, `${a.license.id}: redistribution not assured.`) },
+  ];
+  return <>
+    <dl className={styles.cues}>
+      {rows.map((row) => <div key={row.id} className={styles.cue}><dt className={styles.cueLabel}>{row.label}</dt><dd className={styles.cueValue}>{row.value}</dd></div>)}
+    </dl>
+    <p className={styles.meta}>{t(`Analyse du ${longDate(a.checked_on, lang)}. Un script cherche des commandes et des mots dans le SKILL.md : c'est un repérage, pas une garantie. Il ne voit pas ce que contiennent les scripts eux-mêmes.`, `Analysis of ${longDate(a.checked_on, lang)}. A script searches the SKILL.md for commands and words: it is a scan, not a guarantee. It does not see what the scripts themselves contain.`)}</p>
+  </>;
+}
+
 /** « Comment l'avoir »: what it takes first, then numbered steps per assistant (tabs), the last one to check it is active. */
 export function SkillPlug({ skill, advice, lang, serverLink, serverName }: { skill: SkillSheet; advice: NonNullable<SkillSheet["advice"]>; lang: Lang; serverLink?: (className: string, content: ReactNode) => ReactNode; serverName?: string }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
@@ -681,6 +747,7 @@ export function SkillPlug({ skill, advice, lang, serverLink, serverName }: { ski
     {skill.requires && (
       <div className={styles.view}><p className={styles.reading}><span className={styles.strong}>{t("Avant de commencer : ", "Before you start: ")}</span>{lower(say(lang, skill.requires))}</p></div>
     )}
+    {skill.install_where && <p className={styles.reading}><span className={styles.strong}>{t("Où il s'installe : ", "Where it installs: ")}</span>{say(lang, skill.install_where)}</p>}
     {skill.install.length > 0 && clients.length > 0 && (
       <Tabs label={t("Où utilisez-vous l'IA ?", "Where do you use AI?")} value={current ?? clients[0]} onChange={setCurrent} panelId={panelId}
         tabs={clients.map((client) => ({ value: client, label: clientLabel(client, lang), icon: <ClientMark client={client} size={20} /> }))} />

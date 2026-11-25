@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect } from "storybook/test";
-import { SkillKitView, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
+import { AgentsForkView, SkillKitView, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import kitsData from "@/data/agents/kits.json";
@@ -24,6 +24,15 @@ const KITS = kitsData.kits as unknown as GuideKit[];
 const HOWTO = guides.howto as unknown as HowToTable;
 const link: GuideLink = (to, className, content) => <a href={`/fr${to}`} className={className}>{content}</a>;
 const chapters = (root: HTMLElement) => [...root.querySelectorAll<HTMLElement>("[data-chapter]")].map((el) => el.dataset.chapter);
+
+/** « Outils pour l'IA »: a short fork between plugging in tools and adding skills, no mixed cards. */
+export const Fork: Story = {
+  render: (_args, context) => <AgentsForkView lang={context.globals.lang} link={link} />,
+  play: async ({ canvasElement }) => {
+    await expect(chapters(canvasElement)).toEqual(["head", "fork"]);
+    await expect(canvasElement.querySelectorAll("[data-chapter=fork] li")).toHaveLength(2);
+  },
+};
 
 /** « Les skills, en clair »: what a skill is with a before and after, how to add one, where to start, by need, by tool. */
 export const Entry: Story = {

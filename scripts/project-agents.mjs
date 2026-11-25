@@ -43,6 +43,7 @@ const errors = [
   ...validateSkillGuides(guidesTable, skills),
   ...validateSkillKits(kitsTable, skills),
 ];
+for (const skill of skills) if (skill.skill_md && !fs.existsSync(path.join(ROOT, "public", skill.skill_md.path))) errors.push(`${skill.slug} : skill_md absent de public/`);
 for (const server of servers) for (const skill of skills.filter((k) => k.server === server.slug)) {
   if (!(server.skills ?? []).includes(skill.slug)) errors.push(`${server.slug} : ne liste pas son skill ${skill.slug}`);
 }

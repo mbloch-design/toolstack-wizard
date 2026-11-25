@@ -303,6 +303,18 @@ export const CopierDepuisLEtape: Story = {
   },
 };
 
+/** R4 (26/11/2026): the complete sheet of a skill with its analysis: where to get the SKILL.md, ToolTrim's script analysis, the five cues. */
+export const SkillComplete: Story = {
+  render: (_args, context) => <SkillSheetView skill={skillStates.wordSkill} lang={context.globals.lang} reportHref={REPORT} />,
+  play: async ({ canvas, canvasElement, globals }) => {
+    const fr = globals.lang !== "en";
+    await expect(chapters(canvasElement)).toEqual(["head", "what", "plug", "get", "analysis", "ask", "contains", "advice", "view", "annex"]);
+    await expect(canvas.getByRole("heading", { level: 2, name: fr ? /Analyse ToolTrim/ : /ToolTrim's analysis/ })).toBeVisible();
+    await expect(canvas.getByRole("button", { name: fr ? /Copier le SKILL.md/ : /Copy the SKILL.md/ })).toBeVisible();
+    await expect(canvasElement.querySelectorAll("[data-skill-cues] > div")).toHaveLength(5);
+  },
+};
+
 /** R4 (25/11/2026): a skill with the full sheet (what it is, where from, how to have it, situations, contents, tips and pitfalls, our view). */
 export const SkillWithAdvice: Story = {
   render: (_args, context) => <SkillSheetView skill={skillStates.notionSkills} lang={context.globals.lang} reportHref={REPORT} />,

@@ -5,7 +5,7 @@ import { useLang } from "@/hooks/useLang";
 import Breadcrumb from "@/components/Breadcrumb";
 import Page from "@/ds/Page/Page";
 import NotFound from "@/pages/NotFound";
-import { SkillKitView, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideKit, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
+import { AgentsForkView, SkillKitView, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideKit, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
 import { applyAgentsSeo, cleanupSeo } from "@/lib/seo";
 import { AGENTS_JSONLD_ID, AGENT_SHEET_JSONLD_ID, agentsIndexSeo, agentsTrail, skillGuideSeo, type AgentsSeo } from "@/lib/agentsSeo";
 import type { Lang, SkillSheet } from "@/lib/agents";
@@ -39,9 +39,21 @@ function useGuide() {
   return { lang, prefix, t, link, trail };
 }
 
+export const AgentsForkPage = () => {
+  const { lang, link, trail } = useGuide();
+  const seo = agentsIndexSeo("all", lang, { servers: catalog.servers as never, skills: SKILLS });
+  useGuideSeo(seo, AGENTS_JSONLD_ID, lang);
+  return (
+    <Page>
+      <Breadcrumb includeSchema={false} items={trail(agentsTrail(lang, "all"))} />
+      <AgentsForkView lang={lang} link={link} />
+    </Page>
+  );
+};
+
 export const SkillsEntryPage = () => {
   const { lang, link, trail } = useGuide();
-  const seo = agentsIndexSeo("skills", lang, { servers: [], skills: SKILLS });
+  const seo = agentsIndexSeo("skills", lang, { servers: catalog.servers as never, skills: SKILLS });
   useGuideSeo(seo, AGENTS_JSONLD_ID, lang);
   const counts = new Map<string, number>();
   for (const skill of SKILLS) counts.set(skill.publisher, (counts.get(skill.publisher) ?? 0) + 1);

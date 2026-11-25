@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from "react";
-import { ArrowUpRight, Code2, FileText, Palette, PenLine, Database, UserRound } from "@/lib/icons";
+import { ArrowUpRight, Code2, FileText, Palette, PenLine, Database, Plug, UserRound } from "@/lib/icons";
 import { say, skillTitle, typo, type Lang, type Pair, type SkillSheet } from "@/lib/agents";
 import { ClientMark, CopyBlock, Sources, SkillBrief, SkillCues, SkillPlug, pageTitles, skillCues } from "../AgentSheet/AgentSheet";
 import { CLIENTS, clientLabel, type ClientId } from "@/lib/agentClients";
@@ -59,6 +59,33 @@ function HowToAdd({ howto, lang }: { howto: HowToTable; lang: Lang }) {
       <p className={styles.meta}><a className={linkClass()} href={how.source} target="_blank" rel="noopener noreferrer">{t(`La page de ${CLIENTS[current].name.fr}`, `${CLIENTS[current].name.en}'s page`)}<ArrowUpRight aria-hidden="true" /></a></p>
     </div>
   </>;
+}
+
+/** « Outils pour l'IA »: a short fork, not a mixed shelf. The AI acts in your tools (MCP), or does a task better (skills). */
+export function AgentsForkView({ lang, link }: { lang: Lang; link: GuideLink }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  return (
+    <div className={styles.sheet} data-agent-sheet="fork">
+      <Chapters>
+        <Chapter chapter="head" as="header">
+          <h1 className={styles.title}>{t("Outils pour l'IA", "Tools for AI")}</h1>
+          <p className={styles.lead}>{t("Deux choses différentes pour aider votre assistant IA. Dites ce que vous voulez qu'il fasse, et suivez le bon chemin.", "Two different things to help your AI assistant. Say what you want it to do, and follow the right path.")}</p>
+        </Chapter>
+        <Chapter chapter="fork" width="wide">
+          <ul className={styles.adviceCards}>
+            <GuideCard icon={<Plug />} palette="sky" title={t("Brancher vos outils", "Plug in your tools")}
+              action={link("/mcp", linkClass(), <>{t("Voir les serveurs MCP", "See the MCP servers")}<LinkArrow shown /></>)}>
+              {t("Votre IA doit agir dans vos outils : lire vos pages Notion, voir vos factures. Un serveur MCP l'y branche, et vous voyez ce qu'elle pourra toucher.", "Your AI has to act in your tools: read your Notion pages, see your invoices. An MCP server plugs it in, and you see what it will be able to touch.")}
+            </GuideCard>
+            <GuideCard icon={<FileText />} palette="mint" title={t("Ajouter des skills", "Add skills")}
+              action={link("/skills", linkClass(), <>{t("Voir les skills", "See the skills")}<LinkArrow shown /></>)}>
+              {t("Votre IA doit mieux faire une tâche : un devis, un compte rendu. Un skill lui apprend la méthode, sans toucher à vos comptes.", "Your AI has to do a task better: a quote, a report. A skill teaches it the method, without touching your accounts.")}
+            </GuideCard>
+          </ul>
+        </Chapter>
+      </Chapters>
+    </div>
+  );
 }
 
 export function SkillsEntryView({ lang, howto, needs, kits, publishers, link, allHref }: {
