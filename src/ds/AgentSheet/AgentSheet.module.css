@@ -801,7 +801,7 @@
 }
 
 /* On a phone the three markers stack, no dangling dot at a line's end. */
-@media (max-width: 640px) {
+@media (width <= 640px) {
   .facts {
     flex-direction: column;
   }
