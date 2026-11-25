@@ -1,9 +1,10 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect } from "storybook/test";
-import { AgentsForkView, SkillKitView, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
+import { AgentsForkView, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import kitsData from "@/data/agents/kits.json";
+import skillsIndex from "@/data/agents/skills_index.json";
 import type { SkillSheet } from "@/lib/agents";
 
 // R4 (26/11/2026): the skills section's guides on the sheets' chapters and cards: the entry page, a need, a vendor's guide.
@@ -24,6 +25,28 @@ const KITS = kitsData.kits as unknown as GuideKit[];
 const HOWTO = guides.howto as unknown as HowToTable;
 const link: GuideLink = (to, className, content) => <a href={`/fr${to}`} className={className}>{content}</a>;
 const chapters = (root: HTMLElement) => [...root.querySelectorAll<HTMLElement>("[data-chapter]")].map((el) => el.dataset.chapter);
+
+/** The hub on the directories' home: search and tasks to try, install from the computer, security first, new to skills, by category, share one. */
+export const Hub: Story = {
+  render: (_args, context) => <SkillsHubView lang={context.globals.lang} total={6} checkedOn="2026-11-26" analyzed={3} link={link} onSearch={() => undefined}
+    command="npx skills add anthropics/skills --skill docx -a claude-code" shareHref="/fr/contact"
+    categories={(guides.categories as unknown as { id: string; title: { fr: string; en: string }; lead: { fr: string; en: string } }[]).map((cat) => ({ ...cat, count: 3 }))} />,
+  play: async ({ canvas, canvasElement, globals }) => {
+    await expect(chapters(canvasElement)).toEqual(["head", "install", "security", "new", "categories", "share"]);
+    await expect(canvas.getByRole("heading", { level: 1, name: globals.lang === "en" ? "Skills" : "Les skills" })).toBeVisible();
+    await expect(canvas.getByRole("search")).toBeVisible();
+  },
+};
+
+/** The list on the directories' category page: filters on the left, cards with the grade and « Pour : ». */
+export const List: Story = {
+  render: (_args, context) => <SkillsListView lang={context.globals.lang} skills={skillsIndex as unknown as ListSkill[]} categories={guides.categories as unknown as ListCategory[]}
+    params={new URLSearchParams("category=documents")} setParam={() => undefined} clear={() => undefined} link={link} />,
+  play: async ({ canvasElement }) => {
+    await expect(canvasElement.querySelectorAll("li[class*=resultCard]").length).toBeGreaterThan(0);
+    await expect(canvasElement.querySelectorAll("[class*=gradeLetter]").length).toBeGreaterThan(0);
+  },
+};
 
 /** « Outils pour l'IA »: a short fork between plugging in tools and adding skills, no mixed cards. */
 export const Fork: Story = {

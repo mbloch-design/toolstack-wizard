@@ -1,17 +1,18 @@
 import { useEffect } from "react";
-import { useParams } from "react-router-dom";
+import { useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { Link } from "@/lib/routerLinks";
 import { useLang } from "@/hooks/useLang";
 import Breadcrumb from "@/components/Breadcrumb";
 import Page from "@/ds/Page/Page";
 import NotFound from "@/pages/NotFound";
-import { AgentsForkView, SkillKitView, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideKit, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
+import { AgentsForkView, SkillKitView, SkillNeedView, SkillVendorView, SkillsEntryView, SkillsHubView, SkillsListView, type HubCategory, type ListCategory, type ListSkill, type GuideKit, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
 import { applyAgentsSeo, cleanupSeo } from "@/lib/seo";
-import { AGENTS_JSONLD_ID, AGENT_SHEET_JSONLD_ID, agentsIndexSeo, agentsTrail, skillGuideSeo, type AgentsSeo } from "@/lib/agentsSeo";
+import { AGENTS_JSONLD_ID, AGENT_SHEET_JSONLD_ID, agentsIndexSeo, agentsTrail, skillGuideSeo, skillStartSeo, type AgentsSeo } from "@/lib/agentsSeo";
 import type { Lang, SkillSheet } from "@/lib/agents";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import kitsData from "@/data/agents/kits.json";
+import skillsIndex from "@/data/agents/skills_index.json";
 
 /*
  * The skills section's guides (R4, 26/11/2026): the entry page « Les skills, en clair » (/skills), a need
@@ -20,6 +21,8 @@ import kitsData from "@/data/agents/kits.json";
 const SKILLS = catalog.skills as unknown as SkillSheet[];
 const NEEDS = guides.needs as unknown as GuideNeed[];
 const VENDORS = guides.vendors as unknown as GuideVendor[];
+const CATEGORIES = guides.categories as unknown as (ListCategory & { lead: HubCategory["lead"] })[];
+const INDEX = skillsIndex as unknown as ListSkill[];
 const KITS = kitsData.kits as unknown as GuideKit[];
 const HOWTO = guides.howto as unknown as HowToTable;
 
@@ -51,9 +54,44 @@ export const AgentsForkPage = () => {
   );
 };
 
+/** The hub (/skills), on the directories' home. */
+export const SkillsHubPage = () => {
+  const { lang, link, trail, prefix } = useGuide();
+  const navigate = useNavigate();
+  const seo = agentsIndexSeo("skills", lang, { servers: catalog.servers as never, skills: SKILLS });
+  useGuideSeo(seo, AGENTS_JSONLD_ID, lang);
+  const inCategory = (cat: ListCategory, skill: ListSkill) => cat.skills.includes(skill.slug) || (skill.category !== null && cat.legacy.includes(skill.category));
+  const categories: HubCategory[] = CATEGORIES.map((cat) => ({ id: cat.id, title: cat.title, lead: cat.lead, count: INDEX.filter((skill) => inCategory(cat, skill)).length }));
+  const checked = SKILLS.map((skill) => skill.checked_on ?? skill.verified_on).sort().at(-1) ?? "";
+  return (
+    <Page>
+      <Breadcrumb includeSchema={false} items={trail(agentsTrail(lang, "skills"))} />
+      <SkillsHubView lang={lang} total={SKILLS.filter((skill) => skill.advice).length} checkedOn={checked} analyzed={SKILLS.filter((skill) => skill.analysis).length}
+        categories={categories} link={link} onSearch={(q) => navigate(`${prefix}/skills/all${q ? `?q=${encodeURIComponent(q)}` : ""}`)}
+        command="npx skills add anthropics/skills --skill docx -a claude-code" shareHref={`/contact?subject=${encodeURIComponent("Proposer un skill")}`} />
+    </Page>
+  );
+};
+
+/** The list (/skills/all), on the directories' category page; the filters live in the address. */
+export const SkillsListPage = () => {
+  const { lang, link, trail } = useGuide();
+  const [params, setParams] = useSearchParams();
+  const seo = agentsIndexSeo("skills-all", lang, { servers: catalog.servers as never, skills: SKILLS });
+  useGuideSeo(seo, AGENTS_JSONLD_ID, lang);
+  const setParam = (key: string, value: string) => setParams((prev) => { const next = new URLSearchParams(prev); if (value) next.set(key, value); else next.delete(key); return next; }, { replace: true });
+  return (
+    <Page>
+      <Breadcrumb includeSchema={false} items={trail(seo.trail)} />
+      <SkillsListView lang={lang} skills={INDEX} categories={CATEGORIES} params={params} setParam={setParam} clear={() => setParams({}, { replace: true })} link={link} />
+    </Page>
+  );
+};
+
+/** « Les skills, en clair » (/skills/start): what a skill is, how to add one, where to start. */
 export const SkillsEntryPage = () => {
   const { lang, link, trail } = useGuide();
-  const seo = agentsIndexSeo("skills", lang, { servers: catalog.servers as never, skills: SKILLS });
+  const seo = skillStartSeo(lang);
   useGuideSeo(seo, AGENTS_JSONLD_ID, lang);
   const counts = new Map<string, number>();
   for (const skill of SKILLS) counts.set(skill.publisher, (counts.get(skill.publisher) ?? 0) + 1);
@@ -62,7 +100,7 @@ export const SkillsEntryPage = () => {
   const publishers = [...counts].filter(([name]) => name !== "Anthropic").sort((a, b) => b[1] - a[1]).map(([name, count]) => ({ name, count, ...(guided.has(name) ? { id: guided.get(name) } : {}) }));
   return (
     <Page>
-      <Breadcrumb includeSchema={false} items={trail(agentsTrail(lang, "skills"))} />
+      <Breadcrumb includeSchema={false} items={trail(seo.trail)} />
       <SkillsEntryView lang={lang} howto={HOWTO} needs={NEEDS} kits={KITS} publishers={publishers} link={link} allHref="/skills/all" />
     </Page>
   );

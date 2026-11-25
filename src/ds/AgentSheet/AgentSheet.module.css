@@ -971,3 +971,201 @@
     padding-top: var(--tt-gap-head);
   }
 }
+
+/* Underlined tabs (the directories' install block): the choice of assistant, a hairline under the row, the chosen one inked. */
+.underTabs {
+  display: flex;
+  gap: var(--tt-space-6);
+  border-bottom: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.underTab {
+  composes: note from "../atoms.module.css";
+  padding: 0 0 var(--tt-space-3);
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--tt-ink);
+  cursor: pointer;
+}
+
+.underTab[aria-selected="true"] {
+  border-bottom-color: var(--tt-ink);
+  font-weight: var(--tt-w-em);
+}
+
+/* The command field: a dollar sign, the command on one line that scrolls sideways, the copy icon at the right. */
+.command {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: var(--tt-space-3);
+  align-items: center;
+  padding: var(--tt-space-2) var(--tt-space-2) var(--tt-space-2) var(--tt-space-4);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-bg);
+  box-shadow: var(--tt-hairline);
+}
+
+.commandSign {
+  composes: note from "../atoms.module.css";
+}
+
+.commandText {
+  composes: note from "../atoms.module.css";
+  display: block;
+  min-width: 0;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: var(--tt-space-2) 0;
+}
+
+.buttonRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-3);
+}
+
+/* The hub (R4, on the directories' home): a big search bar, the tasks to try as chips, then blocks in a fixed order. */
+.search {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--tt-space-3);
+  max-width: 720px;
+}
+
+.searchField {
+  composes: note from "../atoms.module.css";
+  min-width: 0;
+  padding: var(--tt-space-4) var(--tt-space-5);
+  border: 0;
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+  color: var(--tt-ink);
+  font-size: var(--tt-lead-size);
+}
+
+.chipLink {
+  composes: chip;
+  color: var(--tt-ink);
+  text-decoration: none;
+}
+
+.statRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: var(--tt-gap-group);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stat {
+  display: grid;
+  gap: var(--tt-space-1);
+}
+
+.statNumber {
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-title-section-font);
+}
+
+/* The list (R4, on the directories' category page): filters on the left, the cards on the right. */
+.listCols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-gap-head);
+}
+
+.filters {
+  display: grid;
+  gap: var(--tt-gap-group);
+  align-content: start;
+  min-width: 0;
+}
+
+.filtersBody {
+  display: grid;
+  gap: var(--tt-gap-group);
+}
+
+.filtersBody[data-open="false"] {
+  display: none;
+}
+
+.filterGroup {
+  display: grid;
+  gap: var(--tt-space-2);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.filterLabel {
+  composes: eyebrow from "../atoms.module.css";
+}
+
+.filterChoice {
+  composes: note from "../atoms.module.css";
+  display: flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+}
+
+.filterOpen {
+  display: block;
+}
+
+.results {
+  display: grid;
+  gap: var(--tt-gap-group);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.resultCard {
+  display: grid;
+  gap: var(--tt-space-2);
+  align-content: start;
+  padding: var(--tt-space-6);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+}
+
+.resultHead {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-3);
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.resultText {
+  composes: text from "../atoms.module.css";
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media (width >= 900px) {
+  .listCols {
+    grid-template-columns: 240px minmax(0, 1fr);
+  }
+
+  .filtersBody[data-open="false"] {
+    display: grid;
+  }
+
+  .filterOpen {
+    display: none;
+  }
+}
+
+/* The command stays on one line and scrolls sideways (a global rule on code would wrap it). */
+.command .commandText {
+  white-space: nowrap;
+}

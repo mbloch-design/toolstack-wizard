@@ -453,6 +453,16 @@ export function validateSkillGuides(table, skills) {
   for (const [client, how] of Object.entries(table?.howto ?? {})) {
     if (!isUrl(how?.source) || !Array.isArray(how?.steps) || how.steps.length < 2 || how.steps.length > 5 || !how.steps.every(isPair)) errors.push(`howto ${client} : source https et 2 à 5 étapes fr/en`);
   }
+  // The categories are freelance tasks; a skill belongs to one by name or by its old category.
+  const catIds = new Set();
+  for (const cat of table?.categories ?? []) {
+    const at = `catégorie ${cat?.id ?? "?"}`;
+    if (!/^[a-z-]+$/.test(cat?.id || "") || catIds.has(cat.id)) errors.push(`${at} : id unique requis`);
+    catIds.add(cat?.id);
+    if (!isPair(cat?.title) || !isPair(cat?.lead) || !Array.isArray(cat?.skills) || !Array.isArray(cat?.legacy)) errors.push(`${at} : title, lead fr/en, skills et legacy`);
+    for (const slug of cat?.skills ?? []) if (!bySlug.has(slug)) errors.push(`${at} : skill inconnu (${slug})`);
+  }
+  if (table?.categories && (table.categories.length < 5 || table.categories.length > 10)) errors.push("categories : 5 à 10 attendues");
   for (const vendor of table?.vendors ?? []) {
     const at = `éditeur ${vendor?.id ?? "?"}`;
     if (!isText(vendor?.id) || !isText(vendor?.publisher)) errors.push(`${at} : id et publisher requis`);

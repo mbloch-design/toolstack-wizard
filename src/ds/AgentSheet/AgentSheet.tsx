@@ -552,14 +552,14 @@ function SkillDirectorySheet({ skill, advice, lang, logo, reportHref, siblings, 
         </div>
 
         <aside className={styles.colAside} aria-label={t("Installer et récupérer", "Install and get")}>
-          {skill.install_guide && <SkillInstallCard skill={skill} lang={lang} />}
-          {skill.skill_md && <SkillGetCard skill={skill} lang={lang} pack={pack} />}
+          {skill.install_guide && <SkillInstallPanel skill={skill} lang={lang} />}
+          {pack && <SkillPackCard pack={pack} lang={lang} />}
         </aside>
 
         <div className={styles.colMain}>
           <Chapters>
             {a && (
-              <Chapter chapter="analysis" width="wide" title={t("Analyse ToolTrim", "ToolTrim's analysis")}>
+              <Chapter id="analyse" chapter="analysis" width="wide" title={t("Analyse ToolTrim", "ToolTrim's analysis")}>
                 {skill.risk && <p className={styles.reading}><span className={styles.strong}>{t("Risque : ", "Risk: ")}</span>{say(lang, skill.risk)}</p>}
                 <SkillAnalysis skill={skill} lang={lang} plain />
               </Chapter>
@@ -600,19 +600,27 @@ function SkillDirectorySheet({ skill, advice, lang, logo, reportHref, siblings, 
   );
 }
 
-/** « Installer »: a tab per assistant; for a coding tool, project, everywhere or one try; one line to copy, and where it lands. */
-function SkillInstallCard({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
+/** The install block on the directories' model: underlined tabs, a segmented choice, a command field, a help line, then the buttons. */
+function SkillInstallPanel({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  const [where, setWhere] = useState<"web" | "code">("web");
+  const [where, setWhere] = useState<"code" | "web">("code");
   const [scope, setScope] = useState<"project" | "global" | "once">("project");
+  const [copied, setCopied] = useState<"" | "command" | "md">("");
   const guide = skill.install_guide!;
+  const md = skill.skill_md;
   const mode = guide.code[scope];
+  const flash = (what: "command" | "md") => { setCopied(what); window.setTimeout(() => setCopied(""), 2000); };
+  const copyCommand = () => { void navigator.clipboard?.writeText(mode.command).then(() => flash("command")); };
+  const copyMd = () => { if (md) void fetch(md.path).then((r) => r.text()).then((body) => navigator.clipboard?.writeText(body)).then(() => flash("md")).catch(() => undefined); };
+  const size = (bytes: number) => `${Math.max(1, Math.round(bytes / 1024))} ${lang === "en" ? "KB" : "Ko"}`;
+  const tabs = [{ id: "code" as const, label: "Claude Code" }, { id: "web" as const, label: t("Claude.ai et Desktop", "Claude.ai and Desktop") }];
   return (
     <section className={styles.asideCard} aria-labelledby={`${skill.slug}-install-title`}>
       <h2 id={`${skill.slug}-install-title`} className={styles.adviceTitle}>{t("Installer", "Install")}</h2>
-      <Tabs label={t("Où utilisez-vous l'IA ?", "Where do you use AI?")} value={where} onChange={setWhere} panelId={`${skill.slug}-install`}
-        tabs={[{ value: "web", label: t("Claude.ai et Desktop", "Claude.ai and Desktop"), icon: <ClientMark client="claude" size={20} /> }, { value: "code", label: "Claude Code", icon: <ClientMark client="claude-code" size={20} /> }]} />
-      <div id={`${skill.slug}-install`} role="tabpanel" className={styles.plugPanel}>
+      <div className={styles.underTabs} role="tablist" aria-label={t("Où utilisez-vous l'IA ?", "Where do you use AI?")}>
+        {tabs.map((tab) => <button key={tab.id} type="button" role="tab" id={`${skill.slug}-tab-${tab.id}`} aria-selected={where === tab.id} aria-controls={`${skill.slug}-install`} className={styles.underTab} onClick={() => setWhere(tab.id)}>{tab.label}</button>)}
+      </div>
+      <div id={`${skill.slug}-install`} role="tabpanel" aria-labelledby={`${skill.slug}-tab-${where}`} className={styles.plugPanel}>
         {where === "web" ? (
           <ol className={styles.steps}>
             {guide.claude_web.steps.map((step, index) => (
@@ -623,36 +631,39 @@ function SkillInstallCard({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
           <Tabs label={t("Pour qui ?", "For whom?")} value={scope} onChange={setScope} panelId={`${skill.slug}-scope`}
             tabs={[{ value: "project", label: t("Projet", "Project") }, { value: "global", label: t("Global", "Global") }, { value: "once", label: t("Essai unique", "Try once") }]} />
           <div id={`${skill.slug}-scope`} role="tabpanel" className={styles.plugPanel}>
-            <CopyBlock value={mode.command} type="command" lang={lang} label={t("Copier", "Copy")} />
+            <div className={styles.command}>
+              <span className={styles.commandSign} aria-hidden="true">$</span>
+              <code className={styles.commandText} tabIndex={0} aria-label={t("Commande", "Command")}>{mode.command}</code>
+              <IconButton tone="grey" label={copied === "command" ? t("Copié", "Copied") : t("Copier la commande", "Copy the command")} icon={copied === "command" ? <Check /> : <Copy />} onClick={copyCommand} />
+            </div>
             <p className={styles.meta}>{say(lang, mode.where)}</p>
           </div>
         </>}
       </div>
+      {md && (
+        <>
+          <div className={styles.buttonRow}>
+            <Button variant="secondary" icon={copied === "md" ? <Check /> : <Copy />} onClick={copyMd}>{copied === "md" ? t("Copié", "Copied") : t("Copier le SKILL.md", "Copy the SKILL.md")}</Button>
+            {md.zip && <a {...buttonAttrs("secondary")} href={md.zip.path} download>{t(`Télécharger le ZIP (${size(md.zip.bytes)})`, `Download the ZIP (${size(md.zip.bytes)})`)}</a>}
+          </div>
+          <p className={styles.meta}>{t(`Licence ${md.license} : copie et partage permis. Le ZIP contient le dossier entier, scripts compris ; pour Claude.ai, importez-le puis activez-le dans Customize > Skills.`, `${md.license} licence: copying and sharing allowed. The ZIP holds the whole folder, scripts included; for Claude.ai, import it then turn it on in Customize > Skills.`)}</p>
+        </>
+      )}
     </section>
   );
 }
 
 type SkillPack = { path: string; bytes: number; members: { slug: string; license: string }[] };
 
-/** « Récupérer »: copy the SKILL.md, download the whole folder as a ZIP (licence permitting), and the category's pack. */
-function SkillGetCard({ skill, lang, pack }: { skill: SkillSheet; lang: Lang; pack?: SkillPack }) {
+/** The category's pack: a title, a line, an action. Only when every licence in it allows redistribution (the guard checks). */
+function SkillPackCard({ pack, lang }: { pack: SkillPack; lang: Lang }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  const md = skill.skill_md!;
-  const [copied, setCopied] = useState(false);
-  const copy = () => { void fetch(md.path).then((r) => r.text()).then((body) => navigator.clipboard?.writeText(body)).then(() => { setCopied(true); window.setTimeout(() => setCopied(false), 2000); }).catch(() => undefined); };
-  const size = (bytes: number) => `${Math.max(1, Math.round(bytes / 1024))} ${lang === "en" ? "KB" : "Ko"}`;
+  const size = `${Math.max(1, Math.round(pack.bytes / 1024))} ${lang === "en" ? "KB" : "Ko"}`;
   return (
-    <section className={styles.asideCard} aria-labelledby={`${skill.slug}-get-title`}>
-      <h2 id={`${skill.slug}-get-title`} className={styles.adviceTitle}>{t("Récupérer", "Get it")}</h2>
-      <Button variant="primary" icon={copied ? <Check /> : <Copy />} onClick={copy}>{copied ? t("Copié", "Copied") : t("Copier le SKILL.md", "Copy the SKILL.md")}</Button>
-      {md.zip && <a {...buttonAttrs("secondary")} href={md.zip.path} download>{t(`Télécharger le ZIP (${size(md.zip.bytes)})`, `Download the ZIP (${size(md.zip.bytes)})`)}</a>}
-      <p className={styles.meta}>{t(`Le ZIP contient le dossier entier, scripts compris. Licence ${md.license} : copie et partage permis. Pour Claude.ai, importez-le puis activez-le dans Customize > Skills ; le dossier du skill est à la racine du ZIP, comme Claude le demande.`, `The ZIP holds the whole folder, scripts included. ${md.license} licence: copying and sharing allowed. For Claude.ai, import it then turn it on in Customize > Skills; the skill's folder sits at the root of the ZIP, as Claude asks.`)}</p>
-      {pack && (
-        <>
-          <a {...buttonAttrs("secondary")} href={pack.path} download>{t(`Tous les skills Documents en un ZIP (${size(pack.bytes)})`, `Every Documents skill in one ZIP (${size(pack.bytes)})`)}</a>
-          <p className={styles.meta}>{t(`Contient ${pack.members.map((m) => m.slug).join(", ")}, tous sous licence ouverte. Pour Claude Code : dézippez dans ~/.claude/skills/. Pour Claude.ai, l'aide de Claude ne dit pas si un ZIP peut contenir plusieurs skills : importez un ZIP par skill.`, `Holds ${pack.members.map((m) => m.slug).join(", ")}, all under an open licence. For Claude Code: unzip into ~/.claude/skills/. For Claude.ai, Claude's help does not say whether a ZIP can hold several skills: import one ZIP per skill.`)}</p>
-        </>
-      )}
+    <section className={styles.asideCard} aria-label={t("Pack de la catégorie", "Category pack")}>
+      <h2 className={styles.adviceTitle}>{t("Tous les skills Documents en un pack", "Every Documents skill in one pack")}</h2>
+      <p className={styles.text}>{t(`Un seul ZIP : ${pack.members.map((m) => m.slug).join(", ")}, tous sous licence ouverte. Dans Claude Code, dézippez-le dans ~/.claude/skills/. L'aide de Claude ne dit pas si un ZIP peut contenir plusieurs skills : dans Claude.ai, importez un ZIP par skill.`, `One ZIP: ${pack.members.map((m) => m.slug).join(", ")}, all under an open licence. In Claude Code, unzip it into ~/.claude/skills/. Claude's help does not say whether a ZIP can hold several skills: in Claude.ai, import one ZIP per skill.`)}</p>
+      <a {...buttonAttrs("secondary")} href={pack.path} download>{t(`Télécharger le pack (${size})`, `Download the pack (${size})`)}</a>
     </section>
   );
 }

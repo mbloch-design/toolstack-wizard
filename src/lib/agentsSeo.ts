@@ -21,7 +21,7 @@ const two = (lang: Lang, fr: string, en: string) => (lang === "en" ? en : fr);
 export const AGENTS_LABELS: Record<AgentsView, Pair> = {
   all: { fr: "Outils pour l'IA", en: "Tools for AI" },
   mcp: { fr: "Serveurs MCP officiels", en: "Official MCP servers" },
-  skills: { fr: "Les skills, en clair", en: "Skills, plainly" },
+  skills: { fr: "Les skills", en: "Skills" },
   "skills-all": { fr: "Tous les skills des éditeurs", en: "Every vendor skill" },
 };
 
@@ -39,7 +39,7 @@ type IndexData = { servers: Pick<McpSheet, "slug" | "name" | "host_tool" | "host
 const INDEX_TITLES: Record<AgentsView, (n: number) => Pair> = {
   all: () => ({ fr: "Outils pour l'IA : brancher vos outils ou ajouter des skills", en: "Tools for AI: plug in your tools or add skills" }),
   mcp: (n) => ({ fr: `Serveurs MCP officiels : ${n} outils comparés`, en: `Official MCP servers: ${n} tools compared` }),
-  skills: () => ({ fr: "Les skills, en clair : par besoin ou par outil", en: "Skills, plainly: by need or by tool" }),
+  skills: () => ({ fr: "Les skills : par tâche, avec une note de sécurité", en: "Skills: by task, with a security grade" }),
   "skills-all": () => ({ fr: "Skills officiels des éditeurs pour agents IA", en: "Official vendor skills for AI agents" }),
 };
 const INDEX_DESCRIPTIONS: Record<AgentsView, (n: number) => Pair> = {
@@ -52,8 +52,8 @@ const INDEX_DESCRIPTIONS: Record<AgentsView, (n: number) => Pair> = {
     en: `${n} official MCP servers compared: read, write, delete, pay, required plan and supported assistants, each checked against the vendor's own docs.`,
   }),
   skills: () => ({
-    fr: "Un skill ajoute une compétence à votre assistant IA. Comment en ajouter un, par où commencer, et les skills triés par besoin ou par outil.",
-    en: "A skill adds an ability to your AI assistant. How to add one, where to start, and skills sorted by need or by tool.",
+    fr: "Des skills pour que votre IA fasse mieux vos devis, comptes rendus et présentations : chaque skill est analysé et noté avant d'être mis en avant.",
+    en: "Skills so your AI does your quotes, reports and decks better: each skill is analysed and graded before it is shown.",
   }),
   "skills-all": (n) => ({
     fr: `${n} skills officiels publiés par les éditeurs : des modes d'emploi que Claude Code, Cursor ou Codex suivent pour mieux travailler dans leur outil.`,
@@ -213,6 +213,15 @@ export function skillSeo(skill: SkillInput, lang: Lang): AgentsSeo {
   const trail = agentsTrail(lang, "skills", name);
   const jsonLd = { "@context": "https://schema.org", "@graph": [breadcrumbLd(lang, trail, url)] };
   return { title, description, url, jsonLd, trail };
+}
+
+/** « Les skills, en clair » (/skills/start): what a skill is, how to add one, where to start. */
+export function skillStartSeo(lang: Lang): AgentsSeo {
+  const title = fitBrandedTitle(two(lang, "Les skills, en clair : c'est quoi, comment en ajouter un", "Skills, plainly: what they are, how to add one"));
+  const description = two(lang, "Un skill est une fiche de consignes que votre assistant IA relit avant de travailler. Comment en ajouter un à Claude, ChatGPT ou à un outil de code.", "A skill is a sheet of instructions your AI assistant rereads before it works. How to add one to Claude, ChatGPT or a coding tool.");
+  const url = `${AGENTS_SEO_BASE}/${lang}/skills/start`;
+  const trail = agentsTrail(lang, "skills", two(lang, "En clair", "Plainly"));
+  return { title, description, url, jsonLd: { "@context": "https://schema.org", "@graph": [breadcrumbLd(lang, trail, url)] }, trail };
 }
 
 /** The guides' pages (R4, 26/11/2026): a need (« Documents et livrables ») and a vendor's guide, trail hub > skills > page. */

@@ -1,9 +1,9 @@
 import { useState, type ReactNode } from "react";
-import { ArrowUpRight, Code2, FileText, Palette, PenLine, Database, Plug, UserRound } from "@/lib/icons";
+import { ArrowUpRight, Check, Code2, Copy, FileText, Palette, PenLine, Database, Plug, UserRound } from "@/lib/icons";
 import { say, skillTitle, typo, type Lang, type Pair, type SkillSheet } from "@/lib/agents";
 import { ClientMark, CopyBlock, Sources, SkillBrief, SkillCues, SkillPlug, pageTitles, skillCues } from "../AgentSheet/AgentSheet";
 import { CLIENTS, clientLabel, type ClientId } from "@/lib/agentClients";
-import { LinkArrow, linkClass } from "../Button/Button";
+import Button, { IconButton, LinkArrow, TextButton, buttonAttrs, linkClass } from "../Button/Button";
 import Tabs from "../Tabs/Tabs";
 import Chapter, { Chapters } from "../Chapter/Chapter";
 // The same wide chapters and grey cards as the sheets: their stylesheet, not a copy of it.
@@ -22,6 +22,7 @@ export type HowTo = { source: string; steps: Pair[]; commands?: string[] };
 export type HowToTable = Partial<Record<ClientId, HowTo>>;
 
 const raise = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
+const lower = (text: string) => text.charAt(0).toLowerCase() + text.slice(1);
 const NEED_ICON = { documents: <FileText />, design: <Palette />, writing: <PenLine />, code: <Code2 />, data: <Database /> } as const;
 
 /** A grey card of the sheets: its pictogram on a round, a headline, a sentence, then a link (or « Bientôt »). */
@@ -311,6 +312,184 @@ export function SkillKitView({ lang, kit, first, next, link, reportHref }: { lan
         )}
         <Chapter chapter="annex" tone="notes" width="wide">
           <Sources lang={lang} reportHref={reportHref} groups={[{ title: t("Pages des éditeurs", "Vendors' pages"), links: pageTitles(sources, lang) }]} />
+        </Chapter>
+      </Chapters>
+    </div>
+  );
+}
+
+const TRY = [
+  { q: "devis", fr: "devis", en: "quote" }, { q: "facture", fr: "facture", en: "invoice" }, { q: "compte rendu", fr: "compte rendu", en: "report" },
+  { q: "présentation", fr: "présentation client", en: "client deck" }, { q: "excel", fr: "tableau Excel", en: "Excel sheet" }, { q: "pdf", fr: "PDF", en: "PDF" },
+  { q: "word", fr: "contrat", en: "contract" }, { q: "publier", fr: "mise en ligne", en: "publishing" },
+];
+
+export type HubCategory = { id: string; title: Pair; lead: Pair; count: number };
+
+/** The hub on the directories' home, in the same order: a search and tasks to try, install from the computer, security first, new to skills, by category, share one. */
+export function SkillsHubView({ lang, total, checkedOn, analyzed, categories, link, onSearch, command, shareHref }: {
+  lang: Lang; total: number; checkedOn: string; analyzed: number; categories: HubCategory[]; link: GuideLink; onSearch: (query: string) => void;
+  command: string; shareHref: string;
+}) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  const [query, setQuery] = useState("");
+  const [copied, setCopied] = useState(false);
+  const date = new Date(`${checkedOn}T00:00:00Z`).toLocaleDateString(lang === "en" ? "en-GB" : "fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  return (
+    <div className={styles.sheet} data-agent-sheet="skills-hub">
+      <Chapters>
+        <Chapter chapter="head" as="header">
+          <h1 className={styles.title}>{t("Les skills", "Skills")}</h1>
+          <p className={styles.lead}>{t("Des skills pour que votre IA fasse mieux vos devis, comptes rendus, présentations…", "Skills so your AI does your quotes, reports, decks… better.")}</p>
+          <form className={styles.search} role="search" onSubmit={(event) => { event.preventDefault(); onSearch(query.trim()); }}>
+            <input className={styles.searchField} type="search" value={query} onChange={(event) => setQuery(event.target.value)} aria-label={t("Chercher un skill", "Search for a skill")} placeholder={t("Chercher un skill : devis, compte rendu…", "Search for a skill: quote, report…")} />
+            <Button variant="primary" type="submit">{t("Chercher", "Search")}</Button>
+          </form>
+          <div className={styles.chipRow}>
+            <span className={styles.cueLabel}>{t("Essayer :", "Try:")}</span>
+            <ul className={styles.chips}>{TRY.map((item) => <li key={item.q}>{link(`/skills/all?q=${encodeURIComponent(item.q)}`, styles.chipLink, lang === "en" ? item.en : item.fr)}</li>)}</ul>
+          </div>
+          <p className={styles.trust}>{t(`${total} skills sélectionnés · vérifiés le ${date}`, `${total} selected skills · checked on ${date}`)}</p>
+        </Chapter>
+
+        <Chapter chapter="install" width="wide" title={t("Installer depuis votre ordinateur", "Install from your computer")}
+          lead={t("Une commande pour ajouter le skill Word à Claude Code.", "One command to add the Word skill to Claude Code.")}>
+          <div className={styles.command}>
+            <span className={styles.commandSign} aria-hidden="true">$</span>
+            <code className={styles.commandText} tabIndex={0} aria-label={t("Commande", "Command")}>{command}</code>
+            <IconButton tone="grey" label={copied ? t("Copié", "Copied") : t("Copier la commande", "Copy the command")} icon={copied ? <Check /> : <Copy />} onClick={() => { void navigator.clipboard?.writeText(command).then(() => { setCopied(true); window.setTimeout(() => setCopied(false), 2000); }); }} />
+          </div>
+          <div className={styles.buttonRow}>
+            {link("/skills/all", buttonAttrs("primary").className, t("Voir tous les skills", "See every skill"))}
+            {link(shareHref, buttonAttrs("secondary").className, t("Proposer un skill", "Suggest a skill"))}
+          </div>
+        </Chapter>
+
+        <Chapter chapter="security" width="wide" title={t("La sécurité d'abord", "Security first")}
+          lead={t("Chaque skill est lu par un script avant d'être mis en avant : ce qu'il lance, ce qu'il installe, où il va, sous quelle licence.", "Every skill is read by a script before it is shown: what it runs, installs, where it goes, under which licence.")}>
+          <ul className={styles.statRow}>
+            <li className={styles.stat}><p className={styles.statNumber}>{analyzed}</p><p className={styles.meta}>{t("skills analysés", "skills analysed")}</p></li>
+            <li className={styles.stat}><p className={styles.statNumber}>4</p><p className={styles.meta}>{t("points vérifiés : scripts, installations, internet, licence", "points checked: scripts, installs, internet, licence")}</p></li>
+            <li className={styles.stat}><p className={styles.statNumber}>3</p><p className={styles.meta}>{t("niveaux de risque dits en clair : lecture seule, exécute du code, accès internet", "risk levels in plain words: read only, runs code, internet access")}</p></li>
+          </ul>
+          <p className={styles.reading}>{link("/skills/docx#analyse", linkClass(), <>{t("Comment on analyse", "How we analyse")}<LinkArrow shown /></>)}</p>
+        </Chapter>
+
+        <Chapter chapter="new" width="wide" title={t("Nouveau avec les skills ?", "New to skills?")}>
+          <ul className={styles.adviceCards}>
+            <GuideCard icon={<FileText />} palette="sky" title={t("C'est quoi un skill", "What is a skill")} action={link("/skills/start", linkClass(), <>{t("Lire", "Read")}<LinkArrow shown /></>)}>{t("Une fiche de consignes que votre IA relit avant de travailler.", "A sheet of instructions your AI rereads before it works.")}</GuideCard>
+            <GuideCard icon={<Plug />} palette="butter" title={t("Skill ou serveur MCP", "Skill or MCP server")} action={link("/agents", linkClass(), <>{t("Comparer", "Compare")}<LinkArrow shown /></>)}>{t("Le skill apprend une méthode, le MCP ouvre un outil.", "A skill teaches a method, MCP opens a tool.")}</GuideCard>
+            <GuideCard icon={<UserRound />} palette="mint" title={t("Votre premier skill en 2 minutes", "Your first skill in 2 minutes")} action={link("/skills/start", linkClass(), <>{t("Suivre les étapes", "Follow the steps")}<LinkArrow shown /></>)}>{t("Les étapes réelles, assistant par assistant.", "The real steps, assistant by assistant.")}</GuideCard>
+            <GuideCard icon={<PenLine />} palette="sky" title={t("Créer votre skill", "Create your skill")} action={<a className={linkClass()} href="https://support.claude.com/en/articles/12512198-how-to-create-custom-skills" target="_blank" rel="noopener noreferrer">{t("Lire l'aide de Claude", "Read Claude's help")}<ArrowUpRight aria-hidden="true" /></a>}>{t("Un dossier, un fichier SKILL.md, puis un ZIP.", "A folder, a SKILL.md file, then a ZIP.")}</GuideCard>
+          </ul>
+        </Chapter>
+
+        <Chapter chapter="categories" width="wide" title={t("Parcourir par catégorie", "Browse by category")}>
+          <ul className={styles.adviceCards}>
+            {categories.map((cat) => (
+              <GuideCard key={cat.id} icon={<FileText />} palette="sky" title={say(lang, cat.title)} action={link(`/skills/all?category=${cat.id}`, linkClass(), <>{lang === "en" ? `${cat.count} skills` : `${cat.count} skills`}<LinkArrow shown /></>)}>{say(lang, cat.lead)}</GuideCard>
+            ))}
+          </ul>
+          <p className={styles.reading}>{link("/skills/all", linkClass(), <>{t("Tout voir", "See all")}<LinkArrow shown /></>)}</p>
+        </Chapter>
+
+        <Chapter chapter="share" width="wide" title={t("Vous avez un skill à partager ?", "Have a skill to share?")}
+          lead={t("Dites-nous où il est publié : nous le lisons et l'analysons avant de l'ajouter.", "Tell us where it is published: we read and analyse it before adding it.")}>
+          {link(shareHref, buttonAttrs("secondary").className, t("Proposer un skill", "Suggest a skill"))}
+        </Chapter>
+      </Chapters>
+    </div>
+  );
+}
+
+export type ListSkill = { slug: string; name: string; display_name?: Pair; publisher: string; category: string | null; summary: Pair; agents: string[]; grade?: string; for?: Pair; recommended?: boolean; checked_on?: string; installless?: boolean; works_with?: string[] };
+export type ListCategory = { id: string; title: Pair; skills: string[]; legacy: string[] };
+
+const worksWith = (skill: ListSkill) => {
+  const set = new Set<string>(skill.works_with ?? []);
+  for (const agent of skill.agents) {
+    const a = agent.toLowerCase();
+    if (a === "any") { set.add("claude_web"); set.add("chatgpt"); set.add("code_tool"); }
+    if (a === "claude") set.add("claude_web");
+    if (a === "chatgpt") set.add("chatgpt");
+    if (["claude-code", "codex", "cursor"].includes(a)) set.add("code_tool");
+  }
+  return set;
+};
+const WORKS_LABEL: Record<string, [string, string]> = { claude_web: ["Claude.ai", "Claude.ai"], code_tool: ["Claude Code", "Claude Code"], chatgpt: ["ChatGPT", "ChatGPT"] };
+
+/** The list on the directories' category page: filters on the left (a drawer on a phone), ToolTrim's sort, cards with the grade. */
+export function SkillsListView({ lang, skills, categories, params, setParam, clear, link }: {
+  lang: Lang; skills: ListSkill[]; categories: ListCategory[]; params: URLSearchParams; setParam: (key: string, value: string) => void; clear: () => void; link: GuideLink;
+}) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  const [open, setOpen] = useState(false);
+  const q = (params.get("q") ?? "").toLowerCase();
+  const category = params.get("category") ?? "";
+  const works = params.get("works") ?? "";
+  const minGrade = params.get("grade") ?? "";
+  const onlyA = params.get("a") === "1";
+  const sort = params.get("sort") ?? "recommended";
+  const cat = categories.find((c) => c.id === category);
+  const rank: Record<string, number> = { A: 4, B: 3, C: 2, D: 1 };
+  const shown = skills.filter((skill) => {
+    const title = `${skill.display_name ? say(lang, skill.display_name) : skill.name} ${say(lang, skill.summary)} ${skill.publisher}`.toLowerCase();
+    if (q && !q.split(/\s+/).every((word) => title.includes(word))) return false;
+    if (cat && !(cat.skills.includes(skill.slug) || (skill.category !== null && cat.legacy.includes(skill.category)))) return false;
+    if (works && !worksWith(skill).has(works)) return false;
+    if (onlyA && skill.grade !== "A") return false;
+    if (minGrade && (rank[skill.grade ?? ""] ?? 0) < rank[minGrade]) return false;
+    return true;
+  }).sort((a, b) => sort === "recent" ? (b.checked_on ?? "").localeCompare(a.checked_on ?? "") : Number(!!b.recommended) - Number(!!a.recommended) || (rank[b.grade ?? ""] ?? 0) - (rank[a.grade ?? ""] ?? 0));
+  const radio = (key: string, value: string, label: string, current: string) => (
+    <label className={styles.filterChoice}><input type="radio" name={key} checked={current === value} onChange={() => setParam(key, value)} />{label}</label>
+  );
+  return (
+    <div className={styles.sheet} data-agent-sheet="skills-list">
+      <Chapters>
+        <Chapter chapter="head" as="header">
+          <h1 className={styles.title}>{cat ? say(lang, cat.title) : t("Les skills", "Skills")}</h1>
+          <p className={styles.lead}>{t("Cherchez un skill et regardez sa note de sécurité avant de l'installer.", "Search for a skill and look at its security grade before installing it.")}</p>
+          <p className={styles.reading}>{link("/skills", linkClass(), <>{t("Retour à l'accueil des skills", "Back to the skills home")}<LinkArrow shown /></>)}</p>
+        </Chapter>
+        <Chapter chapter="list" width="wide">
+          <div className={styles.listCols}>
+            <aside className={styles.filters} aria-label={t("Filtres", "Filters")}>
+              <button type="button" className={`${styles.chip} ${styles.filterOpen}`} aria-expanded={open} onClick={() => setOpen(!open)}>{t("Filtres", "Filters")}</button>
+              <div className={styles.filtersBody} data-open={open}>
+                <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Recherche", "Search")}</legend>
+                  <input className={styles.searchField} type="search" value={params.get("q") ?? ""} onChange={(event) => setParam("q", event.target.value)} aria-label={t("Chercher un skill", "Search for a skill")} /></fieldset>
+                <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Trier par", "Sort by")}</legend>
+                  {radio("sort", "recent", t("Plus récents", "Most recent"), sort)}{radio("sort", "recommended", t("Recommandés par ToolTrim", "Recommended by ToolTrim"), sort)}</fieldset>
+                <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Catégorie", "Category")}</legend>
+                  {radio("category", "", t("Toutes", "All"), category)}{categories.map((c) => <span key={c.id}>{radio("category", c.id, say(lang, c.title), category)}</span>)}</fieldset>
+                <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Fonctionne avec", "Works with")}</legend>
+                  {radio("works", "", t("Tout", "Any"), works)}{Object.entries(WORKS_LABEL).map(([id, label]) => <span key={id}>{radio("works", id, label[lang === "en" ? 1 : 0], works)}</span>)}</fieldset>
+                <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Note minimale", "Minimum grade")}</legend>
+                  {radio("grade", "", t("Toutes", "All"), minGrade)}{["A", "B", "C"].map((g) => <span key={g}>{radio("grade", g, g, minGrade)}</span>)}
+                  <label className={styles.filterChoice}><input type="checkbox" checked={onlyA} onChange={(event) => setParam("a", event.target.checked ? "1" : "")} />{t("Seulement les notes A", "Only A grades")}</label></fieldset>
+                <TextButton tone="quiet" onClick={clear}>{t("Effacer les filtres", "Clear filters")}</TextButton>
+              </div>
+            </aside>
+            <div>
+              <p className={styles.trust} aria-live="polite">{t(`${shown.length} skills`, `${shown.length} skills`)}</p>
+              <ul className={styles.results}>
+                {shown.map((skill) => (
+                  <li key={skill.slug} className={styles.resultCard}>
+                    <div className={styles.resultHead}>
+                      {link(`/skills/${skill.slug}`, styles.adviceTitle, skill.display_name ? say(lang, skill.display_name) : skill.name)}
+                      {skill.grade && <span className={styles.gradeLetter}>{t("Note", "Grade")} {skill.grade}</span>}
+                    </div>
+                    <p className={styles.resultText}>{raise(say(lang, skill.summary))}</p>
+                    <ul className={styles.chips}>
+                      {[...worksWith(skill)].filter((w) => WORKS_LABEL[w]).map((w) => <li key={w} className={styles.chip}>{WORKS_LABEL[w][lang === "en" ? 1 : 0]}</li>)}
+                    </ul>
+                    {skill.for && <p className={styles.meta}><span className={styles.strong}>{t("Pour : ", "For: ")}</span>{lower(say(lang, skill.for))}</p>}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
         </Chapter>
       </Chapters>
     </div>

@@ -280,5 +280,134 @@
         }
       ]
     }
+  ],
+  "categories": [
+    {
+      "id": "documents",
+      "title": {
+        "fr": "Documents",
+        "en": "Documents"
+      },
+      "lead": {
+        "fr": "Word, PDF : les fichiers que vos clients ouvrent.",
+        "en": "Word, PDF: the files your clients open."
+      },
+      "skills": [
+        "docx"
+      ],
+      "legacy": [
+        "documents"
+      ]
+    },
+    {
+      "id": "presentations",
+      "title": {
+        "fr": "Présentations",
+        "en": "Presentations"
+      },
+      "lead": {
+        "fr": "Pitchs et restitutions en PowerPoint.",
+        "en": "Pitches and debriefs in PowerPoint."
+      },
+      "skills": [
+        "pptx"
+      ],
+      "legacy": []
+    },
+    {
+      "id": "data",
+      "title": {
+        "fr": "Données et tableaux",
+        "en": "Data and sheets"
+      },
+      "lead": {
+        "fr": "Tableaux Excel et chiffres de vos comptes.",
+        "en": "Excel sheets and your account figures."
+      },
+      "skills": [
+        "xlsx"
+      ],
+      "legacy": [
+        "analytics"
+      ]
+    },
+    {
+      "id": "invoices",
+      "title": {
+        "fr": "Devis et factures",
+        "en": "Quotes and invoices"
+      },
+      "lead": {
+        "fr": "Du devis au paiement.",
+        "en": "From quote to payment."
+      },
+      "skills": [
+        "docx",
+        "xlsx"
+      ],
+      "legacy": [
+        "finance"
+      ]
+    },
+    {
+      "id": "writing",
+      "title": {
+        "fr": "Rédaction et comptes rendus",
+        "en": "Writing and reports"
+      },
+      "lead": {
+        "fr": "Vos consignes de rédaction, retenues une fois.",
+        "en": "Your writing instructions, kept once."
+      },
+      "skills": [
+        "notion-skills"
+      ],
+      "legacy": []
+    },
+    {
+      "id": "design",
+      "title": {
+        "fr": "Design",
+        "en": "Design"
+      },
+      "lead": {
+        "fr": "Maquettes, tableaux blancs et schémas.",
+        "en": "Mockups, whiteboards and diagrams."
+      },
+      "skills": [],
+      "legacy": [
+        "design-tools"
+      ]
+    },
+    {
+      "id": "automation",
+      "title": {
+        "fr": "Automatisations",
+        "en": "Automations"
+      },
+      "lead": {
+        "fr": "Des scénarios qui tournent sans vous.",
+        "en": "Scenarios that run without you."
+      },
+      "skills": [],
+      "legacy": [
+        "automation"
+      ]
+    },
+    {
+      "id": "web",
+      "title": {
+        "fr": "Sites web",
+        "en": "Websites"
+      },
+      "lead": {
+        "fr": "Publier et tenir un site.",
+        "en": "Publish and run a site."
+      },
+      "skills": [],
+      "legacy": [
+        "nocode-web"
+      ]
+    }
   ]
 }
