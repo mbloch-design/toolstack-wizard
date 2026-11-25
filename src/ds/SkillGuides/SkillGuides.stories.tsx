@@ -28,11 +28,11 @@ const chapters = (root: HTMLElement) => [...root.querySelectorAll<HTMLElement>("
 
 /** The hub on the directories' home: search and tasks to try, install from the computer, security first, new to skills, by category, share one. */
 export const Hub: Story = {
-  render: (_args, context) => <SkillsHubView lang={context.globals.lang} total={6} checkedOn="2026-11-26" analyzed={3} link={link} onSearch={() => undefined}
+  render: (_args, context) => <SkillsHubView lang={context.globals.lang} total={63} recommended={(skillsIndex as unknown as ListSkill[]).filter((skill) => skill.recommended)} link={link} onSearch={() => undefined}
     command="npx skills add anthropics/skills --skill docx -a claude-code" shareHref="/fr/contact"
     categories={(guides.categories as unknown as { id: string; title: { fr: string; en: string }; lead: { fr: string; en: string } }[]).map((cat) => ({ ...cat, count: 3 }))} />,
   play: async ({ canvas, canvasElement, globals }) => {
-    await expect(chapters(canvasElement)).toEqual(["head", "install", "security", "new", "categories", "share"]);
+    await expect(chapters(canvasElement)).toEqual(["head", "recommended", "security", "new", "categories", "share"]);
     await expect(canvas.getByRole("heading", { level: 1, name: globals.lang === "en" ? "Skills" : "Les skills" })).toBeVisible();
     await expect(canvas.getByRole("search")).toBeVisible();
   },

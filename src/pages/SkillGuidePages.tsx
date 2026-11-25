@@ -62,11 +62,10 @@ export const SkillsHubPage = () => {
   useGuideSeo(seo, AGENTS_JSONLD_ID, lang);
   const inCategory = (cat: ListCategory, skill: ListSkill) => cat.skills.includes(skill.slug) || (skill.category !== null && cat.legacy.includes(skill.category));
   const categories: HubCategory[] = CATEGORIES.map((cat) => ({ id: cat.id, title: cat.title, lead: cat.lead, count: INDEX.filter((skill) => inCategory(cat, skill)).length }));
-  const checked = SKILLS.map((skill) => skill.checked_on ?? skill.verified_on).sort().at(-1) ?? "";
   return (
     <Page>
       <Breadcrumb includeSchema={false} items={trail(agentsTrail(lang, "skills"))} />
-      <SkillsHubView lang={lang} total={SKILLS.filter((skill) => skill.advice).length} checkedOn={checked} analyzed={SKILLS.filter((skill) => skill.analysis).length}
+      <SkillsHubView lang={lang} total={INDEX.length} recommended={INDEX.filter((skill) => skill.recommended)}
         categories={categories} link={link} onSearch={(q) => navigate(`${prefix}/skills/all${q ? `?q=${encodeURIComponent(q)}` : ""}`)}
         command="npx skills add anthropics/skills --skill docx -a claude-code" shareHref={`/contact?subject=${encodeURIComponent("Proposer un skill")}`} />
     </Page>

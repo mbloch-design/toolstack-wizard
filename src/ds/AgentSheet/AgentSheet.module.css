@@ -1169,3 +1169,110 @@
 .command .commandText {
   white-space: nowrap;
 }
+
+/* The hub, product-designed (R4): the search is the subject, then blocks at 96, a 21 title and 24 before its content. */
+.hero {
+  display: grid;
+  justify-items: center;
+  gap: var(--tt-space-6);
+  text-align: center;
+}
+
+.heroSearch {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--tt-space-3);
+  width: min(100%, 640px);
+}
+
+.heroSearch .searchField {
+  height: 56px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.heroChips {
+  justify-content: center;
+}
+
+.hubHead {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-3) var(--tt-space-6);
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: var(--tt-space-6);
+}
+
+.hubTitle {
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-title-m-font);
+  letter-spacing: var(--tt-title-m-tracking);
+}
+
+/* The site's counter: in superscript, brand blue. */
+.count {
+  color: var(--tt-brand);
+  font: var(--tt-note-font);
+  font-weight: var(--tt-w-em);
+  vertical-align: super;
+  margin-left: var(--tt-space-1);
+}
+
+.band {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-3) var(--tt-space-5);
+  align-items: center;
+  padding: var(--tt-space-5) 0;
+  border-block: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+  gap: var(--tt-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tile {
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--tt-space-4) var(--tt-space-5);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+  color: var(--tt-ink);
+  text-decoration: none;
+  font: var(--tt-note-font);
+}
+
+.tileLead {
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: center;
+  min-width: 0;
+}
+
+
+.footLine {
+  composes: note from "../atoms.module.css";
+}
+
+.devLine {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2) var(--tt-space-3);
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+}
+
+.devLine .command {
+  min-width: 0;
+  max-width: min(100%, 520px);
+}
