@@ -728,6 +728,7 @@ function sitemapPlugin(): Plugin {
           for (const s of agents.servers) addPair(`${BASE}/fr/mcp/${s.slug}`, `${BASE}/en/mcp/${s.slug}`, "monthly", "0.6", s.verified_on);
           const guideDocs = JSON.parse(fs.readFileSync(path.resolve(__dirname, "src/data/agents/guides.json"), "utf-8"));
           for (const n of guideDocs.needs.filter((x: any) => x.status === "ready")) addPair(`${BASE}/fr/skills/needs/${n.id}`, `${BASE}/en/skills/needs/${n.id}`, "monthly", "0.6", indexDates.skills);
+          for (const k of JSON.parse(fs.readFileSync(path.resolve(__dirname, "src/data/agents/kits.json"), "utf-8")).kits.filter((x: any) => x.status === "ready")) addPair(`${BASE}/fr/skills/kits/${k.id}`, `${BASE}/en/skills/kits/${k.id}`, "monthly", "0.7", indexDates.skills);
           for (const v of guideDocs.vendors) addPair(`${BASE}/fr/skills/vendors/${v.id}`, `${BASE}/en/skills/vendors/${v.id}`, "monthly", "0.6", indexDates.skills);
           for (const k of agents.skills) addPair(`${BASE}/fr/skills/${k.slug}`, `${BASE}/en/skills/${k.slug}`, "monthly", "0.5", k.verified_on);
         }
@@ -1730,6 +1731,7 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
               ...(["all", "mcp", "skills", "skills-all"] as const).map((view) => page(agentsIndexSeo(view, lang, agents), AGENTS_JSONLD_ID)),
               // R4 (26/11/2026) : les besoins prêts et les guides d'éditeur.
               ...guides.needs.filter((n: any) => n.status === "ready").map((n: any) => page(skillGuideSeo("need", n, lang), AGENT_SHEET_JSONLD_ID)),
+              ...(JSON.parse(fs.readFileSync(path.resolve(__dirname, "src/data/agents/kits.json"), "utf-8")).kits as any[]).filter((k) => k.status === "ready").map((k) => page(skillGuideSeo("kit", k, lang), AGENT_SHEET_JSONLD_ID)),
               ...guides.vendors.map((v: any) => page(skillGuideSeo("vendor", v, lang), AGENT_SHEET_JSONLD_ID)),
               ...agents.servers.map((s: any) => page(serverSeo(s, lang, agents.servers.some((o: any) => o.host_tool === s.host_tool && o.slug !== s.slug)), AGENT_SHEET_JSONLD_ID)),
               ...agents.skills.map((k: any) => page(skillSeo(k, lang), AGENT_SHEET_JSONLD_ID)),

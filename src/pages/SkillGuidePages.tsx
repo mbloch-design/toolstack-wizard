@@ -5,12 +5,13 @@ import { useLang } from "@/hooks/useLang";
 import Breadcrumb from "@/components/Breadcrumb";
 import Page from "@/ds/Page/Page";
 import NotFound from "@/pages/NotFound";
-import { SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
+import { SkillKitView, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideKit, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
 import { applyAgentsSeo, cleanupSeo } from "@/lib/seo";
 import { AGENTS_JSONLD_ID, AGENT_SHEET_JSONLD_ID, agentsIndexSeo, agentsTrail, skillGuideSeo, type AgentsSeo } from "@/lib/agentsSeo";
 import type { Lang, SkillSheet } from "@/lib/agents";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
+import kitsData from "@/data/agents/kits.json";
 
 /*
  * The skills section's guides (R4, 26/11/2026): the entry page « Les skills, en clair » (/skills), a need
@@ -19,6 +20,7 @@ import guides from "@/data/agents/guides.json";
 const SKILLS = catalog.skills as unknown as SkillSheet[];
 const NEEDS = guides.needs as unknown as GuideNeed[];
 const VENDORS = guides.vendors as unknown as GuideVendor[];
+const KITS = kitsData.kits as unknown as GuideKit[];
 const HOWTO = guides.howto as unknown as HowToTable;
 
 function useGuideSeo(seo: AgentsSeo | undefined, id: string, lang: Lang) {
@@ -49,7 +51,7 @@ export const SkillsEntryPage = () => {
   return (
     <Page>
       <Breadcrumb includeSchema={false} items={trail(agentsTrail(lang, "skills"))} />
-      <SkillsEntryView lang={lang} howto={HOWTO} needs={NEEDS} publishers={publishers} link={link} allHref="/skills/all" />
+      <SkillsEntryView lang={lang} howto={HOWTO} needs={NEEDS} kits={KITS} publishers={publishers} link={link} allHref="/skills/all" />
     </Page>
   );
 };
@@ -67,6 +69,24 @@ export const SkillNeedPage = () => {
     <Page>
       <Breadcrumb includeSchema={false} items={trail(seo.trail)} />
       <SkillNeedView lang={lang} need={need} skills={skills} link={link} reportHref={reportHref} />
+    </Page>
+  );
+};
+
+export const SkillKitPage = () => {
+  const { id = "" } = useParams();
+  const { lang, prefix, t, link, trail } = useGuide();
+  const kit = KITS.find((k) => k.id === id && k.status === "ready");
+  const seo = kit ? skillGuideSeo("kit", kit, lang) : undefined;
+  useGuideSeo(seo, AGENT_SHEET_JSONLD_ID, lang);
+  const first = kit ? SKILLS.find((skill) => skill.slug === kit.first) : undefined;
+  if (!kit || !seo || !first?.advice) return <NotFound />;
+  const next = kit.next.map((slug) => SKILLS.find((skill) => skill.slug === slug)).filter((skill): skill is SkillSheet => !!skill);
+  const reportHref = `${prefix}/contact?subject=${encodeURIComponent(t(`Correction de page : ${kit.title.fr} (${seo.url})`, `Page correction: ${kit.title.en} (${seo.url})`) as string)}`;
+  return (
+    <Page>
+      <Breadcrumb includeSchema={false} items={trail(seo.trail)} />
+      <SkillKitView lang={lang} kit={kit} first={first} next={next} link={link} reportHref={reportHref} />
     </Page>
   );
 };

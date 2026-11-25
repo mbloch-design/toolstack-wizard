@@ -538,6 +538,7 @@ function SkillAdviceSheet({ skill, advice, lang, logo, reportHref, related, serv
           </div>
           {skill.display_name && <p className={styles.meta}>{t("Nom technique : ", "Technical name: ")}<CopyText value={skill.name} lang={lang} /></p>}
           <SkillBrief advice={advice} lang={lang} />
+          <SkillCues skill={skill} lang={lang} />
           <p className={styles.trust}>{t(`Officiel, publié par ${skill.publisher} · vérifié le ${longDate(skill.verified_on, lang)}`, `Official, published by ${skill.publisher} · checked on ${longDate(skill.verified_on, lang)}`)}</p>
         </Chapter>
 
@@ -637,6 +638,33 @@ export function SkillBrief({ advice, lang }: { advice: Pick<NonNullable<SkillShe
         {advice.facts.map((fact) => <li key={fact.fr} className={styles.fact}>{say(lang, fact)}</li>)}
       </ul>
     </div>
+  );
+}
+
+const WORKS_WITH = { claude_web: ["Claude (web et appli)", "Claude (web and app)"], chatgpt: ["ChatGPT", "ChatGPT"], code_tool: ["Outil de code", "Coding tool"] } as const;
+
+/** The cues of a skill, in words (R4 v3): where it comes from, what it works with, minutes, the risk, our check. A cue the data lacks is left out. */
+export function skillCues(skill: SkillSheet | Pick<SkillSheet, "provenance" | "works_with" | "setup_minutes" | "risk" | "install" | "verified_on" | "checked_on" | "audience">, lang: Lang) {
+  const en = lang === "en";
+  const provenance = skill.provenance ?? "vendor";
+  const works = skill.works_with ?? (skill.install?.length ? ["code_tool" as const] : []);
+  const only = works.length === 1 && works[0] === "code_tool";
+  return [
+    { id: "provenance", label: en ? "Origin" : "Provenance", value: { official: en ? "Official" : "Officiel", vendor: en ? "The tool's vendor" : "Éditeur de l'outil", community: en ? "Community" : "Communauté" }[provenance] },
+    ...(works.length ? [{ id: "works", label: en ? "Works with" : "Fonctionne avec", value: works.map((w) => WORKS_WITH[w][en ? 1 : 0]).join(", ") + (only ? (en ? " only" : " seulement") : "") }] : []),
+    ...(skill.setup_minutes ? [{ id: "minutes", label: en ? "Set-up" : "Mise en place", value: `${skill.setup_minutes} min` }] : []),
+    ...(skill.risk ? [{ id: "risk", label: en ? "Risk" : "Risque", value: en ? skill.risk.en : skill.risk.fr }] : []),
+    { id: "checked", label: en ? "Checked" : "Vérifié", value: longDate(skill.checked_on ?? skill.verified_on, lang) },
+  ];
+}
+
+export function SkillCues({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
+  return (
+    <dl className={styles.cues} data-skill-cues="">
+      {skillCues(skill, lang).map((cue) => (
+        <div key={cue.id} className={styles.cue}><dt className={styles.cueLabel}>{cue.label}</dt><dd className={styles.cueValue}>{cue.value}</dd></div>
+      ))}
+    </dl>
   );
 }
 

@@ -11418,6 +11418,18 @@
           }
         ]
       },
+      "provenance": "official",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 2,
+      "checked_on": "2026-11-26",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il fait tourner du code pour fabriquer le fichier : relisez le résultat avant de l'envoyer.",
+        "en": "It runs code to build the file: reread the result before sending it."
+      },
       "host_name": "Claude"
     },
     {
@@ -13368,6 +13380,18 @@
             "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
           }
         ]
+      },
+      "provenance": "official",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 2,
+      "checked_on": "2026-11-26",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il fait tourner du code pour fabriquer le fichier : relisez le résultat avant de l'envoyer.",
+        "en": "It runs code to build the file: reread the result before sending it."
       },
       "host_name": "Claude"
     },
@@ -15731,6 +15755,18 @@
             "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
           }
         ]
+      },
+      "provenance": "official",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 2,
+      "checked_on": "2026-11-26",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il fait tourner du code pour fabriquer le fichier : relisez le résultat avant de l'envoyer.",
+        "en": "It runs code to build the file: reread the result before sending it."
       },
       "host_name": "Claude"
     },

@@ -143,6 +143,9 @@ export interface SkillSheet {
   advice?: SkillAdvice;
   /** « everyone »: a non-developer follows its steps (settings in Claude), though it has install rows. */
   audience?: "everyone";
+  /** R4 v3: the five decision cues. */
+  provenance?: "official" | "vendor" | "community"; works_with?: ("claude_web" | "chatgpt" | "code_tool")[]; setup_minutes?: number;
+  risk?: Pair & { level: "read_only" | "runs_code" | "network" }; checked_on?: string;
 }
 
 /** A skill's name for people: its readable name when it has one, else its own. */

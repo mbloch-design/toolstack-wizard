@@ -810,3 +810,30 @@
     content: none;
   }
 }
+
+/* The five decision cues (R4 v3): label in capitals, value in the body size; a row of up to five that wraps. */
+.cues {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr));
+  gap: var(--tt-space-4) var(--tt-space-6);
+  margin: 0;
+  padding: var(--tt-space-4) 0 0;
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.cue {
+  display: grid;
+  gap: var(--tt-space-1);
+  align-content: start;
+  min-width: 0;
+}
+
+.cueLabel {
+  composes: eyebrow from "../atoms.module.css";
+}
+
+.cueValue {
+  composes: note from "../atoms.module.css";
+  margin: 0;
+  overflow-wrap: anywhere;
+}

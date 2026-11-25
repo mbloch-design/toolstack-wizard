@@ -217,7 +217,9 @@ const SKILL_KEYS = new Set(["slug", "name", "publisher", "official", "host_tool"
   // Step 9 (18/11/2026), from the vendors' pages: what it does for you, a request to try, the search snippet, a readable name.
   "use_case", "example", "meta_description", "display_name",
   // R4 (25/11/2026): the lighter freelancer's advice, a verdict, one or two situations, two or three tips.
-  "advice", "audience"]);
+  "advice", "audience",
+  // R4 v3 (26/11/2026): the five decision cues.
+  "provenance", "works_with", "setup_minutes", "risk", "checked_on"]);
 const isPair = (value) => value && isText(value.fr) && isText(value.en);
 
 function validateInstall(rows, at, errors) {
@@ -322,6 +324,13 @@ export function validateSkillSheet(skill, { catalogSlugs, serverSlugs } = {}) {
   if (skill?.requires && !isPair(skill.requires)) errors.push(`${at} : requires fr/en`);
   // A skill with install steps that a non-developer still follows (Claude's settings): audience "everyone".
   if ("audience" in (skill || {}) && skill.audience !== "everyone") errors.push(`${at} : audience, « everyone » ou absent`);
+  // The five cues of a card (R4 v3): where it comes from, what it works with, minutes to set it up, the risk in plain words, our check.
+  if ("provenance" in (skill || {}) && !["official", "vendor", "community"].includes(skill.provenance)) errors.push(`${at} : provenance, official, vendor ou community`);
+  if ("works_with" in (skill || {}) && (!Array.isArray(skill.works_with) || !skill.works_with.length || !skill.works_with.every((x) => ["claude_web", "chatgpt", "code_tool"].includes(x)))) errors.push(`${at} : works_with, parmi claude_web, chatgpt, code_tool`);
+  if ("setup_minutes" in (skill || {}) && !(Number.isInteger(skill.setup_minutes) && skill.setup_minutes >= 1 && skill.setup_minutes <= 30)) errors.push(`${at} : setup_minutes, entier de 1 à 30`);
+  if ("risk" in (skill || {}) && (!["read_only", "runs_code", "network"].includes(skill.risk?.level) || !isPair(skill.risk))) errors.push(`${at} : risk (level read_only, runs_code ou network, phrase fr/en)`);
+  if ("checked_on" in (skill || {}) && !DATE.test(skill.checked_on || "")) errors.push(`${at} : checked_on, date`);
+  if (skill?.provenance === "community" && !("risk" in skill)) errors.push(`${at} : un skill communautaire dit son risque`);
   if ("status" in (skill || {}) && !AGENT_VOCAB.status.includes(skill.status)) errors.push(`${at} : status hors vocabulaire`);
   if (!DATE.test(skill?.verified_on || "")) errors.push(`${at} : verified_on requis`);
   if (!Array.isArray(skill?.agents) || !skill.agents.length) errors.push(`${at} : agents attestés requis`);
@@ -379,6 +388,21 @@ function validateSkillAdvice(a, at) {
  * R4 (26/11/2026): the skills' guides. Five needs (a ready one lists two or three skills, each with a full advice), and a guide
  * per vendor whose groups cover every skill of that vendor exactly once, each group saying whether it takes code.
  */
+export function validateSkillKits(table, skills) {
+  const errors = [];
+  const bySlug = new Map(skills.map((skill) => [skill.slug, skill]));
+  for (const kit of table?.kits ?? []) {
+    const at = `kit ${kit?.id ?? "?"}`;
+    if (!/^[a-z-]+$/.test(kit?.id || "")) errors.push(`${at} : id requis`);
+    if (!isPair(kit?.title) || !isPair(kit?.lead) || !isPair(kit?.intro)) errors.push(`${at} : title, lead et intro fr/en`);
+    const listed = [kit?.first, ...(kit?.next ?? [])];
+    if (!kit?.first || !Array.isArray(kit?.next) || kit.next.length > 2) errors.push(`${at} : un premier skill et deux au plus ensuite`);
+    for (const slug of listed) if (!bySlug.get(slug)?.advice || !bySlug.get(slug)?.works_with) errors.push(`${at} : ${slug} sans fiche complète ni repères`);
+    if (new Set(listed).size !== listed.length) errors.push(`${at} : un skill répété`);
+  }
+  return errors;
+}
+
 export function validateSkillGuides(table, skills) {
   const errors = [];
   const bySlug = new Map(skills.map((skill) => [skill.slug, skill]));

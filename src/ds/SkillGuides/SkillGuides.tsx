@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from "react";
 import { ArrowUpRight, Code2, FileText, Palette, PenLine, Database, UserRound } from "@/lib/icons";
 import { say, skillTitle, typo, type Lang, type Pair, type SkillSheet } from "@/lib/agents";
-import { ClientMark, CopyBlock, Sources, SkillBrief, SkillPlug, pageTitles } from "../AgentSheet/AgentSheet";
+import { ClientMark, CopyBlock, Sources, SkillBrief, SkillCues, SkillPlug, pageTitles, skillCues } from "../AgentSheet/AgentSheet";
 import { CLIENTS, clientLabel, type ClientId } from "@/lib/agentClients";
 import { LinkArrow, linkClass } from "../Button/Button";
 import Tabs from "../Tabs/Tabs";
@@ -17,6 +17,7 @@ import styles from "../AgentSheet/AgentSheet.module.css";
 export type GuideLink = (to: string, className: string, content: ReactNode) => ReactNode;
 export type GuideNeed = { id: string; status: "ready" | "soon"; title: Pair; lead: Pair; intro?: Pair; skills: string[] };
 export type GuideVendor = { id: string; publisher: string; title: Pair; tagline: Pair; intro: Pair; groups: { id: string; code: boolean; title: Pair; lead: Pair; skills: string[] }[] };
+export type GuideKit = { id: string; status: "ready" | "soon"; title: Pair; lead: Pair; intro: Pair; first: string; next: string[] };
 export type HowTo = { source: string; steps: Pair[]; commands?: string[] };
 export type HowToTable = Partial<Record<ClientId, HowTo>>;
 
@@ -60,8 +61,8 @@ function HowToAdd({ howto, lang }: { howto: HowToTable; lang: Lang }) {
   </>;
 }
 
-export function SkillsEntryView({ lang, howto, needs, publishers, link, allHref }: {
-  lang: Lang; howto: HowToTable; needs: GuideNeed[];
+export function SkillsEntryView({ lang, howto, needs, kits, publishers, link, allHref }: {
+  lang: Lang; howto: HowToTable; needs: GuideNeed[]; kits: GuideKit[];
   /** Every vendor with skills: its guide when it has one (`id`), else only its count. */
   publishers: { name: string; count: number; id?: string }[];
   link: GuideLink;
@@ -85,12 +86,37 @@ export function SkillsEntryView({ lang, howto, needs, publishers, link, allHref 
           }} />
         </Chapter>
 
+        <Chapter chapter="mcp" width="wide" title={t("Skill ou serveur MCP ?", "Skill or MCP server?")}
+          lead={t("Deux mots qu'on confond. L'un apprend une méthode à l'assistant, l'autre lui ouvre la porte d'un outil.", "Two words that get mixed up. One teaches the assistant a method, the other opens the door to a tool.")}>
+          <ul className={styles.adviceCards}>
+            <GuideCard icon={<FileText />} palette="sky" title={t("Un skill, c'est une méthode", "A skill is a method")}>
+              {t("Il dit à l'assistant comment faire : le plan d'un devis, la mise en page d'un compte rendu. Il ne touche à aucun de vos comptes.", "It tells the assistant how to do something: a quote's outline, a report's layout. It touches none of your accounts.")}
+            </GuideCard>
+            <GuideCard icon={<Code2 />} palette="butter" title={t("Un serveur MCP, c'est une connexion", "An MCP server is a connection")}
+              action={link("/mcp", linkClass(), <>{t("Voir les serveurs MCP", "See the MCP servers")}<LinkArrow shown /></>)}>
+              {t("Il donne à l'assistant l'accès à un outil : lire vos pages Notion, voir vos factures. Les deux se complètent.", "It gives the assistant access to a tool: read your Notion pages, see your invoices. The two complete each other.")}
+            </GuideCard>
+          </ul>
+        </Chapter>
+
         {Object.keys(howto).length > 0 && (
-          <Chapter chapter="plug" width="wide" title={t("Comment en ajouter un", "How to add one")}
-            lead={t("Les étapes que les éditeurs donnent eux-mêmes, selon l'endroit où vous utilisez l'IA.", "The steps the vendors give themselves, depending on where you use AI.")}>
+          <Chapter chapter="plug" width="wide" title={t("Votre premier skill en 2 minutes", "Your first skill in 2 minutes")}
+            lead={t("Un seul, sur une tâche que vous répétez. Les étapes que les éditeurs donnent eux-mêmes, selon l'endroit où vous utilisez l'IA.", "Just one, for a task you repeat. The steps the vendors give themselves, depending on where you use AI.")}>
             <HowToAdd howto={howto} lang={lang} />
           </Chapter>
         )}
+
+        <Chapter chapter="kits" width="wide" title={t("Votre métier", "Your trade")}
+          lead={t("Un kit par métier : le premier skill à installer, puis deux pour la suite.", "One kit per trade: the first skill to install, then two for later.")}>
+          <ul className={styles.adviceCards}>
+            {kits.map((kit) => (
+              <GuideCard key={kit.id} icon={<UserRound />} palette={kit.status === "ready" ? "mint" : "butter"} title={say(lang, kit.title)}
+                action={kit.status === "ready" ? link(`/skills/kits/${kit.id}`, linkClass(), <>{t("Voir le kit", "See the kit")}<LinkArrow shown /></>) : <span className={styles.meta}>{soon}</span>}>
+                {raise(say(lang, kit.lead))}
+              </GuideCard>
+            ))}
+          </ul>
+        </Chapter>
 
         <Chapter chapter="start" width="wide" title={t("Par où commencer", "Where to start")}>
           <ul className={styles.adviceCards}>
@@ -155,6 +181,7 @@ export function SkillNeedView({ lang, need, skills, link, reportHref }: { lang: 
           <Chapter key={skill.slug} chapter="skill" width="wide" title={skillTitle(skill, lang)}>
             <div className={styles.view}>
               <SkillBrief advice={skill.advice!} lang={lang} />
+              <SkillCues skill={skill} lang={lang} />
               <section className={styles.adviceGroup} aria-label={t("Comment l'avoir", "How to get it")}>
                 <h3 className={styles.adviceHead}>{t("Comment l'avoir", "How to get it")}</h3>
                 <SkillPlug skill={skill} advice={skill.advice!} lang={lang} />
@@ -188,18 +215,76 @@ export function SkillVendorView({ lang, vendor, skills, link }: { lang: Lang; ve
           <p className={styles.reading}>{say(lang, vendor.intro)}</p>
           <p className={styles.trust}>{t(`${total} skills officiels de ${vendor.publisher}`, `${total} official skills from ${vendor.publisher}`)}</p>
         </Chapter>
-        {vendor.groups.map((group) => (
+        {vendor.groups.filter((group) => !group.code).map((group) => (
           <Chapter key={group.id} chapter="group" width="wide" title={say(lang, group.title)} lead={say(lang, group.lead)}>
             <ul className={styles.adviceCards}>
               {group.skills.map((slug) => by.get(slug)).filter((skill): skill is SkillSheet => !!skill).map((skill) => (
-                <GuideCard key={skill.slug} icon={group.code ? <Code2 /> : <FileText />} palette={group.code ? "butter" : "sky"} title={skillTitle(skill, lang)}
+                <GuideCard key={skill.slug} icon={<FileText />} palette="sky" title={skillTitle(skill, lang)}
                   action={link(`/skills/${skill.slug}`, linkClass(), <>{t("Voir le skill", "See the skill")}<LinkArrow shown /></>)}>
                   {raise(say(lang, skill.summary))}
+                  <span className={styles.meta}> {skillCues(skill, lang).filter((cue) => cue.id !== "risk").map((cue) => cue.value).join(" · ")}</span>
                 </GuideCard>
               ))}
             </ul>
           </Chapter>
         ))}
+        <Chapter chapter="dev" width="wide" title={t("Pour développeurs", "For developers")}
+          lead={t("Le reste du catalogue Webflow demande de programmer. Il est là si vous travaillez avec un développeur.", "The rest of Webflow's catalogue takes programming. It is here if you work with a developer.")}>
+          <ul className={styles.sentences}>
+            {vendor.groups.filter((group) => group.code).flatMap((group) => group.skills).map((slug) => by.get(slug)).filter((skill): skill is SkillSheet => !!skill).map((skill) => (
+              <li key={skill.slug} className={styles.reading}>{link(`/skills/${skill.slug}`, linkClass(), <>{skillTitle(skill, lang)}</>)}{t(" : ", ": ")}{say(lang, skill.summary)}</li>
+            ))}
+          </ul>
+        </Chapter>
+      </Chapters>
+    </div>
+  );
+}
+
+export function SkillKitView({ lang, kit, first, next, link, reportHref }: { lang: Lang; kit: GuideKit; first: SkillSheet; next: SkillSheet[]; link: GuideLink; reportHref: string }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  const all = [first, ...next];
+  const sources = [...new Map(all.flatMap((skill) => [...skill.sources, ...(skill.advice?.sources ?? [])]).map((x) => [x.url, x])).values()];
+  const advice = first.advice!;
+  return (
+    <div className={styles.sheet} data-agent-sheet="skills-kit">
+      <Chapters>
+        <Chapter chapter="head" as="header">
+          <h1 className={styles.title}>{say(lang, kit.title)}</h1>
+          <p className={styles.lead}>{say(lang, kit.lead)}</p>
+          <p className={styles.reading}>{say(lang, kit.intro)}</p>
+        </Chapter>
+        <Chapter chapter="first" width="wide" title={t(`Le premier skill à installer : ${skillTitle(first, lang)}`, `The first skill to install: ${skillTitle(first, lang)}`)}>
+          <div className={styles.view}>
+            <SkillBrief advice={advice} lang={lang} />
+            <SkillCues skill={first} lang={lang} />
+            <section className={styles.adviceGroup} aria-label={t("Comment l'avoir", "How to get it")}>
+              <h3 className={styles.adviceHead}>{t("Comment l'avoir", "How to get it")}</h3>
+              <SkillPlug skill={first} advice={advice} lang={lang} />
+            </section>
+            <section className={styles.adviceGroup}>
+              <h3 className={styles.adviceHead}>{t("L'avis d'un free", "A freelancer's view")}</h3>
+              <p className={styles.reading}>{raise(say(lang, advice.verdict))}</p>
+              <p className={styles.reading}>{link(`/skills/${first.slug}`, linkClass(), <>{t("La fiche complète", "The full sheet")}<LinkArrow shown /></>)}</p>
+            </section>
+          </div>
+        </Chapter>
+        {next.length > 0 && (
+          <Chapter chapter="next" width="wide" title={t("Pour la suite", "For later")} lead={t("Quand le premier fait partie de vos habitudes, pas avant.", "Once the first is part of your routine, not before.")}>
+            <ul className={styles.adviceCards}>
+              {next.map((skill) => (
+                <GuideCard key={skill.slug} icon={<FileText />} palette="sky" title={skillTitle(skill, lang)}
+                  action={link(`/skills/${skill.slug}`, linkClass(), <>{t("Voir le skill", "See the skill")}<LinkArrow shown /></>)}>
+                  {raise(say(lang, skill.advice?.tagline ?? skill.summary))}
+                  <span className={styles.meta}> {skillCues(skill, lang).filter((cue) => cue.id !== "risk").map((cue) => cue.value).join(" · ")}</span>
+                </GuideCard>
+              ))}
+            </ul>
+          </Chapter>
+        )}
+        <Chapter chapter="annex" tone="notes" width="wide">
+          <Sources lang={lang} reportHref={reportHref} groups={[{ title: t("Pages des éditeurs", "Vendors' pages"), links: pageTitles(sources, lang) }]} />
+        </Chapter>
       </Chapters>
     </div>
   );

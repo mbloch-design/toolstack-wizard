@@ -1,0 +1,46 @@
+{
+  "kits": [
+    {
+      "id": "graphiste",
+      "status": "ready",
+      "title": {
+        "fr": "Freelance graphiste",
+        "en": "Freelance designer"
+      },
+      "lead": {
+        "fr": "Montrer votre travail et le restituer au client, sans y passer la soirée.",
+        "en": "Show your work and present it to the client without losing the evening."
+      },
+      "intro": {
+        "fr": "Un graphiste livre autant de présentations que de visuels : concepts, restitutions, devis. Commencez par le skill qui fabrique la présentation, puis ajoutez le reste quand vous en avez besoin. Aucun skill de création graphique n'est encore dans notre sélection : nous n'en listons un que lorsqu'il est lu à la source.",
+        "en": "A designer delivers as many presentations as visuals: concepts, debriefs, quotes. Start with the skill that builds the deck, then add the rest when you need it. No graphic-creation skill is in our selection yet: we only list one once it has been read at the source."
+      },
+      "first": "pptx",
+      "next": [
+        "docx",
+        "xlsx"
+      ]
+    },
+    {
+      "id": "consultant",
+      "status": "ready",
+      "title": {
+        "fr": "Consultant·e",
+        "en": "Consultant"
+      },
+      "lead": {
+        "fr": "Propositions, comptes rendus, tableaux de suivi : les livrables qui reviennent chaque semaine.",
+        "en": "Proposals, reports, tracking sheets: the deliverables that come back every week."
+      },
+      "intro": {
+        "fr": "Un consultant vit de livrables : la proposition qui décroche la mission, le compte rendu qui la clôt, le tableau qui suit le budget. Commencez par le skill Word, puis la présentation et le tableur.",
+        "en": "A consultant lives on deliverables: the proposal that wins the assignment, the report that closes it, the sheet that tracks the budget. Start with the Word skill, then the deck and the spreadsheet."
+      },
+      "first": "docx",
+      "next": [
+        "pptx",
+        "xlsx"
+      ]
+    }
+  ]
+}

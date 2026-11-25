@@ -78,7 +78,7 @@ The 1251 records of llms-full.txt are also published split by category family, s
 
 - [AI tools hub (FR)](https://tooltrim.com/fr/agents) · [EN](https://tooltrim.com/en/agents)
 - [Official MCP servers (FR)](https://tooltrim.com/fr/mcp) · [EN](https://tooltrim.com/en/mcp) — 19 sheets, each with a freelancer's advice: verdict, situations, tips and pitfalls.
-- [Official skills (FR)](https://tooltrim.com/fr/skills) · [EN](https://tooltrim.com/en/skills) — 60 sheets.
+- [Official skills (FR)](https://tooltrim.com/fr/skills) · [EN](https://tooltrim.com/en/skills) — 63 sheets.
 - MCP server sheet: `https://tooltrim.com/{lang}/mcp/{slug}`
 - Skill sheet: `https://tooltrim.com/{lang}/skills/{slug}`
 - The full advice of every MCP sheet, in English and French, is at the top of https://tooltrim.com/llms-full.txt, before the tool catalogue.

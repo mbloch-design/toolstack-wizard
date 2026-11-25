@@ -216,11 +216,11 @@ export function skillSeo(skill: SkillInput, lang: Lang): AgentsSeo {
 }
 
 /** The guides' pages (R4, 26/11/2026): a need (« Documents et livrables ») and a vendor's guide, trail hub > skills > page. */
-export function skillGuideSeo(kind: "need" | "vendor", guide: { id: string; title: Pair; lead?: Pair; tagline?: Pair; publisher?: string }, lang: Lang): AgentsSeo {
+export function skillGuideSeo(kind: "need" | "vendor" | "kit", guide: { id: string; title: Pair; lead?: Pair; tagline?: Pair; publisher?: string }, lang: Lang): AgentsSeo {
   const name = pick(lang, guide.title);
-  const title = firstFit([name, kind === "need" ? two(lang, "Skills pour vos livrables", "Skills for your deliverables") : name]);
-  const description = clip(pick(lang, (kind === "need" ? guide.lead : guide.tagline) as Pair), 155);
-  const url = `${AGENTS_SEO_BASE}/${lang}/skills/${kind === "need" ? "needs" : "vendors"}/${guide.id}`;
+  const title = firstFit([name, kind === "need" ? two(lang, "Skills pour vos livrables", "Skills for your deliverables") : kind === "kit" ? two(lang, `Skills pour ${name}`, `Skills for ${name}`) : name]);
+  const description = clip(pick(lang, (kind === "vendor" ? guide.tagline : guide.lead) as Pair), 155);
+  const url = `${AGENTS_SEO_BASE}/${lang}/skills/${kind === "need" ? "needs" : kind === "kit" ? "kits" : "vendors"}/${guide.id}`;
   const trail = agentsTrail(lang, "skills", name);
   const jsonLd = { "@context": "https://schema.org", "@graph": [breadcrumbLd(lang, trail, url)] };
   return { title, description, url, jsonLd, trail };

@@ -18,7 +18,9 @@ const PORT = 4319;
 const ALL = process.argv.includes("--all");
 const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/agents/catalog.json"), "utf8"));
 const paths = ["fr", "en"].flatMap((lang) => [
-  `/${lang}/agents`, `/${lang}/mcp`, `/${lang}/skills`,
+  `/${lang}/agents`, `/${lang}/mcp`, `/${lang}/skills`, `/${lang}/skills/all`,
+  // R4 (26/11/2026): the skills' guides.
+  `/${lang}/skills/needs/documents`, `/${lang}/skills/kits/graphiste`, `/${lang}/skills/kits/consultant`, `/${lang}/skills/vendors/webflow`,
   ...catalog.servers.map((s) => `/${lang}/mcp/${s.slug}`),
   ...(ALL ? catalog.skills : catalog.skills.slice(0, 5)).map((k) => `/${lang}/skills/${k.slug}`),
 ]);

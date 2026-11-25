@@ -110,6 +110,7 @@ Ordre recommandé : R1 puis R2 dans la foulée (ils transforment le travail fait
 - En plus, notre différence : avis de free, situations, conseils et pièges, kit métier avec « commencez par celui-ci », lien avec Ma stack et la fiche outil.
 
 *Pilote v3, à valider par Michael* : l'accueil en trois temps ; **deux kits** (« Freelance graphiste » et « Consultant·e ») avec leur premier skill et leur suite ; les cinq repères sur les cartes et sur les fiches Word, Excel et PowerPoint ; le guide Webflow réduit à ses skills utiles pour un free non développeur, le reste marqué « pour développeurs ». Process économe inchangé (Haiku pour les faits, rédaction à la main des textes de tête, contrôle par script).
+**État pilote v3 (26/11/2026)** : accueil en trois temps, kits `/skills/kits/graphiste` et `/skills/kits/consultant`, cinq repères sur les fiches Word, Excel, PowerPoint et dans le guide Webflow (réduit à ses skills sans programmation, le reste listé « pour développeurs »). Données : `research/agents/skill-kits.json`, repères dans `research/skills/*.json`. Build, `check:agents-seo` (64 pages) et 390 px vérifiés. Limites connues : le kit graphiste n'a pas encore de skill de création graphique lu à la source ; seuls Word, Excel et PowerPoint portent les cinq repères complets (les skills Webflow n'ont que provenance, fonctionne avec et date).
 **[Michael]** : valider le pilote sur 3 skills avant la série.
 
 #### R5 — Entretenir et mesurer (continu)
