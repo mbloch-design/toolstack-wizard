@@ -11451,7 +11451,9 @@
         "license": {
           "id": "Apache-2.0",
           "redistribute": true
-        }
+        },
+        "score": 80,
+        "grade": "B"
       },
       "vitality": {
         "stars": 200311,
@@ -11462,7 +11464,11 @@
         "path": "/skill-files/docx/SKILL.md",
         "source": "https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md",
         "license": "Apache-2.0",
-        "lines": 93
+        "lines": 93,
+        "zip": {
+          "path": "/skill-files/docx/docx.zip",
+          "bytes": 172111
+        }
       },
       "install_where": {
         "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : pour vous (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
@@ -11506,38 +11512,25 @@
         },
         "code": {
           "project": {
-            "steps": [
-              {
-                "fr": "Récupérez le dossier skills/docx du dépôt d'Anthropic (lien « Voir la source »).",
-                "en": "Get the skills/docx folder from Anthropic's repository (the “See the source” link)."
-              },
-              {
-                "fr": "Copiez-le dans .claude/skills/ à la racine de votre projet.",
-                "en": "Copy it into .claude/skills/ at the root of your project."
-              },
-              {
-                "fr": "Si le skill n'apparaît pas, lancez /reload-skills.",
-                "en": "If the skill does not appear, run /reload-skills."
-              }
-            ],
-            "command": "cp -r docx .claude/skills/"
+            "command": "npx skills add anthropics/skills --skill docx -a claude-code",
+            "where": {
+              "fr": "S'installe dans le dossier .claude/skills/ du projet où vous lancez la commande.",
+              "en": "Installs into the .claude/skills/ folder of the project where you run the command."
+            }
           },
           "global": {
-            "steps": [
-              {
-                "fr": "Récupérez le dossier skills/docx du dépôt d'Anthropic (lien « Voir la source »).",
-                "en": "Get the skills/docx folder from Anthropic's repository (the “See the source” link)."
-              },
-              {
-                "fr": "Copiez-le dans ~/.claude/skills/ : il sera disponible dans tous vos projets.",
-                "en": "Copy it into ~/.claude/skills/: it will be available in all your projects."
-              },
-              {
-                "fr": "Si le skill n'apparaît pas, lancez /reload-skills.",
-                "en": "If the skill does not appear, run /reload-skills."
-              }
-            ],
-            "command": "mkdir -p ~/.claude/skills && cp -r docx ~/.claude/skills/"
+            "command": "npx skills add anthropics/skills --skill docx -a claude-code -g",
+            "where": {
+              "fr": "S'installe dans ~/.claude/skills/ : disponible dans tous vos projets.",
+              "en": "Installs into ~/.claude/skills/: available in all your projects."
+            }
+          },
+          "once": {
+            "command": "npx skills use anthropics/skills@docx --agent claude-code",
+            "where": {
+              "fr": "Rien n'est installé : le skill sert une fois, sans rester.",
+              "en": "Nothing is installed: the skill is used once and does not stay."
+            }
           }
         }
       },
@@ -13531,7 +13524,9 @@
         "license": {
           "id": "Apache-2.0",
           "redistribute": true
-        }
+        },
+        "score": 80,
+        "grade": "B"
       },
       "vitality": {
         "stars": 200311,
@@ -13542,7 +13537,11 @@
         "path": "/skill-files/pptx/SKILL.md",
         "source": "https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md",
         "license": "Apache-2.0",
-        "lines": 272
+        "lines": 272,
+        "zip": {
+          "path": "/skill-files/pptx/pptx.zip",
+          "bytes": 185390
+        }
       },
       "install_where": {
         "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : pour vous (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
@@ -15937,7 +15936,9 @@
         "license": {
           "id": "Apache-2.0",
           "redistribute": true
-        }
+        },
+        "score": 90,
+        "grade": "A"
       },
       "vitality": {
         "stars": 200311,
@@ -15948,7 +15949,11 @@
         "path": "/skill-files/xlsx/SKILL.md",
         "source": "https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md",
         "license": "Apache-2.0",
-        "lines": 105
+        "lines": 105,
+        "zip": {
+          "path": "/skill-files/xlsx/xlsx.zip",
+          "bytes": 171793
+        }
       },
       "install_where": {
         "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : pour vous (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",

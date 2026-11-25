@@ -262,7 +262,9 @@
     "license": {
       "id": "Apache-2.0",
       "redistribute": true
-    }
+    },
+    "score": 90,
+    "grade": "A"
   },
   "vitality": {
     "stars": 200311,
@@ -273,7 +275,11 @@
     "path": "/skill-files/xlsx/SKILL.md",
     "source": "https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md",
     "license": "Apache-2.0",
-    "lines": 105
+    "lines": 105,
+    "zip": {
+      "path": "/skill-files/xlsx/xlsx.zip",
+      "bytes": 171793
+    }
   },
   "install_where": {
     "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : pour vous (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",

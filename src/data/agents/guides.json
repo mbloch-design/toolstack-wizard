@@ -255,5 +255,30 @@
         "/skills"
       ]
     }
-  }
+  },
+  "packs": [
+    {
+      "id": "documents",
+      "path": "/skill-files/packs/documents.zip",
+      "bytes": 554204,
+      "members": [
+        {
+          "slug": "docx",
+          "license": "Apache-2.0"
+        },
+        {
+          "slug": "xlsx",
+          "license": "Apache-2.0"
+        },
+        {
+          "slug": "pptx",
+          "license": "Apache-2.0"
+        },
+        {
+          "slug": "pdf",
+          "license": "Apache-2.0"
+        }
+      ]
+    }
+  ]
 }

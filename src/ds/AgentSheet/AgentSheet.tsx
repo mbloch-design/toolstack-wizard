@@ -447,7 +447,8 @@ const indent = (value: string) => { try { return JSON.stringify(JSON.parse(value
  * needs a coding tool, what it teaches your assistant, how to add it (one card per tool, its command to copy), then the
  * page's « Pour aller plus loin » and the sources as notes.
  */
-export function SkillSheetView({ skill, lang, logo, reportHref, related, serverLink, serverName, siblings, skillLink }: {
+export function SkillSheetView({ skill, lang, logo, reportHref, related, serverLink, serverName, siblings, skillLink, pack }: {
+  pack?: SkillPack;
   /** The sheets of the same kind, as « Skills proches », and how to link to one. */
   siblings?: SkillSheet[]; skillLink?: (to: string, className: string, content: ReactNode) => ReactNode;
   skill: SkillSheet; lang: Lang;
@@ -459,7 +460,7 @@ export function SkillSheetView({ skill, lang, logo, reportHref, related, serverL
   /** The server and the tool, the vendor's other skills (the page composes it). */
   related?: ReactNode;
 }) {
-  if (skill.advice && skill.layout === "directory") return <SkillDirectorySheet skill={skill} advice={skill.advice} lang={lang} logo={logo} reportHref={reportHref} siblings={siblings} skillLink={skillLink} />;
+  if (skill.advice && skill.layout === "directory") return <SkillDirectorySheet skill={skill} advice={skill.advice} lang={lang} logo={logo} reportHref={reportHref} siblings={siblings} skillLink={skillLink} pack={pack} />;
   if (skill.advice) return <SkillAdviceSheet skill={skill} advice={skill.advice} lang={lang} logo={logo} reportHref={reportHref} related={related} serverLink={serverLink} serverName={serverName} />;
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const agents = skill.agents.map((a) => (a === "any" ? t("tout assistant", "any assistant") : clientName(a, lang)));
@@ -516,101 +517,155 @@ export function SkillSheetView({ skill, lang, logo, reportHref, related, serverL
 
 
 
-/**
- * A skill's sheet laid out like the directories (26/11/2026), then ToolTrim's own lines. Top to bottom: name and origin,
- * one line, tags, what it works with, a free's view with one example, for whom, the analysis, the install card (one tab per
- * assistant, steps a non-developer can follow), get the SKILL.md, the author, nearby skills. No counters, no votes.
- */
-function SkillDirectorySheet({ skill, advice, lang, logo, reportHref, siblings, skillLink }: {
+function SkillDirectorySheet({ skill, advice, lang, logo, reportHref, siblings, skillLink, pack }: {
   skill: SkillSheet; advice: NonNullable<SkillSheet["advice"]>; lang: Lang; logo?: ReactNode; reportHref: string; siblings?: SkillSheet[];
   skillLink?: (to: string, className: string, content: ReactNode) => ReactNode;
+  pack?: SkillPack;
 }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  const [where, setWhere] = useState<"web" | "code">("web");
-  const [scope, setScope] = useState<"project" | "global">("project");
-  const guide = skill.install_guide;
   const works = (skill.works_with ?? []).map((w) => WORKS_WITH[w][lang === "en" ? 1 : 0]);
   const sources = [...skill.sources, ...advice.sources.filter((x) => !skill.sources.some((y) => y.url === x.url))];
-  const steps = (items: Pair[], command?: string) => (
-    <ol className={styles.steps}>
-      {items.map((step, index) => (
-        <li key={step.fr} className={styles.stepCard}><span className={styles.stepNumber} aria-hidden="true">{index + 1}</span><p className={styles.reading}>{say(lang, step)}</p></li>
-      ))}
-      {command && <li className={styles.stepCard}><CopyBlock value={command} type="command" lang={lang} label={t("Copier la commande", "Copy the command")} /></li>}
-    </ol>
-  );
+  const a = skill.analysis;
   return (
     <div className={styles.sheet} data-agent-sheet="skill" data-layout="directory">
-      <Chapters>
-        <Chapter chapter="head" as="header">
-          <div className={styles.titleRow}>
-            {logo && <span className={styles.titleLogo} aria-hidden="true">{logo}</span>}
-            <h1 className={styles.title}>{skillTitle(skill, lang)}</h1>
-          </div>
-          <p className={styles.lead}>{raise(say(lang, advice.tagline))}</p>
-          <p className={styles.trust}>{t(`Officiel, publié par ${skill.publisher} · vérifié le ${longDate(skill.checked_on ?? skill.verified_on, lang)}`, `Official, published by ${skill.publisher} · checked on ${longDate(skill.checked_on ?? skill.verified_on, lang)}`)}</p>
-          {skill.tags && <ul className={styles.chips} aria-label={t("Catégories", "Categories")}>{skill.tags.map((tag) => <li key={tag.fr} className={styles.chip}>{say(lang, tag)}</li>)}</ul>}
-          <div className={styles.chipRow}>
-            <span className={styles.cueLabel}>{t("Fonctionne avec", "Works with")}</span>
-            <ul className={styles.chips}>{works.map((w) => <li key={w} className={styles.chip}>{w}</li>)}</ul>
-          </div>
-          <p className={styles.reading}><span className={styles.strong}>{t("L'avis d'un free : ", "A freelancer's view: ")}</span>{raise(say(lang, advice.verdict))} {t("Exemple : ", "Example: ")}{say(lang, advice.situations[0].ask)}</p>
-          <p className={styles.reading}><span className={styles.strong}>{t("Pour vous si : ", "For you if: ")}</span>{lower(say(lang, advice.for))}</p>
-          <p className={styles.reading}><span className={styles.strong}>{t("Pas pour vous si : ", "Not for you if: ")}</span>{lower(say(lang, advice.not_for))}</p>
-        </Chapter>
+      <div className={styles.cols}>
+        <div className={styles.colHead}>
+          <Chapters>
+            <Chapter chapter="head" as="header">
+              <div className={styles.titleRow}>
+                {logo && <span className={styles.titleLogo} aria-hidden="true">{logo}</span>}
+                <h1 className={styles.title}>{skillTitle(skill, lang)}</h1>
+              </div>
+              <p className={styles.lead}>{raise(say(lang, advice.tagline))}</p>
+              {a?.grade && <p className={styles.grade} data-grade={a.grade}><span className={styles.gradeLetter}>{t("Note ToolTrim", "ToolTrim grade")} {a.grade}</span><span>{a.score}/100</span><span>{t(`analysé le ${longDate(a.checked_on, lang)}`, `scanned on ${longDate(a.checked_on, lang)}`)}</span></p>}
+              <p className={styles.trust}>{t(`Officiel, publié par ${skill.publisher} · vérifié le ${longDate(skill.checked_on ?? skill.verified_on, lang)}`, `Official, published by ${skill.publisher} · checked on ${longDate(skill.checked_on ?? skill.verified_on, lang)}`)}</p>
+              {skill.tags && <ul className={styles.chips} aria-label={t("Catégories", "Categories")}>{skill.tags.map((tag) => <li key={tag.fr} className={styles.chip}>{say(lang, tag)}</li>)}</ul>}
+              <div className={styles.chipRow}>
+                <span className={styles.cueLabel}>{t("Fonctionne avec", "Works with")}</span>
+                <ul className={styles.chips}>{works.map((w) => <li key={w} className={styles.chip}>{w}</li>)}</ul>
+              </div>
+              <p className={styles.reading}><span className={styles.strong}>{t("L'avis d'un free : ", "A freelancer's view: ")}</span>{raise(say(lang, advice.verdict))} {t("Exemple : ", "Example: ")}{say(lang, advice.situations[0].ask)}</p>
+              <p className={styles.reading}><span className={styles.strong}>{t("Pour vous si : ", "For you if: ")}</span>{lower(say(lang, advice.for))}</p>
+              <p className={styles.reading}><span className={styles.strong}>{t("Pas pour vous si : ", "Not for you if: ")}</span>{lower(say(lang, advice.not_for))}</p>
+            </Chapter>
+          </Chapters>
+        </div>
 
-        {skill.analysis && (
-          <Chapter chapter="analysis" width="wide" title={t("Analyse ToolTrim", "ToolTrim's analysis")}>
-            {skill.risk && <p className={styles.reading}><span className={styles.strong}>{t("Risque : ", "Risk: ")}</span>{say(lang, skill.risk)}</p>}
-            <SkillAnalysis skill={skill} lang={lang} />
-          </Chapter>
-        )}
+        <aside className={styles.colAside} aria-label={t("Installer et récupérer", "Install and get")}>
+          {skill.install_guide && <SkillInstallCard skill={skill} lang={lang} />}
+          {skill.skill_md && <SkillGetCard skill={skill} lang={lang} pack={pack} />}
+        </aside>
 
-        {guide && (
-          <Chapter chapter="plug" width="wide" title={t("Installer", "Install")}>
-            <Tabs label={t("Où utilisez-vous l'IA ?", "Where do you use AI?")} value={where} onChange={setWhere} panelId={`${skill.slug}-install`}
-              tabs={[{ value: "web", label: t("Claude.ai et Claude Desktop", "Claude.ai and Claude Desktop"), icon: <ClientMark client="claude" size={20} /> }, { value: "code", label: "Claude Code", icon: <ClientMark client="claude-code" size={20} /> }]} />
-            <div id={`${skill.slug}-install`} role="tabpanel" className={styles.plugPanel}>
-              {where === "web" ? steps(guide.claude_web.steps) : <>
-                <Tabs label={t("Pour qui ?", "For whom?")} value={scope} onChange={setScope} panelId={`${skill.slug}-scope`}
-                  tabs={[{ value: "project", label: t("Ce projet", "This project") }, { value: "global", label: t("Partout", "Everywhere") }]} />
-                <div id={`${skill.slug}-scope`} role="tabpanel" className={styles.plugPanel}>{steps(guide.code[scope].steps, guide.code[scope].command)}</div>
-              </>}
-            </div>
-          </Chapter>
-        )}
+        <div className={styles.colMain}>
+          <Chapters>
+            {a && (
+              <Chapter chapter="analysis" width="wide" title={t("Analyse ToolTrim", "ToolTrim's analysis")}>
+                {skill.risk && <p className={styles.reading}><span className={styles.strong}>{t("Risque : ", "Risk: ")}</span>{say(lang, skill.risk)}</p>}
+                <SkillAnalysis skill={skill} lang={lang} plain />
+              </Chapter>
+            )}
 
-        {skill.skill_md && (
-          <Chapter chapter="get" width="wide" title={t("Récupérer le skill", "Get the skill")}>
-            <SkillGet skill={skill} lang={lang} />
-          </Chapter>
-        )}
+            {skill.skill_md && (
+              <Chapter chapter="skillmd" width="wide" title="SKILL.md">
+                <SkillMdBlock skill={skill} lang={lang} />
+              </Chapter>
+            )}
 
-        <Chapter chapter="author" width="wide" title={t("Origine", "Origin")}>
-          <p className={styles.reading}>{t(`Publié par ${skill.publisher}.`, `Published by ${skill.publisher}.`)}{skill.skill_md ? t(` Licence ${skill.skill_md.license}.`, ` ${skill.skill_md.license} licence.`) : ""}{skill.vitality ? t(` Dernière mise à jour du dossier : ${longDate(skill.vitality.last_update, lang)}.`, ` Folder last updated: ${longDate(skill.vitality.last_update, lang)}.`) : ""}</p>
-          <p className={styles.reading}><a className={linkClass()} href={advice.origin.url} target="_blank" rel="noopener noreferrer">{advice.origin.label}<ArrowUpRight aria-hidden="true" /></a></p>
-        </Chapter>
+            <Chapter chapter="author" width="wide" title={t("Origine", "Origin")}>
+              <p className={styles.reading}>{t(`Publié par ${skill.publisher}.`, `Published by ${skill.publisher}.`)}{skill.skill_md ? t(` Licence ${skill.skill_md.license}.`, ` ${skill.skill_md.license} licence.`) : ""}{skill.vitality ? t(` Dernière mise à jour du dossier : ${longDate(skill.vitality.last_update, lang)}.`, ` Folder last updated: ${longDate(skill.vitality.last_update, lang)}.`) : ""}</p>
+              <p className={styles.reading}><a className={linkClass()} href={advice.origin.url} target="_blank" rel="noopener noreferrer">{advice.origin.label}<ArrowUpRight aria-hidden="true" /></a></p>
+            </Chapter>
 
-        {siblings && siblings.length > 0 && skillLink && (
-          <Chapter chapter="related" width="wide" title={t("Skills proches", "Related skills")}>
-            <ul className={styles.adviceCards}>
-              {siblings.map((other) => (
-                <li key={other.slug} className={styles.adviceCard}>
-                  <p className={styles.adviceTitle}>{skillTitle(other, lang)}</p>
-                  <p className={styles.text}>{raise(say(lang, other.summary))}</p>
-                  {skillLink(`/skills/${other.slug}`, linkClass(), <>{t("Voir le skill", "See the skill")}<LinkArrow shown /></>)}
-                </li>
-              ))}
-            </ul>
-          </Chapter>
-        )}
+            {siblings && siblings.length > 0 && skillLink && (
+              <Chapter chapter="related" width="wide" title={t("Skills proches", "Related skills")}>
+                <ul className={styles.adviceCards}>
+                  {siblings.map((other) => (
+                    <li key={other.slug} className={styles.adviceCard}>
+                      <p className={styles.adviceTitle}>{skillTitle(other, lang)}</p>
+                      <p className={styles.text}>{raise(say(lang, other.summary))}</p>
+                      {skillLink(`/skills/${other.slug}`, linkClass(), <>{t("Voir le skill", "See the skill")}<LinkArrow shown /></>)}
+                    </li>
+                  ))}
+                </ul>
+              </Chapter>
+            )}
 
-        <Chapter chapter="annex" tone="notes" width="wide">
-          <Sources lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${skill.publisher}`, `At ${skill.publisher}`), links: pageTitles(sources, lang) }]} />
-        </Chapter>
-      </Chapters>
+            <Chapter chapter="annex" tone="notes" width="wide">
+              <Sources lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${skill.publisher}`, `At ${skill.publisher}`), links: pageTitles(sources, lang) }]} />
+            </Chapter>
+          </Chapters>
+        </div>
+      </div>
     </div>
   );
+}
+
+/** « Installer »: a tab per assistant; for a coding tool, project, everywhere or one try; one line to copy, and where it lands. */
+function SkillInstallCard({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  const [where, setWhere] = useState<"web" | "code">("web");
+  const [scope, setScope] = useState<"project" | "global" | "once">("project");
+  const guide = skill.install_guide!;
+  const mode = guide.code[scope];
+  return (
+    <section className={styles.asideCard} aria-labelledby={`${skill.slug}-install-title`}>
+      <h2 id={`${skill.slug}-install-title`} className={styles.adviceTitle}>{t("Installer", "Install")}</h2>
+      <Tabs label={t("Où utilisez-vous l'IA ?", "Where do you use AI?")} value={where} onChange={setWhere} panelId={`${skill.slug}-install`}
+        tabs={[{ value: "web", label: t("Claude.ai et Desktop", "Claude.ai and Desktop"), icon: <ClientMark client="claude" size={20} /> }, { value: "code", label: "Claude Code", icon: <ClientMark client="claude-code" size={20} /> }]} />
+      <div id={`${skill.slug}-install`} role="tabpanel" className={styles.plugPanel}>
+        {where === "web" ? (
+          <ol className={styles.steps}>
+            {guide.claude_web.steps.map((step, index) => (
+              <li key={step.fr} className={styles.stepCard}><span className={styles.stepNumber} aria-hidden="true">{index + 1}</span><p className={styles.reading}>{say(lang, step)}</p></li>
+            ))}
+          </ol>
+        ) : <>
+          <Tabs label={t("Pour qui ?", "For whom?")} value={scope} onChange={setScope} panelId={`${skill.slug}-scope`}
+            tabs={[{ value: "project", label: t("Projet", "Project") }, { value: "global", label: t("Global", "Global") }, { value: "once", label: t("Essai unique", "Try once") }]} />
+          <div id={`${skill.slug}-scope`} role="tabpanel" className={styles.plugPanel}>
+            <CopyBlock value={mode.command} type="command" lang={lang} label={t("Copier", "Copy")} />
+            <p className={styles.meta}>{say(lang, mode.where)}</p>
+          </div>
+        </>}
+      </div>
+    </section>
+  );
+}
+
+type SkillPack = { path: string; bytes: number; members: { slug: string; license: string }[] };
+
+/** « Récupérer »: copy the SKILL.md, download the whole folder as a ZIP (licence permitting), and the category's pack. */
+function SkillGetCard({ skill, lang, pack }: { skill: SkillSheet; lang: Lang; pack?: SkillPack }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  const md = skill.skill_md!;
+  const [copied, setCopied] = useState(false);
+  const copy = () => { void fetch(md.path).then((r) => r.text()).then((body) => navigator.clipboard?.writeText(body)).then(() => { setCopied(true); window.setTimeout(() => setCopied(false), 2000); }).catch(() => undefined); };
+  const size = (bytes: number) => `${Math.max(1, Math.round(bytes / 1024))} ${lang === "en" ? "KB" : "Ko"}`;
+  return (
+    <section className={styles.asideCard} aria-labelledby={`${skill.slug}-get-title`}>
+      <h2 id={`${skill.slug}-get-title`} className={styles.adviceTitle}>{t("Récupérer", "Get it")}</h2>
+      <Button variant="primary" icon={copied ? <Check /> : <Copy />} onClick={copy}>{copied ? t("Copié", "Copied") : t("Copier le SKILL.md", "Copy the SKILL.md")}</Button>
+      {md.zip && <a {...buttonAttrs("secondary")} href={md.zip.path} download>{t(`Télécharger le ZIP (${size(md.zip.bytes)})`, `Download the ZIP (${size(md.zip.bytes)})`)}</a>}
+      <p className={styles.meta}>{t(`Le ZIP contient le dossier entier, scripts compris. Licence ${md.license} : copie et partage permis. Pour Claude.ai, importez-le puis activez-le dans Customize > Skills ; le dossier du skill est à la racine du ZIP, comme Claude le demande.`, `The ZIP holds the whole folder, scripts included. ${md.license} licence: copying and sharing allowed. For Claude.ai, import it then turn it on in Customize > Skills; the skill's folder sits at the root of the ZIP, as Claude asks.`)}</p>
+      {pack && (
+        <>
+          <a {...buttonAttrs("secondary")} href={pack.path} download>{t(`Tous les skills Documents en un ZIP (${size(pack.bytes)})`, `Every Documents skill in one ZIP (${size(pack.bytes)})`)}</a>
+          <p className={styles.meta}>{t(`Contient ${pack.members.map((m) => m.slug).join(", ")}, tous sous licence ouverte. Pour Claude Code : dézippez dans ~/.claude/skills/. Pour Claude.ai, l'aide de Claude ne dit pas si un ZIP peut contenir plusieurs skills : importez un ZIP par skill.`, `Holds ${pack.members.map((m) => m.slug).join(", ")}, all under an open licence. For Claude Code: unzip into ~/.claude/skills/. For Claude.ai, Claude's help does not say whether a ZIP can hold several skills: import one ZIP per skill.`)}</p>
+        </>
+      )}
+    </section>
+  );
+}
+
+/** The SKILL.md in full, in a scrolling code block, as the directories show it. */
+function SkillMdBlock({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
+  const [text, setText] = useState<string | undefined>();
+  useEffect(() => {
+    let live = true;
+    void fetch(skill.skill_md!.path).then((r) => (r.ok ? r.text() : undefined)).then((body) => { if (live) setText(body ?? ""); }).catch(() => { if (live) setText(""); });
+    return () => { live = false; };
+  }, [skill.skill_md]);
+  return <pre className={styles.skillMd} tabIndex={0} aria-label={lang === "en" ? "SKILL.md content" : "Contenu du SKILL.md"}>{text === undefined ? (lang === "en" ? "Loading…" : "Chargement…") : text || (lang === "en" ? "The file could not be loaded." : "Le fichier n'a pas pu être chargé.")}</pre>;
 }
 
 /** The assistants a skill's `agents` names that the sheet knows how to draw as tabs; the others are named in a sentence. */
@@ -816,11 +871,17 @@ function SkillGet({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
 }
 
 /** « Analyse ToolTrim »: four findings in plain words and the method, never a guarantee. */
-function SkillAnalysis({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
+function SkillAnalysis({ skill, lang, plain = false }: { skill: SkillSheet; lang: Lang; plain?: boolean }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const a = skill.analysis!;
   const list = (items: string[], max = 4) => items.slice(0, max).join(", ") + (items.length > max ? "…" : "");
-  const rows = [
+  const plainRows = [
+    { id: "scripts", label: t("Scripts", "Scripts"), value: a.scripts.length ? t("Il fait tourner des scripts pour fabriquer le fichier, dans l'espace de Claude ou chez vous avec Claude Code.", "It runs scripts to build the file, in Claude's workspace or on your machine with Claude Code.") : t("Il ne lance aucun script.", "It runs no script.") },
+    { id: "packages", label: t("Installations", "Installs"), value: a.packages.length ? t("Avec un outil de code, il peut vous demander d'installer des paquets.", "With a coding tool, it may ask you to install packages.") : t("Il ne demande rien à installer.", "It asks for nothing to install.") },
+    { id: "network", label: t("Internet", "Internet"), value: a.network.length ? t("Il contient des appels vers internet.", "It contains calls to the internet.") : t("Il n'appelle aucun site : son mode d'emploi n'en contient pas.", "It calls no website: its instructions contain none.") },
+    { id: "license", label: t("Licence", "Licence"), value: a.license.redistribute ? t(`${a.license.id} : vous pouvez le copier et le partager.`, `${a.license.id}: you may copy and share it.`) : t("Licence qui ne permet pas de le redistribuer.", "A licence that does not allow redistribution.") },
+  ];
+  const rows = plain ? plainRows : [
     { id: "scripts", label: t("Scripts", "Scripts"), value: a.scripts.length ? t(`Oui : il fait appel à ${a.scripts.length} scripts (${list(a.scripts.map((s) => s.replace(/^scripts\//, "")), 3)}).`, `Yes: it calls ${a.scripts.length} scripts (${list(a.scripts.map((s) => s.replace(/^scripts\//, "")), 3)}).`) : t("Aucun script repéré.", "No script found.") },
     { id: "packages", label: t("Paquets", "Packages"), value: a.packages.length ? t(`Il cite des paquets à installer : ${list(a.packages)}.`, `It mentions packages to install: ${list(a.packages)}.`) : t("Aucun paquet à installer repéré.", "No package to install found.") },
     { id: "network", label: t("Internet", "Internet"), value: a.network.length ? t(`Il contient des appels réseau (${list(a.network)}).`, `It contains network calls (${list(a.network)}).`) : t("Aucun appel réseau repéré dans le SKILL.md.", "No network call found in the SKILL.md.") },
@@ -830,7 +891,7 @@ function SkillAnalysis({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
     <dl className={styles.cues}>
       {rows.map((row) => <div key={row.id} className={styles.cue}><dt className={styles.cueLabel}>{row.label}</dt><dd className={styles.cueValue}>{row.value}</dd></div>)}
     </dl>
-    <p className={styles.meta}>{t(`Analyse du ${longDate(a.checked_on, lang)}. Un script cherche des commandes et des mots dans le SKILL.md : c'est un repérage, pas une garantie. Il ne voit pas ce que contiennent les scripts eux-mêmes.`, `Analysis of ${longDate(a.checked_on, lang)}. A script searches the SKILL.md for commands and words: it is a scan, not a guarantee. It does not see what the scripts themselves contain.`)}</p>
+    <p className={styles.meta}>{plain && a.score !== undefined ? t("Note : 100 points, moins 10 s'il lance des scripts, 10 s'il demande des installations, 25 s'il appelle internet, 20 si la licence interdit de le partager. Les noms de scripts et de paquets sont dans le SKILL.md ci-dessous. ", "Grade: 100 points, minus 10 if it runs scripts, 10 if it asks for installs, 25 if it calls the internet, 20 if the licence forbids sharing it. Script and package names are in the SKILL.md below. ") : ""}{t(`Analyse du ${longDate(a.checked_on, lang)}. Un script cherche des commandes et des mots dans le SKILL.md : c'est un repérage, pas une garantie. Il ne voit pas ce que contiennent les scripts eux-mêmes.`, `Analysis of ${longDate(a.checked_on, lang)}. A script searches the SKILL.md for commands and words: it is a scan, not a guarantee. It does not see what the scripts themselves contain.`)}</p>
   </>;
 }
 

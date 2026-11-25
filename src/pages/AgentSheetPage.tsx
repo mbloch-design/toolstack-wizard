@@ -19,6 +19,7 @@ import { AGENT_SHEET_JSONLD_ID, serverSeo, skillSeo } from "@/lib/agentsSeo";
 import { atoms } from "@/ds/atoms";
 import { LinkArrow, linkClass } from "@/ds/Button/Button";
 import catalog from "@/data/agents/catalog.json";
+import guides from "@/data/agents/guides.json";
 import { cardLine, skillTitle, cardSentence, clientName, forEveryone, say, serverName, skillFoot, type Lang, type McpSheet, type SkillSheet } from "@/lib/agents";
 import NotFound from "@/pages/NotFound";
 import { useAgentAssistant } from "@/hooks/useAgentAssistant";
@@ -136,6 +137,7 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
       {server
         ? <McpSheetView sheet={server} logo={host ? <Logo tool={host} size={40} /> : undefined} title={t(`Brancher ${hostName} à votre assistant`, `Plug ${hostName} into your assistant`) as string} toolName={hostName} lang={lang} pageUrl={url} reportHref={reportHref} related={related} />
         : <SkillSheetView skill={skill!} lang={lang} logo={host ? <Logo tool={host} size={40} /> : undefined} reportHref={reportHref} related={related}
+          pack={(guides.packs as unknown as { path: string; bytes: number; members: { slug: string; license: string }[] }[] | undefined)?.find((p) => p.members.some((m) => m.slug === skill!.slug))}
           siblings={SKILLS.filter((k) => k.category === skill!.category && k.slug !== skill!.slug && k.advice).slice(0, 5)}
           skillLink={(to: string, className: string, content: ReactNode) => <Link to={`${prefix}${to}`} className={className}>{content}</Link>}
           {...(skill!.server ? { serverName: `${hostName} MCP`, serverLink: (className: string, content: ReactNode) => <Link to={`${prefix}/mcp/${skill!.server}`} className={className}>{content}</Link> } : {})} />}

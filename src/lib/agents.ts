@@ -147,14 +147,14 @@ export interface SkillSheet {
   provenance?: "official" | "vendor" | "community"; works_with?: ("claude_web" | "chatgpt" | "code_tool")[]; setup_minutes?: number;
   risk?: Pair & { level: "read_only" | "runs_code" | "network" }; checked_on?: string;
   /** « Analyse ToolTrim »: found by a script in the SKILL.md, never a guarantee. */
-  analysis?: { checked_on: string; scripts: string[]; runs?: string[]; packages: string[]; network: string[]; license: { id: string; redistribute: boolean } };
+  analysis?: { score?: number; grade?: "A" | "B" | "C" | "D"; checked_on: string; scripts: string[]; runs?: string[]; packages: string[]; network: string[]; license: { id: string; redistribute: boolean } };
   vitality?: { stars: number; last_update: string; read_on: string };
   install_where?: Pair;
   /** A sheet laid out like the directories, with a step-by-step install card per assistant. */
   layout?: "directory"; tags?: Pair[];
-  install_guide?: { claude_web: { steps: Pair[]; command?: string }; code: { project: { steps: Pair[]; command?: string }; global: { steps: Pair[]; command?: string } } };
+  install_guide?: { claude_web: { steps: Pair[] }; code: Record<"project" | "global" | "once", { command: string; where: Pair }> };
   /** The SKILL.md we serve (only under a licence that allows it), and where it comes from. */
-  skill_md?: { path: string; source: string; license: string; lines: number };
+  skill_md?: { path: string; source: string; license: string; lines: number; zip?: { path: string; bytes: number } };
 }
 
 /** A skill's name for people: its readable name when it has one, else its own. */

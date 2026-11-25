@@ -17,7 +17,12 @@ export function analyze(skillMd, licenseText) {
   const license = /Apache License/i.test(licenseText) ? { id: "Apache-2.0", redistribute: true }
     : /MIT License|Permission is hereby granted, free of charge/i.test(licenseText) ? { id: "MIT", redistribute: true }
     : { id: "unknown", redistribute: false };
-  return { scripts, runs, packages: [...new Set(installs)].sort(), network, license };
+  const packages = [...new Set(installs)].sort();
+  // ToolTrim's note: 100 points, minus 10 if it calls scripts, 10 if it asks to install packages, 25 if it reaches the
+  // network, 20 if its licence does not allow redistribution. A scan of the SKILL.md, not a guarantee.
+  const score = 100 - (scripts.length ? 10 : 0) - (packages.length ? 10 : 0) - (network.length ? 25 : 0) - (license.redistribute ? 0 : 20);
+  const grade = score >= 90 ? "A" : score >= 75 ? "B" : score >= 60 ? "C" : "D";
+  return { scripts, runs, packages, network, license, score, grade };
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

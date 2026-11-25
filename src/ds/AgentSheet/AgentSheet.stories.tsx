@@ -309,9 +309,10 @@ export const SkillComplete: Story = {
   play: async ({ canvas, canvasElement, globals }) => {
     const fr = globals.lang !== "en";
     // Laid out like the directories: the head carries the one line, the chips and a free's view; no counters.
-    await expect(chapters(canvasElement)).toEqual(["head", "analysis", "plug", "get", "author", "annex"]);
+    await expect(chapters(canvasElement)).toEqual(["head", "analysis", "skillmd", "author", "annex"]);
     await expect(canvas.getByRole("heading", { level: 2, name: fr ? /Analyse ToolTrim/ : /ToolTrim's analysis/ })).toBeVisible();
     await expect(canvas.getByRole("button", { name: fr ? /Copier le SKILL.md/ : /Copy the SKILL.md/ })).toBeVisible();
+    await expect(canvasElement.querySelector("[data-grade]")).not.toBeNull();
     await expect(canvas.getByText(fr ? /Pour vous si/ : /For you if/)).toBeVisible();
   },
 };

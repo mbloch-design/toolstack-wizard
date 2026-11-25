@@ -876,3 +876,98 @@
   gap: var(--tt-space-2) var(--tt-space-4);
   align-items: baseline;
 }
+
+/* The directory-style sheet on two columns (26/11/2026): the content on the left, the actions on the right and in view as
+   you scroll; on a phone the actions come right under the head. */
+.cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-gap-head);
+  min-width: 0;
+}
+
+.colHead,
+.colMain,
+.colAside {
+  min-width: 0;
+}
+
+.colAside {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-gap-group);
+  align-content: start;
+}
+
+@media (width >= 1200px) {
+  .cols {
+    grid-template-columns: minmax(0, 1fr) 380px;
+    grid-template-areas: "head aside" "main aside";
+    align-items: start;
+    gap: 0 var(--tt-gap-head);
+  }
+
+  .colHead {
+    grid-area: head;
+  }
+
+  .colMain {
+    grid-area: main;
+  }
+
+  .colAside {
+    grid-area: aside;
+    position: sticky;
+    top: var(--tt-space-8);
+  }
+}
+
+/* ToolTrim's note, near the title: the letter, the score out of 100, the date. */
+.grade {
+  composes: note from "../atoms.module.css";
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-1) var(--tt-space-3);
+  align-items: baseline;
+}
+
+.gradeLetter {
+  padding: 0 var(--tt-space-3);
+  border-radius: var(--tt-r-pill, 999px);
+  background: var(--tt-tile);
+  font-weight: var(--tt-w-em);
+}
+
+/* A card of the aside: grey on white, 32 inside like the others. */
+.asideCard {
+  display: grid;
+  min-width: 0;
+  gap: var(--tt-space-4);
+  align-content: start;
+  padding: var(--tt-space-8);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+}
+
+.asideCard .steps {
+  grid-template-columns: 1fr;
+}
+
+/* In the aside the steps are lines, not cards: the number beside its sentence. */
+.asideCard .stepCard {
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--tt-space-3);
+  align-items: baseline;
+  padding: 0;
+  background: transparent;
+}
+
+.asideCard .stepNumber {
+  font: var(--tt-title-m-font);
+}
+
+@media (width >= 1200px) {
+  .colMain {
+    padding-top: var(--tt-gap-head);
+  }
+}

@@ -336,19 +336,21 @@ export function validateSkillSheet(skill, { catalogSlugs, serverSlugs } = {}) {
   if ("checked_on" in (skill || {}) && !DATE.test(skill.checked_on || "")) errors.push(`${at} : checked_on, date`);
   if ("analysis" in (skill || {})) {
     const a = skill.analysis, names = (x) => Array.isArray(x) && x.every(isText);
+    if (a && ("score" in a || "grade" in a) && (!Number.isInteger(a.score) || a.score < 0 || a.score > 100 || !["A", "B", "C", "D"].includes(a.grade))) errors.push(`${at} : analysis.score entier de 0 à 100 et grade A à D`);
     if (!DATE.test(a?.checked_on || "") || !names(a?.scripts) || !names(a?.packages) || !names(a?.network) || !isText(a?.license?.id) || typeof a?.license?.redistribute !== "boolean") errors.push(`${at} : analysis (checked_on, scripts, packages, network, license {id, redistribute})`);
   }
   if ("vitality" in (skill || {}) && !(Number.isInteger(skill.vitality?.stars) && skill.vitality.stars >= 0 && DATE.test(skill.vitality?.last_update || "") && DATE.test(skill.vitality?.read_on || ""))) errors.push(`${at} : vitality (stars, last_update, read_on)`);
   if ("layout" in (skill || {}) && skill.layout !== "directory") errors.push(`${at} : layout, « directory » ou absent`);
   if ("tags" in (skill || {}) && (!Array.isArray(skill.tags) || !skill.tags.every(isPair))) errors.push(`${at} : tags fr/en`);
   if ("install_guide" in (skill || {})) {
-    const g = skill.install_guide, steps = (x) => Array.isArray(x?.steps) && x.steps.length >= 2 && x.steps.every(isPair) && (x.command === undefined || isText(x.command));
-    if (!steps(g?.claude_web) || !steps(g?.code?.project) || !steps(g?.code?.global)) errors.push(`${at} : install_guide (claude_web, code.project, code.global : 2 étapes fr/en au moins, commande facultative)`);
+    const g = skill.install_guide, mode = (x) => isText(x?.command) && !/\n/.test(x.command) && isPair(x?.where);
+    if (!(Array.isArray(g?.claude_web?.steps) && g.claude_web.steps.length >= 2 && g.claude_web.steps.every(isPair)) || !mode(g?.code?.project) || !mode(g?.code?.global) || !mode(g?.code?.once)) errors.push(`${at} : install_guide (claude_web.steps ; code.project, code.global, code.once : commande sur une ligne et phrase « où » fr/en)`);
   }
   if ("install_where" in (skill || {}) && !isPair(skill.install_where)) errors.push(`${at} : install_where fr/en`);
   // The SKILL.md is shown and copied only when the licence lets anyone redistribute it.
   if ("skill_md" in (skill || {})) {
     const m = skill.skill_md;
+    if (m?.zip && !(/^\/skill-files\/[\w-]+\/[\w-]+\.zip$/.test(m.zip.path || "") && Number.isInteger(m.zip.bytes))) errors.push(`${at} : skill_md.zip (path, bytes)`);
     if (!/^\/skill-files\/[\w-]+\/SKILL\.md$/.test(m?.path || "") || !isUrl(m?.source) || !isText(m?.license)) errors.push(`${at} : skill_md (path, source, license)`);
     if (skill.analysis?.license?.redistribute !== true) errors.push(`${at} : skill_md sans licence qui permet la redistribution`);
   }
@@ -427,6 +429,11 @@ export function validateSkillKits(table, skills) {
 
 export function validateSkillGuides(table, skills) {
   const errors = [];
+  // A pack of ZIPs only holds skills whose licence allows redistribution.
+  for (const pack of table?.packs ?? []) {
+    if (!/^\/skill-files\/packs\/[\w-]+\.zip$/.test(pack?.path || "") || !Array.isArray(pack?.members) || pack.members.length < 2) errors.push(`pack ${pack?.id ?? "?"} : path et au moins deux membres`);
+    for (const member of pack?.members ?? []) if (!["Apache-2.0", "MIT"].includes(member?.license)) errors.push(`pack ${pack.id} : ${member?.slug} sans licence qui permet la redistribution`);
+  }
   const bySlug = new Map(skills.map((skill) => [skill.slug, skill]));
   const ids = new Set();
   const needs = table?.needs;
