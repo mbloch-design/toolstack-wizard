@@ -10,8 +10,8 @@
     "en": "Slack's official server lets your assistant search and read messages, threads, files and canvases, create channels and canvases, and send or schedule messages. It is limited to published or internal apps and a few partner assistants, under admin control."
   },
   "card": {
-    "fr": "Retrouver un fil, résumer un canal, répondre.",
-    "en": "Find a thread, summarise a channel, reply."
+    "fr": "Le fil client ou le fichier perdu, retrouvé.",
+    "en": "The client thread or the lost file, found."
   },
   "meta_description": {
     "fr": "Slack dans votre assistant IA : un fil client rattrapé, le fichier égaré retrouvé sans défiler. L'avis d'un free : chaque envoi passe par votre accord.",

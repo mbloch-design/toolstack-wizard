@@ -10,8 +10,8 @@
     "en": "Tally's official server, in beta, lets your assistant create a form from a description, edit it, publish it and read responses. It cannot delete forms or responses, and it is free on every plan."
   },
   "card": {
-    "fr": "Créer un formulaire et lire ses réponses.",
-    "en": "Create a form and read its responses."
+    "fr": "Un formulaire de devis monté en une phrase.",
+    "en": "A quote-request form built from one sentence."
   },
   "meta_description": {
     "fr": "Tally dans Claude ou ChatGPT : un formulaire de devis en une phrase, les retours clients lus pour vous. Rien n'est supprimé ; serveur en bêta, relisez.",

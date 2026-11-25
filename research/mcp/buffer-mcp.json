@@ -10,8 +10,8 @@
     "en": "Buffer's official server lets your assistant read your queue and analytics, draft and schedule posts, and publish them right away if asked. It can also permanently delete a post. The server is included on every plan, including the free one."
   },
   "card": {
-    "fr": "Publier vos posts et lire leurs chiffres.",
-    "en": "Publish your posts and read their results."
+    "fr": "Le post rédigé et mis en file. Vous relisez.",
+    "en": "Your post drafted and queued. You review it."
   },
   "meta_description": {
     "fr": "Buffer dans Claude ou ChatGPT : le post de la semaine rédigé, mis en file, relu par vous. L'avis d'un free : une confirmation avant chaque publication.",

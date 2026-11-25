@@ -10,8 +10,8 @@
     "en": "HubSpot's official server opens the CRM, campaigns, content and social posts to your assistant. Creating or editing a CRM record requires explicit confirmation, and no deletion is documented."
   },
   "card": {
-    "fr": "Consulter et mettre à jour CRM et campagnes.",
-    "en": "Read and update your CRM and campaigns."
+    "fr": "La relance après l'appel, notée pour vous.",
+    "en": "The follow-up after a call, logged for you."
   },
   "meta_description": {
     "fr": "HubSpot dans votre assistant IA : la note et la relance après un appel, votre pipeline en une réponse. L'assistant ne supprime rien et attend votre accord.",

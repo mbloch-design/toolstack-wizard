@@ -10,8 +10,8 @@
     "en": "Google Analytics' official server lets your assistant read your accounts, properties and reports, realtime included. It is installed on your computer with Python and Google Cloud credentials: the most technical one in this section."
   },
   "card": {
-    "fr": "Lire vos chiffres de trafic, en temps réel aussi.",
-    "en": "Read your traffic figures, realtime included."
+    "fr": "Le bilan du mois, si un terminal ne fait pas peur.",
+    "en": "The monthly review, if a terminal is fine by you."
   },
   "meta_description": {
     "fr": "Google Analytics dans Claude : le bilan du mois et le trafic en direct, en lecture seule. L'avis d'un free : utile si un terminal ne vous fait pas peur.",

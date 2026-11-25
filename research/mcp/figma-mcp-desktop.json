@@ -10,8 +10,8 @@
     "en": "Figma's desktop server runs inside the Figma app on your computer. It reads your designs but does not write to your files, and needs a Dev or Full seat on a paid plan."
   },
   "card": {
-    "fr": "Lire les maquettes ouvertes dans l'app de bureau.",
-    "en": "Read the mockups open in the desktop app."
+    "fr": "Pour celles et ceux qui codent la maquette.",
+    "en": "For people who turn mockups into code."
   },
   "meta_description": {
     "fr": "Le MCP de bureau de Figma, pour coder dans Claude Code, Cursor ou VS Code : la frame sélectionnée devient du code fidèle, sans toucher à la maquette.",

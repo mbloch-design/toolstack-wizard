@@ -10,8 +10,8 @@
     "en": "Stripe's official server gives your assistant access to your account: reading data, creating objects and, with Treasury, sending or converting money after a human confirmation in the Dashboard. The server is in beta."
   },
   "card": {
-    "fr": "Suivre vos paiements et votre solde.",
-    "en": "Keep track of your payments and balance."
+    "fr": "Les impayés en une question. Testez d'abord.",
+    "en": "Unpaid invoices in one question. Test first."
   },
   "meta_description": {
     "fr": "Stripe dans Claude ou ChatGPT : qui vous doit quoi, une facture ou un lien de paiement à relire. L'assistant agit sur votre vrai compte : testez d'abord.",

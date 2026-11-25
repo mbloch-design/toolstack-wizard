@@ -10,8 +10,8 @@
     "en": "Make's official server turns your active scenarios into actions your assistant can run; on a paid plan it can also view and edit scenarios, connections and data stores. Make publishes no named tool list: tools depend on your scenarios and the permissions you grant."
   },
   "card": {
-    "fr": "Lancer vos scénarios Make en une phrase.",
-    "en": "Run your Make scenarios in one sentence."
+    "fr": "Vos scénarios lancés en une phrase.",
+    "en": "Your scenarios run from one sentence."
   },
   "meta_description": {
     "fr": "Make dans Claude : vos scénarios lancés en une phrase, la facture client partie sans ouvrir Make. L'avis d'un free : sans scénario prêt, rien à lancer.",

@@ -12,8 +12,8 @@
         "en": "Ahrefs' official server brings your SEO data (keywords, backlinks, rankings) into your assistant, and can manage social media posts. It needs a paid plan from Lite and uses your plan's API units."
       },
       "card": {
-        "fr": "Vos mots-clés, liens et positions SEO.",
-        "en": "Your SEO keywords, links and rankings."
+        "fr": "Le bilan SEO du mois, sans exporter de tableau.",
+        "en": "The monthly SEO report, with no spreadsheet."
       },
       "meta_description": {
         "fr": "Ahrefs dans Claude ou ChatGPT, l'avis d'un free : le bilan SEO du mois sans export, les liens des concurrents à démarcher. Des questions courtes, précises.",
@@ -361,8 +361,8 @@
         "en": "Airtable's official server connects your assistant to your bases: records, tables, fields, interfaces and automation drafts. It can also delete records and whole tables, and can be limited to chosen bases."
       },
       "card": {
-        "fr": "Chercher, ajouter et modifier vos enregistrements.",
-        "en": "Search, add and edit the records of your bases."
+        "fr": "Vos bases interrogées en langage courant.",
+        "en": "Your bases queried in plain language."
       },
       "meta_description": {
         "fr": "Airtable dans Claude, ChatGPT ou Gemini : vos relances clients et prospects gérées en langage courant. L'avis d'un free : n'ouvrez que les bases utiles.",
@@ -1052,8 +1052,8 @@
         "en": "Buffer's official server lets your assistant read your queue and analytics, draft and schedule posts, and publish them right away if asked. It can also permanently delete a post. The server is included on every plan, including the free one."
       },
       "card": {
-        "fr": "Publier vos posts et lire leurs chiffres.",
-        "en": "Publish your posts and read their results."
+        "fr": "Le post rédigé et mis en file. Vous relisez.",
+        "en": "Your post drafted and queued. You review it."
       },
       "meta_description": {
         "fr": "Buffer dans Claude ou ChatGPT : le post de la semaine rédigé, mis en file, relu par vous. L'avis d'un free : une confirmation avant chaque publication.",
@@ -1561,8 +1561,8 @@
         "en": "Calendly's official server lets your assistant find your open slots, book and cancel meetings, and edit your event types and availability. No paid plan is required. Calendly documents no confirmation step before acting."
       },
       "card": {
-        "fr": "Trouver, réserver ou annuler un rendez-vous.",
-        "en": "Find a slot, book or cancel a meeting."
+        "fr": "Vos créneaux trouvés en une phrase.",
+        "en": "Your open slots found in one sentence."
       },
       "meta_description": {
         "fr": "Calendly dans Claude ou ChatGPT : des créneaux à proposer au client, votre semaine résumée. L'avis d'un free : l'assistant peut annuler, gardez la main.",
@@ -2177,8 +2177,8 @@
         "en": "Canva's official connector lets your assistant search your designs, generate new ones from a description, edit, export and comment on them. The published tool list has no deletion; brand features need a Pro plan."
       },
       "card": {
-        "fr": "Créer un visuel d'une phrase, exporter un design.",
-        "en": "Create a visual from a sentence, export a design."
+        "fr": "Le premier jet sans page blanche. Pas la finition.",
+        "en": "A first draft, no blank page. Not the finish."
       },
       "meta_description": {
         "fr": "Canva dans votre assistant IA : un post et sa story d'une seule mise en page, une présentation tirée de vos notes. Et ce qui reste réservé à Canva Pro.",
@@ -2822,8 +2822,8 @@
         "en": "ClickUp's official server lets your assistant manage tasks, docs, comments, time and messages, in your name and with your permissions. It can send a task to Trash and post chat messages; calls are capped by plan."
       },
       "card": {
-        "fr": "Suivre vos tâches, documents et temps passé.",
-        "en": "Track your tasks, docs and time spent."
+        "fr": "Retards repérés, heures prêtes pour la facture.",
+        "en": "Delays spotted, hours ready for the invoice."
       },
       "meta_description": {
         "fr": "ClickUp dans Claude ou ChatGPT : retards repérés, heures prêtes pour la facture, tâches créées. L'avis d'un free : l'assistant écrit en votre nom, validez.",
@@ -3622,8 +3622,8 @@
         "en": "Figma's desktop server runs inside the Figma app on your computer. It reads your designs but does not write to your files, and needs a Dev or Full seat on a paid plan."
       },
       "card": {
-        "fr": "Lire les maquettes ouvertes dans l'app de bureau.",
-        "en": "Read the mockups open in the desktop app."
+        "fr": "Pour celles et ceux qui codent la maquette.",
+        "en": "For people who turn mockups into code."
       },
       "meta_description": {
         "fr": "Le MCP de bureau de Figma, pour coder dans Claude Code, Cursor ou VS Code : la frame sélectionnée devient du code fidèle, sans toucher à la maquette.",
@@ -4016,8 +4016,8 @@
         "en": "Figma's online server gives your assistant your designs' context (components, variables, layout) and, in beta, the ability to create and edit in your files. It is the one to prefer: nothing to install."
       },
       "card": {
-        "fr": "Lire vos maquettes et en créer, en ligne.",
-        "en": "Read your mockups and create new ones, online."
+        "fr": "Une maquette documentée, rien à installer.",
+        "en": "A documented mockup, nothing to install."
       },
       "meta_description": {
         "fr": "Le serveur Figma en ligne, à choisir par défaut : rien à installer, la doc d'une maquette sans l'écrire, un écran fait de vos composants, à relire.",
@@ -4675,8 +4675,8 @@
         "en": "Google Analytics' official server lets your assistant read your accounts, properties and reports, realtime included. It is installed on your computer with Python and Google Cloud credentials: the most technical one in this section."
       },
       "card": {
-        "fr": "Lire vos chiffres de trafic, en temps réel aussi.",
-        "en": "Read your traffic figures, realtime included."
+        "fr": "Le bilan du mois, si un terminal ne fait pas peur.",
+        "en": "The monthly review, if a terminal is fine by you."
       },
       "meta_description": {
         "fr": "Google Analytics dans Claude : le bilan du mois et le trafic en direct, en lecture seule. L'avis d'un free : utile si un terminal ne vous fait pas peur.",
@@ -5071,8 +5071,8 @@
         "en": "HubSpot's official server opens the CRM, campaigns, content and social posts to your assistant. Creating or editing a CRM record requires explicit confirmation, and no deletion is documented."
       },
       "card": {
-        "fr": "Consulter et mettre à jour CRM et campagnes.",
-        "en": "Read and update your CRM and campaigns."
+        "fr": "La relance après l'appel, notée pour vous.",
+        "en": "The follow-up after a call, logged for you."
       },
       "meta_description": {
         "fr": "HubSpot dans votre assistant IA : la note et la relance après un appel, votre pipeline en une réponse. L'assistant ne supprime rien et attend votre accord.",
@@ -5663,8 +5663,8 @@
         "en": "Make's official server turns your active scenarios into actions your assistant can run; on a paid plan it can also view and edit scenarios, connections and data stores. Make publishes no named tool list: tools depend on your scenarios and the permissions you grant."
       },
       "card": {
-        "fr": "Lancer vos scénarios Make en une phrase.",
-        "en": "Run your Make scenarios in one sentence."
+        "fr": "Vos scénarios lancés en une phrase.",
+        "en": "Your scenarios run from one sentence."
       },
       "meta_description": {
         "fr": "Make dans Claude : vos scénarios lancés en une phrase, la facture client partie sans ouvrir Make. L'avis d'un free : sans scénario prêt, rien à lancer.",
@@ -6111,8 +6111,8 @@
         "en": "Miro's official server lets your assistant read and summarise your boards, create frames, notes, diagrams and comments on them, and share boards and spaces with other people. It works on every plan, free included."
       },
       "card": {
-        "fr": "Résumer vos tableaux et en créer de nouveaux.",
-        "en": "Summarise your boards and create new ones."
+        "fr": "Le compte rendu d'atelier, sans recopier.",
+        "en": "Workshop minutes, without retyping a thing."
       },
       "meta_description": {
         "fr": "Miro dans Claude, ChatGPT ou Copilot : le compte rendu d'atelier sans recopier les post-it, le projet posé. L'assistant peut partager : gardez la main.",
@@ -6840,8 +6840,8 @@
         "en": "Notion's official server gives your assistant access to your Notion pages, databases, comments, files and calendar. It can read, create, edit and move things to trash, always within your own permissions."
       },
       "card": {
-        "fr": "Retrouver, résumer et créer des pages dans Notion.",
-        "en": "Find, summarise and create pages in Notion."
+        "fr": "Vos pages retrouvées et résumées, sans Notion AI.",
+        "en": "Your pages found and summed up, no Notion AI."
       },
       "meta_description": {
         "fr": "Notion dans Claude, ChatGPT ou Gemini : l'historique d'un client avant l'appel, vos relances d'impayés prêtes. L'avis d'un free, sans payer Notion AI.",
@@ -7733,8 +7733,8 @@
         "en": "Shopify offers official integrations for Claude, ChatGPT, Gemini, Copilot and other assistants: read orders and analytics, create products, collections and discounts, edit a theme. Refunds, payments and store settings stay blocked, even with write access."
       },
       "card": {
-        "fr": "Suivre commandes et stocks, créer des produits.",
-        "en": "Track orders and stock, create products."
+        "fr": "Vos ventes en une question, l'argent protégé.",
+        "en": "Your sales in one question, money protected."
       },
       "meta_description": {
         "fr": "Shopify dans Claude, ChatGPT ou Gemini : vos ventes de la semaine en une question, les ruptures repérées à temps. Remboursements et paiements bloqués.",
@@ -8422,8 +8422,8 @@
         "en": "Slack's official server lets your assistant search and read messages, threads, files and canvases, create channels and canvases, and send or schedule messages. It is limited to published or internal apps and a few partner assistants, under admin control."
       },
       "card": {
-        "fr": "Retrouver un fil, résumer un canal, répondre.",
-        "en": "Find a thread, summarise a channel, reply."
+        "fr": "Le fil client ou le fichier perdu, retrouvé.",
+        "en": "The client thread or the lost file, found."
       },
       "meta_description": {
         "fr": "Slack dans votre assistant IA : un fil client rattrapé, le fichier égaré retrouvé sans défiler. L'avis d'un free : chaque envoi passe par votre accord.",
@@ -8797,8 +8797,8 @@
         "en": "Stripe's official server gives your assistant access to your account: reading data, creating objects and, with Treasury, sending or converting money after a human confirmation in the Dashboard. The server is in beta."
       },
       "card": {
-        "fr": "Suivre vos paiements et votre solde.",
-        "en": "Keep track of your payments and balance."
+        "fr": "Les impayés en une question. Testez d'abord.",
+        "en": "Unpaid invoices in one question. Test first."
       },
       "meta_description": {
         "fr": "Stripe dans Claude ou ChatGPT : qui vous doit quoi, une facture ou un lien de paiement à relire. L'assistant agit sur votre vrai compte : testez d'abord.",
@@ -9359,8 +9359,8 @@
         "en": "Tally's official server, in beta, lets your assistant create a form from a description, edit it, publish it and read responses. It cannot delete forms or responses, and it is free on every plan."
       },
       "card": {
-        "fr": "Créer un formulaire et lire ses réponses.",
-        "en": "Create a form and read its responses."
+        "fr": "Un formulaire de devis monté en une phrase.",
+        "en": "A quote-request form built from one sentence."
       },
       "meta_description": {
         "fr": "Tally dans Claude ou ChatGPT : un formulaire de devis en une phrase, les retours clients lus pour vous. Rien n'est supprimé ; serveur en bêta, relisez.",
@@ -9758,8 +9758,8 @@
         "en": "Webflow's official server lets your assistant read and edit your site (pages, styles, components, CMS, assets), then publish it live. Access is granted site by site, by the owner or an admin."
       },
       "card": {
-        "fr": "Lire et modifier votre site, jusqu'à le publier.",
-        "en": "Read and edit your site, then publish it."
+        "fr": "Le CMS rangé, les liens cassés traqués.",
+        "en": "Your CMS tidied, broken links tracked down."
       },
       "meta_description": {
         "fr": "Webflow dans Claude ou ChatGPT : l'article de blog en place, les liens cassés traqués. L'avis d'un free : voyez toujours ce qui a changé avant de publier.",
@@ -10393,8 +10393,8 @@
         "en": "Zapier MCP puts the actions of thousands of apps connected to your Zapier account within your assistant's reach: search, create, send. You choose the actions exposed, and each successful action uses two tasks from your plan."
       },
       "card": {
-        "fr": "Agir dans vos applis via vos actions activées.",
-        "en": "Act in your apps through the actions you enable."
+        "fr": "Le passe-partout des outils sans serveur.",
+        "en": "The master key for tools without a server."
       },
       "meta_description": {
         "fr": "Zapier dans Claude ou ChatGPT, le passe-partout des outils sans serveur : une relance client, un tableur à jour. Chaque action puise dans vos tâches.",

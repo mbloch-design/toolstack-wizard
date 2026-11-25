@@ -10,8 +10,8 @@
     "en": "Ahrefs' official server brings your SEO data (keywords, backlinks, rankings) into your assistant, and can manage social media posts. It needs a paid plan from Lite and uses your plan's API units."
   },
   "card": {
-    "fr": "Vos mots-clés, liens et positions SEO.",
-    "en": "Your SEO keywords, links and rankings."
+    "fr": "Le bilan SEO du mois, sans exporter de tableau.",
+    "en": "The monthly SEO report, with no spreadsheet."
   },
   "meta_description": {
     "fr": "Ahrefs dans Claude ou ChatGPT, l'avis d'un free : le bilan SEO du mois sans export, les liens des concurrents à démarcher. Des questions courtes, précises.",

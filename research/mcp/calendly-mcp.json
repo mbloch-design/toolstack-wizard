@@ -10,8 +10,8 @@
     "en": "Calendly's official server lets your assistant find your open slots, book and cancel meetings, and edit your event types and availability. No paid plan is required. Calendly documents no confirmation step before acting."
   },
   "card": {
-    "fr": "Trouver, réserver ou annuler un rendez-vous.",
-    "en": "Find a slot, book or cancel a meeting."
+    "fr": "Vos créneaux trouvés en une phrase.",
+    "en": "Your open slots found in one sentence."
   },
   "meta_description": {
     "fr": "Calendly dans Claude ou ChatGPT : des créneaux à proposer au client, votre semaine résumée. L'avis d'un free : l'assistant peut annuler, gardez la main.",
