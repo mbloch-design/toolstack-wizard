@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
-import { SITUATION_SCENES, agentAccessIndex, projectAgentAccess, validateAgentBlock, validateMcpSheet, validateNeeds, validateRecipes } from "./agent-access.mjs";
+import { SITUATION_SCENES, agentAccessIndex, projectAgentAccess, validateAgentBlock, validateMcpSheet, validateNeeds, validateRecipes, validateSkillSheet } from "./agent-access.mjs";
 
 const official = {
   mcp: "official",
@@ -138,5 +138,31 @@ describe("recipes between two tools (step 6)", () => {
   it("refuses a tool the server sheet does not list, and a side with no tool", () => {
     expect(validateRecipes(recipe({ "calendly-mcp": ["meetings-delete_everything"], "notion-mcp": ["notion-create-pages"] }), servers).join(" ")).toMatch(/absent de la fiche calendly-mcp/);
     expect(validateRecipes(recipe({ "calendly-mcp": ["meetings-list_events"] }), servers).join(" ")).toMatch(/aucun outil cité pour notion-mcp/);
+  });
+});
+
+describe("validateSkillSheet advice (R4)", () => {
+  const src = "https://example.com/skill";
+  const pair = (fr, en = fr) => ({ fr, en });
+  const skill = (advice) => ({
+    slug: "demo", name: "demo", publisher: "Acme", official: true, host_tool: undefined, summary: pair("Résumé"), agents: ["any"], install: [],
+    verified_on: "2026-11-25", docs_url: src, sources: [{ label: "Docs", url: src }], ...(advice ? { advice } : {}),
+  });
+  const good = () => ({
+    verdict: { ...pair("Un avis net."), source: src },
+    situations: [{ title: pair("Un lundi chargé"), ask: pair("Fais le point."), gain: pair("Le lundi en deux minutes"), source: src, icon: "week" }],
+    tips: [{ ...pair("Un conseil."), title: pair("Partir d'un modèle"), source: src, icon: "brief" }, { ...pair("Un autre."), title: pair("Relire avant d'envoyer"), source: src, icon: "confirm" }],
+    sources: [{ label: "Docs", url: src }],
+  });
+  it("accepts a sheet without advice and a complete one", () => {
+    expect(validateSkillSheet(skill())).toEqual([]);
+    expect(validateSkillSheet(skill(good()))).toEqual([]);
+  });
+  it("refuses a long gain, a long tip title, an unknown icon, a missing tip and an unlisted source", () => {
+    const a = good(); a.situations[0].gain = pair("un gain bien trop long pour tenir en huit mots ici"); expect(validateSkillSheet(skill(a)).join()).toMatch(/situations/);
+    const b = good(); b.tips[0].title = pair("un titre de conseil beaucoup trop long ici"); expect(validateSkillSheet(skill(b)).join()).toMatch(/tips/);
+    const c = good(); c.tips[0].icon = "nope"; expect(validateSkillSheet(skill(c)).join()).toMatch(/tips/);
+    const d = good(); d.tips.pop(); expect(validateSkillSheet(skill(d)).join()).toMatch(/tips/);
+    const e = good(); e.tips[0].source = "https://other.example/x"; expect(validateSkillSheet(skill(e)).join()).toMatch(/source non listée/);
   });
 });

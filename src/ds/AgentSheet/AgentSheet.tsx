@@ -468,9 +468,16 @@ export function SkillSheetView({ skill, lang, logo, reportHref, related }: {
           </div>
           {/* The technical name stays at hand (step 9): the slug the coding tool knows, copied in one click. */}
           {skill.display_name && <p className={styles.meta}>{t("Nom technique : ", "Technical name: ")}<CopyText value={skill.name} lang={lang} /></p>}
-          <p className={styles.lead}>{everyone
-            ? t(`Un savoir-faire officiel de ${skill.publisher}, sans rien installer : il vient avec le branchement.`, `Official know-how from ${skill.publisher}, nothing to install: it comes with the connection.`)
-            : t(`Pour développeurs : un savoir-faire officiel de ${skill.publisher}, à installer dans votre outil de code.`, `For developers: official know-how from ${skill.publisher}, to install in your coding tool.`)}</p>
+          {/* R4 (25/11/2026): a freelancer's verdict leads when the sheet has one, the fact of the hook follows. */}
+          {(() => {
+            const hook = everyone
+              ? t(`Un savoir-faire officiel de ${skill.publisher}, sans rien installer : il vient avec le branchement.`, `Official know-how from ${skill.publisher}, nothing to install: it comes with the connection.`)
+              : t(`Pour développeurs : un savoir-faire officiel de ${skill.publisher}, à installer dans votre outil de code.`, `For developers: official know-how from ${skill.publisher}, to install in your coding tool.`);
+            return skill.advice ? <>
+              <p className={styles.lead} data-verdict="">{raise(say(lang, skill.advice.verdict))}</p>
+              <p className={styles.reading}>{hook}</p>
+            </> : <p className={styles.lead}>{hook}</p>;
+          })()}
           <p className={styles.trust}>{t(`Officiel, publié par ${skill.publisher} · vérifié le ${longDate(skill.verified_on, lang)}`, `Official, published by ${skill.publisher} · checked on ${longDate(skill.verified_on, lang)}`)}</p>
         </Chapter>
 
@@ -480,6 +487,20 @@ export function SkillSheetView({ skill, lang, logo, reportHref, related }: {
           {skill.example && <Prompt text={say(lang, skill.example)} lang={lang} />}
           {skill.requires && <p className={styles.reading}><span className={styles.strong}>{t("Il vous faut : ", "You need: ")}</span>{lower(say(lang, skill.requires))}</p>}
         </Chapter>
+
+        {skill.advice && (
+          <Chapter chapter="ask" width="wide" title={t("Ce que ça change pour vous", "What changes for you")}
+            lead={t("Des situations de tous les jours, et ce qu'il suffit d'écrire à votre assistant.", "Everyday situations, and what to write to your assistant.")}>
+            <ol className={styles.cards}>
+              {skill.advice.situations.map((situation) => <SituationCard key={situation.ask.fr} situation={situation} lang={lang} />)}
+            </ol>
+          </Chapter>
+        )}
+        {skill.advice && (
+          <Chapter chapter="advice" width="wide" title={t("D'un free à l'autre", "From one freelancer to another")}>
+            <AdviceText advice={skill.advice} lang={lang} />
+          </Chapter>
+        )}
 
         <Chapter chapter="plug" width="wide" title={t("L'ajouter", "Add it")}
           lead={everyone ? t(`Rien à installer : ${agents.join(", ")} le lit une fois ${skill.publisher} branché.`, `Nothing to install: ${agents.join(", ")} reads it once ${skill.publisher} is plugged in.`)
@@ -590,7 +611,7 @@ function ControlColumns({ sheet, lang }: { sheet: McpSheet; lang: Lang }) {
  * each pitfall is a light grey card — its line icon in colour on top, its short title as the headline, its sentence
  * (and, for a pitfall, its way around) below. Tips first, then what gets stuck, each group under its marker.
  */
-function AdviceText({ advice, lang }: { advice: McpAdvice; lang: Lang }) {
+function AdviceText({ advice, lang }: { advice: Pick<McpAdvice, "tips"> & { pitfalls?: McpAdvice["pitfalls"] }; lang: Lang }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const id = useId();
   const group = (key: "tips" | "pitfalls", head: string, items: McpAdvice["pitfalls"]) => (
@@ -613,7 +634,7 @@ function AdviceText({ advice, lang }: { advice: McpAdvice; lang: Lang }) {
   return (
     <div className={styles.advice}>
       {group("tips", t("Ce qui marche", "What works"), advice.tips)}
-      {group("pitfalls", t("Là où ça coince", "Where it falls short"), advice.pitfalls)}
+      {advice.pitfalls && group("pitfalls", t("Là où ça coince", "Where it falls short"), advice.pitfalls)}
     </div>
   );
 }

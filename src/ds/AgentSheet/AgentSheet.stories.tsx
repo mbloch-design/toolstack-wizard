@@ -302,3 +302,14 @@ export const CopierDepuisLEtape: Story = {
     await waitFor(() => expect(id).toHaveAttribute("data-copied"));
   },
 };
+
+/** R4 (25/11/2026): a skill with a freelancer's advice: the verdict leads, then the situations and the tips (no pitfalls). */
+export const SkillWithAdvice: Story = {
+  render: (_args, context) => <SkillSheetView skill={skillStates.notionSkills} lang={context.globals.lang} reportHref={REPORT} />,
+  play: async ({ canvas, canvasElement, globals }) => {
+    const fr = globals.lang !== "en";
+    await expect(chapters(canvasElement)).toEqual(["head", "teach", "ask", "advice", "plug", "annex"]);
+    await expect(canvas.getByRole("heading", { level: 2, name: fr ? /D'un free à l'autre/ : /From one freelancer to another/ })).toBeVisible();
+    await expect(canvas.queryByText(fr ? /Là où ça coince/ : /Where it falls short/)).toBeNull();
+  },
+};

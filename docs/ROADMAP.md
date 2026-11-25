@@ -75,6 +75,8 @@ Ordre recommandé : R1 puis R2 dans la foulée (ils transforment le travail fait
 1. Schéma `advice` réduit pour `research/skills/*.json` : `verdict`, 1 ou 2 `situations`, 2 ou 3 `tips`, sources ; garde dans `validateSkillSheet`.
 2. Recherche sourcée par lots de 10 (même brief que les serveurs, mêmes règles), relue avant intégration.
 3. `SkillSheetView` reprend les cartes de situation et de conseils de la fiche serveur.
+**État (25/11/2026)** : schéma, garde (`validateSkillAdvice`), affichage (`SkillSheetView`, story `SkillWithAdvice`) et script de contrôle `scripts/check-skill-advice.mjs` faits ; pilote rédigé sur `notion-skills`, `stripe-best-practices`, `webflow-safe-publish` (1 appel Haiku pour les 3).
+**Process de la série (57 restants)** : lots de 10 ; pour chaque lot, un brief court (`research/skills/*.json` déjà sourcés + une lecture de la `docs_url` par le sous-agent), un seul appel Haiku par lot, sortie JSON dans un fichier ; `node scripts/check-skill-advice.mjs <fichier>` puis correction à la main de ce qu'il signale ; intégration, `node scripts/project-agents.mjs --check`, `npm run guard:agent-access`. Michael relit un échantillon de 2 ou 3 skills par lot.
 **[Michael]** : valider le pilote sur 3 skills avant la série.
 
 #### R5 — Entretenir et mesurer (continu)

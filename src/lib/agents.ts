@@ -111,6 +111,13 @@ export interface McpAdvice {
   sources: { label: string; url: string }[];
 }
 
+export interface SkillAdvice {
+  verdict: Pair & { source: string };
+  situations: McpAdvice["situations"];
+  tips: Sourced[];
+  sources: { label: string; url: string }[];
+}
+
 export interface SkillSheet {
   slug: string; name: string; publisher: string; official: true; host_tool: string; server: string | null; category: string | null;
   summary: Pair; agents: string[]; install: InstallRow[]; requires?: Pair; verified_on: string; status?: "ga" | "beta";
@@ -118,6 +125,8 @@ export interface SkillSheet {
   docs_url: string; sources: { label: string; url: string }[];
   /** Step 9 (18/11/2026), from the vendor's pages: what it does for you, a request to try, the search snippet, a readable name. */
   use_case?: Pair; example?: Pair; meta_description?: Pair; display_name?: Pair;
+  /** R4 (25/11/2026): the lighter freelancer's advice, a verdict, one or two situations, two or three tips. */
+  advice?: SkillAdvice;
 }
 
 /** A skill's name for people: its readable name when it has one, else its own. */

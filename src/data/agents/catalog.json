@@ -12730,6 +12730,75 @@
           "url": "https://developers.notion.com/guides/mcp/notion-skills"
         }
       ],
+      "advice": {
+        "verdict": {
+          "fr": "Utile si vous avez des procédures qui reviennent souvent dans Notion : votre assistant peut les suivre sans que vous les recopiiez à chaque fois. Sinon, passez votre tour.",
+          "en": "Useful if you have procedures that come back often in Notion: your assistant can follow them without you copying them each time. Otherwise, skip it.",
+          "source": "https://developers.notion.com/guides/mcp/notion-skills"
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Une réunion à préparer",
+              "en": "A meeting to prepare"
+            },
+            "ask": {
+              "fr": "Prépare le compte rendu de notre réunion de lundi en suivant notre page Skill d'équipe.",
+              "en": "Prepare the summary of our Monday meeting following our team Skill page."
+            },
+            "gain": {
+              "fr": "Le même format à chaque réunion.",
+              "en": "The same format for every meeting."
+            },
+            "source": "https://developers.notion.com/guides/mcp/notion-skills",
+            "icon": "meeting"
+          },
+          {
+            "title": {
+              "fr": "Une mise à jour de projet",
+              "en": "A project update"
+            },
+            "ask": {
+              "fr": "Rédige la mise à jour de projet pour mon client en suivant notre Skill d'équipe.",
+              "en": "Write the project update for my client following our team Skill."
+            },
+            "gain": {
+              "fr": "Une structure identique à chaque envoi.",
+              "en": "The same structure every time."
+            },
+            "source": "https://developers.notion.com/guides/mcp/notion-skills",
+            "icon": "doc"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Vérifier qui peut voir la page",
+              "en": "Check who can see the page"
+            },
+            "fr": "L'assistant n'accède qu'aux Skills que vous avez le droit de voir. Vérifiez les accès avant de vous y fier.",
+            "en": "The assistant only reaches Skills you are allowed to view. Check access before relying on one.",
+            "source": "https://developers.notion.com/guides/mcp/notion-skills",
+            "icon": "rights"
+          },
+          {
+            "title": {
+              "fr": "Transformer une page existante",
+              "en": "Check edit rights first"
+            },
+            "fr": "Une page déjà écrite peut devenir une Skill sans que son contenu change, si vous pouvez la modifier.",
+            "en": "An existing page can become a Skill without its content changing, if you can edit it.",
+            "source": "https://developers.notion.com/guides/mcp/notion-skills",
+            "icon": "draft"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Notion — skills",
+            "url": "https://developers.notion.com/guides/mcp/notion-skills"
+          }
+        ]
+      },
       "host_name": "Notion"
     },
     {
@@ -12979,6 +13048,75 @@
           "url": "https://docs.stripe.com/.well-known/skills/index.json"
         }
       ],
+      "advice": {
+        "verdict": {
+          "fr": "Utile si un agent de code vous aide à brancher Stripe sur votre site : ces skills donnent des repères Stripe récents. Si vous ne codez pas, passez votre tour.",
+          "en": "Useful if a coding agent helps you connect Stripe to your site: these skills give recent Stripe guidance. If you do not code, skip it.",
+          "source": "https://docs.stripe.com/skills.md"
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Choisir l'API de paiement",
+              "en": "Choosing the payment API"
+            },
+            "ask": {
+              "fr": "Dis-moi quelle API Stripe convient pour les abonnements de mon site, et pourquoi.",
+              "en": "Tell me which Stripe API fits subscriptions on my site, and why."
+            },
+            "gain": {
+              "fr": "Une intégration plus juste, dès le départ.",
+              "en": "A better-fitting integration from the start."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "invoice"
+          },
+          {
+            "title": {
+              "fr": "Avant de passer en production",
+              "en": "Before going live"
+            },
+            "ask": {
+              "fr": "Vérifie la configuration Stripe de mon site avant de le passer en production.",
+              "en": "Check my site's Stripe setup before we move it to production."
+            },
+            "gain": {
+              "fr": "Moins de surprises le jour du lancement.",
+              "en": "Fewer surprises on launch day."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "shop"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Installer par la CLI",
+              "en": "Install through the CLI"
+            },
+            "fr": "La page recommande d'installer la CLI Stripe, puis de lancer stripe agent setup, qui détecte vos agents.",
+            "en": "The page recommends installing the Stripe CLI, then running stripe agent setup, which detects your agents.",
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "settings"
+          },
+          {
+            "title": {
+              "fr": "Mettre les skills à jour",
+              "en": "Keep the skills up to date"
+            },
+            "fr": "Une skill installée à la main ne se met pas à jour seule : il faut relancer la mise à jour.",
+            "en": "A skill installed by hand does not update on its own: you have to run the update again.",
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "approve"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Stripe — skills",
+            "url": "https://docs.stripe.com/skills.md"
+          }
+        ]
+      },
       "host_name": "Stripe"
     },
     {
@@ -14335,6 +14473,75 @@
           "url": "https://developers.webflow.com/mcp/reference/skills"
         }
       ],
+      "advice": {
+        "verdict": {
+          "fr": "Utile si vous mettez à jour un site Webflow avec un assistant et voulez voir les changements avant qu'ils partent : rien n'est publié sans votre confirmation. Si vous ne publiez jamais via un assistant, inutile.",
+          "en": "Useful if you update a Webflow site with an assistant and want to see changes before they go out: nothing is published without your confirmation. If you never publish through an assistant, skip it.",
+          "source": "https://developers.webflow.com/mcp/reference/skills"
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Avant de publier une mise à jour",
+              "en": "Before publishing an update"
+            },
+            "ask": {
+              "fr": "Montre-moi ce qui a changé depuis la dernière publication, puis attends mon feu vert avant de publier.",
+              "en": "Show me what changed since the last publish, then wait for my go-ahead before publishing."
+            },
+            "gain": {
+              "fr": "Les changements visibles avant la mise en ligne.",
+              "en": "See the changes before they go live."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "web"
+          },
+          {
+            "title": {
+              "fr": "Quand le site doit partir en ligne",
+              "en": "When the site must go live"
+            },
+            "ask": {
+              "fr": "Prépare la publication de mon site et attends ma confirmation explicite avant de publier.",
+              "en": "Prepare my site's publication and wait for my explicit confirmation before publishing."
+            },
+            "gain": {
+              "fr": "Rien ne part sans votre accord.",
+              "en": "Nothing goes live without your yes."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "post"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Les contrôles avant publication",
+              "en": "The checks before publishing"
+            },
+            "fr": "La page indique que des contrôles tournent avant la publication, sans en détailler la liste. Demandez-les à l'assistant si vous voulez les connaître.",
+            "en": "The page says checks run before publishing, without listing them. Ask the assistant if you want to know what they are.",
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "approve"
+          },
+          {
+            "title": {
+              "fr": "Prérequis : agent et serveur MCP",
+              "en": "Requirements: agent and MCP server"
+            },
+            "fr": "Il faut un agent compatible avec les skills, avec le serveur MCP Webflow configuré dans cet agent.",
+            "en": "You need an agent that supports skills, with the Webflow MCP server set up in that agent.",
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "settings"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow — skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          }
+        ]
+      },
       "host_name": "Webflow"
     },
     {

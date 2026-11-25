@@ -215,7 +215,9 @@ const ADVICE_ICONS = ["title", "database", "approve", "suggest", "click", "guest
 const SHEET_KEYS = new Set(["slug", "name", "publisher", "official", "host_tool", "category", "summary", "card", "meta_description", "examples", "for", "not_for", "control", "plan_words", "first_requests", "troubleshoot", "verified_on", "status", "transport", "auth", "access", "plan", "plan_note", "capabilities", "setup", "safeguards", "tools", "tools_note", "install", "clients", "skills", "note", "claude_directory", "docs_url", "sources", "advice"]);
 const SKILL_KEYS = new Set(["slug", "name", "publisher", "official", "host_tool", "server", "category", "summary", "agents", "install", "requires", "verified_on", "status", "docs_url", "sources",
   // Step 9 (18/11/2026), from the vendors' pages: what it does for you, a request to try, the search snippet, a readable name.
-  "use_case", "example", "meta_description", "display_name"]);
+  "use_case", "example", "meta_description", "display_name",
+  // R4 (25/11/2026): the lighter freelancer's advice, a verdict, one or two situations, two or three tips.
+  "advice"]);
 const isPair = (value) => value && isText(value.fr) && isText(value.en);
 
 function validateInstall(rows, at, errors) {
@@ -330,6 +332,28 @@ export function validateSkillSheet(skill, { catalogSlugs, serverSlugs } = {}) {
   if ("example" in (skill || {}) && (!isPair(skill.example) || [skill.example.fr, skill.example.en].some((text) => text.length > 120 || /[«»“”"]/.test(text)))) errors.push(`${at} : example fr/en, 120 signes au plus, sans guillemets`);
   if ("meta_description" in (skill || {}) && (!isPair(skill.meta_description) || [skill.meta_description.fr, skill.meta_description.en].some((text) => text.length < 120 || text.length > 155))) errors.push(`${at} : meta_description fr/en, de 120 à 155 signes`);
   if ("display_name" in (skill || {}) && !isPair(skill.display_name)) errors.push(`${at} : display_name fr/en`);
+  if ("advice" in (skill || {})) errors.push(...validateSkillAdvice(skill.advice, at));
+  return errors;
+}
+
+const words = (text) => String(text).trim().split(/\s+/).length;
+
+/** R4: the skills' advice, lighter than the servers' (no intro, no pitfalls). Every cited source is listed in advice.sources. */
+function validateSkillAdvice(a, at) {
+  const errors = [];
+  const sourced = (item) => isUrl(item?.source);
+  if (!a || !isPair(a.verdict) || !isUrl(a.verdict.source)) errors.push(`${at} : advice.verdict fr/en et sa source`);
+  if (!Array.isArray(a?.situations) || a.situations.length < 1 || a.situations.length > 2
+    || !a.situations.every((x) => isPair(x?.title) && isPair(x?.ask) && isPair(x?.gain) && sourced(x) && SITUATION_ICONS.includes(x?.icon)
+      && [x.title.fr, x.title.en].every((text) => text.length <= 60) && [x.gain.fr, x.gain.en].every((text) => words(text) <= 8)))
+    errors.push(`${at} : advice.situations, 1 ou 2 (titre sur une ligne, gain de 8 mots au plus, demande, source, icône parmi ${SITUATION_ICONS.join(", ")})`);
+  if (!Array.isArray(a?.tips) || a.tips.length < 2 || a.tips.length > 3
+    || !a.tips.every((x) => isPair(x) && sourced(x) && isPair(x.title) && [x.title.fr, x.title.en].every((text) => words(text) <= 6) && ADVICE_ICONS.includes(x.icon)))
+    errors.push(`${at} : advice.tips, 2 ou 3 conseils fr/en sourcés (titre de 6 mots au plus, icône parmi ${ADVICE_ICONS.join(", ")})`);
+  if (!Array.isArray(a?.sources) || !a.sources.length || !a.sources.every((x) => isText(x?.label) && isUrl(x?.url))) errors.push(`${at} : advice.sources requises`);
+  const listed = new Set((a?.sources ?? []).map((x) => x.url));
+  for (const url of [a?.verdict?.source, ...(a?.situations ?? []).map((x) => x.source), ...(a?.tips ?? []).map((x) => x.source)])
+    if (url && !listed.has(url)) errors.push(`${at} : advice, source non listée ${url}`);
   return errors;
 }
 

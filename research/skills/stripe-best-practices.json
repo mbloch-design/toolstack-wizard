@@ -61,5 +61,74 @@
       "label": "Stripe — source consultée",
       "url": "https://docs.stripe.com/.well-known/skills/index.json"
     }
-  ]
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Utile si un agent de code vous aide à brancher Stripe sur votre site : ces skills donnent des repères Stripe récents. Si vous ne codez pas, passez votre tour.",
+      "en": "Useful if a coding agent helps you connect Stripe to your site: these skills give recent Stripe guidance. If you do not code, skip it.",
+      "source": "https://docs.stripe.com/skills.md"
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Choisir l'API de paiement",
+          "en": "Choosing the payment API"
+        },
+        "ask": {
+          "fr": "Dis-moi quelle API Stripe convient pour les abonnements de mon site, et pourquoi.",
+          "en": "Tell me which Stripe API fits subscriptions on my site, and why."
+        },
+        "gain": {
+          "fr": "Une intégration plus juste, dès le départ.",
+          "en": "A better-fitting integration from the start."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "invoice"
+      },
+      {
+        "title": {
+          "fr": "Avant de passer en production",
+          "en": "Before going live"
+        },
+        "ask": {
+          "fr": "Vérifie la configuration Stripe de mon site avant de le passer en production.",
+          "en": "Check my site's Stripe setup before we move it to production."
+        },
+        "gain": {
+          "fr": "Moins de surprises le jour du lancement.",
+          "en": "Fewer surprises on launch day."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "shop"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Installer par la CLI",
+          "en": "Install through the CLI"
+        },
+        "fr": "La page recommande d'installer la CLI Stripe, puis de lancer stripe agent setup, qui détecte vos agents.",
+        "en": "The page recommends installing the Stripe CLI, then running stripe agent setup, which detects your agents.",
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "settings"
+      },
+      {
+        "title": {
+          "fr": "Mettre les skills à jour",
+          "en": "Keep the skills up to date"
+        },
+        "fr": "Une skill installée à la main ne se met pas à jour seule : il faut relancer la mise à jour.",
+        "en": "A skill installed by hand does not update on its own: you have to run the update again.",
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "approve"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stripe — skills",
+        "url": "https://docs.stripe.com/skills.md"
+      }
+    ]
+  }
 }

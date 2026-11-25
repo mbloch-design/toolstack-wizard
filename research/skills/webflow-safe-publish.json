@@ -55,5 +55,74 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
-  ]
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Utile si vous mettez à jour un site Webflow avec un assistant et voulez voir les changements avant qu'ils partent : rien n'est publié sans votre confirmation. Si vous ne publiez jamais via un assistant, inutile.",
+      "en": "Useful if you update a Webflow site with an assistant and want to see changes before they go out: nothing is published without your confirmation. If you never publish through an assistant, skip it.",
+      "source": "https://developers.webflow.com/mcp/reference/skills"
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Avant de publier une mise à jour",
+          "en": "Before publishing an update"
+        },
+        "ask": {
+          "fr": "Montre-moi ce qui a changé depuis la dernière publication, puis attends mon feu vert avant de publier.",
+          "en": "Show me what changed since the last publish, then wait for my go-ahead before publishing."
+        },
+        "gain": {
+          "fr": "Les changements visibles avant la mise en ligne.",
+          "en": "See the changes before they go live."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "web"
+      },
+      {
+        "title": {
+          "fr": "Quand le site doit partir en ligne",
+          "en": "When the site must go live"
+        },
+        "ask": {
+          "fr": "Prépare la publication de mon site et attends ma confirmation explicite avant de publier.",
+          "en": "Prepare my site's publication and wait for my explicit confirmation before publishing."
+        },
+        "gain": {
+          "fr": "Rien ne part sans votre accord.",
+          "en": "Nothing goes live without your yes."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "post"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Les contrôles avant publication",
+          "en": "The checks before publishing"
+        },
+        "fr": "La page indique que des contrôles tournent avant la publication, sans en détailler la liste. Demandez-les à l'assistant si vous voulez les connaître.",
+        "en": "The page says checks run before publishing, without listing them. Ask the assistant if you want to know what they are.",
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "approve"
+      },
+      {
+        "title": {
+          "fr": "Prérequis : agent et serveur MCP",
+          "en": "Requirements: agent and MCP server"
+        },
+        "fr": "Il faut un agent compatible avec les skills, avec le serveur MCP Webflow configuré dans cet agent.",
+        "en": "You need an agent that supports skills, with the Webflow MCP server set up in that agent.",
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "settings"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow — skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      }
+    ]
+  }
 }
