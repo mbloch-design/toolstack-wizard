@@ -1276,3 +1276,199 @@
   min-width: 0;
   max-width: min(100%, 520px);
 }
+
+/* The hub as a home page (R4): a two-column hero with a pencil scene, a three-step band, equal cards, task tiles, one solid band. */
+.heroCols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-8);
+  align-items: center;
+}
+
+.heroText {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-6);
+  justify-items: start;
+  min-width: 0;
+}
+
+.heroArt {
+  display: none;
+  width: 66%;
+  height: 96px;
+  margin-block: var(--tt-space-6);
+  transform: scale(1.5);
+  transform-origin: left center;
+}
+
+.devText {
+  composes: note from "../atoms.module.css";
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-1);
+  width: 100%;
+  min-width: 0;
+  justify-items: start;
+}
+
+.devCode {
+  composes: note from "../atoms.module.css";
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.steps3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: var(--tt-gap-group);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step3 {
+  display: flex;
+  gap: var(--tt-space-4);
+  align-items: center;
+}
+
+.step3Title {
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-title-m-font);
+  letter-spacing: var(--tt-title-m-tracking);
+}
+
+.tilePastille {
+  composes: pastille;
+  flex: none;
+}
+
+.softLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2) var(--tt-space-6);
+  margin-top: var(--tt-space-6);
+}
+
+.recoGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-gap-group);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.recoCard {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: var(--tt-space-4);
+  padding: var(--tt-space-6);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+}
+
+.recoHead {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-4);
+  align-items: center;
+  justify-content: space-between;
+}
+
+.recoName {
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: center;
+  min-width: 0;
+}
+
+.taskTiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--tt-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.taskTile {
+  min-width: 0;
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: center;
+  padding: var(--tt-space-4);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+  color: var(--tt-ink);
+  text-decoration: none;
+  font: var(--tt-note-font);
+}
+
+.taskLabel {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.solidBand {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-4) var(--tt-space-8);
+  align-items: center;
+  padding: var(--tt-space-8);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+}
+
+.bigGrade {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-bg);
+  color: var(--tt-ink);
+  font: var(--tt-title-section-font);
+}
+
+.solidText {
+  display: grid;
+  gap: var(--tt-space-2);
+  flex: 1 1 260px;
+}
+
+@media (width >= 700px) {
+  .recoGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .taskTiles {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (width >= 900px) {
+  .heroCols {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
+  }
+
+  .heroArt {
+    display: block;
+  }
+}
+
+@media (width >= 1000px) {
+  .recoGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .taskTiles {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

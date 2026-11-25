@@ -32,7 +32,7 @@ export const Hub: Story = {
     command="npx skills add anthropics/skills --skill docx -a claude-code" shareHref="/fr/contact"
     categories={(guides.categories as unknown as { id: string; title: { fr: string; en: string }; lead: { fr: string; en: string } }[]).map((cat) => ({ ...cat, count: 3 }))} />,
   play: async ({ canvas, canvasElement, globals }) => {
-    await expect(chapters(canvasElement)).toEqual(["head", "recommended", "security", "new", "categories", "share"]);
+    await expect(chapters(canvasElement)).toEqual(["head", "how", "recommended", "categories", "security", "share"]);
     await expect(canvas.getByRole("heading", { level: 1, name: globals.lang === "en" ? "Skills" : "Les skills" })).toBeVisible();
     await expect(canvas.getByRole("search")).toBeVisible();
   },
