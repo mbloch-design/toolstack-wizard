@@ -922,8 +922,8 @@
       "en": "Shopify offers official integrations for Claude, ChatGPT, Gemini, Copilot and other assistants: read orders and analytics, create products, collections and discounts, edit a theme. Refunds, payments and store settings stay blocked, even with write access."
     },
     "card": {
-      "fr": "Vos ventes en une question, l'argent protégé.",
-      "en": "Your sales in one question, money protected."
+      "fr": "Ventes en une question, sans accès aux paiements.",
+      "en": "Your sales in one question, no access to payments."
     },
     "access": "read_write",
     "plan": "unknown",
@@ -1294,8 +1294,8 @@
       "en": "Zapier MCP puts the actions of thousands of apps connected to your Zapier account within your assistant's reach: search, create, send. You choose the actions exposed, and each successful action uses two tasks from your plan."
     },
     "card": {
-      "fr": "Le passe-partout des outils sans serveur.",
-      "en": "The master key for tools without a server."
+      "fr": "Vos outils sans serveur MCP, branchés via Zapier.",
+      "en": "Tools with no MCP server, plugged in via Zapier."
     },
     "transport": "remote",
     "auth": [

@@ -74,3 +74,11 @@
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+/* On a phone (Michael, 20/11): 16 inside instead of 32, so the request is not squeezed when the card sits in another
+   block (the tool page's « Avec votre assistant »). */
+@media (width <= 639px) {
+  .situation {
+    padding: var(--tt-space-4);
+  }
+}

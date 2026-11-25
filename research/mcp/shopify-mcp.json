@@ -10,8 +10,8 @@
     "en": "Shopify offers official integrations for Claude, ChatGPT, Gemini, Copilot and other assistants: read orders and analytics, create products, collections and discounts, edit a theme. Refunds, payments and store settings stay blocked, even with write access."
   },
   "card": {
-    "fr": "Vos ventes en une question, l'argent protégé.",
-    "en": "Your sales in one question, money protected."
+    "fr": "Ventes en une question, sans accès aux paiements.",
+    "en": "Your sales in one question, no access to payments."
   },
   "meta_description": {
     "fr": "Shopify dans Claude, ChatGPT ou Gemini : vos ventes de la semaine en une question, les ruptures repérées à temps. Remboursements et paiements bloqués.",

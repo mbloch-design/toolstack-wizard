@@ -81,9 +81,11 @@ export default function AgentAccess({ access, lang, toolName, advice, assistant,
         </div>
         {advice?.verdict && <p className={styles.text}><span className={styles.strong}>{t("L'avis d'un free", "A freelancer's view")}</span>{t(" : ", ": ")}{typo(lang === "en" ? advice.verdict.en : advice.verdict.fr)}</p>}
         {!situation && example && <Prompt text={lang === "en" ? example.en : example.fr} lang={lang} {...(marks[0] ? { mark: <ClientMark client={marks[0]} size={20} /> } : {})} />}
-        {actions}
+        {!situation && actions}
       </div>
       {situation && <ul className={styles.situation}><SituationCard situation={situation} lang={lang} /></ul>}
+      {/* The button closes the block (Michael, 20/11): the reader reads the advice and the example before the action. */}
+      {situation && actions}
     </section>
   );
 }

@@ -10,8 +10,8 @@
     "en": "Zapier MCP puts the actions of thousands of apps connected to your Zapier account within your assistant's reach: search, create, send. You choose the actions exposed, and each successful action uses two tasks from your plan."
   },
   "card": {
-    "fr": "Le passe-partout des outils sans serveur.",
-    "en": "The master key for tools without a server."
+    "fr": "Vos outils sans serveur MCP, branchés via Zapier.",
+    "en": "Tools with no MCP server, plugged in via Zapier."
   },
   "meta_description": {
     "fr": "Zapier dans Claude ou ChatGPT, le passe-partout des outils sans serveur : une relance client, un tableur à jour. Chaque action puise dans vos tâches.",
