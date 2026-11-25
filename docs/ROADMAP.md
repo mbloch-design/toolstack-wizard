@@ -84,6 +84,24 @@ Ordre recommandé : R1 puis R2 dans la foulée (ils transforment le travail fait
 4. Données : `research/agents/skill-guides.json` (besoins et guides, contrôlé par la garde), skills généralistes dans `research/skills/` (Anthropic d'abord, puis les autres éditeurs d'assistants, puis quelques skills de la communauté marqués `community`), inventaire des sources dans `research/agents/skill-sources.json`.
 5. Process : un appel Haiku par lot pour extraire les faits sourcés ; les textes qui portent la page (en-têtes, intros, verdicts) sont rédigés à la main ; contrôle par `check-skill-advice.mjs` et la garde.
 6. Pilote à valider : la page d'entrée, le besoin « Documents et livrables » (Word, Excel, PowerPoint d'Anthropic) et le guide Webflow (ses 19 skills du catalogue). Puis les 4 autres besoins, les autres guides d'éditeurs et les skills communautaires.
+
+**Cadrage R4 v3 — le conseiller, pas l'annuaire (Michael, 26/11/2026, après l'état de l'art)**
+
+*État de l'art (relevé le 26/11)* : des géants du volume (SkillsMP ~4 M, Skills Directory ~800 k avec analyse de sécurité, skills.sh de Vercel ~1,5 M classés par installations), des sélections (Top Agent Skills, 197 skills « classés par utilité réelle »), du payant vérifié (Agensi), et des guides métier figés (HubSpot, Customer.io, Useme). Personne n'accompagne le non-développeur ; la confiance est un vrai sujet (341 skills malveillants sur 2 857 relevés en février 2026) ; le conseil qui fait consensus : commencer par **un seul** skill, sur une tâche répétée, sans risque, facile à vérifier. ToolTrim ne gagnera pas au volume.
+
+*Positionnement* : ToolTrim dit au free **quel skill installer en premier, et si c'est sûr**. « Choisir, pas empiler », appliqué aux skills.
+
+*Règles*
+1. **Sélection courte et assumée** : 30 à 50 skills au plus, choisis pour un free ; le reste n'est pas listé (les 60 actuels restent joignables à `/skills/all` et par leurs fiches, sans être mis en avant).
+2. **Entrée par métier, sous forme de kits** (`/skills/kits/<métier>` : graphiste, consultant·e, rédacteur·rice, développeur·se web, marketeur·se, freelance généraliste) : le **premier skill à installer**, puis deux pour la suite ; un « pack » à importer en une fois dans Claude quand l'éditeur le permet. Besoins et éditeurs deviennent des filtres secondaires.
+3. **Sur chaque carte et chaque fiche, cinq repères de décision** (repris de Top Agent Skills et Skills Directory) : provenance (Officiel / Éditeur de l'outil / Communauté), **fonctionne avec** (Claude sur le web et l'appli, ChatGPT, outil de code seulement), temps de mise en place (« 2 min »), niveau de risque dit en clair (« exécute du code », « accède à internet », « lecture seule »), date de notre vérification. « Fonctionne avec » est le premier filtre : ce qui marche sans coder passe devant ; le reste est marqué « pour développeurs ».
+4. **Accueil pédagogique en trois temps** : « C'est quoi un skill ? », « Skill ou serveur MCP ? », « Votre premier skill en 2 minutes » (étapes réelles, assistant par assistant).
+5. **On ne fait pas** : de classement à la popularité, d'affichage brut du `SKILL.md`, de course au volume, de skill communautaire sans source lue ni analyse de risque.
+6. **Écriture** : « skill » ne se traduit pas ; chaque en-tête répond à « c'est quoi » (ligne de bénéfice), « quel problème » (Sans / Avec) et « ce qu'il faut » (trois repères) ; voix de free, concret, un exemple de métier.
+
+*Données* : `research/skills/*.json` gagne `works_with` (liste fermée), `setup_minutes`, `risk` (`read_only` / `runs_code` / `network`, avec une phrase claire), `provenance` (`official` / `vendor` / `community`) et `checked_on` ; `research/agents/skill-kits.json` (métier → premier skill, suite, pack) ; tout contrôlé par la garde.
+
+*Pilote v3, à valider par Michael* : l'accueil en trois temps ; **deux kits** (« Freelance graphiste » et « Consultant·e ») avec leur premier skill et leur suite ; les cinq repères sur les cartes et sur les fiches Word, Excel et PowerPoint ; le guide Webflow réduit à ses skills utiles pour un free non développeur, le reste marqué « pour développeurs ». Process économe inchangé (Haiku pour les faits, rédaction à la main des textes de tête, contrôle par script).
 **[Michael]** : valider le pilote sur 3 skills avant la série.
 
 #### R5 — Entretenir et mesurer (continu)
