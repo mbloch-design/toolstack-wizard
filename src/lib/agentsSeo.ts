@@ -37,15 +37,15 @@ const firstFit = (candidates: string[]) => {
 type IndexData = { servers: Pick<McpSheet, "slug" | "name" | "host_tool" | "host_name">[]; skills: Pick<SkillSheet, "slug" | "name" | "display_name">[] };
 
 const INDEX_TITLES: Record<AgentsView, (n: number) => Pair> = {
-  all: () => ({ fr: "Outils pour l'IA : brancher vos outils ou ajouter des skills", en: "Tools for AI: plug in your tools or add skills" }),
+  all: () => ({ fr: "Outils pour l'IA : ce que l'IA peut faire pour un freelance", en: "Tools for AI: what AI can do for a freelancer" }),
   mcp: (n) => ({ fr: `Serveurs MCP officiels : ${n} outils comparés`, en: `Official MCP servers: ${n} tools compared` }),
   skills: () => ({ fr: "Les skills : par tâche, avec une note de sécurité", en: "Skills: by task, with a security grade" }),
   "skills-all": () => ({ fr: "Skills officiels des éditeurs pour agents IA", en: "Official vendor skills for AI agents" }),
 };
 const INDEX_DESCRIPTIONS: Record<AgentsView, (n: number) => Pair> = {
   all: () => ({
-    fr: "Deux façons d'aider votre assistant IA : le brancher à vos outils avec un serveur MCP, ou lui ajouter des skills qui lui apprennent une méthode.",
-    en: "Two ways to help your AI assistant: plug it into your tools with an MCP server, or add skills that teach it a method.",
+    fr: "Un serveur MCP branche votre IA à un outil ; un skill lui apprend une tâche. Serveurs MCP et skills officiels, analysés avant d'être recommandés, pour gagner du temps en freelance.",
+    en: "An MCP server plugs your AI into a tool; a skill teaches it a task. Official MCP servers and skills, analysed before they are recommended, to save time as a freelancer.",
   }),
   mcp: (n) => ({
     fr: `${n} serveurs MCP officiels comparés : lecture, écriture, suppression, paiement, forfait requis et assistants compatibles, vérifiés chez l'éditeur.`,

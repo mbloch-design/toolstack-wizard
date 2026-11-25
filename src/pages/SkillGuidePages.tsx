@@ -66,9 +66,7 @@ export const AgentsHubPage = () => {
   </MediaCards>;
   const order = ["docx", "pptx", "xlsx", "notion-skills", "stripe-best-practices", "webflow-safe-publish"];
   const skills = order.map((slug) => INDEX.find((skill) => skill.slug === slug)).filter((skill): skill is ListSkill => !!skill);
-  const jobs = KITS.map((kit) => ({ id: kit.id, title: kit.title, status: kit.status, count: kit.status === "ready" ? 1 + kit.next.length + ((kit as unknown as { mcp?: string[] }).mcp?.length ?? 0) : 0 }));
-  const recentMcp = [...cards].sort((a, b) => b.verified_on.localeCompare(a.verified_on)).slice(0, 5).map((c) => ({ slug: c.slug, name: c.name, date: c.verified_on }));
-  const recentSkills = [...INDEX].sort((a, b) => (b.checked_on ?? "").localeCompare(a.checked_on ?? "")).slice(0, 5).map((s) => ({ slug: s.slug, name: s.display_name ? say(lang, s.display_name) : s.name, date: s.checked_on ?? "" }));
+  const checkedOn = [...cards.map((c) => c.verified_on), ...INDEX.map((s) => s.checked_on ?? "")].sort().at(-1) ?? "";
   const search = (q: string) => {
     const words = q.toLowerCase().split(/\s+/);
     const hit = (text: string) => words.every((w) => text.toLowerCase().includes(w));
@@ -80,7 +78,7 @@ export const AgentsHubPage = () => {
   return (
     <Page>
       <Breadcrumb includeSchema={false} items={trail(agentsTrail(lang, "all"))} />
-      <AgentsHubView lang={lang} link={link} mcpCount={cards.length} skillCount={INDEX.length} mcpCards={mcpCards} skills={skills} jobs={jobs} recentMcp={recentMcp} recentSkills={recentSkills} search={search} />
+      <AgentsHubView lang={lang} link={link} mcpCount={cards.length} skillCount={INDEX.length} mcpCards={mcpCards} skills={skills} checkedOn={checkedOn} search={search} />
     </Page>
   );
 };

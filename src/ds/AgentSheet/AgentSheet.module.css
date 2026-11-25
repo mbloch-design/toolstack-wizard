@@ -1512,3 +1512,55 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* « Outils pour l'IA », the home page mock-up: two entries of the same weight, a quotable answer, plan examples, a FAQ. */
+.heroEntries {
+  display: grid;
+  gap: var(--tt-space-4);
+  width: 100%;
+  justify-items: start;
+}
+
+.planPanel {
+  display: grid;
+  gap: var(--tt-space-4);
+  margin-top: var(--tt-space-8);
+  padding: var(--tt-space-8);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+}
+
+.answer {
+  margin: var(--tt-space-8) 0 0;
+  color: var(--tt-ink);
+  font: var(--tt-title-m-font);
+  letter-spacing: var(--tt-title-m-tracking);
+  text-wrap: balance;
+}
+
+.planList {
+  display: grid;
+  gap: var(--tt-space-3);
+  margin: 0;
+}
+
+.planList dd {
+  margin: 0;
+}
+
+.faq {
+  display: grid;
+  gap: var(--tt-gap-group);
+  margin: 0;
+}
+
+.faqItem {
+  display: grid;
+  gap: var(--tt-space-2);
+  padding-top: var(--tt-space-4);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.faqItem dd {
+  margin: 0;
+}
