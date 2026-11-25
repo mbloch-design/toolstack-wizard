@@ -64,70 +64,142 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Utile si un agent de code vous aide à brancher Stripe sur votre site : ces skills donnent des repères Stripe récents. Si vous ne codez pas, passez votre tour.",
-      "en": "Useful if a coding agent helps you connect Stripe to your site: these skills give recent Stripe guidance. If you do not code, skip it.",
+      "fr": "Avant de brancher les paiements, cette fiche aide l'assistant à choisir la bonne voie : Checkout ou PaymentIntents, abonnements, taxes, et clés qui ne se montrent jamais.",
+      "en": "Before wiring up payments, this skill helps the assistant pick the right path: Checkout or PaymentIntents, subscriptions, tax, and keys that never get shown.",
       "source": "https://docs.stripe.com/skills.md"
     },
+    "what": {
+      "fr": "Guide l'assistant dans les choix d'intégration Stripe : environnement de test, Checkout ou PaymentIntents, abonnements, taxes et sécurité des clés.",
+      "en": "Guides the assistant through Stripe integration choices: test environment, Checkout or PaymentIntents, subscriptions, tax and key security."
+    },
+    "verify": {
+      "fr": "Demandez à votre assistant quels skills il connaît : stripe-best-practices doit figurer dans sa réponse.",
+      "en": "Ask your assistant which skills it knows: stripe-best-practices should appear in its answer."
+    },
+    "for": {
+      "fr": "Vous hésitez entre plusieurs façons d'encaisser votre premier paiement Stripe et vous voulez le bon choix dès le départ.",
+      "en": "You are torn between several ways to take your first Stripe payment and want the right choice from the start."
+    },
+    "not_for": {
+      "fr": "Vous cherchez les données de votre compte en production : cette fiche ne les lit pas, il faut le serveur MCP Stripe.",
+      "en": "You want live account data: this skill does not read it, the Stripe MCP server does."
+    },
+    "origin": {
+      "label": "Index des skills Stripe",
+      "url": "https://docs.stripe.com/.well-known/skills/index.json"
+    },
+    "contains": [
+      {
+        "fr": "Choisir entre Checkout Sessions et PaymentIntents selon votre cas.",
+        "en": "Choosing between Checkout Sessions and PaymentIntents for your case."
+      },
+      {
+        "fr": "Gérer les abonnements et les taxes avec les bons réglages.",
+        "en": "Handling subscriptions and tax with the right settings."
+      },
+      {
+        "fr": "Garder les clés API hors du code et des pages publiques.",
+        "en": "Keeping API keys out of code and public pages."
+      },
+      {
+        "fr": "Prévoir un environnement de test séparé avant de passer en réel.",
+        "en": "Planning a separate test environment before going live."
+      },
+      {
+        "fr": "Relier les événements Stripe avec les webhooks et OAuth.",
+        "en": "Connecting Stripe events with webhooks and OAuth."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Ne lit pas les données de compte en production : il faut pour cela le serveur MCP Stripe.",
+        "en": "Does not read live account data: that needs the Stripe MCP server."
+      },
+      {
+        "fr": "Les skills installées à la main ne se mettent pas à jour seules.",
+        "en": "Skills installed by hand do not update on their own."
+      }
+    ],
     "situations": [
       {
         "title": {
-          "fr": "Choisir l'API de paiement",
-          "en": "Choosing the payment API"
+          "fr": "Abonnements sur mon site",
+          "en": "Subscriptions on my site"
         },
         "ask": {
-          "fr": "Dis-moi quelle API Stripe convient pour les abonnements de mon site, et pourquoi.",
-          "en": "Tell me which Stripe API fits subscriptions on my site, and why."
+          "fr": "Dis-moi s'il faut Checkout ou PaymentIntents pour encaisser des abonnements sur mon site, et pourquoi.",
+          "en": "Tell me whether Checkout or PaymentIntents fits subscriptions on my site, and why."
         },
         "gain": {
-          "fr": "Une intégration plus juste, dès le départ.",
-          "en": "A better-fitting integration from the start."
+          "fr": "Le bon outil dès le départ.",
+          "en": "The right tool from the start."
         },
-        "source": "https://docs.stripe.com/skills.md",
-        "icon": "invoice"
+        "source": "https://docs.stripe.com/.well-known/skills/index.json",
+        "icon": "shop"
       },
       {
         "title": {
-          "fr": "Avant de passer en production",
-          "en": "Before going live"
+          "fr": "Taxes sur les ventes",
+          "en": "Sales tax"
         },
         "ask": {
-          "fr": "Vérifie la configuration Stripe de mon site avant de le passer en production.",
-          "en": "Check my site's Stripe setup before we move it to production."
+          "fr": "Explique-moi comment activer la taxe automatique sur mon paiement, et ce qu'il faut vérifier avant.",
+          "en": "Explain how to turn on automatic tax on my payment, and what to check first."
         },
         "gain": {
-          "fr": "Moins de surprises le jour du lancement.",
-          "en": "Fewer surprises on launch day."
+          "fr": "Moins de taxes oubliées.",
+          "en": "Fewer forgotten taxes."
         },
-        "source": "https://docs.stripe.com/skills.md",
-        "icon": "shop"
+        "source": "https://docs.stripe.com/.well-known/skills/index.json",
+        "icon": "invoice"
       }
     ],
     "tips": [
       {
         "title": {
-          "fr": "Installer par la CLI",
-          "en": "Install through the CLI"
+          "fr": "Deux jeux de clés d'emblée",
+          "en": "Two key sets, right away"
         },
-        "fr": "La page recommande d'installer la CLI Stripe, puis de lancer stripe agent setup, qui détecte vos agents.",
-        "en": "The page recommends installing the Stripe CLI, then running stripe agent setup, which detects your agents.",
-        "source": "https://docs.stripe.com/skills.md",
-        "icon": "settings"
+        "fr": "Gardez une clé pour le test et une pour le réel, dès le départ, pour ne jamais mélanger les deux.",
+        "en": "Keep one key for testing and one for live payments from the start, so the two never mix.",
+        "source": "https://docs.stripe.com/.well-known/skills/index.json",
+        "icon": "key"
       },
       {
         "title": {
-          "fr": "Mettre les skills à jour",
-          "en": "Keep the skills up to date"
+          "fr": "Décrivez votre modèle d'abord",
+          "en": "Describe your model first"
         },
-        "fr": "Une skill installée à la main ne se met pas à jour seule : il faut relancer la mise à jour.",
-        "en": "A skill installed by hand does not update on its own: you have to run the update again.",
+        "fr": "Dites à l'assistant si vous vendez un paiement unique, un abonnement ou une place de marché : le choix d'architecture en dépend.",
+        "en": "Tell the assistant whether you sell a one-off payment, a subscription or a marketplace: the architecture choice depends on it.",
+        "source": "https://docs.stripe.com/.well-known/skills/index.json",
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Posé à la main, il vieillit",
+          "en": "Hand-installed, it ages"
+        },
+        "fr": "Installée avec npx, elle ne se met pas à jour seule et peut garder des conseils dépassés.",
+        "en": "Installed with npx, it does not update on its own and may keep outdated advice.",
+        "workaround": {
+          "fr": "Lancez la mise à jour de temps en temps, ou passez par le plugin Stripe, qui se met à jour seul.",
+          "en": "Update it from time to time, or use the Stripe plugin, which keeps itself up to date."
+        },
         "source": "https://docs.stripe.com/skills.md",
-        "icon": "approve"
+        "icon": "settings"
       }
     ],
     "sources": [
       {
-        "label": "Stripe — skills",
+        "label": "Stripe : skills pour les agents",
         "url": "https://docs.stripe.com/skills.md"
+      },
+      {
+        "label": "Stripe : index des skills",
+        "url": "https://docs.stripe.com/.well-known/skills/index.json"
       }
     ]
   }

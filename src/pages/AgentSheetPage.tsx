@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, type ReactNode } from "react";
 import { useParams } from "react-router-dom";
 import { Link } from "@/lib/routerLinks";
 import { useLang } from "@/hooks/useLang";
@@ -135,7 +135,8 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
       <Breadcrumb includeSchema={false} items={seo!.trail.map((step) => ({ label: step.label, ...(step.path ? { href: `${prefix}${step.path}` } : {}) }))} />
       {server
         ? <McpSheetView sheet={server} logo={host ? <Logo tool={host} size={40} /> : undefined} title={t(`Brancher ${hostName} à votre assistant`, `Plug ${hostName} into your assistant`) as string} toolName={hostName} lang={lang} pageUrl={url} reportHref={reportHref} related={related} />
-        : <SkillSheetView skill={skill!} lang={lang} logo={host ? <Logo tool={host} size={40} /> : undefined} reportHref={reportHref} related={related} />}
+        : <SkillSheetView skill={skill!} lang={lang} logo={host ? <Logo tool={host} size={40} /> : undefined} reportHref={reportHref} related={related}
+          {...(skill!.server ? { serverName: `${hostName} MCP`, serverLink: (className: string, content: ReactNode) => <Link to={`${prefix}/mcp/${skill!.server}`} className={className}>{content}</Link> } : {})} />}
     </Page>
   );
 };

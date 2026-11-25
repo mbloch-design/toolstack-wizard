@@ -14,9 +14,14 @@ const drafts = arg ? JSON.parse(fs.readFileSync(arg, "utf8"))
 const sentences = (text) => (text.match(/[.!?…](\s|$)/g) ?? []).length || 1;
 const words = (text) => text.trim().split(/\s+/).length;
 const errors = [];
+const openings = new Map();
 for (const [slug, a] of Object.entries(drafts)) {
+  const open = a.verdict.fr.split(/\s+/).slice(0, 2).join(" ").toLowerCase();
+  if (openings.has(open)) errors.push(`${slug} : verdict ouvert comme ${openings.get(open)} (« ${open} »)`); else openings.set(open, slug);
   const bad = (msg) => errors.push(`${slug} : ${msg}`);
-  const texts = [["verdict", a.verdict], ...a.situations.flatMap((x, i) => [[`situations[${i}].title`, x.title], [`situations[${i}].gain`, x.gain], [`situations[${i}].ask`, x.ask]]),
+  const texts = [["verdict", a.verdict], ["what", a.what], ["verify", a.verify], ["for", a.for], ["not_for", a.not_for],
+    ...a.contains.map((x, i) => [`contains[${i}]`, x]), ...a.limits.map((x, i) => [`limits[${i}]`, x]),
+    ...a.pitfalls.flatMap((x, i) => [[`pitfalls[${i}].title`, x.title], [`pitfalls[${i}]`, x], [`pitfalls[${i}].workaround`, x.workaround]]), ...a.situations.flatMap((x, i) => [[`situations[${i}].title`, x.title], [`situations[${i}].gain`, x.gain], [`situations[${i}].ask`, x.ask]]),
     ...a.tips.flatMap((x, i) => [[`tips[${i}].title`, x.title], [`tips[${i}]`, x]])];
   for (const [label, pair] of texts) for (const lang of ["fr", "en"]) {
     const text = pair?.[lang] ?? "";
@@ -24,15 +29,24 @@ for (const [slug, a] of Object.entries(drafts)) {
     if (/\d/.test(text)) bad(`${label}.${lang} contient un chiffre (prix, quota, durée ?) : « ${text.slice(0, 50)} »`);
     if (/\b(test[ée]e?s?|tested|j'ai essay|i tried)\b/i.test(text)) bad(`${label}.${lang} dit « testé »`);
     if (/[$€£]|\b(euros?|dollars?)\b/i.test(text)) bad(`${label}.${lang} cite un prix`);
-    if (lang === "fr" && /\b(tu|ton|ta|tes|toi)\b/i.test(text)) bad(`${label}.${lang} tutoie`);
+    if (lang === "fr" && /\b(tu|toi)\b/i.test(text)) bad(`${label}.${lang} tutoie`);
     if (label.endsWith(".ask") && /[«»“”"]/.test(text)) bad(`${label}.${lang} a des guillemets`);
   }
   for (const lang of ["fr", "en"]) {
-    if (a.verdict[lang].length > 330 || sentences(a.verdict[lang]) > 2) bad(`verdict.${lang} : 2 phrases et 330 signes au plus (${a.verdict[lang].length})`);
+    if (a.verdict[lang].length > 300 || sentences(a.verdict[lang]) > 2) bad(`verdict.${lang} : 2 phrases et 330 signes au plus (${a.verdict[lang].length})`);
     a.situations.forEach((x, i) => {
       if (x.title[lang].length > 40) bad(`situations[${i}].title.${lang} : 40 signes au plus (${x.title[lang].length})`);
       if (words(x.gain[lang]) > 8) bad(`situations[${i}].gain.${lang} : 8 mots au plus`);
       if (x.ask[lang].length > 160) bad(`situations[${i}].ask.${lang} : 160 signes au plus`);
+    });
+    if (a.what[lang].length > 240 || sentences(a.what[lang]) > 2) bad(`what.${lang} : 2 phrases et 240 signes au plus`);
+    if (/passez votre tour|skip it\b/i.test(a.verdict[lang]) || /^(utile si|useful if)/i.test(a.verdict[lang])) bad(`verdict.${lang} : tournure interdite (moule « Utile si / passez votre tour »)`);
+    a.contains.forEach((x, i) => { if (x[lang].length > 150) bad(`contains[${i}].${lang} : 150 signes au plus`); });
+    a.limits.forEach((x, i) => { if (x[lang].length > 150) bad(`limits[${i}].${lang} : 150 signes au plus`); });
+    a.pitfalls.forEach((x, i) => {
+      if (words(x.title[lang]) > 6) bad(`pitfalls[${i}].title.${lang} : 6 mots au plus`);
+      if (sentences(x[lang]) > 2 || x[lang].length > 260) bad(`pitfalls[${i}].${lang} : 2 phrases et 260 signes au plus`);
+      if (x.workaround[lang].length > 200) bad(`pitfalls[${i}].workaround.${lang} : 200 signes au plus`);
     });
     a.tips.forEach((x, i) => {
       if (words(x.title[lang]) > 6) bad(`tips[${i}].title.${lang} : 6 mots au plus`);

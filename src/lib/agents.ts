@@ -113,8 +113,18 @@ export interface McpAdvice {
 
 export interface SkillAdvice {
   verdict: Pair & { source: string };
+  /** What the skill does, in one or two sentences, for someone who does not know what a skill is. */
+  what: Pair;
+  /** How to check it is active (or, once added, that the assistant sees it). */
+  verify: Pair;
+  /** Our view: who it is for, who it is not for. */
+  for: Pair; not_for: Pair;
+  /** The vendor's page or repository the skill comes from. */
+  origin: { label: string; url: string };
+  contains: Pair[]; limits: Pair[];
   situations: McpAdvice["situations"];
   tips: Sourced[];
+  pitfalls: (Sourced & { workaround: Pair })[];
   sources: { label: string; url: string }[];
 }
 

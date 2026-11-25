@@ -338,21 +338,32 @@ export function validateSkillSheet(skill, { catalogSlugs, serverSlugs } = {}) {
 
 const words = (text) => String(text).trim().split(/\s+/).length;
 
-/** R4: the skills' advice, lighter than the servers' (no intro, no pitfalls). Every cited source is listed in advice.sources. */
+/**
+ * R4: the skills' advice, a sheet of its own (26/11/2026): what it is, where it comes from, how to have it, two situations,
+ * what it contains and does not do, tips and pitfalls with their way around, our view. Every cited source is listed in advice.sources.
+ */
 function validateSkillAdvice(a, at) {
   const errors = [];
   const sourced = (item) => isUrl(item?.source);
   if (!a || !isPair(a.verdict) || !isUrl(a.verdict.source)) errors.push(`${at} : advice.verdict fr/en et sa source`);
-  if (!Array.isArray(a?.situations) || a.situations.length < 1 || a.situations.length > 2
+  if (!isPair(a?.what)) errors.push(`${at} : advice.what fr/en (ce que fait le skill)`);
+  if (!isPair(a?.verify)) errors.push(`${at} : advice.verify fr/en (comment vérifier qu'il est actif)`);
+  if (!isPair(a?.for) || !isPair(a?.not_for)) errors.push(`${at} : advice.for et advice.not_for fr/en (notre avis)`);
+  if (!isText(a?.origin?.label) || !isUrl(a?.origin?.url)) errors.push(`${at} : advice.origin (label et url de la page ou du dépôt d'origine)`);
+  if (!Array.isArray(a?.contains) || a.contains.length < 3 || a.contains.length > 5 || !a.contains.every(isPair)) errors.push(`${at} : advice.contains, 3 à 5 points fr/en`);
+  if (!Array.isArray(a?.limits) || a.limits.length < 1 || a.limits.length > 2 || !a.limits.every(isPair)) errors.push(`${at} : advice.limits, 1 ou 2 points fr/en`);
+  if (!Array.isArray(a?.situations) || a.situations.length !== 2
     || !a.situations.every((x) => isPair(x?.title) && isPair(x?.ask) && isPair(x?.gain) && sourced(x) && SITUATION_ICONS.includes(x?.icon)
       && [x.title.fr, x.title.en].every((text) => text.length <= 60) && [x.gain.fr, x.gain.en].every((text) => words(text) <= 8)))
-    errors.push(`${at} : advice.situations, 1 ou 2 (titre sur une ligne, gain de 8 mots au plus, demande, source, icône parmi ${SITUATION_ICONS.join(", ")})`);
-  if (!Array.isArray(a?.tips) || a.tips.length < 2 || a.tips.length > 3
-    || !a.tips.every((x) => isPair(x) && sourced(x) && isPair(x.title) && [x.title.fr, x.title.en].every((text) => words(text) <= 6) && ADVICE_ICONS.includes(x.icon)))
+    errors.push(`${at} : advice.situations, 2 (titre sur une ligne, gain de 8 mots au plus, demande, source, icône parmi ${SITUATION_ICONS.join(", ")})`);
+  const tipOk = (x) => isPair(x) && sourced(x) && isPair(x.title) && [x.title.fr, x.title.en].every((text) => words(text) <= 6) && ADVICE_ICONS.includes(x.icon);
+  if (!Array.isArray(a?.tips) || a.tips.length < 2 || a.tips.length > 3 || !a.tips.every(tipOk))
     errors.push(`${at} : advice.tips, 2 ou 3 conseils fr/en sourcés (titre de 6 mots au plus, icône parmi ${ADVICE_ICONS.join(", ")})`);
+  if (!Array.isArray(a?.pitfalls) || a.pitfalls.length < 1 || a.pitfalls.length > 2 || !a.pitfalls.every((x) => tipOk(x) && isPair(x.workaround)))
+    errors.push(`${at} : advice.pitfalls, 1 ou 2 pièges fr/en sourcés, avec leur parade (workaround fr/en)`);
   if (!Array.isArray(a?.sources) || !a.sources.length || !a.sources.every((x) => isText(x?.label) && isUrl(x?.url))) errors.push(`${at} : advice.sources requises`);
   const listed = new Set((a?.sources ?? []).map((x) => x.url));
-  for (const url of [a?.verdict?.source, ...(a?.situations ?? []).map((x) => x.source), ...(a?.tips ?? []).map((x) => x.source)])
+  for (const url of [a?.verdict?.source, a?.origin?.url, ...(a?.situations ?? []).map((x) => x.source), ...(a?.tips ?? []).map((x) => x.source), ...(a?.pitfalls ?? []).map((x) => x.source)])
     if (url && !listed.has(url)) errors.push(`${at} : advice, source non listée ${url}`);
   return errors;
 }

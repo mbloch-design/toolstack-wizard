@@ -303,13 +303,14 @@ export const CopierDepuisLEtape: Story = {
   },
 };
 
-/** R4 (25/11/2026): a skill with a freelancer's advice: the verdict leads, then the situations and the tips (no pitfalls). */
+/** R4 (25/11/2026): a skill with the full sheet (what it is, where from, how to have it, situations, contents, tips and pitfalls, our view). */
 export const SkillWithAdvice: Story = {
   render: (_args, context) => <SkillSheetView skill={skillStates.notionSkills} lang={context.globals.lang} reportHref={REPORT} />,
   play: async ({ canvas, canvasElement, globals }) => {
     const fr = globals.lang !== "en";
-    await expect(chapters(canvasElement)).toEqual(["head", "teach", "ask", "advice", "plug", "annex"]);
+    await expect(chapters(canvasElement)).toEqual(["head", "what", "plug", "ask", "contains", "advice", "view", "annex"]);
     await expect(canvas.getByRole("heading", { level: 2, name: fr ? /D'un free à l'autre/ : /From one freelancer to another/ })).toBeVisible();
-    await expect(canvas.queryByText(fr ? /Là où ça coince/ : /Where it falls short/)).toBeNull();
+    await expect(canvas.getByRole("heading", { level: 2, name: fr ? /C'est quoi, ce skill/ : /What is this skill/ })).toBeVisible();
+    await expect(canvas.getByRole("heading", { level: 2, name: fr ? /Comment l'avoir/ : /How to get it/ })).toBeVisible();
   },
 };

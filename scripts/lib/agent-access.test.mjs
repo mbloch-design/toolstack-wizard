@@ -148,10 +148,15 @@ describe("validateSkillSheet advice (R4)", () => {
     slug: "demo", name: "demo", publisher: "Acme", official: true, host_tool: undefined, summary: pair("Résumé"), agents: ["any"], install: [],
     verified_on: "2026-11-25", docs_url: src, sources: [{ label: "Docs", url: src }], ...(advice ? { advice } : {}),
   });
+  const tip = (fr) => ({ ...pair(fr), title: pair("Partir d'un modèle"), source: src, icon: "brief" });
   const good = () => ({
-    verdict: { ...pair("Un avis net."), source: src },
-    situations: [{ title: pair("Un lundi chargé"), ask: pair("Fais le point."), gain: pair("Le lundi en deux minutes"), source: src, icon: "week" }],
-    tips: [{ ...pair("Un conseil."), title: pair("Partir d'un modèle"), source: src, icon: "brief" }, { ...pair("Un autre."), title: pair("Relire avant d'envoyer"), source: src, icon: "confirm" }],
+    verdict: { ...pair("Un avis net."), source: src }, what: pair("Il apprend une procédure."), verify: pair("Demandez la liste des skills."),
+    for: pair("Vous répétez la même tâche."), not_for: pair("Vous faites du sur-mesure."), origin: { label: "Dépôt", url: src },
+    contains: [pair("a"), pair("b"), pair("c")], limits: [pair("Ne fait pas X.")],
+    situations: [{ title: pair("Un lundi chargé"), ask: pair("Fais le point."), gain: pair("Le lundi en deux minutes"), source: src, icon: "week" },
+      { title: pair("Un envoi"), ask: pair("Prépare l'envoi."), gain: pair("Un envoi sans oubli"), source: src, icon: "email" }],
+    tips: [tip("Un conseil."), { ...tip("Un autre."), icon: "confirm" }],
+    pitfalls: [{ ...tip("Un piège."), icon: "blocked", workaround: pair("La parade.") }],
     sources: [{ label: "Docs", url: src }],
   });
   it("accepts a sheet without advice and a complete one", () => {
@@ -163,6 +168,7 @@ describe("validateSkillSheet advice (R4)", () => {
     const b = good(); b.tips[0].title = pair("un titre de conseil beaucoup trop long ici"); expect(validateSkillSheet(skill(b)).join()).toMatch(/tips/);
     const c = good(); c.tips[0].icon = "nope"; expect(validateSkillSheet(skill(c)).join()).toMatch(/tips/);
     const d = good(); d.tips.pop(); expect(validateSkillSheet(skill(d)).join()).toMatch(/tips/);
+    const f = good(); delete f.pitfalls[0].workaround; expect(validateSkillSheet(skill(f)).join()).toMatch(/pitfalls/);
     const e = good(); e.tips[0].source = "https://other.example/x"; expect(validateSkillSheet(skill(e)).join()).toMatch(/source non listée/);
   });
 });
