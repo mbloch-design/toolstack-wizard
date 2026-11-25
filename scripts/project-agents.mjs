@@ -82,8 +82,11 @@ const needs = (needsTable.needs ?? []).filter((need) => bySlug.get(need.server)?
   id: need.id, fr: need.fr, en: need.en, server: need.server, example: bySlug.get(need.server).examples[need.example], also: need.also ?? [],
 }));
 // The tool page's gateway says one request and our view: only those travel to its bundle.
-const advice = Object.fromEntries(servers.filter((s) => s.examples || s.for).map((s) => [s.slug, {
+// For the tool pages (R3, 20/11/2026): the freelancer's verdict and the first situation travel with the server, so the
+// « Avec votre assistant » card says what the sheet says, without loading the whole catalogue.
+const advice = Object.fromEntries(servers.filter((s) => s.examples || s.for || s.advice).map((s) => [s.slug, {
   ...(s.examples ? { examples: s.examples.slice(0, 1) } : {}), ...(s.for ? { for: s.for } : {}),
+  ...(s.advice ? { verdict: { fr: s.advice.verdict.fr, en: s.advice.verdict.en }, situation: s.advice.situations[0] } : {}),
 }]));
 
 // A recipe travels with each side's host tool and the gravest consequence of the tools it uses there (not the server's).

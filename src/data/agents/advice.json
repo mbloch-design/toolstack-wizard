@@ -9,6 +9,27 @@
     "for": {
       "fr": "Vous avez un forfait Ahrefs payant et suivez le référencement de votre site ou de ceux de vos clients.",
       "en": "You pay for Ahrefs and track the search rankings of your site or your clients' sites."
+    },
+    "verdict": {
+      "fr": "Si vous payez déjà Ahrefs et passez trop de temps à exporter des tableaux pour vos clients, branchez-le : votre assistant interroge mots-clés, liens et positions à votre place. Chaque question puise dans les unités de votre forfait, alors demandez court et précis.",
+      "en": "If you already pay for Ahrefs and spend too long exporting tables for clients, plug it in: your assistant queries keywords, links and rankings for you. Every question draws on your plan's units, so keep requests short and precise."
+    },
+    "situation": {
+      "title": {
+        "fr": "Bilan client",
+        "en": "Client report"
+      },
+      "ask": {
+        "fr": "Avec Ahrefs, sur quels mots-clés le site de la boulangerie Martin a-t-il gagné ou perdu des positions ce mois-ci ? Garde les dix plus importants.",
+        "en": "Using Ahrefs, which keywords did the Martin bakery's site gain or lose rankings on this month? Keep the ten that matter most."
+      },
+      "gain": {
+        "fr": "Le bilan du mois sans export.",
+        "en": "The monthly report, no export needed."
+      },
+      "source": "https://ahrefs.com/blog/mcp-use-cases/",
+      "icon": "chart",
+      "scene": "ahrefs-report"
     }
   },
   "airtable-mcp": {
@@ -21,6 +42,27 @@
     "for": {
       "fr": "Vos clients, vos projets ou vos contenus vivent dans des bases Airtable.",
       "en": "Your clients, projects or content live in Airtable bases."
+    },
+    "verdict": {
+      "fr": "Si vos clients, projets ou contenus vivent dans Airtable, branchez-le : votre assistant cherche, ajoute et met à jour vos enregistrements en langage courant. Ne lui ouvrez que les bases utiles, car il peut aussi supprimer des tables entières.",
+      "en": "If your clients, projects or content live in Airtable, plug it in: your assistant searches, adds and updates your records in plain language. Only give it access to the bases it needs, because it can also delete whole tables."
+    },
+    "situation": {
+      "title": {
+        "fr": "Relances clients",
+        "en": "Client follow-ups"
+      },
+      "ask": {
+        "fr": "Dans ma base Clients, trouve ceux que je n'ai pas relancés depuis plus d'un mois et liste-les avec leur projet en cours.",
+        "en": "In my Clients base, find the ones I haven't followed up with for over a month and list them with their current project."
+      },
+      "gain": {
+        "fr": "Votre liste de relances, prête.",
+        "en": "Your follow-up list, ready."
+      },
+      "source": "https://airtable.com/developers/agents/mcp/tools",
+      "icon": "task",
+      "scene": "airtable-followup"
     }
   },
   "buffer-mcp": {
@@ -33,6 +75,27 @@
     "for": {
       "fr": "Vous publiez régulièrement sur plusieurs réseaux avec Buffer.",
       "en": "You post regularly on several networks with Buffer."
+    },
+    "verdict": {
+      "fr": "Si vous programmez déjà vos posts avec Buffer, branchez-le : votre assistant rédige, met en file d'attente et vous dit ce qui a marché, sans changer d'onglet. Gardez les demandes de confirmation, car il sait aussi publier tout de suite.",
+      "en": "If you already schedule your posts with Buffer, plug it in: your assistant drafts, queues and tells you what worked, without switching tabs. Keep the confirmation prompts on, because it can also post right away."
+    },
+    "situation": {
+      "title": {
+        "fr": "Post de la semaine",
+        "en": "This week's post"
+      },
+      "ask": {
+        "fr": "Rédige un post LinkedIn sur le site que je viens de livrer pour Studio Martin et enregistre-le en brouillon dans Buffer.",
+        "en": "Write a LinkedIn post about the website I just delivered for Studio Martin and save it as a draft in Buffer."
+      },
+      "gain": {
+        "fr": "Un brouillon qui attend votre relecture.",
+        "en": "A draft waiting for your review."
+      },
+      "source": "https://buffer.com/mcp",
+      "icon": "post",
+      "scene": "buffer-draft"
     }
   },
   "calendly-mcp": {
@@ -45,6 +108,27 @@
     "for": {
       "fr": "Vos clients réservent leurs rendez-vous avec vous sur Calendly.",
       "en": "Your clients book their meetings with you on Calendly."
+    },
+    "verdict": {
+      "fr": "Si vos clients réservent déjà sur Calendly, branchez-le : votre assistant trouve vos créneaux, crée un lien de réservation et vous dit qui vous voyez cette semaine. Il peut aussi annuler un rendez-vous, alors gardez la main sur chaque action.",
+      "en": "If your clients already book through Calendly, plug it in: your assistant finds your slots, creates a booking link and tells you who you're seeing this week. It can also cancel a meeting, so keep a hand on every action."
+    },
+    "situation": {
+      "title": {
+        "fr": "Proposer des créneaux",
+        "en": "Offering slots"
+      },
+      "ask": {
+        "fr": "Trouve trois créneaux libres la semaine prochaine pour mon appel découverte et rédige un mail au prospect avec un lien à usage unique.",
+        "en": "Find three open slots next week for my discovery call and draft an email to the lead with a single-use link."
+      },
+      "gain": {
+        "fr": "Le mail de rendez-vous, prêt à partir.",
+        "en": "The meeting email, ready to send."
+      },
+      "source": "https://www.calendly.com/blog/mcp-server",
+      "icon": "calendar",
+      "scene": "calendly-slots"
     }
   },
   "canva-mcp": {
@@ -57,6 +141,27 @@
     "for": {
       "fr": "Vous faites vos visuels dans Canva et partez souvent d'une page blanche.",
       "en": "You make your visuals in Canva and often start from a blank page."
+    },
+    "verdict": {
+      "fr": "Si vous faites déjà vos visuels dans Canva, branchez le connecteur : il marche avec un compte gratuit. Mais il ne vous dispense pas de Canva Pro : générer un design puise dans votre allocation IA Canva, et redimensionner ou détourer reste payant.",
+      "en": "If you already make your visuals in Canva, plug in the connector: it works with a free account. But it won't spare you Canva Pro: generating a design uses your Canva AI allowance, and resizing or background removal still need a paid plan."
+    },
+    "situation": {
+      "title": {
+        "fr": "Post et story",
+        "en": "Post and story"
+      },
+      "ask": {
+        "fr": "Crée un post Instagram pour annoncer mon atelier de samedi, puis fais-en une version story.",
+        "en": "Create an Instagram post announcing my Saturday workshop, then make a story version of it."
+      },
+      "gain": {
+        "fr": "Deux formats, une seule mise en page.",
+        "en": "Two formats, one layout."
+      },
+      "source": "https://www.canva.com/help/mcp-canva-usage/",
+      "icon": "post",
+      "scene": "canva-post"
     }
   },
   "clickup-mcp": {
@@ -69,6 +174,27 @@
     "for": {
       "fr": "Vous suivez vos projets et votre temps dans ClickUp.",
       "en": "You track your projects and time in ClickUp."
+    },
+    "verdict": {
+      "fr": "Si vos projets et vos heures vivent dans ClickUp, branchez-le : votre assistant repère les retards, compte votre temps et crée des tâches à votre place. Gardez l'écriture sous approbation, car il prévient vos collègues et peut écrire dans le chat en votre nom.",
+      "en": "If your projects and hours live in ClickUp, plug it in: your assistant spots what's late, adds up your time and creates tasks for you. Keep write actions behind approval, since it notifies your teammates and can post in chat as you."
+    },
+    "situation": {
+      "title": {
+        "fr": "Point de la semaine",
+        "en": "Weekly review"
+      },
+      "ask": {
+        "fr": "Dans la liste Refonte, quelles tâches sont en retard ou attendent une relecture, et qu'est-ce qui les bloque ?",
+        "en": "In the Redesign list, which tasks are overdue or waiting for review, and what is holding them up?"
+      },
+      "gain": {
+        "fr": "Les retards repérés sans ouvrir une liste.",
+        "en": "Delays spotted without opening a list."
+      },
+      "source": "https://clickup.com/blog/how-to-use-clickup-mcp-server/",
+      "icon": "week",
+      "scene": "notion-week"
     }
   },
   "figma-mcp-desktop": {
@@ -81,6 +207,27 @@
     "for": {
       "fr": "Vous travaillez dans l'application de bureau Figma et voulez que l'assistant lise vos fichiers sans pouvoir les modifier.",
       "en": "You work in the Figma desktop app and want the assistant to read your files without editing them."
+    },
+    "verdict": {
+      "fr": "Réservé aux personnes qui codent dans Claude Code, Cursor ou VS Code avec l'application Figma ouverte à côté : l'assistant lit la frame que vous sélectionnez, sans jamais toucher à la maquette. Pour tout le reste, Figma recommande lui-même son serveur en ligne.",
+      "en": "Only for people who code in Claude Code, Cursor or VS Code with the Figma app open alongside: the assistant reads the frame you select, without ever touching the mockup. For everything else, Figma itself recommends its online server."
+    },
+    "situation": {
+      "title": {
+        "fr": "Maquette en code",
+        "en": "Mockup to code"
+      },
+      "ask": {
+        "fr": "Transforme la frame sélectionnée dans Figma en composant React, en reprenant les variables du fichier.",
+        "en": "Turn the frame selected in Figma into a React component, using the file's variables."
+      },
+      "gain": {
+        "fr": "Un point de départ fidèle à la maquette.",
+        "en": "A starting point true to the mockup."
+      },
+      "source": "https://developers.figma.com/docs/figma-mcp-server/tools-and-prompts/",
+      "icon": "web",
+      "scene": "figmad-code"
     }
   },
   "figma-mcp": {
@@ -93,6 +240,27 @@
     "for": {
       "fr": "Vous dessinez des interfaces dans Figma et voulez gagner du temps sur la documentation et les maquettes.",
       "en": "You design interfaces in Figma and want to save time on documentation and mockups."
+    },
+    "verdict": {
+      "fr": "C'est la version à choisir par défaut : rien à installer, elle marche depuis Claude comme depuis un éditeur de code, et c'est la seule qui peut dessiner dans vos fichiers. Gardez en tête que l'écriture est en bêta : ce qu'elle produit se relit avant de partir chez le client.",
+      "en": "This is the version to pick by default: nothing to install, it works from Claude as well as from a code editor, and it's the only one that can draw in your files. Bear in mind that writing is in beta: what it produces needs reviewing before it reaches a client."
+    },
+    "situation": {
+      "title": {
+        "fr": "Fiche de maquette",
+        "en": "Mockup notes"
+      },
+      "ask": {
+        "fr": "Voici le lien de cette frame : décris ses composants, ses couleurs et les variables qu'elle utilise, pour le développeur du client.",
+        "en": "Here's the link to this frame: describe its components, colours and the variables it uses, for the client's developer."
+      },
+      "gain": {
+        "fr": "Une fiche technique, sans avoir à la rédiger.",
+        "en": "A spec sheet you didn't have to write."
+      },
+      "source": "https://developers.figma.com/docs/figma-mcp-server/tools-and-prompts/",
+      "icon": "doc",
+      "scene": "figma-spec"
     }
   },
   "google-analytics-mcp": {
@@ -105,6 +273,27 @@
     "for": {
       "fr": "Vous suivez votre site dans Google Analytics et voulez des réponses sans construire de rapport.",
       "en": "You track your site in Google Analytics and want answers without building a report."
+    },
+    "verdict": {
+      "fr": "Si vous êtes à l'aise avec un terminal, ou si quelqu'un peut l'installer pour vous une fois, ça vaut l'effort : vous posez vos questions de trafic en français au lieu de construire des rapports. Sinon, passez votre tour : il faut Python, un projet Google Cloud et des identifiants à configurer.",
+      "en": "If you're comfortable with a terminal, or someone can set it up for you once, it's worth the effort: you ask your traffic questions in plain words instead of building reports. Otherwise, skip it: it takes Python, a Google Cloud project and credentials to configure."
+    },
+    "situation": {
+      "title": {
+        "fr": "Bilan du mois",
+        "en": "Monthly review"
+      },
+      "ask": {
+        "fr": "Combien de visiteurs mon site a-t-il eus le mois dernier, d'où venaient-ils, et qu'est-ce qui a changé par rapport au mois d'avant ?",
+        "en": "How many visitors did my site get last month, where did they come from, and what changed from the month before?"
+      },
+      "gain": {
+        "fr": "Le bilan du mois sans ouvrir un rapport.",
+        "en": "The month's review without opening a report."
+      },
+      "source": "https://developers.google.com/analytics/devguides/MCP",
+      "icon": "chart",
+      "scene": "ga-report"
     }
   },
   "hubspot-mcp": {
@@ -117,6 +306,27 @@
     "for": {
       "fr": "Votre suivi commercial et vos campagnes vivent dans HubSpot.",
       "en": "Your sales follow-up and campaigns live in HubSpot."
+    },
+    "verdict": {
+      "fr": "Si votre suivi commercial vit dans HubSpot, branchez-le : votre assistant lit contacts et transactions et met vos fiches à jour, même avec les outils gratuits. Il ne supprime rien, et la création ou la modification d'une fiche attend votre accord.",
+      "en": "If your sales follow-up lives in HubSpot, plug it in: your assistant reads contacts and deals and updates your records, even on the free tools. It deletes nothing, and creating or editing a record waits for your go-ahead."
+    },
+    "situation": {
+      "title": {
+        "fr": "Après un appel",
+        "en": "After a call"
+      },
+      "ask": {
+        "fr": "Ajoute une note à la fiche de Claire Martin : « Elle valide le devis. » Puis crée-moi une tâche pour la relancer mardi.",
+        "en": "Add a note to Claire Martin's record: she's approving the quote. And create a task to follow up with her on Tuesday."
+      },
+      "gain": {
+        "fr": "La note et la relance, sans ouvrir HubSpot.",
+        "en": "Note and follow-up logged, HubSpot unopened."
+      },
+      "source": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server",
+      "icon": "meeting",
+      "scene": "hubspot-call"
     }
   },
   "make-mcp": {
@@ -129,6 +339,27 @@
     "for": {
       "fr": "Vous avez déjà des scénarios Make et voulez les lancer en une phrase.",
       "en": "You already have Make scenarios and want to run them in one sentence."
+    },
+    "verdict": {
+      "fr": "Si vous avez déjà des scénarios Make qui tournent, branchez-le : votre assistant les lance en une phrase, sur tous les forfaits. Sans scénario prêt, il n'a rien à lancer, et pour qu'il les modifie il faut un forfait payant.",
+      "en": "If you already have Make scenarios running, plug it in: your assistant runs them in one sentence, on every plan. With no scenario ready, it has nothing to run, and letting it edit them takes a paid plan."
+    },
+    "situation": {
+      "title": {
+        "fr": "Facture client",
+        "en": "Client invoice"
+      },
+      "ask": {
+        "fr": "Lance mon scénario « Facture client » pour Studio Martin, refonte du site, et dis-moi ce qu'il renvoie.",
+        "en": "Run my “Client invoice” scenario for Studio Martin, website redesign, and tell me what it returns."
+      },
+      "gain": {
+        "fr": "Le scénario tourne, Make reste fermé.",
+        "en": "The scenario runs, Make stays closed."
+      },
+      "source": "https://developers.make.com/mcp-server/",
+      "icon": "invoice",
+      "scene": "make-invoice"
     }
   },
   "miro-mcp": {
@@ -141,6 +372,27 @@
     "for": {
       "fr": "Vous animez des ateliers ou planifiez vos projets sur des tableaux Miro.",
       "en": "You run workshops or plan projects on Miro boards."
+    },
+    "verdict": {
+      "fr": "Si vos ateliers et vos plans de projet vivent dans Miro, branchez-le, même en gratuit : il résume vos tableaux et pose un premier jet de cadres et de notes. Il peut aussi partager vos tableaux, alors gardez la main sur ces actions-là.",
+      "en": "If your workshops and project plans live in Miro, plug it in, even on the free plan: it sums up your boards and lays down a first draft of frames and notes. It can also share your boards, so keep those actions in your own hands."
+    },
+    "situation": {
+      "title": {
+        "fr": "Compte rendu d'atelier",
+        "en": "Workshop minutes"
+      },
+      "ask": {
+        "fr": "Résume le tableau de l'atelier d'hier, commentaires compris, puis liste les décisions prises et les actions à mener.",
+        "en": "Sum up yesterday's workshop board, comments included, then list the decisions made and the next actions."
+      },
+      "gain": {
+        "fr": "Le compte rendu, sans recopier les post-it.",
+        "en": "The minutes, no sticky notes retyped."
+      },
+      "source": "https://developers.miro.com/docs/miro-mcp",
+      "icon": "feedback",
+      "scene": "miro-recap"
     }
   },
   "notion-mcp": {
@@ -153,6 +405,27 @@
     "for": {
       "fr": "Vous rangez déjà vos notes, vos clients ou vos projets dans Notion et vous perdez du temps à les retrouver.",
       "en": "You already keep your notes, clients or projects in Notion and lose time finding them again."
+    },
+    "verdict": {
+      "fr": "Si vos clients et vos projets vivent déjà dans Notion et que vous utilisez Claude ou ChatGPT, branchez-le : votre assistant cherche, résume et rédige dans vos pages, sans que vous passiez au forfait qui inclut Notion AI.",
+      "en": "If your clients and projects already live in Notion and you use Claude or ChatGPT, plug it in: your assistant searches, summarises and writes in your pages, without you moving up to the plan that includes Notion AI."
+    },
+    "situation": {
+      "title": {
+        "fr": "Rendez-vous client",
+        "en": "Client meeting"
+      },
+      "ask": {
+        "fr": "Avant mon appel avec Dupont, résume ses dernières notes de réunion et les décisions en attente.",
+        "en": "Before my call with Dupont, summarise their latest meeting notes and any open decisions."
+      },
+      "gain": {
+        "fr": "L'historique en tête avant l'appel.",
+        "en": "The full history fresh in your mind before the call."
+      },
+      "source": "https://developers.notion.com/guides/mcp/overview",
+      "icon": "meeting",
+      "scene": "notion-meeting"
     }
   },
   "shopify-mcp": {
@@ -165,6 +438,27 @@
     "for": {
       "fr": "Vous vendez en ligne avec une boutique Shopify.",
       "en": "You sell online with a Shopify store."
+    },
+    "verdict": {
+      "fr": "Si vous vendez avec Shopify, branchez-le : commandes, stocks, produits et codes de réduction se gèrent depuis la conversation. Remboursements, paiements et réglages de la boutique lui restent interdits, ce qui rend l'essai plutôt reposant.",
+      "en": "If you sell with Shopify, plug it in: orders, stock, products and discount codes can be handled from the chat. Refunds, payments and store settings stay off-limits, which makes trying it fairly relaxing."
+    },
+    "situation": {
+      "title": {
+        "fr": "Ventes de la semaine",
+        "en": "This week's sales"
+      },
+      "ask": {
+        "fr": "Montre-moi les commandes de la semaine et dis-moi quels produits se sont le mieux vendus.",
+        "en": "Show me this week's orders and tell me which products sold best."
+      },
+      "gain": {
+        "fr": "Votre semaine de ventes en une question.",
+        "en": "Your week of sales in one question."
+      },
+      "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-connector-for-claude",
+      "icon": "shop",
+      "scene": "shopify-sales"
     }
   },
   "slack-mcp": {
@@ -177,6 +471,27 @@
     "for": {
       "fr": "Vous échangez avec vos clients ou votre équipe dans Slack.",
       "en": "You talk with your clients or team in Slack."
+    },
+    "verdict": {
+      "fr": "Si vos clients vous écrivent dans Slack, branchez-le pour retrouver un fil ou un fichier sans fouiller pendant dix minutes. Gardez l'envoi sous votre approbation : l'assistant peut écrire dans n'importe quelle conversation, en votre nom.",
+      "en": "If your clients write to you in Slack, plug it in to find a thread or a file without ten minutes of scrolling. Keep sending behind your approval: the assistant can post in any conversation, under your name."
+    },
+    "situation": {
+      "title": {
+        "fr": "Fil client",
+        "en": "Client thread"
+      },
+      "ask": {
+        "fr": "Résume ce qui s'est dit dans #projet-dupont depuis lundi et liste les questions restées sans réponse.",
+        "en": "Sum up what was said in #dupont-project since Monday and list the questions nobody answered."
+      },
+      "gain": {
+        "fr": "Trois jours de fil rattrapés.",
+        "en": "Three days of thread, caught up."
+      },
+      "source": "https://docs.slack.dev/ai/slack-mcp-server/",
+      "icon": "chat",
+      "scene": "slack-catchup"
     }
   },
   "stripe-mcp": {
@@ -189,6 +504,27 @@
     "for": {
       "fr": "Vous encaissez avec Stripe et voulez suivre paiements et solde sans ouvrir le Dashboard.",
       "en": "You take payments with Stripe and want to keep track of payments and balance without opening the Dashboard."
+    },
+    "verdict": {
+      "fr": "Si vous facturez déjà avec Stripe, ce serveur vaut l'essai pour repérer les impayés et préparer factures et liens de paiement depuis la conversation. Stripe n'annonce aucun abonnement en plus pour le serveur, mais celui-ci agit sur votre vrai compte et peut rembourser ou annuler une facture : commencez dans un environnement de test et validez chaque action d'écriture.",
+      "en": "If you already bill through Stripe, this server is worth trying for spotting unpaid invoices and preparing invoices and payment links from a chat. Stripe mentions no extra subscription for the server, but the server acts on your live account and can refund or void an invoice: start in a test environment and approve every write action yourself."
+    },
+    "situation": {
+      "title": {
+        "fr": "Nouvelle facture",
+        "en": "New invoice"
+      },
+      "ask": {
+        "fr": "Prépare un brouillon de facture pour la refonte du site de Studio Martin ; je le relirai avant que tu le finalises.",
+        "en": "Draft an invoice for Studio Martin for the website redesign; I'll review it before you finalize it."
+      },
+      "gain": {
+        "fr": "Une facture prête à relire.",
+        "en": "An invoice ready to review."
+      },
+      "source": "https://docs.stripe.com/mcp",
+      "icon": "invoice",
+      "scene": "stripe-invoice"
     }
   },
   "tally-mcp": {
@@ -201,6 +537,27 @@
     "for": {
       "fr": "Vous recueillez demandes, inscriptions ou avis avec Tally.",
       "en": "You collect requests, sign-ups or feedback with Tally."
+    },
+    "verdict": {
+      "fr": "Si vous recueillez demandes de devis, inscriptions ou avis avec Tally, branchez-le : il monte un formulaire à partir d'une phrase et lit les réponses pour vous. Il ne supprime rien, mais il est encore en bêta : relisez avant de publier.",
+      "en": "If you collect quote requests, sign-ups or feedback with Tally, plug it in: it builds a form from one sentence and reads the responses for you. It deletes nothing, but it's still in beta: review before publishing."
+    },
+    "situation": {
+      "title": {
+        "fr": "Demande de devis",
+        "en": "Quote request"
+      },
+      "ask": {
+        "fr": "Crée un formulaire de demande de devis : nom, e-mail, type de projet et délai obligatoires, budget facultatif.",
+        "en": "Create a quote request form: name, email, project type and deadline required, budget optional."
+      },
+      "gain": {
+        "fr": "Un formulaire prêt, en brouillon privé.",
+        "en": "A form ready to go, as a private draft."
+      },
+      "source": "https://developers.tally.so/api-reference/mcp",
+      "icon": "form",
+      "scene": "tally-form"
     }
   },
   "webflow-mcp": {
@@ -213,6 +570,27 @@
     "for": {
       "fr": "Vous construisez votre site, ou ceux de vos clients, sur Webflow.",
       "en": "You build your site, or your clients' sites, on Webflow."
+    },
+    "verdict": {
+      "fr": "Si vos sites ou ceux de vos clients tournent sur Webflow, branchez-le pour le CMS, les audits et les petites retouches. Publier reste l'acte à surveiller : demandez toujours de voir ce qui a changé avant la mise en ligne.",
+      "en": "If your sites or your clients' run on Webflow, plug it in for the CMS, audits and small fixes. Publishing is the step to watch: always ask to see what changed before going live."
+    },
+    "situation": {
+      "title": {
+        "fr": "Article de blog",
+        "en": "Blog post"
+      },
+      "ask": {
+        "fr": "Crée un article dans ma collection Blog avec ce texte, en brouillon, sans le publier.",
+        "en": "Create a post in my Blog collection with this text, as a draft, without publishing it."
+      },
+      "gain": {
+        "fr": "L'article en place, pas encore en ligne.",
+        "en": "The post in place, not live yet."
+      },
+      "source": "https://developers.webflow.com/mcp/tools/data-tools",
+      "icon": "post",
+      "scene": "webflow-draft"
     }
   },
   "zapier-mcp": {
@@ -225,6 +603,27 @@
     "for": {
       "fr": "Vous utilisez des applications que personne ne branche encore à votre assistant : Zapier sert de relais.",
       "en": "You use apps nobody plugs into your assistant yet: Zapier acts as the go-between."
+    },
+    "verdict": {
+      "fr": "Si vos outils n'ont pas leur propre serveur, Zapier sert de passe-partout : e-mail, tableur, gestion de projet, depuis la conversation. Chaque action réussie puise dans vos tâches Zapier, alors figez ce qui doit l'être et surveillez le compteur.",
+      "en": "If your tools have no server of their own, Zapier works as a master key: email, spreadsheet, project management, from the chat. Each successful action draws on your Zapier tasks, so lock what needs locking and watch the counter."
+    },
+    "situation": {
+      "title": {
+        "fr": "Relance client",
+        "en": "Client follow-up"
+      },
+      "ask": {
+        "fr": "Envoie ce message de relance à Claire depuis mon Gmail pro.",
+        "en": "Send this follow-up to Claire from my work Gmail."
+      },
+      "gain": {
+        "fr": "La relance partie sans changer d'onglet.",
+        "en": "Follow-up sent, no tab switching."
+      },
+      "source": "https://docs.zapier.com/mcp/get-started/connect/claude",
+      "icon": "email",
+      "scene": "zapier-followup"
     }
   }
 }

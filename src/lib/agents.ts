@@ -211,7 +211,9 @@ export const SAFEGUARD_WORDS = {
 /** A need of the hub (research/agents/needs.json, projected): it leads to a server sheet and quotes one of its requests. */
 export interface Need { id: string; fr: string; en: string; server: string; example: Pair; also: string[] }
 /** ToolTrim's words for one server, read by the tool page's gateway: one request, for whom. */
-export interface Advice { examples?: Pair[]; for?: Pair }
+/** ToolTrim's words per server for the tool pages (src/data/agents/advice.json): the freelancer's verdict and the first
+ *  situation of the sheet (R3, 20/11), and the older example request. */
+export interface Advice { examples?: Pair[]; for?: Pair; verdict?: Pair; situation?: McpAdvice["situations"][number] }
 
 const ASSISTANT_NAMES = { claude: "Claude", chatgpt: "ChatGPT", gemini: "Gemini", copilot: "Copilot" } as const;
 const ASSISTANT_ORDER: Assistant[] = ["claude", "chatgpt", "gemini", "copilot", "other"];

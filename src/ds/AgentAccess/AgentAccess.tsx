@@ -5,6 +5,7 @@ import { buttonAttrs } from "../Button/Button";
 import { ClientMark } from "../AgentSheet/AgentSheet";
 import { agentVerdict, oneClickAssistants, type Lang } from "./agentVerdict";
 import Prompt from "../Prompt/Prompt";
+import { SituationCard } from "../Situation/SituationCard";
 import styles from "./AgentAccess.module.css";
 
 /** A tool of the same category that plugs in, offered when this one does not. */
@@ -60,21 +61,29 @@ export default function AgentAccess({ access, lang, toolName, advice, assistant,
   }
 
   const marks = oneClickAssistants(access, assistant);
+  const actions = linked.length > 0 && (
+    <div className={styles.actions}>
+      {linked.map((server) => <span key={server.mcpSlug}>{sheetLink(server.mcpSlug!, { ...buttonAttrs("secondary") }, <>
+        {linked.length > 1 ? t(`Brancher ${toolName} : ${server.name}`, `Plug in ${toolName}: ${server.name}`) : t(`Brancher ${toolName} à votre assistant`, `Plug ${toolName} into your assistant`)}
+      </>)}</span>)}
+    </div>
+  );
+  // R3 (20/11/2026): the sheet's freelancer's verdict and its first situation come to the tool page; without them, the
+  // older example request stays.
+  const situation = advice?.situation;
   return (
-    <section className={styles.card} data-agent-access={access.mcp} aria-labelledby={titleId}>
-      {eyebrow}
-      <div className={styles.head}>
-        {marks.length > 0 && <span className={styles.marks} aria-hidden="true">{marks.map((client) => <ClientMark key={client} client={client} size={20} />)}</span>}
-        <p id={titleId} className={styles.verdict}>{typo(agentVerdict(access, lang, assistant))}</p>
-      </div>
-      {example && <Prompt text={lang === "en" ? example.en : example.fr} lang={lang} {...(marks[0] ? { mark: <ClientMark client={marks[0]} size={20} /> } : {})} />}
-      {linked.length > 0 && (
-        <div className={styles.actions}>
-          {linked.map((server) => <span key={server.mcpSlug}>{sheetLink(server.mcpSlug!, { ...buttonAttrs("secondary") }, <>
-            {linked.length > 1 ? t(`Brancher ${toolName} : ${server.name}`, `Plug in ${toolName}: ${server.name}`) : t(`Brancher ${toolName} à votre assistant`, `Plug ${toolName} into your assistant`)}
-          </>)}</span>)}
+    <section className={styles.card} data-agent-access={access.mcp} data-advice={situation ? "" : undefined} aria-labelledby={titleId}>
+      <div className={styles.main}>
+        {eyebrow}
+        <div className={styles.head}>
+          {marks.length > 0 && <span className={styles.marks} aria-hidden="true">{marks.map((client) => <ClientMark key={client} client={client} size={20} />)}</span>}
+          <p id={titleId} className={styles.verdict}>{typo(agentVerdict(access, lang, assistant))}</p>
         </div>
-      )}
+        {advice?.verdict && <p className={styles.text}><span className={styles.strong}>{t("L'avis d'un free", "A freelancer's view")}</span>{t(" : ", ": ")}{typo(lang === "en" ? advice.verdict.en : advice.verdict.fr)}</p>}
+        {!situation && example && <Prompt text={lang === "en" ? example.en : example.fr} lang={lang} {...(marks[0] ? { mark: <ClientMark client={marks[0]} size={20} /> } : {})} />}
+        {actions}
+      </div>
+      {situation && <ul className={styles.situation}><SituationCard situation={situation} lang={lang} /></ul>}
     </section>
   );
 }
