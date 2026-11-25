@@ -281,5 +281,78 @@
   "install_where": {
     "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : pour vous (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
     "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: for you (~/.claude/skills/) or for a single project (.claude/skills/)."
+  },
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Documents",
+      "en": "Documents"
+    },
+    {
+      "fr": "Word",
+      "en": "Word"
+    },
+    {
+      "fr": ".docx",
+      "en": ".docx"
+    }
+  ],
+  "install_guide": {
+    "claude_web": {
+      "steps": [
+        {
+          "fr": "Ouvrez Settings > Capabilities et activez « Create and edit files » (forfait individuel).",
+          "en": "Open Settings > Capabilities and turn on “Create and edit files” (individual plan)."
+        },
+        {
+          "fr": "Ouvrez Customize > Skills.",
+          "en": "Open Customize > Skills."
+        },
+        {
+          "fr": "Vérifiez que le skill « docx » est activé : c'est l'interrupteur.",
+          "en": "Check that the “docx” skill is on: it is the toggle."
+        },
+        {
+          "fr": "Testez : demandez « Crée un document Word d'une page ».",
+          "en": "Test it: ask “Create a one-page Word document”."
+        }
+      ]
+    },
+    "code": {
+      "project": {
+        "steps": [
+          {
+            "fr": "Récupérez le dossier skills/docx du dépôt d'Anthropic (lien « Voir la source »).",
+            "en": "Get the skills/docx folder from Anthropic's repository (the “See the source” link)."
+          },
+          {
+            "fr": "Copiez-le dans .claude/skills/ à la racine de votre projet.",
+            "en": "Copy it into .claude/skills/ at the root of your project."
+          },
+          {
+            "fr": "Si le skill n'apparaît pas, lancez /reload-skills.",
+            "en": "If the skill does not appear, run /reload-skills."
+          }
+        ],
+        "command": "cp -r docx .claude/skills/"
+      },
+      "global": {
+        "steps": [
+          {
+            "fr": "Récupérez le dossier skills/docx du dépôt d'Anthropic (lien « Voir la source »).",
+            "en": "Get the skills/docx folder from Anthropic's repository (the “See the source” link)."
+          },
+          {
+            "fr": "Copiez-le dans ~/.claude/skills/ : il sera disponible dans tous vos projets.",
+            "en": "Copy it into ~/.claude/skills/: it will be available in all your projects."
+          },
+          {
+            "fr": "Si le skill n'apparaît pas, lancez /reload-skills.",
+            "en": "If the skill does not appear, run /reload-skills."
+          }
+        ],
+        "command": "mkdir -p ~/.claude/skills && cp -r docx ~/.claude/skills/"
+      }
+    }
   }
 }

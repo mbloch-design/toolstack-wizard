@@ -221,7 +221,9 @@ const SKILL_KEYS = new Set(["slug", "name", "publisher", "official", "host_tool"
   // R4 v3 (26/11/2026): the five decision cues.
   "provenance", "works_with", "setup_minutes", "risk", "checked_on",
   // The complete sheet (26/11/2026): ToolTrim's script analysis, signs of life, where it installs, the SKILL.md we may show.
-  "analysis", "vitality", "install_where", "skill_md"]);
+  "analysis", "vitality", "install_where", "skill_md",
+  // A sheet laid out like the directories (26/11/2026): chips, a step-by-step install card per assistant.
+  "layout", "tags", "install_guide"]);
 const isPair = (value) => value && isText(value.fr) && isText(value.en);
 
 function validateInstall(rows, at, errors) {
@@ -337,6 +339,12 @@ export function validateSkillSheet(skill, { catalogSlugs, serverSlugs } = {}) {
     if (!DATE.test(a?.checked_on || "") || !names(a?.scripts) || !names(a?.packages) || !names(a?.network) || !isText(a?.license?.id) || typeof a?.license?.redistribute !== "boolean") errors.push(`${at} : analysis (checked_on, scripts, packages, network, license {id, redistribute})`);
   }
   if ("vitality" in (skill || {}) && !(Number.isInteger(skill.vitality?.stars) && skill.vitality.stars >= 0 && DATE.test(skill.vitality?.last_update || "") && DATE.test(skill.vitality?.read_on || ""))) errors.push(`${at} : vitality (stars, last_update, read_on)`);
+  if ("layout" in (skill || {}) && skill.layout !== "directory") errors.push(`${at} : layout, « directory » ou absent`);
+  if ("tags" in (skill || {}) && (!Array.isArray(skill.tags) || !skill.tags.every(isPair))) errors.push(`${at} : tags fr/en`);
+  if ("install_guide" in (skill || {})) {
+    const g = skill.install_guide, steps = (x) => Array.isArray(x?.steps) && x.steps.length >= 2 && x.steps.every(isPair) && (x.command === undefined || isText(x.command));
+    if (!steps(g?.claude_web) || !steps(g?.code?.project) || !steps(g?.code?.global)) errors.push(`${at} : install_guide (claude_web, code.project, code.global : 2 étapes fr/en au moins, commande facultative)`);
+  }
   if ("install_where" in (skill || {}) && !isPair(skill.install_where)) errors.push(`${at} : install_where fr/en`);
   // The SKILL.md is shown and copied only when the licence lets anyone redistribute it.
   if ("skill_md" in (skill || {})) {

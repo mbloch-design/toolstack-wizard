@@ -150,6 +150,9 @@ export interface SkillSheet {
   analysis?: { checked_on: string; scripts: string[]; runs?: string[]; packages: string[]; network: string[]; license: { id: string; redistribute: boolean } };
   vitality?: { stars: number; last_update: string; read_on: string };
   install_where?: Pair;
+  /** A sheet laid out like the directories, with a step-by-step install card per assistant. */
+  layout?: "directory"; tags?: Pair[];
+  install_guide?: { claude_web: { steps: Pair[]; command?: string }; code: { project: { steps: Pair[]; command?: string }; global: { steps: Pair[]; command?: string } } };
   /** The SKILL.md we serve (only under a licence that allows it), and where it comes from. */
   skill_md?: { path: string; source: string; license: string; lines: number };
 }

@@ -303,15 +303,16 @@ export const CopierDepuisLEtape: Story = {
   },
 };
 
-/** R4 (26/11/2026): the complete sheet of a skill with its analysis: where to get the SKILL.md, ToolTrim's script analysis, the five cues. */
+/** R4 (26/11/2026): a skill sheet laid out like the directories (skillsdirectory.com): chips, a free's view, the analysis, the install card, the SKILL.md. */
 export const SkillComplete: Story = {
   render: (_args, context) => <SkillSheetView skill={skillStates.wordSkill} lang={context.globals.lang} reportHref={REPORT} />,
   play: async ({ canvas, canvasElement, globals }) => {
     const fr = globals.lang !== "en";
-    await expect(chapters(canvasElement)).toEqual(["head", "what", "plug", "get", "analysis", "ask", "contains", "advice", "view", "annex"]);
+    // Laid out like the directories: the head carries the one line, the chips and a free's view; no counters.
+    await expect(chapters(canvasElement)).toEqual(["head", "analysis", "plug", "get", "author", "annex"]);
     await expect(canvas.getByRole("heading", { level: 2, name: fr ? /Analyse ToolTrim/ : /ToolTrim's analysis/ })).toBeVisible();
     await expect(canvas.getByRole("button", { name: fr ? /Copier le SKILL.md/ : /Copy the SKILL.md/ })).toBeVisible();
-    await expect(canvasElement.querySelectorAll("[data-skill-cues] > div")).toHaveLength(5);
+    await expect(canvas.getByText(fr ? /Pour vous si/ : /For you if/)).toBeVisible();
   },
 };
 

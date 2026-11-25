@@ -136,6 +136,8 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
       {server
         ? <McpSheetView sheet={server} logo={host ? <Logo tool={host} size={40} /> : undefined} title={t(`Brancher ${hostName} à votre assistant`, `Plug ${hostName} into your assistant`) as string} toolName={hostName} lang={lang} pageUrl={url} reportHref={reportHref} related={related} />
         : <SkillSheetView skill={skill!} lang={lang} logo={host ? <Logo tool={host} size={40} /> : undefined} reportHref={reportHref} related={related}
+          siblings={SKILLS.filter((k) => k.category === skill!.category && k.slug !== skill!.slug && k.advice).slice(0, 5)}
+          skillLink={(to: string, className: string, content: ReactNode) => <Link to={`${prefix}${to}`} className={className}>{content}</Link>}
           {...(skill!.server ? { serverName: `${hostName} MCP`, serverLink: (className: string, content: ReactNode) => <Link to={`${prefix}/mcp/${skill!.server}`} className={className}>{content}</Link> } : {})} />}
     </Page>
   );

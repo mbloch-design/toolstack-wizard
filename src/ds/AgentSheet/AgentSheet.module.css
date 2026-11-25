@@ -852,3 +852,27 @@
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+
+/* A directory-style sheet (26/11/2026): chips for the tags and « Fonctionne avec », a line of meta, the author at the foot. */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chip {
+  composes: note from "../atoms.module.css";
+  padding: var(--tt-space-1) var(--tt-space-3);
+  border-radius: var(--tt-r-pill, 999px);
+  background: var(--tt-tile);
+}
+
+.chipRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2) var(--tt-space-4);
+  align-items: baseline;
+}
