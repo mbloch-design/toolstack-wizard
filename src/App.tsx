@@ -36,7 +36,7 @@ const SkillsEntryPage = lazy(() => import("@/pages/SkillGuidePages").then((m) =>
 const SkillsHubPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillsHubPage })));
 const SkillsListPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillsListPage })));
 const SkillNeedPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillNeedPage })));
-const AgentsForkPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.AgentsForkPage })));
+const AgentsHubPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.AgentsHubPage })));
 const SkillKitPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillKitPage })));
 const SkillVendorPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillVendorPage })));
 const CategoriesIndexPage = lazy(() => import("@/pages/CategoriesIndexPage"));
@@ -239,7 +239,7 @@ export const AppRoutes = () => {
       <Route path="plugins/:slug" element={<HostPage famille="plugins" />} />
       <Route path="libraries/:slug" element={<HostPage famille="libraries" />} />
       {/* Section agents (S1, 16/11/2026) : serveurs MCP et skills officiels ; remplace la page hôte « mcp ». */}
-      <Route path="agents" element={<AgentsForkPage />} />
+      <Route path="agents" element={<AgentsHubPage />} />
       <Route path="mcp" element={<AgentsIndexPage view="mcp" />} />
       <Route path="mcp/:slug" element={<AgentSheetPage kind="mcp" />} />
       {/* R4 (26/11/2026) : /skills est la page d'entrée « Les skills, en clair » ; la liste des skills des éditeurs est /skills/all. */}

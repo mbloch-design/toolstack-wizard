@@ -412,13 +412,16 @@ function validateSkillAdvice(a, at) {
  * R4 (26/11/2026): the skills' guides. Five needs (a ready one lists two or three skills, each with a full advice), and a guide
  * per vendor whose groups cover every skill of that vendor exactly once, each group saying whether it takes code.
  */
-export function validateSkillKits(table, skills) {
+export function validateSkillKits(table, skills, serverSlugs) {
   const errors = [];
   const bySlug = new Map(skills.map((skill) => [skill.slug, skill]));
   for (const kit of table?.kits ?? []) {
     const at = `kit ${kit?.id ?? "?"}`;
     if (!/^[a-z-]+$/.test(kit?.id || "")) errors.push(`${at} : id requis`);
-    if (!isPair(kit?.title) || !isPair(kit?.lead) || !isPair(kit?.intro)) errors.push(`${at} : title, lead et intro fr/en`);
+    if (!isPair(kit?.title) || !isPair(kit?.lead)) errors.push(`${at} : title et lead fr/en`);
+    if (kit?.status === "soon") continue;
+    if (!isPair(kit?.intro)) errors.push(`${at} : intro fr/en`);
+    for (const slug of kit?.mcp ?? []) if (serverSlugs && !serverSlugs.has(slug)) errors.push(`${at} : serveur MCP inconnu (${slug})`);
     const listed = [kit?.first, ...(kit?.next ?? [])];
     if (!kit?.first || !Array.isArray(kit?.next) || kit.next.length > 2) errors.push(`${at} : un premier skill et deux au plus ensuite`);
     for (const slug of listed) if (!bySlug.get(slug)?.advice || !bySlug.get(slug)?.works_with) errors.push(`${at} : ${slug} sans fiche complète ni repères`);

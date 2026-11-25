@@ -19,6 +19,11 @@
       "next": [
         "docx",
         "xlsx"
+      ],
+      "mcp": [
+        "canva-mcp",
+        "figma-mcp",
+        "miro-mcp"
       ]
     },
     {
@@ -40,7 +45,48 @@
       "next": [
         "pptx",
         "xlsx"
+      ],
+      "mcp": [
+        "notion-mcp",
+        "hubspot-mcp",
+        "slack-mcp"
       ]
+    },
+    {
+      "id": "redacteur",
+      "status": "soon",
+      "title": {
+        "fr": "Rédacteur·rice",
+        "en": "Writer"
+      },
+      "lead": {
+        "fr": "Comptes rendus, articles, e-mails.",
+        "en": "Reports, articles, emails."
+      }
+    },
+    {
+      "id": "developpeur",
+      "status": "soon",
+      "title": {
+        "fr": "Développeur·se",
+        "en": "Developer"
+      },
+      "lead": {
+        "fr": "Du code, des sites, des paiements.",
+        "en": "Code, sites, payments."
+      }
+    },
+    {
+      "id": "ecommerce",
+      "status": "soon",
+      "title": {
+        "fr": "E-commerce",
+        "en": "E-commerce"
+      },
+      "lead": {
+        "fr": "Boutique, stock, promotions.",
+        "en": "Shop, stock, promotions."
+      }
     }
   ]
 }

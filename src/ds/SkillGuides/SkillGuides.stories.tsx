@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect } from "storybook/test";
-import { AgentsForkView, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
+import { AgentsHubView, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import kitsData from "@/data/agents/kits.json";
@@ -48,12 +48,13 @@ export const List: Story = {
   },
 };
 
-/** « Outils pour l'IA »: a short fork between plugging in tools and adding skills, no mixed cards. */
-export const Fork: Story = {
-  render: (_args, context) => <AgentsForkView lang={context.globals.lang} link={link} />,
+/** « Outils pour l'IA » as a home page: MCP servers and skills each in their own section, the comparison, trades, recent checks. */
+export const AgentsHub: Story = {
+  render: (_args, context) => <AgentsHubView lang={context.globals.lang} link={link} mcpCount={19} skillCount={63} mcpCards={<p>Cartes MCP du catalogue</p>}
+    skills={(skillsIndex as unknown as ListSkill[]).filter((skill) => skill.recommended)} jobs={[{ id: "graphiste", title: { fr: "Graphiste", en: "Designer" }, status: "ready", count: 6 }, { id: "redacteur", title: { fr: "Rédacteur", en: "Writer" }, status: "soon", count: 0 }]}
+    recentMcp={[{ slug: "notion-mcp", name: "Notion", date: "2026-11-16" }]} recentSkills={[{ slug: "docx", name: "Word", date: "2026-11-26" }]} search={() => ({ mcp: [], skills: [] })} />,
   play: async ({ canvasElement }) => {
-    await expect(chapters(canvasElement)).toEqual(["head", "fork"]);
-    await expect(canvasElement.querySelectorAll("[data-chapter=fork] li")).toHaveLength(2);
+    await expect(chapters(canvasElement)).toEqual(["head", "mcp", "skills", "compare", "jobs", "recent", "security", "guides"]);
   },
 };
 

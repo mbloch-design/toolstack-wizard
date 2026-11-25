@@ -5,14 +5,18 @@ import { useLang } from "@/hooks/useLang";
 import Breadcrumb from "@/components/Breadcrumb";
 import Page from "@/ds/Page/Page";
 import NotFound from "@/pages/NotFound";
-import { AgentsForkView, SkillKitView, SkillNeedView, SkillVendorView, SkillsEntryView, SkillsHubView, SkillsListView, type HubCategory, type ListCategory, type ListSkill, type GuideKit, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
+import { AgentsHubView, SkillKitView, SkillNeedView, SkillVendorView, SkillsEntryView, SkillsHubView, SkillsListView, type HubCategory, type ListCategory, type ListSkill, type GuideKit, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
 import { applyAgentsSeo, cleanupSeo } from "@/lib/seo";
 import { AGENTS_JSONLD_ID, AGENT_SHEET_JSONLD_ID, agentsIndexSeo, agentsTrail, skillGuideSeo, skillStartSeo, type AgentsSeo } from "@/lib/agentsSeo";
-import type { Lang, SkillSheet } from "@/lib/agents";
+import { cardLine, say, type Lang, type McpCard, type SkillSheet } from "@/lib/agents";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import kitsData from "@/data/agents/kits.json";
 import skillsIndex from "@/data/agents/skills_index.json";
+import mcpIndex from "@/data/agents/mcp_index.json";
+import { useToolSummaries } from "@/hooks/useSupabaseData";
+import ToolMediaCard from "@/components/tool/ToolMediaCard";
+import { MediaCards } from "@/ds/MediaCard/MediaCard";
 
 /*
  * The skills section's guides (R4, 26/11/2026): the entry page « Les skills, en clair » (/skills), a need
@@ -42,14 +46,41 @@ function useGuide() {
   return { lang, prefix, t, link, trail };
 }
 
-export const AgentsForkPage = () => {
-  const { lang, link, trail } = useGuide();
+const MCP_ORDER = ["notion-mcp", "stripe-mcp", "slack-mcp", "canva-mcp", "hubspot-mcp", "google-analytics-mcp"];
+
+/** « Outils pour l'IA » (/agents): MCP servers and skills, each in its own section, never in one grid. */
+export const AgentsHubPage = () => {
+  const { lang, prefix, link, trail } = useGuide();
+  const { tools } = useToolSummaries();
   const seo = agentsIndexSeo("all", lang, { servers: catalog.servers as never, skills: SKILLS });
   useGuideSeo(seo, AGENTS_JSONLD_ID, lang);
+  const cards = (mcpIndex as unknown as McpCard[]);
+  const card = (slug: string) => cards.find((c) => c.slug === slug);
+  const toolOf = (slug: string) => tools.find((tool) => (tool.slug || tool.id) === slug);
+  const mcpCards = <MediaCards label={lang === "en" ? "MCP servers" : "Serveurs MCP"}>
+    {MCP_ORDER.map((slug) => card(slug)).filter((c): c is McpCard => !!c).map((c) => {
+      const tool = toolOf(c.host_tool);
+      return tool ? <ToolMediaCard key={c.slug} lang={lang} tool={tool} dataTool={c.host_tool} reason={c.card ? say(lang, c.card) : cardLine(say(lang, c.summary))}
+        renderLink={(className, content) => <Link to={`${prefix}/mcp/${c.slug}`} className={className}>{content}</Link>} /> : null;
+    })}
+  </MediaCards>;
+  const order = ["docx", "pptx", "xlsx", "notion-skills", "stripe-best-practices", "webflow-safe-publish"];
+  const skills = order.map((slug) => INDEX.find((skill) => skill.slug === slug)).filter((skill): skill is ListSkill => !!skill);
+  const jobs = KITS.map((kit) => ({ id: kit.id, title: kit.title, status: kit.status, count: kit.status === "ready" ? 1 + kit.next.length + ((kit as unknown as { mcp?: string[] }).mcp?.length ?? 0) : 0 }));
+  const recentMcp = [...cards].sort((a, b) => b.verified_on.localeCompare(a.verified_on)).slice(0, 5).map((c) => ({ slug: c.slug, name: c.name, date: c.verified_on }));
+  const recentSkills = [...INDEX].sort((a, b) => (b.checked_on ?? "").localeCompare(a.checked_on ?? "")).slice(0, 5).map((s) => ({ slug: s.slug, name: s.display_name ? say(lang, s.display_name) : s.name, date: s.checked_on ?? "" }));
+  const search = (q: string) => {
+    const words = q.toLowerCase().split(/\s+/);
+    const hit = (text: string) => words.every((w) => text.toLowerCase().includes(w));
+    return {
+      mcp: cards.filter((c) => hit(`${c.name} ${c.publisher} ${say(lang, c.summary)}`)).map((c) => ({ slug: c.slug, name: c.name })),
+      skills: INDEX.filter((s) => hit(`${s.display_name ? say(lang, s.display_name) : s.name} ${say(lang, s.summary)} ${s.publisher}`)).slice(0, 8).map((s) => ({ slug: s.slug, name: s.display_name ? say(lang, s.display_name) : s.name })),
+    };
+  };
   return (
     <Page>
       <Breadcrumb includeSchema={false} items={trail(agentsTrail(lang, "all"))} />
-      <AgentsForkView lang={lang} link={link} />
+      <AgentsHubView lang={lang} link={link} mcpCount={cards.length} skillCount={INDEX.length} mcpCards={mcpCards} skills={skills} jobs={jobs} recentMcp={recentMcp} recentSkills={recentSkills} search={search} />
     </Page>
   );
 };
@@ -125,17 +156,26 @@ export const SkillNeedPage = () => {
 export const SkillKitPage = () => {
   const { id = "" } = useParams();
   const { lang, prefix, t, link, trail } = useGuide();
+  const { tools } = useToolSummaries();
   const kit = KITS.find((k) => k.id === id && k.status === "ready");
   const seo = kit ? skillGuideSeo("kit", kit, lang) : undefined;
   useGuideSeo(seo, AGENT_SHEET_JSONLD_ID, lang);
   const first = kit ? SKILLS.find((skill) => skill.slug === kit.first) : undefined;
   if (!kit || !seo || !first?.advice) return <NotFound />;
   const next = kit.next.map((slug) => SKILLS.find((skill) => skill.slug === slug)).filter((skill): skill is SkillSheet => !!skill);
+  const mcpCards = (mcpIndex as unknown as McpCard[]);
+  const mcpBlock = kit.mcp?.length ? <MediaCards label={lang === "en" ? "MCP servers" : "Serveurs MCP"}>
+    {kit.mcp.map((slug) => mcpCards.find((c) => c.slug === slug)).filter((c): c is McpCard => !!c).map((c) => {
+      const tool = tools.find((x) => (x.slug || x.id) === c.host_tool);
+      return tool ? <ToolMediaCard key={c.slug} lang={lang} tool={tool} dataTool={c.host_tool} reason={c.card ? say(lang, c.card) : cardLine(say(lang, c.summary))}
+        renderLink={(className, content) => <Link to={`${prefix}/mcp/${c.slug}`} className={className}>{content}</Link>} /> : null;
+    })}
+  </MediaCards> : undefined;
   const reportHref = `${prefix}/contact?subject=${encodeURIComponent(t(`Correction de page : ${kit.title.fr} (${seo.url})`, `Page correction: ${kit.title.en} (${seo.url})`) as string)}`;
   return (
     <Page>
       <Breadcrumb includeSchema={false} items={trail(seo.trail)} />
-      <SkillKitView lang={lang} kit={kit} first={first} next={next} link={link} reportHref={reportHref} />
+      <SkillKitView lang={lang} kit={kit} first={first} next={next} link={link} reportHref={reportHref} mcpBlock={mcpBlock} />
     </Page>
   );
 };

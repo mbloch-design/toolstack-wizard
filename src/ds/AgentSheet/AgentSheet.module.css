@@ -1477,3 +1477,38 @@
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
+
+/* « Lequel choisir ? »: a compact table, three rows, hairlines between them. */
+.cmp {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.cmp th,
+.cmp td {
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+  padding: var(--tt-space-3) var(--tt-space-4) var(--tt-space-3) 0;
+  border-bottom: var(--tt-hairline-w) solid var(--tt-line);
+  text-align: start;
+  vertical-align: top;
+  overflow-wrap: break-word;
+}
+
+.cmp thead th {
+  font-weight: var(--tt-w-em);
+}
+
+.recentCols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-gap-head);
+}
+
+@media (width >= 700px) {
+  .recentCols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

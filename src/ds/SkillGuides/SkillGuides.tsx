@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from "react";
-import { ArrowUpRight, BarChart3, Check, ClipboardCheck, Code2, Copy, FileText, Globe, Megaphone, MessageSquare, Palette, PenLine, Database, Plug, Receipt, Search, UserRound, Workflow } from "@/lib/icons";
+import { ArrowUpRight, BarChart3, ShieldCheck, Check, ClipboardCheck, Code2, Copy, FileText, Globe, Megaphone, MessageSquare, Palette, PenLine, Database, Plug, Receipt, Search, UserRound, Workflow } from "@/lib/icons";
 import SituationArt from "../Situation/SituationArt";
 import { say, skillTitle, typo, type Lang, type Pair, type SkillSheet } from "@/lib/agents";
 import { ClientMark, CopyBlock, Sources, SkillBrief, SkillCues, SkillPlug, pageTitles, skillCues } from "../AgentSheet/AgentSheet";
@@ -18,7 +18,7 @@ import styles from "../AgentSheet/AgentSheet.module.css";
 export type GuideLink = (to: string, className: string, content: ReactNode) => ReactNode;
 export type GuideNeed = { id: string; status: "ready" | "soon"; title: Pair; lead: Pair; intro?: Pair; skills: string[] };
 export type GuideVendor = { id: string; publisher: string; title: Pair; tagline: Pair; intro: Pair; groups: { id: string; code: boolean; title: Pair; lead: Pair; skills: string[] }[] };
-export type GuideKit = { id: string; status: "ready" | "soon"; title: Pair; lead: Pair; intro: Pair; first: string; next: string[] };
+export type GuideKit = { id: string; status: "ready" | "soon"; title: Pair; lead: Pair; intro: Pair; first: string; next: string[]; mcp?: string[] };
 export type HowTo = { source: string; steps: Pair[]; commands?: string[] };
 export type HowToTable = Partial<Record<ClientId, HowTo>>;
 
@@ -61,33 +61,6 @@ function HowToAdd({ howto, lang }: { howto: HowToTable; lang: Lang }) {
       <p className={styles.meta}><a className={linkClass()} href={how.source} target="_blank" rel="noopener noreferrer">{t(`La page de ${CLIENTS[current].name.fr}`, `${CLIENTS[current].name.en}'s page`)}<ArrowUpRight aria-hidden="true" /></a></p>
     </div>
   </>;
-}
-
-/** « Outils pour l'IA »: a short fork, not a mixed shelf. The AI acts in your tools (MCP), or does a task better (skills). */
-export function AgentsForkView({ lang, link }: { lang: Lang; link: GuideLink }) {
-  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  return (
-    <div className={styles.sheet} data-agent-sheet="fork">
-      <Chapters>
-        <Chapter chapter="head" as="header">
-          <h1 className={styles.title}>{t("Outils pour l'IA", "Tools for AI")}</h1>
-          <p className={styles.lead}>{t("Deux choses différentes pour aider votre assistant IA. Dites ce que vous voulez qu'il fasse, et suivez le bon chemin.", "Two different things to help your AI assistant. Say what you want it to do, and follow the right path.")}</p>
-        </Chapter>
-        <Chapter chapter="fork" width="wide">
-          <ul className={styles.adviceCards}>
-            <GuideCard icon={<Plug />} palette="sky" title={t("Brancher vos outils", "Plug in your tools")}
-              action={link("/mcp", linkClass(), <>{t("Voir les serveurs MCP", "See the MCP servers")}<LinkArrow shown /></>)}>
-              {t("Votre IA doit agir dans vos outils : lire vos pages Notion, voir vos factures. Un serveur MCP l'y branche, et vous voyez ce qu'elle pourra toucher.", "Your AI has to act in your tools: read your Notion pages, see your invoices. An MCP server plugs it in, and you see what it will be able to touch.")}
-            </GuideCard>
-            <GuideCard icon={<FileText />} palette="mint" title={t("Ajouter des skills", "Add skills")}
-              action={link("/skills", linkClass(), <>{t("Voir les skills", "See the skills")}<LinkArrow shown /></>)}>
-              {t("Votre IA doit mieux faire une tâche : un devis, un compte rendu. Un skill lui apprend la méthode, sans toucher à vos comptes.", "Your AI has to do a task better: a quote, a report. A skill teaches it the method, without touching your accounts.")}
-            </GuideCard>
-          </ul>
-        </Chapter>
-      </Chapters>
-    </div>
-  );
 }
 
 export function SkillsEntryView({ lang, howto, needs, kits, publishers, link, allHref }: {
@@ -270,7 +243,7 @@ export function SkillVendorView({ lang, vendor, skills, link }: { lang: Lang; ve
   );
 }
 
-export function SkillKitView({ lang, kit, first, next, link, reportHref }: { lang: Lang; kit: GuideKit; first: SkillSheet; next: SkillSheet[]; link: GuideLink; reportHref: string }) {
+export function SkillKitView({ lang, kit, first, next, link, reportHref, mcpBlock }: { lang: Lang; kit: GuideKit; first: SkillSheet; next: SkillSheet[]; link: GuideLink; reportHref: string; /** The trade's MCP servers, in a block of their own (the page gives the catalogue's cards). */ mcpBlock?: ReactNode }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const all = [first, ...next];
   const sources = [...new Map(all.flatMap((skill) => [...skill.sources, ...(skill.advice?.sources ?? [])]).map((x) => [x.url, x])).values()];
@@ -311,6 +284,7 @@ export function SkillKitView({ lang, kit, first, next, link, reportHref }: { lan
             </ul>
           </Chapter>
         )}
+        {mcpBlock && <Chapter chapter="mcp" width="wide" title={t("Serveurs MCP utiles", "Useful MCP servers")}>{mcpBlock}</Chapter>}
         <Chapter chapter="annex" tone="notes" width="wide">
           <Sources lang={lang} reportHref={reportHref} groups={[{ title: t("Pages des éditeurs", "Vendors' pages"), links: pageTitles(sources, lang) }]} />
         </Chapter>
@@ -527,3 +501,143 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
     </div>
   );
 }
+
+export type HubJob = { id: string; title: Pair; status: "ready" | "soon"; count: number };
+export type HubRecent = { slug: string; name: string; date: string };
+export type HubResults = { mcp: { slug: string; name: string }[]; skills: { slug: string; name: string }[] };
+
+const JOB_ICON: Record<string, ReactNode> = { graphiste: <Palette />, consultant: <ClipboardCheck />, redacteur: <PenLine />, developpeur: <Code2 />, ecommerce: <Globe /> };
+
+/**
+ * « Outils pour l'IA » as a home page (R4): a two-column hero with a common search and two direct buttons, then MCP servers
+ * and skills each in their own section (never one grid), « Lequel choisir ? », the trades, what was checked last, a trust band, three guides.
+ * The MCP cards are the catalogue's own, given by the page.
+ */
+export function AgentsHubView({ lang, link, mcpCount, skillCount: skillTotal, mcpCards, skills, jobs, recentMcp, recentSkills, search }: {
+  lang: Lang; link: GuideLink; mcpCount: number; skillCount: number; mcpCards: ReactNode; skills: HubSkill[]; jobs: HubJob[];
+  recentMcp: HubRecent[]; recentSkills: HubRecent[]; search: (query: string) => HubResults;
+}) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  const [query, setQuery] = useState("");
+  const [results, setResults] = useState<HubResults | null>(null);
+  const head = (title: string, action?: ReactNode) => <div className={styles.hubHead}><h2 className={styles.hubTitle}>{title}</h2>{action}</div>;
+  const arrow = (to: string, label: string) => link(to, linkClass(), <>{label}<LinkArrow shown /></>);
+  const date = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString(lang === "en" ? "en-GB" : "fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  const recent = (title: string, items: HubRecent[], base: string) => (
+    <div>
+      <h3 className={styles.adviceHead}>{title}</h3>
+      <ul className={styles.sentences}>
+        {items.map((item) => <li key={item.slug} className={styles.reading}>{link(`${base}/${item.slug}`, linkClass(), item.name)} <span className={styles.meta}>{date(item.date)}</span></li>)}
+      </ul>
+    </div>
+  );
+  const rows: [string, string, string, string, string][] = [
+    ["what", t("Ce que ça fait", "What it does"), t("Ouvre un outil à votre IA", "Opens a tool to your AI"), t("Lui apprend une méthode", "Teaches it a method"), ""],
+    ["accounts", t("Touche à vos comptes ?", "Touches your accounts?"), t("Oui, selon les droits donnés", "Yes, within the rights you give"), t("Non, pas par lui-même", "No, not by itself"), ""],
+    ["example", t("Exemple", "Example"), t("Lire vos pages Notion", "Read your Notion pages"), t("Rédiger un devis Word", "Write a Word quote"), ""],
+  ];
+  return (
+    <div className={styles.sheet} data-agent-sheet="agents-hub">
+      <Chapters>
+        <Chapter chapter="head" as="header" width="wide">
+          <div className={styles.heroCols}>
+            <div className={styles.heroText}>
+              <h1 className={styles.title}>{t("Outils pour l'IA", "Tools for AI")}</h1>
+              <p className={styles.lead}>{t("Branchez votre IA à vos outils, ou apprenez-lui vos tâches.", "Plug your AI into your tools, or teach it your tasks.")}</p>
+              <form className={styles.heroSearch} role="search" onSubmit={(event) => { event.preventDefault(); setResults(query.trim() ? search(query.trim()) : null); }}>
+                <input className={styles.searchField} type="search" value={query} onChange={(event) => setQuery(event.target.value)} aria-label={t("Chercher un serveur ou un skill", "Search for a server or a skill")} placeholder={t("Chercher : Notion, devis…", "Search: Notion, quote…")} />
+                <Button variant="primary" type="submit">{t("Chercher", "Search")}</Button>
+              </form>
+              <div className={styles.buttonRow}>
+                {link("/mcp", buttonAttrs("secondary").className, <>{t("Serveurs MCP", "MCP servers")}<sup className={styles.count}>{mcpCount}</sup></>)}
+                {link("/skills", buttonAttrs("secondary").className, <>Skills<sup className={styles.count}>{skillTotal}</sup></>)}
+              </div>
+            </div>
+            <div className={styles.heroArt} aria-hidden="true"><SituationArt scene="make-scenarios" /></div>
+          </div>
+        </Chapter>
+
+        {results && (
+          <Chapter chapter="results" width="wide">
+            {head(t("Résultats", "Results"))}
+            <div className={styles.recentCols}>
+              <div><h3 className={styles.adviceHead}>{t("Serveurs MCP", "MCP servers")}</h3>
+                {results.mcp.length ? <ul className={styles.sentences}>{results.mcp.map((item) => <li key={item.slug} className={styles.reading}>{link(`/mcp/${item.slug}`, linkClass(), item.name)}</li>)}</ul> : <p className={styles.meta}>{t("Aucun résultat.", "No result.")}</p>}</div>
+              <div><h3 className={styles.adviceHead}>Skills</h3>
+                {results.skills.length ? <ul className={styles.sentences}>{results.skills.map((item) => <li key={item.slug} className={styles.reading}>{link(`/skills/${item.slug}`, linkClass(), item.name)}</li>)}</ul> : <p className={styles.meta}>{t("Aucun résultat.", "No result.")}</p>}</div>
+            </div>
+          </Chapter>
+        )}
+
+        <Chapter chapter="mcp" width="wide">
+          {head(t("Serveurs MCP : branchez vos outils", "MCP servers: plug in your tools"), arrow("/mcp", t(`Voir les ${mcpCount}`, `See the ${mcpCount}`)))}
+          <p className={styles.reading}>{t("Votre IA lit vos pages Notion ou vos factures Stripe, avec les droits que vous lui donnez.", "Your AI reads your Notion pages or your Stripe invoices, with the rights you give it.")}</p>
+          {mcpCards}
+        </Chapter>
+
+        <Chapter chapter="skills" width="wide">
+          {head(t("Skills : apprenez-lui vos tâches", "Skills: teach it your tasks"), arrow("/skills", t(`Voir les ${skillTotal}`, `See the ${skillTotal}`)))}
+          <p className={styles.reading}>{t("Votre IA livre un vrai fichier Word, Excel ou PowerPoint, à votre manière.", "Your AI hands you a real Word, Excel or PowerPoint file, your way.")}</p>
+          <ul className={styles.recoGrid}>
+            {skills.map((skill, index) => (
+              <li key={skill.slug} className={styles.recoCard}>
+                <div className={styles.recoHead}>
+                  <span className={styles.recoName}>
+                    <span className={styles.tilePastille} data-palette={TASK_PALETTE[(index + 1) % 4]} aria-hidden="true">{SKILL_ICON[skill.slug] ?? <FileText />}</span>
+                    {link(`/skills/${skill.slug}`, styles.adviceTitle, skill.display_name ? say(lang, skill.display_name) : skill.name)}
+                  </span>
+                  {skill.grade && <span className={styles.gradeLetter}>{t("Note", "Grade")} {skill.grade}</span>}
+                </div>
+                {skill.for && <p className={styles.meta}><span className={styles.strong}>{t("Pour : ", "For: ")}</span>{lower(say(lang, skill.for))}</p>}
+              </li>
+            ))}
+          </ul>
+        </Chapter>
+
+        <Chapter id="choisir" chapter="compare" width="wide">
+          {head(t("Lequel choisir ?", "Which one?"), arrow("/skills/start", t("Le guide complet", "The full guide")))}
+          <table className={styles.cmp}>
+            <thead><tr><th scope="col"><span className={styles.srOnly}>{t("Critère", "Criterion")}</span></th><th scope="col">MCP</th><th scope="col">Skill</th></tr></thead>
+            <tbody>{rows.map(([id, label, a, b]) => <tr key={id}><th scope="row">{label}</th><td>{a}</td><td>{b}</td></tr>)}</tbody>
+          </table>
+        </Chapter>
+
+        <Chapter chapter="jobs" width="wide">
+          {head(t("Par métier", "By trade"))}
+          <ul className={styles.taskTiles}>
+            {jobs.map((job, index) => (
+              <li key={job.id}>{job.status === "ready"
+                ? link(`/skills/kits/${job.id}`, styles.taskTile, <><span className={styles.tilePastille} data-palette={TASK_PALETTE[index % 4]} aria-hidden="true">{JOB_ICON[job.id] ?? <UserRound />}</span><span className={styles.taskLabel}>{say(lang, job.title)}<sup className={styles.count}>{job.count}</sup></span></>)
+                : <span className={styles.taskTile}><span className={styles.tilePastille} data-palette={TASK_PALETTE[index % 4]} aria-hidden="true">{JOB_ICON[job.id] ?? <UserRound />}</span><span className={styles.taskLabel}>{say(lang, job.title)}<span className={styles.meta}> · {t("bientôt", "soon")}</span></span></span>}</li>
+            ))}
+          </ul>
+        </Chapter>
+
+        <Chapter chapter="recent" width="wide">
+          {head(t("Récemment vérifiés", "Recently checked"))}
+          <div className={styles.recentCols}>{recent(t("Serveurs MCP", "MCP servers"), recentMcp, "/mcp")}{recent("Skills", recentSkills, "/skills")}</div>
+        </Chapter>
+
+        <Chapter chapter="security" width="wide">
+          <div className={styles.solidBand}>
+            <span className={styles.bigGrade} aria-hidden="true"><ShieldCheck /></span>
+            <div className={styles.solidText}>
+              <p className={styles.step3Title}>{t("Chaque serveur et chaque skill est lu avant d'être recommandé.", "Every server and every skill is read before it is recommended.")}</p>
+              <p className={styles.reading}>{arrow("/skills/docx#analyse", t("Comment on analyse", "How we analyse"))}</p>
+            </div>
+          </div>
+        </Chapter>
+
+        <Chapter chapter="guides" width="wide">
+          {head(t("Guides", "Guides"))}
+          <ul className={styles.tiles}>
+            {([["/skills/start", <UserRound key="a" />, t("Votre premier skill en 2 minutes", "Your first skill in 2 minutes")], ["/mcp/notion-mcp", <Plug key="b" />, t("Brancher Notion à Claude", "Plug Notion into Claude")], ["/agents#choisir", <FileText key="c" />, t("Skill ou MCP", "Skill or MCP")]] as [string, ReactNode, string][]).map(([to, icon, label]) => (
+              <li key={label}>{link(to, styles.tile, <><span className={styles.tileLead}>{icon}{label}</span><ArrowUpRight aria-hidden="true" /></>)}</li>
+            ))}
+          </ul>
+        </Chapter>
+      </Chapters>
+    </div>
+  );
+}
+
