@@ -199,7 +199,7 @@ export interface SkillCard {
   /** Usable without a coding tool (forEveryone, projected). */
   everyone: boolean;
   /** R4: ToolTrim's grade, a free's « for whom » line, the date of the check. */
-  grade?: "A" | "B" | "C" | "D"; for?: Pair; tagline?: Pair; recommended?: boolean; checked_on?: string;
+  safety?: SafetyLevel; for?: Pair; tagline?: Pair; recommended?: boolean; checked_on?: string;
   works_with?: ("claude_web" | "chatgpt" | "code_tool")[];
 }
 
@@ -379,6 +379,6 @@ export function safetyLevel(analysis?: Pick<NonNullable<SkillSheet["analysis"]>,
 }
 export const SAFETY_WORDS: Record<SafetyLevel, { label: Pair; sentence: Pair }> = {
   safe: { label: { fr: "Sûr", en: "Safe" }, sentence: { fr: "Sûr : il ne lance aucun script et n'appelle pas internet.", en: "Safe: it runs no script and makes no internet call." } },
-  review: { label: { fr: "À relire", en: "Review" }, sentence: { fr: "À relire : il fait tourner des scripts sur votre ordinateur. Relisez le résultat.", en: "Review: it runs scripts on your computer. Reread the result." } },
+  review: { label: { fr: "À relire", en: "Review" }, sentence: { fr: "À relire : il lance des scripts sur votre ordinateur pour fabriquer le fichier. C'est normal : relisez le résultat.", en: "Review: it runs scripts on your computer to build the file. That is normal: reread the result." } },
   careful: { label: { fr: "Prudence", en: "Careful" }, sentence: { fr: "Prudence : il appelle internet, ou sa licence ou son origine n'est pas claire. Vérifiez avant de l'utiliser.", en: "Careful: it calls the internet, or its licence or origin is unclear. Check before using it." } },
 };

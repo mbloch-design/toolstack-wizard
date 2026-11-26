@@ -439,6 +439,14 @@ export function validateAiStacks(table, servers, skills) {
   return errors;
 }
 
+/** R4 (26/11/2026): the security level in words, from the script analysis alone (the same rule as safetyLevel in src/lib/agents.ts). */
+export function safetyLevel(analysis) {
+  if (!analysis) return undefined;
+  if ((analysis.network ?? []).length > 0 || !analysis.license?.redistribute) return "careful";
+  if ((analysis.scripts ?? []).length > 0 || (analysis.packages ?? []).length > 0) return "review";
+  return "safe";
+}
+
 /** R4: the one sentence of a card, a concrete request the freelancer can make, for a server or a skill that exists. */
 export function validateCardLines(table, servers, skills) {
   const errors = [];

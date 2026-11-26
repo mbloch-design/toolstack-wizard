@@ -2,7 +2,7 @@ import { useEffect, useId, useRef, useState, type CSSProperties, type ReactNode 
 import { Check, CheckCircle2, ChevronDown, Code2, Copy, CreditCard, ExternalLink, Eye, FileText, Flag, Gauge, ListChecks, LogOut, Mail, Pencil, Plug, Settings2, ShieldCheck, Trash2, UserRound, X, ArrowUpRight, Handshake, ListChecks as Checklist, Receipt, Megaphone, MessageSquare, Link2, Wallet, Tag, Database, PenLine, MessageCircle, Clock, Shield, PenTool, RefreshCw, Palette, SlidersHorizontal, WandSparkles, Boxes, Euro, Lock, ShieldAlert, Ban, MessagesSquare, BarChart3, ShoppingCart, Workflow, ClipboardCheck, Globe, Search, Share2, Clock3 } from "@/lib/icons";
 import { getToolLogoSources } from "@/lib/toolLogos";
 import {
-  CONSEQUENCE, SAFETY_WORDS, clientName, forEveryone, isCopyRow, say, skillTitle, typo,
+  CONSEQUENCE, SAFETY_WORDS, safetyLevel, clientName, forEveryone, isCopyRow, say, skillTitle, typo,
   type InstallRow, type Lang, type McpAdvice, type McpSheet, type Pair, type SafetyLevel, type SkillSheet,
 } from "@/lib/agents";
 import { CLIENTS, CLIENT_MARKS, clientLabel, clientsOf, cursorInstallLink, plugCard, vsCodeInstallLink, type ClientId, type CopyAction } from "@/lib/agentClients";
@@ -536,6 +536,7 @@ function SkillDirectorySheet({ skill, advice, lang, logo, reportHref, siblings, 
   const works = (skill.works_with ?? []).map((w) => WORKS_WITH[w][lang === "en" ? 1 : 0]);
   const sources = [...skill.sources, ...advice.sources.filter((x) => !skill.sources.some((y) => y.url === x.url))];
   const a = skill.analysis;
+  const level = safetyLevel(a);
   return (
     <div className={styles.sheet} data-agent-sheet="skill" data-layout="directory">
       <div className={styles.cols}>
@@ -547,7 +548,7 @@ function SkillDirectorySheet({ skill, advice, lang, logo, reportHref, siblings, 
                 <h1 className={styles.title}>{skillTitle(skill, lang)}</h1>
               </div>
               <p className={styles.lead}>{raise(say(lang, advice.tagline))}</p>
-              {a?.grade && <p className={styles.grade} data-grade={a.grade}><span className={styles.gradeLetter}>{t("Note ToolTrim", "ToolTrim grade")} {a.grade}</span><span>{a.score}/100</span><span>{t(`analysé le ${longDate(a.checked_on, lang)}`, `scanned on ${longDate(a.checked_on, lang)}`)}</span></p>}
+              {level && a && <p className={styles.grade}><a href="#analyse" className={styles.safetyLink}><SafetyBadge lang={lang} level={level} /></a><span>{t(`analysé le ${longDate(a.checked_on, lang)}`, `scanned on ${longDate(a.checked_on, lang)}`)}</span></p>}
               <p className={styles.trust}>{t(`Officiel, publié par ${skill.publisher} · vérifié le ${longDate(skill.checked_on ?? skill.verified_on, lang)}`, `Official, published by ${skill.publisher} · checked on ${longDate(skill.checked_on ?? skill.verified_on, lang)}`)}</p>
               {skill.tags && <ul className={styles.chips} aria-label={t("Catégories", "Categories")}>{skill.tags.map((tag) => <li key={tag.fr} className={styles.chip}>{say(lang, tag)}</li>)}</ul>}
               <div className={styles.chipRow}>
@@ -715,6 +716,7 @@ function SkillAdviceSheet({ skill, advice, lang, logo, reportHref, related, serv
           {skill.display_name && <p className={styles.meta}>{t("Nom technique : ", "Technical name: ")}<CopyText value={skill.name} lang={lang} /></p>}
           <SkillBrief advice={advice} lang={lang} />
           <SkillCues skill={skill} lang={lang} />
+          {skill.analysis && safetyLevel(skill.analysis) && <p className={styles.grade}><a href="#analyse" className={styles.safetyLink}><SafetyBadge lang={lang} level={safetyLevel(skill.analysis)!} /></a><span>{t(`analysé le ${longDate(skill.analysis.checked_on, lang)}`, `scanned on ${longDate(skill.analysis.checked_on, lang)}`)}</span></p>}
           <p className={styles.trust}>{t(`Officiel, publié par ${skill.publisher} · vérifié le ${longDate(skill.verified_on, lang)}`, `Official, published by ${skill.publisher} · checked on ${longDate(skill.verified_on, lang)}`)}</p>
         </Chapter>
 
@@ -757,7 +759,7 @@ function SkillAdviceSheet({ skill, advice, lang, logo, reportHref, related, serv
         )}
 
         {skill.analysis && (
-          <Chapter chapter="analysis" width="wide" title={t("Analyse ToolTrim", "ToolTrim's analysis")}
+          <Chapter id="analyse" chapter="analysis" width="wide" title={t("Analyse ToolTrim", "ToolTrim's analysis")}
             lead={t("Ce que le skill demande de faire tourner, d'installer ou de joindre sur internet, relevé par un script dans son SKILL.md.", "What the skill asks to run, install or reach on the internet, found by a script in its SKILL.md.")}>
             <SkillAnalysis skill={skill} lang={lang} />
           </Chapter>
@@ -908,11 +910,14 @@ function SkillAnalysis({ skill, lang, plain = false }: { skill: SkillSheet; lang
     { id: "network", label: t("Internet", "Internet"), value: a.network.length ? t(`Il contient des appels réseau (${list(a.network)}).`, `It contains network calls (${list(a.network)}).`) : t("Aucun appel réseau repéré dans le SKILL.md.", "No network call found in the SKILL.md.") },
     { id: "license", label: t("Licence", "Licence"), value: a.license.redistribute ? t(`${a.license.id} : copie et partage permis.`, `${a.license.id}: copying and sharing allowed.`) : t(`${a.license.id} : pas de redistribution assurée.`, `${a.license.id}: redistribution not assured.`) },
   ];
+  const ok: Record<string, boolean> = { scripts: a.scripts.length === 0, packages: a.packages.length === 0, network: a.network.length === 0, license: a.license.redistribute };
+  const level = safetyLevel(a);
   return <>
     <dl className={styles.cues}>
-      {rows.map((row) => <div key={row.id} className={styles.cue}><dt className={styles.cueLabel}>{row.label}</dt><dd className={styles.cueValue}>{row.value}</dd></div>)}
+      {rows.map((row) => <div key={row.id} className={styles.cue}><dt className={styles.cueLabel}>{row.label}</dt><dd className={styles.cueValue} data-ok={ok[row.id] ? "yes" : "no"}>{ok[row.id] ? <Check size={14} strokeWidth={1.5} aria-label={t("Rien à signaler", "Nothing to flag")} role="img" /> : <ShieldAlert size={14} strokeWidth={1.5} aria-label={t("À relire", "Worth a look")} role="img" />} {row.value}</dd></div>)}
     </dl>
-    <p className={styles.meta}>{plain && a.score !== undefined ? t("Note : 100 points, moins 10 s'il lance des scripts, 10 s'il demande des installations, 25 s'il appelle internet, 20 si la licence interdit de le partager. Les noms de scripts et de paquets sont dans le SKILL.md ci-dessous. ", "Grade: 100 points, minus 10 if it runs scripts, 10 if it asks for installs, 25 if it calls the internet, 20 if the licence forbids sharing it. Script and package names are in the SKILL.md below. ") : ""}{t(`Analyse du ${longDate(a.checked_on, lang)}. Un script cherche des commandes et des mots dans le SKILL.md : c'est un repérage, pas une garantie. Il ne voit pas ce que contiennent les scripts eux-mêmes.`, `Analysis of ${longDate(a.checked_on, lang)}. A script searches the SKILL.md for commands and words: it is a scan, not a guarantee. It does not see what the scripts themselves contain.`)}</p>
+    {level && <p className={styles.reading}><span className={styles.strong}>{say(lang, SAFETY_WORDS[level].sentence)}</span></p>}
+    <p className={styles.meta}>{t("Trois niveaux, tirés de ces quatre points et d'eux seuls. Sûr : aucun script, aucun appel internet repéré, une licence qui permet l'usage. À relire : il lance des scripts ou demande des installations sur votre ordinateur, sans appel internet repéré. Prudence : un appel internet est repéré, ou la licence n'est pas claire. ", "Three levels, drawn from these four points and nothing else. Safe: no script, no internet call found, a licence that allows use. Review: it runs scripts or asks for installs on your computer, with no internet call found. Careful: an internet call is found, or the licence is unclear. ")}{t(`Analyse du ${longDate(a.checked_on, lang)}. Un script cherche des commandes et des mots dans le SKILL.md : c'est un repérage, pas une garantie. Il ne voit pas ce que contiennent les scripts eux-mêmes.`, `Analysis of ${longDate(a.checked_on, lang)}. A script searches the SKILL.md for commands and words: it is a scan, not a guarantee. It does not see what the scripts themselves contain.`)}</p>
   </>;
 }
 

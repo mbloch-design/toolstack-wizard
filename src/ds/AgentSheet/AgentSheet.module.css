@@ -838,6 +838,19 @@
   overflow-wrap: anywhere;
 }
 
+.cueValue[data-ok="yes"] svg {
+  color: var(--tt-gain-ink);
+}
+
+.cueValue[data-ok="no"] svg {
+  color: var(--tt-review-ink);
+}
+
+.safetyLink {
+  color: inherit;
+  text-decoration: none;
+}
+
 /* The SKILL.md behind « Voir le contenu du skill »: read as it is, in a scrolling box under the plain-words summary. */
 .skillMd {
   margin: 0;

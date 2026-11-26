@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
-import { SITUATION_SCENES, agentAccessIndex, projectAgentAccess, validateAgentBlock, validateMcpSheet, validateNeeds, validateRecipes, validateSkillSheet } from "./agent-access.mjs";
+import { SITUATION_SCENES, agentAccessIndex, projectAgentAccess, validateAgentBlock, validateMcpSheet, validateNeeds, validateRecipes, validateSkillSheet, safetyLevel } from "./agent-access.mjs";
 
 const official = {
   mcp: "official",
@@ -170,5 +170,17 @@ describe("validateSkillSheet advice (R4)", () => {
     const d = good(); d.tips.pop(); expect(validateSkillSheet(skill(d)).join()).toMatch(/tips/);
     const f = good(); delete f.pitfalls[0].workaround; expect(validateSkillSheet(skill(f)).join()).toMatch(/pitfalls/);
     const e = good(); e.tips[0].source = "https://other.example/x"; expect(validateSkillSheet(skill(e)).join()).toMatch(/source non listée/);
+  });
+});
+
+describe("safetyLevel", () => {
+  const base = { scripts: [], packages: [], network: [], license: { id: "MIT", redistribute: true } };
+  it("reads the three levels from the script analysis alone", () => {
+    expect(safetyLevel(undefined)).toBeUndefined();
+    expect(safetyLevel(base)).toBe("safe");
+    expect(safetyLevel({ ...base, scripts: ["scripts/a.py"] })).toBe("review");
+    expect(safetyLevel({ ...base, packages: ["docx"] })).toBe("review");
+    expect(safetyLevel({ ...base, network: ["curl"] })).toBe("careful");
+    expect(safetyLevel({ ...base, scripts: ["scripts/a.py"], license: { id: "unknown", redistribute: false } })).toBe("careful");
   });
 });

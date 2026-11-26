@@ -49,7 +49,7 @@ export const List: Story = {
     params={new URLSearchParams("category=documents")} setParam={() => undefined} clear={() => undefined} link={link} />,
   play: async ({ canvasElement }) => {
     await expect(canvasElement.querySelectorAll("li[class*=resultCard]").length).toBeGreaterThan(0);
-    await expect(canvasElement.querySelectorAll("[class*=gradeLetter]").length).toBeGreaterThan(0);
+    await expect(canvasElement.querySelectorAll("[data-level]").length).toBeGreaterThan(0);
   },
 };
 
@@ -61,7 +61,7 @@ export const CardsRefined: Story = {
     const cards = [
       { key: "notion", mark: <Logo tool={{ name: "Notion", slug: "notion" }} size={40} localOnly fallback={<Plug />} />, name: "Notion", short: "Notion", to: "/mcp/notion-mcp", by: "", text: line("mcp", "notion-mcp"),
         foot: [], refined: { publisher: "Notion", showPublisher: false, facts: [{ icon: <Cloud size={14} strokeWidth={1.5} />, label: lang === "en" ? "Online" : "En ligne" }, { icon: <Lock size={14} strokeWidth={1.5} />, label: "OAuth" }, { dot: "write" as const, label: lang === "en" ? "Can change things" : "Peut modifier" }] } },
-      { key: "docx", mark: <SkillMark icon={<FileText />} palette="sky" />, name: lang === "en" ? "Word" : "Word (docx)", to: "/skills/docx", by: "", text: line("skills", "docx"), foot: [], grade: "B",
+      { key: "docx", mark: <SkillMark icon={<FileText />} palette="sky" />, name: lang === "en" ? "Word" : "Word (docx)", to: "/skills/docx", by: "", text: line("skills", "docx"), foot: [], safety: "review" as const,
         refined: { publisher: "Anthropic", showPublisher: true, facts: [{ icon: <FileText size={14} strokeWidth={1.5} />, label: "Documents" }], marks: ["claude" as const, "chatgpt" as const] } },
     ];
     return <div style={{ maxWidth: 640 }}><AgentCards lang={lang} cards={cards} link={link} variant="refined" /></div>;

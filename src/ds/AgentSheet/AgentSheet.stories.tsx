@@ -312,7 +312,7 @@ export const SkillComplete: Story = {
     await expect(chapters(canvasElement)).toEqual(["head", "analysis", "skillmd", "author", "annex"]);
     await expect(canvas.getByRole("heading", { level: 2, name: fr ? /Analyse ToolTrim/ : /ToolTrim's analysis/ })).toBeVisible();
     await expect(canvas.getByRole("button", { name: fr ? /Copier le SKILL.md/ : /Copy the SKILL.md/ })).toBeVisible();
-    await expect(canvasElement.querySelector("[data-grade]")).not.toBeNull();
+    await expect(canvasElement.querySelector("[data-level]")).not.toBeNull();
     await expect(canvas.getByText(fr ? /Pour vous si/ : /For you if/)).toBeVisible();
   },
 };

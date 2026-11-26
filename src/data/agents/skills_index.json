@@ -130,7 +130,7 @@
     },
     "everyone": true,
     "installless": false,
-    "grade": "B",
+    "safety": "review",
     "for": {
       "fr": "Vos clients vous demandent des propositions, devis ou rapports au format Word.",
       "en": "Your clients ask you for proposals, quotes or reports in Word format."
@@ -807,7 +807,7 @@
     },
     "everyone": true,
     "installless": false,
-    "grade": "B",
+    "safety": "review",
     "for": {
       "fr": "Vous préparez des pitchs, des restitutions ou des propositions en présentation.",
       "en": "You prepare pitches, debriefs or proposals as presentations."
@@ -1537,7 +1537,7 @@
     },
     "everyone": true,
     "installless": false,
-    "grade": "A",
+    "safety": "review",
     "for": {
       "fr": "Vous tenez vos factures, votre budget ou vos heures dans un tableur.",
       "en": "You keep your invoices, budget or hours in a spreadsheet."

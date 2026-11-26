@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from "react";
 import { ArrowUpRight, BadgeCheck, BarChart3, ShieldCheck, Check, ClipboardCheck, Code2, Copy, FileText, Globe, Megaphone, MessageSquare, Palette, PenLine, Database, Plug, Receipt, Search, UserRound, Workflow } from "@/lib/icons";
-import { say, skillTitle, typo, type Lang, type Pair, type SkillSheet } from "@/lib/agents";
-import { ClientMark, CopyBlock, Sources, SkillBrief, SkillCues, SkillPlug, pageTitles, skillCues } from "../AgentSheet/AgentSheet";
+import { SAFETY_WORDS, say, skillTitle, typo, type Lang, type Pair, type SafetyLevel, type SkillSheet } from "@/lib/agents";
+import { SafetyBadge, ClientMark, CopyBlock, Sources, SkillBrief, SkillCues, SkillPlug, pageTitles, skillCues } from "../AgentSheet/AgentSheet";
 import { CLIENTS, clientLabel, type ClientId } from "@/lib/agentClients";
 import Button, { IconButton, LinkArrow, TextButton, buttonAttrs, linkClass } from "../Button/Button";
 import Tabs from "../Tabs/Tabs";
@@ -301,7 +301,7 @@ const TRY = [
 ];
 
 export type HubCategory = { id: string; title: Pair; lead: Pair; count: number };
-export type HubSkill = { slug: string; name: string; display_name?: Pair; grade?: string; for?: Pair };
+export type HubSkill = { slug: string; name: string; display_name?: Pair; safety?: SafetyLevel; for?: Pair };
 
 /** « 1 skill », « 3 skills »: the plural agrees. */
 const skillCount = (n: number) => `${n} skill${n === 1 ? "" : "s"}`;
@@ -372,7 +372,7 @@ export function SkillsHubView({ lang, total, recommended, categories, link, onSe
                     <span className={styles.tilePastille} data-palette={TASK_PALETTE[index % 4]} aria-hidden="true">{SKILL_ICON[skill.slug] ?? <FileText />}</span>
                     {link(`/skills/${skill.slug}`, styles.adviceTitle, skill.display_name ? say(lang, skill.display_name) : skill.name)}
                   </span>
-                  {skill.grade && <span className={styles.gradeLetter}>{t("Note", "Grade")} {skill.grade}</span>}
+                  {skill.safety && <SafetyBadge lang={lang} level={skill.safety} />}
                 </div>
                 {skill.for && <p className={styles.meta}><span className={styles.strong}>{t("Pour : ", "For: ")}</span>{lower(say(lang, skill.for))}</p>}
               </li>
@@ -409,7 +409,7 @@ export function SkillsHubView({ lang, total, recommended, categories, link, onSe
   );
 }
 
-export type ListSkill = { slug: string; name: string; display_name?: Pair; publisher: string; category: string | null; summary: Pair; agents: string[]; grade?: string; for?: Pair; recommended?: boolean; checked_on?: string; installless?: boolean; works_with?: string[] };
+export type ListSkill = { slug: string; name: string; display_name?: Pair; publisher: string; category: string | null; summary: Pair; agents: string[]; safety?: SafetyLevel; for?: Pair; recommended?: boolean; checked_on?: string; installless?: boolean; works_with?: string[] };
 export type ListCategory = { id: string; title: Pair; skills: string[]; legacy: string[] };
 
 const worksWith = (skill: ListSkill) => {
@@ -425,7 +425,7 @@ const worksWith = (skill: ListSkill) => {
 };
 const WORKS_LABEL: Record<string, [string, string]> = { claude_web: ["Claude.ai", "Claude.ai"], code_tool: ["Claude Code", "Claude Code"], chatgpt: ["ChatGPT", "ChatGPT"] };
 
-/** The list on the directories' category page: filters on the left (a drawer on a phone), ToolTrim's sort, cards with the grade. */
+/** The list on the directories' category page: filters on the left (a drawer on a phone), ToolTrim's sort, cards with the security level. */
 export function SkillsListView({ lang, skills, categories, params, setParam, clear, link }: {
   lang: Lang; skills: ListSkill[]; categories: ListCategory[]; params: URLSearchParams; setParam: (key: string, value: string) => void; clear: () => void; link: GuideLink;
 }) {
@@ -434,20 +434,18 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
   const q = (params.get("q") ?? "").toLowerCase();
   const category = params.get("category") ?? "";
   const works = params.get("works") ?? "";
-  const minGrade = params.get("grade") ?? "";
-  const onlyA = params.get("a") === "1";
+  const level = params.get("niveau") ?? "";
   const sort = params.get("sort") ?? "recommended";
   const cat = categories.find((c) => c.id === category);
-  const rank: Record<string, number> = { A: 4, B: 3, C: 2, D: 1 };
+  const rank: Record<string, number> = { safe: 3, review: 2, careful: 1 };
   const shown = skills.filter((skill) => {
     const title = `${skill.display_name ? say(lang, skill.display_name) : skill.name} ${say(lang, skill.summary)} ${skill.publisher}`.toLowerCase();
     if (q && !q.split(/\s+/).every((word) => title.includes(word))) return false;
     if (cat && !(cat.skills.includes(skill.slug) || (skill.category !== null && cat.legacy.includes(skill.category)))) return false;
     if (works && !worksWith(skill).has(works)) return false;
-    if (onlyA && skill.grade !== "A") return false;
-    if (minGrade && (rank[skill.grade ?? ""] ?? 0) < rank[minGrade]) return false;
+    if (level && skill.safety !== level) return false;
     return true;
-  }).sort((a, b) => sort === "recent" ? (b.checked_on ?? "").localeCompare(a.checked_on ?? "") : Number(!!b.recommended) - Number(!!a.recommended) || (rank[b.grade ?? ""] ?? 0) - (rank[a.grade ?? ""] ?? 0));
+  }).sort((a, b) => sort === "recent" ? (b.checked_on ?? "").localeCompare(a.checked_on ?? "") : Number(!!b.recommended) - Number(!!a.recommended) || (rank[b.safety ?? ""] ?? 0) - (rank[a.safety ?? ""] ?? 0));
   const radio = (key: string, value: string, label: string, current: string) => (
     <label className={styles.filterChoice}><input type="radio" name={key} checked={current === value} onChange={() => setParam(key, value)} />{label}</label>
   );
@@ -456,7 +454,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
       <Chapters>
         <Chapter chapter="head" as="header">
           <h1 className={styles.title}>{cat ? say(lang, cat.title) : t("Les skills", "Skills")}</h1>
-          <p className={styles.lead}>{t("Cherchez un skill et regardez sa note de sécurité avant de l'installer.", "Search for a skill and look at its security grade before installing it.")}</p>
+          <p className={styles.lead}>{t("Cherchez un skill et regardez son niveau de sécurité avant de l'installer.", "Search for a skill and look at its security level before installing it.")}</p>
           <p className={styles.reading}>{link("/skills", linkClass(), <>{t("Retour à l'accueil des skills", "Back to the skills home")}<LinkArrow shown /></>)}</p>
         </Chapter>
         <Chapter chapter="list" width="wide">
@@ -472,9 +470,8 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
                   {radio("category", "", t("Toutes", "All"), category)}{categories.map((c) => <span key={c.id}>{radio("category", c.id, say(lang, c.title), category)}</span>)}</fieldset>
                 <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Fonctionne avec", "Works with")}</legend>
                   {radio("works", "", t("Tout", "Any"), works)}{Object.entries(WORKS_LABEL).map(([id, label]) => <span key={id}>{radio("works", id, label[lang === "en" ? 1 : 0], works)}</span>)}</fieldset>
-                <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Note minimale", "Minimum grade")}</legend>
-                  {radio("grade", "", t("Toutes", "All"), minGrade)}{["A", "B", "C"].map((g) => <span key={g}>{radio("grade", g, g, minGrade)}</span>)}
-                  <label className={styles.filterChoice}><input type="checkbox" checked={onlyA} onChange={(event) => setParam("a", event.target.checked ? "1" : "")} />{t("Seulement les notes A", "Only A grades")}</label></fieldset>
+                <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Niveau", "Level")}</legend>
+                  {radio("niveau", "", t("Tous", "All"), level)}{(["safe", "review", "careful"] as const).map((id) => <span key={id}>{radio("niveau", id, say(lang, SAFETY_WORDS[id].label), level)}</span>)}</fieldset>
                 <TextButton tone="quiet" onClick={clear}>{t("Effacer les filtres", "Clear filters")}</TextButton>
               </div>
             </aside>
@@ -485,7 +482,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
                   <li key={skill.slug} className={styles.resultCard}>
                     <div className={styles.resultHead}>
                       {link(`/skills/${skill.slug}`, styles.adviceTitle, skill.display_name ? say(lang, skill.display_name) : skill.name)}
-                      {skill.grade && <span className={styles.gradeLetter}>{t("Note", "Grade")} {skill.grade}</span>}
+                      {skill.safety && <SafetyBadge lang={lang} level={skill.safety} />}
                     </div>
                     <p className={styles.resultText}>{raise(say(lang, skill.summary))}</p>
                     <ul className={styles.chips}>
@@ -511,7 +508,7 @@ export function SkillMark({ icon, palette = "sky", size = 40, square = false }: 
 export type AgentCardData = {
   key: string; mark: ReactNode; name: string; to: string;
   /** « Par Notion · Officiel »: who publishes it, and that it is the vendor's own. */
-  by: string; text: string; foot: { icon?: ReactNode; label: string }[]; grade?: string; action?: ReactNode;
+  by: string; text: string; foot: { icon?: ReactNode; label: string }[]; safety?: SafetyLevel; action?: ReactNode;
   /** The refined card (R4): the publisher alone with a verified mark, a one-line foot in small muted type, assistants as marks. */
   refined?: { publisher: string; showPublisher: boolean; facts: { icon?: ReactNode; label: string; dot?: "read" | "write" }[]; marks?: ClientId[] };
 };
@@ -539,7 +536,7 @@ export function AgentCards({ lang, cards, link, variant }: { lang: Lang; cards: 
           <ul className={styles.agentCardMeta} aria-label={t("En bref", "At a glance")}>
             {card.refined.facts.map((fact) => <li key={fact.label} className={styles.agentCardMetaItem}>{fact.dot ? <span className={styles.accessDot} data-level={fact.dot} aria-hidden="true" /> : fact.icon}<span>{fact.label}</span></li>)}
             {card.refined.marks && card.refined.marks.length > 0 && <li className={styles.agentCardMetaItem}><span className={styles.markRow}>{card.refined.marks.map((client) => <ClientMark key={client} client={client} size={14} />)}</span></li>}
-            {card.grade && <li className={styles.agentCardGrade}><span className={styles.gradeLetter}>{t("Note", "Grade")} {card.grade}</span></li>}
+            {card.safety && <li className={styles.agentCardGrade}><SafetyBadge lang={lang} level={card.safety} /></li>}
           </ul>
         </li>
       ) : (
@@ -554,7 +551,7 @@ export function AgentCards({ lang, cards, link, variant }: { lang: Lang; cards: 
           <p className={styles.agentCardText}>{card.text}</p>
           <ul className={styles.agentCardFoot} aria-label={t("En bref", "At a glance")}>
             {card.foot.slice(0, 1).map((fact) => <li key={fact.label} className={styles.agentCardFact}>{fact.icon}<span>{fact.label}</span></li>)}
-            {card.grade && <li className={styles.agentCardGrade}><span className={styles.gradeLetter}>{t("Note", "Grade")} {card.grade}</span></li>}
+            {card.safety && <li className={styles.agentCardGrade}><SafetyBadge lang={lang} level={card.safety} /></li>}
             {card.foot.slice(1).map((fact) => <li key={fact.label} className={styles.agentCardFact}>{fact.icon}<span>{fact.label}</span></li>)}
           </ul>
         </li>

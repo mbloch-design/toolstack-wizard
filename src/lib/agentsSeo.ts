@@ -40,7 +40,7 @@ type IndexData = { servers: Pick<McpSheet, "slug" | "name" | "host_tool" | "host
 const INDEX_TITLES: Record<AgentsView, (n: number) => Pair> = {
   all: () => ({ fr: "Outils pour l'IA : ce que l'IA peut faire pour un freelance", en: "Tools for AI: what AI can do for a freelancer" }),
   mcp: (n) => ({ fr: `Serveurs MCP officiels : ${n} outils comparés`, en: `Official MCP servers: ${n} tools compared` }),
-  skills: () => ({ fr: "Les skills : par tâche, avec une note de sécurité", en: "Skills: by task, with a security grade" }),
+  skills: () => ({ fr: "Les skills : par tâche, avec un niveau de sécurité", en: "Skills: by task, with a security level" }),
   "skills-all": () => ({ fr: "Skills officiels des éditeurs pour agents IA", en: "Official vendor skills for AI agents" }),
 };
 const INDEX_DESCRIPTIONS: Record<AgentsView, (n: number) => Pair> = {
@@ -53,8 +53,8 @@ const INDEX_DESCRIPTIONS: Record<AgentsView, (n: number) => Pair> = {
     en: `${n} official MCP servers compared: read, write, delete, pay, required plan and supported assistants, each checked against the vendor's own docs.`,
   }),
   skills: () => ({
-    fr: "Des skills pour que votre IA fasse mieux vos devis, comptes rendus et présentations : chaque skill est analysé et noté avant d'être mis en avant.",
-    en: "Skills so your AI does your quotes, reports and decks better: each skill is analysed and graded before it is shown.",
+    fr: "Des skills pour que votre IA fasse mieux vos devis, comptes rendus et présentations : chaque skill est analysé avant d'être mis en avant.",
+    en: "Skills so your AI does your quotes, reports and decks better: each skill is analysed before it is shown.",
   }),
   "skills-all": (n) => ({
     fr: `${n} skills officiels publiés par les éditeurs : des modes d'emploi que Claude Code, Cursor ou Codex suivent pour mieux travailler dans leur outil.`,

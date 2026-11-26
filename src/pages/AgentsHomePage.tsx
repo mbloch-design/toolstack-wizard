@@ -14,7 +14,7 @@ import Tabs from "@/ds/Tabs/Tabs";
 import { SectionAction, CatalogSection, CatalogTitle } from "@/ds/Catalog/Catalog";
 import { MediaCards } from "@/ds/MediaCard/MediaCard";
 import { ToolRow, ToolRows } from "@/ds/ToolSheet/ToolSheet";
-import Button, { LinkArrow, TextButton, linkClass } from "@/ds/Button/Button";
+import { LinkArrow, TextButton, buttonAttrs, linkClass } from "@/ds/Button/Button";
 import PinToolButton from "@/components/PinToolButton";
 import { ClientMark } from "@/ds/AgentSheet/AgentSheet";
 import type { ClientId } from "@/lib/agentClients";
@@ -122,7 +122,7 @@ const AgentsHomePage = () => {
     return { key: skill.slug, mark: <SkillMark square icon={skillIcon(skill)} palette={skillPalette(skill)} />, name: skillTitle(skill, lang), to: `/skills/${skill.slug}`,
       by: t(`Par ${skill.publisher} · Officiel`, `By ${skill.publisher} · Official`) as string,
       text: skill.tagline ? say(lang, skill.tagline) : say(lang, skill.summary),
-      foot: [{ label: label ? `Skill · ${label}` : "Skill" }, ...(works ? [{ label: works }] : [])], ...(skill.grade ? { grade: skill.grade } : {}) };
+      foot: [{ label: label ? `Skill · ${label}` : "Skill" }, ...(works ? [{ label: works }] : [])], ...(skill.safety ? { safety: skill.safety } : {}) };
   };
   // The refined cards: one concrete sentence per server or skill, written from our sheets; the facts on one small line.
   const lineOf = (kind: "mcp" | "skills", slug: string) => cardLineOf(kind, slug, lang);
@@ -161,7 +161,11 @@ const AgentsHomePage = () => {
   // The tasks live behind their chips only: the home page is the servers and the skills.
   const checkedOn = [...SERVERS.map((card) => card.verified_on), ...SKILLS.map((skill) => skill.checked_on ?? "")].sort().at(-1) ?? "";
   const all = filter === "all";
-  const seeAll = (id: string) => <SectionAction onClick={() => setFilter(id)}>{t("Tout voir", "See all")}</SectionAction>;
+  // The two big sections lead to real pages (crawlable links); a task's section only exists behind its chip.
+  const listPath = (id: string) => (id === "mcp" ? "/mcp" : id === "skills" ? "/skills/all" : undefined);
+  const seeAll = (id: string) => listPath(id)
+    ? <SectionAction renderLink={(className, content) => <Link className={className} to={`${prefix}${listPath(id)}`}>{content}</Link>}>{t("Tout voir", "See all")}</SectionAction>
+    : <SectionAction onClick={() => setFilter(id)}>{t("Tout voir", "See all")}</SectionAction>;
   const assistantLabel = t("Filtres", "Filters") as string;
 
   return (
@@ -195,7 +199,7 @@ const AgentsHomePage = () => {
           <CatalogSection id="agents-mcp-title" title={t("Serveurs MCP", "MCP servers")} count={SERVERS.length} action={all ? seeAll("mcp") : undefined}
             lead={intros.mcp}>
             <AgentCards lang={lang} cards={(all ? SERVERS.slice(0, 6) : SERVERS).map(refinedMcp)} link={link} variant="refined" />
-            {all && <AgentMore><Button variant="secondary" onClick={() => setFilter("mcp")}>{t("Voir plus de serveurs MCP →", "See more MCP servers →")}</Button></AgentMore>}
+            {all && <AgentMore><Link {...buttonAttrs("secondary")} to={`${prefix}/mcp`}>{t("Voir plus de serveurs MCP →", "See more MCP servers →")}</Link></AgentMore>}
           </CatalogSection>
         )}
 
@@ -203,7 +207,7 @@ const AgentsHomePage = () => {
           <CatalogSection id="agents-skills-title" title="Skills" count={SKILLS.length} action={all ? seeAll("skills") : undefined}
             lead={intros.skills}>
             <AgentCards lang={lang} cards={(all ? homeSkills : [...SKILLS].sort((a, b) => Number(!!b.recommended) - Number(!!a.recommended))).map(refinedSkill)} link={link} variant="refined" />
-            {all && <AgentMore><Button variant="secondary" onClick={() => setFilter("skills")}>{t("Voir plus de skills →", "See more skills →")}</Button>{link("/skills/start", linkClass(), <>{t("Votre premier skill en 2 minutes", "Your first skill in 2 minutes")}<LinkArrow shown /></>)}</AgentMore>}
+            {all && <AgentMore><Link {...buttonAttrs("secondary")} to={`${prefix}/skills/all`}>{t("Voir plus de skills →", "See more skills →")}</Link>{link("/skills/start", linkClass(), <>{t("Votre premier skill en 2 minutes", "Your first skill in 2 minutes")}<LinkArrow shown /></>)}</AgentMore>}
           </CatalogSection>
         )}
 

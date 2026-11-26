@@ -15,7 +15,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import { validateMcpSheet, validateNeeds, validateRecipes, validateAiStacks, validateCardLines, validateSkillGuides, validateSkillKits, validateSkillSheet } from "./lib/agent-access.mjs";
+import { validateMcpSheet, validateNeeds, validateRecipes, validateAiStacks, validateCardLines, validateSkillGuides, validateSkillKits, validateSkillSheet, safetyLevel } from "./lib/agent-access.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const CHECK = process.argv.includes("--check");
@@ -89,7 +89,7 @@ const skillsIndex = skills.map((k) => ({
   everyone: k.audience === "everyone" || !(k.install ?? []).length,
   // Nothing to install at all (it ships with the server) versus steps a non-developer follows.
   installless: !(k.install ?? []).length,
-  ...(k.analysis?.grade ? { grade: k.analysis.grade } : {}), ...(k.advice ? { for: k.advice.for, tagline: k.advice.tagline, recommended: true } : {}), checked_on: k.checked_on ?? k.verified_on,
+  ...(safetyLevel(k.analysis) ? { safety: safetyLevel(k.analysis) } : {}), ...(k.advice ? { for: k.advice.for, tagline: k.advice.tagline, recommended: true } : {}), checked_on: k.checked_on ?? k.verified_on,
 }));
 
 const bySlug = new Map(servers.map((s) => [s.slug, s]));
