@@ -1518,15 +1518,7 @@
 
 
 
-.planList {
-  display: grid;
-  gap: var(--tt-space-3);
-  margin: 0;
-}
 
-.planList dd {
-  margin: 0;
-}
 
 .faq {
   display: grid;
@@ -1576,28 +1568,9 @@
   list-style: none;
 }
 
-.planGrid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--tt-gap-group);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.planCard {
-  display: grid;
-  gap: var(--tt-space-3);
-  align-content: start;
-  padding: var(--tt-space-6);
-  border-radius: var(--tt-r-tile);
-  background: var(--tt-tile);
-}
 
 
-.planCard .chip {
-  justify-self: start;
-}
+
 
 
 @media (width >= 600px) {
@@ -1606,20 +1579,51 @@
   }
 }
 
-@media (width >= 700px) {
-  .planGrid {
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
-  }
-
-  .planCard {
-    grid-template-rows: subgrid;
-    grid-row: span 5;
-  }
-
-}
 
 @media (width >= 1000px) {
   .mcpGrid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+}
+
+/* « Stacks IA »: a mark in the folder with its kind badge, and the elements named under the need. */
+.stackMark {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+
+.kindBadge {
+  composes: note from "../atoms.module.css";
+  padding: 0 var(--tt-space-2);
+  border-radius: var(--tt-r-pill, 999px);
+  background: var(--tt-tile);
+  font-weight: var(--tt-w-em);
+  white-space: nowrap;
+}
+
+.stackMark .kindBadge {
+  position: absolute;
+  bottom: -6px;
+  right: -6px;
+}
+
+.kindBadge[data-kind="mcp"] {
+  color: var(--tt-brand);
+}
+
+.stackItems {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-1) var(--tt-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stackItem {
+  display: inline-flex;
+  gap: var(--tt-space-2);
+  align-items: baseline;
 }

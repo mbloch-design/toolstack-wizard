@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect } from "storybook/test";
-import { AgentsFaq, AgentsPlans, AgentsTrust, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
+import { AgentStacks, AgentsFaq, AgentsTrust, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import kitsData from "@/data/agents/kits.json";
@@ -48,15 +48,15 @@ export const List: Story = {
   },
 };
 
-/** The end of « Outils pour l'IA »: plan examples by trade (static, aligned), the one-minute FAQ, the trust band. */
+/** The end of « Outils pour l'IA »: the AI stacks (a need, its skills and servers with their kind, set-up, cost, trap), the one-minute FAQ, the trust band. */
 export const AgentsEnd: Story = {
   render: (_args, context) => <div style={{ display: "grid", gap: 96 }}>
-    <AgentsPlans lang={context.globals.lang} link={link} />
+    <AgentStacks lang={context.globals.lang} link={link} stacks={[{ id: "a", need: { fr: "Préparer un pitch client", en: "Prepare a client pitch" }, items: [{ type: "skill", name: "PowerPoint", to: "/skills/pptx", mark: <span>P</span> }, { type: "mcp", name: "Canva", to: "/mcp/canva-mcp", mark: <span>C</span> }], setup: { fr: "À vérifier", en: "To check" }, cost: { fr: "À vérifier", en: "To check" }, pitfall: { fr: "Un premier jet reste un premier jet.", en: "A first draft stays a first draft." } }]} />
     <AgentsFaq lang={context.globals.lang} link={link} />
     <AgentsTrust lang={context.globals.lang} link={link} checkedOn="2026-11-26" />
   </div>,
   play: async ({ canvasElement }) => {
-    await expect(canvasElement.querySelectorAll("li[class*=planCard]")).toHaveLength(3);
+    await expect(canvasElement.querySelectorAll(".sgs-item")).toHaveLength(1);
     await expect(canvasElement.querySelectorAll("dt").length).toBeGreaterThanOrEqual(3);
   },
 };

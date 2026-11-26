@@ -502,40 +502,35 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
   );
 }
 
-type Dual = readonly [string, string];
+export type AiStackItem = { type: "mcp" | "skill"; name: string; to: string; mark: ReactNode };
+export type AiStack = { id: string; need: Pair; items: AiStackItem[]; setup: Pair; cost: Pair; pitfall: Pair };
 
-/** Plan examples by trade: static content, in HTML at load. Each one: its level, the first gain, what comes next, what to avoid. */
-const PLAN_EXAMPLES = [
-  { id: "graphiste", to: "/skills/kits/graphiste", icon: <Palette />, palette: "sky" as const,
-    title: ["Graphiste qui débute", "Designer just starting"] as Dual, level: ["Je débute", "I'm starting"] as Dual,
-    gain: ["Un pitch en fichier PowerPoint, avec le skill PowerPoint.", "A pitch as a PowerPoint file, with the PowerPoint skill."] as Dual,
-    next: ["Brancher Canva pour retrouver vos visuels.", "Plug in Canva to find your visuals."] as Dual,
-    avoid: ["Laisser l'IA écrire dans vos outils avant d'avoir relu ses premiers résultats.", "Letting the AI write in your tools before you have reread its first results."] as Dual },
-  { id: "consultant", to: "/skills/kits/consultant", icon: <ClipboardCheck />, palette: "mint" as const,
-    title: ["Consultante déjà sur Claude", "Consultant already on Claude"] as Dual, level: ["Je l'utilise", "I use it"] as Dual,
-    gain: ["Une proposition en Word prête à envoyer, avec le skill Word.", "A proposal in Word ready to send, with the Word skill."] as Dual,
-    next: ["Brancher Notion pour retrouver vos notes de réunion.", "Plug in Notion to find your meeting notes."] as Dual,
-    avoid: ["Envoyer un fichier sans l'ouvrir : le skill contrôle le rendu, pas votre client.", "Sending a file without opening it: the skill checks the rendering, not your client."] as Dual },
-  { id: "dev", to: "/skills/all", icon: <Code2 />, palette: "butter" as const,
-    title: ["Développeur qui l'outille", "Developer tooling up"] as Dual, level: ["Je l'outille", "I tool it up"] as Dual,
-    gain: ["Les règles de Stripe avant de coder un paiement, avec le skill Bonnes pratiques Stripe.", "Stripe's rules before coding a payment, with the Stripe best practices skill."] as Dual,
-    next: ["Brancher Stripe pour lire vos paiements, en lecture d'abord.", "Plug in Stripe to read your payments, read-only first."] as Dual,
-    avoid: ["Installer un skill sans lire son analyse : il peut lancer des scripts.", "Installing a skill without reading its analysis: it can run scripts."] as Dual },
-];
-
-/** « Exemples de plans par métier »: three static cards, their three blocks aligned from one card to the next. */
-export function AgentsPlans({ lang, link }: { lang: Lang; link: GuideLink }) {
+/**
+ * « Stacks IA » on the site's own stacks format (the home's folder rows): a concrete need, its elements as a folder of marks each
+ * with its kind (MCP or Skill), the setup time, the cost, the trap to avoid. MCP and skills are named apart in the badges.
+ */
+export function AgentStacks({ lang, stacks, link }: { lang: Lang; stacks: AiStack[]; link: GuideLink }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  const pick = (pair: readonly [string, string]) => (lang === "en" ? pair[1] : pair[0]);
   return (
-    <ul className={styles.planGrid}>
-      {PLAN_EXAMPLES.map((p) => (
-        <li key={p.id} className={styles.planCard}>
-          <span className={styles.recoName}><span className={styles.tilePastille} data-palette={p.palette} aria-hidden="true">{p.icon}</span>{link(p.to, styles.adviceTitle, pick(p.title))}</span>
-          <span className={styles.chip}>{pick(p.level)}</span>
-          <div><p className={styles.cueLabel}>{t("Gain n°1", "First gain")}</p><p className={styles.cueValue}>{pick(p.gain)}</p></div>
-          <div><p className={styles.cueLabel}>{t("Ensuite", "Next")}</p><p className={styles.cueValue}>{pick(p.next)}</p></div>
-          <div><p className={styles.cueLabel}>{t("À éviter", "Avoid")}</p><p className={styles.cueValue}>{pick(p.avoid)}</p></div>
+    <ul className="sgs-list">
+      {stacks.map((stack) => (
+        <li key={stack.id}>
+          <div className="sgs-item">
+            <span className="sgs-folder" aria-hidden="true">
+              {stack.items.slice(0, 4).map((item) => (
+                <span key={item.to} className={styles.stackMark}>{item.mark}<span className={styles.kindBadge} data-kind={item.type}>{item.type === "mcp" ? "MCP" : "Skill"}</span></span>
+              ))}
+            </span>
+            <span className="sgs-item-copy">
+              <span className="sgs-item-title">{say(lang, stack.need)}</span>
+              <ul className={styles.stackItems}>
+                {stack.items.map((item) => <li key={item.to} className={styles.stackItem}><span className={styles.kindBadge} data-kind={item.type}>{item.type === "mcp" ? "MCP" : "Skill"}</span>{link(item.to, linkClass(), item.name)}</li>)}
+              </ul>
+              <span className="sgs-item-subtitle"><span className={styles.strong}>{t("Mise en place : ", "Set-up: ")}</span>{say(lang, stack.setup)}</span>
+              <span className="sgs-item-subtitle"><span className={styles.strong}>{t("Coût : ", "Cost: ")}</span>{say(lang, stack.cost)}</span>
+              <span className="sgs-item-subtitle"><span className={styles.strong}>{t("Le piège : ", "The trap: ")}</span>{say(lang, stack.pitfall)}</span>
+            </span>
+          </div>
         </li>
       ))}
     </ul>

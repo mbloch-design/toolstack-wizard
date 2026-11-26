@@ -15,7 +15,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import { validateMcpSheet, validateNeeds, validateRecipes, validateSkillGuides, validateSkillKits, validateSkillSheet } from "./lib/agent-access.mjs";
+import { validateMcpSheet, validateNeeds, validateRecipes, validateAiStacks, validateSkillGuides, validateSkillKits, validateSkillSheet } from "./lib/agent-access.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const CHECK = process.argv.includes("--check");
@@ -30,6 +30,7 @@ const skillSlugs = new Set(skills.map((s) => s.slug));
 const needsTable = JSON.parse(fs.readFileSync(path.join(ROOT, "research/agents/needs.json"), "utf8"));
 const guidesTable = JSON.parse(fs.readFileSync(path.join(ROOT, "research/agents/skill-guides.json"), "utf8"));
 const kitsTable = JSON.parse(fs.readFileSync(path.join(ROOT, "research/agents/skill-kits.json"), "utf8"));
+const aiStacksTable = JSON.parse(fs.readFileSync(path.join(ROOT, "research/agents/ai-stacks.json"), "utf8"));
 const recipesTable = JSON.parse(fs.readFileSync(path.join(ROOT, "research/agents/recipes.json"), "utf8"));
 // How many of the catalogue's stacks hold each tool (step 8, 18/11): the hub's « À la une » order.
 const catalogStacks = JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/stacks-catalog-index.json"), "utf8")).stacks;
@@ -42,6 +43,7 @@ const errors = [
   ...validateRecipes(recipesTable, servers),
   ...validateSkillGuides(guidesTable, skills, serverSlugs),
   ...validateSkillKits(kitsTable, skills, serverSlugs),
+  ...validateAiStacks(aiStacksTable, servers, skills),
 ];
 for (const skill of skills) if (skill.skill_md && !fs.existsSync(path.join(ROOT, "public", skill.skill_md.path))) errors.push(`${skill.slug} : skill_md absent de public/`);
 for (const server of servers) for (const skill of skills.filter((k) => k.server === server.slug)) {
@@ -119,6 +121,7 @@ const outputs = {
   // R4 (26/11/2026): the skills' needs and vendor guides; the pages read the skills themselves in catalog.json.
   "src/data/agents/guides.json": guidesTable,
   "src/data/agents/kits.json": kitsTable,
+  "src/data/agents/ai_stacks.json": aiStacksTable,
   "src/data/agents/checked_none.json": tools.filter((t) => t.agentAccess?.mcp === "none").map((t) => t.slug || t.id).sort(),
 };
 for (const error of errors) console.log(`✗ ${error}`);

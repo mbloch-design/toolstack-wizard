@@ -412,6 +412,30 @@ function validateSkillAdvice(a, at) {
  * R4 (26/11/2026): the skills' guides. Five needs (a ready one lists two or three skills, each with a full advice), and a guide
  * per vendor whose groups cover every skill of that vendor exactly once, each group saying whether it takes code.
  */
+/**
+ * R4 (26/11/2026): the AI stacks. A concrete need, two to four elements each a skill or a server of ours, the setup time, the
+ * cost and the trap to avoid. A fact we do not have is written « à vérifier », never invented.
+ */
+export function validateAiStacks(table, servers, skills) {
+  const errors = [];
+  const serverSlugs = new Set(servers.map((s) => s.slug)), skillSlugs = new Set(skills.map((s) => s.slug));
+  const ids = new Set();
+  for (const stack of table?.stacks ?? []) {
+    const at = `stack IA ${stack?.id ?? "?"}`;
+    if (!/^[a-z-]+$/.test(stack?.id || "") || ids.has(stack.id)) errors.push(`${at} : id unique requis`);
+    ids.add(stack?.id);
+    for (const key of ["need", "setup", "cost", "pitfall"]) if (!isPair(stack?.[key])) errors.push(`${at} : ${key} fr/en`);
+    if (!Array.isArray(stack?.items) || stack.items.length < 2 || stack.items.length > 4) errors.push(`${at} : 2 à 4 éléments`);
+    for (const item of stack?.items ?? []) {
+      const known = item?.type === "mcp" ? serverSlugs.has(item.slug) : item?.type === "skill" ? skillSlugs.has(item.slug) : false;
+      if (!known) errors.push(`${at} : élément inconnu (${item?.type} ${item?.slug})`);
+    }
+    if (stack?.pitfall && [stack.pitfall.fr, stack.pitfall.en].some((text) => text.length > 120)) errors.push(`${at} : le piège tient en une ligne (120 signes)`);
+  }
+  if (!Array.isArray(table?.stacks) || table.stacks.length < 3) errors.push("ai-stacks : 3 stacks au moins");
+  return errors;
+}
+
 export function validateSkillKits(table, skills, serverSlugs) {
   const errors = [];
   const bySlug = new Map(skills.map((skill) => [skill.slug, skill]));

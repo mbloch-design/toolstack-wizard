@@ -17,9 +17,9 @@ import { ToolRow, ToolRows } from "@/ds/ToolSheet/ToolSheet";
 import { TextButton, linkClass } from "@/ds/Button/Button";
 import { AgentRowNote } from "@/ds/AgentHub/AgentHub";
 import { ClientMark } from "@/ds/AgentSheet/AgentSheet";
-import { AgentsFaq, AgentsPlans, AgentsTrust, type GuideLink } from "@/ds/SkillGuides/SkillGuides";
+import { AgentStacks, AgentsFaq, AgentsTrust, type AiStack, type GuideLink } from "@/ds/SkillGuides/SkillGuides";
 import { atoms } from "@/ds/atoms";
-import { Plug } from "@/lib/icons";
+import { BarChart3, ClipboardCheck, FileText, Megaphone, Plug } from "@/lib/icons";
 import { applyAgentsSeo, cleanupSeo } from "@/lib/seo";
 import { AGENTS_JSONLD_ID, agentsIndexSeo, agentsTrail } from "@/lib/agentsSeo";
 import { serverFoot, type HubAssistant } from "@/lib/agentReport";
@@ -28,6 +28,7 @@ import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import mcpIndex from "@/data/agents/mcp_index.json";
 import skillsIndex from "@/data/agents/skills_index.json";
+import aiStacks from "@/data/agents/ai_stacks.json";
 
 /*
  * « Outils pour l'IA » (/agents) on the hubs' template, like /tools (R4, 26/11/2026): the title alone, the filter chips and
@@ -63,7 +64,7 @@ const AgentsHomePage = () => {
   const assistantName = assistant === "other" ? null : ASSISTANT_LABELS[assistant][0];
   const word = (task: Task) => say(lang, task.title);
 
-  const ids = ["all", "mcp", "skills", ...TASKS.map((task) => task.id)];
+  const ids = ["all", "stacks", "mcp", "skills", ...TASKS.map((task) => task.id)];
   const filter = ids.includes(searchParams.get("rayon") ?? "") ? searchParams.get("rayon")! : "all";
   const setFilter = (id: string) => setSearchParams((params) => { const next = new URLSearchParams(params); if (id === "all") next.delete("rayon"); else next.set("rayon", id); return next; }, { replace: true, preventScrollReset: true });
 
@@ -101,6 +102,20 @@ const AgentsHomePage = () => {
     renderLink={(className, content) => link("/skills/docx", className, content)} /> : null;
   const featured = [featuredMcp("notion-mcp"), featuredSkill, featuredMcp("stripe-mcp")].filter(Boolean);
 
+  // « Stacks IA »: each element is a skill or a server of ours, its mark the tool's logo (a pictogram for a skill).
+  const SKILL_MARK: Record<string, ReactNode> = { docx: <FileText />, xlsx: <BarChart3 />, pptx: <Megaphone />, "notion-skills": <ClipboardCheck /> };
+  const stacks: AiStack[] = (aiStacks.stacks as unknown as { id: string; need: AiStack["need"]; setup: AiStack["setup"]; cost: AiStack["cost"]; pitfall: AiStack["pitfall"]; items: { type: "mcp" | "skill"; slug: string }[] }[]).map((stack) => ({
+    id: stack.id, need: stack.need, setup: stack.setup, cost: stack.cost, pitfall: stack.pitfall,
+    items: stack.items.map((item) => {
+      if (item.type === "mcp") {
+        const card = SERVERS.find((c) => c.slug === item.slug);
+        const tool = card && toolOf(card.host_tool);
+        return { type: "mcp" as const, name: card ? toolName(card.host_tool) : item.slug, to: `/mcp/${item.slug}`, mark: tool ? <Logo tool={tool} size={32} /> : <Plug /> };
+      }
+      const skill = SKILLS.find((s) => s.slug === item.slug);
+      return { type: "skill" as const, name: skill ? skillTitle(skill, lang) : item.slug, to: `/skills/${item.slug}`, mark: SKILL_MARK[item.slug] ?? <FileText /> };
+    }),
+  }));
   const inTask = (task: Task, skill: SkillCard) => task.skills.includes(skill.slug) || (skill.category !== null && task.legacy.includes(skill.category));
   const taskSections = TASKS.map((task) => ({ task, mcp: task.mcp.map((slug) => SERVERS.find((card) => card.slug === slug)).filter((card): card is McpCard => !!card), skills: SKILLS.filter((skill) => inTask(task, skill)) }))
     .filter((entry) => entry.mcp.length + entry.skills.length > 0);
@@ -118,6 +133,7 @@ const AgentsHomePage = () => {
           stuck={toolbarStuck}
           navLabel={t("Filtrer", "Filter") as string}
           pills={[{ id: "all", label: t("Tout", "All") as string, active: all, onClick: () => setFilter("all") },
+            { id: "stacks", label: t("Stacks IA", "AI stacks") as string, active: filter === "stacks", onClick: () => setFilter("stacks") },
             { id: "mcp", label: t("Serveurs MCP", "MCP servers") as string, active: filter === "mcp", onClick: () => setFilter("mcp") },
             { id: "skills", label: "Skills", active: filter === "skills", onClick: () => setFilter("skills") },
             ...taskSections.map(({ task }) => ({ id: task.id, label: word(task), active: filter === task.id, onClick: () => setFilter(task.id) }))]}
@@ -133,6 +149,12 @@ const AgentsHomePage = () => {
         {all && featured.length > 0 && (
           <CatalogSection id="agents-featured-title" title={t("À la une", "Featured")}>
             <MediaCards label={t("À la une", "Featured") as string}>{featured}</MediaCards>
+          </CatalogSection>
+        )}
+
+        {(all || filter === "stacks") && (
+          <CatalogSection id="agents-stacks-title" title={t("Stacks IA", "AI stacks")} count={stacks.length} action={all ? seeAll("stacks") : undefined}>
+            <AgentStacks lang={lang} stacks={stacks} link={link} />
           </CatalogSection>
         )}
 
@@ -158,9 +180,6 @@ const AgentsHomePage = () => {
 
         {all && (
           <>
-            <CatalogSection id="agents-plans-title" title={t("Exemples de plans par métier", "Plan examples by trade")}>
-              <AgentsPlans lang={lang} link={link} />
-            </CatalogSection>
             <CatalogSection id="agents-faq-title" title={t("Comprendre en 1 minute", "Understand in 1 minute")}>
               <AgentsFaq lang={lang} link={link} />
             </CatalogSection>
