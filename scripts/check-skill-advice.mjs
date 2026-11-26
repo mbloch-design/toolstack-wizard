@@ -68,6 +68,10 @@ const frStrings = (node, trail, out = []) => {
 if (!arg) for (const dir of ["research/skills", "research/mcp"]) for (const file of fs.readdirSync(dir).filter((f) => f.endsWith(".json"))) {
   for (const [trail, text] of frStrings(JSON.parse(fs.readFileSync(path.join(dir, file), "utf8")), file)) if (/(?<![-\w])(vous|votre|vos)(?![-\w])/i.test(text)) errors.push(`${trail} : vouvoiement (« tu », « ton », « tes » attendus)`);
 }
+// The same for the agents section's own tables: guides, kits, the cards' sentences and the AI stacks (26/11/2026).
+if (!arg) for (const file of ["skill-guides", "skill-kits", "card-lines", "ai-stacks"]) {
+  for (const [trail, text] of frStrings(JSON.parse(fs.readFileSync(`research/agents/${file}.json`, "utf8")), file)) if (/(?<![-\w])(vous|votre|vos)(?![-\w])/i.test(text)) errors.push(`${trail} : vouvoiement (« tu », « ton », « tes » attendus)`);
+}
 for (const e of errors) console.error(e);
 console.log(`${Object.keys(drafts).length} avis contrôlé(s), ${errors.length} alerte(s).`);
 process.exit(errors.length ? 1 : 0);

@@ -53,11 +53,12 @@ export const SkillsHubPage = () => {
   const seo = agentsIndexSeo("skills", lang, { servers: catalog.servers as never, skills: SKILLS });
   useGuideSeo(seo, AGENTS_JSONLD_ID, lang);
   const inCategory = (cat: ListCategory, skill: ListSkill) => cat.skills.includes(skill.slug) || (skill.category !== null && cat.legacy.includes(skill.category));
-  const categories: HubCategory[] = CATEGORIES.map((cat) => ({ id: cat.id, title: cat.title, lead: cat.lead, count: INDEX.filter((skill) => inCategory(cat, skill)).length }));
+  // The home counts and shows only the skills for everyone (nothing to code or install): the developers' ones live in the list, behind a filter.
+  const categories: HubCategory[] = CATEGORIES.map((cat) => ({ id: cat.id, title: cat.title, lead: cat.lead, count: INDEX.filter((skill) => skill.everyone !== false && inCategory(cat, skill)).length })).filter((cat) => cat.count > 0);
   return (
     <Page>
       <Breadcrumb includeSchema={false} items={trail(agentsTrail(lang, "skills"))} />
-      <SkillsHubView lang={lang} total={INDEX.length} analysed={INDEX.filter((skill) => skill.safety).length}
+      <SkillsHubView lang={lang}
         categories={categories} link={link} onSearch={(q) => navigate(`${prefix}/skills/all${q ? `?q=${encodeURIComponent(q)}` : ""}`)}
         command="npx skills add anthropics/skills --skill docx -a claude-code" shareHref={`/contact?subject=${encodeURIComponent("Proposer un skill")}`} />
     </Page>

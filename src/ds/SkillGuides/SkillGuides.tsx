@@ -311,8 +311,8 @@ const skillCount = (n: number) => `${n} skill${n === 1 ? "" : "s"}`;
  * band, a foot line. Blocks sit 96 apart; a section title is 21 with its link at the right, 24 above its content.
  */
 
-export function SkillsHubView({ lang, total, analysed, categories, link, onSearch, command, shareHref }: {
-  lang: Lang; total: number; /** How many skills the script has read (they carry a security level). */ analysed: number; categories: HubCategory[]; link: GuideLink; onSearch: (query: string) => void;
+export function SkillsHubView({ lang, categories, link, onSearch, command, shareHref }: {
+  lang: Lang; categories: HubCategory[]; link: GuideLink; onSearch: (query: string) => void;
   command: string; shareHref: string;
 }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
@@ -331,9 +331,8 @@ export function SkillsHubView({ lang, total, analysed, categories, link, onSearc
       <Chapters>
         <Chapter chapter="head" as="header" width="wide">
           <div className={styles.hubHero}>
-            <p className={styles.hubPill}>{lang === "en" ? `${total} skills read, one by one` : `${total} skills lus, un par un`}</p>
             <h1 className={styles.hubTitleBig}>{t("Les skills", "Skills")}</h1>
-            <p className={styles.hubSub}>{lang === "en" ? "Find and add the skills that make your AI do your quotes, reports and decks better." : "Trouve et ajoute les skills qui font mieux tes devis, comptes rendus et présentations par ton IA."}</p>
+            <p className={styles.hubSub}>{t("Des skills pour que ton IA fasse mieux tes devis, tes comptes rendus et tes présentations.", "Skills so your AI does your quotes, your reports and your decks better.")}</p>
             <form className={styles.hubSearch} role="search" onSubmit={(event) => { event.preventDefault(); onSearch(query.trim()); }}>
               <Search aria-hidden="true" />
               <input className={styles.hubSearchField} type="search" value={query} onChange={(event) => setQuery(event.target.value)} aria-label={t("Chercher un skill", "Search for a skill")} placeholder={t("Devis, facture, compte rendu…", "Quote, invoice, report…")} />
@@ -358,17 +357,7 @@ export function SkillsHubView({ lang, total, analysed, categories, link, onSearc
         </Chapter>
 
         <Chapter chapter="security" width="wide">
-          <div className={styles.hubSection}>
-            <h2 className={styles.hubTitle}>{t("La sécurité d'abord", "Security first")}</h2>
-            <p className={styles.hubSub}>{t("Chaque skill est lu avant d'être recommandé.", "Every skill is read before it is recommended.")}</p>
-            <ul className={styles.hubStats}>
-              <li className={styles.hubStat}><span className={styles.hubFigure}>{total}</span><span className={styles.note}>{t("skills lus", "skills read")}</span></li>
-              <li className={styles.hubStat}><span className={styles.hubFigure}>{analysed}</span><span className={styles.note}>{t("analysés par script", "scanned by script")}</span></li>
-              <li className={styles.hubStat}><span className={styles.hubFigure}>4</span><span className={styles.note}>{t("points repérés", "points checked")}</span></li>
-            </ul>
-            <p className={styles.hubNote}>{t("Un script lit le mode d'emploi de chaque skill et relève ce qu'il lance, ce qu'il installe, s'il appelle internet, et sa licence. Il ne voit pas le contenu des scripts eux-mêmes : c'est un repérage, pas une garantie.", "A script reads each skill's instructions and notes what it runs, what it installs, whether it calls the internet, and its licence. It does not see what the scripts themselves contain: it is a scan, not a guarantee.")}</p>
-            <p>{link("/skills/docx#analyse", buttonAttrs("secondary").className, <>{t("Notre méthode d'analyse", "How we analyse")}<LinkArrow shown /></>, buttonAttrs("secondary"))}</p>
-          </div>
+          <p className={styles.hubTrust}>{t("Les skills recommandés sont analysés : ce qu'ils lancent, s'ils appellent internet, leur licence. ", "Recommended skills are analysed: what they run, whether they call the internet, their licence. ")}{link("/skills/docx#analyse", linkClass(), <>{t("Notre méthode d'analyse", "How we analyse")}<LinkArrow shown /></>)}</p>
         </Chapter>
 
         <Chapter chapter="how" width="wide">
@@ -421,7 +410,7 @@ export function SkillsHubView({ lang, total, analysed, categories, link, onSearc
   );
 }
 
-export type ListSkill = { slug: string; name: string; display_name?: Pair; publisher: string; category: string | null; summary: Pair; agents: string[]; safety?: SafetyLevel; for?: Pair; recommended?: boolean; checked_on?: string; installless?: boolean; works_with?: string[] };
+export type ListSkill = { slug: string; name: string; display_name?: Pair; publisher: string; category: string | null; summary: Pair; agents: string[]; everyone?: boolean; safety?: SafetyLevel; for?: Pair; recommended?: boolean; checked_on?: string; installless?: boolean; works_with?: string[] };
 export type ListCategory = { id: string; title: Pair; skills: string[]; legacy: string[] };
 
 const worksWith = (skill: ListSkill) => {
@@ -447,6 +436,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
   const category = params.get("category") ?? "";
   const works = params.get("works") ?? "";
   const level = params.get("niveau") ?? "";
+  const withDev = params.get("dev") === "1";
   const sort = params.get("sort") ?? "recommended";
   const cat = categories.find((c) => c.id === category);
   const rank: Record<string, number> = { safe: 3, review: 2, careful: 1 };
@@ -456,6 +446,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
     if (cat && !(cat.skills.includes(skill.slug) || (skill.category !== null && cat.legacy.includes(skill.category)))) return false;
     if (works && !worksWith(skill).has(works)) return false;
     if (level && skill.safety !== level) return false;
+    if (!withDev && skill.everyone === false) return false;
     return true;
   }).sort((a, b) => sort === "recent" ? (b.checked_on ?? "").localeCompare(a.checked_on ?? "") : Number(!!b.recommended) - Number(!!a.recommended) || (rank[b.safety ?? ""] ?? 0) - (rank[a.safety ?? ""] ?? 0));
   const radio = (key: string, value: string, label: string, current: string) => (
@@ -484,6 +475,8 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
                   {radio("works", "", t("Tout", "Any"), works)}{Object.entries(WORKS_LABEL).map(([id, label]) => <span key={id}>{radio("works", id, label[lang === "en" ? 1 : 0], works)}</span>)}</fieldset>
                 <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Niveau", "Level")}</legend>
                   {radio("niveau", "", t("Tous", "All"), level)}{(["safe", "review", "careful"] as const).map((id) => <span key={id}>{radio("niveau", id, say(lang, SAFETY_WORDS[id].label), level)}</span>)}</fieldset>
+                <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Pour développeurs", "For developers")}</legend>
+                  <label className={styles.filterChoice}><input type="checkbox" checked={withDev} onChange={(event) => setParam("dev", event.target.checked ? "1" : "")} />{t("Montrer aussi les skills qui demandent un outil de code", "Also show the skills that need a coding tool")}</label></fieldset>
                 <TextButton tone="quiet" onClick={clear}>{t("Effacer les filtres", "Clear filters")}</TextButton>
               </div>
             </aside>

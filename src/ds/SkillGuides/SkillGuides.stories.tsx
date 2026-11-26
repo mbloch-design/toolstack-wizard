@@ -31,17 +31,17 @@ const HOWTO = guides.howto as unknown as HowToTable;
 const link: GuideLink = (to, className, content, attrs) => <a href={`/fr${to}`} className={className} {...attrs}>{content}</a>;
 const chapters = (root: HTMLElement) => [...root.querySelectorAll<HTMLElement>("[data-chapter]")].map((el) => el.dataset.chapter);
 
-/** The hub on the directories' home: a centred hero with search and tasks to try, security first (three figures), new to skills (four cards), by category (tiles), then two columns. */
+/** The hub on the directories' home: a centred hero with search and tasks to try, one line on the analysis, new to skills (four cards), by category (tiles), then two columns. */
 export const Hub: Story = {
-  render: (_args, context) => <SkillsHubView lang={context.globals.lang} total={63} analysed={11} link={link} onSearch={() => undefined}
+  render: (_args, context) => <SkillsHubView lang={context.globals.lang} link={link} onSearch={() => undefined}
     command="npx skills add anthropics/skills --skill docx -a claude-code" shareHref="/fr/contact"
     categories={(guides.categories as unknown as { id: string; title: { fr: string; en: string }; lead: { fr: string; en: string } }[]).map((cat) => ({ ...cat, count: 3 }))} />,
   play: async ({ canvas, canvasElement, globals }) => {
     await expect(chapters(canvasElement)).toEqual(["head", "security", "how", "categories", "share"]);
     await expect(canvas.getByRole("heading", { level: 1, name: globals.lang === "en" ? "Skills" : "Les skills" })).toBeVisible();
     await expect(canvas.getByRole("search")).toBeVisible();
-    // The directories' home: security first (three figures), four ways in, the categories as tiles.
-    await expect(canvasElement.querySelectorAll("li[class*=hubStat]")).toHaveLength(3);
+    // The directories' home: one true line on the analysis, four ways in, the categories as tiles.
+    await expect(canvasElement.querySelector("p[class*=hubTrust]")).not.toBeNull();
     await expect(canvasElement.querySelectorAll("li[class*=hubCard]")).toHaveLength(4);
     await expect(canvasElement.querySelectorAll("a[class*=hubCat]").length).toBeGreaterThan(0);
   },

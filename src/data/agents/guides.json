@@ -8,11 +8,11 @@
         "en": "Documents and deliverables"
       },
       "lead": {
-        "fr": "Devis, factures, présentations, rapports : les fichiers que vos clients ouvrent.",
+        "fr": "Devis, factures, présentations, rapports : les fichiers que tes clients ouvrent.",
         "en": "Quotes, invoices, decks, reports: the files your clients open."
       },
       "intro": {
-        "fr": "Votre assistant sait écrire du texte, mais un client attend un fichier : un document Word, un tableau Excel, une présentation PowerPoint. Ces skills lui apprennent à les fabriquer proprement, au lieu de vous laisser du texte à recopier dans une mise en page.",
+        "fr": "Ton assistant sait écrire du texte, mais un client attend un fichier : un document Word, un tableau Excel, une présentation PowerPoint. Ces skills lui apprennent à les fabriquer proprement, au lieu de te laisser du texte à recopier dans une mise en page.",
         "en": "Your assistant can write text, but a client expects a file: a Word document, an Excel sheet, a PowerPoint deck. These skills teach it to build them properly, instead of leaving you text to paste into a layout."
       },
       "skills": [
@@ -85,11 +85,11 @@
         "en": "Webflow's skills, sorted by use"
       },
       "tagline": {
-        "fr": "Publier sans risque, garder un site propre, construire des composants : choisissez par ce que vous voulez faire.",
+        "fr": "Publier sans risque, garder un site propre, construire des composants : choisis par ce que tu veux faire.",
         "en": "Publish safely, keep a site tidy, build components: pick by what you want to do."
       },
       "intro": {
-        "fr": "Webflow publie des skills pour que votre assistant travaille dans votre site avec ses méthodes à lui. Aucun ne s'utilise sans outil de code, comme Claude Code : vous ajoutez le skill avec une commande, puis tout se passe en conversation. Les premiers groupes parlent à un free qui gère des sites clients ; les derniers sont pour qui programme.",
+        "fr": "Webflow publie des skills pour que ton assistant travaille dans ton site avec ses méthodes à lui. Aucun ne s'utilise sans outil de code, comme Claude Code : tu ajoutes le skill avec une commande, puis tout se passe en conversation. Les premiers groupes parlent à un free qui gère des sites clients ; les derniers sont pour qui programme.",
         "en": "Webflow publishes skills so your assistant works in your site using Webflow's own methods. None of them works without a coding tool such as Claude Code: you add the skill with one command, then everything happens in conversation. The first groups speak to a freelancer who runs client sites; the last ones are for people who write code."
       },
       "groups": [
@@ -97,7 +97,7 @@
           "id": "publish",
           "code": false,
           "title": {
-            "fr": "Vous voulez publier sans mauvaise surprise",
+            "fr": "Tu veux publier sans mauvaise surprise",
             "en": "You want to publish without nasty surprises"
           },
           "lead": {
@@ -117,7 +117,7 @@
           "id": "cms",
           "code": false,
           "title": {
-            "fr": "Vous voulez organiser le contenu du site",
+            "fr": "Tu veux organiser le contenu du site",
             "en": "You want to organise the site's content"
           },
           "lead": {
@@ -134,7 +134,7 @@
           "id": "tidy",
           "code": false,
           "title": {
-            "fr": "Vous voulez un site propre à reprendre",
+            "fr": "Tu veux un site propre à reprendre",
             "en": "You want a site that is easy to take over"
           },
           "lead": {
@@ -150,7 +150,7 @@
           "id": "components",
           "code": true,
           "title": {
-            "fr": "Vous programmez des composants",
+            "fr": "Tu programmes des composants",
             "en": "You write components"
           },
           "lead": {
@@ -172,7 +172,7 @@
           "id": "cli",
           "code": true,
           "title": {
-            "fr": "Vous travaillez en ligne de commande",
+            "fr": "Tu travailles en ligne de commande",
             "en": "You work on the command line"
           },
           "lead": {
@@ -193,15 +193,15 @@
       "source": "https://support.claude.com/en/articles/12512180-using-skills-in-claude",
       "steps": [
         {
-          "fr": "Sur un forfait individuel, ouvrez Settings > Capabilities et activez « Code execution and file creation » (« Create and edit files » dans la nouvelle interface).",
+          "fr": "Sur un forfait individuel, ouvre Settings > Capabilities et active « Code execution and file creation » (« Create and edit files » dans la nouvelle interface).",
           "en": "On an individual plan, open Settings > Capabilities and turn on “Code execution and file creation” (“Create and edit files” in the new interface)."
         },
         {
-          "fr": "Ouvrez Customize > Skills.",
+          "fr": "Ouvre Customize > Skills.",
           "en": "Open Customize > Skills."
         },
         {
-          "fr": "Activez le skill voulu avec son interrupteur : les skills de documents (Word, Excel, PowerPoint, PDF) y figurent déjà.",
+          "fr": "Active le skill voulu avec son interrupteur : les skills de documents (Word, Excel, PowerPoint, PDF) y figurent déjà.",
           "en": "Turn the skill you want on with its toggle: the document skills (Word, Excel, PowerPoint, PDF) are already listed."
         }
       ]
@@ -210,7 +210,7 @@
       "source": "https://help.openai.com/en/articles/20001066-skills-in-chatgpt",
       "steps": [
         {
-          "fr": "Dans la barre latérale, choisissez Plugins, puis l'onglet Skills du Plugin Directory.",
+          "fr": "Dans la barre latérale, choisis Plugins, puis l'onglet Skills du Plugin Directory.",
           "en": "In the sidebar, pick Plugins, then the Skills tab of the Plugin Directory."
         },
         {
@@ -218,7 +218,7 @@
           "en": "To create your own: Skills > Create, then Create with chat, Create with editor or Upload from your computer."
         },
         {
-          "fr": "Vérifiez que votre offre y donne accès : l'aide d'OpenAI parle des offres Business, Enterprise, Healthcare et Edu.",
+          "fr": "Vérifie que ton offre y donne accès : l'aide d'OpenAI parle des offres Business, Enterprise, Healthcare et Edu.",
           "en": "Check that your plan includes it: OpenAI's help page mentions Business, Enterprise, Healthcare and Edu plans."
         }
       ]
@@ -227,11 +227,11 @@
       "source": "https://code.claude.com/docs/en/skills",
       "steps": [
         {
-          "fr": "Un skill est un dossier avec un fichier SKILL.md. Posez-le dans ~/.claude/skills/<nom>/ pour vous, ou dans .claude/skills/<nom>/ pour un projet.",
+          "fr": "Un skill est un dossier avec un fichier SKILL.md. Pose-le dans ~/.claude/skills/<nom>/ pour toi, ou dans .claude/skills/<nom>/ pour un projet.",
           "en": "A skill is a folder with a SKILL.md file. Put it in ~/.claude/skills/<name>/ for yourself, or in .claude/skills/<name>/ for a project."
         },
         {
-          "fr": "Si le skill n'apparaît pas, lancez /reload-skills.",
+          "fr": "Si le skill n'apparaît pas, lance /reload-skills.",
           "en": "If the skill does not appear, run /reload-skills."
         }
       ],
@@ -243,11 +243,11 @@
       "source": "https://learn.chatgpt.com/docs/build-skills",
       "steps": [
         {
-          "fr": "Installez un skill sélectionné par son nom avec $skill-installer dans Codex.",
+          "fr": "Installe un skill sélectionné par son nom avec $skill-installer dans Codex.",
           "en": "Install a curated skill by name with $skill-installer in Codex."
         },
         {
-          "fr": "Dans Codex CLI ou l'extension IDE, lancez /skills ou tapez $ pour choisir un skill ; redémarrez Codex s'il n'apparaît pas.",
+          "fr": "Dans Codex CLI ou l'extension IDE, lance /skills ou tape $ pour choisir un skill ; redémarre Codex s'il n'apparaît pas.",
           "en": "In Codex CLI or the IDE extension, run /skills or type $ to pick a skill; restart Codex if it does not appear."
         }
       ],
@@ -289,7 +289,7 @@
         "en": "Documents and presentations"
       },
       "lead": {
-        "fr": "Word, PowerPoint : les fichiers que vos clients ouvrent.",
+        "fr": "Word, PowerPoint : les fichiers que tes clients ouvrent.",
         "en": "Word, PowerPoint: the files your clients open."
       },
       "skills": [
@@ -310,7 +310,7 @@
         "en": "Data and sheets"
       },
       "lead": {
-        "fr": "Tableaux Excel et chiffres de vos comptes.",
+        "fr": "Tableaux Excel et chiffres de tes comptes.",
         "en": "Excel sheets and your account figures."
       },
       "skills": [
@@ -331,7 +331,7 @@
         "en": "Payments"
       },
       "lead": {
-        "fr": "Encaisser et suivre vos paiements.",
+        "fr": "Encaisser et suivre tes paiements.",
         "en": "Take and follow your payments."
       },
       "skills": [],
@@ -349,13 +349,15 @@
         "en": "Writing and reports"
       },
       "lead": {
-        "fr": "Vos consignes de rédaction, retenues une fois.",
+        "fr": "Tes consignes de rédaction, retenues une fois.",
         "en": "Your writing instructions, kept once."
       },
       "skills": [
         "notion-skills"
       ],
-      "legacy": [],
+      "legacy": [
+        "organization"
+      ],
       "mcp": [
         "notion-mcp"
       ]
@@ -387,7 +389,7 @@
         "en": "Automations"
       },
       "lead": {
-        "fr": "Des scénarios qui tournent sans vous.",
+        "fr": "Des scénarios qui tournent sans toi.",
         "en": "Scenarios that run without you."
       },
       "skills": [],

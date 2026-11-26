@@ -40,9 +40,9 @@ export function joinWords(words: string[], lang: Lang, last = pick(lang, "et", "
 const CONSEQUENCE_WORDS = {
   pay: ["Peut engager un paiement.", "Can make a payment."],
   delete: ["Peut supprimer des données.", "Can delete data."],
-  send: ["Peut envoyer en votre nom.", "Can send in your name."],
-  write: ["Peut modifier vos données.", "Can edit your data."],
-  read: ["En lecture seule : sans effet sur vos données.", "Read only: no effect on your data."],
+  send: ["Peut envoyer en ton nom.", "Can send in your name."],
+  write: ["Peut modifier tes données.", "Can edit your data."],
+  read: ["En lecture seule : sans effet sur tes données.", "Read only: no effect on your data."],
 } as const;
 
 /** The assistants it plugs into in one click, the reader's own first when it is one of them (step 8b, 18/11/2026). */
@@ -58,9 +58,9 @@ function plugs(access: AgentAccess, lang: Lang, first?: string) {
   const named = oneClickAssistants(access, first).map((assistant) => ASSISTANT_NAMES[assistant]);
   const setup = access.setup ?? [];
   if (named.length) return pick(lang, `Se branche en un clic à ${joinWords(named, lang)}.`, `Plugs into ${joinWords(named, lang)} in one click.`);
-  if (setup.some((way) => way.how === "url")) return pick(lang, "Se branche à votre assistant avec l'adresse de son serveur.", "Plugs into your assistant with its server address.");
-  if (setup.some((way) => way.how === "local")) return pick(lang, "S'installe sur votre ordinateur pour votre assistant.", "Installs on your computer for your assistant.");
-  return pick(lang, "Se branche à votre assistant.", "Plugs into your assistant.");
+  if (setup.some((way) => way.how === "url")) return pick(lang, "Se branche à ton assistant avec l'adresse de son serveur.", "Plugs into your assistant with its server address.");
+  if (setup.some((way) => way.how === "local")) return pick(lang, "S'installe sur ton ordinateur pour ton assistant.", "Installs on your computer for your assistant.");
+  return pick(lang, "Se branche à ton assistant.", "Plugs into your assistant.");
 }
 
 /**
@@ -85,7 +85,7 @@ export function agentVerdict(access: AgentAccess, lang: Lang, first?: string): s
 export const factWords = {
   transport: {
     remote: ["À distance, rien à installer", "Remote, nothing to install"],
-    local: ["Sur votre ordinateur, à installer", "On your computer, to install"],
+    local: ["Sur ton ordinateur, à installer", "On your computer, to install"],
   },
   access: {
     read_write: ["Lecture et écriture", "Read and write"],
@@ -93,8 +93,8 @@ export const factWords = {
     docs_only: ["Documentation seulement", "Documentation only"],
   },
   auth: {
-    // Lower case: joined in a sentence (« Connexion à votre compte ou clé d'API »), its first letter raised.
-    oauth: ["connexion à votre compte", "sign in to your account"],
+    // Lower case: joined in a sentence (« Connexion à ton compte ou clé d'API »), its first letter raised.
+    oauth: ["connexion à ton compte", "sign in to your account"],
     key: ["clé d'API", "API key"],
     none: ["aucune", "none"],
   },

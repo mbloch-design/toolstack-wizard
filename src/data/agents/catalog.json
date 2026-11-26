@@ -15038,7 +15038,7 @@
       "official": true,
       "host_tool": "claude",
       "server": null,
-      "category": "analytics",
+      "category": "nocode-web",
       "summary": {
         "fr": "Auditer le référencement d'un site et classer les actions.",
         "en": "Audit a site's SEO and rank the actions."
@@ -15456,7 +15456,7 @@
       "official": true,
       "host_tool": "claude",
       "server": null,
-      "category": "documents",
+      "category": "organization",
       "summary": {
         "fr": "Rédiger un point d'avancement avec risques et décisions.",
         "en": "Write a status report with risks and decisions."

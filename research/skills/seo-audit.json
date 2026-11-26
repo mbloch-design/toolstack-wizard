@@ -9,7 +9,7 @@
   "official": true,
   "host_tool": "claude",
   "server": null,
-  "category": "analytics",
+  "category": "nocode-web",
   "summary": {
     "fr": "Auditer le référencement d'un site et classer les actions.",
     "en": "Audit a site's SEO and rank the actions."

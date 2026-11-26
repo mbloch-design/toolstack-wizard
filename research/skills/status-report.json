@@ -9,7 +9,7 @@
   "official": true,
   "host_tool": "claude",
   "server": null,
-  "category": "documents",
+  "category": "organization",
   "summary": {
     "fr": "Rédiger un point d'avancement avec risques et décisions.",
     "en": "Write a status report with risks and decisions."

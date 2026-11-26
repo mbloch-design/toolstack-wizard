@@ -1090,14 +1090,6 @@
   margin: 0;
 }
 
-.hubPill {
-  padding: 0 var(--tt-space-4);
-  border-radius: var(--tt-r-pill, 999px);
-  background: var(--tt-tile);
-  color: var(--tt-meta);
-  font-size: var(--tt-count-small);
-}
-
 .hubTitleBig {
   margin: 0;
   color: var(--tt-ink);
@@ -1194,12 +1186,6 @@
   background: var(--tt-tile);
 }
 
-.hubInstallRow .devCode {
-  flex: 1 1 0;
-  width: auto;
-  min-width: 0;
-}
-
 .hubActions {
   display: flex;
   flex-wrap: wrap;
@@ -1233,36 +1219,14 @@
   letter-spacing: var(--tt-title-m-tracking);
 }
 
-.hubStats {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--tt-gap-group);
-  width: 100%;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.hubStat {
-  display: grid;
-  gap: var(--tt-space-2);
-  align-content: start;
-  padding: var(--tt-space-6);
-  border-radius: var(--tt-r-tile);
-  background: var(--tt-tile);
-}
-
-.hubFigure {
-  color: var(--tt-ink);
-  font: var(--tt-title-l-font);
-  letter-spacing: var(--tt-title-l-tracking);
-}
-
-.hubNote {
-  max-width: 620px;
+.hubTrust {
+  max-width: 760px;
+  margin: 0 auto;
+  padding-block: var(--tt-space-4);
   color: var(--tt-meta);
   font: var(--tt-text-font);
   letter-spacing: var(--tt-text-tracking);
+  text-align: center;
   text-wrap: balance;
 }
 
@@ -1399,10 +1363,6 @@
 }
 
 @media (width >= 768px) {
-  .hubStats {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
   .hubCards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1642,6 +1602,12 @@
   max-width: 100%;
   overflow-x: auto;
   white-space: nowrap;
+}
+
+.hubInstallRow .devCode {
+  flex: 1 1 0;
+  width: auto;
+  min-width: 0;
 }
 
 .step3Title {
