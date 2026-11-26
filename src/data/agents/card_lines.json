@@ -17,8 +17,8 @@
       "en": "Ask “a cover for Dupont”: Claude creates it in Canva."
     },
     "hubspot-mcp": {
-      "fr": "Demandez « note mon appel avec Dupont » : Claude l'ajoute à HubSpot.",
-      "en": "Ask “log my call with Dupont”: Claude adds it to HubSpot."
+      "fr": "Demandez « note le résumé de mon appel » : Claude l'ajoute à HubSpot.",
+      "en": "Ask “note the summary of my call”: Claude adds it to HubSpot."
     },
     "google-analytics-mcp": {
       "fr": "Demandez « le trafic de mon site en octobre » : Claude lit Analytics.",

@@ -506,8 +506,8 @@ export type AiStackItem = { type: "mcp" | "skill"; name: string; to: string; mar
 export type AiStack = { id: string; need: Pair; items: AiStackItem[]; setup?: Pair; cost?: Pair; pitfall: Pair };
 
 /** A skill's mark in a list: its pictogram on a round of the palette, never letters. */
-export function SkillMark({ icon, palette = "sky", size = 40 }: { icon: ReactNode; palette?: "sky" | "mint" | "butter" | "coral"; size?: 32 | 40 }) {
-  return <span className={styles.tilePastille} data-palette={palette} data-size={size} aria-hidden="true">{icon}</span>;
+export function SkillMark({ icon, palette = "sky", size = 40, square = false }: { icon: ReactNode; palette?: "sky" | "mint" | "butter" | "coral"; size?: 32 | 40; /** The white square of a tool's logo, the pictogram inside. */ square?: boolean }) {
+  return <span className={styles.tilePastille} data-palette={palette} data-size={size} data-shape={square ? "tile" : undefined} aria-hidden="true">{icon}</span>;
 }
 
 /**
@@ -599,20 +599,20 @@ export function AgentMore({ children }: { children: ReactNode }) {
   return <div className={styles.moreRow}>{children}</div>;
 }
 
-/** « Comprendre en 1 minute »: three short questions and answers, a link alone under each (the page's structured FAQ). */
-export function AgentsFaq({ lang, link }: { lang: Lang; link: GuideLink }) {
-  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  const faq: [string, string, string, string][] = [
-    [t("C'est quoi un skill, c'est quoi un serveur MCP ?", "What is a skill, what is an MCP server?"), t("Un serveur MCP branche votre IA à un outil ; un skill lui apprend une tâche.", "An MCP server plugs your AI into a tool; a skill teaches it a task."), "/skills/start", t("Les skills, en clair", "Skills, plainly")],
-    [t("Lequel choisir ?", "Which one should I pick?"), t("Un MCP pour qu'elle lise ou agisse dans un outil, un skill pour qu'elle livre un fichier à votre manière.", "An MCP for it to read or act in a tool, a skill for it to hand you a file your way."), "/mcp/notion-mcp", t("Brancher Notion à Claude", "Plug Notion into Claude")],
-    [t("Comment commencer en 2 minutes ?", "How do I start in 2 minutes?"), t("Choisissez un seul skill, ajoutez-le à Claude, demandez le travail.", "Pick one skill, add it to Claude, ask for the work."), "/skills/start", t("Votre premier skill en 2 minutes", "Your first skill in 2 minutes")],
-  ];
+/** « Comprendre en 1 minute »: three cards of the page's grammar: a pictogram on its tile, the question, a short answer with its example, the links. */
+export function AgentsFaq({ items, link }: { items: { id: string; q: string; a: string; links: { to: string; label: string }[] }[]; link: GuideLink }) {
+  const icons: Record<string, ReactNode> = { difference: <Plug />, choose: <Workflow />, start: <ClipboardCheck /> };
   return (
-    <dl className={styles.faq}>
-      {faq.map(([q, a, to, label]) => (
-        <div key={q} className={styles.faqItem}><dt className={styles.step3Title}>{q}</dt><dd className={styles.reading}>{a}</dd><dd>{link(to, linkClass(), <>{label}<LinkArrow shown /></>)}</dd></div>
+    <ul className={styles.faq}>
+      {items.map((item) => (
+        <li key={item.id} className={styles.faqItem}>
+          <SkillMark square icon={icons[item.id] ?? <FileText />} />
+          <h3 className={styles.faqQuestion}>{item.q}</h3>
+          <p className={styles.reading}>{item.a}</p>
+          <p className={styles.faqLinks}>{item.links.map((one) => <span key={one.to}>{link(one.to, linkClass(), <>{one.label}<LinkArrow shown /></>)}</span>)}</p>
+        </li>
       ))}
-    </dl>
+    </ul>
   );
 }
 

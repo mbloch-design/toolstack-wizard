@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect } from "storybook/test";
+import { agentsFaq } from "@/lib/agentsFaq";
 import { AgentCards, AgentStacks, AgentsFaq, AgentsTrust, SkillMark, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
@@ -73,12 +74,12 @@ export const CardsRefined: Story = {
 export const AgentsEnd: Story = {
   render: (_args, context) => <div style={{ display: "grid", gap: 96 }}>
     <AgentStacks lang={context.globals.lang} link={link} stacks={[{ id: "a", need: { fr: "Préparer un pitch client", en: "Prepare a client pitch" }, items: [{ type: "skill", name: "PowerPoint", to: "/skills/pptx", mark: <span>P</span> }, { type: "mcp", name: "Canva", to: "/mcp/canva-mcp", mark: <span>C</span> }], setup: { fr: "À vérifier", en: "To check" }, cost: { fr: "À vérifier", en: "To check" }, pitfall: { fr: "Un premier jet reste un premier jet.", en: "A first draft stays a first draft." } }]} />
-    <AgentsFaq lang={context.globals.lang} link={link} />
+    <AgentsFaq items={agentsFaq(context.globals.lang)} link={link} />
     <AgentsTrust lang={context.globals.lang} link={link} checkedOn="2026-11-26" />
   </div>,
   play: async ({ canvasElement }) => {
     await expect(canvasElement.querySelectorAll("li[class*=stackCard]")).toHaveLength(1);
-    await expect(canvasElement.querySelectorAll("dt").length).toBeGreaterThanOrEqual(3);
+    await expect(canvasElement.querySelectorAll("li[class*=faqItem]")).toHaveLength(3);
   },
 };
 

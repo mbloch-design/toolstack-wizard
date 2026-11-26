@@ -5,6 +5,7 @@
  */
 import { fitBrandedTitle, TITLE_MAX_CHARS } from "./seoTitle";
 import type { Lang, McpSheet, Pair, SkillSheet } from "./agents";
+import { agentsFaq } from "./agentsFaq";
 
 export const AGENTS_SEO_BASE = "https://tooltrim.com";
 export type AgentsView = "all" | "mcp" | "skills" | "skills-all";
@@ -103,6 +104,10 @@ export function agentsIndexSeo(view: AgentsView, lang: Lang, data: IndexData): A
         "@type": "CollectionPage", name: pick(lang, AGENTS_LABELS[view]), description, url, inLanguage: lang,
         mainEntity: { "@type": "ItemList", numberOfItems: items.length, itemListElement: items.map((item, i) => ({ "@type": "ListItem", position: i + 1, name: item.name, url: item.url })) },
       },
+      ...(view === "all" ? [{
+        "@type": "FAQPage", inLanguage: lang,
+        mainEntity: agentsFaq(lang).map((item) => ({ "@type": "Question", name: item.q, acceptedAnswer: { "@type": "Answer", text: item.a } })),
+      }] : []),
       breadcrumbLd(lang, agentsTrail(lang, view), url),
     ],
   };

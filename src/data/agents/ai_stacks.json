@@ -3,8 +3,8 @@
     {
       "id": "proposer-facturer",
       "need": {
-        "fr": "Proposer et facturer sans y passer la soirée",
-        "en": "Quote and invoice without losing the evening"
+        "fr": "Proposer et facturer vite",
+        "en": "Quote and invoice fast"
       },
       "items": [
         {
@@ -28,8 +28,8 @@
     {
       "id": "retrouver-client",
       "need": {
-        "fr": "Retrouver tout ce qu'un client a dit",
-        "en": "Find everything a client said"
+        "fr": "Retrouver ce qu'un client a dit",
+        "en": "Find what a client said"
       },
       "items": [
         {
@@ -46,8 +46,8 @@
         }
       ],
       "pitfall": {
-        "fr": "Invité chez un client, vous ne pouvez pas brancher Notion.",
-        "en": "As a guest at a client's, you cannot plug in Notion."
+        "fr": "Invité chez un client : pas de connexion à son Notion.",
+        "en": "As a guest at a client's, you cannot connect its Notion."
       }
     },
     {

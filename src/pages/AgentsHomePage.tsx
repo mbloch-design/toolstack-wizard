@@ -23,6 +23,7 @@ import { atoms } from "@/ds/atoms";
 import { BarChart3, ClipboardCheck, Cloud, Eye, FileText, Globe, Laptop2, Lock, Megaphone, Palette, Pencil, Plug, Receipt, UserRound, Workflow } from "@/lib/icons";
 import { applyAgentsSeo, cleanupSeo } from "@/lib/seo";
 import { AGENTS_JSONLD_ID, agentsIndexSeo, agentsTrail } from "@/lib/agentsSeo";
+import { agentsFaq } from "@/lib/agentsFaq";
 import type { HubAssistant } from "@/lib/agentReport";
 import { cardLine, say, serverName, skillTitle, type Lang, type McpCard, type SkillCard, type SkillSheet } from "@/lib/agents";
 import catalog from "@/data/agents/catalog.json";
@@ -122,7 +123,7 @@ const AgentsHomePage = () => {
     const label = CATEGORY_LABEL[skill.category ?? ""]?.[lang === "en" ? 1 : 0];
     const agents = skill.agents.map((a) => a.toLowerCase());
     const works = agents.includes("any") ? t("Tout assistant", "Any assistant") as string : agents.some((a) => a.startsWith("claude")) ? "Claude" : undefined;
-    return { key: skill.slug, mark: <SkillMark icon={skillIcon(skill)} palette={skillPalette(skill)} />, name: skillTitle(skill, lang), to: `/skills/${skill.slug}`,
+    return { key: skill.slug, mark: <SkillMark square icon={skillIcon(skill)} palette={skillPalette(skill)} />, name: skillTitle(skill, lang), to: `/skills/${skill.slug}`,
       by: t(`Par ${skill.publisher} · Officiel`, `By ${skill.publisher} · Official`) as string,
       text: skill.tagline ? say(lang, skill.tagline) : say(lang, skill.summary),
       foot: [{ label: label ? `Skill · ${label}` : "Skill" }, ...(works ? [{ label: works }] : [])], ...(skill.grade ? { grade: skill.grade } : {}) };
@@ -150,7 +151,7 @@ const AgentsHomePage = () => {
   const homeSkills = HOME_SKILLS.map((slug) => SKILLS.find((skill) => skill.slug === slug)).filter((skill): skill is SkillCard => !!skill);
   const word0 = SKILLS.find((skill) => skill.slug === "docx");
   const wordTool = word0 && toolOf(word0.host_tool);
-  const featuredSkill = word0 && wordTool ? <ToolMediaCard key="docx" priority noReveal lang={lang} tool={{ ...wordTool, name: skillTitle(word0, lang) }} dataTool={word0.host_tool} category="Skill"
+  const featuredSkill = word0 && wordTool ? <ToolMediaCard key="docx" priority noAdd noReveal lang={lang} tool={{ ...wordTool, name: skillTitle(word0, lang) }} dataTool={word0.host_tool} category="Skill"
     reason={t("Un vrai fichier Word, pas du texte à mettre en page.", "A real Word file, not text to lay out.") as string}
     renderLink={(className, content) => link("/skills/docx", className, content)} /> : null;
   const featured = [featuredMcp("notion-mcp"), featuredSkill, featuredMcp("stripe-mcp")].filter(Boolean);
@@ -165,7 +166,7 @@ const AgentsHomePage = () => {
         return { type: "mcp" as const, name: card ? toolName(card.host_tool) : item.slug, to: `/mcp/${item.slug}`, mark: tool ? <Logo tool={tool} size={40} fallback={<Plug />} /> : <Plug /> };
       }
       const skill = SKILLS.find((s) => s.slug === item.slug);
-      return { type: "skill" as const, name: skill ? skillTitle(skill, lang) : item.slug, to: `/skills/${item.slug}`, mark: <SkillMark icon={skill ? skillIcon(skill) : <FileText />} palette={skill ? skillPalette(skill) : "sky"} /> };
+      return { type: "skill" as const, name: skill ? skillTitle(skill, lang) : item.slug, to: `/skills/${item.slug}`, mark: <SkillMark square icon={skill ? skillIcon(skill) : <FileText />} palette={skill ? skillPalette(skill) : "sky"} /> };
     }),
   }));
   // A skill belongs to a task by name, or by its old category only when it is one of ours for freelancers (a full sheet).
@@ -238,7 +239,7 @@ const AgentsHomePage = () => {
         {all && (
           <>
             <CatalogSection id="agents-faq-title" title={t("Comprendre en 1 minute", "Understand in 1 minute")}>
-              <AgentsFaq lang={lang} link={link} />
+              <AgentsFaq items={agentsFaq(lang)} link={link} />
             </CatalogSection>
             <AgentsTrust lang={lang} link={link} checkedOn={checkedOn} />
           </>

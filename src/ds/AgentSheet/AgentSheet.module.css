@@ -1350,6 +1350,12 @@
   flex: none;
 }
 
+.tilePastille[data-shape="tile"] {
+  border-radius: var(--tt-r-chip);
+  background: var(--tt-logo-tile);
+  box-shadow: var(--tt-logo-shadow);
+}
+
 .softLinks {
   display: flex;
   flex-wrap: wrap;
@@ -1522,19 +1528,41 @@
 
 .faq {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--tt-gap-group);
   margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .faqItem {
   display: grid;
-  gap: var(--tt-space-2);
-  padding-top: var(--tt-space-4);
-  border-top: var(--tt-hairline-w) solid var(--tt-line);
+  grid-template-rows: auto auto 1fr auto;
+  justify-items: start;
+  gap: var(--tt-space-3);
+  padding: var(--tt-space-6);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
 }
 
-.faqItem dd {
+.faqQuestion {
+  composes: adviceTitle;
+}
+
+.faqItem p {
   margin: 0;
+}
+
+.faqLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-1) var(--tt-space-6);
+}
+
+@media (width >= 900px) {
+  .faq {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 /* « Outils pour l'IA », mock-up v2: one sentence to complete, its answer below, groups of title + line + link, equal plan cards. */
@@ -1654,6 +1682,11 @@
 @media (width >= 900px) {
   .stackCards {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  /* Three cards on a row: the title zone is two lines tall, so the marks start at the same height. */
+  .stackCard .adviceTitle {
+    min-height: 2lh;
   }
 }
 
