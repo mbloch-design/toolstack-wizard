@@ -30,7 +30,7 @@ const sectionHead = (root: HTMLElement, text: string) => {
 const REPORT = "/fr/contact?subject=correction";
 const server = (name: keyof typeof sheetStates, toolName: string): Story => ({
   render: (_args, context) => <McpSheetView sheet={sheetStates[name]} toolName={toolName} lang={context.globals.lang}
-    title={context.globals.lang === "en" ? `Plug ${toolName} into your assistant` : `Brancher ${toolName} à votre assistant`}
+    title={context.globals.lang === "en" ? `Plug ${toolName} into your assistant` : `Brancher ${toolName} à ton assistant`}
     logo={<Logo tool={{ name: toolName, slug: sheetStates[name].host_tool }} size={40} localOnly />}
     pageUrl={`https://tooltrim.com/fr/mcp/${sheetStates[name].slug}`} reportHref={REPORT} />,
 });
@@ -62,7 +62,7 @@ export const Notion: Story = {
     await expect(new Set(names).size).toBe(names.length);
     // Each point is a card: its icon, its title, its sentence.
     for (const card of advice.querySelectorAll("li")) await expect(card.querySelector("svg")).not.toBeNull();
-    await expect(canvas.getByRole("heading", { level: 1 })).toHaveTextContent(fr ? "Brancher Notion à votre assistant" : "Plug Notion into your assistant");
+    await expect(canvas.getByRole("heading", { level: 1 })).toHaveTextContent(fr ? "Brancher Notion à ton assistant" : "Plug Notion into your assistant");
     // A fact has one place: the date, « official ». The plan is summed up in the hook and detailed once, on purpose.
     await expect(times(canvasElement, fr ? /16\s+novembre\s+2026/ : /16\s+November\s+2026/)).toBe(1);
     await expect(times(canvasElement, fr ? /Officiel/ : /Official/)).toBe(1);
@@ -109,7 +109,7 @@ export const Notion: Story = {
     await waitFor(() => expect(document.body.style.pointerEvents).not.toBe("none"));
     await expect(canvas.getByRole("button", { name: fr ? "Copier l'adresse" : "Copy the address" })).toBeVisible();
 
-    const menu = canvas.getByRole("button", { name: fr ? /copier pour votre assistant/i : /copy for your assistant/i });
+    const menu = canvas.getByRole("button", { name: fr ? /copier pour ton assistant/i : /copy for your assistant/i });
     await userEvent.click(menu);
     await expect(menu).toHaveAttribute("aria-expanded", "true");
     // On a phone the menu is the system's sheet, outside the canvas: search the document.
@@ -148,8 +148,8 @@ export const NotionActions: Story = {
     const control = canvasElement.querySelector<HTMLElement>("[data-chapter=control]")!;
     await expect(control.querySelectorAll("tr[data-kind]").length).toBe(70);
     await expect(sectionHead(canvasElement, fr ? "Supprime des données · 4" : "Deletes data · 4")).toBeVisible();
-    await expect(sectionHead(canvasElement, fr ? "Envoie en votre nom · 2" : "Sends in your name · 2")).toBeVisible();
-    await expect(sectionHead(canvasElement, fr ? "Modifie vos données · 26" : "Edits your data · 26")).toBeVisible();
+    await expect(sectionHead(canvasElement, fr ? "Envoie en ton nom · 2" : "Sends in your name · 2")).toBeVisible();
+    await expect(sectionHead(canvasElement, fr ? "Modifie tes données · 26" : "Edits your data · 26")).toBeVisible();
     await expect(sectionHead(canvasElement, fr ? "Lecture seule · 38" : "Read only · 38")).toBeVisible();
     await expect(control.querySelectorAll("tr[data-kind=write]:not(tbody[hidden] tr)").length).toBe(6);
     await userEvent.click(canvas.getByRole("button", { name: fr ? /^Voir les 20 autres actions/ : /^Show the 20 other actions/ }));
@@ -170,15 +170,15 @@ export const StripeActions: Story = {
     for (const row of canvasElement.querySelectorAll<HTMLElement>("tr[data-kind=pay]:not(tbody[hidden] tr)")) await expect(row).toBeVisible();
   },
 };
-/** Reading only: « Lecture seule · 9 », « Sans effet sur vos données », the actions folded. */
+/** Reading only: « Lecture seule · 9 », « Sans effet sur tes données », the actions folded. */
 export const GoogleAnalyticsReadOnly: Story = {
   ...server("googleAnalytics", "Google Analytics"),
   play: async ({ canvas, canvasElement, globals }) => {
     const fr = globals.lang !== "en";
-    // « Sans effet sur vos données » sits in the section's head, at the label's right (step 8d).
-    await expect(sectionHead(canvasElement, fr ? "Lecture seule · 9" : "Read only · 9").textContent).toContain(fr ? "Sans effet sur vos données" : "No effect on your data");
+    // « Sans effet sur tes données » sits in the section's head, at the label's right (step 8d).
+    await expect(sectionHead(canvasElement, fr ? "Lecture seule · 9" : "Read only · 9").textContent).toContain(fr ? "Sans effet sur tes données" : "No effect on your data");
     await expect(canvas.getByRole("button", { name: fr ? /^Voir les 3 autres actions/ : /^Show the 3 other actions/ })).toBeVisible();
-    await expect(canvas.getByText(fr ? /Dans Google Analytics, votre assistant peut lire vos données, sans rien y modifier\./ : /In Google Analytics, your assistant can read your data without changing anything\./)).toBeVisible();
+    await expect(canvas.getByText(fr ? /Dans Google Analytics, ton assistant peut lire tes données, sans rien y modifier\./ : /In Google Analytics, your assistant can read your data without changing anything\./)).toBeVisible();
     await expect(canvas.queryByText(fr ? /À vérifier/ : /Check:/)).toBeNull();
   },
 };
@@ -245,7 +245,7 @@ export const FicheComplete: Story = {
     const lang = globals.lang;
     const alt = sheetStates.buffer;
     return <McpSheetView sheet={sheetStates.notion} toolName="Notion" lang={lang}
-      title={lang === "en" ? "Plug Notion into your assistant" : "Brancher Notion à votre assistant"}
+      title={lang === "en" ? "Plug Notion into your assistant" : "Brancher Notion à ton assistant"}
       logo={<Logo tool={{ name: "Notion", slug: "notion" }} size={40} localOnly />}
       pageUrl="https://tooltrim.com/fr/mcp/notion-mcp" reportHref={REPORT}
       related={<CatalogSection as="h3" id="story-further" title={lang === "en" ? "Going further" : "Pour aller plus loin"}>
@@ -313,7 +313,7 @@ export const SkillComplete: Story = {
     await expect(canvas.getByRole("heading", { level: 2, name: fr ? /Analyse ToolTrim/ : /ToolTrim's analysis/ })).toBeVisible();
     await expect(canvas.getByRole("button", { name: fr ? /Copier le SKILL.md/ : /Copy the SKILL.md/ })).toBeVisible();
     await expect(canvasElement.querySelector("[data-level]")).not.toBeNull();
-    await expect(canvas.getByText(fr ? /Pour vous si/ : /For you if/)).toBeVisible();
+    await expect(canvas.getByText(fr ? /Pour toi si/ : /For you if/)).toBeVisible();
   },
 };
 

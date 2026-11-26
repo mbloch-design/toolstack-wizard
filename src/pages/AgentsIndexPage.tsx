@@ -44,9 +44,9 @@ const SKILLS = skillsIndex as SkillCard[];
 const TITLES = Object.fromEntries((["all", "mcp", "skills", "skills-all"] as const).map((view) => [view, [AGENTS_LABELS[view].fr, AGENTS_LABELS[view].en]])) as Record<AgentsView, [string, string]>;
 const LEADS: Record<AgentsView, [string, string]> = {
   skills: ["", ""],
-  all: ["Les outils qui se branchent officiellement à votre assistant, et ce qu'il peut y faire.", "The tools that officially plug into your assistant, and what it can do there."],
-  mcp: ["Les serveurs officiels que les éditeurs du catalogue ouvrent à votre assistant IA, côte à côte : ce qu'il peut y faire, le forfait demandé, les assistants qui le branchent directement.", "The official servers the catalogue's vendors open to your AI assistant, side by side: what it can do there, the plan it needs, the assistants that plug it in directly."],
-  "skills-all": ["Les modes d'emploi publiés par les éditeurs, que votre assistant suit pour mieux travailler dans leur outil, du plus simple à installer au plus technique. Ceux de Notion et de Zapier s'utilisent sans rien installer.","Instructions vendors publish, that your assistant follows to work better in their tool. Notion's and Zapier's need nothing installed."],
+  all: ["Les outils qui se branchent officiellement à ton assistant, et ce qu'il peut y faire.", "The tools that officially plug into your assistant, and what it can do there."],
+  mcp: ["Les serveurs officiels que les éditeurs du catalogue ouvrent à ton assistant IA, côte à côte : ce qu'il peut y faire, le forfait demandé, les assistants qui le branchent directement.", "The official servers the catalogue's vendors open to your AI assistant, side by side: what it can do there, the plan it needs, the assistants that plug it in directly."],
+  "skills-all": ["Les modes d'emploi publiés par les éditeurs, que ton assistant suit pour mieux travailler dans leur outil, du plus simple à installer au plus technique. Ceux de Notion et de Zapier s'utilisent sans rien installer.","Instructions vendors publish, that your assistant follows to work better in their tool. Notion's and Zapier's need nothing installed."],
 };
 const GUIDE = { fr: "mcp-freelances-non-developpeurs", en: "mcp-for-non-developer-freelancers" };
 const ASSISTANT_LABELS: Record<HubAssistant, [string, string]> = { claude: ["Claude", "Claude"], chatgpt: ["ChatGPT", "ChatGPT"], gemini: ["Gemini", "Gemini"], copilot: ["Copilot", "Copilot"], other: ["Autre", "Other"] };
@@ -165,25 +165,25 @@ const AgentsIndexPage = ({ view }: { view: AgentsView }) => {
             })} />
         </CatalogSection>
         <CatalogSection id="mcp-read-title" title={t("Comment lire ce tableau", "How to read this table")}>
-          {p("Un serveur MCP est la prise qu'un éditeur ouvre pour que votre assistant IA, Claude, ChatGPT, Gemini ou Copilot, travaille dans son outil à votre place. Chaque ligne résume la fiche du serveur, vérifiée dans la documentation de l'éditeur à la date indiquée sur la fiche.",
+          {p("Un serveur MCP est la prise qu'un éditeur ouvre pour que ton assistant IA, Claude, ChatGPT, Gemini ou Copilot, travaille dans son outil à ta place. Chaque ligne résume la fiche du serveur, vérifiée dans la documentation de l'éditeur à la date indiquée sur la fiche.",
             "An MCP server is the socket a vendor opens so that your AI assistant, Claude, ChatGPT, Gemini or Copilot, can work in its tool for you. Each row sums up the server's sheet, checked against the vendor's documentation on the date the sheet gives.")}
-          {p("Les colonnes d'actions disent ce que l'assistant peut faire une fois branché : lire vos données, les modifier, les supprimer, envoyer ou publier en votre nom, payer. Une coche ne veut pas dire qu'il le fera seul : plusieurs serveurs demandent une confirmation, et la connexion permet souvent de limiter l'accès.",
+          {p("Les colonnes d'actions disent ce que l'assistant peut faire une fois branché : lire tes données, les modifier, les supprimer, envoyer ou publier en ton nom, payer. Une coche ne veut pas dire qu'il le fera seul : plusieurs serveurs demandent une confirmation, et la connexion permet souvent de limiter l'accès.",
             "The action columns say what the assistant can do once plugged in: read your data, change it, delete it, send or post in your name, pay. A tick does not mean it will act alone: several servers ask for a confirmation, and the connection often lets you limit access.")}
           {p("La colonne Forfait dit si le serveur marche sur l'offre gratuite ou demande un abonnement. La dernière colonne cite les assistants qui le branchent sans configuration ; les autres passent par une adresse à coller ou une installation, détaillée sur chaque fiche.",
             "The Plan column says whether the server works on the free offer or needs a subscription. The last column names the assistants that plug it in with no setup; the others go through an address to paste or an install, explained on each sheet.")}
         </CatalogSection>
         <CatalogSection id="mcp-start-title" title={t("Par où commencer", "Where to start")}>
-          {p("Commencez par un outil que vous ouvrez tous les jours et par des demandes de lecture : résumer, retrouver, lister. Gardez pour plus tard ce qui supprime, envoie ou paie, et regardez sur la fiche comment couper l'accès.",
+          {p("Commence par un outil que tu ouvres tous les jours et par des demandes de lecture : résumer, retrouver, lister. Garde pour plus tard ce qui supprime, envoie ou paie, et regarde sur la fiche comment couper l'accès.",
             "Start with a tool you open every day and with reading requests: summarise, find, list. Keep what deletes, sends or pays for later, and check on the sheet how to cut access.")}
           <p className={atoms.text}><Link to={`${prefix}/guide/${lang === "en" ? GUIDE.en : GUIDE.fr}`} className={linkClass()}>{t("Le guide pour freelances non développeurs", "The guide for non-developer freelancers")}<LinkArrow shown /></Link></p>
-          <p className={atoms.text}><Link to={`${prefix}/agents`} className={linkClass()}>{t("Choisir par besoin, avec votre stack", "Choose by need, with your stack")}<LinkArrow shown /></Link></p>
+          <p className={atoms.text}><Link to={`${prefix}/agents`} className={linkClass()}>{t("Choisir par besoin, avec ta stack", "Choose by need, with your stack")}<LinkArrow shown /></Link></p>
           <p className={atoms.text}><Link to={`${prefix}/skills`} className={linkClass()}>{t("Les skills, en clair", "Skills, plainly")}<LinkArrow shown /></Link></p>
         </CatalogSection>
       </Page>
     );
   }
 
-  const assistantLabel = (assistantName ? t(`Avec ${assistantName}`, `With ${assistantName}`) : t("Votre assistant", "Your assistant")) as string;
+  const assistantLabel = (assistantName ? t(`Avec ${assistantName}`, `With ${assistantName}`) : t("Ton assistant", "Your assistant")) as string;
   return (
     <div className="tt-catalog-page" data-catalog="" data-agents-hub={view}>
       <Page>
@@ -194,10 +194,10 @@ const AgentsIndexPage = ({ view }: { view: AgentsView }) => {
           navLabel={t("Filtrer par famille", "Filter by family") as string}
           pills={[{ id: "all", label: t("Tout", "All") as string, active: shelfId === "all", onClick: () => setShelf("all") },
             ...shelves.map((shelf) => ({ id: shelf.id, label: shelf.short, active: shelfId === shelf.id, onClick: () => setShelf(shelf.id) }))]}
-          panelTitle={t("Votre assistant", "Your assistant") as string}
+          panelTitle={t("Ton assistant", "Your assistant") as string}
           moreLabel={assistantLabel}
           closeLabel={t("Fermer", "Close") as string}
-          panel={<Tabs label={t("Quel assistant utilisez-vous ?", "Which assistant do you use?") as string} value={assistant} onChange={(value) => setAssistant(value)}
+          panel={<Tabs label={t("Quel assistant utilises-tu ?", "Which assistant do you use?") as string} value={assistant} onChange={(value) => setAssistant(value)}
             tabs={(["claude", "chatgpt", "gemini"] as const).map((value) => ({ value, label: ASSISTANT_LABELS[value][lang === "en" ? 1 : 0], icon: <ClientMark client={value} size={20} /> }))}
             more={{ label: t("Autre", "Other") as string, icon: <ClientMark client="any" size={20} />, menuLabel: t("Autre assistant", "Another assistant") as string, closeLabel: t("Fermer", "Close") as string,
               options: [{ value: "copilot" as const, label: "Copilot", icon: <ClientMark client="copilot" size={20} /> },
@@ -220,7 +220,7 @@ const AgentsIndexPage = ({ view }: { view: AgentsView }) => {
 
         {/* Recipes (step 6): two tools of your stack, both plugged into this assistant; only with a stack. */}
         {view === "all" && shelfId === "all" && recipes.length > 0 && (
-          <CatalogSection id="agents-recipes-title" title={t("Avec deux de vos outils", "With two of your tools")}>
+          <CatalogSection id="agents-recipes-title" title={t("Avec deux de tes outils", "With two of your tools")}>
             <RecipeCards lang={lang} items={recipes} />
           </CatalogSection>
         )}

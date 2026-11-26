@@ -26,7 +26,7 @@ import { useAgentAssistant } from "@/hooks/useAgentAssistant";
 import { serverFoot } from "@/lib/agentReport";
 
 /*
- * A sheet of the agents section: /mcp/:slug (an official MCP server, « brancher Notion à votre assistant ») or
+ * A sheet of the agents section: /mcp/:slug (an official MCP server, « brancher Notion à ton assistant ») or
  * /skills/:slug (an official skill; the word « skill » is never translated). The sheet tells a story in chapters (S1 bis); « MCP » stays
  * in the SEO title.
  * The server sheet lists its skills and the tool's alternatives that also have a server; the skill sheet
@@ -135,7 +135,7 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
     <Page>
       <Breadcrumb includeSchema={false} items={seo!.trail.map((step) => ({ label: step.label, ...(step.path ? { href: `${prefix}${step.path}` } : {}) }))} />
       {server
-        ? <McpSheetView sheet={server} logo={host ? <Logo tool={host} size={40} /> : undefined} title={t(`Brancher ${hostName} à votre assistant`, `Plug ${hostName} into your assistant`) as string} toolName={hostName} lang={lang} pageUrl={url} reportHref={reportHref} related={related} />
+        ? <McpSheetView sheet={server} logo={host ? <Logo tool={host} size={40} /> : undefined} title={t(`Brancher ${hostName} à ton assistant`, `Plug ${hostName} into your assistant`) as string} toolName={hostName} lang={lang} pageUrl={url} reportHref={reportHref} related={related} />
         : <SkillSheetView skill={skill!} lang={lang} logo={host ? <Logo tool={host} size={40} /> : undefined} reportHref={reportHref} related={related}
           pack={(guides.packs as unknown as { path: string; bytes: number; members: { slug: string; license: string }[] }[] | undefined)?.find((p) => p.members.some((m) => m.slug === skill!.slug))}
           siblings={SKILLS.filter((k) => k.category === skill!.category && k.slug !== skill!.slug && k.advice).slice(0, 5)}

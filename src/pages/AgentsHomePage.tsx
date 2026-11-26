@@ -180,10 +180,10 @@ const AgentsHomePage = () => {
             { id: "mcp", label: t("Serveurs MCP", "MCP servers") as string, active: filter === "mcp", onClick: () => setFilter("mcp") },
             { id: "skills", label: "Skills", active: filter === "skills", onClick: () => setFilter("skills") },
             ...taskSections.map(({ task }) => ({ id: task.id, label: word(task), active: filter === task.id, onClick: () => setFilter(task.id) }))]}
-          panelTitle={t("Votre assistant", "Your assistant") as string}
+          panelTitle={t("Ton assistant", "Your assistant") as string}
           moreLabel={assistantLabel}
           closeLabel={t("Fermer", "Close") as string}
-          panel={<Tabs label={t("Quel assistant utilisez-vous ?", "Which assistant do you use?") as string} value={assistant} onChange={(value) => setAssistant(value)}
+          panel={<Tabs label={t("Quel assistant utilises-tu ?", "Which assistant do you use?") as string} value={assistant} onChange={(value) => setAssistant(value)}
             tabs={(["claude", "chatgpt", "gemini"] as const).map((value) => ({ value, label: ASSISTANT_LABELS[value][lang === "en" ? 1 : 0], icon: <ClientMark client={value} size={20} /> }))}
             more={{ label: t("Autre", "Other") as string, icon: <ClientMark client="any" size={20} />, menuLabel: t("Autre assistant", "Another assistant") as string, closeLabel: t("Fermer", "Close") as string,
               options: [{ value: "copilot" as const, label: "Copilot", icon: <ClientMark client="copilot" size={20} /> },
@@ -207,7 +207,7 @@ const AgentsHomePage = () => {
           <CatalogSection id="agents-skills-title" title="Skills" count={SKILLS.length} action={all ? seeAll("skills") : undefined}
             lead={intros.skills}>
             <AgentCards lang={lang} cards={(all ? homeSkills : [...SKILLS].sort((a, b) => Number(!!b.recommended) - Number(!!a.recommended))).map(refinedSkill)} link={link} variant="refined" />
-            {all && <AgentMore><Link {...buttonAttrs("secondary")} to={`${prefix}/skills/all`}>{t("Voir plus de skills →", "See more skills →")}</Link>{link("/skills/start", linkClass(), <>{t("Votre premier skill en 2 minutes", "Your first skill in 2 minutes")}<LinkArrow shown /></>)}</AgentMore>}
+            {all && <AgentMore><Link {...buttonAttrs("secondary")} to={`${prefix}/skills/all`}>{t("Voir plus de skills →", "See more skills →")}</Link>{link("/skills/start", linkClass(), <>{t("Ton premier skill en 2 minutes", "Your first skill in 2 minutes")}<LinkArrow shown /></>)}</AgentMore>}
           </CatalogSection>
         )}
 

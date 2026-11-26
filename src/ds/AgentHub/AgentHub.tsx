@@ -28,7 +28,7 @@ export interface RecipeItem {
 export function RecipeCards({ items, lang }: { items: RecipeItem[]; lang: Lang }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   return (
-    <ul className={styles.recipes} aria-label={t("Avec deux de vos outils", "With two of your tools")}>
+    <ul className={styles.recipes} aria-label={t("Avec deux de tes outils", "With two of your tools")}>
       {items.map((item) => (
         <li key={item.id} className={styles.recipe} data-recipe={item.id}>
           <span className={styles.recipeLogos} aria-hidden="true">{item.sides.map((side) => <span key={side.name} className={styles.logo}>{side.logo}</span>)}</span>
@@ -67,14 +67,14 @@ type StatusKind = "one_click" | "configure" | "elsewhere";
  * the line holds in the narrowest row. For a skill, where it works.
  */
 export function AgentRowNote({ summary, status, assistant = "Claude", gravest, meta, lang }: { summary?: string; status?: StatusKind;
-  /** The assistant the status speaks for, by name; null for « Autre » (« votre assistant »). */
+  /** The assistant the status speaks for, by name; null for « Autre » (« ton assistant »). */
   assistant?: string | null;
   gravest?: AgentCapabilityKind;
   /** A skill's one fact instead of the status (« Sans installation », « Dans Claude Code, Cursor »). */
   meta?: CardFact; lang: Lang }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const grave = gravest && GRAVE.includes(gravest) ? gravest : undefined;
-  const who = assistant ?? t("votre assistant", "your assistant");
+  const who = assistant ?? t("ton assistant", "your assistant");
   const statusText = status && { one_click: t(`En un clic avec ${who}`, `One click with ${who}`), configure: t(`À configurer pour ${who}`, `To set up for ${who}`), elsewhere: t(`Non documenté pour ${who}`, `Not documented for ${who}`) }[status];
   const pieces = [
     statusText && <span key="status" className={styles.rowFact} data-status={status}>{statusText}</span>,

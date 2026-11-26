@@ -56,7 +56,7 @@ describe("technical sheet and sources", () => {
       const tools = sheet.tools ?? [];
       expect(toolTopics(tools).reduce((n, topic) => n + topic.tools.length, 0)).toBe(tools.length);
     }
-    expect(toolsSummary(notion.tools!, "fr")).toBe("70 actions\u00a0: 4 suppriment des données, 2 envoient en votre nom, 26 modifient, 38 en lecture seule");
+    expect(toolsSummary(notion.tools!, "fr")).toBe("70 actions\u00a0: 4 suppriment des données, 2 envoient en ton nom, 26 modifient, 38 en lecture seule");
   });
 
   it("merges near-duplicate sources and labels them shortly", () => {
@@ -67,7 +67,7 @@ describe("technical sheet and sources", () => {
 
   it("writes the whole sheet as Markdown with its address", () => {
     const md = sheetMarkdown(notion, { toolName: "Notion", url: "https://tooltrim.com/fr/mcp/notion-mcp", lang: "fr" });
-    expect(md).toContain("# Brancher Notion à votre assistant IA");
+    expect(md).toContain("# Brancher Notion à ton assistant IA");
     expect(md).toContain("https://tooltrim.com/fr/mcp/notion-mcp");
     expect(md).toContain("## Sources");
   });
@@ -77,8 +77,8 @@ describe("the sheet's hook (step 1, 17/11)", () => {
   const sheet = (slug: string) => servers.find((s) => s.slug === slug)!;
   it("says what it can do, the plan and the easiest way in, from the data only", () => {
     // Every sentence has its subject and its verb, every verb its object (proofreading, 19/11).
-    expect(hookSentence(notion, "Notion", "fr")).toBe("Dans Notion, votre assistant peut lire, modifier et supprimer vos données. Côté forfait : fonctionne sur tous les forfaits Notion. Le branchement se fait en un clic depuis Claude, ChatGPT ou Gemini.");
-    expect(hookSentence(sheet("google-analytics-mcp"), "Google Analytics", "fr")).toMatch(/^Dans Google Analytics, votre assistant peut lire vos données, sans rien y modifier\..* Le serveur tourne sur votre ordinateur\.$/);
-    expect(hookSentence(sheet("stripe-mcp"), "Stripe", "fr")).toBe("Dans Stripe, votre assistant peut lire et modifier vos données et engager des paiements. Le branchement se fait en un clic depuis Claude ou ChatGPT.");
+    expect(hookSentence(notion, "Notion", "fr")).toBe("Dans Notion, ton assistant peut lire, modifier et supprimer tes données. Côté forfait : fonctionne sur tous les forfaits Notion. Le branchement se fait en un clic depuis Claude, ChatGPT ou Gemini.");
+    expect(hookSentence(sheet("google-analytics-mcp"), "Google Analytics", "fr")).toMatch(/^Dans Google Analytics, ton assistant peut lire tes données, sans rien y modifier\..* Le serveur tourne sur ton ordinateur\.$/);
+    expect(hookSentence(sheet("stripe-mcp"), "Stripe", "fr")).toBe("Dans Stripe, ton assistant peut lire et modifier tes données et engager des paiements. Le branchement se fait en un clic depuis Claude ou ChatGPT.");
   });
 });

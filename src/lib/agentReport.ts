@@ -61,8 +61,8 @@ export const isPlugged = (row: ReportRow) => row.status === "one_click" || row.s
 const CONSEQUENCE_VERB: Record<AgentCapabilityKind, [string, string, string, string]> = {
   pay: ["peut engager un paiement", "peuvent engager un paiement", "can make a payment", "can make a payment"],
   delete: ["peut supprimer des données", "peuvent supprimer des données", "can delete data", "can delete data"],
-  send: ["peut envoyer en votre nom", "peuvent envoyer en votre nom", "can send in your name", "can send in your name"],
-  write: ["peut modifier vos données", "peuvent modifier vos données", "can edit your data", "can edit your data"],
+  send: ["peut envoyer en ton nom", "peuvent envoyer en ton nom", "can send in your name", "can send in your name"],
+  write: ["peut modifier tes données", "peuvent modifier tes données", "can edit your data", "can edit your data"],
   read: ["est en lecture seule", "sont en lecture seule", "is read only", "are read only"],
 };
 
@@ -72,8 +72,8 @@ export type NameOf = (slug: string) => string;
 const and = (words: string[], en: boolean) => (words.length < 2 ? words.join("") : `${words.slice(0, -1).join(", ")} ${en ? "and" : "et"} ${words[words.length - 1]}`);
 
 /**
- * The report's first clause, in plain words (step 8d, 18/11/2026; Michael on « Aucun de vos outils n'est encore
- * vérifié »: « je ne comprends pas »): « 1 de vos 2 outils se branche à Claude, en un clic ; nous n'avons pas encore
+ * The report's first clause, in plain words (step 8d, 18/11/2026; Michael on « Aucun de tes outils n'est encore
+ * vérifié »: « je ne comprends pas »): « 1 de tes 2 outils se branche à Claude, en un clic ; nous n'avons pas encore
  * regardé Asana ». Every tool counts; the ones ToolTrim has not looked at yet are named (one or two) or counted.
  * With none looked at: « Nous n'avons pas encore vérifié si Google Sheets et Asana se branchent à Claude ».
  */
@@ -83,19 +83,19 @@ function firstClause(rows: ReportRow[], assistant: HubAssistant, lang: Lang, nam
   const waiting = rows.filter((row) => row.status === "unchecked");
   const checked = rows.filter((row) => row.status !== "unchecked");
   const name = assistant === "other" ? null : ASSISTANT_NAMES[assistant];
-  const to = name ? (en ? name : `à ${name}`) : en ? "your assistant" : "à votre assistant";
+  const to = name ? (en ? name : `à ${name}`) : en ? "your assistant" : "à ton assistant";
   const named = (list: ReportRow[]) => (nameOf && list.length <= 2 ? and(list.map((row) => nameOf(row.slug)), en) : null);
   if (!checked.length) {
-    const who = named(waiting) ?? (en ? (total === 1 ? "your tool" : `your ${total} tools`) : total === 1 ? "votre outil" : `vos ${total} outils`);
+    const who = named(waiting) ?? (en ? (total === 1 ? "your tool" : `your ${total} tools`) : total === 1 ? "ton outil" : `tes ${total} outils`);
     return en ? `We have not checked yet whether ${who} plug${total === 1 ? "s" : ""} into ${to}` : `Nous n'avons pas encore vérifié si ${who} se branche${total === 1 ? "" : "nt"} ${to}`;
   }
   const plugged = checked.filter(isPlugged);
   const n = plugged.length;
   const oneClick = checked.filter((row) => row.status === "one_click").length;
-  const of = en ? (total === 1 ? "your tool" : `of your ${total} tools`) : total === 1 ? "votre outil" : `de vos ${total} outils`;
+  const of = en ? (total === 1 ? "your tool" : `of your ${total} tools`) : total === 1 ? "ton outil" : `de tes ${total} outils`;
   let first = !n
-    ? (en ? `${total === 1 ? "Your tool does not plug" : `None of your ${total} tools plugs`} into ${to} yet` : total === 1 ? `Votre outil ne se branche pas encore ${to}` : `Aucun de vos ${total} outils ne se branche encore ${to}`)
-    : en ? `${total === 1 ? "Your tool plugs" : `${n} ${of} plug${n === 1 ? "s" : ""}`} into ${to}` : `${total === 1 ? "Votre outil se branche" : `${n} ${of} se branche${n === 1 ? "" : "nt"}`} ${to}`;
+    ? (en ? `${total === 1 ? "Your tool does not plug" : `None of your ${total} tools plugs`} into ${to} yet` : total === 1 ? `Ton outil ne se branche pas encore ${to}` : `Aucun de tes ${total} outils ne se branche encore ${to}`)
+    : en ? `${total === 1 ? "Your tool plugs" : `${n} ${of} plug${n === 1 ? "s" : ""}`} into ${to}` : `${total === 1 ? "Ton outil se branche" : `${n} ${of} se branche${n === 1 ? "" : "nt"}`} ${to}`;
   if (detail && n) {
     if (oneClick === n) first += en ? (n === 1 ? ", in one click" : ", all in one click") : n === 1 ? ", en un clic" : ", tous en un clic";
     else if (oneClick > 0) first += en ? `, ${oneClick} of them in one click` : `, dont ${oneClick} en un clic`;
@@ -112,7 +112,7 @@ const tie = (text: string) => typo(text).replace(/(\d) /g, "$1\u00a0");
 
 /**
  * The report in one sentence, from the rows only:
- * « 4 de vos 9 outils se branchent à Claude, dont 3 en un clic ; nous n'avons pas encore regardé Trello. 1 peut engager
+ * « 4 de tes 9 outils se branchent à Claude, dont 3 en un clic ; nous n'avons pas encore regardé Trello. 1 peut engager
  * un paiement. »
  */
 export function reportVerdict(rows: ReportRow[], assistant: HubAssistant, lang: Lang, nameOf?: NameOf): string {
@@ -142,7 +142,7 @@ export function serverFoot(server: { setup?: McpSheet["setup"]; kinds: AgentCapa
   const documented = server.setup?.some((way) => way.assistant === assistant) ?? false;
   const status: CardFact = oneClick ? { kind: "one_click", text: en ? `One click with ${name}` : `En un clic avec ${name}` }
     : documented ? { kind: "configure", text: en ? "To set up" : "À configurer" }
-    : { kind: "elsewhere", text: name ? (en ? `Not documented for ${name}` : `Non documenté pour ${name}`) : (en ? "Not documented for your assistant" : "Non documenté pour votre assistant") };
+    : { kind: "elsewhere", text: name ? (en ? `Not documented for ${name}` : `Non documenté pour ${name}`) : (en ? "Not documented for your assistant" : "Non documenté pour ton assistant") };
   const gravest = GRAVITY.find((kind) => server.kinds.includes(kind));
   return [status, ...(gravest ? [{ kind: gravest, text: say(lang, CONSEQUENCE[gravest]) }] : [])];
 }
@@ -166,11 +166,11 @@ export function recipesFor(slugs: string[], assistant: HubAssistant, limit = 3):
 
 const EXTRA_VERB: Record<Exclude<AgentCapabilityKind, "read">, [string, string]> = {
   pay: ["engager un paiement", "make a payment"], delete: ["supprimer des données", "delete data"],
-  send: ["envoyer en votre nom", "send in your name"], write: ["modifier vos données", "edit your data"],
+  send: ["envoyer en ton nom", "send in your name"], write: ["modifier tes données", "edit your data"],
 };
 
 /**
- * The comparison line « Avec votre assistant » (step 7, 18/11/2026): for each tool, its status for the assistant and
+ * The comparison line « Avec ton assistant » (step 7, 18/11/2026): for each tool, its status for the assistant and
  * its gravest consequence; one sentence on the difference when there is one. Null when either tool has no data (not
  * checked): no line rather than a guess.
  */
@@ -181,7 +181,7 @@ export function compareAssistant(a: { slug: string; name: string }, b: { slug: s
   const cell = (row: ReportRow) => row.card
     ? serverFoot(row.card, assistant, lang).map((fact) => fact.text).join(" · ")
     : en ? "No official connection" : "Pas de branchement officiel";
-  const name = assistant === "other" ? (en ? "your assistant" : "votre assistant") : ASSISTANT_NAMES[assistant];
+  const name = assistant === "other" ? (en ? "your assistant" : "ton assistant") : ASSISTANT_NAMES[assistant];
   const [pa, pb] = rows.map(isPlugged);
   let takeaway: string | undefined;
   if (pa !== pb) {
@@ -204,7 +204,7 @@ export function compareAssistant(a: { slug: string; name: string }, b: { slug: s
 }
 
 /**
- * The hub's line on your stack (step 8; plain words, step 8d): the report's first clause alone, « 1 de vos 2 outils se
+ * The hub's line on your stack (step 8; plain words, step 8d): the report's first clause alone, « 1 de tes 2 outils se
  * branche à Claude ; nous n'avons pas encore regardé Asana ».
  */
 export function stackHeadline(rows: ReportRow[], assistant: HubAssistant, lang: Lang, nameOf?: NameOf): string {

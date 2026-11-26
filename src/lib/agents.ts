@@ -230,9 +230,9 @@ export const KIND_WORDS: Record<AgentCapabilityKind, readonly [string, string]> 
 /** Riskiest first: what a freelancer checks before connecting. */
 export const RISK_ORDER: AgentCapabilityKind[] = ["pay", "delete", "send", "write", "read"];
 
-// Surface words without jargon (S1 bis): « en ligne », « connexion à votre compte », never « distant » or « OAuth ».
-export const TRANSPORT_WORDS = { remote: ["En ligne", "Online"], local: ["Sur votre ordinateur", "On your computer"] } as const;
-export const AUTH_WORDS = { oauth: ["Connexion à votre compte", "Sign in to your account"], key: ["Clé d'accès", "Access key"], none: ["Aucune", "None"] } as const;
+// Surface words without jargon (S1 bis): « en ligne », « connexion à ton compte », never « distant » or « OAuth ».
+export const TRANSPORT_WORDS = { remote: ["En ligne", "Online"], local: ["Sur ton ordinateur", "On your computer"] } as const;
+export const AUTH_WORDS = { oauth: ["Connexion à ton compte", "Sign in to your account"], key: ["Clé d'accès", "Access key"], none: ["Aucune", "None"] } as const;
 export const PLAN_WORDS = {
   all: ["Tous les forfaits", "Every plan"], paid: ["Forfaits payants", "Paid plans"],
   specific: ["Certains forfaits", "Some plans"], unknown: ["Forfait non précisé", "Plan not stated"],
@@ -279,20 +279,20 @@ export function plugSteps(sheet: Pick<McpSheet, "setup" | "auth">, assistant: As
   const way = sheet.setup?.find((w) => w.assistant === assistant);
   if (!way) return [];
   const t = (fr: string, en: string) => (lang === "en" ? en : fr);
-  const who = assistant === "other" ? t("votre assistant", "your assistant") : ASSISTANT_NAMES[assistant];
+  const who = assistant === "other" ? t("ton assistant", "your assistant") : ASSISTANT_NAMES[assistant];
   const first = {
-    connector: t(`Dans ${who}, ouvrez la liste des connecteurs et choisissez ${toolName}.`, `In ${who}, open the list of connectors and pick ${toolName}.`),
-    plugin: t(`Dans ${who}, ajoutez l'application ${toolName} depuis la liste des applications.`, `In ${who}, add the ${toolName} app from the list of apps.`),
-    url: t(`Copiez l'adresse du serveur, en fin de fiche, et ajoutez-la à ${who} comme connecteur personnalisé.`, `Copy the server address, at the end of this page, and add it to ${who} as a custom connector.`),
-    local: t(`Installez le serveur sur votre ordinateur avec les instructions de fin de fiche, puis déclarez-le dans ${who}.`, `Install the server on your computer with the instructions at the end of this page, then declare it in ${who}.`),
+    connector: t(`Dans ${who}, ouvre la liste des connecteurs et choisis ${toolName}.`, `In ${who}, open the list of connectors and pick ${toolName}.`),
+    plugin: t(`Dans ${who}, ajoute l'application ${toolName} depuis la liste des applications.`, `In ${who}, add the ${toolName} app from the list of apps.`),
+    url: t(`Copie l'adresse du serveur, en fin de fiche, et ajoute-la à ${who} comme connecteur personnalisé.`, `Copy the server address, at the end of this page, and add it to ${who} as a custom connector.`),
+    local: t(`Installe le serveur sur ton ordinateur avec les instructions de fin de fiche, puis déclare-le dans ${who}.`, `Install the server on your computer with the instructions at the end of this page, then declare it in ${who}.`),
   }[way.how];
   const auth = sheet.auth ?? [];
   const second = auth.includes("oauth")
-    ? t(`Connectez-vous à votre compte ${toolName} et lisez les accès demandés avant d'accepter.`, `Sign in to your ${toolName} account and read the access requested before accepting.`)
+    ? t(`Connecte-toi à ton compte ${toolName} et lis les accès demandés avant d'accepter.`, `Sign in to your ${toolName} account and read the access requested before accepting.`)
     : auth.includes("key")
-      ? t(`Créez une clé d'accès dans ${toolName} et collez-la quand ${who} la demande.`, `Create an access key in ${toolName} and paste it when ${who} asks for it.`)
-      : t(`Autorisez l'accès à votre compte ${toolName} quand ${who} le demande.`, `Allow access to your ${toolName} account when ${who} asks.`);
-  const third = t("Commencez par une demande qui ne fait que lire, puis élargissez.", "Start with a request that only reads, then widen.");
+      ? t(`Crée une clé d'accès dans ${toolName} et colle-la quand ${who} la demande.`, `Create an access key in ${toolName} and paste it when ${who} asks for it.`)
+      : t(`Autorise l'accès à ton compte ${toolName} quand ${who} le demande.`, `Allow access to your ${toolName} account when ${who} asks.`);
+  const third = t("Commence par une demande qui ne fait que lire, puis élargis.", "Start with a request that only reads, then widen.");
   return [first, second, third];
 }
 
@@ -304,9 +304,9 @@ export function riskSentence({ kinds, safeguards, status }: Guarded, lang: Lang)
   const t = (fr: string, en: string) => (lang === "en" ? en : fr);
   const asks = safeguards?.includes("human_confirmation");
   let said: string;
-  if (kinds.includes("pay")) said = asks ? t("Peut déplacer de l'argent, après votre confirmation.", "Can move money, after your confirmation.") : t("Peut payer en votre nom.", "Can pay in your name.");
-  else if (kinds.includes("send")) said = asks ? t("Peut publier ou envoyer en votre nom ; il demande confirmation avant certaines actions.", "Can publish or send in your name; it asks before some actions.") : t("Peut publier ou envoyer en votre nom, sans confirmation documentée.", "Can publish or send in your name, with no documented confirmation.");
-  else if (kinds.includes("delete")) said = t("Peut supprimer : commencez par des demandes qui ne font que lire.", "Can delete: start with requests that only read.");
+  if (kinds.includes("pay")) said = asks ? t("Peut déplacer de l'argent, après ta confirmation.", "Can move money, after your confirmation.") : t("Peut payer en ton nom.", "Can pay in your name.");
+  else if (kinds.includes("send")) said = asks ? t("Peut publier ou envoyer en ton nom ; il demande confirmation avant certaines actions.", "Can publish or send in your name; it asks before some actions.") : t("Peut publier ou envoyer en ton nom, sans confirmation documentée.", "Can publish or send in your name, with no documented confirmation.");
+  else if (kinds.includes("delete")) said = t("Peut supprimer : commence par des demandes qui ne font que lire.", "Can delete: start with requests that only read.");
   else if (kinds.includes("write")) said = t("Peut créer et modifier, pas supprimer.", "Can create and edit, not delete.");
   else if (kinds.includes("read")) said = t("Ne fait que lire : rien n'est modifié.", "Only reads: nothing is changed.");
   else said = t("Ce qu'il peut faire n'est pas détaillé par l'éditeur.", "What it can do is not detailed by the vendor.");
@@ -325,13 +325,13 @@ export const STACK_CALL_WORDS: Record<StackCall, readonly [string, string]> = {
   plug: ["À brancher", "Plug it in"], careful: ["Avec prudence", "With care"], not_yet: ["Pas encore", "Not yet"],
 };
 
-/** « Connexion à votre compte ou clé d'accès »: the sign-in ways in one phrase. */
+/** « Connexion à ton compte ou clé d'accès »: the sign-in ways in one phrase. */
 export const authWords = (auth: NonNullable<McpSheet["auth"]>, lang: Lang) =>
   auth.map((a, i) => { const word = say(lang, AUTH_WORDS[a]); return i ? word.charAt(0).toLowerCase() + word.slice(1) : word; }).join(lang === "en" ? " or " : " ou ");
 
 /**
  * A fact at a card's foot; the card draws the icon of its kind. A server card says how it plugs into your assistant
- * and the gravest thing it can do (step 4, 17/11: no technical words such as « En ligne » or « Votre compte »).
+ * and the gravest thing it can do (step 4, 17/11: no technical words such as « En ligne » or « Ton compte »).
  */
 export type CardFact = { kind: "one_click" | "configure" | "elsewhere" | AgentCapabilityKind | "install" | "ready" | "tool"; text: string };
 /** A card sentence fits two lines of the narrowest card, a media card in a row of four (step 8d); the research validator holds the same 50. */
@@ -356,8 +356,8 @@ export const byLine = (publisher: string, lang: Lang) => (lang === "en" ? `By ${
  */
 export const CONSEQUENCE: Record<AgentCapabilityKind, readonly [string, string]> = {
   read: ["Lecture seule", "Read only"],
-  write: ["Modifie vos données", "Edits your data"],
-  send: ["Envoie en votre nom", "Sends in your name"],
+  write: ["Modifie tes données", "Edits your data"],
+  send: ["Envoie en ton nom", "Sends in your name"],
   delete: ["Supprime des données", "Deletes data"],
   pay: ["Engage un paiement", "Makes a payment"],
 };
@@ -379,6 +379,6 @@ export function safetyLevel(analysis?: Pick<NonNullable<SkillSheet["analysis"]>,
 }
 export const SAFETY_WORDS: Record<SafetyLevel, { label: Pair; sentence: Pair }> = {
   safe: { label: { fr: "Sûr", en: "Safe" }, sentence: { fr: "Sûr : il ne lance aucun script et n'appelle pas internet.", en: "Safe: it runs no script and makes no internet call." } },
-  review: { label: { fr: "À relire", en: "Review" }, sentence: { fr: "À relire : il lance des scripts sur votre ordinateur pour fabriquer le fichier. C'est normal : relisez le résultat.", en: "Review: it runs scripts on your computer to build the file. That is normal: reread the result." } },
-  careful: { label: { fr: "Prudence", en: "Careful" }, sentence: { fr: "Prudence : il appelle internet, ou sa licence ou son origine n'est pas claire. Vérifiez avant de l'utiliser.", en: "Careful: it calls the internet, or its licence or origin is unclear. Check before using it." } },
+  review: { label: { fr: "À relire", en: "Review" }, sentence: { fr: "À relire : il lance des scripts sur ton ordinateur pour fabriquer le fichier. C'est normal : relis le résultat.", en: "Review: it runs scripts on your computer to build the file. That is normal: reread the result." } },
+  careful: { label: { fr: "Prudence", en: "Careful" }, sentence: { fr: "Prudence : il appelle internet, ou sa licence ou son origine n'est pas claire. Vérifie avant de l'utiliser.", en: "Careful: it calls the internet, or its licence or origin is unclear. Check before using it." } },
 };

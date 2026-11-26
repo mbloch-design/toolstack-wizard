@@ -13,9 +13,9 @@ export type AgentAlternative = { slug: string; name: string; logo: ReactNode };
 
 /*
  * The card on a tool page (step 2, 17/11/2026; made a card and moved up, step 8b, 18/11: « revoir le design de la box,
- * elle doit être plus haut dans la page »). Right after what the tool is for, as a fact of the decision: « Avec votre
+ * elle doit être plus haut dans la page »). Right after what the tool is for, as a fact of the decision: « Avec ton
  * assistant », the marks of the assistants it plugs into in one click, the verdict at 21 (your assistant named first),
- * one request to copy, then « Brancher Notion à votre assistant » as the system's secondary button (never a blue one
+ * one request to copy, then « Brancher Notion à ton assistant » as the system's secondary button (never a blue one
  * on a tool page). « none »: the same card, short — the sentence and the tools of its kind that plug in. Not checked:
  * the page renders nothing at all.
  */
@@ -41,7 +41,7 @@ export default function AgentAccess({ access, lang, toolName, advice, assistant,
   const toolLink = renderToolLink ?? ((slug: string, className: string, content: ReactNode) => <a className={className} href={`/${lang}/tool/${slug}`}>{content}</a>);
   const linked = access.servers.filter((server) => server.mcpSlug);
   const example = advice?.examples?.[0];
-  const eyebrow = <p className={styles.eyebrow}>{t("Avec votre assistant", "With your assistant")}</p>;
+  const eyebrow = <p className={styles.eyebrow}>{t("Avec ton assistant", "With your assistant")}</p>;
 
   if (access.mcp === "none") {
     return (
@@ -64,7 +64,7 @@ export default function AgentAccess({ access, lang, toolName, advice, assistant,
   const actions = linked.length > 0 && (
     <div className={styles.actions}>
       {linked.map((server) => <span key={server.mcpSlug}>{sheetLink(server.mcpSlug!, { ...buttonAttrs("secondary") }, <>
-        {linked.length > 1 ? t(`Brancher ${toolName} : ${server.name}`, `Plug in ${toolName}: ${server.name}`) : t(`Brancher ${toolName} à votre assistant`, `Plug ${toolName} into your assistant`)}
+        {linked.length > 1 ? t(`Brancher ${toolName} : ${server.name}`, `Plug in ${toolName}: ${server.name}`) : t(`Brancher ${toolName} à ton assistant`, `Plug ${toolName} into your assistant`)}
       </>)}</span>)}
     </div>
   );

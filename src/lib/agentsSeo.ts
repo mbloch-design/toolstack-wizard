@@ -45,7 +45,7 @@ const INDEX_TITLES: Record<AgentsView, (n: number) => Pair> = {
 };
 const INDEX_DESCRIPTIONS: Record<AgentsView, (n: number) => Pair> = {
   all: () => ({
-    fr: "Ce que l'IA peut faire pour un freelance, avec ses outils : serveurs MCP pour brancher vos outils, skills pour lui apprendre vos tâches, lus avant d'être recommandés.",
+    fr: "Ce que l'IA peut faire pour un freelance : serveurs MCP pour brancher tes outils, skills pour lui apprendre tes tâches, lus avant d'être recommandés.",
     en: "What AI can do for a freelancer, with their tools: MCP servers to plug in your tools, skills to teach it your tasks, read before they are recommended.",
   }),
   mcp: (n) => ({
@@ -53,8 +53,8 @@ const INDEX_DESCRIPTIONS: Record<AgentsView, (n: number) => Pair> = {
     en: `${n} official MCP servers compared: read, write, delete, pay, required plan and supported assistants, each checked against the vendor's own docs.`,
   }),
   skills: () => ({
-    fr: "Des skills pour que votre IA fasse mieux vos devis, comptes rendus et présentations : chaque skill est analysé avant d'être mis en avant.",
-    en: "Skills so your AI does your quotes, reports and decks better: each skill is analysed before it is shown.",
+    fr: "Des skills pour que ton IA fasse mieux tes devis, comptes rendus et présentations : chaque skill est analysé et reçoit un niveau de sécurité.",
+    en: "Skills so your AI does your quotes, reports and decks better: each skill is analysed and given a security level before it is shown.",
   }),
   "skills-all": (n) => ({
     fr: `${n} skills officiels publiés par les éditeurs : des modes d'emploi que Claude Code, Cursor ou Codex suivent pour mieux travailler dans leur outil.`,
@@ -117,10 +117,10 @@ export function agentsIndexSeo(view: AgentsView, lang: Lang, data: IndexData): A
 const ASSISTANT_ORDER = ["chatgpt", "claude", "gemini", "copilot"] as const;
 const ASSISTANT_NAMES: Record<(typeof ASSISTANT_ORDER)[number], string> = { chatgpt: "ChatGPT", claude: "Claude", gemini: "Gemini", copilot: "Copilot" };
 
-/** « ChatGPT ou Claude »: the first two assistants the sheet can serve directly; « votre assistant IA » when none. */
+/** « ChatGPT ou Claude »: the first two assistants the sheet can serve directly; « ton assistant IA » when none. */
 export function assistantsPhrase(sheet: Pick<McpSheet, "setup">, lang: Lang) {
   const served = ASSISTANT_ORDER.filter((a) => (sheet.setup ?? []).some((w) => w.assistant === a)).slice(0, 2).map((a) => ASSISTANT_NAMES[a]);
-  if (!served.length) return two(lang, "votre assistant IA", "your AI assistant");
+  if (!served.length) return two(lang, "ton assistant IA", "your AI assistant");
   return served.join(two(lang, " ou ", " or "));
 }
 
@@ -148,14 +148,14 @@ export function serverSeo(sheet: ServerInput, lang: Lang, hasSibling: boolean): 
   const advice = sheet.advice;
   const sentence = (text: string) => (/[.!?…»”]$/.test(text.trim()) ? text.trim() : `${text.trim()}.`);
   if (advice) {
-    faq.push({ q: two(lang, `Faut-il brancher ${tool} à votre assistant IA ?`, `Should you plug ${tool} into your AI assistant?`), a: pick(lang, advice.verdict) });
+    faq.push({ q: two(lang, `Faut-il brancher ${tool} à ton assistant IA ?`, `Should you plug ${tool} into your AI assistant?`), a: pick(lang, advice.verdict) });
     if (advice.situations.length) faq.push({
-      q: two(lang, `À quoi ${tool} sert-il au quotidien dans votre assistant ?`, `What does ${tool} do for you day to day in your assistant?`),
-      a: advice.situations.map((s) => `${sentence(pick(lang, s.title))} ${sentence(pick(lang, s.gain))} ${two(lang, `Demandez : « ${pick(lang, s.ask)} »`, `Ask: “${pick(lang, s.ask)}”`)}`).join(" "),
+      q: two(lang, `À quoi ${tool} sert-il au quotidien dans ton assistant ?`, `What does ${tool} do for you day to day in your assistant?`),
+      a: advice.situations.map((s) => `${sentence(pick(lang, s.title))} ${sentence(pick(lang, s.gain))} ${two(lang, `Demande : « ${pick(lang, s.ask)} »`, `Ask: “${pick(lang, s.ask)}”`)}`).join(" "),
     });
   }
   if (sheet.capabilities?.length) faq.push({
-    q: two(lang, `Que peut faire votre assistant dans ${tool} ?`, `What can your assistant do in ${tool}?`),
+    q: two(lang, `Que peut faire ton assistant dans ${tool} ?`, `What can your assistant do in ${tool}?`),
     a: `${sheet.capabilities.map((c, i) => (i ? pick(lang, c).charAt(0).toLowerCase() + pick(lang, c).slice(1) : pick(lang, c))).join(two(lang, " ; ", "; "))}.`,
   });
   const plan = sheet.plan_words ? [sheet.plan_words.common, sheet.plan_words.advanced].filter(Boolean).map((p) => pick(lang, p as Pair)).join(" ") : sheet.plan_note ? pick(lang, sheet.plan_note) : "";
@@ -166,11 +166,11 @@ export function serverSeo(sheet: ServerInput, lang: Lang, hasSibling: boolean): 
   });
 
   if (advice?.tips.length) faq.push({
-    q: two(lang, `Quels conseils pour bien utiliser ${tool} avec votre assistant ?`, `What tips help you use ${tool} with your assistant?`),
+    q: two(lang, `Quels conseils pour bien utiliser ${tool} avec ton assistant ?`, `What tips help you use ${tool} with your assistant?`),
     a: advice.tips.map((t) => `${sentence(pick(lang, t.title))} ${sentence(pick(lang, t))}`).join(" "),
   });
   if (advice?.pitfalls.length) faq.push({
-    q: two(lang, `Quels pièges éviter avec ${tool} dans votre assistant ?`, `Which pitfalls should you avoid with ${tool} in your assistant?`),
+    q: two(lang, `Quels pièges éviter avec ${tool} dans ton assistant ?`, `Which pitfalls should you avoid with ${tool} in your assistant?`),
     a: advice.pitfalls.map((p) => [sentence(pick(lang, p.title)), sentence(pick(lang, p)), p.workaround ? sentence(pick(lang, p.workaround)) : ""].filter(Boolean).join(" ")).join(" "),
   });
 
@@ -212,7 +212,7 @@ export function skillSeo(skill: SkillInput, lang: Lang): AgentsSeo {
     const lead = two(lang, `Skill officiel ${deName(skill.publisher)} : `, `Official ${skill.publisher} skill: `);
     const summary = pick(lang, skill.summary);
     description = clip(`${lead}${summary.charAt(0).toLowerCase()}${summary.slice(1)}`, 155);
-    if (description.length < 120) description = clip(`${description} ${two(lang, "Installation, assistants compatibles et sources.", "How to add it, supported assistants and sources.")}`, 155);
+    if (description.length < 120) description = clip(`${description} ${two(lang, "Installation, assistants compatibles, niveau de sécurité et sources.", "How to add it, supported assistants, security level and sources.")}`, 155);
   }
   const url = `${AGENTS_SEO_BASE}/${lang}/skills/${skill.slug}`;
   const trail = agentsTrail(lang, "skills", name);
@@ -223,7 +223,7 @@ export function skillSeo(skill: SkillInput, lang: Lang): AgentsSeo {
 /** « Les skills, en clair » (/skills/start): what a skill is, how to add one, where to start. */
 export function skillStartSeo(lang: Lang): AgentsSeo {
   const title = fitBrandedTitle(two(lang, "Les skills, en clair : c'est quoi, comment en ajouter un", "Skills, plainly: what they are, how to add one"));
-  const description = two(lang, "Un skill est une fiche de consignes que votre assistant IA relit avant de travailler. Comment en ajouter un à Claude, ChatGPT ou à un outil de code.", "A skill is a sheet of instructions your AI assistant rereads before it works. How to add one to Claude, ChatGPT or a coding tool.");
+  const description = two(lang, "Un skill est une fiche de consignes que ton assistant IA relit avant de travailler. Comment en ajouter un à Claude, ChatGPT ou à un outil de code.", "A skill is a sheet of instructions your AI assistant rereads before it works. How to add one to Claude, ChatGPT or a coding tool.");
   const url = `${AGENTS_SEO_BASE}/${lang}/skills/start`;
   const trail = agentsTrail(lang, "skills", two(lang, "En clair", "Plainly"));
   return { title, description, url, jsonLd: { "@context": "https://schema.org", "@graph": [breadcrumbLd(lang, trail, url)] }, trail };
@@ -232,7 +232,7 @@ export function skillStartSeo(lang: Lang): AgentsSeo {
 /** The guides' pages (R4, 26/11/2026): a need (« Documents et livrables ») and a vendor's guide, trail hub > skills > page. */
 export function skillGuideSeo(kind: "need" | "vendor" | "kit", guide: { id: string; title: Pair; lead?: Pair; tagline?: Pair; publisher?: string }, lang: Lang): AgentsSeo {
   const name = pick(lang, guide.title);
-  const title = firstFit([name, kind === "need" ? two(lang, "Skills pour vos livrables", "Skills for your deliverables") : kind === "kit" ? two(lang, `Skills pour ${name}`, `Skills for ${name}`) : name]);
+  const title = firstFit([name, kind === "need" ? two(lang, "Skills pour tes livrables", "Skills for your deliverables") : kind === "kit" ? two(lang, `Skills pour ${name}`, `Skills for ${name}`) : name]);
   const description = clip(pick(lang, (kind === "vendor" ? guide.tagline : guide.lead) as Pair), 155);
   const url = `${AGENTS_SEO_BASE}/${lang}/skills/${kind === "need" ? "needs" : kind === "kit" ? "kits" : "vendors"}/${guide.id}`;
   const trail = agentsTrail(lang, "skills", name);

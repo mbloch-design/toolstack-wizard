@@ -9,7 +9,7 @@ const ASSISTANTS: HubAssistant[] = ["claude", "chatgpt", "gemini", "copilot", "o
 
 describe("the hub's report (step 4)", () => {
   it("says the stack in one sentence for Claude", () => {
-    expect(reportVerdict(reportRows(STACK, "claude"), "claude", "fr")).toBe("4 de vos 9 outils se branchent à Claude, dont 3 en un clic ; nous n'avons pas encore regardé 1 autre outil. 1 peut engager un paiement.");
+    expect(reportVerdict(reportRows(STACK, "claude"), "claude", "fr")).toBe("4 de tes 9 outils se branchent à Claude, dont 3 en un clic ; nous n'avons pas encore regardé 1 autre outil. 1 peut engager un paiement.");
     expect(reportVerdict(reportRows(STACK, "claude"), "claude", "en")).toBe("4 of your 9 tools plug into Claude, 3 of them in one click; we have not looked at 1 other tool yet. 1 can make a payment.");
     // With the tools' names, the one not looked at yet is named (one or two of them).
     expect(reportVerdict(reportRows(STACK, "claude"), "claude", "fr", (slug) => (slug === "trello" ? "Trello" : slug))).toContain("nous n'avons pas encore regardé Trello.");
@@ -20,8 +20,8 @@ describe("the hub's report (step 4)", () => {
       const rows = reportRows(STACK, assistant);
       const sentence = reportVerdict(rows, assistant, "fr");
       const plugged = rows.filter(isPlugged);
-      if (plugged.length) expect(sentence).toMatch(new RegExp(`^${plugged.length} de vos ${rows.length} outils`));
-      else expect(sentence).toMatch(/^Aucun de vos/);
+      if (plugged.length) expect(sentence).toMatch(new RegExp(`^${plugged.length} de tes ${rows.length} outils`));
+      else expect(sentence).toMatch(/^Aucun de tes/);
       const oneClick = rows.filter((row) => row.status === "one_click").length;
       if (oneClick && oneClick < plugged.length) expect(sentence).toContain(`dont ${oneClick} en un clic`);
       const gravest = GRAVITY.find((kind) => plugged.some((row) => row.gravest === kind));
@@ -55,19 +55,19 @@ describe("the hub's report (step 4)", () => {
   const NAMES: Record<string, string> = { notion: "Notion", trello: "Trello", asana: "Asana", "google-sheets": "Google Sheets", hotjar: "Hotjar" };
   const nameOf = (slug: string) => NAMES[slug] ?? slug;
   it("names the tools it has not looked at yet", () => {
-    expect(reportVerdict(reportRows(["notion", "trello", "asana"], "claude"), "claude", "fr", nameOf)).toBe("1 de vos 3 outils se branche à Claude, en un clic ; nous n'avons pas encore regardé Trello et Asana. 1 peut supprimer des données.");
+    expect(reportVerdict(reportRows(["notion", "trello", "asana"], "claude"), "claude", "fr", nameOf)).toBe("1 de tes 3 outils se branche à Claude, en un clic ; nous n'avons pas encore regardé Trello et Asana. 1 peut supprimer des données.");
     expect(reportVerdict(reportRows(["google-sheets", "asana"], "claude"), "claude", "fr", nameOf)).toBe("Nous n'avons pas encore vérifié si Google Sheets et Asana se branchent à Claude.");
-    expect(reportVerdict(reportRows(["google-sheets", "asana", "trello"], "claude"), "claude", "fr", nameOf)).toBe("Nous n'avons pas encore vérifié si vos 3 outils se branchent à Claude.");
+    expect(reportVerdict(reportRows(["google-sheets", "asana", "trello"], "claude"), "claude", "fr", nameOf)).toBe("Nous n'avons pas encore vérifié si tes 3 outils se branchent à Claude.");
     expect(hasVerdict(reportRows(["google-sheets", "asana"], "claude"))).toBe(false);
     expect(hasVerdict(reportRows(["notion", "asana"], "claude"))).toBe(true);
   });
 
   it("says when nothing plugs in", () => {
-    expect(reportVerdict(reportRows(["hotjar", "trello"], "claude"), "claude", "fr", nameOf)).toBe("Aucun de vos 2 outils ne se branche encore à Claude ; nous n'avons pas encore regardé Trello.");
+    expect(reportVerdict(reportRows(["hotjar", "trello"], "claude"), "claude", "fr", nameOf)).toBe("Aucun de tes 2 outils ne se branche encore à Claude ; nous n'avons pas encore regardé Trello.");
   });
 
   it("gives the hub's line without the details", () => {
-    expect(stackHeadline(reportRows(["notion", "asana"], "claude"), "claude", "fr", nameOf).replace(/\u00a0/g, " ")).toBe("1 de vos 2 outils se branche à Claude ; nous n'avons pas encore regardé Asana");
+    expect(stackHeadline(reportRows(["notion", "asana"], "claude"), "claude", "fr", nameOf).replace(/\u00a0/g, " ")).toBe("1 de tes 2 outils se branche à Claude ; nous n'avons pas encore regardé Asana");
   });
 });
 
@@ -87,7 +87,7 @@ describe("recipes between two tools (step 6)", () => {
   });
 });
 
-describe("the comparison line « Avec votre assistant » (step 7)", () => {
+describe("the comparison line « Avec ton assistant » (step 7)", () => {
   it("says each side and the difference, in the consequence vocabulary", async () => {
     const { compareAssistant } = await import("./agentReport");
     const notion = { slug: "notion", name: "Notion" }, clickup = { slug: "clickup", name: "ClickUp" };
