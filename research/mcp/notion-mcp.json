@@ -642,7 +642,8 @@
     "Pi"
   ],
   "skills": [
-    "notion-skills"
+    "notion-skills",
+    "notion-knowledge-capture"
   ],
   "claude_directory": {
     "url": "https://claude.ai/directory/notion",

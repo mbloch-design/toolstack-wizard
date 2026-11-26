@@ -1,0 +1,312 @@
+{
+  "slug": "pdf",
+  "name": "pdf",
+  "display_name": {
+    "fr": "PDF",
+    "en": "PDF"
+  },
+  "publisher": "Anthropic",
+  "official": true,
+  "host_tool": "claude",
+  "server": null,
+  "category": "documents",
+  "summary": {
+    "fr": "Lire, assembler, remplir et créer des PDF.",
+    "en": "Read, merge, fill and create PDFs."
+  },
+  "use_case": {
+    "fr": "Extrait le texte et les tableaux d'un PDF, assemble ou découpe des fichiers, remplit un formulaire, lit un scan.",
+    "en": "Extracts text and tables from a PDF, merges or splits files, fills a form, reads a scan."
+  },
+  "example": {
+    "fr": "Fusionne ces trois PDF dans l'ordre et enlève la page blanche.",
+    "en": "Merge these three PDFs in order and remove the blank page."
+  },
+  "meta_description": {
+    "fr": "Skill officiel d'Anthropic : l'assistant lit, fusionne, découpe et remplit des PDF, et lit un scan. S'ajoute dans Claude depuis Customize > Skills.",
+    "en": "Official Anthropic skill: the assistant reads, merges, splits and fills PDFs, and reads a scan. Added in Claude from Customize > Skills."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Ouvrez Customize > Skills et activez pdf s'il y figure ; sinon importez son ZIP avec « Upload a skill ».",
+        "en": "Open Customize > Skills and turn pdf on if it is listed; otherwise import its ZIP with “Upload a skill”."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin marketplace add anthropics/skills"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin install document-skills@anthropic-agent-skills"
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude : l'exécution de code activée (réglage « Create and edit files » sur un forfait individuel).",
+    "en": "In Claude: code execution turned on (the “Create and edit files” setting on an individual plan)."
+  },
+  "verified_on": "2026-11-26",
+  "docs_url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+  "sources": [
+    {
+      "label": "Anthropic — skill pdf",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/pdf"
+    },
+    {
+      "label": "Aide Claude — utiliser les skills",
+      "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Face à un formulaire PDF à remplir ou à trois contrats à fusionner, il fait en une demande ce que vous faites en un quart d'heure. Pour lire un PDF sans plus, votre assistant se débrouille déjà sans lui.",
+      "en": "Facing a PDF form to fill or three contracts to merge, it does in one request what takes you a quarter of an hour. To simply read a PDF, your assistant already manages without it.",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/pdf"
+    },
+    "what": {
+      "fr": "Quand vous parlez d'un PDF, l'assistant en tire le texte et les tableaux, assemble ou découpe des fichiers, remplit un formulaire ou lit un scan.",
+      "en": "When you mention a PDF, the assistant pulls out its text and tables, merges or splits files, fills a form or reads a scan."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que votre assistant relit avant de travailler. Celui-ci lui apprend les gestes usuels sur les PDF : vous décrivez ce que vous voulez, il vous rend le fichier.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it the usual moves on PDFs: you describe what you want, it hands you the file."
+    },
+    "tagline": {
+      "fr": "Vos PDF fusionnés, remplis ou lus en une demande.",
+      "en": "Your PDFs merged, filled or read in one request."
+    },
+    "without": {
+      "fr": "vous jonglez entre trois sites en ligne pour fusionner, découper ou remplir un PDF.",
+      "en": "you juggle three online sites to merge, split or fill a PDF."
+    },
+    "with": {
+      "fr": "vous dites ce que vous voulez du fichier, l'assistant vous rend le PDF prêt.",
+      "en": "you say what you want from the file, the assistant hands back the ready PDF."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Anthropic",
+        "en": "Published by Anthropic"
+      },
+      {
+        "fr": "Déjà dans Claude, sans coder",
+        "en": "Already in Claude, no code"
+      },
+      {
+        "fr": "Aussi pour Claude Code",
+        "en": "Also for Claude Code"
+      }
+    ],
+    "verify": {
+      "fr": "Joignez deux PDF et demandez de les fusionner : vous devez recevoir un seul fichier à ouvrir.",
+      "en": "Attach two PDFs and ask to merge them: you should get a single file to open."
+    },
+    "for": {
+      "fr": "Vos clients vous envoient des PDF à remplir, à assembler ou à extraire.",
+      "en": "Your clients send you PDFs to fill, merge or extract from."
+    },
+    "not_for": {
+      "fr": "Vous ne recevez que de rares PDF, à lire une fois.",
+      "en": "You rarely get PDFs, and only to read once."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Anthropic : skills/pdf",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/pdf"
+    },
+    "contains": [
+      {
+        "fr": "Extraire le texte et les tableaux d'un PDF.",
+        "en": "Extract text and tables from a PDF."
+      },
+      {
+        "fr": "Fusionner, découper et faire pivoter des pages.",
+        "en": "Merge, split and rotate pages."
+      },
+      {
+        "fr": "Remplir un formulaire PDF, champs ou annotations.",
+        "en": "Fill a PDF form, fields or annotations."
+      },
+      {
+        "fr": "Lire un document scanné pour le rendre cherchable.",
+        "en": "Read a scanned document to make it searchable."
+      },
+      {
+        "fr": "Ajouter un filigrane, protéger ou déverrouiller un fichier.",
+        "en": "Add a watermark, protect or unlock a file."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Un scan de mauvaise qualité se lit mal : vérifiez les chiffres importants.",
+        "en": "A poor-quality scan reads badly: check the figures that matter."
+      },
+      {
+        "fr": "Il ne remplace pas un outil de signature électronique.",
+        "en": "It does not replace an e-signature tool."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Un formulaire à remplir",
+          "en": "A form to fill"
+        },
+        "ask": {
+          "fr": "Remplis le formulaire PDF joint avec les informations de mon entreprise et laisse les champs de signature vides.",
+          "en": "Fill the attached PDF form with my business details and leave the signature fields empty."
+        },
+        "gain": {
+          "fr": "Un formulaire rempli, à signer.",
+          "en": "A filled form, ready to sign."
+        },
+        "source": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+        "icon": "form"
+      },
+      {
+        "title": {
+          "fr": "Un dossier à assembler",
+          "en": "A file to assemble"
+        },
+        "ask": {
+          "fr": "Fusionne le devis, les conditions et l'annexe en un seul PDF, dans cet ordre, et enlève la page blanche.",
+          "en": "Merge the quote, the terms and the appendix into one PDF, in this order, and remove the blank page."
+        },
+        "gain": {
+          "fr": "Un dossier unique à envoyer.",
+          "en": "One file to send."
+        },
+        "source": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+        "icon": "doc"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Dites l'ordre des pages",
+          "en": "Say the page order"
+        },
+        "fr": "Précisez l'ordre et les pages à garder : l'assistant n'a pas à deviner ce qui compte pour votre client.",
+        "en": "Give the order and the pages to keep: the assistant does not have to guess what matters to your client.",
+        "source": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+        "icon": "brief"
+      },
+      {
+        "title": {
+          "fr": "Gardez l'original",
+          "en": "Keep the original"
+        },
+        "fr": "Travaillez sur une copie : le PDF d'origine reste intact si le résultat ne vous convient pas.",
+        "en": "Work on a copy: the original PDF stays untouched if you do not like the result.",
+        "source": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Un scan illisible",
+          "en": "An unreadable scan"
+        },
+        "fr": "Sur un scan flou ou penché, la lecture du texte se trompe, surtout sur les chiffres.",
+        "en": "On a blurry or tilted scan, text reading makes mistakes, especially on figures.",
+        "source": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+        "icon": "blocked",
+        "workaround": {
+          "fr": "Relisez les montants et les dates, ou redemandez un scan net au client.",
+          "en": "Reread the amounts and dates, or ask the client for a clean scan."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anthropic — skill pdf",
+        "url": "https://github.com/anthropics/skills/tree/main/skills/pdf"
+      },
+      {
+        "label": "Aide Claude — utiliser les skills",
+        "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+      }
+    ]
+  },
+  "provenance": "official",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 2,
+  "checked_on": "2026-11-26",
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il fait tourner du code pour traiter vos fichiers : relisez le PDF obtenu avant de l'envoyer.",
+    "en": "It runs code to process your files: reread the resulting PDF before sending it."
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+    "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
+  },
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Documents",
+      "en": "Documents"
+    },
+    {
+      "fr": "PDF",
+      "en": "PDF"
+    },
+    {
+      "fr": "Formulaires",
+      "en": "Forms"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-11-26",
+    "scripts": [
+      "scripts/check_bounding_boxes.py",
+      "scripts/check_fillable_fields.py",
+      "scripts/convert_pdf_to_images.py",
+      "scripts/create_validation_image.py",
+      "scripts/extract_form_field_info.py",
+      "scripts/extract_form_structure.py",
+      "scripts/fill_fillable_fields.py",
+      "scripts/fill_pdf_form_with_annotations.py"
+    ],
+    "runs": [],
+    "packages": [
+      "pdf2image",
+      "pytesseract"
+    ],
+    "network": [],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 90,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 200851,
+    "last_update": "2026-11-14",
+    "read_on": "2026-11-26"
+  },
+  "skill_md": {
+    "path": "/skill-files/pdf/SKILL.md",
+    "source": "https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 315,
+    "zip": {
+      "path": "/skill-files/pdf/pdf.zip",
+      "bytes": 24821
+    }
+  }
+}

@@ -38,5 +38,38 @@
       "consulted": "2026-11-26"
     }
   ],
-  "verified_on": "2026-11-26"
+  "verified_on": "2026-11-26",
+  "claude_ai_install": {
+    "installable": true,
+    "note": "Oui avec le connecteur Notion connecté dans Claude ; ZIP importé dans Customize > Skills (licence non lisible : pas de ZIP chez nous, import depuis le dépôt).",
+    "sources": [
+      "https://support.claude.com/en/articles/12512180-using-skills-in-claude",
+      "https://github.com/makenotion/claude-code-notion-plugin"
+    ]
+  },
+  "fr_fit": "ok",
+  "fr_fit_note": "Aucune hypothèse locale.",
+  "safety": {
+    "level": "Prudence",
+    "score": 80,
+    "grade": "B",
+    "license": {
+      "id": "unknown",
+      "redistribute": false
+    },
+    "scripts_in_skill_md": [],
+    "packages": [],
+    "network_in_skill_md": [],
+    "folder_scan": {
+      "files": 18,
+      "code_files": [],
+      "network_in_code": [],
+      "risky_calls": [],
+      "outside_references": [],
+      "allowed_tools": null
+    },
+    "checked_on": "2026-11-26",
+    "tool": "scripts/analyze-skill.mjs + scan du dossier"
+  },
+  "status": "integrated:research/skills/notion-knowledge-capture.json"
 }

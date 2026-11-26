@@ -137,3 +137,31 @@ Choix : pertinence maximale, avec au plus 3 skills par tâche pour couvrir tous 
 18. **draft-response** (Anthropic, e-mails clients, e-commerce)
 19. **email-sequence** (Anthropic, e-mails clients, marketing)
 20. **brand-review** (Anthropic, réseaux sociaux, marketing)
+
+## Étape 2 : vérifications sur la sélection de 17 (2026-11-26)
+
+Installation lue dans l'aide Claude (Customize > Skills > Upload a skill, ZIP du dossier, exécution de code requise) et dans les README des dépôts. Sécurité : `scripts/analyze-skill.mjs` sur chaque SKILL.md, puis un balayage du dossier entier (scripts, accès réseau dans le code, références hors du dossier). Niveau selon `safetyLevel` : Prudence = accès réseau repéré ou licence non redistribuable ; À relire = scripts ou paquets ; Sûr = rien de tout cela. Champs ajoutés aux JSON : `claude_ai_install`, `fr_fit`, `safety`, `status`.
+
+| Skill | Installable dans Claude.ai | fr_fit | Niveau | Suite |
+|---|---|---|---|---|
+| pdf | oui | ok | À relire (8 scripts Python, aucun réseau) | fiche `research/skills/` |
+| theme-factory | oui | ok | Sûr | fiche |
+| seo-audit (Anthropic) | oui | ok | Sûr | fiche |
+| design-critique | oui | ok | Sûr | fiche |
+| status-report | oui | ok | Sûr | fiche |
+| canva-create-flyer | oui, avec connecteur Canva | ok | Sûr | fiche |
+| canva-resize-for-social-media | oui, avec connecteur Canva | ok | Sûr | fiche |
+| notion-knowledge-capture | oui, avec connecteur Notion | ok | Prudence (aucun fichier LICENSE, MIT seulement dans `plugin.json`) | fiche |
+| proposal-builder | non | à_adapter | Prudence (WebFetch) | candidat |
+| invoice-chase | non | à_adapter | Prudence (WebFetch) | candidat |
+| contract-review | non | à_adapter | Prudence (WebFetch) | candidat |
+| cash-flow-snapshot | non | à_adapter | Prudence (WebFetch) | candidat |
+| inbox-manager | non | ok | Prudence (WebFetch) | candidat |
+| outreach-composer | non | à_adapter | Prudence (WebFetch) | candidat |
+| brand-style | non | ok | Prudence (WebFetch) | candidat |
+| copywriting | oui (ZIP) | à_adapter | Sûr | candidat : communautaire, refusé par le contrôle des fiches |
+| copy-editing | oui (ZIP) | à_adapter | Sûr | candidat : communautaire, refusé par le contrôle des fiches |
+
+Pourquoi les 7 skills `small-business` ne sont pas installables simplement : chacun lit entre un et sept fichiers `../../shared/` situés hors de son dossier (règles de devise, de voix, de confidentialité) et s'appuie sur le profil d'entreprise créé par `smb-onboard`. Le plugin entier (44 skills) s'installe depuis Cowork ou Claude Code (README du plugin). Un import ZIP d'un seul skill perdrait ces fichiers. À tester à la main avant de conclure définitivement.
+
+Installation dans Claude Desktop : l'aide Claude liste Claude Desktop dans ses collections, mais je n'ai pas vérifié à l'écran que Customize > Skills y soit identique.

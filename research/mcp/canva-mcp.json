@@ -639,5 +639,9 @@
         "url": "https://www.mejba.me/blog/claude-canva-connector-design-workflow"
       }
     ]
-  }
+  },
+  "skills": [
+    "canva-create-flyer",
+    "canva-resize-for-social-media"
+  ]
 }

@@ -39,5 +39,45 @@
       "consulted": "2026-11-26"
     }
   ],
-  "verified_on": "2026-11-26"
+  "verified_on": "2026-11-26",
+  "claude_ai_install": {
+    "installable": false,
+    "note": "Non : dépend de 1 à 7 fichiers partagés (../../shared/) hors de son dossier et du profil d'entreprise créé par le skill smb-onboard ; le plugin small-business entier s'installe dans Cowork ou Claude Code, pas en ZIP d'un seul skill (README du plugin, SKILL.md).",
+    "sources": [
+      "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/README.md",
+      "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    ]
+  },
+  "fr_fit": "ok",
+  "fr_fit_note": "Gmail ou Microsoft 365 ; aucune hypothèse fiscale ou légale ; consignes en anglais, non vérifié sur des échanges en français.",
+  "safety": {
+    "level": "Prudence",
+    "score": 75,
+    "grade": "B",
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "scripts_in_skill_md": [],
+    "packages": [],
+    "network_in_skill_md": [
+      "WebFetch"
+    ],
+    "folder_scan": {
+      "files": 6,
+      "code_files": [],
+      "network_in_code": [],
+      "risky_calls": [],
+      "outside_references": [
+        "../../shared/tenant-scope.md",
+        "../../shared/untrusted-content.md",
+        "../../shared/voice-profile.md",
+        "../../shared/artifact-style.md"
+      ],
+      "allowed_tools": "Read, WebFetch"
+    },
+    "checked_on": "2026-11-26",
+    "tool": "scripts/analyze-skill.mjs + scan du dossier"
+  },
+  "status": "candidate:non_installable_simplement"
 }

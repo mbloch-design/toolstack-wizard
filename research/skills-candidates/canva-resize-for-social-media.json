@@ -39,5 +39,38 @@
       "consulted": "2026-11-26"
     }
   ],
-  "verified_on": "2026-11-26"
+  "verified_on": "2026-11-26",
+  "claude_ai_install": {
+    "installable": true,
+    "note": "Oui avec le connecteur Canva connecté dans Claude ; ZIP importé dans Customize > Skills.",
+    "sources": [
+      "https://support.claude.com/en/articles/12512180-using-skills-in-claude",
+      "https://github.com/canva-sdks/canva-skills"
+    ]
+  },
+  "fr_fit": "ok",
+  "fr_fit_note": "Aucune hypothèse locale.",
+  "safety": {
+    "level": "Sûr",
+    "score": 100,
+    "grade": "A",
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "scripts_in_skill_md": [],
+    "packages": [],
+    "network_in_skill_md": [],
+    "folder_scan": {
+      "files": 2,
+      "code_files": [],
+      "network_in_code": [],
+      "risky_calls": [],
+      "outside_references": [],
+      "allowed_tools": null
+    },
+    "checked_on": "2026-11-26",
+    "tool": "scripts/analyze-skill.mjs + scan du dossier"
+  },
+  "status": "integrated:research/skills/canva-resize-for-social-media.json"
 }

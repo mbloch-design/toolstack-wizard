@@ -1,0 +1,288 @@
+{
+  "slug": "canva-resize-for-social-media",
+  "name": "canva-resize-for-social-media",
+  "display_name": {
+    "fr": "Formats réseaux sociaux dans Canva",
+    "en": "Social formats in Canva"
+  },
+  "publisher": "Canva",
+  "official": true,
+  "host_tool": "canva",
+  "server": "canva-mcp",
+  "category": "design-tools",
+  "summary": {
+    "fr": "Décliner un visuel Canva dans les formats des réseaux.",
+    "en": "Turn one Canva design into each network's formats."
+  },
+  "use_case": {
+    "fr": "Part d'un design Canva existant et en crée une version pour chaque réseau social demandé, aux bonnes dimensions.",
+    "en": "Starts from an existing Canva design and creates a version for each social network asked for, at the right dimensions."
+  },
+  "example": {
+    "fr": "Décline ce visuel de campagne pour Instagram, LinkedIn et Facebook, formats vertical et carré compris.",
+    "en": "Turn this campaign visual into versions for Instagram, LinkedIn and Facebook, vertical and square included."
+  },
+  "meta_description": {
+    "fr": "Skill officiel de Canva : décline un visuel Canva dans les formats de chaque réseau social. S'ajoute dans Claude avec le connecteur Canva.",
+    "en": "Official Canva skill: turns one Canva visual into each social network's formats. Added in Claude with the Canva connector."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Connectez Canva dans Claude (Customize > Connectors), puis importez le ZIP du skill depuis Customize > Skills.",
+        "en": "Connect Canva in Claude (Customize > Connectors), then import the skill's ZIP from Customize > Skills."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin marketplace add canva-sdks/canva-skills"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin install canva@canva-skills"
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude : le connecteur Canva ajouté et connecté, et l'exécution de code activée.",
+    "en": "In Claude: the Canva connector added and connected, and code execution turned on."
+  },
+  "verified_on": "2026-11-26",
+  "docs_url": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-resize-for-social-media",
+  "sources": [
+    {
+      "label": "Canva — skill canva-resize-for-social-media",
+      "url": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-resize-for-social-media"
+    },
+    {
+      "label": "Aide Claude — utiliser les skills",
+      "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "La corvée du lundi matin, un visuel à refaire en cinq formats, devient une demande. Regardez quand même les textes sur les formats verticaux, c'est là que ça se coupe.",
+      "en": "The Monday-morning chore, one visual to redo in five formats, becomes a single request. Still look at the text on vertical formats, that is where things get cut.",
+      "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-resize-for-social-media"
+    },
+    "what": {
+      "fr": "Vous indiquez un design Canva et les réseaux visés : l'assistant crée une version adaptée pour chacun.",
+      "en": "You point to a Canva design and the networks you target: the assistant creates an adapted version for each."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que votre assistant relit avant de travailler. Celui-ci connaît les formats de chaque réseau et fabrique les déclinaisons à votre place.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one knows each network's formats and builds the versions for you."
+    },
+    "tagline": {
+      "fr": "Un visuel, toutes les déclinaisons pour vos réseaux.",
+      "en": "One visual, every version for your networks."
+    },
+    "without": {
+      "fr": "vous redimensionnez à la main le même visuel pour chaque réseau.",
+      "en": "you resize the same visual by hand for each network."
+    },
+    "with": {
+      "fr": "vous nommez le visuel et les réseaux, l'assistant crée chaque version.",
+      "en": "you name the visual and the networks, the assistant creates each version."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Canva",
+        "en": "Published by Canva"
+      },
+      {
+        "fr": "Demande le connecteur Canva",
+        "en": "Needs the Canva connector"
+      },
+      {
+        "fr": "Sept réseaux couverts",
+        "en": "Seven networks covered"
+      }
+    ],
+    "verify": {
+      "fr": "Donnez le nom d'un design et demandez une version pour deux réseaux : deux nouveaux designs doivent apparaître dans Canva.",
+      "en": "Give a design's name and ask for a version for two networks: two new designs should appear in Canva."
+    },
+    "for": {
+      "fr": "Vous gérez les réseaux sociaux d'un client avec des visuels Canva.",
+      "en": "You manage a client's social networks with Canva visuals."
+    },
+    "not_for": {
+      "fr": "Vous créez chaque visuel de zéro, pour un seul réseau.",
+      "en": "You create each visual from scratch, for a single network."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Canva : canva-resize-for-social-media",
+      "url": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-resize-for-social-media"
+    },
+    "contains": [
+      {
+        "fr": "Une liste de formats par réseau : Facebook, Instagram, LinkedIn, TikTok, X, YouTube, Pinterest.",
+        "en": "A list of formats per network: Facebook, Instagram, LinkedIn, TikTok, X, YouTube, Pinterest."
+      },
+      {
+        "fr": "Le choix du design par son nom, son identifiant ou son lien.",
+        "en": "Picking the design by name, ID or link."
+      },
+      {
+        "fr": "Des versions séparées, sans toucher à l'original.",
+        "en": "Separate versions, without touching the original."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Le redimensionnement automatique peut couper un texte : relisez chaque version.",
+        "en": "Automatic resizing can cut off text: reread each version."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Une campagne sur trois réseaux",
+          "en": "A campaign on three networks"
+        },
+        "ask": {
+          "fr": "Décline ce visuel de campagne pour Instagram, LinkedIn et Facebook, avec les formats vertical et carré.",
+          "en": "Turn this campaign visual into versions for Instagram, LinkedIn and Facebook, with vertical and square formats."
+        },
+        "gain": {
+          "fr": "Trois versions prêtes à publier.",
+          "en": "Three versions ready to post."
+        },
+        "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-resize-for-social-media",
+        "icon": "social"
+      },
+      {
+        "title": {
+          "fr": "Un visuel paysage en vertical",
+          "en": "A landscape visual, vertical"
+        },
+        "ask": {
+          "fr": "Transforme cette bannière paysage en version verticale pour les stories, en gardant le logo en haut.",
+          "en": "Turn this landscape banner into a vertical version for stories, keeping the logo at the top."
+        },
+        "gain": {
+          "fr": "Une version verticale propre.",
+          "en": "A clean vertical version."
+        },
+        "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-resize-for-social-media",
+        "icon": "design"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Nommez les réseaux",
+          "en": "Name the networks"
+        },
+        "fr": "Listez les réseaux voulus : sans précision, l'assistant prend un jeu de formats par défaut.",
+        "en": "List the networks you want: without precision, the assistant takes a default set of formats.",
+        "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-resize-for-social-media",
+        "icon": "brief"
+      },
+      {
+        "title": {
+          "fr": "Gardez l'original",
+          "en": "Keep the original"
+        },
+        "fr": "Le skill crée des copies : votre design de départ reste tel quel, vous pouvez le reprendre.",
+        "en": "The skill creates copies: your starting design stays as it is, so you can go back to it.",
+        "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-resize-for-social-media",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Un texte coupé",
+          "en": "Text cut off"
+        },
+        "fr": "En passant d'un format large à un format haut, un titre peut sortir du cadre.",
+        "en": "When going from a wide format to a tall one, a title can fall out of the frame.",
+        "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-resize-for-social-media",
+        "icon": "blocked",
+        "workaround": {
+          "fr": "Ouvrez chaque version dans Canva et ajustez les textes avant de publier.",
+          "en": "Open each version in Canva and adjust the text before posting."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Canva — skill canva-resize-for-social-media",
+        "url": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-resize-for-social-media"
+      },
+      {
+        "label": "Aide Claude — utiliser les skills",
+        "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-11-26",
+  "risk": {
+    "level": "network",
+    "fr": "Il crée de nouveaux designs dans votre compte Canva à partir du vôtre : vérifiez chaque version.",
+    "en": "It creates new designs in your Canva account from yours: check each version."
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+    "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
+  },
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Réseaux sociaux",
+      "en": "Social media"
+    },
+    {
+      "fr": "Canva",
+      "en": "Canva"
+    },
+    {
+      "fr": "Formats",
+      "en": "Formats"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-11-26",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 171,
+    "last_update": "2026-11-20",
+    "read_on": "2026-11-26"
+  },
+  "skill_md": {
+    "path": "/skill-files/canva-resize-for-social-media/SKILL.md",
+    "source": "https://github.com/canva-sdks/canva-skills/blob/main/plugins/canva/skills/canva-resize-for-social-media/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 120,
+    "zip": {
+      "path": "/skill-files/canva-resize-for-social-media/canva-resize-for-social-media.zip",
+      "bytes": 8121
+    }
+  }
+}
