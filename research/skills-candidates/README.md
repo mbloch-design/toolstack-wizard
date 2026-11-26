@@ -140,7 +140,7 @@ Choix : pertinence maximale, avec au plus 3 skills par tâche pour couvrir tous 
 
 ## Étape 2 : vérifications sur la sélection de 17 (2026-11-26)
 
-Installation lue dans l'aide Claude (Customize > Skills > Upload a skill, ZIP du dossier, exécution de code requise) et dans les README des dépôts. Sécurité : `scripts/analyze-skill.mjs` sur chaque SKILL.md, puis un balayage du dossier entier (scripts, accès réseau dans le code, références hors du dossier). Niveau selon `safetyLevel` : Prudence = accès réseau repéré ou licence non redistribuable ; À relire = scripts ou paquets ; Sûr = rien de tout cela. Champs ajoutés aux JSON : `claude_ai_install`, `fr_fit`, `safety`, `status`.
+Installation lue dans l'aide Claude (Customize > Skills > Upload a skill, ZIP du dossier, exécution de code requise) et dans les README des dépôts. Sécurité : `scripts/analyze-skill.mjs` sur chaque SKILL.md, puis un balayage du dossier entier (scripts, accès réseau dans le code, références hors du dossier). Niveau selon `safetyLevel` : Prudence = accès réseau repéré (la licence ne change plus le niveau) ; À relire = scripts ou paquets ; Sûr = rien de tout cela. Champs ajoutés aux JSON : `claude_ai_install`, `fr_fit`, `safety`, `status`.
 
 | Skill | Installable dans Claude.ai | fr_fit | Niveau | Suite |
 |---|---|---|---|---|
@@ -151,7 +151,7 @@ Installation lue dans l'aide Claude (Customize > Skills > Upload a skill, ZIP du
 | status-report | oui | ok | Sûr | fiche |
 | canva-create-flyer | oui, avec connecteur Canva | ok | Sûr | fiche |
 | canva-resize-for-social-media | oui, avec connecteur Canva | ok | Sûr | fiche |
-| notion-knowledge-capture | oui, avec connecteur Notion | ok | Prudence (aucun fichier LICENSE, MIT seulement dans `plugin.json`) | fiche |
+| notion-knowledge-capture | oui, avec connecteur Notion | ok | Sûr (licence non lisible : pas de copie ni de ZIP chez nous) | fiche |
 | proposal-builder | non | à_adapter | Prudence (WebFetch) | candidat |
 | invoice-chase | non | à_adapter | Prudence (WebFetch) | candidat |
 | contract-review | non | à_adapter | Prudence (WebFetch) | candidat |

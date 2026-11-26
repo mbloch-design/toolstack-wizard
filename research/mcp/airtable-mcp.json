@@ -6,15 +6,15 @@
   "host_tool": "airtable",
   "category": "project-management",
   "summary": {
-    "fr": "Le serveur officiel d'Airtable relie votre assistant à vos bases : enregistrements, tables, champs, interfaces et brouillons d'automatisations. Il peut aussi supprimer des enregistrements et des tables entières, et on peut le limiter à certaines bases.",
+    "fr": "Le serveur officiel d'Airtable relie ton assistant à tes bases : enregistrements, tables, champs, interfaces et brouillons d'automatisations. Il peut aussi supprimer des enregistrements et des tables entières, et on peut le limiter à certaines bases.",
     "en": "Airtable's official server connects your assistant to your bases: records, tables, fields, interfaces and automation drafts. It can also delete records and whole tables, and can be limited to chosen bases."
   },
   "card": {
-    "fr": "Vos bases interrogées en langage courant.",
+    "fr": "Tes bases interrogées en langage courant.",
     "en": "Your bases queried in plain language."
   },
   "meta_description": {
-    "fr": "Airtable dans Claude, ChatGPT ou Gemini : vos relances clients et prospects gérées en langage courant. L'avis d'un free : n'ouvrez que les bases utiles.",
+    "fr": "Airtable dans Claude, ChatGPT ou Gemini : tes relances clients et prospects gérées en langage courant. L'avis d'un free : n'ouvre que les bases utiles.",
     "en": "Airtable in Claude, ChatGPT or Gemini: client follow-ups and new leads handled in plain language. Our freelancer's advice: open only the bases it needs."
   },
   "examples": [
@@ -32,21 +32,21 @@
     }
   ],
   "for": {
-    "fr": "Vos clients, vos projets ou vos contenus vivent dans des bases Airtable.",
+    "fr": "Tes clients, tes projets ou tes contenus vivent dans des bases Airtable.",
     "en": "Your clients, projects or content live in Airtable bases."
   },
   "not_for": {
-    "fr": "Vous branchez une base importante sans sauvegarde : l'assistant peut aussi supprimer des tables entières.",
+    "fr": "Tu branches une base importante sans sauvegarde : l'assistant peut aussi supprimer des tables entières.",
     "en": "You connect an important base with no backup: the assistant can also delete whole tables."
   },
   "control": [
     {
       "title": {
-        "fr": "Vous choisissez ce que l'assistant voit",
+        "fr": "Tu choisis ce que l'assistant voit",
         "en": "You choose what the assistant sees"
       },
       "icon": "account",
-      "fr": "À la connexion, vous choisissez exactement les bases, applications et espaces qu'il voit.",
+      "fr": "À la connexion, tu choisis exactement les bases, applications et espaces qu'il voit.",
       "en": "When connecting, you pick exactly the bases, apps and workspaces it sees."
     },
     {
@@ -55,16 +55,16 @@
         "en": "Read-only is an option"
       },
       "icon": "read",
-      "fr": "Pour que l'assistant ne fasse que lire, n'accordez que les autorisations de lecture.",
+      "fr": "Pour que l'assistant ne fasse que lire, n'accorde que les autorisations de lecture.",
       "en": "For read-only use, grant only read permissions."
     },
     {
       "title": {
-        "fr": "Vous ajustez ou coupez",
+        "fr": "Tu ajustes ou coupes",
         "en": "You adjust or cut it off"
       },
       "icon": "cut",
-      "fr": "Pour ajouter ou retirer des bases, ou couper l'accès : votre profil, Intégrations, puis Intégrations tierces.",
+      "fr": "Pour ajouter ou retirer des bases, ou couper l'accès : ton profil, Intégrations, puis Intégrations tierces.",
       "en": "To add or remove bases, or cut off access: your profile, Integrations, then Third-party integrations."
     },
     {
@@ -104,7 +104,7 @@
         "en": "Add a record “ToolTrim test” to a test table."
       },
       "check": {
-        "fr": "Ouvrez la table : la ligne y est ; supprimez-la ensuite.",
+        "fr": "Ouvre la table : la ligne y est ; supprime-la ensuite.",
         "en": "Open the table: the row is there; delete it afterwards."
       }
     }
@@ -228,7 +228,7 @@
     {
       "name": "list_bases",
       "kind": "read",
-      "fr": "Lister vos bases",
+      "fr": "Lister tes bases",
       "en": "Find bases you can access"
     },
     {
@@ -264,7 +264,7 @@
     {
       "name": "submit_form",
       "kind": "send",
-      "fr": "Soumettre un formulaire en votre nom",
+      "fr": "Soumettre un formulaire en ton nom",
       "en": "Submit a form on your behalf"
     },
     {
@@ -408,7 +408,7 @@
     {
       "name": "list_workspaces",
       "kind": "read",
-      "fr": "Lister vos espaces de travail",
+      "fr": "Lister tes espaces de travail",
       "en": "List your workspaces"
     },
     {
@@ -488,12 +488,12 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si vos clients, projets ou contenus vivent dans Airtable, branchez-le : votre assistant cherche, ajoute et met à jour vos enregistrements en langage courant. Ne lui ouvrez que les bases utiles, car il peut aussi supprimer des tables entières.",
+      "fr": "Si tes clients, projets ou contenus vivent dans Airtable, branche-le : ton assistant cherche, ajoute et met à jour tes enregistrements en langage courant. Ne lui ouvre que les bases utiles, car il peut aussi supprimer des tables entières.",
       "en": "If your clients, projects or content live in Airtable, plug it in: your assistant searches, adds and updates your records in plain language. Only give it access to the bases it needs, because it can also delete whole tables.",
       "source": "https://airtable.com/developers/agents/mcp/getting-started"
     },
     "intro": {
-      "fr": "Airtable, c'est le tableur qui a pris des cours du soir : des bases bien pensées, qu'on finit souvent par remplir à moitié faute de temps. Avec votre assistant branché, vous dites « ajoute ces trois prospects » ou « qui n'ai-je pas relancé ? », et il s'en charge. Il respecte vos droits Airtable, ni plus ni moins. Ce qui veut dire qu'il peut effacer tout ce que vous pouvez effacer.",
+      "fr": "Airtable, c'est le tableur qui a pris des cours du soir : des bases bien pensées, qu'on finit souvent par remplir à moitié faute de temps. Avec ton assistant branché, tu dis « ajoute ces trois prospects » ou « qui n'ai-je pas relancé ? », et il s'en charge. Il respecte tes droits Airtable, ni plus ni moins. Ce qui veut dire qu'il peut effacer tout ce que tu peux effacer.",
       "en": "Airtable is the spreadsheet that went to night school: well-designed bases that often end up half-filled for lack of time. With your assistant plugged in, you say “add these three leads” or “who haven't I followed up with?”, and it handles it. It respects your Airtable permissions, no more, no less. Which means it can erase anything you can erase."
     },
     "situations": [
@@ -507,7 +507,7 @@
           "en": "In my Clients base, find the ones I haven't followed up with for over a month and list them with their current project."
         },
         "gain": {
-          "fr": "Votre liste de relances, prête.",
+          "fr": "Ta liste de relances, prête.",
           "en": "Your follow-up list, ready."
         },
         "source": "https://airtable.com/developers/agents/mcp/tools",
@@ -552,10 +552,10 @@
     "tips": [
       {
         "title": {
-          "fr": "Nommez la base",
+          "fr": "Nomme la base",
           "en": "Name the base"
         },
-        "fr": "« Dans ma base Clients » évite à l'assistant de fouiller partout. Pas besoin des noms de champs exacts : décrivez simplement ce que vous cherchez.",
+        "fr": "« Dans ma base Clients » évite à l'assistant de fouiller partout. Pas besoin des noms de champs exacts : décris simplement ce que tu cherches.",
         "en": "“In my Clients base” saves the assistant from rummaging everywhere. No need for exact field names: just describe what you're after.",
         "source": "https://support.airtable.com/docs/using-the-airtable-mcp-server",
         "community": false,
@@ -563,10 +563,10 @@
       },
       {
         "title": {
-          "fr": "Ne cochez que l'utile",
+          "fr": "Ne coche que l'utile",
           "en": "Tick only what's needed"
         },
-        "fr": "À la connexion, vous choisissez les bases et espaces que l'assistant voit. La base de votre comptabilité n'a pas forcément besoin d'en faire partie.",
+        "fr": "À la connexion, tu choisis les bases et espaces que l'assistant voit. La base de ta comptabilité n'a pas forcément besoin d'en faire partie.",
         "en": "When connecting, you choose which bases and workspaces the assistant sees. Your accounting base doesn't have to be one of them.",
         "source": "https://airtable.com/developers/agents/mcp/getting-started",
         "community": false,
@@ -577,7 +577,7 @@
           "fr": "Lecture libre, écriture sur demande",
           "en": "Free reading, writing on request"
         },
-        "fr": "Réglez le connecteur pour que l'assistant vous demande avant d'agir : il lit tranquillement, et vous gardez la main sur ce qui modifie ou supprime.",
+        "fr": "Règle le connecteur pour que l'assistant te demande avant d'agir : il lit tranquillement, et tu gardes la main sur ce qui modifie ou supprime.",
         "en": "Set the connector so the assistant asks before acting: it reads freely, and you stay in control of anything that edits or deletes.",
         "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
         "community": false,
@@ -588,7 +588,7 @@
           "fr": "Une clé en lecture seule",
           "en": "A read-only key"
         },
-        "fr": "Si vous passez par une clé (Claude Code, Cursor), ne donnez à la clé que les droits de lecture : l'assistant pourra répondre, pas modifier.",
+        "fr": "Si tu passes par une clé (Claude Code, Cursor), ne donne à la clé que les droits de lecture : l'assistant pourra répondre, pas modifier.",
         "en": "If you connect with a key (Claude Code, Cursor), give the key read permissions only: the assistant can answer but not change anything.",
         "source": "https://support.airtable.com/docs/using-the-airtable-mcp-server",
         "community": false,
@@ -599,7 +599,7 @@
           "fr": "Les automatisations restent éteintes",
           "en": "Automations stay off"
         },
-        "fr": "L'assistant peut préparer une automatisation, mais elle reste en brouillon tant que vous ne l'allumez pas dans Airtable. Relisez avant d'appuyer.",
+        "fr": "L'assistant peut préparer une automatisation, mais elle reste en brouillon tant que tu ne l'allumes pas dans Airtable. Relis avant d'appuyer.",
         "en": "The assistant can draft an automation, but the automation stays off until you turn it on in Airtable. Read it before flipping the switch.",
         "source": "https://airtable.com/developers/agents/mcp/tools",
         "community": false,
@@ -615,7 +615,7 @@
         "fr": "Supprimer une table emporte ses enregistrements, ses champs et ses vues, et Airtable ne documente pas de retour en arrière pour ça.",
         "en": "Deleting a table takes its records, fields and views with it, and Airtable documents no way back for that.",
         "workaround": {
-          "fr": "Gardez la suppression sous votre approbation et dupliquez une base importante avant de confier un grand ménage à l'assistant.",
+          "fr": "Garde la suppression sous ton approbation et duplique une base importante avant de confier un grand ménage à l'assistant.",
           "en": "Keep deleting behind your approval and duplicate an important base before handing the assistant a big clean-up."
         },
         "source": "https://airtable.com/developers/agents/mcp/tools",
@@ -630,7 +630,7 @@
         "fr": "Avec un accès Commentateur ou Lecture seule, l'assistant lit mais ne modifie rien.",
         "en": "With Commenter or Read-only access, the assistant reads but changes nothing.",
         "workaround": {
-          "fr": "Demandez au client le rôle Éditeur sur la base concernée.",
+          "fr": "Demande au client le rôle Éditeur sur la base concernée.",
           "en": "Ask the client for the Editor role on that base."
         },
         "source": "https://support.airtable.com/docs/using-the-airtable-mcp-server",
@@ -645,7 +645,7 @@
         "fr": "L'assistant ne crée qu'un petit nombre d'enregistrements par demande : une longue liste sera découpée, ou à moitié faite.",
         "en": "The assistant only creates a handful of records per request: a long list gets split up, or half done.",
         "workaround": {
-          "fr": "Envoyez vos ajouts par petits lots et vérifiez le total dans la table ; pour un gros import, passez par l'import CSV d'Airtable.",
+          "fr": "Envoie tes ajouts par petits lots et vérifie le total dans la table ; pour un gros import, passe par l'import CSV d'Airtable.",
           "en": "Send additions in small batches and check the count in the table; for a big import, use Airtable's CSV import."
         },
         "source": "https://support.airtable.com/docs/using-the-airtable-mcp-server",

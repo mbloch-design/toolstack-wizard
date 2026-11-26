@@ -15,7 +15,7 @@
     "en": "Apply a colour and font theme to a document."
   },
   "use_case": {
-    "fr": "Propose dix thèmes de couleurs et de polices, puis applique celui que vous choisissez à vos diapositives ou documents.",
+    "fr": "Propose dix thèmes de couleurs et de polices, puis applique celui que tu choisis à tes diapositives ou documents.",
     "en": "Offers ten colour and font themes, then applies the one you pick to your slides or documents."
   },
   "example": {
@@ -36,7 +36,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Ouvrez Customize > Skills et cherchez theme-factory parmi les skills d'exemple ; sinon importez son ZIP avec « Upload a skill ».",
+        "fr": "Ouvre Customize > Skills et cherche theme-factory parmi les skills d'exemple ; sinon importe son ZIP avec « Upload a skill ».",
         "en": "Open Customize > Skills and look for theme-factory among the example skills; otherwise import its ZIP with “Upload a skill”."
       }
     },
@@ -69,16 +69,16 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Quand vous n'avez pas de charte sous la main, il vous épargne une heure d'hésitation entre vingt bleus. Si votre client a déjà sa charte, appliquez-la plutôt.",
+      "fr": "Quand tu n'as pas de charte sous la main, il t'épargne une heure d'hésitation entre vingt bleus. Si ton client a déjà sa charte, applique-la plutôt.",
       "en": "When you have no brand guide to hand, it saves you an hour of choosing between twenty blues. If your client already has a brand guide, apply that instead.",
       "source": "https://github.com/anthropics/skills/tree/main/skills/theme-factory"
     },
     "what": {
-      "fr": "L'assistant vous montre dix thèmes, vous en choisissez un, puis il en applique les couleurs et les polices à votre présentation ou document.",
+      "fr": "L'assistant te montre dix thèmes, tu en choisis un, puis il en applique les couleurs et les polices à ta présentation ou document.",
       "en": "The assistant shows you ten themes, you pick one, then it applies its colours and fonts to your presentation or document."
     },
     "intro": {
-      "fr": "Un skill, c'est une fiche de consignes que votre assistant relit avant de travailler. Celui-ci contient dix palettes toutes prêtes : au lieu de choisir couleur par couleur, vous choisissez une ambiance.",
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci contient dix palettes toutes prêtes : au lieu de choisir couleur par couleur, tu choisis une ambiance.",
       "en": "A skill is a sheet of instructions your assistant rereads before it works. This one holds ten ready-made palettes: instead of picking colour by colour, you pick a mood."
     },
     "tagline": {
@@ -86,11 +86,11 @@
       "en": "A presentation styled in one choice, not in an hour."
     },
     "without": {
-      "fr": "vous testez des couleurs une à une et votre présentation reste en noir et blanc.",
+      "fr": "tu essaies des couleurs une à une et ta présentation reste en noir et blanc.",
       "en": "you try colours one by one and your presentation stays black and white."
     },
     "with": {
-      "fr": "vous choisissez un thème parmi dix, l'assistant l'applique partout, de façon cohérente.",
+      "fr": "tu choisis un thème parmi dix, l'assistant l'applique partout, de façon cohérente.",
       "en": "you pick one of ten themes, the assistant applies it everywhere, consistently."
     },
     "facts": [
@@ -108,15 +108,15 @@
       }
     ],
     "verify": {
-      "fr": "Demandez de voir les thèmes : l'assistant doit vous montrer un aperçu des dix et attendre votre choix.",
+      "fr": "Demande de voir les thèmes : l'assistant doit te montrer un aperçu des dix et attendre ton choix.",
       "en": "Ask to see the themes: the assistant should show a preview of all ten and wait for your choice."
     },
     "for": {
-      "fr": "Vous livrez des présentations ou des rapports sans charte imposée.",
+      "fr": "Tu livres des présentations ou des rapports sans charte imposée.",
       "en": "You deliver presentations or reports with no brand guide imposed."
     },
     "not_for": {
-      "fr": "Vos clients vous imposent déjà leurs couleurs et leurs polices.",
+      "fr": "Tes clients t'imposent déjà leurs couleurs et leurs polices.",
       "en": "Your clients already impose their colours and fonts."
     },
     "origin": {
@@ -180,10 +180,10 @@
     "tips": [
       {
         "title": {
-          "fr": "Choisissez avant de rédiger",
+          "fr": "Choisis avant de rédiger",
           "en": "Choose before writing"
         },
-        "fr": "Décidez du thème en début de travail : c'est plus simple que de tout reprendre une fois le contenu écrit.",
+        "fr": "Décide du thème en début de travail : c'est plus simple que de tout reprendre une fois le contenu écrit.",
         "en": "Settle on the theme at the start: it is simpler than redoing everything once the content is written.",
         "source": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
         "icon": "brief"
@@ -193,7 +193,7 @@
           "fr": "Dites le public visé",
           "en": "Say the target audience"
         },
-        "fr": "Précisez à qui s'adresse le document : l'assistant vous orientera vers un thème posé ou vers un thème plus vif.",
+        "fr": "Précise à qui s'adresse le document : l'assistant t'orientera vers un thème posé ou vers un thème plus vif.",
         "en": "Say who the document is for: the assistant will steer you toward a calm theme or a livelier one.",
         "source": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
         "icon": "refine"
@@ -205,12 +205,12 @@
           "fr": "Un thème pas à la charte",
           "en": "A theme off brand"
         },
-        "fr": "Un thème prêt à l'emploi n'a pas les couleurs exactes de votre client.",
+        "fr": "Un thème prêt à l'emploi n'a pas les couleurs exactes de ton client.",
         "en": "A ready-made theme does not carry your client's exact colours.",
         "source": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
         "icon": "brand",
         "workaround": {
-          "fr": "Donnez vos codes de couleur et demandez un thème sur mesure.",
+          "fr": "Donne tes codes de couleur et demande un thème sur mesure.",
           "en": "Give your colour codes and ask for a custom theme."
         }
       }
@@ -235,11 +235,11 @@
   "checked_on": "2026-11-26",
   "risk": {
     "level": "read_only",
-    "fr": "Il ne change que la mise en forme de ce que vous lui confiez : relisez le rendu avant d'envoyer.",
+    "fr": "Il ne change que la mise en forme de ce que tu lui confies : relis le rendu avant d'envoyer.",
     "en": "It only changes the look of what you hand over: check the result before sending."
   },
   "install_where": {
-    "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+    "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
     "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
   },
   "layout": "directory",

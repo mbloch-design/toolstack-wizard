@@ -36,7 +36,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Connectez Canva dans Claude (Customize > Connectors), puis importez le ZIP du skill depuis Customize > Skills.",
+        "fr": "Connecte Canva dans Claude (Customize > Connectors), puis importe le ZIP du skill depuis Customize > Skills.",
         "en": "Connect Canva in Claude (Customize > Connectors), then import the skill's ZIP from Customize > Skills."
       }
     },
@@ -69,16 +69,16 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Pour l'affiche du marché de Noël ou le flyer d'un commerçant, il vous mène du brief à un design modifiable sans page blanche. Relisez tout de même chaque date et chaque numéro, c'est là que se cachent les erreurs.",
+      "fr": "Pour l'affiche du marché de Noël ou le flyer d'un commerçant, il te mène du brief à un design modifiable sans page blanche. Relis tout de même chaque date et chaque numéro, c'est là que se cachent les erreurs.",
       "en": "For a Christmas market poster or a shopkeeper's flyer, it takes you from brief to an editable design with no blank page. Still reread every date and number, that is where mistakes hide.",
       "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer"
     },
     "what": {
-      "fr": "Vous décrivez l'événement ou l'offre : l'assistant réunit les faits, crée le flyer dans Canva et le contrôle contre votre brief.",
+      "fr": "Tu décris l'événement ou l'offre : l'assistant réunit les faits, crée le flyer dans Canva et le contrôle contre ton brief.",
       "en": "You describe the event or offer: the assistant gathers the facts, creates the flyer in Canva and checks it against your brief."
     },
     "intro": {
-      "fr": "Un skill, c'est une fiche de consignes que votre assistant relit avant de travailler. Celui-ci lui apprend à fabriquer un flyer dans Canva sans se tromper sur ce qui compte : date, prix et contact.",
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à fabriquer un flyer dans Canva sans se tromper sur ce qui compte : date, prix et contact.",
       "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to build a flyer in Canva without getting wrong what matters: date, price and contact."
     },
     "tagline": {
@@ -86,11 +86,11 @@
       "en": "An editable flyer in Canva, created from a brief."
     },
     "without": {
-      "fr": "vous partez d'un modèle Canva et retapez chaque information à la main.",
+      "fr": "tu pars d'un modèle Canva et retapes chaque information à la main.",
       "en": "you start from a Canva template and retype every detail by hand."
     },
     "with": {
-      "fr": "vous donnez le brief, l'assistant crée le flyer et vérifie chaque date et contact.",
+      "fr": "tu donnes le brief, l'assistant crée le flyer et vérifie chaque date et contact.",
       "en": "you give the brief, the assistant creates the flyer and checks every date and contact."
     },
     "facts": [
@@ -108,15 +108,15 @@
       }
     ],
     "verify": {
-      "fr": "Demandez un flyer pour un événement fictif : un design doit apparaître dans votre compte Canva.",
+      "fr": "Demande un flyer pour un événement fictif : un design doit apparaître dans ton compte Canva.",
       "en": "Ask for a flyer for a made-up event: a design should appear in your Canva account."
     },
     "for": {
-      "fr": "Vous préparez des flyers ou des affiches pour des clients, sur Canva.",
+      "fr": "Tu prépares des flyers ou des affiches pour des clients, sur Canva.",
       "en": "You prepare flyers or posters for clients, on Canva."
     },
     "not_for": {
-      "fr": "Vous n'utilisez pas Canva ou vous voulez une image seule, sans texte exact.",
+      "fr": "Tu n'utilises pas Canva ou tu veux une image seule, sans texte exact.",
       "en": "You do not use Canva or you want a picture alone, with no exact text."
     },
     "origin": {
@@ -143,7 +143,7 @@
     ],
     "limits": [
       {
-        "fr": "Il ne crée que de nouveaux designs : il ne touche pas à ceux que vous avez déjà.",
+        "fr": "Il ne crée que de nouveaux designs : il ne touche pas à ceux que tu as déjà.",
         "en": "It only creates new designs: it does not touch the ones you already have."
       }
     ],
@@ -184,17 +184,17 @@
     "tips": [
       {
         "title": {
-          "fr": "Listez les faits exacts",
+          "fr": "Liste les faits exacts",
           "en": "List the exact facts"
         },
-        "fr": "Donnez dates, horaires, prix et contact dès le départ : le skill les vérifie, mais ne peut pas les deviner.",
+        "fr": "Donne dates, horaires, prix et contact dès le départ : le skill les vérifie, mais ne peut pas les deviner.",
         "en": "Give dates, times, prices and contact from the start: the skill checks them, but cannot guess them.",
         "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer",
         "icon": "brief"
       },
       {
         "title": {
-          "fr": "Nommez la charte",
+          "fr": "Nomme la charte",
           "en": "Name the brand kit"
         },
         "fr": "Dites quelle charte Canva utiliser : le flyer reprend les couleurs et les polices du client.",
@@ -214,7 +214,7 @@
         "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer",
         "icon": "confirm",
         "workaround": {
-          "fr": "Relisez ces éléments à voix haute avant l'export, même si le skill les a contrôlés.",
+          "fr": "Relis ces éléments à voix haute avant l'export, même si le skill les a contrôlés.",
           "en": "Read these items aloud before exporting, even though the skill checked them."
         }
       }
@@ -239,11 +239,11 @@
   "checked_on": "2026-11-26",
   "risk": {
     "level": "network",
-    "fr": "Il crée un design dans votre compte Canva : relisez dates, prix et contacts avant d'imprimer.",
+    "fr": "Il crée un design dans ton compte Canva : relis dates, prix et contacts avant d'imprimer.",
     "en": "It creates a design in your Canva account: reread dates, prices and contacts before printing."
   },
   "install_where": {
-    "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+    "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
     "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
   },
   "layout": "directory",

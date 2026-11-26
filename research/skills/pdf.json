@@ -36,7 +36,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Ouvrez Customize > Skills et activez pdf s'il y figure ; sinon importez son ZIP avec « Upload a skill ».",
+        "fr": "Ouvre Customize > Skills et active pdf s'il y figure ; sinon importe son ZIP avec « Upload a skill ».",
         "en": "Open Customize > Skills and turn pdf on if it is listed; otherwise import its ZIP with “Upload a skill”."
       }
     },
@@ -69,28 +69,28 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Face à un formulaire PDF à remplir ou à trois contrats à fusionner, il fait en une demande ce que vous faites en un quart d'heure. Pour lire un PDF sans plus, votre assistant se débrouille déjà sans lui.",
+      "fr": "Face à un formulaire PDF à remplir ou à trois contrats à fusionner, il fait en une demande ce que tu fais en un quart d'heure. Pour lire un PDF sans plus, ton assistant se débrouille déjà sans lui.",
       "en": "Facing a PDF form to fill or three contracts to merge, it does in one request what takes you a quarter of an hour. To simply read a PDF, your assistant already manages without it.",
       "source": "https://github.com/anthropics/skills/tree/main/skills/pdf"
     },
     "what": {
-      "fr": "Quand vous parlez d'un PDF, l'assistant en tire le texte et les tableaux, assemble ou découpe des fichiers, remplit un formulaire ou lit un scan.",
+      "fr": "Quand tu parles d'un PDF, l'assistant en tire le texte et les tableaux, assemble ou découpe des fichiers, remplit un formulaire ou lit un scan.",
       "en": "When you mention a PDF, the assistant pulls out its text and tables, merges or splits files, fills a form or reads a scan."
     },
     "intro": {
-      "fr": "Un skill, c'est une fiche de consignes que votre assistant relit avant de travailler. Celui-ci lui apprend les gestes usuels sur les PDF : vous décrivez ce que vous voulez, il vous rend le fichier.",
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend les gestes usuels sur les PDF : tu décris ce que tu veux, il te rend le fichier.",
       "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it the usual moves on PDFs: you describe what you want, it hands you the file."
     },
     "tagline": {
-      "fr": "Vos PDF fusionnés, remplis ou lus en une demande.",
+      "fr": "Tes PDF fusionnés, remplis ou lus en une demande.",
       "en": "Your PDFs merged, filled or read in one request."
     },
     "without": {
-      "fr": "vous jonglez entre trois sites en ligne pour fusionner, découper ou remplir un PDF.",
+      "fr": "tu jongles entre trois sites en ligne pour fusionner, découper ou remplir un PDF.",
       "en": "you juggle three online sites to merge, split or fill a PDF."
     },
     "with": {
-      "fr": "vous dites ce que vous voulez du fichier, l'assistant vous rend le PDF prêt.",
+      "fr": "tu dis ce que tu veux du fichier, l'assistant te rend le PDF prêt.",
       "en": "you say what you want from the file, the assistant hands back the ready PDF."
     },
     "facts": [
@@ -108,15 +108,15 @@
       }
     ],
     "verify": {
-      "fr": "Joignez deux PDF et demandez de les fusionner : vous devez recevoir un seul fichier à ouvrir.",
+      "fr": "Joins deux PDF et demande de les fusionner : tu dois recevoir un seul fichier à ouvrir.",
       "en": "Attach two PDFs and ask to merge them: you should get a single file to open."
     },
     "for": {
-      "fr": "Vos clients vous envoient des PDF à remplir, à assembler ou à extraire.",
+      "fr": "Tes clients t'envoient des PDF à remplir, à assembler ou à extraire.",
       "en": "Your clients send you PDFs to fill, merge or extract from."
     },
     "not_for": {
-      "fr": "Vous ne recevez que de rares PDF, à lire une fois.",
+      "fr": "Tu ne reçois que de rares PDF, à lire une fois.",
       "en": "You rarely get PDFs, and only to read once."
     },
     "origin": {
@@ -147,7 +147,7 @@
     ],
     "limits": [
       {
-        "fr": "Un scan de mauvaise qualité se lit mal : vérifiez les chiffres importants.",
+        "fr": "Un scan de mauvaise qualité se lit mal : vérifie les chiffres importants.",
         "en": "A poor-quality scan reads badly: check the figures that matter."
       },
       {
@@ -195,17 +195,17 @@
           "fr": "Dites l'ordre des pages",
           "en": "Say the page order"
         },
-        "fr": "Précisez l'ordre et les pages à garder : l'assistant n'a pas à deviner ce qui compte pour votre client.",
+        "fr": "Précise l'ordre et les pages à garder : l'assistant n'a pas à deviner ce qui compte pour ton client.",
         "en": "Give the order and the pages to keep: the assistant does not have to guess what matters to your client.",
         "source": "https://github.com/anthropics/skills/tree/main/skills/pdf",
         "icon": "brief"
       },
       {
         "title": {
-          "fr": "Gardez l'original",
+          "fr": "Garde l'original",
           "en": "Keep the original"
         },
-        "fr": "Travaillez sur une copie : le PDF d'origine reste intact si le résultat ne vous convient pas.",
+        "fr": "Travaille sur une copie : le PDF d'origine reste intact si le résultat ne te convient pas.",
         "en": "Work on a copy: the original PDF stays untouched if you do not like the result.",
         "source": "https://github.com/anthropics/skills/tree/main/skills/pdf",
         "icon": "confirm"
@@ -222,7 +222,7 @@
         "source": "https://github.com/anthropics/skills/tree/main/skills/pdf",
         "icon": "blocked",
         "workaround": {
-          "fr": "Relisez les montants et les dates, ou redemandez un scan net au client.",
+          "fr": "Relis les montants et les dates, ou redemande un scan net au client.",
           "en": "Reread the amounts and dates, or ask the client for a clean scan."
         }
       }
@@ -247,11 +247,11 @@
   "checked_on": "2026-11-26",
   "risk": {
     "level": "runs_code",
-    "fr": "Il fait tourner du code pour traiter vos fichiers : relisez le PDF obtenu avant de l'envoyer.",
+    "fr": "Il fait tourner du code pour traiter tes fichiers : relis le PDF obtenu avant de l'envoyer.",
     "en": "It runs code to process your files: reread the resulting PDF before sending it."
   },
   "install_where": {
-    "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+    "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
     "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
   },
   "layout": "directory",

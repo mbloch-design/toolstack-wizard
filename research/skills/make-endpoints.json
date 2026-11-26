@@ -11,7 +11,7 @@
     "en": "Work with Make endpoints."
   },
   "use_case": {
-    "fr": "Lance des actions sur vos applications via le SDK ou la CLI Endpoints de Make : découverte, connexions, appels typés, écritures soumises à validation. Bêta fermée.",
+    "fr": "Lance des actions sur tes applications via le SDK ou la CLI Endpoints de Make : découverte, connexions, appels typés, écritures soumises à validation. Bêta fermée.",
     "en": "Runs app actions through the Make Endpoints SDK or CLI: discovery, connections, typed calls and writes that need approval. Closed beta."
   },
   "example": {

@@ -50,7 +50,7 @@
   "fr_fit": "ok",
   "fr_fit_note": "Aucune hypothèse locale.",
   "safety": {
-    "level": "Prudence",
+    "level": "Sûr",
     "score": 80,
     "grade": "B",
     "license": {
@@ -69,7 +69,8 @@
       "allowed_tools": null
     },
     "checked_on": "2026-11-26",
-    "tool": "scripts/analyze-skill.mjs + scan du dossier"
+    "tool": "scripts/analyze-skill.mjs + scan du dossier",
+    "note": "Licence non lisible (MIT seulement dans plugin.json) : pas de copie ni de ZIP chez nous, mais cela ne change pas le niveau de sécurité."
   },
   "status": "integrated:research/skills/notion-knowledge-capture.json"
 }

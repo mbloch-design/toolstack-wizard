@@ -6,7 +6,7 @@
   "host_tool": "figma",
   "category": "design-tools",
   "summary": {
-    "fr": "Le serveur en ligne de Figma donne à votre assistant le contexte de vos designs (composants, variables, mise en page) et, en bêta, le droit de créer et de modifier dans vos fichiers. C'est le serveur à préférer : rien à installer.",
+    "fr": "Le serveur en ligne de Figma donne à ton assistant le contexte de tes designs (composants, variables, mise en page) et, en bêta, le droit de créer et de modifier dans tes fichiers. C'est le serveur à préférer : rien à installer.",
     "en": "Figma's online server gives your assistant your designs' context (components, variables, layout) and, in beta, the ability to create and edit in your files. It is the one to prefer: nothing to install."
   },
   "card": {
@@ -14,7 +14,7 @@
     "en": "A documented mockup, nothing to install."
   },
   "meta_description": {
-    "fr": "Le serveur Figma en ligne, à choisir par défaut : rien à installer, la doc d'une maquette sans l'écrire, un écran fait de vos composants, à relire.",
+    "fr": "Le serveur Figma en ligne, à choisir par défaut : rien à installer, la doc d'une maquette sans l'écrire, un écran fait de tes composants, à relire.",
     "en": "Figma's online server, the one to pick by default: nothing to install, a mockup's spec without writing it, a screen built from your components to review."
   },
   "examples": [
@@ -28,21 +28,21 @@
     }
   ],
   "for": {
-    "fr": "Vous dessinez des interfaces dans Figma et voulez gagner du temps sur la documentation et les maquettes.",
+    "fr": "Tu dessines des interfaces dans Figma et veux gagner du temps sur la documentation et les maquettes.",
     "en": "You design interfaces in Figma and want to save time on documentation and mockups."
   },
   "not_for": {
-    "fr": "Vous ouvrez Figma de temps en temps pour une image : l'intérêt tient surtout aux fichiers d'interface.",
+    "fr": "Tu ouvres Figma de temps en temps pour une image : l'intérêt tient surtout aux fichiers d'interface.",
     "en": "You open Figma now and then for an image: the value lies mostly in interface files."
   },
   "control": [
     {
       "title": {
-        "fr": "Vos fichiers, pas plus",
+        "fr": "Tes fichiers, pas plus",
         "en": "Your files, no more"
       },
       "icon": "account",
-      "fr": "Le serveur n'accède qu'aux fichiers Figma auxquels votre compte a déjà accès.",
+      "fr": "Le serveur n'accède qu'aux fichiers Figma auxquels ton compte a déjà accès.",
       "en": "The server only reaches the Figma files your account already has access to."
     }
   ],
@@ -77,18 +77,18 @@
         "en": "Create a new Figma file named “ToolTrim test”."
       },
       "check": {
-        "fr": "Il apparaît dans vos brouillons Figma ; supprimez-le ensuite.",
+        "fr": "Il apparaît dans tes brouillons Figma ; supprime-le ensuite.",
         "en": "It appears in your Figma drafts; delete it afterwards."
       }
     }
   },
   "troubleshoot": [
     {
-      "fr": "Pour connaître votre siège et vos forfaits, demandez-lui « whoami ».",
+      "fr": "Pour connaître ton siège et tes forfaits, demande-lui « whoami ».",
       "en": "To see your seat and plans, ask it “whoami”."
     },
     {
-      "fr": "Le fichier doit appartenir au forfait de votre compte.",
+      "fr": "Le fichier doit appartenir au forfait de ton compte.",
       "en": "The file must belong to your account's plan."
     },
     {
@@ -101,7 +101,7 @@
   "access": "read_write",
   "plan": "all",
   "plan_note": {
-    "fr": "Tous les forfaits, mais 20 appels par mois sur le forfait Starter et les sièges View ou Collab ; 200 par jour avec un siège Full ou Dev payant. Écrire hors de vos brouillons demande un siège Full.",
+    "fr": "Tous les forfaits, mais 20 appels par mois sur le forfait Starter et les sièges View ou Collab ; 200 par jour avec un siège Full ou Dev payant. Écrire hors de tes brouillons demande un siège Full.",
     "en": "All plans, but 20 tool calls per month on the Starter plan and on View or Collab seats; 200 per day with a paid Full or Dev seat. Writing outside your drafts requires a Full seat."
   },
   "capabilities": [
@@ -112,7 +112,7 @@
     },
     {
       "kind": "write",
-      "fr": "Créer et modifier frames, composants, variables et auto layout dans vos fichiers",
+      "fr": "Créer et modifier frames, composants, variables et auto layout dans tes fichiers",
       "en": "Create and edit frames, components, variables and auto layout in your files"
     },
     {
@@ -188,7 +188,7 @@
     {
       "name": "get_libraries",
       "kind": "read",
-      "fr": "Lister vos bibliothèques",
+      "fr": "Lister tes bibliothèques",
       "en": "List your libraries"
     },
     {
@@ -248,7 +248,7 @@
     {
       "name": "whoami",
       "kind": "read",
-      "fr": "Lire votre compte, forfaits et sièges",
+      "fr": "Lire ton compte, forfaits et sièges",
       "en": "Read your identity, plans and seats"
     },
     {
@@ -266,7 +266,7 @@
     {
       "name": "create_new_file",
       "kind": "write",
-      "fr": "Créer un fichier vierge dans vos brouillons",
+      "fr": "Créer un fichier vierge dans tes brouillons",
       "en": "Create a blank file in your drafts"
     },
     {
@@ -444,12 +444,12 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "C'est la version à choisir par défaut : rien à installer, elle marche depuis Claude comme depuis un éditeur de code, et c'est la seule qui peut dessiner dans vos fichiers. Gardez en tête que l'écriture est en bêta : ce qu'elle produit se relit avant de partir chez le client.",
+      "fr": "C'est la version à choisir par défaut : rien à installer, elle marche depuis Claude comme depuis un éditeur de code, et c'est la seule qui peut dessiner dans tes fichiers. Garde en tête que l'écriture est en bêta : ce qu'elle produit se relit avant de partir chez le client.",
       "en": "This is the version to pick by default: nothing to install, it works from Claude as well as from a code editor, and it's the only one that can draw in your files. Bear in mind that writing is in beta: what it produces needs reviewing before it reaches a client.",
       "source": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server"
     },
     "intro": {
-      "fr": "Le serveur en ligne de Figma tourne chez Figma, pas sur votre ordinateur : vous le branchez à votre assistant et il travaille sur vos fichiers, que l'application soit ouverte ou non. Il lit une maquette pour la décrire ou la traduire en code, et peut maintenant poser frames, composants et variables dans vos fichiers. Sur le papier, c'est un stagiaire qui connaît déjà votre bibliothèque. En pratique, il faut lui rappeler qu'elle existe, et passer derrière lui.",
+      "fr": "Le serveur en ligne de Figma tourne chez Figma, pas sur ton ordinateur : tu le branches à ton assistant et il travaille sur tes fichiers, que l'application soit ouverte ou non. Il lit une maquette pour la décrire ou la traduire en code, et peut maintenant poser frames, composants et variables dans tes fichiers. Sur le papier, c'est un stagiaire qui connaît déjà ta bibliothèque. En pratique, il faut lui rappeler qu'elle existe, et passer derrière lui.",
       "en": "Figma's online server runs on Figma's side, not on your computer: you plug it into your assistant and it works on your files, whether the app is open or not. It reads a mockup to describe it or turn it into code, and can now place frames, components and variables in your files. On paper, it's an intern who already knows your library. In practice, you have to remind it the library exists, and check its work."
     },
     "situations": [
@@ -497,7 +497,7 @@
           "en": "In my draft, build a sign-in screen with the components and variables from my “Studio” library."
         },
         "gain": {
-          "fr": "Une première version, faite de vos composants.",
+          "fr": "Une première version, faite de tes composants.",
           "en": "A first version, built from your components."
         },
         "source": "https://developers.figma.com/docs/figma-mcp-server/write-to-canvas",
@@ -508,10 +508,10 @@
     "tips": [
       {
         "title": {
-          "fr": "Copiez le lien de la sélection",
+          "fr": "Copie le lien de la sélection",
           "en": "Copy the selection link"
         },
-        "fr": "Clic droit sur la frame, « Copier le lien vers la sélection », puis collez-le dans votre demande. L'assistant n'ouvre pas le lien, il en tire juste l'adresse de la frame.",
+        "fr": "Clic droit sur la frame, « Copier le lien vers la sélection », puis colle-le dans ta demande. L'assistant n'ouvre pas le lien, il en tire juste l'adresse de la frame.",
         "en": "Right-click the frame, “Copy link to selection”, then paste it into your request. The assistant doesn't open the link, it just reads the frame's address from it.",
         "source": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/",
         "community": false,
@@ -519,10 +519,10 @@
       },
       {
         "title": {
-          "fr": "Nommez votre bibliothèque",
+          "fr": "Nomme ta bibliothèque",
           "en": "Name your library"
         },
-        "fr": "Dites-lui à chaque fois d'utiliser votre bibliothèque et ses variables : il ne la repère pas tout seul. Sinon, il a tendance à coder les couleurs en dur.",
+        "fr": "Dis-lui à chaque fois d'utiliser ta bibliothèque et ses variables : il ne la repère pas tout seul. Sinon, il a tendance à coder les couleurs en dur.",
         "en": "Tell it every time to use your library and its variables: it doesn't spot it on its own. Otherwise it tends to hard-code colours.",
         "source": "https://bitovi.com/blog/figma-just-opened-the-canvas-to-agents.-heres-what-actually-happens",
         "community": true,
@@ -533,7 +533,7 @@
           "fr": "D'abord sur une copie",
           "en": "On a copy first"
         },
-        "fr": "Essayez sur un brouillon ou un double du fichier avant de toucher à la maquette validée par le client. Figma le conseille lui-même.",
+        "fr": "Essaie sur un brouillon ou un double du fichier avant de toucher à la maquette validée par le client. Figma le conseille lui-même.",
         "en": "Try it on a draft or a duplicate before touching the mockup your client signed off. Figma itself recommends this.",
         "source": "https://developers.figma.com/docs/figma-mcp-server/write-to-canvas",
         "community": false,
@@ -544,7 +544,7 @@
           "fr": "Gros fichier : le plan d'abord",
           "en": "Big file: outline first"
         },
-        "fr": "Sur une grande maquette, demandez d'abord la structure, puis le détail d'une partie seulement. D'un bloc, il en reçoit trop.",
+        "fr": "Sur une grande maquette, demande d'abord la structure, puis le détail d'une partie seulement. D'un bloc, il en reçoit trop.",
         "en": "On a large mockup, ask for the structure first, then the detail of one part only. All in one go, it gets too much.",
         "source": "https://developers.figma.com/docs/figma-mcp-server/tools-and-prompts/",
         "community": false,
@@ -552,10 +552,10 @@
       },
       {
         "title": {
-          "fr": "Un refus ? Demandez « whoami »",
+          "fr": "Un refus ? Demande « whoami »",
           "en": "Refused? Ask “whoami”"
         },
-        "fr": "Il vous dit avec quel compte vous êtes connecté, sur quel forfait et avec quel siège. C'est souvent là que se cache l'explication.",
+        "fr": "Il te dit avec quel compte tu es connecté, sur quel forfait et avec quel siège. C'est souvent là que se cache l'explication.",
         "en": "It tells you which account you're signed in with, on which plan and with which seat. That's often where the explanation hides.",
         "source": "https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/",
         "community": false,
@@ -571,7 +571,7 @@
         "fr": "Figma prévient que ce que dessine l'assistant peut demander une relecture et du nettoyage à la main.",
         "en": "Figma warns that what the assistant draws may need manual review and cleanup.",
         "workaround": {
-          "fr": "Ouvrez le fichier dans Figma après chaque étape et corrigez par petites demandes, dans la même conversation.",
+          "fr": "Ouvre le fichier dans Figma après chaque étape et corrige par petites demandes, dans la même conversation.",
           "en": "Open the file in Figma after each step and fix things with small requests, in the same chat."
         },
         "source": "https://developers.figma.com/docs/figma-mcp-server/write-to-canvas",
@@ -586,7 +586,7 @@
         "fr": "Avec un siège View ou Collab, ou sur le forfait gratuit, les lectures de fichiers sont très vite plafonnées.",
         "en": "With a View or Collab seat, or on the free plan, file reads hit their cap very quickly.",
         "workaround": {
-          "fr": "Ciblez une frame plutôt que tout le fichier ; si vous l'utilisez chaque jour, un siège Full ou Dev change la donne.",
+          "fr": "Cible une frame plutôt que tout le fichier ; si tu l'utilises chaque jour, un siège Full ou Dev change la donne.",
           "en": "Target one frame rather than the whole file; if you use it daily, a Full or Dev seat changes everything."
         },
         "source": "https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/",
@@ -613,10 +613,10 @@
           "fr": "Ni images ni polices locales",
           "en": "No images, no local fonts"
         },
-        "fr": "Il n'ajoute pas d'image tout seul et n'utilise que les polices envoyées sur votre compte Figma, pas celles installées sur votre ordinateur.",
+        "fr": "Il n'ajoute pas d'image tout seul et n'utilise que les polices envoyées sur ton compte Figma, pas celles installées sur ton ordinateur.",
         "en": "It doesn't add images on its own, and only uses fonts uploaded to your Figma account, not those installed on your computer.",
         "workaround": {
-          "fr": "Envoyez vos polices sur Figma et placez les images vous-même, ou demandez-lui de les téléverser d'abord.",
+          "fr": "Envoie tes polices sur Figma et place les images toi-même, ou demande-lui de les téléverser d'abord.",
           "en": "Upload your fonts to Figma and place images yourself, or ask it to upload them first."
         },
         "source": "https://developers.figma.com/docs/figma-mcp-server/write-to-canvas",

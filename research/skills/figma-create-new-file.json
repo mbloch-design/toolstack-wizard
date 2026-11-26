@@ -11,11 +11,11 @@
   "server": "figma-mcp",
   "category": "design-tools",
   "summary": {
-    "fr": "Créer un fichier Design ou FigJam vierge dans vos brouillons.",
+    "fr": "Créer un fichier Design ou FigJam vierge dans tes brouillons.",
     "en": "Create a blank Design or FigJam file in your drafts."
   },
   "use_case": {
-    "fr": "Crée un fichier de design ou un tableau FigJam vierge dans vos brouillons.",
+    "fr": "Crée un fichier de design ou un tableau FigJam vierge dans tes brouillons.",
     "en": "Creates a blank design file or FigJam board in your drafts."
   },
   "example": {
@@ -23,7 +23,7 @@
     "en": "Create a blank FigJam board named June workshop in my drafts."
   },
   "meta_description": {
-    "fr": "Skill officiel Figma pour Claude Code et Cursor : crée un fichier Design ou FigJam vierge dans vos brouillons. Inclus au plugin Figma. Serveur : Figma MCP.",
+    "fr": "Skill officiel Figma pour Claude Code et Cursor : crée un fichier Design ou FigJam vierge dans tes brouillons. Inclus au plugin Figma. Serveur : Figma MCP.",
     "en": "Official Figma skill for Claude Code and Cursor: creates a blank Design or FigJam file in your drafts. Included with the Figma plugin. Server: Figma MCP."
   },
   "agents": [
@@ -36,7 +36,7 @@
       "client": "any",
       "type": "steps",
       "value": {
-        "fr": "Installez le plugin Figma dans l'un de ces outils : les skills sont inclus automatiquement.",
+        "fr": "Installe le plugin Figma dans l'un de ces outils : les skills sont inclus automatiquement.",
         "en": "When you install the Figma plugin in one of these tools, the skills are included automatically."
       }
     },

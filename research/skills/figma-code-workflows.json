@@ -36,7 +36,7 @@
       "client": "any",
       "type": "steps",
       "value": {
-        "fr": "Installez le plugin Figma dans l'un de ces outils : les skills sont inclus automatiquement.",
+        "fr": "Installe le plugin Figma dans l'un de ces outils : les skills sont inclus automatiquement.",
         "en": "When you install the Figma plugin in one of these tools, the skills are included automatically."
       }
     },

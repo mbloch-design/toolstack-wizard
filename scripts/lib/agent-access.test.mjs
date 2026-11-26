@@ -181,6 +181,8 @@ describe("safetyLevel", () => {
     expect(safetyLevel({ ...base, scripts: ["scripts/a.py"] })).toBe("review");
     expect(safetyLevel({ ...base, packages: ["docx"] })).toBe("review");
     expect(safetyLevel({ ...base, network: ["curl"] })).toBe("careful");
-    expect(safetyLevel({ ...base, scripts: ["scripts/a.py"], license: { id: "unknown", redistribute: false } })).toBe("careful");
+    expect(safetyLevel({ ...base, license: { id: "unknown", redistribute: false } })).toBe("safe");
+    expect(safetyLevel({ ...base, scripts: ["scripts/a.py"], license: { id: "unknown", redistribute: false } })).toBe("review");
+    expect(safetyLevel({ ...base, network: ["WebFetch"], license: { id: "unknown", redistribute: false } })).toBe("careful");
   });
 });

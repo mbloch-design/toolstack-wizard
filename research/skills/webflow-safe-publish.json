@@ -58,24 +58,24 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Une coquille en ligne un vendredi soir, on connaît : ce skill remet une pause avant le bouton. Récapitulatif des changements, puis votre « oui », sinon rien ne part.",
+      "fr": "Une coquille en ligne un vendredi soir, on connaît : ce skill remet une pause avant le bouton. Récapitulatif des changements, puis ton « oui », sinon rien ne part.",
       "en": "A typo live on a Friday night, we know the feeling: this skill puts a pause back before the button. A recap of the changes, then your yes, or nothing goes out.",
       "source": "https://developers.webflow.com/mcp/reference/skills"
     },
     "what": {
-      "fr": "Quand vous demandez à votre assistant de publier votre site Webflow, il vous montre d'abord ce qui a changé et ne publie qu'après votre accord. Plus de mise en ligne qui part sans relecture.",
+      "fr": "Quand tu demandes à ton assistant de publier ton site Webflow, il te montre d'abord ce qui a changé et ne publie qu'après ton accord. Plus de mise en ligne qui part sans relecture.",
       "en": "When you ask your assistant to publish your Webflow site, it first shows what changed and only publishes once you agree. No more going live without a last look."
     },
     "verify": {
-      "fr": "Demandez à votre assistant « Publie mon site » : il doit d'abord montrer les changements et attendre votre accord.",
+      "fr": "Demande à ton assistant « Publie mon site » : il doit d'abord montrer les changements et attendre ton accord.",
       "en": "Ask your assistant to publish your site: it should first show the changes and wait for your approval."
     },
     "for": {
-      "fr": "Vous publiez des modifications de site pour vos clients et voulez les relire avant qu'elles partent.",
+      "fr": "Tu publies des modifications de site pour tes clients et veux les relire avant qu'elles partent.",
       "en": "You publish site changes for clients and want to review them before they go out."
     },
     "not_for": {
-      "fr": "Vous ne demandez jamais un audit du site avec cette fiche : elle ne fait que préparer la publication.",
+      "fr": "Tu ne demandes jamais un audit du site avec cette fiche : elle ne fait que préparer la publication.",
       "en": "You never ask this skill for a site audit: it only prepares the publish."
     },
     "origin": {
@@ -84,7 +84,7 @@
     },
     "contains": [
       {
-        "fr": "Vous montrer ce qui a changé depuis la dernière mise en ligne.",
+        "fr": "Te montrer ce qui a changé depuis la dernière mise en ligne.",
         "en": "Show you what changed since the last publish."
       },
       {
@@ -92,11 +92,11 @@
         "en": "Run checks before going live."
       },
       {
-        "fr": "Attendre votre confirmation explicite avant de publier.",
+        "fr": "Attendre ta confirmation explicite avant de publier.",
         "en": "Wait for your explicit confirmation before publishing."
       },
       {
-        "fr": "Laisser votre configuration MCP telle quelle.",
+        "fr": "Laisser ta configuration MCP telle quelle.",
         "en": "Leave your MCP configuration as it is."
       }
     ],
@@ -147,17 +147,17 @@
     "tips": [
       {
         "title": {
-          "fr": "Lisez le plan avant d'approuver",
+          "fr": "Lis le plan avant d'approuver",
           "en": "Read the plan before approving"
         },
-        "fr": "Le plan liste ce qui a changé : relisez-le comme une dernière correction de ce qui va partir.",
+        "fr": "Le plan liste ce qui a changé : relis-le comme une dernière correction de ce qui va partir.",
         "en": "The plan lists what changed: read it as a final proofread of what is about to go out.",
         "source": "https://developers.webflow.com/mcp/reference/skills",
         "icon": "approve"
       },
       {
         "title": {
-          "fr": "Ne confirmez pas à l'aveugle",
+          "fr": "Ne confirme pas à l'aveugle",
           "en": "Do not confirm blindly"
         },
         "fr": "La confirmation est la dernière barrière : un oui donné sans lire le plan ne la sert pas.",
@@ -175,7 +175,7 @@
         "fr": "Sans le serveur MCP Webflow configuré, le skill ne peut ni lire le site ni le publier.",
         "en": "Without the Webflow MCP server configured, the skill cannot read the site or publish it.",
         "workaround": {
-          "fr": "Configurez le serveur MCP Webflow dans votre agent, puis relancez la demande.",
+          "fr": "Configure le serveur MCP Webflow dans ton agent, puis relance la demande.",
           "en": "Configure the Webflow MCP server in your agent, then repeat the request."
         },
         "source": "https://developers.webflow.com/mcp/reference/skills",
@@ -193,7 +193,7 @@
       }
     ],
     "intro": {
-      "fr": "Un skill, c'est une marche à suivre que votre assistant applique à votre place. Celui-ci en a une pour publier : il vous montre les changements, lance des contrôles, puis attend votre accord. Il s'ajoute avec une commande, dans un outil de code.",
+      "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci en a une pour publier : il te montre les changements, lance des contrôles, puis attend ton accord. Il s'ajoute avec une commande, dans un outil de code.",
       "en": "A skill is a procedure your assistant follows for you. This one covers publishing: it shows the changes, runs checks, then waits for your agreement. You add it with one command, in a coding tool."
     },
     "tagline": {
@@ -201,11 +201,11 @@
       "en": "A last look before every publish."
     },
     "without": {
-      "fr": "l'assistant publie dès que vous le demandez.",
+      "fr": "l'assistant publie dès que tu le demandes.",
       "en": "the assistant publishes as soon as you ask."
     },
     "with": {
-      "fr": "il vous montre les changements et attend votre oui.",
+      "fr": "il te montre les changements et attend ton oui.",
       "en": "it shows you the changes and waits for your yes."
     },
     "facts": [

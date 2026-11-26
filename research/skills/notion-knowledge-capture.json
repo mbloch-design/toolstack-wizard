@@ -36,7 +36,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Connectez Notion dans Claude (Customize > Connectors), puis importez le dossier du skill en ZIP depuis Customize > Skills.",
+        "fr": "Connecte Notion dans Claude (Customize > Connectors), puis importe le dossier du skill en ZIP depuis Customize > Skills.",
         "en": "Connect Notion in Claude (Customize > Connectors), then import the skill folder as a ZIP from Customize > Skills."
       }
     },
@@ -69,28 +69,28 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si vos clients vivent dans Notion, c'est lui qui transforme vos notes d'appel en page propre avant que vous ayez oublié ce qui s'est dit. Il ne devine pas les décisions : il range ce que vous lui donnez.",
+      "fr": "Si tes clients vivent dans Notion, c'est lui qui transforme tes notes d'appel en page propre avant que tu aies oublié ce qui s'est dit. Il ne devine pas les décisions : il range ce que tu lui donnes.",
       "en": "If your clients live in Notion, it turns your call notes into a clean page before you forget what was said. It does not guess decisions: it files what you give it.",
       "source": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture"
     },
     "what": {
-      "fr": "Vous donnez des notes ou une conversation : l'assistant les range dans la bonne page Notion, avec la structure qui convient au contenu.",
+      "fr": "Tu donnes des notes ou une conversation : l'assistant les range dans la bonne page Notion, avec la structure qui convient au contenu.",
       "en": "You give notes or a conversation: the assistant files them in the right Notion page, with the structure that suits the content."
     },
     "intro": {
-      "fr": "Un skill, c'est une fiche de consignes que votre assistant relit avant de travailler. Celui-ci lui apprend à ranger des notes dans Notion sans rien inventer : décisions, raisons et questions restent fidèles à ce qui a été dit.",
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à ranger des notes dans Notion sans rien inventer : décisions, raisons et questions restent fidèles à ce qui a été dit.",
       "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to file notes in Notion without inventing anything: decisions, reasons and questions stay faithful to what was said."
     },
     "tagline": {
-      "fr": "Vos notes d'appel rangées dans Notion, sans les retaper.",
+      "fr": "Tes notes d'appel rangées dans Notion, sans les retaper.",
       "en": "Your call notes filed in Notion, without retyping."
     },
     "without": {
-      "fr": "vous retapez vos notes dans Notion et vous perdez la moitié des décisions.",
+      "fr": "tu retapes tes notes dans Notion et tu perds la moitié des décisions.",
       "en": "you retype your notes into Notion and lose half the decisions."
     },
     "with": {
-      "fr": "vous collez vos notes, l'assistant crée la page, avec décisions et actions.",
+      "fr": "tu colles tes notes, l'assistant crée la page, avec décisions et actions.",
       "en": "you paste your notes, the assistant creates the page, with decisions and actions."
     },
     "facts": [
@@ -103,20 +103,20 @@
         "en": "Needs the Notion connector"
       },
       {
-        "fr": "Écrit dans votre Notion",
+        "fr": "Écrit dans ton Notion",
         "en": "Writes into your Notion"
       }
     ],
     "verify": {
-      "fr": "Collez deux lignes de notes et demandez une page : un brouillon doit vous être proposé avant toute création.",
+      "fr": "Colle deux lignes de notes et demande une page : un brouillon doit t'être proposé avant toute création.",
       "en": "Paste two lines of notes and ask for a page: a draft should be offered before anything is created."
     },
     "for": {
-      "fr": "Vous tenez le suivi de vos clients dans Notion et prenez des notes en rendez-vous.",
+      "fr": "Tu tiens le suivi de tes clients dans Notion et prends des notes en rendez-vous.",
       "en": "You keep your client follow-up in Notion and take notes in meetings."
     },
     "not_for": {
-      "fr": "Vous n'utilisez pas Notion pour vos clients.",
+      "fr": "Tu n'utilises pas Notion pour tes clients.",
       "en": "You do not use Notion for your clients."
     },
     "origin": {
@@ -137,7 +137,7 @@
         "en": "Links to sources and related pages."
       },
       {
-        "fr": "Un brouillon d'abord quand vous le demandez.",
+        "fr": "Un brouillon d'abord quand tu le demandes.",
         "en": "A draft first when you ask for one."
       }
     ],
@@ -184,20 +184,20 @@
     "tips": [
       {
         "title": {
-          "fr": "Demandez un brouillon",
+          "fr": "Demande un brouillon",
           "en": "Ask for a draft"
         },
-        "fr": "Dites que vous voulez un brouillon : rien n'est publié tant que vous n'avez pas relu.",
+        "fr": "Dis que tu veux un brouillon : rien n'est publié tant que tu n'as pas relu.",
         "en": "Say you want a draft: nothing is published until you have reread it.",
         "source": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture",
         "icon": "draft"
       },
       {
         "title": {
-          "fr": "Nommez la page cible",
+          "fr": "Nomme la page cible",
           "en": "Name the target page"
         },
-        "fr": "Donnez le nom de la page ou de la base : l'assistant n'a pas à chercher et ne se trompe pas de client.",
+        "fr": "Donne le nom de la page ou de la base : l'assistant n'a pas à chercher et ne se trompe pas de client.",
         "en": "Give the page or database name: the assistant does not have to search and does not mix up clients.",
         "source": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture",
         "icon": "link"
@@ -214,7 +214,7 @@
         "source": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture",
         "icon": "rights",
         "workaround": {
-          "fr": "Indiquez la page cible et vérifiez les droits de partage avant d'envoyer le lien.",
+          "fr": "Indique la page cible et vérifie les droits de partage avant d'envoyer le lien.",
           "en": "Name the target page and check the sharing rights before sending the link."
         }
       }
@@ -239,11 +239,11 @@
   "checked_on": "2026-11-26",
   "risk": {
     "level": "network",
-    "fr": "Il écrit dans votre Notion : demandez un brouillon d'abord et relisez avant de partager la page.",
+    "fr": "Il écrit dans ton Notion : demande un brouillon d'abord et relis avant de partager la page.",
     "en": "It writes into your Notion: ask for a draft first and reread before sharing the page."
   },
   "install_where": {
-    "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+    "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
     "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
   },
   "layout": "directory",

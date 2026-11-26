@@ -32,7 +32,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Ouvrez Customize > Skills et activez ce skill avec son interrupteur : il y figure déjà.",
+        "fr": "Ouvre Customize > Skills et active ce skill avec son interrupteur : il y figure déjà.",
         "en": "Open Customize > Skills and turn this skill on with its toggle: it is already listed."
       }
     },
@@ -40,7 +40,7 @@
       "client": "claude-code",
       "type": "steps",
       "value": {
-        "fr": "Copiez le dossier du skill (skills/pptx du dépôt d'Anthropic) dans ~/.claude/skills/ pour vous, ou .claude/skills/ pour un projet.",
+        "fr": "Copie le dossier du skill (skills/pptx du dépôt d'Anthropic) dans ~/.claude/skills/ pour toi, ou .claude/skills/ pour un projet.",
         "en": "Copy the skill's folder (skills/pptx from Anthropic's repository) into ~/.claude/skills/ for yourself, or .claude/skills/ for a project."
       }
     }
@@ -67,28 +67,28 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Quand le pitch client doit tenir dans un PowerPoint pour demain, il vous évite la soirée de copier-coller de diapositives. Pour la touche finale, gardez la main.",
+      "fr": "Quand le pitch client doit tenir dans un PowerPoint pour demain, il t'évite la soirée de copier-coller de diapositives. Pour la touche finale, garde la main.",
       "en": "When the client pitch has to fit a PowerPoint by tomorrow, it spares you the evening of pasting slides. For the final touch, keep your hands on it.",
       "source": "https://github.com/anthropics/skills/tree/main/skills/pptx"
     },
     "what": {
-      "fr": "Quand vous demandez une présentation (un pitch, une restitution de mission), l'assistant crée le fichier PowerPoint avec ses diapositives, ou retouche le vôtre.",
+      "fr": "Quand tu demandes une présentation (un pitch, une restitution de mission), l'assistant crée le fichier PowerPoint avec ses diapositives, ou retouche le tien.",
       "en": "When you ask for a presentation (a pitch, a project debrief), the assistant builds the PowerPoint file with its slides, or edits yours."
     },
     "intro": {
-      "fr": "Un skill, c'est une fiche de consignes que votre assistant relit avant de travailler. Celui-ci lui apprend à monter une présentation PowerPoint : vous décrivez le sujet, il vous rend un fichier à projeter.",
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à monter une présentation PowerPoint : tu décris le sujet, il te rend un fichier à projeter.",
       "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to build a PowerPoint deck: you describe the subject, it hands you a file to present."
     },
     "tagline": {
-      "fr": "Une présentation PowerPoint montée pour vous, pas un plan à habiller.",
+      "fr": "Une présentation PowerPoint montée pour toi, pas un plan à habiller.",
       "en": "A PowerPoint deck built for you, not an outline to dress up."
     },
     "without": {
-      "fr": "l'assistant vous donne un plan de diapositives, et vous passez la soirée à les monter.",
+      "fr": "l'assistant te donne un plan de diapositives, et tu passes la soirée à les monter.",
       "en": "the assistant gives you a slide outline, and you spend the evening building the slides."
     },
     "with": {
-      "fr": "il vous rend le fichier .pptx, avec ses diapositives mises en page, et vérifie le rendu en images.",
+      "fr": "il te rend le fichier .pptx, avec ses diapositives mises en page, et vérifie le rendu en images.",
       "en": "it hands you the .pptx file with its slides laid out, and checks the rendering as images."
     },
     "facts": [
@@ -106,15 +106,15 @@
       }
     ],
     "verify": {
-      "fr": "Demandez une présentation de trois diapositives : vous devez recevoir un fichier .pptx à ouvrir.",
+      "fr": "Demande une présentation de trois diapositives : tu dois recevoir un fichier .pptx à ouvrir.",
       "en": "Ask for a three-slide presentation: you should get a .pptx file to open."
     },
     "for": {
-      "fr": "Vous préparez des pitchs, des restitutions ou des propositions en présentation.",
+      "fr": "Tu prépares des pitchs, des restitutions ou des propositions en présentation.",
       "en": "You prepare pitches, debriefs or proposals as presentations."
     },
     "not_for": {
-      "fr": "Vos présentations sont déjà montées et il ne vous manque que du contenu.",
+      "fr": "Tes présentations sont déjà montées et il ne te manque que du contenu.",
       "en": "Your decks are already built and you only lack content."
     },
     "origin": {
@@ -127,7 +127,7 @@
         "en": "Create a presentation from a theme, slide layouts and text placeholders."
       },
       {
-        "fr": "Retoucher une présentation existante ou un modèle de votre marque.",
+        "fr": "Retoucher une présentation existante ou un modèle de ta marque.",
         "en": "Edit an existing presentation or a template of your brand."
       },
       {
@@ -145,7 +145,7 @@
     ],
     "limits": [
       {
-        "fr": "Certaines polices (Georgia, Impact…) sont difficiles à contrôler : le rendu de vérification peut différer de ce que verra votre client.",
+        "fr": "Certaines polices (Georgia, Impact…) sont difficiles à contrôler : le rendu de vérification peut différer de ce que verra ton client.",
         "en": "Some fonts (Georgia, Impact…) are hard to check: the verification render may differ from what your client sees."
       },
       {
@@ -172,7 +172,7 @@
       },
       {
         "title": {
-          "fr": "Votre restitution de mission",
+          "fr": "Ta restitution de mission",
           "en": "Your project debrief"
         },
         "ask": {
@@ -190,20 +190,20 @@
     "tips": [
       {
         "title": {
-          "fr": "Partez du modèle de votre marque",
+          "fr": "Pars du modèle de ta marque",
           "en": "Start from your brand template"
         },
-        "fr": "Si vous avez un modèle PowerPoint à vos couleurs, donnez-le : le skill sait retoucher un modèle existant plutôt que d'en inventer un.",
+        "fr": "Si tu as un modèle PowerPoint à tes couleurs, donne-le : le skill sait retoucher un modèle existant plutôt que d'en inventer un.",
         "en": "If you have a PowerPoint template in your colours, give it: the skill knows how to edit an existing template rather than invent one.",
         "source": "https://github.com/anthropics/skills/tree/main/skills/pptx",
         "icon": "brand"
       },
       {
         "title": {
-          "fr": "Ouvrez le fichier avant d'envoyer",
+          "fr": "Ouvre le fichier avant d'envoyer",
           "en": "Open the file before sending"
         },
-        "fr": "Le skill contrôle le rendu en images, mais ouvrez la présentation chez vous avant de l'envoyer au client.",
+        "fr": "Le skill contrôle le rendu en images, mais ouvre la présentation chez toi avant de l'envoyer au client.",
         "en": "The skill checks the rendering as images, but open the deck yourself before sending it to the client.",
         "source": "https://github.com/anthropics/skills/tree/main/skills/pptx",
         "icon": "confirm"
@@ -220,7 +220,7 @@
         "source": "https://github.com/anthropics/skills/tree/main/skills/pptx",
         "icon": "brand",
         "workaround": {
-          "fr": "Ouvrez le fichier dans PowerPoint et regardez les diapositives avant de l'envoyer.",
+          "fr": "Ouvre le fichier dans PowerPoint et regarde les diapositives avant de l'envoyer.",
           "en": "Open the file in PowerPoint and look at the slides before sending it."
         }
       }
@@ -245,7 +245,7 @@
   "checked_on": "2026-11-26",
   "risk": {
     "level": "runs_code",
-    "fr": "Il fait tourner du code pour fabriquer le fichier : relisez le résultat avant de l'envoyer.",
+    "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
     "en": "It runs code to build the file: reread the result before sending it."
   },
   "analysis": {
@@ -295,7 +295,7 @@
     }
   },
   "install_where": {
-    "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : pour vous (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
+    "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : pour toi (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
     "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: for you (~/.claude/skills/) or for a single project (.claude/skills/)."
   }
 }

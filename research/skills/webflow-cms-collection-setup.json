@@ -11,7 +11,7 @@
     "en": "Create collections with their fields and relationships."
   },
   "use_case": {
-    "fr": "Crée une nouvelle collection CMS avec les champs et les relations que vous indiquez.",
+    "fr": "Crée une nouvelle collection CMS avec les champs et les relations que tu indiques.",
     "en": "Creates a new CMS collection with the fields and relationships you specify."
   },
   "example": {

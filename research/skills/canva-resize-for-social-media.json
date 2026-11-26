@@ -36,7 +36,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Connectez Canva dans Claude (Customize > Connectors), puis importez le ZIP du skill depuis Customize > Skills.",
+        "fr": "Connecte Canva dans Claude (Customize > Connectors), puis importe le ZIP du skill depuis Customize > Skills.",
         "en": "Connect Canva in Claude (Customize > Connectors), then import the skill's ZIP from Customize > Skills."
       }
     },
@@ -69,28 +69,28 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "La corvée du lundi matin, un visuel à refaire en cinq formats, devient une demande. Regardez quand même les textes sur les formats verticaux, c'est là que ça se coupe.",
+      "fr": "La corvée du lundi matin, un visuel à refaire en cinq formats, devient une demande. Regarde quand même les textes sur les formats verticaux, c'est là que ça se coupe.",
       "en": "The Monday-morning chore, one visual to redo in five formats, becomes a single request. Still look at the text on vertical formats, that is where things get cut.",
       "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-resize-for-social-media"
     },
     "what": {
-      "fr": "Vous indiquez un design Canva et les réseaux visés : l'assistant crée une version adaptée pour chacun.",
+      "fr": "Tu indiques un design Canva et les réseaux visés : l'assistant crée une version adaptée pour chacun.",
       "en": "You point to a Canva design and the networks you target: the assistant creates an adapted version for each."
     },
     "intro": {
-      "fr": "Un skill, c'est une fiche de consignes que votre assistant relit avant de travailler. Celui-ci connaît les formats de chaque réseau et fabrique les déclinaisons à votre place.",
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci connaît les formats de chaque réseau et fabrique les déclinaisons à ta place.",
       "en": "A skill is a sheet of instructions your assistant rereads before it works. This one knows each network's formats and builds the versions for you."
     },
     "tagline": {
-      "fr": "Un visuel, toutes les déclinaisons pour vos réseaux.",
+      "fr": "Un visuel, toutes les déclinaisons pour tes réseaux.",
       "en": "One visual, every version for your networks."
     },
     "without": {
-      "fr": "vous redimensionnez à la main le même visuel pour chaque réseau.",
+      "fr": "tu redimensionnes à la main le même visuel pour chaque réseau.",
       "en": "you resize the same visual by hand for each network."
     },
     "with": {
-      "fr": "vous nommez le visuel et les réseaux, l'assistant crée chaque version.",
+      "fr": "tu nommes le visuel et les réseaux, l'assistant crée chaque version.",
       "en": "you name the visual and the networks, the assistant creates each version."
     },
     "facts": [
@@ -108,15 +108,15 @@
       }
     ],
     "verify": {
-      "fr": "Donnez le nom d'un design et demandez une version pour deux réseaux : deux nouveaux designs doivent apparaître dans Canva.",
+      "fr": "Donne le nom d'un design et demande une version pour deux réseaux : deux nouveaux designs doivent apparaître dans Canva.",
       "en": "Give a design's name and ask for a version for two networks: two new designs should appear in Canva."
     },
     "for": {
-      "fr": "Vous gérez les réseaux sociaux d'un client avec des visuels Canva.",
+      "fr": "Tu gères les réseaux sociaux d'un client avec des visuels Canva.",
       "en": "You manage a client's social networks with Canva visuals."
     },
     "not_for": {
-      "fr": "Vous créez chaque visuel de zéro, pour un seul réseau.",
+      "fr": "Tu crées chaque visuel de zéro, pour un seul réseau.",
       "en": "You create each visual from scratch, for a single network."
     },
     "origin": {
@@ -139,7 +139,7 @@
     ],
     "limits": [
       {
-        "fr": "Le redimensionnement automatique peut couper un texte : relisez chaque version.",
+        "fr": "Le redimensionnement automatique peut couper un texte : relis chaque version.",
         "en": "Automatic resizing can cut off text: reread each version."
       }
     ],
@@ -180,20 +180,20 @@
     "tips": [
       {
         "title": {
-          "fr": "Nommez les réseaux",
+          "fr": "Nomme les réseaux",
           "en": "Name the networks"
         },
-        "fr": "Listez les réseaux voulus : sans précision, l'assistant prend un jeu de formats par défaut.",
+        "fr": "Liste les réseaux voulus : sans précision, l'assistant prend un jeu de formats par défaut.",
         "en": "List the networks you want: without precision, the assistant takes a default set of formats.",
         "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-resize-for-social-media",
         "icon": "brief"
       },
       {
         "title": {
-          "fr": "Gardez l'original",
+          "fr": "Garde l'original",
           "en": "Keep the original"
         },
-        "fr": "Le skill crée des copies : votre design de départ reste tel quel, vous pouvez le reprendre.",
+        "fr": "Le skill crée des copies : ton design de départ reste tel quel, tu peux le reprendre.",
         "en": "The skill creates copies: your starting design stays as it is, so you can go back to it.",
         "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-resize-for-social-media",
         "icon": "confirm"
@@ -210,7 +210,7 @@
         "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-resize-for-social-media",
         "icon": "blocked",
         "workaround": {
-          "fr": "Ouvrez chaque version dans Canva et ajustez les textes avant de publier.",
+          "fr": "Ouvre chaque version dans Canva et ajuste les textes avant de publier.",
           "en": "Open each version in Canva and adjust the text before posting."
         }
       }
@@ -235,11 +235,11 @@
   "checked_on": "2026-11-26",
   "risk": {
     "level": "network",
-    "fr": "Il crée de nouveaux designs dans votre compte Canva à partir du vôtre : vérifiez chaque version.",
+    "fr": "Il crée de nouveaux designs dans ton compte Canva à partir du tien : vérifie chaque version.",
     "en": "It creates new designs in your Canva account from yours: check each version."
   },
   "install_where": {
-    "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+    "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
     "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
   },
   "layout": "directory",

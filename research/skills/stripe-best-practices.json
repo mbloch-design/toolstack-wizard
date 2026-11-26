@@ -64,24 +64,24 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si vous codez vous-même votre encaissement, c'est le relecteur que vous n'avez pas : il pose les bonnes questions avant le premier paiement de test. Sans code de votre côté, ce n'est pas pour vous.",
+      "fr": "Si tu codes toi-même ton encaissement, c'est le relecteur que tu n'as pas : il pose les bonnes questions avant le premier paiement de test. Sans code de ton côté, ce n'est pas pour toi.",
       "en": "If you code your own checkout, this is the reviewer you do not have: it asks the right questions before the first test payment. If you do not write code, it is not for you.",
       "source": "https://docs.stripe.com/skills.md"
     },
     "what": {
-      "fr": "Quand votre assistant de code construit vos paiements Stripe, il s'appuie sur les bonnes pratiques de Stripe : quelle API choisir, comment gérer abonnements et taxes, où ranger vos clés secrètes.",
+      "fr": "Quand ton assistant de code construit tes paiements Stripe, il s'appuie sur les bonnes pratiques de Stripe : quelle API choisir, comment gérer abonnements et taxes, où ranger tes clés secrètes.",
       "en": "When your coding assistant builds your Stripe payments, it leans on Stripe's own best practices: which API to pick, how to handle subscriptions and tax, where to keep your secret keys."
     },
     "verify": {
-      "fr": "Demandez à votre assistant quels skills il connaît : stripe-best-practices doit figurer dans sa réponse.",
+      "fr": "Demande à ton assistant quels skills il connaît : stripe-best-practices doit figurer dans sa réponse.",
       "en": "Ask your assistant which skills it knows: stripe-best-practices should appear in its answer."
     },
     "for": {
-      "fr": "Vous hésitez entre plusieurs façons d'encaisser votre premier paiement Stripe et vous voulez le bon choix dès le départ.",
+      "fr": "Tu hésites entre plusieurs façons d'encaisser ton premier paiement Stripe et tu veux le bon choix dès le départ.",
       "en": "You are torn between several ways to take your first Stripe payment and want the right choice from the start."
     },
     "not_for": {
-      "fr": "Vous cherchez les données de votre compte en production : cette fiche ne les lit pas, il faut le serveur MCP Stripe.",
+      "fr": "Tu cherches les données de ton compte en production : cette fiche ne les lit pas, il faut le serveur MCP Stripe.",
       "en": "You want live account data: this skill does not read it, the Stripe MCP server does."
     },
     "origin": {
@@ -90,7 +90,7 @@
     },
     "contains": [
       {
-        "fr": "Choisir entre Checkout Sessions et PaymentIntents selon votre cas.",
+        "fr": "Choisir entre Checkout Sessions et PaymentIntents selon ton cas.",
         "en": "Choosing between Checkout Sessions and PaymentIntents for your case."
       },
       {
@@ -160,17 +160,17 @@
           "fr": "Deux jeux de clés d'emblée",
           "en": "Two key sets, right away"
         },
-        "fr": "Gardez une clé pour le test et une pour le réel, dès le départ, pour ne jamais mélanger les deux.",
+        "fr": "Garde une clé pour le test et une pour le réel, dès le départ, pour ne jamais mélanger les deux.",
         "en": "Keep one key for testing and one for live payments from the start, so the two never mix.",
         "source": "https://docs.stripe.com/.well-known/skills/index.json",
         "icon": "key"
       },
       {
         "title": {
-          "fr": "Décrivez votre modèle d'abord",
+          "fr": "Décris ton modèle d'abord",
           "en": "Describe your model first"
         },
-        "fr": "Dites à l'assistant si vous vendez un paiement unique, un abonnement ou une place de marché : le choix d'architecture en dépend.",
+        "fr": "Dis à l'assistant si tu vends un paiement unique, un abonnement ou une place de marché : le choix d'architecture en dépend.",
         "en": "Tell the assistant whether you sell a one-off payment, a subscription or a marketplace: the architecture choice depends on it.",
         "source": "https://docs.stripe.com/.well-known/skills/index.json",
         "icon": "brief"
@@ -185,7 +185,7 @@
         "fr": "Installée avec npx, elle ne se met pas à jour seule et peut garder des conseils dépassés.",
         "en": "Installed with npx, it does not update on its own and may keep outdated advice.",
         "workaround": {
-          "fr": "Lancez la mise à jour de temps en temps, ou passez par le plugin Stripe, qui se met à jour seul.",
+          "fr": "Lance la mise à jour de temps en temps, ou passe par le plugin Stripe, qui se met à jour seul.",
           "en": "Update it from time to time, or use the Stripe plugin, which keeps itself up to date."
         },
         "source": "https://docs.stripe.com/skills.md",
@@ -203,7 +203,7 @@
       }
     ],
     "intro": {
-      "fr": "Un skill, c'est un guide que votre assistant de code relit avant de travailler. Celui-ci vient de Stripe : vous l'ajoutez avec une commande, et l'assistant l'applique quand vous lui demandez de brancher des paiements.",
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe : tu l'ajoutes avec une commande, et l'assistant l'applique quand tu lui demandes de brancher des paiements.",
       "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe: you add it with one command, and the assistant applies it when you ask it to wire up payments."
     },
     "tagline": {
@@ -211,7 +211,7 @@
       "en": "Stripe's own rules for coding a payment without getting it wrong."
     },
     "without": {
-      "fr": "votre assistant de code devine comment brancher Stripe.",
+      "fr": "ton assistant de code devine comment brancher Stripe.",
       "en": "your coding assistant guesses how to wire up Stripe."
     },
     "with": {

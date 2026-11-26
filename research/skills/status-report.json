@@ -36,7 +36,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Téléchargez le ZIP du skill sur cette page, puis importez-le depuis Customize > Skills avec « Upload a skill ».",
+        "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Customize > Skills avec « Upload a skill ».",
         "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
       }
     },
@@ -52,7 +52,7 @@
     }
   ],
   "requires": {
-    "fr": "Dans Claude : l'exécution de code activée, et vos notes ou l'état du projet à résumer.",
+    "fr": "Dans Claude : l'exécution de code activée, et tes notes ou l'état du projet à résumer.",
     "en": "In Claude: code execution turned on, and your notes or the project's state to summarise."
   },
   "verified_on": "2026-11-26",
@@ -69,16 +69,16 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Le point du vendredi, toujours le même, que vous repoussez : il vous donne la trame et vous n'avez plus qu'à vérifier les faits. Pensé pour une équipe, il demande un peu d'élagage pour un free seul.",
+      "fr": "Le point du vendredi, toujours le même, que tu repousses : il te donne la trame et tu n'as plus qu'à vérifier les faits. Pensé pour une équipe, il demande un peu d'élagage pour un free seul.",
       "en": "The Friday update, always the same, that you keep putting off: it gives you the frame and you only check the facts. Designed for a team, it needs some pruning for a solo freelancer.",
       "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report"
     },
     "what": {
-      "fr": "Vous donnez vos notes de la semaine : l'assistant rend un point d'avancement structuré, avec un état général, les risques et les décisions attendues.",
+      "fr": "Tu donnes tes notes de la semaine : l'assistant rend un point d'avancement structuré, avec un état général, les risques et les décisions attendues.",
       "en": "You give your notes from the week: the assistant returns a structured status report, with an overall status, risks and expected decisions."
     },
     "intro": {
-      "fr": "Un skill, c'est une fiche de consignes que votre assistant relit avant de travailler. Celui-ci fixe la forme d'un point d'avancement : toujours les mêmes parties, dans le même ordre, pour que votre client s'y retrouve.",
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci fixe la forme d'un point d'avancement : toujours les mêmes parties, dans le même ordre, pour que ton client s'y retrouve.",
       "en": "A skill is a sheet of instructions your assistant rereads before it works. This one sets the shape of a status report: always the same parts, in the same order, so your client finds their way."
     },
     "tagline": {
@@ -86,11 +86,11 @@
       "en": "A well-ordered status report, always, in a few minutes."
     },
     "without": {
-      "fr": "vous réécrivez chaque semaine un mail de suivi en repartant d'une page blanche.",
+      "fr": "tu réécrives chaque semaine un mail de suivi en repartant d'une page blanche.",
       "en": "every week you rewrite a follow-up email from a blank page."
     },
     "with": {
-      "fr": "vous donnez vos notes, l'assistant rend un point daté, avec risques et décisions.",
+      "fr": "tu donnes tes notes, l'assistant rend un point daté, avec risques et décisions.",
       "en": "you give your notes, the assistant returns a dated report, with risks and decisions."
     },
     "facts": [
@@ -108,15 +108,15 @@
       }
     ],
     "verify": {
-      "fr": "Collez trois lignes de notes et demandez un point hebdomadaire : vous devez obtenir un résumé, un état et une liste de risques.",
+      "fr": "Colle trois lignes de notes et demande un point hebdomadaire : tu dois obtenir un résumé, un état et une liste de risques.",
       "en": "Paste three lines of notes and ask for a weekly update: you should get a summary, a status and a list of risks."
     },
     "for": {
-      "fr": "Vous suivez des missions longues et vos clients attendent un point régulier.",
+      "fr": "Tu suis des missions longues et tes clients attendent un point régulier.",
       "en": "You run long assignments and your clients expect a regular update."
     },
     "not_for": {
-      "fr": "Vos missions durent quelques jours et un mail de fin suffit.",
+      "fr": "Tes missions durent quelques jours et un mail de fin suffit.",
       "en": "Your assignments last a few days and a closing email is enough."
     },
     "origin": {
@@ -143,7 +143,7 @@
     ],
     "limits": [
       {
-        "fr": "Il suppose une équipe et des responsables par tâche : supprimez ce qui ne vous sert pas.",
+        "fr": "Il suppose une équipe et des responsables par tâche : supprime ce qui ne te sert pas.",
         "en": "It assumes a team and an owner per task: drop what you do not need."
       }
     ],
@@ -184,17 +184,17 @@
     "tips": [
       {
         "title": {
-          "fr": "Donnez vos vraies notes",
+          "fr": "Donne tes vraies notes",
           "en": "Give your real notes"
         },
-        "fr": "Collez vos notes brutes, même en vrac : l'assistant trie, mais n'invente rien que vous n'ayez dit.",
+        "fr": "Colle tes notes brutes, même en vrac : l'assistant trie, mais n'invente rien que tu n'aies dit.",
         "en": "Paste your raw notes, even messy: the assistant sorts them, but invents nothing you did not say.",
         "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report",
         "icon": "draft"
       },
       {
         "title": {
-          "fr": "Fixez le rythme",
+          "fr": "Fixe le rythme",
           "en": "Set the rhythm"
         },
         "fr": "Dites si c'est un point hebdomadaire ou mensuel : la longueur et le détail s'ajustent.",
@@ -214,7 +214,7 @@
         "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report",
         "icon": "limit",
         "workaround": {
-          "fr": "Demandez une version courte : résumé, risques et prochaines étapes seulement.",
+          "fr": "Demande une version courte : résumé, risques et prochaines étapes seulement.",
           "en": "Ask for a short version: summary, risks and next steps only."
         }
       }
@@ -239,11 +239,11 @@
   "checked_on": "2026-11-26",
   "risk": {
     "level": "read_only",
-    "fr": "Il rédige à partir de ce que vous lui donnez : vérifiez les faits avant d'envoyer.",
+    "fr": "Il rédige à partir de ce que tu lui donnes : vérifie les faits avant d'envoyer.",
     "en": "It writes from what you give it: check the facts before sending."
   },
   "install_where": {
-    "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+    "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
     "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
   },
   "layout": "directory",

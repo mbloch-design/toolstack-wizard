@@ -36,7 +36,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Téléchargez le ZIP du skill sur cette page, puis importez-le depuis Customize > Skills avec « Upload a skill ».",
+        "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Customize > Skills avec « Upload a skill ».",
         "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
       }
     },
@@ -69,16 +69,16 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "C'est le second regard que vous n'avez pas quand vous travaillez seul : il repère ce qui accroche l'œil avant le client. Il ne remplace pas votre sens esthétique, il le vérifie.",
+      "fr": "C'est le second regard que tu n'as pas quand tu travailles seul : il repère ce qui accroche l'œil avant le client. Il ne remplace pas ton sens esthétique, il le vérifie.",
       "en": "It is the second pair of eyes you lack when you work alone: it spots what catches the eye before the client does. It does not replace your sense of style, it checks it.",
       "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/design-critique"
     },
     "what": {
-      "fr": "Vous joignez une maquette ou une capture : l'assistant la passe au crible et vous rend un avis en parties, avec des pistes concrètes.",
+      "fr": "Tu joins une maquette ou une capture : l'assistant la passe au crible et te rend un avis en parties, avec des pistes concrètes.",
       "en": "You attach a mock-up or screenshot: the assistant goes through it and returns feedback in parts, with concrete leads."
     },
     "intro": {
-      "fr": "Un skill, c'est une fiche de consignes que votre assistant relit avant de travailler. Celui-ci lui donne la grille d'un retour de design : il juge par étapes, explique pourquoi et propose une alternative.",
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui donne la grille d'un retour de design : il juge par étapes, explique pourquoi et propose une alternative.",
       "en": "A skill is a sheet of instructions your assistant rereads before it works. This one gives it the grid of design feedback: it judges step by step, explains why and suggests an alternative."
     },
     "tagline": {
@@ -86,11 +86,11 @@
       "en": "Structured design feedback before you present to the client."
     },
     "without": {
-      "fr": "vous présentez la maquette au client sans avoir eu un seul avis extérieur.",
+      "fr": "tu présentes la maquette au client sans avoir eu un seul avis extérieur.",
       "en": "you present the mock-up to the client without a single outside opinion."
     },
     "with": {
-      "fr": "vous recevez un avis en parties, avec ce qui marche et ce qu'il faut reprendre.",
+      "fr": "tu reçois un avis en parties, avec ce qui marche et ce qu'il faut reprendre.",
       "en": "you get feedback in parts, with what works and what to rework."
     },
     "facts": [
@@ -108,15 +108,15 @@
       }
     ],
     "verify": {
-      "fr": "Joignez une capture d'écran et demandez une critique : la réponse doit commencer par une première impression, puis suivre des parties.",
+      "fr": "Joins une capture d'écran et demande une critique : la réponse doit commencer par une première impression, puis suivre des parties.",
       "en": "Attach a screenshot and ask for a critique: the answer should start with a first impression, then follow parts."
     },
     "for": {
-      "fr": "Vous créez des maquettes ou des visuels et voulez un avis avant de les montrer.",
+      "fr": "Tu crées des maquettes ou des visuels et veux un avis avant de les montrer.",
       "en": "You create mock-ups or visuals and want an opinion before showing them."
     },
     "not_for": {
-      "fr": "Vous cherchez un avis sur le style seul, sans lecture ni usage.",
+      "fr": "Tu cherches un avis sur le style seul, sans lecture ni usage.",
       "en": "You want an opinion on style alone, with no regard to reading or use."
     },
     "origin": {
@@ -187,17 +187,17 @@
           "fr": "Dites le stade du travail",
           "en": "Say the work stage"
         },
-        "fr": "Précisez si c'est une première piste ou une version finale : le retour n'est pas le même.",
+        "fr": "Précise si c'est une première piste ou une version finale : le retour n'est pas le même.",
         "en": "Say whether it is a first draft or a final version: the feedback is not the same.",
         "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/design-critique",
         "icon": "brief"
       },
       {
         "title": {
-          "fr": "Indiquez ce qui compte",
+          "fr": "Indique ce qui compte",
           "en": "Say what matters"
         },
-        "fr": "Demandez un focus, par exemple la version mobile : l'assistant creuse là où vous avez un doute.",
+        "fr": "Demande un focus, par exemple la version mobile : l'assistant creuse là où tu as un doute.",
         "en": "Ask for a focus, for example the mobile version: the assistant digs where you have a doubt.",
         "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/design-critique",
         "icon": "refine"
@@ -239,11 +239,11 @@
   "checked_on": "2026-11-26",
   "risk": {
     "level": "read_only",
-    "fr": "Il lit votre maquette et vous répond : il ne modifie aucun fichier.",
+    "fr": "Il lit ta maquette et te répond : il ne modifie aucun fichier.",
     "en": "It reads your mock-up and answers: it changes no file."
   },
   "install_where": {
-    "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+    "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
     "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
   },
   "layout": "directory",

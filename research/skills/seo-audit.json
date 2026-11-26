@@ -36,7 +36,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Téléchargez le ZIP du skill sur cette page, puis importez-le depuis Customize > Skills avec « Upload a skill ».",
+        "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Customize > Skills avec « Upload a skill ».",
         "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
       }
     },
@@ -69,16 +69,16 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "C'est la trame d'un audit que vous pouvez facturer : mots-clés, pages, concurrents, puis des actions classées. Sans outil SEO connecté, les volumes de recherche restent des estimations.",
+      "fr": "C'est la trame d'un audit que tu peux facturer : mots-clés, pages, concurrents, puis des actions classées. Sans outil SEO connecté, les volumes de recherche restent des estimations.",
       "en": "It is the frame of an audit you can bill for: keywords, pages, competitors, then ranked actions. Without a connected SEO tool, search volumes stay estimates.",
       "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/seo-audit"
     },
     "what": {
-      "fr": "Vous donnez une adresse de site ou un sujet : l'assistant déroule l'audit et rend un rapport avec des priorités.",
+      "fr": "Tu donnes une adresse de site ou un sujet : l'assistant déroule l'audit et rend un rapport avec des priorités.",
       "en": "You give a site address or a topic: the assistant runs the audit and returns a report with priorities."
     },
     "intro": {
-      "fr": "Un skill, c'est une fiche de consignes que votre assistant relit avant de travailler. Celui-ci lui donne la méthode d'un audit SEO complet, dans l'ordre, pour ne rien oublier.",
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui donne la méthode d'un audit SEO complet, dans l'ordre, pour ne rien oublier.",
       "en": "A skill is a sheet of instructions your assistant rereads before it works. This one gives it the method of a full SEO audit, in order, so nothing is forgotten."
     },
     "tagline": {
@@ -86,11 +86,11 @@
       "en": "A full SEO audit, with its priorities, in one request."
     },
     "without": {
-      "fr": "vous cochez à la main une liste d'audit, onglet après onglet.",
+      "fr": "tu coches à la main une liste d'audit, onglet après onglet.",
       "en": "you tick an audit checklist by hand, tab after tab."
     },
     "with": {
-      "fr": "vous donnez l'adresse du site, l'assistant rend un rapport avec les actions à faire d'abord.",
+      "fr": "tu donnes l'adresse du site, l'assistant rend un rapport avec les actions à faire d'abord.",
       "en": "you give the site address, the assistant returns a report with what to do first."
     },
     "facts": [
@@ -108,15 +108,15 @@
       }
     ],
     "verify": {
-      "fr": "Donnez l'adresse d'un site et demandez un audit : la réponse doit suivre des parties numérotées, des mots-clés jusqu'au plan d'actions.",
+      "fr": "Donne l'adresse d'un site et demande un audit : la réponse doit suivre des parties numérotées, des mots-clés jusqu'au plan d'actions.",
       "en": "Give a site address and ask for an audit: the answer should follow numbered parts, from keywords to the action plan."
     },
     "for": {
-      "fr": "Vous vendez ou préparez des audits de référencement pour des clients.",
+      "fr": "Tu vends ou prépares des audits de référencement pour des clients.",
       "en": "You sell or prepare SEO audits for clients."
     },
     "not_for": {
-      "fr": "Vous voulez seulement un mot-clé pour un article, sans audit de site.",
+      "fr": "Tu veux seulement un mot-clé pour un article, sans audit de site.",
       "en": "You only want one keyword for an article, not a site audit."
     },
     "origin": {
@@ -151,7 +151,7 @@
         "en": "Without a connected SEO tool, volumes and difficulty stay approximate."
       },
       {
-        "fr": "Il est écrit pour des recherches en anglais : donnez-lui la langue et le pays visés.",
+        "fr": "Il est écrit pour des recherches en anglais : donne-lui la langue et le pays visés.",
         "en": "It is written with English searches in mind: give it the language and country you target."
       }
     ],
@@ -192,20 +192,20 @@
     "tips": [
       {
         "title": {
-          "fr": "Donnez langue et pays",
+          "fr": "Donne langue et pays",
           "en": "Give language and country"
         },
-        "fr": "Dites que vous visez des recherches en français, en France : les mots-clés suivent la langue, pas la traduction.",
+        "fr": "Dis que tu vises des recherches en français, en France : les mots-clés suivent la langue, pas la traduction.",
         "en": "Say you target searches in French, in France: keywords follow the language, not a translation.",
         "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/seo-audit",
         "icon": "settings"
       },
       {
         "title": {
-          "fr": "Branchez un outil SEO",
+          "fr": "Branche un outil SEO",
           "en": "Connect an SEO tool"
         },
-        "fr": "Si vous avez un outil SEO, connectez-le : les volumes et les positions deviennent réels au lieu d'estimés.",
+        "fr": "Si tu as un outil SEO, connecte-le : les volumes et les positions deviennent réels au lieu d'estimés.",
         "en": "If you have an SEO tool, connect it: volumes and positions become real instead of estimated.",
         "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/seo-audit",
         "icon": "link"
@@ -222,7 +222,7 @@
         "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/seo-audit",
         "icon": "amount",
         "workaround": {
-          "fr": "Présentez-les comme des estimations au client, ou croisez avec votre outil.",
+          "fr": "Présente-les comme des estimations au client, ou croise avec ton outil.",
           "en": "Present them to the client as estimates, or cross-check with your tool."
         }
       }
@@ -251,7 +251,7 @@
     "en": "It reads public pages and changes nothing on the audited site."
   },
   "install_where": {
-    "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+    "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
     "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
   },
   "layout": "directory",

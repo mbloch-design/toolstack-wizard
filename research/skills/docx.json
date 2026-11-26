@@ -32,7 +32,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Ouvrez Customize > Skills et activez ce skill avec son interrupteur : il y figure déjà.",
+        "fr": "Ouvre Customize > Skills et active ce skill avec son interrupteur : il y figure déjà.",
         "en": "Open Customize > Skills and turn this skill on with its toggle: it is already listed."
       }
     },
@@ -40,7 +40,7 @@
       "client": "claude-code",
       "type": "steps",
       "value": {
-        "fr": "Copiez le dossier du skill (skills/docx du dépôt d'Anthropic) dans ~/.claude/skills/ pour vous, ou .claude/skills/ pour un projet.",
+        "fr": "Copie le dossier du skill (skills/docx du dépôt d'Anthropic) dans ~/.claude/skills/ pour toi, ou .claude/skills/ pour un projet.",
         "en": "Copy the skill's folder (skills/docx from Anthropic's repository) into ~/.claude/skills/ for yourself, or .claude/skills/ for a project."
       }
     }
@@ -67,28 +67,28 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Le jour où un client veut « un Word » et pas un copier-coller, c'est lui qui vous évite la soirée de mise en page. Pour du texte brut, inutile de le convoquer.",
+      "fr": "Le jour où un client veut « un Word » et pas un copier-coller, c'est lui qui t'évite la soirée de mise en page. Pour du texte brut, inutile de le convoquer.",
       "en": "The day a client wants “a Word file” and not a copy-paste, this is what saves you the evening of layout. For plain text, no need to call it in.",
       "source": "https://github.com/anthropics/skills/tree/main/skills/docx"
     },
     "what": {
-      "fr": "Quand vous demandez un document Word (une proposition, un devis, un compte rendu), l'assistant crée le fichier avec titres, listes et tableaux, ou retouche le vôtre.",
+      "fr": "Quand tu demandes un document Word (une proposition, un devis, un compte rendu), l'assistant crée le fichier avec titres, listes et tableaux, ou retouche le tien.",
       "en": "When you ask for a Word document (a proposal, a quote, a report), the assistant builds the file with headings, lists and tables, or edits yours."
     },
     "intro": {
-      "fr": "Un skill, c'est une fiche de consignes que votre assistant relit avant de travailler. Celui-ci lui explique comment fabriquer un fichier Word propre : vous demandez un document, il vous rend un fichier à ouvrir.",
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui explique comment fabriquer un fichier Word propre : tu demandes un document, il te rend un fichier à ouvrir.",
       "en": "A skill is a sheet of instructions your assistant rereads before it works. This one explains how to build a clean Word file: you ask for a document, it hands you a file to open."
     },
     "tagline": {
-      "fr": "Votre assistant livre un vrai fichier Word, pas du texte à mettre en page.",
+      "fr": "Ton assistant livre un vrai fichier Word, pas du texte à mettre en page.",
       "en": "Your assistant hands you a real Word file, not text to lay out."
     },
     "without": {
-      "fr": "vous copiez la réponse dans Word et refaites les titres, les tableaux, les marges.",
+      "fr": "tu copies la réponse dans Word et refais les titres, les tableaux, les marges.",
       "en": "you paste the answer into Word and redo the headings, tables and margins."
     },
     "with": {
-      "fr": "vous demandez une proposition ou un devis, l'assistant vous rend le fichier .docx, mis en forme.",
+      "fr": "tu demandes une proposition ou un devis, l'assistant te rend le fichier .docx, mis en forme.",
       "en": "you ask for a proposal or a quote and the assistant hands you the .docx file, formatted."
     },
     "facts": [
@@ -106,15 +106,15 @@
       }
     ],
     "verify": {
-      "fr": "Demandez un document Word d'une page : vous devez recevoir un fichier .docx à ouvrir.",
+      "fr": "Demande un document Word d'une page : tu dois recevoir un fichier .docx à ouvrir.",
       "en": "Ask for a one-page Word document: you should get a .docx file to open."
     },
     "for": {
-      "fr": "Vos clients vous demandent des propositions, devis ou rapports au format Word.",
+      "fr": "Tes clients te demandent des propositions, devis ou rapports au format Word.",
       "en": "Your clients ask you for proposals, quotes or reports in Word format."
     },
     "not_for": {
-      "fr": "Vous n'avez besoin que de texte à coller dans un e-mail.",
+      "fr": "Tu n'as besoin que de texte à coller dans un e-mail.",
       "en": "All you need is text to paste into an email."
     },
     "origin": {
@@ -176,7 +176,7 @@
           "en": "Take the attached Word document, fix the tone of the first two parts and keep your changes as tracked changes."
         },
         "gain": {
-          "fr": "Vos retouches, sans tout refaire.",
+          "fr": "Tes retouches, sans tout refaire.",
           "en": "Your edits, without redoing it all."
         },
         "source": "https://github.com/anthropics/skills/tree/main/skills/docx",
@@ -186,7 +186,7 @@
     "tips": [
       {
         "title": {
-          "fr": "Précisez le format voulu",
+          "fr": "Précise le format voulu",
           "en": "Say the format you want"
         },
         "fr": "Dites si c'est une proposition, un devis ou un rapport, et qui le lira : l'assistant choisit la mise en page en conséquence.",
@@ -196,10 +196,10 @@
       },
       {
         "title": {
-          "fr": "Relisez avant d'envoyer",
+          "fr": "Relis avant d'envoyer",
           "en": "Reread before sending"
         },
-        "fr": "Le skill vérifie le rendu en images, mais c'est vous qui connaissez votre client : ouvrez le fichier et relisez-le.",
+        "fr": "Le skill vérifie le rendu en images, mais c'est toi qui connais ton client : ouvre le fichier et relis-le.",
         "en": "The skill checks the rendering as images, but you are the one who knows your client: open the file and reread it.",
         "source": "https://github.com/anthropics/skills/tree/main/skills/docx",
         "icon": "confirm"
@@ -216,7 +216,7 @@
         "source": "https://github.com/anthropics/skills/tree/main/skills/docx",
         "icon": "blocked",
         "workaround": {
-          "fr": "Enregistrez-le en .docx depuis Word avant de le confier à l'assistant.",
+          "fr": "Enregistre-le en .docx depuis Word avant de le confier à l'assistant.",
           "en": "Save it as .docx from Word before handing it to the assistant."
         }
       }
@@ -241,7 +241,7 @@
   "checked_on": "2026-11-26",
   "risk": {
     "level": "runs_code",
-    "fr": "Il fait tourner du code pour fabriquer le fichier : relisez le résultat avant de l'envoyer.",
+    "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
     "en": "It runs code to build the file: reread the result before sending it."
   },
   "analysis": {
@@ -285,7 +285,7 @@
     }
   },
   "install_where": {
-    "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : pour vous (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
+    "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : pour toi (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
     "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: for you (~/.claude/skills/) or for a single project (.claude/skills/)."
   },
   "layout": "directory",
@@ -307,19 +307,19 @@
     "claude_web": {
       "steps": [
         {
-          "fr": "Ouvrez Settings > Capabilities et activez « Create and edit files » (forfait individuel).",
+          "fr": "Ouvre Settings > Capabilities et active « Create and edit files » (forfait individuel).",
           "en": "Open Settings > Capabilities and turn on “Create and edit files” (individual plan)."
         },
         {
-          "fr": "Ouvrez Customize > Skills.",
+          "fr": "Ouvre Customize > Skills.",
           "en": "Open Customize > Skills."
         },
         {
-          "fr": "Vérifiez que le skill « docx » est activé : c'est l'interrupteur.",
+          "fr": "Vérifie que le skill « docx » est activé : c'est l'interrupteur.",
           "en": "Check that the “docx” skill is on: it is the toggle."
         },
         {
-          "fr": "Testez : demandez « Crée un document Word d'une page ».",
+          "fr": "Teste : demande « Crée un document Word d'une page ».",
           "en": "Test it: ask “Create a one-page Word document”."
         }
       ]
@@ -328,14 +328,14 @@
       "project": {
         "command": "npx skills add anthropics/skills --skill docx -a claude-code",
         "where": {
-          "fr": "S'installe dans le dossier .claude/skills/ du projet où vous lancez la commande.",
+          "fr": "S'installe dans le dossier .claude/skills/ du projet où tu lances la commande.",
           "en": "Installs into the .claude/skills/ folder of the project where you run the command."
         }
       },
       "global": {
         "command": "npx skills add anthropics/skills --skill docx -a claude-code -g",
         "where": {
-          "fr": "S'installe dans ~/.claude/skills/ : disponible dans tous vos projets.",
+          "fr": "S'installe dans ~/.claude/skills/ : disponible dans tous tes projets.",
           "en": "Installs into ~/.claude/skills/: available in all your projects."
         }
       },
