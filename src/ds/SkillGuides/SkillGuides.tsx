@@ -561,10 +561,10 @@ export function AgentCards({ lang, cards, link, variant }: { lang: Lang; cards: 
             <span className={styles.agentCardName}>
               {card.mark}
               <span className={styles.agentCardTitles}>
-                <span className={styles.agentCardNameRow}>{link(card.to, styles.agentCardTitle, card.name)}{!card.refined.showPublisher && <BadgeCheck className={styles.verified} role="img" aria-label={t("Officiel", "Official")}><title>{t("Officiel", "Official")}</title></BadgeCheck>}</span>
+                <span className={styles.agentCardNameRow}>{link(card.to, styles.agentCardTitle, <span className={styles.agentCardTitleText}>{card.name}</span>)}{!card.refined.showPublisher && <BadgeCheck className={styles.verified} role="img" aria-label={t("Officiel", "Official")}><title>{t("Officiel", "Official")}</title></BadgeCheck>}</span>
                 {card.refined.showPublisher && <span className={styles.agentCardBy}>{card.refined.publisher}<BadgeCheck className={styles.verified} role="img" aria-label={t("Officiel", "Official")}><title>{t("Officiel", "Official")}</title></BadgeCheck></span>}</span>
             </span>
-            {card.action}
+            {card.action && <span className={styles.agentCardAction}>{card.action}</span>}
           </div>
           <p className={styles.agentCardLine}>{card.text}</p>
           <ul className={styles.agentCardMeta} aria-label={t("En bref", "At a glance")}>
@@ -578,9 +578,9 @@ export function AgentCards({ lang, cards, link, variant }: { lang: Lang; cards: 
           <div className={styles.agentCardHead}>
             <span className={styles.agentCardName}>
               {card.mark}
-              <span className={styles.agentCardTitles}>{link(card.to, styles.agentCardTitle, card.name)}<span className={styles.agentCardBy}>{card.by}</span></span>
+              <span className={styles.agentCardTitles}>{link(card.to, styles.agentCardTitle, <span className={styles.agentCardTitleText}>{card.name}</span>)}<span className={styles.agentCardBy}>{card.by}</span></span>
             </span>
-            {card.action}
+            {card.action && <span className={styles.agentCardAction}>{card.action}</span>}
           </div>
           <p className={styles.agentCardText}>{card.text}</p>
           <ul className={styles.agentCardFoot} aria-label={t("En bref", "At a glance")}>

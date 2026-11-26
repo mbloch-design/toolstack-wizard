@@ -1730,6 +1730,25 @@
   background: var(--tt-bg);
   box-shadow: var(--tt-hairline);
   min-width: 0;
+  position: relative;
+  cursor: pointer;
+  transition: box-shadow 400ms var(--tt-spring-card);
+}
+
+/* The whole card is the link: the name's link is stretched over it; the bookmark sits above, with its own click. */
+.agentCard:hover {
+  box-shadow: var(--tt-row-lift);
+}
+
+.agentCard:has(.agentCardTitle:focus-visible) {
+  outline: var(--tt-focus-ring);
+  outline-offset: var(--tt-focus-offset);
+}
+
+.agentCardAction {
+  position: relative;
+  z-index: 1;
+  cursor: default;
 }
 
 .agentCardHead {
@@ -1753,6 +1772,28 @@
 
 .agentCardTitle {
   composes: adviceTitle;
+  display: block;
+  min-width: 0;
+}
+
+.agentCardTitle:focus-visible {
+  outline: none;
+}
+
+/* The page's press-scale would make the link the containing block of its stretched ::after, and the card would stop being the target. */
+.agentCardTitle:active {
+  animation: none;
+}
+
+.agentCardTitle::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--tt-r-tile);
+}
+
+.agentCardTitleText {
+  display: block;
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
