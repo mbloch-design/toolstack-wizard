@@ -46,8 +46,8 @@
         }
       ],
       "pitfall": {
-        "fr": "Invité chez un client : pas de connexion à son Notion.",
-        "en": "As a guest at a client's, you cannot connect its Notion."
+        "fr": "Chez un client, son Notion vous est fermé.",
+        "en": "At a client's, their Notion is closed to you."
       }
     },
     {

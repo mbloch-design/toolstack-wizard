@@ -1535,18 +1535,28 @@
   list-style: none;
 }
 
+/* One column: the pictogram on the left, the question, the answer and the links on the right. */
 .faqItem {
   display: grid;
-  grid-template-rows: auto auto 1fr auto;
-  justify-items: start;
-  gap: var(--tt-space-3);
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: var(--tt-space-2) var(--tt-space-5);
   padding: var(--tt-space-6);
   border-radius: var(--tt-r-tile);
   background: var(--tt-tile);
 }
 
+.faqItem > :first-child {
+  grid-row: 1 / span 3;
+}
+
 .faqQuestion {
-  composes: adviceTitle;
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-card-name-font);
+  font-weight: var(--tt-w-em);
+  letter-spacing: var(--tt-card-name-tracking);
+  text-wrap: balance;
 }
 
 .faqItem p {
@@ -1559,9 +1569,20 @@
   gap: var(--tt-space-1) var(--tt-space-6);
 }
 
-@media (width >= 900px) {
+/* Three columns only when the page is wide: the card then stacks its pictogram, question, answer and links. */
+@media (width >= 1200px) {
   .faq {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .faqItem {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr auto;
+    gap: var(--tt-space-3);
+  }
+
+  .faqItem > :first-child {
+    grid-row: auto;
   }
 }
 
@@ -1637,7 +1658,7 @@
 .stackMarks {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--tt-space-4);
+  gap: var(--tt-space-3);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -1653,7 +1674,7 @@
   position: relative;
   display: grid;
   place-items: center;
-  min-width: 48px;
+  min-width: 44px;
   min-height: 48px;
 }
 
@@ -1851,10 +1872,4 @@
   margin-left: auto;
 }
 
-/* Stack cards: every card has the same structure; the trap is one line, two at most. */
-.stackCard .meta {
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
+/* Stack cards: every card has the same structure; the trap wraps, it is never cut. */

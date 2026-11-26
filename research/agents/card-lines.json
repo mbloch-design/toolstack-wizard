@@ -43,8 +43,8 @@
       "en": "Ask “Monday's meeting notes”: Claude follows your Notion page."
     },
     "stripe-best-practices": {
-      "fr": "Demandez « comment encaisser des abonnements ? » : Claude choisit l'API.",
-      "en": "Ask “how do I take subscriptions?”: Claude picks the API."
+      "fr": "Demandez « vendre un abonnement » : Claude suit les règles de Stripe.",
+      "en": "Ask “sell a subscription”: Claude follows Stripe's rules."
     },
     "webflow-safe-publish": {
       "fr": "Demandez « prépare la mise en ligne » : Claude montre les changements.",
