@@ -1,0 +1,38 @@
+{
+  "slug": "emails",
+  "name": "emails",
+  "publisher": "Corey Haines",
+  "official": false,
+  "repo_url": "https://github.com/coreyhaines31/marketingskills",
+  "skill_md_url": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/emails/SKILL.md",
+  "skill_md_http": 200,
+  "license": "MIT",
+  "license_source": "licence du dépôt (API GitHub)",
+  "last_commit": "2026-11-20",
+  "works_with": [
+    "Claude Code",
+    "autres agents via npx skills"
+  ],
+  "install": [
+    {
+      "client": "any",
+      "type": "command",
+      "value": "npx skills add coreyhaines31/marketingskills --skill emails -a claude-code"
+    }
+  ],
+  "task": "e-mails clients",
+  "audience": "marketing",
+  "relevance": 4,
+  "fit_note": "Cadre la rédaction d'e-mails marketing et de séquences ; utile pour newsletters et campagnes de clients.",
+  "sources": [
+    {
+      "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/emails/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26"
+}

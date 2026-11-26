@@ -1,0 +1,292 @@
+{
+  "slug": "status-report",
+  "name": "status-report",
+  "display_name": {
+    "fr": "Point d'avancement",
+    "en": "Status report"
+  },
+  "publisher": "Anthropic",
+  "official": true,
+  "host_tool": "claude",
+  "server": null,
+  "category": "documents",
+  "summary": {
+    "fr": "Rédiger un point d'avancement avec risques et décisions.",
+    "en": "Write a status report with risks and decisions."
+  },
+  "use_case": {
+    "fr": "Met en forme un point régulier : résumé, état général, résultats, risques, décisions à prendre et priorités suivantes.",
+    "en": "Shapes a regular update: summary, overall status, results, risks, decisions needed and next priorities."
+  },
+  "example": {
+    "fr": "Rédige le point d'avancement de la semaine pour mon client, avec les risques et les décisions à prendre.",
+    "en": "Write this week's status report for my client, with the risks and decisions needed."
+  },
+  "meta_description": {
+    "fr": "Skill officiel d'Anthropic : un point d'avancement clair (état, risques, décisions, priorités) à envoyer à un client. S'importe dans Claude en un ZIP.",
+    "en": "Official Anthropic skill: a clear status report (status, risks, decisions, priorities) to send a client. Imported into Claude as a ZIP."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Customize > Skills avec « Upload a skill ».",
+        "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin install operations@knowledge-work-plugins"
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude : l'exécution de code activée, et tes notes ou l'état du projet à résumer.",
+    "en": "In Claude: code execution turned on, and your notes or the project's state to summarise."
+  },
+  "verified_on": "2026-11-26",
+  "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report",
+  "sources": [
+    {
+      "label": "Anthropic — skill status-report (plugin operations)",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report"
+    },
+    {
+      "label": "Aide Claude — utiliser les skills",
+      "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Le point du vendredi, toujours le même, que tu repousses : il te donne la trame et tu n'as plus qu'à vérifier les faits. Pensé pour une équipe, il demande un peu d'élagage pour un free seul.",
+      "en": "The Friday update, always the same, that you keep putting off: it gives you the frame and you only check the facts. Designed for a team, it needs some pruning for a solo freelancer.",
+      "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report"
+    },
+    "what": {
+      "fr": "Tu donnes tes notes de la semaine : l'assistant rend un point d'avancement structuré, avec un état général, les risques et les décisions attendues.",
+      "en": "You give your notes from the week: the assistant returns a structured status report, with an overall status, risks and expected decisions."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci fixe la forme d'un point d'avancement : toujours les mêmes parties, dans le même ordre, pour que ton client s'y retrouve.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one sets the shape of a status report: always the same parts, in the same order, so your client finds their way."
+    },
+    "tagline": {
+      "fr": "Un point d'avancement toujours bien rangé, en quelques minutes.",
+      "en": "A well-ordered status report, always, in a few minutes."
+    },
+    "without": {
+      "fr": "tu réécrives chaque semaine un mail de suivi en repartant d'une page blanche.",
+      "en": "every week you rewrite a follow-up email from a blank page."
+    },
+    "with": {
+      "fr": "tu donnes tes notes, l'assistant rend un point daté, avec risques et décisions.",
+      "en": "you give your notes, the assistant returns a dated report, with risks and decisions."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Anthropic",
+        "en": "Published by Anthropic"
+      },
+      {
+        "fr": "Aucun script ni réseau",
+        "en": "No script, no network"
+      },
+      {
+        "fr": "Import du ZIP dans Claude",
+        "en": "Import the ZIP in Claude"
+      }
+    ],
+    "verify": {
+      "fr": "Colle trois lignes de notes et demande un point hebdomadaire : tu dois obtenir un résumé, un état et une liste de risques.",
+      "en": "Paste three lines of notes and ask for a weekly update: you should get a summary, a status and a list of risks."
+    },
+    "for": {
+      "fr": "Tu suis des missions longues et tes clients attendent un point régulier.",
+      "en": "You run long assignments and your clients expect a regular update."
+    },
+    "not_for": {
+      "fr": "Tes missions durent quelques jours et un mail de fin suffit.",
+      "en": "Your assignments last a few days and a closing email is enough."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Anthropic : plugin operations, status-report",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report"
+    },
+    "contains": [
+      {
+        "fr": "Un résumé court suivi d'un état général par couleur.",
+        "en": "A short summary followed by an overall status by colour."
+      },
+      {
+        "fr": "Un tableau de chiffres clés avec cibles et tendances.",
+        "en": "A table of key figures with targets and trends."
+      },
+      {
+        "fr": "Les risques et les décisions à prendre, avec une proposition.",
+        "en": "The risks and decisions needed, with a suggestion."
+      },
+      {
+        "fr": "Les priorités de la période suivante.",
+        "en": "The next period's priorities."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il suppose une équipe et des responsables par tâche : supprime ce qui ne te sert pas.",
+        "en": "It assumes a team and an owner per task: drop what you do not need."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Le point de la semaine",
+          "en": "This week's update"
+        },
+        "ask": {
+          "fr": "Rédige le point d'avancement de la semaine pour mon client à partir de ces notes, avec les risques et les décisions à prendre.",
+          "en": "Write this week's status report for my client from these notes, with the risks and decisions needed."
+        },
+        "gain": {
+          "fr": "Un point prêt à envoyer.",
+          "en": "A report ready to send."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report",
+        "icon": "week"
+      },
+      {
+        "title": {
+          "fr": "Un bilan de fin de mois",
+          "en": "A month-end review"
+        },
+        "ask": {
+          "fr": "Fais le bilan mensuel de la mission : ce qui est livré, ce qui glisse et ce que j'attends du client.",
+          "en": "Write the monthly review of the assignment: what is delivered, what slips and what I expect from the client."
+        },
+        "gain": {
+          "fr": "Un bilan mensuel clair.",
+          "en": "A clear monthly review."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report",
+        "icon": "doc"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Donne tes vraies notes",
+          "en": "Give your real notes"
+        },
+        "fr": "Colle tes notes brutes, même en vrac : l'assistant trie, mais n'invente rien que tu n'aies dit.",
+        "en": "Paste your raw notes, even messy: the assistant sorts them, but invents nothing you did not say.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report",
+        "icon": "draft"
+      },
+      {
+        "title": {
+          "fr": "Fixe le rythme",
+          "en": "Set the rhythm"
+        },
+        "fr": "Dites si c'est un point hebdomadaire ou mensuel : la longueur et le détail s'ajustent.",
+        "en": "Say whether it is weekly or monthly: length and detail adjust.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report",
+        "icon": "settings"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Un format d'entreprise",
+          "en": "A corporate format"
+        },
+        "fr": "La trame vise une équipe avec des responsables par tâche, trop lourde pour une mission en solo.",
+        "en": "The frame targets a team with an owner per task, too heavy for a solo assignment.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report",
+        "icon": "limit",
+        "workaround": {
+          "fr": "Demande une version courte : résumé, risques et prochaines étapes seulement.",
+          "en": "Ask for a short version: summary, risks and next steps only."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anthropic — skill status-report (plugin operations)",
+        "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report"
+      },
+      {
+        "label": "Aide Claude — utiliser les skills",
+        "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+      }
+    ]
+  },
+  "provenance": "official",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 3,
+  "checked_on": "2026-11-26",
+  "risk": {
+    "level": "read_only",
+    "fr": "Il rédige à partir de ce que tu lui donnes : vérifie les faits avant d'envoyer.",
+    "en": "It writes from what you give it: check the facts before sending."
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+    "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
+  },
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Comptes rendus",
+      "en": "Reports"
+    },
+    {
+      "fr": "Mission",
+      "en": "Assignments"
+    },
+    {
+      "fr": "Clients",
+      "en": "Clients"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-11-26",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 37025,
+    "last_update": "2026-03-13",
+    "read_on": "2026-11-26"
+  },
+  "skill_md": {
+    "path": "/skill-files/status-report/SKILL.md",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/status-report/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 78,
+    "zip": {
+      "path": "/skill-files/status-report/status-report.zip",
+      "bytes": 5626
+    }
+  }
+}

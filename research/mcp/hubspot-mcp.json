@@ -6,15 +6,15 @@
   "host_tool": "hubspot",
   "category": "crm",
   "summary": {
-    "fr": "Le serveur officiel de HubSpot ouvre à votre assistant le CRM, les campagnes, le contenu et les publications sociales. La création ou la modification d'une fiche du CRM demande une confirmation explicite, et aucune suppression n'est documentée.",
+    "fr": "Le serveur officiel de HubSpot ouvre à ton assistant le CRM, les campagnes, le contenu et les publications sociales. La création ou la modification d'une fiche du CRM demande une confirmation explicite, et aucune suppression n'est documentée.",
     "en": "HubSpot's official server opens the CRM, campaigns, content and social posts to your assistant. Creating or editing a CRM record requires explicit confirmation, and no deletion is documented."
   },
   "card": {
-    "fr": "La relance après l'appel, notée pour vous.",
+    "fr": "La relance après l'appel, notée pour toi.",
     "en": "The follow-up after a call, logged for you."
   },
   "meta_description": {
-    "fr": "HubSpot dans votre assistant IA : la note et la relance après un appel, votre pipeline en une réponse. L'assistant ne supprime rien et attend votre accord.",
+    "fr": "HubSpot dans ton assistant IA : la note et la relance après un appel, ton pipeline en une réponse. L'assistant ne supprime rien et attend ton accord.",
     "en": "HubSpot in your AI assistant: the note and follow-up after a call, your pipeline in one answer. The assistant deletes nothing and waits for your go-ahead."
   },
   "examples": [
@@ -32,39 +32,39 @@
     }
   ],
   "for": {
-    "fr": "Votre suivi commercial et vos campagnes vivent dans HubSpot.",
+    "fr": "Ton suivi commercial et tes campagnes vivent dans HubSpot.",
     "en": "Your sales follow-up and campaigns live in HubSpot."
   },
   "not_for": {
-    "fr": "Vous voulez un branchement en un clic depuis Claude ou ChatGPT : HubSpot ne documente que l'adresse du serveur à ajouter.",
+    "fr": "Tu veux un branchement en un clic depuis Claude ou ChatGPT : HubSpot ne documente que l'adresse du serveur à ajouter.",
     "en": "You want a one-click setup from Claude or ChatGPT: HubSpot only documents the server address to add."
   },
   "control": [
     {
       "title": {
-        "fr": "Vous choisissez le compte",
+        "fr": "Tu choisis le compte",
         "en": "You choose the account"
       },
       "icon": "account",
-      "fr": "À la connexion, vous choisissez le compte HubSpot et accordez les permissions.",
+      "fr": "À la connexion, tu choisis le compte HubSpot et accordes les permissions.",
       "en": "When connecting, you pick the HubSpot account and grant the permissions."
     },
     {
       "title": {
-        "fr": "Vous confirmez avant",
+        "fr": "Tu confirmes avant",
         "en": "You confirm first"
       },
       "icon": "confirm",
-      "fr": "Avant de créer ou de modifier une fiche du CRM, il demande votre confirmation.",
+      "fr": "Avant de créer ou de modifier une fiche du CRM, il demande ta confirmation.",
       "en": "Before creating or editing a CRM record, it asks for your confirmation."
     },
     {
       "title": {
-        "fr": "Vos fiches, pas plus",
+        "fr": "Tes fiches, pas plus",
         "en": "Your records, no more"
       },
       "icon": "limit",
-      "fr": "Il ne voit que les fiches auxquelles votre compte utilisateur a accès.",
+      "fr": "Il ne voit que les fiches auxquelles ton compte utilisateur a accès.",
       "en": "It only sees the records your user account can access."
     }
   ],
@@ -74,7 +74,7 @@
       "en": "Open to every HubSpot account."
     },
     "advanced": {
-      "fr": "Avec les outils gratuits, pas de pipelines personnalisés. Devis : Revenue Hub Professional ou Enterprise. Suivi de votre visibilité dans les IA : Marketing Hub Professional ou Enterprise.",
+      "fr": "Avec les outils gratuits, pas de pipelines personnalisés. Devis : Revenue Hub Professional ou Enterprise. Suivi de ta visibilité dans les IA : Marketing Hub Professional ou Enterprise.",
       "en": "With free tools, no custom pipelines. Quotes: Revenue Hub Professional or Enterprise. Tracking your visibility in AI answers: Marketing Hub Professional or Enterprise."
     }
   },
@@ -99,18 +99,18 @@
         "en": "Create a test contact “ToolTrim test”."
       },
       "check": {
-        "fr": "Il vous demande confirmation, puis le contact apparaît dans HubSpot ; supprimez-le ensuite.",
+        "fr": "Il te demande confirmation, puis le contact apparaît dans HubSpot ; supprime-le ensuite.",
         "en": "It asks you to confirm, then the contact appears in HubSpot; delete it afterwards."
       }
     }
   },
   "troubleshoot": [
     {
-      "fr": "Les outils disponibles dépendent de votre abonnement et de vos droits : demandez à l'assistant de vérifier votre compte (outil get_user_details).",
+      "fr": "Les outils disponibles dépendent de ton abonnement et de tes droits : demande à l'assistant de vérifier ton compte (outil get_user_details).",
       "en": "The tools available depend on your subscription and rights: ask the assistant to check your account (get_user_details tool)."
     },
     {
-      "fr": "Après l'ajout d'autorisations, reconnectez le connecteur.",
+      "fr": "Après l'ajout d'autorisations, reconnecte le connecteur.",
       "en": "After permissions are added, reconnect the connector."
     }
   ],
@@ -157,7 +157,7 @@
     {
       "name": "get_user_details",
       "kind": "read",
-      "fr": "Lire votre compte et vos accès",
+      "fr": "Lire ton compte et tes accès",
       "en": "Read your user, account and access"
     },
     {
@@ -400,12 +400,12 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si votre suivi commercial vit dans HubSpot, branchez-le : votre assistant lit contacts et transactions et met vos fiches à jour, même avec les outils gratuits. Il ne supprime rien, et la création ou la modification d'une fiche attend votre accord.",
+      "fr": "Si ton suivi commercial vit dans HubSpot, branche-le : ton assistant lit contacts et transactions et met tes fiches à jour, même avec les outils gratuits. Il ne supprime rien, et la création ou la modification d'une fiche attend ton accord.",
       "en": "If your sales follow-up lives in HubSpot, plug it in: your assistant reads contacts and deals and updates your records, even on the free tools. It deletes nothing, and creating or editing a record waits for your go-ahead.",
       "source": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server"
     },
     "intro": {
-      "fr": "Un CRM, c'est un carnet d'adresses avec mauvaise conscience : on sait qu'il faudrait noter chaque appel, et on ne le fait jamais. Avec votre assistant branché sur HubSpot, la note se dicte en une phrase, et « où en est ce devis ? » trouve sa réponse sans fouiller. Il voit ce que vous voyez, pas plus, et il ne supprime rien. Reste à garder la main sur ce qu'il écrit, et à savoir quelles portes lui sont fermées.",
+      "fr": "Un CRM, c'est un carnet d'adresses avec mauvaise conscience : on sait qu'il faudrait noter chaque appel, et on ne le fait jamais. Avec ton assistant branché sur HubSpot, la note se dicte en une phrase, et « où en est ce devis ? » trouve sa réponse sans fouiller. Il voit ce que tu vois, pas plus, et il ne supprime rien. Reste à garder la main sur ce qu'il écrit, et à savoir quelles portes lui sont fermées.",
       "en": "A CRM is an address book with a guilty conscience: you know every call should be logged, and it never is. With your assistant plugged into HubSpot, the note takes one sentence and “where's that quote at?” gets answered without digging. It sees what you see, nothing more, and it deletes nothing. What's left is keeping an eye on what it writes, and knowing which doors stay shut."
     },
     "situations": [
@@ -436,7 +436,7 @@
           "en": "Give me a rundown of my open deals: name, amount, stage, sorted by expected close date."
         },
         "gain": {
-          "fr": "Votre pipeline en une réponse.",
+          "fr": "Ton pipeline en une réponse.",
           "en": "Your pipeline in one answer."
         },
         "source": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude",
@@ -453,7 +453,7 @@
           "en": "How did my last email campaign do, and which campaign brought in the most last month?"
         },
         "gain": {
-          "fr": "Vos chiffres sans ouvrir les rapports.",
+          "fr": "Tes chiffres sans ouvrir les rapports.",
           "en": "Your numbers without opening reports."
         },
         "source": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude",
@@ -467,7 +467,7 @@
           "fr": "L'écriture sous approbation",
           "en": "Writing behind approval"
         },
-        "fr": "HubSpot le recommande lui-même : réglez les outils d'écriture sur « Approbation requise ». En « Toujours autoriser », les modifications passent sans vous demander.",
+        "fr": "HubSpot le recommande lui-même : règle les outils d'écriture sur « Approbation requise ». En « Toujours autoriser », les modifications passent sans te demander.",
         "en": "HubSpot itself recommends it: set write tools to “Needs approval”. On “Always allow”, edits go through without asking you.",
         "source": "https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt",
         "community": false,
@@ -478,7 +478,7 @@
           "fr": "Une fiche d'abord, le lot ensuite",
           "en": "One record first, then the batch"
         },
-        "fr": "Avant une mise à jour en série, essayez sur une seule fiche et relisez ce qu'il propose. Les modifications en masse se font de toute façon par petits lots.",
+        "fr": "Avant une mise à jour en série, essaie sur une seule fiche et relis ce qu'il propose. Les modifications en masse se font de toute façon par petits lots.",
         "en": "Before a bulk update, try it on a single record and read what it proposes. Bulk changes go in small batches anyway.",
         "source": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude",
         "community": false,
@@ -489,7 +489,7 @@
           "fr": "Chez un client, l'admin d'abord",
           "en": "At a client's, admin first"
         },
-        "fr": "Seuls les super administrateurs peuvent brancher le connecteur sans validation préalable. Sur le compte HubSpot d'un client, demandez-lui d'approuver le connecteur avant de vous lancer.",
+        "fr": "Seuls les super administrateurs peuvent brancher le connecteur sans validation préalable. Sur le compte HubSpot d'un client, demande-lui d'approuver le connecteur avant de te lancer.",
         "en": "Only Super Admins can connect it without prior approval. On a client's HubSpot account, ask them to approve the connector before you start.",
         "source": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude",
         "community": false,
@@ -513,10 +513,10 @@
           "fr": "Un seul compte HubSpot",
           "en": "One HubSpot account only"
         },
-        "fr": "Un compte Claude ne se branche qu'à un compte HubSpot à la fois. Si vous travaillez dans le HubSpot de plusieurs clients, il faut jongler.",
+        "fr": "Un compte Claude ne se branche qu'à un compte HubSpot à la fois. Si tu travailles dans le HubSpot de plusieurs clients, il faut jongler.",
         "en": "A Claude account connects to one HubSpot account at a time. If you work in several clients' HubSpot, expect some juggling.",
         "workaround": {
-          "fr": "Déconnectez puis reconnectez le bon compte avant de changer de client, et demandez à l'assistant en début de conversation quel compte il voit.",
+          "fr": "Déconnecte puis reconnecte le bon compte avant de changer de client, et demande à l'assistant en début de conversation quel compte il voit.",
           "en": "Disconnect and reconnect the right account before switching clients, and ask the assistant which account it sees at the start of the chat."
         },
         "source": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude",
@@ -546,7 +546,7 @@
         "fr": "Un utilisateur signale que les notes et les tâches échouaient sur une erreur d'autorisation, alors que contacts et transactions passaient.",
         "en": "One user reports notes and tasks failing with an authorisation error, while contacts and deals went through.",
         "workaround": {
-          "fr": "Vérifiez avec l'administrateur les droits accordés au connecteur, reconnectez-le, et en attendant ajoutez la note dans HubSpot.",
+          "fr": "Vérifie avec l'administrateur les droits accordés au connecteur, reconnecte-le, et en attendant ajoute la note dans HubSpot.",
           "en": "Check the connector's granted permissions with the admin, reconnect it, and meanwhile add the note in HubSpot."
         },
         "source": "https://community.hubspot.com/t/claude-connector-error/155274",
@@ -561,7 +561,7 @@
         "fr": "Si l'option « Données sensibles » est activée sur le compte, il ne peut plus lire les conversations de la boîte de réception.",
         "en": "If Sensitive Data is turned on for the account, it can no longer read inbox conversations.",
         "workaround": {
-          "fr": "Pour résumer un échange avec un client, ouvrez la conversation dans HubSpot et collez l'essentiel dans votre demande.",
+          "fr": "Pour résumer un échange avec un client, ouvre la conversation dans HubSpot et colle l'essentiel dans ta demande.",
           "en": "To sum up a client exchange, open the conversation in HubSpot and paste the gist into your request."
         },
         "source": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server",

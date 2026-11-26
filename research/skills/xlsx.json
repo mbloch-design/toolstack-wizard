@@ -32,7 +32,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Ouvrez Customize > Skills et activez ce skill avec son interrupteur : il y figure déjà.",
+        "fr": "Ouvre Customize > Skills et active ce skill avec son interrupteur : il y figure déjà.",
         "en": "Open Customize > Skills and turn this skill on with its toggle: it is already listed."
       }
     },
@@ -40,7 +40,7 @@
       "client": "claude-code",
       "type": "steps",
       "value": {
-        "fr": "Copiez le dossier du skill (skills/xlsx du dépôt d'Anthropic) dans ~/.claude/skills/ pour vous, ou .claude/skills/ pour un projet.",
+        "fr": "Copie le dossier du skill (skills/xlsx du dépôt d'Anthropic) dans ~/.claude/skills/ pour toi, ou .claude/skills/ pour un projet.",
         "en": "Copy the skill's folder (skills/xlsx from Anthropic's repository) into ~/.claude/skills/ for yourself, or .claude/skills/ for a project."
       }
     }
@@ -67,16 +67,16 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Un tableau où le total se recalcule quand vous changez une ligne : voilà ce qu'il apporte, et il contrôle ses propres formules avant de vous le rendre.",
+      "fr": "Un tableau où le total se recalcule quand tu changes une ligne : voilà ce qu'il apporte, et il contrôle ses propres formules avant de te le rendre.",
       "en": "A sheet where the total updates when you change a line: that is what it brings, and it checks its own formulas before handing it over.",
       "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx"
     },
     "what": {
-      "fr": "Quand vous demandez un tableau (un suivi de factures, un budget, un récapitulatif d'heures), l'assistant crée le classeur Excel avec ses formules, ou reprend le vôtre.",
+      "fr": "Quand tu demandes un tableau (un suivi de factures, un budget, un récapitulatif d'heures), l'assistant crée le classeur Excel avec ses formules, ou reprend le tien.",
       "en": "When you ask for a table (invoice tracking, a budget, an hours summary), the assistant builds the Excel workbook with its formulas, or picks up yours."
     },
     "intro": {
-      "fr": "Un skill, c'est une fiche de consignes que votre assistant relit avant de travailler. Celui-ci lui apprend à construire des classeurs Excel où les totaux se calculent, au lieu de chiffres écrits en dur.",
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à construire des classeurs Excel où les totaux se calculent, au lieu de chiffres écrits en dur.",
       "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to build Excel workbooks where totals are calculated, instead of figures typed in."
     },
     "tagline": {
@@ -84,11 +84,11 @@
       "en": "Excel sheets with real formulas, not pasted numbers."
     },
     "without": {
-      "fr": "l'assistant vous donne des chiffres en texte, et vous refaites le tableau et ses calculs à la main.",
+      "fr": "l'assistant te donne des chiffres en texte, et tu refais le tableau et ses calculs à la main.",
       "en": "the assistant gives you figures as text, and you rebuild the table and its sums by hand."
     },
     "with": {
-      "fr": "il vous rend un classeur .xlsx avec les formules, la mise en forme et un contrôle des erreurs.",
+      "fr": "il te rend un classeur .xlsx avec les formules, la mise en forme et un contrôle des erreurs.",
       "en": "it hands you an .xlsx workbook with formulas, formatting and an error check."
     },
     "facts": [
@@ -106,15 +106,15 @@
       }
     ],
     "verify": {
-      "fr": "Demandez un petit tableau avec un total : le fichier .xlsx doit contenir une formule de somme, pas un chiffre fixe.",
+      "fr": "Demande un petit tableau avec un total : le fichier .xlsx doit contenir une formule de somme, pas un chiffre fixe.",
       "en": "Ask for a small table with a total: the .xlsx file should hold a sum formula, not a fixed number."
     },
     "for": {
-      "fr": "Vous tenez vos factures, votre budget ou vos heures dans un tableur.",
+      "fr": "Tu tiens tes factures, ton budget ou tes heures dans un tableur.",
       "en": "You keep your invoices, budget or hours in a spreadsheet."
     },
     "not_for": {
-      "fr": "Vous n'avez besoin que d'un chiffre, pas d'un fichier.",
+      "fr": "Tu n'as besoin que d'un chiffre, pas d'un fichier.",
       "en": "You only need one figure, not a file."
     },
     "origin": {
@@ -156,7 +156,7 @@
     "situations": [
       {
         "title": {
-          "fr": "Le suivi de vos factures",
+          "fr": "Le suivi de tes factures",
           "en": "Tracking your invoices"
         },
         "ask": {
@@ -190,20 +190,20 @@
     "tips": [
       {
         "title": {
-          "fr": "Donnez vos colonnes d'avance",
+          "fr": "Donne tes colonnes d'avance",
           "en": "Give your columns upfront"
         },
-        "fr": "Listez les colonnes que vous voulez : l'assistant construit le tableau autour, au lieu de les deviner.",
+        "fr": "Liste les colonnes que tu veux : l'assistant construit le tableau autour, au lieu de les deviner.",
         "en": "List the columns you want: the assistant builds the table around them instead of guessing.",
         "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
         "icon": "brief"
       },
       {
         "title": {
-          "fr": "Vérifiez les chiffres clés",
+          "fr": "Vérifie les chiffres clés",
           "en": "Check the key figures"
         },
-        "fr": "Le recalcul repère les formules en erreur, pas les erreurs de logique : refaites à la main un total qui compte.",
+        "fr": "Le recalcul repère les formules en erreur, pas les erreurs de logique : refais à la main un total qui compte.",
         "en": "The recalculation spots formulas in error, not logic mistakes: redo an important total by hand.",
         "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
         "icon": "confirm"
@@ -220,7 +220,7 @@
         "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
         "icon": "blocked",
         "workaround": {
-          "fr": "Ouvrez le fichier dans Excel et laissez-le recalculer avant de l'envoyer.",
+          "fr": "Ouvre le fichier dans Excel et laisse-le recalculer avant de l'envoyer.",
           "en": "Open the file in Excel and let it recalculate before sending it."
         }
       }
@@ -245,7 +245,7 @@
   "checked_on": "2026-11-26",
   "risk": {
     "level": "runs_code",
-    "fr": "Il fait tourner du code pour fabriquer le fichier : relisez le résultat avant de l'envoyer.",
+    "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
     "en": "It runs code to build the file: reread the result before sending it."
   },
   "analysis": {
@@ -282,7 +282,7 @@
     }
   },
   "install_where": {
-    "fr": "Dans Claude : pour tout votre compte, depuis Customize > Skills. Dans Claude Code : pour vous (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
+    "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : pour toi (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
     "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: for you (~/.claude/skills/) or for a single project (.claude/skills/)."
   }
 }

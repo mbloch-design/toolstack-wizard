@@ -1,0 +1,37 @@
+{
+  "slug": "figma-generate-diagram",
+  "name": "figma-generate-diagram",
+  "publisher": "Figma",
+  "official": true,
+  "repo_url": "https://github.com/figma/mcp-server-guide",
+  "skill_md_url": "https://raw.githubusercontent.com/figma/mcp-server-guide/main/skills/figma-generate-diagram/SKILL.md",
+  "skill_md_http": 200,
+  "license": null,
+  "license_source": "aucune licence dans le dépôt ni dans plugin.json",
+  "last_commit": "2026-05-15",
+  "works_with": [
+    "Claude Code"
+  ],
+  "install": [
+    {
+      "client": "any",
+      "type": "steps",
+      "value": "Copier le dossier du skill dans le dossier de skills de l'agent (voir le README du dépôt)."
+    }
+  ],
+  "task": "présentations",
+  "audience": "consultant·e",
+  "relevance": 2,
+  "fit_note": "Génère des schémas et diagrammes dans FigJam ; pratique pour illustrer un process à un client.",
+  "sources": [
+    {
+      "url": "https://github.com/figma/mcp-server-guide/blob/main/skills/figma-generate-diagram/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/figma/mcp-server-guide",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26"
+}

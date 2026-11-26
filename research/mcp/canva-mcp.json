@@ -6,7 +6,7 @@
   "host_tool": "canva",
   "category": "creation",
   "summary": {
-    "fr": "Le connecteur officiel de Canva laisse votre assistant chercher vos designs, en générer à partir d'une description, les modifier, les exporter et les commenter. La liste d'outils publiée ne comprend aucune suppression ; les fonctions de marque demandent un forfait Pro.",
+    "fr": "Le connecteur officiel de Canva laisse ton assistant chercher tes designs, en générer à partir d'une description, les modifier, les exporter et les commenter. La liste d'outils publiée ne comprend aucune suppression ; les fonctions de marque demandent un forfait Pro.",
     "en": "Canva's official connector lets your assistant search your designs, generate new ones from a description, edit, export and comment on them. The published tool list has no deletion; brand features need a Pro plan."
   },
   "card": {
@@ -14,7 +14,7 @@
     "en": "A first draft, no blank page. Not the finish."
   },
   "meta_description": {
-    "fr": "Canva dans votre assistant IA : un post et sa story d'une seule mise en page, une présentation tirée de vos notes. Et ce qui reste réservé à Canva Pro.",
+    "fr": "Canva dans ton assistant IA : un post et sa story d'une seule mise en page, une présentation tirée de tes notes. Et ce qui reste réservé à Canva Pro.",
     "en": "Canva in your AI assistant: a post and its story from one layout, a client deck from your notes. A freelancer's view, and what still needs Canva Pro."
   },
   "examples": [
@@ -28,21 +28,21 @@
     }
   ],
   "for": {
-    "fr": "Vous faites vos visuels dans Canva et partez souvent d'une page blanche.",
+    "fr": "Tu fais tes visuels dans Canva et pars souvent d'une page blanche.",
     "en": "You make your visuals in Canva and often start from a blank page."
   },
   "not_for": {
-    "fr": "Vous attendez un visuel prêt à publier : un design généré se relit et s'ajuste dans Canva.",
+    "fr": "Tu attends un visuel prêt à publier : un design généré se relit et s'ajuste dans Canva.",
     "en": "You expect a visual ready to publish: a generated design still needs a review in Canva."
   },
   "control": [
     {
       "title": {
-        "fr": "Vos droits, pas plus",
+        "fr": "Tes droits, pas plus",
         "en": "Your permissions, no more"
       },
       "icon": "account",
-      "fr": "L'assistant n'agit que sur les designs et fichiers que votre compte peut voir ou modifier.",
+      "fr": "L'assistant n'agit que sur les designs et fichiers que ton compte peut voir ou modifier.",
       "en": "The assistant only acts on the designs and files your account can see or edit."
     }
   ],
@@ -77,7 +77,7 @@
         "en": "Create a blank Instagram post design named “ToolTrim test”."
       },
       "check": {
-        "fr": "Il apparaît dans vos designs récents ; supprimez-le ensuite dans Canva.",
+        "fr": "Il apparaît dans tes designs récents ; supprime-le ensuite dans Canva.",
         "en": "It appears in your recent designs; delete it afterwards in Canva."
       }
     }
@@ -102,7 +102,7 @@
   "capabilities": [
     {
       "kind": "read",
-      "fr": "Rechercher et consulter vos designs, pages, dossiers et commentaires",
+      "fr": "Rechercher et consulter tes designs, pages, dossiers et commentaires",
       "en": "Search and view your designs, pages, folders and comments"
     },
     {
@@ -205,7 +205,7 @@
     {
       "name": "search-designs",
       "kind": "read",
-      "fr": "Chercher vos designs",
+      "fr": "Chercher tes designs",
       "en": "Search your designs"
     },
     {
@@ -445,12 +445,12 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si vous faites déjà vos visuels dans Canva, branchez le connecteur : il marche avec un compte gratuit. Mais il ne vous dispense pas de Canva Pro : générer un design puise dans votre allocation IA Canva, et redimensionner ou détourer reste payant.",
+      "fr": "Si tu fais déjà tes visuels dans Canva, branche le connecteur : il marche avec un compte gratuit. Mais il ne te dispense pas de Canva Pro : générer un design puise dans ton allocation IA Canva, et redimensionner ou détourer reste payant.",
       "en": "If you already make your visuals in Canva, plug in the connector: it works with a free account. But it won't spare you Canva Pro: generating a design uses your Canva AI allowance, and resizing or background removal still need a paid plan.",
       "source": "https://www.canva.com/help/mcp-canva-usage/"
     },
     "intro": {
-      "fr": "Canva, c'est le couteau suisse quand on n'est pas graphiste (et parfois même quand on l'est). Avec votre assistant branché dessus, le premier jet d'un post ou d'une présentation sort d'une seule phrase. Les mots importants, ce sont « premier jet » : il vous épargne la page blanche, pas la finition. Et l'assistant ne remplace pas Canva Pro : il s'appuie dessus.",
+      "fr": "Canva, c'est le couteau suisse quand on n'est pas graphiste (et parfois même quand on l'est). Avec ton assistant branché dessus, le premier jet d'un post ou d'une présentation sort d'une seule phrase. Les mots importants, ce sont « premier jet » : il t'épargne la page blanche, pas la finition. Et l'assistant ne remplace pas Canva Pro : il s'appuie dessus.",
       "en": "Canva is the Swiss army knife for freelancers who aren't designers (and sometimes for those who are). With your assistant plugged in, the first draft of a post or a deck comes out of a single sentence. The key words are “first draft”: it spares you the blank page, not the finishing. And the assistant doesn't replace Canva Pro: it relies on it."
     },
     "situations": [
@@ -481,7 +481,7 @@
           "en": "Turn these notes into a short presentation for my client, then export it as a PDF."
         },
         "gain": {
-          "fr": "Vos notes deviennent un PDF.",
+          "fr": "Tes notes deviennent un PDF.",
           "en": "Your notes become a PDF."
         },
         "source": "https://www.canva.com/help/mcp-canva-usage/",
@@ -509,10 +509,10 @@
     "tips": [
       {
         "title": {
-          "fr": "Briefez l'assistant comme un graphiste",
+          "fr": "Briefe l'assistant comme un graphiste",
           "en": "Brief the assistant as you would a designer"
         },
-        "fr": "Format, couleurs, textes exacts, nom du design : plus la demande est précise, moins vous retouchez. Canva le conseille lui-même.",
+        "fr": "Format, couleurs, textes exacts, nom du design : plus la demande est précise, moins tu retouches. Canva le conseille lui-même.",
         "en": "Format, colours, exact text, design name: the sharper the request, the less you retouch. Canva itself recommends it.",
         "source": "https://www.canva.com/help/mcp-canva-usage/",
         "community": false,
@@ -520,10 +520,10 @@
       },
       {
         "title": {
-          "fr": "Retouchez, ne relancez pas",
+          "fr": "Retouche, ne relance pas",
           "en": "Refine, don't restart"
         },
-        "fr": "Quand c'est presque bon, demandez un changement précis. Tout relancer, c'est rejouer au loto.",
+        "fr": "Quand c'est presque bon, demande un changement précis. Tout relancer, c'est rejouer au loto.",
         "en": "When it's almost right, ask for one precise change. Starting over is buying another lottery ticket.",
         "source": "https://www.canva.com/help/mcp-canva-usage/",
         "community": false,
@@ -534,7 +534,7 @@
           "fr": "Une copie avant de toucher à un design livré",
           "en": "A copy before touching what you delivered"
         },
-        "fr": "Avant de faire modifier un design déjà envoyé au client, demandez une copie : l'original reste intact.",
+        "fr": "Avant de faire modifier un design déjà envoyé au client, demande une copie : l'original reste intact.",
         "en": "Before having the assistant edit a design you've already sent to the client, ask for a copy: the original stays intact.",
         "source": "https://www.canva.com/help/mcp-canva-usage/",
         "community": false,
@@ -542,10 +542,10 @@
       },
       {
         "title": {
-          "fr": "Logos : dans le kit et dans vos fichiers",
+          "fr": "Logos : dans le kit et dans tes fichiers",
           "en": "Logos: in the kit and in your files"
         },
-        "fr": "Couleurs et polices du kit sont bien reprises, mais les logos rangés seulement dans le kit sont souvent oubliés : importez-les aussi dans vos fichiers.",
+        "fr": "Couleurs et polices du kit sont bien reprises, mais les logos rangés seulement dans le kit sont souvent oubliés : importe-les aussi dans tes fichiers.",
         "en": "The kit's colours and fonts are picked up, but logos stored only in the kit are often skipped: upload them to your files too.",
         "source": "https://www.mejba.me/blog/claude-canva-connector-design-workflow",
         "community": true,
@@ -553,10 +553,10 @@
       },
       {
         "title": {
-          "fr": "Coupez ce qui ne sert pas",
+          "fr": "Coupe ce qui ne sert pas",
           "en": "Switch off what you don't use"
         },
-        "fr": "Dans Claude, les réglages de l'intégration Canva permettent de désactiver des actions et de choisir s'il vous demande votre accord à chaque fois.",
+        "fr": "Dans Claude, les réglages de l'intégration Canva permettent de désactiver des actions et de choisir s'il te demande ton accord à chaque fois.",
         "en": "In Claude, the Canva integration's settings let you switch actions off and choose whether it asks for your approval each time.",
         "source": "https://www.canva.com/help/mcp-canva-usage/",
         "community": false,
@@ -572,7 +572,7 @@
         "fr": "Demande vague, résultat sage : polices par défaut, images banales, texte de remplissage.",
         "en": "Vague request, tame result: default fonts, generic images, filler text.",
         "workaround": {
-          "fr": "Finissez typographie et images dans Canva, et partez d'un modèle à vous pour les formats qui reviennent.",
+          "fr": "Finis typographie et images dans Canva, et pars d'un modèle à toi pour les formats qui reviennent.",
           "en": "Finish typography and images in Canva, and start from your own template for recurring formats."
         },
         "source": "https://www.mejba.me/blog/claude-canva-connector-design-workflow",
@@ -581,13 +581,13 @@
       },
       {
         "title": {
-          "fr": "La génération puise dans votre allocation IA",
+          "fr": "La génération puise dans ton allocation IA",
           "en": "Generating draws on your Canva AI allowance"
         },
-        "fr": "Créer un design ou générer une image consomme votre allocation IA Canva ; détourer, redimensionner ou faire de la vidéo demande Canva Pro.",
+        "fr": "Créer un design ou générer une image consomme ton allocation IA Canva ; détourer, redimensionner ou faire de la vidéo demande Canva Pro.",
         "en": "Creating a design or generating an image uses your Canva AI allowance; background removal, resizing or video need Canva Pro.",
         "workaround": {
-          "fr": "Gardez la génération pour les premiers jets, puis faites retoucher, copier ou exporter vos designs existants.",
+          "fr": "Garde la génération pour les premiers jets, puis fais retoucher, copier ou exporter tes designs existants.",
           "en": "Save generation for first drafts, then have your existing designs edited, copied or exported."
         },
         "source": "https://www.canva.com/help/mcp-canva-usage/",
@@ -599,10 +599,10 @@
           "fr": "Dans ChatGPT, des liens trompeurs",
           "en": "In ChatGPT, misleading links"
         },
-        "fr": "Seuls les designs que vous choisissez sont enregistrés, et certains liens ressemblent à des liens Canva sans mener nulle part.",
+        "fr": "Seuls les designs que tu choisis sont enregistrés, et certains liens ressemblent à des liens Canva sans mener nulle part.",
         "en": "Only the designs you pick are saved, and some links look like Canva links but lead nowhere.",
         "workaround": {
-          "fr": "Choisissez « Enregistrer » ou « Ouvrir dans Canva » depuis l'aperçu, ou retrouvez le design dans vos projets Canva.",
+          "fr": "Choisis « Enregistrer » ou « Ouvrir dans Canva » depuis l'aperçu, ou retrouve le design dans tes projets Canva.",
           "en": "Choose “Save” or “Open in Canva” from the preview, or find the design in your Canva projects."
         },
         "source": "https://www.canva.com/help/connect-chatgpt-to-canva/",
@@ -617,7 +617,7 @@
         "fr": "Dans l'équipe Canva d'un client, l'administrateur peut couper le connecteur : l'action apparaît, puis elle est refusée.",
         "en": "In a client's Canva team, the admin can switch the connector off: the action shows up, then it is refused.",
         "workaround": {
-          "fr": "Demandez au client de l'activer ; dans votre propre équipe, c'est dans Paramètres > Autorisations > Magic et IA.",
+          "fr": "Demande au client de l'activer ; dans ta propre équipe, c'est dans Paramètres > Autorisations > Magic et IA.",
           "en": "Ask the client to turn it on; in your own team, see Settings > Permissions > Magic and AI."
         },
         "source": "https://www.canva.com/help/mcp-canva-usage/",
@@ -639,5 +639,9 @@
         "url": "https://www.mejba.me/blog/claude-canva-connector-design-workflow"
       }
     ]
-  }
+  },
+  "skills": [
+    "canva-create-flyer",
+    "canva-resize-for-social-media"
+  ]
 }

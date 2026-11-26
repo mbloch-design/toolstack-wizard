@@ -11,11 +11,11 @@
   "server": "figma-mcp",
   "category": "design-tools",
   "summary": {
-    "fr": "Composer des écrans complets avec les composants de votre design system.",
+    "fr": "Composer des écrans complets avec les composants de ton design system.",
     "en": "Compose full screens from your design system's components."
   },
   "use_case": {
-    "fr": "Assemble des écrans complets dans Figma à partir de votre code, avec les composants, variables et styles du design system.",
+    "fr": "Assemble des écrans complets dans Figma à partir de ton code, avec les composants, variables et styles du design system.",
     "en": "Assembles full-page screens in Figma from your codebase, using design system components, variables and styles."
   },
   "example": {
@@ -23,7 +23,7 @@
     "en": "Compose my app's home page in Figma with components from our design system."
   },
   "meta_description": {
-    "fr": "Skill officiel Figma pour Claude Code et Cursor : compose des écrans complets avec votre design system. Inclus avec le plugin Figma. Serveur : Figma MCP.",
+    "fr": "Skill officiel Figma pour Claude Code et Cursor : compose des écrans complets avec ton design system. Inclus avec le plugin Figma. Serveur : Figma MCP.",
     "en": "Official Figma skill for Claude Code and Cursor: composes full screens with your design system. Included with the Figma plugin. Server: Figma MCP."
   },
   "agents": [
@@ -36,7 +36,7 @@
       "client": "any",
       "type": "steps",
       "value": {
-        "fr": "Installez le plugin Figma dans l'un de ces outils : les skills sont inclus automatiquement.",
+        "fr": "Installe le plugin Figma dans l'un de ces outils : les skills sont inclus automatiquement.",
         "en": "When you install the Figma plugin in one of these tools, the skills are included automatically."
       }
     },

@@ -1,0 +1,71 @@
+{
+  "slug": "copy-editing",
+  "name": "copy-editing",
+  "publisher": "Corey Haines",
+  "official": false,
+  "repo_url": "https://github.com/coreyhaines31/marketingskills",
+  "skill_md_url": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/copy-editing/SKILL.md",
+  "skill_md_http": 200,
+  "license": "MIT",
+  "license_source": "licence du dépôt (API GitHub)",
+  "last_commit": "2026-11-09",
+  "works_with": [
+    "Claude Code",
+    "autres agents via npx skills"
+  ],
+  "install": [
+    {
+      "client": "any",
+      "type": "command",
+      "value": "npx skills add coreyhaines31/marketingskills --skill copy-editing -a claude-code"
+    }
+  ],
+  "task": "documents",
+  "audience": "rédacteur·rice",
+  "relevance": 4,
+  "fit_note": "Relit et resserre un texte existant selon une méthode en étapes ; utile en révision de textes de clients.",
+  "sources": [
+    {
+      "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copy-editing/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26",
+  "claude_ai_install": {
+    "installable": true,
+    "note": "Oui, par ZIP du dossier dans Customize > Skills (aide Claude) ; mais skill communautaire : refusé par le contrôle des fiches (seuls les skills officiels entrent).",
+    "sources": [
+      "https://support.claude.com/en/articles/12512180-using-skills-in-claude",
+      "https://github.com/coreyhaines31/marketingskills"
+    ]
+  },
+  "fr_fit": "à_adapter",
+  "fr_fit_note": "Tourné vers l'anglais (remplacements de mots simples, sweeps) ; la méthode en étapes se transpose, pas les listes de mots.",
+  "safety": {
+    "level": "Sûr",
+    "score": 100,
+    "grade": "A",
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "scripts_in_skill_md": [],
+    "packages": [],
+    "network_in_skill_md": [],
+    "folder_scan": {
+      "files": 5,
+      "code_files": [],
+      "network_in_code": [],
+      "risky_calls": [],
+      "outside_references": [],
+      "allowed_tools": null
+    },
+    "checked_on": "2026-11-26",
+    "tool": "scripts/analyze-skill.mjs + scan du dossier"
+  },
+  "status": "candidate:communautaire_et_a_adapter"
+}

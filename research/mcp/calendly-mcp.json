@@ -6,15 +6,15 @@
   "host_tool": "calendly",
   "category": "communication",
   "summary": {
-    "fr": "Le serveur officiel de Calendly permet à votre assistant de trouver vos créneaux, réserver et annuler des rendez-vous, et modifier vos types d'événements et disponibilités. Aucun forfait payant n'est requis. Calendly ne documente aucune étape de confirmation avant d'agir.",
+    "fr": "Le serveur officiel de Calendly permet à ton assistant de trouver tes créneaux, réserver et annuler des rendez-vous, et modifier tes types d'événements et disponibilités. Aucun forfait payant n'est requis. Calendly ne documente aucune étape de confirmation avant d'agir.",
     "en": "Calendly's official server lets your assistant find your open slots, book and cancel meetings, and edit your event types and availability. No paid plan is required. Calendly documents no confirmation step before acting."
   },
   "card": {
-    "fr": "Vos créneaux trouvés en une phrase.",
+    "fr": "Tes créneaux trouvés en une phrase.",
     "en": "Your open slots found in one sentence."
   },
   "meta_description": {
-    "fr": "Calendly dans Claude ou ChatGPT : des créneaux à proposer au client, votre semaine résumée. L'avis d'un free : l'assistant peut annuler, gardez la main.",
+    "fr": "Calendly dans Claude ou ChatGPT : des créneaux à proposer au client, ta semaine résumée. L'avis d'un free : l'assistant peut annuler, garde la main.",
     "en": "Calendly in Claude or ChatGPT: offer open slots to a client, get your week summed up. A freelancer's view: the assistant can cancel, so stay in control."
   },
   "examples": [
@@ -32,11 +32,11 @@
     }
   ],
   "for": {
-    "fr": "Vos clients réservent leurs rendez-vous avec vous sur Calendly.",
+    "fr": "Tes clients réservent leurs rendez-vous avec toi sur Calendly.",
     "en": "Your clients book their meetings with you on Calendly."
   },
   "not_for": {
-    "fr": "Vous voulez seulement consulter votre agenda : l'assistant peut aussi annuler un rendez-vous, sans garde-fou documenté.",
+    "fr": "Tu veux seulement consulter ton agenda : l'assistant peut aussi annuler un rendez-vous, sans garde-fou documenté.",
     "en": "You only want to look at your calendar: the assistant can also cancel a meeting, with no documented safeguard."
   },
   "control": [
@@ -46,7 +46,7 @@
         "en": "Turned on per conversation"
       },
       "icon": "confirm",
-      "fr": "Dans Claude, activez Calendly dans chaque conversation où vous voulez l'utiliser.",
+      "fr": "Dans Claude, active Calendly dans chaque conversation où tu veux l'utiliser.",
       "en": "In Claude, turn Calendly on in each conversation where you want it."
     }
   ],
@@ -56,7 +56,7 @@
       "en": "Works on every Calendly plan, including the free one."
     },
     "advanced": {
-      "fr": "Certaines actions dépendent de votre forfait ; Calendly ne dit pas lesquelles.",
+      "fr": "Certaines actions dépendent de ton forfait ; Calendly ne dit pas lesquelles.",
       "en": "Some actions depend on your plan; Calendly does not say which."
     }
   },
@@ -81,7 +81,7 @@
         "en": "Create a single-use booking link for my discovery call."
       },
       "check": {
-        "fr": "Ouvrez le lien : il propose vos créneaux et ne sert qu'une fois.",
+        "fr": "Ouvre le lien : il propose tes créneaux et ne sert qu'une fois.",
         "en": "Open the link: it offers your slots and works only once."
       }
     }
@@ -92,7 +92,7 @@
       "en": "An assistant that asks you to paste an ID and a secret does not work with Calendly."
     },
     {
-      "fr": "Les jetons d'accès personnels ne fonctionnent pas : la connexion passe par votre compte.",
+      "fr": "Les jetons d'accès personnels ne fonctionnent pas : la connexion passe par ton compte.",
       "en": "Personal access tokens do not work: the connection goes through your account."
     }
   ],
@@ -300,7 +300,7 @@
     {
       "name": "users-get_current_user",
       "kind": "read",
-      "fr": "Lire votre compte",
+      "fr": "Lire ton compte",
       "en": "Read your account"
     },
     {
@@ -381,7 +381,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Dans la barre latérale de Claude, choisissez Personnaliser. / Choisissez Connecter vos outils et cherchez Calendly. / Choisissez Connecter.",
+        "fr": "Dans la barre latérale de Claude, choisis Personnaliser. / Choisis Connecter tes outils et cherche Calendly. / Choisis Connecter.",
         "en": "From the sidebar in Claude, select Customize. / Select Connect your tools and search Calendly. / Select Connect."
       }
     },
@@ -389,7 +389,7 @@
       "client": "chatgpt",
       "type": "steps",
       "value": {
-        "fr": "Dans la barre latérale de ChatGPT, choisissez Plugins. / Cherchez Calendly et sélectionnez-le. / Choisissez Connecter.",
+        "fr": "Dans la barre latérale de ChatGPT, choisis Plugins. / Cherche Calendly et sélectionne-le. / Choisis Connecter.",
         "en": "From the sidebar in ChatGPT, select Plugins. / Search for and select Calendly. / Select Connect."
       }
     },
@@ -431,12 +431,12 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si vos clients réservent déjà sur Calendly, branchez-le : votre assistant trouve vos créneaux, crée un lien de réservation et vous dit qui vous voyez cette semaine. Il peut aussi annuler un rendez-vous, alors gardez la main sur chaque action.",
+      "fr": "Si tes clients réservent déjà sur Calendly, branche-le : ton assistant trouve tes créneaux, crée un lien de réservation et te dit qui tu vois cette semaine. Il peut aussi annuler un rendez-vous, alors garde la main sur chaque action.",
       "en": "If your clients already book through Calendly, plug it in: your assistant finds your slots, creates a booking link and tells you who you're seeing this week. It can also cancel a meeting, so keep a hand on every action.",
       "source": "https://calendly.com/help/connect-calendly-to-your-ai-tools"
     },
     "intro": {
-      "fr": "Le ping-pong de mails pour caler un rendez-vous, tout le monde connaît : « mardi ? », « plutôt jeudi », « ah non, jeudi je ne peux plus »… Calendly gagne déjà la moitié de la partie, votre assistant joue l'autre : il regarde vos créneaux, crée le lien, rédige le mail. Mais il tient aussi votre agenda en main, annulations comprises. Un peu de méthode évite d'annuler le mauvais lundi.",
+      "fr": "Le ping-pong de mails pour caler un rendez-vous, tout le monde connaît : « mardi ? », « plutôt jeudi », « ah non, jeudi je ne peux plus »… Calendly gagne déjà la moitié de la partie, ton assistant joue l'autre : il regarde tes créneaux, crée le lien, rédige le mail. Mais il tient aussi ton agenda en main, annulations comprises. Un peu de méthode évite d'annuler le mauvais lundi.",
       "en": "Everyone knows the email ping-pong of booking a meeting: “Tuesday?”, “Thursday's better”, “oh no, Thursday's out now”… Calendly already wins half the game, and your assistant plays the other half: it checks your slots, creates the link, drafts the email. But it also has its hands on your calendar, cancellations included. A little method saves you from cancelling the wrong Monday."
     },
     "situations": [
@@ -467,7 +467,7 @@
           "en": "Which meetings do I have this week, with whom, and for which event type?"
         },
         "gain": {
-          "fr": "Votre semaine, rendez-vous par rendez-vous.",
+          "fr": "Ta semaine, rendez-vous par rendez-vous.",
           "en": "Your week, meeting by meeting."
         },
         "source": "https://community.calendly.com/featured-tips-tricks-32/connect-calendly-to-claude-and-other-ai-tools-5451",
@@ -484,7 +484,7 @@
           "en": "Remove Fridays from my availability for the discovery call: I'm keeping them for production work."
         },
         "gain": {
-          "fr": "Vos vendredis rendus au travail de fond.",
+          "fr": "Tes vendredis rendus au travail de fond.",
           "en": "Your Fridays back for deep work."
         },
         "source": "https://www.calendly.com/blog/mcp-server",
@@ -495,7 +495,7 @@
     "tips": [
       {
         "title": {
-          "fr": "Allumez-le dans la conversation",
+          "fr": "Allume-le dans la conversation",
           "en": "Switch it on in the chat"
         },
         "fr": "Dans Claude, Calendly s'active conversation par conversation : bouton +, Connecteurs, puis Calendly. S'il ne répond pas, c'est souvent juste ça.",
@@ -506,10 +506,10 @@
       },
       {
         "title": {
-          "fr": "Appelez les rendez-vous par leur nom",
+          "fr": "Appelle les rendez-vous par leur nom",
           "en": "Call meetings by their name"
         },
-        "fr": "« Mon appel découverte », « ma séance de coaching » : reprenez le nom de vos types d'événements, comme dans les exemples de Calendly. L'assistant saura de quoi vous parlez.",
+        "fr": "« Mon appel découverte », « ma séance de coaching » : reprends le nom de tes types d'événements, comme dans les exemples de Calendly. L'assistant saura de quoi tu parles.",
         "en": "“My discovery call”, “my coaching session”: use your event types' names, as Calendly's own examples do. The assistant will know what you mean.",
         "source": "https://www.calendly.com/blog/mcp-server",
         "community": false,
@@ -520,7 +520,7 @@
           "fr": "Un lien unique pour un prospect",
           "en": "A one-off link for a lead"
         },
-        "fr": "Plutôt que votre page publique, demandez un lien à usage unique : il ne sert qu'une fois et ne traîne pas dans une boîte mail.",
+        "fr": "Plutôt que ta page publique, demande un lien à usage unique : il ne sert qu'une fois et ne traîne pas dans une boîte mail.",
         "en": "Rather than your public page, ask for a single-use link: it works once and doesn't linger in someone's inbox.",
         "source": "https://developer.calendly.com/docs/mcp/supported-tools",
         "community": false,
@@ -531,7 +531,7 @@
           "fr": "Qu'il demande avant d'agir",
           "en": "Have it ask before acting"
         },
-        "fr": "Réglez le connecteur pour que l'assistant vous demande avant chaque action : lire vos créneaux ne risque rien, annuler le rendez-vous d'un client, si.",
+        "fr": "Règle le connecteur pour que l'assistant te demande avant chaque action : lire tes créneaux ne risque rien, annuler le rendez-vous d'un client, si.",
         "en": "Set the connector so the assistant asks before each action: reading your slots is harmless, cancelling a client's meeting isn't.",
         "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
         "community": false,
@@ -547,7 +547,7 @@
         "fr": "Une annulation demandée à l'assistant est appliquée aussitôt dans Calendly, et Calendly ne documente pas de confirmation.",
         "en": "A cancellation you ask for is applied right away in Calendly, and Calendly documents no confirmation step.",
         "workaround": {
-          "fr": "Donnez le jour, l'heure et la personne, et lisez la demande avant de l'accepter ; pour décaler, proposez plutôt un lien de report.",
+          "fr": "Donne le jour, l'heure et la personne, et lis la demande avant de l'accepter ; pour décaler, propose plutôt un lien de report.",
           "en": "Give the day, time and person, and read the request before accepting it; to move a meeting, offer a rescheduling link instead."
         },
         "source": "https://community.calendly.com/featured-tips-tricks-32/connect-calendly-to-claude-and-other-ai-tools-5451",
@@ -559,10 +559,10 @@
           "fr": "Pas de clé à coller",
           "en": "No key to paste"
         },
-        "fr": "Un outil qui vous demande un identifiant et un secret, ou un jeton personnel, ne fonctionnera pas avec Calendly.",
+        "fr": "Un outil qui te demande un identifiant et un secret, ou un jeton personnel, ne fonctionnera pas avec Calendly.",
         "en": "A tool that asks you for an ID and a secret, or a personal token, won't work with Calendly.",
         "workaround": {
-          "fr": "Passez par le connecteur intégré de Claude ou de ChatGPT, ou par un outil qui gère lui-même la connexion à votre compte.",
+          "fr": "Passe par le connecteur intégré de Claude ou de ChatGPT, ou par un outil qui gère lui-même la connexion à ton compte.",
           "en": "Use the built-in connector in Claude or ChatGPT, or a tool that handles signing in to your account itself."
         },
         "source": "https://developer.calendly.com/docs/mcp/calendly-mcp-server",
@@ -574,10 +574,10 @@
           "fr": "Selon le forfait, portes fermées",
           "en": "Some doors depend on your plan"
         },
-        "fr": "Certaines actions dépendent de votre forfait, de votre rôle ou de vos options, comme les comptes rendus de réunion, qui demandent Notetaker.",
+        "fr": "Certaines actions dépendent de ton forfait, de ton rôle ou de tes options, comme les comptes rendus de réunion, qui demandent Notetaker.",
         "en": "Some actions depend on your plan, role or add-ons, such as meeting recaps, which need Notetaker.",
         "workaround": {
-          "fr": "Si l'assistant bute sur une action, vérifiez dans Calendly qu'elle est incluse dans votre compte.",
+          "fr": "Si l'assistant bute sur une action, vérifie dans Calendly qu'elle est incluse dans ton compte.",
           "en": "If the assistant stalls on an action, check in Calendly that it's included in your account."
         },
         "source": "https://calendly.com/help/connect-calendly-to-your-ai-tools",

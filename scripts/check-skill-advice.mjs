@@ -2,7 +2,7 @@
 /**
  * R4 (25/11/2026): a cheap editorial check of the skills' advice, run by a script, not read by a model.
  * Without argument: every research/skills/*.json that has an `advice`. With a JSON file { slug: advice }: a draft.
- * Checks lengths, sentence counts, no digit (price, quota, duration), no « testé », vouvoiement, no quotes in a request.
+ * Checks lengths, sentence counts, no digit (price, quota, duration), no « testé », tutoiement only (« vous », « votre », « vos » are errors), no quotes in a request.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -29,7 +29,7 @@ for (const [slug, a] of Object.entries(drafts)) {
     if (/\d/.test(text)) bad(`${label}.${lang} contient un chiffre (prix, quota, durée ?) : « ${text.slice(0, 50)} »`);
     if (/\b(test[ée]e?s?|tested|j'ai essay|i tried)\b/i.test(text)) bad(`${label}.${lang} dit « testé »`);
     if (/[$€£]|\b(euros?|dollars?)\b/i.test(text)) bad(`${label}.${lang} cite un prix`);
-    if (lang === "fr" && /\b(tu|toi)\b/i.test(text)) bad(`${label}.${lang} tutoie`);
+    if (lang === "fr" && /(?<![-\w])(vous|votre|vos)(?![-\w])/i.test(text)) bad(`${label}.${lang} vouvoie (« tu », « ton », « tes » attendus)`);
     if (label.endsWith(".ask") && /[«»“”"]/.test(text)) bad(`${label}.${lang} a des guillemets`);
   }
   for (const lang of ["fr", "en"]) {
@@ -58,6 +58,15 @@ for (const [slug, a] of Object.entries(drafts)) {
       if (sentences(x[lang]) > 2 || x[lang].length > 260) bad(`tips[${i}].${lang} : 2 phrases et 260 signes au plus (${x[lang].length})`);
     });
   }
+}
+// Tutoiement everywhere the sheets speak French (skills and MCP servers), not only in the advice block.
+const frStrings = (node, trail, out = []) => {
+  if (Array.isArray(node)) node.forEach((x, i) => frStrings(x, `${trail}[${i}]`, out));
+  else if (node && typeof node === "object") for (const [k, v] of Object.entries(node)) { if (k === "fr" && typeof v === "string") out.push([trail, v]); else frStrings(v, `${trail}.${k}`, out); }
+  return out;
+};
+if (!arg) for (const dir of ["research/skills", "research/mcp"]) for (const file of fs.readdirSync(dir).filter((f) => f.endsWith(".json"))) {
+  for (const [trail, text] of frStrings(JSON.parse(fs.readFileSync(path.join(dir, file), "utf8")), file)) if (/(?<![-\w])(vous|votre|vos)(?![-\w])/i.test(text)) errors.push(`${trail} : vouvoiement (« tu », « ton », « tes » attendus)`);
 }
 for (const e of errors) console.error(e);
 console.log(`${Object.keys(drafts).length} avis contrôlé(s), ${errors.length} alerte(s).`);

@@ -1,0 +1,43 @@
+{
+  "slug": "brand-voice-enforcement",
+  "name": "brand-voice-enforcement",
+  "publisher": "Tribe AI",
+  "official": false,
+  "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+  "skill_md_url": "https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/partner-built/brand-voice/skills/brand-voice-enforcement/SKILL.md",
+  "skill_md_http": 200,
+  "license": "Apache-2.0",
+  "license_source": "licence du dépôt (API GitHub)",
+  "last_commit": "2026-02-24",
+  "works_with": [
+    "Claude Code",
+    "Claude Cowork"
+  ],
+  "install": [
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin install brand-voice@knowledge-work-plugins"
+    }
+  ],
+  "task": "réseaux sociaux",
+  "audience": "rédacteur·rice",
+  "relevance": 3,
+  "fit_note": "Vérifie qu'un texte respecte la voix de marque du client ; fournie par un partenaire (Tribe AI), pas par Anthropic.",
+  "sources": [
+    {
+      "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/partner-built/brand-voice/skills/brand-voice-enforcement/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26"
+}

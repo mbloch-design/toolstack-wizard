@@ -1,0 +1,86 @@
+{
+  "slug": "invoice-chase",
+  "name": "invoice-chase",
+  "publisher": "Anthropic",
+  "official": true,
+  "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+  "skill_md_url": "https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/small-business/skills/invoice-chase/SKILL.md",
+  "skill_md_http": 200,
+  "license": "Apache-2.0",
+  "license_source": "licence du dépôt (API GitHub)",
+  "last_commit": "2026-11-12",
+  "works_with": [
+    "Claude Code",
+    "Claude Cowork"
+  ],
+  "install": [
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin install small-business@knowledge-work-plugins"
+    }
+  ],
+  "task": "devis et factures",
+  "audience": "gestion et facturation",
+  "relevance": 5,
+  "fit_note": "Relance les factures impayées avec le bon ton selon le retard ; règle un irritant classique du freelance.",
+  "sources": [
+    {
+      "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/invoice-chase/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26",
+  "claude_ai_install": {
+    "installable": false,
+    "note": "Non : dépend de 1 à 7 fichiers partagés (../../shared/) hors de son dossier et du profil d'entreprise créé par le skill smb-onboard ; le plugin small-business entier s'installe dans Cowork ou Claude Code, pas en ZIP d'un seul skill (README du plugin, SKILL.md).",
+    "sources": [
+      "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/README.md",
+      "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    ]
+  },
+  "fr_fit": "à_adapter",
+  "fr_fit_note": "Lit QuickBooks, Xero, MYOB, NetSuite, Zoho, PayPal, Stripe, Airwallex ; ignore pénalités de retard et indemnité de recouvrement françaises ; envoi via PayPal.",
+  "safety": {
+    "level": "Prudence",
+    "score": 75,
+    "grade": "B",
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "scripts_in_skill_md": [],
+    "packages": [],
+    "network_in_skill_md": [
+      "WebFetch"
+    ],
+    "folder_scan": {
+      "files": 6,
+      "code_files": [],
+      "network_in_code": [],
+      "risky_calls": [],
+      "outside_references": [
+        "../../shared/tenant-scope.md",
+        "../../shared/connector-neutrality.md",
+        "../../shared/currency-and-locale.md",
+        "../../shared/untrusted-content.md",
+        "../../shared/connector-call-shapes.md",
+        "../../shared/voice-profile.md",
+        "../../shared/artifact-style.md"
+      ],
+      "allowed_tools": "Read, WebFetch"
+    },
+    "checked_on": "2026-11-26",
+    "tool": "scripts/analyze-skill.mjs + scan du dossier"
+  },
+  "status": "candidate:non_installable_simplement"
+}

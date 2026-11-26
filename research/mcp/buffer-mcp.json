@@ -6,15 +6,15 @@
   "host_tool": "buffer",
   "category": "creation",
   "summary": {
-    "fr": "Le serveur officiel de Buffer permet à votre assistant de lire votre file d'attente et vos statistiques, de rédiger et programmer des posts, et de les publier tout de suite si on le lui demande. Il peut aussi supprimer définitivement un post. Le serveur est inclus dans tous les forfaits, gratuit compris.",
+    "fr": "Le serveur officiel de Buffer permet à ton assistant de lire ta file d'attente et tes statistiques, de rédiger et programmer des posts, et de les publier tout de suite si on le lui demande. Il peut aussi supprimer définitivement un post. Le serveur est inclus dans tous les forfaits, gratuit compris.",
     "en": "Buffer's official server lets your assistant read your queue and analytics, draft and schedule posts, and publish them right away if asked. It can also permanently delete a post. The server is included on every plan, including the free one."
   },
   "card": {
-    "fr": "Le post rédigé et mis en file. Vous relisez.",
+    "fr": "Le post rédigé et mis en file. Tu relis.",
     "en": "Your post drafted and queued. You review it."
   },
   "meta_description": {
-    "fr": "Buffer dans Claude ou ChatGPT : le post de la semaine rédigé, mis en file, relu par vous. L'avis d'un free : une confirmation avant chaque publication.",
+    "fr": "Buffer dans Claude ou ChatGPT : le post de la semaine rédigé, mis en file, relu par toi. L'avis d'un free : une confirmation avant chaque publication.",
     "en": "Buffer in Claude or ChatGPT: this week's post drafted, queued and waiting for your review. A freelancer's advice: keep a confirmation before each post."
   },
   "examples": [
@@ -32,11 +32,11 @@
     }
   ],
   "for": {
-    "fr": "Vous publiez régulièrement sur plusieurs réseaux avec Buffer.",
+    "fr": "Tu publies régulièrement sur plusieurs réseaux avec Buffer.",
     "en": "You post regularly on several networks with Buffer."
   },
   "not_for": {
-    "fr": "Vous ne voulez rien publier sans relire : l'assistant peut publier tout de suite, et Buffer ne documente aucune étape de confirmation.",
+    "fr": "Tu ne veux rien publier sans relire : l'assistant peut publier tout de suite, et Buffer ne documente aucune étape de confirmation.",
     "en": "You never want anything to go out before you've reread it: the assistant can post right away, and Buffer documents no confirmation step."
   },
   "control": [
@@ -46,21 +46,21 @@
         "en": "The whole account"
       },
       "icon": "account",
-      "fr": "La connexion couvre tout votre compte Buffer, sans possibilité de choisir une organisation.",
+      "fr": "La connexion couvre tout ton compte Buffer, sans possibilité de choisir une organisation.",
       "en": "The connection covers your whole Buffer account, with no way to pick an organisation."
     },
     {
       "title": {
-        "fr": "Vous confirmez avant",
+        "fr": "Tu confirmes avant",
         "en": "You confirm first"
       },
       "icon": "confirm",
-      "fr": "Gardez les demandes de confirmation de votre assistant : la plupart des assistants attendent votre accord avant de publier, modifier ou supprimer.",
+      "fr": "Garde les demandes de confirmation de ton assistant : la plupart des assistants attendent ton accord avant de publier, modifier ou supprimer.",
       "en": "Keep your assistant's confirmation prompts on: most assistants wait for your approval before posting, editing or deleting."
     },
     {
       "title": {
-        "fr": "Vous coupez quand vous voulez",
+        "fr": "Tu coupes quand tu veux",
         "en": "You can cut access anytime"
       },
       "icon": "cut",
@@ -99,14 +99,14 @@
         "en": "Add a post idea “ToolTrim test”."
       },
       "check": {
-        "fr": "Elle apparaît dans Buffer, rubrique Idées ; supprimez-la ensuite.",
+        "fr": "Elle apparaît dans Buffer, rubrique Idées ; supprime-la ensuite.",
         "en": "It shows up in Buffer under Ideas; delete it afterwards."
       }
     }
   },
   "troubleshoot": [
     {
-      "fr": "Au-delà du quota de votre forfait, la demande échoue (erreur 429) : attendez avant de relancer.",
+      "fr": "Au-delà du quota de ton forfait, la demande échoue (erreur 429) : attends avant de relancer.",
       "en": "Past your plan's quota, the request fails (error 429): wait before retrying."
     },
     {
@@ -139,7 +139,7 @@
     },
     {
       "kind": "send",
-      "fr": "Publier un post sur vos réseaux, immédiatement si demandé",
+      "fr": "Publier un post sur tes réseaux, immédiatement si demandé",
       "en": "Publish a post to your networks, immediately if asked"
     }
   ],
@@ -162,7 +162,7 @@
     {
       "name": "get_account",
       "kind": "read",
-      "fr": "Lire votre compte",
+      "fr": "Lire ton compte",
       "en": "Read your account and organisations"
     },
     {
@@ -267,7 +267,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Ouvrez « Personnaliser », puis « Connecteurs ». Cherchez « Buffer » dans la liste des connecteurs, sélectionnez-le, puis cliquez sur « Connecter ».",
+        "fr": "Ouvre « Personnaliser », puis « Connecteurs ». Cherche « Buffer » dans la liste des connecteurs, sélectionne-le, puis clique sur « Connecter ».",
         "en": "Navigate to \"Customize\", then click \"Connectors\". Search for \"Buffer\" in the connector list, then select it. Click \"Connect\"."
       }
     },
@@ -321,12 +321,12 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si vous programmez déjà vos posts avec Buffer, branchez-le : votre assistant rédige, met en file d'attente et vous dit ce qui a marché, sans changer d'onglet. Gardez les demandes de confirmation, car il sait aussi publier tout de suite.",
+      "fr": "Si tu programmes déjà tes posts avec Buffer, branche-le : ton assistant rédige, met en file d'attente et te dit ce qui a marché, sans changer d'onglet. Garde les demandes de confirmation, car il sait aussi publier tout de suite.",
       "en": "If you already schedule your posts with Buffer, plug it in: your assistant drafts, queues and tells you what worked, without switching tabs. Keep the confirmation prompts on, because it can also post right away.",
       "source": "https://developers.buffer.com/guides/integrations/mcp.html"
     },
     "intro": {
-      "fr": "Les réseaux sociaux, c'est le seul travail où l'on passe plus de temps à se demander quoi poster qu'à poster. Avec Buffer branché, vous parlez d'une idée, l'assistant en fait un post, l'adapte pour un autre réseau et le glisse dans votre file d'attente. Il ne filme pas vos vidéos et ne fabrique pas vos carrousels, hélas. Et il faut lui dire « programme », pas « publie ».",
+      "fr": "Les réseaux sociaux, c'est le seul travail où l'on passe plus de temps à se demander quoi poster qu'à poster. Avec Buffer branché, tu parles d'une idée, l'assistant en fait un post, l'adapte pour un autre réseau et le glisse dans ta file d'attente. Il ne filme pas tes vidéos et ne fabrique pas tes carrousels, hélas. Et il faut lui dire « programme », pas « publie ».",
       "en": "Social media is the only job where you spend more time wondering what to post than posting. With Buffer plugged in, you talk through an idea, the assistant turns it into a post, adapts it for another network and slips it into your queue. Sadly, it won't film your videos or build your carousels. And you need to say “schedule”, not “publish”."
     },
     "situations": [
@@ -340,7 +340,7 @@
           "en": "Write a LinkedIn post about the website I just delivered for Studio Martin and save it as a draft in Buffer."
         },
         "gain": {
-          "fr": "Un brouillon qui attend votre relecture.",
+          "fr": "Un brouillon qui attend ta relecture.",
           "en": "A draft waiting for your review."
         },
         "source": "https://buffer.com/mcp",
@@ -388,7 +388,7 @@
           "fr": "« Programme », pas « publie »",
           "en": "“Schedule”, not “publish”"
         },
-        "fr": "Par défaut, le post rejoint votre file d'attente ; mais l'assistant peut aussi publier immédiatement. Le bon verbe vous évite un post parti trop tôt.",
+        "fr": "Par défaut, le post rejoint ta file d'attente ; mais l'assistant peut aussi publier immédiatement. Le bon verbe t'évite un post parti trop tôt.",
         "en": "By default the post joins your queue, but the assistant can also publish immediately. The right verb spares you a post that went out too soon.",
         "source": "https://developers.buffer.com/guides/integrations/mcp.html",
         "community": false,
@@ -396,7 +396,7 @@
       },
       {
         "title": {
-          "fr": "Laissez les confirmations allumées",
+          "fr": "Laisse les confirmations allumées",
           "en": "Leave confirmations on"
         },
         "fr": "Buffer le conseille lui-même : une publication immédiate ou une suppression ne se rattrapent pas. Un clic de plus, c'est moins cher qu'un post à excuser.",
@@ -407,10 +407,10 @@
       },
       {
         "title": {
-          "fr": "Apprenez-lui votre ton",
+          "fr": "Apprends-lui ton ton",
           "en": "Teach it your tone"
         },
-        "fr": "Donnez-lui quelques-uns de vos posts en exemple, ou enregistrez-les dans une compétence réutilisable. Et relisez : le post doit sonner comme vous, pas comme un communiqué.",
+        "fr": "Donne-lui quelques-uns de tes posts en exemple, ou enregistre-les dans une compétence réutilisable. Et relis : le post doit sonner comme toi, pas comme un communiqué.",
         "en": "Give it a few of your posts as examples, or save them in a reusable skill. And reread: the post should sound like you, not a press release.",
         "source": "https://buffer.com/resources/how-to-post-on-social-media-from-claude/",
         "community": false,
@@ -421,7 +421,7 @@
           "fr": "Les idées pour le reste",
           "en": "Ideas for the rest"
         },
-        "fr": "Un script de vidéo ou le texte d'un carrousel n'a rien à faire dans la file d'attente : demandez-lui de l'enregistrer dans vos Idées Buffer pour plus tard.",
+        "fr": "Un script de vidéo ou le texte d'un carrousel n'a rien à faire dans la file d'attente : demande-lui de l'enregistrer dans tes Idées Buffer pour plus tard.",
         "en": "A video script or carousel text doesn't belong in the queue: ask the assistant to save it in your Buffer Ideas for later.",
         "source": "https://buffer.com/resources/how-to-post-on-social-media-from-claude/",
         "community": false,
@@ -434,10 +434,10 @@
           "fr": "Tout le compte, d'un coup",
           "en": "The whole account, at once"
         },
-        "fr": "La connexion couvre toutes vos organisations et tous vos canaux, y compris ceux d'un client que vous gérez.",
+        "fr": "La connexion couvre toutes tes organisations et tous tes canaux, y compris ceux d'un client que tu gères.",
         "en": "The connection covers all your organisations and channels, including those of a client you manage.",
         "workaround": {
-          "fr": "Nommez le réseau et l'organisation dans chaque demande, et coupez l'accès dans Réglages, puis API, quand vous n'en avez plus besoin.",
+          "fr": "Nomme le réseau et l'organisation dans chaque demande, et coupe l'accès dans Réglages, puis API, quand tu n'en as plus besoin.",
           "en": "Name the network and organisation in every request, and cut access in Settings, then API, when you no longer need it."
         },
         "source": "https://developers.buffer.com/guides/integrations/mcp.html",
@@ -452,7 +452,7 @@
         "fr": "Quand l'assistant modifie un post en renvoyant son mode de programmation, Buffer le replanifie, même si rien n'a changé.",
         "en": "When the assistant edits a post and resends its scheduling mode, Buffer reschedules it, even if nothing changed.",
         "workaround": {
-          "fr": "Précisez « ne touche pas à l'horaire », puis vérifiez la date dans Buffer.",
+          "fr": "Précise « ne touche pas à l'horaire », puis vérifie la date dans Buffer.",
           "en": "Say “don't touch the schedule”, then check the date in Buffer."
         },
         "source": "https://developers.buffer.com/guides/integrations/mcp.html",
@@ -467,7 +467,7 @@
         "fr": "L'assistant écrit, mais ne crée ni vidéo ni carrousel.",
         "en": "The assistant writes, but creates neither videos nor carousels.",
         "workaround": {
-          "fr": "Préparez vos visuels à part et ajoutez-les au post dans Buffer avant qu'il parte.",
+          "fr": "Prépare tes visuels à part et ajoute-les au post dans Buffer avant qu'il parte.",
           "en": "Prepare your visuals separately and add them to the post in Buffer before it goes out."
         },
         "source": "https://buffer.com/resources/how-to-post-on-social-media-from-claude/",
@@ -482,7 +482,7 @@
         "fr": "Les statistiques ne sont pas en direct : le post d'hier peut sembler plus timide qu'il ne l'est.",
         "en": "Stats aren't live: yesterday's post may look shyer than it really is.",
         "workaround": {
-          "fr": "Attendez un peu avant de juger un post.",
+          "fr": "Attends un peu avant de juger un post.",
           "en": "Give it a little time before judging a post."
         },
         "source": "https://developers.buffer.com/guides/integrations/mcp.html",

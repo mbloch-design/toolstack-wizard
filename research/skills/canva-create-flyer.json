@@ -1,0 +1,292 @@
+{
+  "slug": "canva-create-flyer",
+  "name": "canva-create-flyer",
+  "display_name": {
+    "fr": "Flyer dans Canva",
+    "en": "Flyer in Canva"
+  },
+  "publisher": "Canva",
+  "official": true,
+  "host_tool": "canva",
+  "server": "canva-mcp",
+  "category": "design-tools",
+  "summary": {
+    "fr": "Créer un flyer dans Canva à partir d'un brief.",
+    "en": "Create a flyer in Canva from a brief."
+  },
+  "use_case": {
+    "fr": "Recueille les faits du flyer, choisit le format papier, crée un design modifiable dans Canva et vérifie dates, prix et contacts.",
+    "en": "Gathers the flyer's facts, picks the paper size, creates an editable Canva design and checks dates, prices and contacts."
+  },
+  "example": {
+    "fr": "Crée un flyer A4 pour le marché de Noël de l'association, avec les horaires et l'adresse.",
+    "en": "Create an A4 flyer for the association's Christmas market, with times and address."
+  },
+  "meta_description": {
+    "fr": "Skill officiel de Canva : un flyer modifiable créé dans Canva depuis un brief, dates et contacts vérifiés. À ajouter avec le connecteur Canva.",
+    "en": "Official Canva skill: an editable flyer created in Canva from a brief, with dates and contacts checked. Added in Claude with the Canva connector."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Connecte Canva dans Claude (Customize > Connectors), puis importe le ZIP du skill depuis Customize > Skills.",
+        "en": "Connect Canva in Claude (Customize > Connectors), then import the skill's ZIP from Customize > Skills."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin marketplace add canva-sdks/canva-skills"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin install canva@canva-skills"
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude : le connecteur Canva ajouté et connecté, et l'exécution de code activée.",
+    "en": "In Claude: the Canva connector added and connected, and code execution turned on."
+  },
+  "verified_on": "2026-11-26",
+  "docs_url": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer",
+  "sources": [
+    {
+      "label": "Canva — skill canva-create-flyer",
+      "url": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer"
+    },
+    {
+      "label": "Aide Claude — utiliser les skills",
+      "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Pour l'affiche du marché de Noël ou le flyer d'un commerçant, il te mène du brief à un design modifiable sans page blanche. Relis tout de même chaque date et chaque numéro, c'est là que se cachent les erreurs.",
+      "en": "For a Christmas market poster or a shopkeeper's flyer, it takes you from brief to an editable design with no blank page. Still reread every date and number, that is where mistakes hide.",
+      "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer"
+    },
+    "what": {
+      "fr": "Tu décris l'événement ou l'offre : l'assistant réunit les faits, crée le flyer dans Canva et le contrôle contre ton brief.",
+      "en": "You describe the event or offer: the assistant gathers the facts, creates the flyer in Canva and checks it against your brief."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à fabriquer un flyer dans Canva sans se tromper sur ce qui compte : date, prix et contact.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to build a flyer in Canva without getting wrong what matters: date, price and contact."
+    },
+    "tagline": {
+      "fr": "Un flyer modifiable dans Canva, créé à partir d'un brief.",
+      "en": "An editable flyer in Canva, created from a brief."
+    },
+    "without": {
+      "fr": "tu pars d'un modèle Canva et retapes chaque information à la main.",
+      "en": "you start from a Canva template and retype every detail by hand."
+    },
+    "with": {
+      "fr": "tu donnes le brief, l'assistant crée le flyer et vérifie chaque date et contact.",
+      "en": "you give the brief, the assistant creates the flyer and checks every date and contact."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Canva",
+        "en": "Published by Canva"
+      },
+      {
+        "fr": "Demande le connecteur Canva",
+        "en": "Needs the Canva connector"
+      },
+      {
+        "fr": "Format papier au choix",
+        "en": "Paper size of your choice"
+      }
+    ],
+    "verify": {
+      "fr": "Demande un flyer pour un événement fictif : un design doit apparaître dans ton compte Canva.",
+      "en": "Ask for a flyer for a made-up event: a design should appear in your Canva account."
+    },
+    "for": {
+      "fr": "Tu prépares des flyers ou des affiches pour des clients, sur Canva.",
+      "en": "You prepare flyers or posters for clients, on Canva."
+    },
+    "not_for": {
+      "fr": "Tu n'utilises pas Canva ou tu veux une image seule, sans texte exact.",
+      "en": "You do not use Canva or you want a picture alone, with no exact text."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Canva : canva-create-flyer",
+      "url": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer"
+    },
+    "contains": [
+      {
+        "fr": "Une fiche des faits à faire figurer : quoi, quand, où, comment réagir.",
+        "en": "A sheet of facts to include: what, when, where, how to respond."
+      },
+      {
+        "fr": "Le choix du format papier, le format européen par défaut hors États-Unis.",
+        "en": "The paper size choice, the European format by default outside the United States."
+      },
+      {
+        "fr": "Le départ depuis la charte d'un client, si elle est dans Canva.",
+        "en": "Starting from a client's brand kit, if it is in Canva."
+      },
+      {
+        "fr": "Un contrôle final des dates, prix et coordonnées.",
+        "en": "A final check of dates, prices and contact details."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il ne crée que de nouveaux designs : il ne touche pas à ceux que tu as déjà.",
+        "en": "It only creates new designs: it does not touch the ones you already have."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Le flyer d'un événement",
+          "en": "An event flyer"
+        },
+        "ask": {
+          "fr": "Crée un flyer au format papier standard pour le marché de Noël de l'association, avec les horaires, l'adresse et un contact.",
+          "en": "Create a standard paper-size flyer for the association's Christmas market, with times, address and a contact."
+        },
+        "gain": {
+          "fr": "Un flyer modifiable dans Canva.",
+          "en": "An editable flyer in Canva."
+        },
+        "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer",
+        "icon": "design"
+      },
+      {
+        "title": {
+          "fr": "Une offre pour un commerçant",
+          "en": "A shopkeeper's offer"
+        },
+        "ask": {
+          "fr": "Fais un flyer pour la promotion de la boutique de mon client, avec sa charte déjà dans Canva.",
+          "en": "Make a flyer for my client's shop promotion, with their brand kit already in Canva."
+        },
+        "gain": {
+          "fr": "Un flyer aux couleurs du client.",
+          "en": "A flyer in the client's colours."
+        },
+        "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer",
+        "icon": "shop"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Liste les faits exacts",
+          "en": "List the exact facts"
+        },
+        "fr": "Donne dates, horaires, prix et contact dès le départ : le skill les vérifie, mais ne peut pas les deviner.",
+        "en": "Give dates, times, prices and contact from the start: the skill checks them, but cannot guess them.",
+        "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer",
+        "icon": "brief"
+      },
+      {
+        "title": {
+          "fr": "Nomme la charte",
+          "en": "Name the brand kit"
+        },
+        "fr": "Dites quelle charte Canva utiliser : le flyer reprend les couleurs et les polices du client.",
+        "en": "Say which Canva brand kit to use: the flyer takes the client's colours and fonts.",
+        "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer",
+        "icon": "brand"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Une faute dans un numéro",
+          "en": "A slip in a number"
+        },
+        "fr": "Une date ou un numéro de téléphone faux sur un flyer imprimé coûte cher à corriger.",
+        "en": "A wrong date or phone number on a printed flyer is costly to fix.",
+        "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer",
+        "icon": "confirm",
+        "workaround": {
+          "fr": "Relis ces éléments à voix haute avant l'export, même si le skill les a contrôlés.",
+          "en": "Read these items aloud before exporting, even though the skill checked them."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Canva — skill canva-create-flyer",
+        "url": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer"
+      },
+      {
+        "label": "Aide Claude — utiliser les skills",
+        "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-11-26",
+  "risk": {
+    "level": "network",
+    "fr": "Il crée un design dans ton compte Canva : relis dates, prix et contacts avant d'imprimer.",
+    "en": "It creates a design in your Canva account: reread dates, prices and contacts before printing."
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+    "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
+  },
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Design",
+      "en": "Design"
+    },
+    {
+      "fr": "Canva",
+      "en": "Canva"
+    },
+    {
+      "fr": "Flyers",
+      "en": "Flyers"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-11-26",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 171,
+    "last_update": "2026-11-25",
+    "read_on": "2026-11-26"
+  },
+  "skill_md": {
+    "path": "/skill-files/canva-create-flyer/SKILL.md",
+    "source": "https://github.com/canva-sdks/canva-skills/blob/main/plugins/canva/skills/canva-create-flyer/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 173,
+    "zip": {
+      "path": "/skill-files/canva-create-flyer/canva-create-flyer.zip",
+      "bytes": 11064
+    }
+  }
+}
