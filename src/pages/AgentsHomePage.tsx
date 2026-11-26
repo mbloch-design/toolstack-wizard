@@ -14,7 +14,7 @@ import Tabs from "@/ds/Tabs/Tabs";
 import { CatalogSection, CatalogTitle } from "@/ds/Catalog/Catalog";
 import { MediaCards } from "@/ds/MediaCard/MediaCard";
 import { ToolRow, ToolRows } from "@/ds/ToolSheet/ToolSheet";
-import { TextButton, linkClass } from "@/ds/Button/Button";
+import { TextButton } from "@/ds/Button/Button";
 import PinToolButton from "@/components/PinToolButton";
 import { ClientMark } from "@/ds/AgentSheet/AgentSheet";
 import { AgentStacks, AgentsFaq, AgentsTrust, SkillMark, type AiStack, type GuideLink } from "@/ds/SkillGuides/SkillGuides";
@@ -74,7 +74,7 @@ const AgentsHomePage = () => {
   const serverRow = (card: McpCard) => {
     const tool = toolOf(card.host_tool);
     return (
-      <ToolRow key={card.slug} logo={tool ? <Logo tool={tool} size={40} /> : <Plug />}
+      <ToolRow key={card.slug} logo={tool ? <Logo tool={tool} size={40} fallback={<Plug />} /> : <Plug />}
         name={serverName(card, toolName(card.host_tool), SERVERS.some((other) => other.host_tool === card.host_tool && other.slug !== card.slug), lang)}
         note={card.card ? say(lang, card.card) : cardLine(say(lang, card.summary))}
         noReveal renderMain={(className, content) => link(`/mcp/${card.slug}`, className, content)}
@@ -113,7 +113,7 @@ const AgentsHomePage = () => {
       if (item.type === "mcp") {
         const card = SERVERS.find((c) => c.slug === item.slug);
         const tool = card && toolOf(card.host_tool);
-        return { type: "mcp" as const, name: card ? toolName(card.host_tool) : item.slug, to: `/mcp/${item.slug}`, mark: tool ? <Logo tool={tool} size={32} /> : <Plug /> };
+        return { type: "mcp" as const, name: card ? toolName(card.host_tool) : item.slug, to: `/mcp/${item.slug}`, mark: tool ? <Logo tool={tool} size={32} fallback={<Plug />} /> : <Plug /> };
       }
       const skill = SKILLS.find((s) => s.slug === item.slug);
       return { type: "skill" as const, name: skill ? skillTitle(skill, lang) : item.slug, to: `/skills/${item.slug}`, mark: <SkillMark icon={skill ? skillIcon(skill) : <FileText />} palette={skill ? skillPalette(skill) : "sky"} /> };
@@ -123,11 +123,10 @@ const AgentsHomePage = () => {
   const inTask = (task: Task, skill: SkillCard) => task.skills.includes(skill.slug) || (!!skill.recommended && skill.category !== null && task.legacy.includes(skill.category));
   const taskSections = TASKS.map((task) => ({ task, mcp: task.mcp.map((slug) => SERVERS.find((card) => card.slug === slug)).filter((card): card is McpCard => !!card), skills: SKILLS.filter((skill) => inTask(task, skill)) }))
     .filter((entry) => entry.mcp.length + entry.skills.length > 0);
-  // On the home page a task needs three elements; the others stay reachable by their chip.
-  const homeTasks = taskSections.filter((entry) => entry.mcp.length + entry.skills.length >= 3);
+  // The tasks live behind their chips only: the home page is the stacks, the servers and the skills.
   const checkedOn = [...SERVERS.map((card) => card.verified_on), ...SKILLS.map((skill) => skill.checked_on ?? "")].sort().at(-1) ?? "";
   const all = filter === "all";
-  const seeAll = (id: string) => <TextButton arrow onClick={() => setFilter(id)}>{t("Tout voir", "See all")}</TextButton>;
+  const seeAll = (id: string) => <TextButton onClick={() => setFilter(id)}>{t("Tout voir", "See all")}</TextButton>;
   const assistantLabel = t("Filtres", "Filters") as string;
 
   return (
@@ -178,7 +177,7 @@ const AgentsHomePage = () => {
           </CatalogSection>
         )}
 
-        {(all ? homeTasks : taskSections.filter(({ task }) => filter === task.id)).map(({ task, mcp, skills }) => (
+        {(all ? [] : taskSections.filter(({ task }) => filter === task.id)).map(({ task, mcp, skills }) => (
           <CatalogSection key={task.id} id={`agents-task-${task.id}`} title={word(task)} count={mcp.length + skills.length} action={all ? seeAll(task.id) : undefined}>
             {mcp.length > 0 && <>{skills.length > 0 && <h3 className={atoms.eyebrow}>{t("Serveurs MCP", "MCP servers")}</h3>}<ToolRows>{mcp.map(serverRow)}</ToolRows></>}
             {skills.length > 0 && <>{mcp.length > 0 && <h3 className={atoms.eyebrow}>Skills</h3>}<ToolRows>{skills.map(skillRow)}</ToolRows></>}
@@ -193,7 +192,6 @@ const AgentsHomePage = () => {
             <AgentsTrust lang={lang} link={link} checkedOn={checkedOn} />
           </>
         )}
-        <p className={atoms.text}>{link("/skills/all", linkClass(), t("Voir tous les skills", "See every skill"))}</p>
       </Page>
     </div>
   );

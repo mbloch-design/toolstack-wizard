@@ -56,7 +56,7 @@ export const AgentsEnd: Story = {
     <AgentsTrust lang={context.globals.lang} link={link} checkedOn="2026-11-26" />
   </div>,
   play: async ({ canvasElement }) => {
-    await expect(canvasElement.querySelectorAll(".sgs-item")).toHaveLength(1);
+    await expect(canvasElement.querySelectorAll("li[class*=stackCard]")).toHaveLength(1);
     await expect(canvasElement.querySelectorAll("dt").length).toBeGreaterThanOrEqual(3);
   },
 };
