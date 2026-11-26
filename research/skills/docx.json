@@ -345,7 +345,60 @@
           "fr": "Rien n'est installé : le skill sert une fois, sans rester.",
           "en": "Nothing is installed: the skill is used once and does not stay."
         }
+      },
+      "prompt": {
+        "text": {
+          "fr": "Installe le skill Word d'Anthropic : récupère le dossier skills/docx du dépôt anthropics/skills sur GitHub, copie-le dans ~/.claude/skills/docx, puis vérifie que le fichier SKILL.md s'y trouve.",
+          "en": "Install Anthropic's Word skill: fetch the skills/docx folder from the anthropics/skills repository on GitHub, copy it into ~/.claude/skills/docx, then check that the SKILL.md file is there."
+        },
+        "where": {
+          "fr": "À coller dans Claude Code : il lit le dépôt, copie le dossier et vérifie. Dans Claude.ai, il n'y a rien à coller : le skill est déjà là, active-le avec son interrupteur.",
+          "en": "Paste it into Claude Code: it reads the repository, copies the folder and checks. In Claude.ai there is nothing to paste: the skill is already there, switch it on."
+        }
       }
     }
-  }
+  },
+  "metrics": {
+    "read_on": "2026-11-26",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/skills/docx"
+    },
+    "repo": "anthropics/skills",
+    "repo_url": "https://github.com/anthropics/skills",
+    "installs": 226700,
+    "first_seen": "2026-01-19",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass"
+      },
+      {
+        "name": "Socket",
+        "result": "pass"
+      },
+      {
+        "name": "Snyk",
+        "result": "fail"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il fabrique un vrai fichier Word à partir de ta demande : titres, tableaux, images, notes de bas de page, sommaire.",
+      "en": "It builds a real Word file from your request: headings, tables, images, footnotes, a table of contents."
+    },
+    {
+      "fr": "Il modifie aussi un .docx existant, avec le suivi des modifications et des commentaires.",
+      "en": "It also edits an existing .docx, with tracked changes and comments."
+    },
+    {
+      "fr": "Utilise-le quand un client attend un fichier prêt à envoyer : proposition, devis, rapport.",
+      "en": "Use it when a client expects a file ready to send: a proposal, a quote, a report."
+    },
+    {
+      "fr": "Il ne remplace pas ta relecture : il lance des scripts pour fabriquer le fichier, relis le résultat avant de l'envoyer.",
+      "en": "It does not replace your review: it runs scripts to build the file, so reread the result before sending it."
+    }
+  ]
 }

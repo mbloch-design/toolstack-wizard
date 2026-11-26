@@ -564,11 +564,18 @@ function SkillDirectorySheet({ skill, advice, lang, logo, reportHref, siblings, 
 
         <aside className={styles.colAside} aria-label={t("Installer et récupérer", "Install and get")}>
           {skill.install_guide && <SkillInstallPanel skill={skill} lang={lang} />}
+          {skill.metrics && <SkillFacts skill={skill} lang={lang} />}
           {pack && <SkillPackCard pack={pack} lang={lang} />}
         </aside>
 
         <div className={styles.colMain}>
           <Chapters>
+            {skill.summary_points && (
+              <Chapter chapter="summary" width="wide" title={t("Résumé", "Summary")}>
+                <ul className={styles.summaryList}>{skill.summary_points.map((point) => <li key={point.fr}>{say(lang, point)}</li>)}</ul>
+              </Chapter>
+            )}
+
             {a && (
               <Chapter id="analyse" chapter="analysis" width="wide" title={t("Analyse ToolTrim", "ToolTrim's analysis")}>
                 {skill.risk && <p className={styles.reading}><span className={styles.strong}>{t("Risque : ", "Risk: ")}</span>{say(lang, skill.risk)}</p>}
@@ -616,11 +623,15 @@ function SkillInstallPanel({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const [where, setWhere] = useState<"code" | "web">("code");
   const [scope, setScope] = useState<"project" | "global" | "once">("project");
-  const [copied, setCopied] = useState<"" | "command" | "md">("");
+  const [copied, setCopied] = useState<"" | "command" | "prompt" | "md">("");
   const guide = skill.install_guide!;
   const md = skill.skill_md;
   const mode = guide.code[scope];
-  const flash = (what: "command" | "md") => { setCopied(what); window.setTimeout(() => setCopied(""), 2000); };
+  // A prompt to paste into Claude Code, beside the command (the reference's « Command | Prompt »): the default way in for a skill that is for everyone.
+  const prompt = guide.code.prompt;
+  const [how, setHow] = useState<"prompt" | "command">(prompt && forEveryone(skill) ? "prompt" : "command");
+  const flash = (what: "command" | "prompt" | "md") => { setCopied(what); window.setTimeout(() => setCopied(""), 2000); };
+  const copyPrompt = () => { if (prompt) void navigator.clipboard?.writeText(say(lang, prompt.text)).then(() => flash("prompt")); };
   const copyCommand = () => { void navigator.clipboard?.writeText(mode.command).then(() => flash("command")); };
   const copyMd = () => { if (md) void fetch(md.path).then((r) => r.text()).then((body) => navigator.clipboard?.writeText(body)).then(() => flash("md")).catch(() => undefined); };
   const size = (bytes: number) => `${Math.max(1, Math.round(bytes / 1024))} ${lang === "en" ? "KB" : "Ko"}`;
@@ -639,6 +650,17 @@ function SkillInstallPanel({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
             ))}
           </ol>
         ) : <>
+          {prompt && <Tabs label={t("Comment l'ajouter ?", "How to add it?")} value={how} onChange={setHow} panelId={`${skill.slug}-how`}
+            tabs={[{ value: "command", label: t("Commande", "Command") }, { value: "prompt", label: "Prompt" }]} />}
+          {prompt && how === "prompt" ? (
+            <div id={`${skill.slug}-how`} role="tabpanel" className={styles.plugPanel}>
+              <div className={styles.promptBox}>
+                <p className={styles.promptText}>{say(lang, prompt.text)}</p>
+                <IconButton tone="grey" label={copied === "prompt" ? t("Copié", "Copied") : t("Copier le prompt", "Copy the prompt")} icon={copied === "prompt" ? <Check /> : <Copy />} onClick={copyPrompt} />
+              </div>
+              <p className={styles.meta}>{say(lang, prompt.where)}</p>
+            </div>
+          ) : <>
           <Tabs label={t("Pour qui ?", "For whom?")} value={scope} onChange={setScope} panelId={`${skill.slug}-scope`}
             tabs={[{ value: "project", label: t("Projet", "Project") }, { value: "global", label: t("Global", "Global") }, { value: "once", label: t("Essai unique", "Try once") }]} />
           <div id={`${skill.slug}-scope`} role="tabpanel" className={styles.plugPanel}>
@@ -649,6 +671,7 @@ function SkillInstallPanel({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
             </div>
             <p className={styles.meta}>{say(lang, mode.where)}</p>
           </div>
+          </>}
         </>}
       </div>
       {md && (
@@ -659,6 +682,53 @@ function SkillInstallPanel({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
           </div>
           <p className={styles.meta}>{t(`Licence ${md.license} : copie et partage permis. Le ZIP contient le dossier entier, scripts compris ; pour Claude.ai, importe-le puis active-le dans Customize > Skills.`, `${md.license} licence: copying and sharing allowed. The ZIP holds the whole folder, scripts included; for Claude.ai, import it then turn it on in Customize > Skills.`)}</p>
         </>
+      )}
+    </section>
+  );
+}
+
+/** « 226,7 k » / « 226.7K »: a count the way a reader reads it. */
+const compact = (n: number, lang: Lang) => n >= 1000 ? `${(n / 1000).toFixed(1).replace(/\.0$/, "").replace(".", lang === "en" ? "." : ",")}${lang === "en" ? "K" : " k"}` : String(n);
+/** Below this many installs the figure says nothing about trust: it is kept in the data, not shown. */
+const MIN_INSTALLS_SHOWN = 100;
+const AUDIT_WORDS: Record<"pass" | "warn" | "fail", [string, string]> = { pass: ["OK", "pass"], warn: ["avertissement", "warning"], fail: ["échec", "fail"] };
+
+/** The facts column of a skill's sheet (the reference's right column): public figures with their source and date, then ours. A line without a sourced figure is left out. */
+function SkillFacts({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  const m = skill.metrics!;
+  const v = skill.vitality;
+  const level = safetyLevel(skill.analysis);
+  const licence = skill.analysis?.license.id && skill.analysis.license.id !== "unknown" ? skill.analysis.license.id : undefined;
+  const ext = (href: string, label: string) => <a className={linkClass()} href={href} target="_blank" rel="noopener noreferrer">{label}<ArrowUpRight aria-hidden="true" /></a>;
+  const rows: { id: string; label: string; value: ReactNode; note?: ReactNode }[] = [
+    ...(m.installs >= MIN_INSTALLS_SHOWN ? [{ id: "installs", label: t("Installations", "Installs"), value: compact(m.installs, lang), note: <>{ext(m.source.url, m.source.label)}, {longDate(m.read_on, lang)}</> }] : []),
+    ...(v ? [{ id: "stars", label: t("Étoiles GitHub", "GitHub stars"), value: compact(v.stars, lang), note: <>{ext(m.repo_url, "GitHub")}, {longDate(v.read_on, lang)}</> }] : []),
+    { id: "first", label: t("Première apparition", "First seen"), value: longDate(m.first_seen, lang), note: <>{m.source.label}</> },
+    ...(v ? [{ id: "update", label: t("Dernière mise à jour", "Last update"), value: longDate(v.last_update, lang), note: <>GitHub</> }] : []),
+    { id: "repo", label: t("Dépôt", "Repository"), value: ext(m.repo_url, m.repo) },
+    ...(licence ? [{ id: "licence", label: t("Licence", "Licence"), value: licence }] : []),
+    ...(level ? [{ id: "safety", label: t("Sécurité ToolTrim", "ToolTrim security"), value: <a href="#analyse" className={styles.safetyLink}><SafetyBadge lang={lang} level={level} /></a> }] : []),
+  ];
+  return (
+    <section className={styles.asideCard} aria-label={t("Chiffres et sources", "Figures and sources")}>
+      <h2 className={styles.adviceTitle}>{t("En chiffres", "In figures")}</h2>
+      <dl className={styles.factList}>
+        {rows.map((row) => (
+          <div key={row.id} className={styles.factLine}>
+            <dt className={styles.cueLabel}>{row.label}</dt>
+            <dd className={styles.factValue}>{row.value}{row.note && <span className={styles.factNote}>{row.note}</span>}</dd>
+          </div>
+        ))}
+      </dl>
+      {m.audits.length > 0 && (
+        <div className={styles.audits}>
+          <h3 className={styles.cueLabel}>{t("Audits tiers", "Third-party audits")}</h3>
+          <ul className={styles.auditList}>
+            {m.audits.map((audit) => <li key={audit.name} data-result={audit.result}>{ext(m.source.url, `${audit.name} : ${AUDIT_WORDS[audit.result][lang === "en" ? 1 : 0]}`)}</li>)}
+          </ul>
+          <p className={styles.meta}>{t(`Relevés sur ${m.source.label}, le ${longDate(m.read_on, lang)}. Notre analyse reste la référence.`, `Read on ${m.source.label}, ${longDate(m.read_on, lang)}. Our analysis stays the reference.`)}</p>
+        </div>
       )}
     </section>
   );

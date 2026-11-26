@@ -288,5 +288,30 @@
       "path": "/skill-files/status-report/status-report.zip",
       "bytes": 5626
     }
+  },
+  "metrics": {
+    "read_on": "2026-11-26",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/status-report"
+    },
+    "repo": "anthropics/knowledge-work-plugins",
+    "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "installs": 3400,
+    "first_seen": "2026-03-13",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass"
+      },
+      {
+        "name": "Socket",
+        "result": "pass"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn"
+      }
+    ]
   }
 }

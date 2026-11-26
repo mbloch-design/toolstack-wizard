@@ -223,7 +223,9 @@ const SKILL_KEYS = new Set(["slug", "name", "publisher", "official", "host_tool"
   // The complete sheet (26/11/2026): ToolTrim's script analysis, signs of life, where it installs, the SKILL.md we may show.
   "analysis", "vitality", "install_where", "skill_md",
   // A sheet laid out like the directories (26/11/2026): chips, a step-by-step install card per assistant.
-  "layout", "tags", "install_guide"]);
+  "layout", "tags", "install_guide",
+  // The reference sheet (26/11/2026, skills.sh): public figures with their source and date, and four points of ours before the SKILL.md.
+  "metrics", "summary_points"]);
 const isPair = (value) => value && isText(value.fr) && isText(value.en);
 
 function validateInstall(rows, at, errors) {
@@ -342,9 +344,16 @@ export function validateSkillSheet(skill, { catalogSlugs, serverSlugs } = {}) {
   if ("vitality" in (skill || {}) && !(Number.isInteger(skill.vitality?.stars) && skill.vitality.stars >= 0 && DATE.test(skill.vitality?.last_update || "") && DATE.test(skill.vitality?.read_on || ""))) errors.push(`${at} : vitality (stars, last_update, read_on)`);
   if ("layout" in (skill || {}) && skill.layout !== "directory") errors.push(`${at} : layout, « directory » ou absent`);
   if ("tags" in (skill || {}) && (!Array.isArray(skill.tags) || !skill.tags.every(isPair))) errors.push(`${at} : tags fr/en`);
+  if ("metrics" in (skill || {})) {
+    const m = skill.metrics, url = /^https:\/\/www\.skills\.sh\/[\w.-]+\/[\w.-]+\/[\w.-]+$/;
+    if (!(DATE.test(m?.read_on || "") && url.test(m?.source?.url || "") && isText(m?.repo) && /^https:\/\/github\.com\//.test(m?.repo_url || "") && Number.isInteger(m?.installs) && m.installs >= 0 && DATE.test(m?.first_seen || "")
+      && Array.isArray(m?.audits) && m.audits.every((x) => isText(x?.name) && ["pass", "warn", "fail"].includes(x?.result)))) errors.push(`${at} : metrics (read_on, source skills.sh, repo, repo_url, installs, first_seen, audits pass|warn|fail)`);
+  }
+  if ("summary_points" in (skill || {}) && !(Array.isArray(skill.summary_points) && skill.summary_points.length >= 3 && skill.summary_points.length <= 4 && skill.summary_points.every((x) => isPair(x) && x.fr.length <= 170 && x.en.length <= 170))) errors.push(`${at} : summary_points (3 ou 4 phrases fr/en de 170 signes au plus)`);
   if ("install_guide" in (skill || {})) {
     const g = skill.install_guide, mode = (x) => isText(x?.command) && !/\n/.test(x.command) && isPair(x?.where);
     if (!(Array.isArray(g?.claude_web?.steps) && g.claude_web.steps.length >= 2 && g.claude_web.steps.every(isPair)) || !mode(g?.code?.project) || !mode(g?.code?.global) || !mode(g?.code?.once)) errors.push(`${at} : install_guide (claude_web.steps ; code.project, code.global, code.once : commande sur une ligne et phrase « où » fr/en)`);
+    if ("prompt" in (g?.code || {}) && !(isPair(g.code.prompt?.text) && isPair(g.code.prompt?.where) && !/\n/.test(g.code.prompt.text.fr))) errors.push(`${at} : install_guide.code.prompt (text et where fr/en, le prompt tient sur une ligne)`);
   }
   if ("install_where" in (skill || {}) && !isPair(skill.install_where)) errors.push(`${at} : install_where fr/en`);
   // The SKILL.md is shown and copied only when the licence lets anyone redistribute it.

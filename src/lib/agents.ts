@@ -152,7 +152,11 @@ export interface SkillSheet {
   install_where?: Pair;
   /** A sheet laid out like the directories, with a step-by-step install card per assistant. */
   layout?: "directory"; tags?: Pair[];
-  install_guide?: { claude_web: { steps: Pair[] }; code: Record<"project" | "global" | "once", { command: string; where: Pair }> };
+  install_guide?: { claude_web: { steps: Pair[] }; code: Record<"project" | "global" | "once", { command: string; where: Pair }> & { prompt?: { text: Pair; where: Pair } } };
+  /** The reference sheet (skills.sh): public figures, each with its source and date; third-party audits as the service shows them. */
+  metrics?: { read_on: string; source: { label: string; url: string }; repo: string; repo_url: string; installs: number; first_seen: string; audits: { name: string; result: "pass" | "warn" | "fail" }[] };
+  /** Four points of ours before the SKILL.md: what it does, when to use it, what it does not do. */
+  summary_points?: Pair[];
   /** The SKILL.md we serve (only under a licence that allows it), and where it comes from. */
   skill_md?: { path: string; source: string; license: string; lines: number; zip?: { path: string; bytes: number } };
 }

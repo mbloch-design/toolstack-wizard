@@ -308,5 +308,30 @@
       "path": "/skill-files/pdf/pdf.zip",
       "bytes": 24821
     }
+  },
+  "metrics": {
+    "read_on": "2026-11-26",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/skills/pdf"
+    },
+    "repo": "anthropics/skills",
+    "repo_url": "https://github.com/anthropics/skills",
+    "installs": 238200,
+    "first_seen": "2026-01-20",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass"
+      },
+      {
+        "name": "Socket",
+        "result": "pass"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass"
+      }
+    ]
   }
 }

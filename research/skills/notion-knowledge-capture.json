@@ -278,5 +278,30 @@
     "stars": 513,
     "last_update": "2026-11-04",
     "read_on": "2026-11-26"
+  },
+  "metrics": {
+    "read_on": "2026-11-26",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/makenotion/claude-code-notion-plugin/notion-knowledge-capture"
+    },
+    "repo": "makenotion/claude-code-notion-plugin",
+    "repo_url": "https://github.com/makenotion/claude-code-notion-plugin",
+    "installs": 625,
+    "first_seen": "2026-02-07",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass"
+      },
+      {
+        "name": "Socket",
+        "result": "pass"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass"
+      }
+    ]
   }
 }

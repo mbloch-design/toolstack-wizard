@@ -928,10 +928,9 @@
     grid-area: main;
   }
 
+  /* Not sticky: the install card and the figures together are taller than a screen, and a sticky column would hide the lower one. */
   .colAside {
     grid-area: aside;
-    position: sticky;
-    top: var(--tt-space-8);
   }
 }
 
@@ -1033,6 +1032,95 @@
 .underTab[aria-selected="true"] {
   border-bottom-color: var(--tt-ink);
   font-weight: var(--tt-w-em);
+}
+
+/* The prompt to paste: the command field's twin, the words on several lines and the copy icon at the right. */
+.promptBox {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--tt-space-3);
+  align-items: start;
+  padding: var(--tt-space-3) var(--tt-space-2) var(--tt-space-3) var(--tt-space-4);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-bg);
+  box-shadow: var(--tt-hairline);
+}
+
+.promptText {
+  composes: note from "../atoms.module.css";
+  margin: 0;
+  color: var(--tt-ink);
+}
+
+/* Four points of ours before the SKILL.md. */
+.summaryList {
+  display: grid;
+  gap: var(--tt-space-3);
+  margin: 0;
+  padding: var(--tt-space-6) var(--tt-space-6) var(--tt-space-6) var(--tt-space-8);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+  font: var(--tt-text-font);
+  letter-spacing: var(--tt-text-tracking);
+  list-style: disc;
+}
+
+/* The facts column: one line a fact, the label and the figure, the source and its date in small type under it. */
+.factList {
+  display: grid;
+  gap: var(--tt-space-3);
+  margin: 0;
+}
+
+.factLine {
+  display: grid;
+  grid-template-columns: minmax(0, 9rem) minmax(0, 1fr);
+  gap: var(--tt-space-3);
+  align-items: baseline;
+}
+
+.factLine dt,
+.factLine dd {
+  margin: 0;
+}
+
+.factValue {
+  display: grid;
+  gap: var(--tt-space-1);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.factNote {
+  color: var(--tt-meta);
+  font-size: var(--tt-count-small);
+}
+
+.audits {
+  display: grid;
+  gap: var(--tt-space-2);
+  padding-top: var(--tt-space-4);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.audits > * {
+  margin: 0;
+}
+
+.auditList {
+  display: grid;
+  gap: var(--tt-space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.auditList li[data-result="fail"] a {
+  color: var(--tt-risk-ink);
+}
+
+.auditList li[data-result="warn"] a {
+  color: var(--tt-review-ink);
 }
 
 /* The command field: a dollar sign, the command on one line that scrolls sideways, the copy icon at the right. */

@@ -288,5 +288,30 @@
       "path": "/skill-files/design-critique/design-critique.zip",
       "bytes": 6179
     }
+  },
+  "metrics": {
+    "read_on": "2026-11-26",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/design-critique"
+    },
+    "repo": "anthropics/knowledge-work-plugins",
+    "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "installs": 6500,
+    "first_seen": "2026-02-24",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass"
+      },
+      {
+        "name": "Socket",
+        "result": "pass"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass"
+      }
+    ]
   }
 }

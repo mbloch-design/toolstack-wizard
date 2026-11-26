@@ -284,5 +284,30 @@
       "path": "/skill-files/theme-factory/theme-factory.zip",
       "bytes": 123407
     }
+  },
+  "metrics": {
+    "read_on": "2026-11-26",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/skills/theme-factory"
+    },
+    "repo": "anthropics/skills",
+    "repo_url": "https://github.com/anthropics/skills",
+    "installs": 107700,
+    "first_seen": "2026-01-19",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass"
+      },
+      {
+        "name": "Socket",
+        "result": "pass"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass"
+      }
+    ]
   }
 }

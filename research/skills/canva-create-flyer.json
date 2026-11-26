@@ -288,5 +288,30 @@
       "path": "/skill-files/canva-create-flyer/canva-create-flyer.zip",
       "bytes": 11064
     }
+  },
+  "metrics": {
+    "read_on": "2026-11-26",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/canva-sdks/canva-skills/canva-create-flyer"
+    },
+    "repo": "canva-sdks/canva-skills",
+    "repo_url": "https://github.com/canva-sdks/canva-skills",
+    "installs": 1,
+    "first_seen": "2026-11-26",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass"
+      },
+      {
+        "name": "Socket",
+        "result": "pass"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn"
+      }
+    ]
   }
 }

@@ -284,5 +284,30 @@
       "path": "/skill-files/canva-resize-for-social-media/canva-resize-for-social-media.zip",
       "bytes": 8121
     }
+  },
+  "metrics": {
+    "read_on": "2026-11-26",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/canva-sdks/canva-skills/canva-resize-for-social-media"
+    },
+    "repo": "canva-sdks/canva-skills",
+    "repo_url": "https://github.com/canva-sdks/canva-skills",
+    "installs": 440,
+    "first_seen": "2026-03-23",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass"
+      },
+      {
+        "name": "Socket",
+        "result": "pass"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass"
+      }
+    ]
   }
 }
