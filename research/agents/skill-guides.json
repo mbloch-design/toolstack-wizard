@@ -297,7 +297,8 @@
       ],
       "legacy": [
         "documents"
-      ]
+      ],
+      "mcp": []
     },
     {
       "id": "presentations",
@@ -312,7 +313,10 @@
       "skills": [
         "pptx"
       ],
-      "legacy": []
+      "legacy": [],
+      "mcp": [
+        "canva-mcp"
+      ]
     },
     {
       "id": "data",
@@ -329,6 +333,10 @@
       ],
       "legacy": [
         "analytics"
+      ],
+      "mcp": [
+        "google-analytics-mcp",
+        "airtable-mcp"
       ]
     },
     {
@@ -347,6 +355,9 @@
       ],
       "legacy": [
         "finance"
+      ],
+      "mcp": [
+        "stripe-mcp"
       ]
     },
     {
@@ -362,7 +373,10 @@
       "skills": [
         "notion-skills"
       ],
-      "legacy": []
+      "legacy": [],
+      "mcp": [
+        "notion-mcp"
+      ]
     },
     {
       "id": "design",
@@ -377,6 +391,11 @@
       "skills": [],
       "legacy": [
         "design-tools"
+      ],
+      "mcp": [
+        "canva-mcp",
+        "figma-mcp",
+        "miro-mcp"
       ]
     },
     {
@@ -392,6 +411,10 @@
       "skills": [],
       "legacy": [
         "automation"
+      ],
+      "mcp": [
+        "make-mcp",
+        "zapier-mcp"
       ]
     },
     {
@@ -407,6 +430,10 @@
       "skills": [],
       "legacy": [
         "nocode-web"
+      ],
+      "mcp": [
+        "webflow-mcp",
+        "shopify-mcp"
       ]
     }
   ]

@@ -1,12 +1,12 @@
 import { useState, type ReactNode } from "react";
 import { ArrowUpRight, BarChart3, ShieldCheck, Check, ClipboardCheck, Code2, Copy, FileText, Globe, Megaphone, MessageSquare, Palette, PenLine, Database, Plug, Receipt, Search, UserRound, Workflow } from "@/lib/icons";
-import SituationArt from "../Situation/SituationArt";
 import { say, skillTitle, typo, type Lang, type Pair, type SkillSheet } from "@/lib/agents";
 import { ClientMark, CopyBlock, Sources, SkillBrief, SkillCues, SkillPlug, pageTitles, skillCues } from "../AgentSheet/AgentSheet";
 import { CLIENTS, clientLabel, type ClientId } from "@/lib/agentClients";
 import Button, { IconButton, LinkArrow, TextButton, buttonAttrs, linkClass } from "../Button/Button";
 import Tabs from "../Tabs/Tabs";
 import Chapter, { Chapters } from "../Chapter/Chapter";
+import SituationArt from "../Situation/SituationArt";
 // The same wide chapters and grey cards as the sheets: their stylesheet, not a copy of it.
 import styles from "../AgentSheet/AgentSheet.module.css";
 
@@ -502,7 +502,6 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
   );
 }
 
-export type HubResults = { mcp: { slug: string; name: string }[]; skills: { slug: string; name: string }[] };
 type Dual = readonly [string, string];
 
 /** Plan examples by trade: static content, in HTML at load. Each one: its level, the first gain, what comes next, what to avoid. */
@@ -524,105 +523,54 @@ const PLAN_EXAMPLES = [
     avoid: ["Installer un skill sans lire son analyse : il peut lancer des scripts.", "Installing a skill without reading its analysis: it can run scripts."] as Dual },
 ];
 
-/**
- * « Outils pour l'IA » as the home page (R4, mock-up v3): a short H1 with the keyword subtitle and two direct buttons, MCP servers
- * and skills each in a section of their own (title, line and link as one group), static plan examples by trade, a one-minute FAQ,
- * a trust band. The MCP cards are the catalogue's own.
- */
-export function AgentsHubView({ lang, link, mcpCount, skillCount: skillTotal, mcpCards, skills, checkedOn }: {
-  lang: Lang; link: GuideLink; mcpCount: number; skillCount: number; mcpCards: ReactNode[]; skills: HubSkill[]; checkedOn: string;
-}) {
+/** « Exemples de plans par métier »: three static cards, their three blocks aligned from one card to the next. */
+export function AgentsPlans({ lang, link }: { lang: Lang; link: GuideLink }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  const group = (title: string, line: string, action: ReactNode) => (
-    <div className={styles.hubGroup}>
-      <div className={styles.hubGroupHead}><h2 className={styles.hubTitle}>{title}</h2>{action}</div>
-      <p className={styles.reading}>{line}</p>
-    </div>
-  );
-  const arrow = (to: string, label: string) => link(to, linkClass(), <>{label}<LinkArrow shown /></>);
   const pick = (pair: readonly [string, string]) => (lang === "en" ? pair[1] : pair[0]);
-  const date = new Date(`${checkedOn}T00:00:00Z`).toLocaleDateString(lang === "en" ? "en-GB" : "fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  return (
+    <ul className={styles.planGrid}>
+      {PLAN_EXAMPLES.map((p) => (
+        <li key={p.id} className={styles.planCard}>
+          <span className={styles.recoName}><span className={styles.tilePastille} data-palette={p.palette} aria-hidden="true">{p.icon}</span>{link(p.to, styles.adviceTitle, pick(p.title))}</span>
+          <span className={styles.chip}>{pick(p.level)}</span>
+          <div><p className={styles.cueLabel}>{t("Gain n°1", "First gain")}</p><p className={styles.cueValue}>{pick(p.gain)}</p></div>
+          <div><p className={styles.cueLabel}>{t("Ensuite", "Next")}</p><p className={styles.cueValue}>{pick(p.next)}</p></div>
+          <div><p className={styles.cueLabel}>{t("À éviter", "Avoid")}</p><p className={styles.cueValue}>{pick(p.avoid)}</p></div>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** « Comprendre en 1 minute »: three short questions and answers, a link alone under each (the page's structured FAQ). */
+export function AgentsFaq({ lang, link }: { lang: Lang; link: GuideLink }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const faq: [string, string, string, string][] = [
     [t("C'est quoi un skill, c'est quoi un serveur MCP ?", "What is a skill, what is an MCP server?"), t("Un serveur MCP branche votre IA à un outil ; un skill lui apprend une tâche.", "An MCP server plugs your AI into a tool; a skill teaches it a task."), "/skills/start", t("Les skills, en clair", "Skills, plainly")],
     [t("Lequel choisir ?", "Which one should I pick?"), t("Un MCP pour qu'elle lise ou agisse dans un outil, un skill pour qu'elle livre un fichier à votre manière.", "An MCP for it to read or act in a tool, a skill for it to hand you a file your way."), "/mcp/notion-mcp", t("Brancher Notion à Claude", "Plug Notion into Claude")],
     [t("Comment commencer en 2 minutes ?", "How do I start in 2 minutes?"), t("Choisissez un seul skill, ajoutez-le à Claude, demandez le travail.", "Pick one skill, add it to Claude, ask for the work."), "/skills/start", t("Votre premier skill en 2 minutes", "Your first skill in 2 minutes")],
   ];
   return (
-    <div className={styles.sheet} data-agent-sheet="agents-hub">
-      <Chapters>
-        <Chapter chapter="head" as="header" width="wide">
-          <div className={styles.heroCols}>
-            <div className={styles.heroText}>
-              <h1 className={styles.title}>{t("Outils pour l'IA", "Tools for AI")}</h1>
-              <p className={styles.lead}>{t("Ce que l'IA peut faire pour un freelance, avec ses outils.", "What AI can do for a freelancer, with their tools.")}</p>
-              <div className={styles.buttonRow}>
-                {link("/mcp", buttonAttrs("primary").className, t("Serveurs MCP", "MCP servers"))}
-                {link("/skills", buttonAttrs("secondary").className, "Skills")}
-              </div>
-            </div>
-            <div className={styles.heroArt} aria-hidden="true"><SituationArt scene="make-scenarios" /></div>
-          </div>
-        </Chapter>
-
-        <Chapter chapter="mcp" width="wide">
-          {group(t("Serveurs MCP pour brancher vos outils", "MCP servers to plug in your tools"), t("Votre IA lit vos pages Notion ou vos factures Stripe, avec les droits que vous lui donnez.", "Your AI reads your Notion pages or your Stripe invoices, with the rights you give it."), arrow("/mcp", t(`Voir les ${mcpCount}`, `See the ${mcpCount}`)))}
-          <ul className={styles.mcpGrid}>{mcpCards}</ul>
-        </Chapter>
-
-        <Chapter chapter="skills" width="wide">
-          {group(t("Skills pour apprendre vos tâches à Claude", "Skills to teach Claude your tasks"), t("Votre IA livre un vrai fichier Word, Excel ou PowerPoint, à votre manière.", "Your AI hands you a real Word, Excel or PowerPoint file, your way."), arrow("/skills", t(`Voir les ${skillTotal}`, `See the ${skillTotal}`)))}
-          <ul className={styles.recoGrid}>
-            {skills.map((skill, index) => (
-              <li key={skill.slug} className={styles.recoCard}>
-                <div className={styles.recoHead}>
-                  <span className={styles.recoName}>
-                    <span className={styles.tilePastille} data-palette={TASK_PALETTE[(index + 1) % 4]} aria-hidden="true">{SKILL_ICON[skill.slug] ?? <FileText />}</span>
-                    {link(`/skills/${skill.slug}`, styles.adviceTitle, skill.display_name ? say(lang, skill.display_name) : skill.name)}
-                  </span>
-                  {skill.grade && <span className={styles.gradeLetter}>{t("Note", "Grade")} {skill.grade}</span>}
-                </div>
-                {skill.for && <p className={styles.meta}><span className={styles.strong}>{t("Pour : ", "For: ")}</span>{lower(say(lang, skill.for))}</p>}
-              </li>
-            ))}
-          </ul>
-        </Chapter>
-
-        <Chapter chapter="plans" width="wide">
-          {group(t("Exemples de plans par métier", "Plan examples by trade"), t("Trois façons de commencer, selon votre métier et votre niveau.", "Three ways to start, depending on your trade and level."), null)}
-          <ul className={styles.planGrid}>
-            {PLAN_EXAMPLES.map((p) => (
-              <li key={p.id} className={styles.planCard}>
-                <span className={styles.recoName}><span className={styles.tilePastille} data-palette={p.palette} aria-hidden="true">{p.icon}</span>{link(p.to, styles.adviceTitle, pick(p.title))}</span>
-                <span className={styles.chip}>{pick(p.level)}</span>
-                <div><p className={styles.cueLabel}>{t("Gain n°1", "First gain")}</p><p className={styles.cueValue}>{pick(p.gain)}</p></div>
-                <div><p className={styles.cueLabel}>{t("Ensuite", "Next")}</p><p className={styles.cueValue}>{pick(p.next)}</p></div>
-                <div><p className={styles.cueLabel}>{t("À éviter", "Avoid")}</p><p className={styles.cueValue}>{pick(p.avoid)}</p></div>
-              </li>
-            ))}
-          </ul>
-        </Chapter>
-
-        <Chapter id="comprendre" chapter="faq" width="wide">
-          <div className={styles.hubHead}><h2 className={styles.hubTitle}>{t("Comprendre en 1 minute", "Understand in 1 minute")}</h2></div>
-          <dl className={styles.faq}>
-            {faq.map(([q, a, to, label]) => (
-              <div key={q} className={styles.faqItem}><dt className={styles.step3Title}>{q}</dt><dd className={styles.reading}>{a}</dd><dd>{arrow(to, label)}</dd></div>
-            ))}
-          </dl>
-        </Chapter>
-
-        <Chapter chapter="security" width="wide">
-          <div className={styles.solidBand}>
-            <span className={styles.bigGrade} aria-hidden="true"><ShieldCheck /></span>
-            <div className={styles.solidText}>
-              <p className={styles.step3Title}>{t("Chaque serveur et chaque skill est lu avant d'être recommandé.", "Every server and every skill is read before it is recommended.")}</p>
-              <p className={styles.reading}>{t("Nous ne recommandons pas : un skill dont la licence interdit de le partager, un serveur sans éditeur officiel.", "We do not recommend: a skill whose licence forbids sharing it, a server without an official vendor.")}</p>
-              <p className={styles.meta}>{t(`Vérifié le ${date}. `, `Checked on ${date}. `)}{arrow("/skills/docx#analyse", t("Notre méthode d'analyse", "Our analysis method"))}</p>
-            </div>
-          </div>
-        </Chapter>
-      </Chapters>
-    </div>
+    <dl className={styles.faq}>
+      {faq.map(([q, a, to, label]) => (
+        <div key={q} className={styles.faqItem}><dt className={styles.step3Title}>{q}</dt><dd className={styles.reading}>{a}</dd><dd>{link(to, linkClass(), <>{label}<LinkArrow shown /></>)}</dd></div>
+      ))}
+    </dl>
   );
 }
 
+/** The trust band: the method, what is not recommended, the date of the check. The only solid block of the page. */
+export function AgentsTrust({ lang, link, checkedOn }: { lang: Lang; link: GuideLink; checkedOn: string }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  const date = new Date(`${checkedOn}T00:00:00Z`).toLocaleDateString(lang === "en" ? "en-GB" : "fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  return (
+    <div className={styles.solidBand}>
+      <span className={styles.bigGrade} aria-hidden="true"><ShieldCheck /></span>
+      <div className={styles.solidText}>
+        <p className={styles.step3Title}>{t("Chaque serveur et chaque skill est lu avant d'être recommandé.", "Every server and every skill is read before it is recommended.")}</p>
+        <p className={styles.reading}>{t("Nous ne recommandons pas : un skill dont la licence interdit de le partager, un serveur sans éditeur officiel.", "We do not recommend: a skill whose licence forbids sharing it, a server without an official vendor.")}</p>
+        <p className={styles.meta}>{t(`Vérifié le ${date}. `, `Checked on ${date}. `)}{link("/skills/docx#analyse", linkClass(), <>{t("Notre méthode d'analyse", "Our analysis method")}<LinkArrow shown /></>)}</p>
+      </div>
+    </div>
+  );
+}

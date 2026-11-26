@@ -430,7 +430,7 @@ export function validateSkillKits(table, skills, serverSlugs) {
   return errors;
 }
 
-export function validateSkillGuides(table, skills) {
+export function validateSkillGuides(table, skills, serverSlugs) {
   const errors = [];
   // A pack of ZIPs only holds skills whose licence allows redistribution.
   for (const pack of table?.packs ?? []) {
@@ -464,6 +464,7 @@ export function validateSkillGuides(table, skills) {
     catIds.add(cat?.id);
     if (!isPair(cat?.title) || !isPair(cat?.lead) || !Array.isArray(cat?.skills) || !Array.isArray(cat?.legacy)) errors.push(`${at} : title, lead fr/en, skills et legacy`);
     for (const slug of cat?.skills ?? []) if (!bySlug.has(slug)) errors.push(`${at} : skill inconnu (${slug})`);
+    for (const slug of cat?.mcp ?? []) if (serverSlugs && !serverSlugs.has(slug)) errors.push(`${at} : serveur MCP inconnu (${slug})`);
   }
   if (table?.categories && (table.categories.length < 5 || table.categories.length > 10)) errors.push("categories : 5 à 10 attendues");
   for (const vendor of table?.vendors ?? []) {

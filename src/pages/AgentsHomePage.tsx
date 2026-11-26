@@ -1,0 +1,176 @@
+import { useEffect, type ReactNode } from "react";
+import { useSearchParams } from "react-router-dom";
+import { Link } from "@/lib/routerLinks";
+import { useLang } from "@/hooks/useLang";
+import { useToolSummaries } from "@/hooks/useSupabaseData";
+import { useAgentAssistant } from "@/hooks/useAgentAssistant";
+import { useCatalogStickyToolbar } from "@/hooks/useCatalogStickyToolbar";
+import Breadcrumb from "@/components/Breadcrumb";
+import CatalogToolbar from "@/components/catalog/CatalogToolbar";
+import ToolMediaCard from "@/components/tool/ToolMediaCard";
+import Page from "@/ds/Page/Page";
+import Logo from "@/ds/Logo/Logo";
+import Tabs from "@/ds/Tabs/Tabs";
+import { CatalogSection, CatalogTitle } from "@/ds/Catalog/Catalog";
+import { MediaCards } from "@/ds/MediaCard/MediaCard";
+import { ToolRow, ToolRows } from "@/ds/ToolSheet/ToolSheet";
+import { TextButton, linkClass } from "@/ds/Button/Button";
+import { AgentRowNote } from "@/ds/AgentHub/AgentHub";
+import { ClientMark } from "@/ds/AgentSheet/AgentSheet";
+import { AgentsFaq, AgentsPlans, AgentsTrust, type GuideLink } from "@/ds/SkillGuides/SkillGuides";
+import { atoms } from "@/ds/atoms";
+import { Plug } from "@/lib/icons";
+import { applyAgentsSeo, cleanupSeo } from "@/lib/seo";
+import { AGENTS_JSONLD_ID, agentsIndexSeo, agentsTrail } from "@/lib/agentsSeo";
+import { serverFoot, type HubAssistant } from "@/lib/agentReport";
+import { cardLine, say, serverName, skillFoot, skillTitle, type Lang, type McpCard, type SkillCard, type SkillSheet } from "@/lib/agents";
+import catalog from "@/data/agents/catalog.json";
+import guides from "@/data/agents/guides.json";
+import mcpIndex from "@/data/agents/mcp_index.json";
+import skillsIndex from "@/data/agents/skills_index.json";
+
+/*
+ * « Outils pour l'IA » (/agents) on the hubs' template, like /tools (R4, 26/11/2026): the title alone, the filter chips and
+ * the filters button, « À la une » in the catalogue's media cards, then sections with their count and « Tout voir », each a
+ * list of compact rows. MCP servers and skills are never in one list: a task with both has two sub-lists. The end of the page
+ * is the plan examples, the one-minute FAQ and the trust band. Every component is the catalogue's own.
+ */
+const SERVERS = mcpIndex as unknown as McpCard[];
+const SKILLS = skillsIndex as unknown as SkillCard[];
+type Task = { id: string; title: { fr: string; en: string }; skills: string[]; legacy: string[]; mcp: string[] };
+const TASKS = (guides.categories as unknown as Task[]);
+const ASSISTANT_LABELS: Record<HubAssistant, [string, string]> = { claude: ["Claude", "Claude"], chatgpt: ["ChatGPT", "ChatGPT"], gemini: ["Gemini", "Gemini"], copilot: ["Copilot", "Copilot"], other: ["Autre", "Other"] };
+/** Rows a section shows before « Tout voir ». */
+const SECTION_ROWS = 6;
+
+const AgentsHomePage = () => {
+  const { lang: rawLang, prefix, t } = useLang();
+  const lang: Lang = rawLang === "en" ? "en" : "fr";
+  const { tools } = useToolSummaries();
+  const [assistant, setAssistant] = useAgentAssistant();
+  const [searchParams, setSearchParams] = useSearchParams();
+  const { toolbarStuck, toolbarSentinelRef } = useCatalogStickyToolbar();
+  const seo = agentsIndexSeo("all", lang, { servers: catalog.servers as never, skills: catalog.skills as unknown as SkillSheet[] });
+  useEffect(() => {
+    applyAgentsSeo(seo, AGENTS_JSONLD_ID, lang);
+    return () => cleanupSeo([AGENTS_JSONLD_ID]);
+  }, [seo.url, lang]); // eslint-disable-line react-hooks/exhaustive-deps
+  const trail = agentsTrail(lang, "all").map((step) => ({ label: step.label, ...(step.path ? { href: `${prefix}${step.path}` } : {}) }));
+  const link: GuideLink = (to, className, content) => <Link to={`${prefix}${to}`} className={className}>{content}</Link>;
+
+  const toolOf = (slug: string) => tools.find((tool) => (tool.slug || tool.id) === slug);
+  const toolName = (slug: string) => toolOf(slug)?.name ?? SERVERS.find((card) => card.host_tool === slug)?.publisher ?? slug;
+  const assistantName = assistant === "other" ? null : ASSISTANT_LABELS[assistant][0];
+  const word = (task: Task) => say(lang, task.title);
+
+  const ids = ["all", "mcp", "skills", ...TASKS.map((task) => task.id)];
+  const filter = ids.includes(searchParams.get("rayon") ?? "") ? searchParams.get("rayon")! : "all";
+  const setFilter = (id: string) => setSearchParams((params) => { const next = new URLSearchParams(params); if (id === "all") next.delete("rayon"); else next.set("rayon", id); return next; }, { replace: true, preventScrollReset: true });
+
+  const serverRow = (card: McpCard) => {
+    const tool = toolOf(card.host_tool);
+    const status = serverFoot(card, assistant, lang)[0].kind as "one_click" | "configure" | "elsewhere";
+    const gravest = (["pay", "delete", "send", "write", "read"] as const).find((kind) => card.kinds.includes(kind));
+    return (
+      <ToolRow key={card.slug} logo={tool ? <Logo tool={tool} size={40} /> : <Plug />}
+        name={serverName(card, toolName(card.host_tool), SERVERS.some((other) => other.host_tool === card.host_tool && other.slug !== card.slug), lang)}
+        note={<AgentRowNote lang={lang} status={status} assistant={assistantName} summary={card.card ? say(lang, card.card) : cardLine(say(lang, card.summary))} {...(gravest ? { gravest } : {})} />}
+        renderMain={(className, content) => link(`/mcp/${card.slug}`, className, content)} />
+    );
+  };
+  const skillRow = (skill: SkillCard) => {
+    const tool = toolOf(skill.host_tool);
+    return <ToolRow key={skill.slug} logo={tool ? <Logo tool={tool} size={40} /> : <Plug />} name={skillTitle(skill, lang)}
+      note={<AgentRowNote lang={lang} summary={cardLine(say(lang, skill.summary))} meta={skillFoot(skill, lang)[0]} />}
+      renderMain={(className, content) => link(`/skills/${skill.slug}`, className, content)} />;
+  };
+
+  // « À la une »: a server, a skill, a server, each with its kind where the category badge sits.
+  const lead = (slug: string) => SERVERS.find((card) => card.slug === slug);
+  const featuredMcp = (slug: string): ReactNode => {
+    const card = lead(slug);
+    const tool = card && toolOf(card.host_tool);
+    if (!card || !tool) return null;
+    return <ToolMediaCard key={slug} priority lang={lang} tool={tool} dataTool={card.host_tool} category="MCP" reason={card.card ? say(lang, card.card) : cardLine(say(lang, card.summary))}
+      renderLink={(className, content) => link(`/mcp/${card.slug}`, className, content)} />;
+  };
+  const word0 = SKILLS.find((skill) => skill.slug === "docx");
+  const wordTool = word0 && toolOf(word0.host_tool);
+  const featuredSkill = word0 && wordTool ? <ToolMediaCard key="docx" priority lang={lang} tool={{ ...wordTool, name: skillTitle(word0, lang) }} dataTool={word0.host_tool} category="Skill"
+    reason={t("Un vrai fichier Word, pas du texte à mettre en page.", "A real Word file, not text to lay out.") as string}
+    renderLink={(className, content) => link("/skills/docx", className, content)} /> : null;
+  const featured = [featuredMcp("notion-mcp"), featuredSkill, featuredMcp("stripe-mcp")].filter(Boolean);
+
+  const inTask = (task: Task, skill: SkillCard) => task.skills.includes(skill.slug) || (skill.category !== null && task.legacy.includes(skill.category));
+  const taskSections = TASKS.map((task) => ({ task, mcp: task.mcp.map((slug) => SERVERS.find((card) => card.slug === slug)).filter((card): card is McpCard => !!card), skills: SKILLS.filter((skill) => inTask(task, skill)) }))
+    .filter((entry) => entry.mcp.length + entry.skills.length > 0);
+  const checkedOn = [...SERVERS.map((card) => card.verified_on), ...SKILLS.map((skill) => skill.checked_on ?? "")].sort().at(-1) ?? "";
+  const all = filter === "all";
+  const seeAll = (id: string) => <TextButton arrow onClick={() => setFilter(id)}>{t("Tout voir", "See all")}</TextButton>;
+  const assistantLabel = (assistantName ? t(`Avec ${assistantName}`, `With ${assistantName}`) : t("Filtres", "Filters")) as string;
+
+  return (
+    <div className="tt-catalog-page" data-catalog="" data-agents-hub="all">
+      <Page>
+        <Breadcrumb includeSchema={false} items={trail} />
+        <CatalogTitle sentinelRef={toolbarSentinelRef} title={t("Outils pour l'IA", "Tools for AI") as string} />
+        <CatalogToolbar
+          stuck={toolbarStuck}
+          navLabel={t("Filtrer", "Filter") as string}
+          pills={[{ id: "all", label: t("Tout", "All") as string, active: all, onClick: () => setFilter("all") },
+            { id: "mcp", label: t("Serveurs MCP", "MCP servers") as string, active: filter === "mcp", onClick: () => setFilter("mcp") },
+            { id: "skills", label: "Skills", active: filter === "skills", onClick: () => setFilter("skills") },
+            ...taskSections.map(({ task }) => ({ id: task.id, label: word(task), active: filter === task.id, onClick: () => setFilter(task.id) }))]}
+          panelTitle={t("Votre assistant", "Your assistant") as string}
+          moreLabel={assistantLabel}
+          closeLabel={t("Fermer", "Close") as string}
+          panel={<Tabs label={t("Quel assistant utilisez-vous ?", "Which assistant do you use?") as string} value={assistant} onChange={(value) => setAssistant(value)}
+            tabs={(["claude", "chatgpt", "gemini"] as const).map((value) => ({ value, label: ASSISTANT_LABELS[value][lang === "en" ? 1 : 0], icon: <ClientMark client={value} size={20} /> }))}
+            more={{ label: t("Autre", "Other") as string, icon: <ClientMark client="any" size={20} />, menuLabel: t("Autre assistant", "Another assistant") as string, closeLabel: t("Fermer", "Close") as string,
+              options: [{ value: "copilot" as const, label: "Copilot", icon: <ClientMark client="copilot" size={20} /> },
+                { value: "other" as const, label: t("Un autre assistant", "Another assistant") as string, icon: <ClientMark client="any" size={20} /> }] }} />} />
+
+        {all && featured.length > 0 && (
+          <CatalogSection id="agents-featured-title" title={t("À la une", "Featured")}>
+            <MediaCards label={t("À la une", "Featured") as string}>{featured}</MediaCards>
+          </CatalogSection>
+        )}
+
+        {(all || filter === "mcp") && (
+          <CatalogSection id="agents-mcp-title" title={t("Serveurs MCP", "MCP servers")} count={SERVERS.length} action={all ? seeAll("mcp") : undefined}>
+            <p className={atoms.text}>{t("Un serveur MCP branche votre IA à un outil ; un skill lui apprend une tâche. Ce que l'IA peut faire pour un freelance, avec ses outils.", "An MCP server plugs your AI into a tool; a skill teaches it a task. What AI can do for a freelancer, with their tools.")}</p>
+            <ToolRows>{(all ? SERVERS.slice(0, SECTION_ROWS) : SERVERS).map(serverRow)}</ToolRows>
+          </CatalogSection>
+        )}
+
+        {(all || filter === "skills") && (
+          <CatalogSection id="agents-skills-title" title="Skills" count={SKILLS.length} action={all ? seeAll("skills") : undefined}>
+            <ToolRows>{(all ? SKILLS.filter((skill) => skill.recommended).slice(0, SECTION_ROWS) : SKILLS).map(skillRow)}</ToolRows>
+          </CatalogSection>
+        )}
+
+        {taskSections.filter(({ task }) => all || filter === task.id).map(({ task, mcp, skills }) => (
+          <CatalogSection key={task.id} id={`agents-task-${task.id}`} title={word(task)} count={mcp.length + skills.length} action={all ? seeAll(task.id) : undefined}>
+            {mcp.length > 0 && <><h3 className={atoms.eyebrow}>{t("Serveurs MCP", "MCP servers")}</h3><ToolRows>{mcp.map(serverRow)}</ToolRows></>}
+            {skills.length > 0 && <><h3 className={atoms.eyebrow}>Skills</h3><ToolRows>{(all ? skills.slice(0, 3) : skills).map(skillRow)}</ToolRows></>}
+          </CatalogSection>
+        ))}
+
+        {all && (
+          <>
+            <CatalogSection id="agents-plans-title" title={t("Exemples de plans par métier", "Plan examples by trade")}>
+              <AgentsPlans lang={lang} link={link} />
+            </CatalogSection>
+            <CatalogSection id="agents-faq-title" title={t("Comprendre en 1 minute", "Understand in 1 minute")}>
+              <AgentsFaq lang={lang} link={link} />
+            </CatalogSection>
+            <AgentsTrust lang={lang} link={link} checkedOn={checkedOn} />
+          </>
+        )}
+        <p className={atoms.text}>{link("/skills/all", linkClass(), t("Voir tous les skills", "See every skill"))}</p>
+      </Page>
+    </div>
+  );
+};
+
+export default AgentsHomePage;

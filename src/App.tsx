@@ -36,7 +36,7 @@ const SkillsEntryPage = lazy(() => import("@/pages/SkillGuidePages").then((m) =>
 const SkillsHubPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillsHubPage })));
 const SkillsListPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillsListPage })));
 const SkillNeedPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillNeedPage })));
-const AgentsHubPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.AgentsHubPage })));
+const AgentsHubPage = lazy(() => import("@/pages/AgentsHomePage"));
 const SkillKitPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillKitPage })));
 const SkillVendorPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillVendorPage })));
 const CategoriesIndexPage = lazy(() => import("@/pages/CategoriesIndexPage"));

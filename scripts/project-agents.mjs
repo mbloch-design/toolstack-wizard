@@ -40,7 +40,7 @@ const errors = [
   ...skills.flatMap((s) => validateSkillSheet(s, { catalogSlugs, serverSlugs })),
   ...validateNeeds(needsTable, servers),
   ...validateRecipes(recipesTable, servers),
-  ...validateSkillGuides(guidesTable, skills),
+  ...validateSkillGuides(guidesTable, skills, serverSlugs),
   ...validateSkillKits(kitsTable, skills, serverSlugs),
 ];
 for (const skill of skills) if (skill.skill_md && !fs.existsSync(path.join(ROOT, "public", skill.skill_md.path))) errors.push(`${skill.slug} : skill_md absent de public/`);

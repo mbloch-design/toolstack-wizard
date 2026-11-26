@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect } from "storybook/test";
-import { AgentsHubView, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
+import { AgentsFaq, AgentsPlans, AgentsTrust, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import kitsData from "@/data/agents/kits.json";
@@ -48,12 +48,16 @@ export const List: Story = {
   },
 };
 
-/** « Outils pour l'IA » as a home page: MCP servers and skills each in their own section, the comparison, trades, recent checks. */
-export const AgentsHub: Story = {
-  render: (_args, context) => <AgentsHubView lang={context.globals.lang} link={link} mcpCount={19} skillCount={63} mcpCards={[<li key="a">Carte MCP du catalogue</li>]}
-    skills={(skillsIndex as unknown as ListSkill[]).filter((skill) => skill.recommended)} checkedOn="2026-11-26" />,
+/** The end of « Outils pour l'IA »: plan examples by trade (static, aligned), the one-minute FAQ, the trust band. */
+export const AgentsEnd: Story = {
+  render: (_args, context) => <div style={{ display: "grid", gap: 96 }}>
+    <AgentsPlans lang={context.globals.lang} link={link} />
+    <AgentsFaq lang={context.globals.lang} link={link} />
+    <AgentsTrust lang={context.globals.lang} link={link} checkedOn="2026-11-26" />
+  </div>,
   play: async ({ canvasElement }) => {
-    await expect(chapters(canvasElement)).toEqual(["head", "mcp", "skills", "plans", "faq", "security"]);
+    await expect(canvasElement.querySelectorAll("li[class*=planCard]")).toHaveLength(3);
+    await expect(canvasElement.querySelectorAll("dt").length).toBeGreaterThanOrEqual(3);
   },
 };
 

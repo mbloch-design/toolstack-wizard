@@ -5,7 +5,7 @@ import { useLang } from "@/hooks/useLang";
 import Breadcrumb from "@/components/Breadcrumb";
 import Page from "@/ds/Page/Page";
 import NotFound from "@/pages/NotFound";
-import { AgentsHubView, SkillKitView, SkillNeedView, SkillVendorView, SkillsEntryView, SkillsHubView, SkillsListView, type HubCategory, type ListCategory, type ListSkill, type GuideKit, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
+import { SkillKitView, SkillNeedView, SkillVendorView, SkillsEntryView, SkillsHubView, SkillsListView, type HubCategory, type ListCategory, type ListSkill, type GuideKit, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
 import { applyAgentsSeo, cleanupSeo } from "@/lib/seo";
 import { AGENTS_JSONLD_ID, AGENT_SHEET_JSONLD_ID, agentsIndexSeo, agentsTrail, skillGuideSeo, skillStartSeo, type AgentsSeo } from "@/lib/agentsSeo";
 import { cardLine, say, type Lang, type McpCard, type SkillSheet } from "@/lib/agents";
@@ -45,33 +45,6 @@ function useGuide() {
   const trail = (steps: { label: string; path?: string }[]) => steps.map((step) => ({ label: step.label, ...(step.path ? { href: `${prefix}${step.path}` } : {}) }));
   return { lang, prefix, t, link, trail };
 }
-
-const MCP_ORDER = ["notion-mcp", "stripe-mcp", "slack-mcp", "canva-mcp", "hubspot-mcp", "google-analytics-mcp"];
-
-/** « Outils pour l'IA » (/agents): MCP servers and skills, each in its own section, never in one grid. */
-export const AgentsHubPage = () => {
-  const { lang, prefix, link, trail } = useGuide();
-  const { tools } = useToolSummaries();
-  const seo = agentsIndexSeo("all", lang, { servers: catalog.servers as never, skills: SKILLS });
-  useGuideSeo(seo, AGENTS_JSONLD_ID, lang);
-  const cards = (mcpIndex as unknown as McpCard[]);
-  const card = (slug: string) => cards.find((c) => c.slug === slug);
-  const toolOf = (slug: string) => tools.find((tool) => (tool.slug || tool.id) === slug);
-  const mcpCards = MCP_ORDER.map((slug) => card(slug)).filter((c): c is McpCard => !!c).map((c) => {
-    const tool = toolOf(c.host_tool);
-    return tool ? <ToolMediaCard key={c.slug} lang={lang} tool={tool} dataTool={c.host_tool} reason={c.card ? say(lang, c.card) : cardLine(say(lang, c.summary))}
-      renderLink={(className, content) => <Link to={`${prefix}/mcp/${c.slug}`} className={className}>{content}</Link>} /> : null;
-  });
-  const order = ["docx", "pptx", "xlsx", "notion-skills", "stripe-best-practices", "webflow-safe-publish"];
-  const skills = order.map((slug) => INDEX.find((skill) => skill.slug === slug)).filter((skill): skill is ListSkill => !!skill);
-  const checkedOn = [...cards.map((c) => c.verified_on), ...INDEX.map((s) => s.checked_on ?? "")].sort().at(-1) ?? "";
-  return (
-    <Page>
-      <Breadcrumb includeSchema={false} items={trail(agentsTrail(lang, "all"))} />
-      <AgentsHubView lang={lang} link={link} mcpCount={cards.length} skillCount={INDEX.length} mcpCards={mcpCards} skills={skills} checkedOn={checkedOn} />
-    </Page>
-  );
-};
 
 /** The hub (/skills), on the directories' home. */
 export const SkillsHubPage = () => {
