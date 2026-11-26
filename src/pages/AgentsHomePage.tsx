@@ -11,7 +11,7 @@ import ToolMediaCard from "@/components/tool/ToolMediaCard";
 import Page from "@/ds/Page/Page";
 import Logo from "@/ds/Logo/Logo";
 import Tabs from "@/ds/Tabs/Tabs";
-import { CatalogSection, CatalogTitle } from "@/ds/Catalog/Catalog";
+import { SectionAction, CatalogSection, CatalogTitle } from "@/ds/Catalog/Catalog";
 import { MediaCards } from "@/ds/MediaCard/MediaCard";
 import { ToolRow, ToolRows } from "@/ds/ToolSheet/ToolSheet";
 import Button, { LinkArrow, TextButton, linkClass } from "@/ds/Button/Button";
@@ -161,7 +161,7 @@ const AgentsHomePage = () => {
   // The tasks live behind their chips only: the home page is the servers and the skills.
   const checkedOn = [...SERVERS.map((card) => card.verified_on), ...SKILLS.map((skill) => skill.checked_on ?? "")].sort().at(-1) ?? "";
   const all = filter === "all";
-  const seeAll = (id: string) => <TextButton onClick={() => setFilter(id)}>{t("Tout voir", "See all")}</TextButton>;
+  const seeAll = (id: string) => <SectionAction onClick={() => setFilter(id)}>{t("Tout voir", "See all")}</SectionAction>;
   const assistantLabel = t("Filtres", "Filters") as string;
 
   return (

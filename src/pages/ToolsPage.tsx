@@ -13,7 +13,7 @@ import { MediaCards } from "@/ds/MediaCard/MediaCard";
 import ToolMediaCard from "@/components/tool/ToolMediaCard";
 import Tag from "@/ds/Tag/Tag";
 import { SheetNote, SheetSection, ToolRow, ToolRows } from "@/ds/ToolSheet/ToolSheet";
-import { ActiveFilter, ActiveFilters, CatalogSection, CatalogTitle, EmptyState, FilterBar, FiltersButton, FiltersFoot, FiltersPanel } from "@/ds/Catalog/Catalog";
+import { ActiveFilter, ActiveFilters, SectionAction, CatalogSection, CatalogTitle, EmptyState, FilterBar, FiltersButton, FiltersFoot, FiltersPanel } from "@/ds/Catalog/Catalog";
 import { compareByDemand, formatFacetLabel, getToolSearchText, hasFreePlan, isPaidOnly, knownPrice, normalizeToolText, toolFacets } from "@/lib/catalogFilters";
 import { toolTagline } from "@/data/toolTaglines";
 import { CATALOG_NEEDS } from "@/data/catalogNeeds";
@@ -473,7 +473,7 @@ const ToolsPage = () => {
 
         {!isFiltering && sort === "popular" && shelves.map(({ category, count, items }) => (
           <CatalogSection key={category.id} id={`tt-shelf-${category.id}`} title={getCatLabel(category)} count={count}
-            action={<Link className={linkClass()} to={`${prefix}/category/${category.slug || category.id}`}>{t("Tout voir", "See all")}<LinkArrow /></Link>}>
+            action={<SectionAction renderLink={(className, content) => <Link className={className} to={`${prefix}/category/${category.slug || category.id}`}>{content}</Link>}>{t("Tout voir", "See all")}</SectionAction>}>
             <ToolRows>
               {items.map(({ entry, tool }) => (
                 <ToolRow key={tool.id} logo={<ToolLogo tool={tool} size={40} />} name={tool.name}

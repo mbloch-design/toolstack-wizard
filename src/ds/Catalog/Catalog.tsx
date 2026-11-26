@@ -2,6 +2,7 @@ import type { CSSProperties, ReactNode, Ref } from "react";
 import { forwardRef, useEffect, useLayoutEffect, useRef, useState, type MutableRefObject } from "react";
 import { ChevronLeft, ChevronRight, Filter, X } from "@/lib/icons";
 import Matter from "../Matter/Matter";
+import { LinkArrow, linkClass } from "../Button/Button";
 import styles from "./Catalog.module.css";
 
 /**
@@ -113,6 +114,17 @@ export function CatalogSection({ id, title, count, action, lead, children, as = 
       {children}
     </section>
   );
+}
+
+/**
+ * The link at the end of a section's title (« Tout voir → »): the system's action link with its arrow at rest (it steps 2 px on hover),
+ * a thin underline on hover, a visible focus, and a hit area of 44 px high though the words are not. A button when it filters in place,
+ * a router link when `renderLink` is given.
+ */
+export function SectionAction({ children, onClick, renderLink }: { children: ReactNode; onClick?: () => void; renderLink?: (className: string, content: ReactNode) => ReactNode }) {
+  const className = `${linkClass()} ${styles.sectionAction}`;
+  const content = <>{children}<LinkArrow shown /></>;
+  return renderLink ? renderLink(className, content) : <button type="button" className={className} onClick={onClick}>{content}</button>;
 }
 
 /** Nothing matches: a quiet mark, one sentence, the way out. */

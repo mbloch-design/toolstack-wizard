@@ -11,7 +11,7 @@ import CatalogToolbar from "@/components/catalog/CatalogToolbar";
 import ToolMediaCard from "@/components/tool/ToolMediaCard";
 import Page from "@/ds/Page/Page";
 import Logo from "@/ds/Logo/Logo";
-import { CatalogSection, CatalogTitle } from "@/ds/Catalog/Catalog";
+import { SectionAction, CatalogSection, CatalogTitle } from "@/ds/Catalog/Catalog";
 import { MediaCards } from "@/ds/MediaCard/MediaCard";
 import { Notice } from "@/ds/Notice/Notice";
 import { ToolRow, ToolRows } from "@/ds/ToolSheet/ToolSheet";
@@ -229,7 +229,7 @@ const AgentsIndexPage = ({ view }: { view: AgentsView }) => {
           const all = shelfId !== "all" || shelf.cards.length <= SHELF_ROWS;
           return (
             <CatalogSection key={shelf.id} id={`agents-shelf-${shelf.id}`} title={shelf.title} count={shelf.cards.length}
-              action={all ? undefined : <TextButton arrow onClick={() => { void runCatalogFilter(() => setShelf(shelf.id)); }}>{t("Voir tout", "See all")}</TextButton>}>
+              action={all ? undefined : <SectionAction onClick={() => { void runCatalogFilter(() => setShelf(shelf.id)); }}>{t("Voir tout", "See all")}</SectionAction>}>
               <ToolRows>{(all ? shelf.cards : shelf.cards.slice(0, SHELF_ROWS)).map(serverRow)}</ToolRows>
             </CatalogSection>
           );
