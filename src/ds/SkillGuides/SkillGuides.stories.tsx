@@ -1,10 +1,13 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect } from "storybook/test";
-import { AgentStacks, AgentsFaq, AgentsTrust, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
+import { AgentCards, AgentStacks, AgentsFaq, AgentsTrust, SkillMark, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import kitsData from "@/data/agents/kits.json";
 import skillsIndex from "@/data/agents/skills_index.json";
+import cardLines from "@/data/agents/card_lines.json";
+import Logo from "../Logo/Logo";
+import { Cloud, FileText, Lock, Plug } from "@/lib/icons";
 import type { SkillSheet } from "@/lib/agents";
 
 // R4 (26/11/2026): the skills section's guides on the sheets' chapters and cards: the entry page, a need, a vendor's guide.
@@ -45,6 +48,24 @@ export const List: Story = {
   play: async ({ canvasElement }) => {
     await expect(canvasElement.querySelectorAll("li[class*=resultCard]").length).toBeGreaterThan(0);
     await expect(canvasElement.querySelectorAll("[class*=gradeLetter]").length).toBeGreaterThan(0);
+  },
+};
+
+/** The refined cards (R4): one MCP server and one skill. The publisher alone with a verified mark, one sentence that is a concrete request, a one-line foot of small facts. */
+export const CardsRefined: Story = {
+  render: (_args, context) => {
+    const lang = context.globals.lang;
+    const line = (kind: "mcp" | "skills", slug: string) => (cardLines as unknown as Record<string, Record<string, { fr: string; en: string }>>)[kind][slug][lang === "en" ? "en" : "fr"];
+    const cards = [
+      { key: "notion", mark: <Logo tool={{ name: "Notion", slug: "notion" }} size={40} localOnly fallback={<Plug />} />, name: "Notion", to: "/mcp/notion-mcp", by: "", text: line("mcp", "notion-mcp"),
+        foot: [], refined: { publisher: "Notion", facts: [{ icon: <Cloud size={14} strokeWidth={1.5} />, label: lang === "en" ? "Online" : "En ligne" }, { icon: <Lock size={14} strokeWidth={1.5} />, label: "OAuth" }, { dot: "write" as const, label: lang === "en" ? "Read and write" : "Lecture et écriture" }] } },
+      { key: "docx", mark: <SkillMark icon={<FileText />} palette="sky" />, name: lang === "en" ? "Word" : "Word (docx)", to: "/skills/docx", by: "", text: line("skills", "docx"), foot: [], grade: "B",
+        refined: { publisher: "Anthropic", facts: [{ icon: <FileText size={14} strokeWidth={1.5} />, label: "Documents" }], marks: ["claude" as const, "chatgpt" as const] } },
+    ];
+    return <div style={{ maxWidth: 640 }}><AgentCards lang={lang} cards={cards} link={link} variant="refined" /></div>;
+  },
+  play: async ({ canvasElement }) => {
+    await expect(canvasElement.querySelectorAll("li[data-refined]")).toHaveLength(2);
   },
 };
 

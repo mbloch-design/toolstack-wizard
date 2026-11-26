@@ -1745,3 +1745,68 @@
   justify-content: center;
   margin-top: var(--tt-space-6);
 }
+
+/* The refined card: the publisher in small muted type with a verified mark, one sentence, a one-line foot of small facts. */
+.agentCard[data-refined] .agentCardBy {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+  color: var(--tt-meta);
+  font-size: var(--tt-count-small);
+}
+
+.verified {
+  flex: none;
+  width: 12px;
+  height: 12px;
+}
+
+.agentCardLine {
+  composes: note from "../atoms.module.css";
+  margin: 0;
+}
+
+.agentCardMeta {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: var(--tt-space-2);
+  align-items: center;
+  margin: auto 0 0;
+  padding: 0;
+  color: var(--tt-meta);
+  font-size: var(--tt-count-small);
+  list-style: none;
+  white-space: nowrap;
+}
+
+.agentCardMetaItem {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+}
+
+
+.agentCardMetaItem + .agentCardMetaItem::before {
+  content: "·";
+  margin-right: var(--tt-space-1);
+}
+
+.accessDot {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--tt-r-pill, 999px);
+  background: var(--tt-live);
+}
+
+.accessDot[data-level="write"] {
+  background: var(--tt-overlap);
+}
+
+.markRow {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+}
+
+.agentCard[data-refined] .agentCardGrade {
+  margin-left: auto;
+}

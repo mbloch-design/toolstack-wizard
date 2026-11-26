@@ -1,0 +1,54 @@
+{
+  "mcp": {
+    "notion-mcp": {
+      "fr": "Demandez « résume mes notes du client Dupont » : Claude lit vos pages.",
+      "en": "Ask “summarise my notes for client Dupont”: Claude reads your pages."
+    },
+    "stripe-mcp": {
+      "fr": "Demandez « quelles factures sont impayées ? » : Claude consulte Stripe.",
+      "en": "Ask “which invoices are unpaid?”: Claude checks Stripe."
+    },
+    "slack-mcp": {
+      "fr": "Demandez « qu'ai-je raté hier chez ce client ? » : Claude lit le fil.",
+      "en": "Ask “what did I miss at this client yesterday?”: Claude reads the thread."
+    },
+    "canva-mcp": {
+      "fr": "Demandez « un premier jet de pitch en bleu » : Claude crée le design.",
+      "en": "Ask “a first pitch draft in blue”: Claude creates the design."
+    },
+    "hubspot-mcp": {
+      "fr": "Demandez « note mon appel avec Martin » : Claude met le CRM à jour.",
+      "en": "Ask “log my call with Martin”: Claude updates the CRM."
+    },
+    "google-analytics-mcp": {
+      "fr": "Demandez « le bilan du mois de mon site » : Claude lit vos statistiques.",
+      "en": "Ask “my site's monthly summary”: Claude reads your statistics."
+    }
+  },
+  "skills": {
+    "docx": {
+      "fr": "Demandez « une proposition pour Dupont » : Claude vous rend un fichier Word.",
+      "en": "Ask “a proposal for Dupont”: Claude hands you a Word file."
+    },
+    "pptx": {
+      "fr": "Demandez « un pitch pour le restaurant Martin » : Claude vous rend une présentation.",
+      "en": "Ask “a pitch for the Martin restaurant”: Claude hands you a deck."
+    },
+    "xlsx": {
+      "fr": "Demandez « un suivi de factures avec le total » : Claude vous rend un tableau Excel.",
+      "en": "Ask “an invoice tracker with the total”: Claude hands you an Excel sheet."
+    },
+    "notion-skills": {
+      "fr": "Demandez « le compte rendu de lundi » : Claude suit les consignes de votre page.",
+      "en": "Ask “Monday's meeting notes”: Claude follows your page's instructions."
+    },
+    "stripe-best-practices": {
+      "fr": "Demandez « Checkout ou PaymentIntents ? » : Claude répond avec les règles de Stripe.",
+      "en": "Ask “Checkout or PaymentIntents?”: Claude answers with Stripe's rules."
+    },
+    "webflow-safe-publish": {
+      "fr": "Demandez « prépare la mise en ligne » : Claude montre les changements, puis attend.",
+      "en": "Ask “prepare the release”: Claude shows the changes, then waits."
+    }
+  }
+}

@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from "react";
-import { ArrowUpRight, BarChart3, ShieldCheck, Check, ClipboardCheck, Code2, Copy, FileText, Globe, Megaphone, MessageSquare, Palette, PenLine, Database, Plug, Receipt, Search, UserRound, Workflow } from "@/lib/icons";
+import { ArrowUpRight, BadgeCheck, BarChart3, ShieldCheck, Check, ClipboardCheck, Code2, Copy, FileText, Globe, Megaphone, MessageSquare, Palette, PenLine, Database, Plug, Receipt, Search, UserRound, Workflow } from "@/lib/icons";
 import { say, skillTitle, typo, type Lang, type Pair, type SkillSheet } from "@/lib/agents";
 import { ClientMark, CopyBlock, Sources, SkillBrief, SkillCues, SkillPlug, pageTitles, skillCues } from "../AgentSheet/AgentSheet";
 import { CLIENTS, clientLabel, type ClientId } from "@/lib/agentClients";
@@ -543,17 +543,36 @@ export type AgentCardData = {
   key: string; mark: ReactNode; name: string; to: string;
   /** « Par Notion · Officiel »: who publishes it, and that it is the vendor's own. */
   by: string; text: string; foot: { icon?: ReactNode; label: string }[]; grade?: string; action?: ReactNode;
+  /** The refined card (R4): the publisher alone with a verified mark, a one-line foot in small muted type, assistants as marks. */
+  refined?: { publisher: string; facts: { icon?: ReactNode; label: string; dot?: "read" | "write" }[]; marks?: ClientId[] };
 };
 
 /**
  * The cards of /agents' sections (R4): a white card with a fine line, no shadow. The mark, the name and the bookmark; who
  * publishes it; up to three lines of what it is; a foot of short facts, each with its pictogram. All of one row share a height.
  */
-export function AgentCards({ lang, cards, link }: { lang: Lang; cards: AgentCardData[]; link: GuideLink }) {
+export function AgentCards({ lang, cards, link, variant }: { lang: Lang; cards: AgentCardData[]; link: GuideLink; variant?: "refined" }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   return (
     <ul className={styles.agentCards}>
-      {cards.map((card) => (
+      {cards.map((card) => card.refined && variant === "refined" ? (
+        <li key={card.key} className={styles.agentCard} data-refined="">
+          <div className={styles.agentCardHead}>
+            <span className={styles.agentCardName}>
+              {card.mark}
+              <span className={styles.agentCardTitles}>{link(card.to, styles.agentCardTitle, card.name)}
+                <span className={styles.agentCardBy}>{card.refined.publisher}<BadgeCheck className={styles.verified} role="img" aria-label={t("Officiel", "Official")}><title>{t("Officiel", "Official")}</title></BadgeCheck></span></span>
+            </span>
+            {card.action}
+          </div>
+          <p className={styles.agentCardLine}>{card.text}</p>
+          <ul className={styles.agentCardMeta} aria-label={t("En bref", "At a glance")}>
+            {card.refined.facts.map((fact) => <li key={fact.label} className={styles.agentCardMetaItem}>{fact.dot ? <span className={styles.accessDot} data-level={fact.dot} aria-hidden="true" /> : fact.icon}<span>{fact.label}</span></li>)}
+            {card.refined.marks && card.refined.marks.length > 0 && <li className={styles.agentCardMetaItem}><span className={styles.markRow}>{card.refined.marks.map((client) => <ClientMark key={client} client={client} size={14} />)}</span></li>}
+            {card.grade && <li className={styles.agentCardGrade}><span className={styles.gradeLetter}>{t("Note", "Grade")} {card.grade}</span></li>}
+          </ul>
+        </li>
+      ) : (
         <li key={card.key} className={styles.agentCard}>
           <div className={styles.agentCardHead}>
             <span className={styles.agentCardName}>

@@ -438,6 +438,17 @@ export function validateAiStacks(table, servers, skills) {
   return errors;
 }
 
+/** R4: the one sentence of a card, a concrete request the freelancer can make, for a server or a skill that exists. */
+export function validateCardLines(table, servers, skills) {
+  const errors = [];
+  const sets = { mcp: new Set(servers.map((s) => s.slug)), skills: new Set(skills.map((s) => s.slug)) };
+  for (const kind of ["mcp", "skills"]) for (const [slug, line] of Object.entries(table?.[kind] ?? {})) {
+    if (!sets[kind].has(slug)) errors.push(`card-lines ${kind} : fiche inconnue (${slug})`);
+    else if (!isPair(line) || [line.fr, line.en].some((text) => text.length > 95 || !/[«“]/.test(text))) errors.push(`card-lines ${slug} : une phrase fr/en de 95 signes au plus, avec une demande entre guillemets`);
+  }
+  return errors;
+}
+
 export function validateSkillKits(table, skills, serverSlugs) {
   const errors = [];
   const bySlug = new Map(skills.map((skill) => [skill.slug, skill]));

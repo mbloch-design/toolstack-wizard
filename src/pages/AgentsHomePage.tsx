@@ -17,6 +17,7 @@ import { ToolRow, ToolRows } from "@/ds/ToolSheet/ToolSheet";
 import Button, { TextButton } from "@/ds/Button/Button";
 import PinToolButton from "@/components/PinToolButton";
 import { ClientMark } from "@/ds/AgentSheet/AgentSheet";
+import type { ClientId } from "@/lib/agentClients";
 import { AgentCards, AgentMore, AgentStacks, AgentsFaq, AgentsTrust, SkillMark, type AgentCardData, type AiStack, type GuideLink } from "@/ds/SkillGuides/SkillGuides";
 import { atoms } from "@/ds/atoms";
 import { BarChart3, ClipboardCheck, Cloud, Eye, FileText, Globe, Laptop2, Lock, Megaphone, Palette, Pencil, Plug, Receipt, UserRound, Workflow } from "@/lib/icons";
@@ -27,6 +28,7 @@ import { cardLine, say, serverName, skillTitle, type Lang, type McpCard, type Sk
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import mcpIndex from "@/data/agents/mcp_index.json";
+import cardLines from "@/data/agents/card_lines.json";
 import skillsIndex from "@/data/agents/skills_index.json";
 import aiStacks from "@/data/agents/ai_stacks.json";
 
@@ -125,6 +127,24 @@ const AgentsHomePage = () => {
       text: skill.tagline ? say(lang, skill.tagline) : say(lang, skill.summary),
       foot: [{ label: label ? `Skill · ${label}` : "Skill" }, ...(works ? [{ label: works }] : [])], ...(skill.grade ? { grade: skill.grade } : {}) };
   };
+  // The refined cards: one concrete sentence per server or skill, written from our sheets; the facts on one small line.
+  const lineOf = (kind: "mcp" | "skills", slug: string) => (cardLines as unknown as Record<string, Record<string, { fr: string; en: string }>>)[kind][slug]?.[lang === "en" ? "en" : "fr"];
+  const refinedMcp = (card: McpCard): AgentCardData => {
+    const base = mcpCard(card);
+    const auth = (card.auth ?? []).filter((a) => a !== "none");
+    return { ...base, text: lineOf("mcp", card.slug) ?? base.text, refined: { publisher: card.publisher, facts: [
+      ...(card.transport === "remote" ? [{ icon: <Cloud size={14} strokeWidth={1.5} />, label: t("En ligne", "Online") as string }] : card.transport === "local" ? [{ icon: <Laptop2 size={14} strokeWidth={1.5} />, label: t("Sur ordinateur", "On computer") as string }] : []),
+      ...(card.auth === undefined ? [] : [{ icon: <Lock size={14} strokeWidth={1.5} />, label: auth.length === 0 ? t("Aucune", "None") as string : auth[0] === "oauth" ? "OAuth" : t("Clé API", "API key") as string }]),
+      ...(card.access === "read" ? [{ dot: "read" as const, label: t("Lecture", "Read") as string }] : card.access === "read_write" ? [{ dot: "write" as const, label: t("Lecture et écriture", "Read and write") as string }] : []),
+    ] } };
+  };
+  const refinedSkill = (skill: SkillCard): AgentCardData => {
+    const base = skillCardData(skill);
+    const agents = skill.agents.map((a) => a.toLowerCase());
+    const marks: ClientId[] = agents.includes("any") ? ["claude", "chatgpt", "gemini"] : agents.some((a) => a.startsWith("claude")) ? ["claude"] : [];
+    const label = CATEGORY_LABEL[skill.category ?? ""]?.[lang === "en" ? 1 : 0];
+    return { ...base, text: lineOf("skills", skill.slug) ?? base.text, refined: { publisher: skill.publisher, facts: label ? [{ icon: skillIcon(skill), label }] : [], marks } };
+  };
   // On the home page eight skills: the ones with a full sheet, then those a non-developer can use.
   const HOME_SKILLS = ["docx", "pptx", "xlsx", "notion-skills", "stripe-best-practices", "webflow-safe-publish"];
   const homeSkills = HOME_SKILLS.map((slug) => SKILLS.find((skill) => skill.slug === slug)).filter((skill): skill is SkillCard => !!skill);
@@ -179,6 +199,12 @@ const AgentsHomePage = () => {
             more={{ label: t("Autre", "Other") as string, icon: <ClientMark client="any" size={20} />, menuLabel: t("Autre assistant", "Another assistant") as string, closeLabel: t("Fermer", "Close") as string,
               options: [{ value: "copilot" as const, label: "Copilot", icon: <ClientMark client="copilot" size={20} /> },
                 { value: "other" as const, label: t("Un autre assistant", "Another assistant") as string, icon: <ClientMark client="any" size={20} /> }] }} />} />
+
+        {searchParams.get("apercu") === "cartes" && (
+          <CatalogSection id="agents-preview-title" title="Aperçu des cartes">
+            <AgentCards lang={lang} variant="refined" link={link} cards={[refinedMcp(SERVERS[0]), refinedSkill(SKILLS.find((skill) => skill.slug === "docx")!)]} />
+          </CatalogSection>
+        )}
 
         {all && featured.length > 0 && (
           <CatalogSection id="agents-featured-title" title={t("À la une", "Featured")}>
