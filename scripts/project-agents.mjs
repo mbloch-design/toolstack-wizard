@@ -87,6 +87,9 @@ const skillsIndex = skills.map((k) => ({
   // Usable without a coding tool: nothing to install, it ships with the connected server (step 5, 17/11; forEveryone in src/lib/agents.ts).
   ...(k.provenance ? { provenance: k.provenance } : {}), ...(k.works_with ? { works_with: k.works_with } : {}), ...(k.setup_minutes ? { setup_minutes: k.setup_minutes } : {}), ...(k.risk ? { risk: k.risk } : {}),
   everyone: k.audience === "everyone" || !(k.install ?? []).length,
+  // Shown by default on /skills and /skills/all (26/11/2026): nothing to install AND read by the script. An unanalysed skill waits behind the
+  // « Pour développeurs » filter until it is (notion-skills and the two Zapier skills ship with their server: no SKILL.md to read).
+  listed: (k.audience === "everyone" || !(k.install ?? []).length) && Boolean(k.analysis),
   // Nothing to install at all (it ships with the server) versus steps a non-developer follows.
   installless: !(k.install ?? []).length,
   ...(safetyLevel(k.analysis) ? { safety: safetyLevel(k.analysis) } : {}), ...(k.advice ? { for: k.advice.for, tagline: k.advice.tagline, recommended: true } : {}), checked_on: k.checked_on ?? k.verified_on,

@@ -17,6 +17,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -38,6 +39,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -73,6 +75,7 @@
       "en": "It creates a design in your Canva account: reread dates, prices and contacts before printing."
     },
     "everyone": true,
+    "listed": true,
     "installless": false,
     "safety": "safe",
     "for": {
@@ -118,6 +121,7 @@
       "en": "It creates new designs in your Canva account from yours: check each version."
     },
     "everyone": true,
+    "listed": true,
     "installless": false,
     "safety": "safe",
     "for": {
@@ -156,6 +160,7 @@
       "en": "Stripe Connect recommendations"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -184,6 +189,7 @@
       "en": "Stripe Connect verification information"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -219,6 +225,7 @@
       "en": "It reads your mock-up and answers: it changes no file."
     },
     "everyone": true,
+    "listed": true,
     "installless": false,
     "safety": "safe",
     "for": {
@@ -264,6 +271,7 @@
       "en": "It runs code to build the file: reread the result before sending it."
     },
     "everyone": true,
+    "listed": true,
     "installless": false,
     "safety": "review",
     "for": {
@@ -299,6 +307,7 @@
       "en": "Link Figma components to code"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -324,6 +333,7 @@
       "en": "Import a local project into Figma"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -349,6 +359,7 @@
       "en": "Create a blank Figma file"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -374,6 +385,7 @@
       "en": "Generate Figma screens from code"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -399,6 +411,7 @@
       "en": "Generate a FigJam diagram"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -424,6 +437,7 @@
       "en": "Build a Figma library from code"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -449,6 +463,7 @@
       "en": "Figma Specs"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -474,6 +489,7 @@
       "en": "Figma to SwiftUI"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -499,6 +515,7 @@
       "en": "Edit a FigJam board"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -524,6 +541,7 @@
       "en": "Edit a Figma Slides deck"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -549,6 +567,7 @@
       "en": "Write to a Figma file"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -575,6 +594,7 @@
       "en": "Google Analytics: Admin API basics"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -601,6 +621,7 @@
       "en": "Google Analytics: Data API basics"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -626,6 +647,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -651,6 +673,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -676,6 +699,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -701,6 +725,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -726,6 +751,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -751,6 +777,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -776,6 +803,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -800,6 +828,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -826,6 +855,7 @@
       "en": "Explain code on a Miro board"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -852,6 +882,7 @@
       "en": "Miro code review"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -878,6 +909,7 @@
       "en": "Extract specs from a Miro board"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -913,6 +945,7 @@
       "en": "It writes into your Notion: ask for a draft first and reread before sharing the page."
     },
     "everyone": true,
+    "listed": true,
     "installless": false,
     "safety": "safe",
     "for": {
@@ -942,6 +975,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": true,
+    "listed": false,
     "installless": true,
     "for": {
       "fr": "Tu redonnes les mêmes consignes de compte rendu ou de réunion à chaque nouvelle conversation.",
@@ -986,6 +1020,7 @@
       "en": "It runs code to process your files: reread the resulting PDF before sending it."
     },
     "everyone": true,
+    "listed": true,
     "installless": false,
     "safety": "review",
     "for": {
@@ -1031,6 +1066,7 @@
       "en": "It runs code to build the file: reread the result before sending it."
     },
     "everyone": true,
+    "listed": true,
     "installless": false,
     "safety": "review",
     "for": {
@@ -1076,6 +1112,7 @@
       "en": "It reads public pages and changes nothing on the audited site."
     },
     "everyone": true,
+    "listed": true,
     "installless": false,
     "safety": "safe",
     "for": {
@@ -1109,6 +1146,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1130,6 +1168,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1165,6 +1204,7 @@
       "en": "It writes from what you give it: check the facts before sending."
     },
     "everyone": true,
+    "listed": true,
     "installless": false,
     "safety": "safe",
     "for": {
@@ -1203,6 +1243,7 @@
       "en": "Stripe Apps and extensions"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1231,6 +1272,7 @@
       "en": "Stripe best practices"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "for": {
       "fr": "Tu hésites entre plusieurs façons d'encaisser ton premier paiement Stripe et tu veux le bon choix dès le départ.",
@@ -1268,6 +1310,7 @@
       "en": "Stripe provider directory"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1296,6 +1339,7 @@
       "en": "Stripe documentation"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1324,6 +1368,7 @@
       "en": "Stripe integration planning"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1352,6 +1397,7 @@
       "en": "Pay a Stripe business"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1380,6 +1426,7 @@
       "en": "Services through Stripe Projects"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1415,6 +1462,7 @@
       "en": "It only changes the look of what you hand over: check the result before sending."
     },
     "everyone": true,
+    "listed": true,
     "installless": false,
     "safety": "safe",
     "for": {
@@ -1453,6 +1501,7 @@
       "en": "Stripe upgrades"
     },
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1474,6 +1523,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1495,6 +1545,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1516,6 +1567,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1537,6 +1589,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1558,6 +1611,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1579,6 +1633,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1600,6 +1655,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1621,6 +1677,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1642,6 +1699,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1663,6 +1721,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1684,6 +1743,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1705,6 +1765,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1726,6 +1787,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1747,6 +1809,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1768,6 +1831,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1789,6 +1853,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "for": {
       "fr": "Tu publies des modifications de site pour tes clients et veux les relire avant qu'elles partent.",
@@ -1819,6 +1884,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1840,6 +1906,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1861,6 +1928,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": false,
+    "listed": false,
     "installless": false,
     "checked_on": "2026-11-18"
   },
@@ -1896,6 +1964,7 @@
       "en": "It runs code to build the file: reread the result before sending it."
     },
     "everyone": true,
+    "listed": true,
     "installless": false,
     "safety": "review",
     "for": {
@@ -1925,6 +1994,7 @@
     ],
     "verified_on": "2026-11-16",
     "everyone": true,
+    "listed": false,
     "installless": true,
     "checked_on": "2026-11-16"
   },
@@ -1944,6 +2014,7 @@
     ],
     "verified_on": "2026-11-18",
     "everyone": true,
+    "listed": false,
     "installless": true,
     "checked_on": "2026-11-18"
   }

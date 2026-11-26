@@ -68,6 +68,11 @@ const frStrings = (node, trail, out = []) => {
 if (!arg) for (const dir of ["research/skills", "research/mcp"]) for (const file of fs.readdirSync(dir).filter((f) => f.endsWith(".json"))) {
   for (const [trail, text] of frStrings(JSON.parse(fs.readFileSync(path.join(dir, file), "utf8")), file)) if (/(?<![-\w])(vous|votre|vos)(?![-\w])/i.test(text)) errors.push(`${trail} : vouvoiement (« tu », « ton », « tes » attendus)`);
 }
+// The promise of /skills (26/11/2026): « Les skills recommandés sont analysés ». Every skill shown by default (listed: nothing to install, and analysed) carries an analysis, so its level.
+if (!arg) {
+  const index = JSON.parse(fs.readFileSync("src/data/agents/skills_index.json", "utf8"));
+  for (const skill of index) if (skill.listed && !skill.safety) errors.push(`${skill.slug} : affiché par défaut (listed) sans analyse par script`);
+}
 // The same for the agents section's own tables: guides, kits, the cards' sentences and the AI stacks (26/11/2026).
 if (!arg) for (const file of ["skill-guides", "skill-kits", "card-lines", "ai-stacks"]) {
   for (const [trail, text] of frStrings(JSON.parse(fs.readFileSync(`research/agents/${file}.json`, "utf8")), file)) if (/(?<![-\w])(vous|votre|vos)(?![-\w])/i.test(text)) errors.push(`${trail} : vouvoiement (« tu », « ton », « tes » attendus)`);

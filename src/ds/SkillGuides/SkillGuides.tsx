@@ -410,7 +410,7 @@ export function SkillsHubView({ lang, categories, link, onSearch, command, share
   );
 }
 
-export type ListSkill = { slug: string; name: string; display_name?: Pair; publisher: string; category: string | null; summary: Pair; agents: string[]; everyone?: boolean; safety?: SafetyLevel; for?: Pair; recommended?: boolean; checked_on?: string; installless?: boolean; works_with?: string[] };
+export type ListSkill = { slug: string; name: string; display_name?: Pair; publisher: string; category: string | null; summary: Pair; agents: string[]; everyone?: boolean; listed?: boolean; safety?: SafetyLevel; for?: Pair; recommended?: boolean; checked_on?: string; installless?: boolean; works_with?: string[] };
 export type ListCategory = { id: string; title: Pair; skills: string[]; legacy: string[] };
 
 const worksWith = (skill: ListSkill) => {
@@ -446,7 +446,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
     if (cat && !(cat.skills.includes(skill.slug) || (skill.category !== null && cat.legacy.includes(skill.category)))) return false;
     if (works && !worksWith(skill).has(works)) return false;
     if (level && skill.safety !== level) return false;
-    if (!withDev && skill.everyone === false) return false;
+    if (!withDev && skill.listed === false) return false;
     return true;
   }).sort((a, b) => sort === "recent" ? (b.checked_on ?? "").localeCompare(a.checked_on ?? "") : Number(!!b.recommended) - Number(!!a.recommended) || (rank[b.safety ?? ""] ?? 0) - (rank[a.safety ?? ""] ?? 0));
   const radio = (key: string, value: string, label: string, current: string) => (
@@ -476,7 +476,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
                 <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Niveau", "Level")}</legend>
                   {radio("niveau", "", t("Tous", "All"), level)}{(["safe", "review", "careful"] as const).map((id) => <span key={id}>{radio("niveau", id, say(lang, SAFETY_WORDS[id].label), level)}</span>)}</fieldset>
                 <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Pour développeurs", "For developers")}</legend>
-                  <label className={styles.filterChoice}><input type="checkbox" checked={withDev} onChange={(event) => setParam("dev", event.target.checked ? "1" : "")} />{t("Montrer aussi les skills qui demandent un outil de code", "Also show the skills that need a coding tool")}</label></fieldset>
+                  <label className={styles.filterChoice}><input type="checkbox" checked={withDev} onChange={(event) => setParam("dev", event.target.checked ? "1" : "")} />{t("Montrer aussi les skills qui demandent un outil de code, et ceux pas encore analysés", "Also show the skills that need a coding tool, and those not analysed yet")}</label></fieldset>
                 <TextButton tone="quiet" onClick={clear}>{t("Effacer les filtres", "Clear filters")}</TextButton>
               </div>
             </aside>
