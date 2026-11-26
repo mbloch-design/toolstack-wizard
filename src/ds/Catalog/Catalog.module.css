@@ -932,3 +932,14 @@
   min-height: var(--tt-caption-reason);
 }
 
+
+/* A section's title and its one sentence form one group: 8 between them, the section's 24 before the list. */
+.sectionIntro {
+  display: grid;
+  gap: var(--tt-space-2);
+}
+
+.sectionLead {
+  composes: text from "../atoms.module.css";
+  margin: 0;
+}

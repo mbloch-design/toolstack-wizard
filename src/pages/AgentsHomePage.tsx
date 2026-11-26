@@ -15,15 +15,15 @@ import { CatalogSection, CatalogTitle } from "@/ds/Catalog/Catalog";
 import { MediaCards } from "@/ds/MediaCard/MediaCard";
 import { ToolRow, ToolRows } from "@/ds/ToolSheet/ToolSheet";
 import { TextButton, linkClass } from "@/ds/Button/Button";
-import { AgentRowNote } from "@/ds/AgentHub/AgentHub";
+import PinToolButton from "@/components/PinToolButton";
 import { ClientMark } from "@/ds/AgentSheet/AgentSheet";
 import { AgentStacks, AgentsFaq, AgentsTrust, type AiStack, type GuideLink } from "@/ds/SkillGuides/SkillGuides";
 import { atoms } from "@/ds/atoms";
 import { BarChart3, ClipboardCheck, FileText, Megaphone, Plug } from "@/lib/icons";
 import { applyAgentsSeo, cleanupSeo } from "@/lib/seo";
 import { AGENTS_JSONLD_ID, agentsIndexSeo, agentsTrail } from "@/lib/agentsSeo";
-import { serverFoot, type HubAssistant } from "@/lib/agentReport";
-import { cardLine, say, serverName, skillFoot, skillTitle, type Lang, type McpCard, type SkillCard, type SkillSheet } from "@/lib/agents";
+import type { HubAssistant } from "@/lib/agentReport";
+import { cardLine, say, serverName, skillTitle, type Lang, type McpCard, type SkillCard, type SkillSheet } from "@/lib/agents";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import mcpIndex from "@/data/agents/mcp_index.json";
@@ -36,7 +36,10 @@ import aiStacks from "@/data/agents/ai_stacks.json";
  * list of compact rows. MCP servers and skills are never in one list: a task with both has two sub-lists. The end of the page
  * is the plan examples, the one-minute FAQ and the trust band. Every component is the catalogue's own.
  */
-const SERVERS = mcpIndex as unknown as McpCard[];
+// The most useful for a freelance first, then the rest; not alphabetical, which is a directory's order.
+const MCP_FIRST = ["notion-mcp", "google-drive-mcp", "stripe-mcp", "slack-mcp", "canva-mcp", "hubspot-mcp", "google-analytics-mcp", "airtable-mcp", "calendly-mcp", "figma-mcp"];
+const rank = (slug: string) => { const i = MCP_FIRST.indexOf(slug); return i === -1 ? MCP_FIRST.length : i; };
+const SERVERS = [...(mcpIndex as unknown as McpCard[])].sort((a, b) => rank(a.slug) - rank(b.slug));
 const SKILLS = skillsIndex as unknown as SkillCard[];
 type Task = { id: string; title: { fr: string; en: string }; skills: string[]; legacy: string[]; mcp: string[] };
 const TASKS = (guides.categories as unknown as Task[]);
@@ -70,19 +73,18 @@ const AgentsHomePage = () => {
 
   const serverRow = (card: McpCard) => {
     const tool = toolOf(card.host_tool);
-    const status = serverFoot(card, assistant, lang)[0].kind as "one_click" | "configure" | "elsewhere";
-    const gravest = (["pay", "delete", "send", "write", "read"] as const).find((kind) => card.kinds.includes(kind));
     return (
       <ToolRow key={card.slug} logo={tool ? <Logo tool={tool} size={40} /> : <Plug />}
         name={serverName(card, toolName(card.host_tool), SERVERS.some((other) => other.host_tool === card.host_tool && other.slug !== card.slug), lang)}
-        note={<AgentRowNote lang={lang} status={status} assistant={assistantName} summary={card.card ? say(lang, card.card) : cardLine(say(lang, card.summary))} {...(gravest ? { gravest } : {})} />}
-        renderMain={(className, content) => link(`/mcp/${card.slug}`, className, content)} />
+        note={card.card ? say(lang, card.card) : cardLine(say(lang, card.summary))}
+        renderMain={(className, content) => link(`/mcp/${card.slug}`, className, content)}
+        action={<PinToolButton slug={card.host_tool} label={toolName(card.host_tool)} t={t} compact inline labelMode="icon" />} />
     );
   };
   const skillRow = (skill: SkillCard) => {
     const tool = toolOf(skill.host_tool);
     return <ToolRow key={skill.slug} logo={tool ? <Logo tool={tool} size={40} /> : <Plug />} name={skillTitle(skill, lang)}
-      note={<AgentRowNote lang={lang} summary={cardLine(say(lang, skill.summary))} meta={skillFoot(skill, lang)[0]} />}
+      note={cardLine(say(lang, skill.summary))}
       renderMain={(className, content) => link(`/skills/${skill.slug}`, className, content)} />;
   };
 
@@ -159,15 +161,16 @@ const AgentsHomePage = () => {
         )}
 
         {(all || filter === "mcp") && (
-          <CatalogSection id="agents-mcp-title" title={t("Serveurs MCP", "MCP servers")} count={SERVERS.length} action={all ? seeAll("mcp") : undefined}>
-            <p className={atoms.text}>{t("Un serveur MCP branche votre IA à un outil ; un skill lui apprend une tâche. Ce que l'IA peut faire pour un freelance, avec ses outils.", "An MCP server plugs your AI into a tool; a skill teaches it a task. What AI can do for a freelancer, with their tools.")}</p>
+          <CatalogSection id="agents-mcp-title" title={t("Serveurs MCP", "MCP servers")} count={SERVERS.length} action={all ? seeAll("mcp") : undefined}
+            lead={t("Votre IA lit vos pages Notion ou vos paiements Stripe, avec les droits que vous lui donnez.", "Your AI reads your Notion pages or your Stripe payments, with the rights you give it.")}>
             <ToolRows>{(all ? SERVERS.slice(0, SECTION_ROWS) : SERVERS).map(serverRow)}</ToolRows>
           </CatalogSection>
         )}
 
         {(all || filter === "skills") && (
-          <CatalogSection id="agents-skills-title" title="Skills" count={SKILLS.length} action={all ? seeAll("skills") : undefined}>
-            <ToolRows>{(all ? SKILLS.filter((skill) => skill.recommended).slice(0, SECTION_ROWS) : SKILLS).map(skillRow)}</ToolRows>
+          <CatalogSection id="agents-skills-title" title="Skills" count={SKILLS.length} action={all ? seeAll("skills") : undefined}
+            lead={t("Votre IA livre un vrai fichier Word, Excel ou PowerPoint, à votre manière.", "Your AI hands you a real Word, Excel or PowerPoint file, your way.")}>
+            <ToolRows>{(all ? SKILLS.filter((skill) => skill.recommended).slice(0, SECTION_ROWS) : [...SKILLS].sort((a, b) => Number(!!b.recommended) - Number(!!a.recommended))).map(skillRow)}</ToolRows>
           </CatalogSection>
         )}
 

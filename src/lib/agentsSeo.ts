@@ -44,8 +44,8 @@ const INDEX_TITLES: Record<AgentsView, (n: number) => Pair> = {
 };
 const INDEX_DESCRIPTIONS: Record<AgentsView, (n: number) => Pair> = {
   all: () => ({
-    fr: "Un serveur MCP branche votre IA à un outil ; un skill lui apprend une tâche. Serveurs MCP et skills officiels, analysés avant d'être recommandés, pour gagner du temps en freelance.",
-    en: "An MCP server plugs your AI into a tool; a skill teaches it a task. Official MCP servers and skills, analysed before they are recommended, to save time as a freelancer.",
+    fr: "Ce que l'IA peut faire pour un freelance, avec ses outils : serveurs MCP pour brancher vos outils, skills pour lui apprendre vos tâches, lus avant d'être recommandés.",
+    en: "What AI can do for a freelancer, with their tools: MCP servers to plug in your tools, skills to teach it your tasks, read before they are recommended.",
   }),
   mcp: (n) => ({
     fr: `${n} serveurs MCP officiels comparés : lecture, écriture, suppression, paiement, forfait requis et assistants compatibles, vérifiés chez l'éditeur.`,

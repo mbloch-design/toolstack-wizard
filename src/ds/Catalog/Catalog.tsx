@@ -97,14 +97,19 @@ export function FilterBar({ stuck, rail, railRef, railLabel, tail, prevLabel, ne
 }
 
 /** A section of the catalogue page: its title (a figure beside it, a link to see all), then its content. */
-export function CatalogSection({ id, title, count, action, children, as = "h2" }: { id: string; title: ReactNode; count?: number; action?: ReactNode; children: ReactNode; as?: "h2" | "h3" }) {
+export function CatalogSection({ id, title, count, action, lead, children, as = "h2" }: { id: string; title: ReactNode; count?: number; action?: ReactNode;
+  /** One sentence under the title (8 below it, 24 above the list). */
+  lead?: ReactNode; children: ReactNode; as?: "h2" | "h3" }) {
   const Heading = as;
   return (
     <section className={styles.section} aria-labelledby={id}>
-      <header className={styles.sectionHead}>
-        <Heading id={id} className={styles.sectionTitle} data-count={count !== undefined ? count : undefined}>{title}</Heading>
-        {action}
-      </header>
+      <div className={styles.sectionIntro}>
+        <header className={styles.sectionHead}>
+          <Heading id={id} className={styles.sectionTitle} data-count={count !== undefined ? count : undefined}>{title}</Heading>
+          {action}
+        </header>
+        {lead && <p className={styles.sectionLead}>{lead}</p>}
+      </div>
       {children}
     </section>
   );
