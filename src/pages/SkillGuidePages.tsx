@@ -41,7 +41,7 @@ function useGuideSeo(seo: AgentsSeo | undefined, id: string, lang: Lang) {
 function useGuide() {
   const { lang: rawLang, prefix, t } = useLang();
   const lang: Lang = rawLang === "en" ? "en" : "fr";
-  const link: GuideLink = (to, className, content) => <Link to={`${prefix}${to}`} className={className}>{content}</Link>;
+  const link: GuideLink = (to, className, content, attrs) => <Link to={`${prefix}${to}`} className={className} {...attrs}>{content}</Link>;
   const trail = (steps: { label: string; path?: string }[]) => steps.map((step) => ({ label: step.label, ...(step.path ? { href: `${prefix}${step.path}` } : {}) }));
   return { lang, prefix, t, link, trail };
 }
@@ -57,7 +57,7 @@ export const SkillsHubPage = () => {
   return (
     <Page>
       <Breadcrumb includeSchema={false} items={trail(agentsTrail(lang, "skills"))} />
-      <SkillsHubView lang={lang} total={INDEX.length} recommended={INDEX.filter((skill) => skill.recommended)}
+      <SkillsHubView lang={lang} total={INDEX.length} analysed={INDEX.filter((skill) => skill.safety).length}
         categories={categories} link={link} onSearch={(q) => navigate(`${prefix}/skills/all${q ? `?q=${encodeURIComponent(q)}` : ""}`)}
         command="npx skills add anthropics/skills --skill docx -a claude-code" shareHref={`/contact?subject=${encodeURIComponent("Proposer un skill")}`} />
     </Page>

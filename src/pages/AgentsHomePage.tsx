@@ -62,7 +62,7 @@ const AgentsHomePage = () => {
     return () => cleanupSeo([AGENTS_JSONLD_ID]);
   }, [seo.url, lang]); // eslint-disable-line react-hooks/exhaustive-deps
   const trail = agentsTrail(lang, "all").map((step) => ({ label: step.label, ...(step.path ? { href: `${prefix}${step.path}` } : {}) }));
-  const link: GuideLink = (to, className, content) => <Link to={`${prefix}${to}`} className={className}>{content}</Link>;
+  const link: GuideLink = (to, className, content, attrs) => <Link to={`${prefix}${to}`} className={className} {...attrs}>{content}</Link>;
 
   const toolOf = (slug: string) => tools.find((tool) => (tool.slug || tool.id) === slug);
   const toolName = (slug: string) => toolOf(slug)?.name ?? SERVERS.find((card) => card.host_tool === slug)?.publisher ?? slug;
