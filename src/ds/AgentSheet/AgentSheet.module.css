@@ -922,6 +922,33 @@
   }
 }
 
+/* The security level in words: a soft colour of its own, never grey (green, amber, muted red). */
+.safety {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+  padding: 0 var(--tt-space-3);
+  border-radius: var(--tt-r-pill, 999px);
+  font-size: var(--tt-count-small);
+  font-weight: var(--tt-w-em);
+  white-space: nowrap;
+}
+
+.safety[data-level="safe"] {
+  background: color-mix(in oklch, var(--tt-live) 14%, var(--tt-bg));
+  color: var(--tt-gain-ink);
+}
+
+.safety[data-level="review"] {
+  background: color-mix(in oklch, var(--tt-area-amber) 20%, var(--tt-bg));
+  color: var(--tt-review-ink);
+}
+
+.safety[data-level="careful"] {
+  background: color-mix(in oklch, var(--tt-risk) 12%, var(--tt-bg));
+  color: var(--tt-risk-ink);
+}
+
 /* ToolTrim's note, near the title: the letter, the score out of 100, the date. */
 .grade {
   composes: note from "../atoms.module.css";
@@ -1526,63 +1553,70 @@
 
 
 
-.faq {
+.compare {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: var(--tt-gap-group);
-  margin: 0;
-  padding: 0;
-  list-style: none;
 }
 
-/* One column: the pictogram on the left, the question, the answer and the links on the right. */
-.faqItem {
+.compareColumn {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  align-items: start;
-  gap: var(--tt-space-2) var(--tt-space-5);
-  padding: var(--tt-space-6);
-  border-radius: var(--tt-r-tile);
-  background: var(--tt-tile);
+  align-content: start;
+  gap: var(--tt-space-4);
+  min-width: 0;
+  padding-top: var(--tt-space-5);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
 }
 
-.faqItem > :first-child {
-  grid-row: 1 / span 3;
-}
-
-.faqQuestion {
+.compareColumn p {
   margin: 0;
-  color: var(--tt-ink);
+}
+
+.compareHead {
+  display: flex;
+  gap: var(--tt-space-4);
+  align-items: center;
+}
+
+.compareMark {
+  flex: none;
+}
+
+.compareTitles {
+  display: grid;
+}
+
+.compareTitle {
+  composes: adviceTitle;
   font: var(--tt-card-name-font);
   font-weight: var(--tt-w-em);
   letter-spacing: var(--tt-card-name-tracking);
-  text-wrap: balance;
 }
 
-.faqItem p {
-  margin: 0;
+.compareKey {
+  color: var(--tt-ink);
+  font-weight: var(--tt-w-em);
 }
 
-.faqLinks {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--tt-space-1) var(--tt-space-6);
+.compareFoot {
+  margin: var(--tt-space-6) 0 0;
 }
 
-/* Three columns only when the page is wide: the card then stacks its pictogram, question, answer and links. */
-@media (width >= 1200px) {
-  .faq {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+/* Two columns side by side from a tablet's width, a vertical hairline between. */
+@media (width >= 768px) {
+  .compare {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0;
   }
 
-  .faqItem {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: auto auto 1fr auto;
-    gap: var(--tt-space-3);
+  .compareColumn {
+    padding-right: var(--tt-space-8);
   }
 
-  .faqItem > :first-child {
-    grid-row: auto;
+  .compareColumn + .compareColumn {
+    padding-right: 0;
+    padding-left: var(--tt-space-8);
+    border-left: var(--tt-hairline-w) solid var(--tt-line);
   }
 }
 
@@ -1646,51 +1680,132 @@
 }
 
 .stackCard {
+  position: relative;
   display: grid;
-  grid-template-rows: auto auto 1fr;
+  grid-template-rows: auto auto 1fr auto;
   gap: var(--tt-space-4);
-  align-content: start;
   padding: var(--tt-space-6);
   border-radius: var(--tt-r-tile);
   background: var(--tt-tile);
+  cursor: pointer;
+  transition: box-shadow 400ms var(--tt-spring-card);
+}
+
+.stackCard:hover {
+  box-shadow: var(--tt-row-lift);
+}
+
+.stackCard:has(.stackLink:focus-visible) {
+  outline: var(--tt-focus-ring);
+  outline-offset: var(--tt-focus-offset);
 }
 
 .stackMarks {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--tt-space-3);
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 120px);
+  gap: var(--tt-space-4);
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
+/* An element is its own link, above the card's. */
 .stackMarkLink {
-  display: block;
+  position: relative;
+  z-index: 1;
+  display: grid;
+  justify-items: start;
+  gap: var(--tt-space-1);
   color: inherit;
   text-decoration: none;
 }
 
 .stackMark {
-  position: relative;
   display: grid;
   place-items: center;
-  min-width: 44px;
-  min-height: 48px;
+  min-width: 40px;
+  min-height: 40px;
+  margin-bottom: var(--tt-space-1);
 }
 
-.kindBadge {
+.stackKind {
   composes: note from "../atoms.module.css";
-  padding: 0 var(--tt-space-2);
-  border-radius: var(--tt-r-pill, 999px);
-  background: var(--tt-bg);
-  font-weight: var(--tt-w-em);
-  white-space: nowrap;
+  font-size: var(--tt-count-small);
 }
 
-.stackMark .kindBadge {
+.stackName {
+  color: var(--tt-ink);
+  font-size: var(--tt-count-small);
+  font-weight: var(--tt-w-em);
+  overflow-wrap: break-word;
+}
+
+/* Every card has the same structure; the trap wraps, it is never cut. */
+.stackText {
+  display: grid;
+  gap: var(--tt-space-2);
+  align-content: start;
+}
+
+.stackText p,
+.stackMore {
+  margin: 0;
+}
+
+.stackLink {
+  composes: focus from "../atoms.module.css";
+}
+
+.stackLink::after {
+  content: "";
   position: absolute;
-  right: calc(-1 * var(--tt-space-3));
-  bottom: calc(-1 * var(--tt-space-2));
+  inset: 0;
+  border-radius: var(--tt-r-tile);
+}
+
+.stackLink:focus-visible {
+  outline: none;
+}
+
+/* The page's press-scale would shrink the stretched ::after to the link. */
+.stackLink:active {
+  animation: none;
+}
+
+.stackItems {
+  display: grid;
+  gap: var(--tt-gap-group);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stackItem {
+  display: flex;
+  gap: var(--tt-space-5);
+  align-items: flex-start;
+}
+
+.stackItemMark {
+  flex: none;
+}
+
+.stackItemText {
+  display: grid;
+  gap: var(--tt-space-1);
+  min-width: 0;
+}
+
+.stackItemText p {
+  margin: 0;
+}
+
+.stackItemName {
+  color: var(--tt-ink);
+  font: var(--tt-card-name-font);
+  font-weight: var(--tt-w-em);
+  letter-spacing: var(--tt-card-name-tracking);
 }
 
 .agentCardNameRow {
@@ -1700,13 +1815,18 @@
   min-width: 0;
 }
 
-@media (width >= 900px) {
+@media (width >= 1200px) {
   .stackCards {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   /* Three cards on a row: the title zone is two lines tall, so the marks start at the same height. */
   .stackCard .adviceTitle {
+    min-height: 2lh;
+  }
+
+  /* A short name can take two lines: the zone keeps two, so the traps start at the same height. */
+  .stackName {
     min-height: 2lh;
   }
 }

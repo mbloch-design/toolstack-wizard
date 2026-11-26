@@ -14,24 +14,23 @@ import Tabs from "@/ds/Tabs/Tabs";
 import { CatalogSection, CatalogTitle } from "@/ds/Catalog/Catalog";
 import { MediaCards } from "@/ds/MediaCard/MediaCard";
 import { ToolRow, ToolRows } from "@/ds/ToolSheet/ToolSheet";
-import Button, { TextButton } from "@/ds/Button/Button";
+import Button, { LinkArrow, TextButton, linkClass } from "@/ds/Button/Button";
 import PinToolButton from "@/components/PinToolButton";
 import { ClientMark } from "@/ds/AgentSheet/AgentSheet";
 import type { ClientId } from "@/lib/agentClients";
-import { AgentCards, AgentMore, AgentStacks, AgentsFaq, AgentsTrust, SkillMark, type AgentCardData, type AiStack, type GuideLink } from "@/ds/SkillGuides/SkillGuides";
+import { AgentCards, AgentMore, AgentStacks, AgentsCompare, AgentsTrust, SkillMark, type AgentCardData, type AiStack, type GuideLink } from "@/ds/SkillGuides/SkillGuides";
 import { atoms } from "@/ds/atoms";
 import { BarChart3, ClipboardCheck, Cloud, Eye, FileText, Globe, Laptop2, Lock, Megaphone, Palette, Pencil, Plug, Receipt, UserRound, Workflow } from "@/lib/icons";
 import { applyAgentsSeo, cleanupSeo } from "@/lib/seo";
 import { AGENTS_JSONLD_ID, agentsIndexSeo, agentsTrail } from "@/lib/agentsSeo";
-import { agentsFaq } from "@/lib/agentsFaq";
+import { agentsCompare, agentsIntros } from "@/lib/agentsFaq";
 import type { HubAssistant } from "@/lib/agentReport";
 import { cardLine, say, serverName, skillTitle, type Lang, type McpCard, type SkillCard, type SkillSheet } from "@/lib/agents";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import mcpIndex from "@/data/agents/mcp_index.json";
-import cardLines from "@/data/agents/card_lines.json";
 import skillsIndex from "@/data/agents/skills_index.json";
-import aiStacks from "@/data/agents/ai_stacks.json";
+import { buildStacks, skillIcon, skillPalette, cardLineOf } from "@/pages/agentStacks";
 
 /*
  * « Outils pour l'IA » (/agents) on the hubs' template, like /tools (R4, 26/11/2026): the title alone, the filter chips and
@@ -99,9 +98,6 @@ const AgentsHomePage = () => {
     return <ToolMediaCard key={slug} priority noReveal lang={lang} tool={tool} dataTool={card.host_tool} category="MCP" reason={card.card ? say(lang, card.card) : cardLine(say(lang, card.summary))}
       renderLink={(className, content) => link(`/mcp/${card.slug}`, className, content)} />;
   };
-  const skillIcon = (skill: SkillCard): ReactNode => ({ docx: <FileText />, xlsx: <BarChart3 />, pptx: <Megaphone />, "notion-skills": <ClipboardCheck /> } as Record<string, ReactNode>)[skill.slug]
-    ?? ({ finance: <Receipt />, "nocode-web": <Globe />, "design-tools": <Palette />, automation: <Workflow />, analytics: <BarChart3 />, documents: <FileText />, organization: <ClipboardCheck /> } as Record<string, ReactNode>)[skill.category ?? ""] ?? <FileText />;
-  const skillPalette = (skill: SkillCard) => (["sky", "mint", "butter", "coral"] as const)[skill.slug.length % 4];
   // The cards: who publishes it, what it is in up to three lines, then short facts from our own sheets (a missing one is left out).
   const mcpCard = (card: McpCard): AgentCardData => {
     const tool = toolOf(card.host_tool);
@@ -129,7 +125,7 @@ const AgentsHomePage = () => {
       foot: [{ label: label ? `Skill · ${label}` : "Skill" }, ...(works ? [{ label: works }] : [])], ...(skill.grade ? { grade: skill.grade } : {}) };
   };
   // The refined cards: one concrete sentence per server or skill, written from our sheets; the facts on one small line.
-  const lineOf = (kind: "mcp" | "skills", slug: string) => (cardLines as unknown as Record<string, Record<string, { fr: string; en: string }>>)[kind][slug]?.[lang === "en" ? "en" : "fr"];
+  const lineOf = (kind: "mcp" | "skills", slug: string) => cardLineOf(kind, slug, lang);
   const refinedMcp = (card: McpCard): AgentCardData => {
     const base = mcpCard(card);
     const auth = (card.auth ?? []).filter((a) => a !== "none");
@@ -156,19 +152,9 @@ const AgentsHomePage = () => {
     renderLink={(className, content) => link("/skills/docx", className, content)} /> : null;
   const featured = [featuredMcp("notion-mcp"), featuredSkill, featuredMcp("stripe-mcp")].filter(Boolean);
 
-  // « Stacks IA »: each element is a skill or a server of ours, its mark the tool's logo (a pictogram for a skill).
-  const stacks: AiStack[] = (aiStacks.stacks as unknown as { id: string; need: AiStack["need"]; setup?: AiStack["setup"]; cost?: AiStack["cost"]; pitfall: AiStack["pitfall"]; items: { type: "mcp" | "skill"; slug: string }[] }[]).map((stack) => ({
-    id: stack.id, need: stack.need, ...(stack.setup ? { setup: stack.setup } : {}), ...(stack.cost ? { cost: stack.cost } : {}), pitfall: stack.pitfall,
-    items: stack.items.map((item) => {
-      if (item.type === "mcp") {
-        const card = SERVERS.find((c) => c.slug === item.slug);
-        const tool = card && toolOf(card.host_tool);
-        return { type: "mcp" as const, name: card ? toolName(card.host_tool) : item.slug, to: `/mcp/${item.slug}`, mark: tool ? <Logo tool={tool} size={40} fallback={<Plug />} /> : <Plug /> };
-      }
-      const skill = SKILLS.find((s) => s.slug === item.slug);
-      return { type: "skill" as const, name: skill ? skillTitle(skill, lang) : item.slug, to: `/skills/${item.slug}`, mark: <SkillMark square icon={skill ? skillIcon(skill) : <FileText />} palette={skill ? skillPalette(skill) : "sky"} /> };
-    }),
-  }));
+  const intros = agentsIntros(lang);
+  const notion = toolOf("notion");
+  const stacks: AiStack[] = buildStacks(lang, SERVERS, SKILLS, toolOf, toolName);
   // A skill belongs to a task by name, or by its old category only when it is one of ours for freelancers (a full sheet).
   const inTask = (task: Task, skill: SkillCard) => task.skills.includes(skill.slug) || (!!skill.recommended && skill.category !== null && task.legacy.includes(skill.category));
   const taskSections = TASKS.map((task) => ({ task, mcp: task.mcp.map((slug) => SERVERS.find((card) => card.slug === slug)).filter((card): card is McpCard => !!card), skills: SKILLS.filter((skill) => inTask(task, skill)) }))
@@ -215,7 +201,7 @@ const AgentsHomePage = () => {
 
         {(all || filter === "mcp") && (
           <CatalogSection id="agents-mcp-title" title={t("Serveurs MCP", "MCP servers")} count={SERVERS.length} action={all ? seeAll("mcp") : undefined}
-            lead={t("Votre IA lit vos pages Notion ou vos paiements Stripe, avec les droits que vous lui donnez.", "Your AI reads your Notion pages or your Stripe payments, with the rights you give it.")}>
+            lead={intros.mcp}>
             <AgentCards lang={lang} cards={(all ? SERVERS.slice(0, 6) : SERVERS).map(refinedMcp)} link={link} variant="refined" />
             {all && <AgentMore><Button variant="secondary" onClick={() => setFilter("mcp")}>{t("Voir plus de serveurs MCP →", "See more MCP servers →")}</Button></AgentMore>}
           </CatalogSection>
@@ -223,9 +209,9 @@ const AgentsHomePage = () => {
 
         {(all || filter === "skills") && (
           <CatalogSection id="agents-skills-title" title="Skills" count={SKILLS.length} action={all ? seeAll("skills") : undefined}
-            lead={t("Un skill apprend à votre IA une façon de faire : un document, un paiement, une mise en ligne.", "A skill teaches your AI a way of doing things: a document, a payment, a release.")}>
+            lead={intros.skills}>
             <AgentCards lang={lang} cards={(all ? homeSkills : [...SKILLS].sort((a, b) => Number(!!b.recommended) - Number(!!a.recommended))).map(refinedSkill)} link={link} variant="refined" />
-            {all && <AgentMore><Button variant="secondary" onClick={() => setFilter("skills")}>{t("Voir plus de skills →", "See more skills →")}</Button></AgentMore>}
+            {all && <AgentMore><Button variant="secondary" onClick={() => setFilter("skills")}>{t("Voir plus de skills →", "See more skills →")}</Button>{link("/skills/start", linkClass(), <>{t("Votre premier skill en 2 minutes", "Your first skill in 2 minutes")}<LinkArrow shown /></>)}</AgentMore>}
           </CatalogSection>
         )}
 
@@ -238,8 +224,9 @@ const AgentsHomePage = () => {
 
         {all && (
           <>
-            <CatalogSection id="agents-faq-title" title={t("Comprendre en 1 minute", "Understand in 1 minute")}>
-              <AgentsFaq items={agentsFaq(lang)} link={link} />
+            <CatalogSection id="agents-compare-title" title={t("Serveur MCP ou skill ?", "MCP server or skill?")}>
+              <AgentsCompare lang={lang} columns={agentsCompare(lang)} link={link}
+                marks={{ mcp: notion ? <Logo tool={notion} size={32} fallback={<Plug />} /> : <Plug />, skill: <SkillMark square size={32} icon={<FileText />} palette="sky" /> }} />
             </CatalogSection>
             <AgentsTrust lang={lang} link={link} checkedOn={checkedOn} />
           </>

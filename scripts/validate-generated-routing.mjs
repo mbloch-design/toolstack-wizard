@@ -48,14 +48,15 @@ for (const lang of ['fr', 'en']) {
     const accountLang = accountRouteLanguages.get(route);
     const expectedStatus = accountLang && accountLang !== lang ? 404 : 200;
     let pathname = route.startsWith('/') ? route : `/${lang}/${route}`;
-    const slug = pathname.includes('/category/') ? 'gestion-projet'
+    const slug = pathname.includes('/agents/stacks/') ? 'proposer-facturer'
+      : pathname.includes('/category/') ? 'gestion-projet'
       : pathname.includes('/stacks/') ? fs.readdirSync(path.join(dist, lang, 'stacks'))[0]
       : /\/(guide|blog|article|story)\//.test(pathname) ? 'stack-redactrice-freelance'
       // Agents section (S1): a server sheet and a skill sheet that exist.
       : pathname.includes('/mcp/') ? 'notion-mcp'
       : pathname.includes('/skills/') ? 'notion-skills' : 'notion';
     // R4 (26/11/2026): the skills' guides take an id (a need, a kit, a vendor), not a slug.
-    const guideId = pathname.includes('/skills/needs/') ? 'documents' : pathname.includes('/skills/kits/') ? 'graphiste' : 'webflow';
+    const guideId = pathname.includes('/agents/stacks/') ? 'proposer-facturer' : pathname.includes('/skills/needs/') ? 'documents' : pathname.includes('/skills/kits/') ? 'graphiste' : 'webflow';
     pathname = pathname.replace(':id', guideId).replace(':slugPair', 'notion-vs-coda').replace(':slug', slug).replace(/\/\*$/, '').replace(':lang', lang);
     let current = pathname;
     const chain = [];

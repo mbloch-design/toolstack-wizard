@@ -32,6 +32,7 @@
   --tt-brand: #1E52F1;
   --tt-live: #22B35E;      /* gain, actif */
   --tt-overlap: #E8590C;   /* doublon, à couper */
+  --tt-risk: #C23B2E;      /* prudence : un appel internet, une licence floue (R4, 26/11/2026) */
   --tt-area-violet: #6250D6;
   --tt-area-amber: #EDA100;
 
@@ -118,6 +119,8 @@
   --tt-amount-font: var(--tt-w-amount) 1.0625rem/1 var(--tt-display); --tt-amount-tracking: -.012em;
   --tt-unit-font: var(--tt-w-note) .875rem/1 var(--tt-read);  --tt-unit-tracking: -.004em;
   --tt-gain-ink: color-mix(in oklch, var(--tt-live) 72%, var(--tt-ink));
+  --tt-review-ink: color-mix(in oklch, var(--tt-area-amber) 40%, var(--tt-ink));
+  --tt-risk-ink: color-mix(in oklch, var(--tt-risk) 82%, var(--tt-ink));
   /* Surfaces */
   --tt-tile-pad: 28px;
   --tt-row-pad: 12px 18px 12px 12px;
@@ -153,6 +156,7 @@
     --tt-brand: oklch(0.52 0.27 264);
     --tt-live: oklch(0.675 0.204 151.5);
     --tt-overlap: oklch(0.644 0.23 41.7);
+    --tt-risk: oklch(0.55 0.19 27);
     --tt-area-violet: oklch(0.52 0.24 285);
     --tt-area-amber: oklch(0.78 0.19 75);
     --tt-glow-1: oklch(0.86 0.17 205);

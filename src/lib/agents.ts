@@ -363,3 +363,22 @@ export const CONSEQUENCE: Record<AgentCapabilityKind, readonly [string, string]>
 };
 /** Gravest first: what the list and the risk chapter show first. */
 export const CONSEQUENCE_ORDER: AgentCapabilityKind[] = ["delete", "pay", "send", "write", "read"];
+
+
+/**
+ * The security level of a skill, in words (R4, 26/11/2026), read from ToolTrim's script analysis, no other criterion:
+ * « careful » when an internet call is found or the licence does not allow redistribution; « review » when it runs scripts
+ * or installs packages on your computer; « safe » when it does neither. A skill we have not analysed has no level.
+ */
+export type SafetyLevel = "safe" | "review" | "careful";
+export function safetyLevel(analysis?: Pick<NonNullable<SkillSheet["analysis"]>, "scripts" | "packages" | "network" | "license">): SafetyLevel | undefined {
+  if (!analysis) return undefined;
+  if (analysis.network.length > 0 || !analysis.license.redistribute) return "careful";
+  if (analysis.scripts.length > 0 || analysis.packages.length > 0) return "review";
+  return "safe";
+}
+export const SAFETY_WORDS: Record<SafetyLevel, { label: Pair; sentence: Pair }> = {
+  safe: { label: { fr: "Sûr", en: "Safe" }, sentence: { fr: "Sûr : il ne lance aucun script et n'appelle pas internet.", en: "Safe: it runs no script and makes no internet call." } },
+  review: { label: { fr: "À relire", en: "Review" }, sentence: { fr: "À relire : il fait tourner des scripts sur votre ordinateur. Relisez le résultat.", en: "Review: it runs scripts on your computer. Reread the result." } },
+  careful: { label: { fr: "Prudence", en: "Careful" }, sentence: { fr: "Prudence : il appelle internet, ou sa licence ou son origine n'est pas claire. Vérifiez avant de l'utiliser.", en: "Careful: it calls the internet, or its licence or origin is unclear. Check before using it." } },
+};

@@ -32,6 +32,7 @@ import CartPage from "@/pages/CartPage";
 import AgentsIndexPage from "@/pages/AgentsIndexPage";
 import AgentSheetPage from "@/pages/AgentSheetPage";
 import AgentsHubPage from "@/pages/AgentsHomePage";
+import AgentStackPage from "@/pages/AgentStackPage";
 import { SkillKitPage, SkillNeedPage, SkillVendorPage, SkillsEntryPage, SkillsHubPage, SkillsListPage } from "@/pages/SkillGuidePages";
 import SubmitToolPage from "@/pages/SubmitToolPage";
 import ExplorerPage from "@/pages/ExplorerPage";
@@ -666,6 +667,7 @@ export async function renderAgentsPage(path: string): Promise<string> {
             <ErrorBoundary><Suspense fallback={null}>
               <Routes><Route path="/:lang" element={<LangLayout />}>
                 <Route path="agents" element={<AgentsHubPage />} />
+                <Route path="agents/stacks/:id" element={<AgentStackPage />} />
                 <Route path="mcp" element={<AgentsIndexPage view="mcp" />} />
                 <Route path="mcp/:slug" element={<AgentSheetPage kind="mcp" />} />
                 <Route path="skills" element={<SkillsHubPage />} />

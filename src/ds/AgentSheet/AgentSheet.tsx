@@ -2,8 +2,8 @@ import { useEffect, useId, useRef, useState, type CSSProperties, type ReactNode 
 import { Check, CheckCircle2, ChevronDown, Code2, Copy, CreditCard, ExternalLink, Eye, FileText, Flag, Gauge, ListChecks, LogOut, Mail, Pencil, Plug, Settings2, ShieldCheck, Trash2, UserRound, X, ArrowUpRight, Handshake, ListChecks as Checklist, Receipt, Megaphone, MessageSquare, Link2, Wallet, Tag, Database, PenLine, MessageCircle, Clock, Shield, PenTool, RefreshCw, Palette, SlidersHorizontal, WandSparkles, Boxes, Euro, Lock, ShieldAlert, Ban, MessagesSquare, BarChart3, ShoppingCart, Workflow, ClipboardCheck, Globe, Search, Share2, Clock3 } from "@/lib/icons";
 import { getToolLogoSources } from "@/lib/toolLogos";
 import {
-  CONSEQUENCE, clientName, forEveryone, isCopyRow, say, skillTitle, typo,
-  type InstallRow, type Lang, type McpAdvice, type McpSheet, type Pair, type SkillSheet,
+  CONSEQUENCE, SAFETY_WORDS, clientName, forEveryone, isCopyRow, say, skillTitle, typo,
+  type InstallRow, type Lang, type McpAdvice, type McpSheet, type Pair, type SafetyLevel, type SkillSheet,
 } from "@/lib/agents";
 import { CLIENTS, CLIENT_MARKS, clientLabel, clientsOf, cursorInstallLink, plugCard, vsCodeInstallLink, type ClientId, type CopyAction } from "@/lib/agentClients";
 import { hookSentence, sheetMarkdown, sourceLinks } from "@/lib/agentSheet";
@@ -305,6 +305,16 @@ function MenuEntry({ label, help, icon }: { label: string; help: string; icon: R
  * until loaded and steps through the logo sources on error, so a reader never sees an empty circle. No logo: a pictogram.
  */
 /** An assistant's or a client's mark, its logo once loaded (a pictogram otherwise); shared with the tool page's card. */
+/**
+ * @ds-pending 2026-11-26: shown to Michael in its three states before it replaces the grade letter everywhere (cards, hub, list, sheet, filter).
+ * The security level in words: a 14 px shield and the word, on a soft colour of its own (green, amber, muted red); its sentence in the tooltip and for screen readers. */
+export function SafetyBadge({ lang, level }: { lang: Lang; level: SafetyLevel }) {
+  const words = SAFETY_WORDS[level];
+  const Icon = level === "safe" ? ShieldCheck : level === "review" ? Shield : ShieldAlert;
+  const sentence = say(lang, words.sentence);
+  return <span className={styles.safety} data-level={level} title={sentence} role="img" aria-label={sentence}><Icon size={14} strokeWidth={1.5} aria-hidden="true" /><span aria-hidden="true">{say(lang, words.label)}</span></span>;
+}
+
 export function ClientMark({ client, size }: { client: ClientId; size: 14 | 16 | 20 }) {
   const mark = CLIENT_MARKS[client];
   const src = useMarkSource(mark);

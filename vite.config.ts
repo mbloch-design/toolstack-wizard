@@ -16,7 +16,7 @@ import { hasConfirmedFreeTier, hasGenuineFreeTier, isPriceUndisclosed, resolveMo
 import { formatToolPrice, nativePriceFromTool, usdFromEur } from "./src/lib/currencyRates";
 import { hasEditorialSubstance } from "./src/lib/editorialSubstance";
 import { fitBrandedTitle } from "./src/lib/seoTitle";
-import { AGENT_SHEET_JSONLD_ID, AGENTS_JSONLD_ID, agentsIndexSeo, serverSeo, skillGuideSeo, skillSeo, skillStartSeo, type AgentsSeo } from "./src/lib/agentsSeo";
+import { AGENT_SHEET_JSONLD_ID, AGENTS_JSONLD_ID, agentsIndexSeo, serverSeo, skillGuideSeo, skillSeo, skillStartSeo, stackSeo, type AgentsSeo } from "./src/lib/agentsSeo";
 import { comparisonJsonLdScript } from "./src/lib/comparisonSchema";
 import {
   appCategoryFor,
@@ -729,6 +729,7 @@ function sitemapPlugin(): Plugin {
           const guideDocs = JSON.parse(fs.readFileSync(path.resolve(__dirname, "src/data/agents/guides.json"), "utf-8"));
           for (const n of guideDocs.needs.filter((x: any) => x.status === "ready")) addPair(`${BASE}/fr/skills/needs/${n.id}`, `${BASE}/en/skills/needs/${n.id}`, "monthly", "0.6", indexDates.skills);
           for (const k of JSON.parse(fs.readFileSync(path.resolve(__dirname, "src/data/agents/kits.json"), "utf-8")).kits.filter((x: any) => x.status === "ready")) addPair(`${BASE}/fr/skills/kits/${k.id}`, `${BASE}/en/skills/kits/${k.id}`, "monthly", "0.7", indexDates.skills);
+          for (const s of JSON.parse(fs.readFileSync(path.resolve(__dirname, "src/data/agents/ai_stacks.json"), "utf-8")).stacks) addPair(`${BASE}/fr/agents/stacks/${s.id}`, `${BASE}/en/agents/stacks/${s.id}`, "monthly", "0.6", indexDates.skills);
           for (const v of guideDocs.vendors) addPair(`${BASE}/fr/skills/vendors/${v.id}`, `${BASE}/en/skills/vendors/${v.id}`, "monthly", "0.6", indexDates.skills);
           for (const k of agents.skills) addPair(`${BASE}/fr/skills/${k.slug}`, `${BASE}/en/skills/${k.slug}`, "monthly", "0.5", k.verified_on);
         }
@@ -1734,6 +1735,7 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
               ...guides.needs.filter((n: any) => n.status === "ready").map((n: any) => page(skillGuideSeo("need", n, lang), AGENT_SHEET_JSONLD_ID)),
               ...(JSON.parse(fs.readFileSync(path.resolve(__dirname, "src/data/agents/kits.json"), "utf-8")).kits as any[]).filter((k) => k.status === "ready").map((k) => page(skillGuideSeo("kit", k, lang), AGENT_SHEET_JSONLD_ID)),
               ...guides.vendors.map((v: any) => page(skillGuideSeo("vendor", v, lang), AGENT_SHEET_JSONLD_ID)),
+              ...(JSON.parse(fs.readFileSync(path.resolve(__dirname, "src/data/agents/ai_stacks.json"), "utf-8")).stacks as any[]).map((s) => page(stackSeo(s, lang), AGENT_SHEET_JSONLD_ID)),
               ...agents.servers.map((s: any) => page(serverSeo(s, lang, agents.servers.some((o: any) => o.host_tool === s.host_tool && o.slug !== s.slug)), AGENT_SHEET_JSONLD_ID)),
               ...agents.skills.map((k: any) => page(skillSeo(k, lang), AGENT_SHEET_JSONLD_ID)),
             );

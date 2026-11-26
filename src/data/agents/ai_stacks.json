@@ -9,11 +9,19 @@
       "items": [
         {
           "type": "skill",
-          "slug": "docx"
+          "slug": "docx",
+          "label": {
+            "fr": "Word",
+            "en": "Word"
+          }
         },
         {
           "type": "skill",
-          "slug": "xlsx"
+          "slug": "xlsx",
+          "label": {
+            "fr": "Excel",
+            "en": "Excel"
+          }
         },
         {
           "type": "mcp",
@@ -42,7 +50,11 @@
         },
         {
           "type": "skill",
-          "slug": "notion-skills"
+          "slug": "notion-skills",
+          "label": {
+            "fr": "Comptes rendus",
+            "en": "Meeting notes"
+          }
         }
       ],
       "pitfall": {
@@ -59,7 +71,11 @@
       "items": [
         {
           "type": "skill",
-          "slug": "pptx"
+          "slug": "pptx",
+          "label": {
+            "fr": "PowerPoint",
+            "en": "PowerPoint"
+          }
         },
         {
           "type": "mcp",

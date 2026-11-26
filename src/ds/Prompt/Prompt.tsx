@@ -12,7 +12,7 @@ type Lang = "fr" | "en";
  * message). Under it an optional note (« À vérifier »), then « Copier la demande », the system's secondary button, at
  * the foot: in a row of cards whose content stretches, the buttons line up. « Copié » is said to screen readers.
  */
-export default function Prompt({ text, lang, size = "reading", mark, note }: {
+export default function Prompt({ text, lang, size = "reading", mark, note, copyable = true }: {
   /** The request itself. */
   text: string;
   lang: Lang;
@@ -22,6 +22,8 @@ export default function Prompt({ text, lang, size = "reading", mark, note }: {
   mark?: ReactNode;
   /** What to check after sending it, between the message and the button. */
   note?: ReactNode;
+  /** false: the bubble only illustrates a request, with no « Copier la demande ». */
+  copyable?: boolean;
 }) {
   const [copied, setCopied] = useState(false);
   const fr = lang !== "en";
@@ -36,10 +38,10 @@ export default function Prompt({ text, lang, size = "reading", mark, note }: {
         <p className={styles.words} data-size={size}>{text}</p>
       </div>
       {note}
-      <div className={styles.action} data-foot="">
+      {copyable && <div className={styles.action} data-foot="">
         <Button variant="secondary" icon={copied ? <Check /> : <Copy />} onClick={copy}>{copied ? done : fr ? "Copier la demande" : "Copy the request"}</Button>
-      </div>
-      <span className={styles.srOnly} aria-live="polite">{copied ? done : ""}</span>
+      </div>}
+      {copyable && <span className={styles.srOnly} aria-live="polite">{copied ? done : ""}</span>}
     </div>
   );
 }

@@ -1,7 +1,8 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect } from "storybook/test";
-import { agentsFaq } from "@/lib/agentsFaq";
-import { AgentCards, AgentStacks, AgentsFaq, AgentsTrust, SkillMark, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
+import { SafetyBadge } from "../AgentSheet/AgentSheet";
+import { agentsCompare } from "@/lib/agentsFaq";
+import { AgentCards, AgentStacks, AgentsCompare, AgentsTrust, SkillMark, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import kitsData from "@/data/agents/kits.json";
@@ -58,7 +59,7 @@ export const CardsRefined: Story = {
     const lang = context.globals.lang;
     const line = (kind: "mcp" | "skills", slug: string) => (cardLines as unknown as Record<string, Record<string, { fr: string; en: string }>>)[kind][slug][lang === "en" ? "en" : "fr"];
     const cards = [
-      { key: "notion", mark: <Logo tool={{ name: "Notion", slug: "notion" }} size={40} localOnly fallback={<Plug />} />, name: "Notion", to: "/mcp/notion-mcp", by: "", text: line("mcp", "notion-mcp"),
+      { key: "notion", mark: <Logo tool={{ name: "Notion", slug: "notion" }} size={40} localOnly fallback={<Plug />} />, name: "Notion", short: "Notion", to: "/mcp/notion-mcp", by: "", text: line("mcp", "notion-mcp"),
         foot: [], refined: { publisher: "Notion", showPublisher: false, facts: [{ icon: <Cloud size={14} strokeWidth={1.5} />, label: lang === "en" ? "Online" : "En ligne" }, { icon: <Lock size={14} strokeWidth={1.5} />, label: "OAuth" }, { dot: "write" as const, label: lang === "en" ? "Can change things" : "Peut modifier" }] } },
       { key: "docx", mark: <SkillMark icon={<FileText />} palette="sky" />, name: lang === "en" ? "Word" : "Word (docx)", to: "/skills/docx", by: "", text: line("skills", "docx"), foot: [], grade: "B",
         refined: { publisher: "Anthropic", showPublisher: true, facts: [{ icon: <FileText size={14} strokeWidth={1.5} />, label: "Documents" }], marks: ["claude" as const, "chatgpt" as const] } },
@@ -73,13 +74,13 @@ export const CardsRefined: Story = {
 /** The end of « Outils pour l'IA »: the AI stacks (a need, its skills and servers with their kind, set-up, cost, trap), the one-minute FAQ, the trust band. */
 export const AgentsEnd: Story = {
   render: (_args, context) => <div style={{ display: "grid", gap: 96 }}>
-    <AgentStacks lang={context.globals.lang} link={link} stacks={[{ id: "a", need: { fr: "Préparer un pitch client", en: "Prepare a client pitch" }, items: [{ type: "skill", name: "PowerPoint", to: "/skills/pptx", mark: <span>P</span> }, { type: "mcp", name: "Canva", to: "/mcp/canva-mcp", mark: <span>C</span> }], setup: { fr: "À vérifier", en: "To check" }, cost: { fr: "À vérifier", en: "To check" }, pitfall: { fr: "Un premier jet reste un premier jet.", en: "A first draft stays a first draft." } }]} />
-    <AgentsFaq items={agentsFaq(context.globals.lang)} link={link} />
+    <AgentStacks lang={context.globals.lang} link={link} stacks={[{ id: "a", need: { fr: "Préparer un pitch client", en: "Prepare a client pitch" }, items: [{ type: "skill", name: "PowerPoint", short: "PowerPoint", to: "/skills/pptx", mark: <span>P</span> }, { type: "mcp", name: "Canva", short: "Canva", to: "/mcp/canva-mcp", mark: <span>C</span> }], setup: { fr: "À vérifier", en: "To check" }, cost: { fr: "À vérifier", en: "To check" }, pitfall: { fr: "Un premier jet reste un premier jet.", en: "A first draft stays a first draft." } }]} />
+    <AgentsCompare lang={context.globals.lang} columns={agentsCompare(context.globals.lang)} link={link} marks={{ mcp: <span>N</span>, skill: <SkillMark square size={32} icon={<FileText size={20} />} /> }} />
     <AgentsTrust lang={context.globals.lang} link={link} checkedOn="2026-11-26" />
   </div>,
   play: async ({ canvasElement }) => {
     await expect(canvasElement.querySelectorAll("li[class*=stackCard]")).toHaveLength(1);
-    await expect(canvasElement.querySelectorAll("li[class*=faqItem]")).toHaveLength(3);
+    await expect(canvasElement.querySelectorAll("section[class*=compareColumn]")).toHaveLength(2);
   },
 };
 
@@ -127,5 +128,17 @@ export const Vendor: Story = {
   play: async ({ canvasElement }) => {
     await expect(chapters(canvasElement)[0]).toBe("head");
     await expect(canvasElement.querySelectorAll("[data-chapter=group]").length).toBe(VENDORS[0].groups.filter((group) => !group.code).length);
+  },
+};
+
+/** The security level in words (R4, 26/11/2026): three states, never grey; the sentence in the tooltip and for screen readers. */
+export const SafetyLevels: Story = {
+  render: (_args, context) => <div style={{ display: "flex", gap: 24, alignItems: "center", flexWrap: "wrap", padding: 16 }}>
+    <SafetyBadge lang={context.globals.lang} level="safe" />
+    <SafetyBadge lang={context.globals.lang} level="review" />
+    <SafetyBadge lang={context.globals.lang} level="careful" />
+  </div>,
+  play: async ({ canvasElement }) => {
+    await expect(canvasElement.querySelectorAll("[data-level]")).toHaveLength(3);
   },
 };

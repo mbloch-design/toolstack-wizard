@@ -431,6 +431,7 @@ export function validateAiStacks(table, servers, skills) {
     for (const item of stack?.items ?? []) {
       const known = item?.type === "mcp" ? serverSlugs.has(item.slug) : item?.type === "skill" ? skillSlugs.has(item.slug) : false;
       if (!known) errors.push(`${at} : élément inconnu (${item?.type} ${item?.slug})`);
+      if ("label" in (item || {}) && (!isPair(item.label) || item.label.fr.length > 16 || item.label.en.length > 16)) errors.push(`${at} : label court fr/en (16 signes) pour ${item?.slug}`);
     }
     if (stack?.pitfall && [stack.pitfall.fr, stack.pitfall.en].some((text) => text.length > 120)) errors.push(`${at} : le piège tient en une ligne (120 signes)`);
   }

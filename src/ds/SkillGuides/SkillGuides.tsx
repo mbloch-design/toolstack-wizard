@@ -5,6 +5,7 @@ import { ClientMark, CopyBlock, Sources, SkillBrief, SkillCues, SkillPlug, pageT
 import { CLIENTS, clientLabel, type ClientId } from "@/lib/agentClients";
 import Button, { IconButton, LinkArrow, TextButton, buttonAttrs, linkClass } from "../Button/Button";
 import Tabs from "../Tabs/Tabs";
+import Prompt from "../Prompt/Prompt";
 import Chapter, { Chapters } from "../Chapter/Chapter";
 import SituationArt from "../Situation/SituationArt";
 // The same wide chapters and grey cards as the sheets: their stylesheet, not a copy of it.
@@ -502,7 +503,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
   );
 }
 
-export type AiStackItem = { type: "mcp" | "skill"; name: string; to: string; mark: ReactNode };
+export type AiStackItem = { type: "mcp" | "skill"; name: string; /** The short name under the mark (Word, Stripe...). */ short: string; to: string; mark: ReactNode; /** The card's one sentence, shown on the stack's page. */ line?: string };
 export type AiStack = { id: string; need: Pair; items: AiStackItem[]; setup?: Pair; cost?: Pair; pitfall: Pair };
 
 /** A skill's mark in a list: its pictogram on a round of the palette, never letters. */
@@ -511,8 +512,9 @@ export function SkillMark({ icon, palette = "sky", size = 40, square = false }: 
 }
 
 /**
- * « Stacks IA »: three cards on one row. Each: the need, a row of marks (the tool's logo or a skill's pictogram) with a small
- * MCP or Skill badge in the corner, the set-up and cost on one line only when we have them, the trap on one line.
+ * « Stacks IA »: three cards on one row. Each: the need, its elements (the tool's logo or a skill's pictogram on the same white tile,
+ * the kind in small type and the short name under it), the trap, and « Voir le stack ». The card is one link (the foot's, stretched);
+ * each element stays its own link above it.
  */
 export function AgentStacks({ lang, stacks, link }: { lang: Lang; stacks: AiStack[]; link: GuideLink }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
@@ -526,16 +528,57 @@ export function AgentStacks({ lang, stacks, link }: { lang: Lang; stacks: AiStac
             <ul className={styles.stackMarks}>
               {stack.items.map((item) => (
                 <li key={item.to}>{link(item.to, styles.stackMarkLink, <>
-                  <span className={styles.stackMark}>{item.mark}<span className={styles.kindBadge} data-kind={item.type}>{item.type === "mcp" ? "MCP" : "Skill"}</span></span>
-                  <span className={styles.srOnly}>{item.name}</span></>)}</li>
+                  <span className={styles.stackMark}>{item.mark}</span>
+                  <span className={styles.stackKind}>{item.type === "mcp" ? "MCP" : "Skill"}</span>
+                  <span className={styles.stackName}>{item.short}</span></>)}</li>
               ))}
             </ul>
-            {facts.length > 0 && <p className={styles.meta}>{facts.join(" · ")}</p>}
-            <p className={styles.meta}><span className={styles.strong}>{t("Piège : ", "Trap: ")}</span>{lower(say(lang, stack.pitfall))}</p>
+            <div className={styles.stackText}>
+              {facts.length > 0 && <p className={styles.meta}>{facts.join(" · ")}</p>}
+              <p className={styles.meta}><span className={styles.strong}>{t("Piège : ", "Trap: ")}</span>{lower(say(lang, stack.pitfall))}</p>
+            </div>
+            <p className={styles.stackMore}>{link(`/agents/stacks/${stack.id}`, styles.stackLink, <>{t("Voir le stack", "See the stack")}<LinkArrow shown /></>)}</p>
           </li>
         );
       })}
     </ul>
+  );
+}
+
+/** A stack's page (/agents/stacks/:id): the need, each element with its sentence and a link to its sheet, the trap. */
+export function AgentStackView({ lang, stack, link }: { lang: Lang; stack: AiStack; link: GuideLink }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  const names = stack.items.map((item) => item.short);
+  const joined = names.length > 1 ? `${names.slice(0, -1).join(", ")} ${t("et", "and")} ${names.at(-1)}` : names[0];
+  const facts = [stack.setup, stack.cost].filter((fact): fact is Pair => !!fact).map((fact) => say(lang, fact));
+  return (
+    <div className={styles.sheet} data-agent-sheet="stack">
+      <Chapters>
+        <Chapter chapter="head" as="header">
+          <h1 className={styles.title}>{say(lang, stack.need)}</h1>
+          <p className={styles.lead}>{t(`Ce stack réunit ${joined} : votre IA les utilise ensemble.`, `This stack brings together ${joined}: your AI uses them together.`)}</p>
+        </Chapter>
+        <Chapter chapter="items" width="wide" title={t("Ce qu'il faut brancher", "What to plug in")}>
+          <ul className={styles.stackItems}>
+            {stack.items.map((item) => (
+              <li key={item.to} className={styles.stackItem}>
+                <span className={styles.stackItemMark}>{item.mark}</span>
+                <div className={styles.stackItemText}>
+                  <p className={styles.stackItemName}><span className={styles.stackKind}>{item.type === "mcp" ? "MCP" : "Skill"}</span> {item.name}</p>
+                  {item.line && <p className={styles.reading}>{item.line}</p>}
+                  <p className={styles.meta}>{link(item.to, linkClass(), <>{item.type === "mcp" ? t("La fiche du serveur", "The server's sheet") : t("La fiche du skill", "The skill's sheet")}<LinkArrow shown /></>)}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </Chapter>
+        <Chapter chapter="trap" width="wide" title={t("Le piège", "The trap")}>
+          <p className={styles.reading}>{raise(say(lang, stack.pitfall))}</p>
+          {facts.length > 0 && <p className={styles.meta}>{facts.join(" · ")}</p>}
+          <p className={styles.reading}>{link("/agents?rayon=stacks", linkClass(), <>{t("Tous les Stacks IA", "All AI stacks")}<LinkArrow shown /></>)}</p>
+        </Chapter>
+      </Chapters>
+    </div>
   );
 }
 
@@ -599,20 +642,29 @@ export function AgentMore({ children }: { children: ReactNode }) {
   return <div className={styles.moreRow}>{children}</div>;
 }
 
-/** « Comprendre en 1 minute »: three cards of the page's grammar: a pictogram on its tile, the question, a short answer with its example, the links. */
-export function AgentsFaq({ items, link }: { items: { id: string; q: string; a: string; links: { to: string; label: string }[] }[]; link: GuideLink }) {
-  const icons: Record<string, ReactNode> = { difference: <Plug />, choose: <Workflow />, start: <ClipboardCheck /> };
+/** « Serveur MCP ou skill ? »: two columns that show the difference by an example, a hairline between, no surface. */
+export function AgentsCompare({ lang, columns, marks, link }: { lang: Lang; columns: { id: string; title: string; kind: string; ask: string; answer: string; key: string }[]; marks: Record<string, ReactNode>; link: GuideLink }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   return (
-    <ul className={styles.faq}>
-      {items.map((item) => (
-        <li key={item.id} className={styles.faqItem}>
-          <SkillMark square icon={icons[item.id] ?? <FileText />} />
-          <h3 className={styles.faqQuestion}>{item.q}</h3>
-          <p className={styles.reading}>{item.a}</p>
-          <p className={styles.faqLinks}>{item.links.map((one) => <span key={one.to}>{link(one.to, linkClass(), <>{one.label}<LinkArrow shown /></>)}</span>)}</p>
-        </li>
-      ))}
-    </ul>
+    <div>
+      <div className={styles.compare}>
+        {columns.map((column) => (
+          <section key={column.id} className={styles.compareColumn} aria-label={column.title}>
+            <div className={styles.compareHead}>
+              <span className={styles.compareMark} aria-hidden="true">{marks[column.id]}</span>
+              <div className={styles.compareTitles}>
+                <h3 className={styles.compareTitle}>{column.title}</h3>
+                <p className={styles.note}>{column.kind}</p>
+              </div>
+            </div>
+            <Prompt text={column.ask} lang={lang} copyable={false} />
+            <p className={styles.reading}><span aria-hidden="true">→ </span>{column.answer}</p>
+            <p className={styles.compareKey}>{column.key}</p>
+          </section>
+        ))}
+      </div>
+      <p className={styles.compareFoot}>{t("Les deux se combinent : c'est un ", "The two combine: that is an ")}{link("/agents?rayon=stacks", linkClass(), <>{t("Stack IA", "AI stack")}<LinkArrow shown /></>)}</p>
+    </div>
   );
 }
 
