@@ -57,28 +57,18 @@ export const AgentsHubPage = () => {
   const cards = (mcpIndex as unknown as McpCard[]);
   const card = (slug: string) => cards.find((c) => c.slug === slug);
   const toolOf = (slug: string) => tools.find((tool) => (tool.slug || tool.id) === slug);
-  const mcpCards = <MediaCards label={lang === "en" ? "MCP servers" : "Serveurs MCP"}>
-    {MCP_ORDER.map((slug) => card(slug)).filter((c): c is McpCard => !!c).map((c) => {
-      const tool = toolOf(c.host_tool);
-      return tool ? <ToolMediaCard key={c.slug} lang={lang} tool={tool} dataTool={c.host_tool} reason={c.card ? say(lang, c.card) : cardLine(say(lang, c.summary))}
-        renderLink={(className, content) => <Link to={`${prefix}/mcp/${c.slug}`} className={className}>{content}</Link>} /> : null;
-    })}
-  </MediaCards>;
+  const mcpCards = MCP_ORDER.map((slug) => card(slug)).filter((c): c is McpCard => !!c).map((c) => {
+    const tool = toolOf(c.host_tool);
+    return tool ? <ToolMediaCard key={c.slug} lang={lang} tool={tool} dataTool={c.host_tool} reason={c.card ? say(lang, c.card) : cardLine(say(lang, c.summary))}
+      renderLink={(className, content) => <Link to={`${prefix}/mcp/${c.slug}`} className={className}>{content}</Link>} /> : null;
+  });
   const order = ["docx", "pptx", "xlsx", "notion-skills", "stripe-best-practices", "webflow-safe-publish"];
   const skills = order.map((slug) => INDEX.find((skill) => skill.slug === slug)).filter((skill): skill is ListSkill => !!skill);
   const checkedOn = [...cards.map((c) => c.verified_on), ...INDEX.map((s) => s.checked_on ?? "")].sort().at(-1) ?? "";
-  const search = (q: string) => {
-    const words = q.toLowerCase().split(/\s+/);
-    const hit = (text: string) => words.every((w) => text.toLowerCase().includes(w));
-    return {
-      mcp: cards.filter((c) => hit(`${c.name} ${c.publisher} ${say(lang, c.summary)}`)).map((c) => ({ slug: c.slug, name: c.name })),
-      skills: INDEX.filter((s) => hit(`${s.display_name ? say(lang, s.display_name) : s.name} ${say(lang, s.summary)} ${s.publisher}`)).slice(0, 8).map((s) => ({ slug: s.slug, name: s.display_name ? say(lang, s.display_name) : s.name })),
-    };
-  };
   return (
     <Page>
       <Breadcrumb includeSchema={false} items={trail(agentsTrail(lang, "all"))} />
-      <AgentsHubView lang={lang} link={link} mcpCount={cards.length} skillCount={INDEX.length} mcpCards={mcpCards} skills={skills} checkedOn={checkedOn} search={search} />
+      <AgentsHubView lang={lang} link={link} mcpCount={cards.length} skillCount={INDEX.length} mcpCards={mcpCards} mcpInfo={cards.map((c) => ({ slug: c.slug, name: c.name, host_tool: c.host_tool }))} skills={skills} checkedOn={checkedOn} />
     </Page>
   );
 };

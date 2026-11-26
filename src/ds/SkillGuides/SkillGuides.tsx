@@ -1,6 +1,7 @@
 import { useState, type ReactNode } from "react";
 import { ArrowUpRight, BarChart3, ShieldCheck, Check, ClipboardCheck, Code2, Copy, FileText, Globe, Megaphone, MessageSquare, Palette, PenLine, Database, Plug, Receipt, Search, UserRound, Workflow } from "@/lib/icons";
 import SituationArt from "../Situation/SituationArt";
+import Logo from "../Logo/Logo";
 import { say, skillTitle, typo, type Lang, type Pair, type SkillSheet } from "@/lib/agents";
 import { ClientMark, CopyBlock, Sources, SkillBrief, SkillCues, SkillPlug, pageTitles, skillCues } from "../AgentSheet/AgentSheet";
 import { CLIENTS, clientLabel, type ClientId } from "@/lib/agentClients";
@@ -503,42 +504,67 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
 }
 
 export type HubResults = { mcp: { slug: string; name: string }[]; skills: { slug: string; name: string }[] };
+export type HubMcp = { slug: string; name: string; host_tool: string };
 
-/** Plan examples by trade (a mock-up: static, in HTML at load). Each one: its level, the first gain, what comes next, what to avoid. */
+type JobId = "graphiste" | "consultant" | "developpeur" | "redacteur" | "ecommerce";
+type LevelId = "debute" | "utilise" | "outille";
+type Dual = readonly [string, string];
+const JOBS: { id: JobId; label: Dual; plan: "graphiste" | "consultant" | "dev" }[] = [
+  { id: "graphiste", label: ["graphiste", "a designer"], plan: "graphiste" },
+  { id: "consultant", label: ["consultant·e", "a consultant"], plan: "consultant" },
+  { id: "redacteur", label: ["rédacteur·rice", "a writer"], plan: "consultant" },
+  { id: "developpeur", label: ["développeur·se", "a developer"], plan: "dev" },
+  { id: "ecommerce", label: ["en e-commerce", "in e-commerce"], plan: "dev" },
+];
+const LEVELS: { id: LevelId; label: Dual }[] = [
+  { id: "debute", label: ["je débute", "I'm starting"] }, { id: "utilise", label: ["je l'utilise", "I use it"] }, { id: "outille", label: ["je l'outille", "I tool it up"] },
+];
+const PICK_TOOLS = [{ slug: "notion", name: "Notion" }, { slug: "canva", name: "Canva" }, { slug: "stripe", name: "Stripe" }, { slug: "slack", name: "Slack" }, { slug: "hubspot", name: "HubSpot" }, { slug: "figma", name: "Figma" }];
+
+/** Plan examples (a mock-up: static, in HTML at load): the job it answers, its level, the skill and the server it points to. */
 const PLAN_EXAMPLES = [
-  { id: "graphiste", to: "/skills/kits/graphiste", icon: <Palette />, palette: "sky" as const,
-    title: ["Graphiste qui débute", "Designer just starting"], level: ["Je débute", "I'm starting"],
-    gain: ["Un pitch en fichier PowerPoint, avec le skill PowerPoint.", "A pitch as a PowerPoint file, with the PowerPoint skill."],
-    next: ["Brancher Canva pour retrouver vos visuels.", "Plug in Canva to find your visuals."],
-    avoid: ["Donner à l'IA le droit d'écrire dans vos outils avant d'avoir relu ses premiers résultats.", "Letting the AI write in your tools before you have reread its first results."] },
-  { id: "consultant", to: "/skills/kits/consultant", icon: <ClipboardCheck />, palette: "mint" as const,
-    title: ["Consultante déjà sur Claude", "Consultant already on Claude"], level: ["Je l'utilise", "I use it"],
-    gain: ["Une proposition en Word prête à envoyer, avec le skill Word.", "A proposal in Word ready to send, with the Word skill."],
-    next: ["Brancher Notion pour retrouver vos notes de réunion.", "Plug in Notion to find your meeting notes."],
-    avoid: ["Envoyer un fichier sans l'ouvrir : le skill contrôle le rendu, pas votre client.", "Sending a file without opening it: the skill checks the rendering, not your client."] },
-  { id: "dev", to: "/skills/all", icon: <Code2 />, palette: "butter" as const,
-    title: ["Développeur qui l'outille", "Developer tooling up"], level: ["Je l'outille", "I tool it up"],
-    gain: ["Les règles de Stripe avant de coder un paiement, avec le skill Bonnes pratiques Stripe.", "Stripe's rules before coding a payment, with the Stripe best practices skill."],
-    next: ["Safe publish de Webflow avant chaque mise en ligne.", "Webflow's Safe publish before every release."],
-    avoid: ["Installer un skill sans lire son analyse : il peut lancer des scripts.", "Installing a skill without reading its analysis: it can run scripts."] },
-] as const;
+  { id: "graphiste" as const, job: "graphiste" as JobId, level: "debute" as LevelId, to: "/skills/kits/graphiste", icon: <Palette />, palette: "sky" as const, skill: "pptx", mcp: "canva-mcp",
+    title: ["Graphiste qui débute", "Designer just starting"] as Dual,
+    gain: ["Un pitch en fichier PowerPoint, avec le skill PowerPoint.", "A pitch as a PowerPoint file, with the PowerPoint skill."] as Dual,
+    next: ["Brancher Canva pour retrouver vos visuels.", "Plug in Canva to find your visuals."] as Dual,
+    avoid: ["Laisser l'IA écrire dans vos outils avant d'avoir relu ses premiers résultats.", "Letting the AI write in your tools before you have reread its first results."] as Dual },
+  { id: "consultant" as const, job: "consultant" as JobId, level: "utilise" as LevelId, to: "/skills/kits/consultant", icon: <ClipboardCheck />, palette: "mint" as const, skill: "docx", mcp: "notion-mcp",
+    title: ["Consultante déjà sur Claude", "Consultant already on Claude"] as Dual,
+    gain: ["Une proposition en Word prête à envoyer, avec le skill Word.", "A proposal in Word ready to send, with the Word skill."] as Dual,
+    next: ["Brancher Notion pour retrouver vos notes de réunion.", "Plug in Notion to find your meeting notes."] as Dual,
+    avoid: ["Envoyer un fichier sans l'ouvrir : le skill contrôle le rendu, pas votre client.", "Sending a file without opening it: the skill checks the rendering, not your client."] as Dual },
+  { id: "dev" as const, job: "developpeur" as JobId, level: "outille" as LevelId, to: "/skills/all", icon: <Code2 />, palette: "butter" as const, skill: "stripe-best-practices", mcp: "stripe-mcp",
+    title: ["Développeur qui l'outille", "Developer tooling up"] as Dual,
+    gain: ["Les règles de Stripe avant de coder un paiement, avec le skill Bonnes pratiques Stripe.", "Stripe's rules before coding a payment, with the Stripe best practices skill."] as Dual,
+    next: ["Brancher Stripe pour lire vos paiements, en lecture d'abord.", "Plug in Stripe to read your payments, read-only first."] as Dual,
+    avoid: ["Installer un skill sans lire son analyse : il peut lancer des scripts.", "Installing a skill without reading its analysis: it can run scripts."] as Dual },
+];
 
 /**
- * « Outils pour l'IA » as the home page (R4, mock-up): the promise and two entries of the same weight (a plan in three questions,
- * the search), a quotable answer, MCP servers and skills each in their own section, plan examples by trade visible at load,
- * three questions in a minute (the FAQ), a trust band. The MCP cards are the catalogue's own, given by the page.
+ * « Outils pour l'IA » as the home page (R4, mock-up v2): a short H1 with the keyword subtitle, one sentence to complete (trade,
+ * tools as logos, level) whose answer shows right below, MCP servers and skills each in a section of their own (title, line and
+ * link as one group), plan examples that fill the sentence, a one-minute FAQ, a trust band. The MCP cards are the catalogue's own.
  */
-export function AgentsHubView({ lang, link, mcpCount, skillCount: skillTotal, mcpCards, skills, checkedOn, search }: {
-  lang: Lang; link: GuideLink; mcpCount: number; skillCount: number; mcpCards: ReactNode; skills: HubSkill[]; checkedOn: string; search: (query: string) => HubResults;
+export function AgentsHubView({ lang, link, mcpCount, skillCount: skillTotal, mcpCards, mcpInfo, skills, checkedOn }: {
+  lang: Lang; link: GuideLink; mcpCount: number; skillCount: number; mcpCards: ReactNode[]; mcpInfo: HubMcp[]; skills: HubSkill[]; checkedOn: string;
 }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  const [query, setQuery] = useState("");
-  const [results, setResults] = useState<HubResults | null>(null);
-  const [planOpen, setPlanOpen] = useState(false);
-  const head = (title: string, action?: ReactNode) => <div className={styles.hubHead}><h2 className={styles.hubTitle}>{title}</h2>{action}</div>;
+  const [job, setJob] = useState<JobId>("graphiste");
+  const [level, setLevel] = useState<LevelId>("debute");
+  const [tools, setTools] = useState<string[]>(["canva"]);
+  const group = (title: string, line: string, action: ReactNode) => (
+    <div className={styles.hubGroup}>
+      <div className={styles.hubGroupHead}><h2 className={styles.hubTitle}>{title}</h2>{action}</div>
+      <p className={styles.reading}>{line}</p>
+    </div>
+  );
   const arrow = (to: string, label: string) => link(to, linkClass(), <>{label}<LinkArrow shown /></>);
   const pick = (pair: readonly [string, string]) => (lang === "en" ? pair[1] : pair[0]);
   const date = new Date(`${checkedOn}T00:00:00Z`).toLocaleDateString(lang === "en" ? "en-GB" : "fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  const plan = PLAN_EXAMPLES.find((p) => p.id === JOBS.find((j) => j.id === job)!.plan)!;
+  const planSkill = skills.find((s) => s.slug === plan.skill);
+  const planMcp = mcpInfo.find((m) => m.slug === plan.mcp);
+  const choose = (p: (typeof PLAN_EXAMPLES)[number]) => { setJob(p.job); setLevel(p.level); window.requestAnimationFrame(() => document.getElementById("plan-result")?.scrollIntoView({ behavior: "smooth", block: "center" })); };
   const faq: [string, string, string, string][] = [
     [t("C'est quoi un skill, c'est quoi un serveur MCP ?", "What is a skill, what is an MCP server?"), t("Un serveur MCP branche votre IA à un outil ; un skill lui apprend une tâche.", "An MCP server plugs your AI into a tool; a skill teaches it a task."), "/skills/start", t("Les skills, en clair", "Skills, plainly")],
     [t("Lequel choisir ?", "Which one should I pick?"), t("Un MCP pour qu'elle lise ou agisse dans un outil, un skill pour qu'elle livre un fichier à votre manière.", "An MCP for it to read or act in a tool, a skill for it to hand you a file your way."), "/mcp/notion-mcp", t("Brancher Notion à Claude", "Plug Notion into Claude")],
@@ -550,53 +576,54 @@ export function AgentsHubView({ lang, link, mcpCount, skillCount: skillTotal, mc
         <Chapter chapter="head" as="header" width="wide">
           <div className={styles.heroCols}>
             <div className={styles.heroText}>
-              <h1 className={styles.title}>{t("Outils pour l'IA : ce que l'IA peut faire pour un freelance", "Tools for AI: what AI can do for a freelancer")}</h1>
-              <p className={styles.lead}>{t("Gagnez du temps avec vos outils : branchez votre IA, apprenez-lui vos tâches.", "Save time with your tools: plug in your AI, teach it your tasks.")}</p>
-              <div className={styles.heroEntries}>
-                <Button variant="primary" onClick={() => setPlanOpen(!planOpen)} aria-expanded={planOpen} aria-controls="plan-example">{t("Mon plan IA en 3 questions", "My AI plan in 3 questions")}</Button>
-                <form className={styles.heroSearch} role="search" onSubmit={(event) => { event.preventDefault(); setResults(query.trim() ? search(query.trim()) : null); }}>
-                  <input className={styles.searchField} type="search" value={query} onChange={(event) => setQuery(event.target.value)} aria-label={t("Chercher un serveur ou un skill", "Search for a server or a skill")} placeholder={t("Chercher : Notion, devis…", "Search: Notion, quote…")} />
-                  <Button variant="secondary" type="submit">{t("Chercher", "Search")}</Button>
-                </form>
+              <h1 className={styles.title}>{t("Outils pour l'IA", "Tools for AI")}</h1>
+              <p className={styles.lead}>{t("Ce que l'IA peut faire pour un freelance, avec ses outils.", "What AI can do for a freelancer, with their tools.")}</p>
+              <div className={styles.sentence} role="group" aria-label={t("Votre situation", "Your situation")}>
+                <span>{t("Je suis", "I am")}</span>
+                <select className={styles.sentenceSelect} value={job} onChange={(event) => setJob(event.target.value as JobId)} aria-label={t("Votre métier", "Your trade")}>
+                  {JOBS.map((j) => <option key={j.id} value={j.id}>{pick(j.label)}</option>)}
+                </select>
+                <span>{t(", j'utilise", ", I use")}</span>
+                <span className={styles.toolPick} role="group" aria-label={t("Vos outils", "Your tools")}>
+                  {PICK_TOOLS.map((tool) => (
+                    <button key={tool.slug} type="button" className={styles.toolToggle} aria-pressed={tools.includes(tool.slug)} aria-label={tool.name} title={tool.name}
+                      onClick={() => setTools(tools.includes(tool.slug) ? tools.filter((x) => x !== tool.slug) : [...tools, tool.slug])}><Logo tool={{ name: tool.name, slug: tool.slug }} size={24} localOnly /></button>
+                  ))}
+                </span>
+                <span>{t(", et l'IA,", ", and AI,")}</span>
+                <select className={styles.sentenceSelect} value={level} onChange={(event) => setLevel(event.target.value as LevelId)} aria-label={t("Votre niveau avec l'IA", "Your level with AI")}>
+                  {LEVELS.map((l) => <option key={l.id} value={l.id}>{pick(l.label)}</option>)}
+                </select>
+                <span>.</span>
               </div>
             </div>
             <div className={styles.heroArt} aria-hidden="true"><SituationArt scene="make-scenarios" /></div>
           </div>
-          {planOpen && (
-            <div id="plan-example" className={styles.planPanel} role="region" aria-label={t("Exemple de plan", "Plan example")}>
-              <p className={styles.adviceHead}>{t("Exemple : trois questions, un plan", "Example: three questions, one plan")}</p>
-              <ol className={styles.sentences}>
-                <li className={styles.reading}><span className={styles.strong}>{t("Votre métier : ", "Your trade: ")}</span>{t("graphiste.", "designer.")}</li>
-                <li className={styles.reading}><span className={styles.strong}>{t("Votre niveau : ", "Your level: ")}</span>{t("je débute.", "I'm starting.")}</li>
-                <li className={styles.reading}><span className={styles.strong}>{t("Vos outils et votre assistant : ", "Your tools and assistant: ")}</span>{t("Canva, Claude.", "Canva, Claude.")}</li>
-              </ol>
-              <p className={styles.reading}><span className={styles.strong}>{t("Votre plan : ", "Your plan: ")}</span>{pick(PLAN_EXAMPLES[0].gain)} {link("/skills/kits/graphiste", linkClass(), <>{t("Voir le kit", "See the kit")}<LinkArrow shown /></>)}</p>
+          <div id="plan-result" className={styles.resultBox} aria-live="polite">
+            <div className={styles.resultCol}>
+              <p className={styles.cueLabel}>{t("Gain n°1", "First gain")}</p>
+              <p className={styles.reading}>{pick(plan.gain)}</p>
+              {planSkill && link(`/skills/${planSkill.slug}`, styles.tile, <><span className={styles.tileLead}>{SKILL_ICON[planSkill.slug] ?? <FileText />}{planSkill.display_name ? say(lang, planSkill.display_name) : planSkill.name}</span>{planSkill.grade && <span className={styles.gradeLetter}>{t("Note", "Grade")} {planSkill.grade}</span>}</>)}
             </div>
-          )}
-          <p className={styles.answer}>{t("Un serveur MCP branche votre IA à un outil ; un skill lui apprend une tâche.", "An MCP server plugs your AI into a tool; a skill teaches it a task.")}</p>
+            <div className={styles.resultCol}>
+              <p className={styles.cueLabel}>{t("Ensuite", "Next")}</p>
+              <p className={styles.reading}>{pick(plan.next)}</p>
+              {planMcp && link(`/mcp/${planMcp.slug}`, styles.tile, <><span className={styles.tileLead}><Logo tool={{ name: planMcp.name, slug: planMcp.host_tool }} size={24} localOnly />{planMcp.name}</span><ArrowUpRight aria-hidden="true" /></>)}
+            </div>
+            <div className={styles.resultCol}>
+              <p className={styles.cueLabel}>{t("À éviter", "Avoid")}</p>
+              <p className={styles.reading}>{pick(plan.avoid)}</p>
+            </div>
+          </div>
         </Chapter>
 
-        {results && (
-          <Chapter chapter="results" width="wide">
-            {head(t("Résultats", "Results"))}
-            <div className={styles.recentCols}>
-              <div><h3 className={styles.adviceHead}>{t("Serveurs MCP", "MCP servers")}</h3>
-                {results.mcp.length ? <ul className={styles.sentences}>{results.mcp.map((item) => <li key={item.slug} className={styles.reading}>{link(`/mcp/${item.slug}`, linkClass(), item.name)}</li>)}</ul> : <p className={styles.meta}>{t("Aucun résultat.", "No result.")}</p>}</div>
-              <div><h3 className={styles.adviceHead}>Skills</h3>
-                {results.skills.length ? <ul className={styles.sentences}>{results.skills.map((item) => <li key={item.slug} className={styles.reading}>{link(`/skills/${item.slug}`, linkClass(), item.name)}</li>)}</ul> : <p className={styles.meta}>{t("Aucun résultat.", "No result.")}</p>}</div>
-            </div>
-          </Chapter>
-        )}
-
         <Chapter chapter="mcp" width="wide">
-          {head(t("Serveurs MCP pour brancher vos outils", "MCP servers to plug in your tools"), arrow("/mcp", t(`Voir les ${mcpCount}`, `See the ${mcpCount}`)))}
-          <p className={styles.reading}>{t("Votre IA lit vos pages Notion ou vos factures Stripe, avec les droits que vous lui donnez.", "Your AI reads your Notion pages or your Stripe invoices, with the rights you give it.")}</p>
-          {mcpCards}
+          {group(t("Serveurs MCP pour brancher vos outils", "MCP servers to plug in your tools"), t("Votre IA lit vos pages Notion ou vos factures Stripe, avec les droits que vous lui donnez.", "Your AI reads your Notion pages or your Stripe invoices, with the rights you give it."), arrow("/mcp", t(`Voir les ${mcpCount}`, `See the ${mcpCount}`)))}
+          <ul className={styles.mcpGrid}>{mcpCards}</ul>
         </Chapter>
 
         <Chapter chapter="skills" width="wide">
-          {head(t("Skills pour apprendre vos tâches à Claude", "Skills to teach Claude your tasks"), arrow("/skills", t(`Voir les ${skillTotal}`, `See the ${skillTotal}`)))}
-          <p className={styles.reading}>{t("Votre IA livre un vrai fichier Word, Excel ou PowerPoint, à votre manière.", "Your AI hands you a real Word, Excel or PowerPoint file, your way.")}</p>
+          {group(t("Skills pour apprendre vos tâches à Claude", "Skills to teach Claude your tasks"), t("Votre IA livre un vrai fichier Word, Excel ou PowerPoint, à votre manière.", "Your AI hands you a real Word, Excel or PowerPoint file, your way."), arrow("/skills", t(`Voir les ${skillTotal}`, `See the ${skillTotal}`)))}
           <ul className={styles.recoGrid}>
             {skills.map((skill, index) => (
               <li key={skill.slug} className={styles.recoCard}>
@@ -614,29 +641,27 @@ export function AgentsHubView({ lang, link, mcpCount, skillCount: skillTotal, mc
         </Chapter>
 
         <Chapter chapter="plans" width="wide">
-          {head(t("Exemples de plans par métier", "Plan examples by trade"))}
-          <ul className={styles.recoGrid}>
-            {PLAN_EXAMPLES.map((plan) => (
-              <li key={plan.id} className={styles.recoCard}>
-                <div className={styles.recoHead}>
-                  <span className={styles.recoName}><span className={styles.tilePastille} data-palette={plan.palette} aria-hidden="true">{plan.icon}</span>{link(plan.to, styles.adviceTitle, pick(plan.title))}</span>
-                  <span className={styles.chip}>{pick(plan.level)}</span>
-                </div>
-                <dl className={styles.planList}>
-                  <div><dt className={styles.cueLabel}>{t("Gain n°1", "First gain")}</dt><dd className={styles.cueValue}>{pick(plan.gain)}</dd></div>
-                  <div><dt className={styles.cueLabel}>{t("Ensuite", "Next")}</dt><dd className={styles.cueValue}>{pick(plan.next)}</dd></div>
-                  <div><dt className={styles.cueLabel}>{t("À éviter", "Avoid")}</dt><dd className={styles.cueValue}>{pick(plan.avoid)}</dd></div>
-                </dl>
+          {group(t("Exemples de plans par métier", "Plan examples by trade"), t("Un clic remplit la phrase du haut avec ce plan.", "One click fills the sentence at the top with this plan."), null)}
+          <ul className={styles.planGrid}>
+            {PLAN_EXAMPLES.map((p) => (
+              <li key={p.id} className={styles.planCard}>
+                <button type="button" className={styles.planPick} onClick={() => choose(p)} aria-pressed={plan.id === p.id}>
+                  <span className={styles.recoName}><span className={styles.tilePastille} data-palette={p.palette} aria-hidden="true">{p.icon}</span><span className={styles.adviceTitle}>{pick(p.title)}</span></span>
+                </button>
+                <span className={styles.chip}>{pick(LEVELS.find((l) => l.id === p.level)!.label)}</span>
+                <div><p className={styles.cueLabel}>{t("Gain n°1", "First gain")}</p><p className={styles.cueValue}>{pick(p.gain)}</p></div>
+                <div><p className={styles.cueLabel}>{t("Ensuite", "Next")}</p><p className={styles.cueValue}>{pick(p.next)}</p></div>
+                <div><p className={styles.cueLabel}>{t("À éviter", "Avoid")}</p><p className={styles.cueValue}>{pick(p.avoid)}</p></div>
               </li>
             ))}
           </ul>
         </Chapter>
 
         <Chapter id="comprendre" chapter="faq" width="wide">
-          {head(t("Comprendre en 1 minute", "Understand in 1 minute"))}
+          <div className={styles.hubHead}><h2 className={styles.hubTitle}>{t("Comprendre en 1 minute", "Understand in 1 minute")}</h2></div>
           <dl className={styles.faq}>
             {faq.map(([q, a, to, label]) => (
-              <div key={q} className={styles.faqItem}><dt className={styles.step3Title}>{q}</dt><dd className={styles.reading}>{a} {arrow(to, label)}</dd></div>
+              <div key={q} className={styles.faqItem}><dt className={styles.step3Title}>{q}</dt><dd className={styles.reading}>{a}</dd><dd>{arrow(to, label)}</dd></div>
             ))}
           </dl>
         </Chapter>

@@ -50,8 +50,8 @@ export const List: Story = {
 
 /** « Outils pour l'IA » as a home page: MCP servers and skills each in their own section, the comparison, trades, recent checks. */
 export const AgentsHub: Story = {
-  render: (_args, context) => <AgentsHubView lang={context.globals.lang} link={link} mcpCount={19} skillCount={63} mcpCards={<p>Cartes MCP du catalogue</p>}
-    skills={(skillsIndex as unknown as ListSkill[]).filter((skill) => skill.recommended)} checkedOn="2026-11-26" search={() => ({ mcp: [], skills: [] })} />,
+  render: (_args, context) => <AgentsHubView lang={context.globals.lang} link={link} mcpCount={19} skillCount={63} mcpCards={[<li key="a">Carte MCP du catalogue</li>]} mcpInfo={[{ slug: "canva-mcp", name: "Canva", host_tool: "canva" }, { slug: "notion-mcp", name: "Notion", host_tool: "notion" }, { slug: "stripe-mcp", name: "Stripe", host_tool: "stripe" }]}
+    skills={(skillsIndex as unknown as ListSkill[]).filter((skill) => skill.recommended)} checkedOn="2026-11-26" />,
   play: async ({ canvasElement }) => {
     await expect(chapters(canvasElement)).toEqual(["head", "mcp", "skills", "plans", "faq", "security"]);
   },

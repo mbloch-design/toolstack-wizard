@@ -932,6 +932,7 @@
 }
 
 .gradeLetter {
+  white-space: nowrap;
   padding: 0 var(--tt-space-3);
   border-radius: var(--tt-r-pill, 999px);
   background: var(--tt-tile);
@@ -1296,10 +1297,10 @@
 
 .heroArt {
   display: none;
-  width: 66%;
+  width: 55%;
   height: 96px;
-  margin-block: var(--tt-space-6);
-  transform: scale(1.5);
+  margin-block: var(--tt-space-8);
+  transform: scale(1.8);
   transform-origin: left center;
 }
 
@@ -1563,4 +1564,147 @@
 
 .faqItem dd {
   margin: 0;
+}
+
+/* « Outils pour l'IA », mock-up v2: one sentence to complete, its answer below, groups of title + line + link, equal plan cards. */
+.sentence {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2) var(--tt-space-3);
+  align-items: center;
+  color: var(--tt-ink);
+  font: var(--tt-title-m-font);
+  letter-spacing: var(--tt-title-m-tracking);
+}
+
+.sentenceSelect {
+  padding: var(--tt-space-1) var(--tt-space-3);
+  border: 0;
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+  color: var(--tt-ink);
+  font: inherit;
+  letter-spacing: inherit;
+  cursor: pointer;
+}
+
+.toolPick {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2);
+}
+
+.toolToggle {
+  display: inline-grid;
+  place-items: center;
+  padding: var(--tt-space-1);
+  border: 0;
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+  cursor: pointer;
+  opacity: .55;
+}
+
+.toolToggle[aria-pressed="true"] {
+  opacity: 1;
+  box-shadow: var(--tt-row-ring-on);
+}
+
+.resultBox {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-6);
+  margin-top: var(--tt-space-8);
+  padding: var(--tt-space-6) 0;
+  border-block: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.resultCol {
+  display: grid;
+  gap: var(--tt-space-3);
+  align-content: start;
+  min-width: 0;
+}
+
+.hubGroup {
+  display: grid;
+  gap: var(--tt-space-2);
+  margin-bottom: var(--tt-space-6);
+}
+
+.hubGroupHead {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2) var(--tt-space-6);
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.mcpGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.planGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-gap-group);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.planCard {
+  display: grid;
+  gap: var(--tt-space-3);
+  align-content: start;
+  padding: var(--tt-space-6);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+}
+
+.planPick {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  text-align: start;
+  cursor: pointer;
+  justify-self: start;
+}
+
+.planCard .chip {
+  justify-self: start;
+}
+
+
+@media (width >= 600px) {
+  .mcpGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (width >= 700px) {
+  .planGrid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  }
+
+  .planCard {
+    grid-template-rows: subgrid;
+    grid-row: span 5;
+  }
+
+  .resultBox {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (width >= 1000px) {
+  .mcpGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
