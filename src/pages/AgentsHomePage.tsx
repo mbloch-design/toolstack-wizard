@@ -1,4 +1,4 @@
-import { useEffect, type ReactNode } from "react";
+import { cloneElement, useEffect, type ReactElement, type ReactNode } from "react";
 import { useSearchParams } from "react-router-dom";
 import { Link } from "@/lib/routerLinks";
 import { useLang } from "@/hooks/useLang";
@@ -135,7 +135,7 @@ const AgentsHomePage = () => {
     return { ...base, text: lineOf("mcp", card.slug) ?? base.text, refined: { publisher: card.publisher, facts: [
       ...(card.transport === "remote" ? [{ icon: <Cloud size={14} strokeWidth={1.5} />, label: t("En ligne", "Online") as string }] : card.transport === "local" ? [{ icon: <Laptop2 size={14} strokeWidth={1.5} />, label: t("Sur ordinateur", "On computer") as string }] : []),
       ...(card.auth === undefined ? [] : [{ icon: <Lock size={14} strokeWidth={1.5} />, label: auth.length === 0 ? t("Aucune", "None") as string : auth[0] === "oauth" ? "OAuth" : t("Clé API", "API key") as string }]),
-      ...(card.access === "read" ? [{ dot: "read" as const, label: t("Lecture", "Read") as string }] : card.access === "read_write" ? [{ dot: "write" as const, label: t("Lecture et écriture", "Read and write") as string }] : []),
+      ...(card.access === "read" ? [{ dot: "read" as const, label: t("Lecture", "Read") as string }] : card.access === "read_write" ? [{ dot: "write" as const, label: t("Écriture", "Write") as string }] : []),
     ] } };
   };
   const refinedSkill = (skill: SkillCard): AgentCardData => {
@@ -143,7 +143,8 @@ const AgentsHomePage = () => {
     const agents = skill.agents.map((a) => a.toLowerCase());
     const marks: ClientId[] = agents.includes("any") ? ["claude", "chatgpt", "gemini"] : agents.some((a) => a.startsWith("claude")) ? ["claude"] : [];
     const label = CATEGORY_LABEL[skill.category ?? ""]?.[lang === "en" ? 1 : 0];
-    return { ...base, text: lineOf("skills", skill.slug) ?? base.text, refined: { publisher: skill.publisher, facts: label ? [{ icon: skillIcon(skill), label }] : [], marks } };
+    return { ...base, text: lineOf("skills", skill.slug) ?? base.text, refined: { publisher: skill.publisher, facts: label ? [{ icon: cloneElement(skillIcon(skill) as ReactElement, { size: 14, strokeWidth: 1.5 }), label }] : [], marks },
+      action: <PinToolButton slug={skill.host_tool} label={skillTitle(skill, lang)} t={t} compact inline labelMode="icon" /> };
   };
   // On the home page eight skills: the ones with a full sheet, then those a non-developer can use.
   const HOME_SKILLS = ["docx", "pptx", "xlsx", "notion-skills", "stripe-best-practices", "webflow-safe-publish"];
@@ -200,12 +201,6 @@ const AgentsHomePage = () => {
               options: [{ value: "copilot" as const, label: "Copilot", icon: <ClientMark client="copilot" size={20} /> },
                 { value: "other" as const, label: t("Un autre assistant", "Another assistant") as string, icon: <ClientMark client="any" size={20} /> }] }} />} />
 
-        {searchParams.get("apercu") === "cartes" && (
-          <CatalogSection id="agents-preview-title" title="Aperçu des cartes">
-            <AgentCards lang={lang} variant="refined" link={link} cards={[refinedMcp(SERVERS[0]), refinedSkill(SKILLS.find((skill) => skill.slug === "docx")!)]} />
-          </CatalogSection>
-        )}
-
         {all && featured.length > 0 && (
           <CatalogSection id="agents-featured-title" title={t("À la une", "Featured")}>
             <MediaCards label={t("À la une", "Featured") as string}>{featured}</MediaCards>
@@ -221,7 +216,7 @@ const AgentsHomePage = () => {
         {(all || filter === "mcp") && (
           <CatalogSection id="agents-mcp-title" title={t("Serveurs MCP", "MCP servers")} count={SERVERS.length} action={all ? seeAll("mcp") : undefined}
             lead={t("Votre IA lit vos pages Notion ou vos paiements Stripe, avec les droits que vous lui donnez.", "Your AI reads your Notion pages or your Stripe payments, with the rights you give it.")}>
-            <AgentCards lang={lang} cards={(all ? SERVERS.slice(0, 6) : SERVERS).map(mcpCard)} link={link} />
+            <AgentCards lang={lang} cards={(all ? SERVERS.slice(0, 6) : SERVERS).map(refinedMcp)} link={link} variant="refined" />
             {all && <AgentMore><Button variant="secondary" onClick={() => setFilter("mcp")}>{t("Voir plus de serveurs MCP →", "See more MCP servers →")}</Button></AgentMore>}
           </CatalogSection>
         )}
@@ -229,7 +224,7 @@ const AgentsHomePage = () => {
         {(all || filter === "skills") && (
           <CatalogSection id="agents-skills-title" title="Skills" count={SKILLS.length} action={all ? seeAll("skills") : undefined}
             lead={t("Votre IA livre un vrai fichier Word, Excel ou PowerPoint, à votre manière.", "Your AI hands you a real Word, Excel or PowerPoint file, your way.")}>
-            <AgentCards lang={lang} cards={(all ? homeSkills : [...SKILLS].sort((a, b) => Number(!!b.recommended) - Number(!!a.recommended))).map(skillCardData)} link={link} />
+            <AgentCards lang={lang} cards={(all ? homeSkills : [...SKILLS].sort((a, b) => Number(!!b.recommended) - Number(!!a.recommended))).map(refinedSkill)} link={link} variant="refined" />
             {all && <AgentMore><Button variant="secondary" onClick={() => setFilter("skills")}>{t("Voir plus de skills →", "See more skills →")}</Button></AgentMore>}
           </CatalogSection>
         )}
