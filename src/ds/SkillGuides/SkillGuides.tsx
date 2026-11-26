@@ -503,36 +503,38 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
 }
 
 export type AiStackItem = { type: "mcp" | "skill"; name: string; to: string; mark: ReactNode };
-export type AiStack = { id: string; need: Pair; items: AiStackItem[]; setup: Pair; cost: Pair; pitfall: Pair };
+export type AiStack = { id: string; need: Pair; items: AiStackItem[]; setup?: Pair; cost?: Pair; pitfall: Pair };
+
+/** A skill's mark in a list: its pictogram on a round of the palette, never letters. */
+export function SkillMark({ icon, palette = "sky", size = 40 }: { icon: ReactNode; palette?: "sky" | "mint" | "butter" | "coral"; size?: 32 | 40 }) {
+  return <span className={styles.tilePastille} data-palette={palette} data-size={size} aria-hidden="true">{icon}</span>;
+}
 
 /**
- * « Stacks IA » on the site's own stacks format (the home's folder rows): a concrete need, its elements as a folder of marks each
- * with its kind (MCP or Skill), the setup time, the cost, the trap to avoid. MCP and skills are named apart in the badges.
+ * « Stacks IA »: three cards on one row. Each: the need, a row of marks (the tool's logo or a skill's pictogram) with a small
+ * MCP or Skill badge in the corner, the set-up and cost on one line only when we have them, the trap on one line.
  */
 export function AgentStacks({ lang, stacks, link }: { lang: Lang; stacks: AiStack[]; link: GuideLink }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   return (
-    <ul className="sgs-list">
-      {stacks.map((stack) => (
-        <li key={stack.id}>
-          <div className="sgs-item">
-            <span className="sgs-folder" aria-hidden="true">
-              {stack.items.slice(0, 4).map((item) => (
-                <span key={item.to} className={styles.stackMark}>{item.mark}<span className={styles.kindBadge} data-kind={item.type}>{item.type === "mcp" ? "MCP" : "Skill"}</span></span>
+    <ul className={styles.stackCards}>
+      {stacks.map((stack) => {
+        const facts = [stack.setup, stack.cost].filter((fact): fact is Pair => !!fact).map((fact) => say(lang, fact));
+        return (
+          <li key={stack.id} className={styles.stackCard}>
+            <h3 className={styles.adviceTitle}>{say(lang, stack.need)}</h3>
+            <ul className={styles.stackMarks}>
+              {stack.items.map((item) => (
+                <li key={item.to}>{link(item.to, styles.stackMarkLink, <>
+                  <span className={styles.stackMark}>{item.mark}<span className={styles.kindBadge} data-kind={item.type}>{item.type === "mcp" ? "MCP" : "Skill"}</span></span>
+                  <span className={styles.srOnly}>{item.name}</span></>)}</li>
               ))}
-            </span>
-            <span className="sgs-item-copy">
-              <span className="sgs-item-title">{say(lang, stack.need)}</span>
-              <ul className={styles.stackItems}>
-                {stack.items.map((item) => <li key={item.to} className={styles.stackItem}><span className={styles.kindBadge} data-kind={item.type}>{item.type === "mcp" ? "MCP" : "Skill"}</span>{link(item.to, linkClass(), item.name)}</li>)}
-              </ul>
-              <span className="sgs-item-subtitle"><span className={styles.strong}>{t("Mise en place : ", "Set-up: ")}</span>{say(lang, stack.setup)}</span>
-              <span className="sgs-item-subtitle"><span className={styles.strong}>{t("Coût : ", "Cost: ")}</span>{say(lang, stack.cost)}</span>
-              <span className="sgs-item-subtitle"><span className={styles.strong}>{t("Le piège : ", "The trap: ")}</span>{say(lang, stack.pitfall)}</span>
-            </span>
-          </div>
-        </li>
-      ))}
+            </ul>
+            {facts.length > 0 && <p className={styles.meta}>{facts.join(" · ")}</p>}
+            <p className={styles.meta}><span className={styles.strong}>{t("Piège : ", "Trap: ")}</span>{lower(say(lang, stack.pitfall))}</p>
+          </li>
+        );
+      })}
     </ul>
   );
 }

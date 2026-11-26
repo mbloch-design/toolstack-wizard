@@ -1586,44 +1586,70 @@
   }
 }
 
-/* « Stacks IA »: a mark in the folder with its kind badge, and the elements named under the need. */
+/* « Stacks IA »: three cards on one row, the marks in a row with their kind badge at the corner. */
+.stackCards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-gap-group);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stackCard {
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  gap: var(--tt-space-4);
+  align-content: start;
+  padding: var(--tt-space-6);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+}
+
+.stackMarks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stackMarkLink {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
 .stackMark {
   position: relative;
   display: grid;
   place-items: center;
+  min-width: 40px;
+  min-height: 40px;
 }
-
 
 .kindBadge {
   composes: note from "../atoms.module.css";
   padding: 0 var(--tt-space-2);
   border-radius: var(--tt-r-pill, 999px);
-  background: var(--tt-tile);
+  background: var(--tt-bg);
   font-weight: var(--tt-w-em);
   white-space: nowrap;
 }
 
 .stackMark .kindBadge {
   position: absolute;
-  bottom: -6px;
-  right: -6px;
+  right: calc(-1 * var(--tt-space-3));
+  bottom: calc(-1 * var(--tt-space-2));
 }
 
 .kindBadge[data-kind="mcp"] {
   color: var(--tt-brand);
 }
 
-.stackItems {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--tt-space-1) var(--tt-space-4);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.stackItem {
-  display: inline-flex;
-  gap: var(--tt-space-2);
-  align-items: baseline;
+@media (width >= 900px) {
+  .stackCards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }

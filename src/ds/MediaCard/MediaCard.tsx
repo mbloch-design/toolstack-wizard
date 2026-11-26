@@ -6,6 +6,8 @@ import { useReveal } from "@/lib/useReveal";
 import styles from "./MediaCard.module.css";
 
 export type MediaCardProps = {
+  /** A page that must show everything at once (no appearing on scroll). */
+  noReveal?: boolean;
   lang: "fr" | "en";
   tool: LogoTool;
   /** The tool's picture (the page passes its screenshot component). Without it, the card is the tool alone on a raised tile. */
@@ -31,7 +33,7 @@ export type MediaCardProps = {
 };
 
 /** A tool to discover: its picture, the tool, why it is here; the add button sits on the picture. */
-export default function MediaCard({ lang, tool, image, glow, category, price, badge, size = "l", reason, renderLink, add, localLogosOnly = false, dataTool }: MediaCardProps) {
+export default function MediaCard({ lang, tool, image, glow, category, price, badge, size = "l", reason, renderLink, add, localLogosOnly = false, dataTool, noReveal = false }: MediaCardProps) {
   const t = (fr: string, en: string) => (lang === "fr" ? fr : en);
   const reveal = useReveal<HTMLLIElement>();
   const mark = <Logo tool={tool} size={40} localOnly={localLogosOnly} />;
@@ -52,7 +54,7 @@ export default function MediaCard({ lang, tool, image, glow, category, price, ba
     </span>
   </>;
   return (
-    <li ref={reveal} className={styles.slot} data-size={size} data-discovery-tool={dataTool}>
+    <li ref={noReveal ? undefined : reveal} className={styles.slot} data-size={size} data-discovery-tool={dataTool}>
       {renderLink(styles.card, content)}
       {add && <button type="button" className={styles.action} data-media-add="" data-state={add.state} disabled={add.state !== "idle" || add.disabled} aria-busy={add.state === "pending" || undefined}
         aria-label={add.state === "pending" ? t(`Ajout de ${tool.name} en cours`, `Adding ${tool.name}`) : add.state === "added" ? t(`${tool.name} ajouté à ma stack`, `${tool.name} added to my stack`) : t(`Ajouter ${tool.name} à ma stack`, `Add ${tool.name} to my stack`)}

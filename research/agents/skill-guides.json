@@ -285,35 +285,20 @@
     {
       "id": "documents",
       "title": {
-        "fr": "Documents",
-        "en": "Documents"
+        "fr": "Documents et présentations",
+        "en": "Documents and presentations"
       },
       "lead": {
-        "fr": "Word, PDF : les fichiers que vos clients ouvrent.",
-        "en": "Word, PDF: the files your clients open."
+        "fr": "Word, PowerPoint : les fichiers que vos clients ouvrent.",
+        "en": "Word, PowerPoint: the files your clients open."
       },
       "skills": [
-        "docx"
+        "docx",
+        "pptx"
       ],
       "legacy": [
         "documents"
       ],
-      "mcp": []
-    },
-    {
-      "id": "presentations",
-      "title": {
-        "fr": "Présentations",
-        "en": "Presentations"
-      },
-      "lead": {
-        "fr": "Pitchs et restitutions en PowerPoint.",
-        "en": "Pitches and debriefs in PowerPoint."
-      },
-      "skills": [
-        "pptx"
-      ],
-      "legacy": [],
       "mcp": [
         "canva-mcp"
       ]
@@ -342,17 +327,14 @@
     {
       "id": "invoices",
       "title": {
-        "fr": "Devis et factures",
-        "en": "Quotes and invoices"
+        "fr": "Paiements",
+        "en": "Payments"
       },
       "lead": {
-        "fr": "Du devis au paiement.",
-        "en": "From quote to payment."
+        "fr": "Encaisser et suivre vos paiements.",
+        "en": "Take and follow your payments."
       },
-      "skills": [
-        "docx",
-        "xlsx"
-      ],
+      "skills": [],
       "legacy": [
         "finance"
       ],

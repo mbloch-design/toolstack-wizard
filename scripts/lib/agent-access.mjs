@@ -424,7 +424,9 @@ export function validateAiStacks(table, servers, skills) {
     const at = `stack IA ${stack?.id ?? "?"}`;
     if (!/^[a-z-]+$/.test(stack?.id || "") || ids.has(stack.id)) errors.push(`${at} : id unique requis`);
     ids.add(stack?.id);
-    for (const key of ["need", "setup", "cost", "pitfall"]) if (!isPair(stack?.[key])) errors.push(`${at} : ${key} fr/en`);
+    for (const key of ["need", "pitfall"]) if (!isPair(stack?.[key])) errors.push(`${at} : ${key} fr/en`);
+    // Setup time and cost are shown only when sourced: absent otherwise, never « à vérifier ».
+    for (const key of ["setup", "cost"]) if (key in (stack || {}) && (!isPair(stack[key]) || /à vérifier|to check/i.test(stack[key].fr + stack[key].en))) errors.push(`${at} : ${key} sourcé ou absent`);
     if (!Array.isArray(stack?.items) || stack.items.length < 2 || stack.items.length > 4) errors.push(`${at} : 2 à 4 éléments`);
     for (const item of stack?.items ?? []) {
       const known = item?.type === "mcp" ? serverSlugs.has(item.slug) : item?.type === "skill" ? skillSlugs.has(item.slug) : false;

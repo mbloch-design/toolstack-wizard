@@ -79,10 +79,10 @@ export function SheetNote({ children }: { children: ReactNode }) {
  * Another tool, as a row: its logo, name and one line (what is shared, its price and the gap),
  * the row itself opens it (renderMain gives a button or a link), an action on the right.
  */
-export function ToolRow({ logo, name, note, renderMain, action }: { logo: ReactNode; name: string; note?: ReactNode; renderMain: (className: string, content: ReactNode) => ReactNode; action?: ReactNode }) {
+export function ToolRow({ logo, name, note, renderMain, action, noReveal = false }: { /** A page that must show every row at once (no appearing on scroll). */ noReveal?: boolean; logo: ReactNode; name: string; note?: ReactNode; renderMain: (className: string, content: ReactNode) => ReactNode; action?: ReactNode }) {
   const reveal = useReveal<HTMLLIElement>();
   return (
-    <li ref={reveal} className={styles.toolRow}>
+    <li ref={noReveal ? undefined : reveal} className={styles.toolRow}>
       {renderMain(styles.toolMain, <>{logo}<span className={styles.rowText}><span className={styles.label}>{name}</span>{note && <span className={styles.note}>{note}</span>}</span></>)}
       {action}
     </li>

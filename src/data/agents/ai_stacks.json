@@ -20,14 +20,6 @@
           "slug": "stripe-mcp"
         }
       ],
-      "setup": {
-        "fr": "Skills : 2 min chacun ; Stripe : à vérifier",
-        "en": "Skills: 2 min each; Stripe: to check"
-      },
-      "cost": {
-        "fr": "À vérifier : le forfait Stripe n'est pas précisé",
-        "en": "To check: the Stripe plan is not stated"
-      },
       "pitfall": {
         "fr": "Une facture finalisée n'est pas envoyée : l'assistant ne l'envoie pas au client.",
         "en": "A finalised invoice is not sent: the assistant does not send it to the client."
@@ -53,14 +45,6 @@
           "slug": "notion-skills"
         }
       ],
-      "setup": {
-        "fr": "À vérifier",
-        "en": "To check"
-      },
-      "cost": {
-        "fr": "Notion : tous les forfaits ; Slack : à vérifier",
-        "en": "Notion: every plan; Slack: to check"
-      },
       "pitfall": {
         "fr": "Chez un client, l'admin décide : un invité Notion ne peut pas brancher d'assistant.",
         "en": "At a client's, the admin decides: a Notion guest cannot plug in an assistant."
@@ -82,14 +66,6 @@
           "slug": "canva-mcp"
         }
       ],
-      "setup": {
-        "fr": "Skill : 2 min ; Canva : à vérifier",
-        "en": "Skill: 2 min; Canva: to check"
-      },
-      "cost": {
-        "fr": "Canva : tous les comptes, y compris Free ; modèles de marque : forfait payant",
-        "en": "Canva: every account, including Free; brand templates: paid plan"
-      },
       "pitfall": {
         "fr": "Un premier jet reste un premier jet : une demande vague donne un résultat sage.",
         "en": "A first draft stays a first draft: a vague request gives a tame result."
