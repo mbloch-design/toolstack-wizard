@@ -838,6 +838,35 @@
   overflow-wrap: anywhere;
 }
 
+/* The analysis on a directory sheet: two by two (four in a row is too tight), labels in 12 and muted, text in 14, a 16 icon with a clear state. */
+.cues[data-plain] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.cueValue[data-ok] {
+  display: flex;
+  gap: var(--tt-space-2);
+  align-items: flex-start;
+}
+
+.cueValue[data-ok] svg {
+  flex: none;
+}
+
+.method {
+  display: grid;
+  gap: var(--tt-space-3);
+}
+
+.methodSummary {
+  composes: note from "../atoms.module.css";
+  width: fit-content;
+  color: var(--tt-ink);
+  text-decoration: underline;
+  text-underline-offset: var(--tt-space-1);
+  cursor: pointer;
+}
+
 .cueValue[data-ok="yes"] svg {
   color: var(--tt-gain-ink);
 }
@@ -914,7 +943,7 @@
 
 @media (width >= 1200px) {
   .cols {
-    grid-template-columns: minmax(0, 1fr) 380px;
+    grid-template-columns: minmax(0, 1fr) 340px;
     grid-template-areas: "head aside" "main aside";
     align-items: start;
     gap: 0 var(--tt-gap-head);
@@ -1074,8 +1103,8 @@
 
 .factLine {
   display: grid;
-  grid-template-columns: minmax(0, 9rem) minmax(0, 1fr);
-  gap: var(--tt-space-3);
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--tt-space-4);
   align-items: baseline;
 }
 
@@ -1085,10 +1114,13 @@
 }
 
 .factValue {
-  display: grid;
-  gap: var(--tt-space-1);
   min-width: 0;
   overflow-wrap: anywhere;
+  text-align: right;
+}
+
+.factLine dt {
+  white-space: nowrap;
 }
 
 .factNote {
@@ -1115,11 +1147,13 @@
   list-style: none;
 }
 
-.auditList li[data-result="fail"] a {
-  color: var(--tt-risk-ink);
+.auditItem {
+  display: grid;
+  gap: var(--tt-space-1);
 }
 
-.auditList li[data-result="warn"] a {
+/* An alert is amber, never red: the reason is said beside it, and the audit stays one click away. */
+.auditItem[data-result="alert"] a {
   color: var(--tt-review-ink);
 }
 

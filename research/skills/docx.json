@@ -270,7 +270,7 @@
     "grade": "B"
   },
   "vitality": {
-    "stars": 200311,
+    "stars": 200950,
     "last_update": "2026-11-16",
     "read_on": "2026-11-26"
   },
@@ -352,8 +352,8 @@
           "en": "Install Anthropic's Word skill: fetch the skills/docx folder from the anthropics/skills repository on GitHub, copy it into ~/.claude/skills/docx, then check that the SKILL.md file is there."
         },
         "where": {
-          "fr": "À coller dans Claude Code : il lit le dépôt, copie le dossier et vérifie. Dans Claude.ai, il n'y a rien à coller : le skill est déjà là, active-le avec son interrupteur.",
-          "en": "Paste it into Claude Code: it reads the repository, copies the folder and checks. In Claude.ai there is nothing to paste: the skill is already there, switch it on."
+          "fr": "À coller dans Claude Code : il récupère le dossier du skill et le copie au bon endroit.",
+          "en": "Paste it into Claude Code: it fetches the skill's folder and copies it to the right place."
         }
       }
     }
@@ -371,15 +371,24 @@
     "audits": [
       {
         "name": "Gen Agent Trust Hub",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/skills/docx/security/agent-trust-hub"
       },
       {
         "name": "Socket",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/skills/docx/security/socket"
       },
       {
         "name": "Snyk",
-        "result": "fail"
+        "result": "fail",
+        "url": "https://www.skills.sh/anthropics/skills/docx/security/snyk",
+        "audited_on": "2026-11-16",
+        "level": "critical",
+        "reason": {
+          "fr": "ses scripts LibreOffice compilent et chargent du code depuis un dossier temporaire prévisible",
+          "en": "its LibreOffice scripts compile and load code from a predictable temporary folder"
+        }
       }
     ]
   },

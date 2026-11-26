@@ -275,7 +275,7 @@
     "grade": "A"
   },
   "vitality": {
-    "stars": 37025,
+    "stars": 37059,
     "last_update": "2026-03-13",
     "read_on": "2026-11-26"
   },
@@ -302,15 +302,24 @@
     "audits": [
       {
         "name": "Gen Agent Trust Hub",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/status-report/security/agent-trust-hub"
       },
       {
         "name": "Socket",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/status-report/security/socket"
       },
       {
         "name": "Snyk",
-        "result": "warn"
+        "result": "warn",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/status-report/security/snyk",
+        "audited_on": "2026-09-14",
+        "level": "medium",
+        "reason": {
+          "fr": "il lit un outil de suivi et des discussions : un texte écrit par des tiers peut influencer l'IA",
+          "en": "it reads a tracker and chats: text written by others can steer the AI"
+        }
       }
     ]
   }

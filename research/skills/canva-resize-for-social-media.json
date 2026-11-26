@@ -271,7 +271,7 @@
     "grade": "A"
   },
   "vitality": {
-    "stars": 171,
+    "stars": 172,
     "last_update": "2026-11-20",
     "read_on": "2026-11-26"
   },
@@ -298,15 +298,18 @@
     "audits": [
       {
         "name": "Gen Agent Trust Hub",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/canva-sdks/canva-skills/canva-resize-for-social-media/security/agent-trust-hub"
       },
       {
         "name": "Socket",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/canva-sdks/canva-skills/canva-resize-for-social-media/security/socket"
       },
       {
         "name": "Snyk",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/canva-sdks/canva-skills/canva-resize-for-social-media/security/snyk"
       }
     ]
   }

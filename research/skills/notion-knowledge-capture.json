@@ -292,15 +292,18 @@
     "audits": [
       {
         "name": "Gen Agent Trust Hub",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/makenotion/claude-code-notion-plugin/notion-knowledge-capture/security/agent-trust-hub"
       },
       {
         "name": "Socket",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/makenotion/claude-code-notion-plugin/notion-knowledge-capture/security/socket"
       },
       {
         "name": "Snyk",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/makenotion/claude-code-notion-plugin/notion-knowledge-capture/security/snyk"
       }
     ]
   }

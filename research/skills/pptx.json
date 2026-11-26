@@ -280,7 +280,7 @@
     "grade": "B"
   },
   "vitality": {
-    "stars": 200311,
+    "stars": 200950,
     "last_update": "2026-11-16",
     "read_on": "2026-11-26"
   },
@@ -311,15 +311,24 @@
     "audits": [
       {
         "name": "Gen Agent Trust Hub",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/skills/pptx/security/agent-trust-hub"
       },
       {
         "name": "Socket",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/skills/pptx/security/socket"
       },
       {
         "name": "Snyk",
-        "result": "fail"
+        "result": "fail",
+        "url": "https://www.skills.sh/anthropics/skills/pptx/security/snyk",
+        "audited_on": "2026-11-16",
+        "level": "critical",
+        "reason": {
+          "fr": "ses scripts LibreOffice compilent et chargent du code depuis un dossier temporaire prévisible",
+          "en": "its LibreOffice scripts compile and load code from a predictable temporary folder"
+        }
       }
     ]
   }

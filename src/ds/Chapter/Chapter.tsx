@@ -37,6 +37,7 @@ export default function Chapter({ id, chapter, tone = "white", title, lead, widt
 }
 
 /** The chapters of a page, 96 apart (64 on a phone, the system's chapter gap). */
-export function Chapters({ children }: { children: ReactNode }) {
-  return <div className={styles.chapters}>{children}</div>;
+/** `compact`: a sheet with side columns, 48 between chapters and titles in 21 (a sheet's sections, not a page's chapters). */
+export function Chapters({ children, compact = false }: { children: ReactNode; compact?: boolean }) {
+  return <div className={styles.chapters} data-compact={compact || undefined}>{children}</div>;
 }

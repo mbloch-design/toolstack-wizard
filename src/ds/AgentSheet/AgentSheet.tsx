@@ -569,7 +569,7 @@ function SkillDirectorySheet({ skill, advice, lang, logo, reportHref, siblings, 
         </aside>
 
         <div className={styles.colMain}>
-          <Chapters>
+          <Chapters compact>
             {skill.summary_points && (
               <Chapter chapter="summary" width="wide" title={t("Résumé", "Summary")}>
                 <ul className={styles.summaryList}>{skill.summary_points.map((point) => <li key={point.fr}>{say(lang, point)}</li>)}</ul>
@@ -578,7 +578,6 @@ function SkillDirectorySheet({ skill, advice, lang, logo, reportHref, siblings, 
 
             {a && (
               <Chapter id="analyse" chapter="analysis" width="wide" title={t("Analyse ToolTrim", "ToolTrim's analysis")}>
-                {skill.risk && <p className={styles.reading}><span className={styles.strong}>{t("Risque : ", "Risk: ")}</span>{say(lang, skill.risk)}</p>}
                 <SkillAnalysis skill={skill} lang={lang} plain />
               </Chapter>
             )}
@@ -621,15 +620,16 @@ function SkillDirectorySheet({ skill, advice, lang, logo, reportHref, siblings, 
 /** The install block on the directories' model: underlined tabs, a segmented choice, a command field, a help line, then the buttons. */
 function SkillInstallPanel({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  const [where, setWhere] = useState<"code" | "web">("code");
+  // A skill for everyone starts on Claude.ai and Desktop (the document skills are already there: a switch); the others on Claude Code.
+  const [where, setWhere] = useState<"code" | "web">(forEveryone(skill) ? "web" : "code");
   const [scope, setScope] = useState<"project" | "global" | "once">("project");
   const [copied, setCopied] = useState<"" | "command" | "prompt" | "md">("");
   const guide = skill.install_guide!;
   const md = skill.skill_md;
   const mode = guide.code[scope];
-  // A prompt to paste into Claude Code, beside the command (the reference's « Command | Prompt »): the default way in for a skill that is for everyone.
+  // A prompt to paste into Claude Code, beside the command (the reference's « Command | Prompt »).
   const prompt = guide.code.prompt;
-  const [how, setHow] = useState<"prompt" | "command">(prompt && forEveryone(skill) ? "prompt" : "command");
+  const [how, setHow] = useState<"prompt" | "command">("command");
   const flash = (what: "command" | "prompt" | "md") => { setCopied(what); window.setTimeout(() => setCopied(""), 2000); };
   const copyPrompt = () => { if (prompt) void navigator.clipboard?.writeText(say(lang, prompt.text)).then(() => flash("prompt")); };
   const copyCommand = () => { void navigator.clipboard?.writeText(mode.command).then(() => flash("command")); };
@@ -688,12 +688,13 @@ function SkillInstallPanel({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
 }
 
 /** « 226,7 k » / « 226.7K »: a count the way a reader reads it. */
-const compact = (n: number, lang: Lang) => n >= 1000 ? `${(n / 1000).toFixed(1).replace(/\.0$/, "").replace(".", lang === "en" ? "." : ",")}${lang === "en" ? "K" : " k"}` : String(n);
+const compact = (n: number, lang: Lang) => n >= 1000 ? `${(Math.floor(n / 100) / 10).toFixed(1).replace(/\.0$/, "").replace(".", lang === "en" ? "." : ",")}${lang === "en" ? "K" : " k"}` : String(n);
 /** Below this many installs the figure says nothing about trust: it is kept in the data, not shown. */
 const MIN_INSTALLS_SHOWN = 100;
-const AUDIT_WORDS: Record<"pass" | "warn" | "fail", [string, string]> = { pass: ["OK", "pass"], warn: ["avertissement", "warning"], fail: ["échec", "fail"] };
+/** The services' own names, as a reader says them. */
+const AUDIT_NAME: Record<string, string> = { "Gen Agent Trust Hub": "Agent Trust Hub" };
 
-/** The facts column of a skill's sheet (the reference's right column): public figures with their source and date, then ours. A line without a sourced figure is left out. */
+/** The facts column of a skill's sheet (the reference's right column): one short line a fact, the figures right-aligned, then ours; the sources said once at the foot. A line without a sourced figure is left out. */
 function SkillFacts({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const m = skill.metrics!;
@@ -701,15 +702,16 @@ function SkillFacts({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
   const level = safetyLevel(skill.analysis);
   const licence = skill.analysis?.license.id && skill.analysis.license.id !== "unknown" ? skill.analysis.license.id : undefined;
   const ext = (href: string, label: string) => <a className={linkClass()} href={href} target="_blank" rel="noopener noreferrer">{label}<ArrowUpRight aria-hidden="true" /></a>;
-  const rows: { id: string; label: string; value: ReactNode; note?: ReactNode }[] = [
-    ...(m.installs >= MIN_INSTALLS_SHOWN ? [{ id: "installs", label: t("Installations", "Installs"), value: compact(m.installs, lang), note: <>{ext(m.source.url, m.source.label)}, {longDate(m.read_on, lang)}</> }] : []),
-    ...(v ? [{ id: "stars", label: t("Étoiles GitHub", "GitHub stars"), value: compact(v.stars, lang), note: <>{ext(m.repo_url, "GitHub")}, {longDate(v.read_on, lang)}</> }] : []),
-    { id: "first", label: t("Première apparition", "First seen"), value: longDate(m.first_seen, lang), note: <>{m.source.label}</> },
-    ...(v ? [{ id: "update", label: t("Dernière mise à jour", "Last update"), value: longDate(v.last_update, lang), note: <>GitHub</> }] : []),
+  const rows: { id: string; label: string; value: ReactNode }[] = [
+    ...(m.installs >= MIN_INSTALLS_SHOWN ? [{ id: "installs", label: t("Installations", "Installs"), value: compact(m.installs, lang) }] : []),
+    ...(v ? [{ id: "stars", label: t("Étoiles", "Stars"), value: compact(v.stars, lang) }] : []),
+    { id: "since", label: t("Depuis", "Since"), value: longDate(m.first_seen, lang) },
+    ...(v ? [{ id: "update", label: t("Mise à jour", "Updated"), value: longDate(v.last_update, lang) }] : []),
     { id: "repo", label: t("Dépôt", "Repository"), value: ext(m.repo_url, m.repo) },
     ...(licence ? [{ id: "licence", label: t("Licence", "Licence"), value: licence }] : []),
-    ...(level ? [{ id: "safety", label: t("Sécurité ToolTrim", "ToolTrim security"), value: <a href="#analyse" className={styles.safetyLink}><SafetyBadge lang={lang} level={level} /></a> }] : []),
+    ...(level ? [{ id: "safety", label: t("Sécurité", "Security"), value: <a href="#analyse" className={styles.safetyLink}><SafetyBadge lang={lang} level={level} /></a> }] : []),
   ];
+  const date = v && v.read_on !== m.read_on ? `${longDate(v.read_on, lang)} / ${longDate(m.read_on, lang)}` : longDate(m.read_on, lang);
   return (
     <section className={styles.asideCard} aria-label={t("Chiffres et sources", "Figures and sources")}>
       <h2 className={styles.adviceTitle}>{t("En chiffres", "In figures")}</h2>
@@ -717,7 +719,7 @@ function SkillFacts({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
         {rows.map((row) => (
           <div key={row.id} className={styles.factLine}>
             <dt className={styles.cueLabel}>{row.label}</dt>
-            <dd className={styles.factValue}>{row.value}{row.note && <span className={styles.factNote}>{row.note}</span>}</dd>
+            <dd className={styles.factValue}>{row.value}</dd>
           </div>
         ))}
       </dl>
@@ -725,11 +727,20 @@ function SkillFacts({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
         <div className={styles.audits}>
           <h3 className={styles.cueLabel}>{t("Audits tiers", "Third-party audits")}</h3>
           <ul className={styles.auditList}>
-            {m.audits.map((audit) => <li key={audit.name} data-result={audit.result}>{ext(m.source.url, `${audit.name} : ${AUDIT_WORDS[audit.result][lang === "en" ? 1 : 0]}`)}</li>)}
+            {m.audits.map((audit) => {
+              const name = AUDIT_NAME[audit.name] ?? audit.name;
+              const word = audit.result === "pass" ? t("aucune alerte", "no alert") : audit.reason ? t("alerte", "alert") : t("à vérifier", "to check");
+              return (
+                <li key={audit.name} className={styles.auditItem} data-result={audit.result === "pass" ? "pass" : "alert"}>
+                  {ext(audit.url, `${name} : ${word}`)}
+                  {audit.result !== "pass" && audit.reason && <span className={styles.factNote}>{raise(say(lang, audit.reason))}{audit.level === "critical" ? t(" (niveau critique selon Snyk)", " (critical level according to Snyk)") : ""}.</span>}
+                </li>
+              );
+            })}
           </ul>
-          <p className={styles.meta}>{t(`Relevés sur ${m.source.label}, le ${longDate(m.read_on, lang)}. Notre analyse reste la référence.`, `Read on ${m.source.label}, ${longDate(m.read_on, lang)}. Our analysis stays the reference.`)}</p>
         </div>
       )}
+      <p className={styles.factNote}>{t(`Sources : ${m.source.label}, GitHub · ${date}. Notre analyse reste la référence.`, `Sources: ${m.source.label}, GitHub · ${date}. Our analysis stays the reference.`)}</p>
     </section>
   );
 }
@@ -740,10 +751,13 @@ type SkillPack = { path: string; bytes: number; members: { slug: string; license
 function SkillPackCard({ pack, lang }: { pack: SkillPack; lang: Lang }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const size = `${Math.max(1, Math.round(pack.bytes / 1024))} ${lang === "en" ? "KB" : "Ko"}`;
+  const NAMES: Record<string, string> = { docx: "Word", xlsx: "Excel", pptx: "PowerPoint", pdf: "PDF" };
+  const list = pack.members.map((m) => NAMES[m.slug] ?? m.slug);
+  const joined = list.length > 1 ? `${list.slice(0, -1).join(", ")} ${t("et", "and")} ${list.at(-1)}` : list[0];
   return (
     <section className={styles.asideCard} aria-label={t("Pack de la catégorie", "Category pack")}>
-      <h2 className={styles.adviceTitle}>{t("Tous les skills Documents en un pack", "Every Documents skill in one pack")}</h2>
-      <p className={styles.text}>{t(`Un seul ZIP : ${pack.members.map((m) => m.slug).join(", ")}, tous sous licence ouverte. Dans Claude Code, dézippe-le dans ~/.claude/skills/. L'aide de Claude ne dit pas si un ZIP peut contenir plusieurs skills : dans Claude.ai, importe un ZIP par skill.`, `One ZIP: ${pack.members.map((m) => m.slug).join(", ")}, all under an open licence. In Claude Code, unzip it into ~/.claude/skills/. Claude's help does not say whether a ZIP can hold several skills: in Claude.ai, import one ZIP per skill.`)}</p>
+      <h2 className={styles.adviceTitle}>{t("Pack Documents", "Documents pack")}</h2>
+      <p className={styles.text}>{t(`${joined} en un seul ZIP.`, `${joined} in a single ZIP.`)}</p>
       <a {...buttonAttrs("secondary")} href={pack.path} download>{t(`Télécharger le pack (${size})`, `Download the pack (${size})`)}</a>
     </section>
   );
@@ -983,11 +997,14 @@ function SkillAnalysis({ skill, lang, plain = false }: { skill: SkillSheet; lang
   const ok: Record<string, boolean> = { scripts: a.scripts.length === 0, packages: a.packages.length === 0, network: a.network.length === 0, license: a.license.redistribute };
   const level = safetyLevel(a);
   return <>
-    <dl className={styles.cues}>
-      {rows.map((row) => <div key={row.id} className={styles.cue}><dt className={styles.cueLabel}>{row.label}</dt><dd className={styles.cueValue} data-ok={ok[row.id] ? "yes" : "no"}>{ok[row.id] ? <Check size={14} strokeWidth={1.5} aria-label={t("Rien à signaler", "Nothing to flag")} role="img" /> : <ShieldAlert size={14} strokeWidth={1.5} aria-label={t("À relire", "Worth a look")} role="img" />} {row.value}</dd></div>)}
+    <dl className={styles.cues} data-plain={plain || undefined}>
+      {rows.map((row) => <div key={row.id} className={styles.cue}><dt className={styles.cueLabel}>{row.label}</dt><dd className={styles.cueValue} data-ok={ok[row.id] ? "yes" : "no"}>{ok[row.id] ? <Check size={16} strokeWidth={1.5} aria-label={t("Rien à signaler", "Nothing to flag")} role="img" /> : <ShieldAlert size={16} strokeWidth={1.5} aria-label={t("À relire", "Worth a look")} role="img" />} {row.value}</dd></div>)}
     </dl>
     {level && <p className={styles.reading}><span className={styles.strong}>{say(lang, SAFETY_WORDS[level].sentence)}</span></p>}
-    <p className={styles.meta}>{t("Trois niveaux, tirés des scripts, des installations et des appels internet repérés, et d'eux seuls. Sûr : aucun des trois. À relire : il lance des scripts ou demande des installations sur ton ordinateur, sans appel internet repéré. Prudence : un appel internet est repéré. La licence est indiquée à part : elle dit si tu peux copier le skill, pas s'il est sûr. ", "Three levels, drawn from the scripts, the installs and the internet calls found, and nothing else. Safe: none of the three. Review: it runs scripts or asks for installs on your computer, with no internet call found. Careful: an internet call is found. The licence is shown apart: it says whether you may copy the skill, not whether it is safe. ")}{t(`Analyse du ${longDate(a.checked_on, lang)}. Un script cherche des commandes et des mots dans le SKILL.md : c'est un repérage, pas une garantie. Il ne voit pas ce que contiennent les scripts eux-mêmes.`, `Analysis of ${longDate(a.checked_on, lang)}. A script searches the SKILL.md for commands and words: it is a scan, not a guarantee. It does not see what the scripts themselves contain.`)}</p>
+    <details className={styles.method}>
+      <summary className={styles.methodSummary}>{t("Comment on classe", "How we classify")}</summary>
+      <p className={styles.meta}>{t("Trois niveaux, tirés des scripts, des installations et des appels internet repérés, et d'eux seuls. Sûr : aucun des trois. À relire : il lance des scripts ou demande des installations sur ton ordinateur, sans appel internet repéré. Prudence : un appel internet est repéré. La licence est indiquée à part : elle dit si tu peux copier le skill, pas s'il est sûr. ", "Three levels, drawn from the scripts, the installs and the internet calls found, and nothing else. Safe: none of the three. Review: it runs scripts or asks for installs on your computer, with no internet call found. Careful: an internet call is found. The licence is shown apart: it says whether you may copy the skill, not whether it is safe. ")}{t(`Analyse du ${longDate(a.checked_on, lang)}. Un script cherche des commandes et des mots dans le SKILL.md : c'est un repérage, pas une garantie. Il ne voit pas ce que contiennent les scripts eux-mêmes.`, `Analysis of ${longDate(a.checked_on, lang)}. A script searches the SKILL.md for commands and words: it is a scan, not a guarantee. It does not see what the scripts themselves contain.`)}</p>
+    </details>
   </>;
 }
 

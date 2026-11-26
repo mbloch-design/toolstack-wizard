@@ -283,7 +283,7 @@
     "grade": "A"
   },
   "vitality": {
-    "stars": 37025,
+    "stars": 37059,
     "last_update": "2026-03-13",
     "read_on": "2026-11-26"
   },
@@ -310,15 +310,24 @@
     "audits": [
       {
         "name": "Gen Agent Trust Hub",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/seo-audit/security/agent-trust-hub"
       },
       {
         "name": "Socket",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/seo-audit/security/socket"
       },
       {
         "name": "Snyk",
-        "result": "warn"
+        "result": "warn",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/seo-audit/security/snyk",
+        "audited_on": "2026-09-14",
+        "level": "medium",
+        "reason": {
+          "fr": "il lit des pages web et des résultats de recherche : un contenu externe peut influencer l'IA",
+          "en": "it reads web pages and search results: outside content can steer the AI"
+        }
       }
     ]
   }

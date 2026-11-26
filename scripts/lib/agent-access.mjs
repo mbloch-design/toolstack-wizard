@@ -347,7 +347,7 @@ export function validateSkillSheet(skill, { catalogSlugs, serverSlugs } = {}) {
   if ("metrics" in (skill || {})) {
     const m = skill.metrics, url = /^https:\/\/www\.skills\.sh\/[\w.-]+\/[\w.-]+\/[\w.-]+$/;
     if (!(DATE.test(m?.read_on || "") && url.test(m?.source?.url || "") && isText(m?.repo) && /^https:\/\/github\.com\//.test(m?.repo_url || "") && Number.isInteger(m?.installs) && m.installs >= 0 && DATE.test(m?.first_seen || "")
-      && Array.isArray(m?.audits) && m.audits.every((x) => isText(x?.name) && ["pass", "warn", "fail"].includes(x?.result)))) errors.push(`${at} : metrics (read_on, source skills.sh, repo, repo_url, installs, first_seen, audits pass|warn|fail)`);
+      && Array.isArray(m?.audits) && m.audits.every((x) => isText(x?.name) && ["pass", "warn", "fail"].includes(x?.result) && /^https:\/\/www\.skills\.sh\/[\w.-]+\/[\w.-]+\/[\w.-]+\/security\/(agent-trust-hub|socket|snyk)$/.test(x?.url || "") && (!("reason" in x) || isPair(x.reason)) && (!("audited_on" in x) || DATE.test(x.audited_on))))) errors.push(`${at} : metrics (read_on, source skills.sh, repo, repo_url, installs, first_seen, audits pass|warn|fail)`);
   }
   if ("summary_points" in (skill || {}) && !(Array.isArray(skill.summary_points) && skill.summary_points.length >= 3 && skill.summary_points.length <= 4 && skill.summary_points.every((x) => isPair(x) && x.fr.length <= 170 && x.en.length <= 170))) errors.push(`${at} : summary_points (3 ou 4 phrases fr/en de 170 signes au plus)`);
   if ("install_guide" in (skill || {})) {

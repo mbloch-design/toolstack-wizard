@@ -66,6 +66,20 @@
   }
 }
 
+/* A sheet with side columns (the skills' directory sheet): 48 between chapters, titles in 21, 24 from a title to its content. */
+.chapters[data-compact] {
+  gap: var(--tt-space-12);
+}
+
+.chapters[data-compact] .band {
+  gap: var(--tt-space-6);
+}
+
+.chapters[data-compact] .title {
+  font: var(--tt-title-m-font);
+  letter-spacing: var(--tt-title-m-tracking);
+}
+
 .body {
   display: grid;
   gap: var(--tt-gap-group);

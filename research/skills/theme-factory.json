@@ -271,7 +271,7 @@
     "grade": "A"
   },
   "vitality": {
-    "stars": 200851,
+    "stars": 200950,
     "last_update": "2026-04-20",
     "read_on": "2026-11-26"
   },
@@ -298,15 +298,18 @@
     "audits": [
       {
         "name": "Gen Agent Trust Hub",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/skills/theme-factory/security/agent-trust-hub"
       },
       {
         "name": "Socket",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/skills/theme-factory/security/socket"
       },
       {
         "name": "Snyk",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/skills/theme-factory/security/snyk"
       }
     ]
   }

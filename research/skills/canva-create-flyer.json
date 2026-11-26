@@ -275,7 +275,7 @@
     "grade": "A"
   },
   "vitality": {
-    "stars": 171,
+    "stars": 172,
     "last_update": "2026-11-25",
     "read_on": "2026-11-26"
   },
@@ -302,15 +302,24 @@
     "audits": [
       {
         "name": "Gen Agent Trust Hub",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/canva-sdks/canva-skills/canva-create-flyer/security/agent-trust-hub"
       },
       {
         "name": "Socket",
-        "result": "pass"
+        "result": "pass",
+        "url": "https://www.skills.sh/canva-sdks/canva-skills/canva-create-flyer/security/socket"
       },
       {
         "name": "Snyk",
-        "result": "warn"
+        "result": "warn",
+        "url": "https://www.skills.sh/canva-sdks/canva-skills/canva-create-flyer/security/snyk",
+        "audited_on": "2026-11-26",
+        "level": "medium",
+        "reason": {
+          "fr": "il récupère des adresses publiques que tu fournis : un contenu externe peut influencer l'IA",
+          "en": "it fetches public addresses you provide: outside content can steer the AI"
+        }
       }
     ]
   }

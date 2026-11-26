@@ -11334,7 +11334,7 @@
         "grade": "A"
       },
       "vitality": {
-        "stars": 171,
+        "stars": 172,
         "last_update": "2026-11-25",
         "read_on": "2026-11-26"
       },
@@ -11361,15 +11361,24 @@
         "audits": [
           {
             "name": "Gen Agent Trust Hub",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/canva-sdks/canva-skills/canva-create-flyer/security/agent-trust-hub"
           },
           {
             "name": "Socket",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/canva-sdks/canva-skills/canva-create-flyer/security/socket"
           },
           {
             "name": "Snyk",
-            "result": "warn"
+            "result": "warn",
+            "url": "https://www.skills.sh/canva-sdks/canva-skills/canva-create-flyer/security/snyk",
+            "audited_on": "2026-11-26",
+            "level": "medium",
+            "reason": {
+              "fr": "il récupère des adresses publiques que tu fournis : un contenu externe peut influencer l'IA",
+              "en": "it fetches public addresses you provide: outside content can steer the AI"
+            }
           }
         ]
       },
@@ -11649,7 +11658,7 @@
         "grade": "A"
       },
       "vitality": {
-        "stars": 171,
+        "stars": 172,
         "last_update": "2026-11-20",
         "read_on": "2026-11-26"
       },
@@ -11676,15 +11685,18 @@
         "audits": [
           {
             "name": "Gen Agent Trust Hub",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/canva-sdks/canva-skills/canva-resize-for-social-media/security/agent-trust-hub"
           },
           {
             "name": "Socket",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/canva-sdks/canva-skills/canva-resize-for-social-media/security/socket"
           },
           {
             "name": "Snyk",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/canva-sdks/canva-skills/canva-resize-for-social-media/security/snyk"
           }
         ]
       },
@@ -12100,7 +12112,7 @@
         "grade": "A"
       },
       "vitality": {
-        "stars": 37025,
+        "stars": 37059,
         "last_update": "2026-03-13",
         "read_on": "2026-11-26"
       },
@@ -12127,15 +12139,18 @@
         "audits": [
           {
             "name": "Gen Agent Trust Hub",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/design-critique/security/agent-trust-hub"
           },
           {
             "name": "Socket",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/design-critique/security/socket"
           },
           {
             "name": "Snyk",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/design-critique/security/snyk"
           }
         ]
       },
@@ -12413,7 +12428,7 @@
         "grade": "B"
       },
       "vitality": {
-        "stars": 200311,
+        "stars": 200950,
         "last_update": "2026-11-16",
         "read_on": "2026-11-26"
       },
@@ -12495,8 +12510,8 @@
               "en": "Install Anthropic's Word skill: fetch the skills/docx folder from the anthropics/skills repository on GitHub, copy it into ~/.claude/skills/docx, then check that the SKILL.md file is there."
             },
             "where": {
-              "fr": "À coller dans Claude Code : il lit le dépôt, copie le dossier et vérifie. Dans Claude.ai, il n'y a rien à coller : le skill est déjà là, active-le avec son interrupteur.",
-              "en": "Paste it into Claude Code: it reads the repository, copies the folder and checks. In Claude.ai there is nothing to paste: the skill is already there, switch it on."
+              "fr": "À coller dans Claude Code : il récupère le dossier du skill et le copie au bon endroit.",
+              "en": "Paste it into Claude Code: it fetches the skill's folder and copies it to the right place."
             }
           }
         }
@@ -12514,15 +12529,24 @@
         "audits": [
           {
             "name": "Gen Agent Trust Hub",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/skills/docx/security/agent-trust-hub"
           },
           {
             "name": "Socket",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/skills/docx/security/socket"
           },
           {
             "name": "Snyk",
-            "result": "fail"
+            "result": "fail",
+            "url": "https://www.skills.sh/anthropics/skills/docx/security/snyk",
+            "audited_on": "2026-11-16",
+            "level": "critical",
+            "reason": {
+              "fr": "ses scripts LibreOffice compilent et chargent du code depuis un dossier temporaire prévisible",
+              "en": "its LibreOffice scripts compile and load code from a predictable temporary folder"
+            }
           }
         ]
       },
@@ -14346,15 +14370,18 @@
         "audits": [
           {
             "name": "Gen Agent Trust Hub",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/makenotion/claude-code-notion-plugin/notion-knowledge-capture/security/agent-trust-hub"
           },
           {
             "name": "Socket",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/makenotion/claude-code-notion-plugin/notion-knowledge-capture/security/socket"
           },
           {
             "name": "Snyk",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/makenotion/claude-code-notion-plugin/notion-knowledge-capture/security/snyk"
           }
         ]
       },
@@ -14862,7 +14889,7 @@
         "grade": "A"
       },
       "vitality": {
-        "stars": 200851,
+        "stars": 200950,
         "last_update": "2026-11-14",
         "read_on": "2026-11-26"
       },
@@ -14889,15 +14916,18 @@
         "audits": [
           {
             "name": "Gen Agent Trust Hub",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/skills/pdf/security/agent-trust-hub"
           },
           {
             "name": "Socket",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/skills/pdf/security/socket"
           },
           {
             "name": "Snyk",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/skills/pdf/security/snyk"
           }
         ]
       },
@@ -15185,7 +15215,7 @@
         "grade": "B"
       },
       "vitality": {
-        "stars": 200311,
+        "stars": 200950,
         "last_update": "2026-11-16",
         "read_on": "2026-11-26"
       },
@@ -15216,15 +15246,24 @@
         "audits": [
           {
             "name": "Gen Agent Trust Hub",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/skills/pptx/security/agent-trust-hub"
           },
           {
             "name": "Socket",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/skills/pptx/security/socket"
           },
           {
             "name": "Snyk",
-            "result": "fail"
+            "result": "fail",
+            "url": "https://www.skills.sh/anthropics/skills/pptx/security/snyk",
+            "audited_on": "2026-11-16",
+            "level": "critical",
+            "reason": {
+              "fr": "ses scripts LibreOffice compilent et chargent du code depuis un dossier temporaire prévisible",
+              "en": "its LibreOffice scripts compile and load code from a predictable temporary folder"
+            }
           }
         ]
       },
@@ -15515,7 +15554,7 @@
         "grade": "A"
       },
       "vitality": {
-        "stars": 37025,
+        "stars": 37059,
         "last_update": "2026-03-13",
         "read_on": "2026-11-26"
       },
@@ -15542,15 +15581,24 @@
         "audits": [
           {
             "name": "Gen Agent Trust Hub",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/seo-audit/security/agent-trust-hub"
           },
           {
             "name": "Socket",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/seo-audit/security/socket"
           },
           {
             "name": "Snyk",
-            "result": "warn"
+            "result": "warn",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/seo-audit/security/snyk",
+            "audited_on": "2026-09-14",
+            "level": "medium",
+            "reason": {
+              "fr": "il lit des pages web et des résultats de recherche : un contenu externe peut influencer l'IA",
+              "en": "it reads web pages and search results: outside content can steer the AI"
+            }
           }
         ]
       },
@@ -15950,7 +15998,7 @@
         "grade": "A"
       },
       "vitality": {
-        "stars": 37025,
+        "stars": 37059,
         "last_update": "2026-03-13",
         "read_on": "2026-11-26"
       },
@@ -15977,15 +16025,24 @@
         "audits": [
           {
             "name": "Gen Agent Trust Hub",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/status-report/security/agent-trust-hub"
           },
           {
             "name": "Socket",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/status-report/security/socket"
           },
           {
             "name": "Snyk",
-            "result": "warn"
+            "result": "warn",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/status-report/security/snyk",
+            "audited_on": "2026-09-14",
+            "level": "medium",
+            "reason": {
+              "fr": "il lit un outil de suivi et des discussions : un texte écrit par des tiers peut influencer l'IA",
+              "en": "it reads a tracker and chats: text written by others can steer the AI"
+            }
           }
         ]
       },
@@ -16897,7 +16954,7 @@
         "grade": "A"
       },
       "vitality": {
-        "stars": 200851,
+        "stars": 200950,
         "last_update": "2026-04-20",
         "read_on": "2026-11-26"
       },
@@ -16924,15 +16981,18 @@
         "audits": [
           {
             "name": "Gen Agent Trust Hub",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/skills/theme-factory/security/agent-trust-hub"
           },
           {
             "name": "Socket",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/skills/theme-factory/security/socket"
           },
           {
             "name": "Snyk",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/skills/theme-factory/security/snyk"
           }
         ]
       },
@@ -18580,7 +18640,7 @@
         "grade": "A"
       },
       "vitality": {
-        "stars": 200311,
+        "stars": 200950,
         "last_update": "2026-11-16",
         "read_on": "2026-11-26"
       },
@@ -18611,15 +18671,18 @@
         "audits": [
           {
             "name": "Gen Agent Trust Hub",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/skills/xlsx/security/agent-trust-hub"
           },
           {
             "name": "Socket",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/skills/xlsx/security/socket"
           },
           {
             "name": "Snyk",
-            "result": "pass"
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/skills/xlsx/security/snyk"
           }
         ]
       },

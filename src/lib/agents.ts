@@ -154,7 +154,7 @@ export interface SkillSheet {
   layout?: "directory"; tags?: Pair[];
   install_guide?: { claude_web: { steps: Pair[] }; code: Record<"project" | "global" | "once", { command: string; where: Pair }> & { prompt?: { text: Pair; where: Pair } } };
   /** The reference sheet (skills.sh): public figures, each with its source and date; third-party audits as the service shows them. */
-  metrics?: { read_on: string; source: { label: string; url: string }; repo: string; repo_url: string; installs: number; first_seen: string; audits: { name: string; result: "pass" | "warn" | "fail" }[] };
+  metrics?: { read_on: string; source: { label: string; url: string }; repo: string; repo_url: string; installs: number; first_seen: string; audits: { name: string; result: "pass" | "warn" | "fail"; /** The service's own page for this audit. */ url: string; audited_on?: string; /** Snyk's own risk word, when it gives one. */ level?: string; /** Why, in our words, from the audit page. */ reason?: Pair }[] };
   /** Four points of ours before the SKILL.md: what it does, when to use it, what it does not do. */
   summary_points?: Pair[];
   /** The SKILL.md we serve (only under a licence that allows it), and where it comes from. */
