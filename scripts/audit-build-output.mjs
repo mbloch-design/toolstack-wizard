@@ -52,8 +52,7 @@ const budgets = {
   // on file count and total bytes, which would have stopped the Vercel build.
   // 2026-11-26: skills restructure pilot (R4): the entry page, /skills/all, a need, two kits and a vendor guide,
   // FR/EN, plus three document skill sheets. Measured 15,5xx files; byte ceilings unchanged.
-  // 2026-11-26 (2): the three AI stacks' pages, FR/EN (six files).
-  files: 15_560,
+  files: 15_540,
   // Four-listing release: measured total 850.2 MiB after Pixlr addition.
   // 2026-10-02 (US-NAV-01): search and menu buttons in the shared topbar add
   // about 2 KB of markup and critical CSS to each of the ~13,100 pages, plus

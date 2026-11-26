@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect } from "storybook/test";
 import { SafetyBadge } from "../AgentSheet/AgentSheet";
 import { agentsCompare } from "@/lib/agentsFaq";
-import { AgentCards, AgentStacks, AgentsCompare, AgentsTrust, SkillMark, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
+import { AgentCards, AgentsCompare, AgentsTrust, SkillMark, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import kitsData from "@/data/agents/kits.json";
@@ -74,12 +74,10 @@ export const CardsRefined: Story = {
 /** The end of « Outils pour l'IA »: the AI stacks (a need, its skills and servers with their kind, set-up, cost, trap), the one-minute FAQ, the trust band. */
 export const AgentsEnd: Story = {
   render: (_args, context) => <div style={{ display: "grid", gap: 96 }}>
-    <AgentStacks lang={context.globals.lang} link={link} stacks={[{ id: "a", need: { fr: "Préparer un pitch client", en: "Prepare a client pitch" }, items: [{ type: "skill", name: "PowerPoint", short: "PowerPoint", to: "/skills/pptx", mark: <span>P</span> }, { type: "mcp", name: "Canva", short: "Canva", to: "/mcp/canva-mcp", mark: <span>C</span> }], setup: { fr: "À vérifier", en: "To check" }, cost: { fr: "À vérifier", en: "To check" }, pitfall: { fr: "Un premier jet reste un premier jet.", en: "A first draft stays a first draft." } }]} />
-    <AgentsCompare lang={context.globals.lang} columns={agentsCompare(context.globals.lang)} link={link} marks={{ mcp: <span>N</span>, skill: <SkillMark square size={32} icon={<FileText size={20} />} /> }} />
+    <AgentsCompare lang={context.globals.lang} columns={agentsCompare(context.globals.lang)} marks={{ mcp: <span>N</span>, skill: <SkillMark square size={32} icon={<FileText size={20} />} /> }} />
     <AgentsTrust lang={context.globals.lang} link={link} checkedOn="2026-11-26" />
   </div>,
   play: async ({ canvasElement }) => {
-    await expect(canvasElement.querySelectorAll("li[class*=stackCard]")).toHaveLength(1);
     await expect(canvasElement.querySelectorAll("section[class*=compareColumn]")).toHaveLength(2);
   },
 };

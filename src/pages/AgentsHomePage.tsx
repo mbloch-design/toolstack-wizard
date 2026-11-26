@@ -18,7 +18,7 @@ import Button, { LinkArrow, TextButton, linkClass } from "@/ds/Button/Button";
 import PinToolButton from "@/components/PinToolButton";
 import { ClientMark } from "@/ds/AgentSheet/AgentSheet";
 import type { ClientId } from "@/lib/agentClients";
-import { AgentCards, AgentMore, AgentStacks, AgentsCompare, AgentsTrust, SkillMark, type AgentCardData, type AiStack, type GuideLink } from "@/ds/SkillGuides/SkillGuides";
+import { AgentCards, AgentMore, AgentsCompare, AgentsTrust, SkillMark, type AgentCardData, type GuideLink } from "@/ds/SkillGuides/SkillGuides";
 import { atoms } from "@/ds/atoms";
 import { BarChart3, ClipboardCheck, Cloud, Eye, FileText, Globe, Laptop2, Lock, Megaphone, Palette, Pencil, Plug, Receipt, UserRound, Workflow } from "@/lib/icons";
 import { applyAgentsSeo, cleanupSeo } from "@/lib/seo";
@@ -30,7 +30,7 @@ import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import mcpIndex from "@/data/agents/mcp_index.json";
 import skillsIndex from "@/data/agents/skills_index.json";
-import { buildStacks, skillIcon, skillPalette, cardLineOf } from "@/pages/agentStacks";
+import { skillIcon, skillPalette, cardLineOf } from "@/pages/agentCardParts";
 
 /*
  * « Outils pour l'IA » (/agents) on the hubs' template, like /tools (R4, 26/11/2026): the title alone, the filter chips and
@@ -69,7 +69,7 @@ const AgentsHomePage = () => {
   const assistantName = assistant === "other" ? null : ASSISTANT_LABELS[assistant][0];
   const word = (task: Task) => say(lang, task.title);
 
-  const ids = ["all", "stacks", "mcp", "skills", ...TASKS.map((task) => task.id)];
+  const ids = ["all", "mcp", "skills", ...TASKS.map((task) => task.id)];
   const filter = ids.includes(searchParams.get("rayon") ?? "") ? searchParams.get("rayon")! : "all";
   const setFilter = (id: string) => setSearchParams((params) => { const next = new URLSearchParams(params); if (id === "all") next.delete("rayon"); else next.set("rayon", id); return next; }, { replace: true, preventScrollReset: true });
 
@@ -154,12 +154,11 @@ const AgentsHomePage = () => {
 
   const intros = agentsIntros(lang);
   const notion = toolOf("notion");
-  const stacks: AiStack[] = buildStacks(lang, SERVERS, SKILLS, toolOf, toolName);
   // A skill belongs to a task by name, or by its old category only when it is one of ours for freelancers (a full sheet).
   const inTask = (task: Task, skill: SkillCard) => task.skills.includes(skill.slug) || (!!skill.recommended && skill.category !== null && task.legacy.includes(skill.category));
   const taskSections = TASKS.map((task) => ({ task, mcp: task.mcp.map((slug) => SERVERS.find((card) => card.slug === slug)).filter((card): card is McpCard => !!card), skills: SKILLS.filter((skill) => inTask(task, skill)) }))
     .filter((entry) => entry.mcp.length + entry.skills.length > 0);
-  // The tasks live behind their chips only: the home page is the stacks, the servers and the skills.
+  // The tasks live behind their chips only: the home page is the servers and the skills.
   const checkedOn = [...SERVERS.map((card) => card.verified_on), ...SKILLS.map((skill) => skill.checked_on ?? "")].sort().at(-1) ?? "";
   const all = filter === "all";
   const seeAll = (id: string) => <TextButton onClick={() => setFilter(id)}>{t("Tout voir", "See all")}</TextButton>;
@@ -174,7 +173,6 @@ const AgentsHomePage = () => {
           stuck={false}
           navLabel={t("Filtrer", "Filter") as string}
           pills={[{ id: "all", label: t("Tout", "All") as string, active: all, onClick: () => setFilter("all") },
-            { id: "stacks", label: t("Stacks IA", "AI stacks") as string, active: filter === "stacks", onClick: () => setFilter("stacks") },
             { id: "mcp", label: t("Serveurs MCP", "MCP servers") as string, active: filter === "mcp", onClick: () => setFilter("mcp") },
             { id: "skills", label: "Skills", active: filter === "skills", onClick: () => setFilter("skills") },
             ...taskSections.map(({ task }) => ({ id: task.id, label: word(task), active: filter === task.id, onClick: () => setFilter(task.id) }))]}
@@ -190,12 +188,6 @@ const AgentsHomePage = () => {
         {all && featured.length > 0 && (
           <CatalogSection id="agents-featured-title" title={t("À la une", "Featured")}>
             <MediaCards label={t("À la une", "Featured") as string}>{featured}</MediaCards>
-          </CatalogSection>
-        )}
-
-        {(all || filter === "stacks") && (
-          <CatalogSection id="agents-stacks-title" title={t("Stacks IA", "AI stacks")} count={stacks.length} action={all ? seeAll("stacks") : undefined}>
-            <AgentStacks lang={lang} stacks={stacks} link={link} />
           </CatalogSection>
         )}
 
@@ -225,7 +217,7 @@ const AgentsHomePage = () => {
         {all && (
           <>
             <CatalogSection id="agents-compare-title" title={t("Serveur MCP ou skill ?", "MCP server or skill?")}>
-              <AgentsCompare lang={lang} columns={agentsCompare(lang)} link={link}
+              <AgentsCompare lang={lang} columns={agentsCompare(lang)}
                 marks={{ mcp: notion ? <Logo tool={notion} size={32} fallback={<Plug />} /> : <Plug />, skill: <SkillMark square size={32} icon={<FileText />} palette="sky" /> }} />
             </CatalogSection>
             <AgentsTrust lang={lang} link={link} checkedOn={checkedOn} />

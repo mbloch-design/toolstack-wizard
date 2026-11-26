@@ -230,17 +230,6 @@ export function skillStartSeo(lang: Lang): AgentsSeo {
 }
 
 /** The guides' pages (R4, 26/11/2026): a need (« Documents et livrables ») and a vendor's guide, trail hub > skills > page. */
-/** A stack's page (/agents/stacks/:id): its need as the title, the elements and the trap in the description. */
-export function stackSeo(stack: { id: string; need: Pair; pitfall: Pair; items: unknown[] }, lang: Lang): AgentsSeo {
-  const need = pick(lang, stack.need);
-  const title = firstFit([need, two(lang, `${need} : le stack IA`, `${need}: the AI stack`)]);
-  const description = clip(two(lang, `${need} : ${stack.items.length} éléments à brancher ensemble, et le piège à éviter. ${pick(lang, stack.pitfall)}`, `${need}: ${stack.items.length} elements to plug in together, and the trap to avoid. ${pick(lang, stack.pitfall)}`), 155);
-  const url = `${AGENTS_SEO_BASE}/${lang}/agents/stacks/${stack.id}`;
-  const trail: TrailStep[] = [{ label: pick(lang, AGENTS_LABELS.all), path: "/agents" }, { label: need }];
-  const jsonLd = { "@context": "https://schema.org", "@graph": [breadcrumbLd(lang, trail, url)] };
-  return { title, description, url, jsonLd, trail };
-}
-
 export function skillGuideSeo(kind: "need" | "vendor" | "kit", guide: { id: string; title: Pair; lead?: Pair; tagline?: Pair; publisher?: string }, lang: Lang): AgentsSeo {
   const name = pick(lang, guide.title);
   const title = firstFit([name, kind === "need" ? two(lang, "Skills pour vos livrables", "Skills for your deliverables") : kind === "kit" ? two(lang, `Skills pour ${name}`, `Skills for ${name}`) : name]);
