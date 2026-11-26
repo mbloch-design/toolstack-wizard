@@ -225,7 +225,7 @@ const SKILL_KEYS = new Set(["slug", "name", "publisher", "official", "host_tool"
   // A sheet laid out like the directories (26/11/2026): chips, a step-by-step install card per assistant.
   "layout", "tags", "install_guide",
   // The reference sheet (26/11/2026, skills.sh): public figures with their source and date, and four points of ours before the SKILL.md.
-  "metrics", "summary_points"]);
+  "metrics", "summary_points", "logo_tool"]);
 const isPair = (value) => value && isText(value.fr) && isText(value.en);
 
 function validateInstall(rows, at, errors) {

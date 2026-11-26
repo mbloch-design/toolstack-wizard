@@ -17,6 +17,12 @@
   height: 32px;
 }
 
+.tile[data-size="56"] {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--tt-r-tile);
+}
+
 .tile[data-size="24"] {
   width: 24px;
   height: 24px;

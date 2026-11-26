@@ -12466,11 +12466,25 @@
           "steps": [
             {
               "fr": "Ouvre Settings > Capabilities et active « Create and edit files » (forfait individuel).",
-              "en": "Open Settings > Capabilities and turn on “Create and edit files” (individual plan)."
+              "en": "Open Settings > Capabilities and turn on “Create and edit files” (individual plan).",
+              "link": {
+                "url": "https://claude.ai/settings/capabilities",
+                "label": {
+                  "fr": "Ouvrir les réglages de Claude",
+                  "en": "Open Claude's settings"
+                }
+              }
             },
             {
               "fr": "Ouvre Customize > Skills.",
-              "en": "Open Customize > Skills."
+              "en": "Open Customize > Skills.",
+              "link": {
+                "url": "https://claude.ai/customize/skills",
+                "label": {
+                  "fr": "Ouvrir les skills de Claude",
+                  "en": "Open Claude's skills"
+                }
+              }
             },
             {
               "fr": "Vérifie que le skill « docx » est activé : c'est l'interrupteur.",
@@ -12544,8 +12558,8 @@
             "audited_on": "2026-11-16",
             "level": "critical",
             "reason": {
-              "fr": "ses scripts LibreOffice compilent et chargent du code depuis un dossier temporaire prévisible",
-              "en": "its LibreOffice scripts compile and load code from a predictable temporary folder"
+              "fr": "ses scripts exécutent du code sur ton ordinateur pour créer le fichier",
+              "en": "its scripts run code on your computer to create the file"
             }
           }
         ]
@@ -12568,6 +12582,7 @@
           "en": "It does not replace your review: it runs scripts to build the file, so reread the result before sending it."
         }
       ],
+      "logo_tool": "microsoft-365",
       "host_name": "Claude"
     },
     {
@@ -15261,8 +15276,8 @@
             "audited_on": "2026-11-16",
             "level": "critical",
             "reason": {
-              "fr": "ses scripts LibreOffice compilent et chargent du code depuis un dossier temporaire prévisible",
-              "en": "its LibreOffice scripts compile and load code from a predictable temporary folder"
+              "fr": "ses scripts exécutent du code sur ton ordinateur pour créer le fichier",
+              "en": "its scripts run code on your computer to create the file"
             }
           }
         ]

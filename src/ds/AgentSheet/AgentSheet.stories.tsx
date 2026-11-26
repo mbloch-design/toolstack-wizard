@@ -311,6 +311,9 @@ export const SkillComplete: Story = {
     // Laid out like the directories: the head carries the one line, the chips and a free's view; no counters.
     await expect(chapters(canvasElement)).toEqual(["head", "summary", "analysis", "skillmd", "author", "annex"]);
     await expect(canvas.getByRole("heading", { level: 2, name: fr ? /Analyse ToolTrim/ : /ToolTrim's analysis/ })).toBeVisible();
+    // A skill for everyone opens on Claude.ai and Desktop (a switch, nothing to copy); the SKILL.md and the ZIP are in the Claude Code tab.
+    await expect(canvas.getAllByRole("tab")[0].getAttribute("aria-selected")).toBe("true");
+    await userEvent.click(canvas.getByRole("tab", { name: "Claude Code" }));
     await expect(canvas.getByRole("button", { name: fr ? /Copier le SKILL.md/ : /Copy the SKILL.md/ })).toBeVisible();
     await expect(canvasElement.querySelector("[data-level]")).not.toBeNull();
     await expect(canvas.getByText(fr ? /Pour toi si/ : /For you if/)).toBeVisible();

@@ -45,6 +45,7 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
   const skill = kind === "skill" ? SKILLS.find((s) => s.slug === slug) : undefined;
   const sheet = server ?? skill;
   const host = sheet ? tools.find((tool) => (tool.slug || tool.id) === sheet.host_tool) : undefined;
+  const logoTool = (skill?.logo_tool && tools.find((tool) => (tool.slug || tool.id) === skill.logo_tool)) || host;
   const hostName = host?.name ?? sheet?.publisher ?? "";
 
   // Title, description, og:image and JSON-LD from src/lib/agentsSeo.ts, as the prerender wrote them (step 9).
@@ -136,7 +137,7 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
       <Breadcrumb includeSchema={false} items={seo!.trail.map((step) => ({ label: step.label, ...(step.path ? { href: `${prefix}${step.path}` } : {}) }))} />
       {server
         ? <McpSheetView sheet={server} logo={host ? <Logo tool={host} size={40} /> : undefined} title={t(`Brancher ${hostName} à ton assistant`, `Plug ${hostName} into your assistant`) as string} toolName={hostName} lang={lang} pageUrl={url} reportHref={reportHref} related={related} />
-        : <SkillSheetView skill={skill!} lang={lang} logo={host ? <Logo tool={host} size={40} /> : undefined} reportHref={reportHref} related={related}
+        : <SkillSheetView skill={skill!} lang={lang} logo={logoTool ? <Logo tool={logoTool} size={skill?.layout === "directory" ? 56 : 40} /> : undefined} reportHref={reportHref} related={related}
           pack={(guides.packs as unknown as { path: string; bytes: number; members: { slug: string; license: string }[] }[] | undefined)?.find((p) => p.members.some((m) => m.slug === skill!.slug))}
           siblings={SKILLS.filter((k) => k.category === skill!.category && k.slug !== skill!.slug && k.advice).slice(0, 5)}
           skillLink={(to: string, className: string, content: ReactNode) => <Link to={`${prefix}${to}`} className={className}>{content}</Link>}

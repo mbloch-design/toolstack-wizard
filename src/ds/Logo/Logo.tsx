@@ -5,7 +5,7 @@ import styles from "./Logo.module.css";
 export type LogoProps = {
   tool: LogoTool;
   /** Side of the tile, in pixels. */
-  size?: 24 | 32 | 40;
+  size?: 24 | 32 | 40 | 56;
   /** Our own files only (Storybook, visual tests). */
   localOnly?: boolean;
   /** A page that never shows letters: a pictogram stands in while no file answers (and while it loads, an empty tile). */

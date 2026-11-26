@@ -1084,14 +1084,211 @@
 /* Four points of ours before the SKILL.md. */
 .summaryList {
   display: grid;
-  gap: var(--tt-space-3);
+  gap: var(--tt-space-4);
   margin: 0;
-  padding: var(--tt-space-6) var(--tt-space-6) var(--tt-space-6) var(--tt-space-8);
+  padding: var(--tt-space-6);
   border-radius: var(--tt-r-tile);
   background: var(--tt-tile);
   font: var(--tt-text-font);
   letter-spacing: var(--tt-text-tracking);
-  list-style: disc;
+  list-style: none;
+}
+
+.summaryItem {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--tt-space-4);
+  align-items: start;
+}
+
+.summaryIcon {
+  display: inline-grid;
+  place-items: center;
+  width: var(--tt-space-8);
+  height: var(--tt-space-8);
+  border-radius: var(--tt-r-chip);
+  background: var(--tt-bg);
+  box-shadow: var(--tt-hairline);
+  color: var(--tt-ink);
+}
+
+
+/* The skill's head as one composed block: a 56 tile, the title and its line, one meta line, the assistants as marks, the main button. */
+.skillHero {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--tt-space-4) var(--tt-space-5);
+  align-items: start;
+}
+
+.skillHero > :not(.heroLogo, .heroTitles) {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.heroLogo {
+  display: inline-flex;
+  flex: none;
+}
+
+.heroTitles {
+  display: grid;
+  gap: var(--tt-space-2);
+  min-width: 0;
+}
+
+.heroMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2) var(--tt-space-3);
+  align-items: center;
+  color: var(--tt-meta);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+/* On a phone the line wraps: a dot would be left at the end of a line. */
+@media (width <= 639px) {
+  .metaDot {
+    display: none;
+  }
+}
+
+.heroPublisher {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+  color: var(--tt-ink);
+}
+
+.heroWorks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-3) var(--tt-space-4);
+  align-items: center;
+}
+
+.worksMarks,
+.tagList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.workItem {
+  display: inline-flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.workMark {
+  display: inline-grid;
+  place-items: center;
+  width: var(--tt-space-8);
+  height: var(--tt-space-8);
+  border-radius: var(--tt-r-round);
+  background: var(--tt-bg);
+  box-shadow: var(--tt-logo-shadow);
+}
+
+.tagItem {
+  padding: 0 var(--tt-space-3);
+  border-radius: var(--tt-r-pill, 999px);
+  background: var(--tt-tile);
+  color: var(--tt-meta);
+  font-size: var(--tt-count-small);
+}
+
+.verdictBlock {
+  display: grid;
+  gap: var(--tt-space-3);
+  margin-top: var(--tt-space-6);
+}
+
+.verdictBlock > * {
+  margin: 0;
+}
+
+.blockTitle {
+  color: var(--tt-ink);
+  font: var(--tt-card-name-font);
+  font-weight: var(--tt-w-em);
+  letter-spacing: var(--tt-card-name-tracking);
+}
+
+.forGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-4);
+  margin-top: var(--tt-space-6);
+}
+
+.forCard {
+  display: grid;
+  gap: var(--tt-space-2);
+  align-content: start;
+  padding: var(--tt-space-5);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+}
+
+.forCard > * {
+  margin: 0;
+}
+
+.forTitle {
+  display: flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+  color: var(--tt-ink);
+  font: var(--tt-action-link-font);
+}
+
+.forCard[data-kind="yes"] .forTitle svg {
+  color: var(--tt-gain-ink);
+}
+
+.forCard[data-kind="no"] .forTitle svg {
+  color: var(--tt-meta);
+}
+
+@media (width >= 640px) {
+  .forGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* A small row of anchors above the chapters, on a wide screen. */
+.anchors {
+  display: none;
+}
+
+@media (width >= 1200px) {
+  .anchors {
+    display: flex;
+    gap: var(--tt-space-6);
+    margin-bottom: var(--tt-space-8);
+    padding-bottom: var(--tt-space-3);
+    border-bottom: var(--tt-hairline-w) solid var(--tt-line);
+  }
+}
+
+/* « L'installer »: the card is lit for a moment when the button scrolls to it. */
+.asideCard[data-flash] {
+  box-shadow: var(--tt-focus-ring-shadow, 0 0 0 2px var(--tt-brand));
+}
+
+.factIcon {
+  display: inline-grid;
+  place-items: center;
+  margin-right: var(--tt-space-2);
+  vertical-align: middle;
 }
 
 /* The facts column: one line a fact, the label and the figure, the source and its date in small type under it. */
