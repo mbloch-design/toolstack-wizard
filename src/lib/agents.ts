@@ -27,7 +27,7 @@ export interface McpSheet {
   /** Gestures to stay in control, the plan in plain words, first requests, what to check when it fails (vendor docs). */
   control?: { title: Pair; icon: "account" | "admin" | "cut" | "confirm" | "limit" | "read" | "cost" | "log"; fr: string; en: string }[]; plan_words?: { common: Pair; advanced?: Pair };
   first_requests?: { read: Pair[]; write?: { ask: Pair; check: Pair } }; troubleshoot?: Pair[];
-  transport?: "remote" | "local"; auth?: ("oauth" | "key" | "none")[]; access?: "read" | "read_write" | "docs_only";
+  transport?: "remote" | "local"; auth?: ("oauth" | "key" | "none")[]; access?: "read" | "read_write" | "docs_only"; access_checked?: boolean;
   plan: "all" | "paid" | "specific" | "unknown"; plan_note?: Pair;
   capabilities?: { kind: AgentCapabilityKind; fr: string; en: string }[];
   setup?: { assistant: Assistant; how: "connector" | "plugin" | "url" | "local" }[];
@@ -184,7 +184,7 @@ export function skillFoot(skill: { everyone?: boolean; installless?: boolean; in
 
 export interface McpCard {
   slug: string; name: string; publisher: string; host_tool: string; host_name?: string; category: string | null; summary: Pair; card?: Pair;
-  status?: "ga" | "beta"; transport?: "remote" | "local"; auth?: ("oauth" | "key" | "none")[]; access?: string;
+  status?: "ga" | "beta"; transport?: "remote" | "local"; auth?: ("oauth" | "key" | "none")[]; access?: string; access_checked?: boolean;
   plan: McpSheet["plan"]; kinds: AgentCapabilityKind[]; capability_kinds: AgentCapabilityKind[]; one_click: Assistant[]; clients?: string[];
   setup?: McpSheet["setup"]; safeguards?: McpSheet["safeguards"]; for?: Pair; not_for?: Pair;
   tools: number; skills: number;

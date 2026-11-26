@@ -21,8 +21,8 @@
         }
       ],
       "pitfall": {
-        "fr": "Une facture finalisée n'est pas envoyée : l'assistant ne l'envoie pas au client.",
-        "en": "A finalised invoice is not sent: the assistant does not send it to the client."
+        "fr": "Une facture finalisée n'est pas envoyée au client.",
+        "en": "A finalised invoice is not sent to the client."
       }
     },
     {
@@ -46,8 +46,8 @@
         }
       ],
       "pitfall": {
-        "fr": "Chez un client, l'admin décide : un invité Notion ne peut pas brancher d'assistant.",
-        "en": "At a client's, the admin decides: a Notion guest cannot plug in an assistant."
+        "fr": "Invité chez un client, vous ne pouvez pas brancher Notion.",
+        "en": "As a guest at a client's, you cannot plug in Notion."
       }
     },
     {
@@ -67,8 +67,8 @@
         }
       ],
       "pitfall": {
-        "fr": "Un premier jet reste un premier jet : une demande vague donne un résultat sage.",
-        "en": "A first draft stays a first draft: a vague request gives a tame result."
+        "fr": "Une demande vague donne un résultat sage.",
+        "en": "A vague request gives a tame result."
       }
     }
   ]

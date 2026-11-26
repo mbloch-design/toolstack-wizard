@@ -72,7 +72,9 @@ const kindsOf = (s) => KINDS.filter((k) => (s.capabilities ?? []).some((c) => c.
 const mcpIndex = servers.map((s) => ({
   slug: s.slug, name: s.name, publisher: s.publisher, host_tool: s.host_tool, ...(hostName(s.host_tool) ? { host_name: hostName(s.host_tool) } : {}), category: s.category, summary: s.summary, ...(s.card ? { card: s.card } : {}),
   ...(s.status ? { status: s.status } : {}), ...(s.transport ? { transport: s.transport } : {}), ...(s.auth ? { auth: s.auth } : {}),
-  ...(s.access ? { access: s.access } : {}), plan: s.plan, kinds: kindsOf(s),
+  ...(s.access ? { access: s.access } : {}),
+  // The access is shown only when the sheet's tools agree with it (R4): a server with no tool list, or whose tools say otherwise, is not asserted.
+  access_checked: (s.tools ?? []).length > 0 && ((s.access === "read_write") === (s.tools ?? []).some((t) => ["write", "delete", "send", "pay"].includes(t.kind))), plan: s.plan, kinds: kindsOf(s),
   // The risk said in words follows the capability lines shown on the sheet; the tools only when there are none.
   capability_kinds: s.capabilities?.length ? KINDS.filter((k) => s.capabilities.some((c) => c.kind === k)) : kindsOf(s),
   one_click: [...new Set((s.setup ?? []).filter((w) => ONE_CLICK.includes(w.how) && w.assistant !== "other").map((w) => w.assistant))],

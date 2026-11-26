@@ -544,7 +544,7 @@ export type AgentCardData = {
   /** « Par Notion · Officiel »: who publishes it, and that it is the vendor's own. */
   by: string; text: string; foot: { icon?: ReactNode; label: string }[]; grade?: string; action?: ReactNode;
   /** The refined card (R4): the publisher alone with a verified mark, a one-line foot in small muted type, assistants as marks. */
-  refined?: { publisher: string; facts: { icon?: ReactNode; label: string; dot?: "read" | "write" }[]; marks?: ClientId[] };
+  refined?: { publisher: string; showPublisher: boolean; facts: { icon?: ReactNode; label: string; dot?: "read" | "write" }[]; marks?: ClientId[] };
 };
 
 /**
@@ -560,8 +560,9 @@ export function AgentCards({ lang, cards, link, variant }: { lang: Lang; cards: 
           <div className={styles.agentCardHead}>
             <span className={styles.agentCardName}>
               {card.mark}
-              <span className={styles.agentCardTitles}>{link(card.to, styles.agentCardTitle, card.name)}
-                <span className={styles.agentCardBy}>{card.refined.publisher}<BadgeCheck className={styles.verified} role="img" aria-label={t("Officiel", "Official")}><title>{t("Officiel", "Official")}</title></BadgeCheck></span></span>
+              <span className={styles.agentCardTitles}>
+                <span className={styles.agentCardNameRow}>{link(card.to, styles.agentCardTitle, card.name)}{!card.refined.showPublisher && <BadgeCheck className={styles.verified} role="img" aria-label={t("Officiel", "Official")}><title>{t("Officiel", "Official")}</title></BadgeCheck>}</span>
+                {card.refined.showPublisher && <span className={styles.agentCardBy}>{card.refined.publisher}<BadgeCheck className={styles.verified} role="img" aria-label={t("Officiel", "Official")}><title>{t("Officiel", "Official")}</title></BadgeCheck></span>}</span>
             </span>
             {card.action}
           </div>

@@ -20,6 +20,7 @@
       "key"
     ],
     "access": "read_write",
+    "access_checked": false,
     "plan": "paid",
     "kinds": [
       "read",
@@ -88,6 +89,7 @@
       "key"
     ],
     "access": "read_write",
+    "access_checked": true,
     "plan": "all",
     "kinds": [
       "read",
@@ -164,6 +166,7 @@
       "en": "Your post drafted and queued. You review it."
     },
     "access": "read_write",
+    "access_checked": true,
     "plan": "all",
     "kinds": [
       "read",
@@ -242,6 +245,7 @@
       "oauth"
     ],
     "access": "read_write",
+    "access_checked": true,
     "plan": "all",
     "kinds": [
       "read",
@@ -312,6 +316,7 @@
       "oauth"
     ],
     "access": "read_write",
+    "access_checked": true,
     "plan": "all",
     "kinds": [
       "read",
@@ -366,6 +371,7 @@
       "oauth"
     ],
     "access": "read_write",
+    "access_checked": true,
     "plan": "all",
     "kinds": [
       "read",
@@ -438,6 +444,7 @@
     },
     "transport": "local",
     "access": "read",
+    "access_checked": false,
     "plan": "specific",
     "kinds": [
       "read",
@@ -494,6 +501,7 @@
     },
     "transport": "remote",
     "access": "read_write",
+    "access_checked": true,
     "plan": "all",
     "kinds": [
       "read",
@@ -568,6 +576,7 @@
     },
     "transport": "local",
     "access": "read",
+    "access_checked": true,
     "plan": "unknown",
     "kinds": [
       "read"
@@ -631,6 +640,7 @@
       "oauth"
     ],
     "access": "read_write",
+    "access_checked": true,
     "plan": "all",
     "kinds": [
       "read",
@@ -687,6 +697,7 @@
       "key"
     ],
     "access": "read_write",
+    "access_checked": true,
     "plan": "all",
     "kinds": [
       "read",
@@ -756,6 +767,7 @@
       "oauth"
     ],
     "access": "read_write",
+    "access_checked": true,
     "plan": "all",
     "kinds": [
       "read",
@@ -845,6 +857,7 @@
       "key"
     ],
     "access": "read_write",
+    "access_checked": true,
     "plan": "all",
     "kinds": [
       "read",
@@ -926,6 +939,7 @@
       "en": "Your sales in one question, no access to payments."
     },
     "access": "read_write",
+    "access_checked": true,
     "plan": "unknown",
     "kinds": [
       "read",
@@ -1012,6 +1026,7 @@
       "oauth"
     ],
     "access": "read_write",
+    "access_checked": true,
     "plan": "unknown",
     "kinds": [
       "read",
@@ -1068,6 +1083,7 @@
       "key"
     ],
     "access": "read_write",
+    "access_checked": true,
     "plan": "unknown",
     "kinds": [
       "read",
@@ -1150,6 +1166,7 @@
       "key"
     ],
     "access": "read_write",
+    "access_checked": false,
     "plan": "all",
     "kinds": [
       "read",
@@ -1226,6 +1243,7 @@
       "oauth"
     ],
     "access": "read_write",
+    "access_checked": true,
     "plan": "all",
     "kinds": [
       "read",
@@ -1302,6 +1320,7 @@
       "key"
     ],
     "access": "read_write",
+    "access_checked": true,
     "plan": "all",
     "kinds": [
       "read",

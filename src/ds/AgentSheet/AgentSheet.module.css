@@ -1644,8 +1644,11 @@
   bottom: calc(-1 * var(--tt-space-2));
 }
 
-.kindBadge[data-kind="mcp"] {
-  color: var(--tt-brand);
+.agentCardNameRow {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+  min-width: 0;
 }
 
 @media (width >= 900px) {
@@ -1803,7 +1806,7 @@
 }
 
 .accessDot[data-level="write"] {
-  background: var(--tt-overlap);
+  background: color-mix(in oklch, var(--tt-overlap) 55%, var(--tt-bg));
 }
 
 .markRow {
@@ -1813,4 +1816,12 @@
 
 .agentCard[data-refined] .agentCardGrade {
   margin-left: auto;
+}
+
+/* Stack cards: every card has the same structure; the trap is one line, two at most. */
+.stackCard .meta {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }

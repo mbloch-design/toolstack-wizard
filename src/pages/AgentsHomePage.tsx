@@ -132,10 +132,10 @@ const AgentsHomePage = () => {
   const refinedMcp = (card: McpCard): AgentCardData => {
     const base = mcpCard(card);
     const auth = (card.auth ?? []).filter((a) => a !== "none");
-    return { ...base, text: lineOf("mcp", card.slug) ?? base.text, refined: { publisher: card.publisher, facts: [
+    return { ...base, text: lineOf("mcp", card.slug) ?? base.text, refined: { publisher: card.publisher, showPublisher: !card.name.toLowerCase().includes(card.publisher.toLowerCase()) && !toolName(card.host_tool).toLowerCase().includes(card.publisher.toLowerCase()), facts: [
       ...(card.transport === "remote" ? [{ icon: <Cloud size={14} strokeWidth={1.5} />, label: t("En ligne", "Online") as string }] : card.transport === "local" ? [{ icon: <Laptop2 size={14} strokeWidth={1.5} />, label: t("Sur ordinateur", "On computer") as string }] : []),
       ...(card.auth === undefined ? [] : [{ icon: <Lock size={14} strokeWidth={1.5} />, label: auth.length === 0 ? t("Aucune", "None") as string : auth[0] === "oauth" ? "OAuth" : t("Clé API", "API key") as string }]),
-      ...(card.access === "read" ? [{ dot: "read" as const, label: t("Lecture", "Read") as string }] : card.access === "read_write" ? [{ dot: "write" as const, label: t("Écriture", "Write") as string }] : []),
+      ...(!card.access_checked ? [] : card.access === "read" ? [{ dot: "read" as const, label: t("Lecture seule", "Read only") as string }] : card.access === "read_write" ? [{ dot: "write" as const, label: t("Peut modifier", "Can change things") as string }] : []),
     ] } };
   };
   const refinedSkill = (skill: SkillCard): AgentCardData => {
@@ -143,8 +143,7 @@ const AgentsHomePage = () => {
     const agents = skill.agents.map((a) => a.toLowerCase());
     const marks: ClientId[] = agents.includes("any") ? ["claude", "chatgpt", "gemini"] : agents.some((a) => a.startsWith("claude")) ? ["claude"] : [];
     const label = CATEGORY_LABEL[skill.category ?? ""]?.[lang === "en" ? 1 : 0];
-    return { ...base, text: lineOf("skills", skill.slug) ?? base.text, refined: { publisher: skill.publisher, facts: label ? [{ icon: cloneElement(skillIcon(skill) as ReactElement, { size: 14, strokeWidth: 1.5 }), label }] : [], marks },
-      action: <PinToolButton slug={skill.host_tool} label={skillTitle(skill, lang)} t={t} compact inline labelMode="icon" /> };
+    return { ...base, text: lineOf("skills", skill.slug) ?? base.text, refined: { publisher: skill.publisher, showPublisher: !skillTitle(skill, lang).toLowerCase().includes(skill.publisher.toLowerCase()), facts: label ? [{ icon: cloneElement(skillIcon(skill) as ReactElement, { size: 14, strokeWidth: 1.5 }), label }] : [], marks } };
   };
   // On the home page eight skills: the ones with a full sheet, then those a non-developer can use.
   const HOME_SKILLS = ["docx", "pptx", "xlsx", "notion-skills", "stripe-best-practices", "webflow-safe-publish"];
@@ -223,7 +222,7 @@ const AgentsHomePage = () => {
 
         {(all || filter === "skills") && (
           <CatalogSection id="agents-skills-title" title="Skills" count={SKILLS.length} action={all ? seeAll("skills") : undefined}
-            lead={t("Votre IA livre un vrai fichier Word, Excel ou PowerPoint, à votre manière.", "Your AI hands you a real Word, Excel or PowerPoint file, your way.")}>
+            lead={t("Un skill apprend à votre IA une façon de faire : un document, un paiement, une mise en ligne.", "A skill teaches your AI a way of doing things: a document, a payment, a release.")}>
             <AgentCards lang={lang} cards={(all ? homeSkills : [...SKILLS].sort((a, b) => Number(!!b.recommended) - Number(!!a.recommended))).map(refinedSkill)} link={link} variant="refined" />
             {all && <AgentMore><Button variant="secondary" onClick={() => setFilter("skills")}>{t("Voir plus de skills →", "See more skills →")}</Button></AgentMore>}
           </CatalogSection>
