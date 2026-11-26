@@ -1,0 +1,43 @@
+{
+  "slug": "brand-review",
+  "name": "brand-review",
+  "publisher": "Anthropic",
+  "official": true,
+  "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+  "skill_md_url": "https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/marketing/skills/brand-review/SKILL.md",
+  "skill_md_http": 200,
+  "license": "Apache-2.0",
+  "license_source": "licence du dépôt (API GitHub)",
+  "last_commit": "2026-03-13",
+  "works_with": [
+    "Claude Code",
+    "Claude Cowork"
+  ],
+  "install": [
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin install marketing@knowledge-work-plugins"
+    }
+  ],
+  "task": "réseaux sociaux",
+  "audience": "marketing",
+  "relevance": 4,
+  "fit_note": "Relit un texte par rapport à une ligne éditoriale et signale les écarts ; garde-fou avant de livrer du contenu à un client.",
+  "sources": [
+    {
+      "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/marketing/skills/brand-review/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26"
+}

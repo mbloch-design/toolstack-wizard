@@ -1,0 +1,43 @@
+{
+  "slug": "canva-create-flyer",
+  "name": "canva-create-flyer",
+  "publisher": "Canva",
+  "official": true,
+  "repo_url": "https://github.com/canva-sdks/canva-skills",
+  "skill_md_url": "https://raw.githubusercontent.com/canva-sdks/canva-skills/main/plugins/canva/skills/canva-create-flyer/SKILL.md",
+  "skill_md_http": 200,
+  "license": "Apache-2.0",
+  "license_source": "licence du dépôt (API GitHub)",
+  "last_commit": "2026-11-25",
+  "works_with": [
+    "Claude Code",
+    "Antigravity"
+  ],
+  "install": [
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin marketplace add canva-sdks/canva-skills"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin install canva@canva-skills"
+    }
+  ],
+  "task": "design",
+  "audience": "graphiste",
+  "relevance": 4,
+  "fit_note": "Génère un flyer dans Canva à partir d'un brief ; gain de temps sur les petits supports imprimés.",
+  "sources": [
+    {
+      "url": "https://github.com/canva-sdks/canva-skills/blob/main/plugins/canva/skills/canva-create-flyer/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/canva-sdks/canva-skills",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26"
+}

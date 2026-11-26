@@ -1,0 +1,43 @@
+{
+  "slug": "pdf",
+  "name": "pdf",
+  "publisher": "Anthropic",
+  "official": true,
+  "repo_url": "https://github.com/anthropics/skills",
+  "skill_md_url": "https://raw.githubusercontent.com/anthropics/skills/main/skills/pdf/SKILL.md",
+  "skill_md_http": 200,
+  "license": "Apache-2.0",
+  "license_source": "LICENSE.txt du dossier du skill",
+  "last_commit": "2026-11-06",
+  "works_with": [
+    "Claude Code",
+    "Claude.ai"
+  ],
+  "install": [
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin marketplace add anthropics/skills"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin install document-skills@anthropic-agent-skills"
+    }
+  ],
+  "task": "documents",
+  "audience": "gestion et facturation",
+  "relevance": 4,
+  "fit_note": "Lit, remplit et assemble des PDF : pratique pour les formulaires, les contrats scannés et les factures reçues en PDF.",
+  "sources": [
+    {
+      "url": "https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/anthropics/skills",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26"
+}

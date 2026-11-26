@@ -1,0 +1,43 @@
+{
+  "slug": "cash-flow-snapshot",
+  "name": "cash-flow-snapshot",
+  "publisher": "Anthropic",
+  "official": true,
+  "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+  "skill_md_url": "https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/small-business/skills/cash-flow-snapshot/SKILL.md",
+  "skill_md_http": 200,
+  "license": "Apache-2.0",
+  "license_source": "licence du dépôt (API GitHub)",
+  "last_commit": "2026-09-15",
+  "works_with": [
+    "Claude Code",
+    "Claude Cowork"
+  ],
+  "install": [
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin install small-business@knowledge-work-plugins"
+    }
+  ],
+  "task": "données et tableaux",
+  "audience": "gestion et facturation",
+  "relevance": 4,
+  "fit_note": "Donne un instantané de la trésorerie (entrées, sorties, échéances) pour savoir où on en est ce mois-ci.",
+  "sources": [
+    {
+      "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/cash-flow-snapshot/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26"
+}

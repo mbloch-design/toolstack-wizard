@@ -1,0 +1,43 @@
+{
+  "slug": "canva-resize-for-social-media",
+  "name": "canva-resize-for-social-media",
+  "publisher": "Canva",
+  "official": true,
+  "repo_url": "https://github.com/canva-sdks/canva-skills",
+  "skill_md_url": "https://raw.githubusercontent.com/canva-sdks/canva-skills/main/plugins/canva/skills/canva-resize-for-social-media/SKILL.md",
+  "skill_md_http": 200,
+  "license": "Apache-2.0",
+  "license_source": "licence du dépôt (API GitHub)",
+  "last_commit": "2026-11-20",
+  "works_with": [
+    "Claude Code",
+    "Antigravity"
+  ],
+  "install": [
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin marketplace add canva-sdks/canva-skills"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin install canva@canva-skills"
+    }
+  ],
+  "task": "réseaux sociaux",
+  "audience": "graphiste",
+  "relevance": 4,
+  "fit_note": "Décline un visuel dans les formats de chaque réseau ; supprime une tâche répétitive et peu valorisée.",
+  "sources": [
+    {
+      "url": "https://github.com/canva-sdks/canva-skills/blob/main/plugins/canva/skills/canva-resize-for-social-media/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/canva-sdks/canva-skills",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26"
+}
