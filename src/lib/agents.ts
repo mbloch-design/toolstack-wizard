@@ -199,7 +199,7 @@ export interface SkillCard {
   /** Usable without a coding tool (forEveryone, projected). */
   everyone: boolean;
   /** R4: ToolTrim's grade, a free's « for whom » line, the date of the check. */
-  grade?: "A" | "B" | "C" | "D"; for?: Pair; recommended?: boolean; checked_on?: string;
+  grade?: "A" | "B" | "C" | "D"; for?: Pair; tagline?: Pair; recommended?: boolean; checked_on?: string;
   works_with?: ("claude_web" | "chatgpt" | "code_tool")[];
 }
 

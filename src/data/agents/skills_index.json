@@ -135,6 +135,10 @@
       "fr": "Vos clients vous demandent des propositions, devis ou rapports au format Word.",
       "en": "Your clients ask you for proposals, quotes or reports in Word format."
     },
+    "tagline": {
+      "fr": "Votre assistant livre un vrai fichier Word, pas du texte à mettre en page.",
+      "en": "Your assistant hands you a real Word file, not text to lay out."
+    },
     "recommended": true,
     "checked_on": "2026-11-26"
   },
@@ -763,6 +767,10 @@
       "fr": "Vous redonnez les mêmes consignes de compte rendu ou de réunion à chaque nouvelle conversation.",
       "en": "You give the same meeting or report instructions again in every new conversation."
     },
+    "tagline": {
+      "fr": "Apprenez vos méthodes de travail à votre assistant IA, une fois pour toutes.",
+      "en": "Teach your AI assistant your ways of working, once and for all."
+    },
     "recommended": true,
     "checked_on": "2026-11-18"
   },
@@ -803,6 +811,10 @@
     "for": {
       "fr": "Vous préparez des pitchs, des restitutions ou des propositions en présentation.",
       "en": "You prepare pitches, debriefs or proposals as presentations."
+    },
+    "tagline": {
+      "fr": "Une présentation PowerPoint montée pour vous, pas un plan à habiller.",
+      "en": "A PowerPoint deck built for you, not an outline to dress up."
     },
     "recommended": true,
     "checked_on": "2026-11-26"
@@ -908,6 +920,10 @@
     "for": {
       "fr": "Vous hésitez entre plusieurs façons d'encaisser votre premier paiement Stripe et vous voulez le bon choix dès le départ.",
       "en": "You are torn between several ways to take your first Stripe payment and want the right choice from the start."
+    },
+    "tagline": {
+      "fr": "Les règles de Stripe pour coder un paiement sans se tromper.",
+      "en": "Stripe's own rules for coding a payment without getting it wrong."
     },
     "recommended": true,
     "checked_on": "2026-11-18"
@@ -1418,6 +1434,10 @@
       "fr": "Vous publiez des modifications de site pour vos clients et voulez les relire avant qu'elles partent.",
       "en": "You publish site changes for clients and want to review them before they go out."
     },
+    "tagline": {
+      "fr": "Une relecture avant chaque mise en ligne.",
+      "en": "A last look before every publish."
+    },
     "recommended": true,
     "checked_on": "2026-11-18"
   },
@@ -1521,6 +1541,10 @@
     "for": {
       "fr": "Vous tenez vos factures, votre budget ou vos heures dans un tableur.",
       "en": "You keep your invoices, budget or hours in a spreadsheet."
+    },
+    "tagline": {
+      "fr": "Des tableaux Excel avec de vraies formules, pas des chiffres collés.",
+      "en": "Excel sheets with real formulas, not pasted numbers."
     },
     "recommended": true,
     "checked_on": "2026-11-26"

@@ -539,6 +539,43 @@ export function AgentStacks({ lang, stacks, link }: { lang: Lang; stacks: AiStac
   );
 }
 
+export type AgentCardData = {
+  key: string; mark: ReactNode; name: string; to: string;
+  /** « Par Notion · Officiel »: who publishes it, and that it is the vendor's own. */
+  by: string; text: string; foot: { icon?: ReactNode; label: string }[]; grade?: string; action?: ReactNode;
+};
+
+/**
+ * The cards of /agents' sections (R4): a white card with a fine line, no shadow. The mark, the name and the bookmark; who
+ * publishes it; up to three lines of what it is; a foot of short facts, each with its pictogram. All of one row share a height.
+ */
+export function AgentCards({ lang, cards, link }: { lang: Lang; cards: AgentCardData[]; link: GuideLink }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  return (
+    <ul className={styles.agentCards}>
+      {cards.map((card) => (
+        <li key={card.key} className={styles.agentCard}>
+          <div className={styles.agentCardHead}>
+            <span className={styles.agentCardName}>{card.mark}{link(card.to, styles.adviceTitle, card.name)}</span>
+            {card.action}
+          </div>
+          <p className={styles.meta}>{card.by}</p>
+          <p className={styles.agentCardText}>{card.text}</p>
+          <ul className={styles.agentCardFoot} aria-label={t("En bref", "At a glance")}>
+            {card.foot.map((fact) => <li key={fact.label} className={styles.agentCardFact}>{fact.icon}<span>{fact.label}</span></li>)}
+            {card.grade && <li><span className={styles.gradeLetter}>{t("Note", "Grade")} {card.grade}</span></li>}
+          </ul>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** The centred « Voir plus » under a grid. */
+export function AgentMore({ children }: { children: ReactNode }) {
+  return <div className={styles.moreRow}>{children}</div>;
+}
+
 /** « Comprendre en 1 minute »: three short questions and answers, a link alone under each (the page's structured FAQ). */
 export function AgentsFaq({ lang, link }: { lang: Lang; link: GuideLink }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);

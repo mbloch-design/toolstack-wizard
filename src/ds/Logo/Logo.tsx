@@ -32,7 +32,10 @@ export default function Logo({ tool, size = 40, localOnly = false, fallback }: L
     // While a file loads, its letters are drawn by CSS (data-initial): decoration, never part of the tile's text.
     <span className={styles.tile} data-size={size} data-small={SMALL_MARKS.has(tool.slug || "") ? "" : undefined} data-initial={src && !loaded && !fallback ? initials(tool.name ?? "?") : undefined}>
       {src ? (
-        <img ref={imgRef} key={src} src={shown} alt="" width={size} height={size} loading={loading} data-loading={loaded ? undefined : ""} className={styles.image} onLoad={onLoad} onError={onError} />
+        <>
+          {fallback && !loaded && <span className={styles.initial} aria-hidden="true">{fallback}</span>}
+          <img ref={imgRef} key={src} src={shown} alt="" width={size} height={size} loading={loading} data-loading={loaded ? undefined : ""} className={styles.image} onLoad={onLoad} onError={onError} />
+        </>
       ) : (
         <span className={styles.initial} aria-hidden="true">{fallback ?? initials(tool.name ?? "?")}</span>
       )}
