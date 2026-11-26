@@ -103,11 +103,11 @@ const AgentsHomePage = () => {
   const mcpCard = (card: McpCard): AgentCardData => {
     const tool = toolOf(card.host_tool);
     const auth = (card.auth ?? []).filter((a) => a !== "none");
-    const authLabel = card.auth === undefined ? undefined : auth.length === 0 ? t("Aucune", "None") as string
-      : auth.map((a, i) => (a === "oauth" ? t("Compte (OAuth)", "Account (OAuth)") : i ? t("clé API", "API key") : t("Clé API", "API key"))).join(t(" ou ", " or ") as string);
+    // One short word per fact: OAuth, API key or none (a server offering both shows OAuth, its first way).
+    const authLabel = card.auth === undefined ? undefined : auth.length === 0 ? t("Aucune", "None") as string : auth[0] === "oauth" ? "OAuth" : t("Clé API", "API key") as string;
     const foot = [
-      card.transport === "remote" ? { icon: <Cloud />, label: t("En ligne", "Online") as string } : card.transport === "local" ? { icon: <Laptop2 />, label: t("Sur votre ordinateur", "On your computer") as string } : undefined,
-      authLabel ? { icon: auth.length === 0 ? <UserRound /> : auth.length === 1 && auth[0] === "key" ? <Lock /> : <UserRound />, label: authLabel } : undefined,
+      card.transport === "remote" ? { icon: <Cloud />, label: t("En ligne", "Online") as string } : card.transport === "local" ? { icon: <Laptop2 />, label: t("Sur ordinateur", "On computer") as string } : undefined,
+      authLabel ? { icon: auth.length > 0 && auth[0] === "key" ? <Lock /> : <UserRound />, label: authLabel } : undefined,
       card.access === "read" ? { icon: <Eye />, label: t("Lecture", "Read") as string } : card.access === "read_write" ? { icon: <Pencil />, label: t("Lecture et écriture", "Read and write") as string } : undefined,
     ].filter((fact): fact is { icon: JSX.Element; label: string } => !!fact);
     return { key: card.slug, mark: tool ? <Logo tool={tool} size={40} fallback={<Plug />} /> : <Plug />, name: serverName(card, toolName(card.host_tool), SERVERS.some((other) => other.host_tool === card.host_tool && other.slug !== card.slug), lang),
@@ -119,14 +119,15 @@ const AgentsHomePage = () => {
   const skillCardData = (skill: SkillCard): AgentCardData => {
     const label = CATEGORY_LABEL[skill.category ?? ""]?.[lang === "en" ? 1 : 0];
     const agents = skill.agents.map((a) => a.toLowerCase());
-    const works = agents.includes("any") ? t("Fonctionne avec tout assistant", "Works with any assistant") as string : agents.some((a) => a.startsWith("claude")) ? t("Fonctionne avec Claude", "Works with Claude") as string : undefined;
+    const works = agents.includes("any") ? t("Tout assistant", "Any assistant") as string : agents.some((a) => a.startsWith("claude")) ? "Claude" : undefined;
     return { key: skill.slug, mark: <SkillMark icon={skillIcon(skill)} palette={skillPalette(skill)} />, name: skillTitle(skill, lang), to: `/skills/${skill.slug}`,
       by: t(`Par ${skill.publisher} · Officiel`, `By ${skill.publisher} · Official`) as string,
       text: skill.tagline ? say(lang, skill.tagline) : say(lang, skill.summary),
       foot: [{ label: label ? `Skill · ${label}` : "Skill" }, ...(works ? [{ label: works }] : [])], ...(skill.grade ? { grade: skill.grade } : {}) };
   };
   // On the home page eight skills: the ones with a full sheet, then those a non-developer can use.
-  const homeSkills = [...SKILLS].sort((a, b) => Number(!!b.recommended) - Number(!!a.recommended) || Number(b.everyone) - Number(a.everyone)).slice(0, 8);
+  const HOME_SKILLS = ["docx", "pptx", "xlsx", "notion-skills", "stripe-best-practices", "webflow-safe-publish"];
+  const homeSkills = HOME_SKILLS.map((slug) => SKILLS.find((skill) => skill.slug === slug)).filter((skill): skill is SkillCard => !!skill);
   const word0 = SKILLS.find((skill) => skill.slug === "docx");
   const wordTool = word0 && toolOf(word0.host_tool);
   const featuredSkill = word0 && wordTool ? <ToolMediaCard key="docx" priority noReveal lang={lang} tool={{ ...wordTool, name: skillTitle(word0, lang) }} dataTool={word0.host_tool} category="Skill"
@@ -194,7 +195,7 @@ const AgentsHomePage = () => {
         {(all || filter === "mcp") && (
           <CatalogSection id="agents-mcp-title" title={t("Serveurs MCP", "MCP servers")} count={SERVERS.length} action={all ? seeAll("mcp") : undefined}
             lead={t("Votre IA lit vos pages Notion ou vos paiements Stripe, avec les droits que vous lui donnez.", "Your AI reads your Notion pages or your Stripe payments, with the rights you give it.")}>
-            <AgentCards lang={lang} cards={(all ? SERVERS.slice(0, 8) : SERVERS).map(mcpCard)} link={link} />
+            <AgentCards lang={lang} cards={(all ? SERVERS.slice(0, 6) : SERVERS).map(mcpCard)} link={link} />
             {all && <AgentMore><Button variant="secondary" onClick={() => setFilter("mcp")}>{t("Voir plus de serveurs MCP →", "See more MCP servers →")}</Button></AgentMore>}
           </CatalogSection>
         )}

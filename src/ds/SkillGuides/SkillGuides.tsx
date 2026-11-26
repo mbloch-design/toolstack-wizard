@@ -556,14 +556,17 @@ export function AgentCards({ lang, cards, link }: { lang: Lang; cards: AgentCard
       {cards.map((card) => (
         <li key={card.key} className={styles.agentCard}>
           <div className={styles.agentCardHead}>
-            <span className={styles.agentCardName}>{card.mark}{link(card.to, styles.adviceTitle, card.name)}</span>
+            <span className={styles.agentCardName}>
+              {card.mark}
+              <span className={styles.agentCardTitles}>{link(card.to, styles.agentCardTitle, card.name)}<span className={styles.agentCardBy}>{card.by}</span></span>
+            </span>
             {card.action}
           </div>
-          <p className={styles.meta}>{card.by}</p>
           <p className={styles.agentCardText}>{card.text}</p>
           <ul className={styles.agentCardFoot} aria-label={t("En bref", "At a glance")}>
-            {card.foot.map((fact) => <li key={fact.label} className={styles.agentCardFact}>{fact.icon}<span>{fact.label}</span></li>)}
-            {card.grade && <li><span className={styles.gradeLetter}>{t("Note", "Grade")} {card.grade}</span></li>}
+            {card.foot.slice(0, 1).map((fact) => <li key={fact.label} className={styles.agentCardFact}>{fact.icon}<span>{fact.label}</span></li>)}
+            {card.grade && <li className={styles.agentCardGrade}><span className={styles.gradeLetter}>{t("Note", "Grade")} {card.grade}</span></li>}
+            {card.foot.slice(1).map((fact) => <li key={fact.label} className={styles.agentCardFact}>{fact.icon}<span>{fact.label}</span></li>)}
           </ul>
         </li>
       ))}
