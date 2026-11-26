@@ -1593,6 +1593,12 @@
   letter-spacing: var(--tt-card-name-tracking);
 }
 
+.compareKind {
+  margin: 0;
+  color: var(--tt-meta);
+  font-size: var(--tt-count-small);
+}
+
 .compareKey {
   color: var(--tt-ink);
   font-weight: var(--tt-w-em);
@@ -1602,10 +1608,14 @@
 @media (width >= 768px) {
   .compare {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(4, auto);
     gap: 0;
   }
 
+  /* The columns share the rows of the block: the bubbles, the answers and the key sentences line up. */
   .compareColumn {
+    grid-row: span 4;
+    grid-template-rows: subgrid;
     padding-right: var(--tt-space-8);
   }
 
@@ -1803,8 +1813,19 @@
 
 .moreRow {
   display: flex;
+  flex-direction: column;
+  gap: var(--tt-space-2);
+  align-items: center;
   justify-content: center;
   margin-top: var(--tt-space-6);
+}
+
+/* Side by side from a tablet's width: one line, centred, 24 apart, on the same middle line. */
+@media (width >= 768px) {
+  .moreRow {
+    flex-direction: row;
+    gap: var(--tt-space-6);
+  }
 }
 
 /* The refined card: the publisher in small muted type with a verified mark, one sentence, a one-line foot of small facts. */

@@ -579,7 +579,7 @@ export function AgentsCompare({ lang, columns, marks }: { lang: Lang; columns: {
               <span className={styles.compareMark} aria-hidden="true">{marks[column.id]}</span>
               <div className={styles.compareTitles}>
                 <h3 className={styles.compareTitle}>{column.title}</h3>
-                <p className={styles.note}>{column.kind}</p>
+                <p className={styles.compareKind}>{column.kind}</p>
               </div>
             </div>
             <Prompt text={column.ask} lang={lang} copyable={false} />
