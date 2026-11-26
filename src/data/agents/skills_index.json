@@ -42,6 +42,96 @@
     "checked_on": "2026-11-18"
   },
   {
+    "slug": "canva-create-flyer",
+    "name": "canva-create-flyer",
+    "publisher": "Canva",
+    "host_tool": "canva",
+    "server": "canva-mcp",
+    "category": "design-tools",
+    "summary": {
+      "fr": "Créer un flyer dans Canva à partir d'un brief.",
+      "en": "Create a flyer in Canva from a brief."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "Flyer dans Canva",
+      "en": "Flyer in Canva"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée un design dans ton compte Canva : relis dates, prix et contacts avant d'imprimer.",
+      "en": "It creates a design in your Canva account: reread dates, prices and contacts before printing."
+    },
+    "everyone": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu prépares des flyers ou des affiches pour des clients, sur Canva.",
+      "en": "You prepare flyers or posters for clients, on Canva."
+    },
+    "tagline": {
+      "fr": "Un flyer modifiable dans Canva, créé à partir d'un brief.",
+      "en": "An editable flyer in Canva, created from a brief."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
+  },
+  {
+    "slug": "canva-resize-for-social-media",
+    "name": "canva-resize-for-social-media",
+    "publisher": "Canva",
+    "host_tool": "canva",
+    "server": "canva-mcp",
+    "category": "design-tools",
+    "summary": {
+      "fr": "Décliner un visuel Canva dans les formats des réseaux.",
+      "en": "Turn one Canva design into each network's formats."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "Formats réseaux sociaux dans Canva",
+      "en": "Social formats in Canva"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée de nouveaux designs dans ton compte Canva à partir du tien : vérifie chaque version.",
+      "en": "It creates new designs in your Canva account from yours: check each version."
+    },
+    "everyone": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu gères les réseaux sociaux d'un client avec des visuels Canva.",
+      "en": "You manage a client's social networks with Canva visuals."
+    },
+    "tagline": {
+      "fr": "Un visuel, toutes les déclinaisons pour tes réseaux.",
+      "en": "One visual, every version for your networks."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
+  },
+  {
     "slug": "connect-recommend",
     "name": "connect-recommend",
     "publisher": "Stripe",
@@ -98,6 +188,51 @@
     "checked_on": "2026-11-18"
   },
   {
+    "slug": "design-critique",
+    "name": "design-critique",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "design-tools",
+    "summary": {
+      "fr": "Obtenir un avis structuré sur une maquette.",
+      "en": "Get structured feedback on a mock-up."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "Critique de design",
+      "en": "Design critique"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il lit ta maquette et te répond : il ne modifie aucun fichier.",
+      "en": "It reads your mock-up and answers: it changes no file."
+    },
+    "everyone": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu crées des maquettes ou des visuels et veux un avis avant de les montrer.",
+      "en": "You create mock-ups or visuals and want an opinion before showing them."
+    },
+    "tagline": {
+      "fr": "Un retour de design structuré avant de présenter au client.",
+      "en": "Structured design feedback before you present to the client."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
+  },
+  {
     "slug": "docx",
     "name": "docx",
     "publisher": "Anthropic",
@@ -125,18 +260,18 @@
     "setup_minutes": 2,
     "risk": {
       "level": "runs_code",
-      "fr": "Il fait tourner du code pour fabriquer le fichier : relisez le résultat avant de l'envoyer.",
+      "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
       "en": "It runs code to build the file: reread the result before sending it."
     },
     "everyone": true,
     "installless": false,
     "safety": "review",
     "for": {
-      "fr": "Vos clients vous demandent des propositions, devis ou rapports au format Word.",
+      "fr": "Tes clients te demandent des propositions, devis ou rapports au format Word.",
       "en": "Your clients ask you for proposals, quotes or reports in Word format."
     },
     "tagline": {
-      "fr": "Votre assistant livre un vrai fichier Word, pas du texte à mettre en page.",
+      "fr": "Ton assistant livre un vrai fichier Word, pas du texte à mettre en page.",
       "en": "Your assistant hands you a real Word file, not text to lay out."
     },
     "recommended": true,
@@ -200,7 +335,7 @@
     "server": "figma-mcp",
     "category": "design-tools",
     "summary": {
-      "fr": "Créer un fichier Design ou FigJam vierge dans vos brouillons.",
+      "fr": "Créer un fichier Design ou FigJam vierge dans tes brouillons.",
       "en": "Create a blank Design or FigJam file in your drafts."
     },
     "agents": [
@@ -225,7 +360,7 @@
     "server": "figma-mcp",
     "category": "design-tools",
     "summary": {
-      "fr": "Composer des écrans complets avec les composants de votre design system.",
+      "fr": "Composer des écrans complets avec les composants de ton design system.",
       "en": "Compose full screens from your design system's components."
     },
     "agents": [
@@ -747,6 +882,51 @@
     "checked_on": "2026-11-18"
   },
   {
+    "slug": "notion-knowledge-capture",
+    "name": "notion-knowledge-capture",
+    "publisher": "Notion",
+    "host_tool": "notion",
+    "server": "notion-mcp",
+    "category": "organization",
+    "summary": {
+      "fr": "Transformer une discussion ou des notes en page Notion.",
+      "en": "Turn a discussion or notes into a Notion page."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "Notes de réunion dans Notion",
+      "en": "Knowledge capture in Notion"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il écrit dans ton Notion : demande un brouillon d'abord et relis avant de partager la page.",
+      "en": "It writes into your Notion: ask for a draft first and reread before sharing the page."
+    },
+    "everyone": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu tiens le suivi de tes clients dans Notion et prends des notes en rendez-vous.",
+      "en": "You keep your client follow-up in Notion and take notes in meetings."
+    },
+    "tagline": {
+      "fr": "Tes notes d'appel rangées dans Notion, sans les retaper.",
+      "en": "Your call notes filed in Notion, without retyping."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
+  },
+  {
     "slug": "notion-skills",
     "name": "Notion Skills",
     "publisher": "Notion",
@@ -764,15 +944,60 @@
     "everyone": true,
     "installless": true,
     "for": {
-      "fr": "Vous redonnez les mêmes consignes de compte rendu ou de réunion à chaque nouvelle conversation.",
+      "fr": "Tu redonnes les mêmes consignes de compte rendu ou de réunion à chaque nouvelle conversation.",
       "en": "You give the same meeting or report instructions again in every new conversation."
     },
     "tagline": {
-      "fr": "Apprenez vos méthodes de travail à votre assistant IA, une fois pour toutes.",
+      "fr": "Apprends tes méthodes de travail à ton assistant IA, une fois pour toutes.",
       "en": "Teach your AI assistant your ways of working, once and for all."
     },
     "recommended": true,
     "checked_on": "2026-11-18"
+  },
+  {
+    "slug": "pdf",
+    "name": "pdf",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "documents",
+    "summary": {
+      "fr": "Lire, assembler, remplir et créer des PDF.",
+      "en": "Read, merge, fill and create PDFs."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "PDF",
+      "en": "PDF"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 2,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il fait tourner du code pour traiter tes fichiers : relis le PDF obtenu avant de l'envoyer.",
+      "en": "It runs code to process your files: reread the resulting PDF before sending it."
+    },
+    "everyone": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tes clients t'envoient des PDF à remplir, à assembler ou à extraire.",
+      "en": "Your clients send you PDFs to fill, merge or extract from."
+    },
+    "tagline": {
+      "fr": "Tes PDF fusionnés, remplis ou lus en une demande.",
+      "en": "Your PDFs merged, filled or read in one request."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
   },
   {
     "slug": "pptx",
@@ -802,19 +1027,64 @@
     "setup_minutes": 2,
     "risk": {
       "level": "runs_code",
-      "fr": "Il fait tourner du code pour fabriquer le fichier : relisez le résultat avant de l'envoyer.",
+      "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
       "en": "It runs code to build the file: reread the result before sending it."
     },
     "everyone": true,
     "installless": false,
     "safety": "review",
     "for": {
-      "fr": "Vous préparez des pitchs, des restitutions ou des propositions en présentation.",
+      "fr": "Tu prépares des pitchs, des restitutions ou des propositions en présentation.",
       "en": "You prepare pitches, debriefs or proposals as presentations."
     },
     "tagline": {
-      "fr": "Une présentation PowerPoint montée pour vous, pas un plan à habiller.",
+      "fr": "Une présentation PowerPoint montée pour toi, pas un plan à habiller.",
       "en": "A PowerPoint deck built for you, not an outline to dress up."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
+  },
+  {
+    "slug": "seo-audit",
+    "name": "seo-audit",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "analytics",
+    "summary": {
+      "fr": "Auditer le référencement d'un site et classer les actions.",
+      "en": "Audit a site's SEO and rank the actions."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "Audit SEO",
+      "en": "SEO audit"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il lit des pages publiques et ne modifie rien sur le site audité.",
+      "en": "It reads public pages and changes nothing on the audited site."
+    },
+    "everyone": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu vends ou prépares des audits de référencement pour des clients.",
+      "en": "You sell or prepare SEO audits for clients."
+    },
+    "tagline": {
+      "fr": "Un audit SEO complet, avec ses priorités, en une demande.",
+      "en": "A full SEO audit, with its priorities, in one request."
     },
     "recommended": true,
     "checked_on": "2026-11-26"
@@ -862,6 +1132,51 @@
     "everyone": false,
     "installless": false,
     "checked_on": "2026-11-18"
+  },
+  {
+    "slug": "status-report",
+    "name": "status-report",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "documents",
+    "summary": {
+      "fr": "Rédiger un point d'avancement avec risques et décisions.",
+      "en": "Write a status report with risks and decisions."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "Point d'avancement",
+      "en": "Status report"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il rédige à partir de ce que tu lui donnes : vérifie les faits avant d'envoyer.",
+      "en": "It writes from what you give it: check the facts before sending."
+    },
+    "everyone": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu suis des missions longues et tes clients attendent un point régulier.",
+      "en": "You run long assignments and your clients expect a regular update."
+    },
+    "tagline": {
+      "fr": "Un point d'avancement toujours bien rangé, en quelques minutes.",
+      "en": "A well-ordered status report, always, in a few minutes."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
   },
   {
     "slug": "stripe-apps",
@@ -918,7 +1233,7 @@
     "everyone": false,
     "installless": false,
     "for": {
-      "fr": "Vous hésitez entre plusieurs façons d'encaisser votre premier paiement Stripe et vous voulez le bon choix dès le départ.",
+      "fr": "Tu hésites entre plusieurs façons d'encaisser ton premier paiement Stripe et tu veux le bon choix dès le départ.",
       "en": "You are torn between several ways to take your first Stripe payment and want the right choice from the start."
     },
     "tagline": {
@@ -1067,6 +1382,51 @@
     "everyone": false,
     "installless": false,
     "checked_on": "2026-11-18"
+  },
+  {
+    "slug": "theme-factory",
+    "name": "theme-factory",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "design-tools",
+    "summary": {
+      "fr": "Appliquer un thème de couleurs et de polices à un document.",
+      "en": "Apply a colour and font theme to a document."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "Thèmes de mise en forme",
+      "en": "Theme factory"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il ne change que la mise en forme de ce que tu lui confies : relis le rendu avant d'envoyer.",
+      "en": "It only changes the look of what you hand over: check the result before sending."
+    },
+    "everyone": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu livres des présentations ou des rapports sans charte imposée.",
+      "en": "You deliver presentations or reports with no brand guide imposed."
+    },
+    "tagline": {
+      "fr": "Une présentation habillée en un choix, pas en une heure.",
+      "en": "A presentation styled in one choice, not in an hour."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
   },
   {
     "slug": "upgrade-stripe",
@@ -1431,7 +1791,7 @@
     "everyone": false,
     "installless": false,
     "for": {
-      "fr": "Vous publiez des modifications de site pour vos clients et voulez les relire avant qu'elles partent.",
+      "fr": "Tu publies des modifications de site pour tes clients et veux les relire avant qu'elles partent.",
       "en": "You publish site changes for clients and want to review them before they go out."
     },
     "tagline": {
@@ -1532,14 +1892,14 @@
     "setup_minutes": 2,
     "risk": {
       "level": "runs_code",
-      "fr": "Il fait tourner du code pour fabriquer le fichier : relisez le résultat avant de l'envoyer.",
+      "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
       "en": "It runs code to build the file: reread the result before sending it."
     },
     "everyone": true,
     "installless": false,
     "safety": "review",
     "for": {
-      "fr": "Vous tenez vos factures, votre budget ou vos heures dans un tableur.",
+      "fr": "Tu tiens tes factures, ton budget ou tes heures dans un tableur.",
       "en": "You keep your invoices, budget or hours in a spreadsheet."
     },
     "tagline": {
@@ -1576,7 +1936,7 @@
     "server": "zapier-mcp",
     "category": "automation",
     "summary": {
-      "fr": "Faire découvrir Zapier MCP avec un premier enchaînement entre vos applications.",
+      "fr": "Faire découvrir Zapier MCP avec un premier enchaînement entre tes applications.",
       "en": "Introduce Zapier MCP with a first workflow across your apps."
     },
     "agents": [

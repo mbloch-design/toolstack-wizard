@@ -7,11 +7,11 @@
       }
     ],
     "for": {
-      "fr": "Vous avez un forfait Ahrefs payant et suivez le référencement de votre site ou de ceux de vos clients.",
+      "fr": "Tu as un forfait Ahrefs payant et suis le référencement de ton site ou de ceux de tes clients.",
       "en": "You pay for Ahrefs and track the search rankings of your site or your clients' sites."
     },
     "verdict": {
-      "fr": "Si vous payez déjà Ahrefs et passez trop de temps à exporter des tableaux pour vos clients, branchez-le : votre assistant interroge mots-clés, liens et positions à votre place. Chaque question puise dans les unités de votre forfait, alors demandez court et précis.",
+      "fr": "Si tu paies déjà Ahrefs et passes trop de temps à exporter des tableaux pour tes clients, branche-le : ton assistant interroge mots-clés, liens et positions à ta place. Chaque question puise dans les unités de ton forfait, alors demande court et précis.",
       "en": "If you already pay for Ahrefs and spend too long exporting tables for clients, plug it in: your assistant queries keywords, links and rankings for you. Every question draws on your plan's units, so keep requests short and precise."
     },
     "situation": {
@@ -40,11 +40,11 @@
       }
     ],
     "for": {
-      "fr": "Vos clients, vos projets ou vos contenus vivent dans des bases Airtable.",
+      "fr": "Tes clients, tes projets ou tes contenus vivent dans des bases Airtable.",
       "en": "Your clients, projects or content live in Airtable bases."
     },
     "verdict": {
-      "fr": "Si vos clients, projets ou contenus vivent dans Airtable, branchez-le : votre assistant cherche, ajoute et met à jour vos enregistrements en langage courant. Ne lui ouvrez que les bases utiles, car il peut aussi supprimer des tables entières.",
+      "fr": "Si tes clients, projets ou contenus vivent dans Airtable, branche-le : ton assistant cherche, ajoute et met à jour tes enregistrements en langage courant. Ne lui ouvre que les bases utiles, car il peut aussi supprimer des tables entières.",
       "en": "If your clients, projects or content live in Airtable, plug it in: your assistant searches, adds and updates your records in plain language. Only give it access to the bases it needs, because it can also delete whole tables."
     },
     "situation": {
@@ -57,7 +57,7 @@
         "en": "In my Clients base, find the ones I haven't followed up with for over a month and list them with their current project."
       },
       "gain": {
-        "fr": "Votre liste de relances, prête.",
+        "fr": "Ta liste de relances, prête.",
         "en": "Your follow-up list, ready."
       },
       "source": "https://airtable.com/developers/agents/mcp/tools",
@@ -73,11 +73,11 @@
       }
     ],
     "for": {
-      "fr": "Vous publiez régulièrement sur plusieurs réseaux avec Buffer.",
+      "fr": "Tu publies régulièrement sur plusieurs réseaux avec Buffer.",
       "en": "You post regularly on several networks with Buffer."
     },
     "verdict": {
-      "fr": "Si vous programmez déjà vos posts avec Buffer, branchez-le : votre assistant rédige, met en file d'attente et vous dit ce qui a marché, sans changer d'onglet. Gardez les demandes de confirmation, car il sait aussi publier tout de suite.",
+      "fr": "Si tu programmes déjà tes posts avec Buffer, branche-le : ton assistant rédige, met en file d'attente et te dit ce qui a marché, sans changer d'onglet. Garde les demandes de confirmation, car il sait aussi publier tout de suite.",
       "en": "If you already schedule your posts with Buffer, plug it in: your assistant drafts, queues and tells you what worked, without switching tabs. Keep the confirmation prompts on, because it can also post right away."
     },
     "situation": {
@@ -90,7 +90,7 @@
         "en": "Write a LinkedIn post about the website I just delivered for Studio Martin and save it as a draft in Buffer."
       },
       "gain": {
-        "fr": "Un brouillon qui attend votre relecture.",
+        "fr": "Un brouillon qui attend ta relecture.",
         "en": "A draft waiting for your review."
       },
       "source": "https://buffer.com/mcp",
@@ -106,11 +106,11 @@
       }
     ],
     "for": {
-      "fr": "Vos clients réservent leurs rendez-vous avec vous sur Calendly.",
+      "fr": "Tes clients réservent leurs rendez-vous avec toi sur Calendly.",
       "en": "Your clients book their meetings with you on Calendly."
     },
     "verdict": {
-      "fr": "Si vos clients réservent déjà sur Calendly, branchez-le : votre assistant trouve vos créneaux, crée un lien de réservation et vous dit qui vous voyez cette semaine. Il peut aussi annuler un rendez-vous, alors gardez la main sur chaque action.",
+      "fr": "Si tes clients réservent déjà sur Calendly, branche-le : ton assistant trouve tes créneaux, crée un lien de réservation et te dit qui tu vois cette semaine. Il peut aussi annuler un rendez-vous, alors garde la main sur chaque action.",
       "en": "If your clients already book through Calendly, plug it in: your assistant finds your slots, creates a booking link and tells you who you're seeing this week. It can also cancel a meeting, so keep a hand on every action."
     },
     "situation": {
@@ -139,11 +139,11 @@
       }
     ],
     "for": {
-      "fr": "Vous faites vos visuels dans Canva et partez souvent d'une page blanche.",
+      "fr": "Tu fais tes visuels dans Canva et pars souvent d'une page blanche.",
       "en": "You make your visuals in Canva and often start from a blank page."
     },
     "verdict": {
-      "fr": "Si vous faites déjà vos visuels dans Canva, branchez le connecteur : il marche avec un compte gratuit. Mais il ne vous dispense pas de Canva Pro : générer un design puise dans votre allocation IA Canva, et redimensionner ou détourer reste payant.",
+      "fr": "Si tu fais déjà tes visuels dans Canva, branche le connecteur : il marche avec un compte gratuit. Mais il ne te dispense pas de Canva Pro : générer un design puise dans ton allocation IA Canva, et redimensionner ou détourer reste payant.",
       "en": "If you already make your visuals in Canva, plug in the connector: it works with a free account. But it won't spare you Canva Pro: generating a design uses your Canva AI allowance, and resizing or background removal still need a paid plan."
     },
     "situation": {
@@ -172,11 +172,11 @@
       }
     ],
     "for": {
-      "fr": "Vous suivez vos projets et votre temps dans ClickUp.",
+      "fr": "Tu suis tes projets et ton temps dans ClickUp.",
       "en": "You track your projects and time in ClickUp."
     },
     "verdict": {
-      "fr": "Si vos projets et vos heures vivent dans ClickUp, branchez-le : votre assistant repère les retards, compte votre temps et crée des tâches à votre place. Gardez l'écriture sous approbation, car il prévient vos collègues et peut écrire dans le chat en votre nom.",
+      "fr": "Si tes projets et tes heures vivent dans ClickUp, branche-le : ton assistant repère les retards, compte ton temps et crée des tâches à ta place. Garde l'écriture sous approbation, car il prévient tes collègues et peut écrire dans le chat en ton nom.",
       "en": "If your projects and hours live in ClickUp, plug it in: your assistant spots what's late, adds up your time and creates tasks for you. Keep write actions behind approval, since it notifies your teammates and can post in chat as you."
     },
     "situation": {
@@ -205,11 +205,11 @@
       }
     ],
     "for": {
-      "fr": "Vous travaillez dans l'application de bureau Figma et voulez que l'assistant lise vos fichiers sans pouvoir les modifier.",
+      "fr": "Tu travailles dans l'application de bureau Figma et veux que l'assistant lise tes fichiers sans pouvoir les modifier.",
       "en": "You work in the Figma desktop app and want the assistant to read your files without editing them."
     },
     "verdict": {
-      "fr": "Réservé aux personnes qui codent dans Claude Code, Cursor ou VS Code avec l'application Figma ouverte à côté : l'assistant lit la frame que vous sélectionnez, sans jamais toucher à la maquette. Pour tout le reste, Figma recommande lui-même son serveur en ligne.",
+      "fr": "Réservé aux personnes qui codent dans Claude Code, Cursor ou VS Code avec l'application Figma ouverte à côté : l'assistant lit la frame que tu sélectionnes, sans jamais toucher à la maquette. Pour tout le reste, Figma recommande lui-même son serveur en ligne.",
       "en": "Only for people who code in Claude Code, Cursor or VS Code with the Figma app open alongside: the assistant reads the frame you select, without ever touching the mockup. For everything else, Figma itself recommends its online server."
     },
     "situation": {
@@ -238,11 +238,11 @@
       }
     ],
     "for": {
-      "fr": "Vous dessinez des interfaces dans Figma et voulez gagner du temps sur la documentation et les maquettes.",
+      "fr": "Tu dessines des interfaces dans Figma et veux gagner du temps sur la documentation et les maquettes.",
       "en": "You design interfaces in Figma and want to save time on documentation and mockups."
     },
     "verdict": {
-      "fr": "C'est la version à choisir par défaut : rien à installer, elle marche depuis Claude comme depuis un éditeur de code, et c'est la seule qui peut dessiner dans vos fichiers. Gardez en tête que l'écriture est en bêta : ce qu'elle produit se relit avant de partir chez le client.",
+      "fr": "C'est la version à choisir par défaut : rien à installer, elle marche depuis Claude comme depuis un éditeur de code, et c'est la seule qui peut dessiner dans tes fichiers. Garde en tête que l'écriture est en bêta : ce qu'elle produit se relit avant de partir chez le client.",
       "en": "This is the version to pick by default: nothing to install, it works from Claude as well as from a code editor, and it's the only one that can draw in your files. Bear in mind that writing is in beta: what it produces needs reviewing before it reaches a client."
     },
     "situation": {
@@ -271,11 +271,11 @@
       }
     ],
     "for": {
-      "fr": "Vous suivez votre site dans Google Analytics et voulez des réponses sans construire de rapport.",
+      "fr": "Tu suis ton site dans Google Analytics et veux des réponses sans construire de rapport.",
       "en": "You track your site in Google Analytics and want answers without building a report."
     },
     "verdict": {
-      "fr": "Si vous êtes à l'aise avec un terminal, ou si quelqu'un peut l'installer pour vous une fois, ça vaut l'effort : vous posez vos questions de trafic en français au lieu de construire des rapports. Sinon, passez votre tour : il faut Python, un projet Google Cloud et des identifiants à configurer.",
+      "fr": "Si tu es à l'aise avec un terminal, ou si quelqu'un peut l'installer pour toi une fois, ça vaut l'effort : tu poses tes questions de trafic en français au lieu de construire des rapports. Sinon, passe ton tour : il faut Python, un projet Google Cloud et des identifiants à configurer.",
       "en": "If you're comfortable with a terminal, or someone can set it up for you once, it's worth the effort: you ask your traffic questions in plain words instead of building reports. Otherwise, skip it: it takes Python, a Google Cloud project and credentials to configure."
     },
     "situation": {
@@ -304,11 +304,11 @@
       }
     ],
     "for": {
-      "fr": "Votre suivi commercial et vos campagnes vivent dans HubSpot.",
+      "fr": "Ton suivi commercial et tes campagnes vivent dans HubSpot.",
       "en": "Your sales follow-up and campaigns live in HubSpot."
     },
     "verdict": {
-      "fr": "Si votre suivi commercial vit dans HubSpot, branchez-le : votre assistant lit contacts et transactions et met vos fiches à jour, même avec les outils gratuits. Il ne supprime rien, et la création ou la modification d'une fiche attend votre accord.",
+      "fr": "Si ton suivi commercial vit dans HubSpot, branche-le : ton assistant lit contacts et transactions et met tes fiches à jour, même avec les outils gratuits. Il ne supprime rien, et la création ou la modification d'une fiche attend ton accord.",
       "en": "If your sales follow-up lives in HubSpot, plug it in: your assistant reads contacts and deals and updates your records, even on the free tools. It deletes nothing, and creating or editing a record waits for your go-ahead."
     },
     "situation": {
@@ -337,11 +337,11 @@
       }
     ],
     "for": {
-      "fr": "Vous avez déjà des scénarios Make et voulez les lancer en une phrase.",
+      "fr": "Tu as déjà des scénarios Make et veux les lancer en une phrase.",
       "en": "You already have Make scenarios and want to run them in one sentence."
     },
     "verdict": {
-      "fr": "Si vous avez déjà des scénarios Make qui tournent, branchez-le : votre assistant les lance en une phrase, sur tous les forfaits. Sans scénario prêt, il n'a rien à lancer, et pour qu'il les modifie il faut un forfait payant.",
+      "fr": "Si tu as déjà des scénarios Make qui tournent, branche-le : ton assistant les lance en une phrase, sur tous les forfaits. Sans scénario prêt, il n'a rien à lancer, et pour qu'il les modifie il faut un forfait payant.",
       "en": "If you already have Make scenarios running, plug it in: your assistant runs them in one sentence, on every plan. With no scenario ready, it has nothing to run, and letting it edit them takes a paid plan."
     },
     "situation": {
@@ -370,11 +370,11 @@
       }
     ],
     "for": {
-      "fr": "Vous animez des ateliers ou planifiez vos projets sur des tableaux Miro.",
+      "fr": "Tu animes des ateliers ou planifies tes projets sur des tableaux Miro.",
       "en": "You run workshops or plan projects on Miro boards."
     },
     "verdict": {
-      "fr": "Si vos ateliers et vos plans de projet vivent dans Miro, branchez-le, même en gratuit : il résume vos tableaux et pose un premier jet de cadres et de notes. Il peut aussi partager vos tableaux, alors gardez la main sur ces actions-là.",
+      "fr": "Si tes ateliers et tes plans de projet vivent dans Miro, branche-le, même en gratuit : il résume tes tableaux et pose un premier jet de cadres et de notes. Il peut aussi partager tes tableaux, alors garde la main sur ces actions-là.",
       "en": "If your workshops and project plans live in Miro, plug it in, even on the free plan: it sums up your boards and lays down a first draft of frames and notes. It can also share your boards, so keep those actions in your own hands."
     },
     "situation": {
@@ -403,11 +403,11 @@
       }
     ],
     "for": {
-      "fr": "Vous rangez déjà vos notes, vos clients ou vos projets dans Notion et vous perdez du temps à les retrouver.",
+      "fr": "Tu ranges déjà tes notes, tes clients ou tes projets dans Notion et tu perds du temps à les retrouver.",
       "en": "You already keep your notes, clients or projects in Notion and lose time finding them again."
     },
     "verdict": {
-      "fr": "Si vos clients et vos projets vivent déjà dans Notion et que vous utilisez Claude ou ChatGPT, branchez-le : votre assistant cherche, résume et rédige dans vos pages, sans que vous passiez au forfait qui inclut Notion AI.",
+      "fr": "Si tes clients et tes projets vivent déjà dans Notion et que tu utilises Claude ou ChatGPT, branche-le : ton assistant cherche, résume et rédige dans tes pages, sans que tu passes au forfait qui inclut Notion AI.",
       "en": "If your clients and projects already live in Notion and you use Claude or ChatGPT, plug it in: your assistant searches, summarises and writes in your pages, without you moving up to the plan that includes Notion AI."
     },
     "situation": {
@@ -436,11 +436,11 @@
       }
     ],
     "for": {
-      "fr": "Vous vendez en ligne avec une boutique Shopify.",
+      "fr": "Tu vends en ligne avec une boutique Shopify.",
       "en": "You sell online with a Shopify store."
     },
     "verdict": {
-      "fr": "Si vous vendez avec Shopify, branchez-le : commandes, stocks, produits et codes de réduction se gèrent depuis la conversation. Remboursements, paiements et réglages de la boutique lui restent interdits, ce qui rend l'essai plutôt reposant.",
+      "fr": "Si tu vends avec Shopify, branche-le : commandes, stocks, produits et codes de réduction se gèrent depuis la conversation. Remboursements, paiements et réglages de la boutique lui restent interdits, ce qui rend l'essai plutôt reposant.",
       "en": "If you sell with Shopify, plug it in: orders, stock, products and discount codes can be handled from the chat. Refunds, payments and store settings stay off-limits, which makes trying it fairly relaxing."
     },
     "situation": {
@@ -453,7 +453,7 @@
         "en": "Show me this week's orders and tell me which products sold best."
       },
       "gain": {
-        "fr": "Votre semaine de ventes en une question.",
+        "fr": "Ta semaine de ventes en une question.",
         "en": "Your week of sales in one question."
       },
       "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-connector-for-claude",
@@ -469,11 +469,11 @@
       }
     ],
     "for": {
-      "fr": "Vous échangez avec vos clients ou votre équipe dans Slack.",
+      "fr": "Tu échanges avec tes clients ou ton équipe dans Slack.",
       "en": "You talk with your clients or team in Slack."
     },
     "verdict": {
-      "fr": "Si vos clients vous écrivent dans Slack, branchez-le pour retrouver un fil ou un fichier sans fouiller pendant dix minutes. Gardez l'envoi sous votre approbation : l'assistant peut écrire dans n'importe quelle conversation, en votre nom.",
+      "fr": "Si tes clients t'écrivent dans Slack, branche-le pour retrouver un fil ou un fichier sans fouiller pendant dix minutes. Garde l'envoi sous ton approbation : l'assistant peut écrire dans n'importe quelle conversation, en ton nom.",
       "en": "If your clients write to you in Slack, plug it in to find a thread or a file without ten minutes of scrolling. Keep sending behind your approval: the assistant can post in any conversation, under your name."
     },
     "situation": {
@@ -502,11 +502,11 @@
       }
     ],
     "for": {
-      "fr": "Vous encaissez avec Stripe et voulez suivre paiements et solde sans ouvrir le Dashboard.",
+      "fr": "Tu encaisses avec Stripe et veux suivre paiements et solde sans ouvrir le Dashboard.",
       "en": "You take payments with Stripe and want to keep track of payments and balance without opening the Dashboard."
     },
     "verdict": {
-      "fr": "Si vous facturez déjà avec Stripe, ce serveur vaut l'essai pour repérer les impayés et préparer factures et liens de paiement depuis la conversation. Stripe n'annonce aucun abonnement en plus pour le serveur, mais celui-ci agit sur votre vrai compte et peut rembourser ou annuler une facture : commencez dans un environnement de test et validez chaque action d'écriture.",
+      "fr": "Si tu factures déjà avec Stripe, ce serveur vaut l'essai pour repérer les impayés et préparer factures et liens de paiement depuis la conversation. Stripe n'annonce aucun abonnement en plus pour le serveur, mais celui-ci agit sur ton vrai compte et peut rembourser ou annuler une facture : commence dans un environnement de test et valide chaque action d'écriture.",
       "en": "If you already bill through Stripe, this server is worth trying for spotting unpaid invoices and preparing invoices and payment links from a chat. Stripe mentions no extra subscription for the server, but the server acts on your live account and can refund or void an invoice: start in a test environment and approve every write action yourself."
     },
     "situation": {
@@ -535,11 +535,11 @@
       }
     ],
     "for": {
-      "fr": "Vous recueillez demandes, inscriptions ou avis avec Tally.",
+      "fr": "Tu recueilles demandes, inscriptions ou avis avec Tally.",
       "en": "You collect requests, sign-ups or feedback with Tally."
     },
     "verdict": {
-      "fr": "Si vous recueillez demandes de devis, inscriptions ou avis avec Tally, branchez-le : il monte un formulaire à partir d'une phrase et lit les réponses pour vous. Il ne supprime rien, mais il est encore en bêta : relisez avant de publier.",
+      "fr": "Si tu recueilles demandes de devis, inscriptions ou avis avec Tally, branche-le : il monte un formulaire à partir d'une phrase et lit les réponses pour toi. Il ne supprime rien, mais il est encore en bêta : relis avant de publier.",
       "en": "If you collect quote requests, sign-ups or feedback with Tally, plug it in: it builds a form from one sentence and reads the responses for you. It deletes nothing, but it's still in beta: review before publishing."
     },
     "situation": {
@@ -568,11 +568,11 @@
       }
     ],
     "for": {
-      "fr": "Vous construisez votre site, ou ceux de vos clients, sur Webflow.",
+      "fr": "Tu construises ton site, ou ceux de tes clients, sur Webflow.",
       "en": "You build your site, or your clients' sites, on Webflow."
     },
     "verdict": {
-      "fr": "Si vos sites ou ceux de vos clients tournent sur Webflow, branchez-le pour le CMS, les audits et les petites retouches. Publier reste l'acte à surveiller : demandez toujours de voir ce qui a changé avant la mise en ligne.",
+      "fr": "Si tes sites ou ceux de tes clients tournent sur Webflow, branche-le pour le CMS, les audits et les petites retouches. Publier reste l'acte à surveiller : demande toujours de voir ce qui a changé avant la mise en ligne.",
       "en": "If your sites or your clients' run on Webflow, plug it in for the CMS, audits and small fixes. Publishing is the step to watch: always ask to see what changed before going live."
     },
     "situation": {
@@ -601,11 +601,11 @@
       }
     ],
     "for": {
-      "fr": "Vous utilisez des applications que personne ne branche encore à votre assistant : Zapier sert de relais.",
+      "fr": "Tu utilises des applications que personne ne branche encore à ton assistant : Zapier sert de relais.",
       "en": "You use apps nobody plugs into your assistant yet: Zapier acts as the go-between."
     },
     "verdict": {
-      "fr": "Si vos outils n'ont pas leur propre serveur, Zapier sert de passe-partout : e-mail, tableur, gestion de projet, depuis la conversation. Chaque action réussie puise dans vos tâches Zapier, alors figez ce qui doit l'être et surveillez le compteur.",
+      "fr": "Si tes outils n'ont pas leur propre serveur, Zapier sert de passe-partout : e-mail, tableur, gestion de projet, depuis la conversation. Chaque action réussie puise dans tes tâches Zapier, alors fige ce qui doit l'être et surveille le compteur.",
       "en": "If your tools have no server of their own, Zapier works as a master key: email, spreadsheet, project management, from the chat. Each successful action draws on your Zapier tasks, so lock what needs locking and watch the counter."
     },
     "situation": {
