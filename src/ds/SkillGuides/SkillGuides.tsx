@@ -1,7 +1,6 @@
 import { useState, type ReactNode } from "react";
 import { ArrowUpRight, BarChart3, ShieldCheck, Check, ClipboardCheck, Code2, Copy, FileText, Globe, Megaphone, MessageSquare, Palette, PenLine, Database, Plug, Receipt, Search, UserRound, Workflow } from "@/lib/icons";
 import SituationArt from "../Situation/SituationArt";
-import Logo from "../Logo/Logo";
 import { say, skillTitle, typo, type Lang, type Pair, type SkillSheet } from "@/lib/agents";
 import { ClientMark, CopyBlock, Sources, SkillBrief, SkillCues, SkillPlug, pageTitles, skillCues } from "../AgentSheet/AgentSheet";
 import { CLIENTS, clientLabel, type ClientId } from "@/lib/agentClients";
@@ -504,54 +503,36 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
 }
 
 export type HubResults = { mcp: { slug: string; name: string }[]; skills: { slug: string; name: string }[] };
-export type HubMcp = { slug: string; name: string; host_tool: string };
-
-type JobId = "graphiste" | "consultant" | "developpeur" | "redacteur" | "ecommerce";
-type LevelId = "debute" | "utilise" | "outille";
 type Dual = readonly [string, string];
-const JOBS: { id: JobId; label: Dual; plan: "graphiste" | "consultant" | "dev" }[] = [
-  { id: "graphiste", label: ["graphiste", "a designer"], plan: "graphiste" },
-  { id: "consultant", label: ["consultant·e", "a consultant"], plan: "consultant" },
-  { id: "redacteur", label: ["rédacteur·rice", "a writer"], plan: "consultant" },
-  { id: "developpeur", label: ["développeur·se", "a developer"], plan: "dev" },
-  { id: "ecommerce", label: ["en e-commerce", "in e-commerce"], plan: "dev" },
-];
-const LEVELS: { id: LevelId; label: Dual }[] = [
-  { id: "debute", label: ["je débute", "I'm starting"] }, { id: "utilise", label: ["je l'utilise", "I use it"] }, { id: "outille", label: ["je l'outille", "I tool it up"] },
-];
-const PICK_TOOLS = [{ slug: "notion", name: "Notion" }, { slug: "canva", name: "Canva" }, { slug: "stripe", name: "Stripe" }, { slug: "slack", name: "Slack" }, { slug: "hubspot", name: "HubSpot" }, { slug: "figma", name: "Figma" }];
 
-/** Plan examples (a mock-up: static, in HTML at load): the job it answers, its level, the skill and the server it points to. */
+/** Plan examples by trade: static content, in HTML at load. Each one: its level, the first gain, what comes next, what to avoid. */
 const PLAN_EXAMPLES = [
-  { id: "graphiste" as const, job: "graphiste" as JobId, level: "debute" as LevelId, to: "/skills/kits/graphiste", icon: <Palette />, palette: "sky" as const, skill: "pptx", mcp: "canva-mcp",
-    title: ["Graphiste qui débute", "Designer just starting"] as Dual,
+  { id: "graphiste", to: "/skills/kits/graphiste", icon: <Palette />, palette: "sky" as const,
+    title: ["Graphiste qui débute", "Designer just starting"] as Dual, level: ["Je débute", "I'm starting"] as Dual,
     gain: ["Un pitch en fichier PowerPoint, avec le skill PowerPoint.", "A pitch as a PowerPoint file, with the PowerPoint skill."] as Dual,
     next: ["Brancher Canva pour retrouver vos visuels.", "Plug in Canva to find your visuals."] as Dual,
     avoid: ["Laisser l'IA écrire dans vos outils avant d'avoir relu ses premiers résultats.", "Letting the AI write in your tools before you have reread its first results."] as Dual },
-  { id: "consultant" as const, job: "consultant" as JobId, level: "utilise" as LevelId, to: "/skills/kits/consultant", icon: <ClipboardCheck />, palette: "mint" as const, skill: "docx", mcp: "notion-mcp",
-    title: ["Consultante déjà sur Claude", "Consultant already on Claude"] as Dual,
+  { id: "consultant", to: "/skills/kits/consultant", icon: <ClipboardCheck />, palette: "mint" as const,
+    title: ["Consultante déjà sur Claude", "Consultant already on Claude"] as Dual, level: ["Je l'utilise", "I use it"] as Dual,
     gain: ["Une proposition en Word prête à envoyer, avec le skill Word.", "A proposal in Word ready to send, with the Word skill."] as Dual,
     next: ["Brancher Notion pour retrouver vos notes de réunion.", "Plug in Notion to find your meeting notes."] as Dual,
     avoid: ["Envoyer un fichier sans l'ouvrir : le skill contrôle le rendu, pas votre client.", "Sending a file without opening it: the skill checks the rendering, not your client."] as Dual },
-  { id: "dev" as const, job: "developpeur" as JobId, level: "outille" as LevelId, to: "/skills/all", icon: <Code2 />, palette: "butter" as const, skill: "stripe-best-practices", mcp: "stripe-mcp",
-    title: ["Développeur qui l'outille", "Developer tooling up"] as Dual,
+  { id: "dev", to: "/skills/all", icon: <Code2 />, palette: "butter" as const,
+    title: ["Développeur qui l'outille", "Developer tooling up"] as Dual, level: ["Je l'outille", "I tool it up"] as Dual,
     gain: ["Les règles de Stripe avant de coder un paiement, avec le skill Bonnes pratiques Stripe.", "Stripe's rules before coding a payment, with the Stripe best practices skill."] as Dual,
     next: ["Brancher Stripe pour lire vos paiements, en lecture d'abord.", "Plug in Stripe to read your payments, read-only first."] as Dual,
     avoid: ["Installer un skill sans lire son analyse : il peut lancer des scripts.", "Installing a skill without reading its analysis: it can run scripts."] as Dual },
 ];
 
 /**
- * « Outils pour l'IA » as the home page (R4, mock-up v2): a short H1 with the keyword subtitle, one sentence to complete (trade,
- * tools as logos, level) whose answer shows right below, MCP servers and skills each in a section of their own (title, line and
- * link as one group), plan examples that fill the sentence, a one-minute FAQ, a trust band. The MCP cards are the catalogue's own.
+ * « Outils pour l'IA » as the home page (R4, mock-up v3): a short H1 with the keyword subtitle and two direct buttons, MCP servers
+ * and skills each in a section of their own (title, line and link as one group), static plan examples by trade, a one-minute FAQ,
+ * a trust band. The MCP cards are the catalogue's own.
  */
-export function AgentsHubView({ lang, link, mcpCount, skillCount: skillTotal, mcpCards, mcpInfo, skills, checkedOn }: {
-  lang: Lang; link: GuideLink; mcpCount: number; skillCount: number; mcpCards: ReactNode[]; mcpInfo: HubMcp[]; skills: HubSkill[]; checkedOn: string;
+export function AgentsHubView({ lang, link, mcpCount, skillCount: skillTotal, mcpCards, skills, checkedOn }: {
+  lang: Lang; link: GuideLink; mcpCount: number; skillCount: number; mcpCards: ReactNode[]; skills: HubSkill[]; checkedOn: string;
 }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  const [job, setJob] = useState<JobId>("graphiste");
-  const [level, setLevel] = useState<LevelId>("debute");
-  const [tools, setTools] = useState<string[]>(["canva"]);
   const group = (title: string, line: string, action: ReactNode) => (
     <div className={styles.hubGroup}>
       <div className={styles.hubGroupHead}><h2 className={styles.hubTitle}>{title}</h2>{action}</div>
@@ -561,10 +542,6 @@ export function AgentsHubView({ lang, link, mcpCount, skillCount: skillTotal, mc
   const arrow = (to: string, label: string) => link(to, linkClass(), <>{label}<LinkArrow shown /></>);
   const pick = (pair: readonly [string, string]) => (lang === "en" ? pair[1] : pair[0]);
   const date = new Date(`${checkedOn}T00:00:00Z`).toLocaleDateString(lang === "en" ? "en-GB" : "fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
-  const plan = PLAN_EXAMPLES.find((p) => p.id === JOBS.find((j) => j.id === job)!.plan)!;
-  const planSkill = skills.find((s) => s.slug === plan.skill);
-  const planMcp = mcpInfo.find((m) => m.slug === plan.mcp);
-  const choose = (p: (typeof PLAN_EXAMPLES)[number]) => { setJob(p.job); setLevel(p.level); window.requestAnimationFrame(() => document.getElementById("plan-result")?.scrollIntoView({ behavior: "smooth", block: "center" })); };
   const faq: [string, string, string, string][] = [
     [t("C'est quoi un skill, c'est quoi un serveur MCP ?", "What is a skill, what is an MCP server?"), t("Un serveur MCP branche votre IA à un outil ; un skill lui apprend une tâche.", "An MCP server plugs your AI into a tool; a skill teaches it a task."), "/skills/start", t("Les skills, en clair", "Skills, plainly")],
     [t("Lequel choisir ?", "Which one should I pick?"), t("Un MCP pour qu'elle lise ou agisse dans un outil, un skill pour qu'elle livre un fichier à votre manière.", "An MCP for it to read or act in a tool, a skill for it to hand you a file your way."), "/mcp/notion-mcp", t("Brancher Notion à Claude", "Plug Notion into Claude")],
@@ -578,42 +555,12 @@ export function AgentsHubView({ lang, link, mcpCount, skillCount: skillTotal, mc
             <div className={styles.heroText}>
               <h1 className={styles.title}>{t("Outils pour l'IA", "Tools for AI")}</h1>
               <p className={styles.lead}>{t("Ce que l'IA peut faire pour un freelance, avec ses outils.", "What AI can do for a freelancer, with their tools.")}</p>
-              <div className={styles.sentence} role="group" aria-label={t("Votre situation", "Your situation")}>
-                <span>{t("Je suis", "I am")}</span>
-                <select className={styles.sentenceSelect} value={job} onChange={(event) => setJob(event.target.value as JobId)} aria-label={t("Votre métier", "Your trade")}>
-                  {JOBS.map((j) => <option key={j.id} value={j.id}>{pick(j.label)}</option>)}
-                </select>
-                <span>{t(", j'utilise", ", I use")}</span>
-                <span className={styles.toolPick} role="group" aria-label={t("Vos outils", "Your tools")}>
-                  {PICK_TOOLS.map((tool) => (
-                    <button key={tool.slug} type="button" className={styles.toolToggle} aria-pressed={tools.includes(tool.slug)} aria-label={tool.name} title={tool.name}
-                      onClick={() => setTools(tools.includes(tool.slug) ? tools.filter((x) => x !== tool.slug) : [...tools, tool.slug])}><Logo tool={{ name: tool.name, slug: tool.slug }} size={24} localOnly /></button>
-                  ))}
-                </span>
-                <span>{t(", et l'IA,", ", and AI,")}</span>
-                <select className={styles.sentenceSelect} value={level} onChange={(event) => setLevel(event.target.value as LevelId)} aria-label={t("Votre niveau avec l'IA", "Your level with AI")}>
-                  {LEVELS.map((l) => <option key={l.id} value={l.id}>{pick(l.label)}</option>)}
-                </select>
-                <span>.</span>
+              <div className={styles.buttonRow}>
+                {link("/mcp", buttonAttrs("primary").className, t("Serveurs MCP", "MCP servers"))}
+                {link("/skills", buttonAttrs("secondary").className, "Skills")}
               </div>
             </div>
             <div className={styles.heroArt} aria-hidden="true"><SituationArt scene="make-scenarios" /></div>
-          </div>
-          <div id="plan-result" className={styles.resultBox} aria-live="polite">
-            <div className={styles.resultCol}>
-              <p className={styles.cueLabel}>{t("Gain n°1", "First gain")}</p>
-              <p className={styles.reading}>{pick(plan.gain)}</p>
-              {planSkill && link(`/skills/${planSkill.slug}`, styles.tile, <><span className={styles.tileLead}>{SKILL_ICON[planSkill.slug] ?? <FileText />}{planSkill.display_name ? say(lang, planSkill.display_name) : planSkill.name}</span>{planSkill.grade && <span className={styles.gradeLetter}>{t("Note", "Grade")} {planSkill.grade}</span>}</>)}
-            </div>
-            <div className={styles.resultCol}>
-              <p className={styles.cueLabel}>{t("Ensuite", "Next")}</p>
-              <p className={styles.reading}>{pick(plan.next)}</p>
-              {planMcp && link(`/mcp/${planMcp.slug}`, styles.tile, <><span className={styles.tileLead}><Logo tool={{ name: planMcp.name, slug: planMcp.host_tool }} size={24} localOnly />{planMcp.name}</span><ArrowUpRight aria-hidden="true" /></>)}
-            </div>
-            <div className={styles.resultCol}>
-              <p className={styles.cueLabel}>{t("À éviter", "Avoid")}</p>
-              <p className={styles.reading}>{pick(plan.avoid)}</p>
-            </div>
           </div>
         </Chapter>
 
@@ -641,14 +588,12 @@ export function AgentsHubView({ lang, link, mcpCount, skillCount: skillTotal, mc
         </Chapter>
 
         <Chapter chapter="plans" width="wide">
-          {group(t("Exemples de plans par métier", "Plan examples by trade"), t("Un clic remplit la phrase du haut avec ce plan.", "One click fills the sentence at the top with this plan."), null)}
+          {group(t("Exemples de plans par métier", "Plan examples by trade"), t("Trois façons de commencer, selon votre métier et votre niveau.", "Three ways to start, depending on your trade and level."), null)}
           <ul className={styles.planGrid}>
             {PLAN_EXAMPLES.map((p) => (
               <li key={p.id} className={styles.planCard}>
-                <button type="button" className={styles.planPick} onClick={() => choose(p)} aria-pressed={plan.id === p.id}>
-                  <span className={styles.recoName}><span className={styles.tilePastille} data-palette={p.palette} aria-hidden="true">{p.icon}</span><span className={styles.adviceTitle}>{pick(p.title)}</span></span>
-                </button>
-                <span className={styles.chip}>{pick(LEVELS.find((l) => l.id === p.level)!.label)}</span>
+                <span className={styles.recoName}><span className={styles.tilePastille} data-palette={p.palette} aria-hidden="true">{p.icon}</span>{link(p.to, styles.adviceTitle, pick(p.title))}</span>
+                <span className={styles.chip}>{pick(p.level)}</span>
                 <div><p className={styles.cueLabel}>{t("Gain n°1", "First gain")}</p><p className={styles.cueValue}>{pick(p.gain)}</p></div>
                 <div><p className={styles.cueLabel}>{t("Ensuite", "Next")}</p><p className={styles.cueValue}>{pick(p.next)}</p></div>
                 <div><p className={styles.cueLabel}>{t("À éviter", "Avoid")}</p><p className={styles.cueValue}>{pick(p.avoid)}</p></div>

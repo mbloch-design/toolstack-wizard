@@ -1515,29 +1515,8 @@
 }
 
 /* « Outils pour l'IA », the home page mock-up: two entries of the same weight, a quotable answer, plan examples, a FAQ. */
-.heroEntries {
-  display: grid;
-  gap: var(--tt-space-4);
-  width: 100%;
-  justify-items: start;
-}
 
-.planPanel {
-  display: grid;
-  gap: var(--tt-space-4);
-  margin-top: var(--tt-space-8);
-  padding: var(--tt-space-8);
-  border-radius: var(--tt-r-tile);
-  background: var(--tt-tile);
-}
 
-.answer {
-  margin: var(--tt-space-8) 0 0;
-  color: var(--tt-ink);
-  font: var(--tt-title-m-font);
-  letter-spacing: var(--tt-title-m-tracking);
-  text-wrap: balance;
-}
 
 .planList {
   display: grid;
@@ -1567,64 +1546,12 @@
 }
 
 /* « Outils pour l'IA », mock-up v2: one sentence to complete, its answer below, groups of title + line + link, equal plan cards. */
-.sentence {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--tt-space-2) var(--tt-space-3);
-  align-items: center;
-  color: var(--tt-ink);
-  font: var(--tt-title-m-font);
-  letter-spacing: var(--tt-title-m-tracking);
-}
 
-.sentenceSelect {
-  padding: var(--tt-space-1) var(--tt-space-3);
-  border: 0;
-  border-radius: var(--tt-r-tile);
-  background: var(--tt-tile);
-  color: var(--tt-ink);
-  font: inherit;
-  letter-spacing: inherit;
-  cursor: pointer;
-}
 
-.toolPick {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: var(--tt-space-2);
-}
 
-.toolToggle {
-  display: inline-grid;
-  place-items: center;
-  padding: var(--tt-space-1);
-  border: 0;
-  border-radius: var(--tt-r-tile);
-  background: var(--tt-tile);
-  cursor: pointer;
-  opacity: .55;
-}
 
-.toolToggle[aria-pressed="true"] {
-  opacity: 1;
-  box-shadow: var(--tt-row-ring-on);
-}
 
-.resultBox {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--tt-space-6);
-  margin-top: var(--tt-space-8);
-  padding: var(--tt-space-6) 0;
-  border-block: var(--tt-hairline-w) solid var(--tt-line);
-}
 
-.resultCol {
-  display: grid;
-  gap: var(--tt-space-3);
-  align-content: start;
-  min-width: 0;
-}
 
 .hubGroup {
   display: grid;
@@ -1667,15 +1594,6 @@
   background: var(--tt-tile);
 }
 
-.planPick {
-  padding: 0;
-  border: 0;
-  background: none;
-  color: inherit;
-  text-align: start;
-  cursor: pointer;
-  justify-self: start;
-}
 
 .planCard .chip {
   justify-self: start;
@@ -1698,9 +1616,6 @@
     grid-row: span 5;
   }
 
-  .resultBox {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
 }
 
 @media (width >= 1000px) {

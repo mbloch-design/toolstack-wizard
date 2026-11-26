@@ -68,7 +68,7 @@ export const AgentsHubPage = () => {
   return (
     <Page>
       <Breadcrumb includeSchema={false} items={trail(agentsTrail(lang, "all"))} />
-      <AgentsHubView lang={lang} link={link} mcpCount={cards.length} skillCount={INDEX.length} mcpCards={mcpCards} mcpInfo={cards.map((c) => ({ slug: c.slug, name: c.name, host_tool: c.host_tool }))} skills={skills} checkedOn={checkedOn} />
+      <AgentsHubView lang={lang} link={link} mcpCount={cards.length} skillCount={INDEX.length} mcpCards={mcpCards} skills={skills} checkedOn={checkedOn} />
     </Page>
   );
 };
