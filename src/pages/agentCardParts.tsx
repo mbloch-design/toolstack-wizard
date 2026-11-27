@@ -1,14 +1,22 @@
 import { cloneElement, type ReactElement, type ReactNode } from "react";
-import { BarChart3, ClipboardCheck, FileText, Globe, Megaphone, Palette, Receipt, Workflow } from "@/lib/icons";
+import { BarChart3, FileText, Globe, Palette, PenLine, Receipt, Workflow } from "@/lib/icons";
 import { say, skillTitle, type Lang, type SkillCard } from "@/lib/agents";
 import type { ClientId } from "@/lib/agentClients";
 import { SkillMark, type AgentCardData } from "@/ds/SkillGuides/SkillGuides";
 import cardLines from "@/data/agents/card_lines.json";
 
-/** A skill's pictogram: its own, else its category's. */
-export const skillIcon = (skill: Pick<SkillCard, "slug" | "category">): ReactNode => ({ docx: <FileText />, xlsx: <BarChart3 />, pptx: <Megaphone />, "notion-skills": <ClipboardCheck /> } as Record<string, ReactNode>)[skill.slug]
-  ?? ({ finance: <Receipt />, "nocode-web": <Globe />, "design-tools": <Palette />, automation: <Workflow />, analytics: <BarChart3 />, documents: <FileText />, organization: <ClipboardCheck /> } as Record<string, ReactNode>)[skill.category ?? ""] ?? <FileText />;
-export const skillPalette = (skill: Pick<SkillCard, "slug">) => (["sky", "mint", "butter", "coral"] as const)[skill.slug.length % 4];
+/** A skill's pictogram and colour follow its category, so a card and its sheet answer each other: a document, a table, a pencil, a palette, a globe. */
+const CATEGORY_MARK: Record<string, { icon: ReactNode; palette: "sky" | "mint" | "butter" | "coral" }> = {
+  documents: { icon: <FileText />, palette: "sky" },
+  analytics: { icon: <BarChart3 />, palette: "mint" },
+  organization: { icon: <PenLine />, palette: "butter" },
+  "design-tools": { icon: <Palette />, palette: "coral" },
+  "nocode-web": { icon: <Globe />, palette: "sky" },
+  finance: { icon: <Receipt />, palette: "mint" },
+  automation: { icon: <Workflow />, palette: "butter" },
+};
+export const skillIcon = (skill: Pick<SkillCard, "slug" | "category">): ReactNode => CATEGORY_MARK[skill.category ?? ""]?.icon ?? <FileText />;
+export const skillPalette = (skill: Pick<SkillCard, "slug" | "category">) => CATEGORY_MARK[skill.category ?? ""]?.palette ?? "sky";
 
 /** The one sentence of a card (a request the freelancer can make), from research/agents/card-lines.json. */
 export const cardLineOf = (kind: "mcp" | "skills", slug: string, lang: Lang) => (cardLines as unknown as Record<string, Record<string, { fr: string; en: string }>>)[kind][slug]?.[lang === "en" ? "en" : "fr"];
@@ -23,7 +31,7 @@ export function refinedSkillCard(skill: SkillCard, lang: Lang): AgentCardData {
   const works = agents.includes("any") ? (en ? "Any assistant" : "Tout assistant") : agents.some((a) => a.startsWith("claude")) ? "Claude" : undefined;
   const marks: ClientId[] = agents.includes("any") ? ["claude", "chatgpt", "gemini"] : agents.some((a) => a.startsWith("claude")) ? ["claude"] : [];
   return {
-    key: skill.slug, mark: <SkillMark square icon={skillIcon(skill)} palette={skillPalette(skill)} />, name: skillTitle(skill, lang), to: `/skills/${skill.slug}`,
+    key: skill.slug, mark: <SkillMark icon={skillIcon(skill)} palette={skillPalette(skill)} />, name: skillTitle(skill, lang), to: `/skills/${skill.slug}`,
     by: en ? `By ${skill.publisher} · Official` : `Par ${skill.publisher} · Officiel`,
     text: cardLineOf("skills", skill.slug, lang) ?? (skill.tagline ? say(lang, skill.tagline) : say(lang, skill.summary)),
     foot: [{ label: label ? `Skill · ${label}` : "Skill" }, ...(works ? [{ label: works }] : [])], ...(skill.safety ? { safety: skill.safety } : {}),

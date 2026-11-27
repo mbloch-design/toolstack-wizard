@@ -7,6 +7,7 @@ import Button, { IconButton, LinkArrow, TextButton, buttonAttrs, linkClass } fro
 import Tabs from "../Tabs/Tabs";
 import Prompt from "../Prompt/Prompt";
 import Chapter, { Chapters } from "../Chapter/Chapter";
+import SituationArt, { type SceneId } from "../Situation/SituationArt";
 // The same wide chapters and grey cards as the sheets: their stylesheet, not a copy of it.
 import styles from "../AgentSheet/AgentSheet.module.css";
 
@@ -321,7 +322,9 @@ export function SkillsHubView({ lang, categories, link, onSearch, command, share
   const [query, setQuery] = useState("");
   const [copied, setCopied] = useState(false);
   const PALETTE = ["sky", "mint", "butter", "coral"] as const;
-  const CAT_ICON: Record<string, ReactNode> = { documents: <Megaphone />, data: <BarChart3 />, writing: <PenLine />, design: <Palette />, web: <Globe />, invoices: <Receipt />, automation: <Workflow /> };
+  // One pencil scene per category, taken from the sheets' existing scenes (none is drawn for this).
+  const CAT_SCENE: Record<string, SceneId> = { documents: "canva-deck", data: "airtable-table", writing: "notion-meeting", design: "canva-post", web: "ga-live", invoices: "stripe-invoice", automation: "make-scenarios" };
+  const CAT_ICON: Record<string, ReactNode> = { documents: <FileText />, data: <BarChart3 />, writing: <PenLine />, design: <Palette />, web: <Globe />, invoices: <Receipt />, automation: <Workflow /> };
   const arrow = (to: string, label: string) => link(to, linkClass(), <>{label}<LinkArrow shown /></>);
   // The way in, as on the directories' home: four equal cards, each one a page of ours.
   const start: { icon: ReactNode; title: string; text: string; to: string }[] = [
@@ -399,7 +402,7 @@ export function SkillsHubView({ lang, categories, link, onSearch, command, share
           <ul className={styles.hubCats}>
             {categories.map((cat, index) => (
               <li key={cat.id}>{link(`/skills/all?category=${cat.id}`, styles.hubCat, <>
-                <SkillMark size={32} icon={CAT_ICON[cat.id] ?? <FileText />} palette={PALETTE[index % PALETTE.length]} />
+                {CAT_SCENE[cat.id] ? <SituationArt scene={CAT_SCENE[cat.id]} height={80} /> : <SkillMark size={32} icon={CAT_ICON[cat.id] ?? <FileText />} palette={PALETTE[index % PALETTE.length]} />}
                 <span className={styles.hubCatName}>{say(lang, cat.title)}<sup className={styles.hubCatCount} aria-label={skillCount(cat.count)}>{cat.count}</sup></span>
               </>)}</li>
             ))}

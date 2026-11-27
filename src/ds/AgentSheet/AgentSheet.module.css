@@ -115,8 +115,8 @@
 }
 
 .pastille > svg {
-  width: var(--tt-icon-m);
-  height: var(--tt-icon-m);
+  width: var(--pastille-icon, var(--tt-icon-m));
+  height: var(--pastille-icon, var(--tt-icon-m));
 }
 
 .srOnly {
@@ -1734,10 +1734,10 @@
 
 .hubCat {
   display: flex;
-  gap: var(--tt-space-3);
-  align-items: center;
-  min-height: var(--tt-tap);
-  padding: var(--tt-space-3) var(--tt-space-4);
+  flex-direction: column;
+  gap: var(--tt-space-4);
+  align-items: flex-start;
+  padding: var(--tt-space-5);
   border-radius: var(--tt-r-tile);
   background: var(--tt-tile);
   color: var(--tt-ink);
@@ -2059,6 +2059,16 @@
   border-radius: var(--tt-r-chip);
   background: var(--tt-logo-tile);
   box-shadow: var(--tt-logo-shadow);
+}
+
+/* A skill's mark carries the weight of an MCP server's logo: the same 40 round, the pictogram at 20. */
+.tilePastille[data-size="40"] {
+  --pastille-icon: var(--tt-icon-xl);
+}
+
+.tilePastille[data-size="32"] {
+  width: var(--tt-space-8);
+  height: var(--tt-space-8);
 }
 
 .solidBand {

@@ -51,13 +51,13 @@ const BAND = 140;
 const EDGE = 2.1; // on the left, half the line: the ink's outer edge lands on the text's edge
 const PAD = 4; // elsewhere, half the line plus the pencil's tremble
 
-export default function SituationArt({ scene, pencil = true }: { scene: SceneId; pencil?: boolean }) {
+export default function SituationArt({ scene, pencil = true, height }: { scene: SceneId; pencil?: boolean; /** The drawing's height in px when it is not the card's 96 (a category tile shows it at 80). */ height?: number }) {
   const id = `pencil-${useId().replace(/[^a-zA-Z0-9]/g, "")}`;
   const data: Scene = scenes[scene];
   const [x0, , x1, y1] = data.box;
   const viewBox = `${x0 - EDGE} ${y1 + PAD - BAND} ${x1 - x0 + EDGE + PAD} ${BAND}`;
   return (
-    <svg className={styles.sketch} viewBox={viewBox} preserveAspectRatio="xMinYMax meet" aria-hidden="true" focusable="false">
+    <svg className={styles.sketch} style={height ? { height } : undefined} viewBox={viewBox} preserveAspectRatio="xMinYMax meet" aria-hidden="true" focusable="false">
       {pencil && <defs><Pencil id={id} /></defs>}
       <g filter={pencil ? `url(#${id})` : undefined}>{data.draw(data.touch)}</g>
     </svg>
