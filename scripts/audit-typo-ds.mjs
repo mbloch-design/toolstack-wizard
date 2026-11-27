@@ -50,7 +50,7 @@ const audit = () => {
       && !(family === "Inter Tight" && [15, 12].includes(Math.round(size)))) issues.push(`taille ${size}`);
     if (!weights.includes(weight)) issues.push(`graisse ${weight}`);
     // 27/11/2026 (R4, fiche skill): the system's mono (--tt-mono) is allowed for code and commands only, and only in 14.
-    const mono = !!el.closest("code, pre") && /monospace/i.test(s.fontFamily);
+    const mono = !!el.closest("code, pre, [data-mono]") && /monospace/i.test(s.fontFamily);
     if (!mono && !["Uncut Sans", "Inter", "Inter Tight"].includes(family)) issues.push(`famille ${family}`);
     if (caps) { if (Math.abs(em - 0.08) > 0.005) issues.push(`capitales ${em}em`); }
     else if (family === "Uncut Sans") { if (em > -0.01 || em < -0.034) issues.push(`Uncut ${em}em`); }

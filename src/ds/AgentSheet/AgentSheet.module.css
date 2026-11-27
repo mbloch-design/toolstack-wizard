@@ -1344,6 +1344,9 @@
 .auditItem {
   display: grid;
   gap: var(--tt-space-1);
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
 }
 
 /* An alert is amber, never red: the reason is said beside it, and the audit stays one click away. */
@@ -2366,7 +2369,9 @@
   margin: auto 0 0;
   padding: 0;
   color: var(--tt-meta);
+  font-family: var(--tt-read);
   font-size: var(--tt-count-small);
+  letter-spacing: var(--tt-note-tracking);
   list-style: none;
   white-space: nowrap;
 }
