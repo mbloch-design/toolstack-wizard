@@ -17,11 +17,13 @@ export type TabItem<T extends string> = { value: T; label: string;
  * chosen tab), arrow keys, Home and End. An optional last tab gathers the rarer choices behind a menu (a popover on a
  * computer, a sheet from the bottom on a phone); once one is chosen, the tab shows its name (« Cursor ▾ »).
  */
-export default function Tabs<T extends string>({ label, value, onChange, tabs, more, panelId }: {
+export default function Tabs<T extends string>({ label, value, onChange, tabs, more, panelId, variant = "pill" }: {
   label: string; value: T; onChange: (value: T) => void; tabs: TabItem<T>[];
   more?: { label: string; short?: string; icon?: ReactNode; menuLabel: string; closeLabel: string; options: TabItem<T>[] };
   /** The content the tabs drive (role="tabpanel"). */
   panelId?: string;
+  /** pill: the segmented look (default); line: underlined tabs, lighter, for a narrow column. */
+  variant?: "pill" | "line";
 }) {
   const mobile = useIsMobile();
   const [open, setOpen] = useState(false);
@@ -85,7 +87,7 @@ export default function Tabs<T extends string>({ label, value, onChange, tabs, m
   );
   return (
     <div className={styles.frame}>
-    <div ref={list} className={styles.tabs} role="tablist" aria-label={label}
+    <div ref={list} className={styles.tabs} data-variant={variant} role="tablist" aria-label={label}
       style={(thumb ? { "--thumb-x": `${thumb.left}px`, "--thumb-w": `${thumb.width}px` } : {}) as CSSProperties}>
       <span className={styles.thumb} data-measured={thumb ? "" : undefined} aria-hidden="true" />
       {tabs.map((tab, at) => (

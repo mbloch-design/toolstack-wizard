@@ -11,7 +11,7 @@ type Lang = "fr" | "en";
  * message). Under it an optional note (« À vérifier »), then « Copier la demande », the system's secondary button, at
  * the foot: in a row of cards whose content stretches, the buttons line up. « Copié » is said to screen readers.
  */
-export default function Prompt({ text, lang, size = "reading", mark, note, copyable = true }: {
+export default function Prompt({ text, lang, size = "reading", mark, note, copyable = true, quiet = false }: {
   /** The request itself. */
   text: string;
   lang: Lang;
@@ -23,16 +23,18 @@ export default function Prompt({ text, lang, size = "reading", mark, note, copya
   note?: ReactNode;
   /** false: the bubble only illustrates a request, with no « Copier la demande ». */
   copyable?: boolean;
+  /** The copy action as a quiet text button, and the bubble no wider than a message (560). */
+  quiet?: boolean;
 }) {
   const fr = lang !== "en";
   return (
-    <div className={styles.prompt} data-prompt="">
+    <div className={styles.prompt} data-prompt="" data-quiet={quiet || undefined}>
       <div className={styles.message}>
         {mark && <span className={styles.mark} aria-hidden="true">{mark}</span>}
         <p className={styles.words} data-size={size}>{text}</p>
       </div>
       {note}
-      {copyable && <div className={styles.action} data-foot=""><ClipboardButton value={text} label={fr ? "Copier la demande" : "Copy the request"} done={fr ? "Copié" : "Copied"} /></div>}
+      {copyable && <div className={styles.action} data-foot=""><ClipboardButton variant={quiet ? "quiet" : "secondary"} value={text} label={fr ? "Copier la demande" : "Copy the request"} done={fr ? "Copié" : "Copied"} /></div>}
     </div>
   );
 }

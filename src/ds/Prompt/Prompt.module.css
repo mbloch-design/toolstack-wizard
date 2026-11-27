@@ -9,6 +9,10 @@
   min-width: 0;
 }
 
+.prompt[data-quiet] {
+  max-width: 560px;
+}
+
 .message {
   display: flex;
   gap: var(--tt-space-3);

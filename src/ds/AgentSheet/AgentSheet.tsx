@@ -539,28 +539,7 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
   const level = safetyLevel(a);
   const minutes = skill.setup_minutes ? ` ${t(`en ${skill.setup_minutes} min`, `in ${skill.setup_minutes} min`)}` : "";
   const works = skill.works_with ?? [];
-  const hasSource = Boolean(skill.skill_md) || Boolean(skill.metrics);
-  const [section, setSection] = useState("resume");
-  const nav = [
-    ...(skill.summary_points ? [{ value: "resume", label: t("Résumé", "Summary") }] : []),
-    ...(a ? [{ value: "analyse", label: t("Analyse", "Analysis") }] : []),
-    ...(hasSource ? [{ value: "source", label: t("Source", "Source") }] : []),
-  ];
-  // The active section follows the scroll: the last chapter whose top has passed under the bar.
-  useEffect(() => {
-    const ids = nav.map((n) => n.value);
-    const onScroll = () => {
-      let current = ids[0];
-      for (const id of ids) { const el = document.getElementById(id); if (el && el.getBoundingClientRect().top <= 120) current = id; }
-      setSection(current);
-    };
-    // The page or its inner scroller: a scroll event of any element is caught on the way down.
-    document.addEventListener("scroll", onScroll, { capture: true, passive: true });
-    onScroll();
-    return () => document.removeEventListener("scroll", onScroll, { capture: true });
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [nav.length]);
-  const goSection = (id: string) => { setSection(id); document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" }); };
+  const hasSource = Boolean(skill.skill_md);
   return (
     <div className={styles.sheet} data-agent-sheet="skill" data-layout="directory">
       <div className={styles.cols}>
@@ -600,7 +579,7 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
               <div className={styles.verdictBlock}>
                 <h2 className={styles.blockTitle}>{t("L'avis d'un free", "A freelancer's view")}</h2>
                 <p className={styles.reading}>{raise(say(lang, advice.verdict))}</p>
-                <Prompt text={say(lang, advice.situations[0].ask)} lang={lang} size="reading" />
+                <Prompt text={say(lang, advice.situations[0].ask)} lang={lang} size="reading" quiet />
               </div>
               <div className={styles.forGrid}>
                 <section className={styles.forCard} data-kind="yes"><h3 className={styles.forTitle}><Check size={16} strokeWidth={1.5} aria-hidden="true" />{t("Pour toi si", "For you if")}</h3><p className={styles.reading}>{raise(say(lang, advice.for))}</p></section>
@@ -613,32 +592,27 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
         <aside className={styles.colAside} aria-label={t("Installer et récupérer", "Install and get")}>
           {skill.install_guide && <SkillInstallPanel skill={skill} lang={lang} />}
           {skill.metrics && <SkillFacts skill={skill} lang={lang} />}
+          {skill.metrics && skill.metrics.audits.length > 0 && <SkillAudits skill={skill} lang={lang} />}
           {pack && <SkillPackCard pack={pack} lang={lang} />}
         </aside>
 
         <div className={styles.colMain}>
-          {nav.length > 1 && (
-            <div className={styles.anchors}>
-              <Tabs label={t("Sur cette page", "On this page")} value={section} onChange={goSection} tabs={nav} />
-            </div>
-          )}
           <Chapters compact>
             {skill.summary_points && (
               <Chapter id="resume" chapter="summary" width="wide" title={t("Résumé", "Summary")}>
-                <ul className={styles.summaryList}>{skill.summary_points.map((point, index) => <li key={point.fr} className={styles.summaryItem}><span className={styles.summaryIcon} aria-hidden="true">{[<FileText key="a" size={20} strokeWidth={1.5} />, <PenLine key="b" size={20} strokeWidth={1.5} />, <Lightbulb key="c" size={20} strokeWidth={1.5} />, <Eye key="d" size={20} strokeWidth={1.5} />][index % 4]}</span><span className={styles.reading}>{raise(say(lang, point))}</span></li>)}</ul>
+                <ul className={styles.summaryList}>{skill.summary_points.map((point, index) => <li key={point.fr} className={styles.summaryItem}><span className={styles.summaryIcon} aria-hidden="true">{[<FileText key="a" size={16} strokeWidth={1.5} />, <PenLine key="b" size={16} strokeWidth={1.5} />, <Lightbulb key="c" size={16} strokeWidth={1.5} />, <Eye key="d" size={16} strokeWidth={1.5} />][index % 4]}</span><span className={styles.reading}>{raise(say(lang, point))}</span></li>)}</ul>
               </Chapter>
             )}
 
             {a && (
               <Chapter id="analyse" chapter="analysis" width="wide" title={t("Analyse ToolTrim", "ToolTrim's analysis")}>
                 <SkillAnalysis skill={skill} lang={lang} plain />
-                <SkillAudits skill={skill} lang={lang} />
               </Chapter>
             )}
 
             {hasSource && (
               <Chapter id="source" chapter="source" width="wide" title={t("Source", "Source")}>
-                <p className={styles.reading}>{t(`Publié par ${skill.publisher}, dans le dépôt `, `Published by ${skill.publisher}, in the repository `)}{skill.metrics ? <OutboundLink href={skill.metrics.repo_url} where="GitHub">{skill.metrics.repo}</OutboundLink> : <OutboundLink href={advice.origin.url}>{advice.origin.label}</OutboundLink>}.</p>
+                <p className={styles.reading}>{t(`Le fichier du skill, tel que ${skill.publisher} le publie. Il est en anglais.`, `The skill file, as ${skill.publisher} publishes it.`)}</p>
                 {skill.skill_md && <SkillMdFold skill={skill} lang={lang} />}
               </Chapter>
             )}
@@ -678,8 +652,8 @@ function SkillInstallPanel({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
   const code = { value: "code" as const, label: "Claude Code" };
   return (
     <section id={`${skill.slug}-install-card`} className={styles.asideCard} aria-labelledby={`${skill.slug}-install-title`}>
-      <h2 id={`${skill.slug}-install-title`} className={styles.adviceTitle}>{t("Installer", "Install")}</h2>
-      <Tabs label={t("Où utilises-tu l'IA ?", "Where do you use AI?")} value={where} onChange={setWhere} panelId={`${skill.slug}-install`} tabs={webFirst ? [web, code] : [code, web]} />
+      <h2 id={`${skill.slug}-install-title`} className={styles.asideTitle}>{t("Installer", "Install")}</h2>
+      <Tabs variant="line" label={t("Où utilises-tu l'IA ?", "Where do you use AI?")} value={where} onChange={setWhere} panelId={`${skill.slug}-install`} tabs={webFirst ? [web, code] : [code, web]} />
       <div id={`${skill.slug}-install`} role="tabpanel" className={styles.plugPanel}>
         {where === "web" ? (
           <ol className={styles.steps}>
@@ -695,7 +669,7 @@ function SkillInstallPanel({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
             ))}
           </ol>
         ) : <>
-          {prompt && <Tabs label={t("Comment l'ajouter ?", "How to add it?")} value={how} onChange={setHow} panelId={`${skill.slug}-how`}
+          {prompt && <Tabs variant="line" label={t("Comment l'ajouter ?", "How to add it?")} value={how} onChange={setHow} panelId={`${skill.slug}-how`}
             tabs={[{ value: "command", label: t("Commande", "Command") }, { value: "prompt", label: "Prompt" }]} />}
           {prompt && how === "prompt" ? (
             <div id={`${skill.slug}-how`} role="tabpanel" className={styles.plugPanel}>
@@ -706,7 +680,7 @@ function SkillInstallPanel({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
               <p className={styles.meta}>{say(lang, prompt.where)}</p>
             </div>
           ) : <>
-            <Tabs label={t("Pour qui ?", "For whom?")} value={scope} onChange={setScope} panelId={`${skill.slug}-scope`}
+            <Tabs variant="line" label={t("Pour qui ?", "For whom?")} value={scope} onChange={setScope} panelId={`${skill.slug}-scope`}
               tabs={[{ value: "project", label: t("Projet", "Project") }, { value: "global", label: t("Global", "Global") }, { value: "once", label: t("Essai unique", "Try once") }]} />
             <div id={`${skill.slug}-scope`} role="tabpanel" className={styles.plugPanel}>
               <div className={styles.field}>
@@ -757,11 +731,11 @@ function SkillFacts({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
   const date = v && v.read_on !== m.read_on ? `${shortDate(v.read_on, lang)} / ${shortDate(m.read_on, lang)}` : shortDate(m.read_on, lang);
   return (
     <section className={styles.asideCard} aria-label={t("Chiffres et sources", "Figures and sources")}>
-      <h2 className={styles.adviceTitle}>{t("En chiffres", "In figures")}</h2>
+      <h2 className={styles.asideTitle}>{t("En chiffres", "In figures")}</h2>
       <dl className={styles.factList}>
         {rows.map((row) => (
           <div key={row.id} className={styles.factLine}>
-            <dt className={styles.cueLabel}><span className={styles.factIcon} aria-hidden="true">{row.icon}</span>{row.label}</dt>
+            <dt className={styles.factLabel}><span className={styles.factIcon} aria-hidden="true">{row.icon}</span>{row.label}</dt>
             <dd className={styles.factValue}>{row.value}</dd>
           </div>
         ))}
@@ -771,25 +745,30 @@ function SkillFacts({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
   );
 }
 
-/** The independent audits, in the analysis: the three services' verdicts, each linked to its own page; a flagged one gets one plain sentence. */
+/** The third-party audits: one line a service (name, result in a soft colour, arrow out); a flagged one is explained in small type under its line. */
 function SkillAudits({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const audits = skill.metrics?.audits ?? [];
-  if (!audits.length) return null;
   return (
-    <div className={styles.audits}>
-      <h3 className={styles.cueLabel}>{t("Audits indépendants", "Independent audits")}</h3>
+    <section className={styles.asideCard} aria-label={t("Audits tiers", "Third-party audits")}>
+      <h2 className={styles.asideSubtitle}>{t("Audits tiers", "Third-party audits")}</h2>
       <ul className={styles.auditList}>
         {audits.map((audit) => {
           const name = AUDIT_NAME[audit.name] ?? audit.name;
-          if (audit.result === "pass") return <li key={audit.name} className={styles.auditItem} data-result="pass"><OutboundLink href={audit.url} where="skills.sh">{`${name} : ${t("aucune alerte", "no alert")}`}</OutboundLink></li>;
+          const pass = audit.result === "pass";
           const reason = audit.reason ? say(lang, audit.reason) : "";
-          // « Snyk signale… »: the service's name is the link.
-          const rest = reason.startsWith(name) ? reason.slice(name.length) : ` : ${reason}`;
-          return <li key={audit.name} className={styles.auditItem} data-result="alert"><span><OutboundLink href={audit.url} where="skills.sh">{name}</OutboundLink>{rest}.</span></li>;
+          return (
+            <li key={audit.name} className={styles.auditItem} data-result={pass ? "pass" : "alert"}>
+              <span className={styles.auditLine}>
+                <OutboundLink href={audit.url} where="skills.sh">{name}</OutboundLink>
+                <span className={styles.auditResult}>{pass ? t("aucune alerte", "no alert") : t("alerte", "alert")}</span>
+              </span>
+              {!pass && reason && <span className={styles.factNote}>{reason}.</span>}
+            </li>
+          );
         })}
       </ul>
-    </div>
+    </section>
   );
 }
 
@@ -803,8 +782,8 @@ function SkillPackCard({ pack, lang }: { pack: SkillPack; lang: Lang }) {
   const joined = list.length > 1 ? `${list.slice(0, -1).join(", ")} ${t("et", "and")} ${list.at(-1)}` : list[0];
   return (
     <section className={styles.asideCard} aria-label={t("Pack de la catégorie", "Category pack")}>
-      <h2 className={styles.adviceTitle}>{t("Pack Documents", "Documents pack")}</h2>
-      <p className={styles.text}>{t(`${joined} en un seul ZIP.`, `${joined} in a single ZIP.`)}</p>
+      <h2 className={styles.asideSubtitle}>{t("Pack Documents", "Documents pack")}</h2>
+      <p className={styles.meta}>{t(`${joined} en un seul ZIP.`, `${joined} in a single ZIP.`)}</p>
       <FileButton href={pack.path} label={t("Télécharger le pack", "Download the pack")} meta={`ZIP · ${formatBytes(pack.bytes, lang)}`} />
     </section>
   );

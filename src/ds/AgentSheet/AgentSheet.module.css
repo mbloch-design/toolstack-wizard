@@ -46,7 +46,7 @@
 .reading {
   composes: text from "../atoms.module.css";
   font-size: var(--tt-lead-size);
-  max-width: 62ch;
+  max-width: min(100%, 680px);
   overflow-wrap: break-word;
 }
 
@@ -844,6 +844,13 @@
 /* The analysis on a directory sheet: two by two (four in a row is too tight), labels in 12 and muted, text in 14, a 16 icon with a clear state. */
 .cues[data-plain] {
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding: 0;
+  border-top: 0;
+}
+
+.cues[data-plain] .cue {
+  padding-top: var(--tt-space-3);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
 }
 
 .cueValue[data-ok] {
@@ -932,7 +939,7 @@
 
 @media (width >= 1200px) {
   .cols {
-    grid-template-columns: minmax(0, 1fr) 340px;
+    grid-template-columns: minmax(0, 1fr) 300px;
     grid-template-areas: "head aside" "main aside";
     align-items: start;
     gap: 0 var(--tt-gap-head);
@@ -951,11 +958,14 @@
   }
 }
 
-/* The actions stay in view as you read, only where the column fits the screen (the install card, the figures and the pack are about 900 high); on a shorter screen a sticky column would hide its lower cards. */
-@media (width >= 1200px) and (height >= 1000px) {
+/* A column of facts on the white sheet: it stays in view as you read and scrolls on its own when it is taller than the screen. */
+@media (width >= 1200px) {
   .colAside {
     position: sticky;
-    top: calc(var(--navbar-h, 68px) + var(--tt-space-4));
+    top: var(--tt-space-4);
+    max-height: calc(100vh - var(--tt-space-8));
+    overflow-y: auto;
+    scrollbar-width: thin;
   }
 }
 
@@ -1011,15 +1021,39 @@
   font-weight: var(--tt-w-em);
 }
 
-/* A card of the aside: grey on white, 32 inside like the others. */
+/* A section of the facts column: no box, a hairline above and 24 of space. */
 .asideCard {
   display: grid;
   min-width: 0;
-  gap: var(--tt-space-4);
+  gap: var(--tt-space-3);
   align-content: start;
-  padding: var(--tt-space-8);
-  border-radius: var(--tt-r-tile);
-  background: var(--tt-tile);
+  padding-top: var(--tt-space-6);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.asideCard:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.asideCard > * {
+  margin: 0;
+}
+
+.asideTitle {
+  color: var(--tt-ink);
+  font: var(--tt-card-name-font);
+  letter-spacing: var(--tt-card-name-tracking);
+}
+
+.asideSubtitle {
+  color: var(--tt-ink);
+  font: var(--tt-field-label-font);
+}
+
+.asideCard .reading {
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
 }
 
 .asideCard .steps {
@@ -1038,11 +1072,10 @@
 .asideCard .stepNumber {
   display: inline-grid;
   place-items: center;
-  width: var(--tt-space-6);
-  height: var(--tt-space-6);
+  width: var(--tt-space-5);
+  height: var(--tt-space-5);
   border-radius: var(--tt-r-round);
-  background: var(--tt-bg);
-  box-shadow: var(--tt-hairline);
+  background: var(--tt-tile);
   font-size: var(--tt-count-small);
   font-weight: var(--tt-w-em);
   letter-spacing: 0;
@@ -1057,11 +1090,9 @@
 /* Four points of ours before the SKILL.md. */
 .summaryList {
   display: grid;
-  gap: var(--tt-space-4);
+  gap: var(--tt-space-3);
   margin: 0;
-  padding: var(--tt-space-6);
-  border-radius: var(--tt-r-tile);
-  background: var(--tt-tile);
+  padding: 0;
   font: var(--tt-text-font);
   letter-spacing: var(--tt-text-tracking);
   list-style: none;
@@ -1070,18 +1101,14 @@
 .summaryItem {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
-  gap: var(--tt-space-4);
+  gap: var(--tt-space-3);
   align-items: start;
 }
 
 .summaryIcon {
   display: inline-grid;
   place-items: center;
-  width: var(--tt-space-8);
-  height: var(--tt-space-8);
-  border-radius: var(--tt-r-chip);
-  background: var(--tt-bg);
-  box-shadow: var(--tt-hairline);
+  height: 1lh;
   color: var(--tt-ink);
 }
 
@@ -1180,8 +1207,10 @@
 
 .verdictBlock {
   display: grid;
-  gap: var(--tt-space-3);
-  margin-top: var(--tt-space-6);
+  gap: var(--tt-space-2);
+  margin-top: var(--tt-space-12);
+  padding-top: var(--tt-space-12);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
 }
 
 .verdictBlock > * {
@@ -1190,29 +1219,31 @@
 
 .blockTitle {
   color: var(--tt-ink);
-  font: var(--tt-card-name-font);
-  font-weight: var(--tt-w-em);
-  letter-spacing: var(--tt-card-name-tracking);
+  font: var(--tt-field-label-font);
 }
 
 .forGrid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: var(--tt-space-4);
-  margin-top: var(--tt-space-6);
+  gap: var(--tt-space-6);
+  margin-top: var(--tt-space-12);
+  padding-top: var(--tt-space-12);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
 }
 
 .forCard {
   display: grid;
   gap: var(--tt-space-2);
   align-content: start;
-  padding: var(--tt-space-5);
-  border-radius: var(--tt-r-tile);
-  background: var(--tt-tile);
 }
 
 .forCard > * {
   margin: 0;
+}
+
+.forCard + .forCard {
+  padding-top: var(--tt-space-6);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
 }
 
 .forTitle {
@@ -1220,7 +1251,7 @@
   gap: var(--tt-space-2);
   align-items: center;
   color: var(--tt-ink);
-  font: var(--tt-action-link-font);
+  font: var(--tt-field-label-font);
 }
 
 .forCard[data-kind="yes"] .forTitle svg {
@@ -1231,35 +1262,30 @@
   color: var(--tt-review-ink);
 }
 
+.forCard .reading {
+  font: var(--tt-text-font);
+  letter-spacing: var(--tt-text-tracking);
+}
+
 @media (width >= 640px) {
   .forGrid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 var(--tt-space-6);
+  }
+
+  .forCard + .forCard {
+    padding-top: 0;
+    padding-left: var(--tt-space-6);
+    border-top: 0;
+    border-left: var(--tt-hairline-w) solid var(--tt-line);
   }
 }
 
-/* The page's own nav: the system's tabs, stuck under the navbar, the section in view marked. */
-.anchors {
-  position: sticky;
-  top: var(--navbar-h, 68px);
-  scroll-margin-top: var(--navbar-h, 68px);
-  z-index: 2;
-  margin-bottom: var(--tt-space-8);
-  padding-block: var(--tt-space-2);
-  background: var(--tt-bg);
-}
-
-@media (width >= 1024px) {
-  .anchors {
-    top: 0;
-  }
-}
-
-.colMain [id] {
-  scroll-margin-top: calc(var(--tt-space-16) + var(--tt-space-2));
-}
-
+/* Related skills: under the two columns, 48 and a hairline above. */
 .relatedBlock {
-  margin-top: var(--tt-space-16);
+  margin-top: var(--tt-space-12);
+  padding-top: var(--tt-space-12);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
 }
 
 .stepBody {
@@ -1274,7 +1300,14 @@
 
 /* « L'installer »: the card is lit for a moment when the button scrolls to it. */
 .asideCard[data-flash] {
-  box-shadow: var(--tt-focus-ring-shadow, 0 0 0 2px var(--tt-brand));
+  animation: aside-flash 1.6s ease;
+}
+
+@keyframes aside-flash {
+  0%,
+  60% {
+    background: color-mix(in oklch, var(--tt-brand) 10%, var(--tt-bg));
+  }
 }
 
 .factIcon {
@@ -1287,7 +1320,7 @@
 /* The facts column: one line a fact, the label and the figure, the source and its date in small type under it. */
 .factList {
   display: grid;
-  gap: var(--tt-space-3);
+  gap: var(--tt-space-2);
   margin: 0;
 }
 
@@ -1316,26 +1349,24 @@
   white-space: nowrap;
 }
 
-.factNote {
-  color: var(--tt-ink);
+/* Labels of the facts: 12, muted, in sentence case. */
+.factLabel {
+  color: var(--tt-meta);
   font: var(--tt-note-font);
+  font-size: var(--tt-count-small);
   letter-spacing: var(--tt-note-tracking);
 }
 
-.audits {
-  display: grid;
-  gap: var(--tt-space-2);
-  padding-top: var(--tt-space-4);
-  border-top: var(--tt-hairline-w) solid var(--tt-line);
-}
-
-.audits > * {
-  margin: 0;
+.factNote {
+  color: var(--tt-meta);
+  font: var(--tt-note-font);
+  font-size: var(--tt-count-small);
+  letter-spacing: var(--tt-note-tracking);
 }
 
 .auditList {
   display: grid;
-  gap: var(--tt-space-1);
+  gap: var(--tt-space-2);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -1350,7 +1381,18 @@
 }
 
 /* An alert is amber, never red: the reason is said beside it, and the audit stays one click away. */
-.auditItem[data-result="alert"] a {
+.auditLine {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2);
+  align-items: baseline;
+}
+
+.auditResult {
+  color: var(--tt-gain-ink);
+}
+
+.auditItem[data-result="alert"] .auditResult {
   color: var(--tt-review-ink);
 }
 
@@ -1419,6 +1461,10 @@
   display: inline-flex;
   gap: var(--tt-space-1);
   align-items: center;
+}
+
+.asideCard .uiLabel {
+  font-size: var(--tt-count-small);
 }
 
 .buttonRow {

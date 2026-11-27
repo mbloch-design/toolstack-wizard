@@ -61,6 +61,32 @@
   background: var(--tt-state-hover);
 }
 
+/* The line variant: no track, a 2 px line under the chosen tab, a hairline under the row. */
+.tabs[data-variant="line"] {
+  width: 100%;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  border-bottom: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.tabs[data-variant="line"] .thumb {
+  top: auto;
+  bottom: 0;
+  height: 2px;
+  border-radius: 0;
+  background: var(--tt-ink);
+  box-shadow: none;
+}
+
+.tabs[data-variant="line"] .tab {
+  flex: 1 1 0;
+  justify-content: center;
+  min-height: calc(var(--tt-tap) - var(--tt-space-1));
+  padding: 0 var(--tt-space-3);
+  border-radius: 0;
+}
+
 .icon {
   display: inline-flex;
   flex: none;

@@ -71,6 +71,12 @@
   gap: var(--tt-space-12);
 }
 
+/* A hairline between the big blocks, 48 above it and 48 below. */
+.chapters[data-compact] > * + * {
+  padding-top: var(--tt-space-12);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+}
+
 .chapters[data-compact] .band {
   gap: var(--tt-space-6);
 }
