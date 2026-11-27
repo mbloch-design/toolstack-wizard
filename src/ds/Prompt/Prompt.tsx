@@ -1,5 +1,6 @@
 import { type ReactNode } from "react";
 import { ClipboardButton } from "../Button/Button";
+import { typo } from "@/lib/agents";
 import styles from "./Prompt.module.css";
 
 type Lang = "fr" | "en";
@@ -31,7 +32,8 @@ export default function Prompt({ text, lang, size = "reading", mark, note, copya
     <div className={styles.prompt} data-prompt="" data-quiet={quiet || undefined}>
       <div className={styles.message}>
         {mark && <span className={styles.mark} aria-hidden="true">{mark}</span>}
-        <p className={styles.words} data-size={size}>{text}</p>
+        {/* French typography on what is shown (no line starts with a closing guillemet or a colon); the copy keeps the raw words for the assistant. */}
+        <p className={styles.words} data-size={size}>{lang === "en" ? text : typo(text)}</p>
       </div>
       {note}
       {copyable && <div className={styles.action} data-foot=""><ClipboardButton variant={quiet ? "quiet" : "secondary"} value={text} label={fr ? "Copier la demande" : "Copy the request"} done={fr ? "Copié" : "Copied"} /></div>}
