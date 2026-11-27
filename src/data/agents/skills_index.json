@@ -930,8 +930,8 @@
     ],
     "verified_on": "2026-11-26",
     "display_name": {
-      "fr": "Notes de réunion dans Notion",
-      "en": "Knowledge capture in Notion"
+      "fr": "Notes de réunion",
+      "en": "Meeting notes"
     },
     "provenance": "vendor",
     "works_with": [
@@ -1447,8 +1447,8 @@
     ],
     "verified_on": "2026-11-26",
     "display_name": {
-      "fr": "Thèmes de mise en forme",
-      "en": "Theme factory"
+      "fr": "Thèmes visuels",
+      "en": "Visual themes"
     },
     "provenance": "official",
     "works_with": [

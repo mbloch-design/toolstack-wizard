@@ -38,6 +38,7 @@ import { PLAN_WORDS, cardLine, skillTitle, say, serverName, skillFoot, typo, typ
  * that leads there. /mcp is the same page without « À la une ». /skills stays an index. « MCP » stays in the SEO titles.
  */
 export type { AgentsView };
+const PLAN_SHORT: Record<string, [string, string]> = { all: ["Tous", "All"], paid: ["Payant", "Paid"], specific: ["Certains", "Some"], unknown: ["Non précisé", "Not stated"] };
 const SKILLS = skillsIndex as SkillCard[];
 
 // The names are the SEO module's, so that the H1, the breadcrumb and the JSON-LD say the same (step 9).
@@ -154,11 +155,11 @@ const AgentsIndexPage = ({ view }: { view: AgentsView }) => {
               const tool = toolOf(card.host_tool);
               const names = direct(card);
               return {
-                key: card.slug, logo: tool ? <Logo tool={tool} size={24} /> : <Plug />,
+                key: card.slug, logo: tool ? <Logo tool={tool} size={24} fallback={<Plug />} /> : <Plug />,
                 head: <Link to={`${prefix}/mcp/${card.slug}`} className={linkClass()}>{serverName(card, toolName(card.host_tool), SERVERS.some((other) => other.host_tool === card.host_tool && other.slug !== card.slug), lang)}</Link>,
                 cells: {
                   ...Object.fromEntries(KIND_COLUMNS.map(([key]) => [key, <CompareMark key={key} on={card.capability_kinds.includes(key)} label={t(card.capability_kinds.includes(key) ? "Oui" : "Non", card.capability_kinds.includes(key) ? "Yes" : "No") as string} />])),
-                  plan: t(PLAN_WORDS[card.plan][0], PLAN_WORDS[card.plan][1]),
+                  plan: t(PLAN_SHORT[card.plan][0], PLAN_SHORT[card.plan][1]),
                   assistants: names.length ? names.join(", ") : t("Par une adresse ou une installation", "Through an address or an install"),
                 },
               };

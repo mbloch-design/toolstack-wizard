@@ -278,3 +278,13 @@ tbody:first-of-type > .sectionRow > .section {
     letter-spacing: var(--tt-note-tracking);
   }
 }
+
+/* The comparison table's column heads: sentence case, 12 medium, muted, like the figures' labels. */
+.compare .head {
+  color: var(--tt-meta);
+  font: var(--tt-note-font);
+  font-size: var(--tt-count-small);
+  font-weight: var(--tt-w-em);
+  letter-spacing: var(--tt-note-tracking);
+  text-transform: none;
+}

@@ -2,8 +2,8 @@
   "slug": "theme-factory",
   "name": "theme-factory",
   "display_name": {
-    "fr": "Thèmes de mise en forme",
-    "en": "Theme factory"
+    "fr": "Thèmes visuels",
+    "en": "Visual themes"
   },
   "publisher": "Anthropic",
   "official": true,

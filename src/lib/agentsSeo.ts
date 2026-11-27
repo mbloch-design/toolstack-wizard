@@ -23,7 +23,7 @@ export const AGENTS_LABELS: Record<AgentsView, Pair> = {
   all: { fr: "Outils pour l'IA", en: "Tools for AI" },
   mcp: { fr: "Serveurs MCP officiels", en: "Official MCP servers" },
   skills: { fr: "Les skills", en: "Skills" },
-  "skills-all": { fr: "Tous les skills des éditeurs", en: "Every vendor skill" },
+  "skills-all": { fr: "Tous les skills", en: "All skills" },
 };
 
 /** « de Notion », « d'Ahrefs »: French elision before a vowel or a mute h. */
@@ -41,7 +41,7 @@ const INDEX_TITLES: Record<AgentsView, (n: number) => Pair> = {
   all: () => ({ fr: "Outils pour l'IA : ce que l'IA peut faire pour un freelance", en: "Tools for AI: what AI can do for a freelancer" }),
   mcp: (n) => ({ fr: `Serveurs MCP officiels : ${n} outils comparés`, en: `Official MCP servers: ${n} tools compared` }),
   skills: () => ({ fr: "Les skills : par tâche, avec un niveau de sécurité", en: "Skills: by task, with a security level" }),
-  "skills-all": () => ({ fr: "Skills officiels des éditeurs pour agents IA", en: "Official vendor skills for AI agents" }),
+  "skills-all": () => ({ fr: "Tous les skills : par tâche, avec un niveau de sécurité", en: "All skills: by task, with a security level" }),
 };
 const INDEX_DESCRIPTIONS: Record<AgentsView, (n: number) => Pair> = {
   all: () => ({

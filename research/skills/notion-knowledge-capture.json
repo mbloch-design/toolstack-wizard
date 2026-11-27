@@ -2,8 +2,8 @@
   "slug": "notion-knowledge-capture",
   "name": "notion-knowledge-capture",
   "display_name": {
-    "fr": "Notes de réunion dans Notion",
-    "en": "Knowledge capture in Notion"
+    "fr": "Notes de réunion",
+    "en": "Meeting notes"
   },
   "publisher": "Notion",
   "official": true,

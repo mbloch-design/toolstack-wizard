@@ -467,15 +467,14 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
     return true;
   }).sort((a, b) => sort === "recent" ? (b.checked_on ?? "").localeCompare(a.checked_on ?? "") : Number(!!b.recommended) - Number(!!a.recommended) || (rank[b.safety ?? ""] ?? 0) - (rank[a.safety ?? ""] ?? 0));
   const radio = (key: string, value: string, label: string, current: string) => (
-    <label className={styles.filterChoice}><input type="radio" name={key} checked={current === value} onChange={() => setParam(key, value)} />{label}</label>
+    <button type="button" className={styles.filterOption} aria-pressed={current === value} onClick={() => setParam(key, value)}>{label}</button>
   );
   return (
     <div className={styles.sheet} data-agent-sheet="skills-list">
       <Chapters>
         <Chapter chapter="head" as="header">
-          <h1 className={styles.title}>{cat ? say(lang, cat.title) : t("Les skills", "Skills")}</h1>
+          <h1 className={styles.title}>{cat ? say(lang, cat.title) : t("Tous les skills", "All skills")}</h1>
           <p className={styles.lead}>{t("Cherche un skill et regarde son niveau de sécurité avant de l'installer.", "Search for a skill and look at its security level before installing it.")}</p>
-          <p className={styles.reading}>{link("/skills", linkClass(), <>{t("Retour à l'accueil des skills", "Back to the skills home")}<LinkArrow shown /></>)}</p>
         </Chapter>
         <Chapter chapter="list" width="wide">
           <div className={styles.listCols}>
@@ -487,7 +486,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
                 <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Trier par", "Sort by")}</legend>
                   {radio("sort", "recent", t("Plus récents", "Most recent"), sort)}{radio("sort", "recommended", t("Recommandés par ToolTrim", "Recommended by ToolTrim"), sort)}</fieldset>
                 <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Catégorie", "Category")}</legend>
-                  {radio("category", "", t("Toutes", "All"), category)}{categories.map((c) => <span key={c.id}>{radio("category", c.id, say(lang, c.title), category)}</span>)}</fieldset>
+                  {radio("category", "", t("Toutes", "All"), category)}{categories.filter((c) => skills.some((skill) => (withDev || skill.listed !== false) && (c.skills.includes(skill.slug) || (skill.category !== null && c.legacy.includes(skill.category))))).map((c) => <span key={c.id}>{radio("category", c.id, say(lang, c.title), category)}</span>)}</fieldset>
                 <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Fonctionne avec", "Works with")}</legend>
                   {radio("works", "", t("Tout", "Any"), works)}{Object.entries(WORKS_LABEL).map(([id, label]) => <span key={id}>{radio("works", id, label[lang === "en" ? 1 : 0], works)}</span>)}</fieldset>
                 <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Niveau", "Level")}</legend>

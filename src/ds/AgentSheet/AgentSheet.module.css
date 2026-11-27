@@ -772,7 +772,11 @@
 }
 
 .beforeAfterLabel {
-  composes: eyebrow from "../atoms.module.css";
+  color: var(--tt-meta);
+  font: var(--tt-note-font);
+  font-size: var(--tt-count-small);
+  font-weight: var(--tt-w-em);
+  letter-spacing: var(--tt-note-tracking);
 }
 
 .beforeAfterText {
@@ -1859,7 +1863,30 @@
 }
 
 .filterLabel {
-  composes: eyebrow from "../atoms.module.css";
+  color: var(--tt-meta);
+  font: var(--tt-note-font);
+  font-size: var(--tt-count-small);
+  font-weight: var(--tt-w-em);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+/* A filter's choices as the system's chips: a toggle, the chosen one in ink. */
+.filterOption {
+  composes: chip;
+  border: 0;
+  color: var(--tt-ink);
+  cursor: pointer;
+  text-align: left;
+}
+
+.filterOption[aria-pressed="true"] {
+  background: var(--tt-ink);
+  color: var(--tt-bg);
+}
+
+.filterGroup > span,
+.filterGroup > .filterOption {
+  justify-self: start;
 }
 
 .filterChoice {
@@ -2231,7 +2258,7 @@
 /* The cards of /agents' sections: white, a fine line, no shadow; as many 280-wide columns as fit (three at 1280). */
 .agentCards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
   gap: var(--tt-space-4);
   margin: 0;
   padding: 0;
@@ -2324,10 +2351,6 @@
 .agentCardText {
   composes: text from "../atoms.module.css";
   margin: 0;
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
 }
 
 .agentCardFoot {

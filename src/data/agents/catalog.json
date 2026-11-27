@@ -14091,8 +14091,8 @@
       "slug": "notion-knowledge-capture",
       "name": "notion-knowledge-capture",
       "display_name": {
-        "fr": "Notes de réunion dans Notion",
-        "en": "Knowledge capture in Notion"
+        "fr": "Notes de réunion",
+        "en": "Meeting notes"
       },
       "publisher": "Notion",
       "official": true,
@@ -16696,8 +16696,8 @@
       "slug": "theme-factory",
       "name": "theme-factory",
       "display_name": {
-        "fr": "Thèmes de mise en forme",
-        "en": "Theme factory"
+        "fr": "Thèmes visuels",
+        "en": "Visual themes"
       },
       "publisher": "Anthropic",
       "official": true,
