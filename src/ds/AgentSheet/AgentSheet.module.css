@@ -1302,17 +1302,6 @@
 }
 
 /* « L'installer »: the card is lit for a moment when the button scrolls to it. */
-.colHead [data-chapter="install"][data-flash] {
-  animation: aside-flash 1.6s ease;
-}
-
-@keyframes aside-flash {
-  0%,
-  60% {
-    background: color-mix(in oklch, var(--tt-brand) 10%, var(--tt-bg));
-  }
-}
-
 .factIcon {
   display: inline-grid;
   place-items: center;

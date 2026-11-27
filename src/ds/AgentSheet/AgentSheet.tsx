@@ -533,11 +533,9 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
   // The title is the name alone: « Word », not « Word (docx) ». The file type is a tag.
   const title = skillTitle(skill, lang).replace(/\s*\([^)]*\)\s*$/, "");
   const fileTags = (skill.tags ?? []).filter((tag) => say(lang, tag).startsWith("."));
-  const goInstall = () => { const card = document.getElementById(`${skill.slug}-install-card`); if (!card) return; card.scrollIntoView({ behavior: "smooth", block: "start" }); card.setAttribute("data-flash", ""); window.setTimeout(() => card.removeAttribute("data-flash"), 1600); };
   const sources = [...skill.sources, ...advice.sources.filter((x) => !skill.sources.some((y) => y.url === x.url))];
   const a = skill.analysis;
   const level = safetyLevel(a);
-  const minutes = skill.setup_minutes ? ` ${t(`en ${skill.setup_minutes} min`, `in ${skill.setup_minutes} min`)}` : "";
   const works = skill.works_with ?? [];
   const hasSource = Boolean(skill.skill_md);
   return (
@@ -574,7 +572,6 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
                     </ul>
                   </div>
                 )}
-                {skill.install_guide && <p><button type="button" {...buttonAttrs("primary")} onClick={goInstall}>{t(`Installer${minutes}`, `Install${minutes}`)}<ArrowDown size={16} strokeWidth={1.5} aria-hidden="true" /></button></p>}
               </div>
             </Chapter>
             {skill.install_guide && <Chapter id={`${skill.slug}-install-card`} chapter="install" title={t("Installer", "Install")}><SkillInstallSection skill={skill} lang={lang} /></Chapter>}
