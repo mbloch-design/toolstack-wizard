@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { ArrowDown, BadgeCheck, ChevronRight, Download, Lightbulb, Scale, Star, Check, CheckCircle2, ChevronDown, Code2, Copy, CreditCard, ExternalLink, Eye, FileText, Flag, Gauge, ListChecks, LogOut, Mail, Pencil, Plug, Settings2, ShieldCheck, Trash2, UserRound, X, ArrowUpRight, Handshake, ListChecks as Checklist, Receipt, Megaphone, MessageSquare, Link2, Wallet, Tag, Database, PenLine, MessageCircle, Clock, Shield, PenTool, RefreshCw, Palette, SlidersHorizontal, WandSparkles, Boxes, Euro, Lock, ShieldAlert, Ban, MessagesSquare, BarChart3, ShoppingCart, Workflow, ClipboardCheck, Globe, Search, Share2, Clock3 } from "@/lib/icons";
 import type { AgentCapabilityKind } from "@/data/types";
+import { AlertTriangle } from "@/lib/icons";
 import { getToolLogoSources } from "@/lib/toolLogos";
 import {
   CONSEQUENCE, SAFETY_WORDS, formatBytes, formatCount, safetyLevel, clientName, forEveryone, isCopyRow, say, skillTitle, typo,
@@ -64,17 +65,20 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
   const clients = clientsOf(sheet);
   const everyday = clients.filter((client) => (["claude", "chatgpt", "gemini", "copilot"] as ClientId[]).includes(client));
   const hasCode = clients.some((client) => !everyday.includes(client));
-  const accessWord = sheet.access_checked ? (sheet.access === "read" ? t("Lecture seule", "Read only") : sheet.access === "read_write" ? t("Peut modifier", "Can change things") : undefined) : undefined;
+  const accessChecked = (sheet.tools ?? []).length > 0 && ((sheet.access === "read_write") === (sheet.tools ?? []).some((tool) => ["write", "delete", "send", "pay"].includes(tool.kind)));
+  const accessWord = accessChecked ? (sheet.access === "read" ? t("Lecture seule", "Read only") : sheet.access === "read_write" ? t("Peut modifier", "Can change things") : undefined) : undefined;
   const planWord = ({ all: t("Tous", "All"), paid: t("Payant", "Paid"), specific: t("Certains", "Some") } as Record<string, string>)[sheet.plan];
-  const yes = (on: boolean) => on ? <span className={styles.factYes}><Check size={14} strokeWidth={1.5} aria-hidden="true" />{t("Oui", "Yes")}</span> : <span>{t("Non", "No")}</span>;
+  // The colour follows the risk, not the yes or the no: reading is neutral; to change or delete is amber; « No » on a risky power is the good news.
+  const power = (on: boolean, risky: boolean) => risky
+    ? (on ? <span className={styles.factWarn}><AlertTriangle size={14} strokeWidth={1.5} aria-hidden="true" />{t("Oui", "Yes")}</span> : <span className={styles.factYes}><Check size={14} strokeWidth={1.5} aria-hidden="true" />{t("Non", "No")}</span>)
+    : <span>{on ? t("Oui", "Yes") : t("Non", "No")}</span>;
   const rows: { id: string; label: string; value: ReactNode }[] = [
-    { id: "read", label: t("Lecture", "Read"), value: yes(has("read")) },
-    { id: "write", label: t("Modification", "Edit"), value: yes(has("write")) },
-    { id: "delete", label: t("Suppression", "Delete"), value: yes(has("delete")) },
+    { id: "read", label: t("Lecture", "Read"), value: power(has("read"), false) },
+    { id: "write", label: t("Modification", "Edit"), value: power(has("write"), true) },
+    { id: "delete", label: t("Suppression", "Delete"), value: power(has("delete"), true) },
     ...(planWord ? [{ id: "plan", label: t("Forfait", "Plan"), value: planWord }] : []),
     ...(sheet.transport ? [{ id: "where", label: t("Hébergement", "Hosting"), value: sheet.transport === "remote" ? t("En ligne", "Online") : t("Sur ordinateur", "On your computer") }] : []),
     ...(sheet.auth ? [{ id: "auth", label: t("Connexion", "Sign-in"), value: sheet.auth.filter((a) => a !== "none").length === 0 ? t("Aucune", "None") : sheet.auth[0] === "oauth" ? "OAuth" : t("Clé API", "API key") }] : []),
-    ...(clients.length ? [{ id: "clients", label: t("Assistants", "Assistants"), value: [...everyday.map((client) => clientLabel(client, lang)), ...(hasCode ? [t("outils de code", "coding tools")] : [])].join(", ") }] : []),
   ];
   return (
     <div className={styles.sheet} data-agent-sheet="mcp" data-layout="directory">
@@ -90,7 +94,7 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
                     <h1 className={styles.title}>{toolName}</h1>
                     <ul className={styles.tagList} aria-label={t("Type", "Kind")}><li className={styles.tagItem}>{t("Serveur MCP", "MCP server")}</li></ul>
                   </div>
-                  <p className={styles.lead} {...(advice ? { "data-verdict": "" } : {})}>{advice ? raise(say(lang, advice.verdict)) : hookSentence(sheet, toolName, lang)}</p>
+                  <p className={styles.lead}>{sheet.card ? raise(say(lang, sheet.card)) : advice ? raise(say(lang, advice.verdict)) : hookSentence(sheet, toolName, lang)}</p>
                 </div>
                 {sheet.note && <p className={styles.reading}>{say(lang, sheet.note)}</p>}
                 <p className={styles.heroMeta}>
@@ -114,13 +118,21 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
             {/* 2. Plug it in, for the place you use AI (one level of tabs). */}
             <Chapter id={plugId} chapter="plug" title={t(`Brancher ${toolName}`, `Plug in ${toolName}`)}>
               <PlugChapter sheet={sheet} lang={lang} toolName={toolName} />
-              {sheet.plan_words?.advanced && (
-                <p className={styles.meta}>{t("Selon ton forfait. ", "Depending on your plan. ")}{raise(say(lang, sheet.plan_words.advanced).replace(/^(En plus, |On top, )/, ""))}</p>
-              )}
-              {sheet.troubleshoot && <Disclosure label={t("Si ça ne marche pas", "If it does not work")}>
-                <ul className={styles.sentences}>{sheet.troubleshoot.map((line) => <li key={line.fr} className={styles.reading}>{say(lang, line)}</li>)}</ul>
+              {(sheet.troubleshoot || sheet.plan_words?.advanced) && <Disclosure label={t("Si ça ne marche pas", "If it does not work")}>
+                <ul className={styles.sentences}>
+                  {sheet.plan_words?.advanced && <li className={styles.reading}>{t("Selon ton forfait. ", "Depending on your plan. ")}{raise(say(lang, sheet.plan_words.advanced).replace(/^(En plus, |On top, )/, ""))}</li>}
+                  {(sheet.troubleshoot ?? []).map((line) => <li key={line.fr} className={styles.reading}>{say(lang, line)}</li>)}
+                </ul>
               </Disclosure>}
             </Chapter>
+            {advice && (
+              <Chapter chapter="verdict">
+                <div className={styles.verdictBlock}>
+                  <h2 className={styles.blockTitle}>{t("L'avis d'un free", "A freelancer's view")}</h2>
+                  <p className={styles.reading} data-verdict="">{raise(say(lang, advice.verdict))}</p>
+                </div>
+              </Chapter>
+            )}
           </Chapters>
         </div>
 
@@ -137,7 +149,6 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
             </dl>
           </section>
           <section className={styles.asideCard} aria-label={t("Copier pour ton assistant", "Copy for your assistant")}>
-            <h2 className={styles.asideSubtitle}>{t("Copier pour ton assistant", "Copy for your assistant")}</h2>
             <CopyMenu sheet={sheet} lang={lang} toolName={toolName} pageUrl={pageUrl} />
           </section>
         </aside>
@@ -442,7 +453,7 @@ function PlugChapter({ sheet, lang, toolName }: { sheet: McpSheet; lang: Lang; t
   const rest = main.length ? clients.filter((client) => !main.includes(client)) : [];
   const anyLabel = t("Adresse du serveur (autre outil)", "Server address (another tool)");
   return <>
-    <Tabs label={t("Où utilises-tu l'IA ?", "Where do you use AI?")} value={current} onChange={choose} tabs={tabs} panelId={`${sheet.slug}-steps`}
+    <Tabs variant="line" label={t("Où utilises-tu l'IA ?", "Where do you use AI?")} value={current} onChange={choose} tabs={tabs} panelId={`${sheet.slug}-steps`}
       {...(rest.length ? { more: { label: t("Outil de code", "Coding tool"), short: t("Code", "Code"), icon: <Code2 />, menuLabel: t("Outil de code", "Coding tool"), closeLabel: t("Fermer", "Close"),
         options: rest.map((client) => ({ value: client, label: client === "any" ? anyLabel : clientLabel(client, lang), ...(client === "any" ? { short: t("Adresse", "Address") } : {}), icon: <ClientMark client={client} size={20} /> })) } } : {})} />
     <div id={`${sheet.slug}-steps`} role="tabpanel" className={styles.plugPanel}>

@@ -45,8 +45,8 @@ export const Notion: Story = {
   play: async ({ canvas, canvasElement, globals }) => {
     const fr = globals.lang !== "en";
     // Content contract (19/11): the verdict leads, the situations, a freelancer's advice, then « Brancher » before the technique.
-    await expect(chapters(canvasElement)).toEqual(["head", "plug", "ask", "advice", "control", "view", "annex"]);
-    await expect(canvasElement.querySelector("[data-chapter=head] [data-verdict]")).not.toBeNull();
+    await expect(chapters(canvasElement)).toEqual(["head", "plug", "verdict", "ask", "advice", "control", "view", "annex"]);
+    await expect(canvasElement.querySelector("[data-verdict]")).not.toBeNull();
     await expect(canvasElement.querySelectorAll("[data-chapter=ask] [data-situation]").length).toBeGreaterThanOrEqual(2);
     const advice = canvasElement.querySelector<HTMLElement>("[data-chapter=advice]")!;
     await expect(advice.querySelectorAll("[data-column=tips] li").length).toBeGreaterThanOrEqual(3);
@@ -76,13 +76,14 @@ export const Notion: Story = {
     // No sentence listing what is folded (step 8c): the fold is the table's last row and counts the hidden rows only.
     await expect(canvas.queryByText(fr ? /^Et aussi\s:/ : /^And also:/)).toBeNull();
     await expect(canvas.getByRole("button", { name: fr ? /^Voir les 20 autres actions/ : /^Show the 20 other actions/ }).closest("table")).not.toBeNull();
-    await expect(canvas.getByText(fr ? /Sur Business et Enterprise/ : /On Business and Enterprise/)).toBeVisible();
+    // The plan detail lives in the « Si ça ne marche pas » fold, said once.
+    await expect(canvas.getByText(fr ? /Sur Business et Enterprise/ : /On Business and Enterprise/)).toBeInTheDocument();
     // Each situation says what it gains (19/11), in place of the first requests and their check.
     // A situation (19/11, after Apple's cards): a light grey box, the situation as eyebrow, the headline (h3), the
     // request at the foot and a round copy button that has a name.
     for (const card of canvasElement.querySelectorAll<HTMLElement>("[data-situation]")) {
       await expect(card.querySelector("h3")).not.toBeNull();
-      await expect(card.querySelector("button[aria-label]")!.getAttribute("aria-label")).toBe(fr ? "Copier la demande" : "Copy the request");
+      await expect(card.querySelector("button")!.textContent).toContain(fr ? "Copier la demande" : "Copy the request");
       await expect(getComputedStyle(card).boxShadow).toBe("none");
       // Its pencil scene (19/11, « parfait, go sur ça »), in place of the icon round: a band of 96 on the text's left
       // edge, 24 above the eyebrow, hidden from assistive technology, no text in it.
@@ -263,9 +264,9 @@ export const FicheComplete: Story = {
   },
   play: async ({ canvasElement }) => {
     // Content contract: six chapters on the white sheet, then the annexes as footnotes.
-    await expect(chapters(canvasElement)).toEqual(["head", "plug", "ask", "advice", "control", "view", "annex"]);
+    await expect(chapters(canvasElement)).toEqual(["head", "plug", "verdict", "ask", "advice", "control", "view", "annex"]);
     const tones = [...canvasElement.querySelectorAll<HTMLElement>("[data-chapter]")].map((el) => el.dataset.tone);
-    await expect(tones).toEqual(["white", "white", "white", "white", "white", "white", "notes"]);
+    await expect(tones).toEqual(["white", "white", "white", "white", "white", "white", "white", "notes"]);
     // One vocabulary of consequence: no « Lit / Modifie / Supprime / Envoie / Paie » tag left anywhere.
     const words = new Set(Object.values(CONSEQUENCE).flatMap((pair) => [...pair]));
     for (const tag of canvasElement.querySelectorAll("span[data-tone]")) await expect(words.has((tag.textContent ?? "").trim())).toBe(true);

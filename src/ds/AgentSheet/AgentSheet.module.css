@@ -2542,3 +2542,15 @@
 .stepBody .buttonRow {
   padding: var(--tt-space-1);
 }
+
+.factWarn {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+  color: var(--tt-review-ink);
+}
+
+/* The situations on the directory-style sheets: two columns as soon as 240 fit. */
+.sheet[data-layout="directory"] .cards {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+}
