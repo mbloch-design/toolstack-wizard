@@ -308,7 +308,7 @@
 
 .sourceGroups {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: var(--tt-gap-group) var(--tt-space-12);
   align-items: start;
 }
@@ -2657,4 +2657,9 @@
 .compareFaq {
   display: grid;
   gap: var(--tt-space-4);
+}
+
+/* The list's results sit beside the filters: two columns as soon as two 300 cards fit. */
+.listCols .agentCards {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
 }

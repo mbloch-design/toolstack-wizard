@@ -530,7 +530,7 @@ export function McpHubView({ lang, link, shelves, query, onQuery, onSearch, trie
 
 /** A row of assistants' marks, with the names on hover. */
 export function MarkRow({ clients, title }: { clients: ClientId[]; title: string }) {
-  return <span className={styles.markRow} title={title}>{clients.map((client) => <ClientMark key={client} client={client} size={16} />)}</span>;
+  return <span className={styles.markRow} title={title} role="img" aria-label={title}>{clients.map((client) => <ClientMark key={client} client={client} size={20} />)}</span>;
 }
 
 export type ListSkill = { slug: string; name: string; display_name?: Pair; publisher: string; category: string | null; summary: Pair; agents: string[]; everyone?: boolean; listed?: boolean; safety?: SafetyLevel; for?: Pair; recommended?: boolean; checked_on?: string; installless?: boolean; works_with?: string[] };

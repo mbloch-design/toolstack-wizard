@@ -155,7 +155,8 @@ const AgentsIndexPage = ({ view }: { view: AgentsView }) => {
     const recommendedCards = RECOMMENDED.map((slug) => SERVERS.find((card) => card.slug === slug)).filter((card): card is McpCard => !!card)
       .map((card) => refinedMcpCard(card, lang, { mark: toolOf(card.host_tool) ? <Logo tool={toolOf(card.host_tool)!} size={40} fallback={<Plug />} /> : <Plug />, toolName: toolName(card.host_tool), sibling: sameTool(card) }));
     const SCENES: Record<string, SceneId> = { automation: "make-scenarios", creation: "canva-post", communication: "calendly-week", analytics: "ga-report", organization: "notion-week" };
-    const mcpShelves = shelves.map((shelf) => ({ id: shelf.id, title: shelf.short, count: shelf.cards.length, scene: SCENES[shelf.id.split("+")[0]] ?? "notion-week" as SceneId }));
+    const SHORT: Record<string, [string, string]> = { automation: ["Automatisation", "Automation"], creation: ["Création", "Creation"], communication: ["Communication", "Communication"], analytics: ["Données", "Data"], organization: ["Productivité", "Productivity"] };
+    const mcpShelves = shelves.map((shelf) => ({ id: shelf.id, title: SHORT[shelf.id.split("+")[0]] ? t(...SHORT[shelf.id.split("+")[0]]) as string : shelf.short, count: shelf.cards.length, scene: SCENES[shelf.id.split("+")[0]] ?? "notion-week" as SceneId }));
     const link = (to: string, className: string, content: ReactNode, attrs?: Record<string, string>) => <Link to={`${prefix}${to}`} className={className} {...attrs}>{content}</Link>;
     const p = (fr: string, en: string) => <p className={atoms.text}>{t(fr, en)}</p>;
     const plansShort: Record<string, [string, string]> = { all: ["Tous", "All"], paid: ["Payant", "Paid"], specific: ["Certains", "Some"] };
