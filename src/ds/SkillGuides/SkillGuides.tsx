@@ -481,7 +481,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
               <button type="button" className={`${styles.chip} ${styles.filterOpen}`} aria-expanded={open} onClick={() => setOpen(!open)}>{t("Filtres", "Filters")}</button>
               <div className={styles.filtersBody} data-open={open}>
                 <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Recherche", "Search")}</legend>
-                  <input className={styles.searchField} type="search" value={params.get("q") ?? ""} onChange={(event) => setParam("q", event.target.value)} aria-label={t("Chercher un skill", "Search for a skill")} /></fieldset>
+                  <input className={styles.searchField} type="search" value={params.get("q") ?? ""} onChange={(event) => setParam("q", event.target.value)} aria-label={t("Chercher un skill", "Search for a skill")} placeholder={t("Devis, facture…", "Quote, invoice…")} /></fieldset>
                 <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Trier par", "Sort by")}</legend>
                   {radio("sort", "recent", t("Plus récents", "Most recent"), sort)}{radio("sort", "recommended", t("Recommandés par ToolTrim", "Recommended by ToolTrim"), sort)}</fieldset>
                 <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Catégorie", "Category")}</legend>
