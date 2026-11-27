@@ -24,3 +24,8 @@ Relevé à 1280 px (FR), après la fiche skill, le hub et /agents. Règle de dé
 1. Liste /skills/all : garder les cartes de résultat actuelles ou passer à la carte de /agents ?
 2. Fiches MCP : lancer le passage aux filets (un lot dédié) ?
 3. /skills/start : les deux cartes en deux colonnes à filet ?
+
+## Corrigé le 27/11/2026 (lot 4)
+- /skills/all : les résultats sont la carte de /agents (2 colonnes à côté des filtres).
+- /skills/start, kits, fiches MCP : les cartes de conseil, de demande (« askCard ») et de situation passent de boîtes grises à un filet en haut et 24 d'espace ; le gris reste aux cartes cliquables. Les cartes d'étapes (`stepCard`, anciennes fiches) gardent leur fond : un test de mise en page échoue quand on les passe en filet (un bouton déborde), à reprendre avec leur propre brief.
+- /fr/mcp (hub) : inchangé, c'est un tableau.

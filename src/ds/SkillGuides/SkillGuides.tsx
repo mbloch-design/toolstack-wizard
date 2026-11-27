@@ -442,7 +442,9 @@ const worksWith = (skill: ListSkill) => {
 const WORKS_LABEL: Record<string, [string, string]> = { claude_web: ["Claude.ai", "Claude.ai"], code_tool: ["Claude Code", "Claude Code"], chatgpt: ["ChatGPT", "ChatGPT"] };
 
 /** The list on the directories' category page: filters on the left (a drawer on a phone), ToolTrim's sort, cards with the security level. */
-export function SkillsListView({ lang, skills, categories, params, setParam, clear, link }: {
+export function SkillsListView({ lang, skills, categories, params, setParam, clear, link, cardOf }: {
+  /** The page's card builder: the results are then the section's own skill cards (the same as /agents). */
+  cardOf?: (skill: ListSkill) => AgentCardData;
   lang: Lang; skills: ListSkill[]; categories: ListCategory[]; params: URLSearchParams; setParam: (key: string, value: string) => void; clear: () => void; link: GuideLink;
 }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
@@ -497,6 +499,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
             </aside>
             <div>
               <p className={styles.trust} aria-live="polite">{skillCount(shown.length)}</p>
+              {cardOf ? <AgentCards lang={lang} variant="refined" link={link} cards={shown.map(cardOf)} /> : (
               <ul className={styles.results}>
                 {shown.map((skill) => (
                   <li key={skill.slug} className={styles.resultCard}>
@@ -512,6 +515,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
                   </li>
                 ))}
               </ul>
+              )}
             </div>
           </div>
         </Chapter>

@@ -85,9 +85,8 @@
   display: flex;
   flex-direction: column;
   gap: var(--tt-space-3);
-  padding: var(--tt-space-8);
-  border-radius: var(--tt-r-tile);
-  background: var(--tt-tile);
+  padding: var(--tt-space-6) 0 0;
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
   min-width: 0;
 }
 
@@ -160,9 +159,8 @@
   display: grid;
   align-content: start;
   gap: var(--tt-space-2);
-  padding: var(--tt-space-8);
-  border-radius: var(--tt-r-tile);
-  background: var(--tt-tile);
+  padding: var(--tt-space-6) 0 0;
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
 }
 
 .adviceIcon {
@@ -249,8 +247,7 @@
   min-width: 0;
 }
 
-.stepCard [data-prompt] > :first-child,
-.askCard [data-prompt] > :first-child {
+.stepCard [data-prompt] > :first-child {
   background: var(--tt-bg);
 }
 

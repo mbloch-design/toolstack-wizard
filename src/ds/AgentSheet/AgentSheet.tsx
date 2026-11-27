@@ -634,7 +634,8 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
 
 /** A step's words, the interface of Claude drawn as interface: `Settings > Capabilities` and `Create and edit files` (between backticks in the data) on a quiet ground, chevrons between the parts. */
 function UiText({ text }: { text: string }) {
-  return <>{text.split("`").map((part, index) => index % 2 === 0 ? part : (
+  // A full stop right after a chip is dropped: the chip is the end of the sentence (a dot beside a pill reads as a stray mark).
+  return <>{text.split("`").map((part, index) => index % 2 === 0 ? (index > 0 && part === "." ? "" : part) : (
     <span key={index} className={styles.uiLabel}>{part.split(" > ").map((word, at) => <span key={at}>{at > 0 && <ChevronRight size={12} strokeWidth={1.5} aria-hidden="true" />}{word}</span>)}</span>
   ))}</>;
 }
@@ -706,8 +707,8 @@ function SkillFiles({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
   return (
     <div className={styles.skillFiles}>
       <div className={styles.buttonRow}>
-        <ClipboardButton value={() => fetch(md.path).then((r) => r.text())} label={t("Copier le SKILL.md", "Copy the SKILL.md")} done={t("Copié", "Copied")} />
-        {md.zip && <FileButton href={md.zip.path} label={t("Télécharger le skill", "Download the skill")} meta={`ZIP · ${formatBytes(md.zip.bytes, lang)}`} />}
+        <ClipboardButton variant="raised" value={() => fetch(md.path).then((r) => r.text())} label={t("Copier le SKILL.md", "Copy the SKILL.md")} done={t("Copié", "Copied")} />
+        {md.zip && <FileButton variant="raised" href={md.zip.path} label={t("Télécharger le skill", "Download the skill")} meta={`ZIP · ${formatBytes(md.zip.bytes, lang)}`} />}
       </div>
       <p className={styles.meta}>{t(`Licence ${md.license} : copie et partage permis. Le ZIP contient le dossier entier, scripts compris ; pour Claude.ai, importe-le puis active-le dans Customize > Skills.`, `${md.license} licence: copying and sharing allowed. The ZIP holds the whole folder, scripts included; for Claude.ai, import it then turn it on in Customize > Skills.`)}</p>
     </div>

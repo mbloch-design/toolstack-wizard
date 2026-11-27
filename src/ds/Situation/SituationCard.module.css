@@ -6,9 +6,8 @@
   grid-row: span 5;
   grid-template-rows: subgrid;
   row-gap: 0;
-  padding: var(--tt-space-8);
-  border-radius: var(--tt-r-tile);
-  background: var(--tt-tile);
+  padding: var(--tt-space-6) 0 0;
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
   min-width: 0;
 }
 

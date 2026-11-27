@@ -79,7 +79,7 @@ export const SkillsListPage = () => {
   return (
     <Page>
       <Breadcrumb includeSchema={false} items={trail(seo.trail)} />
-      <SkillsListView lang={lang} skills={INDEX} categories={CATEGORIES} params={params} setParam={setParam} clear={() => setParams({}, { replace: true })} link={link} />
+      <SkillsListView lang={lang} skills={INDEX} categories={CATEGORIES} params={params} setParam={setParam} clear={() => setParams({}, { replace: true })} link={link} cardOf={(skill) => refinedSkillCard(skill as unknown as SkillCard, lang)} />
     </Page>
   );
 };
