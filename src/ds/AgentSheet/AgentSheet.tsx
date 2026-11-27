@@ -14,6 +14,7 @@ import Prompt from "../Prompt/Prompt";
 import Table from "../Table/Table";
 import Tabs from "../Tabs/Tabs";
 import Fold from "../Fold/Fold";
+import SituationArt from "../Situation/SituationArt";
 import { useAgentAssistant } from "@/hooks/useAgentAssistant";
 import CopyText from "../CopyText/CopyText";
 import ToneCard, { ToneCards } from "../ToneCard/ToneCard";
@@ -129,7 +130,7 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
               <Chapter chapter="verdict">
                 <div className={styles.verdictBlock}>
                   <h2 className={styles.blockTitle}>{t("L'avis d'un free", "A freelancer's view")}</h2>
-                  <p className={styles.reading} data-verdict="">{raise(say(lang, advice.verdict))}</p>
+                  <p className={`${styles.reading} ${styles.verdictQuote}`} data-verdict="">{raise(say(lang, advice.verdict))}</p>
                 </div>
               </Chapter>
             )}
@@ -621,7 +622,7 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
                 </div>
                 <p className={styles.heroMeta}>
                   <span className={styles.heroPublisher}>{skill.publisher}<BadgeCheck size={14} strokeWidth={1.5} role="img" aria-label={t("Éditeur officiel", "Official publisher")} /></span>
-                  {level && <><span className={styles.metaDot} aria-hidden="true">·</span><a href="#analyse" className={styles.safetyLink}><SafetyBadge lang={lang} level={level} /></a></>}
+                  {level && <><span className={styles.metaDot} aria-hidden="true">·</span><a href="#details" className={styles.safetyLink}><SafetyBadge lang={lang} level={level} /></a></>}
                   <span className={styles.metaDot} aria-hidden="true">·</span>
                   <span>{t(`vérifié le ${shortDate(skill.checked_on ?? skill.verified_on, lang)}`, `checked on ${shortDate(skill.checked_on ?? skill.verified_on, lang)}`)}</span>
                 </p>
@@ -642,9 +643,12 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
             </Chapter>
             {skill.install_guide && <Chapter id={`${skill.slug}-install-card`} chapter="install" title={t("Installer", "Install")}><SkillInstallSection skill={skill} lang={lang} /></Chapter>}
             <Chapter chapter="view">
-              <div className={styles.verdictBlock}>
+              <div className={styles.verdictBlock} data-ludic="">
                 <h2 className={styles.blockTitle}>{t("L'avis d'un free", "A freelancer's view")}</h2>
-                <p className={styles.reading}>{raise(say(lang, advice.verdict))}</p>
+                <div className={styles.verdictRow}>
+                  <span className={styles.verdictArt}><SituationArt scene="notion-invoice" height={72} /></span>
+                  <p className={`${styles.reading} ${styles.verdictQuote}`}>{raise(say(lang, advice.verdict))}</p>
+                </div>
                 <Prompt text={say(lang, advice.situations[0].ask)} lang={lang} size="reading" quiet />
               </div>
               <div className={styles.forGrid}>
@@ -656,9 +660,7 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
         </div>
 
         <aside className={styles.colAside} aria-label={t("Chiffres et audits", "Figures and audits")}>
-          {skill.metrics && <SkillFacts skill={skill} lang={lang} />}
-          {skill.metrics && skill.metrics.audits.length > 0 && <SkillAudits skill={skill} lang={lang} />}
-          {pack && <SkillPackCard pack={pack} lang={lang} />}
+          {skill.metrics && <SkillEssentials skill={skill} lang={lang} />}
         </aside>
 
         <div className={styles.colMain}>
@@ -669,11 +671,6 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
               </Chapter>
             )}
 
-            {a && (
-              <Chapter id="analyse" chapter="analysis" width="wide" title={t("Analyse ToolTrim", "ToolTrim's analysis")}>
-                <SkillAnalysis skill={skill} lang={lang} plain />
-              </Chapter>
-            )}
 
           </Chapters>
         </div>
@@ -684,6 +681,7 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
               <Chapter id="source" chapter="source" width="wide" title={t("Source", "Source")}>
                 <p className={styles.reading}>{t(`Le fichier du skill, tel que ${skill.publisher} le publie. Il est en anglais.`, `The skill file, as ${skill.publisher} publishes it.`)}</p>
                 <SkillFiles skill={skill} lang={lang} />
+                {pack && <SkillPackCard pack={pack} lang={lang} />}
                 <SkillMdFold skill={skill} lang={lang} />
               </Chapter>
             )}
@@ -786,83 +784,106 @@ const MIN_INSTALLS_SHOWN = 100;
 /** The services' own names, as a reader says them. */
 const AUDIT_NAME: Record<string, string> = { "Gen Agent Trust Hub": "Agent Trust Hub" };
 
-/** The facts column of a skill's sheet (the reference's right column): one short line a fact, the figures right-aligned, then ours; the sources said once at the foot. A line without a sourced figure is left out. */
-function SkillFacts({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
+/** « Mis à jour il y a N jours »: the relative date is computed in the browser (the page is built once, the day moves); the build and the first paint say the exact date. */
+function useUpdated(iso: string, lang: Lang) {
+  const exact = shortDate(iso, lang);
+  const [text, setText] = useState<string>(lang === "en" ? `Updated ${exact}` : `Mis à jour le ${exact}`);
+  useEffect(() => {
+    const days = Math.max(0, Math.floor((Date.now() - new Date(`${iso}T00:00:00Z`).getTime()) / 86_400_000));
+    const en = lang === "en";
+    const ago = days === 0 ? (en ? "today" : "aujourd'hui") : days === 1 ? (en ? "yesterday" : "hier") : days < 60 ? (en ? `${days} days ago` : `il y a ${days} jours`) : days < 730 ? (en ? `${Math.round(days / 30)} months ago` : `il y a ${Math.round(days / 30)} mois`) : (en ? `${Math.round(days / 365)} years ago` : `il y a ${Math.round(days / 365)} ans`);
+    setText(days <= 1 ? (en ? `Updated ${ago}` : `Mis à jour ${ago}`) : (en ? `Updated ${ago}` : `Mis à jour ${ago}`));
+  }, [iso, lang]);
+  return { text, exact };
+}
+
+/** What each third-party service is, in a few words, so a name alone is never the whole sentence. */
+const AUDIT_WHAT: Record<string, [string, string]> = { "Gen Agent Trust Hub": ["service d'analyse des agents", "agent analysis service"], Socket: ["service d'analyse des dépendances", "dependency analysis service"], Snyk: ["service d'analyse de code", "code analysis service"] };
+
+/**
+ * The column of a skill's sheet, « L'essentiel » (R4, lot 7): three questions a freelancer asks (is it safe, is it
+ * reliable, is it up to date), each with its answer in a sentence; then « Détails techniques » folded: the repository,
+ * the licence, what it runs, the third-party audits explained, the sources. A figure is shown only when it is the skill's.
+ */
+function SkillEssentials({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const m = skill.metrics!;
   const v = skill.vitality;
-  const level = safetyLevel(skill.analysis);
-  const licence = skill.analysis?.license.id && skill.analysis.license.id !== "unknown" ? skill.analysis.license.id : undefined;
-  const ext = (href: string, label: string, where?: string) => <OutboundLink href={href} where={where}>{label}</OutboundLink>;
-  const rows: { id: string; icon: ReactNode; label: string; value: ReactNode }[] = [
-    ...(m.installs >= MIN_INSTALLS_SHOWN ? [{ id: "installs", icon: <Download size={14} strokeWidth={1.5} />, label: t("Installations", "Installs"), value: formatCount(m.installs, lang) }] : []),
-    ...(v ? [{ id: "stars", icon: <Star size={14} strokeWidth={1.5} />, label: t("Étoiles", "Stars"), value: formatCount(v.stars, lang) }] : []),
-    { id: "since", icon: <Clock size={14} strokeWidth={1.5} />, label: t("Depuis", "Since"), value: shortDate(m.first_seen, lang) },
-    ...(v ? [{ id: "update", icon: <RefreshCw size={14} strokeWidth={1.5} />, label: t("Mise à jour", "Updated"), value: shortDate(v.last_update, lang) }] : []),
-    { id: "repo", icon: <Link2 size={14} strokeWidth={1.5} />, label: t("Dépôt", "Repository"), value: ext(m.repo_url, m.repo, "GitHub") },
-    ...(licence ? [{ id: "licence", icon: <Scale size={14} strokeWidth={1.5} />, label: t("Licence", "Licence"), value: licence }] : []),
-    ...(level ? [{ id: "safety", icon: <ShieldCheck size={14} strokeWidth={1.5} />, label: t("Sécurité", "Security"), value: <a href="#analyse" className={styles.safetyLink}><SafetyBadge lang={lang} level={level} /></a> }] : []),
-  ];
-  const date = v && v.read_on !== m.read_on ? `${shortDate(v.read_on, lang)} / ${shortDate(m.read_on, lang)}` : shortDate(m.read_on, lang);
-  // The two figures that say how much a skill is used, large; the rest as a compact list; the security level first.
-  const keys = rows.filter((row) => row.id === "installs" || row.id === "stars");
-  const rest = rows.filter((row) => row.id !== "installs" && row.id !== "stars" && row.id !== "safety");
+  const a = skill.analysis;
+  const level = safetyLevel(a);
+  const licence = a?.license.id && a.license.id !== "unknown" ? a.license.id : undefined;
+  const updated = useUpdated(v?.last_update ?? skill.checked_on ?? skill.verified_on, lang);
+  const SAFE_SENTENCE: Record<string, [string, string]> = {
+    safe: ["Il ne lance rien sur ton ordinateur.", "It runs nothing on your computer."],
+    review: ["Il fabrique le fichier sur ton ordinateur. Relis-le avant de l'envoyer.", "It builds the file on your computer. Read it before you send it."],
+    careful: ["Il va sur internet : vérifie avant de l'utiliser.", "It goes on the internet: check before you use it."],
+  };
+  const users = m.installs >= MIN_INSTALLS_SHOWN ? Math.round(m.installs / 1000) * 1000 : 0;
+  const date = shortDate(m.read_on, lang);
+  const yesNo = (on: boolean) => <span className={on ? styles.factWarn : undefined}>{on ? t("Oui", "Yes") : t("Non", "No")}</span>;
+  const criteria = a ? [
+    { id: "scripts", label: t("Lance des scripts", "Runs scripts"), on: a.scripts.length > 0, why: a.scripts.length ? t("Pour fabriquer le fichier, dans l'espace de Claude ou chez toi avec un outil de code.", "To build the file, in Claude's workspace or on your computer with a coding tool.") : t("Rien à lancer.", "Nothing to run.") },
+    { id: "packages", label: t("Peut installer des logiciels", "May install software"), on: a.packages.length > 0, why: a.packages.length ? t("Avec un outil de code, il peut te demander d'installer des paquets.", "With a coding tool, it may ask you to install packages.") : t("Il ne demande rien à installer.", "It asks to install nothing.") },
+    { id: "network", label: t("Va sur internet", "Goes on the internet"), on: a.network.length > 0, why: a.network.length ? t("Il contient des appels vers internet.", "It contains calls to the internet.") : t("Il n'appelle aucun site.", "It calls no website.") },
+  ] : [];
   return (
-    <>
+    <section className={styles.asideCard} aria-label={t("L'essentiel", "The essentials")}>
+      <h2 className={styles.asideTitle}>{t("L'essentiel", "The essentials")}</h2>
       {level && (
-        <section className={styles.asideCard} aria-label={t("Sécurité", "Security")}>
-          <h2 className={styles.asideTitle}>{t("Sécurité", "Security")}</h2>
-          <p><a href="#analyse" className={styles.safetyLink}><SafetyBadge lang={lang} level={level} /></a></p>
-        </section>
+        <div className={styles.essential}>
+          <h3 className={styles.asideSubtitle}>{t("Est-ce sûr ?", "Is it safe?")}</h3>
+          <p><a href="#details" className={styles.safetyLink}><SafetyBadge lang={lang} level={level} /></a></p>
+          <p className={styles.factNote}>{t(...SAFE_SENTENCE[level])}</p>
+        </div>
       )}
-      <section className={styles.asideCard} aria-label={t("Chiffres et sources", "Figures and sources")}>
-        <h2 className={styles.asideTitle}>{t("En chiffres", "In figures")}</h2>
-        {keys.length > 0 && (
-          <ul className={styles.keyFigures}>
-            {keys.map((row) => (
-              <li key={row.id} className={styles.keyFigure}>
-                <span className={styles.keyValue}>{row.value}</span>
-                <span className={styles.factLabel}><span className={styles.factIcon} aria-hidden="true">{row.icon}</span>{row.label}</span>
-              </li>
-            ))}
-          </ul>
-        )}
-        <dl className={styles.factList}>
-          {rest.map((row) => (
-            <div key={row.id} className={styles.factLine}>
-              <dt className={styles.factLabel}><span className={styles.factIcon} aria-hidden="true">{row.icon}</span>{row.label}</dt>
-              <dd className={styles.factValue}>{row.value}</dd>
-            </div>
-          ))}
-        </dl>
-        <p className={styles.factNote}>{t(`Sources : ${m.source.label}, GitHub · ${date}. Notre analyse reste la référence.`, `Sources: ${m.source.label}, GitHub · ${date}. Our analysis stays the reference.`)}</p>
-      </section>
-    </>
-  );
-}
-
-/** The third-party audits: one line a service (name, result in a soft colour, arrow out); a flagged one is explained in small type under its line. */
-function SkillAudits({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
-  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  const audits = skill.metrics?.audits ?? [];
-  return (
-    <section className={styles.asideCard} aria-label={t("Audits tiers", "Third-party audits")}>
-      <h2 className={styles.asideTitle}>{t("Audits tiers", "Third-party audits")}</h2>
-      <ul className={styles.auditList}>
-        {audits.map((audit) => {
-          const name = AUDIT_NAME[audit.name] ?? audit.name;
-          const pass = audit.result === "pass";
-          const reason = audit.reason ? say(lang, audit.reason) : "";
-          return (
-            <li key={audit.name} className={styles.auditItem} data-result={pass ? "pass" : "alert"}>
-              <span className={styles.auditLine}>
-                <OutboundLink href={audit.url} where="skills.sh">{name}<span className={styles.auditResult}>{pass ? t("aucune alerte", "no alert") : t("alerte", "alert")}</span></OutboundLink>
-              </span>
-              {!pass && reason && <span className={styles.factNote}>{reason}.</span>}
-            </li>
-          );
-        })}
-      </ul>
+      <div className={styles.essential}>
+        <h3 className={styles.asideSubtitle}>{t("Est-ce fiable ?", "Is it reliable?")}</h3>
+        <p className={`${styles.factNote} ${styles.officialLine}`}><BadgeCheck size={14} strokeWidth={1.5} role="img" aria-label={t("Éditeur officiel", "Official publisher")} />{t(`Officiel, publié par ${skill.publisher}`, `Official, published by ${skill.publisher}`)}</p>
+        {users > 0 && <p className={styles.factNote}>{t(`Utilisé par ${users.toLocaleString("fr-FR").replace(/\s/g, "\u00a0")} personnes`, `Used by ${users.toLocaleString("en-GB")} people`)}</p>}
+      </div>
+      <div className={styles.essential}>
+        <h3 className={styles.asideSubtitle}>{t("Est-ce à jour ?", "Is it up to date?")}</h3>
+        <p className={styles.factNote} title={updated.exact}>{updated.text}</p>
+      </div>
+      <Fold label={t("Détails techniques", "Technical details")} group>
+        <div id="details" className={styles.techDetails}>
+          {criteria.length > 0 && (
+            <dl className={styles.factList}>
+              {criteria.map((c) => (
+                <div key={c.id} className={styles.techRow}>
+                  <dt className={styles.factLabel}>{c.label}</dt>
+                  <dd className={styles.factValue}>{yesNo(c.on)}</dd>
+                  <dd className={styles.techWhy}>{c.why}</dd>
+                </div>
+              ))}
+            </dl>
+          )}
+          <dl className={styles.factList}>
+            <div className={styles.factLine}><dt className={styles.factLabel}>{t("Dépôt", "Repository")}</dt><dd className={styles.factValue}><OutboundLink href={m.repo_url} where="GitHub">{m.repo}</OutboundLink></dd></div>
+            {licence && <div className={styles.factLine}><dt className={styles.factLabel}>{t("Licence", "Licence")}</dt><dd className={styles.factValue}>{licence}</dd></div>}
+            <div className={styles.factLine}><dt className={styles.factLabel}>{t("Première apparition", "First seen")}</dt><dd className={styles.factValue}>{shortDate(m.first_seen, lang)}</dd></div>
+            {v && <div className={styles.factLine}><dt className={styles.factLabel}>{t(`Étoiles du dépôt ${m.repo}`, `Stars of the ${m.repo} repository`)}</dt><dd className={styles.factValue}>{formatCount(v.stars, lang)}</dd></div>}
+          </dl>
+          {m.audits.length > 0 && (
+            <ul className={styles.auditList} aria-label={t("Audits tiers", "Third-party audits")}>
+              {m.audits.map((audit) => {
+                const name = AUDIT_NAME[audit.name] ?? audit.name;
+                const what = AUDIT_WHAT[audit.name] ?? AUDIT_WHAT[name];
+                const pass = audit.result === "pass";
+                const reason = audit.reason ? say(lang, audit.reason) : "";
+                const rest = reason.startsWith(name) ? reason.slice(name.length).trim() : reason;
+                return (
+                  <li key={audit.name} className={styles.auditItem} data-result={pass ? "pass" : "alert"}>
+                    <span className={styles.auditLine}><OutboundLink href={audit.url} where="skills.sh">{name}</OutboundLink>{what && <span className={styles.techWhy}>({t(...what)})</span>}</span>
+                    <span className={styles.techWhy}>{pass ? t("Rien à signaler.", "Nothing to report.") : (rest || t("Alerte : à lire sur la page du service.", "Alert: read the service's page."))}.</span>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+          <p className={styles.factNote}>{t(`Sources : ${m.source.label}, GitHub · relevé le ${date}.`, `Sources: ${m.source.label}, GitHub · read on ${date}.`)}</p>
+        </div>
+      </Fold>
     </section>
   );
 }

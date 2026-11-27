@@ -64,6 +64,7 @@
 
 .trust {
   composes: note from "../atoms.module.css";
+  margin: 0 0 var(--tt-space-4);
   color: var(--tt-ink);
 }
 
@@ -1246,16 +1247,35 @@
 
 .verdictBlock {
   display: grid;
+  gap: var(--tt-space-3);
+}
+
+.verdictArt {
+  flex: none;
+}
+
+.verdictRow {
+  display: flex;
+  min-width: 0;
   gap: var(--tt-space-4);
+  align-items: flex-start;
 }
 
 /* The view as a quotation: 21, a 1.5 line, an accent rule on the left, 68 characters at most. */
-.verdictBlock > .reading {
+.verdictQuote {
   max-width: 68ch;
   padding-left: var(--tt-space-4);
   border-left: 2px solid var(--tt-brand);
   font: var(--tt-quote-font);
   letter-spacing: var(--tt-text-tracking);
+}
+
+/* The skill sheet's view: a soft sky wash behind the quotation, the pencil freelancer beside it (shown here first). */
+.verdictBlock[data-ludic] .verdictQuote {
+  padding: var(--tt-space-4) var(--tt-space-5);
+  border-left: 0;
+  border-radius: var(--tt-r-tile);
+  background: color-mix(in oklch, var(--tt-pal-sky) 35%, var(--tt-bg));
 }
 
 .verdictBlock > * {
@@ -2679,4 +2699,43 @@
 
 .hubSearch[data-compact]:hover {
   background: var(--tt-tile);
+}
+
+/* « L'essentiel »: each question with its answer, 12 apart; the technical details folded under them. */
+.essential {
+  display: grid;
+  gap: var(--tt-space-2);
+}
+
+.essential > * {
+  margin: 0;
+}
+
+.techDetails {
+  display: grid;
+  gap: var(--tt-space-5);
+}
+
+.techDetails > * {
+  margin: 0;
+}
+
+.techRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--tt-space-1) var(--tt-space-3);
+}
+
+.techWhy {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.officialLine {
+  display: flex;
+  gap: var(--tt-space-2);
+  align-items: center;
 }

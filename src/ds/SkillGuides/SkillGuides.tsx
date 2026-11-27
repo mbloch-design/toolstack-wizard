@@ -343,7 +343,7 @@ export function SkillsHubView({ lang, categories, link, onSearch, command, share
             <p className={styles.hubSub}>{t("Des skills pour que ton IA fasse mieux tes devis, tes comptes rendus et tes présentations.", "Skills so your AI does your quotes, your reports and your decks better.")}</p>
             <form className={styles.hubSearch} role="search" onSubmit={(event) => { event.preventDefault(); onSearch(query.trim()); }}>
               <Search aria-hidden="true" />
-              <input className={styles.hubSearchField} type="search" value={query} onChange={(event) => setQuery(event.target.value)} aria-label={t("Chercher un skill", "Search for a skill")} placeholder={t("Devis, facture, compte rendu…", "Quote, invoice, report…")} />
+              <input className={styles.hubSearchField} type="search" value={query} onChange={(event) => setQuery(event.target.value)} aria-label={t("Chercher un skill", "Search for a skill")} placeholder={t("Devis, facture…", "Quote, invoice…")} />
               <button type="submit" className={styles.hubSearchGo}>{t("Chercher", "Search")}</button>
             </form>
             <div className={styles.hubTry}>
@@ -601,6 +601,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
           <p className={styles.lead}>{t("Cherche un skill et regarde son niveau de sécurité avant de l'installer.", "Search for a skill and look at its security level before installing it.")}</p>
         </Chapter>
         <Chapter chapter="list" width="wide">
+          <p className={styles.trust} aria-live="polite">{skillCount(shown.length)}</p>
           <div className={styles.listCols}>
             <aside className={styles.filters} aria-label={t("Filtres", "Filters")}>
               <button type="button" className={`${styles.chip} ${styles.filterOpen}`} aria-expanded={open} onClick={() => setOpen(!open)}>{t("Filtres", "Filters")}{active > 0 ? ` (${active})` : ""}</button>
@@ -626,7 +627,6 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
               </div>
             </aside>
             <div>
-              <p className={styles.trust} aria-live="polite">{skillCount(shown.length)}</p>
               {cardOf ? <AgentCards lang={lang} variant="refined" link={link} cards={shown.map(cardOf)} /> : (
               <ul className={styles.results}>
                 {shown.map((skill) => (

@@ -370,14 +370,14 @@
     }
   },
   "metrics": {
-    "read_on": "2026-11-26",
+    "read_on": "2026-11-27",
     "source": {
       "label": "skills.sh",
       "url": "https://www.skills.sh/anthropics/skills/docx"
     },
     "repo": "anthropics/skills",
     "repo_url": "https://github.com/anthropics/skills",
-    "installs": 226700,
+    "installs": 227220,
     "first_seen": "2026-01-19",
     "audits": [
       {
@@ -415,10 +415,6 @@
     {
       "fr": "Utilise-le quand un client attend un fichier prêt à envoyer : proposition, devis, rapport.",
       "en": "Use it when a client expects a file ready to send: a proposal, a quote, a report."
-    },
-    {
-      "fr": "Il ne remplace pas ta relecture : il lance des scripts pour fabriquer le fichier, relis le résultat avant de l'envoyer.",
-      "en": "It does not replace your review: it runs scripts to build the file, so reread the result before sending it."
     }
   ]
 }

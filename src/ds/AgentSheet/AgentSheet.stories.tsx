@@ -311,12 +311,13 @@ export const SkillComplete: Story = {
   play: async ({ canvas, canvasElement, globals }) => {
     const fr = globals.lang !== "en";
     // Laid out like the directories: the head carries the one line, the chips and a free's view; no counters.
-    await expect(chapters(canvasElement)).toEqual(["head", "install", "view", "summary", "analysis", "source", "annex"]);
+    await expect(chapters(canvasElement)).toEqual(["head", "install", "view", "summary", "source", "annex"]);
     // The title is the name alone, the file type a tag; the folds are the system's (a button with a chevron), never a raw <details>.
     await expect(canvas.getByRole("heading", { level: 1 })).toHaveTextContent(/^Word$/);
     await expect(canvasElement.querySelectorAll("details")).toHaveLength(0);
     await expect(canvas.getAllByRole("button", { expanded: false }).length).toBeGreaterThan(0);
-    await expect(canvas.getByRole("heading", { level: 2, name: fr ? /Analyse ToolTrim/ : /ToolTrim's analysis/ })).toBeVisible();
+    // « L'essentiel »: the three questions, the details folded.
+    await expect(canvas.getByRole("heading", { level: 3, name: fr ? /Est-ce sûr/ : /Is it safe/ })).toBeVisible();
     // A skill for everyone opens on Claude.ai and Desktop (a switch, nothing to copy); the SKILL.md and the ZIP are in the Claude Code tab.
     await expect(canvas.getAllByRole("tab")[0].getAttribute("aria-selected")).toBe("true");
     // One level of tabs; the command of the Claude Code tab, a quiet choice of scope under it that changes the command.
