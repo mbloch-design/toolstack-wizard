@@ -1953,7 +1953,8 @@
 
 .filterCount {
   margin-left: var(--tt-space-1);
-  font-size: var(--tt-count-small);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
   opacity: var(--tt-quiet);
   vertical-align: baseline;
 }
@@ -2578,9 +2579,9 @@
   height: var(--tt-space-6);
   border-radius: var(--tt-r-round);
   background: var(--tt-tile);
-  font-size: var(--tt-count-small);
+  font: var(--tt-note-font);
   font-weight: var(--tt-w-em);
-  letter-spacing: 0;
+  letter-spacing: var(--tt-note-tracking);
 }
 
 .scopeLinks {
