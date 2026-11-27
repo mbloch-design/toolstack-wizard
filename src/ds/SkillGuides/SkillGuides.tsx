@@ -605,18 +605,20 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
             <aside className={styles.filters} aria-label={t("Filtres", "Filters")}>
               <button type="button" className={`${styles.chip} ${styles.filterOpen}`} aria-expanded={open} onClick={() => setOpen(!open)}>{t("Filtres", "Filters")}{active > 0 ? ` (${active})` : ""}</button>
               <div className={styles.filtersBody} data-open={open}>
-                <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Recherche", "Search")}</legend>
-                  <input className={styles.searchField} type="search" value={params.get("q") ?? ""} onChange={(event) => setParam("q", event.target.value)} aria-label={t("Chercher un skill", "Search for a skill")} placeholder={t("Devis, facture…", "Quote, invoice…")} /></fieldset>
-                <Fold label={t("Trier par", "Sort by")}>
+                <div className={styles.hubSearch} data-compact="" role="search">
+                  <Search aria-hidden="true" />
+                  <input className={styles.hubSearchField} type="search" value={params.get("q") ?? ""} onChange={(event) => setParam("q", event.target.value)} aria-label={t("Chercher un skill", "Search for a skill")} placeholder={t("Devis, facture, compte rendu…", "Quote, invoice, report…")} />
+                </div>
+                <Fold group label={t("Trier par", "Sort by")}>
                   <div className={styles.filterChips}>{radio("sort", "recent", t("Plus récents", "Most recent"), sort)}{radio("sort", "recommended", t("Recommandés par ToolTrim", "Recommended by ToolTrim"), sort)}</div>
                 </Fold>
-                <Fold label={t("Catégorie", "Category")} defaultOpen>
+                <Fold group label={t("Catégorie", "Category")} defaultOpen>
                   <div className={styles.filterChips}>{option("category", "cat", "", t("Toutes", "All"), category)}{visibleCategories.map((c) => option("category", "cat", c.id, say(lang, c.title), category))}</div>
                 </Fold>
-                <Fold label={t("Fonctionne avec", "Works with")}>
+                <Fold group label={t("Fonctionne avec", "Works with")}>
                   <div className={styles.filterChips}>{option("works", "works", "", t("Tout", "Any"), works)}{Object.entries(WORKS_LABEL).map(([id, label]) => option("works", "works", id, label[lang === "en" ? 1 : 0], works))}</div>
                 </Fold>
-                <Fold label={t("Niveau", "Level")} defaultOpen>
+                <Fold group label={t("Niveau", "Level")} defaultOpen>
                   <div className={styles.filterChips}>{option("niveau", "level", "", t("Tous", "All"), level)}{(["safe", "review", "careful"] as const).map((id) => option("niveau", "level", id, say(lang, SAFETY_WORDS[id].label), level))}</div>
                 </Fold>
                 <label className={styles.filterChoice}><input type="checkbox" checked={withDev} onChange={(event) => setParam("dev", event.target.checked ? "1" : "")} />{t("Afficher les skills pour développeurs", "Show the skills for developers")}</label>

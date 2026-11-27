@@ -1887,7 +1887,20 @@
 
 .filtersBody {
   display: grid;
-  gap: var(--tt-gap-group);
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  min-width: 0;
+}
+
+/* Between the groups a hairline and 24 (12 each side); the field and the clear link keep the same beat. */
+.filtersBody > * {
+  padding-block: var(--tt-space-3);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.filtersBody > :first-child {
+  padding-top: 0;
+  border-top: 0;
 }
 
 .filtersBody[data-open="false"] {
@@ -2656,4 +2669,14 @@
 /* The list's results sit beside the filters: two columns as soon as two 300 cards fit. */
 .listCols .agentCards {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+}
+
+/* The search field in the filters column: the hub's field, compact (the tap height), full width of the column, no button. */
+.hubSearch[data-compact] {
+  min-height: var(--tt-tap);
+  padding: 0 var(--tt-space-4);
+}
+
+.hubSearch[data-compact]:hover {
+  background: var(--tt-tile);
 }

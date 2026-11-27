@@ -43,3 +43,21 @@
     transition: none;
   }
 }
+
+/* A group of filters: the whole row is the target, 14 medium with no tracking, the chevron at the end; 12 under the title. */
+.fold[data-group] .trigger {
+  justify-content: space-between;
+  justify-self: stretch;
+  min-height: var(--tt-tap);
+  font: var(--tt-field-label-font);
+  font-weight: var(--tt-w-caps);
+  letter-spacing: 0;
+}
+
+.fold[data-group] .body {
+  padding-top: var(--tt-space-3);
+}
+
+.fold[data-group] {
+  gap: 0;
+}
