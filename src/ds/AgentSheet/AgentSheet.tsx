@@ -205,11 +205,7 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
                     </div>
                   ))}
                 </dl>
-                {(sheet.tools ?? []).length > 0 && (
-                  <ul className={styles.techIds} aria-label={t("Actions et identifiants", "Actions and identifiers")}>
-                    {(sheet.tools ?? []).map((tool) => <li key={tool.name} className={styles.techId}><span>{say(lang, tool)}</span><CopyText value={tool.name} lang={lang} /></li>)}
-                  </ul>
-                )}
+                {(sheet.tools ?? []).length > 0 && <p className={styles.factNote}><a className={linkClass()} href="#control">{t(`${(sheet.tools ?? []).length} actions disponibles`, `${(sheet.tools ?? []).length} actions available`)} <ArrowDown size={14} strokeWidth={1.5} aria-hidden="true" /></a></p>}
               </div>
             )} />
         </aside>
@@ -1239,7 +1235,7 @@ function ControlColumns({ sheet, lang }: { sheet: McpSheet; lang: Lang }) {
       {kind === "read" && <span className={styles.sectionNote}>{t("Sans effet sur tes données", "No effect on your data")}</span>}
     </span>;
     const rows = own.length
-      ? own.map((tool) => ({ key: tool.name, kind: tool.kind, cells: [say(lang, tool)] }))
+      ? own.map((tool) => ({ key: tool.name, kind: tool.kind, cells: [<span key={tool.name} className={styles.actionCell}><span>{say(lang, tool)}</span><CopyText value={tool.name} lang={lang} /></span>] }))
       : line ? [{ key: `${kind}-line`, cells: [<span key="line" className={styles.text}>{raise(say(lang, line))}.</span>] }] : [];
     return { key: kind, group: kind, head, rows, visible: 6, hideLabel: t("Réduire", "Show less"),
       showLabel: (n: number) => t(`Voir ${n === 1 ? "l'autre action" : `les ${n} autres actions`}`, `Show ${n === 1 ? "the other action" : `the ${n} other actions`}`) };
@@ -1251,7 +1247,9 @@ function ControlColumns({ sheet, lang }: { sheet: McpSheet; lang: Lang }) {
         {/* The grouped tools' note, once, under the title (8 below it). */}
         {sheet.tools_note && <p className={styles.meta}>{say(lang, sheet.tools_note)}</p>}
       </div>
-      <Table labelledBy={`${id}-can`} columns={[t("Action", "Action"), t("Effet", "Effect")]} sections={sections} />
+      {tools.length > 0
+        ? <Fold label={t(`Voir les ${tools.length} actions (avec leur identifiant)`, `See the ${tools.length} actions (with their identifier)`)}><Table labelledBy={`${id}-can`} columns={[t("Action et identifiant", "Action and identifier"), ""]} sections={sections} /></Fold>
+        : <Table labelledBy={`${id}-can`} columns={[t("Action", "Action"), t("Effet", "Effect")]} sections={sections} />}
       {tools.length > 0 && <p className={styles.meta}>{t("Actions telles que l'éditeur les documente.", "Actions as the vendor documents them.")}</p>}
     </section>
   );

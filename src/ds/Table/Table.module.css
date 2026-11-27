@@ -18,7 +18,9 @@
 }
 
 .head {
-  composes: eyebrow from "../atoms.module.css";
+  font: var(--tt-field-label-font);
+  font-weight: var(--tt-w-caps);
+  letter-spacing: 0;
   padding: 0 var(--tt-space-6) var(--tt-space-3) 0;
   border-bottom: var(--tt-hairline-w) solid var(--tt-ink);
   color: var(--tt-ink);

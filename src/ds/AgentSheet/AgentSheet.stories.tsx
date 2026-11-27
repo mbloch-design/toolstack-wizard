@@ -37,12 +37,19 @@ const server = (name: keyof typeof sheetStates, toolName: string): Story => ({
 const chapters = (root: HTMLElement) => [...root.querySelectorAll<HTMLElement>("[data-chapter]")].map((el) => el.dataset.chapter);
 
 /** Count a phrase in the rendered sheet: a fact has one place (17/11). */
+/** The actions list sits under a fold (« Voir les 70 actions »): the stories that read it open it first. */
+const openActions = async (root: HTMLElement) => {
+  const fold = [...root.querySelectorAll<HTMLButtonElement>("button[aria-expanded]")].find((b) => /Voir les \d+ actions|See the \d+ actions/.test(b.textContent ?? ""));
+  if (fold && fold.getAttribute("aria-expanded") === "false") { await userEvent.click(fold); await new Promise((resolve) => setTimeout(resolve, 600)); }
+};
+
 const times = (root: HTMLElement, text: RegExp) => ((root.textContent ?? "").match(new RegExp(text.source, "g")) ?? []).length;
 
 /** The head, then plugging, before any technique; each fact said once; the steps for Claude, then Cursor. */
 export const Notion: Story = {
   ...server("notion", "Notion"),
   play: async ({ canvas, canvasElement, globals }) => {
+    await openActions(canvasElement);
     const fr = globals.lang !== "en";
     // Content contract (19/11): the verdict leads, the situations, a freelancer's advice, then « Brancher » before the technique.
     await expect(chapters(canvasElement)).toEqual(["head", "plug", "ask", "view", "control", "annex"]);
@@ -144,6 +151,7 @@ export const Notion: Story = {
 export const NotionActions: Story = {
   ...server("notion", "Notion"),
   play: async ({ canvas, canvasElement, globals }) => {
+    await openActions(canvasElement);
     const fr = globals.lang !== "en";
     const control = canvasElement.querySelector<HTMLElement>("[data-chapter=control]")!;
     await expect(control.querySelectorAll("tr[data-kind]").length).toBe(70);
@@ -166,6 +174,7 @@ export const NotionActions: Story = {
 export const StripeActions: Story = {
   ...server("stripe", "Stripe"),
   play: async ({ canvas, canvasElement, globals }) => {
+    await openActions(canvasElement);
     await expect(sectionHead(canvasElement, globals.lang === "en" ? "Makes a payment · 3" : "Engage un paiement · 3")).toBeVisible();
     for (const row of canvasElement.querySelectorAll<HTMLElement>("tr[data-kind=pay]:not(tbody[hidden] tr)")) await expect(row).toBeVisible();
   },
@@ -174,6 +183,7 @@ export const StripeActions: Story = {
 export const GoogleAnalyticsReadOnly: Story = {
   ...server("googleAnalytics", "Google Analytics"),
   play: async ({ canvas, canvasElement, globals }) => {
+    await openActions(canvasElement);
     const fr = globals.lang !== "en";
     // « Sans effet sur tes données » sits in the section's head, at the label's right (step 8d).
     await expect(sectionHead(canvasElement, fr ? "Lecture seule · 9" : "Read only · 9").textContent).toContain(fr ? "Sans effet sur tes données" : "No effect on your data");
@@ -188,6 +198,7 @@ export const GoogleAnalyticsReadOnly: Story = {
 export const StripePays: Story = {
   ...server("stripe", "Stripe"),
   play: async ({ canvas, canvasElement, globals }) => {
+    await openActions(canvasElement);
     const fr = globals.lang !== "en";
     await expect(canvas.getByRole("link", { name: fr ? "Ouvrir dans Claude" : "Open in Claude" })).toHaveAttribute("href", "https://claude.ai/directory/stripe");
     for (const row of canvasElement.querySelectorAll<HTMLElement>("[data-chapter=control] tr[data-kind=pay]:not(tbody[hidden] tr)")) await expect(row).toBeVisible();
@@ -225,6 +236,7 @@ export const SkillFigmaUse: Story = {
   render: (_args, context) => <SkillSheetView skill={skillStates.figmaUse} lang={context.globals.lang} reportHref={REPORT}
     logo={<Logo tool={{ name: "Figma", slug: "figma" }} size={40} localOnly />} />,
   play: async ({ canvas, canvasElement, globals }) => {
+    await openActions(canvasElement);
     const fr = globals.lang !== "en";
     await expect(chapters(canvasElement)).toEqual(["head", "teach", "plug", "annex"]);
     await expect(canvas.getByRole("heading", { level: 1, name: fr ? /, pour développeurs$/ : /, for developers$/ })).toBeVisible();
@@ -263,6 +275,7 @@ export const FicheComplete: Story = {
       </CatalogSection>} />;
   },
   play: async ({ canvasElement }) => {
+    await openActions(canvasElement);
     // Content contract: six chapters on the white sheet, then the annexes as footnotes.
     await expect(chapters(canvasElement)).toEqual(["head", "plug", "ask", "view", "control", "related", "annex"]);
     const tones = [...canvasElement.querySelectorAll<HTMLElement>("[data-chapter]")].map((el) => el.dataset.tone);
@@ -298,8 +311,8 @@ export const CopierDepuisLEtape: Story = {
     await expect(canvas.getAllByRole("button", { name: fr ? "Copier la demande" : "Copy the request" }).length).toBeGreaterThan(0);
     // The address under the steps and every action identifier copy themselves; the French label does not.
     await expect(canvas.getByRole("button", { name: fr ? "Copier https://mcp.notion.com/mcp" : "Copy https://mcp.notion.com/mcp" })).toBeVisible();
-    // The identifiers live in « Détails techniques », folded: open it first.
-    await userEvent.click(canvas.getByRole("button", { name: fr ? /Détails techniques/ : /Technical details/ }));
+    // The identifiers live in « Garder la main », under the fold of the actions: open it first.
+    await userEvent.click(canvas.getByRole("button", { name: fr ? /Voir les \d+ actions/ : /See the \d+ actions/ }));
     const id = await canvas.findByRole("button", { name: fr ? "Copier notion-delete-pages" : "Copy notion-delete-pages" });
     await userEvent.click(id);
     await expect(writeText).toHaveBeenLastCalledWith("notion-delete-pages");
@@ -311,6 +324,7 @@ export const CopierDepuisLEtape: Story = {
 export const SkillComplete: Story = {
   render: (_args, context) => <SkillSheetView skill={skillStates.wordSkill} lang={context.globals.lang} reportHref={REPORT} />,
   play: async ({ canvas, canvasElement, globals }) => {
+    await openActions(canvasElement);
     const fr = globals.lang !== "en";
     // Laid out like the directories: the head carries the one line, the chips and a free's view; no counters.
     await expect(chapters(canvasElement)).toEqual(["head", "install", "summary", "view", "source", "annex"]);
@@ -338,6 +352,7 @@ export const SkillComplete: Story = {
 export const SkillWithAdvice: Story = {
   render: (_args, context) => <SkillSheetView skill={skillStates.notionSkills} lang={context.globals.lang} reportHref={REPORT} />,
   play: async ({ canvas, canvasElement, globals }) => {
+    await openActions(canvasElement);
     const fr = globals.lang !== "en";
     await expect(chapters(canvasElement)).toEqual(["head", "what", "plug", "ask", "contains", "advice", "view", "annex"]);
     await expect(canvas.getByRole("heading", { level: 2, name: fr ? /D'un free à l'autre/ : /From one freelancer to another/ })).toBeVisible();
