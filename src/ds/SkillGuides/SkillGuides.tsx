@@ -5,6 +5,7 @@ import { SafetyBadge, ClientMark, CopyBlock, Sources, SkillBrief, SkillCues, Ski
 import { CLIENTS, clientLabel, type ClientId } from "@/lib/agentClients";
 import Button, { IconButton, LinkArrow, TextButton, buttonAttrs, linkClass } from "../Button/Button";
 import Tabs from "../Tabs/Tabs";
+import Fold from "../Fold/Fold";
 import Prompt from "../Prompt/Prompt";
 import Chapter, { Chapters } from "../Chapter/Chapter";
 import SituationArt, { type SceneId } from "../Situation/SituationArt";
@@ -459,19 +460,35 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
   const withDev = params.get("dev") === "1";
   const sort = params.get("sort") ?? "recommended";
   const cat = categories.find((c) => c.id === category);
-  const rank: Record<string, number> = { safe: 3, review: 2, careful: 1 };
-  const shown = skills.filter((skill) => {
+  type Filters = { cat: string; works: string; level: string };
+  const passes = (skill: ListSkill, f: Filters) => {
     const title = `${skill.display_name ? say(lang, skill.display_name) : skill.name} ${say(lang, skill.summary)} ${skill.publisher}`.toLowerCase();
     if (q && !q.split(/\s+/).every((word) => title.includes(word))) return false;
-    if (cat && !(cat.skills.includes(skill.slug) || (skill.category !== null && cat.legacy.includes(skill.category)))) return false;
-    if (works && !worksWith(skill).has(works)) return false;
-    if (level && skill.safety !== level) return false;
+    const c = categories.find((x) => x.id === f.cat);
+    if (c && !(c.skills.includes(skill.slug) || (skill.category !== null && c.legacy.includes(skill.category)))) return false;
+    if (f.works && !worksWith(skill).has(f.works)) return false;
+    if (f.level && skill.safety !== f.level) return false;
     if (!withDev && skill.listed === false) return false;
     return true;
-  }).sort((a, b) => sort === "recent" ? (b.checked_on ?? "").localeCompare(a.checked_on ?? "") : Number(!!b.recommended) - Number(!!a.recommended) || (rank[b.safety ?? ""] ?? 0) - (rank[a.safety ?? ""] ?? 0));
+  };
+  const current: Filters = { cat: category, works, level };
+  const rank: Record<string, number> = { safe: 3, review: 2, careful: 1 };
+  const shown = skills.filter((skill) => passes(skill, current)).sort((a, b) => sort === "recent" ? (b.checked_on ?? "").localeCompare(a.checked_on ?? "") : Number(!!b.recommended) - Number(!!a.recommended) || (rank[b.safety ?? ""] ?? 0) - (rank[a.safety ?? ""] ?? 0));
+  // A facet's count is what the list would show if it were chosen, the other filters kept; with none, the choice is off.
+  const count = (key: keyof Filters, value: string) => skills.filter((skill) => passes(skill, { ...current, [key]: value })).length;
+  const active = [q, category, works, level, withDev ? "1" : ""].filter(Boolean).length;
+  const option = (param: string, key: keyof Filters, value: string, label: string, selected: string) => {
+    const n = count(key, value);
+    return (
+      <button key={value} type="button" className={styles.filterOption} aria-pressed={selected === value} disabled={n === 0 && selected !== value} onClick={() => setParam(param, value)}>
+        {label}{value !== "" && <sup className={styles.filterCount} aria-label={skillCount(n)}>{n}</sup>}
+      </button>
+    );
+  };
   const radio = (key: string, value: string, label: string, current: string) => (
-    <button type="button" className={styles.filterOption} aria-pressed={current === value} onClick={() => setParam(key, value)}>{label}</button>
+    <button key={value} type="button" className={styles.filterOption} aria-pressed={current === value} onClick={() => setParam(key, value)}>{label}</button>
   );
+  const visibleCategories = categories.filter((c) => skills.some((skill) => (withDev || skill.listed !== false) && (c.skills.includes(skill.slug) || (skill.category !== null && c.legacy.includes(skill.category)))));
   return (
     <div className={styles.sheet} data-agent-sheet="skills-list">
       <Chapters>
@@ -482,21 +499,24 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
         <Chapter chapter="list" width="wide">
           <div className={styles.listCols}>
             <aside className={styles.filters} aria-label={t("Filtres", "Filters")}>
-              <button type="button" className={`${styles.chip} ${styles.filterOpen}`} aria-expanded={open} onClick={() => setOpen(!open)}>{t("Filtres", "Filters")}</button>
+              <button type="button" className={`${styles.chip} ${styles.filterOpen}`} aria-expanded={open} onClick={() => setOpen(!open)}>{t("Filtres", "Filters")}{active > 0 ? ` (${active})` : ""}</button>
               <div className={styles.filtersBody} data-open={open}>
                 <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Recherche", "Search")}</legend>
                   <input className={styles.searchField} type="search" value={params.get("q") ?? ""} onChange={(event) => setParam("q", event.target.value)} aria-label={t("Chercher un skill", "Search for a skill")} placeholder={t("Devis, facture…", "Quote, invoice…")} /></fieldset>
-                <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Trier par", "Sort by")}</legend>
-                  {radio("sort", "recent", t("Plus récents", "Most recent"), sort)}{radio("sort", "recommended", t("Recommandés par ToolTrim", "Recommended by ToolTrim"), sort)}</fieldset>
-                <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Catégorie", "Category")}</legend>
-                  {radio("category", "", t("Toutes", "All"), category)}{categories.filter((c) => skills.some((skill) => (withDev || skill.listed !== false) && (c.skills.includes(skill.slug) || (skill.category !== null && c.legacy.includes(skill.category))))).map((c) => <span key={c.id}>{radio("category", c.id, say(lang, c.title), category)}</span>)}</fieldset>
-                <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Fonctionne avec", "Works with")}</legend>
-                  {radio("works", "", t("Tout", "Any"), works)}{Object.entries(WORKS_LABEL).map(([id, label]) => <span key={id}>{radio("works", id, label[lang === "en" ? 1 : 0], works)}</span>)}</fieldset>
-                <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Niveau", "Level")}</legend>
-                  {radio("niveau", "", t("Tous", "All"), level)}{(["safe", "review", "careful"] as const).map((id) => <span key={id}>{radio("niveau", id, say(lang, SAFETY_WORDS[id].label), level)}</span>)}</fieldset>
-                <fieldset className={styles.filterGroup}><legend className={styles.filterLabel}>{t("Pour développeurs", "For developers")}</legend>
-                  <label className={styles.filterChoice}><input type="checkbox" checked={withDev} onChange={(event) => setParam("dev", event.target.checked ? "1" : "")} />{t("Montrer aussi les skills qui demandent un outil de code, et ceux pas encore analysés", "Also show the skills that need a coding tool, and those not analysed yet")}</label></fieldset>
-                <TextButton tone="quiet" onClick={clear}>{t("Effacer les filtres", "Clear filters")}</TextButton>
+                <Fold label={t("Trier par", "Sort by")}>
+                  <div className={styles.filterChips}>{radio("sort", "recent", t("Plus récents", "Most recent"), sort)}{radio("sort", "recommended", t("Recommandés par ToolTrim", "Recommended by ToolTrim"), sort)}</div>
+                </Fold>
+                <Fold label={t("Catégorie", "Category")} defaultOpen>
+                  <div className={styles.filterChips}>{option("category", "cat", "", t("Toutes", "All"), category)}{visibleCategories.map((c) => option("category", "cat", c.id, say(lang, c.title), category))}</div>
+                </Fold>
+                <Fold label={t("Fonctionne avec", "Works with")}>
+                  <div className={styles.filterChips}>{option("works", "works", "", t("Tout", "Any"), works)}{Object.entries(WORKS_LABEL).map(([id, label]) => option("works", "works", id, label[lang === "en" ? 1 : 0], works))}</div>
+                </Fold>
+                <Fold label={t("Niveau", "Level")} defaultOpen>
+                  <div className={styles.filterChips}>{option("niveau", "level", "", t("Tous", "All"), level)}{(["safe", "review", "careful"] as const).map((id) => option("niveau", "level", id, say(lang, SAFETY_WORDS[id].label), level))}</div>
+                </Fold>
+                <label className={styles.filterChoice}><input type="checkbox" checked={withDev} onChange={(event) => setParam("dev", event.target.checked ? "1" : "")} />{t("Afficher les skills pour développeurs", "Show the skills for developers")}</label>
+                {active > 0 && <TextButton tone="quiet" onClick={clear}>{t("Effacer les filtres", "Clear filters")}</TextButton>}
               </div>
             </aside>
             <div>

@@ -61,6 +61,14 @@
   background: var(--tt-state-hover);
 }
 
+/* Underlined tabs answer the pointer with an underline, never a grey fill. */
+.tabs[data-variant="line"] .tab[aria-selected="false"]:hover {
+  background: none;
+  text-decoration: underline;
+  text-decoration-thickness: var(--tt-hairline-w);
+  text-underline-offset: var(--tt-space-2);
+}
+
 /* The line variant: no track, a 2 px line under the chosen tab, a hairline under the row. */
 .tabs[data-variant="line"] {
   width: 100%;

@@ -4,8 +4,8 @@ import { Collapse } from "../Motion/Motion";
 import styles from "./Fold.module.css";
 
 /** A fold (R4, 27/11/2026): a title row with a chevron that turns, the content below. A real button (aria-expanded, aria-controls), the content animated by the system's Collapse. */
-export default function Fold({ label, children, onOpenChange }: { label: string; children: ReactNode; onOpenChange?: (open: boolean) => void }) {
-  const [open, setOpen] = useState(false);
+export default function Fold({ label, children, onOpenChange, defaultOpen = false }: { label: string; children: ReactNode; onOpenChange?: (open: boolean) => void; /** Open at first (a filter group in use). */ defaultOpen?: boolean }) {
+  const [open, setOpen] = useState(defaultOpen);
   const panel = useId();
   const toggle = () => { setOpen(!open); onOpenChange?.(!open); };
   return (
