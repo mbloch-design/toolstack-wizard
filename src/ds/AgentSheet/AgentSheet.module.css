@@ -2660,11 +2660,6 @@
   color: var(--tt-review-ink);
 }
 
-/* The situations on the directory-style sheets: two columns as soon as 240 fit. */
-.sheet[data-layout="directory"] .cards {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
-}
-
 .accessPill {
   font: var(--tt-note-font);
   letter-spacing: var(--tt-note-tracking);
@@ -2784,8 +2779,10 @@
 }
 
 .essAnswer {
-  composes: text from "../atoms.module.css";
+  color: var(--tt-ink);
+  font: var(--tt-text-font);
   font-size: var(--tt-lead-size);
+  letter-spacing: var(--tt-text-tracking);
 }
 
 .essSupport {
@@ -2829,4 +2826,64 @@
   gap: var(--tt-space-1);
   justify-items: start;
   min-width: 0;
+}
+
+/* An MCP server's logo in the head: the Logo system's own 56 tile, the same size as the skill's. */
+.heroLogo {
+  display: inline-flex;
+  flex: none;
+}
+
+/* The situations on the directory-style sheets: one column, three side by side from 1100 (never a half-empty row). */
+.sheet[data-layout="directory"] .cards {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (width >= 1100px) {
+  .sheet[data-layout="directory"] .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .sheet[data-layout="directory"] .cards[data-count="2"],
+  .sheet[data-layout="directory"] .cards[data-count="4"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* A freelancer's tips and pitfalls, compact: two columns, a 32 round, the title in 16, the text in 14, the source on its line. */
+.sheet[data-layout="directory"] .adviceCards {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-5) var(--tt-space-6);
+}
+
+@media (width >= 900px) {
+  .sheet[data-layout="directory"] .adviceCards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.sheet[data-layout="directory"] .adviceCard {
+  gap: var(--tt-space-1);
+  padding-top: var(--tt-space-4);
+}
+
+.sheet[data-layout="directory"] .adviceIcon {
+  width: var(--tt-space-8);
+  height: var(--tt-space-8);
+  margin-bottom: var(--tt-space-2);
+}
+
+.sheet[data-layout="directory"] .adviceCard .adviceTitle {
+  font: var(--tt-text-font);
+  font-weight: var(--tt-w-caps);
+  letter-spacing: var(--tt-text-tracking);
+}
+
+.sheet[data-layout="directory"] .adviceCard .text {
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.sheet[data-layout="directory"] .adviceCard .strong {
+  font-weight: var(--tt-w-caps);
 }

@@ -141,7 +141,7 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
     <Page>
       <Breadcrumb includeSchema={false} items={seo!.trail.map((step) => ({ label: step.label, ...(step.path ? { href: `${prefix}${step.path}` } : {}) }))} />
       {server
-        ? <McpSheetView sheet={server} logo={host ? <Logo tool={host} size={40} /> : undefined} title={t(`Brancher ${hostName} à ton assistant`, `Plug ${hostName} into your assistant`) as string} toolName={hostName} lang={lang} pageUrl={url} reportHref={reportHref} related={related} />
+        ? <McpSheetView sheet={server} logo={host ? <Logo tool={host} size={56} /> : undefined} title={t(`Brancher ${hostName} à ton assistant`, `Plug ${hostName} into your assistant`) as string} toolName={hostName} lang={lang} pageUrl={url} reportHref={reportHref} related={related} />
         : <SkillSheetView skill={skill!} lang={lang} logo={host ? <Logo tool={host} size={40} /> : undefined} reportHref={reportHref} related={related}
           pack={(guides.packs as unknown as { path: string; bytes: number; members: { slug: string; license: string }[] }[] | undefined)?.find((p) => p.members.some((m) => m.slug === skill!.slug))}
           relatedCards={relatedSkills.length ? <AgentCards lang={lang} variant="refined" cards={relatedSkills.map((k) => refinedSkillCard(k, lang))}

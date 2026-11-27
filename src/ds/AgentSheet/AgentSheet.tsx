@@ -95,7 +95,7 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
             {/* 1. The head: what it is in one line, then the meta line. */}
             <Chapter chapter="head" as="header">
               <div className={styles.skillHero}>
-                {logo && <span className={styles.heroTile} aria-hidden="true">{logo}</span>}
+                {logo && <span className={styles.heroLogo} aria-hidden="true">{logo}</span>}
                 <div className={styles.heroTitles}>
                   <div className={styles.heroNameRow}>
                     <h1 className={styles.title}>{toolName}</h1>
@@ -128,7 +128,7 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
             {/* 3. What it changes for you: the situations and what to write. */}
             {advice && (
               <Chapter chapter="ask" title={t("Ce que ça change pour toi", "What changes for you")} lead={t("Des situations de tous les jours, et la demande à copier.", "Everyday situations, and the request to copy.")}>
-                <ol className={styles.cards}>
+                <ol className={styles.cards} data-count={advice.situations.length}>
                   {advice.situations.map((situation) => (
                     <SituationCard key={situation.ask.fr} situation={situation} lang={lang} />
                   ))}
@@ -158,8 +158,7 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
                 <div className={styles.verdictBlock} data-ludic="">
                   <h2 className={styles.blockTitle}>{t("L'avis d'un free", "A freelancer's view")}</h2>
                   <div className={styles.verdictRow}>
-                    <span className={styles.verdictArt}><SituationArt scene="notion-invoice" height={72} /></span>
-                    <p className={`${styles.reading} ${styles.verdictQuote}`} data-verdict="">{raise(say(lang, advice.verdict))}</p>
+                      <p className={`${styles.reading} ${styles.verdictQuote}`} data-verdict="">{raise(say(lang, advice.verdict))}</p>
                   </div>
                 </div>
                 <AdviceText advice={advice} lang={lang} />
@@ -630,7 +629,6 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
               <div className={styles.verdictBlock} data-ludic="">
                 <h2 className={styles.blockTitle}>{t("L'avis d'un free", "A freelancer's view")}</h2>
                 <div className={styles.verdictRow}>
-                  <span className={styles.verdictArt}><SituationArt scene="notion-invoice" height={72} /></span>
                   <p className={`${styles.reading} ${styles.verdictQuote}`}>{raise(say(lang, advice.verdict))}</p>
                 </div>
               </div>
