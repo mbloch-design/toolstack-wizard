@@ -1,6 +1,6 @@
 import { BarChart3, Check, ClipboardCheck, Clock3, Copy, Database, FileText, Globe, Handshake, Link2, Mail, Megaphone, MessageSquare, MessagesSquare, Palette, Receipt, Search, Share2, ShoppingCart, Wallet, Workflow, ListChecks as Checklist } from "@/lib/icons";
 import { say, typo, type Lang, type McpAdvice } from "@/lib/agents";
-import { ClipboardButton } from "../Button/Button";
+import Prompt from "../Prompt/Prompt";
 import SituationArt from "./SituationArt";
 import styles from "./SituationCard.module.css";
 
@@ -18,10 +18,7 @@ export function SituationCard({ situation, lang, pencil = true }: { situation: M
         : <span className={styles.situationIcon} data-palette="sky" aria-hidden="true">{SITUATION_ICON[situation.icon]}</span>}
       <p className={styles.situationEyebrow}>{say(lang, situation.title)}</p>
       <h3 className={styles.situationHeadline}>{say(lang, situation.gain)}</h3>
-      <p className={styles.situationMessage}>{words}</p>
-      <div className={styles.situationAction}>
-        <ClipboardButton variant="quiet" value={words} label={t("Copier la demande", "Copy the request")} done={t("Copié", "Copied")} />
-      </div>
+      <div className={styles.situationRequest}><Prompt text={words} lang={lang} quiet /></div>
     </li>
   );
 }

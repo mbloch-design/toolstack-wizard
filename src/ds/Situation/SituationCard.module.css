@@ -3,7 +3,7 @@
    Shared rows across a row of cards (subgrid, the grid is the sheet's `.cards`). */
 .situation {
   display: grid;
-  grid-row: span 5;
+  grid-row: span 4;
   grid-template-rows: subgrid;
   row-gap: 0;
   padding: var(--tt-space-6) 0 0;
@@ -39,7 +39,7 @@
 /* The headline: what it brings, the box's largest words (21). */
 .situationHeadline {
   composes: titleM from "../atoms.module.css";
-  padding-bottom: var(--tt-space-8);
+  padding-bottom: var(--tt-space-4);
   text-wrap: balance;
 }
 
@@ -48,21 +48,10 @@
   font-weight: var(--tt-w-em);
 }
 
-/* The request at the foot, the box's object: a white bubble, its lower corner pinched like a sent message. */
-.situationMessage {
-  composes: text from "../atoms.module.css";
-  align-self: end;
-  padding: var(--tt-space-4);
-  border-radius: var(--tt-r-card);
-  border-end-end-radius: var(--tt-space-1);
-  background: var(--tt-bg);
-}
-
-/* The copy button in the corner, as Apple's chevron. */
-.situationAction {
-  display: flex;
-  justify-content: flex-start;
-  padding-top: var(--tt-space-4);
+/* The request at the foot: the system's request bubble, on the title's left edge, 16 under the title, its quiet copy under it. */
+.situationRequest {
+  align-self: start;
+  min-width: 0;
 }
 
 .srOnly {
