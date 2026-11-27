@@ -2048,9 +2048,8 @@
   flex-wrap: wrap;
   gap: var(--tt-space-4) var(--tt-space-8);
   align-items: center;
-  padding: var(--tt-space-8);
-  border-radius: var(--tt-r-tile);
-  background: var(--tt-tile);
+  padding-block: var(--tt-space-8);
+  border-block: var(--tt-hairline-w) solid var(--tt-line);
 }
 
 .bigGrade {
@@ -2262,17 +2261,15 @@
   gap: var(--tt-space-3);
   padding: var(--tt-space-5);
   border-radius: var(--tt-r-tile);
-  background: var(--tt-bg);
-  box-shadow: var(--tt-hairline);
+  background: var(--tt-tile);
   min-width: 0;
   position: relative;
   cursor: pointer;
-  transition: box-shadow 400ms var(--tt-spring-card);
 }
 
 /* The whole card is the link: the name's link is stretched over it; the bookmark sits above, with its own click. */
 .agentCard:hover {
-  box-shadow: var(--tt-row-lift);
+  background: var(--tt-tile-2);
 }
 
 .agentCard:has(.agentCardTitle:focus-visible) {

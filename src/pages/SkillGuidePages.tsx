@@ -8,7 +8,7 @@ import NotFound from "@/pages/NotFound";
 import { AgentCards, SkillKitView, SkillNeedView, SkillVendorView, SkillsEntryView, SkillsHubView, SkillsListView, type HubCategory, type ListCategory, type ListSkill, type GuideKit, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
 import { applyAgentsSeo, cleanupSeo } from "@/lib/seo";
 import { AGENTS_JSONLD_ID, AGENT_SHEET_JSONLD_ID, agentsIndexSeo, agentsTrail, skillGuideSeo, skillStartSeo, type AgentsSeo } from "@/lib/agentsSeo";
-import { cardLine, say, type Lang, type McpCard, type SkillCard, type SkillSheet } from "@/lib/agents";
+import { cardLine, say, shownSkills, type Lang, type McpCard, type SkillCard, type SkillSheet } from "@/lib/agents";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import kitsData from "@/data/agents/kits.json";
@@ -57,8 +57,7 @@ export const SkillsHubPage = () => {
   // The home counts only the skills shown by default (nothing to code or install, and analysed): the others live in the list, behind a filter.
   const categories: HubCategory[] = CATEGORIES.map((cat) => ({ id: cat.id, title: cat.title, lead: cat.lead, count: INDEX.filter((skill) => skill.listed !== false && inCategory(cat, skill)).length })).filter((cat) => cat.count > 0);
   // « Recommandés pour commencer »: the analysed skills for everyone, the documents first, at most six.
-  const ORDER = ["docx", "pptx", "xlsx", "pdf"];
-  const recommended = INDEX.filter((skill) => skill.everyone && skill.listed !== false).sort((a, b) => (ORDER.indexOf(a.slug) + 1 || 99) - (ORDER.indexOf(b.slug) + 1 || 99)).slice(0, 6);
+  const recommended = shownSkills(INDEX).slice(0, 6);
   return (
     <Page>
       <Breadcrumb includeSchema={false} items={trail(agentsTrail(lang, "skills"))} />

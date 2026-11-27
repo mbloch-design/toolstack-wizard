@@ -617,8 +617,7 @@ export function AgentsTrust({ lang, link, checkedOn }: { lang: Lang; link: Guide
     <div className={styles.solidBand}>
       <span className={styles.bigGrade} aria-hidden="true"><ShieldCheck /></span>
       <div className={styles.solidText}>
-        <p className={styles.step3Title}>{t("Chaque serveur et chaque skill est lu avant d'être recommandé.", "Every server and every skill is read before it is recommended.")}</p>
-        <p className={styles.reading}>{t("Nous ne recommandons pas : un skill dont la licence interdit de le partager, un serveur sans éditeur officiel.", "We do not recommend: a skill whose licence forbids sharing it, a server without an official vendor.")}</p>
+        <p className={styles.step3Title}>{t("Les serveurs et skills recommandés sont analysés : ce qu'ils lancent, ce qu'ils touchent, leur licence.", "Recommended servers and skills are analysed: what they run, what they touch, their licence.")}</p>
         <p className={styles.meta}>{t(`Vérifié le ${date}. `, `Checked on ${date}. `)}{link("/skills/docx#analyse", linkClass(), <>{t("Notre méthode d'analyse", "Our analysis method")}<LinkArrow shown /></>)}</p>
       </div>
     </div>

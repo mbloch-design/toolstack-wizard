@@ -383,8 +383,8 @@ export function safetyLevel(analysis?: Pick<NonNullable<SkillSheet["analysis"]>,
 }
 export const SAFETY_WORDS: Record<SafetyLevel, { label: Pair; sentence: Pair }> = {
   safe: { label: { fr: "Sûr", en: "Safe" }, sentence: { fr: "Sûr : il ne lance aucun script et n'appelle pas internet.", en: "Safe: it runs no script and makes no internet call." } },
-  review: { label: { fr: "À relire", en: "Review" }, sentence: { fr: "À relire : il lance des scripts sur ton ordinateur pour fabriquer le fichier. C'est normal : relis le résultat.", en: "Review: it runs scripts on your computer to build the file. That is normal: reread the result." } },
-  careful: { label: { fr: "Prudence", en: "Careful" }, sentence: { fr: "Prudence : il appelle internet. Vérifie avant de l'utiliser.", en: "Careful: it calls the internet. Check before using it." } },
+  review: { label: { fr: "À relire", en: "Review output" }, sentence: { fr: "À relire : il lance des scripts sur ton ordinateur pour fabriquer le fichier. C'est normal : relis le résultat.", en: "Review output: it runs scripts on your computer to build the file. That is normal: reread the result." } },
+  careful: { label: { fr: "Prudence", en: "Caution" }, sentence: { fr: "Prudence : il appelle internet. Vérifie avant de l'utiliser.", en: "Caution: it calls the internet. Check before using it." } },
 };
 
 
@@ -400,4 +400,13 @@ export function formatCount(n: number, lang: Lang) {
 }
 export function formatBytes(bytes: number, lang: Lang) {
   return `${Math.max(1, Math.round(bytes / 1024))}${THIN}${lang === "en" ? "KB" : "Ko"}`;
+}
+
+/** The order of the skills shown first (the documents), then the others. */
+const FIRST_SKILLS = ["docx", "pptx", "xlsx", "pdf"];
+
+/** The skills shown by default, on the hub and on /agents: for everyone and analysed (a safety level). The one place that decides it; the guard in src/lib/shownSkills.test.ts reads it. */
+export function shownSkills<T extends { slug: string; everyone?: boolean; listed?: boolean }>(index: T[]): T[] {
+  return index.filter((skill) => skill.everyone && skill.listed !== false)
+    .sort((a, b) => (FIRST_SKILLS.indexOf(a.slug) + 1 || 99) - (FIRST_SKILLS.indexOf(b.slug) + 1 || 99));
 }

@@ -24,7 +24,7 @@ import { applyAgentsSeo, cleanupSeo } from "@/lib/seo";
 import { AGENTS_JSONLD_ID, agentsIndexSeo, agentsTrail } from "@/lib/agentsSeo";
 import { agentsCompare, agentsIntros } from "@/lib/agentsFaq";
 import type { HubAssistant } from "@/lib/agentReport";
-import { cardLine, say, serverName, skillTitle, type Lang, type McpCard, type SkillCard, type SkillSheet } from "@/lib/agents";
+import { cardLine, say, shownSkills, serverName, skillTitle, type Lang, type McpCard, type SkillCard, type SkillSheet } from "@/lib/agents";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import mcpIndex from "@/data/agents/mcp_index.json";
@@ -41,7 +41,8 @@ import { skillIcon, skillPalette, cardLineOf, refinedSkillCard } from "@/pages/a
 const MCP_FIRST = ["notion-mcp", "google-drive-mcp", "stripe-mcp", "slack-mcp", "canva-mcp", "hubspot-mcp", "google-analytics-mcp", "airtable-mcp", "calendly-mcp", "figma-mcp"];
 const rank = (slug: string) => { const i = MCP_FIRST.indexOf(slug); return i === -1 ? MCP_FIRST.length : i; };
 const SERVERS = [...(mcpIndex as unknown as McpCard[])].sort((a, b) => rank(a.slug) - rank(b.slug));
-const SKILLS = skillsIndex as unknown as SkillCard[];
+// Only the skills for everyone that we analysed (the same rule as the hub), in the hub's order.
+const SKILLS = shownSkills(skillsIndex as unknown as SkillCard[]);
 type Task = { id: string; title: { fr: string; en: string }; skills: string[]; legacy: string[]; mcp: string[] };
 const TASKS = (guides.categories as unknown as Task[]);
 const ASSISTANT_LABELS: Record<HubAssistant, [string, string]> = { claude: ["Claude", "Claude"], chatgpt: ["ChatGPT", "ChatGPT"], gemini: ["Gemini", "Gemini"], copilot: ["Copilot", "Copilot"], other: ["Autre", "Other"] };
@@ -125,9 +126,8 @@ const AgentsHomePage = () => {
     ] } };
   };
   const refinedSkill = (skill: SkillCard): AgentCardData => refinedSkillCard(skill, lang);
-  // On the home page eight skills: the ones with a full sheet, then those a non-developer can use.
-  const HOME_SKILLS = ["docx", "pptx", "xlsx", "notion-skills", "stripe-best-practices", "webflow-safe-publish"];
-  const homeSkills = HOME_SKILLS.map((slug) => SKILLS.find((skill) => skill.slug === slug)).filter((skill): skill is SkillCard => !!skill);
+  // On the home page six skills: the hub's recommended ones.
+  const homeSkills = SKILLS.slice(0, 6);
   const word0 = SKILLS.find((skill) => skill.slug === "docx");
   const wordTool = word0 && toolOf(word0.host_tool);
   const featuredSkill = word0 && wordTool ? <ToolMediaCard key="docx" priority noAdd noReveal lang={lang} tool={{ ...wordTool, name: skillTitle(word0, lang) }} dataTool={word0.host_tool} category="Skill"
@@ -189,7 +189,7 @@ const AgentsHomePage = () => {
         {(all || filter === "skills") && (
           <CatalogSection id="agents-skills-title" title="Skills" count={SKILLS.length} action={all ? seeAll("skills") : undefined}
             lead={intros.skills}>
-            <AgentCards lang={lang} cards={(all ? homeSkills : [...SKILLS].sort((a, b) => Number(!!b.recommended) - Number(!!a.recommended))).map(refinedSkill)} link={link} variant="refined" />
+            <AgentCards lang={lang} cards={(all ? homeSkills : SKILLS).map(refinedSkill)} link={link} variant="refined" />
             {all && <AgentMore><Link {...buttonAttrs("secondary")} to={`${prefix}/skills/all`}>{t("Voir plus de skills →", "See more skills →")}</Link>{link("/skills/start", linkClass(), <>{t("Ton premier skill en 2 minutes", "Your first skill in 2 minutes")}<LinkArrow shown /></>)}</AgentMore>}
           </CatalogSection>
         )}
