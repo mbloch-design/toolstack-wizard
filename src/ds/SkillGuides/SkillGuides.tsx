@@ -311,19 +311,23 @@ const skillCount = (n: number) => `${n} skill${n === 1 ? "" : "s"}`;
  * band, a foot line. Blocks sit 96 apart; a section title is 21 with its link at the right, 24 above its content.
  */
 
-export function SkillsHubView({ lang, categories, link, onSearch, command, shareHref }: {
+export function SkillsHubView({ lang, categories, link, onSearch, command, shareHref, recommended }: {
   lang: Lang; categories: HubCategory[]; link: GuideLink; onSearch: (query: string) => void;
   command: string; shareHref: string;
+  /** The recommended skills as the section's own cards (built by the page: the same card as /agents). */
+  recommended?: ReactNode;
 }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const [query, setQuery] = useState("");
   const [copied, setCopied] = useState(false);
+  const PALETTE = ["sky", "mint", "butter", "coral"] as const;
+  const CAT_ICON: Record<string, ReactNode> = { documents: <FileText />, finance: <Receipt />, "nocode-web": <Globe />, "design-tools": <Palette />, automation: <Workflow />, analytics: <BarChart3 />, organization: <ClipboardCheck /> };
   const arrow = (to: string, label: string) => link(to, linkClass(), <>{label}<LinkArrow shown /></>);
   // The way in, as on the directories' home: four equal cards, each one a page of ours.
   const start: { icon: ReactNode; title: string; text: string; to: string }[] = [
     { icon: <HelpCircle />, title: t("C'est quoi un skill ?", "What is a skill?"), text: t("Ce que c'est, et ce que ça change pour toi.", "What it is, and what it changes for you."), to: "/skills/start" },
     { icon: <GitCompare />, title: t("Skill ou serveur MCP ?", "Skill or MCP server?"), text: t("MCP : l'accès à un outil. Skill : une méthode.", "MCP: access to a tool. Skill: a method."), to: "/agents#agents-compare-title" },
-    { icon: <Rocket />, title: t("Par où commencer ?", "Where to start?"), text: t("Commence par un document : Word, Excel, PowerPoint.", "Start with a document: Word, Excel, PowerPoint."), to: "/skills/needs/documents" },
+    { icon: <Rocket />, title: t("Ton premier skill en 2 min", "Your first skill in 2 min"), text: t("Un document Word, pas à pas.", "A Word document, step by step."), to: "/skills/start" },
     { icon: <Briefcase />, title: t("Les skills de ton métier", "Skills for your trade"), text: t("Le premier skill à ajouter, graphiste ou consultant.", "The first skill to add, designer or consultant."), to: "/skills/kits/graphiste" },
   ];
   return (
@@ -342,35 +346,46 @@ export function SkillsHubView({ lang, categories, link, onSearch, command, share
               <span className={styles.hubLabel}>{t("Essaie :", "Try:")}</span>
               <ul className={styles.chips} aria-label={t("Essayer", "Try")}>{TRY.slice(0, 6).map((item) => <li key={item.q}>{link(`/skills/all?q=${encodeURIComponent(item.q)}`, styles.chipLink, lang === "en" ? item.en : item.fr)}</li>)}</ul>
             </div>
-            <div className={styles.hubInstall}>
-              <span className={styles.hubLabel}>{t("Dans un terminal, pour les développeurs", "From a terminal, for developers")}</span>
-              <span className={styles.hubInstallRow}>
-                <code className={styles.devCode} tabIndex={0}>$ {command}</code>
-                <IconButton tone="grey" size={32} icon={copied ? <Check /> : <Copy />} label={copied ? t("Copié", "Copied") : t("Copier la commande", "Copy the command")} onClick={() => { void navigator.clipboard?.writeText(command).then(() => { setCopied(true); window.setTimeout(() => setCopied(false), 2000); }); }} />
-              </span>
-            </div>
             <div className={styles.hubActions}>
               {link("/skills/all", buttonAttrs("primary").className, <>{t("Voir tous les skills", "Browse all skills")}<LinkArrow shown /></>, buttonAttrs("primary"))}
-              {link(shareHref, buttonAttrs("secondary").className, t("Proposer un skill", "Submit a skill"), buttonAttrs("secondary"))}
+            </div>
+            <div className={styles.hubInstall}>
+              <span className={styles.hubNote}>{t("Dans un terminal, pour les développeurs", "From a terminal, for developers")}</span>
+              <span className={styles.hubInstallRow}>
+                <code className={styles.devCode} tabIndex={0}><span data-mono aria-hidden="true">$ </span>{command}</code>
+                <IconButton tone="grey" size={32} icon={copied ? <Check /> : <Copy />} label={copied ? t("Copié", "Copied") : t("Copier la commande", "Copy the command")} onClick={() => { void navigator.clipboard?.writeText(command).then(() => { setCopied(true); window.setTimeout(() => setCopied(false), 2000); }).catch(() => undefined); }} />
+              </span>
             </div>
           </div>
         </Chapter>
 
+        {recommended && (
+          <Chapter chapter="recommended" width="wide">
+            <div className={styles.hubHeadRow}>
+              <h2 className={styles.hubTitle}>{t("Recommandés pour commencer", "Recommended to start")}</h2>
+              {arrow("/skills/all", t("Tout voir", "See all"))}
+            </div>
+            {recommended}
+          </Chapter>
+        )}
+
         <Chapter chapter="security" width="wide">
-          <p className={styles.hubTrust}>{t("Les skills recommandés sont analysés : ce qu'ils lancent, s'ils appellent internet, leur licence. ", "Recommended skills are analysed: what they run, whether they call the internet, their licence. ")}{link("/skills/docx#analyse", linkClass(), <>{t("Notre méthode d'analyse", "How we analyse")}<LinkArrow shown /></>)}</p>
+          <p className={styles.hubTrust}>
+            <ShieldCheck className={styles.hubTrustMark} size={20} strokeWidth={1.5} aria-hidden="true" />
+            <span>{t("Les skills recommandés sont analysés : ce qu'ils lancent, s'ils appellent internet, leur licence. ", "Recommended skills are analysed: what they run, whether they call the internet, their licence. ")}{link("/skills/docx#analyse", linkClass(), <>{t("Notre méthode d'analyse", "How we analyse")}<LinkArrow shown /></>)}</span>
+          </p>
         </Chapter>
 
         <Chapter chapter="how" width="wide">
-          <div className={styles.hubSection}>
+          <div className={styles.hubHeadRow}>
             <h2 className={styles.hubTitle}>{t("Nouveau avec les skills ?", "New to skills?")}</h2>
-            <p className={styles.hubSub}>{t("Tout pour bien démarrer.", "Everything you need to get started.")}</p>
           </div>
           <ul className={styles.hubCards}>
-            {start.map((card) => (
+            {start.map((card, index) => (
               <li key={card.to} className={styles.hubCard}>
-                <span className={styles.tilePastille} data-shape="tile" data-palette="sky" aria-hidden="true">{card.icon}</span>
+                <SkillMark icon={card.icon} palette={PALETTE[index % PALETTE.length]} />
                 <h3 className={styles.hubCardTitle}>{link(card.to, styles.hubCardLink, card.title)}</h3>
-                <p className={styles.reading}>{card.text}</p>
+                <p className={styles.hubCardText}>{card.text}</p>
               </li>
             ))}
           </ul>
@@ -378,15 +393,15 @@ export function SkillsHubView({ lang, categories, link, onSearch, command, share
 
         <Chapter chapter="categories" width="wide">
           <div className={styles.hubHeadRow}>
-            <div>
-              <h2 className={styles.hubTitle}>{t("Parcourir par catégorie", "Browse by category")}</h2>
-              <p className={styles.hubSubLeft}>{t("Trouve un skill pour une tâche précise.", "Find a skill for a specific task.")}</p>
-            </div>
+            <h2 className={styles.hubTitle}>{t("Parcourir par catégorie", "Browse by category")}</h2>
             {arrow("/skills/all", t("Tout voir", "See all"))}
           </div>
           <ul className={styles.hubCats}>
-            {categories.map((cat) => (
-              <li key={cat.id}>{link(`/skills/all?category=${cat.id}`, styles.hubCat, <>{say(lang, cat.title)}<span className={styles.hubCatCount} aria-label={skillCount(cat.count)}>{cat.count}</span></>)}</li>
+            {categories.map((cat, index) => (
+              <li key={cat.id}>{link(`/skills/all?category=${cat.id}`, styles.hubCat, <>
+                <SkillMark size={32} icon={CAT_ICON[cat.id] ?? <FileText />} palette={PALETTE[index % PALETTE.length]} />
+                <span className={styles.hubCatName}>{say(lang, cat.title)}<sup className={styles.hubCatCount} aria-label={skillCount(cat.count)}>{cat.count}</sup></span>
+              </>)}</li>
             ))}
           </ul>
         </Chapter>
@@ -396,12 +411,12 @@ export function SkillsHubView({ lang, categories, link, onSearch, command, share
             <div className={styles.hubEndCol}>
               <h2 className={styles.hubTitleSmall}>{t("Tu as un skill à partager ?", "Have a skill to share?")}</h2>
               <p className={styles.reading}>{t("Propose-le : chaque proposition est relue avant d'être publiée.", "Suggest it: every submission is read before it is published.")}</p>
-              <p>{link(shareHref, buttonAttrs("primary").className, t("Proposer un skill", "Submit a skill"), buttonAttrs("primary"))}</p>
+              <p className={styles.hubEndAction}>{link(shareHref, buttonAttrs("primary").className, t("Proposer un skill", "Submit a skill"), buttonAttrs("primary"))}</p>
             </div>
             <div className={styles.hubEndCol}>
               <h2 className={styles.hubTitleSmall}>{t("Une erreur sur une fiche ?", "A mistake on a sheet?")}</h2>
-              <p className={styles.reading}>{t("Dis-le-nous : on relit la fiche et on corrige, avec la date.", "Tell us: we reread the sheet and fix it, with the date.")}</p>
-              <p>{link(`/contact?subject=${encodeURIComponent(lang === "en" ? "A mistake on a skill sheet" : "Erreur sur une fiche skill")}`, buttonAttrs("secondary").className, t("Signaler une erreur", "Report a mistake"), buttonAttrs("secondary"))}</p>
+              <p className={styles.reading}>{t("Dis-le-nous : on vérifie et on corrige la fiche.", "Tell us: we check and fix the sheet.")}</p>
+              <p className={styles.hubEndAction}>{link(`/contact?subject=${encodeURIComponent(lang === "en" ? "A mistake on a skill sheet" : "Erreur sur une fiche skill")}`, buttonAttrs("secondary").className, t("Signaler une erreur", "Report a mistake"), buttonAttrs("secondary"))}</p>
             </div>
           </div>
         </Chapter>

@@ -1489,7 +1489,7 @@
   justify-items: center;
   max-width: 760px;
   margin: 0 auto;
-  padding-block: var(--tt-space-8);
+  padding-block: var(--tt-space-8) 0;
   text-align: center;
 }
 
@@ -1506,7 +1506,7 @@
 
 .hubSub {
   margin: 0;
-  max-width: 560px;
+  max-width: 34ch;
   color: var(--tt-ink);
   font: var(--tt-text-font);
   letter-spacing: var(--tt-text-tracking);
@@ -1563,6 +1563,13 @@
   cursor: pointer;
 }
 
+.hubNote {
+  color: var(--tt-meta);
+  font: var(--tt-note-font);
+  font-size: var(--tt-count-small);
+  letter-spacing: var(--tt-note-tracking);
+}
+
 .hubLabel {
   color: var(--tt-ink);
   font: var(--tt-note-font);
@@ -1572,8 +1579,8 @@
 .hubTry {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--tt-space-2) var(--tt-space-3);
-  align-items: center;
+  gap: var(--tt-space-2);
+  align-items: baseline;
   justify-content: center;
 }
 
@@ -1581,6 +1588,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: var(--tt-space-2);
+  margin-top: var(--tt-space-6);
   justify-items: center;
   max-width: 100%;
   min-width: 0;
@@ -1594,9 +1602,7 @@
   min-width: 0;
   width: 100%;
   max-width: 520px;
-  padding: var(--tt-space-1) var(--tt-space-2) var(--tt-space-1) var(--tt-space-4);
-  border-radius: var(--tt-r-tile);
-  background: var(--tt-tile);
+  padding: var(--tt-space-1) var(--tt-space-2) var(--tt-space-1) 0;
 }
 
 .hubActions {
@@ -1633,14 +1639,19 @@
 }
 
 .hubTrust {
-  max-width: 760px;
-  margin: 0 auto;
-  padding-block: var(--tt-space-4);
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: center;
+  margin: 0;
+  padding-block: var(--tt-space-5);
+  border-block: var(--tt-hairline-w) solid var(--tt-line);
   color: var(--tt-ink);
   font: var(--tt-text-font);
   letter-spacing: var(--tt-text-tracking);
-  text-align: center;
-  text-wrap: balance;
+}
+
+.hubTrustMark {
+  flex: none;
 }
 
 .hubCards {
@@ -1659,14 +1670,12 @@
   align-content: start;
   padding: var(--tt-space-5);
   border-radius: var(--tt-r-tile);
-  background: var(--tt-bg);
-  box-shadow: var(--tt-hairline);
+  background: var(--tt-tile);
   cursor: pointer;
-  transition: box-shadow 400ms var(--tt-spring-card);
 }
 
 .hubCard:hover {
-  box-shadow: var(--tt-row-lift);
+  background: var(--tt-tile-2);
 }
 
 .hubCard:has(.hubCardLink:focus-visible) {
@@ -1674,7 +1683,7 @@
   outline-offset: var(--tt-focus-offset);
 }
 
-.hubCard p {
+.hubCardText {
   margin: 0;
   color: var(--tt-ink);
   font: var(--tt-note-font);
@@ -1714,14 +1723,14 @@
   display: flex;
   flex-wrap: wrap;
   gap: var(--tt-space-3) var(--tt-space-6);
-  align-items: flex-end;
+  align-items: baseline;
   justify-content: space-between;
   margin-bottom: var(--tt-space-6);
 }
 
 .hubCats {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
   gap: var(--tt-space-3);
   margin: 0;
   padding: 0;
@@ -1730,21 +1739,19 @@
 
 .hubCat {
   display: flex;
-  gap: var(--tt-space-2);
+  gap: var(--tt-space-3);
   align-items: center;
-  justify-content: center;
-  min-height: 56px;
+  min-height: var(--tt-tap);
   padding: var(--tt-space-3) var(--tt-space-4);
   border-radius: var(--tt-r-tile);
-  box-shadow: var(--tt-hairline);
+  background: var(--tt-tile);
   color: var(--tt-ink);
   font: var(--tt-action-link-font);
-  text-align: center;
   text-decoration: none;
 }
 
 .hubCat:hover {
-  box-shadow: var(--tt-row-lift);
+  background: var(--tt-tile-2);
 }
 
 .hubCat:focus-visible {
@@ -1752,7 +1759,16 @@
   outline-offset: var(--tt-focus-offset);
 }
 
+.hubCatName {
+  min-width: 0;
+}
+
 .hubCatCount {
+  display: inline-block;
+  margin-left: var(--tt-space-1);
+  line-height: var(--tt-lh-tight);
+  transform: translateY(-0.4em);
+  vertical-align: baseline;
   color: var(--tt-brand);
   font-size: var(--tt-count-small);
 }
@@ -1767,6 +1783,7 @@
 
 .hubEndCol {
   display: grid;
+  grid-template-rows: auto 1fr auto;
   gap: var(--tt-space-3);
   align-content: start;
 }
@@ -1775,28 +1792,18 @@
   margin: 0;
 }
 
+.hubEndAction {
+  align-self: end;
+}
+
 @media (width >= 768px) {
   .hubCards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .hubCats {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
   .hubEnd {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--tt-space-10);
-  }
-}
-
-@media (width >= 1100px) {
-  .hubCards {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  .hubCats {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 }
 

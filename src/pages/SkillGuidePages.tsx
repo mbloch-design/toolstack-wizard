@@ -5,10 +5,10 @@ import { useLang } from "@/hooks/useLang";
 import Breadcrumb from "@/components/Breadcrumb";
 import Page from "@/ds/Page/Page";
 import NotFound from "@/pages/NotFound";
-import { SkillKitView, SkillNeedView, SkillVendorView, SkillsEntryView, SkillsHubView, SkillsListView, type HubCategory, type ListCategory, type ListSkill, type GuideKit, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
+import { AgentCards, SkillKitView, SkillNeedView, SkillVendorView, SkillsEntryView, SkillsHubView, SkillsListView, type HubCategory, type ListCategory, type ListSkill, type GuideKit, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
 import { applyAgentsSeo, cleanupSeo } from "@/lib/seo";
 import { AGENTS_JSONLD_ID, AGENT_SHEET_JSONLD_ID, agentsIndexSeo, agentsTrail, skillGuideSeo, skillStartSeo, type AgentsSeo } from "@/lib/agentsSeo";
-import { cardLine, say, type Lang, type McpCard, type SkillSheet } from "@/lib/agents";
+import { cardLine, say, type Lang, type McpCard, type SkillCard, type SkillSheet } from "@/lib/agents";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import kitsData from "@/data/agents/kits.json";
@@ -17,6 +17,7 @@ import mcpIndex from "@/data/agents/mcp_index.json";
 import { useToolSummaries } from "@/hooks/useSupabaseData";
 import ToolMediaCard from "@/components/tool/ToolMediaCard";
 import { MediaCards } from "@/ds/MediaCard/MediaCard";
+import { refinedSkillCard } from "@/pages/agentCardParts";
 
 /*
  * The skills section's guides (R4, 26/11/2026): the entry page « Les skills, en clair » (/skills), a need
@@ -55,12 +56,16 @@ export const SkillsHubPage = () => {
   const inCategory = (cat: ListCategory, skill: ListSkill) => cat.skills.includes(skill.slug) || (skill.category !== null && cat.legacy.includes(skill.category));
   // The home counts only the skills shown by default (nothing to code or install, and analysed): the others live in the list, behind a filter.
   const categories: HubCategory[] = CATEGORIES.map((cat) => ({ id: cat.id, title: cat.title, lead: cat.lead, count: INDEX.filter((skill) => skill.listed !== false && inCategory(cat, skill)).length })).filter((cat) => cat.count > 0);
+  // « Recommandés pour commencer »: the analysed skills for everyone, the documents first, at most six.
+  const ORDER = ["docx", "pptx", "xlsx", "pdf"];
+  const recommended = INDEX.filter((skill) => skill.everyone && skill.listed !== false).sort((a, b) => (ORDER.indexOf(a.slug) + 1 || 99) - (ORDER.indexOf(b.slug) + 1 || 99)).slice(0, 6);
   return (
     <Page>
       <Breadcrumb includeSchema={false} items={trail(agentsTrail(lang, "skills"))} />
       <SkillsHubView lang={lang}
         categories={categories} link={link} onSearch={(q) => navigate(`${prefix}/skills/all${q ? `?q=${encodeURIComponent(q)}` : ""}`)}
-        command="npx skills add anthropics/skills --skill docx -a claude-code" shareHref={`/contact?subject=${encodeURIComponent("Proposer un skill")}`} />
+        command="npx skills add anthropics/skills --skill docx -a claude-code" shareHref={`/contact?subject=${encodeURIComponent("Proposer un skill")}`}
+        recommended={recommended.length ? <AgentCards lang={lang} variant="refined" link={link} cards={recommended.map((skill) => refinedSkillCard(skill as unknown as SkillCard, lang))} /> : undefined} />
     </Page>
   );
 };
