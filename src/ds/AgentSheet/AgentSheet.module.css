@@ -1172,13 +1172,6 @@
   letter-spacing: var(--tt-note-tracking);
 }
 
-/* On a phone the line wraps: a dot would be left at the end of a line. */
-@media (width <= 639px) {
-  .metaDot {
-    display: none;
-  }
-}
-
 .heroPublisher {
   display: inline-flex;
   gap: var(--tt-space-1);
@@ -1226,6 +1219,7 @@
 .blockTitle {
   color: var(--tt-ink);
   font: var(--tt-field-label-font);
+  font-weight: var(--tt-w-caps);
 }
 
 .forGrid {
@@ -1256,6 +1250,7 @@
   align-items: center;
   color: var(--tt-ink);
   font: var(--tt-field-label-font);
+  font-weight: var(--tt-w-caps);
 }
 
 .forCard[data-kind="yes"] .forTitle svg {
@@ -2553,4 +2548,10 @@
 /* The situations on the directory-style sheets: two columns as soon as 240 fit. */
 .sheet[data-layout="directory"] .cards {
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+}
+
+.accessPill {
+  display: inline-flex;
+  gap: var(--tt-space-2);
+  align-items: center;
 }

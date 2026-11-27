@@ -70,8 +70,10 @@ export const CardsRefined: Story = {
     ];
     return <div style={{ maxWidth: 640 }}><AgentCards lang={lang} cards={cards} link={link} variant="refined" /></div>;
   },
-  play: async ({ canvasElement }) => {
+  play: async ({ canvasElement, globals }) => {
     await expect(canvasElement.querySelectorAll("li[data-refined]")).toHaveLength(2);
+    // French typography: no plain space before « : » or inside the guillemets in what the cards say.
+    if (globals.lang !== "en") for (const line of canvasElement.querySelectorAll("p[class*=agentCardLine]")) await expect(line.textContent).not.toMatch(/ [:;?!»]|« /);
   },
 };
 

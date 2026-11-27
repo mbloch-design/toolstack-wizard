@@ -320,7 +320,7 @@ export const SkillComplete: Story = {
     // A skill for everyone opens on Claude.ai and Desktop (a switch, nothing to copy); the SKILL.md and the ZIP are in the Claude Code tab.
     await expect(canvas.getAllByRole("tab")[0].getAttribute("aria-selected")).toBe("true");
     // One level of tabs; the command of the Claude Code tab, a quiet choice of scope under it that changes the command.
-    await userEvent.click(canvas.getByRole("tab", { name: /Claude Code/ }));
+    await userEvent.click(canvas.getByRole("tab", { name: fr ? /Outil de code/ : /Coding tool/ }));
     const before = canvasElement.querySelector("code")?.textContent;
     await userEvent.click(canvas.getByRole("button", { name: fr ? /Installer pour tous tes projets/ : /Install for all your projects/ }));
     await expect(canvasElement.querySelector("code")?.textContent).not.toBe(before);

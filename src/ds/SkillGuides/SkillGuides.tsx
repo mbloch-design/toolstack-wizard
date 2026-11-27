@@ -542,6 +542,8 @@ export type AgentCardData = {
  */
 export function AgentCards({ lang, cards, link, variant }: { lang: Lang; cards: AgentCardData[]; link: GuideLink; variant?: "refined" }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  // French typography on what the cards say (a colon or a guillemet never starts a line).
+  const fx = (text: string) => (lang === "en" ? text : typo(text));
   return (
     <ul className={styles.agentCards}>
       {cards.map((card) => card.refined && variant === "refined" ? (
@@ -555,7 +557,7 @@ export function AgentCards({ lang, cards, link, variant }: { lang: Lang; cards: 
             </span>
             {card.action && <span className={styles.agentCardAction}>{card.action}</span>}
           </div>
-          <p className={styles.agentCardLine}>{card.text}</p>
+          <p className={styles.agentCardLine}>{fx(card.text)}</p>
           <ul className={styles.agentCardMeta} aria-label={t("En bref", "At a glance")}>
             {card.refined.facts.map((fact) => <li key={fact.label} className={styles.agentCardMetaItem}>{fact.dot ? <span className={styles.accessDot} data-level={fact.dot} aria-hidden="true" /> : fact.icon}<span>{fact.label}</span></li>)}
             {card.refined.marks && card.refined.marks.length > 0 && <li className={styles.agentCardMetaItem}><span className={styles.markRow}>{card.refined.marks.map((client) => <ClientMark key={client} client={client} size={14} />)}</span></li>}
@@ -571,7 +573,7 @@ export function AgentCards({ lang, cards, link, variant }: { lang: Lang; cards: 
             </span>
             {card.action && <span className={styles.agentCardAction}>{card.action}</span>}
           </div>
-          <p className={styles.agentCardText}>{card.text}</p>
+          <p className={styles.agentCardText}>{fx(card.text)}</p>
           <ul className={styles.agentCardFoot} aria-label={t("En bref", "At a glance")}>
             {card.foot.slice(0, 1).map((fact) => <li key={fact.label} className={styles.agentCardFact}>{fact.icon}<span>{fact.label}</span></li>)}
             {card.safety && <li className={styles.agentCardGrade}><SafetyBadge lang={lang} level={card.safety} /></li>}

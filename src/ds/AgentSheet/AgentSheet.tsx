@@ -99,7 +99,7 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
                 {sheet.note && <p className={styles.reading}>{say(lang, sheet.note)}</p>}
                 <p className={styles.heroMeta}>
                   <span className={styles.heroPublisher}>{sheet.publisher}<BadgeCheck size={14} strokeWidth={1.5} role="img" aria-label={t("Éditeur officiel", "Official publisher")} /></span>
-                  {accessWord && <><span className={styles.metaDot} aria-hidden="true">·</span><span>{accessWord}</span></>}
+                  {accessWord && <><span className={styles.metaDot} aria-hidden="true">·</span><span className={styles.accessPill}><span className={styles.accessDot} data-level={sheet.access === "read" ? "read" : "write"} aria-hidden="true" />{accessWord}</span></>}
                   <span className={styles.metaDot} aria-hidden="true">·</span>
                   <span>{t(`vérifié le ${shortDate(sheet.verified_on, lang)}`, `checked on ${shortDate(sheet.verified_on, lang)}`)}</span>
                 </p>
@@ -717,8 +717,8 @@ function SkillInstallSection({ skill, lang }: { skill: SkillSheet; lang: Lang })
   const mode = guide.code[scope];
   const prompt = guide.code.prompt;
   const done = t("Copié", "Copied");
-  const web = { value: "web" as const, label: t("Dans Claude (web, appli, Desktop)", "In Claude (web, app, Desktop)") };
-  const code = { value: "code" as const, label: t("Dans Claude Code", "In Claude Code") };
+  const web = { value: "web" as const, label: t("Claude (web, appli, Desktop)", "Claude (web, app, Desktop)"), short: "Claude" };
+  const code = { value: "code" as const, label: t("Outil de code", "Coding tool"), short: "Code" };
   const SCOPES: { id: "project" | "global" | "once"; label: string }[] = [
     { id: "project", label: t("Installer pour ce projet", "Install for this project") },
     { id: "global", label: t("Installer pour tous tes projets (Global)", "Install for all your projects (Global)") },
@@ -1028,7 +1028,7 @@ export function SkillBrief({ advice, lang }: { advice: Pick<NonNullable<SkillShe
   );
 }
 
-const WORKS_SHORT = { claude_web: "Claude", chatgpt: "ChatGPT", code_tool: "Claude Code" } as const;
+const WORKS_SHORT = { claude_web: "Claude", chatgpt: "ChatGPT", code_tool: "Outil de code" } as const;
 const WORKS_MARK: Record<"claude_web" | "chatgpt" | "code_tool", ClientId> = { claude_web: "claude", chatgpt: "chatgpt", code_tool: "claude-code" };
 const WORKS_WITH = { claude_web: ["Claude (web et appli)", "Claude (web and app)"], chatgpt: ["ChatGPT", "ChatGPT"], code_tool: ["Outil de code", "Coding tool"] } as const;
 
