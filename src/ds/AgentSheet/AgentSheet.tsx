@@ -82,6 +82,7 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
   ];
   const verbs = (["read", "write", "delete"] as const).filter(has).map((kind) => ({ read: t("lire", "read"), write: t("modifier", "change"), delete: t("supprimer", "delete") })[kind]);
   const joined = verbs.length > 1 ? `${verbs.slice(0, -1).join(", ")} ${t("et", "and")} ${verbs[verbs.length - 1]}` : verbs[0];
+  const checked = useUpdated(sheet.verified_on, lang, "checked");
   const powers = !verbs.length ? t("Il n'agit pas sur tes données.", "It does not act on your data.")
     : has("write") || has("delete") ? t(`Il peut ${joined} tes données. Commence en lecture seule si possible.`, `It can ${joined} your data. Start read-only if you can.`)
     : t("Il peut lire tes données, sans rien y modifier.", "It can read your data without changing anything.");
@@ -91,7 +92,7 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
       <div className={styles.cols}>
         <div className={styles.colHead}>
           <Chapters compact>
-            {/* 1. The head, one left edge: the tile, the name and its promise, one meta line, the assistants. */}
+            {/* 1. The head: what it is in one line, then the meta line. */}
             <Chapter chapter="head" as="header">
               <div className={styles.skillHero}>
                 {logo && <span className={styles.heroTile} aria-hidden="true">{logo}</span>}
@@ -109,21 +110,13 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
                   <span className={styles.metaDot} aria-hidden="true">·</span>
                   <span>{t(`vérifié le ${shortDate(sheet.verified_on, lang)}`, `checked on ${shortDate(sheet.verified_on, lang)}`)}</span>
                 </p>
-                {clients.length > 0 && (
-                  <div className={styles.heroWorks}>
-                    <span className={styles.cueLabel}>{t("Fonctionne avec", "Works with")}</span>
-                    <ul className={styles.worksMarks}>
-                      {everyday.map((client) => <li key={client} className={styles.workItem}><ClientMark client={client} size={16} /><span>{clientLabel(client, lang)}</span></li>)}
-                      {hasCode && <li className={styles.workItem}><Code2 size={16} strokeWidth={1.5} aria-hidden="true" /><span>{t("Outil de code", "Coding tool")}</span></li>}
-                    </ul>
-                  </div>
-                )}
               </div>
             </Chapter>
 
-            {/* 2. Plug it in, for the place you use AI (one level of tabs). */}
+            {/* 2. Plug it in, right after the head: one level of tabs, then the copy for the assistant. */}
             <Chapter id={plugId} chapter="plug" title={t(`Brancher ${toolName}`, `Plug in ${toolName}`)}>
               <PlugChapter sheet={sheet} lang={lang} toolName={toolName} />
+              <div className={styles.plugCopy}><CopyMenu sheet={sheet} lang={lang} toolName={toolName} pageUrl={pageUrl} /></div>
               {(sheet.troubleshoot || sheet.plan_words?.advanced) && <Disclosure label={t("Si ça ne marche pas", "If it does not work")}>
                 <ul className={styles.sentences}>
                   {sheet.plan_words?.advanced && <li className={styles.reading}>{t("Selon ton forfait. ", "Depending on your plan. ")}{raise(say(lang, sheet.plan_words.advanced).replace(/^(En plus, |On top, )/, ""))}</li>}
@@ -131,65 +124,10 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
                 </ul>
               </Disclosure>}
             </Chapter>
-            {advice && (
-              <Chapter chapter="verdict">
-                <div className={styles.verdictBlock}>
-                  <h2 className={styles.blockTitle}>{t("L'avis d'un free", "A freelancer's view")}</h2>
-                  <p className={`${styles.reading} ${styles.verdictQuote}`} data-verdict="">{raise(say(lang, advice.verdict))}</p>
-                </div>
-              </Chapter>
-            )}
-          </Chapters>
-        </div>
 
-        <aside className={styles.colAside} aria-label={t("Chiffres et actions", "Facts and actions")}>
-          <section className={styles.asideCard} aria-label={t("L'essentiel", "The essentials")}>
-            <h2 className={styles.asideTitle}>{t("L'essentiel", "The essentials")}</h2>
-            <div className={styles.essential}>
-              <h3 className={styles.asideSubtitle}>{t("Peut-il toucher à mes données ?", "Can it touch my data?")}</h3>
-              {accessWord && <p><span className={styles.accessPill}><span className={styles.accessDot} data-level={sheet.access === "read" ? "read" : "write"} aria-hidden="true" />{accessWord}</span></p>}
-              <p className={styles.factNote}>{powers}</p>
-            </div>
-            <div className={styles.essential}>
-              <h3 className={styles.asideSubtitle}>{t("Est-ce fiable ?", "Is it reliable?")}</h3>
-              <p className={`${styles.factNote} ${styles.officialLine}`}><BadgeCheck size={14} strokeWidth={1.5} role="img" aria-label={t("Éditeur officiel", "Official publisher")} />{t(`Officiel, publié par ${sheet.publisher}`, `Official, published by ${sheet.publisher}`)}</p>
-            </div>
-            {planLine && (
-              <div className={styles.essential}>
-                <h3 className={styles.asideSubtitle}>{t("Combien ça coûte ?", "What does it cost?")}</h3>
-                <p className={styles.factNote}>{planLine}</p>
-              </div>
-            )}
-            <Fold label={t("Détails techniques", "Technical details")} group>
-              <div className={styles.techDetails}>
-                <dl className={styles.factList}>
-                  {rows.map((row) => (
-                    <div key={row.id} className={styles.factLine}>
-                      <dt className={styles.factLabel}>{row.label}</dt>
-                      <dd className={styles.factValue}>{row.value}</dd>
-                    </div>
-                  ))}
-                  {clients.length > 0 && <div className={styles.factLine}><dt className={styles.factLabel}>{t("Assistants", "Assistants")}</dt><dd className={styles.factValue}>{[...everyday.map((client) => clientLabel(client, lang)), ...(hasCode ? [t("outils de code", "coding tools")] : [])].join(", ")}</dd></div>}
-                </dl>
-                {(sheet.tools ?? []).length > 0 && (
-                  <ul className={styles.techIds} aria-label={t("Actions et identifiants", "Actions and identifiers")}>
-                    {(sheet.tools ?? []).map((tool) => <li key={tool.name} className={styles.techId}><span>{say(lang, tool)}</span><CopyText value={tool.name} lang={lang} /></li>)}
-                  </ul>
-                )}
-              </div>
-            </Fold>
-          </section>
-          <section className={styles.asideCard} aria-label={t("Copier pour ton assistant", "Copy for your assistant")}>
-            <CopyMenu sheet={sheet} lang={lang} toolName={toolName} pageUrl={pageUrl} />
-          </section>
-        </aside>
-
-        <div className={styles.colMain}>
-          <Chapters compact>
-            {/* What you could ask: reading first, the one that writes last with what to check. */}
+            {/* 3. What it changes for you: the situations and what to write. */}
             {advice && (
-              <Chapter chapter="ask" width="wide" title={t("Ce que ça change pour toi", "What changes for you")}
-                lead={t("Des situations de tous les jours, et ce qu'il suffit d'écrire à ton assistant.", "Everyday situations, and what to write to your assistant.")}>
+              <Chapter chapter="ask" title={t("Ce que ça change pour toi", "What changes for you")} lead={t("Des situations de tous les jours, et la demande à copier.", "Everyday situations, and the request to copy.")}>
                 <ol className={styles.cards}>
                   {advice.situations.map((situation) => (
                     <SituationCard key={situation.ask.fr} situation={situation} lang={lang} />
@@ -198,7 +136,7 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
               </Chapter>
             )}
             {!advice && asks.length > 0 && (
-              <Chapter chapter="ask" width="wide" title={t("Ce que tu pourras lui demander", "What you could ask it")}
+              <Chapter chapter="ask" title={t("Ce que tu pourras lui demander", "What you could ask it")}
                 lead={t("Commence par des demandes qui ne font que lire ; passe à l'écriture une fois en confiance.", "Start with requests that only read; move on to writing once you trust it.")}>
                 <ol className={styles.cards}>
                   {asks.map((ask, index) => (
@@ -214,33 +152,67 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
               </Chapter>
             )}
 
+            {/* 4. A freelancer's view, one block: the verdict, what works, what to watch, who it is for. */}
             {advice && (
-              <Chapter chapter="advice" width="wide" title={t("D'un free à l'autre", "From one freelancer to another")} lead={say(lang, advice.intro)}>
+              <Chapter chapter="view">
+                <div className={styles.verdictBlock} data-ludic="">
+                  <h2 className={styles.blockTitle}>{t("L'avis d'un free", "A freelancer's view")}</h2>
+                  <div className={styles.verdictRow}>
+                    <span className={styles.verdictArt}><SituationArt scene="notion-invoice" height={72} /></span>
+                    <p className={`${styles.reading} ${styles.verdictQuote}`} data-verdict="">{raise(say(lang, advice.verdict))}</p>
+                  </div>
+                </div>
                 <AdviceText advice={advice} lang={lang} />
+                {sheet.for && sheet.not_for && (
+                  <div className={styles.forGrid}>
+                    <section className={styles.forCard} data-kind="yes"><h3 className={styles.forTitle}><Check size={16} strokeWidth={1.5} aria-hidden="true" />{t("Pour toi si", "For you if")}</h3><p className={styles.reading}>{raise(say(lang, sheet.for))}</p></section>
+                    <section className={styles.forCard} data-kind="no"><h3 className={styles.forTitle}><X size={16} strokeWidth={1.5} aria-hidden="true" />{t("Pas pour toi si", "Not for you if")}</h3><p className={styles.reading}>{raise(say(lang, sheet.not_for))}</p></section>
+                  </div>
+                )}
               </Chapter>
             )}
 
-            <Chapter chapter="control" width="wide" title={t("Garder la main", "Stay in control")}
+            {/* 5. Stay in control: the safeguards, then what the assistant can do, in plain words. */}
+            <Chapter id="control" chapter="control" title={t("Garder la main", "Stay in control")}
               lead={t("L'assistant n'a jamais plus de droits que ton compte.", "The assistant never has more rights than your account.")}>
               <ControlColumns sheet={sheet} lang={lang} />
             </Chapter>
+            {related && <Chapter chapter="related" title={t("Pour aller plus loin", "Going further")}>{related}</Chapter>}
 
-            {sheet.for && sheet.not_for && (
-              <Chapter chapter="view" width="wide" title={t("Notre avis", "Our view")}>
-                <div className={styles.view}>
-                  <ToneCards>
-                    <ToneCard tone="gain" icon={<Check />} title={t("Utile si", "Useful if")}>{raise(say(lang, sheet.for))}</ToneCard>
-                    <ToneCard tone="caution" icon={<X />} title={t("Moins utile si", "Less useful if")}>{raise(say(lang, sheet.not_for))}</ToneCard>
-                  </ToneCards>
-                  {related}
-                </div>
-              </Chapter>
-            )}
+            {/* 6. Source: the references. */}
             <Chapter chapter="annex" tone="notes" width="wide">
-              <Sources lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${sheet.publisher}`, `At ${sheet.publisher}`), links: pageTitles(sheet.sources, lang) }]} />
+              <Sources title={t("Source", "Source")} lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${sheet.publisher}`, `At ${sheet.publisher}`), links: pageTitles(sheet.sources, lang) }]} />
             </Chapter>
           </Chapters>
         </div>
+
+        <aside className={styles.colAside} aria-label={t("L'essentiel", "The essentials")}>
+          <EssentialsPanel lang={lang}
+            blocks={[
+              { key: "safe", question: t("Est-ce sûr ?", "Is it safe?"), answer: accessWord ? <span className={styles.accessPill}><span className={styles.accessDot} data-level={sheet.access === "read" ? "read" : "write"} aria-hidden="true" />{accessWord}</span> : <span>{t("Accès non précisé", "Access not stated")}</span>,
+                support: <><p>{powers}</p><p><a className={linkClass()} href="#control">{t("Voir ce qu'il peut faire", "See what it can do")} <ArrowDown size={14} strokeWidth={1.5} aria-hidden="true" /></a></p></> },
+              ...(planLine ? [{ key: "cost", question: t("Combien ça coûte ?", "What does it cost?"), answer: <span>{planLine}</span> }] : []),
+              { key: "reliable", question: t("Est-ce fiable ?", "Is it reliable?"), answer: <span className={styles.officialLine}><BadgeCheck size={16} strokeWidth={1.5} role="img" aria-label={t("Éditeur officiel", "Official publisher")} />{t(`Officiel, publié par ${sheet.publisher}`, `Official, published by ${sheet.publisher}`)}</span>, support: <p title={checked.exact}>{checked.text}</p> },
+            ]}
+            works={clients.length > 0 ? <ul className={styles.essMarks}>{everyday.map((client) => <li key={client} className={styles.essMark} title={clientLabel(client, lang)}><ClientMark client={client} size={20} /><span>{clientLabel(client, lang)}</span></li>)}{hasCode && <li className={styles.essMark}><Code2 size={20} strokeWidth={1.5} aria-hidden="true" /><span>{t("Outil de code", "Coding tool")}</span></li>}</ul> : undefined}
+            details={(
+              <div className={styles.techDetails}>
+                <dl className={styles.factList}>
+                  {rows.map((row) => (
+                    <div key={row.id} className={styles.factLine}>
+                      <dt className={styles.factLabel}>{row.label}</dt>
+                      <dd className={styles.factValue}>{row.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+                {(sheet.tools ?? []).length > 0 && (
+                  <ul className={styles.techIds} aria-label={t("Actions et identifiants", "Actions and identifiers")}>
+                    {(sheet.tools ?? []).map((tool) => <li key={tool.name} className={styles.techId}><span>{say(lang, tool)}</span><CopyText value={tool.name} lang={lang} /></li>)}
+                  </ul>
+                )}
+              </div>
+            )} />
+        </aside>
       </div>
     </div>
   );
@@ -629,7 +601,6 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
   const sources = [...skill.sources, ...advice.sources.filter((x) => !skill.sources.some((y) => y.url === x.url))];
   const a = skill.analysis;
   const level = safetyLevel(a);
-  const works = skill.works_with ?? [];
   const hasSource = Boolean(skill.skill_md);
   return (
     <div className={styles.sheet} data-agent-sheet="skill" data-layout="directory">
@@ -652,22 +623,13 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
                   <span className={styles.metaDot} aria-hidden="true">·</span>
                   <span>{t(`vérifié le ${shortDate(skill.checked_on ?? skill.verified_on, lang)}`, `checked on ${shortDate(skill.checked_on ?? skill.verified_on, lang)}`)}</span>
                 </p>
-                {works.length > 0 && (
-                  <div className={styles.heroWorks}>
-                    <span className={styles.cueLabel}>{t("Fonctionne avec", "Works with")}</span>
-                    <ul className={styles.worksMarks}>
-                      {works.map((w) => (
-                        <li key={w} className={styles.workItem}>
-                          {w === "code_tool" ? <Code2 size={16} strokeWidth={1.5} aria-hidden="true" /> : <ClientMark client={WORKS_MARK[w]} size={16} />}
-                          <span>{w === "claude_web" ? t("Claude (web, appli, Desktop)", "Claude (web, app, Desktop)") : WORKS_SHORT[w]}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
               </div>
             </Chapter>
             {skill.install_guide && <Chapter id={`${skill.slug}-install-card`} chapter="install" title={t("Installer", "Install")}><SkillInstallSection skill={skill} lang={lang} /></Chapter>}
+            <Chapter id="resume" chapter="summary" title={t("Ce que ça change pour toi", "What changes for you")} lead={t("En trois points, et une demande à essayer.", "In three points, and a request to try.")}>
+              {skill.summary_points && <ul className={styles.summaryList}>{skill.summary_points.map((point, index) => <li key={point.fr} className={styles.summaryItem}><span className={styles.summaryIcon} aria-hidden="true">{[<FileText key="a" size={16} strokeWidth={1.5} />, <PenLine key="b" size={16} strokeWidth={1.5} />, <Lightbulb key="c" size={16} strokeWidth={1.5} />][index % 3]}</span><span className={styles.reading}>{raise(say(lang, point))}</span></li>)}</ul>}
+              <Prompt text={say(lang, advice.situations[0].ask)} lang={lang} size="reading" quiet />
+            </Chapter>
             <Chapter chapter="view">
               <div className={styles.verdictBlock} data-ludic="">
                 <h2 className={styles.blockTitle}>{t("L'avis d'un free", "A freelancer's view")}</h2>
@@ -675,7 +637,6 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
                   <span className={styles.verdictArt}><SituationArt scene="notion-invoice" height={72} /></span>
                   <p className={`${styles.reading} ${styles.verdictQuote}`}>{raise(say(lang, advice.verdict))}</p>
                 </div>
-                <Prompt text={say(lang, advice.situations[0].ask)} lang={lang} size="reading" quiet />
               </div>
               <div className={styles.forGrid}>
                 <section className={styles.forCard} data-kind="yes"><h3 className={styles.forTitle}><Check size={16} strokeWidth={1.5} aria-hidden="true" />{t("Pour toi si", "For you if")}</h3><p className={styles.reading}>{raise(say(lang, advice.for))}</p></section>
@@ -688,18 +649,6 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
         <aside className={styles.colAside} aria-label={t("Chiffres et audits", "Figures and audits")}>
           {skill.metrics && <SkillEssentials skill={skill} lang={lang} />}
         </aside>
-
-        <div className={styles.colMain}>
-          <Chapters compact>
-            {skill.summary_points && (
-              <Chapter id="resume" chapter="summary" width="wide" title={t("Résumé", "Summary")}>
-                <ul className={styles.summaryList}>{skill.summary_points.map((point, index) => <li key={point.fr} className={styles.summaryItem}><span className={styles.summaryIcon} aria-hidden="true">{[<FileText key="a" size={16} strokeWidth={1.5} />, <PenLine key="b" size={16} strokeWidth={1.5} />, <Lightbulb key="c" size={16} strokeWidth={1.5} />, <Eye key="d" size={16} strokeWidth={1.5} />][index % 4]}</span><span className={styles.reading}>{raise(say(lang, point))}</span></li>)}</ul>
-              </Chapter>
-            )}
-
-
-          </Chapters>
-        </div>
 
         <div className={styles.colSource}>
           <Chapters compact>
@@ -811,16 +760,42 @@ const MIN_INSTALLS_SHOWN = 100;
 const AUDIT_NAME: Record<string, string> = { "Gen Agent Trust Hub": "Agent Trust Hub" };
 
 /** « Mis à jour il y a N jours »: the relative date is computed in the browser (the page is built once, the day moves); the build and the first paint say the exact date. */
-function useUpdated(iso: string, lang: Lang) {
+function useUpdated(iso: string, lang: Lang, verb: "updated" | "checked" = "updated") {
   const exact = shortDate(iso, lang);
-  const [text, setText] = useState<string>(lang === "en" ? `Updated ${exact}` : `Mis à jour le ${exact}`);
+  const en = lang === "en";
+  const word = verb === "updated" ? (en ? "Updated" : "Mis à jour") : (en ? "Checked" : "Vérifié");
+  const [text, setText] = useState<string>(en ? `${word} ${exact}` : `${word} le ${exact}`);
   useEffect(() => {
     const days = Math.max(0, Math.floor((Date.now() - new Date(`${iso}T00:00:00Z`).getTime()) / 86_400_000));
-    const en = lang === "en";
     const ago = days === 0 ? (en ? "today" : "aujourd'hui") : days === 1 ? (en ? "yesterday" : "hier") : days < 60 ? (en ? `${days} days ago` : `il y a ${days} jours`) : days < 730 ? (en ? `${Math.round(days / 30)} months ago` : `il y a ${Math.round(days / 30)} mois`) : (en ? `${Math.round(days / 365)} years ago` : `il y a ${Math.round(days / 365)} ans`);
-    setText(days <= 1 ? (en ? `Updated ${ago}` : `Mis à jour ${ago}`) : (en ? `Updated ${ago}` : `Mis à jour ${ago}`));
-  }, [iso, lang]);
+    setText(`${word} ${ago}`);
+  }, [iso, lang]); // eslint-disable-line react-hooks/exhaustive-deps
   return { text, exact };
+}
+
+type EssentialBlock = { key: string; question: string; answer: ReactNode; support?: ReactNode };
+
+/**
+ * The decision panel of a sheet (R4, lot 8), the same on a skill and on an MCP server: « L'essentiel », a block per
+ * question (is it safe, what does it cost, is it reliable, what does it work with), each with the question, the answer in
+ * 17 and one line of support; then the technical details folded. Pictograms only for a state.
+ */
+function EssentialsPanel({ lang, blocks, works, details }: { lang: Lang; blocks: EssentialBlock[]; works?: ReactNode; details: ReactNode }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  return (
+    <section className={styles.asideCard} aria-label={t("L'essentiel", "The essentials")}>
+      <h2 className={styles.asideTitle}>{t("L'essentiel", "The essentials")}</h2>
+      {blocks.map((block) => (
+        <div key={block.key} className={styles.essBlock}>
+          <h3 className={styles.essQuestion}>{block.question}</h3>
+          <div className={styles.essAnswer}>{block.answer}</div>
+          {block.support && <div className={styles.essSupport}>{block.support}</div>}
+        </div>
+      ))}
+      {works && <div className={styles.essBlock}><h3 className={styles.essQuestion}>{t("Fonctionne avec", "Works with")}</h3>{works}</div>}
+      <Fold label={t("Détails techniques", "Technical details")} group>{details}</Fold>
+    </section>
+  );
 }
 
 /** What each third-party service is, in a few words, so a name alone is never the whole sentence. */
@@ -852,26 +827,18 @@ function SkillEssentials({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
     { id: "packages", label: t("Peut installer des logiciels", "May install software"), on: a.packages.length > 0, why: a.packages.length ? t("Avec un outil de code, il peut te demander d'installer des paquets.", "With a coding tool, it may ask you to install packages.") : t("Il ne demande rien à installer.", "It asks to install nothing.") },
     { id: "network", label: t("Va sur internet", "Goes on the internet"), on: a.network.length > 0, why: a.network.length ? t("Il contient des appels vers internet.", "It contains calls to the internet.") : t("Il n'appelle aucun site.", "It calls no website.") },
   ] : [];
+  const note = skill.install_guide?.claude_web.steps.find((step) => step.note)?.note;
+  const blocks: EssentialBlock[] = [
+    ...(level ? [{ key: "safe", question: t("Est-ce sûr ?", "Is it safe?"), answer: <a href="#details" className={styles.safetyLink}><SafetyBadge lang={lang} level={level} /></a>, support: <p>{t(...SAFE_SENTENCE[level])}</p> }] : []),
+    ...(note ? [{ key: "cost", question: t("Combien ça coûte ?", "What does it cost?"), answer: <span>{t("Gratuit", "Free")}</span>, support: <p>{say(lang, note)}</p> }] : []),
+    { key: "reliable", question: t("Est-ce fiable ?", "Is it reliable?"), answer: <span className={styles.officialLine}><BadgeCheck size={16} strokeWidth={1.5} role="img" aria-label={t("Éditeur officiel", "Official publisher")} />{t(`Officiel, publié par ${skill.publisher}`, `Official, published by ${skill.publisher}`)}</span>,
+      support: <><p title={updated.exact}>{updated.text}</p>{users > 0 && <p>{t(`Utilisé par ${users.toLocaleString("fr-FR").replace(/\s/g, "\u00a0")} personnes`, `Used by ${users.toLocaleString("en-GB")} people`)}</p>}</> },
+  ];
+  const marks = (skill.works_with ?? []).map((w) => ({ id: w, name: w === "claude_web" ? t("Claude (web, appli, Desktop)", "Claude (web, app, Desktop)") : WORKS_SHORT[w], node: w === "code_tool" ? <Code2 size={20} strokeWidth={1.5} aria-hidden="true" /> : <ClientMark client={WORKS_MARK[w]} size={20} /> }));
   return (
-    <section className={styles.asideCard} aria-label={t("L'essentiel", "The essentials")}>
-      <h2 className={styles.asideTitle}>{t("L'essentiel", "The essentials")}</h2>
-      {level && (
-        <div className={styles.essential}>
-          <h3 className={styles.asideSubtitle}>{t("Est-ce sûr ?", "Is it safe?")}</h3>
-          <p><a href="#details" className={styles.safetyLink}><SafetyBadge lang={lang} level={level} /></a></p>
-          <p className={styles.factNote}>{t(...SAFE_SENTENCE[level])}</p>
-        </div>
-      )}
-      <div className={styles.essential}>
-        <h3 className={styles.asideSubtitle}>{t("Est-ce fiable ?", "Is it reliable?")}</h3>
-        <p className={`${styles.factNote} ${styles.officialLine}`}><BadgeCheck size={14} strokeWidth={1.5} role="img" aria-label={t("Éditeur officiel", "Official publisher")} />{t(`Officiel, publié par ${skill.publisher}`, `Official, published by ${skill.publisher}`)}</p>
-        {users > 0 && <p className={styles.factNote}>{t(`Utilisé par ${users.toLocaleString("fr-FR").replace(/\s/g, "\u00a0")} personnes`, `Used by ${users.toLocaleString("en-GB")} people`)}</p>}
-      </div>
-      <div className={styles.essential}>
-        <h3 className={styles.asideSubtitle}>{t("Est-ce à jour ?", "Is it up to date?")}</h3>
-        <p className={styles.factNote} title={updated.exact}>{updated.text}</p>
-      </div>
-      <Fold label={t("Détails techniques", "Technical details")} group>
+    <EssentialsPanel lang={lang} blocks={blocks}
+      works={marks.length > 0 ? <ul className={styles.essMarks}>{marks.map((m) => <li key={m.id} className={styles.essMark} title={m.name}>{m.node}<span>{m.name}</span></li>)}</ul> : undefined}
+      details={(
         <div id="details" className={styles.techDetails}>
           {criteria.length > 0 && (
             <dl className={styles.factList}>
@@ -909,8 +876,7 @@ function SkillEssentials({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
           )}
           <p className={styles.factNote}>{t(`Sources : ${m.source.label}, GitHub · relevé le ${date}.`, `Sources: ${m.source.label}, GitHub · read on ${date}.`)}</p>
         </div>
-      </Fold>
-    </section>
+      )} />
   );
 }
 
@@ -1332,7 +1298,7 @@ function AdviceText({ advice, lang }: { advice: Pick<McpAdvice, "tips"> & { pitf
   return (
     <div className={styles.advice}>
       {group("tips", t("Ce qui marche", "What works"), advice.tips)}
-      {advice.pitfalls && group("pitfalls", t("Là où ça coince", "Where it falls short"), advice.pitfalls)}
+      {advice.pitfalls && group("pitfalls", t("Attention", "Watch out"), advice.pitfalls)}
     </div>
   );
 }
