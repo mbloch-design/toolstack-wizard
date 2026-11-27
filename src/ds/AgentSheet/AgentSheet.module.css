@@ -843,14 +843,32 @@
 
 /* The analysis on a directory sheet: two by two (four in a row is too tight), labels in 12 and muted, text in 14, a 16 icon with a clear state. */
 .cues[data-plain] {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   padding: 0;
   border-top: 0;
 }
 
 .cues[data-plain] .cue {
+  grid-template-columns: 128px minmax(0, 1fr);
+  gap: var(--tt-space-4);
   padding-top: var(--tt-space-3);
   border-top: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.cues[data-plain] .cueLabel {
+  color: var(--tt-meta);
+  font: var(--tt-note-font);
+  font-size: var(--tt-count-small);
+  font-weight: var(--tt-w-em);
+  letter-spacing: var(--tt-note-tracking);
+  text-transform: none;
+}
+
+@media (width <= 639px) {
+  .cues[data-plain] .cue {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--tt-space-1);
+  }
 }
 
 .cueValue[data-ok] {
@@ -926,11 +944,24 @@
 
 .colHead,
 .colMain,
+.colSource,
 .colAside {
   min-width: 0;
 }
 
+.colMain {
+  order: 2;
+}
+
+.colSource {
+  order: 4;
+  margin-top: var(--tt-space-12);
+  padding-top: var(--tt-space-12);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+}
+
 .colAside {
+  order: 3;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: var(--tt-gap-group);
@@ -940,7 +971,7 @@
 @media (width >= 1200px) {
   .cols {
     grid-template-columns: minmax(0, 1fr) 300px;
-    grid-template-areas: "head aside" "main aside";
+    grid-template-areas: "head aside" "main aside" "source aside";
     align-items: start;
     gap: 0 var(--tt-gap-head);
   }
@@ -953,6 +984,10 @@
     grid-area: main;
   }
 
+  .colSource {
+    grid-area: source;
+  }
+
   .colAside {
     grid-area: aside;
   }
@@ -963,9 +998,6 @@
   .colAside {
     position: sticky;
     top: var(--tt-space-4);
-    max-height: calc(100vh - var(--tt-space-8));
-    overflow-y: auto;
-    scrollbar-width: thin;
   }
 }
 
@@ -1056,31 +1088,7 @@
   letter-spacing: var(--tt-note-tracking);
 }
 
-.asideCard .steps {
-  grid-template-columns: 1fr;
-}
-
 /* In the aside the steps are lines, not cards: the number beside its sentence. */
-.asideCard .stepCard {
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: var(--tt-space-3);
-  align-items: start;
-  padding: 0;
-  background: transparent;
-}
-
-.asideCard .stepNumber {
-  display: inline-grid;
-  place-items: center;
-  width: var(--tt-space-5);
-  height: var(--tt-space-5);
-  border-radius: var(--tt-r-round);
-  background: var(--tt-tile);
-  font-size: var(--tt-count-small);
-  font-weight: var(--tt-w-em);
-  letter-spacing: 0;
-}
-
 @media (width >= 1200px) {
   .colMain {
     padding-top: var(--tt-gap-head);
@@ -1132,8 +1140,8 @@
   width: calc(var(--tt-space-12) + var(--tt-space-2));
   height: calc(var(--tt-space-12) + var(--tt-space-2));
   border-radius: var(--tt-r-tile);
-  background: var(--tt-tile);
-  color: var(--tt-ink);
+  background: var(--pal-bg);
+  color: var(--pal-ink);
 }
 
 .heroTitles {
@@ -1208,9 +1216,6 @@
 .verdictBlock {
   display: grid;
   gap: var(--tt-space-2);
-  margin-top: var(--tt-space-12);
-  padding-top: var(--tt-space-12);
-  border-top: var(--tt-hairline-w) solid var(--tt-line);
 }
 
 .verdictBlock > * {
@@ -1227,8 +1232,6 @@
   grid-template-columns: minmax(0, 1fr);
   gap: var(--tt-space-6);
   margin-top: var(--tt-space-12);
-  padding-top: var(--tt-space-12);
-  border-top: var(--tt-hairline-w) solid var(--tt-line);
 }
 
 .forCard {
@@ -1299,7 +1302,7 @@
 }
 
 /* « L'installer »: the card is lit for a moment when the button scrolls to it. */
-.asideCard[data-flash] {
+.colHead [data-chapter="install"][data-flash] {
   animation: aside-flash 1.6s ease;
 }
 
@@ -1389,6 +1392,7 @@
 }
 
 .auditResult {
+  margin-left: var(--tt-space-2);
   color: var(--tt-gain-ink);
 }
 
@@ -1422,11 +1426,9 @@
 .fieldCode {
   min-width: 0;
   padding: var(--tt-space-2) 0;
-  overflow-x: auto;
   color: var(--tt-ink);
   font: var(--tt-code-font);
-  white-space: nowrap;
-  scrollbar-width: thin;
+  overflow-wrap: anywhere;
 }
 
 .fieldCode:focus-visible {
@@ -1450,8 +1452,7 @@
   align-items: center;
   padding: 0 var(--tt-space-2);
   border-radius: var(--tt-r-chip);
-  background: var(--tt-bg);
-  box-shadow: var(--tt-hairline);
+  background: var(--tt-tile);
   font-size: var(--tt-count-small);
   font-weight: var(--tt-w-em);
   white-space: nowrap;
@@ -1461,10 +1462,6 @@
   display: inline-flex;
   gap: var(--tt-space-1);
   align-items: center;
-}
-
-.asideCard .uiLabel {
-  font-size: var(--tt-count-small);
 }
 
 .buttonRow {
@@ -2459,3 +2456,67 @@
 }
 
 /* Stack cards: every card has the same structure; the trap wraps, it is never cut. */
+
+/* The install section, in the page: one level of tabs, steps in the reading size, the command full width. */
+.installSection {
+  display: grid;
+  gap: var(--tt-space-6);
+  max-width: 680px;
+}
+
+.installPanel {
+  display: grid;
+  gap: var(--tt-space-4);
+}
+
+.installSteps {
+  display: grid;
+  gap: var(--tt-space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.installStep {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--tt-space-4);
+  align-items: start;
+}
+
+.installStep .stepNumber {
+  display: inline-grid;
+  place-items: center;
+  width: var(--tt-space-6);
+  height: var(--tt-space-6);
+  border-radius: var(--tt-r-round);
+  background: var(--tt-tile);
+  font-size: var(--tt-count-small);
+  font-weight: var(--tt-w-em);
+  letter-spacing: 0;
+}
+
+.scopeLinks {
+  margin: 0;
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.askClaude {
+  display: grid;
+  gap: var(--tt-space-3);
+  margin-top: var(--tt-space-4);
+}
+
+.askClaude > * {
+  margin: 0;
+}
+
+.skillFiles {
+  display: grid;
+  gap: var(--tt-space-3);
+}
+
+.skillFiles > * {
+  margin: 0;
+}

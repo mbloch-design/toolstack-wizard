@@ -309,7 +309,7 @@ export const SkillComplete: Story = {
   play: async ({ canvas, canvasElement, globals }) => {
     const fr = globals.lang !== "en";
     // Laid out like the directories: the head carries the one line, the chips and a free's view; no counters.
-    await expect(chapters(canvasElement)).toEqual(["head", "summary", "analysis", "source", "annex"]);
+    await expect(chapters(canvasElement)).toEqual(["head", "install", "view", "summary", "analysis", "source", "annex"]);
     // The title is the name alone, the file type a tag; the folds are the system's (a button with a chevron), never a raw <details>.
     await expect(canvas.getByRole("heading", { level: 1 })).toHaveTextContent(/^Word$/);
     await expect(canvasElement.querySelectorAll("details")).toHaveLength(0);
@@ -317,7 +317,12 @@ export const SkillComplete: Story = {
     await expect(canvas.getByRole("heading", { level: 2, name: fr ? /Analyse ToolTrim/ : /ToolTrim's analysis/ })).toBeVisible();
     // A skill for everyone opens on Claude.ai and Desktop (a switch, nothing to copy); the SKILL.md and the ZIP are in the Claude Code tab.
     await expect(canvas.getAllByRole("tab")[0].getAttribute("aria-selected")).toBe("true");
-    await userEvent.click(canvas.getByRole("tab", { name: "Claude Code" }));
+    // One level of tabs; the command of the Claude Code tab, a quiet choice of scope under it that changes the command.
+    await userEvent.click(canvas.getByRole("tab", { name: /Claude Code/ }));
+    const before = canvasElement.querySelector("code")?.textContent;
+    await userEvent.click(canvas.getByRole("button", { name: fr ? /Installer pour tous tes projets/ : /Install for all your projects/ }));
+    await expect(canvasElement.querySelector("code")?.textContent).not.toBe(before);
+    // The files are in « Source », not in the install path.
     await expect(canvas.getByRole("button", { name: fr ? /Copier le SKILL.md/ : /Copy the SKILL.md/ })).toBeVisible();
     await expect(canvasElement.querySelector("[data-level]")).not.toBeNull();
     await expect(canvas.getByText(fr ? /Pour toi si/ : /For you if/)).toBeVisible();

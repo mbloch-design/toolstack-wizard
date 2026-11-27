@@ -195,11 +195,11 @@ export function pageTitles(sources: { label: string; url: string }[], lang: Lang
 
 const siteOf = (url: string) => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return ""; } };
 
-export function Sources({ lang, groups, reportHref }: { lang: Lang; groups: { title: string; links: { label: string; url: string; title?: string }[] }[]; reportHref: string }) {
+export function Sources({ lang, groups, reportHref, title }: { title?: string; lang: Lang; groups: { title: string; links: { label: string; url: string; title?: string }[] }[]; reportHref: string }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   return (
     <div className={styles.sources} data-chapter-part="sources">
-      <h2 className={styles.sourcesTitle}>{t("Sources", "Sources")}</h2>
+      <h2 className={styles.sourcesTitle}>{title ?? t("Sources", "Sources")}</h2>
       <div className={styles.sourceGroups}>
         {groups.map((group) => (
           <section key={group.title} className={styles.sourceGroup} aria-label={group.title}>
@@ -544,10 +544,10 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
     <div className={styles.sheet} data-agent-sheet="skill" data-layout="directory">
       <div className={styles.cols}>
         <div className={styles.colHead}>
-          <Chapters>
+          <Chapters compact>
             <Chapter chapter="head" as="header">
               <div className={styles.skillHero}>
-                <span className={styles.heroTile} aria-hidden="true"><FileText size={24} strokeWidth={1.5} /></span>
+                <span className={styles.heroTile} data-palette="sky" aria-hidden="true"><FileText size={24} strokeWidth={1.5} /></span>
                 <div className={styles.heroTitles}>
                   <div className={styles.heroNameRow}>
                     <h1 className={styles.title}>{title}</h1>
@@ -576,6 +576,9 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
                 )}
                 {skill.install_guide && <p><button type="button" {...buttonAttrs("primary")} onClick={goInstall}>{t(`Installer${minutes}`, `Install${minutes}`)}<ArrowDown size={16} strokeWidth={1.5} aria-hidden="true" /></button></p>}
               </div>
+            </Chapter>
+            {skill.install_guide && <Chapter id={`${skill.slug}-install-card`} chapter="install" title={t("Installer", "Install")}><SkillInstallSection skill={skill} lang={lang} /></Chapter>}
+            <Chapter chapter="view">
               <div className={styles.verdictBlock}>
                 <h2 className={styles.blockTitle}>{t("L'avis d'un free", "A freelancer's view")}</h2>
                 <p className={styles.reading}>{raise(say(lang, advice.verdict))}</p>
@@ -589,8 +592,7 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
           </Chapters>
         </div>
 
-        <aside className={styles.colAside} aria-label={t("Installer et récupérer", "Install and get")}>
-          {skill.install_guide && <SkillInstallPanel skill={skill} lang={lang} />}
+        <aside className={styles.colAside} aria-label={t("Chiffres et audits", "Figures and audits")}>
           {skill.metrics && <SkillFacts skill={skill} lang={lang} />}
           {skill.metrics && skill.metrics.audits.length > 0 && <SkillAudits skill={skill} lang={lang} />}
           {pack && <SkillPackCard pack={pack} lang={lang} />}
@@ -610,15 +612,20 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
               </Chapter>
             )}
 
+          </Chapters>
+        </div>
+
+        <div className={styles.colSource}>
+          <Chapters compact>
             {hasSource && (
               <Chapter id="source" chapter="source" width="wide" title={t("Source", "Source")}>
                 <p className={styles.reading}>{t(`Le fichier du skill, tel que ${skill.publisher} le publie. Il est en anglais.`, `The skill file, as ${skill.publisher} publishes it.`)}</p>
-                {skill.skill_md && <SkillMdFold skill={skill} lang={lang} />}
+                <SkillFiles skill={skill} lang={lang} />
+                <SkillMdFold skill={skill} lang={lang} />
               </Chapter>
             )}
-
             <Chapter chapter="annex" tone="notes" width="wide">
-              <Sources lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${skill.publisher}`, `At ${skill.publisher}`), links: pageTitles(sources, lang) }]} />
+              <Sources title={t("Références", "References")} lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${skill.publisher}`, `At ${skill.publisher}`), links: pageTitles(sources, lang) }]} />
             </Chapter>
           </Chapters>
         </div>
@@ -635,74 +642,78 @@ function UiText({ text }: { text: string }) {
   ))}</>;
 }
 
-/** The install block on the directories' model: the system's tabs for the assistant, numbered steps, a command or a prompt in a field with its copy button, the files to take. */
-function SkillInstallPanel({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
+/** The install section, in the page (R4, 27/11/2026): one level of tabs (where you use Claude), the numbered steps or the command with its copy, a quiet choice of scope under it, then the same thing asked in words. */
+function SkillInstallSection({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  // A skill for everyone starts on Claude.ai and Desktop (the document skills are already there: a switch); the others on Claude Code.
+  // A skill for everyone starts on Claude (the document skills are already there: a switch); the others on Claude Code.
   const webFirst = forEveryone(skill);
   const [where, setWhere] = useState<"code" | "web">(webFirst ? "web" : "code");
   const [scope, setScope] = useState<"project" | "global" | "once">("project");
   const guide = skill.install_guide!;
-  const md = skill.skill_md;
   const mode = guide.code[scope];
   const prompt = guide.code.prompt;
-  const [how, setHow] = useState<"prompt" | "command">("command");
   const done = t("Copié", "Copied");
-  const web = { value: "web" as const, label: t("Claude.ai et Desktop", "Claude.ai and Desktop") };
-  const code = { value: "code" as const, label: "Claude Code" };
+  const web = { value: "web" as const, label: t("Dans Claude (web, appli, Desktop)", "In Claude (web, app, Desktop)") };
+  const code = { value: "code" as const, label: t("Dans Claude Code", "In Claude Code") };
+  const SCOPES: { id: "project" | "global" | "once"; label: string }[] = [
+    { id: "project", label: t("Installer pour ce projet", "Install for this project") },
+    { id: "global", label: t("Installer pour tous tes projets (Global)", "Install for all your projects (Global)") },
+    { id: "once", label: t("Essayer sans installer", "Try without installing") },
+  ];
+  const others = SCOPES.filter((item) => item.id !== scope);
   return (
-    <section id={`${skill.slug}-install-card`} className={styles.asideCard} aria-labelledby={`${skill.slug}-install-title`}>
-      <h2 id={`${skill.slug}-install-title`} className={styles.asideTitle}>{t("Installer", "Install")}</h2>
+    <div className={styles.installSection} data-install>
       <Tabs variant="line" label={t("Où utilises-tu l'IA ?", "Where do you use AI?")} value={where} onChange={setWhere} panelId={`${skill.slug}-install`} tabs={webFirst ? [web, code] : [code, web]} />
-      <div id={`${skill.slug}-install`} role="tabpanel" className={styles.plugPanel}>
+      <div id={`${skill.slug}-install`} role="tabpanel" className={styles.installPanel}>
         {where === "web" ? (
-          <ol className={styles.steps}>
+          <ol className={styles.installSteps}>
             {guide.claude_web.steps.map((step, index) => (
-              <li key={step.fr} className={styles.stepCard}>
+              <li key={step.fr} className={styles.installStep}>
                 <span className={styles.stepNumber} aria-hidden="true">{index + 1}</span>
                 <div className={styles.stepBody}>
                   <p className={styles.reading}><UiText text={say(lang, step)} /></p>
-                  {step.link && <p><OutboundLink href={step.link.url} where="Claude">{say(lang, step.link.label)}</OutboundLink></p>}
+                  {step.link && <p className={styles.reading}><OutboundLink href={step.link.url} where="Claude">{say(lang, step.link.label)}</OutboundLink></p>}
                   {step.note && <p className={styles.meta}>{say(lang, step.note)}</p>}
                 </div>
               </li>
             ))}
           </ol>
         ) : <>
-          {prompt && <Tabs variant="line" label={t("Comment l'ajouter ?", "How to add it?")} value={how} onChange={setHow} panelId={`${skill.slug}-how`}
-            tabs={[{ value: "command", label: t("Commande", "Command") }, { value: "prompt", label: "Prompt" }]} />}
-          {prompt && how === "prompt" ? (
-            <div id={`${skill.slug}-how`} role="tabpanel" className={styles.plugPanel}>
-              <div className={styles.field}>
-                <p className={styles.fieldText}>{say(lang, prompt.text)}</p>
-                <ClipboardButton iconOnly value={say(lang, prompt.text)} label={t("Copier le prompt", "Copy the prompt")} done={done} />
-              </div>
+          <div className={styles.field}>
+            <span className={styles.fieldSign} data-mono aria-hidden="true">$</span>
+            <code className={styles.fieldCode} tabIndex={0} aria-label={t("Commande", "Command")}>{mode.command}</code>
+            <ClipboardButton iconOnly value={mode.command} label={t("Copier la commande", "Copy the command")} done={done} />
+          </div>
+          <p className={styles.meta}>{say(lang, mode.where)}</p>
+          <p className={styles.scopeLinks}>
+            {others.map((item, index) => <span key={item.id}>{index > 0 && <span aria-hidden="true"> · </span>}<TextButton onClick={() => setScope(item.id)}>{item.label}</TextButton></span>)}
+          </p>
+          {prompt && (
+            <div className={styles.askClaude}>
+              <p className={styles.reading}>{t("Ou demande-le à Claude Code :", "Or ask Claude Code:")}</p>
+              <Prompt text={say(lang, prompt.text)} lang={lang} size="reading" quiet />
               <p className={styles.meta}>{say(lang, prompt.where)}</p>
             </div>
-          ) : <>
-            <Tabs variant="line" label={t("Pour qui ?", "For whom?")} value={scope} onChange={setScope} panelId={`${skill.slug}-scope`}
-              tabs={[{ value: "project", label: t("Projet", "Project") }, { value: "global", label: t("Global", "Global") }, { value: "once", label: t("Essai unique", "Try once") }]} />
-            <div id={`${skill.slug}-scope`} role="tabpanel" className={styles.plugPanel}>
-              <div className={styles.field}>
-                <span className={styles.fieldSign} data-mono aria-hidden="true">$</span>
-                <code className={styles.fieldCode} tabIndex={0} aria-label={t("Commande", "Command")}>{mode.command}</code>
-                <ClipboardButton iconOnly value={mode.command} label={t("Copier la commande", "Copy the command")} done={done} />
-              </div>
-              <p className={styles.meta}>{say(lang, mode.where)}</p>
-            </div>
-          </>}
+          )}
         </>}
       </div>
-      {md && where === "code" && (
-        <>
-          <div className={styles.buttonRow}>
-            <ClipboardButton value={() => fetch(md.path).then((r) => r.text())} label={t("Copier le SKILL.md", "Copy the SKILL.md")} done={done} />
-            {md.zip && <FileButton href={md.zip.path} label={t("Télécharger le skill", "Download the skill")} meta={`ZIP · ${formatBytes(md.zip.bytes, lang)}`} />}
-          </div>
-          <p className={styles.meta}>{t(`Licence ${md.license} : copie et partage permis. Le ZIP contient le dossier entier, scripts compris ; pour Claude.ai, importe-le puis active-le dans Customize > Skills.`, `${md.license} licence: copying and sharing allowed. The ZIP holds the whole folder, scripts included; for Claude.ai, import it then switch it on in Customize > Skills.`)}</p>
-        </>
-      )}
-    </section>
+    </div>
+  );
+}
+
+/** The skill's files, in « Source »: copy the SKILL.md, download the ZIP, and the licence in a sentence. */
+function SkillFiles({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  const md = skill.skill_md;
+  if (!md) return null;
+  return (
+    <div className={styles.skillFiles}>
+      <div className={styles.buttonRow}>
+        <ClipboardButton value={() => fetch(md.path).then((r) => r.text())} label={t("Copier le SKILL.md", "Copy the SKILL.md")} done={t("Copié", "Copied")} />
+        {md.zip && <FileButton href={md.zip.path} label={t("Télécharger le skill", "Download the skill")} meta={`ZIP · ${formatBytes(md.zip.bytes, lang)}`} />}
+      </div>
+      <p className={styles.meta}>{t(`Licence ${md.license} : copie et partage permis. Le ZIP contient le dossier entier, scripts compris ; pour Claude.ai, importe-le puis active-le dans Customize > Skills.`, `${md.license} licence: copying and sharing allowed. The ZIP holds the whole folder, scripts included; for Claude.ai, import it then turn it on in Customize > Skills.`)}</p>
+    </div>
   );
 }
 
@@ -760,8 +771,7 @@ function SkillAudits({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
           return (
             <li key={audit.name} className={styles.auditItem} data-result={pass ? "pass" : "alert"}>
               <span className={styles.auditLine}>
-                <OutboundLink href={audit.url} where="skills.sh">{name}</OutboundLink>
-                <span className={styles.auditResult}>{pass ? t("aucune alerte", "no alert") : t("alerte", "alert")}</span>
+                <OutboundLink href={audit.url} where="skills.sh">{name}<span className={styles.auditResult}>{pass ? t("aucune alerte", "no alert") : t("alerte", "alert")}</span></OutboundLink>
               </span>
               {!pass && reason && <span className={styles.factNote}>{reason}.</span>}
             </li>
