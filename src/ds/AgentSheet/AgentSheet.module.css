@@ -2637,3 +2637,24 @@
   gap: var(--tt-space-2);
   align-items: center;
 }
+
+/* The MCP hub's comparison: a title, a one-line legend, the table, the folded questions, 24 apart. */
+.compareBlock {
+  display: grid;
+  gap: var(--tt-space-6);
+}
+
+.compareBlock > * {
+  margin: 0;
+}
+
+.compareLegend {
+  color: var(--tt-meta);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.compareFaq {
+  display: grid;
+  gap: var(--tt-space-4);
+}

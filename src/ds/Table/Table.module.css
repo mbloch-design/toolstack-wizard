@@ -288,3 +288,16 @@ tbody:first-of-type > .sectionRow > .section {
   letter-spacing: var(--tt-note-tracking);
   text-transform: none;
 }
+
+/* A row that opens its sheet: the pointer, and a grey wash on hover (the same grey as a clickable card). */
+.compareRow[data-clickable] {
+  cursor: pointer;
+}
+
+.compareRow[data-clickable]:hover {
+  background: var(--tt-tile);
+}
+
+.mark[data-risk] {
+  color: var(--tt-review-ink);
+}

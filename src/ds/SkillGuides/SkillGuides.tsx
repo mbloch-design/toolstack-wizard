@@ -91,7 +91,7 @@ export function SkillsEntryView({ lang, howto, needs, kits, publishers, link, al
           }} />
         </Chapter>
 
-        <Chapter chapter="mcp" width="wide" title={t("Skill ou serveur MCP ?", "Skill or MCP server?")}
+        <Chapter id="mcp" chapter="mcp" width="wide" title={t("Skill ou serveur MCP ?", "Skill or MCP server?")}
           lead={t("Deux mots qu'on confond. L'un apprend une méthode à l'assistant, l'autre lui ouvre la porte d'un outil.", "Two words that get mixed up. One teaches the assistant a method, the other opens the door to a tool.")}>
           <ul className={styles.adviceCards}>
             <GuideCard icon={<FileText />} palette="sky" title={t("Un skill, c'est une méthode", "A skill is a method")}>
@@ -427,6 +427,110 @@ export function SkillsHubView({ lang, categories, link, onSearch, command, share
       </Chapters>
     </div>
   );
+}
+
+/**
+ * The MCP hub (R4, lot 6), the skills hub's sibling: a centred hero with a search and tool names to try, the recommended
+ * servers on the section's card, one security line, four ways in, the categories drawn in pencil, then the page's own
+ * content (the comparison table). Same blocks, same rhythm (96 between them).
+ */
+export type McpShelf = { id: string; title: string; count: number; scene: SceneId };
+export function McpHubView({ lang, link, shelves, query, onQuery, onSearch, tries, recommended, compare }: {
+  lang: Lang; link: GuideLink; shelves: McpShelf[]; query: string; onQuery: (query: string) => void; onSearch: () => void; tries: string[];
+  recommended?: ReactNode;
+  /** The comparison: its title, a one-line legend, the table and the folded questions. */
+  compare?: { title: string; legend: string; table: ReactNode; faq: ReactNode };
+}) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  const PALETTE = ["sky", "mint", "butter", "coral"] as const;
+  const arrow = (to: string, label: string) => link(to, linkClass(), <>{label}<LinkArrow shown /></>);
+  const start: { icon: ReactNode; title: string; text: string; to: string }[] = [
+    { icon: <HelpCircle />, title: t("C'est quoi un serveur MCP ?", "What is an MCP server?"), text: t("Une connexion : ton assistant travaille dans ton outil.", "A connection: your assistant works inside your tool."), to: "/skills/start#mcp" },
+    { icon: <GitCompare />, title: t("Serveur MCP ou skill ?", "MCP server or skill?"), text: t("MCP : l'accès à un outil. Skill : une méthode.", "MCP: access to a tool. Skill: a method."), to: "/agents#agents-compare-title" },
+    { icon: <Rocket />, title: t("Ton premier branchement en 2 min", "Your first connection in 2 min"), text: t("Notion, en lecture seule pour commencer.", "Notion, read-only to start."), to: "/mcp/notion-mcp#notion-mcp-brancher" },
+    { icon: <Briefcase />, title: t("Les serveurs de ton métier", "Servers for your trade"), text: t("Choisis par besoin, avec ta stack.", "Choose by need, with your stack."), to: "/agents" },
+  ];
+  return (
+    <div className={styles.sheet} data-agent-sheet="mcp-hub">
+      <Chapters>
+        <Chapter chapter="head" as="header" width="wide">
+          <div className={styles.hubHero}>
+            <h1 className={styles.hubTitleBig}>{t("Serveurs MCP", "MCP servers")}</h1>
+            <p className={styles.hubSub}>{t("Branche ton IA à tes outils : Notion, Stripe, Canva…", "Plug your AI into your tools: Notion, Stripe, Canva…")}</p>
+            <form className={styles.hubSearch} role="search" onSubmit={(event) => { event.preventDefault(); onSearch(); }}>
+              <Search aria-hidden="true" />
+              <input className={styles.hubSearchField} type="search" value={query} onChange={(event) => onQuery(event.target.value)} aria-label={t("Chercher un serveur", "Search for a server")} placeholder={t("Notion, Stripe, Canva…", "Notion, Stripe, Canva…")} />
+              <button type="submit" className={styles.hubSearchGo}>{t("Chercher", "Search")}</button>
+            </form>
+            <div className={styles.hubTry}>
+              <span className={styles.hubLabel}>{t("Essaie :", "Try:")}</span>
+              <ul className={styles.chips} aria-label={t("Essayer", "Try")}>{tries.map((name) => <li key={name}><button type="button" className={styles.chipLink} onClick={() => { onQuery(name); onSearch(); }}>{name}</button></li>)}</ul>
+            </div>
+          </div>
+        </Chapter>
+
+        {recommended && (
+          <Chapter chapter="recommended" width="wide">
+            <div className={styles.hubHeadRow}>
+              <h2 className={styles.hubTitle}>{t("Recommandés pour commencer", "Recommended to start")}</h2>
+              {arrow("/agents", t("Tout voir", "See all"))}
+            </div>
+            {recommended}
+          </Chapter>
+        )}
+
+        <Chapter chapter="security" width="wide">
+          <p className={styles.hubTrust}>
+            <ShieldCheck className={styles.hubTrustMark} size={20} strokeWidth={1.5} aria-hidden="true" />
+            <span>{t("Chaque serveur est vérifié dans la doc de l'éditeur : ce qu'il lit, modifie ou supprime. ", "Every server is checked against the vendor's docs: what it reads, changes or deletes. ")}{link("/skills/docx#analyse", linkClass(), <>{t("Notre méthode d'analyse", "How we analyse")}<LinkArrow shown /></>)}</span>
+          </p>
+        </Chapter>
+
+        <Chapter chapter="how" width="wide">
+          <div className={styles.hubHeadRow}><h2 className={styles.hubTitle}>{t("Nouveau avec les MCP ?", "New to MCP?")}</h2></div>
+          <ul className={styles.hubCards}>
+            {start.map((card, index) => (
+              <li key={card.to} className={styles.hubCard}>
+                <SkillMark icon={card.icon} palette={PALETTE[index % PALETTE.length]} />
+                <h3 className={styles.hubCardTitle}>{link(card.to, styles.hubCardLink, card.title)}</h3>
+                <p className={styles.hubCardText}>{card.text}</p>
+              </li>
+            ))}
+          </ul>
+        </Chapter>
+
+        <Chapter chapter="categories" width="wide">
+          <div className={styles.hubHeadRow}>
+            <h2 className={styles.hubTitle}>{t("Parcourir par catégorie", "Browse by category")}</h2>
+            {arrow("/agents", t("Tout voir", "See all"))}
+          </div>
+          <ul className={styles.hubCats}>
+            {shelves.map((shelf) => (
+              <li key={shelf.id}>{link(`/agents?rayon=${encodeURIComponent(shelf.id)}`, styles.hubCat, <>
+                <SituationArt scene={shelf.scene} height={80} />
+                <span className={styles.hubCatName}>{shelf.title}<sup className={styles.hubCatCount} aria-label={`${shelf.count} ${lang === "en" ? "servers" : "serveurs"}`}>{shelf.count}</sup></span>
+              </>)}</li>
+            ))}
+          </ul>
+        </Chapter>
+        {compare && (
+          <Chapter chapter="compare" id="mcp-compare-title" width="wide">
+            <div className={styles.compareBlock}>
+              <h2 className={styles.hubTitle}>{compare.title}</h2>
+              <p className={styles.compareLegend}>{compare.legend}</p>
+              {compare.table}
+              <div className={styles.compareFaq}>{compare.faq}</div>
+            </div>
+          </Chapter>
+        )}
+      </Chapters>
+    </div>
+  );
+}
+
+/** A row of assistants' marks, with the names on hover. */
+export function MarkRow({ clients, title }: { clients: ClientId[]; title: string }) {
+  return <span className={styles.markRow} title={title}>{clients.map((client) => <ClientMark key={client} client={client} size={16} />)}</span>;
 }
 
 export type ListSkill = { slug: string; name: string; display_name?: Pair; publisher: string; category: string | null; summary: Pair; agents: string[]; everyone?: boolean; listed?: boolean; safety?: SafetyLevel; for?: Pair; recommended?: boolean; checked_on?: string; installless?: boolean; works_with?: string[] };

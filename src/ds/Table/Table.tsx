@@ -1,5 +1,5 @@
 import { useId, useState, type CSSProperties, type ReactNode } from "react";
-import { Check, ChevronDown, Minus } from "@/lib/icons";
+import { AlertTriangle, Check, ChevronDown, Minus } from "@/lib/icons";
 import styles from "./Table.module.css";
 
 export interface TableRow {
@@ -95,6 +95,8 @@ export interface CompareRow {
   head: ReactNode;
   logo?: ReactNode;
   cells: Record<string, ReactNode>;
+  /** The whole row opens its sheet: a pointer, a hover; the name stays the keyboard's link. */
+  onActivate?: () => void;
 }
 
 /**
@@ -115,7 +117,7 @@ export function CompareTable({ columns, rows, headLabel, labelledBy, caption }: 
         </thead>
         <tbody>
           {rows.map((row) => (
-            <tr key={row.key} className={styles.compareRow}>
+            <tr key={row.key} className={styles.compareRow} data-clickable={row.onActivate ? "" : undefined} onClick={row.onActivate ? (event) => { if (!(event.target as HTMLElement).closest("a, button")) row.onActivate!(); } : undefined}>
               <th scope="row" className={styles.compareHead}><span className={styles.compareTool}>{row.logo}<span className={styles.compareName}>{row.head}</span></span></th>
               {columns.map((column) => <td key={column.key} className={styles.compareCell} data-label={column.label} data-marks={column.marks || undefined}>{row.cells[column.key]}</td>)}
             </tr>
@@ -127,10 +129,11 @@ export function CompareTable({ columns, rows, headLabel, labelledBy, caption }: 
 }
 
 /** A yes-or-no fact: a tick or a dash, said in words to assistive tech. */
-export function CompareMark({ on, label }: { on: boolean; label: string }) {
+/** A yes or a no. `risk`: what a yes would mean is a power to change or lose things: the yes reads amber, never as good news. */
+export function CompareMark({ on, label, risk = false }: { on: boolean; label: string; risk?: boolean }) {
   return (
-    <span className={styles.mark} data-on={on || undefined}>
-      {on ? <Check aria-hidden="true" /> : <Minus aria-hidden="true" />}
+    <span className={styles.mark} data-on={on || undefined} data-risk={on && risk ? "" : undefined}>
+      {on ? (risk ? <AlertTriangle aria-hidden="true" /> : <Check aria-hidden="true" />) : <Minus aria-hidden="true" />}
       <span className={styles.sr}>{label}</span>
     </span>
   );

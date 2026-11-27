@@ -1,6 +1,6 @@
 import { cloneElement, type ReactElement, type ReactNode } from "react";
-import { BarChart3, FileText, Globe, Palette, PenLine, Receipt, Workflow } from "@/lib/icons";
-import { say, skillTitle, type Lang, type SkillCard } from "@/lib/agents";
+import { BarChart3, Cloud, FileText, Globe, Laptop2, Lock, Palette, PenLine, Plug, Receipt, Workflow } from "@/lib/icons";
+import { say, serverName, skillTitle, type Lang, type McpCard, type SkillCard } from "@/lib/agents";
 import type { ClientId } from "@/lib/agentClients";
 import { SkillMark, type AgentCardData } from "@/ds/SkillGuides/SkillGuides";
 import cardLines from "@/data/agents/card_lines.json";
@@ -38,3 +38,21 @@ export function refinedSkillCard(skill: SkillCard, lang: Lang): AgentCardData {
     refined: { publisher: skill.publisher, showPublisher: !skillTitle(skill, lang).toLowerCase().includes(skill.publisher.toLowerCase()), facts: label ? [{ icon: cloneElement(skillIcon(skill) as ReactElement, { size: 14, strokeWidth: 1.5 }), label }] : [], marks },
   };
 }
+
+/** The refined card of an MCP server (publisher, one request, hosting, sign-in, what it can change), the same on /agents and on the MCP hub. */
+export function refinedMcpCard(card: McpCard, lang: Lang, o: { mark: ReactNode; toolName: string; sibling: boolean; action?: ReactNode }): AgentCardData {
+  const en = lang === "en";
+  const auth = (card.auth ?? []).filter((a) => a !== "none");
+  const name = serverName(card, o.toolName, o.sibling, lang);
+  return {
+    key: card.slug, mark: o.mark, name, to: `/mcp/${card.slug}`, by: en ? `By ${card.publisher} · Official` : `Par ${card.publisher} · Officiel`,
+    text: cardLineOf("mcp", card.slug, lang) ?? [card.card ? say(lang, card.card) : "", say(lang, card.summary)].filter(Boolean).join(" "), foot: [],
+    ...(o.action ? { action: o.action } : {}),
+    refined: { publisher: card.publisher, showPublisher: !card.name.toLowerCase().includes(card.publisher.toLowerCase()) && !o.toolName.toLowerCase().includes(card.publisher.toLowerCase()), facts: [
+      ...(card.transport === "remote" ? [{ icon: <Cloud size={14} strokeWidth={1.5} />, label: en ? "Online" : "En ligne" }] : card.transport === "local" ? [{ icon: <Laptop2 size={14} strokeWidth={1.5} />, label: en ? "On computer" : "Sur ordinateur" }] : []),
+      ...(card.auth === undefined ? [] : [{ icon: <Lock size={14} strokeWidth={1.5} />, label: auth.length === 0 ? (en ? "None" : "Aucune") : auth[0] === "oauth" ? "OAuth" : (en ? "API key" : "Clé API") }]),
+      ...(!card.access_checked ? [] : card.access === "read" ? [{ dot: "read" as const, label: en ? "Read only" : "Lecture seule" }] : card.access === "read_write" ? [{ dot: "write" as const, label: en ? "Can change things" : "Peut modifier" }] : []),
+    ] },
+  };
+}
+export const MCP_MARK_FALLBACK = <Plug />;
