@@ -1172,6 +1172,19 @@
   letter-spacing: var(--tt-note-tracking);
 }
 
+/* The dots between the meta items sit on one line only: when the line would wrap (a phone), the items stack and no dot is left at a line's start or end. */
+@media (width <= 639px) {
+  .heroMeta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--tt-space-1);
+  }
+
+  .metaDot {
+    display: none;
+  }
+}
+
 .heroPublisher {
   display: inline-flex;
   gap: var(--tt-space-1);
