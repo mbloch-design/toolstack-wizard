@@ -281,9 +281,8 @@ tbody:first-of-type > .sectionRow > .section {
 
 /* The comparison table's column heads: sentence case, 12 medium, muted, like the figures' labels. */
 .compare .head {
-  color: var(--tt-meta);
+  color: var(--tt-ink);
   font: var(--tt-note-font);
-  font-size: var(--tt-count-small);
   font-weight: var(--tt-w-em);
   letter-spacing: var(--tt-note-tracking);
   text-transform: none;

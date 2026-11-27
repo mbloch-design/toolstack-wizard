@@ -772,9 +772,8 @@
 }
 
 .beforeAfterLabel {
-  color: var(--tt-meta);
+  color: var(--tt-ink);
   font: var(--tt-note-font);
-  font-size: var(--tt-count-small);
   font-weight: var(--tt-w-em);
   letter-spacing: var(--tt-note-tracking);
 }
@@ -857,9 +856,8 @@
 }
 
 .cues[data-plain] .cueLabel {
-  color: var(--tt-meta);
+  color: var(--tt-ink);
   font: var(--tt-note-font);
-  font-size: var(--tt-count-small);
   font-weight: var(--tt-w-em);
   letter-spacing: var(--tt-note-tracking);
   text-transform: none;
@@ -1389,16 +1387,14 @@
 
 /* Labels of the facts: 12, muted, in sentence case. */
 .factLabel {
-  color: var(--tt-meta);
+  color: var(--tt-ink);
   font: var(--tt-note-font);
-  font-size: var(--tt-count-small);
   letter-spacing: var(--tt-note-tracking);
 }
 
 .factNote {
-  color: var(--tt-meta);
+  color: var(--tt-ink);
   font: var(--tt-note-font);
-  font-size: var(--tt-count-small);
   letter-spacing: var(--tt-note-tracking);
 }
 
@@ -1596,9 +1592,8 @@
 }
 
 .hubNote {
-  color: var(--tt-meta);
+  color: var(--tt-ink);
   font: var(--tt-note-font);
-  font-size: var(--tt-count-small);
   letter-spacing: var(--tt-note-tracking);
 }
 
@@ -1908,9 +1903,8 @@
 }
 
 .filterLabel {
-  color: var(--tt-meta);
+  color: var(--tt-ink);
   font: var(--tt-note-font);
-  font-size: var(--tt-count-small);
   font-weight: var(--tt-w-em);
   letter-spacing: var(--tt-note-tracking);
 }
@@ -2476,8 +2470,9 @@
   display: inline-flex;
   gap: var(--tt-space-1);
   align-items: center;
-  color: var(--tt-meta);
-  font-size: var(--tt-count-small);
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
 }
 
 .verified {
@@ -2497,17 +2492,15 @@
 
 .agentCardMeta {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   gap: var(--tt-space-2);
   align-items: center;
   margin: auto 0 0;
   padding: 0;
-  color: var(--tt-meta);
-  font-family: var(--tt-read);
-  font-size: var(--tt-count-small);
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
   letter-spacing: var(--tt-note-tracking);
   list-style: none;
-  white-space: nowrap;
 }
 
 .agentCardMetaItem {
@@ -2650,7 +2643,7 @@
 }
 
 .compareLegend {
-  color: var(--tt-meta);
+  color: var(--tt-ink);
   font: var(--tt-note-font);
   letter-spacing: var(--tt-note-tracking);
 }

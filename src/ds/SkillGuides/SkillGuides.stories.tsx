@@ -80,7 +80,7 @@ export const CardsRefined: Story = {
 /** The end of « Outils pour l'IA »: the AI stacks (a need, its skills and servers with their kind, set-up, cost, trap), the one-minute FAQ, the trust band. */
 export const AgentsEnd: Story = {
   render: (_args, context) => <div style={{ display: "grid", gap: 96 }}>
-    <AgentsCompare lang={context.globals.lang} columns={agentsCompare(context.globals.lang)} marks={{ mcp: <span>N</span>, skill: <SkillMark square size={32} icon={<FileText size={20} />} /> }} />
+    <AgentsCompare lang={context.globals.lang} columns={agentsCompare(context.globals.lang)} marks={{ mcp: <Plug />, skill: <SkillMark square size={32} icon={<FileText size={20} />} /> }} />
     <AgentsTrust lang={context.globals.lang} link={link} checkedOn="2026-11-26" />
   </div>,
   play: async ({ canvasElement }) => {
