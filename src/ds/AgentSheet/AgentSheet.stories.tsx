@@ -298,7 +298,9 @@ export const CopierDepuisLEtape: Story = {
     await expect(canvas.getAllByRole("button", { name: fr ? "Copier la demande" : "Copy the request" }).length).toBeGreaterThan(0);
     // The address under the steps and every action identifier copy themselves; the French label does not.
     await expect(canvas.getByRole("button", { name: fr ? "Copier https://mcp.notion.com/mcp" : "Copy https://mcp.notion.com/mcp" })).toBeVisible();
-    const id = canvas.getByRole("button", { name: fr ? "Copier notion-delete-pages" : "Copy notion-delete-pages" });
+    // The identifiers live in « Détails techniques », folded: open it first.
+    await userEvent.click(canvas.getByRole("button", { name: fr ? /Détails techniques/ : /Technical details/ }));
+    const id = await canvas.findByRole("button", { name: fr ? "Copier notion-delete-pages" : "Copy notion-delete-pages" });
     await userEvent.click(id);
     await expect(writeText).toHaveBeenLastCalledWith("notion-delete-pages");
     await waitFor(() => expect(id).toHaveAttribute("data-copied"));

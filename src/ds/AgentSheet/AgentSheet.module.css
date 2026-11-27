@@ -216,7 +216,10 @@
 
 /* A column's marker inside a chapter (19/11, typographic rhythm): 12 in capitals, so the cards' titles lead under it. */
 .columnHead {
-  composes: eyebrow from "../atoms.module.css";
+  color: var(--tt-ink);
+  font: var(--tt-field-label-font);
+  font-weight: var(--tt-w-caps);
+  letter-spacing: 0;
 }
 
 @container (max-width: 640px) {
@@ -725,7 +728,7 @@
 }
 
 .sectionHead[data-alert] > svg {
-  color: var(--tt-overlap);
+  color: var(--tt-review-ink);
 }
 
 /* The count in superscript, the site's charter (the catalogue's titles): brand blue, the note's type, tabular. */
@@ -2660,6 +2663,8 @@
 }
 
 .accessPill {
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
   display: inline-flex;
   gap: var(--tt-space-2);
   align-items: center;
@@ -2738,4 +2743,20 @@
   display: flex;
   gap: var(--tt-space-2);
   align-items: center;
+}
+
+/* The technical details of an MCP sheet: each action with its identifier to copy. */
+.techIds {
+  display: grid;
+  gap: var(--tt-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.techId {
+  display: grid;
+  gap: var(--tt-space-1);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
 }

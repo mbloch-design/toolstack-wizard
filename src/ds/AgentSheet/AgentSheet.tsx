@@ -77,10 +77,15 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
     { id: "read", label: t("Lecture", "Read"), value: power(has("read"), false) },
     { id: "write", label: t("Modification", "Edit"), value: power(has("write"), true) },
     { id: "delete", label: t("Suppression", "Delete"), value: power(has("delete"), true) },
-    ...(planWord ? [{ id: "plan", label: t("Forfait", "Plan"), value: planWord }] : []),
     ...(sheet.transport ? [{ id: "where", label: t("Hébergement", "Hosting"), value: sheet.transport === "remote" ? t("En ligne", "Online") : t("Sur ordinateur", "On your computer") }] : []),
     ...(sheet.auth ? [{ id: "auth", label: t("Connexion", "Sign-in"), value: sheet.auth.filter((a) => a !== "none").length === 0 ? t("Aucune", "None") : sheet.auth[0] === "oauth" ? "OAuth" : t("Clé API", "API key") }] : []),
   ];
+  const verbs = (["read", "write", "delete"] as const).filter(has).map((kind) => ({ read: t("lire", "read"), write: t("modifier", "change"), delete: t("supprimer", "delete") })[kind]);
+  const joined = verbs.length > 1 ? `${verbs.slice(0, -1).join(", ")} ${t("et", "and")} ${verbs[verbs.length - 1]}` : verbs[0];
+  const powers = !verbs.length ? t("Il n'agit pas sur tes données.", "It does not act on your data.")
+    : has("write") || has("delete") ? t(`Il peut ${joined} tes données. Commence en lecture seule si possible.`, `It can ${joined} your data. Start read-only if you can.`)
+    : t("Il peut lire tes données, sans rien y modifier.", "It can read your data without changing anything.");
+  const planLine = sheet.plan === "all" ? t(`Inclus dans tous les forfaits ${toolName}`, `Included in every ${toolName} plan`) : sheet.plan === "paid" ? t(`Demande un forfait payant de ${toolName}`, `Needs a paid ${toolName} plan`) : sheet.plan === "specific" ? t(`Inclus dans certains forfaits ${toolName}`, `Included in some ${toolName} plans`) : undefined;
   return (
     <div className={styles.sheet} data-agent-sheet="mcp" data-layout="directory">
       <div className={styles.cols}>
@@ -138,16 +143,41 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
         </div>
 
         <aside className={styles.colAside} aria-label={t("Chiffres et actions", "Facts and actions")}>
-          <section className={styles.asideCard} aria-label={t("En chiffres", "At a glance")}>
-            <h2 className={styles.asideTitle}>{t("En bref", "At a glance")}</h2>
-            <dl className={styles.factList}>
-              {rows.map((row) => (
-                <div key={row.id} className={styles.factLine}>
-                  <dt className={styles.factLabel}>{row.label}</dt>
-                  <dd className={styles.factValue}>{row.value}</dd>
-                </div>
-              ))}
-            </dl>
+          <section className={styles.asideCard} aria-label={t("L'essentiel", "The essentials")}>
+            <h2 className={styles.asideTitle}>{t("L'essentiel", "The essentials")}</h2>
+            <div className={styles.essential}>
+              <h3 className={styles.asideSubtitle}>{t("Peut-il toucher à mes données ?", "Can it touch my data?")}</h3>
+              {accessWord && <p><span className={styles.accessPill}><span className={styles.accessDot} data-level={sheet.access === "read" ? "read" : "write"} aria-hidden="true" />{accessWord}</span></p>}
+              <p className={styles.factNote}>{powers}</p>
+            </div>
+            <div className={styles.essential}>
+              <h3 className={styles.asideSubtitle}>{t("Est-ce fiable ?", "Is it reliable?")}</h3>
+              <p className={`${styles.factNote} ${styles.officialLine}`}><BadgeCheck size={14} strokeWidth={1.5} role="img" aria-label={t("Éditeur officiel", "Official publisher")} />{t(`Officiel, publié par ${sheet.publisher}`, `Official, published by ${sheet.publisher}`)}</p>
+            </div>
+            {planLine && (
+              <div className={styles.essential}>
+                <h3 className={styles.asideSubtitle}>{t("Combien ça coûte ?", "What does it cost?")}</h3>
+                <p className={styles.factNote}>{planLine}</p>
+              </div>
+            )}
+            <Fold label={t("Détails techniques", "Technical details")} group>
+              <div className={styles.techDetails}>
+                <dl className={styles.factList}>
+                  {rows.map((row) => (
+                    <div key={row.id} className={styles.factLine}>
+                      <dt className={styles.factLabel}>{row.label}</dt>
+                      <dd className={styles.factValue}>{row.value}</dd>
+                    </div>
+                  ))}
+                  {clients.length > 0 && <div className={styles.factLine}><dt className={styles.factLabel}>{t("Assistants", "Assistants")}</dt><dd className={styles.factValue}>{[...everyday.map((client) => clientLabel(client, lang)), ...(hasCode ? [t("outils de code", "coding tools")] : [])].join(", ")}</dd></div>}
+                </dl>
+                {(sheet.tools ?? []).length > 0 && (
+                  <ul className={styles.techIds} aria-label={t("Actions et identifiants", "Actions and identifiers")}>
+                    {(sheet.tools ?? []).map((tool) => <li key={tool.name} className={styles.techId}><span>{say(lang, tool)}</span><CopyText value={tool.name} lang={lang} /></li>)}
+                  </ul>
+                )}
+              </div>
+            </Fold>
           </section>
           <section className={styles.asideCard} aria-label={t("Copier pour ton assistant", "Copy for your assistant")}>
             <CopyMenu sheet={sheet} lang={lang} toolName={toolName} pageUrl={pageUrl} />
@@ -190,11 +220,6 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
               </Chapter>
             )}
 
-          </Chapters>
-        </div>
-      </div>
-      <div className={styles.relatedBlock}>
-        <Chapters compact>
             <Chapter chapter="control" width="wide" title={t("Garder la main", "Stay in control")}
               lead={t("L'assistant n'a jamais plus de droits que ton compte.", "The assistant never has more rights than your account.")}>
               <ControlColumns sheet={sheet} lang={lang} />
@@ -214,7 +239,8 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
             <Chapter chapter="annex" tone="notes" width="wide">
               <Sources lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${sheet.publisher}`, `At ${sheet.publisher}`), links: pageTitles(sheet.sources, lang) }]} />
             </Chapter>
-        </Chapters>
+          </Chapters>
+        </div>
       </div>
     </div>
   );
@@ -1208,7 +1234,7 @@ const LIST_ORDER = ["delete", "pay", "send", "write", "read"] as const;
 type Kind = (typeof LIST_ORDER)[number];
 
 const CONTROL_ICON = { account: <UserRound />, admin: <Settings2 />, cut: <LogOut />, confirm: <CheckCircle2 />, limit: <ShieldCheck />, read: <Eye />, cost: <Gauge />, log: <ListChecks /> } as const;
-const KIND_ICON = { delete: <Trash2 />, pay: <CreditCard />, send: <Mail />, write: <Pencil />, read: <Eye /> } as const;
+const KIND_ICON = { delete: <AlertTriangle />, pay: <AlertTriangle />, send: <Mail />, write: <Pencil />, read: <Eye /> } as const;
 
 /**
  * One entry of « Garder la main », the same shape on both sides (step 8b, 18/11/2026): an icon in a round, its title on
@@ -1247,7 +1273,7 @@ function ControlColumns({ sheet, lang }: { sheet: McpSheet; lang: Lang }) {
       {kind === "read" && <span className={styles.sectionNote}>{t("Sans effet sur tes données", "No effect on your data")}</span>}
     </span>;
     const rows = own.length
-      ? own.map((tool) => ({ key: tool.name, kind: tool.kind, cells: [say(lang, tool), <CopyText key={tool.name} value={tool.name} lang={lang} />] }))
+      ? own.map((tool) => ({ key: tool.name, kind: tool.kind, cells: [say(lang, tool)] }))
       : line ? [{ key: `${kind}-line`, cells: [<span key="line" className={styles.text}>{raise(say(lang, line))}.</span>] }] : [];
     return { key: kind, group: kind, head, rows, visible: 6, hideLabel: t("Réduire", "Show less"),
       showLabel: (n: number) => t(`Voir ${n === 1 ? "l'autre action" : `les ${n} autres actions`}`, `Show ${n === 1 ? "the other action" : `the ${n} other actions`}`) };
@@ -1259,7 +1285,7 @@ function ControlColumns({ sheet, lang }: { sheet: McpSheet; lang: Lang }) {
         {/* The grouped tools' note, once, under the title (8 below it). */}
         {sheet.tools_note && <p className={styles.meta}>{say(lang, sheet.tools_note)}</p>}
       </div>
-      <Table labelledBy={`${id}-can`} columns={[t("Action", "Action"), t("Identifiant", "Identifier")]} sections={sections} />
+      <Table labelledBy={`${id}-can`} columns={[t("Action", "Action"), t("Effet", "Effect")]} sections={sections} />
       {tools.length > 0 && <p className={styles.meta}>{t("Actions telles que l'éditeur les documente.", "Actions as the vendor documents them.")}</p>}
     </section>
   );

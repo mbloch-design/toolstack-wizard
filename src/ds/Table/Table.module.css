@@ -39,6 +39,9 @@
 
 .cell {
   padding: var(--tt-space-4) 0;
+  color: var(--tt-ink);
+  font: var(--tt-text-font);
+  letter-spacing: var(--tt-text-tracking);
   vertical-align: baseline;
 }
 
