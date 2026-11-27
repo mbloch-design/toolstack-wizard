@@ -70,3 +70,24 @@
     padding: var(--tt-space-4);
   }
 }
+
+/* In a main column narrower than 840 (the directory-style sheets): one row per situation, the drawing at the left, the title and the request at the right. */
+@container directory (max-width: 839px) {
+  .situation {
+    grid-row: auto;
+    grid-template-rows: none;
+    grid-template-columns: calc(2 * var(--tt-space-16) + var(--tt-space-8)) minmax(0, 1fr);
+    column-gap: var(--tt-space-5);
+    align-items: start;
+  }
+
+  .situation > svg,
+  .situation > .situationIcon {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+  }
+
+  .situation > :not(svg, .situationIcon) {
+    grid-column: 2;
+  }
+}

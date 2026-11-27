@@ -34,7 +34,6 @@ import styles from "./AgentSheet.module.css";
  */
 
 const raise = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
-const STORE_KEY = "tooltrim.agents.client";
 /** The capability's verb as a tag, the same words as the action list (reading said too, here). */
 /** The consequence of an action, in the section's one vocabulary (17/11). */
 const ABILITY_TAG = CONSEQUENCE;
@@ -425,18 +424,8 @@ function PlugChapter({ sheet, lang, toolName }: { sheet: McpSheet; lang: Lang; t
   const clients = clientsOf(sheet);
   const main = clients.filter((client) => (["claude", "chatgpt", "gemini"] as ClientId[]).includes(client));
   const [current, setCurrent] = useState<ClientId | undefined>(clients[0]);
-  useEffect(() => {
-    try {
-      const stored = window.localStorage.getItem(STORE_KEY) as ClientId | null;
-      if (stored && clients.includes(stored)) setCurrent(stored);
-    } catch { /* storage refused: the first choice stays */ }
-    // The stored choice is read once, after hydration.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-  const choose = (client: ClientId) => {
-    setCurrent(client);
-    try { window.localStorage.setItem(STORE_KEY, client); } catch { /* the page works without it */ }
-  };
+  // The first assistant (Claude when the sheet documents it) opens first, on every sheet: no choice is carried from one sheet to the next.
+  const choose = (client: ClientId) => setCurrent(client);
   if (!clients.length || !current) {
     return <p className={styles.reading}>{t(`${toolName} ne détaille pas son branchement : suis sa documentation, en lien dans les sources.`, `${toolName} does not detail its setup: follow its documentation, linked in the sources.`)}</p>;
   }
@@ -1246,9 +1235,8 @@ function ControlColumns({ sheet, lang }: { sheet: McpSheet; lang: Lang }) {
         {sheet.tools_note && <p className={styles.meta}>{say(lang, sheet.tools_note)}</p>}
       </div>
       {tools.length > 0
-        ? <Fold label={t(`Voir les ${tools.length} actions (avec leur identifiant)`, `See the ${tools.length} actions (with their identifier)`)}><Table labelledBy={`${id}-can`} columns={[t("Action et identifiant", "Action and identifier"), ""]} sections={sections} /></Fold>
+        ? <Fold label={t(`Voir les ${tools.length} actions (avec leur identifiant)`, `See the ${tools.length} actions (with their identifier)`)}><p className={styles.meta}>{t("Actions telles que l'éditeur les documente.", "Actions as the vendor documents them.")}</p><Table labelledBy={`${id}-can`} columns={[t("Action et identifiant", "Action and identifier"), ""]} sections={sections} /></Fold>
         : <Table labelledBy={`${id}-can`} columns={[t("Action", "Action"), t("Effet", "Effect")]} sections={sections} />}
-      {tools.length > 0 && <p className={styles.meta}>{t("Actions telles que l'éditeur les documente.", "Actions as the vendor documents them.")}</p>}
     </section>
   );
   const safeguards = count > 0 && (

@@ -100,8 +100,9 @@ export const Notion: Story = {
       await expect(art.querySelector("text")).toBeNull();
       const box = art.getBoundingClientRect(), eyebrow = card.querySelector("p")!.getBoundingClientRect();
       await expect(Math.round(box.height)).toBe(96);
-      await expect(Math.round(eyebrow.top - box.bottom)).toBe(24);
-      await expect(Math.abs(box.left - eyebrow.left)).toBeLessThan(3);
+      // In a column of 840 or more the drawing sits above the text (24 over the eyebrow, on its edge); in a narrower one it is beside it.
+      if (eyebrow.top >= box.bottom) { await expect(Math.round(eyebrow.top - box.bottom)).toBe(24); await expect(Math.abs(box.left - eyebrow.left)).toBeLessThan(3); }
+      else await expect(eyebrow.left).toBeGreaterThan(box.right);
     }
     // Tabs (step 8c): the assistants, then « Outil de code ▾ » and its menu.
     await expect(canvas.getByRole("tab", { name: /Claude/ })).toHaveAttribute("aria-selected", "true");

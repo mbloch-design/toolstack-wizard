@@ -955,6 +955,11 @@
   min-width: 0;
 }
 
+/* The main column is a named container: its inner grids answer to its own width, not the window's. */
+.colHead {
+  container: directory / inline-size;
+}
+
 .colMain {
   order: 2;
 }
@@ -1340,7 +1345,7 @@
   letter-spacing: var(--tt-text-tracking);
 }
 
-@media (width >= 640px) {
+@container directory (min-width: 560px) {
   .forGrid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0 var(--tt-space-6);
@@ -2834,12 +2839,12 @@
   flex: none;
 }
 
-/* The situations on the directory-style sheets: one column, three side by side from 1100 (never a half-empty row). */
+/* The situations: three side by side once the main column holds 840, else one row each (see the situation card). */
 .sheet[data-layout="directory"] .cards {
   grid-template-columns: minmax(0, 1fr);
 }
 
-@media (width >= 1100px) {
+@container directory (min-width: 840px) {
   .sheet[data-layout="directory"] .cards {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
@@ -2856,9 +2861,14 @@
   gap: var(--tt-space-5) var(--tt-space-6);
 }
 
-@media (width >= 900px) {
+@container directory (min-width: 560px) {
   .sheet[data-layout="directory"] .adviceCards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* An odd count: the last card takes the whole row, never a lone half. */
+  .sheet[data-layout="directory"] .adviceCards > :last-child:nth-child(odd) {
+    grid-column: 1 / -1;
   }
 }
 
