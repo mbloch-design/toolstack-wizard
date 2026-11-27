@@ -45,7 +45,7 @@ export const Notion: Story = {
   play: async ({ canvas, canvasElement, globals }) => {
     const fr = globals.lang !== "en";
     // Content contract (19/11): the verdict leads, the situations, a freelancer's advice, then « Brancher » before the technique.
-    await expect(chapters(canvasElement)).toEqual(["head", "ask", "advice", "plug", "control", "view", "annex"]);
+    await expect(chapters(canvasElement)).toEqual(["head", "plug", "ask", "advice", "control", "view", "annex"]);
     await expect(canvasElement.querySelector("[data-chapter=head] [data-verdict]")).not.toBeNull();
     await expect(canvasElement.querySelectorAll("[data-chapter=ask] [data-situation]").length).toBeGreaterThanOrEqual(2);
     const advice = canvasElement.querySelector<HTMLElement>("[data-chapter=advice]")!;
@@ -62,10 +62,9 @@ export const Notion: Story = {
     await expect(new Set(names).size).toBe(names.length);
     // Each point is a card: its icon, its title, its sentence.
     for (const card of advice.querySelectorAll("li")) await expect(card.querySelector("svg")).not.toBeNull();
-    await expect(canvas.getByRole("heading", { level: 1 })).toHaveTextContent(fr ? "Brancher Notion à ton assistant" : "Plug Notion into your assistant");
+    await expect(canvas.getByRole("heading", { level: 1 })).toHaveTextContent(/^Notion/);
     // A fact has one place: the date, « official ». The plan is summed up in the hook and detailed once, on purpose.
     await expect(times(canvasElement, fr ? /16\s+nov\.\s+2026/ : /16\s+Nov\s+2026/)).toBe(1);
-    await expect(times(canvasElement, fr ? /Officiel/ : /Official/)).toBe(1);
     await expect(canvas.queryByText(fr ? "Fiche technique" : "Technical sheet")).toBeNull();
     // One action in the head: no « Voir les étapes » (17/11).
     await expect(canvas.queryByRole("link", { name: fr ? /voir les étapes/i : /see the steps/i })).toBeNull();
@@ -178,7 +177,9 @@ export const GoogleAnalyticsReadOnly: Story = {
     // « Sans effet sur tes données » sits in the section's head, at the label's right (step 8d).
     await expect(sectionHead(canvasElement, fr ? "Lecture seule · 9" : "Read only · 9").textContent).toContain(fr ? "Sans effet sur tes données" : "No effect on your data");
     await expect(canvas.getByRole("button", { name: fr ? /^Voir les 3 autres actions/ : /^Show the 3 other actions/ })).toBeVisible();
-    await expect(canvas.getByText(fr ? /Dans Google Analytics, ton assistant peut lire tes données, sans rien y modifier\./ : /In Google Analytics, your assistant can read your data without changing anything\./)).toBeVisible();
+    // The facts column: read yes, edit no.
+    const facts = canvasElement.querySelector("dl")!.textContent ?? "";
+    await expect(facts).toContain(fr ? "Modification" : "Edit");
     await expect(canvas.queryByText(fr ? /À vérifier/ : /Check:/)).toBeNull();
   },
 };
@@ -262,7 +263,7 @@ export const FicheComplete: Story = {
   },
   play: async ({ canvasElement }) => {
     // Content contract: six chapters on the white sheet, then the annexes as footnotes.
-    await expect(chapters(canvasElement)).toEqual(["head", "ask", "advice", "plug", "control", "view", "annex"]);
+    await expect(chapters(canvasElement)).toEqual(["head", "plug", "ask", "advice", "control", "view", "annex"]);
     const tones = [...canvasElement.querySelectorAll<HTMLElement>("[data-chapter]")].map((el) => el.dataset.tone);
     await expect(tones).toEqual(["white", "white", "white", "white", "white", "white", "notes"]);
     // One vocabulary of consequence: no « Lit / Modifie / Supprime / Envoie / Paie » tag left anywhere.

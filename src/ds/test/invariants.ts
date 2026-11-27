@@ -195,7 +195,7 @@ export function assertLayout(root: HTMLElement) {
   const problems = [
     ...brokenWords(root).map((word) => `mot coupé : « ${word} »`),
     ...splitUnits(root).map((unit) => `unité séparée : « ${unit} »`),
-    ...overflowing(root).map((el) => `débordement : <${el.tagName.toLowerCase()} class="${el.className}">`),
+    ...overflowing(root).map((el) => `débordement : <${el.tagName.toLowerCase()} class="${el.className}"> « ${(el.textContent ?? "").slice(0, 30)} » dans <${(el.parentElement?.className ?? "").toString().slice(0, 30)}> ${Math.round(el.getBoundingClientRect().left)}-${Math.round(el.getBoundingClientRect().right)} / ${Math.round(el.parentElement!.getBoundingClientRect().left)}-${Math.round(el.parentElement!.getBoundingClientRect().right)}`),
     ...stretchedLinks(root).map((el) => `lien étiré : « ${el.textContent ?? ""} »`),
     ...chapterGaps(root).map((gap) => `écart de chapitre dans un chapitre : ${gap}`),
     ...emptyColumns(root).map((label) => `colonne vide dans une rangée de cartes : « ${label} »`),

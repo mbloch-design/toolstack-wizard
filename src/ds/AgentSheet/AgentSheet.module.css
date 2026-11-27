@@ -433,7 +433,7 @@
 .menu {
   position: absolute;
   inset-block-start: calc(100% + var(--tt-space-2));
-  inset-inline-start: 0;
+  inset-inline-end: 0;
   z-index: 5;
   display: grid;
   gap: var(--tt-space-1);
@@ -2458,6 +2458,7 @@
 .installSteps {
   display: grid;
   gap: var(--tt-space-5);
+  max-width: 680px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -2505,4 +2506,16 @@
 
 .skillFiles > * {
   margin: 0;
+}
+
+.factYes {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+  color: var(--tt-gain-ink);
+}
+
+/* A step's buttons give a little slack: the button follows the pointer by a few pixels and must stay inside its row. */
+.stepBody .buttonRow {
+  padding: var(--tt-space-1);
 }

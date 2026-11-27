@@ -1,5 +1,6 @@
 import { useEffect, useId, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { ArrowDown, BadgeCheck, ChevronRight, Download, Lightbulb, Scale, Star, Check, CheckCircle2, ChevronDown, Code2, Copy, CreditCard, ExternalLink, Eye, FileText, Flag, Gauge, ListChecks, LogOut, Mail, Pencil, Plug, Settings2, ShieldCheck, Trash2, UserRound, X, ArrowUpRight, Handshake, ListChecks as Checklist, Receipt, Megaphone, MessageSquare, Link2, Wallet, Tag, Database, PenLine, MessageCircle, Clock, Shield, PenTool, RefreshCw, Palette, SlidersHorizontal, WandSparkles, Boxes, Euro, Lock, ShieldAlert, Ban, MessagesSquare, BarChart3, ShoppingCart, Workflow, ClipboardCheck, Globe, Search, Share2, Clock3 } from "@/lib/icons";
+import type { AgentCapabilityKind } from "@/data/types";
 import { getToolLogoSources } from "@/lib/toolLogos";
 import {
   CONSEQUENCE, SAFETY_WORDS, formatBytes, formatCount, safetyLevel, clientName, forEveryone, isCopyRow, say, skillTitle, typo,
@@ -59,100 +60,150 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
   // The reader's assistant, its mark beside each request (a conversation).
   const [assistant] = useAgentAssistant();
   const assistantMark: ClientId = assistant === "other" ? "any" : assistant;
+  const has = (kind: AgentCapabilityKind) => !!sheet.capabilities?.some((line) => line.kind === kind);
+  const clients = clientsOf(sheet);
+  const everyday = clients.filter((client) => (["claude", "chatgpt", "gemini", "copilot"] as ClientId[]).includes(client));
+  const hasCode = clients.some((client) => !everyday.includes(client));
+  const accessWord = sheet.access_checked ? (sheet.access === "read" ? t("Lecture seule", "Read only") : sheet.access === "read_write" ? t("Peut modifier", "Can change things") : undefined) : undefined;
+  const planWord = ({ all: t("Tous", "All"), paid: t("Payant", "Paid"), specific: t("Certains", "Some") } as Record<string, string>)[sheet.plan];
+  const yes = (on: boolean) => on ? <span className={styles.factYes}><Check size={14} strokeWidth={1.5} aria-hidden="true" />{t("Oui", "Yes")}</span> : <span>{t("Non", "No")}</span>;
+  const rows: { id: string; label: string; value: ReactNode }[] = [
+    { id: "read", label: t("Lecture", "Read"), value: yes(has("read")) },
+    { id: "write", label: t("Modification", "Edit"), value: yes(has("write")) },
+    { id: "delete", label: t("Suppression", "Delete"), value: yes(has("delete")) },
+    ...(planWord ? [{ id: "plan", label: t("Forfait", "Plan"), value: planWord }] : []),
+    ...(sheet.transport ? [{ id: "where", label: t("Hébergement", "Hosting"), value: sheet.transport === "remote" ? t("En ligne", "Online") : t("Sur ordinateur", "On your computer") }] : []),
+    ...(sheet.auth ? [{ id: "auth", label: t("Connexion", "Sign-in"), value: sheet.auth.filter((a) => a !== "none").length === 0 ? t("Aucune", "None") : sheet.auth[0] === "oauth" ? "OAuth" : t("Clé API", "API key") }] : []),
+    ...(clients.length ? [{ id: "clients", label: t("Assistants", "Assistants"), value: [...everyday.map((client) => clientLabel(client, lang)), ...(hasCode ? [t("outils de code", "coding tools")] : [])].join(", ") }] : []),
+  ];
   return (
-    <div className={styles.sheet} data-agent-sheet="mcp">
-      <Chapters>
-        {/* 1. The head, one left edge: logo and title, the hook, the actions, the trust line. */}
-        <Chapter chapter="head" as="header">
-          <div className={styles.titleRow}>
-            {logo && <span className={styles.titleLogo} aria-hidden="true">{logo}</span>}
-            <h1 className={styles.title}>{title}</h1>
-          </div>
-          {/* A freelancer's advice (19/11/2026): the verdict leads, the facts of the hook follow. */}
-          {advice ? <>
-            <p className={styles.lead} data-verdict="">{raise(say(lang, advice.verdict))}</p>
-            <p className={styles.reading}>{hookSentence(sheet, toolName, lang)}</p>
-          </> : <p className={styles.lead}>{hookSentence(sheet, toolName, lang)}</p>}
-          {sheet.note && <p className={styles.reading}>{say(lang, sheet.note)}</p>}
-          <div className={styles.actions}>
+    <div className={styles.sheet} data-agent-sheet="mcp" data-layout="directory">
+      <div className={styles.cols}>
+        <div className={styles.colHead}>
+          <Chapters compact>
+            {/* 1. The head, one left edge: the tile, the name and its promise, one meta line, the assistants. */}
+            <Chapter chapter="head" as="header">
+              <div className={styles.skillHero}>
+                {logo && <span className={styles.heroTile} aria-hidden="true">{logo}</span>}
+                <div className={styles.heroTitles}>
+                  <div className={styles.heroNameRow}>
+                    <h1 className={styles.title}>{toolName}</h1>
+                    <ul className={styles.tagList} aria-label={t("Type", "Kind")}><li className={styles.tagItem}>{t("Serveur MCP", "MCP server")}</li></ul>
+                  </div>
+                  <p className={styles.lead} {...(advice ? { "data-verdict": "" } : {})}>{advice ? raise(say(lang, advice.verdict)) : hookSentence(sheet, toolName, lang)}</p>
+                </div>
+                {sheet.note && <p className={styles.reading}>{say(lang, sheet.note)}</p>}
+                <p className={styles.heroMeta}>
+                  <span className={styles.heroPublisher}>{sheet.publisher}<BadgeCheck size={14} strokeWidth={1.5} role="img" aria-label={t("Éditeur officiel", "Official publisher")} /></span>
+                  {accessWord && <><span className={styles.metaDot} aria-hidden="true">·</span><span>{accessWord}</span></>}
+                  <span className={styles.metaDot} aria-hidden="true">·</span>
+                  <span>{t(`vérifié le ${shortDate(sheet.verified_on, lang)}`, `checked on ${shortDate(sheet.verified_on, lang)}`)}</span>
+                </p>
+                {clients.length > 0 && (
+                  <div className={styles.heroWorks}>
+                    <span className={styles.cueLabel}>{t("Fonctionne avec", "Works with")}</span>
+                    <ul className={styles.worksMarks}>
+                      {everyday.map((client) => <li key={client} className={styles.workItem}><ClientMark client={client} size={16} /><span>{clientLabel(client, lang)}</span></li>)}
+                      {hasCode && <li className={styles.workItem}><Code2 size={16} strokeWidth={1.5} aria-hidden="true" /><span>{t("Outil de code", "Coding tool")}</span></li>}
+                    </ul>
+                  </div>
+                )}
+              </div>
+            </Chapter>
+
+            {/* 2. Plug it in, for the place you use AI (one level of tabs). */}
+            <Chapter id={plugId} chapter="plug" title={t(`Brancher ${toolName}`, `Plug in ${toolName}`)}>
+              <PlugChapter sheet={sheet} lang={lang} toolName={toolName} />
+              {sheet.plan_words?.advanced && (
+                <p className={styles.meta}>{t("Selon ton forfait. ", "Depending on your plan. ")}{raise(say(lang, sheet.plan_words.advanced).replace(/^(En plus, |On top, )/, ""))}</p>
+              )}
+              {sheet.troubleshoot && <Disclosure label={t("Si ça ne marche pas", "If it does not work")}>
+                <ul className={styles.sentences}>{sheet.troubleshoot.map((line) => <li key={line.fr} className={styles.reading}>{say(lang, line)}</li>)}</ul>
+              </Disclosure>}
+            </Chapter>
+          </Chapters>
+        </div>
+
+        <aside className={styles.colAside} aria-label={t("Chiffres et actions", "Facts and actions")}>
+          <section className={styles.asideCard} aria-label={t("En chiffres", "At a glance")}>
+            <h2 className={styles.asideTitle}>{t("En bref", "At a glance")}</h2>
+            <dl className={styles.factList}>
+              {rows.map((row) => (
+                <div key={row.id} className={styles.factLine}>
+                  <dt className={styles.factLabel}>{row.label}</dt>
+                  <dd className={styles.factValue}>{row.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+          <section className={styles.asideCard} aria-label={t("Copier pour ton assistant", "Copy for your assistant")}>
+            <h2 className={styles.asideSubtitle}>{t("Copier pour ton assistant", "Copy for your assistant")}</h2>
             <CopyMenu sheet={sheet} lang={lang} toolName={toolName} pageUrl={pageUrl} />
-          </div>
-          <p className={styles.trust}>{t(`Officiel, publié par ${sheet.publisher} · vérifié le ${shortDate(sheet.verified_on, lang)}`, `Official, published by ${sheet.publisher} · checked on ${shortDate(sheet.verified_on, lang)}`)}</p>
-        </Chapter>
+          </section>
+        </aside>
 
-        {/* 2. What you could ask: reading first, the one that writes last with what to check. */}
-        {advice && (
-          <Chapter chapter="ask" width="wide" title={t("Ce que ça change pour toi", "What changes for you")}
-            lead={t("Des situations de tous les jours, et ce qu'il suffit d'écrire à ton assistant.", "Everyday situations, and what to write to your assistant.")}>
-            <ol className={styles.cards}>
-              {advice.situations.map((situation) => (
-                <SituationCard key={situation.ask.fr} situation={situation} lang={lang} />
-              ))}
-            </ol>
-          </Chapter>
-        )}
-        {!advice && asks.length > 0 && (
-          <Chapter chapter="ask" width="wide" title={t("Ce que tu pourras lui demander", "What you could ask it")}
-            lead={t("Commence par des demandes qui ne font que lire ; passe à l'écriture une fois en confiance.", "Start with requests that only read; move on to writing once you trust it.")}>
-            {/* The same template as « Brancher » (step 8c): a number, where it stands in the progression, what it does, then
-                the request as the message to send, what to check, and the copy button at the foot of every card. */}
-            <ol className={styles.cards}>
-              {asks.map((ask, index) => (
-                <li key={ask.words.fr} className={styles.askCard} data-kind={ask.kind}>
-                  <span className={styles.stepNumber} aria-hidden="true">{index + 1}</span>
-                  <p className={styles.askStage}>{ask.kind === "write" ? t("Ensuite", "Then") : t("Pour commencer", "To start")}</p>
-                  {ask.kind && <p className={styles.askKind} data-kind={ask.kind}>{KIND_ICON[ask.kind]}{say(lang, ABILITY_TAG[ask.kind])}</p>}
-                  <Prompt size="lead" text={lang === "en" ? ask.words.en : ask.words.fr} lang={lang} mark={<ClientMark client={assistantMark} size={20} />}
-                    note={ask.check && <p className={styles.check}><CheckCircle2 aria-hidden="true" /><span><span className={styles.strong}>{t("À vérifier", "Check")}</span>{t(" : ", ": ")}{lower(say(lang, ask.check))}</span></p>} />
-                </li>
-              ))}
-            </ol>
-          </Chapter>
-        )}
+        <div className={styles.colMain}>
+          <Chapters compact>
+            {/* What you could ask: reading first, the one that writes last with what to check. */}
+            {advice && (
+              <Chapter chapter="ask" width="wide" title={t("Ce que ça change pour toi", "What changes for you")}
+                lead={t("Des situations de tous les jours, et ce qu'il suffit d'écrire à ton assistant.", "Everyday situations, and what to write to your assistant.")}>
+                <ol className={styles.cards}>
+                  {advice.situations.map((situation) => (
+                    <SituationCard key={situation.ask.fr} situation={situation} lang={lang} />
+                  ))}
+                </ol>
+              </Chapter>
+            )}
+            {!advice && asks.length > 0 && (
+              <Chapter chapter="ask" width="wide" title={t("Ce que tu pourras lui demander", "What you could ask it")}
+                lead={t("Commence par des demandes qui ne font que lire ; passe à l'écriture une fois en confiance.", "Start with requests that only read; move on to writing once you trust it.")}>
+                <ol className={styles.cards}>
+                  {asks.map((ask, index) => (
+                    <li key={ask.words.fr} className={styles.askCard} data-kind={ask.kind}>
+                      <span className={styles.stepNumber} aria-hidden="true">{index + 1}</span>
+                      <p className={styles.askStage}>{ask.kind === "write" ? t("Ensuite", "Then") : t("Pour commencer", "To start")}</p>
+                      {ask.kind && <p className={styles.askKind} data-kind={ask.kind}>{KIND_ICON[ask.kind]}{say(lang, ABILITY_TAG[ask.kind])}</p>}
+                      <Prompt size="lead" text={lang === "en" ? ask.words.en : ask.words.fr} lang={lang} mark={<ClientMark client={assistantMark} size={20} />}
+                        note={ask.check && <p className={styles.check}><CheckCircle2 aria-hidden="true" /><span><span className={styles.strong}>{t("À vérifier", "Check")}</span>{t(" : ", ": ")}{lower(say(lang, ask.check))}</span></p>} />
+                    </li>
+                  ))}
+                </ol>
+              </Chapter>
+            )}
 
-        {/* From one freelancer to another (19/11/2026): what works and what gets stuck, before the how-to. */}
-        {advice && (
-          <Chapter chapter="advice" width="wide" title={t("D'un free à l'autre", "From one freelancer to another")} lead={say(lang, advice.intro)}>
-            <AdviceText advice={advice} lang={lang} />
-          </Chapter>
-        )}
+            {advice && (
+              <Chapter chapter="advice" width="wide" title={t("D'un free à l'autre", "From one freelancer to another")} lead={say(lang, advice.intro)}>
+                <AdviceText advice={advice} lang={lang} />
+              </Chapter>
+            )}
 
-        {/* 3. Plug it in, for the place you use AI. */}
-        <Chapter id={plugId} chapter="plug" width="wide" title={t(`Brancher ${toolName}`, `Plug in ${toolName}`)}
-          lead={t("Choisis ton assistant : les étapes s'adaptent.", "Pick your assistant: the steps follow.")}>
-          <PlugChapter sheet={sheet} lang={lang} toolName={toolName} />
-          {sheet.plan_words?.advanced && (
-            <p className={styles.reading}><span className={styles.strong}>{t("Selon ton forfait.", "Depending on your plan.")}</span> {raise(say(lang, sheet.plan_words.advanced).replace(/^(En plus, |On top, )/, ""))}</p>
-          )}
-          {sheet.troubleshoot && <Disclosure label={t("Si ça ne marche pas", "If it does not work")}>
-            <ul className={styles.sentences}>{sheet.troubleshoot.map((line) => <li key={line.fr} className={styles.reading}>{say(lang, line)}</li>)}</ul>
-          </Disclosure>}
-        </Chapter>
+          </Chapters>
+        </div>
+      </div>
+      <div className={styles.relatedBlock}>
+        <Chapters compact>
+            <Chapter chapter="control" width="wide" title={t("Garder la main", "Stay in control")}
+              lead={t("L'assistant n'a jamais plus de droits que ton compte.", "The assistant never has more rights than your account.")}>
+              <ControlColumns sheet={sheet} lang={lang} />
+            </Chapter>
 
-        {/* 4. Stay in control: what it can do (with the documented actions), and your safeguards. */}
-        <Chapter chapter="control" width="wide" title={t("Garder la main", "Stay in control")}
-          lead={t("L'assistant n'a jamais plus de droits que ton compte.", "The assistant never has more rights than your account.")}>
-          <ControlColumns sheet={sheet} lang={lang} />
-        </Chapter>
-
-        {/* 5. Our view: two verdict cards, then « Pour aller plus loin », three cards on one template. */}
-        {sheet.for && sheet.not_for && (
-          <Chapter chapter="view" width="wide" title={t("Notre avis", "Our view")}>
-            <div className={styles.view}>
-              <ToneCards>
-                <ToneCard tone="gain" icon={<Check />} title={t("Utile si", "Useful if")}>{raise(say(lang, sheet.for))}</ToneCard>
-                <ToneCard tone="caution" icon={<X />} title={t("Moins utile si", "Less useful if")}>{raise(say(lang, sheet.not_for))}</ToneCard>
-              </ToneCards>
-              {related}
-            </div>
-          </Chapter>
-        )}
-
-        {/* 6. Footnotes: the sources on one line and « Signaler une erreur ». */}
-        <Chapter chapter="annex" tone="notes" width="wide">
-          <Sources lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${sheet.publisher}`, `At ${sheet.publisher}`), links: pageTitles(sheet.sources, lang) }]} />
-        </Chapter>
-      </Chapters>
+            {sheet.for && sheet.not_for && (
+              <Chapter chapter="view" width="wide" title={t("Notre avis", "Our view")}>
+                <div className={styles.view}>
+                  <ToneCards>
+                    <ToneCard tone="gain" icon={<Check />} title={t("Utile si", "Useful if")}>{raise(say(lang, sheet.for))}</ToneCard>
+                    <ToneCard tone="caution" icon={<X />} title={t("Moins utile si", "Less useful if")}>{raise(say(lang, sheet.not_for))}</ToneCard>
+                  </ToneCards>
+                  {related}
+                </div>
+              </Chapter>
+            )}
+            <Chapter chapter="annex" tone="notes" width="wide">
+              <Sources lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${sheet.publisher}`, `At ${sheet.publisher}`), links: pageTitles(sheet.sources, lang) }]} />
+            </Chapter>
+        </Chapters>
+      </div>
     </div>
   );
 }
@@ -395,15 +446,19 @@ function PlugChapter({ sheet, lang, toolName }: { sheet: McpSheet; lang: Lang; t
       {...(rest.length ? { more: { label: t("Outil de code", "Coding tool"), short: t("Code", "Code"), icon: <Code2 />, menuLabel: t("Outil de code", "Coding tool"), closeLabel: t("Fermer", "Close"),
         options: rest.map((client) => ({ value: client, label: client === "any" ? anyLabel : clientLabel(client, lang), ...(client === "any" ? { short: t("Adresse", "Address") } : {}), icon: <ClientMark client={client} size={20} /> })) } } : {})} />
     <div id={`${sheet.slug}-steps`} role="tabpanel" className={styles.plugPanel}>
-    <ol className={styles.steps}>
+    <ol className={styles.installSteps}>
       {steps.map((step, index) => (
-        <li key={step.text} className={styles.stepCard}>
+        <li key={step.text} className={styles.installStep}>
           <span className={styles.stepNumber} aria-hidden="true">{index + 1}</span>
-          <p className={styles.reading}>{step.text}</p>
-          {step.prompt && <Prompt text={lang === "en" ? step.prompt.en : step.prompt.fr} lang={lang} />}
-          {step.action?.kind === "open" && <a {...buttonAttrs("primary")} href={step.action.href} target="_blank" rel="noopener noreferrer">{step.action.label}</a>}
-          {step.action?.kind === "copy" && <CopyButton action={step.action} lang={lang} />}
-          {step.secondary && <CopyButton action={step.secondary} lang={lang} secondary />}
+          <div className={styles.stepBody}>
+            <p className={styles.reading}>{step.text}</p>
+            {step.prompt && <Prompt text={lang === "en" ? step.prompt.en : step.prompt.fr} lang={lang} quiet />}
+            {(step.action || step.secondary) && <div className={styles.buttonRow}>
+              {step.action?.kind === "open" && <a {...buttonAttrs("primary")} href={step.action.href} target="_blank" rel="noopener noreferrer">{step.action.label}</a>}
+              {step.action?.kind === "copy" && <CopyButton action={step.action} lang={lang} />}
+              {step.secondary && <CopyButton action={step.secondary} lang={lang} secondary />}
+            </div>}
+          </div>
         </li>
       ))}
     </ol>
