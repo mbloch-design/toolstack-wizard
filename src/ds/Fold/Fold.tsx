@@ -1,0 +1,20 @@
+import { useId, useState, type ReactNode } from "react";
+import { ChevronDown } from "@/lib/icons";
+import { Collapse } from "../Motion/Motion";
+import styles from "./Fold.module.css";
+
+/** A fold (R4, 27/11/2026): a title row with a chevron that turns, the content below. A real button (aria-expanded, aria-controls), the content animated by the system's Collapse. */
+export default function Fold({ label, children, onOpenChange }: { label: string; children: ReactNode; onOpenChange?: (open: boolean) => void }) {
+  const [open, setOpen] = useState(false);
+  const panel = useId();
+  const toggle = () => { setOpen(!open); onOpenChange?.(!open); };
+  return (
+    <div className={styles.fold} data-open={open || undefined}>
+      <button type="button" className={styles.trigger} aria-expanded={open} aria-controls={panel} onClick={toggle}>
+        <span>{label}</span>
+        <ChevronDown size={16} strokeWidth={1.5} className={styles.chevron} aria-hidden="true" />
+      </button>
+      <div id={panel}><Collapse open={open}><div className={styles.body}>{children}</div></Collapse></div>
+    </div>
+  );
+}

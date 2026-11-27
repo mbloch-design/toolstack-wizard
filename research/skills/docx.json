@@ -46,8 +46,8 @@
     }
   ],
   "requires": {
-    "fr": "Dans Claude, sur un forfait individuel : le réglage « Create and edit files » activé (Settings > Capabilities).",
-    "en": "In Claude, on an individual plan: the “Create and edit files” setting turned on (Settings > Capabilities)."
+    "fr": "Dans Claude : le réglage « Create and edit files » activé (Settings > Capabilities). Free, Pro et Max : tu l'actives toi-même ; Team et Enterprise : ton administrateur.",
+    "en": "In Claude: the “Create and edit files” setting turned on (Settings > Capabilities). Free, Pro and Max: you turn it on yourself; Team and Enterprise: your administrator."
   },
   "verified_on": "2026-11-26",
   "docs_url": "https://github.com/anthropics/skills/tree/main/skills/docx",
@@ -307,26 +307,23 @@
     "claude_web": {
       "steps": [
         {
-          "fr": "Ouvre `Settings > Capabilities` et active `Create and edit files` (forfait individuel).",
-          "en": "Open `Settings > Capabilities` and turn on `Create and edit files` (individual plan).",
+          "fr": "Ouvre `Settings > Capabilities` et active `Create and edit files`.",
+          "en": "Open `Settings > Capabilities` and turn on `Create and edit files`.",
           "link": {
             "url": "https://claude.ai/settings/capabilities",
             "label": {
-              "fr": "Ouvrir les réglages de Claude",
-              "en": "Open Claude's settings"
+              "fr": "Ouvrir les réglages",
+              "en": "Open the settings"
             }
+          },
+          "note": {
+            "fr": "Sur Free, Pro et Max, tu l'actives toi-même ; sur Team et Enterprise, c'est l'administrateur.",
+            "en": "On Free, Pro and Max you turn it on yourself; on Team and Enterprise, the administrator does."
           }
         },
         {
           "fr": "Ouvre `Customize > Skills`.",
-          "en": "Open `Customize > Skills`.",
-          "link": {
-            "url": "https://claude.ai/customize/skills",
-            "label": {
-              "fr": "Ouvrir les skills de Claude",
-              "en": "Open Claude's skills"
-            }
-          }
+          "en": "Open `Customize > Skills`."
         },
         {
           "fr": "Vérifie que le skill « docx » est activé : c'est l'interrupteur.",
@@ -400,8 +397,8 @@
         "audited_on": "2026-11-16",
         "level": "critical",
         "reason": {
-          "fr": "ses scripts exécutent du code sur ton ordinateur pour créer le fichier",
-          "en": "its scripts run code on your computer to create the file"
+          "fr": "Snyk signale l'exécution de scripts : c'est le fonctionnement normal de ce skill",
+          "en": "Snyk flags the running of scripts: that is how this skill normally works"
         }
       }
     ]
@@ -423,6 +420,5 @@
       "fr": "Il ne remplace pas ta relecture : il lance des scripts pour fabriquer le fichier, relis le résultat avant de l'envoyer.",
       "en": "It does not replace your review: it runs scripts to build the file, so reread the result before sending it."
     }
-  ],
-  "logo_tool": "microsoft-365"
+  ]
 }

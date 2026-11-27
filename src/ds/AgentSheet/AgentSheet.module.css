@@ -856,20 +856,6 @@
   flex: none;
 }
 
-.method {
-  display: grid;
-  gap: var(--tt-space-3);
-}
-
-.methodSummary {
-  composes: note from "../atoms.module.css";
-  width: fit-content;
-  color: var(--tt-ink);
-  text-decoration: underline;
-  text-underline-offset: var(--tt-space-1);
-  cursor: pointer;
-}
-
 .cueValue[data-ok="yes"] svg {
   color: var(--tt-gain-ink);
 }
@@ -960,9 +946,16 @@
     grid-area: main;
   }
 
-  /* Not sticky: the install card and the figures together are taller than a screen, and a sticky column would hide the lower one. */
   .colAside {
     grid-area: aside;
+  }
+}
+
+/* The actions stay in view as you read, only where the column fits the screen (the install card, the figures and the pack are about 900 high); on a shorter screen a sticky column would hide its lower cards. */
+@media (width >= 1200px) and (height >= 1000px) {
+  .colAside {
+    position: sticky;
+    top: calc(var(--navbar-h, 68px) + var(--tt-space-4));
   }
 }
 
@@ -1096,25 +1089,41 @@
 /* The skill's head as one composed block: a 56 tile, the title and its line, one meta line, the assistants as marks, the main button. */
 .skillHero {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: var(--tt-space-4) var(--tt-space-5);
-  align-items: start;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-4);
+  justify-items: start;
 }
 
-.skillHero > :not(.heroLogo, .heroTitles) {
-  grid-column: 1 / -1;
+.skillHero > * {
   margin: 0;
 }
 
-.heroLogo {
-  display: inline-flex;
-  flex: none;
+/* The tile (56) on the quiet ground, the document's pictogram inside, at the same left edge as everything below. */
+.heroTile {
+  display: inline-grid;
+  place-items: center;
+  width: calc(var(--tt-space-12) + var(--tt-space-2));
+  height: calc(var(--tt-space-12) + var(--tt-space-2));
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+  color: var(--tt-ink);
 }
 
 .heroTitles {
   display: grid;
   gap: var(--tt-space-2);
   min-width: 0;
+}
+
+.heroNameRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-3);
+  align-items: center;
+}
+
+.heroNameRow > * {
+  margin: 0;
 }
 
 .heroMeta {
@@ -1219,7 +1228,7 @@
 }
 
 .forCard[data-kind="no"] .forTitle svg {
-  color: var(--tt-meta);
+  color: var(--tt-review-ink);
 }
 
 @media (width >= 640px) {
@@ -1228,19 +1237,39 @@
   }
 }
 
-/* A small row of anchors above the chapters, on a wide screen. */
+/* The page's own nav: the system's tabs, stuck under the navbar, the section in view marked. */
 .anchors {
-  display: none;
+  position: sticky;
+  top: var(--navbar-h, 68px);
+  scroll-margin-top: var(--navbar-h, 68px);
+  z-index: 2;
+  margin-bottom: var(--tt-space-8);
+  padding-block: var(--tt-space-2);
+  background: var(--tt-bg);
 }
 
-@media (width >= 1200px) {
+@media (width >= 1024px) {
   .anchors {
-    display: flex;
-    gap: var(--tt-space-6);
-    margin-bottom: var(--tt-space-8);
-    padding-bottom: var(--tt-space-3);
-    border-bottom: var(--tt-hairline-w) solid var(--tt-line);
+    top: 0;
   }
+}
+
+.colMain [id] {
+  scroll-margin-top: calc(var(--tt-space-16) + var(--tt-space-2));
+}
+
+.relatedBlock {
+  margin-top: var(--tt-space-16);
+}
+
+.stepBody {
+  display: grid;
+  gap: var(--tt-space-1);
+  min-width: 0;
+}
+
+.stepBody > * {
+  margin: 0;
 }
 
 /* « L'installer »: the card is lit for a moment when the button scrolls to it. */

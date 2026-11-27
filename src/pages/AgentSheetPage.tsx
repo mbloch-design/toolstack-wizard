@@ -14,13 +14,16 @@ import { AgentRowNote } from "@/ds/AgentHub/AgentHub";
 import { CatalogSection } from "@/ds/Catalog/Catalog";
 import { ToolRow, ToolRows } from "@/ds/ToolSheet/ToolSheet";
 import { Plug } from "@/lib/icons";
+import { AgentCards } from "@/ds/SkillGuides/SkillGuides";
+import { refinedSkillCard } from "@/pages/agentCardParts";
+import skillsIndex from "@/data/agents/skills_index.json";
 import { applyAgentsSeo, cleanupSeo, SEO_BASE } from "@/lib/seo";
 import { AGENT_SHEET_JSONLD_ID, serverSeo, skillSeo } from "@/lib/agentsSeo";
 import { atoms } from "@/ds/atoms";
 import { LinkArrow, linkClass } from "@/ds/Button/Button";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
-import { cardLine, skillTitle, cardSentence, clientName, forEveryone, say, serverName, skillFoot, type Lang, type McpSheet, type SkillSheet } from "@/lib/agents";
+import { cardLine, skillTitle, cardSentence, clientName, forEveryone, say, serverName, skillFoot, type Lang, type McpSheet, type SkillCard, type SkillSheet } from "@/lib/agents";
 import NotFound from "@/pages/NotFound";
 import { useAgentAssistant } from "@/hooks/useAgentAssistant";
 import { serverFoot } from "@/lib/agentReport";
@@ -34,6 +37,7 @@ import { serverFoot } from "@/lib/agentReport";
  */
 const SERVERS = catalog.servers as McpSheet[];
 const SKILLS = catalog.skills as SkillSheet[];
+const SKILL_INDEX = skillsIndex as unknown as SkillCard[];
 
 const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
   const { slug = "" } = useParams();
@@ -45,7 +49,6 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
   const skill = kind === "skill" ? SKILLS.find((s) => s.slug === slug) : undefined;
   const sheet = server ?? skill;
   const host = sheet ? tools.find((tool) => (tool.slug || tool.id) === sheet.host_tool) : undefined;
-  const logoTool = (skill?.logo_tool && tools.find((tool) => (tool.slug || tool.id) === skill.logo_tool)) || host;
   const hostName = host?.name ?? sheet?.publisher ?? "";
 
   // Title, description, og:image and JSON-LD from src/lib/agentsSeo.ts, as the prerender wrote them (step 9).
@@ -61,6 +64,8 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
 
   const url = `${SEO_BASE}${prefix}/${kind === "mcp" ? "mcp" : "skills"}/${sheet.slug}`;
   const reportHref = `${prefix}/contact?subject=${encodeURIComponent(t(`Correction de fiche : ${sheet.name} (${url})`, `Page correction: ${sheet.name} (${url})`) as string)}`;
+  // « Skills proches »: the same category, those with a full analysis first, three cards.
+  const relatedSkills = skill ? SKILL_INDEX.filter((k) => k.category === skill.category && k.slug !== skill.slug && (k as { listed?: boolean }).listed !== false).slice(0, 3) : [];
   const toolOf = (toolSlug: string) => tools.find((x) => (x.slug || x.id) === toolSlug);
   const logo = (toolSlug: string) => { const tool = toolOf(toolSlug); return tool ? <Logo tool={tool} size={24} /> : <Plug />; };
   const nameOf = (s: McpSheet) => serverName(s, toolOf(s.host_tool)?.name ?? s.publisher, SERVERS.some((o) => o.host_tool === s.host_tool && o.slug !== s.slug), lang);
@@ -137,10 +142,10 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
       <Breadcrumb includeSchema={false} items={seo!.trail.map((step) => ({ label: step.label, ...(step.path ? { href: `${prefix}${step.path}` } : {}) }))} />
       {server
         ? <McpSheetView sheet={server} logo={host ? <Logo tool={host} size={40} /> : undefined} title={t(`Brancher ${hostName} à ton assistant`, `Plug ${hostName} into your assistant`) as string} toolName={hostName} lang={lang} pageUrl={url} reportHref={reportHref} related={related} />
-        : <SkillSheetView skill={skill!} lang={lang} logo={logoTool ? <Logo tool={logoTool} size={skill?.layout === "directory" ? 56 : 40} /> : undefined} reportHref={reportHref} related={related}
+        : <SkillSheetView skill={skill!} lang={lang} logo={host ? <Logo tool={host} size={40} /> : undefined} reportHref={reportHref} related={related}
           pack={(guides.packs as unknown as { path: string; bytes: number; members: { slug: string; license: string }[] }[] | undefined)?.find((p) => p.members.some((m) => m.slug === skill!.slug))}
-          siblings={SKILLS.filter((k) => k.category === skill!.category && k.slug !== skill!.slug && k.advice).slice(0, 5)}
-          skillLink={(to: string, className: string, content: ReactNode) => <Link to={`${prefix}${to}`} className={className}>{content}</Link>}
+          relatedCards={relatedSkills.length ? <AgentCards lang={lang} variant="refined" cards={relatedSkills.map((k) => refinedSkillCard(k, lang))}
+            link={(to, className, content, attrs) => <Link to={`${prefix}${to}`} className={className} {...attrs}>{content}</Link>} /> : undefined}
           {...(skill!.server ? { serverName: `${hostName} MCP`, serverLink: (className: string, content: ReactNode) => <Link to={`${prefix}/mcp/${skill!.server}`} className={className}>{content}</Link> } : {})} />}
     </Page>
   );

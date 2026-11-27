@@ -66,7 +66,7 @@ export const Focus: Story = {
 export const Atoms: Story = {
   render: (_args, { globals: { lang } }) => <div style={grid}>
     <div style={row}>
-      <FileButton href="/skill-files/docx/docx.zip" label={t(lang, "Télécharger le skill", "Download the skill")} meta={`ZIP · 168\u202fKo`} />
+      <FileButton href="/skill-files/docx/docx.zip" label={t(lang, "Télécharger le skill", "Download the skill")} meta={`ZIP · 168\u00a0Ko`} />
       <ClipboardButton value="npx skills add anthropics/skills --skill docx" label={t(lang, "Copier le SKILL.md", "Copy the SKILL.md")} done={t(lang, "Copié", "Copied")} />
       <ClipboardButton iconOnly value="npx skills add anthropics/skills" label={t(lang, "Copier la commande", "Copy the command")} done={t(lang, "Copié", "Copied")} />
     </div>
@@ -80,7 +80,7 @@ export const Atoms: Story = {
     await expect(getComputedStyle(file.querySelector("[class*=fileLabel]")!).fontSize).toBe("14px");
     await expect(getComputedStyle(file.querySelector("[class*=fileMeta]")!).fontSize).toBe("14px");
     await expect(Number(getComputedStyle(file.querySelector("[class*=fileMeta]")!).opacity)).toBeLessThan(1);
-    await expect(file.textContent).toContain("168\u202fKo");
+    await expect(file.textContent).toContain("168\u00a0Ko");
     // The outbound link: a 12 arrow and a title that names where it goes.
     const out = canvas.getByRole("link", { name: /anthropics\/skills/ });
     await expect(out.getAttribute("title")).toBe("GitHub");

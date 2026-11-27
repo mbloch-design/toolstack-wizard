@@ -326,8 +326,8 @@
         "audited_on": "2026-11-16",
         "level": "critical",
         "reason": {
-          "fr": "ses scripts exécutent du code sur ton ordinateur pour créer le fichier",
-          "en": "its scripts run code on your computer to create the file"
+          "fr": "Snyk signale l'exécution de scripts : c'est le fonctionnement normal de ce skill",
+          "en": "Snyk flags the running of scripts: that is how this skill normally works"
         }
       }
     ]

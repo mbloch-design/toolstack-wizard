@@ -152,13 +152,11 @@ export interface SkillSheet {
   install_where?: Pair;
   /** A sheet laid out like the directories, with a step-by-step install card per assistant. */
   layout?: "directory"; tags?: Pair[];
-  install_guide?: { claude_web: { steps: (Pair & { link?: { url: string; label: Pair } })[] }; code: Record<"project" | "global" | "once", { command: string; where: Pair }> & { prompt?: { text: Pair; where: Pair } } };
+  install_guide?: { claude_web: { steps: (Pair & { link?: { url: string; label: Pair }; note?: Pair })[] }; code: Record<"project" | "global" | "once", { command: string; where: Pair }> & { prompt?: { text: Pair; where: Pair } } };
   /** The reference sheet (skills.sh): public figures, each with its source and date; third-party audits as the service shows them. */
   metrics?: { read_on: string; source: { label: string; url: string }; repo: string; repo_url: string; installs: number; first_seen: string; audits: { name: string; result: "pass" | "warn" | "fail"; /** The service's own page for this audit. */ url: string; audited_on?: string; /** Snyk's own risk word, when it gives one. */ level?: string; /** Why, in our words, from the audit page. */ reason?: Pair }[] };
   /** Four points of ours before the SKILL.md: what it does, when to use it, what it does not do. */
   summary_points?: Pair[];
-  /** The tool whose logo heads the sheet when it is not the host's (Word's sheet wears Microsoft 365's). */
-  logo_tool?: string;
   /** The SKILL.md we serve (only under a licence that allows it), and where it comes from. */
   skill_md?: { path: string; source: string; license: string; lines: number; zip?: { path: string; bytes: number } };
 }
@@ -391,10 +389,10 @@ export const SAFETY_WORDS: Record<SafetyLevel, { label: Pair; sentence: Pair }> 
 
 
 /**
- * One rule for figures (R4, 26/11/2026): a thin non-breaking space between a number and its unit, « 226,7 k » and « 168 Ko », a decimal comma in
+ * One rule for figures (R4, 26/11/2026): a non-breaking space between a number and its unit (a visible one: the thin one all but vanished), « 226,7 k » and « 168 Ko », a decimal comma in
  * French, rounded down to the tenth so a count is never overstated.
  */
-const THIN = "\u202f";
+const THIN = "\u00a0";
 export function formatCount(n: number, lang: Lang) {
   if (n < 1000) return String(n);
   const tenth = (Math.floor(n / 100) / 10).toFixed(1).replace(/\.0$/, "");

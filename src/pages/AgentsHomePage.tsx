@@ -1,4 +1,4 @@
-import { cloneElement, useEffect, type ReactElement, type ReactNode } from "react";
+import { useEffect, type ReactNode } from "react";
 import { useSearchParams } from "react-router-dom";
 import { Link } from "@/lib/routerLinks";
 import { useLang } from "@/hooks/useLang";
@@ -17,7 +17,6 @@ import { ToolRow, ToolRows } from "@/ds/ToolSheet/ToolSheet";
 import { LinkArrow, TextButton, buttonAttrs, linkClass } from "@/ds/Button/Button";
 import PinToolButton from "@/components/PinToolButton";
 import { ClientMark } from "@/ds/AgentSheet/AgentSheet";
-import type { ClientId } from "@/lib/agentClients";
 import { AgentCards, AgentMore, AgentsCompare, AgentsTrust, SkillMark, type AgentCardData, type GuideLink } from "@/ds/SkillGuides/SkillGuides";
 import { atoms } from "@/ds/atoms";
 import { BarChart3, ClipboardCheck, Cloud, Eye, FileText, Globe, Laptop2, Lock, Megaphone, Palette, Pencil, Plug, Receipt, UserRound, Workflow } from "@/lib/icons";
@@ -30,7 +29,7 @@ import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import mcpIndex from "@/data/agents/mcp_index.json";
 import skillsIndex from "@/data/agents/skills_index.json";
-import { skillIcon, skillPalette, cardLineOf } from "@/pages/agentCardParts";
+import { skillIcon, skillPalette, cardLineOf, refinedSkillCard } from "@/pages/agentCardParts";
 
 /*
  * « Outils pour l'IA » (/agents) on the hubs' template, like /tools (R4, 26/11/2026): the title alone, the filter chips and
@@ -114,16 +113,6 @@ const AgentsHomePage = () => {
       text: [card.card ? say(lang, card.card) : "", say(lang, card.summary)].filter(Boolean).join(" "), foot,
       action: <PinToolButton slug={card.host_tool} label={toolName(card.host_tool)} t={t} compact inline labelMode="icon" /> };
   };
-  const CATEGORY_LABEL: Record<string, [string, string]> = { documents: ["Documents", "Documents"], finance: ["Paiements", "Payments"], "nocode-web": ["Sites web", "Websites"], "design-tools": ["Design", "Design"], automation: ["Automatisation", "Automation"], analytics: ["Données", "Data"], organization: ["Rédaction", "Writing"] };
-  const skillCardData = (skill: SkillCard): AgentCardData => {
-    const label = CATEGORY_LABEL[skill.category ?? ""]?.[lang === "en" ? 1 : 0];
-    const agents = skill.agents.map((a) => a.toLowerCase());
-    const works = agents.includes("any") ? t("Tout assistant", "Any assistant") as string : agents.some((a) => a.startsWith("claude")) ? "Claude" : undefined;
-    return { key: skill.slug, mark: <SkillMark square icon={skillIcon(skill)} palette={skillPalette(skill)} />, name: skillTitle(skill, lang), to: `/skills/${skill.slug}`,
-      by: t(`Par ${skill.publisher} · Officiel`, `By ${skill.publisher} · Official`) as string,
-      text: skill.tagline ? say(lang, skill.tagline) : say(lang, skill.summary),
-      foot: [{ label: label ? `Skill · ${label}` : "Skill" }, ...(works ? [{ label: works }] : [])], ...(skill.safety ? { safety: skill.safety } : {}) };
-  };
   // The refined cards: one concrete sentence per server or skill, written from our sheets; the facts on one small line.
   const lineOf = (kind: "mcp" | "skills", slug: string) => cardLineOf(kind, slug, lang);
   const refinedMcp = (card: McpCard): AgentCardData => {
@@ -135,13 +124,7 @@ const AgentsHomePage = () => {
       ...(!card.access_checked ? [] : card.access === "read" ? [{ dot: "read" as const, label: t("Lecture seule", "Read only") as string }] : card.access === "read_write" ? [{ dot: "write" as const, label: t("Peut modifier", "Can change things") as string }] : []),
     ] } };
   };
-  const refinedSkill = (skill: SkillCard): AgentCardData => {
-    const base = skillCardData(skill);
-    const agents = skill.agents.map((a) => a.toLowerCase());
-    const marks: ClientId[] = agents.includes("any") ? ["claude", "chatgpt", "gemini"] : agents.some((a) => a.startsWith("claude")) ? ["claude"] : [];
-    const label = CATEGORY_LABEL[skill.category ?? ""]?.[lang === "en" ? 1 : 0];
-    return { ...base, text: lineOf("skills", skill.slug) ?? base.text, refined: { publisher: skill.publisher, showPublisher: !skillTitle(skill, lang).toLowerCase().includes(skill.publisher.toLowerCase()), facts: label ? [{ icon: cloneElement(skillIcon(skill) as ReactElement, { size: 14, strokeWidth: 1.5 }), label }] : [], marks } };
-  };
+  const refinedSkill = (skill: SkillCard): AgentCardData => refinedSkillCard(skill, lang);
   // On the home page eight skills: the ones with a full sheet, then those a non-developer can use.
   const HOME_SKILLS = ["docx", "pptx", "xlsx", "notion-skills", "stripe-best-practices", "webflow-safe-publish"];
   const homeSkills = HOME_SKILLS.map((slug) => SKILLS.find((skill) => skill.slug === slug)).filter((skill): skill is SkillCard => !!skill);
