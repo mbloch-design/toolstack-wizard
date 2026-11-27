@@ -12,7 +12,7 @@ import Page from "@/ds/Page/Page";
 import Logo from "@/ds/Logo/Logo";
 import Tabs from "@/ds/Tabs/Tabs";
 import { SectionAction, CatalogSection, CatalogTitle } from "@/ds/Catalog/Catalog";
-import { MediaCards } from "@/ds/MediaCard/MediaCard";
+import MediaCard, { MediaCards } from "@/ds/MediaCard/MediaCard";
 import { ToolRow, ToolRows } from "@/ds/ToolSheet/ToolSheet";
 import { LinkArrow, TextButton, buttonAttrs, linkClass } from "@/ds/Button/Button";
 import PinToolButton from "@/components/PinToolButton";
@@ -129,8 +129,9 @@ const AgentsHomePage = () => {
   // On the home page six skills: the hub's recommended ones.
   const homeSkills = SKILLS.slice(0, 6);
   const word0 = SKILLS.find((skill) => skill.slug === "docx");
-  const wordTool = word0 && toolOf(word0.host_tool);
-  const featuredSkill = word0 && wordTool ? <ToolMediaCard key="docx" priority noAdd noReveal lang={lang} tool={{ ...wordTool, name: skillTitle(word0, lang) }} dataTool={word0.host_tool} category="Skill"
+  // The skill's card is its own: the document pictogram on the Documents pastille, no brand picture.
+  const featuredSkill = word0 ? <MediaCard key="docx" noReveal lang={lang} tool={{ name: skillTitle(word0, lang), slug: "docx" } as never} dataTool="docx" category="Skill"
+    mark={{ large: <SkillMark icon={skillIcon(word0)} palette="sky" size={40} />, small: <SkillMark icon={skillIcon(word0)} palette="sky" size={32} /> }}
     reason={t("Un vrai fichier Word, pas du texte à mettre en page.", "A real Word file, not text to lay out.") as string}
     renderLink={(className, content) => link("/skills/docx", className, content)} /> : null;
   const featured = [featuredMcp("notion-mcp"), featuredSkill, featuredMcp("stripe-mcp")].filter(Boolean);
@@ -174,7 +175,7 @@ const AgentsHomePage = () => {
 
         {all && featured.length > 0 && (
           <CatalogSection id="agents-featured-title" title={t("À la une", "Featured")}>
-            <MediaCards label={t("À la une", "Featured") as string}>{featured}</MediaCards>
+            <MediaCards carousel label={t("À la une", "Featured") as string}>{featured}</MediaCards>
           </CatalogSection>
         )}
 
