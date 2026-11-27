@@ -2,8 +2,8 @@
   "slug": "docx",
   "name": "docx",
   "display_name": {
-    "fr": "Word (docx)",
-    "en": "Word (docx)"
+    "fr": "Word",
+    "en": "Word"
   },
   "publisher": "Anthropic",
   "official": true,

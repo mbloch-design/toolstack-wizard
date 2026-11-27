@@ -2,8 +2,8 @@
   "slug": "xlsx",
   "name": "xlsx",
   "display_name": {
-    "fr": "Excel (xlsx)",
-    "en": "Excel (xlsx)"
+    "fr": "Excel",
+    "en": "Excel"
   },
   "publisher": "Anthropic",
   "official": true,

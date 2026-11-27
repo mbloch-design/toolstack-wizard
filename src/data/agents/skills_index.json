@@ -106,8 +106,8 @@
     ],
     "verified_on": "2026-11-26",
     "display_name": {
-      "fr": "Formats réseaux sociaux dans Canva",
-      "en": "Social formats in Canva"
+      "fr": "Formats réseaux",
+      "en": "Social formats"
     },
     "provenance": "vendor",
     "works_with": [
@@ -256,8 +256,8 @@
     ],
     "verified_on": "2026-11-26",
     "display_name": {
-      "fr": "Word (docx)",
-      "en": "Word (docx)"
+      "fr": "Word",
+      "en": "Word"
     },
     "provenance": "official",
     "works_with": [
@@ -1051,8 +1051,8 @@
     ],
     "verified_on": "2026-11-26",
     "display_name": {
-      "fr": "PowerPoint (pptx)",
-      "en": "PowerPoint (pptx)"
+      "fr": "PowerPoint",
+      "en": "PowerPoint"
     },
     "provenance": "official",
     "works_with": [
@@ -1949,8 +1949,8 @@
     ],
     "verified_on": "2026-11-26",
     "display_name": {
-      "fr": "Excel (xlsx)",
-      "en": "Excel (xlsx)"
+      "fr": "Excel",
+      "en": "Excel"
     },
     "provenance": "official",
     "works_with": [

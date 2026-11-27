@@ -321,13 +321,13 @@ export function SkillsHubView({ lang, categories, link, onSearch, command, share
   const [query, setQuery] = useState("");
   const [copied, setCopied] = useState(false);
   const PALETTE = ["sky", "mint", "butter", "coral"] as const;
-  const CAT_ICON: Record<string, ReactNode> = { documents: <FileText />, finance: <Receipt />, "nocode-web": <Globe />, "design-tools": <Palette />, automation: <Workflow />, analytics: <BarChart3 />, organization: <ClipboardCheck /> };
+  const CAT_ICON: Record<string, ReactNode> = { documents: <Megaphone />, data: <BarChart3 />, writing: <PenLine />, design: <Palette />, web: <Globe />, invoices: <Receipt />, automation: <Workflow /> };
   const arrow = (to: string, label: string) => link(to, linkClass(), <>{label}<LinkArrow shown /></>);
   // The way in, as on the directories' home: four equal cards, each one a page of ours.
   const start: { icon: ReactNode; title: string; text: string; to: string }[] = [
     { icon: <HelpCircle />, title: t("C'est quoi un skill ?", "What is a skill?"), text: t("Ce que c'est, et ce que ça change pour toi.", "What it is, and what it changes for you."), to: "/skills/start" },
     { icon: <GitCompare />, title: t("Skill ou serveur MCP ?", "Skill or MCP server?"), text: t("MCP : l'accès à un outil. Skill : une méthode.", "MCP: access to a tool. Skill: a method."), to: "/agents#agents-compare-title" },
-    { icon: <Rocket />, title: t("Ton premier skill en 2 min", "Your first skill in 2 min"), text: t("Un document Word, pas à pas.", "A Word document, step by step."), to: "/skills/start" },
+    { icon: <Rocket />, title: t("Ton premier skill en 2 min", "Your first skill in 2 min"), text: t("Un document Word, pas à pas.", "A Word document, step by step."), to: "/skills/docx#docx-install-card" },
     { icon: <Briefcase />, title: t("Les skills de ton métier", "Skills for your trade"), text: t("Le premier skill à ajouter, graphiste ou consultant.", "The first skill to add, designer or consultant."), to: "/skills/kits/graphiste" },
   ];
   return (

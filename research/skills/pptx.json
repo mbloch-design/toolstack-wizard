@@ -2,8 +2,8 @@
   "slug": "pptx",
   "name": "pptx",
   "display_name": {
-    "fr": "PowerPoint (pptx)",
-    "en": "PowerPoint (pptx)"
+    "fr": "PowerPoint",
+    "en": "PowerPoint"
   },
   "publisher": "Anthropic",
   "official": true,

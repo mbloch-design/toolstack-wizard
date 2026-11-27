@@ -285,8 +285,8 @@
     {
       "id": "documents",
       "title": {
-        "fr": "Documents et présentations",
-        "en": "Documents and presentations"
+        "fr": "Documents",
+        "en": "Documents"
       },
       "lead": {
         "fr": "Word, PowerPoint : les fichiers que tes clients ouvrent.",
@@ -306,8 +306,8 @@
     {
       "id": "data",
       "title": {
-        "fr": "Données et tableaux",
-        "en": "Data and sheets"
+        "fr": "Tableaux",
+        "en": "Spreadsheets"
       },
       "lead": {
         "fr": "Tableaux Excel et chiffres de tes comptes.",
@@ -345,8 +345,8 @@
     {
       "id": "writing",
       "title": {
-        "fr": "Rédaction et comptes rendus",
-        "en": "Writing and reports"
+        "fr": "Rédaction",
+        "en": "Writing"
       },
       "lead": {
         "fr": "Tes consignes de rédaction, retenues une fois.",

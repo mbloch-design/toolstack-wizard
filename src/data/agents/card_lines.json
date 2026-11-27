@@ -49,6 +49,38 @@
     "webflow-safe-publish": {
       "fr": "Demande « prépare la mise en ligne » : Claude montre les changements.",
       "en": "Ask “prepare the release”: Claude shows the changes."
+    },
+    "pdf": {
+      "fr": "Demande « fusionne ces trois PDF » : Claude te rend un seul PDF.",
+      "en": "Ask “merge these three PDFs”: Claude hands you a single PDF."
+    },
+    "theme-factory": {
+      "fr": "Demande « mets ce document aux couleurs de Dupont » : Claude applique un thème.",
+      "en": "Ask “put this document in Dupont's colours”: Claude applies a theme."
+    },
+    "seo-audit": {
+      "fr": "Demande « audite le référencement de mon site » : Claude te rend un rapport.",
+      "en": "Ask “audit my site's SEO”: Claude hands you a report."
+    },
+    "design-critique": {
+      "fr": "Demande « un avis sur cette maquette » : Claude te rend une critique.",
+      "en": "Ask “feedback on this mock-up”: Claude hands you a critique."
+    },
+    "status-report": {
+      "fr": "Demande « le point d'avancement pour Dupont » : Claude te rend un compte rendu.",
+      "en": "Ask “the progress report for Dupont”: Claude hands you a status report."
+    },
+    "canva-create-flyer": {
+      "fr": "Demande « un flyer pour mon événement » : Claude le crée dans Canva.",
+      "en": "Ask “a flyer for my event”: Claude creates it in Canva."
+    },
+    "canva-resize-for-social-media": {
+      "fr": "Demande « ce visuel pour tous mes réseaux » : Claude le décline dans Canva.",
+      "en": "Ask “this visual for all my networks”: Claude resizes it in Canva."
+    },
+    "notion-knowledge-capture": {
+      "fr": "Demande « le compte rendu de lundi » : Claude le range dans Notion.",
+      "en": "Ask “Monday's meeting notes”: Claude files them in Notion."
     }
   }
 }

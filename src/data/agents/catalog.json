@@ -11389,8 +11389,8 @@
       "slug": "canva-resize-for-social-media",
       "name": "canva-resize-for-social-media",
       "display_name": {
-        "fr": "Formats réseaux sociaux dans Canva",
-        "en": "Social formats in Canva"
+        "fr": "Formats réseaux",
+        "en": "Social formats"
       },
       "publisher": "Canva",
       "official": true,
@@ -12160,8 +12160,8 @@
       "slug": "docx",
       "name": "docx",
       "display_name": {
-        "fr": "Word (docx)",
-        "en": "Word (docx)"
+        "fr": "Word",
+        "en": "Word"
       },
       "publisher": "Anthropic",
       "official": true,
@@ -14948,8 +14948,8 @@
       "slug": "pptx",
       "name": "pptx",
       "display_name": {
-        "fr": "PowerPoint (pptx)",
-        "en": "PowerPoint (pptx)"
+        "fr": "PowerPoint",
+        "en": "PowerPoint"
       },
       "publisher": "Anthropic",
       "official": true,
@@ -18386,8 +18386,8 @@
       "slug": "xlsx",
       "name": "xlsx",
       "display_name": {
-        "fr": "Excel (xlsx)",
-        "en": "Excel (xlsx)"
+        "fr": "Excel",
+        "en": "Excel"
       },
       "publisher": "Anthropic",
       "official": true,
