@@ -965,7 +965,7 @@
   order: 3;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: var(--tt-gap-group);
+  gap: var(--tt-space-6);
   align-content: start;
 }
 
@@ -1075,13 +1075,39 @@
 
 .asideTitle {
   color: var(--tt-ink);
-  font: var(--tt-card-name-font);
-  letter-spacing: var(--tt-card-name-tracking);
+  font: var(--tt-field-label-font);
+  font-weight: var(--tt-w-caps);
+  letter-spacing: 0;
 }
 
 .asideSubtitle {
   color: var(--tt-ink);
   font: var(--tt-field-label-font);
+  font-weight: var(--tt-w-caps);
+  letter-spacing: 0;
+}
+
+/* The two figures that say how much a skill is used, side by side: the number large, its label under it. */
+.keyFigures {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--tt-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.keyFigure {
+  display: grid;
+  gap: var(--tt-space-1);
+  align-content: start;
+}
+
+.keyValue {
+  color: var(--tt-ink);
+  font: var(--tt-title-m-font);
+  letter-spacing: var(--tt-title-m-tracking);
+  white-space: nowrap;
 }
 
 .asideCard .reading {
@@ -1222,7 +1248,16 @@
 
 .verdictBlock {
   display: grid;
-  gap: var(--tt-space-2);
+  gap: var(--tt-space-4);
+}
+
+/* The view as a quotation: 21, a 1.5 line, an accent rule on the left, 68 characters at most. */
+.verdictBlock > .reading {
+  max-width: 68ch;
+  padding-left: var(--tt-space-4);
+  border-left: 2px solid var(--tt-brand);
+  font: var(--tt-quote-font);
+  letter-spacing: var(--tt-text-tracking);
 }
 
 .verdictBlock > * {
@@ -1233,6 +1268,7 @@
   color: var(--tt-ink);
   font: var(--tt-field-label-font);
   font-weight: var(--tt-w-caps);
+  letter-spacing: 0;
 }
 
 .forGrid {
@@ -1264,6 +1300,7 @@
   color: var(--tt-ink);
   font: var(--tt-field-label-font);
   font-weight: var(--tt-w-caps);
+  letter-spacing: 0;
 }
 
 .forCard[data-kind="yes"] .forTitle svg {

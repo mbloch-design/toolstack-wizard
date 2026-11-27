@@ -804,19 +804,40 @@ function SkillFacts({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
     ...(level ? [{ id: "safety", icon: <ShieldCheck size={14} strokeWidth={1.5} />, label: t("Sécurité", "Security"), value: <a href="#analyse" className={styles.safetyLink}><SafetyBadge lang={lang} level={level} /></a> }] : []),
   ];
   const date = v && v.read_on !== m.read_on ? `${shortDate(v.read_on, lang)} / ${shortDate(m.read_on, lang)}` : shortDate(m.read_on, lang);
+  // The two figures that say how much a skill is used, large; the rest as a compact list; the security level first.
+  const keys = rows.filter((row) => row.id === "installs" || row.id === "stars");
+  const rest = rows.filter((row) => row.id !== "installs" && row.id !== "stars" && row.id !== "safety");
   return (
-    <section className={styles.asideCard} aria-label={t("Chiffres et sources", "Figures and sources")}>
-      <h2 className={styles.asideTitle}>{t("En chiffres", "In figures")}</h2>
-      <dl className={styles.factList}>
-        {rows.map((row) => (
-          <div key={row.id} className={styles.factLine}>
-            <dt className={styles.factLabel}><span className={styles.factIcon} aria-hidden="true">{row.icon}</span>{row.label}</dt>
-            <dd className={styles.factValue}>{row.value}</dd>
-          </div>
-        ))}
-      </dl>
-      <p className={styles.factNote}>{t(`Sources : ${m.source.label}, GitHub · ${date}. Notre analyse reste la référence.`, `Sources: ${m.source.label}, GitHub · ${date}. Our analysis stays the reference.`)}</p>
-    </section>
+    <>
+      {level && (
+        <section className={styles.asideCard} aria-label={t("Sécurité", "Security")}>
+          <h2 className={styles.asideTitle}>{t("Sécurité", "Security")}</h2>
+          <p><a href="#analyse" className={styles.safetyLink}><SafetyBadge lang={lang} level={level} /></a></p>
+        </section>
+      )}
+      <section className={styles.asideCard} aria-label={t("Chiffres et sources", "Figures and sources")}>
+        <h2 className={styles.asideTitle}>{t("En chiffres", "In figures")}</h2>
+        {keys.length > 0 && (
+          <ul className={styles.keyFigures}>
+            {keys.map((row) => (
+              <li key={row.id} className={styles.keyFigure}>
+                <span className={styles.keyValue}>{row.value}</span>
+                <span className={styles.factLabel}><span className={styles.factIcon} aria-hidden="true">{row.icon}</span>{row.label}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+        <dl className={styles.factList}>
+          {rest.map((row) => (
+            <div key={row.id} className={styles.factLine}>
+              <dt className={styles.factLabel}><span className={styles.factIcon} aria-hidden="true">{row.icon}</span>{row.label}</dt>
+              <dd className={styles.factValue}>{row.value}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className={styles.factNote}>{t(`Sources : ${m.source.label}, GitHub · ${date}. Notre analyse reste la référence.`, `Sources: ${m.source.label}, GitHub · ${date}. Our analysis stays the reference.`)}</p>
+      </section>
+    </>
   );
 }
 
@@ -826,7 +847,7 @@ function SkillAudits({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
   const audits = skill.metrics?.audits ?? [];
   return (
     <section className={styles.asideCard} aria-label={t("Audits tiers", "Third-party audits")}>
-      <h2 className={styles.asideSubtitle}>{t("Audits tiers", "Third-party audits")}</h2>
+      <h2 className={styles.asideTitle}>{t("Audits tiers", "Third-party audits")}</h2>
       <ul className={styles.auditList}>
         {audits.map((audit) => {
           const name = AUDIT_NAME[audit.name] ?? audit.name;
@@ -856,7 +877,7 @@ function SkillPackCard({ pack, lang }: { pack: SkillPack; lang: Lang }) {
   const joined = list.length > 1 ? `${list.slice(0, -1).join(", ")} ${t("et", "and")} ${list.at(-1)}` : list[0];
   return (
     <section className={styles.asideCard} aria-label={t("Pack de la catégorie", "Category pack")}>
-      <h2 className={styles.asideSubtitle}>{t("Pack Documents", "Documents pack")}</h2>
+      <h2 className={styles.asideTitle}>{t("Pack Documents", "Documents pack")}</h2>
       <p className={styles.meta}>{t(`${joined} en un seul ZIP.`, `${joined} in a single ZIP.`)}</p>
       <FileButton href={pack.path} label={t("Télécharger le pack", "Download the pack")} meta={`ZIP · ${formatBytes(pack.bytes, lang)}`} />
     </section>
