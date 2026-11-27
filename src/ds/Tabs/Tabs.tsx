@@ -35,9 +35,13 @@ export default function Tabs<T extends string>({ label, value, onChange, tabs, m
     if (!node) return;
     const place = () => { const tab = node.querySelectorAll<HTMLElement>("[role=tab]")[index]; if (tab) setThumb({ left: tab.offsetLeft, width: tab.offsetWidth }); };
     place();
+    // The thumb is measured again when the fonts arrive and when a tab itself changes size (a label that wraps, a font that swaps).
+    let live = true;
+    void document.fonts?.ready.then(() => { if (live) place(); });
     const observer = typeof ResizeObserver !== "undefined" ? new ResizeObserver(place) : null;
     observer?.observe(node);
-    return () => observer?.disconnect();
+    node.querySelectorAll<HTMLElement>("[role=tab]").forEach((tab) => observer?.observe(tab));
+    return () => { live = false; observer?.disconnect(); };
   }, [index, count, chosenMore?.value]);
 
   const focusTab = (to: number) => list.current?.querySelectorAll<HTMLElement>("[role=tab]")[to]?.focus();

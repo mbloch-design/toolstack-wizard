@@ -211,8 +211,8 @@
 }
 
 .icon svg {
-  width: var(--tt-icon-l);
-  height: var(--tt-icon-l);
+  width: var(--tt-icon-m);
+  height: var(--tt-icon-m);
   fill: none;
   stroke: currentColor;
   stroke-width: var(--tt-icon-stroke);
@@ -222,8 +222,8 @@
 
 /* An icon inside a link styled as a button (buttonAttrs). */
 .button > svg {
-  width: var(--tt-icon-l);
-  height: var(--tt-icon-l);
+  width: var(--tt-icon-m);
+  height: var(--tt-icon-m);
   fill: none;
   stroke: currentColor;
   stroke-width: var(--tt-icon-stroke);
@@ -458,4 +458,35 @@
 
 .danger {
   color: var(--tt-overlap-strong);
+}
+
+/* A file button: the label in 14 medium, its meta in 12 muted on the same line. */
+.fileLabel {
+  font: var(--tt-note-font);
+  font-weight: var(--tt-w-em);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.fileMeta {
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+  opacity: var(--tt-quiet);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The ↗ of a link that leaves the site: 12, on the baseline, closer to its word than the arrow of an action. */
+.link > .externalMark {
+  width: 12px;
+  height: 12px;
+  margin-left: var(--tt-space-1);
+  vertical-align: baseline;
 }

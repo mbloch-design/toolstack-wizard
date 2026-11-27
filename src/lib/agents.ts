@@ -388,3 +388,18 @@ export const SAFETY_WORDS: Record<SafetyLevel, { label: Pair; sentence: Pair }> 
   review: { label: { fr: "À relire", en: "Review" }, sentence: { fr: "À relire : il lance des scripts sur ton ordinateur pour fabriquer le fichier. C'est normal : relis le résultat.", en: "Review: it runs scripts on your computer to build the file. That is normal: reread the result." } },
   careful: { label: { fr: "Prudence", en: "Careful" }, sentence: { fr: "Prudence : il appelle internet. Vérifie avant de l'utiliser.", en: "Careful: it calls the internet. Check before using it." } },
 };
+
+
+/**
+ * One rule for figures (R4, 26/11/2026): a thin non-breaking space between a number and its unit, « 226,7 k » and « 168 Ko », a decimal comma in
+ * French, rounded down to the tenth so a count is never overstated.
+ */
+const THIN = "\u202f";
+export function formatCount(n: number, lang: Lang) {
+  if (n < 1000) return String(n);
+  const tenth = (Math.floor(n / 100) / 10).toFixed(1).replace(/\.0$/, "");
+  return `${lang === "en" ? tenth : tenth.replace(".", ",")}${THIN}k`;
+}
+export function formatBytes(bytes: number, lang: Lang) {
+  return `${Math.max(1, Math.round(bytes / 1024))}${THIN}${lang === "en" ? "KB" : "Ko"}`;
+}

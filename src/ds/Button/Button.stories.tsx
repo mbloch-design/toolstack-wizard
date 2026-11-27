@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Check, Pencil, Plus, Search } from "@/lib/icons";
-import Button, { IconButton, TextButton, linkClass } from "./Button";
+import { expect, userEvent } from "storybook/test";
+import Button, { ClipboardButton, FileButton, IconButton, OutboundLink, TextButton, linkClass } from "./Button";
 
 const meta: Meta = { title: "Molécules/Boutons", tags: ["a-valider"] };
 export default meta;
@@ -60,3 +61,32 @@ export const Focus: Story = {
   play: async ({ canvasElement }) => { (canvasElement.querySelector("[data-focus]") as HTMLElement | null)?.focus({ focusVisible: true } as FocusOptions); },
 };
 
+
+/** The atoms of a sheet (R4, 26/11/2026): a file to take, the copy action with its state, a link that leaves the site. */
+export const Atoms: Story = {
+  render: (_args, { globals: { lang } }) => <div style={grid}>
+    <div style={row}>
+      <FileButton href="/skill-files/docx/docx.zip" label={t(lang, "Télécharger le skill", "Download the skill")} meta={`ZIP · 168\u202fKo`} />
+      <ClipboardButton value="npx skills add anthropics/skills --skill docx" label={t(lang, "Copier le SKILL.md", "Copy the SKILL.md")} done={t(lang, "Copié", "Copied")} />
+      <ClipboardButton iconOnly value="npx skills add anthropics/skills" label={t(lang, "Copier la commande", "Copy the command")} done={t(lang, "Copié", "Copied")} />
+    </div>
+    <p style={{ margin: 0 }}><OutboundLink href="https://github.com/anthropics/skills" where="GitHub">anthropics/skills</OutboundLink></p>
+  </div>,
+  play: async ({ canvas, canvasElement, globals }) => {
+    const fr = globals.lang !== "en";
+    // The file button: its pictogram, its label in 14 medium, its meta in 14 regular and quieter (the system has no grey text and no 12 outside capitals), the unit held to its number.
+    const file = canvasElement.querySelector<HTMLAnchorElement>("a[download]")!;
+    await expect(file.querySelector("svg")).not.toBeNull();
+    await expect(getComputedStyle(file.querySelector("[class*=fileLabel]")!).fontSize).toBe("14px");
+    await expect(getComputedStyle(file.querySelector("[class*=fileMeta]")!).fontSize).toBe("14px");
+    await expect(Number(getComputedStyle(file.querySelector("[class*=fileMeta]")!).opacity)).toBeLessThan(1);
+    await expect(file.textContent).toContain("168\u202fKo");
+    // The outbound link: a 12 arrow and a title that names where it goes.
+    const out = canvas.getByRole("link", { name: /anthropics\/skills/ });
+    await expect(out.getAttribute("title")).toBe("GitHub");
+    await expect(out.querySelector("svg")!.getAttribute("width")).toBe("12");
+    // The copy action says « Copié » to screen readers.
+    await userEvent.click(canvas.getByRole("button", { name: fr ? "Copier la commande" : "Copy the command" }));
+    await expect(canvasElement.querySelector("[aria-live=polite]")).not.toBeNull();
+  },
+};

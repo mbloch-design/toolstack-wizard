@@ -1,6 +1,5 @@
-import { useState, type ReactNode } from "react";
-import { Check, Copy } from "@/lib/icons";
-import Button from "../Button/Button";
+import { type ReactNode } from "react";
+import { ClipboardButton } from "../Button/Button";
 import styles from "./Prompt.module.css";
 
 type Lang = "fr" | "en";
@@ -25,12 +24,7 @@ export default function Prompt({ text, lang, size = "reading", mark, note, copya
   /** false: the bubble only illustrates a request, with no « Copier la demande ». */
   copyable?: boolean;
 }) {
-  const [copied, setCopied] = useState(false);
   const fr = lang !== "en";
-  const done = fr ? "Copié" : "Copied";
-  const copy = () => {
-    void navigator.clipboard?.writeText(text).then(() => { setCopied(true); window.setTimeout(() => setCopied(false), 2000); });
-  };
   return (
     <div className={styles.prompt} data-prompt="">
       <div className={styles.message}>
@@ -38,10 +32,7 @@ export default function Prompt({ text, lang, size = "reading", mark, note, copya
         <p className={styles.words} data-size={size}>{text}</p>
       </div>
       {note}
-      {copyable && <div className={styles.action} data-foot="">
-        <Button variant="secondary" icon={copied ? <Check /> : <Copy />} onClick={copy}>{copied ? done : fr ? "Copier la demande" : "Copy the request"}</Button>
-      </div>}
-      {copyable && <span className={styles.srOnly} aria-live="polite">{copied ? done : ""}</span>}
+      {copyable && <div className={styles.action} data-foot=""><ClipboardButton value={text} label={fr ? "Copier la demande" : "Copy the request"} done={fr ? "Copié" : "Copied"} /></div>}
     </div>
   );
 }

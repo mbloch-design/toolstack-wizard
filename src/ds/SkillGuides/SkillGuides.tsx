@@ -339,11 +339,11 @@ export function SkillsHubView({ lang, categories, link, onSearch, command, share
               <button type="submit" className={styles.hubSearchGo}>{t("Chercher", "Search")}</button>
             </form>
             <div className={styles.hubTry}>
-              <span className={styles.note}>{t("Essaie :", "Try:")}</span>
+              <span className={styles.hubLabel}>{t("Essaie :", "Try:")}</span>
               <ul className={styles.chips} aria-label={t("Essayer", "Try")}>{TRY.slice(0, 6).map((item) => <li key={item.q}>{link(`/skills/all?q=${encodeURIComponent(item.q)}`, styles.chipLink, lang === "en" ? item.en : item.fr)}</li>)}</ul>
             </div>
             <div className={styles.hubInstall}>
-              <span className={styles.note}>{t("Dans un terminal, pour les développeurs", "From a terminal, for developers")}</span>
+              <span className={styles.hubLabel}>{t("Dans un terminal, pour les développeurs", "From a terminal, for developers")}</span>
               <span className={styles.hubInstallRow}>
                 <code className={styles.devCode} tabIndex={0}>$ {command}</code>
                 <IconButton tone="grey" size={32} icon={copied ? <Check /> : <Copy />} label={copied ? t("Copié", "Copied") : t("Copier la commande", "Copy the command")} onClick={() => { void navigator.clipboard?.writeText(command).then(() => { setCopied(true); window.setTimeout(() => setCopied(false), 2000); }); }} />

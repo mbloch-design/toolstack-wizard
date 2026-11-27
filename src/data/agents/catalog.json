@@ -12465,8 +12465,8 @@
         "claude_web": {
           "steps": [
             {
-              "fr": "Ouvre Settings > Capabilities et active « Create and edit files » (forfait individuel).",
-              "en": "Open Settings > Capabilities and turn on “Create and edit files” (individual plan).",
+              "fr": "Ouvre `Settings > Capabilities` et active `Create and edit files` (forfait individuel).",
+              "en": "Open `Settings > Capabilities` and turn on `Create and edit files` (individual plan).",
               "link": {
                 "url": "https://claude.ai/settings/capabilities",
                 "label": {
@@ -12476,8 +12476,8 @@
               }
             },
             {
-              "fr": "Ouvre Customize > Skills.",
-              "en": "Open Customize > Skills.",
+              "fr": "Ouvre `Customize > Skills`.",
+              "en": "Open `Customize > Skills`.",
               "link": {
                 "url": "https://claude.ai/customize/skills",
                 "label": {

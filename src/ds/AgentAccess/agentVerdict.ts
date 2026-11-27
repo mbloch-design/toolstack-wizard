@@ -13,6 +13,13 @@ export function longDate(iso: string, lang: Lang) {
   return `${d} ${(lang === "en" ? MONTHS_EN : MONTHS_FR)[m - 1]} ${y}`;
 }
 
+/** « 26 nov. 2026 » / « 26 Nov 2026 »: the short date, one format everywhere, its parts held together by non-breaking spaces. */
+export function shortDate(iso: string, lang: Lang) {
+  const { y, m, d } = parts(iso);
+  const months = lang === "en" ? ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"] : ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
+  return `${d}\u00a0${months[m - 1]}\u00a0${y}`;
+}
+
 const ACCESS_RANK = { docs_only: 0, read: 1, read_write: 2 } as const;
 const PLAN_RANK = { unknown: 0, specific: 1, paid: 2, all: 3 } as const;
 

@@ -1,5 +1,5 @@
 import { forwardRef, useState, type ButtonHTMLAttributes, type CSSProperties, type PointerEvent, type ReactNode } from "react";
-import { ArrowRight } from "@/lib/icons";
+import { ArrowRight, ArrowUpRight, Check, Copy, Download } from "@/lib/icons";
 import styles from "./Button.module.css";
 
 export type ButtonProps = Omit<ButtonHTMLAttributes<HTMLButtonElement>, "className"> & {
@@ -106,4 +106,44 @@ export { Arrow as ButtonArrow };
 /** A link that looks like a button (router links): spread on the link. */
 export function buttonAttrs(variant: "primary" | "secondary" | "raised" = "secondary", size: "md" | "lg" = "md") {
   return { className: styles.button, "data-variant": variant, "data-size": size } as const;
+}
+
+/**
+ * A file to take (R4, 26/11/2026): a download pictogram at the left (16), the label in 14 medium, then what it is in 12 muted
+ * (« ZIP · 168 Ko », its unit held to its number by a thin non-breaking space). A link that downloads, the system's button.
+ */
+export function FileButton({ href, label, meta, variant = "secondary" }: { href: string; label: string; meta?: string; variant?: "primary" | "secondary" | "raised" }) {
+  return (
+    <a {...buttonAttrs(variant)} href={href} download data-file="">
+      <Download size={16} strokeWidth={1.5} aria-hidden="true" />
+      <span className={styles.fileLabel}>{label}</span>
+      {meta && <span className={styles.fileMeta}>{meta}</span>}
+    </a>
+  );
+}
+
+/**
+ * The copy action (R4, 26/11/2026): the copy pictogram, the label, then « Copié » with a check for two seconds, said to screen readers
+ * (aria-live). `value` may be fetched at the click (a file). `iconOnly`: the grey round button of a field, its label as its name.
+ */
+export function ClipboardButton({ value, label, done, iconOnly = false, variant = "secondary" }: { value: string | (() => Promise<string>); label: string; done: string; iconOnly?: boolean; variant?: "primary" | "secondary" | "raised" }) {
+  const [copied, setCopied] = useState(false);
+  const copy = () => {
+    void Promise.resolve(typeof value === "function" ? value() : value).then((text) => navigator.clipboard?.writeText(text)).then(() => { setCopied(true); window.setTimeout(() => setCopied(false), 2000); }).catch(() => undefined);
+  };
+  const icon = copied ? <Check size={16} strokeWidth={1.5} /> : <Copy size={16} strokeWidth={1.5} />;
+  return (
+    <>
+      {iconOnly
+        ? <IconButton tone="grey" size={32} label={copied ? done : label} icon={icon} onClick={copy} />
+        : <Button variant={variant} icon={icon} onClick={copy}>{copied ? done : label}</Button>}
+      <span className={styles.srOnly} aria-live="polite">{copied ? done : ""}</span>
+    </>
+  );
+}
+
+/** A link that leaves the site: a 12 arrow on the baseline, and a title that names where it goes (« GitHub »). */
+export function OutboundLink({ href, children, where }: { href: string; children: ReactNode; where?: string }) {
+  const place = where ?? (() => { try { return new URL(href).hostname.replace(/^www\./, ""); } catch { return undefined; } })();
+  return <a className={linkClass()} href={href} target="_blank" rel="noopener noreferrer" title={place}>{children}<ArrowUpRight className={styles.externalMark} size={12} strokeWidth={1.5} aria-hidden="true" /></a>;
 }

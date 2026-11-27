@@ -1,7 +1,10 @@
 /* A server or skill sheet (step 1 of the product analysis, 17/11): a calm head, then chapters that alternate
    (only « Brancher » is a tile), the documented actions folded, the sources. Groups and space, never a separator. */
 
+/* The rubric's sheets draw their icons with a 1.5 stroke (R4, 26/11/2026): one family, one weight, sizes 12, 14, 16 and 20. */
 .sheet {
+  --tt-icon-stroke: 1.5;
+
   display: grid;
   min-width: 0;
   container-type: inline-size;
@@ -963,16 +966,24 @@
   }
 }
 
-/* The security level in words: a soft colour of its own, never grey (green, amber, muted red). */
-.safety {
+/* One pill for the page (R4, 26/11/2026): the same height (24), radius, inner margin and text size for the tags, the security level, the assistants. */
+.pill {
   display: inline-flex;
   gap: var(--tt-space-1);
   align-items: center;
+  height: var(--tt-space-6);
   padding: 0 var(--tt-space-3);
   border-radius: var(--tt-r-pill, 999px);
-  font-size: var(--tt-count-small);
-  font-weight: var(--tt-w-em);
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
   white-space: nowrap;
+}
+
+/* The security level in words: a soft colour of its own, never grey (green, amber, muted red). */
+.safety {
+  composes: pill;
+  font-weight: var(--tt-w-em);
 }
 
 .safety[data-level="safe"] {
@@ -1026,59 +1037,28 @@
 .asideCard .stepCard {
   grid-template-columns: auto minmax(0, 1fr);
   gap: var(--tt-space-3);
-  align-items: baseline;
+  align-items: start;
   padding: 0;
   background: transparent;
 }
 
 .asideCard .stepNumber {
-  font: var(--tt-title-m-font);
+  display: inline-grid;
+  place-items: center;
+  width: var(--tt-space-6);
+  height: var(--tt-space-6);
+  border-radius: var(--tt-r-round);
+  background: var(--tt-bg);
+  box-shadow: var(--tt-hairline);
+  font-size: var(--tt-count-small);
+  font-weight: var(--tt-w-em);
+  letter-spacing: 0;
 }
 
 @media (width >= 1200px) {
   .colMain {
     padding-top: var(--tt-gap-head);
   }
-}
-
-/* Underlined tabs (the directories' install block): the choice of assistant, a hairline under the row, the chosen one inked. */
-.underTabs {
-  display: flex;
-  gap: var(--tt-space-6);
-  border-bottom: var(--tt-hairline-w) solid var(--tt-line);
-}
-
-.underTab {
-  composes: note from "../atoms.module.css";
-  padding: 0 0 var(--tt-space-3);
-  border: 0;
-  border-bottom: 2px solid transparent;
-  background: none;
-  color: var(--tt-ink);
-  cursor: pointer;
-}
-
-.underTab[aria-selected="true"] {
-  border-bottom-color: var(--tt-ink);
-  font-weight: var(--tt-w-em);
-}
-
-/* The prompt to paste: the command field's twin, the words on several lines and the copy icon at the right. */
-.promptBox {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: var(--tt-space-3);
-  align-items: start;
-  padding: var(--tt-space-3) var(--tt-space-2) var(--tt-space-3) var(--tt-space-4);
-  border-radius: var(--tt-r-tile);
-  background: var(--tt-bg);
-  box-shadow: var(--tt-hairline);
-}
-
-.promptText {
-  composes: note from "../atoms.module.css";
-  margin: 0;
-  color: var(--tt-ink);
 }
 
 /* Four points of ours before the SKILL.md. */
@@ -1142,7 +1122,7 @@
   flex-wrap: wrap;
   gap: var(--tt-space-2) var(--tt-space-3);
   align-items: center;
-  color: var(--tt-meta);
+  color: var(--tt-ink);
   font: var(--tt-note-font);
   letter-spacing: var(--tt-note-tracking);
 }
@@ -1179,30 +1159,14 @@
 }
 
 .workItem {
-  display: inline-flex;
-  gap: var(--tt-space-2);
-  align-items: center;
+  composes: pill;
+  background: var(--tt-tile);
   color: var(--tt-ink);
-  font: var(--tt-note-font);
-  letter-spacing: var(--tt-note-tracking);
-}
-
-.workMark {
-  display: inline-grid;
-  place-items: center;
-  width: var(--tt-space-8);
-  height: var(--tt-space-8);
-  border-radius: var(--tt-r-round);
-  background: var(--tt-bg);
-  box-shadow: var(--tt-logo-shadow);
 }
 
 .tagItem {
-  padding: 0 var(--tt-space-3);
-  border-radius: var(--tt-r-pill, 999px);
+  composes: pill;
   background: var(--tt-tile);
-  color: var(--tt-meta);
-  font-size: var(--tt-count-small);
 }
 
 .verdictBlock {
@@ -1312,6 +1276,9 @@
 
 .factValue {
   min-width: 0;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
   overflow-wrap: anywhere;
   text-align: right;
 }
@@ -1321,8 +1288,9 @@
 }
 
 .factNote {
-  color: var(--tt-meta);
-  font-size: var(--tt-count-small);
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
 }
 
 .audits {
@@ -1354,8 +1322,8 @@
   color: var(--tt-review-ink);
 }
 
-/* The command field: a dollar sign, the command on one line that scrolls sideways, the copy icon at the right. */
-.command {
+/* A field for a command or a prompt: the mono font of the system, the dollar sign muted, one line that scrolls sideways, the copy button inside. */
+.field {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
   gap: var(--tt-space-3);
@@ -1366,17 +1334,59 @@
   box-shadow: var(--tt-hairline);
 }
 
-.commandSign {
-  composes: note from "../atoms.module.css";
+.field:focus-within {
+  outline: var(--tt-focus-ring);
+  outline-offset: var(--tt-focus-offset);
 }
 
-.commandText {
-  composes: note from "../atoms.module.css";
-  display: block;
+.fieldSign {
+  color: var(--tt-ink);
+  font: var(--tt-code-font);
+  opacity: var(--tt-quiet);
+}
+
+.fieldCode {
   min-width: 0;
-  overflow-x: auto;
-  white-space: nowrap;
   padding: var(--tt-space-2) 0;
+  overflow-x: auto;
+  color: var(--tt-ink);
+  font: var(--tt-code-font);
+  white-space: nowrap;
+  scrollbar-width: thin;
+}
+
+.fieldCode:focus-visible {
+  outline: none;
+}
+
+/* A prompt is words, not code: the same field, the text of the page, over several lines. */
+.fieldText {
+  grid-column: 1 / 3;
+  margin: 0;
+  padding: var(--tt-space-2) 0;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+/* The interface of another product, drawn as interface: a quiet ground, a medium weight, a chevron between the parts. */
+.uiLabel {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+  padding: 0 var(--tt-space-2);
+  border-radius: var(--tt-r-chip);
+  background: var(--tt-bg);
+  box-shadow: var(--tt-hairline);
+  font-size: var(--tt-count-small);
+  font-weight: var(--tt-w-em);
+  white-space: nowrap;
+}
+
+.uiLabel > span {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
 }
 
 .buttonRow {
@@ -1419,7 +1429,7 @@
 .hubSub {
   margin: 0;
   max-width: 560px;
-  color: var(--tt-meta);
+  color: var(--tt-ink);
   font: var(--tt-text-font);
   letter-spacing: var(--tt-text-tracking);
   text-wrap: balance;
@@ -1427,7 +1437,7 @@
 
 .hubSubLeft {
   margin: var(--tt-space-1) 0 0;
-  color: var(--tt-meta);
+  color: var(--tt-ink);
   font: var(--tt-text-font);
   letter-spacing: var(--tt-text-tracking);
 }
@@ -1473,6 +1483,12 @@
   color: var(--tt-bg);
   font: var(--tt-action-link-font);
   cursor: pointer;
+}
+
+.hubLabel {
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
 }
 
 .hubTry {
@@ -1542,7 +1558,7 @@
   max-width: 760px;
   margin: 0 auto;
   padding-block: var(--tt-space-4);
-  color: var(--tt-meta);
+  color: var(--tt-ink);
   font: var(--tt-text-font);
   letter-spacing: var(--tt-text-tracking);
   text-align: center;
@@ -1582,7 +1598,7 @@
 
 .hubCard p {
   margin: 0;
-  color: var(--tt-meta);
+  color: var(--tt-ink);
   font: var(--tt-note-font);
   letter-spacing: var(--tt-note-tracking);
 }
@@ -1838,11 +1854,6 @@
   }
 }
 
-/* The command stays on one line and scrolls sideways (a global rule on code would wrap it). */
-.command .commandText {
-  white-space: nowrap;
-}
-
 /* The hub, product-designed (R4): the search is the subject, then blocks at 96, a 21 title and 24 before its content. */
 .hero {
   display: grid;
@@ -2057,13 +2068,17 @@
 
 .compareKind {
   margin: 0;
-  color: var(--tt-meta);
-  font-size: var(--tt-count-small);
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+  opacity: var(--tt-quiet);
 }
 
 .compareKey {
   color: var(--tt-ink);
+  font: var(--tt-text-font);
   font-weight: var(--tt-w-em);
+  letter-spacing: var(--tt-text-tracking);
 }
 
 /* Two columns side by side from a tablet's width, a vertical hairline between. */

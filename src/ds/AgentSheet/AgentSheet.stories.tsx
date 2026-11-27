@@ -64,7 +64,7 @@ export const Notion: Story = {
     for (const card of advice.querySelectorAll("li")) await expect(card.querySelector("svg")).not.toBeNull();
     await expect(canvas.getByRole("heading", { level: 1 })).toHaveTextContent(fr ? "Brancher Notion à ton assistant" : "Plug Notion into your assistant");
     // A fact has one place: the date, « official ». The plan is summed up in the hook and detailed once, on purpose.
-    await expect(times(canvasElement, fr ? /16\s+novembre\s+2026/ : /16\s+November\s+2026/)).toBe(1);
+    await expect(times(canvasElement, fr ? /16\s+nov\.\s+2026/ : /16\s+Nov\s+2026/)).toBe(1);
     await expect(times(canvasElement, fr ? /Officiel/ : /Official/)).toBe(1);
     await expect(canvas.queryByText(fr ? "Fiche technique" : "Technical sheet")).toBeNull();
     // One action in the head: no « Voir les étapes » (17/11).
