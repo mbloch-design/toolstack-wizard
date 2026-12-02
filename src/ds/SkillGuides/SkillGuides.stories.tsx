@@ -31,6 +31,19 @@ const HOWTO = guides.howto as unknown as HowToTable;
 const link: GuideLink = (to, className, content, attrs) => <a href={`/fr${to}`} className={className} {...attrs}>{content}</a>;
 const chapters = (root: HTMLElement) => [...root.querySelectorAll<HTMLElement>("[data-chapter]")].map((el) => el.dataset.chapter);
 
+/** The titles keep their architecture: no level is skipped, and a sub-part (H3) is never bigger than its section (H2). */
+const assertHeadings = async (root: HTMLElement) => {
+  const heads = [...root.querySelectorAll<HTMLElement>("h1, h2, h3, h4")].filter((h) => h.getBoundingClientRect().width > 0 || h.className.includes("srOnly"));
+  let level = 0, h2Size = Infinity;
+  for (const h of heads) {
+    const n = Number(h.tagName[1]), size = parseFloat(getComputedStyle(h).fontSize);
+    await expect(n - level, `« ${h.textContent} » skips a level`).toBeLessThanOrEqual(1);
+    level = n;
+    if (n === 2) h2Size = size;
+    if (n === 3) await expect(size, `« ${h.textContent} » (H3, ${size}px) is bigger than its H2 (${h2Size}px)`).toBeLessThanOrEqual(h2Size);
+  }
+};
+
 /** The hub on the directories' home: a centred hero with search and tasks to try, one line on the analysis, new to skills (four cards), by category (tiles), then two columns. */
 export const Hub: Story = {
   render: (_args, context) => <SkillsHubView lang={context.globals.lang} link={link} onSearch={() => undefined}
@@ -38,6 +51,7 @@ export const Hub: Story = {
     categories={(guides.categories as unknown as { id: string; title: { fr: string; en: string }; lead: { fr: string; en: string } }[]).map((cat) => ({ ...cat, count: 3 }))} />,
   play: async ({ canvas, canvasElement, globals }) => {
     await expect(chapters(canvasElement)).toEqual(["head", "security", "how", "categories", "share"]);
+    await assertHeadings(canvasElement);
     await expect(canvas.getByRole("heading", { level: 1, name: globals.lang === "en" ? "Skills" : "Les skills" })).toBeVisible();
     await expect(canvas.getByRole("search")).toBeVisible();
     // The directories' home: one true line on the analysis, four ways in, the categories as tiles.
@@ -52,6 +66,7 @@ export const List: Story = {
   render: (_args, context) => <SkillsListView lang={context.globals.lang} skills={skillsIndex as unknown as ListSkill[]} categories={guides.categories as unknown as ListCategory[]}
     params={new URLSearchParams("category=documents")} setParam={() => undefined} clear={() => undefined} link={link} />,
   play: async ({ canvasElement }) => {
+    await assertHeadings(canvasElement);
     await expect(canvasElement.querySelectorAll("li[class*=resultCard]").length).toBeGreaterThan(0);
     await expect(canvasElement.querySelectorAll("[data-level]").length).toBeGreaterThan(0);
   },
@@ -95,6 +110,7 @@ export const Entry: Story = {
   play: async ({ canvas, canvasElement, globals }) => {
     const fr = globals.lang !== "en";
     await expect(chapters(canvasElement)).toEqual(["head", "mcp", "plug", "kits", "start", "needs", "vendors", "annex"]);
+    await assertHeadings(canvasElement);
     await expect(canvas.getByRole("heading", { level: 1, name: fr ? "Les skills, en clair" : "Skills, plainly" })).toBeVisible();
     await expect(canvas.getByText(fr ? "Sans" : "Without")).toBeVisible();
     await expect(canvas.getAllByText(fr ? "Bientôt" : "Coming soon").length).toBeGreaterThan(0);

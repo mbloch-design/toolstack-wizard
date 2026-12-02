@@ -61,7 +61,7 @@
 }
 
 .image[data-loading] {
-  opacity: 0;
+  visibility: hidden;
 }
 
 .initial {

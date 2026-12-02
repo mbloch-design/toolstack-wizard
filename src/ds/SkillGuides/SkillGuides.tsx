@@ -80,7 +80,7 @@ export function SkillsEntryView({ lang, howto, needs, kits, publishers, link, al
   const sources = [...new Map(Object.values(howto).map((how) => [how!.source, { label: how!.source.replace(/^https:\/\//, "").split("/")[0], url: how!.source }])).values()];
   return (
     <div className={styles.sheet} data-agent-sheet="skills-entry">
-      <Chapters>
+      <Chapters compact>
         <Chapter chapter="head" as="header">
           <h1 className={styles.title}>{t("Les skills, en clair", "Skills, plainly")}</h1>
           <SkillBrief lang={lang} advice={{
@@ -619,6 +619,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
           <p className={styles.trust} aria-live="polite">{skillCount(shown.length)}</p>
           <div className={styles.listCols}>
             <aside className={styles.filters} aria-label={t("Filtres", "Filters")}>
+              <h2 className={styles.srOnly}>{t("Filtres", "Filters")}</h2>
               <button type="button" className={`${styles.chip} ${styles.filterOpen}`} aria-expanded={open} onClick={() => setOpen(!open)}>{t("Filtres", "Filters")}{active > 0 ? ` (${active})` : ""}</button>
               <div className={styles.filtersBody} data-open={open}>
                 <div className={styles.hubSearch} data-compact="" role="search">
@@ -642,6 +643,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
               </div>
             </aside>
             <div>
+              <h2 className={styles.srOnly}>{t("Résultats", "Results")}</h2>
               {cardOf ? <AgentCards lang={lang} variant="refined" link={link} cards={shown.map(cardOf)} /> : (
               <ul className={styles.results}>
                 {shown.map((skill) => (

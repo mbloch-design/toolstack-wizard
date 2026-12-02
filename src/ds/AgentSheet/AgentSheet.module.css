@@ -606,72 +606,6 @@
   max-width: 62ch;
 }
 
-/* « Garder la main »: two columns built the same way, the actions on three fifths (they hold two columns of their own),
-   the safeguards on two, sticking at the top on a computer. */
-.controlGrid {
-  display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
-  gap: var(--tt-gap-group) var(--tt-space-12);
-  align-items: start;
-}
-
-/* Inside the chapter (09/11, 18/11): 24 from a column's subtitle to its content, 48 between two consequences. */
-.controlColumn {
-  display: grid;
-  gap: var(--tt-gap-group);
-  align-content: start;
-  min-width: 0;
-}
-
-/* A column's title and its note: 8 between them. */
-.columnTop {
-  display: grid;
-  gap: var(--tt-space-2);
-}
-
-
-
-.safeguards {
-  display: grid;
-  gap: var(--tt-gap-group);
-  min-width: 0;
-}
-
-/* One or two safeguards: above the actions, in one full row side by side, never a short column floating beside a
-   long table. */
-.controlGrid[data-few] {
-  grid-template-columns: minmax(0, 1fr);
-}
-
-.controlColumn[data-few] .safeguards {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
-}
-
-.controlColumn[data-column="can"] {
-  container-type: inline-size;
-}
-
-/* Without safeguards documented, the actions alone, at the three fifths they have beside them: no empty column, no
-   label far from its identifier. */
-.controlGrid:has(> :only-child) {
-  grid-template-columns: minmax(0, 720px);
-}
-
-.controlColumn[data-column="safeguards"]:not([data-few]) {
-  position: sticky;
-  top: var(--tt-space-6);
-}
-
-@container (max-width: 760px) {
-  .controlGrid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .controlColumn[data-column="safeguards"] {
-    position: static;
-  }
-}
-
 /* A safeguard (19/11, « trop de box, calme le jeu »): on the white sheet, no box — its line icon in colour, its title
    (17), its sentence; a hairline between two safeguards, 24 on each side of it. */
 .entry {
@@ -1083,14 +1017,13 @@
 
 .asideTitle {
   color: var(--tt-ink);
-  font: var(--tt-subtitle-font);
-  letter-spacing: 0;
+  font: var(--tt-title-m-font);
+  letter-spacing: var(--tt-title-m-tracking);
 }
 
 .asideSubtitle {
   color: var(--tt-ink);
-  font: var(--tt-field-label-font);
-  font-weight: var(--tt-w-caps);
+  font: var(--tt-subtitle-font);
   letter-spacing: 0;
 }
 
@@ -3004,4 +2937,103 @@
   .moreSheets .agentCards > :nth-child(3) {
     display: flex;
   }
+}
+
+/* « Garder la main »: one flow, the effects at a glance, then the safeguards as compact cards. */
+.controlFlow {
+  display: grid;
+  gap: var(--tt-space-8);
+}
+
+.controlColumn {
+  display: grid;
+  gap: var(--tt-space-4);
+  min-width: 0;
+}
+
+.controlColumn > * {
+  margin: 0;
+}
+
+.effectChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.effectChip {
+  display: inline-flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+  padding: var(--tt-space-1) var(--tt-space-3);
+  border-radius: var(--tt-r-pill, 999px);
+  background: var(--tt-tile);
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.effectChip[data-risk] {
+  color: var(--tt-review-ink);
+}
+
+.effectCount {
+  font-weight: var(--tt-w-caps);
+}
+
+.guardCards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@container directory (min-width: 840px) {
+  .guardCards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.guardCard {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--tt-space-1) var(--tt-space-3);
+  align-items: start;
+}
+
+.guardCard > * {
+  margin: 0;
+}
+
+.guardIcon {
+  composes: pastille;
+  grid-row: 1 / span 2;
+  width: var(--tt-space-8);
+  height: var(--tt-space-8);
+}
+
+.guardTitle {
+  color: var(--tt-ink);
+  font: var(--tt-text-font);
+  font-weight: var(--tt-w-caps);
+  letter-spacing: var(--tt-text-tracking);
+}
+
+.guardText {
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+/* « Références » as a part of « Source »: a sub-title (17 medium). */
+.sourcesSub {
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-subtitle-font);
+  letter-spacing: 0;
 }

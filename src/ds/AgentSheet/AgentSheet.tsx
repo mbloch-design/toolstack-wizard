@@ -180,8 +180,8 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
             )}
 
             {/* 5. Stay in control: the safeguards, then what the assistant can do, in plain words. */}
-            <Chapter id="control" chapter="control" title={t("Garder la main", "Stay in control")}
-              lead={t("L'assistant n'a jamais plus de droits que ton compte.", "The assistant never has more rights than your account.")}>
+            <Chapter id="control" chapter="control" title={t("Garder la main", "Stay in control")}>
+              <p className={styles.text}>{t("L'assistant n'a jamais plus de droits que ton compte.", "The assistant never has more rights than your account.")}</p>
               <ControlColumns sheet={sheet} lang={lang} />
             </Chapter>
 
@@ -260,11 +260,11 @@ export function pageTitles(sources: { label: string; url: string }[], lang: Lang
 
 const siteOf = (url: string) => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return ""; } };
 
-export function Sources({ lang, groups, reportHref, title }: { title?: string; lang: Lang; groups: { title: string; links: { label: string; url: string; title?: string }[] }[]; reportHref: string }) {
+export function Sources({ lang, groups, reportHref, title, level = 2 }: { title?: string; /** 3 when the list is a part of a section (« Références » under « Source »). */ level?: 2 | 3; lang: Lang; groups: { title: string; links: { label: string; url: string; title?: string }[] }[]; reportHref: string }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   return (
     <div className={styles.sources} data-chapter-part="sources">
-      <h2 className={styles.sourcesTitle}>{title ?? t("Sources", "Sources")}</h2>
+      {level === 3 ? <h3 className={styles.sourcesSub}>{title ?? t("Sources", "Sources")}</h3> : <h2 className={styles.sourcesTitle}>{title ?? t("Sources", "Sources")}</h2>}
       <div className={styles.sourceGroups}>
         {groups.map((group) => (
           <section key={group.title} className={styles.sourceGroup} aria-label={group.title}>
@@ -652,17 +652,19 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, lin
 
         <div className={styles.colSource}>
           <Chapters compact>
-            {hasSource && (
+            {hasSource ? (
               <Chapter id="source" chapter="source" width="wide" title={t("Source", "Source")}>
                 <p className={styles.reading}>{t(`Le fichier du skill, tel que ${skill.publisher} le publie. Il est en anglais.`, `The skill file, as ${skill.publisher} publishes it.`)}</p>
                 <SkillFiles skill={skill} lang={lang} />
                 {pack && <SkillPackCard pack={pack} lang={lang} />}
                 <SkillMdFold skill={skill} lang={lang} />
+                <Sources level={3} title={t("Références", "References")} lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${skill.publisher}`, `At ${skill.publisher}`), links: pageTitles(sources, lang) }]} />
+              </Chapter>
+            ) : (
+              <Chapter chapter="annex" tone="notes" width="wide">
+                <Sources title={t("Source", "Source")} lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${skill.publisher}`, `At ${skill.publisher}`), links: pageTitles(sources, lang) }]} />
               </Chapter>
             )}
-            <Chapter chapter="annex" tone="notes" width="wide">
-              <Sources title={t("Références", "References")} lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${skill.publisher}`, `At ${skill.publisher}`), links: pageTitles(sources, lang) }]} />
-            </Chapter>
           </Chapters>
         </div>
       </div>
@@ -802,13 +804,13 @@ function EssentialsPanel({ lang, blocks, works, details, tool }: { lang: Lang; b
       <h2 className={styles.asideTitle}>{t("L'essentiel", "The essentials")}</h2>
       {blocks.map((block) => (
         <div key={block.key} className={styles.essBlock}>
-          <h3 className={styles.essQuestion}>{block.question}</h3>
+          <p className={styles.essQuestion}>{block.question}</p>
           <div className={styles.essAnswer}>{block.answer}</div>
           {block.support && <div className={styles.essSupport}>{block.support}</div>}
         </div>
       ))}
       {tool && <div className={styles.essBlock}>{tool}</div>}
-      {works && <div className={styles.essBlock}><h3 className={styles.essQuestion}>{t("Fonctionne avec", "Works with")}</h3>{works}</div>}
+      {works && <div className={styles.essBlock}><p className={styles.essQuestion}>{t("Fonctionne avec", "Works with")}</p>{works}</div>}
       <Fold label={t("Détails techniques", "Technical details")} group>{details}</Fold>
     </section>
   );
@@ -1260,31 +1262,38 @@ function ControlColumns({ sheet, lang }: { sheet: McpSheet; lang: Lang }) {
     return { key: kind, group: kind, head, rows, visible: 6, hideLabel: t("Réduire", "Show less"),
       showLabel: (n: number) => t(`Voir ${n === 1 ? "l'autre action" : `les ${n} autres actions`}`, `Show ${n === 1 ? "the other action" : `the ${n} other actions`}`) };
   });
+  const countOf = (kind: (typeof kinds)[number]) => tools.filter((tool) => tool.kind === kind).length;
   const can = kinds.length > 0 && (
     <section className={styles.controlColumn} data-column="can" aria-labelledby={`${id}-can`}>
-      <div className={styles.columnTop}>
-        <h3 id={`${id}-can`} className={styles.columnHead}>{t("Ce qu'il peut faire", "What it can do")}</h3>
-        {/* The grouped tools' note, once, under the title (8 below it). */}
-        {sheet.tools_note && <p className={styles.meta}>{say(lang, sheet.tools_note)}</p>}
-      </div>
+      <h3 id={`${id}-can`} className={styles.columnHead}>{t("Ce qu'il peut faire", "What it can do")}</h3>
+      {/* A glance first: a chip per effect with its count, amber for the risky ones. */}
+      <ul className={styles.effectChips} aria-label={t("Résumé par effet", "Summary by effect")}>
+        {kinds.map((kind) => {
+          const n = countOf(kind);
+          return <li key={kind} className={styles.effectChip} data-risk={kind === "write" || kind === "delete" || kind === "send" || kind === "pay" ? "" : undefined}>{say(lang, CONSEQUENCE[kind])}{n > 0 && <span className={styles.effectCount}>{n}</span>}</li>;
+        })}
+      </ul>
+      {sheet.tools_note && <p className={styles.meta}>{say(lang, sheet.tools_note)}</p>}
       {tools.length > 0
         ? <Fold label={t(`Voir les ${tools.length} actions (avec leur identifiant)`, `See the ${tools.length} actions (with their identifier)`)}><p className={styles.meta}>{t("Actions telles que l'éditeur les documente.", "Actions as the vendor documents them.")}</p><Table labelledBy={`${id}-can`} columns={[t("Action et identifiant", "Action and identifier"), ""]} sections={sections} /></Fold>
         : <Table labelledBy={`${id}-can`} columns={[t("Action", "Action"), t("Effet", "Effect")]} sections={sections} />}
     </section>
   );
   const safeguards = count > 0 && (
-    <section className={styles.controlColumn} data-column="safeguards" data-few={few || undefined} aria-labelledby={`${id}-safe`}>
+    <section className={styles.controlColumn} data-column="safeguards" aria-labelledby={`${id}-safe`}>
       <h3 id={`${id}-safe`} className={styles.columnHead}>{t("Tes garde-fous", "Your safeguards")}</h3>
-      <div className={styles.safeguards}>
+      <ul className={styles.guardCards}>
         {sheet.control!.map((item) => (
-          <Entry key={item.fr} icon={CONTROL_ICON[item.icon]} title={say(lang, item.title)}>
-            <p className={styles.text}>{raise(say(lang, item))}</p>
-          </Entry>
+          <li key={item.fr} className={styles.guardCard}>
+            <span className={styles.guardIcon} data-palette="sky" aria-hidden="true">{CONTROL_ICON[item.icon]}</span>
+            <p className={styles.guardTitle}>{say(lang, item.title)}</p>
+            <p className={styles.guardText}>{raise(say(lang, item))}</p>
+          </li>
         ))}
-      </div>
+      </ul>
     </section>
   );
-  return <div className={styles.controlGrid} data-few={few || undefined}>{few ? <>{safeguards}{can}</> : <>{can}{safeguards}</>}</div>;
+  return <div className={styles.controlFlow}>{can}{safeguards}</div>;
 }
 
 /**
