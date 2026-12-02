@@ -1,3 +1,11 @@
+## 2026-12-02 · Axe MCP · R4 : les fiches skills et MCP sur un seul modèle, avec garde-fous (branche `claude/r4-skills-676f97`, non poussée)
+
+- Modèle commun : ordre narratif, panneau « L'essentiel » en 4 questions, tableau des autorisations (une ligne par type d'action, repli en liste dense avec identifiants copiables), « Mes N astuces », « Si ça ne marche pas », Source en deux groupes ; dates, typographie et redites traitées sur Word et Notion.
+- Conventions d'interface appliquées (copier dans le bloc, repli plein ligne, onglets ARIA, liens externes, curseur, ancres) et page Conventions dans Storybook.
+- `npm run audit:rubrique` (`scripts/check-rubrique-text.mjs`, `scripts/audit-rubrique-structure.mjs`, `e2e/rubrique.spec.ts`) : texte, structure, axe, fil d'Ariane, curseur, chevauchement ; étape ajoutée à la CI.
+- Contenu : règles d'écriture (une idée par phrase, 20 mots, tutoiement, aucun jargon), libellés d'interface de Claude en français (lus dans l'aide française d'Anthropic) avec l'anglais entre parenthèses, date de la règle des clés Stripe corrigée (11 janvier 2027), prix Microsoft 365 alignés sur Microsoft France.
+- Vérifié : build, `check-agents-seo-hydration` (66 pages, 0 écart), `npm test` (1 201), `test:ds` (478), `audit:typo-ds` (0 écart), `guard:agent-access`. Reste : références de captures (CI), chantier catalogue, 205 avertissements.
+
 ## 2026-11-19 · Axe MCP · R2 : le SEO de l'avis de free (branche `claude/r2-seo-mcp-7c354f`, non poussée)
 
 - Descriptions de recherche : les 19 `meta_description` (fr/en, 140 à 155 signes) partent du verdict et d'une situation, sans prix, quota ni durée. Seul ce champ change dans `research/mcp/*.json`.
