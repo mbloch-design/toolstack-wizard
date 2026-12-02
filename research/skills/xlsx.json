@@ -67,13 +67,13 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Un tableau où le total se recalcule quand tu changes une ligne : voilà ce qu'il apporte, et il contrôle ses propres formules avant de te le rendre.",
-      "en": "A sheet where the total updates when you change a line: that is what it brings, and it checks its own formulas before handing it over.",
+      "fr": "Un tableau où le total se recalcule quand tu changes une ligne : voilà ce qu'il apporte. Il contrôle aussi ses propres formules avant de te le rendre.",
+      "en": "A sheet where the total updates when you change a line: that is what it brings. It also checks its own formulas before handing it over.",
       "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx"
     },
     "what": {
-      "fr": "Quand tu demandes un tableau (un suivi de factures, un budget, un récapitulatif d'heures), l'assistant crée le classeur Excel avec ses formules, ou reprend le tien.",
-      "en": "When you ask for a table (invoice tracking, a budget, an hours summary), the assistant builds the Excel workbook with its formulas, or picks up yours."
+      "fr": "Tu demandes un tableau : un suivi de factures, un budget, un récapitulatif d'heures. L'assistant crée le classeur Excel avec ses formules, ou reprend le tien.",
+      "en": "You ask for a table: invoice tracking, a budget, an hours summary. The assistant builds the Excel workbook with its formulas, or picks up yours."
     },
     "intro": {
       "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à construire des classeurs Excel où les totaux se calculent, au lieu de chiffres écrits en dur.",

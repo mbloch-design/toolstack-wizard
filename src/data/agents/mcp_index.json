@@ -232,8 +232,8 @@
     "host_name": "Calendly",
     "category": "communication",
     "summary": {
-      "fr": "Le serveur officiel de Calendly permet à ton assistant de trouver tes créneaux, réserver et annuler des rendez-vous, et modifier tes types d'événements et disponibilités. Aucun forfait payant n'est requis. Calendly ne documente aucune étape de confirmation avant d'agir. Le connecteur, c'est le lien entre ton assistant et Calendly.",
-      "en": "Calendly's official server lets your assistant find your open slots, book and cancel meetings, and edit your event types and availability. No paid plan is required. Calendly documents no confirmation step before acting. The connector is the link between your assistant and Calendly."
+      "fr": "Le serveur officiel de Calendly laisse ton assistant trouver tes créneaux, réserver et annuler des rendez-vous. Il modifie aussi tes types d'événements et tes disponibilités. Aucun forfait payant n'est requis. Calendly ne documente aucune étape de confirmation avant d'agir. Le connecteur, c'est le lien entre ton assistant et Calendly.",
+      "en": "Calendly's official server lets your assistant find your open slots, and book and cancel meetings. It also edits your event types and availability. No paid plan is required. Calendly documents no confirmation step before acting. The connector is the link between your assistant and Calendly."
     },
     "card": {
       "fr": "Tes créneaux trouvés en une phrase.",

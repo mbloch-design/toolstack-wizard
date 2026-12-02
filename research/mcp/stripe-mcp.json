@@ -113,8 +113,10 @@
       "en": "For a connected account (Connect), signing in does not work: you need an agent access key."
     },
     {
-      "fr": "Avant le 11 janvier 2027, remplace tes clés sans restriction par des clés d'agent : passé cette date, les clés sans restriction seront refusées.",
-      "en": "Replace unrestricted keys with agent keys before 11 January 2027: after that date, unrestricted keys will be rejected."
+      "fr": "Remplace tes clés sans restriction par des clés d'agent avant le 11 janvier 2027. Passé cette date, elles seront refusées.",
+      "en": "Replace unrestricted keys with agent keys before 11 January 2027. After that date, they will be rejected.",
+      "source": "https://docs.stripe.com/mcp",
+      "verified_on": "2026-12-02"
     }
   ],
   "verified_on": "2026-11-16",
@@ -462,8 +464,8 @@
           "fr": "Pas de Stripe à côté de tes e-mails",
           "en": "No Stripe next to your emails"
         },
-        "fr": "N'active pas Stripe dans la même conversation qu'un serveur qui lit des e-mails ou des pages web : Stripe met en garde contre les consignes cachées dans ces contenus.",
-        "en": "Don't turn Stripe on in the same chat as a server that reads emails or web pages: Stripe warns about instructions hidden in such content.",
+        "fr": "N'active pas Stripe dans une conversation qui lit aussi tes e-mails ou des pages web. Des consignes cachées dans ces contenus pourraient le détourner.",
+        "en": "Don't turn Stripe on in a chat that also reads your emails or web pages. Instructions hidden in that content could hijack it.",
         "source": "https://docs.stripe.com/mcp",
         "community": false,
         "icon": "mail"
@@ -478,8 +480,8 @@
         "fr": "L'assistant peut créer et finaliser une facture, mais pas l'envoyer au client.",
         "en": "The assistant can create and finalize an invoice, but not send it to the client.",
         "workaround": {
-          "fr": "Active « Envoyer les factures finalisées aux clients » dans les réglages de facturation, ou clique sur « Envoyer la facture » dans le Dashboard.",
-          "en": "Turn on “Send finalized invoices to customers” in your billing settings, or click “Send invoice” in the Dashboard."
+          "fr": "Active « Envoyer les factures finalisées aux clients » dans les réglages de facturation. Ou clique sur « Envoyer la facture » dans le Dashboard.",
+          "en": "Turn on “Send finalized invoices to customers” in your billing settings. Or click “Send invoice” in the Dashboard."
         },
         "source": "https://docs.stripe.com/invoicing/send-email",
         "community": false,
@@ -508,8 +510,8 @@
         "fr": "Un utilisateur signale que seuls les environnements de test étaient sélectionnables.",
         "en": "One user reports that only test environments could be picked.",
         "workaround": {
-          "fr": "Vérifie que l'accès MCP est activé pour le mode production dans les réglages « Accès MCP et CLI » du Dashboard et que ton rôle le permet.",
-          "en": "Check that MCP access is on for live mode in the Dashboard's “MCP and CLI access” settings and that your role allows it."
+          "fr": "Vérifie que ton rôle le permet. Vérifie aussi que l'accès MCP est activé pour le mode production, dans les réglages « Accès MCP et CLI » du Dashboard.",
+          "en": "Check that your role allows it. Also check that MCP access is on for live mode, in the Dashboard's “MCP and CLI access” settings."
         },
         "source": "https://github.com/stripe/ai/issues/600",
         "community": true,

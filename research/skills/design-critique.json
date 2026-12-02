@@ -184,7 +184,7 @@
     "tips": [
       {
         "title": {
-          "fr": "Dites le stade du travail",
+          "fr": "Dis le stade du travail",
           "en": "Say the work stage"
         },
         "fr": "Précise si c'est une première piste ou une version finale : le retour n'est pas le même.",
@@ -214,7 +214,7 @@
         "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/design-critique",
         "icon": "limit",
         "workaround": {
-          "fr": "Dites à qui s'adresse la maquette et ce qu'elle doit obtenir.",
+          "fr": "Dis à qui s'adresse la maquette et ce qu'elle doit obtenir.",
           "en": "Say who the mock-up is for and what it should achieve."
         }
       }

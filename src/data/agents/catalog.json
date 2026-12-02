@@ -1011,7 +1011,7 @@
             "fr": "L'assistant peut renommer un champ, mais pas changer son type ni ses choix de liste déroulante.",
             "en": "The assistant can rename a field, but not change its type or its dropdown options.",
             "workaround": {
-              "fr": "Faites ces changements directement dans Airtable.",
+              "fr": "Fais ces changements directement dans Airtable.",
               "en": "Make those changes directly in Airtable."
             },
             "source": "https://airtable.com/developers/agents/mcp/tools",
@@ -1557,8 +1557,8 @@
       "host_tool": "calendly",
       "category": "communication",
       "summary": {
-        "fr": "Le serveur officiel de Calendly permet à ton assistant de trouver tes créneaux, réserver et annuler des rendez-vous, et modifier tes types d'événements et disponibilités. Aucun forfait payant n'est requis. Calendly ne documente aucune étape de confirmation avant d'agir. Le connecteur, c'est le lien entre ton assistant et Calendly.",
-        "en": "Calendly's official server lets your assistant find your open slots, book and cancel meetings, and edit your event types and availability. No paid plan is required. Calendly documents no confirmation step before acting. The connector is the link between your assistant and Calendly."
+        "fr": "Le serveur officiel de Calendly laisse ton assistant trouver tes créneaux, réserver et annuler des rendez-vous. Il modifie aussi tes types d'événements et tes disponibilités. Aucun forfait payant n'est requis. Calendly ne documente aucune étape de confirmation avant d'agir. Le connecteur, c'est le lien entre ton assistant et Calendly.",
+        "en": "Calendly's official server lets your assistant find your open slots, and book and cancel meetings. It also edits your event types and availability. No paid plan is required. Calendly documents no confirmation step before acting. The connector is the link between your assistant and Calendly."
       },
       "card": {
         "fr": "Tes créneaux trouvés en une phrase.",
@@ -1982,13 +1982,13 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Si tes clients réservent déjà sur Calendly, branche-le : ton assistant trouve tes créneaux, crée un lien de réservation et te dit qui tu vois cette semaine. Il peut aussi annuler un rendez-vous, alors garde la main sur chaque action.",
-          "en": "If your clients already book through Calendly, plug it in: your assistant finds your slots, creates a booking link and tells you who you're seeing this week. It can also cancel a meeting, so keep a hand on every action.",
+          "fr": "Tes clients réservent déjà sur Calendly ? Branche ton assistant dessus. Il trouve tes créneaux, crée un lien de réservation et te dit qui tu vois cette semaine. Il peut aussi annuler un rendez-vous, alors garde la main sur chaque action.",
+          "en": "Do your clients already book through Calendly? Plug your assistant into it. It finds your slots, creates a booking link and tells you who you're seeing this week. It can also cancel a meeting, so keep a hand on every action.",
           "source": "https://calendly.com/help/connect-calendly-to-your-ai-tools"
         },
         "intro": {
-          "fr": "Le ping-pong de mails pour caler un rendez-vous, tout le monde connaît : « mardi ? », « plutôt jeudi », « ah non, jeudi je ne peux plus »… Calendly gagne déjà la moitié de la partie, ton assistant joue l'autre : il regarde tes créneaux, crée le lien, rédige le mail. Mais il tient aussi ton agenda en main, annulations comprises. Un peu de méthode évite d'annuler le mauvais lundi.",
-          "en": "Everyone knows the email ping-pong of booking a meeting: “Tuesday?”, “Thursday's better”, “oh no, Thursday's out now”… Calendly already wins half the game, and your assistant plays the other half: it checks your slots, creates the link, drafts the email. But it also has its hands on your calendar, cancellations included. A little method saves you from cancelling the wrong Monday."
+          "fr": "Le ping-pong de mails pour caler un rendez-vous, tout le monde connaît. « Mardi ? », « plutôt jeudi », « ah non, jeudi je ne peux plus »… Calendly gagne déjà la moitié de la partie, ton assistant joue l'autre : il regarde tes créneaux, crée le lien, rédige le mail. Mais il tient aussi ton agenda en main, annulations comprises. Un peu de méthode évite d'annuler le mauvais lundi.",
+          "en": "Everyone knows the email ping-pong of booking a meeting. “Tuesday?”, “Thursday's better”, “oh no, Thursday's out now”… Calendly already wins half the game, and your assistant plays the other half: it checks your slots, creates the link, drafts the email. But it also has its hands on your calendar, cancellations included. A little method saves you from cancelling the wrong Monday."
         },
         "situations": [
           {
@@ -2060,8 +2060,8 @@
               "fr": "Appelle les rendez-vous par leur nom",
               "en": "Call meetings by their name"
             },
-            "fr": "« Mon appel découverte », « ma séance de coaching » : reprends le nom de tes types d'événements, comme dans les exemples de Calendly. L'assistant saura de quoi tu parles.",
-            "en": "“My discovery call”, “my coaching session”: use your event types' names, as Calendly's own examples do. The assistant will know what you mean.",
+            "fr": "Reprends le nom exact de tes types d'événements (« mon appel découverte ») : l'assistant trouve plus vite le bon.",
+            "en": "Use the exact names of your event types (“my discovery call”): the assistant finds the right one faster.",
             "source": "https://www.calendly.com/blog/mcp-server",
             "community": false,
             "icon": "title"
@@ -2071,8 +2071,8 @@
               "fr": "Un lien unique pour un prospect",
               "en": "A one-off link for a lead"
             },
-            "fr": "Plutôt que ta page publique, demande un lien à usage unique : il ne sert qu'une fois et ne traîne pas dans une boîte mail.",
-            "en": "Rather than your public page, ask for a single-use link: it works once and doesn't linger in someone's inbox.",
+            "fr": "Demande un lien à usage unique plutôt que ta page publique. Il ne sert qu'une fois et ne traîne pas dans une boîte mail.",
+            "en": "Ask for a single-use link rather than your public page. It works once and doesn't linger in someone's inbox.",
             "source": "https://developer.calendly.com/docs/mcp/supported-tools",
             "community": false,
             "icon": "link"
@@ -2082,8 +2082,8 @@
               "fr": "Qu'il demande avant d'agir",
               "en": "Have it ask before acting"
             },
-            "fr": "Règle le connecteur pour que l'assistant te demande avant chaque action : lire tes créneaux ne risque rien, annuler le rendez-vous d'un client, si.",
-            "en": "Set the connector so the assistant asks before each action: reading your slots is harmless, cancelling a client's meeting isn't.",
+            "fr": "Règle le connecteur pour qu'il te demande avant chaque action. Lire tes créneaux ne risque rien ; annuler le rendez-vous d'un client, si.",
+            "en": "Set the connector so it asks before each action. Reading your slots is harmless; cancelling a client's meeting isn't.",
             "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
             "community": false,
             "icon": "approve"
@@ -2098,8 +2098,8 @@
             "fr": "Une annulation demandée à l'assistant est appliquée aussitôt dans Calendly, et Calendly ne documente pas de confirmation.",
             "en": "A cancellation you ask for is applied right away in Calendly, and Calendly documents no confirmation step.",
             "workaround": {
-              "fr": "Donne le jour, l'heure et la personne, et lis la demande avant de l'accepter ; pour décaler, propose plutôt un lien de report.",
-              "en": "Give the day, time and person, and read the request before accepting it; to move a meeting, offer a rescheduling link instead."
+              "fr": "Donne le jour, l'heure et la personne, et lis la demande avant de l'accepter. Pour décaler, propose un lien de report.",
+              "en": "Give the day, time and person, and read the request before accepting it. To move a meeting, offer a rescheduling link."
             },
             "source": "https://community.calendly.com/featured-tips-tricks-32/connect-calendly-to-claude-and-other-ai-tools-5451",
             "community": false,
@@ -5171,8 +5171,8 @@
       },
       "troubleshoot": [
         {
-          "fr": "Les outils disponibles dépendent de ton abonnement et de tes droits : demande à l'assistant de vérifier ton compte (outil get_user_details).",
-          "en": "The tools available depend on your subscription and rights: ask the assistant to check your account (get_user_details tool)."
+          "fr": "Les outils disponibles dépendent de ton abonnement et de tes droits. Demande à l'assistant ce que ton compte lui permet.",
+          "en": "The tools available depend on your subscription and rights. Ask the assistant what your account allows it to do."
         },
         {
           "fr": "Après l'ajout d'autorisations, reconnecte ton assistant à HubSpot.",
@@ -5465,13 +5465,13 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Si ton suivi commercial vit dans HubSpot, branche-le : ton assistant lit contacts et transactions et met tes fiches à jour, même avec les outils gratuits. Il ne supprime rien, et la création ou la modification d'une fiche attend ton accord.",
-          "en": "If your sales follow-up lives in HubSpot, plug it in: your assistant reads contacts and deals and updates your records, even on the free tools. It deletes nothing, and creating or editing a record waits for your go-ahead.",
+          "fr": "Ton suivi commercial vit dans HubSpot ? Branche ton assistant dessus. Il lit contacts et transactions et met tes fiches à jour, même avec les outils gratuits. Il ne supprime rien, et la création ou la modification d'une fiche attend ton accord.",
+          "en": "Does your sales follow-up live in HubSpot? Plug your assistant into it. It reads contacts and deals and updates your records, even on the free tools. It deletes nothing, and creating or editing a record waits for your go-ahead.",
           "source": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server"
         },
         "intro": {
-          "fr": "Un CRM, c'est un carnet d'adresses avec mauvaise conscience : on sait qu'il faudrait noter chaque appel, et on ne le fait jamais. Avec ton assistant branché sur HubSpot, la note se dicte en une phrase, et « où en est ce devis ? » trouve sa réponse sans fouiller. Il voit ce que tu vois, pas plus, et il ne supprime rien. Reste à garder la main sur ce qu'il écrit, et à savoir quelles portes lui sont fermées.",
-          "en": "A CRM is an address book with a guilty conscience: you know every call should be logged, and it never is. With your assistant plugged into HubSpot, the note takes one sentence and “where's that quote at?” gets answered without digging. It sees what you see, nothing more, and it deletes nothing. What's left is keeping an eye on what it writes, and knowing which doors stay shut."
+          "fr": "Un CRM, c'est un carnet d'adresses avec mauvaise conscience : on sait qu'il faudrait noter chaque appel, et on ne le fait jamais. Avec ton assistant branché sur HubSpot, tu dictes la note en une phrase. Et « où en est ce devis ? » trouve sa réponse sans fouiller. Il voit ce que tu vois, pas plus, et il ne supprime rien. Reste à garder la main sur ce qu'il écrit, et à savoir quelles portes lui sont fermées.",
+          "en": "A CRM is an address book with a guilty conscience: you know every call should be logged, and it never is. With your assistant plugged into HubSpot, you dictate the note in one sentence. And “where's that quote at?” gets answered without digging. It sees what you see, nothing more, and it deletes nothing. What's left is keeping an eye on what it writes, and knowing which doors stay shut."
         },
         "situations": [
           {
@@ -5565,8 +5565,8 @@
               "fr": "Nouveaux droits, nouvelle connexion",
               "en": "New rights, reconnect"
             },
-            "fr": "Quand l'administrateur ouvre l'accès à de nouvelles données, l'assistant ne les voit pas tout de suite : il faut déconnecter puis reconnecter le connecteur.",
-            "en": "When the admin opens up new data, the assistant doesn't see it right away: you have to disconnect and reconnect the connector.",
+            "fr": "Quand l'administrateur ouvre l'accès à de nouvelles données, l'assistant ne les voit pas tout de suite. Déconnecte puis reconnecte le connecteur.",
+            "en": "When the admin opens up new data, the assistant doesn't see it right away. Disconnect and reconnect the connector.",
             "source": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude",
             "community": false,
             "icon": "settings"
@@ -5581,8 +5581,8 @@
             "fr": "Un compte Claude ne se branche qu'à un compte HubSpot à la fois. Si tu travailles dans le HubSpot de plusieurs clients, il faut jongler.",
             "en": "A Claude account connects to one HubSpot account at a time. If you work in several clients' HubSpot, expect some juggling.",
             "workaround": {
-              "fr": "Déconnecte puis reconnecte le bon compte avant de changer de client, et demande à l'assistant en début de conversation quel compte il voit.",
-              "en": "Disconnect and reconnect the right account before switching clients, and ask the assistant which account it sees at the start of the chat."
+              "fr": "Avant de changer de client, déconnecte puis reconnecte le bon compte. Ensuite, demande à l'assistant quel compte il voit.",
+              "en": "Before switching clients, disconnect and reconnect the right account. Then ask the assistant which account it sees."
             },
             "source": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude",
             "community": false,
@@ -5596,7 +5596,7 @@
             "fr": "Il ne supprime aucune fiche, et factures, commandes ou abonnements restent en lecture seule.",
             "en": "It deletes no records, and invoices, orders or subscriptions stay read-only.",
             "workaround": {
-              "fr": "Faites le ménage et la facturation directement dans HubSpot.",
+              "fr": "Fais le ménage et la facturation directement dans HubSpot.",
               "en": "Do the clean-up and the billing directly in HubSpot."
             },
             "source": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server",
@@ -8252,7 +8252,7 @@
         "tips": [
           {
             "title": {
-              "fr": "Dites « Shopify » à chaque fois",
+              "fr": "Dis « Shopify » à chaque fois",
               "en": "Say “Shopify” every time"
             },
             "fr": "Cite Shopify dans la demande et vérifie que le connecteur est activé dans la conversation. Sinon, l'assistant te donne des conseils génériques au lieu d'agir.",
@@ -8879,8 +8879,10 @@
           "en": "For a connected account (Connect), signing in does not work: you need an agent access key."
         },
         {
-          "fr": "Avant le 11 janvier 2027, remplace tes clés sans restriction par des clés d'agent : passé cette date, les clés sans restriction seront refusées.",
-          "en": "Replace unrestricted keys with agent keys before 11 January 2027: after that date, unrestricted keys will be rejected."
+          "fr": "Remplace tes clés sans restriction par des clés d'agent avant le 11 janvier 2027. Passé cette date, elles seront refusées.",
+          "en": "Replace unrestricted keys with agent keys before 11 January 2027. After that date, they will be rejected.",
+          "source": "https://docs.stripe.com/mcp",
+          "verified_on": "2026-12-02"
         }
       ],
       "verified_on": "2026-11-16",
@@ -9228,8 +9230,8 @@
               "fr": "Pas de Stripe à côté de tes e-mails",
               "en": "No Stripe next to your emails"
             },
-            "fr": "N'active pas Stripe dans la même conversation qu'un serveur qui lit des e-mails ou des pages web : Stripe met en garde contre les consignes cachées dans ces contenus.",
-            "en": "Don't turn Stripe on in the same chat as a server that reads emails or web pages: Stripe warns about instructions hidden in such content.",
+            "fr": "N'active pas Stripe dans une conversation qui lit aussi tes e-mails ou des pages web. Des consignes cachées dans ces contenus pourraient le détourner.",
+            "en": "Don't turn Stripe on in a chat that also reads your emails or web pages. Instructions hidden in that content could hijack it.",
             "source": "https://docs.stripe.com/mcp",
             "community": false,
             "icon": "mail"
@@ -9244,8 +9246,8 @@
             "fr": "L'assistant peut créer et finaliser une facture, mais pas l'envoyer au client.",
             "en": "The assistant can create and finalize an invoice, but not send it to the client.",
             "workaround": {
-              "fr": "Active « Envoyer les factures finalisées aux clients » dans les réglages de facturation, ou clique sur « Envoyer la facture » dans le Dashboard.",
-              "en": "Turn on “Send finalized invoices to customers” in your billing settings, or click “Send invoice” in the Dashboard."
+              "fr": "Active « Envoyer les factures finalisées aux clients » dans les réglages de facturation. Ou clique sur « Envoyer la facture » dans le Dashboard.",
+              "en": "Turn on “Send finalized invoices to customers” in your billing settings. Or click “Send invoice” in the Dashboard."
             },
             "source": "https://docs.stripe.com/invoicing/send-email",
             "community": false,
@@ -9274,8 +9276,8 @@
             "fr": "Un utilisateur signale que seuls les environnements de test étaient sélectionnables.",
             "en": "One user reports that only test environments could be picked.",
             "workaround": {
-              "fr": "Vérifie que l'accès MCP est activé pour le mode production dans les réglages « Accès MCP et CLI » du Dashboard et que ton rôle le permet.",
-              "en": "Check that MCP access is on for live mode in the Dashboard's “MCP and CLI access” settings and that your role allows it."
+              "fr": "Vérifie que ton rôle le permet. Vérifie aussi que l'accès MCP est activé pour le mode production, dans les réglages « Accès MCP et CLI » du Dashboard.",
+              "en": "Check that your role allows it. Also check that MCP access is on for live mode, in the Dashboard's “MCP and CLI access” settings."
             },
             "source": "https://github.com/stripe/ai/issues/600",
             "community": true,
@@ -11230,7 +11232,7 @@
               "fr": "Nomme la charte",
               "en": "Name the brand kit"
             },
-            "fr": "Dites quelle charte Canva utiliser : le flyer reprend les couleurs et les polices du client.",
+            "fr": "Dis quelle charte Canva utiliser : le flyer reprend les couleurs et les polices du client.",
             "en": "Say which Canva brand kit to use: the flyer takes the client's colours and fonts.",
             "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer",
             "icon": "brand"
@@ -11995,7 +11997,7 @@
         "tips": [
           {
             "title": {
-              "fr": "Dites le stade du travail",
+              "fr": "Dis le stade du travail",
               "en": "Say the work stage"
             },
             "fr": "Précise si c'est une première piste ou une version finale : le retour n'est pas le même.",
@@ -12025,7 +12027,7 @@
             "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/design-critique",
             "icon": "limit",
             "workaround": {
-              "fr": "Dites à qui s'adresse la maquette et ce qu'elle doit obtenir.",
+              "fr": "Dis à qui s'adresse la maquette et ce qu'elle doit obtenir.",
               "en": "Say who the mock-up is for and what it should achieve."
             }
           }
@@ -12199,17 +12201,17 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Le jour où un client veut « un Word » et pas un copier-coller, c'est lui qui t'évite la soirée de mise en page. Pour du texte brut, inutile de le convoquer.",
-          "en": "The day a client wants “a Word file” and not a copy-paste, this is what saves you the evening of layout. For plain text, no need to call it in.",
+          "fr": "Un client veut « un Word » et pas un copier-coller ? Ce skill t'évite la soirée de mise en page ; pour du texte brut, inutile.",
+          "en": "A client wants “a Word file” and not a copy-paste? This skill saves you the evening of layout; for plain text, no need.",
           "source": "https://github.com/anthropics/skills/tree/main/skills/docx"
         },
         "what": {
-          "fr": "Quand tu demandes un document Word (une proposition, un devis, un compte rendu), l'assistant crée le fichier avec titres, listes et tableaux, ou retouche le tien.",
-          "en": "When you ask for a Word document (a proposal, a quote, a report), the assistant builds the file with headings, lists and tables, or edits yours."
+          "fr": "Tu demandes un document Word : une proposition, un devis, un compte rendu. L'assistant crée le fichier avec titres, listes et tableaux, ou retouche le tien.",
+          "en": "You ask for a Word document: a proposal, a quote, a report. The assistant builds the file with headings, lists and tables, or edits yours."
         },
         "intro": {
-          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui explique comment fabriquer un fichier Word propre : tu demandes un document, il te rend un fichier à ouvrir.",
-          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one explains how to build a clean Word file: you ask for a document, it hands you a file to open."
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Ce skill lui apprend à fabriquer un vrai fichier Word : tu demandes, il te rend un document à ouvrir.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This skill teaches it to build a real Word file: you ask, it hands you a document to open."
         },
         "tagline": {
           "fr": "Ton assistant livre un vrai fichier Word, pas du texte à mettre en page.",
@@ -12321,7 +12323,7 @@
               "fr": "Précise le format voulu",
               "en": "Say the format you want"
             },
-            "fr": "Dites si c'est une proposition, un devis ou un rapport, et qui le lira : l'assistant choisit la mise en page en conséquence.",
+            "fr": "Dis si c'est une proposition, un devis ou un rapport, et qui le lira : l'assistant choisit la mise en page en conséquence.",
             "en": "Say whether it is a proposal, a quote or a report, and who will read it: the assistant picks the layout accordingly.",
             "source": "https://github.com/anthropics/skills/tree/main/skills/docx",
             "icon": "brief"
@@ -14768,7 +14770,7 @@
         "tips": [
           {
             "title": {
-              "fr": "Dites l'ordre des pages",
+              "fr": "Dis l'ordre des pages",
               "en": "Say the page order"
             },
             "fr": "Précise l'ordre et les pages à garder : l'assistant n'a pas à deviner ce qui compte pour ton client.",
@@ -18423,13 +18425,13 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Un tableau où le total se recalcule quand tu changes une ligne : voilà ce qu'il apporte, et il contrôle ses propres formules avant de te le rendre.",
-          "en": "A sheet where the total updates when you change a line: that is what it brings, and it checks its own formulas before handing it over.",
+          "fr": "Un tableau où le total se recalcule quand tu changes une ligne : voilà ce qu'il apporte. Il contrôle aussi ses propres formules avant de te le rendre.",
+          "en": "A sheet where the total updates when you change a line: that is what it brings. It also checks its own formulas before handing it over.",
           "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx"
         },
         "what": {
-          "fr": "Quand tu demandes un tableau (un suivi de factures, un budget, un récapitulatif d'heures), l'assistant crée le classeur Excel avec ses formules, ou reprend le tien.",
-          "en": "When you ask for a table (invoice tracking, a budget, an hours summary), the assistant builds the Excel workbook with its formulas, or picks up yours."
+          "fr": "Tu demandes un tableau : un suivi de factures, un budget, un récapitulatif d'heures. L'assistant crée le classeur Excel avec ses formules, ou reprend le tien.",
+          "en": "You ask for a table: invoice tracking, a budget, an hours summary. The assistant builds the Excel workbook with its formulas, or picks up yours."
         },
         "intro": {
           "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à construire des classeurs Excel où les totaux se calculent, au lieu de chiffres écrits en dur.",

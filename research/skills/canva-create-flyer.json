@@ -197,7 +197,7 @@
           "fr": "Nomme la charte",
           "en": "Name the brand kit"
         },
-        "fr": "Dites quelle charte Canva utiliser : le flyer reprend les couleurs et les polices du client.",
+        "fr": "Dis quelle charte Canva utiliser : le flyer reprend les couleurs et les polices du client.",
         "en": "Say which Canva brand kit to use: the flyer takes the client's colours and fonts.",
         "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer",
         "icon": "brand"

@@ -660,7 +660,7 @@
         "fr": "L'assistant peut renommer un champ, mais pas changer son type ni ses choix de liste déroulante.",
         "en": "The assistant can rename a field, but not change its type or its dropdown options.",
         "workaround": {
-          "fr": "Faites ces changements directement dans Airtable.",
+          "fr": "Fais ces changements directement dans Airtable.",
           "en": "Make those changes directly in Airtable."
         },
         "source": "https://airtable.com/developers/agents/mcp/tools",

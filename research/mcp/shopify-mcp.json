@@ -550,7 +550,7 @@
     "tips": [
       {
         "title": {
-          "fr": "Dites « Shopify » à chaque fois",
+          "fr": "Dis « Shopify » à chaque fois",
           "en": "Say “Shopify” every time"
         },
         "fr": "Cite Shopify dans la demande et vérifie que le connecteur est activé dans la conversation. Sinon, l'assistant te donne des conseils génériques au lieu d'agir.",

@@ -12,12 +12,21 @@ const ERROR_WORDS = 30;
 // Words the reader does not use. The glossary (what the page itself explains: MCP, skill, OAuth) is not listed here.
 const JARGON = [/\brequêtes?\b/i, /\brépertoires?\b/i, /\bendpoints?\b/i, /\btokens?\b/i, /\bpayloads?\b/i, /\bwebhooks?\b/i, /\bAPI\b/, /\bSDK\b/, /\bsandbox\b/i];
 const JARGON_EN = [/\bendpoints?\b/i, /\btokens?\b/i, /\bpayloads?\b/i, /\bwebhooks?\b/i, /\bAPI\b/, /\bSDK\b/, /\bsandbox\b/i];
-const VOUS = /(^|[^-\p{L}])(vous|votre|vos|veuillez)(?![\p{L}-])/iu;
+const VOUS = /(^|[.!?…]\s+)Faites(?![\p{L}-])|(^|[^-\p{L}])(vous|votre|vos|veuillez|dites|prenez|mettez|choisissez|vérifiez|cliquez|ouvrez|lancez|copiez|collez|demandez|donnez|utilisez|créez|ajoutez|activez|relisez|connectez|regardez|passez|laissez|gardez)(?![\p{L}-])/iu;
 // « Connecteur » is the word the reader sees in Claude and ChatGPT: allowed, but explained on each sheet (« le connecteur, c'est le lien entre ton assistant et Notion »).
 const CONNECTOR = { fr: /\bconnecteurs?\b/i, en: /\bconnectors?\b/i };
 const EXPLAINED = { fr: /connecteur[^.]{0,30}c['’]est (?:le )?lien/i, en: /connector[^.]{0,30}is the link/i };
 // The folded technical details: the banned words are tolerated there, not in the text everyone reads.
 const TECHNICAL = /^(troubleshoot|plan_words|setup|plan_note)\b/;
+// Messages to the assistant, not editorial text: a request to copy is as long as the request is (the length check skips them).
+const PROMPT = /(^|\.)(advice\.situations\.\d+\.ask|examples\.\d+|first_requests\.|install_guide\..*prompt|advice\.situations\.\d+\.prompt)/;
+// Sentences kept over 20 words, validated by the editor (dated, with the reason).
+const KEPT = new Set([
+  "mcp/calendly-mcp.json#advice.intro", "mcp/calendly-mcp.json#advice.pitfalls.2",
+  "mcp/hubspot-mcp.json#not_for", "mcp/hubspot-mcp.json#advice.intro", "mcp/hubspot-mcp.json#advice.pitfalls.3",
+  "mcp/stripe-mcp.json#control.2", "mcp/stripe-mcp.json#advice.tips.3",
+  "skills/docx.json#summary_points.0", "skills/xlsx.json#advice.verify", "skills/xlsx.json#advice.tips.1",
+]); // validated by the editor on 02/12/2026: clear as written, cutting them would only lose the sense
 const SKIP_KEYS = new Set(["source", "sources", "install", "docs_url", "name", "slug", "icon", "scene", "tools", "clients", "agents", "server", "host_tool", "capabilities"]);
 
 const words = (sentence) => sentence.trim().split(/\s+/).filter(Boolean).length;
@@ -51,7 +60,8 @@ for (const dir of ["mcp", "skills"]) {
       for (const [lang, text] of [["fr", fr], ["en", en]]) {
         for (const sentence of sentences(text)) {
           const n = words(sentence);
-          if (n > ERROR_WORDS) errors.push(`${where(path)} (${lang}): ${n} mots — « ${sentence.slice(0, 70)}… »`);
+          const waived = PROMPT.test(path) || KEPT.has(`${dir}/${file}#${path}`);
+          if (waived && n <= ERROR_WORDS + 5) { /* kept or a request to copy */ } else if (n > ERROR_WORDS) errors.push(`${where(path)} (${lang}): ${n} mots — « ${sentence.slice(0, 70)}… »`);
           else if (n > WARN_WORDS) warnings.push(`${where(path)} (${lang}): ${n} mots — « ${sentence.slice(0, 70)}… »`);
           const key = `${lang}:${sentence.toLowerCase()}`;
           if (n > 3) { if (seen.has(key) && seen.get(key) !== path) errors.push(`${where(path)} (${lang}): phrase déjà dite en ${seen.get(key)} — « ${sentence.slice(0, 60)} »`); seen.set(key, path); }

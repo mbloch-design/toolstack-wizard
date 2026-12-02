@@ -106,8 +106,8 @@
   },
   "troubleshoot": [
     {
-      "fr": "Les outils disponibles dépendent de ton abonnement et de tes droits : demande à l'assistant de vérifier ton compte (outil get_user_details).",
-      "en": "The tools available depend on your subscription and rights: ask the assistant to check your account (get_user_details tool)."
+      "fr": "Les outils disponibles dépendent de ton abonnement et de tes droits. Demande à l'assistant ce que ton compte lui permet.",
+      "en": "The tools available depend on your subscription and rights. Ask the assistant what your account allows it to do."
     },
     {
       "fr": "Après l'ajout d'autorisations, reconnecte ton assistant à HubSpot.",
@@ -400,13 +400,13 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si ton suivi commercial vit dans HubSpot, branche-le : ton assistant lit contacts et transactions et met tes fiches à jour, même avec les outils gratuits. Il ne supprime rien, et la création ou la modification d'une fiche attend ton accord.",
-      "en": "If your sales follow-up lives in HubSpot, plug it in: your assistant reads contacts and deals and updates your records, even on the free tools. It deletes nothing, and creating or editing a record waits for your go-ahead.",
+      "fr": "Ton suivi commercial vit dans HubSpot ? Branche ton assistant dessus. Il lit contacts et transactions et met tes fiches à jour, même avec les outils gratuits. Il ne supprime rien, et la création ou la modification d'une fiche attend ton accord.",
+      "en": "Does your sales follow-up live in HubSpot? Plug your assistant into it. It reads contacts and deals and updates your records, even on the free tools. It deletes nothing, and creating or editing a record waits for your go-ahead.",
       "source": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server"
     },
     "intro": {
-      "fr": "Un CRM, c'est un carnet d'adresses avec mauvaise conscience : on sait qu'il faudrait noter chaque appel, et on ne le fait jamais. Avec ton assistant branché sur HubSpot, la note se dicte en une phrase, et « où en est ce devis ? » trouve sa réponse sans fouiller. Il voit ce que tu vois, pas plus, et il ne supprime rien. Reste à garder la main sur ce qu'il écrit, et à savoir quelles portes lui sont fermées.",
-      "en": "A CRM is an address book with a guilty conscience: you know every call should be logged, and it never is. With your assistant plugged into HubSpot, the note takes one sentence and “where's that quote at?” gets answered without digging. It sees what you see, nothing more, and it deletes nothing. What's left is keeping an eye on what it writes, and knowing which doors stay shut."
+      "fr": "Un CRM, c'est un carnet d'adresses avec mauvaise conscience : on sait qu'il faudrait noter chaque appel, et on ne le fait jamais. Avec ton assistant branché sur HubSpot, tu dictes la note en une phrase. Et « où en est ce devis ? » trouve sa réponse sans fouiller. Il voit ce que tu vois, pas plus, et il ne supprime rien. Reste à garder la main sur ce qu'il écrit, et à savoir quelles portes lui sont fermées.",
+      "en": "A CRM is an address book with a guilty conscience: you know every call should be logged, and it never is. With your assistant plugged into HubSpot, you dictate the note in one sentence. And “where's that quote at?” gets answered without digging. It sees what you see, nothing more, and it deletes nothing. What's left is keeping an eye on what it writes, and knowing which doors stay shut."
     },
     "situations": [
       {
@@ -500,8 +500,8 @@
           "fr": "Nouveaux droits, nouvelle connexion",
           "en": "New rights, reconnect"
         },
-        "fr": "Quand l'administrateur ouvre l'accès à de nouvelles données, l'assistant ne les voit pas tout de suite : il faut déconnecter puis reconnecter le connecteur.",
-        "en": "When the admin opens up new data, the assistant doesn't see it right away: you have to disconnect and reconnect the connector.",
+        "fr": "Quand l'administrateur ouvre l'accès à de nouvelles données, l'assistant ne les voit pas tout de suite. Déconnecte puis reconnecte le connecteur.",
+        "en": "When the admin opens up new data, the assistant doesn't see it right away. Disconnect and reconnect the connector.",
         "source": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude",
         "community": false,
         "icon": "settings"
@@ -516,8 +516,8 @@
         "fr": "Un compte Claude ne se branche qu'à un compte HubSpot à la fois. Si tu travailles dans le HubSpot de plusieurs clients, il faut jongler.",
         "en": "A Claude account connects to one HubSpot account at a time. If you work in several clients' HubSpot, expect some juggling.",
         "workaround": {
-          "fr": "Déconnecte puis reconnecte le bon compte avant de changer de client, et demande à l'assistant en début de conversation quel compte il voit.",
-          "en": "Disconnect and reconnect the right account before switching clients, and ask the assistant which account it sees at the start of the chat."
+          "fr": "Avant de changer de client, déconnecte puis reconnecte le bon compte. Ensuite, demande à l'assistant quel compte il voit.",
+          "en": "Before switching clients, disconnect and reconnect the right account. Then ask the assistant which account it sees."
         },
         "source": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude",
         "community": false,
@@ -531,7 +531,7 @@
         "fr": "Il ne supprime aucune fiche, et factures, commandes ou abonnements restent en lecture seule.",
         "en": "It deletes no records, and invoices, orders or subscriptions stay read-only.",
         "workaround": {
-          "fr": "Faites le ménage et la facturation directement dans HubSpot.",
+          "fr": "Fais le ménage et la facturation directement dans HubSpot.",
           "en": "Do the clean-up and the billing directly in HubSpot."
         },
         "source": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server",

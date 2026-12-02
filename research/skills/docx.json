@@ -67,17 +67,17 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Le jour où un client veut « un Word » et pas un copier-coller, c'est lui qui t'évite la soirée de mise en page. Pour du texte brut, inutile de le convoquer.",
-      "en": "The day a client wants “a Word file” and not a copy-paste, this is what saves you the evening of layout. For plain text, no need to call it in.",
+      "fr": "Un client veut « un Word » et pas un copier-coller ? Ce skill t'évite la soirée de mise en page ; pour du texte brut, inutile.",
+      "en": "A client wants “a Word file” and not a copy-paste? This skill saves you the evening of layout; for plain text, no need.",
       "source": "https://github.com/anthropics/skills/tree/main/skills/docx"
     },
     "what": {
-      "fr": "Quand tu demandes un document Word (une proposition, un devis, un compte rendu), l'assistant crée le fichier avec titres, listes et tableaux, ou retouche le tien.",
-      "en": "When you ask for a Word document (a proposal, a quote, a report), the assistant builds the file with headings, lists and tables, or edits yours."
+      "fr": "Tu demandes un document Word : une proposition, un devis, un compte rendu. L'assistant crée le fichier avec titres, listes et tableaux, ou retouche le tien.",
+      "en": "You ask for a Word document: a proposal, a quote, a report. The assistant builds the file with headings, lists and tables, or edits yours."
     },
     "intro": {
-      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui explique comment fabriquer un fichier Word propre : tu demandes un document, il te rend un fichier à ouvrir.",
-      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one explains how to build a clean Word file: you ask for a document, it hands you a file to open."
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Ce skill lui apprend à fabriquer un vrai fichier Word : tu demandes, il te rend un document à ouvrir.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This skill teaches it to build a real Word file: you ask, it hands you a document to open."
     },
     "tagline": {
       "fr": "Ton assistant livre un vrai fichier Word, pas du texte à mettre en page.",
@@ -189,7 +189,7 @@
           "fr": "Précise le format voulu",
           "en": "Say the format you want"
         },
-        "fr": "Dites si c'est une proposition, un devis ou un rapport, et qui le lira : l'assistant choisit la mise en page en conséquence.",
+        "fr": "Dis si c'est une proposition, un devis ou un rapport, et qui le lira : l'assistant choisit la mise en page en conséquence.",
         "en": "Say whether it is a proposal, a quote or a report, and who will read it: the assistant picks the layout accordingly.",
         "source": "https://github.com/anthropics/skills/tree/main/skills/docx",
         "icon": "brief"

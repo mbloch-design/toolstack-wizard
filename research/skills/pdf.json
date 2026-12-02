@@ -192,7 +192,7 @@
     "tips": [
       {
         "title": {
-          "fr": "Dites l'ordre des pages",
+          "fr": "Dis l'ordre des pages",
           "en": "Say the page order"
         },
         "fr": "Précise l'ordre et les pages à garder : l'assistant n'a pas à deviner ce qui compte pour ton client.",
