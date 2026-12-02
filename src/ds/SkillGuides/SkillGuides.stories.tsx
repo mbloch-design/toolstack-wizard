@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { expect } from "storybook/test";
+import { expect, within } from "storybook/test";
 import { SafetyBadge } from "../AgentSheet/AgentSheet";
 import { agentsCompare } from "@/lib/agentsFaq";
 import { AgentCards, AgentsCompare, AgentsTrust, SkillMark, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
@@ -69,6 +69,17 @@ export const List: Story = {
     await assertHeadings(canvasElement);
     await expect(canvasElement.querySelectorAll("li[class*=resultCard]").length).toBeGreaterThan(0);
     await expect(canvasElement.querySelectorAll("[data-level]").length).toBeGreaterThan(0);
+  },
+};
+
+/** No result: one sentence and the way out (the convention for filters). */
+export const ListEmpty: Story = {
+  render: (_args, context) => <SkillsListView lang={context.globals.lang} skills={[]} categories={guides.categories as unknown as ListCategory[]}
+    params={new URLSearchParams("q=zzzz")} setParam={() => undefined} clear={() => undefined} link={link} />,
+  play: async ({ canvas, canvasElement, globals }) => {
+    await assertHeadings(canvasElement);
+    await expect(canvas.getByRole("status")).toHaveTextContent(globals.lang === "en" ? "No skill matches." : "Aucun skill ne correspond.");
+    await expect(within(canvas.getByRole("status")).getByRole("button", { name: globals.lang === "en" ? "Clear filters" : "Effacer les filtres" })).toBeVisible();
   },
 };
 

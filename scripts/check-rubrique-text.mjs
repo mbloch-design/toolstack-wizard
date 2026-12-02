@@ -10,9 +10,14 @@ import { join } from "node:path";
 const WARN_WORDS = 20;
 const ERROR_WORDS = 30;
 // Words the reader does not use. The glossary (what the page itself explains: MCP, skill, OAuth) is not listed here.
-const JARGON = [/\bconnecteurs?\b/i, /\brequêtes?\b/i, /\brépertoires?\b/i, /\bendpoints?\b/i, /\btokens?\b/i, /\bpayloads?\b/i, /\bwebhooks?\b/i, /\bAPI\b/, /\bSDK\b/, /\bsandbox\b/i];
-const JARGON_EN = [/\bconnectors?\b/i, /\bendpoints?\b/i, /\btokens?\b/i, /\bpayloads?\b/i, /\bwebhooks?\b/i, /\bAPI\b/, /\bSDK\b/, /\bsandbox\b/i];
+const JARGON = [/\brequêtes?\b/i, /\brépertoires?\b/i, /\bendpoints?\b/i, /\btokens?\b/i, /\bpayloads?\b/i, /\bwebhooks?\b/i, /\bAPI\b/, /\bSDK\b/, /\bsandbox\b/i];
+const JARGON_EN = [/\bendpoints?\b/i, /\btokens?\b/i, /\bpayloads?\b/i, /\bwebhooks?\b/i, /\bAPI\b/, /\bSDK\b/, /\bsandbox\b/i];
 const VOUS = /(^|[^-\p{L}])(vous|votre|vos|veuillez)(?![\p{L}-])/iu;
+// « Connecteur » is the word the reader sees in Claude and ChatGPT: allowed, but explained on each sheet (« le connecteur, c'est le lien entre ton assistant et Notion »).
+const CONNECTOR = { fr: /\bconnecteurs?\b/i, en: /\bconnectors?\b/i };
+const EXPLAINED = { fr: /connecteur[^.]{0,30}c['’]est (?:le )?lien/i, en: /connector[^.]{0,30}is the link/i };
+// The folded technical details: the banned words are tolerated there, not in the text everyone reads.
+const TECHNICAL = /^(troubleshoot|plan_words|setup|plan_note)\b/;
 const SKIP_KEYS = new Set(["source", "sources", "install", "docs_url", "name", "slug", "icon", "scene", "tools", "clients", "agents", "server", "host_tool", "capabilities"]);
 
 const words = (sentence) => sentence.trim().split(/\s+/).filter(Boolean).length;
@@ -35,7 +40,12 @@ for (const dir of ["mcp", "skills"]) {
     const where = (path) => `${dir}/${file} › ${path}`;
     const seen = new Map();
     // A tip or a trap is written as { title, fr, en, workaround }: its own fr/en are the text.
-    for (const { path, fr, en } of pairs(sheet)) {
+    const all = pairs(sheet);
+    for (const lang of ["fr", "en"]) {
+      const mentions = all.filter((p) => CONNECTOR[lang].test(p[lang]));
+      if (mentions.length && !all.some((p) => EXPLAINED[lang].test(p[lang]))) errors.push(`${where(mentions[0].path)} (${lang}): « ${lang === "fr" ? "connecteur" : "connector"} » jamais expliqué sur la fiche (« le connecteur, c'est le lien entre ton assistant et X »)`);
+    }
+    for (const { path, fr, en } of all) {
       for (const [lang, text] of [["fr", fr], ["en", en]]) {
         for (const sentence of sentences(text)) {
           const n = words(sentence);
@@ -44,7 +54,7 @@ for (const dir of ["mcp", "skills"]) {
           const key = `${lang}:${sentence.toLowerCase()}`;
           if (n > 3) { if (seen.has(key) && seen.get(key) !== path) errors.push(`${where(path)} (${lang}): phrase déjà dite en ${seen.get(key)} — « ${sentence.slice(0, 60)} »`); seen.set(key, path); }
         }
-        const bad = (lang === "fr" ? JARGON : JARGON_EN).filter((re) => re.test(text)).map((re) => text.match(re)[0]);
+        const bad = TECHNICAL.test(path) ? [] : (lang === "fr" ? JARGON : JARGON_EN).filter((re) => re.test(text)).map((re) => text.match(re)[0]);
         if (bad.length) errors.push(`${where(path)} (${lang}): jargon « ${[...new Set(bad)].join(", ")} »`);
         if (lang === "fr" && VOUS.test(text)) errors.push(`${where(path)} (fr): vouvoiement`);
       }

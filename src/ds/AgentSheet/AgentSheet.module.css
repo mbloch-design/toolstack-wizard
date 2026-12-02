@@ -3096,3 +3096,12 @@
 .sheet [id] {
   scroll-margin-top: calc(var(--navbar-h, 68px) + var(--tt-space-4));
 }
+
+/* No result: one sentence and the way out. */
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  gap: var(--tt-space-4);
+  align-items: flex-start;
+  padding: var(--tt-space-6) 0;
+}

@@ -34,6 +34,21 @@ for (const lang of ["fr", "en"] as const) {
         expect(result.issues, result.issues.join("\n")).toEqual([]);
       });
 
+      // The trail (the convention): on every page, home first, the ancestors as links, the last item the page itself, not a link.
+      if (width === 1280) test(`${name}: breadcrumb`, async ({ page }) => {
+        await open(page);
+        const trail = page.locator("nav[aria-label*='Ariane'], nav[aria-label*='readcrumb']");
+        await expect(trail).toHaveCount(1);
+        const items = trail.locator("ol > li");
+        const count = await items.count();
+        expect(count).toBeGreaterThanOrEqual(2);
+        await expect(items.first().locator("a")).toHaveAttribute("href", `/${lang}`);
+        for (let i = 1; i < count - 1; i++) await expect(items.nth(i).locator("a")).toHaveCount(1);
+        const last = items.last();
+        await expect(last.locator("a")).toHaveCount(0);
+        await expect(last.locator("[aria-current=page]")).toHaveCount(1);
+      });
+
       test(`${name}: axe`, async ({ page }) => {
         await open(page);
         const { violations } = await new AxeBuilder({ page }).analyze();

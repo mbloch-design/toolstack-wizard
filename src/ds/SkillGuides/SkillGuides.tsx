@@ -647,7 +647,12 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
             </aside>
             <div>
               <h2 className={styles.srOnly}>{t("Résultats", "Results")}</h2>
-              {cardOf ? <AgentCards lang={lang} variant="refined" link={link} cards={shown.map(cardOf)} /> : (
+              {shown.length === 0 ? (
+                <div className={styles.emptyState} role="status">
+                  <p className={styles.reading}>{t("Aucun skill ne correspond.", "No skill matches.")}</p>
+                  <Button variant="secondary" onClick={clear}>{t("Effacer les filtres", "Clear filters")}</Button>
+                </div>
+              ) : cardOf ? <AgentCards lang={lang} variant="refined" link={link} cards={shown.map(cardOf)} /> : (
               <ul className={styles.results}>
                 {shown.map((skill) => (
                   <li key={skill.slug} className={styles.resultCard}>
