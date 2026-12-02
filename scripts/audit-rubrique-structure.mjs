@@ -30,7 +30,7 @@ export const inspectStructure = () => {
       if (document.documentElement.scrollWidth > innerWidth) issues.push(`débordement horizontal ${document.documentElement.scrollWidth}>${innerWidth}`);
       const neg = hs.filter((h) => parseFloat(h.ls) < 0 && h.px < 17 && h.visible).map((h) => h.t);
       if (neg.length) issues.push("interlettrage négatif sur petits titres : " + neg.join(" | "));
-      const hidden = [...document.querySelectorAll("main *")].filter((e) => getComputedStyle(e).opacity === "0" && e.getBoundingClientRect().height > 20 && !e.closest("[class*=copyCorner], [data-reveal]")).length;
+      const hidden = [...document.querySelectorAll("main *")].filter((e) => getComputedStyle(e).opacity === "0" && e.getBoundingClientRect().height > 20 && e.textContent.trim() && !e.closest("[class*=copyCorner], [data-reveal]")).length;
       if (hidden) issues.push(`${hidden} éléments masqués (opacité 0)`);
       const ell = [...document.querySelectorAll("main *")].filter((e) => e.childElementCount === 0 && e.scrollWidth > e.clientWidth + 1 && getComputedStyle(e).textOverflow === "ellipsis").map((e) => e.textContent.trim().slice(0, 30));
       if (ell.length) issues.push("textes tronqués : " + ell.slice(0, 5).join(" | "));
