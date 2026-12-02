@@ -299,7 +299,11 @@
 }
 
 .sourcesTitle {
-  composes: titleM from "../atoms.module.css";
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-title-h2-font);
+  letter-spacing: var(--tt-title-m-tracking);
+  text-wrap: balance;
 }
 
 .sourceGroups {
@@ -1004,7 +1008,7 @@
 
 .asideTitle {
   color: var(--tt-ink);
-  font: var(--tt-title-m-font);
+  font: var(--tt-title-h2-font);
   letter-spacing: var(--tt-title-m-tracking);
 }
 
@@ -1629,14 +1633,14 @@
 .hubTitle {
   margin: 0;
   color: var(--tt-ink);
-  font: var(--tt-title-l-font);
+  font: var(--tt-title-h2-font);
   letter-spacing: var(--tt-title-l-tracking);
 }
 
 .hubTitleSmall {
   margin: 0;
   color: var(--tt-ink);
-  font: var(--tt-title-m-font);
+  font: var(--tt-title-h2-font);
   letter-spacing: var(--tt-title-m-tracking);
 }
 
