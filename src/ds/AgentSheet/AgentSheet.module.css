@@ -3099,3 +3099,136 @@
   align-items: flex-start;
   padding: var(--tt-space-6) 0;
 }
+
+/* The permissions table: a real table on a computer; on a phone each row is a stacked card in the same order. */
+.permissions {
+  display: grid;
+  gap: var(--tt-space-6);
+  min-width: 0;
+}
+
+.permTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.permTable thead th {
+  padding: 0 var(--tt-space-4) var(--tt-space-3) 0;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+  text-align: start;
+}
+
+.permRow > * {
+  padding: var(--tt-space-4) var(--tt-space-4) var(--tt-space-4) 0;
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+  text-align: start;
+  vertical-align: top;
+}
+
+.permKind {
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: center;
+  color: var(--tt-ink);
+  font: var(--tt-action-link-font);
+}
+
+.permIcon {
+  display: inline-flex;
+  flex: none;
+  color: var(--tt-ink);
+}
+
+.permRow[data-risk] .permIcon {
+  color: var(--tt-review-ink);
+}
+
+.permExamples {
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.permDetail td {
+  padding: 0 0 var(--tt-space-2);
+}
+
+.actionList {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.actionRow {
+  display: flex;
+  gap: var(--tt-space-4);
+  align-items: center;
+  justify-content: space-between;
+  min-height: 36px;
+  border-bottom: var(--tt-hairline-w) solid var(--tt-line);
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.actionRow:hover {
+  background: var(--tt-tile);
+}
+
+.actionName {
+  min-width: 0;
+}
+
+.permCut {
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-text-font);
+  letter-spacing: var(--tt-text-tracking);
+}
+
+.permNotes {
+  display: grid;
+  gap: var(--tt-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+@media (width <= 639px) {
+  .permTable thead {
+    display: none;
+  }
+
+  .permTable,
+  .permTable tbody,
+  .permRow,
+  .permDetail,
+  .permDetail td {
+    display: block;
+  }
+
+  .permRow > * {
+    display: block;
+    padding: var(--tt-space-1) 0;
+    border-top: 0;
+  }
+
+  .permRow > .permKind {
+    display: flex;
+    padding-top: var(--tt-space-4);
+    border-top: var(--tt-hairline-w) solid var(--tt-line);
+  }
+
+  .actionRow {
+    flex-direction: column;
+    gap: var(--tt-space-2);
+    align-items: flex-start;
+    padding: var(--tt-space-2) 0;
+  }
+}

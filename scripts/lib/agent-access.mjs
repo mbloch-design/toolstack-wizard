@@ -212,7 +212,7 @@ export const SITUATION_SCENES = [
 ];
 /** A tip's or a pitfall's own pictogram (19/11, « une variance de picto »), from a closed list drawn in AgentSheet. */
 const ADVICE_ICONS = ["title", "database", "approve", "suggest", "click", "guest", "slow", "limit", "rights", "brief", "refine", "copy", "brand", "settings", "draft", "credits", "link", "admin", "sandbox", "amount", "key", "mail", "invoice", "confirm", "blocked", "session"];
-const SHEET_KEYS = new Set(["slug", "name", "publisher", "official", "host_tool", "category", "summary", "card", "meta_description", "examples", "for", "not_for", "control", "plan_words", "first_requests", "troubleshoot", "verified_on", "status", "transport", "auth", "access", "plan", "plan_note", "capabilities", "setup", "safeguards", "tools", "tools_note", "install", "clients", "skills", "note", "claude_directory", "docs_url", "sources", "advice"]);
+const SHEET_KEYS = new Set(["slug", "name", "publisher", "official", "host_tool", "category", "summary", "card", "meta_description", "examples", "for", "not_for", "control", "permissions", "plan_words", "first_requests", "troubleshoot", "verified_on", "status", "transport", "auth", "access", "plan", "plan_note", "capabilities", "setup", "safeguards", "tools", "tools_note", "install", "clients", "skills", "note", "claude_directory", "docs_url", "sources", "advice"]);
 const SKILL_KEYS = new Set(["linked_tool", "slug", "name", "publisher", "official", "host_tool", "server", "category", "summary", "agents", "install", "requires", "verified_on", "status", "docs_url", "sources",
   // Step 9 (18/11/2026), from the vendors' pages: what it does for you, a request to try, the search snippet, a readable name.
   "use_case", "example", "meta_description", "display_name",
@@ -259,6 +259,9 @@ export function validateMcpSheet(sheet, { catalogSlugs, skillSlugs } = {}) {
   // Step 1 of the product analysis (17/11): gestures to stay in control, the plan in plain words, first requests,
   // what to check when it fails. Each from the vendor's documentation; absent rather than empty.
   if ("troubleshoot" in (sheet || {}) && (!Array.isArray(sheet.troubleshoot) || !sheet.troubleshoot.length || !sheet.troubleshoot.every(isPair))) errors.push(`${at} : troubleshoot, phrases fr/en`);
+  // The permissions table (R4, lot 15): one row per kind of action, an example in plain words.
+  if ("permissions" in (sheet || {}) && (!Array.isArray(sheet.permissions) || !sheet.permissions.length
+    || !sheet.permissions.every((row) => ["read", "write", "delete", "send", "pay"].includes(row?.kind) && isPair(row?.examples)))) errors.push(`${at} : permissions, [{ kind, examples fr/en }]`);
   // A safeguard: a short title, an icon of a closed set, a sentence (« Vos garde-fous », 17/11).
   const CONTROL_ICONS = ["account", "admin", "cut", "confirm", "limit", "read", "cost", "log"];
   if ("control" in (sheet || {}) && (!Array.isArray(sheet.control) || !sheet.control.length

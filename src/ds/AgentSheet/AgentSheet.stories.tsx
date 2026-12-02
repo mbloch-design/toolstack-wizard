@@ -39,8 +39,10 @@ const chapters = (root: HTMLElement) => [...root.querySelectorAll<HTMLElement>("
 /** Count a phrase in the rendered sheet: a fact has one place (17/11). */
 /** The actions list sits under a fold (« Voir les 70 actions »): the stories that read it open it first. */
 const openActions = async (root: HTMLElement) => {
-  const fold = [...root.querySelectorAll<HTMLButtonElement>("button[aria-expanded]")].find((b) => /Voir les \d+ actions|See the \d+ actions/.test(b.textContent ?? ""));
-  if (fold && fold.getAttribute("aria-expanded") === "false") { await userEvent.click(fold); await new Promise((resolve) => setTimeout(resolve, 600)); }
+  // One fold per kind of action in the permissions table (and a nested one past 8): open them all.
+  for (const fold of [...root.querySelectorAll<HTMLButtonElement>("button[aria-expanded]")].filter((b) => /Voir les \d+ actions|See the \d+ actions/.test(b.textContent ?? "") || /^Voir les \d+ autres$|^See the other \d+$/.test((b.textContent ?? "").trim()))) {
+    if (fold.getAttribute("aria-expanded") === "false") { await userEvent.click(fold); await new Promise((resolve) => setTimeout(resolve, 300)); }
+  }
 };
 
 /** The titles keep their architecture (R4, lot 9): no level is skipped, and a sub-part (H3) is never bigger than the section (H2) it belongs to. */
@@ -96,7 +98,11 @@ export const Notion: Story = {
     await expect(canvas.queryByText(fr ? "Mettre à la corbeille des pages, des bases et des commentaires." : "Move pages, databases and comments to trash.")).toBeNull();
     // No sentence listing what is folded (step 8c): the fold is the table's last row and counts the hidden rows only.
     await expect(canvas.queryByText(fr ? /^Et aussi\s:/ : /^And also:/)).toBeNull();
-    await expect(canvas.getByRole("button", { name: fr ? /^Voir les 20 autres actions/ : /^Show the 20 other actions/ }).closest("table")).not.toBeNull();
+    // The permissions table: one row per kind of action, a caption, headed columns and rows (lot 15).
+    const perms = canvasElement.querySelector<HTMLTableElement>("table[class*=permTable]")!;
+    await expect(perms.querySelector("caption")).not.toBeNull();
+    await expect(perms.querySelectorAll("th[scope=col]").length).toBe(3);
+    await expect(perms.querySelectorAll("tr[class*=permRow]").length).toBe(4);
     // The plan detail lives in the « Si ça ne marche pas » fold, said once.
     await expect(canvas.getByText(fr ? /Tu ne peux pas lancer la connexion/ : /Can't start the connection/)).toBeInTheDocument();
     // Each situation says what it gains (19/11), in place of the first requests and their check.
@@ -155,9 +161,8 @@ export const Notion: Story = {
     // The primary button follows the pointer (magnetic hover): let it go before the layout invariants run.
     await userEvent.unhover(menu);
 
-    // Editing past six and reading fold out in place.
-    await expect(canvas.getByRole("button", { name: fr ? /^Voir les 20 autres actions/ : /^Show the 20 other actions/ })).toBeVisible();
-    await expect(canvas.getByRole("button", { name: fr ? /^Voir les 32 autres actions/ : /^Show the 32 other actions/ })).toBeVisible();
+    // Each kind of action unfolds into its dense list; past 8 a second fold shows the rest.
+    await expect(canvas.getByRole("button", { name: fr ? /^Voir les 38 actions/ : /^See the 38 actions/ })).toBeVisible();
     await expect(canvas.getAllByRole("link", { name: fr ? /liste des outils/i : /list of tools/i })).toHaveLength(1);
     await expect(canvas.getByRole("link", { name: fr ? /signaler une erreur/i : /report an error/i })).toHaveAttribute("href", REPORT);
   },
@@ -165,24 +170,17 @@ export const Notion: Story = {
 /** The actions inside « Garder la main », gravest first: deleting and sending in view, editing past 6 and reading folded. */
 export const NotionActions: Story = {
   ...server("notion", "Notion"),
-  play: async ({ canvas, canvasElement, globals }) => {
+  play: async ({ canvasElement, globals }) => {
     await openActions(canvasElement);
     const fr = globals.lang !== "en";
     const control = canvasElement.querySelector<HTMLElement>("[data-chapter=control]")!;
-    await expect(control.querySelectorAll("tr[data-kind]").length).toBe(70);
-    await expect(sectionHead(canvasElement, fr ? "Supprime des données · 4" : "Deletes data · 4")).toBeVisible();
-    await expect(sectionHead(canvasElement, fr ? "Envoie en ton nom · 2" : "Sends in your name · 2")).toBeVisible();
-    await expect(sectionHead(canvasElement, fr ? "Modifie tes données · 26" : "Edits your data · 26")).toBeVisible();
-    await expect(sectionHead(canvasElement, fr ? "Lecture seule · 38" : "Read only · 38")).toBeVisible();
-    await expect(control.querySelectorAll("tr[data-kind=write]:not(tbody[hidden] tr)").length).toBe(6);
-    await userEvent.click(canvas.getByRole("button", { name: fr ? /^Voir les 20 autres actions/ : /^Show the 20 other actions/ }));
-    await waitFor(() => expect(control.querySelectorAll("tr[data-kind=write]:not(tbody[hidden] tr)").length).toBe(26));
-    // Opened in place: the foot now folds it back, the topics head their rows (more than 12 rows).
-    await expect(canvas.getAllByRole("button", { name: fr ? /^Réduire/ : /^Show less/ })[0]).toHaveAttribute("aria-expanded", "true");
-    await expect(control.querySelectorAll("th[scope=rowgroup]").length).toBeGreaterThan(0);
-    await userEvent.click(canvas.getAllByRole("button", { name: fr ? /^Réduire/ : /^Show less/ })[0]);
-    await expect(control.querySelectorAll("tr[data-kind=write]:not(tbody[hidden] tr)").length).toBe(6);
-    await expect(canvasElement.querySelector("[data-chapter=annex] tr[data-kind]")).toBeNull();
+    // 70 actions in the dense lists: an action and its identifier per row, about 36 high.
+    await expect(control.querySelectorAll("li[class*=actionRow]").length).toBe(70);
+    const row = control.querySelector<HTMLElement>("li[class*=actionRow]")!;
+    await expect(row.getBoundingClientRect().height).toBeLessThan(80);
+    // One row per kind in the table, in the order read, edit, delete, send.
+    const kinds = [...control.querySelectorAll("th[scope=row]")].map((th) => th.textContent);
+    await expect(kinds).toEqual(fr ? ["Lecture seule", "Modifie tes données", "Supprime des données", "Envoie en ton nom"] : ["Read only", "Edits your data", "Deletes data", "Sends in your name"]);
   },
 };
 /** A payment: « Engage un paiement » with its actions in view, its icon in the alert colour. */
@@ -310,7 +308,7 @@ export const CopierDepuisLEtape: Story = {
     Object.defineProperty(navigator, "clipboard", { value: { writeText }, configurable: true });
     (globalThis as { __writeText?: typeof writeText }).__writeText = writeText;
   },
-  play: async ({ canvas, globals }) => {
+  play: async ({ canvas, canvasElement, globals }) => {
     const fr = globals.lang !== "en";
     await userEvent.click(canvas.getByRole("tab", { name: fr ? /Outil de code/ : /Coding tool/ }));
     await userEvent.click(screen.getByRole("menuitemradio", { name: fr ? "Adresse du serveur (autre outil)" : "Server address (another tool)" }));
@@ -324,7 +322,7 @@ export const CopierDepuisLEtape: Story = {
     // The address under the steps and every action identifier copy themselves; the French label does not.
     await expect(canvas.getByRole("button", { name: fr ? "Copier https://mcp.notion.com/mcp" : "Copy https://mcp.notion.com/mcp" })).toBeVisible();
     // The identifiers live in « Garder la main », under the fold of the actions: open it first.
-    await userEvent.click(canvas.getByRole("button", { name: fr ? /Voir les \d+ actions/ : /See the \d+ actions/ }));
+    await openActions(canvasElement);
     const id = await canvas.findByRole("button", { name: fr ? "Copier notion-delete-pages" : "Copy notion-delete-pages" });
     await userEvent.click(id);
     await expect(writeText).toHaveBeenLastCalledWith("notion-delete-pages");

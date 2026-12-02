@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { Fragment, useEffect, useId, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { ArrowDown, BadgeCheck, ChevronRight, Download, Lightbulb, Scale, Star, Check, CheckCircle2, ChevronDown, Code2, Copy, CreditCard, ExternalLink, Eye, FileText, Flag, Gauge, ListChecks, LogOut, Mail, Pencil, Plug, Settings2, ShieldCheck, Trash2, UserRound, X, ArrowUpRight, Handshake, ListChecks as Checklist, Receipt, Megaphone, MessageSquare, Link2, Wallet, Tag, Database, PenLine, MessageCircle, Clock, Shield, PenTool, RefreshCw, Palette, SlidersHorizontal, WandSparkles, Boxes, Euro, Lock, ShieldAlert, Ban, MessagesSquare, BarChart3, ShoppingCart, Workflow, ClipboardCheck, Globe, Search, Share2, Clock3 } from "@/lib/icons";
 import type { AgentCapabilityKind } from "@/data/types";
 import { AlertTriangle, HelpCircle } from "@/lib/icons";
@@ -185,7 +185,7 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
             {/* 5. Stay in control: the safeguards, then what the assistant can do, in plain words. */}
             <Chapter id="control" chapter="control" width="wide" title={t("Garder la main", "Stay in control")}>
               <p className={styles.text}>{t("L'assistant n'a jamais plus de droits que ton compte.", "The assistant never has more rights than your account.")}</p>
-              <ControlColumns sheet={sheet} lang={lang} />
+              {sheet.permissions ? <PermissionsTable sheet={sheet} lang={lang} /> : <ControlColumns sheet={sheet} lang={lang} />}
             </Chapter>
 
             {/* 6. Source: the references. */}
@@ -1217,6 +1217,60 @@ function Entry({ icon, title, titleId, alert = false, children }: { icon: ReactN
       <span className={styles.entryIcon} data-palette={alert ? "coral" : "sky"} aria-hidden="true">{icon}</span>
       <p id={titleId} className={styles.entryTitle}>{title}</p>
       {children && <div className={styles.entryBody}>{children}</div>}
+    </div>
+  );
+}
+
+/**
+ * The permissions table (R4, lot 15, after the consent screens of OAuth, GitHub apps and iOS): one row per kind of action
+ * the server documents. What it can do (a pictogram, risk in colour, the kind in 16 medium), concrete examples in 14, our
+ * advice as a tag (« Laisse libre » green, « Sur ton accord » amber). Each row unfolds into the dense list of its actions
+ * with their identifier (8 first, then « Voir les N autres »). Under the table, the one gesture that cuts everything.
+ */
+const PERM_ORDER = ["read", "write", "delete", "send", "pay"];
+function PermissionsTable({ sheet, lang }: { sheet: McpSheet; lang: Lang }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  const id = useId();
+  const tools = sheet.tools ?? [];
+  const rows = (sheet.permissions ?? []).slice().sort((a, b) => PERM_ORDER.indexOf(a.kind) - PERM_ORDER.indexOf(b.kind));
+  const list = (items: typeof tools) => (
+    <ul className={styles.actionList}>
+      {items.map((tool) => <li key={tool.name} className={styles.actionRow}><span className={styles.actionName}>{say(lang, tool)}</span><CopyText value={tool.name} lang={lang} /></li>)}
+    </ul>
+  );
+  return (
+    <div className={styles.permissions}>
+      <table className={styles.permTable}>
+        <caption className={styles.srOnly}>{t("Ce que l'assistant peut faire, et notre conseil", "What the assistant can do, and our advice")}</caption>
+        <thead><tr><th scope="col">{t("Ce qu'il peut faire", "What it can do")}</th><th scope="col">{t("Exemples", "Examples")}</th><th scope="col">{t("Notre conseil", "Our advice")}</th></tr></thead>
+        <tbody>
+          {rows.map((row) => {
+            const own = tools.filter((tool) => tool.kind === row.kind);
+            const risky = row.kind !== "read";
+            return (
+              <Fragment key={row.kind}>
+                <tr className={styles.permRow} data-risk={risky || undefined}>
+                  <th scope="row" className={styles.permKind}><span className={styles.permIcon} aria-hidden="true">{KIND_ICON[row.kind]}</span>{say(lang, CONSEQUENCE[row.kind])}</th>
+                  <td className={styles.permExamples}>{raise(say(lang, row.examples))}</td>
+                  <td className={styles.permAdvice}><span className={styles.safety} data-level={risky ? "review" : "safe"}>{risky ? t("Sur ton accord", "On your approval") : t("Laisse libre", "Let it run")}</span></td>
+                </tr>
+                {own.length > 0 && (
+                  <tr className={styles.permDetail}><td colSpan={3}>
+                    <Fold label={t(`Voir les ${own.length} actions et leur identifiant`, `See the ${own.length} actions and their identifier`)}>
+                      {list(own.slice(0, 8))}
+                      {own.length > 8 && <Fold label={t(`Voir les ${own.length - 8} autres`, `See the other ${own.length - 8}`)}>{list(own.slice(8))}</Fold>}
+                    </Fold>
+                  </td></tr>
+                )}
+              </Fragment>
+            );
+          })}
+        </tbody>
+      </table>
+      <p className={styles.permCut}>{t("Pour tout couper : « Déconnecter », dans les réglages de ton assistant.", "To cut everything: “Disconnect”, in your assistant's settings.")}</p>
+      <ul className={styles.permNotes}>
+        {(sheet.control ?? []).filter((item) => item.icon !== "cut").map((item) => <li key={item.fr}>{raise(say(lang, item))}</li>)}
+      </ul>
     </div>
   );
 }

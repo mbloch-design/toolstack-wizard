@@ -874,5 +874,35 @@
         "url": "https://rahulsrivathsa-website.pages.dev/thoughts/mcp-learnings"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "chercher, ouvrir et résumer tes pages",
+        "en": "search, open and sum up your pages"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer une page, éditer, commenter",
+        "en": "create a page, edit, comment"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "mettre une page ou une base à la corbeille",
+        "en": "move a page or a database to the trash"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "créer un événement, avec des invités prévenus",
+        "en": "create an event, with guests notified"
+      }
+    }
+  ]
 }

@@ -26,6 +26,8 @@ export interface McpSheet {
   examples?: Pair[]; for?: Pair; not_for?: Pair;
   /** Gestures to stay in control, the plan in plain words, first requests, what to check when it fails (vendor docs). */
   control?: { title: Pair; icon: "account" | "admin" | "cut" | "confirm" | "limit" | "read" | "cost" | "log"; fr: string; en: string }[]; plan_words?: { common: Pair; advanced?: Pair };
+  /** The permissions table (lot 15): one row per kind of action, with concrete examples. */
+  permissions?: { kind: "read" | "write" | "delete" | "send" | "pay"; examples: Pair }[];
   first_requests?: { read: Pair[]; write?: { ask: Pair; check: Pair } }; troubleshoot?: Pair[];
   transport?: "remote" | "local"; auth?: ("oauth" | "key" | "none")[]; access?: "read" | "read_write" | "docs_only"; access_checked?: boolean;
   plan: "all" | "paid" | "specific" | "unknown"; plan_note?: Pair;
