@@ -7,7 +7,6 @@
   grid-template-rows: subgrid;
   row-gap: 0;
   padding: var(--tt-space-6) 0 0;
-  border-top: var(--tt-hairline-w) solid var(--tt-line);
   min-width: 0;
 }
 

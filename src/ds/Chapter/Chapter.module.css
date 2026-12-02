@@ -55,13 +55,13 @@
 /* On a phone the title drops to 21 and the standfirst to 17: the title stays above its line. */
 @container (max-width: 640px) {
   .title {
-    font: var(--tt-title-m-font);
+    font: var(--tt-title-h2-font);
     letter-spacing: var(--tt-title-m-tracking);
   }
 
   .lead {
+    max-width: 60ch;
     font: var(--tt-text-font);
-    font-size: var(--tt-lead-size);
     letter-spacing: var(--tt-text-tracking);
   }
 }
@@ -81,9 +81,20 @@
   gap: var(--tt-space-6);
 }
 
+/* A sheet's section: the H2 in 21 medium, its standfirst in 16 regular, 8 under it (the title is never mistaken for its line). */
 .chapters[data-compact] .title {
-  font: var(--tt-title-m-font);
+  font: var(--tt-title-h2-font);
   letter-spacing: var(--tt-title-m-tracking);
+}
+
+.chapters[data-compact] .head {
+  gap: var(--tt-space-2);
+}
+
+.chapters[data-compact] .lead {
+  max-width: 60ch;
+  font: var(--tt-text-font);
+  letter-spacing: var(--tt-text-tracking);
 }
 
 .body {
