@@ -15905,7 +15905,7 @@
               "fr": "Fixe le rythme",
               "en": "Set the rhythm"
             },
-            "fr": "Dites si c'est un point hebdomadaire ou mensuel : la longueur et le détail s'ajustent.",
+            "fr": "Dis si c'est un point hebdomadaire ou mensuel : la longueur et le détail s'ajustent.",
             "en": "Say whether it is weekly or monthly: length and detail adjust.",
             "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report",
             "icon": "settings"
@@ -16858,7 +16858,7 @@
           },
           {
             "title": {
-              "fr": "Dites le public visé",
+              "fr": "Dis le public visé",
               "en": "Say the target audience"
             },
             "fr": "Précise à qui s'adresse le document : l'assistant t'orientera vers un thème posé ou vers un thème plus vif.",

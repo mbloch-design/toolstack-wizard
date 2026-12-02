@@ -197,7 +197,7 @@
           "fr": "Fixe le rythme",
           "en": "Set the rhythm"
         },
-        "fr": "Dites si c'est un point hebdomadaire ou mensuel : la longueur et le détail s'ajustent.",
+        "fr": "Dis si c'est un point hebdomadaire ou mensuel : la longueur et le détail s'ajustent.",
         "en": "Say whether it is weekly or monthly: length and detail adjust.",
         "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report",
         "icon": "settings"
