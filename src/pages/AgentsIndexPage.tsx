@@ -85,7 +85,7 @@ const AgentsIndexPage = ({ view }: { view: AgentsView }) => {
   const rows = useMemo(() => reportRows(pinned, assistant), [pinned, assistant]);
   const recipes: RecipeItem[] = recipesFor(pinned, assistant).map((recipe) => ({
     id: recipe.id, request: lang === "en" ? recipe.request.en : recipe.request.fr,
-    sides: recipe.sides.map((side) => ({ name: toolName(side.host_tool), logo: logo(side.host_tool), ...(side.gravest ? { gravest: side.gravest } : {}) })),
+    sides: recipe.sides.map((side) => ({ name: toolName(side.host_tool), logo: logo(side.host_tool), ...(side.gravest ? { gravest: side.gravest } : {}), ...(SERVERS.find((server) => server.slug === side.server)?.transport === "local" ? { technical: true } : {}) })),
   }));
 
   // The shelves (Explorer's need universes) and the chip that filters them, kept in the address like the other hubs.

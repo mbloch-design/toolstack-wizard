@@ -18,7 +18,7 @@ export interface RecipeItem {
   /** The request to copy, in the page's language. */
   request: string;
   /** The two tools, each with its logo and the gravest consequence of what the recipe does there. */
-  sides: { name: string; logo: ReactNode; gravest?: AgentCapabilityKind }[];
+  sides: { name: string; logo: ReactNode; gravest?: AgentCapabilityKind; /** A server installed on the computer: the tag « Installation technique » says so before the click. */ technical?: boolean }[];
 }
 
 /**
@@ -34,6 +34,9 @@ export function RecipeCards({ items, lang }: { items: RecipeItem[]; lang: Lang }
           <span className={styles.recipeLogos} aria-hidden="true">{item.sides.map((side) => <span key={side.name} className={styles.logo}>{side.logo}</span>)}</span>
           <Prompt text={typo(item.request)} lang={lang} />
           <ul className={styles.recipeSides} aria-label={t("Ce que chaque outil peut faire", "What each tool can do")}>
+            {item.sides.filter((side) => side.technical).map((side) => (
+              <li key={`${side.name}-technical`} className={styles.consequence}>{side.name}{lang === "en" ? ": " : "\u00a0: "}{t("installation technique", "technical setup")}</li>
+            ))}
             {item.sides.map((side) => side.gravest && (
               <li key={side.name} className={styles.consequence} data-alert={side.gravest === "delete" || side.gravest === "pay" || undefined}>
                 <span className={styles.consequenceIcon} aria-hidden="true">{KIND_ICON[side.gravest]}</span>{side.name}{lang === "en" ? ": " : "\u00a0: "}{lower(say(lang, CONSEQUENCE[side.gravest]))}
