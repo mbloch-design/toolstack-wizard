@@ -42,12 +42,12 @@
   "control": [
     {
       "title": {
-        "fr": "Tu te connectes par OAuth",
-        "en": "You sign in through OAuth"
+        "fr": "Tu te connectes avec ton compte",
+        "en": "You sign in with your account"
       },
       "icon": "account",
-      "fr": "La connexion passe par OAuth ; ClickUp n'accepte pas de clé API ni de jeton copié à la main.",
-      "en": "Sign-in goes through OAuth; ClickUp does not accept an API key or a token pasted by hand."
+      "fr": "La connexion passe par ton compte ClickUp. ClickUp n'accepte pas de clé copiée à la main.",
+      "en": "Sign-in goes through your ClickUp account. ClickUp does not accept a key pasted by hand."
     }
   ],
   "plan_words": {
@@ -693,8 +693,8 @@
           "fr": "L'écriture sous ton approbation",
           "en": "Write actions need your approval"
         },
-        "fr": "Dans les réglages du connecteur, laisse la lecture libre et garde la création, la modification et l'envoi de messages sur « Approbation requise ».",
-        "en": "In the connector's settings, let reading run freely and keep creating, editing and sending messages on “Needs approval”.",
+        "fr": "Dans les réglages de ton assistant, laisse la lecture libre. Garde la création, la modification et l'envoi de messages sous ton approbation.",
+        "en": "In your assistant's settings, let it read freely. Keep creating, editing and sending messages behind your approval.",
         "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
         "community": false,
         "icon": "approve"
@@ -732,11 +732,11 @@
           "fr": "Le plafond du jour",
           "en": "The daily cap"
         },
-        "fr": "Une fois la limite atteinte, le serveur répond par une erreur ; aucun compteur ne prévient avant, et rien ne la remet à zéro.",
-        "en": "Once the limit is hit, the server returns an error; no counter warns you beforehand, and nothing resets the limit.",
+        "fr": "Une fois la limite atteinte, il s'arrête sur une erreur, sans prévenir avant.",
+        "en": "Once the limit is reached, it stops on an error, without warning before.",
         "workaround": {
-          "fr": "Garde des demandes ciblées, et attends que la fenêtre se libère plutôt que d'insister.",
-          "en": "Keep requests targeted, and wait for the window to free up rather than retrying."
+          "fr": "Fais des demandes plus petites, et réessaie plus tard : sur la période de 24 heures qui glisse depuis ta première demande, la limite se libère au fil de l'eau.",
+          "en": "Make smaller requests, and try again later: over the 24-hour period that slides from your first request, the limit frees up gradually."
         },
         "source": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
         "community": false,

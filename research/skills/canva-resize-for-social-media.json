@@ -23,8 +23,8 @@
     "en": "Turn this campaign visual into versions for Instagram, LinkedIn and Facebook, vertical and square included."
   },
   "meta_description": {
-    "fr": "Skill officiel de Canva : décline un visuel Canva dans les formats de chaque réseau social. S'ajoute dans Claude avec le connecteur Canva.",
-    "en": "Official Canva skill: turns one Canva visual into each social network's formats. Added in Claude with the Canva connector."
+    "fr": "Skill officiel de Canva : décline un visuel Canva dans les formats de chaque réseau social. S'ajoute dans Claude, avec Canva branché.",
+    "en": "Official Canva skill: turns one Canva visual into each social network's formats. Added in Claude, with Canva plugged in."
   },
   "audience": "everyone",
   "agents": [
@@ -52,8 +52,8 @@
     }
   ],
   "requires": {
-    "fr": "Dans Claude : le connecteur Canva ajouté et connecté, et l'exécution de code activée.",
-    "en": "In Claude: the Canva connector added and connected, and code execution turned on."
+    "fr": "Dans Claude : Canva branché à ton assistant, et l'exécution de code activée.",
+    "en": "In Claude: Canva plugged into your assistant, and code execution turned on."
   },
   "verified_on": "2026-11-26",
   "docs_url": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-resize-for-social-media",
@@ -99,8 +99,8 @@
         "en": "Published by Canva"
       },
       {
-        "fr": "Demande le connecteur Canva",
-        "en": "Needs the Canva connector"
+        "fr": "Demande Canva branché à ton assistant",
+        "en": "Needs Canva plugged into your assistant"
       },
       {
         "fr": "Sept réseaux couverts",

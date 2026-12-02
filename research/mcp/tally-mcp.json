@@ -304,8 +304,8 @@
           "fr": "Publie quand tout est prêt",
           "en": "Publish when you're ready"
         },
-        "fr": "Un nouveau formulaire reste un brouillon privé tant que tu ne demandes pas sa publication. Relis-le dans Tally, puis dis « publie ».",
-        "en": "A new form stays a private draft until you ask to publish it. Review it in Tally, then say “publish”.",
+        "fr": "Relis le formulaire dans Tally, puis dis « publie ».",
+        "en": "Review the form in Tally, then say “publish”.",
         "source": "https://developers.tally.so/api-reference/mcp",
         "community": false,
         "icon": "confirm"

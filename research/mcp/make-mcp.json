@@ -6,8 +6,8 @@
   "host_tool": "make",
   "category": "automation",
   "summary": {
-    "fr": "Le serveur officiel de Make transforme tes scénarios actifs en actions que ton assistant peut lancer ; sur un forfait payant, il peut aussi consulter et modifier scénarios, connexions et data stores. Make ne publie pas de liste nominative d'outils : ils dépendent de tes scénarios et des autorisations choisies.",
-    "en": "Make's official server turns your active scenarios into actions your assistant can run; on a paid plan it can also view and edit scenarios, connections and data stores. Make publishes no named tool list: tools depend on your scenarios and the permissions you grant."
+    "fr": "Le serveur officiel de Make transforme tes scénarios actifs en actions que ton assistant peut lancer. Sur un forfait payant, il peut aussi consulter et modifier scénarios, connexions et ses bases de données internes (data stores). Make ne publie pas de liste d'outils : elle dépend de tes scénarios et des autorisations choisies.",
+    "en": "Make's official server turns your active scenarios into actions your assistant can run. On a paid plan, it can also view and edit scenarios, connections and its internal databases (data stores). Make publishes no tool list: it depends on your scenarios and the permissions you choose."
   },
   "card": {
     "fr": "Tes scénarios lancés en une phrase.",
@@ -100,10 +100,6 @@
     {
       "fr": "Au-delà de 25 secondes, l'assistant n'attend plus la réponse, mais le scénario continue jusqu'à 40 minutes dans Make : demande le résultat ensuite.",
       "en": "Past 25 seconds the assistant stops waiting for the answer, but the scenario keeps running for up to 40 minutes in Make: ask for the result afterwards."
-    },
-    {
-      "fr": "Un scénario n'apparaît que s'il est actif et planifié « à la demande ».",
-      "en": "A scenario only shows if it is active and scheduled “on demand”."
     }
   ],
   "verified_on": "2026-11-16",
@@ -398,8 +394,8 @@
         "fr": "Un utilisateur de Claude Desktop qui avait ajouté Make à la main dans le fichier de configuration se heurtait à une erreur d'autorisation.",
         "en": "A Claude Desktop user who had added Make by hand to the config file kept hitting an authorisation error.",
         "workaround": {
-          "fr": "Retire Make du fichier de configuration et ajoute-le comme connecteur depuis Claude, en passant par la connexion à ton compte.",
-          "en": "Remove Make from the config file and add it as a connector from Claude, signing in with your account."
+          "fr": "Retire Make du fichier de configuration, puis ajoute-le depuis Claude en te connectant à ton compte.",
+          "en": "Remove Make from the configuration file, then add it from Claude by signing in to your account."
         },
         "source": "https://community.make.com/t/failing-to-access-my-scenario-from-claude-desktop-via-makes-mcp-server/101061",
         "community": true,

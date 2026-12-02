@@ -415,11 +415,11 @@
     "tips": [
       {
         "title": {
-          "fr": "Commence dans le bac à sable",
-          "en": "Start in the sandbox"
+          "fr": "Commence en mode test",
+          "en": "Start in test mode"
         },
-        "fr": "À la connexion, Stripe te laisse choisir un environnement de test : rien n'y est réellement encaissé ni remboursé. C'est l'endroit pour faire tes bêtises.",
-        "en": "When you connect, Stripe lets you pick a test environment: nothing is really charged or refunded there. It's the place to make your mistakes.",
+        "fr": "À la connexion, Stripe te laisse choisir un mode test : rien n'y est réellement encaissé ni remboursé. C'est l'endroit pour faire tes bêtises.",
+        "en": "When you connect, Stripe lets you pick test mode: nothing is really charged or refunded there. It's the place to make your mistakes.",
         "source": "https://docs.stripe.com/mcp",
         "community": false,
         "icon": "sandbox"

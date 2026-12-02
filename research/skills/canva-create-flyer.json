@@ -23,8 +23,8 @@
     "en": "Create an A4 flyer for the association's Christmas market, with times and address."
   },
   "meta_description": {
-    "fr": "Skill officiel de Canva : un flyer modifiable créé dans Canva depuis un brief, dates et contacts vérifiés. À ajouter avec le connecteur Canva.",
-    "en": "Official Canva skill: an editable flyer created in Canva from a brief, with dates and contacts checked. Added in Claude with the Canva connector."
+    "fr": "Skill officiel de Canva : un flyer modifiable créé dans Canva depuis un brief, dates et contacts vérifiés. À utiliser avec Canva branché à ton assistant.",
+    "en": "Official Canva skill: an editable flyer created in Canva from a brief, with dates and contacts checked. To use with Canva plugged into your assistant."
   },
   "audience": "everyone",
   "agents": [
@@ -52,8 +52,8 @@
     }
   ],
   "requires": {
-    "fr": "Dans Claude : le connecteur Canva ajouté et connecté, et l'exécution de code activée.",
-    "en": "In Claude: the Canva connector added and connected, and code execution turned on."
+    "fr": "Dans Claude : Canva branché à ton assistant, et l'exécution de code activée.",
+    "en": "In Claude: Canva plugged into your assistant, and code execution turned on."
   },
   "verified_on": "2026-11-26",
   "docs_url": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer",
@@ -99,8 +99,8 @@
         "en": "Published by Canva"
       },
       {
-        "fr": "Demande le connecteur Canva",
-        "en": "Needs the Canva connector"
+        "fr": "Demande Canva branché à ton assistant",
+        "en": "Needs Canva plugged into your assistant"
       },
       {
         "fr": "Format papier au choix",

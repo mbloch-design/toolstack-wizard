@@ -11,20 +11,20 @@
   "server": "figma-mcp",
   "category": "design-tools",
   "summary": {
-    "fr": "Travailler dans un tableau FigJam : post-its, sections, connecteurs.",
-    "en": "Work in a FigJam board: stickies, sections, connectors."
+    "fr": "Travailler dans un tableau FigJam : post-its, sections, flèches de liaison.",
+    "en": "Work in a FigJam board: stickies, sections, linking arrows."
   },
   "use_case": {
-    "fr": "Modifie un tableau FigJam : post-it, sections, connecteurs, formes, tableaux et blocs de code.",
-    "en": "Edits a FigJam board: stickies, sections, connectors, shapes, tables and code blocks."
+    "fr": "Modifie un tableau FigJam : post-it, sections, flèches de liaison, formes, tableaux et blocs de code.",
+    "en": "Edits a FigJam board: stickies, sections, linking arrows, shapes, tables and code blocks."
   },
   "example": {
     "fr": "Ajoute au tableau FigJam de l'atelier une section Idées avec des post-it.",
     "en": "Add an Ideas section with stickies to the workshop FigJam board."
   },
   "meta_description": {
-    "fr": "Skill officiel Figma pour Claude Code et Cursor : modifie un tableau FigJam : post-it, sections, connecteurs. Inclus au plugin Figma. Serveur : Figma MCP.",
-    "en": "Official Figma skill for Claude Code and Cursor: edits a FigJam board: stickies, sections, connectors. Included with the Figma plugin. Server: Figma MCP."
+    "fr": "Skill officiel Figma pour Claude Code et Cursor : modifie un tableau FigJam : post-it, sections, flèches de liaison. Inclus au plugin Figma. Serveur : Figma MCP.",
+    "en": "Official Figma skill for Claude Code and Cursor: edits a FigJam board: stickies, sections, linking arrows. Included with the Figma plugin. Server: Figma MCP."
   },
   "agents": [
     "claude-code",

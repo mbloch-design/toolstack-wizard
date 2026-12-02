@@ -340,8 +340,8 @@
         "fr": "Des utilisateurs n'ont vu que l'ancienne liste d'outils : les nouvelles permissions n'étaient pas approuvées côté Slack.",
         "en": "Users only saw the older tool list: the new permissions weren't approved on Slack's side.",
         "workaround": {
-          "fr": "Efface les jetons MCP de Cursor, reconnecte-toi, et fais approuver les nouvelles permissions par l'administrateur.",
-          "en": "Clear Cursor's MCP tokens, reconnect, and have the admin approve the new permissions."
+          "fr": "Efface les connexions MCP enregistrées dans Cursor, reconnecte-toi, et fais approuver les nouvelles permissions par l'administrateur.",
+          "en": "Clear Cursor's saved MCP sign-ins, reconnect, and have the admin approve the new permissions."
         },
         "source": "https://forum.cursor.com/t/slack-mcp-oauth-requests-may-2026-scopes-but-slack-marks-them-unapproved-so-cursor-only-exposes-old-14-tools/165743",
         "community": true,

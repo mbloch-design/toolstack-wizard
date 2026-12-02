@@ -6,8 +6,8 @@
   "host_tool": "webflow",
   "category": "nocode-web",
   "summary": {
-    "fr": "Le serveur officiel de Webflow laisse ton assistant lire et modifier ton site (pages, styles, composants, CMS, fichiers), puis le publier en ligne. Les droits se donnent site par site, par le propriétaire ou un administrateur.",
-    "en": "Webflow's official server lets your assistant read and edit your site (pages, styles, components, CMS, assets), then publish it live. Access is granted site by site, by the owner or an admin."
+    "fr": "Le serveur officiel de Webflow laisse ton assistant lire et modifier ton site (pages, styles, composants, CMS, fichiers), puis le publier en ligne. Les droits se donnent site par site, par le propriétaire ou un administrateur. Le connecteur, c'est le lien entre ton assistant et Webflow.",
+    "en": "Webflow's official server lets your assistant read and edit your site (pages, styles, components, CMS, assets), then publish it live. Access is granted site by site, by the owner or an admin. The connector is the link between your assistant and Webflow."
   },
   "card": {
     "fr": "Le CMS rangé, les liens cassés traqués.",
@@ -574,8 +574,8 @@
         "fr": "Chaque autorisation couvre un seul espace de travail. Pour passer aux sites d'un autre client, il faut se reconnecter.",
         "en": "Each authorisation covers one workspace. To move to another client's sites, you have to reconnect.",
         "workaround": {
-          "fr": "Dans Claude, retire puis réinstalle le connecteur en choisissant le bon espace.",
-          "en": "In Claude, remove and reinstall the connector, picking the right workspace."
+          "fr": "Dans Claude, retire puis réinstalle Webflow en choisissant le bon espace.",
+          "en": "In Claude, remove then reinstall Webflow, choosing the right workspace."
         },
         "source": "https://developers.webflow.com/mcp/reference/overview",
         "community": false,

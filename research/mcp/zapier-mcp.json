@@ -507,11 +507,11 @@
           "fr": "Un lien qui ouvre tout",
           "en": "A link that opens everything"
         },
-        "fr": "Un jeton ou une adresse de connexion donne accès à tes outils et à leurs données, sans date d'expiration rapprochée.",
-        "en": "A connection token or URL grants access to your tools and their data, and lasts a long time.",
+        "fr": "Une clé ou une adresse de connexion donne accès à tes outils et à leurs données, sans expirer de sitôt.",
+        "en": "A connection key or URL grants access to your tools and their data, and lasts a long time.",
         "workaround": {
-          "fr": "Ne colle jamais ce jeton ou cette adresse dans un message, un document ou une conversation partagée.",
-          "en": "Never paste the token or URL into a message, a document or a shared chat."
+          "fr": "Ne colle jamais cette clé ou cette adresse dans un message, un document ou une conversation partagée.",
+          "en": "Never paste the key or URL into a message, a document or a shared chat."
         },
         "source": "https://docs.zapier.com/mcp/get-started/quickstart",
         "community": false,

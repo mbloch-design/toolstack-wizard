@@ -6,8 +6,8 @@
   "host_tool": "airtable",
   "category": "project-management",
   "summary": {
-    "fr": "Le serveur officiel d'Airtable relie ton assistant à tes bases : enregistrements, tables, champs, interfaces et brouillons d'automatisations. Il peut aussi supprimer des enregistrements et des tables entières, et on peut le limiter à certaines bases.",
-    "en": "Airtable's official server connects your assistant to your bases: records, tables, fields, interfaces and automation drafts. It can also delete records and whole tables, and can be limited to chosen bases."
+    "fr": "Le serveur officiel d'Airtable relie ton assistant à tes bases : enregistrements, tables, champs, interfaces et brouillons d'automatisations. Il peut aussi supprimer des enregistrements et des tables entières, et on peut le limiter à certaines bases. Le connecteur, c'est le lien entre ton assistant et Airtable.",
+    "en": "Airtable's official server connects your assistant to your bases: records, tables, fields, interfaces and automation drafts. It can also delete records and whole tables, and can be limited to chosen bases. The connector is the link between your assistant and Airtable."
   },
   "card": {
     "fr": "Tes bases interrogées en langage courant.",
@@ -577,8 +577,8 @@
           "fr": "Lecture libre, écriture sur demande",
           "en": "Free reading, writing on request"
         },
-        "fr": "Règle le connecteur pour que l'assistant te demande avant d'agir : il lit tranquillement, et tu gardes la main sur ce qui modifie ou supprime.",
-        "en": "Set the connector so the assistant asks before acting: it reads freely, and you stay in control of anything that edits or deletes.",
+        "fr": "Règle le connecteur pour que l'assistant te demande avant d'agir. Il lit tranquillement, et tu gardes la main sur ce qui modifie ou supprime.",
+        "en": "Set the connector so the assistant asks before acting. It reads freely, and you keep control of what edits or deletes.",
         "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
         "community": false,
         "icon": "approve"

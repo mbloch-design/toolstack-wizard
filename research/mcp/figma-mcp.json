@@ -6,8 +6,8 @@
   "host_tool": "figma",
   "category": "design-tools",
   "summary": {
-    "fr": "Le serveur en ligne de Figma donne à ton assistant le contexte de tes designs (composants, variables, mise en page) et, en bêta, le droit de créer et de modifier dans tes fichiers. C'est le serveur à préférer : rien à installer.",
-    "en": "Figma's online server gives your assistant your designs' context (components, variables, layout) and, in beta, the ability to create and edit in your files. It is the one to prefer: nothing to install."
+    "fr": "Le serveur en ligne de Figma donne à ton assistant le contexte de tes designs : composants, variables, mise en page. En bêta, c'est-à-dire encore en test, il peut aussi créer et modifier dans tes fichiers. C'est le serveur à préférer : rien à installer.",
+    "en": "Figma's online server gives your assistant the context of your designs: components, variables, layout. In beta, meaning still in testing, it can also create and edit in your files. It is the server to prefer: nothing to install."
   },
   "card": {
     "fr": "Une maquette documentée, rien à installer.",
@@ -444,13 +444,13 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "C'est la version à choisir par défaut : rien à installer, elle marche depuis Claude comme depuis un éditeur de code, et c'est la seule qui peut dessiner dans tes fichiers. Garde en tête que l'écriture est en bêta : ce qu'elle produit se relit avant de partir chez le client.",
-      "en": "This is the version to pick by default: nothing to install, it works from Claude as well as from a code editor, and it's the only one that can draw in your files. Bear in mind that writing is in beta: what it produces needs reviewing before it reaches a client.",
+      "fr": "C'est la version à choisir par défaut : rien à installer, et elle marche depuis Claude comme depuis un éditeur de code. C'est la seule qui peut dessiner dans tes fichiers. Mais l'écriture est en bêta : relis ce qu'elle produit avant de l'envoyer au client.",
+      "en": "This is the version to pick by default: nothing to install, and it works from Claude and from a code editor. It is the only one that can draw in your files. But writing is in beta: review what it makes before it goes to the client.",
       "source": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server"
     },
     "intro": {
-      "fr": "Le serveur en ligne de Figma tourne chez Figma, pas sur ton ordinateur : tu le branches à ton assistant et il travaille sur tes fichiers, que l'application soit ouverte ou non. Il lit une maquette pour la décrire ou la traduire en code, et peut maintenant poser frames, composants et variables dans tes fichiers. Sur le papier, c'est un stagiaire qui connaît déjà ta bibliothèque. En pratique, il faut lui rappeler qu'elle existe, et passer derrière lui.",
-      "en": "Figma's online server runs on Figma's side, not on your computer: you plug it into your assistant and it works on your files, whether the app is open or not. It reads a mockup to describe it or turn it into code, and can now place frames, components and variables in your files. On paper, it's an intern who already knows your library. In practice, you have to remind it the library exists, and check its work."
+      "fr": "Le serveur en ligne de Figma tourne chez Figma, pas sur ton ordinateur. Tu le branches à ton assistant, et il travaille sur tes fichiers, application ouverte ou non. Il lit une maquette pour la décrire ou la traduire en code. Il peut maintenant poser frames, composants et variables dans tes fichiers. Sur le papier, c'est un stagiaire qui connaît déjà ta bibliothèque. En pratique, il faut lui rappeler qu'elle existe, et passer derrière lui.",
+      "en": "Figma's online server runs at Figma, not on your computer. You plug it into your assistant, and it works on your files, app open or not. It reads a mock-up to describe it or turn it into code. It can now place frames, components and variables in your files. On paper, it's an intern who already knows your library. In practice, you have to remind it that it exists, and follow behind."
     },
     "situations": [
       {

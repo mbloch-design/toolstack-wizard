@@ -23,8 +23,8 @@
     "en": "Turn these client call notes into a Notion summary, with decisions and actions."
   },
   "meta_description": {
-    "fr": "Skill de Notion : transforme des notes ou une discussion en page Notion propre (compte rendu, procédure, FAQ, décision). Demande le connecteur Notion.",
-    "en": "Notion skill: turns notes or a discussion into a clean Notion page (summary, how-to, FAQ, decision). Needs the Notion connector."
+    "fr": "Skill de Notion : transforme des notes en page Notion propre (compte rendu, procédure, FAQ, décision). Il faut Notion branché.",
+    "en": "Notion skill: turns notes or a discussion into a clean Notion page (summary, how-to, FAQ, decision). Needs Notion plugged into your assistant."
   },
   "audience": "everyone",
   "agents": [
@@ -52,8 +52,8 @@
     }
   ],
   "requires": {
-    "fr": "Dans Claude : le connecteur Notion ajouté et connecté, et l'exécution de code activée.",
-    "en": "In Claude: the Notion connector added and connected, and code execution turned on."
+    "fr": "Dans Claude : Notion branché à ton assistant, et l'exécution de code activée.",
+    "en": "In Claude: Notion plugged into your assistant, and code execution turned on."
   },
   "verified_on": "2026-11-26",
   "docs_url": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture",
@@ -99,8 +99,8 @@
         "en": "Published by Notion"
       },
       {
-        "fr": "Demande le connecteur Notion",
-        "en": "Needs the Notion connector"
+        "fr": "Demande Notion branché à ton assistant",
+        "en": "Needs Notion plugged into your assistant"
       },
       {
         "fr": "Écrit dans ton Notion",

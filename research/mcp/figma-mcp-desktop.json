@@ -221,8 +221,8 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Réservé aux personnes qui codent dans Claude Code, Cursor ou VS Code avec l'application Figma ouverte à côté : l'assistant lit la frame que tu sélectionnes, sans jamais toucher à la maquette. Pour tout le reste, Figma recommande lui-même son serveur en ligne.",
-      "en": "Only for people who code in Claude Code, Cursor or VS Code with the Figma app open alongside: the assistant reads the frame you select, without ever touching the mockup. For everything else, Figma itself recommends its online server.",
+      "fr": "Réservé aux personnes qui codent dans Claude Code, Cursor ou VS Code, avec l'application Figma ouverte à côté. L'assistant lit la frame que tu sélectionnes, sans toucher à la maquette. Pour tout le reste, Figma recommande son serveur en ligne.",
+      "en": "For people who code in Claude Code, Cursor or VS Code, with the Figma app open beside. The assistant reads the frame you select, without touching the mock-up. For everything else, Figma recommends its online server.",
       "source": "https://developers.figma.com/docs/figma-mcp-server/local-server-installation/"
     },
     "intro": {
