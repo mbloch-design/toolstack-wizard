@@ -152,6 +152,8 @@ export interface SkillSheet {
   install_where?: Pair;
   /** A sheet laid out like the directories, with a step-by-step install card per assistant. */
   layout?: "directory"; tags?: Pair[];
+  /** The catalogue tool this skill is about when it is not its host (Word: Microsoft 365): the sheet links to its tool page. */
+  linked_tool?: string;
   install_guide?: { claude_web: { steps: (Pair & { link?: { url: string; label: Pair }; note?: Pair })[] }; code: Record<"project" | "global" | "once", { command: string; where: Pair }> & { prompt?: { text: Pair; where: Pair } } };
   /** The reference sheet (skills.sh): public figures, each with its source and date; third-party audits as the service shows them. */
   metrics?: { read_on: string; source: { label: string; url: string }; repo: string; repo_url: string; installs: number; first_seen: string; audits: { name: string; result: "pass" | "warn" | "fail"; /** The service's own page for this audit. */ url: string; audited_on?: string; /** Snyk's own risk word, when it gives one. */ level?: string; /** Why, in our words, from the audit page. */ reason?: Pair }[] };

@@ -12575,6 +12575,7 @@
           "en": "Use it when a client expects a file ready to send: a proposal, a quote, a report."
         }
       ],
+      "linked_tool": "microsoft-365",
       "host_name": "Claude"
     },
     {
@@ -15274,6 +15275,7 @@
           }
         ]
       },
+      "linked_tool": "powerpoint",
       "host_name": "Claude"
     },
     {
@@ -18693,6 +18695,7 @@
           }
         ]
       },
+      "linked_tool": "excel",
       "host_name": "Claude"
     },
     {

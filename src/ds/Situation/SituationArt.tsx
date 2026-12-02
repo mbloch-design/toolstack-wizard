@@ -55,7 +55,7 @@ const BAND = 140;
 const EDGE = 2.1; // on the left, half the line: the ink's outer edge lands on the text's edge
 const PAD = 4; // elsewhere, half the line plus the pencil's tremble
 
-export default function SituationArt({ scene, pencil = true, height }: { scene: SceneId; pencil?: boolean; /** The drawing's height in px when it is not the card's 96 (a category tile shows it at 80). */ height?: number }) {
+export default function SituationArt({ scene, pencil = true, height }: { scene: SceneId; pencil?: boolean; /** The drawing's height in px when it is not the card's 96 (a category tile shows it at 80). */ height?: number | string }) {
   const id = `pencil-${useId().replace(/[^a-zA-Z0-9]/g, "")}`;
   const data: Scene = scenes[scene];
   const [x0, , x1, y1] = data.box;

@@ -312,5 +312,6 @@
         "url": "https://www.skills.sh/anthropics/skills/xlsx/security/snyk"
       }
     ]
-  }
+  },
+  "linked_tool": "excel"
 }

@@ -39,7 +39,13 @@ const raise = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
 const ABILITY_TAG = CONSEQUENCE;
 
 
-export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publisher, pageUrl, reportHref, related }: {
+export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publisher, pageUrl, reportHref, related, linkedTool, publisherLink, more }: {
+  /** The linked tool's card, under « L'essentiel ». */
+  linkedTool?: ReactNode;
+  /** The publisher's name as a link to its tool page (the byline). */
+  publisherLink?: (className: string, content: ReactNode) => ReactNode;
+  /** « D'autres serveurs MCP » and « D'autres skills », at the foot. */
+  more?: ReactNode;
   sheet: McpSheet; lang: Lang;
   /** The tool's logo beside the title (the system's Logo, 40 px). */
   logo?: ReactNode;
@@ -104,7 +110,9 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
                 </div>
                 {sheet.note && <p className={styles.reading}>{say(lang, sheet.note)}</p>}
                 <p className={styles.heroMeta}>
-                  <span className={styles.heroPublisher}>{sheet.publisher}<BadgeCheck size={14} strokeWidth={1.5} role="img" aria-label={t("Éditeur officiel", "Official publisher")} /></span>
+                  <span>{t("Par ", "By ")}{publisherLink ? publisherLink(styles.bylineLink, sheet.publisher) : <span className={styles.bylineLink}>{sheet.publisher}</span>}</span>
+                  <span className={styles.metaDot} aria-hidden="true">·</span>
+                  <span>{t("Serveur MCP officiel", "Official MCP server")}</span>
                   {accessWord && <><span className={styles.metaDot} aria-hidden="true">·</span><span className={styles.accessPill}><span className={styles.accessDot} data-level={sheet.access === "read" ? "read" : "write"} aria-hidden="true" />{accessWord}</span></>}
                   <span className={styles.metaDot} aria-hidden="true">·</span>
                   <span>{t(`vérifié le ${shortDate(sheet.verified_on, lang)}`, `checked on ${shortDate(sheet.verified_on, lang)}`)}</span>
@@ -157,7 +165,8 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
                 <div className={styles.verdictBlock} data-ludic="">
                   <h2 className={styles.blockTitle}>{t("L'avis d'un free", "A freelancer's view")}</h2>
                   <div className={styles.verdictRow}>
-                      <p className={`${styles.reading} ${styles.verdictQuote}`} data-verdict="">{raise(say(lang, advice.verdict))}</p>
+                      <span className={styles.verdictArt}><SituationArt scene="peer-advice" height="var(--verdict-art-h)" /></span>
+                    <p className={`${styles.reading} ${styles.verdictQuote}`} data-verdict="">{raise(say(lang, advice.verdict))}</p>
                   </div>
                 </div>
                 <AdviceText advice={advice} lang={lang} />
@@ -206,8 +215,10 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
                 {(sheet.tools ?? []).length > 0 && <p className={styles.factNote}><a className={linkClass()} href="#control">{t(`${(sheet.tools ?? []).length} actions disponibles`, `${(sheet.tools ?? []).length} actions available`)} <ArrowDown size={14} strokeWidth={1.5} aria-hidden="true" /></a></p>}
               </div>
             )} />
+          {linkedTool}
         </aside>
       </div>
+      {more && <div className={styles.relatedBlock}>{more}</div>}
     </div>
   );
 }
@@ -502,7 +513,10 @@ const indent = (value: string) => { try { return JSON.stringify(JSON.parse(value
  * needs a coding tool, what it teaches your assistant, how to add it (one card per tool, its command to copy), then the
  * page's « Pour aller plus loin » and the sources as notes.
  */
-export function SkillSheetView({ skill, lang, logo, reportHref, related, serverLink, serverName, relatedCards, pack }: {
+export function SkillSheetView({ skill, lang, logo, reportHref, related, serverLink, serverName, relatedCards, pack, linkedTool, publisherLink, more }: {
+  linkedTool?: ReactNode; publisherLink?: (className: string, content: ReactNode) => ReactNode;
+  /** « D'autres serveurs MCP » and « D'autres skills » at the foot (directory-style sheets). */
+  more?: ReactNode;
   pack?: SkillPack;
   /** « Skills proches » of a directory-style sheet: the section's skill cards, built by the page. */
   relatedCards?: ReactNode;
@@ -515,7 +529,7 @@ export function SkillSheetView({ skill, lang, logo, reportHref, related, serverL
   /** The server and the tool, the vendor's other skills (the page composes it). */
   related?: ReactNode;
 }) {
-  if (skill.advice && skill.layout === "directory") return <SkillDirectorySheet skill={skill} advice={skill.advice} lang={lang} reportHref={reportHref} cards={relatedCards} pack={pack} />;
+  if (skill.advice && skill.layout === "directory") return <SkillDirectorySheet skill={skill} advice={skill.advice} lang={lang} reportHref={reportHref} cards={relatedCards} pack={pack} linkedTool={linkedTool} publisherLink={publisherLink} more={more} />;
   if (skill.advice) return <SkillAdviceSheet skill={skill} advice={skill.advice} lang={lang} logo={logo} reportHref={reportHref} related={related} serverLink={serverLink} serverName={serverName} />;
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const agents = skill.agents.map((a) => (a === "any" ? t("tout assistant", "any assistant") : clientName(a, lang)));
@@ -572,7 +586,8 @@ export function SkillSheetView({ skill, lang, logo, reportHref, related, serverL
 
 
 
-function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
+function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, linkedTool, publisherLink, more }: {
+  linkedTool?: ReactNode; publisherLink?: (className: string, content: ReactNode) => ReactNode; more?: ReactNode;
   skill: SkillSheet; advice: NonNullable<SkillSheet["advice"]>; lang: Lang; reportHref: string;
   /** The related skills as the section's own cards (built by the page: the same card as the lists). */
   cards?: ReactNode;
@@ -602,7 +617,9 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
                   <p className={styles.lead}>{raise(say(lang, advice.tagline))}</p>
                 </div>
                 <p className={styles.heroMeta}>
-                  <span className={styles.heroPublisher}>{skill.publisher}<BadgeCheck size={14} strokeWidth={1.5} role="img" aria-label={t("Éditeur officiel", "Official publisher")} /></span>
+                  <span>{t("Par ", "By ")}{publisherLink ? publisherLink(styles.bylineLink, skill.publisher) : <span className={styles.bylineLink}>{skill.publisher}</span>}</span>
+                  <span className={styles.metaDot} aria-hidden="true">·</span>
+                  <span>{t("Skill officiel", "Official skill")}</span>
                   {level && <><span className={styles.metaDot} aria-hidden="true">·</span><a href="#details" className={styles.safetyLink}><SafetyBadge lang={lang} level={level} /></a></>}
                   <span className={styles.metaDot} aria-hidden="true">·</span>
                   <span>{t(`vérifié le ${shortDate(skill.checked_on ?? skill.verified_on, lang)}`, `checked on ${shortDate(skill.checked_on ?? skill.verified_on, lang)}`)}</span>
@@ -618,6 +635,7 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
               <div className={styles.verdictBlock} data-ludic="">
                 <h2 className={styles.blockTitle}>{t("L'avis d'un free", "A freelancer's view")}</h2>
                 <div className={styles.verdictRow}>
+                  <span className={styles.verdictArt}><SituationArt scene="peer-advice" height="var(--verdict-art-h)" /></span>
                   <p className={`${styles.reading} ${styles.verdictQuote}`}>{raise(say(lang, advice.verdict))}</p>
                 </div>
               </div>
@@ -631,6 +649,7 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
 
         <aside className={styles.colAside} aria-label={t("Chiffres et audits", "Figures and audits")}>
           {skill.metrics && <SkillEssentials skill={skill} lang={lang} />}
+          {linkedTool}
         </aside>
 
         <div className={styles.colSource}>
@@ -649,7 +668,7 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack }: {
           </Chapters>
         </div>
       </div>
-      {cards && <div className={styles.relatedBlock}><Chapters compact><Chapter chapter="related" width="wide" title={t("Skills proches", "Related skills")}>{cards}</Chapter></Chapters></div>}
+      {(more || cards) && <div className={styles.relatedBlock}>{more}</div>}
     </div>
   );
 }
@@ -754,6 +773,21 @@ function useUpdated(iso: string, lang: Lang, verb: "updated" | "checked" = "upda
     setText(`${word} ${ago}`);
   }, [iso, lang]); // eslint-disable-line react-hooks/exhaustive-deps
   return { text, exact };
+}
+
+/** The catalogue tool a sheet is about (R4, lot 9): its mark, its name, one line, its entry price when known, and the way to its page; the whole card is the link. */
+export function LinkedToolCard({ lang, logo, name, line, price, renderLink }: { lang: Lang; logo: ReactNode; name: string; line?: string; price?: string; renderLink: (className: string, content: ReactNode) => ReactNode }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  return (
+    <section className={styles.linkedTool} aria-label={t("L'outil", "The tool")}>
+      {renderLink(styles.linkedToolLink, <>
+        <span className={styles.linkedToolHead}><span className={styles.linkedToolLogo} aria-hidden="true">{logo}</span><span className={styles.linkedToolName}>{name}</span></span>
+        {line && <span className={styles.linkedToolLine}>{line}</span>}
+        {price && <span className={styles.linkedToolLine}>{price}</span>}
+        <span className={styles.linkedToolGo}>{t(`Voir la fiche ${name}`, `See the ${name} page`)}<LinkArrow shown /></span>
+      </>)}
+    </section>
+  );
 }
 
 type EssentialBlock = { key: string; question: string; answer: ReactNode; support?: ReactNode };

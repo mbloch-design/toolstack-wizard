@@ -528,6 +528,21 @@ export function McpHubView({ lang, link, shelves, query, onQuery, onSearch, trie
   );
 }
 
+/** « D'autres serveurs MCP » or « D'autres skills » at the foot of a sheet: a title, « Tout voir → », three of the section's cards. */
+export function MoreSheets({ lang, title, cards, link, to }: { lang: Lang; title: string; cards: AgentCardData[]; link: GuideLink; to: string }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  if (!cards.length) return null;
+  return (
+    <section aria-label={title} className={styles.moreSheets}>
+      <div className={styles.hubHeadRow}>
+        <h2 className={styles.hubTitle}>{title}</h2>
+        {link(to, linkClass(), <>{t("Tout voir", "See all")}<LinkArrow shown /></>)}
+      </div>
+      <AgentCards lang={lang} variant="refined" link={link} cards={cards} />
+    </section>
+  );
+}
+
 /** A row of assistants' marks, with the names on hover. */
 export function MarkRow({ clients, title }: { clients: ClientId[]; title: string }) {
   return <span className={styles.markRow} title={title} role="img" aria-label={title}>{clients.map((client) => <ClientMark key={client} client={client} size={20} />)}</span>;

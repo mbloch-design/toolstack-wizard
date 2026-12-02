@@ -416,5 +416,6 @@
       "fr": "Utilise-le quand un client attend un fichier prêt à envoyer : proposition, devis, rapport.",
       "en": "Use it when a client expects a file ready to send: a proposal, a quote, a report."
     }
-  ]
+  ],
+  "linked_tool": "microsoft-365"
 }

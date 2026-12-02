@@ -1262,6 +1262,8 @@
 }
 
 .verdictArt {
+  --verdict-art-h: calc(var(--tt-space-16) + var(--tt-space-12));
+
   flex: none;
 }
 
@@ -2896,4 +2898,91 @@
 
 .sheet[data-layout="directory"] .adviceCard .strong {
   font-weight: var(--tt-w-caps);
+}
+
+/* The byline: the publisher's name underlined, a link to its tool page. */
+.bylineLink {
+  color: var(--tt-ink);
+  text-decoration: underline;
+  text-underline-offset: var(--tt-space-1);
+}
+
+/* The view's pencil scene: 112 beside the quotation; above it, 96, in a main column narrower than 560. */
+@container directory (max-width: 559px) {
+  .verdictRow {
+    flex-direction: column;
+  }
+
+  .verdictArt {
+    --verdict-art-h: calc(2 * var(--tt-space-12));
+  }
+}
+
+/* The linked tool, under « L'essentiel »: one clickable grey card. */
+.linkedTool {
+  display: grid;
+}
+
+.linkedToolLink {
+  display: grid;
+  gap: var(--tt-space-2);
+  padding: var(--tt-space-5);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+  color: var(--tt-ink);
+  text-decoration: none;
+}
+
+.linkedToolLink:hover {
+  background: var(--tt-tile-2);
+}
+
+.linkedToolHead {
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: center;
+}
+
+.linkedToolLogo {
+  display: inline-flex;
+  flex: none;
+}
+
+.linkedToolName {
+  font: var(--tt-text-font);
+  font-size: var(--tt-lead-size);
+  font-weight: var(--tt-w-caps);
+}
+
+.linkedToolLine {
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.linkedToolGo {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+  font: var(--tt-field-label-font);
+  font-weight: var(--tt-w-caps);
+}
+
+.moreSheets {
+  display: grid;
+  gap: var(--tt-space-4);
+}
+
+.relatedBlock .moreSheets + .moreSheets {
+  margin-top: var(--tt-space-12);
+}
+
+/* Three cards side by side from 1000, else one under the other: never a card alone on a row. */
+.moreSheets .agentCards {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (width >= 1000px) {
+  .moreSheets .agentCards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
