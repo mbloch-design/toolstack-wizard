@@ -390,5 +390,14 @@
         "url": "https://github.com/googleanalytics/google-analytics-mcp/issues/167"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire comptes, rapports et données en temps réel",
+        "en": "read accounts, reports and real-time data"
+      }
+    }
+  ]
 }

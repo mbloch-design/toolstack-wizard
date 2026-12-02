@@ -684,5 +684,28 @@
         "url": "https://github.com/anthropics/claude-code/issues/61139"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire commandes, produits, clients et stocks",
+        "en": "read orders, products, customers and stock"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer ou modifier produits, stocks, codes de réduction",
+        "en": "create or edit products, stock and discount codes"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "publier une collection ou un thème, après confirmation",
+        "en": "publish a collection or a theme, after confirmation"
+      }
+    }
+  ]
 }

@@ -587,5 +587,28 @@
         "url": "https://community.hubspot.com/t/claude-connector-error/155274"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "consulter contacts, transactions et statistiques d'e-mails",
+        "en": "look up contacts, deals and email stats"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer ou modifier des fiches, des activités, des brouillons d'e-mails",
+        "en": "create or edit records, activities and email drafts"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "publier une page ou un article, programmer un post social",
+        "en": "publish a page or a blog post, schedule a social post"
+      }
+    }
+  ]
 }

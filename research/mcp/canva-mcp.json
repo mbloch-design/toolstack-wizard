@@ -643,5 +643,21 @@
   "skills": [
     "canva-create-flyer",
     "canva-resize-for-social-media"
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "chercher et ouvrir tes designs, dossiers et commentaires",
+        "en": "search and open your designs, folders and comments"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer un design, le modifier, le commenter, l'exporter",
+        "en": "create a design, edit it, comment on it, export it"
+      }
+    }
   ]
 }

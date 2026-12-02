@@ -394,5 +394,28 @@
         "url": "https://tally.so/help/claude-connector"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire tes formulaires et leurs réponses",
+        "en": "read your forms and their answers"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer ou modifier un formulaire",
+        "en": "create or edit a form"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "publier un formulaire pour le partager",
+        "en": "publish a form to share it"
+      }
+    }
+  ]
 }

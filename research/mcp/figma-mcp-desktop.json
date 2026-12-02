@@ -389,5 +389,14 @@
         "url": "https://forum.figma.com/report-a-problem-6/dev-mode-mcp-server-shows-connected-but-isn-t-actually-working-57726"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire la frame que tu sélectionnes",
+        "en": "read the frame you select"
+      }
+    }
+  ]
 }

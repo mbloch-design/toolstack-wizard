@@ -630,5 +630,35 @@
         "url": "https://status.webflow.com/incidents/xfkjg1vw4y8j"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire le contenu du site, les collections, les statistiques",
+        "en": "read the site content, collections and stats"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer et modifier pages, styles et éléments CMS, en brouillon",
+        "en": "create and edit pages, styles and CMS items, as drafts"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "supprimer des fichiers, des collections, des formulaires",
+        "en": "delete files, collections and forms"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "publier le site ou des éléments CMS",
+        "en": "publish the site or CMS items"
+      }
+    }
+  ]
 }

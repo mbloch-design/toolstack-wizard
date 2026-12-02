@@ -225,8 +225,11 @@ export const StripeActions: Story = {
   ...server("stripe", "Stripe"),
   play: async ({ canvas, canvasElement, globals }) => {
     await openActions(canvasElement);
-    await expect(sectionHead(canvasElement, globals.lang === "en" ? "Makes a payment · 3" : "Engage un paiement · 3")).toBeVisible();
-    for (const row of canvasElement.querySelectorAll<HTMLElement>("tr[data-kind=pay]:not(tbody[hidden] tr)")) await expect(row).toBeVisible();
+    // Paying has its own row, in the careful tone (muted red), with the advice « Sur ton accord ».
+    const pay = [...canvasElement.querySelectorAll<HTMLElement>("tr[class*=permRow]")].find((row) => /Payer|Pay/.test(row.querySelector("th")?.textContent ?? ""))!;
+    await expect(pay).toBeVisible();
+    await expect(pay.querySelector("[data-level=careful]")).not.toBeNull();
+    await expect(canvasElement.querySelectorAll("li[class*=actionRow]").length).toBeGreaterThan(3);
   },
 };
 /** Reading only: « Lecture seule · 9 », « Sans effet sur tes données », the actions folded. */
@@ -236,8 +239,10 @@ export const GoogleAnalyticsReadOnly: Story = {
     await openActions(canvasElement);
     const fr = globals.lang !== "en";
     // « Sans effet sur tes données » sits in the section's head, at the label's right (step 8d).
-    await expect(sectionHead(canvasElement, fr ? "Lecture seule · 9" : "Read only · 9").textContent).toContain(fr ? "Sans effet sur tes données" : "No effect on your data");
-    await expect(canvas.getByRole("button", { name: fr ? /^Voir les 3 autres actions/ : /^Show the 3 other actions/ })).toBeVisible();
+    // One row only (read), « Laisse libre », the nine actions in the dense list; the technical tag in the head.
+    await expect(canvasElement.querySelectorAll("tr[class*=permRow]").length).toBe(1);
+    await expect(canvasElement.querySelector("tr[class*=permRow] [data-level=safe]")).not.toBeNull();
+    await expect(canvasElement.querySelectorAll("li[class*=actionRow]").length).toBe(9);
     // The facts column: read yes, edit no.
     const facts = canvasElement.querySelector("dl")!.textContent ?? "";
     await expect(facts).toContain(fr ? "Modification" : "Edit");

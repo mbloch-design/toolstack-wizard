@@ -344,5 +344,28 @@
         "url": "https://aitoolsreview.co.uk/insights/ahrefs-claude-connector"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "consulter mots-clés, liens entrants et positions",
+        "en": "check keywords, backlinks and rankings"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer et modifier des publications sociales",
+        "en": "create and edit social posts"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "supprimer des publications sociales",
+        "en": "delete social posts"
+      }
+    }
+  ]
 }

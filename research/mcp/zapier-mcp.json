@@ -544,5 +544,28 @@
         "url": "https://community.zapier.com/troubleshooting-99/zapier-says-i-m-over-my-100-task-limit-after-using-25-task-53856"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "chercher et lire des données dans tes applications",
+        "en": "search and read data in your apps"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer ou modifier des données (tâche, fiche…)",
+        "en": "create or edit data (a task, a record…)"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "envoyer e-mails et messages depuis tes comptes",
+        "en": "send emails and messages from your accounts"
+      }
+    }
+  ]
 }

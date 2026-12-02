@@ -795,5 +795,35 @@
         "url": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire tâches, documents, commentaires et temps passé",
+        "en": "read tasks, docs, comments and time tracked"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer ou modifier des tâches et des documents",
+        "en": "create or edit tasks and docs"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "mettre une tâche à la corbeille, supprimer un commentaire",
+        "en": "trash a task, delete a comment"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "envoyer un message de chat en ton nom",
+        "en": "send a chat message in your name"
+      }
+    }
+  ]
 }

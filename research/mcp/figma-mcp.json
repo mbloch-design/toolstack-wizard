@@ -654,5 +654,28 @@
         "url": "https://bitovi.com/blog/figma-just-opened-the-canvas-to-agents.-heres-what-actually-happens"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire composants, variables et mise en page",
+        "en": "read components, variables and layout"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer et modifier frames, composants et variables",
+        "en": "create and edit frames, components and variables"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "supprimer des calques ou des contenus",
+        "en": "delete layers or content"
+      }
+    }
+  ]
 }

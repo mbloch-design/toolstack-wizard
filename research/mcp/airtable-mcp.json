@@ -686,5 +686,28 @@
         "url": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "chercher et ouvrir des enregistrements, des bases et des tables",
+        "en": "search and open records, bases and tables"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "ajouter ou modifier des enregistrements, des champs, des tables",
+        "en": "add or edit records, fields and tables"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "supprimer des enregistrements ou des tables entières",
+        "en": "delete records or whole tables"
+      }
+    }
+  ]
 }

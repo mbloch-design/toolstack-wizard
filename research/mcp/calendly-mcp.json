@@ -611,5 +611,28 @@
         "url": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "trouver tes créneaux libres et tes plages occupées",
+        "en": "find your open slots and busy times"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "réserver un rendez-vous, créer un lien à usage unique, modifier tes disponibilités",
+        "en": "book a meeting, create a single-use link, edit your availability"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "annuler un rendez-vous",
+        "en": "cancel a meeting"
+      }
+    }
+  ]
 }

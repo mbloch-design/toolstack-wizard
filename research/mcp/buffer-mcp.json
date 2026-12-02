@@ -504,5 +504,35 @@
         "url": "https://buffer.com/resources/how-to-post-on-social-media-from-claude/"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "voir ta file d'attente, tes brouillons et tes statistiques",
+        "en": "see your queue, drafts and stats"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "rédiger, modifier et programmer des posts",
+        "en": "write, edit and schedule posts"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "supprimer un post pour de bon",
+        "en": "delete a post for good"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "publier un post sur tes réseaux",
+        "en": "publish a post on your networks"
+      }
+    }
+  ]
 }

@@ -559,5 +559,28 @@
         "url": "https://github.com/stripe/ai/issues/600"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire les données de ton compte et les analyses",
+        "en": "read your account data and analytics"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer ou modifier des clients, des remboursements",
+        "en": "create or edit customers and refunds"
+      }
+    },
+    {
+      "kind": "pay",
+      "examples": {
+        "fr": "envoyer ou convertir de l'argent (Treasury), avec confirmation",
+        "en": "send or convert money (Treasury), with confirmation"
+      }
+    }
+  ]
 }

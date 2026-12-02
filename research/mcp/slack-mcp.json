@@ -370,5 +370,28 @@
         "url": "https://forum.cursor.com/t/slack-mcp-oauth-requests-may-2026-scopes-but-slack-marks-them-unapproved-so-cursor-only-exposes-old-14-tools/165743"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "chercher et lire messages, fils et fichiers",
+        "en": "search and read messages, threads and files"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer des canaux, des canevas, des brouillons de messages",
+        "en": "create channels, canvases and message drafts"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "envoyer ou programmer des messages dans n'importe quelle conversation",
+        "en": "send or schedule messages in any conversation"
+      }
+    }
+  ]
 }

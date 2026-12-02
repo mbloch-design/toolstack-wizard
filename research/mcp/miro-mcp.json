@@ -724,5 +724,35 @@
         "url": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire et résumer tes tableaux, chercher dans tes espaces",
+        "en": "read and sum up your boards, search your spaces"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer cadres, notes, formes et commentaires",
+        "en": "create frames, notes, shapes and comments"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "supprimer des éléments ou une section d'espace",
+        "en": "delete items or a space section"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "donner accès à des personnes, changer leur rôle",
+        "en": "give people access, change their role"
+      }
+    }
+  ]
 }

@@ -439,5 +439,21 @@
         "url": "https://community.make.com/t/failing-to-access-my-scenario-from-claude-desktop-via-makes-mcp-server/101061"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "consulter scénarios, connexions et data stores",
+        "en": "view scenarios, connections and data stores"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "lancer un scénario actif, en modifier un, inviter des membres",
+        "en": "run an active scenario, edit one, invite members"
+      }
+    }
+  ]
 }

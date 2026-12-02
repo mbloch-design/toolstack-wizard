@@ -347,6 +347,29 @@
           }
         ]
       },
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "consulter mots-clés, liens entrants et positions",
+            "en": "check keywords, backlinks and rankings"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer et modifier des publications sociales",
+            "en": "create and edit social posts"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "supprimer des publications sociales",
+            "en": "delete social posts"
+          }
+        }
+      ],
       "host_name": "Ahrefs"
     },
     {
@@ -1038,6 +1061,29 @@
           }
         ]
       },
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "chercher et ouvrir des enregistrements, des bases et des tables",
+            "en": "search and open records, bases and tables"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "ajouter ou modifier des enregistrements, des champs, des tables",
+            "en": "add or edit records, fields and tables"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "supprimer des enregistrements ou des tables entières",
+            "en": "delete records or whole tables"
+          }
+        }
+      ],
       "host_name": "Airtable"
     },
     {
@@ -1547,6 +1593,36 @@
           }
         ]
       },
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "voir ta file d'attente, tes brouillons et tes statistiques",
+            "en": "see your queue, drafts and stats"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "rédiger, modifier et programmer des posts",
+            "en": "write, edit and schedule posts"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "supprimer un post pour de bon",
+            "en": "delete a post for good"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "publier un post sur tes réseaux",
+            "en": "publish a post on your networks"
+          }
+        }
+      ],
       "host_name": "Buffer"
     },
     {
@@ -2163,6 +2239,29 @@
           }
         ]
       },
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "trouver tes créneaux libres et tes plages occupées",
+            "en": "find your open slots and busy times"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "réserver un rendez-vous, créer un lien à usage unique, modifier tes disponibilités",
+            "en": "book a meeting, create a single-use link, edit your availability"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "annuler un rendez-vous",
+            "en": "cancel a meeting"
+          }
+        }
+      ],
       "host_name": "Calendly"
     },
     {
@@ -2810,6 +2909,22 @@
       "skills": [
         "canva-create-flyer",
         "canva-resize-for-social-media"
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "chercher et ouvrir tes designs, dossiers et commentaires",
+            "en": "search and open your designs, folders and comments"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer un design, le modifier, le commenter, l'exporter",
+            "en": "create a design, edit it, comment on it, export it"
+          }
+        }
       ],
       "host_name": "Canva",
       "og_image": "/og-screenshots/canva.jpg"
@@ -3612,6 +3727,36 @@
           }
         ]
       },
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "lire tâches, documents, commentaires et temps passé",
+            "en": "read tasks, docs, comments and time tracked"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer ou modifier des tâches et des documents",
+            "en": "create or edit tasks and docs"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "mettre une tâche à la corbeille, supprimer un commentaire",
+            "en": "trash a task, delete a comment"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "envoyer un message de chat en ton nom",
+            "en": "send a chat message in your name"
+          }
+        }
+      ],
       "host_name": "ClickUp"
     },
     {
@@ -4006,6 +4151,15 @@
           }
         ]
       },
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "lire la frame que tu sélectionnes",
+            "en": "read the frame you select"
+          }
+        }
+      ],
       "host_name": "Figma"
     },
     {
@@ -4665,6 +4819,29 @@
           }
         ]
       },
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "lire composants, variables et mise en page",
+            "en": "read components, variables and layout"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer et modifier frames, composants et variables",
+            "en": "create and edit frames, components and variables"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "supprimer des calques ou des contenus",
+            "en": "delete layers or content"
+          }
+        }
+      ],
       "host_name": "Figma"
     },
     {
@@ -5060,6 +5237,15 @@
           }
         ]
       },
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "lire comptes, rapports et données en temps réel",
+            "en": "read accounts, reports and real-time data"
+          }
+        }
+      ],
       "host_name": "Google Analytics",
       "og_image": "/og-screenshots/google-analytics.jpg"
     },
@@ -5653,6 +5839,29 @@
           }
         ]
       },
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "consulter contacts, transactions et statistiques d'e-mails",
+            "en": "look up contacts, deals and email stats"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer ou modifier des fiches, des activités, des brouillons d'e-mails",
+            "en": "create or edit records, activities and email drafts"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "publier une page ou un article, programmer un post social",
+            "en": "publish a page or a blog post, schedule a social post"
+          }
+        }
+      ],
       "host_name": "HubSpot"
     },
     {
@@ -6097,6 +6306,22 @@
           }
         ]
       },
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "consulter scénarios, connexions et data stores",
+            "en": "view scenarios, connections and data stores"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "lancer un scénario actif, en modifier un, inviter des membres",
+            "en": "run an active scenario, edit one, invite members"
+          }
+        }
+      ],
       "host_name": "Make"
     },
     {
@@ -6826,6 +7051,36 @@
           }
         ]
       },
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "lire et résumer tes tableaux, chercher dans tes espaces",
+            "en": "read and sum up your boards, search your spaces"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer cadres, notes, formes et commentaires",
+            "en": "create frames, notes, shapes and comments"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "supprimer des éléments ou une section d'espace",
+            "en": "delete items or a space section"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "donner accès à des personnes, changer leur rôle",
+            "en": "give people access, change their role"
+          }
+        }
+      ],
       "host_name": "Miro"
     },
     {
@@ -8387,6 +8642,29 @@
           }
         ]
       },
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "lire commandes, produits, clients et stocks",
+            "en": "read orders, products, customers and stock"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer ou modifier produits, stocks, codes de réduction",
+            "en": "create or edit products, stock and discount codes"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "publier une collection ou un thème, après confirmation",
+            "en": "publish a collection or a theme, after confirmation"
+          }
+        }
+      ],
       "host_name": "Shopify"
     },
     {
@@ -8762,6 +9040,29 @@
           }
         ]
       },
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "chercher et lire messages, fils et fichiers",
+            "en": "search and read messages, threads and files"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer des canaux, des canevas, des brouillons de messages",
+            "en": "create channels, canvases and message drafts"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "envoyer ou programmer des messages dans n'importe quelle conversation",
+            "en": "send or schedule messages in any conversation"
+          }
+        }
+      ],
       "host_name": "Slack"
     },
     {
@@ -9326,6 +9627,29 @@
           }
         ]
       },
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "lire les données de ton compte et les analyses",
+            "en": "read your account data and analytics"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer ou modifier des clients, des remboursements",
+            "en": "create or edit customers and refunds"
+          }
+        },
+        {
+          "kind": "pay",
+          "examples": {
+            "fr": "envoyer ou convertir de l'argent (Treasury), avec confirmation",
+            "en": "send or convert money (Treasury), with confirmation"
+          }
+        }
+      ],
       "host_name": "Stripe"
     },
     {
@@ -9725,6 +10049,29 @@
           }
         ]
       },
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "lire tes formulaires et leurs réponses",
+            "en": "read your forms and their answers"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer ou modifier un formulaire",
+            "en": "create or edit a form"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "publier un formulaire pour le partager",
+            "en": "publish a form to share it"
+          }
+        }
+      ],
       "host_name": "Tally"
     },
     {
@@ -10360,6 +10707,36 @@
           }
         ]
       },
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "lire le contenu du site, les collections, les statistiques",
+            "en": "read the site content, collections and stats"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer et modifier pages, styles et éléments CMS, en brouillon",
+            "en": "create and edit pages, styles and CMS items, as drafts"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "supprimer des fichiers, des collections, des formulaires",
+            "en": "delete files, collections and forms"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "publier le site ou des éléments CMS",
+            "en": "publish the site or CMS items"
+          }
+        }
+      ],
       "host_name": "Webflow"
     },
     {
@@ -10909,6 +11286,29 @@
           }
         ]
       },
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "chercher et lire des données dans tes applications",
+            "en": "search and read data in your apps"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer ou modifier des données (tâche, fiche…)",
+            "en": "create or edit data (a task, a record…)"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "envoyer e-mails et messages depuis tes comptes",
+            "en": "send emails and messages from your accounts"
+          }
+        }
+      ],
       "host_name": "Zapier"
     }
   ],
