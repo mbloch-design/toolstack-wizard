@@ -42,6 +42,14 @@ export const inspectStructure = () => {
       const clickable = [...document.querySelectorAll('main a[href], main button, main summary, main [role="button"], main [role="tab"], main [role="menuitem"], main label[for], main select, main input[type="checkbox"], main input[type="radio"]')]
         .filter((e) => !e.disabled && e.getAttribute("aria-disabled") !== "true" && getComputedStyle(e).visibility !== "hidden" && e.getBoundingClientRect().width > 1 && getComputedStyle(e).cursor !== "pointer");
       if (clickable.length) issues.push(`${clickable.length} élément(s) cliquable(s) sans la main : ` + clickable.slice(0, 6).map((e) => `${e.tagName.toLowerCase()}.${String(e.className).split(" ")[0].replace(/_[a-z0-9]{5,}$/, "")} « ${(e.getAttribute("aria-label") || e.textContent || "").trim().slice(0, 24)} » (${getComputedStyle(e).cursor})`).join(" | "));
+      // A fold's chevron sits at the right edge of its row, never glued to the text (the convention).
+      const folds = [...document.querySelectorAll("main summary, main button[aria-expanded]")].filter((e) => e.getBoundingClientRect().width > 1 && e.querySelector("svg") && !e.hasAttribute("aria-haspopup") && e.getAttribute("role") !== "tab");
+      const glued = folds.filter((e) => {
+        const box = e.getBoundingClientRect(); const marks = [...e.querySelectorAll("svg")];
+        const last = marks[marks.length - 1].getBoundingClientRect();
+        return box.right - last.right > 4;
+      });
+      if (glued.length) issues.push(`${glued.length} repli(s) au chevron collé au texte : ` + glued.slice(0, 4).map((e) => `« ${(e.textContent || "").trim().slice(0, 28)} »`).join(" | "));
       return { n: hs.length, issues };
     };
 

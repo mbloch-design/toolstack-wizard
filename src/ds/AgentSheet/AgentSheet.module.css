@@ -266,15 +266,6 @@
   letter-spacing: var(--tt-title-xl-tracking);
 }
 
-.disclosure {
-  display: grid;
-  gap: var(--tt-space-3);
-}
-
-.disclosed {
-  padding-top: var(--tt-space-2);
-}
-
 /* A card's source (19/11, « lis de manière plus maline »): at its foot, the site it comes from, a note with an arrow
    out; a users' account says so. The claim and its proof together. */
 .cardSource {
@@ -2626,10 +2617,9 @@
   max-width: none;
 }
 
-/* « Si ça ne marche pas »: the foot of the steps, on the steps' text edge, 24 under the last one. */
+/* « Si ça ne marche pas »: the fold on the column's full width, 24 under the last step. */
 .plugFoot {
   margin-top: var(--tt-space-6);
-  padding-left: calc(var(--tt-space-6) + var(--tt-space-4) + var(--tt-space-1));
 }
 
 .factWarn {

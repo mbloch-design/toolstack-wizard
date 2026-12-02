@@ -5,13 +5,19 @@
 }
 
 .trigger {
-  display: inline-flex;
-  gap: var(--tt-space-2);
+  box-sizing: border-box;
+  display: flex;
+  gap: var(--tt-space-3);
   align-items: center;
-  justify-self: start;
+  justify-content: space-between;
+  justify-self: stretch;
+  width: 100%;
+  min-height: var(--tt-tap);
   padding: 0;
   border: 0;
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
   background: none;
+  text-align: start;
   color: var(--tt-ink);
   font: var(--tt-action-link-font);
   letter-spacing: var(--tt-action-link-tracking);
@@ -44,20 +50,15 @@
   }
 }
 
-/* A group of filters: the whole row is the target, 14 medium with no tracking, the chevron at the end; 12 under the title. */
-.fold[data-group] .trigger {
-  justify-content: space-between;
-  justify-self: stretch;
-  min-height: var(--tt-tap);
-  font: var(--tt-field-label-font);
-  font-weight: var(--tt-w-caps);
-  letter-spacing: 0;
+
+.label {
+  display: inline-flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+  min-width: 0;
 }
 
-.fold[data-group] .body {
-  padding-top: var(--tt-space-3);
-}
-
-.fold[data-group] {
-  gap: 0;
+.icon {
+  display: inline-flex;
+  flex: none;
 }

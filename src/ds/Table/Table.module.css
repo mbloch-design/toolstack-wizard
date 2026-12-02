@@ -79,14 +79,15 @@ tbody:first-of-type > .sectionRow > .section {
   display: flex;
   gap: var(--tt-space-1);
   align-items: center;
+  justify-content: space-between;
   width: 100%;
   min-height: var(--tt-tap);
   padding: 0;
   border: 0;
   background: none;
   color: var(--tt-ink);
-  font: var(--tt-action-small-font);
-  letter-spacing: var(--tt-action-tracking);
+  font: var(--tt-action-link-font);
+  letter-spacing: var(--tt-action-link-tracking);
   text-align: start;
   cursor: pointer;
 }

@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { ArrowDown, BadgeCheck, ChevronRight, Download, Lightbulb, Scale, Star, Check, CheckCircle2, ChevronDown, Code2, Copy, CreditCard, ExternalLink, Eye, FileText, Flag, Gauge, ListChecks, LogOut, Mail, Pencil, Plug, Settings2, ShieldCheck, Trash2, UserRound, X, ArrowUpRight, Handshake, ListChecks as Checklist, Receipt, Megaphone, MessageSquare, Link2, Wallet, Tag, Database, PenLine, MessageCircle, Clock, Shield, PenTool, RefreshCw, Palette, SlidersHorizontal, WandSparkles, Boxes, Euro, Lock, ShieldAlert, Ban, MessagesSquare, BarChart3, ShoppingCart, Workflow, ClipboardCheck, Globe, Search, Share2, Clock3 } from "@/lib/icons";
 import type { AgentCapabilityKind } from "@/data/types";
-import { AlertTriangle } from "@/lib/icons";
+import { AlertTriangle, HelpCircle } from "@/lib/icons";
 import { getToolLogoSources } from "@/lib/toolLogos";
 import {
   CONSEQUENCE, SAFETY_WORDS, formatBytes, formatCount, safetyLevel, clientName, forEveryone, isCopyRow, say, skillTitle, typo,
@@ -168,11 +168,11 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
             {/* 2. Plug it in, right after the head: one level of tabs, then the copy for the assistant. */}
             <Chapter id={plugId} chapter="plug" width="wide" title={t(`Brancher ${toolName}`, `Plug in ${toolName}`)} action={<CopyMenu sheet={sheet} lang={lang} toolName={toolName} pageUrl={pageUrl} />}>
               <PlugChapter sheet={sheet} lang={lang} toolName={toolName} />
-              {sheet.troubleshoot && <div className={styles.plugFoot}><Disclosure label={t("Si ça ne marche pas", "If it does not work")}>
+              {sheet.troubleshoot && <div className={styles.plugFoot}><Fold group icon={<HelpCircle size={16} strokeWidth={1.5} />} label={t("Si ça ne marche pas", "If it does not work")}>
                 <ul className={styles.sentences}>
                   {(sheet.troubleshoot ?? []).map((line) => <li key={line.fr} className={styles.reading}>{say(lang, line)}</li>)}
                 </ul>
-              </Disclosure></div>}
+              </Fold></div>}
             </Chapter>
 
             {/* 5. Using it well, once plugged in: what works, what to watch. */}
@@ -231,22 +231,6 @@ function askCards(sheet: McpSheet): { words: Pair; kind?: "read" | "write"; chec
   if (!first) return (sheet.examples ?? []).slice(0, 3).map((words) => ({ words }));
   const write = first.write ? [{ words: first.write.ask, kind: "write" as const, check: first.write.check }] : [];
   return [...first.read.slice(0, 3 - write.length).map((words) => ({ words, kind: "read" as const })), ...write];
-}
-
-/** A folded block opened by a text link (« Si ça ne marche pas »). */
-function Disclosure({ label, children }: { label: string; children: ReactNode }) {
-  const [open, setOpen] = useState(false);
-  const panel = useId();
-  return (
-    <div className={styles.disclosure}>
-      <div className={styles.toggle}>
-        <TextButton aria-expanded={open} aria-controls={panel} onClick={() => setOpen((v) => !v)}>
-          {label}<span className={styles.chevron} data-open={open || undefined} aria-hidden="true"><ChevronDown /></span>
-        </TextButton>
-      </div>
-      <div id={panel}><Collapse open={open}><div className={styles.disclosed}>{children}</div></Collapse></div>
-    </div>
-  );
 }
 
 /** The sources on one line of short links, « Signaler une erreur » last on the same line; the date is said once, in the head. */
@@ -345,7 +329,7 @@ function CopyMenu({ sheet, lang, toolName, pageUrl }: { sheet: McpSheet; lang: L
   ));
   return (
     <div className={styles.menuRoot} ref={root}>
-      <Button variant="secondary" icon={<Copy />} aria-expanded={open} aria-controls={menu} onClick={() => setOpen((v) => !v)}>
+      <Button variant="secondary" icon={<Copy />} aria-haspopup="menu" aria-expanded={open} aria-controls={menu} onClick={() => setOpen((v) => !v)}>
         {t("Copier les instructions", "Copy the instructions")}<span className={styles.chevron} data-open={open || undefined} aria-hidden="true"><ChevronDown /></span>
       </Button>
       {open && !sheetMode && <ul id={menu} className={styles.menu} data-menu="">{items}</ul>}
