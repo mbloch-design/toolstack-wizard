@@ -471,7 +471,6 @@
   color: var(--tt-ink);
   font: var(--tt-note-font);
   letter-spacing: var(--tt-note-tracking);
-  opacity: var(--tt-quiet);
 }
 
 .srOnly {

@@ -8,6 +8,20 @@ Ce qui reste à faire, par chantier. Les livraisons passées sont dans [`CHANGEL
 >
 > Nettoyée le 19/11/2026 : sprints et phases livrés, bilans du 9 et du 13 octobre, briefs et comptes rendus de S1 et S1 bis, analyse produit de la section agents et schémas de données (désormais imposés par `scripts/lib/agent-access.mjs`) retirés ; Git en garde l'historique.
 
+<a id="regles-de-travail"></a>
+
+## Règles de travail (qualité)
+
+Elles valent pour tous les chantiers (décidées avec Michael le 02/12/2026 : le but est qu'une erreur soit arrêtée avant d'arriver jusqu'à lui).
+
+1. **Une fiche de conception validée par Michael avant tout code** : ce qu'on change, pour qui, le motif d'interface retenu, ce qu'on ne fait pas.
+2. **La page [Conventions](../src/ds/Conventions/Conventions.mdx)** dans Storybook : un motif qui existe ailleurs s'utilise comme là-bas ; un motif nouveau exige une entrée datée dans [`DESIGN_DECISIONS.md`](DESIGN_DECISIONS.md).
+3. **`npm run audit:rubrique`**, bloquant en CI : textes (phrases, jargon, vouvoiement, pièges sans parade), structure des titres, axe, captures de référence des 7 pages de la rubrique agents.
+4. **Une relecture à l'aveugle par un agent neuf** : il reçoit la page sans le contexte du chantier et dit ce qu'il ne comprend pas.
+5. **Un test par tâche** écrit comme une personne : « un freelance novice installe le skill Word en 2 minutes ».
+6. **Un test avec 2 ou 3 freelances** avant la mise en ligne.
+7. **Le texte relu dans `research/`** avant son intégration au code.
+
 <a id="suivi-technique-actif"></a>
 
 ## Suivi technique actif

@@ -38,6 +38,14 @@ jobs:
         env:
           CI: "true"
 
+      - name: Build the site for the agents section's references
+        run: npm run build
+
+      - name: Capture the agents section's references
+        run: npx playwright test -c playwright.rubrique.config.ts -g "capture" --update-snapshots
+        env:
+          RUBRIQUE_CAPTURES: "1"
+
       - name: Commit references
         env:
           NOTE: ${{ inputs.note }}
@@ -45,6 +53,6 @@ jobs:
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add visual/__screenshots__
+          git add visual/__screenshots__ visual/rubrique/__screenshots__
           git commit -m "test(ds): visual baselines, $NOTE" || echo "Rien à changer"
           git push

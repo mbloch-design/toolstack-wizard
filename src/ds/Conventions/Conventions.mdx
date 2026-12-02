@@ -1,0 +1,113 @@
+import { Meta, Canvas } from "@storybook/addon-docs/blocks";
+import * as PromptStories from "../Prompt/Prompt.stories";
+import * as FoldStories from "../Fold/Fold.stories";
+import * as TabsStories from "../Tabs/Tabs.stories";
+import * as ButtonStories from "../Button/Button.stories";
+import * as CopyTextStories from "../CopyText/CopyText.stories";
+import * as SearchStories from "../ToolSearch/ToolSearch.stories";
+import * as ShellStories from "../Shell/Shell.stories";
+import * as GuideStories from "../SkillGuides/SkillGuides.stories";
+import * as SheetStories from "../AgentSheet/AgentSheet.stories";
+
+<Meta title="Conventions" tags={["a-valider"]} />
+
+# Conventions d'interface
+
+> **La règle.** Un motif d'interface qui existe déjà ailleurs s'utilise comme là-bas. Un motif nouveau exige une entrée datée dans `docs/DESIGN_DECISIONS.md` avant le premier code, avec le standard qu'il écarte et pourquoi. Sans entrée, on prend le motif listé ici.
+
+Pourquoi cette page : le 02/12/2026, le lien « Copier la demande » posé sous une bulle a montré qu'on réinventait des motifs. Chaque ligne ci-dessous nomme le standard retenu, sa référence, le composant du système qui le porte, et une story vivante. Le contrôle automatique (`npm run audit:rubrique`) vérifie ce qu'une machine peut vérifier ; cette page dit le reste.
+
+## Copier dans un bloc
+
+- **Standard** : un bouton icône dans le bloc, en haut à droite. Toujours visible sur mobile, au survol ou au focus avec un pointeur. Infobulle « Copier », puis « Copié ✓ » pendant 2 s. `aria-label` qui nomme ce qu'on copie.
+- **Référence** : blocs de code de GitHub, de ChatGPT, de la documentation Stripe.
+- **Composant** : `CopyHost` et `ClipboardButton` (`Button`), utilisés par `Prompt` et `CopyBlock`.
+- **Jamais** : un lien « Copier… » sous le bloc.
+
+<Canvas of={PromptStories.Copier} />
+
+Un nom technique qui se copie d'un clic (identifiant, adresse) : `CopyText`.
+
+<Canvas of={CopyTextStories.Copier} />
+
+## Repli (accordéon)
+
+- **Standard** : toute la ligne est le bouton ; chevron aligné à droite qui tourne à l'ouverture ; `aria-expanded` et `aria-controls`.
+- **Référence** : motif Disclosure de WAI-ARIA APG ; plis de la documentation GitHub.
+- **Composant** : `Fold`.
+
+<Canvas of={FoldStories.Closed} />
+
+## Onglets
+
+- **Standard** : la rangée suit le motif ARIA tabs (flèches gauche et droite, Home, End, tabindex itinérant). Un onglet change le panneau, jamais la position de la page.
+- **Référence** : WAI-ARIA APG, Tabs.
+- **Composant** : `Tabs`.
+
+<Canvas of={TabsStories.Assistants} />
+
+## Liens externes
+
+- **Standard** : flèche ↗ après le texte, `target="_blank"` avec `rel="noopener noreferrer"`, nom de domaine en infobulle. Un lien interne n'a pas d'icône.
+- **Référence** : documentation de GitHub et de Stripe.
+- **Composant** : `OutboundLink` (`Button`). Les sources de fiche suivent le même motif.
+
+<Canvas of={SheetStories.Notion} />
+
+## Bouton principal unique
+
+- **Standard** : un seul bouton principal par section ou par vue ; les autres actions en secondaire ou en tertiaire.
+- **Référence** : hiérarchie des boutons de Stripe Dashboard et de GitHub.
+- **Composant** : `Button` (`variant`).
+
+<Canvas of={ButtonStories.Matrix} />
+
+## Filtres
+
+- **Standard** : des puces sélectionnables avec un état actif visible ; un compteur de résultats ; « Effacer » seulement quand un filtre est actif ; un état vide qui propose une action ; les filtres reflétés dans l'URL.
+- **Référence** : filtres des listes de GitHub Issues et du Stripe Dashboard.
+- **Composants** : `Fold group` pour les groupes, puces `chip`, `SkillsListView`.
+
+<Canvas of={GuideStories.List} />
+
+## Fil d'Ariane
+
+- **Standard** : présent sur toute page de niveau 2 et plus ; le dernier élément est le titre de la page, sans lien.
+- **Référence** : WAI-ARIA APG, Breadcrumb.
+- **Composant** : `Shell` (barre du haut).
+
+<Canvas of={ShellStories.PhoneDeep} />
+
+## Carte cliquable
+
+- **Standard** : toute la carte est cliquable, par un seul lien étiré sur la carte (le nom). Pas de lien « Voir… » redondant dans la carte. Une action secondaire garde son propre clic, au-dessus.
+- **Référence** : cartes de Stripe Docs, Material « card action area ».
+- **Composant** : `AgentCards`.
+
+<Canvas of={GuideStories.CardsRefined} />
+
+## Infobulle
+
+- **Standard** : pour les icônes sans texte uniquement. Jamais pour répéter un texte déjà visible. Le contrôle garde son propre nom accessible.
+- **Référence** : WAI-ARIA APG, Tooltip.
+- **Composant** : `Tooltip`, et `IconButton` (son `title`).
+
+## Recherche
+
+- **Standard** : loupe à gauche ; croix d'effacement quand le champ est rempli, qui rend le focus au champ ; Entrée lance la recherche ; le placeholder donne un exemple, il ne remplace pas le libellé.
+- **Référence** : champs de recherche de GitHub et de la documentation Stripe.
+- **Composants** : `SearchField` (`ToolSearch`), champs `hubSearch` des guides.
+
+<Canvas of={SearchStories.Open} />
+
+## Étapes numérotées
+
+- **Standard** : une liste ordonnée `<ol>` ; les numéros sont alignés sur la première ligne de texte de l'étape.
+- **Référence** : tutoriels de Stripe Docs.
+- **Composant** : étapes de `PlugChapter` (`AgentSheet`).
+
+## Liens d'ancre
+
+- **Standard** : défilement doux, sauf si la personne demande moins de mouvement ; la cible s'arrête sous l'en-tête collant (`scroll-margin-top`).
+- **Référence** : ancres de la documentation GitHub.
+- **Composant** : `.sheet [id]` (`AgentSheet`) et `html { scroll-behavior }`.

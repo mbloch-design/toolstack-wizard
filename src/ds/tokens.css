@@ -122,7 +122,7 @@
   --tt-figure-font: var(--tt-w-figure) 2.625rem/1 var(--tt-display);   --tt-figure-tracking: -.028em;
   --tt-amount-font: var(--tt-w-amount) 1.0625rem/1 var(--tt-display); --tt-amount-tracking: -.012em;
   --tt-unit-font: var(--tt-w-note) .875rem/1 var(--tt-read);  --tt-unit-tracking: -.004em;
-  --tt-gain-ink: color-mix(in oklch, var(--tt-live) 72%, var(--tt-ink));
+  --tt-gain-ink: color-mix(in oklch, var(--tt-live) 62%, var(--tt-ink)); /* AA on its own light tint (axe, 02/12/2026: 4.01 at 72 %) */
   --tt-review-ink: color-mix(in oklch, var(--tt-area-amber) 40%, var(--tt-ink));
   --tt-risk-ink: color-mix(in oklch, var(--tt-risk) 82%, var(--tt-ink));
   /* Surfaces */

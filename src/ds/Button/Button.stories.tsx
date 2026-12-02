@@ -79,7 +79,8 @@ export const Atoms: Story = {
     await expect(file.querySelector("svg")).not.toBeNull();
     await expect(getComputedStyle(file.querySelector("[class*=fileLabel]")!).fontSize).toBe("14px");
     await expect(getComputedStyle(file.querySelector("[class*=fileMeta]")!).fontSize).toBe("14px");
-    await expect(Number(getComputedStyle(file.querySelector("[class*=fileMeta]")!).opacity)).toBeLessThan(1);
+    // In full ink, never grey (axe, 02/12/2026: the quiet grey was 4.2:1 on the tile).
+    await expect(Number(getComputedStyle(file.querySelector("[class*=fileMeta]")!).opacity)).toBe(1);
     await expect(file.textContent).toContain("168\u00a0Ko");
     // The outbound link: a 12 arrow and a title that names where it goes.
     const out = canvas.getByRole("link", { name: /anthropics\/skills/ });

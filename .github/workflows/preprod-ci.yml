@@ -79,6 +79,9 @@ jobs:
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
 
+      - name: Agents section audit (editorial text, structure, axe)
+        run: npm run audit:rubrique
+
       - name: Account generated routing (public flags off)
         run: npx playwright test --config playwright.accounts-generated.config.ts
 
@@ -210,3 +213,24 @@ jobs:
           path: visual/test-results/
           retention-days: 7
           if-no-files-found: ignore
+
+  rubrique-visual:
+    name: Agents section references
+    runs-on: ubuntu-24.04
+    # Playwright's own image: the references are always rendered by the same Linux, fonts and Chromium.
+    container: mcr.microsoft.com/playwright:v1.58.2-noble
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Build
+        run: npm run build
+      - name: Captures of the 7 pages at 390, 900 and 1280 (FR and EN)
+        run: npx playwright test -c playwright.rubrique.config.ts -g "capture"
+        env:
+          RUBRIQUE_CAPTURES: "1"
