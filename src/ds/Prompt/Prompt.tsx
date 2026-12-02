@@ -1,5 +1,5 @@
 import { type ReactNode } from "react";
-import { ClipboardButton } from "../Button/Button";
+import { CopyHost } from "../Button/Button";
 import { typo } from "@/lib/agents";
 import styles from "./Prompt.module.css";
 
@@ -9,7 +9,7 @@ type Lang = "fr" | "en";
  * A request to the assistant that ToolTrim proposes (17/11/2026: « je veux bien un bouton pour le copier-coller »;
  * 18/11, step 8c: « plus de structure et de contraste »). It reads as the message you will send: in a bubble on a wash
  * of ink, the chosen assistant's mark at its left, the words in full ink, no guillemets (the bubble says it is a
- * message). Under it an optional note (« À vérifier »), then « Copier la demande », the system's secondary button, at
+ * message). The copy icon sits in its top right corner (GitHub, ChatGPT: the convention), under it an optional note (« À vérifier »).
  * the foot: in a row of cards whose content stretches, the buttons line up. « Copié » is said to screen readers.
  */
 export default function Prompt({ text, lang, size = "reading", mark, note, copyable = true, quiet = false }: {
@@ -28,15 +28,19 @@ export default function Prompt({ text, lang, size = "reading", mark, note, copya
   quiet?: boolean;
 }) {
   const fr = lang !== "en";
+  const bubble = (
+    <div className={styles.message} data-copyable={copyable || undefined}>
+      {mark && <span className={styles.mark} aria-hidden="true">{mark}</span>}
+      {/* French typography on what is shown (no line starts with a closing guillemet or a colon); the copy keeps the raw words for the assistant. */}
+      <p className={styles.words} data-size={size}>{lang === "en" ? text : typo(text)}</p>
+    </div>
+  );
   return (
     <div className={styles.prompt} data-prompt="" data-quiet={quiet || undefined}>
-      <div className={styles.message}>
-        {mark && <span className={styles.mark} aria-hidden="true">{mark}</span>}
-        {/* French typography on what is shown (no line starts with a closing guillemet or a colon); the copy keeps the raw words for the assistant. */}
-        <p className={styles.words} data-size={size}>{lang === "en" ? text : typo(text)}</p>
-      </div>
+      {copyable
+        ? <CopyHost value={text} label={fr ? "Copier la demande" : "Copy the request"} done={fr ? "Copié" : "Copied"} tip={fr ? "Copier" : "Copy"}>{bubble}</CopyHost>
+        : bubble}
       {note}
-      {copyable && <div className={styles.action} data-foot=""><ClipboardButton variant={quiet ? "quiet" : "secondary"} value={text} label={fr ? "Copier la demande" : "Copy the request"} done={fr ? "Copié" : "Copied"} /></div>}
     </div>
   );
 }

@@ -110,8 +110,8 @@
       "en": "Can't see some pages? Your Notion account has no access to them: neither does the assistant."
     },
     {
-      "fr": "Pas de bouton « Connecter » ? En entreprise, l'administrateur doit d'abord autoriser les connecteurs.",
-      "en": "No “Connect” button? In a company, the admin must first allow connectors."
+      "fr": "Tu ne peux pas lancer la connexion ? En entreprise, l'administrateur doit d'abord autoriser les connecteurs.",
+      "en": "Can't start the connection? In a company, the admin must first allow connectors."
     }
   ],
   "verified_on": "2026-11-16",

@@ -552,10 +552,6 @@
 }
 
 
-.copyAction {
-  display: flex;
-}
-
 /* Code keeps its lines whole (an address never breaks as « …/mc p »): it scrolls sideways inside its own box. */
 .pre {
   composes: note from "../atoms.module.css";
@@ -3090,4 +3086,14 @@
 /* The bubble already leaves 48 (its 24 and the chapter's 24): the two columns under it add nothing. */
 .verdictBlock[data-ludic] + .forGrid {
   margin-top: 0;
+}
+
+/* A block to copy keeps room on its right for the copy icon. */
+.pre[data-copyable] {
+  padding-inline-end: calc(var(--tt-space-4) + 32px);
+}
+
+/* An in-page link lands below the sticky header, not under it. */
+.sheet [id] {
+  scroll-margin-top: calc(var(--navbar-h, 68px) + var(--tt-space-4));
 }

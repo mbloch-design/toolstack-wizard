@@ -490,3 +490,29 @@
   margin-left: var(--tt-space-1);
   vertical-align: baseline;
 }
+
+/* A block with its copy icon in the top right corner: always shown on touch, on hover or focus with a pointer. */
+.copyHost {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.copyCorner {
+  position: absolute;
+  inset-block-start: var(--tt-space-2);
+  inset-inline-end: var(--tt-space-2);
+  transition: opacity var(--tt-duration-fast, 150ms) ease;
+}
+
+@media (hover: hover) {
+  .copyCorner {
+    opacity: 0;
+  }
+
+  .copyHost:hover .copyCorner,
+  .copyHost:focus-within .copyCorner {
+    opacity: 1;
+  }
+}

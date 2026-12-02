@@ -185,7 +185,7 @@ export function plugCard(sheet: McpSheet, client: ClientId, toolName: string, la
     steps.push({ text: t(`Ouvre le lien dans VS Code et confirme l'installation de ${toolName}.`, `Open the link in VS Code and confirm installing ${toolName}.`), action: { kind: "open", href: vsCodeInstallLink(sheet)!, label: t("Ouvrir dans VS Code", "Open in VS Code") } });
   } else if (way && (way.how === "connector" || way.how === "plugin")) {
     steps.push({ text: way.how === "connector"
-      ? t(`Dans ${who}, ouvre la fiche ${toolName} des connecteurs et clique sur « Connecter ».`, `In ${who}, open the ${toolName} page in the connectors and click “Connect”.`)
+      ? t(`Dans ${who}, ouvre la fiche ${toolName} des connecteurs et lance la connexion.`, `In ${who}, open the ${toolName} page in the connectors and start the connection.`)
       : t(`Dans ${who}, ajoute l'application ${toolName} depuis la liste des applications.`, `In ${who}, add the ${toolName} app from the list of apps.`) });
   } else {
     const address = sheet.install.filter(isCopyRow).find((r) => r.client === "any" && r.type === "url");

@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from "react";
-import { ArrowUpRight, BadgeCheck, BarChart3, ShieldCheck, Check, ClipboardCheck, Code2, Copy, FileText, Globe, Megaphone, MessageSquare, Palette, PenLine, Database, Plug, Receipt, Search, UserRound, Workflow, HelpCircle, GitCompare, Rocket, Briefcase } from "@/lib/icons";
+import { ArrowUpRight, BadgeCheck, BarChart3, ShieldCheck, Check, ClipboardCheck, Code2, Copy, FileText, Globe, Megaphone, MessageSquare, Palette, PenLine, Database, Plug, Receipt, Search, UserRound, X, Workflow, HelpCircle, GitCompare, Rocket, Briefcase } from "@/lib/icons";
 import { SAFETY_WORDS, say, skillTitle, typo, type Lang, type Pair, type SafetyLevel, type SkillSheet } from "@/lib/agents";
 import { SafetyBadge, ClientMark, CopyBlock, Sources, SkillBrief, SkillCues, SkillPlug, pageTitles, skillCues } from "../AgentSheet/AgentSheet";
 import { CLIENTS, clientLabel, type ClientId } from "@/lib/agentClients";
@@ -344,6 +344,7 @@ export function SkillsHubView({ lang, categories, link, onSearch, command, share
             <form className={styles.hubSearch} role="search" onSubmit={(event) => { event.preventDefault(); onSearch(query.trim()); }}>
               <Search aria-hidden="true" />
               <input className={styles.hubSearchField} type="search" value={query} onChange={(event) => setQuery(event.target.value)} aria-label={t("Chercher un skill", "Search for a skill")} placeholder={t("Devis, facture…", "Quote, invoice…")} />
+              <SearchClear value={query} onClear={() => setQuery("")} label={t("Effacer la recherche", "Clear the search")} />
               <button type="submit" className={styles.hubSearchGo}>{t("Chercher", "Search")}</button>
             </form>
             <div className={styles.hubTry}>
@@ -460,6 +461,7 @@ export function McpHubView({ lang, link, shelves, query, onQuery, onSearch, trie
             <form className={styles.hubSearch} role="search" onSubmit={(event) => { event.preventDefault(); onSearch(); }}>
               <Search aria-hidden="true" />
               <input className={styles.hubSearchField} type="search" value={query} onChange={(event) => onQuery(event.target.value)} aria-label={t("Chercher un serveur", "Search for a server")} placeholder={t("Notion, Stripe, Canva…", "Notion, Stripe, Canva…")} />
+              <SearchClear value={query} onClear={() => onQuery("")} label={t("Effacer la recherche", "Clear the search")} />
               <button type="submit" className={styles.hubSearchGo}>{t("Chercher", "Search")}</button>
             </form>
             <div className={styles.hubTry}>
@@ -625,6 +627,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
                 <div className={styles.hubSearch} data-compact="" role="search">
                   <Search aria-hidden="true" />
                   <input className={styles.hubSearchField} type="search" value={params.get("q") ?? ""} onChange={(event) => setParam("q", event.target.value)} aria-label={t("Chercher un skill", "Search for a skill")} placeholder={t("Devis, facture, compte rendu…", "Quote, invoice, report…")} />
+                  <SearchClear value={params.get("q") ?? ""} onClear={() => setParam("q", "")} label={t("Effacer la recherche", "Clear the search")} />
                 </div>
                 <Fold group label={t("Trier par", "Sort by")}>
                   <div className={styles.filterChips}>{radio("sort", "recent", t("Plus récents", "Most recent"), sort)}{radio("sort", "recommended", t("Recommandés par ToolTrim", "Recommended by ToolTrim"), sort)}</div>
@@ -667,6 +670,12 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
       </Chapters>
     </div>
   );
+}
+
+/** The clear cross of a search field (the convention): only when the field holds something, it empties it and gives the focus back. */
+function SearchClear({ value, onClear, label }: { value: string; onClear: () => void; label: string }) {
+  if (!value) return null;
+  return <IconButton tone="quiet" size={32} label={label} title={label} icon={<X size={16} strokeWidth={1.5} />} onClick={(event) => { const field = event.currentTarget.closest("[role=search]")?.querySelector("input"); onClear(); field?.focus(); }} />;
 }
 
 /** A skill's mark in a list: its pictogram on a round of the palette, never letters. */

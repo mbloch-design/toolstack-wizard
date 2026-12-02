@@ -98,13 +98,13 @@ export const Notion: Story = {
     await expect(canvas.queryByText(fr ? /^Et aussi\s:/ : /^And also:/)).toBeNull();
     await expect(canvas.getByRole("button", { name: fr ? /^Voir les 20 autres actions/ : /^Show the 20 other actions/ }).closest("table")).not.toBeNull();
     // The plan detail lives in the « Si ça ne marche pas » fold, said once.
-    await expect(canvas.getByText(fr ? /Pas de bouton « Connecter »/ : /No “Connect” button/)).toBeInTheDocument();
+    await expect(canvas.getByText(fr ? /Tu ne peux pas lancer la connexion/ : /Can't start the connection/)).toBeInTheDocument();
     // Each situation says what it gains (19/11), in place of the first requests and their check.
     // A situation (19/11, after Apple's cards): a light grey box, the situation as eyebrow, the headline (h3), the
     // request at the foot and a round copy button that has a name.
     for (const card of canvasElement.querySelectorAll<HTMLElement>("[data-situation]")) {
       await expect(card.querySelector("h3")).not.toBeNull();
-      await expect(card.querySelector("button")!.textContent).toContain(fr ? "Copier la demande" : "Copy the request");
+      await expect(card.querySelector("button")!.getAttribute("aria-label")).toContain(fr ? "Copier la demande" : "Copy the request");
       await expect(getComputedStyle(card).boxShadow).toBe("none");
       // Its pencil scene (19/11, « parfait, go sur ça »), in place of the icon round: a band of 96 on the text's left
       // edge, 24 above the eyebrow, hidden from assistive technology, no text in it.

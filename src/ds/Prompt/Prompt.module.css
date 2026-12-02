@@ -41,12 +41,6 @@
   letter-spacing: var(--tt-title-m-tracking);
 }
 
-/* At the foot: in a row of cards that stretch, the buttons line up. */
-.action {
-  display: flex;
-  margin-top: auto;
-}
-
 .srOnly {
   position: absolute;
   width: 1px;
@@ -60,4 +54,9 @@
 .words[data-size="note"] {
   font: var(--tt-note-font);
   letter-spacing: var(--tt-note-tracking);
+}
+
+/* The copy icon sits in the bubble's top right corner: the words keep their room. */
+.message[data-copyable] {
+  padding-inline-end: calc(var(--tt-space-4) + 32px);
 }

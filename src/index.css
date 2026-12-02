@@ -20341,3 +20341,8 @@ body { font-family: var(--tt-read); font-optical-sizing: auto; letter-spacing: 0
   display: inline-flex;
   align-items: center;
 }
+
+/* Anchors scroll softly (the convention), unless the reader asked for less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}

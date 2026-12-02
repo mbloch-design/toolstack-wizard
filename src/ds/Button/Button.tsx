@@ -126,7 +126,7 @@ export function FileButton({ href, label, meta, variant = "secondary" }: { href:
  * The copy action (R4, 26/11/2026): the copy pictogram, the label, then « Copié » with a check for two seconds, said to screen readers
  * (aria-live). `value` may be fetched at the click (a file). `iconOnly`: the grey round button of a field, its label as its name.
  */
-export function ClipboardButton({ value, label, done, iconOnly = false, variant = "secondary" }: { value: string | (() => Promise<string>); label: string; done: string; iconOnly?: boolean; variant?: "primary" | "secondary" | "raised" | "quiet" }) {
+export function ClipboardButton({ value, label, done, iconOnly = false, variant = "secondary", tip }: { value: string | (() => Promise<string>); label: string; done: string; iconOnly?: boolean; /** The tooltip of the icon (« Copier »): short, the aria-label keeps the full name. */ tip?: string; variant?: "primary" | "secondary" | "raised" | "quiet" }) {
   const [copied, setCopied] = useState(false);
   const copy = () => {
     void Promise.resolve(typeof value === "function" ? value() : value).then((text) => navigator.clipboard?.writeText(text)).then(() => { setCopied(true); window.setTimeout(() => setCopied(false), 2000); }).catch(() => undefined);
@@ -135,10 +135,24 @@ export function ClipboardButton({ value, label, done, iconOnly = false, variant 
   return (
     <>
       {iconOnly
-        ? <IconButton tone="grey" size={32} label={copied ? done : label} icon={icon} onClick={copy} />
+        ? <IconButton tone="grey" size={32} label={copied ? done : label} title={copied ? `${done} ✓` : (tip ?? label)} icon={icon} onClick={copy} />
         : <Button variant={variant} icon={icon} onClick={copy}>{copied ? done : label}</Button>}
       <span className={styles.srOnly} aria-live="polite">{copied ? done : ""}</span>
     </>
+  );
+}
+
+/**
+ * The convention of a block to copy (GitHub, ChatGPT, Stripe docs; R4, lot 13): the copy icon sits inside the block, at its
+ * top right. On a phone it is always there; with a pointer it appears when the block is hovered or has the focus. Its tooltip
+ * says « Copier », then « Copié ✓ » for 2 s; its aria-label names what it copies. The block keeps room for it on its right.
+ */
+export function CopyHost({ children, value, label, done, tip }: { children: ReactNode; value: string | (() => Promise<string>); label: string; done: string; tip: string }) {
+  return (
+    <div className={styles.copyHost}>
+      {children}
+      <span className={styles.copyCorner}><ClipboardButton iconOnly value={value} label={label} done={done} tip={tip} /></span>
+    </div>
   );
 }
 

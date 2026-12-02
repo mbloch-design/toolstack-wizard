@@ -9,7 +9,7 @@ import {
 } from "@/lib/agents";
 import { CLIENTS, CLIENT_MARKS, clientLabel, clientsOf, cursorInstallLink, plugCard, vsCodeInstallLink, type ClientId, type CopyAction } from "@/lib/agentClients";
 import { hookSentence, sheetMarkdown, sourceLinks } from "@/lib/agentSheet";
-import Button, { ClipboardButton, FileButton, IconButton, LinkArrow, OutboundLink, TextButton, buttonAttrs, linkClass } from "../Button/Button";
+import Button, { ClipboardButton, CopyHost, FileButton, IconButton, LinkArrow, OutboundLink, TextButton, buttonAttrs, linkClass } from "../Button/Button";
 import Prompt from "../Prompt/Prompt";
 import Table from "../Table/Table";
 import Tabs from "../Tabs/Tabs";
@@ -503,8 +503,9 @@ export function CopyBlock({ value, type, label, lang }: { value: string; type: I
   const done = lang === "en" ? "Copied" : "Copié";
   return (
     <div className={styles.copyBlock}>
-      <pre className={styles.pre} data-type={type} {...(type === "config" ? {} : { tabIndex: 0, "aria-label": label })}>{shown}</pre>
-      <div className={styles.copyAction}><ClipboardButton value={value} label={label} done={done} /></div>
+      <CopyHost value={value} label={label} done={done} tip={lang === "en" ? "Copy" : "Copier"}>
+        <pre className={styles.pre} data-type={type} data-copyable="" {...(type === "config" ? {} : { tabIndex: 0, "aria-label": label })}>{shown}</pre>
+      </CopyHost>
     </div>
   );
 }
@@ -723,7 +724,7 @@ function SkillInstallSection({ skill, lang }: { skill: SkillSheet; lang: Lang })
           <div className={styles.field}>
             <span className={styles.fieldSign} data-mono aria-hidden="true">$</span>
             <code className={styles.fieldCode} tabIndex={0} aria-label={t("Commande", "Command")}>{mode.command}</code>
-            <ClipboardButton iconOnly value={mode.command} label={t("Copier la commande", "Copy the command")} done={done} />
+            <ClipboardButton iconOnly value={mode.command} label={t("Copier la commande", "Copy the command")} done={done} tip={t("Copier", "Copy")} />
           </div>
           <p className={styles.meta}>{say(lang, mode.where)}</p>
           <p className={styles.scopeLinks}>
@@ -976,7 +977,7 @@ function SkillAdviceSheet({ skill, advice, lang, logo, reportHref, related, serv
               <p className={styles.adviceTitle}>{t("D'où il vient", "Where it comes from")}</p>
               <p className={styles.text}>{t(`Publié par ${skill.publisher}, éditeur officiel, vérifié le ${shortDate(skill.verified_on, lang)}.`, `Published by ${skill.publisher}, the official vendor, checked on ${shortDate(skill.verified_on, lang)}.`)}</p>
               {skill.vitality && <p className={styles.text}>{t(`${skill.vitality.stars.toLocaleString("fr-FR")} étoiles sur GitHub, dernière mise à jour le ${shortDate(skill.vitality.last_update, lang)}.`, `${skill.vitality.stars.toLocaleString("en-US")} stars on GitHub, last updated on ${shortDate(skill.vitality.last_update, lang)}.`)}</p>}
-              <a className={styles.cardSource} href={advice.origin.url} target="_blank" rel="noopener noreferrer">{advice.origin.label}<ArrowUpRight aria-hidden="true" /></a>
+              <a className={styles.cardSource} href={advice.origin.url} target="_blank" rel="noopener noreferrer" title={siteOf(advice.origin.url)}>{advice.origin.label}<ArrowUpRight aria-hidden="true" /></a>
             </li>
             <li className={styles.adviceCard}>
               <span className={styles.adviceIcon} data-palette="mint" aria-hidden="true"><Code2 /></span>
