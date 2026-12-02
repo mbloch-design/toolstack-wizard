@@ -129,6 +129,14 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
                     <p className={`${styles.reading} ${styles.verdictQuote}`} data-verdict=""><span className={styles.verdictText}>{raise(say(lang, advice.verdict))}</span></p>
                   </div>
                 </div>
+                {sheet.permissions && advice.tips.length > 0 && (
+                  <div className={styles.tipsBlock}>
+                    <h3 className={styles.adviceHead}>{t(`Mes ${advice.tips.length} astuces`, `My ${advice.tips.length} tips`)}</h3>
+                    <ul className={styles.tipList}>
+                      {advice.tips.map((tip) => <li key={tip.fr} className={styles.tipItem}><Check className={styles.tipTick} size={16} strokeWidth={1.5} aria-hidden="true" /><span>{raise(say(lang, tip))}</span></li>)}
+                    </ul>
+                  </div>
+                )}
                 {sheet.for && sheet.not_for && (
                   <div className={styles.forGrid}>
                     <section className={styles.forCard} data-kind="yes"><h3 className={styles.forTitle}><Check size={16} strokeWidth={1.5} aria-hidden="true" />{t("Pour toi si", "For you if")}</h3><p className={styles.reading}>{raise(say(lang, sheet.for))}</p></section>
@@ -168,15 +176,16 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
             {/* 2. Plug it in, right after the head: one level of tabs, then the copy for the assistant. */}
             <Chapter id={plugId} chapter="plug" width="wide" title={t(`Brancher ${toolName}`, `Plug in ${toolName}`)} action={<CopyMenu sheet={sheet} lang={lang} toolName={toolName} pageUrl={pageUrl} />}>
               <PlugChapter sheet={sheet} lang={lang} toolName={toolName} />
-              {sheet.troubleshoot && <div className={styles.plugFoot}><Fold group icon={<HelpCircle size={16} strokeWidth={1.5} />} label={t("Si ça ne marche pas", "If it does not work")}>
+              {(sheet.troubleshoot || (sheet.permissions && advice?.pitfalls.length)) && <div className={styles.plugFoot}><Fold group icon={<HelpCircle size={16} strokeWidth={1.5} />} label={t("Si ça ne marche pas", "If it does not work")}>
                 <ul className={styles.sentences}>
+                  {(sheet.permissions ? advice?.pitfalls ?? [] : []).map((item) => <li key={item.fr} className={styles.reading}><span className={styles.strong}>{say(lang, item.title)}</span> {say(lang, item)}{item.workaround && <> {t("La parade : ", "The workaround: ")}{lower(say(lang, item.workaround))}</>}</li>)}
                   {(sheet.troubleshoot ?? []).map((line) => <li key={line.fr} className={styles.reading}>{say(lang, line)}</li>)}
                 </ul>
               </Fold></div>}
             </Chapter>
 
             {/* 5. Using it well, once plugged in: what works, what to watch. */}
-            {advice && (
+            {advice && !sheet.permissions && (
               <Chapter chapter="tips" width="wide" title={t("Bien t'en servir", "Using it well")}>
                 <AdviceText advice={advice} lang={lang} />
               </Chapter>
@@ -190,8 +199,11 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
 
             {/* 6. Source: the references. */}
             <Chapter chapter="annex" tone="notes" width="wide">
-              <Sources title={t("Source", "Source")} lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${sheet.publisher}`, `At ${sheet.publisher}`), links: pageTitles(sheet.sources, lang) }]} />
-              {related}
+              <Sources title={t("Source", "Source")} lang={lang} reportHref={reportHref} extra={related} groups={[
+                { title: t(`Chez ${sheet.publisher}`, `At ${sheet.publisher}`), links: pageTitles(sheet.sources, lang) },
+                // The sources of the advice (tips and traps) now live here, not on cards of their own.
+                ...(sheet.permissions && advice ? [{ title: t("D'où viennent nos conseils", "Where our advice comes from"), links: [...advice.tips, ...advice.pitfalls].filter((item, i, all) => all.findIndex((other) => other.source === item.source) === i).map((item) => ({ label: say(lang, item.title), url: item.source, title: say(lang, item.title) })) }] : []),
+              ]} />
             </Chapter>
           </Chapters>
         </div>
@@ -247,7 +259,7 @@ export function pageTitles(sources: { label: string; url: string }[], lang: Lang
 
 const siteOf = (url: string) => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return ""; } };
 
-export function Sources({ lang, groups, reportHref, title, level = 2 }: { title?: string; /** 3 when the list is a part of a section (« Références » under « Source »). */ level?: 2 | 3; lang: Lang; groups: { title: string; links: { label: string; url: string; title?: string }[] }[]; reportHref: string }) {
+export function Sources({ lang, groups, reportHref, title, level = 2, extra }: { /** One more row at the end of the first list (a ToolTrim guide). */ extra?: ReactNode; title?: string; /** 3 when the list is a part of a section (« Références » under « Source »). */ level?: 2 | 3; lang: Lang; groups: { title: string; links: { label: string; url: string; title?: string }[] }[]; reportHref: string }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   return (
     <div className={styles.sources} data-chapter-part="sources">
@@ -266,6 +278,7 @@ export function Sources({ lang, groups, reportHref, title, level = 2 }: { title?
                   </a>
                 </li>
               ))}
+              {extra && group === groups[0] && <li className={styles.sourceExtra}>{extra}</li>}
             </ul>
           </section>
         ))}

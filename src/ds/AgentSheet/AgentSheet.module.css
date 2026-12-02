@@ -369,9 +369,21 @@
   align-items: center;
   justify-self: start;
   min-height: var(--tt-tap);
+  margin-top: var(--tt-space-6);
   color: var(--tt-ink);
+  text-decoration: none;
+}
+
+.report:hover {
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+.sourceExtra {
+  display: flex;
+  align-items: center;
+  min-height: var(--tt-tap);
+  padding-block: var(--tt-space-3);
 }
 
 .report svg {
@@ -1306,11 +1318,9 @@
   }
 }
 
-/* Related skills: under the two columns, 48 and a hairline above. */
+/* The full-width zone (other servers, other skills) opens after the two columns have closed: 96 of space, its own H2, no hairline. */
 .relatedBlock {
-  margin-top: var(--tt-space-12);
-  padding-top: var(--tt-space-12);
-  border-top: var(--tt-hairline-w) solid var(--tt-line);
+  margin-top: var(--tt-gap-chapter);
 }
 
 .stepBody {
@@ -2771,9 +2781,9 @@
 }
 
 .essMarks {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--tt-space-3);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--tt-space-2);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -3122,7 +3132,6 @@
 
 .permRow > * {
   padding: var(--tt-space-4) var(--tt-space-4) var(--tt-space-4) 0;
-  border-top: var(--tt-hairline-w) solid var(--tt-line);
   text-align: start;
   vertical-align: top;
 }
@@ -3152,7 +3161,7 @@
 }
 
 .permDetail td {
-  padding: 0 0 var(--tt-space-2);
+  padding: 0 0 var(--tt-space-4);
 }
 
 .actionList {
@@ -3222,7 +3231,6 @@
   .permRow > .permKind {
     display: flex;
     padding-top: var(--tt-space-4);
-    border-top: var(--tt-hairline-w) solid var(--tt-line);
   }
 
   .actionRow {
@@ -3231,4 +3239,39 @@
     align-items: flex-start;
     padding: var(--tt-space-2) 0;
   }
+}
+
+/* « Mes 3 astuces » in the avis: a tick list, one line of action each, no pastille. */
+.tipsBlock {
+  display: grid;
+  gap: var(--tt-space-3);
+  margin-top: var(--tt-space-6);
+}
+
+.tipList {
+  display: grid;
+  gap: var(--tt-space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tipItem {
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: flex-start;
+  max-width: 62ch;
+  color: var(--tt-ink);
+  font: var(--tt-text-font);
+  letter-spacing: var(--tt-text-tracking);
+}
+
+.tipTick {
+  flex: none;
+  margin-top: var(--tt-space-1);
+}
+
+/* The notes band's pull toward the footer must not slide under the full-width zone that follows the two columns. */
+.colSource [data-chapter][data-tone="notes"] {
+  margin-block-end: 0;
 }

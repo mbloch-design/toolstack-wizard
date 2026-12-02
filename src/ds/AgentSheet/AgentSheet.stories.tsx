@@ -67,24 +67,19 @@ export const Notion: Story = {
     await openActions(canvasElement);
     const fr = globals.lang !== "en";
     // Content contract (19/11): the verdict leads, the situations, a freelancer's advice, then « Brancher » before the technique.
-    await expect(chapters(canvasElement)).toEqual(["head", "fit", "ask", "plug", "tips", "control", "annex"]);
+    await expect(chapters(canvasElement)).toEqual(["head", "fit", "ask", "plug", "control", "annex"]);
     await assertHeadings(canvasElement);
     await expect(canvasElement.querySelector("[data-verdict]")).not.toBeNull();
     await expect(canvasElement.querySelectorAll("[data-chapter=ask] [data-situation]").length).toBeGreaterThanOrEqual(2);
-    const advice = canvasElement.querySelector<HTMLElement>("[data-chapter=tips]")!;
-    await expect(advice.querySelectorAll("[data-column=tips] li").length).toBeGreaterThanOrEqual(3);
-    // Every pitfall says its way around; the advice says where it comes from.
-    const pitfalls = advice.querySelectorAll("[data-column=pitfalls] li");
-    await expect(pitfalls.length).toBeGreaterThanOrEqual(2);
-    for (const pitfall of pitfalls) await expect(pitfall.textContent).toMatch(fr ? /La parade/ : /Workaround/);
-    // Every tip and pitfall says where it comes from, at its foot.
-    for (const card of advice.querySelectorAll("li")) await expect(card.querySelector("a[target=_blank]")).not.toBeNull();
-    // The sources are a section: a row per source, each name once (« Présentation 4 fois », 19/11).
+    // « Mes 3 astuces » in the avis (a tick list, no pastille); the traps live in « Si ça ne marche pas », each with its way out.
+    await expect(canvasElement.querySelectorAll("[class*=tipsBlock] li").length).toBe(3);
+    await expect(canvasElement.querySelector("[data-chapter=tips]")).toBeNull();
+    const trouble = [...canvasElement.querySelectorAll("[data-chapter=plug] li")].filter((li) => /La parade|Workaround/.test(li.textContent ?? ""));
+    await expect(trouble.length).toBeGreaterThanOrEqual(2);
+    // The advice says where it comes from in the Source section: a row per source, each name once.
     const names = [...canvasElement.querySelectorAll<HTMLElement>("[data-chapter=annex] li a[target=_blank] span:first-child")].map((name) => name.textContent);
     await expect(names.length).toBeGreaterThanOrEqual(3);
     await expect(new Set(names).size).toBe(names.length);
-    // Each point is a card: its icon, its title, its sentence.
-    for (const card of advice.querySelectorAll("li")) await expect(card.querySelector("svg")).not.toBeNull();
     await expect(canvas.getByRole("heading", { level: 1 })).toHaveTextContent(/^Notion/);
     // A fact has one place: the date, « official ». The plan is summed up in the hook and detailed once, on purpose.
     await expect(times(canvasElement, fr ? /16\s+nov\.\s+2026/ : /16\s+Nov\s+2026/)).toBe(1);
@@ -290,9 +285,9 @@ export const FicheComplete: Story = {
   play: async ({ canvasElement }) => {
     await openActions(canvasElement);
     // Content contract: six chapters on the white sheet, then the annexes as footnotes.
-    await expect(chapters(canvasElement)).toEqual(["head", "fit", "ask", "plug", "tips", "control", "annex"]);
+    await expect(chapters(canvasElement)).toEqual(["head", "fit", "ask", "plug", "control", "annex"]);
     const tones = [...canvasElement.querySelectorAll<HTMLElement>("[data-chapter]")].map((el) => el.dataset.tone);
-    await expect(tones).toEqual(["white", "white", "white", "white", "white", "white", "notes"]);
+    await expect(tones).toEqual(["white", "white", "white", "white", "white", "notes"]);
     // One vocabulary of consequence: no « Lit / Modifie / Supprime / Envoie / Paie » tag left anywhere.
     const words = new Set(Object.values(CONSEQUENCE).flatMap((pair) => [...pair]));
     for (const tag of canvasElement.querySelectorAll("span[data-tone]")) await expect(words.has((tag.textContent ?? "").trim())).toBe(true);

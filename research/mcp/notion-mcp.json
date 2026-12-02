@@ -761,28 +761,6 @@
       },
       {
         "title": {
-          "fr": "Lire oui, modifier sur accord",
-          "en": "Read freely, change on approval"
-        },
-        "fr": "Dans les réglages du connecteur, laisse-le lire librement, mais garde ton accord pour modifier ou supprimer.",
-        "en": "In the connector's settings, let it read freely, but keep your approval for editing or deleting.",
-        "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
-        "community": false,
-        "icon": "approve"
-      },
-      {
-        "title": {
-          "fr": "Une suggestion, pas une réécriture",
-          "en": "A suggestion, not a rewrite"
-        },
-        "fr": "Sur une page client, demande-lui de « proposer une modification ». Tu valides dans Notion, et ton texte reste le tien.",
-        "en": "On a client page, ask it to “suggest an edit”. You approve in Notion, and your text stays yours.",
-        "source": "https://developers.notion.com/guides/mcp/mcp-supported-tools",
-        "community": false,
-        "icon": "suggest"
-      },
-      {
-        "title": {
           "fr": "Dans ChatGPT, prévois de cliquer",
           "en": "In ChatGPT, expect to click"
         },
@@ -823,21 +801,6 @@
         "source": "https://developers.notion.com/guides/mcp/rate-limits",
         "community": false,
         "icon": "limit"
-      },
-      {
-        "title": {
-          "fr": "Il a tes droits, tous tes droits",
-          "en": "It has your rights, all of them"
-        },
-        "fr": "Une demande mal comprise peut modifier ou jeter une page client.",
-        "en": "A misunderstood request can edit or trash a client page.",
-        "workaround": {
-          "fr": "Garde ton accord pour l'écriture, et teste d'abord sur une page brouillon.",
-          "en": "Keep your approval for writing, and test on a draft page first."
-        },
-        "source": "https://www.notion.com/help/notion-mcp",
-        "community": false,
-        "icon": "rights"
       }
     ],
     "sources": [

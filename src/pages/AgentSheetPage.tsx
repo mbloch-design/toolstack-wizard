@@ -120,7 +120,7 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
     const row = [toolRelated, ...alternatives.slice(0, 1).map(altRelated), ...(skills.length ? [skillRelated(skills[0])] : []),
       ...alternatives.slice(1).map(altRelated), ...siblings.map(altRelated)].filter(Boolean).slice(0, 3);
     // A single line left of « Pour aller plus loin » (the tool, its other servers and skills are in the panel and at the foot): the guide.
-    related = <p className={atoms.text}><Link to={`${prefix}/guide/${lang === "en" ? "mcp-for-non-developer-freelancers" : "mcp-freelances-non-developpeurs"}`} className={linkClass()}>{t("Le guide pour bien commencer", "The guide to get started")}<LinkArrow shown /></Link></p>;
+    related = <Link to={`${prefix}/guide/${lang === "en" ? "mcp-for-non-developer-freelancers" : "mcp-freelances-non-developpeurs"}`} className={linkClass()}>{t("Guide ToolTrim : brancher un MCP pas à pas", "ToolTrim guide: plug in an MCP step by step")}<LinkArrow shown /></Link>;
   } else if (skill) {
     const parent = SERVERS.find((s) => s.slug === skill.server);
     const others = SKILLS.filter((k) => k.server === skill.server && k.slug !== skill.slug).slice(0, 8);

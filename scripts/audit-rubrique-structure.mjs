@@ -50,6 +50,26 @@ export const inspectStructure = () => {
         return box.right - last.right > 4;
       });
       if (glued.length) issues.push(`${glued.length} repli(s) au chevron collé au texte : ` + glued.slice(0, 4).map((e) => `« ${(e.textContent || "").trim().slice(0, 28)} »`).join(" | "));
+      // Overlap: no text box may cross a rule (hr, separator, a section's border) or another text box.
+      const rules = [...document.querySelectorAll("main hr, main [role=separator]")].map((e) => e.getBoundingClientRect()).filter((r) => r.width > 1);
+      const sectionRules = [...document.querySelectorAll("main [data-chapter], main [class*=colSource], main [class*=relatedBlock]")].filter((e) => parseFloat(getComputedStyle(e).borderTopWidth) > 0).map((e) => { const r = e.getBoundingClientRect(); return { top: r.top + window.scrollY, left: r.left, right: r.right }; });
+      const boxes = [...document.querySelectorAll("main p, main li, main h1, main h2, main h3, main a, main button, main td, main th")].filter((e) => e.children.length === 0 || [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim())).map((e) => ({ e, r: e.getBoundingClientRect() })).filter(({ r, e }) => r.width > 1 && r.height > 1 && getComputedStyle(e).visibility !== "hidden" && !e.closest("[class*=copyCorner], [hidden], [aria-hidden=true]") && !(() => { for (let n = e; n && n !== document.body; n = n.parentElement) if (getComputedStyle(n).clipPath !== "none") return true; return false; })());
+      const crossed = [];
+      for (const { e, r } of boxes) {
+        const top = r.top + window.scrollY, bottom = r.bottom + window.scrollY;
+        for (const line of sectionRules) if (line.top > top + 2 && line.top < bottom - 2 && line.left < r.right && line.right > r.left) crossed.push((e.textContent || "").trim().slice(0, 28));
+        for (const line of rules) { const lt = line.top + window.scrollY; if (lt > top + 2 && lt < bottom - 2 && line.left < r.right && line.right > r.left) crossed.push((e.textContent || "").trim().slice(0, 28)); }
+      }
+      if (crossed.length) issues.push(`${crossed.length} texte(s) croisé(s) par un filet : ` + [...new Set(crossed)].slice(0, 4).map((t) => `« ${t} »`).join(" | "));
+      const overlapped = [];
+      const leaves = boxes.filter(({ e }) => e.children.length === 0);
+      for (let i = 0; i < leaves.length; i++) for (let j = i + 1; j < leaves.length; j++) {
+        const a = leaves[i].r, c = leaves[j].r;
+        if (leaves[i].e.contains(leaves[j].e) || leaves[j].e.contains(leaves[i].e)) continue;
+        const w = Math.min(a.right, c.right) - Math.max(a.left, c.left), h = Math.min(a.bottom, c.bottom) - Math.max(a.top, c.top);
+        if (w > 4 && h > 4) overlapped.push(`« ${(leaves[i].e.textContent || "").trim().slice(0, 18)} » / « ${(leaves[j].e.textContent || "").trim().slice(0, 18)} »`);
+      }
+      if (overlapped.length) issues.push(`${overlapped.length} texte(s) qui se chevauchent : ` + overlapped.slice(0, 3).join(" | "));
       return { n: hs.length, issues };
     };
 
