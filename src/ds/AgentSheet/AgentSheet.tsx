@@ -1245,30 +1245,30 @@ function PermissionRow({ row, own, lang }: { row: NonNullable<McpSheet["permissi
   const risky = row.kind !== "read";
   const list = (items: typeof own) => (
     <ul className={styles.actionList}>
-      {items.map((tool) => <li key={tool.name} className={styles.actionRow}><span className={styles.actionName}>{say(lang, tool)}</span><CopyText value={tool.name} lang={lang} /></li>)}
+      {items.map((tool) => <li key={tool.name} className={styles.actionRow}><span className={styles.actionName}>{say(lang, tool)}</span><CopyText value={tool.name} lang={lang} bare /></li>)}
     </ul>
   );
   const label = PERM_LABEL[row.kind][lang === "en" ? 1 : 0];
   return (
     <>
       <tr className={styles.permRow} data-risk={risky || undefined} data-open={open || undefined} data-clickable={own.length > 0 || undefined} onClick={own.length ? () => setOpen((v) => !v) : undefined}>
-        <th scope="row" className={styles.permKind}><span className={styles.permIcon} aria-hidden="true">{KIND_ICON[row.kind as keyof typeof KIND_ICON]}</span>{label}</th>
+        <th scope="row" className={styles.permKind}><span className={styles.permKindInner}><span className={styles.permIcon} aria-hidden="true">{KIND_ICON[row.kind as keyof typeof KIND_ICON]}</span>{label}</span></th>
         <td className={styles.permExamples}>{raise(say(lang, row.examples))}</td>
         <td className={styles.permAdvice}><span className={styles.safety} data-level={risky ? "review" : "safe"}>{risky ? t("Sur ton accord", "On your approval") : t("Laisse libre", "Let it run")}</span></td>
         <td className={styles.permToggle}>
           {own.length > 0 && (
             <button type="button" className={styles.permButton} aria-expanded={open} aria-controls={panel} aria-label={t(`${label} : voir les ${own.length} actions`, `${label}: see the ${own.length} actions`)} onClick={(event) => { event.stopPropagation(); setOpen((v) => !v); }}>
-              <span aria-hidden="true">{own.length}</span><ChevronDown size={16} strokeWidth={1.5} className={styles.permChevron} aria-hidden="true" />
+              <span className={styles.permCount} aria-hidden="true">{own.length}</span><ChevronDown size={16} strokeWidth={1.5} className={styles.permChevron} aria-hidden="true" />
             </button>
           )}
         </td>
       </tr>
       {own.length > 0 && (
         <tr className={styles.permDetail}><td colSpan={4}>
-          <div id={panel}><Collapse open={open}>
+          <div id={panel}><Collapse open={open}><div className={styles.permPanel}>
             {list(own.slice(0, 8))}
             {own.length > 8 && <Fold label={t(`Voir les ${own.length - 8} autres`, `See the other ${own.length - 8}`)}>{list(own.slice(8))}</Fold>}
-          </Collapse></div>
+          </div></Collapse></div>
         </td></tr>
       )}
     </>

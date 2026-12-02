@@ -8,7 +8,7 @@ import styles from "./CopyText.module.css";
  * focus, the background takes a light tint of the system and the pointer becomes a hand; after the click the icon turns to a
  * check and « Copié » is said for 2 s. 44 of touch height on a phone, without making the line look taller.
  */
-export default function CopyText({ value, lang }: { value: string; lang: "fr" | "en" }) {
+export default function CopyText({ value, lang, bare = false }: { value: string; lang: "fr" | "en"; /** In a row that has its own hover: no tint on the name, the icon shows with the row. */ bare?: boolean }) {
   const [copied, setCopied] = useState(false);
   const fr = lang !== "en";
   const copy = () => {
@@ -16,9 +16,9 @@ export default function CopyText({ value, lang }: { value: string; lang: "fr" | 
   };
   return (
     <span className={styles.wrap}>
-      <button type="button" className={styles.copy} data-copied={copied || undefined} onClick={copy} aria-label={fr ? `Copier ${value}` : `Copy ${value}`}>
+      <button type="button" className={styles.copy} data-bare={bare || undefined} data-copied={copied || undefined} onClick={copy} aria-label={fr ? `Copier ${value}` : `Copy ${value}`}>
         <code className={styles.value}>{value}</code>
-        <span className={styles.icon} aria-hidden="true">{copied ? <Check /> : <Copy />}</span>
+        <span className={styles.icon} data-copy-icon="" aria-hidden="true">{copied ? <Check /> : <Copy />}</span>
       </button>
       <span className={styles.srOnly} aria-live="polite">{copied ? (fr ? "Copié" : "Copied") : ""}</span>
     </span>

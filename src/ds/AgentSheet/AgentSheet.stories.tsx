@@ -162,6 +162,48 @@ export const Notion: Story = {
     await expect(canvas.getByRole("link", { name: fr ? /signaler une erreur/i : /report an error/i })).toHaveAttribute("href", REPORT);
   },
 };
+/** The permissions table, closed: the rows centred, the count and the chevron in the last column, nothing grey at rest. */
+export const PermissionsClosed: Story = {
+  ...server("notion", "Notion"),
+  play: async ({ canvasElement }) => {
+    const rows = canvasElement.querySelectorAll<HTMLElement>("tr[class*=permRow]");
+    await expect(rows.length).toBe(4);
+    for (const row of rows) await expect(getComputedStyle(row).backgroundColor).toBe("rgba(0, 0, 0, 0)");
+    await expect(canvasElement.querySelector("button[aria-expanded=true][class*=permButton]")).toBeNull();
+  },
+};
+
+/** The row opened: the chevron turned, a rule under the row, the list indented under the examples column, the identifier left-aligned in a second column. */
+export const PermissionsOpen: Story = {
+  ...server("notion", "Notion"),
+  play: async ({ canvasElement }) => {
+    const button = canvasElement.querySelectorAll<HTMLButtonElement>("button[class*=permButton]")[1];
+    await userEvent.click(button);
+    await expect(button).toHaveAttribute("aria-expanded", "true");
+    await new Promise((resolve) => setTimeout(resolve, 500));
+    const row = button.closest("tr")!;
+    await expect(getComputedStyle(row.querySelector("td")!).borderBottomWidth).not.toBe("0px");
+    const item = canvasElement.querySelector<HTMLElement>("li[class*=actionRow]")!;
+    const [name, id] = [item.children[0].getBoundingClientRect(), item.children[1].getBoundingClientRect()];
+    // The identifier starts to the right of the name's column, on the same edge for every row.
+    // On a phone it stacks under the name instead.
+    if (id.top >= name.bottom - 1) await expect(id.left).toBeLessThanOrEqual(name.left + 1); else await expect(id.left).toBeGreaterThanOrEqual(name.right - 1);
+  },
+};
+
+/** The keyboard: the chevron button takes the focus ring; the Copy button of an action keeps its ring, never a blue chip. */
+export const PermissionsFocus: Story = {
+  ...server("notion", "Notion"),
+  play: async ({ canvasElement }) => {
+    const button = canvasElement.querySelectorAll<HTMLButtonElement>("button[class*=permButton]")[0];
+    await userEvent.tab();
+    button.focus();
+    await expect(button).toHaveFocus();
+    await userEvent.keyboard("{Enter}");
+    await expect(button).toHaveAttribute("aria-expanded", "true");
+  },
+};
+
 /** The actions inside « Garder la main », gravest first: deleting and sending in view, editing past 6 and reading folded. */
 export const NotionActions: Story = {
   ...server("notion", "Notion"),

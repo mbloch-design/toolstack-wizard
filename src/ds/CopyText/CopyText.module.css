@@ -76,3 +76,15 @@
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+/* In a row with its own hover state (the permissions list): one hover, the row's; the blue is the keyboard focus ring only. */
+.copy[data-bare]:hover,
+.copy[data-bare][data-copied] {
+  background: transparent;
+  box-shadow: none;
+}
+
+.copy[data-bare]:focus-visible {
+  background: transparent;
+  box-shadow: none;
+}

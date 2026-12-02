@@ -3133,17 +3133,20 @@
 .permRow > * {
   padding: var(--tt-space-4) var(--tt-space-4) var(--tt-space-4) 0;
   text-align: start;
-  vertical-align: top;
+  vertical-align: middle;
 }
 
 .permKind {
-  display: flex;
-  gap: var(--tt-space-3);
-  align-items: center;
-  width: 180px;
+  width: calc(var(--tt-space-6) * 7 + var(--tt-space-3));
   color: var(--tt-ink);
   font: var(--tt-action-link-font);
   white-space: nowrap;
+}
+
+.permKindInner {
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: center;
 }
 
 /* The row is the trigger: hand and a soft ground on hover; the chevron sits in the last narrow column. */
@@ -3157,8 +3160,27 @@
 }
 
 .permToggle {
-  width: 72px;
+  width: 1%;
+  padding-inline-end: 0;
   text-align: end;
+  white-space: nowrap;
+}
+
+.permCount {
+  color: var(--tt-ink);
+}
+
+/* Open: the turned chevron and a rule under the row, never a grey that stays. */
+.permRow[data-open] > * {
+  border-bottom: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+/* The list belongs to its row: a tinted panel under it, with the row's own inner margin. */
+.permPanel {
+  margin-bottom: var(--tt-space-4);
+  padding: var(--tt-space-2) var(--tt-space-4);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
 }
 
 .permButton {
@@ -3206,16 +3228,19 @@
 
 .actionList {
   display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  column-gap: var(--tt-space-6);
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .actionRow {
-  display: flex;
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
   gap: var(--tt-space-4);
   align-items: center;
-  justify-content: space-between;
   min-height: 36px;
   border-bottom: var(--tt-hairline-w) solid var(--tt-line);
   color: var(--tt-ink);
@@ -3224,7 +3249,11 @@
 }
 
 .actionRow:hover {
-  background: var(--tt-tile);
+  background: var(--tt-tile-2);
+}
+
+.actionRow:hover [data-copy-icon] {
+  opacity: 1;
 }
 
 .actionName {
@@ -3281,12 +3310,17 @@
     text-align: start;
   }
 
+  .actionList {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .actionRow {
-    flex-direction: column;
-    gap: var(--tt-space-2);
-    align-items: flex-start;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--tt-space-1);
+    align-items: start;
     padding: var(--tt-space-2) 0;
   }
+
 }
 
 /* « Mes 3 astuces » in the avis: a tick list, one line of action each, no pastille. */
