@@ -7,7 +7,9 @@ import styles from "./Chapter.module.css";
  * all sit on the white sheet: the grey of the navigation is never a content background (Michael, 17/11); the rhythm
  * comes from the scale, the gaps and the objects. The title is never inside a container. 96 between chapters (64 on a phone), 24 from title to content, 8 between objects.
  */
-export default function Chapter({ id, chapter, tone = "white", title, lead, width = "read", as = "section", children }: {
+export default function Chapter({ id, chapter, tone = "white", title, lead, action, width = "read", as = "section", children }: {
+  /** A secondary action for the whole section, at the right of its title. */
+  action?: ReactNode;
   /** The anchor (« Voir les étapes ↓ »). */
   id?: string;
   /** What the chapter is, for the content contract (data-chapter). */
@@ -26,8 +28,10 @@ export default function Chapter({ id, chapter, tone = "white", title, lead, widt
   return (
     <Tag id={id} className={styles.band} data-tone={tone} data-chapter={chapter} aria-labelledby={title ? titleId : undefined}>
       {(title || lead) && (
-        <div className={styles.head}>
-          {title && <h2 id={titleId} className={styles.title}>{title}</h2>}
+        <div className={styles.head} data-action={action ? "" : undefined}>
+          {title && (action
+            ? <div className={styles.titleRow}><h2 id={titleId} className={styles.title}>{title}</h2>{action}</div>
+            : <h2 id={titleId} className={styles.title}>{title}</h2>)}
           {lead && <p className={styles.lead}>{lead}</p>}
         </div>
       )}

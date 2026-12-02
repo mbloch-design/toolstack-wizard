@@ -120,21 +120,27 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
               </div>
             </Chapter>
 
-            {/* 2. Plug it in, right after the head: one level of tabs, then the copy for the assistant. */}
-            <Chapter id={plugId} chapter="plug" title={t(`Brancher ${toolName}`, `Plug in ${toolName}`)}>
-              <PlugChapter sheet={sheet} lang={lang} toolName={toolName} />
-              <div className={styles.plugCopy}><CopyMenu sheet={sheet} lang={lang} toolName={toolName} pageUrl={pageUrl} /></div>
-              {(sheet.troubleshoot || sheet.plan_words?.advanced) && <Disclosure label={t("Si ça ne marche pas", "If it does not work")}>
-                <ul className={styles.sentences}>
-                  {sheet.plan_words?.advanced && <li className={styles.reading}>{t("Selon ton forfait. ", "Depending on your plan. ")}{raise(say(lang, sheet.plan_words.advanced).replace(/^(En plus, |On top, )/, ""))}</li>}
-                  {(sheet.troubleshoot ?? []).map((line) => <li key={line.fr} className={styles.reading}>{say(lang, line)}</li>)}
-                </ul>
-              </Disclosure>}
-            </Chapter>
+            {/* 2. Is it for you? The freelancer's view in a bubble, then who it is for and not for. */}
+            {advice && (
+              <Chapter chapter="fit" width="wide" title={t("Est-ce pour toi ?", "Is it for you?")}>
+                <div className={styles.verdictBlock} data-ludic="">
+                  <div className={styles.verdictRow}>
+                    <span className={styles.verdictArt}><SituationArt scene="peer-advice" height="var(--verdict-art-h)" /></span>
+                    <p className={`${styles.reading} ${styles.verdictQuote}`} data-verdict=""><span className={styles.verdictText}>{raise(say(lang, advice.verdict))}</span></p>
+                  </div>
+                </div>
+                {sheet.for && sheet.not_for && (
+                  <div className={styles.forGrid}>
+                    <section className={styles.forCard} data-kind="yes"><h3 className={styles.forTitle}><Check size={16} strokeWidth={1.5} aria-hidden="true" />{t("Pour toi si", "For you if")}</h3><p className={styles.reading}>{raise(say(lang, sheet.for))}</p></section>
+                    <section className={styles.forCard} data-kind="no"><h3 className={styles.forTitle}><X size={16} strokeWidth={1.5} aria-hidden="true" />{t("Pas pour toi si", "Not for you if")}</h3><p className={styles.reading}>{raise(say(lang, sheet.not_for))}</p></section>
+                  </div>
+                )}
+              </Chapter>
+            )}
 
             {/* 3. What it changes for you: the situations and what to write. */}
             {advice && (
-              <Chapter chapter="ask" title={t("Ce que ça change pour toi", "What changes for you")} lead={t("Des situations de tous les jours, et la demande à copier.", "Everyday situations, and the request to copy.")}>
+              <Chapter chapter="ask" width="wide" title={t("Ce que ça change pour toi", "What changes for you")} lead={advice ? t(`${["Zéro", "Un", "Deux", "Trois", "Quatre", "Cinq"][Math.min(advice.situations.length, 5)]} moments de ta semaine où il te fait gagner du temps.`, `${["Zero", "One", "Two", "Three", "Four", "Five"][Math.min(advice.situations.length, 5)]} moments of your week where it saves you time.`) : undefined}>
                 <ol className={styles.cards} data-count={advice.situations.length}>
                   {advice.situations.map((situation) => (
                     <SituationCard key={situation.ask.fr} situation={situation} lang={lang} />
@@ -143,7 +149,7 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
               </Chapter>
             )}
             {!advice && asks.length > 0 && (
-              <Chapter chapter="ask" title={t("Ce que tu pourras lui demander", "What you could ask it")}
+              <Chapter chapter="ask" width="wide" title={t("Ce que tu pourras lui demander", "What you could ask it")}
                 lead={t("Commence par des demandes qui ne font que lire ; passe à l'écriture une fois en confiance.", "Start with requests that only read; move on to writing once you trust it.")}>
                 <ol className={styles.cards}>
                   {asks.map((ask, index) => (
@@ -159,28 +165,26 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
               </Chapter>
             )}
 
-            {/* 4. A freelancer's view, one block: the verdict, what works, what to watch, who it is for. */}
+            {/* 2. Plug it in, right after the head: one level of tabs, then the copy for the assistant. */}
+            <Chapter id={plugId} chapter="plug" width="wide" title={t(`Brancher ${toolName}`, `Plug in ${toolName}`)} action={<CopyMenu sheet={sheet} lang={lang} toolName={toolName} pageUrl={pageUrl} />}>
+              <PlugChapter sheet={sheet} lang={lang} toolName={toolName} />
+              {(sheet.troubleshoot || sheet.plan_words?.advanced) && <div className={styles.plugFoot}><Disclosure label={t("Si ça ne marche pas", "If it does not work")}>
+                <ul className={styles.sentences}>
+                  {sheet.plan_words?.advanced && <li className={styles.reading}>{t("Selon ton forfait. ", "Depending on your plan. ")}{raise(say(lang, sheet.plan_words.advanced).replace(/^(En plus, |On top, )/, ""))}</li>}
+                  {(sheet.troubleshoot ?? []).map((line) => <li key={line.fr} className={styles.reading}>{say(lang, line)}</li>)}
+                </ul>
+              </Disclosure></div>}
+            </Chapter>
+
+            {/* 5. Using it well, once plugged in: what works, what to watch. */}
             {advice && (
-              <Chapter chapter="view">
-                <div className={styles.verdictBlock} data-ludic="">
-                  <h2 className={styles.blockTitle}>{t("L'avis d'un free", "A freelancer's view")}</h2>
-                  <div className={styles.verdictRow}>
-                      <span className={styles.verdictArt}><SituationArt scene="peer-advice" height="var(--verdict-art-h)" /></span>
-                    <p className={`${styles.reading} ${styles.verdictQuote}`} data-verdict="">{raise(say(lang, advice.verdict))}</p>
-                  </div>
-                </div>
+              <Chapter chapter="tips" width="wide" title={t("Bien t'en servir", "Using it well")}>
                 <AdviceText advice={advice} lang={lang} />
-                {sheet.for && sheet.not_for && (
-                  <div className={styles.forGrid}>
-                    <section className={styles.forCard} data-kind="yes"><h3 className={styles.forTitle}><Check size={16} strokeWidth={1.5} aria-hidden="true" />{t("Pour toi si", "For you if")}</h3><p className={styles.reading}>{raise(say(lang, sheet.for))}</p></section>
-                    <section className={styles.forCard} data-kind="no"><h3 className={styles.forTitle}><X size={16} strokeWidth={1.5} aria-hidden="true" />{t("Pas pour toi si", "Not for you if")}</h3><p className={styles.reading}>{raise(say(lang, sheet.not_for))}</p></section>
-                  </div>
-                )}
               </Chapter>
             )}
 
             {/* 5. Stay in control: the safeguards, then what the assistant can do, in plain words. */}
-            <Chapter id="control" chapter="control" title={t("Garder la main", "Stay in control")}>
+            <Chapter id="control" chapter="control" width="wide" title={t("Garder la main", "Stay in control")}>
               <p className={styles.text}>{t("L'assistant n'a jamais plus de droits que ton compte.", "The assistant never has more rights than your account.")}</p>
               <ControlColumns sheet={sheet} lang={lang} />
             </Chapter>
@@ -342,8 +346,8 @@ function CopyMenu({ sheet, lang, toolName, pageUrl }: { sheet: McpSheet; lang: L
   ));
   return (
     <div className={styles.menuRoot} ref={root}>
-      <Button variant="primary" icon={<Copy />} aria-expanded={open} aria-controls={menu} onClick={() => setOpen((v) => !v)}>
-        {t("Copier pour ton assistant", "Copy for your assistant")}<span className={styles.chevron} data-open={open || undefined} aria-hidden="true"><ChevronDown /></span>
+      <Button variant="secondary" icon={<Copy />} aria-expanded={open} aria-controls={menu} onClick={() => setOpen((v) => !v)}>
+        {t("Copier les instructions", "Copy the instructions")}<span className={styles.chevron} data-open={open || undefined} aria-hidden="true"><ChevronDown /></span>
       </Button>
       {open && !sheetMode && <ul id={menu} className={styles.menu} data-menu="">{items}</ul>}
       {/* On a phone the menu opens as the system's sheet from the bottom, full width, 44 targets. */}
@@ -458,7 +462,7 @@ function PlugChapter({ sheet, lang, toolName }: { sheet: McpSheet; lang: Lang; t
             <p className={styles.reading}>{step.text}</p>
             {step.prompt && <Prompt text={lang === "en" ? step.prompt.en : step.prompt.fr} lang={lang} quiet />}
             {(step.action || step.secondary) && <div className={styles.buttonRow}>
-              {step.action?.kind === "open" && <a {...buttonAttrs("primary")} href={step.action.href} target="_blank" rel="noopener noreferrer">{step.action.label}</a>}
+              {step.action?.kind === "open" && <a {...buttonAttrs("secondary")} href={step.action.href} target="_blank" rel="noopener noreferrer">{step.action.label}</a>}
               {step.action?.kind === "copy" && <CopyButton action={step.action} lang={lang} />}
               {step.secondary && <CopyButton action={step.secondary} lang={lang} secondary />}
             </div>}
@@ -625,17 +629,11 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, lin
                 </p>
               </div>
             </Chapter>
-            {skill.install_guide && <Chapter id={`${skill.slug}-install-card`} chapter="install" title={t("Installer", "Install")}><SkillInstallSection skill={skill} lang={lang} /></Chapter>}
-            <Chapter id="resume" chapter="summary" title={t("Ce que ça change pour toi", "What changes for you")} lead={t("En trois points, et une demande à essayer.", "In three points, and a request to try.")}>
-              {skill.summary_points && <ul className={styles.summaryList}>{skill.summary_points.map((point, index) => <li key={point.fr} className={styles.summaryItem}><span className={styles.summaryIcon} aria-hidden="true">{[<FileText key="a" size={16} strokeWidth={1.5} />, <PenLine key="b" size={16} strokeWidth={1.5} />, <Lightbulb key="c" size={16} strokeWidth={1.5} />][index % 3]}</span><span className={styles.reading}>{raise(say(lang, point))}</span></li>)}</ul>}
-              <Prompt text={say(lang, advice.situations[0].ask)} lang={lang} size="reading" quiet />
-            </Chapter>
-            <Chapter chapter="view">
+            <Chapter chapter="fit" width="wide" title={t("Est-ce pour toi ?", "Is it for you?")}>
               <div className={styles.verdictBlock} data-ludic="">
-                <h2 className={styles.blockTitle}>{t("L'avis d'un free", "A freelancer's view")}</h2>
                 <div className={styles.verdictRow}>
                   <span className={styles.verdictArt}><SituationArt scene="peer-advice" height="var(--verdict-art-h)" /></span>
-                  <p className={`${styles.reading} ${styles.verdictQuote}`}>{raise(say(lang, advice.verdict))}</p>
+                  <p className={`${styles.reading} ${styles.verdictQuote}`}><span className={styles.verdictText}>{raise(say(lang, advice.verdict))}</span></p>
                 </div>
               </div>
               <div className={styles.forGrid}>
@@ -643,6 +641,11 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, lin
                 <section className={styles.forCard} data-kind="no"><h3 className={styles.forTitle}><X size={16} strokeWidth={1.5} aria-hidden="true" />{t("Pas pour toi si", "Not for you if")}</h3><p className={styles.reading}>{raise(say(lang, advice.not_for))}</p></section>
               </div>
             </Chapter>
+            <Chapter id="resume" chapter="summary" width="wide" title={t("Ce que ça change pour toi", "What changes for you")} lead={t("En trois points, et une demande à essayer.", "In three points, and a request to try.")}>
+              {skill.summary_points && <ul className={styles.summaryList}>{skill.summary_points.map((point, index) => <li key={point.fr} className={styles.summaryItem}><span className={styles.summaryIcon} aria-hidden="true">{[<FileText key="a" size={16} strokeWidth={1.5} />, <PenLine key="b" size={16} strokeWidth={1.5} />, <Lightbulb key="c" size={16} strokeWidth={1.5} />][index % 3]}</span><span className={styles.reading}>{raise(say(lang, point))}</span></li>)}</ul>}
+              <Prompt text={say(lang, advice.situations[0].ask)} lang={lang} size="reading" quiet />
+            </Chapter>
+            {skill.install_guide && <Chapter id={`${skill.slug}-install-card`} chapter="install" width="wide" title={t("Installer", "Install")}><SkillInstallSection skill={skill} lang={lang} /></Chapter>}
           </Chapters>
         </div>
 

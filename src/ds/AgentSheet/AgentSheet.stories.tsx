@@ -65,11 +65,11 @@ export const Notion: Story = {
     await openActions(canvasElement);
     const fr = globals.lang !== "en";
     // Content contract (19/11): the verdict leads, the situations, a freelancer's advice, then « Brancher » before the technique.
-    await expect(chapters(canvasElement)).toEqual(["head", "plug", "ask", "view", "control", "annex"]);
+    await expect(chapters(canvasElement)).toEqual(["head", "fit", "ask", "plug", "tips", "control", "annex"]);
     await assertHeadings(canvasElement);
     await expect(canvasElement.querySelector("[data-verdict]")).not.toBeNull();
     await expect(canvasElement.querySelectorAll("[data-chapter=ask] [data-situation]").length).toBeGreaterThanOrEqual(2);
-    const advice = canvasElement.querySelector<HTMLElement>("[data-chapter=view]")!;
+    const advice = canvasElement.querySelector<HTMLElement>("[data-chapter=tips]")!;
     await expect(advice.querySelectorAll("[data-column=tips] li").length).toBeGreaterThanOrEqual(3);
     // Every pitfall says its way around; the advice says where it comes from.
     const pitfalls = advice.querySelectorAll("[data-column=pitfalls] li");
@@ -131,7 +131,7 @@ export const Notion: Story = {
     await waitFor(() => expect(document.body.style.pointerEvents).not.toBe("none"));
     await expect(canvas.getByRole("button", { name: fr ? "Copier l'adresse" : "Copy the address" })).toBeVisible();
 
-    const menu = canvas.getByRole("button", { name: fr ? /copier pour ton assistant/i : /copy for your assistant/i });
+    const menu = canvas.getByRole("button", { name: fr ? /copier les instructions/i : /copy the instructions/i });
     await userEvent.click(menu);
     await expect(menu).toHaveAttribute("aria-expanded", "true");
     // On a phone the menu is the system's sheet, outside the canvas: search the document.
@@ -292,9 +292,9 @@ export const FicheComplete: Story = {
   play: async ({ canvasElement }) => {
     await openActions(canvasElement);
     // Content contract: six chapters on the white sheet, then the annexes as footnotes.
-    await expect(chapters(canvasElement)).toEqual(["head", "plug", "ask", "view", "control", "annex"]);
+    await expect(chapters(canvasElement)).toEqual(["head", "fit", "ask", "plug", "tips", "control", "annex"]);
     const tones = [...canvasElement.querySelectorAll<HTMLElement>("[data-chapter]")].map((el) => el.dataset.tone);
-    await expect(tones).toEqual(["white", "white", "white", "white", "white", "notes"]);
+    await expect(tones).toEqual(["white", "white", "white", "white", "white", "white", "notes"]);
     // One vocabulary of consequence: no « Lit / Modifie / Supprime / Envoie / Paie » tag left anywhere.
     const words = new Set(Object.values(CONSEQUENCE).flatMap((pair) => [...pair]));
     for (const tag of canvasElement.querySelectorAll("span[data-tone]")) await expect(words.has((tag.textContent ?? "").trim())).toBe(true);
@@ -339,7 +339,7 @@ export const SkillComplete: Story = {
     await openActions(canvasElement);
     const fr = globals.lang !== "en";
     // Laid out like the directories: the head carries the one line, the chips and a free's view; no counters.
-    await expect(chapters(canvasElement)).toEqual(["head", "install", "summary", "view", "source"]);
+    await expect(chapters(canvasElement)).toEqual(["head", "fit", "summary", "install", "source"]);
     await assertHeadings(canvasElement);
     // The title is the name alone, the file type a tag; the folds are the system's (a button with a chevron), never a raw <details>.
     await expect(canvas.getByRole("heading", { level: 1 })).toHaveTextContent(/^Word$/);

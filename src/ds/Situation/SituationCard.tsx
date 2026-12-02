@@ -18,7 +18,7 @@ export function SituationCard({ situation, lang, pencil = true }: { situation: M
         : <span className={styles.situationIcon} data-palette="sky" aria-hidden="true">{SITUATION_ICON[situation.icon]}</span>}
       <p className={styles.situationEyebrow}>{say(lang, situation.title)}</p>
       <h3 className={styles.situationHeadline}>{say(lang, situation.gain)}</h3>
-      <div className={styles.situationRequest}><Prompt text={words} lang={lang} quiet /></div>
+      <div className={styles.situationRequest}><Prompt text={words} lang={lang} size="note" quiet /></div>
     </li>
   );
 }

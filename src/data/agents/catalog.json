@@ -7509,8 +7509,8 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Si tes clients et tes projets vivent déjà dans Notion et que tu utilises Claude ou ChatGPT, branche-le : ton assistant cherche, résume et rédige dans tes pages, sans que tu passes au forfait qui inclut Notion AI.",
-          "en": "If your clients and projects already live in Notion and you use Claude or ChatGPT, plug it in: your assistant searches, summarises and writes in your pages, without you moving up to the plan that includes Notion AI.",
+          "fr": "Si tes clients et tes projets vivent déjà dans Notion et que tu utilises Claude ou ChatGPT, branche-le : ton assistant cherche, résume et rédige directement dans tes pages.",
+          "en": "If your clients and projects already live in Notion and you use Claude or ChatGPT, plug it in: your assistant searches, summarises and writes straight in your pages.",
           "source": "https://developers.notion.com/guides/mcp/get-started-with-mcp"
         },
         "intro": {

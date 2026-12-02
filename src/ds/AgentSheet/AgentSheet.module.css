@@ -438,7 +438,7 @@
 .menu {
   position: absolute;
   inset-block-start: calc(100% + var(--tt-space-2));
-  inset-inline-start: 0;
+  inset-inline-end: 0;
   z-index: 5;
   display: grid;
   gap: var(--tt-space-1);
@@ -1200,25 +1200,51 @@
 .verdictRow {
   display: flex;
   min-width: 0;
-  gap: var(--tt-space-4);
+  gap: var(--tt-space-6);
   align-items: flex-start;
 }
 
 /* The view as a quotation: 21, a 1.5 line, an accent rule on the left, 68 characters at most. */
 .verdictQuote {
-  max-width: 68ch;
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  max-width: none;
   padding-left: var(--tt-space-4);
   border-left: 2px solid var(--tt-brand);
   font: var(--tt-quote-font);
   letter-spacing: var(--tt-text-tracking);
+  text-wrap: pretty;
+}
+
+/* The bubble runs to the column's right edge; the line length is limited inside it. */
+.verdictText {
+  display: block;
+  max-width: 60ch;
 }
 
 /* The skill sheet's view: a soft sky wash behind the quotation, the pencil freelancer beside it (shown here first). */
+.verdictBlock[data-ludic] {
+  margin-bottom: var(--tt-space-6);
+}
+
 .verdictBlock[data-ludic] .verdictQuote {
+  --bubble: color-mix(in oklch, var(--tt-pal-sky) 35%, var(--tt-bg));
+
   padding: var(--tt-space-4) var(--tt-space-5);
   border-left: 0;
   border-radius: var(--tt-r-tile);
-  background: color-mix(in oklch, var(--tt-pal-sky) 35%, var(--tt-bg));
+  background: var(--bubble);
+}
+
+/* A comic bubble: a small tail toward the character on the left, level with its head. */
+.verdictBlock[data-ludic] .verdictQuote::before {
+  content: "";
+  position: absolute;
+  top: var(--tt-space-5);
+  left: calc(-1 * var(--tt-space-2));
+  border-block: var(--tt-space-2) solid transparent;
+  border-right: var(--tt-space-2) solid var(--bubble);
 }
 
 .verdictBlock > * {
@@ -1298,8 +1324,9 @@
 
 .stepBody {
   display: grid;
-  gap: var(--tt-space-1);
+  gap: var(--tt-space-3);
   min-width: 0;
+  padding-inline: var(--tt-space-1);
 }
 
 .stepBody > * {
@@ -2525,7 +2552,6 @@
 .installSection {
   display: grid;
   gap: var(--tt-space-6);
-  max-width: 680px;
 }
 
 .installPanel {
@@ -2535,8 +2561,7 @@
 
 .installSteps {
   display: grid;
-  gap: var(--tt-space-5);
-  max-width: 680px;
+  gap: var(--tt-space-6);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -2594,8 +2619,22 @@
 }
 
 /* A step's buttons give a little slack: the button follows the pointer by a few pixels and must stay inside its row. */
+
+/* One left edge for the step's content: the button row keeps a slack for the pointer-following button, taken back by a negative margin inside the padded step. */
 .stepBody .buttonRow {
+  margin-inline: calc(-1 * var(--tt-space-1));
   padding: var(--tt-space-1);
+}
+
+.stepBody [data-prompt] {
+  gap: var(--tt-space-2);
+  max-width: none;
+}
+
+/* « Si ça ne marche pas »: the foot of the steps, on the steps' text edge, 24 under the last one. */
+.plugFoot {
+  margin-top: var(--tt-space-6);
+  padding-left: calc(var(--tt-space-6) + var(--tt-space-4) + var(--tt-space-1));
 }
 
 .factWarn {
@@ -2851,6 +2890,16 @@
     flex-direction: column;
   }
 
+  /* On a phone the character is above: the tail points up. */
+  .verdictBlock[data-ludic] .verdictQuote::before {
+    top: calc(-1 * var(--tt-space-2));
+    left: var(--tt-space-8);
+    border-block: 0;
+    border-inline: var(--tt-space-2) solid transparent;
+    border-bottom: var(--tt-space-2) solid var(--bubble);
+    border-right-color: transparent;
+  }
+
   .verdictArt {
     --verdict-art-h: calc(2 * var(--tt-space-12));
   }
@@ -3036,4 +3085,9 @@
   color: var(--tt-ink);
   font: var(--tt-subtitle-font);
   letter-spacing: 0;
+}
+
+/* The bubble already leaves 48 (its 24 and the chapter's 24): the two columns under it add nothing. */
+.verdictBlock[data-ludic] + .forGrid {
+  margin-top: 0;
 }

@@ -17,7 +17,7 @@ export default function Prompt({ text, lang, size = "reading", mark, note, copya
   text: string;
   lang: Lang;
   /** reading: 17, a step's request; lead: 21, a card's request, the message to send. */
-  size?: "reading" | "lead";
+  size?: "reading" | "lead" | "note";
   /** The chosen assistant's mark (20 px), at the message's left, as in a conversation. */
   mark?: ReactNode;
   /** What to check after sending it, between the message and the button. */

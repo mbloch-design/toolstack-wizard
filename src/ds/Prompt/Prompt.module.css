@@ -55,3 +55,9 @@
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+/* A compact request (the situations): 14, a tighter bubble, so the benefit stays the strong element. */
+.words[data-size="note"] {
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
