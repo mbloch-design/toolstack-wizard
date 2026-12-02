@@ -113,8 +113,8 @@
       "en": "For a connected account (Connect), signing in does not work: you need an agent access key."
     },
     {
-      "fr": "Avant le 30 novembre 2026, remplace tes clés sans restriction par des clés d'agent : passé cette date, les clés sans restriction seront refusées.",
-      "en": "Replace unrestricted keys with agent keys before 30 November 2026: after that date, unrestricted keys will be rejected."
+      "fr": "Avant le 11 janvier 2027, remplace tes clés sans restriction par des clés d'agent : passé cette date, les clés sans restriction seront refusées.",
+      "en": "Replace unrestricted keys with agent keys before 11 January 2027: after that date, unrestricted keys will be rejected."
     }
   ],
   "verified_on": "2026-11-16",
