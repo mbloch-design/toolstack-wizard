@@ -357,8 +357,8 @@
       "host_tool": "airtable",
       "category": "project-management",
       "summary": {
-        "fr": "Le serveur officiel d'Airtable relie ton assistant à tes bases : enregistrements, tables, champs, interfaces et brouillons d'automatisations. Il peut aussi supprimer des enregistrements et des tables entières, et on peut le limiter à certaines bases.",
-        "en": "Airtable's official server connects your assistant to your bases: records, tables, fields, interfaces and automation drafts. It can also delete records and whole tables, and can be limited to chosen bases."
+        "fr": "Le serveur officiel d'Airtable relie ton assistant à tes bases : enregistrements, tables, champs, interfaces et brouillons d'automatisations. Il peut aussi supprimer des enregistrements et des tables entières, et on peut le limiter à certaines bases. Le connecteur, c'est le lien entre ton assistant et Airtable.",
+        "en": "Airtable's official server connects your assistant to your bases: records, tables, fields, interfaces and automation drafts. It can also delete records and whole tables, and can be limited to chosen bases. The connector is the link between your assistant and Airtable."
       },
       "card": {
         "fr": "Tes bases interrogées en langage courant.",
@@ -928,8 +928,8 @@
               "fr": "Lecture libre, écriture sur demande",
               "en": "Free reading, writing on request"
             },
-            "fr": "Règle le connecteur pour que l'assistant te demande avant d'agir : il lit tranquillement, et tu gardes la main sur ce qui modifie ou supprime.",
-            "en": "Set the connector so the assistant asks before acting: it reads freely, and you stay in control of anything that edits or deletes.",
+            "fr": "Règle le connecteur pour que l'assistant te demande avant d'agir. Il lit tranquillement, et tu gardes la main sur ce qui modifie ou supprime.",
+            "en": "Set the connector so the assistant asks before acting. It reads freely, and you keep control of what edits or deletes.",
             "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
             "community": false,
             "icon": "approve"
@@ -2858,12 +2858,12 @@
       "control": [
         {
           "title": {
-            "fr": "Tu te connectes par OAuth",
-            "en": "You sign in through OAuth"
+            "fr": "Tu te connectes avec ton compte",
+            "en": "You sign in with your account"
           },
           "icon": "account",
-          "fr": "La connexion passe par OAuth ; ClickUp n'accepte pas de clé API ni de jeton copié à la main.",
-          "en": "Sign-in goes through OAuth; ClickUp does not accept an API key or a token pasted by hand."
+          "fr": "La connexion passe par ton compte ClickUp. ClickUp n'accepte pas de clé copiée à la main.",
+          "en": "Sign-in goes through your ClickUp account. ClickUp does not accept a key pasted by hand."
         }
       ],
       "plan_words": {
@@ -3509,8 +3509,8 @@
               "fr": "L'écriture sous ton approbation",
               "en": "Write actions need your approval"
             },
-            "fr": "Dans les réglages du connecteur, laisse la lecture libre et garde la création, la modification et l'envoi de messages sur « Approbation requise ».",
-            "en": "In the connector's settings, let reading run freely and keep creating, editing and sending messages on “Needs approval”.",
+            "fr": "Dans les réglages de ton assistant, laisse la lecture libre. Garde la création, la modification et l'envoi de messages sous ton approbation.",
+            "en": "In your assistant's settings, let it read freely. Keep creating, editing and sending messages behind your approval.",
             "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
             "community": false,
             "icon": "approve"
@@ -3548,11 +3548,11 @@
               "fr": "Le plafond du jour",
               "en": "The daily cap"
             },
-            "fr": "Une fois la limite atteinte, le serveur répond par une erreur ; aucun compteur ne prévient avant, et rien ne la remet à zéro.",
-            "en": "Once the limit is hit, the server returns an error; no counter warns you beforehand, and nothing resets the limit.",
+            "fr": "Une fois la limite atteinte, il s'arrête sur une erreur, sans prévenir avant.",
+            "en": "Once the limit is reached, it stops on an error, without warning before.",
             "workaround": {
-              "fr": "Garde des demandes ciblées, et attends que la fenêtre se libère plutôt que d'insister.",
-              "en": "Keep requests targeted, and wait for the window to free up rather than retrying."
+              "fr": "Fais des demandes plus petites, et réessaie plus tard : sur la période de 24 heures qui glisse depuis ta première demande, la limite se libère au fil de l'eau.",
+              "en": "Make smaller requests, and try again later: over the 24-hour period that slides from your first request, the limit frees up gradually."
             },
             "source": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
             "community": false,
@@ -3837,8 +3837,8 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Réservé aux personnes qui codent dans Claude Code, Cursor ou VS Code avec l'application Figma ouverte à côté : l'assistant lit la frame que tu sélectionnes, sans jamais toucher à la maquette. Pour tout le reste, Figma recommande lui-même son serveur en ligne.",
-          "en": "Only for people who code in Claude Code, Cursor or VS Code with the Figma app open alongside: the assistant reads the frame you select, without ever touching the mockup. For everything else, Figma itself recommends its online server.",
+          "fr": "Réservé aux personnes qui codent dans Claude Code, Cursor ou VS Code, avec l'application Figma ouverte à côté. L'assistant lit la frame que tu sélectionnes, sans toucher à la maquette. Pour tout le reste, Figma recommande son serveur en ligne.",
+          "en": "For people who code in Claude Code, Cursor or VS Code, with the Figma app open beside. The assistant reads the frame you select, without touching the mock-up. For everything else, Figma recommends its online server.",
           "source": "https://developers.figma.com/docs/figma-mcp-server/local-server-installation/"
         },
         "intro": {
@@ -4016,8 +4016,8 @@
       "host_tool": "figma",
       "category": "design-tools",
       "summary": {
-        "fr": "Le serveur en ligne de Figma donne à ton assistant le contexte de tes designs (composants, variables, mise en page) et, en bêta, le droit de créer et de modifier dans tes fichiers. C'est le serveur à préférer : rien à installer.",
-        "en": "Figma's online server gives your assistant your designs' context (components, variables, layout) and, in beta, the ability to create and edit in your files. It is the one to prefer: nothing to install."
+        "fr": "Le serveur en ligne de Figma donne à ton assistant le contexte de tes designs : composants, variables, mise en page. En bêta, c'est-à-dire encore en test, il peut aussi créer et modifier dans tes fichiers. C'est le serveur à préférer : rien à installer.",
+        "en": "Figma's online server gives your assistant the context of your designs: components, variables, layout. In beta, meaning still in testing, it can also create and edit in your files. It is the server to prefer: nothing to install."
       },
       "card": {
         "fr": "Une maquette documentée, rien à installer.",
@@ -4454,13 +4454,13 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "C'est la version à choisir par défaut : rien à installer, elle marche depuis Claude comme depuis un éditeur de code, et c'est la seule qui peut dessiner dans tes fichiers. Garde en tête que l'écriture est en bêta : ce qu'elle produit se relit avant de partir chez le client.",
-          "en": "This is the version to pick by default: nothing to install, it works from Claude as well as from a code editor, and it's the only one that can draw in your files. Bear in mind that writing is in beta: what it produces needs reviewing before it reaches a client.",
+          "fr": "C'est la version à choisir par défaut : rien à installer, et elle marche depuis Claude comme depuis un éditeur de code. C'est la seule qui peut dessiner dans tes fichiers. Mais l'écriture est en bêta : relis ce qu'elle produit avant de l'envoyer au client.",
+          "en": "This is the version to pick by default: nothing to install, and it works from Claude and from a code editor. It is the only one that can draw in your files. But writing is in beta: review what it makes before it goes to the client.",
           "source": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server"
         },
         "intro": {
-          "fr": "Le serveur en ligne de Figma tourne chez Figma, pas sur ton ordinateur : tu le branches à ton assistant et il travaille sur tes fichiers, que l'application soit ouverte ou non. Il lit une maquette pour la décrire ou la traduire en code, et peut maintenant poser frames, composants et variables dans tes fichiers. Sur le papier, c'est un stagiaire qui connaît déjà ta bibliothèque. En pratique, il faut lui rappeler qu'elle existe, et passer derrière lui.",
-          "en": "Figma's online server runs on Figma's side, not on your computer: you plug it into your assistant and it works on your files, whether the app is open or not. It reads a mockup to describe it or turn it into code, and can now place frames, components and variables in your files. On paper, it's an intern who already knows your library. In practice, you have to remind it the library exists, and check its work."
+          "fr": "Le serveur en ligne de Figma tourne chez Figma, pas sur ton ordinateur. Tu le branches à ton assistant, et il travaille sur tes fichiers, application ouverte ou non. Il lit une maquette pour la décrire ou la traduire en code. Il peut maintenant poser frames, composants et variables dans tes fichiers. Sur le papier, c'est un stagiaire qui connaît déjà ta bibliothèque. En pratique, il faut lui rappeler qu'elle existe, et passer derrière lui.",
+          "en": "Figma's online server runs at Figma, not on your computer. You plug it into your assistant, and it works on your files, app open or not. It reads a mock-up to describe it or turn it into code. It can now place frames, components and variables in your files. On paper, it's an intern who already knows your library. In practice, you have to remind it that it exists, and follow behind."
         },
         "situations": [
           {
@@ -5663,8 +5663,8 @@
       "host_tool": "make",
       "category": "automation",
       "summary": {
-        "fr": "Le serveur officiel de Make transforme tes scénarios actifs en actions que ton assistant peut lancer ; sur un forfait payant, il peut aussi consulter et modifier scénarios, connexions et data stores. Make ne publie pas de liste nominative d'outils : ils dépendent de tes scénarios et des autorisations choisies.",
-        "en": "Make's official server turns your active scenarios into actions your assistant can run; on a paid plan it can also view and edit scenarios, connections and data stores. Make publishes no named tool list: tools depend on your scenarios and the permissions you grant."
+        "fr": "Le serveur officiel de Make transforme tes scénarios actifs en actions que ton assistant peut lancer. Sur un forfait payant, il peut aussi consulter et modifier scénarios, connexions et ses bases de données internes (data stores). Make ne publie pas de liste d'outils : elle dépend de tes scénarios et des autorisations choisies.",
+        "en": "Make's official server turns your active scenarios into actions your assistant can run. On a paid plan, it can also view and edit scenarios, connections and its internal databases (data stores). Make publishes no tool list: it depends on your scenarios and the permissions you choose."
       },
       "card": {
         "fr": "Tes scénarios lancés en une phrase.",
@@ -5757,10 +5757,6 @@
         {
           "fr": "Au-delà de 25 secondes, l'assistant n'attend plus la réponse, mais le scénario continue jusqu'à 40 minutes dans Make : demande le résultat ensuite.",
           "en": "Past 25 seconds the assistant stops waiting for the answer, but the scenario keeps running for up to 40 minutes in Make: ask for the result afterwards."
-        },
-        {
-          "fr": "Un scénario n'apparaît que s'il est actif et planifié « à la demande ».",
-          "en": "A scenario only shows if it is active and scheduled “on demand”."
         }
       ],
       "verified_on": "2026-11-16",
@@ -6055,8 +6051,8 @@
             "fr": "Un utilisateur de Claude Desktop qui avait ajouté Make à la main dans le fichier de configuration se heurtait à une erreur d'autorisation.",
             "en": "A Claude Desktop user who had added Make by hand to the config file kept hitting an authorisation error.",
             "workaround": {
-              "fr": "Retire Make du fichier de configuration et ajoute-le comme connecteur depuis Claude, en passant par la connexion à ton compte.",
-              "en": "Remove Make from the config file and add it as a connector from Claude, signing in with your account."
+              "fr": "Retire Make du fichier de configuration, puis ajoute-le depuis Claude en te connectant à ton compte.",
+              "en": "Remove Make from the configuration file, then add it from Claude by signing in to your account."
             },
             "source": "https://community.make.com/t/failing-to-access-my-scenario-from-claude-desktop-via-makes-mcp-server/101061",
             "community": true,
@@ -6639,7 +6635,7 @@
       "advice": {
         "verdict": {
           "fr": "Si tes ateliers et tes plans de projet vivent dans Miro, branche-le, même en gratuit : il résume tes tableaux et pose un premier jet de cadres et de notes. Il peut aussi partager tes tableaux, alors garde la main sur ces actions-là.",
-          "en": "If your workshops and project plans live in Miro, plug it in, even on the free plan: it sums up your boards and lays down a first draft of frames and notes. It can also share your boards, so keep those actions in your own hands.",
+          "en": "If your workshops and project plans live in Miro, plug it in, even on the free plan. It sums up your boards and lays down a first draft of frames and notes. It can also share your boards, so keep those actions in your own hands.",
           "source": "https://developers.miro.com/docs/miro-mcp"
         },
         "intro": {
@@ -6840,8 +6836,8 @@
       "host_tool": "notion",
       "category": "organization",
       "summary": {
-        "fr": "Le serveur officiel de Notion donne à ton assistant l'accès à tes pages, bases de données, commentaires, fichiers et agenda Notion. Il peut lire, créer, modifier et mettre à la corbeille, toujours dans la limite de tes droits.",
-        "en": "Notion's official server gives your assistant access to your Notion pages, databases, comments, files and calendar. It can read, create, edit and move things to trash, always within your own permissions."
+        "fr": "Le serveur officiel de Notion donne à ton assistant l'accès à tes pages, bases de données, commentaires, fichiers et agenda Notion. Il peut lire, créer, modifier et mettre à la corbeille, toujours dans la limite de tes droits. Le connecteur, c'est le lien entre ton assistant et Notion.",
+        "en": "Notion's official server gives your assistant access to your Notion pages, databases, comments, files and calendar. It can read, create, edit and move things to trash, always within your own permissions. The connector is the link between your assistant and Notion."
       },
       "card": {
         "fr": "Ton IA retrouve et résume tes pages Notion.",
@@ -7719,8 +7715,8 @@
       "host_tool": "shopify",
       "category": "nocode-web",
       "summary": {
-        "fr": "Shopify propose des intégrations officielles pour Claude, ChatGPT, Gemini, Copilot et d'autres assistants : lire commandes et statistiques, créer produits, collections et réductions, modifier un thème. Remboursements, paiements et réglages de la boutique restent bloqués, même avec l'accès en écriture.",
-        "en": "Shopify offers official integrations for Claude, ChatGPT, Gemini, Copilot and other assistants: read orders and analytics, create products, collections and discounts, edit a theme. Refunds, payments and store settings stay blocked, even with write access."
+        "fr": "Shopify propose des intégrations officielles pour Claude, ChatGPT, Gemini, Copilot et d'autres assistants : lire commandes et statistiques, créer produits, collections et réductions, modifier un thème. Remboursements, paiements et réglages de la boutique restent bloqués, même avec l'accès en écriture. Le connecteur, c'est le lien entre ton assistant et Shopify.",
+        "en": "Shopify offers official integrations for Claude, ChatGPT, Gemini, Copilot and other assistants: read orders and analytics, create products, collections and discounts, edit a theme. Refunds, payments and store settings stay blocked, even with write access. The connector is the link between your assistant and Shopify."
       },
       "card": {
         "fr": "Ventes en une question, sans accès aux paiements.",
@@ -8138,8 +8134,8 @@
         }
       ],
       "tools_note": {
-        "fr": "Liste du connecteur pour Claude ; l'application pour ChatGPT ajoute l'envoi d'images.",
-        "en": "The Claude connector's list; the ChatGPT app adds image upload."
+        "fr": "Liste du serveur pour Claude ; l'application pour ChatGPT ajoute l'envoi d'images.",
+        "en": "The server's list for Claude; the app for ChatGPT adds image upload."
       },
       "install": [
         {
@@ -8204,7 +8200,7 @@
           "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/considerations"
         },
         "intro": {
-          "fr": "Une boutique Shopify, c'est un deuxième métier qu'on exerce le soir : fiches produits, stocks, codes promo, et ce tableau de bord qu'on ouvre en se promettant de le comprendre un jour. Ton assistant branché dessus répond aux questions simples et prend les petites corvées. Bonne nouvelle : Shopify lui interdit de toucher à l'argent. Moins bonne : ce qu'il change dans tes produits, c'est toi qui en réponds.",
+          "fr": "Une boutique Shopify, c'est un deuxième métier qu'on exerce le soir. Il y a les fiches produits, les stocks, les codes promo, et ce tableau de bord qu'on ouvre en se promettant de le comprendre un jour. Ton assistant branché dessus répond aux questions simples et prend les petites corvées. Bonne nouvelle : Shopify lui interdit de toucher à l'argent. Moins bonne : ce qu'il change dans tes produits, c'est toi qui en réponds.",
           "en": "A Shopify store is a second job you do in the evenings: product pages, stock, promo codes, and that dashboard you open promising yourself you'll understand it one day. Your assistant, plugged in, answers the simple questions and takes on the small chores. Good news: Shopify won't let it touch the money. Less good: whatever it changes in your products, you answer for."
         },
         "situations": [
@@ -8742,8 +8738,8 @@
             "fr": "Des utilisateurs n'ont vu que l'ancienne liste d'outils : les nouvelles permissions n'étaient pas approuvées côté Slack.",
             "en": "Users only saw the older tool list: the new permissions weren't approved on Slack's side.",
             "workaround": {
-              "fr": "Efface les jetons MCP de Cursor, reconnecte-toi, et fais approuver les nouvelles permissions par l'administrateur.",
-              "en": "Clear Cursor's MCP tokens, reconnect, and have the admin approve the new permissions."
+              "fr": "Efface les connexions MCP enregistrées dans Cursor, reconnecte-toi, et fais approuver les nouvelles permissions par l'administrateur.",
+              "en": "Clear Cursor's saved MCP sign-ins, reconnect, and have the admin approve the new permissions."
             },
             "source": "https://forum.cursor.com/t/slack-mcp-oauth-requests-may-2026-scopes-but-slack-marks-them-unapproved-so-cursor-only-exposes-old-14-tools/165743",
             "community": true,
@@ -9192,11 +9188,11 @@
         "tips": [
           {
             "title": {
-              "fr": "Commence dans le bac à sable",
-              "en": "Start in the sandbox"
+              "fr": "Commence en mode test",
+              "en": "Start in test mode"
             },
-            "fr": "À la connexion, Stripe te laisse choisir un environnement de test : rien n'y est réellement encaissé ni remboursé. C'est l'endroit pour faire tes bêtises.",
-            "en": "When you connect, Stripe lets you pick a test environment: nothing is really charged or refunded there. It's the place to make your mistakes.",
+            "fr": "À la connexion, Stripe te laisse choisir un mode test : rien n'y est réellement encaissé ni remboursé. C'est l'endroit pour faire tes bêtises.",
+            "en": "When you connect, Stripe lets you pick test mode: nothing is really charged or refunded there. It's the place to make your mistakes.",
             "source": "https://docs.stripe.com/mcp",
             "community": false,
             "icon": "sandbox"
@@ -9643,8 +9639,8 @@
               "fr": "Publie quand tout est prêt",
               "en": "Publish when you're ready"
             },
-            "fr": "Un nouveau formulaire reste un brouillon privé tant que tu ne demandes pas sa publication. Relis-le dans Tally, puis dis « publie ».",
-            "en": "A new form stays a private draft until you ask to publish it. Review it in Tally, then say “publish”.",
+            "fr": "Relis le formulaire dans Tally, puis dis « publie ».",
+            "en": "Review the form in Tally, then say “publish”.",
             "source": "https://developers.tally.so/api-reference/mcp",
             "community": false,
             "icon": "confirm"
@@ -9744,8 +9740,8 @@
       "host_tool": "webflow",
       "category": "nocode-web",
       "summary": {
-        "fr": "Le serveur officiel de Webflow laisse ton assistant lire et modifier ton site (pages, styles, composants, CMS, fichiers), puis le publier en ligne. Les droits se donnent site par site, par le propriétaire ou un administrateur.",
-        "en": "Webflow's official server lets your assistant read and edit your site (pages, styles, components, CMS, assets), then publish it live. Access is granted site by site, by the owner or an admin."
+        "fr": "Le serveur officiel de Webflow laisse ton assistant lire et modifier ton site (pages, styles, composants, CMS, fichiers), puis le publier en ligne. Les droits se donnent site par site, par le propriétaire ou un administrateur. Le connecteur, c'est le lien entre ton assistant et Webflow.",
+        "en": "Webflow's official server lets your assistant read and edit your site (pages, styles, components, CMS, assets), then publish it live. Access is granted site by site, by the owner or an admin. The connector is the link between your assistant and Webflow."
       },
       "card": {
         "fr": "Le CMS rangé, les liens cassés traqués.",
@@ -10312,8 +10308,8 @@
             "fr": "Chaque autorisation couvre un seul espace de travail. Pour passer aux sites d'un autre client, il faut se reconnecter.",
             "en": "Each authorisation covers one workspace. To move to another client's sites, you have to reconnect.",
             "workaround": {
-              "fr": "Dans Claude, retire puis réinstalle le connecteur en choisissant le bon espace.",
-              "en": "In Claude, remove and reinstall the connector, picking the right workspace."
+              "fr": "Dans Claude, retire puis réinstalle Webflow en choisissant le bon espace.",
+              "en": "In Claude, remove then reinstall Webflow, choosing the right workspace."
             },
             "source": "https://developers.webflow.com/mcp/reference/overview",
             "community": false,
@@ -10880,11 +10876,11 @@
               "fr": "Un lien qui ouvre tout",
               "en": "A link that opens everything"
             },
-            "fr": "Un jeton ou une adresse de connexion donne accès à tes outils et à leurs données, sans date d'expiration rapprochée.",
-            "en": "A connection token or URL grants access to your tools and their data, and lasts a long time.",
+            "fr": "Une clé ou une adresse de connexion donne accès à tes outils et à leurs données, sans expirer de sitôt.",
+            "en": "A connection key or URL grants access to your tools and their data, and lasts a long time.",
             "workaround": {
-              "fr": "Ne colle jamais ce jeton ou cette adresse dans un message, un document ou une conversation partagée.",
-              "en": "Never paste the token or URL into a message, a document or a shared chat."
+              "fr": "Ne colle jamais cette clé ou cette adresse dans un message, un document ou une conversation partagée.",
+              "en": "Never paste the key or URL into a message, a document or a shared chat."
             },
             "source": "https://docs.zapier.com/mcp/get-started/quickstart",
             "community": false,
@@ -11067,8 +11063,8 @@
         "en": "Create an A4 flyer for the association's Christmas market, with times and address."
       },
       "meta_description": {
-        "fr": "Skill officiel de Canva : un flyer modifiable créé dans Canva depuis un brief, dates et contacts vérifiés. À ajouter avec le connecteur Canva.",
-        "en": "Official Canva skill: an editable flyer created in Canva from a brief, with dates and contacts checked. Added in Claude with the Canva connector."
+        "fr": "Skill officiel de Canva : un flyer modifiable créé dans Canva depuis un brief, dates et contacts vérifiés. À utiliser avec Canva branché à ton assistant.",
+        "en": "Official Canva skill: an editable flyer created in Canva from a brief, with dates and contacts checked. To use with Canva plugged into your assistant."
       },
       "audience": "everyone",
       "agents": [
@@ -11096,8 +11092,8 @@
         }
       ],
       "requires": {
-        "fr": "Dans Claude : le connecteur Canva ajouté et connecté, et l'exécution de code activée.",
-        "en": "In Claude: the Canva connector added and connected, and code execution turned on."
+        "fr": "Dans Claude : Canva branché à ton assistant, et l'exécution de code activée.",
+        "en": "In Claude: Canva plugged into your assistant, and code execution turned on."
       },
       "verified_on": "2026-11-26",
       "docs_url": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer",
@@ -11143,8 +11139,8 @@
             "en": "Published by Canva"
           },
           {
-            "fr": "Demande le connecteur Canva",
-            "en": "Needs the Canva connector"
+            "fr": "Demande Canva branché à ton assistant",
+            "en": "Needs Canva plugged into your assistant"
           },
           {
             "fr": "Format papier au choix",
@@ -11395,8 +11391,8 @@
         "en": "Turn this campaign visual into versions for Instagram, LinkedIn and Facebook, vertical and square included."
       },
       "meta_description": {
-        "fr": "Skill officiel de Canva : décline un visuel Canva dans les formats de chaque réseau social. S'ajoute dans Claude avec le connecteur Canva.",
-        "en": "Official Canva skill: turns one Canva visual into each social network's formats. Added in Claude with the Canva connector."
+        "fr": "Skill officiel de Canva : décline un visuel Canva dans les formats de chaque réseau social. S'ajoute dans Claude, avec Canva branché.",
+        "en": "Official Canva skill: turns one Canva visual into each social network's formats. Added in Claude, with Canva plugged in."
       },
       "audience": "everyone",
       "agents": [
@@ -11424,8 +11420,8 @@
         }
       ],
       "requires": {
-        "fr": "Dans Claude : le connecteur Canva ajouté et connecté, et l'exécution de code activée.",
-        "en": "In Claude: the Canva connector added and connected, and code execution turned on."
+        "fr": "Dans Claude : Canva branché à ton assistant, et l'exécution de code activée.",
+        "en": "In Claude: Canva plugged into your assistant, and code execution turned on."
       },
       "verified_on": "2026-11-26",
       "docs_url": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-resize-for-social-media",
@@ -11471,8 +11467,8 @@
             "en": "Published by Canva"
           },
           {
-            "fr": "Demande le connecteur Canva",
-            "en": "Needs the Canva connector"
+            "fr": "Demande Canva branché à ton assistant",
+            "en": "Needs Canva plugged into your assistant"
           },
           {
             "fr": "Sept réseaux couverts",
@@ -13104,20 +13100,20 @@
       "server": "figma-mcp",
       "category": "design-tools",
       "summary": {
-        "fr": "Travailler dans un tableau FigJam : post-its, sections, connecteurs.",
-        "en": "Work in a FigJam board: stickies, sections, connectors."
+        "fr": "Travailler dans un tableau FigJam : post-its, sections, flèches de liaison.",
+        "en": "Work in a FigJam board: stickies, sections, linking arrows."
       },
       "use_case": {
-        "fr": "Modifie un tableau FigJam : post-it, sections, connecteurs, formes, tableaux et blocs de code.",
-        "en": "Edits a FigJam board: stickies, sections, connectors, shapes, tables and code blocks."
+        "fr": "Modifie un tableau FigJam : post-it, sections, flèches de liaison, formes, tableaux et blocs de code.",
+        "en": "Edits a FigJam board: stickies, sections, linking arrows, shapes, tables and code blocks."
       },
       "example": {
         "fr": "Ajoute au tableau FigJam de l'atelier une section Idées avec des post-it.",
         "en": "Add an Ideas section with stickies to the workshop FigJam board."
       },
       "meta_description": {
-        "fr": "Skill officiel Figma pour Claude Code et Cursor : modifie un tableau FigJam : post-it, sections, connecteurs. Inclus au plugin Figma. Serveur : Figma MCP.",
-        "en": "Official Figma skill for Claude Code and Cursor: edits a FigJam board: stickies, sections, connectors. Included with the Figma plugin. Server: Figma MCP."
+        "fr": "Skill officiel Figma pour Claude Code et Cursor : modifie un tableau FigJam (post-it, sections, flèches). Inclus au plugin Figma. Serveur : Figma MCP.",
+        "en": "Official Figma skill for Claude Code and Cursor: edits a FigJam board (stickies, sections, arrows). Included with the Figma plugin. Server: Figma MCP."
       },
       "agents": [
         "claude-code",
@@ -14094,8 +14090,8 @@
         "en": "Turn these client call notes into a Notion summary, with decisions and actions."
       },
       "meta_description": {
-        "fr": "Skill de Notion : transforme des notes ou une discussion en page Notion propre (compte rendu, procédure, FAQ, décision). Demande le connecteur Notion.",
-        "en": "Notion skill: turns notes or a discussion into a clean Notion page (summary, how-to, FAQ, decision). Needs the Notion connector."
+        "fr": "Skill de Notion : transforme des notes en page Notion propre (compte rendu, procédure, FAQ, décision). Il faut Notion branché.",
+        "en": "Notion skill: turns notes or a discussion into a clean Notion page (summary, how-to, FAQ, decision). Needs Notion plugged into your assistant."
       },
       "audience": "everyone",
       "agents": [
@@ -14123,8 +14119,8 @@
         }
       ],
       "requires": {
-        "fr": "Dans Claude : le connecteur Notion ajouté et connecté, et l'exécution de code activée.",
-        "en": "In Claude: the Notion connector added and connected, and code execution turned on."
+        "fr": "Dans Claude : Notion branché à ton assistant, et l'exécution de code activée.",
+        "en": "In Claude: Notion plugged into your assistant, and code execution turned on."
       },
       "verified_on": "2026-11-26",
       "docs_url": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture",
@@ -14170,8 +14166,8 @@
             "en": "Published by Notion"
           },
           {
-            "fr": "Demande le connecteur Notion",
-            "en": "Needs the Notion connector"
+            "fr": "Demande Notion branché à ton assistant",
+            "en": "Needs Notion plugged into your assistant"
           },
           {
             "fr": "Écrit dans ton Notion",

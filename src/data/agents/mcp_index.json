@@ -76,8 +76,8 @@
     "host_name": "Airtable",
     "category": "project-management",
     "summary": {
-      "fr": "Le serveur officiel d'Airtable relie ton assistant à tes bases : enregistrements, tables, champs, interfaces et brouillons d'automatisations. Il peut aussi supprimer des enregistrements et des tables entières, et on peut le limiter à certaines bases.",
-      "en": "Airtable's official server connects your assistant to your bases: records, tables, fields, interfaces and automation drafts. It can also delete records and whole tables, and can be limited to chosen bases."
+      "fr": "Le serveur officiel d'Airtable relie ton assistant à tes bases : enregistrements, tables, champs, interfaces et brouillons d'automatisations. Il peut aussi supprimer des enregistrements et des tables entières, et on peut le limiter à certaines bases. Le connecteur, c'est le lien entre ton assistant et Airtable.",
+      "en": "Airtable's official server connects your assistant to your bases: records, tables, fields, interfaces and automation drafts. It can also delete records and whole tables, and can be limited to chosen bases. The connector is the link between your assistant and Airtable."
     },
     "card": {
       "fr": "Tes bases interrogées en langage courant.",
@@ -492,8 +492,8 @@
     "host_name": "Figma",
     "category": "design-tools",
     "summary": {
-      "fr": "Le serveur en ligne de Figma donne à ton assistant le contexte de tes designs (composants, variables, mise en page) et, en bêta, le droit de créer et de modifier dans tes fichiers. C'est le serveur à préférer : rien à installer.",
-      "en": "Figma's online server gives your assistant your designs' context (components, variables, layout) and, in beta, the ability to create and edit in your files. It is the one to prefer: nothing to install."
+      "fr": "Le serveur en ligne de Figma donne à ton assistant le contexte de tes designs : composants, variables, mise en page. En bêta, c'est-à-dire encore en test, il peut aussi créer et modifier dans tes fichiers. C'est le serveur à préférer : rien à installer.",
+      "en": "Figma's online server gives your assistant the context of your designs: components, variables, layout. In beta, meaning still in testing, it can also create and edit in your files. It is the server to prefer: nothing to install."
     },
     "card": {
       "fr": "Une maquette documentée, rien à installer.",
@@ -684,8 +684,8 @@
     "host_name": "Make",
     "category": "automation",
     "summary": {
-      "fr": "Le serveur officiel de Make transforme tes scénarios actifs en actions que ton assistant peut lancer ; sur un forfait payant, il peut aussi consulter et modifier scénarios, connexions et data stores. Make ne publie pas de liste nominative d'outils : ils dépendent de tes scénarios et des autorisations choisies.",
-      "en": "Make's official server turns your active scenarios into actions your assistant can run; on a paid plan it can also view and edit scenarios, connections and data stores. Make publishes no named tool list: tools depend on your scenarios and the permissions you grant."
+      "fr": "Le serveur officiel de Make transforme tes scénarios actifs en actions que ton assistant peut lancer. Sur un forfait payant, il peut aussi consulter et modifier scénarios, connexions et ses bases de données internes (data stores). Make ne publie pas de liste d'outils : elle dépend de tes scénarios et des autorisations choisies.",
+      "en": "Make's official server turns your active scenarios into actions your assistant can run. On a paid plan, it can also view and edit scenarios, connections and its internal databases (data stores). Make publishes no tool list: it depends on your scenarios and the permissions you choose."
     },
     "card": {
       "fr": "Tes scénarios lancés en une phrase.",
@@ -843,8 +843,8 @@
     "host_name": "Notion",
     "category": "organization",
     "summary": {
-      "fr": "Le serveur officiel de Notion donne à ton assistant l'accès à tes pages, bases de données, commentaires, fichiers et agenda Notion. Il peut lire, créer, modifier et mettre à la corbeille, toujours dans la limite de tes droits.",
-      "en": "Notion's official server gives your assistant access to your Notion pages, databases, comments, files and calendar. It can read, create, edit and move things to trash, always within your own permissions."
+      "fr": "Le serveur officiel de Notion donne à ton assistant l'accès à tes pages, bases de données, commentaires, fichiers et agenda Notion. Il peut lire, créer, modifier et mettre à la corbeille, toujours dans la limite de tes droits. Le connecteur, c'est le lien entre ton assistant et Notion.",
+      "en": "Notion's official server gives your assistant access to your Notion pages, databases, comments, files and calendar. It can read, create, edit and move things to trash, always within your own permissions. The connector is the link between your assistant and Notion."
     },
     "card": {
       "fr": "Ton IA retrouve et résume tes pages Notion.",
@@ -931,8 +931,8 @@
     "host_name": "Shopify",
     "category": "nocode-web",
     "summary": {
-      "fr": "Shopify propose des intégrations officielles pour Claude, ChatGPT, Gemini, Copilot et d'autres assistants : lire commandes et statistiques, créer produits, collections et réductions, modifier un thème. Remboursements, paiements et réglages de la boutique restent bloqués, même avec l'accès en écriture.",
-      "en": "Shopify offers official integrations for Claude, ChatGPT, Gemini, Copilot and other assistants: read orders and analytics, create products, collections and discounts, edit a theme. Refunds, payments and store settings stay blocked, even with write access."
+      "fr": "Shopify propose des intégrations officielles pour Claude, ChatGPT, Gemini, Copilot et d'autres assistants : lire commandes et statistiques, créer produits, collections et réductions, modifier un thème. Remboursements, paiements et réglages de la boutique restent bloqués, même avec l'accès en écriture. Le connecteur, c'est le lien entre ton assistant et Shopify.",
+      "en": "Shopify offers official integrations for Claude, ChatGPT, Gemini, Copilot and other assistants: read orders and analytics, create products, collections and discounts, edit a theme. Refunds, payments and store settings stay blocked, even with write access. The connector is the link between your assistant and Shopify."
     },
     "card": {
       "fr": "Ventes en une question, sans accès aux paiements.",
@@ -1231,8 +1231,8 @@
     "host_name": "Webflow",
     "category": "nocode-web",
     "summary": {
-      "fr": "Le serveur officiel de Webflow laisse ton assistant lire et modifier ton site (pages, styles, composants, CMS, fichiers), puis le publier en ligne. Les droits se donnent site par site, par le propriétaire ou un administrateur.",
-      "en": "Webflow's official server lets your assistant read and edit your site (pages, styles, components, CMS, assets), then publish it live. Access is granted site by site, by the owner or an admin."
+      "fr": "Le serveur officiel de Webflow laisse ton assistant lire et modifier ton site (pages, styles, composants, CMS, fichiers), puis le publier en ligne. Les droits se donnent site par site, par le propriétaire ou un administrateur. Le connecteur, c'est le lien entre ton assistant et Webflow.",
+      "en": "Webflow's official server lets your assistant read and edit your site (pages, styles, components, CMS, assets), then publish it live. Access is granted site by site, by the owner or an admin. The connector is the link between your assistant and Webflow."
     },
     "card": {
       "fr": "Le CMS rangé, les liens cassés traqués.",
