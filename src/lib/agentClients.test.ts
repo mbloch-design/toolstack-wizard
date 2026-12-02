@@ -61,7 +61,7 @@ describe("technical sheet and sources", () => {
 
   it("merges near-duplicate sources and labels them shortly", () => {
     const links = sourceLinks(notion.sources, "fr");
-    expect(links.map((l) => l.label)).toEqual(["Présentation", "Connexion et forfaits", "Liste des outils", "Répertoire Claude"]);
+    expect(links.map((l) => l.label)).toEqual(["Présentation", "Connexion et forfaits", "Liste des outils", "La fiche dans Claude"]);
     expect(links[0].domain).toBe("developers.notion.com");
   });
 

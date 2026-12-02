@@ -162,7 +162,7 @@ export function plugCard(sheet: McpSheet, client: ClientId, toolName: string, la
   const paste = (type: InstallRow["type"]) => CLIENTS[client].paste?.[type];
   if (client === "claude" && sheet.claude_directory) {
     // Claude's own directory page (read on 17/11/2026): one click to add it from Claude.
-    steps.push({ text: t(`Ouvre la page de ${toolName} dans le répertoire de Claude et ajoute le connecteur.`, `Open ${toolName}'s page in Claude's directory and add the connector.`), action: { kind: "open", href: sheet.claude_directory.url, label: t("Ouvrir dans Claude", "Open in Claude") } });
+    steps.push({ text: t(`Dans Claude, ouvre la fiche ${toolName} des connecteurs et lance la connexion. Le connecteur, c'est le lien entre ton assistant et ${toolName}.`, `In Claude, open the ${toolName} page in the connectors and start the connection. The connector is the link between your assistant and ${toolName}.`), action: { kind: "open", href: sheet.claude_directory.url, label: t("Ouvrir dans Claude", "Open in Claude") } });
   } else if (row?.type === "url" && !(client === "any" || (client === "claude" && isAddress(row.value)))) {
     steps.push({ text: t(`Ouvre la page de ${toolName} dans ${who} et accepte l'ajout.`, `Open ${toolName}'s page in ${who} and accept.`), action: { kind: "open", href: row.value, label: t(`Ouvrir dans ${who}`, `Open in ${who}`) } });
   } else if (row) {

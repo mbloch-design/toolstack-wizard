@@ -3140,8 +3140,48 @@
   display: flex;
   gap: var(--tt-space-3);
   align-items: center;
+  width: 180px;
   color: var(--tt-ink);
   font: var(--tt-action-link-font);
+  white-space: nowrap;
+}
+
+/* The row is the trigger: hand and a soft ground on hover; the chevron sits in the last narrow column. */
+.permRow[data-clickable] {
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+  cursor: pointer;
+}
+
+.permRow[data-clickable]:hover {
+  background: var(--tt-tile);
+}
+
+.permToggle {
+  width: 72px;
+  text-align: end;
+}
+
+.permButton {
+  composes: focus from "../atoms.module.css";
+  display: inline-flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+  min-height: var(--tt-tap);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.permChevron {
+  flex: none;
+  transition: transform var(--tt-dur-fast, 150ms) ease;
+}
+
+.permRow[data-open] .permChevron {
+  transform: rotate(180deg);
 }
 
 .permIcon {
@@ -3161,7 +3201,7 @@
 }
 
 .permDetail td {
-  padding: 0 0 var(--tt-space-4);
+  padding: 0;
 }
 
 .actionList {
@@ -3192,10 +3232,12 @@
 }
 
 .permCut {
+  display: flex;
+  gap: var(--tt-space-2);
+  align-items: center;
   margin: 0;
   color: var(--tt-ink);
-  font: var(--tt-text-font);
-  letter-spacing: var(--tt-text-tracking);
+  font: var(--tt-action-link-font);
 }
 
 .permNotes {
@@ -3230,7 +3272,13 @@
 
   .permRow > .permKind {
     display: flex;
+    width: auto;
     padding-top: var(--tt-space-4);
+  }
+
+  .permRow > .permToggle {
+    width: auto;
+    text-align: start;
   }
 
   .actionRow {

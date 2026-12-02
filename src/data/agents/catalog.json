@@ -5884,7 +5884,7 @@
           "url": "https://developers.make.com/mcp-server/connect-using-oauth/usage-with-claude"
         },
         {
-          "label": "Make — Skills",
+          "label": "Make — skills",
           "url": "https://skills.make.com/"
         },
         {
@@ -7275,32 +7275,32 @@
         {
           "name": "notion-convert-page-to-skill",
           "kind": "write",
-          "fr": "Transformer une page d'instructions en Skill",
-          "en": "Turn an instructions page into a Skill"
+          "fr": "Transformer une page d'instructions en skill",
+          "en": "Turn an instructions page into a skill"
         },
         {
           "name": "notion-download-skill",
           "kind": "read",
-          "fr": "Exporter une Skill",
-          "en": "Export a Skill"
+          "fr": "Exporter un skill",
+          "en": "Export a skill"
         },
         {
           "name": "notion-upload-skill",
           "kind": "write",
-          "fr": "Importer une Skill",
-          "en": "Import a Skill"
+          "fr": "Importer un skill",
+          "en": "Import a skill"
         },
         {
           "name": "notion-get-enabled-skills",
           "kind": "read",
-          "fr": "Voir les Skills actives",
-          "en": "See enabled Skills"
+          "fr": "Voir les skills actifs",
+          "en": "See enabled skills"
         },
         {
           "name": "notion-update-enabled-skills",
           "kind": "write",
-          "fr": "Activer ou désactiver des Skills",
-          "en": "Enable or disable Skills"
+          "fr": "Activer ou désactiver des skills",
+          "en": "Enable or disable skills"
         },
         {
           "name": "notion-memory-search",
@@ -7499,14 +7499,14 @@
           "url": "https://developers.notion.com/guides/mcp/mcp-supported-tools"
         },
         {
-          "label": "Répertoire Claude (relevé le 17/11/2026)",
+          "label": "Fiche Notion dans Claude (relevé le 17/11/2026)",
           "url": "https://claude.ai/directory/notion"
         }
       ],
       "advice": {
         "verdict": {
-          "fr": "Tes clients et tes projets vivent déjà dans Notion ? Branche-le. Ton assistant y cherche, résume et rédige pour toi, sans que tu paies Notion AI.",
-          "en": "Do your clients and projects already live in Notion? Plug it in. Your assistant searches, sums up and writes for you, without you paying for Notion AI.",
+          "fr": "Tes clients et tes projets vivent déjà dans Notion ? Branche ton assistant dessus. Il y cherche, résume et rédige pour toi, sans que tu paies Notion AI.",
+          "en": "Do your clients and projects already live in Notion? Plug your assistant into it. Your assistant searches, sums up and writes for you, without you paying for Notion AI.",
           "source": "https://developers.notion.com/guides/mcp/get-started-with-mcp"
         },
         "intro": {
@@ -7594,8 +7594,8 @@
               "fr": "Dans ChatGPT, prévois de cliquer",
               "en": "In ChatGPT, expect to click"
             },
-            "fr": "ChatGPT demande ton accord à chaque modification. Pour vingt fiches, travaille par petits lots.",
-            "en": "ChatGPT asks your approval for every change. For twenty records, work in small batches.",
+            "fr": "Dans ChatGPT, travaille par petits lots : il demande ton accord à chaque modification.",
+            "en": "In ChatGPT, work in small batches: it asks your approval for every change.",
             "source": "https://community.openai.com/t/trusted-approval-policy-for-repeated-connector-write-actions/1381447",
             "community": true,
             "icon": "click"
@@ -9107,7 +9107,7 @@
           "url": "https://docs.stripe.com/agents/plugin.md"
         },
         {
-          "label": "Stripe Docs — Skills",
+          "label": "Stripe Docs — skills",
           "url": "https://docs.stripe.com/skills.md"
         },
         {
@@ -10160,7 +10160,7 @@
           "url": "https://developers.webflow.com/mcp/tools/data-tools"
         },
         {
-          "label": "Webflow Developers — Skills",
+          "label": "Webflow Developers — skills",
           "url": "https://developers.webflow.com/mcp/reference/skills"
         },
         {

@@ -40,7 +40,7 @@ const chapters = (root: HTMLElement) => [...root.querySelectorAll<HTMLElement>("
 /** The actions list sits under a fold (« Voir les 70 actions »): the stories that read it open it first. */
 const openActions = async (root: HTMLElement) => {
   // One fold per kind of action in the permissions table (and a nested one past 8): open them all.
-  for (const fold of [...root.querySelectorAll<HTMLButtonElement>("button[aria-expanded]")].filter((b) => /Voir les \d+ actions|See the \d+ actions/.test(b.textContent ?? "") || /^Voir les \d+ autres$|^See the other \d+$/.test((b.textContent ?? "").trim()))) {
+  for (const fold of [...root.querySelectorAll<HTMLButtonElement>("button[aria-expanded]")].filter((b) => /voir les \d+ actions|see the \d+ actions/i.test(`${b.getAttribute("aria-label") ?? ""} ${b.textContent ?? ""}`) || /^Voir les \d+ autres$|^See the other \d+$/.test((b.textContent ?? "").trim()))) {
     if (fold.getAttribute("aria-expanded") === "false") { await userEvent.click(fold); await new Promise((resolve) => setTimeout(resolve, 300)); }
   }
 };
@@ -96,7 +96,7 @@ export const Notion: Story = {
     // The permissions table: one row per kind of action, a caption, headed columns and rows (lot 15).
     const perms = canvasElement.querySelector<HTMLTableElement>("table[class*=permTable]")!;
     await expect(perms.querySelector("caption")).not.toBeNull();
-    await expect(perms.querySelectorAll("th[scope=col]").length).toBe(3);
+    await expect(perms.querySelectorAll("th[scope=col]").length).toBe(4);
     await expect(perms.querySelectorAll("tr[class*=permRow]").length).toBe(4);
     // The plan detail lives in the « Si ça ne marche pas » fold, said once.
     await expect(canvas.getByText(fr ? /Tu ne peux pas lancer la connexion/ : /Can't start the connection/)).toBeInTheDocument();
@@ -157,7 +157,7 @@ export const Notion: Story = {
     await userEvent.unhover(menu);
 
     // Each kind of action unfolds into its dense list; past 8 a second fold shows the rest.
-    await expect(canvas.getByRole("button", { name: fr ? /^Voir les 38 actions/ : /^See the 38 actions/ })).toBeVisible();
+    await expect(canvas.getByRole("button", { name: fr ? /Lire.*voir les 38 actions/ : /Read.*see the 38 actions/ })).toBeVisible();
     await expect(canvas.getAllByRole("link", { name: fr ? /liste des outils/i : /list of tools/i })).toHaveLength(1);
     await expect(canvas.getByRole("link", { name: fr ? /signaler une erreur/i : /report an error/i })).toHaveAttribute("href", REPORT);
   },
@@ -175,7 +175,7 @@ export const NotionActions: Story = {
     await expect(row.getBoundingClientRect().height).toBeLessThan(80);
     // One row per kind in the table, in the order read, edit, delete, send.
     const kinds = [...control.querySelectorAll("th[scope=row]")].map((th) => th.textContent);
-    await expect(kinds).toEqual(fr ? ["Lecture seule", "Modifie tes données", "Supprime des données", "Envoie en ton nom"] : ["Read only", "Edits your data", "Deletes data", "Sends in your name"]);
+    await expect(kinds).toEqual(fr ? ["Lire", "Modifier", "Supprimer", "Envoyer en ton nom"] : ["Read", "Edit", "Delete", "Send in your name"]);
   },
 };
 /** A payment: « Engage un paiement » with its actions in view, its icon in the alert colour. */

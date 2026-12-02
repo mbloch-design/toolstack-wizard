@@ -65,11 +65,11 @@ export function toolsSummary(tools: Tool[], lang: Lang) {
 }
 
 /** A source, short and in the reader's language (« Liste des outils »), with its domain; the vendor's title stays in the data. */
-export function sourceLinks(sources: { label: string; url: string }[], lang: Lang) {
+export function sourceLinks(sources: { label: string; url: string }[], lang: Lang, toolName?: string) {
   const t = (fr: string, en: string) => (lang === "en" ? en : fr);
   const short = (label: string, url: string) => {
     const said = `${label} ${url}`;
-    if (/claude\.ai\/directory/.test(url)) return t("Répertoire Claude", "Claude directory");
+    if (/claude\.ai\/directory/.test(url)) return toolName ? t(`La fiche ${toolName} dans Claude`, `The ${toolName} page in Claude`) : t("La fiche dans Claude", "The page in Claude");
     if (/supported tools|tools?\b|reference/i.test(label)) return t("Liste des outils", "List of tools");
     if (/github|readme|repo/i.test(said)) return t("Code source", "Source code");
     if (/skill/i.test(label)) return t("Skills", "Skills");
