@@ -98,7 +98,7 @@ export const Notion: Story = {
     await expect(canvas.queryByText(fr ? /^Et aussi\s:/ : /^And also:/)).toBeNull();
     await expect(canvas.getByRole("button", { name: fr ? /^Voir les 20 autres actions/ : /^Show the 20 other actions/ }).closest("table")).not.toBeNull();
     // The plan detail lives in the « Si ça ne marche pas » fold, said once.
-    await expect(canvas.getByText(fr ? /Sur Business et Enterprise/ : /On Business and Enterprise/)).toBeInTheDocument();
+    await expect(canvas.getByText(fr ? /Pas de bouton « Connecter »/ : /No “Connect” button/)).toBeInTheDocument();
     // Each situation says what it gains (19/11), in place of the first requests and their check.
     // A situation (19/11, after Apple's cards): a light grey box, the situation as eyebrow, the headline (h3), the
     // request at the foot and a round copy button that has a name.

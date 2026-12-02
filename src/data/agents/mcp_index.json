@@ -847,8 +847,8 @@
       "en": "Notion's official server gives your assistant access to your Notion pages, databases, comments, files and calendar. It can read, create, edit and move things to trash, always within your own permissions."
     },
     "card": {
-      "fr": "Tes pages retrouvées et résumées, sans Notion AI.",
-      "en": "Your pages found and summed up, no Notion AI."
+      "fr": "Ton IA retrouve et résume tes pages Notion.",
+      "en": "Your AI finds and sums up your Notion pages."
     },
     "status": "ga",
     "transport": "remote",
@@ -911,12 +911,12 @@
       "admin_controls"
     ],
     "for": {
-      "fr": "Tu ranges déjà tes notes, tes clients ou tes projets dans Notion et tu perds du temps à les retrouver.",
-      "en": "You already keep your notes, clients or projects in Notion and lose time finding them again."
+      "fr": "Tu ranges tes clients, tes projets ou tes notes dans Notion, et tu perds du temps à les retrouver.",
+      "en": "You keep your clients, projects or notes in Notion, and lose time finding them."
     },
     "not_for": {
-      "fr": "Tu n'as qu'un accès invité dans l'espace d'un client : les invités ne peuvent pas se connecter.",
-      "en": "You are a guest in a client's workspace: guests cannot connect."
+      "fr": "Tes infos sont éparpillées entre plusieurs outils : rassemble-les d'abord.",
+      "en": "Your info is scattered across several tools: bring it together first."
     },
     "tools": 70,
     "skills": 2,

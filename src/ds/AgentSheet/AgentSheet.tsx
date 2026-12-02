@@ -168,9 +168,8 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
             {/* 2. Plug it in, right after the head: one level of tabs, then the copy for the assistant. */}
             <Chapter id={plugId} chapter="plug" width="wide" title={t(`Brancher ${toolName}`, `Plug in ${toolName}`)} action={<CopyMenu sheet={sheet} lang={lang} toolName={toolName} pageUrl={pageUrl} />}>
               <PlugChapter sheet={sheet} lang={lang} toolName={toolName} />
-              {(sheet.troubleshoot || sheet.plan_words?.advanced) && <div className={styles.plugFoot}><Disclosure label={t("Si ça ne marche pas", "If it does not work")}>
+              {sheet.troubleshoot && <div className={styles.plugFoot}><Disclosure label={t("Si ça ne marche pas", "If it does not work")}>
                 <ul className={styles.sentences}>
-                  {sheet.plan_words?.advanced && <li className={styles.reading}>{t("Selon ton forfait. ", "Depending on your plan. ")}{raise(say(lang, sheet.plan_words.advanced).replace(/^(En plus, |On top, )/, ""))}</li>}
                   {(sheet.troubleshoot ?? []).map((line) => <li key={line.fr} className={styles.reading}>{say(lang, line)}</li>)}
                 </ul>
               </Disclosure></div>}
@@ -1278,7 +1277,7 @@ function ControlColumns({ sheet, lang }: { sheet: McpSheet; lang: Lang }) {
       </ul>
       {sheet.tools_note && <p className={styles.meta}>{say(lang, sheet.tools_note)}</p>}
       {tools.length > 0
-        ? <Fold label={t(`Voir les ${tools.length} actions (avec leur identifiant)`, `See the ${tools.length} actions (with their identifier)`)}><p className={styles.meta}>{t("Actions telles que l'éditeur les documente.", "Actions as the vendor documents them.")}</p><Table labelledBy={`${id}-can`} columns={[t("Action et identifiant", "Action and identifier"), ""]} sections={sections} /></Fold>
+        ? <Fold label={t(`Voir les ${tools.length} actions (avec leur identifiant)`, `See the ${tools.length} actions (with their identifier)`)}><Table labelledBy={`${id}-can`} columns={[t("Action et identifiant", "Action and identifier"), ""]} sections={sections} /></Fold>
         : <Table labelledBy={`${id}-can`} columns={[t("Action", "Action"), t("Effet", "Effect")]} sections={sections} />}
     </section>
   );

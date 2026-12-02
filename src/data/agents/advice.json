@@ -403,12 +403,12 @@
       }
     ],
     "for": {
-      "fr": "Tu ranges déjà tes notes, tes clients ou tes projets dans Notion et tu perds du temps à les retrouver.",
-      "en": "You already keep your notes, clients or projects in Notion and lose time finding them again."
+      "fr": "Tu ranges tes clients, tes projets ou tes notes dans Notion, et tu perds du temps à les retrouver.",
+      "en": "You keep your clients, projects or notes in Notion, and lose time finding them."
     },
     "verdict": {
-      "fr": "Si tes clients et tes projets vivent déjà dans Notion et que tu utilises Claude ou ChatGPT, branche-le : ton assistant cherche, résume et rédige directement dans tes pages.",
-      "en": "If your clients and projects already live in Notion and you use Claude or ChatGPT, plug it in: your assistant searches, summarises and writes straight in your pages."
+      "fr": "Tes clients et tes projets vivent déjà dans Notion ? Branche-le. Ton assistant y cherche, résume et rédige pour toi, sans que tu paies Notion AI.",
+      "en": "Do your clients and projects already live in Notion? Plug it in. Your assistant searches, sums up and writes for you, without you paying for Notion AI."
     },
     "situation": {
       "title": {

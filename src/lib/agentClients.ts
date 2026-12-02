@@ -185,7 +185,7 @@ export function plugCard(sheet: McpSheet, client: ClientId, toolName: string, la
     steps.push({ text: t(`Ouvre le lien dans VS Code et confirme l'installation de ${toolName}.`, `Open the link in VS Code and confirm installing ${toolName}.`), action: { kind: "open", href: vsCodeInstallLink(sheet)!, label: t("Ouvrir dans VS Code", "Open in VS Code") } });
   } else if (way && (way.how === "connector" || way.how === "plugin")) {
     steps.push({ text: way.how === "connector"
-      ? t(`Dans ${who}, ouvre la liste des connecteurs et choisis ${toolName}.`, `In ${who}, open the list of connectors and pick ${toolName}.`)
+      ? t(`Dans ${who}, ouvre la fiche ${toolName} des connecteurs et clique sur « Connecter ».`, `In ${who}, open the ${toolName} page in the connectors and click “Connect”.`)
       : t(`Dans ${who}, ajoute l'application ${toolName} depuis la liste des applications.`, `In ${who}, add the ${toolName} app from the list of apps.`) });
   } else {
     const address = sheet.install.filter(isCopyRow).find((r) => r.client === "any" && r.type === "url");
@@ -201,9 +201,9 @@ export function plugCard(sheet: McpSheet, client: ClientId, toolName: string, la
   const example = sheet.examples?.[0];
   const auth = sheet.auth ?? [];
   const sign = auth.includes("oauth")
-    ? t(`Connecte ton compte ${toolName} et lis les accès demandés.`, `Connect your ${toolName} account and read the access requested.`)
+    ? t(`Connecte ton compte ${toolName}. ${who} te montre ce qu'il pourra voir : lis avant d'accepter.`, `Connect your ${toolName} account. ${who} shows what it will be able to see: read before accepting.`)
     : auth.includes("key") ? t(`Crée une clé d'accès dans ${toolName} et donne-la quand elle est demandée.`, `Create an access key in ${toolName} and give it when asked.`) : "";
-  const check: PlugStep | null = example ? { text: t("Vérifie en lui demandant :", "Check it by asking:"), prompt: example } : null;
+  const check: PlugStep | null = example ? { text: t("Pour tester, demande-lui :", "To test it, ask:"), prompt: example } : null;
   if (sign && check && steps.length + 2 > 4) steps.push({ ...check, text: `${sign} ${check.text}` });
   else {
     if (sign) steps.push({ text: sign });
