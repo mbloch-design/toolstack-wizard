@@ -484,14 +484,12 @@ Situations:
 
 Tips:
 - One record first, then the batch: Before a bulk update, try it on a single record and read what it proposes. Bulk changes go in small batches anyway.
-- At a client's, admin first: Only Super Admins can connect it without prior approval. On a client's HubSpot account, ask them to approve the connector before you start.
-- New rights, reconnect: When the admin opens up new data, the assistant doesn't see it right away. Disconnect and reconnect the connector.
 
 Pitfalls:
-- One HubSpot account only: A Claude account connects to one HubSpot account at a time. If you work in several clients' HubSpot, expect some juggling. Workaround: Before switching clients, disconnect and reconnect the right account. Then ask the assistant which account it sees.
-- No deleting, no invoices: It deletes no records, and invoices, orders or subscriptions stay read-only. Workaround: Do the clean-up and the billing directly in HubSpot.
-- Notes and tasks refused: One user reports notes and tasks failing with an authorisation error, while contacts and deals went through. Workaround: Check the connector's granted permissions with the admin, reconnect it, and meanwhile add the note in HubSpot. (user feedback)
-- Sensitive Data, inbox closed: If Sensitive Data is turned on for the account, it can no longer read inbox conversations. Workaround: To sum up a client exchange, open the conversation in HubSpot and paste the gist into your request.
+- The connector is waiting for approval?: Only super admins can plug the connector in without prior approval. Workaround: On a client's account, ask them to approve it.
+- Do you work for several clients?: A Claude account connects to one HubSpot account at a time. If you work in several clients' HubSpot, expect some juggling. Workaround: Before switching clients, disconnect and reconnect the right account. Then ask the assistant which account it sees.
+- Notes and tasks refused?: One user reports notes and tasks failing with an authorisation error, while contacts and deals went through. Workaround: Check the connector's granted permissions with the admin, reconnect it, and meanwhile add the note in HubSpot. (user feedback)
+- Conversations unreadable?: If Sensitive Data is turned on for the account, it can no longer read inbox conversations. Workaround: To sum up a client exchange, open the conversation in HubSpot and paste the gist into your request.
 
 #### FR
 
@@ -504,14 +502,12 @@ Situations :
 
 Conseils :
 - Une fiche d'abord, le lot ensuite : Avant une mise à jour en série, essaie sur une seule fiche et relis ce qu'il propose. Les modifications en masse se font de toute façon par petits lots.
-- Chez un client, l'admin d'abord : Seuls les super administrateurs peuvent brancher le connecteur sans validation préalable. Sur le compte HubSpot d'un client, demande-lui d'approuver le connecteur avant de te lancer.
-- Nouveaux droits, nouvelle connexion : Quand l'administrateur ouvre l'accès à de nouvelles données, l'assistant ne les voit pas tout de suite. Déconnecte puis reconnecte le connecteur.
 
 Pièges :
-- Un seul compte HubSpot : Un compte Claude ne se branche qu'à un compte HubSpot à la fois. Si tu travailles dans le HubSpot de plusieurs clients, il faut jongler. Parade : Avant de changer de client, déconnecte puis reconnecte le bon compte. Ensuite, demande à l'assistant quel compte il voit.
-- Ni suppression ni factures : Il ne supprime aucune fiche, et factures, commandes ou abonnements restent en lecture seule. Parade : Fais le ménage et la facturation directement dans HubSpot.
-- Notes et tâches refusées : Un utilisateur signale que les notes et les tâches échouaient sur une erreur d'autorisation, alors que contacts et transactions passaient. Parade : Vérifie avec l'administrateur les droits accordés au connecteur, reconnecte-le, et en attendant ajoute la note dans HubSpot. (retour d'utilisateurs)
-- Données sensibles, conversations fermées : Si l'option « Données sensibles » est activée sur le compte, il ne peut plus lire les conversations de la boîte de réception. Parade : Pour résumer un échange avec un client, ouvre la conversation dans HubSpot et colle l'essentiel dans ta demande.
+- Le connecteur attend une validation ? : Seuls les super administrateurs peuvent brancher le connecteur sans validation préalable. Parade : Sur le compte d'un client, demande-lui de l'approuver.
+- Tu travailles pour plusieurs clients ? : Un compte Claude ne se branche qu'à un compte HubSpot à la fois. Si tu travailles dans le HubSpot de plusieurs clients, il faut jongler. Parade : Avant de changer de client, déconnecte puis reconnecte le bon compte. Ensuite, demande à l'assistant quel compte il voit.
+- Notes et tâches refusées ? : Un utilisateur signale que les notes et les tâches échouaient sur une erreur d'autorisation, alors que contacts et transactions passaient. Parade : Vérifie avec l'administrateur les droits accordés au connecteur, reconnecte-le, et en attendant ajoute la note dans HubSpot. (retour d'utilisateurs)
+- Conversations illisibles ? : Si l'option « Données sensibles » est activée sur le compte, il ne peut plus lire les conversations de la boîte de réception. Parade : Pour résumer un échange avec un client, ouvre la conversation dans HubSpot et colle l'essentiel dans ta demande.
 
 Sources:
 - https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server
