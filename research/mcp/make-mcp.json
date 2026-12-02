@@ -96,12 +96,6 @@
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "Au-delà de 25 secondes, l'assistant n'attend plus la réponse, mais le scénario continue jusqu'à 40 minutes dans Make : demande le résultat ensuite.",
-      "en": "Past 25 seconds the assistant stops waiting for the answer, but the scenario keeps running for up to 40 minutes in Make: ask for the result afterwards."
-    }
-  ],
   "verified_on": "2026-11-16",
   "transport": "remote",
   "auth": [
@@ -331,28 +325,6 @@
         "source": "https://help.make.com/make-mcp-server",
         "community": false,
         "icon": "settings"
-      },
-      {
-        "title": {
-          "fr": "Lancer d'abord, gérer plus tard",
-          "en": "Run first, manage later"
-        },
-        "fr": "À la connexion, ne coche que les autorisations de lancement si tu ne veux pas qu'il touche à tes scénarios. La gestion s'ajoute le jour où tu en as besoin.",
-        "en": "When connecting, only tick the run permissions if you don't want it touching your scenarios. Management can be added the day you need it.",
-        "source": "https://help.make.com/make-mcp-server",
-        "community": false,
-        "icon": "rights"
-      },
-      {
-        "title": {
-          "fr": "Une boîte à outils sur mesure",
-          "en": "A made-to-measure toolbox"
-        },
-        "fr": "Pour n'exposer que quelques scénarios, passe par une boîte à outils MCP : tu choisis lesquels, et tu marques en lecture seule ceux qui ne modifient rien.",
-        "en": "To expose only a few scenarios, use an MCP toolbox: you pick which ones, and mark as read-only those that change nothing.",
-        "source": "https://help.make.com/mcp-toolboxes",
-        "community": false,
-        "icon": "limit"
       }
     ],
     "pitfalls": [
@@ -454,6 +426,12 @@
         "fr": "lancer un scénario actif, en modifier un, inviter des membres",
         "en": "run an active scenario, edit one, invite members"
       }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Au-delà de 25 secondes, l'assistant n'attend plus la réponse, mais le scénario continue jusqu'à 40 minutes dans Make : demande le résultat ensuite.",
+      "en": "Past 25 seconds the assistant stops waiting for the answer, but the scenario keeps running for up to 40 minutes in Make: ask for the result afterwards."
     }
   ]
 }

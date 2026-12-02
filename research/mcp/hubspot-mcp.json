@@ -104,16 +104,6 @@
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "Les outils disponibles dépendent de ton abonnement et de tes droits. Demande à l'assistant ce que ton compte lui permet.",
-      "en": "The tools available depend on your subscription and rights. Ask the assistant what your account allows it to do."
-    },
-    {
-      "fr": "Après l'ajout d'autorisations, reconnecte ton assistant à HubSpot.",
-      "en": "After permissions are added, reconnect your assistant to HubSpot."
-    }
-  ],
   "verified_on": "2026-11-16",
   "status": "ga",
   "transport": "remote",
@@ -400,8 +390,8 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Ton suivi commercial vit dans HubSpot ? Branche ton assistant dessus. Il lit contacts et transactions et met tes fiches à jour, même avec les outils gratuits. Il ne supprime rien, et la création ou la modification d'une fiche attend ton accord.",
-      "en": "Does your sales follow-up live in HubSpot? Plug your assistant into it. It reads contacts and deals and updates your records, even on the free tools. It deletes nothing, and creating or editing a record waits for your go-ahead.",
+      "fr": "Ton suivi commercial vit dans HubSpot ? Branche ton assistant dessus : il lit contacts et transactions et met tes fiches à jour, même avec les outils gratuits. Il ne supprime rien, et toute modification attend ton accord.",
+      "en": "Does your sales follow-up live in HubSpot? Plug your assistant into it: it reads contacts and deals and updates your records, even on the free tools. It deletes nothing, and every change waits for your go-ahead.",
       "source": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server"
     },
     "intro": {
@@ -462,17 +452,6 @@
       }
     ],
     "tips": [
-      {
-        "title": {
-          "fr": "L'écriture sous approbation",
-          "en": "Writing behind approval"
-        },
-        "fr": "HubSpot le recommande lui-même : règle les outils d'écriture sur « Approbation requise ». En « Toujours autoriser », les modifications passent sans te demander.",
-        "en": "HubSpot itself recommends it: set write tools to “Needs approval”. On “Always allow”, edits go through without asking you.",
-        "source": "https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt",
-        "community": false,
-        "icon": "approve"
-      },
       {
         "title": {
           "fr": "Une fiche d'abord, le lot ensuite",
@@ -609,6 +588,16 @@
         "fr": "publier une page ou un article, programmer un post social",
         "en": "publish a page or a blog post, schedule a social post"
       }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Les outils disponibles dépendent de ton abonnement et de tes droits. Demande à l'assistant ce que ton compte lui permet.",
+      "en": "The tools available depend on your subscription and rights. Ask the assistant what your account allows it to do."
+    },
+    {
+      "fr": "Après l'ajout d'autorisations, reconnecte ton assistant à HubSpot.",
+      "en": "After permissions are added, reconnect your assistant to HubSpot."
     }
   ]
 }

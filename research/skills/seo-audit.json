@@ -274,7 +274,9 @@
     "scripts": [],
     "runs": [],
     "packages": [],
-    "network": [],
+    "network": [
+      "lecture de pages web : l'adresse d'un site que tu fournis"
+    ],
     "license": {
       "id": "Apache-2.0",
       "redistribute": true

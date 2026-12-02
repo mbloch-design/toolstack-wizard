@@ -86,12 +86,6 @@
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "Une fois la limite du jour atteinte, le serveur répond « RATE_LIMIT_EXCEEDED » ; elle ne se réinitialise pas, il faut attendre.",
-      "en": "Once the daily limit is reached, the server answers “RATE_LIMIT_EXCEEDED”; the limit cannot be reset, so you have to wait."
-    }
-  ],
   "verified_on": "2026-11-18",
   "transport": "remote",
   "auth": [
@@ -690,17 +684,6 @@
       },
       {
         "title": {
-          "fr": "L'écriture sous ton approbation",
-          "en": "Write actions need your approval"
-        },
-        "fr": "Dans les réglages de ton assistant, laisse la lecture libre. Garde la création, la modification et l'envoi de messages sous ton approbation.",
-        "en": "In your assistant's settings, let it read freely. Keep creating, editing and sending messages behind your approval.",
-        "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
-        "community": false,
-        "icon": "approve"
-      },
-      {
-        "title": {
           "fr": "Le répétitif aux automatisations",
           "en": "Repetitive work to Automations"
         },
@@ -824,6 +807,12 @@
         "fr": "envoyer un message de chat en ton nom",
         "en": "send a chat message in your name"
       }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Une fois la limite du jour atteinte, le serveur répond « RATE_LIMIT_EXCEEDED » ; elle ne se réinitialise pas, il faut attendre.",
+      "en": "Once the daily limit is reached, the server answers “RATE_LIMIT_EXCEEDED”; the limit cannot be reset, so you have to wait."
     }
   ]
 }

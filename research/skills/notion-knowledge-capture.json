@@ -306,5 +306,9 @@
         "url": "https://www.skills.sh/makenotion/claude-code-notion-plugin/notion-knowledge-capture/security/snyk"
       }
     ]
+  },
+  "cost_note": {
+    "fr": "Il faut un compte Notion branché à ton assistant.",
+    "en": "It needs a Notion account plugged into your assistant."
   }
 }

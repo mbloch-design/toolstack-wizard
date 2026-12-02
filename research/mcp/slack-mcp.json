@@ -85,16 +85,6 @@
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "Si ton espace limite les adresses IP, les demandes venues d'ailleurs sont refusées.",
-      "en": "If your workspace limits IP addresses, requests from elsewhere are refused."
-    },
-    {
-      "fr": "L'assistant doit être une application publiée dans le Slack Marketplace ou interne à ton entreprise.",
-      "en": "The assistant must be an app published in the Slack Marketplace or internal to your company."
-    }
-  ],
   "verified_on": "2026-11-16",
   "transport": "remote",
   "auth": [
@@ -254,17 +244,6 @@
       },
       {
         "title": {
-          "fr": "L'envoi sous approbation",
-          "en": "Sending behind approval"
-        },
-        "fr": "Dans les réglages de ton assistant, laisse la lecture libre mais garde l'envoi de messages sous ton approbation.",
-        "en": "In your assistant's settings, let it read freely but keep sending messages behind your approval.",
-        "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
-        "community": false,
-        "icon": "approve"
-      },
-      {
-        "title": {
           "fr": "Donne un canal et une période",
           "en": "Give a channel and a time frame"
         },
@@ -392,6 +371,16 @@
         "fr": "envoyer ou programmer des messages dans n'importe quelle conversation",
         "en": "send or schedule messages in any conversation"
       }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Si ton espace limite les adresses IP, les demandes venues d'ailleurs sont refusées.",
+      "en": "If your workspace limits IP addresses, requests from elsewhere are refused."
+    },
+    {
+      "fr": "L'assistant doit être une application publiée dans le Slack Marketplace ou interne à ton entreprise.",
+      "en": "The assistant must be an app published in the Slack Marketplace or internal to your company."
     }
   ]
 }

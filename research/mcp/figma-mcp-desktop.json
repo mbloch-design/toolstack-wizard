@@ -68,16 +68,6 @@
       }
     ]
   },
-  "troubleshoot": [
-    {
-      "fr": "Si rien n'apparaît, vérifie que le serveur est toujours activé dans l'application Figma.",
-      "en": "If nothing shows up, check that the server is still on in the Figma app."
-    },
-    {
-      "fr": "Avec VS Code, redémarre Figma et VS Code.",
-      "en": "With VS Code, restart Figma and VS Code."
-    }
-  ],
   "verified_on": "2026-11-16",
   "transport": "local",
   "access": "read",
@@ -315,17 +305,6 @@
         "source": "https://developers.figma.com/docs/figma-mcp-server/tools-and-prompts/",
         "community": false,
         "icon": "refine"
-      },
-      {
-        "title": {
-          "fr": "Lecture seule, par construction",
-          "en": "Read only, by design"
-        },
-        "fr": "Il ne peut ni dessiner ni modifier tes maquettes : tu peux lui confier celle que le client a validée, sans trembler.",
-        "en": "It can neither draw nor edit your mockups: you can point it at the one your client signed off without a second thought.",
-        "source": "https://developers.figma.com/docs/figma-mcp-server/local-server-installation/",
-        "community": false,
-        "icon": "rights"
       }
     ],
     "pitfalls": [
@@ -397,6 +376,16 @@
         "fr": "lire la frame que tu sélectionnes",
         "en": "read the frame you select"
       }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Si rien n'apparaît, vérifie que le serveur est toujours activé dans l'application Figma.",
+      "en": "If nothing shows up, check that the server is still on in the Figma app."
+    },
+    {
+      "fr": "Avec VS Code, redémarre Figma et VS Code.",
+      "en": "With VS Code, restart Figma and VS Code."
     }
   ]
 }

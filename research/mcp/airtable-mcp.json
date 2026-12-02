@@ -109,20 +109,6 @@
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "Avec un accès Commentateur ou Lecture seule, l'assistant peut lire mais pas modifier : il faut au moins le rôle Éditeur.",
-      "en": "With Commenter or Read-only access, the assistant can read but not edit: you need at least the Editor role."
-    },
-    {
-      "fr": "Créer une base demande le rôle Créateur dans l'espace.",
-      "en": "Creating a base needs the Creator role in the workspace."
-    },
-    {
-      "fr": "L'assistant crée au plus 10 enregistrements par demande.",
-      "en": "The assistant creates at most 10 records per request."
-    }
-  ],
   "verified_on": "2026-11-16",
   "transport": "remote",
   "auth": [
@@ -574,28 +560,6 @@
       },
       {
         "title": {
-          "fr": "Lecture libre, écriture sur demande",
-          "en": "Free reading, writing on request"
-        },
-        "fr": "Règle le connecteur pour que l'assistant te demande avant d'agir. Il lit tranquillement, et tu gardes la main sur ce qui modifie ou supprime.",
-        "en": "Set the connector so the assistant asks before acting. It reads freely, and you keep control of what edits or deletes.",
-        "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
-        "community": false,
-        "icon": "approve"
-      },
-      {
-        "title": {
-          "fr": "Une clé en lecture seule",
-          "en": "A read-only key"
-        },
-        "fr": "Si tu passes par une clé (Claude Code, Cursor), ne donne à la clé que les droits de lecture : l'assistant pourra répondre, pas modifier.",
-        "en": "If you connect with a key (Claude Code, Cursor), give the key read permissions only: the assistant can answer but not change anything.",
-        "source": "https://support.airtable.com/docs/using-the-airtable-mcp-server",
-        "community": false,
-        "icon": "key"
-      },
-      {
-        "title": {
           "fr": "Les automatisations restent éteintes",
           "en": "Automations stay off"
         },
@@ -708,6 +672,20 @@
         "fr": "supprimer des enregistrements ou des tables entières",
         "en": "delete records or whole tables"
       }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Avec un accès Commentateur ou Lecture seule, l'assistant peut lire mais pas modifier : il faut au moins le rôle Éditeur.",
+      "en": "With Commenter or Read-only access, the assistant can read but not edit: you need at least the Editor role."
+    },
+    {
+      "fr": "Créer une base demande le rôle Créateur dans l'espace.",
+      "en": "Creating a base needs the Creator role in the workspace."
+    },
+    {
+      "fr": "L'assistant crée au plus 10 enregistrements par demande.",
+      "en": "The assistant creates at most 10 records per request."
     }
   ]
 }

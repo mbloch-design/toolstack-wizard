@@ -257,7 +257,7 @@ export const StripePays: Story = {
     const fr = globals.lang !== "en";
     await expect(canvas.getByRole("link", { name: fr ? "Ouvrir dans Claude" : "Open in Claude" })).toHaveAttribute("href", "https://claude.ai/directory/stripe");
     for (const row of canvasElement.querySelectorAll<HTMLElement>("[data-chapter=control] tr[data-kind=pay]:not(tbody[hidden] tr)")) await expect(row).toBeVisible();
-    await expect(canvas.getByText(fr ? /attendent ton accord dans le Dashboard Stripe/ : /wait for your approval in the Stripe Dashboard/)).toBeVisible();
+    await expect(canvas.getByText(fr ? /attendent ton accord dans ton tableau de bord Stripe/ : /wait for your approval in the Stripe Dashboard/)).toBeVisible();
   },
 };
 /** ChatGPT through the server address: where to paste it, from ChatGPT's own documentation. */

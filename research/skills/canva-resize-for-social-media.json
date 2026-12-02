@@ -312,5 +312,9 @@
         "url": "https://www.skills.sh/canva-sdks/canva-skills/canva-resize-for-social-media/security/snyk"
       }
     ]
+  },
+  "cost_note": {
+    "fr": "Il faut un compte Canva branché à ton assistant.",
+    "en": "It needs a Canva account plugged into your assistant."
   }
 }

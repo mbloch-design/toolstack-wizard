@@ -74,16 +74,6 @@
           }
         ]
       },
-      "troubleshoot": [
-        {
-          "fr": "Une erreur 401 vient d'une clé expirée, d'un abonnement inactif ou d'une clé d'API utilisée à la place de la clé MCP.",
-          "en": "A 401 error comes from an expired key, an inactive subscription or an API key used instead of the MCP key."
-        },
-        {
-          "fr": "L'installation sur ton ordinateur n'est plus prise en charge : branche le serveur en ligne.",
-          "en": "Installing on your computer is no longer supported: use the online server instead."
-        }
-      ],
       "verified_on": "2026-11-16",
       "transport": "remote",
       "auth": [
@@ -268,17 +258,6 @@
             "source": "https://studiomeyer.io/en/blog/ahrefs-api-units-cost",
             "community": true,
             "icon": "credits"
-          },
-          {
-            "title": {
-              "fr": "Un départ, pas un verdict",
-              "en": "A starting point, not a verdict"
-            },
-            "fr": "Ahrefs prévient que l'assistant peut rendre les choses plus simples qu'elles ne sont. Vérifie les chiffres clés dans Ahrefs avant de les mettre dans un rapport client.",
-            "en": "Ahrefs warns that the assistant can make things sound simpler than they are. Check the key figures in Ahrefs before they go into a client report.",
-            "source": "https://ahrefs.com/blog/mcp-use-cases/",
-            "community": false,
-            "icon": "confirm"
           }
         ],
         "pitfalls": [
@@ -368,6 +347,16 @@
             "fr": "supprimer des publications sociales",
             "en": "delete social posts"
           }
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Une erreur 401 vient d'une clé expirée, d'un abonnement inactif ou d'une clé d'API utilisée à la place de la clé MCP.",
+          "en": "A 401 error comes from an expired key, an inactive subscription or an API key used instead of the MCP key."
+        },
+        {
+          "fr": "L'installation sur ton ordinateur n'est plus prise en charge : branche le serveur en ligne.",
+          "en": "Installing on your computer is no longer supported: use the online server instead."
         }
       ],
       "host_name": "Ahrefs"
@@ -483,20 +472,6 @@
           }
         }
       },
-      "troubleshoot": [
-        {
-          "fr": "Avec un accès Commentateur ou Lecture seule, l'assistant peut lire mais pas modifier : il faut au moins le rôle Éditeur.",
-          "en": "With Commenter or Read-only access, the assistant can read but not edit: you need at least the Editor role."
-        },
-        {
-          "fr": "Créer une base demande le rôle Créateur dans l'espace.",
-          "en": "Creating a base needs the Creator role in the workspace."
-        },
-        {
-          "fr": "L'assistant crée au plus 10 enregistrements par demande.",
-          "en": "The assistant creates at most 10 records per request."
-        }
-      ],
       "verified_on": "2026-11-16",
       "transport": "remote",
       "auth": [
@@ -948,28 +923,6 @@
           },
           {
             "title": {
-              "fr": "Lecture libre, écriture sur demande",
-              "en": "Free reading, writing on request"
-            },
-            "fr": "Règle le connecteur pour que l'assistant te demande avant d'agir. Il lit tranquillement, et tu gardes la main sur ce qui modifie ou supprime.",
-            "en": "Set the connector so the assistant asks before acting. It reads freely, and you keep control of what edits or deletes.",
-            "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
-            "community": false,
-            "icon": "approve"
-          },
-          {
-            "title": {
-              "fr": "Une clé en lecture seule",
-              "en": "A read-only key"
-            },
-            "fr": "Si tu passes par une clé (Claude Code, Cursor), ne donne à la clé que les droits de lecture : l'assistant pourra répondre, pas modifier.",
-            "en": "If you connect with a key (Claude Code, Cursor), give the key read permissions only: the assistant can answer but not change anything.",
-            "source": "https://support.airtable.com/docs/using-the-airtable-mcp-server",
-            "community": false,
-            "icon": "key"
-          },
-          {
-            "title": {
               "fr": "Les automatisations restent éteintes",
               "en": "Automations stay off"
             },
@@ -1084,6 +1037,20 @@
           }
         }
       ],
+      "tech_notes": [
+        {
+          "fr": "Avec un accès Commentateur ou Lecture seule, l'assistant peut lire mais pas modifier : il faut au moins le rôle Éditeur.",
+          "en": "With Commenter or Read-only access, the assistant can read but not edit: you need at least the Editor role."
+        },
+        {
+          "fr": "Créer une base demande le rôle Créateur dans l'espace.",
+          "en": "Creating a base needs the Creator role in the workspace."
+        },
+        {
+          "fr": "L'assistant crée au plus 10 enregistrements par demande.",
+          "en": "The assistant creates at most 10 records per request."
+        }
+      ],
       "host_name": "Airtable"
     },
     {
@@ -1192,20 +1159,6 @@
           }
         }
       },
-      "troubleshoot": [
-        {
-          "fr": "Au-delà du quota de ton forfait, la demande échoue (erreur 429) : attends avant de relancer.",
-          "en": "Past your plan's quota, the request fails (error 429): wait before retrying."
-        },
-        {
-          "fr": "Les statistiques se mettent à jour une fois par jour.",
-          "en": "Stats refresh once a day."
-        },
-        {
-          "fr": "La seule adresse officielle est https://mcp.buffer.com/mcp.",
-          "en": "The only official address is https://mcp.buffer.com/mcp."
-        }
-      ],
       "verified_on": "2026-11-16",
       "access": "read_write",
       "plan": "all",
@@ -1503,17 +1456,6 @@
             "source": "https://buffer.com/resources/how-to-post-on-social-media-from-claude/",
             "community": false,
             "icon": "brand"
-          },
-          {
-            "title": {
-              "fr": "Les idées pour le reste",
-              "en": "Ideas for the rest"
-            },
-            "fr": "Un script de vidéo ou le texte d'un carrousel n'a rien à faire dans la file d'attente : demande-lui de l'enregistrer dans tes Idées Buffer pour plus tard.",
-            "en": "A video script or carousel text doesn't belong in the queue: ask the assistant to save it in your Buffer Ideas for later.",
-            "source": "https://buffer.com/resources/how-to-post-on-social-media-from-claude/",
-            "community": false,
-            "icon": "copy"
           }
         ],
         "pitfalls": [
@@ -1623,6 +1565,20 @@
           }
         }
       ],
+      "tech_notes": [
+        {
+          "fr": "Au-delà du quota de ton forfait, la demande échoue (erreur 429) : attends avant de relancer.",
+          "en": "Past your plan's quota, the request fails (error 429): wait before retrying."
+        },
+        {
+          "fr": "Les statistiques se mettent à jour une fois par jour.",
+          "en": "Stats refresh once a day."
+        },
+        {
+          "fr": "La seule adresse officielle est https://mcp.buffer.com/mcp.",
+          "en": "The only official address is https://mcp.buffer.com/mcp."
+        }
+      ],
       "host_name": "Buffer"
     },
     {
@@ -1713,16 +1669,6 @@
           }
         }
       },
-      "troubleshoot": [
-        {
-          "fr": "Un assistant qui demande de coller un identifiant et un secret ne marche pas avec Calendly.",
-          "en": "An assistant that asks you to paste an ID and a secret does not work with Calendly."
-        },
-        {
-          "fr": "Les jetons d'accès personnels ne fonctionnent pas : la connexion passe par ton compte.",
-          "en": "Personal access tokens do not work: the connection goes through your account."
-        }
-      ],
       "verified_on": "2026-11-16",
       "status": "ga",
       "transport": "remote",
@@ -2058,8 +2004,8 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Tes clients réservent déjà sur Calendly ? Branche ton assistant dessus. Il trouve tes créneaux, crée un lien de réservation et te dit qui tu vois cette semaine. Il peut aussi annuler un rendez-vous, alors garde la main sur chaque action.",
-          "en": "Do your clients already book through Calendly? Plug your assistant into it. It finds your slots, creates a booking link and tells you who you're seeing this week. It can also cancel a meeting, so keep a hand on every action.",
+          "fr": "Tes clients réservent déjà sur Calendly ? Branche ton assistant dessus : il trouve tes créneaux, crée un lien de réservation et te dit qui tu vois cette semaine. Il peut aussi annuler un rendez-vous, alors garde la main.",
+          "en": "Do your clients already book through Calendly? Plug your assistant into it: it finds your slots, creates a booking link and tells you who you're seeing this week. It can also cancel a meeting, so keep control.",
           "source": "https://calendly.com/help/connect-calendly-to-your-ai-tools"
         },
         "intro": {
@@ -2152,17 +2098,6 @@
             "source": "https://developer.calendly.com/docs/mcp/supported-tools",
             "community": false,
             "icon": "link"
-          },
-          {
-            "title": {
-              "fr": "Qu'il demande avant d'agir",
-              "en": "Have it ask before acting"
-            },
-            "fr": "Règle le connecteur pour qu'il te demande avant chaque action. Lire tes créneaux ne risque rien ; annuler le rendez-vous d'un client, si.",
-            "en": "Set the connector so it asks before each action. Reading your slots is harmless; cancelling a client's meeting isn't.",
-            "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
-            "community": false,
-            "icon": "approve"
           }
         ],
         "pitfalls": [
@@ -2262,6 +2197,16 @@
           }
         }
       ],
+      "tech_notes": [
+        {
+          "fr": "Un assistant qui demande de coller un identifiant et un secret ne marche pas avec Calendly.",
+          "en": "An assistant that asks you to paste an ID and a secret does not work with Calendly."
+        },
+        {
+          "fr": "Les jetons d'accès personnels ne fonctionnent pas : la connexion passe par ton compte.",
+          "en": "Personal access tokens do not work: the connection goes through your account."
+        }
+      ],
       "host_name": "Calendly"
     },
     {
@@ -2348,12 +2293,6 @@
           }
         }
       },
-      "troubleshoot": [
-        {
-          "fr": "Chaque personne se connecte avec son propre compte Canva.",
-          "en": "Each person connects with their own Canva account."
-        }
-      ],
       "verified_on": "2026-11-16",
       "transport": "remote",
       "auth": [
@@ -2805,28 +2744,6 @@
             "source": "https://www.canva.com/help/mcp-canva-usage/",
             "community": false,
             "icon": "copy"
-          },
-          {
-            "title": {
-              "fr": "Logos : dans le kit et dans tes fichiers",
-              "en": "Logos: in the kit and in your files"
-            },
-            "fr": "Couleurs et polices du kit sont bien reprises. Les logos rangés seulement dans le kit sont souvent oubliés : importe-les aussi dans tes fichiers.",
-            "en": "Colours and fonts from the kit are picked up. Logos stored only in the kit are often missed: import them into your files too.",
-            "source": "https://www.mejba.me/blog/claude-canva-connector-design-workflow",
-            "community": true,
-            "icon": "brand"
-          },
-          {
-            "title": {
-              "fr": "Coupe ce qui ne sert pas",
-              "en": "Switch off what you don't use"
-            },
-            "fr": "Dans Claude, les réglages de l'intégration Canva permettent de désactiver des actions et de choisir s'il te demande ton accord à chaque fois.",
-            "en": "In Claude, the Canva integration's settings let you switch actions off and choose whether it asks for your approval each time.",
-            "source": "https://www.canva.com/help/mcp-canva-usage/",
-            "community": false,
-            "icon": "settings"
           }
         ],
         "pitfalls": [
@@ -2926,6 +2843,12 @@
           }
         }
       ],
+      "tech_notes": [
+        {
+          "fr": "Chaque personne se connecte avec son propre compte Canva.",
+          "en": "Each person connects with their own Canva account."
+        }
+      ],
       "host_name": "Canva",
       "og_image": "/og-screenshots/canva.jpg"
     },
@@ -3017,12 +2940,6 @@
           }
         }
       },
-      "troubleshoot": [
-        {
-          "fr": "Une fois la limite du jour atteinte, le serveur répond « RATE_LIMIT_EXCEEDED » ; elle ne se réinitialise pas, il faut attendre.",
-          "en": "Once the daily limit is reached, the server answers “RATE_LIMIT_EXCEEDED”; the limit cannot be reset, so you have to wait."
-        }
-      ],
       "verified_on": "2026-11-18",
       "transport": "remote",
       "auth": [
@@ -3621,17 +3538,6 @@
           },
           {
             "title": {
-              "fr": "L'écriture sous ton approbation",
-              "en": "Write actions need your approval"
-            },
-            "fr": "Dans les réglages de ton assistant, laisse la lecture libre. Garde la création, la modification et l'envoi de messages sous ton approbation.",
-            "en": "In your assistant's settings, let it read freely. Keep creating, editing and sending messages behind your approval.",
-            "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
-            "community": false,
-            "icon": "approve"
-          },
-          {
-            "title": {
               "fr": "Le répétitif aux automatisations",
               "en": "Repetitive work to Automations"
             },
@@ -3757,6 +3663,12 @@
           }
         }
       ],
+      "tech_notes": [
+        {
+          "fr": "Une fois la limite du jour atteinte, le serveur répond « RATE_LIMIT_EXCEEDED » ; elle ne se réinitialise pas, il faut attendre.",
+          "en": "Once the daily limit is reached, the server answers “RATE_LIMIT_EXCEEDED”; the limit cannot be reset, so you have to wait."
+        }
+      ],
       "host_name": "ClickUp"
     },
     {
@@ -3829,16 +3741,6 @@
           }
         ]
       },
-      "troubleshoot": [
-        {
-          "fr": "Si rien n'apparaît, vérifie que le serveur est toujours activé dans l'application Figma.",
-          "en": "If nothing shows up, check that the server is still on in the Figma app."
-        },
-        {
-          "fr": "Avec VS Code, redémarre Figma et VS Code.",
-          "en": "With VS Code, restart Figma and VS Code."
-        }
-      ],
       "verified_on": "2026-11-16",
       "transport": "local",
       "access": "read",
@@ -4076,17 +3978,6 @@
             "source": "https://developers.figma.com/docs/figma-mcp-server/tools-and-prompts/",
             "community": false,
             "icon": "refine"
-          },
-          {
-            "title": {
-              "fr": "Lecture seule, par construction",
-              "en": "Read only, by design"
-            },
-            "fr": "Il ne peut ni dessiner ni modifier tes maquettes : tu peux lui confier celle que le client a validée, sans trembler.",
-            "en": "It can neither draw nor edit your mockups: you can point it at the one your client signed off without a second thought.",
-            "source": "https://developers.figma.com/docs/figma-mcp-server/local-server-installation/",
-            "community": false,
-            "icon": "rights"
           }
         ],
         "pitfalls": [
@@ -4158,6 +4049,16 @@
             "fr": "lire la frame que tu sélectionnes",
             "en": "read the frame you select"
           }
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Si rien n'apparaît, vérifie que le serveur est toujours activé dans l'application Figma.",
+          "en": "If nothing shows up, check that the server is still on in the Figma app."
+        },
+        {
+          "fr": "Avec VS Code, redémarre Figma et VS Code.",
+          "en": "With VS Code, restart Figma and VS Code."
         }
       ],
       "host_name": "Figma"
@@ -4246,20 +4147,6 @@
           }
         }
       },
-      "troubleshoot": [
-        {
-          "fr": "Pour connaître ton siège et tes forfaits, demande-lui « whoami ».",
-          "en": "To see your seat and plans, ask it “whoami”."
-        },
-        {
-          "fr": "Le fichier doit appartenir au forfait de ton compte.",
-          "en": "The file must belong to your account's plan."
-        },
-        {
-          "fr": "Dans une organisation, l'administrateur peut avoir bloqué l'ajout du serveur.",
-          "en": "In an organisation, the admin may have blocked adding the server."
-        }
-      ],
       "verified_on": "2026-11-16",
       "transport": "remote",
       "access": "read_write",
@@ -4702,28 +4589,6 @@
             "source": "https://developers.figma.com/docs/figma-mcp-server/write-to-canvas",
             "community": false,
             "icon": "draft"
-          },
-          {
-            "title": {
-              "fr": "Gros fichier : le plan d'abord",
-              "en": "Big file: outline first"
-            },
-            "fr": "Sur une grande maquette, demande d'abord la structure, puis le détail d'une partie seulement. D'un bloc, il en reçoit trop.",
-            "en": "On a large mockup, ask for the structure first, then the detail of one part only. All in one go, it gets too much.",
-            "source": "https://developers.figma.com/docs/figma-mcp-server/tools-and-prompts/",
-            "community": false,
-            "icon": "refine"
-          },
-          {
-            "title": {
-              "fr": "Un refus ? Demande « whoami »",
-              "en": "Refused? Ask “whoami”"
-            },
-            "fr": "Il te dit avec quel compte tu es connecté, sur quel forfait et avec quel siège. C'est souvent là que se cache l'explication.",
-            "en": "It tells you which account you're signed in with, on which plan and with which seat. That's often where the explanation hides.",
-            "source": "https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/",
-            "community": false,
-            "icon": "rights"
           }
         ],
         "pitfalls": [
@@ -4842,6 +4707,20 @@
           }
         }
       ],
+      "tech_notes": [
+        {
+          "fr": "Pour connaître ton siège et tes forfaits, demande-lui « whoami ».",
+          "en": "To see your seat and plans, ask it “whoami”."
+        },
+        {
+          "fr": "Le fichier doit appartenir au forfait de ton compte.",
+          "en": "The file must belong to your account's plan."
+        },
+        {
+          "fr": "Dans une organisation, l'administrateur peut avoir bloqué l'ajout du serveur.",
+          "en": "In an organisation, the admin may have blocked adding the server."
+        }
+      ],
       "host_name": "Figma"
     },
     {
@@ -4921,20 +4800,6 @@
           }
         ]
       },
-      "troubleshoot": [
-        {
-          "fr": "Erreur 403 : active les API Admin et Data dans ton projet Google Cloud, et vérifie tes droits sur la propriété.",
-          "en": "Error 403: turn on the Admin and Data APIs in your Google Cloud project, and check your rights on the property."
-        },
-        {
-          "fr": "« Insufficient authentication scopes » : reconnecte-toi en demandant la lecture Analytics.",
-          "en": "“Insufficient authentication scopes”: sign in again asking for Analytics read access."
-        },
-        {
-          "fr": "Il faut Python 3.10 ou plus sur l'ordinateur.",
-          "en": "Python 3.10 or later is needed on the computer."
-        }
-      ],
       "verified_on": "2026-11-16",
       "transport": "local",
       "access": "read",
@@ -5246,6 +5111,20 @@
           }
         }
       ],
+      "tech_notes": [
+        {
+          "fr": "Erreur 403 : active les API Admin et Data dans ton projet Google Cloud, et vérifie tes droits sur la propriété.",
+          "en": "Error 403: turn on the Admin and Data APIs in your Google Cloud project, and check your rights on the property."
+        },
+        {
+          "fr": "« Insufficient authentication scopes » : reconnecte-toi en demandant la lecture Analytics.",
+          "en": "“Insufficient authentication scopes”: sign in again asking for Analytics read access."
+        },
+        {
+          "fr": "Il faut Python 3.10 ou plus sur l'ordinateur.",
+          "en": "Python 3.10 or later is needed on the computer."
+        }
+      ],
       "host_name": "Google Analytics",
       "og_image": "/og-screenshots/google-analytics.jpg"
     },
@@ -5355,16 +5234,6 @@
           }
         }
       },
-      "troubleshoot": [
-        {
-          "fr": "Les outils disponibles dépendent de ton abonnement et de tes droits. Demande à l'assistant ce que ton compte lui permet.",
-          "en": "The tools available depend on your subscription and rights. Ask the assistant what your account allows it to do."
-        },
-        {
-          "fr": "Après l'ajout d'autorisations, reconnecte ton assistant à HubSpot.",
-          "en": "After permissions are added, reconnect your assistant to HubSpot."
-        }
-      ],
       "verified_on": "2026-11-16",
       "status": "ga",
       "transport": "remote",
@@ -5651,8 +5520,8 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Ton suivi commercial vit dans HubSpot ? Branche ton assistant dessus. Il lit contacts et transactions et met tes fiches à jour, même avec les outils gratuits. Il ne supprime rien, et la création ou la modification d'une fiche attend ton accord.",
-          "en": "Does your sales follow-up live in HubSpot? Plug your assistant into it. It reads contacts and deals and updates your records, even on the free tools. It deletes nothing, and creating or editing a record waits for your go-ahead.",
+          "fr": "Ton suivi commercial vit dans HubSpot ? Branche ton assistant dessus : il lit contacts et transactions et met tes fiches à jour, même avec les outils gratuits. Il ne supprime rien, et toute modification attend ton accord.",
+          "en": "Does your sales follow-up live in HubSpot? Plug your assistant into it: it reads contacts and deals and updates your records, even on the free tools. It deletes nothing, and every change waits for your go-ahead.",
           "source": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server"
         },
         "intro": {
@@ -5713,17 +5582,6 @@
           }
         ],
         "tips": [
-          {
-            "title": {
-              "fr": "L'écriture sous approbation",
-              "en": "Writing behind approval"
-            },
-            "fr": "HubSpot le recommande lui-même : règle les outils d'écriture sur « Approbation requise ». En « Toujours autoriser », les modifications passent sans te demander.",
-            "en": "HubSpot itself recommends it: set write tools to “Needs approval”. On “Always allow”, edits go through without asking you.",
-            "source": "https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt",
-            "community": false,
-            "icon": "approve"
-          },
           {
             "title": {
               "fr": "Une fiche d'abord, le lot ensuite",
@@ -5862,6 +5720,16 @@
           }
         }
       ],
+      "tech_notes": [
+        {
+          "fr": "Les outils disponibles dépendent de ton abonnement et de tes droits. Demande à l'assistant ce que ton compte lui permet.",
+          "en": "The tools available depend on your subscription and rights. Ask the assistant what your account allows it to do."
+        },
+        {
+          "fr": "Après l'ajout d'autorisations, reconnecte ton assistant à HubSpot.",
+          "en": "After permissions are added, reconnect your assistant to HubSpot."
+        }
+      ],
       "host_name": "HubSpot"
     },
     {
@@ -5962,12 +5830,6 @@
           }
         }
       },
-      "troubleshoot": [
-        {
-          "fr": "Au-delà de 25 secondes, l'assistant n'attend plus la réponse, mais le scénario continue jusqu'à 40 minutes dans Make : demande le résultat ensuite.",
-          "en": "Past 25 seconds the assistant stops waiting for the answer, but the scenario keeps running for up to 40 minutes in Make: ask for the result afterwards."
-        }
-      ],
       "verified_on": "2026-11-16",
       "transport": "remote",
       "auth": [
@@ -6197,28 +6059,6 @@
             "source": "https://help.make.com/make-mcp-server",
             "community": false,
             "icon": "settings"
-          },
-          {
-            "title": {
-              "fr": "Lancer d'abord, gérer plus tard",
-              "en": "Run first, manage later"
-            },
-            "fr": "À la connexion, ne coche que les autorisations de lancement si tu ne veux pas qu'il touche à tes scénarios. La gestion s'ajoute le jour où tu en as besoin.",
-            "en": "When connecting, only tick the run permissions if you don't want it touching your scenarios. Management can be added the day you need it.",
-            "source": "https://help.make.com/make-mcp-server",
-            "community": false,
-            "icon": "rights"
-          },
-          {
-            "title": {
-              "fr": "Une boîte à outils sur mesure",
-              "en": "A made-to-measure toolbox"
-            },
-            "fr": "Pour n'exposer que quelques scénarios, passe par une boîte à outils MCP : tu choisis lesquels, et tu marques en lecture seule ceux qui ne modifient rien.",
-            "en": "To expose only a few scenarios, use an MCP toolbox: you pick which ones, and mark as read-only those that change nothing.",
-            "source": "https://help.make.com/mcp-toolboxes",
-            "community": false,
-            "icon": "limit"
           }
         ],
         "pitfalls": [
@@ -6320,6 +6160,12 @@
             "fr": "lancer un scénario actif, en modifier un, inviter des membres",
             "en": "run an active scenario, edit one, invite members"
           }
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Au-delà de 25 secondes, l'assistant n'attend plus la réponse, mais le scénario continue jusqu'à 40 minutes dans Make : demande le résultat ensuite.",
+          "en": "Past 25 seconds the assistant stops waiting for the answer, but the scenario keeps running for up to 40 minutes in Make: ask for the result afterwards."
         }
       ],
       "host_name": "Make"
@@ -6426,20 +6272,6 @@
           }
         }
       },
-      "troubleshoot": [
-        {
-          "fr": "« Ce tableau appartient à une autre équipe » : reconnecte-toi en ouvrant un tableau de la bonne équipe.",
-          "en": "“This board belongs to a different team”: sign in again while viewing a board of the right team."
-        },
-        {
-          "fr": "Tableau introuvable : donne son adresse complète.",
-          "en": "Board not found: give its full address."
-        },
-        {
-          "fr": "Rubrique MCP absente : il n'est pas activé pour ton équipe, ou il faut des droits d'administration.",
-          "en": "No MCP section: it is not enabled for your team, or admin rights are needed."
-        }
-      ],
       "verified_on": "2026-11-16",
       "transport": "remote",
       "auth": [
@@ -6953,17 +6785,6 @@
             "source": "https://developers.miro.com/docs/miro-mcp-server-frequently-asked-questions",
             "community": false,
             "icon": "refine"
-          },
-          {
-            "title": {
-              "fr": "Le partage sous approbation",
-              "en": "Sharing behind approval"
-            },
-            "fr": "Dans les réglages de ton assistant, garde le partage et les changements de rôle sous ton approbation. Ils ouvrent tes tableaux à d'autres.",
-            "en": "In your assistant's settings, keep sharing and role changes behind your approval. They open your boards to others.",
-            "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
-            "community": false,
-            "icon": "approve"
           }
         ],
         "pitfalls": [
@@ -7079,6 +6900,20 @@
             "fr": "donner accès à des personnes, changer leur rôle",
             "en": "give people access, change their role"
           }
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "« Ce tableau appartient à une autre équipe » : reconnecte-toi en ouvrant un tableau de la bonne équipe.",
+          "en": "“This board belongs to a different team”: sign in again while viewing a board of the right team."
+        },
+        {
+          "fr": "Tableau introuvable : donne son adresse complète.",
+          "en": "Board not found: give its full address."
+        },
+        {
+          "fr": "Rubrique MCP absente : il n'est pas activé pour ton équipe, ou il faut des droits d'administration.",
+          "en": "No MCP section: it is not enabled for your team, or admin rights are needed."
         }
       ],
       "host_name": "Miro"
@@ -8060,20 +7895,6 @@
           }
         }
       },
-      "troubleshoot": [
-        {
-          "fr": "Après un changement de boutique, ouvre une nouvelle conversation : l'ancienne garde la boutique précédente.",
-          "en": "After switching stores, open a new conversation: the old one keeps the previous store."
-        },
-        {
-          "fr": "Un gros lot de modifications peut s'arrêter en route : termine dans l'administration.",
-          "en": "A large batch of changes can stop partway: finish it in the admin."
-        },
-        {
-          "fr": "Les droits de l'assistant dépendent de ceux de ton compte employé.",
-          "en": "The assistant's rights depend on those of your staff account."
-        }
-      ],
       "verified_on": "2026-11-16",
       "access": "read_write",
       "plan": "unknown",
@@ -8537,28 +8358,6 @@
             "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-connector-for-claude",
             "community": false,
             "icon": "amount"
-          },
-          {
-            "title": {
-              "fr": "Le thème, sur une copie",
-              "en": "The theme, on a copy"
-            },
-            "fr": "Il ne touche pas au thème en ligne : duplique-le, laisse l'assistant travailler sur la copie, puis publie-la toi-même après relecture.",
-            "en": "It won't touch the live theme: duplicate it, let the assistant work on the copy, then publish it yourself once reviewed.",
-            "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/considerations",
-            "community": false,
-            "icon": "copy"
-          },
-          {
-            "title": {
-              "fr": "Lecture d'abord, écriture ensuite",
-              "en": "Read first, write later"
-            },
-            "fr": "Il ne modifie rien tant que tu n'as pas approuvé l'accès en écriture. Pour le retirer ensuite, il faut désinstaller puis réinstaller l'intégration.",
-            "en": "It changes nothing until you approve write access. To take it back later, you have to uninstall and reinstall the integration.",
-            "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/authorizing-access",
-            "community": false,
-            "icon": "approve"
           }
         ],
         "pitfalls": [
@@ -8665,6 +8464,20 @@
           }
         }
       ],
+      "tech_notes": [
+        {
+          "fr": "Après un changement de boutique, ouvre une nouvelle conversation : l'ancienne garde la boutique précédente.",
+          "en": "After switching stores, open a new conversation: the old one keeps the previous store."
+        },
+        {
+          "fr": "Un gros lot de modifications peut s'arrêter en route : termine dans l'administration.",
+          "en": "A large batch of changes can stop partway: finish it in the admin."
+        },
+        {
+          "fr": "Les droits de l'assistant dépendent de ceux de ton compte employé.",
+          "en": "The assistant's rights depend on those of your staff account."
+        }
+      ],
       "host_name": "Shopify"
     },
     {
@@ -8754,16 +8567,6 @@
           }
         }
       },
-      "troubleshoot": [
-        {
-          "fr": "Si ton espace limite les adresses IP, les demandes venues d'ailleurs sont refusées.",
-          "en": "If your workspace limits IP addresses, requests from elsewhere are refused."
-        },
-        {
-          "fr": "L'assistant doit être une application publiée dans le Slack Marketplace ou interne à ton entreprise.",
-          "en": "The assistant must be an app published in the Slack Marketplace or internal to your company."
-        }
-      ],
       "verified_on": "2026-11-16",
       "transport": "remote",
       "auth": [
@@ -8923,17 +8726,6 @@
           },
           {
             "title": {
-              "fr": "L'envoi sous approbation",
-              "en": "Sending behind approval"
-            },
-            "fr": "Dans les réglages de ton assistant, laisse la lecture libre mais garde l'envoi de messages sous ton approbation.",
-            "en": "In your assistant's settings, let it read freely but keep sending messages behind your approval.",
-            "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
-            "community": false,
-            "icon": "approve"
-          },
-          {
-            "title": {
               "fr": "Donne un canal et une période",
               "en": "Give a channel and a time frame"
             },
@@ -9063,6 +8855,16 @@
           }
         }
       ],
+      "tech_notes": [
+        {
+          "fr": "Si ton espace limite les adresses IP, les demandes venues d'ailleurs sont refusées.",
+          "en": "If your workspace limits IP addresses, requests from elsewhere are refused."
+        },
+        {
+          "fr": "L'assistant doit être une application publiée dans le Slack Marketplace ou interne à ton entreprise.",
+          "en": "The assistant must be an app published in the Slack Marketplace or internal to your company."
+        }
+      ],
       "host_name": "Slack"
     },
     {
@@ -9099,8 +8901,8 @@
         }
       ],
       "for": {
-        "fr": "Tu encaisses avec Stripe et veux suivre paiements et solde sans ouvrir le Dashboard.",
-        "en": "You take payments with Stripe and want to keep track of payments and balance without opening the Dashboard."
+        "fr": "Tu encaisses avec Stripe et veux suivre paiements et solde sans ouvrir ton tableau de bord Stripe.",
+        "en": "You take payments with Stripe and want to keep track of payments and balance without opening your Stripe dashboard."
       },
       "not_for": {
         "fr": "Tu veux confier tes virements à l'assistant : le serveur est en bêta et chaque envoi d'argent attend ta confirmation.",
@@ -9122,7 +8924,7 @@
             "en": "You confirm payments"
           },
           "icon": "confirm",
-          "fr": "Les actions marquées « Confirmation humaine » attendent ton accord dans le Dashboard Stripe, pendant 24 heures.",
+          "fr": "Les actions marquées « Confirmation humaine » attendent ton accord dans ton tableau de bord Stripe, pendant 24 heures.",
           "en": "Actions marked “Human confirmation” wait for your approval in the Stripe Dashboard, for 24 hours."
         },
         {
@@ -9131,8 +8933,8 @@
             "en": "An admin sets the limits"
           },
           "icon": "admin",
-          "fr": "Un administrateur active ou coupe l'accès pour toute l'équipe dans les réglages du Dashboard, rubrique « Accès MCP et CLI ».",
-          "en": "An admin turns access on or off for the whole team in the Dashboard settings, under “MCP and CLI access”."
+          "fr": "Un administrateur active ou coupe l'accès pour toute l'équipe, dans les réglages du tableau de bord Stripe.",
+          "en": "An admin turns access on or off for the whole team, in the Stripe dashboard settings."
         },
         {
           "title": {
@@ -9165,27 +8967,11 @@
             "en": "In test mode, create a customer named “ToolTrim test”."
           },
           "check": {
-            "fr": "Dans le Dashboard, en mode test, le client apparaît ; supprime-le ensuite.",
-            "en": "In the Dashboard, in test mode, the customer appears; delete it afterwards."
+            "fr": "Dans ton tableau de bord Stripe, en mode test, le client apparaît ; supprime-le ensuite.",
+            "en": "In your Stripe dashboard, in test mode, the customer shows up; delete it afterwards."
           }
         }
       },
-      "troubleshoot": [
-        {
-          "fr": "Sur un réseau d'entreprise, demande au service informatique d'autoriser mcp.stripe.com.",
-          "en": "On a company network, ask IT to allow mcp.stripe.com."
-        },
-        {
-          "fr": "Pour un compte connecté (Connect), la connexion au compte ne marche pas : il faut une clé d'accès d'agent.",
-          "en": "For a connected account (Connect), signing in does not work: you need an agent access key."
-        },
-        {
-          "fr": "Remplace tes clés sans restriction par des clés d'agent avant le 11 janvier 2027. Passé cette date, elles seront refusées.",
-          "en": "Replace unrestricted keys with agent keys before 11 January 2027. After that date, they will be rejected.",
-          "source": "https://docs.stripe.com/mcp",
-          "verified_on": "2026-12-02"
-        }
-      ],
       "verified_on": "2026-11-16",
       "status": "beta",
       "transport": "remote",
@@ -9420,8 +9206,8 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Tu factures déjà avec Stripe ? Le serveur vaut l'essai : il repère les impayés et prépare factures et liens de paiement. Stripe n'annonce aucun abonnement en plus. Attention : il agit sur ton vrai compte et peut rembourser ou annuler une facture. Commence en mode test, et valide chaque écriture.",
-          "en": "Do you already bill with Stripe? The server is worth a try: it spots unpaid invoices and prepares invoices and payment links. Stripe announces no extra subscription. Careful: it acts on your real account and can refund or void an invoice. Start in test mode, and approve every write.",
+          "fr": "Tu factures déjà avec Stripe ? Il repère les impayés et prépare factures et liens de paiement. Attention, il agit sur ton vrai compte : commence en mode test.",
+          "en": "Do you already bill with Stripe? It spots unpaid invoices and prepares invoices and payment links. Careful, it acts on your real account: start in test mode.",
           "source": "https://docs.stripe.com/mcp"
         },
         "intro": {
@@ -9495,39 +9281,6 @@
           },
           {
             "title": {
-              "fr": "Approbation requise, toujours",
-              "en": "Needs approval, always"
-            },
-            "fr": "Laisse les outils d'écriture sur « Approbation requise », comme Stripe le recommande. « Toujours autoriser » sur ton compte d'encaissement, c'est non.",
-            "en": "Leave write tools on “Needs approval”, as Stripe recommends. “Always allow” on the account that collects your money is a no.",
-            "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
-            "community": false,
-            "icon": "approve"
-          },
-          {
-            "title": {
-              "fr": "Relis le montant avant de dire oui",
-              "en": "Read the amount before saying yes"
-            },
-            "fr": "Client, montant, devise : trois secondes de lecture évitent un remboursement gênant. Ne mémorise ton accord que pour un outil auquel tu fais pleinement confiance.",
-            "en": "Customer, amount, currency: three seconds of reading spare you an awkward refund. Only remember your approval for a tool you fully trust.",
-            "source": "https://developers.openai.com/api/docs/guides/developer-mode",
-            "community": false,
-            "icon": "amount"
-          },
-          {
-            "title": {
-              "fr": "Une clé, mais une petite",
-              "en": "A key, but a small one"
-            },
-            "fr": "Si tu passes par une clé (Claude Code, Codex), crée une clé d'agent limitée aux droits utiles et garde-la hors de la conversation. Stripe y applique des règles d'approbation pour les remboursements et les virements.",
-            "en": "If you connect with a key (Claude Code, Codex), create an agent key limited to the permissions you need and keep it out of the chat. Stripe applies approval rules to it for refunds and payouts.",
-            "source": "https://docs.stripe.com/account/approvals.md",
-            "community": false,
-            "icon": "key"
-          },
-          {
-            "title": {
               "fr": "Pas de Stripe à côté de tes e-mails",
               "en": "No Stripe next to your emails"
             },
@@ -9536,6 +9289,17 @@
             "source": "https://docs.stripe.com/mcp",
             "community": false,
             "icon": "mail"
+          },
+          {
+            "title": {
+              "fr": "Relis le montant avant de dire oui",
+              "en": "Read the amount before saying yes"
+            },
+            "fr": "Client, montant, devise : trois secondes de lecture évitent un remboursement gênant.",
+            "en": "Customer, amount, currency: three seconds of reading avoid an awkward refund.",
+            "source": "https://developers.openai.com/api/docs/guides/developer-mode",
+            "community": false,
+            "icon": "amount"
           }
         ],
         "pitfalls": [
@@ -9547,27 +9311,12 @@
             "fr": "L'assistant peut créer et finaliser une facture, mais pas l'envoyer au client.",
             "en": "The assistant can create and finalize an invoice, but not send it to the client.",
             "workaround": {
-              "fr": "Active « Envoyer les factures finalisées aux clients » dans les réglages de facturation. Ou clique sur « Envoyer la facture » dans le Dashboard.",
-              "en": "Turn on “Send finalized invoices to customers” in your billing settings. Or click “Send invoice” in the Dashboard."
+              "fr": "Active « Envoyer les factures finalisées aux clients » dans les réglages de facturation. Ou envoie la facture toi-même depuis ton tableau de bord Stripe.",
+              "en": "Turn on “Send finalized invoices to customers” in your billing settings. Or send the invoice yourself from your Stripe dashboard."
             },
             "source": "https://docs.stripe.com/invoicing/send-email",
             "community": false,
             "icon": "invoice"
-          },
-          {
-            "title": {
-              "fr": "Tout ne demande pas confirmation",
-              "en": "Not everything asks for confirmation"
-            },
-            "fr": "Un seul outil crée, modifie et supprime. Un remboursement passe par la confirmation de Stripe ; annuler une facture ou supprimer un bon de réduction, non.",
-            "en": "A single tool creates, updates and deletes. A refund goes through Stripe's confirmation; voiding an invoice or deleting a coupon does not.",
-            "workaround": {
-              "fr": "Ne mets jamais cet outil en « Toujours autoriser » et lis chaque demande d'écriture avant de l'accepter.",
-              "en": "Never set this tool to “Always allow”, and read every write request before accepting it."
-            },
-            "source": "https://docs.stripe.com/mcp",
-            "community": false,
-            "icon": "confirm"
           },
           {
             "title": {
@@ -9577,8 +9326,8 @@
             "fr": "Un utilisateur signale que seuls les environnements de test étaient sélectionnables.",
             "en": "One user reports that only test environments could be picked.",
             "workaround": {
-              "fr": "Vérifie que ton rôle le permet. Vérifie aussi que l'accès MCP est activé pour le mode production, dans les réglages « Accès MCP et CLI » du Dashboard.",
-              "en": "Check that your role allows it. Also check that MCP access is on for live mode, in the Dashboard's “MCP and CLI access” settings."
+              "fr": "Vérifie que ton rôle le permet. Vérifie aussi que l'accès MCP est activé pour le mode production, dans les réglages de ton tableau de bord Stripe.",
+              "en": "Check that your role allows it. Also check that MCP access is on for live mode, in your Stripe dashboard settings."
             },
             "source": "https://github.com/stripe/ai/issues/600",
             "community": true,
@@ -9648,6 +9397,25 @@
             "fr": "envoyer ou convertir de l'argent (Treasury), avec confirmation",
             "en": "send or convert money (Treasury), with confirmation"
           }
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Sur un réseau d'entreprise, demande au service informatique d'autoriser mcp.stripe.com.",
+          "en": "On a company network, ask IT to allow mcp.stripe.com."
+        },
+        {
+          "fr": "Pour un compte connecté (Connect), la connexion au compte ne marche pas : il faut une clé d'accès d'agent.",
+          "en": "For a connected account (Connect), signing in does not work: you need an agent access key."
+        },
+        {
+          "fr": "Remplace tes clés sans restriction par des clés d'agent avant le 11 janvier 2027. Passé cette date, elles seront refusées.",
+          "en": "Replace unrestricted keys with agent keys before 11 January 2027. After that date, they will be rejected.",
+          "source": "https://docs.stripe.com/mcp"
+        },
+        {
+          "fr": "Si tu passes par une clé (Claude Code, Codex), crée une clé d'agent limitée aux droits utiles et garde-la hors de la conversation.",
+          "en": "If you connect with a key (Claude Code, Codex), create an agent key limited to the rights you need and keep it out of the chat."
         }
       ],
       "host_name": "Stripe"
@@ -9750,12 +9518,6 @@
           }
         }
       },
-      "troubleshoot": [
-        {
-          "fr": "Dans Claude Desktop, redémarre l'application après l'ajout.",
-          "en": "In Claude Desktop, restart the app after adding it."
-        }
-      ],
       "verified_on": "2026-11-16",
       "status": "beta",
       "transport": "remote",
@@ -9963,28 +9725,6 @@
             "source": "https://developers.tally.so/api-reference/mcp",
             "community": false,
             "icon": "confirm"
-          },
-          {
-            "title": {
-              "fr": "Une capture pour tes couleurs",
-              "en": "A screenshot for your colours"
-            },
-            "fr": "Partage une capture de ton site ou de ta charte : l'assistant peut s'en servir pour habiller le formulaire à ton image.",
-            "en": "Share a screenshot of your site or brand guide: the assistant can use it to style the form to match.",
-            "source": "https://tally.so/help/claude-connector",
-            "community": false,
-            "icon": "brand"
-          },
-          {
-            "title": {
-              "fr": "Filtre les réponses",
-              "en": "Filter the responses"
-            },
-            "fr": "Demande les réponses complètes d'une période précise plutôt que tout l'historique : la synthèse sera plus juste.",
-            "en": "Ask for completed responses from a specific period rather than the whole history: the summary will be sharper.",
-            "source": "https://developers.tally.so/api-reference/mcp",
-            "community": false,
-            "icon": "refine"
           }
         ],
         "pitfalls": [
@@ -10072,6 +9812,12 @@
           }
         }
       ],
+      "tech_notes": [
+        {
+          "fr": "Dans Claude Desktop, redémarre l'application après l'ajout.",
+          "en": "In Claude Desktop, restart the app after adding it."
+        }
+      ],
       "host_name": "Tally"
     },
     {
@@ -10148,12 +9894,6 @@
           }
         }
       },
-      "troubleshoot": [
-        {
-          "fr": "Il faut un compte Webflow avec au moins un site auquel tu as accès.",
-          "en": "You need a Webflow account with at least one site you can access."
-        }
-      ],
       "verified_on": "2026-11-16",
       "transport": "remote",
       "auth": [
@@ -10583,17 +10323,6 @@
         "tips": [
           {
             "title": {
-              "fr": "Publie en deux temps",
-              "en": "Publish in two steps"
-            },
-            "fr": "La compétence « safe publish » montre les changements, fait ses vérifications et attend ton accord explicite avant la mise en ligne. Demande-la par son nom.",
-            "en": "The “safe publish” skill shows the changes, runs its checks and waits for your explicit go-ahead before going live. Ask for it by name.",
-            "source": "https://developers.webflow.com/mcp/reference/skills",
-            "community": false,
-            "icon": "confirm"
-          },
-          {
-            "title": {
               "fr": "CMS en lot, avec aperçu",
               "en": "Bulk CMS, with a preview"
             },
@@ -10737,6 +10466,12 @@
           }
         }
       ],
+      "tech_notes": [
+        {
+          "fr": "Il faut un compte Webflow avec au moins un site auquel tu as accès.",
+          "en": "You need a Webflow account with at least one site you can access."
+        }
+      ],
       "host_name": "Webflow"
     },
     {
@@ -10837,20 +10572,6 @@
           }
         }
       },
-      "troubleshoot": [
-        {
-          "fr": "Quand ton compte atteint sa limite de tâches, les actions échouent : attends le nouveau cycle ou change de forfait.",
-          "en": "When your account hits its task limit, actions fail: wait for the next cycle or change plans."
-        },
-        {
-          "fr": "Sans application connectée dans Zapier, l'assistant n'a accès à aucune action.",
-          "en": "With no app connected in Zapier, the assistant has no actions available."
-        },
-        {
-          "fr": "Les connexions partagées par un autre utilisateur ne sont pas reprises.",
-          "en": "Connections shared by another user are not included."
-        }
-      ],
       "verified_on": "2026-11-16",
       "transport": "remote",
       "auth": [
@@ -11173,28 +10894,6 @@
             "source": "https://docs.zapier.com/mcp/overview/how-tools-work",
             "community": false,
             "icon": "limit"
-          },
-          {
-            "title": {
-              "fr": "L'accord pour la session, pas plus",
-              "en": "Approval for the session, no more"
-            },
-            "fr": "Zapier suggère d'approuver pour la session afin d'éviter une demande à chaque action. Réserve cette option aux lectures ; pour un envoi, un clic de plus ne fait de mal à personne.",
-            "en": "Zapier suggests approving for the session to skip a prompt on every action. Keep that for reads; for a send, one more click never hurt anyone.",
-            "source": "https://docs.zapier.com/mcp/get-started/quickstart",
-            "community": false,
-            "icon": "approve"
-          },
-          {
-            "title": {
-              "fr": "Un œil sur l'historique",
-              "en": "Keep an eye on History"
-            },
-            "fr": "Chaque action lancée apparaît dans l'onglet Historique de mcp.zapier.com : le bon endroit pour vérifier ce qui est vraiment parti.",
-            "en": "Every action run shows up in the History tab of mcp.zapier.com: the place to check what actually went out.",
-            "source": "https://docs.zapier.com/mcp/overview/how-tools-work",
-            "community": false,
-            "icon": "admin"
           }
         ],
         "pitfalls": [
@@ -11307,6 +11006,20 @@
             "fr": "envoyer e-mails et messages depuis tes comptes",
             "en": "send emails and messages from your accounts"
           }
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Quand ton compte atteint sa limite de tâches, les actions échouent : attends le nouveau cycle ou change de forfait.",
+          "en": "When your account hits its task limit, actions fail: wait for the next cycle or change plans."
+        },
+        {
+          "fr": "Sans application connectée dans Zapier, l'assistant n'a accès à aucune action.",
+          "en": "With no app connected in Zapier, the assistant has no actions available."
+        },
+        {
+          "fr": "Les connexions partagées par un autre utilisateur ne sont pas reprises.",
+          "en": "Connections shared by another user are not included."
         }
       ],
       "host_name": "Zapier"
@@ -11701,7 +11414,9 @@
         "scripts": [],
         "runs": [],
         "packages": [],
-        "network": [],
+        "network": [
+          "upload-asset-from-url : récupère une adresse publique que tu fournis"
+        ],
         "license": {
           "id": "Apache-2.0",
           "redistribute": true
@@ -11757,6 +11472,24 @@
             }
           }
         ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il recueille les faits du flyer (événement, date, lieu, prix, contact) et te demande ce qui manque au lieu de l'inventer.",
+          "en": "It gathers the flyer's facts (event, date, place, price, contact) and asks for what is missing instead of inventing it."
+        },
+        {
+          "fr": "Il crée un design Canva modifiable à partir de ton brief, avec ta charte, un modèle ou un design de référence si tu le demandes.",
+          "en": "It creates an editable Canva design from your brief, with your brand kit, a template or a reference design if you ask."
+        },
+        {
+          "fr": "Il vérifie chaque date, prix et contact avec tes faits, puis te donne le lien d'édition (PDF ou PNG sur demande).",
+          "en": "It checks every date, price and contact against your facts, then gives you the edit link (PDF or PNG on request)."
+        }
+      ],
+      "cost_note": {
+        "fr": "Il faut un compte Canva branché à ton assistant.",
+        "en": "It needs a Canva account plugged into your assistant."
       },
       "host_name": "Canva",
       "og_image": "/og-screenshots/canva.jpg"
@@ -12075,6 +11808,10 @@
             "url": "https://www.skills.sh/canva-sdks/canva-skills/canva-resize-for-social-media/security/snyk"
           }
         ]
+      },
+      "cost_note": {
+        "fr": "Il faut un compte Canva branché à ton assistant.",
+        "en": "It needs a Canva account plugged into your assistant."
       },
       "host_name": "Canva",
       "og_image": "/og-screenshots/canva.jpg"
@@ -14769,6 +14506,10 @@
           }
         ]
       },
+      "cost_note": {
+        "fr": "Il faut un compte Notion branché à ton assistant.",
+        "en": "It needs a Notion account plugged into your assistant."
+      },
       "host_name": "Notion"
     },
     {
@@ -15926,7 +15667,9 @@
         "scripts": [],
         "runs": [],
         "packages": [],
-        "network": [],
+        "network": [
+          "lecture de pages web : l'adresse d'un site que tu fournis"
+        ],
         "license": {
           "id": "Apache-2.0",
           "redistribute": true

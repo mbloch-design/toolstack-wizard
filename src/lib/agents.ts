@@ -26,6 +26,8 @@ export interface McpSheet {
   examples?: Pair[]; for?: Pair; not_for?: Pair;
   /** Gestures to stay in control, the plan in plain words, first requests, what to check when it fails (vendor docs). */
   control?: { title: Pair; icon: "account" | "admin" | "cut" | "confirm" | "limit" | "read" | "cost" | "log"; fr: string; en: string }[]; plan_words?: { common: Pair; advanced?: Pair };
+  /** Technical notes, for the folded technical details only. */
+  tech_notes?: Pair[];
   /** The permissions table (lot 15): one row per kind of action, with concrete examples. */
   permissions?: { kind: "read" | "write" | "delete" | "send" | "pay"; examples: Pair }[];
   first_requests?: { read: Pair[]; write?: { ask: Pair; check: Pair } }; troubleshoot?: Pair[];
@@ -158,6 +160,8 @@ export interface SkillSheet {
   linked_tool?: string;
   install_guide?: { claude_web: { steps: (Pair & { link?: { url: string; label: Pair }; note?: Pair })[] }; code: Record<"project" | "global" | "once", { command: string; where: Pair }> & { prompt?: { text: Pair; where: Pair } } };
   /** The reference sheet (skills.sh): public figures, each with its source and date; third-party audits as the service shows them. */
+  /** The cost line of the panel when the skill needs an account (« Il faut un compte Canva… »). */
+  cost_note?: Pair;
   metrics?: { read_on: string; source: { label: string; url: string }; repo: string; repo_url: string; installs: number; first_seen: string; audits: { name: string; result: "pass" | "warn" | "fail"; /** The service's own page for this audit. */ url: string; audited_on?: string; /** Snyk's own risk word, when it gives one. */ level?: string; /** Why, in our words, from the audit page. */ reason?: Pair }[] };
   /** Four points of ours before the SKILL.md: what it does, when to use it, what it does not do. */
   summary_points?: Pair[];

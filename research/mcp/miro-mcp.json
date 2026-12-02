@@ -100,20 +100,6 @@
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "« Ce tableau appartient à une autre équipe » : reconnecte-toi en ouvrant un tableau de la bonne équipe.",
-      "en": "“This board belongs to a different team”: sign in again while viewing a board of the right team."
-    },
-    {
-      "fr": "Tableau introuvable : donne son adresse complète.",
-      "en": "Board not found: give its full address."
-    },
-    {
-      "fr": "Rubrique MCP absente : il n'est pas activé pour ton équipe, ou il faut des droits d'administration.",
-      "en": "No MCP section: it is not enabled for your team, or admin rights are needed."
-    }
-  ],
   "verified_on": "2026-11-16",
   "transport": "remote",
   "auth": [
@@ -627,17 +613,6 @@
         "source": "https://developers.miro.com/docs/miro-mcp-server-frequently-asked-questions",
         "community": false,
         "icon": "refine"
-      },
-      {
-        "title": {
-          "fr": "Le partage sous approbation",
-          "en": "Sharing behind approval"
-        },
-        "fr": "Dans les réglages de ton assistant, garde le partage et les changements de rôle sous ton approbation. Ils ouvrent tes tableaux à d'autres.",
-        "en": "In your assistant's settings, keep sharing and role changes behind your approval. They open your boards to others.",
-        "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
-        "community": false,
-        "icon": "approve"
       }
     ],
     "pitfalls": [
@@ -753,6 +728,20 @@
         "fr": "donner accès à des personnes, changer leur rôle",
         "en": "give people access, change their role"
       }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "« Ce tableau appartient à une autre équipe » : reconnecte-toi en ouvrant un tableau de la bonne équipe.",
+      "en": "“This board belongs to a different team”: sign in again while viewing a board of the right team."
+    },
+    {
+      "fr": "Tableau introuvable : donne son adresse complète.",
+      "en": "Board not found: give its full address."
+    },
+    {
+      "fr": "Rubrique MCP absente : il n'est pas activé pour ton équipe, ou il faut des droits d'administration.",
+      "en": "No MCP section: it is not enabled for your team, or admin rights are needed."
     }
   ]
 }

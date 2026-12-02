@@ -32,8 +32,8 @@
     }
   ],
   "for": {
-    "fr": "Tu encaisses avec Stripe et veux suivre paiements et solde sans ouvrir le Dashboard.",
-    "en": "You take payments with Stripe and want to keep track of payments and balance without opening the Dashboard."
+    "fr": "Tu encaisses avec Stripe et veux suivre paiements et solde sans ouvrir ton tableau de bord Stripe.",
+    "en": "You take payments with Stripe and want to keep track of payments and balance without opening your Stripe dashboard."
   },
   "not_for": {
     "fr": "Tu veux confier tes virements à l'assistant : le serveur est en bêta et chaque envoi d'argent attend ta confirmation.",
@@ -55,7 +55,7 @@
         "en": "You confirm payments"
       },
       "icon": "confirm",
-      "fr": "Les actions marquées « Confirmation humaine » attendent ton accord dans le Dashboard Stripe, pendant 24 heures.",
+      "fr": "Les actions marquées « Confirmation humaine » attendent ton accord dans ton tableau de bord Stripe, pendant 24 heures.",
       "en": "Actions marked “Human confirmation” wait for your approval in the Stripe Dashboard, for 24 hours."
     },
     {
@@ -64,8 +64,8 @@
         "en": "An admin sets the limits"
       },
       "icon": "admin",
-      "fr": "Un administrateur active ou coupe l'accès pour toute l'équipe dans les réglages du Dashboard, rubrique « Accès MCP et CLI ».",
-      "en": "An admin turns access on or off for the whole team in the Dashboard settings, under “MCP and CLI access”."
+      "fr": "Un administrateur active ou coupe l'accès pour toute l'équipe, dans les réglages du tableau de bord Stripe.",
+      "en": "An admin turns access on or off for the whole team, in the Stripe dashboard settings."
     },
     {
       "title": {
@@ -98,27 +98,11 @@
         "en": "In test mode, create a customer named “ToolTrim test”."
       },
       "check": {
-        "fr": "Dans le Dashboard, en mode test, le client apparaît ; supprime-le ensuite.",
-        "en": "In the Dashboard, in test mode, the customer appears; delete it afterwards."
+        "fr": "Dans ton tableau de bord Stripe, en mode test, le client apparaît ; supprime-le ensuite.",
+        "en": "In your Stripe dashboard, in test mode, the customer shows up; delete it afterwards."
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "Sur un réseau d'entreprise, demande au service informatique d'autoriser mcp.stripe.com.",
-      "en": "On a company network, ask IT to allow mcp.stripe.com."
-    },
-    {
-      "fr": "Pour un compte connecté (Connect), la connexion au compte ne marche pas : il faut une clé d'accès d'agent.",
-      "en": "For a connected account (Connect), signing in does not work: you need an agent access key."
-    },
-    {
-      "fr": "Remplace tes clés sans restriction par des clés d'agent avant le 11 janvier 2027. Passé cette date, elles seront refusées.",
-      "en": "Replace unrestricted keys with agent keys before 11 January 2027. After that date, they will be rejected.",
-      "source": "https://docs.stripe.com/mcp",
-      "verified_on": "2026-12-02"
-    }
-  ],
   "verified_on": "2026-11-16",
   "status": "beta",
   "transport": "remote",
@@ -353,8 +337,8 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Tu factures déjà avec Stripe ? Le serveur vaut l'essai : il repère les impayés et prépare factures et liens de paiement. Stripe n'annonce aucun abonnement en plus. Attention : il agit sur ton vrai compte et peut rembourser ou annuler une facture. Commence en mode test, et valide chaque écriture.",
-      "en": "Do you already bill with Stripe? The server is worth a try: it spots unpaid invoices and prepares invoices and payment links. Stripe announces no extra subscription. Careful: it acts on your real account and can refund or void an invoice. Start in test mode, and approve every write.",
+      "fr": "Tu factures déjà avec Stripe ? Il repère les impayés et prépare factures et liens de paiement. Attention, il agit sur ton vrai compte : commence en mode test.",
+      "en": "Do you already bill with Stripe? It spots unpaid invoices and prepares invoices and payment links. Careful, it acts on your real account: start in test mode.",
       "source": "https://docs.stripe.com/mcp"
     },
     "intro": {
@@ -428,39 +412,6 @@
       },
       {
         "title": {
-          "fr": "Approbation requise, toujours",
-          "en": "Needs approval, always"
-        },
-        "fr": "Laisse les outils d'écriture sur « Approbation requise », comme Stripe le recommande. « Toujours autoriser » sur ton compte d'encaissement, c'est non.",
-        "en": "Leave write tools on “Needs approval”, as Stripe recommends. “Always allow” on the account that collects your money is a no.",
-        "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
-        "community": false,
-        "icon": "approve"
-      },
-      {
-        "title": {
-          "fr": "Relis le montant avant de dire oui",
-          "en": "Read the amount before saying yes"
-        },
-        "fr": "Client, montant, devise : trois secondes de lecture évitent un remboursement gênant. Ne mémorise ton accord que pour un outil auquel tu fais pleinement confiance.",
-        "en": "Customer, amount, currency: three seconds of reading spare you an awkward refund. Only remember your approval for a tool you fully trust.",
-        "source": "https://developers.openai.com/api/docs/guides/developer-mode",
-        "community": false,
-        "icon": "amount"
-      },
-      {
-        "title": {
-          "fr": "Une clé, mais une petite",
-          "en": "A key, but a small one"
-        },
-        "fr": "Si tu passes par une clé (Claude Code, Codex), crée une clé d'agent limitée aux droits utiles et garde-la hors de la conversation. Stripe y applique des règles d'approbation pour les remboursements et les virements.",
-        "en": "If you connect with a key (Claude Code, Codex), create an agent key limited to the permissions you need and keep it out of the chat. Stripe applies approval rules to it for refunds and payouts.",
-        "source": "https://docs.stripe.com/account/approvals.md",
-        "community": false,
-        "icon": "key"
-      },
-      {
-        "title": {
           "fr": "Pas de Stripe à côté de tes e-mails",
           "en": "No Stripe next to your emails"
         },
@@ -469,6 +420,17 @@
         "source": "https://docs.stripe.com/mcp",
         "community": false,
         "icon": "mail"
+      },
+      {
+        "title": {
+          "fr": "Relis le montant avant de dire oui",
+          "en": "Read the amount before saying yes"
+        },
+        "fr": "Client, montant, devise : trois secondes de lecture évitent un remboursement gênant.",
+        "en": "Customer, amount, currency: three seconds of reading avoid an awkward refund.",
+        "source": "https://developers.openai.com/api/docs/guides/developer-mode",
+        "community": false,
+        "icon": "amount"
       }
     ],
     "pitfalls": [
@@ -480,27 +442,12 @@
         "fr": "L'assistant peut créer et finaliser une facture, mais pas l'envoyer au client.",
         "en": "The assistant can create and finalize an invoice, but not send it to the client.",
         "workaround": {
-          "fr": "Active « Envoyer les factures finalisées aux clients » dans les réglages de facturation. Ou clique sur « Envoyer la facture » dans le Dashboard.",
-          "en": "Turn on “Send finalized invoices to customers” in your billing settings. Or click “Send invoice” in the Dashboard."
+          "fr": "Active « Envoyer les factures finalisées aux clients » dans les réglages de facturation. Ou envoie la facture toi-même depuis ton tableau de bord Stripe.",
+          "en": "Turn on “Send finalized invoices to customers” in your billing settings. Or send the invoice yourself from your Stripe dashboard."
         },
         "source": "https://docs.stripe.com/invoicing/send-email",
         "community": false,
         "icon": "invoice"
-      },
-      {
-        "title": {
-          "fr": "Tout ne demande pas confirmation",
-          "en": "Not everything asks for confirmation"
-        },
-        "fr": "Un seul outil crée, modifie et supprime. Un remboursement passe par la confirmation de Stripe ; annuler une facture ou supprimer un bon de réduction, non.",
-        "en": "A single tool creates, updates and deletes. A refund goes through Stripe's confirmation; voiding an invoice or deleting a coupon does not.",
-        "workaround": {
-          "fr": "Ne mets jamais cet outil en « Toujours autoriser » et lis chaque demande d'écriture avant de l'accepter.",
-          "en": "Never set this tool to “Always allow”, and read every write request before accepting it."
-        },
-        "source": "https://docs.stripe.com/mcp",
-        "community": false,
-        "icon": "confirm"
       },
       {
         "title": {
@@ -510,8 +457,8 @@
         "fr": "Un utilisateur signale que seuls les environnements de test étaient sélectionnables.",
         "en": "One user reports that only test environments could be picked.",
         "workaround": {
-          "fr": "Vérifie que ton rôle le permet. Vérifie aussi que l'accès MCP est activé pour le mode production, dans les réglages « Accès MCP et CLI » du Dashboard.",
-          "en": "Check that your role allows it. Also check that MCP access is on for live mode, in the Dashboard's “MCP and CLI access” settings."
+          "fr": "Vérifie que ton rôle le permet. Vérifie aussi que l'accès MCP est activé pour le mode production, dans les réglages de ton tableau de bord Stripe.",
+          "en": "Check that your role allows it. Also check that MCP access is on for live mode, in your Stripe dashboard settings."
         },
         "source": "https://github.com/stripe/ai/issues/600",
         "community": true,
@@ -581,6 +528,25 @@
         "fr": "envoyer ou convertir de l'argent (Treasury), avec confirmation",
         "en": "send or convert money (Treasury), with confirmation"
       }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Sur un réseau d'entreprise, demande au service informatique d'autoriser mcp.stripe.com.",
+      "en": "On a company network, ask IT to allow mcp.stripe.com."
+    },
+    {
+      "fr": "Pour un compte connecté (Connect), la connexion au compte ne marche pas : il faut une clé d'accès d'agent.",
+      "en": "For a connected account (Connect), signing in does not work: you need an agent access key."
+    },
+    {
+      "fr": "Remplace tes clés sans restriction par des clés d'agent avant le 11 janvier 2027. Passé cette date, elles seront refusées.",
+      "en": "Replace unrestricted keys with agent keys before 11 January 2027. After that date, they will be rejected.",
+      "source": "https://docs.stripe.com/mcp"
+    },
+    {
+      "fr": "Si tu passes par une clé (Claude Code, Codex), crée une clé d'agent limitée aux droits utiles et garde-la hors de la conversation.",
+      "en": "If you connect with a key (Claude Code, Codex), create an agent key limited to the rights you need and keep it out of the chat."
     }
   ]
 }

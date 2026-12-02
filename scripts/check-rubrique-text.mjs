@@ -10,14 +10,19 @@ import { join } from "node:path";
 const WARN_WORDS = 20;
 const ERROR_WORDS = 30;
 // Words the reader does not use. The glossary (what the page itself explains: MCP, skill, OAuth) is not listed here.
-const JARGON = [/\brequêtes?\b/i, /\brépertoires?\b/i, /\bendpoints?\b/i, /\btokens?\b/i, /\bpayloads?\b/i, /\bwebhooks?\b/i, /\bAPI\b/, /\bSDK\b/, /\bsandbox\b/i];
+const JARGON = [/\bDashboard\b/, /\brequêtes?\b/i, /\brépertoires?\b/i, /\bendpoints?\b/i, /\btokens?\b/i, /\bpayloads?\b/i, /\bwebhooks?\b/i, /\bAPI\b/, /\bSDK\b/, /\bsandbox\b/i];
 const JARGON_EN = [/\bendpoints?\b/i, /\btokens?\b/i, /\bpayloads?\b/i, /\bwebhooks?\b/i, /\bAPI\b/, /\bSDK\b/, /\bsandbox\b/i];
 const VOUS = /(^|[.!?…]\s+)Faites(?![\p{L}-])|(^|[^-\p{L}])(vous|votre|vos|veuillez|dites|prenez|mettez|choisissez|vérifiez|cliquez|ouvrez|lancez|copiez|collez|demandez|donnez|utilisez|créez|ajoutez|activez|relisez|connectez|regardez|passez|laissez|gardez)(?![\p{L}-])/iu;
 // « Connecteur » is the word the reader sees in Claude and ChatGPT: allowed, but explained on each sheet (« le connecteur, c'est le lien entre ton assistant et Notion »).
 const CONNECTOR = { fr: /\bconnecteurs?\b/i, en: /\bconnectors?\b/i };
 const EXPLAINED = { fr: /connecteur[^.]{0,30}c['’]est (?:le )?lien/i, en: /connector[^.]{0,30}is the link/i };
 // The folded technical details: the banned words are tolerated there, not in the text everyone reads.
-const TECHNICAL = /^(troubleshoot|plan_words|setup|plan_note)\b/;
+const TECHNICAL = /^(troubleshoot|plan_words|setup|plan_note|tech_notes)\b/;
+// Interface labels that Claude shows in French: the English alone is an error, the English in parentheses after the French is fine.
+const ENGLISH_LABELS = /(Customize > Skills|Settings > Capabilities|Create and edit files)/;
+// Labels not confirmed in French (see the Slack batch): never quoted.
+const UNCONFIRMED = /(Approbation requise|Toujours autoriser|Always allow|Approval required)/;
+const SENTENCE_END = /(?<=[.!?…])\s+(?=[«“"A-ZÀ-ÖØ-Þ0-9])/u;
 // Messages to the assistant, not editorial text: a request to copy is as long as the request is (the length check skips them).
 const PROMPT = /(^|\.)(advice\.situations\.\d+\.ask|examples\.\d+|first_requests\.|install_guide\..*prompt|advice\.situations\.\d+\.prompt)/;
 // Sentences kept over 20 words, validated by the editor (dated, with the reason).
@@ -75,6 +80,24 @@ for (const dir of ["mcp", "skills"]) {
         if (lang === "fr" && VOUS.test(text)) errors.push(`${where(path)} (fr): vouvoiement`);
       }
     }
+    // The model's rules (R4, 02/12/2026): 3 tips at most, a verdict of 3 sentences at most, a fold of 4 problems at most in « problem ? solution » form.
+    const advice = sheet.advice ?? {};
+    if ((advice.tips ?? []).length > 3) errors.push(`${where("advice.tips")}: ${(advice.tips ?? []).length} astuces, 3 au maximum`);
+    if (advice.verdict && advice.verdict.fr.split(SENTENCE_END).length > 3) errors.push(`${where("advice.verdict")}: ${advice.verdict.fr.split(SENTENCE_END).length} phrases, 3 au maximum`);
+    const foldItems = (advice.pitfalls ?? []).length + (dir === "mcp" && sheet.permissions ? (sheet.troubleshoot ?? []).length : 0);
+    if (foldItems > 4) errors.push(`${where("troubleshoot")}: ${foldItems} éléments dans « Si ça ne marche pas », 4 au maximum`);
+    if (dir === "mcp" && sheet.permissions) for (const [i, line] of (sheet.troubleshoot ?? []).entries()) if (!line.fr.includes("?")) errors.push(`${where(`troubleshoot.${i}`)}: pas au format « problème ? solution » (une note technique va dans tech_notes)`);
+    for (const { path, fr, en } of all) {
+      if (UNCONFIRMED.test(fr) || UNCONFIRMED.test(en)) errors.push(`${where(path)}: libellé d'interface non confirmé en français, ne pas le citer`);
+      const bare = fr.replace(/`[^`]*`/g, "").replace(/\([^)]*\)/g, "");
+      if (ENGLISH_LABELS.test(bare)) errors.push(`${where(path)} (fr): libellé d'interface en anglais seul, mettre le français confirmé puis l'anglais entre parenthèses`);
+    }
+    // Our analysis against the third-party audits: a warning about web addresses or the internet while we found no network call.
+    for (const audit of sheet.metrics?.audits ?? []) {
+      if (audit.result !== "pass" && /adresses|URL|pages web|internet/i.test(audit.reason?.fr ?? "") && (sheet.analysis?.network ?? []).length === 0) errors.push(`${where("analysis.network")}: l'audit ${audit.name} signale « ${audit.reason.fr.slice(0, 50)}… » mais notre analyse ne trouve aucun appel internet`);
+    }
+    // A section never hollow: a skill in the directory layout has the points of « Ce que ça change pour toi ».
+    if (dir === "skills" && sheet.layout === "directory" && !(sheet.summary_points?.length || sheet.advice?.contains?.length)) errors.push(`${where("summary_points")}: section « Ce que ça change pour toi » sans aucun point`);
     for (const [i, trap] of (sheet.advice?.pitfalls ?? []).entries()) {
       if (!trap.workaround?.fr || !trap.workaround?.en) errors.push(`${where(`advice.pitfalls.${i}`)}: piège sans « La parade »`);
     }

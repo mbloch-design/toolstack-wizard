@@ -1132,8 +1132,8 @@
       "scoped_keys"
     ],
     "for": {
-      "fr": "Tu encaisses avec Stripe et veux suivre paiements et solde sans ouvrir le Dashboard.",
-      "en": "You take payments with Stripe and want to keep track of payments and balance without opening the Dashboard."
+      "fr": "Tu encaisses avec Stripe et veux suivre paiements et solde sans ouvrir ton tableau de bord Stripe.",
+      "en": "You take payments with Stripe and want to keep track of payments and balance without opening your Stripe dashboard."
     },
     "not_for": {
       "fr": "Tu veux confier tes virements à l'assistant : le serveur est en bêta et chaque envoi d'argent attend ta confirmation.",

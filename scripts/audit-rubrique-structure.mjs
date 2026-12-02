@@ -70,6 +70,16 @@ export const inspectStructure = () => {
         if (w > 4 && h > 4) overlapped.push(`« ${(leaves[i].e.textContent || "").trim().slice(0, 18)} » / « ${(leaves[j].e.textContent || "").trim().slice(0, 18)} »`);
       }
       if (overlapped.length) issues.push(`${overlapped.length} texte(s) qui se chevauchent : ` + overlapped.slice(0, 3).join(" | "));
+      // The model's rules on a sheet: four questions in the panel, no empty field shown, no hollow section.
+      const panel = document.querySelector("main [class*=asideCard]");
+      if (panel) {
+        const questions = panel.querySelectorAll("[class*=essQuestion]").length;
+        if (questions !== 4) issues.push(`panneau : ${questions} questions au lieu de 4`);
+      }
+      const emptyFields = [...document.querySelectorAll("main dt")].filter((dt) => { const dd = dt.parentElement?.querySelector("dd") ?? dt.nextElementSibling; return !dd || !(dd.textContent || "").trim(); }).map((dt) => (dt.textContent || "").trim());
+      if (emptyFields.length) issues.push("champ(s) vide(s) affiché(s) : " + emptyFields.slice(0, 4).join(" | "));
+      const hollow = [...document.querySelectorAll("main [data-chapter]")].filter((c) => c.dataset.chapter !== "head" && c.dataset.tone !== "notes").filter((c) => { const title = c.querySelector("h2"); const rest = (c.innerText || "").replace(title?.innerText || "", "").replace(c.querySelector("[class*=lead]")?.innerText || "", "").trim(); return rest.length < 20; }).map((c) => c.dataset.chapter);
+      if (hollow.length) issues.push("section(s) creuse(s) : " + hollow.join(" | "));
       return { n: hs.length, issues };
     };
 

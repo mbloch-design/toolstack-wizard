@@ -75,20 +75,6 @@
       }
     ]
   },
-  "troubleshoot": [
-    {
-      "fr": "Erreur 403 : active les API Admin et Data dans ton projet Google Cloud, et vérifie tes droits sur la propriété.",
-      "en": "Error 403: turn on the Admin and Data APIs in your Google Cloud project, and check your rights on the property."
-    },
-    {
-      "fr": "« Insufficient authentication scopes » : reconnecte-toi en demandant la lecture Analytics.",
-      "en": "“Insufficient authentication scopes”: sign in again asking for Analytics read access."
-    },
-    {
-      "fr": "Il faut Python 3.10 ou plus sur l'ordinateur.",
-      "en": "Python 3.10 or later is needed on the computer."
-    }
-  ],
   "verified_on": "2026-11-16",
   "transport": "local",
   "access": "read",
@@ -398,6 +384,20 @@
         "fr": "lire comptes, rapports et données en temps réel",
         "en": "read accounts, reports and real-time data"
       }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Erreur 403 : active les API Admin et Data dans ton projet Google Cloud, et vérifie tes droits sur la propriété.",
+      "en": "Error 403: turn on the Admin and Data APIs in your Google Cloud project, and check your rights on the property."
+    },
+    {
+      "fr": "« Insufficient authentication scopes » : reconnecte-toi en demandant la lecture Analytics.",
+      "en": "“Insufficient authentication scopes”: sign in again asking for Analytics read access."
+    },
+    {
+      "fr": "Il faut Python 3.10 ou plus sur l'ordinateur.",
+      "en": "Python 3.10 or later is needed on the computer."
     }
   ]
 }

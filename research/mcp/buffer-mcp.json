@@ -104,20 +104,6 @@
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "Au-delà du quota de ton forfait, la demande échoue (erreur 429) : attends avant de relancer.",
-      "en": "Past your plan's quota, the request fails (error 429): wait before retrying."
-    },
-    {
-      "fr": "Les statistiques se mettent à jour une fois par jour.",
-      "en": "Stats refresh once a day."
-    },
-    {
-      "fr": "La seule adresse officielle est https://mcp.buffer.com/mcp.",
-      "en": "The only official address is https://mcp.buffer.com/mcp."
-    }
-  ],
   "verified_on": "2026-11-16",
   "access": "read_write",
   "plan": "all",
@@ -415,17 +401,6 @@
         "source": "https://buffer.com/resources/how-to-post-on-social-media-from-claude/",
         "community": false,
         "icon": "brand"
-      },
-      {
-        "title": {
-          "fr": "Les idées pour le reste",
-          "en": "Ideas for the rest"
-        },
-        "fr": "Un script de vidéo ou le texte d'un carrousel n'a rien à faire dans la file d'attente : demande-lui de l'enregistrer dans tes Idées Buffer pour plus tard.",
-        "en": "A video script or carousel text doesn't belong in the queue: ask the assistant to save it in your Buffer Ideas for later.",
-        "source": "https://buffer.com/resources/how-to-post-on-social-media-from-claude/",
-        "community": false,
-        "icon": "copy"
       }
     ],
     "pitfalls": [
@@ -533,6 +508,20 @@
         "fr": "publier un post sur tes réseaux",
         "en": "publish a post on your networks"
       }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Au-delà du quota de ton forfait, la demande échoue (erreur 429) : attends avant de relancer.",
+      "en": "Past your plan's quota, the request fails (error 429): wait before retrying."
+    },
+    {
+      "fr": "Les statistiques se mettent à jour une fois par jour.",
+      "en": "Stats refresh once a day."
+    },
+    {
+      "fr": "La seule adresse officielle est https://mcp.buffer.com/mcp.",
+      "en": "The only official address is https://mcp.buffer.com/mcp."
     }
   ]
 }

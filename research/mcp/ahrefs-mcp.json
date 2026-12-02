@@ -72,16 +72,6 @@
       }
     ]
   },
-  "troubleshoot": [
-    {
-      "fr": "Une erreur 401 vient d'une clé expirée, d'un abonnement inactif ou d'une clé d'API utilisée à la place de la clé MCP.",
-      "en": "A 401 error comes from an expired key, an inactive subscription or an API key used instead of the MCP key."
-    },
-    {
-      "fr": "L'installation sur ton ordinateur n'est plus prise en charge : branche le serveur en ligne.",
-      "en": "Installing on your computer is no longer supported: use the online server instead."
-    }
-  ],
   "verified_on": "2026-11-16",
   "transport": "remote",
   "auth": [
@@ -266,17 +256,6 @@
         "source": "https://studiomeyer.io/en/blog/ahrefs-api-units-cost",
         "community": true,
         "icon": "credits"
-      },
-      {
-        "title": {
-          "fr": "Un départ, pas un verdict",
-          "en": "A starting point, not a verdict"
-        },
-        "fr": "Ahrefs prévient que l'assistant peut rendre les choses plus simples qu'elles ne sont. Vérifie les chiffres clés dans Ahrefs avant de les mettre dans un rapport client.",
-        "en": "Ahrefs warns that the assistant can make things sound simpler than they are. Check the key figures in Ahrefs before they go into a client report.",
-        "source": "https://ahrefs.com/blog/mcp-use-cases/",
-        "community": false,
-        "icon": "confirm"
       }
     ],
     "pitfalls": [
@@ -366,6 +345,16 @@
         "fr": "supprimer des publications sociales",
         "en": "delete social posts"
       }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Une erreur 401 vient d'une clé expirée, d'un abonnement inactif ou d'une clé d'API utilisée à la place de la clé MCP.",
+      "en": "A 401 error comes from an expired key, an inactive subscription or an API key used instead of the MCP key."
+    },
+    {
+      "fr": "L'installation sur ton ordinateur n'est plus prise en charge : branche le serveur en ligne.",
+      "en": "Installing on your computer is no longer supported: use the online server instead."
     }
   ]
 }

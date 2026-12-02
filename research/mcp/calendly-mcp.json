@@ -86,16 +86,6 @@
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "Un assistant qui demande de coller un identifiant et un secret ne marche pas avec Calendly.",
-      "en": "An assistant that asks you to paste an ID and a secret does not work with Calendly."
-    },
-    {
-      "fr": "Les jetons d'accès personnels ne fonctionnent pas : la connexion passe par ton compte.",
-      "en": "Personal access tokens do not work: the connection goes through your account."
-    }
-  ],
   "verified_on": "2026-11-16",
   "status": "ga",
   "transport": "remote",
@@ -431,8 +421,8 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Tes clients réservent déjà sur Calendly ? Branche ton assistant dessus. Il trouve tes créneaux, crée un lien de réservation et te dit qui tu vois cette semaine. Il peut aussi annuler un rendez-vous, alors garde la main sur chaque action.",
-      "en": "Do your clients already book through Calendly? Plug your assistant into it. It finds your slots, creates a booking link and tells you who you're seeing this week. It can also cancel a meeting, so keep a hand on every action.",
+      "fr": "Tes clients réservent déjà sur Calendly ? Branche ton assistant dessus : il trouve tes créneaux, crée un lien de réservation et te dit qui tu vois cette semaine. Il peut aussi annuler un rendez-vous, alors garde la main.",
+      "en": "Do your clients already book through Calendly? Plug your assistant into it: it finds your slots, creates a booking link and tells you who you're seeing this week. It can also cancel a meeting, so keep control.",
       "source": "https://calendly.com/help/connect-calendly-to-your-ai-tools"
     },
     "intro": {
@@ -525,17 +515,6 @@
         "source": "https://developer.calendly.com/docs/mcp/supported-tools",
         "community": false,
         "icon": "link"
-      },
-      {
-        "title": {
-          "fr": "Qu'il demande avant d'agir",
-          "en": "Have it ask before acting"
-        },
-        "fr": "Règle le connecteur pour qu'il te demande avant chaque action. Lire tes créneaux ne risque rien ; annuler le rendez-vous d'un client, si.",
-        "en": "Set the connector so it asks before each action. Reading your slots is harmless; cancelling a client's meeting isn't.",
-        "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
-        "community": false,
-        "icon": "approve"
       }
     ],
     "pitfalls": [
@@ -633,6 +612,16 @@
         "fr": "annuler un rendez-vous",
         "en": "cancel a meeting"
       }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Un assistant qui demande de coller un identifiant et un secret ne marche pas avec Calendly.",
+      "en": "An assistant that asks you to paste an ID and a secret does not work with Calendly."
+    },
+    {
+      "fr": "Les jetons d'accès personnels ne fonctionnent pas : la connexion passe par ton compte.",
+      "en": "Personal access tokens do not work: the connection goes through your account."
     }
   ]
 }

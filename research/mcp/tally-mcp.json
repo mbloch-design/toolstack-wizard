@@ -96,12 +96,6 @@
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "Dans Claude Desktop, redémarre l'application après l'ajout.",
-      "en": "In Claude Desktop, restart the app after adding it."
-    }
-  ],
   "verified_on": "2026-11-16",
   "status": "beta",
   "transport": "remote",
@@ -309,28 +303,6 @@
         "source": "https://developers.tally.so/api-reference/mcp",
         "community": false,
         "icon": "confirm"
-      },
-      {
-        "title": {
-          "fr": "Une capture pour tes couleurs",
-          "en": "A screenshot for your colours"
-        },
-        "fr": "Partage une capture de ton site ou de ta charte : l'assistant peut s'en servir pour habiller le formulaire à ton image.",
-        "en": "Share a screenshot of your site or brand guide: the assistant can use it to style the form to match.",
-        "source": "https://tally.so/help/claude-connector",
-        "community": false,
-        "icon": "brand"
-      },
-      {
-        "title": {
-          "fr": "Filtre les réponses",
-          "en": "Filter the responses"
-        },
-        "fr": "Demande les réponses complètes d'une période précise plutôt que tout l'historique : la synthèse sera plus juste.",
-        "en": "Ask for completed responses from a specific period rather than the whole history: the summary will be sharper.",
-        "source": "https://developers.tally.so/api-reference/mcp",
-        "community": false,
-        "icon": "refine"
       }
     ],
     "pitfalls": [
@@ -416,6 +388,12 @@
         "fr": "publier un formulaire pour le partager",
         "en": "publish a form to share it"
       }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Dans Claude Desktop, redémarre l'application après l'ajout.",
+      "en": "In Claude Desktop, restart the app after adding it."
     }
   ]
 }

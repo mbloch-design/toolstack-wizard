@@ -72,12 +72,6 @@
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "Il faut un compte Webflow avec au moins un site auquel tu as accès.",
-      "en": "You need a Webflow account with at least one site you can access."
-    }
-  ],
   "verified_on": "2026-11-16",
   "transport": "remote",
   "auth": [
@@ -507,17 +501,6 @@
     "tips": [
       {
         "title": {
-          "fr": "Publie en deux temps",
-          "en": "Publish in two steps"
-        },
-        "fr": "La compétence « safe publish » montre les changements, fait ses vérifications et attend ton accord explicite avant la mise en ligne. Demande-la par son nom.",
-        "en": "The “safe publish” skill shows the changes, runs its checks and waits for your explicit go-ahead before going live. Ask for it by name.",
-        "source": "https://developers.webflow.com/mcp/reference/skills",
-        "community": false,
-        "icon": "confirm"
-      },
-      {
-        "title": {
           "fr": "CMS en lot, avec aperçu",
           "en": "Bulk CMS, with a preview"
         },
@@ -659,6 +642,12 @@
         "fr": "publier le site ou des éléments CMS",
         "en": "publish the site or CMS items"
       }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Il faut un compte Webflow avec au moins un site auquel tu as accès.",
+      "en": "You need a Webflow account with at least one site you can access."
     }
   ]
 }

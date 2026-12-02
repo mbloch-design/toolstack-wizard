@@ -82,12 +82,6 @@
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "Chaque personne se connecte avec son propre compte Canva.",
-      "en": "Each person connects with their own Canva account."
-    }
-  ],
   "verified_on": "2026-11-16",
   "transport": "remote",
   "auth": [
@@ -539,28 +533,6 @@
         "source": "https://www.canva.com/help/mcp-canva-usage/",
         "community": false,
         "icon": "copy"
-      },
-      {
-        "title": {
-          "fr": "Logos : dans le kit et dans tes fichiers",
-          "en": "Logos: in the kit and in your files"
-        },
-        "fr": "Couleurs et polices du kit sont bien reprises. Les logos rangés seulement dans le kit sont souvent oubliés : importe-les aussi dans tes fichiers.",
-        "en": "Colours and fonts from the kit are picked up. Logos stored only in the kit are often missed: import them into your files too.",
-        "source": "https://www.mejba.me/blog/claude-canva-connector-design-workflow",
-        "community": true,
-        "icon": "brand"
-      },
-      {
-        "title": {
-          "fr": "Coupe ce qui ne sert pas",
-          "en": "Switch off what you don't use"
-        },
-        "fr": "Dans Claude, les réglages de l'intégration Canva permettent de désactiver des actions et de choisir s'il te demande ton accord à chaque fois.",
-        "en": "In Claude, the Canva integration's settings let you switch actions off and choose whether it asks for your approval each time.",
-        "source": "https://www.canva.com/help/mcp-canva-usage/",
-        "community": false,
-        "icon": "settings"
       }
     ],
     "pitfalls": [
@@ -658,6 +630,12 @@
         "fr": "créer un design, le modifier, le commenter, l'exporter",
         "en": "create a design, edit it, comment on it, export it"
       }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Chaque personne se connecte avec son propre compte Canva.",
+      "en": "Each person connects with their own Canva account."
     }
   ]
 }

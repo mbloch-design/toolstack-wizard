@@ -82,20 +82,6 @@
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "Pour connaître ton siège et tes forfaits, demande-lui « whoami ».",
-      "en": "To see your seat and plans, ask it “whoami”."
-    },
-    {
-      "fr": "Le fichier doit appartenir au forfait de ton compte.",
-      "en": "The file must belong to your account's plan."
-    },
-    {
-      "fr": "Dans une organisation, l'administrateur peut avoir bloqué l'ajout du serveur.",
-      "en": "In an organisation, the admin may have blocked adding the server."
-    }
-  ],
   "verified_on": "2026-11-16",
   "transport": "remote",
   "access": "read_write",
@@ -538,28 +524,6 @@
         "source": "https://developers.figma.com/docs/figma-mcp-server/write-to-canvas",
         "community": false,
         "icon": "draft"
-      },
-      {
-        "title": {
-          "fr": "Gros fichier : le plan d'abord",
-          "en": "Big file: outline first"
-        },
-        "fr": "Sur une grande maquette, demande d'abord la structure, puis le détail d'une partie seulement. D'un bloc, il en reçoit trop.",
-        "en": "On a large mockup, ask for the structure first, then the detail of one part only. All in one go, it gets too much.",
-        "source": "https://developers.figma.com/docs/figma-mcp-server/tools-and-prompts/",
-        "community": false,
-        "icon": "refine"
-      },
-      {
-        "title": {
-          "fr": "Un refus ? Demande « whoami »",
-          "en": "Refused? Ask “whoami”"
-        },
-        "fr": "Il te dit avec quel compte tu es connecté, sur quel forfait et avec quel siège. C'est souvent là que se cache l'explication.",
-        "en": "It tells you which account you're signed in with, on which plan and with which seat. That's often where the explanation hides.",
-        "source": "https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/",
-        "community": false,
-        "icon": "rights"
       }
     ],
     "pitfalls": [
@@ -676,6 +640,20 @@
         "fr": "supprimer des calques ou des contenus",
         "en": "delete layers or content"
       }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Pour connaître ton siège et tes forfaits, demande-lui « whoami ».",
+      "en": "To see your seat and plans, ask it “whoami”."
+    },
+    {
+      "fr": "Le fichier doit appartenir au forfait de ton compte.",
+      "en": "The file must belong to your account's plan."
+    },
+    {
+      "fr": "Dans une organisation, l'administrateur peut avoir bloqué l'ajout du serveur.",
+      "en": "In an organisation, the admin may have blocked adding the server."
     }
   ]
 }

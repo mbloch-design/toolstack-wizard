@@ -266,7 +266,9 @@
     "scripts": [],
     "runs": [],
     "packages": [],
-    "network": [],
+    "network": [
+      "upload-asset-from-url : récupère une adresse publique que tu fournis"
+    ],
     "license": {
       "id": "Apache-2.0",
       "redistribute": true
@@ -322,5 +324,23 @@
         }
       }
     ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il recueille les faits du flyer (événement, date, lieu, prix, contact) et te demande ce qui manque au lieu de l'inventer.",
+      "en": "It gathers the flyer's facts (event, date, place, price, contact) and asks for what is missing instead of inventing it."
+    },
+    {
+      "fr": "Il crée un design Canva modifiable à partir de ton brief, avec ta charte, un modèle ou un design de référence si tu le demandes.",
+      "en": "It creates an editable Canva design from your brief, with your brand kit, a template or a reference design if you ask."
+    },
+    {
+      "fr": "Il vérifie chaque date, prix et contact avec tes faits, puis te donne le lien d'édition (PDF ou PNG sur demande).",
+      "en": "It checks every date, price and contact against your facts, then gives you the edit link (PDF or PNG on request)."
+    }
+  ],
+  "cost_note": {
+    "fr": "Il faut un compte Canva branché à ton assistant.",
+    "en": "It needs a Canva account plugged into your assistant."
   }
 }

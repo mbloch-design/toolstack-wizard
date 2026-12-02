@@ -103,20 +103,6 @@
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "Après un changement de boutique, ouvre une nouvelle conversation : l'ancienne garde la boutique précédente.",
-      "en": "After switching stores, open a new conversation: the old one keeps the previous store."
-    },
-    {
-      "fr": "Un gros lot de modifications peut s'arrêter en route : termine dans l'administration.",
-      "en": "A large batch of changes can stop partway: finish it in the admin."
-    },
-    {
-      "fr": "Les droits de l'assistant dépendent de ceux de ton compte employé.",
-      "en": "The assistant's rights depend on those of your staff account."
-    }
-  ],
   "verified_on": "2026-11-16",
   "access": "read_write",
   "plan": "unknown",
@@ -580,28 +566,6 @@
         "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-connector-for-claude",
         "community": false,
         "icon": "amount"
-      },
-      {
-        "title": {
-          "fr": "Le thème, sur une copie",
-          "en": "The theme, on a copy"
-        },
-        "fr": "Il ne touche pas au thème en ligne : duplique-le, laisse l'assistant travailler sur la copie, puis publie-la toi-même après relecture.",
-        "en": "It won't touch the live theme: duplicate it, let the assistant work on the copy, then publish it yourself once reviewed.",
-        "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/considerations",
-        "community": false,
-        "icon": "copy"
-      },
-      {
-        "title": {
-          "fr": "Lecture d'abord, écriture ensuite",
-          "en": "Read first, write later"
-        },
-        "fr": "Il ne modifie rien tant que tu n'as pas approuvé l'accès en écriture. Pour le retirer ensuite, il faut désinstaller puis réinstaller l'intégration.",
-        "en": "It changes nothing until you approve write access. To take it back later, you have to uninstall and reinstall the integration.",
-        "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/authorizing-access",
-        "community": false,
-        "icon": "approve"
       }
     ],
     "pitfalls": [
@@ -706,6 +670,20 @@
         "fr": "publier une collection ou un thème, après confirmation",
         "en": "publish a collection or a theme, after confirmation"
       }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Après un changement de boutique, ouvre une nouvelle conversation : l'ancienne garde la boutique précédente.",
+      "en": "After switching stores, open a new conversation: the old one keeps the previous store."
+    },
+    {
+      "fr": "Un gros lot de modifications peut s'arrêter en route : termine dans l'administration.",
+      "en": "A large batch of changes can stop partway: finish it in the admin."
+    },
+    {
+      "fr": "Les droits de l'assistant dépendent de ceux de ton compte employé.",
+      "en": "The assistant's rights depend on those of your staff account."
     }
   ]
 }

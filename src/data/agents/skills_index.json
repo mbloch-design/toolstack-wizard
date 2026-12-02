@@ -77,7 +77,7 @@
     "everyone": true,
     "listed": true,
     "installless": false,
-    "safety": "safe",
+    "safety": "careful",
     "for": {
       "fr": "Tu prépares des flyers ou des affiches pour des clients, sur Canva.",
       "en": "You prepare flyers or posters for clients, on Canva."
@@ -1114,7 +1114,7 @@
     "everyone": true,
     "listed": true,
     "installless": false,
-    "safety": "safe",
+    "safety": "careful",
     "for": {
       "fr": "Tu vends ou prépares des audits de référencement pour des clients.",
       "en": "You sell or prepare SEO audits for clients."
