@@ -51,7 +51,7 @@
 
 .button:disabled {
   opacity: var(--tt-disabled);
-  cursor: default;
+  cursor: not-allowed;
 }
 
 .button[data-variant="secondary"]:hover:not(:disabled, [aria-pressed="true"]) {
@@ -384,7 +384,7 @@
 }
 
 .iconButton:disabled {
-  cursor: default;
+  cursor: not-allowed;
 }
 
 .iconButton:hover:not(:disabled) {

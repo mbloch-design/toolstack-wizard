@@ -38,6 +38,10 @@ export const inspectStructure = () => {
       if (caps.length) issues.push("capitales au-dessus de 12 px : " + [...new Set(caps)].slice(0, 6).join(" | "));
       const vous = ((document.querySelector("main")?.innerText || "").match(/(^|[^-\p{L}])(vous|votre|vos)\b/giu) || []).length;
       if (vous && location.pathname.startsWith("/fr/")) issues.push(`${vous} vouvoiement(s)`);
+      // The hand on everything that can be clicked (the convention), unless disabled.
+      const clickable = [...document.querySelectorAll('main a[href], main button, main summary, main [role="button"], main [role="tab"], main [role="menuitem"], main label[for], main select, main input[type="checkbox"], main input[type="radio"]')]
+        .filter((e) => !e.disabled && e.getAttribute("aria-disabled") !== "true" && getComputedStyle(e).visibility !== "hidden" && e.getBoundingClientRect().width > 1 && getComputedStyle(e).cursor !== "pointer");
+      if (clickable.length) issues.push(`${clickable.length} élément(s) cliquable(s) sans la main : ` + clickable.slice(0, 6).map((e) => `${e.tagName.toLowerCase()}.${String(e.className).split(" ")[0].replace(/_[a-z0-9]{5,}$/, "")} « ${(e.getAttribute("aria-label") || e.textContent || "").trim().slice(0, 24)} » (${getComputedStyle(e).cursor})`).join(" | "));
       return { n: hs.length, issues };
     };
 

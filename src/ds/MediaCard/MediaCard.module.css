@@ -391,7 +391,7 @@
 }
 
 .action:disabled {
-  cursor: default;
+  cursor: not-allowed;
 }
 
 .action:focus-visible {

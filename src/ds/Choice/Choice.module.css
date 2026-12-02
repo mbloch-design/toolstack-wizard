@@ -28,7 +28,7 @@
 }
 
 .choice:disabled {
-  cursor: default;
+  cursor: not-allowed;
 }
 
 .choice:focus-visible {

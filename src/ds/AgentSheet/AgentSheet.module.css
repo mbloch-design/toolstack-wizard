@@ -1955,7 +1955,7 @@
 }
 
 .filterOption:disabled {
-  cursor: default;
+  cursor: not-allowed;
   opacity: var(--tt-quiet);
 }
 

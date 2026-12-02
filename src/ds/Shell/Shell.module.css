@@ -545,7 +545,7 @@ button.menuLink {
 
 button.menuLink:disabled {
   opacity: var(--tt-disabled);
-  cursor: default;
+  cursor: not-allowed;
 }
 
 .menuIdentity {

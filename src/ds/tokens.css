@@ -466,3 +466,14 @@
   --tt-focus: var(--pal-ink);
   --tt-focus-ring: var(--tt-focus-width) solid var(--pal-ink);
 }
+
+/* The hand on everything that can be clicked, the forbidden sign on what is disabled (the convention): one rule for the
+   whole site, in :where so a component can still choose its own cursor. A card with a stretched link has the hand on its
+   whole surface through the link's ::after. */
+:where(a[href], button:not(:disabled), summary, [role="button"], [role="tab"], [role="option"], [role="menuitem"], [role="menuitemradio"], label[for], select, input[type="checkbox"], input[type="radio"], input[type="file"]) {
+  cursor: pointer;
+}
+
+:where(:disabled, [aria-disabled="true"]) {
+  cursor: not-allowed;
+}

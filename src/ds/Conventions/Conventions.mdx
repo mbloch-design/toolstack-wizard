@@ -106,6 +106,12 @@ Un nom technique qui se copie d'un clic (identifiant, adresse) : `CopyText`.
 - **Référence** : tutoriels de Stripe Docs.
 - **Composant** : étapes de `PlugChapter` (`AgentSheet`).
 
+## Curseur
+
+- **Standard** : la main sur tout ce qui se clique (liens, boutons, onglets, puces, résumés de repli, cases) ; le signe interdit sur ce qui est désactivé. Une carte à lien étiré a la main sur toute sa surface.
+- **Référence** : comportement par défaut de GitHub, de Stripe et de ChatGPT.
+- **Composant** : la règle de base de `tokens.css` (en `:where`, elle n'écrase pas un choix de composant) ; `audit:rubrique` vérifie les 7 pages.
+
 ## Liens d'ancre
 
 - **Standard** : défilement doux, sauf si la personne demande moins de mouvement ; la cible s'arrête sous l'en-tête collant (`scroll-margin-top`).
