@@ -486,8 +486,8 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si tu vends avec Shopify, branche-le : commandes, stocks, produits et codes de réduction se gèrent depuis la conversation. Remboursements, paiements et réglages de la boutique lui restent interdits, ce qui rend l'essai plutôt reposant.",
-      "en": "If you sell with Shopify, plug it in: orders, stock, products and discount codes can be handled from the chat. Refunds, payments and store settings stay off-limits, which makes trying it fairly relaxing.",
+      "fr": "Si tu vends avec Shopify, branche ton assistant dessus : commandes, stocks, produits et codes de réduction se gèrent depuis la conversation. Remboursements, paiements et réglages de la boutique lui restent interdits, ce qui rend l'essai plutôt reposant.",
+      "en": "If you sell with Shopify, plug your assistant into it: orders, stock, products and discount codes can be handled from the chat. Refunds, payments and store settings stay off-limits, which makes trying it fairly relaxing.",
       "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/considerations"
     },
     "intro": {

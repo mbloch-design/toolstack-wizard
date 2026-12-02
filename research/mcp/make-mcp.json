@@ -237,8 +237,8 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si tu as déjà des scénarios Make qui tournent, branche-le : ton assistant les lance en une phrase, sur tous les forfaits. Sans scénario prêt, il n'a rien à lancer, et pour qu'il les modifie il faut un forfait payant.",
-      "en": "If you already have Make scenarios running, plug it in: your assistant runs them in one sentence, on every plan. With no scenario ready, it has nothing to run, and letting it edit them takes a paid plan.",
+      "fr": "Si tu as déjà des scénarios Make qui tournent, branche ton assistant dessus : il les lance en une phrase, sur tous les forfaits. Sans scénario prêt, il n'a rien à lancer, et pour qu'il les modifie il faut un forfait payant.",
+      "en": "If you already have Make scenarios running, plug your assistant into it: it runs them in one sentence, on every plan. With no scenario ready, it has nothing to run, and letting it edit them takes a paid plan.",
       "source": "https://help.make.com/make-mcp-server"
     },
     "intro": {

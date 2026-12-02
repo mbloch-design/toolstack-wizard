@@ -533,8 +533,8 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si tes ateliers et tes plans de projet vivent dans Miro, branche-le, même en gratuit : il résume tes tableaux et pose un premier jet de cadres et de notes. Il peut aussi partager tes tableaux, alors garde la main sur ces actions-là.",
-      "en": "If your workshops and project plans live in Miro, plug it in, even on the free plan. It sums up your boards and lays down a first draft of frames and notes. It can also share your boards, so keep those actions in your own hands.",
+      "fr": "Tes ateliers et tes plans de projet vivent dans Miro ? Branche ton assistant dessus, même en gratuit : il résume tes tableaux et pose un premier jet de cadres et de notes. Il peut aussi les partager, alors garde la main sur ces actions-là.",
+      "en": "Do your workshops and project plans live in Miro? Plug your assistant into it, even on the free plan. It sums up your boards and lays down a first draft of frames and notes. It can also share them, so keep those actions in your own hands.",
       "source": "https://developers.miro.com/docs/miro-mcp"
     },
     "intro": {

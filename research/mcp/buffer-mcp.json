@@ -321,8 +321,8 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si tu programmes déjà tes posts avec Buffer, branche-le : ton assistant rédige, met en file d'attente et te dit ce qui a marché, sans changer d'onglet. Garde les demandes de confirmation, car il sait aussi publier tout de suite.",
-      "en": "If you already schedule your posts with Buffer, plug it in: your assistant drafts, queues and tells you what worked, without switching tabs. Keep the confirmation prompts on, because it can also post right away.",
+      "fr": "Si tu programmes déjà tes posts avec Buffer, branche ton assistant dessus : il rédige, met en file d'attente et te dit ce qui a marché, sans changer d'onglet. Garde les demandes de confirmation, car il sait aussi publier tout de suite.",
+      "en": "If you already schedule your posts with Buffer, plug your assistant into it: it drafts, queues and tells you what worked, without switching tabs. Keep the confirmation prompts on, because it can also post right away.",
       "source": "https://developers.buffer.com/guides/integrations/mcp.html"
     },
     "intro": {

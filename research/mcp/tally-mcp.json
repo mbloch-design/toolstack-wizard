@@ -215,8 +215,8 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si tu recueilles demandes de devis, inscriptions ou avis avec Tally, branche-le : il monte un formulaire à partir d'une phrase et lit les réponses pour toi. Il ne supprime rien, mais il est encore en bêta : relis avant de publier.",
-      "en": "If you collect quote requests, sign-ups or feedback with Tally, plug it in: it builds a form from one sentence and reads the responses for you. It deletes nothing, but it's still in beta: review before publishing.",
+      "fr": "Si tu recueilles demandes de devis, inscriptions ou avis avec Tally, branche ton assistant dessus : il monte un formulaire à partir d'une phrase et lit les réponses pour toi. Il ne supprime rien, mais il est encore en bêta : relis avant de publier.",
+      "en": "If you collect quote requests, sign-ups or feedback with Tally, plug your assistant into it: it builds a form from one sentence and reads the responses for you. It deletes nothing, but it's still in beta: review before publishing.",
       "source": "https://developers.tally.so/api-reference/mcp"
     },
     "intro": {

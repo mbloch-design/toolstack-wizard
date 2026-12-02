@@ -172,8 +172,8 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si tu paies déjà Ahrefs et passes trop de temps à exporter des tableaux pour tes clients, branche-le : ton assistant interroge mots-clés, liens et positions à ta place. Chaque question puise dans les unités de ton forfait, alors demande court et précis.",
-      "en": "If you already pay for Ahrefs and spend too long exporting tables for clients, plug it in: your assistant queries keywords, links and rankings for you. Every question draws on your plan's units, so keep requests short and precise.",
+      "fr": "Tu paies déjà Ahrefs et tu perds du temps à exporter des tableaux pour tes clients ? Branche ton assistant dessus : il interroge mots-clés, liens et positions à ta place. Chaque question puise dans les unités de ton forfait, alors demande court et précis.",
+      "en": "Do you already pay for Ahrefs and lose time exporting tables for clients? Plug your assistant into it: it queries keywords, links and rankings for you. Every question draws on your plan's units, so keep requests short and precise.",
       "source": "https://help.ahrefs.com/en/articles/13913559-getting-started-with-ahrefs-mcp"
     },
     "intro": {

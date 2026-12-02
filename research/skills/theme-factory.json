@@ -74,7 +74,7 @@
       "source": "https://github.com/anthropics/skills/tree/main/skills/theme-factory"
     },
     "what": {
-      "fr": "L'assistant te montre dix thèmes, tu en choisis un, puis il en applique les couleurs et les polices à ta présentation ou document.",
+      "fr": "L'assistant te montre dix thèmes, tu en choisis un, puis il en applique les couleurs et les polices à ta présentation ou à ton document.",
       "en": "The assistant shows you ten themes, you pick one, then it applies its colours and fonts to your presentation or document."
     },
     "intro": {

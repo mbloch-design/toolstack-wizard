@@ -604,8 +604,8 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si tes projets et tes heures vivent dans ClickUp, branche-le : ton assistant repère les retards, compte ton temps et crée des tâches à ta place. Garde l'écriture sous approbation, car il prévient tes collègues et peut écrire dans le chat en ton nom.",
-      "en": "If your projects and hours live in ClickUp, plug it in: your assistant spots what's late, adds up your time and creates tasks for you. Keep write actions behind approval, since it notifies your teammates and can post in chat as you.",
+      "fr": "Si tes projets et tes heures vivent dans ClickUp, branche ton assistant dessus : il repère les retards, compte ton temps et crée des tâches à ta place. Garde l'écriture sous approbation, car il prévient tes collègues et peut écrire dans le chat en ton nom.",
+      "en": "If your projects and hours live in ClickUp, plug your assistant into it: it spots what's late, adds up your time and creates tasks for you. Keep write actions behind approval, since it notifies your teammates and can post in chat as you.",
       "source": "https://developer.clickup.com/docs/mcp-tools"
     },
     "intro": {

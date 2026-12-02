@@ -69,17 +69,17 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Face à un formulaire PDF à remplir ou à trois contrats à fusionner, il fait en une demande ce que tu fais en un quart d'heure. Pour lire un PDF sans plus, ton assistant se débrouille déjà sans lui.",
-      "en": "Facing a PDF form to fill or three contracts to merge, it does in one request what takes you a quarter of an hour. To simply read a PDF, your assistant already manages without it.",
+      "fr": "Un formulaire PDF à remplir, ou trois contrats à fusionner ? Il le fait en une demande, là où tu mets un quart d'heure.",
+      "en": "A PDF form to fill, or three contracts to merge? It does it in one request, where you'd spend a quarter of an hour.",
       "source": "https://github.com/anthropics/skills/tree/main/skills/pdf"
     },
     "what": {
-      "fr": "Quand tu parles d'un PDF, l'assistant en tire le texte et les tableaux, assemble ou découpe des fichiers, remplit un formulaire ou lit un scan.",
-      "en": "When you mention a PDF, the assistant pulls out its text and tables, merges or splits files, fills a form or reads a scan."
+      "fr": "Tu parles d'un PDF : l'assistant en tire le texte et les tableaux, assemble ou découpe des fichiers. Il remplit aussi un formulaire ou lit un scan.",
+      "en": "You mention a PDF: the assistant pulls out the text and tables, merges or splits files. It also fills in a form or reads a scan."
     },
     "intro": {
-      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend les gestes usuels sur les PDF : tu décris ce que tu veux, il te rend le fichier.",
-      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it the usual moves on PDFs: you describe what you want, it hands you the file."
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Ce skill lui apprend les gestes usuels sur les PDF : tu décris ce que tu veux, il te rend le fichier.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This skill teaches it the usual moves on PDFs: you describe what you want, it hands you the file."
     },
     "tagline": {
       "fr": "Tes PDF fusionnés, remplis ou lus en une demande.",
