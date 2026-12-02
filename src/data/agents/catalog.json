@@ -2612,8 +2612,8 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Si tu fais déjà tes visuels dans Canva, branche le connecteur : il marche avec un compte gratuit. Mais il ne te dispense pas de Canva Pro : générer un design puise dans ton allocation IA Canva, et redimensionner ou détourer reste payant.",
-          "en": "If you already make your visuals in Canva, plug in the connector: it works with a free account. But it won't spare you Canva Pro: generating a design uses your Canva AI allowance, and resizing or background removal still need a paid plan.",
+          "fr": "Si tu fais déjà tes visuels dans Canva, branche ton assistant dessus : ça marche avec un compte gratuit. Mais il ne remplace pas Canva Pro : les fonctions avancées restent payantes.",
+          "en": "If you already make your visuals in Canva, plug your assistant into it: it works with a free account. But it doesn't replace Canva Pro: the advanced features stay paid.",
           "source": "https://www.canva.com/help/mcp-canva-usage/"
         },
         "intro": {
@@ -2712,8 +2712,8 @@
               "fr": "Logos : dans le kit et dans tes fichiers",
               "en": "Logos: in the kit and in your files"
             },
-            "fr": "Couleurs et polices du kit sont bien reprises, mais les logos rangés seulement dans le kit sont souvent oubliés : importe-les aussi dans tes fichiers.",
-            "en": "The kit's colours and fonts are picked up, but logos stored only in the kit are often skipped: upload them to your files too.",
+            "fr": "Couleurs et polices du kit sont bien reprises. Les logos rangés seulement dans le kit sont souvent oubliés : importe-les aussi dans tes fichiers.",
+            "en": "Colours and fonts from the kit are picked up. Logos stored only in the kit are often missed: import them into your files too.",
             "source": "https://www.mejba.me/blog/claude-canva-connector-design-workflow",
             "community": true,
             "icon": "brand"
@@ -2751,8 +2751,8 @@
               "fr": "La génération puise dans ton allocation IA",
               "en": "Generating draws on your Canva AI allowance"
             },
-            "fr": "Créer un design ou générer une image consomme ton allocation IA Canva ; détourer, redimensionner ou faire de la vidéo demande Canva Pro.",
-            "en": "Creating a design or generating an image uses your Canva AI allowance; background removal, resizing or video need Canva Pro.",
+            "fr": "Créer un design ou générer une image consomme tes crédits IA Canva ; détourer, redimensionner ou faire de la vidéo demande Canva Pro.",
+            "en": "Creating a design or generating an image uses your Canva AI credits; background removal, resizing or video need Canva Pro.",
             "workaround": {
               "fr": "Garde la génération pour les premiers jets, puis fais retoucher, copier ou exporter tes designs existants.",
               "en": "Save generation for first drafts, then have your existing designs edited, copied or exported."
@@ -6904,8 +6904,8 @@
           "en": "Works on every Notion plan."
         },
         "advanced": {
-          "fr": "En plus, sur Business et Enterprise : connexion sans passer par le navigateur (utile aux outils de développeur) et recherche dans les sources connectées à Notion, avec Notion AI.",
-          "en": "On top of that, on Business and Enterprise: connecting without a browser (useful for developer tools) and searching connected sources, with Notion AI."
+          "fr": "En plus, sur Business et Enterprise : connexion sans navigateur, utile aux outils de développeur. Recherche aussi dans les sources connectées à Notion, avec Notion AI.",
+          "en": "On top of that, on Business and Enterprise: connecting without a browser, useful for developer tools. It also searches the sources connected to Notion, with Notion AI."
         }
       },
       "first_requests": {
@@ -12201,8 +12201,8 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Un client veut « un Word » et pas un copier-coller ? Ce skill t'évite la soirée de mise en page ; pour du texte brut, inutile.",
-          "en": "A client wants “a Word file” and not a copy-paste? This skill saves you the evening of layout; for plain text, no need.",
+          "fr": "Un client veut « un Word » et pas un copier-coller ? Ce skill t'évite la soirée de mise en page.",
+          "en": "A client wants “a Word file” and not a copy-paste? This skill saves you the evening of layout.",
           "source": "https://github.com/anthropics/skills/tree/main/skills/docx"
         },
         "what": {
@@ -14131,8 +14131,8 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Si tes clients vivent dans Notion, c'est lui qui transforme tes notes d'appel en page propre avant que tu aies oublié ce qui s'est dit. Il ne devine pas les décisions : il range ce que tu lui donnes.",
-          "en": "If your clients live in Notion, it turns your call notes into a clean page before you forget what was said. It does not guess decisions: it files what you give it.",
+          "fr": "Tes clients vivent dans Notion ? Ce skill transforme tes notes d'appel en page propre avant que tu aies oublié ce qui s'est dit.",
+          "en": "Do your clients live in Notion? This skill turns your call notes into a clean page before you forget what was said.",
           "source": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture"
         },
         "what": {
@@ -14140,8 +14140,8 @@
           "en": "You give notes or a conversation: the assistant files them in the right Notion page, with the structure that suits the content."
         },
         "intro": {
-          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à ranger des notes dans Notion sans rien inventer : décisions, raisons et questions restent fidèles à ce qui a été dit.",
-          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to file notes in Notion without inventing anything: decisions, reasons and questions stay faithful to what was said."
+          "fr": "Ce skill apprend à l'assistant à ranger des notes dans Notion sans rien inventer. Décisions, raisons et questions restent fidèles à ce qui a été dit.",
+          "en": "This skill teaches the assistant to file notes in Notion without inventing anything. Decisions, reasons and questions stay faithful to what was said."
         },
         "tagline": {
           "fr": "Tes notes d'appel rangées dans Notion, sans les retaper.",
@@ -14384,8 +14384,8 @@
         "en": "Reusable instruction pages, written and shared in Notion, that any assistant connected to Notion MCP can follow."
       },
       "use_case": {
-        "fr": "Pages d'instructions réutilisables, créées et partagées dans Notion : l'assistant les suit quand la demande le justifie, et seulement si tu peux les voir.",
-        "en": "Reusable instruction pages written and shared in Notion: the assistant follows them when the request calls for it, and only if you can view them."
+        "fr": "Pages d'instructions réutilisables, créées et partagées dans Notion. L'assistant les suit quand la demande le justifie, et seulement si tu peux les voir.",
+        "en": "Reusable instruction pages, created and shared in Notion. The assistant follows them when the request calls for it, and only if you can see them."
       },
       "example": {
         "fr": "Prépare le compte rendu de réunion selon la page Skill de notre équipe.",
@@ -14544,8 +14544,8 @@
           }
         ],
         "intro": {
-          "fr": "Un skill, c'est une fiche de consignes que ton assistant sait relire. Ici, c'est une simple page de ton espace Notion : tu y écris comment le travail doit être fait, et il la suit quand tu lui demandes cette tâche.",
-          "en": "A skill is a sheet of instructions your assistant knows how to reread. Here it is a plain page in your Notion workspace: you write how the work should be done, and it follows the page when you ask for that task."
+          "fr": "Chez Notion, un skill est une simple page de ton espace. Tu y écris comment faire un travail ; l'assistant la suit quand tu lui demandes cette tâche.",
+          "en": "At Notion, a skill is a plain page in your workspace. You write how to do a job there; the assistant follows it when you ask for that task."
         },
         "tagline": {
           "fr": "Apprends tes méthodes de travail à ton assistant IA, une fois pour toutes.",
@@ -14556,8 +14556,8 @@
           "en": "for every meeting summary, you explain your format, sections and tone to Claude or ChatGPT all over again."
         },
         "with": {
-          "fr": "tu écris ces consignes une fois dans une page Notion ; l'assistant les retrouve et les applique chaque fois que tu lui demandes un compte rendu.",
-          "en": "you write these instructions once in a Notion page; the assistant finds them and applies them whenever you ask for a meeting summary."
+          "fr": "tu écris tes consignes une fois dans une page Notion ; il les retrouve et les applique à chaque compte rendu demandé.",
+          "en": "you write your instructions once in a Notion page; it finds and applies them for every report you ask for."
         },
         "facts": [
           {
@@ -15063,10 +15063,6 @@
           }
         ],
         "limits": [
-          {
-            "fr": "Certaines polices (Georgia, Impact…) sont difficiles à contrôler : le rendu de vérification peut différer de ce que verra ton client.",
-            "en": "Some fonts (Georgia, Impact…) are hard to check: the verification render may differ from what your client sees."
-          },
           {
             "fr": "Un réglage mal formé peut corrompre le fichier.",
             "en": "A badly formed setting can corrupt the file."

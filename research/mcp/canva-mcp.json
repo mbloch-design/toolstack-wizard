@@ -445,8 +445,8 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si tu fais déjà tes visuels dans Canva, branche le connecteur : il marche avec un compte gratuit. Mais il ne te dispense pas de Canva Pro : générer un design puise dans ton allocation IA Canva, et redimensionner ou détourer reste payant.",
-      "en": "If you already make your visuals in Canva, plug in the connector: it works with a free account. But it won't spare you Canva Pro: generating a design uses your Canva AI allowance, and resizing or background removal still need a paid plan.",
+      "fr": "Si tu fais déjà tes visuels dans Canva, branche ton assistant dessus : ça marche avec un compte gratuit. Mais il ne remplace pas Canva Pro : les fonctions avancées restent payantes.",
+      "en": "If you already make your visuals in Canva, plug your assistant into it: it works with a free account. But it doesn't replace Canva Pro: the advanced features stay paid.",
       "source": "https://www.canva.com/help/mcp-canva-usage/"
     },
     "intro": {
@@ -545,8 +545,8 @@
           "fr": "Logos : dans le kit et dans tes fichiers",
           "en": "Logos: in the kit and in your files"
         },
-        "fr": "Couleurs et polices du kit sont bien reprises, mais les logos rangés seulement dans le kit sont souvent oubliés : importe-les aussi dans tes fichiers.",
-        "en": "The kit's colours and fonts are picked up, but logos stored only in the kit are often skipped: upload them to your files too.",
+        "fr": "Couleurs et polices du kit sont bien reprises. Les logos rangés seulement dans le kit sont souvent oubliés : importe-les aussi dans tes fichiers.",
+        "en": "Colours and fonts from the kit are picked up. Logos stored only in the kit are often missed: import them into your files too.",
         "source": "https://www.mejba.me/blog/claude-canva-connector-design-workflow",
         "community": true,
         "icon": "brand"
@@ -584,8 +584,8 @@
           "fr": "La génération puise dans ton allocation IA",
           "en": "Generating draws on your Canva AI allowance"
         },
-        "fr": "Créer un design ou générer une image consomme ton allocation IA Canva ; détourer, redimensionner ou faire de la vidéo demande Canva Pro.",
-        "en": "Creating a design or generating an image uses your Canva AI allowance; background removal, resizing or video need Canva Pro.",
+        "fr": "Créer un design ou générer une image consomme tes crédits IA Canva ; détourer, redimensionner ou faire de la vidéo demande Canva Pro.",
+        "en": "Creating a design or generating an image uses your Canva AI credits; background removal, resizing or video need Canva Pro.",
         "workaround": {
           "fr": "Garde la génération pour les premiers jets, puis fais retoucher, copier ou exporter tes designs existants.",
           "en": "Save generation for first drafts, then have your existing designs edited, copied or exported."

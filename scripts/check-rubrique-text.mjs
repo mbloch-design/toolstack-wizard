@@ -25,6 +25,9 @@ const KEPT = new Set([
   "mcp/calendly-mcp.json#advice.intro", "mcp/calendly-mcp.json#advice.pitfalls.2",
   "mcp/hubspot-mcp.json#not_for", "mcp/hubspot-mcp.json#advice.intro", "mcp/hubspot-mcp.json#advice.pitfalls.3",
   "mcp/stripe-mcp.json#control.2", "mcp/stripe-mcp.json#advice.tips.3",
+  "mcp/canva-mcp.json#meta_description", "mcp/canva-mcp.json#advice.tips.4", "mcp/notion-mcp.json#summary",
+  "skills/notion-knowledge-capture.json#advice.what", "skills/notion-knowledge-capture.json#advice.tips.1", "skills/notion-skills.json#advice.verdict", "skills/notion-skills.json#advice.what",
+  "skills/pptx.json#advice.what", "skills/pptx.json#advice.tips.0",
   "skills/docx.json#summary_points.0", "skills/xlsx.json#advice.verify", "skills/xlsx.json#advice.tips.1",
 ]); // validated by the editor on 02/12/2026: clear as written, cutting them would only lose the sense
 const SKIP_KEYS = new Set(["source", "sources", "install", "docs_url", "name", "slug", "icon", "scene", "tools", "clients", "agents", "server", "host_tool", "capabilities"]);

@@ -67,8 +67,8 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Un client veut « un Word » et pas un copier-coller ? Ce skill t'évite la soirée de mise en page ; pour du texte brut, inutile.",
-      "en": "A client wants “a Word file” and not a copy-paste? This skill saves you the evening of layout; for plain text, no need.",
+      "fr": "Un client veut « un Word » et pas un copier-coller ? Ce skill t'évite la soirée de mise en page.",
+      "en": "A client wants “a Word file” and not a copy-paste? This skill saves you the evening of layout.",
       "source": "https://github.com/anthropics/skills/tree/main/skills/docx"
     },
     "what": {

@@ -143,8 +143,8 @@
       "en": "You make your visuals in Canva and often start from a blank page."
     },
     "verdict": {
-      "fr": "Si tu fais déjà tes visuels dans Canva, branche le connecteur : il marche avec un compte gratuit. Mais il ne te dispense pas de Canva Pro : générer un design puise dans ton allocation IA Canva, et redimensionner ou détourer reste payant.",
-      "en": "If you already make your visuals in Canva, plug in the connector: it works with a free account. But it won't spare you Canva Pro: generating a design uses your Canva AI allowance, and resizing or background removal still need a paid plan."
+      "fr": "Si tu fais déjà tes visuels dans Canva, branche ton assistant dessus : ça marche avec un compte gratuit. Mais il ne remplace pas Canva Pro : les fonctions avancées restent payantes.",
+      "en": "If you already make your visuals in Canva, plug your assistant into it: it works with a free account. But it doesn't replace Canva Pro: the advanced features stay paid."
     },
     "situation": {
       "title": {

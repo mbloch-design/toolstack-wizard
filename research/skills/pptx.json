@@ -145,10 +145,6 @@
     ],
     "limits": [
       {
-        "fr": "Certaines polices (Georgia, Impact…) sont difficiles à contrôler : le rendu de vérification peut différer de ce que verra ton client.",
-        "en": "Some fonts (Georgia, Impact…) are hard to check: the verification render may differ from what your client sees."
-      },
-      {
         "fr": "Un réglage mal formé peut corrompre le fichier.",
         "en": "A badly formed setting can corrupt the file."
       }

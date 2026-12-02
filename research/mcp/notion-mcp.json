@@ -74,8 +74,8 @@
       "en": "Works on every Notion plan."
     },
     "advanced": {
-      "fr": "En plus, sur Business et Enterprise : connexion sans passer par le navigateur (utile aux outils de développeur) et recherche dans les sources connectées à Notion, avec Notion AI.",
-      "en": "On top of that, on Business and Enterprise: connecting without a browser (useful for developer tools) and searching connected sources, with Notion AI."
+      "fr": "En plus, sur Business et Enterprise : connexion sans navigateur, utile aux outils de développeur. Recherche aussi dans les sources connectées à Notion, avec Notion AI.",
+      "en": "On top of that, on Business and Enterprise: connecting without a browser, useful for developer tools. It also searches the sources connected to Notion, with Notion AI."
     }
   },
   "first_requests": {

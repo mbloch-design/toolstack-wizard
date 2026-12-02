@@ -69,8 +69,8 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si tes clients vivent dans Notion, c'est lui qui transforme tes notes d'appel en page propre avant que tu aies oublié ce qui s'est dit. Il ne devine pas les décisions : il range ce que tu lui donnes.",
-      "en": "If your clients live in Notion, it turns your call notes into a clean page before you forget what was said. It does not guess decisions: it files what you give it.",
+      "fr": "Tes clients vivent dans Notion ? Ce skill transforme tes notes d'appel en page propre avant que tu aies oublié ce qui s'est dit.",
+      "en": "Do your clients live in Notion? This skill turns your call notes into a clean page before you forget what was said.",
       "source": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture"
     },
     "what": {
@@ -78,8 +78,8 @@
       "en": "You give notes or a conversation: the assistant files them in the right Notion page, with the structure that suits the content."
     },
     "intro": {
-      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à ranger des notes dans Notion sans rien inventer : décisions, raisons et questions restent fidèles à ce qui a été dit.",
-      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to file notes in Notion without inventing anything: decisions, reasons and questions stay faithful to what was said."
+      "fr": "Ce skill apprend à l'assistant à ranger des notes dans Notion sans rien inventer. Décisions, raisons et questions restent fidèles à ce qui a été dit.",
+      "en": "This skill teaches the assistant to file notes in Notion without inventing anything. Decisions, reasons and questions stay faithful to what was said."
     },
     "tagline": {
       "fr": "Tes notes d'appel rangées dans Notion, sans les retaper.",

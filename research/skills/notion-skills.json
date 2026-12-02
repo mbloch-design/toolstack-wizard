@@ -11,8 +11,8 @@
     "en": "Reusable instruction pages, written and shared in Notion, that any assistant connected to Notion MCP can follow."
   },
   "use_case": {
-    "fr": "Pages d'instructions réutilisables, créées et partagées dans Notion : l'assistant les suit quand la demande le justifie, et seulement si tu peux les voir.",
-    "en": "Reusable instruction pages written and shared in Notion: the assistant follows them when the request calls for it, and only if you can view them."
+    "fr": "Pages d'instructions réutilisables, créées et partagées dans Notion. L'assistant les suit quand la demande le justifie, et seulement si tu peux les voir.",
+    "en": "Reusable instruction pages, created and shared in Notion. The assistant follows them when the request calls for it, and only if you can see them."
   },
   "example": {
     "fr": "Prépare le compte rendu de réunion selon la page Skill de notre équipe.",
@@ -171,8 +171,8 @@
       }
     ],
     "intro": {
-      "fr": "Un skill, c'est une fiche de consignes que ton assistant sait relire. Ici, c'est une simple page de ton espace Notion : tu y écris comment le travail doit être fait, et il la suit quand tu lui demandes cette tâche.",
-      "en": "A skill is a sheet of instructions your assistant knows how to reread. Here it is a plain page in your Notion workspace: you write how the work should be done, and it follows the page when you ask for that task."
+      "fr": "Chez Notion, un skill est une simple page de ton espace. Tu y écris comment faire un travail ; l'assistant la suit quand tu lui demandes cette tâche.",
+      "en": "At Notion, a skill is a plain page in your workspace. You write how to do a job there; the assistant follows it when you ask for that task."
     },
     "tagline": {
       "fr": "Apprends tes méthodes de travail à ton assistant IA, une fois pour toutes.",
@@ -183,8 +183,8 @@
       "en": "for every meeting summary, you explain your format, sections and tone to Claude or ChatGPT all over again."
     },
     "with": {
-      "fr": "tu écris ces consignes une fois dans une page Notion ; l'assistant les retrouve et les applique chaque fois que tu lui demandes un compte rendu.",
-      "en": "you write these instructions once in a Notion page; the assistant finds them and applies them whenever you ask for a meeting summary."
+      "fr": "tu écris tes consignes une fois dans une page Notion ; il les retrouve et les applique à chaque compte rendu demandé.",
+      "en": "you write your instructions once in a Notion page; it finds and applies them for every report you ask for."
     },
     "facts": [
       {
