@@ -144,8 +144,7 @@
 /* A section marker, not a title: 12 in capitals. */
 .adviceHead {
   color: var(--tt-ink);
-  font: var(--tt-field-label-font);
-  font-weight: var(--tt-w-caps);
+  font: var(--tt-subtitle-font);
   letter-spacing: 0;
 }
 
@@ -220,8 +219,7 @@
 /* A column's marker inside a chapter (19/11, typographic rhythm): 12 in capitals, so the cards' titles lead under it. */
 .columnHead {
   color: var(--tt-ink);
-  font: var(--tt-field-label-font);
-  font-weight: var(--tt-w-caps);
+  font: var(--tt-subtitle-font);
   letter-spacing: 0;
 }
 
@@ -1085,8 +1083,7 @@
 
 .asideTitle {
   color: var(--tt-ink);
-  font: var(--tt-field-label-font);
-  font-weight: var(--tt-w-caps);
+  font: var(--tt-subtitle-font);
   letter-spacing: 0;
 }
 
@@ -1297,9 +1294,8 @@
 
 .blockTitle {
   color: var(--tt-ink);
-  font: var(--tt-field-label-font);
-  font-weight: var(--tt-w-caps);
-  letter-spacing: 0;
+  font: var(--tt-title-m-font);
+  letter-spacing: var(--tt-title-m-tracking);
 }
 
 .forGrid {
@@ -1329,8 +1325,7 @@
   gap: var(--tt-space-2);
   align-items: center;
   color: var(--tt-ink);
-  font: var(--tt-field-label-font);
-  font-weight: var(--tt-w-caps);
+  font: var(--tt-subtitle-font);
   letter-spacing: 0;
 }
 

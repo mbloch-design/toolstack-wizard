@@ -91,3 +91,11 @@
     grid-column: 2;
   }
 }
+
+/* On the directory-style sheets the situation's title is an H3 of its section: 17 medium, never above the section's own 21. */
+@container directory (width > 0) {
+  .situation .situationHeadline {
+    font: var(--tt-subtitle-font);
+    letter-spacing: 0;
+  }
+}

@@ -119,12 +119,8 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
     };
     const row = [toolRelated, ...alternatives.slice(0, 1).map(altRelated), ...(skills.length ? [skillRelated(skills[0])] : []),
       ...alternatives.slice(1).map(altRelated), ...siblings.map(altRelated)].filter(Boolean).slice(0, 3);
-    // The section around the sheet (step 9): the servers compared, and the guide.
-    related = <CatalogSection as="h3" id="sheet-further-title" title={t("Pour aller plus loin", "Going further")}>
-      <MediaCards size="s" label={t("Pour aller plus loin", "Going further") as string}>{row}</MediaCards>
-      <p className={atoms.text}><Link to={`${prefix}/mcp`} className={linkClass()}>{t(`Comparer les ${SERVERS.length} serveurs MCP officiels`, `Compare the ${SERVERS.length} official MCP servers`)}<LinkArrow shown /></Link></p>
-      <p className={atoms.text}><Link to={`${prefix}/guide/${lang === "en" ? "mcp-for-non-developer-freelancers" : "mcp-freelances-non-developpeurs"}`} className={linkClass()}>{t("Le guide pour bien commencer", "The guide to get started")}<LinkArrow shown /></Link></p>
-    </CatalogSection>;
+    // A single line left of « Pour aller plus loin » (the tool, its other servers and skills are in the panel and at the foot): the guide.
+    related = <p className={atoms.text}><Link to={`${prefix}/guide/${lang === "en" ? "mcp-for-non-developer-freelancers" : "mcp-freelances-non-developpeurs"}`} className={linkClass()}>{t("Le guide pour bien commencer", "The guide to get started")}<LinkArrow shown /></Link></p>;
   } else if (skill) {
     const parent = SERVERS.find((s) => s.slug === skill.server);
     const others = SKILLS.filter((k) => k.server === skill.server && k.slug !== skill.slug).slice(0, 8);

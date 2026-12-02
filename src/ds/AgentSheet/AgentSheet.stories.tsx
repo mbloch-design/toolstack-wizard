@@ -43,6 +43,19 @@ const openActions = async (root: HTMLElement) => {
   if (fold && fold.getAttribute("aria-expanded") === "false") { await userEvent.click(fold); await new Promise((resolve) => setTimeout(resolve, 600)); }
 };
 
+/** The titles keep their architecture (R4, lot 9): no level is skipped, and a sub-part (H3) is never bigger than the section (H2) it belongs to. */
+const assertHeadings = async (root: HTMLElement) => {
+  const heads = [...root.querySelectorAll<HTMLElement>("h1, h2, h3, h4")].filter((h) => h.getBoundingClientRect().width > 0);
+  let level = 0, h2Size = Infinity;
+  for (const h of heads) {
+    const n = Number(h.tagName[1]), size = parseFloat(getComputedStyle(h).fontSize);
+    await expect(n - level, `« ${h.textContent} » skips a level`).toBeLessThanOrEqual(1);
+    level = n;
+    if (n === 2) h2Size = size;
+    if (n === 3) await expect(size, `« ${h.textContent} » (H3, ${size}px) is bigger than its H2 (${h2Size}px)`).toBeLessThanOrEqual(h2Size);
+  }
+};
+
 const times = (root: HTMLElement, text: RegExp) => ((root.textContent ?? "").match(new RegExp(text.source, "g")) ?? []).length;
 
 /** The head, then plugging, before any technique; each fact said once; the steps for Claude, then Cursor. */
@@ -53,6 +66,7 @@ export const Notion: Story = {
     const fr = globals.lang !== "en";
     // Content contract (19/11): the verdict leads, the situations, a freelancer's advice, then « Brancher » before the technique.
     await expect(chapters(canvasElement)).toEqual(["head", "plug", "ask", "view", "control", "annex"]);
+    await assertHeadings(canvasElement);
     await expect(canvasElement.querySelector("[data-verdict]")).not.toBeNull();
     await expect(canvasElement.querySelectorAll("[data-chapter=ask] [data-situation]").length).toBeGreaterThanOrEqual(2);
     const advice = canvasElement.querySelector<HTMLElement>("[data-chapter=view]")!;
@@ -278,15 +292,12 @@ export const FicheComplete: Story = {
   play: async ({ canvasElement }) => {
     await openActions(canvasElement);
     // Content contract: six chapters on the white sheet, then the annexes as footnotes.
-    await expect(chapters(canvasElement)).toEqual(["head", "plug", "ask", "view", "control", "related", "annex"]);
+    await expect(chapters(canvasElement)).toEqual(["head", "plug", "ask", "view", "control", "annex"]);
     const tones = [...canvasElement.querySelectorAll<HTMLElement>("[data-chapter]")].map((el) => el.dataset.tone);
-    await expect(tones).toEqual(["white", "white", "white", "white", "white", "white", "notes"]);
+    await expect(tones).toEqual(["white", "white", "white", "white", "white", "notes"]);
     // One vocabulary of consequence: no « Lit / Modifie / Supprime / Envoie / Paie » tag left anywhere.
     const words = new Set(Object.values(CONSEQUENCE).flatMap((pair) => [...pair]));
     for (const tag of canvasElement.querySelectorAll("span[data-tone]")) await expect(words.has((tag.textContent ?? "").trim())).toBe(true);
-    // No orphan card: the row under our view holds three of the catalogue's media cards (step 8b), the tool with its add button.
-    await expect(canvasElement.querySelectorAll("[data-chapter=related] [data-discovery-tool], [data-chapter=related] ul > li").length).toBe(3);
-    await expect(canvasElement.querySelectorAll("[data-chapter=related] [data-media-add]").length).toBe(1);
   },
 };
 
@@ -329,6 +340,7 @@ export const SkillComplete: Story = {
     const fr = globals.lang !== "en";
     // Laid out like the directories: the head carries the one line, the chips and a free's view; no counters.
     await expect(chapters(canvasElement)).toEqual(["head", "install", "summary", "view", "source", "annex"]);
+    await assertHeadings(canvasElement);
     // The title is the name alone, the file type a tag; the folds are the system's (a button with a chevron), never a raw <details>.
     await expect(canvas.getByRole("heading", { level: 1 })).toHaveTextContent(/^Word$/);
     await expect(canvasElement.querySelectorAll("details")).toHaveLength(0);

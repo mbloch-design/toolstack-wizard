@@ -184,11 +184,11 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
               lead={t("L'assistant n'a jamais plus de droits que ton compte.", "The assistant never has more rights than your account.")}>
               <ControlColumns sheet={sheet} lang={lang} />
             </Chapter>
-            {related && <Chapter chapter="related" title={t("Pour aller plus loin", "Going further")}>{related}</Chapter>}
 
             {/* 6. Source: the references. */}
             <Chapter chapter="annex" tone="notes" width="wide">
               <Sources title={t("Source", "Source")} lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${sheet.publisher}`, `At ${sheet.publisher}`), links: pageTitles(sheet.sources, lang) }]} />
+              {related}
             </Chapter>
           </Chapters>
         </div>
@@ -268,7 +268,7 @@ export function Sources({ lang, groups, reportHref, title }: { title?: string; l
       <div className={styles.sourceGroups}>
         {groups.map((group) => (
           <section key={group.title} className={styles.sourceGroup} aria-label={group.title}>
-            <h3 className={styles.columnHead}>{group.title}</h3>
+            {groups.length > 1 ? <h3 className={styles.columnHead}>{group.title}</h3> : null}
             <ul className={styles.sourceList}>
               {group.links.map((link) => (
                 <li key={link.url}>
@@ -906,7 +906,7 @@ function SkillPackCard({ pack, lang }: { pack: SkillPack; lang: Lang }) {
   const joined = list.length > 1 ? `${list.slice(0, -1).join(", ")} ${t("et", "and")} ${list.at(-1)}` : list[0];
   return (
     <section className={styles.asideCard} aria-label={t("Pack de la catégorie", "Category pack")}>
-      <h2 className={styles.asideTitle}>{t("Pack Documents", "Documents pack")}</h2>
+      <h3 className={styles.asideSubtitle}>{t("Pack Documents", "Documents pack")}</h3>
       <p className={styles.meta}>{t(`${joined} en un seul ZIP.`, `${joined} in a single ZIP.`)}</p>
       <FileButton href={pack.path} label={t("Télécharger le pack", "Download the pack")} meta={`ZIP · ${formatBytes(pack.bytes, lang)}`} />
     </section>
