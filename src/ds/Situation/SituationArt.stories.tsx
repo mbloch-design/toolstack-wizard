@@ -4,7 +4,7 @@ import catalog from "@/data/agents/catalog.json";
 import { say, type McpAdvice, type McpSheet } from "@/lib/agents";
 import { SituationCard } from "./SituationCard";
 import sheet from "../AgentSheet/AgentSheet.module.css";
-import { scenes } from "./SituationArt";
+import SituationArt, { scenes } from "./SituationArt";
 import styles from "./SituationArt.module.css";
 
 /*
@@ -107,5 +107,27 @@ export const SansScene: Story = {
   play: async ({ canvasElement }) => {
     await expect(canvasElement.querySelector("[data-situation] [data-palette='sky'] > svg")).not.toBeNull();
     await expect(canvasElement.querySelector("[data-situation] > svg")).toBeNull();
+  },
+};
+
+/** « L'avis d'un free » (27/11): the block's own scene, advice between peers, at the block's 72 px and the card's 96. */
+export const AvisDunFree: Story = {
+  name: "L'avis d'un free",
+  render: () => (
+    <div className={styles.board}>
+      <figure className={styles.direction} style={{ margin: 0 }}>
+        <SituationArt scene="peer-advice" height={72} />
+        <figcaption className={styles.text}>{scenes["peer-advice"].gag}</figcaption>
+      </figure>
+      <SituationArt scene="peer-advice" />
+      <SituationArt scene="peer-advice" height={72} pencil={false} />
+    </div>
+  ),
+  play: async ({ canvasElement }) => {
+    const [block] = [...canvasElement.querySelectorAll<SVGSVGElement>("svg[aria-hidden='true']")];
+    await expect(Math.round(block.getBoundingClientRect().height)).toBe(72);
+    await expect(canvasElement.querySelectorAll("svg text").length).toBe(0);
+    const touches = new Set([...block.querySelectorAll<SVGElement>("[style*='--tt-pal-']")].map((el) => el.style.fill));
+    await expect(touches.size).toBe(1);
   },
 };
