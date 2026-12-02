@@ -6,8 +6,8 @@
   "host_tool": "hubspot",
   "category": "crm",
   "summary": {
-    "fr": "Le serveur officiel de HubSpot ouvre à ton assistant le CRM, les campagnes, le contenu et les publications sociales. La création ou la modification d'une fiche du CRM demande une confirmation explicite, et aucune suppression n'est documentée.",
-    "en": "HubSpot's official server opens the CRM, campaigns, content and social posts to your assistant. Creating or editing a CRM record requires explicit confirmation, and no deletion is documented."
+    "fr": "Le serveur officiel de HubSpot ouvre à ton assistant le CRM, les campagnes, le contenu et les publications sociales. La création ou la modification d'une fiche du CRM demande une confirmation explicite, et aucune suppression n'est documentée. Le connecteur, c'est le lien entre ton assistant et HubSpot.",
+    "en": "HubSpot's official server opens the CRM, campaigns, content and social posts to your assistant. Creating or editing a CRM record requires explicit confirmation, and no deletion is documented. The connector is the link between your assistant and HubSpot."
   },
   "card": {
     "fr": "La relance après l'appel, notée pour toi.",
@@ -110,8 +110,8 @@
       "en": "The tools available depend on your subscription and rights: ask the assistant to check your account (get_user_details tool)."
     },
     {
-      "fr": "Après l'ajout d'autorisations, reconnecte le connecteur.",
-      "en": "After permissions are added, reconnect the connector."
+      "fr": "Après l'ajout d'autorisations, reconnecte ton assistant à HubSpot.",
+      "en": "After permissions are added, reconnect your assistant to HubSpot."
     }
   ],
   "verified_on": "2026-11-16",

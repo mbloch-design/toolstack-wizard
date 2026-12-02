@@ -69,8 +69,8 @@
       "source": "https://docs.stripe.com/skills.md"
     },
     "what": {
-      "fr": "Quand ton assistant de code construit tes paiements Stripe, il s'appuie sur les bonnes pratiques de Stripe : quelle API choisir, comment gérer abonnements et taxes, où ranger tes clés secrètes.",
-      "en": "When your coding assistant builds your Stripe payments, it leans on Stripe's own best practices: which API to pick, how to handle subscriptions and tax, where to keep your secret keys."
+      "fr": "Ton assistant de code construit tes paiements Stripe. Il suit les règles de Stripe : le bon mode de paiement, les abonnements, les taxes, les clés secrètes à l'abri.",
+      "en": "Your coding assistant builds your Stripe payments. It follows Stripe's rules: the right payment method, subscriptions, tax, secret keys kept safe."
     },
     "verify": {
       "fr": "Demande à ton assistant quels skills il connaît : stripe-best-practices doit figurer dans sa réponse.",

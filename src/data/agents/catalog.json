@@ -8,8 +8,8 @@
       "host_tool": "ahrefs",
       "category": "analytics",
       "summary": {
-        "fr": "Le serveur officiel d'Ahrefs apporte tes données SEO (mots-clés, backlinks, positions) dans ton assistant, et peut gérer des publications pour les réseaux sociaux. Il demande un forfait payant dès Lite et consomme les unités d'API du forfait.",
-        "en": "Ahrefs' official server brings your SEO data (keywords, backlinks, rankings) into your assistant, and can manage social media posts. It needs a paid plan from Lite and uses your plan's API units."
+        "fr": "Le serveur officiel d'Ahrefs apporte tes données SEO dans ton assistant : mots-clés, liens entrants, positions. Le connecteur, c'est le lien entre ton assistant et Ahrefs. Il faut un forfait payant, à partir de Lite.",
+        "en": "Ahrefs' official server brings your SEO data into your assistant: keywords, backlinks, rankings. The connector is the link between your assistant and Ahrefs. It needs a paid plan, from Lite upwards."
       },
       "card": {
         "fr": "Le bilan SEO du mois, sans exporter de tableau.",
@@ -44,8 +44,8 @@
             "en": "Each request has a cost"
           },
           "icon": "cost",
-          "fr": "Chaque demande consomme au moins 50 unités d'API, partagées avec l'API Ahrefs : demande des résultats courts.",
-          "en": "Each request uses at least 50 API units, shared with the Ahrefs API: ask for short results."
+          "fr": "Chaque demande consomme au moins 50 unités de ton forfait. Demande des résultats courts.",
+          "en": "Each request uses at least 50 units of your plan. Ask for short results."
         }
       ],
       "plan_words": {
@@ -284,14 +284,14 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Une clé d'API n'est pas une clé MCP",
-              "en": "An API key isn't an MCP key"
+              "fr": "La mauvaise clé",
+              "en": "The wrong key"
             },
-            "fr": "Une erreur 401 vient souvent d'une clé d'API collée à la place de la clé MCP, d'une clé expirée ou d'un abonnement arrêté.",
-            "en": "A 401 error often comes from an API key pasted instead of the MCP key, an expired key or a lapsed subscription.",
+            "fr": "Si la connexion échoue, tu as sans doute collé ta clé Ahrefs habituelle au lieu de celle prévue pour l'assistant.",
+            "en": "If the connection fails, you probably pasted your usual Ahrefs key instead of the one made for the assistant.",
             "workaround": {
-              "fr": "Génère une clé MCP dans Ahrefs, ou passe par le connecteur officiel de ton assistant, qui gère la connexion pour toi.",
-              "en": "Generate an MCP key in Ahrefs, or use your assistant's official connector, which handles sign-in for you."
+              "fr": "Crée cette clé dans les réglages d'Ahrefs, ou lance la connexion depuis la fiche Ahrefs des connecteurs.",
+              "en": "Create that key in Ahrefs' settings, or start the connection from the Ahrefs page in the connectors."
             },
             "source": "https://help.ahrefs.com/en/articles/13913559-getting-started-with-ahrefs-mcp",
             "community": false,
@@ -1557,8 +1557,8 @@
       "host_tool": "calendly",
       "category": "communication",
       "summary": {
-        "fr": "Le serveur officiel de Calendly permet à ton assistant de trouver tes créneaux, réserver et annuler des rendez-vous, et modifier tes types d'événements et disponibilités. Aucun forfait payant n'est requis. Calendly ne documente aucune étape de confirmation avant d'agir.",
-        "en": "Calendly's official server lets your assistant find your open slots, book and cancel meetings, and edit your event types and availability. No paid plan is required. Calendly documents no confirmation step before acting."
+        "fr": "Le serveur officiel de Calendly permet à ton assistant de trouver tes créneaux, réserver et annuler des rendez-vous, et modifier tes types d'événements et disponibilités. Aucun forfait payant n'est requis. Calendly ne documente aucune étape de confirmation avant d'agir. Le connecteur, c'est le lien entre ton assistant et Calendly.",
+        "en": "Calendly's official server lets your assistant find your open slots, book and cancel meetings, and edit your event types and availability. No paid plan is required. Calendly documents no confirmation step before acting. The connector is the link between your assistant and Calendly."
       },
       "card": {
         "fr": "Tes créneaux trouvés en une phrase.",
@@ -1628,8 +1628,8 @@
         ],
         "write": {
           "ask": {
-            "fr": "Crée un lien de réservation à usage unique pour mon appel découverte.",
-            "en": "Create a single-use booking link for my discovery call."
+            "fr": "Crée un lien de réservation à usage unique, pour un test.",
+            "en": "Create a single-use booking link, as a test."
           },
           "check": {
             "fr": "Ouvre le lien : il propose tes créneaux et ne sert qu'une fois.",
@@ -2049,8 +2049,8 @@
               "fr": "Allume-le dans la conversation",
               "en": "Switch it on in the chat"
             },
-            "fr": "Dans Claude, Calendly s'active conversation par conversation : bouton +, Connecteurs, puis Calendly. S'il ne répond pas, c'est souvent juste ça.",
-            "en": "In Claude, Calendly is switched on chat by chat: the + button, Connectors, then Calendly. If it doesn't answer, that's often all it is.",
+            "fr": "Dans Claude, active Calendly dans chaque conversation : bouton +, Connecteurs, puis Calendly. S'il ne répond pas, c'est souvent qu'il n'est pas activé.",
+            "en": "In Claude, switch Calendly on in each chat: the + button, Connectors, then Calendly. If it doesn't answer, it's often not switched on.",
             "source": "https://calendly.com/help/connect-calendly-to-your-ai-tools",
             "community": false,
             "icon": "click"
@@ -2110,11 +2110,11 @@
               "fr": "Pas de clé à coller",
               "en": "No key to paste"
             },
-            "fr": "Un outil qui te demande un identifiant et un secret, ou un jeton personnel, ne fonctionnera pas avec Calendly.",
-            "en": "A tool that asks you for an ID and a secret, or a personal token, won't work with Calendly.",
+            "fr": "Les outils tiers qui te demandent une clé ne marchent pas avec Calendly.",
+            "en": "Third-party tools that ask you for a key don't work with Calendly.",
             "workaround": {
-              "fr": "Passe par le connecteur intégré de Claude ou de ChatGPT, ou par un outil qui gère lui-même la connexion à ton compte.",
-              "en": "Use the built-in connector in Claude or ChatGPT, or a tool that handles signing in to your account itself."
+              "fr": "Passe par le connecteur de Claude ou de ChatGPT.",
+              "en": "Use the connector in Claude or ChatGPT."
             },
             "source": "https://developer.calendly.com/docs/mcp/calendly-mcp-server",
             "community": false,
@@ -2173,8 +2173,8 @@
       "host_tool": "canva",
       "category": "creation",
       "summary": {
-        "fr": "Le connecteur officiel de Canva laisse ton assistant chercher tes designs, en générer à partir d'une description, les modifier, les exporter et les commenter. La liste d'outils publiée ne comprend aucune suppression ; les fonctions de marque demandent un forfait Pro.",
-        "en": "Canva's official connector lets your assistant search your designs, generate new ones from a description, edit, export and comment on them. The published tool list has no deletion; brand features need a Pro plan."
+        "fr": "Le serveur officiel de Canva laisse ton assistant chercher, créer et modifier tes designs. Il sait aussi les exporter et les commenter. Le connecteur, c'est le lien entre ton assistant et Canva. Il ne supprime rien ; les fonctions de marque demandent un forfait Pro.",
+        "en": "Canva's official server lets your assistant search, create and edit your designs. It can also export and comment on them. The connector is the link between your assistant and Canva. It deletes nothing; brand features need a Pro plan."
       },
       "card": {
         "fr": "Le premier jet sans page blanche. Pas la finition.",
@@ -5071,8 +5071,8 @@
       "host_tool": "hubspot",
       "category": "crm",
       "summary": {
-        "fr": "Le serveur officiel de HubSpot ouvre à ton assistant le CRM, les campagnes, le contenu et les publications sociales. La création ou la modification d'une fiche du CRM demande une confirmation explicite, et aucune suppression n'est documentée.",
-        "en": "HubSpot's official server opens the CRM, campaigns, content and social posts to your assistant. Creating or editing a CRM record requires explicit confirmation, and no deletion is documented."
+        "fr": "Le serveur officiel de HubSpot ouvre à ton assistant le CRM, les campagnes, le contenu et les publications sociales. La création ou la modification d'une fiche du CRM demande une confirmation explicite, et aucune suppression n'est documentée. Le connecteur, c'est le lien entre ton assistant et HubSpot.",
+        "en": "HubSpot's official server opens the CRM, campaigns, content and social posts to your assistant. Creating or editing a CRM record requires explicit confirmation, and no deletion is documented. The connector is the link between your assistant and HubSpot."
       },
       "card": {
         "fr": "La relance après l'appel, notée pour toi.",
@@ -5175,8 +5175,8 @@
           "en": "The tools available depend on your subscription and rights: ask the assistant to check your account (get_user_details tool)."
         },
         {
-          "fr": "Après l'ajout d'autorisations, reconnecte le connecteur.",
-          "en": "After permissions are added, reconnect the connector."
+          "fr": "Après l'ajout d'autorisations, reconnecte ton assistant à HubSpot.",
+          "en": "After permissions are added, reconnect your assistant to HubSpot."
         }
       ],
       "verified_on": "2026-11-16",
@@ -16179,8 +16179,8 @@
           "source": "https://docs.stripe.com/skills.md"
         },
         "what": {
-          "fr": "Quand ton assistant de code construit tes paiements Stripe, il s'appuie sur les bonnes pratiques de Stripe : quelle API choisir, comment gérer abonnements et taxes, où ranger tes clés secrètes.",
-          "en": "When your coding assistant builds your Stripe payments, it leans on Stripe's own best practices: which API to pick, how to handle subscriptions and tax, where to keep your secret keys."
+          "fr": "Ton assistant de code construit tes paiements Stripe. Il suit les règles de Stripe : le bon mode de paiement, les abonnements, les taxes, les clés secrètes à l'abri.",
+          "en": "Your coding assistant builds your Stripe payments. It follows Stripe's rules: the right payment method, subscriptions, tax, secret keys kept safe."
         },
         "verify": {
           "fr": "Demande à ton assistant quels skills il connaît : stripe-best-practices doit figurer dans sa réponse.",

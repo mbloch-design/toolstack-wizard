@@ -6,8 +6,8 @@
   "host_tool": "ahrefs",
   "category": "analytics",
   "summary": {
-    "fr": "Le serveur officiel d'Ahrefs apporte tes données SEO (mots-clés, backlinks, positions) dans ton assistant, et peut gérer des publications pour les réseaux sociaux. Il demande un forfait payant dès Lite et consomme les unités d'API du forfait.",
-    "en": "Ahrefs' official server brings your SEO data (keywords, backlinks, rankings) into your assistant, and can manage social media posts. It needs a paid plan from Lite and uses your plan's API units."
+    "fr": "Le serveur officiel d'Ahrefs apporte tes données SEO dans ton assistant : mots-clés, liens entrants, positions. Le connecteur, c'est le lien entre ton assistant et Ahrefs. Il faut un forfait payant, à partir de Lite.",
+    "en": "Ahrefs' official server brings your SEO data into your assistant: keywords, backlinks, rankings. The connector is the link between your assistant and Ahrefs. It needs a paid plan, from Lite upwards."
   },
   "card": {
     "fr": "Le bilan SEO du mois, sans exporter de tableau.",
@@ -42,8 +42,8 @@
         "en": "Each request has a cost"
       },
       "icon": "cost",
-      "fr": "Chaque demande consomme au moins 50 unités d'API, partagées avec l'API Ahrefs : demande des résultats courts.",
-      "en": "Each request uses at least 50 API units, shared with the Ahrefs API: ask for short results."
+      "fr": "Chaque demande consomme au moins 50 unités de ton forfait. Demande des résultats courts.",
+      "en": "Each request uses at least 50 units of your plan. Ask for short results."
     }
   ],
   "plan_words": {
@@ -282,14 +282,14 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Une clé d'API n'est pas une clé MCP",
-          "en": "An API key isn't an MCP key"
+          "fr": "La mauvaise clé",
+          "en": "The wrong key"
         },
-        "fr": "Une erreur 401 vient souvent d'une clé d'API collée à la place de la clé MCP, d'une clé expirée ou d'un abonnement arrêté.",
-        "en": "A 401 error often comes from an API key pasted instead of the MCP key, an expired key or a lapsed subscription.",
+        "fr": "Si la connexion échoue, tu as sans doute collé ta clé Ahrefs habituelle au lieu de celle prévue pour l'assistant.",
+        "en": "If the connection fails, you probably pasted your usual Ahrefs key instead of the one made for the assistant.",
         "workaround": {
-          "fr": "Génère une clé MCP dans Ahrefs, ou passe par le connecteur officiel de ton assistant, qui gère la connexion pour toi.",
-          "en": "Generate an MCP key in Ahrefs, or use your assistant's official connector, which handles sign-in for you."
+          "fr": "Crée cette clé dans les réglages d'Ahrefs, ou lance la connexion depuis la fiche Ahrefs des connecteurs.",
+          "en": "Create that key in Ahrefs' settings, or start the connection from the Ahrefs page in the connectors."
         },
         "source": "https://help.ahrefs.com/en/articles/13913559-getting-started-with-ahrefs-mcp",
         "community": false,

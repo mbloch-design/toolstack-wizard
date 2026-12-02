@@ -40,6 +40,8 @@ for (const dir of ["mcp", "skills"]) {
     const where = (path) => `${dir}/${file} › ${path}`;
     const seen = new Map();
     // A tip or a trap is written as { title, fr, en, workaround }: its own fr/en are the text.
+    // A skill « pour développeurs » (it has install rows and is not meant for everyone) speaks their language: API, webhook, token are allowed.
+    const developerSkill = dir === "skills" && sheet.audience !== "everyone" && (sheet.install ?? []).length > 0;
     const all = pairs(sheet);
     for (const lang of ["fr", "en"]) {
       const mentions = all.filter((p) => CONNECTOR[lang].test(p[lang]));
@@ -54,7 +56,7 @@ for (const dir of ["mcp", "skills"]) {
           const key = `${lang}:${sentence.toLowerCase()}`;
           if (n > 3) { if (seen.has(key) && seen.get(key) !== path) errors.push(`${where(path)} (${lang}): phrase déjà dite en ${seen.get(key)} — « ${sentence.slice(0, 60)} »`); seen.set(key, path); }
         }
-        const bad = TECHNICAL.test(path) ? [] : (lang === "fr" ? JARGON : JARGON_EN).filter((re) => re.test(text)).map((re) => text.match(re)[0]);
+        const bad = TECHNICAL.test(path) || developerSkill ? [] : (lang === "fr" ? JARGON : JARGON_EN).filter((re) => re.test(text)).map((re) => text.match(re)[0]);
         if (bad.length) errors.push(`${where(path)} (${lang}): jargon « ${[...new Set(bad)].join(", ")} »`);
         if (lang === "fr" && VOUS.test(text)) errors.push(`${where(path)} (fr): vouvoiement`);
       }

@@ -6,8 +6,8 @@
   "host_tool": "calendly",
   "category": "communication",
   "summary": {
-    "fr": "Le serveur officiel de Calendly permet à ton assistant de trouver tes créneaux, réserver et annuler des rendez-vous, et modifier tes types d'événements et disponibilités. Aucun forfait payant n'est requis. Calendly ne documente aucune étape de confirmation avant d'agir.",
-    "en": "Calendly's official server lets your assistant find your open slots, book and cancel meetings, and edit your event types and availability. No paid plan is required. Calendly documents no confirmation step before acting."
+    "fr": "Le serveur officiel de Calendly permet à ton assistant de trouver tes créneaux, réserver et annuler des rendez-vous, et modifier tes types d'événements et disponibilités. Aucun forfait payant n'est requis. Calendly ne documente aucune étape de confirmation avant d'agir. Le connecteur, c'est le lien entre ton assistant et Calendly.",
+    "en": "Calendly's official server lets your assistant find your open slots, book and cancel meetings, and edit your event types and availability. No paid plan is required. Calendly documents no confirmation step before acting. The connector is the link between your assistant and Calendly."
   },
   "card": {
     "fr": "Tes créneaux trouvés en une phrase.",
@@ -77,8 +77,8 @@
     ],
     "write": {
       "ask": {
-        "fr": "Crée un lien de réservation à usage unique pour mon appel découverte.",
-        "en": "Create a single-use booking link for my discovery call."
+        "fr": "Crée un lien de réservation à usage unique, pour un test.",
+        "en": "Create a single-use booking link, as a test."
       },
       "check": {
         "fr": "Ouvre le lien : il propose tes créneaux et ne sert qu'une fois.",
@@ -498,8 +498,8 @@
           "fr": "Allume-le dans la conversation",
           "en": "Switch it on in the chat"
         },
-        "fr": "Dans Claude, Calendly s'active conversation par conversation : bouton +, Connecteurs, puis Calendly. S'il ne répond pas, c'est souvent juste ça.",
-        "en": "In Claude, Calendly is switched on chat by chat: the + button, Connectors, then Calendly. If it doesn't answer, that's often all it is.",
+        "fr": "Dans Claude, active Calendly dans chaque conversation : bouton +, Connecteurs, puis Calendly. S'il ne répond pas, c'est souvent qu'il n'est pas activé.",
+        "en": "In Claude, switch Calendly on in each chat: the + button, Connectors, then Calendly. If it doesn't answer, it's often not switched on.",
         "source": "https://calendly.com/help/connect-calendly-to-your-ai-tools",
         "community": false,
         "icon": "click"
@@ -559,11 +559,11 @@
           "fr": "Pas de clé à coller",
           "en": "No key to paste"
         },
-        "fr": "Un outil qui te demande un identifiant et un secret, ou un jeton personnel, ne fonctionnera pas avec Calendly.",
-        "en": "A tool that asks you for an ID and a secret, or a personal token, won't work with Calendly.",
+        "fr": "Les outils tiers qui te demandent une clé ne marchent pas avec Calendly.",
+        "en": "Third-party tools that ask you for a key don't work with Calendly.",
         "workaround": {
-          "fr": "Passe par le connecteur intégré de Claude ou de ChatGPT, ou par un outil qui gère lui-même la connexion à ton compte.",
-          "en": "Use the built-in connector in Claude or ChatGPT, or a tool that handles signing in to your account itself."
+          "fr": "Passe par le connecteur de Claude ou de ChatGPT.",
+          "en": "Use the connector in Claude or ChatGPT."
         },
         "source": "https://developer.calendly.com/docs/mcp/calendly-mcp-server",
         "community": false,

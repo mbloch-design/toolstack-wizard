@@ -6,8 +6,8 @@
   "host_tool": "canva",
   "category": "creation",
   "summary": {
-    "fr": "Le connecteur officiel de Canva laisse ton assistant chercher tes designs, en générer à partir d'une description, les modifier, les exporter et les commenter. La liste d'outils publiée ne comprend aucune suppression ; les fonctions de marque demandent un forfait Pro.",
-    "en": "Canva's official connector lets your assistant search your designs, generate new ones from a description, edit, export and comment on them. The published tool list has no deletion; brand features need a Pro plan."
+    "fr": "Le serveur officiel de Canva laisse ton assistant chercher, créer et modifier tes designs. Il sait aussi les exporter et les commenter. Le connecteur, c'est le lien entre ton assistant et Canva. Il ne supprime rien ; les fonctions de marque demandent un forfait Pro.",
+    "en": "Canva's official server lets your assistant search, create and edit your designs. It can also export and comment on them. The connector is the link between your assistant and Canva. It deletes nothing; brand features need a Pro plan."
   },
   "card": {
     "fr": "Le premier jet sans page blanche. Pas la finition.",
