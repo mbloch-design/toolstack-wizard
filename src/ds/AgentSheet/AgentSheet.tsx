@@ -128,14 +128,7 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
                     <p className={`${styles.reading} ${styles.verdictQuote}`} data-verdict=""><span className={styles.verdictText}>{raise(say(lang, advice.verdict))}</span></p>
                   </div>
                 </div>
-                {sheet.permissions && advice.tips.length > 0 && (
-                  <div className={styles.tipsBlock}>
-                    <h3 className={styles.adviceHead}>{t(`Mes ${advice.tips.length} astuces`, `My ${advice.tips.length} tips`)}</h3>
-                    <ul className={styles.tipList}>
-                      {advice.tips.map((tip) => <li key={tip.fr} className={styles.tipItem}><Check className={styles.tipTick} size={16} strokeWidth={1.5} aria-hidden="true" /><span>{raise(say(lang, tip))}</span></li>)}
-                    </ul>
-                  </div>
-                )}
+                {sheet.permissions && <TipsBlock tips={advice.tips} lang={lang} />}
                 {sheet.for && sheet.not_for && (
                   <div className={styles.forGrid}>
                     <section className={styles.forCard} data-kind="yes"><h3 className={styles.forTitle}><Check size={16} strokeWidth={1.5} aria-hidden="true" />{t("Pour toi si", "For you if")}</h3><p className={styles.reading}>{raise(say(lang, sheet.for))}</p></section>
@@ -201,7 +194,7 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
               <Sources title={t("Source", "Source")} lang={lang} reportHref={reportHref} extra={related} groups={[
                 { title: t("Documentation officielle", "Official documentation"), links: pageTitles(sheet.sources, lang, toolName) },
                 // The sources of the advice (tips and traps) now live here, not on cards of their own.
-                ...(sheet.permissions && advice ? [{ title: t("D'où viennent nos conseils", "Where our advice comes from"), links: [...advice.tips, ...advice.pitfalls].filter((item, i, all) => all.findIndex((other) => other.source === item.source) === i).map((item) => ({ label: say(lang, item.title), url: item.source, title: say(lang, item.title) })) }] : []),
+                ...(sheet.permissions && advice ? [{ title: t("D'où viennent nos conseils", "Where our advice comes from"), links: adviceSources(advice, lang) }] : []),
               ]} />
             </Chapter>
           </Chapters>
@@ -633,6 +626,7 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, lin
                   <p className={`${styles.reading} ${styles.verdictQuote}`}><span className={styles.verdictText}>{raise(say(lang, advice.verdict))}</span></p>
                 </div>
               </div>
+              <TipsBlock tips={advice.tips ?? []} lang={lang} />
               <div className={styles.forGrid}>
                 <section className={styles.forCard} data-kind="yes"><h3 className={styles.forTitle}><Check size={16} strokeWidth={1.5} aria-hidden="true" />{t("Pour toi si", "For you if")}</h3><p className={styles.reading}>{raise(say(lang, advice.for))}</p></section>
                 <section className={styles.forCard} data-kind="no"><h3 className={styles.forTitle}><X size={16} strokeWidth={1.5} aria-hidden="true" />{t("Pas pour toi si", "Not for you if")}</h3><p className={styles.reading}>{raise(say(lang, advice.not_for))}</p></section>
@@ -642,7 +636,13 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, lin
               {skill.summary_points && <ul className={styles.summaryList}>{skill.summary_points.map((point, index) => <li key={point.fr} className={styles.summaryItem}><span className={styles.summaryIcon} aria-hidden="true">{[<FileText key="a" size={16} strokeWidth={1.5} />, <PenLine key="b" size={16} strokeWidth={1.5} />, <Lightbulb key="c" size={16} strokeWidth={1.5} />][index % 3]}</span><span className={styles.reading}>{raise(say(lang, point))}</span></li>)}</ul>}
               <Prompt text={say(lang, advice.situations[0].ask)} lang={lang} size="reading" quiet />
             </Chapter>
-            {skill.install_guide && <Chapter id={`${skill.slug}-install-card`} chapter="install" width="wide" title={t("Installer", "Install")}><SkillInstallSection skill={skill} lang={lang} /></Chapter>}
+            {skill.install_guide && <Chapter id={`${skill.slug}-install-card`} chapter="install" width="wide" title={t("Installer", "Install")}><SkillInstallSection skill={skill} lang={lang} />
+              {(advice.pitfalls ?? []).length > 0 && <div className={styles.plugFoot}><Fold group icon={<HelpCircle size={16} strokeWidth={1.5} />} label={t("Si ça ne marche pas", "If it does not work")}>
+                <ul className={styles.sentences}>
+                  {advice.pitfalls.map((item) => <li key={item.fr} className={styles.reading}><span className={styles.strong}>{say(lang, item.title)}</span> {say(lang, item)}{item.workaround && <> {t("La parade : ", "The workaround: ")}{lower(say(lang, item.workaround))}</>}</li>)}
+                </ul>
+              </Fold></div>}
+            </Chapter>}
           </Chapters>
         </div>
 
@@ -658,11 +658,11 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, lin
                 <SkillFiles skill={skill} lang={lang} />
                 {pack && <SkillPackCard pack={pack} lang={lang} />}
                 <SkillMdFold skill={skill} lang={lang} />
-                <Sources level={3} title={t("Références", "References")} lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${skill.publisher}`, `At ${skill.publisher}`), links: pageTitles(sources, lang) }]} />
+                <Sources level={3} title={t("Références", "References")} lang={lang} reportHref={reportHref} groups={[{ title: t("Documentation officielle", "Official documentation"), links: pageTitles(sources, lang) }, ...((advice.tips ?? []).length + (advice.pitfalls ?? []).length > 0 ? [{ title: t("D'où viennent nos conseils", "Where our advice comes from"), links: adviceSources({ tips: advice.tips ?? [], pitfalls: advice.pitfalls ?? [] }, lang) }] : [])]} />
               </Chapter>
             ) : (
               <Chapter chapter="annex" tone="notes" width="wide">
-                <Sources title={t("Source", "Source")} lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${skill.publisher}`, `At ${skill.publisher}`), links: pageTitles(sources, lang) }]} />
+                <Sources title={t("Source", "Source")} lang={lang} reportHref={reportHref} groups={[{ title: t("Documentation officielle", "Official documentation"), links: pageTitles(sources, lang) }, ...((advice.tips ?? []).length + (advice.pitfalls ?? []).length > 0 ? [{ title: t("D'où viennent nos conseils", "Where our advice comes from"), links: adviceSources({ tips: advice.tips ?? [], pitfalls: advice.pitfalls ?? [] }, lang) }] : [])]} />
               </Chapter>
             )}
           </Chapters>
@@ -1048,7 +1048,7 @@ function SkillAdviceSheet({ skill, advice, lang, logo, reportHref, related, serv
         {related && <Chapter chapter="further" width="wide" title={t("Pour aller plus loin", "Going further")}>{related}</Chapter>}
 
         <Chapter chapter="annex" tone="notes" width="wide">
-          <Sources lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${skill.publisher}`, `At ${skill.publisher}`), links: pageTitles(sources, lang) }]} />
+          <Sources lang={lang} reportHref={reportHref} groups={[{ title: t("Documentation officielle", "Official documentation"), links: pageTitles(sources, lang) }, ...((advice.tips ?? []).length + (advice.pitfalls ?? []).length > 0 ? [{ title: t("D'où viennent nos conseils", "Where our advice comes from"), links: adviceSources({ tips: advice.tips ?? [], pitfalls: advice.pitfalls ?? [] }, lang) }] : [])]} />
         </Chapter>
       </Chapters>
     </div>
@@ -1276,6 +1276,25 @@ function PermissionRow({ row, own, lang }: { row: NonNullable<McpSheet["permissi
     </>
   );
 }
+
+/** « Mes 3 astuces » (the free's real tips, a tick list, one line of action each, no pastille); no block when there are none. */
+function TipsBlock({ tips, lang }: { tips: McpAdvice["tips"]; lang: Lang }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  if (tips.length === 0) return null;
+  return (
+    <div className={styles.tipsBlock}>
+      <h3 className={styles.adviceHead}>{t(`Mes ${tips.length} astuces`, `My ${tips.length} tips`)}</h3>
+      <ul className={styles.tipList}>
+        {tips.map((tip) => <li key={tip.fr} className={styles.tipItem}><Check className={styles.tipTick} size={16} strokeWidth={1.5} aria-hidden="true" /><span>{raise(say(lang, tip))}</span></li>)}
+      </ul>
+    </div>
+  );
+}
+
+/** The sources of the advice (tips and traps), one row each, once per address: the group « D'où viennent nos conseils ». */
+const adviceSources = (advice: Pick<McpAdvice, "tips" | "pitfalls">, lang: Lang) => [...advice.tips, ...advice.pitfalls]
+  .filter((item, i, all) => all.findIndex((other) => other.source === item.source) === i)
+  .map((item) => ({ label: say(lang, item.title), url: item.source, title: say(lang, item.title) }));
 
 /**
  * The permissions table (R4, lot 15, after the consent screens of OAuth, GitHub apps and iOS): one row per kind of action
