@@ -96,8 +96,12 @@ for (const dir of ["mcp", "skills"]) {
     for (const audit of sheet.metrics?.audits ?? []) {
       if (audit.result !== "pass" && /adresses|URL|pages web|internet/i.test(audit.reason?.fr ?? "") && (sheet.analysis?.network ?? []).length === 0) errors.push(`${where("analysis.network")}: l'audit ${audit.name} signale « ${audit.reason.fr.slice(0, 50)}… » mais notre analyse ne trouve aucun appel internet`);
     }
+    // One voice for the points of « Ce que ça change pour toi »: « Il … » / « It … » (never the infinitive).
+    if (dir === "skills" && sheet.layout === "directory") for (const [i, point] of (sheet.summary_points ?? []).entries()) {
+      if (!/^Il /.test(point.fr) || !/^It /.test(point.en)) errors.push(`${where(`summary_points.${i}`)}: une seule voix, « Il … » (pas d'infinitif)`);
+    }
     // A section never hollow: a skill in the directory layout has the points of « Ce que ça change pour toi ».
-    if (dir === "skills" && sheet.layout === "directory" && !(sheet.summary_points?.length || sheet.advice?.contains?.length)) errors.push(`${where("summary_points")}: section « Ce que ça change pour toi » sans aucun point`);
+    if (dir === "skills" && sheet.layout === "directory" && !sheet.summary_points?.length) errors.push(`${where("summary_points")}: section « Ce que ça change pour toi » sans aucun point`);
     for (const [i, trap] of (sheet.advice?.pitfalls ?? []).entries()) {
       if (!trap.workaround?.fr || !trap.workaround?.en) errors.push(`${where(`advice.pitfalls.${i}`)}: piège sans « La parade »`);
     }

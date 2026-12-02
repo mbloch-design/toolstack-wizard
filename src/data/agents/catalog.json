@@ -5166,8 +5166,8 @@
         "en": "Your sales follow-up and campaigns live in HubSpot."
       },
       "not_for": {
-        "fr": "Tu veux un branchement en un clic depuis Claude ou ChatGPT : HubSpot ne documente que l'adresse du serveur à ajouter.",
-        "en": "You want a one-click setup from Claude or ChatGPT: HubSpot only documents the server address to add."
+        "fr": "Tu n'utilises HubSpot que comme carnet d'adresses : le connecteur sert surtout au suivi commercial.",
+        "en": "You only use HubSpot as an address book: the connector is mostly for sales follow-up."
       },
       "control": [
         {
@@ -5592,35 +5592,28 @@
             "source": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude",
             "community": false,
             "icon": "refine"
-          },
-          {
-            "title": {
-              "fr": "Chez un client, l'admin d'abord",
-              "en": "At a client's, admin first"
-            },
-            "fr": "Seuls les super administrateurs peuvent brancher le connecteur sans validation préalable. Sur le compte HubSpot d'un client, demande-lui d'approuver le connecteur avant de te lancer.",
-            "en": "Only Super Admins can connect it without prior approval. On a client's HubSpot account, ask them to approve the connector before you start.",
-            "source": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude",
-            "community": false,
-            "icon": "admin"
-          },
-          {
-            "title": {
-              "fr": "Nouveaux droits, nouvelle connexion",
-              "en": "New rights, reconnect"
-            },
-            "fr": "Quand l'administrateur ouvre l'accès à de nouvelles données, l'assistant ne les voit pas tout de suite. Déconnecte puis reconnecte le connecteur.",
-            "en": "When the admin opens up new data, the assistant doesn't see it right away. Disconnect and reconnect the connector.",
-            "source": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude",
-            "community": false,
-            "icon": "settings"
           }
         ],
         "pitfalls": [
           {
             "title": {
-              "fr": "Un seul compte HubSpot",
-              "en": "One HubSpot account only"
+              "fr": "Le connecteur attend une validation ?",
+              "en": "The connector is waiting for approval?"
+            },
+            "fr": "Seuls les super administrateurs peuvent brancher le connecteur sans validation préalable.",
+            "en": "Only super admins can plug the connector in without prior approval.",
+            "workaround": {
+              "fr": "Sur le compte d'un client, demande-lui de l'approuver.",
+              "en": "On a client's account, ask them to approve it."
+            },
+            "source": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude",
+            "community": false,
+            "icon": "session"
+          },
+          {
+            "title": {
+              "fr": "Tu travailles pour plusieurs clients ?",
+              "en": "Do you work for several clients?"
             },
             "fr": "Un compte Claude ne se branche qu'à un compte HubSpot à la fois. Si tu travailles dans le HubSpot de plusieurs clients, il faut jongler.",
             "en": "A Claude account connects to one HubSpot account at a time. If you work in several clients' HubSpot, expect some juggling.",
@@ -5634,23 +5627,8 @@
           },
           {
             "title": {
-              "fr": "Ni suppression ni factures",
-              "en": "No deleting, no invoices"
-            },
-            "fr": "Il ne supprime aucune fiche, et factures, commandes ou abonnements restent en lecture seule.",
-            "en": "It deletes no records, and invoices, orders or subscriptions stay read-only.",
-            "workaround": {
-              "fr": "Fais le ménage et la facturation directement dans HubSpot.",
-              "en": "Do the clean-up and the billing directly in HubSpot."
-            },
-            "source": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server",
-            "community": false,
-            "icon": "invoice"
-          },
-          {
-            "title": {
-              "fr": "Notes et tâches refusées",
-              "en": "Notes and tasks refused"
+              "fr": "Notes et tâches refusées ?",
+              "en": "Notes and tasks refused?"
             },
             "fr": "Un utilisateur signale que les notes et les tâches échouaient sur une erreur d'autorisation, alors que contacts et transactions passaient.",
             "en": "One user reports notes and tasks failing with an authorisation error, while contacts and deals went through.",
@@ -5664,8 +5642,8 @@
           },
           {
             "title": {
-              "fr": "Données sensibles, conversations fermées",
-              "en": "Sensitive Data, inbox closed"
+              "fr": "Conversations illisibles ?",
+              "en": "Conversations unreadable?"
             },
             "fr": "Si l'option « Données sensibles » est activée sur le compte, il ne peut plus lire les conversations de la boîte de réception.",
             "en": "If Sensitive Data is turned on for the account, it can no longer read inbox conversations.",
@@ -11813,6 +11791,20 @@
         "fr": "Il faut un compte Canva branché à ton assistant.",
         "en": "It needs a Canva account plugged into your assistant."
       },
+      "summary_points": [
+        {
+          "fr": "Il connaît les formats de chaque réseau : Facebook, Instagram, LinkedIn, TikTok, X, YouTube, Pinterest.",
+          "en": "It knows each network's formats: Facebook, Instagram, LinkedIn, TikTok, X, YouTube, Pinterest."
+        },
+        {
+          "fr": "Il retrouve ton design par son nom, son identifiant ou son lien.",
+          "en": "It finds your design by its name, ID or link."
+        },
+        {
+          "fr": "Il crée des versions séparées, sans toucher à l'original.",
+          "en": "It creates separate versions, without touching the original."
+        }
+      ],
       "host_name": "Canva",
       "og_image": "/og-screenshots/canva.jpg"
     },
@@ -12267,6 +12259,20 @@
           }
         ]
       },
+      "summary_points": [
+        {
+          "fr": "Il lit la page comme un premier visiteur : première impression, hiérarchie visuelle, cohérence.",
+          "en": "It reads the page like a first-time visitor: first impression, visual hierarchy, consistency."
+        },
+        {
+          "fr": "Il contrôle l'usage : parcours, boutons, étapes inutiles.",
+          "en": "It checks usability: journey, buttons, needless steps."
+        },
+        {
+          "fr": "Il relève les points d'accessibilité : contrastes, taille du texte.",
+          "en": "It flags accessibility points: contrast, text size."
+        }
+      ],
       "host_name": "Claude"
     },
     {
@@ -14510,6 +14516,20 @@
         "fr": "Il faut un compte Notion branché à ton assistant.",
         "en": "It needs a Notion account plugged into your assistant."
       },
+      "summary_points": [
+        {
+          "fr": "Il range tes notes dans un modèle de page : compte rendu, procédure, FAQ, décision.",
+          "en": "It files your notes in a page pattern: meeting summary, how-to, FAQ, decision record."
+        },
+        {
+          "fr": "Il met à jour une page existante plutôt que de créer un doublon.",
+          "en": "It updates an existing page rather than creating a duplicate."
+        },
+        {
+          "fr": "Il ajoute des liens vers les sources et les pages voisines, et fait un brouillon d'abord si tu le demandes.",
+          "en": "It adds links to sources and related pages, and drafts first if you ask."
+        }
+      ],
       "host_name": "Notion"
     },
     {
@@ -15056,6 +15076,20 @@
           }
         ]
       },
+      "summary_points": [
+        {
+          "fr": "Il extrait le texte et les tableaux d'un PDF.",
+          "en": "It extracts text and tables from a PDF."
+        },
+        {
+          "fr": "Il fusionne, découpe et fait pivoter des pages, ou remplit un formulaire.",
+          "en": "It merges, splits and rotates pages, or fills in a form."
+        },
+        {
+          "fr": "Il lit un document scanné pour le rendre cherchable, ajoute un filigrane ou protège un fichier.",
+          "en": "It reads a scanned document to make it searchable, adds a watermark or protects a file."
+        }
+      ],
       "host_name": "Claude"
     },
     {
@@ -15726,6 +15760,20 @@
           }
         ]
       },
+      "summary_points": [
+        {
+          "fr": "Il cherche des mots-clés et leurs occasions.",
+          "en": "It researches keywords and their opportunities."
+        },
+        {
+          "fr": "Il contrôle tes pages : titres, textes, structure, et la liste technique du site.",
+          "en": "It checks your pages: titles, copy, structure, and the site's technical list."
+        },
+        {
+          "fr": "Il repère les contenus qui te manquent face aux concurrents et classe un plan d'actions.",
+          "en": "It spots the content you lack compared with competitors and ranks an action plan."
+        }
+      ],
       "host_name": "Claude"
     },
     {
@@ -16170,6 +16218,20 @@
           }
         ]
       },
+      "summary_points": [
+        {
+          "fr": "Il ouvre sur un résumé court et un état général par couleur.",
+          "en": "It opens with a short summary and an overall status by colour."
+        },
+        {
+          "fr": "Il met les chiffres clés dans un tableau, avec cibles et tendances.",
+          "en": "It puts the key figures in a table, with targets and trends."
+        },
+        {
+          "fr": "Il liste les risques, les décisions à prendre avec une proposition, et les priorités suivantes.",
+          "en": "It lists the risks, the decisions needed with a suggestion, and the next priorities."
+        }
+      ],
       "host_name": "Claude"
     },
     {
@@ -17120,6 +17182,20 @@
           }
         ]
       },
+      "summary_points": [
+        {
+          "fr": "Il te propose dix thèmes, chacun avec sa palette de couleurs et ses polices.",
+          "en": "It offers ten themes, each with its colour palette and fonts."
+        },
+        {
+          "fr": "Il fait un aperçu PDF pour comparer les thèmes avant que tu choisisses.",
+          "en": "It makes a PDF preview to compare themes before you choose."
+        },
+        {
+          "fr": "Il écrit une consigne pour créer un thème sur mesure si aucun ne convient.",
+          "en": "It writes a prompt to build a custom theme if none fits."
+        }
+      ],
       "host_name": "Claude"
     },
     {

@@ -852,7 +852,7 @@ function SkillEssentials({ skill, lang, linkedTool }: { skill: SkillSheet; lang:
   const blocks: EssentialBlock[] = [
     ...(level ? [{ key: "safe", question: t("Est-ce sûr ?", "Is it safe?"), answer: <a href="#details" className={styles.safetyLink}><SafetyBadge lang={lang} level={level} /></a>, support: <p>{t(...SAFE_SENTENCE[level])}</p> }] : []),
     // Four questions everywhere: the cost is always answered (free; the note says what the skill needs, when it needs something).
-    { key: "cost", question: t("Combien ça coûte ?", "What does it cost?"), answer: <span>{t("Gratuit", "Free")}</span>, support: (note || skill.cost_note) ? <p>{note ? t("Inclus dans ton forfait Claude.", "Included in your Claude plan.") : say(lang, skill.cost_note!)}</p> : undefined },
+    { key: "cost", question: t("Combien ça coûte ?", "What does it cost?"), answer: <span>{t("Gratuit", "Free")}</span>, support: <p>{!note && skill.cost_note ? say(lang, skill.cost_note) : t("Inclus dans ton forfait Claude.", "Included in your Claude plan.")}</p> },
     { key: "reliable", question: t("Est-ce fiable ?", "Is it reliable?"), answer: <span className={styles.officialLine}><BadgeCheck size={16} strokeWidth={1.5} role="img" aria-label={t("Éditeur officiel", "Official publisher")} />{t(`Officiel, publié par ${skill.publisher}`, `Official, published by ${skill.publisher}`)}</span>,
       support: <><p title={updated.exact}>{updated.text}</p>{users > 0 && <p>{t(`Utilisé par ${users.toLocaleString("fr-FR").replace(/\s/g, "\u00a0")} personnes`, `Used by ${users.toLocaleString("en-GB")} people`)}</p>}</> },
   ];

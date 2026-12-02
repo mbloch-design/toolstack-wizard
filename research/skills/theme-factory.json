@@ -312,5 +312,19 @@
         "url": "https://www.skills.sh/anthropics/skills/theme-factory/security/snyk"
       }
     ]
-  }
+  },
+  "summary_points": [
+    {
+      "fr": "Il te propose dix thèmes, chacun avec sa palette de couleurs et ses polices.",
+      "en": "It offers ten themes, each with its colour palette and fonts."
+    },
+    {
+      "fr": "Il fait un aperçu PDF pour comparer les thèmes avant que tu choisisses.",
+      "en": "It makes a PDF preview to compare themes before you choose."
+    },
+    {
+      "fr": "Il écrit une consigne pour créer un thème sur mesure si aucun ne convient.",
+      "en": "It writes a prompt to build a custom theme if none fits."
+    }
+  ]
 }

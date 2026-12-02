@@ -316,5 +316,19 @@
         "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/design-critique/security/snyk"
       }
     ]
-  }
+  },
+  "summary_points": [
+    {
+      "fr": "Il lit la page comme un premier visiteur : première impression, hiérarchie visuelle, cohérence.",
+      "en": "It reads the page like a first-time visitor: first impression, visual hierarchy, consistency."
+    },
+    {
+      "fr": "Il contrôle l'usage : parcours, boutons, étapes inutiles.",
+      "en": "It checks usability: journey, buttons, needless steps."
+    },
+    {
+      "fr": "Il relève les points d'accessibilité : contrastes, taille du texte.",
+      "en": "It flags accessibility points: contrast, text size."
+    }
+  ]
 }

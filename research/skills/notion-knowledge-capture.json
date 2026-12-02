@@ -310,5 +310,19 @@
   "cost_note": {
     "fr": "Il faut un compte Notion branché à ton assistant.",
     "en": "It needs a Notion account plugged into your assistant."
-  }
+  },
+  "summary_points": [
+    {
+      "fr": "Il range tes notes dans un modèle de page : compte rendu, procédure, FAQ, décision.",
+      "en": "It files your notes in a page pattern: meeting summary, how-to, FAQ, decision record."
+    },
+    {
+      "fr": "Il met à jour une page existante plutôt que de créer un doublon.",
+      "en": "It updates an existing page rather than creating a duplicate."
+    },
+    {
+      "fr": "Il ajoute des liens vers les sources et les pages voisines, et fait un brouillon d'abord si tu le demandes.",
+      "en": "It adds links to sources and related pages, and drafts first if you ask."
+    }
+  ]
 }

@@ -322,5 +322,19 @@
         }
       }
     ]
-  }
+  },
+  "summary_points": [
+    {
+      "fr": "Il ouvre sur un résumé court et un état général par couleur.",
+      "en": "It opens with a short summary and an overall status by colour."
+    },
+    {
+      "fr": "Il met les chiffres clés dans un tableau, avec cibles et tendances.",
+      "en": "It puts the key figures in a table, with targets and trends."
+    },
+    {
+      "fr": "Il liste les risques, les décisions à prendre avec une proposition, et les priorités suivantes.",
+      "en": "It lists the risks, the decisions needed with a suggestion, and the next priorities."
+    }
+  ]
 }

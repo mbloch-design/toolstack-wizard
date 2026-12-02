@@ -668,8 +668,8 @@
       "en": "Your sales follow-up and campaigns live in HubSpot."
     },
     "not_for": {
-      "fr": "Tu veux un branchement en un clic depuis Claude ou ChatGPT : HubSpot ne documente que l'adresse du serveur à ajouter.",
-      "en": "You want a one-click setup from Claude or ChatGPT: HubSpot only documents the server address to add."
+      "fr": "Tu n'utilises HubSpot que comme carnet d'adresses : le connecteur sert surtout au suivi commercial.",
+      "en": "You only use HubSpot as an address book: the connector is mostly for sales follow-up."
     },
     "tools": 36,
     "skills": 0,

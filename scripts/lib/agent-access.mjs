@@ -294,7 +294,7 @@ export function validateMcpSheet(sheet, { catalogSlugs, skillSlugs } = {}) {
     for (const x of a?.situations ?? []) if (x?.scene !== undefined && !SITUATION_SCENES.includes(x.scene)) errors.push(`${at} : advice.situations, scène hors liste (${x.scene}), parmi ${SITUATION_SCENES.join(", ")}`);
     if (!Array.isArray(a?.situations) || a.situations.length < 2 || a.situations.length > 3
       || !a.situations.every((x) => isPair(x?.title) && isPair(x?.ask) && isPair(x?.gain) && isUrl(x?.source) && SITUATION_ICONS.includes(x?.icon))) errors.push(`${at} : advice.situations, 2 ou 3 (titre, demande, gain, source, icône parmi ${SITUATION_ICONS.join(", ")})`);
-    if (!Array.isArray(a?.tips) || a.tips.length < 3 || a.tips.length > 5 || !a.tips.every((x) => isPair(x) && sourced(x))) errors.push(`${at} : advice.tips, 3 à 5 conseils fr/en sourcés`);
+    if (!Array.isArray(a?.tips) || a.tips.length < 1 || a.tips.length > 3 || !a.tips.every((x) => isPair(x) && sourced(x))) errors.push(`${at} : advice.tips, 1 à 3 conseils fr/en sourcés`);
     if (!Array.isArray(a?.pitfalls) || a.pitfalls.length < 2 || a.pitfalls.length > 4
       || !a.pitfalls.every((x) => isPair(x) && sourced(x) && (x.workaround === undefined || isPair(x.workaround)))) errors.push(`${at} : advice.pitfalls, 2 à 4 pièges fr/en sourcés`);
     if (!Array.isArray(a?.sources) || !a.sources.length || !a.sources.every((x) => isText(x?.label) && isUrl(x?.url))) errors.push(`${at} : advice.sources requises`);

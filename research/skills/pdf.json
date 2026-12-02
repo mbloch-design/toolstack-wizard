@@ -336,5 +336,19 @@
         "url": "https://www.skills.sh/anthropics/skills/pdf/security/snyk"
       }
     ]
-  }
+  },
+  "summary_points": [
+    {
+      "fr": "Il extrait le texte et les tableaux d'un PDF.",
+      "en": "It extracts text and tables from a PDF."
+    },
+    {
+      "fr": "Il fusionne, découpe et fait pivoter des pages, ou remplit un formulaire.",
+      "en": "It merges, splits and rotates pages, or fills in a form."
+    },
+    {
+      "fr": "Il lit un document scanné pour le rendre cherchable, ajoute un filigrane ou protège un fichier.",
+      "en": "It reads a scanned document to make it searchable, adds a watermark or protects a file."
+    }
+  ]
 }

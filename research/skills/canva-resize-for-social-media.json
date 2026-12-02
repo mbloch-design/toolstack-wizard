@@ -316,5 +316,19 @@
   "cost_note": {
     "fr": "Il faut un compte Canva branché à ton assistant.",
     "en": "It needs a Canva account plugged into your assistant."
-  }
+  },
+  "summary_points": [
+    {
+      "fr": "Il connaît les formats de chaque réseau : Facebook, Instagram, LinkedIn, TikTok, X, YouTube, Pinterest.",
+      "en": "It knows each network's formats: Facebook, Instagram, LinkedIn, TikTok, X, YouTube, Pinterest."
+    },
+    {
+      "fr": "Il retrouve ton design par son nom, son identifiant ou son lien.",
+      "en": "It finds your design by its name, ID or link."
+    },
+    {
+      "fr": "Il crée des versions séparées, sans toucher à l'original.",
+      "en": "It creates separate versions, without touching the original."
+    }
+  ]
 }

@@ -332,5 +332,19 @@
         }
       }
     ]
-  }
+  },
+  "summary_points": [
+    {
+      "fr": "Il cherche des mots-clés et leurs occasions.",
+      "en": "It researches keywords and their opportunities."
+    },
+    {
+      "fr": "Il contrôle tes pages : titres, textes, structure, et la liste technique du site.",
+      "en": "It checks your pages: titles, copy, structure, and the site's technical list."
+    },
+    {
+      "fr": "Il repère les contenus qui te manquent face aux concurrents et classe un plan d'actions.",
+      "en": "It spots the content you lack compared with competitors and ranks an action plan."
+    }
+  ]
 }
