@@ -194,7 +194,7 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
         </div>
 
         <aside className={styles.colAside} aria-label={t("L'essentiel", "The essentials")}>
-          <EssentialsPanel lang={lang}
+          <EssentialsPanel lang={lang} tool={linkedTool}
             blocks={[
               { key: "safe", question: t("Est-ce sûr ?", "Is it safe?"), answer: accessWord ? <span className={styles.accessPill}><span className={styles.accessDot} data-level={sheet.access === "read" ? "read" : "write"} aria-hidden="true" />{accessWord}</span> : <span>{t("Accès non précisé", "Access not stated")}</span>,
                 support: <><p>{powers}</p><p><a className={linkClass()} href="#control">{t("Voir ce qu'il peut faire", "See what it can do")} <ArrowDown size={14} strokeWidth={1.5} aria-hidden="true" /></a></p></> },
@@ -215,7 +215,6 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
                 {(sheet.tools ?? []).length > 0 && <p className={styles.factNote}><a className={linkClass()} href="#control">{t(`${(sheet.tools ?? []).length} actions disponibles`, `${(sheet.tools ?? []).length} actions available`)} <ArrowDown size={14} strokeWidth={1.5} aria-hidden="true" /></a></p>}
               </div>
             )} />
-          {linkedTool}
         </aside>
       </div>
       {more && <div className={styles.relatedBlock}>{more}</div>}
@@ -648,8 +647,7 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, lin
         </div>
 
         <aside className={styles.colAside} aria-label={t("Chiffres et audits", "Figures and audits")}>
-          {skill.metrics && <SkillEssentials skill={skill} lang={lang} />}
-          {linkedTool}
+          {skill.metrics && <SkillEssentials skill={skill} lang={lang} linkedTool={linkedTool} />}
         </aside>
 
         <div className={styles.colSource}>
@@ -797,7 +795,7 @@ type EssentialBlock = { key: string; question: string; answer: ReactNode; suppor
  * question (is it safe, what does it cost, is it reliable, what does it work with), each with the question, the answer in
  * 17 and one line of support; then the technical details folded. Pictograms only for a state.
  */
-function EssentialsPanel({ lang, blocks, works, details }: { lang: Lang; blocks: EssentialBlock[]; works?: ReactNode; details: ReactNode }) {
+function EssentialsPanel({ lang, blocks, works, details, tool }: { lang: Lang; blocks: EssentialBlock[]; works?: ReactNode; details: ReactNode; /** The linked tool's card: part of the decision, right after « Est-ce fiable ? ». */ tool?: ReactNode }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   return (
     <section className={styles.asideCard} aria-label={t("L'essentiel", "The essentials")}>
@@ -809,6 +807,7 @@ function EssentialsPanel({ lang, blocks, works, details }: { lang: Lang; blocks:
           {block.support && <div className={styles.essSupport}>{block.support}</div>}
         </div>
       ))}
+      {tool && <div className={styles.essBlock}>{tool}</div>}
       {works && <div className={styles.essBlock}><h3 className={styles.essQuestion}>{t("Fonctionne avec", "Works with")}</h3>{works}</div>}
       <Fold label={t("Détails techniques", "Technical details")} group>{details}</Fold>
     </section>
@@ -823,7 +822,7 @@ const AUDIT_WHAT: Record<string, [string, string]> = { "Gen Agent Trust Hub": ["
  * reliable, is it up to date), each with its answer in a sentence; then « Détails techniques » folded: the repository,
  * the licence, what it runs, the third-party audits explained, the sources. A figure is shown only when it is the skill's.
  */
-function SkillEssentials({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
+function SkillEssentials({ skill, lang, linkedTool }: { skill: SkillSheet; lang: Lang; linkedTool?: ReactNode }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const m = skill.metrics!;
   const v = skill.vitality;
@@ -853,7 +852,7 @@ function SkillEssentials({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
   ];
   const marks = (skill.works_with ?? []).map((w) => ({ id: w, name: w === "claude_web" ? t("Claude (web, appli, Desktop)", "Claude (web, app, Desktop)") : WORKS_SHORT[w], node: w === "code_tool" ? <Code2 size={20} strokeWidth={1.5} aria-hidden="true" /> : <ClientMark client={WORKS_MARK[w]} size={20} /> }));
   return (
-    <EssentialsPanel lang={lang} blocks={blocks}
+    <EssentialsPanel lang={lang} blocks={blocks} tool={linkedTool}
       works={marks.length > 0 ? <ul className={styles.essMarks}>{marks.map((m) => <li key={m.id} className={styles.essMark} title={m.name}>{m.node}<span>{m.name}</span></li>)}</ul> : undefined}
       details={(
         <div id="details" className={styles.techDetails}>
