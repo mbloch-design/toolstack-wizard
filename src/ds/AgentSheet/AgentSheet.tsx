@@ -104,7 +104,7 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
                 <div className={styles.heroTitles}>
                   <div className={styles.heroNameRow}>
                     <h1 className={styles.title}>{toolName}</h1>
-                    <ul className={styles.tagList} aria-label={t("Type", "Kind")}><li className={styles.tagItem}>{t("Serveur MCP", "MCP server")}</li></ul>
+                    <ul className={styles.tagList} aria-label={t("Type", "Kind")}><li className={styles.tagItem}>{t("Serveur MCP", "MCP server")}</li>{sheet.transport === "local" && <li className={styles.tagItem}>{t("Installation technique", "Technical setup")}</li>}</ul>
                   </div>
                   <p className={styles.lead}>{sheet.card ? raise(say(lang, sheet.card)) : advice ? raise(say(lang, advice.verdict)) : hookSentence(sheet, toolName, lang)}</p>
                 </div>

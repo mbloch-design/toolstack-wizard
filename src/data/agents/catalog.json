@@ -1048,8 +1048,8 @@
       "host_tool": "buffer",
       "category": "creation",
       "summary": {
-        "fr": "Le serveur officiel de Buffer permet à ton assistant de lire ta file d'attente et tes statistiques, de rédiger et programmer des posts, et de les publier tout de suite si on le lui demande. Il peut aussi supprimer définitivement un post. Le serveur est inclus dans tous les forfaits, gratuit compris.",
-        "en": "Buffer's official server lets your assistant read your queue and analytics, draft and schedule posts, and publish them right away if asked. It can also permanently delete a post. The server is included on every plan, including the free one."
+        "fr": "Le serveur officiel de Buffer laisse ton assistant lire ta file d'attente et tes statistiques. Il rédige et programme tes posts, ou les publie tout de suite si tu le demandes. Il peut aussi supprimer un post pour de bon. Il est inclus dans tous les forfaits, gratuit compris.",
+        "en": "Buffer's official server lets your assistant read your queue and your stats. It writes and schedules your posts, or publishes them right away if you ask. It can also delete a post for good. It is included in every plan, free included."
       },
       "card": {
         "fr": "Le post rédigé et mis en file. Tu relis.",
@@ -1106,8 +1106,8 @@
             "en": "You can cut access anytime"
           },
           "icon": "cut",
-          "fr": "Pour couper l'accès : Réglages, puis API, dans Buffer.",
-          "en": "To revoke access: Settings, then API, in Buffer."
+          "fr": "Pour couper l'accès, retire-le dans les réglages de Buffer.",
+          "en": "To cut access, remove it in Buffer's settings."
         }
       ],
       "plan_words": {
@@ -1479,8 +1479,8 @@
             "fr": "La connexion couvre toutes tes organisations et tous tes canaux, y compris ceux d'un client que tu gères.",
             "en": "The connection covers all your organisations and channels, including those of a client you manage.",
             "workaround": {
-              "fr": "Nomme le réseau et l'organisation dans chaque demande, et coupe l'accès dans Réglages, puis API, quand tu n'en as plus besoin.",
-              "en": "Name the network and organisation in every request, and cut access in Settings, then API, when you no longer need it."
+              "fr": "Nomme le réseau et l'organisation dans chaque demande. Coupe l'accès dans les réglages de Buffer quand tu n'en as plus besoin.",
+              "en": "Name the network and the organisation in every request. Cut access in Buffer's settings when you no longer need it."
             },
             "source": "https://developers.buffer.com/guides/integrations/mcp.html",
             "community": false,
@@ -4883,8 +4883,8 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Si tu es à l'aise avec un terminal, ou si quelqu'un peut l'installer pour toi une fois, ça vaut l'effort : tu poses tes questions de trafic en français au lieu de construire des rapports. Sinon, passe ton tour : il faut Python, un projet Google Cloud et des identifiants à configurer.",
-          "en": "If you're comfortable with a terminal, or someone can set it up for you once, it's worth the effort: you ask your traffic questions in plain words instead of building reports. Otherwise, skip it: it takes Python, a Google Cloud project and credentials to configure.",
+          "fr": "Tu es à l'aise avec un terminal, ou quelqu'un peut l'installer pour toi une fois ? Alors ça vaut l'effort : tu poses tes questions de trafic en français. Sinon, passe ton tour : il faut Python, un projet Google Cloud et des identifiants.",
+          "en": "Are you comfortable with a terminal, or can someone set it up for you once? Then it's worth the effort: you ask your traffic questions in plain language. If not, skip it: you need Python, a Google Cloud project and credentials.",
           "source": "https://developers.google.com/analytics/devguides/MCP"
         },
         "intro": {
@@ -4982,14 +4982,14 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Une installation pour initiés",
-              "en": "A setup for insiders"
+              "fr": "Une installation longue",
+              "en": "A long setup"
             },
-            "fr": "Python, projet Google Cloud, API à activer, identifiants : des utilisateurs jugent l'installation hors de portée de la plupart des non-développeurs.",
-            "en": "Python, a Google Cloud project, APIs to turn on, credentials: users find setup out of reach for most non-developers.",
+            "fr": "L'installation peut prendre une heure la première fois.",
+            "en": "Setting it up can take an hour the first time.",
             "workaround": {
-              "fr": "Fais-toi aider une fois par quelqu'un d'à l'aise, en suivant le guide de Google pas à pas.",
-              "en": "Get help once from someone comfortable with it, following Google's guide step by step."
+              "fr": "Fais-la avec quelqu'un qui connaît le terminal.",
+              "en": "Do it with someone who knows the terminal."
             },
             "source": "https://github.com/googleanalytics/google-analytics-mcp/issues/106",
             "community": true,
@@ -5000,11 +5000,11 @@
               "fr": "Erreur 403 au premier essai",
               "en": "Error 403 on first try"
             },
-            "fr": "Avec tes identifiants personnels, Google exige un projet Cloud où les API Analytics sont activées ; sans lui, l'accès est refusé.",
-            "en": "With your personal credentials, Google requires a Cloud project with the Analytics APIs turned on; without it, access is denied.",
+            "fr": "Avec tes identifiants personnels, Google exige un projet Cloud avec Analytics activé. Sans lui, l'accès est refusé.",
+            "en": "With your personal credentials, Google requires a Cloud project with Analytics turned on. Without it, access is refused.",
             "workaround": {
-              "fr": "Active les API Admin et Data dans ton projet et indique son identifiant dans la configuration.",
-              "en": "Turn on the Admin and Data APIs in your project and put its ID in the config."
+              "fr": "Active Analytics Admin et Analytics Data dans ton projet, puis indique son identifiant dans la configuration.",
+              "en": "Turn on Analytics Admin and Analytics Data in your project, then give its ID in the configuration."
             },
             "source": "https://developers.google.com/analytics/devguides/MCP",
             "community": false,
@@ -6111,8 +6111,8 @@
       "host_tool": "miro",
       "category": "design-tools",
       "summary": {
-        "fr": "Le serveur officiel de Miro permet à ton assistant de lire et résumer tes tableaux, d'y créer cadres, notes, schémas et commentaires, et de partager tableaux et espaces avec d'autres personnes. Il fonctionne sur tous les forfaits, gratuit compris.",
-        "en": "Miro's official server lets your assistant read and summarise your boards, create frames, notes, diagrams and comments on them, and share boards and spaces with other people. It works on every plan, free included."
+        "fr": "Le serveur officiel de Miro laisse ton assistant lire et résumer tes tableaux. Il y crée cadres, notes, schémas et commentaires. Il peut aussi les partager avec d'autres personnes. Il fonctionne sur tous les forfaits, gratuit compris.",
+        "en": "Miro's official server lets your assistant read and sum up your boards. It creates frames, notes, diagrams and comments in them. It can also share them with other people. It works on every plan, free included."
       },
       "card": {
         "fr": "Le compte rendu d'atelier, sans recopier.",
@@ -6738,8 +6738,8 @@
               "fr": "Le partage sous approbation",
               "en": "Sharing behind approval"
             },
-            "fr": "Dans les réglages du connecteur, garde le partage et les changements de rôle sous ton approbation : ce sont eux qui ouvrent tes tableaux à d'autres.",
-            "en": "In the connector's settings, keep sharing and role changes behind your approval: they are what open your boards to others.",
+            "fr": "Dans les réglages de ton assistant, garde le partage et les changements de rôle sous ton approbation. Ils ouvrent tes tableaux à d'autres.",
+            "en": "In your assistant's settings, keep sharing and role changes behind your approval. They open your boards to others.",
             "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
             "community": false,
             "icon": "approve"
@@ -8408,8 +8408,8 @@
       "host_tool": "slack",
       "category": "communication-team",
       "summary": {
-        "fr": "Le serveur officiel de Slack permet à ton assistant de chercher et lire messages, fils, fichiers et canvases, de créer des canaux et des canvases, et d'envoyer ou programmer des messages. Il est réservé aux applications publiées ou internes et à quelques assistants partenaires, sous le contrôle des administrateurs.",
-        "en": "Slack's official server lets your assistant search and read messages, threads, files and canvases, create channels and canvases, and send or schedule messages. It is limited to published or internal apps and a few partner assistants, under admin control."
+        "fr": "Le serveur officiel de Slack laisse ton assistant chercher et lire tes messages, fils, fichiers et canevas. Il crée aussi des canaux et des canevas, et envoie ou programme des messages. Il ne marche qu'avec certains assistants, partenaires de Slack. Ton administrateur garde la main.",
+        "en": "Slack's official server lets your assistant search and read your messages, threads, files and canvases. It also creates channels and canvases, and sends or schedules messages. It only works with some assistants, Slack's partners. Your admin keeps control."
       },
       "card": {
         "fr": "Le fil client ou le fichier perdu, retrouvé.",
@@ -8540,8 +8540,8 @@
         }
       ],
       "tools_note": {
-        "fr": "Slack décrit ses autres outils sans les nommer : chercher messages, fichiers, personnes et canaux ; lire canaux, fils et canvases ; créer canaux, canvases et listes ; envoyer et programmer des messages ; ajouter des réactions.",
-        "en": "Slack describes its other tools without naming them: search messages, files, people and channels; read channels, threads and canvases; create channels, canvases and lists; send and schedule messages; add reactions."
+        "fr": "Slack décrit ses autres outils sans les nommer. Ils cherchent messages, fichiers, personnes et canaux. Ils lisent canaux, fils et canevas. Ils créent canaux, canevas et listes. Ils envoient et programment des messages, et ajoutent des réactions.",
+        "en": "Slack describes its other tools without naming them. They search messages, files, people and channels. They read channels, threads and canvases. They create channels, canvases and lists. They send and schedule messages, and add reactions."
       },
       "install": [
         {
@@ -8659,8 +8659,8 @@
               "fr": "L'envoi sous approbation",
               "en": "Sending behind approval"
             },
-            "fr": "Dans les réglages du connecteur, laisse la lecture libre mais garde l'envoi de messages sur « Approbation requise ».",
-            "en": "In the connector's settings, leave reading free but keep sending messages on “Needs approval”.",
+            "fr": "Dans les réglages de ton assistant, laisse la lecture libre mais garde l'envoi de messages sous ton approbation.",
+            "en": "In your assistant's settings, let it read freely but keep sending messages behind your approval.",
             "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
             "community": false,
             "icon": "approve"
@@ -8783,8 +8783,8 @@
       "host_tool": "stripe",
       "category": "finance",
       "summary": {
-        "fr": "Le serveur officiel de Stripe donne à ton assistant l'accès à ton compte : lecture des données, création d'objets, et, avec Treasury, envoi ou conversion d'argent après une confirmation humaine dans le Dashboard. Le serveur est en bêta.",
-        "en": "Stripe's official server gives your assistant access to your account: reading data, creating objects and, with Treasury, sending or converting money after a human confirmation in the Dashboard. The server is in beta."
+        "fr": "Le serveur officiel de Stripe donne à ton assistant l'accès à ton compte. Il lit tes données et peut créer factures et liens de paiement. Il est encore en bêta, c'est-à-dire en test.",
+        "en": "Stripe's official server gives your assistant access to your account. It reads your data and can create invoices and payment links. It is still in beta, meaning in testing."
       },
       "card": {
         "fr": "Les impayés en une question. Teste d'abord.",
@@ -9128,8 +9128,8 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Si tu factures déjà avec Stripe, ce serveur vaut l'essai pour repérer les impayés et préparer factures et liens de paiement depuis la conversation. Stripe n'annonce aucun abonnement en plus pour le serveur, mais celui-ci agit sur ton vrai compte et peut rembourser ou annuler une facture : commence dans un environnement de test et valide chaque action d'écriture.",
-          "en": "If you already bill through Stripe, this server is worth trying for spotting unpaid invoices and preparing invoices and payment links from a chat. Stripe mentions no extra subscription for the server, but the server acts on your live account and can refund or void an invoice: start in a test environment and approve every write action yourself.",
+          "fr": "Tu factures déjà avec Stripe ? Le serveur vaut l'essai : il repère les impayés et prépare factures et liens de paiement. Stripe n'annonce aucun abonnement en plus. Attention : il agit sur ton vrai compte et peut rembourser ou annuler une facture. Commence en mode test, et valide chaque écriture.",
+          "en": "Do you already bill with Stripe? The server is worth a try: it spots unpaid invoices and prepares invoices and payment links. Stripe announces no extra subscription. Careful: it acts on your real account and can refund or void an invoice. Start in test mode, and approve every write.",
           "source": "https://docs.stripe.com/mcp"
         },
         "intro": {

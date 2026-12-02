@@ -158,8 +158,8 @@
     "host_name": "Buffer",
     "category": "creation",
     "summary": {
-      "fr": "Le serveur officiel de Buffer permet à ton assistant de lire ta file d'attente et tes statistiques, de rédiger et programmer des posts, et de les publier tout de suite si on le lui demande. Il peut aussi supprimer définitivement un post. Le serveur est inclus dans tous les forfaits, gratuit compris.",
-      "en": "Buffer's official server lets your assistant read your queue and analytics, draft and schedule posts, and publish them right away if asked. It can also permanently delete a post. The server is included on every plan, including the free one."
+      "fr": "Le serveur officiel de Buffer laisse ton assistant lire ta file d'attente et tes statistiques. Il rédige et programme tes posts, ou les publie tout de suite si tu le demandes. Il peut aussi supprimer un post pour de bon. Il est inclus dans tous les forfaits, gratuit compris.",
+      "en": "Buffer's official server lets your assistant read your queue and your stats. It writes and schedules your posts, or publishes them right away if you ask. It can also delete a post for good. It is included in every plan, free included."
     },
     "card": {
       "fr": "Le post rédigé et mis en file. Tu relis.",
@@ -755,8 +755,8 @@
     "host_name": "Miro",
     "category": "design-tools",
     "summary": {
-      "fr": "Le serveur officiel de Miro permet à ton assistant de lire et résumer tes tableaux, d'y créer cadres, notes, schémas et commentaires, et de partager tableaux et espaces avec d'autres personnes. Il fonctionne sur tous les forfaits, gratuit compris.",
-      "en": "Miro's official server lets your assistant read and summarise your boards, create frames, notes, diagrams and comments on them, and share boards and spaces with other people. It works on every plan, free included."
+      "fr": "Le serveur officiel de Miro laisse ton assistant lire et résumer tes tableaux. Il y crée cadres, notes, schémas et commentaires. Il peut aussi les partager avec d'autres personnes. Il fonctionne sur tous les forfaits, gratuit compris.",
+      "en": "Miro's official server lets your assistant read and sum up your boards. It creates frames, notes, diagrams and comments in them. It can also share them with other people. It works on every plan, free included."
     },
     "card": {
       "fr": "Le compte rendu d'atelier, sans recopier.",
@@ -1014,8 +1014,8 @@
     "host_name": "Slack",
     "category": "communication-team",
     "summary": {
-      "fr": "Le serveur officiel de Slack permet à ton assistant de chercher et lire messages, fils, fichiers et canvases, de créer des canaux et des canvases, et d'envoyer ou programmer des messages. Il est réservé aux applications publiées ou internes et à quelques assistants partenaires, sous le contrôle des administrateurs.",
-      "en": "Slack's official server lets your assistant search and read messages, threads, files and canvases, create channels and canvases, and send or schedule messages. It is limited to published or internal apps and a few partner assistants, under admin control."
+      "fr": "Le serveur officiel de Slack laisse ton assistant chercher et lire tes messages, fils, fichiers et canevas. Il crée aussi des canaux et des canevas, et envoie ou programme des messages. Il ne marche qu'avec certains assistants, partenaires de Slack. Ton administrateur garde la main.",
+      "en": "Slack's official server lets your assistant search and read your messages, threads, files and canvases. It also creates channels and canvases, and sends or schedules messages. It only works with some assistants, Slack's partners. Your admin keeps control."
     },
     "card": {
       "fr": "Le fil client ou le fichier perdu, retrouvé.",
@@ -1069,8 +1069,8 @@
     "host_name": "Stripe",
     "category": "finance",
     "summary": {
-      "fr": "Le serveur officiel de Stripe donne à ton assistant l'accès à ton compte : lecture des données, création d'objets, et, avec Treasury, envoi ou conversion d'argent après une confirmation humaine dans le Dashboard. Le serveur est en bêta.",
-      "en": "Stripe's official server gives your assistant access to your account: reading data, creating objects and, with Treasury, sending or converting money after a human confirmation in the Dashboard. The server is in beta."
+      "fr": "Le serveur officiel de Stripe donne à ton assistant l'accès à ton compte. Il lit tes données et peut créer factures et liens de paiement. Il est encore en bêta, c'est-à-dire en test.",
+      "en": "Stripe's official server gives your assistant access to your account. It reads your data and can create invoices and payment links. It is still in beta, meaning in testing."
     },
     "card": {
       "fr": "Les impayés en une question. Teste d'abord.",

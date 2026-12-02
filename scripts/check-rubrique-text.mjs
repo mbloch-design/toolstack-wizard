@@ -40,8 +40,8 @@ for (const dir of ["mcp", "skills"]) {
     const where = (path) => `${dir}/${file} › ${path}`;
     const seen = new Map();
     // A tip or a trap is written as { title, fr, en, workaround }: its own fr/en are the text.
-    // A skill « pour développeurs » (it has install rows and is not meant for everyone) speaks their language: API, webhook, token are allowed.
-    const developerSkill = dir === "skills" && sheet.audience !== "everyone" && (sheet.install ?? []).length > 0;
+    // A skill « pour développeurs » (it has install rows and is not meant for everyone) or an MCP server installed on the computer speaks their language: API, webhook, token are allowed.
+    const developerSkill = (dir === "skills" && sheet.audience !== "everyone" && (sheet.install ?? []).length > 0) || (dir === "mcp" && sheet.transport === "local"); // the sheet shows « Pour développeurs » or « Installation technique »
     const all = pairs(sheet);
     for (const lang of ["fr", "en"]) {
       const mentions = all.filter((p) => CONNECTOR[lang].test(p[lang]));

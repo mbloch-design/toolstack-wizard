@@ -6,8 +6,8 @@
   "host_tool": "slack",
   "category": "communication-team",
   "summary": {
-    "fr": "Le serveur officiel de Slack permet à ton assistant de chercher et lire messages, fils, fichiers et canvases, de créer des canaux et des canvases, et d'envoyer ou programmer des messages. Il est réservé aux applications publiées ou internes et à quelques assistants partenaires, sous le contrôle des administrateurs.",
-    "en": "Slack's official server lets your assistant search and read messages, threads, files and canvases, create channels and canvases, and send or schedule messages. It is limited to published or internal apps and a few partner assistants, under admin control."
+    "fr": "Le serveur officiel de Slack laisse ton assistant chercher et lire tes messages, fils, fichiers et canevas. Il crée aussi des canaux et des canevas, et envoie ou programme des messages. Il ne marche qu'avec certains assistants, partenaires de Slack. Ton administrateur garde la main.",
+    "en": "Slack's official server lets your assistant search and read your messages, threads, files and canvases. It also creates channels and canvases, and sends or schedules messages. It only works with some assistants, Slack's partners. Your admin keeps control."
   },
   "card": {
     "fr": "Le fil client ou le fichier perdu, retrouvé.",
@@ -138,8 +138,8 @@
     }
   ],
   "tools_note": {
-    "fr": "Slack décrit ses autres outils sans les nommer : chercher messages, fichiers, personnes et canaux ; lire canaux, fils et canvases ; créer canaux, canvases et listes ; envoyer et programmer des messages ; ajouter des réactions.",
-    "en": "Slack describes its other tools without naming them: search messages, files, people and channels; read channels, threads and canvases; create channels, canvases and lists; send and schedule messages; add reactions."
+    "fr": "Slack décrit ses autres outils sans les nommer. Ils cherchent messages, fichiers, personnes et canaux. Ils lisent canaux, fils et canevas. Ils créent canaux, canevas et listes. Ils envoient et programment des messages, et ajoutent des réactions.",
+    "en": "Slack describes its other tools without naming them. They search messages, files, people and channels. They read channels, threads and canvases. They create channels, canvases and lists. They send and schedule messages, and add reactions."
   },
   "install": [
     {
@@ -257,8 +257,8 @@
           "fr": "L'envoi sous approbation",
           "en": "Sending behind approval"
         },
-        "fr": "Dans les réglages du connecteur, laisse la lecture libre mais garde l'envoi de messages sur « Approbation requise ».",
-        "en": "In the connector's settings, leave reading free but keep sending messages on “Needs approval”.",
+        "fr": "Dans les réglages de ton assistant, laisse la lecture libre mais garde l'envoi de messages sous ton approbation.",
+        "en": "In your assistant's settings, let it read freely but keep sending messages behind your approval.",
         "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
         "community": false,
         "icon": "approve"

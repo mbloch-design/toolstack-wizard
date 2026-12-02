@@ -6,8 +6,8 @@
   "host_tool": "miro",
   "category": "design-tools",
   "summary": {
-    "fr": "Le serveur officiel de Miro permet à ton assistant de lire et résumer tes tableaux, d'y créer cadres, notes, schémas et commentaires, et de partager tableaux et espaces avec d'autres personnes. Il fonctionne sur tous les forfaits, gratuit compris.",
-    "en": "Miro's official server lets your assistant read and summarise your boards, create frames, notes, diagrams and comments on them, and share boards and spaces with other people. It works on every plan, free included."
+    "fr": "Le serveur officiel de Miro laisse ton assistant lire et résumer tes tableaux. Il y crée cadres, notes, schémas et commentaires. Il peut aussi les partager avec d'autres personnes. Il fonctionne sur tous les forfaits, gratuit compris.",
+    "en": "Miro's official server lets your assistant read and sum up your boards. It creates frames, notes, diagrams and comments in them. It can also share them with other people. It works on every plan, free included."
   },
   "card": {
     "fr": "Le compte rendu d'atelier, sans recopier.",
@@ -633,8 +633,8 @@
           "fr": "Le partage sous approbation",
           "en": "Sharing behind approval"
         },
-        "fr": "Dans les réglages du connecteur, garde le partage et les changements de rôle sous ton approbation : ce sont eux qui ouvrent tes tableaux à d'autres.",
-        "en": "In the connector's settings, keep sharing and role changes behind your approval: they are what open your boards to others.",
+        "fr": "Dans les réglages de ton assistant, garde le partage et les changements de rôle sous ton approbation. Ils ouvrent tes tableaux à d'autres.",
+        "en": "In your assistant's settings, keep sharing and role changes behind your approval. They open your boards to others.",
         "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
         "community": false,
         "icon": "approve"

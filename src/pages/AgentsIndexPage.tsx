@@ -151,7 +151,7 @@ const AgentsIndexPage = ({ view }: { view: AgentsView }) => {
     const needle = mcpQuery.trim().toLowerCase();
     const listed = needle ? sorted.filter((card) => `${toolName(card.host_tool)} ${card.name} ${card.publisher}`.toLowerCase().includes(needle)) : sorted;
     const sameTool = (card: McpCard) => SERVERS.some((other) => other.host_tool === card.host_tool && other.slug !== card.slug);
-    const RECOMMENDED = ["notion-mcp", "stripe-mcp", "slack-mcp", "canva-mcp", "hubspot-mcp", "google-analytics-mcp"];
+    const RECOMMENDED = ["notion-mcp", "stripe-mcp", "slack-mcp", "canva-mcp", "hubspot-mcp", "calendly-mcp"];
     const recommendedCards = RECOMMENDED.map((slug) => SERVERS.find((card) => card.slug === slug)).filter((card): card is McpCard => !!card)
       .map((card) => refinedMcpCard(card, lang, { mark: toolOf(card.host_tool) ? <Logo tool={toolOf(card.host_tool)!} size={40} fallback={<Plug />} /> : <Plug />, toolName: toolName(card.host_tool), sibling: sameTool(card) }));
     const SCENES: Record<string, SceneId> = { automation: "make-scenarios", creation: "canva-post", communication: "calendly-week", analytics: "ga-report", organization: "notion-week" };

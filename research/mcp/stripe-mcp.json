@@ -6,8 +6,8 @@
   "host_tool": "stripe",
   "category": "finance",
   "summary": {
-    "fr": "Le serveur officiel de Stripe donne à ton assistant l'accès à ton compte : lecture des données, création d'objets, et, avec Treasury, envoi ou conversion d'argent après une confirmation humaine dans le Dashboard. Le serveur est en bêta.",
-    "en": "Stripe's official server gives your assistant access to your account: reading data, creating objects and, with Treasury, sending or converting money after a human confirmation in the Dashboard. The server is in beta."
+    "fr": "Le serveur officiel de Stripe donne à ton assistant l'accès à ton compte. Il lit tes données et peut créer factures et liens de paiement. Il est encore en bêta, c'est-à-dire en test.",
+    "en": "Stripe's official server gives your assistant access to your account. It reads your data and can create invoices and payment links. It is still in beta, meaning in testing."
   },
   "card": {
     "fr": "Les impayés en une question. Teste d'abord.",
@@ -351,8 +351,8 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si tu factures déjà avec Stripe, ce serveur vaut l'essai pour repérer les impayés et préparer factures et liens de paiement depuis la conversation. Stripe n'annonce aucun abonnement en plus pour le serveur, mais celui-ci agit sur ton vrai compte et peut rembourser ou annuler une facture : commence dans un environnement de test et valide chaque action d'écriture.",
-      "en": "If you already bill through Stripe, this server is worth trying for spotting unpaid invoices and preparing invoices and payment links from a chat. Stripe mentions no extra subscription for the server, but the server acts on your live account and can refund or void an invoice: start in a test environment and approve every write action yourself.",
+      "fr": "Tu factures déjà avec Stripe ? Le serveur vaut l'essai : il repère les impayés et prépare factures et liens de paiement. Stripe n'annonce aucun abonnement en plus. Attention : il agit sur ton vrai compte et peut rembourser ou annuler une facture. Commence en mode test, et valide chaque écriture.",
+      "en": "Do you already bill with Stripe? The server is worth a try: it spots unpaid invoices and prepares invoices and payment links. Stripe announces no extra subscription. Careful: it acts on your real account and can refund or void an invoice. Start in test mode, and approve every write.",
       "source": "https://docs.stripe.com/mcp"
     },
     "intro": {

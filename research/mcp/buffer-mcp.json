@@ -6,8 +6,8 @@
   "host_tool": "buffer",
   "category": "creation",
   "summary": {
-    "fr": "Le serveur officiel de Buffer permet à ton assistant de lire ta file d'attente et tes statistiques, de rédiger et programmer des posts, et de les publier tout de suite si on le lui demande. Il peut aussi supprimer définitivement un post. Le serveur est inclus dans tous les forfaits, gratuit compris.",
-    "en": "Buffer's official server lets your assistant read your queue and analytics, draft and schedule posts, and publish them right away if asked. It can also permanently delete a post. The server is included on every plan, including the free one."
+    "fr": "Le serveur officiel de Buffer laisse ton assistant lire ta file d'attente et tes statistiques. Il rédige et programme tes posts, ou les publie tout de suite si tu le demandes. Il peut aussi supprimer un post pour de bon. Il est inclus dans tous les forfaits, gratuit compris.",
+    "en": "Buffer's official server lets your assistant read your queue and your stats. It writes and schedules your posts, or publishes them right away if you ask. It can also delete a post for good. It is included in every plan, free included."
   },
   "card": {
     "fr": "Le post rédigé et mis en file. Tu relis.",
@@ -64,8 +64,8 @@
         "en": "You can cut access anytime"
       },
       "icon": "cut",
-      "fr": "Pour couper l'accès : Réglages, puis API, dans Buffer.",
-      "en": "To revoke access: Settings, then API, in Buffer."
+      "fr": "Pour couper l'accès, retire-le dans les réglages de Buffer.",
+      "en": "To cut access, remove it in Buffer's settings."
     }
   ],
   "plan_words": {
@@ -437,8 +437,8 @@
         "fr": "La connexion couvre toutes tes organisations et tous tes canaux, y compris ceux d'un client que tu gères.",
         "en": "The connection covers all your organisations and channels, including those of a client you manage.",
         "workaround": {
-          "fr": "Nomme le réseau et l'organisation dans chaque demande, et coupe l'accès dans Réglages, puis API, quand tu n'en as plus besoin.",
-          "en": "Name the network and organisation in every request, and cut access in Settings, then API, when you no longer need it."
+          "fr": "Nomme le réseau et l'organisation dans chaque demande. Coupe l'accès dans les réglages de Buffer quand tu n'en as plus besoin.",
+          "en": "Name the network and the organisation in every request. Cut access in Buffer's settings when you no longer need it."
         },
         "source": "https://developers.buffer.com/guides/integrations/mcp.html",
         "community": false,
