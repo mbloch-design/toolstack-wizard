@@ -41,7 +41,7 @@ it("/agents uses the catalogue bar, « À la une » and the catalogue's shelf ro
 
 it("/mcp compares the official servers, one row each, each leading to its sheet (step 9)", () => {
   view("/fr/mcp", "mcp");
-  expect(screen.getByRole("heading", { level: 1, name: "Serveurs MCP officiels" })).toBeInTheDocument();
+  expect(screen.getByRole("heading", { level: 1, name: "Serveurs MCP" })).toBeInTheDocument();
   const rows = document.querySelectorAll('[data-table="compare"] tbody tr');
   expect(rows.length).toBe(SERVERS.length);
   for (const card of SERVERS) expect(document.querySelector(`[data-table="compare"] a[href="/fr/mcp/${card.slug}"]`)).not.toBeNull();
