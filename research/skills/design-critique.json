@@ -36,7 +36,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Customize > Skills avec « Upload a skill ».",
+        "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Personnaliser > Compétences (Customize > Skills) avec « Upload a skill ».",
         "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
       }
     },
@@ -243,7 +243,7 @@
     "en": "It reads your mock-up and answers: it changes no file."
   },
   "install_where": {
-    "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+    "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
     "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
   },
   "layout": "directory",

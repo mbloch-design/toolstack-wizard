@@ -11071,7 +11071,7 @@
           "client": "claude",
           "type": "steps",
           "value": {
-            "fr": "Connecte Canva dans Claude (Customize > Connectors), puis importe le ZIP du skill depuis Customize > Skills.",
+            "fr": "Connecte Canva dans Claude (Customize > Connectors), puis importe le ZIP du skill depuis Personnaliser > Compétences (Customize > Skills).",
             "en": "Connect Canva in Claude (Customize > Connectors), then import the skill's ZIP from Customize > Skills."
           }
         },
@@ -11278,7 +11278,7 @@
         "en": "It creates a design in your Canva account: reread dates, prices and contacts before printing."
       },
       "install_where": {
-        "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+        "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
         "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
       },
       "layout": "directory",
@@ -11399,7 +11399,7 @@
           "client": "claude",
           "type": "steps",
           "value": {
-            "fr": "Connecte Canva dans Claude (Customize > Connectors), puis importe le ZIP du skill depuis Customize > Skills.",
+            "fr": "Connecte Canva dans Claude (Customize > Connectors), puis importe le ZIP du skill depuis Personnaliser > Compétences (Customize > Skills).",
             "en": "Connect Canva in Claude (Customize > Connectors), then import the skill's ZIP from Customize > Skills."
           }
         },
@@ -11602,7 +11602,7 @@
         "en": "It creates new designs in your Canva account from yours: check each version."
       },
       "install_where": {
-        "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+        "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
         "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
       },
       "layout": "directory",
@@ -11849,7 +11849,7 @@
           "client": "claude",
           "type": "steps",
           "value": {
-            "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Customize > Skills avec « Upload a skill ».",
+            "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Personnaliser > Compétences (Customize > Skills) avec « Upload a skill ».",
             "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
           }
         },
@@ -12056,7 +12056,7 @@
         "en": "It reads your mock-up and answers: it changes no file."
       },
       "install_where": {
-        "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+        "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
         "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
       },
       "layout": "directory",
@@ -12166,7 +12166,7 @@
           "client": "claude",
           "type": "steps",
           "value": {
-            "fr": "Ouvre Customize > Skills et active ce skill avec son interrupteur : il y figure déjà.",
+            "fr": "Ouvre Personnaliser > Compétences (Customize > Skills) et active ce skill avec son interrupteur : il y figure déjà.",
             "en": "Open Customize > Skills and turn this skill on with its toggle: it is already listed."
           }
         },
@@ -12180,7 +12180,7 @@
         }
       ],
       "requires": {
-        "fr": "Dans Claude : le réglage « Create and edit files » activé (Settings > Capabilities). Free, Pro et Max : tu l'actives toi-même ; Team et Enterprise : ton administrateur.",
+        "fr": "Dans Claude : le réglage « Créer et modifier des fichiers (Create and edit files) » activé (Paramètres > Capacités ; Settings > Capabilities). Free, Pro et Max : tu l'actives toi-même ; Team et Enterprise : ton administrateur.",
         "en": "In Claude: the “Create and edit files” setting turned on (Settings > Capabilities). Free, Pro and Max: you turn it on yourself; Team and Enterprise: your administrator."
       },
       "verified_on": "2026-11-26",
@@ -12419,7 +12419,7 @@
         }
       },
       "install_where": {
-        "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : pour toi (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
+        "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : pour toi (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
         "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: for you (~/.claude/skills/) or for a single project (.claude/skills/)."
       },
       "layout": "directory",
@@ -12441,7 +12441,7 @@
         "claude_web": {
           "steps": [
             {
-              "fr": "Ouvre `Settings > Capabilities` et active `Create and edit files`.",
+              "fr": "Ouvre `Paramètres > Capacités` (`Settings > Capabilities`) et active `Créer et modifier des fichiers` (`Create and edit files`).",
               "en": "Open `Settings > Capabilities` and turn on `Create and edit files`.",
               "link": {
                 "url": "https://claude.ai/settings/capabilities",
@@ -12456,7 +12456,7 @@
               }
             },
             {
-              "fr": "Ouvre `Customize > Skills`.",
+              "fr": "Ouvre `Personnaliser > Compétences` (`Customize > Skills`).",
               "en": "Open `Customize > Skills`."
             },
             {
@@ -12547,8 +12547,8 @@
           "en": "It also edits an existing .docx, with tracked changes and comments."
         },
         {
-          "fr": "Utilise-le quand un client attend un fichier prêt à envoyer : proposition, devis, rapport.",
-          "en": "Use it when a client expects a file ready to send: a proposal, a quote, a report."
+          "fr": "Il lit aussi un fichier Word pour le résumer ou le reprendre.",
+          "en": "It also reads a Word file to sum it up or reuse it."
         }
       ],
       "linked_tool": "microsoft-365",
@@ -14098,7 +14098,7 @@
           "client": "claude",
           "type": "steps",
           "value": {
-            "fr": "Connecte Notion dans Claude (Customize > Connectors), puis importe le dossier du skill en ZIP depuis Customize > Skills.",
+            "fr": "Connecte Notion dans Claude (Customize > Connectors), puis importe le dossier du skill en ZIP depuis Personnaliser > Compétences (Customize > Skills).",
             "en": "Connect Notion in Claude (Customize > Connectors), then import the skill folder as a ZIP from Customize > Skills."
           }
         },
@@ -14305,7 +14305,7 @@
         "en": "It writes into your Notion: ask for a draft first and reread before sharing the page."
       },
       "install_where": {
-        "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+        "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
         "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
       },
       "layout": "directory",
@@ -14601,7 +14601,7 @@
         "en": "Merge these three PDFs in order and remove the blank page."
       },
       "meta_description": {
-        "fr": "Skill officiel d'Anthropic : l'assistant lit, fusionne, découpe et remplit des PDF, et lit un scan. S'ajoute dans Claude depuis Customize > Skills.",
+        "fr": "Skill officiel d'Anthropic : l'assistant lit, fusionne, découpe et remplit des PDF, et lit un scan. À ajouter dans Claude : Personnaliser > Compétences.",
         "en": "Official Anthropic skill: the assistant reads, merges, splits and fills PDFs, and reads a scan. Added in Claude from Customize > Skills."
       },
       "audience": "everyone",
@@ -14614,7 +14614,7 @@
           "client": "claude",
           "type": "steps",
           "value": {
-            "fr": "Ouvre Customize > Skills et active pdf s'il y figure ; sinon importe son ZIP avec « Upload a skill ».",
+            "fr": "Ouvre Personnaliser > Compétences (Customize > Skills) et active pdf s'il y figure ; sinon importe son ZIP avec « Upload a skill ».",
             "en": "Open Customize > Skills and turn pdf on if it is listed; otherwise import its ZIP with “Upload a skill”."
           }
         },
@@ -14630,7 +14630,7 @@
         }
       ],
       "requires": {
-        "fr": "Dans Claude : l'exécution de code activée (réglage « Create and edit files » sur un forfait individuel).",
+        "fr": "Dans Claude : l'exécution de code activée (réglage « Créer et modifier des fichiers (Create and edit files) » sur un forfait individuel).",
         "en": "In Claude: code execution turned on (the “Create and edit files” setting on an individual plan)."
       },
       "verified_on": "2026-11-26",
@@ -14829,7 +14829,7 @@
         "en": "It runs code to process your files: reread the resulting PDF before sending it."
       },
       "install_where": {
-        "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+        "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
         "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
       },
       "layout": "directory",
@@ -14951,7 +14951,7 @@
           "client": "claude",
           "type": "steps",
           "value": {
-            "fr": "Ouvre Customize > Skills et active ce skill avec son interrupteur : il y figure déjà.",
+            "fr": "Ouvre Personnaliser > Compétences (Customize > Skills) et active ce skill avec son interrupteur : il y figure déjà.",
             "en": "Open Customize > Skills and turn this skill on with its toggle: it is already listed."
           }
         },
@@ -14965,7 +14965,7 @@
         }
       ],
       "requires": {
-        "fr": "Dans Claude, sur un forfait individuel : le réglage « Create and edit files » activé (Settings > Capabilities).",
+        "fr": "Dans Claude, sur un forfait individuel : le réglage « Créer et modifier des fichiers (Create and edit files) » activé (Paramètres > Capacités ; Settings > Capabilities).",
         "en": "In Claude, on an individual plan: the “Create and edit files” setting turned on (Settings > Capabilities)."
       },
       "verified_on": "2026-11-26",
@@ -15210,7 +15210,7 @@
         }
       },
       "install_where": {
-        "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : pour toi (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
+        "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : pour toi (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
         "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: for you (~/.claude/skills/) or for a single project (.claude/skills/)."
       },
       "metrics": {
@@ -15288,7 +15288,7 @@
           "client": "claude",
           "type": "steps",
           "value": {
-            "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Customize > Skills avec « Upload a skill ».",
+            "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Personnaliser > Compétences (Customize > Skills) avec « Upload a skill ».",
             "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
           }
         },
@@ -15503,7 +15503,7 @@
         "en": "It reads public pages and changes nothing on the audited site."
       },
       "install_where": {
-        "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+        "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
         "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
       },
       "layout": "directory",
@@ -15740,7 +15740,7 @@
           "client": "claude",
           "type": "steps",
           "value": {
-            "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Customize > Skills avec « Upload a skill ».",
+            "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Personnaliser > Compétences (Customize > Skills) avec « Upload a skill ».",
             "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
           }
         },
@@ -15947,7 +15947,7 @@
         "en": "It writes from what you give it: check the facts before sending."
       },
       "install_where": {
-        "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+        "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
         "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
       },
       "layout": "directory",
@@ -16700,7 +16700,7 @@
           "client": "claude",
           "type": "steps",
           "value": {
-            "fr": "Ouvre Customize > Skills et cherche theme-factory parmi les skills d'exemple ; sinon importe son ZIP avec « Upload a skill ».",
+            "fr": "Ouvre Personnaliser > Compétences (Customize > Skills) et cherche theme-factory parmi les skills d'exemple ; sinon importe son ZIP avec « Upload a skill ».",
             "en": "Open Customize > Skills and look for theme-factory among the example skills; otherwise import its ZIP with “Upload a skill”."
           }
         },
@@ -16903,7 +16903,7 @@
         "en": "It only changes the look of what you hand over: check the result before sending."
       },
       "install_where": {
-        "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+        "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
         "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
       },
       "layout": "directory",
@@ -18386,7 +18386,7 @@
           "client": "claude",
           "type": "steps",
           "value": {
-            "fr": "Ouvre Customize > Skills et active ce skill avec son interrupteur : il y figure déjà.",
+            "fr": "Ouvre Personnaliser > Compétences (Customize > Skills) et active ce skill avec son interrupteur : il y figure déjà.",
             "en": "Open Customize > Skills and turn this skill on with its toggle: it is already listed."
           }
         },
@@ -18400,7 +18400,7 @@
         }
       ],
       "requires": {
-        "fr": "Dans Claude, sur un forfait individuel : le réglage « Create and edit files » activé (Settings > Capabilities).",
+        "fr": "Dans Claude, sur un forfait individuel : le réglage « Créer et modifier des fichiers (Create and edit files) » activé (Paramètres > Capacités ; Settings > Capabilities).",
         "en": "In Claude, on an individual plan: the “Create and edit files” setting turned on (Settings > Capabilities)."
       },
       "verified_on": "2026-11-26",
@@ -18636,7 +18636,7 @@
         }
       },
       "install_where": {
-        "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : pour toi (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
+        "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : pour toi (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
         "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: for you (~/.claude/skills/) or for a single project (.claude/skills/)."
       },
       "metrics": {

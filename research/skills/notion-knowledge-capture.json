@@ -36,7 +36,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Connecte Notion dans Claude (Customize > Connectors), puis importe le dossier du skill en ZIP depuis Customize > Skills.",
+        "fr": "Connecte Notion dans Claude (Customize > Connectors), puis importe le dossier du skill en ZIP depuis Personnaliser > Compétences (Customize > Skills).",
         "en": "Connect Notion in Claude (Customize > Connectors), then import the skill folder as a ZIP from Customize > Skills."
       }
     },
@@ -243,7 +243,7 @@
     "en": "It writes into your Notion: ask for a draft first and reread before sharing the page."
   },
   "install_where": {
-    "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+    "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
     "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
   },
   "layout": "directory",

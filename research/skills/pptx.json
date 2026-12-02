@@ -32,7 +32,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Ouvre Customize > Skills et active ce skill avec son interrupteur : il y figure déjà.",
+        "fr": "Ouvre Personnaliser > Compétences (Customize > Skills) et active ce skill avec son interrupteur : il y figure déjà.",
         "en": "Open Customize > Skills and turn this skill on with its toggle: it is already listed."
       }
     },
@@ -46,7 +46,7 @@
     }
   ],
   "requires": {
-    "fr": "Dans Claude, sur un forfait individuel : le réglage « Create and edit files » activé (Settings > Capabilities).",
+    "fr": "Dans Claude, sur un forfait individuel : le réglage « Créer et modifier des fichiers (Create and edit files) » activé (Paramètres > Capacités ; Settings > Capabilities).",
     "en": "In Claude, on an individual plan: the “Create and edit files” setting turned on (Settings > Capabilities)."
   },
   "verified_on": "2026-11-26",
@@ -291,7 +291,7 @@
     }
   },
   "install_where": {
-    "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : pour toi (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
+    "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : pour toi (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
     "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: for you (~/.claude/skills/) or for a single project (.claude/skills/)."
   },
   "metrics": {

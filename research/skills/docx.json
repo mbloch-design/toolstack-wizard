@@ -32,7 +32,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Ouvre Customize > Skills et active ce skill avec son interrupteur : il y figure déjà.",
+        "fr": "Ouvre Personnaliser > Compétences (Customize > Skills) et active ce skill avec son interrupteur : il y figure déjà.",
         "en": "Open Customize > Skills and turn this skill on with its toggle: it is already listed."
       }
     },
@@ -46,7 +46,7 @@
     }
   ],
   "requires": {
-    "fr": "Dans Claude : le réglage « Create and edit files » activé (Settings > Capabilities). Free, Pro et Max : tu l'actives toi-même ; Team et Enterprise : ton administrateur.",
+    "fr": "Dans Claude : le réglage « Créer et modifier des fichiers (Create and edit files) » activé (Paramètres > Capacités ; Settings > Capabilities). Free, Pro et Max : tu l'actives toi-même ; Team et Enterprise : ton administrateur.",
     "en": "In Claude: the “Create and edit files” setting turned on (Settings > Capabilities). Free, Pro and Max: you turn it on yourself; Team and Enterprise: your administrator."
   },
   "verified_on": "2026-11-26",
@@ -285,7 +285,7 @@
     }
   },
   "install_where": {
-    "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : pour toi (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
+    "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : pour toi (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
     "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: for you (~/.claude/skills/) or for a single project (.claude/skills/)."
   },
   "layout": "directory",
@@ -307,7 +307,7 @@
     "claude_web": {
       "steps": [
         {
-          "fr": "Ouvre `Settings > Capabilities` et active `Create and edit files`.",
+          "fr": "Ouvre `Paramètres > Capacités` (`Settings > Capabilities`) et active `Créer et modifier des fichiers` (`Create and edit files`).",
           "en": "Open `Settings > Capabilities` and turn on `Create and edit files`.",
           "link": {
             "url": "https://claude.ai/settings/capabilities",
@@ -322,7 +322,7 @@
           }
         },
         {
-          "fr": "Ouvre `Customize > Skills`.",
+          "fr": "Ouvre `Personnaliser > Compétences` (`Customize > Skills`).",
           "en": "Open `Customize > Skills`."
         },
         {
@@ -413,8 +413,8 @@
       "en": "It also edits an existing .docx, with tracked changes and comments."
     },
     {
-      "fr": "Utilise-le quand un client attend un fichier prêt à envoyer : proposition, devis, rapport.",
-      "en": "Use it when a client expects a file ready to send: a proposal, a quote, a report."
+      "fr": "Il lit aussi un fichier Word pour le résumer ou le reprendre.",
+      "en": "It also reads a Word file to sum it up or reuse it."
     }
   ],
   "linked_tool": "microsoft-365"

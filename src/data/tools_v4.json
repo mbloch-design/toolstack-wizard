@@ -141413,11 +141413,11 @@
     "slug": "microsoft-365",
     "name": "Microsoft 365",
     "category": "productivity-tracking",
-    "shortDescription": "Microsoft 365 aide à gérer signatures, contrats ou documents juridiques.",
+    "shortDescription": "Word, Excel, PowerPoint et Outlook dans un même abonnement.",
     "shortDescriptionEn": "Microsoft productivity suite: Word, Excel, PowerPoint, Outlook, Teams and more.",
-    "description": "Microsoft 365 devient utile quand contrats, validations et preuves doivent être suivis proprement. Pour une petite activité, le risque est de payer un outil contractuel alors qu’un flux simple suffit encore.",
-    "longDescription": "Microsoft 365 devient utile quand contrats, validations et preuves doivent être suivis proprement. Pour une petite activité, le risque est de payer un outil contractuel alors qu’un flux simple suffit encore.",
-    "longDescriptionEn": "Microsoft 365 becomes useful when contracts, approvals, and evidence need to be tracked cleanly. For a small business, the risk is paying for a contract tool while a simpler workflow is still enough.",
+    "description": "Microsoft 365 réunit Word, Excel, PowerPoint et Outlook dans un même abonnement.",
+    "longDescription": "Microsoft 365 réunit Word, Excel, PowerPoint et Outlook dans un même abonnement.",
+    "longDescriptionEn": "Microsoft 365 brings Word, Excel, PowerPoint and Outlook together in one subscription.",
     "pricing": {
       "free": "Aucune offre gratuite complète (Office en ligne limité)",
       "paid": "Personal à 6,99$/mois (69,99$/an) ; Family (jusqu'à 6 personnes) à 129,99$/an"

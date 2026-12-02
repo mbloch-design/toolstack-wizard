@@ -36,7 +36,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Connecte Canva dans Claude (Customize > Connectors), puis importe le ZIP du skill depuis Customize > Skills.",
+        "fr": "Connecte Canva dans Claude (Customize > Connectors), puis importe le ZIP du skill depuis Personnaliser > Compétences (Customize > Skills).",
         "en": "Connect Canva in Claude (Customize > Connectors), then import the skill's ZIP from Customize > Skills."
       }
     },
@@ -243,7 +243,7 @@
     "en": "It creates a design in your Canva account: reread dates, prices and contacts before printing."
   },
   "install_where": {
-    "fr": "Dans Claude : pour tout ton compte, depuis Customize > Skills. Dans Claude Code : avec la commande du dépôt.",
+    "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
     "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
   },
   "layout": "directory",

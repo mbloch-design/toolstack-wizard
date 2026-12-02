@@ -87,7 +87,6 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
   ];
   const verbs = (["read", "write", "delete"] as const).filter(has).map((kind) => ({ read: t("lire", "read"), write: t("modifier", "change"), delete: t("supprimer", "delete") })[kind]);
   const joined = verbs.length > 1 ? `${verbs.slice(0, -1).join(", ")} ${t("et", "and")} ${verbs[verbs.length - 1]}` : verbs[0];
-  const checked = useUpdated(sheet.verified_on, lang, "checked");
   const powers = !verbs.length ? t("Il n'agit pas sur tes données.", "It does not act on your data.")
     : has("write") || has("delete") ? t(`Il peut ${joined} tes données. Commence en lecture seule si possible.`, `It can ${joined} your data. Start read-only if you can.`)
     : t("Il peut lire tes données, sans rien y modifier.", "It can read your data without changing anything.");
@@ -214,7 +213,7 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
               { key: "safe", question: t("Est-ce sûr ?", "Is it safe?"), answer: accessWord ? <span className={styles.accessPill}><span className={styles.accessDot} data-level={sheet.access === "read" ? "read" : "write"} aria-hidden="true" />{accessWord}</span> : <span>{t("Accès non précisé", "Access not stated")}</span>,
                 support: <><p>{powers}</p><p><a className={linkClass()} href="#control">{t("Voir ce qu'il peut faire", "See what it can do")} <ArrowDown size={14} strokeWidth={1.5} aria-hidden="true" /></a></p></> },
               ...(planLine ? [{ key: "cost", question: t("Combien ça coûte ?", "What does it cost?"), answer: <span>{planLine}</span> }] : []),
-              { key: "reliable", question: t("Est-ce fiable ?", "Is it reliable?"), answer: <span className={styles.officialLine}><BadgeCheck size={16} strokeWidth={1.5} role="img" aria-label={t("Éditeur officiel", "Official publisher")} />{t(`Officiel, publié par ${sheet.publisher}`, `Official, published by ${sheet.publisher}`)}</span>, support: <p title={checked.exact}>{checked.text}</p> },
+              { key: "reliable", question: t("Est-ce fiable ?", "Is it reliable?"), answer: <span className={styles.officialLine}><BadgeCheck size={16} strokeWidth={1.5} role="img" aria-label={t("Éditeur officiel", "Official publisher")} />{t(`Officiel, publié par ${sheet.publisher}`, `Official, published by ${sheet.publisher}`)}</span> },
             ]}
             works={clients.length > 0 ? <ul className={styles.essMarks}>{everyday.map((client) => <li key={client} className={styles.essMark} title={clientLabel(client, lang)}><ClientMark client={client} size={20} /><span>{clientLabel(client, lang)}</span></li>)}{hasCode && <li className={styles.essMark}><Code2 size={20} strokeWidth={1.5} aria-hidden="true" /><span>{t("Outil de code", "Coding tool")}</span></li>}</ul> : undefined}
             details={(
@@ -288,6 +287,7 @@ export function Sources({ lang, groups, reportHref, title, level = 2, extra }: {
   );
 }
 
+const upper = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
 const lower = (text: string) => text.charAt(0).toLowerCase() + text.slice(1);
 
 /** « Copier pour ton assistant »: only what this sheet can serve, each entry checked on the client's documentation. */
@@ -622,7 +622,7 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, lin
                   <span>{t("Skill officiel", "Official skill")}</span>
                   {level && <><span className={styles.metaDot} aria-hidden="true">·</span><a href="#details" className={styles.safetyLink}><SafetyBadge lang={lang} level={level} /></a></>}
                   <span className={styles.metaDot} aria-hidden="true">·</span>
-                  <span>{t(`vérifié le ${shortDate(skill.checked_on ?? skill.verified_on, lang)}`, `checked on ${shortDate(skill.checked_on ?? skill.verified_on, lang)}`)}</span>
+                  <span>{t(`vérifié le ${shortDate(checkedOn(skill), lang)}`, `checked on ${shortDate(checkedOn(skill), lang)}`)}</span>
                 </p>
               </div>
             </Chapter>
@@ -638,7 +638,7 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, lin
                 <section className={styles.forCard} data-kind="no"><h3 className={styles.forTitle}><X size={16} strokeWidth={1.5} aria-hidden="true" />{t("Pas pour toi si", "Not for you if")}</h3><p className={styles.reading}>{raise(say(lang, advice.not_for))}</p></section>
               </div>
             </Chapter>
-            <Chapter id="resume" chapter="summary" width="wide" title={t("Ce que ça change pour toi", "What changes for you")} lead={t("En trois points, et une demande à essayer.", "In three points, and a request to try.")}>
+            <Chapter id="resume" chapter="summary" width="wide" title={t("Ce que ça change pour toi", "What changes for you")} lead={t("Ce qu'il fait pour toi, concrètement.", "What it does for you, concretely.")}>
               {skill.summary_points && <ul className={styles.summaryList}>{skill.summary_points.map((point, index) => <li key={point.fr} className={styles.summaryItem}><span className={styles.summaryIcon} aria-hidden="true">{[<FileText key="a" size={16} strokeWidth={1.5} />, <PenLine key="b" size={16} strokeWidth={1.5} />, <Lightbulb key="c" size={16} strokeWidth={1.5} />][index % 3]}</span><span className={styles.reading}>{raise(say(lang, point))}</span></li>)}</ul>}
               <Prompt text={say(lang, advice.situations[0].ask)} lang={lang} size="reading" quiet />
             </Chapter>
@@ -654,7 +654,7 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, lin
           <Chapters compact>
             {hasSource ? (
               <Chapter id="source" chapter="source" width="wide" title={t("Source", "Source")}>
-                <p className={styles.reading}>{t(`Le fichier du skill, tel que ${skill.publisher} le publie. Il est en anglais.`, `The skill file, as ${skill.publisher} publishes it.`)}</p>
+                <p className={styles.reading}>{t(`Le fichier du skill, tel ${/^[aeiouyhàâéèêîïôû]/i.test(skill.publisher) ? "qu'" : "que "}${skill.publisher} le publie. Il est en anglais.`, `The skill file, as ${skill.publisher} publishes it.`)}</p>
                 <SkillFiles skill={skill} lang={lang} />
                 {pack && <SkillPackCard pack={pack} lang={lang} />}
                 <SkillMdFold skill={skill} lang={lang} />
@@ -758,6 +758,8 @@ function SkillFiles({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
 
 /** Below this many installs the figure says nothing about trust: it is kept in the data, not shown. */
 const MIN_INSTALLS_SHOWN = 100;
+/** One date for « vérifié le » and « relevé le »: the latest of our verification and of the metrics reading. */
+const checkedOn = (skill: SkillSheet) => [skill.checked_on, skill.verified_on, skill.metrics?.read_on].filter((day): day is string => !!day).sort().at(-1)!;
 /** The services' own names, as a reader says them. */
 const AUDIT_NAME: Record<string, string> = { "Gen Agent Trust Hub": "Agent Trust Hub" };
 
@@ -838,7 +840,7 @@ function SkillEssentials({ skill, lang, linkedTool }: { skill: SkillSheet; lang:
     careful: ["Il va sur internet : vérifie avant de l'utiliser.", "It goes on the internet: check before you use it."],
   };
   const users = m.installs >= MIN_INSTALLS_SHOWN ? Math.round(m.installs / 1000) * 1000 : 0;
-  const date = shortDate(m.read_on, lang);
+  const date = shortDate(checkedOn(skill), lang);
   const yesNo = (on: boolean) => <span className={on ? styles.factWarn : undefined}>{on ? t("Oui", "Yes") : t("Non", "No")}</span>;
   const criteria = a ? [
     { id: "scripts", label: t("Lance des scripts", "Runs scripts"), on: a.scripts.length > 0, why: a.scripts.length ? t("Pour fabriquer le fichier, dans l'espace de Claude ou chez toi avec un outil de code.", "To build the file, in Claude's workspace or on your computer with a coding tool.") : t("Rien à lancer.", "Nothing to run.") },
@@ -848,7 +850,7 @@ function SkillEssentials({ skill, lang, linkedTool }: { skill: SkillSheet; lang:
   const note = skill.install_guide?.claude_web.steps.find((step) => step.note)?.note;
   const blocks: EssentialBlock[] = [
     ...(level ? [{ key: "safe", question: t("Est-ce sûr ?", "Is it safe?"), answer: <a href="#details" className={styles.safetyLink}><SafetyBadge lang={lang} level={level} /></a>, support: <p>{t(...SAFE_SENTENCE[level])}</p> }] : []),
-    ...(note ? [{ key: "cost", question: t("Combien ça coûte ?", "What does it cost?"), answer: <span>{t("Gratuit", "Free")}</span>, support: <p>{say(lang, note)}</p> }] : []),
+    ...(note ? [{ key: "cost", question: t("Combien ça coûte ?", "What does it cost?"), answer: <span>{t("Gratuit", "Free")}</span>, support: <p>{t("Inclus dans ton forfait Claude.", "Included in your Claude plan.")}</p> }] : []),
     { key: "reliable", question: t("Est-ce fiable ?", "Is it reliable?"), answer: <span className={styles.officialLine}><BadgeCheck size={16} strokeWidth={1.5} role="img" aria-label={t("Éditeur officiel", "Official publisher")} />{t(`Officiel, publié par ${skill.publisher}`, `Official, published by ${skill.publisher}`)}</span>,
       support: <><p title={updated.exact}>{updated.text}</p>{users > 0 && <p>{t(`Utilisé par ${users.toLocaleString("fr-FR").replace(/\s/g, "\u00a0")} personnes`, `Used by ${users.toLocaleString("en-GB")} people`)}</p>}</> },
   ];
@@ -886,7 +888,7 @@ function SkillEssentials({ skill, lang, linkedTool }: { skill: SkillSheet; lang:
                 return (
                   <li key={audit.name} className={styles.auditItem} data-result={pass ? "pass" : "alert"}>
                     <span className={styles.auditLine}><OutboundLink href={audit.url} where="skills.sh">{name}</OutboundLink>{what && <span className={styles.techWhy}>({t(...what)})</span>}</span>
-                    <span className={styles.techWhy}>{pass ? t("Rien à signaler.", "Nothing to report.") : (rest || t("Alerte : à lire sur la page du service.", "Alert: read the service's page."))}.</span>
+                    <span className={styles.techWhy}>{pass ? t("Rien à signaler.", "Nothing to report.") : `${upper(rest) || t("Alerte : à lire sur la page du service", "Alert: read the service's page")}.`}</span>
                   </li>
                 );
               })}
