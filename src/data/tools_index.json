@@ -27915,11 +27915,11 @@
     "shortDescriptionEn": "Microsoft productivity suite: Word, Excel, PowerPoint, Outlook, Teams and more.",
     "pricing": {
       "free": "Aucune offre gratuite complète (Office en ligne limité)",
-      "paid": "Personal à 6,99$/mois (69,99$/an) ; Family (jusqu'à 6 personnes) à 129,99$/an"
+      "paid": "Personnel à 10 €/mois (7 € le premier mois) ou 99 €/an ; Famille à 13 €/mois ou 129 €/an. Source : Microsoft France, relevé le 02/12/2026"
     },
     "pricingEn": {
       "free": "No full free tier (limited online Office)",
-      "paid": "Personal at $6.99/month ($69.99/year); Family (up to 6 people) at $129.99/year"
+      "paid": "Personal at €10/month (€7 the first month) or €99/year; Family at €13/month or €129/year. Source: Microsoft France, read on 02/12/2026"
     },
     "defaultMonthlyPrice": 10,
     "compareMonthlyPrice": 10,
