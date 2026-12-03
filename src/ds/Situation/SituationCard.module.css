@@ -89,6 +89,11 @@
   .situation > :not(svg, .situationIcon) {
     grid-column: 2;
   }
+
+  /* A pastel round instead of a drawing: the column is the round's width, not the drawing's 160. */
+  .situation:has(> .situationIcon) {
+    grid-template-columns: var(--tt-space-10) minmax(0, 1fr);
+  }
 }
 
 /* On the directory-style sheets the situation's title is an H3 of its section: 17 medium, never above the section's own 21. */
