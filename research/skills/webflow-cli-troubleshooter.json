@@ -55,5 +55,228 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [
+      "@webflow/cli",
+      "styled-components"
+    ],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 90,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-05-09",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-cli-troubleshooter/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/webflow-cli-troubleshooter/SKILL.md",
+    "license": "MIT",
+    "lines": 367
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/webflow-cli:troubleshooter"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 1085,
+    "first_seen": "2026-03-11",
+    "audits": []
+  },
+  "display_name": {
+    "fr": "Réparer les pannes du CLI Webflow",
+    "en": "Fix Webflow CLI problems"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "webflow",
+  "layout": "directory",
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+    "en": "It runs Webflow CLI commands on your machine."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Installation cassée, connexion refusée, build qui plante : ce skill suit une méthode de diagnostic. Il lance les commandes qui parlent.",
+      "en": "Broken install, refused login, failing build: this skill follows a diagnostic method. It runs the commands that reveal the cause.",
+      "source": "https://developers.webflow.com/mcp/reference/skills"
+    },
+    "what": {
+      "fr": "Tu décris l'erreur. L'assistant la classe, lance les commandes de diagnostic du CLI, puis propose la correction.",
+      "en": "You describe the error. The assistant sorts it, runs the CLI diagnostic commands, then proposes the fix."
+    },
+    "verify": {
+      "fr": "Colle une erreur du CLI. Il doit demander le message exact avant de proposer une réparation.",
+      "en": "Paste a CLI error. It should ask for the exact message before proposing a repair."
+    },
+    "for": {
+      "fr": "Tu développes avec le CLI Webflow et une commande échoue sans que tu saches pourquoi.",
+      "en": "You build with the Webflow CLI and a command fails without you knowing why."
+    },
+    "not_for": {
+      "fr": "Tu as une erreur au déploiement d'un composant : le skill dédié au déploiement est plus précis.",
+      "en": "You have a component deployment error: the dedicated deployment skill is more precise."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/webflow-cli-troubleshooter",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/webflow-cli-troubleshooter"
+    },
+    "contains": [
+      {
+        "fr": "Vérifier que le CLI est installé et à jour.",
+        "en": "Checking that the CLI is installed and up to date."
+      },
+      {
+        "fr": "Relancer la commande en mode détaillé.",
+        "en": "Rerunning the command in verbose mode."
+      },
+      {
+        "fr": "Repérer ton gestionnaire de paquets d'après les fichiers de verrouillage.",
+        "en": "Detecting your package manager from the lock files."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il passe par le terminal et n'utilise pas Webflow MCP.",
+        "en": "It goes through the terminal and does not use Webflow MCP."
+      },
+      {
+        "fr": "Il lui faut le message d'erreur exact.",
+        "en": "It needs the exact error message."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Une connexion qui échoue",
+          "en": "A login that fails"
+        },
+        "ask": {
+          "fr": "Le CLI refuse ma connexion, aide-moi à trouver pourquoi.",
+          "en": "The CLI refuses my login, help me find out why."
+        },
+        "gain": {
+          "fr": "Une cause identifiée, pas une supposition.",
+          "en": "A cause identified, not a guess."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "search"
+      },
+      {
+        "title": {
+          "fr": "Un build qui plante",
+          "en": "A build that fails"
+        },
+        "ask": {
+          "fr": "Mon build du composant s'arrête avec une erreur de bundle.",
+          "en": "My component build stops with a bundle error."
+        },
+        "gain": {
+          "fr": "Un build qui repart.",
+          "en": "A build that runs again."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "data"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Garde le message complet",
+          "en": "Keep the full message"
+        },
+        "fr": "Un message d'erreur entier vaut mieux qu'un résumé : colle-le tel quel.",
+        "en": "A whole error message beats a summary: paste it as it is.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/webflow-cli-troubleshooter",
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Le CLI est introuvable ?",
+          "en": "The CLI cannot be found?"
+        },
+        "fr": "L'installation globale n'est pas toujours dans ton chemin d'accès.",
+        "en": "The global install is not always on your path.",
+        "workaround": {
+          "fr": "Demande-lui de vérifier la version, puis de réinstaller le paquet.",
+          "en": "Ask it to check the version, then reinstall the package."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/webflow-cli-troubleshooter",
+        "icon": "blocked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow : skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      },
+      {
+        "label": "Webflow : dépôt du skill",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/webflow-cli-troubleshooter"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il t'aide à remettre le CLI en état de marche.",
+      "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It helps you get the CLI working again."
+    },
+    "tagline": {
+      "fr": "Un CLI qui repart.",
+      "en": "A CLI that works again."
+    },
+    "without": {
+      "fr": "tu cherches l'erreur au hasard.",
+      "en": "you hunt for the error at random."
+    },
+    "with": {
+      "fr": "l'assistant suit une méthode de diagnostic.",
+      "en": "the assistant follows a diagnostic method."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Il faut le CLI Webflow et un outil de code",
+        "en": "Needs the Webflow CLI and a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il vérifie l'installation et la connexion du CLI.",
+      "en": "It checks the CLI install and login."
+    },
+    {
+      "fr": "Il relance la commande en mode détaillé.",
+      "en": "It reruns the command in verbose mode."
+    },
+    {
+      "fr": "Il propose la correction avant de la lancer.",
+      "en": "It proposes the fix before running it."
+    }
   ]
 }

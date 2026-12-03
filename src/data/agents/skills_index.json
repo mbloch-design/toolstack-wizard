@@ -63,10 +63,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false,
-    "listed": false,
+    "display_name": {
+      "fr": "Créer ou modifier plusieurs éléments du CMS d'un coup",
+      "en": "Create or update many CMS items at once"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il écrit dans ton CMS Webflow : il montre l'aperçu et garde de quoi annuler.",
+      "en": "It writes to your Webflow CMS: it shows a preview and keeps what is needed to undo."
+    },
+    "everyone": true,
+    "listed": true,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu gères un site Webflow avec beaucoup de contenus et veux les mettre à jour sans tout ressaisir.",
+      "en": "You run a Webflow site with lots of content and want to update it without retyping everything."
+    },
+    "tagline": {
+      "fr": "Des dizaines d'éléments CMS, sous contrôle.",
+      "en": "Dozens of CMS items, under control."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "canva-create-flyer",
@@ -2379,10 +2404,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Réparer les pannes du CLI Webflow",
+      "en": "Fix Webflow CLI problems"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu développes avec le CLI Webflow et une commande échoue sans que tu saches pourquoi.",
+      "en": "You build with the Webflow CLI and a command fails without you knowing why."
+    },
+    "tagline": {
+      "fr": "Un CLI qui repart.",
+      "en": "A CLI that works again."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-cloud-commands",
@@ -2401,10 +2450,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Créer et déployer une app Webflow Cloud",
+      "en": "Create and deploy a Webflow Cloud app"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "careful",
+    "for": {
+      "fr": "Tu déploies des apps sur Webflow Cloud et veux garder la main sans retenir chaque commande.",
+      "en": "You deploy apps on Webflow Cloud and want control without memorizing each command."
+    },
+    "tagline": {
+      "fr": "Webflow Cloud, depuis le terminal.",
+      "en": "Webflow Cloud, from the terminal."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-cms-best-practices",
@@ -2470,10 +2543,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false,
-    "listed": false,
+    "display_name": {
+      "fr": "Créer une collection CMS avec ses champs",
+      "en": "Create a CMS collection with its fields"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée une collection dans ton site Webflow, après ton accord explicite.",
+      "en": "It creates a collection in your Webflow site, after your explicit approval."
+    },
+    "everyone": true,
+    "listed": true,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu lances un blog, un portfolio ou un catalogue sur Webflow et veux la bonne structure dès le départ.",
+      "en": "You launch a blog, portfolio or catalog on Webflow and want the right structure from the start."
+    },
+    "tagline": {
+      "fr": "La bonne structure, avant de créer.",
+      "en": "The right structure, before creating."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-code-component-deployment-guide",
@@ -2492,10 +2590,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Déployer des composants de code, pas à pas",
+      "en": "Deploy code components, step by step"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu as des composants de code prêts et veux les envoyer dans Webflow sans erreur.",
+      "en": "You have code components ready and want to send them to Webflow without errors."
+    },
+    "tagline": {
+      "fr": "De la connexion à la mise en ligne.",
+      "en": "From login to going live."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-code-component-dev-environment",
@@ -2514,10 +2636,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Préparer ton projet de composants de code",
+      "en": "Set up your code components project"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu démarres avec les composants de code Webflow et veux un projet propre.",
+      "en": "You are starting with Webflow code components and want a clean project."
+    },
+    "tagline": {
+      "fr": "Un projet prêt à coder.",
+      "en": "A project ready to code."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-code-components",
@@ -2536,10 +2682,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Gérer tes composants de code avec le CLI",
+      "en": "Manage your code components with the CLI"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu maintiens une bibliothèque de composants et veux piloter le CLI avec ton assistant.",
+      "en": "You maintain a component library and want to drive the CLI with your assistant."
+    },
+    "tagline": {
+      "fr": "Partager ou déployer, avec garde-fou.",
+      "en": "Share or deploy, with a safeguard."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-component-scaffold",
@@ -2558,10 +2728,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Générer un composant de code Webflow",
+      "en": "Generate a Webflow code component"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu crées un composant pour Webflow et veux la structure correcte du premier coup.",
+      "en": "You create a component for Webflow and want the right structure on the first try."
+    },
+    "tagline": {
+      "fr": "Un composant, prêt pour Webflow.",
+      "en": "A component, ready for Webflow."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-convert-component",
@@ -2580,10 +2774,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Convertir un composant React pour Webflow",
+      "en": "Convert a React component for Webflow"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu as déjà des composants React et veux les rendre utilisables dans Webflow.",
+      "en": "You already have React components and want to make them usable in Webflow."
+    },
+    "tagline": {
+      "fr": "Du React existant, pour Webflow.",
+      "en": "Existing React, for Webflow."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-custom-code-management",
@@ -2602,10 +2820,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false,
-    "listed": false,
+    "display_name": {
+      "fr": "Gérer le code personnalisé de ton site Webflow",
+      "en": "Manage the custom code of your Webflow site"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il modifie le code de ton site ou d'une page : retirer tout demande d'écrire « delete all ».",
+      "en": "It edits your site's or a page's code: removing everything needs you to type “delete all”."
+    },
+    "everyone": true,
+    "listed": true,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu ajoutes des scripts de mesure ou de chat à ton site Webflow et veux un contrôle clair.",
+      "en": "You add measurement or chat scripts to your Webflow site and want clear control."
+    },
+    "tagline": {
+      "fr": "Les scripts de ton site, sous contrôle.",
+      "en": "Your site's scripts, under control."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-designer-extensions",
@@ -2624,10 +2867,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Créer une extension pour le Designer Webflow",
+      "en": "Build an extension for the Webflow Designer"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu crées une extension qui s'ajoute au Designer et veux un cadre de départ.",
+      "en": "You build an extension that adds to the Designer and want a starting frame."
+    },
+    "tagline": {
+      "fr": "Une extension, du modèle à l'essai.",
+      "en": "An extension, from template to trial."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-devlink-commands",
@@ -2646,10 +2913,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Exporter des composants Webflow vers React",
+      "en": "Export Webflow components to React"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu relies un site Webflow à une app React ou Next.js et veux réutiliser les composants.",
+      "en": "You connect a Webflow site to a React or Next.js app and want to reuse the components."
+    },
+    "tagline": {
+      "fr": "Du Designer vers ton code.",
+      "en": "From the Designer to your code."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-flowkit-naming",
@@ -2668,10 +2959,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false,
-    "listed": false,
+    "display_name": {
+      "fr": "Nommer tes classes CSS selon Flowkit",
+      "en": "Name your CSS classes the Flowkit way"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il renomme des classes dans ton site Webflow, après ta confirmation.",
+      "en": "It renames classes in your Webflow site, after your confirmation."
+    },
+    "everyone": true,
+    "listed": true,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu construis ou reprends un site Webflow et veux des noms de classes cohérents.",
+      "en": "You build or take over a Webflow site and want consistent class names."
+    },
+    "tagline": {
+      "fr": "Des classes bien nommées, partout.",
+      "en": "Well-named classes, everywhere."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-link-checker",
@@ -2784,10 +3100,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false,
-    "listed": false,
+    "display_name": {
+      "fr": "Lire le journal d'activité de ton site Webflow",
+      "en": "Read the activity log of your Webflow site"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il lit le journal d'activité sans rien modifier.",
+      "en": "It reads the activity log without changing anything."
+    },
+    "everyone": true,
+    "listed": true,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu travailles à plusieurs sur un site et veux savoir qui a touché à quoi.",
+      "en": "You work with others on a site and want to know who touched what."
+    },
+    "tagline": {
+      "fr": "L'historique de ton site, en clair.",
+      "en": "Your site's history, made clear."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-troubleshoot-code-component-deployment",
@@ -2806,10 +3147,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Comprendre un échec de déploiement de composants",
+      "en": "Understand a component deployment failure"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Ton déploiement de composants échoue et tu veux comprendre pourquoi.",
+      "en": "Your component deployment fails and you want to understand why."
+    },
+    "tagline": {
+      "fr": "Une erreur, une cause, une correction.",
+      "en": "An error, a cause, a fix."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-validate-code-components",
@@ -2828,10 +3193,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Contrôler tes composants avant le déploiement",
+      "en": "Check your components before deployment"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu t'apprêtes à partager des composants de code et veux éviter un échec au déploiement.",
+      "en": "You are about to share code components and want to avoid a deployment failure."
+    },
+    "tagline": {
+      "fr": "Un contrôle avant d'envoyer.",
+      "en": "A check before uploading."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "xlsx",

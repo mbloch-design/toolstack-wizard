@@ -55,5 +55,227 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [
+      "@webflow/webflow-cli"
+    ],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 90,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-05-09",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-devlink-commands/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/devlink-command/SKILL.md",
+    "license": "MIT",
+    "lines": 886
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/webflow-cli:devlink"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 1075,
+    "first_seen": "2026-03-11",
+    "audits": []
+  },
+  "display_name": {
+    "fr": "Exporter des composants Webflow vers React",
+    "en": "Export Webflow components to React"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "webflow",
+  "layout": "directory",
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+    "en": "It runs Webflow CLI commands on your machine."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "DevLink fait passer les composants du Designer dans ton code React. Ce skill lance la synchronisation et t'explique ce qu'elle écrit.",
+      "en": "DevLink brings Designer components into your React code. This skill runs the sync and explains what it writes.",
+      "source": "https://developers.webflow.com/mcp/reference/skills"
+    },
+    "what": {
+      "fr": "L'assistant configure DevLink dans ton projet React ou Next.js. Il lance la synchronisation pour récupérer les composants du Designer.",
+      "en": "The assistant configures DevLink in your React or Next.js project. It runs the sync to pull the Designer components."
+    },
+    "verify": {
+      "fr": "Demande de synchroniser DevLink. Il doit d'abord vérifier la configuration du projet.",
+      "en": "Ask to sync DevLink. It should first check the project configuration."
+    },
+    "for": {
+      "fr": "Tu relies un site Webflow à une app React ou Next.js et veux réutiliser les composants.",
+      "en": "You connect a Webflow site to a React or Next.js app and want to reuse the components."
+    },
+    "not_for": {
+      "fr": "Tu veux faire l'inverse, envoyer du code dans Webflow : vois les skills de composants de code.",
+      "en": "You want the opposite, sending code to Webflow: see the code component skills."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/devlink-command",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/devlink-command"
+    },
+    "contains": [
+      {
+        "fr": "Configurer DevLink dans le projet.",
+        "en": "Configuring DevLink in the project."
+      },
+      {
+        "fr": "Lancer la synchronisation des composants.",
+        "en": "Running the component sync."
+      },
+      {
+        "fr": "Expliquer les fichiers générés.",
+        "en": "Explaining the generated files."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "La synchronisation écrase les fichiers générés précédents.",
+        "en": "The sync overwrites the previously generated files."
+      },
+      {
+        "fr": "Il demande de l'authentification avant d'agir.",
+        "en": "It asks for authentication before acting."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Une première synchronisation",
+          "en": "A first sync"
+        },
+        "ask": {
+          "fr": "Configure DevLink dans mon projet Next.js et synchronise.",
+          "en": "Configure DevLink in my Next.js project and sync."
+        },
+        "gain": {
+          "fr": "Des composants dans ton code.",
+          "en": "Components in your code."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "data"
+      },
+      {
+        "title": {
+          "fr": "Mettre à jour après un changement",
+          "en": "Updating after a change"
+        },
+        "ask": {
+          "fr": "Resynchronise les composants après ma modification dans le Designer.",
+          "en": "Resync the components after my change in the Designer."
+        },
+        "gain": {
+          "fr": "Un code qui suit le design.",
+          "en": "Code that follows the design."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "task"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Ne modifie pas les fichiers générés",
+          "en": "Do not edit generated files"
+        },
+        "fr": "Une synchronisation les réécrit : place tes changements ailleurs.",
+        "en": "A sync rewrites them: put your changes elsewhere.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/devlink-command",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Mes retouches ont disparu ?",
+          "en": "My edits are gone?"
+        },
+        "fr": "La synchronisation réécrit les fichiers générés par DevLink.",
+        "en": "The sync rewrites the files generated by DevLink.",
+        "workaround": {
+          "fr": "Garde ton code dans des fichiers à toi, hors du dossier généré.",
+          "en": "Keep your code in your own files, outside the generated folder."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/devlink-command",
+        "icon": "blocked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow : skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      },
+      {
+        "label": "Webflow : dépôt du skill",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/devlink-command"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il relie ton site Webflow à ton code React.",
+      "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It links your Webflow site to your React code."
+    },
+    "tagline": {
+      "fr": "Du Designer vers ton code.",
+      "en": "From the Designer to your code."
+    },
+    "without": {
+      "fr": "tu recopies les composants.",
+      "en": "you copy the components over."
+    },
+    "with": {
+      "fr": "l'assistant les synchronise.",
+      "en": "the assistant syncs them."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Il faut le CLI Webflow et un outil de code",
+        "en": "Needs the Webflow CLI and a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il configure DevLink dans ton projet.",
+      "en": "It configures DevLink in your project."
+    },
+    {
+      "fr": "Il synchronise les composants du Designer.",
+      "en": "It syncs the Designer components."
+    },
+    {
+      "fr": "Il explique les fichiers générés.",
+      "en": "It explains the generated files."
+    }
   ]
 }

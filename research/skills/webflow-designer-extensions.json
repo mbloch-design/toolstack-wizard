@@ -55,5 +55,232 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [
+      "@webflow/cli",
+      "Dependencies",
+      "complete",
+      "installed",
+      "packages)",
+      "✓"
+    ],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 90,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-05-09",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-designer-extensions/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/designer-extension-command/SKILL.md",
+    "license": "MIT",
+    "lines": 682
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/webflow-cli:designer-extension"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 1095,
+    "first_seen": "2026-03-11",
+    "audits": []
+  },
+  "display_name": {
+    "fr": "Créer une extension pour le Designer Webflow",
+    "en": "Build an extension for the Webflow Designer"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "webflow",
+  "layout": "directory",
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+    "en": "It runs Webflow CLI commands on your machine."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Une extension du Designer se construit, se sert en local, puis se charge dans ton site. Ce skill enchaîne ces commandes.",
+      "en": "A Designer extension is built, served locally, then loaded into your site. This skill chains those commands.",
+      "source": "https://developers.webflow.com/mcp/reference/skills"
+    },
+    "what": {
+      "fr": "L'assistant liste les modèles et initialise l'extension. Il la compile et la sert en local pour que tu l'essaies.",
+      "en": "The assistant lists the templates and initializes the extension. It builds and serves it locally so you can try it."
+    },
+    "verify": {
+      "fr": "Demande les modèles disponibles. Il doit les lister avant d'initialiser un projet.",
+      "en": "Ask for the available templates. It should list them before initializing a project."
+    },
+    "for": {
+      "fr": "Tu crées une extension qui s'ajoute au Designer et veux un cadre de départ.",
+      "en": "You build an extension that adds to the Designer and want a starting frame."
+    },
+    "not_for": {
+      "fr": "Tu crées un composant de code : les skills de composants sont faits pour cela.",
+      "en": "You build a code component: the component skills are made for that."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/designer-extension-command",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/designer-extension-command"
+    },
+    "contains": [
+      {
+        "fr": "Lister les modèles : par défaut, React et TypeScript.",
+        "en": "Listing the templates: default, React and TypeScript."
+      },
+      {
+        "fr": "Initialiser le projet d'extension.",
+        "en": "Initializing the extension project."
+      },
+      {
+        "fr": "Compiler l'extension et la servir en local.",
+        "en": "Building the extension and serving it locally."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il passe par le terminal et n'utilise pas Webflow MCP.",
+        "en": "It goes through the terminal and does not use Webflow MCP."
+      },
+      {
+        "fr": "Le serveur local ne tourne que le temps de ta session.",
+        "en": "The local server only runs for the length of your session."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Une première extension",
+          "en": "A first extension"
+        },
+        "ask": {
+          "fr": "Crée une extension de Designer avec le modèle React.",
+          "en": "Create a Designer extension with the React template."
+        },
+        "gain": {
+          "fr": "Une extension qui démarre.",
+          "en": "An extension that starts."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "form"
+      },
+      {
+        "title": {
+          "fr": "Essayer en local",
+          "en": "Trying it locally"
+        },
+        "ask": {
+          "fr": "Compile l'extension et sers-la en local.",
+          "en": "Build the extension and serve it locally."
+        },
+        "gain": {
+          "fr": "Un essai avant publication.",
+          "en": "A trial before release."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "web"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Choisis le modèle au départ",
+          "en": "Pick the template first"
+        },
+        "fr": "Le modèle fixe le langage du projet : décide avant d'initialiser.",
+        "en": "The template sets the project language: decide before initializing.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/designer-extension-command",
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "L'extension n'apparaît pas ?",
+          "en": "The extension does not show up?"
+        },
+        "fr": "Le serveur local doit tourner et l'adresse doit être chargée dans le Designer.",
+        "en": "The local server must be running and its address loaded in the Designer.",
+        "workaround": {
+          "fr": "Relance le serveur, puis recharge l'extension dans le Designer.",
+          "en": "Restart the server, then reload the extension in the Designer."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/designer-extension-command",
+        "icon": "session"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow : skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      },
+      {
+        "label": "Webflow : dépôt du skill",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/designer-extension-command"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il t'accompagne pour construire une extension du Designer.",
+      "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It guides you through building a Designer extension."
+    },
+    "tagline": {
+      "fr": "Une extension, du modèle à l'essai.",
+      "en": "An extension, from template to trial."
+    },
+    "without": {
+      "fr": "tu assembles le projet seul.",
+      "en": "you assemble the project alone."
+    },
+    "with": {
+      "fr": "l'assistant te donne un cadre prêt.",
+      "en": "the assistant gives you a ready frame."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Il faut le CLI Webflow et un outil de code",
+        "en": "Needs the Webflow CLI and a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il liste les modèles d'extension.",
+      "en": "It lists the extension templates."
+    },
+    {
+      "fr": "Il initialise le projet.",
+      "en": "It initializes the project."
+    },
+    {
+      "fr": "Il compile et sert l'extension en local.",
+      "en": "It builds and serves the extension locally."
+    }
   ]
 }

@@ -55,5 +55,234 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [
+      "@types/react",
+      "@types/react-dom",
+      "@webflow/data-types",
+      "@webflow/react",
+      "@webflow/webflow-cli",
+      "react",
+      "react-dom",
+      "typescript"
+    ],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 90,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-05-09",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-code-component-dev-environment/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/local-dev-setup/SKILL.md",
+    "license": "MIT",
+    "lines": 172
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/webflow-code-component:local-dev-setup"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 1067,
+    "first_seen": "2026-03-11",
+    "audits": []
+  },
+  "display_name": {
+    "fr": "Préparer ton projet de composants de code",
+    "en": "Set up your code components project"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "webflow",
+  "layout": "directory",
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+    "en": "It runs Webflow CLI commands on your machine."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Un projet de composants de code demande les bons paquets et la bonne config. Ce skill pose les bases avant que tu écrives une ligne.",
+      "en": "A code components project needs the right packages and config. This skill lays the groundwork before you write a line.",
+      "source": "https://developers.webflow.com/mcp/reference/skills"
+    },
+    "what": {
+      "fr": "L'assistant initialise un projet React et TypeScript avec le CLI Webflow. Il installe les dépendances, puis vérifie la configuration.",
+      "en": "The assistant initializes a React and TypeScript project with the Webflow CLI. It installs the dependencies, then checks the configuration."
+    },
+    "verify": {
+      "fr": "Demande de créer un projet. Il doit vérifier ton gestionnaire de paquets avant d'installer.",
+      "en": "Ask to create a project. It should check your package manager before installing."
+    },
+    "for": {
+      "fr": "Tu démarres avec les composants de code Webflow et veux un projet propre.",
+      "en": "You are starting with Webflow code components and want a clean project."
+    },
+    "not_for": {
+      "fr": "Ton projet existe déjà : passe aux skills de création ou de déploiement.",
+      "en": "Your project already exists: move to the creation or deployment skills."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/local-dev-setup",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/local-dev-setup"
+    },
+    "contains": [
+      {
+        "fr": "Initialiser un projet de composants de code.",
+        "en": "Initializing a code components project."
+      },
+      {
+        "fr": "Installer React, TypeScript et les paquets Webflow.",
+        "en": "Installing React, TypeScript and the Webflow packages."
+      },
+      {
+        "fr": "Contrôler les fichiers de configuration.",
+        "en": "Checking the configuration files."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il part d'un dossier vide ou d'un projet React existant.",
+        "en": "It starts from an empty folder or an existing React project."
+      },
+      {
+        "fr": "Il installe des paquets : relis la liste.",
+        "en": "It installs packages: read the list."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Un nouveau projet",
+          "en": "A new project"
+        },
+        "ask": {
+          "fr": "Crée-moi un projet de composants de code Webflow.",
+          "en": "Create a Webflow code components project for me."
+        },
+        "gain": {
+          "fr": "Un projet prêt pour ton code.",
+          "en": "A project ready for your code."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "form"
+      },
+      {
+        "title": {
+          "fr": "Ajouter à un projet React",
+          "en": "Adding to a React project"
+        },
+        "ask": {
+          "fr": "Ajoute les composants Webflow à mon projet React actuel.",
+          "en": "Add Webflow components to my current React project."
+        },
+        "gain": {
+          "fr": "Un projet existant relié.",
+          "en": "An existing project connected."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "data"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Précise ton gestionnaire de paquets",
+          "en": "Name your package manager"
+        },
+        "fr": "Dis npm, pnpm ou yarn dès le départ pour éviter un mélange.",
+        "en": "Say npm, pnpm or yarn up front to avoid a mix.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/local-dev-setup",
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Les dépendances ne s'installent pas ?",
+          "en": "Dependencies do not install?"
+        },
+        "fr": "Une version de Node trop ancienne bloque souvent l'installation.",
+        "en": "A Node version that is too old often blocks the install.",
+        "workaround": {
+          "fr": "Mets Node à jour, puis relance l'installation.",
+          "en": "Update Node, then run the install again."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/local-dev-setup",
+        "icon": "limit"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow : skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      },
+      {
+        "label": "Webflow : dépôt du skill",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/local-dev-setup"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il prépare le terrain pour tes composants de code.",
+      "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It sets the stage for your code components."
+    },
+    "tagline": {
+      "fr": "Un projet prêt à coder.",
+      "en": "A project ready to code."
+    },
+    "without": {
+      "fr": "tu assembles la config à la main.",
+      "en": "you assemble the config by hand."
+    },
+    "with": {
+      "fr": "l'assistant monte le projet pour toi.",
+      "en": "the assistant builds the project for you."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Il faut le CLI Webflow et un outil de code",
+        "en": "Needs the Webflow CLI and a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il initialise un projet React et TypeScript.",
+      "en": "It initializes a React and TypeScript project."
+    },
+    {
+      "fr": "Il installe les paquets Webflow.",
+      "en": "It installs the Webflow packages."
+    },
+    {
+      "fr": "Il vérifie la configuration.",
+      "en": "It checks the configuration."
+    }
   ]
 }

@@ -55,5 +55,247 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-05-09",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/bulk-cms-update/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/bulk-cms-update/SKILL.md",
+    "license": "MIT",
+    "lines": 672
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/bulk-cms-update"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 323,
+    "first_seen": "2026-01-21",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/bulk-cms-update/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/bulk-cms-update/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/bulk-cms-update/security/snyk"
+      }
+    ]
+  },
+  "display_name": {
+    "fr": "Créer ou modifier plusieurs éléments du CMS d'un coup",
+    "en": "Create or update many CMS items at once"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "webflow",
+  "layout": "directory",
+  "audience": "everyone",
+  "risk": {
+    "level": "network",
+    "fr": "Il écrit dans ton CMS Webflow : il montre l'aperçu et garde de quoi annuler.",
+    "en": "It writes to your Webflow CMS: it shows a preview and keeps what is needed to undo."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Trente articles à ajouter ou un champ à changer partout : ce skill le fait d'un coup, après ton accord. Il garde de quoi revenir en arrière.",
+      "en": "Thirty articles to add or a field to change everywhere: this skill does it in one go, after your approval. It keeps what you need to go back.",
+      "source": "https://developers.webflow.com/mcp/reference/skills"
+    },
+    "what": {
+      "fr": "Tu choisis la collection et les changements voulus. L'assistant contrôle les données, te montre un aperçu numéroté, puis écrit les éléments approuvés dans ton CMS.",
+      "en": "You choose the collection and the changes you want. The assistant checks the data, shows you a numbered preview, then writes the approved items to your CMS."
+    },
+    "verify": {
+      "fr": "Demande d'ajouter trois articles à ta collection de blog. Il doit montrer un aperçu et attendre ton accord avant d'écrire.",
+      "en": "Ask to add three articles to your blog collection. It should show a preview and wait for your approval before writing."
+    },
+    "for": {
+      "fr": "Tu gères un site Webflow avec beaucoup de contenus et veux les mettre à jour sans tout ressaisir.",
+      "en": "You run a Webflow site with lots of content and want to update it without retyping everything."
+    },
+    "not_for": {
+      "fr": "Tu veux créer une nouvelle collection : le skill de mise en place du CMS est fait pour cela.",
+      "en": "You want to create a new collection: the CMS setup skill is made for that."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/bulk-cms-update",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/bulk-cms-update"
+    },
+    "contains": [
+      {
+        "fr": "Choisir le site et la collection, puis lire leurs champs.",
+        "en": "Choosing the site and collection, then reading their fields."
+      },
+      {
+        "fr": "Contrôler les données avant d'écrire.",
+        "en": "Checking the data before writing."
+      },
+      {
+        "fr": "Te montrer un aperçu numéroté pour approuver élément par élément.",
+        "en": "Showing a numbered preview so you approve item by item."
+      },
+      {
+        "fr": "Garder les anciennes valeurs pour pouvoir annuler.",
+        "en": "Keeping the old values so you can undo."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il passe par Webflow MCP et par aucun autre moyen.",
+        "en": "It goes through Webflow MCP and no other way."
+      },
+      {
+        "fr": "Il ne cherche pas dans toute la collection : il cible les éléments utiles.",
+        "en": "It does not search the whole collection: it targets the useful items."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Ajouter des articles",
+          "en": "Adding articles"
+        },
+        "ask": {
+          "fr": "Ajoute ces dix articles à la collection de blog, en brouillon, après m'avoir montré un aperçu.",
+          "en": "Add these ten articles to the blog collection as drafts, after showing me a preview."
+        },
+        "gain": {
+          "fr": "Un lot d'articles saisi une fois.",
+          "en": "A batch of articles entered once."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "post"
+      },
+      {
+        "title": {
+          "fr": "Changer un champ partout",
+          "en": "Changing a field everywhere"
+        },
+        "ask": {
+          "fr": "Mets à jour le champ prix de tous les produits d'après ce tableau.",
+          "en": "Update the price field of all products from this table."
+        },
+        "gain": {
+          "fr": "Un champ corrigé en une passe.",
+          "en": "A field fixed in one pass."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "data"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Approuve élément par élément",
+          "en": "Approve item by item"
+        },
+        "fr": "L'aperçu est numéroté : retire les lignes douteuses plutôt que de tout refuser.",
+        "en": "The preview is numbered: drop doubtful rows rather than refusing everything.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/bulk-cms-update",
+        "icon": "approve"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Publié trop tôt ?",
+          "en": "Published too early?"
+        },
+        "fr": "On peut créer en brouillon ou en publié : un oubli met du contenu en ligne.",
+        "en": "You can create as draft or live: an oversight puts content online.",
+        "workaround": {
+          "fr": "Demande les éléments en brouillon, puis publie-les après relecture.",
+          "en": "Ask for drafts, then publish them after review."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/bulk-cms-update",
+        "icon": "draft"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow : skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      },
+      {
+        "label": "Webflow : dépôt du skill",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/bulk-cms-update"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il couvre les changements en lot dans ton CMS.",
+      "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It covers bulk changes in your CMS."
+    },
+    "tagline": {
+      "fr": "Des dizaines d'éléments CMS, sous contrôle.",
+      "en": "Dozens of CMS items, under control."
+    },
+    "without": {
+      "fr": "tu modifies les éléments un par un.",
+      "en": "you edit the items one by one."
+    },
+    "with": {
+      "fr": "l'assistant les traite en lot, après ton accord.",
+      "en": "the assistant handles them in a batch, after your approval."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Il faut Webflow MCP et un outil de code",
+        "en": "Needs Webflow MCP and a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il contrôle les données avant d'écrire dans ton CMS.",
+      "en": "It checks the data before writing to your CMS."
+    },
+    {
+      "fr": "Il te montre un aperçu numéroté à approuver.",
+      "en": "It shows a numbered preview for you to approve."
+    },
+    {
+      "fr": "Il garde les anciennes valeurs pour annuler.",
+      "en": "It keeps the old values so you can undo."
+    }
   ]
 }

@@ -55,5 +55,247 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-05-09",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-custom-code-management/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/custom-code-management/SKILL.md",
+    "license": "MIT",
+    "lines": 88
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/custom-code-management"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 353,
+    "first_seen": "2026-01-21",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/custom-code-management/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/custom-code-management/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/custom-code-management/security/snyk"
+      }
+    ]
+  },
+  "display_name": {
+    "fr": "Gérer le code personnalisé de ton site Webflow",
+    "en": "Manage the custom code of your Webflow site"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "webflow",
+  "layout": "directory",
+  "audience": "everyone",
+  "risk": {
+    "level": "network",
+    "fr": "Il modifie le code de ton site ou d'une page : retirer tout demande d'écrire « delete all ».",
+    "en": "It edits your site's or a page's code: removing everything needs you to type “delete all”."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Un script de suivi à ajouter, un autre à retirer : ce skill le fait sans ouvrir les réglages. Il demande un mot précis avant de tout supprimer.",
+      "en": "A tracking script to add, another to remove: this skill does it without opening the settings. It asks for a precise word before deleting everything.",
+      "source": "https://developers.webflow.com/mcp/reference/skills"
+    },
+    "what": {
+      "fr": "L'assistant liste les scripts de ton site ou d'une page. Il ajoute, relit ou retire des scripts, après avoir présenté son plan et obtenu ta confirmation.",
+      "en": "The assistant lists the scripts of your site or a page. It adds, reviews or removes scripts, after presenting its plan and getting your confirmation."
+    },
+    "verify": {
+      "fr": "Demande de lister les scripts de ton site. Il doit les afficher avant de proposer de modifier quoi que ce soit.",
+      "en": "Ask to list your site's scripts. It should show them before offering to change anything."
+    },
+    "for": {
+      "fr": "Tu ajoutes des scripts de mesure ou de chat à ton site Webflow et veux un contrôle clair.",
+      "en": "You add measurement or chat scripts to your Webflow site and want clear control."
+    },
+    "not_for": {
+      "fr": "Tu veux écrire un composant en code : les skills de composants le font.",
+      "en": "You want to write a component in code: the component skills do that."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/custom-code-management",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/custom-code-management"
+    },
+    "contains": [
+      {
+        "fr": "Lister les scripts d'un site ou d'une page.",
+        "en": "Listing the scripts of a site or a page."
+      },
+      {
+        "fr": "Ajouter un script en ligne, de taille limitée.",
+        "en": "Adding an inline script, within a size limit."
+      },
+      {
+        "fr": "Présenter un plan et attendre ta confirmation avant toute modification.",
+        "en": "Presenting a plan and waiting for your confirmation before any change."
+      },
+      {
+        "fr": "Retirer des scripts, avec un mot précis pour tout supprimer.",
+        "en": "Removing scripts, with a precise word to delete everything."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il n'y a pas de suppression sélective : tout supprimer retire tous les scripts.",
+        "en": "There is no selective delete: deleting all removes every script."
+      },
+      {
+        "fr": "La taille d'un script en ligne est limitée.",
+        "en": "An inline script has a size limit."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Ajouter un suivi",
+          "en": "Adding tracking"
+        },
+        "ask": {
+          "fr": "Ajoute ce script de mesure d'audience à tout mon site.",
+          "en": "Add this audience measurement script to my whole site."
+        },
+        "gain": {
+          "fr": "Un script posé sans toucher aux réglages.",
+          "en": "A script added without opening settings."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "web"
+      },
+      {
+        "title": {
+          "fr": "Faire le ménage",
+          "en": "Cleaning up"
+        },
+        "ask": {
+          "fr": "Montre-moi les scripts de la page d'accueil et dis-moi lesquels sont obsolètes.",
+          "en": "Show me the home page scripts and tell me which are obsolete."
+        },
+        "gain": {
+          "fr": "Un site plus propre.",
+          "en": "A cleaner site."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "search"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Liste avant de supprimer",
+          "en": "List before deleting"
+        },
+        "fr": "Supprimer tout ne se fait pas script par script : regarde la liste avant de confirmer.",
+        "en": "Delete-all does not work script by script: look at the list before confirming.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/custom-code-management",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Tous mes scripts ont disparu ?",
+          "en": "All my scripts are gone?"
+        },
+        "fr": "Le retrait supprime tous les scripts du site ou de la page, pas un seul.",
+        "en": "The removal deletes every script of the site or page, not just one.",
+        "workaround": {
+          "fr": "Fais lister les scripts d'abord, et garde une copie de ceux à conserver.",
+          "en": "List the scripts first, and keep a copy of those to keep."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/custom-code-management",
+        "icon": "blocked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow : skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      },
+      {
+        "label": "Webflow : dépôt du skill",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/custom-code-management"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il t'aide à gérer le code ajouté à ton site.",
+      "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It helps you manage the code added to your site."
+    },
+    "tagline": {
+      "fr": "Les scripts de ton site, sous contrôle.",
+      "en": "Your site's scripts, under control."
+    },
+    "without": {
+      "fr": "tu fouilles les réglages pour retrouver un script.",
+      "en": "you dig through settings to find a script."
+    },
+    "with": {
+      "fr": "l'assistant les liste et les change avec ton accord.",
+      "en": "the assistant lists them and changes them with your approval."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Il faut Webflow MCP et un outil de code",
+        "en": "Needs Webflow MCP and a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il liste les scripts d'un site ou d'une page.",
+      "en": "It lists the scripts of a site or a page."
+    },
+    {
+      "fr": "Il ajoute ou relit un script après ta confirmation.",
+      "en": "It adds or reviews a script after your confirmation."
+    },
+    {
+      "fr": "Il demande « delete all » avant de tout retirer.",
+      "en": "It asks for “delete all” before removing everything."
+    }
   ]
 }

@@ -55,5 +55,247 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-07-19",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-flowkit-naming/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/flowkit-naming/SKILL.md",
+    "license": "MIT",
+    "lines": 946
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/flowkit-naming"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 304,
+    "first_seen": "2026-01-21",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/flowkit-naming/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/flowkit-naming/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/flowkit-naming/security/snyk"
+      }
+    ]
+  },
+  "display_name": {
+    "fr": "Nommer tes classes CSS selon Flowkit",
+    "en": "Name your CSS classes the Flowkit way"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "webflow",
+  "layout": "directory",
+  "audience": "everyone",
+  "risk": {
+    "level": "network",
+    "fr": "Il renomme des classes dans ton site Webflow, après ta confirmation.",
+    "en": "It renames classes in your Webflow site, after your confirmation."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Des noms de classes qui suivent une règle, ce sont des sites plus faciles à reprendre. Ce skill applique Flowkit ou vérifie tes noms.",
+      "en": "Class names that follow a rule make sites easier to take over. This skill applies Flowkit or checks your names.",
+      "source": "https://developers.webflow.com/mcp/reference/skills"
+    },
+    "what": {
+      "fr": "L'assistant relit les noms de classes de ta page ou de ton site. Il propose les noms conformes à Flowkit, puis les applique si tu confirmes.",
+      "en": "The assistant reads the class names of your page or site. It proposes Flowkit-compliant names, then applies them if you confirm."
+    },
+    "verify": {
+      "fr": "Demande de vérifier les noms de classes d'une page. Il doit lister les écarts à Flowkit avant d'appliquer quoi que ce soit.",
+      "en": "Ask to check a page's class names. It should list the deviations from Flowkit before applying anything."
+    },
+    "for": {
+      "fr": "Tu construis ou reprends un site Webflow et veux des noms de classes cohérents.",
+      "en": "You build or take over a Webflow site and want consistent class names."
+    },
+    "not_for": {
+      "fr": "Tu veux changer le design d'un site : ce skill ne touche qu'aux noms.",
+      "en": "You want to change a site's design: this skill only touches names."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/flowkit-naming",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/flowkit-naming"
+    },
+    "contains": [
+      {
+        "fr": "Relire les noms de classes d'une page ou d'un site.",
+        "en": "Reading the class names of a page or site."
+      },
+      {
+        "fr": "Proposer des noms conformes à Flowkit.",
+        "en": "Proposing names compliant with Flowkit."
+      },
+      {
+        "fr": "Appliquer les changements après ta confirmation.",
+        "en": "Applying the changes after your confirmation."
+      },
+      {
+        "fr": "Demander ton accord sur la taille du lot quand les éléments sont nombreux.",
+        "en": "Asking your approval on the batch size when there are many elements."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Les noms excluent espaces, tirets bas et caractères spéciaux.",
+        "en": "Names exclude spaces, underscores and special characters."
+      },
+      {
+        "fr": "Certaines actions demandent que le Designer soit ouvert sur la page.",
+        "en": "Some actions need the Designer open on the page."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Vérifier une page",
+          "en": "Checking a page"
+        },
+        "ask": {
+          "fr": "Vérifie si les classes de la page d'accueil respectent Flowkit.",
+          "en": "Check whether the home page classes follow Flowkit."
+        },
+        "gain": {
+          "fr": "Des écarts repérés avant de corriger.",
+          "en": "Deviations spotted before fixing."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "search"
+      },
+      {
+        "title": {
+          "fr": "Remettre de l'ordre",
+          "en": "Tidying up"
+        },
+        "ask": {
+          "fr": "Renomme les classes de la section héros selon Flowkit, après m'avoir montré la liste.",
+          "en": "Rename the hero section classes to Flowkit, after showing me the list."
+        },
+        "gain": {
+          "fr": "Des classes enfin cohérentes.",
+          "en": "Classes finally consistent."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "design"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Commence par une page",
+          "en": "Start with one page"
+        },
+        "fr": "Essaie la règle sur une page avant de l'étendre à tout le site.",
+        "en": "Try the rule on one page before extending it to the whole site.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/flowkit-naming",
+        "icon": "refine"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Le Designer n'est pas connecté ?",
+          "en": "The Designer is not connected?"
+        },
+        "fr": "Pour agir sur la page ouverte, le Designer doit être relié à l'assistant.",
+        "en": "To act on the open page, the Designer must be connected to the assistant.",
+        "workaround": {
+          "fr": "Ouvre le Designer sur la page et relance la demande.",
+          "en": "Open the Designer on the page and repeat the request."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/flowkit-naming",
+        "icon": "session"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow : skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      },
+      {
+        "label": "Webflow : dépôt du skill",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/flowkit-naming"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il t'aide à garder des noms de classes propres.",
+      "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It helps you keep class names clean."
+    },
+    "tagline": {
+      "fr": "Des classes bien nommées, partout.",
+      "en": "Well-named classes, everywhere."
+    },
+    "without": {
+      "fr": "chaque classe est nommée à la volée.",
+      "en": "each class is named on the fly."
+    },
+    "with": {
+      "fr": "l'assistant suit une règle claire.",
+      "en": "the assistant follows a clear rule."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Il faut Webflow MCP et un outil de code",
+        "en": "Needs Webflow MCP and a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il relit les noms de classes d'une page ou d'un site.",
+      "en": "It reads the class names of a page or site."
+    },
+    {
+      "fr": "Il propose des noms conformes à Flowkit.",
+      "en": "It proposes Flowkit-compliant names."
+    },
+    {
+      "fr": "Il applique les changements après ta confirmation.",
+      "en": "It applies the changes after your confirmation."
+    }
   ]
 }

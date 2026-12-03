@@ -55,5 +55,240 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [
+      "node"
+    ],
+    "packages": [
+      "@webflow/webflow-cli",
+      "CLI",
+      "Check",
+      "Import",
+      "Install",
+      "Webflow",
+      "errors",
+      "errors:",
+      "file",
+      "name:",
+      "paths",
+      "→"
+    ],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 90,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-05-09",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-code-components/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/code-component-command/SKILL.md",
+    "license": "MIT",
+    "lines": 1151
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/webflow-cli:code-component"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 1103,
+    "first_seen": "2026-03-11",
+    "audits": []
+  },
+  "display_name": {
+    "fr": "Gérer tes composants de code avec le CLI",
+    "en": "Manage your code components with the CLI"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "webflow",
+  "layout": "directory",
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+    "en": "It runs Webflow CLI commands on your machine."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Partager ou déployer touche ton site. Le skill lance la commande, mais attend un mot précis de ta part.",
+      "en": "Sharing or deploying touches your site. The skill runs the command but waits for a precise word from you.",
+      "source": "https://developers.webflow.com/mcp/reference/skills"
+    },
+    "what": {
+      "fr": "L'assistant lance les commandes du CLI pour partager ou déployer une bibliothèque de composants. Il attend que tu écrives « share » ou « deploy ».",
+      "en": "The assistant runs the CLI commands to share or deploy a component library. It waits for you to type “share” or “deploy”."
+    },
+    "verify": {
+      "fr": "Demande de partager ta bibliothèque. Il doit attendre ton « share » avant de lancer la commande.",
+      "en": "Ask to share your library. It should wait for your “share” before running the command."
+    },
+    "for": {
+      "fr": "Tu maintiens une bibliothèque de composants et veux piloter le CLI avec ton assistant.",
+      "en": "You maintain a component library and want to drive the CLI with your assistant."
+    },
+    "not_for": {
+      "fr": "Tu cherches des erreurs de déploiement : le skill de dépannage est plus adapté.",
+      "en": "You are chasing deployment errors: the troubleshooting skill fits better."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/code-component-command",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/code-component-command"
+    },
+    "contains": [
+      {
+        "fr": "Lancer le partage ou le déploiement d'une bibliothèque.",
+        "en": "Running the sharing or deployment of a library."
+      },
+      {
+        "fr": "Demander ton mot de confirmation avant d'agir.",
+        "en": "Asking for your confirmation word before acting."
+      },
+      {
+        "fr": "Utiliser les options sans interaction pour les agents.",
+        "en": "Using the non-interactive options for agents."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il n'utilise pas Webflow MCP : tout passe par le terminal.",
+        "en": "It does not use Webflow MCP: everything goes through the terminal."
+      },
+      {
+        "fr": "Il demande de l'authentification avant d'agir.",
+        "en": "It asks for authentication before acting."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Partager une bibliothèque",
+          "en": "Sharing a library"
+        },
+        "ask": {
+          "fr": "Partage ma bibliothèque de composants avec mon espace de travail.",
+          "en": "Share my component library with my workspace."
+        },
+        "gain": {
+          "fr": "Une bibliothèque disponible.",
+          "en": "A library available."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "web"
+      },
+      {
+        "title": {
+          "fr": "Déployer après correction",
+          "en": "Deploying after a fix"
+        },
+        "ask": {
+          "fr": "Redéploie la bibliothèque maintenant que le bug est corrigé.",
+          "en": "Redeploy the library now that the bug is fixed."
+        },
+        "gain": {
+          "fr": "Un correctif en ligne.",
+          "en": "A fix online."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "task"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Écris le mot attendu",
+          "en": "Type the expected word"
+        },
+        "fr": "Le skill s'arrête tant que tu n'as pas écrit « share » ou « deploy ».",
+        "en": "The skill stops until you type “share” or “deploy”.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/code-component-command",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Le déploiement échoue au contrôle ?",
+          "en": "The deployment fails at the check?"
+        },
+        "fr": "Un composant mal formé bloque l'envoi de toute la bibliothèque.",
+        "en": "A malformed component blocks the upload of the whole library.",
+        "workaround": {
+          "fr": "Lance le skill de contrôle avant, puis corrige ce qu'il signale.",
+          "en": "Run the check skill first, then fix what it flags."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/code-component-command",
+        "icon": "blocked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow : skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      },
+      {
+        "label": "Webflow : dépôt du skill",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/code-component-command"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il pilote les commandes de partage et de déploiement.",
+      "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It drives the sharing and deployment commands."
+    },
+    "tagline": {
+      "fr": "Partager ou déployer, avec garde-fou.",
+      "en": "Share or deploy, with a safeguard."
+    },
+    "without": {
+      "fr": "tu tapes les commandes toi-même.",
+      "en": "you type the commands yourself."
+    },
+    "with": {
+      "fr": "l'assistant les lance après ton mot.",
+      "en": "the assistant runs them after your word."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Il faut le CLI Webflow et un outil de code",
+        "en": "Needs the Webflow CLI and a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il partage ou déploie ta bibliothèque de composants.",
+      "en": "It shares or deploys your component library."
+    },
+    {
+      "fr": "Il attend ton mot de confirmation.",
+      "en": "It waits for your confirmation word."
+    },
+    {
+      "fr": "Il passe par le CLI, pas par Webflow MCP.",
+      "en": "It goes through the CLI, not Webflow MCP."
+    }
   ]
 }

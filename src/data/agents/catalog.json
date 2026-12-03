@@ -13439,6 +13439,248 @@
           "url": "https://developers.webflow.com/mcp/reference/skills"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-05-09",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/bulk-cms-update/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/bulk-cms-update/SKILL.md",
+        "license": "MIT",
+        "lines": 672
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/bulk-cms-update"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 323,
+        "first_seen": "2026-01-21",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/bulk-cms-update/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/bulk-cms-update/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/bulk-cms-update/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Créer ou modifier plusieurs éléments du CMS d'un coup",
+        "en": "Create or update many CMS items at once"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "webflow",
+      "layout": "directory",
+      "audience": "everyone",
+      "risk": {
+        "level": "network",
+        "fr": "Il écrit dans ton CMS Webflow : il montre l'aperçu et garde de quoi annuler.",
+        "en": "It writes to your Webflow CMS: it shows a preview and keeps what is needed to undo."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Trente articles à ajouter ou un champ à changer partout : ce skill le fait d'un coup, après ton accord. Il garde de quoi revenir en arrière.",
+          "en": "Thirty articles to add or a field to change everywhere: this skill does it in one go, after your approval. It keeps what you need to go back.",
+          "source": "https://developers.webflow.com/mcp/reference/skills"
+        },
+        "what": {
+          "fr": "Tu choisis la collection et les changements voulus. L'assistant contrôle les données, te montre un aperçu numéroté, puis écrit les éléments approuvés dans ton CMS.",
+          "en": "You choose the collection and the changes you want. The assistant checks the data, shows you a numbered preview, then writes the approved items to your CMS."
+        },
+        "verify": {
+          "fr": "Demande d'ajouter trois articles à ta collection de blog. Il doit montrer un aperçu et attendre ton accord avant d'écrire.",
+          "en": "Ask to add three articles to your blog collection. It should show a preview and wait for your approval before writing."
+        },
+        "for": {
+          "fr": "Tu gères un site Webflow avec beaucoup de contenus et veux les mettre à jour sans tout ressaisir.",
+          "en": "You run a Webflow site with lots of content and want to update it without retyping everything."
+        },
+        "not_for": {
+          "fr": "Tu veux créer une nouvelle collection : le skill de mise en place du CMS est fait pour cela.",
+          "en": "You want to create a new collection: the CMS setup skill is made for that."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/bulk-cms-update",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/bulk-cms-update"
+        },
+        "contains": [
+          {
+            "fr": "Choisir le site et la collection, puis lire leurs champs.",
+            "en": "Choosing the site and collection, then reading their fields."
+          },
+          {
+            "fr": "Contrôler les données avant d'écrire.",
+            "en": "Checking the data before writing."
+          },
+          {
+            "fr": "Te montrer un aperçu numéroté pour approuver élément par élément.",
+            "en": "Showing a numbered preview so you approve item by item."
+          },
+          {
+            "fr": "Garder les anciennes valeurs pour pouvoir annuler.",
+            "en": "Keeping the old values so you can undo."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il passe par Webflow MCP et par aucun autre moyen.",
+            "en": "It goes through Webflow MCP and no other way."
+          },
+          {
+            "fr": "Il ne cherche pas dans toute la collection : il cible les éléments utiles.",
+            "en": "It does not search the whole collection: it targets the useful items."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Ajouter des articles",
+              "en": "Adding articles"
+            },
+            "ask": {
+              "fr": "Ajoute ces dix articles à la collection de blog, en brouillon, après m'avoir montré un aperçu.",
+              "en": "Add these ten articles to the blog collection as drafts, after showing me a preview."
+            },
+            "gain": {
+              "fr": "Un lot d'articles saisi une fois.",
+              "en": "A batch of articles entered once."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "post"
+          },
+          {
+            "title": {
+              "fr": "Changer un champ partout",
+              "en": "Changing a field everywhere"
+            },
+            "ask": {
+              "fr": "Mets à jour le champ prix de tous les produits d'après ce tableau.",
+              "en": "Update the price field of all products from this table."
+            },
+            "gain": {
+              "fr": "Un champ corrigé en une passe.",
+              "en": "A field fixed in one pass."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "data"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Approuve élément par élément",
+              "en": "Approve item by item"
+            },
+            "fr": "L'aperçu est numéroté : retire les lignes douteuses plutôt que de tout refuser.",
+            "en": "The preview is numbered: drop doubtful rows rather than refusing everything.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/bulk-cms-update",
+            "icon": "approve"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Publié trop tôt ?",
+              "en": "Published too early?"
+            },
+            "fr": "On peut créer en brouillon ou en publié : un oubli met du contenu en ligne.",
+            "en": "You can create as draft or live: an oversight puts content online.",
+            "workaround": {
+              "fr": "Demande les éléments en brouillon, puis publie-les après relecture.",
+              "en": "Ask for drafts, then publish them after review."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/bulk-cms-update",
+            "icon": "draft"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow : skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          },
+          {
+            "label": "Webflow : dépôt du skill",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/bulk-cms-update"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il couvre les changements en lot dans ton CMS.",
+          "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It covers bulk changes in your CMS."
+        },
+        "tagline": {
+          "fr": "Des dizaines d'éléments CMS, sous contrôle.",
+          "en": "Dozens of CMS items, under control."
+        },
+        "without": {
+          "fr": "tu modifies les éléments un par un.",
+          "en": "you edit the items one by one."
+        },
+        "with": {
+          "fr": "l'assistant les traite en lot, après ton accord.",
+          "en": "the assistant handles them in a batch, after your approval."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Il faut Webflow MCP et un outil de code",
+            "en": "Needs Webflow MCP and a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il contrôle les données avant d'écrire dans ton CMS.",
+          "en": "It checks the data before writing to your CMS."
+        },
+        {
+          "fr": "Il te montre un aperçu numéroté à approuver.",
+          "en": "It shows a numbered preview for you to approve."
+        },
+        {
+          "fr": "Il garde les anciennes valeurs pour annuler.",
+          "en": "It keeps the old values so you can undo."
+        }
+      ],
       "host_name": "Webflow"
     },
     {
@@ -28684,6 +28926,229 @@
           "url": "https://developers.webflow.com/mcp/reference/skills"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [
+          "@webflow/cli",
+          "styled-components"
+        ],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 90,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-05-09",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-cli-troubleshooter/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/webflow-cli-troubleshooter/SKILL.md",
+        "license": "MIT",
+        "lines": 367
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/webflow-cli:troubleshooter"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 1085,
+        "first_seen": "2026-03-11",
+        "audits": []
+      },
+      "display_name": {
+        "fr": "Réparer les pannes du CLI Webflow",
+        "en": "Fix Webflow CLI problems"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "webflow",
+      "layout": "directory",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+        "en": "It runs Webflow CLI commands on your machine."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Installation cassée, connexion refusée, build qui plante : ce skill suit une méthode de diagnostic. Il lance les commandes qui parlent.",
+          "en": "Broken install, refused login, failing build: this skill follows a diagnostic method. It runs the commands that reveal the cause.",
+          "source": "https://developers.webflow.com/mcp/reference/skills"
+        },
+        "what": {
+          "fr": "Tu décris l'erreur. L'assistant la classe, lance les commandes de diagnostic du CLI, puis propose la correction.",
+          "en": "You describe the error. The assistant sorts it, runs the CLI diagnostic commands, then proposes the fix."
+        },
+        "verify": {
+          "fr": "Colle une erreur du CLI. Il doit demander le message exact avant de proposer une réparation.",
+          "en": "Paste a CLI error. It should ask for the exact message before proposing a repair."
+        },
+        "for": {
+          "fr": "Tu développes avec le CLI Webflow et une commande échoue sans que tu saches pourquoi.",
+          "en": "You build with the Webflow CLI and a command fails without you knowing why."
+        },
+        "not_for": {
+          "fr": "Tu as une erreur au déploiement d'un composant : le skill dédié au déploiement est plus précis.",
+          "en": "You have a component deployment error: the dedicated deployment skill is more precise."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/webflow-cli-troubleshooter",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/webflow-cli-troubleshooter"
+        },
+        "contains": [
+          {
+            "fr": "Vérifier que le CLI est installé et à jour.",
+            "en": "Checking that the CLI is installed and up to date."
+          },
+          {
+            "fr": "Relancer la commande en mode détaillé.",
+            "en": "Rerunning the command in verbose mode."
+          },
+          {
+            "fr": "Repérer ton gestionnaire de paquets d'après les fichiers de verrouillage.",
+            "en": "Detecting your package manager from the lock files."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il passe par le terminal et n'utilise pas Webflow MCP.",
+            "en": "It goes through the terminal and does not use Webflow MCP."
+          },
+          {
+            "fr": "Il lui faut le message d'erreur exact.",
+            "en": "It needs the exact error message."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Une connexion qui échoue",
+              "en": "A login that fails"
+            },
+            "ask": {
+              "fr": "Le CLI refuse ma connexion, aide-moi à trouver pourquoi.",
+              "en": "The CLI refuses my login, help me find out why."
+            },
+            "gain": {
+              "fr": "Une cause identifiée, pas une supposition.",
+              "en": "A cause identified, not a guess."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "search"
+          },
+          {
+            "title": {
+              "fr": "Un build qui plante",
+              "en": "A build that fails"
+            },
+            "ask": {
+              "fr": "Mon build du composant s'arrête avec une erreur de bundle.",
+              "en": "My component build stops with a bundle error."
+            },
+            "gain": {
+              "fr": "Un build qui repart.",
+              "en": "A build that runs again."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "data"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Garde le message complet",
+              "en": "Keep the full message"
+            },
+            "fr": "Un message d'erreur entier vaut mieux qu'un résumé : colle-le tel quel.",
+            "en": "A whole error message beats a summary: paste it as it is.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/webflow-cli-troubleshooter",
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Le CLI est introuvable ?",
+              "en": "The CLI cannot be found?"
+            },
+            "fr": "L'installation globale n'est pas toujours dans ton chemin d'accès.",
+            "en": "The global install is not always on your path.",
+            "workaround": {
+              "fr": "Demande-lui de vérifier la version, puis de réinstaller le paquet.",
+              "en": "Ask it to check the version, then reinstall the package."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/webflow-cli-troubleshooter",
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow : skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          },
+          {
+            "label": "Webflow : dépôt du skill",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/webflow-cli-troubleshooter"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il t'aide à remettre le CLI en état de marche.",
+          "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It helps you get the CLI working again."
+        },
+        "tagline": {
+          "fr": "Un CLI qui repart.",
+          "en": "A CLI that works again."
+        },
+        "without": {
+          "fr": "tu cherches l'erreur au hasard.",
+          "en": "you hunt for the error at random."
+        },
+        "with": {
+          "fr": "l'assistant suit une méthode de diagnostic.",
+          "en": "the assistant follows a diagnostic method."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Il faut le CLI Webflow et un outil de code",
+            "en": "Needs the Webflow CLI and a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il vérifie l'installation et la connexion du CLI.",
+          "en": "It checks the CLI install and login."
+        },
+        {
+          "fr": "Il relance la commande en mode détaillé.",
+          "en": "It reruns the command in verbose mode."
+        },
+        {
+          "fr": "Il propose la correction avant de la lancer.",
+          "en": "It proposes the fix before running it."
+        }
+      ],
       "host_name": "Webflow"
     },
     {
@@ -28742,6 +29207,237 @@
         {
           "label": "Webflow — skills",
           "url": "https://developers.webflow.com/mcp/reference/skills"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [
+          "node"
+        ],
+        "packages": [
+          "@astrojs/react",
+          "@webflow/webflow-cli@latest"
+        ],
+        "network": [
+          "curl"
+        ],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 65,
+        "grade": "C"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-11-16",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-cloud-commands/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/webflow-cloud-command/SKILL.md",
+        "license": "MIT",
+        "lines": 1381
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/webflow-cli:cloud"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 1111,
+        "first_seen": "2026-03-11",
+        "audits": []
+      },
+      "display_name": {
+        "fr": "Créer et déployer une app Webflow Cloud",
+        "en": "Create and deploy a Webflow Cloud app"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "webflow",
+      "layout": "directory",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+        "en": "It runs Webflow CLI commands on your machine."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Initialiser une app, la déployer, lire les journaux, régler les variables : tout passe par une seule porte. Ce skill connaît les commandes.",
+          "en": "Initialize an app, deploy it, read the logs, set the variables: everything goes through one door. This skill knows the commands.",
+          "source": "https://developers.webflow.com/mcp/reference/skills"
+        },
+        "what": {
+          "fr": "L'assistant crée une app Webflow Cloud depuis un modèle ou un dépôt GitHub. Il la déploie, puis gère domaines, environnements, journaux et variables.",
+          "en": "The assistant creates a Webflow Cloud app from a template or a GitHub repository. It deploys it, then manages domains, environments, logs and variables."
+        },
+        "verify": {
+          "fr": "Demande de lister tes apps Cloud. Il doit lancer la commande de liste sans rien déployer.",
+          "en": "Ask to list your Cloud apps. It should run the list command without deploying anything."
+        },
+        "for": {
+          "fr": "Tu déploies des apps sur Webflow Cloud et veux garder la main sans retenir chaque commande.",
+          "en": "You deploy apps on Webflow Cloud and want control without memorizing each command."
+        },
+        "not_for": {
+          "fr": "Tu veux déployer un composant de code : les skills de composants le couvrent.",
+          "en": "You want to deploy a code component: the component skills cover that."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/webflow-cloud-command",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/webflow-cloud-command"
+        },
+        "contains": [
+          {
+            "fr": "Créer une app depuis un modèle ou un dépôt GitHub existant.",
+            "en": "Creating an app from a template or an existing GitHub repository."
+          },
+          {
+            "fr": "Déployer sur un site existant ou comme app indépendante.",
+            "en": "Deploying to an existing site or as a standalone app."
+          },
+          {
+            "fr": "Lire les journaux de build et d'exécution.",
+            "en": "Reading build and runtime logs."
+          },
+          {
+            "fr": "Gérer variables d'environnement et secrets.",
+            "en": "Managing environment variables and secrets."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Le nom canonique est apps : cloud reste un alias déprécié.",
+            "en": "The canonical name is apps: cloud remains a deprecated alias."
+          },
+          {
+            "fr": "Il demande de l'authentification avant d'agir.",
+            "en": "It asks for authentication before acting."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Un premier déploiement",
+              "en": "A first deployment"
+            },
+            "ask": {
+              "fr": "Crée une app depuis le modèle Next.js et déploie-la.",
+              "en": "Create an app from the Next.js template and deploy it."
+            },
+            "gain": {
+              "fr": "Une app en ligne.",
+              "en": "An app online."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "web"
+          },
+          {
+            "title": {
+              "fr": "Comprendre un build raté",
+              "en": "Understanding a failed build"
+            },
+            "ask": {
+              "fr": "Montre-moi les journaux du dernier déploiement qui a échoué.",
+              "en": "Show me the logs of the last failed deployment."
+            },
+            "gain": {
+              "fr": "La cause sous les yeux.",
+              "en": "The cause in front of you."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "search"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Précise l'environnement",
+              "en": "Name the environment"
+            },
+            "fr": "Dis toujours quel environnement tu vises avant un déploiement.",
+            "en": "Always say which environment you target before deploying.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/webflow-cloud-command",
+            "icon": "confirm"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Un secret est affiché ?",
+              "en": "A secret is displayed?"
+            },
+            "fr": "Les variables passent par la ligne de commande et peuvent apparaître dans la conversation.",
+            "en": "Variables go through the command line and can show up in the conversation.",
+            "workaround": {
+              "fr": "Importe-les depuis un fichier plutôt que de les coller.",
+              "en": "Import them from a file instead of pasting them."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/webflow-cloud-command",
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow : skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          },
+          {
+            "label": "Webflow : dépôt du skill",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/webflow-cloud-command"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il couvre le cycle de vie d'une app Webflow Cloud.",
+          "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It covers the life cycle of a Webflow Cloud app."
+        },
+        "tagline": {
+          "fr": "Webflow Cloud, depuis le terminal.",
+          "en": "Webflow Cloud, from the terminal."
+        },
+        "without": {
+          "fr": "tu cherches chaque commande dans la doc.",
+          "en": "you look up each command in the docs."
+        },
+        "with": {
+          "fr": "l'assistant les enchaîne pour toi.",
+          "en": "the assistant chains them for you."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Il faut le CLI Webflow et un outil de code",
+            "en": "Needs the Webflow CLI and a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il crée et déploie des apps Webflow Cloud.",
+          "en": "It creates and deploys Webflow Cloud apps."
+        },
+        {
+          "fr": "Il lit les journaux de build et d'exécution.",
+          "en": "It reads build and runtime logs."
+        },
+        {
+          "fr": "Il gère variables d'environnement et secrets.",
+          "en": "It manages environment variables and secrets."
         }
       ],
       "host_name": "Webflow"
@@ -29130,6 +29826,248 @@
           "url": "https://developers.webflow.com/mcp/reference/skills"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-05-09",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-cms-collection-setup/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/cms-collection-setup/SKILL.md",
+        "license": "MIT",
+        "lines": 1286
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/cms-collection-setup"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 337,
+        "first_seen": "2026-01-21",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/cms-collection-setup/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/cms-collection-setup/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/cms-collection-setup/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Créer une collection CMS avec ses champs",
+        "en": "Create a CMS collection with its fields"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "webflow",
+      "layout": "directory",
+      "audience": "everyone",
+      "risk": {
+        "level": "network",
+        "fr": "Il crée une collection dans ton site Webflow, après ton accord explicite.",
+        "en": "It creates a collection in your Webflow site, after your explicit approval."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Une bonne collection se prépare : champs, types, liens entre collections. Ce skill les cadre avant de créer quoi que ce soit.",
+          "en": "A good collection takes planning: fields, types, links between collections. This skill frames them before creating anything.",
+          "source": "https://developers.webflow.com/mcp/reference/skills"
+        },
+        "what": {
+          "fr": "Tu décris le contenu à stocker. L'assistant propose champs et liens, puis crée la collection quand tu écris « create ».",
+          "en": "You describe the content to store. The assistant proposes fields and links, then creates the collection when you type “create”."
+        },
+        "verify": {
+          "fr": "Demande une collection d'équipe avec nom, poste et photo. Il doit proposer les champs et attendre ton « create ».",
+          "en": "Ask for a team collection with name, role and photo. It should propose the fields and wait for your “create”."
+        },
+        "for": {
+          "fr": "Tu lances un blog, un portfolio ou un catalogue sur Webflow et veux la bonne structure dès le départ.",
+          "en": "You launch a blog, portfolio or catalog on Webflow and want the right structure from the start."
+        },
+        "not_for": {
+          "fr": "Tu veux remplir une collection existante : le skill de mise à jour en lot le fait.",
+          "en": "You want to fill an existing collection: the bulk update skill does that."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/cms-collection-setup",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-collection-setup"
+        },
+        "contains": [
+          {
+            "fr": "Vérifier les limites de ton offre avant de créer.",
+            "en": "Checking your plan's limits before creating."
+          },
+          {
+            "fr": "Éviter un nom de collection déjà pris.",
+            "en": "Avoiding a collection name already taken."
+          },
+          {
+            "fr": "Créer champs simples, à options et liens vers d'autres collections.",
+            "en": "Creating plain fields, option fields and links to other collections."
+          },
+          {
+            "fr": "Contrôler que tous les champs existent à la fin.",
+            "en": "Checking that every field exists at the end."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Une collection ne peut avoir qu'un nombre limité de champs liés à plusieurs éléments.",
+            "en": "A collection can only have a limited number of multi-item link fields."
+          },
+          {
+            "fr": "Il ne crée qu'après ton accord explicite.",
+            "en": "It only creates after your explicit approval."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Une page d'équipe",
+              "en": "A team page"
+            },
+            "ask": {
+              "fr": "Crée une collection Équipe avec nom, poste, photo et lien vers le réseau social.",
+              "en": "Create a Team collection with name, role, photo and a social link."
+            },
+            "gain": {
+              "fr": "Une structure prête à remplir.",
+              "en": "A structure ready to fill."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "form"
+          },
+          {
+            "title": {
+              "fr": "Un blog avec auteurs",
+              "en": "A blog with authors"
+            },
+            "ask": {
+              "fr": "Crée une collection Articles reliée à une collection Auteurs.",
+              "en": "Create an Articles collection linked to an Authors collection."
+            },
+            "gain": {
+              "fr": "Des articles bien reliés à leurs auteurs.",
+              "en": "Articles properly linked to their authors."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "post"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Lis le plan d'abord",
+              "en": "Read the plan first"
+            },
+            "fr": "Le plan liste champs et limites : corrige-le avant d'autoriser la création.",
+            "en": "The plan lists fields and limits: correct it before allowing creation.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-collection-setup",
+            "icon": "approve"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "La collection dépasse les limites ?",
+              "en": "The collection exceeds the limits?"
+            },
+            "fr": "Ton offre Webflow limite les collections et leurs champs.",
+            "en": "Your Webflow plan limits collections and their fields.",
+            "workaround": {
+              "fr": "Réduis les champs, ou passe à une offre plus large.",
+              "en": "Cut some fields, or move to a bigger plan."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-collection-setup",
+            "icon": "limit"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow : skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          },
+          {
+            "label": "Webflow : dépôt du skill",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-collection-setup"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il t'aide à concevoir une collection avant de la créer.",
+          "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It helps you design a collection before creating it."
+        },
+        "tagline": {
+          "fr": "La bonne structure, avant de créer.",
+          "en": "The right structure, before creating."
+        },
+        "without": {
+          "fr": "tu bricoles tes champs au fil de l'eau.",
+          "en": "you improvise your fields as you go."
+        },
+        "with": {
+          "fr": "tu valides un plan, puis la collection est créée.",
+          "en": "you approve a plan, then the collection is created."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Il faut Webflow MCP et un outil de code",
+            "en": "Needs Webflow MCP and a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il vérifie les limites de ton offre avant de créer.",
+          "en": "It checks your plan's limits before creating."
+        },
+        {
+          "fr": "Il crée champs et liens entre collections.",
+          "en": "It creates fields and links between collections."
+        },
+        {
+          "fr": "Il attend ton « create » avant d'écrire.",
+          "en": "It waits for your “create” before writing."
+        }
+      ],
       "host_name": "Webflow"
     },
     {
@@ -29188,6 +30126,232 @@
         {
           "label": "Webflow — skills",
           "url": "https://developers.webflow.com/mcp/reference/skills"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [
+          "node"
+        ],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-05-09",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-code-component-deployment-guide/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/deploy-guide/SKILL.md",
+        "license": "MIT",
+        "lines": 493
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/webflow-code-component:deploy-guide"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 1064,
+        "first_seen": "2026-03-11",
+        "audits": []
+      },
+      "display_name": {
+        "fr": "Déployer des composants de code, pas à pas",
+        "en": "Deploy code components, step by step"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "webflow",
+      "layout": "directory",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+        "en": "It runs Webflow CLI commands on your machine."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Un déploiement de composants tient en quatre temps : connexion, contrôles, envoi, vérification. Ce skill les déroule dans l'ordre.",
+          "en": "A component deployment takes four steps: login, checks, upload, verification. This skill runs them in order.",
+          "source": "https://developers.webflow.com/mcp/reference/skills"
+        },
+        "what": {
+          "fr": "L'assistant t'authentifie, contrôle le projet avant l'envoi, puis publie la bibliothèque. Il vérifie ensuite qu'elle est bien arrivée.",
+          "en": "The assistant signs you in, checks the project before the upload, then publishes the library. It then verifies that it arrived."
+        },
+        "verify": {
+          "fr": "Demande-lui de préparer un déploiement. Il doit contrôler le projet avant tout envoi.",
+          "en": "Ask it to prepare a deployment. It should check the project before any upload."
+        },
+        "for": {
+          "fr": "Tu as des composants de code prêts et veux les envoyer dans Webflow sans erreur.",
+          "en": "You have code components ready and want to send them to Webflow without errors."
+        },
+        "not_for": {
+          "fr": "Tu débutes un projet : le skill d'environnement de développement vient avant.",
+          "en": "You are starting a project: the development environment skill comes first."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/deploy-guide",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/deploy-guide"
+        },
+        "contains": [
+          {
+            "fr": "T'authentifier avec un jeton d'espace de travail.",
+            "en": "Signing you in with a workspace token."
+          },
+          {
+            "fr": "Contrôler le projet avant l'envoi.",
+            "en": "Checking the project before the upload."
+          },
+          {
+            "fr": "Publier la bibliothèque avec le CLI.",
+            "en": "Publishing the library with the CLI."
+          },
+          {
+            "fr": "Vérifier le résultat dans Webflow.",
+            "en": "Verifying the result in Webflow."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "En intégration continue, il faut fournir le jeton à la commande.",
+            "en": "In continuous integration, the token must be passed to the command."
+          },
+          {
+            "fr": "Il lance l'envoi et attend ton accord.",
+            "en": "It starts the upload and waits for your approval."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Un premier envoi",
+              "en": "A first upload"
+            },
+            "ask": {
+              "fr": "Prépare et déploie ma bibliothèque de composants.",
+              "en": "Prepare and deploy my component library."
+            },
+            "gain": {
+              "fr": "Une bibliothèque en ligne.",
+              "en": "A library online."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "web"
+          },
+          {
+            "title": {
+              "fr": "Un envoi automatique",
+              "en": "An automated upload"
+            },
+            "ask": {
+              "fr": "Explique-moi comment déployer depuis mon outil d'intégration continue.",
+              "en": "Explain how to deploy from my continuous integration tool."
+            },
+            "gain": {
+              "fr": "Un déploiement sans clic.",
+              "en": "A deployment without clicks."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "form"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Garde le jeton hors du code",
+              "en": "Keep the token out of code"
+            },
+            "fr": "Passe le jeton par une variable d'environnement, jamais dans un fichier versionné.",
+            "en": "Pass the token through an environment variable, never in a versioned file.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/deploy-guide",
+            "icon": "confirm"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "L'authentification est refusée ?",
+              "en": "Authentication is refused?"
+            },
+            "fr": "Le jeton d'espace de travail manque ou n'a pas les bons droits.",
+            "en": "The workspace token is missing or lacks the right permissions.",
+            "workaround": {
+              "fr": "Recrée un jeton avec les bons droits, puis relance.",
+              "en": "Create a token with the right permissions, then retry."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/deploy-guide",
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow : skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          },
+          {
+            "label": "Webflow : dépôt du skill",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/deploy-guide"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il t'accompagne jusqu'à la mise en ligne de tes composants.",
+          "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It takes you through to putting your components online."
+        },
+        "tagline": {
+          "fr": "De la connexion à la mise en ligne.",
+          "en": "From login to going live."
+        },
+        "without": {
+          "fr": "tu enchaînes les étapes de mémoire.",
+          "en": "you chain the steps from memory."
+        },
+        "with": {
+          "fr": "l'assistant les déroule dans l'ordre.",
+          "en": "the assistant runs them in order."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Il faut le CLI Webflow et un outil de code",
+            "en": "Needs the Webflow CLI and a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il t'authentifie avec un jeton d'espace de travail.",
+          "en": "It signs you in with a workspace token."
+        },
+        {
+          "fr": "Il contrôle le projet avant l'envoi.",
+          "en": "It checks the project before the upload."
+        },
+        {
+          "fr": "Il vérifie que la bibliothèque est arrivée.",
+          "en": "It verifies that the library arrived."
         }
       ],
       "host_name": "Webflow"
@@ -29250,6 +30414,235 @@
           "url": "https://developers.webflow.com/mcp/reference/skills"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [
+          "@types/react",
+          "@types/react-dom",
+          "@webflow/data-types",
+          "@webflow/react",
+          "@webflow/webflow-cli",
+          "react",
+          "react-dom",
+          "typescript"
+        ],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 90,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-05-09",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-code-component-dev-environment/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/local-dev-setup/SKILL.md",
+        "license": "MIT",
+        "lines": 172
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/webflow-code-component:local-dev-setup"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 1067,
+        "first_seen": "2026-03-11",
+        "audits": []
+      },
+      "display_name": {
+        "fr": "Préparer ton projet de composants de code",
+        "en": "Set up your code components project"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "webflow",
+      "layout": "directory",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+        "en": "It runs Webflow CLI commands on your machine."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Un projet de composants de code demande les bons paquets et la bonne config. Ce skill pose les bases avant que tu écrives une ligne.",
+          "en": "A code components project needs the right packages and config. This skill lays the groundwork before you write a line.",
+          "source": "https://developers.webflow.com/mcp/reference/skills"
+        },
+        "what": {
+          "fr": "L'assistant initialise un projet React et TypeScript avec le CLI Webflow. Il installe les dépendances, puis vérifie la configuration.",
+          "en": "The assistant initializes a React and TypeScript project with the Webflow CLI. It installs the dependencies, then checks the configuration."
+        },
+        "verify": {
+          "fr": "Demande de créer un projet. Il doit vérifier ton gestionnaire de paquets avant d'installer.",
+          "en": "Ask to create a project. It should check your package manager before installing."
+        },
+        "for": {
+          "fr": "Tu démarres avec les composants de code Webflow et veux un projet propre.",
+          "en": "You are starting with Webflow code components and want a clean project."
+        },
+        "not_for": {
+          "fr": "Ton projet existe déjà : passe aux skills de création ou de déploiement.",
+          "en": "Your project already exists: move to the creation or deployment skills."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/local-dev-setup",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/local-dev-setup"
+        },
+        "contains": [
+          {
+            "fr": "Initialiser un projet de composants de code.",
+            "en": "Initializing a code components project."
+          },
+          {
+            "fr": "Installer React, TypeScript et les paquets Webflow.",
+            "en": "Installing React, TypeScript and the Webflow packages."
+          },
+          {
+            "fr": "Contrôler les fichiers de configuration.",
+            "en": "Checking the configuration files."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il part d'un dossier vide ou d'un projet React existant.",
+            "en": "It starts from an empty folder or an existing React project."
+          },
+          {
+            "fr": "Il installe des paquets : relis la liste.",
+            "en": "It installs packages: read the list."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Un nouveau projet",
+              "en": "A new project"
+            },
+            "ask": {
+              "fr": "Crée-moi un projet de composants de code Webflow.",
+              "en": "Create a Webflow code components project for me."
+            },
+            "gain": {
+              "fr": "Un projet prêt pour ton code.",
+              "en": "A project ready for your code."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "form"
+          },
+          {
+            "title": {
+              "fr": "Ajouter à un projet React",
+              "en": "Adding to a React project"
+            },
+            "ask": {
+              "fr": "Ajoute les composants Webflow à mon projet React actuel.",
+              "en": "Add Webflow components to my current React project."
+            },
+            "gain": {
+              "fr": "Un projet existant relié.",
+              "en": "An existing project connected."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "data"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Précise ton gestionnaire de paquets",
+              "en": "Name your package manager"
+            },
+            "fr": "Dis npm, pnpm ou yarn dès le départ pour éviter un mélange.",
+            "en": "Say npm, pnpm or yarn up front to avoid a mix.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/local-dev-setup",
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Les dépendances ne s'installent pas ?",
+              "en": "Dependencies do not install?"
+            },
+            "fr": "Une version de Node trop ancienne bloque souvent l'installation.",
+            "en": "A Node version that is too old often blocks the install.",
+            "workaround": {
+              "fr": "Mets Node à jour, puis relance l'installation.",
+              "en": "Update Node, then run the install again."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/local-dev-setup",
+            "icon": "limit"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow : skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          },
+          {
+            "label": "Webflow : dépôt du skill",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/local-dev-setup"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il prépare le terrain pour tes composants de code.",
+          "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It sets the stage for your code components."
+        },
+        "tagline": {
+          "fr": "Un projet prêt à coder.",
+          "en": "A project ready to code."
+        },
+        "without": {
+          "fr": "tu assembles la config à la main.",
+          "en": "you assemble the config by hand."
+        },
+        "with": {
+          "fr": "l'assistant monte le projet pour toi.",
+          "en": "the assistant builds the project for you."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Il faut le CLI Webflow et un outil de code",
+            "en": "Needs the Webflow CLI and a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il initialise un projet React et TypeScript.",
+          "en": "It initializes a React and TypeScript project."
+        },
+        {
+          "fr": "Il installe les paquets Webflow.",
+          "en": "It installs the Webflow packages."
+        },
+        {
+          "fr": "Il vérifie la configuration.",
+          "en": "It checks the configuration."
+        }
+      ],
       "host_name": "Webflow"
     },
     {
@@ -29308,6 +30701,241 @@
         {
           "label": "Webflow — skills",
           "url": "https://developers.webflow.com/mcp/reference/skills"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [
+          "node"
+        ],
+        "packages": [
+          "@webflow/webflow-cli",
+          "CLI",
+          "Check",
+          "Import",
+          "Install",
+          "Webflow",
+          "errors",
+          "errors:",
+          "file",
+          "name:",
+          "paths",
+          "→"
+        ],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 90,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-05-09",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-code-components/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/code-component-command/SKILL.md",
+        "license": "MIT",
+        "lines": 1151
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/webflow-cli:code-component"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 1103,
+        "first_seen": "2026-03-11",
+        "audits": []
+      },
+      "display_name": {
+        "fr": "Gérer tes composants de code avec le CLI",
+        "en": "Manage your code components with the CLI"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "webflow",
+      "layout": "directory",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+        "en": "It runs Webflow CLI commands on your machine."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Partager ou déployer touche ton site. Le skill lance la commande, mais attend un mot précis de ta part.",
+          "en": "Sharing or deploying touches your site. The skill runs the command but waits for a precise word from you.",
+          "source": "https://developers.webflow.com/mcp/reference/skills"
+        },
+        "what": {
+          "fr": "L'assistant lance les commandes du CLI pour partager ou déployer une bibliothèque de composants. Il attend que tu écrives « share » ou « deploy ».",
+          "en": "The assistant runs the CLI commands to share or deploy a component library. It waits for you to type “share” or “deploy”."
+        },
+        "verify": {
+          "fr": "Demande de partager ta bibliothèque. Il doit attendre ton « share » avant de lancer la commande.",
+          "en": "Ask to share your library. It should wait for your “share” before running the command."
+        },
+        "for": {
+          "fr": "Tu maintiens une bibliothèque de composants et veux piloter le CLI avec ton assistant.",
+          "en": "You maintain a component library and want to drive the CLI with your assistant."
+        },
+        "not_for": {
+          "fr": "Tu cherches des erreurs de déploiement : le skill de dépannage est plus adapté.",
+          "en": "You are chasing deployment errors: the troubleshooting skill fits better."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/code-component-command",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/code-component-command"
+        },
+        "contains": [
+          {
+            "fr": "Lancer le partage ou le déploiement d'une bibliothèque.",
+            "en": "Running the sharing or deployment of a library."
+          },
+          {
+            "fr": "Demander ton mot de confirmation avant d'agir.",
+            "en": "Asking for your confirmation word before acting."
+          },
+          {
+            "fr": "Utiliser les options sans interaction pour les agents.",
+            "en": "Using the non-interactive options for agents."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il n'utilise pas Webflow MCP : tout passe par le terminal.",
+            "en": "It does not use Webflow MCP: everything goes through the terminal."
+          },
+          {
+            "fr": "Il demande de l'authentification avant d'agir.",
+            "en": "It asks for authentication before acting."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Partager une bibliothèque",
+              "en": "Sharing a library"
+            },
+            "ask": {
+              "fr": "Partage ma bibliothèque de composants avec mon espace de travail.",
+              "en": "Share my component library with my workspace."
+            },
+            "gain": {
+              "fr": "Une bibliothèque disponible.",
+              "en": "A library available."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "web"
+          },
+          {
+            "title": {
+              "fr": "Déployer après correction",
+              "en": "Deploying after a fix"
+            },
+            "ask": {
+              "fr": "Redéploie la bibliothèque maintenant que le bug est corrigé.",
+              "en": "Redeploy the library now that the bug is fixed."
+            },
+            "gain": {
+              "fr": "Un correctif en ligne.",
+              "en": "A fix online."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "task"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Écris le mot attendu",
+              "en": "Type the expected word"
+            },
+            "fr": "Le skill s'arrête tant que tu n'as pas écrit « share » ou « deploy ».",
+            "en": "The skill stops until you type “share” or “deploy”.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/code-component-command",
+            "icon": "confirm"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Le déploiement échoue au contrôle ?",
+              "en": "The deployment fails at the check?"
+            },
+            "fr": "Un composant mal formé bloque l'envoi de toute la bibliothèque.",
+            "en": "A malformed component blocks the upload of the whole library.",
+            "workaround": {
+              "fr": "Lance le skill de contrôle avant, puis corrige ce qu'il signale.",
+              "en": "Run the check skill first, then fix what it flags."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/code-component-command",
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow : skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          },
+          {
+            "label": "Webflow : dépôt du skill",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/code-component-command"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il pilote les commandes de partage et de déploiement.",
+          "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It drives the sharing and deployment commands."
+        },
+        "tagline": {
+          "fr": "Partager ou déployer, avec garde-fou.",
+          "en": "Share or deploy, with a safeguard."
+        },
+        "without": {
+          "fr": "tu tapes les commandes toi-même.",
+          "en": "you type the commands yourself."
+        },
+        "with": {
+          "fr": "l'assistant les lance après ton mot.",
+          "en": "the assistant runs them after your word."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Il faut le CLI Webflow et un outil de code",
+            "en": "Needs the Webflow CLI and a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il partage ou déploie ta bibliothèque de composants.",
+          "en": "It shares or deploys your component library."
+        },
+        {
+          "fr": "Il attend ton mot de confirmation.",
+          "en": "It waits for your confirmation word."
+        },
+        {
+          "fr": "Il passe par le CLI, pas par Webflow MCP.",
+          "en": "It goes through the CLI, not Webflow MCP."
         }
       ],
       "host_name": "Webflow"
@@ -29370,6 +30998,230 @@
           "url": "https://developers.webflow.com/mcp/reference/skills"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [
+          "@webflow/data-types",
+          "@webflow/react",
+          "@webflow/webflow-cli"
+        ],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 90,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-05-09",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-component-scaffold/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/component-scaffold/SKILL.md",
+        "license": "MIT",
+        "lines": 490
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/webflow-code-component:component-scaffold"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 1077,
+        "first_seen": "2026-03-11",
+        "audits": []
+      },
+      "display_name": {
+        "fr": "Générer un composant de code Webflow",
+        "en": "Generate a Webflow code component"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "webflow",
+      "layout": "directory",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+        "en": "It runs Webflow CLI commands on your machine."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Un composant Webflow, c'est un composant React et un fichier de définition. Ce skill génère les deux au bon endroit.",
+          "en": "A Webflow component is a React component plus a definition file. This skill generates both in the right place.",
+          "source": "https://developers.webflow.com/mcp/reference/skills"
+        },
+        "what": {
+          "fr": "Tu décris le composant voulu. L'assistant écrit le composant React et son fichier de définition Webflow, avec les propriétés exposées.",
+          "en": "You describe the component you want. The assistant writes the React component and its Webflow definition file, with the exposed properties."
+        },
+        "verify": {
+          "fr": "Demande un composant bouton avec un libellé modifiable. Il doit créer deux fichiers et lister les propriétés.",
+          "en": "Ask for a button component with an editable label. It should create two files and list the properties."
+        },
+        "for": {
+          "fr": "Tu crées un composant pour Webflow et veux la structure correcte du premier coup.",
+          "en": "You create a component for Webflow and want the right structure on the first try."
+        },
+        "not_for": {
+          "fr": "Tu as déjà un composant React : le skill de conversion le transforme.",
+          "en": "You already have a React component: the conversion skill transforms it."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/component-scaffold",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/component-scaffold"
+        },
+        "contains": [
+          {
+            "fr": "Écrire le composant React.",
+            "en": "Writing the React component."
+          },
+          {
+            "fr": "Écrire le fichier de définition Webflow.",
+            "en": "Writing the Webflow definition file."
+          },
+          {
+            "fr": "Exposer les propriétés modifiables dans le Designer.",
+            "en": "Exposing the editable properties in the Designer."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Ne renomme pas le fichier de définition après un déploiement.",
+            "en": "Do not rename the definition file after a deployment."
+          },
+          {
+            "fr": "Les styles du site ne passent pas dans le composant.",
+            "en": "Site styles do not reach inside the component."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Un nouveau composant",
+              "en": "A new component"
+            },
+            "ask": {
+              "fr": "Crée un composant carte avec titre, texte et image.",
+              "en": "Create a card component with title, text and image."
+            },
+            "gain": {
+              "fr": "Un composant prêt à tester.",
+              "en": "A component ready to try."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "design"
+          },
+          {
+            "title": {
+              "fr": "Un composant avec options",
+              "en": "A component with options"
+            },
+            "ask": {
+              "fr": "Ajoute une variante sombre et claire au composant bannière.",
+              "en": "Add a dark and light variant to the banner component."
+            },
+            "gain": {
+              "fr": "Des options pour les designers.",
+              "en": "Options for designers."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "form"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Liste les propriétés voulues",
+              "en": "List the wanted properties"
+            },
+            "fr": "Dis quelles propriétés les designers doivent régler : elles deviennent des champs.",
+            "en": "Say which properties designers must set: they become fields.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/component-scaffold",
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Le composant perd son déploiement ?",
+              "en": "The component loses its deployment?"
+            },
+            "fr": "Renommer le fichier de définition après un déploiement crée un nouveau composant.",
+            "en": "Renaming the definition file after a deployment creates a new component.",
+            "workaround": {
+              "fr": "Choisis le nom avant le premier déploiement.",
+              "en": "Pick the name before the first deployment."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/component-scaffold",
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow : skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          },
+          {
+            "label": "Webflow : dépôt du skill",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/component-scaffold"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il génère l'ossature d'un composant de code.",
+          "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It generates the skeleton of a code component."
+        },
+        "tagline": {
+          "fr": "Un composant, prêt pour Webflow.",
+          "en": "A component, ready for Webflow."
+        },
+        "without": {
+          "fr": "tu écris deux fichiers à la main.",
+          "en": "you write two files by hand."
+        },
+        "with": {
+          "fr": "l'assistant les génère ensemble.",
+          "en": "the assistant generates them together."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Il faut le CLI Webflow et un outil de code",
+            "en": "Needs the Webflow CLI and a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il écrit le composant React.",
+          "en": "It writes the React component."
+        },
+        {
+          "fr": "Il écrit le fichier de définition Webflow.",
+          "en": "It writes the Webflow definition file."
+        },
+        {
+          "fr": "Il expose les propriétés dans le Designer.",
+          "en": "It exposes the properties in the Designer."
+        }
+      ],
       "host_name": "Webflow"
     },
     {
@@ -29428,6 +31280,236 @@
         {
           "label": "Webflow — skills",
           "url": "https://developers.webflow.com/mcp/reference/skills"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [
+          "@emotion/cache",
+          "@emotion/react",
+          "@types/styled-components",
+          "@webflow/data-types",
+          "@webflow/emotion-utils",
+          "@webflow/react",
+          "@webflow/styled-components-utils",
+          "@webflow/webflow-cli",
+          "styled-components"
+        ],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 90,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-05-09",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-convert-component/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/convert-component/SKILL.md",
+        "license": "MIT",
+        "lines": 848
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/webflow-code-component:convert-component"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 1073,
+        "first_seen": "2026-03-11",
+        "audits": []
+      },
+      "display_name": {
+        "fr": "Convertir un composant React pour Webflow",
+        "en": "Convert a React component for Webflow"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "webflow",
+      "layout": "directory",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+        "en": "It runs Webflow CLI commands on your machine."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Ton React existant peut devenir un composant Webflow sans repartir de zéro. Ce skill fait correspondre ses propriétés.",
+          "en": "Your existing React can become a Webflow component without starting over. This skill maps its properties.",
+          "source": "https://developers.webflow.com/mcp/reference/skills"
+        },
+        "what": {
+          "fr": "L'assistant lit ton composant React. Il convertit ses propriétés TypeScript en types Webflow et écrit le fichier de définition.",
+          "en": "The assistant reads your React component. It converts its TypeScript props into Webflow types and writes the definition file."
+        },
+        "verify": {
+          "fr": "Donne-lui un composant React. Il doit montrer comment chaque propriété devient un champ Webflow.",
+          "en": "Give it a React component. It should show how each prop becomes a Webflow field."
+        },
+        "for": {
+          "fr": "Tu as déjà des composants React et veux les rendre utilisables dans Webflow.",
+          "en": "You already have React components and want to make them usable in Webflow."
+        },
+        "not_for": {
+          "fr": "Tu pars de zéro : le skill de génération crée un composant neuf.",
+          "en": "You start from scratch: the generation skill creates a new component."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/convert-component",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/convert-component"
+        },
+        "contains": [
+          {
+            "fr": "Lire le composant et ses propriétés.",
+            "en": "Reading the component and its props."
+          },
+          {
+            "fr": "Associer chaque propriété TypeScript à un type Webflow.",
+            "en": "Mapping each TypeScript prop to a Webflow type."
+          },
+          {
+            "fr": "Écrire le fichier de définition.",
+            "en": "Writing the definition file."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Certaines propriétés complexes n'ont pas d'équivalent direct.",
+            "en": "Some complex props have no direct equivalent."
+          },
+          {
+            "fr": "Les styles du site ne passent pas dans le composant.",
+            "en": "Site styles do not reach inside the component."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Un composant existant",
+              "en": "An existing component"
+            },
+            "ask": {
+              "fr": "Convertis mon composant Tarifs pour l'utiliser dans Webflow.",
+              "en": "Convert my Pricing component to use it in Webflow."
+            },
+            "gain": {
+              "fr": "Un composant réutilisé.",
+              "en": "A component reused."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "task"
+          },
+          {
+            "title": {
+              "fr": "Une bibliothèque entière",
+              "en": "A whole library"
+            },
+            "ask": {
+              "fr": "Convertis tous les composants du dossier components.",
+              "en": "Convert all the components in the components folder."
+            },
+            "gain": {
+              "fr": "Un lot converti.",
+              "en": "A batch converted."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "data"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Commence par un composant simple",
+              "en": "Start with a simple component"
+            },
+            "fr": "Un bouton ou une carte montrent vite si la correspondance te convient.",
+            "en": "A button or card quickly shows whether the mapping suits you.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/convert-component",
+            "icon": "refine"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Une propriété n'est pas convertie ?",
+              "en": "A prop is not converted?"
+            },
+            "fr": "Les types complexes ou les fonctions n'ont pas de champ Webflow.",
+            "en": "Complex types or functions have no Webflow field.",
+            "workaround": {
+              "fr": "Remplace-les par des valeurs simples avant de convertir.",
+              "en": "Replace them with simple values before converting."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/convert-component",
+            "icon": "limit"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow : skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          },
+          {
+            "label": "Webflow : dépôt du skill",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/convert-component"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il aide à faire passer du code React existant dans Webflow.",
+          "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It helps bring existing React code into Webflow."
+        },
+        "tagline": {
+          "fr": "Du React existant, pour Webflow.",
+          "en": "Existing React, for Webflow."
+        },
+        "without": {
+          "fr": "tu réécris chaque composant.",
+          "en": "you rewrite each component."
+        },
+        "with": {
+          "fr": "l'assistant adapte ceux que tu as.",
+          "en": "the assistant adapts the ones you have."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Il faut le CLI Webflow et un outil de code",
+            "en": "Needs the Webflow CLI and a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il lit ton composant React.",
+          "en": "It reads your React component."
+        },
+        {
+          "fr": "Il convertit les propriétés en types Webflow.",
+          "en": "It converts props into Webflow types."
+        },
+        {
+          "fr": "Il écrit le fichier de définition.",
+          "en": "It writes the definition file."
         }
       ],
       "host_name": "Webflow"
@@ -29490,6 +31572,248 @@
           "url": "https://developers.webflow.com/mcp/reference/skills"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-05-09",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-custom-code-management/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/custom-code-management/SKILL.md",
+        "license": "MIT",
+        "lines": 88
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/custom-code-management"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 353,
+        "first_seen": "2026-01-21",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/custom-code-management/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/custom-code-management/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/custom-code-management/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Gérer le code personnalisé de ton site Webflow",
+        "en": "Manage the custom code of your Webflow site"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "webflow",
+      "layout": "directory",
+      "audience": "everyone",
+      "risk": {
+        "level": "network",
+        "fr": "Il modifie le code de ton site ou d'une page : retirer tout demande d'écrire « delete all ».",
+        "en": "It edits your site's or a page's code: removing everything needs you to type “delete all”."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Un script de suivi à ajouter, un autre à retirer : ce skill le fait sans ouvrir les réglages. Il demande un mot précis avant de tout supprimer.",
+          "en": "A tracking script to add, another to remove: this skill does it without opening the settings. It asks for a precise word before deleting everything.",
+          "source": "https://developers.webflow.com/mcp/reference/skills"
+        },
+        "what": {
+          "fr": "L'assistant liste les scripts de ton site ou d'une page. Il ajoute, relit ou retire des scripts, après avoir présenté son plan et obtenu ta confirmation.",
+          "en": "The assistant lists the scripts of your site or a page. It adds, reviews or removes scripts, after presenting its plan and getting your confirmation."
+        },
+        "verify": {
+          "fr": "Demande de lister les scripts de ton site. Il doit les afficher avant de proposer de modifier quoi que ce soit.",
+          "en": "Ask to list your site's scripts. It should show them before offering to change anything."
+        },
+        "for": {
+          "fr": "Tu ajoutes des scripts de mesure ou de chat à ton site Webflow et veux un contrôle clair.",
+          "en": "You add measurement or chat scripts to your Webflow site and want clear control."
+        },
+        "not_for": {
+          "fr": "Tu veux écrire un composant en code : les skills de composants le font.",
+          "en": "You want to write a component in code: the component skills do that."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/custom-code-management",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/custom-code-management"
+        },
+        "contains": [
+          {
+            "fr": "Lister les scripts d'un site ou d'une page.",
+            "en": "Listing the scripts of a site or a page."
+          },
+          {
+            "fr": "Ajouter un script en ligne, de taille limitée.",
+            "en": "Adding an inline script, within a size limit."
+          },
+          {
+            "fr": "Présenter un plan et attendre ta confirmation avant toute modification.",
+            "en": "Presenting a plan and waiting for your confirmation before any change."
+          },
+          {
+            "fr": "Retirer des scripts, avec un mot précis pour tout supprimer.",
+            "en": "Removing scripts, with a precise word to delete everything."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il n'y a pas de suppression sélective : tout supprimer retire tous les scripts.",
+            "en": "There is no selective delete: deleting all removes every script."
+          },
+          {
+            "fr": "La taille d'un script en ligne est limitée.",
+            "en": "An inline script has a size limit."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Ajouter un suivi",
+              "en": "Adding tracking"
+            },
+            "ask": {
+              "fr": "Ajoute ce script de mesure d'audience à tout mon site.",
+              "en": "Add this audience measurement script to my whole site."
+            },
+            "gain": {
+              "fr": "Un script posé sans toucher aux réglages.",
+              "en": "A script added without opening settings."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "web"
+          },
+          {
+            "title": {
+              "fr": "Faire le ménage",
+              "en": "Cleaning up"
+            },
+            "ask": {
+              "fr": "Montre-moi les scripts de la page d'accueil et dis-moi lesquels sont obsolètes.",
+              "en": "Show me the home page scripts and tell me which are obsolete."
+            },
+            "gain": {
+              "fr": "Un site plus propre.",
+              "en": "A cleaner site."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "search"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Liste avant de supprimer",
+              "en": "List before deleting"
+            },
+            "fr": "Supprimer tout ne se fait pas script par script : regarde la liste avant de confirmer.",
+            "en": "Delete-all does not work script by script: look at the list before confirming.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/custom-code-management",
+            "icon": "confirm"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Tous mes scripts ont disparu ?",
+              "en": "All my scripts are gone?"
+            },
+            "fr": "Le retrait supprime tous les scripts du site ou de la page, pas un seul.",
+            "en": "The removal deletes every script of the site or page, not just one.",
+            "workaround": {
+              "fr": "Fais lister les scripts d'abord, et garde une copie de ceux à conserver.",
+              "en": "List the scripts first, and keep a copy of those to keep."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/custom-code-management",
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow : skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          },
+          {
+            "label": "Webflow : dépôt du skill",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/custom-code-management"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il t'aide à gérer le code ajouté à ton site.",
+          "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It helps you manage the code added to your site."
+        },
+        "tagline": {
+          "fr": "Les scripts de ton site, sous contrôle.",
+          "en": "Your site's scripts, under control."
+        },
+        "without": {
+          "fr": "tu fouilles les réglages pour retrouver un script.",
+          "en": "you dig through settings to find a script."
+        },
+        "with": {
+          "fr": "l'assistant les liste et les change avec ton accord.",
+          "en": "the assistant lists them and changes them with your approval."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Il faut Webflow MCP et un outil de code",
+            "en": "Needs Webflow MCP and a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il liste les scripts d'un site ou d'une page.",
+          "en": "It lists the scripts of a site or a page."
+        },
+        {
+          "fr": "Il ajoute ou relit un script après ta confirmation.",
+          "en": "It adds or reviews a script after your confirmation."
+        },
+        {
+          "fr": "Il demande « delete all » avant de tout retirer.",
+          "en": "It asks for “delete all” before removing everything."
+        }
+      ],
       "host_name": "Webflow"
     },
     {
@@ -29548,6 +31872,233 @@
         {
           "label": "Webflow — skills",
           "url": "https://developers.webflow.com/mcp/reference/skills"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [
+          "@webflow/cli",
+          "Dependencies",
+          "complete",
+          "installed",
+          "packages)",
+          "✓"
+        ],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 90,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-05-09",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-designer-extensions/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/designer-extension-command/SKILL.md",
+        "license": "MIT",
+        "lines": 682
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/webflow-cli:designer-extension"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 1095,
+        "first_seen": "2026-03-11",
+        "audits": []
+      },
+      "display_name": {
+        "fr": "Créer une extension pour le Designer Webflow",
+        "en": "Build an extension for the Webflow Designer"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "webflow",
+      "layout": "directory",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+        "en": "It runs Webflow CLI commands on your machine."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Une extension du Designer se construit, se sert en local, puis se charge dans ton site. Ce skill enchaîne ces commandes.",
+          "en": "A Designer extension is built, served locally, then loaded into your site. This skill chains those commands.",
+          "source": "https://developers.webflow.com/mcp/reference/skills"
+        },
+        "what": {
+          "fr": "L'assistant liste les modèles et initialise l'extension. Il la compile et la sert en local pour que tu l'essaies.",
+          "en": "The assistant lists the templates and initializes the extension. It builds and serves it locally so you can try it."
+        },
+        "verify": {
+          "fr": "Demande les modèles disponibles. Il doit les lister avant d'initialiser un projet.",
+          "en": "Ask for the available templates. It should list them before initializing a project."
+        },
+        "for": {
+          "fr": "Tu crées une extension qui s'ajoute au Designer et veux un cadre de départ.",
+          "en": "You build an extension that adds to the Designer and want a starting frame."
+        },
+        "not_for": {
+          "fr": "Tu crées un composant de code : les skills de composants sont faits pour cela.",
+          "en": "You build a code component: the component skills are made for that."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/designer-extension-command",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/designer-extension-command"
+        },
+        "contains": [
+          {
+            "fr": "Lister les modèles : par défaut, React et TypeScript.",
+            "en": "Listing the templates: default, React and TypeScript."
+          },
+          {
+            "fr": "Initialiser le projet d'extension.",
+            "en": "Initializing the extension project."
+          },
+          {
+            "fr": "Compiler l'extension et la servir en local.",
+            "en": "Building the extension and serving it locally."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il passe par le terminal et n'utilise pas Webflow MCP.",
+            "en": "It goes through the terminal and does not use Webflow MCP."
+          },
+          {
+            "fr": "Le serveur local ne tourne que le temps de ta session.",
+            "en": "The local server only runs for the length of your session."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Une première extension",
+              "en": "A first extension"
+            },
+            "ask": {
+              "fr": "Crée une extension de Designer avec le modèle React.",
+              "en": "Create a Designer extension with the React template."
+            },
+            "gain": {
+              "fr": "Une extension qui démarre.",
+              "en": "An extension that starts."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "form"
+          },
+          {
+            "title": {
+              "fr": "Essayer en local",
+              "en": "Trying it locally"
+            },
+            "ask": {
+              "fr": "Compile l'extension et sers-la en local.",
+              "en": "Build the extension and serve it locally."
+            },
+            "gain": {
+              "fr": "Un essai avant publication.",
+              "en": "A trial before release."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "web"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Choisis le modèle au départ",
+              "en": "Pick the template first"
+            },
+            "fr": "Le modèle fixe le langage du projet : décide avant d'initialiser.",
+            "en": "The template sets the project language: decide before initializing.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/designer-extension-command",
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "L'extension n'apparaît pas ?",
+              "en": "The extension does not show up?"
+            },
+            "fr": "Le serveur local doit tourner et l'adresse doit être chargée dans le Designer.",
+            "en": "The local server must be running and its address loaded in the Designer.",
+            "workaround": {
+              "fr": "Relance le serveur, puis recharge l'extension dans le Designer.",
+              "en": "Restart the server, then reload the extension in the Designer."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/designer-extension-command",
+            "icon": "session"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow : skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          },
+          {
+            "label": "Webflow : dépôt du skill",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/designer-extension-command"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il t'accompagne pour construire une extension du Designer.",
+          "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It guides you through building a Designer extension."
+        },
+        "tagline": {
+          "fr": "Une extension, du modèle à l'essai.",
+          "en": "An extension, from template to trial."
+        },
+        "without": {
+          "fr": "tu assembles le projet seul.",
+          "en": "you assemble the project alone."
+        },
+        "with": {
+          "fr": "l'assistant te donne un cadre prêt.",
+          "en": "the assistant gives you a ready frame."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Il faut le CLI Webflow et un outil de code",
+            "en": "Needs the Webflow CLI and a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il liste les modèles d'extension.",
+          "en": "It lists the extension templates."
+        },
+        {
+          "fr": "Il initialise le projet.",
+          "en": "It initializes the project."
+        },
+        {
+          "fr": "Il compile et sert l'extension en local.",
+          "en": "It builds and serves the extension locally."
         }
       ],
       "host_name": "Webflow"
@@ -29610,6 +32161,228 @@
           "url": "https://developers.webflow.com/mcp/reference/skills"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [
+          "@webflow/webflow-cli"
+        ],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 90,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-05-09",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-devlink-commands/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/devlink-command/SKILL.md",
+        "license": "MIT",
+        "lines": 886
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/webflow-cli:devlink"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 1075,
+        "first_seen": "2026-03-11",
+        "audits": []
+      },
+      "display_name": {
+        "fr": "Exporter des composants Webflow vers React",
+        "en": "Export Webflow components to React"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "webflow",
+      "layout": "directory",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+        "en": "It runs Webflow CLI commands on your machine."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "DevLink fait passer les composants du Designer dans ton code React. Ce skill lance la synchronisation et t'explique ce qu'elle écrit.",
+          "en": "DevLink brings Designer components into your React code. This skill runs the sync and explains what it writes.",
+          "source": "https://developers.webflow.com/mcp/reference/skills"
+        },
+        "what": {
+          "fr": "L'assistant configure DevLink dans ton projet React ou Next.js. Il lance la synchronisation pour récupérer les composants du Designer.",
+          "en": "The assistant configures DevLink in your React or Next.js project. It runs the sync to pull the Designer components."
+        },
+        "verify": {
+          "fr": "Demande de synchroniser DevLink. Il doit d'abord vérifier la configuration du projet.",
+          "en": "Ask to sync DevLink. It should first check the project configuration."
+        },
+        "for": {
+          "fr": "Tu relies un site Webflow à une app React ou Next.js et veux réutiliser les composants.",
+          "en": "You connect a Webflow site to a React or Next.js app and want to reuse the components."
+        },
+        "not_for": {
+          "fr": "Tu veux faire l'inverse, envoyer du code dans Webflow : vois les skills de composants de code.",
+          "en": "You want the opposite, sending code to Webflow: see the code component skills."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/devlink-command",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/devlink-command"
+        },
+        "contains": [
+          {
+            "fr": "Configurer DevLink dans le projet.",
+            "en": "Configuring DevLink in the project."
+          },
+          {
+            "fr": "Lancer la synchronisation des composants.",
+            "en": "Running the component sync."
+          },
+          {
+            "fr": "Expliquer les fichiers générés.",
+            "en": "Explaining the generated files."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "La synchronisation écrase les fichiers générés précédents.",
+            "en": "The sync overwrites the previously generated files."
+          },
+          {
+            "fr": "Il demande de l'authentification avant d'agir.",
+            "en": "It asks for authentication before acting."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Une première synchronisation",
+              "en": "A first sync"
+            },
+            "ask": {
+              "fr": "Configure DevLink dans mon projet Next.js et synchronise.",
+              "en": "Configure DevLink in my Next.js project and sync."
+            },
+            "gain": {
+              "fr": "Des composants dans ton code.",
+              "en": "Components in your code."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "data"
+          },
+          {
+            "title": {
+              "fr": "Mettre à jour après un changement",
+              "en": "Updating after a change"
+            },
+            "ask": {
+              "fr": "Resynchronise les composants après ma modification dans le Designer.",
+              "en": "Resync the components after my change in the Designer."
+            },
+            "gain": {
+              "fr": "Un code qui suit le design.",
+              "en": "Code that follows the design."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "task"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Ne modifie pas les fichiers générés",
+              "en": "Do not edit generated files"
+            },
+            "fr": "Une synchronisation les réécrit : place tes changements ailleurs.",
+            "en": "A sync rewrites them: put your changes elsewhere.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/devlink-command",
+            "icon": "confirm"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Mes retouches ont disparu ?",
+              "en": "My edits are gone?"
+            },
+            "fr": "La synchronisation réécrit les fichiers générés par DevLink.",
+            "en": "The sync rewrites the files generated by DevLink.",
+            "workaround": {
+              "fr": "Garde ton code dans des fichiers à toi, hors du dossier généré.",
+              "en": "Keep your code in your own files, outside the generated folder."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/devlink-command",
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow : skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          },
+          {
+            "label": "Webflow : dépôt du skill",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/devlink-command"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il relie ton site Webflow à ton code React.",
+          "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It links your Webflow site to your React code."
+        },
+        "tagline": {
+          "fr": "Du Designer vers ton code.",
+          "en": "From the Designer to your code."
+        },
+        "without": {
+          "fr": "tu recopies les composants.",
+          "en": "you copy the components over."
+        },
+        "with": {
+          "fr": "l'assistant les synchronise.",
+          "en": "the assistant syncs them."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Il faut le CLI Webflow et un outil de code",
+            "en": "Needs the Webflow CLI and a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il configure DevLink dans ton projet.",
+          "en": "It configures DevLink in your project."
+        },
+        {
+          "fr": "Il synchronise les composants du Designer.",
+          "en": "It syncs the Designer components."
+        },
+        {
+          "fr": "Il explique les fichiers générés.",
+          "en": "It explains the generated files."
+        }
+      ],
       "host_name": "Webflow"
     },
     {
@@ -29668,6 +32441,248 @@
         {
           "label": "Webflow — skills",
           "url": "https://developers.webflow.com/mcp/reference/skills"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-07-19",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-flowkit-naming/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/flowkit-naming/SKILL.md",
+        "license": "MIT",
+        "lines": 946
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/flowkit-naming"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 304,
+        "first_seen": "2026-01-21",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/flowkit-naming/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/flowkit-naming/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/flowkit-naming/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Nommer tes classes CSS selon Flowkit",
+        "en": "Name your CSS classes the Flowkit way"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "webflow",
+      "layout": "directory",
+      "audience": "everyone",
+      "risk": {
+        "level": "network",
+        "fr": "Il renomme des classes dans ton site Webflow, après ta confirmation.",
+        "en": "It renames classes in your Webflow site, after your confirmation."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Des noms de classes qui suivent une règle, ce sont des sites plus faciles à reprendre. Ce skill applique Flowkit ou vérifie tes noms.",
+          "en": "Class names that follow a rule make sites easier to take over. This skill applies Flowkit or checks your names.",
+          "source": "https://developers.webflow.com/mcp/reference/skills"
+        },
+        "what": {
+          "fr": "L'assistant relit les noms de classes de ta page ou de ton site. Il propose les noms conformes à Flowkit, puis les applique si tu confirmes.",
+          "en": "The assistant reads the class names of your page or site. It proposes Flowkit-compliant names, then applies them if you confirm."
+        },
+        "verify": {
+          "fr": "Demande de vérifier les noms de classes d'une page. Il doit lister les écarts à Flowkit avant d'appliquer quoi que ce soit.",
+          "en": "Ask to check a page's class names. It should list the deviations from Flowkit before applying anything."
+        },
+        "for": {
+          "fr": "Tu construis ou reprends un site Webflow et veux des noms de classes cohérents.",
+          "en": "You build or take over a Webflow site and want consistent class names."
+        },
+        "not_for": {
+          "fr": "Tu veux changer le design d'un site : ce skill ne touche qu'aux noms.",
+          "en": "You want to change a site's design: this skill only touches names."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/flowkit-naming",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/flowkit-naming"
+        },
+        "contains": [
+          {
+            "fr": "Relire les noms de classes d'une page ou d'un site.",
+            "en": "Reading the class names of a page or site."
+          },
+          {
+            "fr": "Proposer des noms conformes à Flowkit.",
+            "en": "Proposing names compliant with Flowkit."
+          },
+          {
+            "fr": "Appliquer les changements après ta confirmation.",
+            "en": "Applying the changes after your confirmation."
+          },
+          {
+            "fr": "Demander ton accord sur la taille du lot quand les éléments sont nombreux.",
+            "en": "Asking your approval on the batch size when there are many elements."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Les noms excluent espaces, tirets bas et caractères spéciaux.",
+            "en": "Names exclude spaces, underscores and special characters."
+          },
+          {
+            "fr": "Certaines actions demandent que le Designer soit ouvert sur la page.",
+            "en": "Some actions need the Designer open on the page."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Vérifier une page",
+              "en": "Checking a page"
+            },
+            "ask": {
+              "fr": "Vérifie si les classes de la page d'accueil respectent Flowkit.",
+              "en": "Check whether the home page classes follow Flowkit."
+            },
+            "gain": {
+              "fr": "Des écarts repérés avant de corriger.",
+              "en": "Deviations spotted before fixing."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "search"
+          },
+          {
+            "title": {
+              "fr": "Remettre de l'ordre",
+              "en": "Tidying up"
+            },
+            "ask": {
+              "fr": "Renomme les classes de la section héros selon Flowkit, après m'avoir montré la liste.",
+              "en": "Rename the hero section classes to Flowkit, after showing me the list."
+            },
+            "gain": {
+              "fr": "Des classes enfin cohérentes.",
+              "en": "Classes finally consistent."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "design"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Commence par une page",
+              "en": "Start with one page"
+            },
+            "fr": "Essaie la règle sur une page avant de l'étendre à tout le site.",
+            "en": "Try the rule on one page before extending it to the whole site.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/flowkit-naming",
+            "icon": "refine"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Le Designer n'est pas connecté ?",
+              "en": "The Designer is not connected?"
+            },
+            "fr": "Pour agir sur la page ouverte, le Designer doit être relié à l'assistant.",
+            "en": "To act on the open page, the Designer must be connected to the assistant.",
+            "workaround": {
+              "fr": "Ouvre le Designer sur la page et relance la demande.",
+              "en": "Open the Designer on the page and repeat the request."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/flowkit-naming",
+            "icon": "session"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow : skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          },
+          {
+            "label": "Webflow : dépôt du skill",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/flowkit-naming"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il t'aide à garder des noms de classes propres.",
+          "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It helps you keep class names clean."
+        },
+        "tagline": {
+          "fr": "Des classes bien nommées, partout.",
+          "en": "Well-named classes, everywhere."
+        },
+        "without": {
+          "fr": "chaque classe est nommée à la volée.",
+          "en": "each class is named on the fly."
+        },
+        "with": {
+          "fr": "l'assistant suit une règle claire.",
+          "en": "the assistant follows a clear rule."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Il faut Webflow MCP et un outil de code",
+            "en": "Needs Webflow MCP and a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il relit les noms de classes d'une page ou d'un site.",
+          "en": "It reads the class names of a page or site."
+        },
+        {
+          "fr": "Il propose des noms conformes à Flowkit.",
+          "en": "It proposes Flowkit-compliant names."
+        },
+        {
+          "fr": "Il applique les changements après ta confirmation.",
+          "en": "It applies the changes after your confirmation."
         }
       ],
       "host_name": "Webflow"
@@ -30394,6 +33409,244 @@
           "url": "https://developers.webflow.com/mcp/reference/skills"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-05-09",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-site-activity-log/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/site-activity/SKILL.md",
+        "license": "MIT",
+        "lines": 448
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/site-activity"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 83,
+        "first_seen": "2026-04-21",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/site-activity/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/site-activity/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/site-activity/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Lire le journal d'activité de ton site Webflow",
+        "en": "Read the activity log of your Webflow site"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "webflow",
+      "layout": "directory",
+      "audience": "everyone",
+      "risk": {
+        "level": "read_only",
+        "fr": "Il lit le journal d'activité sans rien modifier.",
+        "en": "It reads the activity log without changing anything."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Qui a modifié quoi, et quand ? Ce skill lit le journal de ton site et te le résume, filtré comme tu veux.",
+          "en": "Who changed what, and when? This skill reads your site's log and sums it up, filtered the way you want.",
+          "source": "https://developers.webflow.com/mcp/reference/skills"
+        },
+        "what": {
+          "fr": "L'assistant lit le journal d'activité de ton site Webflow. Il le résume et le filtre par personne, période ou type d'événement.",
+          "en": "The assistant reads your Webflow site's activity log. It sums it up and filters it by person, period or event type."
+        },
+        "verify": {
+          "fr": "Demande ce qui a changé sur ton site cette semaine. Il doit résumer le journal par type d'événement.",
+          "en": "Ask what changed on your site this week. It should sum up the log by event type."
+        },
+        "for": {
+          "fr": "Tu travailles à plusieurs sur un site et veux savoir qui a touché à quoi.",
+          "en": "You work with others on a site and want to know who touched what."
+        },
+        "not_for": {
+          "fr": "Tu veux annuler un changement : ce skill lit le journal, il ne revient pas en arrière.",
+          "en": "You want to undo a change: this skill reads the log, it does not roll back."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/site-activity",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-activity"
+        },
+        "contains": [
+          {
+            "fr": "Résumer le journal d'activité de ton site.",
+            "en": "Summing up your site's activity log."
+          },
+          {
+            "fr": "Filtrer par personne, période ou type d'événement.",
+            "en": "Filtering by person, period or event type."
+          },
+          {
+            "fr": "Montrer pages, éléments CMS, composants et branches modifiés.",
+            "en": "Showing changed pages, CMS items, components and branches."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il lit seulement : aucune modification ni suppression.",
+            "en": "It only reads: no edits and no deletions."
+          },
+          {
+            "fr": "Il reste en lecture : il n'annule aucun changement.",
+            "en": "It stays read-only: it undoes no change."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Bilan de la semaine",
+              "en": "The week's recap"
+            },
+            "ask": {
+              "fr": "Résume l'activité de mon site cette semaine, par personne.",
+              "en": "Sum up my site's activity this week, by person."
+            },
+            "gain": {
+              "fr": "Une semaine de changements en clair.",
+              "en": "A week of changes made clear."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "week"
+          },
+          {
+            "title": {
+              "fr": "Enquêter sur une suppression",
+              "en": "Looking into a deletion"
+            },
+            "ask": {
+              "fr": "Qui a supprimé la page Tarifs, et quand ?",
+              "en": "Who deleted the Pricing page, and when?"
+            },
+            "gain": {
+              "fr": "Une réponse sans fouiller.",
+              "en": "An answer without digging."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "search"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Donne une période",
+              "en": "Give a period"
+            },
+            "fr": "Une période claire donne un résumé plus utile qu'un journal entier.",
+            "en": "A clear period gives a more useful summary than the whole log.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-activity",
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Le journal semble incomplet ?",
+              "en": "The log looks incomplete?"
+            },
+            "fr": "Une lecture du journal ne renvoie qu'un nombre limité d'événements.",
+            "en": "One reading of the log only returns a limited number of events.",
+            "workaround": {
+              "fr": "Resserre la période ou le type d'événement, puis relance.",
+              "en": "Narrow the period or event type, then retry."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-activity",
+            "icon": "limit"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow : skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          },
+          {
+            "label": "Webflow : dépôt du skill",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-activity"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il t'aide à relire l'historique de ton site.",
+          "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It helps you reread your site's history."
+        },
+        "tagline": {
+          "fr": "L'historique de ton site, en clair.",
+          "en": "Your site's history, made clear."
+        },
+        "without": {
+          "fr": "tu parcours le journal ligne par ligne.",
+          "en": "you read the log line by line."
+        },
+        "with": {
+          "fr": "l'assistant le résume et le filtre.",
+          "en": "the assistant sums it up and filters it."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Il faut Webflow MCP et un outil de code",
+            "en": "Needs Webflow MCP and a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il résume le journal d'activité de ton site.",
+          "en": "It sums up your site's activity log."
+        },
+        {
+          "fr": "Il filtre par personne, période ou événement.",
+          "en": "It filters by person, period or event."
+        },
+        {
+          "fr": "Il lit seulement, sans rien modifier.",
+          "en": "It only reads, changing nothing."
+        }
+      ],
       "host_name": "Webflow"
     },
     {
@@ -30454,6 +33707,230 @@
           "url": "https://developers.webflow.com/mcp/reference/skills"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [
+          "@webflow/data-types",
+          "@webflow/react",
+          "@webflow/webflow-cli"
+        ],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 90,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-05-09",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-troubleshoot-code-component-deployment/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/troubleshoot-deploy/SKILL.md",
+        "license": "MIT",
+        "lines": 164
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/webflow-code-component:troubleshoot-deploy"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 1049,
+        "first_seen": "2026-03-11",
+        "audits": []
+      },
+      "display_name": {
+        "fr": "Comprendre un échec de déploiement de composants",
+        "en": "Understand a component deployment failure"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "webflow",
+      "layout": "directory",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+        "en": "It runs Webflow CLI commands on your machine."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Un envoi raté affiche un message cryptique. Ce skill le rattache à une cause connue et à sa correction.",
+          "en": "A failed upload shows a cryptic message. This skill ties it to a known cause and its fix.",
+          "source": "https://developers.webflow.com/mcp/reference/skills"
+        },
+        "what": {
+          "fr": "Tu colles l'erreur. L'assistant la classe (connexion, droits, module, syntaxe) puis propose la correction.",
+          "en": "You paste the error. The assistant sorts it (login, permissions, module, syntax) then proposes the fix."
+        },
+        "verify": {
+          "fr": "Colle une erreur de déploiement. Il doit nommer sa catégorie avant de proposer une correction.",
+          "en": "Paste a deployment error. It should name its category before proposing a fix."
+        },
+        "for": {
+          "fr": "Ton déploiement de composants échoue et tu veux comprendre pourquoi.",
+          "en": "Your component deployment fails and you want to understand why."
+        },
+        "not_for": {
+          "fr": "Le CLI lui-même ne marche pas : le skill de dépannage du CLI vient d'abord.",
+          "en": "The CLI itself does not work: the CLI troubleshooting skill comes first."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/troubleshoot-deploy",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/troubleshoot-deploy"
+        },
+        "contains": [
+          {
+            "fr": "Classer l'erreur : connexion, droits, module, syntaxe.",
+            "en": "Sorting the error: login, permissions, module, syntax."
+          },
+          {
+            "fr": "Proposer la correction adaptée.",
+            "en": "Proposing the matching fix."
+          },
+          {
+            "fr": "Relancer le déploiement après correction.",
+            "en": "Rerunning the deployment after the fix."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il couvre les erreurs courantes, pas tous les cas.",
+            "en": "It covers common errors, not every case."
+          },
+          {
+            "fr": "Il lance des commandes du CLI sur ta machine.",
+            "en": "It runs CLI commands on your machine."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Une erreur de droits",
+              "en": "A permissions error"
+            },
+            "ask": {
+              "fr": "Mon déploiement dit que je n'ai pas les droits, que faire ?",
+              "en": "My deployment says I lack permissions, what now?"
+            },
+            "gain": {
+              "fr": "Une cause nommée.",
+              "en": "A named cause."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "search"
+          },
+          {
+            "title": {
+              "fr": "Un module introuvable",
+              "en": "A missing module"
+            },
+            "ask": {
+              "fr": "Le déploiement échoue avec un module introuvable.",
+              "en": "The deployment fails with a missing module."
+            },
+            "gain": {
+              "fr": "Un déploiement qui repart.",
+              "en": "A deployment that runs again."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "data"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Donne l'erreur entière",
+              "en": "Give the whole error"
+            },
+            "fr": "Les premières lignes ne suffisent pas : colle tout le message.",
+            "en": "The first lines are not enough: paste the whole message.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/troubleshoot-deploy",
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Le même échec revient ?",
+              "en": "The same failure comes back?"
+            },
+            "fr": "Une cause cachée peut rester après une première correction.",
+            "en": "A hidden cause can remain after a first fix.",
+            "workaround": {
+              "fr": "Relance en mode détaillé et colle le nouveau message.",
+              "en": "Rerun in verbose mode and paste the new message."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/troubleshoot-deploy",
+            "icon": "limit"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow : skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          },
+          {
+            "label": "Webflow : dépôt du skill",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/troubleshoot-deploy"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il t'aide à lire les erreurs de déploiement.",
+          "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It helps you read deployment errors."
+        },
+        "tagline": {
+          "fr": "Une erreur, une cause, une correction.",
+          "en": "An error, a cause, a fix."
+        },
+        "without": {
+          "fr": "tu déchiffres le message seul.",
+          "en": "you decipher the message alone."
+        },
+        "with": {
+          "fr": "l'assistant le rattache à une cause.",
+          "en": "the assistant ties it to a cause."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Il faut le CLI Webflow et un outil de code",
+            "en": "Needs the Webflow CLI and a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il classe l'erreur par catégorie.",
+          "en": "It sorts the error by category."
+        },
+        {
+          "fr": "Il propose la correction adaptée.",
+          "en": "It proposes the matching fix."
+        },
+        {
+          "fr": "Il relance le déploiement après correction.",
+          "en": "It reruns the deployment after the fix."
+        }
+      ],
       "host_name": "Webflow"
     },
     {
@@ -30512,6 +33989,233 @@
         {
           "label": "Webflow — skills",
           "url": "https://developers.webflow.com/mcp/reference/skills"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [
+          "@webflow/react",
+          "@webflow/styled-components-utils"
+        ],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 90,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-05-09",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-validate-code-components/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/pre-deploy-check/SKILL.md",
+        "license": "MIT",
+        "lines": 569
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/webflow-code-component:pre-deploy-check"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 1065,
+        "first_seen": "2026-03-11",
+        "audits": []
+      },
+      "display_name": {
+        "fr": "Contrôler tes composants avant le déploiement",
+        "en": "Check your components before deployment"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "webflow",
+      "layout": "directory",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+        "en": "It runs Webflow CLI commands on your machine."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Mieux vaut trouver un problème avant l'envoi qu'après. Ce skill passe en revue taille, dépendances, propriétés et styles avant de partager.",
+          "en": "Better to find a problem before the upload than after. This skill reviews size, dependencies, props and styles before sharing.",
+          "source": "https://developers.webflow.com/mcp/reference/skills"
+        },
+        "what": {
+          "fr": "L'assistant contrôle la taille du paquet, les dépendances, les propriétés et la compatibilité avec le rendu serveur. Il signale aussi les styles incompatibles.",
+          "en": "The assistant checks bundle size, dependencies, props and server-rendering compatibility. It also flags incompatible styles."
+        },
+        "verify": {
+          "fr": "Demande de valider ta bibliothèque. Il doit rendre une liste de points à corriger sans rien envoyer.",
+          "en": "Ask to validate your library. It should return a list of points to fix without uploading anything."
+        },
+        "for": {
+          "fr": "Tu t'apprêtes à partager des composants de code et veux éviter un échec au déploiement.",
+          "en": "You are about to share code components and want to avoid a deployment failure."
+        },
+        "not_for": {
+          "fr": "Le déploiement a déjà échoué : le skill de dépannage lit l'erreur.",
+          "en": "The deployment already failed: the troubleshooting skill reads the error."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/pre-deploy-check",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/pre-deploy-check"
+        },
+        "contains": [
+          {
+            "fr": "Mesurer la taille du paquet.",
+            "en": "Measuring the bundle size."
+          },
+          {
+            "fr": "Contrôler dépendances et propriétés.",
+            "en": "Checking dependencies and props."
+          },
+          {
+            "fr": "Vérifier la compatibilité avec le rendu serveur.",
+            "en": "Checking server-rendering compatibility."
+          },
+          {
+            "fr": "Signaler les styles du site qui ne passent pas.",
+            "en": "Flagging site styles that do not carry over."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Les classes du site ne s'appliquent pas dans le composant.",
+            "en": "Site classes do not apply inside the component."
+          },
+          {
+            "fr": "Il contrôle et ne corrige pas tout seul.",
+            "en": "It checks and does not fix on its own."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Avant un partage",
+              "en": "Before sharing"
+            },
+            "ask": {
+              "fr": "Valide ma bibliothèque avant de la partager.",
+              "en": "Validate my library before sharing it."
+            },
+            "gain": {
+              "fr": "Un envoi sans mauvaise surprise.",
+              "en": "An upload without surprises."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "search"
+          },
+          {
+            "title": {
+              "fr": "Un paquet trop lourd",
+              "en": "A bundle that is too heavy"
+            },
+            "ask": {
+              "fr": "Pourquoi ma bibliothèque est-elle si lourde ?",
+              "en": "Why is my library so heavy?"
+            },
+            "gain": {
+              "fr": "La source du poids repérée.",
+              "en": "The source of weight found."
+            },
+            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "icon": "data"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Lance le contrôle avant chaque envoi",
+              "en": "Run the check before each upload"
+            },
+            "fr": "Un contrôle rapide évite un déploiement raté et son nettoyage.",
+            "en": "A quick check avoids a failed deployment and its cleanup.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/pre-deploy-check",
+            "icon": "confirm"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Le style ne s'applique pas ?",
+              "en": "The style does not apply?"
+            },
+            "fr": "Le composant vit dans un espace isolé : les classes du site n'y entrent pas.",
+            "en": "The component lives in an isolated space: site classes do not enter.",
+            "workaround": {
+              "fr": "Écris les styles dans le composant lui-même.",
+              "en": "Write the styles inside the component itself."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/pre-deploy-check",
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow : skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          },
+          {
+            "label": "Webflow : dépôt du skill",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/pre-deploy-check"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il passe tes composants en revue avant leur envoi.",
+          "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It reviews your components before they are uploaded."
+        },
+        "tagline": {
+          "fr": "Un contrôle avant d'envoyer.",
+          "en": "A check before uploading."
+        },
+        "without": {
+          "fr": "tu découvres les problèmes au déploiement.",
+          "en": "you find problems at deployment."
+        },
+        "with": {
+          "fr": "l'assistant les repère avant l'envoi.",
+          "en": "the assistant spots them before the upload."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Il faut le CLI Webflow et un outil de code",
+            "en": "Needs the Webflow CLI and a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il mesure la taille du paquet.",
+          "en": "It measures the bundle size."
+        },
+        {
+          "fr": "Il contrôle dépendances et propriétés.",
+          "en": "It checks dependencies and props."
+        },
+        {
+          "fr": "Il signale les styles incompatibles.",
+          "en": "It flags incompatible styles."
         }
       ],
       "host_name": "Webflow"

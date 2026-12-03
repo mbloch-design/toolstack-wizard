@@ -33,7 +33,7 @@ describe("skills (step 5)", () => {
     // R4 (26/11/2026): Word, Excel and PowerPoint are for everyone too: nothing to install.
     // The eight skills of the scouting (26/11/2026) have nothing to install either.
     // 03/12/2026: the analysed no-code skills carry audience "everyone" even with an install row.
-    expect(everyone).toEqual(["accessibility-audit", "canva-create-flyer", "canva-resize-for-social-media", "design-critique", "docx", "figma-create-new-file", "figma-generate-diagram", "figma-spec", "figma-use-figjam", "figma-use-slides", "make-scenario-building", "make-scenario-explore", "make-scenario-operations", "make-scenario-reference", "notion-knowledge-capture", "notion-skills", "pdf", "pptx", "seo-audit", "site-audit", "skill-creator", "status-report", "theme-factory", "webflow-asset-audit", "webflow-cms-best-practices", "webflow-link-checker", "webflow-safe-publish", "xlsx", "zapier-build-workflows", "zapier-onboarding"]);
+    expect(everyone).toEqual(["accessibility-audit", "bulk-cms-update", "canva-create-flyer", "canva-resize-for-social-media", "design-critique", "docx", "figma-create-new-file", "figma-generate-diagram", "figma-spec", "figma-use-figjam", "figma-use-slides", "make-scenario-building", "make-scenario-explore", "make-scenario-operations", "make-scenario-reference", "notion-knowledge-capture", "notion-skills", "pdf", "pptx", "seo-audit", "site-audit", "skill-creator", "status-report", "theme-factory", "webflow-asset-audit", "webflow-cms-best-practices", "webflow-cms-collection-setup", "webflow-custom-code-management", "webflow-flowkit-naming", "webflow-link-checker", "webflow-safe-publish", "webflow-site-activity-log", "xlsx", "zapier-build-workflows", "zapier-onboarding"]);
   });
 });
 

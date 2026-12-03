@@ -352,7 +352,7 @@ export function validateSkillSheet(skill, { catalogSlugs, serverSlugs } = {}) {
   if ("layout" in (skill || {}) && skill.layout !== "directory") errors.push(`${at} : layout, « directory » ou absent`);
   if ("tags" in (skill || {}) && (!Array.isArray(skill.tags) || !skill.tags.every(isPair))) errors.push(`${at} : tags fr/en`);
   if ("metrics" in (skill || {})) {
-    const m = skill.metrics, url = /^https:\/\/www\.skills\.sh\/[\w.-]+\/[\w.-]+\/[\w.-]+$/;
+    const m = skill.metrics, url = /^https:\/\/www\.skills\.sh\/[\w.-]+\/[\w.-]+\/[\w.:-]+$/; // the third segment may hold a colon: Webflow's CLI skills are named « webflow-cli:cloud » on skills.sh
     if (!(DATE.test(m?.read_on || "") && url.test(m?.source?.url || "") && isText(m?.repo) && /^https:\/\/github\.com\//.test(m?.repo_url || "") && Number.isInteger(m?.installs) && m.installs >= 0 && DATE.test(m?.first_seen || "")
       && Array.isArray(m?.audits) && m.audits.every((x) => isText(x?.name) && ["pass", "warn", "fail"].includes(x?.result) && /^https:\/\/www\.skills\.sh\/[\w.-]+\/[\w.-]+\/[\w.-]+\/security\/(agent-trust-hub|socket|snyk)$/.test(x?.url || "") && (!("reason" in x) || isPair(x.reason)) && (!("audited_on" in x) || DATE.test(x.audited_on))))) errors.push(`${at} : metrics (read_on, source skills.sh, repo, repo_url, installs, first_seen, audits pass|warn|fail)`);
   }

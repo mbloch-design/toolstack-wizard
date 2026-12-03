@@ -55,5 +55,229 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [
+      "@webflow/data-types",
+      "@webflow/react",
+      "@webflow/webflow-cli"
+    ],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 90,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-05-09",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-component-scaffold/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/component-scaffold/SKILL.md",
+    "license": "MIT",
+    "lines": 490
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/webflow-code-component:component-scaffold"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 1077,
+    "first_seen": "2026-03-11",
+    "audits": []
+  },
+  "display_name": {
+    "fr": "Générer un composant de code Webflow",
+    "en": "Generate a Webflow code component"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "webflow",
+  "layout": "directory",
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+    "en": "It runs Webflow CLI commands on your machine."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Un composant Webflow, c'est un composant React et un fichier de définition. Ce skill génère les deux au bon endroit.",
+      "en": "A Webflow component is a React component plus a definition file. This skill generates both in the right place.",
+      "source": "https://developers.webflow.com/mcp/reference/skills"
+    },
+    "what": {
+      "fr": "Tu décris le composant voulu. L'assistant écrit le composant React et son fichier de définition Webflow, avec les propriétés exposées.",
+      "en": "You describe the component you want. The assistant writes the React component and its Webflow definition file, with the exposed properties."
+    },
+    "verify": {
+      "fr": "Demande un composant bouton avec un libellé modifiable. Il doit créer deux fichiers et lister les propriétés.",
+      "en": "Ask for a button component with an editable label. It should create two files and list the properties."
+    },
+    "for": {
+      "fr": "Tu crées un composant pour Webflow et veux la structure correcte du premier coup.",
+      "en": "You create a component for Webflow and want the right structure on the first try."
+    },
+    "not_for": {
+      "fr": "Tu as déjà un composant React : le skill de conversion le transforme.",
+      "en": "You already have a React component: the conversion skill transforms it."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/component-scaffold",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/component-scaffold"
+    },
+    "contains": [
+      {
+        "fr": "Écrire le composant React.",
+        "en": "Writing the React component."
+      },
+      {
+        "fr": "Écrire le fichier de définition Webflow.",
+        "en": "Writing the Webflow definition file."
+      },
+      {
+        "fr": "Exposer les propriétés modifiables dans le Designer.",
+        "en": "Exposing the editable properties in the Designer."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Ne renomme pas le fichier de définition après un déploiement.",
+        "en": "Do not rename the definition file after a deployment."
+      },
+      {
+        "fr": "Les styles du site ne passent pas dans le composant.",
+        "en": "Site styles do not reach inside the component."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Un nouveau composant",
+          "en": "A new component"
+        },
+        "ask": {
+          "fr": "Crée un composant carte avec titre, texte et image.",
+          "en": "Create a card component with title, text and image."
+        },
+        "gain": {
+          "fr": "Un composant prêt à tester.",
+          "en": "A component ready to try."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "design"
+      },
+      {
+        "title": {
+          "fr": "Un composant avec options",
+          "en": "A component with options"
+        },
+        "ask": {
+          "fr": "Ajoute une variante sombre et claire au composant bannière.",
+          "en": "Add a dark and light variant to the banner component."
+        },
+        "gain": {
+          "fr": "Des options pour les designers.",
+          "en": "Options for designers."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "form"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Liste les propriétés voulues",
+          "en": "List the wanted properties"
+        },
+        "fr": "Dis quelles propriétés les designers doivent régler : elles deviennent des champs.",
+        "en": "Say which properties designers must set: they become fields.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/component-scaffold",
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Le composant perd son déploiement ?",
+          "en": "The component loses its deployment?"
+        },
+        "fr": "Renommer le fichier de définition après un déploiement crée un nouveau composant.",
+        "en": "Renaming the definition file after a deployment creates a new component.",
+        "workaround": {
+          "fr": "Choisis le nom avant le premier déploiement.",
+          "en": "Pick the name before the first deployment."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/component-scaffold",
+        "icon": "blocked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow : skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      },
+      {
+        "label": "Webflow : dépôt du skill",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/component-scaffold"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il génère l'ossature d'un composant de code.",
+      "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It generates the skeleton of a code component."
+    },
+    "tagline": {
+      "fr": "Un composant, prêt pour Webflow.",
+      "en": "A component, ready for Webflow."
+    },
+    "without": {
+      "fr": "tu écris deux fichiers à la main.",
+      "en": "you write two files by hand."
+    },
+    "with": {
+      "fr": "l'assistant les génère ensemble.",
+      "en": "the assistant generates them together."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Il faut le CLI Webflow et un outil de code",
+        "en": "Needs the Webflow CLI and a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il écrit le composant React.",
+      "en": "It writes the React component."
+    },
+    {
+      "fr": "Il écrit le fichier de définition Webflow.",
+      "en": "It writes the Webflow definition file."
+    },
+    {
+      "fr": "Il expose les propriétés dans le Designer.",
+      "en": "It exposes the properties in the Designer."
+    }
   ]
 }

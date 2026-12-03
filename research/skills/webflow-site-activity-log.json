@@ -55,5 +55,243 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-05-09",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-site-activity-log/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/site-activity/SKILL.md",
+    "license": "MIT",
+    "lines": 448
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/site-activity"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 83,
+    "first_seen": "2026-04-21",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/site-activity/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/site-activity/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/site-activity/security/snyk"
+      }
+    ]
+  },
+  "display_name": {
+    "fr": "Lire le journal d'activité de ton site Webflow",
+    "en": "Read the activity log of your Webflow site"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "webflow",
+  "layout": "directory",
+  "audience": "everyone",
+  "risk": {
+    "level": "read_only",
+    "fr": "Il lit le journal d'activité sans rien modifier.",
+    "en": "It reads the activity log without changing anything."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Qui a modifié quoi, et quand ? Ce skill lit le journal de ton site et te le résume, filtré comme tu veux.",
+      "en": "Who changed what, and when? This skill reads your site's log and sums it up, filtered the way you want.",
+      "source": "https://developers.webflow.com/mcp/reference/skills"
+    },
+    "what": {
+      "fr": "L'assistant lit le journal d'activité de ton site Webflow. Il le résume et le filtre par personne, période ou type d'événement.",
+      "en": "The assistant reads your Webflow site's activity log. It sums it up and filters it by person, period or event type."
+    },
+    "verify": {
+      "fr": "Demande ce qui a changé sur ton site cette semaine. Il doit résumer le journal par type d'événement.",
+      "en": "Ask what changed on your site this week. It should sum up the log by event type."
+    },
+    "for": {
+      "fr": "Tu travailles à plusieurs sur un site et veux savoir qui a touché à quoi.",
+      "en": "You work with others on a site and want to know who touched what."
+    },
+    "not_for": {
+      "fr": "Tu veux annuler un changement : ce skill lit le journal, il ne revient pas en arrière.",
+      "en": "You want to undo a change: this skill reads the log, it does not roll back."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/site-activity",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-activity"
+    },
+    "contains": [
+      {
+        "fr": "Résumer le journal d'activité de ton site.",
+        "en": "Summing up your site's activity log."
+      },
+      {
+        "fr": "Filtrer par personne, période ou type d'événement.",
+        "en": "Filtering by person, period or event type."
+      },
+      {
+        "fr": "Montrer pages, éléments CMS, composants et branches modifiés.",
+        "en": "Showing changed pages, CMS items, components and branches."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il lit seulement : aucune modification ni suppression.",
+        "en": "It only reads: no edits and no deletions."
+      },
+      {
+        "fr": "Il reste en lecture : il n'annule aucun changement.",
+        "en": "It stays read-only: it undoes no change."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Bilan de la semaine",
+          "en": "The week's recap"
+        },
+        "ask": {
+          "fr": "Résume l'activité de mon site cette semaine, par personne.",
+          "en": "Sum up my site's activity this week, by person."
+        },
+        "gain": {
+          "fr": "Une semaine de changements en clair.",
+          "en": "A week of changes made clear."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "week"
+      },
+      {
+        "title": {
+          "fr": "Enquêter sur une suppression",
+          "en": "Looking into a deletion"
+        },
+        "ask": {
+          "fr": "Qui a supprimé la page Tarifs, et quand ?",
+          "en": "Who deleted the Pricing page, and when?"
+        },
+        "gain": {
+          "fr": "Une réponse sans fouiller.",
+          "en": "An answer without digging."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "search"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Donne une période",
+          "en": "Give a period"
+        },
+        "fr": "Une période claire donne un résumé plus utile qu'un journal entier.",
+        "en": "A clear period gives a more useful summary than the whole log.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-activity",
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Le journal semble incomplet ?",
+          "en": "The log looks incomplete?"
+        },
+        "fr": "Une lecture du journal ne renvoie qu'un nombre limité d'événements.",
+        "en": "One reading of the log only returns a limited number of events.",
+        "workaround": {
+          "fr": "Resserre la période ou le type d'événement, puis relance.",
+          "en": "Narrow the period or event type, then retry."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-activity",
+        "icon": "limit"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow : skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      },
+      {
+        "label": "Webflow : dépôt du skill",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-activity"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il t'aide à relire l'historique de ton site.",
+      "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It helps you reread your site's history."
+    },
+    "tagline": {
+      "fr": "L'historique de ton site, en clair.",
+      "en": "Your site's history, made clear."
+    },
+    "without": {
+      "fr": "tu parcours le journal ligne par ligne.",
+      "en": "you read the log line by line."
+    },
+    "with": {
+      "fr": "l'assistant le résume et le filtre.",
+      "en": "the assistant sums it up and filters it."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Il faut Webflow MCP et un outil de code",
+        "en": "Needs Webflow MCP and a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il résume le journal d'activité de ton site.",
+      "en": "It sums up your site's activity log."
+    },
+    {
+      "fr": "Il filtre par personne, période ou événement.",
+      "en": "It filters by person, period or event."
+    },
+    {
+      "fr": "Il lit seulement, sans rien modifier.",
+      "en": "It only reads, changing nothing."
+    }
   ]
 }
