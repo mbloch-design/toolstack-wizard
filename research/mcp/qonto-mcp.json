@@ -79,8 +79,8 @@
   ],
   "plan_words": {
     "common": {
-      "fr": "La documentation de Qonto ne cite aucun forfait Qonto exigé pour le connecteur.",
-      "en": "Qonto's documentation names no Qonto plan required for the connector."
+      "fr": "Qonto l'indique sur sa page tarifs : le MCP est inclus dès l'offre Basic.",
+      "en": "Qonto's pricing page lists it: the MCP is included from the Basic plan."
     },
     "advanced": {
       "fr": "Les relances de factures demandent l'option Invoice Automation. Côté assistant : Claude Pro, Max, Team ou Enterprise ; ChatGPT Plus, Pro, Business, Enterprise ou Edu.",
@@ -143,7 +143,7 @@
     "oauth"
   ],
   "access": "read_write",
-  "plan": "unknown",
+  "plan": "all",
   "capabilities": [
     {
       "kind": "read",
@@ -240,6 +240,10 @@
     {
       "label": "Qonto Developers — conditions et avertissements",
       "url": "https://docs.qonto.com/mcp/terms-and-disclosures"
+    },
+    {
+      "label": "Qonto — page tarifs",
+      "url": "https://qonto.com/fr/tarifs"
     }
   ],
   "permissions": [
@@ -332,30 +336,7 @@
         "icon": "invoice"
       }
     ],
-    "tips": [
-      {
-        "title": {
-          "fr": "Brouillon d'abord",
-          "en": "Draft first"
-        },
-        "fr": "Une facture créée par l'assistant reste en brouillon tant qu'elle n'est pas finalisée. Relis-la dans Qonto avant de lui dire « envoie ».",
-        "en": "An invoice the assistant creates stays a draft until it is finalized. Reread it in Qonto before telling it “send”.",
-        "source": "https://docs.qonto.com/mcp/tools/invoices",
-        "community": false,
-        "icon": "draft"
-      },
-      {
-        "title": {
-          "fr": "Plusieurs entreprises, un branchement",
-          "en": "Several companies, one connection"
-        },
-        "fr": "Le connecteur standard relie une seule entreprise. Pour en suivre plusieurs, utilise l'adresse multi-entreprises donnée dans les détails techniques.",
-        "en": "The standard connector links one company. To follow several, use the multi-company address given in the technical details.",
-        "source": "https://docs.qonto.com/mcp/multi-organization",
-        "community": false,
-        "icon": "settings"
-      }
-    ],
+    "tips": [],
     "pitfalls": [
       {
         "title": {
@@ -406,5 +387,9 @@
         "url": "https://docs.qonto.com/mcp/terms-and-disclosures"
       }
     ]
+  },
+  "plan_note": {
+    "fr": "Inclus dès l'offre Basic, d'après la page tarifs de Qonto (lue le 3 décembre 2026).",
+    "en": "Included from the Basic plan, per Qonto's pricing page (read on 3 December 2026)."
   }
 }

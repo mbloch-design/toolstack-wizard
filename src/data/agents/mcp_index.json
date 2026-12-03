@@ -697,8 +697,8 @@
     "host_name": "Google Workspace",
     "category": "organization",
     "summary": {
-      "fr": "Google publie un serveur officiel par service : Gmail, Drive, Agenda, Docs, Sheets, Slides, Chat, Tasks et Contacts. Ton assistant lit tes mails, tes fichiers et ton agenda, et peut écrire. Le connecteur, c'est le lien entre ton assistant et Google.",
-      "en": "Google publishes one official server per service: Gmail, Drive, Calendar, Docs, Sheets, Slides, Chat, Tasks and Contacts. Your assistant reads your mail, files and calendar, and can write. The connector is the link between your assistant and Google."
+      "fr": "Dans Claude, tu branches Gmail, Drive et Agenda en un clic, avec les connecteurs intégrés. Ton assistant lit tes mails, tes fichiers et ton agenda. Le connecteur, c'est le lien entre ton assistant et Google. Google publie aussi ses propres serveurs, plus techniques.",
+      "en": "In Claude, you plug in Gmail, Drive and Calendar in one click, with the built-in connectors. Your assistant reads your mail, files and calendar. The connector is the link between your assistant and Google. Google also publishes its own servers, which are more technical."
     },
     "card": {
       "fr": "Tes mails, ton agenda et Drive, sous la main.",
@@ -711,7 +711,7 @@
     ],
     "access": "read_write",
     "access_checked": false,
-    "plan": "unknown",
+    "plan": "all",
     "kinds": [
       "read",
       "write",
@@ -724,7 +724,9 @@
       "delete",
       "send"
     ],
-    "one_click": [],
+    "one_click": [
+      "claude"
+    ],
     "clients": [
       "claude",
       "antigravity"
@@ -732,7 +734,7 @@
     "setup": [
       {
         "assistant": "claude",
-        "how": "url"
+        "how": "connector"
       },
       {
         "assistant": "other",
@@ -744,12 +746,12 @@
       "admin_controls"
     ],
     "for": {
-      "fr": "Tu veux Gmail, Drive et Agenda dans un assistant autre que Claude, avec les serveurs de Google.",
-      "en": "You want Gmail, Drive and Calendar in an assistant other than Claude, using Google's own servers."
+      "fr": "Tu utilises Claude et tu veux y retrouver tes mails, tes fichiers Drive et ton agenda.",
+      "en": "You use Claude and want your mail, Drive files and calendar there."
     },
     "not_for": {
-      "fr": "Tu utilises Claude : il propose déjà son propre connecteur Google, bien plus simple à brancher.",
-      "en": "You use Claude: it already offers its own Google connector, far simpler to plug in."
+      "fr": "Tu n'utilises pas Claude : ailleurs, il faut passer par l'installation technique de Google.",
+      "en": "You do not use Claude: elsewhere, you need Google's technical setup."
     },
     "tools": 0,
     "skills": 0,
@@ -1146,7 +1148,7 @@
       "oauth"
     ],
     "access": "read_write",
-    "access_checked": false,
+    "access_checked": true,
     "plan": "all",
     "kinds": [
       "read",
@@ -1181,7 +1183,7 @@
       "fr": "Ton suivi de prospects est ailleurs, dans un tableur ou un autre CRM.",
       "en": "Your prospect tracking lives elsewhere, in a spreadsheet or another CRM."
     },
-    "tools": 0,
+    "tools": 51,
     "skills": 0,
     "in_stacks": 11,
     "verified_on": "2026-12-03"
@@ -1207,7 +1209,7 @@
     ],
     "access": "read_write",
     "access_checked": false,
-    "plan": "unknown",
+    "plan": "all",
     "kinds": [
       "read",
       "write",

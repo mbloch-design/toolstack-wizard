@@ -270,30 +270,7 @@
         "icon": "chart"
       }
     ],
-    "tips": [
-      {
-        "title": {
-          "fr": "N'ouvre que le nécessaire",
-          "en": "Open only what you need"
-        },
-        "fr": "À la connexion, tu peux donner accès aux factures sans les transactions bancaires. Commence petit, élargis ensuite.",
-        "en": "When connecting, you can open invoices without bank transactions. Start small, widen later.",
-        "source": "https://www.pennylane.com/fr/mcp",
-        "community": false,
-        "icon": "rights"
-      },
-      {
-        "title": {
-          "fr": "Demande un tableur",
-          "en": "Ask for a spreadsheet"
-        },
-        "fr": "L'assistant n'écrit rien dans Pennylane, mais il crée tableurs, présentations et graphiques à partir de tes données.",
-        "en": "The assistant writes nothing in Pennylane, but it builds spreadsheets, slides and charts from your data.",
-        "source": "https://www.pennylane.com/fr/mcp",
-        "community": false,
-        "icon": "draft"
-      }
-    ],
+    "tips": [],
     "pitfalls": [
       {
         "title": {

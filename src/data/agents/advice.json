@@ -336,12 +336,12 @@
       }
     ],
     "for": {
-      "fr": "Tu veux Gmail, Drive et Agenda dans un assistant autre que Claude, avec les serveurs de Google.",
-      "en": "You want Gmail, Drive and Calendar in an assistant other than Claude, using Google's own servers."
+      "fr": "Tu utilises Claude et tu veux y retrouver tes mails, tes fichiers Drive et ton agenda.",
+      "en": "You use Claude and want your mail, Drive files and calendar there."
     },
     "verdict": {
-      "fr": "Tu veux Gmail, Drive et Agenda dans ton assistant ? Google fournit ses serveurs officiels, mais la mise en place est technique. Dans Claude, passe plutôt par son connecteur Google intégré.",
-      "en": "Do you want Gmail, Drive and Calendar in your assistant? Google provides its official servers, but setup is technical. In Claude, use its built-in Google connector instead."
+      "fr": "Tu veux Gmail, Drive et Agenda dans Claude ? Branche les connecteurs intégrés, c'est un clic. Les serveurs de Google, plus techniques, sont une option.",
+      "en": "Do you want Gmail, Drive and Calendar in Claude? Plug in the built-in connectors, it is one click. Google's own servers, more technical, are an option."
     },
     "situation": {
       "title": {

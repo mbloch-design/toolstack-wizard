@@ -278,30 +278,7 @@
         "icon": "data"
       }
     ],
-    "tips": [
-      {
-        "title": {
-          "fr": "Moins d'outils, meilleures réponses",
-          "en": "Fewer tools, better answers"
-        },
-        "fr": "Si tu n'as besoin que des contacts, ouvre seulement ce module. Moins d'outils, c'est de meilleures réponses, dit Brevo.",
-        "en": "If you only need contacts, open only that module. Fewer tools means better answers, Brevo says.",
-        "source": "https://developers.brevo.com/docs/mcp-protocol",
-        "community": false,
-        "icon": "limit"
-      },
-      {
-        "title": {
-          "fr": "Les skills de Brevo",
-          "en": "Brevo's own skills"
-        },
-        "fr": "Brevo publie des skills pour écrire et vérifier un e-mail avant l'envoi. Ils sont encore en bêta.",
-        "en": "Brevo publishes skills to write and check an email before sending. They are still in beta.",
-        "source": "https://developers.brevo.com/docs/brevo-skills",
-        "community": false,
-        "icon": "brief"
-      }
-    ],
+    "tips": [],
     "pitfalls": [
       {
         "title": {

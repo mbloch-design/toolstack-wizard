@@ -1333,30 +1333,7 @@
             "icon": "data"
           }
         ],
-        "tips": [
-          {
-            "title": {
-              "fr": "Moins d'outils, meilleures réponses",
-              "en": "Fewer tools, better answers"
-            },
-            "fr": "Si tu n'as besoin que des contacts, ouvre seulement ce module. Moins d'outils, c'est de meilleures réponses, dit Brevo.",
-            "en": "If you only need contacts, open only that module. Fewer tools means better answers, Brevo says.",
-            "source": "https://developers.brevo.com/docs/mcp-protocol",
-            "community": false,
-            "icon": "limit"
-          },
-          {
-            "title": {
-              "fr": "Les skills de Brevo",
-              "en": "Brevo's own skills"
-            },
-            "fr": "Brevo publie des skills pour écrire et vérifier un e-mail avant l'envoi. Ils sont encore en bêta.",
-            "en": "Brevo publishes skills to write and check an email before sending. They are still in beta.",
-            "source": "https://developers.brevo.com/docs/brevo-skills",
-            "community": false,
-            "icon": "brief"
-          }
-        ],
+        "tips": [],
         "pitfalls": [
           {
             "title": {
@@ -5486,16 +5463,16 @@
       "host_tool": "google-workspace",
       "category": "organization",
       "summary": {
-        "fr": "Google publie un serveur officiel par service : Gmail, Drive, Agenda, Docs, Sheets, Slides, Chat, Tasks et Contacts. Ton assistant lit tes mails, tes fichiers et ton agenda, et peut écrire. Le connecteur, c'est le lien entre ton assistant et Google.",
-        "en": "Google publishes one official server per service: Gmail, Drive, Calendar, Docs, Sheets, Slides, Chat, Tasks and Contacts. Your assistant reads your mail, files and calendar, and can write. The connector is the link between your assistant and Google."
+        "fr": "Dans Claude, tu branches Gmail, Drive et Agenda en un clic, avec les connecteurs intégrés. Ton assistant lit tes mails, tes fichiers et ton agenda. Le connecteur, c'est le lien entre ton assistant et Google. Google publie aussi ses propres serveurs, plus techniques.",
+        "en": "In Claude, you plug in Gmail, Drive and Calendar in one click, with the built-in connectors. Your assistant reads your mail, files and calendar. The connector is the link between your assistant and Google. Google also publishes its own servers, which are more technical."
       },
       "card": {
         "fr": "Tes mails, ton agenda et Drive, sous la main.",
         "en": "Your mail, calendar and Drive, within reach."
       },
       "meta_description": {
-        "fr": "Gmail, Drive et Agenda dans ton assistant via les serveurs de Google : un brouillon de réponse, un créneau trouvé. L'avis d'un free, sans détour.",
-        "en": "Gmail, Drive and Calendar in your assistant, via Google's own servers: a reply drafted, a slot found. A freelancer's view, setup effort spelled out."
+        "fr": "Gmail, Drive et Agenda dans Claude en un clic, avec ton accord avant chaque envoi. L'installation technique reste en option. L'avis d'un free.",
+        "en": "Gmail, Drive and Calendar in Claude in one click, with your approval before each send. The technical setup stays optional. A freelancer's view."
       },
       "examples": [
         {
@@ -5512,31 +5489,31 @@
         }
       ],
       "for": {
-        "fr": "Tu veux Gmail, Drive et Agenda dans un assistant autre que Claude, avec les serveurs de Google.",
-        "en": "You want Gmail, Drive and Calendar in an assistant other than Claude, using Google's own servers."
+        "fr": "Tu utilises Claude et tu veux y retrouver tes mails, tes fichiers Drive et ton agenda.",
+        "en": "You use Claude and want your mail, Drive files and calendar there."
       },
       "not_for": {
-        "fr": "Tu utilises Claude : il propose déjà son propre connecteur Google, bien plus simple à brancher.",
-        "en": "You use Claude: it already offers its own Google connector, far simpler to plug in."
+        "fr": "Tu n'utilises pas Claude : ailleurs, il faut passer par l'installation technique de Google.",
+        "en": "You do not use Claude: elsewhere, you need Google's technical setup."
       },
       "control": [
         {
           "title": {
-            "fr": "Il te demande avant d'agir",
-            "en": "It asks before acting"
+            "fr": "Il te demande avant d'envoyer",
+            "en": "It asks before sending"
           },
           "icon": "confirm",
-          "fr": "Pour envoyer un mail ou modifier un événement, le serveur te demande ton accord.",
-          "en": "To send an email or change an event, the server asks for your approval."
+          "fr": "Pour envoyer, répondre ou transférer un mail, ou partager, déplacer ou mettre un fichier à la corbeille, Claude te demande ton accord. C'est le cas hors mode Auto.",
+          "en": "To send, reply to or forward an email, or to share, move or trash a file, Claude asks for your approval. This holds outside Auto mode."
         },
         {
           "title": {
-            "fr": "Tu choisis les services",
-            "en": "You choose the services"
+            "fr": "Tu choisis les connecteurs",
+            "en": "You choose the connectors"
           },
           "icon": "limit",
-          "fr": "Tu n'actives que les services utiles : Gmail seul, ou Agenda seul.",
-          "en": "You turn on only the services you need: Gmail alone, or Calendar alone."
+          "fr": "Tu actives ou coupes Gmail, Agenda et Drive un par un, depuis le « + » du chat.",
+          "en": "You turn Gmail, Calendar and Drive on or off one by one, from the chat's “+”."
         },
         {
           "title": {
@@ -5544,27 +5521,18 @@
             "en": "Your rights, no more"
           },
           "icon": "account",
-          "fr": "L'assistant voit ce que ton compte Google voit déjà, pas davantage.",
-          "en": "The assistant sees what your Google account already sees, no more."
-        },
-        {
-          "title": {
-            "fr": "En équipe, l'administrateur décide",
-            "en": "In a team, the admin decides"
-          },
-          "icon": "admin",
-          "fr": "L'administrateur de Google Workspace peut ajouter ses propres règles d'approbation.",
-          "en": "The Google Workspace admin can add their own approval rules."
+          "fr": "Claude voit ce que ton compte Google voit déjà, pas davantage.",
+          "en": "Claude sees what your Google account already sees, no more."
         }
       ],
       "plan_words": {
         "common": {
-          "fr": "L'usage de base est gratuit, sans carte bancaire, d'après Google.",
-          "en": "Basic use is free, with no credit card, according to Google."
+          "fr": "Ouverts à tous les utilisateurs de Claude, d'après l'aide de Claude. Sur Team ou Enterprise, un propriétaire les active d'abord.",
+          "en": "Open to all Claude users, according to Claude's help. On Team or Enterprise, an owner turns them on first."
         },
         "advanced": {
-          "fr": "Le palier gratuit plafonne à cinq mille requêtes par jour, par service et par projet. Dans Claude, un connecteur personnalisé demande Pro, Max, Team ou Enterprise.",
-          "en": "The free tier is capped at five thousand requests a day, per service and per project. In Claude, a custom connector needs Pro, Max, Team or Enterprise."
+          "fr": "L'installation technique de Google est gratuite jusqu'à cinq mille requêtes par jour, par service et par projet. Claude y demande Pro, Max, Team ou Enterprise.",
+          "en": "Google's technical setup is free up to five thousand requests a day, per service and per project. Claude requires Pro, Max, Team or Enterprise for it."
         }
       },
       "first_requests": {
@@ -5595,18 +5563,18 @@
       },
       "troubleshoot": [
         {
-          "fr": "Tu ne peux pas créer l'accès Google ? Ton administrateur bloque peut-être la création de projets : demande-lui de l'autoriser.",
-          "en": "Can't create the Google access? Your admin may block project creation: ask them to allow it."
+          "fr": "Une erreur te demande de te reconnecter à Drive ? Ouvre Personnaliser > Connecteurs (Customize > Connectors), déconnecte Google, puis relance une demande.",
+          "en": "An error asks you to reconnect to Drive? Open Customize > Connectors, disconnect Google, then ask again."
         },
         {
-          "fr": "Les actions d'envoi ou de modification manquent ? Ton assistant ne gère peut-être pas les confirmations : il n'a que la version réduite.",
-          "en": "Send or edit actions are missing? Your assistant may not handle confirmations: it only gets the reduced version."
+          "fr": "Google affiche « Accès bloqué » ? L'administrateur de ton Google Workspace doit d'abord autoriser Claude.",
+          "en": "Google shows “Access blocked”? Your Google Workspace administrator must first allow Claude."
         }
       ],
       "tech_notes": [
         {
-          "fr": "Un projet Google Cloud et un client OAuth sont nécessaires. L'adresse de redirection de Claude est https://claude.ai/api/mcp/auth_callback.",
-          "en": "A Google Cloud project and an OAuth client are required. Claude's redirect address is https://claude.ai/api/mcp/auth_callback."
+          "fr": "Option technique, pour un autre assistant que Claude : un projet Google Cloud et un client OAuth sont nécessaires, avec l'adresse de redirection de Claude https://claude.ai/api/mcp/auth_callback si tu l'utilises.",
+          "en": "Technical option, for an assistant other than Claude: a Google Cloud project and an OAuth client are required, with Claude's redirect address https://claude.ai/api/mcp/auth_callback if you use it."
         },
         {
           "fr": "Serveurs : https://gmailmcp.googleapis.com/mcp/v1, https://drivemcp.googleapis.com/mcp/v1, https://calendarmcp.googleapis.com/mcp/v1.",
@@ -5624,7 +5592,7 @@
         "oauth"
       ],
       "access": "read_write",
-      "plan": "unknown",
+      "plan": "all",
       "capabilities": [
         {
           "kind": "read",
@@ -5650,7 +5618,7 @@
       "setup": [
         {
           "assistant": "claude",
-          "how": "url"
+          "how": "connector"
         },
         {
           "assistant": "other",
@@ -5666,8 +5634,8 @@
           "client": "claude",
           "type": "steps",
           "value": {
-            "fr": "Crée d'abord un accès dans ton projet Google Cloud, puis ajoute un connecteur personnalisé dans Claude avec l'identifiant, le secret et l'adresse du service voulu.",
-            "en": "First create an access in your Google Cloud project, then add a custom connector in Claude with the ID, the secret and the address of the service you want."
+            "fr": "Ouvre Personnaliser > Connecteurs (Customize > Connectors), choisis Gmail, Google Agenda ou Drive, puis connecte ton compte Google.",
+            "en": "Open Customize > Connectors, pick Gmail, Google Calendar or Drive, then connect your Google account."
           }
         },
         {
@@ -5692,6 +5660,10 @@
       ],
       "docs_url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
       "sources": [
+        {
+          "label": "Aide Claude — connecteurs Google Workspace",
+          "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+        },
         {
           "label": "Google for Developers — configurer les serveurs MCP de Workspace",
           "url": "https://developers.google.com/workspace/guides/configure-mcp-servers"
@@ -5741,13 +5713,13 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Tu veux Gmail, Drive et Agenda dans ton assistant ? Google fournit ses serveurs officiels, mais la mise en place est technique. Dans Claude, passe plutôt par son connecteur Google intégré.",
-          "en": "Do you want Gmail, Drive and Calendar in your assistant? Google provides its official servers, but setup is technical. In Claude, use its built-in Google connector instead.",
-          "source": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+          "fr": "Tu veux Gmail, Drive et Agenda dans Claude ? Branche les connecteurs intégrés, c'est un clic. Les serveurs de Google, plus techniques, sont une option.",
+          "en": "Do you want Gmail, Drive and Calendar in Claude? Plug in the built-in connectors, it is one click. Google's own servers, more technical, are an option.",
+          "source": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
         },
         "intro": {
-          "fr": "Ici, pas de bouton magique : Google te demande de créer un projet, puis un accès pour ton assistant. C'est le prix d'un serveur directement signé Google, avec un serveur par service. Prévois du temps et un peu de patience.",
-          "en": "No magic button here: Google asks you to create a project, then an access for your assistant. That is the price of a server signed by Google itself, one server per service. Allow some time and a bit of patience."
+          "fr": "Dans Claude, les connecteurs Gmail, Agenda et Drive s'activent depuis les réglages, sans code. Claude te demande ton accord avant d'envoyer un mail. Les serveurs de Google, eux, demandent un projet Google Cloud.",
+          "en": "In Claude, the Gmail, Calendar and Drive connectors turn on from the settings, with no code. Claude asks for your approval before sending an email. Google's own servers, though, need a Google Cloud project."
         },
         "situations": [
           {
@@ -5799,49 +5771,37 @@
             "icon": "search"
           }
         ],
-        "tips": [
-          {
-            "title": {
-              "fr": "Commence en lecture seule",
-              "en": "Start read-only"
-            },
-            "fr": "Google propose des droits de lecture seule pour Gmail, Drive et Agenda. Ajoute l'écriture quand tu es à l'aise.",
-            "en": "Google offers read-only rights for Gmail, Drive and Calendar. Add writing once you are comfortable.",
-            "source": "https://developers.google.com/workspace/guides/configure-mcp-servers",
-            "community": false,
-            "icon": "rights"
-          }
-        ],
+        "tips": [],
         "pitfalls": [
           {
             "title": {
-              "fr": "Une installation technique",
-              "en": "A technical setup"
+              "fr": "Le mode Auto agit sans demander",
+              "en": "Auto mode acts without asking"
             },
-            "fr": "Il faut créer un projet Google Cloud et un accès pour ton assistant. Ce n'est pas un simple bouton.",
-            "en": "You must create a Google Cloud project and an access for your assistant. It is not a simple button.",
+            "fr": "En mode Auto, Claude peut envoyer ou déplacer sans te demander, sauf si un contrôle automatique s'y oppose. Ce contrôle peut se tromper.",
+            "en": "In Auto mode, Claude can send or move without asking, unless an automatic check objects. That check can be wrong.",
             "workaround": {
-              "fr": "Dans Claude, prends son connecteur Google intégré. Garde cette fiche pour un autre assistant.",
-              "en": "In Claude, take its built-in Google connector. Keep this sheet for another assistant."
+              "fr": "Reste en mode manuel pour tes mails clients.",
+              "en": "Stay in manual mode for your client emails."
             },
             "source": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors",
             "community": false,
-            "icon": "settings"
+            "icon": "confirm"
           },
           {
             "title": {
-              "fr": "Le mail part tout de suite",
-              "en": "The email goes out at once"
+              "fr": "L'installation technique de Google",
+              "en": "Google's technical setup"
             },
-            "fr": "L'outil d'envoi expédie le message immédiatement depuis ton Gmail, sans passer par un brouillon.",
-            "en": "The send tool dispatches the message immediately from your Gmail, with no draft step.",
+            "fr": "Les serveurs de Google demandent un projet Google Cloud et un accès pour ton assistant. Ce n'est pas un bouton.",
+            "en": "Google's servers need a Google Cloud project and an access for your assistant. It is not a button.",
             "workaround": {
-              "fr": "Demande un brouillon d'abord, relis-le, puis écris toi-même l'ordre d'envoyer.",
-              "en": "Ask for a draft first, reread it, then give the order to send yourself."
+              "fr": "Dans Claude, prends les connecteurs intégrés. Garde l'option de Google pour un autre assistant.",
+              "en": "In Claude, take the built-in connectors. Keep Google's option for another assistant."
             },
-            "source": "https://developers.google.com/workspace/guides/mcp-server-tools",
+            "source": "https://developers.google.com/workspace/guides/configure-mcp-servers",
             "community": false,
-            "icon": "mail"
+            "icon": "limit"
           }
         ],
         "sources": [
@@ -5866,6 +5826,10 @@
             "url": "https://developers.google.com/workspace/guides/mcp-elicitation"
           }
         ]
+      },
+      "plan_note": {
+        "fr": "Les connecteurs Gmail, Agenda et Drive sont ouverts à tous les utilisateurs de Claude. En Team ou Enterprise, un propriétaire doit d'abord les activer.",
+        "en": "The Gmail, Calendar and Drive connectors are open to all Claude users. On Team or Enterprise, an owner must turn them on first."
       },
       "host_name": "Google Workspace"
     },
@@ -8781,30 +8745,7 @@
             "icon": "chart"
           }
         ],
-        "tips": [
-          {
-            "title": {
-              "fr": "N'ouvre que le nécessaire",
-              "en": "Open only what you need"
-            },
-            "fr": "À la connexion, tu peux donner accès aux factures sans les transactions bancaires. Commence petit, élargis ensuite.",
-            "en": "When connecting, you can open invoices without bank transactions. Start small, widen later.",
-            "source": "https://www.pennylane.com/fr/mcp",
-            "community": false,
-            "icon": "rights"
-          },
-          {
-            "title": {
-              "fr": "Demande un tableur",
-              "en": "Ask for a spreadsheet"
-            },
-            "fr": "L'assistant n'écrit rien dans Pennylane, mais il crée tableurs, présentations et graphiques à partir de tes données.",
-            "en": "The assistant writes nothing in Pennylane, but it builds spreadsheets, slides and charts from your data.",
-            "source": "https://www.pennylane.com/fr/mcp",
-            "community": false,
-            "icon": "draft"
-          }
-        ],
+        "tips": [],
         "pitfalls": [
           {
             "title": {
@@ -8962,14 +8903,14 @@
           "en": "Can't see some records? The assistant only sees what your Pipedrive account may see."
         },
         {
-          "fr": "Tu atteins ta limite d'usage ? Le quota dépend de ton forfait : tu peux en acheter en plus.",
-          "en": "Hitting your usage limit? The quota depends on your plan: you can buy more."
+          "fr": "Il manque des outils ? Claude ne charge pas tous les outils par défaut : active le réglage qui les charge tous, dans le connecteur.",
+          "en": "Missing tools? Claude does not load every tool by default: turn on the setting that loads them all, in the connector."
         }
       ],
       "tech_notes": [
         {
-          "fr": "Connexion par OAuth. L'adresse du serveur est donnée dans la documentation de Pipedrive, pas sur la page publique lue ici.",
-          "en": "Sign-in by OAuth. The server address is given in Pipedrive's documentation, not on the public page read here."
+          "fr": "Connexion par OAuth. Dans Claude, le connecteur s'ajoute depuis la bibliothèque : aucune adresse de serveur à saisir, selon l'aide de Pipedrive.",
+          "en": "Sign-in by OAuth. In Claude, the connector is added from the library: no server address to enter, according to Pipedrive's help."
         }
       ],
       "verified_on": "2026-12-03",
@@ -9014,8 +8955,8 @@
           "client": "claude",
           "type": "steps",
           "value": {
-            "fr": "Cherche « Pipedrive » dans la bibliothèque de connecteurs de l'assistant, puis connecte-toi avec ton compte Pipedrive.",
-            "en": "Search \"Pipedrive\" in the assistant's connector library, then sign in with your Pipedrive account."
+            "fr": "Ouvre Personnaliser > Connecteurs (Customize > Connectors), cherche « Pipedrive », clique sur Connecter (Connect), puis autorise l'accès.",
+            "en": "Open Customize > Connectors, search \"Pipedrive\", click Connect, then allow access."
           }
         }
       ],
@@ -9032,6 +8973,18 @@
         {
           "label": "Pipedrive — connecteur dans la bibliothèque de Claude (18/08/2026)",
           "url": "https://www.pipedrive.com/en/newsroom/pipedrive-mcp-connector-is-now-available-in-claudes-official-marketplace"
+        },
+        {
+          "label": "Aide Pipedrive — le serveur MCP natif",
+          "url": "https://support.pipedrive.com/en/article/mcp"
+        },
+        {
+          "label": "Aide Pipedrive — la liste des outils MCP",
+          "url": "https://support.pipedrive.com/en/article/mcp-tools"
+        },
+        {
+          "label": "Aide Pipedrive — MCP pour Claude",
+          "url": "https://support.pipedrive.com/en/article/mcp-claude"
         }
       ],
       "permissions": [
@@ -9110,19 +9063,7 @@
             "icon": "form"
           }
         ],
-        "tips": [
-          {
-            "title": {
-              "fr": "Les skills de Pipedrive",
-              "en": "Pipedrive's own skills"
-            },
-            "fr": "Pipedrive publie des skills prêts à l'emploi pour Claude et ChatGPT. Ils guident ton assistant dans le suivi de ta semaine de vente.",
-            "en": "Pipedrive publishes ready-made skills for Claude and ChatGPT. They guide your assistant through your sales week.",
-            "source": "https://www.pipedrive.com/en/features/mcp-skills",
-            "community": false,
-            "icon": "brief"
-          }
-        ],
+        "tips": [],
         "pitfalls": [
           {
             "title": {
@@ -9169,6 +9110,323 @@
             "url": "https://www.pipedrive.com/en/features/mcp-skills"
           }
         ]
+      },
+      "tools": [
+        {
+          "name": "getActivities",
+          "kind": "read",
+          "fr": "Lister les activités",
+          "en": "List activities"
+        },
+        {
+          "name": "getActivity",
+          "kind": "read",
+          "fr": "Lire un(e) activité",
+          "en": "Read one activity"
+        },
+        {
+          "name": "addActivity",
+          "kind": "write",
+          "fr": "Créer un(e) activité",
+          "en": "Create a activity"
+        },
+        {
+          "name": "updateActivity",
+          "kind": "write",
+          "fr": "Modifier un(e) activité",
+          "en": "Edit a activity"
+        },
+        {
+          "name": "getDeals",
+          "kind": "read",
+          "fr": "Lister les opportunités",
+          "en": "List deals"
+        },
+        {
+          "name": "getDeal",
+          "kind": "read",
+          "fr": "Lire un(e) opportunité",
+          "en": "Read one deal"
+        },
+        {
+          "name": "addDeal",
+          "kind": "write",
+          "fr": "Créer un(e) opportunité",
+          "en": "Create a deal"
+        },
+        {
+          "name": "updateDeal",
+          "kind": "write",
+          "fr": "Modifier un(e) opportunité",
+          "en": "Edit a deal"
+        },
+        {
+          "name": "searchDeals",
+          "kind": "read",
+          "fr": "Chercher parmi les opportunités",
+          "en": "Search deals"
+        },
+        {
+          "name": "getPersons",
+          "kind": "read",
+          "fr": "Lister les contacts",
+          "en": "List contacts"
+        },
+        {
+          "name": "getPerson",
+          "kind": "read",
+          "fr": "Lire un(e) contact",
+          "en": "Read one contact"
+        },
+        {
+          "name": "addPerson",
+          "kind": "write",
+          "fr": "Créer un(e) contact",
+          "en": "Create a contact"
+        },
+        {
+          "name": "updatePerson",
+          "kind": "write",
+          "fr": "Modifier un(e) contact",
+          "en": "Edit a contact"
+        },
+        {
+          "name": "searchPersons",
+          "kind": "read",
+          "fr": "Chercher parmi les contacts",
+          "en": "Search contacts"
+        },
+        {
+          "name": "getOrganizations",
+          "kind": "read",
+          "fr": "Lister les entreprises",
+          "en": "List organizations"
+        },
+        {
+          "name": "getOrganization",
+          "kind": "read",
+          "fr": "Lire un(e) entreprise",
+          "en": "Read one organization"
+        },
+        {
+          "name": "addOrganization",
+          "kind": "write",
+          "fr": "Créer un(e) entreprise",
+          "en": "Create a organization"
+        },
+        {
+          "name": "updateOrganization",
+          "kind": "write",
+          "fr": "Modifier un(e) entreprise",
+          "en": "Edit a organization"
+        },
+        {
+          "name": "searchOrganization",
+          "kind": "read",
+          "fr": "Chercher parmi les entreprises",
+          "en": "Search organizations"
+        },
+        {
+          "name": "getLeads",
+          "kind": "read",
+          "fr": "Lister les leads",
+          "en": "List leads"
+        },
+        {
+          "name": "getLead",
+          "kind": "read",
+          "fr": "Lire un(e) lead",
+          "en": "Read one lead"
+        },
+        {
+          "name": "addLead",
+          "kind": "write",
+          "fr": "Créer un(e) lead",
+          "en": "Create a lead"
+        },
+        {
+          "name": "updateLead",
+          "kind": "write",
+          "fr": "Modifier un(e) lead",
+          "en": "Edit a lead"
+        },
+        {
+          "name": "searchLeads",
+          "kind": "read",
+          "fr": "Chercher parmi les leads",
+          "en": "Search leads"
+        },
+        {
+          "name": "convertLeadToDeal",
+          "kind": "write",
+          "fr": "Convertir un lead en opportunité",
+          "en": "Convert a lead into a deal"
+        },
+        {
+          "name": "getLeadConversionStatus",
+          "kind": "read",
+          "fr": "Voir si un lead est converti",
+          "en": "Check whether a lead is converted"
+        },
+        {
+          "name": "getProducts",
+          "kind": "read",
+          "fr": "Lister les produits",
+          "en": "List products"
+        },
+        {
+          "name": "getProduct",
+          "kind": "read",
+          "fr": "Lire un(e) produit",
+          "en": "Read one product"
+        },
+        {
+          "name": "addProduct",
+          "kind": "write",
+          "fr": "Créer un(e) produit",
+          "en": "Create a product"
+        },
+        {
+          "name": "updateProduct",
+          "kind": "write",
+          "fr": "Modifier un(e) produit",
+          "en": "Edit a product"
+        },
+        {
+          "name": "searchProduct",
+          "kind": "read",
+          "fr": "Chercher parmi les produits",
+          "en": "Search products"
+        },
+        {
+          "name": "getStages",
+          "kind": "read",
+          "fr": "Lister les étapes d'un pipeline",
+          "en": "List a pipeline's stages"
+        },
+        {
+          "name": "getStage",
+          "kind": "read",
+          "fr": "Lire une étape",
+          "en": "Read one stage"
+        },
+        {
+          "name": "getNotes",
+          "kind": "read",
+          "fr": "Lister les notes",
+          "en": "List notes"
+        },
+        {
+          "name": "getNote",
+          "kind": "read",
+          "fr": "Lire une note",
+          "en": "Read one note"
+        },
+        {
+          "name": "addNote",
+          "kind": "write",
+          "fr": "Ajouter une note à une fiche",
+          "en": "Add a note to a record"
+        },
+        {
+          "name": "updateNote",
+          "kind": "write",
+          "fr": "Modifier une note",
+          "en": "Edit a note"
+        },
+        {
+          "name": "getAccountContext",
+          "kind": "read",
+          "fr": "Lire ton compte, tes pipelines et tes champs",
+          "en": "Read your account, pipelines and fields"
+        },
+        {
+          "name": "getMailThreads",
+          "kind": "read",
+          "fr": "Lister les fils d'e-mails",
+          "en": "List email threads"
+        },
+        {
+          "name": "getMailThread",
+          "kind": "read",
+          "fr": "Lire un fil d'e-mails",
+          "en": "Read an email thread"
+        },
+        {
+          "name": "getMailThreadMessages",
+          "kind": "read",
+          "fr": "Lire les messages d'un fil",
+          "en": "Read a thread's messages"
+        },
+        {
+          "name": "getMailMessage",
+          "kind": "read",
+          "fr": "Lire un e-mail",
+          "en": "Read one email"
+        },
+        {
+          "name": "updateMailThreadDetails",
+          "kind": "write",
+          "fr": "Modifier les détails d'un fil",
+          "en": "Edit a thread's details"
+        },
+        {
+          "name": "getDealMailMessages",
+          "kind": "read",
+          "fr": "Lire les e-mails d'une opportunité",
+          "en": "Read a deal's emails"
+        },
+        {
+          "name": "getPersonMailMessages",
+          "kind": "read",
+          "fr": "Lire les e-mails d'un contact",
+          "en": "Read a contact's emails"
+        },
+        {
+          "name": "getOrganizationMailMessages",
+          "kind": "read",
+          "fr": "Lire les e-mails d'une entreprise",
+          "en": "Read an organization's emails"
+        },
+        {
+          "name": "getProjects",
+          "kind": "read",
+          "fr": "Lister les projets",
+          "en": "List projects"
+        },
+        {
+          "name": "getProject",
+          "kind": "read",
+          "fr": "Lire un(e) projet",
+          "en": "Read one project"
+        },
+        {
+          "name": "addProject",
+          "kind": "write",
+          "fr": "Créer un(e) projet",
+          "en": "Create a project"
+        },
+        {
+          "name": "updateProject",
+          "kind": "write",
+          "fr": "Modifier un(e) projet",
+          "en": "Edit a project"
+        },
+        {
+          "name": "searchProjects",
+          "kind": "read",
+          "fr": "Chercher parmi les projets",
+          "en": "Search projects"
+        }
+      ],
+      "tools_note": {
+        "fr": "Liste officielle de l'aide Pipedrive : aucun outil ne supprime une fiche ni n'envoie un e-mail. Les e-mails ne sont que lus, et il faut avoir connecté sa messagerie à Pipedrive. Les projets demandent l'option Projets.",
+        "en": "Official list from Pipedrive's help: no tool deletes a record or sends an email. Emails are only read, and your mailbox must be connected to Pipedrive. Projects need the Projects add-on."
+      },
+      "claude_directory": {
+        "url": "https://claude.ai/directory/pipedrive-mcp",
+        "added": "2026-08",
+        "read_on": "2026-12-03"
       },
       "host_name": "Pipedrive"
     },
@@ -9253,8 +9511,8 @@
       ],
       "plan_words": {
         "common": {
-          "fr": "La documentation de Qonto ne cite aucun forfait Qonto exigé pour le connecteur.",
-          "en": "Qonto's documentation names no Qonto plan required for the connector."
+          "fr": "Qonto l'indique sur sa page tarifs : le MCP est inclus dès l'offre Basic.",
+          "en": "Qonto's pricing page lists it: the MCP is included from the Basic plan."
         },
         "advanced": {
           "fr": "Les relances de factures demandent l'option Invoice Automation. Côté assistant : Claude Pro, Max, Team ou Enterprise ; ChatGPT Plus, Pro, Business, Enterprise ou Edu.",
@@ -9317,7 +9575,7 @@
         "oauth"
       ],
       "access": "read_write",
-      "plan": "unknown",
+      "plan": "all",
       "capabilities": [
         {
           "kind": "read",
@@ -9414,6 +9672,10 @@
         {
           "label": "Qonto Developers — conditions et avertissements",
           "url": "https://docs.qonto.com/mcp/terms-and-disclosures"
+        },
+        {
+          "label": "Qonto — page tarifs",
+          "url": "https://qonto.com/fr/tarifs"
         }
       ],
       "permissions": [
@@ -9506,30 +9768,7 @@
             "icon": "invoice"
           }
         ],
-        "tips": [
-          {
-            "title": {
-              "fr": "Brouillon d'abord",
-              "en": "Draft first"
-            },
-            "fr": "Une facture créée par l'assistant reste en brouillon tant qu'elle n'est pas finalisée. Relis-la dans Qonto avant de lui dire « envoie ».",
-            "en": "An invoice the assistant creates stays a draft until it is finalized. Reread it in Qonto before telling it “send”.",
-            "source": "https://docs.qonto.com/mcp/tools/invoices",
-            "community": false,
-            "icon": "draft"
-          },
-          {
-            "title": {
-              "fr": "Plusieurs entreprises, un branchement",
-              "en": "Several companies, one connection"
-            },
-            "fr": "Le connecteur standard relie une seule entreprise. Pour en suivre plusieurs, utilise l'adresse multi-entreprises donnée dans les détails techniques.",
-            "en": "The standard connector links one company. To follow several, use the multi-company address given in the technical details.",
-            "source": "https://docs.qonto.com/mcp/multi-organization",
-            "community": false,
-            "icon": "settings"
-          }
-        ],
+        "tips": [],
         "pitfalls": [
           {
             "title": {
@@ -9580,6 +9819,10 @@
             "url": "https://docs.qonto.com/mcp/terms-and-disclosures"
           }
         ]
+      },
+      "plan_note": {
+        "fr": "Inclus dès l'offre Basic, d'après la page tarifs de Qonto (lue le 3 décembre 2026).",
+        "en": "Included from the Basic plan, per Qonto's pricing page (read on 3 December 2026)."
       },
       "host_name": "Qonto"
     },
@@ -17901,30 +18144,7 @@
             "icon": "meeting"
           }
         ],
-        "tips": [
-          {
-            "title": {
-              "fr": "Fais d'abord le travail",
-              "en": "Do the job first"
-            },
-            "fr": "Fais la tâche avec l'assistant et corrige-le, puis demande de la transformer en skill. Il reprend les étapes et tes corrections.",
-            "en": "Do the task with the assistant and correct it, then ask to turn it into a skill. It reuses the steps and your corrections.",
-            "source": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
-            "community": false,
-            "icon": "refine"
-          },
-          {
-            "title": {
-              "fr": "Dis ce qui te gêne",
-              "en": "Say what bothers you"
-            },
-            "fr": "Après les essais, un champ de remarque vide veut dire « c'est bon ». Écris ce qui te gêne : c'est ce qui améliore le skill.",
-            "en": "After the trials, an empty remark field means “fine”. Write what bothers you: that is what improves the skill.",
-            "source": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
-            "community": false,
-            "icon": "brief"
-          }
-        ],
+        "tips": [],
         "pitfalls": [
           {
             "title": {

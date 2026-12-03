@@ -191,30 +191,7 @@
         "icon": "meeting"
       }
     ],
-    "tips": [
-      {
-        "title": {
-          "fr": "Fais d'abord le travail",
-          "en": "Do the job first"
-        },
-        "fr": "Fais la tâche avec l'assistant et corrige-le, puis demande de la transformer en skill. Il reprend les étapes et tes corrections.",
-        "en": "Do the task with the assistant and correct it, then ask to turn it into a skill. It reuses the steps and your corrections.",
-        "source": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
-        "community": false,
-        "icon": "refine"
-      },
-      {
-        "title": {
-          "fr": "Dis ce qui te gêne",
-          "en": "Say what bothers you"
-        },
-        "fr": "Après les essais, un champ de remarque vide veut dire « c'est bon ». Écris ce qui te gêne : c'est ce qui améliore le skill.",
-        "en": "After the trials, an empty remark field means “fine”. Write what bothers you: that is what improves the skill.",
-        "source": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
-        "community": false,
-        "icon": "brief"
-      }
-    ],
+    "tips": [],
     "pitfalls": [
       {
         "title": {
