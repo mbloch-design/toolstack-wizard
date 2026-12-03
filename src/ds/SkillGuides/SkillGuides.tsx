@@ -554,7 +554,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
     const n = count(key, value);
     return (
       <button key={value} type="button" className={styles.filterOption} aria-pressed={selected === value} disabled={n === 0 && selected !== value} onClick={() => setParam(param, value)}>
-        {label}{value !== "" && <sup className={styles.filterCount} aria-label={skillCount(n)}>{n}</sup>}
+        {label}{value !== "" && <span className={styles.filterCount} aria-label={skillCount(n)}>{n}</span>}
       </button>
     );
   };
@@ -780,7 +780,7 @@ export function McpListView({ lang, rows, shelves, params, setParam, clear, link
     const n = count(key, value);
     return (
       <button key={value} type="button" className={styles.filterOption} aria-pressed={selected === value} disabled={n === 0 && selected !== value} onClick={() => setParam(param, value)}>
-        {label}{value !== "" && <sup className={styles.filterCount} aria-label={serverCount(n)}>{n}</sup>}
+        {label}{value !== "" && <span className={styles.filterCount} aria-label={serverCount(n)}>{n}</span>}
       </button>
     );
   };

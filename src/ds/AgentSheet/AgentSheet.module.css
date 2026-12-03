@@ -1990,16 +1990,21 @@
 }
 
 /* One rule for a count on a chip: in the chip, after its label, in ink (never raised to a corner). */
-/* The count in superscript, always (the site's charter, Michael 03/12): the note's type, tabular, the chip's colour. */
+/* The count beside a filter's label (Michael 03/12: a superscript lifts out of the pill): on the label's line, smaller,
+   tabular, in the brand blue of the catalogue's counts; on the chosen (black) chip it takes the chip's ink. */
 .filterCount {
-  margin-left: 2px;
-  color: inherit;
+  margin-left: var(--tt-space-2);
+  color: var(--tt-brand);
   font: var(--tt-note-font);
   font-size: var(--tt-count-small);
+  font-weight: 500;
   letter-spacing: var(--tt-note-tracking);
   font-variant-numeric: tabular-nums;
-  vertical-align: super;
-  line-height: 0;
+  vertical-align: baseline;
+}
+
+.filterOption[aria-pressed="true"] .filterCount {
+  color: inherit;
 }
 
 .filterOption[aria-pressed="false"]:hover:not(:disabled) {
