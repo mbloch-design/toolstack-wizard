@@ -2,8 +2,8 @@
   "slug": "miro-code-spec",
   "name": "miro-code-spec",
   "display_name": {
-    "fr": "Extraire les spécifications d'un tableau Miro",
-    "en": "Extract specs from a Miro board"
+    "fr": "Rapatrier les spécifications d'un tableau Miro",
+    "en": "Bring the specs of a Miro board into your project"
   },
   "publisher": "Miro",
   "official": true,
@@ -49,6 +49,244 @@
     {
       "label": "Miro — skills",
       "url": "https://github.com/miroapp/miro-ai/blob/main/docs/agent-skills/overview.md"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [
+      "curl"
+    ],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 75,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 175,
+    "last_update": "2026-05-21",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/miro-code-spec/SKILL.md",
+    "source": "https://github.com/miroapp/miro-ai/blob/main/skills/miro-code-spec/SKILL.md",
+    "license": "MIT",
+    "lines": 470
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/miroapp/miro-ai/miro-code-spec"
+    },
+    "repo": "miroapp/miro-ai",
+    "repo_url": "https://github.com/miroapp/miro-ai",
+    "installs": 211,
+    "first_seen": "2026-05-07",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/miroapp/miro-ai/miro-code-spec/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/miroapp/miro-ai/miro-code-spec/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/miroapp/miro-ai/miro-code-spec/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "miro",
+  "layout": "directory",
+  "risk": {
+    "level": "network",
+    "fr": "Il lit ton tableau Miro et écrit des fichiers dans le dossier .miro/specs de ton projet.",
+    "en": "It reads your Miro board and writes files into the .miro/specs folder of your project."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Les specs vivent sur le tableau, le code dans le projet. Ce skill les rapproche en copiant le contenu du tableau dans des fichiers locaux.",
+      "en": "The specs live on the board, the code in the project. This skill brings them together by copying the board's content into local files.",
+      "source": "https://github.com/miroapp/miro-ai/blob/main/docs/agent-skills/overview.md"
+    },
+    "what": {
+      "fr": "Tu donnes l'adresse d'un tableau ou d'un seul élément. L'assistant en extrait documents, diagrammes, maquettes et tableaux, puis les range dans le dossier .miro/specs.",
+      "en": "You give the address of a board or a single item. The assistant extracts documents, diagrams, prototypes and tables, then files them in the .miro/specs folder."
+    },
+    "verify": {
+      "fr": "Donne l'adresse d'un tableau de specs. Il doit demander quoi faire si le dossier .miro/specs contient déjà des fichiers.",
+      "en": "Give the address of a specs board. It should ask what to do if the .miro/specs folder already has files."
+    },
+    "for": {
+      "fr": "Tu planifies ou codes à partir d'un tableau Miro et veux ses specs sous la main, sans rappels répétés.",
+      "en": "You plan or code from a Miro board and want its specs at hand, without repeated lookups."
+    },
+    "not_for": {
+      "fr": "Tu veux écrire sur le tableau plutôt que le lire : d'autres skills de Miro le font.",
+      "en": "You want to write to the board rather than read it: other Miro skills do that."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Miro : skills/miro-code-spec",
+      "url": "https://github.com/miroapp/miro-ai/tree/main/skills/miro-code-spec"
+    },
+    "contains": [
+      {
+        "fr": "Extraire tout un tableau, ou un seul élément à partir de son adresse.",
+        "en": "Extracting a whole board, or a single item from its address."
+      },
+      {
+        "fr": "Classer le résultat par type : documents, diagrammes, maquettes, tableaux, images.",
+        "en": "Sorting the result by type: documents, diagrams, prototypes, tables, images."
+      },
+      {
+        "fr": "Te demander quoi faire si le dossier contient déjà des fichiers.",
+        "en": "Asking you what to do if the folder already has files."
+      },
+      {
+        "fr": "Suivre une liste d'étapes pour ne rien oublier.",
+        "en": "Following a checklist so nothing is missed."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il écrit dans ton projet : choisis bien entre nettoyer et ajouter.",
+        "en": "It writes into your project: choose carefully between clean and add."
+      },
+      {
+        "fr": "Il faut que le serveur MCP Miro soit disponible.",
+        "en": "The Miro MCP server must be available."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Coder d'après les specs",
+          "en": "Coding from the specs"
+        },
+        "ask": {
+          "fr": "Extrais les specs de ce tableau Miro dans mon projet avant que je commence.",
+          "en": "Extract this Miro board's specs into my project before I start."
+        },
+        "gain": {
+          "fr": "Les specs à portée de main.",
+          "en": "Specs within reach."
+        },
+        "source": "https://github.com/miroapp/miro-ai/blob/main/docs/agent-skills/overview.md",
+        "icon": "doc"
+      },
+      {
+        "title": {
+          "fr": "Un seul élément",
+          "en": "A single item"
+        },
+        "ask": {
+          "fr": "Récupère seulement ce document du tableau, à partir de son adresse.",
+          "en": "Fetch only this document from the board, from its address."
+        },
+        "gain": {
+          "fr": "Juste ce dont tu as besoin.",
+          "en": "Just what you need."
+        },
+        "source": "https://github.com/miroapp/miro-ai/blob/main/docs/agent-skills/overview.md",
+        "icon": "link"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Choisis nettoyer ou ajouter",
+          "en": "Choose clean or add"
+        },
+        "fr": "Si le dossier contient déjà des fichiers, le choix décide de ce qui reste : réfléchis avant de répondre.",
+        "en": "If the folder already has files, your choice decides what stays: think before answering.",
+        "source": "https://github.com/miroapp/miro-ai/tree/main/skills/miro-code-spec",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Les anciens fichiers ont disparu ?",
+          "en": "Old files are gone?"
+        },
+        "fr": "Choisir de nettoyer retire le contenu existant du dossier avant l'extraction.",
+        "en": "Choosing to clean removes the folder's existing content before extraction.",
+        "workaround": {
+          "fr": "Choisis d'ajouter, ou sauvegarde le dossier avant.",
+          "en": "Choose to add, or back the folder up first."
+        },
+        "source": "https://github.com/miroapp/miro-ai/tree/main/skills/miro-code-spec",
+        "icon": "draft"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Miro : skills",
+        "url": "https://github.com/miroapp/miro-ai/blob/main/docs/agent-skills/overview.md"
+      },
+      {
+        "label": "Miro : dépôt du skill",
+        "url": "https://github.com/miroapp/miro-ai/tree/main/skills/miro-code-spec"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Miro. Il copie les spécifications du tableau dans ton projet.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Miro. It copies the board's specifications into your project."
+    },
+    "tagline": {
+      "fr": "Les specs du tableau, dans ton projet.",
+      "en": "The board's specs, in your project."
+    },
+    "without": {
+      "fr": "tu recopies les specs du tableau à la main.",
+      "en": "you copy the board's specs by hand."
+    },
+    "with": {
+      "fr": "l'assistant les range dans ton projet.",
+      "en": "the assistant files them in your project."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Miro",
+        "en": "Published by Miro"
+      },
+      {
+        "fr": "Il faut le serveur MCP Miro",
+        "en": "Needs the Miro MCP server"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il extrait un tableau entier ou un seul élément.",
+      "en": "It extracts a whole board or a single item."
+    },
+    {
+      "fr": "Il range le résultat par type dans .miro/specs.",
+      "en": "It sorts the result by type in .miro/specs."
+    },
+    {
+      "fr": "Il te demande quoi faire si le dossier existe déjà.",
+      "en": "It asks what to do if the folder already exists."
     }
   ]
 }

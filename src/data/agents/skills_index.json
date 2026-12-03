@@ -1215,13 +1215,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Expliquer le code sur un tableau Miro",
-      "en": "Explain code on a Miro board"
+      "fr": "Expliquer ton code sur un tableau Miro",
+      "en": "Explain your code on a Miro board"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il écrit sur ton tableau Miro. Un diagramme créé ne peut plus être déplacé ni supprimé par ses outils.",
+      "en": "It writes to your Miro board. A diagram it creates can no longer be moved or deleted by its tools."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu intègres des collègues ou présentes ton architecture, et veux des schémas fidèles au code.",
+      "en": "You onboard colleagues or present your architecture, and want diagrams faithful to the code."
+    },
+    "tagline": {
+      "fr": "Ton code expliqué en schémas.",
+      "en": "Your code explained in diagrams."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "miro-code-review",
@@ -1242,13 +1262,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Relecture de code sur tableau Miro",
-      "en": "Miro code review"
+      "fr": "Relire une pull request sur un tableau Miro",
+      "en": "Review a pull request on a Miro board"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance git et les outils de ta forge pour lire les changements, puis écrit sur ton tableau.",
+      "en": "It runs git and your forge's tools to read the changes, then writes to your board."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "careful",
+    "for": {
+      "fr": "Tu relis des changements importants avec des collègues et veux un support visuel plutôt qu'un long diff.",
+      "en": "You review significant changes with colleagues and want a visual aid rather than a long diff."
+    },
+    "tagline": {
+      "fr": "Une relecture de code sur un tableau.",
+      "en": "A code review on a board."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "miro-code-spec",
@@ -1269,13 +1309,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Extraire les spécifications d'un tableau Miro",
-      "en": "Extract specs from a Miro board"
+      "fr": "Rapatrier les spécifications d'un tableau Miro",
+      "en": "Bring the specs of a Miro board into your project"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il lit ton tableau Miro et écrit des fichiers dans le dossier .miro/specs de ton projet.",
+      "en": "It reads your Miro board and writes files into the .miro/specs folder of your project."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "careful",
+    "for": {
+      "fr": "Tu planifies ou codes à partir d'un tableau Miro et veux ses specs sous la main, sans rappels répétés.",
+      "en": "You plan or code from a Miro board and want its specs at hand, without repeated lookups."
+    },
+    "tagline": {
+      "fr": "Les specs du tableau, dans ton projet.",
+      "en": "The board's specs, in your project."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "notion-knowledge-capture",

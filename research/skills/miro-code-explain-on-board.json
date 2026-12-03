@@ -2,8 +2,8 @@
   "slug": "miro-code-explain-on-board",
   "name": "miro-code-explain-on-board",
   "display_name": {
-    "fr": "Expliquer le code sur un tableau Miro",
-    "en": "Explain code on a Miro board"
+    "fr": "Expliquer ton code sur un tableau Miro",
+    "en": "Explain your code on a Miro board"
   },
   "publisher": "Miro",
   "official": true,
@@ -49,6 +49,242 @@
     {
       "label": "Miro — skills",
       "url": "https://github.com/miroapp/miro-ai/blob/main/docs/agent-skills/overview.md"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 175,
+    "last_update": "2026-09-16",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/miro-code-explain-on-board/SKILL.md",
+    "source": "https://github.com/miroapp/miro-ai/blob/main/skills/miro-code-explain-on-board/SKILL.md",
+    "license": "MIT",
+    "lines": 111
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/miroapp/miro-ai/miro-code-explain-on-board"
+    },
+    "repo": "miroapp/miro-ai",
+    "repo_url": "https://github.com/miroapp/miro-ai",
+    "installs": 169,
+    "first_seen": "2026-06-17",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/miroapp/miro-ai/miro-code-explain-on-board/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/miroapp/miro-ai/miro-code-explain-on-board/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/miroapp/miro-ai/miro-code-explain-on-board/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "miro",
+  "layout": "directory",
+  "risk": {
+    "level": "network",
+    "fr": "Il écrit sur ton tableau Miro. Un diagramme créé ne peut plus être déplacé ni supprimé par ses outils.",
+    "en": "It writes to your Miro board. A diagram it creates can no longer be moved or deleted by its tools."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Un code que personne ne sait expliquer ralentit toute l'équipe. Ce skill fait dessiner ton assistant : quelques diagrammes sobres et un document sur ton tableau Miro.",
+      "en": "Code nobody can explain slows the whole team. This skill has your assistant draw: a few sober diagrams and a document on your Miro board.",
+      "source": "https://github.com/miroapp/miro-ai/blob/main/docs/agent-skills/overview.md"
+    },
+    "what": {
+      "fr": "Tu donnes l'adresse du tableau et le sujet à expliquer. L'assistant analyse le code, annonce son plan, puis dessine des diagrammes et un document d'accompagnement.",
+      "en": "You give the board address and the subject to explain. The assistant analyzes the code, announces its plan, then draws diagrams and a companion document."
+    },
+    "verify": {
+      "fr": "Donne un tableau Miro et demande d'expliquer un module. Il doit annoncer son plan de diagrammes avant de rien créer.",
+      "en": "Give a Miro board and ask to explain a module. It should announce its diagram plan before creating anything."
+    },
+    "for": {
+      "fr": "Tu intègres des collègues ou présentes ton architecture, et veux des schémas fidèles au code.",
+      "en": "You onboard colleagues or present your architecture, and want diagrams faithful to the code."
+    },
+    "not_for": {
+      "fr": "Tu veux relire une pull request : le skill de relecture visuelle est fait pour cela.",
+      "en": "You want to review a pull request: the visual review skill is made for that."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Miro : skills/miro-code-explain-on-board",
+      "url": "https://github.com/miroapp/miro-ai/tree/main/skills/miro-code-explain-on-board"
+    },
+    "contains": [
+      {
+        "fr": "Choisir la bonne notation : organigramme, classes, séquence ou base de données.",
+        "en": "Choosing the right notation: flowchart, classes, sequence or database."
+      },
+      {
+        "fr": "Annoncer son plan de diagrammes avant de dessiner.",
+        "en": "Announcing its diagram plan before drawing."
+      },
+      {
+        "fr": "Garder chaque diagramme lisible, avec peu d'éléments.",
+        "en": "Keeping each diagram readable, with few elements."
+      },
+      {
+        "fr": "Marquer ce qu'il ne sait pas plutôt que l'inventer.",
+        "en": "Marking what it does not know rather than inventing it."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Un diagramme créé ne peut plus être déplacé ni supprimé avec ses outils.",
+        "en": "A diagram once created can no longer be moved or deleted with its tools."
+      },
+      {
+        "fr": "Il faut une adresse de tableau, et un sujet précis pour bien cadrer.",
+        "en": "It needs a board address, and a precise subject to frame the work."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Présenter l'architecture",
+          "en": "Presenting the architecture"
+        },
+        "ask": {
+          "fr": "Explique l'architecture de notre projet sur ce tableau Miro, avec diagrammes et document.",
+          "en": "Explain our project's architecture on this Miro board, with diagrams and a document."
+        },
+        "gain": {
+          "fr": "Un schéma partagé par toute l'équipe.",
+          "en": "A diagram shared by the whole team."
+        },
+        "source": "https://github.com/miroapp/miro-ai/blob/main/docs/agent-skills/overview.md",
+        "icon": "design"
+      },
+      {
+        "title": {
+          "fr": "Comprendre une séquence",
+          "en": "Understanding a sequence"
+        },
+        "ask": {
+          "fr": "Dessine ce qui se passe quand un client passe commande, étape par étape.",
+          "en": "Draw what happens when a customer places an order, step by step."
+        },
+        "gain": {
+          "fr": "Un parcours clair, de bout en bout.",
+          "en": "A clear path, end to end."
+        },
+        "source": "https://github.com/miroapp/miro-ai/blob/main/docs/agent-skills/overview.md",
+        "icon": "chart"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Lis le plan avant de valider",
+          "en": "Read the plan before approving"
+        },
+        "fr": "Un diagramme créé reste sur le tableau : corrige le plan avant qu'il dessine.",
+        "en": "A diagram once created stays on the board: fix the plan before it draws.",
+        "source": "https://github.com/miroapp/miro-ai/tree/main/skills/miro-code-explain-on-board",
+        "icon": "approve"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Un diagramme est trop chargé ?",
+          "en": "A diagram is too crowded?"
+        },
+        "fr": "Au-delà de quinze éléments, un diagramme devient illisible : le skill le découpe.",
+        "en": "Past fifteen elements a diagram becomes unreadable: the skill splits it.",
+        "workaround": {
+          "fr": "Demande une vue d'ensemble puis un approfondissement ciblé.",
+          "en": "Ask for an overview, then a targeted deep dive."
+        },
+        "source": "https://github.com/miroapp/miro-ai/tree/main/skills/miro-code-explain-on-board",
+        "icon": "refine"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Miro : skills",
+        "url": "https://github.com/miroapp/miro-ai/blob/main/docs/agent-skills/overview.md"
+      },
+      {
+        "label": "Miro : dépôt du skill",
+        "url": "https://github.com/miroapp/miro-ai/tree/main/skills/miro-code-explain-on-board"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Miro. Il transforme ton code en schémas sur un tableau.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Miro. It turns your code into diagrams on a board."
+    },
+    "tagline": {
+      "fr": "Ton code expliqué en schémas.",
+      "en": "Your code explained in diagrams."
+    },
+    "without": {
+      "fr": "tu dessines l'architecture à la main.",
+      "en": "you draw the architecture by hand."
+    },
+    "with": {
+      "fr": "l'assistant dessine des schémas fidèles au code.",
+      "en": "the assistant draws diagrams faithful to the code."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Miro",
+        "en": "Published by Miro"
+      },
+      {
+        "fr": "Il faut le serveur MCP Miro",
+        "en": "Needs the Miro MCP server"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il annonce son plan de diagrammes avant de dessiner.",
+      "en": "It announces its diagram plan before drawing."
+    },
+    {
+      "fr": "Il choisit la bonne notation pour chaque schéma.",
+      "en": "It picks the right notation for each diagram."
+    },
+    {
+      "fr": "Il marque ce qu'il ne sait pas au lieu de l'inventer.",
+      "en": "It marks what it does not know instead of inventing it."
     }
   ]
 }

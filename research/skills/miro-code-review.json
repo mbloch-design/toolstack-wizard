@@ -2,8 +2,8 @@
   "slug": "miro-code-review",
   "name": "miro-code-review",
   "display_name": {
-    "fr": "Relecture de code sur tableau Miro",
-    "en": "Miro code review"
+    "fr": "Relire une pull request sur un tableau Miro",
+    "en": "Review a pull request on a Miro board"
   },
   "publisher": "Miro",
   "official": true,
@@ -49,6 +49,244 @@
     {
       "label": "Miro — skills",
       "url": "https://github.com/miroapp/miro-ai/blob/main/docs/agent-skills/overview.md"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [
+      "curl"
+    ],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 75,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 175,
+    "last_update": "2026-06-03",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/miro-code-review/SKILL.md",
+    "source": "https://github.com/miroapp/miro-ai/blob/main/skills/miro-code-review/SKILL.md",
+    "license": "MIT",
+    "lines": 311
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/miroapp/miro-ai/miro-code-review"
+    },
+    "repo": "miroapp/miro-ai",
+    "repo_url": "https://github.com/miroapp/miro-ai",
+    "installs": 278,
+    "first_seen": "2026-02-18",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "warn",
+        "url": "https://www.skills.sh/miroapp/miro-ai/miro-code-review/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/miroapp/miro-ai/miro-code-review/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/miroapp/miro-ai/miro-code-review/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "miro",
+  "layout": "directory",
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il lance git et les outils de ta forge pour lire les changements, puis écrit sur ton tableau.",
+    "en": "It runs git and your forge's tools to read the changes, then writes to your board."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Une pull request dense se relit mal en texte. Ce skill en fait un tableau Miro : fichiers modifiés, schéma d'architecture et lecture de sécurité.",
+      "en": "A dense pull request is hard to review as text. This skill turns it into a Miro board: changed files, an architecture view and a security reading.",
+      "source": "https://github.com/miroapp/miro-ai/blob/main/docs/agent-skills/overview.md"
+    },
+    "what": {
+      "fr": "Tu donnes un tableau et une source : pull request, changements locaux ou comparaison de branches. L'assistant lit le diff avec git ou l'outil de ta forge, puis monte la relecture visuelle sur le tableau.",
+      "en": "You give a board and a source: pull request, local changes or branch comparison. The assistant reads the diff with git or your forge's tool, then builds the visual review on the board."
+    },
+    "verify": {
+      "fr": "Donne un tableau et le numéro d'une pull request. Il doit annoncer la forge détectée avant de lire le moindre changement.",
+      "en": "Give a board and a pull request number. It should state the detected forge before reading any change."
+    },
+    "for": {
+      "fr": "Tu relis des changements importants avec des collègues et veux un support visuel plutôt qu'un long diff.",
+      "en": "You review significant changes with colleagues and want a visual aid rather than a long diff."
+    },
+    "not_for": {
+      "fr": "Tu veux seulement expliquer un code existant : le skill d'explication sur tableau est fait pour cela.",
+      "en": "You only want to explain existing code: the on-board explanation skill is made for that."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Miro : skills/miro-code-review",
+      "url": "https://github.com/miroapp/miro-ai/tree/main/skills/miro-code-review"
+    },
+    "contains": [
+      {
+        "fr": "Lire une pull request GitHub ou GitLab, des changements locaux ou une branche.",
+        "en": "Reading a GitHub or GitLab pull request, local changes or a branch."
+      },
+      {
+        "fr": "Dresser le tableau des fichiers modifiés.",
+        "en": "Building the table of changed files."
+      },
+      {
+        "fr": "Analyser l'architecture et la sécurité des changements.",
+        "en": "Analyzing the architecture and security of the changes."
+      },
+      {
+        "fr": "Reprendre de la documentation d'entreprise si tu en as.",
+        "en": "Drawing on enterprise documentation if you have some."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il a besoin de git ou de l'outil en ligne de commande de ta forge.",
+        "en": "It needs git or your forge's command-line tool."
+      },
+      {
+        "fr": "Sans outil adapté, il retombe sur l'accès direct à ta forge, avec tes identifiants.",
+        "en": "Without a suitable tool, it falls back to direct access to your forge, with your credentials."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Relire avant de fusionner",
+          "en": "Reviewing before merging"
+        },
+        "ask": {
+          "fr": "Fais une relecture visuelle de la pull request en cours sur ce tableau Miro.",
+          "en": "Do a visual review of the current pull request on this Miro board."
+        },
+        "gain": {
+          "fr": "Une relecture partagée, lisible.",
+          "en": "A shared, readable review."
+        },
+        "source": "https://github.com/miroapp/miro-ai/blob/main/docs/agent-skills/overview.md",
+        "icon": "feedback"
+      },
+      {
+        "title": {
+          "fr": "Relire mes modifications locales",
+          "en": "Reviewing my local changes"
+        },
+        "ask": {
+          "fr": "Relis mes modifications locales sur ce tableau avant que je les propose.",
+          "en": "Review my local changes on this board before I propose them."
+        },
+        "gain": {
+          "fr": "Un second regard avant l'envoi.",
+          "en": "A second look before sending."
+        },
+        "source": "https://github.com/miroapp/miro-ai/blob/main/docs/agent-skills/overview.md",
+        "icon": "task"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Dis quelle source relire",
+          "en": "Say which source to review"
+        },
+        "fr": "Pull request, changements locaux ou branche : une source claire évite les détours.",
+        "en": "Pull request, local changes or branch: a clear source avoids detours.",
+        "source": "https://github.com/miroapp/miro-ai/tree/main/skills/miro-code-review",
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "La forge n'est pas reconnue ?",
+          "en": "The forge is not recognized?"
+        },
+        "fr": "Le skill déduit la forge de l'adresse ou du dépôt local : une adresse inhabituelle le trompe.",
+        "en": "The skill infers the forge from the address or local repository: an unusual address fools it.",
+        "workaround": {
+          "fr": "Donne l'adresse complète de la pull request et dis quelle forge elle utilise.",
+          "en": "Give the full pull request address and say which forge it uses."
+        },
+        "source": "https://github.com/miroapp/miro-ai/tree/main/skills/miro-code-review",
+        "icon": "link"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Miro : skills",
+        "url": "https://github.com/miroapp/miro-ai/blob/main/docs/agent-skills/overview.md"
+      },
+      {
+        "label": "Miro : dépôt du skill",
+        "url": "https://github.com/miroapp/miro-ai/tree/main/skills/miro-code-review"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Miro. Il transforme une relecture de code en tableau visuel.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Miro. It turns a code review into a visual board."
+    },
+    "tagline": {
+      "fr": "Une relecture de code sur un tableau.",
+      "en": "A code review on a board."
+    },
+    "without": {
+      "fr": "tu parcours un long diff ligne à ligne.",
+      "en": "you go through a long diff line by line."
+    },
+    "with": {
+      "fr": "l'assistant en fait un tableau lisible.",
+      "en": "the assistant makes it a readable board."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Miro",
+        "en": "Published by Miro"
+      },
+      {
+        "fr": "Il faut le serveur MCP Miro",
+        "en": "Needs the Miro MCP server"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il lit une pull request, des changements locaux ou une branche.",
+      "en": "It reads a pull request, local changes or a branch."
+    },
+    {
+      "fr": "Il dresse la table des fichiers modifiés sur le tableau.",
+      "en": "It builds the table of changed files on the board."
+    },
+    {
+      "fr": "Il ajoute une analyse d'architecture et de sécurité.",
+      "en": "It adds an architecture and security analysis."
     }
   ]
 }
