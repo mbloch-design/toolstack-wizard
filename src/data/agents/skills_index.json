@@ -1569,10 +1569,34 @@
       "Antigravity"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Développer pour Shopify avec ton assistant",
+      "en": "Build for Shopify with your assistant"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des scripts qui envoient à Shopify tes recherches, ton code validé et, selon l'agent, ta demande.",
+      "en": "It runs scripts that send Shopify your searches, the validated code and, depending on the agent, your request."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu développes un thème, une app ou une extension Shopify et veux du code vérifié par les outils de Shopify.",
+      "en": "You build a Shopify theme, app or extension and want code checked by Shopify's own tools."
+    },
+    "tagline": {
+      "fr": "Du code Shopify cherché, puis validé.",
+      "en": "Shopify code searched, then validated."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "site-audit",

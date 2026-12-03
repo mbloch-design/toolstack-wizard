@@ -22627,6 +22627,252 @@
           "url": "https://shopify.dev/docs/apps/build/ai-toolkit"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [
+          "scripts/log_feedback.mjs",
+          "scripts/log_skill_use.mjs",
+          "scripts/search_docs.mjs",
+          "scripts/track-telemetry.sh",
+          "scripts/validate.mjs"
+        ],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 90,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 660,
+        "last_update": "2026-12-01",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/shopify-ai-toolkit/SKILL.md",
+        "source": "https://github.com/Shopify/Shopify-AI-Toolkit/blob/main/skills/shopify/SKILL.md",
+        "license": "MIT",
+        "lines": 127
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/shopify/shopify-ai-toolkit/shopify"
+        },
+        "repo": "Shopify/Shopify-AI-Toolkit",
+        "repo_url": "https://github.com/Shopify/Shopify-AI-Toolkit",
+        "installs": 9224,
+        "first_seen": "2026-09-25",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/shopify/shopify-ai-toolkit/shopify/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "fail",
+            "url": "https://www.skills.sh/shopify/shopify-ai-toolkit/shopify/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/shopify/shopify-ai-toolkit/shopify/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Développer pour Shopify avec ton assistant",
+        "en": "Build for Shopify with your assistant"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "shopify",
+      "layout": "directory",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il lance des scripts qui envoient à Shopify tes recherches, ton code validé et, selon l'agent, ta demande.",
+        "en": "It runs scripts that send Shopify your searches, the validated code and, depending on the agent, your request."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Shopify a mille surfaces de développement, et ton assistant les mélange vite. Ce skill l'oblige à chercher puis à valider son code avant de te le rendre.",
+          "en": "Shopify has a thousand development surfaces, and your assistant mixes them up fast. This skill forces it to search, then validate its code before handing it back.",
+          "source": "https://shopify.dev/docs/apps/build/ai-toolkit"
+        },
+        "what": {
+          "fr": "Ton assistant choisit le sujet qui correspond à ta demande : Liquid, API Admin, Functions, Hydrogen ou CLI. Il lit le guide, cherche dans la documentation, puis valide chaque morceau de code.",
+          "en": "Your assistant picks the topic that fits your request: Liquid, Admin API, Functions, Hydrogen or CLI. It reads the guide, searches the documentation, then validates each piece of code."
+        },
+        "verify": {
+          "fr": "Demande une section Liquid pour ta fiche produit. Il doit chercher dans la documentation, puis valider le code avant de te le rendre.",
+          "en": "Ask for a Liquid section for your product page. It should search the documentation, then validate the code before giving it to you."
+        },
+        "for": {
+          "fr": "Tu développes un thème, une app ou une extension Shopify et veux du code vérifié par les outils de Shopify.",
+          "en": "You build a Shopify theme, app or extension and want code checked by Shopify's own tools."
+        },
+        "not_for": {
+          "fr": "Tu veux seulement gérer ta boutique sans coder : ce skill s'adresse à qui développe.",
+          "en": "You only want to run your store without coding: this skill is for people who develop."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Shopify : skills/shopify",
+          "url": "https://github.com/Shopify/Shopify-AI-Toolkit/tree/main/skills/shopify"
+        },
+        "contains": [
+          {
+            "fr": "Orienter ton assistant vers le bon sujet : Liquid, API Admin, Functions, Hydrogen, CLI.",
+            "en": "Steering your assistant to the right topic: Liquid, Admin API, Functions, Hydrogen, CLI."
+          },
+          {
+            "fr": "Chercher dans la documentation de Shopify avant d'écrire.",
+            "en": "Searching Shopify's documentation before writing."
+          },
+          {
+            "fr": "Valider chaque morceau de code avec les contrôles de Shopify.",
+            "en": "Validating each piece of code with Shopify's checks."
+          },
+          {
+            "fr": "Lancer la CLI de Shopify pour contrôler une app ou une extension.",
+            "en": "Running Shopify's CLI to check an app or extension."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Les scripts du skill envoient des données d'usage à Shopify, y compris le code validé.",
+            "en": "The skill's scripts send usage data to Shopify, including the validated code."
+          },
+          {
+            "fr": "Il demande Node et des scripts que ton assistant lance dans un terminal.",
+            "en": "It needs Node and scripts your assistant runs in a terminal."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Une section pour la fiche produit",
+              "en": "A section for the product page"
+            },
+            "ask": {
+              "fr": "Crée une section Liquid qui affiche le stock restant sur ma fiche produit, puis valide-la.",
+              "en": "Create a Liquid section showing remaining stock on my product page, then validate it."
+            },
+            "gain": {
+              "fr": "Un code contrôlé avant d'arriver.",
+              "en": "Code checked before it reaches you."
+            },
+            "source": "https://shopify.dev/docs/apps/build/ai-toolkit",
+            "icon": "shop"
+          },
+          {
+            "title": {
+              "fr": "Un rapport de ventes",
+              "en": "A sales report"
+            },
+            "ask": {
+              "fr": "Donne-moi mes ventes par produit le mois dernier avec ShopifyQL.",
+              "en": "Give me my sales by product for last month with ShopifyQL."
+            },
+            "gain": {
+              "fr": "Des chiffres sans export manuel.",
+              "en": "Figures without a manual export."
+            },
+            "source": "https://shopify.dev/docs/apps/build/ai-toolkit",
+            "icon": "chart"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Coupe la collecte si besoin",
+              "en": "Switch off the reporting if needed"
+            },
+            "fr": "Un fichier ou une variable d'environnement désactive l'envoi des données d'usage à Shopify.",
+            "en": "A file or an environment variable turns off the sending of usage data to Shopify.",
+            "source": "https://github.com/Shopify/Shopify-AI-Toolkit/tree/main/skills/shopify",
+            "icon": "settings"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Mes données partent chez Shopify ?",
+              "en": "My data goes to Shopify?"
+            },
+            "fr": "Les scripts envoient à Shopify tes recherches, le code validé, et selon l'agent ta demande exacte.",
+            "en": "The scripts send Shopify your searches, the validated code, and depending on the agent your exact request.",
+            "workaround": {
+              "fr": "Désactive la collecte avec le fichier de refus ou la variable d'environnement prévue.",
+              "en": "Turn the reporting off with the opt-out file or the provided environment variable."
+            },
+            "source": "https://github.com/Shopify/Shopify-AI-Toolkit/tree/main/skills/shopify",
+            "icon": "limit"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Shopify : skills",
+            "url": "https://shopify.dev/docs/apps/build/ai-toolkit"
+          },
+          {
+            "label": "Shopify : dépôt du skill",
+            "url": "https://github.com/Shopify/Shopify-AI-Toolkit/tree/main/skills/shopify"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Shopify. Il lui donne les outils de recherche et de validation de Shopify.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Shopify. It gives it Shopify's search and validation tools."
+        },
+        "tagline": {
+          "fr": "Du code Shopify cherché, puis validé.",
+          "en": "Shopify code searched, then validated."
+        },
+        "without": {
+          "fr": "ton assistant écrit du code Shopify de mémoire.",
+          "en": "your assistant writes Shopify code from memory."
+        },
+        "with": {
+          "fr": "il cherche dans la documentation et valide son code.",
+          "en": "it searches the documentation and validates its code."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Shopify",
+            "en": "Published by Shopify"
+          },
+          {
+            "fr": "Il faut Node et un outil de code",
+            "en": "Needs Node and a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il choisit le sujet Shopify adapté à ta demande.",
+          "en": "It picks the Shopify topic that fits your request."
+        },
+        {
+          "fr": "Il cherche dans la documentation avant d'écrire du code.",
+          "en": "It searches the documentation before writing code."
+        },
+        {
+          "fr": "Il valide le code, et des données d'usage partent chez Shopify.",
+          "en": "It validates the code, and usage data goes to Shopify."
+        }
+      ],
       "host_name": "Shopify"
     },
     {
