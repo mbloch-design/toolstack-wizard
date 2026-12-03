@@ -1,6 +1,6 @@
 # ToolTrim canonical tool catalogue
 # Generated from src/data/tools_index.json
-# Records: 1251
+# Records: 1265
 # Prices can change; verify current vendor pricing before citation.
 # Pricing text preserves the stated currency and billing period. No inferred monthly EUR price; missing means unknown, not free.
 # Verdicts: verdict_fr / verdict_en mirror the published tool page (score = average of five evidence-graded axes, never paid).
@@ -55255,6 +55255,611 @@ Sources:
         "Access controls and source selection require initial setup",
         "Advanced requirements are priced on request",
         "Answers about sensitive records require review"
+      ]
+    }
+  },
+  {
+    "name": "GameMaker",
+    "slug": "gamemaker",
+    "url_fr": "https://tooltrim.com/fr/tool/gamemaker",
+    "url_en": "https://tooltrim.com/en/tool/gamemaker",
+    "website": "https://gamemaker.io/",
+    "category": "creation",
+    "pricing": {
+      "free": "Gratuit pour un usage non commercial",
+      "paid": "Professional : 99,99 $ en achat unique ; Enterprise sur abonnement (console)"
+    },
+    "description_fr": "Moteur de jeu 2D d’Opera, gratuit en non commercial, licence commerciale en achat unique.",
+    "description_en": "Opera’s 2D game engine, free for non-commercial use, commercial licence as a one-time purchase.",
+    "price_verified_on": "2026-11-25",
+    "verdict_fr": {
+      "keep_if": "Tu fais un jeu 2D et tu veux payer ta licence commerciale une seule fois",
+      "avoid_if": "Tu vises la 3D ou la console sans budget pour un abonnement Enterprise",
+      "strengths": [
+        "Licence commerciale en achat unique, sans abonnement",
+        "Exports desktop, web et mobile dès la version gratuite",
+        "Aucun écran de démarrage imposé"
+      ],
+      "weaknesses": [
+        "Pensé pour la 2D",
+        "L’export console exige l’abonnement Enterprise"
+      ]
+    },
+    "verdict_en": {
+      "keep_if": "You make a 2D game and want to pay for your commercial licence once",
+      "avoid_if": "You target 3D or consoles without a budget for an Enterprise subscription",
+      "strengths": [
+        "Commercial licence as a one-time purchase, no subscription",
+        "Desktop, web and mobile exports from the free version",
+        "No forced splash screen"
+      ],
+      "weaknesses": [
+        "Built for 2D",
+        "Console export requires the Enterprise subscription"
+      ]
+    }
+  },
+  {
+    "name": "Defold",
+    "slug": "defold",
+    "url_fr": "https://tooltrim.com/fr/tool/defold",
+    "url_en": "https://tooltrim.com/en/tool/defold",
+    "website": "https://defold.com/",
+    "category": "creation",
+    "pricing": {
+      "free": "Gratuit, sans redevance ni frais d’exécution",
+      "paid": "Contrats de support payants, prix non publié"
+    },
+    "description_fr": "Moteur de jeu 2D gratuit, sans redevance, porté par une fondation.",
+    "description_en": "Free, royalty-free 2D game engine run by a foundation.",
+    "verdict_fr": {
+      "keep_if": "Tu fais un jeu 2D pour le web ou le mobile et tu ne veux jamais payer le moteur",
+      "avoid_if": "Ton jeu repose sur de la 3D, ou ton équipe refuse le Lua",
+      "strengths": [
+        "Gratuit, sans redevance, engagement écrit de ne jamais facturer",
+        "Publication vers mobile, web, desktop et consoles",
+        "Léger, adapté aux jeux web et mobiles"
+      ],
+      "weaknesses": [
+        "La 3D demande beaucoup de travail",
+        "Logique de jeu en Lua"
+      ]
+    },
+    "verdict_en": {
+      "keep_if": "You make a 2D game for web or mobile and never want to pay for the engine",
+      "avoid_if": "Your game relies on 3D, or your team won’t use Lua",
+      "strengths": [
+        "Free, royalty-free, with a written pledge never to charge",
+        "Publishes to mobile, web, desktop and consoles",
+        "Lightweight, suited to web and mobile games"
+      ],
+      "weaknesses": [
+        "3D takes a lot of work",
+        "Game logic in Lua"
+      ]
+    }
+  },
+  {
+    "name": "Cocos Creator",
+    "slug": "cocos-creator",
+    "url_fr": "https://tooltrim.com/fr/tool/cocos-creator",
+    "url_en": "https://tooltrim.com/en/tool/cocos-creator",
+    "website": "https://www.cocos.com/en/creator",
+    "category": "creation",
+    "pricing": {
+      "free": "Gratuit pour développer des jeux",
+      "paid": "Usage hors jeu sur autorisation, frais possibles"
+    },
+    "description_fr": "Moteur de jeu 2D et 3D gratuit pour le jeu, fort sur le web, le mobile et les mini-jeux.",
+    "description_en": "2D and 3D game engine, free for games, strong on web, mobile and mini-games.",
+    "verdict_fr": {
+      "keep_if": "Ton jeu vise le web, le mobile ou les mini-jeux et tu veux de la 2D et de la 3D sans licence",
+      "avoid_if": "Tu veux une garantie de gratuité dans la durée ou un usage hors jeu",
+      "strengths": [
+        "Gratuit pour le jeu, en 2D comme en 3D",
+        "Très présent sur le web et les plateformes de mini-jeux",
+        "Moteur open source"
+      ],
+      "weaknesses": [
+        "Éditeur propriétaire, gratuité révisable avec préavis",
+        "Usage hors jeu soumis à autorisation"
+      ]
+    },
+    "verdict_en": {
+      "keep_if": "Your game targets web, mobile or mini-games and you want 2D and 3D without a licence fee",
+      "avoid_if": "You need a long-term guarantee of free use, or a non-game use",
+      "strengths": [
+        "Free for games, in both 2D and 3D",
+        "Strong on the web and mini-game platforms",
+        "Open-source engine"
+      ],
+      "weaknesses": [
+        "Proprietary editor, free use can be revised with notice",
+        "Non-game use requires authorisation"
+      ]
+    }
+  },
+  {
+    "name": "Appwrite",
+    "slug": "appwrite",
+    "url_fr": "https://tooltrim.com/fr/tool/appwrite",
+    "url_en": "https://tooltrim.com/en/tool/appwrite",
+    "website": "https://appwrite.io/",
+    "category": "nocode-web",
+    "pricing": {
+      "free": "Free : une organisation, deux projets, gel au dépassement",
+      "paid": "Pro par organisation, dépassements à l’usage ; base dédiée dès 10 $/mois"
+    },
+    "description_fr": "Backend open source : base, auth, stockage, fonctions, en cloud ou auto-hébergé.",
+    "description_en": "Open-source backend: database, auth, storage, functions, in the cloud or self-hosted.",
+    "verdict_fr": {
+      "keep_if": "Tu veux un backend complet que tu pourras auto-héberger si le cloud ne te convient plus",
+      "avoid_if": "Tu veux du Postgres et du SQL : Supabase colle mieux",
+      "strengths": [
+        "Open source et auto-hébergeable",
+        "Plafond de budget sur le plan Pro",
+        "Base, auth, stockage et fonctions au même endroit"
+      ],
+      "weaknesses": [
+        "Free limité à deux projets, gelés au dépassement",
+        "Auto-hébergement : du temps d’exploitation à prévoir"
+      ]
+    },
+    "verdict_en": {
+      "keep_if": "You want a complete backend you can self-host if the cloud stops suiting you",
+      "avoid_if": "You want Postgres and SQL: Supabase fits better",
+      "strengths": [
+        "Open source and self-hostable",
+        "Budget cap on the Pro plan",
+        "Database, auth, storage and functions in one place"
+      ],
+      "weaknesses": [
+        "Free limited to two projects, frozen over the limit",
+        "Self-hosting: plan for operations time"
+      ]
+    }
+  },
+  {
+    "name": "PocketBase",
+    "slug": "pocketbase",
+    "url_fr": "https://tooltrim.com/fr/tool/pocketbase",
+    "url_en": "https://tooltrim.com/en/tool/pocketbase",
+    "website": "https://pocketbase.io/",
+    "category": "nocode-web",
+    "pricing": {
+      "free": "Gratuit, auto-hébergé",
+      "paid": "Aucune offre payante ; coût de ton serveur uniquement"
+    },
+    "description_fr": "Backend open source en un seul fichier : SQLite, auth, temps réel, auto-hébergé.",
+    "description_en": "Open-source backend in a single file: SQLite, auth, realtime, self-hosted.",
+    "verdict_fr": {
+      "keep_if": "Tu lances un petit projet et tu veux un backend gratuit que tu maîtrises de bout en bout",
+      "avoid_if": "Ton app doit monter en charge sur plusieurs serveurs, ou tu ne veux pas suivre le journal des versions",
+      "strengths": [
+        "Un seul binaire à déployer",
+        "Gratuit, sans dépendance à un fournisseur",
+        "Auth et temps réel inclus"
+      ],
+      "weaknesses": [
+        "Avant la v1.0 : rétrocompatibilité non garantie",
+        "SQLite seulement, un seul serveur, pas de fonctions cloud"
+      ]
+    },
+    "verdict_en": {
+      "keep_if": "You’re launching a small project and want a free backend you fully control",
+      "avoid_if": "Your app must scale across several servers, or you won’t follow the changelog",
+      "strengths": [
+        "A single binary to deploy",
+        "Free, no vendor dependency",
+        "Auth and realtime included"
+      ],
+      "weaknesses": [
+        "Pre-1.0: no backward-compatibility guarantee",
+        "SQLite only, single server, no cloud functions"
+      ]
+    }
+  },
+  {
+    "name": "Convex",
+    "slug": "convex",
+    "url_fr": "https://tooltrim.com/fr/tool/convex",
+    "url_en": "https://tooltrim.com/en/tool/convex",
+    "website": "https://www.convex.dev/",
+    "category": "nocode-web",
+    "pricing": {
+      "free": "Free & Starter : 0 $/mois, 1 M appels et 0,5 Go inclus, puis à l’usage",
+      "paid": "Professional : 25 $ par développeur et par mois ; Business dès 2 500 $/mois"
+    },
+    "description_fr": "Base de données réactive et fonctions serveur en TypeScript, avec palier gratuit.",
+    "description_en": "Reactive database and server functions in TypeScript, with a free tier.",
+    "price_verified_on": "2026-11-25",
+    "verdict_fr": {
+      "keep_if": "Ton app vit en temps réel et ton équipe code en TypeScript",
+      "avoid_if": "Tu veux du SQL et la portabilité de Postgres",
+      "strengths": [
+        "Données synchronisées en temps réel sans code de plomberie",
+        "Tout en TypeScript, du schéma aux fonctions",
+        "Grille d’usage publique et détaillée"
+      ],
+      "weaknesses": [
+        "Modèle de données propre à Convex, pas de SQL",
+        "Pro facturé par développeur"
+      ]
+    },
+    "verdict_en": {
+      "keep_if": "Your app lives in realtime and your team writes TypeScript",
+      "avoid_if": "You want SQL and Postgres portability",
+      "strengths": [
+        "Realtime-synced data without plumbing code",
+        "All TypeScript, from schema to functions",
+        "Public, detailed usage pricing"
+      ],
+      "weaknesses": [
+        "Convex-specific data model, no SQL",
+        "Pro billed per developer"
+      ]
+    }
+  },
+  {
+    "name": "AWS Secrets Manager",
+    "slug": "aws-secrets-manager",
+    "url_fr": "https://tooltrim.com/fr/tool/aws-secrets-manager",
+    "url_en": "https://tooltrim.com/en/tool/aws-secrets-manager",
+    "website": "https://aws.amazon.com/secrets-manager/",
+    "category": "security",
+    "pricing": {
+      "free": "Pas de plan gratuit dédié ; crédits AWS Free Tier pour les nouveaux comptes",
+      "paid": "0,40 $ par secret et par mois + 0,05 $ par 10 000 appels"
+    },
+    "description_fr": "Service AWS pour stocker et faire tourner les secrets, facturé au secret et à l’appel.",
+    "description_en": "AWS service to store and rotate secrets, billed per secret and per call.",
+    "price_verified_on": "2026-11-25",
+    "verdict_fr": {
+      "keep_if": "Ton infrastructure tourne déjà sur AWS et tu ne veux plus opérer Vault",
+      "avoid_if": "Ton équipe est multi-cloud, ou tu veux une interface simple pour toute l’équipe",
+      "strengths": [
+        "Rien à opérer : service géré par AWS",
+        "Facturation à l’usage, sans engagement",
+        "Rotation automatique des secrets"
+      ],
+      "weaknesses": [
+        "Pensé pour les équipes déjà sur AWS",
+        "La facture grimpe avec le nombre de secrets"
+      ]
+    },
+    "verdict_en": {
+      "keep_if": "Your infrastructure already runs on AWS and you no longer want to operate Vault",
+      "avoid_if": "Your team is multi-cloud, or you want a simple interface for the whole team",
+      "strengths": [
+        "Nothing to operate: managed by AWS",
+        "Usage-based billing, no commitment",
+        "Automatic secret rotation"
+      ],
+      "weaknesses": [
+        "Built for teams already on AWS",
+        "The bill grows with the number of secrets"
+      ]
+    }
+  },
+  {
+    "name": "Akeyless",
+    "slug": "akeyless",
+    "url_fr": "https://tooltrim.com/fr/tool/akeyless",
+    "url_en": "https://tooltrim.com/en/tool/akeyless",
+    "website": "https://www.akeyless.io/",
+    "category": "security",
+    "pricing": {
+      "free": "Free : 5 clients, 5 secrets dynamiques, 5 à rotation, audit 3 jours",
+      "paid": "Enterprise sur devis"
+    },
+    "description_fr": "Gestion de secrets en SaaS : secrets dynamiques, rotation, PKI, plan gratuit limité.",
+    "description_en": "SaaS secrets management: dynamic secrets, rotation, PKI, limited free plan.",
+    "verdict_fr": {
+      "keep_if": "Tu as besoin de secrets dynamiques comme avec Vault, sans opérer de cluster",
+      "avoid_if": "Tu veux un prix public avant de t’engager",
+      "strengths": [
+        "Pas de cluster à opérer, contrairement à Vault",
+        "Secrets dynamiques et rotation, aussi en plan gratuit",
+        "Option hybride avec passerelles sur site"
+      ],
+      "weaknesses": [
+        "Prix Enterprise non public",
+        "Plan gratuit très limité (5 clients, audit 3 jours)"
+      ]
+    },
+    "verdict_en": {
+      "keep_if": "You need dynamic secrets like Vault, without operating a cluster",
+      "avoid_if": "You want a public price before committing",
+      "strengths": [
+        "No cluster to operate, unlike Vault",
+        "Dynamic secrets and rotation, even on the free plan",
+        "Hybrid option with on-prem gateways"
+      ],
+      "weaknesses": [
+        "Enterprise price not public",
+        "Very limited free plan (5 clients, 3-day audit)"
+      ]
+    }
+  },
+  {
+    "name": "Keybrum",
+    "slug": "keybrum",
+    "url_fr": "https://tooltrim.com/fr/tool/keybrum",
+    "url_en": "https://tooltrim.com/en/tool/keybrum",
+    "website": "https://keybrum.com/",
+    "category": "security",
+    "pricing": {
+      "free": "Pas de plan gratuit ni d'essai. Aperçu gratuit sans compte, limité à ce que le navigateur télécharge déjà.",
+      "paid": "Report : 99 € HT une fois ; Maker : 59 € HT/mois (590 €/an) ; Team : 199 € HT/mois (1 990 €/an)."
+    },
+    "description_fr": "Pentest automatisé pour les apps construites avec Lovable, Bolt, Cursor ou Claude Code : Keybrum attaque l'app en ligne, prouve chaque faille et donne le prompt pour la corriger.",
+    "description_en": "Automated pentesting for apps built with Lovable, Bolt, Cursor or Claude Code: Keybrum attacks the live app, proves each flaw and hands you the prompt to fix it.",
+    "price_verified_on": "2026-11-25",
+    "verdict_fr": {
+      "score": "3.6/5",
+      "label": "Très bon",
+      "keep_if": "Tu mets en production une app générée par IA, avec des données d'utilisateurs, et personne ne l'a attaquée",
+      "avoid_if": "Ton app n'a ni compte utilisateur ni base de données : l'aperçu gratuit suffit pour voir ce qu'elle expose",
+      "strengths": [
+        "Ne remonte que des failles prouvées, avec la requête qui les démontre : pas de liste de suspicions à trier",
+        "La correction part directement dans ton agent de code, et le serveur MCP lui laisse relancer le contre-test",
+        "Les garde-fous sont écrits : preuve de propriété, aucune écriture réelle, aucune suppression testée, données masquées"
+      ],
+      "weaknesses": [
+        "Pas de plan gratuit ni d'essai : l'aperçu gratuit ne lance aucune attaque",
+        "Les pages consultées ne nomment ni la société éditrice, ni son pays, ni l'hébergeur des données de l'app",
+        "Ne couvre pas la suppression, la force brute, les connexions par passkey ou SMS, ni un pentest manuel"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.6/5",
+      "label": "Very good",
+      "keep_if": "You are shipping an AI-built app with user data, and nobody has attacked it",
+      "avoid_if": "Your app has no user accounts and no database: the free preview is enough to see what it exposes",
+      "strengths": [
+        "Only proven flaws are reported, with the request that proves them: no list of suspicions to sort",
+        "The fix goes straight to your coding agent, and the MCP server lets it call the retest itself",
+        "The safeguards are written down: proof of ownership, no real writes, no delete tests, redacted data"
+      ],
+      "weaknesses": [
+        "No free plan and no trial: the free preview runs no attack",
+        "The pages reviewed name neither the company, nor its country, nor the host of app data",
+        "Leaves out delete tests, brute force, passkey or SMS logins, and manual pentesting"
+      ]
+    }
+  },
+  {
+    "name": "Ln2CRM",
+    "slug": "ln2crm",
+    "url_fr": "https://tooltrim.com/fr/tool/ln2crm",
+    "url_en": "https://tooltrim.com/en/tool/ln2crm",
+    "website": "https://ln2crm.com/",
+    "category": "crm",
+    "pricing": {
+      "free": "Plan gratuit durable (Test free), sans carte : 15 créations, 15 mises à jour, 5 brouillons Copilot et 5 e-mails trouvés par mois. Un CRM reste nécessaire.",
+      "paid": "Base : 16 $/mois par utilisateur (13 $ en annuel) ; Pro : 23 $/mois par utilisateur (18 $ en annuel) ; Enterprise sur devis."
+    },
+    "description_fr": "Extension Chrome qui relie un profil LinkedIn à ton CRM (Pipedrive, HubSpot, Salesforce, Zoho, Capsule) : vérifier, créer ou mettre à jour le contact sans changer d'onglet.",
+    "description_en": "Chrome extension that links a LinkedIn profile to your CRM (Pipedrive, HubSpot, Salesforce, Zoho, Capsule): check, create or update the contact without switching tabs.",
+    "price_verified_on": "2026-11-25",
+    "verdict_fr": {
+      "score": "3.8/5",
+      "label": "Très bon",
+      "keep_if": "Tu prospectes chaque semaine sur LinkedIn et tu recopies les profils à la main dans ton CRM",
+      "avoid_if": "Tu n'as pas de CRM, ou ton CRM n'est pas l'un des cinq gérés",
+      "strengths": [
+        "Cherche la fiche existante avant de créer : moins de doublons dans le CRM",
+        "La pastille de présence signale un contact déjà saisi ou une fiche devenue obsolète",
+        "N'automatise rien : l'outil agit seulement sur ton clic, profil par profil"
+      ],
+      "weaknesses": [
+        "Chrome uniquement : ni Firefox, ni Safari, ni application web",
+        "Le plan gratuit sert à tester, pas à travailler : ses quotas mensuels s'épuisent en quelques jours de prospection",
+        "Aucune extension n'étant approuvée par LinkedIn, le risque pour ton compte reste à ta charge"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.8/5",
+      "label": "Very good",
+      "keep_if": "You prospect on LinkedIn every week and copy profiles into your CRM by hand",
+      "avoid_if": "You have no CRM, or yours is not one of the five supported",
+      "strengths": [
+        "Looks for the existing record before creating one: fewer duplicates in the CRM",
+        "The presence badge flags a contact already saved or a record gone stale",
+        "Automates nothing: it only acts on your click, one profile at a time"
+      ],
+      "weaknesses": [
+        "Chrome only: no Firefox, no Safari, no web app",
+        "The free plan is for testing, not for working: its monthly quotas run out in a few days of prospecting",
+        "Since no extension is approved by LinkedIn, the risk to your account stays yours"
+      ]
+    }
+  },
+  {
+    "name": "Commenty",
+    "slug": "commenty",
+    "url_fr": "https://tooltrim.com/fr/tool/commenty",
+    "url_en": "https://tooltrim.com/en/tool/commenty",
+    "website": "https://commenty.ai/",
+    "category": "creation",
+    "pricing": {
+      "free": "Essai gratuit de 14 jours sans carte, jusqu'à 20 commentaires par jour. Pas de plan gratuit garanti ensuite (CGU et FAQ divergent).",
+      "paid": "Starter : 15 $/mois ou 100 $/an ; Professional : 29 $/mois ou 200 $/an. Taxes incluses."
+    },
+    "description_fr": "Extension Chrome qui t'aide à écrire tes commentaires LinkedIn dans ta propre voix : tu commences, elle continue, tu relis et tu publies toi-même.",
+    "description_en": "Chrome extension that helps you write LinkedIn comments in your own voice: you start, it continues, you review and post it yourself.",
+    "price_verified_on": "2026-11-25",
+    "verdict_fr": {
+      "score": "3.4/5",
+      "label": "Bon",
+      "keep_if": "Tu commentes sur LinkedIn plusieurs fois par semaine et tu bloques sur la formulation, pas sur l'idée",
+      "avoid_if": "Tu veux automatiser ta présence LinkedIn : Commenty ne publie rien sans ton clic",
+      "strengths": [
+        "Part de tes propres mots au lieu d'écrire à ta place : le commentaire reste le tien",
+        "Ne publie jamais seul et ne demande ni mot de passe ni cookie LinkedIn",
+        "Le bilan du dimanche transforme les commentaires en quelques relations à entretenir"
+      ],
+      "weaknesses": [
+        "Chrome uniquement : les autres navigateurs Chromium ne sont ni pris en charge ni testés",
+        "Ce qui reste gratuit après l'essai n'est pas clair : les CGU et la FAQ se contredisent",
+        "Limite quotidienne de commentaires assistés, même sur la formule la plus chère"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.4/5",
+      "label": "Good",
+      "keep_if": "You comment on LinkedIn several times a week and get stuck on the wording, not the idea",
+      "avoid_if": "You want to automate your LinkedIn presence: Commenty posts nothing without your click",
+      "strengths": [
+        "Starts from your own words instead of writing for you: the comment stays yours",
+        "Never posts on its own and asks for no LinkedIn password or cookie",
+        "The Sunday brief turns comments into a few relationships worth keeping up"
+      ],
+      "weaknesses": [
+        "Chrome only: other Chromium browsers are neither supported nor tested",
+        "What stays free after the trial is unclear: the terms and the FAQ contradict each other",
+        "A daily cap on assisted comments, even on the most expensive plan"
+      ]
+    }
+  },
+  {
+    "name": "BillXpert",
+    "slug": "billxpert",
+    "url_fr": "https://tooltrim.com/fr/tool/billxpert",
+    "url_en": "https://tooltrim.com/en/tool/billxpert",
+    "website": "https://billxpert.fr/",
+    "category": "finance",
+    "pricing": {
+      "free": "Cœur comptable gratuit, sans compte obligatoire. Aucune offre payante pendant la bêta.",
+      "paid": "Aucune offre payante à ce jour. Des plugins payants sont annoncés, sans prix publié."
+    },
+    "description_fr": "Logiciel de comptabilité local et gratuit pour artisans, indépendants et TPE : devis, factures, règlements, écritures et TVA dans une application Windows, encore en bêta.",
+    "description_en": "Free, local accounting software for tradespeople, freelancers and very small businesses: quotes, invoices, payments, entries and VAT in a Windows app, still in beta.",
+    "price_verified_on": "2026-11-25",
+    "verdict_fr": {
+      "score": "3.4/5",
+      "label": "Bon",
+      "keep_if": "Tu tiens toi-même ta comptabilité, sur Windows, et tu refuses un abonnement mensuel",
+      "avoid_if": "Tu dois recevoir tes factures électroniques dès maintenant : le plugin n'est pas encore sorti",
+      "strengths": [
+        "Gestion courante et comptabilité dans la même application, sans abonnement",
+        "Les données restent sur ta machine : pas de service en ligne obligatoire",
+        "Chaque facture reste reliée à son règlement et à son écriture, avec des contrôles avant validation"
+      ],
+      "weaknesses": [
+        "Version bêta : l'éditeur demande des sauvegardes séparées et une vérification des résultats avant usage officiel",
+        "Windows uniquement, sans version Mac, web ou mobile",
+        "La réception des factures électroniques, obligatoire depuis septembre 2026, n'est pas encore disponible"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.4/5",
+      "label": "Good",
+      "keep_if": "You keep your own books, on Windows, and refuse a monthly subscription",
+      "avoid_if": "You need to receive e-invoices right now: the plugin is not out yet",
+      "strengths": [
+        "Daily management and accounting in the same app, with no subscription",
+        "Your data stays on your machine: no mandatory online service",
+        "Each invoice stays linked to its payment and its entry, with checks before validation"
+      ],
+      "weaknesses": [
+        "Beta version: the publisher asks for separate backups and checked results before official use",
+        "Windows only, with no Mac, web or mobile version",
+        "Receiving e-invoices, required in France since September 2026, is not available yet"
+      ]
+    }
+  },
+  {
+    "name": "BracketView",
+    "slug": "bracketview",
+    "url_fr": "https://tooltrim.com/fr/tool/bracketview",
+    "url_en": "https://tooltrim.com/en/tool/bracketview",
+    "website": "https://bracketview.in/",
+    "category": "nocode-web",
+    "pricing": {
+      "free": "Plan gratuit durable : tous les outils de base, imports web jusqu'à 5 Mo, 20 actions IA par mois, 5 liens partagés par mois.",
+      "paid": "Pro : 3 $/mois ou 27 $/an."
+    },
+    "description_fr": "Espace de travail JSON dans le navigateur ou sur Windows et Linux : formater, valider, interroger (JSONPath, jq) et comparer des données d'API, en texte, arbre, graphe, nœuds ou tableau.",
+    "description_en": "JSON workspace in the browser or on Windows and Linux: format, validate, query (JSONPath, jq) and diff API data, as text, tree, graph, nodes or a table.",
+    "price_verified_on": "2026-11-25",
+    "verdict_fr": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "Tu ouvres du JSON chaque semaine et tu jongles entre plusieurs sites de formatage",
+      "avoid_if": "Tu travailles déjà dans un client d'API comme Postman ou Insomnia, qui couvre ton besoin",
+      "strengths": [
+        "Les outils de base tournent dans le navigateur : ton JSON ne quitte pas ta machine pour être formaté ou interrogé",
+        "Cinq vues et jq complet au même endroit, gratuitement, sans compte",
+        "Une application hors ligne pour Windows et Linux ouvre de gros fichiers locaux"
+      ],
+      "weaknesses": [
+        "Les liens de partage et les adresses de webhook sont publics pour qui les connaît : rien de sensible dedans",
+        "Projet porté par un fondateur seul, sans société nommée",
+        "Application de bureau non signée et pas de version Mac"
+      ]
+    },
+    "verdict_en": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "You open JSON every week and juggle several formatting sites",
+      "avoid_if": "You already work in an API client like Postman or Insomnia that covers your needs",
+      "strengths": [
+        "Core tools run in the browser: your JSON stays on your machine to be formatted or queried",
+        "Five views and full jq in one place, for free, with no account",
+        "An offline Windows and Linux app opens large local files"
+      ],
+      "weaknesses": [
+        "Share links and webhook URLs are public to anyone who has them: nothing sensitive in them",
+        "A solo-founder project, with no company named",
+        "Unsigned desktop app and no Mac version"
+      ]
+    }
+  },
+  {
+    "name": "Makelead",
+    "slug": "makelead",
+    "url_fr": "https://tooltrim.com/fr/tool/makelead",
+    "url_en": "https://tooltrim.com/en/tool/makelead",
+    "website": "https://makelead.io/",
+    "category": "automation",
+    "pricing": {
+      "free": "Pas de plan gratuit ni d'essai annoncé ; carte demandée pour commencer.",
+      "paid": "Starter : 49 €/mois ; Growth : 99 €/mois ; Business : 169 €/mois. Sans TVA (franchise). −15 % en trimestriel, −30 % en annuel. Offre équipe par commercial."
+    },
+    "description_fr": "Outil de prospection automatisée sur LinkedIn et X, avec agents IA, relances, setter IA et rédaction de posts dans ta voix, pour indépendants et petites équipes commerciales.",
+    "description_en": "Automated prospecting on LinkedIn and X, with AI agents, follow-ups, an AI setter and posts written in your voice, for freelancers and small sales teams.",
+    "price_verified_on": "2026-11-25",
+    "verdict_fr": {
+      "score": "3.8/5",
+      "label": "Très bon",
+      "keep_if": "Tu vends en B2B, LinkedIn est ton canal principal, et tu acceptes le risque lié à l'automatisation",
+      "avoid_if": "Ton compte LinkedIn est trop précieux pour courir un risque de restriction",
+      "strengths": [
+        "Prospection, relances, réponses et posts dans un seul outil, pensé pour un indépendant",
+        "Plafonds d'envoi chiffrés et publiés, avec montée progressive et arrêt automatique au moindre signal",
+        "Données hébergées dans l'Union européenne, et une page pour que les prospects demandent à ne plus être contactés"
+      ],
+      "weaknesses": [
+        "Automatiser des actions sur LinkedIn va contre ses conditions : le risque de restriction du compte reste réel",
+        "Pas de plan gratuit ni d'essai annoncé, carte demandée dès le départ",
+        "Un setter IA qui répond à ta place peut donner aux prospects une réponse qui ne te ressemble pas"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.8/5",
+      "label": "Very good",
+      "keep_if": "You sell B2B, LinkedIn is your main channel, and you accept the risk that comes with automation",
+      "avoid_if": "Your LinkedIn account is too valuable to risk a restriction",
+      "strengths": [
+        "Prospecting, follow-ups, replies and posts in one tool, built for a solo seller",
+        "Sending caps stated in figures, with a gradual ramp-up and an automatic stop at the first warning",
+        "Data hosted in the EU, and a page where prospects can ask not to be contacted again"
+      ],
+      "weaknesses": [
+        "Automating actions on LinkedIn goes against its terms: the risk of account restriction is real",
+        "No free plan or trial announced, and a card is required from the start",
+        "An AI setter replying for you can give prospects an answer that does not sound like you"
       ]
     }
   }

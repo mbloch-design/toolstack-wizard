@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — security
 # Generated from src/data/tools_index.json
-# Family: security (35 of 1251 canonical tools)
+# Family: security (38 of 1265 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -1521,6 +1521,134 @@
       "weaknesses": [
         "No permanent free plan and no monthly billing in the published grid",
         "Dark web alerts and file storage sold as add-ons"
+      ]
+    }
+  },
+  {
+    "name": "AWS Secrets Manager",
+    "slug": "aws-secrets-manager",
+    "url_fr": "https://tooltrim.com/fr/tool/aws-secrets-manager",
+    "url_en": "https://tooltrim.com/en/tool/aws-secrets-manager",
+    "website": "https://aws.amazon.com/secrets-manager/",
+    "category": "security",
+    "pricing": {
+      "free": "Pas de plan gratuit dédié ; crédits AWS Free Tier pour les nouveaux comptes",
+      "paid": "0,40 $ par secret et par mois + 0,05 $ par 10 000 appels"
+    },
+    "description_fr": "Service AWS pour stocker et faire tourner les secrets, facturé au secret et à l’appel.",
+    "description_en": "AWS service to store and rotate secrets, billed per secret and per call.",
+    "price_verified_on": "2026-11-25",
+    "verdict_fr": {
+      "keep_if": "Ton infrastructure tourne déjà sur AWS et tu ne veux plus opérer Vault",
+      "avoid_if": "Ton équipe est multi-cloud, ou tu veux une interface simple pour toute l’équipe",
+      "strengths": [
+        "Rien à opérer : service géré par AWS",
+        "Facturation à l’usage, sans engagement",
+        "Rotation automatique des secrets"
+      ],
+      "weaknesses": [
+        "Pensé pour les équipes déjà sur AWS",
+        "La facture grimpe avec le nombre de secrets"
+      ]
+    },
+    "verdict_en": {
+      "keep_if": "Your infrastructure already runs on AWS and you no longer want to operate Vault",
+      "avoid_if": "Your team is multi-cloud, or you want a simple interface for the whole team",
+      "strengths": [
+        "Nothing to operate: managed by AWS",
+        "Usage-based billing, no commitment",
+        "Automatic secret rotation"
+      ],
+      "weaknesses": [
+        "Built for teams already on AWS",
+        "The bill grows with the number of secrets"
+      ]
+    }
+  },
+  {
+    "name": "Akeyless",
+    "slug": "akeyless",
+    "url_fr": "https://tooltrim.com/fr/tool/akeyless",
+    "url_en": "https://tooltrim.com/en/tool/akeyless",
+    "website": "https://www.akeyless.io/",
+    "category": "security",
+    "pricing": {
+      "free": "Free : 5 clients, 5 secrets dynamiques, 5 à rotation, audit 3 jours",
+      "paid": "Enterprise sur devis"
+    },
+    "description_fr": "Gestion de secrets en SaaS : secrets dynamiques, rotation, PKI, plan gratuit limité.",
+    "description_en": "SaaS secrets management: dynamic secrets, rotation, PKI, limited free plan.",
+    "verdict_fr": {
+      "keep_if": "Tu as besoin de secrets dynamiques comme avec Vault, sans opérer de cluster",
+      "avoid_if": "Tu veux un prix public avant de t’engager",
+      "strengths": [
+        "Pas de cluster à opérer, contrairement à Vault",
+        "Secrets dynamiques et rotation, aussi en plan gratuit",
+        "Option hybride avec passerelles sur site"
+      ],
+      "weaknesses": [
+        "Prix Enterprise non public",
+        "Plan gratuit très limité (5 clients, audit 3 jours)"
+      ]
+    },
+    "verdict_en": {
+      "keep_if": "You need dynamic secrets like Vault, without operating a cluster",
+      "avoid_if": "You want a public price before committing",
+      "strengths": [
+        "No cluster to operate, unlike Vault",
+        "Dynamic secrets and rotation, even on the free plan",
+        "Hybrid option with on-prem gateways"
+      ],
+      "weaknesses": [
+        "Enterprise price not public",
+        "Very limited free plan (5 clients, 3-day audit)"
+      ]
+    }
+  },
+  {
+    "name": "Keybrum",
+    "slug": "keybrum",
+    "url_fr": "https://tooltrim.com/fr/tool/keybrum",
+    "url_en": "https://tooltrim.com/en/tool/keybrum",
+    "website": "https://keybrum.com/",
+    "category": "security",
+    "pricing": {
+      "free": "Pas de plan gratuit ni d'essai. Aperçu gratuit sans compte, limité à ce que le navigateur télécharge déjà.",
+      "paid": "Report : 99 € HT une fois ; Maker : 59 € HT/mois (590 €/an) ; Team : 199 € HT/mois (1 990 €/an)."
+    },
+    "description_fr": "Pentest automatisé pour les apps construites avec Lovable, Bolt, Cursor ou Claude Code : Keybrum attaque l'app en ligne, prouve chaque faille et donne le prompt pour la corriger.",
+    "description_en": "Automated pentesting for apps built with Lovable, Bolt, Cursor or Claude Code: Keybrum attacks the live app, proves each flaw and hands you the prompt to fix it.",
+    "price_verified_on": "2026-11-25",
+    "verdict_fr": {
+      "score": "3.6/5",
+      "label": "Très bon",
+      "keep_if": "Tu mets en production une app générée par IA, avec des données d'utilisateurs, et personne ne l'a attaquée",
+      "avoid_if": "Ton app n'a ni compte utilisateur ni base de données : l'aperçu gratuit suffit pour voir ce qu'elle expose",
+      "strengths": [
+        "Ne remonte que des failles prouvées, avec la requête qui les démontre : pas de liste de suspicions à trier",
+        "La correction part directement dans ton agent de code, et le serveur MCP lui laisse relancer le contre-test",
+        "Les garde-fous sont écrits : preuve de propriété, aucune écriture réelle, aucune suppression testée, données masquées"
+      ],
+      "weaknesses": [
+        "Pas de plan gratuit ni d'essai : l'aperçu gratuit ne lance aucune attaque",
+        "Les pages consultées ne nomment ni la société éditrice, ni son pays, ni l'hébergeur des données de l'app",
+        "Ne couvre pas la suppression, la force brute, les connexions par passkey ou SMS, ni un pentest manuel"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.6/5",
+      "label": "Very good",
+      "keep_if": "You are shipping an AI-built app with user data, and nobody has attacked it",
+      "avoid_if": "Your app has no user accounts and no database: the free preview is enough to see what it exposes",
+      "strengths": [
+        "Only proven flaws are reported, with the request that proves them: no list of suspicions to sort",
+        "The fix goes straight to your coding agent, and the MCP server lets it call the retest itself",
+        "The safeguards are written down: proof of ownership, no real writes, no delete tests, redacted data"
+      ],
+      "weaknesses": [
+        "No free plan and no trial: the free preview runs no attack",
+        "The pages reviewed name neither the company, nor its country, nor the host of app data",
+        "Leaves out delete tests, brute force, passkey or SMS logins, and manual pentesting"
       ]
     }
   }

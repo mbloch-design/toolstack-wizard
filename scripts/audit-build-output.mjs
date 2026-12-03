@@ -50,13 +50,24 @@ const budgets = {
   // 15,260 files and 852.7 MiB total, HTML unchanged at 735.0 MiB: the shards
   // add 24 files and 2.5 MiB, nothing per-page. Without this the audit failed
   // on file count and total bytes, which would have stopped the Vercel build.
+  // 2026-11-25: eight sourced fiches for the high-demand /alternatives pages
+  // (GameMaker, Defold, Cocos Creator, Appwrite, PocketBase, Convex, AWS
+  // Secrets Manager, Akeyless) on top of main: measured 15,552 files.
+  // Byte limits unchanged.
+  // 2026-11-26: the tool pages show their alternatives in the catalogue's MediaCard (no carousel). Its
+  // combinations (screenshot or logo, free price or not, rows of 2 to 4) add about 60 shared critical-CSS
+  // files; each page still loads one critical file of the usual size. Measured 15,619 files.
+  // 2026-11-26: six submitted fiches (Keybrum, Ln2CRM, Commenty, BillXpert,
+  // BracketView, Makelead), about 9 files each, on top of main. Both together: measured 15,689 files.
   // 2026-11-26: skills restructure pilot (R4): the entry page, /skills/all, a need, two kits and a vendor guide,
   // FR/EN, plus three document skill sheets. Measured 15,5xx files; byte ceilings unchanged.
   // 2026-11-27: skill and MCP sheet rework (R4): the Fold component and the new sheet chunks add one file (15,541). Ceiling +5; byte ceilings unchanged.
   // 2026-12-03: five MCP sheets (Qonto, Pennylane, Brevo, Pipedrive, Google Workspace) and the skill-creator skill, FR/EN, plus its SKILL.md and ZIP: measured 15,554 files. Ceiling +10; byte ceilings unchanged.
   // 2026-12-03: 45 SKILL.md files published for the newly analysed skills (Stripe, Make, Webflow, Figma, Miro, Shopify,
   // Google Analytics) and the /agents/start guide, FR/EN: measured 15,611 files (+47, all accounted for). Ceiling +10; byte ceilings unchanged.
-  files: 15_621,
+  // 2026-12-03: R4 merged with main (MediaCard alternatives, six submitted fiches): measured 15,832 files. The shared
+  // critical-CSS assets rise from 1,142 to 1,228 as both sides' styles combine; CSS bytes stay under their ceiling. Ceiling +10.
+  files: 15_842,
   // Four-listing release: measured total 850.2 MiB after Pixlr addition.
   // 2026-10-02 (US-NAV-01): search and menu buttons in the shared topbar add
   // about 2 KB of markup and critical CSS to each of the ~13,100 pages, plus
@@ -91,7 +102,10 @@ const budgets = {
   // Keep 80 KiB of headroom for the generated critical-CSS variants.
   // 2026-10-02 (US-NAV-01): shell search and menu buttons on every page,
   // measured 34.5 MiB.
-  cssBytes: 36 * MiB,
+  // 2026-11-26: the same ~60 critical-CSS variants of the MediaCard on tool pages, measured 38.3 MiB.
+  // 2026-11-26: plus six submitted fiches and their critical CSS, measured 38.7 MiB
+  // locally and 39.0 MiB in CI with the account flags on: the ceiling follows CI.
+  cssBytes: 39.3 * MiB,
   duplicateBytes: 3 * MiB,
 };
 
