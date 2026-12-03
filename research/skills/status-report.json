@@ -69,17 +69,17 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Le point du vendredi, toujours le même, que tu repousses : il te donne la trame et tu n'as plus qu'à vérifier les faits. Pensé pour une équipe, il demande un peu d'élagage pour un free seul.",
-      "en": "The Friday update, always the same, that you keep putting off: it gives you the frame and you only check the facts. Designed for a team, it needs some pruning for a solo freelancer.",
+      "fr": "Le point du vendredi que tu repousses : il te donne la trame, tu vérifies les faits. Pensé pour une équipe, il demande un peu d'élagage pour un free seul.",
+      "en": "The Friday update you keep putting off: it gives you the frame, you check the facts. Designed for a team, it needs some pruning for a solo freelancer.",
       "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report"
     },
     "what": {
-      "fr": "Tu donnes tes notes de la semaine : l'assistant rend un point d'avancement structuré, avec un état général, les risques et les décisions attendues.",
-      "en": "You give your notes from the week: the assistant returns a structured status report, with an overall status, risks and expected decisions."
+      "fr": "Tu donnes tes notes de la semaine. L'assistant rend un point d'avancement structuré, avec un état général, les risques et les décisions attendues.",
+      "en": "You give your notes from the week. The assistant returns a structured status report, with an overall status, risks and expected decisions."
     },
     "intro": {
-      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci fixe la forme d'un point d'avancement : toujours les mêmes parties, dans le même ordre, pour que ton client s'y retrouve.",
-      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one sets the shape of a status report: always the same parts, in the same order, so your client finds their way."
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci fixe la forme d'un point d'avancement. Toujours les mêmes parties, dans le même ordre, pour que ton client s'y retrouve.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one sets the shape of a status report. Always the same parts, in the same order, so your client finds their way."
     },
     "tagline": {
       "fr": "Un point d'avancement toujours bien rangé, en quelques minutes.",
@@ -108,8 +108,8 @@
       }
     ],
     "verify": {
-      "fr": "Colle trois lignes de notes et demande un point hebdomadaire : tu dois obtenir un résumé, un état et une liste de risques.",
-      "en": "Paste three lines of notes and ask for a weekly update: you should get a summary, a status and a list of risks."
+      "fr": "Colle trois lignes de notes et demande un point hebdomadaire. Tu dois obtenir un résumé, un état et une liste de risques.",
+      "en": "Paste three lines of notes and ask for a weekly update. You should get a summary, a status and a list of risks."
     },
     "for": {
       "fr": "Tu suis des missions longues et tes clients attendent un point régulier.",

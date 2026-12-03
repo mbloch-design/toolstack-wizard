@@ -11,7 +11,7 @@
     "en": "Build a scenario: structure, modules, connections."
   },
   "use_case": {
-    "fr": "Crée et modifie des scénarios Make : choix des applications et modules, connexions, contrôle du flux, gestion des erreurs, sous-scénarios et agents IA.",
+    "fr": "Crée et modifie des scénarios Make. Couvre applications et modules, connexions, contrôle du flux, erreurs, sous-scénarios et agents IA.",
     "en": "Creates and edits Make scenarios: choosing apps and modules, connections, flow control, error handling, subscenarios and AI agents."
   },
   "example": {

@@ -11,7 +11,7 @@
     "en": "Guide usage-based billing with Metronome."
   },
   "use_case": {
-    "fr": "Guide l'intégration de la facturation à l'usage avec Metronome : envoi d'événements, contrats, tarifs, factures, crédits et synchronisation avec Stripe Billing.",
+    "fr": "Guide l'intégration de la facturation à l'usage avec Metronome. Il couvre envoi d'événements, contrats, tarifs, factures, crédits et synchronisation avec Stripe Billing.",
     "en": "Guides usage-based billing with Metronome: event ingestion, contracts, rate cards, invoices, credits and syncing with Stripe Billing."
   },
   "example": {

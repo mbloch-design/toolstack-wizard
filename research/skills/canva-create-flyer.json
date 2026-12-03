@@ -15,7 +15,7 @@
     "en": "Create a flyer in Canva from a brief."
   },
   "use_case": {
-    "fr": "Recueille les faits du flyer, choisit le format papier, crée un design modifiable dans Canva et vérifie dates, prix et contacts.",
+    "fr": "Recueille les faits du flyer et choisit le format papier. Crée un design modifiable dans Canva, puis vérifie dates, prix et contacts.",
     "en": "Gathers the flyer's facts, picks the paper size, creates an editable Canva design and checks dates, prices and contacts."
   },
   "example": {
@@ -69,16 +69,16 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Pour l'affiche du marché de Noël ou le flyer d'un commerçant, il te mène du brief à un design modifiable sans page blanche. Relis tout de même chaque date et chaque numéro, c'est là que se cachent les erreurs.",
-      "en": "For a Christmas market poster or a shopkeeper's flyer, it takes you from brief to an editable design with no blank page. Still reread every date and number, that is where mistakes hide.",
+      "fr": "Pour l'affiche du marché de Noël ou le flyer d'un commerçant, il te mène du brief à un design modifiable. Relis tout de même chaque date et chaque numéro, c'est là que se cachent les erreurs.",
+      "en": "For a Christmas market poster or a shopkeeper's flyer, it takes you from brief to an editable design. Still reread every date and number, that is where mistakes hide.",
       "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer"
     },
     "what": {
-      "fr": "Tu décris l'événement ou l'offre : l'assistant réunit les faits, crée le flyer dans Canva et le contrôle contre ton brief.",
-      "en": "You describe the event or offer: the assistant gathers the facts, creates the flyer in Canva and checks it against your brief."
+      "fr": "Tu décris l'événement ou l'offre. L'assistant réunit les faits, crée le flyer dans Canva et le contrôle contre ton brief.",
+      "en": "You describe the event or offer. The assistant gathers the facts, creates the flyer in Canva and checks it against your brief."
     },
     "intro": {
-      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à fabriquer un flyer dans Canva sans se tromper sur ce qui compte : date, prix et contact.",
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à fabriquer un flyer dans Canva. Il veille à ne pas se tromper sur ce qui compte : date, prix et contact.",
       "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to build a flyer in Canva without getting wrong what matters: date, price and contact."
     },
     "tagline": {
@@ -327,16 +327,16 @@
   },
   "summary_points": [
     {
-      "fr": "Il recueille les faits du flyer (événement, date, lieu, prix, contact) et te demande ce qui manque au lieu de l'inventer.",
+      "fr": "Il recueille les faits du flyer : événement, date, lieu, prix, contact. Il te demande ce qui manque, sans l'inventer.",
       "en": "It gathers the flyer's facts (event, date, place, price, contact) and asks for what is missing instead of inventing it."
     },
     {
-      "fr": "Il crée un design Canva modifiable à partir de ton brief, avec ta charte, un modèle ou un design de référence si tu le demandes.",
-      "en": "It creates an editable Canva design from your brief, with your brand kit, a template or a reference design if you ask."
+      "fr": "Il crée un design Canva modifiable à partir de ton brief. Il peut s'appuyer sur ta charte, un modèle ou un design de référence si tu le demandes.",
+      "en": "It creates an editable Canva design from your brief. It can use your brand kit, a template or a reference design if you ask."
     },
     {
-      "fr": "Il vérifie chaque date, prix et contact avec tes faits, puis te donne le lien d'édition (PDF ou PNG sur demande).",
-      "en": "It checks every date, price and contact against your facts, then gives you the edit link (PDF or PNG on request)."
+      "fr": "Il vérifie chaque date, prix et contact avec tes faits. Puis il te donne le lien d'édition (PDF ou PNG sur demande).",
+      "en": "It checks every date, price and contact against your facts. Then it gives you the edit link (PDF or PNG on request)."
     }
   ],
   "cost_note": {

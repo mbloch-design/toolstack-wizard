@@ -15,7 +15,7 @@
     "en": "Build and review Stripe Apps and Dashboard extensions."
   },
   "use_case": {
-    "fr": "Aide à créer, modifier ou relire des Stripe Apps et extensions pour le Dashboard Stripe : interface personnalisée, SDK, actions de workflow.",
+    "fr": "Aide à créer, modifier ou relire des Stripe Apps et extensions pour le Dashboard Stripe. Elle couvre l'interface personnalisée, le SDK et les actions de workflow.",
     "en": "Helps build, change or review Stripe Apps and Dashboard extensions: custom UI, SDKs and custom workflow actions."
   },
   "example": {

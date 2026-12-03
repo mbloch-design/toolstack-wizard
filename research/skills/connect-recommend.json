@@ -15,7 +15,7 @@
     "en": "Recommend the Stripe Connect setup for a marketplace or platform."
   },
   "use_case": {
-    "fr": "Recommande la configuration Stripe Connect d'une place de marché ou d'une plateforme : versements aux vendeurs, paiements partagés, vérification des vendeurs.",
+    "fr": "Recommande la configuration Stripe Connect d'une place de marché ou d'une plateforme. Couvre les versements aux vendeurs, les paiements partagés et la vérification des vendeurs.",
     "en": "Recommends the Stripe Connect setup for a marketplace or platform: payouts to sellers, split payments, verification of sellers."
   },
   "example": {

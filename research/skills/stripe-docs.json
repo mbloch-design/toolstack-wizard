@@ -15,7 +15,7 @@
     "en": "Read and search Stripe documentation."
   },
   "use_case": {
-    "fr": "Lit, cherche et consulte la documentation et la référence API de Stripe, y compris les pages réservées, à la place de curl ou de WebFetch.",
+    "fr": "Lit, cherche et consulte la documentation et la référence API de Stripe, pages réservées comprises. Remplace curl ou WebFetch.",
     "en": "Reads, searches and looks up Stripe documentation and API reference, including gated pages, instead of curl or WebFetch."
   },
   "example": {

@@ -15,7 +15,7 @@
     "en": "Import a local project into Figma as a Make file, code layer or design layers."
   },
   "use_case": {
-    "fr": "Importe un projet local dans Figma, sous forme de calque de code, de fichier Figma Make ou de calques de design modifiables.",
+    "fr": "Importe un projet local dans Figma. Le résultat prend la forme d'un calque de code, d'un fichier Figma Make ou de calques de design modifiables.",
     "en": "Imports a local project into Figma as a code layer, a Figma Make file or editable design layers."
   },
   "example": {

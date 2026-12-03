@@ -59,12 +59,12 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si tu codes toi-même ton encaissement, c'est le relecteur que tu n'as pas : il pose les bonnes questions avant le premier paiement de test. Sans code de ton côté, ce n'est pas pour toi.",
-      "en": "If you code your own checkout, this is the reviewer you do not have: it asks the right questions before the first test payment. If you do not write code, it is not for you.",
+      "fr": "Si tu codes ton encaissement, c'est le relecteur qui te manque : il pose les bonnes questions avant un test. Sans code de ton côté, ce n'est pas pour toi.",
+      "en": "If you code your checkout, this is the reviewer you lack: it asks the right questions before a test payment. If you do not write code, it is not for you.",
       "source": "https://docs.stripe.com/skills.md"
     },
     "what": {
-      "fr": "Ton assistant de code construit tes paiements Stripe. Il suit les règles de Stripe : le bon mode de paiement, les abonnements, les taxes, les clés secrètes à l'abri.",
+      "fr": "Ton assistant de code construit tes paiements Stripe. Il suit les règles de Stripe : bon mode de paiement, abonnements, taxes, clés secrètes à l'abri.",
       "en": "Your coding assistant builds your Stripe payments. It follows Stripe's rules: the right payment method, subscriptions, tax, secret keys kept safe."
     },
     "verify": {
@@ -76,7 +76,7 @@
       "en": "You are torn between several ways to take your first Stripe payment and want the right choice from the start."
     },
     "not_for": {
-      "fr": "Tu cherches les données de ton compte en production : ce skill ne les lit pas, il faut le serveur MCP Stripe.",
+      "fr": "Tu cherches les données de ton compte en production. Ce skill ne les lit pas : il faut le serveur MCP Stripe.",
       "en": "You want live account data: this skill does not read it, the Stripe MCP server does."
     },
     "origin": {
@@ -165,7 +165,7 @@
           "fr": "Décris ton modèle d'abord",
           "en": "Describe your model first"
         },
-        "fr": "Dis à l'assistant si tu vends un paiement unique, un abonnement ou une place de marché : le choix d'architecture en dépend.",
+        "fr": "Dis à l'assistant si tu vends un paiement unique, un abonnement ou une place de marché. Le choix d'architecture en dépend.",
         "en": "Tell the assistant whether you sell a one-off payment, a subscription or a marketplace: the architecture choice depends on it.",
         "source": "https://docs.stripe.com/.well-known/skills/index.json",
         "icon": "brief"
@@ -180,7 +180,7 @@
         "fr": "Installé avec npx, il ne se met pas à jour seul et peut garder des conseils dépassés.",
         "en": "Installed with npx, it does not update on its own and may keep outdated advice.",
         "workaround": {
-          "fr": "Lance la mise à jour de temps en temps, ou passe par le plugin Stripe, qui se met à jour seul.",
+          "fr": "Lance la mise à jour de temps en temps. Ou passe par le plugin Stripe, qui se met à jour seul.",
           "en": "Update it from time to time, or use the Stripe plugin, which keeps itself up to date."
         },
         "source": "https://docs.stripe.com/skills.md",
@@ -198,8 +198,8 @@
       }
     ],
     "intro": {
-      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe : tu l'ajoutes avec une commande, et l'assistant l'applique quand tu lui demandes de brancher des paiements.",
-      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe: you add it with one command, and the assistant applies it when you ask it to wire up payments."
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe : tu l'ajoutes avec une commande. L'assistant l'applique quand tu lui demandes de brancher des paiements.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe: you add it with one command. The assistant applies it when you ask it to wire up payments."
     },
     "tagline": {
       "fr": "Les règles de Stripe pour coder un paiement sans se tromper.",

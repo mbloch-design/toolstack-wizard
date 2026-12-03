@@ -15,7 +15,7 @@
     "en": "Review code changes visually on a board."
   },
   "use_case": {
-    "fr": "Relecture visuelle de code sur un tableau Miro, à partir de pull requests, de modifications locales ou de comparaisons de branches.",
+    "fr": "Relecture visuelle de code sur un tableau Miro. Elle part de pull requests, de modifications locales ou de comparaisons de branches.",
     "en": "Visual code review on a Miro board, from pull requests, local changes or branch comparisons."
   },
   "example": {

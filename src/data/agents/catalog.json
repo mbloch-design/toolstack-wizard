@@ -13458,7 +13458,7 @@
         "en": "Create a flyer in Canva from a brief."
       },
       "use_case": {
-        "fr": "Recueille les faits du flyer, choisit le format papier, crée un design modifiable dans Canva et vérifie dates, prix et contacts.",
+        "fr": "Recueille les faits du flyer et choisit le format papier. Crée un design modifiable dans Canva, puis vérifie dates, prix et contacts.",
         "en": "Gathers the flyer's facts, picks the paper size, creates an editable Canva design and checks dates, prices and contacts."
       },
       "example": {
@@ -13512,16 +13512,16 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Pour l'affiche du marché de Noël ou le flyer d'un commerçant, il te mène du brief à un design modifiable sans page blanche. Relis tout de même chaque date et chaque numéro, c'est là que se cachent les erreurs.",
-          "en": "For a Christmas market poster or a shopkeeper's flyer, it takes you from brief to an editable design with no blank page. Still reread every date and number, that is where mistakes hide.",
+          "fr": "Pour l'affiche du marché de Noël ou le flyer d'un commerçant, il te mène du brief à un design modifiable. Relis tout de même chaque date et chaque numéro, c'est là que se cachent les erreurs.",
+          "en": "For a Christmas market poster or a shopkeeper's flyer, it takes you from brief to an editable design. Still reread every date and number, that is where mistakes hide.",
           "source": "https://github.com/canva-sdks/canva-skills/tree/main/plugins/canva/skills/canva-create-flyer"
         },
         "what": {
-          "fr": "Tu décris l'événement ou l'offre : l'assistant réunit les faits, crée le flyer dans Canva et le contrôle contre ton brief.",
-          "en": "You describe the event or offer: the assistant gathers the facts, creates the flyer in Canva and checks it against your brief."
+          "fr": "Tu décris l'événement ou l'offre. L'assistant réunit les faits, crée le flyer dans Canva et le contrôle contre ton brief.",
+          "en": "You describe the event or offer. The assistant gathers the facts, creates the flyer in Canva and checks it against your brief."
         },
         "intro": {
-          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à fabriquer un flyer dans Canva sans se tromper sur ce qui compte : date, prix et contact.",
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à fabriquer un flyer dans Canva. Il veille à ne pas se tromper sur ce qui compte : date, prix et contact.",
           "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to build a flyer in Canva without getting wrong what matters: date, price and contact."
         },
         "tagline": {
@@ -13770,16 +13770,16 @@
       },
       "summary_points": [
         {
-          "fr": "Il recueille les faits du flyer (événement, date, lieu, prix, contact) et te demande ce qui manque au lieu de l'inventer.",
+          "fr": "Il recueille les faits du flyer : événement, date, lieu, prix, contact. Il te demande ce qui manque, sans l'inventer.",
           "en": "It gathers the flyer's facts (event, date, place, price, contact) and asks for what is missing instead of inventing it."
         },
         {
-          "fr": "Il crée un design Canva modifiable à partir de ton brief, avec ta charte, un modèle ou un design de référence si tu le demandes.",
-          "en": "It creates an editable Canva design from your brief, with your brand kit, a template or a reference design if you ask."
+          "fr": "Il crée un design Canva modifiable à partir de ton brief. Il peut s'appuyer sur ta charte, un modèle ou un design de référence si tu le demandes.",
+          "en": "It creates an editable Canva design from your brief. It can use your brand kit, a template or a reference design if you ask."
         },
         {
-          "fr": "Il vérifie chaque date, prix et contact avec tes faits, puis te donne le lien d'édition (PDF ou PNG sur demande).",
-          "en": "It checks every date, price and contact against your facts, then gives you the edit link (PDF or PNG on request)."
+          "fr": "Il vérifie chaque date, prix et contact avec tes faits. Puis il te donne le lien d'édition (PDF ou PNG sur demande).",
+          "en": "It checks every date, price and contact against your facts. Then it gives you the edit link (PDF or PNG on request)."
         }
       ],
       "cost_note": {
@@ -14142,7 +14142,7 @@
         "en": "Recommend the Stripe Connect setup for a marketplace or platform."
       },
       "use_case": {
-        "fr": "Recommande la configuration Stripe Connect d'une place de marché ou d'une plateforme : versements aux vendeurs, paiements partagés, vérification des vendeurs.",
+        "fr": "Recommande la configuration Stripe Connect d'une place de marché ou d'une plateforme. Couvre les versements aux vendeurs, les paiements partagés et la vérification des vendeurs.",
         "en": "Recommends the Stripe Connect setup for a marketplace or platform: payouts to sellers, split payments, verification of sellers."
       },
       "example": {
@@ -14208,7 +14208,7 @@
         "en": "List the verification information connected accounts must provide."
       },
       "use_case": {
-        "fr": "Liste les informations de vérification que les comptes connectés doivent fournir, selon le pays, le type d'entreprise et la capacité demandée.",
+        "fr": "Liste les informations de vérification que les comptes connectés doivent fournir. Elles dépendent du pays, du type d'entreprise et de la capacité demandée.",
         "en": "Lists the verification information connected accounts must provide, by country, business type and capability."
       },
       "example": {
@@ -14328,12 +14328,12 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "C'est le second regard que tu n'as pas quand tu travailles seul : il repère ce qui accroche l'œil avant le client. Il ne remplace pas ton sens esthétique, il le vérifie.",
-          "en": "It is the second pair of eyes you lack when you work alone: it spots what catches the eye before the client does. It does not replace your sense of style, it checks it.",
+          "fr": "C'est le second regard qui te manque quand tu travailles seul : il repère ce qui accroche avant le client. Il ne remplace pas ton sens esthétique, il le vérifie.",
+          "en": "It is the second pair of eyes you lack when working alone: it spots what jars before the client does. It does not replace your sense of style, it checks it.",
           "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/design-critique"
         },
         "what": {
-          "fr": "Tu joins une maquette ou une capture : l'assistant la passe au crible et te rend un avis en parties, avec des pistes concrètes.",
+          "fr": "Tu joins une maquette ou une capture. L'assistant la passe au crible et te rend un avis en parties, avec des pistes concrètes.",
           "en": "You attach a mock-up or screenshot: the assistant goes through it and returns feedback in parts, with concrete leads."
         },
         "intro": {
@@ -14367,7 +14367,7 @@
           }
         ],
         "verify": {
-          "fr": "Joins une capture d'écran et demande une critique : la réponse doit commencer par une première impression, puis suivre des parties.",
+          "fr": "Joins une capture d'écran et demande une critique. La réponse doit commencer par une première impression, puis suivre des parties.",
           "en": "Attach a screenshot and ask for a critique: the answer should start with a first impression, then follow parts."
         },
         "for": {
@@ -15097,7 +15097,7 @@
         "en": "Import a local project into Figma as a Make file, code layer or design layers."
       },
       "use_case": {
-        "fr": "Importe un projet local dans Figma, sous forme de calque de code, de fichier Figma Make ou de calques de design modifiables.",
+        "fr": "Importe un projet local dans Figma. Le résultat prend la forme d'un calque de code, d'un fichier Figma Make ou de calques de design modifiables.",
         "en": "Imports a local project into Figma as a code layer, a Figma Make file or editable design layers."
       },
       "example": {
@@ -15612,7 +15612,7 @@
         "en": "Build a design system library from an existing codebase."
       },
       "use_case": {
-        "fr": "Construit ou met à jour une bibliothèque de design system à partir du code, par étapes, avec une pause de relecture entre chacune.",
+        "fr": "Construit ou met à jour une bibliothèque de design system à partir du code. Il avance par étapes, avec une pause de relecture entre chacune.",
         "en": "Builds or updates a design system library from your codebase in phases, with review pauses between them."
       },
       "example": {
@@ -16512,8 +16512,8 @@
         "en": "Set up the Admin API: properties, streams, dimensions, key events."
       },
       "use_case": {
-        "fr": "Active l'API d'administration de Google Analytics et guide l'agent pour lister les comptes et gérer propriétés, flux de données, dimensions, métriques et événements clés. Accès en écriture.",
-        "en": "Enables the Google Analytics Admin API and guides the agent to list accounts and manage properties, data streams, dimensions, metrics and key events. It has write access."
+        "fr": "Active l'API d'administration de Google Analytics. Il guide l'agent pour lister les comptes et gérer propriétés, flux de données, dimensions, métriques et événements clés. Accès en écriture.",
+        "en": "Enables the Google Analytics Admin API. It guides the agent to list accounts and manage properties, data streams, dimensions, metrics and key events. It has write access."
       },
       "example": {
         "fr": "Liste mes propriétés Google Analytics et montre-moi leurs flux de données.",
@@ -16568,8 +16568,8 @@
         "en": "Set up the Data API and build report queries."
       },
       "use_case": {
-        "fr": "Active l'API Data de Google Analytics et aide l'agent à écrire des rapports, en vérifiant que les dimensions et métriques peuvent être interrogées ensemble. Lecture seule.",
-        "en": "Enables the Google Analytics Data API and helps the agent write reports, checking that dimensions and metrics can be queried together. Read-only."
+        "fr": "Active l'API Data de Google Analytics. Il aide l'agent à écrire des rapports, en vérifiant que les dimensions et métriques peuvent être interrogées ensemble. Lecture seule.",
+        "en": "Enables the Google Analytics Data API. It helps the agent write reports, checking that dimensions and metrics can be queried together. Read-only."
       },
       "example": {
         "fr": "Donne-moi les sessions et les utilisateurs actifs de mon site par ville le mois dernier.",
@@ -16620,8 +16620,8 @@
         "en": "Handle credential requests."
       },
       "use_case": {
-        "fr": "Permet à l'agent de demander des identifiants : tu les saisis dans Make, puis l'agent reprend avec une connexion gérée par Make.",
-        "en": "Lets the agent request credentials: you enter the secrets in Make, then the agent resumes with a connection managed by Make."
+        "fr": "Permet à l'agent de demander des identifiants. Tu les saisis dans Make, puis l'agent reprend avec une connexion gérée par Make.",
+        "en": "Lets the agent request credentials. You enter the secrets in Make, then the agent resumes with a connection managed by Make."
       },
       "example": {
         "fr": "Prépare la connexion à mon application pour que mon scénario puisse s'exécuter.",
@@ -16683,7 +16683,7 @@
         "en": "Work with Make endpoints."
       },
       "use_case": {
-        "fr": "Lance des actions sur tes applications via le SDK ou la CLI Endpoints de Make : découverte, connexions, appels typés, écritures soumises à validation. Bêta fermée.",
+        "fr": "Lance des actions sur tes applications via le SDK ou la CLI Endpoints de Make. Il couvre découverte, connexions, appels typés et écritures soumises à validation. Bêta fermée.",
         "en": "Runs app actions through the Make Endpoints SDK or CLI: discovery, connections, typed calls and writes that need approval. Closed beta."
       },
       "example": {
@@ -16809,7 +16809,7 @@
         "en": "Build a scenario: structure, modules, connections."
       },
       "use_case": {
-        "fr": "Crée et modifie des scénarios Make : choix des applications et modules, connexions, contrôle du flux, gestion des erreurs, sous-scénarios et agents IA.",
+        "fr": "Crée et modifie des scénarios Make. Couvre applications et modules, connexions, contrôle du flux, erreurs, sous-scénarios et agents IA.",
         "en": "Creates and edits Make scenarios: choosing apps and modules, connections, flow control, error handling, subscenarios and AI agents."
       },
       "example": {
@@ -16872,7 +16872,7 @@
         "en": "Explore existing scenarios."
       },
       "use_case": {
-        "fr": "Aide à s'orienter dans un compte Make : organisations, équipes, liste des scénarios, explication de ce que fait un scénario, état des connexions.",
+        "fr": "Aide à s'orienter dans un compte Make. Montre organisations, équipes et scénarios, explique ce que fait un scénario et donne l'état des connexions.",
         "en": "Helps you find your way in a Make account: organisations, teams, scenario list, what a scenario does, connection health."
       },
       "example": {
@@ -16998,7 +16998,7 @@
         "en": "Reference for describing a Make scenario."
       },
       "use_case": {
-        "fr": "Rappelle les conventions communes à tous les outils Make, utiles quand un outil répond par une erreur 403 ou refuse une action.",
+        "fr": "Rappelle les conventions communes à tous les outils Make. Utile quand un outil répond par une erreur 403 ou refuse une action.",
         "en": "Explains the conventions shared by all Make tools, for when a tool returns a 403 or refuses an action."
       },
       "example": {
@@ -17061,7 +17061,7 @@
         "en": "Guide usage-based billing with Metronome."
       },
       "use_case": {
-        "fr": "Guide l'intégration de la facturation à l'usage avec Metronome : envoi d'événements, contrats, tarifs, factures, crédits et synchronisation avec Stripe Billing.",
+        "fr": "Guide l'intégration de la facturation à l'usage avec Metronome. Il couvre envoi d'événements, contrats, tarifs, factures, crédits et synchronisation avec Stripe Billing.",
         "en": "Guides usage-based billing with Metronome: event ingestion, contracts, rate cards, invoices, credits and syncing with Stripe Billing."
       },
       "example": {
@@ -17127,7 +17127,7 @@
         "en": "Explain a codebase on a Miro board, as diagrams and a companion doc."
       },
       "use_case": {
-        "fr": "Explique une base de code sur un tableau Miro, avec un petit jeu de diagrammes conformes à la notation et un document d'accompagnement.",
+        "fr": "Explique une base de code sur un tableau Miro. Il fournit un petit jeu de diagrammes conformes à la notation et un document d'accompagnement.",
         "en": "Explains a codebase on a Miro board as a small set of correctly notated diagrams plus a companion document."
       },
       "example": {
@@ -17182,7 +17182,7 @@
         "en": "Review code changes visually on a board."
       },
       "use_case": {
-        "fr": "Relecture visuelle de code sur un tableau Miro, à partir de pull requests, de modifications locales ou de comparaisons de branches.",
+        "fr": "Relecture visuelle de code sur un tableau Miro. Elle part de pull requests, de modifications locales ou de comparaisons de branches.",
         "en": "Visual code review on a Miro board, from pull requests, local changes or branch comparisons."
       },
       "example": {
@@ -18227,7 +18227,7 @@
         }
       ],
       "requires": {
-        "fr": "Dans Claude, sur un forfait individuel, le réglage « Créer et modifier des fichiers (Create and edit files) » doit être activé. Tu le trouves dans Paramètres > Capacités (Settings > Capabilities).",
+        "fr": "Dans Claude, sur un forfait individuel, active « Créer et modifier des fichiers (Create and edit files) ». Tu le trouves dans Paramètres > Capacités (Settings > Capabilities).",
         "en": "In Claude, on an individual plan: the “Create and edit files” setting turned on (Settings > Capabilities)."
       },
       "verified_on": "2026-11-26",
@@ -19796,17 +19796,17 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Le point du vendredi, toujours le même, que tu repousses : il te donne la trame et tu n'as plus qu'à vérifier les faits. Pensé pour une équipe, il demande un peu d'élagage pour un free seul.",
-          "en": "The Friday update, always the same, that you keep putting off: it gives you the frame and you only check the facts. Designed for a team, it needs some pruning for a solo freelancer.",
+          "fr": "Le point du vendredi que tu repousses : il te donne la trame, tu vérifies les faits. Pensé pour une équipe, il demande un peu d'élagage pour un free seul.",
+          "en": "The Friday update you keep putting off: it gives you the frame, you check the facts. Designed for a team, it needs some pruning for a solo freelancer.",
           "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report"
         },
         "what": {
-          "fr": "Tu donnes tes notes de la semaine : l'assistant rend un point d'avancement structuré, avec un état général, les risques et les décisions attendues.",
-          "en": "You give your notes from the week: the assistant returns a structured status report, with an overall status, risks and expected decisions."
+          "fr": "Tu donnes tes notes de la semaine. L'assistant rend un point d'avancement structuré, avec un état général, les risques et les décisions attendues.",
+          "en": "You give your notes from the week. The assistant returns a structured status report, with an overall status, risks and expected decisions."
         },
         "intro": {
-          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci fixe la forme d'un point d'avancement : toujours les mêmes parties, dans le même ordre, pour que ton client s'y retrouve.",
-          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one sets the shape of a status report: always the same parts, in the same order, so your client finds their way."
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci fixe la forme d'un point d'avancement. Toujours les mêmes parties, dans le même ordre, pour que ton client s'y retrouve.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one sets the shape of a status report. Always the same parts, in the same order, so your client finds their way."
         },
         "tagline": {
           "fr": "Un point d'avancement toujours bien rangé, en quelques minutes.",
@@ -19835,8 +19835,8 @@
           }
         ],
         "verify": {
-          "fr": "Colle trois lignes de notes et demande un point hebdomadaire : tu dois obtenir un résumé, un état et une liste de risques.",
-          "en": "Paste three lines of notes and ask for a weekly update: you should get a summary, a status and a list of risks."
+          "fr": "Colle trois lignes de notes et demande un point hebdomadaire. Tu dois obtenir un résumé, un état et une liste de risques.",
+          "en": "Paste three lines of notes and ask for a weekly update. You should get a summary, a status and a list of risks."
         },
         "for": {
           "fr": "Tu suis des missions longues et tes clients attendent un point régulier.",
@@ -20083,7 +20083,7 @@
         "en": "Build and review Stripe Apps and Dashboard extensions."
       },
       "use_case": {
-        "fr": "Aide à créer, modifier ou relire des Stripe Apps et extensions pour le Dashboard Stripe : interface personnalisée, SDK, actions de workflow.",
+        "fr": "Aide à créer, modifier ou relire des Stripe Apps et extensions pour le Dashboard Stripe. Elle couvre l'interface personnalisée, le SDK et les actions de workflow.",
         "en": "Helps build, change or review Stripe Apps and Dashboard extensions: custom UI, SDKs and custom workflow actions."
       },
       "example": {
@@ -20193,12 +20193,12 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Si tu codes toi-même ton encaissement, c'est le relecteur que tu n'as pas : il pose les bonnes questions avant le premier paiement de test. Sans code de ton côté, ce n'est pas pour toi.",
-          "en": "If you code your own checkout, this is the reviewer you do not have: it asks the right questions before the first test payment. If you do not write code, it is not for you.",
+          "fr": "Si tu codes ton encaissement, c'est le relecteur qui te manque : il pose les bonnes questions avant un test. Sans code de ton côté, ce n'est pas pour toi.",
+          "en": "If you code your checkout, this is the reviewer you lack: it asks the right questions before a test payment. If you do not write code, it is not for you.",
           "source": "https://docs.stripe.com/skills.md"
         },
         "what": {
-          "fr": "Ton assistant de code construit tes paiements Stripe. Il suit les règles de Stripe : le bon mode de paiement, les abonnements, les taxes, les clés secrètes à l'abri.",
+          "fr": "Ton assistant de code construit tes paiements Stripe. Il suit les règles de Stripe : bon mode de paiement, abonnements, taxes, clés secrètes à l'abri.",
           "en": "Your coding assistant builds your Stripe payments. It follows Stripe's rules: the right payment method, subscriptions, tax, secret keys kept safe."
         },
         "verify": {
@@ -20210,7 +20210,7 @@
           "en": "You are torn between several ways to take your first Stripe payment and want the right choice from the start."
         },
         "not_for": {
-          "fr": "Tu cherches les données de ton compte en production : ce skill ne les lit pas, il faut le serveur MCP Stripe.",
+          "fr": "Tu cherches les données de ton compte en production. Ce skill ne les lit pas : il faut le serveur MCP Stripe.",
           "en": "You want live account data: this skill does not read it, the Stripe MCP server does."
         },
         "origin": {
@@ -20299,7 +20299,7 @@
               "fr": "Décris ton modèle d'abord",
               "en": "Describe your model first"
             },
-            "fr": "Dis à l'assistant si tu vends un paiement unique, un abonnement ou une place de marché : le choix d'architecture en dépend.",
+            "fr": "Dis à l'assistant si tu vends un paiement unique, un abonnement ou une place de marché. Le choix d'architecture en dépend.",
             "en": "Tell the assistant whether you sell a one-off payment, a subscription or a marketplace: the architecture choice depends on it.",
             "source": "https://docs.stripe.com/.well-known/skills/index.json",
             "icon": "brief"
@@ -20314,7 +20314,7 @@
             "fr": "Installé avec npx, il ne se met pas à jour seul et peut garder des conseils dépassés.",
             "en": "Installed with npx, it does not update on its own and may keep outdated advice.",
             "workaround": {
-              "fr": "Lance la mise à jour de temps en temps, ou passe par le plugin Stripe, qui se met à jour seul.",
+              "fr": "Lance la mise à jour de temps en temps. Ou passe par le plugin Stripe, qui se met à jour seul.",
               "en": "Update it from time to time, or use the Stripe plugin, which keeps itself up to date."
             },
             "source": "https://docs.stripe.com/skills.md",
@@ -20332,8 +20332,8 @@
           }
         ],
         "intro": {
-          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe : tu l'ajoutes avec une commande, et l'assistant l'applique quand tu lui demandes de brancher des paiements.",
-          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe: you add it with one command, and the assistant applies it when you ask it to wire up payments."
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe : tu l'ajoutes avec une commande. L'assistant l'applique quand tu lui demandes de brancher des paiements.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe: you add it with one command. The assistant applies it when you ask it to wire up payments."
         },
         "tagline": {
           "fr": "Les règles de Stripe pour coder un paiement sans se tromper.",
@@ -20381,8 +20381,8 @@
         "en": "Identify a provider and how to pay or integrate with it."
       },
       "use_case": {
-        "fr": "Identifie un prestataire ou un service externe, et la façon documentée de le payer, le réserver ou l'intégrer, par exemple un hébergement, un CRM ou une base de données.",
-        "en": "Identifies an outside provider or service and the documented way to pay, book or integrate with it, for example hosting, a CRM or a database."
+        "fr": "Identifie un prestataire ou un service externe, par exemple un hébergement, un CRM ou une base de données. Indique comment le payer, le réserver ou l'intégrer, selon la documentation.",
+        "en": "Identifies an outside provider or service, for example hosting, a CRM or a database. It gives the documented way to pay, book or integrate with it."
       },
       "example": {
         "fr": "Trouve un CRM adapté à un freelance et dis-moi comment m'y abonner.",
@@ -20447,7 +20447,7 @@
         "en": "Read and search Stripe documentation."
       },
       "use_case": {
-        "fr": "Lit, cherche et consulte la documentation et la référence API de Stripe, y compris les pages réservées, à la place de curl ou de WebFetch.",
+        "fr": "Lit, cherche et consulte la documentation et la référence API de Stripe, pages réservées comprises. Remplace curl ou WebFetch.",
         "en": "Reads, searches and looks up Stripe documentation and API reference, including gated pages, instead of curl or WebFetch."
       },
       "example": {
@@ -20513,7 +20513,7 @@
         "en": "Plan Stripe product choice and integration architecture."
       },
       "use_case": {
-        "fr": "Prépare le choix des produits Stripe et l'architecture d'intégration, pour une première mise en place ou une extension importante, selon ton modèle économique.",
+        "fr": "Prépare le choix des produits Stripe et l'architecture d'intégration. Utile pour une première mise en place ou une extension importante, selon ton modèle économique.",
         "en": "Plans Stripe product choice and integration architecture for a first setup or a major expansion, based on your business model."
       },
       "example": {
@@ -20579,8 +20579,8 @@
         "en": "Send funds to another Stripe business."
       },
       "use_case": {
-        "fr": "Aide à envoyer des fonds à une autre entreprise Stripe, ou à un identifiant de profil Stripe, et à vérifier qu'un agent peut payer une entreprise Stripe.",
-        "en": "Helps send funds to another Stripe business or Stripe Profile handle, and checks whether an agent can pay a Stripe business."
+        "fr": "Aide à envoyer des fonds à une autre entreprise Stripe ou à un identifiant de profil Stripe. Vérifie aussi qu'un agent peut payer une entreprise Stripe.",
+        "en": "Helps send funds to another Stripe business or Stripe Profile handle. Also checks whether an agent can pay a Stripe business."
       },
       "example": {
         "fr": "Puis-je payer cette entreprise Stripe depuis mon agent ?",
@@ -21042,7 +21042,7 @@
         "en": "Guide upgrades of API versions, webhooks and SDKs."
       },
       "use_case": {
-        "fr": "Guide la mise à niveau des versions d'API Stripe, des endpoints de webhook, des SDK serveur, de Stripe.js et des SDK mobiles.",
+        "fr": "Guide la mise à niveau des versions d'API Stripe et des endpoints de webhook. Couvre aussi les SDK serveur, Stripe.js et les SDK mobiles.",
         "en": "Guides upgrades of Stripe API versions, webhook endpoints, server SDKs, Stripe.js and mobile SDKs."
       },
       "example": {
@@ -23351,7 +23351,7 @@
         }
       ],
       "requires": {
-        "fr": "Dans Claude, sur un forfait individuel, le réglage « Créer et modifier des fichiers (Create and edit files) » doit être activé. Tu le trouves dans Paramètres > Capacités (Settings > Capabilities).",
+        "fr": "Dans Claude, sur un forfait individuel, active « Créer et modifier des fichiers (Create and edit files) ». Tu le trouves dans Paramètres > Capacités (Settings > Capabilities).",
         "en": "In Claude, on an individual plan: the “Create and edit files” setting turned on (Settings > Capabilities)."
       },
       "verified_on": "2026-11-26",
@@ -23745,7 +23745,7 @@
         "en": "Introduce Zapier MCP with a first workflow across your apps."
       },
       "use_case": {
-        "fr": "Présente Zapier MCP et lit tes applications connectées pour te montrer un premier workflow exemple lors de la mise en route.",
+        "fr": "Présente Zapier MCP. Lit tes applications connectées pour te montrer un premier workflow exemple lors de la mise en route.",
         "en": "Introduces Zapier MCP and reads your connected apps to show you a sample workflow when you first connect."
       },
       "example": {

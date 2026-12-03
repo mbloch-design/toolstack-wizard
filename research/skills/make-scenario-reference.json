@@ -11,7 +11,7 @@
     "en": "Reference for describing a Make scenario."
   },
   "use_case": {
-    "fr": "Rappelle les conventions communes à tous les outils Make, utiles quand un outil répond par une erreur 403 ou refuse une action.",
+    "fr": "Rappelle les conventions communes à tous les outils Make. Utile quand un outil répond par une erreur 403 ou refuse une action.",
     "en": "Explains the conventions shared by all Make tools, for when a tool returns a 403 or refuses an action."
   },
   "example": {

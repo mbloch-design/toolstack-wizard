@@ -46,7 +46,7 @@
     }
   ],
   "requires": {
-    "fr": "Dans Claude, sur un forfait individuel, le réglage « Créer et modifier des fichiers (Create and edit files) » doit être activé. Tu le trouves dans Paramètres > Capacités (Settings > Capabilities).",
+    "fr": "Dans Claude, sur un forfait individuel, active « Créer et modifier des fichiers (Create and edit files) ». Tu le trouves dans Paramètres > Capacités (Settings > Capabilities).",
     "en": "In Claude, on an individual plan: the “Create and edit files” setting turned on (Settings > Capabilities)."
   },
   "verified_on": "2026-11-26",

@@ -15,8 +15,8 @@
     "en": "Set up the Data API and build report queries."
   },
   "use_case": {
-    "fr": "Active l'API Data de Google Analytics et aide l'agent à écrire des rapports, en vérifiant que les dimensions et métriques peuvent être interrogées ensemble. Lecture seule.",
-    "en": "Enables the Google Analytics Data API and helps the agent write reports, checking that dimensions and metrics can be queried together. Read-only."
+    "fr": "Active l'API Data de Google Analytics. Il aide l'agent à écrire des rapports, en vérifiant que les dimensions et métriques peuvent être interrogées ensemble. Lecture seule.",
+    "en": "Enables the Google Analytics Data API. It helps the agent write reports, checking that dimensions and metrics can be queried together. Read-only."
   },
   "example": {
     "fr": "Donne-moi les sessions et les utilisateurs actifs de mon site par ville le mois dernier.",

@@ -15,7 +15,7 @@
     "en": "List the verification information connected accounts must provide."
   },
   "use_case": {
-    "fr": "Liste les informations de vérification que les comptes connectés doivent fournir, selon le pays, le type d'entreprise et la capacité demandée.",
+    "fr": "Liste les informations de vérification que les comptes connectés doivent fournir. Elles dépendent du pays, du type d'entreprise et de la capacité demandée.",
     "en": "Lists the verification information connected accounts must provide, by country, business type and capability."
   },
   "example": {

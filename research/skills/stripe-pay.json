@@ -15,8 +15,8 @@
     "en": "Send funds to another Stripe business."
   },
   "use_case": {
-    "fr": "Aide à envoyer des fonds à une autre entreprise Stripe, ou à un identifiant de profil Stripe, et à vérifier qu'un agent peut payer une entreprise Stripe.",
-    "en": "Helps send funds to another Stripe business or Stripe Profile handle, and checks whether an agent can pay a Stripe business."
+    "fr": "Aide à envoyer des fonds à une autre entreprise Stripe ou à un identifiant de profil Stripe. Vérifie aussi qu'un agent peut payer une entreprise Stripe.",
+    "en": "Helps send funds to another Stripe business or Stripe Profile handle. Also checks whether an agent can pay a Stripe business."
   },
   "example": {
     "fr": "Puis-je payer cette entreprise Stripe depuis mon agent ?",

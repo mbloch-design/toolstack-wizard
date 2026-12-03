@@ -15,7 +15,7 @@
     "en": "Build a design system library from an existing codebase."
   },
   "use_case": {
-    "fr": "Construit ou met à jour une bibliothèque de design system à partir du code, par étapes, avec une pause de relecture entre chacune.",
+    "fr": "Construit ou met à jour une bibliothèque de design system à partir du code. Il avance par étapes, avec une pause de relecture entre chacune.",
     "en": "Builds or updates a design system library from your codebase in phases, with review pauses between them."
   },
   "example": {

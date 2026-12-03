@@ -15,7 +15,7 @@
     "en": "Guide upgrades of API versions, webhooks and SDKs."
   },
   "use_case": {
-    "fr": "Guide la mise à niveau des versions d'API Stripe, des endpoints de webhook, des SDK serveur, de Stripe.js et des SDK mobiles.",
+    "fr": "Guide la mise à niveau des versions d'API Stripe et des endpoints de webhook. Couvre aussi les SDK serveur, Stripe.js et les SDK mobiles.",
     "en": "Guides upgrades of Stripe API versions, webhook endpoints, server SDKs, Stripe.js and mobile SDKs."
   },
   "example": {

@@ -15,7 +15,7 @@
     "en": "Explain a codebase on a Miro board, as diagrams and a companion doc."
   },
   "use_case": {
-    "fr": "Explique une base de code sur un tableau Miro, avec un petit jeu de diagrammes conformes à la notation et un document d'accompagnement.",
+    "fr": "Explique une base de code sur un tableau Miro. Il fournit un petit jeu de diagrammes conformes à la notation et un document d'accompagnement.",
     "en": "Explains a codebase on a Miro board as a small set of correctly notated diagrams plus a companion document."
   },
   "example": {

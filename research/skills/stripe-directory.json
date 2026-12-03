@@ -15,8 +15,8 @@
     "en": "Identify a provider and how to pay or integrate with it."
   },
   "use_case": {
-    "fr": "Identifie un prestataire ou un service externe, et la façon documentée de le payer, le réserver ou l'intégrer, par exemple un hébergement, un CRM ou une base de données.",
-    "en": "Identifies an outside provider or service and the documented way to pay, book or integrate with it, for example hosting, a CRM or a database."
+    "fr": "Identifie un prestataire ou un service externe, par exemple un hébergement, un CRM ou une base de données. Indique comment le payer, le réserver ou l'intégrer, selon la documentation.",
+    "en": "Identifies an outside provider or service, for example hosting, a CRM or a database. It gives the documented way to pay, book or integrate with it."
   },
   "example": {
     "fr": "Trouve un CRM adapté à un freelance et dis-moi comment m'y abonner.",

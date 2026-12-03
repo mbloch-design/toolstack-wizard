@@ -11,7 +11,7 @@
     "en": "Explore existing scenarios."
   },
   "use_case": {
-    "fr": "Aide à s'orienter dans un compte Make : organisations, équipes, liste des scénarios, explication de ce que fait un scénario, état des connexions.",
+    "fr": "Aide à s'orienter dans un compte Make. Montre organisations, équipes et scénarios, explique ce que fait un scénario et donne l'état des connexions.",
     "en": "Helps you find your way in a Make account: organisations, teams, scenario list, what a scenario does, connection health."
   },
   "example": {
