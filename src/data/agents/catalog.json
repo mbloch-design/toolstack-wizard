@@ -1348,7 +1348,7 @@
             },
             "source": "https://developers.brevo.com/docs/mcp-protocol",
             "community": false,
-            "icon": "key"
+            "icon": "rights"
           },
           {
             "title": {
@@ -8525,15 +8525,6 @@
       "control": [
         {
           "title": {
-            "fr": "Lecture seule",
-            "en": "Read-only"
-          },
-          "icon": "read",
-          "fr": "Il ne peut rien créer, modifier ni supprimer dans Pennylane.",
-          "en": "It cannot create, edit or delete anything in Pennylane."
-        },
-        {
-          "title": {
             "fr": "Tu choisis les données",
             "en": "You choose the data"
           },
@@ -9492,15 +9483,6 @@
           "icon": "admin",
           "fr": "L'assistant ne peut jamais faire plus que ton rôle dans Qonto. Un manager ou un employé doit attendre l'accord d'un administrateur.",
           "en": "The assistant can never do more than your role in Qonto. A manager or employee must wait for an admin's go-ahead."
-        },
-        {
-          "title": {
-            "fr": "Les virements restent à toi",
-            "en": "Transfers stay yours"
-          },
-          "icon": "confirm",
-          "fr": "Il ne peut pas lancer de virement. Il peut préparer une demande, que tu signes toi-même dans Qonto.",
-          "en": "It cannot start a transfer. It can prepare a request, which you sign yourself in Qonto."
         },
         {
           "title": {
@@ -13006,7 +12988,7 @@
             },
             "source": "https://docs.zapier.com/mcp/get-started/quickstart",
             "community": false,
-            "icon": "key"
+            "icon": "rights"
           }
         ],
         "sources": [

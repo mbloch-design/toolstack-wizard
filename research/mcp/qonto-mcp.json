@@ -51,15 +51,6 @@
     },
     {
       "title": {
-        "fr": "Les virements restent à toi",
-        "en": "Transfers stay yours"
-      },
-      "icon": "confirm",
-      "fr": "Il ne peut pas lancer de virement. Il peut préparer une demande, que tu signes toi-même dans Qonto.",
-      "en": "It cannot start a transfer. It can prepare a request, which you sign yourself in Qonto."
-    },
-    {
-      "title": {
         "fr": "Tu choisis l'entreprise",
         "en": "You choose the company"
       },

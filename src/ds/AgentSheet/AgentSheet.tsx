@@ -39,6 +39,8 @@ const raise = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
 const ABILITY_TAG = CONSEQUENCE;
 
 
+const CONTROL_ICONS = new Set(["rights", "mail", "confirm", "copy"]);
+
 export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publisher, pageUrl, reportHref, related, linkedTool, publisherLink, more }: {
   /** The linked tool's card, under « L'essentiel ». */
   linkedTool?: ReactNode;
@@ -76,6 +78,10 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
   const accessChecked = (sheet.tools ?? []).length > 0
     ? (sheet.access === "read_write") === writes((sheet.tools ?? []).map((tool) => tool.kind))
     : (sheet.permissions ?? []).length > 0 && (sheet.access === "read_write") === writes((sheet.permissions ?? []).map((row) => row.kind));
+  // A pitfall about what the assistant may do with your data or in your name is a control warning (« Garder la main »); the others are breakdowns or limits (« Si ça ne marche pas »).
+  const pitfalls = sheet.permissions ? advice?.pitfalls ?? [] : [];
+  const warnings = pitfalls.filter((item) => CONTROL_ICONS.has(item.icon));
+  const troubles = pitfalls.filter((item) => !CONTROL_ICONS.has(item.icon));
   const accessWord = accessChecked ? (sheet.access === "read" ? t("Lecture seule", "Read only") : sheet.access === "read_write" ? t("Peut modifier", "Can change things") : undefined) : undefined;
   const planWord = ({ all: t("Tous", "All"), paid: t("Payant", "Paid"), specific: t("Certains", "Some") } as Record<string, string>)[sheet.plan];
   // The colour follows the risk, not the yes or the no: reading is neutral; to change or delete is amber; « No » on a risky power is the good news.
@@ -173,9 +179,9 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
             {/* 2. Plug it in, right after the head: one level of tabs, then the copy for the assistant. */}
             <Chapter id={plugId} chapter="plug" width="wide" title={t(`Brancher ${toolName}`, `Plug in ${toolName}`)} action={<CopyMenu sheet={sheet} lang={lang} toolName={toolName} pageUrl={pageUrl} />}>
               <PlugChapter sheet={sheet} lang={lang} toolName={toolName} />
-              {(sheet.troubleshoot || (sheet.permissions && advice?.pitfalls.length)) && <div className={styles.plugFoot}><Fold group icon={<HelpCircle size={16} strokeWidth={1.5} />} label={t("Si ça ne marche pas", "If it does not work")}>
+              {((sheet.troubleshoot?.length ?? 0) > 0 || troubles.length > 0) && <div className={styles.plugFoot}><Fold group icon={<HelpCircle size={16} strokeWidth={1.5} />} label={t("Si ça ne marche pas", "If it does not work")}>
                 <ul className={styles.sentences}>
-                  {(sheet.permissions ? advice?.pitfalls ?? [] : []).map((item) => <li key={item.fr} className={styles.reading}><span className={styles.strong}>{say(lang, item.title)}</span> {say(lang, item)}{item.workaround && <> {t("La parade : ", "The workaround: ")}{lower(say(lang, item.workaround))}</>}</li>)}
+                  {troubles.map((item) => <li key={item.fr} className={styles.reading}><span className={styles.strong}>{say(lang, item.title)}</span> {say(lang, item)}{item.workaround && <> {t("La parade : ", "The workaround: ")}{lower(say(lang, item.workaround))}</>}</li>)}
                   {(sheet.troubleshoot ?? []).map((line) => <li key={line.fr} className={styles.reading}>{say(lang, line)}</li>)}
                 </ul>
               </Fold></div>}
@@ -186,6 +192,15 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
             <Chapter id="control" chapter="control" width="wide" title={t("Garder la main", "Stay in control")}>
               <p className={styles.text}>{t("L'assistant n'a jamais plus de droits que ton compte.", "The assistant never has more rights than your account.")}</p>
               <PermissionsTable sheet={sheet} lang={lang} />
+              {/* The freelancer's warnings are about control, not breakdowns: they live here, « Si ça ne marche pas » keeps the real problems (19/11 model, 03/12). */}
+              {warnings.length > 0 && (
+                <div className={styles.controlWarnings}>
+                  <h3 className={styles.forTitle}>{t("À savoir avant de brancher", "Good to know before you plug it in")}</h3>
+                  <ul className={styles.sentences}>
+                    {warnings.map((item) => <li key={item.fr} className={styles.reading}><span className={styles.strong}>{say(lang, item.title)}</span> {say(lang, item)}{item.workaround && <> {t("La parade : ", "The workaround: ")}{lower(say(lang, item.workaround))}</>}</li>)}
+                  </ul>
+                </div>
+              )}
             </Chapter>
 
             {/* 6. Source: the references. */}

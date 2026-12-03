@@ -3405,3 +3405,14 @@
   flex-wrap: wrap;
   gap: var(--tt-space-2) var(--tt-space-6);
 }
+
+/* « À savoir avant de brancher », under the permissions table: the freelancer's warnings, 24 below the table, 12 under the H3. */
+.controlWarnings {
+  display: grid;
+  gap: var(--tt-space-3);
+  margin-top: var(--tt-space-6);
+}
+
+.controlWarnings > * {
+  margin: 0;
+}

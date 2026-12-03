@@ -42,15 +42,6 @@
   "control": [
     {
       "title": {
-        "fr": "Lecture seule",
-        "en": "Read-only"
-      },
-      "icon": "read",
-      "fr": "Il ne peut rien créer, modifier ni supprimer dans Pennylane.",
-      "en": "It cannot create, edit or delete anything in Pennylane."
-    },
-    {
-      "title": {
         "fr": "Tu choisis les données",
         "en": "You choose the data"
       },
