@@ -5,7 +5,7 @@ import { useLang } from "@/hooks/useLang";
 import Breadcrumb from "@/components/Breadcrumb";
 import Page from "@/ds/Page/Page";
 import NotFound from "@/pages/NotFound";
-import { AgentCards, SkillKitView, SkillNeedView, SkillVendorView, SkillsEntryView, SkillsHubView, SkillsListView, type HubCategory, type ListCategory, type ListSkill, type GuideKit, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
+import { AgentCards, McpListView, type McpListRow, SkillKitView, SkillNeedView, SkillVendorView, SkillsEntryView, SkillsHubView, SkillsListView, type HubCategory, type ListCategory, type ListSkill, type GuideKit, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
 import { applyAgentsSeo, cleanupSeo } from "@/lib/seo";
 import { AGENTS_JSONLD_ID, AGENT_SHEET_JSONLD_ID, agentsIndexSeo, agentsTrail, skillGuideSeo, skillStartSeo, type AgentsSeo } from "@/lib/agentsSeo";
 import { cardLine, say, shownSkills, type Lang, type McpCard, type SkillCard, type SkillSheet } from "@/lib/agents";
@@ -17,7 +17,11 @@ import mcpIndex from "@/data/agents/mcp_index.json";
 import { useToolSummaries } from "@/hooks/useSupabaseData";
 import ToolMediaCard from "@/components/tool/ToolMediaCard";
 import { MediaCards } from "@/ds/MediaCard/MediaCard";
-import { refinedSkillCard } from "@/pages/agentCardParts";
+import { refinedMcpCard, refinedSkillCard } from "@/pages/agentCardParts";
+import { agentShelves } from "@/lib/agentShelves";
+import { norm } from "@/lib/skillSearch";
+import Logo from "@/ds/Logo/Logo";
+import { Plug } from "@/lib/icons";
 
 /*
  * The skills section's guides (R4, 26/11/2026): the entry page « Les skills, en clair » (/skills), a need
@@ -162,3 +166,39 @@ export const SkillVendorPage = () => {
 };
 
 
+
+/** The list of the MCP servers (/mcp/all), the skills' list's sibling; the filters live in the address. */
+export const McpListPage = () => {
+  const { lang, link, trail, prefix } = useGuide();
+  const [params, setParams] = useSearchParams();
+  const { tools } = useToolSummaries();
+  const seo = agentsIndexSeo("mcp-all", lang, { servers: catalog.servers as never, skills: SKILLS });
+  useGuideSeo(seo, AGENTS_JSONLD_ID, lang);
+  const setParam = (key: string, value: string) => setParams((prev) => { const next = new URLSearchParams(prev); if (value) next.set(key, value); else next.delete(key); return next; }, { replace: true });
+  const servers = mcpIndex as unknown as McpCard[];
+  const toolOf = (slug: string) => tools.find((tool) => (tool.slug || tool.id) === slug);
+  const toolName = (slug: string) => toolOf(slug)?.name ?? servers.find((card) => card.host_tool === slug)?.publisher ?? slug;
+  const shelves = agentShelves(servers, lang);
+  const rows: McpListRow[] = servers.map((card) => {
+    const tool = toolOf(card.host_tool);
+    const sibling = servers.some((other) => other.host_tool === card.host_tool && other.slug !== card.slug);
+    return {
+      slug: card.slug,
+      card: refinedMcpCard(card, lang, { mark: tool ? <Logo tool={tool} size={40} fallback={<Plug />} /> : <Plug />, toolName: toolName(card.host_tool), sibling }),
+      server: card as unknown as McpListRow["server"], toolName: toolName(card.host_tool),
+      shelf: shelves.find((shelf) => shelf.cards.some((c) => c.slug === card.slug))?.id ?? "",
+      connection: card.transport === "local" ? "technical" : "online", access: card.access === "read" ? "read" : "write",
+      assistants: (["claude", "chatgpt", "gemini", "copilot"] as const).filter((a) => (card.setup ?? []).some((w) => w.assistant === a)),
+    };
+  });
+  // A tool of the catalogue that the search names and that has no official server listed: the empty state says so.
+  const q = norm(params.get("q") ?? "");
+  const named = q.length >= 3 ? tools.find((tool) => { const name = norm(tool.name); return (name === q || name.startsWith(q)) && !servers.some((card) => card.host_tool === (tool.slug || tool.id)); }) : undefined;
+  return (
+    <Page>
+      <Breadcrumb includeSchema={false} items={trail(seo.trail)} />
+      <McpListView lang={lang} rows={rows} shelves={shelves.map((shelf) => ({ id: shelf.id, title: shelf.short }))} params={params} setParam={setParam} clear={() => setParams({}, { replace: true })} link={link}
+        missing={named ? { name: named.name, href: `/tool/${named.slug || named.id}` } : null} />
+    </Page>
+  );
+};

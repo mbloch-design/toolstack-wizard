@@ -8,7 +8,7 @@ import Tabs from "../Tabs/Tabs";
 import Fold from "../Fold/Fold";
 import Prompt from "../Prompt/Prompt";
 import Chapter, { Chapters } from "../Chapter/Chapter";
-import { TRY_CHIPS, matchesSkill, recommendedRank } from "@/lib/skillSearch";
+import { MCP_TRY_CHIPS, TRY_CHIPS, matchesServer, matchesSkill, recommendedRank } from "@/lib/skillSearch";
 import SituationArt, { type SceneId } from "../Situation/SituationArt";
 // The same wide chapters and grey cards as the sheets: their stylesheet, not a copy of it.
 import styles from "../AgentSheet/AgentSheet.module.css";
@@ -432,8 +432,8 @@ export function SkillsHubView({ lang, categories, link, onSearch, command, share
  * content (the comparison table). Same blocks, same rhythm (96 between them).
  */
 export type McpShelf = { id: string; title: string; count: number; scene: SceneId };
-export function McpHubView({ lang, link, shelves, query, onQuery, onSearch, tries, recommended, compare }: {
-  lang: Lang; link: GuideLink; shelves: McpShelf[]; query: string; onQuery: (query: string) => void; onSearch: () => void; tries: string[];
+export function McpHubView({ lang, link, shelves, query, onQuery, onSearch, recommended, compare }: {
+  lang: Lang; link: GuideLink; shelves: McpShelf[]; query: string; onQuery: (query: string) => void; onSearch: (query: string) => void;
   recommended?: ReactNode;
   /** The comparison: its title, a one-line legend, the table and the folded questions. */
   compare?: { title: string; legend: string; table: ReactNode; faq: ReactNode };
@@ -454,7 +454,7 @@ export function McpHubView({ lang, link, shelves, query, onQuery, onSearch, trie
           <div className={styles.hubHero}>
             <h1 className={styles.hubTitleBig}>{t("Serveurs MCP", "MCP servers")}</h1>
             <p className={styles.hubSub}>{t("Branche ton IA à tes outils : Notion, Stripe, Canva…", "Plug your AI into your tools: Notion, Stripe, Canva…")}</p>
-            <form className={styles.hubSearch} role="search" onSubmit={(event) => { event.preventDefault(); onSearch(); }}>
+            <form className={styles.hubSearch} role="search" onSubmit={(event) => { event.preventDefault(); onSearch(query.trim()); }}>
               <Search aria-hidden="true" />
               <input className={styles.hubSearchField} type="search" value={query} onChange={(event) => onQuery(event.target.value)} aria-label={t("Chercher un serveur", "Search for a server")} placeholder={t("Notion, Stripe, Canva…", "Notion, Stripe, Canva…")} />
               <SearchClear value={query} onClear={() => onQuery("")} label={t("Effacer la recherche", "Clear the search")} />
@@ -462,7 +462,7 @@ export function McpHubView({ lang, link, shelves, query, onQuery, onSearch, trie
             </form>
             <div className={styles.hubTry}>
               <span className={styles.hubLabel}>{t("Essaie :", "Try:")}</span>
-              <ul className={styles.chips} aria-label={t("Essayer", "Try")}>{tries.map((name) => <li key={name}><button type="button" className={styles.chipLink} onClick={() => { onQuery(name); onSearch(); }}>{name}</button></li>)}</ul>
+              <ul className={styles.chips} aria-label={t("Essayer", "Try")}>{MCP_TRY_CHIPS.map((item) => <li key={item.qFr}>{link(`/mcp/all?q=${encodeURIComponent(lang === "en" ? item.qEn : item.qFr)}`, styles.chipLink, lang === "en" ? item.en : item.fr)}</li>)}</ul>
             </div>
           </div>
         </Chapter>
@@ -782,6 +782,109 @@ export function AgentsTrust({ lang, link, checkedOn }: { lang: Lang; link: Guide
         <p className={styles.step3Title}>{t("Les serveurs et skills recommandés sont analysés : ce qu'ils lancent, ce qu'ils touchent, leur licence.", "Recommended servers and skills are analysed: what they run, what they touch, their licence.")}</p>
         <p className={styles.meta}>{t(`Vérifié le ${date}. `, `Checked on ${date}. `)}{link("/skills/docx#analyse", linkClass(), <>{t("Notre méthode d'analyse", "Our analysis method")}<LinkArrow shown /></>)}</p>
       </div>
+    </div>
+  );
+}
+
+/* ── The list of the MCP servers (/mcp/all), the skills' list's sibling ─────────────────────────────────────────────── */
+
+export type McpListRow = {
+  slug: string; card: AgentCardData;
+  /** What the search reads: the server's words and its tool's name. */
+  server: Parameters<typeof matchesServer>[1]; toolName: string;
+  shelf: string; connection: "online" | "technical"; access: "read" | "write"; assistants: string[];
+};
+
+/**
+ * /mcp/all (R4, 03/12/2026): the same page as the skills' list: a field and filters (category, connection, access, assistants)
+ * on the left, the servers' cards on the right, the count above them; every filter lives in the address. An empty result
+ * advises: a catalogue tool with no official server listed says so and points to Zapier or Make and to the tool's sheet.
+ */
+export function McpListView({ lang, rows, shelves, params, setParam, clear, link, missing }: {
+  lang: Lang; rows: McpListRow[]; shelves: { id: string; title: string }[]; params: URLSearchParams; setParam: (key: string, value: string) => void; clear: () => void; link: GuideLink;
+  /** A tool of the catalogue the search names, that has no official server listed here: the sheet to open. */
+  missing?: { name: string; href: string } | null;
+}) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  const [open, setOpen] = useState(false);
+  const q = params.get("q") ?? "";
+  const filters = { shelf: params.get("category") ?? "", connection: params.get("connexion") ?? "", access: params.get("acces") ?? "", assistant: params.get("assistant") ?? "" };
+  type Filters = typeof filters;
+  const passes = (row: McpListRow, f: Filters) =>
+    (!q || matchesServer(q, row.server, row.toolName)) && (!f.shelf || row.shelf === f.shelf) && (!f.connection || row.connection === f.connection)
+    && (!f.access || row.access === f.access) && (!f.assistant || row.assistants.includes(f.assistant));
+  const shown = rows.filter((row) => passes(row, filters));
+  const count = (key: keyof Filters, value: string) => rows.filter((row) => passes(row, { ...filters, [key]: value })).length;
+  const active = [q, ...Object.values(filters)].filter(Boolean).length;
+  const serverCount = (n: number) => lang === "en" ? `${n} MCP server${n === 1 ? "" : "s"}` : `${n} serveur${n === 1 ? "" : "s"} MCP`;
+  const option = (param: string, key: keyof Filters, value: string, label: string, selected: string) => {
+    const n = count(key, value);
+    return (
+      <button key={value} type="button" className={styles.filterOption} aria-pressed={selected === value} disabled={n === 0 && selected !== value} onClick={() => setParam(param, value)}>
+        {label}{value !== "" && <span className={styles.filterCount} aria-label={serverCount(n)}>{n}</span>}
+      </button>
+    );
+  };
+  const ASSISTANTS = [["claude", "Claude"], ["chatgpt", "ChatGPT"], ["gemini", "Gemini"], ["copilot", "Copilot"]] as const;
+  return (
+    <div className={styles.sheet} data-agent-sheet="mcp-list">
+      <Chapters tight>
+        <Chapter chapter="head" as="header">
+          <h1 className={styles.title}>{t("Tous les serveurs MCP", "All MCP servers")}</h1>
+          <p className={styles.lead}>{t("Cherche un serveur, regarde ce que ton assistant peut y faire et comment le brancher.", "Search for a server, see what your assistant can do there and how to plug it in.")}</p>
+        </Chapter>
+        <Chapter chapter="list" width="wide">
+          <div className={styles.listCols}>
+            <p className={`${styles.trust} ${styles.listCount}`} aria-live="polite">{serverCount(shown.length)}</p>
+            <aside className={styles.filters} aria-label={t("Filtres", "Filters")}>
+              <h2 className={styles.srOnly}>{t("Filtres", "Filters")}</h2>
+              <button type="button" className={`${styles.chip} ${styles.filterOpen}`} aria-expanded={open} onClick={() => setOpen(!open)}>{t("Filtres", "Filters")}{active > 0 ? ` (${active})` : ""}</button>
+              <div className={styles.filtersBody} data-open={open}>
+                <div className={styles.hubSearch} data-compact="" role="search">
+                  <Search aria-hidden="true" />
+                  <input className={styles.hubSearchField} type="search" value={q} onChange={(event) => setParam("q", event.target.value)} aria-label={t("Chercher un serveur", "Search for a server")} placeholder={t("Notion, paiements…", "Notion, payments…")} />
+                  <SearchClear value={q} onClear={() => setParam("q", "")} label={t("Effacer la recherche", "Clear the search")} />
+                </div>
+                <Fold group label={t("Catégorie", "Category")} defaultOpen>
+                  <div className={styles.filterChips}>{option("category", "shelf", "", t("Toutes", "All"), filters.shelf)}{shelves.map((shelf) => option("category", "shelf", shelf.id, shelf.title, filters.shelf))}</div>
+                </Fold>
+                <Fold group label={t("Connexion", "Connection")}>
+                  <div className={styles.filterChips}>{option("connexion", "connection", "", t("Toutes", "All"), filters.connection)}{option("connexion", "connection", "online", t("En un clic, en ligne", "One click, online"), filters.connection)}{option("connexion", "connection", "technical", t("Installation technique", "Technical setup"), filters.connection)}</div>
+                </Fold>
+                <Fold group label={t("Niveau d'accès", "Access level")}>
+                  <div className={styles.filterChips}>{option("acces", "access", "", t("Tous", "All"), filters.access)}{option("acces", "access", "read", t("Lecture seule", "Read only"), filters.access)}{option("acces", "access", "write", t("Peut modifier", "Can change things"), filters.access)}</div>
+                </Fold>
+                <Fold group label={t("Fonctionne avec", "Works with")}>
+                  <div className={styles.filterChips}>{option("assistant", "assistant", "", t("Tous", "Any"), filters.assistant)}{ASSISTANTS.map(([id, name]) => option("assistant", "assistant", id, name, filters.assistant))}</div>
+                </Fold>
+                {active > 0 && shown.length > 0 && <TextButton tone="quiet" onClick={clear}>{t("Effacer les filtres", "Clear filters")}</TextButton>}
+              </div>
+            </aside>
+            <div className={styles.listResults}>
+              <h2 className={styles.srOnly}>{t("Résultats", "Results")}</h2>
+              {shown.length === 0 ? (
+                <div className={styles.emptyState} role="status">
+                  {missing
+                    ? <>
+                      <p className={styles.reading}>{t(`${missing.name} n'a pas encore de serveur officiel recensé ici.`, `${missing.name} has no official server listed here yet.`)}</p>
+                      <ul className={styles.chips} aria-label={t("Que faire", "What to do")}>
+                        <li>{link("/mcp/zapier-mcp", styles.chipLink, t("Passer par Zapier (fiche MCP)", "Go through Zapier (MCP sheet)"))}</li>
+                        <li>{link("/mcp/make-mcp", styles.chipLink, t("Passer par Make (fiche MCP)", "Go through Make (MCP sheet)"))}</li>
+                        <li>{link(missing.href, styles.chipLink, t(`Voir la fiche ${missing.name}`, `See the ${missing.name} sheet`))}</li>
+                      </ul>
+                    </>
+                    : <>
+                      <p className={styles.reading}>{t("Aucun serveur ne correspond.", "No server matches.")}</p>
+                      <Button variant="secondary" onClick={clear}>{t("Effacer les filtres", "Clear filters")}</Button>
+                      <p className={styles.meta}>{t("Ou essaie une recherche courante :", "Or try a popular search:")}</p>
+                      <ul className={styles.chips} aria-label={t("Recherches courantes", "Popular searches")}>{MCP_TRY_CHIPS.slice(0, 3).map((item) => <li key={item.qFr}>{link(`/mcp/all?q=${encodeURIComponent(lang === "en" ? item.qEn : item.qFr)}`, styles.chipLink, lang === "en" ? item.en : item.fr)}</li>)}</ul>
+                    </>}
+                </div>
+              ) : <AgentCards lang={lang} variant="refined" link={link} cards={shown.map((row) => row.card)} />}
+            </div>
+          </div>
+        </Chapter>
+      </Chapters>
     </div>
   );
 }

@@ -2019,6 +2019,7 @@
 @media (width >= 900px) {
   .listCols {
     grid-template-areas: "filters count" "filters results";
+    grid-template-rows: auto 1fr;
     grid-template-columns: 240px minmax(0, 1fr);
     row-gap: var(--tt-space-6);
   }

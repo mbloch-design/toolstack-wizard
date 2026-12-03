@@ -46,9 +46,10 @@ const PLAN_SHORT: Record<string, [string, string]> = { all: ["Tous", "All"], pai
 const SKILLS = skillsIndex as SkillCard[];
 
 // The names are the SEO module's, so that the H1, the breadcrumb and the JSON-LD say the same (step 9).
-const TITLES = Object.fromEntries((["all", "mcp", "skills", "skills-all"] as const).map((view) => [view, [AGENTS_LABELS[view].fr, AGENTS_LABELS[view].en]])) as Record<AgentsView, [string, string]>;
+const TITLES = Object.fromEntries((["all", "mcp", "mcp-all", "skills", "skills-all"] as const).map((view) => [view, [AGENTS_LABELS[view].fr, AGENTS_LABELS[view].en]])) as Record<AgentsView, [string, string]>;
 const LEADS: Record<AgentsView, [string, string]> = {
   skills: ["", ""],
+  "mcp-all": ["", ""],
   all: ["Les outils qui se branchent officiellement à ton assistant, et ce qu'il peut y faire.", "The tools that officially plug into your assistant, and what it can do there."],
   mcp: ["Les serveurs officiels que les éditeurs du catalogue ouvrent à ton assistant IA, côte à côte : ce qu'il peut y faire, le forfait demandé, les assistants qui le branchent directement.", "The official servers the catalogue's vendors open to your AI assistant, side by side: what it can do there, the plan it needs, the assistants that plug it in directly."],
   "skills-all": ["Les modes d'emploi publiés par les éditeurs, que ton assistant suit pour mieux travailler dans leur outil, du plus simple à installer au plus technique. Ceux de Notion et de Zapier s'utilisent sans rien installer.","Instructions vendors publish, that your assistant follows to work better in their tool. Notion's and Zapier's need nothing installed."],
@@ -148,8 +149,7 @@ const AgentsIndexPage = ({ view }: { view: AgentsView }) => {
     const KIND_COLUMNS = [["read", "Lit", "Reads", false], ["write", "Modifie", "Edits", true], ["delete", "Supprime", "Deletes", true], ["send", "Envoie ou publie", "Sends or posts", true], ["pay", "Paie", "Pays", true]] as const;
     const direct = (card: McpCard) => (["claude", "chatgpt", "gemini", "copilot"] as const).filter((a) => (card.setup ?? []).some((w) => w.assistant === a));
     const sorted = [...SERVERS].sort((a, b) => toolName(a.host_tool).localeCompare(toolName(b.host_tool)) || a.slug.localeCompare(b.slug));
-    const needle = mcpQuery.trim().toLowerCase();
-    const listed = needle ? sorted.filter((card) => `${toolName(card.host_tool)} ${card.name} ${card.publisher}`.toLowerCase().includes(needle)) : sorted;
+    const listed = sorted;
     const sameTool = (card: McpCard) => SERVERS.some((other) => other.host_tool === card.host_tool && other.slug !== card.slug);
     const RECOMMENDED = ["notion-mcp", "stripe-mcp", "slack-mcp", "canva-mcp", "hubspot-mcp", "calendly-mcp"];
     const recommendedCards = RECOMMENDED.map((slug) => SERVERS.find((card) => card.slug === slug)).filter((card): card is McpCard => !!card)
@@ -164,8 +164,7 @@ const AgentsIndexPage = ({ view }: { view: AgentsView }) => {
       <Page>
         <Breadcrumb includeSchema={false} items={trail} />
         <McpHubView lang={lang} link={link} shelves={mcpShelves} query={mcpQuery} onQuery={setMcpQuery}
-          onSearch={() => document.getElementById("mcp-compare-title")?.scrollIntoView({ behavior: "smooth", block: "start" })}
-          tries={["Notion", "Stripe", "Canva", "Slack"]}
+          onSearch={(q) => navigate(`${prefix}/mcp/all${q ? `?q=${encodeURIComponent(q)}` : ""}`)}
           recommended={<AgentCards lang={lang} variant="refined" link={link} cards={recommendedCards} />}
           compare={{
             title: t(`Comparer les ${SERVERS.length} serveurs`, `Compare the ${SERVERS.length} servers`) as string,

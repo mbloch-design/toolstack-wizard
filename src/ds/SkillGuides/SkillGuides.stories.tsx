@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, within } from "storybook/test";
 import { SafetyBadge } from "../AgentSheet/AgentSheet";
 import { agentsCompare } from "@/lib/agentsFaq";
-import { AgentCards, AgentsCompare, AgentsTrust, SkillMark, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
+import { McpListView, type McpListRow, AgentCards, AgentsCompare, AgentsTrust, SkillMark, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import kitsData from "@/data/agents/kits.json";
@@ -171,5 +171,37 @@ export const SafetyLevels: Story = {
   </div>,
   play: async ({ canvasElement }) => {
     await expect(canvasElement.querySelectorAll("[data-level]")).toHaveLength(3);
+  },
+};
+
+const MCP_ROWS = (lang: "fr" | "en"): McpListRow[] => (["notion-mcp", "stripe-mcp", "google-analytics-mcp"] as const).map((slug, index) => {
+  const name = { "notion-mcp": "Notion", "stripe-mcp": "Stripe", "google-analytics-mcp": "Google Analytics" }[slug];
+  const summary = { fr: `Le serveur officiel de ${name}.`, en: `${name}'s official server.` };
+  return {
+    slug, shelf: ["organization", "payments", "analytics"][index], connection: slug === "google-analytics-mcp" ? "technical" : "online", access: slug === "stripe-mcp" ? "write" : "read", assistants: ["claude", "chatgpt"], toolName: name,
+    server: { slug, name, publisher: name, host_tool: slug.replace("-mcp", ""), summary } as McpListRow["server"],
+    card: { key: slug, mark: <Plug />, name, to: `/mcp/${slug}`, by: "", text: lang === "en" ? summary.en : summary.fr, foot: [], refined: { publisher: name, showPublisher: true, facts: [] } },
+  };
+});
+
+/** The list of the MCP servers: the same page as the skills' list (filters, count above the results). */
+export const McpList: Story = {
+  render: (_args, context) => <McpListView lang={context.globals.lang} rows={MCP_ROWS(context.globals.lang)} shelves={[{ id: "organization", title: "Productivity" }, { id: "payments", title: "Payments" }, { id: "analytics", title: "Data" }]}
+    params={new URLSearchParams()} setParam={() => undefined} clear={() => undefined} link={link} />,
+  play: async ({ canvasElement }) => {
+    await assertHeadings(canvasElement);
+    await expect(canvasElement.querySelectorAll("li[class*=agentCard]")).toHaveLength(3);
+  },
+};
+
+/** The empty state that advises: a catalogue tool with no official server listed (« Adobe »), the ways round it. */
+export const McpListMissing: Story = {
+  render: (_args, context) => <McpListView lang={context.globals.lang} rows={MCP_ROWS(context.globals.lang)} shelves={[]}
+    params={new URLSearchParams("q=adobe")} setParam={() => undefined} clear={() => undefined} link={link} missing={{ name: "Adobe", href: "/tool/adobe" }} />,
+  play: async ({ canvas, canvasElement, globals }) => {
+    await expect(canvas.getByRole("status")).toHaveTextContent(globals.lang === "en" ? "Adobe has no official server listed here yet." : "Adobe n'a pas encore de serveur officiel recensé ici.");
+    await expect(canvasElement.querySelectorAll("[role=status] a")).toHaveLength(3);
+    // One « Effacer les filtres » at most, and none here: the advice replaces it.
+    await expect(canvas.queryByRole("button", { name: /Effacer les filtres|Clear filters/ })).toBeNull();
   },
 };

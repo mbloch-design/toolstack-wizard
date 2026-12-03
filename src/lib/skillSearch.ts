@@ -49,3 +49,43 @@ export function matchesSkill(query: string, skill: Searchable, categoryTitles: {
   if (hay.includes(q) || answers(q)) return true;
   return q.split(/\s+/).every((word) => hay.includes(word) || answers(word));
 }
+
+/* ── The MCP servers, on the same engine (accents, both languages, the words of a task) ─────────────────────────────── */
+
+export const MCP_TASK_SYNONYMS: { terms: string[]; servers: string[] }[] = [
+  { terms: ["paiement", "paiements", "payment", "payments", "facture", "factures", "invoice", "invoices", "encaisser", "remboursement", "refund", "abonnement", "subscription"], servers: ["stripe-mcp"] },
+  { terms: ["rendez-vous", "rdv", "calendrier", "agenda", "calendar", "meeting", "meetings", "booking", "reservation", "creneau", "slot"], servers: ["calendly-mcp"] },
+  { terms: ["design", "visuel", "visuels", "visual", "maquette", "mockup", "affiche", "flyer", "poster", "presentation", "logo"], servers: ["canva-mcp", "figma-mcp", "figma-mcp-desktop", "miro-mcp"] },
+  { terms: ["trafic", "traffic", "statistiques", "stats", "analytics", "audience", "seo", "referencement", "mots-cles", "keywords", "backlinks"], servers: ["google-analytics-mcp", "ahrefs-mcp"] },
+  { terms: ["client", "clients", "crm", "prospect", "prospects", "contact", "contacts", "vente", "ventes", "sales", "deal", "deals"], servers: ["hubspot-mcp", "airtable-mcp"] },
+  { terms: ["notes", "note", "wiki", "documents", "document", "base de donnees", "database", "knowledge"], servers: ["notion-mcp", "airtable-mcp"] },
+  { terms: ["reseaux sociaux", "social", "posts", "post", "publication", "publier", "linkedin", "instagram"], servers: ["buffer-mcp", "hubspot-mcp"] },
+  { terms: ["automatisation", "automation", "workflow", "workflows", "zap", "scenario", "scenarios", "integration", "integrations"], servers: ["zapier-mcp", "make-mcp"] },
+  { terms: ["formulaire", "formulaires", "form", "forms", "sondage", "survey", "questionnaire"], servers: ["tally-mcp"] },
+  { terms: ["site", "sites", "website", "web", "cms", "boutique en ligne"], servers: ["webflow-mcp", "shopify-mcp"] },
+  { terms: ["boutique", "shop", "store", "e-commerce", "ecommerce", "commande", "commandes", "orders", "produit", "produits", "products"], servers: ["shopify-mcp"] },
+  { terms: ["message", "messages", "chat", "equipe", "team", "discussion", "slack"], servers: ["slack-mcp"] },
+  { terms: ["tache", "taches", "tasks", "projet", "projets", "projects", "gestion de projet", "project management"], servers: ["clickup-mcp", "notion-mcp", "airtable-mcp", "miro-mcp"] },
+];
+
+/** The « Essaie » chips of the MCP hub: the label and the search sent, in each language. Every one must find at least one server. */
+export const MCP_TRY_CHIPS = [
+  { fr: "Notion", en: "Notion", qFr: "notion", qEn: "notion" },
+  { fr: "paiements", en: "payments", qFr: "paiements", qEn: "payments" },
+  { fr: "rendez-vous", en: "meetings", qFr: "rendez-vous", qEn: "meetings" },
+  { fr: "visuels", en: "visuals", qFr: "visuels", qEn: "visuals" },
+  { fr: "stats de trafic", en: "traffic stats", qFr: "trafic", qEn: "traffic" },
+  { fr: "clients", en: "clients", qFr: "clients", qEn: "clients" },
+] as const;
+
+type SearchableServer = { slug: string; name: string; publisher: string; host_tool: string; category?: string | null; summary: { fr: string; en: string }; card?: { fr: string; en: string } };
+
+/** Does this server answer the search? Same rule as for the skills: every word is in what the server says, or is a synonym of a task it answers. */
+export function matchesServer(query: string, server: SearchableServer, toolName = ""): boolean {
+  const q = norm(query);
+  if (!q) return true;
+  const hay = norm([server.slug, server.name, server.publisher, server.host_tool, toolName, server.category ?? "", server.summary.fr, server.summary.en, server.card?.fr, server.card?.en].filter(Boolean).join(" "));
+  const answers = (phrase: string) => MCP_TASK_SYNONYMS.some((group) => group.servers.includes(server.slug) && group.terms.some((term) => term === phrase || (phrase.length >= 3 && (term.startsWith(phrase) || (phrase.startsWith(term) && term.length >= 3)))));
+  if (hay.includes(q) || answers(q)) return true;
+  return q.split(/\s+/).every((word) => hay.includes(word) || answers(word));
+}

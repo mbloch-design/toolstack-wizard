@@ -35,6 +35,7 @@ const AgentSheetPage = lazy(() => import("@/pages/AgentSheetPage"));
 const SkillsEntryPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillsEntryPage })));
 const SkillsHubPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillsHubPage })));
 const SkillsListPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillsListPage })));
+const McpListPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.McpListPage })));
 const SkillNeedPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillNeedPage })));
 const AgentsHubPage = lazy(() => import("@/pages/AgentsHomePage"));
 const SkillKitPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillKitPage })));
@@ -246,6 +247,7 @@ export const AppRoutes = () => {
       <Route path="skills" element={<SkillsHubPage />} />
       <Route path="skills/start" element={<SkillsEntryPage />} />
       <Route path="skills/all" element={<SkillsListPage />} />
+      <Route path="mcp/all" element={<McpListPage />} />
       <Route path="skills/needs/:id" element={<SkillNeedPage />} />
       <Route path="skills/kits/:id" element={<SkillKitPage />} />
       <Route path="skills/vendors/:id" element={<SkillVendorPage />} />

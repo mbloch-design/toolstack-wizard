@@ -8,9 +8,9 @@ import type { Lang, McpSheet, Pair, SkillSheet } from "./agents";
 import { agentsFaqLd } from "./agentsFaq";
 
 export const AGENTS_SEO_BASE = "https://tooltrim.com";
-export type AgentsView = "all" | "mcp" | "skills" | "skills-all";
+export type AgentsView = "all" | "mcp" | "mcp-all" | "skills" | "skills-all";
 /** « skills » is the guide's entry page (R4, 26/11/2026); « skills-all » is the list of the vendors' skills. */
-export const AGENTS_PATHS: Record<AgentsView, string> = { all: "agents", mcp: "mcp", skills: "skills", "skills-all": "skills/all" };
+export const AGENTS_PATHS: Record<AgentsView, string> = { all: "agents", mcp: "mcp", "mcp-all": "mcp/all", skills: "skills", "skills-all": "skills/all" };
 /** The script ids the prerender writes and the pages replace. */
 export const AGENTS_JSONLD_ID = "agents-jsonld";
 export const AGENT_SHEET_JSONLD_ID = "agent-sheet-jsonld";
@@ -24,6 +24,7 @@ export const AGENTS_LABELS: Record<AgentsView, Pair> = {
   mcp: { fr: "Serveurs MCP officiels", en: "Official MCP servers" },
   skills: { fr: "Les skills", en: "Skills" },
   "skills-all": { fr: "Tous les skills", en: "All skills" },
+  "mcp-all": { fr: "Tous les serveurs MCP", en: "All MCP servers" },
 };
 
 /** « de Notion », « d'Ahrefs »: French elision before a vowel or a mute h. */
@@ -42,6 +43,7 @@ const INDEX_TITLES: Record<AgentsView, (n: number) => Pair> = {
   mcp: (n) => ({ fr: `Serveurs MCP officiels : ${n} outils comparés`, en: `Official MCP servers: ${n} tools compared` }),
   skills: () => ({ fr: "Les skills : par tâche, avec un niveau de sécurité", en: "Skills: by task, with a security level" }),
   "skills-all": () => ({ fr: "Tous les skills : par tâche, avec un niveau de sécurité", en: "All skills: by task, with a security level" }),
+  "mcp-all": (n) => ({ fr: `Tous les serveurs MCP : ${n} outils, avec leurs droits`, en: `All MCP servers: ${n} tools, with their rights` }),
 };
 const INDEX_DESCRIPTIONS: Record<AgentsView, (n: number) => Pair> = {
   all: () => ({
@@ -56,6 +58,10 @@ const INDEX_DESCRIPTIONS: Record<AgentsView, (n: number) => Pair> = {
     fr: "Des skills pour que ton IA fasse mieux tes devis, comptes rendus et présentations : chaque skill est analysé et reçoit un niveau de sécurité.",
     en: "Skills so your AI does your quotes, reports and decks better: each skill is analysed and given a security level before it is shown.",
   }),
+  "mcp-all": (n) => ({
+    fr: `Cherche parmi les ${n} serveurs MCP officiels : ce que ton assistant peut y lire, modifier, supprimer ou payer, et comment les brancher.`,
+    en: `Search the ${n} official MCP servers: what your assistant can read, change, delete or pay there, and how to plug them in.`,
+  }),
   "skills-all": (n) => ({
     fr: `${n} skills officiels publiés par les éditeurs : des modes d'emploi que Claude Code, Cursor ou Codex suivent pour mieux travailler dans leur outil.`,
     en: `${n} official skills published by vendors: instructions that Claude Code, Cursor or Codex follow to work better in their tool, with how to add each.`,
@@ -68,6 +74,7 @@ export type TrailStep = { label: string; path?: string };
 export function agentsTrail(lang: Lang, view: AgentsView, leaf?: string): TrailStep[] {
   const hub = { label: pick(lang, AGENTS_LABELS.all), path: "/agents" };
   if (view === "all") return [{ label: hub.label }];
+  if (view === "mcp-all") return [hub, { label: pick(lang, AGENTS_LABELS.mcp), path: "/mcp" }, { label: pick(lang, AGENTS_LABELS["mcp-all"]) }];
   if (view === "skills-all") return [hub, { label: pick(lang, AGENTS_LABELS.skills), path: "/skills" }, { label: pick(lang, AGENTS_LABELS["skills-all"]) }];
   const index = { label: pick(lang, AGENTS_LABELS[view]), path: `/${AGENTS_PATHS[view]}` };
   return leaf ? [hub, index, { label: leaf }] : [hub, { label: index.label }];
