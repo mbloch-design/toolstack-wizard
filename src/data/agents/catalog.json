@@ -16,7 +16,7 @@
         "en": "The monthly SEO report, with no spreadsheet."
       },
       "meta_description": {
-        "fr": "Ahrefs dans Claude ou ChatGPT, l'avis d'un free : le bilan SEO du mois sans export, les liens des concurrents à démarcher. Des questions courtes, précises.",
+        "fr": "Ahrefs dans Claude ou ChatGPT : le bilan SEO du mois sans export, les liens des concurrents à démarcher. L'avis d'un freelance : questions précises.",
         "en": "Ahrefs in Claude or ChatGPT, a freelancer's view: the monthly SEO report with no export, competitor links to pitch. Keep each question short and precise."
       },
       "examples": [
@@ -377,7 +377,7 @@
         "en": "Your bases queried in plain language."
       },
       "meta_description": {
-        "fr": "Airtable dans Claude, ChatGPT ou Gemini : tes relances clients et prospects gérées en langage courant. L'avis d'un free : n'ouvre que les bases utiles.",
+        "fr": "Airtable dans Claude, ChatGPT ou Gemini : tes relances clients et prospects gérées en langage courant. L'avis d'un freelance : n'ouvre que tes bases.",
         "en": "Airtable in Claude, ChatGPT or Gemini: client follow-ups and new leads handled in plain language. Our freelancer's advice: open only the bases it needs."
       },
       "examples": [
@@ -1069,7 +1069,7 @@
         "en": "Your contact list and campaigns, by chat."
       },
       "meta_description": {
-        "fr": "Brevo dans Claude ou ChatGPT : un contact ajouté, un brouillon de campagne, tes offres suivies. L'avis d'un free sur ce que l'assistant peut envoyer.",
+        "fr": "Brevo dans Claude ou ChatGPT : un contact ajouté, un brouillon de campagne, tes offres suivies. L'avis d'un freelance sur ce que l'assistant peut envoyer.",
         "en": "Brevo in Claude or ChatGPT: a contact added, a campaign draft, your deals tracked. A freelancer's view on what the assistant can actually send for you."
       },
       "examples": [
@@ -1396,7 +1396,7 @@
         "en": "Your post drafted and queued. You review it."
       },
       "meta_description": {
-        "fr": "Buffer dans Claude ou ChatGPT : le post de la semaine rédigé, mis en file, relu par toi. L'avis d'un free : une confirmation avant chaque publication.",
+        "fr": "Buffer dans Claude ou ChatGPT : le post de la semaine rédigé, mis en file, relu par toi. L'avis d'un freelance : une confirmation avant chaque publication.",
         "en": "Buffer in Claude or ChatGPT: this week's post drafted, queued and waiting for your review. A freelancer's advice: keep a confirmation before each post."
       },
       "examples": [
@@ -1929,7 +1929,7 @@
         "en": "Your open slots found in one sentence."
       },
       "meta_description": {
-        "fr": "Calendly dans Claude ou ChatGPT : des créneaux à proposer au client, ta semaine résumée. L'avis d'un free : l'assistant peut annuler, garde la main.",
+        "fr": "Calendly dans Claude ou ChatGPT : des créneaux à proposer au client, ta semaine résumée. L'avis d'un freelance : l'assistant peut annuler, garde la main.",
         "en": "Calendly in Claude or ChatGPT: offer open slots to a client, get your week summed up. A freelancer's view: the assistant can cancel, so stay in control."
       },
       "examples": [
@@ -3200,7 +3200,7 @@
         "en": "Delays spotted, hours ready for the invoice."
       },
       "meta_description": {
-        "fr": "ClickUp dans Claude ou ChatGPT : retards repérés, heures prêtes pour la facture, tâches créées. L'avis d'un free : l'assistant écrit en ton nom, valide.",
+        "fr": "ClickUp dans Claude ou ChatGPT : retards repérés, heures prêtes à facturer, tâches créées. L'avis d'un freelance : il écrit en ton nom, relis avant.",
         "en": "ClickUp in Claude or ChatGPT: delays spotted, hours ready for the invoice, tasks created. A freelancer's view: the assistant writes as you, so approve."
       },
       "examples": [
@@ -5074,7 +5074,7 @@
         "en": "The monthly review, if a terminal is fine by you."
       },
       "meta_description": {
-        "fr": "Google Analytics dans Claude : le bilan du mois et le trafic en direct, en lecture seule. L'avis d'un free : utile si un terminal ne te fait pas peur.",
+        "fr": "Google Analytics dans Claude : le bilan du mois et le trafic en direct, en lecture seule. L'avis d'un freelance : utile si un terminal ne te fait pas peur.",
         "en": "Google Analytics in Claude: the monthly review and live traffic, read only, in plain words. A freelancer's view: worth it if a terminal doesn't scare you."
       },
       "examples": [
@@ -5479,8 +5479,8 @@
         "en": "Your mail, calendar and Drive, within reach."
       },
       "meta_description": {
-        "fr": "Gmail, Drive et Agenda dans Claude en un clic, avec ton accord avant chaque envoi. L'installation technique reste en option. L'avis d'un free.",
-        "en": "Gmail, Drive and Calendar in Claude in one click, with your approval before each send. The technical setup stays optional. A freelancer's view."
+        "fr": "Gmail, Drive et Agenda dans Claude en un clic : il lit, prépare et envoie sur ton accord, sauf en mode Auto. L'avis d'un freelance, sans jargon.",
+        "en": "Gmail, Drive and Calendar in Claude in one click: it reads, drafts and sends with your approval, except in Auto mode. A freelancer's view, no jargon."
       },
       "examples": [
         {
@@ -6439,7 +6439,7 @@
         "en": "Your scenarios run from one sentence."
       },
       "meta_description": {
-        "fr": "Make dans Claude : tes scénarios lancés en une phrase, la facture client partie sans ouvrir Make. L'avis d'un free : sans scénario prêt, rien à lancer.",
+        "fr": "Make dans Claude : tes scénarios lancés en une phrase, la facture client partie sans ouvrir Make. L'avis d'un freelance : sans scénario prêt, rien à faire.",
         "en": "Make in Claude: your scenarios run in one sentence, the client invoice sent without opening Make. A freelancer's view: no scenario ready, nothing to run."
       },
       "examples": [
@@ -7625,7 +7625,7 @@
         "en": "Your AI finds and sums up your Notion pages."
       },
       "meta_description": {
-        "fr": "Notion dans Claude, ChatGPT ou Gemini : l'historique d'un client avant l'appel, tes relances d'impayés prêtes. L'avis d'un free, sans payer Notion AI.",
+        "fr": "Notion dans Claude, ChatGPT ou Gemini : l'historique d'un client avant l'appel, tes relances d'impayés prêtes. L'avis d'un freelance, sans payer Notion AI.",
         "en": "Notion in Claude, ChatGPT or Gemini: a client's history before the call, unpaid-invoice follow-ups ready. A freelancer's view, no Notion AI plan needed."
       },
       "examples": [
@@ -8497,7 +8497,7 @@
         "en": "Your Pennylane figures, read-only."
       },
       "meta_description": {
-        "fr": "Pennylane dans Claude ou ChatGPT : tes factures en retard, ta TVA, ton résultat en une question. Lecture seule, rien n'est modifié. L'avis d'un free.",
+        "fr": "Pennylane dans Claude ou ChatGPT : tes factures en retard, ta TVA, ton résultat en une question. Lecture seule, rien n'est modifié. L'avis d'un freelance.",
         "en": "Pennylane in Claude or ChatGPT: your late invoices, your VAT, your results in one question. Read-only, nothing is changed. A freelancer's view."
       },
       "examples": [
@@ -8819,7 +8819,7 @@
         "en": "Your call notes become CRM records."
       },
       "meta_description": {
-        "fr": "Pipedrive dans Claude ou ChatGPT : tes notes d'appel en fiches, ton pipeline en une réponse, sur tous les forfaits. L'avis d'un free, sans jargon.",
+        "fr": "Pipedrive dans Claude ou ChatGPT : tes notes d'appel en fiches, ton pipeline en une réponse, sur tous les forfaits. L'avis d'un freelance, sans jargon.",
         "en": "Pipedrive in Claude or ChatGPT: your call notes turned into records, your pipeline in one answer, on every plan. A freelancer's view, no jargon."
       },
       "examples": [
@@ -9458,7 +9458,7 @@
         "en": "Your unpaid invoices, listed in the chat."
       },
       "meta_description": {
-        "fr": "Qonto dans Claude ou ChatGPT : tes impayés listés, une facture préparée en brouillon. L'assistant ne lance aucun virement. L'avis d'un free, sans jargon.",
+        "fr": "Qonto dans Claude ou ChatGPT : tes impayés listés, une facture préparée en brouillon, aucun virement lancé par l'assistant. L'avis d'un freelance.",
         "en": "Qonto in Claude or ChatGPT: your unpaid invoices listed, an invoice drafted. The assistant starts no transfer. A freelancer's view, no jargon."
       },
       "examples": [
@@ -10547,7 +10547,7 @@
         "en": "The client thread or the lost file, found."
       },
       "meta_description": {
-        "fr": "Slack dans ton assistant IA : un fil client rattrapé, le fichier égaré retrouvé sans défiler. L'avis d'un free : chaque envoi passe par ton accord.",
+        "fr": "Slack dans ton assistant IA : un fil client rattrapé, le fichier égaré retrouvé sans défiler. L'avis d'un freelance : chaque envoi passe par ton accord.",
         "en": "Slack in your AI assistant: a client thread caught up, the lost file found without scrolling. A freelancer's view: every message waits for your approval."
       },
       "examples": [
@@ -11887,7 +11887,7 @@
         "en": "Your CMS tidied, broken links tracked down."
       },
       "meta_description": {
-        "fr": "Webflow dans Claude ou ChatGPT : l'article de blog en place, les liens cassés traqués. L'avis d'un free : vois toujours ce qui a changé avant de publier.",
+        "fr": "Webflow dans Claude ou ChatGPT : l'article de blog en place, les liens cassés traqués. L'avis d'un freelance : vois ce qui change avant de publier.",
         "en": "Webflow in Claude or ChatGPT: the blog post in place, broken links hunted down. A freelancer's view: always see what changed before you publish the site."
       },
       "examples": [

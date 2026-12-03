@@ -32,7 +32,7 @@ describe("skills (step 5)", () => {
     const everyone = skills.filter(forEveryone).map((skill) => skill.slug).sort();
     // R4 (26/11/2026): Word, Excel and PowerPoint are for everyone too: nothing to install.
     // The eight skills of the scouting (26/11/2026) have nothing to install either.
-    expect(everyone).toEqual(["canva-create-flyer", "canva-resize-for-social-media", "design-critique", "docx", "notion-knowledge-capture", "notion-skills", "pdf", "pptx", "seo-audit", "status-report", "theme-factory", "xlsx", "zapier-build-workflows", "zapier-onboarding"]);
+    expect(everyone).toEqual(["canva-create-flyer", "canva-resize-for-social-media", "design-critique", "docx", "notion-knowledge-capture", "notion-skills", "pdf", "pptx", "seo-audit", "skill-creator", "status-report", "theme-factory", "xlsx", "zapier-build-workflows", "zapier-onboarding"]);
   });
 });
 
