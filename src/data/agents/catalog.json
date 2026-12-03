@@ -14735,6 +14735,21 @@
           }
         ]
       },
+      "summary_points": [
+        {
+          "fr": "Il transforme une page de consignes en skill : un réglage dans Notion lui donne ce statut.",
+          "en": "It turns an instructions page into a skill: one setting in Notion gives it that status."
+        },
+        {
+          "fr": "Il part d'une page que tu as déjà, dont le contenu ne change pas.",
+          "en": "It starts from a page you already have, whose content does not change."
+        },
+        {
+          "fr": "Il n'applique la page que si ta demande s'y rapporte, et retrouve ses fichiers joints.",
+          "en": "It only applies the page when your request relates to it, and finds its attached files."
+        }
+      ],
+      "layout": "directory",
       "host_name": "Notion"
     },
     {
@@ -15423,6 +15438,21 @@
         ]
       },
       "linked_tool": "powerpoint",
+      "summary_points": [
+        {
+          "fr": "Il crée une présentation à partir d'un thème, de modèles de diapositives et de zones de texte.",
+          "en": "It creates a presentation from a theme, slide templates and text boxes."
+        },
+        {
+          "fr": "Il retouche une présentation existante ou un modèle de ta marque.",
+          "en": "It edits an existing presentation or a template of your brand."
+        },
+        {
+          "fr": "Il lit le contenu d'une présentation, puis la rend en images pour un contrôle visuel.",
+          "en": "It reads a presentation's content, then renders it as images for a visual check."
+        }
+      ],
+      "layout": "directory",
       "host_name": "Claude"
     },
     {
@@ -18887,6 +18917,21 @@
         ]
       },
       "linked_tool": "excel",
+      "summary_points": [
+        {
+          "fr": "Il crée et modifie des classeurs avec formules et mise en forme.",
+          "en": "It creates and edits workbooks with formulas and formatting."
+        },
+        {
+          "fr": "Il contrôle les formules par un recalcul qui signale les erreurs.",
+          "en": "It checks the formulas with a recalculation that flags errors."
+        },
+        {
+          "fr": "Il préfère des formules aux valeurs écrites en dur, et note ses hypothèses.",
+          "en": "It prefers formulas to hard-coded values, and notes its assumptions."
+        }
+      ],
+      "layout": "directory",
       "host_name": "Claude"
     },
     {

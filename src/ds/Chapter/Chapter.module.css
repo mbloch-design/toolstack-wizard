@@ -123,3 +123,8 @@
   align-items: center;
   justify-content: space-between;
 }
+
+/* A page that is a tool (the skills' list): 48 from the head to the work, not a chapter gap. */
+.chapters[data-tight] {
+  gap: var(--tt-space-12);
+}

@@ -1,0 +1,47 @@
+/*
+ * The skills' search (R4, 03/12/2026): never literal. It ignores accents and case, looks in the name, the description,
+ * the publisher, the category and the tags in both languages (a French word finds on the English page, and the other
+ * way round), and knows the words a freelancer uses for a task: « présentation », « deck », « pitch » all lead to
+ * PowerPoint. The same dictionary feeds the « Essaie » chips of the hub, each of which must return a result.
+ */
+
+export const norm = (text: string) => text.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase().trim();
+
+/** The words for one task, in French and English, and the skills that answer it. */
+export const TASK_SYNONYMS: { terms: string[]; skills: string[] }[] = [
+  { terms: ["presentation", "presentations", "deck", "pitch", "slides", "slide", "diapositive", "diaporama", "powerpoint", "client deck", "presentation client"], skills: ["pptx"] },
+  { terms: ["devis", "facture", "factures", "invoice", "invoices", "quote", "quotes", "proposition", "proposal", "contrat", "contract", "budget"], skills: ["docx", "xlsx"] },
+  { terms: ["compte rendu", "reunion", "notes", "note", "report", "meeting", "status", "point d'avancement", "minutes", "avancement"], skills: ["status-report", "notion-knowledge-capture"] },
+  { terms: ["flyer", "flyers", "affiche", "affiches", "visuel", "visuels", "visual", "poster", "reseaux sociaux", "social media"], skills: ["canva-create-flyer", "canva-resize-for-social-media"] },
+  { terms: ["seo", "referencement", "audit", "mots-cles", "keywords"], skills: ["seo-audit"] },
+  { terms: ["excel", "tableau", "tableur", "spreadsheet", "classeur", "workbook", "excel sheet", "tableau excel"], skills: ["xlsx"] },
+  { terms: ["pdf", "formulaire", "form", "scan"], skills: ["pdf"] },
+  { terms: ["word", "document", "documents", "lettre", "letter"], skills: ["docx"] },
+  { terms: ["theme", "themes", "couleurs", "colors", "charte", "brand", "design", "maquette", "mockup", "mise en forme", "formatting"], skills: ["theme-factory", "design-critique"] },
+  { terms: ["publier", "mise en ligne", "publishing", "publish", "webflow"], skills: ["webflow-safe-publish"] },
+];
+
+/** The « Essaie » chips of the hub: the label and the search sent, in each language. Every one must find at least one skill. */
+export const TRY_CHIPS = [
+  { fr: "devis", en: "quote", qFr: "devis", qEn: "quote" },
+  { fr: "facture", en: "invoice", qFr: "facture", qEn: "invoice" },
+  { fr: "compte rendu", en: "report", qFr: "compte rendu", qEn: "report" },
+  { fr: "présentation client", en: "client deck", qFr: "présentation", qEn: "presentation" },
+  { fr: "tableau Excel", en: "Excel sheet", qFr: "excel", qEn: "excel" },
+  { fr: "PDF", en: "PDF", qFr: "pdf", qEn: "pdf" },
+  { fr: "contrat", en: "contract", qFr: "contrat", qEn: "contract" },
+  { fr: "thème de marque", en: "brand theme", qFr: "thème", qEn: "theme" },
+] as const;
+
+type Searchable = { slug: string; name: string; display_name?: { fr: string; en: string }; publisher: string; category: string | null; summary: { fr: string; en: string }; tags?: { fr: string; en: string }[] };
+
+/** Does this skill answer the search? Every word must be found in what the skill says, or be a synonym of a task the skill answers. */
+export function matchesSkill(query: string, skill: Searchable, categoryTitles: { fr: string; en: string }[] = []): boolean {
+  const q = norm(query);
+  if (!q) return true;
+  const hay = norm([skill.slug, skill.name, skill.display_name?.fr, skill.display_name?.en, skill.summary.fr, skill.summary.en, skill.publisher, skill.category ?? "",
+    ...categoryTitles.flatMap((c) => [c.fr, c.en]), ...(skill.tags ?? []).flatMap((tag) => [tag.fr, tag.en])].filter(Boolean).join(" "));
+  const answers = (phrase: string) => TASK_SYNONYMS.some((group) => group.skills.includes(skill.slug) && group.terms.some((term) => term === phrase || (phrase.length >= 3 && (term.startsWith(phrase) || phrase.startsWith(term) && term.length >= 3))));
+  if (hay.includes(q) || answers(q)) return true;
+  return q.split(/\s+/).every((word) => hay.includes(word) || answers(word));
+}

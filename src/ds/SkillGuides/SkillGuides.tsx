@@ -8,6 +8,7 @@ import Tabs from "../Tabs/Tabs";
 import Fold from "../Fold/Fold";
 import Prompt from "../Prompt/Prompt";
 import Chapter, { Chapters } from "../Chapter/Chapter";
+import { TRY_CHIPS, matchesSkill } from "@/lib/skillSearch";
 import SituationArt, { type SceneId } from "../Situation/SituationArt";
 // The same wide chapters and grey cards as the sheets: their stylesheet, not a copy of it.
 import styles from "../AgentSheet/AgentSheet.module.css";
@@ -296,11 +297,6 @@ export function SkillKitView({ lang, kit, first, next, link, reportHref, mcpBloc
   );
 }
 
-const TRY = [
-  { q: "devis", fr: "devis", en: "quote" }, { q: "facture", fr: "facture", en: "invoice" }, { q: "compte rendu", fr: "compte rendu", en: "report" },
-  { q: "présentation", fr: "présentation client", en: "client deck" }, { q: "excel", fr: "tableau Excel", en: "Excel sheet" }, { q: "pdf", fr: "PDF", en: "PDF" },
-  { q: "word", fr: "contrat", en: "contract" }, { q: "publier", fr: "mise en ligne", en: "publishing" },
-];
 
 export type HubCategory = { id: string; title: Pair; lead: Pair; count: number };
 
@@ -349,7 +345,7 @@ export function SkillsHubView({ lang, categories, link, onSearch, command, share
             </form>
             <div className={styles.hubTry}>
               <span className={styles.hubLabel}>{t("Essaie :", "Try:")}</span>
-              <ul className={styles.chips} aria-label={t("Essayer", "Try")}>{TRY.slice(0, 6).map((item) => <li key={item.q}>{link(`/skills/all?q=${encodeURIComponent(item.q)}`, styles.chipLink, lang === "en" ? item.en : item.fr)}</li>)}</ul>
+              <ul className={styles.chips} aria-label={t("Essayer", "Try")}>{TRY_CHIPS.slice(0, 6).map((item) => <li key={item.qFr}>{link(`/skills/all?q=${encodeURIComponent(lang === "en" ? item.qEn : item.qFr)}`, styles.chipLink, lang === "en" ? item.en : item.fr)}</li>)}</ul>
             </div>
             <div className={styles.hubActions}>
               {link("/skills/all", buttonAttrs("primary").className, <>{t("Voir tous les skills", "Browse all skills")}<LinkArrow shown /></>, buttonAttrs("primary"))}
@@ -574,7 +570,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
 }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const [open, setOpen] = useState(false);
-  const q = (params.get("q") ?? "").toLowerCase();
+  const q = params.get("q") ?? "";
   const category = params.get("category") ?? "";
   const works = params.get("works") ?? "";
   const level = params.get("niveau") ?? "";
@@ -583,8 +579,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
   const cat = categories.find((c) => c.id === category);
   type Filters = { cat: string; works: string; level: string };
   const passes = (skill: ListSkill, f: Filters) => {
-    const title = `${skill.display_name ? say(lang, skill.display_name) : skill.name} ${say(lang, skill.summary)} ${skill.publisher}`.toLowerCase();
-    if (q && !q.split(/\s+/).every((word) => title.includes(word))) return false;
+    if (q && !matchesSkill(q, skill, categories.filter((x) => x.skills.includes(skill.slug) || (skill.category !== null && x.legacy.includes(skill.category))).map((x) => x.title))) return false;
     const c = categories.find((x) => x.id === f.cat);
     if (c && !(c.skills.includes(skill.slug) || (skill.category !== null && c.legacy.includes(skill.category)))) return false;
     if (f.works && !worksWith(skill).has(f.works)) return false;
@@ -612,14 +607,14 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
   const visibleCategories = categories.filter((c) => skills.some((skill) => (withDev || skill.listed !== false) && (c.skills.includes(skill.slug) || (skill.category !== null && c.legacy.includes(skill.category)))));
   return (
     <div className={styles.sheet} data-agent-sheet="skills-list">
-      <Chapters>
+      <Chapters tight>
         <Chapter chapter="head" as="header">
           <h1 className={styles.title}>{cat ? say(lang, cat.title) : t("Tous les skills", "All skills")}</h1>
           <p className={styles.lead}>{t("Cherche un skill et regarde son niveau de sécurité avant de l'installer.", "Search for a skill and look at its security level before installing it.")}</p>
         </Chapter>
         <Chapter chapter="list" width="wide">
-          <p className={styles.trust} aria-live="polite">{skillCount(shown.length)}</p>
           <div className={styles.listCols}>
+            <p className={`${styles.trust} ${styles.listCount}`} aria-live="polite">{skillCount(shown.length)}</p>
             <aside className={styles.filters} aria-label={t("Filtres", "Filters")}>
               <h2 className={styles.srOnly}>{t("Filtres", "Filters")}</h2>
               <button type="button" className={`${styles.chip} ${styles.filterOpen}`} aria-expanded={open} onClick={() => setOpen(!open)}>{t("Filtres", "Filters")}{active > 0 ? ` (${active})` : ""}</button>
@@ -642,15 +637,17 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
                   <div className={styles.filterChips}>{option("niveau", "level", "", t("Tous", "All"), level)}{(["safe", "review", "careful"] as const).map((id) => option("niveau", "level", id, say(lang, SAFETY_WORDS[id].label), level))}</div>
                 </Fold>
                 <label className={styles.filterChoice}><input type="checkbox" checked={withDev} onChange={(event) => setParam("dev", event.target.checked ? "1" : "")} />{t("Afficher les skills pour développeurs", "Show the skills for developers")}</label>
-                {active > 0 && <TextButton tone="quiet" onClick={clear}>{t("Effacer les filtres", "Clear filters")}</TextButton>}
+                {active > 0 && shown.length > 0 && <TextButton tone="quiet" onClick={clear}>{t("Effacer les filtres", "Clear filters")}</TextButton>}
               </div>
             </aside>
-            <div>
+            <div className={styles.listResults}>
               <h2 className={styles.srOnly}>{t("Résultats", "Results")}</h2>
               {shown.length === 0 ? (
                 <div className={styles.emptyState} role="status">
                   <p className={styles.reading}>{t("Aucun skill ne correspond.", "No skill matches.")}</p>
                   <Button variant="secondary" onClick={clear}>{t("Effacer les filtres", "Clear filters")}</Button>
+                  <p className={styles.meta}>{t("Ou essaie une recherche courante :", "Or try a popular search:")}</p>
+                  <ul className={styles.chips} aria-label={t("Recherches courantes", "Popular searches")}>{TRY_CHIPS.slice(0, 3).map((item) => <li key={item.qFr}>{link(`/skills/all?q=${encodeURIComponent(lang === "en" ? item.qEn : item.qFr)}`, styles.chipLink, lang === "en" ? item.en : item.fr)}</li>)}</ul>
                 </div>
               ) : cardOf ? <AgentCards lang={lang} variant="refined" link={link} cards={shown.map(cardOf)} /> : (
               <ul className={styles.results}>
