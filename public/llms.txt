@@ -77,14 +77,15 @@ The 1251 records of llms-full.txt are also published split by category family, s
 ## AI Agents: MCP Servers and Skills
 
 - [AI tools hub (FR)](https://tooltrim.com/fr/agents) · [EN](https://tooltrim.com/en/agents)
-- [Official MCP servers (FR)](https://tooltrim.com/fr/mcp) · [EN](https://tooltrim.com/en/mcp) — 19 sheets, each with a freelancer's advice: verdict, situations, tips and pitfalls.
-- [Official skills (FR)](https://tooltrim.com/fr/skills) · [EN](https://tooltrim.com/en/skills) — 71 sheets.
+- [Official MCP servers (FR)](https://tooltrim.com/fr/mcp) · [EN](https://tooltrim.com/en/mcp) — 24 sheets, each with a freelancer's advice: verdict, situations, tips and pitfalls.
+- [Official skills (FR)](https://tooltrim.com/fr/skills) · [EN](https://tooltrim.com/en/skills) — 72 sheets.
 - MCP server sheet: `https://tooltrim.com/{lang}/mcp/{slug}`
 - Skill sheet: `https://tooltrim.com/{lang}/skills/{slug}`
 - The full advice of every MCP sheet, in English and French, is at the top of https://tooltrim.com/llms-full.txt, before the tool catalogue.
 
 - [Ahrefs MCP](https://tooltrim.com/en/mcp/ahrefs-mcp): Do you already pay for Ahrefs and lose time exporting tables for clients? Plug your assistant into it: it queries keywords, links and rankings for you. Every question draws on your plan's units, so keep requests short and precise.
 - [Airtable MCP server](https://tooltrim.com/en/mcp/airtable-mcp): If your clients, projects or content live in Airtable, plug your assistant into it: it searches, adds and updates your records in plain language. Only give it access to the bases it needs, because it can also delete whole tables.
+- [Brevo MCP](https://tooltrim.com/en/mcp/brevo-mcp): Are your contact list and campaigns in Brevo? Plug your assistant into it. It reads, adds and drafts there, and can send SMS and WhatsApp.
 - [Buffer MCP](https://tooltrim.com/en/mcp/buffer-mcp): If you already schedule your posts with Buffer, plug your assistant into it: it drafts, queues and tells you what worked, without switching tabs. Keep the confirmation prompts on, because it can also post right away.
 - [Calendly MCP server](https://tooltrim.com/en/mcp/calendly-mcp): Do your clients already book through Calendly? Plug your assistant into it: it finds your slots, creates a booking link and tells you who you're seeing this week. It can also cancel a meeting, so keep control.
 - [Canva AI Connector](https://tooltrim.com/en/mcp/canva-mcp): If you already make your visuals in Canva, plug your assistant into it: it works with a free account. But it doesn't replace Canva Pro: the advanced features stay paid.
@@ -92,10 +93,14 @@ The 1251 records of llms-full.txt are also published split by category family, s
 - [Figma MCP server (desktop)](https://tooltrim.com/en/mcp/figma-mcp-desktop): For people who code in Claude Code, Cursor or VS Code, with the Figma app open beside. The assistant reads the frame you select, without touching the mock-up. For everything else, Figma recommends its online server.
 - [Figma MCP server (remote)](https://tooltrim.com/en/mcp/figma-mcp): This is the version to pick by default: nothing to install, and it works from Claude and from a code editor. It is the only one that can draw in your files. But writing is in beta: review what it makes before it goes to the client.
 - [Google Analytics MCP server](https://tooltrim.com/en/mcp/google-analytics-mcp): Are you comfortable with a terminal, or can someone set it up for you once? Then it's worth the effort: you ask your traffic questions in plain language. If not, skip it: you need Python, a Google Cloud project and credentials.
+- [Google Workspace MCP](https://tooltrim.com/en/mcp/google-workspace-mcp): Do you want Gmail, Drive and Calendar in Claude? Plug in the built-in connectors, it is one click. Google's own servers, more technical, are an option.
 - [HubSpot MCP server](https://tooltrim.com/en/mcp/hubspot-mcp): Does your sales follow-up live in HubSpot? Plug your assistant into it: it reads contacts and deals and updates your records, even on the free tools. It deletes nothing, and every change waits for your go-ahead.
 - [Make MCP server](https://tooltrim.com/en/mcp/make-mcp): If you already have Make scenarios running, plug your assistant into it: it runs them in one sentence, on every plan. With no scenario ready, it has nothing to run, and letting it edit them takes a paid plan.
 - [Miro MCP Server](https://tooltrim.com/en/mcp/miro-mcp): Do your workshops and project plans live in Miro? Plug your assistant into it, even on the free plan. It sums up your boards and lays down a first draft of frames and notes. It can also share them, so keep those actions in your own hands.
 - [Notion MCP](https://tooltrim.com/en/mcp/notion-mcp): Do your clients and projects already live in Notion? Plug your assistant into it. Your assistant searches, sums up and writes for you, without you paying for Notion AI.
+- [Pennylane MCP](https://tooltrim.com/en/mcp/pennylane-mcp): Is your accounting in Pennylane? Plug your assistant into it. It reads your figures live, with no file export, and touches nothing.
+- [Pipedrive MCP](https://tooltrim.com/en/mcp/pipedrive-mcp): Do your prospects live in Pipedrive and you hate data entry? Plug your assistant into it. Paste your call notes: it fills in the records for you.
+- [Qonto MCP](https://tooltrim.com/en/mcp/qonto-mcp): Do your invoices and payment tracking already live in Qonto? Plug your assistant into it. It reads and drafts, but starts no transfer.
 - [Shopify AI tool integrations](https://tooltrim.com/en/mcp/shopify-mcp): If you sell with Shopify, plug your assistant into it: orders, stock, products and discount codes can be handled from the chat. Refunds, payments and store settings stay off-limits, which makes trying it fairly relaxing.
 - [Slack MCP server](https://tooltrim.com/en/mcp/slack-mcp): If your clients write to you in Slack, plug your assistant into it to find a thread or a file without ten minutes of scrolling. Keep sending behind your approval: the assistant can post in any conversation, under your name.
 - [Stripe MCP](https://tooltrim.com/en/mcp/stripe-mcp): Do you already bill with Stripe? It spots unpaid invoices and prepares invoices and payment links. Careful, it acts on your real account: start in test mode.

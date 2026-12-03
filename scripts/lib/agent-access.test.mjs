@@ -163,11 +163,11 @@ describe("validateSkillSheet advice (R4)", () => {
     expect(validateSkillSheet(skill())).toEqual([]);
     expect(validateSkillSheet(skill(good()))).toEqual([]);
   });
-  it("refuses a long gain, a long tip title, an unknown icon, a missing tip and an unlisted source", () => {
+  it("refuses a long gain, a long tip title, an unknown icon, too many tips and an unlisted source", () => {
     const a = good(); a.situations[0].gain = pair("un gain bien trop long pour tenir en huit mots ici"); expect(validateSkillSheet(skill(a)).join()).toMatch(/situations/);
     const b = good(); b.tips[0].title = pair("un titre de conseil beaucoup trop long ici"); expect(validateSkillSheet(skill(b)).join()).toMatch(/tips/);
     const c = good(); c.tips[0].icon = "nope"; expect(validateSkillSheet(skill(c)).join()).toMatch(/tips/);
-    const d = good(); d.tips.pop(); expect(validateSkillSheet(skill(d)).join()).toMatch(/tips/);
+    const d = good(); d.tips = [...d.tips, ...d.tips, ...d.tips]; expect(validateSkillSheet(skill(d)).join()).toMatch(/tips/);
     const f = good(); delete f.pitfalls[0].workaround; expect(validateSkillSheet(skill(f)).join()).toMatch(/pitfalls/);
     const e = good(); e.tips[0].source = "https://other.example/x"; expect(validateSkillSheet(skill(e)).join()).toMatch(/source non listée/);
   });

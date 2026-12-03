@@ -10,7 +10,7 @@
 
 ## Official MCP servers: a freelancer's advice
 
-19 official MCP server sheets, each with a peer's advice to a freelancer: verdict, everyday situations with a request to try, tips and pitfalls, every item sourced from the vendor's own pages (or flagged as user feedback). Hub: https://tooltrim.com/en/mcp · https://tooltrim.com/fr/mcp
+24 official MCP server sheets, each with a peer's advice to a freelancer: verdict, everyday situations with a request to try, tips and pitfalls, every item sourced from the vendor's own pages (or flagged as user feedback). Hub: https://tooltrim.com/en/mcp · https://tooltrim.com/fr/mcp
 
 ### Ahrefs MCP (Ahrefs)
 
@@ -111,6 +111,45 @@ Sources:
 - https://support.airtable.com/docs/using-the-airtable-mcp-server
 - https://airtable.com/developers/agents/mcp/tools
 - https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities
+
+### Brevo MCP (Brevo)
+
+- Sheet: https://tooltrim.com/en/mcp/brevo-mcp · https://tooltrim.com/fr/mcp/brevo-mcp
+- Publisher: Brevo · checked on 2026-12-03
+
+#### EN
+
+Verdict: Are your contact list and campaigns in Brevo? Plug your assistant into it. It reads, adds and drafts there, and can send SMS and WhatsApp.
+
+Situations:
+- A new contact: Your list up to date, no import. Ask: “Add Claire Martin, claire@example.com, to my Newsletter list.”
+- An email campaign: A draft ready to reread. Ask: “Create a campaign draft announcing my new rate to my clients. Do not send it.”
+- Tracking your deals: Your open deals, at a glance. Ask: “Show me my deals at the Negotiation stage and the latest note on each.”
+
+Tips:
+
+Pitfalls:
+- The key opens everything: The direct-connection key gives full access to your account, for reading and writing alike. Workaround: Prefer signing in with your account. If you take a key, keep it out of the chat.
+- It can really send: It can create and send SMS and WhatsApp campaigns to your contacts. A sent message cannot be recalled. Workaround: Ask for a draft first, reread it, then give the order to send yourself.
+
+#### FR
+
+Verdict : Ta liste de contacts et tes campagnes sont dans Brevo ? Branche ton assistant dessus. Il y lit, ajoute et prépare, et peut envoyer SMS et WhatsApp.
+
+Situations :
+- Un nouveau contact : Ta liste à jour, sans import. Demandez : « Ajoute Claire Martin, claire@exemple.fr, à ma liste Newsletter. »
+- Une campagne e-mail : Un brouillon prêt à relire. Demandez : « Crée un brouillon de campagne pour annoncer mon nouveau tarif à mes clients. Ne l'envoie pas. »
+- Le suivi de tes offres : Tes offres en cours, en clair. Demandez : « Montre-moi mes offres à l'étape Négociation et la dernière note de chacune. »
+
+Conseils :
+
+Pièges :
+- La clé ouvre tout : La clé de connexion directe donne un accès complet à ton compte, en lecture comme en écriture. Parade : Préfère la connexion par ton compte. Si tu prends une clé, garde-la hors de la conversation.
+- Il peut envoyer pour de vrai : Il peut créer et envoyer des campagnes SMS et WhatsApp à tes contacts. Un envoi parti ne se rappelle pas. Parade : Demande d'abord un brouillon, relis-le, puis donne toi-même l'ordre d'envoyer.
+
+Sources:
+- https://developers.brevo.com/docs/mcp-protocol
+- https://developers.brevo.com/docs/brevo-skills
 
 ### Buffer MCP (Buffer)
 
@@ -468,6 +507,48 @@ Sources:
 - https://github.com/googleanalytics/google-analytics-mcp/issues/106
 - https://github.com/googleanalytics/google-analytics-mcp/issues/167
 
+### Google Workspace MCP (Google Workspace)
+
+- Sheet: https://tooltrim.com/en/mcp/google-workspace-mcp · https://tooltrim.com/fr/mcp/google-workspace-mcp
+- Publisher: Google · checked on 2026-12-03
+
+#### EN
+
+Verdict: Do you want Gmail, Drive and Calendar in Claude? Plug in the built-in connectors, it is one click. Google's own servers, more technical, are an option.
+
+Situations:
+- Replying to a client: A reply ready, you reread. Ask: “Find my latest exchange with Dupont and draft a reply. Do not send it.”
+- Booking a meeting: Slots, no back-and-forth. Ask: “Suggest free slots on Thursday afternoon for a one-hour call with Dupont.”
+- Finding a file: The right file, no digging. Ask: “Find in Drive the quote sent to Dupont in March and sum it up in three lines.”
+
+Tips:
+
+Pitfalls:
+- Auto mode acts without asking: In Auto mode, Claude can send or move without asking, unless an automatic check objects. That check can be wrong. Workaround: Stay in manual mode for your client emails.
+- Google's technical setup: Google's servers need a Google Cloud project and an access for your assistant. It is not a button. Workaround: In Claude, take the built-in connectors. Keep Google's option for another assistant.
+
+#### FR
+
+Verdict : Tu veux Gmail, Drive et Agenda dans Claude ? Branche les connecteurs intégrés, c'est un clic. Les serveurs de Google, plus techniques, sont une option.
+
+Situations :
+- Répondre à un client : Une réponse prête, tu relis. Demandez : « Cherche mon dernier échange avec Dupont et prépare un brouillon de réponse. Ne l'envoie pas. »
+- Caler un rendez-vous : Des créneaux, sans aller-retour. Demandez : « Propose-moi des créneaux libres jeudi après-midi pour un appel d'une heure avec Dupont. »
+- Retrouver un fichier : Le bon fichier, sans fouiller. Demandez : « Retrouve dans Drive le devis envoyé à Dupont en mars et résume-le en trois lignes. »
+
+Conseils :
+
+Pièges :
+- Le mode Auto agit sans demander : En mode Auto, Claude peut envoyer ou déplacer sans te demander, sauf si un contrôle automatique s'y oppose. Ce contrôle peut se tromper. Parade : Reste en mode manuel pour tes mails clients.
+- L'installation technique de Google : Les serveurs de Google demandent un projet Google Cloud et un accès pour ton assistant. Ce n'est pas un bouton. Parade : Dans Claude, prends les connecteurs intégrés. Garde l'option de Google pour un autre assistant.
+
+Sources:
+- https://developers.google.com/workspace/guides/configure-mcp-servers
+- https://developers.google.com/workspace/guides/mcp-server-tools
+- https://support.claude.com/en/articles/10166901-use-google-workspace-connectors
+- https://developers.google.com/workspace/guides/quota-pricing
+- https://developers.google.com/workspace/guides/mcp-elicitation
+
 ### HubSpot MCP server (HubSpot)
 
 - Sheet: https://tooltrim.com/en/mcp/hubspot-mcp · https://tooltrim.com/fr/mcp/hubspot-mcp
@@ -669,6 +750,126 @@ Sources:
 - https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities
 - https://community.openai.com/t/trusted-approval-policy-for-repeated-connector-write-actions/1381447
 - https://rahulsrivathsa-website.pages.dev/thoughts/mcp-learnings
+
+### Pennylane MCP (Pennylane)
+
+- Sheet: https://tooltrim.com/en/mcp/pennylane-mcp · https://tooltrim.com/fr/mcp/pennylane-mcp
+- Publisher: Pennylane · checked on 2026-12-03
+
+#### EN
+
+Verdict: Is your accounting in Pennylane? Plug your assistant into it. It reads your figures live, with no file export, and touches nothing.
+
+Situations:
+- Late invoices: Your follow-ups, ranked. Ask: “Get my unpaid client invoices, pick out the late ones and sort them by amount, largest first.”
+- VAT check: Your deadlines in one answer. Ask: “List this year's VAT returns with status, due date and amount payable.”
+- A budget for next year: A starting spreadsheet, to adjust. Ask: “Draft next year's budget from this year's figures, with four percent inflation on external expenses.”
+
+Tips:
+
+Pitfalls:
+- Nothing to write into it: You cannot have it create an invoice or fix an entry. Pennylane says writing is planned for later, with no date. Workaround: Create and fix in Pennylane; the assistant can then reread the result.
+- Your figures leave for the assistant: What the assistant reads goes to its publisher, who handles it under its own rules, not Pennylane's. Workaround: Read your assistant's rules before opening your books to it.
+
+#### FR
+
+Verdict : Ta comptabilité est dans Pennylane ? Branche ton assistant dessus. Il lit tes chiffres en direct, sans exporter de fichier, et ne touche à rien.
+
+Situations :
+- Factures en retard : Tes relances classées par priorité. Demandez : « Récupère mes factures clients non payées, isole celles en retard et classe-les par montant décroissant. »
+- Point sur la TVA : Tes échéances en une réponse. Demandez : « Liste mes déclarations de TVA de l'année avec leur statut, leur échéance et le montant à payer. »
+- Un budget pour l'an prochain : Un tableur de départ, à ajuster. Demandez : « Prépare un budget pour l'an prochain à partir de mes chiffres de cette année, avec quatre pour cent d'inflation sur les charges externes. »
+
+Conseils :
+
+Pièges :
+- Rien à écrire dedans : Tu ne peux pas lui faire créer une facture ni corriger une écriture. Pennylane dit prévoir l'écriture plus tard, sans date. Parade : Crée et corrige dans Pennylane ; l'assistant peut ensuite relire le résultat.
+- Tes chiffres partent chez l'assistant : Ce que l'assistant lit passe chez son éditeur, qui le traite selon ses propres règles, pas celles de Pennylane. Parade : Lis les règles de ton assistant avant de lui ouvrir tes comptes.
+
+Sources:
+- https://www.pennylane.com/fr/mcp
+- https://pennylane-mcp.readme.io/docs/getting-started
+
+### Pipedrive MCP (Pipedrive)
+
+- Sheet: https://tooltrim.com/en/mcp/pipedrive-mcp · https://tooltrim.com/fr/mcp/pipedrive-mcp
+- Publisher: Pipedrive · checked on 2026-12-03
+
+#### EN
+
+Verdict: Do your prospects live in Pipedrive and you hate data entry? Plug your assistant into it. Paste your call notes: it fills in the records for you.
+
+Situations:
+- After a call: Your CRM updated in one sentence. Ask: “Here are my call notes with Sarah Lee, of TechCorp: create the contact, the deal and a follow-up on Friday.”
+- The weekly review: Your priorities for the week. Ask: “Which deals are most likely to close this month, and what is the next step on each?”
+- A new lead: A lead created, no form. Ask: “Create a lead for TechCorp. The contact is Sarah Lee, head of sales.”
+
+Tips:
+
+Pitfalls:
+- It really edits: About a third of uses are writes. The assistant creates and updates real records in your CRM. Workaround: Reread each change: Pipedrive's history lets you find it again.
+- Your data at the assistant: Your assistant's privacy rules also apply to what it reads in your CRM. Workaround: Read those rules before connecting client records.
+
+#### FR
+
+Verdict : Tes prospects vivent dans Pipedrive et tu détestes la saisie ? Branche ton assistant dessus. Colle tes notes d'appel : il remplit les fiches à ta place.
+
+Situations :
+- Après un appel : Ton CRM à jour en une phrase. Demandez : « Voici mes notes d'appel avec Sarah Lee, de TechCorp : crée le contact, l'opportunité et une relance vendredi. »
+- Le point de la semaine : Tes priorités de la semaine. Demandez : « Quelles opportunités ont le plus de chances de se conclure ce mois-ci, et quelle est la prochaine étape de chacune ? »
+- Un nouveau lead : Un lead créé sans formulaire. Demandez : « Crée un lead pour TechCorp. Le contact est Sarah Lee, directrice commerciale. »
+
+Conseils :
+
+Pièges :
+- Il modifie pour de vrai : Environ un tiers des usages sont des écritures. L'assistant crée et met à jour de vraies fiches dans ton CRM. Parade : Relis chaque modification : l'historique de Pipedrive permet de la retrouver.
+- Tes données chez l'assistant : Les règles de confidentialité de ton assistant s'appliquent aussi à ce qu'il lit dans ton CRM. Parade : Lis ces règles avant d'y connecter des fiches de clients.
+
+Sources:
+- https://www.pipedrive.com/en/features/mcp-server
+- https://www.pipedrive.com/en/newsroom/pipedrive-mcp-connector-is-now-available-in-claudes-official-marketplace
+- https://www.pipedrive.com/en/features/mcp-skills
+
+### Qonto MCP (Qonto)
+
+- Sheet: https://tooltrim.com/en/mcp/qonto-mcp · https://tooltrim.com/fr/mcp/qonto-mcp
+- Publisher: Qonto · checked on 2026-12-03
+
+#### EN
+
+Verdict: Do your invoices and payment tracking already live in Qonto? Plug your assistant into it. It reads and drafts, but starts no transfer.
+
+Situations:
+- Unpaid invoices: Your follow-ups, in one list. Ask: “List my unpaid client invoices this quarter, oldest first.”
+- Missing receipts: Your books ready for the accountant. Ask: “Show me last month's transactions over one hundred euros with no receipt attached.”
+- An invoice draft: An invoice ready, you approve. Ask: “Draft an invoice for Dupont: June consulting, 1,200 euros before tax. Do not send it.”
+
+Tips:
+
+Pitfalls:
+- No transfer by the assistant: If you ask for a transfer, it will not do it. At best it prepares a bulk-transfer request. Workaround: Sign the request in Qonto, or make the transfer yourself in the app.
+- Your figures leave for the assistant: What the assistant reads at Qonto goes to its publisher. Qonto cannot take it back, even after you disconnect. Workaround: Use a trusted professional account and open only what you need.
+
+#### FR
+
+Verdict : Tes factures et ton suivi d'encaissements vivent déjà dans Qonto ? Branche ton assistant dessus. Il lit et prépare, mais ne lance aucun virement.
+
+Situations :
+- Factures impayées : Tes relances à faire, en une liste. Demandez : « Liste mes factures clients impayées ce trimestre, de la plus ancienne à la plus récente. »
+- Justificatifs manquants : Ta compta prête pour le comptable. Demandez : « Montre-moi les transactions de plus de cent euros du mois dernier, sans justificatif joint. »
+- Une facture en brouillon : Une facture prête, tu valides. Demandez : « Prépare un brouillon de facture pour Dupont : conseil de juin, 1 200 euros hors taxes. Ne l'envoie pas. »
+
+Conseils :
+
+Pièges :
+- Aucun virement par l'assistant : Si tu lui demandes un virement, il ne le fera pas. Au mieux, il prépare une demande de virements groupés. Parade : Signe la demande dans Qonto, ou fais le virement toi-même dans l'appli.
+- Tes chiffres partent chez l'assistant : Ce que l'assistant lit chez Qonto passe chez son éditeur. Qonto ne peut plus le reprendre, même après la déconnexion. Parade : Utilise un compte professionnel de confiance et n'ouvre que ce qui sert.
+
+Sources:
+- https://docs.qonto.com/mcp/capabilities
+- https://docs.qonto.com/mcp/tools/invoices
+- https://docs.qonto.com/mcp/multi-organization
+- https://docs.qonto.com/mcp/terms-and-disclosures
 
 ### Shopify AI tool integrations (Shopify)
 

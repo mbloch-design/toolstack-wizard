@@ -1,0 +1,638 @@
+{
+  "slug": "pipedrive-mcp",
+  "name": "Pipedrive MCP",
+  "publisher": "Pipedrive",
+  "official": true,
+  "host_tool": "pipedrive",
+  "category": "crm",
+  "summary": {
+    "fr": "Le serveur officiel de Pipedrive ouvre ton CRM à ton assistant : contacts, entreprises, opportunités, leads et activités. Il peut lire, créer et mettre à jour, toujours dans la limite de tes droits. Le connecteur, c'est le lien entre ton assistant et Pipedrive.",
+    "en": "Pipedrive's official server opens your CRM to your assistant: contacts, organizations, deals, leads and activities. It can read, create and update, always within your own rights. The connector is the link between your assistant and Pipedrive."
+  },
+  "card": {
+    "fr": "Tes notes d'appel deviennent des fiches CRM.",
+    "en": "Your call notes become CRM records."
+  },
+  "meta_description": {
+    "fr": "Pipedrive dans Claude ou ChatGPT : tes notes d'appel en fiches, ton pipeline en une réponse, sur tous les forfaits. L'avis d'un free, sans jargon.",
+    "en": "Pipedrive in Claude or ChatGPT: your call notes turned into records, your pipeline in one answer, on every plan. A freelancer's view, no jargon."
+  },
+  "examples": [
+    {
+      "fr": "Voici mes notes d'appel avec Sarah Lee : crée le contact et une relance vendredi.",
+      "en": "Here are my call notes with Sarah Lee: create the contact and a follow-up for Friday."
+    },
+    {
+      "fr": "Quelles opportunités n'ont pas bougé depuis deux semaines ?",
+      "en": "Which deals have not moved in two weeks?"
+    },
+    {
+      "fr": "Crée un lead pour TechCorp, avec Sarah Lee comme contact.",
+      "en": "Create a lead for TechCorp, with Sarah Lee as the contact."
+    }
+  ],
+  "for": {
+    "fr": "Tu suis tes prospects et tes ventes dans Pipedrive, et la saisie te coûte du temps.",
+    "en": "You track your prospects and sales in Pipedrive, and data entry costs you time."
+  },
+  "not_for": {
+    "fr": "Ton suivi de prospects est ailleurs, dans un tableur ou un autre CRM.",
+    "en": "Your prospect tracking lives elsewhere, in a spreadsheet or another CRM."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Tes droits, pas plus",
+        "en": "Your rights, no more"
+      },
+      "icon": "limit",
+      "fr": "Il ne voit et ne modifie que ce que ton compte Pipedrive a le droit de voir et de modifier.",
+      "en": "It only sees and edits what your Pipedrive account may see and edit."
+    },
+    {
+      "title": {
+        "fr": "Tout est dans l'historique",
+        "en": "Everything is logged"
+      },
+      "icon": "log",
+      "fr": "Chaque action de l'assistant est notée dans l'historique des modifications de Pipedrive.",
+      "en": "Every action by the assistant is recorded in Pipedrive's change history."
+    },
+    {
+      "title": {
+        "fr": "Connexion par ton compte",
+        "en": "Sign-in with your account"
+      },
+      "icon": "account",
+      "fr": "Tu te connectes avec ton compte Pipedrive, sans code ni clé à copier.",
+      "en": "You sign in with your Pipedrive account, no code or key to copy."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Disponible sur tous les forfaits Pipedrive.",
+      "en": "Available on every Pipedrive plan."
+    },
+    "advanced": {
+      "fr": "L'usage est limité par un quota de jetons inclus dans ton forfait. Tu peux en acheter en plus si besoin.",
+      "en": "Usage is capped by a token quota included in your plan. You can buy more if needed."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Quelles sont mes opportunités ouvertes, de la plus grosse à la plus petite ?",
+        "en": "Which are my open deals, largest first?"
+      },
+      {
+        "fr": "Quelles activités dois-je faire cette semaine ?",
+        "en": "Which activities do I have to do this week?"
+      },
+      {
+        "fr": "Trouve la fiche de Sarah Lee par son nom.",
+        "en": "Find Sarah Lee's record by name."
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Ajoute la note « Essai ToolTrim » sur un contact de test.",
+        "en": "Add the note “ToolTrim test” to a test contact."
+      },
+      "check": {
+        "fr": "Ouvre la fiche du contact dans Pipedrive : la note y est, et l'historique des modifications la mentionne.",
+        "en": "Open the contact in Pipedrive: the note is there, and the change history mentions it."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Tu ne vois pas certaines fiches ? L'assistant ne voit que ce que ton compte Pipedrive a le droit de voir.",
+      "en": "Can't see some records? The assistant only sees what your Pipedrive account may see."
+    },
+    {
+      "fr": "Il manque des outils ? Claude ne charge pas tous les outils par défaut : active le réglage qui les charge tous, dans le connecteur.",
+      "en": "Missing tools? Claude does not load every tool by default: turn on the setting that loads them all, in the connector."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Connexion par OAuth. Dans Claude, le connecteur s'ajoute depuis la bibliothèque : aucune adresse de serveur à saisir, selon l'aide de Pipedrive.",
+      "en": "Sign-in by OAuth. In Claude, the connector is added from the library: no server address to enter, according to Pipedrive's help."
+    }
+  ],
+  "verified_on": "2026-12-03",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "plan_note": {
+    "fr": "Tous les forfaits Pipedrive. L'usage dépend d'un quota de jetons inclus dans ton forfait ; des jetons supplémentaires s'achètent.",
+    "en": "Every Pipedrive plan. Usage depends on a token quota included in your plan; extra tokens can be bought."
+  },
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Chercher et lire opportunités, contacts, entreprises, leads et activités",
+      "en": "Search and read deals, contacts, organizations, leads and activities"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer et mettre à jour opportunités, contacts, leads et activités ; ajouter des notes ; convertir un lead",
+      "en": "Create and update deals, contacts, leads and activities; add notes; convert a lead"
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "url"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Ouvre Personnaliser > Connecteurs (Customize > Connectors), cherche « Pipedrive », clique sur Connecter (Connect), puis autorise l'accès.",
+        "en": "Open Customize > Connectors, search \"Pipedrive\", click Connect, then allow access."
+      }
+    }
+  ],
+  "docs_url": "https://www.pipedrive.com/en/features/mcp-server",
+  "sources": [
+    {
+      "label": "Pipedrive — page du serveur MCP et questions fréquentes",
+      "url": "https://www.pipedrive.com/en/features/mcp-server"
+    },
+    {
+      "label": "Pipedrive — lancement du serveur MCP (30/06/2026)",
+      "url": "https://www.pipedrive.com/en/newsroom/pipedrive-launches-native-mcp-server-bringing-crm-workflows-directly-into-ai-assistants"
+    },
+    {
+      "label": "Pipedrive — connecteur dans la bibliothèque de Claude (18/08/2026)",
+      "url": "https://www.pipedrive.com/en/newsroom/pipedrive-mcp-connector-is-now-available-in-claudes-official-marketplace"
+    },
+    {
+      "label": "Aide Pipedrive — le serveur MCP natif",
+      "url": "https://support.pipedrive.com/en/article/mcp"
+    },
+    {
+      "label": "Aide Pipedrive — la liste des outils MCP",
+      "url": "https://support.pipedrive.com/en/article/mcp-tools"
+    },
+    {
+      "label": "Aide Pipedrive — MCP pour Claude",
+      "url": "https://support.pipedrive.com/en/article/mcp-claude"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "chercher une fiche, lister tes opportunités et tes activités",
+        "en": "find a record, list your deals and activities"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer un contact, mettre à jour une opportunité, ajouter une note",
+        "en": "create a contact, update a deal, add a note"
+      }
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Tes prospects vivent dans Pipedrive et tu détestes la saisie ? Branche ton assistant dessus. Colle tes notes d'appel : il remplit les fiches à ta place.",
+      "en": "Do your prospects live in Pipedrive and you hate data entry? Plug your assistant into it. Paste your call notes: it fills in the records for you.",
+      "source": "https://www.pipedrive.com/en/features/mcp-server"
+    },
+    "intro": {
+      "fr": "Un CRM ne sert que s'il est à jour, et la saisie se fait en fin de journée, épuisé. Ici, tu dictes tes notes et l'assistant range. Chaque geste reste visible dans l'historique de Pipedrive.",
+      "en": "A CRM is only useful when up to date, and entry happens at day's end, when you are spent. Here you dictate your notes and the assistant files them. Every move stays visible in Pipedrive's history."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Après un appel",
+          "en": "After a call"
+        },
+        "ask": {
+          "fr": "Voici mes notes d'appel avec Sarah Lee, de TechCorp : crée le contact, l'opportunité et une relance vendredi.",
+          "en": "Here are my call notes with Sarah Lee, of TechCorp: create the contact, the deal and a follow-up on Friday."
+        },
+        "gain": {
+          "fr": "Ton CRM à jour en une phrase.",
+          "en": "Your CRM updated in one sentence."
+        },
+        "source": "https://www.pipedrive.com/en/features/mcp-server",
+        "icon": "meeting"
+      },
+      {
+        "title": {
+          "fr": "Le point de la semaine",
+          "en": "The weekly review"
+        },
+        "ask": {
+          "fr": "Quelles opportunités ont le plus de chances de se conclure ce mois-ci, et quelle est la prochaine étape de chacune ?",
+          "en": "Which deals are most likely to close this month, and what is the next step on each?"
+        },
+        "gain": {
+          "fr": "Tes priorités de la semaine.",
+          "en": "Your priorities for the week."
+        },
+        "source": "https://www.pipedrive.com/en/features/mcp-server",
+        "icon": "week"
+      },
+      {
+        "title": {
+          "fr": "Un nouveau lead",
+          "en": "A new lead"
+        },
+        "ask": {
+          "fr": "Crée un lead pour TechCorp. Le contact est Sarah Lee, directrice commerciale.",
+          "en": "Create a lead for TechCorp. The contact is Sarah Lee, head of sales."
+        },
+        "gain": {
+          "fr": "Un lead créé sans formulaire.",
+          "en": "A lead created, no form."
+        },
+        "source": "https://www.pipedrive.com/en/newsroom/pipedrive-mcp-connector-is-now-available-in-claudes-official-marketplace",
+        "icon": "form"
+      }
+    ],
+    "tips": [],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Il modifie pour de vrai",
+          "en": "It really edits"
+        },
+        "fr": "Environ un tiers des usages sont des écritures. L'assistant crée et met à jour de vraies fiches dans ton CRM.",
+        "en": "About a third of uses are writes. The assistant creates and updates real records in your CRM.",
+        "workaround": {
+          "fr": "Relis chaque modification : l'historique de Pipedrive permet de la retrouver.",
+          "en": "Reread each change: Pipedrive's history lets you find it again."
+        },
+        "source": "https://www.pipedrive.com/en/newsroom/pipedrive-mcp-connector-is-now-available-in-claudes-official-marketplace",
+        "community": false,
+        "icon": "confirm"
+      },
+      {
+        "title": {
+          "fr": "Tes données chez l'assistant",
+          "en": "Your data at the assistant"
+        },
+        "fr": "Les règles de confidentialité de ton assistant s'appliquent aussi à ce qu'il lit dans ton CRM.",
+        "en": "Your assistant's privacy rules also apply to what it reads in your CRM.",
+        "workaround": {
+          "fr": "Lis ces règles avant d'y connecter des fiches de clients.",
+          "en": "Read those rules before connecting client records."
+        },
+        "source": "https://www.pipedrive.com/en/features/mcp-server",
+        "community": false,
+        "icon": "rights"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Pipedrive — page du serveur MCP et questions fréquentes",
+        "url": "https://www.pipedrive.com/en/features/mcp-server"
+      },
+      {
+        "label": "Pipedrive — connecteur dans la bibliothèque de Claude (18/08/2026)",
+        "url": "https://www.pipedrive.com/en/newsroom/pipedrive-mcp-connector-is-now-available-in-claudes-official-marketplace"
+      },
+      {
+        "label": "Pipedrive — skills pour Claude et ChatGPT",
+        "url": "https://www.pipedrive.com/en/features/mcp-skills"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "getActivities",
+      "kind": "read",
+      "fr": "Lister les activités",
+      "en": "List activities"
+    },
+    {
+      "name": "getActivity",
+      "kind": "read",
+      "fr": "Lire un(e) activité",
+      "en": "Read one activity"
+    },
+    {
+      "name": "addActivity",
+      "kind": "write",
+      "fr": "Créer un(e) activité",
+      "en": "Create a activity"
+    },
+    {
+      "name": "updateActivity",
+      "kind": "write",
+      "fr": "Modifier un(e) activité",
+      "en": "Edit a activity"
+    },
+    {
+      "name": "getDeals",
+      "kind": "read",
+      "fr": "Lister les opportunités",
+      "en": "List deals"
+    },
+    {
+      "name": "getDeal",
+      "kind": "read",
+      "fr": "Lire un(e) opportunité",
+      "en": "Read one deal"
+    },
+    {
+      "name": "addDeal",
+      "kind": "write",
+      "fr": "Créer un(e) opportunité",
+      "en": "Create a deal"
+    },
+    {
+      "name": "updateDeal",
+      "kind": "write",
+      "fr": "Modifier un(e) opportunité",
+      "en": "Edit a deal"
+    },
+    {
+      "name": "searchDeals",
+      "kind": "read",
+      "fr": "Chercher parmi les opportunités",
+      "en": "Search deals"
+    },
+    {
+      "name": "getPersons",
+      "kind": "read",
+      "fr": "Lister les contacts",
+      "en": "List contacts"
+    },
+    {
+      "name": "getPerson",
+      "kind": "read",
+      "fr": "Lire un(e) contact",
+      "en": "Read one contact"
+    },
+    {
+      "name": "addPerson",
+      "kind": "write",
+      "fr": "Créer un(e) contact",
+      "en": "Create a contact"
+    },
+    {
+      "name": "updatePerson",
+      "kind": "write",
+      "fr": "Modifier un(e) contact",
+      "en": "Edit a contact"
+    },
+    {
+      "name": "searchPersons",
+      "kind": "read",
+      "fr": "Chercher parmi les contacts",
+      "en": "Search contacts"
+    },
+    {
+      "name": "getOrganizations",
+      "kind": "read",
+      "fr": "Lister les entreprises",
+      "en": "List organizations"
+    },
+    {
+      "name": "getOrganization",
+      "kind": "read",
+      "fr": "Lire un(e) entreprise",
+      "en": "Read one organization"
+    },
+    {
+      "name": "addOrganization",
+      "kind": "write",
+      "fr": "Créer un(e) entreprise",
+      "en": "Create a organization"
+    },
+    {
+      "name": "updateOrganization",
+      "kind": "write",
+      "fr": "Modifier un(e) entreprise",
+      "en": "Edit a organization"
+    },
+    {
+      "name": "searchOrganization",
+      "kind": "read",
+      "fr": "Chercher parmi les entreprises",
+      "en": "Search organizations"
+    },
+    {
+      "name": "getLeads",
+      "kind": "read",
+      "fr": "Lister les leads",
+      "en": "List leads"
+    },
+    {
+      "name": "getLead",
+      "kind": "read",
+      "fr": "Lire un(e) lead",
+      "en": "Read one lead"
+    },
+    {
+      "name": "addLead",
+      "kind": "write",
+      "fr": "Créer un(e) lead",
+      "en": "Create a lead"
+    },
+    {
+      "name": "updateLead",
+      "kind": "write",
+      "fr": "Modifier un(e) lead",
+      "en": "Edit a lead"
+    },
+    {
+      "name": "searchLeads",
+      "kind": "read",
+      "fr": "Chercher parmi les leads",
+      "en": "Search leads"
+    },
+    {
+      "name": "convertLeadToDeal",
+      "kind": "write",
+      "fr": "Convertir un lead en opportunité",
+      "en": "Convert a lead into a deal"
+    },
+    {
+      "name": "getLeadConversionStatus",
+      "kind": "read",
+      "fr": "Voir si un lead est converti",
+      "en": "Check whether a lead is converted"
+    },
+    {
+      "name": "getProducts",
+      "kind": "read",
+      "fr": "Lister les produits",
+      "en": "List products"
+    },
+    {
+      "name": "getProduct",
+      "kind": "read",
+      "fr": "Lire un(e) produit",
+      "en": "Read one product"
+    },
+    {
+      "name": "addProduct",
+      "kind": "write",
+      "fr": "Créer un(e) produit",
+      "en": "Create a product"
+    },
+    {
+      "name": "updateProduct",
+      "kind": "write",
+      "fr": "Modifier un(e) produit",
+      "en": "Edit a product"
+    },
+    {
+      "name": "searchProduct",
+      "kind": "read",
+      "fr": "Chercher parmi les produits",
+      "en": "Search products"
+    },
+    {
+      "name": "getStages",
+      "kind": "read",
+      "fr": "Lister les étapes d'un pipeline",
+      "en": "List a pipeline's stages"
+    },
+    {
+      "name": "getStage",
+      "kind": "read",
+      "fr": "Lire une étape",
+      "en": "Read one stage"
+    },
+    {
+      "name": "getNotes",
+      "kind": "read",
+      "fr": "Lister les notes",
+      "en": "List notes"
+    },
+    {
+      "name": "getNote",
+      "kind": "read",
+      "fr": "Lire une note",
+      "en": "Read one note"
+    },
+    {
+      "name": "addNote",
+      "kind": "write",
+      "fr": "Ajouter une note à une fiche",
+      "en": "Add a note to a record"
+    },
+    {
+      "name": "updateNote",
+      "kind": "write",
+      "fr": "Modifier une note",
+      "en": "Edit a note"
+    },
+    {
+      "name": "getAccountContext",
+      "kind": "read",
+      "fr": "Lire ton compte, tes pipelines et tes champs",
+      "en": "Read your account, pipelines and fields"
+    },
+    {
+      "name": "getMailThreads",
+      "kind": "read",
+      "fr": "Lister les fils d'e-mails",
+      "en": "List email threads"
+    },
+    {
+      "name": "getMailThread",
+      "kind": "read",
+      "fr": "Lire un fil d'e-mails",
+      "en": "Read an email thread"
+    },
+    {
+      "name": "getMailThreadMessages",
+      "kind": "read",
+      "fr": "Lire les messages d'un fil",
+      "en": "Read a thread's messages"
+    },
+    {
+      "name": "getMailMessage",
+      "kind": "read",
+      "fr": "Lire un e-mail",
+      "en": "Read one email"
+    },
+    {
+      "name": "updateMailThreadDetails",
+      "kind": "write",
+      "fr": "Modifier les détails d'un fil",
+      "en": "Edit a thread's details"
+    },
+    {
+      "name": "getDealMailMessages",
+      "kind": "read",
+      "fr": "Lire les e-mails d'une opportunité",
+      "en": "Read a deal's emails"
+    },
+    {
+      "name": "getPersonMailMessages",
+      "kind": "read",
+      "fr": "Lire les e-mails d'un contact",
+      "en": "Read a contact's emails"
+    },
+    {
+      "name": "getOrganizationMailMessages",
+      "kind": "read",
+      "fr": "Lire les e-mails d'une entreprise",
+      "en": "Read an organization's emails"
+    },
+    {
+      "name": "getProjects",
+      "kind": "read",
+      "fr": "Lister les projets",
+      "en": "List projects"
+    },
+    {
+      "name": "getProject",
+      "kind": "read",
+      "fr": "Lire un(e) projet",
+      "en": "Read one project"
+    },
+    {
+      "name": "addProject",
+      "kind": "write",
+      "fr": "Créer un(e) projet",
+      "en": "Create a project"
+    },
+    {
+      "name": "updateProject",
+      "kind": "write",
+      "fr": "Modifier un(e) projet",
+      "en": "Edit a project"
+    },
+    {
+      "name": "searchProjects",
+      "kind": "read",
+      "fr": "Chercher parmi les projets",
+      "en": "Search projects"
+    }
+  ],
+  "tools_note": {
+    "fr": "Liste officielle de l'aide Pipedrive : aucun outil ne supprime une fiche ni n'envoie un e-mail. Les e-mails ne sont que lus, et il faut avoir connecté sa messagerie à Pipedrive. Les projets demandent l'option Projets.",
+    "en": "Official list from Pipedrive's help: no tool deletes a record or sends an email. Emails are only read, and your mailbox must be connected to Pipedrive. Projects need the Projects add-on."
+  },
+  "claude_directory": {
+    "url": "https://claude.ai/directory/pipedrive-mcp",
+    "added": "2026-08",
+    "read_on": "2026-12-03"
+  }
+}

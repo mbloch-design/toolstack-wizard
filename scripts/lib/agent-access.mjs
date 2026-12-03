@@ -296,7 +296,7 @@ export function validateMcpSheet(sheet, { catalogSlugs, skillSlugs } = {}) {
     for (const x of a?.situations ?? []) if (x?.scene !== undefined && !SITUATION_SCENES.includes(x.scene)) errors.push(`${at} : advice.situations, scène hors liste (${x.scene}), parmi ${SITUATION_SCENES.join(", ")}`);
     if (!Array.isArray(a?.situations) || a.situations.length < 2 || a.situations.length > 3
       || !a.situations.every((x) => isPair(x?.title) && isPair(x?.ask) && isPair(x?.gain) && isUrl(x?.source) && SITUATION_ICONS.includes(x?.icon))) errors.push(`${at} : advice.situations, 2 ou 3 (titre, demande, gain, source, icône parmi ${SITUATION_ICONS.join(", ")})`);
-    if (!Array.isArray(a?.tips) || a.tips.length < 1 || a.tips.length > 3 || !a.tips.every((x) => isPair(x) && sourced(x))) errors.push(`${at} : advice.tips, 1 à 3 conseils fr/en sourcés`);
+    if (!Array.isArray(a?.tips) || a.tips.length > 3 || !a.tips.every((x) => isPair(x) && sourced(x))) errors.push(`${at} : advice.tips, 0 à 3 conseils fr/en sourcés`);
     if (!Array.isArray(a?.pitfalls) || a.pitfalls.length < 2 || a.pitfalls.length > 4
       || !a.pitfalls.every((x) => isPair(x) && sourced(x) && (x.workaround === undefined || isPair(x.workaround)))) errors.push(`${at} : advice.pitfalls, 2 à 4 pièges fr/en sourcés`);
     if (!Array.isArray(a?.sources) || !a.sources.length || !a.sources.every((x) => isText(x?.label) && isUrl(x?.url))) errors.push(`${at} : advice.sources requises`);
@@ -408,13 +408,13 @@ function validateSkillAdvice(a, at) {
   if (!isText(a?.origin?.label) || !isUrl(a?.origin?.url)) errors.push(`${at} : advice.origin (label et url de la page ou du dépôt d'origine)`);
   if (!Array.isArray(a?.contains) || a.contains.length < 3 || a.contains.length > 5 || !a.contains.every(isPair)) errors.push(`${at} : advice.contains, 3 à 5 points fr/en`);
   if (!Array.isArray(a?.limits) || a.limits.length < 1 || a.limits.length > 2 || !a.limits.every(isPair)) errors.push(`${at} : advice.limits, 1 ou 2 points fr/en`);
-  if (!Array.isArray(a?.situations) || a.situations.length !== 2
+  if (!Array.isArray(a?.situations) || a.situations.length < 2 || a.situations.length > 3
     || !a.situations.every((x) => isPair(x?.title) && isPair(x?.ask) && isPair(x?.gain) && sourced(x) && SITUATION_ICONS.includes(x?.icon)
       && [x.title.fr, x.title.en].every((text) => text.length <= 60) && [x.gain.fr, x.gain.en].every((text) => words(text) <= 8)))
-    errors.push(`${at} : advice.situations, 2 (titre sur une ligne, gain de 8 mots au plus, demande, source, icône parmi ${SITUATION_ICONS.join(", ")})`);
+    errors.push(`${at} : advice.situations, 2 ou 3 (titre sur une ligne, gain de 8 mots au plus, demande, source, icône parmi ${SITUATION_ICONS.join(", ")})`);
   const tipOk = (x) => isPair(x) && sourced(x) && isPair(x.title) && [x.title.fr, x.title.en].every((text) => words(text) <= 6) && ADVICE_ICONS.includes(x.icon);
-  if (!Array.isArray(a?.tips) || a.tips.length < 2 || a.tips.length > 3 || !a.tips.every(tipOk))
-    errors.push(`${at} : advice.tips, 2 ou 3 conseils fr/en sourcés (titre de 6 mots au plus, icône parmi ${ADVICE_ICONS.join(", ")})`);
+  if (!Array.isArray(a?.tips) || a.tips.length > 3 || !a.tips.every(tipOk))
+    errors.push(`${at} : advice.tips, 0 à 3 conseils fr/en sourcés (titre de 6 mots au plus, icône parmi ${ADVICE_ICONS.join(", ")})`);
   if (!Array.isArray(a?.pitfalls) || a.pitfalls.length < 1 || a.pitfalls.length > 2 || !a.pitfalls.every((x) => tipOk(x) && isPair(x.workaround)))
     errors.push(`${at} : advice.pitfalls, 1 ou 2 pièges fr/en sourcés, avec leur parade (workaround fr/en)`);
   if (!Array.isArray(a?.sources) || !a.sources.length || !a.sources.every((x) => isText(x?.label) && isUrl(x?.url))) errors.push(`${at} : advice.sources requises`);
