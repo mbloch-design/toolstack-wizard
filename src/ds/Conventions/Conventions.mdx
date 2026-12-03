@@ -106,6 +106,12 @@ Un nom technique qui se copie d'un clic (identifiant, adresse) : `CopyText`.
 - **Référence** : tutoriels de Stripe Docs.
 - **Composant** : étapes de `PlugChapter` (`AgentSheet`).
 
+## Navigation : sous-menu ouvert sur la section active
+
+- **Standard** : un groupe de navigation qui s'ouvre sous son parent quand une page de la rubrique est active, avec ses entrées en retrait. Pas de chevron à cliquer : l'ouverture suit la navigation. L'entrée active porte le repère bleu, le parent garde un état « section active » plus discret. Une fiche allume l'entrée de sa liste. Barre repliée : pas de sous-menu, une infobulle. Sur téléphone, les entrées sont dans le menu, sous le parent.
+- **Référence** : barres latérales de Linear, de Notion et de la documentation Stripe.
+- **Composant** : `Sidebar` (`SideItem.children`), `MenuLink sub`, les entrées dans `src/lib/agentNav.ts`.
+
 ## Curseur
 
 - **Standard** : la main sur tout ce qui se clique (liens, boutons, onglets, puces, résumés de repli, cases) ; le signe interdit sur ce qui est désactivé. Une carte à lien étiré a la main sur toute sa surface.

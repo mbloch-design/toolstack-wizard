@@ -48,6 +48,23 @@ for (const lang of ["fr", "en"] as const) {
         await expect(last.locator("[aria-current=page]")).toHaveCount(1);
       });
 
+      // The section's sub-menu (the docs' convention): open under « Outils pour l'IA », the page's entry current, a sheet lighting its list.
+      if (width === 1280 || width === 2000) test(`${name}: sub-menu`, async ({ page }) => {
+        await open(page);
+        const group = page.locator("[data-shell-sidebar] nav ul[aria-label]");
+        await expect(group.locator("li")).toHaveCount(4);
+        const expected = path === "/agents" ? "/agents" : path === "/skills/start" ? "/skills/start" : path.startsWith("/mcp") ? "/mcp" : "/skills";
+        const current = group.locator("a[aria-current=page]");
+        await expect(current).toHaveCount(1);
+        await expect(current).toHaveAttribute("href", `/${lang}${expected}`);
+      });
+      // On a phone the four entries are in the menu, under the parent.
+      if (width === 390) test(`${name}: phone menu`, async ({ page }) => {
+        await open(page);
+        await page.getByRole("button", { name: /^Menu$/ }).click();
+        for (const entry of ["/agents", "/mcp", "/skills", "/skills/start"]) await expect(page.locator(`[role=dialog] a[href="/${lang}${entry}"]`).last()).toBeVisible();
+      });
+
       test(`${name}: axe`, async ({ page }) => {
         await open(page);
         const { violations } = await new AxeBuilder({ page }).analyze();
