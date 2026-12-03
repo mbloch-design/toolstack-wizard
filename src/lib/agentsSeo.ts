@@ -21,7 +21,7 @@ const two = (lang: Lang, fr: string, en: string) => (lang === "en" ? en : fr);
 /** The section's names: the H1 of each index and its step in the breadcrumb trail. */
 export const AGENTS_LABELS: Record<AgentsView, Pair> = {
   all: { fr: "Outils pour l'IA", en: "Tools for AI" },
-  mcp: { fr: "Serveurs MCP officiels", en: "Official MCP servers" },
+  mcp: { fr: "Serveurs MCP", en: "MCP servers" },
   skills: { fr: "Les skills", en: "Skills" },
   "skills-all": { fr: "Tous les skills", en: "All skills" },
   "mcp-all": { fr: "Tous les serveurs MCP", en: "All MCP servers" },

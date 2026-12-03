@@ -594,7 +594,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
                   <div className={styles.filterChips}>{option("niveau", "level", "", t("Tous", "All"), level)}{(["safe", "review", "careful"] as const).map((id) => option("niveau", "level", id, say(lang, SAFETY_WORDS[id].label), level))}</div>
                 </Fold>
                 <label className={styles.filterChoice}><input type="checkbox" checked={withDev} onChange={(event) => setParam("dev", event.target.checked ? "1" : "")} />{t("Afficher les skills pour développeurs", "Show the skills for developers")}</label>
-                {active > 0 && shown.length > 0 && <TextButton tone="quiet" onClick={clear}>{t("Effacer les filtres", "Clear filters")}</TextButton>}
+                {active > 0 && shown.length > 0 && <TextButton tone="quiet" onClick={clear}>{t("Tout effacer", "Clear all")}</TextButton>}
               </div>
             </aside>
             <div className={styles.listResults}>
@@ -602,7 +602,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
               {shown.length === 0 ? (
                 <div className={styles.emptyState} role="status">
                   <p className={styles.reading}>{t("Aucun skill ne correspond.", "No skill matches.")}</p>
-                  <Button variant="secondary" onClick={clear}>{t("Effacer les filtres", "Clear filters")}</Button>
+                  <Button variant="secondary" onClick={clear}>{t("Tout effacer", "Clear all")}</Button>
                   <p className={styles.meta}>{t("Ou essaie une recherche courante :", "Or try a popular search:")}</p>
                   <ul className={styles.chips} aria-label={t("Recherches courantes", "Popular searches")}>{TRY_CHIPS.slice(0, 3).map((item) => <li key={item.qFr}>{link(`/skills/all?q=${encodeURIComponent(lang === "en" ? item.qEn : item.qFr)}`, styles.chipLink, lang === "en" ? item.en : item.fr)}</li>)}</ul>
                 </div>
@@ -814,7 +814,7 @@ export function McpListView({ lang, rows, shelves, params, setParam, clear, link
                 <Fold group label={t("Fonctionne avec", "Works with")}>
                   <div className={styles.filterChips}>{option("assistant", "assistant", "", t("Tous", "Any"), filters.assistant)}{ASSISTANTS.map(([id, name]) => option("assistant", "assistant", id, name, filters.assistant))}</div>
                 </Fold>
-                {active > 0 && shown.length > 0 && <TextButton tone="quiet" onClick={clear}>{t("Effacer les filtres", "Clear filters")}</TextButton>}
+                {active > 0 && shown.length > 0 && <TextButton tone="quiet" onClick={clear}>{t("Tout effacer", "Clear all")}</TextButton>}
               </div>
             </aside>
             <div className={styles.listResults}>
@@ -832,7 +832,7 @@ export function McpListView({ lang, rows, shelves, params, setParam, clear, link
                     </>
                     : <>
                       <p className={styles.reading}>{t("Aucun serveur ne correspond.", "No server matches.")}</p>
-                      <Button variant="secondary" onClick={clear}>{t("Effacer les filtres", "Clear filters")}</Button>
+                      <Button variant="secondary" onClick={clear}>{t("Tout effacer", "Clear all")}</Button>
                       <p className={styles.meta}>{t("Ou essaie une recherche courante :", "Or try a popular search:")}</p>
                       <ul className={styles.chips} aria-label={t("Recherches courantes", "Popular searches")}>{MCP_TRY_CHIPS.slice(0, 3).map((item) => <li key={item.qFr}>{link(`/mcp/all?q=${encodeURIComponent(lang === "en" ? item.qEn : item.qFr)}`, styles.chipLink, lang === "en" ? item.en : item.fr)}</li>)}</ul>
                     </>}

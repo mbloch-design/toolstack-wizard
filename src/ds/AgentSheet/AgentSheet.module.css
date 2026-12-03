@@ -1992,7 +1992,7 @@
 /* One rule for a count on a chip: in the chip, after its label, in ink (never raised to a corner). */
 .filterCount {
   margin-left: var(--tt-space-1);
-  color: var(--tt-ink);
+  color: inherit;
   font: var(--tt-note-font);
   letter-spacing: var(--tt-note-tracking);
   vertical-align: baseline;
@@ -2565,10 +2565,9 @@
   align-items: center;
 }
 
-
-.agentCardMetaItem + .agentCardMetaItem::before {
-  content: "·";
-  margin-right: var(--tt-space-1);
+/* No « · » between facts: on a wrap it would start the next line. Each fact has its own mark; the gap separates them. */
+.agentCardMeta:has(.agentCardMetaItem) {
+  column-gap: var(--tt-space-3);
 }
 
 .accessDot {

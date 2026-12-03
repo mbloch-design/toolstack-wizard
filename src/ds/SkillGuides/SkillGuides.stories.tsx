@@ -79,7 +79,7 @@ export const ListEmpty: Story = {
   play: async ({ canvas, canvasElement, globals }) => {
     await assertHeadings(canvasElement);
     await expect(canvas.getByRole("status")).toHaveTextContent(globals.lang === "en" ? "No skill matches." : "Aucun skill ne correspond.");
-    await expect(within(canvas.getByRole("status")).getByRole("button", { name: globals.lang === "en" ? "Clear filters" : "Effacer les filtres" })).toBeVisible();
+    await expect(within(canvas.getByRole("status")).getByRole("button", { name: globals.lang === "en" ? "Clear all" : "Tout effacer" })).toBeVisible();
   },
 };
 
@@ -204,7 +204,7 @@ export const McpListMissing: Story = {
   play: async ({ canvas, canvasElement, globals }) => {
     await expect(canvas.getByRole("status")).toHaveTextContent(globals.lang === "en" ? "Adobe has no official server listed here yet." : "Adobe n'a pas encore de serveur officiel recensé ici.");
     await expect(canvasElement.querySelectorAll("[role=status] a")).toHaveLength(3);
-    // One « Effacer les filtres » at most, and none here: the advice replaces it.
-    await expect(canvas.queryByRole("button", { name: /Effacer les filtres|Clear filters/ })).toBeNull();
+    // One « Tout effacer » at most, and none here: the advice replaces it.
+    await expect(canvas.queryByRole("button", { name: /Tout effacer|Clear all/ })).toBeNull();
   },
 };
