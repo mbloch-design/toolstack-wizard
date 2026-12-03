@@ -14129,8 +14129,8 @@
       "slug": "connect-recommend",
       "name": "connect-recommend",
       "display_name": {
-        "fr": "Recommandations Stripe Connect",
-        "en": "Stripe Connect recommendations"
+        "fr": "Choisir ta configuration Stripe Connect",
+        "en": "Choose your Stripe Connect setup"
       },
       "publisher": "Stripe",
       "official": true,
@@ -14189,14 +14189,250 @@
           "url": "https://docs.stripe.com/.well-known/skills/index.json"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 2111,
+        "last_update": "2026-11-24",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/connect-recommend/SKILL.md",
+        "source": "https://github.com/stripe/ai/blob/main/skills/connect-recommend/SKILL.md",
+        "license": "MIT",
+        "lines": 361
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/stripe/ai/connect-recommend"
+        },
+        "repo": "stripe/ai",
+        "repo_url": "https://github.com/stripe/ai",
+        "installs": 4001,
+        "first_seen": "2026-06-17",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/connect-recommend/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/connect-recommend/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/stripe/ai/connect-recommend/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "stripe",
+      "layout": "directory",
+      "risk": {
+        "level": "read_only",
+        "fr": "Il lit ton projet et écrit un plan : à toi de décider à chaque étape.",
+        "en": "It reads your project and writes a plan: every step is your decision."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Une place de marché qui paie ses vendeurs se paramètre vite mal. Ce skill te fait choisir, une question à la fois, et te laisse un plan écrit.",
+          "en": "A marketplace that pays its sellers is easy to misconfigure. This skill has you choose, one question at a time, and leaves you a written plan.",
+          "source": "https://docs.stripe.com/skills.md"
+        },
+        "what": {
+          "fr": "Tu donnes l'adresse de ton entreprise ou tu la décris. L'assistant scanne ton projet, te pose ses questions une à une et recommande une configuration Stripe Connect.",
+          "en": "You give your company URL or describe it. The assistant scans your project, asks its questions one at a time and recommends a Stripe Connect setup."
+        },
+        "verify": {
+          "fr": "Décris une place de marché et demande une recommandation Connect. Il doit poser ses questions une à une, avec des choix numérotés.",
+          "en": "Describe a marketplace and ask for a Connect recommendation. It should ask questions one at a time, with numbered choices."
+        },
+        "for": {
+          "fr": "Tu construis une place de marché ou une plateforme qui répartit l'argent entre plusieurs parties.",
+          "en": "You build a marketplace or platform that splits money between several parties."
+        },
+        "not_for": {
+          "fr": "Ton application n'a pas de répartition d'argent entre parties : ce skill ne sert pas aux simples paiements.",
+          "en": "Your app does not route money between parties: this skill is not for plain payments."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Stripe : skills/connect-recommend",
+          "url": "https://github.com/stripe/ai/tree/main/skills/connect-recommend"
+        },
+        "contains": [
+          {
+            "fr": "Comprendre ton activité avant de scanner ton code.",
+            "en": "Understanding your business before scanning your code."
+          },
+          {
+            "fr": "Recommander une configuration Connect et un type de paiement.",
+            "en": "Recommending a Connect setup and a charge pattern."
+          },
+          {
+            "fr": "Te faire confirmer chaque décision, avec des choix numérotés.",
+            "en": "Having you confirm every decision, with numbered choices."
+          },
+          {
+            "fr": "Produire un plan de recommandation écrit.",
+            "en": "Producing a written recommendation plan."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il se limite à la configuration de Connect : il n'écrit pas ton intégration.",
+            "en": "It stays on the Connect setup: it does not write your integration."
+          },
+          {
+            "fr": "Il ne signale les limites hors sujet que si elles te concernent.",
+            "en": "It only raises out-of-scope limits when they concern you."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Lancer une place de marché",
+              "en": "Launching a marketplace"
+            },
+            "ask": {
+              "fr": "Je lance une place de marché de créateurs. Recommande-moi la configuration Stripe Connect.",
+              "en": "I am launching a creators marketplace. Recommend a Stripe Connect setup."
+            },
+            "gain": {
+              "fr": "Une configuration choisie en connaissance.",
+              "en": "A setup chosen knowingly."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "shop"
+          },
+          {
+            "title": {
+              "fr": "Relire une configuration existante",
+              "en": "Reviewing an existing setup"
+            },
+            "ask": {
+              "fr": "Scanne mon projet et dis-moi si ma configuration Connect convient à mon modèle.",
+              "en": "Scan my project and tell me whether my Connect setup fits my model."
+            },
+            "gain": {
+              "fr": "Un second avis avant de continuer.",
+              "en": "A second opinion before going on."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "search"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Donne l'adresse de ton site",
+              "en": "Give your website address"
+            },
+            "fr": "Une adresse d'entreprise suffit : le skill en tire ce qu'il faut pour commencer ses questions.",
+            "en": "A company address is enough: the skill draws what it needs to start its questions.",
+            "source": "https://github.com/stripe/ai/tree/main/skills/connect-recommend",
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Le plan semble trop générique ?",
+              "en": "The plan feels too generic?"
+            },
+            "fr": "Sans description précise de ton activité, les recommandations restent larges.",
+            "en": "Without a precise description of your business, the recommendations stay broad.",
+            "workaround": {
+              "fr": "Réponds aux questions une à une, avec le détail de ton modèle.",
+              "en": "Answer the questions one by one, with the detail of your model."
+            },
+            "source": "https://github.com/stripe/ai/tree/main/skills/connect-recommend",
+            "icon": "refine"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Stripe : skills",
+            "url": "https://docs.stripe.com/skills.md"
+          },
+          {
+            "label": "Stripe : dépôt du skill",
+            "url": "https://github.com/stripe/ai/tree/main/skills/connect-recommend"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe. Il t'aide à choisir comment ta plateforme doit encaisser et payer.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe. It helps you choose how your platform should collect and pay out."
+        },
+        "tagline": {
+          "fr": "La bonne configuration Connect, pas à pas.",
+          "en": "The right Connect setup, step by step."
+        },
+        "without": {
+          "fr": "tu choisis une configuration Connect seul, au jugé.",
+          "en": "you choose a Connect setup alone, by guesswork."
+        },
+        "with": {
+          "fr": "il te guide question par question vers un plan écrit.",
+          "en": "it guides you question by question to a written plan."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Stripe",
+            "en": "Published by Stripe"
+          },
+          {
+            "fr": "Il faut un outil de code",
+            "en": "Needs a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il comprend ton activité avant de scanner ton projet.",
+          "en": "It understands your business before scanning your project."
+        },
+        {
+          "fr": "Il recommande une configuration Connect et un type de paiement.",
+          "en": "It recommends a Connect setup and a charge pattern."
+        },
+        {
+          "fr": "Il te fait confirmer chaque décision et écrit un plan.",
+          "en": "It has you confirm each decision and writes a plan."
+        }
+      ],
       "host_name": "Stripe"
     },
     {
       "slug": "connect-required-verification-information",
       "name": "connect-required-verification-information",
       "display_name": {
-        "fr": "Informations de vérification Stripe Connect",
-        "en": "Stripe Connect verification information"
+        "fr": "Connaître les informations à demander à tes vendeurs",
+        "en": "Know what information to ask your sellers"
       },
       "publisher": "Stripe",
       "official": true,
@@ -14253,6 +14489,244 @@
         {
           "label": "Stripe — source consultée",
           "url": "https://docs.stripe.com/.well-known/skills/index.json"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [
+          "curl"
+        ],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 75,
+        "grade": "B"
+      },
+      "vitality": {
+        "stars": 2111,
+        "last_update": "2026-12-03",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/connect-required-verification-information/SKILL.md",
+        "source": "https://github.com/stripe/ai/blob/main/skills/connect-required-verification-information/SKILL.md",
+        "license": "MIT",
+        "lines": 418
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/stripe/ai/connect-required-verification-information"
+        },
+        "repo": "stripe/ai",
+        "repo_url": "https://github.com/stripe/ai",
+        "installs": 1663,
+        "first_seen": "2026-08-14",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/connect-required-verification-information/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/connect-required-verification-information/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/connect-required-verification-information/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "stripe",
+      "layout": "directory",
+      "risk": {
+        "level": "network",
+        "fr": "Il interroge Stripe pour lister les exigences : il ne modifie aucun compte.",
+        "en": "It queries Stripe to list the requirements: it changes no account."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Les pièces demandées aux vendeurs changent avec le pays et le type d'entreprise. Ce skill te les liste pour ton cas, en te faisant préciser chaque choix.",
+          "en": "The documents sellers must provide change with the country and business type. This skill lists them for your case, having you specify each choice.",
+          "source": "https://docs.stripe.com/skills.md"
+        },
+        "what": {
+          "fr": "L'assistant te pose des questions à choix multiples : pays, type d'entreprise, capacités. Il affiche ensuite les informations de vérification que tes comptes connectés devront fournir.",
+          "en": "The assistant asks multiple-choice questions: country, business type, capabilities. It then shows the verification information your connected accounts will have to provide."
+        },
+        "verify": {
+          "fr": "Demande les informations requises pour un vendeur dans un pays donné. Il doit te proposer des choix, un champ à la fois.",
+          "en": "Ask what a seller in a given country must provide. It should offer choices, one field at a time."
+        },
+        "for": {
+          "fr": "Tu construis une plateforme avec Stripe Connect et veux savoir ce que tes vendeurs devront fournir.",
+          "en": "You build a platform on Stripe Connect and want to know what your sellers must provide."
+        },
+        "not_for": {
+          "fr": "Tu cherches la configuration Connect adaptée à ton modèle : le skill connect-recommend sert à cela.",
+          "en": "You want the Connect setup that fits your model: the connect-recommend skill is for that."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Stripe : skills/connect-required-verification-information",
+          "url": "https://github.com/stripe/ai/tree/main/skills/connect-required-verification-information"
+        },
+        "contains": [
+          {
+            "fr": "Te poser les questions dans l'ordre, un champ après l'autre.",
+            "en": "Asking the questions in order, one field after the other."
+          },
+          {
+            "fr": "Ne proposer que des choix valides pour ta configuration.",
+            "en": "Offering only choices valid for your setup."
+          },
+          {
+            "fr": "Comparer les exigences entre deux configurations de comptes.",
+            "en": "Comparing requirements between two account setups."
+          },
+          {
+            "fr": "Parler avec des mots clairs plutôt qu'avec les noms internes de l'API.",
+            "en": "Using plain words rather than the API's internal names."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il couvre les exigences de vérification, pas l'intégration de l'onboarding.",
+            "en": "It covers verification requirements, not onboarding integration."
+          },
+          {
+            "fr": "Si tu changes un choix, il revérifie les suivants.",
+            "en": "If you change a choice, it rechecks the following ones."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Vendeurs en Allemagne",
+              "en": "Sellers in Germany"
+            },
+            "ask": {
+              "fr": "Quelles informations doit fournir un vendeur allemand pour recevoir des paiements sur ma plateforme ?",
+              "en": "What must a German seller provide to receive payments on my platform?"
+            },
+            "gain": {
+              "fr": "La liste exacte, sans deviner.",
+              "en": "The exact list, no guessing."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "form"
+          },
+          {
+            "title": {
+              "fr": "Comparer deux configurations",
+              "en": "Comparing two setups"
+            },
+            "ask": {
+              "fr": "Compare les exigences de vérification entre deux types de comptes connectés.",
+              "en": "Compare the verification requirements between two connected account types."
+            },
+            "gain": {
+              "fr": "Choisir en connaissant la charge.",
+              "en": "Choose knowing the workload."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "chart"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Change un choix pour comparer",
+              "en": "Change a choice to compare"
+            },
+            "fr": "Modifier un pays ou un type d'entreprise relance le contrôle : tu vois vite l'effet sur les exigences.",
+            "en": "Changing a country or business type reruns the check: you quickly see the effect on requirements.",
+            "source": "https://github.com/stripe/ai/tree/main/skills/connect-required-verification-information",
+            "icon": "refine"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Une option manque ?",
+              "en": "An option is missing?"
+            },
+            "fr": "Le skill n'affiche que les options valides pour ton parcours. Les autres valeurs passent par la saisie libre.",
+            "en": "The skill only shows options valid for your flow. Other values go through free entry.",
+            "workaround": {
+              "fr": "Saisis la valeur voulue dans le champ de réponse libre.",
+              "en": "Enter the wanted value in the free-response field."
+            },
+            "source": "https://github.com/stripe/ai/tree/main/skills/connect-required-verification-information",
+            "icon": "limit"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Stripe : skills",
+            "url": "https://docs.stripe.com/skills.md"
+          },
+          {
+            "label": "Stripe : dépôt du skill",
+            "url": "https://github.com/stripe/ai/tree/main/skills/connect-required-verification-information"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe. Il liste ce que tes vendeurs devront fournir pour être vérifiés.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe. It lists what your sellers will have to provide to be verified."
+        },
+        "tagline": {
+          "fr": "Ce que tes vendeurs devront fournir.",
+          "en": "What your sellers will have to provide."
+        },
+        "without": {
+          "fr": "tu cherches les exigences pays par pays dans la documentation.",
+          "en": "you hunt for requirements country by country in the docs."
+        },
+        "with": {
+          "fr": "tu réponds à quelques choix et la liste s'affiche.",
+          "en": "you answer a few choices and the list appears."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Stripe",
+            "en": "Published by Stripe"
+          },
+          {
+            "fr": "Il faut un outil de code",
+            "en": "Needs a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il pose ses questions une à une, avec des choix valides.",
+          "en": "It asks its questions one at a time, with valid choices."
+        },
+        {
+          "fr": "Il liste les informations de vérification de tes comptes connectés.",
+          "en": "It lists the verification information of your connected accounts."
+        },
+        {
+          "fr": "Il compare les exigences entre deux configurations.",
+          "en": "It compares requirements between two setups."
         }
       ],
       "host_name": "Stripe"
@@ -17106,6 +17580,246 @@
         {
           "label": "Stripe — source consultée",
           "url": "https://docs.stripe.com/.well-known/skills/index.json"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 2111,
+        "last_update": "2026-10-24",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/metronome/SKILL.md",
+        "source": "https://github.com/stripe/ai/blob/main/skills/metronome/SKILL.md",
+        "license": "MIT",
+        "lines": 79
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/stripe/ai/metronome"
+        },
+        "repo": "stripe/ai",
+        "repo_url": "https://github.com/stripe/ai",
+        "installs": 807,
+        "first_seen": "2026-09-19",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/metronome/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/metronome/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/stripe/ai/metronome/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Facturer à l'usage avec Metronome",
+        "en": "Bill by usage with Metronome"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "stripe",
+      "layout": "directory",
+      "risk": {
+        "level": "network",
+        "fr": "Certaines étapes créent des objets Metronome avec ton jeton, après ta confirmation.",
+        "en": "Some steps create Metronome objects with your token, after you confirm."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Facturer à l'usage, c'est des détails qui coûtent cher quand on les rate. Ce skill rappelle les règles de Metronome avant que ton assistant écrive du code.",
+          "en": "Usage-based billing is full of details that cost dearly when missed. This skill recalls Metronome's rules before your assistant writes code.",
+          "source": "https://docs.stripe.com/skills.md"
+        },
+        "what": {
+          "fr": "Ton assistant lit la documentation de Metronome avant de répondre. Il suit ses règles : événements d'usage, contrats, factures, crédits et synchronisation avec Stripe.",
+          "en": "Your assistant reads Metronome's documentation before answering. It follows its rules: usage events, contracts, invoices, credits and syncing with Stripe."
+        },
+        "verify": {
+          "fr": "Demande comment envoyer des événements d'usage à Metronome. Il doit lire la documentation, puis citer le point d'entrée par lots.",
+          "en": "Ask how to send usage events to Metronome. It should read the documentation, then cite the batch endpoint."
+        },
+        "for": {
+          "fr": "Tu construis une facturation à l'usage et tu veux éviter les erreurs classiques d'intégration.",
+          "en": "You build usage-based billing and want to avoid the classic integration mistakes."
+        },
+        "not_for": {
+          "fr": "Tu factures un abonnement fixe sans mesure d'usage : le skill Stripe de base suffit.",
+          "en": "You bill a fixed subscription with no usage metering: the base Stripe skill is enough."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Stripe : skills/metronome",
+          "url": "https://github.com/stripe/ai/tree/main/skills/metronome"
+        },
+        "contains": [
+          {
+            "fr": "Lire la documentation avant de nommer un point d'entrée ou un champ.",
+            "en": "Reading the docs before naming an endpoint or field."
+          },
+          {
+            "fr": "Envoyer les événements par lots, chacun avec un identifiant unique.",
+            "en": "Sending events in batches, each with a unique identifier."
+          },
+          {
+            "fr": "Utiliser les contrats plutôt que les anciens plans.",
+            "en": "Using contracts rather than the old plans."
+          },
+          {
+            "fr": "Rapprocher les paiements du total de la facture Stripe.",
+            "en": "Reconciling payments against the Stripe invoice total."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Les étapes d'écriture demandent ta confirmation et un jeton Metronome.",
+            "en": "Write steps need your confirmation and a Metronome token."
+          },
+          {
+            "fr": "Le skill de revue client est écrit pour l'équipe de Metronome.",
+            "en": "The customer review skill is written for Metronome's own team."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Facturer des appels d'API",
+              "en": "Billing API calls"
+            },
+            "ask": {
+              "fr": "Aide-moi à envoyer l'usage de mes clients à Metronome, avec un identifiant unique par événement.",
+              "en": "Help me send my customers' usage to Metronome, with a unique identifier per event."
+            },
+            "gain": {
+              "fr": "Pas de double comptage.",
+              "en": "No double counting."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "invoice"
+          },
+          {
+            "title": {
+              "fr": "Passer de Stripe à Metronome",
+              "en": "Moving from Stripe to Metronome"
+            },
+            "ask": {
+              "fr": "Explique comment migrer mes compteurs Stripe Billing vers Metronome, avec un essai en parallèle.",
+              "en": "Explain how to migrate my Stripe Billing meters to Metronome, with a parallel run."
+            },
+            "gain": {
+              "fr": "Une migration préparée.",
+              "en": "A prepared migration."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "automation"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Confirme le compte visé",
+              "en": "Confirm the target account"
+            },
+            "fr": "Bac à sable et production partagent la même adresse : le jeton décide. Vérifie-le avant toute écriture.",
+            "en": "Sandbox and production share one address: the token decides. Check it before any write.",
+            "source": "https://github.com/stripe/ai/tree/main/skills/metronome",
+            "icon": "confirm"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Des événements ignorés ?",
+              "en": "Events ignored?"
+            },
+            "fr": "Un événement sans compteur facturable correspondant est stocké mais exclu de l'usage.",
+            "en": "An event with no matching billable metric is stored but left out of usage.",
+            "workaround": {
+              "fr": "Crée les compteurs facturables avant d'envoyer les événements.",
+              "en": "Create the billable metrics before sending events."
+            },
+            "source": "https://github.com/stripe/ai/tree/main/skills/metronome",
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Stripe : skills",
+            "url": "https://docs.stripe.com/skills.md"
+          },
+          {
+            "label": "Stripe : dépôt du skill",
+            "url": "https://github.com/stripe/ai/tree/main/skills/metronome"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe et porte sur Metronome. Il encadre les intégrations de facturation à l'usage.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe and covers Metronome. It frames usage-based billing integrations."
+        },
+        "tagline": {
+          "fr": "Une facturation à l'usage sans faux pas.",
+          "en": "Usage-based billing without missteps."
+        },
+        "without": {
+          "fr": "ton assistant devine les champs et les unités.",
+          "en": "your assistant guesses the fields and units."
+        },
+        "with": {
+          "fr": "il lit la documentation et suit les règles de Metronome.",
+          "en": "it reads the docs and follows Metronome's rules."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Stripe",
+            "en": "Published by Stripe"
+          },
+          {
+            "fr": "Il faut un outil de code",
+            "en": "Needs a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il lit la documentation de Metronome avant de répondre.",
+          "en": "It reads Metronome's documentation before answering."
+        },
+        {
+          "fr": "Il couvre événements, contrats, factures et crédits.",
+          "en": "It covers events, contracts, invoices and credits."
+        },
+        {
+          "fr": "Il demande ta confirmation avant toute écriture.",
+          "en": "It asks your confirmation before any write."
         }
       ],
       "host_name": "Stripe"
@@ -20070,8 +20784,8 @@
       "slug": "stripe-apps",
       "name": "stripe-apps",
       "display_name": {
-        "fr": "Applications et extensions Stripe",
-        "en": "Stripe Apps and extensions"
+        "fr": "Créer des apps pour le Dashboard Stripe",
+        "en": "Build apps for the Stripe Dashboard"
       },
       "publisher": "Stripe",
       "official": true,
@@ -20128,6 +20842,242 @@
         {
           "label": "Stripe — source consultée",
           "url": "https://docs.stripe.com/.well-known/skills/index.json"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 2111,
+        "last_update": "2026-12-01",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/stripe-apps/SKILL.md",
+        "source": "https://github.com/stripe/ai/blob/main/skills/stripe-apps/SKILL.md",
+        "license": "MIT",
+        "lines": 79
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/stripe/ai/stripe-apps"
+        },
+        "repo": "stripe/ai",
+        "repo_url": "https://github.com/stripe/ai",
+        "installs": 1791,
+        "first_seen": "2026-08-08",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/stripe-apps/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/stripe-apps/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "fail",
+            "url": "https://www.skills.sh/stripe/ai/stripe-apps/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "stripe",
+      "layout": "directory",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il crée et modifie des fichiers dans ton projet, selon les guides du skill.",
+        "en": "It creates and edits files in your project, following the skill's guides."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Une app pour ton Dashboard Stripe s'écrit avec des règles précises. Ce skill fait lire les bons guides à ton assistant avant qu'il touche au code.",
+          "en": "A Stripe Dashboard app is written to precise rules. This skill makes your assistant read the right guides before it touches code.",
+          "source": "https://docs.stripe.com/skills.md"
+        },
+        "what": {
+          "fr": "Ton assistant choisit le guide qui correspond à ta demande, puis le lit en entier. Il crée ou modifie l'app en suivant ces consignes.",
+          "en": "Your assistant picks the guide that fits your request, then reads it in full. It creates or edits the app following those instructions."
+        },
+        "verify": {
+          "fr": "Demande d'ajouter une page à ton Dashboard Stripe. Il doit annoncer les guides qu'il lit avant de créer des fichiers.",
+          "en": "Ask to add a page to your Stripe Dashboard. It should name the guides it reads before creating files."
+        },
+        "for": {
+          "fr": "Tu veux personnaliser le Dashboard Stripe ou ajouter une action à tes workflows.",
+          "en": "You want to customize the Stripe Dashboard or add an action to your workflows."
+        },
+        "not_for": {
+          "fr": "Tu veux brancher des paiements sur ton site : le skill de bonnes pratiques Stripe est fait pour cela.",
+          "en": "You want to add payments to your site: the Stripe best-practices skill is for that."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Stripe : skills/stripe-apps",
+          "url": "https://github.com/stripe/ai/tree/main/skills/stripe-apps"
+        },
+        "contains": [
+          {
+            "fr": "Choisir le bon type d'extension avant d'écrire du code.",
+            "en": "Choosing the right extension type before writing code."
+          },
+          {
+            "fr": "Construire l'interface du Dashboard, avec ses composants.",
+            "en": "Building the Dashboard interface, with its components."
+          },
+          {
+            "fr": "Écrire des scripts d'extension et des actions de workflow.",
+            "en": "Writing script extensions and workflow actions."
+          },
+          {
+            "fr": "Prévoir l'authentification, les webhooks et la publication.",
+            "en": "Planning authentication, webhooks and publishing."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il dit ce qui est inconnu ou non pris en charge avant d'avancer.",
+            "en": "It says what is unknown or unsupported before going ahead."
+          },
+          {
+            "fr": "Il s'en tient à ta demande et ne charge pas tous les guides.",
+            "en": "It sticks to your request and does not load every guide."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Une page dans le Dashboard",
+              "en": "A page in the Dashboard"
+            },
+            "ask": {
+              "fr": "Crée une app Stripe qui affiche un résumé de mes clients dans le Dashboard.",
+              "en": "Create a Stripe app that shows a customer summary in the Dashboard."
+            },
+            "gain": {
+              "fr": "Une app prête à tester.",
+              "en": "An app ready to test."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "web"
+          },
+          {
+            "title": {
+              "fr": "Une action de workflow",
+              "en": "A workflow action"
+            },
+            "ask": {
+              "fr": "Ajoute une action personnalisée à mes workflows Stripe, avec un script.",
+              "en": "Add a custom action to my Stripe workflows, with a script."
+            },
+            "gain": {
+              "fr": "Un workflow sur mesure.",
+              "en": "A tailor-made workflow."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "automation"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Dis ce que l'app doit faire",
+              "en": "Say what the app must do"
+            },
+            "fr": "Une demande précise permet au skill de choisir le bon guide dès le départ.",
+            "en": "A precise request lets the skill pick the right guide from the start.",
+            "source": "https://github.com/stripe/ai/tree/main/skills/stripe-apps",
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Une fonction n'existe pas ?",
+              "en": "A feature does not exist?"
+            },
+            "fr": "Un nom d'extension ne prouve pas qu'elle fait ce que tu veux. Le skill vérifie la documentation.",
+            "en": "An extension's name does not prove it does what you want. The skill checks the documentation.",
+            "workaround": {
+              "fr": "Demande-lui d'indiquer ce que la documentation ne confirme pas.",
+              "en": "Ask it to state what the documentation does not confirm."
+            },
+            "source": "https://github.com/stripe/ai/tree/main/skills/stripe-apps",
+            "icon": "limit"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Stripe : skills",
+            "url": "https://docs.stripe.com/skills.md"
+          },
+          {
+            "label": "Stripe : dépôt du skill",
+            "url": "https://github.com/stripe/ai/tree/main/skills/stripe-apps"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe. Il couvre les apps et extensions du Dashboard.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe. It covers Dashboard apps and extensions."
+        },
+        "tagline": {
+          "fr": "Des apps Stripe écrites selon les guides.",
+          "en": "Stripe apps written by the guides."
+        },
+        "without": {
+          "fr": "ton assistant improvise l'app d'après sa mémoire.",
+          "en": "your assistant improvises the app from memory."
+        },
+        "with": {
+          "fr": "il lit d'abord les guides, puis écrit l'app.",
+          "en": "it reads the guides first, then writes the app."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Stripe",
+            "en": "Published by Stripe"
+          },
+          {
+            "fr": "Il faut un outil de code",
+            "en": "Needs a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il choisit le type d'extension adapté à ta demande.",
+          "en": "It picks the extension type that fits your request."
+        },
+        {
+          "fr": "Il lit les guides avant de créer ou modifier des fichiers.",
+          "en": "It reads the guides before creating or editing files."
+        },
+        {
+          "fr": "Il signale ce que la documentation ne confirme pas.",
+          "en": "It flags what the documentation does not confirm."
         }
       ],
       "host_name": "Stripe"
@@ -20362,14 +21312,93 @@
           }
         ]
       },
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 2111,
+        "last_update": "2026-11-20",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/stripe-best-practices/SKILL.md",
+        "source": "https://github.com/stripe/ai/blob/main/skills/stripe-best-practices/SKILL.md",
+        "license": "MIT",
+        "lines": 80
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/stripe/ai/stripe-best-practices"
+        },
+        "repo": "stripe/ai",
+        "repo_url": "https://github.com/stripe/ai",
+        "installs": 105509,
+        "first_seen": "2026-01-21",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/stripe-best-practices/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/stripe-best-practices/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/stripe/ai/stripe-best-practices/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "stripe",
+      "layout": "directory",
+      "risk": {
+        "level": "read_only",
+        "fr": "Il guide ton assistant de code : il ne touche pas à ton compte Stripe.",
+        "en": "It guides your coding assistant: it does not touch your Stripe account."
+      },
+      "summary_points": [
+        {
+          "fr": "Il t'aide à choisir entre Checkout Sessions et PaymentIntents.",
+          "en": "It helps you choose between Checkout Sessions and PaymentIntents."
+        },
+        {
+          "fr": "Il couvre abonnements, taxes, Connect et sécurité des clés.",
+          "en": "It covers subscriptions, tax, Connect and key security."
+        },
+        {
+          "fr": "Il recommande un environnement de test séparé et des clés restreintes.",
+          "en": "It recommends a separate test environment and restricted keys."
+        }
+      ],
       "host_name": "Stripe"
     },
     {
       "slug": "stripe-directory",
       "name": "stripe-directory",
       "display_name": {
-        "fr": "Annuaire de prestataires Stripe",
-        "en": "Stripe provider directory"
+        "fr": "Trouver un prestataire et comment le payer",
+        "en": "Find a provider and how to pay it"
       },
       "publisher": "Stripe",
       "official": true,
@@ -20428,14 +21457,248 @@
           "url": "https://docs.stripe.com/.well-known/skills/index.json"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [
+          "curl"
+        ],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 75,
+        "grade": "B"
+      },
+      "vitality": {
+        "stars": 2111,
+        "last_update": "2026-12-02",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/stripe-directory/SKILL.md",
+        "source": "https://github.com/stripe/ai/blob/main/skills/stripe-directory/SKILL.md",
+        "license": "MIT",
+        "lines": 230
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/stripe/ai/stripe-directory"
+        },
+        "repo": "stripe/ai",
+        "repo_url": "https://github.com/stripe/ai",
+        "installs": 4562,
+        "first_seen": "2026-06-10",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/stripe-directory/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/stripe-directory/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/stripe/ai/stripe-directory/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "stripe",
+      "layout": "directory",
+      "risk": {
+        "level": "network",
+        "fr": "Il interroge l'annuaire de Stripe, sans identifiants pour la recherche d'une entreprise.",
+        "en": "It queries Stripe's directory, with no credentials for a business lookup."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Trouver un prestataire, puis savoir comment le payer ou s'y connecter : c'est le travail de l'annuaire. Ce skill l'ouvre à ton assistant.",
+          "en": "Finding a provider, then knowing how to pay or connect to it: that is the directory's job. This skill opens it to your assistant.",
+          "source": "https://docs.stripe.com/skills.md"
+        },
+        "what": {
+          "fr": "Ton assistant identifie un prestataire ou un service externe. Il en tire la façon documentée de le payer, le réserver ou l'intégrer.",
+          "en": "Your assistant identifies an outside provider or service. It derives the documented way to pay, book or integrate with it."
+        },
+        "verify": {
+          "fr": "Demande de trouver un hébergeur pour ton projet. Il doit proposer des options classées, avec la façon de les utiliser.",
+          "en": "Ask to find a host for your project. It should offer ranked options, with how to use them."
+        },
+        "for": {
+          "fr": "Tu laisses ton assistant choisir ou contacter un service externe : base de données, hébergement, e-mail.",
+          "en": "You let your assistant choose or contact an outside service: database, hosting, email."
+        },
+        "not_for": {
+          "fr": "Tu veux seulement une recherche web : ce skill sert à agir, pas à chercher pour chercher.",
+          "en": "You only want a web search: this skill is for acting, not for searching for its own sake."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Stripe : skills/stripe-directory",
+          "url": "https://github.com/stripe/ai/tree/main/skills/stripe-directory"
+        },
+        "contains": [
+          {
+            "fr": "Comparer des prestataires classés selon la facilité pour un agent.",
+            "en": "Comparing providers ranked by how easily an agent can use them."
+          },
+          {
+            "fr": "Retrouver la voie documentée pour payer ou réserver.",
+            "en": "Finding the documented path to pay or book."
+          },
+          {
+            "fr": "Consulter une entreprise précise par son adresse de site.",
+            "en": "Looking up a specific business by its website address."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "La consultation d'une entreprise est un aperçu à couverture limitée.",
+            "en": "Looking up a business is a preview with limited coverage."
+          },
+          {
+            "fr": "Une route listée ne garantit pas que ton outil la prend en charge.",
+            "en": "A listed route does not guarantee your tool supports it."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Choisir une base de données",
+              "en": "Choosing a database"
+            },
+            "ask": {
+              "fr": "Trouve-moi un service de base de données et dis-moi comment le mettre en place.",
+              "en": "Find me a database service and tell me how to set it up."
+            },
+            "gain": {
+              "fr": "Un choix et une marche à suivre.",
+              "en": "A choice and a way forward."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "data"
+          },
+          {
+            "title": {
+              "fr": "Payer une entreprise",
+              "en": "Paying a business"
+            },
+            "ask": {
+              "fr": "Regarde comment payer cette entreprise à partir de son site.",
+              "en": "Check how to pay this business from its website."
+            },
+            "gain": {
+              "fr": "La voie de paiement documentée.",
+              "en": "The documented payment route."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "invoice"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Donne l'adresse du site",
+              "en": "Give the site address"
+            },
+            "fr": "Si tu connais l'entreprise, son adresse de site évite une recherche large.",
+            "en": "If you know the business, its site address avoids a broad search.",
+            "source": "https://github.com/stripe/ai/tree/main/skills/stripe-directory",
+            "icon": "link"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Aucune entreprise trouvée ?",
+              "en": "No business found?"
+            },
+            "fr": "L'aperçu a une couverture limitée : l'absence d'une entrée ne signifie pas que l'entreprise est introuvable.",
+            "en": "The preview has limited coverage: a missing entry does not mean the business cannot be reached.",
+            "workaround": {
+              "fr": "Passe par la recherche en ligne de commande, ou contacte l'entreprise directement.",
+              "en": "Use the command-line search, or contact the business directly."
+            },
+            "source": "https://github.com/stripe/ai/tree/main/skills/stripe-directory",
+            "icon": "limit"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Stripe : skills",
+            "url": "https://docs.stripe.com/skills.md"
+          },
+          {
+            "label": "Stripe : dépôt du skill",
+            "url": "https://github.com/stripe/ai/tree/main/skills/stripe-directory"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe. Il donne à ton assistant un annuaire de services à utiliser.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe. It gives your assistant a directory of services to use."
+        },
+        "tagline": {
+          "fr": "L'annuaire de services pour ton assistant.",
+          "en": "A services directory for your assistant."
+        },
+        "without": {
+          "fr": "ton assistant devine quel service choisir.",
+          "en": "your assistant guesses which service to pick."
+        },
+        "with": {
+          "fr": "il consulte un annuaire et suit la voie documentée.",
+          "en": "it consults a directory and follows the documented route."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Stripe",
+            "en": "Published by Stripe"
+          },
+          {
+            "fr": "Il faut un outil de code",
+            "en": "Needs a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il identifie un prestataire ou un service externe.",
+          "en": "It identifies an outside provider or service."
+        },
+        {
+          "fr": "Il donne la façon documentée de le payer ou de l'intégrer.",
+          "en": "It gives the documented way to pay or integrate with it."
+        },
+        {
+          "fr": "Il consulte une entreprise précise à partir de son site.",
+          "en": "It looks up a specific business from its site."
+        }
+      ],
       "host_name": "Stripe"
     },
     {
       "slug": "stripe-docs",
       "name": "stripe-docs",
       "display_name": {
-        "fr": "Documentation Stripe",
-        "en": "Stripe documentation"
+        "fr": "Lire la documentation Stripe depuis le terminal",
+        "en": "Read Stripe docs from the terminal"
       },
       "publisher": "Stripe",
       "official": true,
@@ -20494,14 +21757,249 @@
           "url": "https://docs.stripe.com/.well-known/skills/index.json"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [
+          "WebFetch",
+          "curl"
+        ],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 75,
+        "grade": "B"
+      },
+      "vitality": {
+        "stars": 2111,
+        "last_update": "2026-09-09",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/stripe-docs/SKILL.md",
+        "source": "https://github.com/stripe/ai/blob/main/skills/stripe-docs/SKILL.md",
+        "license": "MIT",
+        "lines": 48
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/stripe/ai/stripe-docs"
+        },
+        "repo": "stripe/ai",
+        "repo_url": "https://github.com/stripe/ai",
+        "installs": 3127,
+        "first_seen": "2026-07-21",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/stripe-docs/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/stripe-docs/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/stripe-docs/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "stripe",
+      "layout": "directory",
+      "risk": {
+        "level": "network",
+        "fr": "Il lit la documentation de Stripe en ligne, et tes pages réservées si tu es connecté.",
+        "en": "It reads Stripe's online documentation, and gated pages if you are logged in."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Ton assistant n'a plus à fouiller le web pour une page de Stripe. Ce skill lui donne la commande qui lit la documentation et la référence d'API.",
+          "en": "Your assistant no longer has to dig through the web for a Stripe page. This skill gives it the command that reads the docs and API reference.",
+          "source": "https://docs.stripe.com/skills.md"
+        },
+        "what": {
+          "fr": "Ton assistant utilise la commande de documentation de Stripe plutôt qu'un téléchargement brut. Il lit une page, cherche un mot ou consulte la référence d'API.",
+          "en": "Your assistant uses Stripe's docs command rather than a raw download. It reads a page, searches a keyword or looks up the API reference."
+        },
+        "verify": {
+          "fr": "Demande la référence de l'objet produit de Stripe. Il doit lancer la commande de documentation, pas ouvrir une page web.",
+          "en": "Ask for Stripe's product object reference. It should run the docs command, not open a web page."
+        },
+        "for": {
+          "fr": "Tu codes avec Stripe et tu veux que ton assistant lise la documentation à jour.",
+          "en": "You code with Stripe and want your assistant to read up-to-date documentation."
+        },
+        "not_for": {
+          "fr": "Tu veux lire les données de ton compte en production : il faut le serveur MCP Stripe.",
+          "en": "You want to read your live account data: that needs the Stripe MCP server."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Stripe : skills/stripe-docs",
+          "url": "https://github.com/stripe/ai/tree/main/skills/stripe-docs"
+        },
+        "contains": [
+          {
+            "fr": "Lire une page de documentation à partir de son chemin.",
+            "en": "Reading a documentation page from its path."
+          },
+          {
+            "fr": "Chercher un mot dans toute la documentation.",
+            "en": "Searching a keyword across the documentation."
+          },
+          {
+            "fr": "Consulter la référence d'API par ressource, méthode ou événement.",
+            "en": "Looking up the API reference by resource, method or event."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il faut la CLI Stripe, dans une version récente pour les pages réservées.",
+            "en": "It needs the Stripe CLI, in a recent version for gated pages."
+          },
+          {
+            "fr": "Les pages réservées demandent de te connecter à Stripe.",
+            "en": "Gated pages require you to log in to Stripe."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Retrouver un champ d'API",
+              "en": "Finding an API field"
+            },
+            "ask": {
+              "fr": "Cherche dans la référence de Stripe le champ qui décrit la devise d'un produit.",
+              "en": "Search Stripe's reference for the field describing a product's currency."
+            },
+            "gain": {
+              "fr": "La bonne réponse, à la source.",
+              "en": "The right answer, at the source."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "search"
+          },
+          {
+            "title": {
+              "fr": "Comprendre un événement",
+              "en": "Understanding an event"
+            },
+            "ask": {
+              "fr": "Explique l'événement de création d'un produit, d'après la documentation de Stripe.",
+              "en": "Explain the product creation event, from Stripe's documentation."
+            },
+            "gain": {
+              "fr": "Un événement bien compris.",
+              "en": "An event well understood."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "doc"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Mets la CLI à jour",
+              "en": "Update the CLI"
+            },
+            "fr": "Une version trop ancienne ne lit pas les pages réservées : garde la CLI à jour.",
+            "en": "A version that is too old cannot read gated pages: keep the CLI up to date.",
+            "source": "https://github.com/stripe/ai/tree/main/skills/stripe-docs",
+            "icon": "settings"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Une page réservée reste fermée ?",
+              "en": "A gated page will not open?"
+            },
+            "fr": "Les pages réservées demandent une connexion et une CLI assez récente.",
+            "en": "Gated pages need a login and a recent enough CLI.",
+            "workaround": {
+              "fr": "Connecte-toi avec la commande de connexion Stripe, puis mets la CLI à jour.",
+              "en": "Log in with Stripe's login command, then update the CLI."
+            },
+            "source": "https://github.com/stripe/ai/tree/main/skills/stripe-docs",
+            "icon": "session"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Stripe : skills",
+            "url": "https://docs.stripe.com/skills.md"
+          },
+          {
+            "label": "Stripe : dépôt du skill",
+            "url": "https://github.com/stripe/ai/tree/main/skills/stripe-docs"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe. Il apprend à ton assistant à lire sa documentation proprement.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe. It teaches your assistant to read its documentation properly."
+        },
+        "tagline": {
+          "fr": "La documentation Stripe, lue à la source.",
+          "en": "Stripe docs, read at the source."
+        },
+        "without": {
+          "fr": "ton assistant télécharge des pages web en vrac.",
+          "en": "your assistant downloads web pages in bulk."
+        },
+        "with": {
+          "fr": "il lit la documentation avec la commande dédiée.",
+          "en": "it reads the docs with the dedicated command."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Stripe",
+            "en": "Published by Stripe"
+          },
+          {
+            "fr": "Il faut un outil de code",
+            "en": "Needs a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il lit une page de documentation par son chemin.",
+          "en": "It reads a documentation page by its path."
+        },
+        {
+          "fr": "Il cherche un mot dans toute la documentation.",
+          "en": "It searches a keyword across all the documentation."
+        },
+        {
+          "fr": "Il consulte la référence d'API par ressource ou événement.",
+          "en": "It looks up the API reference by resource or event."
+        }
+      ],
       "host_name": "Stripe"
     },
     {
       "slug": "stripe-implementation-planner",
       "name": "stripe-implementation-planner",
       "display_name": {
-        "fr": "Planification d'intégration Stripe",
-        "en": "Stripe integration planning"
+        "fr": "Planifier ton intégration Stripe",
+        "en": "Plan your Stripe integration"
       },
       "publisher": "Stripe",
       "official": true,
@@ -20560,14 +22058,248 @@
           "url": "https://docs.stripe.com/.well-known/skills/index.json"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [
+          "@stripe/cli"
+        ],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 90,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 2111,
+        "last_update": "2026-12-03",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/stripe-implementation-planner/SKILL.md",
+        "source": "https://github.com/stripe/ai/blob/main/skills/stripe-implementation-planner/SKILL.md",
+        "license": "MIT",
+        "lines": 91
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/stripe/ai/stripe-implementation-planner"
+        },
+        "repo": "stripe/ai",
+        "repo_url": "https://github.com/stripe/ai",
+        "installs": 182,
+        "first_seen": "2026-11-15",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/stripe-implementation-planner/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/stripe-implementation-planner/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/stripe-implementation-planner/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "stripe",
+      "layout": "directory",
+      "risk": {
+        "level": "network",
+        "fr": "Il interroge la CLI Stripe pour obtenir un plan : il n'écrit pas ton code.",
+        "en": "It queries the Stripe CLI for a plan: it does not write your code."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Avant la première ligne de code Stripe, il faut savoir quels produits choisir. Ce skill te fait décrire ton activité et te rend un plan.",
+          "en": "Before the first line of Stripe code, you need to know which products to pick. This skill has you describe your business and returns a plan.",
+          "source": "https://docs.stripe.com/skills.md"
+        },
+        "what": {
+          "fr": "Ton assistant te pose les questions utiles : modèle économique, façon d'encaisser, pays. Il demande ensuite un plan personnalisé à la CLI Stripe.",
+          "en": "Your assistant asks the useful questions: business model, how you collect, countries. It then asks the Stripe CLI for a personalized plan."
+        },
+        "verify": {
+          "fr": "Décris une boutique en ligne avec abonnements et demande un plan Stripe. Il doit poser des questions avant de lancer le plan.",
+          "en": "Describe an online shop with subscriptions and ask for a Stripe plan. It should ask questions before running the plan."
+        },
+        "for": {
+          "fr": "Tu démarres avec Stripe ou tu étends une intégration existante, par exemple vers les abonnements.",
+          "en": "You are starting with Stripe or extending an existing integration, for example to subscriptions."
+        },
+        "not_for": {
+          "fr": "Tu veux déboguer ou mettre à jour une intégration existante : le skill de bonnes pratiques est plus adapté.",
+          "en": "You want to debug or upgrade an existing integration: the best-practices skill fits better."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Stripe : skills/stripe-implementation-planner",
+          "url": "https://github.com/stripe/ai/tree/main/skills/stripe-implementation-planner"
+        },
+        "contains": [
+          {
+            "fr": "Te poser quelques questions sur ton activité avant de planifier.",
+            "en": "Asking a few questions about your business before planning."
+          },
+          {
+            "fr": "Obtenir une recommandation de produits Stripe et d'architecture.",
+            "en": "Getting a recommendation of Stripe products and architecture."
+          },
+          {
+            "fr": "Résumer le plan, les compromis et les décisions encore ouvertes.",
+            "en": "Summarizing the plan, tradeoffs and open decisions."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Plusieurs produits n'ont pas de conseils dédiés, comme Treasury ou Radar.",
+            "en": "Several products have no dedicated guidance, such as Treasury or Radar."
+          },
+          {
+            "fr": "Il n'inspecte pas ton code existant et ne produit pas de plan de migration.",
+            "en": "It does not inspect your existing code or produce a migration plan."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Lancer une boutique",
+              "en": "Launching a shop"
+            },
+            "ask": {
+              "fr": "Je vends des produits en ligne et en abonnement. Planifie mon intégration Stripe.",
+              "en": "I sell products online and by subscription. Plan my Stripe integration."
+            },
+            "gain": {
+              "fr": "Les bons produits dès le départ.",
+              "en": "The right products from the start."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "shop"
+          },
+          {
+            "title": {
+              "fr": "Ajouter les paiements en magasin",
+              "en": "Adding in-person payments"
+            },
+            "ask": {
+              "fr": "J'ajoute des paiements en personne à mon site. Que faut-il prévoir côté Stripe ?",
+              "en": "I am adding in-person payments to my site. What should I plan on the Stripe side?"
+            },
+            "gain": {
+              "fr": "Une extension sans surprise.",
+              "en": "An expansion without surprises."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "task"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Décris tout ton besoin",
+              "en": "Describe your whole need"
+            },
+            "fr": "Le skill garde toutes tes exigences : ne réduis pas ton cas à une seule fonction.",
+            "en": "The skill keeps all your requirements: do not narrow your case to a single feature.",
+            "source": "https://github.com/stripe/ai/tree/main/skills/stripe-implementation-planner",
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Un produit manque ?",
+              "en": "A product is missing?"
+            },
+            "fr": "Un produit absent ne veut pas dire qu'il est inutile : certains n'ont pas de conseils dédiés.",
+            "en": "A missing product does not mean it is useless: some have no dedicated guidance.",
+            "workaround": {
+              "fr": "Complète avec la documentation de Stripe pour ces produits.",
+              "en": "Complete with Stripe's documentation for those products."
+            },
+            "source": "https://github.com/stripe/ai/tree/main/skills/stripe-implementation-planner",
+            "icon": "limit"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Stripe : skills",
+            "url": "https://docs.stripe.com/skills.md"
+          },
+          {
+            "label": "Stripe : dépôt du skill",
+            "url": "https://github.com/stripe/ai/tree/main/skills/stripe-implementation-planner"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe. Il prépare le choix des produits avant l'intégration.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe. It prepares the choice of products before integration."
+        },
+        "tagline": {
+          "fr": "Un plan Stripe avant la première ligne.",
+          "en": "A Stripe plan before the first line."
+        },
+        "without": {
+          "fr": "tu choisis tes produits Stripe au hasard.",
+          "en": "you pick your Stripe products by chance."
+        },
+        "with": {
+          "fr": "tu reçois un plan fondé sur ton activité.",
+          "en": "you get a plan based on your business."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Stripe",
+            "en": "Published by Stripe"
+          },
+          {
+            "fr": "Il faut un outil de code",
+            "en": "Needs a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il te pose des questions sur ton activité avant de planifier.",
+          "en": "It asks you about your business before planning."
+        },
+        {
+          "fr": "Il demande un plan personnalisé à la CLI Stripe.",
+          "en": "It asks the Stripe CLI for a personalized plan."
+        },
+        {
+          "fr": "Il résume le plan, les compromis et les décisions ouvertes.",
+          "en": "It summarizes the plan, tradeoffs and open decisions."
+        }
+      ],
       "host_name": "Stripe"
     },
     {
       "slug": "stripe-pay",
       "name": "stripe-pay",
       "display_name": {
-        "fr": "Payer une entreprise Stripe",
-        "en": "Pay a Stripe business"
+        "fr": "Envoyer de l'argent à une entreprise Stripe",
+        "en": "Send money to a Stripe business"
       },
       "publisher": "Stripe",
       "official": true,
@@ -20626,14 +22358,250 @@
           "url": "https://docs.stripe.com/.well-known/skills/index.json"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 2111,
+        "last_update": "2026-12-01",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/stripe-pay/SKILL.md",
+        "source": "https://github.com/stripe/ai/blob/main/skills/stripe-pay/SKILL.md",
+        "license": "MIT",
+        "lines": 66
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/stripe/ai/stripe-pay"
+        },
+        "repo": "stripe/ai",
+        "repo_url": "https://github.com/stripe/ai",
+        "installs": 898,
+        "first_seen": "2026-09-15",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/stripe-pay/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/stripe-pay/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/stripe/ai/stripe-pay/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "stripe",
+      "layout": "directory",
+      "risk": {
+        "level": "network",
+        "fr": "Il peut envoyer de l'argent : il montre la commande et attend ton accord.",
+        "en": "It can send money: it shows the command and waits for your approval."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Un assistant qui peut payer, ça se surveille. Ce skill lui impose de montrer la commande exacte et d'attendre ton accord avant d'envoyer des fonds.",
+          "en": "An assistant that can pay needs watching. This skill makes it show the exact command and wait for your approval before sending funds.",
+          "source": "https://docs.stripe.com/skills.md"
+        },
+        "what": {
+          "fr": "Ton assistant prépare un virement vers une autre entreprise Stripe, identifiée par son profil. Il montre les frais et les délais avant de te demander de confirmer.",
+          "en": "Your assistant prepares a transfer to another Stripe business, identified by its profile. It shows the fee and timing before asking you to confirm."
+        },
+        "verify": {
+          "fr": "Demande un virement d'essai en simulation. Il doit montrer la commande et ne rien envoyer sans ton accord.",
+          "en": "Ask for a trial transfer as a dry run. It should show the command and send nothing without your approval."
+        },
+        "for": {
+          "fr": "Tu paies d'autres entreprises Stripe et veux que ton assistant prépare le virement, sans l'envoyer seul.",
+          "en": "You pay other Stripe businesses and want your assistant to prepare the transfer, not send it alone."
+        },
+        "not_for": {
+          "fr": "Tu n'as pas de profil Stripe ni de compte financier approvisionné : le virement ne pourra pas partir.",
+          "en": "You have no Stripe profile or funded financial account: the transfer cannot go out."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Stripe : skills/stripe-pay",
+          "url": "https://github.com/stripe/ai/tree/main/skills/stripe-pay"
+        },
+        "contains": [
+          {
+            "fr": "Montrer la commande exacte et demander ton accord avant l'envoi.",
+            "en": "Showing the exact command and asking your approval before sending."
+          },
+          {
+            "fr": "Simuler le virement pour le relire sans envoyer d'argent.",
+            "en": "Simulating the transfer so you can read it without sending money."
+          },
+          {
+            "fr": "Retrouver le destinataire dans l'annuaire s'il manque.",
+            "en": "Finding the recipient in the directory if missing."
+          },
+          {
+            "fr": "Donner le lien de paiement quand le virement est impossible.",
+            "en": "Giving the payment link when the transfer is not possible."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il faut un profil Stripe et un compte financier approvisionné pour l'envoi.",
+            "en": "Sending needs a Stripe profile and a funded financial account."
+          },
+          {
+            "fr": "Il ne devine ni le montant, ni la devise, ni le destinataire.",
+            "en": "It does not guess the amount, currency or recipient."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Payer un prestataire",
+              "en": "Paying a contractor"
+            },
+            "ask": {
+              "fr": "Prépare en simulation un virement vers le profil Stripe de mon prestataire.",
+              "en": "Prepare a dry-run transfer to my contractor's Stripe profile."
+            },
+            "gain": {
+              "fr": "Un virement relu avant l'envoi.",
+              "en": "A transfer reviewed before sending."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "invoice"
+          },
+          {
+            "title": {
+              "fr": "Vérifier un destinataire",
+              "en": "Checking a recipient"
+            },
+            "ask": {
+              "fr": "Vérifie le profil Stripe de cette entreprise avant de lui envoyer de l'argent.",
+              "en": "Check this business's Stripe profile before sending it money."
+            },
+            "gain": {
+              "fr": "Pas d'erreur de destinataire.",
+              "en": "No wrong recipient."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "search"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Passe d'abord en simulation",
+              "en": "Run a dry run first"
+            },
+            "fr": "La simulation affiche le virement sans envoyer d'argent ni demander d'approbation.",
+            "en": "The dry run shows the transfer without sending money or requesting approval.",
+            "source": "https://github.com/stripe/ai/tree/main/skills/stripe-pay",
+            "icon": "confirm"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Le virement ne part pas ?",
+              "en": "The transfer does not go out?"
+            },
+            "fr": "Il manque un profil Stripe, un compte financier approvisionné ou un compte de destination valide chez le destinataire.",
+            "en": "A Stripe profile, a funded financial account or a valid destination on the recipient's side is missing.",
+            "workaround": {
+              "fr": "Lis le message d'erreur, puis complète la configuration manquante avant de réessayer.",
+              "en": "Read the error message, then complete the missing setup before retrying."
+            },
+            "source": "https://github.com/stripe/ai/tree/main/skills/stripe-pay",
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Stripe : skills",
+            "url": "https://docs.stripe.com/skills.md"
+          },
+          {
+            "label": "Stripe : dépôt du skill",
+            "url": "https://github.com/stripe/ai/tree/main/skills/stripe-pay"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe. Il encadre l'envoi d'argent par ton assistant.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe. It frames how your assistant sends money."
+        },
+        "tagline": {
+          "fr": "Un virement relu avant de partir.",
+          "en": "A transfer reviewed before it goes."
+        },
+        "without": {
+          "fr": "ton assistant pourrait envoyer l'argent sans contrôle.",
+          "en": "your assistant could send the money unchecked."
+        },
+        "with": {
+          "fr": "il montre la commande et attend ton accord.",
+          "en": "it shows the command and waits for your approval."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Stripe",
+            "en": "Published by Stripe"
+          },
+          {
+            "fr": "Il faut un outil de code",
+            "en": "Needs a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il montre la commande exacte avant tout envoi d'argent.",
+          "en": "It shows the exact command before any money is sent."
+        },
+        {
+          "fr": "Il simule le virement pour que tu le relises.",
+          "en": "It simulates the transfer so you can review it."
+        },
+        {
+          "fr": "Il ne devine ni le montant ni le destinataire.",
+          "en": "It guesses neither the amount nor the recipient."
+        }
+      ],
       "host_name": "Stripe"
     },
     {
       "slug": "stripe-projects",
       "name": "stripe-projects",
       "display_name": {
-        "fr": "Services via Stripe Projects",
-        "en": "Services through Stripe Projects"
+        "fr": "Créer base de données et services avec Stripe Projects",
+        "en": "Set up databases and services with Stripe Projects"
       },
       "publisher": "Stripe",
       "official": true,
@@ -20690,6 +22658,244 @@
         {
           "label": "Stripe — source consultée",
           "url": "https://docs.stripe.com/.well-known/skills/index.json"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [
+          "curl"
+        ],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 75,
+        "grade": "B"
+      },
+      "vitality": {
+        "stars": 2111,
+        "last_update": "2026-12-03",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/stripe-projects/SKILL.md",
+        "source": "https://github.com/stripe/ai/blob/main/skills/stripe-projects/SKILL.md",
+        "license": "MIT",
+        "lines": 177
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/stripe/ai/stripe-projects"
+        },
+        "repo": "stripe/ai",
+        "repo_url": "https://github.com/stripe/ai",
+        "installs": 73234,
+        "first_seen": "2026-03-26",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/stripe-projects/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/stripe/ai/stripe-projects/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "fail",
+            "url": "https://www.skills.sh/stripe/ai/stripe-projects/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "stripe",
+      "layout": "directory",
+      "risk": {
+        "level": "network",
+        "fr": "Il crée des services chez des tiers et rapatrie leurs clés dans ton projet.",
+        "en": "It creates services with third parties and brings their keys into your project."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Besoin d'une base de données ou d'une clé d'API ? Ce skill demande d'abord au catalogue de Stripe, au lieu de t'envoyer t'inscrire à la main.",
+          "en": "Need a database or an API key? This skill asks Stripe's catalog first, instead of sending you to sign up by hand.",
+          "source": "https://docs.stripe.com/skills.md"
+        },
+        "what": {
+          "fr": "Ton assistant parcourt le catalogue de Stripe Projects et crée le service voulu. Il récupère ensuite les clés et les variables d'environnement pour ton projet.",
+          "en": "Your assistant browses the Stripe Projects catalog and sets up the service you want. It then retrieves the keys and environment variables for your project."
+        },
+        "verify": {
+          "fr": "Demande « donne-moi une base Postgres ». Il doit consulter le catalogue de Projects avant de créer quoi que ce soit.",
+          "en": "Ask “give me a Postgres database”. It should check the Projects catalog before creating anything."
+        },
+        "for": {
+          "fr": "Tu lances un projet et veux ajouter base de données, authentification ou hébergement sans multiplier les inscriptions.",
+          "en": "You start a project and want to add a database, authentication or hosting without many sign-ups."
+        },
+        "not_for": {
+          "fr": "Tu veux seulement lire de la documentation : le skill de documentation Stripe suffit.",
+          "en": "You only want to read documentation: the Stripe docs skill is enough."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Stripe : skills/stripe-projects",
+          "url": "https://github.com/stripe/ai/tree/main/skills/stripe-projects"
+        },
+        "contains": [
+          {
+            "fr": "Parcourir le catalogue des services que tu peux créer.",
+            "en": "Browsing the catalog of services you can set up."
+          },
+          {
+            "fr": "Créer le service demandé et en obtenir les accès.",
+            "en": "Setting up the requested service and getting its access."
+          },
+          {
+            "fr": "Écrire les clés dans les variables d'environnement locales.",
+            "en": "Writing the keys to the local environment variables."
+          },
+          {
+            "fr": "Choisir entre l'interface MCP et la ligne de commande.",
+            "en": "Choosing between the MCP interface and the command line."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il installe la CLI Stripe et son extension Projects si elles manquent.",
+            "en": "It installs the Stripe CLI and its Projects plugin if they are missing."
+          },
+          {
+            "fr": "Il crée de vrais services chez des prestataires : relis ce qu'il propose.",
+            "en": "It sets up real services with providers: read what it proposes."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Une base de données",
+              "en": "A database"
+            },
+            "ask": {
+              "fr": "Donne-moi une base Postgres pour mon projet et range les accès dans mes variables d'environnement.",
+              "en": "Give me a Postgres database for my project and store the access in my environment variables."
+            },
+            "gain": {
+              "fr": "Une base prête, sans inscription.",
+              "en": "A database ready, no sign-up."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "data"
+          },
+          {
+            "title": {
+              "fr": "Voir ce qui existe",
+              "en": "Seeing what exists"
+            },
+            "ask": {
+              "fr": "Montre-moi le catalogue des services que je peux créer avec Stripe Projects.",
+              "en": "Show me the catalog of services I can set up with Stripe Projects."
+            },
+            "gain": {
+              "fr": "Un choix éclairé.",
+              "en": "An informed choice."
+            },
+            "source": "https://docs.stripe.com/skills.md",
+            "icon": "search"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Relis avant d'accepter",
+              "en": "Read before you accept"
+            },
+            "fr": "Chaque service créé peut avoir un coût ou des conditions : lis ce que l'assistant propose avant de valider.",
+            "en": "Each service created may have a cost or terms: read what the assistant proposes before you approve.",
+            "source": "https://github.com/stripe/ai/tree/main/skills/stripe-projects",
+            "icon": "approve"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Les clés se retrouvent partout ?",
+              "en": "Keys end up everywhere?"
+            },
+            "fr": "Les clés sont écrites dans l'environnement local : elles ne doivent pas finir dans ton dépôt.",
+            "en": "Keys are written to the local environment: they must not end up in your repository.",
+            "workaround": {
+              "fr": "Vérifie que le fichier d'environnement est ignoré par ton gestionnaire de versions.",
+              "en": "Check that the environment file is ignored by your version control."
+            },
+            "source": "https://github.com/stripe/ai/tree/main/skills/stripe-projects",
+            "icon": "key"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Stripe : skills",
+            "url": "https://docs.stripe.com/skills.md"
+          },
+          {
+            "label": "Stripe : dépôt du skill",
+            "url": "https://github.com/stripe/ai/tree/main/skills/stripe-projects"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe. Il donne à ton assistant un catalogue de services à créer.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe. It gives your assistant a catalog of services to set up."
+        },
+        "tagline": {
+          "fr": "Des services créés sans inscription à la main.",
+          "en": "Services set up without manual sign-ups."
+        },
+        "without": {
+          "fr": "tu t'inscris à chaque service et copies les clés.",
+          "en": "you sign up to each service and copy the keys."
+        },
+        "with": {
+          "fr": "l'assistant crée le service et range les clés.",
+          "en": "the assistant sets up the service and stores the keys."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Stripe",
+            "en": "Published by Stripe"
+          },
+          {
+            "fr": "Il faut un outil de code",
+            "en": "Needs a coding tool"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il parcourt le catalogue de services de Stripe Projects.",
+          "en": "It browses the Stripe Projects service catalog."
+        },
+        {
+          "fr": "Il crée le service voulu chez un prestataire tiers.",
+          "en": "It sets up the service you want with a third-party provider."
+        },
+        {
+          "fr": "Il range les clés dans tes variables d'environnement.",
+          "en": "It stores the keys in your environment variables."
         }
       ],
       "host_name": "Stripe"

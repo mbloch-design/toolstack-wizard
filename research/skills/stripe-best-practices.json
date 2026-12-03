@@ -227,5 +227,84 @@
         "en": "One command to run"
       }
     ]
-  }
+  },
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 2111,
+    "last_update": "2026-11-20",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/stripe-best-practices/SKILL.md",
+    "source": "https://github.com/stripe/ai/blob/main/skills/stripe-best-practices/SKILL.md",
+    "license": "MIT",
+    "lines": 80
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/stripe/ai/stripe-best-practices"
+    },
+    "repo": "stripe/ai",
+    "repo_url": "https://github.com/stripe/ai",
+    "installs": 105509,
+    "first_seen": "2026-01-21",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/stripe-best-practices/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/stripe-best-practices/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/stripe/ai/stripe-best-practices/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "stripe",
+  "layout": "directory",
+  "risk": {
+    "level": "read_only",
+    "fr": "Il guide ton assistant de code : il ne touche pas à ton compte Stripe.",
+    "en": "It guides your coding assistant: it does not touch your Stripe account."
+  },
+  "summary_points": [
+    {
+      "fr": "Il t'aide à choisir entre Checkout Sessions et PaymentIntents.",
+      "en": "It helps you choose between Checkout Sessions and PaymentIntents."
+    },
+    {
+      "fr": "Il couvre abonnements, taxes, Connect et sécurité des clés.",
+      "en": "It covers subscriptions, tax, Connect and key security."
+    },
+    {
+      "fr": "Il recommande un environnement de test séparé et des clés restreintes.",
+      "en": "It recommends a separate test environment and restricted keys."
+    }
+  ]
 }

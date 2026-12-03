@@ -2,8 +2,8 @@
   "slug": "stripe-projects",
   "name": "stripe-projects",
   "display_name": {
-    "fr": "Services via Stripe Projects",
-    "en": "Services through Stripe Projects"
+    "fr": "Créer base de données et services avec Stripe Projects",
+    "en": "Set up databases and services with Stripe Projects"
   },
   "publisher": "Stripe",
   "official": true,
@@ -60,6 +60,244 @@
     {
       "label": "Stripe — source consultée",
       "url": "https://docs.stripe.com/.well-known/skills/index.json"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [
+      "curl"
+    ],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 75,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 2111,
+    "last_update": "2026-12-03",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/stripe-projects/SKILL.md",
+    "source": "https://github.com/stripe/ai/blob/main/skills/stripe-projects/SKILL.md",
+    "license": "MIT",
+    "lines": 177
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/stripe/ai/stripe-projects"
+    },
+    "repo": "stripe/ai",
+    "repo_url": "https://github.com/stripe/ai",
+    "installs": 73234,
+    "first_seen": "2026-03-26",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/stripe-projects/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/stripe-projects/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "fail",
+        "url": "https://www.skills.sh/stripe/ai/stripe-projects/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "stripe",
+  "layout": "directory",
+  "risk": {
+    "level": "network",
+    "fr": "Il crée des services chez des tiers et rapatrie leurs clés dans ton projet.",
+    "en": "It creates services with third parties and brings their keys into your project."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Besoin d'une base de données ou d'une clé d'API ? Ce skill demande d'abord au catalogue de Stripe, au lieu de t'envoyer t'inscrire à la main.",
+      "en": "Need a database or an API key? This skill asks Stripe's catalog first, instead of sending you to sign up by hand.",
+      "source": "https://docs.stripe.com/skills.md"
+    },
+    "what": {
+      "fr": "Ton assistant parcourt le catalogue de Stripe Projects et crée le service voulu. Il récupère ensuite les clés et les variables d'environnement pour ton projet.",
+      "en": "Your assistant browses the Stripe Projects catalog and sets up the service you want. It then retrieves the keys and environment variables for your project."
+    },
+    "verify": {
+      "fr": "Demande « donne-moi une base Postgres ». Il doit consulter le catalogue de Projects avant de créer quoi que ce soit.",
+      "en": "Ask “give me a Postgres database”. It should check the Projects catalog before creating anything."
+    },
+    "for": {
+      "fr": "Tu lances un projet et veux ajouter base de données, authentification ou hébergement sans multiplier les inscriptions.",
+      "en": "You start a project and want to add a database, authentication or hosting without many sign-ups."
+    },
+    "not_for": {
+      "fr": "Tu veux seulement lire de la documentation : le skill de documentation Stripe suffit.",
+      "en": "You only want to read documentation: the Stripe docs skill is enough."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Stripe : skills/stripe-projects",
+      "url": "https://github.com/stripe/ai/tree/main/skills/stripe-projects"
+    },
+    "contains": [
+      {
+        "fr": "Parcourir le catalogue des services que tu peux créer.",
+        "en": "Browsing the catalog of services you can set up."
+      },
+      {
+        "fr": "Créer le service demandé et en obtenir les accès.",
+        "en": "Setting up the requested service and getting its access."
+      },
+      {
+        "fr": "Écrire les clés dans les variables d'environnement locales.",
+        "en": "Writing the keys to the local environment variables."
+      },
+      {
+        "fr": "Choisir entre l'interface MCP et la ligne de commande.",
+        "en": "Choosing between the MCP interface and the command line."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il installe la CLI Stripe et son extension Projects si elles manquent.",
+        "en": "It installs the Stripe CLI and its Projects plugin if they are missing."
+      },
+      {
+        "fr": "Il crée de vrais services chez des prestataires : relis ce qu'il propose.",
+        "en": "It sets up real services with providers: read what it proposes."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Une base de données",
+          "en": "A database"
+        },
+        "ask": {
+          "fr": "Donne-moi une base Postgres pour mon projet et range les accès dans mes variables d'environnement.",
+          "en": "Give me a Postgres database for my project and store the access in my environment variables."
+        },
+        "gain": {
+          "fr": "Une base prête, sans inscription.",
+          "en": "A database ready, no sign-up."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "data"
+      },
+      {
+        "title": {
+          "fr": "Voir ce qui existe",
+          "en": "Seeing what exists"
+        },
+        "ask": {
+          "fr": "Montre-moi le catalogue des services que je peux créer avec Stripe Projects.",
+          "en": "Show me the catalog of services I can set up with Stripe Projects."
+        },
+        "gain": {
+          "fr": "Un choix éclairé.",
+          "en": "An informed choice."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "search"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Relis avant d'accepter",
+          "en": "Read before you accept"
+        },
+        "fr": "Chaque service créé peut avoir un coût ou des conditions : lis ce que l'assistant propose avant de valider.",
+        "en": "Each service created may have a cost or terms: read what the assistant proposes before you approve.",
+        "source": "https://github.com/stripe/ai/tree/main/skills/stripe-projects",
+        "icon": "approve"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Les clés se retrouvent partout ?",
+          "en": "Keys end up everywhere?"
+        },
+        "fr": "Les clés sont écrites dans l'environnement local : elles ne doivent pas finir dans ton dépôt.",
+        "en": "Keys are written to the local environment: they must not end up in your repository.",
+        "workaround": {
+          "fr": "Vérifie que le fichier d'environnement est ignoré par ton gestionnaire de versions.",
+          "en": "Check that the environment file is ignored by your version control."
+        },
+        "source": "https://github.com/stripe/ai/tree/main/skills/stripe-projects",
+        "icon": "key"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stripe : skills",
+        "url": "https://docs.stripe.com/skills.md"
+      },
+      {
+        "label": "Stripe : dépôt du skill",
+        "url": "https://github.com/stripe/ai/tree/main/skills/stripe-projects"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe. Il donne à ton assistant un catalogue de services à créer.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe. It gives your assistant a catalog of services to set up."
+    },
+    "tagline": {
+      "fr": "Des services créés sans inscription à la main.",
+      "en": "Services set up without manual sign-ups."
+    },
+    "without": {
+      "fr": "tu t'inscris à chaque service et copies les clés.",
+      "en": "you sign up to each service and copy the keys."
+    },
+    "with": {
+      "fr": "l'assistant crée le service et range les clés.",
+      "en": "the assistant sets up the service and stores the keys."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Stripe",
+        "en": "Published by Stripe"
+      },
+      {
+        "fr": "Il faut un outil de code",
+        "en": "Needs a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il parcourt le catalogue de services de Stripe Projects.",
+      "en": "It browses the Stripe Projects service catalog."
+    },
+    {
+      "fr": "Il crée le service voulu chez un prestataire tiers.",
+      "en": "It sets up the service you want with a third-party provider."
+    },
+    {
+      "fr": "Il range les clés dans tes variables d'environnement.",
+      "en": "It stores the keys in your environment variables."
     }
   ]
 }

@@ -2,8 +2,8 @@
   "slug": "stripe-pay",
   "name": "stripe-pay",
   "display_name": {
-    "fr": "Payer une entreprise Stripe",
-    "en": "Pay a Stripe business"
+    "fr": "Envoyer de l'argent à une entreprise Stripe",
+    "en": "Send money to a Stripe business"
   },
   "publisher": "Stripe",
   "official": true,
@@ -60,6 +60,242 @@
     {
       "label": "Stripe — source consultée",
       "url": "https://docs.stripe.com/.well-known/skills/index.json"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 2111,
+    "last_update": "2026-12-01",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/stripe-pay/SKILL.md",
+    "source": "https://github.com/stripe/ai/blob/main/skills/stripe-pay/SKILL.md",
+    "license": "MIT",
+    "lines": 66
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/stripe/ai/stripe-pay"
+    },
+    "repo": "stripe/ai",
+    "repo_url": "https://github.com/stripe/ai",
+    "installs": 898,
+    "first_seen": "2026-09-15",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/stripe-pay/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/stripe-pay/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/stripe/ai/stripe-pay/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "stripe",
+  "layout": "directory",
+  "risk": {
+    "level": "network",
+    "fr": "Il peut envoyer de l'argent : il montre la commande et attend ton accord.",
+    "en": "It can send money: it shows the command and waits for your approval."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Un assistant qui peut payer, ça se surveille. Ce skill lui impose de montrer la commande exacte et d'attendre ton accord avant d'envoyer des fonds.",
+      "en": "An assistant that can pay needs watching. This skill makes it show the exact command and wait for your approval before sending funds.",
+      "source": "https://docs.stripe.com/skills.md"
+    },
+    "what": {
+      "fr": "Ton assistant prépare un virement vers une autre entreprise Stripe, identifiée par son profil. Il montre les frais et les délais avant de te demander de confirmer.",
+      "en": "Your assistant prepares a transfer to another Stripe business, identified by its profile. It shows the fee and timing before asking you to confirm."
+    },
+    "verify": {
+      "fr": "Demande un virement d'essai en simulation. Il doit montrer la commande et ne rien envoyer sans ton accord.",
+      "en": "Ask for a trial transfer as a dry run. It should show the command and send nothing without your approval."
+    },
+    "for": {
+      "fr": "Tu paies d'autres entreprises Stripe et veux que ton assistant prépare le virement, sans l'envoyer seul.",
+      "en": "You pay other Stripe businesses and want your assistant to prepare the transfer, not send it alone."
+    },
+    "not_for": {
+      "fr": "Tu n'as pas de profil Stripe ni de compte financier approvisionné : le virement ne pourra pas partir.",
+      "en": "You have no Stripe profile or funded financial account: the transfer cannot go out."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Stripe : skills/stripe-pay",
+      "url": "https://github.com/stripe/ai/tree/main/skills/stripe-pay"
+    },
+    "contains": [
+      {
+        "fr": "Montrer la commande exacte et demander ton accord avant l'envoi.",
+        "en": "Showing the exact command and asking your approval before sending."
+      },
+      {
+        "fr": "Simuler le virement pour le relire sans envoyer d'argent.",
+        "en": "Simulating the transfer so you can read it without sending money."
+      },
+      {
+        "fr": "Retrouver le destinataire dans l'annuaire s'il manque.",
+        "en": "Finding the recipient in the directory if missing."
+      },
+      {
+        "fr": "Donner le lien de paiement quand le virement est impossible.",
+        "en": "Giving the payment link when the transfer is not possible."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il faut un profil Stripe et un compte financier approvisionné pour l'envoi.",
+        "en": "Sending needs a Stripe profile and a funded financial account."
+      },
+      {
+        "fr": "Il ne devine ni le montant, ni la devise, ni le destinataire.",
+        "en": "It does not guess the amount, currency or recipient."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Payer un prestataire",
+          "en": "Paying a contractor"
+        },
+        "ask": {
+          "fr": "Prépare en simulation un virement vers le profil Stripe de mon prestataire.",
+          "en": "Prepare a dry-run transfer to my contractor's Stripe profile."
+        },
+        "gain": {
+          "fr": "Un virement relu avant l'envoi.",
+          "en": "A transfer reviewed before sending."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "invoice"
+      },
+      {
+        "title": {
+          "fr": "Vérifier un destinataire",
+          "en": "Checking a recipient"
+        },
+        "ask": {
+          "fr": "Vérifie le profil Stripe de cette entreprise avant de lui envoyer de l'argent.",
+          "en": "Check this business's Stripe profile before sending it money."
+        },
+        "gain": {
+          "fr": "Pas d'erreur de destinataire.",
+          "en": "No wrong recipient."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "search"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Passe d'abord en simulation",
+          "en": "Run a dry run first"
+        },
+        "fr": "La simulation affiche le virement sans envoyer d'argent ni demander d'approbation.",
+        "en": "The dry run shows the transfer without sending money or requesting approval.",
+        "source": "https://github.com/stripe/ai/tree/main/skills/stripe-pay",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Le virement ne part pas ?",
+          "en": "The transfer does not go out?"
+        },
+        "fr": "Il manque un profil Stripe, un compte financier approvisionné ou un compte de destination valide chez le destinataire.",
+        "en": "A Stripe profile, a funded financial account or a valid destination on the recipient's side is missing.",
+        "workaround": {
+          "fr": "Lis le message d'erreur, puis complète la configuration manquante avant de réessayer.",
+          "en": "Read the error message, then complete the missing setup before retrying."
+        },
+        "source": "https://github.com/stripe/ai/tree/main/skills/stripe-pay",
+        "icon": "blocked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stripe : skills",
+        "url": "https://docs.stripe.com/skills.md"
+      },
+      {
+        "label": "Stripe : dépôt du skill",
+        "url": "https://github.com/stripe/ai/tree/main/skills/stripe-pay"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe. Il encadre l'envoi d'argent par ton assistant.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe. It frames how your assistant sends money."
+    },
+    "tagline": {
+      "fr": "Un virement relu avant de partir.",
+      "en": "A transfer reviewed before it goes."
+    },
+    "without": {
+      "fr": "ton assistant pourrait envoyer l'argent sans contrôle.",
+      "en": "your assistant could send the money unchecked."
+    },
+    "with": {
+      "fr": "il montre la commande et attend ton accord.",
+      "en": "it shows the command and waits for your approval."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Stripe",
+        "en": "Published by Stripe"
+      },
+      {
+        "fr": "Il faut un outil de code",
+        "en": "Needs a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il montre la commande exacte avant tout envoi d'argent.",
+      "en": "It shows the exact command before any money is sent."
+    },
+    {
+      "fr": "Il simule le virement pour que tu le relises.",
+      "en": "It simulates the transfer so you can review it."
+    },
+    {
+      "fr": "Il ne devine ni le montant ni le destinataire.",
+      "en": "It guesses neither the amount nor the recipient."
     }
   ]
 }

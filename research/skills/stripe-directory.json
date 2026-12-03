@@ -2,8 +2,8 @@
   "slug": "stripe-directory",
   "name": "stripe-directory",
   "display_name": {
-    "fr": "Annuaire de prestataires Stripe",
-    "en": "Stripe provider directory"
+    "fr": "Trouver un prestataire et comment le payer",
+    "en": "Find a provider and how to pay it"
   },
   "publisher": "Stripe",
   "official": true,
@@ -60,6 +60,240 @@
     {
       "label": "Stripe — source consultée",
       "url": "https://docs.stripe.com/.well-known/skills/index.json"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [
+      "curl"
+    ],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 75,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 2111,
+    "last_update": "2026-12-02",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/stripe-directory/SKILL.md",
+    "source": "https://github.com/stripe/ai/blob/main/skills/stripe-directory/SKILL.md",
+    "license": "MIT",
+    "lines": 230
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/stripe/ai/stripe-directory"
+    },
+    "repo": "stripe/ai",
+    "repo_url": "https://github.com/stripe/ai",
+    "installs": 4562,
+    "first_seen": "2026-06-10",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/stripe-directory/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/stripe-directory/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/stripe/ai/stripe-directory/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "stripe",
+  "layout": "directory",
+  "risk": {
+    "level": "network",
+    "fr": "Il interroge l'annuaire de Stripe, sans identifiants pour la recherche d'une entreprise.",
+    "en": "It queries Stripe's directory, with no credentials for a business lookup."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Trouver un prestataire, puis savoir comment le payer ou s'y connecter : c'est le travail de l'annuaire. Ce skill l'ouvre à ton assistant.",
+      "en": "Finding a provider, then knowing how to pay or connect to it: that is the directory's job. This skill opens it to your assistant.",
+      "source": "https://docs.stripe.com/skills.md"
+    },
+    "what": {
+      "fr": "Ton assistant identifie un prestataire ou un service externe. Il en tire la façon documentée de le payer, le réserver ou l'intégrer.",
+      "en": "Your assistant identifies an outside provider or service. It derives the documented way to pay, book or integrate with it."
+    },
+    "verify": {
+      "fr": "Demande de trouver un hébergeur pour ton projet. Il doit proposer des options classées, avec la façon de les utiliser.",
+      "en": "Ask to find a host for your project. It should offer ranked options, with how to use them."
+    },
+    "for": {
+      "fr": "Tu laisses ton assistant choisir ou contacter un service externe : base de données, hébergement, e-mail.",
+      "en": "You let your assistant choose or contact an outside service: database, hosting, email."
+    },
+    "not_for": {
+      "fr": "Tu veux seulement une recherche web : ce skill sert à agir, pas à chercher pour chercher.",
+      "en": "You only want a web search: this skill is for acting, not for searching for its own sake."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Stripe : skills/stripe-directory",
+      "url": "https://github.com/stripe/ai/tree/main/skills/stripe-directory"
+    },
+    "contains": [
+      {
+        "fr": "Comparer des prestataires classés selon la facilité pour un agent.",
+        "en": "Comparing providers ranked by how easily an agent can use them."
+      },
+      {
+        "fr": "Retrouver la voie documentée pour payer ou réserver.",
+        "en": "Finding the documented path to pay or book."
+      },
+      {
+        "fr": "Consulter une entreprise précise par son adresse de site.",
+        "en": "Looking up a specific business by its website address."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "La consultation d'une entreprise est un aperçu à couverture limitée.",
+        "en": "Looking up a business is a preview with limited coverage."
+      },
+      {
+        "fr": "Une route listée ne garantit pas que ton outil la prend en charge.",
+        "en": "A listed route does not guarantee your tool supports it."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Choisir une base de données",
+          "en": "Choosing a database"
+        },
+        "ask": {
+          "fr": "Trouve-moi un service de base de données et dis-moi comment le mettre en place.",
+          "en": "Find me a database service and tell me how to set it up."
+        },
+        "gain": {
+          "fr": "Un choix et une marche à suivre.",
+          "en": "A choice and a way forward."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "data"
+      },
+      {
+        "title": {
+          "fr": "Payer une entreprise",
+          "en": "Paying a business"
+        },
+        "ask": {
+          "fr": "Regarde comment payer cette entreprise à partir de son site.",
+          "en": "Check how to pay this business from its website."
+        },
+        "gain": {
+          "fr": "La voie de paiement documentée.",
+          "en": "The documented payment route."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "invoice"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Donne l'adresse du site",
+          "en": "Give the site address"
+        },
+        "fr": "Si tu connais l'entreprise, son adresse de site évite une recherche large.",
+        "en": "If you know the business, its site address avoids a broad search.",
+        "source": "https://github.com/stripe/ai/tree/main/skills/stripe-directory",
+        "icon": "link"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Aucune entreprise trouvée ?",
+          "en": "No business found?"
+        },
+        "fr": "L'aperçu a une couverture limitée : l'absence d'une entrée ne signifie pas que l'entreprise est introuvable.",
+        "en": "The preview has limited coverage: a missing entry does not mean the business cannot be reached.",
+        "workaround": {
+          "fr": "Passe par la recherche en ligne de commande, ou contacte l'entreprise directement.",
+          "en": "Use the command-line search, or contact the business directly."
+        },
+        "source": "https://github.com/stripe/ai/tree/main/skills/stripe-directory",
+        "icon": "limit"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stripe : skills",
+        "url": "https://docs.stripe.com/skills.md"
+      },
+      {
+        "label": "Stripe : dépôt du skill",
+        "url": "https://github.com/stripe/ai/tree/main/skills/stripe-directory"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe. Il donne à ton assistant un annuaire de services à utiliser.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe. It gives your assistant a directory of services to use."
+    },
+    "tagline": {
+      "fr": "L'annuaire de services pour ton assistant.",
+      "en": "A services directory for your assistant."
+    },
+    "without": {
+      "fr": "ton assistant devine quel service choisir.",
+      "en": "your assistant guesses which service to pick."
+    },
+    "with": {
+      "fr": "il consulte un annuaire et suit la voie documentée.",
+      "en": "it consults a directory and follows the documented route."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Stripe",
+        "en": "Published by Stripe"
+      },
+      {
+        "fr": "Il faut un outil de code",
+        "en": "Needs a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il identifie un prestataire ou un service externe.",
+      "en": "It identifies an outside provider or service."
+    },
+    {
+      "fr": "Il donne la façon documentée de le payer ou de l'intégrer.",
+      "en": "It gives the documented way to pay or integrate with it."
+    },
+    {
+      "fr": "Il consulte une entreprise précise à partir de son site.",
+      "en": "It looks up a specific business from its site."
     }
   ]
 }

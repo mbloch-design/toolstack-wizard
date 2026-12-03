@@ -2,8 +2,8 @@
   "slug": "stripe-apps",
   "name": "stripe-apps",
   "display_name": {
-    "fr": "Applications et extensions Stripe",
-    "en": "Stripe Apps and extensions"
+    "fr": "Créer des apps pour le Dashboard Stripe",
+    "en": "Build apps for the Stripe Dashboard"
   },
   "publisher": "Stripe",
   "official": true,
@@ -60,6 +60,242 @@
     {
       "label": "Stripe — source consultée",
       "url": "https://docs.stripe.com/.well-known/skills/index.json"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 2111,
+    "last_update": "2026-12-01",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/stripe-apps/SKILL.md",
+    "source": "https://github.com/stripe/ai/blob/main/skills/stripe-apps/SKILL.md",
+    "license": "MIT",
+    "lines": 79
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/stripe/ai/stripe-apps"
+    },
+    "repo": "stripe/ai",
+    "repo_url": "https://github.com/stripe/ai",
+    "installs": 1791,
+    "first_seen": "2026-08-08",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/stripe-apps/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/stripe-apps/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "fail",
+        "url": "https://www.skills.sh/stripe/ai/stripe-apps/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "stripe",
+  "layout": "directory",
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il crée et modifie des fichiers dans ton projet, selon les guides du skill.",
+    "en": "It creates and edits files in your project, following the skill's guides."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Une app pour ton Dashboard Stripe s'écrit avec des règles précises. Ce skill fait lire les bons guides à ton assistant avant qu'il touche au code.",
+      "en": "A Stripe Dashboard app is written to precise rules. This skill makes your assistant read the right guides before it touches code.",
+      "source": "https://docs.stripe.com/skills.md"
+    },
+    "what": {
+      "fr": "Ton assistant choisit le guide qui correspond à ta demande, puis le lit en entier. Il crée ou modifie l'app en suivant ces consignes.",
+      "en": "Your assistant picks the guide that fits your request, then reads it in full. It creates or edits the app following those instructions."
+    },
+    "verify": {
+      "fr": "Demande d'ajouter une page à ton Dashboard Stripe. Il doit annoncer les guides qu'il lit avant de créer des fichiers.",
+      "en": "Ask to add a page to your Stripe Dashboard. It should name the guides it reads before creating files."
+    },
+    "for": {
+      "fr": "Tu veux personnaliser le Dashboard Stripe ou ajouter une action à tes workflows.",
+      "en": "You want to customize the Stripe Dashboard or add an action to your workflows."
+    },
+    "not_for": {
+      "fr": "Tu veux brancher des paiements sur ton site : le skill de bonnes pratiques Stripe est fait pour cela.",
+      "en": "You want to add payments to your site: the Stripe best-practices skill is for that."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Stripe : skills/stripe-apps",
+      "url": "https://github.com/stripe/ai/tree/main/skills/stripe-apps"
+    },
+    "contains": [
+      {
+        "fr": "Choisir le bon type d'extension avant d'écrire du code.",
+        "en": "Choosing the right extension type before writing code."
+      },
+      {
+        "fr": "Construire l'interface du Dashboard, avec ses composants.",
+        "en": "Building the Dashboard interface, with its components."
+      },
+      {
+        "fr": "Écrire des scripts d'extension et des actions de workflow.",
+        "en": "Writing script extensions and workflow actions."
+      },
+      {
+        "fr": "Prévoir l'authentification, les webhooks et la publication.",
+        "en": "Planning authentication, webhooks and publishing."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il dit ce qui est inconnu ou non pris en charge avant d'avancer.",
+        "en": "It says what is unknown or unsupported before going ahead."
+      },
+      {
+        "fr": "Il s'en tient à ta demande et ne charge pas tous les guides.",
+        "en": "It sticks to your request and does not load every guide."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Une page dans le Dashboard",
+          "en": "A page in the Dashboard"
+        },
+        "ask": {
+          "fr": "Crée une app Stripe qui affiche un résumé de mes clients dans le Dashboard.",
+          "en": "Create a Stripe app that shows a customer summary in the Dashboard."
+        },
+        "gain": {
+          "fr": "Une app prête à tester.",
+          "en": "An app ready to test."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "web"
+      },
+      {
+        "title": {
+          "fr": "Une action de workflow",
+          "en": "A workflow action"
+        },
+        "ask": {
+          "fr": "Ajoute une action personnalisée à mes workflows Stripe, avec un script.",
+          "en": "Add a custom action to my Stripe workflows, with a script."
+        },
+        "gain": {
+          "fr": "Un workflow sur mesure.",
+          "en": "A tailor-made workflow."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "automation"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Dis ce que l'app doit faire",
+          "en": "Say what the app must do"
+        },
+        "fr": "Une demande précise permet au skill de choisir le bon guide dès le départ.",
+        "en": "A precise request lets the skill pick the right guide from the start.",
+        "source": "https://github.com/stripe/ai/tree/main/skills/stripe-apps",
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Une fonction n'existe pas ?",
+          "en": "A feature does not exist?"
+        },
+        "fr": "Un nom d'extension ne prouve pas qu'elle fait ce que tu veux. Le skill vérifie la documentation.",
+        "en": "An extension's name does not prove it does what you want. The skill checks the documentation.",
+        "workaround": {
+          "fr": "Demande-lui d'indiquer ce que la documentation ne confirme pas.",
+          "en": "Ask it to state what the documentation does not confirm."
+        },
+        "source": "https://github.com/stripe/ai/tree/main/skills/stripe-apps",
+        "icon": "limit"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stripe : skills",
+        "url": "https://docs.stripe.com/skills.md"
+      },
+      {
+        "label": "Stripe : dépôt du skill",
+        "url": "https://github.com/stripe/ai/tree/main/skills/stripe-apps"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe. Il couvre les apps et extensions du Dashboard.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe. It covers Dashboard apps and extensions."
+    },
+    "tagline": {
+      "fr": "Des apps Stripe écrites selon les guides.",
+      "en": "Stripe apps written by the guides."
+    },
+    "without": {
+      "fr": "ton assistant improvise l'app d'après sa mémoire.",
+      "en": "your assistant improvises the app from memory."
+    },
+    "with": {
+      "fr": "il lit d'abord les guides, puis écrit l'app.",
+      "en": "it reads the guides first, then writes the app."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Stripe",
+        "en": "Published by Stripe"
+      },
+      {
+        "fr": "Il faut un outil de code",
+        "en": "Needs a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il choisit le type d'extension adapté à ta demande.",
+      "en": "It picks the extension type that fits your request."
+    },
+    {
+      "fr": "Il lit les guides avant de créer ou modifier des fichiers.",
+      "en": "It reads the guides before creating or editing files."
+    },
+    {
+      "fr": "Il signale ce que la documentation ne confirme pas.",
+      "en": "It flags what the documentation does not confirm."
     }
   ]
 }

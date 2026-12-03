@@ -57,5 +57,245 @@
       "label": "Stripe — source consultée",
       "url": "https://docs.stripe.com/.well-known/skills/index.json"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 2111,
+    "last_update": "2026-10-24",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/metronome/SKILL.md",
+    "source": "https://github.com/stripe/ai/blob/main/skills/metronome/SKILL.md",
+    "license": "MIT",
+    "lines": 79
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/stripe/ai/metronome"
+    },
+    "repo": "stripe/ai",
+    "repo_url": "https://github.com/stripe/ai",
+    "installs": 807,
+    "first_seen": "2026-09-19",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/metronome/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/metronome/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/stripe/ai/metronome/security/snyk"
+      }
+    ]
+  },
+  "display_name": {
+    "fr": "Facturer à l'usage avec Metronome",
+    "en": "Bill by usage with Metronome"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "stripe",
+  "layout": "directory",
+  "risk": {
+    "level": "network",
+    "fr": "Certaines étapes créent des objets Metronome avec ton jeton, après ta confirmation.",
+    "en": "Some steps create Metronome objects with your token, after you confirm."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Facturer à l'usage, c'est des détails qui coûtent cher quand on les rate. Ce skill rappelle les règles de Metronome avant que ton assistant écrive du code.",
+      "en": "Usage-based billing is full of details that cost dearly when missed. This skill recalls Metronome's rules before your assistant writes code.",
+      "source": "https://docs.stripe.com/skills.md"
+    },
+    "what": {
+      "fr": "Ton assistant lit la documentation de Metronome avant de répondre. Il suit ses règles : événements d'usage, contrats, factures, crédits et synchronisation avec Stripe.",
+      "en": "Your assistant reads Metronome's documentation before answering. It follows its rules: usage events, contracts, invoices, credits and syncing with Stripe."
+    },
+    "verify": {
+      "fr": "Demande comment envoyer des événements d'usage à Metronome. Il doit lire la documentation, puis citer le point d'entrée par lots.",
+      "en": "Ask how to send usage events to Metronome. It should read the documentation, then cite the batch endpoint."
+    },
+    "for": {
+      "fr": "Tu construis une facturation à l'usage et tu veux éviter les erreurs classiques d'intégration.",
+      "en": "You build usage-based billing and want to avoid the classic integration mistakes."
+    },
+    "not_for": {
+      "fr": "Tu factures un abonnement fixe sans mesure d'usage : le skill Stripe de base suffit.",
+      "en": "You bill a fixed subscription with no usage metering: the base Stripe skill is enough."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Stripe : skills/metronome",
+      "url": "https://github.com/stripe/ai/tree/main/skills/metronome"
+    },
+    "contains": [
+      {
+        "fr": "Lire la documentation avant de nommer un point d'entrée ou un champ.",
+        "en": "Reading the docs before naming an endpoint or field."
+      },
+      {
+        "fr": "Envoyer les événements par lots, chacun avec un identifiant unique.",
+        "en": "Sending events in batches, each with a unique identifier."
+      },
+      {
+        "fr": "Utiliser les contrats plutôt que les anciens plans.",
+        "en": "Using contracts rather than the old plans."
+      },
+      {
+        "fr": "Rapprocher les paiements du total de la facture Stripe.",
+        "en": "Reconciling payments against the Stripe invoice total."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Les étapes d'écriture demandent ta confirmation et un jeton Metronome.",
+        "en": "Write steps need your confirmation and a Metronome token."
+      },
+      {
+        "fr": "Le skill de revue client est écrit pour l'équipe de Metronome.",
+        "en": "The customer review skill is written for Metronome's own team."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Facturer des appels d'API",
+          "en": "Billing API calls"
+        },
+        "ask": {
+          "fr": "Aide-moi à envoyer l'usage de mes clients à Metronome, avec un identifiant unique par événement.",
+          "en": "Help me send my customers' usage to Metronome, with a unique identifier per event."
+        },
+        "gain": {
+          "fr": "Pas de double comptage.",
+          "en": "No double counting."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "invoice"
+      },
+      {
+        "title": {
+          "fr": "Passer de Stripe à Metronome",
+          "en": "Moving from Stripe to Metronome"
+        },
+        "ask": {
+          "fr": "Explique comment migrer mes compteurs Stripe Billing vers Metronome, avec un essai en parallèle.",
+          "en": "Explain how to migrate my Stripe Billing meters to Metronome, with a parallel run."
+        },
+        "gain": {
+          "fr": "Une migration préparée.",
+          "en": "A prepared migration."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "automation"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Confirme le compte visé",
+          "en": "Confirm the target account"
+        },
+        "fr": "Bac à sable et production partagent la même adresse : le jeton décide. Vérifie-le avant toute écriture.",
+        "en": "Sandbox and production share one address: the token decides. Check it before any write.",
+        "source": "https://github.com/stripe/ai/tree/main/skills/metronome",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Des événements ignorés ?",
+          "en": "Events ignored?"
+        },
+        "fr": "Un événement sans compteur facturable correspondant est stocké mais exclu de l'usage.",
+        "en": "An event with no matching billable metric is stored but left out of usage.",
+        "workaround": {
+          "fr": "Crée les compteurs facturables avant d'envoyer les événements.",
+          "en": "Create the billable metrics before sending events."
+        },
+        "source": "https://github.com/stripe/ai/tree/main/skills/metronome",
+        "icon": "blocked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stripe : skills",
+        "url": "https://docs.stripe.com/skills.md"
+      },
+      {
+        "label": "Stripe : dépôt du skill",
+        "url": "https://github.com/stripe/ai/tree/main/skills/metronome"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe et porte sur Metronome. Il encadre les intégrations de facturation à l'usage.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe and covers Metronome. It frames usage-based billing integrations."
+    },
+    "tagline": {
+      "fr": "Une facturation à l'usage sans faux pas.",
+      "en": "Usage-based billing without missteps."
+    },
+    "without": {
+      "fr": "ton assistant devine les champs et les unités.",
+      "en": "your assistant guesses the fields and units."
+    },
+    "with": {
+      "fr": "il lit la documentation et suit les règles de Metronome.",
+      "en": "it reads the docs and follows Metronome's rules."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Stripe",
+        "en": "Published by Stripe"
+      },
+      {
+        "fr": "Il faut un outil de code",
+        "en": "Needs a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il lit la documentation de Metronome avant de répondre.",
+      "en": "It reads Metronome's documentation before answering."
+    },
+    {
+      "fr": "Il couvre événements, contrats, factures et crédits.",
+      "en": "It covers events, contracts, invoices and credits."
+    },
+    {
+      "fr": "Il demande ta confirmation avant toute écriture.",
+      "en": "It asks your confirmation before any write."
+    }
   ]
 }

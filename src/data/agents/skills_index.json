@@ -181,13 +181,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Recommandations Stripe Connect",
-      "en": "Stripe Connect recommendations"
+      "fr": "Choisir ta configuration Stripe Connect",
+      "en": "Choose your Stripe Connect setup"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il lit ton projet et écrit un plan : à toi de décider à chaque étape.",
+      "en": "It reads your project and writes a plan: every step is your decision."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu construis une place de marché ou une plateforme qui répartit l'argent entre plusieurs parties.",
+      "en": "You build a marketplace or platform that splits money between several parties."
+    },
+    "tagline": {
+      "fr": "La bonne configuration Connect, pas à pas.",
+      "en": "The right Connect setup, step by step."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "connect-required-verification-information",
@@ -210,13 +230,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Informations de vérification Stripe Connect",
-      "en": "Stripe Connect verification information"
+      "fr": "Connaître les informations à demander à tes vendeurs",
+      "en": "Know what information to ask your sellers"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il interroge Stripe pour lister les exigences : il ne modifie aucun compte.",
+      "en": "It queries Stripe to list the requirements: it changes no account."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "careful",
+    "for": {
+      "fr": "Tu construis une plateforme avec Stripe Connect et veux savoir ce que tes vendeurs devront fournir.",
+      "en": "You build a platform on Stripe Connect and want to know what your sellers must provide."
+    },
+    "tagline": {
+      "fr": "Ce que tes vendeurs devront fournir.",
+      "en": "What your sellers will have to provide."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "design-critique",
@@ -912,10 +952,34 @@
       "OpenClaw"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Facturer à l'usage avec Metronome",
+      "en": "Bill by usage with Metronome"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Certaines étapes créent des objets Metronome avec ton jeton, après ta confirmation.",
+      "en": "Some steps create Metronome objects with your token, after you confirm."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu construis une facturation à l'usage et tu veux éviter les erreurs classiques d'intégration.",
+      "en": "You build usage-based billing and want to avoid the classic integration mistakes."
+    },
+    "tagline": {
+      "fr": "Une facturation à l'usage sans faux pas.",
+      "en": "Usage-based billing without missteps."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "miro-code-explain-on-board",
@@ -1395,13 +1459,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Applications et extensions Stripe",
-      "en": "Stripe Apps and extensions"
+      "fr": "Créer des apps pour le Dashboard Stripe",
+      "en": "Build apps for the Stripe Dashboard"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il crée et modifie des fichiers dans ton projet, selon les guides du skill.",
+      "en": "It creates and edits files in your project, following the skill's guides."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu veux personnaliser le Dashboard Stripe ou ajouter une action à tes workflows.",
+      "en": "You want to customize the Stripe Dashboard or add an action to your workflows."
+    },
+    "tagline": {
+      "fr": "Des apps Stripe écrites selon les guides.",
+      "en": "Stripe apps written by the guides."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "stripe-best-practices",
@@ -1427,9 +1511,20 @@
       "fr": "Bonnes pratiques Stripe",
       "en": "Stripe best practices"
     },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il guide ton assistant de code : il ne touche pas à ton compte Stripe.",
+      "en": "It guides your coding assistant: it does not touch your Stripe account."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
+    "safety": "review",
     "for": {
       "fr": "Tu hésites entre plusieurs façons d'encaisser ton premier paiement Stripe et tu veux le bon choix dès le départ.",
       "en": "You are torn between several ways to take your first Stripe payment and want the right choice from the start."
@@ -1439,7 +1534,7 @@
       "en": "Stripe's own rules for coding a payment without getting it wrong."
     },
     "recommended": true,
-    "checked_on": "2026-11-18"
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "stripe-directory",
@@ -1462,13 +1557,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Annuaire de prestataires Stripe",
-      "en": "Stripe provider directory"
+      "fr": "Trouver un prestataire et comment le payer",
+      "en": "Find a provider and how to pay it"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il interroge l'annuaire de Stripe, sans identifiants pour la recherche d'une entreprise.",
+      "en": "It queries Stripe's directory, with no credentials for a business lookup."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "careful",
+    "for": {
+      "fr": "Tu laisses ton assistant choisir ou contacter un service externe : base de données, hébergement, e-mail.",
+      "en": "You let your assistant choose or contact an outside service: database, hosting, email."
+    },
+    "tagline": {
+      "fr": "L'annuaire de services pour ton assistant.",
+      "en": "A services directory for your assistant."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "stripe-docs",
@@ -1491,13 +1606,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Documentation Stripe",
-      "en": "Stripe documentation"
+      "fr": "Lire la documentation Stripe depuis le terminal",
+      "en": "Read Stripe docs from the terminal"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il lit la documentation de Stripe en ligne, et tes pages réservées si tu es connecté.",
+      "en": "It reads Stripe's online documentation, and gated pages if you are logged in."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "careful",
+    "for": {
+      "fr": "Tu codes avec Stripe et tu veux que ton assistant lise la documentation à jour.",
+      "en": "You code with Stripe and want your assistant to read up-to-date documentation."
+    },
+    "tagline": {
+      "fr": "La documentation Stripe, lue à la source.",
+      "en": "Stripe docs, read at the source."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "stripe-implementation-planner",
@@ -1520,13 +1655,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Planification d'intégration Stripe",
-      "en": "Stripe integration planning"
+      "fr": "Planifier ton intégration Stripe",
+      "en": "Plan your Stripe integration"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il interroge la CLI Stripe pour obtenir un plan : il n'écrit pas ton code.",
+      "en": "It queries the Stripe CLI for a plan: it does not write your code."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu démarres avec Stripe ou tu étends une intégration existante, par exemple vers les abonnements.",
+      "en": "You are starting with Stripe or extending an existing integration, for example to subscriptions."
+    },
+    "tagline": {
+      "fr": "Un plan Stripe avant la première ligne.",
+      "en": "A Stripe plan before the first line."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "stripe-pay",
@@ -1549,13 +1704,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Payer une entreprise Stripe",
-      "en": "Pay a Stripe business"
+      "fr": "Envoyer de l'argent à une entreprise Stripe",
+      "en": "Send money to a Stripe business"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il peut envoyer de l'argent : il montre la commande et attend ton accord.",
+      "en": "It can send money: it shows the command and waits for your approval."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu paies d'autres entreprises Stripe et veux que ton assistant prépare le virement, sans l'envoyer seul.",
+      "en": "You pay other Stripe businesses and want your assistant to prepare the transfer, not send it alone."
+    },
+    "tagline": {
+      "fr": "Un virement relu avant de partir.",
+      "en": "A transfer reviewed before it goes."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "stripe-projects",
@@ -1578,13 +1753,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Services via Stripe Projects",
-      "en": "Services through Stripe Projects"
+      "fr": "Créer base de données et services avec Stripe Projects",
+      "en": "Set up databases and services with Stripe Projects"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée des services chez des tiers et rapatrie leurs clés dans ton projet.",
+      "en": "It creates services with third parties and brings their keys into your project."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "careful",
+    "for": {
+      "fr": "Tu lances un projet et veux ajouter base de données, authentification ou hébergement sans multiplier les inscriptions.",
+      "en": "You start a project and want to add a database, authentication or hosting without many sign-ups."
+    },
+    "tagline": {
+      "fr": "Des services créés sans inscription à la main.",
+      "en": "Services set up without manual sign-ups."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "theme-factory",
