@@ -774,8 +774,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Invité chez un client ? Porte fermée",
-          "en": "Guest at a client's? Door shut"
+          "fr": "Invité chez un client ?",
+          "en": "A guest at a client's?"
         },
         "fr": "Un invité ne peut pas brancher d'assistant.",
         "en": "A guest cannot plug in an assistant.",
@@ -789,8 +789,8 @@
       },
       {
         "title": {
-          "fr": "Trop de demandes d'un coup",
-          "en": "Too many requests at once"
+          "fr": "Notion le bloque un moment ?",
+          "en": "Notion blocks it for a while?"
         },
         "fr": "Si tu lui en demandes trop à la fois, Notion le bloque un moment.",
         "en": "Ask for too much at once and Notion blocks it for a while.",

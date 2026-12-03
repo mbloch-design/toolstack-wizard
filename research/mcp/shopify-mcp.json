@@ -574,8 +574,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Les gros lots s'arrêtent",
-          "en": "Big batches stop short"
+          "fr": "Un gros lot s'arrête en route ?",
+          "en": "A big batch stops halfway?"
         },
         "fr": "Il modifie les articles un par un, et un lot important peut s'interrompre en route.",
         "en": "It changes items one by one, and a large batch can stop partway.",
@@ -589,8 +589,8 @@
       },
       {
         "title": {
-          "fr": "Une boutique par conversation",
-          "en": "One store per chat"
+          "fr": "Il agit sur la mauvaise boutique ?",
+          "en": "It acts on the wrong store?"
         },
         "fr": "Une seule boutique est branchée à la fois, et une conversation commencée avant un changement peut garder l'ancienne.",
         "en": "Only one store is connected at a time, and a chat started before a switch can keep using the old one.",
@@ -604,8 +604,8 @@
       },
       {
         "title": {
-          "fr": "Changement de boutique, connexion cassée",
-          "en": "Store switch, broken connection"
+          "fr": "Il te redemande de te connecter ?",
+          "en": "It keeps asking you to sign in?"
         },
         "fr": "Un utilisateur gérant deux boutiques signale qu'après un changement, chaque action réclamait une nouvelle autorisation, sans que la reconnexion règle rien.",
         "en": "One user running two stores reports that after a switch, every action asked for re-authorisation, and reconnecting fixed nothing.",

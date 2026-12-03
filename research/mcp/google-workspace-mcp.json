@@ -333,8 +333,8 @@
       },
       {
         "title": {
-          "fr": "L'installation technique de Google",
-          "en": "Google's technical setup"
+          "fr": "Tu veux les serveurs de Google ?",
+          "en": "Want Google's own servers?"
         },
         "fr": "Les serveurs de Google demandent un projet Google Cloud et un accès pour ton assistant. Ce n'est pas un bouton.",
         "en": "Google's servers need a Google Cloud project and an access for your assistant. It is not a button.",

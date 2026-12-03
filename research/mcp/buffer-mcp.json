@@ -436,8 +436,8 @@
       },
       {
         "title": {
-          "fr": "Pas de visuels maison",
-          "en": "No home-made visuals"
+          "fr": "Pas de vidéo ni de carrousel ?",
+          "en": "No video or carousel?"
         },
         "fr": "L'assistant écrit, mais ne crée ni vidéo ni carrousel.",
         "en": "The assistant writes, but creates neither videos nor carousels.",
@@ -451,8 +451,8 @@
       },
       {
         "title": {
-          "fr": "Des chiffres en léger retard",
-          "en": "Stats running a little late"
+          "fr": "Les chiffres semblent trop bas ?",
+          "en": "The numbers look too low?"
         },
         "fr": "Les statistiques ne sont pas en direct : le post d'hier peut sembler plus timide qu'il ne l'est.",
         "en": "Stats aren't live: yesterday's post may look shyer than it really is.",

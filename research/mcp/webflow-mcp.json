@@ -551,8 +551,8 @@
       },
       {
         "title": {
-          "fr": "Un espace de travail à la fois",
-          "en": "One workspace at a time"
+          "fr": "Tu ne vois pas les sites d'un autre client ?",
+          "en": "Can't see another client's sites?"
         },
         "fr": "Chaque autorisation couvre un seul espace de travail. Pour passer aux sites d'un autre client, il faut se reconnecter.",
         "en": "Each authorisation covers one workspace. To move to another client's sites, you have to reconnect.",
@@ -581,8 +581,8 @@
       },
       {
         "title": {
-          "fr": "Des outils disparus dans Claude",
-          "en": "Tools gone missing in Claude"
+          "fr": "Des outils manquent dans Claude ?",
+          "en": "Tools missing in Claude?"
         },
         "fr": "Webflow a déjà signalé des outils CMS et de pages absents dans les applis Claude.",
         "en": "Webflow has already reported CMS and page tools missing in the Claude apps.",

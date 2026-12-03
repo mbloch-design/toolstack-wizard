@@ -423,8 +423,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Le compteur de tâches file",
-          "en": "The task counter keeps ticking"
+          "fr": "Ta limite de tâches est dépassée ?",
+          "en": "Over your task limit?"
         },
         "fr": "Un utilisateur a dépassé sa limite sans comprendre pourquoi : les appels de l'assistant ne figuraient pas dans le graphique habituel de ses Zaps.",
         "en": "One user went over their limit without understanding why: the assistant's calls weren't in the usual Zap usage chart.",
@@ -438,8 +438,8 @@
       },
       {
         "title": {
-          "fr": "Limite atteinte, tout s'arrête",
-          "en": "Limit reached, everything stops"
+          "fr": "Les actions échouent sur une erreur ?",
+          "en": "Actions fail with an error?"
         },
         "fr": "Une fois la limite de tâches atteinte, les actions échouent sur une erreur jusqu'au prochain cycle, sauf si la facturation à l'usage est activée.",
         "en": "Once the task limit is reached, actions fail with an error until the next cycle, unless pay-per-task is on.",
@@ -453,8 +453,8 @@
       },
       {
         "title": {
-          "fr": "Connexions partagées non reprises",
-          "en": "Shared connections left out"
+          "fr": "Une connexion partagée manque ?",
+          "en": "A shared connection is missing?"
         },
         "fr": "Les connexions qu'un autre utilisateur Zapier t'a partagées ne sont pas ajoutées d'office.",
         "en": "Connections another Zapier user shared with you aren't added automatically.",

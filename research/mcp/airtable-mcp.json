@@ -588,8 +588,8 @@
       },
       {
         "title": {
-          "fr": "Accès en lecture seule ? L'assistant aussi",
-          "en": "Read-only access? So is the assistant"
+          "fr": "Il lit mais ne modifie rien ?",
+          "en": "It reads but changes nothing?"
         },
         "fr": "Avec un accès Commentateur ou Lecture seule, l'assistant lit mais ne modifie rien.",
         "en": "With Commenter or Read-only access, the assistant reads but changes nothing.",
@@ -603,8 +603,8 @@
       },
       {
         "title": {
-          "fr": "Les ajouts, par petits paquets",
-          "en": "Additions, in small batches"
+          "fr": "Une longue liste n'entre pas d'un coup ?",
+          "en": "A long list won't go in at once?"
         },
         "fr": "L'assistant ne crée qu'un petit nombre d'enregistrements par demande : une longue liste sera découpée, ou à moitié faite.",
         "en": "The assistant only creates a handful of records per request: a long list gets split up, or half done.",
@@ -618,8 +618,8 @@
       },
       {
         "title": {
-          "fr": "Type de champ : pas touche",
-          "en": "Field type: hands off"
+          "fr": "Il refuse de changer un type de champ ?",
+          "en": "It won't change a field type?"
         },
         "fr": "L'assistant peut renommer un champ, mais pas changer son type ni ses choix de liste déroulante.",
         "en": "The assistant can rename a field, but not change its type or its dropdown options.",

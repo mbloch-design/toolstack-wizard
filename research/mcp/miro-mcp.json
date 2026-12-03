@@ -633,8 +633,8 @@
       },
       {
         "title": {
-          "fr": "Une équipe à la fois",
-          "en": "One team at a time"
+          "fr": "Un tableau renvoie une erreur ?",
+          "en": "A board returns an error?"
         },
         "fr": "Il n'est connecté qu'à une équipe : un tableau d'une autre équipe renvoie une erreur, et se connecter ailleurs remplace la connexion précédente.",
         "en": "It's connected to one team only: a board from another team returns an error, and signing in elsewhere replaces the previous connection.",
@@ -648,8 +648,8 @@
       },
       {
         "title": {
-          "fr": "Un plafond quotidien invisible",
-          "en": "An invisible daily cap"
+          "fr": "Il s'arrête sans raison visible ?",
+          "en": "It stops for no visible reason?"
         },
         "fr": "Chaque action compte dans une enveloppe quotidienne, et hors Enterprise tu ne vois pas où tu en es avant d'être bloqué.",
         "en": "Every action counts against a daily allowance, and outside Enterprise you can't see where you stand until you're blocked.",

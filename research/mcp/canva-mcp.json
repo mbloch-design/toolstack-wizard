@@ -538,8 +538,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Un premier jet reste un premier jet",
-          "en": "A first draft is a first draft"
+          "fr": "Le design est trop sage ?",
+          "en": "The design looks bland?"
         },
         "fr": "Demande vague, résultat sage : polices par défaut, images banales, texte de remplissage.",
         "en": "Vague request, tame result: default fonts, generic images, filler text.",
@@ -553,8 +553,8 @@
       },
       {
         "title": {
-          "fr": "La génération puise dans ton allocation IA",
-          "en": "Generating draws on your Canva AI allowance"
+          "fr": "Tes crédits IA Canva baissent ?",
+          "en": "Your Canva AI credits drop?"
         },
         "fr": "Créer un design ou générer une image consomme tes crédits IA Canva ; détourer, redimensionner ou faire de la vidéo demande Canva Pro.",
         "en": "Creating a design or generating an image uses your Canva AI credits; background removal, resizing or video need Canva Pro.",
@@ -568,8 +568,8 @@
       },
       {
         "title": {
-          "fr": "Dans ChatGPT, des liens trompeurs",
-          "en": "In ChatGPT, misleading links"
+          "fr": "Un design n'est pas enregistré ?",
+          "en": "A design wasn't saved?"
         },
         "fr": "Seuls les designs que tu choisis sont enregistrés, et certains liens ressemblent à des liens Canva sans mener nulle part.",
         "en": "Only the designs you pick are saved, and some links look like Canva links but lead nowhere.",
@@ -583,8 +583,8 @@
       },
       {
         "title": {
-          "fr": "Chez un client, son admin décide",
-          "en": "In a client's team, their admin decides"
+          "fr": "Le connecteur est coupé chez un client ?",
+          "en": "The connector is off at a client's?"
         },
         "fr": "Dans l'équipe Canva d'un client, l'administrateur peut couper le connecteur : l'action apparaît, puis elle est refusée.",
         "en": "In a client's Canva team, the admin can switch the connector off: the action shows up, then it is refused.",

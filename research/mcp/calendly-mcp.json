@@ -535,8 +535,8 @@
       },
       {
         "title": {
-          "fr": "Pas de clé à coller",
-          "en": "No key to paste"
+          "fr": "Un outil te demande une clé ?",
+          "en": "A tool asks you for a key?"
         },
         "fr": "Les outils tiers qui te demandent une clé ne marchent pas avec Calendly.",
         "en": "Third-party tools that ask you for a key don't work with Calendly.",
@@ -550,8 +550,8 @@
       },
       {
         "title": {
-          "fr": "Selon le forfait, portes fermées",
-          "en": "Some doors depend on your plan"
+          "fr": "Une action est refusée ?",
+          "en": "An action is refused?"
         },
         "fr": "Certaines actions dépendent de ton forfait, de ton rôle ou de tes options, comme les comptes rendus de réunion, qui demandent Notetaker.",
         "en": "Some actions depend on your plan, role or add-ons, such as meeting recaps, which need Notetaker.",

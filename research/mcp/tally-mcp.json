@@ -308,8 +308,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Le style change tout de suite",
-          "en": "Styling changes right away"
+          "fr": "Le style a changé en ligne ?",
+          "en": "The style changed live?"
         },
         "fr": "Sur un formulaire en ligne, les changements de questions attendent la publication, mais ceux des réglages et du style s'appliquent immédiatement.",
         "en": "On a live form, question changes wait for publishing, but settings and styling changes apply immediately.",
@@ -323,8 +323,8 @@
       },
       {
         "title": {
-          "fr": "Il crée, mais ne range pas",
-          "en": "It creates, but doesn't tidy"
+          "fr": "Tes essais s'accumulent ?",
+          "en": "Your test forms pile up?"
         },
         "fr": "L'assistant ne peut supprimer ni formulaire ni réponse : les essais s'accumulent dans ton espace.",
         "en": "The assistant can't delete forms or responses: test runs pile up in your workspace.",
@@ -338,8 +338,8 @@
       },
       {
         "title": {
-          "fr": "Encore en bêta",
-          "en": "Still in beta"
+          "fr": "Un comportement a changé ?",
+          "en": "Something behaves differently?"
         },
         "fr": "Tally prévient que le serveur peut évoluer : un comportement d'aujourd'hui peut changer demain.",
         "en": "Tally warns the server may change: today's behaviour may differ tomorrow.",

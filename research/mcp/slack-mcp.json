@@ -268,8 +268,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Chez un client, l'admin décide",
-          "en": "At a client's, the admin decides"
+          "fr": "Une demande d'installation s'affiche ?",
+          "en": "An install request appears?"
         },
         "fr": "Dans l'espace Slack d'un client, ce sont ses administrateurs qui approuvent les assistants branchés. Sans eux, tu tombes sur une demande d'installation.",
         "en": "In a client's Slack workspace, their admins approve connected assistants. Without them, you hit an install request.",
@@ -298,8 +298,8 @@
       },
       {
         "title": {
-          "fr": "Refusé hors des adresses autorisées",
-          "en": "Refused outside allowed addresses"
+          "fr": "Tes demandes sont rejetées ?",
+          "en": "Your requests are rejected?"
         },
         "fr": "Si l'espace limite les adresses IP, les demandes de ton assistant venues d'ailleurs sont rejetées.",
         "en": "If the workspace restricts IP addresses, your assistant's requests from elsewhere are rejected.",
@@ -313,8 +313,8 @@
       },
       {
         "title": {
-          "fr": "Dans Cursor, des outils manquants",
-          "en": "In Cursor, missing tools"
+          "fr": "Dans Cursor, des outils manquent ?",
+          "en": "Tools missing in Cursor?"
         },
         "fr": "Des utilisateurs n'ont vu que l'ancienne liste d'outils : les nouvelles permissions n'étaient pas approuvées côté Slack.",
         "en": "Users only saw the older tool list: the new permissions weren't approved on Slack's side.",

@@ -330,8 +330,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Scénario long, réponse perdue",
-          "en": "Long scenario, lost answer"
+          "fr": "Pas de réponse sur un long scénario ?",
+          "en": "No answer on a long scenario?"
         },
         "fr": "Passé un court délai, l'assistant n'attend plus la réponse, même si le scénario continue de tourner dans Make.",
         "en": "After a short wait, the assistant stops waiting for the answer, even though the scenario keeps running in Make.",
@@ -345,8 +345,8 @@
       },
       {
         "title": {
-          "fr": "Connecté, mais rien ne part",
-          "en": "Connected, but nothing runs"
+          "fr": "Connecté, mais rien ne part ?",
+          "en": "Connected, but nothing runs?"
         },
         "fr": "Des utilisateurs de ChatGPT signalent une connexion qui fonctionne, mais des scénarios qui ne s'exécutent jamais.",
         "en": "ChatGPT users report a working connection, but scenarios that never run.",
@@ -360,8 +360,8 @@
       },
       {
         "title": {
-          "fr": "La config à la main coince",
-          "en": "Hand-edited config gets stuck"
+          "fr": "Ta configuration à la main bloque ?",
+          "en": "Your hand-edited config is stuck?"
         },
         "fr": "Un utilisateur de Claude Desktop qui avait ajouté Make à la main dans le fichier de configuration se heurtait à une erreur d'autorisation.",
         "en": "A Claude Desktop user who had added Make by hand to the config file kept hitting an authorisation error.",
@@ -375,8 +375,8 @@
       },
       {
         "title": {
-          "fr": "En gratuit, il lance seulement",
-          "en": "On free, it only runs"
+          "fr": "En gratuit, il ne fait que lancer ?",
+          "en": "On free, it only runs?"
         },
         "fr": "Sur le forfait gratuit, il lance tes scénarios mais ne peut ni les consulter en détail ni les modifier.",
         "en": "On the free plan, it runs your scenarios but can neither inspect nor edit them.",

@@ -310,8 +310,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Pas sur le forfait gratuit",
-          "en": "Not on the free plan"
+          "fr": "Le serveur n'apparaît pas en gratuit ?",
+          "en": "No server on the free plan?"
         },
         "fr": "Il demande un siège Dev ou Full sur un forfait payant ; le forfait gratuit Starter n'en fait pas partie.",
         "en": "It needs a Dev or Full seat on a paid plan; the free Starter plan isn't included.",
@@ -325,8 +325,8 @@
       },
       {
         "title": {
-          "fr": "Pensé pour les outils de code",
-          "en": "Built for coding tools"
+          "fr": "Tu ne le trouves pas dans Claude ou ChatGPT ?",
+          "en": "Can't find it in Claude or ChatGPT?"
         },
         "fr": "Figma documente son branchement dans Claude Code, Codex, Cursor et VS Code, pas dans les applications de conversation.",
         "en": "Figma documents connecting it from Claude Code, Codex, Cursor and VS Code, not from chat apps.",
@@ -340,8 +340,8 @@
       },
       {
         "title": {
-          "fr": "« Activé », mais muet",
-          "en": "“On”, yet silent"
+          "fr": "« Activé », mais rien ne répond ?",
+          "en": "“On”, but nothing answers?"
         },
         "fr": "Un utilisateur signale un serveur affiché comme activé dans Figma, alors que rien ne répondait côté assistant, même après redémarrage.",
         "en": "One user reports the server showed as on in Figma while nothing answered on the assistant's side, even after restarting.",

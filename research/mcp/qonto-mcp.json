@@ -331,8 +331,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Aucun virement par l'assistant",
-          "en": "No transfer by the assistant"
+          "fr": "Il refuse un virement ?",
+          "en": "It refuses a transfer?"
         },
         "fr": "Si tu lui demandes un virement, il ne le fera pas. Au mieux, il prépare une demande de virements groupés.",
         "en": "If you ask for a transfer, it will not do it. At best it prepares a bulk-transfer request.",

@@ -436,8 +436,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Finalisée ne veut pas dire envoyée",
-          "en": "Finalized doesn't mean sent"
+          "fr": "Le client n'a pas reçu la facture ?",
+          "en": "The client didn't get the invoice?"
         },
         "fr": "L'assistant peut créer et finaliser une facture, mais pas l'envoyer au client.",
         "en": "The assistant can create and finalize an invoice, but not send it to the client.",
@@ -451,8 +451,8 @@
       },
       {
         "title": {
-          "fr": "Compte réel grisé à la connexion",
-          "en": "Live account greyed out at sign-in"
+          "fr": "Ton compte réel est grisé ?",
+          "en": "Your live account is greyed out?"
         },
         "fr": "Un utilisateur signale que seuls les environnements de test étaient sélectionnables.",
         "en": "One user reports that only test environments could be picked.",
@@ -466,8 +466,8 @@
       },
       {
         "title": {
-          "fr": "La session expire",
-          "en": "The session expires"
+          "fr": "L'accès s'est coupé ?",
+          "en": "Access cut out?"
         },
         "fr": "La connexion n'est pas permanente : l'assistant perd l'accès sans prévenir.",
         "en": "The connection isn't permanent: the assistant loses access without warning.",

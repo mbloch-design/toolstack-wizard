@@ -532,8 +532,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Bêta : à relire",
-          "en": "Beta: needs review"
+          "fr": "Le dessin demande du nettoyage ?",
+          "en": "The drawing needs cleaning up?"
         },
         "fr": "Figma prévient que ce que dessine l'assistant peut demander une relecture et du nettoyage à la main.",
         "en": "Figma warns that what the assistant draws may need manual review and cleanup.",
@@ -547,8 +547,8 @@
       },
       {
         "title": {
-          "fr": "Siège léger, lectures comptées",
-          "en": "Light seat, counted reads"
+          "fr": "Il ne lit plus tes fichiers ?",
+          "en": "It stops reading your files?"
         },
         "fr": "Avec un siège View ou Collab, ou sur le forfait gratuit, les lectures de fichiers sont très vite plafonnées.",
         "en": "With a View or Collab seat, or on the free plan, file reads hit their cap very quickly.",
@@ -562,8 +562,8 @@
       },
       {
         "title": {
-          "fr": "L'outil d'écriture disparaît",
-          "en": "The write tool vanishes"
+          "fr": "L'outil d'écriture a disparu ?",
+          "en": "The write tool is gone?"
         },
         "fr": "Un utilisateur de Claude raconte que l'outil d'écriture a disparu du jour au lendemain, alors que la lecture marchait toujours.",
         "en": "A Claude user reports the write tool vanished overnight, while reading still worked.",
@@ -577,8 +577,8 @@
       },
       {
         "title": {
-          "fr": "Ni images ni polices locales",
-          "en": "No images, no local fonts"
+          "fr": "Il manque une image ou une police ?",
+          "en": "An image or font is missing?"
         },
         "fr": "Il n'ajoute pas d'image tout seul et n'utilise que les polices envoyées sur ton compte Figma, pas celles installées sur ton ordinateur.",
         "en": "It doesn't add images on its own, and only uses fonts uploaded to your Figma account, not those installed on your computer.",

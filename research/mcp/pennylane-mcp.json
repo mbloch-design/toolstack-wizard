@@ -269,8 +269,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Rien à écrire dedans",
-          "en": "Nothing to write into it"
+          "fr": "Il refuse de créer une facture ?",
+          "en": "It won't create an invoice?"
         },
         "fr": "Tu ne peux pas lui faire créer une facture ni corriger une écriture. Pennylane dit prévoir l'écriture plus tard, sans date.",
         "en": "You cannot have it create an invoice or fix an entry. Pennylane says writing is planned for later, with no date.",

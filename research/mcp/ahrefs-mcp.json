@@ -261,8 +261,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "La mauvaise clé",
-          "en": "The wrong key"
+          "fr": "La connexion échoue ?",
+          "en": "The connection fails?"
         },
         "fr": "Si la connexion échoue, tu as sans doute collé ta clé Ahrefs habituelle au lieu de celle prévue pour l'assistant.",
         "en": "If the connection fails, you probably pasted your usual Ahrefs key instead of the one made for the assistant.",
@@ -276,8 +276,8 @@
       },
       {
         "title": {
-          "fr": "Le compteur qui file",
-          "en": "The meter that runs away"
+          "fr": "Ton forfait fond trop vite ?",
+          "en": "Your plan's units drain fast?"
         },
         "fr": "Un utilisateur raconte que trois outils, dont les listes de liens et les idées de mots-clés, ont mangé l'essentiel de ses unités.",
         "en": "One user reports that three tools, including link lists and keyword ideas, ate most of their units.",
@@ -291,8 +291,8 @@
       },
       {
         "title": {
-          "fr": "Résultats coupés sans prévenir",
-          "en": "Results cut off silently"
+          "fr": "La réponse paraît incomplète ?",
+          "en": "The answer looks incomplete?"
         },
         "fr": "Ton forfait plafonne le nombre de lignes par demande : une question trop large est tronquée, pas refusée.",
         "en": "Your plan caps the rows per request: an overly broad question gets truncated, not refused.",

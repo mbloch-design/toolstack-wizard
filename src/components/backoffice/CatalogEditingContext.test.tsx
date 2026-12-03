@@ -397,7 +397,8 @@ it("retains every editable registry leaf in typed structured editors and uses hu
   expect(
     screen.queryAllByText("Information éditoriale", { exact: true }),
   ).toHaveLength(0);
-});
+  // It renders every editable field of the registry at once: under a loaded full run it went past the 5 s default (03/12/2026).
+}, 20_000);
 
 it("localizes typed field labels, add actions and settings in English", async () => {
   const Editor = await loadEditor();

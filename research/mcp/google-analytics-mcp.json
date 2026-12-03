@@ -299,8 +299,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Une installation longue",
-          "en": "A long setup"
+          "fr": "L'installation n'en finit pas ?",
+          "en": "The setup takes forever?"
         },
         "fr": "L'installation peut prendre une heure la première fois.",
         "en": "Setting it up can take an hour the first time.",
@@ -314,8 +314,8 @@
       },
       {
         "title": {
-          "fr": "Erreur 403 au premier essai",
-          "en": "Error 403 on first try"
+          "fr": "Erreur 403 au premier essai ?",
+          "en": "Error 403 on first try?"
         },
         "fr": "Avec tes identifiants personnels, Google exige un projet Cloud avec Analytics activé. Sans lui, l'accès est refusé.",
         "en": "With your personal credentials, Google requires a Cloud project with Analytics turned on. Without it, access is refused.",
@@ -329,8 +329,8 @@
       },
       {
         "title": {
-          "fr": "Sous Windows, ça mouline",
-          "en": "On Windows, it hangs"
+          "fr": "Sous Windows, ça tourne dans le vide ?",
+          "en": "On Windows, it hangs?"
         },
         "fr": "Des utilisateurs de Claude sous Windows ont vu chaque question tourner dans le vide jusqu'à l'abandon.",
         "en": "Claude users on Windows saw every question spin until it gave up.",
@@ -344,8 +344,8 @@
       },
       {
         "title": {
-          "fr": "Les identifiants expirent",
-          "en": "Credentials expire"
+          "fr": "L'accès ne marche plus ?",
+          "en": "Access stopped working?"
         },
         "fr": "L'accès accordé à ton ordinateur ne dure pas toujours, et un oubli de droits de lecture provoque une erreur de « scopes ».",
         "en": "The access granted to your computer doesn't always last, and missing read rights cause a “scopes” error.",

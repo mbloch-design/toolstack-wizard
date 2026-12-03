@@ -712,8 +712,8 @@
       },
       {
         "title": {
-          "fr": "Le plafond du jour",
-          "en": "The daily cap"
+          "fr": "Il s'arrête sur une erreur ?",
+          "en": "It stops on an error?"
         },
         "fr": "Une fois la limite atteinte, il s'arrête sur une erreur, sans prévenir avant.",
         "en": "Once the limit is reached, it stops on an error, without warning before.",
@@ -742,8 +742,8 @@
       },
       {
         "title": {
-          "fr": "Champs personnalisés mal filtrés",
-          "en": "Custom fields poorly filtered"
+          "fr": "Le filtre ignore tes champs personnalisés ?",
+          "en": "The filter ignores your custom fields?"
         },
         "fr": "Un utilisateur signale que l'assistant filtre par liste, statut ou étiquette, mais pas par champ personnalisé, et qu'il doit alors vérifier les tâches une à une.",
         "en": "One user reports that the assistant filters by list, status or tag, but not by custom field, so it ends up checking tasks one by one.",

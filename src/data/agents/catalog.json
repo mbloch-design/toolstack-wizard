@@ -263,8 +263,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "La mauvaise clé",
-              "en": "The wrong key"
+              "fr": "La connexion échoue ?",
+              "en": "The connection fails?"
             },
             "fr": "Si la connexion échoue, tu as sans doute collé ta clé Ahrefs habituelle au lieu de celle prévue pour l'assistant.",
             "en": "If the connection fails, you probably pasted your usual Ahrefs key instead of the one made for the assistant.",
@@ -278,8 +278,8 @@
           },
           {
             "title": {
-              "fr": "Le compteur qui file",
-              "en": "The meter that runs away"
+              "fr": "Ton forfait fond trop vite ?",
+              "en": "Your plan's units drain fast?"
             },
             "fr": "Un utilisateur raconte que trois outils, dont les listes de liens et les idées de mots-clés, ont mangé l'essentiel de ses unités.",
             "en": "One user reports that three tools, including link lists and keyword ideas, ate most of their units.",
@@ -293,8 +293,8 @@
           },
           {
             "title": {
-              "fr": "Résultats coupés sans prévenir",
-              "en": "Results cut off silently"
+              "fr": "La réponse paraît incomplète ?",
+              "en": "The answer looks incomplete?"
             },
             "fr": "Ton forfait plafonne le nombre de lignes par demande : une question trop large est tronquée, pas refusée.",
             "en": "Your plan caps the rows per request: an overly broad question gets truncated, not refused.",
@@ -951,8 +951,8 @@
           },
           {
             "title": {
-              "fr": "Accès en lecture seule ? L'assistant aussi",
-              "en": "Read-only access? So is the assistant"
+              "fr": "Il lit mais ne modifie rien ?",
+              "en": "It reads but changes nothing?"
             },
             "fr": "Avec un accès Commentateur ou Lecture seule, l'assistant lit mais ne modifie rien.",
             "en": "With Commenter or Read-only access, the assistant reads but changes nothing.",
@@ -966,8 +966,8 @@
           },
           {
             "title": {
-              "fr": "Les ajouts, par petits paquets",
-              "en": "Additions, in small batches"
+              "fr": "Une longue liste n'entre pas d'un coup ?",
+              "en": "A long list won't go in at once?"
             },
             "fr": "L'assistant ne crée qu'un petit nombre d'enregistrements par demande : une longue liste sera découpée, ou à moitié faite.",
             "en": "The assistant only creates a handful of records per request: a long list gets split up, or half done.",
@@ -981,8 +981,8 @@
           },
           {
             "title": {
-              "fr": "Type de champ : pas touche",
-              "en": "Field type: hands off"
+              "fr": "Il refuse de changer un type de champ ?",
+              "en": "It won't change a field type?"
             },
             "fr": "L'assistant peut renommer un champ, mais pas changer son type ni ses choix de liste déroulante.",
             "en": "The assistant can rename a field, but not change its type or its dropdown options.",
@@ -1818,8 +1818,8 @@
           },
           {
             "title": {
-              "fr": "Pas de visuels maison",
-              "en": "No home-made visuals"
+              "fr": "Pas de vidéo ni de carrousel ?",
+              "en": "No video or carousel?"
             },
             "fr": "L'assistant écrit, mais ne crée ni vidéo ni carrousel.",
             "en": "The assistant writes, but creates neither videos nor carousels.",
@@ -1833,8 +1833,8 @@
           },
           {
             "title": {
-              "fr": "Des chiffres en léger retard",
-              "en": "Stats running a little late"
+              "fr": "Les chiffres semblent trop bas ?",
+              "en": "The numbers look too low?"
             },
             "fr": "Les statistiques ne sont pas en direct : le post d'hier peut sembler plus timide qu'il ne l'est.",
             "en": "Stats aren't live: yesterday's post may look shyer than it really is.",
@@ -2450,8 +2450,8 @@
           },
           {
             "title": {
-              "fr": "Pas de clé à coller",
-              "en": "No key to paste"
+              "fr": "Un outil te demande une clé ?",
+              "en": "A tool asks you for a key?"
             },
             "fr": "Les outils tiers qui te demandent une clé ne marchent pas avec Calendly.",
             "en": "Third-party tools that ask you for a key don't work with Calendly.",
@@ -2465,8 +2465,8 @@
           },
           {
             "title": {
-              "fr": "Selon le forfait, portes fermées",
-              "en": "Some doors depend on your plan"
+              "fr": "Une action est refusée ?",
+              "en": "An action is refused?"
             },
             "fr": "Certaines actions dépendent de ton forfait, de ton rôle ou de tes options, comme les comptes rendus de réunion, qui demandent Notetaker.",
             "en": "Some actions depend on your plan, role or add-ons, such as meeting recaps, which need Notetaker.",
@@ -3081,8 +3081,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Un premier jet reste un premier jet",
-              "en": "A first draft is a first draft"
+              "fr": "Le design est trop sage ?",
+              "en": "The design looks bland?"
             },
             "fr": "Demande vague, résultat sage : polices par défaut, images banales, texte de remplissage.",
             "en": "Vague request, tame result: default fonts, generic images, filler text.",
@@ -3096,8 +3096,8 @@
           },
           {
             "title": {
-              "fr": "La génération puise dans ton allocation IA",
-              "en": "Generating draws on your Canva AI allowance"
+              "fr": "Tes crédits IA Canva baissent ?",
+              "en": "Your Canva AI credits drop?"
             },
             "fr": "Créer un design ou générer une image consomme tes crédits IA Canva ; détourer, redimensionner ou faire de la vidéo demande Canva Pro.",
             "en": "Creating a design or generating an image uses your Canva AI credits; background removal, resizing or video need Canva Pro.",
@@ -3111,8 +3111,8 @@
           },
           {
             "title": {
-              "fr": "Dans ChatGPT, des liens trompeurs",
-              "en": "In ChatGPT, misleading links"
+              "fr": "Un design n'est pas enregistré ?",
+              "en": "A design wasn't saved?"
             },
             "fr": "Seuls les designs que tu choisis sont enregistrés, et certains liens ressemblent à des liens Canva sans mener nulle part.",
             "en": "Only the designs you pick are saved, and some links look like Canva links but lead nowhere.",
@@ -3126,8 +3126,8 @@
           },
           {
             "title": {
-              "fr": "Chez un client, son admin décide",
-              "en": "In a client's team, their admin decides"
+              "fr": "Le connecteur est coupé chez un client ?",
+              "en": "The connector is off at a client's?"
             },
             "fr": "Dans l'équipe Canva d'un client, l'administrateur peut couper le connecteur : l'action apparaît, puis elle est refusée.",
             "en": "In a client's Canva team, the admin can switch the connector off: the action shows up, then it is refused.",
@@ -3898,8 +3898,8 @@
           },
           {
             "title": {
-              "fr": "Le plafond du jour",
-              "en": "The daily cap"
+              "fr": "Il s'arrête sur une erreur ?",
+              "en": "It stops on an error?"
             },
             "fr": "Une fois la limite atteinte, il s'arrête sur une erreur, sans prévenir avant.",
             "en": "Once the limit is reached, it stops on an error, without warning before.",
@@ -3928,8 +3928,8 @@
           },
           {
             "title": {
-              "fr": "Champs personnalisés mal filtrés",
-              "en": "Custom fields poorly filtered"
+              "fr": "Le filtre ignore tes champs personnalisés ?",
+              "en": "The filter ignores your custom fields?"
             },
             "fr": "Un utilisateur signale que l'assistant filtre par liste, statut ou étiquette, mais pas par champ personnalisé, et qu'il doit alors vérifier les tâches une à une.",
             "en": "One user reports that the assistant filters by list, status or tag, but not by custom field, so it ends up checking tasks one by one.",
@@ -4315,8 +4315,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Pas sur le forfait gratuit",
-              "en": "Not on the free plan"
+              "fr": "Le serveur n'apparaît pas en gratuit ?",
+              "en": "No server on the free plan?"
             },
             "fr": "Il demande un siège Dev ou Full sur un forfait payant ; le forfait gratuit Starter n'en fait pas partie.",
             "en": "It needs a Dev or Full seat on a paid plan; the free Starter plan isn't included.",
@@ -4330,8 +4330,8 @@
           },
           {
             "title": {
-              "fr": "Pensé pour les outils de code",
-              "en": "Built for coding tools"
+              "fr": "Tu ne le trouves pas dans Claude ou ChatGPT ?",
+              "en": "Can't find it in Claude or ChatGPT?"
             },
             "fr": "Figma documente son branchement dans Claude Code, Codex, Cursor et VS Code, pas dans les applications de conversation.",
             "en": "Figma documents connecting it from Claude Code, Codex, Cursor and VS Code, not from chat apps.",
@@ -4345,8 +4345,8 @@
           },
           {
             "title": {
-              "fr": "« Activé », mais muet",
-              "en": "“On”, yet silent"
+              "fr": "« Activé », mais rien ne répond ?",
+              "en": "“On”, but nothing answers?"
             },
             "fr": "Un utilisateur signale un serveur affiché comme activé dans Figma, alors que rien ne répondait côté assistant, même après redémarrage.",
             "en": "One user reports the server showed as on in Figma while nothing answered on the assistant's side, even after restarting.",
@@ -4929,8 +4929,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Bêta : à relire",
-              "en": "Beta: needs review"
+              "fr": "Le dessin demande du nettoyage ?",
+              "en": "The drawing needs cleaning up?"
             },
             "fr": "Figma prévient que ce que dessine l'assistant peut demander une relecture et du nettoyage à la main.",
             "en": "Figma warns that what the assistant draws may need manual review and cleanup.",
@@ -4944,8 +4944,8 @@
           },
           {
             "title": {
-              "fr": "Siège léger, lectures comptées",
-              "en": "Light seat, counted reads"
+              "fr": "Il ne lit plus tes fichiers ?",
+              "en": "It stops reading your files?"
             },
             "fr": "Avec un siège View ou Collab, ou sur le forfait gratuit, les lectures de fichiers sont très vite plafonnées.",
             "en": "With a View or Collab seat, or on the free plan, file reads hit their cap very quickly.",
@@ -4959,8 +4959,8 @@
           },
           {
             "title": {
-              "fr": "L'outil d'écriture disparaît",
-              "en": "The write tool vanishes"
+              "fr": "L'outil d'écriture a disparu ?",
+              "en": "The write tool is gone?"
             },
             "fr": "Un utilisateur de Claude raconte que l'outil d'écriture a disparu du jour au lendemain, alors que la lecture marchait toujours.",
             "en": "A Claude user reports the write tool vanished overnight, while reading still worked.",
@@ -4974,8 +4974,8 @@
           },
           {
             "title": {
-              "fr": "Ni images ni polices locales",
-              "en": "No images, no local fonts"
+              "fr": "Il manque une image ou une police ?",
+              "en": "An image or font is missing?"
             },
             "fr": "Il n'ajoute pas d'image tout seul et n'utilise que les polices envoyées sur ton compte Figma, pas celles installées sur ton ordinateur.",
             "en": "It doesn't add images on its own, and only uses fonts uploaded to your Figma account, not those installed on your computer.",
@@ -5359,8 +5359,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Une installation longue",
-              "en": "A long setup"
+              "fr": "L'installation n'en finit pas ?",
+              "en": "The setup takes forever?"
             },
             "fr": "L'installation peut prendre une heure la première fois.",
             "en": "Setting it up can take an hour the first time.",
@@ -5374,8 +5374,8 @@
           },
           {
             "title": {
-              "fr": "Erreur 403 au premier essai",
-              "en": "Error 403 on first try"
+              "fr": "Erreur 403 au premier essai ?",
+              "en": "Error 403 on first try?"
             },
             "fr": "Avec tes identifiants personnels, Google exige un projet Cloud avec Analytics activé. Sans lui, l'accès est refusé.",
             "en": "With your personal credentials, Google requires a Cloud project with Analytics turned on. Without it, access is refused.",
@@ -5389,8 +5389,8 @@
           },
           {
             "title": {
-              "fr": "Sous Windows, ça mouline",
-              "en": "On Windows, it hangs"
+              "fr": "Sous Windows, ça tourne dans le vide ?",
+              "en": "On Windows, it hangs?"
             },
             "fr": "Des utilisateurs de Claude sous Windows ont vu chaque question tourner dans le vide jusqu'à l'abandon.",
             "en": "Claude users on Windows saw every question spin until it gave up.",
@@ -5404,8 +5404,8 @@
           },
           {
             "title": {
-              "fr": "Les identifiants expirent",
-              "en": "Credentials expire"
+              "fr": "L'accès ne marche plus ?",
+              "en": "Access stopped working?"
             },
             "fr": "L'accès accordé à ton ordinateur ne dure pas toujours, et un oubli de droits de lecture provoque une erreur de « scopes ».",
             "en": "The access granted to your computer doesn't always last, and missing read rights cause a “scopes” error.",
@@ -5798,8 +5798,8 @@
           },
           {
             "title": {
-              "fr": "L'installation technique de Google",
-              "en": "Google's technical setup"
+              "fr": "Tu veux les serveurs de Google ?",
+              "en": "Want Google's own servers?"
             },
             "fr": "Les serveurs de Google demandent un projet Google Cloud et un accès pour ton assistant. Ce n'est pas un bouton.",
             "en": "Google's servers need a Google Cloud project and an access for your assistant. It is not a button.",
@@ -6755,8 +6755,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Scénario long, réponse perdue",
-              "en": "Long scenario, lost answer"
+              "fr": "Pas de réponse sur un long scénario ?",
+              "en": "No answer on a long scenario?"
             },
             "fr": "Passé un court délai, l'assistant n'attend plus la réponse, même si le scénario continue de tourner dans Make.",
             "en": "After a short wait, the assistant stops waiting for the answer, even though the scenario keeps running in Make.",
@@ -6770,8 +6770,8 @@
           },
           {
             "title": {
-              "fr": "Connecté, mais rien ne part",
-              "en": "Connected, but nothing runs"
+              "fr": "Connecté, mais rien ne part ?",
+              "en": "Connected, but nothing runs?"
             },
             "fr": "Des utilisateurs de ChatGPT signalent une connexion qui fonctionne, mais des scénarios qui ne s'exécutent jamais.",
             "en": "ChatGPT users report a working connection, but scenarios that never run.",
@@ -6785,8 +6785,8 @@
           },
           {
             "title": {
-              "fr": "La config à la main coince",
-              "en": "Hand-edited config gets stuck"
+              "fr": "Ta configuration à la main bloque ?",
+              "en": "Your hand-edited config is stuck?"
             },
             "fr": "Un utilisateur de Claude Desktop qui avait ajouté Make à la main dans le fichier de configuration se heurtait à une erreur d'autorisation.",
             "en": "A Claude Desktop user who had added Make by hand to the config file kept hitting an authorisation error.",
@@ -6800,8 +6800,8 @@
           },
           {
             "title": {
-              "fr": "En gratuit, il lance seulement",
-              "en": "On free, it only runs"
+              "fr": "En gratuit, il ne fait que lancer ?",
+              "en": "On free, it only runs?"
             },
             "fr": "Sur le forfait gratuit, il lance tes scénarios mais ne peut ni les consulter en détail ni les modifier.",
             "en": "On the free plan, it runs your scenarios but can neither inspect nor edit them.",
@@ -7496,8 +7496,8 @@
           },
           {
             "title": {
-              "fr": "Une équipe à la fois",
-              "en": "One team at a time"
+              "fr": "Un tableau renvoie une erreur ?",
+              "en": "A board returns an error?"
             },
             "fr": "Il n'est connecté qu'à une équipe : un tableau d'une autre équipe renvoie une erreur, et se connecter ailleurs remplace la connexion précédente.",
             "en": "It's connected to one team only: a board from another team returns an error, and signing in elsewhere replaces the previous connection.",
@@ -7511,8 +7511,8 @@
           },
           {
             "title": {
-              "fr": "Un plafond quotidien invisible",
-              "en": "An invisible daily cap"
+              "fr": "Il s'arrête sans raison visible ?",
+              "en": "It stops for no visible reason?"
             },
             "fr": "Chaque action compte dans une enveloppe quotidienne, et hors Enterprise tu ne vois pas où tu en es avant d'être bloqué.",
             "en": "Every action counts against a daily allowance, and outside Enterprise you can't see where you stand until you're blocked.",
@@ -8385,8 +8385,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Invité chez un client ? Porte fermée",
-              "en": "Guest at a client's? Door shut"
+              "fr": "Invité chez un client ?",
+              "en": "A guest at a client's?"
             },
             "fr": "Un invité ne peut pas brancher d'assistant.",
             "en": "A guest cannot plug in an assistant.",
@@ -8400,8 +8400,8 @@
           },
           {
             "title": {
-              "fr": "Trop de demandes d'un coup",
-              "en": "Too many requests at once"
+              "fr": "Notion le bloque un moment ?",
+              "en": "Notion blocks it for a while?"
             },
             "fr": "Si tu lui en demandes trop à la fois, Notion le bloque un moment.",
             "en": "Ask for too much at once and Notion blocks it for a while.",
@@ -8752,8 +8752,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Rien à écrire dedans",
-              "en": "Nothing to write into it"
+              "fr": "Il refuse de créer une facture ?",
+              "en": "It won't create an invoice?"
             },
             "fr": "Tu ne peux pas lui faire créer une facture ni corriger une écriture. Pennylane dit prévoir l'écriture plus tard, sans date.",
             "en": "You cannot have it create an invoice or fix an entry. Pennylane says writing is planned for later, with no date.",
@@ -9766,8 +9766,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Aucun virement par l'assistant",
-              "en": "No transfer by the assistant"
+              "fr": "Il refuse un virement ?",
+              "en": "It refuses a transfer?"
             },
             "fr": "Si tu lui demandes un virement, il ne le fera pas. Au mieux, il prépare une demande de virements groupés.",
             "en": "If you ask for a transfer, it will not do it. At best it prepares a bulk-transfer request.",
@@ -10396,8 +10396,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Les gros lots s'arrêtent",
-              "en": "Big batches stop short"
+              "fr": "Un gros lot s'arrête en route ?",
+              "en": "A big batch stops halfway?"
             },
             "fr": "Il modifie les articles un par un, et un lot important peut s'interrompre en route.",
             "en": "It changes items one by one, and a large batch can stop partway.",
@@ -10411,8 +10411,8 @@
           },
           {
             "title": {
-              "fr": "Une boutique par conversation",
-              "en": "One store per chat"
+              "fr": "Il agit sur la mauvaise boutique ?",
+              "en": "It acts on the wrong store?"
             },
             "fr": "Une seule boutique est branchée à la fois, et une conversation commencée avant un changement peut garder l'ancienne.",
             "en": "Only one store is connected at a time, and a chat started before a switch can keep using the old one.",
@@ -10426,8 +10426,8 @@
           },
           {
             "title": {
-              "fr": "Changement de boutique, connexion cassée",
-              "en": "Store switch, broken connection"
+              "fr": "Il te redemande de te connecter ?",
+              "en": "It keeps asking you to sign in?"
             },
             "fr": "Un utilisateur gérant deux boutiques signale qu'après un changement, chaque action réclamait une nouvelle autorisation, sans que la reconnexion règle rien.",
             "en": "One user running two stores reports that after a switch, every action asked for re-authorisation, and reconnecting fixed nothing.",
@@ -10783,8 +10783,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Chez un client, l'admin décide",
-              "en": "At a client's, the admin decides"
+              "fr": "Une demande d'installation s'affiche ?",
+              "en": "An install request appears?"
             },
             "fr": "Dans l'espace Slack d'un client, ce sont ses administrateurs qui approuvent les assistants branchés. Sans eux, tu tombes sur une demande d'installation.",
             "en": "In a client's Slack workspace, their admins approve connected assistants. Without them, you hit an install request.",
@@ -10813,8 +10813,8 @@
           },
           {
             "title": {
-              "fr": "Refusé hors des adresses autorisées",
-              "en": "Refused outside allowed addresses"
+              "fr": "Tes demandes sont rejetées ?",
+              "en": "Your requests are rejected?"
             },
             "fr": "Si l'espace limite les adresses IP, les demandes de ton assistant venues d'ailleurs sont rejetées.",
             "en": "If the workspace restricts IP addresses, your assistant's requests from elsewhere are rejected.",
@@ -10828,8 +10828,8 @@
           },
           {
             "title": {
-              "fr": "Dans Cursor, des outils manquants",
-              "en": "In Cursor, missing tools"
+              "fr": "Dans Cursor, des outils manquent ?",
+              "en": "Tools missing in Cursor?"
             },
             "fr": "Des utilisateurs n'ont vu que l'ancienne liste d'outils : les nouvelles permissions n'étaient pas approuvées côté Slack.",
             "en": "Users only saw the older tool list: the new permissions weren't approved on Slack's side.",
@@ -11338,8 +11338,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Finalisée ne veut pas dire envoyée",
-              "en": "Finalized doesn't mean sent"
+              "fr": "Le client n'a pas reçu la facture ?",
+              "en": "The client didn't get the invoice?"
             },
             "fr": "L'assistant peut créer et finaliser une facture, mais pas l'envoyer au client.",
             "en": "The assistant can create and finalize an invoice, but not send it to the client.",
@@ -11353,8 +11353,8 @@
           },
           {
             "title": {
-              "fr": "Compte réel grisé à la connexion",
-              "en": "Live account greyed out at sign-in"
+              "fr": "Ton compte réel est grisé ?",
+              "en": "Your live account is greyed out?"
             },
             "fr": "Un utilisateur signale que seuls les environnements de test étaient sélectionnables.",
             "en": "One user reports that only test environments could be picked.",
@@ -11368,8 +11368,8 @@
           },
           {
             "title": {
-              "fr": "La session expire",
-              "en": "The session expires"
+              "fr": "L'accès s'est coupé ?",
+              "en": "Access cut out?"
             },
             "fr": "La connexion n'est pas permanente : l'assistant perd l'accès sans prévenir.",
             "en": "The connection isn't permanent: the assistant loses access without warning.",
@@ -11763,8 +11763,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Le style change tout de suite",
-              "en": "Styling changes right away"
+              "fr": "Le style a changé en ligne ?",
+              "en": "The style changed live?"
             },
             "fr": "Sur un formulaire en ligne, les changements de questions attendent la publication, mais ceux des réglages et du style s'appliquent immédiatement.",
             "en": "On a live form, question changes wait for publishing, but settings and styling changes apply immediately.",
@@ -11778,8 +11778,8 @@
           },
           {
             "title": {
-              "fr": "Il crée, mais ne range pas",
-              "en": "It creates, but doesn't tidy"
+              "fr": "Tes essais s'accumulent ?",
+              "en": "Your test forms pile up?"
             },
             "fr": "L'assistant ne peut supprimer ni formulaire ni réponse : les essais s'accumulent dans ton espace.",
             "en": "The assistant can't delete forms or responses: test runs pile up in your workspace.",
@@ -11793,8 +11793,8 @@
           },
           {
             "title": {
-              "fr": "Encore en bêta",
-              "en": "Still in beta"
+              "fr": "Un comportement a changé ?",
+              "en": "Something behaves differently?"
             },
             "fr": "Tally prévient que le serveur peut évoluer : un comportement d'aujourd'hui peut changer demain.",
             "en": "Tally warns the server may change: today's behaviour may differ tomorrow.",
@@ -12406,8 +12406,8 @@
           },
           {
             "title": {
-              "fr": "Un espace de travail à la fois",
-              "en": "One workspace at a time"
+              "fr": "Tu ne vois pas les sites d'un autre client ?",
+              "en": "Can't see another client's sites?"
             },
             "fr": "Chaque autorisation couvre un seul espace de travail. Pour passer aux sites d'un autre client, il faut se reconnecter.",
             "en": "Each authorisation covers one workspace. To move to another client's sites, you have to reconnect.",
@@ -12436,8 +12436,8 @@
           },
           {
             "title": {
-              "fr": "Des outils disparus dans Claude",
-              "en": "Tools gone missing in Claude"
+              "fr": "Des outils manquent dans Claude ?",
+              "en": "Tools missing in Claude?"
             },
             "fr": "Webflow a déjà signalé des outils CMS et de pages absents dans les applis Claude.",
             "en": "Webflow has already reported CMS and page tools missing in the Claude apps.",
@@ -12932,8 +12932,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Le compteur de tâches file",
-              "en": "The task counter keeps ticking"
+              "fr": "Ta limite de tâches est dépassée ?",
+              "en": "Over your task limit?"
             },
             "fr": "Un utilisateur a dépassé sa limite sans comprendre pourquoi : les appels de l'assistant ne figuraient pas dans le graphique habituel de ses Zaps.",
             "en": "One user went over their limit without understanding why: the assistant's calls weren't in the usual Zap usage chart.",
@@ -12947,8 +12947,8 @@
           },
           {
             "title": {
-              "fr": "Limite atteinte, tout s'arrête",
-              "en": "Limit reached, everything stops"
+              "fr": "Les actions échouent sur une erreur ?",
+              "en": "Actions fail with an error?"
             },
             "fr": "Une fois la limite de tâches atteinte, les actions échouent sur une erreur jusqu'au prochain cycle, sauf si la facturation à l'usage est activée.",
             "en": "Once the task limit is reached, actions fail with an error until the next cycle, unless pay-per-task is on.",
@@ -12962,8 +12962,8 @@
           },
           {
             "title": {
-              "fr": "Connexions partagées non reprises",
-              "en": "Shared connections left out"
+              "fr": "Une connexion partagée manque ?",
+              "en": "A shared connection is missing?"
             },
             "fr": "Les connexions qu'un autre utilisateur Zapier t'a partagées ne sont pas ajoutées d'office.",
             "en": "Connections another Zapier user shared with you aren't added automatically.",
