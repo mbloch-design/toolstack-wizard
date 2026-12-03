@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, within } from "storybook/test";
 import { SafetyBadge } from "../AgentSheet/AgentSheet";
 import { agentsCompare } from "@/lib/agentsFaq";
-import { McpListView, type McpListRow, AgentCards, AgentsCompare, AgentsTrust, SkillMark, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, SkillsEntryView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
+import { McpListView, type McpListRow, AgentCards, AgentsCompare, AgentsTrust, SkillMark, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, AiToolsGuideView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import kitsData from "@/data/agents/kits.json";
@@ -13,15 +13,15 @@ import { Cloud, FileText, Lock, Plug } from "@/lib/icons";
 import type { SkillSheet } from "@/lib/agents";
 
 // R4 (26/11/2026): the skills section's guides on the sheets' chapters and cards: the entry page, a need, a vendor's guide.
-const meta: Meta<typeof SkillsEntryView> = {
+const meta: Meta<typeof AiToolsGuideView> = {
   title: "Agents/Guides des skills",
-  component: SkillsEntryView,
+  component: AiToolsGuideView,
   tags: ["a-valider"],
   decorators: [(Story) => <div style={{ maxWidth: 1080 }}><Story /></div>],
   beforeEach: () => { try { window.localStorage.removeItem("tooltrim.agents.client"); } catch { /* none */ } },
 };
 export default meta;
-type Story = StoryObj<typeof SkillsEntryView>;
+type Story = StoryObj<typeof AiToolsGuideView>;
 
 const SKILLS = catalog.skills as unknown as SkillSheet[];
 const NEEDS = guides.needs as unknown as GuideNeed[];
@@ -114,20 +114,17 @@ export const AgentsEnd: Story = {
   },
 };
 
-/** « Les skills, en clair »: what a skill is with a before and after, how to add one, where to start, by need, by tool. */
+/** « Les outils IA, en clair »: the words around AI assistants in four groups, connector or skill, where to start, the questions. */
 export const Entry: Story = {
-  render: (_args, context) => <SkillsEntryView lang={context.globals.lang} firstSkill={SKILLS.find((skill) => skill.slug === "docx")!} link={link} allHref="/fr/skills/all" analysisHref="/fr/skills/docx#details"
-    recommended={<AgentCards lang={context.globals.lang} variant="refined" link={link} cards={[]} />} />,
+  render: (_args, context) => <AiToolsGuideView lang={context.globals.lang} link={link} reportHref="/fr/contact" />,
   play: async ({ canvas, canvasElement, globals }) => {
     const fr = globals.lang !== "en";
-    // A guide, not a catalogue: what a skill is, skill or server, your first skill, is it safe, what next. No tile that promises a page.
-    await expect(chapters(canvasElement)).toEqual(["head", "mcp", "first", "safe", "next"]);
+    await expect(chapters(canvasElement)).toEqual(["head", "base", "add", "act", "dev", "compare", "start", "faq", "annex"]);
     await assertHeadings(canvasElement);
-    await expect(canvas.getByRole("heading", { level: 1, name: fr ? "Les skills, en clair" : "Skills, plainly" })).toBeVisible();
-    await expect(canvas.getByText(fr ? "Sans" : "Without")).toBeVisible();
-    await expect(canvas.queryByText(fr ? /Bientôt/ : /Coming soon/)).toBeNull();
-    await expect(canvasElement.querySelectorAll("[data-chapter=safe] [data-level]")).toHaveLength(3);
-    await expect(canvasElement.querySelectorAll("[data-install] ol li").length).toBeGreaterThanOrEqual(3);
+    await expect(canvas.getByRole("heading", { level: 1, name: fr ? "Les outils IA, en clair" : "AI tools, plainly" })).toBeVisible();
+    // Ten words, each with an example and when to use it.
+    await expect(canvasElement.querySelectorAll("[data-chapter=base] li, [data-chapter=add] li, [data-chapter=act] li, [data-chapter=dev] li")).toHaveLength(10);
+    await expect(canvasElement.querySelectorAll("[data-chapter=start] ol > li")).toHaveLength(4);
   },
 };
 

@@ -723,8 +723,8 @@ function sitemapPlugin(): Plugin {
           // An index changes when one of its sheets does: its lastmod is the latest verification it lists (step 9).
           const latest = (sheets: { verified_on: string }[]) => sheets.map((sheet) => sheet.verified_on).sort().at(-1);
           const indexDates: Record<string, string | undefined> = { agents: latest(agents.servers), mcp: latest(agents.servers), skills: latest(agents.skills) };
-          indexDates["skills/all"] = indexDates.skills; indexDates["skills/start"] = indexDates.skills; indexDates["mcp/all"] = indexDates.mcp;
-          for (const segment of ["agents", "mcp", "mcp/all", "skills", "skills/all", "skills/start"]) addPair(`${BASE}/fr/${segment}`, `${BASE}/en/${segment}`, "weekly", "0.7", indexDates[segment]);
+          indexDates["skills/all"] = indexDates.skills; indexDates["agents/start"] = "2026-12-03"; indexDates["mcp/all"] = indexDates.mcp;
+          for (const segment of ["agents", "mcp", "mcp/all", "skills", "skills/all", "agents/start"]) addPair(`${BASE}/fr/${segment}`, `${BASE}/en/${segment}`, "weekly", "0.7", indexDates[segment]);
           for (const s of agents.servers) addPair(`${BASE}/fr/mcp/${s.slug}`, `${BASE}/en/mcp/${s.slug}`, "monthly", "0.6", s.verified_on);
           const guideDocs = JSON.parse(fs.readFileSync(path.resolve(__dirname, "src/data/agents/guides.json"), "utf-8"));
           for (const n of guideDocs.needs.filter((x: any) => x.status === "ready")) addPair(`${BASE}/fr/skills/needs/${n.id}`, `${BASE}/en/skills/needs/${n.id}`, "monthly", "0.6", indexDates.skills);

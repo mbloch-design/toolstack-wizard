@@ -53,7 +53,7 @@ for (const lang of ["fr", "en"] as const) {
         await open(page);
         const group = page.locator("[data-shell-sidebar] nav ul[aria-label]");
         await expect(group.locator("li")).toHaveCount(4);
-        const expected = path === "/agents" ? "/agents" : path === "/skills/start" ? "/skills/start" : path.startsWith("/mcp") ? "/mcp" : "/skills";
+        const expected = path === "/agents" ? "/agents" : path === "/agents/start" ? "/agents/start" : path.startsWith("/mcp") ? "/mcp" : "/skills";
         const current = group.locator("a[aria-current=page]");
         await expect(current).toHaveCount(1);
         await expect(current).toHaveAttribute("href", `/${lang}${expected}`);
@@ -62,7 +62,7 @@ for (const lang of ["fr", "en"] as const) {
       if (width === 390) test(`${name}: phone menu`, async ({ page }) => {
         await open(page);
         await page.getByRole("button", { name: /^Menu$/ }).click();
-        for (const entry of ["/agents", "/mcp", "/skills", "/skills/start"]) await expect(page.locator(`[role=dialog] a[href="/${lang}${entry}"]`).last()).toBeVisible();
+        for (const entry of ["/agents", "/mcp", "/skills", "/agents/start"]) await expect(page.locator(`[role=dialog] a[href="/${lang}${entry}"]`).last()).toBeVisible();
       });
 
       test(`${name}: axe`, async ({ page }) => {

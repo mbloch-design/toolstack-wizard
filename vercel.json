@@ -74,6 +74,7 @@
     }
   ],
   "redirects": [
+    { "source": "/:lang(fr|en)/skills/start", "destination": "/:lang/agents/start", "permanent": true },
     { "source": "/:lang(fr|en)/selector/:path*", "destination": "/:lang/ma-stack", "permanent": true },
     { "source": "/:lang(fr|en)/selector", "destination": "/:lang/ma-stack", "permanent": true },
     { "source": "/:lang(fr|en)/diagnostic/:path*", "destination": "/:lang/ma-stack", "permanent": true },

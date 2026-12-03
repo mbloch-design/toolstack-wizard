@@ -191,7 +191,7 @@ const AgentsHomePage = () => {
           <CatalogSection id="agents-skills-title" title="Skills" count={SKILLS.length} action={all ? seeAll("skills") : undefined}
             lead={intros.skills}>
             <AgentCards lang={lang} cards={(all ? homeSkills : SKILLS).map(refinedSkill)} link={link} variant="refined" />
-            {all && <AgentMore><Link {...buttonAttrs("secondary")} to={`${prefix}/skills/all`}>{t("Voir plus de skills →", "See more skills →")}</Link>{link("/skills/start", linkClass(), <>{t("Ton premier skill en 2 minutes", "Your first skill in 2 minutes")}<LinkArrow shown /></>)}</AgentMore>}
+            {all && <AgentMore><Link {...buttonAttrs("secondary")} to={`${prefix}/skills/all`}>{t("Voir plus de skills →", "See more skills →")}</Link>{link("/skills/docx#docx-install-card", linkClass(), <>{t("Ton premier skill en 2 minutes", "Your first skill in 2 minutes")}<LinkArrow shown /></>)}</AgentMore>}
           </CatalogSection>
         )}
 

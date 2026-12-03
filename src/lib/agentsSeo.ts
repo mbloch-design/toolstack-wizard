@@ -6,6 +6,7 @@
 import { fitBrandedTitle, TITLE_MAX_CHARS } from "./seoTitle";
 import type { Lang, McpSheet, Pair, SkillSheet } from "./agents";
 import { agentsFaqLd } from "./agentsFaq";
+import { AI_TOOLS_FAQ, AI_TOOLS_GROUPS } from "@/data/agents/aiToolsGuide";
 
 export const AGENTS_SEO_BASE = "https://tooltrim.com";
 export type AgentsView = "all" | "mcp" | "mcp-all" | "skills" | "skills-all";
@@ -227,13 +228,30 @@ export function skillSeo(skill: SkillInput, lang: Lang): AgentsSeo {
   return { title, description, url, jsonLd, trail };
 }
 
-/** « Les skills, en clair » (/skills/start): what a skill is, how to add one, where to start. */
-export function skillStartSeo(lang: Lang): AgentsSeo {
-  const title = fitBrandedTitle(two(lang, "Les skills, en clair : c'est quoi, comment en ajouter un", "Skills, plainly: what they are, how to add one"));
-  const description = two(lang, "Un skill est une fiche de consignes que ton assistant IA relit avant de travailler. Comment en ajouter un à Claude, ChatGPT ou à un outil de code.", "A skill is a sheet of instructions your AI assistant rereads before it works. How to add one to Claude, ChatGPT or a coding tool.");
-  const url = `${AGENTS_SEO_BASE}/${lang}/skills/start`;
-  const trail = agentsTrail(lang, "skills", two(lang, "En clair", "Plainly"));
-  return { title, description, url, jsonLd: { "@context": "https://schema.org", "@graph": [breadcrumbLd(lang, trail, url)] }, trail };
+/** « Les outils IA, en clair » (/agents/start): the words around AI assistants, for beginners. A glossary
+ * (DefinedTermSet) and its questions (FAQPage), under the hub in the trail. */
+export function aiToolsGuideSeo(lang: Lang): AgentsSeo {
+  const title = fitBrandedTitle(two(lang, "Outils IA pour débutants : MCP, skills, agents, en clair", "AI tools for beginners: MCP, skills, agents, plainly"));
+  const description = two(lang,
+    "Assistant, connecteur MCP, skill, agent : les mots des outils IA expliqués simplement, avec un exemple de freelance pour chacun et par où commencer.",
+    "Assistant, MCP connector, skill, agent, plugin: the words of AI tools explained simply, with a freelance example for each and where to start.");
+  const url = `${AGENTS_SEO_BASE}/${lang}/agents/start`;
+  const name = two(lang, "Les outils IA, en clair", "AI tools, plainly");
+  const trail: TrailStep[] = [{ label: pick(lang, AGENTS_LABELS.all), path: "/agents" }, { label: name }];
+  const terms = AI_TOOLS_GROUPS.flatMap((group) => group.concepts);
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "Article", headline: name, description, url, inLanguage: lang, dateModified: "2026-12-03", author: { "@type": "Organization", name: "ToolTrim" }, publisher: { "@type": "Organization", name: "ToolTrim" } },
+      {
+        "@type": "DefinedTermSet", name, url, inLanguage: lang,
+        hasDefinedTerm: terms.map((term) => ({ "@type": "DefinedTerm", name: pick(lang, term.name), description: pick(lang, term.what), url: `${url}#${term.id}` })),
+      },
+      { "@type": "FAQPage", inLanguage: lang, mainEntity: AI_TOOLS_FAQ.map((item) => ({ "@type": "Question", name: pick(lang, item.q), acceptedAnswer: { "@type": "Answer", text: pick(lang, item.a) } })) },
+      breadcrumbLd(lang, trail, url),
+    ],
+  };
+  return { title, description, url, jsonLd, trail };
 }
 
 /** The guides' pages (R4, 26/11/2026): a need (« Documents et livrables ») and a vendor's guide, trail hub > skills > page. */

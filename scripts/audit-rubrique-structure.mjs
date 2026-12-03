@@ -130,7 +130,7 @@ export const inspectStructure = () => {
       return { n: hs.length, issues };
     };
 
-export const RUBRIQUE_PATHS = ["/agents", "/skills", "/skills/all", "/mcp/all", "/skills/start", "/skills/docx", "/skills/pdf", "/skills/canva-create-flyer", "/skills/pptx", "/skills/xlsx", "/skills/notion-skills", "/skills/webflow-safe-publish", "/skills/figma-use", "/mcp", "/mcp/notion-mcp", "/mcp/stripe-mcp", "/mcp/google-analytics-mcp"];
+export const RUBRIQUE_PATHS = ["/agents", "/skills", "/skills/all", "/mcp/all", "/agents/start", "/skills/docx", "/skills/pdf", "/skills/canva-create-flyer", "/skills/pptx", "/skills/xlsx", "/skills/notion-skills", "/skills/webflow-safe-publish", "/skills/figma-use", "/mcp", "/mcp/notion-mcp", "/mcp/stripe-mcp", "/mcp/google-analytics-mcp"];
 export const RUBRIQUE_WIDTHS = [390, 900, 1280, 1600, 2000];
 
 // CLI: node scripts/audit-rubrique-structure.mjs [baseUrl]  (default: the running dev server)

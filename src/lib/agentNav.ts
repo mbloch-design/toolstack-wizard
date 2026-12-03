@@ -9,7 +9,7 @@ export const AGENT_NAV: AgentNavEntry[] = [
   { id: "overview", fr: "Vue d'ensemble", en: "Overview", path: "/agents" },
   { id: "mcp", fr: "Serveurs MCP", en: "MCP servers", path: "/mcp" },
   { id: "skills", fr: "Skills", en: "Skills", path: "/skills" },
-  { id: "start", fr: "Premiers pas", en: "First steps", path: "/skills/start" },
+  { id: "start", fr: "Premiers pas", en: "First steps", path: "/agents/start" },
 ];
 
 /** Is the page (path without the language) inside the section? */
@@ -18,7 +18,7 @@ export const inAgentSection = (relPath: string) => /^\/(agents|mcp|skills)(\/|$)
 /** The entry that a page belongs to: a sheet belongs to its list, « First steps » to itself. */
 export function currentAgentEntry(relPath: string): AgentNavEntry["id"] | undefined {
   if (!inAgentSection(relPath)) return undefined;
-  if (relPath === "/skills/start" || relPath.startsWith("/skills/start/")) return "start";
+  if (relPath === "/agents/start" || relPath.startsWith("/agents/start/")) return "start";
   if (relPath.startsWith("/mcp")) return "mcp";
   if (relPath.startsWith("/skills")) return "skills";
   return "overview";

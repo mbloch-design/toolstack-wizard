@@ -6,9 +6,9 @@ import { useLang } from "@/hooks/useLang";
 import Breadcrumb from "@/components/Breadcrumb";
 import Page from "@/ds/Page/Page";
 import NotFound from "@/pages/NotFound";
-import { AgentCards, McpListView, type McpListRow, SkillKitView, SkillNeedView, SkillVendorView, SkillsEntryView, SkillsHubView, SkillsListView, type HubCategory, type ListCategory, type ListSkill, type GuideKit, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
+import { AgentCards, McpListView, type McpListRow, SkillKitView, SkillNeedView, SkillVendorView, AiToolsGuideView, SkillsHubView, SkillsListView, type HubCategory, type ListCategory, type ListSkill, type GuideKit, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
 import { applyAgentsSeo, cleanupSeo } from "@/lib/seo";
-import { AGENTS_JSONLD_ID, AGENT_SHEET_JSONLD_ID, agentsIndexSeo, agentsTrail, skillGuideSeo, skillStartSeo, type AgentsSeo } from "@/lib/agentsSeo";
+import { AGENTS_JSONLD_ID, AGENT_SHEET_JSONLD_ID, agentsIndexSeo, agentsTrail, skillGuideSeo, aiToolsGuideSeo, type AgentsSeo } from "@/lib/agentsSeo";
 import { cardLine, say, shownSkills, type Lang, type McpCard, type SkillCard, type SkillSheet } from "@/lib/agents";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
@@ -92,19 +92,16 @@ export const SkillsListPage = () => {
   );
 };
 
-/** « Les skills, en clair » (/skills/start): what a skill is, how to add one, where to start. */
-export const SkillsEntryPage = () => {
-  const { lang, link, trail } = useGuide();
-  const seo = skillStartSeo(lang);
+/** « Les outils IA, en clair » (/agents/start): the beginner's guide to the words around AI assistants. */
+export const AiToolsGuidePage = () => {
+  const { lang, prefix, t, link, trail } = useGuide();
+  const seo = aiToolsGuideSeo(lang);
   useGuideSeo(seo, AGENTS_JSONLD_ID, lang);
-  // The first skills to start with (the hub's order), as the lists' cards: the kits by trade are stacks and leave this page.
-  const recommended = ["docx", "pptx", "xlsx"].map((slug) => INDEX.find((skill) => skill.slug === slug)).filter((skill): skill is ListSkill => !!skill);
-  const first = SKILLS.find((skill) => skill.slug === "docx")!;
+  const reportHref = `${prefix}/contact?subject=${encodeURIComponent(t(`Correction de page : Les outils IA, en clair (${seo.url})`, `Page correction: AI tools, plainly (${seo.url})`) as string)}`;
   return (
     <Page>
       <Breadcrumb includeSchema={false} items={trail(seo.trail)} />
-      <SkillsEntryView lang={lang} firstSkill={first} link={link} allHref="/skills/all" analysisHref="/skills/docx#details"
-        recommended={<AgentCards lang={lang} variant="refined" link={link} cards={recommended.map((skill) => refinedSkillCard(skill as unknown as SkillCard, lang))} />} />
+      <AiToolsGuideView lang={lang} link={link} reportHref={reportHref} />
     </Page>
   );
 };
