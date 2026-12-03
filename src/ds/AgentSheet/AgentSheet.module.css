@@ -1708,8 +1708,12 @@
   box-sizing: border-box;
   min-width: 0;
   width: 100%;
-  max-width: 520px;
-  padding: var(--tt-space-1) var(--tt-space-2) var(--tt-space-1) 0;
+  max-width: 600px;
+  /* A field of the search's glass, the copy button inside it: the command sits somewhere instead of floating. */
+  padding: var(--tt-space-1) var(--tt-space-1) var(--tt-space-1) var(--tt-space-4);
+  border-radius: var(--tt-r-pill);
+  background: var(--tt-bg);
+  box-shadow: var(--tt-glass-chip-lift);
 }
 
 .hubActions {
@@ -2213,7 +2217,13 @@
   white-space: nowrap;
 }
 
+.hubInstallRow .devCode::-webkit-scrollbar { display: none; }
+
 .hubInstallRow .devCode {
+  font: var(--tt-code-font);
+  /* Still scrolls (and copies whole), without a bar: its end fades out to say it goes on. */
+  scrollbar-width: none;
+  mask-image: linear-gradient(to right, #000 calc(100% - var(--tt-space-6)), transparent);
   flex: 1 1 0;
   width: auto;
   min-width: 0;
