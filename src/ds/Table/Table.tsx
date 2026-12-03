@@ -104,7 +104,12 @@ export interface CompareRow {
  * as the row head, then as many columns as facts; yes-or-no facts are marks, centred. In a narrow column each row
  * becomes a block: the name on its own line, then each fact under its column's name.
  */
-export function CompareTable({ columns, rows, headLabel, labelledBy, caption }: { columns: CompareColumn[]; rows: CompareRow[]; headLabel: string; labelledBy?: string; caption?: string }) {
+export function CompareTable({ columns, rows, headLabel, labelledBy, caption, fold }: { columns: CompareColumn[]; rows: CompareRow[]; headLabel: string; labelledBy?: string; caption?: string;
+  /** Show the first `shown` rows, the others folded behind a button (still in the page, for search engines). */
+  fold?: { shown: number; showLabel: (count: number) => string; hideLabel: string } }) {
+  const [open, setOpen] = useState(false);
+  const id = useId();
+  const folds = fold !== undefined && rows.length > fold.shown;
   return (
     <div className={styles.frame}>
       <table className={styles.compare} aria-labelledby={labelledBy} data-table="compare" style={{ "--marks": Math.max(1, columns.filter((column) => column.marks).length) } as CSSProperties}>
@@ -115,14 +120,23 @@ export function CompareTable({ columns, rows, headLabel, labelledBy, caption }: 
             {columns.map((column) => <th key={column.key} scope="col" className={styles.head} data-marks={column.marks || undefined}>{column.label}</th>)}
           </tr>
         </thead>
-        <tbody>
-          {rows.map((row) => (
-            <tr key={row.key} className={styles.compareRow} data-clickable={row.onActivate ? "" : undefined} onClick={row.onActivate ? (event) => { if (!(event.target as HTMLElement).closest("a, button")) row.onActivate!(); } : undefined}>
+        <tbody id={id}>
+          {rows.map((row, index) => (
+            <tr key={row.key} hidden={folds && !open && index >= fold!.shown} className={styles.compareRow} data-clickable={row.onActivate ? "" : undefined} onClick={row.onActivate ? (event) => { if (!(event.target as HTMLElement).closest("a, button")) row.onActivate!(); } : undefined}>
               <th scope="row" className={styles.compareHead}><span className={styles.compareTool}>{row.logo}<span className={styles.compareName}>{row.head}</span></span></th>
               {columns.map((column) => <td key={column.key} className={styles.compareCell} data-label={column.label} data-marks={column.marks || undefined}>{row.cells[column.key]}</td>)}
             </tr>
           ))}
         </tbody>
+        {folds && <tfoot>
+          <tr className={styles.footRow}>
+            <td colSpan={columns.length + 1} className={styles.foot}>
+              <button type="button" className={styles.fold} aria-expanded={open} aria-controls={id} onClick={() => setOpen((value) => !value)}>
+                {open ? fold!.hideLabel : fold!.showLabel(rows.length)}<ChevronDown className={styles.chevron} data-open={open || undefined} aria-hidden="true" />
+              </button>
+            </td>
+          </tr>
+        </tfoot>}
       </table>
     </div>
   );

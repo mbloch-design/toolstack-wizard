@@ -149,7 +149,10 @@ const AgentsIndexPage = ({ view }: { view: AgentsView }) => {
     const KIND_COLUMNS = [["read", "Lit", "Reads", false], ["write", "Modifie", "Edits", true], ["delete", "Supprime", "Deletes", true], ["send", "Envoie ou publie", "Sends or posts", true], ["pay", "Paie", "Pays", true]] as const;
     const direct = (card: McpCard) => (["claude", "chatgpt", "gemini", "copilot"] as const).filter((a) => (card.setup ?? []).some((w) => w.assistant === a));
     const sorted = [...SERVERS].sort((a, b) => toolName(a.host_tool).localeCompare(toolName(b.host_tool)) || a.slug.localeCompare(b.slug));
-    const listed = sorted;
+    // The table opens on the 8 best-known servers (most stacks), the others folded after them in alphabetical order.
+    const FIRST = 8;
+    const first = [...SERVERS].sort((a, b) => b.in_stacks - a.in_stacks).slice(0, FIRST);
+    const listed = [...first, ...sorted.filter((card) => !first.includes(card))];
     const sameTool = (card: McpCard) => SERVERS.some((other) => other.host_tool === card.host_tool && other.slug !== card.slug);
     const RECOMMENDED = ["notion-mcp", "stripe-mcp", "slack-mcp", "canva-mcp", "hubspot-mcp", "calendly-mcp"];
     const recommendedCards = RECOMMENDED.map((slug) => SERVERS.find((card) => card.slug === slug)).filter((card): card is McpCard => !!card)
@@ -171,6 +174,7 @@ const AgentsIndexPage = ({ view }: { view: AgentsView }) => {
             legend: t("✓ lit tes données · ⚠ peut les modifier, les supprimer, envoyer ou payer à ta place · – non. Clique une ligne pour ouvrir la fiche.", "✓ reads your data · ⚠ can change or delete them, send or pay for you · – no. Click a row to open the sheet.") as string,
             table: (
               <CompareTable labelledBy="mcp-compare-title" headLabel={t("Outil", "Tool") as string}
+                fold={{ shown: FIRST, showLabel: (count) => t(`Voir les ${count} serveurs`, `See the ${count} servers`) as string, hideLabel: t("Voir moins", "See less") as string }}
                 columns={[...KIND_COLUMNS.map(([key, fr, en]) => ({ key, label: t(fr, en) as string, marks: true })),
                   { key: "plan", label: t("Forfait", "Plan") as string }, { key: "assistants", label: t("Se branche à", "Plugs into") as string }]}
                 rows={listed.map((card) => {
