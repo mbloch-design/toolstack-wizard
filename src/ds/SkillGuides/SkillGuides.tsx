@@ -291,7 +291,8 @@ export function SkillsHubView({ lang, categories, link, onSearch, command, share
     <div className={styles.sheet} data-agent-sheet="skills-hub">
       <Chapters>
         <Chapter chapter="head" as="header" width="wide">
-          <div className={styles.hubHero}>
+          <div className={styles.hubHero} data-slab="">
+            <span className={styles.hubHeroLight} data-tone="skills" aria-hidden="true" />
             <h1 className={styles.hubTitleBig}>{t("Les skills", "Skills")}</h1>
             <p className={styles.hubSub}>{t("Des skills pour que ton IA fasse mieux tes devis, tes comptes rendus et tes présentations.", "Skills so your AI does your quotes, your reports and your decks better.")}</p>
             <form className={styles.hubSearch} role="search" onSubmit={(event) => { event.preventDefault(); onSearch(query.trim()); }}>
@@ -408,7 +409,8 @@ export function McpHubView({ lang, link, shelves, query, onQuery, onSearch, reco
     <div className={styles.sheet} data-agent-sheet="mcp-hub">
       <Chapters>
         <Chapter chapter="head" as="header" width="wide">
-          <div className={styles.hubHero}>
+          <div className={styles.hubHero} data-slab="">
+            <span className={styles.hubHeroLight} aria-hidden="true" />
             <h1 className={styles.hubTitleBig}>{t("Serveurs MCP", "MCP servers")}</h1>
             <p className={styles.hubSub}>{t("Branche ton IA à tes outils : Notion, Stripe, Canva…", "Plug your AI into your tools: Notion, Stripe, Canva…")}</p>
             <form className={styles.hubSearch} role="search" onSubmit={(event) => { event.preventDefault(); onSearch(query.trim()); }}>
