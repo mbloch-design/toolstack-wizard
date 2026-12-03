@@ -14,7 +14,7 @@
     "en": "A first draft, no blank page. Not the finish."
   },
   "meta_description": {
-    "fr": "Canva dans ton assistant IA : un post et sa story d'une seule mise en page, une présentation tirée de tes notes. Et ce qui reste réservé à Canva Pro.",
+    "fr": "Canva dans ton assistant IA. Un post et sa story d'une seule mise en page, une présentation tirée de tes notes. Et ce qui reste réservé à Canva Pro.",
     "en": "Canva in your AI assistant: a post and its story from one layout, a client deck from your notes. A freelancer's view, and what still needs Canva Pro."
   },
   "examples": [
@@ -529,7 +529,7 @@
           "en": "A copy before touching what you delivered"
         },
         "fr": "Avant de faire modifier un design déjà envoyé au client, demande une copie : l'original reste intact.",
-        "en": "Before having the assistant edit a design you've already sent to the client, ask for a copy: the original stays intact.",
+        "en": "Before having the assistant edit a design you've already sent to the client, ask for a copy. The original stays intact.",
         "source": "https://www.canva.com/help/mcp-canva-usage/",
         "community": false,
         "icon": "copy"
@@ -556,7 +556,7 @@
           "fr": "Tes crédits IA Canva baissent ?",
           "en": "Your Canva AI credits drop?"
         },
-        "fr": "Créer un design ou générer une image consomme tes crédits IA Canva ; détourer, redimensionner ou faire de la vidéo demande Canva Pro.",
+        "fr": "Créer un design ou générer une image consomme tes crédits IA Canva. Détourer, redimensionner ou faire de la vidéo demande Canva Pro.",
         "en": "Creating a design or generating an image uses your Canva AI credits; background removal, resizing or video need Canva Pro.",
         "workaround": {
           "fr": "Garde la génération pour les premiers jets, puis fais retoucher, copier ou exporter tes designs existants.",

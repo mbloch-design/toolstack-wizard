@@ -6,16 +6,16 @@
   "host_tool": "figma",
   "category": "design-tools",
   "summary": {
-    "fr": "Le serveur de bureau de Figma tourne dans l'application Figma, sur ton ordinateur. Il lit tes designs mais n'écrit pas dans tes fichiers, et demande un siège Dev ou Full sur un forfait payant.",
-    "en": "Figma's desktop server runs inside the Figma app on your computer. It reads your designs but does not write to your files, and needs a Dev or Full seat on a paid plan."
+    "fr": "Le serveur de bureau de Figma tourne dans l'application Figma, sur ton ordinateur. Il lit tes designs mais n'écrit pas dans tes fichiers. Il demande un siège Dev ou Full sur un forfait payant.",
+    "en": "Figma's desktop server runs inside the Figma app on your computer. It reads your designs but does not write to your files. It needs a Dev or Full seat on a paid plan."
   },
   "card": {
     "fr": "Pour celles et ceux qui codent la maquette.",
     "en": "For people who turn mockups into code."
   },
   "meta_description": {
-    "fr": "Le MCP de bureau de Figma, pour coder dans Claude Code, Cursor ou VS Code : la frame sélectionnée devient du code fidèle, sans toucher à la maquette.",
-    "en": "Figma's desktop MCP, for coding in Claude Code, Cursor or VS Code: the selected frame becomes code true to the mockup, and the design stays untouched."
+    "fr": "Le MCP de bureau de Figma, pour coder dans Claude Code, Cursor ou VS Code. La frame sélectionnée devient du code fidèle, sans toucher à la maquette.",
+    "en": "Figma's desktop MCP, for coding in Claude Code, Cursor or VS Code. The selected frame becomes code true to the mockup, and the design stays untouched."
   },
   "examples": [
     {
@@ -48,7 +48,7 @@
   ],
   "plan_words": {
     "common": {
-      "fr": "Demande un siège Dev ou Full sur un forfait Professional, Education, Organization ou Enterprise ; Starter n'est pas dans la liste.",
+      "fr": "Demande un siège Dev ou Full sur un forfait Professional, Education, Organization ou Enterprise. Starter n'est pas dans la liste.",
       "en": "Needs a Dev or Full seat on a Professional, Education, Organization or Enterprise plan; Starter is not on the list."
     }
   },
@@ -216,8 +216,8 @@
       "source": "https://developers.figma.com/docs/figma-mcp-server/local-server-installation/"
     },
     "intro": {
-      "fr": "Le serveur de bureau, c'est le petit frère casanier du serveur en ligne : il vit dans l'application Figma, sur ton ordinateur, et s'éteint quand tu la fermes. Il ne dessine rien et ne touche pas à tes maquettes : il lit. Son vrai atout : tu sélectionnes une frame dans Figma, tu poses la question dans ton éditeur de code, et il sait de quoi tu parles, sans lien à copier. Si tu intègres toi-même tes maquettes, c'est confortable ; si tu veux surtout discuter avec Claude dans le navigateur, ce n'est pas lui qu'il te faut.",
-      "en": "The desktop server is the stay-at-home sibling of the online one: it lives in the Figma app on your computer and switches off when you close it. It draws nothing and leaves your mockups alone: it reads. Its real perk: you select a frame in Figma, ask your question in your code editor, and it knows what you mean, no link to copy. If you build your own mockups into code, that's handy; if you mostly want to chat with Claude in the browser, it isn't the one for you."
+      "fr": "Le serveur de bureau, c'est le petit frère casanier du serveur en ligne. Il vit dans l'application Figma, sur ton ordinateur, et s'éteint quand tu la fermes. Il ne dessine rien et ne touche pas à tes maquettes : il lit. Son vrai atout : tu sélectionnes une frame dans Figma. Tu poses la question dans ton éditeur de code, et il sait de quoi tu parles, sans lien à copier. Si tu intègres toi-même tes maquettes, c'est confortable. Si tu veux surtout discuter avec Claude dans le navigateur, ce n'est pas lui qu'il te faut.",
+      "en": "The desktop server is the stay-at-home sibling of the online one. It lives in the Figma app on your computer and switches off when you close it. It draws nothing and leaves your mockups alone: it reads. Its real perk: you select a frame in Figma. You ask your question in your code editor, and it knows what you mean, no link to copy. If you build your own mockups into code, that's handy. If you mostly want to chat with Claude in the browser, it isn't the one for you."
     },
     "situations": [
       {
@@ -278,7 +278,7 @@
           "fr": "Sélectionne, puis demande",
           "en": "Select, then ask"
         },
-        "fr": "Sélectionne la frame dans Figma et dis simplement « la sélection » : seul le serveur de bureau sait faire ça.",
+        "fr": "Sélectionne la frame dans Figma et dis simplement « la sélection ». Seul le serveur de bureau sait faire ça.",
         "en": "Select the frame in Figma and just say “the selection”: only the desktop server can do that.",
         "source": "https://developers.figma.com/docs/figma-mcp-server/tools-and-prompts/",
         "community": false,
@@ -346,7 +346,7 @@
         "fr": "Un utilisateur signale un serveur affiché comme activé dans Figma, alors que rien ne répondait côté assistant, même après redémarrage.",
         "en": "One user reports the server showed as on in Figma while nothing answered on the assistant's side, even after restarting.",
         "workaround": {
-          "fr": "Figma suggère de vérifier qu'un outil de sécurité de l'entreprise ne bloque pas le serveur, ou de passer au serveur en ligne en attendant.",
+          "fr": "Figma suggère de vérifier qu'un outil de sécurité de l'entreprise ne bloque pas le serveur. En attendant, tu peux passer au serveur en ligne.",
           "en": "Figma suggests checking that company security software isn't blocking the server, or switching to the online server in the meantime."
         },
         "source": "https://forum.figma.com/report-a-problem-6/dev-mode-mcp-server-shows-connected-but-isn-t-actually-working-57726",

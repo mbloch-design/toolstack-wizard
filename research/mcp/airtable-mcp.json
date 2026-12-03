@@ -474,13 +474,13 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si tes clients, projets ou contenus vivent dans Airtable, branche ton assistant dessus : il cherche, ajoute et met à jour tes enregistrements en langage courant. Ne lui ouvre que les bases utiles, car il peut aussi supprimer des tables entières.",
-      "en": "If your clients, projects or content live in Airtable, plug your assistant into it: it searches, adds and updates your records in plain language. Only give it access to the bases it needs, because it can also delete whole tables.",
+      "fr": "Si tes clients, projets ou contenus vivent dans Airtable, branche ton assistant dessus. Il cherche, ajoute et met à jour tes enregistrements en langage courant. Ne lui ouvre que les bases utiles, car il peut aussi supprimer des tables entières.",
+      "en": "If your clients, projects or content live in Airtable, plug your assistant into it. It searches, adds and updates your records in plain language. Only give it access to the bases it needs, because it can also delete whole tables.",
       "source": "https://airtable.com/developers/agents/mcp/getting-started"
     },
     "intro": {
-      "fr": "Airtable, c'est le tableur qui a pris des cours du soir : des bases bien pensées, qu'on finit souvent par remplir à moitié faute de temps. Avec ton assistant branché, tu dis « ajoute ces trois prospects » ou « qui n'ai-je pas relancé ? », et il s'en charge. Il respecte tes droits Airtable, ni plus ni moins. Ce qui veut dire qu'il peut effacer tout ce que tu peux effacer.",
-      "en": "Airtable is the spreadsheet that went to night school: well-designed bases that often end up half-filled for lack of time. With your assistant plugged in, you say “add these three leads” or “who haven't I followed up with?”, and it handles it. It respects your Airtable permissions, no more, no less. Which means it can erase anything you can erase."
+      "fr": "Airtable, c'est le tableur qui a pris des cours du soir. Ses bases sont bien pensées, mais on finit souvent par les remplir à moitié faute de temps. Avec ton assistant branché, tu dis « ajoute ces trois prospects » ou « qui n'ai-je pas relancé ? ». Il s'en charge. Il respecte tes droits Airtable, ni plus ni moins. Ce qui veut dire qu'il peut effacer tout ce que tu peux effacer.",
+      "en": "Airtable is the spreadsheet that went to night school: well-designed bases that often end up half-filled for lack of time. With your assistant plugged in, you say “add these three leads” or “who haven't I followed up with?”. It handles it. It respects your Airtable permissions, no more, no less. Which means it can erase anything you can erase."
     },
     "situations": [
       {
@@ -576,7 +576,7 @@
           "fr": "Une table supprimée, contenu compris",
           "en": "A table deleted, contents and all"
         },
-        "fr": "Supprimer une table emporte ses enregistrements, ses champs et ses vues, et Airtable ne documente pas de retour en arrière pour ça.",
+        "fr": "Supprimer une table emporte ses enregistrements, ses champs et ses vues. Airtable ne documente pas de retour en arrière pour ça.",
         "en": "Deleting a table takes its records, fields and views with it, and Airtable documents no way back for that.",
         "workaround": {
           "fr": "Garde la suppression sous ton approbation et duplique une base importante avant de confier un grand ménage à l'assistant.",
@@ -609,7 +609,7 @@
         "fr": "L'assistant ne crée qu'un petit nombre d'enregistrements par demande : une longue liste sera découpée, ou à moitié faite.",
         "en": "The assistant only creates a handful of records per request: a long list gets split up, or half done.",
         "workaround": {
-          "fr": "Envoie tes ajouts par petits lots et vérifie le total dans la table ; pour un gros import, passe par l'import CSV d'Airtable.",
+          "fr": "Envoie tes ajouts par petits lots et vérifie le total dans la table. Pour un gros import, passe par l'import CSV d'Airtable.",
           "en": "Send additions in small batches and check the count in the table; for a big import, use Airtable's CSV import."
         },
         "source": "https://support.airtable.com/docs/using-the-airtable-mcp-server",
@@ -676,7 +676,7 @@
   ],
   "tech_notes": [
     {
-      "fr": "Avec un accès Commentateur ou Lecture seule, l'assistant peut lire mais pas modifier : il faut au moins le rôle Éditeur.",
+      "fr": "Avec un accès Commentateur ou Lecture seule, l'assistant peut lire mais pas modifier. Il faut au moins le rôle Éditeur.",
       "en": "With Commenter or Read-only access, the assistant can read but not edit: you need at least the Editor role."
     },
     {

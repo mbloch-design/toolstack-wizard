@@ -46,7 +46,7 @@
     }
   ],
   "requires": {
-    "fr": "Dans Claude : le réglage « Créer et modifier des fichiers (Create and edit files) » activé (Paramètres > Capacités ; Settings > Capabilities). Free, Pro et Max : tu l'actives toi-même ; Team et Enterprise : ton administrateur.",
+    "fr": "Dans Claude, le réglage « Créer et modifier des fichiers (Create and edit files) » doit être activé. Tu le trouves dans Paramètres > Capacités (Settings > Capabilities). Free, Pro et Max : tu l'actives toi-même ; Team et Enterprise : ton administrateur.",
     "en": "In Claude: the “Create and edit files” setting turned on (Settings > Capabilities). Free, Pro and Max: you turn it on yourself; Team and Enterprise: your administrator."
   },
   "verified_on": "2026-11-26",
@@ -189,8 +189,8 @@
           "fr": "Précise le format voulu",
           "en": "Say the format you want"
         },
-        "fr": "Dis si c'est une proposition, un devis ou un rapport, et qui le lira : l'assistant choisit la mise en page en conséquence.",
-        "en": "Say whether it is a proposal, a quote or a report, and who will read it: the assistant picks the layout accordingly.",
+        "fr": "Dis si c'est une proposition, un devis ou un rapport, et qui le lira. L'assistant choisit la mise en page en conséquence.",
+        "en": "Say whether it is a proposal, a quote or a report, and who will read it. The assistant picks the layout accordingly.",
         "source": "https://github.com/anthropics/skills/tree/main/skills/docx",
         "icon": "brief"
       },
@@ -200,7 +200,7 @@
           "en": "Reread before sending"
         },
         "fr": "Le skill vérifie le rendu en images, mais c'est toi qui connais ton client : ouvre le fichier et relis-le.",
-        "en": "The skill checks the rendering as images, but you are the one who knows your client: open the file and reread it.",
+        "en": "The skill checks the rendering as images. But you are the one who knows your client, so open the file and reread it.",
         "source": "https://github.com/anthropics/skills/tree/main/skills/docx",
         "icon": "confirm"
       }
@@ -405,7 +405,7 @@
   },
   "summary_points": [
     {
-      "fr": "Il fabrique un vrai fichier Word à partir de ta demande : titres, tableaux, images, notes de bas de page, sommaire.",
+      "fr": "Il fabrique un vrai fichier Word à partir de ta demande. Il gère titres, tableaux, images, notes de bas de page et sommaire.",
       "en": "It builds a real Word file from your request: headings, tables, images, footnotes, a table of contents."
     },
     {

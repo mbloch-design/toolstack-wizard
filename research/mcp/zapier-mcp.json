@@ -6,8 +6,8 @@
   "host_tool": "zapier",
   "category": "automation",
   "summary": {
-    "fr": "Zapier MCP met à la portée de ton assistant les actions de milliers d'applications connectées à ton compte Zapier : chercher, créer, envoyer. Tu choisis les actions exposées, et chaque action réussie consomme deux tâches du forfait.",
-    "en": "Zapier MCP puts the actions of thousands of apps connected to your Zapier account within your assistant's reach: search, create, send. You choose the actions exposed, and each successful action uses two tasks from your plan."
+    "fr": "Zapier MCP met à la portée de ton assistant les actions de milliers d'applications connectées à ton compte Zapier. Il peut chercher, créer, envoyer. Tu choisis les actions exposées, et chaque action réussie consomme deux tâches du forfait.",
+    "en": "Zapier MCP puts the actions of thousands of apps connected to your Zapier account within your assistant's reach. It can search, create, send. You choose the actions exposed, and each successful action uses two tasks from your plan."
   },
   "card": {
     "fr": "Tes outils sans serveur MCP, branchés via Zapier.",
@@ -15,7 +15,7 @@
   },
   "meta_description": {
     "fr": "Zapier dans Claude ou ChatGPT, le passe-partout des outils sans serveur : une relance client, un tableur à jour. Chaque action puise dans tes tâches.",
-    "en": "Zapier in Claude or ChatGPT, a master key for tools with no server: a client follow-up sent, a sheet kept up to date. Each action uses your Zapier tasks."
+    "en": "Zapier in Claude or ChatGPT, a master key for tools with no server. A client follow-up sent, a sheet kept up to date. Each action uses your Zapier tasks."
   },
   "examples": [
     {
@@ -241,8 +241,8 @@
     }
   ],
   "tools_note": {
-    "fr": "Ce sont les outils du serveur ; les actions des applications (envoyer un e-mail, créer une tâche…) passent par les deux outils d'exécution, selon ce que tu actives. Les outils de workflow, en accès anticipé, ne sont pas listés.",
-    "en": "These are the server's own tools; app actions (send an email, create a task…) go through the two run tools, depending on what you enable. Workflow tools, in early access, are not listed."
+    "fr": "Ce sont les outils du serveur. Les actions des applications passent par les deux outils d'exécution, selon ce que tu actives. Par exemple : envoyer un e-mail, créer une tâche. Les outils de workflow, en accès anticipé, ne sont pas listés.",
+    "en": "These are the server's own tools. App actions (send an email, create a task…) go through the two run tools, depending on what you enable. Workflow tools, in early access, are not listed."
   },
   "install": [
     {
@@ -324,13 +324,13 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si tes outils n'ont pas leur propre serveur, Zapier sert de passe-partout : e-mail, tableur, gestion de projet, depuis la conversation. Chaque action réussie puise dans tes tâches Zapier, alors fige ce qui doit l'être et surveille le compteur.",
-      "en": "If your tools have no server of their own, Zapier works as a master key: email, spreadsheet, project management, from the chat. Each successful action draws on your Zapier tasks, so lock what needs locking and watch the counter.",
+      "fr": "Si tes outils n'ont pas leur propre serveur, Zapier sert de passe-partout. E-mail, tableur, gestion de projet : tout passe depuis la conversation. Chaque action réussie puise dans tes tâches Zapier, alors fige ce qui doit l'être et surveille le compteur.",
+      "en": "If your tools have no server of their own, Zapier works as a master key. Email, spreadsheet, project management: all from the chat. Each successful action draws on your Zapier tasks, so lock what needs locking and watch the counter.",
       "source": "https://docs.zapier.com/mcp/overview/usage"
     },
     "intro": {
-      "fr": "Zapier, c'est le couteau suisse du freelance : il y a une lame pour presque tout, et on finit toujours par se demander ce que fait celle-là. Branché à ton assistant, il lui donne accès aux actions de tes applis connectées : envoyer, créer, chercher. Pratique, mais chaque action compte, au sens propre. Quelques réglages évitent les mauvaises surprises, côté envois comme côté facture.",
-      "en": "Zapier is the freelancer's Swiss army knife: there's a blade for almost everything, and you always end up wondering what that one does. Plugged into your assistant, it opens up the actions of your connected apps: send, create, search. Handy, but every action counts, literally. A few settings spare you nasty surprises, both in what gets sent and on the bill."
+      "fr": "Zapier, c'est le couteau suisse du freelance. Il y a une lame pour presque tout, et on finit toujours par se demander ce que fait celle-là. Branché à ton assistant, il lui donne accès aux actions de tes applis connectées : envoyer, créer, chercher. Pratique, mais chaque action compte, au sens propre. Quelques réglages évitent les mauvaises surprises, côté envois comme côté facture.",
+      "en": "Zapier is the freelancer's Swiss army knife. There's a blade for almost everything, and you always end up wondering what that one does. Plugged into your assistant, it opens up the actions of your connected apps: send, create, search. Handy, but every action counts, literally. A few settings spare you nasty surprises, both in what gets sent and on the bill."
     },
     "situations": [
       {
@@ -426,7 +426,7 @@
           "fr": "Ta limite de tâches est dépassée ?",
           "en": "Over your task limit?"
         },
-        "fr": "Un utilisateur a dépassé sa limite sans comprendre pourquoi : les appels de l'assistant ne figuraient pas dans le graphique habituel de ses Zaps.",
+        "fr": "Un utilisateur a dépassé sa limite sans comprendre pourquoi. Les appels de l'assistant ne figuraient pas dans le graphique habituel de ses Zaps.",
         "en": "One user went over their limit without understanding why: the assistant's calls weren't in the usual Zap usage chart.",
         "workaround": {
           "fr": "Suis le compteur des tâches MCP dans les réglages de facturation et d'usage.",
@@ -441,7 +441,7 @@
           "fr": "Les actions échouent sur une erreur ?",
           "en": "Actions fail with an error?"
         },
-        "fr": "Une fois la limite de tâches atteinte, les actions échouent sur une erreur jusqu'au prochain cycle, sauf si la facturation à l'usage est activée.",
+        "fr": "Une fois la limite de tâches atteinte, les actions échouent sur une erreur jusqu'au prochain cycle. La facturation à l'usage évite cet arrêt, si elle est activée.",
         "en": "Once the task limit is reached, actions fail with an error until the next cycle, unless pay-per-task is on.",
         "workaround": {
           "fr": "Attends le renouvellement, change de forfait, ou fais l'action à la main en attendant.",

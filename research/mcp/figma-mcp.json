@@ -6,7 +6,7 @@
   "host_tool": "figma",
   "category": "design-tools",
   "summary": {
-    "fr": "Le serveur en ligne de Figma donne à ton assistant le contexte de tes designs : composants, variables, mise en page. En bêta, c'est-à-dire encore en test, il peut aussi créer et modifier dans tes fichiers. C'est le serveur à préférer : rien à installer.",
+    "fr": "Le serveur en ligne de Figma donne à ton assistant le contexte de tes designs. Il lui montre les composants, les variables et la mise en page. En bêta, c'est-à-dire encore en test, il peut aussi créer et modifier dans tes fichiers. C'est le serveur à préférer : rien à installer.",
     "en": "Figma's online server gives your assistant the context of your designs: components, variables, layout. In beta, meaning still in testing, it can also create and edit in your files. It is the server to prefer: nothing to install."
   },
   "card": {
@@ -14,8 +14,8 @@
     "en": "A documented mockup, nothing to install."
   },
   "meta_description": {
-    "fr": "Le serveur Figma en ligne, à choisir par défaut : rien à installer, la doc d'une maquette sans l'écrire, un écran fait de tes composants, à relire.",
-    "en": "Figma's online server, the one to pick by default: nothing to install, a mockup's spec without writing it, a screen built from your components to review."
+    "fr": "Le serveur Figma en ligne, à choisir par défaut. Rien à installer, la doc d'une maquette sans l'écrire, un écran fait de tes composants, à relire.",
+    "en": "Figma's online server, the one to pick by default. Nothing to install, a mockup's spec without writing it, a screen built from your components to review."
   },
   "examples": [
     {
@@ -52,8 +52,8 @@
       "en": "Works on every Figma plan."
     },
     "advanced": {
-      "fr": "Les lectures de fichiers sont plafonnées : 20 appels par mois avec un siège View ou Collab, jusqu'à 200 par jour avec un siège Full ou Dev en Professional. Écrire dans les fichiers est gratuit pendant la bêta, payant à l'usage ensuite.",
-      "en": "File reads are capped: 20 calls a month with a View or Collab seat, up to 200 a day with a Full or Dev seat on Professional. Writing to files is free during the beta, usage-based later."
+      "fr": "Les lectures de fichiers sont plafonnées. Un siège View ou Collab donne 20 appels par mois. Un siège Full ou Dev en Professional va jusqu'à 200 par jour. Écrire dans les fichiers est gratuit pendant la bêta, payant à l'usage ensuite.",
+      "en": "File reads are capped. A View or Collab seat gets 20 calls a month. A Full or Dev seat on Professional gets up to 200 a day. Writing to files is free during the beta, usage-based later."
     }
   },
   "first_requests": {
@@ -90,8 +90,8 @@
   "access": "read_write",
   "plan": "all",
   "plan_note": {
-    "fr": "Tous les forfaits, mais 20 appels par mois sur le forfait Starter et les sièges View ou Collab ; 200 par jour avec un siège Full ou Dev payant. Écrire hors de tes brouillons demande un siège Full.",
-    "en": "All plans, but 20 tool calls per month on the Starter plan and on View or Collab seats; 200 per day with a paid Full or Dev seat. Writing outside your drafts requires a Full seat."
+    "fr": "Tous les forfaits, mais avec des plafonds. Le forfait Starter et les sièges View ou Collab ont 20 appels par mois. Un siège Full ou Dev payant a 200 appels par jour. Écrire hors de tes brouillons demande un siège Full.",
+    "en": "All plans, but with caps. The Starter plan and View or Collab seats get 20 tool calls per month. A paid Full or Dev seat gets 200 per day. Writing outside your drafts requires a Full seat."
   },
   "capabilities": [
     {
@@ -433,8 +433,8 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "C'est la version à choisir par défaut : rien à installer, et elle marche depuis Claude comme depuis un éditeur de code. C'est la seule qui peut dessiner dans tes fichiers. Mais l'écriture est en bêta : relis ce qu'elle produit avant de l'envoyer au client.",
-      "en": "This is the version to pick by default: nothing to install, and it works from Claude and from a code editor. It is the only one that can draw in your files. But writing is in beta: review what it makes before it goes to the client.",
+      "fr": "C'est la version à choisir par défaut : rien à installer, elle marche depuis Claude comme depuis un éditeur. C'est la seule qui peut dessiner dans tes fichiers. Mais l'écriture est en bêta : relis ce qu'elle produit avant de l'envoyer au client.",
+      "en": "This is the default pick: nothing to install, and it works from Claude or a code editor. It is the only one that can draw in your files. But writing is in beta: review what it makes before it goes to the client.",
       "source": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server"
     },
     "intro": {
@@ -553,7 +553,7 @@
         "fr": "Avec un siège View ou Collab, ou sur le forfait gratuit, les lectures de fichiers sont très vite plafonnées.",
         "en": "With a View or Collab seat, or on the free plan, file reads hit their cap very quickly.",
         "workaround": {
-          "fr": "Cible une frame plutôt que tout le fichier ; si tu l'utilises chaque jour, un siège Full ou Dev change la donne.",
+          "fr": "Cible une frame plutôt que tout le fichier. Si tu l'utilises chaque jour, un siège Full ou Dev change la donne.",
           "en": "Target one frame rather than the whole file; if you use it daily, a Full or Dev seat changes everything."
         },
         "source": "https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/",
@@ -580,8 +580,8 @@
           "fr": "Il manque une image ou une police ?",
           "en": "An image or font is missing?"
         },
-        "fr": "Il n'ajoute pas d'image tout seul et n'utilise que les polices envoyées sur ton compte Figma, pas celles installées sur ton ordinateur.",
-        "en": "It doesn't add images on its own, and only uses fonts uploaded to your Figma account, not those installed on your computer.",
+        "fr": "Il n'ajoute pas d'image tout seul. Il n'utilise que les polices envoyées sur ton compte Figma, pas celles installées sur ton ordinateur.",
+        "en": "It doesn't add images on its own. It only uses fonts uploaded to your Figma account, not those installed on your computer.",
         "workaround": {
           "fr": "Envoie tes polices sur Figma et place les images toi-même, ou demande-lui de les téléverser d'abord.",
           "en": "Upload your fonts to Figma and place images yourself, or ask it to upload them first."

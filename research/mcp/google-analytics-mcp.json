@@ -6,7 +6,7 @@
   "host_tool": "google-analytics",
   "category": "analytics",
   "summary": {
-    "fr": "Le serveur officiel de Google Analytics permet à ton assistant de lire tes comptes, propriétés et rapports, y compris en temps réel. Il s'installe sur ton ordinateur avec Python et des identifiants Google Cloud : c'est le plus technique de la section.",
+    "fr": "Le serveur officiel de Google Analytics permet à ton assistant de lire tes comptes, propriétés et rapports. Cela inclut le temps réel. Il s'installe sur ton ordinateur avec Python et des identifiants Google Cloud : c'est le plus technique de la section.",
     "en": "Google Analytics' official server lets your assistant read your accounts, properties and reports, realtime included. It is installed on your computer with Python and Google Cloud credentials: the most technical one in this section."
   },
   "card": {
@@ -36,7 +36,7 @@
     "en": "You track your site in Google Analytics and want answers without building a report."
   },
   "not_for": {
-    "fr": "Tu veux un branchement en un clic : ce serveur s'installe sur ton ordinateur, avec Python et des identifiants Google Cloud.",
+    "fr": "Tu veux un branchement en un clic. Ce serveur s'installe sur ton ordinateur, avec Python et des identifiants Google Cloud.",
     "en": "You want a one-click setup: this server is installed on your computer, with Python and Google Cloud credentials."
   },
   "control": [
@@ -157,7 +157,7 @@
     }
   ],
   "tools_note": {
-    "fr": "La documentation Google présente le serveur comme en lecture seule ; le dépôt officiel décrit aussi trois outils d'écriture facultatifs, désactivés par défaut. Seule la liste de Google est reprise ici.",
+    "fr": "La documentation Google présente le serveur comme en lecture seule. Le dépôt officiel décrit aussi trois outils d'écriture facultatifs, désactivés par défaut. Seule la liste de Google est reprise ici.",
     "en": "Google's documentation says the server is read-only; the official repository also describes three optional write tools, off by default. Only Google's list is shown here."
   },
   "install": [
@@ -205,7 +205,7 @@
       "source": "https://developers.google.com/analytics/devguides/MCP"
     },
     "intro": {
-      "fr": "Google Analytics, c'est la mine d'or que tout le monde a et que personne n'a le temps de creuser. Ce serveur te donne une pioche qui parle : « d'où viennent mes visiteurs ? », « quelles pages amènent des demandes de devis ? ». Il ne fait que lire tes chiffres, rien à casser de ce côté-là. Le prix à payer est à l'entrée : l'installation se fait sur ton ordinateur, à la main. Un utilisateur résume bien : trop dur à installer, mais « magique » une fois en route.",
+      "fr": "Google Analytics, c'est la mine d'or que tout le monde a et que personne n'a le temps de creuser. Ce serveur te donne une pioche qui parle. Tu demandes « d'où viennent mes visiteurs ? » ou « quelles pages amènent des demandes de devis ? ». Il ne fait que lire tes chiffres, rien à casser de ce côté-là. Le prix à payer est à l'entrée : l'installation se fait sur ton ordinateur, à la main. Un utilisateur résume bien : trop dur à installer, mais « magique » une fois en route.",
       "en": "Google Analytics is the gold mine everyone has and nobody has time to dig. This server hands you a pickaxe that talks: “where do my visitors come from?”, “which pages bring in quote requests?”. It only reads your numbers, so nothing to break there. The price is paid at the door: setup happens on your computer, by hand. One user puts it well: too hard to install, but “magical” once it runs."
     },
     "situations": [
@@ -278,7 +278,7 @@
           "fr": "Des chemins complets",
           "en": "Full paths"
         },
-        "fr": "Dans le fichier de configuration, écris les chemins en entier : beaucoup d'assistants ne comprennent pas « ~ » ni les raccourcis du terminal.",
+        "fr": "Dans le fichier de configuration, écris les chemins en entier. Beaucoup d'assistants ne comprennent pas « ~ » ni les raccourcis du terminal.",
         "en": "In the config file, write paths out in full: many assistants don't understand “~” or terminal shortcuts.",
         "source": "https://developers.google.com/analytics/devguides/MCP",
         "community": false,
@@ -347,7 +347,7 @@
           "fr": "L'accès ne marche plus ?",
           "en": "Access stopped working?"
         },
-        "fr": "L'accès accordé à ton ordinateur ne dure pas toujours, et un oubli de droits de lecture provoque une erreur de « scopes ».",
+        "fr": "L'accès accordé à ton ordinateur ne dure pas toujours. Un oubli de droits de lecture provoque une erreur de « scopes ».",
         "en": "The access granted to your computer doesn't always last, and missing read rights cause a “scopes” error.",
         "workaround": {
           "fr": "Relance la connexion Google depuis le terminal en demandant la lecture Analytics.",
@@ -388,8 +388,8 @@
   ],
   "tech_notes": [
     {
-      "fr": "Erreur 403 : active les API Admin et Data dans ton projet Google Cloud, et vérifie tes droits sur la propriété.",
-      "en": "Error 403: turn on the Admin and Data APIs in your Google Cloud project, and check your rights on the property."
+      "fr": "Erreur 403 : active les API Admin et Data dans ton projet Google Cloud. Vérifie aussi tes droits sur la propriété.",
+      "en": "Error 403: turn on the Admin and Data APIs in your Google Cloud project. Also check your rights on the property."
     },
     {
       "fr": "« Insufficient authentication scopes » : reconnecte-toi en demandant la lecture Analytics.",

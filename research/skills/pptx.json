@@ -46,7 +46,7 @@
     }
   ],
   "requires": {
-    "fr": "Dans Claude, sur un forfait individuel : le réglage « Créer et modifier des fichiers (Create and edit files) » activé (Paramètres > Capacités ; Settings > Capabilities).",
+    "fr": "Dans Claude, sur un forfait individuel, le réglage « Créer et modifier des fichiers (Create and edit files) » doit être activé. Tu le trouves dans Paramètres > Capacités (Settings > Capabilities).",
     "en": "In Claude, on an individual plan: the “Create and edit files” setting turned on (Settings > Capabilities)."
   },
   "verified_on": "2026-11-26",
@@ -72,8 +72,8 @@
       "source": "https://github.com/anthropics/skills/tree/main/skills/pptx"
     },
     "what": {
-      "fr": "Quand tu demandes une présentation (un pitch, une restitution de mission), l'assistant crée le fichier PowerPoint avec ses diapositives, ou retouche le tien.",
-      "en": "When you ask for a presentation (a pitch, a project debrief), the assistant builds the PowerPoint file with its slides, or edits yours."
+      "fr": "Quand tu demandes une présentation (un pitch, une restitution de mission), l'assistant crée le fichier PowerPoint avec ses diapositives. Il peut aussi retoucher le tien.",
+      "en": "When you ask for a presentation (a pitch, a project debrief), the assistant builds the PowerPoint file with its slides. It can also edit yours."
     },
     "intro": {
       "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à monter une présentation PowerPoint : tu décris le sujet, il te rend un fichier à projeter.",
@@ -189,8 +189,8 @@
           "fr": "Pars du modèle de ta marque",
           "en": "Start from your brand template"
         },
-        "fr": "Si tu as un modèle PowerPoint à tes couleurs, donne-le : le skill sait retoucher un modèle existant plutôt que d'en inventer un.",
-        "en": "If you have a PowerPoint template in your colours, give it: the skill knows how to edit an existing template rather than invent one.",
+        "fr": "Si tu as un modèle PowerPoint à tes couleurs, donne-le. Le skill sait retoucher un modèle existant plutôt que d'en inventer un.",
+        "en": "If you have a PowerPoint template in your colours, give it. The skill knows how to edit an existing template rather than invent one.",
         "source": "https://github.com/anthropics/skills/tree/main/skills/pptx",
         "icon": "brand"
       },
@@ -211,7 +211,7 @@
           "fr": "Les polices rares",
           "en": "Unusual fonts"
         },
-        "fr": "Certaines polices (Georgia, Impact…) sont difficiles à vérifier : l'aperçu de contrôle peut ne pas montrer ce que verra le client.",
+        "fr": "Certaines polices (Georgia, Impact…) sont difficiles à vérifier. L'aperçu de contrôle peut ne pas montrer ce que verra le client.",
         "en": "Some fonts (Georgia, Impact…) are hard to check: the check preview may not show what the client sees.",
         "source": "https://github.com/anthropics/skills/tree/main/skills/pptx",
         "icon": "brand",

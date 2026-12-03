@@ -390,13 +390,13 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Ton suivi commercial vit dans HubSpot ? Branche ton assistant dessus : il lit contacts et transactions et met tes fiches à jour, même avec les outils gratuits. Il ne supprime rien, et toute modification attend ton accord.",
-      "en": "Does your sales follow-up live in HubSpot? Plug your assistant into it: it reads contacts and deals and updates your records, even on the free tools. It deletes nothing, and every change waits for your go-ahead.",
+      "fr": "Si ton suivi commercial vit dans HubSpot, branche ton assistant dessus. Il lit contacts et transactions et met tes fiches à jour, même avec les outils gratuits. Il ne supprime rien, et toute modification attend ton accord.",
+      "en": "If your sales follow-up lives in HubSpot, plug your assistant into it. It reads contacts and deals and updates your records, even on the free tools. It deletes nothing, and every change waits for your go-ahead.",
       "source": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server"
     },
     "intro": {
-      "fr": "Un CRM, c'est un carnet d'adresses avec mauvaise conscience : on sait qu'il faudrait noter chaque appel, et on ne le fait jamais. Avec ton assistant branché sur HubSpot, tu dictes la note en une phrase. Et « où en est ce devis ? » trouve sa réponse sans fouiller. Il voit ce que tu vois, pas plus, et il ne supprime rien. Reste à garder la main sur ce qu'il écrit, et à savoir quelles portes lui sont fermées.",
-      "en": "A CRM is an address book with a guilty conscience: you know every call should be logged, and it never is. With your assistant plugged into HubSpot, you dictate the note in one sentence. And “where's that quote at?” gets answered without digging. It sees what you see, nothing more, and it deletes nothing. What's left is keeping an eye on what it writes, and knowing which doors stay shut."
+      "fr": "Un CRM, c'est un carnet d'adresses avec mauvaise conscience. On sait qu'il faudrait noter chaque appel, et on ne le fait jamais. Avec ton assistant branché sur HubSpot, tu dictes la note en une phrase. Et « où en est ce devis ? » trouve sa réponse sans fouiller. Il voit ce que tu vois, pas plus, et il ne supprime rien. Reste à garder la main sur ce qu'il écrit, et à savoir quelles portes lui sont fermées.",
+      "en": "A CRM is an address book with a guilty conscience. You know every call should be logged, and it never is. With your assistant plugged into HubSpot, you dictate the note in one sentence. And “where's that quote at?” gets answered without digging. It sees what you see, nothing more, and it deletes nothing. What's left is keeping an eye on what it writes, and knowing which doors stay shut."
     },
     "situations": [
       {
@@ -515,7 +515,7 @@
           "fr": "Conversations illisibles ?",
           "en": "Conversations unreadable?"
         },
-        "fr": "Si l'option « Données sensibles » est activée sur le compte, il ne peut plus lire les conversations de la boîte de réception.",
+        "fr": "Si l'option « Données sensibles » est activée sur le compte, il ne peut plus lire les conversations. Cela concerne la boîte de réception.",
         "en": "If Sensitive Data is turned on for the account, it can no longer read inbox conversations.",
         "workaround": {
           "fr": "Pour résumer un échange avec un client, ouvre la conversation dans HubSpot et colle l'essentiel dans ta demande.",

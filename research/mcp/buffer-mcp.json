@@ -36,8 +36,8 @@
     "en": "You post regularly on several networks with Buffer."
   },
   "not_for": {
-    "fr": "Tu ne veux rien publier sans relire : l'assistant peut publier tout de suite, et Buffer ne documente aucune étape de confirmation.",
-    "en": "You never want anything to go out before you've reread it: the assistant can post right away, and Buffer documents no confirmation step."
+    "fr": "Tu ne veux rien publier sans relire. L'assistant peut publier tout de suite, et Buffer ne documente aucune étape de confirmation.",
+    "en": "You never want anything to go out before you've reread it. The assistant can post right away, and Buffer documents no confirmation step."
   },
   "control": [
     {
@@ -55,7 +55,7 @@
         "en": "You confirm first"
       },
       "icon": "confirm",
-      "fr": "Garde les demandes de confirmation de ton assistant : la plupart des assistants attendent ton accord avant de publier, modifier ou supprimer.",
+      "fr": "Garde les demandes de confirmation de ton assistant. La plupart attendent ton accord avant de publier, modifier ou supprimer.",
       "en": "Keep your assistant's confirmation prompts on: most assistants wait for your approval before posting, editing or deleting."
     },
     {
@@ -307,13 +307,13 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si tu programmes déjà tes posts avec Buffer, branche ton assistant dessus : il rédige, met en file d'attente et te dit ce qui a marché, sans changer d'onglet. Garde les demandes de confirmation, car il sait aussi publier tout de suite.",
-      "en": "If you already schedule your posts with Buffer, plug your assistant into it: it drafts, queues and tells you what worked, without switching tabs. Keep the confirmation prompts on, because it can also post right away.",
+      "fr": "Si tu programmes déjà tes posts avec Buffer, branche ton assistant dessus. Il rédige, met en file d'attente et te dit ce qui a marché, sans changer d'onglet. Garde les demandes de confirmation, car il sait aussi publier tout de suite.",
+      "en": "If you already schedule your posts with Buffer, plug your assistant into it. It drafts, queues and tells you what worked, without switching tabs. Keep the confirmation prompts on, because it can also post right away.",
       "source": "https://developers.buffer.com/guides/integrations/mcp.html"
     },
     "intro": {
-      "fr": "Les réseaux sociaux, c'est le seul travail où l'on passe plus de temps à se demander quoi poster qu'à poster. Avec Buffer branché, tu parles d'une idée, l'assistant en fait un post, l'adapte pour un autre réseau et le glisse dans ta file d'attente. Il ne filme pas tes vidéos et ne fabrique pas tes carrousels, hélas. Et il faut lui dire « programme », pas « publie ».",
-      "en": "Social media is the only job where you spend more time wondering what to post than posting. With Buffer plugged in, you talk through an idea, the assistant turns it into a post, adapts it for another network and slips it into your queue. Sadly, it won't film your videos or build your carousels. And you need to say “schedule”, not “publish”."
+      "fr": "Les réseaux sociaux, c'est le seul travail où l'on passe plus de temps à se demander quoi poster qu'à poster. Avec Buffer branché, tu parles d'une idée et l'assistant en fait un post. Il l'adapte pour un autre réseau et le glisse dans ta file d'attente. Il ne filme pas tes vidéos et ne fabrique pas tes carrousels, hélas. Et il faut lui dire « programme », pas « publie ».",
+      "en": "Social media is the only job where you spend more time wondering what to post than posting. With Buffer plugged in, you talk through an idea and the assistant turns it into a post. It adapts it for another network and slips it into your queue. Sadly, it won't film your videos or build your carousels. And you need to say “schedule”, not “publish”."
     },
     "situations": [
       {

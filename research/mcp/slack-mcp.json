@@ -169,8 +169,8 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si tes clients t'écrivent dans Slack, branche ton assistant dessus pour retrouver un fil ou un fichier sans fouiller pendant dix minutes. Garde l'envoi sous ton approbation : l'assistant peut écrire dans n'importe quelle conversation, en ton nom.",
-      "en": "If your clients write to you in Slack, plug your assistant into it to find a thread or a file without ten minutes of scrolling. Keep sending behind your approval: the assistant can post in any conversation, under your name.",
+      "fr": "Si tes clients t'écrivent dans Slack, branche ton assistant dessus. Il retrouve un fil ou un fichier sans que tu fouilles pendant dix minutes. Garde l'envoi sous ton approbation : l'assistant peut écrire dans n'importe quelle conversation, en ton nom.",
+      "en": "If your clients write to you in Slack, plug your assistant into it. It finds a thread or a file without ten minutes of scrolling. Keep sending behind your approval: the assistant can post in any conversation, under your name.",
       "source": "https://docs.slack.dev/ai/slack-mcp-server/"
     },
     "intro": {

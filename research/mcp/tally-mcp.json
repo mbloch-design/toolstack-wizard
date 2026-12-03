@@ -6,8 +6,8 @@
   "host_tool": "tally",
   "category": "communication",
   "summary": {
-    "fr": "Le serveur officiel de Tally, en bêta, permet à ton assistant de créer un formulaire à partir d'une description, de le modifier, de le publier et de lire les réponses. Il ne peut supprimer ni formulaire ni réponse, et il est gratuit sur tous les forfaits.",
-    "en": "Tally's official server, in beta, lets your assistant create a form from a description, edit it, publish it and read responses. It cannot delete forms or responses, and it is free on every plan."
+    "fr": "Le serveur officiel de Tally, en bêta, permet à ton assistant de créer un formulaire à partir d'une description. Il peut aussi le modifier, le publier et lire les réponses. Il ne peut supprimer ni formulaire ni réponse, et il est gratuit sur tous les forfaits.",
+    "en": "Tally's official server, in beta, lets your assistant create a form from a description. It can also edit it, publish it and read responses. It cannot delete forms or responses, and it is free on every plan."
   },
   "card": {
     "fr": "Un formulaire de devis monté en une phrase.",
@@ -140,7 +140,7 @@
     "no_delete"
   ],
   "tools_note": {
-    "fr": "Tally décrit ce que fait le serveur (créer, modifier, publier un formulaire ; lister les formulaires ; lire les réponses) sans nommer ses outils.",
+    "fr": "Tally décrit ce que fait le serveur : créer, modifier et publier un formulaire, lister les formulaires, lire les réponses. Il ne nomme pas ses outils.",
     "en": "Tally describes what the server does (create, edit, publish a form; list forms; read responses) without naming its tools."
   },
   "install": [
@@ -209,12 +209,12 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si tu recueilles demandes de devis, inscriptions ou avis avec Tally, branche ton assistant dessus : il monte un formulaire à partir d'une phrase et lit les réponses pour toi. Il ne supprime rien, mais il est encore en bêta : relis avant de publier.",
-      "en": "If you collect quote requests, sign-ups or feedback with Tally, plug your assistant into it: it builds a form from one sentence and reads the responses for you. It deletes nothing, but it's still in beta: review before publishing.",
+      "fr": "Si tu recueilles demandes de devis, inscriptions ou avis avec Tally, branche ton assistant dessus. Il monte un formulaire à partir d'une phrase et lit les réponses pour toi. Il ne supprime rien, mais il est encore en bêta : relis avant de publier.",
+      "en": "If you collect quote requests, sign-ups or feedback with Tally, plug your assistant into it. It builds a form from one sentence and reads the responses for you. It deletes nothing, but it's still in beta: review before publishing.",
       "source": "https://developers.tally.so/api-reference/mcp"
     },
     "intro": {
-      "fr": "Créer un formulaire, ce n'est jamais long… jusqu'à ce qu'on hésite vingt minutes entre « Budget » et « Fourchette de budget ». Avec Tally branché, tu décris ce que tu veux et l'assistant construit le formulaire en brouillon. Il sait aussi lire les réponses et en tirer les grandes lignes. Il ne peut rien supprimer, ce qui rassure ; il reste en bêta, ce qui invite à relire.",
+      "fr": "Créer un formulaire, ce n'est jamais long… Jusqu'à ce qu'on hésite vingt minutes entre « Budget » et « Fourchette de budget ». Avec Tally branché, tu décris ce que tu veux et l'assistant construit le formulaire en brouillon. Il sait aussi lire les réponses et en tirer les grandes lignes. Il ne peut rien supprimer, ce qui rassure ; il reste en bêta, ce qui invite à relire.",
       "en": "Building a form never takes long… until you spend twenty minutes choosing between “Budget” and “Budget range”. With Tally plugged in, you describe what you want and the assistant builds the form as a draft. It can also read the responses and pull out the main points. It can't delete anything, which is reassuring; it's still in beta, which is a good reason to review."
     },
     "situations": [
@@ -311,7 +311,7 @@
           "fr": "Le style a changé en ligne ?",
           "en": "The style changed live?"
         },
-        "fr": "Sur un formulaire en ligne, les changements de questions attendent la publication, mais ceux des réglages et du style s'appliquent immédiatement.",
+        "fr": "Sur un formulaire en ligne, les changements de questions attendent la publication. Ceux des réglages et du style s'appliquent immédiatement.",
         "en": "On a live form, question changes wait for publishing, but settings and styling changes apply immediately.",
         "workaround": {
           "fr": "Teste tes changements de style sur une copie plutôt que sur le formulaire que tes clients remplissent.",

@@ -14,8 +14,8 @@
     "en": "Your mail, calendar and Drive, within reach."
   },
   "meta_description": {
-    "fr": "Gmail, Drive et Agenda dans Claude en un clic : il lit, prépare et envoie sur ton accord, sauf en mode Auto. L'avis d'un freelance, sans jargon.",
-    "en": "Gmail, Drive and Calendar in Claude in one click: it reads, drafts and sends with your approval, except in Auto mode. A freelancer's view, no jargon."
+    "fr": "Gmail, Drive et Agenda dans Claude en un clic. Il lit, prépare et envoie sur ton accord, sauf en mode Auto. L'avis d'un freelance, sans jargon.",
+    "en": "Gmail, Drive and Calendar in Claude in one click. It reads, drafts and sends with your approval, except in Auto mode. A freelancer's view, no jargon."
   },
   "examples": [
     {
@@ -46,8 +46,8 @@
         "en": "It asks before sending"
       },
       "icon": "confirm",
-      "fr": "Pour envoyer, répondre ou transférer un mail, ou partager, déplacer ou mettre un fichier à la corbeille, Claude te demande ton accord. C'est le cas hors mode Auto.",
-      "en": "To send, reply to or forward an email, or to share, move or trash a file, Claude asks for your approval. This holds outside Auto mode."
+      "fr": "Claude te demande ton accord pour envoyer, répondre ou transférer un mail. Il le demande aussi pour partager, déplacer ou mettre un fichier à la corbeille. C'est le cas hors mode Auto.",
+      "en": "Claude asks for your approval to send, reply to or forward an email. It also asks to share, move or trash a file. This holds outside Auto mode."
     },
     {
       "title": {
@@ -116,8 +116,8 @@
   ],
   "tech_notes": [
     {
-      "fr": "Option technique, pour un autre assistant que Claude : un projet Google Cloud et un client OAuth sont nécessaires, avec l'adresse de redirection de Claude https://claude.ai/api/mcp/auth_callback si tu l'utilises.",
-      "en": "Technical option, for an assistant other than Claude: a Google Cloud project and an OAuth client are required, with Claude's redirect address https://claude.ai/api/mcp/auth_callback if you use it."
+      "fr": "Option technique, pour un autre assistant que Claude. Il faut un projet Google Cloud et un client OAuth. Si tu utilises Claude, ajoute son adresse de redirection : https://claude.ai/api/mcp/auth_callback.",
+      "en": "Technical option, for an assistant other than Claude. You need a Google Cloud project and an OAuth client. If you use Claude, add its redirect address: https://claude.ai/api/mcp/auth_callback."
     },
     {
       "fr": "Serveurs : https://gmailmcp.googleapis.com/mcp/v1, https://drivemcp.googleapis.com/mcp/v1, https://calendarmcp.googleapis.com/mcp/v1.",

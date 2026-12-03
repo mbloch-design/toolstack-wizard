@@ -156,7 +156,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Personnaliser > Connecteurs > Découvrir > cherche Make, clique sur + ; dans l'écran d'autorisation, choisis l'organisation et les périmètres ; clique sur Autoriser.",
+        "fr": "Personnaliser > Connecteurs > Découvrir > cherche Make, clique sur +. Dans l'écran d'autorisation, choisis l'organisation et les périmètres. Clique sur Autoriser.",
         "en": "Customize > Connectors > Discover > search Make, click +; select Organization and scopes on the consent screen; click Allow"
       }
     },
@@ -231,13 +231,13 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si tu as déjà des scénarios Make qui tournent, branche ton assistant dessus : il les lance en une phrase, sur tous les forfaits. Sans scénario prêt, il n'a rien à lancer, et pour qu'il les modifie il faut un forfait payant.",
-      "en": "If you already have Make scenarios running, plug your assistant into it: it runs them in one sentence, on every plan. With no scenario ready, it has nothing to run, and letting it edit them takes a paid plan.",
+      "fr": "Si tu as déjà des scénarios Make qui tournent, branche ton assistant dessus. Il les lance en une phrase, sur tous les forfaits. Sans scénario prêt, il n'a rien à lancer, et pour qu'il les modifie il faut un forfait payant.",
+      "en": "If you already have Make scenarios running, plug your assistant into it. It runs them in one sentence, on every plan. With no scenario ready, it has nothing to run, and letting it edit them takes a paid plan.",
       "source": "https://help.make.com/make-mcp-server"
     },
     "intro": {
-      "fr": "Make, c'est l'atelier où tu as bricolé tes automatisations un dimanche, et que tu n'oses plus trop rouvrir. Le serveur MCP en fait une télécommande : ton assistant appuie sur le bouton à ta place et transmet les bonnes infos au scénario. Mais il n'appuie que sur les boutons que tu as préparés, et il les comprend aussi bien que tu les as décrits. Voici comment lui faciliter la tâche.",
-      "en": "Make is the workshop where you tinkered with your automations one Sunday, and which you'd rather not reopen. The MCP server turns it into a remote control: your assistant presses the button for you and hands over the right details. But it only presses the buttons you've prepared, and it understands them only as well as you've described them. Here's how to make its job easy."
+      "fr": "Make, c'est l'atelier où tu as bricolé tes automatisations un dimanche, et que tu n'oses plus trop rouvrir. Le serveur MCP en fait une télécommande. Ton assistant appuie sur le bouton à ta place et transmet les bonnes infos au scénario. Mais il n'appuie que sur les boutons que tu as préparés. Il les comprend aussi bien que tu les as décrits. Voici comment lui faciliter la tâche.",
+      "en": "Make is the workshop where you tinkered with your automations one Sunday, and which you'd rather not reopen. The MCP server turns it into a remote control. Your assistant presses the button for you and hands over the right details. But it only presses the buttons you've prepared, and it understands them only as well as you've described them. Here's how to make its job easy."
     },
     "situations": [
       {
@@ -351,7 +351,7 @@
         "fr": "Des utilisateurs de ChatGPT signalent une connexion qui fonctionne, mais des scénarios qui ne s'exécutent jamais.",
         "en": "ChatGPT users report a working connection, but scenarios that never run.",
         "workaround": {
-          "fr": "Vérifie que le scénario est actif et « à la demande », donne-lui une description, puis regarde son historique dans Make.",
+          "fr": "Vérifie que le scénario est actif et « à la demande ». Donne-lui une description, puis regarde son historique dans Make.",
           "en": "Check the scenario is active and “on demand”, give it a description, then look at its history in Make."
         },
         "source": "https://community.make.com/t/make-mcp-server-chatgpt-mcp-app-connects-but-scenarios-never-execute/102464",
@@ -363,7 +363,7 @@
           "fr": "Ta configuration à la main bloque ?",
           "en": "Your hand-edited config is stuck?"
         },
-        "fr": "Un utilisateur de Claude Desktop qui avait ajouté Make à la main dans le fichier de configuration se heurtait à une erreur d'autorisation.",
+        "fr": "Un utilisateur de Claude Desktop avait ajouté Make à la main dans le fichier de configuration. Il se heurtait à une erreur d'autorisation.",
         "en": "A Claude Desktop user who had added Make by hand to the config file kept hitting an authorisation error.",
         "workaround": {
           "fr": "Retire Make du fichier de configuration, puis ajoute-le depuis Claude en te connectant à ton compte.",
@@ -430,8 +430,8 @@
   ],
   "tech_notes": [
     {
-      "fr": "Au-delà de 25 secondes, l'assistant n'attend plus la réponse, mais le scénario continue jusqu'à 40 minutes dans Make : demande le résultat ensuite.",
-      "en": "Past 25 seconds the assistant stops waiting for the answer, but the scenario keeps running for up to 40 minutes in Make: ask for the result afterwards."
+      "fr": "Au-delà de 25 secondes, l'assistant n'attend plus la réponse. Le scénario continue pourtant jusqu'à 40 minutes dans Make : demande le résultat ensuite.",
+      "en": "Past 25 seconds the assistant stops waiting for the answer. The scenario keeps running for up to 40 minutes in Make, so ask for the result afterwards."
     }
   ]
 }

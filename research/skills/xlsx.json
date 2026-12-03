@@ -46,7 +46,7 @@
     }
   ],
   "requires": {
-    "fr": "Dans Claude, sur un forfait individuel : le réglage « Créer et modifier des fichiers (Create and edit files) » activé (Paramètres > Capacités ; Settings > Capabilities).",
+    "fr": "Dans Claude, sur un forfait individuel, le réglage « Créer et modifier des fichiers (Create and edit files) » doit être activé. Tu le trouves dans Paramètres > Capacités (Settings > Capabilities).",
     "en": "In Claude, on an individual plan: the “Create and edit files” setting turned on (Settings > Capabilities)."
   },
   "verified_on": "2026-11-26",
@@ -106,7 +106,7 @@
       }
     ],
     "verify": {
-      "fr": "Demande un petit tableau avec un total : le fichier .xlsx doit contenir une formule de somme, pas un chiffre fixe.",
+      "fr": "Demande un petit tableau avec un total. Le fichier .xlsx doit contenir une formule de somme, pas un chiffre fixe.",
       "en": "Ask for a small table with a total: the .xlsx file should hold a sum formula, not a fixed number."
     },
     "for": {
@@ -203,7 +203,7 @@
           "fr": "Vérifie les chiffres clés",
           "en": "Check the key figures"
         },
-        "fr": "Le recalcul repère les formules en erreur, pas les erreurs de logique : refais à la main un total qui compte.",
+        "fr": "Le recalcul repère les formules en erreur, pas les erreurs de logique. Refais à la main un total qui compte.",
         "en": "The recalculation spots formulas in error, not logic mistakes: redo an important total by hand.",
         "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
         "icon": "confirm"

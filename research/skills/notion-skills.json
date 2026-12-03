@@ -40,12 +40,12 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Tes comptes rendus n'ont jamais deux fois la même forme ? Une page de consignes règle ça : l'assistant s'y reporte à chaque réunion, et tu ne retapes plus « fais-le comme d'habitude ».",
-      "en": "Your meeting notes never look the same twice? A page of instructions fixes that: the assistant checks it at every meeting, and you stop typing “do it like usual”.",
+      "fr": "Tes comptes rendus n'ont jamais deux fois la même forme ? Avec une page de consignes, l'assistant s'y reporte chaque fois : tu ne retapes plus « fais-le comme d'habitude ».",
+      "en": "Your meeting notes never look the same twice? With a page of instructions, the assistant checks it every time: you stop typing “do it like usual”.",
       "source": "https://developers.notion.com/guides/mcp/notion-skills"
     },
     "what": {
-      "fr": "Écris une fois tes consignes dans une page Notion : le format de tes comptes rendus, le ton de tes relances. Quand tu demandes ce genre de tâche, ton assistant les applique, sans que tu les recopies.",
+      "fr": "Écris une fois tes consignes dans une page Notion : format des comptes rendus, ton des relances. Ton assistant les applique quand tu demandes ce genre de tâche, sans que tu les recopies.",
       "en": "Write your instructions once in a Notion page: the format of your meeting notes, the tone of your follow-ups. When you ask for that kind of task, your assistant applies them, with no copy-pasting."
     },
     "verify": {
@@ -183,7 +183,7 @@
       "en": "for every meeting summary, you explain your format, sections and tone to Claude or ChatGPT all over again."
     },
     "with": {
-      "fr": "tu écris tes consignes une fois dans une page Notion ; il les retrouve et les applique à chaque compte rendu demandé.",
+      "fr": "tu écris tes consignes une fois dans une page Notion, il les retrouve et les applique à chaque compte rendu.",
       "en": "you write your instructions once in a Notion page; it finds and applies them for every report you ask for."
     },
     "facts": [

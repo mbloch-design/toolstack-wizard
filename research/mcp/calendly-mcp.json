@@ -421,13 +421,13 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Tes clients réservent déjà sur Calendly ? Branche ton assistant dessus : il trouve tes créneaux, crée un lien de réservation et te dit qui tu vois cette semaine. Il peut aussi annuler un rendez-vous, alors garde la main.",
-      "en": "Do your clients already book through Calendly? Plug your assistant into it: it finds your slots, creates a booking link and tells you who you're seeing this week. It can also cancel a meeting, so keep control.",
+      "fr": "Si tes clients réservent déjà sur Calendly, branche ton assistant dessus. Il trouve tes créneaux, crée un lien de réservation et te dit qui tu vois cette semaine. Il peut aussi annuler un rendez-vous, alors garde la main.",
+      "en": "If your clients already book through Calendly, plug your assistant into it. It finds your slots, creates a booking link and tells you who you're seeing this week. It can also cancel a meeting, so keep control.",
       "source": "https://calendly.com/help/connect-calendly-to-your-ai-tools"
     },
     "intro": {
-      "fr": "Le ping-pong de mails pour caler un rendez-vous, tout le monde connaît. « Mardi ? », « plutôt jeudi », « ah non, jeudi je ne peux plus »… Calendly gagne déjà la moitié de la partie, ton assistant joue l'autre : il regarde tes créneaux, crée le lien, rédige le mail. Mais il tient aussi ton agenda en main, annulations comprises. Un peu de méthode évite d'annuler le mauvais lundi.",
-      "en": "Everyone knows the email ping-pong of booking a meeting. “Tuesday?”, “Thursday's better”, “oh no, Thursday's out now”… Calendly already wins half the game, and your assistant plays the other half: it checks your slots, creates the link, drafts the email. But it also has its hands on your calendar, cancellations included. A little method saves you from cancelling the wrong Monday."
+      "fr": "Le ping-pong de mails pour caler un rendez-vous, tout le monde connaît. « Mardi ? », « plutôt jeudi », « ah non, jeudi je ne peux plus »… Calendly gagne déjà la moitié de la partie, ton assistant joue l'autre. Il regarde tes créneaux, crée le lien, rédige le mail. Mais il tient aussi ton agenda en main, annulations comprises. Un peu de méthode évite d'annuler le mauvais lundi.",
+      "en": "Everyone knows the email ping-pong of booking a meeting. “Tuesday?”, “Thursday's better”, “oh no, Thursday's out now”… Calendly already wins half the game, and your assistant plays the other half. It checks your slots, creates the link, drafts the email. But it also has its hands on your calendar, cancellations included. A little method saves you from cancelling the wrong Monday."
     },
     "situations": [
       {
@@ -553,7 +553,7 @@
           "fr": "Une action est refusée ?",
           "en": "An action is refused?"
         },
-        "fr": "Certaines actions dépendent de ton forfait, de ton rôle ou de tes options, comme les comptes rendus de réunion, qui demandent Notetaker.",
+        "fr": "Certaines actions dépendent de ton forfait, de ton rôle ou de tes options. Les comptes rendus de réunion, par exemple, demandent Notetaker.",
         "en": "Some actions depend on your plan, role or add-ons, such as meeting recaps, which need Notetaker.",
         "workaround": {
           "fr": "Si l'assistant bute sur une action, vérifie dans Calendly qu'elle est incluse dans ton compte.",

@@ -16,7 +16,7 @@
   },
   "use_case": {
     "fr": "T'interroge sur une tâche que tu répètes, écrit le skill, l'essaie sur des cas concrets et l'améliore d'après tes retours.",
-    "en": "Asks you about a task you repeat, writes the skill, tries it on real cases and improves it from your feedback."
+    "en": "Asks you about a task you repeat and writes the skill. Tries it on real cases and improves it from your feedback."
   },
   "example": {
     "fr": "Aide-moi à créer un skill pour mes relances de factures impayées.",
@@ -110,7 +110,7 @@
       }
     ],
     "verify": {
-      "fr": "Demande « Aide-moi à créer un skill pour mes relances de factures » : il doit commencer par te poser des questions.",
+      "fr": "Demande « Aide-moi à créer un skill pour mes relances de factures ». Il doit commencer par te poser des questions.",
       "en": "Ask “Help me create a skill for my invoice reminders”: it should start by asking you questions."
     },
     "for": {

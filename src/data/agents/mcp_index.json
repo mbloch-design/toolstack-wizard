@@ -291,8 +291,8 @@
       "en": "You post regularly on several networks with Buffer."
     },
     "not_for": {
-      "fr": "Tu ne veux rien publier sans relire : l'assistant peut publier tout de suite, et Buffer ne documente aucune étape de confirmation.",
-      "en": "You never want anything to go out before you've reread it: the assistant can post right away, and Buffer documents no confirmation step."
+      "fr": "Tu ne veux rien publier sans relire. L'assistant peut publier tout de suite, et Buffer ne documente aucune étape de confirmation.",
+      "en": "You never want anything to go out before you've reread it. The assistant can post right away, and Buffer documents no confirmation step."
     },
     "tools": 17,
     "skills": 0,
@@ -434,7 +434,7 @@
     "host_name": "ClickUp",
     "category": "project-management",
     "summary": {
-      "fr": "Le serveur officiel de ClickUp permet à ton assistant de gérer tâches, documents, commentaires, temps passé et messages, en ton nom et avec tes droits. Il peut mettre une tâche à la corbeille et envoyer des messages de chat ; les appels sont plafonnés selon le forfait.",
+      "fr": "Le serveur officiel de ClickUp permet à ton assistant de gérer tâches, documents, commentaires, temps passé et messages. Il agit en ton nom et avec tes droits. Il peut mettre une tâche à la corbeille et envoyer des messages de chat. Les appels sont plafonnés selon le forfait.",
       "en": "ClickUp's official server lets your assistant manage tasks, docs, comments, time and messages, in your name and with your permissions. It can send a task to Trash and post chat messages; calls are capped by plan."
     },
     "card": {
@@ -494,8 +494,8 @@
       "en": "You track your projects and time in ClickUp."
     },
     "not_for": {
-      "fr": "Ton espace est partagé et tu ne veux aucun message en ton nom : l'assistant peut écrire dans le chat ClickUp.",
-      "en": "Your workspace is shared and you don't want any message sent in your name: the assistant can write in ClickUp chat."
+      "fr": "Ton espace est partagé et tu ne veux aucun message en ton nom. L'assistant peut écrire dans le chat ClickUp.",
+      "en": "Your workspace is shared and you don't want any message sent in your name. The assistant can write in ClickUp chat."
     },
     "tools": 65,
     "skills": 0,
@@ -510,8 +510,8 @@
     "host_name": "Figma",
     "category": "design-tools",
     "summary": {
-      "fr": "Le serveur de bureau de Figma tourne dans l'application Figma, sur ton ordinateur. Il lit tes designs mais n'écrit pas dans tes fichiers, et demande un siège Dev ou Full sur un forfait payant.",
-      "en": "Figma's desktop server runs inside the Figma app on your computer. It reads your designs but does not write to your files, and needs a Dev or Full seat on a paid plan."
+      "fr": "Le serveur de bureau de Figma tourne dans l'application Figma, sur ton ordinateur. Il lit tes designs mais n'écrit pas dans tes fichiers. Il demande un siège Dev ou Full sur un forfait payant.",
+      "en": "Figma's desktop server runs inside the Figma app on your computer. It reads your designs but does not write to your files. It needs a Dev or Full seat on a paid plan."
     },
     "card": {
       "fr": "Pour celles et ceux qui codent la maquette.",
@@ -567,7 +567,7 @@
     "host_name": "Figma",
     "category": "design-tools",
     "summary": {
-      "fr": "Le serveur en ligne de Figma donne à ton assistant le contexte de tes designs : composants, variables, mise en page. En bêta, c'est-à-dire encore en test, il peut aussi créer et modifier dans tes fichiers. C'est le serveur à préférer : rien à installer.",
+      "fr": "Le serveur en ligne de Figma donne à ton assistant le contexte de tes designs. Il lui montre les composants, les variables et la mise en page. En bêta, c'est-à-dire encore en test, il peut aussi créer et modifier dans tes fichiers. C'est le serveur à préférer : rien à installer.",
       "en": "Figma's online server gives your assistant the context of your designs: components, variables, layout. In beta, meaning still in testing, it can also create and edit in your files. It is the server to prefer: nothing to install."
     },
     "card": {
@@ -645,7 +645,7 @@
     "host_name": "Google Analytics",
     "category": "analytics",
     "summary": {
-      "fr": "Le serveur officiel de Google Analytics permet à ton assistant de lire tes comptes, propriétés et rapports, y compris en temps réel. Il s'installe sur ton ordinateur avec Python et des identifiants Google Cloud : c'est le plus technique de la section.",
+      "fr": "Le serveur officiel de Google Analytics permet à ton assistant de lire tes comptes, propriétés et rapports. Cela inclut le temps réel. Il s'installe sur ton ordinateur avec Python et des identifiants Google Cloud : c'est le plus technique de la section.",
       "en": "Google Analytics' official server lets your assistant read your accounts, properties and reports, realtime included. It is installed on your computer with Python and Google Cloud credentials: the most technical one in this section."
     },
     "card": {
@@ -689,7 +689,7 @@
       "en": "You track your site in Google Analytics and want answers without building a report."
     },
     "not_for": {
-      "fr": "Tu veux un branchement en un clic : ce serveur s'installe sur ton ordinateur, avec Python et des identifiants Google Cloud.",
+      "fr": "Tu veux un branchement en un clic. Ce serveur s'installe sur ton ordinateur, avec Python et des identifiants Google Cloud.",
       "en": "You want a one-click setup: this server is installed on your computer, with Python and Google Cloud credentials."
     },
     "tools": 9,
@@ -990,7 +990,7 @@
     "host_name": "Notion",
     "category": "organization",
     "summary": {
-      "fr": "Le serveur officiel de Notion donne à ton assistant l'accès à tes pages, bases de données, commentaires, fichiers et agenda Notion. Il peut lire, créer, modifier et mettre à la corbeille, toujours dans la limite de tes droits. Le connecteur, c'est le lien entre ton assistant et Notion.",
+      "fr": "Le serveur officiel de Notion donne à ton assistant l'accès à tes pages et bases de données. Il couvre aussi les commentaires, les fichiers et l'agenda Notion. Il peut lire, créer, modifier et mettre à la corbeille, toujours dans la limite de tes droits. Le connecteur, c'est le lien entre ton assistant et Notion.",
       "en": "Notion's official server gives your assistant access to your Notion pages, databases, comments, files and calendar. It can read, create, edit and move things to trash, always within your own permissions. The connector is the link between your assistant and Notion."
     },
     "card": {
@@ -1279,8 +1279,8 @@
     "host_name": "Shopify",
     "category": "nocode-web",
     "summary": {
-      "fr": "Shopify propose des intégrations officielles pour Claude, ChatGPT, Gemini, Copilot et d'autres assistants : lire commandes et statistiques, créer produits, collections et réductions, modifier un thème. Remboursements, paiements et réglages de la boutique restent bloqués, même avec l'accès en écriture. Le connecteur, c'est le lien entre ton assistant et Shopify.",
-      "en": "Shopify offers official integrations for Claude, ChatGPT, Gemini, Copilot and other assistants: read orders and analytics, create products, collections and discounts, edit a theme. Refunds, payments and store settings stay blocked, even with write access. The connector is the link between your assistant and Shopify."
+      "fr": "Shopify propose des intégrations officielles pour Claude, ChatGPT, Gemini, Copilot et d'autres assistants. Elles lisent les commandes et les statistiques. Elles créent produits, collections et réductions, et modifient un thème. Remboursements, paiements et réglages de la boutique restent bloqués, même avec l'accès en écriture. Le connecteur, c'est le lien entre ton assistant et Shopify.",
+      "en": "Shopify offers official integrations for Claude, ChatGPT, Gemini, Copilot and other assistants. They read orders and analytics. They create products, collections and discounts, and edit a theme. Refunds, payments and store settings stay blocked, even with write access. The connector is the link between your assistant and Shopify."
     },
     "card": {
       "fr": "Ventes en une question, sans accès aux paiements.",
@@ -1488,7 +1488,7 @@
     },
     "not_for": {
       "fr": "Tu veux confier tes virements à l'assistant : le serveur est en bêta et chaque envoi d'argent attend ta confirmation.",
-      "en": "You want the assistant to handle your transfers: the server is in beta and every money transfer waits for your confirmation."
+      "en": "You want the assistant to handle your transfers. The server is in beta and every money transfer waits for your confirmation."
     },
     "tools": 15,
     "skills": 11,
@@ -1503,8 +1503,8 @@
     "host_name": "Tally",
     "category": "communication",
     "summary": {
-      "fr": "Le serveur officiel de Tally, en bêta, permet à ton assistant de créer un formulaire à partir d'une description, de le modifier, de le publier et de lire les réponses. Il ne peut supprimer ni formulaire ni réponse, et il est gratuit sur tous les forfaits.",
-      "en": "Tally's official server, in beta, lets your assistant create a form from a description, edit it, publish it and read responses. It cannot delete forms or responses, and it is free on every plan."
+      "fr": "Le serveur officiel de Tally, en bêta, permet à ton assistant de créer un formulaire à partir d'une description. Il peut aussi le modifier, le publier et lire les réponses. Il ne peut supprimer ni formulaire ni réponse, et il est gratuit sur tous les forfaits.",
+      "en": "Tally's official server, in beta, lets your assistant create a form from a description. It can also edit it, publish it and read responses. It cannot delete forms or responses, and it is free on every plan."
     },
     "card": {
       "fr": "Un formulaire de devis monté en une phrase.",
@@ -1582,7 +1582,7 @@
     "host_name": "Webflow",
     "category": "nocode-web",
     "summary": {
-      "fr": "Le serveur officiel de Webflow laisse ton assistant lire et modifier ton site (pages, styles, composants, CMS, fichiers), puis le publier en ligne. Les droits se donnent site par site, par le propriétaire ou un administrateur. Le connecteur, c'est le lien entre ton assistant et Webflow.",
+      "fr": "Le serveur officiel de Webflow laisse ton assistant lire et modifier ton site : pages, styles, composants, CMS, fichiers. Il peut ensuite le publier en ligne. Les droits se donnent site par site, par le propriétaire ou un administrateur. Le connecteur, c'est le lien entre ton assistant et Webflow.",
       "en": "Webflow's official server lets your assistant read and edit your site (pages, styles, components, CMS, assets), then publish it live. Access is granted site by site, by the owner or an admin. The connector is the link between your assistant and Webflow."
     },
     "card": {
@@ -1659,8 +1659,8 @@
     "host_name": "Zapier",
     "category": "automation",
     "summary": {
-      "fr": "Zapier MCP met à la portée de ton assistant les actions de milliers d'applications connectées à ton compte Zapier : chercher, créer, envoyer. Tu choisis les actions exposées, et chaque action réussie consomme deux tâches du forfait.",
-      "en": "Zapier MCP puts the actions of thousands of apps connected to your Zapier account within your assistant's reach: search, create, send. You choose the actions exposed, and each successful action uses two tasks from your plan."
+      "fr": "Zapier MCP met à la portée de ton assistant les actions de milliers d'applications connectées à ton compte Zapier. Il peut chercher, créer, envoyer. Tu choisis les actions exposées, et chaque action réussie consomme deux tâches du forfait.",
+      "en": "Zapier MCP puts the actions of thousands of apps connected to your Zapier account within your assistant's reach. It can search, create, send. You choose the actions exposed, and each successful action uses two tasks from your plan."
     },
     "card": {
       "fr": "Tes outils sans serveur MCP, branchés via Zapier.",

@@ -6,8 +6,8 @@
   "host_tool": "shopify",
   "category": "nocode-web",
   "summary": {
-    "fr": "Shopify propose des intégrations officielles pour Claude, ChatGPT, Gemini, Copilot et d'autres assistants : lire commandes et statistiques, créer produits, collections et réductions, modifier un thème. Remboursements, paiements et réglages de la boutique restent bloqués, même avec l'accès en écriture. Le connecteur, c'est le lien entre ton assistant et Shopify.",
-    "en": "Shopify offers official integrations for Claude, ChatGPT, Gemini, Copilot and other assistants: read orders and analytics, create products, collections and discounts, edit a theme. Refunds, payments and store settings stay blocked, even with write access. The connector is the link between your assistant and Shopify."
+    "fr": "Shopify propose des intégrations officielles pour Claude, ChatGPT, Gemini, Copilot et d'autres assistants. Elles lisent les commandes et les statistiques. Elles créent produits, collections et réductions, et modifient un thème. Remboursements, paiements et réglages de la boutique restent bloqués, même avec l'accès en écriture. Le connecteur, c'est le lien entre ton assistant et Shopify.",
+    "en": "Shopify offers official integrations for Claude, ChatGPT, Gemini, Copilot and other assistants. They read orders and analytics. They create products, collections and discounts, and edit a theme. Refunds, payments and store settings stay blocked, even with write access. The connector is the link between your assistant and Shopify."
   },
   "card": {
     "fr": "Ventes en une question, sans accès aux paiements.",
@@ -64,7 +64,7 @@
         "en": "What it never does"
       },
       "icon": "limit",
-      "fr": "Il ne peut ni rembourser, ni annuler ou encaisser une commande, ni toucher au forfait, aux paiements, aux taxes ou aux domaines.",
+      "fr": "Il ne peut ni rembourser, ni annuler ou encaisser une commande. Il ne touche ni au forfait, ni aux paiements, ni aux taxes, ni aux domaines.",
       "en": "It cannot refund, cancel or capture an order, nor touch your plan, payments, taxes or domains."
     },
     {
@@ -475,13 +475,13 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si tu vends avec Shopify, branche ton assistant dessus : commandes, stocks, produits et codes de réduction se gèrent depuis la conversation. Remboursements, paiements et réglages de la boutique lui restent interdits, ce qui rend l'essai plutôt reposant.",
-      "en": "If you sell with Shopify, plug your assistant into it: orders, stock, products and discount codes can be handled from the chat. Refunds, payments and store settings stay off-limits, which makes trying it fairly relaxing.",
+      "fr": "Si tu vends avec Shopify, branche ton assistant dessus. Commandes, stocks, produits et codes de réduction se gèrent depuis la conversation. Remboursements, paiements et réglages de la boutique lui restent interdits, ce qui rend l'essai plutôt reposant.",
+      "en": "If you sell with Shopify, plug your assistant into it. Orders, stock, products and discount codes can be handled from the chat. Refunds, payments and store settings stay off-limits, which makes trying it fairly relaxing.",
       "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/considerations"
     },
     "intro": {
-      "fr": "Une boutique Shopify, c'est un deuxième métier qu'on exerce le soir. Il y a les fiches produits, les stocks, les codes promo, et ce tableau de bord qu'on ouvre en se promettant de le comprendre un jour. Ton assistant branché dessus répond aux questions simples et prend les petites corvées. Bonne nouvelle : Shopify lui interdit de toucher à l'argent. Moins bonne : ce qu'il change dans tes produits, c'est toi qui en réponds.",
-      "en": "A Shopify store is a second job you do in the evenings: product pages, stock, promo codes, and that dashboard you open promising yourself you'll understand it one day. Your assistant, plugged in, answers the simple questions and takes on the small chores. Good news: Shopify won't let it touch the money. Less good: whatever it changes in your products, you answer for."
+      "fr": "Une boutique Shopify, c'est un deuxième métier qu'on exerce le soir. Il y a les fiches produits, les stocks et les codes promo. Il y a aussi ce tableau de bord qu'on ouvre en se promettant de le comprendre un jour. Ton assistant branché dessus répond aux questions simples et prend les petites corvées. Bonne nouvelle : Shopify lui interdit de toucher à l'argent. Moins bonne : ce qu'il change dans tes produits, c'est toi qui en réponds.",
+      "en": "A Shopify store is a second job you do in the evenings. There are product pages, stock and promo codes. There is also that dashboard you open promising yourself you'll understand it one day. Your assistant, plugged in, answers the simple questions and takes on the small chores. Good news: Shopify won't let it touch the money. Less good: whatever it changes in your products, you answer for."
     },
     "situations": [
       {
@@ -593,7 +593,7 @@
           "en": "It acts on the wrong store?"
         },
         "fr": "Une seule boutique est branchée à la fois, et une conversation commencée avant un changement peut garder l'ancienne.",
-        "en": "Only one store is connected at a time, and a chat started before a switch can keep using the old one.",
+        "en": "Only one store is connected at a time. A chat started before a switch can keep using the old one.",
         "workaround": {
           "fr": "Demande-lui quelle boutique est connectée, et ouvre une nouvelle conversation après chaque changement.",
           "en": "Ask it which store is connected, and open a new chat after every switch."
@@ -607,7 +607,7 @@
           "fr": "Il te redemande de te connecter ?",
           "en": "It keeps asking you to sign in?"
         },
-        "fr": "Un utilisateur gérant deux boutiques signale qu'après un changement, chaque action réclamait une nouvelle autorisation, sans que la reconnexion règle rien.",
+        "fr": "Un utilisateur gérant deux boutiques signale un souci après un changement de boutique. Chaque action réclamait une nouvelle autorisation, sans que la reconnexion règle rien.",
         "en": "One user running two stores reports that after a switch, every action asked for re-authorisation, and reconnecting fixed nothing.",
         "workaround": {
           "fr": "Si la connexion ne revient pas, contacte le support d'Anthropic, que Shopify désigne pour les problèmes d'accès au connecteur.",

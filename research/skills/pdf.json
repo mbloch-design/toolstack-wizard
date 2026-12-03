@@ -36,7 +36,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Ouvre Personnaliser > Compétences (Customize > Skills) et active pdf s'il y figure ; sinon importe son ZIP avec « Upload a skill ».",
+        "fr": "Ouvre Personnaliser > Compétences (Customize > Skills) et active pdf s'il y figure. Sinon, importe son ZIP avec « Upload a skill ».",
         "en": "Open Customize > Skills and turn pdf on if it is listed; otherwise import its ZIP with “Upload a skill”."
       }
     },
@@ -52,7 +52,7 @@
     }
   ],
   "requires": {
-    "fr": "Dans Claude : l'exécution de code activée (réglage « Créer et modifier des fichiers (Create and edit files) » sur un forfait individuel).",
+    "fr": "Dans Claude, l'exécution de code doit être activée. Sur un forfait individuel, c'est le réglage « Créer et modifier des fichiers (Create and edit files) ».",
     "en": "In Claude: code execution turned on (the “Create and edit files” setting on an individual plan)."
   },
   "verified_on": "2026-11-26",
@@ -78,7 +78,7 @@
       "en": "You mention a PDF: the assistant pulls out the text and tables, merges or splits files. It also fills in a form or reads a scan."
     },
     "intro": {
-      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Ce skill lui apprend les gestes usuels sur les PDF : tu décris ce que tu veux, il te rend le fichier.",
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Ce skill lui apprend les gestes usuels sur les PDF. Tu décris ce que tu veux, il te rend le fichier.",
       "en": "A skill is a sheet of instructions your assistant rereads before it works. This skill teaches it the usual moves on PDFs: you describe what you want, it hands you the file."
     },
     "tagline": {

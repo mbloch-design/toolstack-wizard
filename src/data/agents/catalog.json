@@ -54,7 +54,7 @@
           "en": "On Lite, Standard, Advanced and Enterprise plans, not on the free one."
         },
         "advanced": {
-          "fr": "Le quota d'unités et le nombre de lignes par demande augmentent avec le forfait : 200 000 unités et 100 lignes en Lite.",
+          "fr": "Le quota d'unités et le nombre de lignes par demande augmentent avec le forfait. En Lite : 200 000 unités et 100 lignes.",
           "en": "Your unit allowance and rows per request grow with the plan: 200,000 units and 100 rows on Lite."
         }
       },
@@ -169,8 +169,8 @@
           "source": "https://help.ahrefs.com/en/articles/13913559-getting-started-with-ahrefs-mcp"
         },
         "intro": {
-          "fr": "Ahrefs, c'est une mine d'or… avec un compteur à l'entrée. Brancher ton assistant, c'est lui confier la pioche : il creuse les mots-clés d'un client, les liens d'un concurrent, les positions du mois, et te rend une réponse lisible. Mais chaque coup de pioche se paie en unités, et une question trop large peut entamer sérieusement le quota du mois. Voici comment creuser au bon endroit.",
-          "en": "Ahrefs is a gold mine… with a meter at the entrance. Plugging in your assistant hands it the pickaxe: it digs into a client's keywords, a competitor's links, this month's rankings, and gives you an answer you can read. But every swing is paid for in units, and one overly broad question can take a real bite out of your monthly allowance. Here is how to dig in the right spot."
+          "fr": "Ahrefs, c'est une mine d'or… avec un compteur à l'entrée. Brancher ton assistant, c'est lui confier la pioche. Il creuse les mots-clés d'un client, les liens d'un concurrent, les positions du mois, et te rend une réponse lisible. Mais chaque coup de pioche se paie en unités. Une question trop large peut entamer sérieusement le quota du mois. Voici comment creuser au bon endroit.",
+          "en": "Ahrefs is a gold mine… with a meter at the entrance. Plugging in your assistant hands it the pickaxe. It digs into a client's keywords, a competitor's links, this month's rankings, and gives you an answer you can read. But every swing is paid for in units. One overly broad question can take a real bite out of your monthly allowance. Here is how to dig in the right spot."
         },
         "situations": [
           {
@@ -242,8 +242,8 @@
               "fr": "Un nombre, une période",
               "en": "A number, a time range"
             },
-            "fr": "« Les dix premiers mots-clés depuis le mois dernier » plutôt que « tous mes mots-clés » : la réponse est plus nette et la facture en unités plus légère.",
-            "en": "“The top ten keywords since last month” rather than “all my keywords”: the answer is sharper and the unit bill lighter.",
+            "fr": "Demande « les dix premiers mots-clés depuis le mois dernier » plutôt que « tous mes mots-clés ». La réponse est plus nette et la facture en unités plus légère.",
+            "en": "Ask for “the top ten keywords since last month” rather than “all my keywords”. The answer is sharper and the unit bill lighter.",
             "source": "https://help.ahrefs.com/en/articles/13913559-getting-started-with-ahrefs-mcp",
             "community": false,
             "icon": "refine"
@@ -253,8 +253,8 @@
               "fr": "Un petit échantillon suffit souvent",
               "en": "A small sample is often enough"
             },
-            "fr": "Un utilisateur qui a épluché ses relevés constate qu'une liste courte de mots-clés menait à la même conclusion qu'une longue, pour bien moins d'unités. Élargis seulement si ça change ta décision.",
-            "en": "One user who combed through their logs found that a short keyword list led to the same conclusion as a long one, for far fewer units. Widen only if it changes your decision.",
+            "fr": "Un utilisateur a épluché ses relevés. Une liste courte de mots-clés menait à la même conclusion qu'une longue, pour bien moins d'unités. Élargis seulement si ça change ta décision.",
+            "en": "One user combed through their logs. A short keyword list led to the same conclusion as a long one, for far fewer units. Widen only if it changes your decision.",
             "source": "https://studiomeyer.io/en/blog/ahrefs-api-units-cost",
             "community": true,
             "icon": "credits"
@@ -281,7 +281,7 @@
               "fr": "Ton forfait fond trop vite ?",
               "en": "Your plan's units drain fast?"
             },
-            "fr": "Un utilisateur raconte que trois outils, dont les listes de liens et les idées de mots-clés, ont mangé l'essentiel de ses unités.",
+            "fr": "Un utilisateur raconte que trois outils ont mangé l'essentiel de ses unités. Parmi eux, les listes de liens et les idées de mots-clés.",
             "en": "One user reports that three tools, including link lists and keyword ideas, ate most of their units.",
             "workaround": {
               "fr": "Limite le nombre de résultats, estime avant un gros lot, et suis ta consommation dans les réglages du compte Ahrefs.",
@@ -351,8 +351,8 @@
       ],
       "tech_notes": [
         {
-          "fr": "Une erreur 401 vient d'une clé expirée, d'un abonnement inactif ou d'une clé d'API utilisée à la place de la clé MCP.",
-          "en": "A 401 error comes from an expired key, an inactive subscription or an API key used instead of the MCP key."
+          "fr": "Une erreur 401 vient d'une clé expirée ou d'un abonnement inactif. Elle vient aussi d'une clé d'API utilisée à la place de la clé MCP.",
+          "en": "A 401 error comes from an expired key or an inactive subscription. It also comes from an API key used instead of the MCP key."
         },
         {
           "fr": "L'installation sur ton ordinateur n'est plus prise en charge : branche le serveur en ligne.",
@@ -837,13 +837,13 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Si tes clients, projets ou contenus vivent dans Airtable, branche ton assistant dessus : il cherche, ajoute et met à jour tes enregistrements en langage courant. Ne lui ouvre que les bases utiles, car il peut aussi supprimer des tables entières.",
-          "en": "If your clients, projects or content live in Airtable, plug your assistant into it: it searches, adds and updates your records in plain language. Only give it access to the bases it needs, because it can also delete whole tables.",
+          "fr": "Si tes clients, projets ou contenus vivent dans Airtable, branche ton assistant dessus. Il cherche, ajoute et met à jour tes enregistrements en langage courant. Ne lui ouvre que les bases utiles, car il peut aussi supprimer des tables entières.",
+          "en": "If your clients, projects or content live in Airtable, plug your assistant into it. It searches, adds and updates your records in plain language. Only give it access to the bases it needs, because it can also delete whole tables.",
           "source": "https://airtable.com/developers/agents/mcp/getting-started"
         },
         "intro": {
-          "fr": "Airtable, c'est le tableur qui a pris des cours du soir : des bases bien pensées, qu'on finit souvent par remplir à moitié faute de temps. Avec ton assistant branché, tu dis « ajoute ces trois prospects » ou « qui n'ai-je pas relancé ? », et il s'en charge. Il respecte tes droits Airtable, ni plus ni moins. Ce qui veut dire qu'il peut effacer tout ce que tu peux effacer.",
-          "en": "Airtable is the spreadsheet that went to night school: well-designed bases that often end up half-filled for lack of time. With your assistant plugged in, you say “add these three leads” or “who haven't I followed up with?”, and it handles it. It respects your Airtable permissions, no more, no less. Which means it can erase anything you can erase."
+          "fr": "Airtable, c'est le tableur qui a pris des cours du soir. Ses bases sont bien pensées, mais on finit souvent par les remplir à moitié faute de temps. Avec ton assistant branché, tu dis « ajoute ces trois prospects » ou « qui n'ai-je pas relancé ? ». Il s'en charge. Il respecte tes droits Airtable, ni plus ni moins. Ce qui veut dire qu'il peut effacer tout ce que tu peux effacer.",
+          "en": "Airtable is the spreadsheet that went to night school: well-designed bases that often end up half-filled for lack of time. With your assistant plugged in, you say “add these three leads” or “who haven't I followed up with?”. It handles it. It respects your Airtable permissions, no more, no less. Which means it can erase anything you can erase."
         },
         "situations": [
           {
@@ -939,7 +939,7 @@
               "fr": "Une table supprimée, contenu compris",
               "en": "A table deleted, contents and all"
             },
-            "fr": "Supprimer une table emporte ses enregistrements, ses champs et ses vues, et Airtable ne documente pas de retour en arrière pour ça.",
+            "fr": "Supprimer une table emporte ses enregistrements, ses champs et ses vues. Airtable ne documente pas de retour en arrière pour ça.",
             "en": "Deleting a table takes its records, fields and views with it, and Airtable documents no way back for that.",
             "workaround": {
               "fr": "Garde la suppression sous ton approbation et duplique une base importante avant de confier un grand ménage à l'assistant.",
@@ -972,7 +972,7 @@
             "fr": "L'assistant ne crée qu'un petit nombre d'enregistrements par demande : une longue liste sera découpée, ou à moitié faite.",
             "en": "The assistant only creates a handful of records per request: a long list gets split up, or half done.",
             "workaround": {
-              "fr": "Envoie tes ajouts par petits lots et vérifie le total dans la table ; pour un gros import, passe par l'import CSV d'Airtable.",
+              "fr": "Envoie tes ajouts par petits lots et vérifie le total dans la table. Pour un gros import, passe par l'import CSV d'Airtable.",
               "en": "Send additions in small batches and check the count in the table; for a big import, use Airtable's CSV import."
             },
             "source": "https://support.airtable.com/docs/using-the-airtable-mcp-server",
@@ -1039,7 +1039,7 @@
       ],
       "tech_notes": [
         {
-          "fr": "Avec un accès Commentateur ou Lecture seule, l'assistant peut lire mais pas modifier : il faut au moins le rôle Éditeur.",
+          "fr": "Avec un accès Commentateur ou Lecture seule, l'assistant peut lire mais pas modifier. Il faut au moins le rôle Éditeur.",
           "en": "With Commenter or Read-only access, the assistant can read but not edit: you need at least the Editor role."
         },
         {
@@ -1418,8 +1418,8 @@
         "en": "You post regularly on several networks with Buffer."
       },
       "not_for": {
-        "fr": "Tu ne veux rien publier sans relire : l'assistant peut publier tout de suite, et Buffer ne documente aucune étape de confirmation.",
-        "en": "You never want anything to go out before you've reread it: the assistant can post right away, and Buffer documents no confirmation step."
+        "fr": "Tu ne veux rien publier sans relire. L'assistant peut publier tout de suite, et Buffer ne documente aucune étape de confirmation.",
+        "en": "You never want anything to go out before you've reread it. The assistant can post right away, and Buffer documents no confirmation step."
       },
       "control": [
         {
@@ -1437,7 +1437,7 @@
             "en": "You confirm first"
           },
           "icon": "confirm",
-          "fr": "Garde les demandes de confirmation de ton assistant : la plupart des assistants attendent ton accord avant de publier, modifier ou supprimer.",
+          "fr": "Garde les demandes de confirmation de ton assistant. La plupart attendent ton accord avant de publier, modifier ou supprimer.",
           "en": "Keep your assistant's confirmation prompts on: most assistants wait for your approval before posting, editing or deleting."
         },
         {
@@ -1689,13 +1689,13 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Si tu programmes déjà tes posts avec Buffer, branche ton assistant dessus : il rédige, met en file d'attente et te dit ce qui a marché, sans changer d'onglet. Garde les demandes de confirmation, car il sait aussi publier tout de suite.",
-          "en": "If you already schedule your posts with Buffer, plug your assistant into it: it drafts, queues and tells you what worked, without switching tabs. Keep the confirmation prompts on, because it can also post right away.",
+          "fr": "Si tu programmes déjà tes posts avec Buffer, branche ton assistant dessus. Il rédige, met en file d'attente et te dit ce qui a marché, sans changer d'onglet. Garde les demandes de confirmation, car il sait aussi publier tout de suite.",
+          "en": "If you already schedule your posts with Buffer, plug your assistant into it. It drafts, queues and tells you what worked, without switching tabs. Keep the confirmation prompts on, because it can also post right away.",
           "source": "https://developers.buffer.com/guides/integrations/mcp.html"
         },
         "intro": {
-          "fr": "Les réseaux sociaux, c'est le seul travail où l'on passe plus de temps à se demander quoi poster qu'à poster. Avec Buffer branché, tu parles d'une idée, l'assistant en fait un post, l'adapte pour un autre réseau et le glisse dans ta file d'attente. Il ne filme pas tes vidéos et ne fabrique pas tes carrousels, hélas. Et il faut lui dire « programme », pas « publie ».",
-          "en": "Social media is the only job where you spend more time wondering what to post than posting. With Buffer plugged in, you talk through an idea, the assistant turns it into a post, adapts it for another network and slips it into your queue. Sadly, it won't film your videos or build your carousels. And you need to say “schedule”, not “publish”."
+          "fr": "Les réseaux sociaux, c'est le seul travail où l'on passe plus de temps à se demander quoi poster qu'à poster. Avec Buffer branché, tu parles d'une idée et l'assistant en fait un post. Il l'adapte pour un autre réseau et le glisse dans ta file d'attente. Il ne filme pas tes vidéos et ne fabrique pas tes carrousels, hélas. Et il faut lui dire « programme », pas « publie ».",
+          "en": "Social media is the only job where you spend more time wondering what to post than posting. With Buffer plugged in, you talk through an idea and the assistant turns it into a post. It adapts it for another network and slips it into your queue. Sadly, it won't film your videos or build your carousels. And you need to say “schedule”, not “publish”."
         },
         "situations": [
           {
@@ -2336,13 +2336,13 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Tes clients réservent déjà sur Calendly ? Branche ton assistant dessus : il trouve tes créneaux, crée un lien de réservation et te dit qui tu vois cette semaine. Il peut aussi annuler un rendez-vous, alors garde la main.",
-          "en": "Do your clients already book through Calendly? Plug your assistant into it: it finds your slots, creates a booking link and tells you who you're seeing this week. It can also cancel a meeting, so keep control.",
+          "fr": "Si tes clients réservent déjà sur Calendly, branche ton assistant dessus. Il trouve tes créneaux, crée un lien de réservation et te dit qui tu vois cette semaine. Il peut aussi annuler un rendez-vous, alors garde la main.",
+          "en": "If your clients already book through Calendly, plug your assistant into it. It finds your slots, creates a booking link and tells you who you're seeing this week. It can also cancel a meeting, so keep control.",
           "source": "https://calendly.com/help/connect-calendly-to-your-ai-tools"
         },
         "intro": {
-          "fr": "Le ping-pong de mails pour caler un rendez-vous, tout le monde connaît. « Mardi ? », « plutôt jeudi », « ah non, jeudi je ne peux plus »… Calendly gagne déjà la moitié de la partie, ton assistant joue l'autre : il regarde tes créneaux, crée le lien, rédige le mail. Mais il tient aussi ton agenda en main, annulations comprises. Un peu de méthode évite d'annuler le mauvais lundi.",
-          "en": "Everyone knows the email ping-pong of booking a meeting. “Tuesday?”, “Thursday's better”, “oh no, Thursday's out now”… Calendly already wins half the game, and your assistant plays the other half: it checks your slots, creates the link, drafts the email. But it also has its hands on your calendar, cancellations included. A little method saves you from cancelling the wrong Monday."
+          "fr": "Le ping-pong de mails pour caler un rendez-vous, tout le monde connaît. « Mardi ? », « plutôt jeudi », « ah non, jeudi je ne peux plus »… Calendly gagne déjà la moitié de la partie, ton assistant joue l'autre. Il regarde tes créneaux, crée le lien, rédige le mail. Mais il tient aussi ton agenda en main, annulations comprises. Un peu de méthode évite d'annuler le mauvais lundi.",
+          "en": "Everyone knows the email ping-pong of booking a meeting. “Tuesday?”, “Thursday's better”, “oh no, Thursday's out now”… Calendly already wins half the game, and your assistant plays the other half. It checks your slots, creates the link, drafts the email. But it also has its hands on your calendar, cancellations included. A little method saves you from cancelling the wrong Monday."
         },
         "situations": [
           {
@@ -2468,7 +2468,7 @@
               "fr": "Une action est refusée ?",
               "en": "An action is refused?"
             },
-            "fr": "Certaines actions dépendent de ton forfait, de ton rôle ou de tes options, comme les comptes rendus de réunion, qui demandent Notetaker.",
+            "fr": "Certaines actions dépendent de ton forfait, de ton rôle ou de tes options. Les comptes rendus de réunion, par exemple, demandent Notetaker.",
             "en": "Some actions depend on your plan, role or add-ons, such as meeting recaps, which need Notetaker.",
             "workaround": {
               "fr": "Si l'assistant bute sur une action, vérifie dans Calendly qu'elle est incluse dans ton compte.",
@@ -2557,7 +2557,7 @@
         "en": "A first draft, no blank page. Not the finish."
       },
       "meta_description": {
-        "fr": "Canva dans ton assistant IA : un post et sa story d'une seule mise en page, une présentation tirée de tes notes. Et ce qui reste réservé à Canva Pro.",
+        "fr": "Canva dans ton assistant IA. Un post et sa story d'une seule mise en page, une présentation tirée de tes notes. Et ce qui reste réservé à Canva Pro.",
         "en": "Canva in your AI assistant: a post and its story from one layout, a client deck from your notes. A freelancer's view, and what still needs Canva Pro."
       },
       "examples": [
@@ -3072,7 +3072,7 @@
               "en": "A copy before touching what you delivered"
             },
             "fr": "Avant de faire modifier un design déjà envoyé au client, demande une copie : l'original reste intact.",
-            "en": "Before having the assistant edit a design you've already sent to the client, ask for a copy: the original stays intact.",
+            "en": "Before having the assistant edit a design you've already sent to the client, ask for a copy. The original stays intact.",
             "source": "https://www.canva.com/help/mcp-canva-usage/",
             "community": false,
             "icon": "copy"
@@ -3099,7 +3099,7 @@
               "fr": "Tes crédits IA Canva baissent ?",
               "en": "Your Canva AI credits drop?"
             },
-            "fr": "Créer un design ou générer une image consomme tes crédits IA Canva ; détourer, redimensionner ou faire de la vidéo demande Canva Pro.",
+            "fr": "Créer un design ou générer une image consomme tes crédits IA Canva. Détourer, redimensionner ou faire de la vidéo demande Canva Pro.",
             "en": "Creating a design or generating an image uses your Canva AI credits; background removal, resizing or video need Canva Pro.",
             "workaround": {
               "fr": "Garde la génération pour les premiers jets, puis fais retoucher, copier ou exporter tes designs existants.",
@@ -3192,7 +3192,7 @@
       "host_tool": "clickup",
       "category": "project-management",
       "summary": {
-        "fr": "Le serveur officiel de ClickUp permet à ton assistant de gérer tâches, documents, commentaires, temps passé et messages, en ton nom et avec tes droits. Il peut mettre une tâche à la corbeille et envoyer des messages de chat ; les appels sont plafonnés selon le forfait.",
+        "fr": "Le serveur officiel de ClickUp permet à ton assistant de gérer tâches, documents, commentaires, temps passé et messages. Il agit en ton nom et avec tes droits. Il peut mettre une tâche à la corbeille et envoyer des messages de chat. Les appels sont plafonnés selon le forfait.",
         "en": "ClickUp's official server lets your assistant manage tasks, docs, comments, time and messages, in your name and with your permissions. It can send a task to Trash and post chat messages; calls are capped by plan."
       },
       "card": {
@@ -3222,8 +3222,8 @@
         "en": "You track your projects and time in ClickUp."
       },
       "not_for": {
-        "fr": "Ton espace est partagé et tu ne veux aucun message en ton nom : l'assistant peut écrire dans le chat ClickUp.",
-        "en": "Your workspace is shared and you don't want any message sent in your name: the assistant can write in ClickUp chat."
+        "fr": "Ton espace est partagé et tu ne veux aucun message en ton nom. L'assistant peut écrire dans le chat ClickUp.",
+        "en": "Your workspace is shared and you don't want any message sent in your name. The assistant can write in ClickUp chat."
       },
       "control": [
         {
@@ -3280,7 +3280,7 @@
       "access": "read_write",
       "plan": "all",
       "plan_note": {
-        "fr": "Tous les forfaits, y compris Free Forever, avec un plafond d'appels par 24 h : 100 sur Free Forever, jusqu'à 5 000 sur Enterprise.",
+        "fr": "Tous les forfaits, y compris Free Forever, avec un plafond d'appels par 24 h. Il est de 100 sur Free Forever et va jusqu'à 5 000 sur Enterprise.",
         "en": "Every plan, including Free Forever, with a 24-hour call cap: 100 on Free Forever, up to 5,000 on Enterprise."
       },
       "capabilities": [
@@ -3784,12 +3784,12 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Si tes projets et tes heures vivent dans ClickUp, branche ton assistant dessus : il repère les retards, compte ton temps et crée des tâches à ta place. Garde l'écriture sous approbation, car il prévient tes collègues et peut écrire dans le chat en ton nom.",
-          "en": "If your projects and hours live in ClickUp, plug your assistant into it: it spots what's late, adds up your time and creates tasks for you. Keep write actions behind approval, since it notifies your teammates and can post in chat as you.",
+          "fr": "Si tes projets et tes heures vivent dans ClickUp, branche ton assistant dessus. Il repère les retards, compte ton temps et crée des tâches à ta place. Garde l'écriture sous approbation, car il prévient tes collègues et peut écrire dans le chat en ton nom.",
+          "en": "If your projects and hours live in ClickUp, plug your assistant into it. It spots what's late, adds up your time and creates tasks for you. Keep write actions behind approval, since it notifies your teammates and can post in chat as you.",
           "source": "https://developer.clickup.com/docs/mcp-tools"
         },
         "intro": {
-          "fr": "ClickUp, c'est la grande armoire où tout est rangé… et où l'on ne retrouve rien le vendredi soir. Brancher ton assistant, c'est envoyer quelqu'un faire le tour des listes à ta place : retards, heures passées, tâches à créer. Il agit avec ton compte, donc tes collègues voient passer ses notifications comme si elles venaient de toi. Et le nombre d'appels par jour est compté : mieux vaut lui dire où chercher que lui demander « qu'est-ce qui m'attend ? ».",
+          "fr": "ClickUp, c'est la grande armoire où tout est rangé… et où l'on ne retrouve rien le vendredi soir. Brancher ton assistant, c'est envoyer quelqu'un faire le tour des listes à ta place. Il regarde les retards, les heures passées, les tâches à créer. Il agit avec ton compte, donc tes collègues voient passer ses notifications comme si elles venaient de toi. Et le nombre d'appels par jour est compté. Mieux vaut lui dire où chercher que lui demander « qu'est-ce qui m'attend ? ».",
           "en": "ClickUp is the big cupboard where everything is filed… and nothing can be found on a Friday evening. Plugging in your assistant sends someone round the lists for you: what's late, hours spent, tasks to create. It acts through your account, so your teammates see its notifications as if they came from you. And daily calls are limited: better to tell it where to look than to ask “what needs my attention?”."
         },
         "situations": [
@@ -3851,7 +3851,7 @@
               "fr": "Dites-lui où chercher",
               "en": "Tell it where to look"
             },
-            "fr": "Un espace, une liste ou une période dans la demande : il fait moins d'allers-retours et use moins ton quota du jour. « Qu'est-ce qui m'attend ? » le fait fouiller partout.",
+            "fr": "Cite un espace, une liste ou une période dans la demande. Il fait moins d'allers-retours et use moins ton quota du jour. « Qu'est-ce qui m'attend ? » le fait fouiller partout.",
             "en": "A space, a list or a time window in your request: fewer round trips, less of your daily allowance used. “What needs my attention?” sends it rummaging everywhere.",
             "source": "https://clickup.com/blog/how-to-use-clickup-mcp-server/",
             "community": false,
@@ -3904,8 +3904,8 @@
             "fr": "Une fois la limite atteinte, il s'arrête sur une erreur, sans prévenir avant.",
             "en": "Once the limit is reached, it stops on an error, without warning before.",
             "workaround": {
-              "fr": "Fais des demandes plus petites, et réessaie plus tard : sur la période de 24 heures qui glisse depuis ta première demande, la limite se libère au fil de l'eau.",
-              "en": "Make smaller requests, and try again later: over the 24-hour period that slides from your first request, the limit frees up gradually."
+              "fr": "Fais des demandes plus petites, et réessaie plus tard. La période est de 24 heures glissantes depuis ta première demande : la limite se libère au fil de l'eau.",
+              "en": "Make smaller requests, and try again later. The period is 24 hours sliding from your first request: the limit frees up gradually."
             },
             "source": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
             "community": false,
@@ -3931,8 +3931,8 @@
               "fr": "Le filtre ignore tes champs personnalisés ?",
               "en": "The filter ignores your custom fields?"
             },
-            "fr": "Un utilisateur signale que l'assistant filtre par liste, statut ou étiquette, mais pas par champ personnalisé, et qu'il doit alors vérifier les tâches une à une.",
-            "en": "One user reports that the assistant filters by list, status or tag, but not by custom field, so it ends up checking tasks one by one.",
+            "fr": "Un utilisateur signale que l'assistant filtre par liste, statut ou étiquette, mais pas par champ personnalisé. Il doit alors vérifier les tâches une à une.",
+            "en": "One user reports that the assistant filters by list, status or tag, but not by custom field. It then ends up checking tasks one by one.",
             "workaround": {
               "fr": "Pour ce genre de tri, préfère une vue filtrée dans ClickUp, ou une étiquette qui reprend l'information.",
               "en": "For that kind of sorting, use a filtered view in ClickUp, or a tag that carries the same information."
@@ -3997,7 +3997,7 @@
       ],
       "tech_notes": [
         {
-          "fr": "Une fois la limite du jour atteinte, le serveur répond « RATE_LIMIT_EXCEEDED » ; elle ne se réinitialise pas, il faut attendre.",
+          "fr": "Une fois la limite du jour atteinte, le serveur répond « RATE_LIMIT_EXCEEDED ». Elle ne se réinitialise pas : il faut attendre.",
           "en": "Once the daily limit is reached, the server answers “RATE_LIMIT_EXCEEDED”; the limit cannot be reset, so you have to wait."
         }
       ],
@@ -4011,16 +4011,16 @@
       "host_tool": "figma",
       "category": "design-tools",
       "summary": {
-        "fr": "Le serveur de bureau de Figma tourne dans l'application Figma, sur ton ordinateur. Il lit tes designs mais n'écrit pas dans tes fichiers, et demande un siège Dev ou Full sur un forfait payant.",
-        "en": "Figma's desktop server runs inside the Figma app on your computer. It reads your designs but does not write to your files, and needs a Dev or Full seat on a paid plan."
+        "fr": "Le serveur de bureau de Figma tourne dans l'application Figma, sur ton ordinateur. Il lit tes designs mais n'écrit pas dans tes fichiers. Il demande un siège Dev ou Full sur un forfait payant.",
+        "en": "Figma's desktop server runs inside the Figma app on your computer. It reads your designs but does not write to your files. It needs a Dev or Full seat on a paid plan."
       },
       "card": {
         "fr": "Pour celles et ceux qui codent la maquette.",
         "en": "For people who turn mockups into code."
       },
       "meta_description": {
-        "fr": "Le MCP de bureau de Figma, pour coder dans Claude Code, Cursor ou VS Code : la frame sélectionnée devient du code fidèle, sans toucher à la maquette.",
-        "en": "Figma's desktop MCP, for coding in Claude Code, Cursor or VS Code: the selected frame becomes code true to the mockup, and the design stays untouched."
+        "fr": "Le MCP de bureau de Figma, pour coder dans Claude Code, Cursor ou VS Code. La frame sélectionnée devient du code fidèle, sans toucher à la maquette.",
+        "en": "Figma's desktop MCP, for coding in Claude Code, Cursor or VS Code. The selected frame becomes code true to the mockup, and the design stays untouched."
       },
       "examples": [
         {
@@ -4053,7 +4053,7 @@
       ],
       "plan_words": {
         "common": {
-          "fr": "Demande un siège Dev ou Full sur un forfait Professional, Education, Organization ou Enterprise ; Starter n'est pas dans la liste.",
+          "fr": "Demande un siège Dev ou Full sur un forfait Professional, Education, Organization ou Enterprise. Starter n'est pas dans la liste.",
           "en": "Needs a Dev or Full seat on a Professional, Education, Organization or Enterprise plan; Starter is not on the list."
         }
       },
@@ -4221,8 +4221,8 @@
           "source": "https://developers.figma.com/docs/figma-mcp-server/local-server-installation/"
         },
         "intro": {
-          "fr": "Le serveur de bureau, c'est le petit frère casanier du serveur en ligne : il vit dans l'application Figma, sur ton ordinateur, et s'éteint quand tu la fermes. Il ne dessine rien et ne touche pas à tes maquettes : il lit. Son vrai atout : tu sélectionnes une frame dans Figma, tu poses la question dans ton éditeur de code, et il sait de quoi tu parles, sans lien à copier. Si tu intègres toi-même tes maquettes, c'est confortable ; si tu veux surtout discuter avec Claude dans le navigateur, ce n'est pas lui qu'il te faut.",
-          "en": "The desktop server is the stay-at-home sibling of the online one: it lives in the Figma app on your computer and switches off when you close it. It draws nothing and leaves your mockups alone: it reads. Its real perk: you select a frame in Figma, ask your question in your code editor, and it knows what you mean, no link to copy. If you build your own mockups into code, that's handy; if you mostly want to chat with Claude in the browser, it isn't the one for you."
+          "fr": "Le serveur de bureau, c'est le petit frère casanier du serveur en ligne. Il vit dans l'application Figma, sur ton ordinateur, et s'éteint quand tu la fermes. Il ne dessine rien et ne touche pas à tes maquettes : il lit. Son vrai atout : tu sélectionnes une frame dans Figma. Tu poses la question dans ton éditeur de code, et il sait de quoi tu parles, sans lien à copier. Si tu intègres toi-même tes maquettes, c'est confortable. Si tu veux surtout discuter avec Claude dans le navigateur, ce n'est pas lui qu'il te faut.",
+          "en": "The desktop server is the stay-at-home sibling of the online one. It lives in the Figma app on your computer and switches off when you close it. It draws nothing and leaves your mockups alone: it reads. Its real perk: you select a frame in Figma. You ask your question in your code editor, and it knows what you mean, no link to copy. If you build your own mockups into code, that's handy. If you mostly want to chat with Claude in the browser, it isn't the one for you."
         },
         "situations": [
           {
@@ -4283,7 +4283,7 @@
               "fr": "Sélectionne, puis demande",
               "en": "Select, then ask"
             },
-            "fr": "Sélectionne la frame dans Figma et dis simplement « la sélection » : seul le serveur de bureau sait faire ça.",
+            "fr": "Sélectionne la frame dans Figma et dis simplement « la sélection ». Seul le serveur de bureau sait faire ça.",
             "en": "Select the frame in Figma and just say “the selection”: only the desktop server can do that.",
             "source": "https://developers.figma.com/docs/figma-mcp-server/tools-and-prompts/",
             "community": false,
@@ -4351,7 +4351,7 @@
             "fr": "Un utilisateur signale un serveur affiché comme activé dans Figma, alors que rien ne répondait côté assistant, même après redémarrage.",
             "en": "One user reports the server showed as on in Figma while nothing answered on the assistant's side, even after restarting.",
             "workaround": {
-              "fr": "Figma suggère de vérifier qu'un outil de sécurité de l'entreprise ne bloque pas le serveur, ou de passer au serveur en ligne en attendant.",
+              "fr": "Figma suggère de vérifier qu'un outil de sécurité de l'entreprise ne bloque pas le serveur. En attendant, tu peux passer au serveur en ligne.",
               "en": "Figma suggests checking that company security software isn't blocking the server, or switching to the online server in the meantime."
             },
             "source": "https://forum.figma.com/report-a-problem-6/dev-mode-mcp-server-shows-connected-but-isn-t-actually-working-57726",
@@ -4403,7 +4403,7 @@
       "host_tool": "figma",
       "category": "design-tools",
       "summary": {
-        "fr": "Le serveur en ligne de Figma donne à ton assistant le contexte de tes designs : composants, variables, mise en page. En bêta, c'est-à-dire encore en test, il peut aussi créer et modifier dans tes fichiers. C'est le serveur à préférer : rien à installer.",
+        "fr": "Le serveur en ligne de Figma donne à ton assistant le contexte de tes designs. Il lui montre les composants, les variables et la mise en page. En bêta, c'est-à-dire encore en test, il peut aussi créer et modifier dans tes fichiers. C'est le serveur à préférer : rien à installer.",
         "en": "Figma's online server gives your assistant the context of your designs: components, variables, layout. In beta, meaning still in testing, it can also create and edit in your files. It is the server to prefer: nothing to install."
       },
       "card": {
@@ -4411,8 +4411,8 @@
         "en": "A documented mockup, nothing to install."
       },
       "meta_description": {
-        "fr": "Le serveur Figma en ligne, à choisir par défaut : rien à installer, la doc d'une maquette sans l'écrire, un écran fait de tes composants, à relire.",
-        "en": "Figma's online server, the one to pick by default: nothing to install, a mockup's spec without writing it, a screen built from your components to review."
+        "fr": "Le serveur Figma en ligne, à choisir par défaut. Rien à installer, la doc d'une maquette sans l'écrire, un écran fait de tes composants, à relire.",
+        "en": "Figma's online server, the one to pick by default. Nothing to install, a mockup's spec without writing it, a screen built from your components to review."
       },
       "examples": [
         {
@@ -4449,8 +4449,8 @@
           "en": "Works on every Figma plan."
         },
         "advanced": {
-          "fr": "Les lectures de fichiers sont plafonnées : 20 appels par mois avec un siège View ou Collab, jusqu'à 200 par jour avec un siège Full ou Dev en Professional. Écrire dans les fichiers est gratuit pendant la bêta, payant à l'usage ensuite.",
-          "en": "File reads are capped: 20 calls a month with a View or Collab seat, up to 200 a day with a Full or Dev seat on Professional. Writing to files is free during the beta, usage-based later."
+          "fr": "Les lectures de fichiers sont plafonnées. Un siège View ou Collab donne 20 appels par mois. Un siège Full ou Dev en Professional va jusqu'à 200 par jour. Écrire dans les fichiers est gratuit pendant la bêta, payant à l'usage ensuite.",
+          "en": "File reads are capped. A View or Collab seat gets 20 calls a month. A Full or Dev seat on Professional gets up to 200 a day. Writing to files is free during the beta, usage-based later."
         }
       },
       "first_requests": {
@@ -4487,8 +4487,8 @@
       "access": "read_write",
       "plan": "all",
       "plan_note": {
-        "fr": "Tous les forfaits, mais 20 appels par mois sur le forfait Starter et les sièges View ou Collab ; 200 par jour avec un siège Full ou Dev payant. Écrire hors de tes brouillons demande un siège Full.",
-        "en": "All plans, but 20 tool calls per month on the Starter plan and on View or Collab seats; 200 per day with a paid Full or Dev seat. Writing outside your drafts requires a Full seat."
+        "fr": "Tous les forfaits, mais avec des plafonds. Le forfait Starter et les sièges View ou Collab ont 20 appels par mois. Un siège Full ou Dev payant a 200 appels par jour. Écrire hors de tes brouillons demande un siège Full.",
+        "en": "All plans, but with caps. The Starter plan and View or Collab seats get 20 tool calls per month. A paid Full or Dev seat gets 200 per day. Writing outside your drafts requires a Full seat."
       },
       "capabilities": [
         {
@@ -4830,8 +4830,8 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "C'est la version à choisir par défaut : rien à installer, et elle marche depuis Claude comme depuis un éditeur de code. C'est la seule qui peut dessiner dans tes fichiers. Mais l'écriture est en bêta : relis ce qu'elle produit avant de l'envoyer au client.",
-          "en": "This is the version to pick by default: nothing to install, and it works from Claude and from a code editor. It is the only one that can draw in your files. But writing is in beta: review what it makes before it goes to the client.",
+          "fr": "C'est la version à choisir par défaut : rien à installer, elle marche depuis Claude comme depuis un éditeur. C'est la seule qui peut dessiner dans tes fichiers. Mais l'écriture est en bêta : relis ce qu'elle produit avant de l'envoyer au client.",
+          "en": "This is the default pick: nothing to install, and it works from Claude or a code editor. It is the only one that can draw in your files. But writing is in beta: review what it makes before it goes to the client.",
           "source": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server"
         },
         "intro": {
@@ -4950,7 +4950,7 @@
             "fr": "Avec un siège View ou Collab, ou sur le forfait gratuit, les lectures de fichiers sont très vite plafonnées.",
             "en": "With a View or Collab seat, or on the free plan, file reads hit their cap very quickly.",
             "workaround": {
-              "fr": "Cible une frame plutôt que tout le fichier ; si tu l'utilises chaque jour, un siège Full ou Dev change la donne.",
+              "fr": "Cible une frame plutôt que tout le fichier. Si tu l'utilises chaque jour, un siège Full ou Dev change la donne.",
               "en": "Target one frame rather than the whole file; if you use it daily, a Full or Dev seat changes everything."
             },
             "source": "https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/",
@@ -4977,8 +4977,8 @@
               "fr": "Il manque une image ou une police ?",
               "en": "An image or font is missing?"
             },
-            "fr": "Il n'ajoute pas d'image tout seul et n'utilise que les polices envoyées sur ton compte Figma, pas celles installées sur ton ordinateur.",
-            "en": "It doesn't add images on its own, and only uses fonts uploaded to your Figma account, not those installed on your computer.",
+            "fr": "Il n'ajoute pas d'image tout seul. Il n'utilise que les polices envoyées sur ton compte Figma, pas celles installées sur ton ordinateur.",
+            "en": "It doesn't add images on its own. It only uses fonts uploaded to your Figma account, not those installed on your computer.",
             "workaround": {
               "fr": "Envoie tes polices sur Figma et place les images toi-même, ou demande-lui de les téléverser d'abord.",
               "en": "Upload your fonts to Figma and place images yourself, or ask it to upload them first."
@@ -5066,7 +5066,7 @@
       "host_tool": "google-analytics",
       "category": "analytics",
       "summary": {
-        "fr": "Le serveur officiel de Google Analytics permet à ton assistant de lire tes comptes, propriétés et rapports, y compris en temps réel. Il s'installe sur ton ordinateur avec Python et des identifiants Google Cloud : c'est le plus technique de la section.",
+        "fr": "Le serveur officiel de Google Analytics permet à ton assistant de lire tes comptes, propriétés et rapports. Cela inclut le temps réel. Il s'installe sur ton ordinateur avec Python et des identifiants Google Cloud : c'est le plus technique de la section.",
         "en": "Google Analytics' official server lets your assistant read your accounts, properties and reports, realtime included. It is installed on your computer with Python and Google Cloud credentials: the most technical one in this section."
       },
       "card": {
@@ -5096,7 +5096,7 @@
         "en": "You track your site in Google Analytics and want answers without building a report."
       },
       "not_for": {
-        "fr": "Tu veux un branchement en un clic : ce serveur s'installe sur ton ordinateur, avec Python et des identifiants Google Cloud.",
+        "fr": "Tu veux un branchement en un clic. Ce serveur s'installe sur ton ordinateur, avec Python et des identifiants Google Cloud.",
         "en": "You want a one-click setup: this server is installed on your computer, with Python and Google Cloud credentials."
       },
       "control": [
@@ -5217,7 +5217,7 @@
         }
       ],
       "tools_note": {
-        "fr": "La documentation Google présente le serveur comme en lecture seule ; le dépôt officiel décrit aussi trois outils d'écriture facultatifs, désactivés par défaut. Seule la liste de Google est reprise ici.",
+        "fr": "La documentation Google présente le serveur comme en lecture seule. Le dépôt officiel décrit aussi trois outils d'écriture facultatifs, désactivés par défaut. Seule la liste de Google est reprise ici.",
         "en": "Google's documentation says the server is read-only; the official repository also describes three optional write tools, off by default. Only Google's list is shown here."
       },
       "install": [
@@ -5265,7 +5265,7 @@
           "source": "https://developers.google.com/analytics/devguides/MCP"
         },
         "intro": {
-          "fr": "Google Analytics, c'est la mine d'or que tout le monde a et que personne n'a le temps de creuser. Ce serveur te donne une pioche qui parle : « d'où viennent mes visiteurs ? », « quelles pages amènent des demandes de devis ? ». Il ne fait que lire tes chiffres, rien à casser de ce côté-là. Le prix à payer est à l'entrée : l'installation se fait sur ton ordinateur, à la main. Un utilisateur résume bien : trop dur à installer, mais « magique » une fois en route.",
+          "fr": "Google Analytics, c'est la mine d'or que tout le monde a et que personne n'a le temps de creuser. Ce serveur te donne une pioche qui parle. Tu demandes « d'où viennent mes visiteurs ? » ou « quelles pages amènent des demandes de devis ? ». Il ne fait que lire tes chiffres, rien à casser de ce côté-là. Le prix à payer est à l'entrée : l'installation se fait sur ton ordinateur, à la main. Un utilisateur résume bien : trop dur à installer, mais « magique » une fois en route.",
           "en": "Google Analytics is the gold mine everyone has and nobody has time to dig. This server hands you a pickaxe that talks: “where do my visitors come from?”, “which pages bring in quote requests?”. It only reads your numbers, so nothing to break there. The price is paid at the door: setup happens on your computer, by hand. One user puts it well: too hard to install, but “magical” once it runs."
         },
         "situations": [
@@ -5338,7 +5338,7 @@
               "fr": "Des chemins complets",
               "en": "Full paths"
             },
-            "fr": "Dans le fichier de configuration, écris les chemins en entier : beaucoup d'assistants ne comprennent pas « ~ » ni les raccourcis du terminal.",
+            "fr": "Dans le fichier de configuration, écris les chemins en entier. Beaucoup d'assistants ne comprennent pas « ~ » ni les raccourcis du terminal.",
             "en": "In the config file, write paths out in full: many assistants don't understand “~” or terminal shortcuts.",
             "source": "https://developers.google.com/analytics/devguides/MCP",
             "community": false,
@@ -5407,7 +5407,7 @@
               "fr": "L'accès ne marche plus ?",
               "en": "Access stopped working?"
             },
-            "fr": "L'accès accordé à ton ordinateur ne dure pas toujours, et un oubli de droits de lecture provoque une erreur de « scopes ».",
+            "fr": "L'accès accordé à ton ordinateur ne dure pas toujours. Un oubli de droits de lecture provoque une erreur de « scopes ».",
             "en": "The access granted to your computer doesn't always last, and missing read rights cause a “scopes” error.",
             "workaround": {
               "fr": "Relance la connexion Google depuis le terminal en demandant la lecture Analytics.",
@@ -5448,8 +5448,8 @@
       ],
       "tech_notes": [
         {
-          "fr": "Erreur 403 : active les API Admin et Data dans ton projet Google Cloud, et vérifie tes droits sur la propriété.",
-          "en": "Error 403: turn on the Admin and Data APIs in your Google Cloud project, and check your rights on the property."
+          "fr": "Erreur 403 : active les API Admin et Data dans ton projet Google Cloud. Vérifie aussi tes droits sur la propriété.",
+          "en": "Error 403: turn on the Admin and Data APIs in your Google Cloud project. Also check your rights on the property."
         },
         {
           "fr": "« Insufficient authentication scopes » : reconnecte-toi en demandant la lecture Analytics.",
@@ -5479,8 +5479,8 @@
         "en": "Your mail, calendar and Drive, within reach."
       },
       "meta_description": {
-        "fr": "Gmail, Drive et Agenda dans Claude en un clic : il lit, prépare et envoie sur ton accord, sauf en mode Auto. L'avis d'un freelance, sans jargon.",
-        "en": "Gmail, Drive and Calendar in Claude in one click: it reads, drafts and sends with your approval, except in Auto mode. A freelancer's view, no jargon."
+        "fr": "Gmail, Drive et Agenda dans Claude en un clic. Il lit, prépare et envoie sur ton accord, sauf en mode Auto. L'avis d'un freelance, sans jargon.",
+        "en": "Gmail, Drive and Calendar in Claude in one click. It reads, drafts and sends with your approval, except in Auto mode. A freelancer's view, no jargon."
       },
       "examples": [
         {
@@ -5511,8 +5511,8 @@
             "en": "It asks before sending"
           },
           "icon": "confirm",
-          "fr": "Pour envoyer, répondre ou transférer un mail, ou partager, déplacer ou mettre un fichier à la corbeille, Claude te demande ton accord. C'est le cas hors mode Auto.",
-          "en": "To send, reply to or forward an email, or to share, move or trash a file, Claude asks for your approval. This holds outside Auto mode."
+          "fr": "Claude te demande ton accord pour envoyer, répondre ou transférer un mail. Il le demande aussi pour partager, déplacer ou mettre un fichier à la corbeille. C'est le cas hors mode Auto.",
+          "en": "Claude asks for your approval to send, reply to or forward an email. It also asks to share, move or trash a file. This holds outside Auto mode."
         },
         {
           "title": {
@@ -5581,8 +5581,8 @@
       ],
       "tech_notes": [
         {
-          "fr": "Option technique, pour un autre assistant que Claude : un projet Google Cloud et un client OAuth sont nécessaires, avec l'adresse de redirection de Claude https://claude.ai/api/mcp/auth_callback si tu l'utilises.",
-          "en": "Technical option, for an assistant other than Claude: a Google Cloud project and an OAuth client are required, with Claude's redirect address https://claude.ai/api/mcp/auth_callback if you use it."
+          "fr": "Option technique, pour un autre assistant que Claude. Il faut un projet Google Cloud et un client OAuth. Si tu utilises Claude, ajoute son adresse de redirection : https://claude.ai/api/mcp/auth_callback.",
+          "en": "Technical option, for an assistant other than Claude. You need a Google Cloud project and an OAuth client. If you use Claude, add its redirect address: https://claude.ai/api/mcp/auth_callback."
         },
         {
           "fr": "Serveurs : https://gmailmcp.googleapis.com/mcp/v1, https://drivemcp.googleapis.com/mcp/v1, https://calendarmcp.googleapis.com/mcp/v1.",
@@ -6233,13 +6233,13 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Ton suivi commercial vit dans HubSpot ? Branche ton assistant dessus : il lit contacts et transactions et met tes fiches à jour, même avec les outils gratuits. Il ne supprime rien, et toute modification attend ton accord.",
-          "en": "Does your sales follow-up live in HubSpot? Plug your assistant into it: it reads contacts and deals and updates your records, even on the free tools. It deletes nothing, and every change waits for your go-ahead.",
+          "fr": "Si ton suivi commercial vit dans HubSpot, branche ton assistant dessus. Il lit contacts et transactions et met tes fiches à jour, même avec les outils gratuits. Il ne supprime rien, et toute modification attend ton accord.",
+          "en": "If your sales follow-up lives in HubSpot, plug your assistant into it. It reads contacts and deals and updates your records, even on the free tools. It deletes nothing, and every change waits for your go-ahead.",
           "source": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server"
         },
         "intro": {
-          "fr": "Un CRM, c'est un carnet d'adresses avec mauvaise conscience : on sait qu'il faudrait noter chaque appel, et on ne le fait jamais. Avec ton assistant branché sur HubSpot, tu dictes la note en une phrase. Et « où en est ce devis ? » trouve sa réponse sans fouiller. Il voit ce que tu vois, pas plus, et il ne supprime rien. Reste à garder la main sur ce qu'il écrit, et à savoir quelles portes lui sont fermées.",
-          "en": "A CRM is an address book with a guilty conscience: you know every call should be logged, and it never is. With your assistant plugged into HubSpot, you dictate the note in one sentence. And “where's that quote at?” gets answered without digging. It sees what you see, nothing more, and it deletes nothing. What's left is keeping an eye on what it writes, and knowing which doors stay shut."
+          "fr": "Un CRM, c'est un carnet d'adresses avec mauvaise conscience. On sait qu'il faudrait noter chaque appel, et on ne le fait jamais. Avec ton assistant branché sur HubSpot, tu dictes la note en une phrase. Et « où en est ce devis ? » trouve sa réponse sans fouiller. Il voit ce que tu vois, pas plus, et il ne supprime rien. Reste à garder la main sur ce qu'il écrit, et à savoir quelles portes lui sont fermées.",
+          "en": "A CRM is an address book with a guilty conscience. You know every call should be logged, and it never is. With your assistant plugged into HubSpot, you dictate the note in one sentence. And “where's that quote at?” gets answered without digging. It sees what you see, nothing more, and it deletes nothing. What's left is keeping an eye on what it writes, and knowing which doors stay shut."
         },
         "situations": [
           {
@@ -6358,7 +6358,7 @@
               "fr": "Conversations illisibles ?",
               "en": "Conversations unreadable?"
             },
-            "fr": "Si l'option « Données sensibles » est activée sur le compte, il ne peut plus lire les conversations de la boîte de réception.",
+            "fr": "Si l'option « Données sensibles » est activée sur le compte, il ne peut plus lire les conversations. Cela concerne la boîte de réception.",
             "en": "If Sensitive Data is turned on for the account, it can no longer read inbox conversations.",
             "workaround": {
               "fr": "Pour résumer un échange avec un client, ouvre la conversation dans HubSpot et colle l'essentiel dans ta demande.",
@@ -6581,7 +6581,7 @@
           "client": "claude",
           "type": "steps",
           "value": {
-            "fr": "Personnaliser > Connecteurs > Découvrir > cherche Make, clique sur + ; dans l'écran d'autorisation, choisis l'organisation et les périmètres ; clique sur Autoriser.",
+            "fr": "Personnaliser > Connecteurs > Découvrir > cherche Make, clique sur +. Dans l'écran d'autorisation, choisis l'organisation et les périmètres. Clique sur Autoriser.",
             "en": "Customize > Connectors > Discover > search Make, click +; select Organization and scopes on the consent screen; click Allow"
           }
         },
@@ -6656,13 +6656,13 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Si tu as déjà des scénarios Make qui tournent, branche ton assistant dessus : il les lance en une phrase, sur tous les forfaits. Sans scénario prêt, il n'a rien à lancer, et pour qu'il les modifie il faut un forfait payant.",
-          "en": "If you already have Make scenarios running, plug your assistant into it: it runs them in one sentence, on every plan. With no scenario ready, it has nothing to run, and letting it edit them takes a paid plan.",
+          "fr": "Si tu as déjà des scénarios Make qui tournent, branche ton assistant dessus. Il les lance en une phrase, sur tous les forfaits. Sans scénario prêt, il n'a rien à lancer, et pour qu'il les modifie il faut un forfait payant.",
+          "en": "If you already have Make scenarios running, plug your assistant into it. It runs them in one sentence, on every plan. With no scenario ready, it has nothing to run, and letting it edit them takes a paid plan.",
           "source": "https://help.make.com/make-mcp-server"
         },
         "intro": {
-          "fr": "Make, c'est l'atelier où tu as bricolé tes automatisations un dimanche, et que tu n'oses plus trop rouvrir. Le serveur MCP en fait une télécommande : ton assistant appuie sur le bouton à ta place et transmet les bonnes infos au scénario. Mais il n'appuie que sur les boutons que tu as préparés, et il les comprend aussi bien que tu les as décrits. Voici comment lui faciliter la tâche.",
-          "en": "Make is the workshop where you tinkered with your automations one Sunday, and which you'd rather not reopen. The MCP server turns it into a remote control: your assistant presses the button for you and hands over the right details. But it only presses the buttons you've prepared, and it understands them only as well as you've described them. Here's how to make its job easy."
+          "fr": "Make, c'est l'atelier où tu as bricolé tes automatisations un dimanche, et que tu n'oses plus trop rouvrir. Le serveur MCP en fait une télécommande. Ton assistant appuie sur le bouton à ta place et transmet les bonnes infos au scénario. Mais il n'appuie que sur les boutons que tu as préparés. Il les comprend aussi bien que tu les as décrits. Voici comment lui faciliter la tâche.",
+          "en": "Make is the workshop where you tinkered with your automations one Sunday, and which you'd rather not reopen. The MCP server turns it into a remote control. Your assistant presses the button for you and hands over the right details. But it only presses the buttons you've prepared, and it understands them only as well as you've described them. Here's how to make its job easy."
         },
         "situations": [
           {
@@ -6776,7 +6776,7 @@
             "fr": "Des utilisateurs de ChatGPT signalent une connexion qui fonctionne, mais des scénarios qui ne s'exécutent jamais.",
             "en": "ChatGPT users report a working connection, but scenarios that never run.",
             "workaround": {
-              "fr": "Vérifie que le scénario est actif et « à la demande », donne-lui une description, puis regarde son historique dans Make.",
+              "fr": "Vérifie que le scénario est actif et « à la demande ». Donne-lui une description, puis regarde son historique dans Make.",
               "en": "Check the scenario is active and “on demand”, give it a description, then look at its history in Make."
             },
             "source": "https://community.make.com/t/make-mcp-server-chatgpt-mcp-app-connects-but-scenarios-never-execute/102464",
@@ -6788,7 +6788,7 @@
               "fr": "Ta configuration à la main bloque ?",
               "en": "Your hand-edited config is stuck?"
             },
-            "fr": "Un utilisateur de Claude Desktop qui avait ajouté Make à la main dans le fichier de configuration se heurtait à une erreur d'autorisation.",
+            "fr": "Un utilisateur de Claude Desktop avait ajouté Make à la main dans le fichier de configuration. Il se heurtait à une erreur d'autorisation.",
             "en": "A Claude Desktop user who had added Make by hand to the config file kept hitting an authorisation error.",
             "workaround": {
               "fr": "Retire Make du fichier de configuration, puis ajoute-le depuis Claude en te connectant à ton compte.",
@@ -6855,8 +6855,8 @@
       ],
       "tech_notes": [
         {
-          "fr": "Au-delà de 25 secondes, l'assistant n'attend plus la réponse, mais le scénario continue jusqu'à 40 minutes dans Make : demande le résultat ensuite.",
-          "en": "Past 25 seconds the assistant stops waiting for the answer, but the scenario keeps running for up to 40 minutes in Make: ask for the result afterwards."
+          "fr": "Au-delà de 25 secondes, l'assistant n'attend plus la réponse. Le scénario continue pourtant jusqu'à 40 minutes dans Make : demande le résultat ensuite.",
+          "en": "Past 25 seconds the assistant stops waiting for the answer. The scenario keeps running for up to 40 minutes in Make, so ask for the result afterwards."
         }
       ],
       "host_name": "Make"
@@ -6924,7 +6924,7 @@
           },
           "icon": "admin",
           "fr": "En Enterprise, l'administrateur l'ouvre à toute l'organisation ou à certaines équipes, dans Paramètres d'administration › Apps et intégrations › MCP.",
-          "en": "On Enterprise, the admin opens it to the whole organisation or some teams, under Admin settings › Apps and integrations › MCP."
+          "en": "On Enterprise, the admin opens it to the whole organisation or some teams. The setting is under Admin settings › Apps and integrations › MCP."
         }
       ],
       "plan_words": {
@@ -7382,8 +7382,8 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Tes ateliers et tes plans de projet vivent dans Miro ? Branche ton assistant dessus, même en gratuit : il résume tes tableaux et pose un premier jet de cadres et de notes. Il peut aussi les partager, alors garde la main sur ces actions-là.",
-          "en": "Do your workshops and project plans live in Miro? Plug your assistant into it, even on the free plan. It sums up your boards and lays down a first draft of frames and notes. It can also share them, so keep those actions in your own hands.",
+          "fr": "Si tes ateliers et tes plans de projet vivent dans Miro, branche ton assistant dessus, même en gratuit. Il résume tes tableaux et pose un premier jet de cadres et de notes. Il peut aussi les partager, alors garde la main sur ces actions-là.",
+          "en": "If your workshops and project plans live in Miro, plug your assistant into it, even on the free plan. It sums up your boards and lays down a first draft of frames and notes. It can also share them, so keep those actions in your own hands.",
           "source": "https://developers.miro.com/docs/miro-mcp"
         },
         "intro": {
@@ -7449,7 +7449,7 @@
               "fr": "Colle l'adresse du tableau",
               "en": "Paste the board's address"
             },
-            "fr": "Donne l'adresse complète du tableau dans ta demande : c'est le remède que Miro conseille contre le « tableau introuvable ».",
+            "fr": "Donne l'adresse complète du tableau dans ta demande. C'est le remède que Miro conseille contre le « tableau introuvable ».",
             "en": "Put the board's full address in your request: it's Miro's own cure for “board not found”.",
             "source": "https://developers.miro.com/docs/miro-mcp-server-frequently-asked-questions",
             "community": false,
@@ -7484,7 +7484,7 @@
               "fr": "Il peut partager tes tableaux",
               "en": "It can share your boards"
             },
-            "fr": "Il peut donner accès à un tableau ou à un espace et changer les rôles, et Miro ne mentionne aucune confirmation de son côté.",
+            "fr": "Il peut donner accès à un tableau ou à un espace et changer les rôles. Miro ne mentionne aucune confirmation de son côté.",
             "en": "It can grant access to a board or space and change roles, and Miro mentions no confirmation on its side.",
             "workaround": {
               "fr": "Fais tes partages toi-même dans Miro, surtout avec un client, et n'accepte jamais ces actions sans les lire.",
@@ -7499,8 +7499,8 @@
               "fr": "Un tableau renvoie une erreur ?",
               "en": "A board returns an error?"
             },
-            "fr": "Il n'est connecté qu'à une équipe : un tableau d'une autre équipe renvoie une erreur, et se connecter ailleurs remplace la connexion précédente.",
-            "en": "It's connected to one team only: a board from another team returns an error, and signing in elsewhere replaces the previous connection.",
+            "fr": "Il n'est connecté qu'à une équipe. Un tableau d'une autre équipe renvoie une erreur, et se connecter ailleurs remplace la connexion précédente.",
+            "en": "It's connected to one team only. A board from another team returns an error, and signing in elsewhere replaces the previous connection.",
             "workaround": {
               "fr": "Reconnecte-toi en ouvrant un tableau de la bonne équipe avant de passer d'un client à l'autre.",
               "en": "Sign in again while viewing a board from the right team before switching between clients."
@@ -7514,10 +7514,10 @@
               "fr": "Il s'arrête sans raison visible ?",
               "en": "It stops for no visible reason?"
             },
-            "fr": "Chaque action compte dans une enveloppe quotidienne, et hors Enterprise tu ne vois pas où tu en es avant d'être bloqué.",
+            "fr": "Chaque action compte dans une enveloppe quotidienne. Hors Enterprise, tu ne vois pas où tu en es avant d'être bloqué.",
             "en": "Every action counts against a daily allowance, and outside Enterprise you can't see where you stand until you're blocked.",
             "workaround": {
-              "fr": "Vise juste avec une demande précise par cadre plutôt que dix essais ; une fois bloqué, attends la remise à zéro du lendemain.",
+              "fr": "Vise juste avec une demande précise par cadre plutôt que dix essais. Une fois bloqué, attends la remise à zéro du lendemain.",
               "en": "Aim precisely, one clear request per frame rather than ten attempts; once blocked, wait for the next day's reset."
             },
             "source": "https://developers.miro.com/docs/mcp-usage-and-daily-limits",
@@ -7617,7 +7617,7 @@
       "host_tool": "notion",
       "category": "organization",
       "summary": {
-        "fr": "Le serveur officiel de Notion donne à ton assistant l'accès à tes pages, bases de données, commentaires, fichiers et agenda Notion. Il peut lire, créer, modifier et mettre à la corbeille, toujours dans la limite de tes droits. Le connecteur, c'est le lien entre ton assistant et Notion.",
+        "fr": "Le serveur officiel de Notion donne à ton assistant l'accès à tes pages et bases de données. Il couvre aussi les commentaires, les fichiers et l'agenda Notion. Il peut lire, créer, modifier et mettre à la corbeille, toujours dans la limite de tes droits. Le connecteur, c'est le lien entre ton assistant et Notion.",
         "en": "Notion's official server gives your assistant access to your Notion pages, databases, comments, files and calendar. It can read, create, edit and move things to trash, always within your own permissions. The connector is the link between your assistant and Notion."
       },
       "card": {
@@ -9828,8 +9828,8 @@
       "host_tool": "shopify",
       "category": "nocode-web",
       "summary": {
-        "fr": "Shopify propose des intégrations officielles pour Claude, ChatGPT, Gemini, Copilot et d'autres assistants : lire commandes et statistiques, créer produits, collections et réductions, modifier un thème. Remboursements, paiements et réglages de la boutique restent bloqués, même avec l'accès en écriture. Le connecteur, c'est le lien entre ton assistant et Shopify.",
-        "en": "Shopify offers official integrations for Claude, ChatGPT, Gemini, Copilot and other assistants: read orders and analytics, create products, collections and discounts, edit a theme. Refunds, payments and store settings stay blocked, even with write access. The connector is the link between your assistant and Shopify."
+        "fr": "Shopify propose des intégrations officielles pour Claude, ChatGPT, Gemini, Copilot et d'autres assistants. Elles lisent les commandes et les statistiques. Elles créent produits, collections et réductions, et modifient un thème. Remboursements, paiements et réglages de la boutique restent bloqués, même avec l'accès en écriture. Le connecteur, c'est le lien entre ton assistant et Shopify.",
+        "en": "Shopify offers official integrations for Claude, ChatGPT, Gemini, Copilot and other assistants. They read orders and analytics. They create products, collections and discounts, and edit a theme. Refunds, payments and store settings stay blocked, even with write access. The connector is the link between your assistant and Shopify."
       },
       "card": {
         "fr": "Ventes en une question, sans accès aux paiements.",
@@ -9886,7 +9886,7 @@
             "en": "What it never does"
           },
           "icon": "limit",
-          "fr": "Il ne peut ni rembourser, ni annuler ou encaisser une commande, ni toucher au forfait, aux paiements, aux taxes ou aux domaines.",
+          "fr": "Il ne peut ni rembourser, ni annuler ou encaisser une commande. Il ne touche ni au forfait, ni aux paiements, ni aux taxes, ni aux domaines.",
           "en": "It cannot refund, cancel or capture an order, nor touch your plan, payments, taxes or domains."
         },
         {
@@ -10297,13 +10297,13 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Si tu vends avec Shopify, branche ton assistant dessus : commandes, stocks, produits et codes de réduction se gèrent depuis la conversation. Remboursements, paiements et réglages de la boutique lui restent interdits, ce qui rend l'essai plutôt reposant.",
-          "en": "If you sell with Shopify, plug your assistant into it: orders, stock, products and discount codes can be handled from the chat. Refunds, payments and store settings stay off-limits, which makes trying it fairly relaxing.",
+          "fr": "Si tu vends avec Shopify, branche ton assistant dessus. Commandes, stocks, produits et codes de réduction se gèrent depuis la conversation. Remboursements, paiements et réglages de la boutique lui restent interdits, ce qui rend l'essai plutôt reposant.",
+          "en": "If you sell with Shopify, plug your assistant into it. Orders, stock, products and discount codes can be handled from the chat. Refunds, payments and store settings stay off-limits, which makes trying it fairly relaxing.",
           "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/considerations"
         },
         "intro": {
-          "fr": "Une boutique Shopify, c'est un deuxième métier qu'on exerce le soir. Il y a les fiches produits, les stocks, les codes promo, et ce tableau de bord qu'on ouvre en se promettant de le comprendre un jour. Ton assistant branché dessus répond aux questions simples et prend les petites corvées. Bonne nouvelle : Shopify lui interdit de toucher à l'argent. Moins bonne : ce qu'il change dans tes produits, c'est toi qui en réponds.",
-          "en": "A Shopify store is a second job you do in the evenings: product pages, stock, promo codes, and that dashboard you open promising yourself you'll understand it one day. Your assistant, plugged in, answers the simple questions and takes on the small chores. Good news: Shopify won't let it touch the money. Less good: whatever it changes in your products, you answer for."
+          "fr": "Une boutique Shopify, c'est un deuxième métier qu'on exerce le soir. Il y a les fiches produits, les stocks et les codes promo. Il y a aussi ce tableau de bord qu'on ouvre en se promettant de le comprendre un jour. Ton assistant branché dessus répond aux questions simples et prend les petites corvées. Bonne nouvelle : Shopify lui interdit de toucher à l'argent. Moins bonne : ce qu'il change dans tes produits, c'est toi qui en réponds.",
+          "en": "A Shopify store is a second job you do in the evenings. There are product pages, stock and promo codes. There is also that dashboard you open promising yourself you'll understand it one day. Your assistant, plugged in, answers the simple questions and takes on the small chores. Good news: Shopify won't let it touch the money. Less good: whatever it changes in your products, you answer for."
         },
         "situations": [
           {
@@ -10415,7 +10415,7 @@
               "en": "It acts on the wrong store?"
             },
             "fr": "Une seule boutique est branchée à la fois, et une conversation commencée avant un changement peut garder l'ancienne.",
-            "en": "Only one store is connected at a time, and a chat started before a switch can keep using the old one.",
+            "en": "Only one store is connected at a time. A chat started before a switch can keep using the old one.",
             "workaround": {
               "fr": "Demande-lui quelle boutique est connectée, et ouvre une nouvelle conversation après chaque changement.",
               "en": "Ask it which store is connected, and open a new chat after every switch."
@@ -10429,7 +10429,7 @@
               "fr": "Il te redemande de te connecter ?",
               "en": "It keeps asking you to sign in?"
             },
-            "fr": "Un utilisateur gérant deux boutiques signale qu'après un changement, chaque action réclamait une nouvelle autorisation, sans que la reconnexion règle rien.",
+            "fr": "Un utilisateur gérant deux boutiques signale un souci après un changement de boutique. Chaque action réclamait une nouvelle autorisation, sans que la reconnexion règle rien.",
             "en": "One user running two stores reports that after a switch, every action asked for re-authorisation, and reconnecting fixed nothing.",
             "workaround": {
               "fr": "Si la connexion ne revient pas, contacte le support d'Anthropic, que Shopify désigne pour les problèmes d'accès au connecteur.",
@@ -10684,8 +10684,8 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Si tes clients t'écrivent dans Slack, branche ton assistant dessus pour retrouver un fil ou un fichier sans fouiller pendant dix minutes. Garde l'envoi sous ton approbation : l'assistant peut écrire dans n'importe quelle conversation, en ton nom.",
-          "en": "If your clients write to you in Slack, plug your assistant into it to find a thread or a file without ten minutes of scrolling. Keep sending behind your approval: the assistant can post in any conversation, under your name.",
+          "fr": "Si tes clients t'écrivent dans Slack, branche ton assistant dessus. Il retrouve un fil ou un fichier sans que tu fouilles pendant dix minutes. Garde l'envoi sous ton approbation : l'assistant peut écrire dans n'importe quelle conversation, en ton nom.",
+          "en": "If your clients write to you in Slack, plug your assistant into it. It finds a thread or a file without ten minutes of scrolling. Keep sending behind your approval: the assistant can post in any conversation, under your name.",
           "source": "https://docs.slack.dev/ai/slack-mcp-server/"
         },
         "intro": {
@@ -10939,7 +10939,7 @@
       },
       "not_for": {
         "fr": "Tu veux confier tes virements à l'assistant : le serveur est en bêta et chaque envoi d'argent attend ta confirmation.",
-        "en": "You want the assistant to handle your transfers: the server is in beta and every money transfer waits for your confirmation."
+        "en": "You want the assistant to handle your transfers. The server is in beta and every money transfer waits for your confirmation."
       },
       "control": [
         {
@@ -11447,8 +11447,8 @@
           "source": "https://docs.stripe.com/mcp"
         },
         {
-          "fr": "Si tu passes par une clé (Claude Code, Codex), crée une clé d'agent limitée aux droits utiles et garde-la hors de la conversation.",
-          "en": "If you connect with a key (Claude Code, Codex), create an agent key limited to the rights you need and keep it out of the chat."
+          "fr": "Si tu passes par une clé (Claude Code, Codex), crée une clé d'agent limitée aux droits utiles. Garde-la hors de la conversation.",
+          "en": "If you connect with a key (Claude Code, Codex), create an agent key limited to the rights you need. Keep it out of the chat."
         }
       ],
       "host_name": "Stripe"
@@ -11461,8 +11461,8 @@
       "host_tool": "tally",
       "category": "communication",
       "summary": {
-        "fr": "Le serveur officiel de Tally, en bêta, permet à ton assistant de créer un formulaire à partir d'une description, de le modifier, de le publier et de lire les réponses. Il ne peut supprimer ni formulaire ni réponse, et il est gratuit sur tous les forfaits.",
-        "en": "Tally's official server, in beta, lets your assistant create a form from a description, edit it, publish it and read responses. It cannot delete forms or responses, and it is free on every plan."
+        "fr": "Le serveur officiel de Tally, en bêta, permet à ton assistant de créer un formulaire à partir d'une description. Il peut aussi le modifier, le publier et lire les réponses. Il ne peut supprimer ni formulaire ni réponse, et il est gratuit sur tous les forfaits.",
+        "en": "Tally's official server, in beta, lets your assistant create a form from a description. It can also edit it, publish it and read responses. It cannot delete forms or responses, and it is free on every plan."
       },
       "card": {
         "fr": "Un formulaire de devis monté en une phrase.",
@@ -11595,7 +11595,7 @@
         "no_delete"
       ],
       "tools_note": {
-        "fr": "Tally décrit ce que fait le serveur (créer, modifier, publier un formulaire ; lister les formulaires ; lire les réponses) sans nommer ses outils.",
+        "fr": "Tally décrit ce que fait le serveur : créer, modifier et publier un formulaire, lister les formulaires, lire les réponses. Il ne nomme pas ses outils.",
         "en": "Tally describes what the server does (create, edit, publish a form; list forms; read responses) without naming its tools."
       },
       "install": [
@@ -11664,12 +11664,12 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Si tu recueilles demandes de devis, inscriptions ou avis avec Tally, branche ton assistant dessus : il monte un formulaire à partir d'une phrase et lit les réponses pour toi. Il ne supprime rien, mais il est encore en bêta : relis avant de publier.",
-          "en": "If you collect quote requests, sign-ups or feedback with Tally, plug your assistant into it: it builds a form from one sentence and reads the responses for you. It deletes nothing, but it's still in beta: review before publishing.",
+          "fr": "Si tu recueilles demandes de devis, inscriptions ou avis avec Tally, branche ton assistant dessus. Il monte un formulaire à partir d'une phrase et lit les réponses pour toi. Il ne supprime rien, mais il est encore en bêta : relis avant de publier.",
+          "en": "If you collect quote requests, sign-ups or feedback with Tally, plug your assistant into it. It builds a form from one sentence and reads the responses for you. It deletes nothing, but it's still in beta: review before publishing.",
           "source": "https://developers.tally.so/api-reference/mcp"
         },
         "intro": {
-          "fr": "Créer un formulaire, ce n'est jamais long… jusqu'à ce qu'on hésite vingt minutes entre « Budget » et « Fourchette de budget ». Avec Tally branché, tu décris ce que tu veux et l'assistant construit le formulaire en brouillon. Il sait aussi lire les réponses et en tirer les grandes lignes. Il ne peut rien supprimer, ce qui rassure ; il reste en bêta, ce qui invite à relire.",
+          "fr": "Créer un formulaire, ce n'est jamais long… Jusqu'à ce qu'on hésite vingt minutes entre « Budget » et « Fourchette de budget ». Avec Tally branché, tu décris ce que tu veux et l'assistant construit le formulaire en brouillon. Il sait aussi lire les réponses et en tirer les grandes lignes. Il ne peut rien supprimer, ce qui rassure ; il reste en bêta, ce qui invite à relire.",
           "en": "Building a form never takes long… until you spend twenty minutes choosing between “Budget” and “Budget range”. With Tally plugged in, you describe what you want and the assistant builds the form as a draft. It can also read the responses and pull out the main points. It can't delete anything, which is reassuring; it's still in beta, which is a good reason to review."
         },
         "situations": [
@@ -11766,7 +11766,7 @@
               "fr": "Le style a changé en ligne ?",
               "en": "The style changed live?"
             },
-            "fr": "Sur un formulaire en ligne, les changements de questions attendent la publication, mais ceux des réglages et du style s'appliquent immédiatement.",
+            "fr": "Sur un formulaire en ligne, les changements de questions attendent la publication. Ceux des réglages et du style s'appliquent immédiatement.",
             "en": "On a live form, question changes wait for publishing, but settings and styling changes apply immediately.",
             "workaround": {
               "fr": "Teste tes changements de style sur une copie plutôt que sur le formulaire que tes clients remplissent.",
@@ -11861,7 +11861,7 @@
       "host_tool": "webflow",
       "category": "nocode-web",
       "summary": {
-        "fr": "Le serveur officiel de Webflow laisse ton assistant lire et modifier ton site (pages, styles, composants, CMS, fichiers), puis le publier en ligne. Les droits se donnent site par site, par le propriétaire ou un administrateur. Le connecteur, c'est le lien entre ton assistant et Webflow.",
+        "fr": "Le serveur officiel de Webflow laisse ton assistant lire et modifier ton site : pages, styles, composants, CMS, fichiers. Il peut ensuite le publier en ligne. Les droits se donnent site par site, par le propriétaire ou un administrateur. Le connecteur, c'est le lien entre ton assistant et Webflow.",
         "en": "Webflow's official server lets your assistant read and edit your site (pages, styles, components, CMS, assets), then publish it live. Access is granted site by site, by the owner or an admin. The connector is the link between your assistant and Webflow."
       },
       "card": {
@@ -12211,8 +12211,8 @@
           "client": "claude",
           "type": "steps",
           "value": {
-            "fr": "Utilise le connecteur Webflow : clique sur + dans la conversation, puis « Ajouter des connecteurs », cherche « Webflow », clique sur Connecter, accorde l'accès, choisis les sites ou espaces de travail, puis « Autoriser l'application ».",
-            "en": "Use the Webflow connector: click + in chat, then 'Add connectors', search 'Webflow', click Connect, grant access, select sites/Workspaces, 'Authorize App'"
+            "fr": "Utilise le connecteur Webflow. Clique sur + dans la conversation, puis « Ajouter des connecteurs », et cherche « Webflow ». Clique sur Connecter, accorde l'accès et choisis les sites ou espaces de travail. Termine par « Autoriser l'application ».",
+            "en": "Use the Webflow connector. Click + in chat, then 'Add connectors', and search 'Webflow'. Click Connect, grant access and select sites/Workspaces. Finish with 'Authorize App'."
           }
         },
         {
@@ -12292,12 +12292,12 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Si tes sites ou ceux de tes clients tournent sur Webflow, branche ton assistant dessus pour le CMS, les audits et les petites retouches. Publier reste l'acte à surveiller : demande toujours de voir ce qui a changé avant la mise en ligne.",
-          "en": "If your sites or your clients' run on Webflow, plug your assistant into it for the CMS, audits and small fixes. Publishing is the step to watch: always ask to see what changed before going live.",
+          "fr": "Si tes sites ou ceux de tes clients tournent sur Webflow, branche ton assistant dessus. Il aide pour le CMS, les audits et les petites retouches. Publier reste l'acte à surveiller : demande toujours de voir ce qui a changé avant la mise en ligne.",
+          "en": "If your sites or your clients' run on Webflow, plug your assistant into it. It helps with the CMS, audits and small fixes. Publishing is the step to watch: always ask to see what changed before going live.",
           "source": "https://developers.webflow.com/mcp/tools/data-tools"
         },
         "intro": {
-          "fr": "Webflow, c'est le site que le client « veut juste mettre à jour un petit peu », de préférence vendredi à 18 h. Une fois Webflow branché, ton assistant range le CMS, ajoute des articles en brouillon, traque les liens cassés. Il peut aussi supprimer des fichiers et publier le site entier. Le bon réflexe : brouillon, relecture, et seulement ensuite la mise en ligne.",
+          "fr": "Webflow, c'est le site que le client « veut juste mettre à jour un petit peu ». De préférence vendredi à 18 h. Une fois Webflow branché, ton assistant range le CMS, ajoute des articles en brouillon, traque les liens cassés. Il peut aussi supprimer des fichiers et publier le site entier. Le bon réflexe : brouillon, relecture, et seulement ensuite la mise en ligne.",
           "en": "Webflow is the site the client “just wants to update a little”, ideally on Friday at 6 pm. With Webflow plugged in, your assistant tidies the CMS, adds draft posts and hunts down broken links. It can also delete assets and publish the whole site. The right habit: draft, review, and only then go live."
         },
         "situations": [
@@ -12359,7 +12359,7 @@
               "fr": "CMS en lot, avec aperçu",
               "en": "Bulk CMS, with a preview"
             },
-            "fr": "Pour modifier beaucoup d'éléments d'un coup, la mise à jour en lot vérifie les données, montre les différences et demande confirmation.",
+            "fr": "Pour modifier beaucoup d'éléments d'un coup, utilise la mise à jour en lot. Elle vérifie les données, montre les différences et demande confirmation.",
             "en": "To change many items at once, the bulk update checks the data, shows the differences and asks for confirmation.",
             "source": "https://developers.webflow.com/mcp/reference/skills",
             "community": false,
@@ -12394,7 +12394,7 @@
               "fr": "Publier, c'est tout publier",
               "en": "Publishing publishes everything"
             },
-            "fr": "La publication du site met en ligne toutes les dernières modifications, y compris celles en cours, et Webflow ne décrit aucune étape de confirmation.",
+            "fr": "La publication du site met en ligne toutes les dernières modifications, y compris celles en cours. Webflow ne décrit aucune étape de confirmation.",
             "en": "Publishing the site makes all the latest changes live, unfinished ones included, and Webflow describes no confirmation step.",
             "workaround": {
               "fr": "Passe par la publication en deux temps et lis la liste des changements avant d'accepter.",
@@ -12515,8 +12515,8 @@
       "host_tool": "zapier",
       "category": "automation",
       "summary": {
-        "fr": "Zapier MCP met à la portée de ton assistant les actions de milliers d'applications connectées à ton compte Zapier : chercher, créer, envoyer. Tu choisis les actions exposées, et chaque action réussie consomme deux tâches du forfait.",
-        "en": "Zapier MCP puts the actions of thousands of apps connected to your Zapier account within your assistant's reach: search, create, send. You choose the actions exposed, and each successful action uses two tasks from your plan."
+        "fr": "Zapier MCP met à la portée de ton assistant les actions de milliers d'applications connectées à ton compte Zapier. Il peut chercher, créer, envoyer. Tu choisis les actions exposées, et chaque action réussie consomme deux tâches du forfait.",
+        "en": "Zapier MCP puts the actions of thousands of apps connected to your Zapier account within your assistant's reach. It can search, create, send. You choose the actions exposed, and each successful action uses two tasks from your plan."
       },
       "card": {
         "fr": "Tes outils sans serveur MCP, branchés via Zapier.",
@@ -12524,7 +12524,7 @@
       },
       "meta_description": {
         "fr": "Zapier dans Claude ou ChatGPT, le passe-partout des outils sans serveur : une relance client, un tableur à jour. Chaque action puise dans tes tâches.",
-        "en": "Zapier in Claude or ChatGPT, a master key for tools with no server: a client follow-up sent, a sheet kept up to date. Each action uses your Zapier tasks."
+        "en": "Zapier in Claude or ChatGPT, a master key for tools with no server. A client follow-up sent, a sheet kept up to date. Each action uses your Zapier tasks."
       },
       "examples": [
         {
@@ -12750,8 +12750,8 @@
         }
       ],
       "tools_note": {
-        "fr": "Ce sont les outils du serveur ; les actions des applications (envoyer un e-mail, créer une tâche…) passent par les deux outils d'exécution, selon ce que tu actives. Les outils de workflow, en accès anticipé, ne sont pas listés.",
-        "en": "These are the server's own tools; app actions (send an email, create a task…) go through the two run tools, depending on what you enable. Workflow tools, in early access, are not listed."
+        "fr": "Ce sont les outils du serveur. Les actions des applications passent par les deux outils d'exécution, selon ce que tu actives. Par exemple : envoyer un e-mail, créer une tâche. Les outils de workflow, en accès anticipé, ne sont pas listés.",
+        "en": "These are the server's own tools. App actions (send an email, create a task…) go through the two run tools, depending on what you enable. Workflow tools, in early access, are not listed."
       },
       "install": [
         {
@@ -12833,13 +12833,13 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Si tes outils n'ont pas leur propre serveur, Zapier sert de passe-partout : e-mail, tableur, gestion de projet, depuis la conversation. Chaque action réussie puise dans tes tâches Zapier, alors fige ce qui doit l'être et surveille le compteur.",
-          "en": "If your tools have no server of their own, Zapier works as a master key: email, spreadsheet, project management, from the chat. Each successful action draws on your Zapier tasks, so lock what needs locking and watch the counter.",
+          "fr": "Si tes outils n'ont pas leur propre serveur, Zapier sert de passe-partout. E-mail, tableur, gestion de projet : tout passe depuis la conversation. Chaque action réussie puise dans tes tâches Zapier, alors fige ce qui doit l'être et surveille le compteur.",
+          "en": "If your tools have no server of their own, Zapier works as a master key. Email, spreadsheet, project management: all from the chat. Each successful action draws on your Zapier tasks, so lock what needs locking and watch the counter.",
           "source": "https://docs.zapier.com/mcp/overview/usage"
         },
         "intro": {
-          "fr": "Zapier, c'est le couteau suisse du freelance : il y a une lame pour presque tout, et on finit toujours par se demander ce que fait celle-là. Branché à ton assistant, il lui donne accès aux actions de tes applis connectées : envoyer, créer, chercher. Pratique, mais chaque action compte, au sens propre. Quelques réglages évitent les mauvaises surprises, côté envois comme côté facture.",
-          "en": "Zapier is the freelancer's Swiss army knife: there's a blade for almost everything, and you always end up wondering what that one does. Plugged into your assistant, it opens up the actions of your connected apps: send, create, search. Handy, but every action counts, literally. A few settings spare you nasty surprises, both in what gets sent and on the bill."
+          "fr": "Zapier, c'est le couteau suisse du freelance. Il y a une lame pour presque tout, et on finit toujours par se demander ce que fait celle-là. Branché à ton assistant, il lui donne accès aux actions de tes applis connectées : envoyer, créer, chercher. Pratique, mais chaque action compte, au sens propre. Quelques réglages évitent les mauvaises surprises, côté envois comme côté facture.",
+          "en": "Zapier is the freelancer's Swiss army knife. There's a blade for almost everything, and you always end up wondering what that one does. Plugged into your assistant, it opens up the actions of your connected apps: send, create, search. Handy, but every action counts, literally. A few settings spare you nasty surprises, both in what gets sent and on the bill."
         },
         "situations": [
           {
@@ -12935,7 +12935,7 @@
               "fr": "Ta limite de tâches est dépassée ?",
               "en": "Over your task limit?"
             },
-            "fr": "Un utilisateur a dépassé sa limite sans comprendre pourquoi : les appels de l'assistant ne figuraient pas dans le graphique habituel de ses Zaps.",
+            "fr": "Un utilisateur a dépassé sa limite sans comprendre pourquoi. Les appels de l'assistant ne figuraient pas dans le graphique habituel de ses Zaps.",
             "en": "One user went over their limit without understanding why: the assistant's calls weren't in the usual Zap usage chart.",
             "workaround": {
               "fr": "Suis le compteur des tâches MCP dans les réglages de facturation et d'usage.",
@@ -12950,7 +12950,7 @@
               "fr": "Les actions échouent sur une erreur ?",
               "en": "Actions fail with an error?"
             },
-            "fr": "Une fois la limite de tâches atteinte, les actions échouent sur une erreur jusqu'au prochain cycle, sauf si la facturation à l'usage est activée.",
+            "fr": "Une fois la limite de tâches atteinte, les actions échouent sur une erreur jusqu'au prochain cycle. La facturation à l'usage évite cet arrêt, si elle est activée.",
             "en": "Once the task limit is reached, actions fail with an error until the next cycle, unless pay-per-task is on.",
             "workaround": {
               "fr": "Attends le renouvellement, change de forfait, ou fais l'action à la main en attendant.",
@@ -14378,7 +14378,7 @@
         }
       ],
       "requires": {
-        "fr": "Dans Claude : le réglage « Créer et modifier des fichiers (Create and edit files) » activé (Paramètres > Capacités ; Settings > Capabilities). Free, Pro et Max : tu l'actives toi-même ; Team et Enterprise : ton administrateur.",
+        "fr": "Dans Claude, le réglage « Créer et modifier des fichiers (Create and edit files) » doit être activé. Tu le trouves dans Paramètres > Capacités (Settings > Capabilities). Free, Pro et Max : tu l'actives toi-même ; Team et Enterprise : ton administrateur.",
         "en": "In Claude: the “Create and edit files” setting turned on (Settings > Capabilities). Free, Pro and Max: you turn it on yourself; Team and Enterprise: your administrator."
       },
       "verified_on": "2026-11-26",
@@ -14521,8 +14521,8 @@
               "fr": "Précise le format voulu",
               "en": "Say the format you want"
             },
-            "fr": "Dis si c'est une proposition, un devis ou un rapport, et qui le lira : l'assistant choisit la mise en page en conséquence.",
-            "en": "Say whether it is a proposal, a quote or a report, and who will read it: the assistant picks the layout accordingly.",
+            "fr": "Dis si c'est une proposition, un devis ou un rapport, et qui le lira. L'assistant choisit la mise en page en conséquence.",
+            "en": "Say whether it is a proposal, a quote or a report, and who will read it. The assistant picks the layout accordingly.",
             "source": "https://github.com/anthropics/skills/tree/main/skills/docx",
             "icon": "brief"
           },
@@ -14532,7 +14532,7 @@
               "en": "Reread before sending"
             },
             "fr": "Le skill vérifie le rendu en images, mais c'est toi qui connais ton client : ouvre le fichier et relis-le.",
-            "en": "The skill checks the rendering as images, but you are the one who knows your client: open the file and reread it.",
+            "en": "The skill checks the rendering as images. But you are the one who knows your client, so open the file and reread it.",
             "source": "https://github.com/anthropics/skills/tree/main/skills/docx",
             "icon": "confirm"
           }
@@ -14737,7 +14737,7 @@
       },
       "summary_points": [
         {
-          "fr": "Il fabrique un vrai fichier Word à partir de ta demande : titres, tableaux, images, notes de bas de page, sommaire.",
+          "fr": "Il fabrique un vrai fichier Word à partir de ta demande. Il gère titres, tableaux, images, notes de bas de page et sommaire.",
           "en": "It builds a real Word file from your request: headings, tables, images, footnotes, a table of contents."
         },
         {
@@ -16629,12 +16629,12 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Tes comptes rendus n'ont jamais deux fois la même forme ? Une page de consignes règle ça : l'assistant s'y reporte à chaque réunion, et tu ne retapes plus « fais-le comme d'habitude ».",
-          "en": "Your meeting notes never look the same twice? A page of instructions fixes that: the assistant checks it at every meeting, and you stop typing “do it like usual”.",
+          "fr": "Tes comptes rendus n'ont jamais deux fois la même forme ? Avec une page de consignes, l'assistant s'y reporte chaque fois : tu ne retapes plus « fais-le comme d'habitude ».",
+          "en": "Your meeting notes never look the same twice? With a page of instructions, the assistant checks it every time: you stop typing “do it like usual”.",
           "source": "https://developers.notion.com/guides/mcp/notion-skills"
         },
         "what": {
-          "fr": "Écris une fois tes consignes dans une page Notion : le format de tes comptes rendus, le ton de tes relances. Quand tu demandes ce genre de tâche, ton assistant les applique, sans que tu les recopies.",
+          "fr": "Écris une fois tes consignes dans une page Notion : format des comptes rendus, ton des relances. Ton assistant les applique quand tu demandes ce genre de tâche, sans que tu les recopies.",
           "en": "Write your instructions once in a Notion page: the format of your meeting notes, the tone of your follow-ups. When you ask for that kind of task, your assistant applies them, with no copy-pasting."
         },
         "verify": {
@@ -16772,7 +16772,7 @@
           "en": "for every meeting summary, you explain your format, sections and tone to Claude or ChatGPT all over again."
         },
         "with": {
-          "fr": "tu écris tes consignes une fois dans une page Notion ; il les retrouve et les applique à chaque compte rendu demandé.",
+          "fr": "tu écris tes consignes une fois dans une page Notion, il les retrouve et les applique à chaque compte rendu.",
           "en": "you write your instructions once in a Notion page; it finds and applies them for every report you ask for."
         },
         "facts": [
@@ -16845,7 +16845,7 @@
           "client": "claude",
           "type": "steps",
           "value": {
-            "fr": "Ouvre Personnaliser > Compétences (Customize > Skills) et active pdf s'il y figure ; sinon importe son ZIP avec « Upload a skill ».",
+            "fr": "Ouvre Personnaliser > Compétences (Customize > Skills) et active pdf s'il y figure. Sinon, importe son ZIP avec « Upload a skill ».",
             "en": "Open Customize > Skills and turn pdf on if it is listed; otherwise import its ZIP with “Upload a skill”."
           }
         },
@@ -16861,7 +16861,7 @@
         }
       ],
       "requires": {
-        "fr": "Dans Claude : l'exécution de code activée (réglage « Créer et modifier des fichiers (Create and edit files) » sur un forfait individuel).",
+        "fr": "Dans Claude, l'exécution de code doit être activée. Sur un forfait individuel, c'est le réglage « Créer et modifier des fichiers (Create and edit files) ».",
         "en": "In Claude: code execution turned on (the “Create and edit files” setting on an individual plan)."
       },
       "verified_on": "2026-11-26",
@@ -16887,7 +16887,7 @@
           "en": "You mention a PDF: the assistant pulls out the text and tables, merges or splits files. It also fills in a form or reads a scan."
         },
         "intro": {
-          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Ce skill lui apprend les gestes usuels sur les PDF : tu décris ce que tu veux, il te rend le fichier.",
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Ce skill lui apprend les gestes usuels sur les PDF. Tu décris ce que tu veux, il te rend le fichier.",
           "en": "A skill is a sheet of instructions your assistant rereads before it works. This skill teaches it the usual moves on PDFs: you describe what you want, it hands you the file."
         },
         "tagline": {
@@ -17210,7 +17210,7 @@
         }
       ],
       "requires": {
-        "fr": "Dans Claude, sur un forfait individuel : le réglage « Créer et modifier des fichiers (Create and edit files) » activé (Paramètres > Capacités ; Settings > Capabilities).",
+        "fr": "Dans Claude, sur un forfait individuel, le réglage « Créer et modifier des fichiers (Create and edit files) » doit être activé. Tu le trouves dans Paramètres > Capacités (Settings > Capabilities).",
         "en": "In Claude, on an individual plan: the “Create and edit files” setting turned on (Settings > Capabilities)."
       },
       "verified_on": "2026-11-26",
@@ -17236,8 +17236,8 @@
           "source": "https://github.com/anthropics/skills/tree/main/skills/pptx"
         },
         "what": {
-          "fr": "Quand tu demandes une présentation (un pitch, une restitution de mission), l'assistant crée le fichier PowerPoint avec ses diapositives, ou retouche le tien.",
-          "en": "When you ask for a presentation (a pitch, a project debrief), the assistant builds the PowerPoint file with its slides, or edits yours."
+          "fr": "Quand tu demandes une présentation (un pitch, une restitution de mission), l'assistant crée le fichier PowerPoint avec ses diapositives. Il peut aussi retoucher le tien.",
+          "en": "When you ask for a presentation (a pitch, a project debrief), the assistant builds the PowerPoint file with its slides. It can also edit yours."
         },
         "intro": {
           "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à monter une présentation PowerPoint : tu décris le sujet, il te rend un fichier à projeter.",
@@ -17353,8 +17353,8 @@
               "fr": "Pars du modèle de ta marque",
               "en": "Start from your brand template"
             },
-            "fr": "Si tu as un modèle PowerPoint à tes couleurs, donne-le : le skill sait retoucher un modèle existant plutôt que d'en inventer un.",
-            "en": "If you have a PowerPoint template in your colours, give it: the skill knows how to edit an existing template rather than invent one.",
+            "fr": "Si tu as un modèle PowerPoint à tes couleurs, donne-le. Le skill sait retoucher un modèle existant plutôt que d'en inventer un.",
+            "en": "If you have a PowerPoint template in your colours, give it. The skill knows how to edit an existing template rather than invent one.",
             "source": "https://github.com/anthropics/skills/tree/main/skills/pptx",
             "icon": "brand"
           },
@@ -17375,7 +17375,7 @@
               "fr": "Les polices rares",
               "en": "Unusual fonts"
             },
-            "fr": "Certaines polices (Georgia, Impact…) sont difficiles à vérifier : l'aperçu de contrôle peut ne pas montrer ce que verra le client.",
+            "fr": "Certaines polices (Georgia, Impact…) sont difficiles à vérifier. L'aperçu de contrôle peut ne pas montrer ce que verra le client.",
             "en": "Some fonts (Georgia, Impact…) are hard to check: the check preview may not show what the client sees.",
             "source": "https://github.com/anthropics/skills/tree/main/skills/pptx",
             "icon": "brand",
@@ -18062,7 +18062,7 @@
       },
       "use_case": {
         "fr": "T'interroge sur une tâche que tu répètes, écrit le skill, l'essaie sur des cas concrets et l'améliore d'après tes retours.",
-        "en": "Asks you about a task you repeat, writes the skill, tries it on real cases and improves it from your feedback."
+        "en": "Asks you about a task you repeat and writes the skill. Tries it on real cases and improves it from your feedback."
       },
       "example": {
         "fr": "Aide-moi à créer un skill pour mes relances de factures impayées.",
@@ -18156,7 +18156,7 @@
           }
         ],
         "verify": {
-          "fr": "Demande « Aide-moi à créer un skill pour mes relances de factures » : il doit commencer par te poser des questions.",
+          "fr": "Demande « Aide-moi à créer un skill pour mes relances de factures ». Il doit commencer par te poser des questions.",
           "en": "Ask “Help me create a skill for my invoice reminders”: it should start by asking you questions."
         },
         "for": {
@@ -21171,7 +21171,7 @@
         }
       ],
       "requires": {
-        "fr": "Dans Claude, sur un forfait individuel : le réglage « Créer et modifier des fichiers (Create and edit files) » activé (Paramètres > Capacités ; Settings > Capabilities).",
+        "fr": "Dans Claude, sur un forfait individuel, le réglage « Créer et modifier des fichiers (Create and edit files) » doit être activé. Tu le trouves dans Paramètres > Capacités (Settings > Capabilities).",
         "en": "In Claude, on an individual plan: the “Create and edit files” setting turned on (Settings > Capabilities)."
       },
       "verified_on": "2026-11-26",
@@ -21231,7 +21231,7 @@
           }
         ],
         "verify": {
-          "fr": "Demande un petit tableau avec un total : le fichier .xlsx doit contenir une formule de somme, pas un chiffre fixe.",
+          "fr": "Demande un petit tableau avec un total. Le fichier .xlsx doit contenir une formule de somme, pas un chiffre fixe.",
           "en": "Ask for a small table with a total: the .xlsx file should hold a sum formula, not a fixed number."
         },
         "for": {
@@ -21328,7 +21328,7 @@
               "fr": "Vérifie les chiffres clés",
               "en": "Check the key figures"
             },
-            "fr": "Le recalcul repère les formules en erreur, pas les erreurs de logique : refais à la main un total qui compte.",
+            "fr": "Le recalcul repère les formules en erreur, pas les erreurs de logique. Refais à la main un total qui compte.",
             "en": "The recalculation spots formulas in error, not logic mistakes: redo an important total by hand.",
             "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
             "icon": "confirm"

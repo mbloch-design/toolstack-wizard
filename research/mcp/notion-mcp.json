@@ -6,7 +6,7 @@
   "host_tool": "notion",
   "category": "organization",
   "summary": {
-    "fr": "Le serveur officiel de Notion donne à ton assistant l'accès à tes pages, bases de données, commentaires, fichiers et agenda Notion. Il peut lire, créer, modifier et mettre à la corbeille, toujours dans la limite de tes droits. Le connecteur, c'est le lien entre ton assistant et Notion.",
+    "fr": "Le serveur officiel de Notion donne à ton assistant l'accès à tes pages et bases de données. Il couvre aussi les commentaires, les fichiers et l'agenda Notion. Il peut lire, créer, modifier et mettre à la corbeille, toujours dans la limite de tes droits. Le connecteur, c'est le lien entre ton assistant et Notion.",
     "en": "Notion's official server gives your assistant access to your Notion pages, databases, comments, files and calendar. It can read, create, edit and move things to trash, always within your own permissions. The connector is the link between your assistant and Notion."
   },
   "card": {

@@ -37,7 +37,7 @@
   },
   "not_for": {
     "fr": "Tu veux confier tes virements à l'assistant : le serveur est en bêta et chaque envoi d'argent attend ta confirmation.",
-    "en": "You want the assistant to handle your transfers: the server is in beta and every money transfer waits for your confirmation."
+    "en": "You want the assistant to handle your transfers. The server is in beta and every money transfer waits for your confirmation."
   },
   "control": [
     {
@@ -545,8 +545,8 @@
       "source": "https://docs.stripe.com/mcp"
     },
     {
-      "fr": "Si tu passes par une clé (Claude Code, Codex), crée une clé d'agent limitée aux droits utiles et garde-la hors de la conversation.",
-      "en": "If you connect with a key (Claude Code, Codex), create an agent key limited to the rights you need and keep it out of the chat."
+      "fr": "Si tu passes par une clé (Claude Code, Codex), crée une clé d'agent limitée aux droits utiles. Garde-la hors de la conversation.",
+      "en": "If you connect with a key (Claude Code, Codex), create an agent key limited to the rights you need. Keep it out of the chat."
     }
   ]
 }
