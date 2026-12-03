@@ -8606,8 +8606,8 @@
       "access": "read",
       "plan": "specific",
       "plan_note": {
-        "fr": "Entreprises : forfait Essentiel ou supérieur ; Starter, Collaboratif et Basique exclus. Cabinets d'expertise comptable : sans surcoût. Claude : Pro, Max, Team ou Enterprise pour un connecteur personnalisé.",
-        "en": "Companies: Essentiel plan or higher; Starter, Collaboratif and Basique excluded. Accounting firms: no extra cost. Claude: Pro, Max, Team or Enterprise for a custom connector."
+        "fr": "Entreprises : offre Essentiel ou supérieure ; Starter, Collaboratif et Basique exclus. Cabinets d'expertise comptable : sans surcoût. Claude : Pro, Max, Team ou Enterprise pour un connecteur personnalisé.",
+        "en": "Companies: Essentiel offer or higher; Starter, Collaboratif and Basique excluded. Accounting firms: no extra cost. Claude: Pro, Max, Team or Enterprise for a custom connector."
       },
       "capabilities": [
         {
@@ -8674,6 +8674,10 @@
         {
           "label": "Pennylane — page MCP et questions fréquentes",
           "url": "https://www.pennylane.com/fr/mcp"
+        },
+        {
+          "label": "Pennylane — grille tarifaire",
+          "url": "https://www.pennylane.com/fr/tarifs"
         }
       ],
       "permissions": [
