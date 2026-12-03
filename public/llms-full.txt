@@ -32,9 +32,9 @@ Tips:
 - A small sample is often enough: One user who combed through their logs found that a short keyword list led to the same conclusion as a long one, for far fewer units. Widen only if it changes your decision. (user feedback)
 
 Pitfalls:
-- The wrong key: If the connection fails, you probably pasted your usual Ahrefs key instead of the one made for the assistant. Workaround: Create that key in Ahrefs' settings, or start the connection from the Ahrefs page in the connectors.
-- The meter that runs away: One user reports that three tools, including link lists and keyword ideas, ate most of their units. Workaround: Cap the number of results, estimate before a big batch, and watch your usage in your Ahrefs account settings. (user feedback)
-- Results cut off silently: Your plan caps the rows per request: an overly broad question gets truncated, not refused. Workaround: Split by country, time range or top N, and sanity-check totals before drawing conclusions. (user feedback)
+- The connection fails?: If the connection fails, you probably pasted your usual Ahrefs key instead of the one made for the assistant. Workaround: Create that key in Ahrefs' settings, or start the connection from the Ahrefs page in the connectors.
+- Your plan's units drain fast?: One user reports that three tools, including link lists and keyword ideas, ate most of their units. Workaround: Cap the number of results, estimate before a big batch, and watch your usage in your Ahrefs account settings. (user feedback)
+- The answer looks incomplete?: Your plan caps the rows per request: an overly broad question gets truncated, not refused. Workaround: Split by country, time range or top N, and sanity-check totals before drawing conclusions. (user feedback)
 
 #### FR
 
@@ -51,9 +51,9 @@ Conseils :
 - Un petit échantillon suffit souvent : Un utilisateur qui a épluché ses relevés constate qu'une liste courte de mots-clés menait à la même conclusion qu'une longue, pour bien moins d'unités. Élargis seulement si ça change ta décision. (retour d'utilisateurs)
 
 Pièges :
-- La mauvaise clé : Si la connexion échoue, tu as sans doute collé ta clé Ahrefs habituelle au lieu de celle prévue pour l'assistant. Parade : Crée cette clé dans les réglages d'Ahrefs, ou lance la connexion depuis la fiche Ahrefs des connecteurs.
-- Le compteur qui file : Un utilisateur raconte que trois outils, dont les listes de liens et les idées de mots-clés, ont mangé l'essentiel de ses unités. Parade : Limite le nombre de résultats, estime avant un gros lot, et suis ta consommation dans les réglages du compte Ahrefs. (retour d'utilisateurs)
-- Résultats coupés sans prévenir : Ton forfait plafonne le nombre de lignes par demande : une question trop large est tronquée, pas refusée. Parade : Découpe par pays, période ou top N, et vérifie les totaux avant de conclure. (retour d'utilisateurs)
+- La connexion échoue ? : Si la connexion échoue, tu as sans doute collé ta clé Ahrefs habituelle au lieu de celle prévue pour l'assistant. Parade : Crée cette clé dans les réglages d'Ahrefs, ou lance la connexion depuis la fiche Ahrefs des connecteurs.
+- Ton forfait fond trop vite ? : Un utilisateur raconte que trois outils, dont les listes de liens et les idées de mots-clés, ont mangé l'essentiel de ses unités. Parade : Limite le nombre de résultats, estime avant un gros lot, et suis ta consommation dans les réglages du compte Ahrefs. (retour d'utilisateurs)
+- La réponse paraît incomplète ? : Ton forfait plafonne le nombre de lignes par demande : une question trop large est tronquée, pas refusée. Parade : Découpe par pays, période ou top N, et vérifie les totaux avant de conclure. (retour d'utilisateurs)
 
 Sources:
 - https://help.ahrefs.com/en/articles/13913559-getting-started-with-ahrefs-mcp
@@ -82,9 +82,9 @@ Tips:
 
 Pitfalls:
 - A table deleted, contents and all: Deleting a table takes its records, fields and views with it, and Airtable documents no way back for that. Workaround: Keep deleting behind your approval and duplicate an important base before handing the assistant a big clean-up.
-- Read-only access? So is the assistant: With Commenter or Read-only access, the assistant reads but changes nothing. Workaround: Ask the client for the Editor role on that base.
-- Additions, in small batches: The assistant only creates a handful of records per request: a long list gets split up, or half done. Workaround: Send additions in small batches and check the count in the table; for a big import, use Airtable's CSV import.
-- Field type: hands off: The assistant can rename a field, but not change its type or its dropdown options. Workaround: Make those changes directly in Airtable.
+- It reads but changes nothing?: With Commenter or Read-only access, the assistant reads but changes nothing. Workaround: Ask the client for the Editor role on that base.
+- A long list won't go in at once?: The assistant only creates a handful of records per request: a long list gets split up, or half done. Workaround: Send additions in small batches and check the count in the table; for a big import, use Airtable's CSV import.
+- It won't change a field type?: The assistant can rename a field, but not change its type or its dropdown options. Workaround: Make those changes directly in Airtable.
 
 #### FR
 
@@ -102,9 +102,9 @@ Conseils :
 
 Pièges :
 - Une table supprimée, contenu compris : Supprimer une table emporte ses enregistrements, ses champs et ses vues, et Airtable ne documente pas de retour en arrière pour ça. Parade : Garde la suppression sous ton approbation et duplique une base importante avant de confier un grand ménage à l'assistant.
-- Accès en lecture seule ? L'assistant aussi : Avec un accès Commentateur ou Lecture seule, l'assistant lit mais ne modifie rien. Parade : Demande au client le rôle Éditeur sur la base concernée.
-- Les ajouts, par petits paquets : L'assistant ne crée qu'un petit nombre d'enregistrements par demande : une longue liste sera découpée, ou à moitié faite. Parade : Envoie tes ajouts par petits lots et vérifie le total dans la table ; pour un gros import, passe par l'import CSV d'Airtable.
-- Type de champ : pas touche : L'assistant peut renommer un champ, mais pas changer son type ni ses choix de liste déroulante. Parade : Fais ces changements directement dans Airtable.
+- Il lit mais ne modifie rien ? : Avec un accès Commentateur ou Lecture seule, l'assistant lit mais ne modifie rien. Parade : Demande au client le rôle Éditeur sur la base concernée.
+- Une longue liste n'entre pas d'un coup ? : L'assistant ne crée qu'un petit nombre d'enregistrements par demande : une longue liste sera découpée, ou à moitié faite. Parade : Envoie tes ajouts par petits lots et vérifie le total dans la table ; pour un gros import, passe par l'import CSV d'Airtable.
+- Il refuse de changer un type de champ ? : L'assistant peut renommer un champ, mais pas changer son type ni ses choix de liste déroulante. Parade : Fais ces changements directement dans Airtable.
 
 Sources:
 - https://airtable.com/developers/agents/mcp/getting-started
@@ -154,7 +154,7 @@ Sources:
 ### Buffer MCP (Buffer)
 
 - Sheet: https://tooltrim.com/en/mcp/buffer-mcp · https://tooltrim.com/fr/mcp/buffer-mcp
-- Publisher: Buffer · checked on 2026-11-16
+- Publisher: Buffer · checked on 2026-12-03
 
 #### EN
 
@@ -173,8 +173,8 @@ Tips:
 Pitfalls:
 - The whole account, at once: The connection covers all your organisations and channels, including those of a client you manage. Workaround: Name the network and the organisation in every request. Cut access in Buffer's settings when you no longer need it.
 - Fixing can move the post: When the assistant edits a post and resends its scheduling mode, Buffer reschedules it, even if nothing changed. Workaround: Say “don't touch the schedule”, then check the date in Buffer.
-- No home-made visuals: The assistant writes, but creates neither videos nor carousels. Workaround: Prepare your visuals separately and add them to the post in Buffer before it goes out.
-- Stats running a little late: Stats aren't live: yesterday's post may look shyer than it really is. Workaround: Give it a little time before judging a post.
+- No video or carousel?: The assistant writes, but creates neither videos nor carousels. Workaround: Prepare your visuals separately and add them to the post in Buffer before it goes out.
+- The numbers look too low?: Stats aren't live: yesterday's post may look shyer than it really is. Workaround: Give it a little time before judging a post.
 
 #### FR
 
@@ -193,8 +193,8 @@ Conseils :
 Pièges :
 - Tout le compte, d'un coup : La connexion couvre toutes tes organisations et tous tes canaux, y compris ceux d'un client que tu gères. Parade : Nomme le réseau et l'organisation dans chaque demande. Coupe l'accès dans les réglages de Buffer quand tu n'en as plus besoin.
 - Corriger peut déplacer le post : Quand l'assistant modifie un post en renvoyant son mode de programmation, Buffer le replanifie, même si rien n'a changé. Parade : Précise « ne touche pas à l'horaire », puis vérifie la date dans Buffer.
-- Pas de visuels maison : L'assistant écrit, mais ne crée ni vidéo ni carrousel. Parade : Prépare tes visuels à part et ajoute-les au post dans Buffer avant qu'il parte.
-- Des chiffres en léger retard : Les statistiques ne sont pas en direct : le post d'hier peut sembler plus timide qu'il ne l'est. Parade : Attends un peu avant de juger un post.
+- Pas de vidéo ni de carrousel ? : L'assistant écrit, mais ne crée ni vidéo ni carrousel. Parade : Prépare tes visuels à part et ajoute-les au post dans Buffer avant qu'il parte.
+- Les chiffres semblent trop bas ? : Les statistiques ne sont pas en direct : le post d'hier peut sembler plus timide qu'il ne l'est. Parade : Attends un peu avant de juger un post.
 
 Sources:
 - https://developers.buffer.com/guides/integrations/mcp.html
@@ -222,8 +222,8 @@ Tips:
 
 Pitfalls:
 - Cancelling happens instantly: A cancellation you ask for is applied right away in Calendly, and Calendly documents no confirmation step. Workaround: Give the day, time and person, and read the request before accepting it. To move a meeting, offer a rescheduling link.
-- No key to paste: Third-party tools that ask you for a key don't work with Calendly. Workaround: Use the connector in Claude or ChatGPT.
-- Some doors depend on your plan: Some actions depend on your plan, role or add-ons, such as meeting recaps, which need Notetaker. Workaround: If the assistant stalls on an action, check in Calendly that it's included in your account.
+- A tool asks you for a key?: Third-party tools that ask you for a key don't work with Calendly. Workaround: Use the connector in Claude or ChatGPT.
+- An action is refused?: Some actions depend on your plan, role or add-ons, such as meeting recaps, which need Notetaker. Workaround: If the assistant stalls on an action, check in Calendly that it's included in your account.
 
 #### FR
 
@@ -241,8 +241,8 @@ Conseils :
 
 Pièges :
 - Annuler, c'est tout de suite : Une annulation demandée à l'assistant est appliquée aussitôt dans Calendly, et Calendly ne documente pas de confirmation. Parade : Donne le jour, l'heure et la personne, et lis la demande avant de l'accepter. Pour décaler, propose un lien de report.
-- Pas de clé à coller : Les outils tiers qui te demandent une clé ne marchent pas avec Calendly. Parade : Passe par le connecteur de Claude ou de ChatGPT.
-- Selon le forfait, portes fermées : Certaines actions dépendent de ton forfait, de ton rôle ou de tes options, comme les comptes rendus de réunion, qui demandent Notetaker. Parade : Si l'assistant bute sur une action, vérifie dans Calendly qu'elle est incluse dans ton compte.
+- Un outil te demande une clé ? : Les outils tiers qui te demandent une clé ne marchent pas avec Calendly. Parade : Passe par le connecteur de Claude ou de ChatGPT.
+- Une action est refusée ? : Certaines actions dépendent de ton forfait, de ton rôle ou de tes options, comme les comptes rendus de réunion, qui demandent Notetaker. Parade : Si l'assistant bute sur une action, vérifie dans Calendly qu'elle est incluse dans ton compte.
 
 Sources:
 - https://calendly.com/help/connect-calendly-to-your-ai-tools
@@ -272,10 +272,10 @@ Tips:
 - A copy before touching what you delivered: Before having the assistant edit a design you've already sent to the client, ask for a copy: the original stays intact.
 
 Pitfalls:
-- A first draft is a first draft: Vague request, tame result: default fonts, generic images, filler text. Workaround: Finish typography and images in Canva, and start from your own template for recurring formats. (user feedback)
-- Generating draws on your Canva AI allowance: Creating a design or generating an image uses your Canva AI credits; background removal, resizing or video need Canva Pro. Workaround: Save generation for first drafts, then have your existing designs edited, copied or exported.
-- In ChatGPT, misleading links: Only the designs you pick are saved, and some links look like Canva links but lead nowhere. Workaround: Choose “Save” or “Open in Canva” from the preview, or find the design in your Canva projects.
-- In a client's team, their admin decides: In a client's Canva team, the admin can switch the connector off: the action shows up, then it is refused. Workaround: Ask the client to turn it on; in your own team, see Settings > Permissions > Magic and AI.
+- The design looks bland?: Vague request, tame result: default fonts, generic images, filler text. Workaround: Finish typography and images in Canva, and start from your own template for recurring formats. (user feedback)
+- Your Canva AI credits drop?: Creating a design or generating an image uses your Canva AI credits; background removal, resizing or video need Canva Pro. Workaround: Save generation for first drafts, then have your existing designs edited, copied or exported.
+- A design wasn't saved?: Only the designs you pick are saved, and some links look like Canva links but lead nowhere. Workaround: Choose “Save” or “Open in Canva” from the preview, or find the design in your Canva projects.
+- The connector is off at a client's?: In a client's Canva team, the admin can switch the connector off: the action shows up, then it is refused. Workaround: Ask the client to turn it on; in your own team, see Settings > Permissions > Magic and AI.
 
 #### FR
 
@@ -292,10 +292,10 @@ Conseils :
 - Une copie avant de toucher à un design livré : Avant de faire modifier un design déjà envoyé au client, demande une copie : l'original reste intact.
 
 Pièges :
-- Un premier jet reste un premier jet : Demande vague, résultat sage : polices par défaut, images banales, texte de remplissage. Parade : Finis typographie et images dans Canva, et pars d'un modèle à toi pour les formats qui reviennent. (retour d'utilisateurs)
-- La génération puise dans ton allocation IA : Créer un design ou générer une image consomme tes crédits IA Canva ; détourer, redimensionner ou faire de la vidéo demande Canva Pro. Parade : Garde la génération pour les premiers jets, puis fais retoucher, copier ou exporter tes designs existants.
-- Dans ChatGPT, des liens trompeurs : Seuls les designs que tu choisis sont enregistrés, et certains liens ressemblent à des liens Canva sans mener nulle part. Parade : Choisis « Enregistrer » ou « Ouvrir dans Canva » depuis l'aperçu, ou retrouve le design dans tes projets Canva.
-- Chez un client, son admin décide : Dans l'équipe Canva d'un client, l'administrateur peut couper le connecteur : l'action apparaît, puis elle est refusée. Parade : Demande au client de l'activer ; dans ta propre équipe, c'est dans Paramètres > Autorisations > Magic et IA.
+- Le design est trop sage ? : Demande vague, résultat sage : polices par défaut, images banales, texte de remplissage. Parade : Finis typographie et images dans Canva, et pars d'un modèle à toi pour les formats qui reviennent. (retour d'utilisateurs)
+- Tes crédits IA Canva baissent ? : Créer un design ou générer une image consomme tes crédits IA Canva ; détourer, redimensionner ou faire de la vidéo demande Canva Pro. Parade : Garde la génération pour les premiers jets, puis fais retoucher, copier ou exporter tes designs existants.
+- Un design n'est pas enregistré ? : Seuls les designs que tu choisis sont enregistrés, et certains liens ressemblent à des liens Canva sans mener nulle part. Parade : Choisis « Enregistrer » ou « Ouvrir dans Canva » depuis l'aperçu, ou retrouve le design dans tes projets Canva.
+- Le connecteur est coupé chez un client ? : Dans l'équipe Canva d'un client, l'administrateur peut couper le connecteur : l'action apparaît, puis elle est refusée. Parade : Demande au client de l'activer ; dans ta propre équipe, c'est dans Paramètres > Autorisations > Magic et IA.
 
 Sources:
 - https://www.canva.com/help/mcp-canva-usage/
@@ -323,9 +323,9 @@ Tips:
 
 Pitfalls:
 - It speaks as you: A new task notifies its assignees, and a chat message goes out under your name, notifications included. Workaround: Try your requests in a test list with nobody assigned, and read every message before approving it.
-- The daily cap: Once the limit is reached, it stops on an error, without warning before. Workaround: Make smaller requests, and try again later: over the 24-hour period that slides from your first request, the limit frees up gradually.
+- It stops on an error?: Once the limit is reached, it stops on an error, without warning before. Workaround: Make smaller requests, and try again later: over the 24-hour period that slides from your first request, the limit frees up gradually.
 - Retrying can mean duplicates: Asking again after an error can give you two tasks, two comments, or time counted twice. Workaround: After a hiccup, ask it to check first whether the item already exists.
-- Custom fields poorly filtered: One user reports that the assistant filters by list, status or tag, but not by custom field, so it ends up checking tasks one by one. Workaround: For that kind of sorting, use a filtered view in ClickUp, or a tag that carries the same information. (user feedback)
+- The filter ignores your custom fields?: One user reports that the assistant filters by list, status or tag, but not by custom field, so it ends up checking tasks one by one. Workaround: For that kind of sorting, use a filtered view in ClickUp, or a tag that carries the same information. (user feedback)
 
 #### FR
 
@@ -343,9 +343,9 @@ Conseils :
 
 Pièges :
 - Il parle en ton nom : Une tâche créée prévient les personnes assignées, et un message de chat part signé de ton nom, notifications comprises. Parade : Essaie tes demandes dans une liste de test sans personne assignée, et lis chaque message avant de l'accepter.
-- Le plafond du jour : Une fois la limite atteinte, il s'arrête sur une erreur, sans prévenir avant. Parade : Fais des demandes plus petites, et réessaie plus tard : sur la période de 24 heures qui glisse depuis ta première demande, la limite se libère au fil de l'eau.
+- Il s'arrête sur une erreur ? : Une fois la limite atteinte, il s'arrête sur une erreur, sans prévenir avant. Parade : Fais des demandes plus petites, et réessaie plus tard : sur la période de 24 heures qui glisse depuis ta première demande, la limite se libère au fil de l'eau.
 - Relancer, c'est doubler : Redemander une création après une erreur peut donner deux tâches, deux commentaires, ou du temps compté deux fois. Parade : Après un raté, demande-lui d'abord de vérifier si l'élément existe déjà.
-- Champs personnalisés mal filtrés : Un utilisateur signale que l'assistant filtre par liste, statut ou étiquette, mais pas par champ personnalisé, et qu'il doit alors vérifier les tâches une à une. Parade : Pour ce genre de tri, préfère une vue filtrée dans ClickUp, ou une étiquette qui reprend l'information. (retour d'utilisateurs)
+- Le filtre ignore tes champs personnalisés ? : Un utilisateur signale que l'assistant filtre par liste, statut ou étiquette, mais pas par champ personnalisé, et qu'il doit alors vérifier les tâches une à une. Parade : Pour ce genre de tri, préfère une vue filtrée dans ClickUp, ou une étiquette qui reprend l'information. (retour d'utilisateurs)
 
 Sources:
 - https://developer.clickup.com/docs/mcp-tools
@@ -374,9 +374,9 @@ Tips:
 - Big page: outline first: On a large selection, ask for the structure first, then one block's detail at a time. In one go, it gets too much information.
 
 Pitfalls:
-- Not on the free plan: It needs a Dev or Full seat on a paid plan; the free Starter plan isn't included. Workaround: Use Figma's online server instead, open to every plan.
-- Built for coding tools: Figma documents connecting it from Claude Code, Codex, Cursor and VS Code, not from chat apps. Workaround: If you work in Claude or another chat assistant, use the online server.
-- “On”, yet silent: One user reports the server showed as on in Figma while nothing answered on the assistant's side, even after restarting. Workaround: Figma suggests checking that company security software isn't blocking the server, or switching to the online server in the meantime. (user feedback)
+- No server on the free plan?: It needs a Dev or Full seat on a paid plan; the free Starter plan isn't included. Workaround: Use Figma's online server instead, open to every plan.
+- Can't find it in Claude or ChatGPT?: Figma documents connecting it from Claude Code, Codex, Cursor and VS Code, not from chat apps. Workaround: If you work in Claude or another chat assistant, use the online server.
+- “On”, but nothing answers?: One user reports the server showed as on in Figma while nothing answered on the assistant's side, even after restarting. Workaround: Figma suggests checking that company security software isn't blocking the server, or switching to the online server in the meantime. (user feedback)
 
 #### FR
 
@@ -393,9 +393,9 @@ Conseils :
 - Grande page : le plan d'abord : Sur une grosse sélection, demande d'abord la structure, puis le détail d'un bloc à la fois. D'un coup, il reçoit trop d'informations.
 
 Pièges :
-- Pas sur le forfait gratuit : Il demande un siège Dev ou Full sur un forfait payant ; le forfait gratuit Starter n'en fait pas partie. Parade : Passe par le serveur en ligne de Figma, ouvert à tous les forfaits.
-- Pensé pour les outils de code : Figma documente son branchement dans Claude Code, Codex, Cursor et VS Code, pas dans les applications de conversation. Parade : Si tu travailles dans Claude ou un autre assistant de conversation, prends le serveur en ligne.
-- « Activé », mais muet : Un utilisateur signale un serveur affiché comme activé dans Figma, alors que rien ne répondait côté assistant, même après redémarrage. Parade : Figma suggère de vérifier qu'un outil de sécurité de l'entreprise ne bloque pas le serveur, ou de passer au serveur en ligne en attendant. (retour d'utilisateurs)
+- Le serveur n'apparaît pas en gratuit ? : Il demande un siège Dev ou Full sur un forfait payant ; le forfait gratuit Starter n'en fait pas partie. Parade : Passe par le serveur en ligne de Figma, ouvert à tous les forfaits.
+- Tu ne le trouves pas dans Claude ou ChatGPT ? : Figma documente son branchement dans Claude Code, Codex, Cursor et VS Code, pas dans les applications de conversation. Parade : Si tu travailles dans Claude ou un autre assistant de conversation, prends le serveur en ligne.
+- « Activé », mais rien ne répond ? : Un utilisateur signale un serveur affiché comme activé dans Figma, alors que rien ne répondait côté assistant, même après redémarrage. Parade : Figma suggère de vérifier qu'un outil de sécurité de l'entreprise ne bloque pas le serveur, ou de passer au serveur en ligne en attendant. (retour d'utilisateurs)
 
 Sources:
 - https://developers.figma.com/docs/figma-mcp-server/local-server-installation/
@@ -422,10 +422,10 @@ Tips:
 - On a copy first: Try it on a draft or a duplicate before touching the mockup your client signed off. Figma itself recommends this.
 
 Pitfalls:
-- Beta: needs review: Figma warns that what the assistant draws may need manual review and cleanup. Workaround: Open the file in Figma after each step and fix things with small requests, in the same chat.
-- Light seat, counted reads: With a View or Collab seat, or on the free plan, file reads hit their cap very quickly. Workaround: Target one frame rather than the whole file; if you use it daily, a Full or Dev seat changes everything.
-- The write tool vanishes: A Claude user reports the write tool vanished overnight, while reading still worked. Workaround: Figma advises reinstalling the server with the current setup steps, since new tools may require it. (user feedback)
-- No images, no local fonts: It doesn't add images on its own, and only uses fonts uploaded to your Figma account, not those installed on your computer. Workaround: Upload your fonts to Figma and place images yourself, or ask it to upload them first.
+- The drawing needs cleaning up?: Figma warns that what the assistant draws may need manual review and cleanup. Workaround: Open the file in Figma after each step and fix things with small requests, in the same chat.
+- It stops reading your files?: With a View or Collab seat, or on the free plan, file reads hit their cap very quickly. Workaround: Target one frame rather than the whole file; if you use it daily, a Full or Dev seat changes everything.
+- The write tool is gone?: A Claude user reports the write tool vanished overnight, while reading still worked. Workaround: Figma advises reinstalling the server with the current setup steps, since new tools may require it. (user feedback)
+- An image or font is missing?: It doesn't add images on its own, and only uses fonts uploaded to your Figma account, not those installed on your computer. Workaround: Upload your fonts to Figma and place images yourself, or ask it to upload them first.
 
 #### FR
 
@@ -442,10 +442,10 @@ Conseils :
 - D'abord sur une copie : Essaie sur un brouillon ou un double du fichier avant de toucher à la maquette validée par le client. Figma le conseille lui-même.
 
 Pièges :
-- Bêta : à relire : Figma prévient que ce que dessine l'assistant peut demander une relecture et du nettoyage à la main. Parade : Ouvre le fichier dans Figma après chaque étape et corrige par petites demandes, dans la même conversation.
-- Siège léger, lectures comptées : Avec un siège View ou Collab, ou sur le forfait gratuit, les lectures de fichiers sont très vite plafonnées. Parade : Cible une frame plutôt que tout le fichier ; si tu l'utilises chaque jour, un siège Full ou Dev change la donne.
-- L'outil d'écriture disparaît : Un utilisateur de Claude raconte que l'outil d'écriture a disparu du jour au lendemain, alors que la lecture marchait toujours. Parade : Figma conseille de réinstaller le serveur en suivant la procédure à jour, les nouveaux outils pouvant l'exiger. (retour d'utilisateurs)
-- Ni images ni polices locales : Il n'ajoute pas d'image tout seul et n'utilise que les polices envoyées sur ton compte Figma, pas celles installées sur ton ordinateur. Parade : Envoie tes polices sur Figma et place les images toi-même, ou demande-lui de les téléverser d'abord.
+- Le dessin demande du nettoyage ? : Figma prévient que ce que dessine l'assistant peut demander une relecture et du nettoyage à la main. Parade : Ouvre le fichier dans Figma après chaque étape et corrige par petites demandes, dans la même conversation.
+- Il ne lit plus tes fichiers ? : Avec un siège View ou Collab, ou sur le forfait gratuit, les lectures de fichiers sont très vite plafonnées. Parade : Cible une frame plutôt que tout le fichier ; si tu l'utilises chaque jour, un siège Full ou Dev change la donne.
+- L'outil d'écriture a disparu ? : Un utilisateur de Claude raconte que l'outil d'écriture a disparu du jour au lendemain, alors que la lecture marchait toujours. Parade : Figma conseille de réinstaller le serveur en suivant la procédure à jour, les nouveaux outils pouvant l'exiger. (retour d'utilisateurs)
+- Il manque une image ou une police ? : Il n'ajoute pas d'image tout seul et n'utilise que les polices envoyées sur ton compte Figma, pas celles installées sur ton ordinateur. Parade : Envoie tes polices sur Figma et place les images toi-même, ou demande-lui de les téléverser d'abord.
 
 Sources:
 - https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server
@@ -476,10 +476,10 @@ Tips:
 - The right package: The official server is called “analytics-mcp”. A project with an almost identical name exists, and the Google team has seen users install the wrong one.
 
 Pitfalls:
-- A long setup: Setting it up can take an hour the first time. Workaround: Do it with someone who knows the terminal. (user feedback)
-- Error 403 on first try: With your personal credentials, Google requires a Cloud project with Analytics turned on. Without it, access is refused. Workaround: Turn on Analytics Admin and Analytics Data in your project, then give its ID in the configuration.
-- On Windows, it hangs: Claude users on Windows saw every question spin until it gave up. Workaround: Update the server: one user confirms the latest version fixed it. (user feedback)
-- Credentials expire: The access granted to your computer doesn't always last, and missing read rights cause a “scopes” error. Workaround: Run the Google sign-in again from the terminal, asking for Analytics read access.
+- The setup takes forever?: Setting it up can take an hour the first time. Workaround: Do it with someone who knows the terminal. (user feedback)
+- Error 403 on first try?: With your personal credentials, Google requires a Cloud project with Analytics turned on. Without it, access is refused. Workaround: Turn on Analytics Admin and Analytics Data in your project, then give its ID in the configuration.
+- On Windows, it hangs?: Claude users on Windows saw every question spin until it gave up. Workaround: Update the server: one user confirms the latest version fixed it. (user feedback)
+- Access stopped working?: The access granted to your computer doesn't always last, and missing read rights cause a “scopes” error. Workaround: Run the Google sign-in again from the terminal, asking for Analytics read access.
 
 #### FR
 
@@ -496,10 +496,10 @@ Conseils :
 - Le bon paquet : Le serveur officiel s'appelle « analytics-mcp ». Un projet au nom presque identique existe, et l'équipe Google a déjà vu des utilisateurs installer le mauvais.
 
 Pièges :
-- Une installation longue : L'installation peut prendre une heure la première fois. Parade : Fais-la avec quelqu'un qui connaît le terminal. (retour d'utilisateurs)
-- Erreur 403 au premier essai : Avec tes identifiants personnels, Google exige un projet Cloud avec Analytics activé. Sans lui, l'accès est refusé. Parade : Active Analytics Admin et Analytics Data dans ton projet, puis indique son identifiant dans la configuration.
-- Sous Windows, ça mouline : Des utilisateurs de Claude sous Windows ont vu chaque question tourner dans le vide jusqu'à l'abandon. Parade : Mets le serveur à jour : un utilisateur confirme que la dernière version a réglé le problème. (retour d'utilisateurs)
-- Les identifiants expirent : L'accès accordé à ton ordinateur ne dure pas toujours, et un oubli de droits de lecture provoque une erreur de « scopes ». Parade : Relance la connexion Google depuis le terminal en demandant la lecture Analytics.
+- L'installation n'en finit pas ? : L'installation peut prendre une heure la première fois. Parade : Fais-la avec quelqu'un qui connaît le terminal. (retour d'utilisateurs)
+- Erreur 403 au premier essai ? : Avec tes identifiants personnels, Google exige un projet Cloud avec Analytics activé. Sans lui, l'accès est refusé. Parade : Active Analytics Admin et Analytics Data dans ton projet, puis indique son identifiant dans la configuration.
+- Sous Windows, ça tourne dans le vide ? : Des utilisateurs de Claude sous Windows ont vu chaque question tourner dans le vide jusqu'à l'abandon. Parade : Mets le serveur à jour : un utilisateur confirme que la dernière version a réglé le problème. (retour d'utilisateurs)
+- L'accès ne marche plus ? : L'accès accordé à ton ordinateur ne dure pas toujours, et un oubli de droits de lecture provoque une erreur de « scopes ». Parade : Relance la connexion Google depuis le terminal en demandant la lecture Analytics.
 
 Sources:
 - https://developers.google.com/analytics/devguides/MCP
@@ -525,7 +525,7 @@ Tips:
 
 Pitfalls:
 - Auto mode acts without asking: In Auto mode, Claude can send or move without asking, unless an automatic check objects. That check can be wrong. Workaround: Stay in manual mode for your client emails.
-- Google's technical setup: Google's servers need a Google Cloud project and an access for your assistant. It is not a button. Workaround: In Claude, take the built-in connectors. Keep Google's option for another assistant.
+- Want Google's own servers?: Google's servers need a Google Cloud project and an access for your assistant. It is not a button. Workaround: In Claude, take the built-in connectors. Keep Google's option for another assistant.
 
 #### FR
 
@@ -540,7 +540,7 @@ Conseils :
 
 Pièges :
 - Le mode Auto agit sans demander : En mode Auto, Claude peut envoyer ou déplacer sans te demander, sauf si un contrôle automatique s'y oppose. Ce contrôle peut se tromper. Parade : Reste en mode manuel pour tes mails clients.
-- L'installation technique de Google : Les serveurs de Google demandent un projet Google Cloud et un accès pour ton assistant. Ce n'est pas un bouton. Parade : Dans Claude, prends les connecteurs intégrés. Garde l'option de Google pour un autre assistant.
+- Tu veux les serveurs de Google ? : Les serveurs de Google demandent un projet Google Cloud et un accès pour ton assistant. Ce n'est pas un bouton. Parade : Dans Claude, prends les connecteurs intégrés. Garde l'option de Google pour un autre assistant.
 
 Sources:
 - https://developers.google.com/workspace/guides/configure-mcp-servers
@@ -616,10 +616,10 @@ Tips:
 - Active and “on demand”: A scenario only shows up if it's active and scheduled “on demand”. If one is missing, check those two settings first.
 
 Pitfalls:
-- Long scenario, lost answer: After a short wait, the assistant stops waiting for the answer, even though the scenario keeps running in Make. Workaround: Grant scenario read access when connecting, then ask it for the result a little later.
-- Connected, but nothing runs: ChatGPT users report a working connection, but scenarios that never run. Workaround: Check the scenario is active and “on demand”, give it a description, then look at its history in Make. (user feedback)
-- Hand-edited config gets stuck: A Claude Desktop user who had added Make by hand to the config file kept hitting an authorisation error. Workaround: Remove Make from the configuration file, then add it from Claude by signing in to your account. (user feedback)
-- On free, it only runs: On the free plan, it runs your scenarios but can neither inspect nor edit them. Workaround: Make your edits in Make, or move to a paid plan if you plan to hand it the workshop.
+- No answer on a long scenario?: After a short wait, the assistant stops waiting for the answer, even though the scenario keeps running in Make. Workaround: Grant scenario read access when connecting, then ask it for the result a little later.
+- Connected, but nothing runs?: ChatGPT users report a working connection, but scenarios that never run. Workaround: Check the scenario is active and “on demand”, give it a description, then look at its history in Make. (user feedback)
+- Your hand-edited config is stuck?: A Claude Desktop user who had added Make by hand to the config file kept hitting an authorisation error. Workaround: Remove Make from the configuration file, then add it from Claude by signing in to your account. (user feedback)
+- On free, it only runs?: On the free plan, it runs your scenarios but can neither inspect nor edit them. Workaround: Make your edits in Make, or move to a paid plan if you plan to hand it the workshop.
 
 #### FR
 
@@ -636,10 +636,10 @@ Conseils :
 - Actif et « à la demande » : Un scénario n'apparaît que s'il est actif et planifié « à la demande ». S'il manque à l'appel, vérifie ces deux réglages avant tout.
 
 Pièges :
-- Scénario long, réponse perdue : Passé un court délai, l'assistant n'attend plus la réponse, même si le scénario continue de tourner dans Make. Parade : Accorde la lecture des scénarios à la connexion, puis demande-lui le résultat un peu plus tard.
-- Connecté, mais rien ne part : Des utilisateurs de ChatGPT signalent une connexion qui fonctionne, mais des scénarios qui ne s'exécutent jamais. Parade : Vérifie que le scénario est actif et « à la demande », donne-lui une description, puis regarde son historique dans Make. (retour d'utilisateurs)
-- La config à la main coince : Un utilisateur de Claude Desktop qui avait ajouté Make à la main dans le fichier de configuration se heurtait à une erreur d'autorisation. Parade : Retire Make du fichier de configuration, puis ajoute-le depuis Claude en te connectant à ton compte. (retour d'utilisateurs)
-- En gratuit, il lance seulement : Sur le forfait gratuit, il lance tes scénarios mais ne peut ni les consulter en détail ni les modifier. Parade : Fais tes modifications dans Make, ou passe à un forfait payant si tu comptes lui confier l'atelier.
+- Pas de réponse sur un long scénario ? : Passé un court délai, l'assistant n'attend plus la réponse, même si le scénario continue de tourner dans Make. Parade : Accorde la lecture des scénarios à la connexion, puis demande-lui le résultat un peu plus tard.
+- Connecté, mais rien ne part ? : Des utilisateurs de ChatGPT signalent une connexion qui fonctionne, mais des scénarios qui ne s'exécutent jamais. Parade : Vérifie que le scénario est actif et « à la demande », donne-lui une description, puis regarde son historique dans Make. (retour d'utilisateurs)
+- Ta configuration à la main bloque ? : Un utilisateur de Claude Desktop qui avait ajouté Make à la main dans le fichier de configuration se heurtait à une erreur d'autorisation. Parade : Retire Make du fichier de configuration, puis ajoute-le depuis Claude en te connectant à ton compte. (retour d'utilisateurs)
+- En gratuit, il ne fait que lancer ? : Sur le forfait gratuit, il lance tes scénarios mais ne peut ni les consulter en détail ni les modifier. Parade : Fais tes modifications dans Make, ou passe à un forfait payant si tu comptes lui confier l'atelier.
 
 Sources:
 - https://help.make.com/make-mcp-server
@@ -669,8 +669,8 @@ Tips:
 
 Pitfalls:
 - It can share your boards: It can grant access to a board or space and change roles, and Miro mentions no confirmation on its side. Workaround: Do your sharing yourself in Miro, especially with a client, and never accept those actions without reading them.
-- One team at a time: It's connected to one team only: a board from another team returns an error, and signing in elsewhere replaces the previous connection. Workaround: Sign in again while viewing a board from the right team before switching between clients.
-- An invisible daily cap: Every action counts against a daily allowance, and outside Enterprise you can't see where you stand until you're blocked. Workaround: Aim precisely, one clear request per frame rather than ten attempts; once blocked, wait for the next day's reset.
+- A board returns an error?: It's connected to one team only: a board from another team returns an error, and signing in elsewhere replaces the previous connection. Workaround: Sign in again while viewing a board from the right team before switching between clients.
+- It stops for no visible reason?: Every action counts against a daily allowance, and outside Enterprise you can't see where you stand until you're blocked. Workaround: Aim precisely, one clear request per frame rather than ten attempts; once blocked, wait for the next day's reset.
 - An edit can erase: When it rewrites an area of the board, it can also delete items along the way. Workaround: Have it work in a fresh frame, or duplicate the board before letting it touch existing work.
 
 #### FR
@@ -689,8 +689,8 @@ Conseils :
 
 Pièges :
 - Il peut partager tes tableaux : Il peut donner accès à un tableau ou à un espace et changer les rôles, et Miro ne mentionne aucune confirmation de son côté. Parade : Fais tes partages toi-même dans Miro, surtout avec un client, et n'accepte jamais ces actions sans les lire.
-- Une équipe à la fois : Il n'est connecté qu'à une équipe : un tableau d'une autre équipe renvoie une erreur, et se connecter ailleurs remplace la connexion précédente. Parade : Reconnecte-toi en ouvrant un tableau de la bonne équipe avant de passer d'un client à l'autre.
-- Un plafond quotidien invisible : Chaque action compte dans une enveloppe quotidienne, et hors Enterprise tu ne vois pas où tu en es avant d'être bloqué. Parade : Vise juste avec une demande précise par cadre plutôt que dix essais ; une fois bloqué, attends la remise à zéro du lendemain.
+- Un tableau renvoie une erreur ? : Il n'est connecté qu'à une équipe : un tableau d'une autre équipe renvoie une erreur, et se connecter ailleurs remplace la connexion précédente. Parade : Reconnecte-toi en ouvrant un tableau de la bonne équipe avant de passer d'un client à l'autre.
+- Il s'arrête sans raison visible ? : Chaque action compte dans une enveloppe quotidienne, et hors Enterprise tu ne vois pas où tu en es avant d'être bloqué. Parade : Vise juste avec une demande précise par cadre plutôt que dix essais ; une fois bloqué, attends la remise à zéro du lendemain.
 - Une retouche peut effacer : Quand il réécrit une zone du tableau, il peut aussi supprimer des éléments au passage. Parade : Fais-le travailler dans un cadre neuf, ou duplique le tableau avant de le laisser toucher à l'existant.
 
 Sources:
@@ -720,8 +720,8 @@ Tips:
 - In ChatGPT, expect to click: In ChatGPT, work in small batches: it asks your approval for every change. (user feedback)
 
 Pitfalls:
-- Guest at a client's? Door shut: A guest cannot plug in an assistant. Workaround: Ask to become a member of the workspace, or copy the useful pages into yours.
-- Too many requests at once: Ask for too much at once and Notion blocks it for a while. Workaround: Split your request or try again a minute later.
+- A guest at a client's?: A guest cannot plug in an assistant. Workaround: Ask to become a member of the workspace, or copy the useful pages into yours.
+- Notion blocks it for a while?: Ask for too much at once and Notion blocks it for a while. Workaround: Split your request or try again a minute later.
 
 #### FR
 
@@ -738,8 +738,8 @@ Conseils :
 - Dans ChatGPT, prévois de cliquer : Dans ChatGPT, travaille par petits lots : il demande ton accord à chaque modification. (retour d'utilisateurs)
 
 Pièges :
-- Invité chez un client ? Porte fermée : Un invité ne peut pas brancher d'assistant. Parade : Demande à devenir membre de l'espace, ou copie les pages utiles chez toi.
-- Trop de demandes d'un coup : Si tu lui en demandes trop à la fois, Notion le bloque un moment. Parade : Découpe ta demande ou réessaie une minute plus tard.
+- Invité chez un client ? : Un invité ne peut pas brancher d'assistant. Parade : Demande à devenir membre de l'espace, ou copie les pages utiles chez toi.
+- Notion le bloque un moment ? : Si tu lui en demandes trop à la fois, Notion le bloque un moment. Parade : Découpe ta demande ou réessaie une minute plus tard.
 
 Sources:
 - https://developers.notion.com/guides/mcp/get-started-with-mcp
@@ -768,7 +768,7 @@ Situations:
 Tips:
 
 Pitfalls:
-- Nothing to write into it: You cannot have it create an invoice or fix an entry. Pennylane says writing is planned for later, with no date. Workaround: Create and fix in Pennylane; the assistant can then reread the result.
+- It won't create an invoice?: You cannot have it create an invoice or fix an entry. Pennylane says writing is planned for later, with no date. Workaround: Create and fix in Pennylane; the assistant can then reread the result.
 - Your figures leave for the assistant: What the assistant reads goes to its publisher, who handles it under its own rules, not Pennylane's. Workaround: Read your assistant's rules before opening your books to it.
 
 #### FR
@@ -783,7 +783,7 @@ Situations :
 Conseils :
 
 Pièges :
-- Rien à écrire dedans : Tu ne peux pas lui faire créer une facture ni corriger une écriture. Pennylane dit prévoir l'écriture plus tard, sans date. Parade : Crée et corrige dans Pennylane ; l'assistant peut ensuite relire le résultat.
+- Il refuse de créer une facture ? : Tu ne peux pas lui faire créer une facture ni corriger une écriture. Pennylane dit prévoir l'écriture plus tard, sans date. Parade : Crée et corrige dans Pennylane ; l'assistant peut ensuite relire le résultat.
 - Tes chiffres partent chez l'assistant : Ce que l'assistant lit passe chez son éditeur, qui le traite selon ses propres règles, pas celles de Pennylane. Parade : Lis les règles de ton assistant avant de lui ouvrir tes comptes.
 
 Sources:
@@ -847,7 +847,7 @@ Situations:
 Tips:
 
 Pitfalls:
-- No transfer by the assistant: If you ask for a transfer, it will not do it. At best it prepares a bulk-transfer request. Workaround: Sign the request in Qonto, or make the transfer yourself in the app.
+- It refuses a transfer?: If you ask for a transfer, it will not do it. At best it prepares a bulk-transfer request. Workaround: Sign the request in Qonto, or make the transfer yourself in the app.
 - Your figures leave for the assistant: What the assistant reads at Qonto goes to its publisher. Qonto cannot take it back, even after you disconnect. Workaround: Use a trusted professional account and open only what you need.
 
 #### FR
@@ -862,7 +862,7 @@ Situations :
 Conseils :
 
 Pièges :
-- Aucun virement par l'assistant : Si tu lui demandes un virement, il ne le fera pas. Au mieux, il prépare une demande de virements groupés. Parade : Signe la demande dans Qonto, ou fais le virement toi-même dans l'appli.
+- Il refuse un virement ? : Si tu lui demandes un virement, il ne le fera pas. Au mieux, il prépare une demande de virements groupés. Parade : Signe la demande dans Qonto, ou fais le virement toi-même dans l'appli.
 - Tes chiffres partent chez l'assistant : Ce que l'assistant lit chez Qonto passe chez son éditeur. Qonto ne peut plus le reprendre, même après la déconnexion. Parade : Utilise un compte professionnel de confiance et n'ouvre que ce qui sert.
 
 Sources:
@@ -891,9 +891,9 @@ Tips:
 - Check stock before changing it: Ask for the current count before correcting stock: you see what you're about to overwrite.
 
 Pitfalls:
-- Big batches stop short: It changes items one by one, and a large batch can stop partway. Workaround: Work in small batches and finish the rest in the Shopify admin.
-- One store per chat: Only one store is connected at a time, and a chat started before a switch can keep using the old one. Workaround: Ask it which store is connected, and open a new chat after every switch.
-- Store switch, broken connection: One user running two stores reports that after a switch, every action asked for re-authorisation, and reconnecting fixed nothing. Workaround: If the connection won't come back, contact Anthropic support, which Shopify points to for connector access issues. (user feedback)
+- A big batch stops halfway?: It changes items one by one, and a large batch can stop partway. Workaround: Work in small batches and finish the rest in the Shopify admin.
+- It acts on the wrong store?: Only one store is connected at a time, and a chat started before a switch can keep using the old one. Workaround: Ask it which store is connected, and open a new chat after every switch.
+- It keeps asking you to sign in?: One user running two stores reports that after a switch, every action asked for re-authorisation, and reconnecting fixed nothing. Workaround: If the connection won't come back, contact Anthropic support, which Shopify points to for connector access issues. (user feedback)
 - Its mistakes are yours: Shopify doesn't review what the assistant does: a wrong product change remains your responsibility. Workaround: Keep write actions behind approval and read every change before saying yes.
 
 #### FR
@@ -911,9 +911,9 @@ Conseils :
 - Le stock avant la correction : Demande le chiffre actuel avant de corriger un stock : tu vois ce que tu vas écraser.
 
 Pièges :
-- Les gros lots s'arrêtent : Il modifie les articles un par un, et un lot important peut s'interrompre en route. Parade : Travaille par petits lots et termine le reste dans l'administration Shopify.
-- Une boutique par conversation : Une seule boutique est branchée à la fois, et une conversation commencée avant un changement peut garder l'ancienne. Parade : Demande-lui quelle boutique est connectée, et ouvre une nouvelle conversation après chaque changement.
-- Changement de boutique, connexion cassée : Un utilisateur gérant deux boutiques signale qu'après un changement, chaque action réclamait une nouvelle autorisation, sans que la reconnexion règle rien. Parade : Si la connexion ne revient pas, contacte le support d'Anthropic, que Shopify désigne pour les problèmes d'accès au connecteur. (retour d'utilisateurs)
+- Un gros lot s'arrête en route ? : Il modifie les articles un par un, et un lot important peut s'interrompre en route. Parade : Travaille par petits lots et termine le reste dans l'administration Shopify.
+- Il agit sur la mauvaise boutique ? : Une seule boutique est branchée à la fois, et une conversation commencée avant un changement peut garder l'ancienne. Parade : Demande-lui quelle boutique est connectée, et ouvre une nouvelle conversation après chaque changement.
+- Il te redemande de te connecter ? : Un utilisateur gérant deux boutiques signale qu'après un changement, chaque action réclamait une nouvelle autorisation, sans que la reconnexion règle rien. Parade : Si la connexion ne revient pas, contacte le support d'Anthropic, que Shopify désigne pour les problèmes d'accès au connecteur. (retour d'utilisateurs)
 - Ses erreurs sont les vôtres : Shopify ne valide pas ce que fait l'assistant : une mauvaise modification de produit reste sous ta responsabilité. Parade : Garde l'écriture sous approbation et relis chaque changement avant de dire oui.
 
 Sources:
@@ -942,10 +942,10 @@ Tips:
 - Connect little, connect well: Slack points out that every server you add alongside it has its own security rules. When Slack is on in your assistant chat, only turn on the other servers you need.
 
 Pitfalls:
-- At a client's, the admin decides: In a client's Slack workspace, their admins approve connected assistants. Without them, you hit an install request. Workaround: Ask the admin for approval, or stick to your own workspace.
+- An install request appears?: In a client's Slack workspace, their admins approve connected assistants. Without them, you hit an install request. Workaround: Ask the admin for approval, or stick to your own workspace.
 - It writes everywhere, as you: The assistant can send or schedule a message in any conversation you can access. Workaround: Keep sending behind approval and check the recipient before saying yes.
-- Refused outside allowed addresses: If the workspace restricts IP addresses, your assistant's requests from elsewhere are rejected. Workaround: Check with the workspace admin whether your assistant's address can be added.
-- In Cursor, missing tools: Users only saw the older tool list: the new permissions weren't approved on Slack's side. Workaround: Clear Cursor's saved MCP sign-ins, reconnect, and have the admin approve the new permissions. (user feedback)
+- Your requests are rejected?: If the workspace restricts IP addresses, your assistant's requests from elsewhere are rejected. Workaround: Check with the workspace admin whether your assistant's address can be added.
+- Tools missing in Cursor?: Users only saw the older tool list: the new permissions weren't approved on Slack's side. Workaround: Clear Cursor's saved MCP sign-ins, reconnect, and have the admin approve the new permissions. (user feedback)
 
 #### FR
 
@@ -962,10 +962,10 @@ Conseils :
 - Branche peu, branche bien : Slack rappelle que chaque serveur ajouté à côté a ses propres règles de sécurité. Quand Slack est actif dans ta discussion avec l'assistant, n'active à côté que les serveurs dont tu as besoin.
 
 Pièges :
-- Chez un client, l'admin décide : Dans l'espace Slack d'un client, ce sont ses administrateurs qui approuvent les assistants branchés. Sans eux, tu tombes sur une demande d'installation. Parade : Demande l'accord de l'administrateur, ou limite-toi à ton propre espace.
+- Une demande d'installation s'affiche ? : Dans l'espace Slack d'un client, ce sont ses administrateurs qui approuvent les assistants branchés. Sans eux, tu tombes sur une demande d'installation. Parade : Demande l'accord de l'administrateur, ou limite-toi à ton propre espace.
 - Il écrit partout, en ton nom : L'assistant peut envoyer ou programmer un message dans n'importe quelle conversation à laquelle tu as accès. Parade : Garde l'envoi sous approbation et lis le destinataire avant de dire oui.
-- Refusé hors des adresses autorisées : Si l'espace limite les adresses IP, les demandes de ton assistant venues d'ailleurs sont rejetées. Parade : Vois avec l'administrateur de l'espace si l'adresse de ton assistant peut être ajoutée.
-- Dans Cursor, des outils manquants : Des utilisateurs n'ont vu que l'ancienne liste d'outils : les nouvelles permissions n'étaient pas approuvées côté Slack. Parade : Efface les connexions MCP enregistrées dans Cursor, reconnecte-toi, et fais approuver les nouvelles permissions par l'administrateur. (retour d'utilisateurs)
+- Tes demandes sont rejetées ? : Si l'espace limite les adresses IP, les demandes de ton assistant venues d'ailleurs sont rejetées. Parade : Vois avec l'administrateur de l'espace si l'adresse de ton assistant peut être ajoutée.
+- Dans Cursor, des outils manquent ? : Des utilisateurs n'ont vu que l'ancienne liste d'outils : les nouvelles permissions n'étaient pas approuvées côté Slack. Parade : Efface les connexions MCP enregistrées dans Cursor, reconnecte-toi, et fais approuver les nouvelles permissions par l'administrateur. (retour d'utilisateurs)
 
 Sources:
 - https://docs.slack.dev/ai/slack-mcp-server/
@@ -994,9 +994,9 @@ Tips:
 - Read the amount before saying yes: Customer, amount, currency: three seconds of reading avoid an awkward refund.
 
 Pitfalls:
-- Finalized doesn't mean sent: The assistant can create and finalize an invoice, but not send it to the client. Workaround: Turn on “Send finalized invoices to customers” in your billing settings. Or send the invoice yourself from your Stripe dashboard.
-- Live account greyed out at sign-in: One user reports that only test environments could be picked. Workaround: Check that your role allows it. Also check that MCP access is on for live mode, in your Stripe dashboard settings. (user feedback)
-- The session expires: The connection isn't permanent: the assistant loses access without warning. Workaround: Reconnect Stripe from your assistant when Stripe stops responding.
+- The client didn't get the invoice?: The assistant can create and finalize an invoice, but not send it to the client. Workaround: Turn on “Send finalized invoices to customers” in your billing settings. Or send the invoice yourself from your Stripe dashboard.
+- Your live account is greyed out?: One user reports that only test environments could be picked. Workaround: Check that your role allows it. Also check that MCP access is on for live mode, in your Stripe dashboard settings. (user feedback)
+- Access cut out?: The connection isn't permanent: the assistant loses access without warning. Workaround: Reconnect Stripe from your assistant when Stripe stops responding.
 
 #### FR
 
@@ -1013,9 +1013,9 @@ Conseils :
 - Relis le montant avant de dire oui : Client, montant, devise : trois secondes de lecture évitent un remboursement gênant.
 
 Pièges :
-- Finalisée ne veut pas dire envoyée : L'assistant peut créer et finaliser une facture, mais pas l'envoyer au client. Parade : Active « Envoyer les factures finalisées aux clients » dans les réglages de facturation. Ou envoie la facture toi-même depuis ton tableau de bord Stripe.
-- Compte réel grisé à la connexion : Un utilisateur signale que seuls les environnements de test étaient sélectionnables. Parade : Vérifie que ton rôle le permet. Vérifie aussi que l'accès MCP est activé pour le mode production, dans les réglages de ton tableau de bord Stripe. (retour d'utilisateurs)
-- La session expire : La connexion n'est pas permanente : l'assistant perd l'accès sans prévenir. Parade : Reconnecte Stripe depuis ton assistant quand Stripe ne répond plus.
+- Le client n'a pas reçu la facture ? : L'assistant peut créer et finaliser une facture, mais pas l'envoyer au client. Parade : Active « Envoyer les factures finalisées aux clients » dans les réglages de facturation. Ou envoie la facture toi-même depuis ton tableau de bord Stripe.
+- Ton compte réel est grisé ? : Un utilisateur signale que seuls les environnements de test étaient sélectionnables. Parade : Vérifie que ton rôle le permet. Vérifie aussi que l'accès MCP est activé pour le mode production, dans les réglages de ton tableau de bord Stripe. (retour d'utilisateurs)
+- L'accès s'est coupé ? : La connexion n'est pas permanente : l'assistant perd l'accès sans prévenir. Parade : Reconnecte Stripe depuis ton assistant quand Stripe ne répond plus.
 
 Sources:
 - https://docs.stripe.com/mcp
@@ -1045,9 +1045,9 @@ Tips:
 - Publish when you're ready: Review the form in Tally, then say “publish”.
 
 Pitfalls:
-- Styling changes right away: On a live form, question changes wait for publishing, but settings and styling changes apply immediately. Workaround: Try styling changes on a copy rather than on the form your clients are filling in.
-- It creates, but doesn't tidy: The assistant can't delete forms or responses: test runs pile up in your workspace. Workaround: Delete the test drafts yourself in Tally now and then.
-- Still in beta: Tally warns the server may change: today's behaviour may differ tomorrow. Workaround: Keep your essential forms in your own hands and check the result in Tally after each change.
+- The style changed live?: On a live form, question changes wait for publishing, but settings and styling changes apply immediately. Workaround: Try styling changes on a copy rather than on the form your clients are filling in.
+- Your test forms pile up?: The assistant can't delete forms or responses: test runs pile up in your workspace. Workaround: Delete the test drafts yourself in Tally now and then.
+- Something behaves differently?: Tally warns the server may change: today's behaviour may differ tomorrow. Workaround: Keep your essential forms in your own hands and check the result in Tally after each change.
 
 #### FR
 
@@ -1064,9 +1064,9 @@ Conseils :
 - Publie quand tout est prêt : Relis le formulaire dans Tally, puis dis « publie ».
 
 Pièges :
-- Le style change tout de suite : Sur un formulaire en ligne, les changements de questions attendent la publication, mais ceux des réglages et du style s'appliquent immédiatement. Parade : Teste tes changements de style sur une copie plutôt que sur le formulaire que tes clients remplissent.
-- Il crée, mais ne range pas : L'assistant ne peut supprimer ni formulaire ni réponse : les essais s'accumulent dans ton espace. Parade : Supprime toi-même les brouillons d'essai dans Tally de temps en temps.
-- Encore en bêta : Tally prévient que le serveur peut évoluer : un comportement d'aujourd'hui peut changer demain. Parade : Garde la main sur tes formulaires essentiels et vérifie le résultat dans Tally après chaque modification.
+- Le style a changé en ligne ? : Sur un formulaire en ligne, les changements de questions attendent la publication, mais ceux des réglages et du style s'appliquent immédiatement. Parade : Teste tes changements de style sur une copie plutôt que sur le formulaire que tes clients remplissent.
+- Tes essais s'accumulent ? : L'assistant ne peut supprimer ni formulaire ni réponse : les essais s'accumulent dans ton espace. Parade : Supprime toi-même les brouillons d'essai dans Tally de temps en temps.
+- Un comportement a changé ? : Tally prévient que le serveur peut évoluer : un comportement d'aujourd'hui peut changer demain. Parade : Garde la main sur tes formulaires essentiels et vérifie le résultat dans Tally après chaque modification.
 
 Sources:
 - https://developers.tally.so/api-reference/mcp
@@ -1094,9 +1094,9 @@ Tips:
 
 Pitfalls:
 - Publishing publishes everything: Publishing the site makes all the latest changes live, unfinished ones included, and Webflow describes no confirmation step. Workaround: Use the two-step publish and read the list of changes before accepting.
-- One workspace at a time: Each authorisation covers one workspace. To move to another client's sites, you have to reconnect. Workaround: In Claude, remove then reinstall Webflow, choosing the right workspace.
+- Can't see another client's sites?: Each authorisation covers one workspace. To move to another client's sites, you have to reconnect. Workaround: In Claude, remove then reinstall Webflow, choosing the right workspace.
 - Deleted file, no way back: The assistant can delete site assets, and Webflow says they can't be restored this way. Workaround: Keep a copy of your images and refuse deletions you didn't ask for.
-- Tools gone missing in Claude: Webflow has already reported CMS and page tools missing in the Claude apps. Workaround: In the Webflow connector's settings, refresh the tool list.
+- Tools missing in Claude?: Webflow has already reported CMS and page tools missing in the Claude apps. Workaround: In the Webflow connector's settings, refresh the tool list.
 
 #### FR
 
@@ -1114,9 +1114,9 @@ Conseils :
 
 Pièges :
 - Publier, c'est tout publier : La publication du site met en ligne toutes les dernières modifications, y compris celles en cours, et Webflow ne décrit aucune étape de confirmation. Parade : Passe par la publication en deux temps et lis la liste des changements avant d'accepter.
-- Un espace de travail à la fois : Chaque autorisation couvre un seul espace de travail. Pour passer aux sites d'un autre client, il faut se reconnecter. Parade : Dans Claude, retire puis réinstalle Webflow en choisissant le bon espace.
+- Tu ne vois pas les sites d'un autre client ? : Chaque autorisation couvre un seul espace de travail. Pour passer aux sites d'un autre client, il faut se reconnecter. Parade : Dans Claude, retire puis réinstalle Webflow en choisissant le bon espace.
 - Fichier supprimé, sans retour : L'assistant peut supprimer des fichiers du site, et Webflow indique qu'ils ne se restaurent pas par ce biais. Parade : Garde une copie de tes images et refuse les suppressions que tu n'as pas demandées.
-- Des outils disparus dans Claude : Webflow a déjà signalé des outils CMS et de pages absents dans les applis Claude. Parade : Dans les réglages du connecteur Webflow, actualise la liste des outils.
+- Des outils manquent dans Claude ? : Webflow a déjà signalé des outils CMS et de pages absents dans les applis Claude. Parade : Dans les réglages du connecteur Webflow, actualise la liste des outils.
 
 Sources:
 - https://developers.webflow.com/mcp/reference/overview
@@ -1144,9 +1144,9 @@ Tips:
 - A fixed list, in managed mode: By default, the assistant can find and turn on new actions by itself. In managed mode, you set the list.
 
 Pitfalls:
-- The task counter keeps ticking: One user went over their limit without understanding why: the assistant's calls weren't in the usual Zap usage chart. Workaround: Watch the MCP task counter in the billing and usage settings. (user feedback)
-- Limit reached, everything stops: Once the task limit is reached, actions fail with an error until the next cycle, unless pay-per-task is on. Workaround: Wait for the reset, change plan, or do the action by hand in the meantime.
-- Shared connections left out: Connections another Zapier user shared with you aren't added automatically. Workaround: Connect the app with your own account in Zapier.
+- Over your task limit?: One user went over their limit without understanding why: the assistant's calls weren't in the usual Zap usage chart. Workaround: Watch the MCP task counter in the billing and usage settings. (user feedback)
+- Actions fail with an error?: Once the task limit is reached, actions fail with an error until the next cycle, unless pay-per-task is on. Workaround: Wait for the reset, change plan, or do the action by hand in the meantime.
+- A shared connection is missing?: Connections another Zapier user shared with you aren't added automatically. Workaround: Connect the app with your own account in Zapier.
 - A link that opens everything: A connection key or URL grants access to your tools and their data, and lasts a long time. Workaround: Never paste the key or URL into a message, a document or a shared chat.
 
 #### FR
@@ -1164,9 +1164,9 @@ Conseils :
 - Une liste fixe, en mode géré : Par défaut, l'assistant peut chercher et activer de nouvelles actions lui-même. En mode géré, c'est toi qui fixes la liste.
 
 Pièges :
-- Le compteur de tâches file : Un utilisateur a dépassé sa limite sans comprendre pourquoi : les appels de l'assistant ne figuraient pas dans le graphique habituel de ses Zaps. Parade : Suis le compteur des tâches MCP dans les réglages de facturation et d'usage. (retour d'utilisateurs)
-- Limite atteinte, tout s'arrête : Une fois la limite de tâches atteinte, les actions échouent sur une erreur jusqu'au prochain cycle, sauf si la facturation à l'usage est activée. Parade : Attends le renouvellement, change de forfait, ou fais l'action à la main en attendant.
-- Connexions partagées non reprises : Les connexions qu'un autre utilisateur Zapier t'a partagées ne sont pas ajoutées d'office. Parade : Connecte l'appli avec ton propre compte dans Zapier.
+- Ta limite de tâches est dépassée ? : Un utilisateur a dépassé sa limite sans comprendre pourquoi : les appels de l'assistant ne figuraient pas dans le graphique habituel de ses Zaps. Parade : Suis le compteur des tâches MCP dans les réglages de facturation et d'usage. (retour d'utilisateurs)
+- Les actions échouent sur une erreur ? : Une fois la limite de tâches atteinte, les actions échouent sur une erreur jusqu'au prochain cycle, sauf si la facturation à l'usage est activée. Parade : Attends le renouvellement, change de forfait, ou fais l'action à la main en attendant.
+- Une connexion partagée manque ? : Les connexions qu'un autre utilisateur Zapier t'a partagées ne sont pas ajoutées d'office. Parade : Connecte l'appli avec ton propre compte dans Zapier.
 - Un lien qui ouvre tout : Une clé ou une adresse de connexion donne accès à tes outils et à leurs données, sans expirer de sitôt. Parade : Ne colle jamais cette clé ou cette adresse dans un message, un document ou une conversation partagée.
 
 Sources:

@@ -343,5 +343,71 @@
       "en": "It reads a presentation's content, then renders it as images for a visual check."
     }
   ],
-  "layout": "directory"
+  "layout": "directory",
+  "install_guide": {
+    "claude_web": {
+      "steps": [
+        {
+          "fr": "Ouvre `Paramètres > Capacités` (`Settings > Capabilities`) et active `Créer et modifier des fichiers` (`Create and edit files`).",
+          "en": "Open `Settings > Capabilities` and turn on `Create and edit files`.",
+          "link": {
+            "url": "https://claude.ai/settings/capabilities",
+            "label": {
+              "fr": "Ouvrir les réglages",
+              "en": "Open the settings"
+            }
+          },
+          "note": {
+            "fr": "Sur Free, Pro et Max, tu l'actives toi-même ; sur Team et Enterprise, c'est l'administrateur.",
+            "en": "On Free, Pro and Max you turn it on yourself; on Team and Enterprise, the administrator does."
+          }
+        },
+        {
+          "fr": "Ouvre `Personnaliser > Compétences` (`Customize > Skills`).",
+          "en": "Open `Customize > Skills`."
+        },
+        {
+          "fr": "Vérifie que l'interrupteur du skill « pptx » est activé.",
+          "en": "Check that the “pptx” skill is on: it is the toggle."
+        },
+        {
+          "fr": "Pour tester, demande-lui : « Crée une présentation de cinq diapositives ».",
+          "en": "To test it, ask: “Create a five-slide presentation”."
+        }
+      ]
+    },
+    "code": {
+      "project": {
+        "command": "npx skills add anthropics/skills --skill pptx -a claude-code",
+        "where": {
+          "fr": "S'installe dans le dossier .claude/skills/ du projet où tu lances la commande.",
+          "en": "Installs into the .claude/skills/ folder of the project where you run the command."
+        }
+      },
+      "global": {
+        "command": "npx skills add anthropics/skills --skill pptx -a claude-code -g",
+        "where": {
+          "fr": "S'installe dans ~/.claude/skills/ : disponible dans tous tes projets.",
+          "en": "Installs into ~/.claude/skills/: available in all your projects."
+        }
+      },
+      "once": {
+        "command": "npx skills use anthropics/skills@pptx --agent claude-code",
+        "where": {
+          "fr": "Rien n'est installé : le skill sert une fois, sans rester.",
+          "en": "Nothing is installed: the skill is used once and does not stay."
+        }
+      },
+      "prompt": {
+        "text": {
+          "fr": "Installe le skill PowerPoint d'Anthropic : récupère le dossier skills/pptx du dépôt anthropics/skills sur GitHub, copie-le dans ~/.claude/skills/pptx, puis vérifie que le fichier SKILL.md s'y trouve.",
+          "en": "Install Anthropic's PowerPoint skill: fetch the skills/pptx folder from the anthropics/skills repository on GitHub, copy it into ~/.claude/skills/pptx, then check that the SKILL.md file is there."
+        },
+        "where": {
+          "fr": "À coller dans Claude Code : il récupère le dossier du skill et le copie au bon endroit.",
+          "en": "Paste it into Claude Code: it fetches the skill's folder and copies it to the right place."
+        }
+      }
+    }
+  }
 }
