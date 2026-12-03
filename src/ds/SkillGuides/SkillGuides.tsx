@@ -1,13 +1,14 @@
 import { useState, type ReactNode } from "react";
 import { ArrowUpRight, BadgeCheck, BarChart3, ShieldCheck, Check, ClipboardCheck, Code2, Copy, FileText, Globe, Megaphone, MessageSquare, Palette, PenLine, Database, Plug, Receipt, Search, UserRound, X, Workflow, HelpCircle, GitCompare, Rocket, Briefcase } from "@/lib/icons";
 import { SAFETY_WORDS, say, skillTitle, typo, type Lang, type Pair, type SafetyLevel, type SkillSheet } from "@/lib/agents";
-import { SafetyBadge, ClientMark, CopyBlock, Sources, SkillBrief, SkillCues, SkillPlug, pageTitles, skillCues } from "../AgentSheet/AgentSheet";
+import { SafetyBadge, SkillInstallSection, ClientMark, CopyBlock, Sources, SkillBrief, SkillCues, SkillPlug, pageTitles, skillCues } from "../AgentSheet/AgentSheet";
 import { CLIENTS, clientLabel, type ClientId } from "@/lib/agentClients";
 import Button, { IconButton, LinkArrow, TextButton, buttonAttrs, linkClass } from "../Button/Button";
 import Tabs from "../Tabs/Tabs";
 import Fold from "../Fold/Fold";
 import Prompt from "../Prompt/Prompt";
 import Chapter, { Chapters } from "../Chapter/Chapter";
+import { agentsCompare } from "@/lib/agentsFaq";
 import { MCP_TRY_CHIPS, TRY_CHIPS, matchesServer, matchesSkill, recommendedRank } from "@/lib/skillSearch";
 import SituationArt, { type SceneId } from "../Situation/SituationArt";
 // The same wide chapters and grey cards as the sheets: their stylesheet, not a copy of it.
@@ -67,18 +68,25 @@ function HowToAdd({ howto, lang }: { howto: HowToTable; lang: Lang }) {
   </>;
 }
 
-export function SkillsEntryView({ lang, howto, needs, kits, publishers, link, allHref }: {
-  lang: Lang; howto: HowToTable; needs: GuideNeed[]; kits: GuideKit[];
-  /** Every vendor with skills: its guide when it has one (`id`), else only its count. */
-  publishers: { name: string; count: number; id?: string }[];
+/**
+ * « Les skills, en clair » (R4, 03/12/2026): a guide, not a catalogue. What a skill is (without and with), skill or MCP
+ * server, your first skill in two minutes (Claude's steps, the coding tool folded), is it safe (the three levels), and
+ * what next (the first recommended skills). Only what exists is shown: no tile that promises a page.
+ */
+export function SkillsEntryView({ lang, firstSkill, recommended, link, allHref, analysisHref }: {
+  lang: Lang;
+  /** The skill the guide installs as an example (Word): its install guide is the page's. */
+  firstSkill: SkillSheet;
+  /** The first recommended skills as cards (built by the page). */
+  recommended: ReactNode;
   link: GuideLink;
-  /** The full list of the vendors' skills. */
+  /** The full list of the skills. */
   allHref: string;
+  /** Where the analysis is explained (the first skill's technical details). */
+  analysisHref: string;
 }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  const first = needs.find((need) => need.status === "ready");
-  const soon = t("Bientôt", "Coming soon");
-  const sources = [...new Map(Object.values(howto).map((how) => [how!.source, { label: how!.source.replace(/^https:\/\//, "").split("/")[0], url: how!.source }])).values()];
+  const levels = ["safe", "review", "careful"] as const;
   return (
     <div className={styles.sheet} data-agent-sheet="skills-entry">
       <Chapters compact>
@@ -94,79 +102,28 @@ export function SkillsEntryView({ lang, howto, needs, kits, publishers, link, al
 
         <Chapter id="mcp" chapter="mcp" width="wide" title={t("Skill ou serveur MCP ?", "Skill or MCP server?")}
           lead={t("Deux mots qu'on confond. L'un apprend une méthode à l'assistant, l'autre lui ouvre la porte d'un outil.", "Two words that get mixed up. One teaches the assistant a method, the other opens the door to a tool.")}>
-          <ul className={styles.adviceCards}>
-            <GuideCard icon={<FileText />} palette="sky" title={t("Un skill, c'est une méthode", "A skill is a method")}>
-              {t("Il dit à l'assistant comment faire : le plan d'un devis, la mise en page d'un compte rendu. Il ne touche à aucun de tes comptes.", "It tells the assistant how to do something: a quote's outline, a report's layout. It touches none of your accounts.")}
-            </GuideCard>
-            <GuideCard icon={<Code2 />} palette="butter" title={t("Un serveur MCP, c'est une connexion", "An MCP server is a connection")}
-              action={link("/mcp", linkClass(), <>{t("Voir les serveurs MCP", "See the MCP servers")}<LinkArrow shown /></>)}>
-              {t("Il donne à l'assistant l'accès à un outil : lire tes pages Notion, voir tes factures. Les deux se complètent.", "It gives the assistant access to a tool: read your Notion pages, see your invoices. The two complete each other.")}
-            </GuideCard>
-          </ul>
+          <AgentsCompare lang={lang} columns={agentsCompare(lang)} marks={{ mcp: <Plug />, skill: <SkillMark square size={32} icon={<FileText size={20} />} /> }} />
+          <p className={`${styles.reading} ${styles.linkRow}`}>{link("/skills", linkClass(), <>{t("Voir les skills", "See the skills")}<LinkArrow shown /></>)}{link("/mcp", linkClass(), <>{t("Voir les serveurs MCP", "See the MCP servers")}<LinkArrow shown /></>)}</p>
         </Chapter>
 
-        {Object.keys(howto).length > 0 && (
-          <Chapter chapter="plug" width="wide" title={t("Ton premier skill en 2 minutes", "Your first skill in 2 minutes")}
-            lead={t("Un seul, sur une tâche que tu répètes. Les étapes que les éditeurs donnent eux-mêmes, selon l'endroit où tu utilises l'IA.", "Just one, for a task you repeat. The steps the vendors give themselves, depending on where you use AI.")}>
-            <HowToAdd howto={howto} lang={lang} />
-          </Chapter>
-        )}
-
-        <Chapter chapter="kits" width="wide" title={t("Ton métier", "Your trade")}
-          lead={t("Un kit par métier : le premier skill à installer, puis deux pour la suite.", "One kit per trade: the first skill to install, then two for later.")}>
-          <ul className={styles.adviceCards}>
-            {kits.map((kit) => (
-              <GuideCard key={kit.id} icon={<UserRound />} palette={kit.status === "ready" ? "mint" : "butter"} title={say(lang, kit.title)}
-                action={kit.status === "ready" ? link(`/skills/kits/${kit.id}`, linkClass(), <>{t("Voir le kit", "See the kit")}<LinkArrow shown /></>) : <span className={styles.meta}>{soon}</span>}>
-                {raise(say(lang, kit.lead))}
-              </GuideCard>
-            ))}
-          </ul>
+        <Chapter id="first" chapter="first" width="wide" title={t("Ton premier skill en 2 minutes", "Your first skill in 2 minutes")}
+          lead={t("Le skill Word, pas à pas. Un seul, sur une tâche que tu répètes.", "The Word skill, step by step. Just one, for a task you repeat.")}>
+          <SkillInstallSection skill={firstSkill} lang={lang} codeInFold />
         </Chapter>
 
-        <Chapter chapter="start" width="wide" title={t("Par où commencer", "Where to start")}>
-          <ul className={styles.adviceCards}>
-            <GuideCard icon={<UserRound />} palette="mint" title={t("Tu ne codes pas", "You do not code")}
-              action={first && link(`/skills/needs/${first.id}`, linkClass(), <>{t("Voir les skills de documents", "See the document skills")}<LinkArrow shown /></>)}>
-              {t("Commence par les documents : Word, Excel, PowerPoint. Tu les demandes en conversation, comme n'importe quelle tâche.", "Start with documents: Word, Excel, PowerPoint. You ask for them in conversation, like any other task.")}
-            </GuideCard>
-            <GuideCard icon={<Code2 />} palette="butter" title={t("Tu codes", "You code")}
-              action={publishers.find((p) => p.id) && link(`/skills/vendors/${publishers.find((p) => p.id)!.id}`, linkClass(), <>{t(`Voir les skills ${publishers.find((p) => p.id)!.name}`, `See ${publishers.find((p) => p.id)!.name}'s skills`)}<LinkArrow shown /></>)}>
-              {t("Les skills des éditeurs (Webflow, Stripe, Figma…) se règlent avec une commande dans ton outil de code, et t'évitent des allers-retours.", "Vendors' skills (Webflow, Stripe, Figma…) are set up with one command in your coding tool, and save you back and forth.")}
-            </GuideCard>
+        <Chapter id="safe" chapter="safe" width="wide" title={t("Est-ce sûr ?", "Is it safe?")}
+          lead={t("Chaque skill est lu avant d'être montré, et reçoit un niveau.", "Every skill is read before it is shown, and given a level.")}>
+          <ul className={styles.sentences}>
+            {levels.map((level) => <li key={level} className={styles.safetyRow}><SafetyBadge lang={lang} level={level} /><span className={styles.reading}>{say(lang, SAFETY_WORDS[level].sentence).replace(/^[^:]+:\s*/, "")}</span></li>)}
           </ul>
+          <p className={styles.reading}>{link(analysisHref, linkClass(), <>{t("Comment on analyse", "How we analyse")}<LinkArrow shown /></>)}</p>
         </Chapter>
 
-        <Chapter chapter="needs" width="wide" title={t("Les skills par besoin", "Skills by need")}
-          lead={t("Choisis par ce que tu veux produire, pas par un nom de skill.", "Pick by what you want to produce, not by a skill's name.")}>
-          <ul className={styles.adviceCards}>
-            {needs.map((need) => (
-              <GuideCard key={need.id} icon={NEED_ICON[need.id as keyof typeof NEED_ICON] ?? <FileText />} palette={need.status === "ready" ? "sky" : "butter"} title={say(lang, need.title)}
-                action={need.status === "ready" ? link(`/skills/needs/${need.id}`, linkClass(), <>{t("Voir ces skills", "See these skills")}<LinkArrow shown /></>) : <span className={styles.meta}>{soon}</span>}>
-                {raise(say(lang, need.lead))}
-              </GuideCard>
-            ))}
-          </ul>
+        <Chapter id="next" chapter="next" width="wide" title={t("Et ensuite ?", "What next?")}
+          lead={t("Les trois skills par lesquels commencer.", "The three skills to start with.")}>
+          {recommended}
+          <p className={styles.reading}>{link(allHref, linkClass(), <>{t("Tous les skills", "All skills")}<LinkArrow shown /></>)}</p>
         </Chapter>
-
-        <Chapter chapter="vendors" width="wide" title={t("Liés à tes outils", "Tied to your tools")}
-          lead={t("Les éditeurs de tes outils publient aussi des skills. Un guide par éditeur, trié par usage, qui dit ce qui demande de coder.", "The makers of your tools also publish skills. One guide per vendor, sorted by use, saying what takes code.")}>
-          <ul className={styles.adviceCards}>
-            {publishers.map((publisher) => (
-              <GuideCard key={publisher.name} icon={<Code2 />} palette="butter" title={publisher.name}
-                action={publisher.id ? link(`/skills/vendors/${publisher.id}`, linkClass(), <>{t("Le guide", "The guide")}<LinkArrow shown /></>) : <span className={styles.meta}>{soon}</span>}>
-                {lang === "en" ? `${publisher.count} skills` : `${publisher.count} skills`}
-              </GuideCard>
-            ))}
-          </ul>
-          <p className={styles.reading}>{link(allHref, linkClass(), <>{t("Voir la liste de tous les skills des éditeurs", "See the list of every vendor skill")}<LinkArrow shown /></>)}</p>
-        </Chapter>
-
-        {sources.length > 0 && (
-          <Chapter chapter="annex" tone="notes" width="wide">
-            <Sources lang={lang} reportHref="/contact" groups={[{ title: t("Pages officielles", "Official pages"), links: pageTitles(sources, lang) }]} />
-          </Chapter>
-        )}
       </Chapters>
     </div>
   );
@@ -328,7 +285,7 @@ export function SkillsHubView({ lang, categories, link, onSearch, command, share
     { icon: <HelpCircle />, title: t("C'est quoi un skill ?", "What is a skill?"), text: t("Ce que c'est, et ce que ça change pour toi.", "What it is, and what it changes for you."), to: "/skills/start" },
     { icon: <GitCompare />, title: t("Skill ou serveur MCP ?", "Skill or MCP server?"), text: t("MCP : l'accès à un outil. Skill : une méthode.", "MCP: access to a tool. Skill: a method."), to: "/agents#agents-compare-title" },
     { icon: <Rocket />, title: t("Ton premier skill en 2 min", "Your first skill in 2 min"), text: t("Un document Word, pas à pas.", "A Word document, step by step."), to: "/skills/docx#docx-install-card" },
-    { icon: <Briefcase />, title: t("Les skills de ton métier", "Skills for your trade"), text: t("Le premier skill à ajouter, graphiste ou consultant.", "The first skill to add, designer or consultant."), to: "/skills/kits/graphiste" },
+    { icon: <ShieldCheck />, title: t("Est-ce sûr ?", "Is it safe?"), text: t("Trois niveaux, lus avant d'être montrés.", "Three levels, read before they are shown."), to: "/skills/start#safe" },
   ];
   return (
     <div className={styles.sheet} data-agent-sheet="skills-hub">
@@ -445,7 +402,7 @@ export function McpHubView({ lang, link, shelves, query, onQuery, onSearch, reco
     { icon: <HelpCircle />, title: t("C'est quoi un serveur MCP ?", "What is an MCP server?"), text: t("Une connexion : ton assistant travaille dans ton outil.", "A connection: your assistant works inside your tool."), to: "/skills/start#mcp" },
     { icon: <GitCompare />, title: t("Serveur MCP ou skill ?", "MCP server or skill?"), text: t("MCP : l'accès à un outil. Skill : une méthode.", "MCP: access to a tool. Skill: a method."), to: "/agents#agents-compare-title" },
     { icon: <Rocket />, title: t("Ton premier branchement en 2 min", "Your first connection in 2 min"), text: t("Notion, en lecture seule pour commencer.", "Notion, read-only to start."), to: "/mcp/notion-mcp#notion-mcp-brancher" },
-    { icon: <Briefcase />, title: t("Les serveurs de ton métier", "Servers for your trade"), text: t("Choisis par besoin, avec ta stack.", "Choose by need, with your stack."), to: "/agents" },
+    { icon: <ShieldCheck />, title: t("Qu'est-ce que je laisse faire ?", "What do I let it do?"), text: t("Lire, modifier, supprimer : tu choisis.", "Read, change, delete: you choose."), to: "/mcp/notion-mcp#control" },
   ];
   return (
     <div className={styles.sheet} data-agent-sheet="mcp-hub">

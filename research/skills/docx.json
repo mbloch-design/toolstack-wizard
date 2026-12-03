@@ -330,8 +330,8 @@
           "en": "Check that the “docx” skill is on: it is the toggle."
         },
         {
-          "fr": "Teste : demande « Crée un document Word d'une page ».",
-          "en": "Test it: ask “Create a one-page Word document”."
+          "fr": "Pour tester, demande-lui : « Crée un document Word d'une page ».",
+          "en": "To test it, ask: “Create a one-page Word document”."
         }
       ]
     },

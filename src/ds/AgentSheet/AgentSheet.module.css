@@ -2435,9 +2435,8 @@
 
 .agentCardTitleText {
   display: block;
-  overflow: hidden;
-  white-space: nowrap;
-  text-overflow: ellipsis;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
 }
 
 .agentCardBy {
@@ -3376,4 +3375,11 @@
 /* The notes band's pull toward the footer must not slide under the full-width zone that follows the two columns. */
 .colSource [data-chapter][data-tone="notes"] {
   margin-block-end: 0;
+}
+
+/* Two links on one line, 24 apart (a guide's ways on). */
+.linkRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2) var(--tt-space-6);
 }

@@ -116,15 +116,18 @@ export const AgentsEnd: Story = {
 
 /** « Les skills, en clair »: what a skill is with a before and after, how to add one, where to start, by need, by tool. */
 export const Entry: Story = {
-  render: (_args, context) => <SkillsEntryView lang={context.globals.lang} howto={HOWTO} needs={NEEDS} kits={KITS} link={link} allHref="/fr/skills/all"
-    publishers={[{ name: "Webflow", count: 22, id: "webflow" }, { name: "Stripe", count: 7 }, { name: "Figma", count: 11 }]} />,
+  render: (_args, context) => <SkillsEntryView lang={context.globals.lang} firstSkill={SKILLS.find((skill) => skill.slug === "docx")!} link={link} allHref="/fr/skills/all" analysisHref="/fr/skills/docx#details"
+    recommended={<AgentCards lang={context.globals.lang} variant="refined" link={link} cards={[]} />} />,
   play: async ({ canvas, canvasElement, globals }) => {
     const fr = globals.lang !== "en";
-    await expect(chapters(canvasElement)).toEqual(["head", "mcp", "plug", "kits", "start", "needs", "vendors", "annex"]);
+    // A guide, not a catalogue: what a skill is, skill or server, your first skill, is it safe, what next. No tile that promises a page.
+    await expect(chapters(canvasElement)).toEqual(["head", "mcp", "first", "safe", "next"]);
     await assertHeadings(canvasElement);
     await expect(canvas.getByRole("heading", { level: 1, name: fr ? "Les skills, en clair" : "Skills, plainly" })).toBeVisible();
     await expect(canvas.getByText(fr ? "Sans" : "Without")).toBeVisible();
-    await expect(canvas.getAllByText(fr ? "Bientôt" : "Coming soon").length).toBeGreaterThan(0);
+    await expect(canvas.queryByText(fr ? /Bientôt/ : /Coming soon/)).toBeNull();
+    await expect(canvasElement.querySelectorAll("[data-chapter=safe] [data-level]")).toHaveLength(3);
+    await expect(canvasElement.querySelectorAll("[data-install] ol li").length).toBeGreaterThanOrEqual(3);
   },
 };
 

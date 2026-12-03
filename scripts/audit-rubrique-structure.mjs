@@ -81,7 +81,7 @@ export const inspectStructure = () => {
       const hollow = [...document.querySelectorAll("main [data-chapter]")].filter((c) => c.dataset.chapter !== "head" && c.dataset.tone !== "notes").filter((c) => { const title = c.querySelector("h2"); const rest = (c.innerText || "").replace(title?.innerText || "", "").replace(c.querySelector("[class*=lead]")?.innerText || "", "").trim(); return rest.length < 20; }).map((c) => c.dataset.chapter);
       if (hollow.length) issues.push("section(s) creuse(s) : " + hollow.join(" | "));
       // One template: every server and skill sheet is on the directory layout (there is no other).
-      if (/^\/(fr|en)\/(mcp|skills)\/[^/]+$/.test(location.pathname) && !/\/skills\/(all|start)$/.test(location.pathname)) {
+      if (/^\/(fr|en)\/(mcp|skills)\/[^/]+$/.test(location.pathname) && !/\/(skills\/(all|start)|mcp\/all)$/.test(location.pathname)) {
         const sheet = document.querySelector("main [data-agent-sheet]");
         if (!sheet || sheet.getAttribute("data-layout") !== "directory") issues.push("fiche hors du gabarit unique (data-layout=directory absent)");
       }
@@ -124,6 +124,9 @@ export const inspectStructure = () => {
         if (r.right > b.right + 1.5 || r.left < b.left - 1.5) clipped.push(`${e.tagName.toLowerCase()}.${String(e.className).split(" ")[0].replace(/_[a-z0-9]{5,}$/, "")} (${Math.round(r.left)}–${Math.round(r.right)} dans ${Math.round(b.left)}–${Math.round(b.right)})`);
       }
       if (clipped.length) issues.push(`${clipped.length} élément(s) dépassent le bord de leur conteneur : ` + clipped.slice(0, 4).join(" | "));
+      // No promise: a tile or a card that says « Bientôt » is a page that does not exist (only what exists is shown).
+      const soon = [...document.querySelectorAll("main *")].filter((e) => e.children.length === 0 && /^(Bientôt|Coming soon)$/i.test((e.textContent || "").trim()));
+      if (soon.length) issues.push(`${soon.length} élément(s) « Bientôt » affiché(s) : une promesse vide`);
       return { n: hs.length, issues };
     };
 

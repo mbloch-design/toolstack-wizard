@@ -20,7 +20,7 @@ const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/agents/cata
 const paths = ["fr", "en"].flatMap((lang) => [
   `/${lang}/agents`, `/${lang}/mcp`, `/${lang}/mcp/all`, `/${lang}/skills`, `/${lang}/skills/all`, `/${lang}/skills/start`,
   // R4 (26/11/2026): the skills' guides.
-  `/${lang}/skills/needs/documents`, `/${lang}/skills/kits/graphiste`, `/${lang}/skills/kits/consultant`, `/${lang}/skills/vendors/webflow`,
+  `/${lang}/skills/needs/documents`, `/${lang}/skills/vendors/webflow`,
   ...catalog.servers.map((s) => `/${lang}/mcp/${s.slug}`),
   ...(ALL ? catalog.skills : catalog.skills.slice(0, 5)).map((k) => `/${lang}/skills/${k.slug}`),
 ]);

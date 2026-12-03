@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { Helmet } from "react-helmet-async";
 import { useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { Link } from "@/lib/routerLinks";
 import { useLang } from "@/hooks/useLang";
@@ -93,15 +94,14 @@ export const SkillsEntryPage = () => {
   const { lang, link, trail } = useGuide();
   const seo = skillStartSeo(lang);
   useGuideSeo(seo, AGENTS_JSONLD_ID, lang);
-  const counts = new Map<string, number>();
-  for (const skill of SKILLS) counts.set(skill.publisher, (counts.get(skill.publisher) ?? 0) + 1);
-  const guided = new Map(VENDORS.map((vendor) => [vendor.publisher, vendor.id]));
-  // Vendors' skills only: the generalist ones are « by need ». Biggest first.
-  const publishers = [...counts].filter(([name]) => name !== "Anthropic").sort((a, b) => b[1] - a[1]).map(([name, count]) => ({ name, count, ...(guided.has(name) ? { id: guided.get(name) } : {}) }));
+  // The first skills to start with (the hub's order), as the lists' cards: the kits by trade are stacks and leave this page.
+  const recommended = ["docx", "pptx", "xlsx"].map((slug) => INDEX.find((skill) => skill.slug === slug)).filter((skill): skill is ListSkill => !!skill);
+  const first = SKILLS.find((skill) => skill.slug === "docx")!;
   return (
     <Page>
       <Breadcrumb includeSchema={false} items={trail(seo.trail)} />
-      <SkillsEntryView lang={lang} howto={HOWTO} needs={NEEDS} kits={KITS} publishers={publishers} link={link} allHref="/skills/all" />
+      <SkillsEntryView lang={lang} firstSkill={first} link={link} allHref="/skills/all" analysisHref="/skills/docx#details"
+        recommended={<AgentCards lang={lang} variant="refined" link={link} cards={recommended.map((skill) => refinedSkillCard(skill as unknown as SkillCard, lang))} />} />
     </Page>
   );
 };
@@ -132,6 +132,7 @@ export const SkillKitPage = () => {
   useGuideSeo(seo, AGENT_SHEET_JSONLD_ID, lang);
   const first = kit ? SKILLS.find((skill) => skill.slug === kit.first) : undefined;
   if (!kit || !seo || !first?.advice) return <NotFound />;
+  // The kits by trade are stacks, not skills: reachable, out of the navigation, not indexed until they join the Stacks.
   const next = kit.next.map((slug) => SKILLS.find((skill) => skill.slug === slug)).filter((skill): skill is SkillSheet => !!skill);
   const mcpCards = (mcpIndex as unknown as McpCard[]);
   const mcpBlock = kit.mcp?.length ? <MediaCards label={lang === "en" ? "MCP servers" : "Serveurs MCP"}>
@@ -144,6 +145,7 @@ export const SkillKitPage = () => {
   const reportHref = `${prefix}/contact?subject=${encodeURIComponent(t(`Correction de page : ${kit.title.fr} (${seo.url})`, `Page correction: ${kit.title.en} (${seo.url})`) as string)}`;
   return (
     <Page>
+      <Helmet><meta name="robots" content="noindex, follow" /></Helmet>
       <Breadcrumb includeSchema={false} items={trail(seo.trail)} />
       <SkillKitView lang={lang} kit={kit} first={first} next={next} link={link} reportHref={reportHref} mcpBlock={mcpBlock} />
     </Page>

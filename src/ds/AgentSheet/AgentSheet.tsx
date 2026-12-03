@@ -630,7 +630,7 @@ function UiText({ text }: { text: string }) {
 }
 
 /** The install section, in the page (R4, 27/11/2026): one level of tabs (where you use Claude), the numbered steps or the command with its copy, a quiet choice of scope under it, then the same thing asked in words. */
-function SkillInstallSection({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
+export function SkillInstallSection({ skill, lang, codeInFold = false }: { skill: SkillSheet; lang: Lang; /** A guide for newcomers: Claude's steps in view, the coding tool's command in a fold (« Tu utilises un outil de code »). */ codeInFold?: boolean }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   // A skill for everyone starts on Claude (the document skills are already there: a switch); the others on Claude Code.
   const webFirst = forEveryone(skill);
@@ -648,11 +648,7 @@ function SkillInstallSection({ skill, lang }: { skill: SkillSheet; lang: Lang })
     { id: "once", label: t("Essayer sans installer", "Try without installing") },
   ];
   const others = SCOPES.filter((item) => item.id !== scope);
-  return (
-    <div className={styles.installSection} data-install>
-      <Tabs variant="line" label={t("Où utilises-tu l'IA ?", "Where do you use AI?")} value={where} onChange={setWhere} panelId={`${skill.slug}-install`} tabs={webFirst ? [web, code] : [code, web]} />
-      <div id={`${skill.slug}-install`} role="tabpanel" className={styles.installPanel}>
-        {where === "web" ? (
+  const webPart = (
           <ol className={styles.installSteps}>
             {guide.claude_web.steps.map((step, index) => (
               <li key={step.fr} className={styles.installStep}>
@@ -665,7 +661,9 @@ function SkillInstallSection({ skill, lang }: { skill: SkillSheet; lang: Lang })
               </li>
             ))}
           </ol>
-        ) : <>
+  );
+  const codePart = (
+    <>
           <div className={styles.field}>
             <span className={styles.fieldSign} data-mono aria-hidden="true">$</span>
             <code className={styles.fieldCode} tabIndex={0} aria-label={t("Commande", "Command")}>{mode.command}</code>
@@ -682,7 +680,19 @@ function SkillInstallSection({ skill, lang }: { skill: SkillSheet; lang: Lang })
               <p className={styles.meta}>{say(lang, prompt.where)}</p>
             </div>
           )}
-        </>}
+        </>
+  );
+  if (codeInFold) return (
+    <div className={styles.installSection} data-install>
+      <div className={styles.installPanel}>{webPart}</div>
+      <Fold label={t("Tu utilises un outil de code", "You use a coding tool")}>{codePart}</Fold>
+    </div>
+  );
+  return (
+    <div className={styles.installSection} data-install>
+      <Tabs variant="line" label={t("Où utilises-tu l'IA ?", "Where do you use AI?")} value={where} onChange={setWhere} panelId={`${skill.slug}-install`} tabs={webFirst ? [web, code] : [code, web]} />
+      <div id={`${skill.slug}-install`} role="tabpanel" className={styles.installPanel}>
+        {where === "web" ? webPart : codePart}
       </div>
     </div>
   );
