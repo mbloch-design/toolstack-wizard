@@ -190,6 +190,8 @@ export const McpListPage = () => {
       server: card as unknown as McpListRow["server"], toolName: toolName(card.host_tool),
       shelf: shelves.find((shelf) => shelf.cards.some((c) => c.slug === card.slug))?.id ?? "",
       connection: card.transport === "local" ? "technical" : "online", access: card.access === "read" ? "read" : "write",
+      // How you sign in, as the vendor documents it; a server with no documented way matches neither choice.
+      signIn: [...((card.auth ?? []).includes("oauth") ? ["account" as const] : []), ...((card.auth ?? []).includes("key") ? ["key" as const] : [])],
       assistants: (["claude", "chatgpt", "gemini", "copilot"] as const).filter((a) => (card.setup ?? []).some((w) => w.assistant === a)),
     };
   });

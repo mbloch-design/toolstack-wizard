@@ -50,7 +50,7 @@ export function refinedMcpCard(card: McpCard, lang: Lang, o: { mark: ReactNode; 
     ...(o.action ? { action: o.action } : {}),
     refined: { publisher: card.publisher, showPublisher: !card.name.toLowerCase().includes(card.publisher.toLowerCase()) && !o.toolName.toLowerCase().includes(card.publisher.toLowerCase()), facts: [
       ...(card.transport === "remote" ? [{ icon: <Cloud size={14} strokeWidth={1.5} />, label: en ? "Online" : "En ligne" }] : card.transport === "local" ? [{ icon: <Laptop2 size={14} strokeWidth={1.5} />, label: en ? "On computer" : "Sur ordinateur" }] : []),
-      ...(card.auth === undefined ? [] : [{ icon: <Lock size={14} strokeWidth={1.5} />, label: auth.length === 0 ? (en ? "None" : "Aucune") : auth[0] === "oauth" ? (en ? "With your account" : "Avec ton compte") : (en ? "API key" : "Clé API") }]),
+      ...(card.auth === undefined ? [] : [{ icon: <Lock size={14} strokeWidth={1.5} />, label: auth.length === 0 ? (en ? "None" : "Aucune") : auth.includes("oauth") && auth.includes("key") ? (en ? "Account or key" : "Compte ou clé") : auth[0] === "oauth" ? (en ? "With your account" : "Avec ton compte") : (en ? "Key to copy" : "Clé à copier") }]),
       ...(!card.access_checked ? [] : card.access === "read" ? [{ dot: "read" as const, label: en ? "Read only" : "Lecture seule" }] : card.access === "read_write" ? [{ dot: "write" as const, label: en ? "Can change things" : "Peut modifier" }] : []),
     ] },
   };

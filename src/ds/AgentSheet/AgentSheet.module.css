@@ -1990,12 +1990,16 @@
 }
 
 /* One rule for a count on a chip: in the chip, after its label, in ink (never raised to a corner). */
+/* The count in superscript, always (the site's charter, Michael 03/12): the note's type, tabular, the chip's colour. */
 .filterCount {
-  margin-left: var(--tt-space-1);
+  margin-left: 2px;
   color: inherit;
   font: var(--tt-note-font);
+  font-size: var(--tt-count-small);
   letter-spacing: var(--tt-note-tracking);
-  vertical-align: baseline;
+  font-variant-numeric: tabular-nums;
+  vertical-align: super;
+  line-height: 0;
 }
 
 .filterOption[aria-pressed="false"]:hover:not(:disabled) {

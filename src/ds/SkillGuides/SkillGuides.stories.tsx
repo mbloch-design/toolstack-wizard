@@ -181,7 +181,7 @@ const MCP_ROWS = (lang: "fr" | "en"): McpListRow[] => (["notion-mcp", "stripe-mc
   const name = { "notion-mcp": "Notion", "stripe-mcp": "Stripe", "google-analytics-mcp": "Google Analytics" }[slug];
   const summary = { fr: `Le serveur officiel de ${name}.`, en: `${name}'s official server.` };
   return {
-    slug, shelf: ["organization", "payments", "analytics"][index], connection: slug === "google-analytics-mcp" ? "technical" : "online", access: slug === "stripe-mcp" ? "write" : "read", assistants: ["claude", "chatgpt"], toolName: name,
+    slug, shelf: ["organization", "payments", "analytics"][index], connection: slug === "google-analytics-mcp" ? "technical" : "online", access: slug === "stripe-mcp" ? "write" : "read", assistants: ["claude", "chatgpt"], signIn: slug === "google-analytics-mcp" ? [] : slug === "stripe-mcp" ? ["account", "key"] : ["account"], toolName: name,
     server: { slug, name, publisher: name, host_tool: slug.replace("-mcp", ""), summary } as McpListRow["server"],
     card: { key: slug, mark: <Plug />, name, to: `/mcp/${slug}`, by: "", text: lang === "en" ? summary.en : summary.fr, foot: [], refined: { publisher: name, showPublisher: true, facts: [] } },
   };

@@ -554,7 +554,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
     const n = count(key, value);
     return (
       <button key={value} type="button" className={styles.filterOption} aria-pressed={selected === value} disabled={n === 0 && selected !== value} onClick={() => setParam(param, value)}>
-        {label}{value !== "" && <span className={styles.filterCount} aria-label={skillCount(n)}>{n}</span>}
+        {label}{value !== "" && <sup className={styles.filterCount} aria-label={skillCount(n)}>{n}</sup>}
       </button>
     );
   };
@@ -750,6 +750,8 @@ export type McpListRow = {
   /** What the search reads: the server's words and its tool's name. */
   server: Parameters<typeof matchesServer>[1]; toolName: string;
   shelf: string; connection: "online" | "technical"; access: "read" | "write"; assistants: string[];
+  /** How you sign in: with your account (« oauth »), with a key to copy, or both. */
+  signIn: ("account" | "key")[];
 };
 
 /**
@@ -765,11 +767,11 @@ export function McpListView({ lang, rows, shelves, params, setParam, clear, link
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const [open, setOpen] = useState(false);
   const q = params.get("q") ?? "";
-  const filters = { shelf: params.get("category") ?? "", connection: params.get("connexion") ?? "", access: params.get("acces") ?? "", assistant: params.get("assistant") ?? "" };
+  const filters = { shelf: params.get("category") ?? "", connection: params.get("connexion") ?? "", signIn: params.get("identification") ?? "", access: params.get("acces") ?? "", assistant: params.get("assistant") ?? "" };
   type Filters = typeof filters;
   const passes = (row: McpListRow, f: Filters) =>
     (!q || matchesServer(q, row.server, row.toolName)) && (!f.shelf || row.shelf === f.shelf) && (!f.connection || row.connection === f.connection)
-    && (!f.access || row.access === f.access) && (!f.assistant || row.assistants.includes(f.assistant));
+    && (!f.signIn || row.signIn.includes(f.signIn as "account" | "key")) && (!f.access || row.access === f.access) && (!f.assistant || row.assistants.includes(f.assistant));
   const shown = rows.filter((row) => passes(row, filters));
   const count = (key: keyof Filters, value: string) => rows.filter((row) => passes(row, { ...filters, [key]: value })).length;
   const active = [q, ...Object.values(filters)].filter(Boolean).length;
@@ -778,7 +780,7 @@ export function McpListView({ lang, rows, shelves, params, setParam, clear, link
     const n = count(key, value);
     return (
       <button key={value} type="button" className={styles.filterOption} aria-pressed={selected === value} disabled={n === 0 && selected !== value} onClick={() => setParam(param, value)}>
-        {label}{value !== "" && <span className={styles.filterCount} aria-label={serverCount(n)}>{n}</span>}
+        {label}{value !== "" && <sup className={styles.filterCount} aria-label={serverCount(n)}>{n}</sup>}
       </button>
     );
   };
@@ -807,6 +809,9 @@ export function McpListView({ lang, rows, shelves, params, setParam, clear, link
                 </Fold>
                 <Fold group label={t("Connexion", "Connection")}>
                   <div className={styles.filterChips}>{option("connexion", "connection", "", t("Toutes", "All"), filters.connection)}{option("connexion", "connection", "online", t("En un clic, en ligne", "One click, online"), filters.connection)}{option("connexion", "connection", "technical", t("Installation technique", "Technical setup"), filters.connection)}</div>
+                </Fold>
+                <Fold group label={t("Comment tu te connectes", "How you sign in")}>
+                  <div className={styles.filterChips}>{option("identification", "signIn", "", t("Tout", "Any"), filters.signIn)}{option("identification", "signIn", "account", t("Avec ton compte", "With your account"), filters.signIn)}{option("identification", "signIn", "key", t("Clé à copier", "Key to copy"), filters.signIn)}</div>
                 </Fold>
                 <Fold group label={t("Niveau d'accès", "Access level")}>
                   <div className={styles.filterChips}>{option("acces", "access", "", t("Tous", "All"), filters.access)}{option("acces", "access", "read", t("Lecture seule", "Read only"), filters.access)}{option("acces", "access", "write", t("Peut modifier", "Can change things"), filters.access)}</div>
