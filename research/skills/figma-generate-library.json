@@ -2,8 +2,8 @@
   "slug": "figma-generate-library",
   "name": "figma-generate-library",
   "display_name": {
-    "fr": "Construire une bibliothèque Figma depuis le code",
-    "en": "Build a Figma library from code"
+    "fr": "Construire un design system dans Figma",
+    "en": "Build a design system in Figma"
   },
   "publisher": "Figma",
   "official": true,
@@ -60,6 +60,245 @@
     {
       "label": "Figma — repository",
       "url": "https://github.com/figma/mcp-server-guide"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [
+      "scripts/bindVariablesToComponent.js",
+      "scripts/cleanupOrphans.js",
+      "scripts/createComponentWithVariants.js",
+      "scripts/createDocumentationPage.js",
+      "scripts/createSemanticTokens.js",
+      "scripts/createVariableCollection.js",
+      "scripts/inspectFileStructure.js",
+      "scripts/validateCreation.js"
+    ],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "unknown",
+      "redistribute": false
+    },
+    "score": 70,
+    "grade": "C"
+  },
+  "vitality": {
+    "stars": 2263,
+    "last_update": "2026-11-30",
+    "read_on": "2026-12-03"
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-library"
+    },
+    "repo": "figma/mcp-server-guide",
+    "repo_url": "https://github.com/figma/mcp-server-guide",
+    "installs": 5198,
+    "first_seen": "2026-03-24",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-library/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-library/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-library/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "figma",
+  "layout": "directory",
+  "risk": {
+    "level": "network",
+    "fr": "Il crée variables et composants dans ton fichier Figma, par étapes.",
+    "en": "It creates variables and components in your Figma file, in stages."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Un design system se monte par étapes, pas d'un seul jet. Ce skill cadre le travail et te fait relire entre chaque phase.",
+      "en": "A design system is built in stages, not in one go. This skill frames the work and has you review between each phase.",
+      "source": "https://help.figma.com/hc/en-us/articles/39166810751895"
+    },
+    "what": {
+      "fr": "L'assistant fixe d'abord le périmètre : variables, un composant ou toute une bibliothèque. Il construit ensuite par phases, puis contrôle le résultat avec toi.",
+      "en": "The assistant first fixes the scope: variables, one component or a whole library. It then builds in phases, then checks the result with you."
+    },
+    "verify": {
+      "fr": "Demande les variables de couleur de ton code dans Figma. Il doit annoncer le périmètre et ses critères de réussite avant d'écrire.",
+      "en": "Ask for your code's color variables in Figma. It should announce the scope and its success criteria before writing."
+    },
+    "for": {
+      "fr": "Tu veux aligner Figma sur ton code : variables, composants ou bibliothèque complète.",
+      "en": "You want to align Figma with your code: variables, components or a complete library."
+    },
+    "not_for": {
+      "fr": "Tu veux seulement composer un écran avec des composants existants : le skill de design d'écran suffit.",
+      "en": "You only want to compose a screen with existing components: the screen design skill is enough."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Figma : skills/figma-generate-library",
+      "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-library"
+    },
+    "contains": [
+      {
+        "fr": "Fixer le périmètre : variables, composant, bibliothèque ou mise à jour.",
+        "en": "Fixing the scope: variables, component, library or update."
+      },
+      {
+        "fr": "Créer variables, modes et styles d'après ton code.",
+        "en": "Creating variables, modes and styles from your code."
+      },
+      {
+        "fr": "Construire les composants avec leurs variantes et états.",
+        "en": "Building components with their variants and states."
+      },
+      {
+        "fr": "Contrôler le résultat avant de s'arrêter.",
+        "en": "Checking the result before stopping."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il ne gonfle pas une demande étroite en grand projet.",
+        "en": "It does not inflate a narrow request into a big project."
+      },
+      {
+        "fr": "Il écrit dans ton fichier : chaque phase est à relire.",
+        "en": "It writes into your file: each phase is yours to review."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Aligner les couleurs",
+          "en": "Aligning colors"
+        },
+        "ask": {
+          "fr": "Crée dans Figma les variables de couleur définies dans mon code.",
+          "en": "Create in Figma the color variables defined in my code."
+        },
+        "gain": {
+          "fr": "Des couleurs identiques partout.",
+          "en": "Identical colors everywhere."
+        },
+        "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+        "icon": "design"
+      },
+      {
+        "title": {
+          "fr": "Un composant de bouton",
+          "en": "A button component"
+        },
+        "ask": {
+          "fr": "Construis le composant bouton avec ses variantes et ses états.",
+          "en": "Build the button component with its variants and states."
+        },
+        "gain": {
+          "fr": "Un composant complet et propre.",
+          "en": "A complete, clean component."
+        },
+        "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+        "icon": "task"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Valide le périmètre d'abord",
+          "en": "Approve the scope first"
+        },
+        "fr": "Le skill pose un périmètre avant d'écrire : corrige-le si tu veux plus ou moins.",
+        "en": "The skill sets a scope before writing: correct it if you want more or less.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-library",
+        "icon": "approve"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "La bibliothèque est trop vaste ?",
+          "en": "The library is too big?"
+        },
+        "fr": "Sans périmètre précis, un projet de bibliothèque s'étend vite.",
+        "en": "Without a precise scope, a library project grows fast.",
+        "workaround": {
+          "fr": "Demande d'abord les variables ou un seul composant, puis élargis.",
+          "en": "Ask for variables or a single component first, then widen."
+        },
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-library",
+        "icon": "limit"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Figma : skills",
+        "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+      },
+      {
+        "label": "Figma : dépôt du skill",
+        "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-library"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Figma. Il construit ton design system à partir du code.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Figma. It builds your design system from code."
+    },
+    "tagline": {
+      "fr": "Ton design system, bâti par étapes.",
+      "en": "Your design system, built in stages."
+    },
+    "without": {
+      "fr": "tu montes la bibliothèque d'un bloc, sans relecture.",
+      "en": "you build the library in one go, with no review."
+    },
+    "with": {
+      "fr": "tu relis chaque phase avant la suivante.",
+      "en": "you review each phase before the next."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Figma",
+        "en": "Published by Figma"
+      },
+      {
+        "fr": "Il faut le serveur MCP Figma",
+        "en": "Needs the Figma MCP server"
+      },
+      {
+        "fr": "Installé avec le plugin Figma",
+        "en": "Installed with the Figma plugin"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il fixe le périmètre avant la première écriture.",
+      "en": "It fixes the scope before the first write."
+    },
+    {
+      "fr": "Il crée variables, styles et composants d'après ton code.",
+      "en": "It creates variables, styles and components from your code."
+    },
+    {
+      "fr": "Il contrôle le résultat avec toi à chaque phase.",
+      "en": "It checks the result with you at each phase."
     }
   ]
 }

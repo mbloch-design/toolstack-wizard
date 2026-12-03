@@ -2,8 +2,8 @@
   "slug": "figma-code-connect",
   "name": "figma-code-connect",
   "display_name": {
-    "fr": "Relier les composants Figma à leur code",
-    "en": "Link Figma components to code"
+    "fr": "Relier tes composants Figma à ton code",
+    "en": "Link your Figma components to your code"
   },
   "publisher": "Figma",
   "official": true,
@@ -60,6 +60,236 @@
     {
       "label": "Figma — repository",
       "url": "https://github.com/figma/mcp-server-guide"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "unknown",
+      "redistribute": false
+    },
+    "score": 80,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 2263,
+    "last_update": "2026-07-30",
+    "read_on": "2026-12-03"
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/figma/mcp-server-guide/figma-code-connect"
+    },
+    "repo": "figma/mcp-server-guide",
+    "repo_url": "https://github.com/figma/mcp-server-guide",
+    "installs": 4036,
+    "first_seen": "2026-03-30",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-code-connect/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-code-connect/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-code-connect/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "figma",
+  "layout": "directory",
+  "risk": {
+    "level": "network",
+    "fr": "Il lit ton Figma et écrit des fichiers de gabarit dans ton projet.",
+    "en": "It reads your Figma and writes template files into your project."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Un développeur devant un composant veut son code, pas une image. Ce skill relie chaque composant Figma publié à son implémentation.",
+      "en": "A developer facing a component wants its code, not an image. This skill links each published Figma component to its implementation.",
+      "source": "https://help.figma.com/hc/en-us/articles/39166810751895"
+    },
+    "what": {
+      "fr": "Tu donnes le lien d'un composant Figma. L'assistant écrit un fichier de gabarit qui associe ce composant à un extrait de code de ton projet.",
+      "en": "You give the link of a Figma component. The assistant writes a template file that ties the component to a code snippet from your project."
+    },
+    "verify": {
+      "fr": "Donne le lien d'un composant publié et demande son gabarit Code Connect. Il doit vérifier que le composant est publié avant d'écrire.",
+      "en": "Give the link of a published component and ask for its Code Connect template. It should check the component is published before writing."
+    },
+    "for": {
+      "fr": "Tu maintiens un système de design et veux que les développeurs trouvent le code depuis Figma.",
+      "en": "You maintain a design system and want developers to find the code from Figma."
+    },
+    "not_for": {
+      "fr": "Tu veux construire des écrans dans Figma depuis du code : un autre skill de Figma le fait.",
+      "en": "You want to build screens in Figma from code: another Figma skill does that."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Figma : skills/figma-code-connect",
+      "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-code-connect"
+    },
+    "contains": [
+      {
+        "fr": "Lire le lien Figma pour retrouver le fichier et l'élément visé.",
+        "en": "Reading the Figma link to find the file and the target element."
+      },
+      {
+        "fr": "Écrire un fichier de gabarit propre, au format attendu.",
+        "en": "Writing a clean template file in the expected format."
+      },
+      {
+        "fr": "Vérifier que les composants sont publiés avant de commencer.",
+        "en": "Checking that components are published before starting."
+      },
+      {
+        "fr": "Prévoir le typage pour l'aide à la saisie dans l'éditeur.",
+        "en": "Setting up typing for editor autocomplete."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il faut une offre Organisation ou Entreprise de Figma.",
+        "en": "It needs a Figma Organization or Enterprise plan."
+      },
+      {
+        "fr": "Un composant non publié arrête le travail : il te le dit.",
+        "en": "An unpublished component stops the work: it tells you."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Relier un bouton",
+          "en": "Linking a button"
+        },
+        "ask": {
+          "fr": "Relie le composant Button de Figma à mon composant React, à partir de ce lien.",
+          "en": "Link the Figma Button component to my React component, from this link."
+        },
+        "gain": {
+          "fr": "Le code visible depuis Figma.",
+          "en": "The code visible from Figma."
+        },
+        "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+        "icon": "link"
+      },
+      {
+        "title": {
+          "fr": "Un lot de composants",
+          "en": "A batch of components"
+        },
+        "ask": {
+          "fr": "Prépare les gabarits Code Connect de mes composants de formulaire.",
+          "en": "Prepare the Code Connect templates for my form components."
+        },
+        "gain": {
+          "fr": "Un système de design relié au code.",
+          "en": "A design system tied to code."
+        },
+        "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+        "icon": "task"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Garde le lien complet",
+          "en": "Keep the full link"
+        },
+        "fr": "Le lien doit contenir l'identifiant de l'élément, sinon le skill ne sait pas lequel traiter.",
+        "en": "The link must hold the element identifier, or the skill cannot tell which to process.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-code-connect",
+        "icon": "link"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Le composant n'est pas relié ?",
+          "en": "The component is not linked?"
+        },
+        "fr": "Code Connect ne marche qu'avec des composants publiés dans une bibliothèque d'équipe.",
+        "en": "Code Connect only works with components published to a team library.",
+        "workaround": {
+          "fr": "Publie d'abord le composant dans Figma, puis relance.",
+          "en": "Publish the component in Figma first, then retry."
+        },
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-code-connect",
+        "icon": "blocked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Figma : skills",
+        "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+      },
+      {
+        "label": "Figma : dépôt du skill",
+        "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-code-connect"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Figma. Il relie ton design system à ton code.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Figma. It ties your design system to your code."
+    },
+    "tagline": {
+      "fr": "Chaque composant Figma, relié à son code.",
+      "en": "Every Figma component, tied to its code."
+    },
+    "without": {
+      "fr": "les développeurs devinent le code d'un composant.",
+      "en": "developers guess a component's code."
+    },
+    "with": {
+      "fr": "le code apparaît depuis Figma.",
+      "en": "the code shows up from Figma."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Figma",
+        "en": "Published by Figma"
+      },
+      {
+        "fr": "Il faut le serveur MCP Figma",
+        "en": "Needs the Figma MCP server"
+      },
+      {
+        "fr": "Installé avec le plugin Figma",
+        "en": "Installed with the Figma plugin"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il lit le lien Figma pour trouver le composant visé.",
+      "en": "It reads the Figma link to find the target component."
+    },
+    {
+      "fr": "Il écrit un gabarit qui relie le composant à ton code.",
+      "en": "It writes a template tying the component to your code."
+    },
+    {
+      "fr": "Il vérifie que le composant est publié avant d'écrire.",
+      "en": "It checks the component is published before writing."
     }
   ]
 }

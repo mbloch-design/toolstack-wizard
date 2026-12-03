@@ -2,8 +2,8 @@
   "slug": "figma-code-workflows",
   "name": "figma-code-workflows",
   "display_name": {
-    "fr": "Importer un projet local dans Figma",
-    "en": "Import a local project into Figma"
+    "fr": "Importer un projet dans Figma",
+    "en": "Import a project into Figma"
   },
   "publisher": "Figma",
   "official": true,
@@ -60,6 +60,236 @@
     {
       "label": "Figma — repository",
       "url": "https://github.com/figma/mcp-server-guide"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "unknown",
+      "redistribute": false
+    },
+    "score": 80,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 2263,
+    "last_update": "2026-12-03",
+    "read_on": "2026-12-03"
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/figma/mcp-server-guide/figma-code-workflows"
+    },
+    "repo": "figma/mcp-server-guide",
+    "repo_url": "https://github.com/figma/mcp-server-guide",
+    "installs": 657,
+    "first_seen": "2026-10-15",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-code-workflows/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-code-workflows/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "fail",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-code-workflows/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "figma",
+  "layout": "directory",
+  "risk": {
+    "level": "network",
+    "fr": "Il envoie ton projet à Figma : vérifie ce qui part avant d'accepter.",
+    "en": "It uploads your project to Figma: check what goes before you accept."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Passer un projet local dans Figma suppose de choisir la forme du résultat. Ce skill te pose la question avant d'envoyer quoi que ce soit.",
+      "en": "Moving a local project into Figma means choosing the shape of the result. This skill asks you before sending anything.",
+      "source": "https://help.figma.com/hc/en-us/articles/39166810751895"
+    },
+    "what": {
+      "fr": "Tu choisis le résultat voulu : calque de code, fichier Code ou Make autonome, ou calques de design modifiables. L'assistant prépare le projet, l'envoie à Figma et suit l'import.",
+      "en": "You choose the result you want: code layer, standalone Code or Make file, or editable design layers. The assistant prepares the project, uploads it to Figma and follows the import."
+    },
+    "verify": {
+      "fr": "Demande de mettre ton projet dans Figma sans préciser. Il doit te demander design modifiable ou calque de code.",
+      "en": "Ask to put your project in Figma without details. It should ask whether you want editable design or a code layer."
+    },
+    "for": {
+      "fr": "Tu veux voir ton application ou une page HTML dans Figma, en design ou en code.",
+      "en": "You want to see your app or an HTML page in Figma, as design or as code."
+    },
+    "not_for": {
+      "fr": "Tu veux simplement lire un design pour le coder : d'autres skills de Figma le font.",
+      "en": "You only want to read a design to code it: other Figma skills do that."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Figma : skills/figma-code-workflows",
+      "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-code-workflows"
+    },
+    "contains": [
+      {
+        "fr": "Te faire choisir la sortie : calque de code, fichier autonome ou design.",
+        "en": "Having you choose the output: code layer, standalone file or design."
+      },
+      {
+        "fr": "Vérifier ton compte avant de choisir une destination exécutable.",
+        "en": "Checking your account before choosing a runnable destination."
+      },
+      {
+        "fr": "Réutiliser la destination déjà liée à ton projet.",
+        "en": "Reusing the destination already linked to your project."
+      },
+      {
+        "fr": "Te tenir informé aux étapes clés : préparation, envoi, import.",
+        "en": "Keeping you updated at key steps: preparation, upload, import."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Les calques de code ne sont pas actifs sur tous les comptes.",
+        "en": "Code layers are not enabled on every account."
+      },
+      {
+        "fr": "Un import peut rester en attente : il te le signale.",
+        "en": "An import may stay pending: it reports it to you."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Mon app dans Figma",
+          "en": "My app in Figma"
+        },
+        "ask": {
+          "fr": "Mets mon application dans Figma en calques de design modifiables.",
+          "en": "Put my app in Figma as editable design layers."
+        },
+        "gain": {
+          "fr": "Ton app dans Figma, sans refaire.",
+          "en": "Your app in Figma, no redoing."
+        },
+        "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+        "icon": "design"
+      },
+      {
+        "title": {
+          "fr": "Une page HTML",
+          "en": "An HTML page"
+        },
+        "ask": {
+          "fr": "Importe cette page HTML dans mon fichier Figma comme calque de code.",
+          "en": "Import this HTML page into my Figma file as a code layer."
+        },
+        "gain": {
+          "fr": "Une page qui tourne dans Figma.",
+          "en": "A page running in Figma."
+        },
+        "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+        "icon": "web"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Dis design ou code d'emblée",
+          "en": "Say design or code upfront"
+        },
+        "fr": "Sans précision, l'assistant s'arrête et te demande : donne la forme voulue dès le départ.",
+        "en": "Without detail, the assistant stops and asks: give the wanted form from the start.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-code-workflows",
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Les calques de code manquent ?",
+          "en": "Code layers are missing?"
+        },
+        "fr": "Certains comptes n'ont pas les calques de code : le skill le détecte.",
+        "en": "Some accounts do not have code layers: the skill detects it.",
+        "workaround": {
+          "fr": "Choisis un fichier autonome, ou active la fonction sur ton compte.",
+          "en": "Choose a standalone file, or enable the feature on your account."
+        },
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-code-workflows",
+        "icon": "blocked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Figma : skills",
+        "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+      },
+      {
+        "label": "Figma : dépôt du skill",
+        "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-code-workflows"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Figma. Il envoie un projet existant dans Figma.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Figma. It sends an existing project into Figma."
+    },
+    "tagline": {
+      "fr": "Ton projet local, importé dans Figma.",
+      "en": "Your local project, imported into Figma."
+    },
+    "without": {
+      "fr": "tu recrées ton écran à la main dans Figma.",
+      "en": "you recreate your screen by hand in Figma."
+    },
+    "with": {
+      "fr": "l'assistant l'importe sous la forme choisie.",
+      "en": "the assistant imports it in the chosen form."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Figma",
+        "en": "Published by Figma"
+      },
+      {
+        "fr": "Il faut le serveur MCP Figma",
+        "en": "Needs the Figma MCP server"
+      },
+      {
+        "fr": "Installé avec le plugin Figma",
+        "en": "Installed with the Figma plugin"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il te fait choisir la forme du résultat avant d'envoyer.",
+      "en": "It has you choose the output form before uploading."
+    },
+    {
+      "fr": "Il prépare le projet et suit l'import dans Figma.",
+      "en": "It prepares the project and follows the import into Figma."
+    },
+    {
+      "fr": "Il te tient informé et signale un import en attente.",
+      "en": "It keeps you updated and flags a pending import."
     }
   ]
 }

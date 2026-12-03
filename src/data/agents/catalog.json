@@ -15492,8 +15492,8 @@
       "slug": "figma-code-connect",
       "name": "figma-code-connect",
       "display_name": {
-        "fr": "Relier les composants Figma à leur code",
-        "en": "Link Figma components to code"
+        "fr": "Relier tes composants Figma à ton code",
+        "en": "Link your Figma components to your code"
       },
       "publisher": "Figma",
       "official": true,
@@ -15552,14 +15552,244 @@
           "url": "https://github.com/figma/mcp-server-guide"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "unknown",
+          "redistribute": false
+        },
+        "score": 80,
+        "grade": "B"
+      },
+      "vitality": {
+        "stars": 2263,
+        "last_update": "2026-07-30",
+        "read_on": "2026-12-03"
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/figma/mcp-server-guide/figma-code-connect"
+        },
+        "repo": "figma/mcp-server-guide",
+        "repo_url": "https://github.com/figma/mcp-server-guide",
+        "installs": 4036,
+        "first_seen": "2026-03-30",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-code-connect/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-code-connect/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-code-connect/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "figma",
+      "layout": "directory",
+      "risk": {
+        "level": "network",
+        "fr": "Il lit ton Figma et écrit des fichiers de gabarit dans ton projet.",
+        "en": "It reads your Figma and writes template files into your project."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Un développeur devant un composant veut son code, pas une image. Ce skill relie chaque composant Figma publié à son implémentation.",
+          "en": "A developer facing a component wants its code, not an image. This skill links each published Figma component to its implementation.",
+          "source": "https://help.figma.com/hc/en-us/articles/39166810751895"
+        },
+        "what": {
+          "fr": "Tu donnes le lien d'un composant Figma. L'assistant écrit un fichier de gabarit qui associe ce composant à un extrait de code de ton projet.",
+          "en": "You give the link of a Figma component. The assistant writes a template file that ties the component to a code snippet from your project."
+        },
+        "verify": {
+          "fr": "Donne le lien d'un composant publié et demande son gabarit Code Connect. Il doit vérifier que le composant est publié avant d'écrire.",
+          "en": "Give the link of a published component and ask for its Code Connect template. It should check the component is published before writing."
+        },
+        "for": {
+          "fr": "Tu maintiens un système de design et veux que les développeurs trouvent le code depuis Figma.",
+          "en": "You maintain a design system and want developers to find the code from Figma."
+        },
+        "not_for": {
+          "fr": "Tu veux construire des écrans dans Figma depuis du code : un autre skill de Figma le fait.",
+          "en": "You want to build screens in Figma from code: another Figma skill does that."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Figma : skills/figma-code-connect",
+          "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-code-connect"
+        },
+        "contains": [
+          {
+            "fr": "Lire le lien Figma pour retrouver le fichier et l'élément visé.",
+            "en": "Reading the Figma link to find the file and the target element."
+          },
+          {
+            "fr": "Écrire un fichier de gabarit propre, au format attendu.",
+            "en": "Writing a clean template file in the expected format."
+          },
+          {
+            "fr": "Vérifier que les composants sont publiés avant de commencer.",
+            "en": "Checking that components are published before starting."
+          },
+          {
+            "fr": "Prévoir le typage pour l'aide à la saisie dans l'éditeur.",
+            "en": "Setting up typing for editor autocomplete."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il faut une offre Organisation ou Entreprise de Figma.",
+            "en": "It needs a Figma Organization or Enterprise plan."
+          },
+          {
+            "fr": "Un composant non publié arrête le travail : il te le dit.",
+            "en": "An unpublished component stops the work: it tells you."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Relier un bouton",
+              "en": "Linking a button"
+            },
+            "ask": {
+              "fr": "Relie le composant Button de Figma à mon composant React, à partir de ce lien.",
+              "en": "Link the Figma Button component to my React component, from this link."
+            },
+            "gain": {
+              "fr": "Le code visible depuis Figma.",
+              "en": "The code visible from Figma."
+            },
+            "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+            "icon": "link"
+          },
+          {
+            "title": {
+              "fr": "Un lot de composants",
+              "en": "A batch of components"
+            },
+            "ask": {
+              "fr": "Prépare les gabarits Code Connect de mes composants de formulaire.",
+              "en": "Prepare the Code Connect templates for my form components."
+            },
+            "gain": {
+              "fr": "Un système de design relié au code.",
+              "en": "A design system tied to code."
+            },
+            "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+            "icon": "task"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Garde le lien complet",
+              "en": "Keep the full link"
+            },
+            "fr": "Le lien doit contenir l'identifiant de l'élément, sinon le skill ne sait pas lequel traiter.",
+            "en": "The link must hold the element identifier, or the skill cannot tell which to process.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-code-connect",
+            "icon": "link"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Le composant n'est pas relié ?",
+              "en": "The component is not linked?"
+            },
+            "fr": "Code Connect ne marche qu'avec des composants publiés dans une bibliothèque d'équipe.",
+            "en": "Code Connect only works with components published to a team library.",
+            "workaround": {
+              "fr": "Publie d'abord le composant dans Figma, puis relance.",
+              "en": "Publish the component in Figma first, then retry."
+            },
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-code-connect",
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Figma : skills",
+            "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+          },
+          {
+            "label": "Figma : dépôt du skill",
+            "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-code-connect"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Figma. Il relie ton design system à ton code.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Figma. It ties your design system to your code."
+        },
+        "tagline": {
+          "fr": "Chaque composant Figma, relié à son code.",
+          "en": "Every Figma component, tied to its code."
+        },
+        "without": {
+          "fr": "les développeurs devinent le code d'un composant.",
+          "en": "developers guess a component's code."
+        },
+        "with": {
+          "fr": "le code apparaît depuis Figma.",
+          "en": "the code shows up from Figma."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Figma",
+            "en": "Published by Figma"
+          },
+          {
+            "fr": "Il faut le serveur MCP Figma",
+            "en": "Needs the Figma MCP server"
+          },
+          {
+            "fr": "Installé avec le plugin Figma",
+            "en": "Installed with the Figma plugin"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il lit le lien Figma pour trouver le composant visé.",
+          "en": "It reads the Figma link to find the target component."
+        },
+        {
+          "fr": "Il écrit un gabarit qui relie le composant à ton code.",
+          "en": "It writes a template tying the component to your code."
+        },
+        {
+          "fr": "Il vérifie que le composant est publié avant d'écrire.",
+          "en": "It checks the component is published before writing."
+        }
+      ],
       "host_name": "Figma"
     },
     {
       "slug": "figma-code-workflows",
       "name": "figma-code-workflows",
       "display_name": {
-        "fr": "Importer un projet local dans Figma",
-        "en": "Import a local project into Figma"
+        "fr": "Importer un projet dans Figma",
+        "en": "Import a project into Figma"
       },
       "publisher": "Figma",
       "official": true,
@@ -15618,14 +15848,244 @@
           "url": "https://github.com/figma/mcp-server-guide"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "unknown",
+          "redistribute": false
+        },
+        "score": 80,
+        "grade": "B"
+      },
+      "vitality": {
+        "stars": 2263,
+        "last_update": "2026-12-03",
+        "read_on": "2026-12-03"
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/figma/mcp-server-guide/figma-code-workflows"
+        },
+        "repo": "figma/mcp-server-guide",
+        "repo_url": "https://github.com/figma/mcp-server-guide",
+        "installs": 657,
+        "first_seen": "2026-10-15",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-code-workflows/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-code-workflows/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "fail",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-code-workflows/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "figma",
+      "layout": "directory",
+      "risk": {
+        "level": "network",
+        "fr": "Il envoie ton projet à Figma : vérifie ce qui part avant d'accepter.",
+        "en": "It uploads your project to Figma: check what goes before you accept."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Passer un projet local dans Figma suppose de choisir la forme du résultat. Ce skill te pose la question avant d'envoyer quoi que ce soit.",
+          "en": "Moving a local project into Figma means choosing the shape of the result. This skill asks you before sending anything.",
+          "source": "https://help.figma.com/hc/en-us/articles/39166810751895"
+        },
+        "what": {
+          "fr": "Tu choisis le résultat voulu : calque de code, fichier Code ou Make autonome, ou calques de design modifiables. L'assistant prépare le projet, l'envoie à Figma et suit l'import.",
+          "en": "You choose the result you want: code layer, standalone Code or Make file, or editable design layers. The assistant prepares the project, uploads it to Figma and follows the import."
+        },
+        "verify": {
+          "fr": "Demande de mettre ton projet dans Figma sans préciser. Il doit te demander design modifiable ou calque de code.",
+          "en": "Ask to put your project in Figma without details. It should ask whether you want editable design or a code layer."
+        },
+        "for": {
+          "fr": "Tu veux voir ton application ou une page HTML dans Figma, en design ou en code.",
+          "en": "You want to see your app or an HTML page in Figma, as design or as code."
+        },
+        "not_for": {
+          "fr": "Tu veux simplement lire un design pour le coder : d'autres skills de Figma le font.",
+          "en": "You only want to read a design to code it: other Figma skills do that."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Figma : skills/figma-code-workflows",
+          "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-code-workflows"
+        },
+        "contains": [
+          {
+            "fr": "Te faire choisir la sortie : calque de code, fichier autonome ou design.",
+            "en": "Having you choose the output: code layer, standalone file or design."
+          },
+          {
+            "fr": "Vérifier ton compte avant de choisir une destination exécutable.",
+            "en": "Checking your account before choosing a runnable destination."
+          },
+          {
+            "fr": "Réutiliser la destination déjà liée à ton projet.",
+            "en": "Reusing the destination already linked to your project."
+          },
+          {
+            "fr": "Te tenir informé aux étapes clés : préparation, envoi, import.",
+            "en": "Keeping you updated at key steps: preparation, upload, import."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Les calques de code ne sont pas actifs sur tous les comptes.",
+            "en": "Code layers are not enabled on every account."
+          },
+          {
+            "fr": "Un import peut rester en attente : il te le signale.",
+            "en": "An import may stay pending: it reports it to you."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Mon app dans Figma",
+              "en": "My app in Figma"
+            },
+            "ask": {
+              "fr": "Mets mon application dans Figma en calques de design modifiables.",
+              "en": "Put my app in Figma as editable design layers."
+            },
+            "gain": {
+              "fr": "Ton app dans Figma, sans refaire.",
+              "en": "Your app in Figma, no redoing."
+            },
+            "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+            "icon": "design"
+          },
+          {
+            "title": {
+              "fr": "Une page HTML",
+              "en": "An HTML page"
+            },
+            "ask": {
+              "fr": "Importe cette page HTML dans mon fichier Figma comme calque de code.",
+              "en": "Import this HTML page into my Figma file as a code layer."
+            },
+            "gain": {
+              "fr": "Une page qui tourne dans Figma.",
+              "en": "A page running in Figma."
+            },
+            "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+            "icon": "web"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Dis design ou code d'emblée",
+              "en": "Say design or code upfront"
+            },
+            "fr": "Sans précision, l'assistant s'arrête et te demande : donne la forme voulue dès le départ.",
+            "en": "Without detail, the assistant stops and asks: give the wanted form from the start.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-code-workflows",
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Les calques de code manquent ?",
+              "en": "Code layers are missing?"
+            },
+            "fr": "Certains comptes n'ont pas les calques de code : le skill le détecte.",
+            "en": "Some accounts do not have code layers: the skill detects it.",
+            "workaround": {
+              "fr": "Choisis un fichier autonome, ou active la fonction sur ton compte.",
+              "en": "Choose a standalone file, or enable the feature on your account."
+            },
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-code-workflows",
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Figma : skills",
+            "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+          },
+          {
+            "label": "Figma : dépôt du skill",
+            "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-code-workflows"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Figma. Il envoie un projet existant dans Figma.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Figma. It sends an existing project into Figma."
+        },
+        "tagline": {
+          "fr": "Ton projet local, importé dans Figma.",
+          "en": "Your local project, imported into Figma."
+        },
+        "without": {
+          "fr": "tu recrées ton écran à la main dans Figma.",
+          "en": "you recreate your screen by hand in Figma."
+        },
+        "with": {
+          "fr": "l'assistant l'importe sous la forme choisie.",
+          "en": "the assistant imports it in the chosen form."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Figma",
+            "en": "Published by Figma"
+          },
+          {
+            "fr": "Il faut le serveur MCP Figma",
+            "en": "Needs the Figma MCP server"
+          },
+          {
+            "fr": "Installé avec le plugin Figma",
+            "en": "Installed with the Figma plugin"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il te fait choisir la forme du résultat avant d'envoyer.",
+          "en": "It has you choose the output form before uploading."
+        },
+        {
+          "fr": "Il prépare le projet et suit l'import dans Figma.",
+          "en": "It prepares the project and follows the import into Figma."
+        },
+        {
+          "fr": "Il te tient informé et signale un import en attente.",
+          "en": "It keeps you updated and flags a pending import."
+        }
+      ],
       "host_name": "Figma"
     },
     {
       "slug": "figma-create-new-file",
       "name": "figma-create-new-file",
       "display_name": {
-        "fr": "Créer un fichier Figma vierge",
-        "en": "Create a blank Figma file"
+        "fr": "Créer un nouveau fichier Figma",
+        "en": "Create a new Figma file"
       },
       "publisher": "Figma",
       "official": true,
@@ -15684,14 +16144,241 @@
           "url": "https://github.com/figma/mcp-server-guide"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "unknown",
+          "redistribute": false
+        },
+        "score": 80,
+        "grade": "B"
+      },
+      "vitality": {
+        "stars": 2263,
+        "last_update": "2026-09-25",
+        "read_on": "2026-12-03"
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/figma/mcp-server-guide/figma-create-new-file"
+        },
+        "repo": "figma/mcp-server-guide",
+        "repo_url": "https://github.com/figma/mcp-server-guide",
+        "installs": 4098,
+        "first_seen": "2026-03-24",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-create-new-file/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-create-new-file/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-create-new-file/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "figma",
+      "layout": "directory",
+      "audience": "everyone",
+      "risk": {
+        "level": "network",
+        "fr": "Il crée un fichier dans ton espace Figma, sans toucher à tes fichiers existants.",
+        "en": "It creates a file in your Figma space, without touching your existing files."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Un fichier Figma vierge ne demande pas d'ouvrir l'application. Ce skill fait créer à ton assistant le bon type de fichier, au bon endroit.",
+          "en": "A blank Figma file does not mean opening the app. This skill has your assistant create the right type of file, in the right place.",
+          "source": "https://help.figma.com/hc/en-us/articles/39166810751895"
+        },
+        "what": {
+          "fr": "Tu demandes un fichier de design, un tableau FigJam ou une présentation. L'assistant choisit ton espace de travail, puis crée le fichier avec le nom voulu.",
+          "en": "You ask for a design file, a FigJam board or a presentation. The assistant picks your workspace, then creates the file with the name you want."
+        },
+        "verify": {
+          "fr": "Demande un nouveau tableau FigJam nommé « Atelier ». Il doit te demander dans quelle équipe le créer si tu en as plusieurs.",
+          "en": "Ask for a new FigJam board named “Workshop”. It should ask which team to create it in if you have several."
+        },
+        "for": {
+          "fr": "Tu veux démarrer un fichier Figma depuis la conversation, sans ouvrir l'application.",
+          "en": "You want to start a Figma file from the chat, without opening the app."
+        },
+        "not_for": {
+          "fr": "Tu veux modifier un fichier existant : d'autres skills de Figma écrivent dans les fichiers.",
+          "en": "You want to edit an existing file: other Figma skills write into files."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Figma : skills/figma-create-new-file",
+          "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-create-new-file"
+        },
+        "contains": [
+          {
+            "fr": "Choisir ton espace de travail parmi tes offres Figma.",
+            "en": "Choosing your workspace among your Figma plans."
+          },
+          {
+            "fr": "Créer un fichier de design, un tableau FigJam ou une présentation.",
+            "en": "Creating a design file, a FigJam board or a presentation."
+          },
+          {
+            "fr": "Nommer le fichier d'après ta demande.",
+            "en": "Naming the file from your request."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Si tu n'as aucune offre Figma, il ne peut pas créer de fichier.",
+            "en": "If you have no Figma plan, it cannot create a file."
+          },
+          {
+            "fr": "Il crée un fichier vide : le contenu vient d'autres skills.",
+            "en": "It creates an empty file: the content comes from other skills."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Un atelier d'équipe",
+              "en": "A team workshop"
+            },
+            "ask": {
+              "fr": "Crée un tableau FigJam pour notre atelier de lundi.",
+              "en": "Create a FigJam board for our Monday workshop."
+            },
+            "gain": {
+              "fr": "Un tableau prêt en une phrase.",
+              "en": "A board ready in one sentence."
+            },
+            "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+            "icon": "meeting"
+          },
+          {
+            "title": {
+              "fr": "Une nouvelle maquette",
+              "en": "A new mockup"
+            },
+            "ask": {
+              "fr": "Crée un fichier de design pour la refonte de l'accueil.",
+              "en": "Create a design file for the home page redesign."
+            },
+            "gain": {
+              "fr": "Un fichier prêt à remplir.",
+              "en": "A file ready to fill."
+            },
+            "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+            "icon": "design"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Précise l'équipe d'emblée",
+              "en": "Name the team upfront"
+            },
+            "fr": "Avec plusieurs équipes, l'assistant te demandera laquelle : donne-la dès la demande.",
+            "en": "With several teams, the assistant will ask which one: give it in the request.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-create-new-file",
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Aucun fichier n'est créé ?",
+              "en": "No file gets created?"
+            },
+            "fr": "Sans offre Figma disponible, le skill s'arrête et te le dit.",
+            "en": "With no Figma plan available, the skill stops and tells you.",
+            "workaround": {
+              "fr": "Vérifie ton compte Figma et le serveur MCP, puis relance.",
+              "en": "Check your Figma account and the MCP server, then retry."
+            },
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-create-new-file",
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Figma : skills",
+            "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+          },
+          {
+            "label": "Figma : dépôt du skill",
+            "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-create-new-file"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant relit avant de travailler. Celui-ci vient de Figma. Il lui apprend à créer un fichier au bon endroit.",
+          "en": "A skill is a guide your assistant rereads before it works. This one comes from Figma. It teaches it to create a file in the right place."
+        },
+        "tagline": {
+          "fr": "Un nouveau fichier Figma en une phrase.",
+          "en": "A new Figma file in one sentence."
+        },
+        "without": {
+          "fr": "tu ouvres Figma pour créer le fichier.",
+          "en": "you open Figma to create the file."
+        },
+        "with": {
+          "fr": "l'assistant le crée depuis la conversation.",
+          "en": "the assistant creates it from the chat."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Figma",
+            "en": "Published by Figma"
+          },
+          {
+            "fr": "Il faut le serveur MCP Figma",
+            "en": "Needs the Figma MCP server"
+          },
+          {
+            "fr": "Installé avec le plugin Figma",
+            "en": "Installed with the Figma plugin"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il choisit ton espace de travail parmi tes offres.",
+          "en": "It picks your workspace among your plans."
+        },
+        {
+          "fr": "Il crée un fichier de design, FigJam ou une présentation.",
+          "en": "It creates a design file, FigJam board or presentation."
+        },
+        {
+          "fr": "Il nomme le fichier d'après ta demande.",
+          "en": "It names the file from your request."
+        }
+      ],
       "host_name": "Figma"
     },
     {
       "slug": "figma-generate-design",
       "name": "figma-generate-design",
       "display_name": {
-        "fr": "Générer des écrans Figma depuis le code",
-        "en": "Generate Figma screens from code"
+        "fr": "Transformer un écran de code en design Figma",
+        "en": "Turn a code screen into a Figma design"
       },
       "publisher": "Figma",
       "official": true,
@@ -15748,6 +16435,236 @@
         {
           "label": "Figma — repository",
           "url": "https://github.com/figma/mcp-server-guide"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "unknown",
+          "redistribute": false
+        },
+        "score": 80,
+        "grade": "B"
+      },
+      "vitality": {
+        "stars": 2263,
+        "last_update": "2026-11-30",
+        "read_on": "2026-12-03"
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-design"
+        },
+        "repo": "figma/mcp-server-guide",
+        "repo_url": "https://github.com/figma/mcp-server-guide",
+        "installs": 7086,
+        "first_seen": "2026-03-24",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-design/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-design/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-design/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "figma",
+      "layout": "directory",
+      "risk": {
+        "level": "network",
+        "fr": "Il écrit dans ton fichier Figma : travaille sur une copie.",
+        "en": "It writes into your Figma file: work on a copy."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Un écran codé, redessiné dans Figma à la main : on perd des heures. Ce skill le recompose avec les composants de ton système de design.",
+          "en": "A coded screen redrawn by hand in Figma costs hours. This skill recomposes it with your design system's components.",
+          "source": "https://help.figma.com/hc/en-us/articles/39166810751895"
+        },
+        "what": {
+          "fr": "Tu décris ou fournis une page de ton application. L'assistant la reconstruit dans Figma en réutilisant tes composants, variables et styles publiés.",
+          "en": "You describe or provide a page of your app. The assistant rebuilds it in Figma reusing your published components, variables and styles."
+        },
+        "verify": {
+          "fr": "Donne un écran de ton application et un fichier Figma. Il doit reconstruire des éléments modifiables, pas coller une capture.",
+          "en": "Give a screen of your app and a Figma file. It should rebuild editable elements, not paste a screenshot."
+        },
+        "for": {
+          "fr": "Tu as un design system publié dans Figma et du code à y faire figurer.",
+          "en": "You have a published design system in Figma and code to bring into it."
+        },
+        "not_for": {
+          "fr": "Tu veux créer des composants réutilisables : le skill de bibliothèque est fait pour cela.",
+          "en": "You want to create reusable components: the library skill is made for that."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Figma : skills/figma-generate-design",
+          "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-design"
+        },
+        "contains": [
+          {
+            "fr": "Reconstruire une vue avec les composants de ton système de design.",
+            "en": "Rebuilding a view with your design system's components."
+          },
+          {
+            "fr": "Produire du texte, des icônes et des composants modifiables.",
+            "en": "Producing editable text, icons and components."
+          },
+          {
+            "fr": "Générer une image ou une illustration vectorielle si besoin.",
+            "en": "Generating an image or a vector illustration when needed."
+          },
+          {
+            "fr": "Charger d'abord le skill d'écriture dans Figma.",
+            "en": "Loading the Figma writing skill first."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il faut un système de design publié, ou l'accès à une bibliothèque d'équipe.",
+            "en": "It needs a published design system, or access to a team library."
+          },
+          {
+            "fr": "Une capture d'écran ne remplace jamais la vue : il refuse de la coller.",
+            "en": "A screenshot never replaces the view: it refuses to paste it."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Un tableau de bord",
+              "en": "A dashboard"
+            },
+            "ask": {
+              "fr": "Recrée dans Figma la page tableau de bord de mon application avec mes composants.",
+              "en": "Recreate my app's dashboard page in Figma with my components."
+            },
+            "gain": {
+              "fr": "Un écran modifiable, aux bons styles.",
+              "en": "An editable screen, in the right styles."
+            },
+            "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+            "icon": "chart"
+          },
+          {
+            "title": {
+              "fr": "Mettre à jour un écran",
+              "en": "Updating a screen"
+            },
+            "ask": {
+              "fr": "Mets à jour l'écran Figma de connexion d'après le code actuel.",
+              "en": "Update the Figma login screen from the current code."
+            },
+            "gain": {
+              "fr": "Figma qui suit le code.",
+              "en": "Figma following the code."
+            },
+            "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+            "icon": "task"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Travaille sur une copie",
+              "en": "Work on a copy"
+            },
+            "fr": "L'assistant écrit dans le fichier désigné : duplique-le avant une grosse mise à jour.",
+            "en": "The assistant writes into the named file: duplicate it before a big update.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-design",
+            "icon": "sandbox"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "L'écran ressemble à une image ?",
+              "en": "The screen looks like an image?"
+            },
+            "fr": "Une capture collée ne se modifie pas : le skill exige du texte, des composants et une hiérarchie.",
+            "en": "A pasted capture cannot be edited: the skill requires text, components and hierarchy.",
+            "workaround": {
+              "fr": "Demande à l'assistant de reconstruire avec les composants du design system.",
+              "en": "Ask the assistant to rebuild with the design system's components."
+            },
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-design",
+            "icon": "refine"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Figma : skills",
+            "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+          },
+          {
+            "label": "Figma : dépôt du skill",
+            "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-design"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Figma. Il fait passer tes écrans du code au design.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Figma. It carries your screens from code to design."
+        },
+        "tagline": {
+          "fr": "Du code à l'écran Figma, avec tes composants.",
+          "en": "From code to a Figma screen, with your components."
+        },
+        "without": {
+          "fr": "tu redessines chaque écran à la main.",
+          "en": "you redraw each screen by hand."
+        },
+        "with": {
+          "fr": "l'assistant le recompose avec tes composants.",
+          "en": "the assistant recomposes it with your components."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Figma",
+            "en": "Published by Figma"
+          },
+          {
+            "fr": "Il faut le serveur MCP Figma",
+            "en": "Needs the Figma MCP server"
+          },
+          {
+            "fr": "Installé avec le plugin Figma",
+            "en": "Installed with the Figma plugin"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il reconstruit une vue avec tes composants publiés.",
+          "en": "It rebuilds a view with your published components."
+        },
+        {
+          "fr": "Il produit des éléments modifiables, pas une capture.",
+          "en": "It produces editable elements, not a screenshot."
+        },
+        {
+          "fr": "Il charge d'abord le skill d'écriture dans Figma.",
+          "en": "It loads the Figma writing skill first."
         }
       ],
       "host_name": "Figma"
@@ -16073,8 +16990,8 @@
       "slug": "figma-generate-library",
       "name": "figma-generate-library",
       "display_name": {
-        "fr": "Construire une bibliothèque Figma depuis le code",
-        "en": "Build a Figma library from code"
+        "fr": "Construire un design system dans Figma",
+        "en": "Build a design system in Figma"
       },
       "publisher": "Figma",
       "official": true,
@@ -16133,14 +17050,253 @@
           "url": "https://github.com/figma/mcp-server-guide"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [
+          "scripts/bindVariablesToComponent.js",
+          "scripts/cleanupOrphans.js",
+          "scripts/createComponentWithVariants.js",
+          "scripts/createDocumentationPage.js",
+          "scripts/createSemanticTokens.js",
+          "scripts/createVariableCollection.js",
+          "scripts/inspectFileStructure.js",
+          "scripts/validateCreation.js"
+        ],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "unknown",
+          "redistribute": false
+        },
+        "score": 70,
+        "grade": "C"
+      },
+      "vitality": {
+        "stars": 2263,
+        "last_update": "2026-11-30",
+        "read_on": "2026-12-03"
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-library"
+        },
+        "repo": "figma/mcp-server-guide",
+        "repo_url": "https://github.com/figma/mcp-server-guide",
+        "installs": 5198,
+        "first_seen": "2026-03-24",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-library/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-library/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-library/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "figma",
+      "layout": "directory",
+      "risk": {
+        "level": "network",
+        "fr": "Il crée variables et composants dans ton fichier Figma, par étapes.",
+        "en": "It creates variables and components in your Figma file, in stages."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Un design system se monte par étapes, pas d'un seul jet. Ce skill cadre le travail et te fait relire entre chaque phase.",
+          "en": "A design system is built in stages, not in one go. This skill frames the work and has you review between each phase.",
+          "source": "https://help.figma.com/hc/en-us/articles/39166810751895"
+        },
+        "what": {
+          "fr": "L'assistant fixe d'abord le périmètre : variables, un composant ou toute une bibliothèque. Il construit ensuite par phases, puis contrôle le résultat avec toi.",
+          "en": "The assistant first fixes the scope: variables, one component or a whole library. It then builds in phases, then checks the result with you."
+        },
+        "verify": {
+          "fr": "Demande les variables de couleur de ton code dans Figma. Il doit annoncer le périmètre et ses critères de réussite avant d'écrire.",
+          "en": "Ask for your code's color variables in Figma. It should announce the scope and its success criteria before writing."
+        },
+        "for": {
+          "fr": "Tu veux aligner Figma sur ton code : variables, composants ou bibliothèque complète.",
+          "en": "You want to align Figma with your code: variables, components or a complete library."
+        },
+        "not_for": {
+          "fr": "Tu veux seulement composer un écran avec des composants existants : le skill de design d'écran suffit.",
+          "en": "You only want to compose a screen with existing components: the screen design skill is enough."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Figma : skills/figma-generate-library",
+          "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-library"
+        },
+        "contains": [
+          {
+            "fr": "Fixer le périmètre : variables, composant, bibliothèque ou mise à jour.",
+            "en": "Fixing the scope: variables, component, library or update."
+          },
+          {
+            "fr": "Créer variables, modes et styles d'après ton code.",
+            "en": "Creating variables, modes and styles from your code."
+          },
+          {
+            "fr": "Construire les composants avec leurs variantes et états.",
+            "en": "Building components with their variants and states."
+          },
+          {
+            "fr": "Contrôler le résultat avant de s'arrêter.",
+            "en": "Checking the result before stopping."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il ne gonfle pas une demande étroite en grand projet.",
+            "en": "It does not inflate a narrow request into a big project."
+          },
+          {
+            "fr": "Il écrit dans ton fichier : chaque phase est à relire.",
+            "en": "It writes into your file: each phase is yours to review."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Aligner les couleurs",
+              "en": "Aligning colors"
+            },
+            "ask": {
+              "fr": "Crée dans Figma les variables de couleur définies dans mon code.",
+              "en": "Create in Figma the color variables defined in my code."
+            },
+            "gain": {
+              "fr": "Des couleurs identiques partout.",
+              "en": "Identical colors everywhere."
+            },
+            "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+            "icon": "design"
+          },
+          {
+            "title": {
+              "fr": "Un composant de bouton",
+              "en": "A button component"
+            },
+            "ask": {
+              "fr": "Construis le composant bouton avec ses variantes et ses états.",
+              "en": "Build the button component with its variants and states."
+            },
+            "gain": {
+              "fr": "Un composant complet et propre.",
+              "en": "A complete, clean component."
+            },
+            "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+            "icon": "task"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Valide le périmètre d'abord",
+              "en": "Approve the scope first"
+            },
+            "fr": "Le skill pose un périmètre avant d'écrire : corrige-le si tu veux plus ou moins.",
+            "en": "The skill sets a scope before writing: correct it if you want more or less.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-library",
+            "icon": "approve"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "La bibliothèque est trop vaste ?",
+              "en": "The library is too big?"
+            },
+            "fr": "Sans périmètre précis, un projet de bibliothèque s'étend vite.",
+            "en": "Without a precise scope, a library project grows fast.",
+            "workaround": {
+              "fr": "Demande d'abord les variables ou un seul composant, puis élargis.",
+              "en": "Ask for variables or a single component first, then widen."
+            },
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-library",
+            "icon": "limit"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Figma : skills",
+            "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+          },
+          {
+            "label": "Figma : dépôt du skill",
+            "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-library"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Figma. Il construit ton design system à partir du code.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Figma. It builds your design system from code."
+        },
+        "tagline": {
+          "fr": "Ton design system, bâti par étapes.",
+          "en": "Your design system, built in stages."
+        },
+        "without": {
+          "fr": "tu montes la bibliothèque d'un bloc, sans relecture.",
+          "en": "you build the library in one go, with no review."
+        },
+        "with": {
+          "fr": "tu relis chaque phase avant la suivante.",
+          "en": "you review each phase before the next."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Figma",
+            "en": "Published by Figma"
+          },
+          {
+            "fr": "Il faut le serveur MCP Figma",
+            "en": "Needs the Figma MCP server"
+          },
+          {
+            "fr": "Installé avec le plugin Figma",
+            "en": "Installed with the Figma plugin"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il fixe le périmètre avant la première écriture.",
+          "en": "It fixes the scope before the first write."
+        },
+        {
+          "fr": "Il crée variables, styles et composants d'après ton code.",
+          "en": "It creates variables, styles and components from your code."
+        },
+        {
+          "fr": "Il contrôle le résultat avec toi à chaque phase.",
+          "en": "It checks the result with you at each phase."
+        }
+      ],
       "host_name": "Figma"
     },
     {
       "slug": "figma-spec",
       "name": "figma-spec",
       "display_name": {
-        "fr": "Spécifications Figma",
-        "en": "Figma Specs"
+        "fr": "Rédiger des spécifications dans Figma",
+        "en": "Write specs in Figma"
       },
       "publisher": "Figma",
       "official": true,
@@ -16199,14 +17355,245 @@
           "url": "https://github.com/figma/mcp-server-guide"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "unknown",
+          "redistribute": false
+        },
+        "score": 80,
+        "grade": "B"
+      },
+      "vitality": {
+        "stars": 2263,
+        "last_update": "2026-12-02",
+        "read_on": "2026-12-03"
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/figma/mcp-server-guide/figma-spec"
+        },
+        "repo": "figma/mcp-server-guide",
+        "repo_url": "https://github.com/figma/mcp-server-guide",
+        "installs": 687,
+        "first_seen": "2026-10-15",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-spec/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-spec/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-spec/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "figma",
+      "layout": "directory",
+      "audience": "everyone",
+      "risk": {
+        "level": "network",
+        "fr": "Il lit et modifie le contenu d'un document Figma Spec de ton fichier.",
+        "en": "It reads and edits the content of a Figma Spec document in your file."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Un cahier des charges vit mieux à côté des maquettes. Ce skill fait lire, écrire et corriger tes Figma Specs par ton assistant.",
+          "en": "A requirements document lives better next to the mockups. This skill has your assistant read, write and fix your Figma Specs.",
+          "source": "https://help.figma.com/hc/en-us/articles/39166810751895"
+        },
+        "what": {
+          "fr": "L'assistant retrouve le document de spécification dans ton fichier. Il le crée, le lit, le modifie ou le commente en Markdown.",
+          "en": "The assistant finds the spec document in your file. It creates, reads, edits or comments on it in Markdown."
+        },
+        "verify": {
+          "fr": "Demande de résumer la spec de ton fichier Figma. Il doit retrouver le document, puis te rendre un résumé.",
+          "en": "Ask to summarize your Figma file's spec. It should find the document, then give you a summary."
+        },
+        "for": {
+          "fr": "Tu rédiges des briefs ou des spécifications produit et veux les garder dans Figma.",
+          "en": "You write briefs or product specs and want to keep them in Figma."
+        },
+        "not_for": {
+          "fr": "Ton offre Figma n'inclut pas les Specs : le skill s'arrête et te le dit.",
+          "en": "Your Figma plan does not include Specs: the skill stops and tells you."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Figma : skills/figma-spec",
+          "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-spec"
+        },
+        "contains": [
+          {
+            "fr": "Vérifier que les Specs sont actives sur l'offre du fichier.",
+            "en": "Checking that Specs are enabled on the file's plan."
+          },
+          {
+            "fr": "Retrouver le bon document, seul ou intégré à un fichier.",
+            "en": "Finding the right document, standalone or embedded in a file."
+          },
+          {
+            "fr": "Créer une spec sur le canevas.",
+            "en": "Creating a spec on the canvas."
+          },
+          {
+            "fr": "Lire, modifier et relire le contenu en Markdown.",
+            "en": "Reading, editing and rereading the content in Markdown."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "La fonction est en bêta ouverte et dépend de ton offre.",
+            "en": "The feature is in open beta and depends on your plan."
+          },
+          {
+            "fr": "Il n'édite jamais un simple texte du canevas à la place d'une spec.",
+            "en": "It never edits ordinary canvas text in place of a spec."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Rédiger un brief",
+              "en": "Writing a brief"
+            },
+            "ask": {
+              "fr": "Crée sur ce tableau une spec avec le brief du projet de refonte.",
+              "en": "Create a spec on this board with the redesign project's brief."
+            },
+            "gain": {
+              "fr": "Un brief à côté des maquettes.",
+              "en": "A brief next to the mockups."
+            },
+            "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+            "icon": "doc"
+          },
+          {
+            "title": {
+              "fr": "Mettre à jour une spec",
+              "en": "Updating a spec"
+            },
+            "ask": {
+              "fr": "Mets à jour la section planning de la spec avec les nouvelles dates.",
+              "en": "Update the planning section of the spec with the new dates."
+            },
+            "gain": {
+              "fr": "Une spec toujours à jour.",
+              "en": "A spec always up to date."
+            },
+            "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+            "icon": "calendar"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Indique le bon lien",
+              "en": "Give the right link"
+            },
+            "fr": "Un lien vers la spec précise le document visé quand le fichier en contient plusieurs.",
+            "en": "A link to the spec names the target when the file holds several.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-spec",
+            "icon": "link"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "La spec reste introuvable ?",
+              "en": "The spec cannot be found?"
+            },
+            "fr": "Un fichier peut contenir plusieurs specs : sans lien, le skill ne devine pas laquelle.",
+            "en": "A file may hold several specs: without a link, the skill does not guess which.",
+            "workaround": {
+              "fr": "Donne le lien de la spec voulue.",
+              "en": "Give the link of the spec you want."
+            },
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-spec",
+            "icon": "link"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Figma : skills",
+            "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+          },
+          {
+            "label": "Figma : dépôt du skill",
+            "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-spec"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant relit avant de travailler. Celui-ci vient de Figma. Il lui apprend à travailler sur tes documents de spécification.",
+          "en": "A skill is a guide your assistant rereads before it works. This one comes from Figma. It teaches it to work on your specification documents."
+        },
+        "tagline": {
+          "fr": "Tes specs vivent dans Figma.",
+          "en": "Your specs live in Figma."
+        },
+        "without": {
+          "fr": "tes specs vivent dans un autre outil que tes maquettes.",
+          "en": "your specs live in a different tool than your mockups."
+        },
+        "with": {
+          "fr": "l'assistant les rédige à côté des maquettes.",
+          "en": "the assistant writes them next to the mockups."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Figma",
+            "en": "Published by Figma"
+          },
+          {
+            "fr": "Il faut une offre avec les Specs",
+            "en": "Needs a plan with Specs"
+          },
+          {
+            "fr": "Installé avec le plugin Figma",
+            "en": "Installed with the Figma plugin"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il retrouve le bon document de spécification.",
+          "en": "It finds the right specification document."
+        },
+        {
+          "fr": "Il crée, lit et modifie la spec en Markdown.",
+          "en": "It creates, reads and edits the spec in Markdown."
+        },
+        {
+          "fr": "Il s'arrête si les Specs ne sont pas actives sur ton offre.",
+          "en": "It stops if Specs are not enabled on your plan."
+        }
+      ],
       "host_name": "Figma"
     },
     {
       "slug": "figma-swiftui",
       "name": "figma-swiftui",
       "display_name": {
-        "fr": "Figma vers SwiftUI",
-        "en": "Figma to SwiftUI"
+        "fr": "Passer de Figma à SwiftUI, et inversement",
+        "en": "Go from Figma to SwiftUI and back"
       },
       "publisher": "Figma",
       "official": true,
@@ -16263,6 +17650,236 @@
         {
           "label": "Figma — repository",
           "url": "https://github.com/figma/mcp-server-guide"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "unknown",
+          "redistribute": false
+        },
+        "score": 80,
+        "grade": "B"
+      },
+      "vitality": {
+        "stars": 2263,
+        "last_update": "2026-10-14",
+        "read_on": "2026-12-03"
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/figma/mcp-server-guide/figma-swiftui"
+        },
+        "repo": "figma/mcp-server-guide",
+        "repo_url": "https://github.com/figma/mcp-server-guide",
+        "installs": 1794,
+        "first_seen": "2026-06-09",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-swiftui/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-swiftui/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-swiftui/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "figma",
+      "layout": "directory",
+      "risk": {
+        "level": "network",
+        "fr": "Il lit ton Figma, et peut écrire dans ton fichier ou ton projet iOS.",
+        "en": "It reads your Figma, and can write into your file or your iOS project."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Une maquette d'app iPhone doit devenir du SwiftUI propre, pas une copie pixel par pixel. Ce skill traduit dans les deux sens.",
+          "en": "An iPhone app mockup should become clean SwiftUI, not a pixel-for-pixel copy. This skill translates both ways.",
+          "source": "https://help.figma.com/hc/en-us/articles/39166810751895"
+        },
+        "what": {
+          "fr": "L'assistant demande d'abord le sens voulu : design vers code, ou code vers design. Il traduit ensuite les écrans en respectant les couleurs et symboles d'iOS.",
+          "en": "The assistant first asks the direction: design to code, or code to design. It then translates the screens, respecting iOS colors and symbols."
+        },
+        "verify": {
+          "fr": "Donne un lien Figma et des fichiers Swift sans préciser. Il doit demander le sens de la traduction avant de commencer.",
+          "en": "Give a Figma link and Swift files without details. It should ask the translation direction before starting."
+        },
+        "for": {
+          "fr": "Tu développes une app iOS en SwiftUI et travailles avec des maquettes Figma.",
+          "en": "You build an iOS app in SwiftUI and work with Figma mockups."
+        },
+        "not_for": {
+          "fr": "Tu développes pour le web ou Android : ce skill ne traduit que SwiftUI.",
+          "en": "You develop for web or Android: this skill only translates SwiftUI."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Figma : skills/figma-swiftui",
+          "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-swiftui"
+        },
+        "contains": [
+          {
+            "fr": "Demander le sens : design vers code ou code vers design.",
+            "en": "Asking the direction: design to code or code to design."
+          },
+          {
+            "fr": "Lire le design avec un cadrage propre à Swift.",
+            "en": "Reading the design with a Swift-oriented framing."
+          },
+          {
+            "fr": "Traduire les couleurs système d'iOS en couleurs sémantiques, pas en valeurs fixes.",
+            "en": "Translating iOS system colors into semantic colors, not fixed values."
+          },
+          {
+            "fr": "Garder les symboles du système par leur nom.",
+            "en": "Keeping system symbols by name."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Le code produit par l'outil de lecture sert de repère, pas de source à recopier.",
+            "en": "The code the reading tool produces is a guide, not a source to copy."
+          },
+          {
+            "fr": "Il se limite à SwiftUI.",
+            "en": "It is limited to SwiftUI."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Une maquette vers du code",
+              "en": "A mockup to code"
+            },
+            "ask": {
+              "fr": "Traduis cet écran Figma en vue SwiftUI pour mon projet iOS.",
+              "en": "Translate this Figma screen into a SwiftUI view for my iOS project."
+            },
+            "gain": {
+              "fr": "Une vue SwiftUI propre.",
+              "en": "A clean SwiftUI view."
+            },
+            "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+            "icon": "design"
+          },
+          {
+            "title": {
+              "fr": "Du code vers Figma",
+              "en": "Code to Figma"
+            },
+            "ask": {
+              "fr": "Pousse mes vues SwiftUI d'accueil dans mon fichier Figma.",
+              "en": "Push my SwiftUI home views into my Figma file."
+            },
+            "gain": {
+              "fr": "Figma aligné sur l'app.",
+              "en": "Figma aligned with the app."
+            },
+            "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+            "icon": "task"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Précise le sens tout de suite",
+              "en": "State the direction at once"
+            },
+            "fr": "Si tu donnes un lien Figma et du code, dis dans quel sens traduire.",
+            "en": "If you give both a Figma link and code, say which way to translate.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-swiftui",
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Code trop proche du design ?",
+              "en": "Code too close to the mockup?"
+            },
+            "fr": "Le code lu dans Figma est une référence de structure, pas du Swift à recopier tel quel.",
+            "en": "The code read from Figma is a structure reference, not Swift to copy as is.",
+            "workaround": {
+              "fr": "Demande une version qui suit les motifs iOS habituels.",
+              "en": "Ask for a version that follows usual iOS patterns."
+            },
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-swiftui",
+            "icon": "refine"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Figma : skills",
+            "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+          },
+          {
+            "label": "Figma : dépôt du skill",
+            "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-swiftui"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Figma. Il traduit entre Figma et SwiftUI.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Figma. It translates between Figma and SwiftUI."
+        },
+        "tagline": {
+          "fr": "Figma et SwiftUI, dans les deux sens.",
+          "en": "Figma and SwiftUI, both ways."
+        },
+        "without": {
+          "fr": "tu recopies la maquette en Swift à l'œil.",
+          "en": "you copy the mockup into Swift by eye."
+        },
+        "with": {
+          "fr": "l'assistant traduit en suivant les usages d'iOS.",
+          "en": "the assistant translates following iOS conventions."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Figma",
+            "en": "Published by Figma"
+          },
+          {
+            "fr": "Il faut le serveur MCP Figma",
+            "en": "Needs the Figma MCP server"
+          },
+          {
+            "fr": "Installé avec le plugin Figma",
+            "en": "Installed with the Figma plugin"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il demande le sens : design vers code ou l'inverse.",
+          "en": "It asks the direction: design to code or the reverse."
+        },
+        {
+          "fr": "Il traduit en suivant les couleurs et symboles d'iOS.",
+          "en": "It translates following iOS colors and symbols."
+        },
+        {
+          "fr": "Il garde la structure, pas un copier-coller du design.",
+          "en": "It keeps the structure, not a copy-paste of the design."
         }
       ],
       "host_name": "Figma"
@@ -16907,8 +18524,8 @@
       "slug": "figma-use",
       "name": "figma-use",
       "display_name": {
-        "fr": "Écrire dans un fichier Figma",
-        "en": "Write to a Figma file"
+        "fr": "Écrire dans un fichier Figma Design",
+        "en": "Write into a Figma Design file"
       },
       "publisher": "Figma",
       "official": true,
@@ -16965,6 +18582,236 @@
         {
           "label": "Figma — repository",
           "url": "https://github.com/figma/mcp-server-guide"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "unknown",
+          "redistribute": false
+        },
+        "score": 80,
+        "grade": "B"
+      },
+      "vitality": {
+        "stars": 2263,
+        "last_update": "2026-12-02",
+        "read_on": "2026-12-03"
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use"
+        },
+        "repo": "figma/mcp-server-guide",
+        "repo_url": "https://github.com/figma/mcp-server-guide",
+        "installs": 10827,
+        "first_seen": "2026-03-24",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "figma",
+      "layout": "directory",
+      "risk": {
+        "level": "network",
+        "fr": "Il exécute du code dans ton fichier Figma : il peut créer et modifier des éléments.",
+        "en": "It runs code inside your Figma file: it can create and edit elements."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Sans ce skill, ton assistant écrit dans Figma à l'aveugle. Il apprend les règles du canevas avant de créer cadres, composants et variables.",
+          "en": "Without this skill, your assistant writes into Figma blind. It learns the canvas rules before creating frames, components and variables.",
+          "source": "https://help.figma.com/hc/en-us/articles/39166810751895"
+        },
+        "what": {
+          "fr": "Ton assistant écrit du code JavaScript qui s'exécute dans ton fichier Figma. Ce guide lui donne les règles à suivre, pour créer et modifier cadres, composants et variables.",
+          "en": "Your assistant writes JavaScript that runs inside your Figma file. This guide gives it the rules to follow, to create and edit frames, components and variables."
+        },
+        "verify": {
+          "fr": "Demande de créer un bouton dans ton fichier Figma. Il doit annoncer qu'il charge ce guide avant d'écrire dans le fichier.",
+          "en": "Ask to create a button in your Figma file. It should say it loads this guide before writing into the file."
+        },
+        "for": {
+          "fr": "Tu veux que ton assistant construise ou modifie des éléments directement dans Figma.",
+          "en": "You want your assistant to build or edit elements directly in Figma."
+        },
+        "not_for": {
+          "fr": "Tu veux seulement lire un design pour le coder : ce skill sert à écrire, pas à lire.",
+          "en": "You only want to read a design to code it: this skill is for writing, not reading."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Figma : skills/figma-use",
+          "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use"
+        },
+        "contains": [
+          {
+            "fr": "Rappeler les règles d'écriture avant chaque modification du canevas.",
+            "en": "Recalling the writing rules before each canvas change."
+          },
+          {
+            "fr": "Gérer cadres, composants, variables et mise en page automatique.",
+            "en": "Handling frames, components, variables and auto layout."
+          },
+          {
+            "fr": "Renvoyer les résultats pour que l'assistant vérifie son travail.",
+            "en": "Returning results so the assistant checks its work."
+          },
+          {
+            "fr": "Router vers les skills de génération d'images et de bibliothèques.",
+            "en": "Routing to the image and library generation skills."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il agit sur le vrai fichier : duplique-le avant un gros changement.",
+            "en": "It acts on the real file: duplicate it before a big change."
+          },
+          {
+            "fr": "Il exige d'être chargé avant chaque écriture dans le fichier.",
+            "en": "It must be loaded before every write into the file."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Construire un écran",
+              "en": "Building a screen"
+            },
+            "ask": {
+              "fr": "Crée dans mon fichier Figma un écran de connexion avec un champ e-mail et un bouton.",
+              "en": "Create a login screen in my Figma file with an email field and a button."
+            },
+            "gain": {
+              "fr": "Un écran posé en une demande.",
+              "en": "A screen laid out in one request."
+            },
+            "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+            "icon": "design"
+          },
+          {
+            "title": {
+              "fr": "Poser des variables",
+              "en": "Setting up variables"
+            },
+            "ask": {
+              "fr": "Ajoute des variables de couleur et d'espacement à mon fichier de design.",
+              "en": "Add color and spacing variables to my design file."
+            },
+            "gain": {
+              "fr": "Des variables prêtes à réutiliser.",
+              "en": "Variables ready to reuse."
+            },
+            "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+            "icon": "data"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Fais une copie avant",
+              "en": "Make a copy first"
+            },
+            "fr": "Duplique ton fichier avant un gros changement : l'assistant agit sur l'original.",
+            "en": "Duplicate your file before a big change: the assistant acts on the original.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use",
+            "icon": "sandbox"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Des couleurs sont fausses ?",
+              "en": "Colors are wrong?"
+            },
+            "fr": "Le canevas attend des valeurs de couleur dans une plage précise : une erreur donne un rendu faux.",
+            "en": "The canvas expects color values in a precise range: a mistake gives a wrong result.",
+            "workaround": {
+              "fr": "Demande à l'assistant de relire ses réglages de couleur et de recommencer.",
+              "en": "Ask the assistant to recheck its color settings and redo it."
+            },
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use",
+            "icon": "refine"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Figma : skills",
+            "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+          },
+          {
+            "label": "Figma : dépôt du skill",
+            "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant relit avant de travailler. Celui-ci vient de Figma. C'est la base pour écrire dans un fichier de design.",
+          "en": "A skill is a guide your assistant rereads before it works. This one comes from Figma. It is the foundation for writing into a design file."
+        },
+        "tagline": {
+          "fr": "Les règles pour écrire dans Figma.",
+          "en": "The rules for writing into Figma."
+        },
+        "without": {
+          "fr": "ton assistant écrit dans Figma en tâtonnant.",
+          "en": "your assistant writes into Figma by trial and error."
+        },
+        "with": {
+          "fr": "il connaît les règles du canevas avant d'écrire.",
+          "en": "it knows the canvas rules before writing."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Figma",
+            "en": "Published by Figma"
+          },
+          {
+            "fr": "Il faut le serveur MCP Figma",
+            "en": "Needs the Figma MCP server"
+          },
+          {
+            "fr": "Installé avec le plugin Figma",
+            "en": "Installed with the Figma plugin"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il rappelle les règles du canevas avant chaque écriture.",
+          "en": "It recalls the canvas rules before each write."
+        },
+        {
+          "fr": "Il gère cadres, composants, variables et mise en page.",
+          "en": "It handles frames, components, variables and layout."
+        },
+        {
+          "fr": "Il renvoie les résultats pour contrôler son travail.",
+          "en": "It returns results so it can check its work."
         }
       ],
       "host_name": "Figma"

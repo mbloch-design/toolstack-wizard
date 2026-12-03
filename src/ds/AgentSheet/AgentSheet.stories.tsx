@@ -289,11 +289,11 @@ export const FigmaDesktop: Story = {
 /** A skill through a coding tool: « pour développeurs » in the title and the hook; the step 1 bis chapters. */
 export const SkillFigmaUse: Story = {
   render: (_args, context) => <SkillSheetView skill={skillStates.figmaUse} lang={context.globals.lang} reportHref={REPORT}
-    logo={<Logo tool={{ name: "Figma", slug: "figma" }} size={40} localOnly />} />,
+    logo={<Logo tool={{ name: "Stripe", slug: "stripe" }} size={40} localOnly />} />,
   play: async ({ canvas, canvasElement, globals }) => {
     await openActions(canvasElement);
     const fr = globals.lang !== "en";
-    // A skill with no advice yet is on the same template: no verdict chapter (nothing hollow), the four questions honestly answered.
+    // upgrade-stripe (no public SKILL.md, 03/12/2026): a skill with no advice yet is on the same template: no verdict chapter (nothing hollow), the four questions honestly answered.
     await expect(chapters(canvasElement)).toEqual(["head", "summary", "install", "annex"]);
     await assertHeadings(canvasElement);
     await expect(canvasElement.querySelector("[data-layout=directory]")).not.toBeNull();

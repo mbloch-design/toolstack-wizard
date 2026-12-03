@@ -2,8 +2,8 @@
   "slug": "figma-create-new-file",
   "name": "figma-create-new-file",
   "display_name": {
-    "fr": "Créer un fichier Figma vierge",
-    "en": "Create a blank Figma file"
+    "fr": "Créer un nouveau fichier Figma",
+    "en": "Create a new Figma file"
   },
   "publisher": "Figma",
   "official": true,
@@ -60,6 +60,233 @@
     {
       "label": "Figma — repository",
       "url": "https://github.com/figma/mcp-server-guide"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "unknown",
+      "redistribute": false
+    },
+    "score": 80,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 2263,
+    "last_update": "2026-09-25",
+    "read_on": "2026-12-03"
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/figma/mcp-server-guide/figma-create-new-file"
+    },
+    "repo": "figma/mcp-server-guide",
+    "repo_url": "https://github.com/figma/mcp-server-guide",
+    "installs": 4098,
+    "first_seen": "2026-03-24",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-create-new-file/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-create-new-file/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-create-new-file/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "figma",
+  "layout": "directory",
+  "audience": "everyone",
+  "risk": {
+    "level": "network",
+    "fr": "Il crée un fichier dans ton espace Figma, sans toucher à tes fichiers existants.",
+    "en": "It creates a file in your Figma space, without touching your existing files."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Un fichier Figma vierge ne demande pas d'ouvrir l'application. Ce skill fait créer à ton assistant le bon type de fichier, au bon endroit.",
+      "en": "A blank Figma file does not mean opening the app. This skill has your assistant create the right type of file, in the right place.",
+      "source": "https://help.figma.com/hc/en-us/articles/39166810751895"
+    },
+    "what": {
+      "fr": "Tu demandes un fichier de design, un tableau FigJam ou une présentation. L'assistant choisit ton espace de travail, puis crée le fichier avec le nom voulu.",
+      "en": "You ask for a design file, a FigJam board or a presentation. The assistant picks your workspace, then creates the file with the name you want."
+    },
+    "verify": {
+      "fr": "Demande un nouveau tableau FigJam nommé « Atelier ». Il doit te demander dans quelle équipe le créer si tu en as plusieurs.",
+      "en": "Ask for a new FigJam board named “Workshop”. It should ask which team to create it in if you have several."
+    },
+    "for": {
+      "fr": "Tu veux démarrer un fichier Figma depuis la conversation, sans ouvrir l'application.",
+      "en": "You want to start a Figma file from the chat, without opening the app."
+    },
+    "not_for": {
+      "fr": "Tu veux modifier un fichier existant : d'autres skills de Figma écrivent dans les fichiers.",
+      "en": "You want to edit an existing file: other Figma skills write into files."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Figma : skills/figma-create-new-file",
+      "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-create-new-file"
+    },
+    "contains": [
+      {
+        "fr": "Choisir ton espace de travail parmi tes offres Figma.",
+        "en": "Choosing your workspace among your Figma plans."
+      },
+      {
+        "fr": "Créer un fichier de design, un tableau FigJam ou une présentation.",
+        "en": "Creating a design file, a FigJam board or a presentation."
+      },
+      {
+        "fr": "Nommer le fichier d'après ta demande.",
+        "en": "Naming the file from your request."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Si tu n'as aucune offre Figma, il ne peut pas créer de fichier.",
+        "en": "If you have no Figma plan, it cannot create a file."
+      },
+      {
+        "fr": "Il crée un fichier vide : le contenu vient d'autres skills.",
+        "en": "It creates an empty file: the content comes from other skills."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Un atelier d'équipe",
+          "en": "A team workshop"
+        },
+        "ask": {
+          "fr": "Crée un tableau FigJam pour notre atelier de lundi.",
+          "en": "Create a FigJam board for our Monday workshop."
+        },
+        "gain": {
+          "fr": "Un tableau prêt en une phrase.",
+          "en": "A board ready in one sentence."
+        },
+        "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+        "icon": "meeting"
+      },
+      {
+        "title": {
+          "fr": "Une nouvelle maquette",
+          "en": "A new mockup"
+        },
+        "ask": {
+          "fr": "Crée un fichier de design pour la refonte de l'accueil.",
+          "en": "Create a design file for the home page redesign."
+        },
+        "gain": {
+          "fr": "Un fichier prêt à remplir.",
+          "en": "A file ready to fill."
+        },
+        "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+        "icon": "design"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Précise l'équipe d'emblée",
+          "en": "Name the team upfront"
+        },
+        "fr": "Avec plusieurs équipes, l'assistant te demandera laquelle : donne-la dès la demande.",
+        "en": "With several teams, the assistant will ask which one: give it in the request.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-create-new-file",
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Aucun fichier n'est créé ?",
+          "en": "No file gets created?"
+        },
+        "fr": "Sans offre Figma disponible, le skill s'arrête et te le dit.",
+        "en": "With no Figma plan available, the skill stops and tells you.",
+        "workaround": {
+          "fr": "Vérifie ton compte Figma et le serveur MCP, puis relance.",
+          "en": "Check your Figma account and the MCP server, then retry."
+        },
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-create-new-file",
+        "icon": "blocked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Figma : skills",
+        "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+      },
+      {
+        "label": "Figma : dépôt du skill",
+        "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-create-new-file"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant relit avant de travailler. Celui-ci vient de Figma. Il lui apprend à créer un fichier au bon endroit.",
+      "en": "A skill is a guide your assistant rereads before it works. This one comes from Figma. It teaches it to create a file in the right place."
+    },
+    "tagline": {
+      "fr": "Un nouveau fichier Figma en une phrase.",
+      "en": "A new Figma file in one sentence."
+    },
+    "without": {
+      "fr": "tu ouvres Figma pour créer le fichier.",
+      "en": "you open Figma to create the file."
+    },
+    "with": {
+      "fr": "l'assistant le crée depuis la conversation.",
+      "en": "the assistant creates it from the chat."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Figma",
+        "en": "Published by Figma"
+      },
+      {
+        "fr": "Il faut le serveur MCP Figma",
+        "en": "Needs the Figma MCP server"
+      },
+      {
+        "fr": "Installé avec le plugin Figma",
+        "en": "Installed with the Figma plugin"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il choisit ton espace de travail parmi tes offres.",
+      "en": "It picks your workspace among your plans."
+    },
+    {
+      "fr": "Il crée un fichier de design, FigJam ou une présentation.",
+      "en": "It creates a design file, FigJam board or presentation."
+    },
+    {
+      "fr": "Il nomme le fichier d'après ta demande.",
+      "en": "It names the file from your request."
     }
   ]
 }

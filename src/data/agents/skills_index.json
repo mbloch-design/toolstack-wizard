@@ -368,13 +368,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Relier les composants Figma à leur code",
-      "en": "Link Figma components to code"
+      "fr": "Relier tes composants Figma à ton code",
+      "en": "Link your Figma components to your code"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il lit ton Figma et écrit des fichiers de gabarit dans ton projet.",
+      "en": "It reads your Figma and writes template files into your project."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu maintiens un système de design et veux que les développeurs trouvent le code depuis Figma.",
+      "en": "You maintain a design system and want developers to find the code from Figma."
+    },
+    "tagline": {
+      "fr": "Chaque composant Figma, relié à son code.",
+      "en": "Every Figma component, tied to its code."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-code-workflows",
@@ -394,13 +414,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Importer un projet local dans Figma",
-      "en": "Import a local project into Figma"
+      "fr": "Importer un projet dans Figma",
+      "en": "Import a project into Figma"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il envoie ton projet à Figma : vérifie ce qui part avant d'accepter.",
+      "en": "It uploads your project to Figma: check what goes before you accept."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu veux voir ton application ou une page HTML dans Figma, en design ou en code.",
+      "en": "You want to see your app or an HTML page in Figma, as design or as code."
+    },
+    "tagline": {
+      "fr": "Ton projet local, importé dans Figma.",
+      "en": "Your local project, imported into Figma."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-create-new-file",
@@ -420,13 +460,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Créer un fichier Figma vierge",
-      "en": "Create a blank Figma file"
+      "fr": "Créer un nouveau fichier Figma",
+      "en": "Create a new Figma file"
     },
-    "everyone": false,
-    "listed": false,
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée un fichier dans ton espace Figma, sans toucher à tes fichiers existants.",
+      "en": "It creates a file in your Figma space, without touching your existing files."
+    },
+    "everyone": true,
+    "listed": true,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu veux démarrer un fichier Figma depuis la conversation, sans ouvrir l'application.",
+      "en": "You want to start a Figma file from the chat, without opening the app."
+    },
+    "tagline": {
+      "fr": "Un nouveau fichier Figma en une phrase.",
+      "en": "A new Figma file in one sentence."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-generate-design",
@@ -446,13 +506,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Générer des écrans Figma depuis le code",
-      "en": "Generate Figma screens from code"
+      "fr": "Transformer un écran de code en design Figma",
+      "en": "Turn a code screen into a Figma design"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il écrit dans ton fichier Figma : travaille sur une copie.",
+      "en": "It writes into your Figma file: work on a copy."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu as un design system publié dans Figma et du code à y faire figurer.",
+      "en": "You have a published design system in Figma and code to bring into it."
+    },
+    "tagline": {
+      "fr": "Du code à l'écran Figma, avec tes composants.",
+      "en": "From code to a Figma screen, with your components."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-generate-diagram",
@@ -518,13 +598,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Construire une bibliothèque Figma depuis le code",
-      "en": "Build a Figma library from code"
+      "fr": "Construire un design system dans Figma",
+      "en": "Build a design system in Figma"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée variables et composants dans ton fichier Figma, par étapes.",
+      "en": "It creates variables and components in your Figma file, in stages."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu veux aligner Figma sur ton code : variables, composants ou bibliothèque complète.",
+      "en": "You want to align Figma with your code: variables, components or a complete library."
+    },
+    "tagline": {
+      "fr": "Ton design system, bâti par étapes.",
+      "en": "Your design system, built in stages."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-spec",
@@ -544,13 +644,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Spécifications Figma",
-      "en": "Figma Specs"
+      "fr": "Rédiger des spécifications dans Figma",
+      "en": "Write specs in Figma"
     },
-    "everyone": false,
-    "listed": false,
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il lit et modifie le contenu d'un document Figma Spec de ton fichier.",
+      "en": "It reads and edits the content of a Figma Spec document in your file."
+    },
+    "everyone": true,
+    "listed": true,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu rédiges des briefs ou des spécifications produit et veux les garder dans Figma.",
+      "en": "You write briefs or product specs and want to keep them in Figma."
+    },
+    "tagline": {
+      "fr": "Tes specs vivent dans Figma.",
+      "en": "Your specs live in Figma."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-swiftui",
@@ -570,13 +690,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Figma vers SwiftUI",
-      "en": "Figma to SwiftUI"
+      "fr": "Passer de Figma à SwiftUI, et inversement",
+      "en": "Go from Figma to SwiftUI and back"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il lit ton Figma, et peut écrire dans ton fichier ou ton projet iOS.",
+      "en": "It reads your Figma, and can write into your file or your iOS project."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu développes une app iOS en SwiftUI et travailles avec des maquettes Figma.",
+      "en": "You build an iOS app in SwiftUI and work with Figma mockups."
+    },
+    "tagline": {
+      "fr": "Figma et SwiftUI, dans les deux sens.",
+      "en": "Figma and SwiftUI, both ways."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-use-figjam",
@@ -688,13 +828,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Écrire dans un fichier Figma",
-      "en": "Write to a Figma file"
+      "fr": "Écrire dans un fichier Figma Design",
+      "en": "Write into a Figma Design file"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il exécute du code dans ton fichier Figma : il peut créer et modifier des éléments.",
+      "en": "It runs code inside your Figma file: it can create and edit elements."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu veux que ton assistant construise ou modifie des éléments directement dans Figma.",
+      "en": "You want your assistant to build or edit elements directly in Figma."
+    },
+    "tagline": {
+      "fr": "Les règles pour écrire dans Figma.",
+      "en": "The rules for writing into Figma."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "google-analytics-admin-api-basics",

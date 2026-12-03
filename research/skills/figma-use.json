@@ -2,8 +2,8 @@
   "slug": "figma-use",
   "name": "figma-use",
   "display_name": {
-    "fr": "Écrire dans un fichier Figma",
-    "en": "Write to a Figma file"
+    "fr": "Écrire dans un fichier Figma Design",
+    "en": "Write into a Figma Design file"
   },
   "publisher": "Figma",
   "official": true,
@@ -60,6 +60,236 @@
     {
       "label": "Figma — repository",
       "url": "https://github.com/figma/mcp-server-guide"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "unknown",
+      "redistribute": false
+    },
+    "score": 80,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 2263,
+    "last_update": "2026-12-02",
+    "read_on": "2026-12-03"
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use"
+    },
+    "repo": "figma/mcp-server-guide",
+    "repo_url": "https://github.com/figma/mcp-server-guide",
+    "installs": 10827,
+    "first_seen": "2026-03-24",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "figma",
+  "layout": "directory",
+  "risk": {
+    "level": "network",
+    "fr": "Il exécute du code dans ton fichier Figma : il peut créer et modifier des éléments.",
+    "en": "It runs code inside your Figma file: it can create and edit elements."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Sans ce skill, ton assistant écrit dans Figma à l'aveugle. Il apprend les règles du canevas avant de créer cadres, composants et variables.",
+      "en": "Without this skill, your assistant writes into Figma blind. It learns the canvas rules before creating frames, components and variables.",
+      "source": "https://help.figma.com/hc/en-us/articles/39166810751895"
+    },
+    "what": {
+      "fr": "Ton assistant écrit du code JavaScript qui s'exécute dans ton fichier Figma. Ce guide lui donne les règles à suivre, pour créer et modifier cadres, composants et variables.",
+      "en": "Your assistant writes JavaScript that runs inside your Figma file. This guide gives it the rules to follow, to create and edit frames, components and variables."
+    },
+    "verify": {
+      "fr": "Demande de créer un bouton dans ton fichier Figma. Il doit annoncer qu'il charge ce guide avant d'écrire dans le fichier.",
+      "en": "Ask to create a button in your Figma file. It should say it loads this guide before writing into the file."
+    },
+    "for": {
+      "fr": "Tu veux que ton assistant construise ou modifie des éléments directement dans Figma.",
+      "en": "You want your assistant to build or edit elements directly in Figma."
+    },
+    "not_for": {
+      "fr": "Tu veux seulement lire un design pour le coder : ce skill sert à écrire, pas à lire.",
+      "en": "You only want to read a design to code it: this skill is for writing, not reading."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Figma : skills/figma-use",
+      "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use"
+    },
+    "contains": [
+      {
+        "fr": "Rappeler les règles d'écriture avant chaque modification du canevas.",
+        "en": "Recalling the writing rules before each canvas change."
+      },
+      {
+        "fr": "Gérer cadres, composants, variables et mise en page automatique.",
+        "en": "Handling frames, components, variables and auto layout."
+      },
+      {
+        "fr": "Renvoyer les résultats pour que l'assistant vérifie son travail.",
+        "en": "Returning results so the assistant checks its work."
+      },
+      {
+        "fr": "Router vers les skills de génération d'images et de bibliothèques.",
+        "en": "Routing to the image and library generation skills."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il agit sur le vrai fichier : duplique-le avant un gros changement.",
+        "en": "It acts on the real file: duplicate it before a big change."
+      },
+      {
+        "fr": "Il exige d'être chargé avant chaque écriture dans le fichier.",
+        "en": "It must be loaded before every write into the file."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Construire un écran",
+          "en": "Building a screen"
+        },
+        "ask": {
+          "fr": "Crée dans mon fichier Figma un écran de connexion avec un champ e-mail et un bouton.",
+          "en": "Create a login screen in my Figma file with an email field and a button."
+        },
+        "gain": {
+          "fr": "Un écran posé en une demande.",
+          "en": "A screen laid out in one request."
+        },
+        "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+        "icon": "design"
+      },
+      {
+        "title": {
+          "fr": "Poser des variables",
+          "en": "Setting up variables"
+        },
+        "ask": {
+          "fr": "Ajoute des variables de couleur et d'espacement à mon fichier de design.",
+          "en": "Add color and spacing variables to my design file."
+        },
+        "gain": {
+          "fr": "Des variables prêtes à réutiliser.",
+          "en": "Variables ready to reuse."
+        },
+        "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+        "icon": "data"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Fais une copie avant",
+          "en": "Make a copy first"
+        },
+        "fr": "Duplique ton fichier avant un gros changement : l'assistant agit sur l'original.",
+        "en": "Duplicate your file before a big change: the assistant acts on the original.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use",
+        "icon": "sandbox"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Des couleurs sont fausses ?",
+          "en": "Colors are wrong?"
+        },
+        "fr": "Le canevas attend des valeurs de couleur dans une plage précise : une erreur donne un rendu faux.",
+        "en": "The canvas expects color values in a precise range: a mistake gives a wrong result.",
+        "workaround": {
+          "fr": "Demande à l'assistant de relire ses réglages de couleur et de recommencer.",
+          "en": "Ask the assistant to recheck its color settings and redo it."
+        },
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use",
+        "icon": "refine"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Figma : skills",
+        "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+      },
+      {
+        "label": "Figma : dépôt du skill",
+        "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant relit avant de travailler. Celui-ci vient de Figma. C'est la base pour écrire dans un fichier de design.",
+      "en": "A skill is a guide your assistant rereads before it works. This one comes from Figma. It is the foundation for writing into a design file."
+    },
+    "tagline": {
+      "fr": "Les règles pour écrire dans Figma.",
+      "en": "The rules for writing into Figma."
+    },
+    "without": {
+      "fr": "ton assistant écrit dans Figma en tâtonnant.",
+      "en": "your assistant writes into Figma by trial and error."
+    },
+    "with": {
+      "fr": "il connaît les règles du canevas avant d'écrire.",
+      "en": "it knows the canvas rules before writing."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Figma",
+        "en": "Published by Figma"
+      },
+      {
+        "fr": "Il faut le serveur MCP Figma",
+        "en": "Needs the Figma MCP server"
+      },
+      {
+        "fr": "Installé avec le plugin Figma",
+        "en": "Installed with the Figma plugin"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il rappelle les règles du canevas avant chaque écriture.",
+      "en": "It recalls the canvas rules before each write."
+    },
+    {
+      "fr": "Il gère cadres, composants, variables et mise en page.",
+      "en": "It handles frames, components, variables and layout."
+    },
+    {
+      "fr": "Il renvoie les résultats pour contrôler son travail.",
+      "en": "It returns results so it can check its work."
     }
   ]
 }

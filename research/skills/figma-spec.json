@@ -2,8 +2,8 @@
   "slug": "figma-spec",
   "name": "figma-spec",
   "display_name": {
-    "fr": "Spécifications Figma",
-    "en": "Figma Specs"
+    "fr": "Rédiger des spécifications dans Figma",
+    "en": "Write specs in Figma"
   },
   "publisher": "Figma",
   "official": true,
@@ -60,6 +60,237 @@
     {
       "label": "Figma — repository",
       "url": "https://github.com/figma/mcp-server-guide"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "unknown",
+      "redistribute": false
+    },
+    "score": 80,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 2263,
+    "last_update": "2026-12-02",
+    "read_on": "2026-12-03"
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/figma/mcp-server-guide/figma-spec"
+    },
+    "repo": "figma/mcp-server-guide",
+    "repo_url": "https://github.com/figma/mcp-server-guide",
+    "installs": 687,
+    "first_seen": "2026-10-15",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-spec/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-spec/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-spec/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "figma",
+  "layout": "directory",
+  "audience": "everyone",
+  "risk": {
+    "level": "network",
+    "fr": "Il lit et modifie le contenu d'un document Figma Spec de ton fichier.",
+    "en": "It reads and edits the content of a Figma Spec document in your file."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Un cahier des charges vit mieux à côté des maquettes. Ce skill fait lire, écrire et corriger tes Figma Specs par ton assistant.",
+      "en": "A requirements document lives better next to the mockups. This skill has your assistant read, write and fix your Figma Specs.",
+      "source": "https://help.figma.com/hc/en-us/articles/39166810751895"
+    },
+    "what": {
+      "fr": "L'assistant retrouve le document de spécification dans ton fichier. Il le crée, le lit, le modifie ou le commente en Markdown.",
+      "en": "The assistant finds the spec document in your file. It creates, reads, edits or comments on it in Markdown."
+    },
+    "verify": {
+      "fr": "Demande de résumer la spec de ton fichier Figma. Il doit retrouver le document, puis te rendre un résumé.",
+      "en": "Ask to summarize your Figma file's spec. It should find the document, then give you a summary."
+    },
+    "for": {
+      "fr": "Tu rédiges des briefs ou des spécifications produit et veux les garder dans Figma.",
+      "en": "You write briefs or product specs and want to keep them in Figma."
+    },
+    "not_for": {
+      "fr": "Ton offre Figma n'inclut pas les Specs : le skill s'arrête et te le dit.",
+      "en": "Your Figma plan does not include Specs: the skill stops and tells you."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Figma : skills/figma-spec",
+      "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-spec"
+    },
+    "contains": [
+      {
+        "fr": "Vérifier que les Specs sont actives sur l'offre du fichier.",
+        "en": "Checking that Specs are enabled on the file's plan."
+      },
+      {
+        "fr": "Retrouver le bon document, seul ou intégré à un fichier.",
+        "en": "Finding the right document, standalone or embedded in a file."
+      },
+      {
+        "fr": "Créer une spec sur le canevas.",
+        "en": "Creating a spec on the canvas."
+      },
+      {
+        "fr": "Lire, modifier et relire le contenu en Markdown.",
+        "en": "Reading, editing and rereading the content in Markdown."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "La fonction est en bêta ouverte et dépend de ton offre.",
+        "en": "The feature is in open beta and depends on your plan."
+      },
+      {
+        "fr": "Il n'édite jamais un simple texte du canevas à la place d'une spec.",
+        "en": "It never edits ordinary canvas text in place of a spec."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Rédiger un brief",
+          "en": "Writing a brief"
+        },
+        "ask": {
+          "fr": "Crée sur ce tableau une spec avec le brief du projet de refonte.",
+          "en": "Create a spec on this board with the redesign project's brief."
+        },
+        "gain": {
+          "fr": "Un brief à côté des maquettes.",
+          "en": "A brief next to the mockups."
+        },
+        "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+        "icon": "doc"
+      },
+      {
+        "title": {
+          "fr": "Mettre à jour une spec",
+          "en": "Updating a spec"
+        },
+        "ask": {
+          "fr": "Mets à jour la section planning de la spec avec les nouvelles dates.",
+          "en": "Update the planning section of the spec with the new dates."
+        },
+        "gain": {
+          "fr": "Une spec toujours à jour.",
+          "en": "A spec always up to date."
+        },
+        "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+        "icon": "calendar"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Indique le bon lien",
+          "en": "Give the right link"
+        },
+        "fr": "Un lien vers la spec précise le document visé quand le fichier en contient plusieurs.",
+        "en": "A link to the spec names the target when the file holds several.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-spec",
+        "icon": "link"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "La spec reste introuvable ?",
+          "en": "The spec cannot be found?"
+        },
+        "fr": "Un fichier peut contenir plusieurs specs : sans lien, le skill ne devine pas laquelle.",
+        "en": "A file may hold several specs: without a link, the skill does not guess which.",
+        "workaround": {
+          "fr": "Donne le lien de la spec voulue.",
+          "en": "Give the link of the spec you want."
+        },
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-spec",
+        "icon": "link"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Figma : skills",
+        "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+      },
+      {
+        "label": "Figma : dépôt du skill",
+        "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-spec"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant relit avant de travailler. Celui-ci vient de Figma. Il lui apprend à travailler sur tes documents de spécification.",
+      "en": "A skill is a guide your assistant rereads before it works. This one comes from Figma. It teaches it to work on your specification documents."
+    },
+    "tagline": {
+      "fr": "Tes specs vivent dans Figma.",
+      "en": "Your specs live in Figma."
+    },
+    "without": {
+      "fr": "tes specs vivent dans un autre outil que tes maquettes.",
+      "en": "your specs live in a different tool than your mockups."
+    },
+    "with": {
+      "fr": "l'assistant les rédige à côté des maquettes.",
+      "en": "the assistant writes them next to the mockups."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Figma",
+        "en": "Published by Figma"
+      },
+      {
+        "fr": "Il faut une offre avec les Specs",
+        "en": "Needs a plan with Specs"
+      },
+      {
+        "fr": "Installé avec le plugin Figma",
+        "en": "Installed with the Figma plugin"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il retrouve le bon document de spécification.",
+      "en": "It finds the right specification document."
+    },
+    {
+      "fr": "Il crée, lit et modifie la spec en Markdown.",
+      "en": "It creates, reads and edits the spec in Markdown."
+    },
+    {
+      "fr": "Il s'arrête si les Specs ne sont pas actives sur ton offre.",
+      "en": "It stops if Specs are not enabled on your plan."
     }
   ]
 }
