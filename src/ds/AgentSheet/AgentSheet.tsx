@@ -433,6 +433,16 @@ function useMarkSource(tool: { name: string; slug: string; websiteUrl: string } 
   return src;
 }
 
+const PUBLISHER_SITES: Record<string, string> = { anthropic: "anthropic.com", canva: "canva.com", figma: "figma.com", google: "google.com", make: "make.com", miro: "miro.com", notion: "notion.so", shopify: "shopify.com", stripe: "stripe.com", webflow: "webflow.com", zapier: "zapier.com" };
+const publisherTools = new Map<string, { name: string; slug: string; websiteUrl: string }>();
+/** A publisher's small logo beside its name on a card: drawn once its file has loaded, nothing otherwise. */
+export function PublisherMark({ publisher, className }: { publisher: string; className?: string }) {
+  const slug = publisher.toLowerCase();
+  if (!publisherTools.has(slug)) publisherTools.set(slug, { name: publisher, slug, websiteUrl: `https://${PUBLISHER_SITES[slug] ?? `${slug}.com`}` });
+  const src = useMarkSource(publisherTools.get(slug));
+  return src ? <img className={className} src={src} alt="" width={16} height={16} loading="lazy" /> : null;
+}
+
 /**
  * « Où utilises-tu l'IA ? »: a segmented control (Claude, ChatGPT, Gemini, then « Autres » for Copilot, the developer
  * tools and any other tool), then the steps as cards on three columns. The choice follows the reader from sheet to sheet.

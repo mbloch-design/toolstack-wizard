@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from "react";
 import { ArrowUpRight, BadgeCheck, BarChart3, ShieldCheck, Check, ClipboardCheck, Code2, Copy, FileText, Globe, Megaphone, MessageSquare, Palette, PenLine, Database, Plug, Receipt, Search, UserRound, X, Workflow, HelpCircle, GitCompare, Rocket, Briefcase } from "@/lib/icons";
 import { SAFETY_WORDS, say, skillTitle, typo, type Lang, type Pair, type SafetyLevel, type SkillSheet } from "@/lib/agents";
-import { SafetyBadge, SkillInstallSection, ClientMark, CopyBlock, Sources, SkillBrief, SkillCues, SkillPlug, pageTitles, skillCues } from "../AgentSheet/AgentSheet";
+import { SafetyBadge, SkillInstallSection, ClientMark, CopyBlock, Sources, SkillBrief, SkillCues, SkillPlug, pageTitles, skillCues, PublisherMark } from "../AgentSheet/AgentSheet";
 import { CLIENTS, clientLabel, type ClientId } from "@/lib/agentClients";
 import Button, { IconButton, LinkArrow, TextButton, buttonAttrs, linkClass } from "../Button/Button";
 import Tabs from "../Tabs/Tabs";
@@ -667,7 +667,7 @@ export function AgentCards({ lang, cards, link, variant }: { lang: Lang; cards: 
               {card.mark}
               <span className={styles.agentCardTitles}>
                 <span className={styles.agentCardNameRow}>{link(card.to, styles.agentCardTitle, <span className={styles.agentCardTitleText}>{card.name}</span>)}{!card.refined.showPublisher && <BadgeCheck className={styles.verified} role="img" aria-label={t("Officiel", "Official")}><title>{t("Officiel", "Official")}</title></BadgeCheck>}</span>
-                {card.refined.showPublisher && <span className={styles.agentCardBy}>{card.refined.publisher}<BadgeCheck className={styles.verified} role="img" aria-label={t("Officiel", "Official")}><title>{t("Officiel", "Official")}</title></BadgeCheck></span>}</span>
+                {card.refined.showPublisher && <span className={styles.agentCardBy}><PublisherMark publisher={card.refined.publisher} className={styles.publisherMark} />{card.refined.publisher}<BadgeCheck className={styles.verified} role="img" aria-label={t("Officiel", "Official")}><title>{t("Officiel", "Official")}</title></BadgeCheck></span>}</span>
             </span>
             {card.action && <span className={styles.agentCardAction}>{card.action}</span>}
           </div>

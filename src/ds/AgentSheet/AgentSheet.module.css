@@ -2542,6 +2542,15 @@
   height: 12px;
 }
 
+/* The publisher's logo before its name, at the size of the assistants' marks. */
+.publisherMark {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  border-radius: var(--tt-radius-xs, 4px);
+  object-fit: contain;
+}
+
 .agentCardLine {
   composes: note from "../atoms.module.css";
   margin: 0;
