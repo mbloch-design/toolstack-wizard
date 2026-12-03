@@ -22,6 +22,11 @@ const TECHNICAL = /^(troubleshoot|plan_words|setup|plan_note|tech_notes)\b/;
 const ENGLISH_LABELS = /(Customize > Skills|Settings > Capabilities|Create and edit files)/;
 // Labels not confirmed in French (see the Slack batch): never quoted.
 const UNCONFIRMED = /(Approbation requise|Toujours autoriser|Always allow|Approval required)/;
+// The language test: no French on an English page, no English on a French page (labels in parentheses, quotes and backticks are left out).
+const FR_WORDS = new Set(["le", "la", "les", "des", "une", "du", "est", "pour", "avec", "dans", "sur", "tu", "ton", "ta", "tes", "il", "elle", "ne", "pas", "que", "qui", "au", "aux", "ce", "cette", "mais", "ou", "où", "par", "sans", "chez", "vos", "votre"]);
+const EN_WORDS = new Set(["the", "and", "with", "your", "you", "is", "are", "to", "of", "for", "in", "this", "that", "not", "can", "will", "when", "from", "if", "but", "by"]);
+const stripLabels = (text) => text.replace(/`[^`]*`/g, " ").replace(/\([^)]*\)/g, " ").replace(/«[^»]*»/g, " ").replace(/“[^”]*”/g, " ").replace(/"[^"]*"/g, " ");
+const hits = (text, words) => [...new Set(stripLabels(text).toLowerCase().split(/[^a-zàâçéèêëîïôûùüÿœ']+/u).map((w) => w.replace(/^.*'/, "")).filter((w) => words.has(w)))];
 const SENTENCE_END = /(?<=[.!?…])\s+(?=[«“"A-ZÀ-ÖØ-Þ0-9])/u;
 // Messages to the assistant, not editorial text: a request to copy is as long as the request is (the length check skips them).
 const PROMPT = /(^|\.)(advice\.situations\.\d+\.ask|examples\.\d+|first_requests\.|install_guide\..*prompt|advice\.situations\.\d+\.prompt)/;
@@ -88,6 +93,9 @@ for (const dir of ["mcp", "skills"]) {
     if (foldItems > 4) errors.push(`${where("troubleshoot")}: ${foldItems} éléments dans « Si ça ne marche pas », 4 au maximum`);
     if (dir === "mcp" && sheet.permissions) for (const [i, line] of (sheet.troubleshoot ?? []).entries()) if (!line.fr.includes("?")) errors.push(`${where(`troubleshoot.${i}`)}: pas au format « problème ? solution » (une note technique va dans tech_notes)`);
     for (const { path, fr, en } of all) {
+      const frInEn = hits(en, FR_WORDS), enInFr = hits(fr, EN_WORDS);
+      if (frInEn.length >= 2) errors.push(`${where(path)} (en): du français sur la page anglaise (« ${frInEn.slice(0, 4).join(", ")} »)`);
+      if (enInFr.length >= 2) errors.push(`${where(path)} (fr): de l'anglais sur la page française (« ${enInFr.slice(0, 4).join(", ")} »)`);
       if (UNCONFIRMED.test(fr) || UNCONFIRMED.test(en)) errors.push(`${where(path)}: libellé d'interface non confirmé en français, ne pas le citer`);
       const bare = fr.replace(/`[^`]*`/g, "").replace(/\([^)]*\)/g, "");
       if (ENGLISH_LABELS.test(bare)) errors.push(`${where(path)} (fr): libellé d'interface en anglais seul, mettre le français confirmé puis l'anglais entre parenthèses`);

@@ -200,5 +200,20 @@
         "en": "Nothing to install"
       }
     ]
-  }
+  },
+  "summary_points": [
+    {
+      "fr": "Il transforme une page de consignes en skill : un réglage dans Notion lui donne ce statut.",
+      "en": "It turns an instructions page into a skill: one setting in Notion gives it that status."
+    },
+    {
+      "fr": "Il part d'une page que tu as déjà, dont le contenu ne change pas.",
+      "en": "It starts from a page you already have, whose content does not change."
+    },
+    {
+      "fr": "Il n'applique la page que si ta demande s'y rapporte, et retrouve ses fichiers joints.",
+      "en": "It only applies the page when your request relates to it, and finds its attached files."
+    }
+  ],
+  "layout": "directory"
 }

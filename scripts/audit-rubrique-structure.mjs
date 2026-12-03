@@ -80,10 +80,32 @@ export const inspectStructure = () => {
       if (emptyFields.length) issues.push("champ(s) vide(s) affiché(s) : " + emptyFields.slice(0, 4).join(" | "));
       const hollow = [...document.querySelectorAll("main [data-chapter]")].filter((c) => c.dataset.chapter !== "head" && c.dataset.tone !== "notes").filter((c) => { const title = c.querySelector("h2"); const rest = (c.innerText || "").replace(title?.innerText || "", "").replace(c.querySelector("[class*=lead]")?.innerText || "", "").trim(); return rest.length < 20; }).map((c) => c.dataset.chapter);
       if (hollow.length) issues.push("section(s) creuse(s) : " + hollow.join(" | "));
+      // One template: every server and skill sheet is on the directory layout (there is no other).
+      if (/^\/(fr|en)\/(mcp|skills)\/[^/]+$/.test(location.pathname) && !/\/skills\/(all|start)$/.test(location.pathname)) {
+        const sheet = document.querySelector("main [data-agent-sheet]");
+        if (!sheet || sheet.getAttribute("data-layout") !== "directory") issues.push("fiche hors du gabarit unique (data-layout=directory absent)");
+      }
+      // The language of the page: no French words on an English page, no English words on a French page (the vendor's English file, code and quoted labels left out).
+      {
+        const lang = location.pathname.split("/")[1];
+        const FR = new Set(["le", "la", "les", "des", "une", "du", "est", "pour", "avec", "dans", "sur", "tu", "ton", "ta", "tes", "ne", "pas", "que", "qui", "aux", "cette", "mais", "sans", "chez"]);
+        const EN = new Set(["the", "and", "with", "your", "you", "is", "are", "to", "of", "for", "this", "that", "not", "can", "will", "when", "from", "if", "but"]);
+        const clone = document.querySelector("main")?.cloneNode(true);
+        if (clone) {
+          clone.querySelectorAll("pre, code, [class*=skillMd], [lang=en], [class*=uiLabel], svg, script, style").forEach((e) => e.remove());
+          const text = (clone.textContent || "").replace(/«[^»]*»|“[^”]*”|\([^)]*\)/g, " ").toLowerCase();
+          const words = text.split(/[^a-zàâçéèêëîïôûùüÿœ']+/u).map((w) => w.replace(/^.*'/, ""));
+          const other = lang === "en" ? FR : EN;
+          const found = {};
+          for (const w of words) if (other.has(w)) found[w] = (found[w] || 0) + 1;
+          const total = Object.values(found).reduce((x, y) => x + y, 0);
+          if (total >= 4) issues.push(`${lang === "en" ? "français sur la page anglaise" : "anglais sur la page française"} : ` + Object.entries(found).sort((x, y) => y[1] - x[1]).slice(0, 5).map(([w, n]) => `${w}×${n}`).join(" "));
+        }
+      }
       return { n: hs.length, issues };
     };
 
-export const RUBRIQUE_PATHS = ["/agents", "/skills", "/skills/all", "/skills/start", "/skills/docx", "/skills/pdf", "/skills/canva-create-flyer", "/mcp", "/mcp/notion-mcp", "/mcp/stripe-mcp", "/mcp/google-analytics-mcp"];
+export const RUBRIQUE_PATHS = ["/agents", "/skills", "/skills/all", "/skills/start", "/skills/docx", "/skills/pdf", "/skills/canva-create-flyer", "/skills/pptx", "/skills/xlsx", "/skills/notion-skills", "/skills/webflow-safe-publish", "/skills/figma-use", "/mcp", "/mcp/notion-mcp", "/mcp/stripe-mcp", "/mcp/google-analytics-mcp"];
 export const RUBRIQUE_WIDTHS = [390, 900, 1280];
 
 // CLI: node scripts/audit-rubrique-structure.mjs [baseUrl]  (default: the running dev server)

@@ -261,6 +261,8 @@ export function validateMcpSheet(sheet, { catalogSlugs, skillSlugs } = {}) {
   if ("troubleshoot" in (sheet || {}) && (!Array.isArray(sheet.troubleshoot) || !sheet.troubleshoot.length || !sheet.troubleshoot.every(isPair))) errors.push(`${at} : troubleshoot, phrases fr/en`);
   // Technical notes (R4): sentences for the folded technical details, never in the text everyone reads.
   if ("tech_notes" in (sheet || {}) && (!Array.isArray(sheet.tech_notes) || !sheet.tech_notes.length || !sheet.tech_notes.every(isPair))) errors.push(`${at} : tech_notes, phrases fr/en`);
+  // One template for every server (R4, 03/12/2026): the permissions table is required, there is no other layout.
+  if (!("permissions" in (sheet || {}))) errors.push(`${at} : permissions requis (le tableau des autorisations est le seul gabarit)`);
   // The permissions table (R4, lot 15): one row per kind of action, an example in plain words.
   if ("permissions" in (sheet || {}) && (!Array.isArray(sheet.permissions) || !sheet.permissions.length
     || !sheet.permissions.every((row) => ["read", "write", "delete", "send", "pay"].includes(row?.kind) && isPair(row?.examples)))) errors.push(`${at} : permissions, [{ kind, examples fr/en }]`);

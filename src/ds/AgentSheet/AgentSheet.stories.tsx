@@ -293,9 +293,12 @@ export const SkillFigmaUse: Story = {
   play: async ({ canvas, canvasElement, globals }) => {
     await openActions(canvasElement);
     const fr = globals.lang !== "en";
-    await expect(chapters(canvasElement)).toEqual(["head", "teach", "plug", "annex"]);
-    await expect(canvas.getByRole("heading", { level: 1, name: fr ? /, pour développeurs$/ : /, for developers$/ })).toBeVisible();
-    await expect(canvas.getByText(fr ? /^Pour développeurs\s:/ : /^For developers:/)).toBeVisible();
+    // A skill with no advice yet is on the same template: no verdict chapter (nothing hollow), the four questions honestly answered.
+    await expect(chapters(canvasElement)).toEqual(["head", "summary", "install", "annex"]);
+    await assertHeadings(canvasElement);
+    await expect(canvasElement.querySelector("[data-layout=directory]")).not.toBeNull();
+    await expect(canvas.getByText(fr ? "Pour développeurs" : "For developers")).toBeVisible();
+    await expect(canvasElement.querySelectorAll("[class*=essQuestion]").length).toBe(4);
   },
 };
 /** A skill that ships with the server (Notion Skills): nothing to install, no « pour développeurs ». */
@@ -407,14 +410,12 @@ export const SkillWithAdvice: Story = {
   play: async ({ canvas, canvasElement, globals }) => {
     await openActions(canvasElement);
     const fr = globals.lang !== "en";
-    await expect(chapters(canvasElement)).toEqual(["head", "what", "plug", "ask", "contains", "advice", "view", "annex"]);
-    await expect(canvas.getByRole("heading", { level: 2, name: fr ? /D'un free à l'autre/ : /From one freelancer to another/ })).toBeVisible();
-    // The header: a benefit line, « Sans / Avec », three markers; the verdict sits in « Notre avis ».
-    await expect(canvas.getByText(fr ? "Sans" : "Without")).toBeVisible();
-    await expect(canvas.getByText(fr ? "Avec" : "With")).toBeVisible();
-    await expect(canvasElement.querySelectorAll("[data-skill-brief] li")).toHaveLength(3);
-    await expect(canvas.getByRole("heading", { level: 2, name: fr ? /C'est quoi, ce skill/ : /What is this skill/ })).toBeVisible();
-    await expect(canvas.getByRole("heading", { level: 2, name: fr ? /Comment l'avoir/ : /How to get it/ })).toBeVisible();
+    // The one template: the avis, what changes, install, source; the panel answers its four questions.
+    await expect(chapters(canvasElement)).toEqual(["head", "fit", "summary", "install", "annex"]);
+    await assertHeadings(canvasElement);
+    await expect(canvas.getByRole("heading", { level: 2, name: fr ? /Est-ce pour toi/ : /Is it for you/ })).toBeVisible();
+    await expect(canvasElement.querySelectorAll("[class*=essQuestion]").length).toBe(4);
+    await expect(canvasElement.querySelectorAll("[class*=summaryItem]").length).toBe(3);
   },
 };
 

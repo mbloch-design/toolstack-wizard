@@ -176,17 +176,11 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
               </Fold></div>}
             </Chapter>
 
-            {/* 5. Using it well, once plugged in: what works, what to watch. */}
-            {advice && !sheet.permissions && (
-              <Chapter chapter="tips" width="wide" title={t("Bien t'en servir", "Using it well")}>
-                <AdviceText advice={advice} lang={lang} />
-              </Chapter>
-            )}
 
             {/* 5. Stay in control: the safeguards, then what the assistant can do, in plain words. */}
             <Chapter id="control" chapter="control" width="wide" title={t("Garder la main", "Stay in control")}>
               <p className={styles.text}>{t("L'assistant n'a jamais plus de droits que ton compte.", "The assistant never has more rights than your account.")}</p>
-              {sheet.permissions ? <PermissionsTable sheet={sheet} lang={lang} /> : <ControlColumns sheet={sheet} lang={lang} />}
+              <PermissionsTable sheet={sheet} lang={lang} />
             </Chapter>
 
             {/* 6. Source: the references. */}
@@ -523,66 +517,13 @@ export function SkillSheetView({ skill, lang, logo, reportHref, related, serverL
   /** The server and the tool, the vendor's other skills (the page composes it). */
   related?: ReactNode;
 }) {
-  if (skill.advice && skill.layout === "directory") return <SkillDirectorySheet skill={skill} advice={skill.advice} lang={lang} reportHref={reportHref} cards={relatedCards} pack={pack} linkedTool={linkedTool} publisherLink={publisherLink} more={more} />;
-  if (skill.advice) return <SkillAdviceSheet skill={skill} advice={skill.advice} lang={lang} logo={logo} reportHref={reportHref} related={related} serverLink={serverLink} serverName={serverName} />;
-  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  const agents = skill.agents.map((a) => (a === "any" ? t("tout assistant", "any assistant") : clientName(a, lang)));
-  const everyone = forEveryone(skill);
-  return (
-    <div className={styles.sheet} data-agent-sheet="skill" data-audience={everyone ? "everyone" : "developers"}>
-      <Chapters>
-        <Chapter chapter="head" as="header">
-          <div className={styles.titleRow}>
-            {logo && <span className={styles.titleLogo} aria-hidden="true">{logo}</span>}
-            <h1 className={styles.title}>{everyone ? skillTitle(skill, lang) : t(`${skillTitle(skill, lang)}, pour développeurs`, `${skillTitle(skill, lang)}, for developers`)}</h1>
-          </div>
-          {/* The technical name stays at hand (step 9): the slug the coding tool knows, copied in one click. */}
-          {skill.display_name && <p className={styles.meta}>{t("Nom technique : ", "Technical name: ")}<CopyText value={skill.name} lang={lang} /></p>}
-          <p className={styles.lead}>{everyone
-            ? t(`Un skill officiel de ${skill.publisher}, sans rien installer : il vient avec le branchement.`, `An official skill from ${skill.publisher}, nothing to install: it comes with the connection.`)
-            : t(`Pour développeurs : un skill officiel de ${skill.publisher}, à installer dans ton outil de code.`, `For developers: an official skill from ${skill.publisher}, to install in your coding tool.`)}</p>
-          <p className={styles.trust}>{t(`Officiel, publié par ${skill.publisher} · vérifié le ${shortDate(skill.verified_on, lang)}`, `Official, published by ${skill.publisher} · checked on ${shortDate(skill.verified_on, lang)}`)}</p>
-        </Chapter>
-
-        <Chapter chapter="teach" title={t("Ce qu'il apprend à ton assistant", "What it teaches your assistant")}>
-          <p className={styles.reading}>{say(lang, skill.use_case ?? skill.summary)}</p>
-          {/* A request to try once it is added, from the vendor's page (step 9). */}
-          {skill.example && <Prompt text={say(lang, skill.example)} lang={lang} />}
-          {skill.requires && <p className={styles.reading}><span className={styles.strong}>{t("Il te faut : ", "You need: ")}</span>{lower(say(lang, skill.requires))}</p>}
-        </Chapter>
-
-        <Chapter chapter="plug" width="wide" title={t("L'ajouter", "Add it")}
-          lead={everyone ? t(`Rien à installer : ${agents.join(", ")} le lit une fois ${skill.publisher} branché.`, `Nothing to install: ${agents.join(", ")} reads it once ${skill.publisher} is plugged in.`)
-            : t(`Avec ${agents.join(", ")}, d'après l'éditeur.`, `With ${agents.join(", ")}, per the vendor.`)}>
-          {skill.install.length > 0 && (
-            <ul className={styles.steps}>
-              {skill.install.map((row, index) => (
-                <li key={index} className={styles.stepCard}>
-                  <p className={styles.entryTitle}>{row.client === "any" ? t("Tout outil", "Any tool") : clientName(row.client, lang)}</p>
-                  {row.type === "steps" ? <p className={styles.reading}>{say(lang, row.value)}</p> : <CopyBlock value={row.value} type={row.type} lang={lang}
-                    label={{ url: t("Copier l'adresse", "Copy the address"), command: t("Copier la commande", "Copy the command"), config: t("Copier la configuration", "Copy the configuration"), steps: "" }[row.type]} />}
-                </li>
-              ))}
-            </ul>
-          )}
-        </Chapter>
-
-        {related && <Chapter chapter="further" width="wide" title={t("Pour aller plus loin", "Going further")}>{related}</Chapter>}
-
-        <Chapter chapter="annex" tone="notes" width="wide">
-          <Sources lang={lang} reportHref={reportHref} groups={[{ title: t(`Chez ${skill.publisher}`, `At ${skill.publisher}`), links: pageTitles(skill.sources, lang) }]} />
-        </Chapter>
-      </Chapters>
-    </div>
-  );
+  // One template for every skill (R4, 03/12/2026): the old sheets are gone.
+  return <SkillDirectorySheet skill={skill} advice={skill.advice} lang={lang} reportHref={reportHref} cards={relatedCards} pack={pack} linkedTool={linkedTool} publisherLink={publisherLink} more={more} />;
 }
-
-
-
 
 function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, linkedTool, publisherLink, more }: {
   linkedTool?: ReactNode; publisherLink?: (className: string, content: ReactNode) => ReactNode; more?: ReactNode;
-  skill: SkillSheet; advice: NonNullable<SkillSheet["advice"]>; lang: Lang; reportHref: string;
+  skill: SkillSheet; advice?: SkillSheet["advice"]; lang: Lang; reportHref: string;
   /** The related skills as the section's own cards (built by the page: the same card as the lists). */
   cards?: ReactNode;
   pack?: SkillPack;
@@ -591,10 +532,13 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, lin
   // The title is the name alone: « Word », not « Word (docx) ». The file type is a tag.
   const title = skillTitle(skill, lang).replace(/\s*\([^)]*\)\s*$/, "");
   const fileTags = (skill.tags ?? []).filter((tag) => say(lang, tag).startsWith("."));
-  const sources = [...skill.sources, ...advice.sources.filter((x) => !skill.sources.some((y) => y.url === x.url))];
+  const sources = [...skill.sources, ...(advice?.sources ?? []).filter((x) => !skill.sources.some((y) => y.url === x.url))];
+  const everyone = forEveryone(skill);
   const a = skill.analysis;
   const level = safetyLevel(a);
   const hasSource = Boolean(skill.skill_md);
+  const points = skill.summary_points ?? advice?.contains?.slice(0, 3) ?? [];
+  const tryText = advice?.situations?.[0] ? say(lang, advice.situations[0].ask) : skill.example ? say(lang, skill.example) : "";
   return (
     <div className={styles.sheet} data-agent-sheet="skill" data-layout="directory">
       <div className={styles.cols}>
@@ -606,9 +550,9 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, lin
                 <div className={styles.heroTitles}>
                   <div className={styles.heroNameRow}>
                     <h1 className={styles.title}>{title}</h1>
-                    {fileTags.length > 0 && <ul className={styles.tagList} aria-label={t("Type de fichier", "File type")}>{fileTags.map((tag) => <li key={tag.fr} className={styles.tagItem}>{say(lang, tag)}</li>)}</ul>}
+                    {(fileTags.length > 0 || !everyone) && <ul className={styles.tagList} aria-label={t("Type", "Kind")}>{fileTags.map((tag) => <li key={tag.fr} className={styles.tagItem}>{say(lang, tag)}</li>)}{!everyone && <li className={styles.tagItem}>{t("Pour développeurs", "For developers")}</li>}</ul>}
                   </div>
-                  <p className={styles.lead}>{raise(say(lang, advice.tagline))}</p>
+                  <p className={styles.lead}>{raise(say(lang, advice?.tagline ?? skill.summary))}</p>
                 </div>
                 <p className={styles.heroMeta}>
                   <span>{t("Par ", "By ")}{publisherLink ? publisherLink(styles.bylineLink, skill.publisher) : <span className={styles.bylineLink}>{skill.publisher}</span>}</span>
@@ -620,6 +564,7 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, lin
                 </p>
               </div>
             </Chapter>
+            {advice && (
             <Chapter chapter="fit" width="wide" title={t("Est-ce pour toi ?", "Is it for you?")}>
               <div className={styles.verdictBlock} data-ludic="">
                 <div className={styles.verdictRow}>
@@ -633,22 +578,24 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, lin
                 <section className={styles.forCard} data-kind="no"><h3 className={styles.forTitle}><X size={16} strokeWidth={1.5} aria-hidden="true" />{t("Pas pour toi si", "Not for you if")}</h3><p className={styles.reading}>{raise(say(lang, advice.not_for))}</p></section>
               </div>
             </Chapter>
+            )}
             <Chapter id="resume" chapter="summary" width="wide" title={t("Ce que ça change pour toi", "What changes for you")} lead={t("Ce qu'il fait pour toi, concrètement.", "What it does for you, concretely.")}>
-              {(skill.summary_points ?? advice.contains?.slice(0, 3)) && <ul className={styles.summaryList}>{(skill.summary_points ?? advice.contains!.slice(0, 3)).map((point, index) => <li key={point.fr} className={styles.summaryItem}><span className={styles.summaryIcon} aria-hidden="true">{[<FileText key="a" size={16} strokeWidth={1.5} />, <PenLine key="b" size={16} strokeWidth={1.5} />, <Lightbulb key="c" size={16} strokeWidth={1.5} />][index % 3]}</span><span className={styles.reading}>{raise(say(lang, point))}</span></li>)}</ul>}
-              <Prompt text={say(lang, advice.situations[0].ask)} lang={lang} size="reading" quiet />
+              {points.length > 0 && <ul className={styles.summaryList}>{points.map((point, index) => <li key={point.fr} className={styles.summaryItem}><span className={styles.summaryIcon} aria-hidden="true">{[<FileText key="a" size={16} strokeWidth={1.5} />, <PenLine key="b" size={16} strokeWidth={1.5} />, <Lightbulb key="c" size={16} strokeWidth={1.5} />][index % 3]}</span><span className={styles.reading}>{raise(say(lang, point))}</span></li>)}</ul>}
+              {points.length === 0 && skill.use_case && <p className={styles.reading}>{say(lang, skill.use_case)}</p>}
+              {tryText && <Prompt text={tryText} lang={lang} size="reading" quiet />}
             </Chapter>
-            {skill.install_guide && <Chapter id={`${skill.slug}-install-card`} chapter="install" width="wide" title={t("Installer", "Install")}><SkillInstallSection skill={skill} lang={lang} />
-              {(advice.pitfalls ?? []).length > 0 && <div className={styles.plugFoot}><Fold group icon={<HelpCircle size={16} strokeWidth={1.5} />} label={t("Si ça ne marche pas", "If it does not work")}>
+            <Chapter id={`${skill.slug}-install-card`} chapter="install" width="wide" title={t("Installer", "Install")}>{skill.install_guide ? <SkillInstallSection skill={skill} lang={lang} /> : <SkillInstallRows skill={skill} lang={lang} />}
+              {(advice?.pitfalls ?? []).length > 0 && <div className={styles.plugFoot}><Fold group icon={<HelpCircle size={16} strokeWidth={1.5} />} label={t("Si ça ne marche pas", "If it does not work")}>
                 <ul className={styles.sentences}>
-                  {advice.pitfalls.map((item) => <li key={item.fr} className={styles.reading}><span className={styles.strong}>{say(lang, item.title)}</span> {say(lang, item)}{item.workaround && <> {t("La parade : ", "The workaround: ")}{lower(say(lang, item.workaround))}</>}</li>)}
+                  {advice!.pitfalls.map((item) => <li key={item.fr} className={styles.reading}><span className={styles.strong}>{say(lang, item.title)}</span> {say(lang, item)}{item.workaround && <> {t("La parade : ", "The workaround: ")}{lower(say(lang, item.workaround))}</>}</li>)}
                 </ul>
               </Fold></div>}
-            </Chapter>}
+            </Chapter>
           </Chapters>
         </div>
 
         <aside className={styles.colAside} aria-label={t("Chiffres et audits", "Figures and audits")}>
-          {skill.metrics && <SkillEssentials skill={skill} lang={lang} linkedTool={linkedTool} />}
+          {skill.metrics ? <SkillEssentials skill={skill} lang={lang} linkedTool={linkedTool} /> : <SkillEssentialsLite skill={skill} lang={lang} linkedTool={linkedTool} />}
         </aside>
 
         <div className={styles.colSource}>
@@ -659,11 +606,11 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, lin
                 <SkillFiles skill={skill} lang={lang} />
                 {pack && <SkillPackCard pack={pack} lang={lang} />}
                 <SkillMdFold skill={skill} lang={lang} />
-                <Sources level={3} title={t("Références", "References")} lang={lang} reportHref={reportHref} groups={[{ title: t("Documentation officielle", "Official documentation"), links: pageTitles(sources, lang) }, ...((advice.tips ?? []).length + (advice.pitfalls ?? []).length > 0 ? [{ title: t("D'où viennent nos conseils", "Where our advice comes from"), links: adviceSources({ tips: advice.tips ?? [], pitfalls: advice.pitfalls ?? [] }, lang) }] : [])]} />
+                <Sources level={3} title={t("Références", "References")} lang={lang} reportHref={reportHref} groups={[{ title: t("Documentation officielle", "Official documentation"), links: pageTitles(sources, lang) }, ...(advice && (advice.tips ?? []).length + (advice.pitfalls ?? []).length > 0 ? [{ title: t("D'où viennent nos conseils", "Where our advice comes from"), links: adviceSources({ tips: advice.tips ?? [], pitfalls: advice.pitfalls ?? [] }, lang) }] : [])]} />
               </Chapter>
             ) : (
               <Chapter chapter="annex" tone="notes" width="wide">
-                <Sources title={t("Source", "Source")} lang={lang} reportHref={reportHref} groups={[{ title: t("Documentation officielle", "Official documentation"), links: pageTitles(sources, lang) }, ...((advice.tips ?? []).length + (advice.pitfalls ?? []).length > 0 ? [{ title: t("D'où viennent nos conseils", "Where our advice comes from"), links: adviceSources({ tips: advice.tips ?? [], pitfalls: advice.pitfalls ?? [] }, lang) }] : [])]} />
+                <Sources title={t("Source", "Source")} lang={lang} reportHref={reportHref} groups={[{ title: t("Documentation officielle", "Official documentation"), links: pageTitles(sources, lang) }, ...(advice && (advice.tips ?? []).length + (advice.pitfalls ?? []).length > 0 ? [{ title: t("D'où viennent nos conseils", "Where our advice comes from"), links: adviceSources({ tips: advice.tips ?? [], pitfalls: advice.pitfalls ?? [] }, lang) }] : [])]} />
               </Chapter>
             )}
           </Chapters>
@@ -800,7 +747,7 @@ type EssentialBlock = { key: string; question: string; answer: ReactNode; suppor
  * question (is it safe, what does it cost, is it reliable, what does it work with), each with the question, the answer in
  * 17 and one line of support; then the technical details folded. Pictograms only for a state.
  */
-function EssentialsPanel({ lang, blocks, works, details, tool }: { lang: Lang; blocks: EssentialBlock[]; works?: ReactNode; details: ReactNode; /** The linked tool's card: part of the decision, right after « Est-ce fiable ? ». */ tool?: ReactNode }) {
+function EssentialsPanel({ lang, blocks, works, details, tool }: { lang: Lang; blocks: EssentialBlock[]; works?: ReactNode; details?: ReactNode; /** The linked tool's card: part of the decision, right after « Est-ce fiable ? ». */ tool?: ReactNode }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   return (
     <section className={styles.asideCard} aria-label={t("L'essentiel", "The essentials")}>
@@ -814,7 +761,7 @@ function EssentialsPanel({ lang, blocks, works, details, tool }: { lang: Lang; b
       ))}
       {tool && <div className={styles.essBlock}>{tool}</div>}
       {works && <div className={styles.essBlock}><p className={styles.essQuestion}>{t("Fonctionne avec", "Works with")}</p>{works}</div>}
-      <Fold label={t("Détails techniques", "Technical details")} group>{details}</Fold>
+      {details && <Fold label={t("Détails techniques", "Technical details")} group>{details}</Fold>}
     </section>
   );
 }
@@ -904,6 +851,43 @@ function SkillEssentials({ skill, lang, linkedTool }: { skill: SkillSheet; lang:
 
 type SkillPack = { path: string; bytes: number; members: { slug: string; license: string }[] };
 
+/** The ways to add a skill that has no step-by-step guide: what the vendor documents, one card per tool. */
+function SkillInstallRows({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  const everyone = forEveryone(skill);
+  const agents = skill.agents.map((a) => (a === "any" ? t("tout assistant", "any assistant") : clientName(a, lang)));
+  return (
+    <>
+      <p className={styles.reading}>{everyone ? t(`Rien à installer : ${agents.join(", ")} le lit une fois ${skill.publisher} branché.`, `Nothing to install: ${agents.join(", ")} reads it once ${skill.publisher} is plugged in.`) : t(`Avec ${agents.join(", ")}, d'après l'éditeur.`, `With ${agents.join(", ")}, per the vendor.`)}</p>
+      {skill.requires && <p className={styles.reading}><span className={styles.strong}>{t("Il te faut : ", "You need: ")}</span>{lower(say(lang, skill.requires))}</p>}
+      {skill.install.length > 0 && (
+        <ul className={styles.steps}>
+          {skill.install.map((row, index) => (
+            <li key={index} className={styles.stepCard}>
+              <p className={styles.entryTitle}>{row.client === "any" ? t("Tout outil", "Any tool") : clientName(row.client, lang)}</p>
+              {row.type === "steps" ? <p className={styles.reading}><UiText text={say(lang, row.value)} /></p> : <CopyBlock value={row.value} type={row.type} lang={lang}
+                label={{ url: t("Copier l'adresse", "Copy the address"), command: t("Copier la commande", "Copy the command"), config: t("Copier la configuration", "Copy the configuration"), steps: "" }[row.type]} />}
+            </li>
+          ))}
+        </ul>
+      )}
+    </>
+  );
+}
+
+/** The panel of a skill we have not analysed yet: the same four questions, answered honestly (nothing is invented). */
+function SkillEssentialsLite({ skill, lang, linkedTool }: { skill: SkillSheet; lang: Lang; linkedTool?: ReactNode }) {
+  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
+  const blocks: EssentialBlock[] = [
+    { key: "safe", question: t("Est-ce sûr ?", "Is it safe?"), answer: <span>{t("Pas encore analysé", "Not analysed yet")}</span>, support: <p>{t("ToolTrim n'a pas encore lu ce skill : relis ce qu'il fait avant de l'utiliser.", "ToolTrim has not read this skill yet: read what it does before you use it.")}</p> },
+    { key: "cost", question: t("Combien ça coûte ?", "What does it cost?"), answer: <span>{t(`Non précisé par ${skill.publisher}`, `Not stated by ${skill.publisher}`)}</span> },
+    { key: "reliable", question: t("Est-ce fiable ?", "Is it reliable?"), answer: <span className={styles.officialLine}><BadgeCheck size={16} strokeWidth={1.5} role="img" aria-label={t("Éditeur officiel", "Official publisher")} />{t(`Officiel, publié par ${skill.publisher}`, `Official, published by ${skill.publisher}`)}</span> },
+  ];
+  const agents = skill.agents.filter((a) => a !== "any");
+  const works = agents.length > 0 ? <ul className={styles.essMarks}>{agents.slice(0, 4).map((agent) => <li key={agent} className={styles.essMark}><ClientMark client={agent as ClientId} size={20} /><span>{clientName(agent, lang)}</span></li>)}</ul> : <p className={styles.meta}>{t("Non précisé par l'éditeur", "Not stated by the vendor")}</p>;
+  return <EssentialsPanel lang={lang} blocks={blocks} tool={linkedTool} works={works} />;
+}
+
 /** The category's pack: a title, a line, an action. Only when every licence in it allows redistribution (the guard checks). */
 function SkillPackCard({ pack, lang }: { pack: SkillPack; lang: Lang }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
@@ -942,120 +926,6 @@ function SkillMdBlock({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
 
 /** The assistants a skill's `agents` names that the sheet knows how to draw as tabs; the others are named in a sentence. */
 const AGENT_CLIENT: Record<string, ClientId> = { claude: "claude", "claude-code": "claude-code", codex: "codex", cursor: "cursor", chatgpt: "chatgpt", gemini: "gemini", copilot: "copilot" };
-
-/**
- * A skill's full sheet (R4, 26/11/2026), on the server sheet's model: the same wide chapters, the same grey cards.
- * What it does and the verdict; what a skill is and where this one comes from; how to have it (tabs by assistant,
- * what it takes first); two situations; what it contains and what it does not do; tips and pitfalls; our view; sources.
- */
-function SkillAdviceSheet({ skill, advice, lang, logo, reportHref, related, serverLink, serverName }: {
-  skill: SkillSheet; advice: NonNullable<SkillSheet["advice"]>; lang: Lang; logo?: ReactNode; reportHref: string; related?: ReactNode; serverLink?: (className: string, content: ReactNode) => ReactNode; serverName?: string;
-}) {
-  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  const everyone = forEveryone(skill);
-  const named = skill.agents.map((a) => (a === "any" ? t("tout assistant", "any assistant") : clientName(a, lang)));
-  const sources = [...skill.sources, ...advice.sources.filter((x) => !skill.sources.some((y) => y.url === x.url))];
-  return (
-    <div className={styles.sheet} data-agent-sheet="skill" data-audience={everyone ? "everyone" : "developers"}>
-      <Chapters>
-        <Chapter chapter="head" as="header">
-          <div className={styles.titleRow}>
-            {logo && <span className={styles.titleLogo} aria-hidden="true">{logo}</span>}
-            <h1 className={styles.title}>{everyone ? skillTitle(skill, lang) : t(`${skillTitle(skill, lang)}, pour développeurs`, `${skillTitle(skill, lang)}, for developers`)}</h1>
-          </div>
-          {skill.display_name && <p className={styles.meta}>{t("Nom technique : ", "Technical name: ")}<CopyText value={skill.name} lang={lang} /></p>}
-          <SkillBrief advice={advice} lang={lang} />
-          <SkillCues skill={skill} lang={lang} />
-          {skill.analysis && safetyLevel(skill.analysis) && <p className={styles.grade}><a href="#analyse" className={styles.safetyLink}><SafetyBadge lang={lang} level={safetyLevel(skill.analysis)!} /></a><span>{t(`analysé le ${shortDate(skill.analysis.checked_on, lang)}`, `scanned on ${shortDate(skill.analysis.checked_on, lang)}`)}</span></p>}
-          <p className={styles.trust}>{t(`Officiel, publié par ${skill.publisher} · vérifié le ${shortDate(skill.verified_on, lang)}`, `Official, published by ${skill.publisher} · checked on ${shortDate(skill.verified_on, lang)}`)}</p>
-        </Chapter>
-
-        <Chapter chapter="what" width="wide" title={t("C'est quoi, ce skill ?", "What is this skill?")}
-          lead={say(lang, advice.intro)}>
-          <ul className={styles.adviceCards}>
-            <li className={styles.adviceCard}>
-              <span className={styles.adviceIcon} data-palette="sky" aria-hidden="true"><ShieldCheck /></span>
-              <p className={styles.adviceTitle}>{t("D'où il vient", "Where it comes from")}</p>
-              <p className={styles.text}>{t(`Publié par ${skill.publisher}, éditeur officiel, vérifié le ${shortDate(skill.verified_on, lang)}.`, `Published by ${skill.publisher}, the official vendor, checked on ${shortDate(skill.verified_on, lang)}.`)}</p>
-              {skill.vitality && <p className={styles.text}>{t(`${skill.vitality.stars.toLocaleString("fr-FR")} étoiles sur GitHub, dernière mise à jour le ${shortDate(skill.vitality.last_update, lang)}.`, `${skill.vitality.stars.toLocaleString("en-US")} stars on GitHub, last updated on ${shortDate(skill.vitality.last_update, lang)}.`)}</p>}
-              <a className={styles.cardSource} href={advice.origin.url} target="_blank" rel="noopener noreferrer" title={siteOf(advice.origin.url)}>{advice.origin.label}<ArrowUpRight aria-hidden="true" /></a>
-            </li>
-            <li className={styles.adviceCard}>
-              <span className={styles.adviceIcon} data-palette="mint" aria-hidden="true"><Code2 /></span>
-              <p className={styles.adviceTitle}>{t("Pour quels assistants", "Which assistants")}</p>
-              <p className={styles.text}>{everyone ? t(`${raise(named.join(", "))} : il se lit dès que ${skill.publisher} est branché.`, `${raise(named.join(", "))}: it is read as soon as ${skill.publisher} is plugged in.`) : t(`${named.join(", ")}, d'après l'éditeur.`, `${named.join(", ")}, per the vendor.`)}</p>
-            </li>
-            {serverLink && serverName && (
-              <li className={styles.adviceCard}>
-                <span className={styles.adviceIcon} data-palette="butter" aria-hidden="true"><Plug /></span>
-                <p className={styles.adviceTitle}>{t("Son serveur MCP", "Its MCP server")}</p>
-                <p className={styles.text}>{t(`Il s'appuie sur ${serverName}, le branchement officiel de ${skill.publisher} à ton assistant.`, `It relies on ${serverName}, ${skill.publisher}'s official connection to your assistant.`)}</p>
-                {serverLink(linkClass(), <>{t("Voir la fiche du serveur", "See the server's sheet")}<LinkArrow shown /></>)}
-              </li>
-            )}
-          </ul>
-        </Chapter>
-
-        <Chapter id={`${skill.slug}-avoir`} chapter="plug" width="wide" title={t("Comment l'avoir", "How to get it")}
-          lead={!skill.install.length ? t("Rien à installer : il vient avec le branchement.", "Nothing to install: it comes with the connection.") : everyone ? t(`Quelques réglages, d'après l'éditeur : ${named.join(", ")}.`, `A few settings, per the vendor: ${named.join(", ")}.`) : t(`Un outil de code, une commande : ${named.join(", ")}, d'après l'éditeur.`, `A coding tool, one command: ${named.join(", ")}, per the vendor.`)}>
-          <SkillPlug skill={skill} advice={advice} lang={lang} serverLink={serverLink} serverName={serverName} />
-        </Chapter>
-
-        {skill.skill_md && (
-          <Chapter chapter="get" width="wide" title={t("Récupérer le skill", "Get the skill")}
-            lead={t("Le skill est un dossier ; son fichier principal, SKILL.md, se copie ici.", "A skill is a folder; its main file, SKILL.md, can be copied here.")}>
-            <SkillGet skill={skill} lang={lang} />
-          </Chapter>
-        )}
-
-        {skill.analysis && (
-          <Chapter id="analyse" chapter="analysis" width="wide" title={t("Analyse ToolTrim", "ToolTrim's analysis")}
-            lead={t("Ce que le skill demande de faire tourner, d'installer ou de joindre sur internet, relevé par un script dans son SKILL.md.", "What the skill asks to run, install or reach on the internet, found by a script in its SKILL.md.")}>
-            <SkillAnalysis skill={skill} lang={lang} />
-          </Chapter>
-        )}
-
-        <Chapter chapter="ask" width="wide" title={t("Ce que ça change pour toi", "What changes for you")}
-          lead={t("Des situations de tous les jours, et ce qu'il suffit d'écrire à ton assistant.", "Everyday situations, and what to write to your assistant.")}>
-          <ol className={styles.cards}>
-            {advice.situations.map((situation) => <SituationCard key={situation.ask.fr} situation={situation} lang={lang} />)}
-          </ol>
-        </Chapter>
-
-        <Chapter chapter="contains" width="wide" title={t("Ce qu'il contient", "What it contains")}>
-          <div className={styles.advice}>
-            {([["learns", t("Ce qu'il apprend", "What it teaches"), advice.contains], ["limits", t("Ce qu'il ne fait pas", "What it does not do"), advice.limits]] as const).map(([key, head, items]) => (
-              <section key={key} className={styles.adviceGroup} data-column={key}>
-                <h3 className={styles.adviceHead}>{head}</h3>
-                <ul className={styles.sentences}>{items.map((item) => <li key={item.fr} className={styles.reading}>{raise(say(lang, item))}</li>)}</ul>
-              </section>
-            ))}
-          </div>
-        </Chapter>
-
-        <Chapter chapter="advice" width="wide" title={t("D'un free à l'autre", "From one freelancer to another")}>
-          <AdviceText advice={advice} lang={lang} />
-        </Chapter>
-
-        <Chapter chapter="view" width="wide" title={t("Notre avis", "Our view")}>
-          <div className={styles.view}>
-            <p className={styles.lead} data-verdict="">{raise(say(lang, advice.verdict))}</p>
-            <ToneCards>
-              <ToneCard tone="gain" icon={<Check />} title={t("Utile si", "Useful if")}>{raise(say(lang, advice.for))}</ToneCard>
-              <ToneCard tone="caution" icon={<X />} title={t("Moins utile si", "Less useful if")}>{raise(say(lang, advice.not_for))}</ToneCard>
-            </ToneCards>
-          </div>
-        </Chapter>
-
-        {related && <Chapter chapter="further" width="wide" title={t("Pour aller plus loin", "Going further")}>{related}</Chapter>}
-
-        <Chapter chapter="annex" tone="notes" width="wide">
-          <Sources lang={lang} reportHref={reportHref} groups={[{ title: t("Documentation officielle", "Official documentation"), links: pageTitles(sources, lang) }, ...((advice.tips ?? []).length + (advice.pitfalls ?? []).length > 0 ? [{ title: t("D'où viennent nos conseils", "Where our advice comes from"), links: adviceSources({ tips: advice.tips ?? [], pitfalls: advice.pitfalls ?? [] }, lang) }] : [])]} />
-        </Chapter>
-      </Chapters>
-    </div>
-  );
-}
 
 /**
  * A skill's header (26/11/2026): three answers in order, with no box on the white sheet. What it is, said as a benefit
@@ -1218,25 +1088,8 @@ export function SkillPlug({ skill, advice, lang, serverLink, serverName }: { ski
 }
 
 /** The list's order of risk: what deletes first, what only reads last. */
-const LIST_ORDER = ["delete", "pay", "send", "write", "read"] as const;
-type Kind = (typeof LIST_ORDER)[number];
 
-const CONTROL_ICON = { account: <UserRound />, admin: <Settings2 />, cut: <LogOut />, confirm: <CheckCircle2 />, limit: <ShieldCheck />, read: <Eye />, cost: <Gauge />, log: <ListChecks /> } as const;
 const KIND_ICON = { delete: <AlertTriangle />, pay: <AlertTriangle />, send: <Mail />, write: <Pencil />, read: <Eye /> } as const;
-
-/**
- * One entry of « Garder la main », the same shape on both sides (step 8b, 18/11/2026): an icon in a round, its title on
- * the round's centre line, what follows aligned under the title, 8 below it.
- */
-function Entry({ icon, title, titleId, alert = false, children }: { icon: ReactNode; title: string; titleId?: string; alert?: boolean; children?: ReactNode }) {
-  return (
-    <div className={styles.entry}>
-      <span className={styles.entryIcon} data-palette={alert ? "coral" : "sky"} aria-hidden="true">{icon}</span>
-      <p id={titleId} className={styles.entryTitle}>{title}</p>
-      {children && <div className={styles.entryBody}>{children}</div>}
-    </div>
-  );
-}
 
 const PERM_ORDER = ["read", "write", "delete", "send", "pay"];
 const PERM_LABEL: Record<string, [string, string]> = { read: ["Lire", "Read"], write: ["Modifier", "Edit"], delete: ["Supprimer", "Delete"], send: ["Envoyer en ton nom", "Send in your name"], pay: ["Payer", "Pay"] };
@@ -1326,110 +1179,8 @@ function PermissionsTable({ sheet, lang }: { sheet: McpSheet; lang: Lang }) {
 }
 
 /**
- * « Garder la main » (17/11, laid out again 18/11): « Ce qu'il peut faire », each consequence a real table of its
- * documented actions; « Tes garde-fous » beside it on a computer, or above it in one full row when there are one or two
- * (a short column floated beside a long table). The four distances of 09/11 inside the chapter: 24 from a column's
- * subtitle to its content, 8 from a note to what it annotates, 48 between two consequences; 96 only between chapters.
- */
-function ControlColumns({ sheet, lang }: { sheet: McpSheet; lang: Lang }) {
-  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  const id = useId();
-  const tools = sheet.tools ?? [];
-  const kinds = LIST_ORDER.filter((kind) => sheet.capabilities?.some((line) => line.kind === kind) || tools.some((tool) => tool.kind === kind));
-  const count = sheet.control?.length ?? 0;
-  const few = count > 0 && count <= 2;
-  // One table for every action of the server (step 8d, « aucune structure »): one head of columns, fixed columns, a
-  // section per consequence opened by its own head row; a consequence without a documented list says its sentence.
-  const sections = kinds.map((kind) => {
-    const line = sheet.capabilities?.find((capability) => capability.kind === kind);
-    const own = tools.filter((tool) => tool.kind === kind);
-    const head = <span className={styles.sectionHead} data-alert={kind === "delete" || kind === "pay" || undefined}>
-      {KIND_ICON[kind]}<span className={styles.strong}>{say(lang, CONSEQUENCE[kind])}</span>{own.length > 0 && <sup className={styles.sectionCount} aria-label={t(`${own.length} actions`, `${own.length} actions`)}>{own.length}</sup>}
-      {kind === "read" && <span className={styles.sectionNote}>{t("Sans effet sur tes données", "No effect on your data")}</span>}
-    </span>;
-    const rows = own.length
-      ? own.map((tool) => ({ key: tool.name, kind: tool.kind, cells: [<span key={tool.name} className={styles.actionCell}><span>{say(lang, tool)}</span><CopyText value={tool.name} lang={lang} /></span>] }))
-      : line ? [{ key: `${kind}-line`, cells: [<span key="line" className={styles.text}>{raise(say(lang, line))}.</span>] }] : [];
-    return { key: kind, group: kind, head, rows, visible: 6, hideLabel: t("Réduire", "Show less"),
-      showLabel: (n: number) => t(`Voir ${n === 1 ? "l'autre action" : `les ${n} autres actions`}`, `Show ${n === 1 ? "the other action" : `the ${n} other actions`}`) };
-  });
-  const countOf = (kind: (typeof kinds)[number]) => tools.filter((tool) => tool.kind === kind).length;
-  const can = kinds.length > 0 && (
-    <section className={styles.controlColumn} data-column="can" aria-labelledby={`${id}-can`}>
-      <h3 id={`${id}-can`} className={styles.columnHead}>{t("Ce qu'il peut faire", "What it can do")}</h3>
-      {/* A glance first: a chip per effect with its count, amber for the risky ones. */}
-      <ul className={styles.effectChips} aria-label={t("Résumé par effet", "Summary by effect")}>
-        {kinds.map((kind) => {
-          const n = countOf(kind);
-          return <li key={kind} className={styles.effectChip} data-risk={kind === "write" || kind === "delete" || kind === "send" || kind === "pay" ? "" : undefined}>{say(lang, CONSEQUENCE[kind])}{n > 0 && <span className={styles.effectCount}>{n}</span>}</li>;
-        })}
-      </ul>
-      {sheet.tools_note && <p className={styles.meta}>{say(lang, sheet.tools_note)}</p>}
-      {tools.length > 0
-        ? <Fold label={t(`Voir les ${tools.length} actions (avec leur identifiant)`, `See the ${tools.length} actions (with their identifier)`)}><Table labelledBy={`${id}-can`} columns={[t("Action et identifiant", "Action and identifier"), ""]} sections={sections} /></Fold>
-        : <Table labelledBy={`${id}-can`} columns={[t("Action", "Action"), t("Effet", "Effect")]} sections={sections} />}
-    </section>
-  );
-  const safeguards = count > 0 && (
-    <section className={styles.controlColumn} data-column="safeguards" aria-labelledby={`${id}-safe`}>
-      <h3 id={`${id}-safe`} className={styles.columnHead}>{t("Tes garde-fous", "Your safeguards")}</h3>
-      <ul className={styles.guardCards}>
-        {sheet.control!.map((item) => (
-          <li key={item.fr} className={styles.guardCard}>
-            <span className={styles.guardIcon} data-palette="sky" aria-hidden="true">{CONTROL_ICON[item.icon]}</span>
-            <p className={styles.guardTitle}>{say(lang, item.title)}</p>
-            <p className={styles.guardText}>{raise(say(lang, item))}</p>
-          </li>
-        ))}
-      </ul>
-    </section>
-  );
-  return <div className={styles.controlFlow}>{can}{safeguards}</div>;
-}
-
-/**
- * « D'un free à l'autre » (19/11/2026, after Apple's value cards): the introduction is the chapter's lead; each tip and
- * each pitfall is a light grey card — its line icon in colour on top, its short title as the headline, its sentence
- * (and, for a pitfall, its way around) below. Tips first, then what gets stuck, each group under its marker.
- */
-function AdviceText({ advice, lang }: { advice: Pick<McpAdvice, "tips"> & { pitfalls?: McpAdvice["pitfalls"] }; lang: Lang }) {
-  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  const id = useId();
-  const group = (key: "tips" | "pitfalls", head: string, items: McpAdvice["pitfalls"]) => (
-    <section className={styles.adviceGroup} data-column={key} aria-labelledby={`${id}-${key}`}>
-      <h3 id={`${id}-${key}`} className={styles.adviceHead}>{head}</h3>
-      <ul className={styles.adviceCards}>
-        {items.map((item) => (
-          <li key={item.fr} className={styles.adviceCard} data-kind={key}>
-            <span className={styles.adviceIcon} data-palette={key === "tips" ? "mint" : "butter"} aria-hidden="true">{ADVICE_ICON[item.icon]}</span>
-            <p className={styles.adviceTitle}>{say(lang, item.title)}</p>
-            <p className={styles.text}>{say(lang, item)}{item.workaround && <> <span className={styles.strong}>{t("La parade", "Workaround")}</span>{t(" : ", ": ")}{lower(say(lang, item.workaround))}</>}</p>
-            <a className={styles.cardSource} href={item.source} target="_blank" rel="noopener noreferrer">
-              {item.community ? t("D'après des retours d'utilisateurs · ", "From user reports · ") : t("Source : ", "Source: ")}{siteOf(item.source)}<ArrowUpRight aria-hidden="true" />
-            </a>
-          </li>
-        ))}
-      </ul>
-    </section>
-  );
-  return (
-    <div className={styles.advice}>
-      {group("tips", t("Ce qui marche", "What works"), advice.tips)}
-      {advice.pitfalls && group("pitfalls", t("Attention", "Watch out"), advice.pitfalls)}
-    </div>
-  );
-}
-
-/**
  * A situation (19/11, after Apple's store cards): a light grey box on the white sheet, no edge, no shadow. The situation
  * as the eyebrow, what it brings as the headline, then at the foot the request in a white bubble — the message to send —
  * and the round copy button in the corner.
  */
 /** A tip's or a pitfall's own pictogram (19/11): what the point is about, so two points never look alike. */
-const ADVICE_ICON = {
-  title: <Tag />, database: <Database />, approve: <ShieldCheck />, suggest: <PenLine />, click: <MessageCircle />,
-  guest: <UserRound />, slow: <Clock />, limit: <Gauge />, rights: <Shield />, brief: <PenTool />, refine: <RefreshCw />,
-  copy: <Copy />, brand: <Palette />, settings: <SlidersHorizontal />, draft: <WandSparkles />, credits: <Wallet />,
-  link: <Link2 />, admin: <Settings2 />, sandbox: <Boxes />, amount: <Euro />, key: <Lock />, mail: <Mail />,
-  invoice: <Receipt />, confirm: <ShieldAlert />, blocked: <Ban />, session: <LogOut />,
-} as const;

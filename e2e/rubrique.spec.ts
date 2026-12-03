@@ -21,10 +21,9 @@ for (const lang of ["fr", "en"] as const) {
       const name = `/${lang}${path} @${width}`;
       const open = async (page: import("playwright/test").Page) => {
         await page.setViewportSize({ width, height: 900 });
-        await page.goto(`/${lang}${path}`);
+        await page.goto(`/${lang}${path}`, { waitUntil: "domcontentloaded" }); // not « load »: a blocked third-party image would hold it for ever
         await expect(page.locator("main h1")).toHaveCount(1);
         await page.evaluate(() => document.fonts.ready);
-        await page.waitForLoadState("networkidle");
         await page.waitForTimeout(600); // the page's entrance has settled
       };
 

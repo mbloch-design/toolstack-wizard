@@ -328,5 +328,20 @@
       }
     ]
   },
-  "linked_tool": "powerpoint"
+  "linked_tool": "powerpoint",
+  "summary_points": [
+    {
+      "fr": "Il crée une présentation à partir d'un thème, de modèles de diapositives et de zones de texte.",
+      "en": "It creates a presentation from a theme, slide templates and text boxes."
+    },
+    {
+      "fr": "Il retouche une présentation existante ou un modèle de ta marque.",
+      "en": "It edits an existing presentation or a template of your brand."
+    },
+    {
+      "fr": "Il lit le contenu d'une présentation, puis la rend en images pour un contrôle visuel.",
+      "en": "It reads a presentation's content, then renders it as images for a visual check."
+    }
+  ],
+  "layout": "directory"
 }

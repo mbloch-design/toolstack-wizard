@@ -1863,11 +1863,24 @@
 /* The list (R4, on the directories' category page): filters on the left, the cards on the right. */
 .listCols {
   display: grid;
+  grid-template-areas: "filters" "count" "results";
   grid-template-columns: minmax(0, 1fr);
-  gap: var(--tt-gap-head);
+  gap: var(--tt-space-6) var(--tt-gap-head);
+}
+
+/* The count sits above the results, on their left edge; the filters start on the first card's line. */
+.listCount {
+  grid-area: count;
+  margin: 0;
+}
+
+.listResults {
+  grid-area: results;
+  min-width: 0;
 }
 
 .filters {
+  grid-area: filters;
   display: grid;
   gap: var(--tt-gap-group);
   align-content: start;
@@ -2001,7 +2014,9 @@
 
 @media (width >= 900px) {
   .listCols {
+    grid-template-areas: ". count" "filters results";
     grid-template-columns: 240px minmax(0, 1fr);
+    row-gap: var(--tt-space-6);
   }
 
   .filtersBody[data-open="false"] {
