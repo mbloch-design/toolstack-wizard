@@ -1896,8 +1896,11 @@
 
 /* Between the groups a hairline and 24 (12 each side); the field and the clear link keep the same beat. */
 .filtersBody > * {
-  padding-block: var(--tt-space-3);
-  border-top: var(--tt-hairline-w) solid var(--tt-line);
+  padding-block: 0;
+}
+
+.filtersBody > :not(:first-child) {
+  margin-top: var(--tt-space-3);
 }
 
 .filtersBody > :first-child {
@@ -1960,11 +1963,12 @@
   gap: var(--tt-space-2);
 }
 
+/* One rule for a count on a chip: in the chip, after its label, in ink (never raised to a corner). */
 .filterCount {
   margin-left: var(--tt-space-1);
+  color: var(--tt-ink);
   font: var(--tt-note-font);
   letter-spacing: var(--tt-note-tracking);
-  opacity: var(--tt-quiet);
   vertical-align: baseline;
 }
 
@@ -2014,7 +2018,7 @@
 
 @media (width >= 900px) {
   .listCols {
-    grid-template-areas: ". count" "filters results";
+    grid-template-areas: "filters count" "filters results";
     grid-template-columns: 240px minmax(0, 1fr);
     row-gap: var(--tt-space-6);
   }

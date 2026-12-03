@@ -102,11 +102,33 @@ export const inspectStructure = () => {
           if (total >= 4) issues.push(`${lang === "en" ? "français sur la page anglaise" : "anglais sur la page française"} : ` + Object.entries(found).sort((x, y) => y[1] - x[1]).slice(0, 5).map(([w, n]) => `${w}×${n}`).join(" "));
         }
       }
+      // Nothing visible leaves the edges of what contains it: a column of cards cut at the right edge is caught even when the page itself does not scroll (an overflow hides it).
+      const clipped = [];
+      for (const e of document.querySelectorAll("main *")) {
+        if (e.closest("svg, [class*=srOnly], [class*=copyCorner], [aria-hidden=true], pre, [data-scroll]")) continue;
+        const r = e.getBoundingClientRect();
+        if (r.width < 2 || r.height < 2) continue;
+        const cs = getComputedStyle(e);
+        if (cs.visibility === "hidden" || cs.position === "fixed" || cs.textOverflow === "ellipsis") continue;
+        let hiddenByClip = false;
+        for (let n = e; n && n !== document.body; n = n.parentElement) if (getComputedStyle(n).clipPath !== "none") hiddenByClip = true;
+        if (hiddenByClip) continue;
+        let box = e.parentElement;
+        while (box && box !== document.body && !/(hidden|clip)/.test(getComputedStyle(box).overflowX)) box = box.parentElement;
+        if (!box || box === document.body) box = document.querySelector("main");
+        // A scroller between the element and the clipping box lets it overflow on purpose.
+        let scroller = false;
+        for (let n = e.parentElement; n && n !== box; n = n.parentElement) if (/(auto|scroll)/.test(getComputedStyle(n).overflowX)) scroller = true;
+        if (scroller) continue;
+        const b = box.getBoundingClientRect();
+        if (r.right > b.right + 1.5 || r.left < b.left - 1.5) clipped.push(`${e.tagName.toLowerCase()}.${String(e.className).split(" ")[0].replace(/_[a-z0-9]{5,}$/, "")} (${Math.round(r.left)}–${Math.round(r.right)} dans ${Math.round(b.left)}–${Math.round(b.right)})`);
+      }
+      if (clipped.length) issues.push(`${clipped.length} élément(s) dépassent le bord de leur conteneur : ` + clipped.slice(0, 4).join(" | "));
       return { n: hs.length, issues };
     };
 
 export const RUBRIQUE_PATHS = ["/agents", "/skills", "/skills/all", "/skills/start", "/skills/docx", "/skills/pdf", "/skills/canva-create-flyer", "/skills/pptx", "/skills/xlsx", "/skills/notion-skills", "/skills/webflow-safe-publish", "/skills/figma-use", "/mcp", "/mcp/notion-mcp", "/mcp/stripe-mcp", "/mcp/google-analytics-mcp"];
-export const RUBRIQUE_WIDTHS = [390, 900, 1280];
+export const RUBRIQUE_WIDTHS = [390, 900, 1280, 1600, 2000];
 
 // CLI: node scripts/audit-rubrique-structure.mjs [baseUrl]  (default: the running dev server)
 if (import.meta.url === `file://${process.argv[1]}`) {

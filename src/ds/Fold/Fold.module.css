@@ -1,6 +1,6 @@
 .fold {
   display: grid;
-  gap: var(--tt-space-3);
+  gap: 0;
   min-width: 0;
 }
 

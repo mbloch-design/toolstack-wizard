@@ -35,7 +35,7 @@ export function refinedSkillCard(skill: SkillCard, lang: Lang): AgentCardData {
     by: en ? `By ${skill.publisher} · Official` : `Par ${skill.publisher} · Officiel`,
     text: cardLineOf("skills", skill.slug, lang) ?? (skill.tagline ? say(lang, skill.tagline) : say(lang, skill.summary)),
     foot: [{ label: label ? `Skill · ${label}` : "Skill" }, ...(works ? [{ label: works }] : [])], ...(skill.safety ? { safety: skill.safety } : {}),
-    refined: { publisher: skill.publisher, showPublisher: !skillTitle(skill, lang).toLowerCase().includes(skill.publisher.toLowerCase()), facts: label ? [{ icon: cloneElement(skillIcon(skill) as ReactElement, { size: 14, strokeWidth: 1.5 }), label }] : [], marks },
+    refined: { publisher: skill.publisher, showPublisher: true, facts: label ? [{ icon: cloneElement(skillIcon(skill) as ReactElement, { size: 14, strokeWidth: 1.5 }), label }] : [], marks },
   };
 }
 

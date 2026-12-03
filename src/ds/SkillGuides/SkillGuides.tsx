@@ -8,7 +8,7 @@ import Tabs from "../Tabs/Tabs";
 import Fold from "../Fold/Fold";
 import Prompt from "../Prompt/Prompt";
 import Chapter, { Chapters } from "../Chapter/Chapter";
-import { TRY_CHIPS, matchesSkill } from "@/lib/skillSearch";
+import { TRY_CHIPS, matchesSkill, recommendedRank } from "@/lib/skillSearch";
 import SituationArt, { type SceneId } from "../Situation/SituationArt";
 // The same wide chapters and grey cards as the sheets: their stylesheet, not a copy of it.
 import styles from "../AgentSheet/AgentSheet.module.css";
@@ -589,7 +589,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
   };
   const current: Filters = { cat: category, works, level };
   const rank: Record<string, number> = { safe: 3, review: 2, careful: 1 };
-  const shown = skills.filter((skill) => passes(skill, current)).sort((a, b) => sort === "recent" ? (b.checked_on ?? "").localeCompare(a.checked_on ?? "") : Number(!!b.recommended) - Number(!!a.recommended) || (rank[b.safety ?? ""] ?? 0) - (rank[a.safety ?? ""] ?? 0));
+  const shown = skills.filter((skill) => passes(skill, current)).sort((a, b) => sort === "recent" ? (b.checked_on ?? "").localeCompare(a.checked_on ?? "") : recommendedRank(a.slug) - recommendedRank(b.slug) || (rank[b.safety ?? ""] ?? 0) - (rank[a.safety ?? ""] ?? 0));
   // A facet's count is what the list would show if it were chosen, the other filters kept; with none, the choice is off.
   const count = (key: keyof Filters, value: string) => skills.filter((skill) => passes(skill, { ...current, [key]: value })).length;
   const active = [q, category, works, level, withDev ? "1" : ""].filter(Boolean).length;
@@ -597,7 +597,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
     const n = count(key, value);
     return (
       <button key={value} type="button" className={styles.filterOption} aria-pressed={selected === value} disabled={n === 0 && selected !== value} onClick={() => setParam(param, value)}>
-        {label}{value !== "" && <sup className={styles.filterCount} aria-label={skillCount(n)}>{n}</sup>}
+        {label}{value !== "" && <span className={styles.filterCount} aria-label={skillCount(n)}>{n}</span>}
       </button>
     );
   };
@@ -621,7 +621,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
               <div className={styles.filtersBody} data-open={open}>
                 <div className={styles.hubSearch} data-compact="" role="search">
                   <Search aria-hidden="true" />
-                  <input className={styles.hubSearchField} type="search" value={params.get("q") ?? ""} onChange={(event) => setParam("q", event.target.value)} aria-label={t("Chercher un skill", "Search for a skill")} placeholder={t("Devis, facture, compte rendu…", "Quote, invoice, report…")} />
+                  <input className={styles.hubSearchField} type="search" value={params.get("q") ?? ""} onChange={(event) => setParam("q", event.target.value)} aria-label={t("Chercher un skill", "Search for a skill")} placeholder={t("Devis, facture…", "Quote, invoice…")} />
                   <SearchClear value={params.get("q") ?? ""} onClear={() => setParam("q", "")} label={t("Effacer la recherche", "Clear the search")} />
                 </div>
                 <Fold group label={t("Trier par", "Sort by")}>

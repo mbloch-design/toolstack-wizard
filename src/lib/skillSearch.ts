@@ -21,6 +21,10 @@ export const TASK_SYNONYMS: { terms: string[]; skills: string[] }[] = [
   { terms: ["publier", "mise en ligne", "publishing", "publish", "webflow"], skills: ["webflow-safe-publish"] },
 ];
 
+/** The order of « Recommended »: what a freelancer needs first (the documents, as on the hub), then the rest. */
+export const RECOMMENDED_ORDER = ["docx", "pptx", "xlsx", "pdf", "status-report", "notion-knowledge-capture", "canva-create-flyer", "design-critique", "seo-audit", "theme-factory", "canva-resize-for-social-media"];
+export const recommendedRank = (slug: string) => { const at = RECOMMENDED_ORDER.indexOf(slug); return at === -1 ? RECOMMENDED_ORDER.length : at; };
+
 /** The « Essaie » chips of the hub: the label and the search sent, in each language. Every one must find at least one skill. */
 export const TRY_CHIPS = [
   { fr: "devis", en: "quote", qFr: "devis", qEn: "quote" },
