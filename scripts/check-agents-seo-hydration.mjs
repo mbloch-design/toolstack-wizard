@@ -52,8 +52,10 @@ try {
   for (const route of paths) {
     const want = served(route);
     if (!Object.keys(want.jsonLd).length) failures.push(`${route} : pas de JSON-LD au prérendu`);
-    await page.goto(`http://localhost:${PORT}${route}`, { waitUntil: "networkidle" });
-    await page.waitForTimeout(400);
+    // « domcontentloaded » then a pause: a blocked third-party request (an image, an analytics call) must not hold « networkidle » for ever.
+    await page.goto(`http://localhost:${PORT}${route}`, { waitUntil: "domcontentloaded" });
+    await page.waitForSelector("main h1", { timeout: 15000 }).catch(() => undefined);
+    await page.waitForTimeout(1500);
     const got = await page.evaluate((ids) => ({
       title: document.title,
       description: document.querySelector('meta[name="description"]')?.getAttribute("content") ?? "",
