@@ -178,6 +178,11 @@ describe("safetyLevel", () => {
   it("reads the three levels from the script analysis alone", () => {
     expect(safetyLevel(undefined)).toBeUndefined();
     expect(safetyLevel(base)).toBe("safe");
+    // A third-party audit that warns or fails forbids « safe »: at least « review » (never lower than the analysis says).
+    expect(safetyLevel(base, [{ result: "pass" }, { result: "pass" }])).toBe("safe");
+    expect(safetyLevel(base, [{ result: "pass" }, { result: "warn" }])).toBe("review");
+    expect(safetyLevel(base, [{ result: "fail" }])).toBe("review");
+    expect(safetyLevel({ ...base, network: ["curl"] }, [{ result: "warn" }])).toBe("careful");
     expect(safetyLevel({ ...base, scripts: ["scripts/a.py"] })).toBe("review");
     expect(safetyLevel({ ...base, packages: ["docx"] })).toBe("review");
     expect(safetyLevel({ ...base, network: ["curl"] })).toBe("careful");

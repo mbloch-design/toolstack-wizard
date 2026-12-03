@@ -283,8 +283,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Des conseils trop généraux",
-          "en": "Advice that is too general"
+          "fr": "Les conseils sont trop généraux ?",
+          "en": "Is the advice too general?"
         },
         "fr": "Le skill s'appuie sur la structure lue et sur tes réponses. Un site peu décrit donne des conseils généraux.",
         "en": "The skill relies on the structure it reads and your answers. A poorly described site gets general advice.",
@@ -297,8 +297,8 @@
       },
       {
         "title": {
-          "fr": "Un forfait trop juste",
-          "en": "A plan that is too tight"
+          "fr": "La structure dépasse ton forfait ?",
+          "en": "Does the structure exceed your plan?"
         },
         "fr": "Les limites du forfait Webflow peuvent bloquer une structure idéale. Le skill les regarde, la décision reste à toi.",
         "en": "Webflow plan limits can block an ideal structure. The skill looks at them, the decision stays yours.",
@@ -320,5 +320,6 @@
         "url": "https://developers.webflow.com/mcp/reference/skills"
       }
     ]
-  }
+  },
+  "audience": "everyone"
 }

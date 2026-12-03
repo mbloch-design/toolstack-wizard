@@ -31,8 +31,8 @@
       "fr": "Il peut ajouter des attributs sur tes éléments : valide les corrections avant l'application.",
       "en": "It can add attributes to your elements: approve the fixes before it applies them."
     },
-    "everyone": false,
-    "listed": false,
+    "everyone": true,
+    "listed": true,
     "installless": false,
     "safety": "safe",
     "for": {
@@ -445,8 +445,8 @@
       "fr": "Il crée un schéma dans FigJam : relis-le avant de le montrer à un client.",
       "en": "It creates a diagram in FigJam: reread it before showing it to a client."
     },
-    "everyone": false,
-    "listed": false,
+    "everyone": true,
+    "listed": true,
     "installless": false,
     "safety": "safe",
     "for": {
@@ -569,10 +569,10 @@
       "fr": "Il écrit dans ton tableau FigJam : duplique la page avant une grosse réorganisation.",
       "en": "It writes into your FigJam board: duplicate the page before a big reorganisation."
     },
-    "everyone": false,
-    "listed": false,
+    "everyone": true,
+    "listed": true,
     "installless": false,
-    "safety": "safe",
+    "safety": "review",
     "for": {
       "fr": "Tu animes des ateliers ou des rétros dans FigJam avec tes clients.",
       "en": "You run workshops or retros in FigJam with your clients."
@@ -615,10 +615,10 @@
       "fr": "Il écrit dans ton fichier Slides : garde une copie avant une grosse refonte.",
       "en": "It writes into your Slides file: keep a copy before a big redesign."
     },
-    "everyone": false,
-    "listed": false,
+    "everyone": true,
+    "listed": true,
     "installless": false,
-    "safety": "safe",
+    "safety": "review",
     "for": {
       "fr": "Tu fais tes présentations clients dans Figma Slides.",
       "en": "You make your client presentations in Figma Slides."
@@ -1267,10 +1267,10 @@
       "fr": "Il lit ton site sans rien modifier : tu peux le relancer sans risque.",
       "en": "It reads your site without changing anything: you can run it again safely."
     },
-    "everyone": false,
-    "listed": false,
+    "everyone": true,
+    "listed": true,
     "installless": false,
-    "safety": "safe",
+    "safety": "review",
     "for": {
       "fr": "Tu reprends ou gères des sites Webflow pour des clients.",
       "en": "You take over or manage Webflow sites for clients."
@@ -1362,7 +1362,7 @@
     "everyone": true,
     "listed": true,
     "installless": false,
-    "safety": "safe",
+    "safety": "review",
     "for": {
       "fr": "Tu suis des missions longues et tes clients attendent un point régulier.",
       "en": "You run long assignments and your clients expect a regular update."
@@ -1693,10 +1693,10 @@
       "fr": "Il renomme tes images et réécrit leurs textes : valide la liste avant l'application.",
       "en": "It renames your images and rewrites their text: approve the list before it applies."
     },
-    "everyone": false,
-    "listed": false,
+    "everyone": true,
+    "listed": true,
     "installless": false,
-    "safety": "safe",
+    "safety": "review",
     "for": {
       "fr": "Tu livres des sites Webflow et veux de bons textes alternatifs sans les écrire à la main.",
       "en": "You deliver Webflow sites and want good alt text without writing it by hand."
@@ -1784,8 +1784,8 @@
       "fr": "Il lit ta structure et conseille : il ne modifie pas ton site.",
       "en": "It reads your structure and advises: it does not change your site."
     },
-    "everyone": false,
-    "listed": false,
+    "everyone": true,
+    "listed": true,
     "installless": false,
     "safety": "safe",
     "for": {
@@ -2051,10 +2051,10 @@
       "fr": "Il modifie les liens de ton site : valide les corrections une à une.",
       "en": "It changes your site's links: approve the fixes one by one."
     },
-    "everyone": false,
-    "listed": false,
+    "everyone": true,
+    "listed": true,
     "installless": false,
-    "safety": "safe",
+    "safety": "review",
     "for": {
       "fr": "Tu gères des sites Webflow et veux nettoyer les liens avant de les rendre au client.",
       "en": "You manage Webflow sites and want to clean up the links before handing them to the client."
@@ -2083,9 +2083,25 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false,
-    "listed": false,
+    "display_name": {
+      "fr": "Publier ton site Webflow sans risque",
+      "en": "Publish your Webflow site safely"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il met ton site en ligne : lis le plan avant d'écrire « publish ».",
+      "en": "It puts your site live: read the plan before you type “publish”."
+    },
+    "everyone": true,
+    "listed": true,
     "installless": false,
+    "safety": "careful",
     "for": {
       "fr": "Tu publies des modifications de site pour tes clients et veux les relire avant qu'elles partent.",
       "en": "You publish site changes for clients and want to review them before they go out."
@@ -2095,7 +2111,7 @@
       "en": "A last look before every publish."
     },
     "recommended": true,
-    "checked_on": "2026-11-18"
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-site-activity-log",

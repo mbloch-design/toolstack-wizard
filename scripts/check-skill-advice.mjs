@@ -71,6 +71,9 @@ if (!arg) for (const dir of ["research/skills", "research/mcp"]) for (const file
 // The promise of /skills (26/11/2026): « Les skills recommandés sont analysés ». Every skill shown by default (listed: nothing to install, and analysed) carries an analysis, so its level.
 if (!arg) {
   const index = JSON.parse(fs.readFileSync("src/data/agents/skills_index.json", "utf8"));
+  // A third-party audit that warns or fails (skills.sh) forbids « Sûr » (seo-audit, the Canva flyer, the Webflow and Figma skills).
+  const sheets = Object.fromEntries(fs.readdirSync("research/skills").filter((f) => f.endsWith(".json")).map((f) => JSON.parse(fs.readFileSync(path.join("research/skills", f), "utf8"))).map((s) => [s.slug, s]));
+  for (const skill of index) if (skill.safety === "safe" && (sheets[skill.slug]?.metrics?.audits ?? []).some((audit) => audit.result !== "pass")) errors.push(`${skill.slug} : niveau « Sûr » alors qu'un audit tiers alerte`);
   for (const skill of index) if (skill.listed && !skill.safety) errors.push(`${skill.slug} : affiché par défaut (listed) sans analyse par script`);
 }
 // The same for the agents section's own tables: guides, kits, the cards' sentences and the AI stacks (26/11/2026).

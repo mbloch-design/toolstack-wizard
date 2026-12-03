@@ -202,8 +202,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Un texte coupé",
-          "en": "Text cut off"
+          "fr": "Le texte est coupé ?",
+          "en": "Is the text cut off?"
         },
         "fr": "En passant d'un format large à un format haut, un titre peut sortir du cadre.",
         "en": "When going from a wide format to a tall one, a title can fall out of the frame.",

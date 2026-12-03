@@ -214,8 +214,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Un scan illisible",
-          "en": "An unreadable scan"
+          "fr": "Le scan est mal lu ?",
+          "en": "Is the scan misread?"
         },
         "fr": "Sur un scan flou ou penché, la lecture du texte se trompe, surtout sur les chiffres.",
         "en": "On a blurry or tilted scan, text reading makes mistakes, especially on figures.",

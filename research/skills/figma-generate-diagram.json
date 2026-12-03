@@ -274,8 +274,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Notes et couleurs perdues",
-          "en": "Lost notes and colours"
+          "fr": "Notes et couleurs ont disparu ?",
+          "en": "Notes and colours gone?"
         },
         "fr": "Les notes d'un schéma de séquence et les couleurs d'un planning sont retirées au dessin. Elles n'apparaissent pas.",
         "en": "A sequence diagram's notes and a schedule's colours are stripped when drawn. They do not appear.",
@@ -288,8 +288,8 @@
       },
       {
         "title": {
-          "fr": "Un type absent",
-          "en": "A missing type"
+          "fr": "Ton schéma est refusé ?",
+          "en": "Is your diagram refused?"
         },
         "fr": "Camembert, carte mentale ou diagramme de Venn ne sont pas pris en charge. L'assistant doit te le dire.",
         "en": "Pie charts, mind maps and Venn diagrams are not supported. The assistant should tell you.",
@@ -311,5 +311,6 @@
         "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
       }
     ]
-  }
+  },
+  "audience": "everyone"
 }

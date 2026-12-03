@@ -206,8 +206,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Une page au mauvais endroit",
-          "en": "A page in the wrong place"
+          "fr": "Page au mauvais endroit ?",
+          "en": "Page in the wrong place?"
         },
         "fr": "Sans destination précise, la page peut atterrir dans une zone que d'autres voient.",
         "en": "Without a precise destination, the page can land in an area others can see.",

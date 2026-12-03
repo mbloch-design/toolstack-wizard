@@ -274,13 +274,23 @@
         "en": "Ask for the report's export to send it to your client or file it in their folder.",
         "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
         "icon": "copy"
+      },
+      {
+        "title": {
+          "fr": "Trie les recommandations",
+          "en": "Sort the recommendations"
+        },
+        "fr": "Les recommandations comparent le site aux bonnes pratiques de Webflow, pas à ton client. Garde ce qui compte pour lui.",
+        "en": "The recommendations compare the site with Webflow's best practices, not with your client. Keep what matters for them.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
+        "icon": "refine"
       }
     ],
     "pitfalls": [
       {
         "title": {
-          "fr": "Seulement tes sites",
-          "en": "Only your sites"
+          "fr": "Un site manque dans l'audit ?",
+          "en": "Is a site missing?"
         },
         "fr": "L'audit part de la liste des sites accessibles à ton compte. Un site auquel tu n'as pas accès n'y figure pas.",
         "en": "The audit starts from the list of sites your account can reach. A site you cannot access is not in it.",
@@ -289,20 +299,6 @@
         "workaround": {
           "fr": "Vérifie dans Webflow que ton compte a bien accès au site.",
           "en": "Check in Webflow that your account has access to the site."
-        }
-      },
-      {
-        "title": {
-          "fr": "Une liste à trier",
-          "en": "A list to sort"
-        },
-        "fr": "Les recommandations comparent le site aux bonnes pratiques de Webflow. Elles ne connaissent pas ton client.",
-        "en": "The recommendations compare the site with Webflow's best practices. They do not know your client.",
-        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
-        "icon": "refine",
-        "workaround": {
-          "fr": "Garde ce qui compte pour ce client et laisse le reste.",
-          "en": "Keep what matters for this client and leave the rest."
         }
       }
     ],
@@ -316,5 +312,6 @@
         "url": "https://developers.webflow.com/mcp/reference/skills"
       }
     ]
-  }
+  },
+  "audience": "everyone"
 }

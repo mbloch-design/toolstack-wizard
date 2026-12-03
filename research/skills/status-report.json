@@ -206,8 +206,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Un format d'entreprise",
-          "en": "A corporate format"
+          "fr": "La trame est trop lourde ?",
+          "en": "Is the template too heavy?"
         },
         "fr": "La trame vise une équipe avec des responsables par tâche, trop lourde pour une mission en solo.",
         "en": "The frame targets a team with an owner per task, too heavy for a solo assignment.",

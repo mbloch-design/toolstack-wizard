@@ -381,17 +381,18 @@ export const CONSEQUENCE_ORDER: AgentCapabilityKind[] = ["delete", "pay", "send"
  * The security level of a skill, in words (R4, 26/11/2026), read from ToolTrim's script analysis, no other criterion:
  * « careful » when an internet call is found (the licence never changes the level: it is shown apart); « review » when it runs scripts
  * or installs packages on your computer; « safe » when it does neither. A skill we have not analysed has no level.
+ * A third-party audit that warns or fails (skills.sh: Snyk, Socket, Agent Trust Hub) forbids « safe »: the level is at least « review ».
  */
 export type SafetyLevel = "safe" | "review" | "careful";
-export function safetyLevel(analysis?: Pick<NonNullable<SkillSheet["analysis"]>, "scripts" | "packages" | "network">): SafetyLevel | undefined {
+export function safetyLevel(analysis?: Pick<NonNullable<SkillSheet["analysis"]>, "scripts" | "packages" | "network">, audits?: { result: string }[]): SafetyLevel | undefined {
   if (!analysis) return undefined;
   if (analysis.network.length > 0) return "careful";
-  if (analysis.scripts.length > 0 || analysis.packages.length > 0) return "review";
+  if (analysis.scripts.length > 0 || analysis.packages.length > 0 || (audits ?? []).some((audit) => audit.result !== "pass")) return "review";
   return "safe";
 }
 export const SAFETY_WORDS: Record<SafetyLevel, { label: Pair; sentence: Pair }> = {
   safe: { label: { fr: "Sûr", en: "Safe" }, sentence: { fr: "Sûr : il ne lance aucun script et n'appelle pas internet.", en: "Safe: it runs no script and makes no internet call." } },
-  review: { label: { fr: "À relire", en: "Review output" }, sentence: { fr: "À relire : il lance des scripts pour fabriquer le fichier. C'est normal : relis le résultat.", en: "Review output: it runs scripts to build the file. That is normal: reread the result." } },
+  review: { label: { fr: "À relire", en: "Review output" }, sentence: { fr: "À relire : il lance des scripts pour fabriquer le fichier, ou un service d'analyse a signalé une alerte. Relis le résultat.", en: "Review output: it runs scripts to build the file, or an analysis service raised an alert. Reread the result." } },
   careful: { label: { fr: "Prudence", en: "Caution" }, sentence: { fr: "Prudence : il appelle internet. Vérifie avant de l'utiliser.", en: "Caution: it calls the internet. Check before using it." } },
 };
 

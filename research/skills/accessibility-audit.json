@@ -278,27 +278,23 @@
         "en": "Then test with a screen reader and check the contrast: the skill does not cover them.",
         "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit",
         "icon": "confirm"
+      },
+      {
+        "title": {
+          "fr": "Vérifie l'effet sur le style",
+          "en": "Check the effect on the style"
+        },
+        "fr": "Changer le niveau d'un titre peut modifier l'apparence de la page. Refuse ces corrections et traite-les toi-même dans Webflow.",
+        "en": "Changing a heading's level can change how the page looks. Decline those fixes and handle them yourself in Webflow.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit",
+        "icon": "approve"
       }
     ],
     "pitfalls": [
       {
         "title": {
-          "fr": "Un titre qui change le style",
-          "en": "A heading that changes the style"
-        },
-        "fr": "Changer le niveau d'un titre peut modifier l'apparence de la page. Le skill le signale avant de l'appliquer.",
-        "en": "Changing a heading's level can change how the page looks. The skill flags it before applying.",
-        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit",
-        "icon": "approve",
-        "workaround": {
-          "fr": "Refuse ces corrections et traite-les toi-même dans Webflow.",
-          "en": "Decline those fixes and handle them yourself in Webflow."
-        }
-      },
-      {
-        "title": {
-          "fr": "Les images ne sont pas là",
-          "en": "Images are not covered"
+          "fr": "Les images sont ignorées ?",
+          "en": "Are the images ignored?"
         },
         "fr": "Le texte alternatif des images n'est pas contrôlé ici. Il relève du skill d'audit des images.",
         "en": "Image alt text is not checked here. It belongs to the image audit skill.",
@@ -320,5 +316,6 @@
         "url": "https://developers.webflow.com/mcp/reference/skills"
       }
     ]
-  }
+  },
+  "audience": "everyone"
 }

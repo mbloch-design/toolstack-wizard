@@ -212,8 +212,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Les fonctions récentes d'Excel",
-          "en": "Recent Excel functions"
+          "fr": "Une cellule n'affiche aucune valeur ?",
+          "en": "Does a cell show no value?"
         },
         "fr": "Les fonctions comme XLOOKUP, FILTER ou LET n'ont pas de valeur affichée avant l'ouverture dans Excel.",
         "en": "Functions like XLOOKUP, FILTER or LET show no value until the file is opened in Excel.",

@@ -208,8 +208,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Un ancien fichier .doc",
-          "en": "An old .doc file"
+          "fr": "Un .doc ne s'ouvre pas ?",
+          "en": "Does a .doc not open?"
         },
         "fr": "Le skill travaille sur le format .docx ; un vieux fichier .doc doit d'abord être converti.",
         "en": "The skill works on the .docx format; an old .doc file must be converted first.",

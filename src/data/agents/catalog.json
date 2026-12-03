@@ -13339,27 +13339,23 @@
             "en": "Then test with a screen reader and check the contrast: the skill does not cover them.",
             "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit",
             "icon": "confirm"
+          },
+          {
+            "title": {
+              "fr": "Vérifie l'effet sur le style",
+              "en": "Check the effect on the style"
+            },
+            "fr": "Changer le niveau d'un titre peut modifier l'apparence de la page. Refuse ces corrections et traite-les toi-même dans Webflow.",
+            "en": "Changing a heading's level can change how the page looks. Decline those fixes and handle them yourself in Webflow.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit",
+            "icon": "approve"
           }
         ],
         "pitfalls": [
           {
             "title": {
-              "fr": "Un titre qui change le style",
-              "en": "A heading that changes the style"
-            },
-            "fr": "Changer le niveau d'un titre peut modifier l'apparence de la page. Le skill le signale avant de l'appliquer.",
-            "en": "Changing a heading's level can change how the page looks. The skill flags it before applying.",
-            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit",
-            "icon": "approve",
-            "workaround": {
-              "fr": "Refuse ces corrections et traite-les toi-même dans Webflow.",
-              "en": "Decline those fixes and handle them yourself in Webflow."
-            }
-          },
-          {
-            "title": {
-              "fr": "Les images ne sont pas là",
-              "en": "Images are not covered"
+              "fr": "Les images sont ignorées ?",
+              "en": "Are the images ignored?"
             },
             "fr": "Le texte alternatif des images n'est pas contrôlé ici. Il relève du skill d'audit des images.",
             "en": "Image alt text is not checked here. It belongs to the image audit skill.",
@@ -13382,6 +13378,7 @@
           }
         ]
       },
+      "audience": "everyone",
       "host_name": "Webflow"
     },
     {
@@ -13652,8 +13649,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Une faute dans un numéro",
-              "en": "A slip in a number"
+              "fr": "Un numéro est faux ?",
+              "en": "Is a number wrong?"
             },
             "fr": "Une date ou un numéro de téléphone faux sur un flyer imprimé coûte cher à corriger.",
             "en": "A wrong date or phone number on a printed flyer is costly to fix.",
@@ -13996,8 +13993,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Un texte coupé",
-              "en": "Text cut off"
+              "fr": "Le texte est coupé ?",
+              "en": "Is the text cut off?"
             },
             "fr": "En passant d'un format large à un format haut, un titre peut sortir du cadre.",
             "en": "When going from a wide format to a tall one, a title can fall out of the frame.",
@@ -14468,8 +14465,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Un avis trop général",
-              "en": "Feedback too general"
+              "fr": "L'avis est trop général ?",
+              "en": "Is the feedback too general?"
             },
             "fr": "Sans contexte, l'assistant donne un avis qui pourrait valoir pour n'importe quelle maquette.",
             "en": "Without context, the assistant gives an opinion that could fit any mock-up.",
@@ -14805,8 +14802,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Un ancien fichier .doc",
-              "en": "An old .doc file"
+              "fr": "Un .doc ne s'ouvre pas ?",
+              "en": "Does a .doc not open?"
             },
             "fr": "Le skill travaille sur le format .docx ; un vieux fichier .doc doit d'abord être converti.",
             "en": "The skill works on the .docx format; an old .doc file must be converted first.",
@@ -15557,8 +15554,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Notes et couleurs perdues",
-              "en": "Lost notes and colours"
+              "fr": "Notes et couleurs ont disparu ?",
+              "en": "Notes and colours gone?"
             },
             "fr": "Les notes d'un schéma de séquence et les couleurs d'un planning sont retirées au dessin. Elles n'apparaissent pas.",
             "en": "A sequence diagram's notes and a schedule's colours are stripped when drawn. They do not appear.",
@@ -15571,8 +15568,8 @@
           },
           {
             "title": {
-              "fr": "Un type absent",
-              "en": "A missing type"
+              "fr": "Ton schéma est refusé ?",
+              "en": "Is your diagram refused?"
             },
             "fr": "Camembert, carte mentale ou diagramme de Venn ne sont pas pris en charge. L'assistant doit te le dire.",
             "en": "Pie charts, mind maps and Venn diagrams are not supported. The assistant should tell you.",
@@ -15595,6 +15592,7 @@
           }
         ]
       },
+      "audience": "everyone",
       "host_name": "Figma"
     },
     {
@@ -16056,27 +16054,23 @@
             "en": "Ask it to read the board before changing it. It then spots the pages and sections that already exist.",
             "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam",
             "icon": "refine"
+          },
+          {
+            "title": {
+              "fr": "Duplique avant de réorganiser",
+              "en": "Duplicate before reorganising"
+            },
+            "fr": "Les changements s'appliquent directement dans ton tableau, pas sur une copie. Duplique la page avant une grosse réorganisation.",
+            "en": "Changes apply directly in your board, not on a copy. Duplicate the page before a big reorganisation.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam",
+            "icon": "confirm"
           }
         ],
         "pitfalls": [
           {
             "title": {
-              "fr": "Un tableau modifié pour de bon",
-              "en": "A board really changed"
-            },
-            "fr": "Les changements s'appliquent directement dans ton tableau FigJam, pas sur une copie.",
-            "en": "Changes apply directly in your FigJam board, not on a copy.",
-            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam",
-            "icon": "confirm",
-            "workaround": {
-              "fr": "Duplique la page avant une grosse réorganisation.",
-              "en": "Duplicate the page before a big reorganisation."
-            }
-          },
-          {
-            "title": {
-              "fr": "Un fichier en lecture seule",
-              "en": "A read-only file"
+              "fr": "L'assistant ne peut rien changer ?",
+              "en": "Can't the assistant change anything?"
             },
             "fr": "Sans droit de modification sur le fichier, l'assistant peut lire le tableau mais pas le changer.",
             "en": "Without edit access to the file, the assistant can read the board but not change it.",
@@ -16099,6 +16093,7 @@
           }
         ]
       },
+      "audience": "everyone",
       "host_name": "Figma"
     },
     {
@@ -16407,22 +16402,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Les crédits IA",
-              "en": "AI credits"
-            },
-            "fr": "Générer une image ou une illustration consomme des crédits IA de Figma. L'assistant te le signale ensuite.",
-            "en": "Generating an image or an illustration uses Figma AI credits. The assistant tells you afterwards.",
-            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides",
-            "icon": "credits",
-            "workaround": {
-              "fr": "Demande-lui de réutiliser d'abord les images de ton deck ou de ta marque.",
-              "en": "Ask it to reuse your deck's or your brand's images first."
-            }
-          },
-          {
-            "title": {
-              "fr": "Un fichier en lecture seule",
-              "en": "A read-only file"
+              "fr": "L'assistant ne peut rien changer ?",
+              "en": "Can't the assistant change anything?"
             },
             "fr": "Sans droit de modification sur le fichier, l'assistant peut lire le deck mais pas le changer.",
             "en": "Without edit access to the file, the assistant can read the deck but not change it.",
@@ -16445,6 +16426,7 @@
           }
         ]
       },
+      "audience": "everyone",
       "host_name": "Figma"
     },
     {
@@ -17501,8 +17483,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Une page au mauvais endroit",
-              "en": "A page in the wrong place"
+              "fr": "Page au mauvais endroit ?",
+              "en": "Page in the wrong place?"
             },
             "fr": "Sans destination précise, la page peut atterrir dans une zone que d'autres voient.",
             "en": "Without a precise destination, the page can land in an area others can see.",
@@ -18058,8 +18040,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Un scan illisible",
-              "en": "An unreadable scan"
+              "fr": "Le scan est mal lu ?",
+              "en": "Is the scan misread?"
             },
             "fr": "Sur un scan flou ou penché, la lecture du texte se trompe, surtout sur les chiffres.",
             "en": "On a blurry or tilted scan, text reading makes mistakes, especially on figures.",
@@ -18407,8 +18389,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Les polices rares",
-              "en": "Unusual fonts"
+              "fr": "Une police s'affiche mal ?",
+              "en": "Does a font display badly?"
             },
             "fr": "Certaines polices (Georgia, Impact…) sont difficiles à vérifier. L'aperçu de contrôle peut ne pas montrer ce que verra le client.",
             "en": "Some fonts (Georgia, Impact…) are hard to check: the check preview may not show what the client sees.",
@@ -18827,8 +18809,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Des chiffres estimés",
-              "en": "Estimated figures"
+              "fr": "Les chiffres sont approximatifs ?",
+              "en": "Are the figures approximate?"
             },
             "fr": "Sans outil connecté, l'assistant s'appuie sur des recherches web : les volumes sont des ordres de grandeur.",
             "en": "Without a connected tool, the assistant relies on web searches: volumes are orders of magnitude.",
@@ -19295,13 +19277,23 @@
             "en": "Ask for the report's export to send it to your client or file it in their folder.",
             "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
             "icon": "copy"
+          },
+          {
+            "title": {
+              "fr": "Trie les recommandations",
+              "en": "Sort the recommendations"
+            },
+            "fr": "Les recommandations comparent le site aux bonnes pratiques de Webflow, pas à ton client. Garde ce qui compte pour lui.",
+            "en": "The recommendations compare the site with Webflow's best practices, not with your client. Keep what matters for them.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
+            "icon": "refine"
           }
         ],
         "pitfalls": [
           {
             "title": {
-              "fr": "Seulement tes sites",
-              "en": "Only your sites"
+              "fr": "Un site manque dans l'audit ?",
+              "en": "Is a site missing?"
             },
             "fr": "L'audit part de la liste des sites accessibles à ton compte. Un site auquel tu n'as pas accès n'y figure pas.",
             "en": "The audit starts from the list of sites your account can reach. A site you cannot access is not in it.",
@@ -19310,20 +19302,6 @@
             "workaround": {
               "fr": "Vérifie dans Webflow que ton compte a bien accès au site.",
               "en": "Check in Webflow that your account has access to the site."
-            }
-          },
-          {
-            "title": {
-              "fr": "Une liste à trier",
-              "en": "A list to sort"
-            },
-            "fr": "Les recommandations comparent le site aux bonnes pratiques de Webflow. Elles ne connaissent pas ton client.",
-            "en": "The recommendations compare the site with Webflow's best practices. They do not know your client.",
-            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
-            "icon": "refine",
-            "workaround": {
-              "fr": "Garde ce qui compte pour ce client et laisse le reste.",
-              "en": "Keep what matters for this client and leave the rest."
             }
           }
         ],
@@ -19338,6 +19316,7 @@
           }
         ]
       },
+      "audience": "everyone",
       "host_name": "Webflow"
     },
     {
@@ -19537,8 +19516,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Un skill qui veut tout faire",
-              "en": "A skill doing everything"
+              "fr": "Le skill marche mal ?",
+              "en": "Does the skill work badly?"
             },
             "fr": "Un skill qui veut tout faire marche mal. Les meilleurs se concentrent sur une seule tâche.",
             "en": "A skill that tries to do everything works poorly. The best ones focus on a single task.",
@@ -19954,8 +19933,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Un format d'entreprise",
-              "en": "A corporate format"
+              "fr": "La trame est trop lourde ?",
+              "en": "Is the template too heavy?"
             },
             "fr": "La trame vise une équipe avec des responsables par tâche, trop lourde pour une mission en solo.",
             "en": "The frame targets a team with an owner per task, too heavy for a solo assignment.",
@@ -20919,8 +20898,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Un thème pas à la charte",
-              "en": "A theme off brand"
+              "fr": "Mauvaises couleurs ?",
+              "en": "Not your client's colours?"
             },
             "fr": "Un thème prêt à l'emploi n'a pas les couleurs exactes de ton client.",
             "en": "A ready-made theme does not carry your client's exact colours.",
@@ -21392,13 +21371,23 @@
             "en": "If many images look alike, ask for a common naming pattern: category, then description.",
             "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
             "icon": "copy"
+          },
+          {
+            "title": {
+              "fr": "Applique par petits lots",
+              "en": "Apply in small batches"
+            },
+            "fr": "Les noms et les textes changent dans les ressources du site, et le skill propose d'annuler juste après. Applique d'abord quelques images.",
+            "en": "Names and texts change in the site's assets, and the skill offers to undo right after. Apply a few images first.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
+            "icon": "confirm"
           }
         ],
         "pitfalls": [
           {
             "title": {
-              "fr": "Un texte trop général",
-              "en": "Text that is too general"
+              "fr": "Texte alternatif trop vague ?",
+              "en": "Is the alt text too vague?"
             },
             "fr": "L'assistant décrit ce qu'il voit, pas ton intention. Un texte alternatif peut rester trop vague.",
             "en": "The assistant describes what it sees, not what you intend. Alt text can stay too vague.",
@@ -21407,20 +21396,6 @@
             "workaround": {
               "fr": "Relis les textes signalés comme vagues et réécris-les avec ton contexte.",
               "en": "Reread the texts flagged as vague and rewrite them with your context."
-            }
-          },
-          {
-            "title": {
-              "fr": "Des changements en masse",
-              "en": "Bulk changes"
-            },
-            "fr": "Les noms et les textes changent dans les ressources du site. Le skill propose d'annuler juste après l'application.",
-            "en": "Names and texts change in the site's assets. The skill offers to undo right after applying.",
-            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
-            "icon": "confirm",
-            "workaround": {
-              "fr": "Applique d'abord quelques images, vérifie le site, puis continue.",
-              "en": "Apply a few images first, check the site, then carry on."
             }
           }
         ],
@@ -21435,6 +21410,7 @@
           }
         ]
       },
+      "audience": "everyone",
       "host_name": "Webflow"
     },
     {
@@ -21842,8 +21818,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Des conseils trop généraux",
-              "en": "Advice that is too general"
+              "fr": "Les conseils sont trop généraux ?",
+              "en": "Is the advice too general?"
             },
             "fr": "Le skill s'appuie sur la structure lue et sur tes réponses. Un site peu décrit donne des conseils généraux.",
             "en": "The skill relies on the structure it reads and your answers. A poorly described site gets general advice.",
@@ -21856,8 +21832,8 @@
           },
           {
             "title": {
-              "fr": "Un forfait trop juste",
-              "en": "A plan that is too tight"
+              "fr": "La structure dépasse ton forfait ?",
+              "en": "Does the structure exceed your plan?"
             },
             "fr": "Les limites du forfait Webflow peuvent bloquer une structure idéale. Le skill les regarde, la décision reste à toi.",
             "en": "Webflow plan limits can block an ideal structure. The skill looks at them, the decision stays yours.",
@@ -21880,6 +21856,7 @@
           }
         ]
       },
+      "audience": "everyone",
       "host_name": "Webflow"
     },
     {
@@ -22762,27 +22739,23 @@
             "en": "The skill asks whether to publish right away. Say no to reread the items in Webflow first.",
             "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker",
             "icon": "draft"
+          },
+          {
+            "title": {
+              "fr": "Relis avant « toutes »",
+              "en": "Reread before “all”"
+            },
+            "fr": "De vrais changements s'appliquent à tes pages et à ton CMS. La publication n'a lieu que si tu l'acceptes : relis la liste avant de répondre « toutes ».",
+            "en": "Real changes apply to your pages and CMS. Publishing only happens if you accept: read the list before answering “all”.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker",
+            "icon": "confirm"
           }
         ],
         "pitfalls": [
           {
             "title": {
-              "fr": "Des vrais changements",
-              "en": "Real changes"
-            },
-            "fr": "Les corrections modifient tes pages et ton CMS. La publication n'a lieu que si tu l'acceptes.",
-            "en": "The fixes change your pages and CMS. Publishing only happens if you accept.",
-            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker",
-            "icon": "confirm",
-            "workaround": {
-              "fr": "Relis la liste des corrections avant de répondre « toutes ».",
-              "en": "Read the list of fixes before answering “all”."
-            }
-          },
-          {
-            "title": {
-              "fr": "Les cas à la main",
-              "en": "Manual cases"
+              "fr": "Un lien n'est pas corrigé ?",
+              "en": "Is a link left unfixed?"
             },
             "fr": "Certains liens demandent un contrôle humain. Le skill les met à part au lieu de les corriger seul.",
             "en": "Some links need a human check. The skill sets them aside instead of fixing them alone.",
@@ -22805,6 +22778,7 @@
           }
         ]
       },
+      "audience": "everyone",
       "host_name": "Webflow"
     },
     {
@@ -22867,17 +22841,17 @@
       ],
       "advice": {
         "verdict": {
-          "fr": "Une coquille en ligne un vendredi soir, on connaît : ce skill remet une pause avant le bouton. Récapitulatif des changements, puis ton « oui », sinon rien ne part.",
-          "en": "A typo live on a Friday night, we know the feeling: this skill puts a pause back before the button. A recap of the changes, then your yes, or nothing goes out.",
+          "fr": "Une coquille en ligne un vendredi soir, on connaît : ce skill remet une pause avant le bouton. Il récapitule les changements et ne publie que si tu écris « publish ».",
+          "en": "A typo live on a Friday night, we know the feeling: this skill puts a pause back before the button. It recaps the changes and only publishes if you type “publish”.",
           "source": "https://developers.webflow.com/mcp/reference/skills"
         },
         "what": {
-          "fr": "Quand tu demandes à ton assistant de publier ton site Webflow, il te montre d'abord ce qui a changé et ne publie qu'après ton accord. Plus de mise en ligne qui part sans relecture.",
-          "en": "When you ask your assistant to publish your Webflow site, it first shows what changed and only publishes once you agree. No more going live without a last look."
+          "fr": "Quand tu demandes à ton assistant de publier ton site Webflow, il te montre d'abord ce qui a changé. Il ne publie qu'après ton mot « publish ».",
+          "en": "When you ask your assistant to publish your Webflow site, it first shows what changed. It only publishes after you type “publish”."
         },
         "verify": {
-          "fr": "Demande à ton assistant « Publie mon site » : il doit d'abord montrer les changements et attendre ton accord.",
-          "en": "Ask your assistant to publish your site: it should first show the changes and wait for your approval."
+          "fr": "Demande « Publie mon site » : il doit montrer les changements et attendre que tu écrives « publish ».",
+          "en": "Ask “Publish my site”: it should show the changes and wait for you to type “publish”."
         },
         "for": {
           "fr": "Tu publies des modifications de site pour tes clients et veux les relire avant qu'elles partent.",
@@ -22888,8 +22862,8 @@
           "en": "You want an audit of your site: this skill only prepares the publish."
         },
         "origin": {
-          "label": "Dépôt GitHub de Webflow",
-          "url": "https://github.com/webflow/webflow-skills"
+          "label": "Dépôt GitHub de Webflow : skills/safe-publish",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/safe-publish"
         },
         "contains": [
           {
@@ -22897,22 +22871,22 @@
             "en": "Show you what changed since the last publish."
           },
           {
-            "fr": "Lancer des contrôles avant la mise en ligne.",
-            "en": "Run checks before going live."
+            "fr": "Lancer des contrôles avant la mise en ligne, brouillons CMS compris.",
+            "en": "Run checks before going live, CMS drafts included."
           },
           {
-            "fr": "Attendre ta confirmation explicite avant de publier.",
-            "en": "Wait for your explicit confirmation before publishing."
+            "fr": "Te laisser choisir où publier : sous-domaine Webflow, domaines personnalisés, ou les deux.",
+            "en": "Let you choose where to publish: Webflow subdomain, custom domains, or both."
           },
           {
-            "fr": "Laisser ta configuration MCP telle quelle.",
-            "en": "Leave your MCP configuration as it is."
+            "fr": "Attendre que tu écrives « publish », puis vérifier le site et noter l'heure de publication.",
+            "en": "Wait for you to type “publish”, then check the site and note the publish time."
           }
         ],
         "limits": [
           {
-            "fr": "La page ne détaille pas la liste de ses contrôles avant publication.",
-            "en": "The docs do not list its pre-publish checks in detail."
+            "fr": "Il ne réessaie pas tout seul si la publication échoue : il te le dit.",
+            "en": "It does not retry on its own if publishing fails: it tells you."
           },
           {
             "fr": "Ne fonctionne qu'avec un agent compatible et le serveur MCP Webflow configuré.",
@@ -22961,7 +22935,7 @@
             },
             "fr": "Le plan liste ce qui a changé : relis-le comme une dernière correction de ce qui va partir.",
             "en": "The plan lists what changed: read it as a final proofread of what is about to go out.",
-            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/safe-publish",
             "icon": "approve"
           },
           {
@@ -22971,15 +22945,25 @@
             },
             "fr": "La confirmation est la dernière barrière : un oui donné sans lire le plan ne la sert pas.",
             "en": "Confirmation is the last barrier: a yes given without reading the plan defeats it.",
-            "source": "https://developers.webflow.com/mcp/reference/skills",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/safe-publish",
+            "icon": "confirm"
+          },
+          {
+            "title": {
+              "fr": "Écris publish, pas oui",
+              "en": "Type publish, not yes"
+            },
+            "fr": "Pour publier, tu dois écrire le mot « publish ». Un simple « oui » ou « ok » ne déclenche rien.",
+            "en": "To publish, you must type the word “publish”. A plain “yes” or “ok” triggers nothing.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/safe-publish",
             "icon": "confirm"
           }
         ],
         "pitfalls": [
           {
             "title": {
-              "fr": "Sans serveur MCP, rien ne part",
-              "en": "No MCP server, nothing goes out"
+              "fr": "Rien ne se publie ?",
+              "en": "Nothing gets published?"
             },
             "fr": "Sans le serveur MCP Webflow configuré, le skill ne peut ni lire le site ni le publier.",
             "en": "Without the Webflow MCP server configured, the skill cannot read the site or publish it.",
@@ -22989,6 +22973,20 @@
             },
             "source": "https://developers.webflow.com/mcp/reference/skills",
             "icon": "link"
+          },
+          {
+            "title": {
+              "fr": "Un brouillon reste absent ?",
+              "en": "A draft stays offline?"
+            },
+            "fr": "Les éléments CMS en brouillon ne partent pas, sauf si tu les inclus. Le skill te les signale avant la publication.",
+            "en": "CMS draft items do not go out unless you include them. The skill flags them before publishing.",
+            "workaround": {
+              "fr": "Lis la liste des brouillons dans le plan, puis demande à les inclure si besoin.",
+              "en": "Read the drafts list in the plan, then ask to include them if needed."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/safe-publish",
+            "icon": "draft"
           }
         ],
         "sources": [
@@ -22999,6 +22997,10 @@
           {
             "label": "Dépôt GitHub de Webflow",
             "url": "https://github.com/webflow/webflow-skills"
+          },
+          {
+            "label": "Webflow — skill safe-publish",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/safe-publish"
           }
         ],
         "intro": {
@@ -23032,6 +23034,93 @@
           }
         ]
       },
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [
+          "WebFetch"
+        ],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 75,
+        "grade": "B"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-05-09",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-safe-publish/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/safe-publish/SKILL.md",
+        "license": "MIT",
+        "lines": 534
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/safe-publish"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 313,
+        "first_seen": "2026-01-21",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/safe-publish/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/safe-publish/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/safe-publish/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Publier ton site Webflow sans risque",
+        "en": "Publish your Webflow site safely"
+      },
+      "audience": "everyone",
+      "provenance": "vendor",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "webflow",
+      "layout": "directory",
+      "risk": {
+        "level": "network",
+        "fr": "Il met ton site en ligne : lis le plan avant d'écrire « publish ».",
+        "en": "It puts your site live: read the plan before you type “publish”."
+      },
+      "summary_points": [
+        {
+          "fr": "Il montre ce qui a changé depuis la dernière mise en ligne : pages et éléments CMS.",
+          "en": "It shows what changed since the last publish: pages and CMS items."
+        },
+        {
+          "fr": "Il signale les brouillons qui ne partiront pas et les points à corriger.",
+          "en": "It flags the drafts that will not go out and the points to fix."
+        },
+        {
+          "fr": "Il ne publie que si tu écris « publish », jamais sur un simple « oui ».",
+          "en": "It only publishes if you type “publish”, never on a plain “yes”."
+        }
+      ],
       "host_name": "Webflow"
     },
     {
@@ -23428,8 +23517,8 @@
         "pitfalls": [
           {
             "title": {
-              "fr": "Les fonctions récentes d'Excel",
-              "en": "Recent Excel functions"
+              "fr": "Une cellule n'affiche aucune valeur ?",
+              "en": "Does a cell show no value?"
             },
             "fr": "Les fonctions comme XLOOKUP, FILTER ou LET n'ont pas de valeur affichée avant l'ouverture dans Excel.",
             "en": "Functions like XLOOKUP, FILTER or LET show no value until the file is opened in Excel.",

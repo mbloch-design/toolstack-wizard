@@ -214,8 +214,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Des chiffres estimés",
-          "en": "Estimated figures"
+          "fr": "Les chiffres sont approximatifs ?",
+          "en": "Are the figures approximate?"
         },
         "fr": "Sans outil connecté, l'assistant s'appuie sur des recherches web : les volumes sont des ordres de grandeur.",
         "en": "Without a connected tool, the assistant relies on web searches: volumes are orders of magnitude.",

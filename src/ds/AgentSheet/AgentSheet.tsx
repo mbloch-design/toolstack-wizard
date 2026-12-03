@@ -557,7 +557,7 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, lin
   const sources = [...skill.sources, ...(advice?.sources ?? []).filter((x) => !skill.sources.some((y) => y.url === x.url))];
   const everyone = forEveryone(skill);
   const a = skill.analysis;
-  const level = safetyLevel(a);
+  const level = safetyLevel(a, skill.metrics?.audits);
   const hasSource = Boolean(skill.skill_md);
   const points = skill.summary_points ?? advice?.contains?.slice(0, 3) ?? [];
   const tryText = advice?.situations?.[0] ? say(lang, advice.situations[0].ask) : skill.example ? say(lang, skill.example) : "";
@@ -726,13 +726,15 @@ function SkillFiles({ skill, lang }: { skill: SkillSheet; lang: Lang }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const md = skill.skill_md;
   if (!md) return null;
+  // « scripts compris » only when the folder holds scripts (the analysis found some).
+  const hasScripts = (skill.analysis?.scripts ?? []).length > 0;
   return (
     <div className={styles.skillFiles}>
       <div className={styles.buttonRow}>
         <ClipboardButton variant="raised" value={() => fetch(md.path).then((r) => r.text())} label={t("Copier le SKILL.md", "Copy the SKILL.md")} done={t("Copié", "Copied")} />
         {md.zip && <FileButton variant="raised" href={md.zip.path} label={t("Télécharger le skill", "Download the skill")} meta={`ZIP · ${formatBytes(md.zip.bytes, lang)}`} />}
       </div>
-      <p className={styles.meta}>{t(`Licence ${md.license} : copie et partage permis. Le ZIP contient le dossier entier, scripts compris ; pour Claude.ai, importe-le puis active-le dans Customize > Skills.`, `${md.license} licence: copying and sharing allowed. The ZIP holds the whole folder, scripts included; for Claude.ai, import it then turn it on in Customize > Skills.`)}</p>
+      <p className={styles.meta}>{t(`Licence ${md.license} : copie et partage permis. Le ZIP contient le dossier entier${hasScripts ? ", scripts compris" : ""} ; pour Claude.ai, importe-le puis active-le dans Personnaliser > Compétences.`, `${md.license} licence: copying and sharing allowed. The ZIP holds the whole folder${hasScripts ? ", scripts included" : ""}; for Claude.ai, import it then turn it on in Customize > Skills.`)}</p>
     </div>
   );
 }
@@ -812,12 +814,14 @@ function SkillEssentials({ skill, lang, linkedTool }: { skill: SkillSheet; lang:
   const m = skill.metrics!;
   const v = skill.vitality;
   const a = skill.analysis;
-  const level = safetyLevel(a);
+  const level = safetyLevel(a, skill.metrics?.audits);
   const licence = a?.license.id && a.license.id !== "unknown" ? a.license.id : undefined;
   const updated = useUpdated(v?.last_update ?? skill.checked_on ?? skill.verified_on, lang);
   const SAFE_SENTENCE: Record<string, [string, string]> = {
     safe: ["Il ne lance rien sur ton ordinateur.", "It runs nothing on your computer."],
-    review: ["Il fabrique le fichier sur ton ordinateur. Relis-le avant de l'envoyer.", "It builds the file on your computer. Read it before you send it."],
+    review: a && a.scripts.length + a.packages.length === 0
+      ? ["Un service d'analyse a signalé une alerte. Lis ses raisons avant de l'utiliser.", "An analysis service raised an alert. Read its reasons before you use it."]
+      : ["Il fabrique le fichier sur ton ordinateur. Relis-le avant de l'envoyer.", "It builds the file on your computer. Read it before you send it."],
     careful: ["Il va sur internet : vérifie avant de l'utiliser.", "It goes on the internet: check before you use it."],
   };
   const users = m.installs >= MIN_INSTALLS_SHOWN ? Math.round(m.installs / 1000) * 1000 : 0;
@@ -1066,7 +1070,7 @@ function SkillAnalysis({ skill, lang, plain = false }: { skill: SkillSheet; lang
     { id: "license", label: t("Licence", "Licence"), value: a.license.redistribute ? t(`${a.license.id} : copie et partage permis.`, `${a.license.id}: copying and sharing allowed.`) : t(`${a.license.id} : pas de redistribution assurée.`, `${a.license.id}: redistribution not assured.`) },
   ];
   const ok: Record<string, boolean> = { scripts: a.scripts.length === 0, packages: a.packages.length === 0, network: a.network.length === 0, license: a.license.redistribute };
-  const level = safetyLevel(a);
+  const level = safetyLevel(a, skill.metrics?.audits);
   return <>
     <dl className={styles.cues} data-plain={plain || undefined}>
       {rows.map((row) => <div key={row.id} className={styles.cue}><dt className={styles.cueLabel}>{row.label}</dt><dd className={styles.cueValue} data-ok={ok[row.id] ? "yes" : "no"}>{ok[row.id] ? <Check size={16} strokeWidth={1.5} aria-label={t("Rien à signaler", "Nothing to flag")} role="img" /> : <ShieldAlert size={16} strokeWidth={1.5} aria-label={t("À relire", "Worth a look")} role="img" />} {row.value}</dd></div>)}

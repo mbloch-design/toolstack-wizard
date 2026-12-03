@@ -208,8 +208,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Les polices rares",
-          "en": "Unusual fonts"
+          "fr": "Une police s'affiche mal ?",
+          "en": "Does a font display badly?"
         },
         "fr": "Certaines polices (Georgia, Impact…) sont difficiles à vérifier. L'aperçu de contrôle peut ne pas montrer ce que verra le client.",
         "en": "Some fonts (Georgia, Impact…) are hard to check: the check preview may not show what the client sees.",

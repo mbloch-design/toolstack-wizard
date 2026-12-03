@@ -304,22 +304,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Les crédits IA",
-          "en": "AI credits"
-        },
-        "fr": "Générer une image ou une illustration consomme des crédits IA de Figma. L'assistant te le signale ensuite.",
-        "en": "Generating an image or an illustration uses Figma AI credits. The assistant tells you afterwards.",
-        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides",
-        "icon": "credits",
-        "workaround": {
-          "fr": "Demande-lui de réutiliser d'abord les images de ton deck ou de ta marque.",
-          "en": "Ask it to reuse your deck's or your brand's images first."
-        }
-      },
-      {
-        "title": {
-          "fr": "Un fichier en lecture seule",
-          "en": "A read-only file"
+          "fr": "L'assistant ne peut rien changer ?",
+          "en": "Can't the assistant change anything?"
         },
         "fr": "Sans droit de modification sur le fichier, l'assistant peut lire le deck mais pas le changer.",
         "en": "Without edit access to the file, the assistant can read the deck but not change it.",
@@ -341,5 +327,6 @@
         "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
       }
     ]
-  }
+  },
+  "audience": "everyone"
 }

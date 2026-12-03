@@ -206,8 +206,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Une faute dans un numéro",
-          "en": "A slip in a number"
+          "fr": "Un numéro est faux ?",
+          "en": "Is a number wrong?"
         },
         "fr": "Une date ou un numéro de téléphone faux sur un flyer imprimé coûte cher à corriger.",
         "en": "A wrong date or phone number on a printed flyer is costly to fix.",

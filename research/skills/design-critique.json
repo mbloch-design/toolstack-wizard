@@ -206,8 +206,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Un avis trop général",
-          "en": "Feedback too general"
+          "fr": "L'avis est trop général ?",
+          "en": "Is the feedback too general?"
         },
         "fr": "Sans contexte, l'assistant donne un avis qui pourrait valoir pour n'importe quelle maquette.",
         "en": "Without context, the assistant gives an opinion that could fit any mock-up.",

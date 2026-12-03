@@ -92,7 +92,7 @@ const skillsIndex = skills.map((k) => ({
   listed: (k.audience === "everyone" || !(k.install ?? []).length) && Boolean(k.analysis),
   // Nothing to install at all (it ships with the server) versus steps a non-developer follows.
   installless: !(k.install ?? []).length,
-  ...(safetyLevel(k.analysis) ? { safety: safetyLevel(k.analysis) } : {}), ...(k.advice ? { for: k.advice.for, tagline: k.advice.tagline, recommended: true } : {}), checked_on: k.checked_on ?? k.verified_on,
+  ...(safetyLevel(k.analysis, k.metrics?.audits) ? { safety: safetyLevel(k.analysis, k.metrics?.audits) } : {}), ...(k.advice ? { for: k.advice.for, tagline: k.advice.tagline, recommended: true } : {}), checked_on: k.checked_on ?? k.verified_on,
 }));
 
 const bySlug = new Map(servers.map((s) => [s.slug, s]));

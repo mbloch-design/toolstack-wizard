@@ -195,8 +195,8 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Un skill qui veut tout faire",
-          "en": "A skill doing everything"
+          "fr": "Le skill marche mal ?",
+          "en": "Does the skill work badly?"
         },
         "fr": "Un skill qui veut tout faire marche mal. Les meilleurs se concentrent sur une seule tâche.",
         "en": "A skill that tries to do everything works poorly. The best ones focus on a single task.",

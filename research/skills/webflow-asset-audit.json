@@ -278,13 +278,23 @@
         "en": "If many images look alike, ask for a common naming pattern: category, then description.",
         "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
         "icon": "copy"
+      },
+      {
+        "title": {
+          "fr": "Applique par petits lots",
+          "en": "Apply in small batches"
+        },
+        "fr": "Les noms et les textes changent dans les ressources du site, et le skill propose d'annuler juste après. Applique d'abord quelques images.",
+        "en": "Names and texts change in the site's assets, and the skill offers to undo right after. Apply a few images first.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
+        "icon": "confirm"
       }
     ],
     "pitfalls": [
       {
         "title": {
-          "fr": "Un texte trop général",
-          "en": "Text that is too general"
+          "fr": "Texte alternatif trop vague ?",
+          "en": "Is the alt text too vague?"
         },
         "fr": "L'assistant décrit ce qu'il voit, pas ton intention. Un texte alternatif peut rester trop vague.",
         "en": "The assistant describes what it sees, not what you intend. Alt text can stay too vague.",
@@ -293,20 +303,6 @@
         "workaround": {
           "fr": "Relis les textes signalés comme vagues et réécris-les avec ton contexte.",
           "en": "Reread the texts flagged as vague and rewrite them with your context."
-        }
-      },
-      {
-        "title": {
-          "fr": "Des changements en masse",
-          "en": "Bulk changes"
-        },
-        "fr": "Les noms et les textes changent dans les ressources du site. Le skill propose d'annuler juste après l'application.",
-        "en": "Names and texts change in the site's assets. The skill offers to undo right after applying.",
-        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
-        "icon": "confirm",
-        "workaround": {
-          "fr": "Applique d'abord quelques images, vérifie le site, puis continue.",
-          "en": "Apply a few images first, check the site, then carry on."
         }
       }
     ],
@@ -320,5 +316,6 @@
         "url": "https://developers.webflow.com/mcp/reference/skills"
       }
     ]
-  }
+  },
+  "audience": "everyone"
 }

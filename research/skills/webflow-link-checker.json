@@ -278,27 +278,23 @@
         "en": "The skill asks whether to publish right away. Say no to reread the items in Webflow first.",
         "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker",
         "icon": "draft"
+      },
+      {
+        "title": {
+          "fr": "Relis avant « toutes »",
+          "en": "Reread before “all”"
+        },
+        "fr": "De vrais changements s'appliquent à tes pages et à ton CMS. La publication n'a lieu que si tu l'acceptes : relis la liste avant de répondre « toutes ».",
+        "en": "Real changes apply to your pages and CMS. Publishing only happens if you accept: read the list before answering “all”.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker",
+        "icon": "confirm"
       }
     ],
     "pitfalls": [
       {
         "title": {
-          "fr": "Des vrais changements",
-          "en": "Real changes"
-        },
-        "fr": "Les corrections modifient tes pages et ton CMS. La publication n'a lieu que si tu l'acceptes.",
-        "en": "The fixes change your pages and CMS. Publishing only happens if you accept.",
-        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker",
-        "icon": "confirm",
-        "workaround": {
-          "fr": "Relis la liste des corrections avant de répondre « toutes ».",
-          "en": "Read the list of fixes before answering “all”."
-        }
-      },
-      {
-        "title": {
-          "fr": "Les cas à la main",
-          "en": "Manual cases"
+          "fr": "Un lien n'est pas corrigé ?",
+          "en": "Is a link left unfixed?"
         },
         "fr": "Certains liens demandent un contrôle humain. Le skill les met à part au lieu de les corriger seul.",
         "en": "Some links need a human check. The skill sets them aside instead of fixing them alone.",
@@ -320,5 +316,6 @@
         "url": "https://developers.webflow.com/mcp/reference/skills"
       }
     ]
-  }
+  },
+  "audience": "everyone"
 }

@@ -259,27 +259,23 @@
         "en": "Ask it to read the board before changing it. It then spots the pages and sections that already exist.",
         "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam",
         "icon": "refine"
+      },
+      {
+        "title": {
+          "fr": "Duplique avant de réorganiser",
+          "en": "Duplicate before reorganising"
+        },
+        "fr": "Les changements s'appliquent directement dans ton tableau, pas sur une copie. Duplique la page avant une grosse réorganisation.",
+        "en": "Changes apply directly in your board, not on a copy. Duplicate the page before a big reorganisation.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam",
+        "icon": "confirm"
       }
     ],
     "pitfalls": [
       {
         "title": {
-          "fr": "Un tableau modifié pour de bon",
-          "en": "A board really changed"
-        },
-        "fr": "Les changements s'appliquent directement dans ton tableau FigJam, pas sur une copie.",
-        "en": "Changes apply directly in your FigJam board, not on a copy.",
-        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam",
-        "icon": "confirm",
-        "workaround": {
-          "fr": "Duplique la page avant une grosse réorganisation.",
-          "en": "Duplicate the page before a big reorganisation."
-        }
-      },
-      {
-        "title": {
-          "fr": "Un fichier en lecture seule",
-          "en": "A read-only file"
+          "fr": "L'assistant ne peut rien changer ?",
+          "en": "Can't the assistant change anything?"
         },
         "fr": "Sans droit de modification sur le fichier, l'assistant peut lire le tableau mais pas le changer.",
         "en": "Without edit access to the file, the assistant can read the board but not change it.",
@@ -301,5 +297,6 @@
         "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
       }
     ]
-  }
+  },
+  "audience": "everyone"
 }

@@ -456,11 +456,12 @@ export function validateAiStacks(table, servers, skills) {
 }
 
 /** R4 (26/11/2026): the security level in words, from the script analysis alone (the same rule as safetyLevel in src/lib/agents.ts; the licence never changes the level). */
-export function safetyLevel(analysis) {
+export function safetyLevel(analysis, audits) {
   if (!analysis) return undefined;
   // Licence is not safety: a missing or indirect licence only means no copy or ZIP of ours (shown on the licence line).
   if ((analysis.network ?? []).length > 0) return "careful";
-  if ((analysis.scripts ?? []).length > 0 || (analysis.packages ?? []).length > 0) return "review";
+  // A third-party audit that warns or fails (skills.sh) forbids « safe »: at least « review ».
+  if ((analysis.scripts ?? []).length > 0 || (analysis.packages ?? []).length > 0 || (audits ?? []).some((audit) => audit.result !== "pass")) return "review";
   return "safe";
 }
 
