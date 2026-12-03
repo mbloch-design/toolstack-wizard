@@ -255,7 +255,7 @@ export function SkillKitView({ lang, kit, first, next, link, reportHref, mcpBloc
 }
 
 
-export type HubCategory = { id: string; title: Pair; lead: Pair; count: number };
+export type HubCategory = { id: string; title: Pair; lead: Pair; count: number; /** Some of its skills sit behind the developers filter: the link opens the list with it on. */ dev?: boolean };
 
 /** « 1 skill », « 3 skills »: the plural agrees. */
 const skillCount = (n: number) => `${n} skill${n === 1 ? "" : "s"}`;
@@ -356,7 +356,7 @@ export function SkillsHubView({ lang, categories, link, onSearch, command, share
           </div>
           <ul className={styles.hubCats}>
             {categories.map((cat, index) => (
-              <li key={cat.id}>{link(`/skills/all?category=${cat.id}`, styles.hubCat, <>
+              <li key={cat.id}>{link(`/skills/all?category=${cat.id}${cat.dev ? "&dev=1" : ""}`, styles.hubCat, <>
                 {CAT_SCENE[cat.id] ? <SituationArt scene={CAT_SCENE[cat.id]} height={80} /> : <SkillMark size={32} icon={CAT_ICON[cat.id] ?? <FileText />} palette={PALETTE[index % PALETTE.length]} />}
                 <span className={styles.hubCatName}>{say(lang, cat.title)}<sup className={styles.hubCatCount} aria-label={skillCount(cat.count)}>{cat.count}</sup></span>
               </>)}</li>

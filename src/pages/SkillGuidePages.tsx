@@ -59,8 +59,11 @@ export const SkillsHubPage = () => {
   const seo = agentsIndexSeo("skills", lang, { servers: catalog.servers as never, skills: SKILLS });
   useGuideSeo(seo, AGENTS_JSONLD_ID, lang);
   const inCategory = (cat: ListCategory, skill: ListSkill) => cat.skills.includes(skill.slug) || (skill.category !== null && cat.legacy.includes(skill.category));
-  // The home counts only the skills shown by default (nothing to code or install, and analysed): the others live in the list, behind a filter.
-  const categories: HubCategory[] = CATEGORIES.map((cat) => ({ id: cat.id, title: cat.title, lead: cat.lead, count: INDEX.filter((skill) => skill.listed !== false && inCategory(cat, skill)).length })).filter((cat) => cat.count > 0);
+  // Every category, with all its skills: the link turns the developers filter on when some of them sit behind it, so the list shows the same number.
+  const categories: HubCategory[] = CATEGORIES.map((cat) => {
+    const all = INDEX.filter((skill) => inCategory(cat, skill));
+    return { id: cat.id, title: cat.title, lead: cat.lead, count: all.length, dev: all.some((skill) => skill.listed === false) };
+  }).filter((cat) => cat.count > 0);
   // « Recommandés pour commencer »: the analysed skills for everyone, the documents first, at most six.
   const recommended = shownSkills(INDEX).slice(0, 6);
   return (
