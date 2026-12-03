@@ -119,11 +119,11 @@ export const Entry: Story = {
   render: (_args, context) => <AiToolsGuideView lang={context.globals.lang} link={link} reportHref="/fr/contact" />,
   play: async ({ canvas, canvasElement, globals }) => {
     const fr = globals.lang !== "en";
-    await expect(chapters(canvasElement)).toEqual(["head", "base", "add", "act", "dev", "compare", "start", "faq", "annex"]);
+    await expect(chapters(canvasElement)).toEqual(["head", "base", "add", "act", "dev", "names", "changes", "compare", "start", "faq", "annex"]);
     await assertHeadings(canvasElement);
     await expect(canvas.getByRole("heading", { level: 1, name: fr ? "Les outils IA, en clair" : "AI tools, plainly" })).toBeVisible();
     // Ten words, each with an example and when to use it.
-    await expect(canvasElement.querySelectorAll("[data-chapter=base] li, [data-chapter=add] li, [data-chapter=act] li, [data-chapter=dev] li")).toHaveLength(10);
+    await expect(canvasElement.querySelectorAll("[data-chapter=base] section, [data-chapter=add] section, [data-chapter=act] section, [data-chapter=dev] section")).toHaveLength(14);
     await expect(canvasElement.querySelectorAll("[data-chapter=start] ol > li")).toHaveLength(4);
   },
 };

@@ -3516,3 +3516,149 @@
 .controlWarnings > * {
   margin: 0;
 }
+
+/* « Ce qui a changé en 2026 »: oldest to newest. Narrow, the steps hang from a rail on the left; from 760px, the rail
+   runs across the chapter and the seven steps share its width. No sideways scroll: every step stays in view. */
+.timeline {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.timelineItem {
+  position: relative;
+  display: grid;
+  gap: var(--tt-space-1);
+  align-content: start;
+  padding: 0 0 var(--tt-space-5) var(--tt-space-5);
+  box-shadow: inset 2px 0 0 color-mix(in oklch, var(--tt-ink) 12%, transparent);
+}
+
+.timelineItem::before {
+  content: "";
+  position: absolute;
+  top: 0.55em;
+  left: -3px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--tt-ink);
+}
+
+.timelineItem:last-child { padding-bottom: 0; }
+.timelineItem:last-child::before { box-shadow: 0 0 0 5px color-mix(in oklch, var(--tt-ink) 12%, transparent); }
+
+@container (width >= 760px) {
+  .timeline { grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; }
+  .timelineItem {
+    gap: var(--tt-space-2);
+    padding: var(--tt-space-5) var(--tt-space-4) 0 0;
+    box-shadow: inset 0 2px 0 color-mix(in oklch, var(--tt-ink) 12%, transparent);
+  }
+  .timelineItem::before { top: -3px; left: 0; }
+  .timelineItem:last-child { box-shadow: inset 0 2px 0 var(--tt-ink); }
+}
+
+.timelineDate {
+  color: var(--tt-ink);
+  font: var(--tt-title-m-font);
+}
+
+.timelineText {
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+/* « Les outils IA, en clair »: the notions read as one column, a heading and plain paragraphs each, no boxes. */
+.glossary {
+  display: grid;
+}
+
+/* One notion per row: the name on the left, the text on the right, a hairline between rows. Stacked when narrow. */
+.glossaryEntry {
+  display: grid;
+  gap: var(--tt-space-3) var(--tt-space-8);
+  align-items: start;
+  padding: var(--tt-space-10) 0;
+  box-shadow: var(--tt-hairline-top);
+  scroll-margin-top: var(--tt-space-10);
+}
+
+.glossaryEntry:first-child { padding-top: 0; box-shadow: none; }
+
+@container (width >= 760px) {
+  .glossaryEntry { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+}
+
+.glossaryBody {
+  display: grid;
+  gap: var(--tt-space-3);
+}
+
+.glossaryTitle {
+  display: flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+  margin: 0;
+  font: var(--tt-title-m-font);
+  letter-spacing: var(--tt-title-m-tracking, 0);
+}
+
+.glossaryIcon {
+  display: inline-flex;
+  color: var(--tt-ink);
+}
+
+.glossaryIcon svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* The notion's name follows the reader down its text on wide screens. */
+@container (width >= 760px) {
+  .glossaryTitle { position: sticky; top: var(--tt-space-10); }
+}
+
+/* Three levels, three sizes: the definition large, the example as body text, the landmarks small, their tags hung in a
+   column of their own so every line starts on the same edge. */
+.glossaryLead {
+  margin: 0;
+  max-width: 680px;
+  color: var(--tt-ink);
+  font: var(--tt-quote-font);
+}
+
+.glossaryFacts {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: var(--tt-space-3) var(--tt-space-4);
+  align-items: baseline;
+  max-width: 680px;
+  margin: var(--tt-space-3) 0 0;
+  padding-top: var(--tt-space-4);
+  box-shadow: var(--tt-hairline-top);
+}
+
+.glossaryFacts dd {
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.glossaryLink { margin: var(--tt-space-2) 0 0; }
+
+.glossaryTag {
+  justify-self: start;
+  padding: 3px var(--tt-space-2);
+  border-radius: var(--tt-r-pill);
+  background: color-mix(in oklch, var(--tt-ink) 6%, transparent);
+  color: var(--tt-ink);
+  font: var(--tt-tag-chip-font);
+}
+
+.glossaryTag[data-tag="new"] { background: color-mix(in oklch, var(--tt-range-2) 35%, transparent); }
+.glossaryTag[data-tag="watch"] { background: color-mix(in oklch, var(--tt-range-5) 35%, transparent); }

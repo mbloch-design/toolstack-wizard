@@ -6,10 +6,11 @@ import { CLIENTS, clientLabel, type ClientId } from "@/lib/agentClients";
 import Button, { IconButton, LinkArrow, TextButton, buttonAttrs, linkClass } from "../Button/Button";
 import Tabs from "../Tabs/Tabs";
 import Fold from "../Fold/Fold";
+import { CompareTable } from "../Table/Table";
 import Prompt from "../Prompt/Prompt";
 import Chapter, { Chapters } from "../Chapter/Chapter";
 import { agentsCompare } from "@/lib/agentsFaq";
-import { AI_TOOLS_FAQ, AI_TOOLS_GROUPS, AI_TOOLS_SOURCES, AI_TOOLS_STEPS } from "@/data/agents/aiToolsGuide";
+import { AI_TOOLS_CHANGES, AI_TOOLS_FAQ, AI_TOOLS_GROUPS, AI_TOOLS_NAMES, AI_TOOLS_SOURCES, AI_TOOLS_STEPS } from "@/data/agents/aiToolsGuide";
 import { MCP_TRY_CHIPS, TRY_CHIPS, matchesServer, matchesSkill, recommendedRank } from "@/lib/skillSearch";
 import SituationArt, { type SceneId } from "../Situation/SituationArt";
 // The same wide chapters and grey cards as the sheets: their stylesheet, not a copy of it.
@@ -76,7 +77,7 @@ function HowToAdd({ howto, lang }: { howto: HowToTable; lang: Lang }) {
 export function AiToolsGuideView({ lang, link, reportHref }: { lang: Lang; link: GuideLink; reportHref: string }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const PALETTE = ["sky", "mint", "butter", "coral"] as const;
-  const ICONS: Record<string, ReactNode> = { assistant: <MessageSquare />, memory: <UserRound />, projects: <Briefcase />, connectors: <Plug />, skills: <FileText />, plugins: <Rocket />, browser: <Globe />, agents: <Workflow />, automations: <GitCompare />, api: <Code2 /> };
+  const ICONS: Record<string, ReactNode> = { assistant: <MessageSquare />, memory: <UserRound />, projects: <Briefcase />, connectors: <Plug />, apps: <BarChart3 />, skills: <FileText />, plugins: <Rocket />, browser: <Globe />, agents: <Workflow />, automations: <GitCompare />, api: <Code2 />, coding: <PenLine />, sdk: <Workflow />, "own-mcp": <Database /> };
   return (
     <div className={styles.sheet} data-agent-sheet="ai-tools-guide">
       <Chapters>
@@ -88,23 +89,50 @@ export function AiToolsGuideView({ lang, link, reportHref }: { lang: Lang; link:
           </div>
         </Chapter>
 
-        {AI_TOOLS_GROUPS.map((group, groupIndex) => (
+        {AI_TOOLS_GROUPS.map((group) => (
           <Chapter key={group.id} id={group.id} chapter={group.id} width="wide" title={say(lang, group.title)} lead={say(lang, group.lead)}>
-            <ul className={styles.hubCards} data-cols={group.concepts.length === 3 ? "3" : undefined}>
-              {group.concepts.map((concept, index) => (
-                <li key={concept.id} id={concept.id} className={styles.hubCard}>
-                  <SkillMark icon={ICONS[concept.id] ?? <FileText />} palette={PALETTE[(groupIndex + index) % PALETTE.length]} />
-                  <h3 className={styles.hubCardTitle}>{say(lang, concept.name)}</h3>
-                  <p className={styles.hubCardText}>{say(lang, concept.what)}</p>
-                  <p className={styles.hubCardText}><strong>{t("Exemple : ", "Example: ")}</strong>{say(lang, concept.example)}</p>
-                  <p className={styles.hubCardText}><strong>{t("Quand : ", "When: ")}</strong>{say(lang, concept.when)}</p>
-                  {concept.names && <p className={styles.hubNote}>{say(lang, concept.names)}</p>}
-                  {concept.link && <p className={styles.hubCardText}>{link(concept.link.to, linkClass(), <>{say(lang, concept.link.label)}<LinkArrow shown /></>)}</p>}
-                </li>
+            <div className={styles.glossary}>
+              {group.concepts.map((concept) => (
+                <section key={concept.id} id={concept.id} className={styles.glossaryEntry} aria-labelledby={`${concept.id}-title`}>
+                  <h3 id={`${concept.id}-title`} className={styles.glossaryTitle}>
+                    <span className={styles.glossaryIcon} aria-hidden="true">{ICONS[concept.id] ?? <FileText />}</span>
+                    {say(lang, concept.name)}
+                  </h3>
+                  <div className={styles.glossaryBody}>
+                    <p className={styles.glossaryLead}>{say(lang, concept.what)}</p>
+                    <p className={styles.reading}>{say(lang, concept.example)}</p>
+                    <dl className={styles.glossaryFacts}>
+                      <dt className={styles.glossaryTag}>{t("Utile", "Useful")}</dt><dd>{say(lang, concept.when)}</dd>
+                      {concept.news && <><dt className={styles.glossaryTag} data-tag="new">{t("Nouveau", "New")}</dt><dd>{say(lang, concept.news)}</dd></>}
+                      {concept.watch && <><dt className={styles.glossaryTag} data-tag="watch">{t("Attention", "Watch out")}</dt><dd>{say(lang, concept.watch)}</dd></>}
+                      {concept.names && <><dt className={styles.glossaryTag}>{t("Ses noms", "Its names")}</dt><dd>{say(lang, concept.names)}</dd></>}
+                    </dl>
+                    {concept.link && <p className={styles.glossaryLink}>{link(concept.link.to, linkClass(), <>{say(lang, concept.link.label)}<LinkArrow shown /></>)}</p>}
+                  </div>
+                </section>
               ))}
-            </ul>
+            </div>
           </Chapter>
         ))}
+
+        <Chapter id="names" chapter="names" width="wide" title={t("Qui appelle ça comment ?", "Who calls it what?")}
+          lead={t("La même idée porte un nom différent chez chaque assistant.", "The same idea has a different name in each assistant.")}>
+          <CompareTable headLabel={t("L'idée", "The idea") as string}
+            columns={[{ key: "claude", label: "Claude" }, { key: "chatgpt", label: "ChatGPT" }, { key: "gemini", label: "Gemini" }, { key: "copilot", label: "Copilot" }]}
+            rows={AI_TOOLS_NAMES.map((row) => ({ key: row.idea.en, head: say(lang, row.idea), cells: { claude: say(lang, row.claude), chatgpt: say(lang, row.chatgpt), gemini: say(lang, row.gemini), copilot: say(lang, row.copilot) } }))} />
+        </Chapter>
+
+        <Chapter id="changes" chapter="changes" width="wide" title={t("Ce qui a changé en 2026", "What changed in 2026")}
+          lead={t("Les noms et les menus bougent vite. Voici les sept changements qui comptent, dans l'ordre.", "Names and menus move fast. Here are the seven changes that matter, in order.")}>
+          <ol className={styles.timeline}>
+            {[...AI_TOOLS_CHANGES].reverse().map((change) => (
+              <li key={change.date.en} className={styles.timelineItem}>
+                <span className={styles.timelineDate}>{say(lang, change.date)}</span>
+                <p className={styles.timelineText}>{say(lang, change.text)}</p>
+              </li>
+            ))}
+          </ol>
+        </Chapter>
 
         <Chapter id="compare" chapter="compare" width="wide" title={t("Connecteur ou skill ?", "Connector or skill?")}
           lead={t("Les deux mots qu'on confond le plus. L'un ouvre la porte d'un outil, l'autre apprend une méthode.", "The two words most often mixed up. One opens the door to a tool, the other teaches a method.")}>
@@ -130,7 +158,7 @@ export function AiToolsGuideView({ lang, link, reportHref }: { lang: Lang; link:
         </Chapter>
 
         <Chapter chapter="annex" tone="notes" width="wide">
-          <Sources lang={lang} reportHref={reportHref} groups={[{ title: t("Centres d'aide des éditeurs", "Vendors' help centres"), links: AI_TOOLS_SOURCES }]} />
+          <Sources lang={lang} reportHref={reportHref} groups={[{ title: t("Sources des éditeurs, vérifiées le 3 décembre 2026", "Vendors' sources, checked on 3 December 2026"), links: AI_TOOLS_SOURCES }]} />
         </Chapter>
       </Chapters>
     </div>
@@ -447,7 +475,7 @@ export function McpHubView({ lang, link, shelves, query, onQuery, onSearch, reco
         <Chapter chapter="security" width="wide">
           <p className={styles.hubTrust}>
             <ShieldCheck className={styles.hubTrustMark} size={20} strokeWidth={1.5} aria-hidden="true" />
-            <span>{t("Chaque serveur est vérifié dans la doc de l'éditeur : ce qu'il lit, modifie ou supprime. ", "Every server is checked against the vendor's docs: what it reads, changes or deletes. ")}{link("/skills/docx#analyse", linkClass(), <>{t("Notre méthode d'analyse", "How we analyse")}<LinkArrow shown /></>)}</span>
+            <span>{t("Chaque serveur est vérifié dans la doc de l'éditeur : ce qu'il lit, modifie ou supprime.", "Every server is checked against the vendor's docs: what it reads, changes or deletes.")}</span>
           </p>
         </Chapter>
 
@@ -746,8 +774,8 @@ export function AgentsTrust({ lang, link, checkedOn }: { lang: Lang; link: Guide
     <div className={styles.solidBand}>
       <span className={styles.bigGrade} aria-hidden="true"><ShieldCheck /></span>
       <div className={styles.solidText}>
-        <p className={styles.step3Title}>{t("Les serveurs et skills recommandés sont analysés : ce qu'ils lancent, ce qu'ils touchent, leur licence.", "Recommended servers and skills are analysed: what they run, what they touch, their licence.")}</p>
-        <p className={styles.meta}>{t(`Vérifié le ${date}. `, `Checked on ${date}. `)}{link("/skills/docx#analyse", linkClass(), <>{t("Notre méthode d'analyse", "Our analysis method")}<LinkArrow shown /></>)}</p>
+        <p className={styles.step3Title}>{t("Chaque serveur est vérifié dans la doc de son éditeur. Chaque skill est lu dans son code.", "Each server is checked in its vendor's docs. Each skill is read in its code.")}</p>
+        <p className={styles.meta}>{t(`Vérifié le ${date}.`, `Checked on ${date}.`)}</p>
       </div>
     </div>
   );

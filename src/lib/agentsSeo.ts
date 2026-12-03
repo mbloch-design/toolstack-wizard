@@ -6,7 +6,7 @@
 import { fitBrandedTitle, TITLE_MAX_CHARS } from "./seoTitle";
 import type { Lang, McpSheet, Pair, SkillSheet } from "./agents";
 import { agentsFaqLd } from "./agentsFaq";
-import { AI_TOOLS_FAQ, AI_TOOLS_GROUPS } from "@/data/agents/aiToolsGuide";
+import { AI_TOOLS_FAQ, AI_TOOLS_GROUPS } from "../data/agents/aiToolsGuide";
 
 export const AGENTS_SEO_BASE = "https://tooltrim.com";
 export type AgentsView = "all" | "mcp" | "mcp-all" | "skills" | "skills-all";

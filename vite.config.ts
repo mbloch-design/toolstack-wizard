@@ -16,7 +16,7 @@ import { hasConfirmedFreeTier, hasGenuineFreeTier, isPriceUndisclosed, resolveMo
 import { formatToolPrice, nativePriceFromTool, usdFromEur } from "./src/lib/currencyRates";
 import { hasEditorialSubstance } from "./src/lib/editorialSubstance";
 import { fitBrandedTitle } from "./src/lib/seoTitle";
-import { AGENT_SHEET_JSONLD_ID, AGENTS_JSONLD_ID, agentsIndexSeo, serverSeo, skillGuideSeo, skillSeo, skillStartSeo, type AgentsSeo } from "./src/lib/agentsSeo";
+import { AGENT_SHEET_JSONLD_ID, AGENTS_JSONLD_ID, agentsIndexSeo, serverSeo, skillGuideSeo, skillSeo, aiToolsGuideSeo, type AgentsSeo } from "./src/lib/agentsSeo";
 import { comparisonJsonLdScript } from "./src/lib/comparisonSchema";
 import {
   appCategoryFor,
@@ -1729,7 +1729,7 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
               jsonLd: { id, data: seo.jsonLd }, ...(seo.ogImage ? { ogImage: seo.ogImage } : {}) });
             SECTION_PAGES.push(
               ...(["all", "mcp", "mcp-all", "skills", "skills-all"] as const).map((view) => page(agentsIndexSeo(view, lang, agents), AGENTS_JSONLD_ID)),
-              page(skillStartSeo(lang), AGENTS_JSONLD_ID),
+              page(aiToolsGuideSeo(lang), AGENTS_JSONLD_ID),
               // R4 (26/11/2026) : les besoins prêts et les guides d'éditeur.
               ...guides.needs.filter((n: any) => n.status === "ready").map((n: any) => page(skillGuideSeo("need", n, lang), AGENT_SHEET_JSONLD_ID)),
               ...(JSON.parse(fs.readFileSync(path.resolve(__dirname, "src/data/agents/kits.json"), "utf-8")).kits as any[]).filter((k) => k.status === "ready").map((k) => ({ ...page(skillGuideSeo("kit", k, lang), AGENT_SHEET_JSONLD_ID), noindex: true })),
