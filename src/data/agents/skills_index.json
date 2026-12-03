@@ -771,10 +771,35 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Obtenir un accès à une application sans voir les clés",
+      "en": "Get app access without seeing the keys"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée une demande d'autorisation que le propriétaire valide dans Make.",
+      "en": "It creates an authorization request that the owner approves in Make."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu utilises Make Endpoints ou essaies une application, et refuses de donner des clés à ton assistant.",
+      "en": "You use Make Endpoints or try out an app, and refuse to give keys to your assistant."
+    },
+    "tagline": {
+      "fr": "Des accès donnés sans partager de clé.",
+      "en": "Access granted without sharing a key."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "make-endpoints",
@@ -797,10 +822,35 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Lancer des actions d'applications avec Make Endpoints",
+      "en": "Run app actions with Make Endpoints"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il appelle de vraies applications avec ta clé Make : les écritures demandent ta validation.",
+      "en": "It calls real apps with your Make key: writes need your approval."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu veux déclencher une action d'application depuis un terminal, avec une clé Make.",
+      "en": "You want to trigger an app action from a terminal, with a Make key."
+    },
+    "tagline": {
+      "fr": "Une action d'application en une commande.",
+      "en": "An app action in one command."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "make-functions-v2",
@@ -823,10 +873,35 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Écrire des Functions TypeScript dans Make",
+      "en": "Write TypeScript Functions in Make"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Un test en ligne s'exécute pour de vrai et peut modifier des systèmes externes.",
+      "en": "An inline test really runs and can change external systems."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu écris du TypeScript et veux le faire tourner dans Make avec ses connexions.",
+      "en": "You write TypeScript and want to run it in Make with its connections."
+    },
+    "tagline": {
+      "fr": "Du TypeScript qui tourne dans Make.",
+      "en": "TypeScript that runs in Make."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "make-scenario-building",
@@ -849,10 +924,35 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false,
-    "listed": false,
+    "display_name": {
+      "fr": "Créer ou modifier un scénario Make",
+      "en": "Create or edit a Make scenario"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Chaque enregistrement remplace le scénario : tu retrouves l'ancienne version dans l'historique.",
+      "en": "Each save replaces the scenario: you get the old version back from history."
+    },
+    "everyone": true,
+    "listed": true,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu veux automatiser une tâche répétitive dans Make sans monter chaque module à la main.",
+      "en": "You want to automate a repetitive task in Make without wiring every module by hand."
+    },
+    "tagline": {
+      "fr": "Tes scénarios Make, montés dans le bon ordre.",
+      "en": "Your Make scenarios, built in the right order."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "make-scenario-explore",
@@ -875,10 +975,35 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false,
-    "listed": false,
+    "display_name": {
+      "fr": "Comprendre ton compte Make et tes scénarios",
+      "en": "Understand your Make account and scenarios"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il lit ton compte Make sans rien créer, lancer ni modifier.",
+      "en": "It reads your Make account without creating, running or changing anything."
+    },
+    "everyone": true,
+    "listed": true,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu reprends un compte Make et veux comprendre ce qui tourne avant de toucher à quoi que ce soit.",
+      "en": "You take over a Make account and want to understand what runs before touching anything."
+    },
+    "tagline": {
+      "fr": "Comprendre tes scénarios, sans y toucher.",
+      "en": "Understand your scenarios without touching them."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "make-scenario-operations",
@@ -901,10 +1026,35 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false,
-    "listed": false,
+    "display_name": {
+      "fr": "Lancer et déboguer tes scénarios Make",
+      "en": "Run and debug your Make scenarios"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il peut lancer, activer ou désactiver un scénario : ces actions ont de vrais effets.",
+      "en": "It can run, activate or deactivate a scenario: these actions have real effects."
+    },
+    "everyone": true,
+    "listed": true,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu as un scénario qui échoue, ou tu veux le lancer et l'activer sans quitter la conversation.",
+      "en": "You have a scenario that fails, or want to run and activate it without leaving the chat."
+    },
+    "tagline": {
+      "fr": "Lancer et comprendre les échecs.",
+      "en": "Run it and understand the failures."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "make-scenario-reference",
@@ -927,10 +1077,35 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false,
-    "listed": false,
+    "display_name": {
+      "fr": "Comprendre les refus des outils Make",
+      "en": "Understand why Make tools refuse"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "read_only",
+      "fr": "C'est une page de repères : elle ne fait rien d'elle-même.",
+      "en": "It is a reference page: it does nothing by itself."
+    },
+    "everyone": true,
+    "listed": true,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu utilises plusieurs skills Make et veux que ton assistant comprenne les refus au lieu de tourner en rond.",
+      "en": "You use several Make skills and want your assistant to understand refusals instead of going in circles."
+    },
+    "tagline": {
+      "fr": "Le mode d'emploi des outils Make.",
+      "en": "The manual for Make's tools."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "metronome",

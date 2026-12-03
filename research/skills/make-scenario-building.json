@@ -58,5 +58,247 @@
       "label": "Make — source consultée",
       "url": "https://github.com/integromat/make-skills"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 181,
+    "last_update": "2026-12-02",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/make-scenario-building/SKILL.md",
+    "source": "https://github.com/integromat/make-skills/blob/main/skills/make-scenario-building/SKILL.md",
+    "license": "MIT",
+    "lines": 82
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/integromat/make-skills/make-scenario-building"
+    },
+    "repo": "integromat/make-skills",
+    "repo_url": "https://github.com/integromat/make-skills",
+    "installs": 473,
+    "first_seen": "2026-04-14",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/integromat/make-skills/make-scenario-building/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/integromat/make-skills/make-scenario-building/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "fail",
+        "url": "https://www.skills.sh/integromat/make-skills/make-scenario-building/security/snyk"
+      }
+    ]
+  },
+  "display_name": {
+    "fr": "Créer ou modifier un scénario Make",
+    "en": "Create or edit a Make scenario"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "make",
+  "layout": "directory",
+  "audience": "everyone",
+  "risk": {
+    "level": "network",
+    "fr": "Chaque enregistrement remplace le scénario : tu retrouves l'ancienne version dans l'historique.",
+    "en": "Each save replaces the scenario: you get the old version back from history."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Un scénario Make se monte module après module. Ce skill donne à ton assistant l'ordre des opérations, de l'idée à l'enregistrement.",
+      "en": "A Make scenario is built module by module. This skill gives your assistant the order of operations, from the idea to the save.",
+      "source": "https://skills.make.com/"
+    },
+    "what": {
+      "fr": "Tu décris l'automatisation voulue. L'assistant trouve les applications et les modules, relie les connexions et enregistre le scénario dans Make.",
+      "en": "You describe the automation you want. The assistant finds the apps and modules, links the connections and saves the scenario in Make."
+    },
+    "verify": {
+      "fr": "Demande de créer un scénario qui copie un e-mail dans une feuille. Il doit d'abord reformuler le plan avec toi.",
+      "en": "Ask for a scenario that copies an email into a sheet. It should first restate the plan with you."
+    },
+    "for": {
+      "fr": "Tu veux automatiser une tâche répétitive dans Make sans monter chaque module à la main.",
+      "en": "You want to automate a repetitive task in Make without wiring every module by hand."
+    },
+    "not_for": {
+      "fr": "Tu veux comprendre, lancer ou déboguer un scénario existant : d'autres skills de Make le font.",
+      "en": "You want to understand, run or debug an existing scenario: other Make skills do that."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Make : skills/make-scenario-building",
+      "url": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-building"
+    },
+    "contains": [
+      {
+        "fr": "Fixer le plan en mots avec toi avant de construire.",
+        "en": "Pinning the plan in words with you before building."
+      },
+      {
+        "fr": "Trouver les applications, les modules et les connexions.",
+        "en": "Finding the apps, modules and connections."
+      },
+      {
+        "fr": "Envoyer le lien d'autorisation quand une connexion manque.",
+        "en": "Sending the authorization link when a connection is missing."
+      },
+      {
+        "fr": "Enregistrer le scénario en une seule opération par modification.",
+        "en": "Saving the scenario in a single operation per change."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Un enregistrement remplace le scénario : il le dit avant de retirer un module.",
+        "en": "A save replaces the scenario: it says so before removing a module."
+      },
+      {
+        "fr": "Il ne sert pas à expliquer, lancer ou déboguer un scénario.",
+        "en": "It is not for explaining, running or debugging a scenario."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Copier des e-mails dans une feuille",
+          "en": "Copying emails into a sheet"
+        },
+        "ask": {
+          "fr": "Crée un scénario Make qui range chaque nouvel e-mail de facture dans une feuille de calcul.",
+          "en": "Create a Make scenario that files each new invoice email in a spreadsheet."
+        },
+        "gain": {
+          "fr": "Une automatisation prête à activer.",
+          "en": "An automation ready to switch on."
+        },
+        "source": "https://skills.make.com/",
+        "icon": "automation"
+      },
+      {
+        "title": {
+          "fr": "Ajouter une étape",
+          "en": "Adding a step"
+        },
+        "ask": {
+          "fr": "Ajoute à mon scénario une notification Slack quand une ligne est ajoutée.",
+          "en": "Add a Slack notification to my scenario when a row is added."
+        },
+        "gain": {
+          "fr": "Une étape de plus, sans tout refaire.",
+          "en": "One more step, no rebuild."
+        },
+        "source": "https://skills.make.com/",
+        "icon": "task"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Nomme chaque application",
+          "en": "Name each app"
+        },
+        "fr": "Dis « Gmail » plutôt que « e-mail » : l'assistant te demande sinon de préciser.",
+        "en": "Say “Gmail” rather than “email”: otherwise the assistant asks you to specify.",
+        "source": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-building",
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Une erreur d'accès ?",
+          "en": "An access error?"
+        },
+        "fr": "Une erreur d'accès signifie que toute la connexion doit être réautorisée, avec toutes les permissions.",
+        "en": "An access error means the whole connection must be re-authorized, with every permission.",
+        "workaround": {
+          "fr": "Reconnecte l'application à Make en acceptant toutes les permissions demandées.",
+          "en": "Reconnect the app to Make, accepting every permission requested."
+        },
+        "source": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-building",
+        "icon": "rights"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Make : skills",
+        "url": "https://skills.make.com/"
+      },
+      {
+        "label": "Make : dépôt du skill",
+        "url": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-building"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant relit avant de travailler. Celui-ci vient de Make. Il l'aide à construire tes scénarios dans le bon ordre.",
+      "en": "A skill is a guide your assistant rereads before it works. This one comes from Make. It helps it build your scenarios in the right order."
+    },
+    "tagline": {
+      "fr": "Tes scénarios Make, montés dans le bon ordre.",
+      "en": "Your Make scenarios, built in the right order."
+    },
+    "without": {
+      "fr": "l'assistant monte le scénario au hasard des modules.",
+      "en": "the assistant builds the scenario module by module at random."
+    },
+    "with": {
+      "fr": "il suit un ordre clair et te fait valider le plan.",
+      "en": "it follows a clear order and has you approve the plan."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Make",
+        "en": "Published by Make"
+      },
+      {
+        "fr": "Il faut un compte Make et le serveur MCP",
+        "en": "Needs a Make account and the MCP server"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il fixe le plan en mots avant de construire.",
+      "en": "It pins the plan in words before building."
+    },
+    {
+      "fr": "Il trouve applications, modules et connexions.",
+      "en": "It finds apps, modules and connections."
+    },
+    {
+      "fr": "Il enregistre en une opération et te rappelle l'historique.",
+      "en": "It saves in one operation and reminds you of the history."
+    }
   ]
 }

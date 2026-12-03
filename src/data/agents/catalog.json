@@ -17142,6 +17142,247 @@
           "url": "https://github.com/integromat/make-skills"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 181,
+        "last_update": "2026-11-24",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/make-credential-requests/SKILL.md",
+        "source": "https://github.com/integromat/make-skills/blob/main/skills/make-credential-requests/SKILL.md",
+        "license": "MIT",
+        "lines": 121
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/integromat/make-skills/make-credential-requests"
+        },
+        "repo": "integromat/make-skills",
+        "repo_url": "https://github.com/integromat/make-skills",
+        "installs": 33,
+        "first_seen": "2026-10-28",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/integromat/make-skills/make-credential-requests/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/integromat/make-skills/make-credential-requests/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "fail",
+            "url": "https://www.skills.sh/integromat/make-skills/make-credential-requests/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Obtenir un accès à une application sans voir les clés",
+        "en": "Get app access without seeing the keys"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "make",
+      "layout": "directory",
+      "risk": {
+        "level": "network",
+        "fr": "Il crée une demande d'autorisation que le propriétaire valide dans Make.",
+        "en": "It creates an authorization request that the owner approves in Make."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Tes mots de passe n'ont rien à faire dans une conversation. Ce skill fait envoyer un lien d'autorisation Make par ton assistant, qui reprend ensuite.",
+          "en": "Your passwords have no place in a conversation. This skill has your assistant send a Make authorization link, then resume afterwards.",
+          "source": "https://skills.make.com/"
+        },
+        "what": {
+          "fr": "Quand une application tierce demande un accès, l'assistant t'envoie un lien Make. Tu saisis les accès dans Make, puis il reprend avec la connexion gérée.",
+          "en": "When a third-party app needs access, the assistant sends you a Make link. You enter the access in Make, then it resumes with the managed connection."
+        },
+        "verify": {
+          "fr": "Demande d'ajouter l'accès à une application. Il doit donner un lien d'autorisation, jamais te demander un mot de passe.",
+          "en": "Ask to add access to an app. It should give an authorization link, never ask you for a password."
+        },
+        "for": {
+          "fr": "Tu utilises Make Endpoints ou essaies une application, et refuses de donner des clés à ton assistant.",
+          "en": "You use Make Endpoints or try out an app, and refuse to give keys to your assistant."
+        },
+        "not_for": {
+          "fr": "Tu crées une connexion à la main dans l'éditeur de scénarios : c'est la méthode classique.",
+          "en": "You create a connection by hand in the scenario editor: that is the classic method."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Make : skills/make-credential-requests",
+          "url": "https://github.com/integromat/make-skills/tree/main/skills/make-credential-requests"
+        },
+        "contains": [
+          {
+            "fr": "Établir qui doit donner son accord avant de créer la demande.",
+            "en": "Establishing who must consent before creating the request."
+          },
+          {
+            "fr": "Réutiliser une connexion existante avant d'en créer une.",
+            "en": "Reusing an existing connection before creating one."
+          },
+          {
+            "fr": "Ne jamais demander ni afficher une clé, un mot de passe ou un jeton.",
+            "en": "Never requesting or showing a key, password or token."
+          },
+          {
+            "fr": "Reprendre avec la connexion gérée une fois l'accord donné.",
+            "en": "Resuming with the managed connection once consent is given."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il ne publie pas d'application et n'active aucune tâche à ta place.",
+            "en": "It does not publish an app or activate any job on your behalf."
+          },
+          {
+            "fr": "Il ne supprime jamais de demande ni d'accès pour réparer une erreur.",
+            "en": "It never deletes a request or access to repair an error."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Brancher un compte Slack",
+              "en": "Connecting a Slack account"
+            },
+            "ask": {
+              "fr": "J'ai besoin d'un accès à Slack pour tester mon application. Envoie-moi un lien d'autorisation.",
+              "en": "I need Slack access to test my app. Send me an authorization link."
+            },
+            "gain": {
+              "fr": "Un accès donné sans partager de clé.",
+              "en": "Access given without sharing a key."
+            },
+            "source": "https://skills.make.com/",
+            "icon": "link"
+          },
+          {
+            "title": {
+              "fr": "Réautoriser un accès",
+              "en": "Reauthorizing access"
+            },
+            "ask": {
+              "fr": "Mon accès Google a expiré. Prépare une demande de réautorisation.",
+              "en": "My Google access has expired. Prepare a reauthorization request."
+            },
+            "gain": {
+              "fr": "Un accès remis en route proprement.",
+              "en": "Access restored cleanly."
+            },
+            "source": "https://skills.make.com/",
+            "icon": "link"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Vérifie qui doit autoriser",
+              "en": "Check who must authorize"
+            },
+            "fr": "Le propriétaire du compte à connecter n'est pas toujours celui du jeton Make : précise-le.",
+            "en": "The owner of the account to connect is not always the Make token owner: say so.",
+            "source": "https://github.com/integromat/make-skills/tree/main/skills/make-credential-requests",
+            "icon": "approve"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Le lien n'aboutit pas ?",
+              "en": "The link does not work?"
+            },
+            "fr": "Un accès demande les bonnes permissions et la bonne personne pour donner son accord.",
+            "en": "Access needs the right permissions and the right person to consent.",
+            "workaround": {
+              "fr": "Redemande l'autorisation avec le bon destinataire et le minimum de permissions.",
+              "en": "Request authorization again with the right recipient and minimal permissions."
+            },
+            "source": "https://github.com/integromat/make-skills/tree/main/skills/make-credential-requests",
+            "icon": "key"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Make : skills",
+            "url": "https://skills.make.com/"
+          },
+          {
+            "label": "Make : dépôt du skill",
+            "url": "https://github.com/integromat/make-skills/tree/main/skills/make-credential-requests"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant relit avant de travailler. Celui-ci vient de Make. Il garde tes clés hors de la conversation.",
+          "en": "A skill is a guide your assistant rereads before it works. This one comes from Make. It keeps your keys out of the conversation."
+        },
+        "tagline": {
+          "fr": "Des accès donnés sans partager de clé.",
+          "en": "Access granted without sharing a key."
+        },
+        "without": {
+          "fr": "tu colles tes clés dans la conversation.",
+          "en": "you paste your keys into the chat."
+        },
+        "with": {
+          "fr": "tu autorises dans Make et l'assistant reprend.",
+          "en": "you authorize in Make and the assistant resumes."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Make",
+            "en": "Published by Make"
+          },
+          {
+            "fr": "Il faut un compte Make et le serveur MCP",
+            "en": "Needs a Make account and the MCP server"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il envoie un lien d'autorisation Make à la bonne personne.",
+          "en": "It sends a Make authorization link to the right person."
+        },
+        {
+          "fr": "Il ne demande ni n'affiche jamais une clé ou un mot de passe.",
+          "en": "It never asks for or shows a key or password."
+        },
+        {
+          "fr": "Il reprend avec la connexion gérée par Make.",
+          "en": "It resumes with the connection managed by Make."
+        }
+      ],
       "host_name": "Make"
     },
     {
@@ -17203,6 +17444,282 @@
         {
           "label": "Make — source consultée",
           "url": "https://github.com/integromat/make-skills"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [
+          "\"not",
+          "400",
+          "@makehq/endpoints-sdk",
+          "@makehq/endpoints-sdk,",
+          "API",
+          "Endpoints",
+          "MAKE_API_KEY",
+          "MAKE_ZONE.",
+          "Make",
+          "a",
+          "and",
+          "are",
+          "beta,",
+          "closed",
+          "enabled",
+          "enabled\"",
+          "error",
+          "for",
+          "from",
+          "hasn't",
+          "in",
+          "key,",
+          "login",
+          "make-cli",
+          "make-endpoints-cli)",
+          "means",
+          "npx",
+          "or",
+          "organization",
+          "plus",
+          "so",
+          "the",
+          "them",
+          "yet."
+        ],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 90,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 181,
+        "last_update": "2026-11-24",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/make-endpoints/SKILL.md",
+        "source": "https://github.com/integromat/make-skills/blob/main/skills/make-endpoints/SKILL.md",
+        "license": "MIT",
+        "lines": 122
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/integromat/make-skills/make-endpoints"
+        },
+        "repo": "integromat/make-skills",
+        "repo_url": "https://github.com/integromat/make-skills",
+        "installs": 56,
+        "first_seen": "2026-10-10",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/integromat/make-skills/make-endpoints/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/integromat/make-skills/make-endpoints/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/integromat/make-skills/make-endpoints/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Lancer des actions d'applications avec Make Endpoints",
+        "en": "Run app actions with Make Endpoints"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "make",
+      "layout": "directory",
+      "risk": {
+        "level": "network",
+        "fr": "Il appelle de vraies applications avec ta clé Make : les écritures demandent ta validation.",
+        "en": "It calls real apps with your Make key: writes need your approval."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Envoyer un message Slack ou lire un document sans monter un scénario, c'est ce que permettent les Endpoints. Ce skill apprend à ton assistant à les appeler.",
+          "en": "Sending a Slack message or reading a document without building a scenario is what Endpoints allow. This skill teaches your assistant to call them.",
+          "source": "https://skills.make.com/"
+        },
+        "what": {
+          "fr": "Ton assistant trouve l'équipe, liste ce qu'elle peut lancer et choisit la connexion. Il décrit le point d'entrée, puis l'appelle depuis la ligne de commande.",
+          "en": "Your assistant finds the team, lists what it can run and picks the connection. It describes the endpoint, then calls it from the command line."
+        },
+        "verify": {
+          "fr": "Demande d'envoyer un message de test sur Slack. Il doit trouver l'équipe et la connexion avant d'appeler quoi que ce soit.",
+          "en": "Ask to send a test message on Slack. It should find the team and the connection before calling anything."
+        },
+        "for": {
+          "fr": "Tu veux déclencher une action d'application depuis un terminal, avec une clé Make.",
+          "en": "You want to trigger an app action from a terminal, with a Make key."
+        },
+        "not_for": {
+          "fr": "Tu veux construire une automatisation durable : un scénario Make est plus adapté.",
+          "en": "You want a lasting automation: a Make scenario fits better."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Make : skills/make-endpoints",
+          "url": "https://github.com/integromat/make-skills/tree/main/skills/make-endpoints"
+        },
+        "contains": [
+          {
+            "fr": "Identifier l'équipe et ses connexions avant tout appel.",
+            "en": "Identifying the team and its connections before any call."
+          },
+          {
+            "fr": "Lister les applications et actions que l'équipe peut lancer.",
+            "en": "Listing the apps and actions the team can run."
+          },
+          {
+            "fr": "Décrire un point d'entrée avant le premier appel.",
+            "en": "Describing an endpoint before the first call."
+          },
+          {
+            "fr": "Appeler l'action et lire le code de sortie en cas d'erreur.",
+            "en": "Calling the action and reading the exit code on error."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il faut Node et la CLI des Endpoints, et une clé Make avec les bonnes portées.",
+            "en": "It needs Node and the Endpoints CLI, plus a Make key with the right scopes."
+          },
+          {
+            "fr": "Les Endpoints sont en bêta : une organisation peut ne pas y avoir accès.",
+            "en": "Endpoints are in beta: an organization may not have access."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Un message Slack",
+              "en": "A Slack message"
+            },
+            "ask": {
+              "fr": "Envoie un message de bienvenue sur le canal général de Slack avec Make Endpoints.",
+              "en": "Send a welcome message to the general Slack channel with Make Endpoints."
+            },
+            "gain": {
+              "fr": "Une action faite sans scénario.",
+              "en": "An action done with no scenario."
+            },
+            "source": "https://skills.make.com/",
+            "icon": "chat"
+          },
+          {
+            "title": {
+              "fr": "Lire un document",
+              "en": "Reading a document"
+            },
+            "ask": {
+              "fr": "Lis le document Google Docs que je t'indique avec Make Endpoints.",
+              "en": "Read the Google Docs document I point you to with Make Endpoints."
+            },
+            "gain": {
+              "fr": "Un contenu lu en une commande.",
+              "en": "Content read in one command."
+            },
+            "source": "https://skills.make.com/",
+            "icon": "doc"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Fais décrire avant d'appeler",
+              "en": "Have it describe first"
+            },
+            "fr": "Un point d'entrée demande souvent plus de champs que prévu : décris-le d'abord.",
+            "en": "An endpoint often needs more fields than expected: describe it first.",
+            "source": "https://github.com/integromat/make-skills/tree/main/skills/make-endpoints",
+            "icon": "settings"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Une portée manque ?",
+              "en": "A scope is missing?"
+            },
+            "fr": "L'erreur nomme la portée absente de ta clé Make, que seule une nouvelle clé corrige.",
+            "en": "The error names the scope missing from your Make key, which only a new key fixes.",
+            "workaround": {
+              "fr": "Crée une clé avec cette portée, puis relance la commande.",
+              "en": "Create a key with that scope, then rerun the command."
+            },
+            "source": "https://github.com/integromat/make-skills/tree/main/skills/make-endpoints",
+            "icon": "key"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Make : skills",
+            "url": "https://skills.make.com/"
+          },
+          {
+            "label": "Make : dépôt du skill",
+            "url": "https://github.com/integromat/make-skills/tree/main/skills/make-endpoints"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Make. Il explique comment appeler les Endpoints depuis un terminal.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Make. It explains how to call Endpoints from a terminal."
+        },
+        "tagline": {
+          "fr": "Une action d'application en une commande.",
+          "en": "An app action in one command."
+        },
+        "without": {
+          "fr": "tu montes un scénario pour une action isolée.",
+          "en": "you build a scenario for a one-off action."
+        },
+        "with": {
+          "fr": "l'assistant appelle l'action directement.",
+          "en": "the assistant calls the action directly."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Make",
+            "en": "Published by Make"
+          },
+          {
+            "fr": "Compte Make payant pour certaines portées",
+            "en": "Some scopes need a paid Make plan"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il trouve l'équipe et la connexion avant tout appel.",
+          "en": "It finds the team and connection before any call."
+        },
+        {
+          "fr": "Il décrit un point d'entrée avant de l'appeler.",
+          "en": "It describes an endpoint before calling it."
+        },
+        {
+          "fr": "Il appelle l'action depuis la ligne de commande.",
+          "en": "It calls the action from the command line."
         }
       ],
       "host_name": "Make"
@@ -17268,6 +17785,247 @@
           "url": "https://github.com/integromat/make-skills"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 181,
+        "last_update": "2026-11-19",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/make-functions-v2/SKILL.md",
+        "source": "https://github.com/integromat/make-skills/blob/main/skills/make-functions-v2/SKILL.md",
+        "license": "MIT",
+        "lines": 99
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/integromat/make-skills/make-functions-v2"
+        },
+        "repo": "integromat/make-skills",
+        "repo_url": "https://github.com/integromat/make-skills",
+        "installs": 30,
+        "first_seen": "2026-10-29",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/integromat/make-skills/make-functions-v2/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/integromat/make-skills/make-functions-v2/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/integromat/make-skills/make-functions-v2/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Écrire des Functions TypeScript dans Make",
+        "en": "Write TypeScript Functions in Make"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "make",
+      "layout": "directory",
+      "risk": {
+        "level": "network",
+        "fr": "Un test en ligne s'exécute pour de vrai et peut modifier des systèmes externes.",
+        "en": "An inline test really runs and can change external systems."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Une Function Make, c'est du code TypeScript qui appelle tes applications. Ce skill guide ton assistant pour l'écrire, la publier et l'exploiter.",
+          "en": "A Make Function is TypeScript code that calls your apps. This skill guides your assistant to write, publish and operate it.",
+          "source": "https://skills.make.com/"
+        },
+        "what": {
+          "fr": "Ton assistant utilise la connexion Make existante pour créer une Function. Il découvre les Endpoints disponibles, écrit le code et les contrats, puis publie une première version inactive.",
+          "en": "Your assistant uses the existing Make connection to create a Function. It discovers the available Endpoints, writes the code and contracts, then publishes an inactive first version."
+        },
+        "verify": {
+          "fr": "Demande de créer une Function qui envoie un message. Il doit lister les Endpoints avant d'écrire du code.",
+          "en": "Ask to create a Function that sends a message. It should list the Endpoints before writing code."
+        },
+        "for": {
+          "fr": "Tu écris du TypeScript et veux le faire tourner dans Make avec ses connexions.",
+          "en": "You write TypeScript and want to run it in Make with its connections."
+        },
+        "not_for": {
+          "fr": "Tu veux un scénario visuel ou d'anciennes fonctions IML : ce skill ne les couvre pas.",
+          "en": "You want a visual scenario or legacy IML functions: this skill does not cover them."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Make : skills/make-functions-v2",
+          "url": "https://github.com/integromat/make-skills/tree/main/skills/make-functions-v2"
+        },
+        "contains": [
+          {
+            "fr": "Retrouver les Endpoints et connexions compatibles.",
+            "en": "Finding compatible Endpoints and connections."
+          },
+          {
+            "fr": "Écrire le code et les contrats d'entrée et de sortie.",
+            "en": "Writing the code and the input and output contracts."
+          },
+          {
+            "fr": "Créer la Function et publier sa première version, inactive.",
+            "en": "Creating the Function and publishing its first version, inactive."
+          },
+          {
+            "fr": "Gérer les conflits de version et les exécutions incertaines.",
+            "en": "Handling version conflicts and uncertain runs."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il faut l'accès aux Functions de seconde version : installer le skill ne l'active pas.",
+            "en": "You need access to second-version Functions: installing the skill does not enable it."
+          },
+          {
+            "fr": "Une exécution incertaine n'est jamais renvoyée automatiquement.",
+            "en": "An uncertain run is never resubmitted automatically."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Une Function qui prévient l'équipe",
+              "en": "A Function that alerts the team"
+            },
+            "ask": {
+              "fr": "Crée une Function qui envoie un message à l'équipe quand une commande dépasse un seuil.",
+              "en": "Create a Function that messages the team when an order exceeds a threshold."
+            },
+            "gain": {
+              "fr": "Du code prêt à être relu.",
+              "en": "Code ready to be reviewed."
+            },
+            "source": "https://skills.make.com/",
+            "icon": "automation"
+          },
+          {
+            "title": {
+              "fr": "Corriger une Function",
+              "en": "Fixing a Function"
+            },
+            "ask": {
+              "fr": "Corrige la Function de notification : elle envoie deux messages au lieu d'un.",
+              "en": "Fix the notification Function: it sends two messages instead of one."
+            },
+            "gain": {
+              "fr": "Une nouvelle version propre.",
+              "en": "A clean new version."
+            },
+            "source": "https://skills.make.com/",
+            "icon": "task"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Garde la Function inactive",
+              "en": "Keep the Function inactive"
+            },
+            "fr": "Une Function publiée reste inactive : relis-la avant de l'activer.",
+            "en": "A published Function stays inactive: read it before activating it.",
+            "source": "https://github.com/integromat/make-skills/tree/main/skills/make-functions-v2",
+            "icon": "approve"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Données modifiées par un test ?",
+              "en": "Data changed by a test?"
+            },
+            "fr": "Un test en ligne s'exécute pour de vrai : il peut écrire dans des systèmes externes.",
+            "en": "An inline test really runs: it can write to external systems.",
+            "workaround": {
+              "fr": "Essaie sur un compte d'essai, ou demande-lui de ne pas exécuter sans ton accord.",
+              "en": "Try it on a trial account, or tell it not to run without your approval."
+            },
+            "source": "https://github.com/integromat/make-skills/tree/main/skills/make-functions-v2",
+            "icon": "sandbox"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Make : skills",
+            "url": "https://skills.make.com/"
+          },
+          {
+            "label": "Make : dépôt du skill",
+            "url": "https://github.com/integromat/make-skills/tree/main/skills/make-functions-v2"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Make. Il couvre les Functions TypeScript de la version deux.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Make. It covers version two TypeScript Functions."
+        },
+        "tagline": {
+          "fr": "Du TypeScript qui tourne dans Make.",
+          "en": "TypeScript that runs in Make."
+        },
+        "without": {
+          "fr": "ton assistant devine les appels disponibles.",
+          "en": "your assistant guesses the available calls."
+        },
+        "with": {
+          "fr": "il lit les déclarations et écrit un code fidèle.",
+          "en": "it reads the declarations and writes faithful code."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Make",
+            "en": "Published by Make"
+          },
+          {
+            "fr": "Il faut un compte Make et le serveur MCP",
+            "en": "Needs a Make account and the MCP server"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il découvre les Endpoints et connexions compatibles.",
+          "en": "It discovers compatible Endpoints and connections."
+        },
+        {
+          "fr": "Il écrit le code TypeScript et ses contrats.",
+          "en": "It writes the TypeScript code and its contracts."
+        },
+        {
+          "fr": "Il publie une première version, laissée inactive.",
+          "en": "It publishes a first version, left inactive."
+        }
+      ],
       "host_name": "Make"
     },
     {
@@ -17329,6 +18087,248 @@
         {
           "label": "Make — source consultée",
           "url": "https://github.com/integromat/make-skills"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 181,
+        "last_update": "2026-12-02",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/make-scenario-building/SKILL.md",
+        "source": "https://github.com/integromat/make-skills/blob/main/skills/make-scenario-building/SKILL.md",
+        "license": "MIT",
+        "lines": 82
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/integromat/make-skills/make-scenario-building"
+        },
+        "repo": "integromat/make-skills",
+        "repo_url": "https://github.com/integromat/make-skills",
+        "installs": 473,
+        "first_seen": "2026-04-14",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/integromat/make-skills/make-scenario-building/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/integromat/make-skills/make-scenario-building/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "fail",
+            "url": "https://www.skills.sh/integromat/make-skills/make-scenario-building/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Créer ou modifier un scénario Make",
+        "en": "Create or edit a Make scenario"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "make",
+      "layout": "directory",
+      "audience": "everyone",
+      "risk": {
+        "level": "network",
+        "fr": "Chaque enregistrement remplace le scénario : tu retrouves l'ancienne version dans l'historique.",
+        "en": "Each save replaces the scenario: you get the old version back from history."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Un scénario Make se monte module après module. Ce skill donne à ton assistant l'ordre des opérations, de l'idée à l'enregistrement.",
+          "en": "A Make scenario is built module by module. This skill gives your assistant the order of operations, from the idea to the save.",
+          "source": "https://skills.make.com/"
+        },
+        "what": {
+          "fr": "Tu décris l'automatisation voulue. L'assistant trouve les applications et les modules, relie les connexions et enregistre le scénario dans Make.",
+          "en": "You describe the automation you want. The assistant finds the apps and modules, links the connections and saves the scenario in Make."
+        },
+        "verify": {
+          "fr": "Demande de créer un scénario qui copie un e-mail dans une feuille. Il doit d'abord reformuler le plan avec toi.",
+          "en": "Ask for a scenario that copies an email into a sheet. It should first restate the plan with you."
+        },
+        "for": {
+          "fr": "Tu veux automatiser une tâche répétitive dans Make sans monter chaque module à la main.",
+          "en": "You want to automate a repetitive task in Make without wiring every module by hand."
+        },
+        "not_for": {
+          "fr": "Tu veux comprendre, lancer ou déboguer un scénario existant : d'autres skills de Make le font.",
+          "en": "You want to understand, run or debug an existing scenario: other Make skills do that."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Make : skills/make-scenario-building",
+          "url": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-building"
+        },
+        "contains": [
+          {
+            "fr": "Fixer le plan en mots avec toi avant de construire.",
+            "en": "Pinning the plan in words with you before building."
+          },
+          {
+            "fr": "Trouver les applications, les modules et les connexions.",
+            "en": "Finding the apps, modules and connections."
+          },
+          {
+            "fr": "Envoyer le lien d'autorisation quand une connexion manque.",
+            "en": "Sending the authorization link when a connection is missing."
+          },
+          {
+            "fr": "Enregistrer le scénario en une seule opération par modification.",
+            "en": "Saving the scenario in a single operation per change."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Un enregistrement remplace le scénario : il le dit avant de retirer un module.",
+            "en": "A save replaces the scenario: it says so before removing a module."
+          },
+          {
+            "fr": "Il ne sert pas à expliquer, lancer ou déboguer un scénario.",
+            "en": "It is not for explaining, running or debugging a scenario."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Copier des e-mails dans une feuille",
+              "en": "Copying emails into a sheet"
+            },
+            "ask": {
+              "fr": "Crée un scénario Make qui range chaque nouvel e-mail de facture dans une feuille de calcul.",
+              "en": "Create a Make scenario that files each new invoice email in a spreadsheet."
+            },
+            "gain": {
+              "fr": "Une automatisation prête à activer.",
+              "en": "An automation ready to switch on."
+            },
+            "source": "https://skills.make.com/",
+            "icon": "automation"
+          },
+          {
+            "title": {
+              "fr": "Ajouter une étape",
+              "en": "Adding a step"
+            },
+            "ask": {
+              "fr": "Ajoute à mon scénario une notification Slack quand une ligne est ajoutée.",
+              "en": "Add a Slack notification to my scenario when a row is added."
+            },
+            "gain": {
+              "fr": "Une étape de plus, sans tout refaire.",
+              "en": "One more step, no rebuild."
+            },
+            "source": "https://skills.make.com/",
+            "icon": "task"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Nomme chaque application",
+              "en": "Name each app"
+            },
+            "fr": "Dis « Gmail » plutôt que « e-mail » : l'assistant te demande sinon de préciser.",
+            "en": "Say “Gmail” rather than “email”: otherwise the assistant asks you to specify.",
+            "source": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-building",
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Une erreur d'accès ?",
+              "en": "An access error?"
+            },
+            "fr": "Une erreur d'accès signifie que toute la connexion doit être réautorisée, avec toutes les permissions.",
+            "en": "An access error means the whole connection must be re-authorized, with every permission.",
+            "workaround": {
+              "fr": "Reconnecte l'application à Make en acceptant toutes les permissions demandées.",
+              "en": "Reconnect the app to Make, accepting every permission requested."
+            },
+            "source": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-building",
+            "icon": "rights"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Make : skills",
+            "url": "https://skills.make.com/"
+          },
+          {
+            "label": "Make : dépôt du skill",
+            "url": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-building"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant relit avant de travailler. Celui-ci vient de Make. Il l'aide à construire tes scénarios dans le bon ordre.",
+          "en": "A skill is a guide your assistant rereads before it works. This one comes from Make. It helps it build your scenarios in the right order."
+        },
+        "tagline": {
+          "fr": "Tes scénarios Make, montés dans le bon ordre.",
+          "en": "Your Make scenarios, built in the right order."
+        },
+        "without": {
+          "fr": "l'assistant monte le scénario au hasard des modules.",
+          "en": "the assistant builds the scenario module by module at random."
+        },
+        "with": {
+          "fr": "il suit un ordre clair et te fait valider le plan.",
+          "en": "it follows a clear order and has you approve the plan."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Make",
+            "en": "Published by Make"
+          },
+          {
+            "fr": "Il faut un compte Make et le serveur MCP",
+            "en": "Needs a Make account and the MCP server"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il fixe le plan en mots avant de construire.",
+          "en": "It pins the plan in words before building."
+        },
+        {
+          "fr": "Il trouve applications, modules et connexions.",
+          "en": "It finds apps, modules and connections."
+        },
+        {
+          "fr": "Il enregistre en une opération et te rappelle l'historique.",
+          "en": "It saves in one operation and reminds you of the history."
         }
       ],
       "host_name": "Make"
@@ -17394,6 +18394,248 @@
           "url": "https://github.com/integromat/make-skills"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 181,
+        "last_update": "2026-11-23",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/make-scenario-explore/SKILL.md",
+        "source": "https://github.com/integromat/make-skills/blob/main/skills/make-scenario-explore/SKILL.md",
+        "license": "MIT",
+        "lines": 70
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/integromat/make-skills/make-scenario-explore"
+        },
+        "repo": "integromat/make-skills",
+        "repo_url": "https://github.com/integromat/make-skills",
+        "installs": 68,
+        "first_seen": "2026-10-07",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/integromat/make-skills/make-scenario-explore/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/integromat/make-skills/make-scenario-explore/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "fail",
+            "url": "https://www.skills.sh/integromat/make-skills/make-scenario-explore/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Comprendre ton compte Make et tes scénarios",
+        "en": "Understand your Make account and scenarios"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "make",
+      "layout": "directory",
+      "audience": "everyone",
+      "risk": {
+        "level": "read_only",
+        "fr": "Il lit ton compte Make sans rien créer, lancer ni modifier.",
+        "en": "It reads your Make account without creating, running or changing anything."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Lire un scénario écrit par quelqu'un d'autre est pénible. Ce skill fait expliquer à ton assistant ce que fait chaque automatisation.",
+          "en": "Reading a scenario someone else wrote is a chore. This skill has your assistant explain what each automation does.",
+          "source": "https://skills.make.com/"
+        },
+        "what": {
+          "fr": "L'assistant liste tes organisations, équipes et scénarios. Il explique ce que fait un scénario et vérifie l'état de ses connexions.",
+          "en": "The assistant lists your organizations, teams and scenarios. It explains what a scenario does and checks the state of its connections."
+        },
+        "verify": {
+          "fr": "Demande « Que fait mon scénario de facturation ? ». Il doit décrire ses modules dans l'ordre, sans rien modifier.",
+          "en": "Ask “What does my invoicing scenario do?”. It should describe its modules in order, changing nothing."
+        },
+        "for": {
+          "fr": "Tu reprends un compte Make et veux comprendre ce qui tourne avant de toucher à quoi que ce soit.",
+          "en": "You take over a Make account and want to understand what runs before touching anything."
+        },
+        "not_for": {
+          "fr": "Tu veux créer, modifier ou lancer un scénario : d'autres skills de Make le font.",
+          "en": "You want to create, edit or run a scenario: other Make skills do that."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Make : skills/make-scenario-explore",
+          "url": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-explore"
+        },
+        "contains": [
+          {
+            "fr": "Lister tes organisations, équipes et dossiers.",
+            "en": "Listing your organizations, teams and folders."
+          },
+          {
+            "fr": "Retrouver un scénario par son nom ou son état.",
+            "en": "Finding a scenario by name or status."
+          },
+          {
+            "fr": "Expliquer un scénario module par module.",
+            "en": "Explaining a scenario module by module."
+          },
+          {
+            "fr": "Contrôler la santé des connexions.",
+            "en": "Checking the health of connections."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "La liste renvoie un nombre limité de scénarios : précise un nom ou un dossier.",
+            "en": "The list returns a limited number of scenarios: give a name or folder."
+          },
+          {
+            "fr": "Il ne lit que : aucune modification ni exécution.",
+            "en": "It only reads: no edits and no runs."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Reprendre un compte",
+              "en": "Taking over an account"
+            },
+            "ask": {
+              "fr": "Liste mes scénarios actifs et résume ce que fait chacun en une phrase.",
+              "en": "List my active scenarios and sum up what each does in one sentence."
+            },
+            "gain": {
+              "fr": "Une vue d'ensemble claire.",
+              "en": "A clear overview."
+            },
+            "source": "https://skills.make.com/",
+            "icon": "search"
+          },
+          {
+            "title": {
+              "fr": "Vérifier les connexions",
+              "en": "Checking connections"
+            },
+            "ask": {
+              "fr": "Dis-moi si une connexion de mes scénarios pose problème.",
+              "en": "Tell me whether any connection in my scenarios has a problem."
+            },
+            "gain": {
+              "fr": "Les pannes repérées tôt.",
+              "en": "Outages spotted early."
+            },
+            "source": "https://skills.make.com/",
+            "icon": "link"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Précise un dossier ou un nom",
+              "en": "Give a folder or name"
+            },
+            "fr": "Cibler un scénario évite de parcourir toute la liste.",
+            "en": "Targeting a scenario avoids paging through the whole list.",
+            "source": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-explore",
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Un scénario n'apparaît pas ?",
+              "en": "A scenario does not show up?"
+            },
+            "fr": "Une connexion liée à une seule organisation ne voit pas les autres.",
+            "en": "A connection bound to one organization does not see the others.",
+            "workaround": {
+              "fr": "Vérifie l'organisation et l'équipe visées, puis relance la liste.",
+              "en": "Check the organization and team, then rerun the list."
+            },
+            "source": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-explore",
+            "icon": "limit"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Make : skills",
+            "url": "https://skills.make.com/"
+          },
+          {
+            "label": "Make : dépôt du skill",
+            "url": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-explore"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant relit avant de travailler. Celui-ci vient de Make. Il apprend à ton assistant à lire ton compte sans rien casser.",
+          "en": "A skill is a guide your assistant rereads before it works. This one comes from Make. It teaches your assistant to read your account without breaking anything."
+        },
+        "tagline": {
+          "fr": "Comprendre tes scénarios, sans y toucher.",
+          "en": "Understand your scenarios without touching them."
+        },
+        "without": {
+          "fr": "tu ouvres chaque scénario pour comprendre ce qu'il fait.",
+          "en": "you open each scenario to understand what it does."
+        },
+        "with": {
+          "fr": "l'assistant te l'explique en lecture seule.",
+          "en": "the assistant explains it read-only."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Make",
+            "en": "Published by Make"
+          },
+          {
+            "fr": "Il faut un compte Make et le serveur MCP",
+            "en": "Needs a Make account and the MCP server"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il liste tes organisations, équipes et scénarios.",
+          "en": "It lists your organizations, teams and scenarios."
+        },
+        {
+          "fr": "Il explique ce que fait un scénario, module par module.",
+          "en": "It explains what a scenario does, module by module."
+        },
+        {
+          "fr": "Il contrôle l'état des connexions, en lecture seule.",
+          "en": "It checks the state of connections, read-only."
+        }
+      ],
       "host_name": "Make"
     },
     {
@@ -17409,8 +18651,8 @@
         "en": "Understand and debug a scenario run."
       },
       "use_case": {
-        "fr": "Lance, active et désactive des scénarios, examine et débogue leurs exécutions, et enquête sur un webhook.",
-        "en": "Runs, activates and deactivates scenarios, reviews and debugs their executions, and investigates a webhook."
+        "fr": "Lance, active et désactive des scénarios. Examine et débogue leurs exécutions, et cherche pourquoi un scénario sur appel extérieur ne reçoit rien.",
+        "en": "Runs, activates and deactivates scenarios. Reviews and debugs their executions, and looks into why a scenario waiting for an outside call receives nothing."
       },
       "example": {
         "fr": "Pourquoi mon scénario d'hier a-t-il échoué ? Montre-moi l'erreur.",
@@ -17455,6 +18697,248 @@
         {
           "label": "Make — source consultée",
           "url": "https://github.com/integromat/make-skills"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 181,
+        "last_update": "2026-12-01",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/make-scenario-operations/SKILL.md",
+        "source": "https://github.com/integromat/make-skills/blob/main/skills/make-scenario-operations/SKILL.md",
+        "license": "MIT",
+        "lines": 91
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/integromat/make-skills/make-scenario-operations"
+        },
+        "repo": "integromat/make-skills",
+        "repo_url": "https://github.com/integromat/make-skills",
+        "installs": 72,
+        "first_seen": "2026-10-07",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/integromat/make-skills/make-scenario-operations/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/integromat/make-skills/make-scenario-operations/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "fail",
+            "url": "https://www.skills.sh/integromat/make-skills/make-scenario-operations/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Lancer et déboguer tes scénarios Make",
+        "en": "Run and debug your Make scenarios"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "make",
+      "layout": "directory",
+      "audience": "everyone",
+      "risk": {
+        "level": "network",
+        "fr": "Il peut lancer, activer ou désactiver un scénario : ces actions ont de vrais effets.",
+        "en": "It can run, activate or deactivate a scenario: these actions have real effects."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Quand un scénario plante, on veut savoir où et pourquoi. Ce skill guide ton assistant du lancement jusqu'au détail de l'erreur.",
+          "en": "When a scenario fails, you want to know where and why. This skill guides your assistant from the launch down to the error detail.",
+          "source": "https://skills.make.com/"
+        },
+        "what": {
+          "fr": "L'assistant lance, active ou désactive un scénario, puis examine ses exécutions et le détail d'un échec. Il cherche aussi pourquoi un appel extérieur attendu n'arrive pas.",
+          "en": "The assistant runs, activates or deactivates a scenario, then examines its executions and a failure in detail. It also looks into why an expected outside call never arrives."
+        },
+        "verify": {
+          "fr": "Demande pourquoi ton dernier scénario a échoué. Il doit remonter l'exécution et te montrer le module en cause.",
+          "en": "Ask why your last scenario failed. It should trace the execution and show you the module at fault."
+        },
+        "for": {
+          "fr": "Tu as un scénario qui échoue, ou tu veux le lancer et l'activer sans quitter la conversation.",
+          "en": "You have a scenario that fails, or want to run and activate it without leaving the chat."
+        },
+        "not_for": {
+          "fr": "Tu veux créer ou modifier un scénario : le skill de construction est fait pour cela.",
+          "en": "You want to create or edit a scenario: the building skill is for that."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Make : skills/make-scenario-operations",
+          "url": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-operations"
+        },
+        "contains": [
+          {
+            "fr": "Lancer un scénario selon son type de déclencheur.",
+            "en": "Running a scenario according to its trigger type."
+          },
+          {
+            "fr": "Activer ou désactiver un scénario.",
+            "en": "Switching a scenario on or off."
+          },
+          {
+            "fr": "Examiner une exécution et descendre module par module.",
+            "en": "Examining an execution and drilling down module by module."
+          },
+          {
+            "fr": "Enquêter quand un scénario attend un appel extérieur qui n'arrive pas.",
+            "en": "Investigating when a scenario waits for an outside call that never comes."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Quand le scénario attend un appel extérieur, rien ne s'exécute : il faut déclencher un vrai appel.",
+            "en": "When the scenario waits for an outside call, nothing runs: a real call has to be triggered."
+          },
+          {
+            "fr": "Un nouveau scénario démarre inactif : il faut l'activer.",
+            "en": "A new scenario starts inactive: it must be activated."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Un scénario en erreur",
+              "en": "A scenario in error"
+            },
+            "ask": {
+              "fr": "Trouve pourquoi mon scénario de relance a échoué hier et montre-moi le module en cause.",
+              "en": "Find out why my reminder scenario failed yesterday and show me the module at fault."
+            },
+            "gain": {
+              "fr": "La cause, pas seulement le symptôme.",
+              "en": "The cause, not only the symptom."
+            },
+            "source": "https://skills.make.com/",
+            "icon": "task"
+          },
+          {
+            "title": {
+              "fr": "Un appel qui n'arrive pas",
+              "en": "A call that never arrives"
+            },
+            "ask": {
+              "fr": "Mon scénario attend un appel extérieur et ne reçoit rien. Aide-moi à comprendre pourquoi.",
+              "en": "My scenario waits for an outside call and receives nothing. Help me work out why."
+            },
+            "gain": {
+              "fr": "Un blocage levé plus vite.",
+              "en": "A blockage cleared sooner."
+            },
+            "source": "https://skills.make.com/",
+            "icon": "link"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Lance après avoir relu",
+              "en": "Run after reading"
+            },
+            "fr": "Un lancement agit pour de vrai sur tes applications : relis le scénario avant.",
+            "en": "A run acts for real on your apps: read the scenario first.",
+            "source": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-operations",
+            "icon": "confirm"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Le scénario ne s'active pas ?",
+              "en": "The scenario will not activate?"
+            },
+            "fr": "Un refus d'activation vient presque toujours d'un module mal configuré.",
+            "en": "An activation refusal almost always comes from a misconfigured module.",
+            "workaround": {
+              "fr": "Demande la liste des problèmes par module, puis corrige-les avant de réessayer.",
+              "en": "Ask for the issues per module, then fix them before retrying."
+            },
+            "source": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-operations",
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Make : skills",
+            "url": "https://skills.make.com/"
+          },
+          {
+            "label": "Make : dépôt du skill",
+            "url": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-operations"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant relit avant de travailler. Celui-ci vient de Make. Il couvre ce qui se passe une fois le scénario créé.",
+          "en": "A skill is a guide your assistant rereads before it works. This one comes from Make. It covers what happens once the scenario exists."
+        },
+        "tagline": {
+          "fr": "Lancer et comprendre les échecs.",
+          "en": "Run it and understand the failures."
+        },
+        "without": {
+          "fr": "tu fouilles l'historique à la main pour trouver l'erreur.",
+          "en": "you dig through history by hand to find the error."
+        },
+        "with": {
+          "fr": "l'assistant suit l'exécution jusqu'au module fautif.",
+          "en": "the assistant follows the execution to the faulty module."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Make",
+            "en": "Published by Make"
+          },
+          {
+            "fr": "Il faut un compte Make et le serveur MCP",
+            "en": "Needs a Make account and the MCP server"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il lance, active ou désactive un scénario.",
+          "en": "It runs, activates or deactivates a scenario."
+        },
+        {
+          "fr": "Il examine les exécutions jusqu'au module en cause.",
+          "en": "It examines executions down to the module at fault."
+        },
+        {
+          "fr": "Il enquête quand un appel extérieur n'arrive pas.",
+          "en": "It investigates when an outside call never arrives."
         }
       ],
       "host_name": "Make"
@@ -17518,6 +19002,248 @@
         {
           "label": "Make — source consultée",
           "url": "https://github.com/integromat/make-skills"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 181,
+        "last_update": "2026-11-23",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/make-scenario-reference/SKILL.md",
+        "source": "https://github.com/integromat/make-skills/blob/main/skills/make-scenario-reference/SKILL.md",
+        "license": "MIT",
+        "lines": 101
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/integromat/make-skills/make-scenario-reference"
+        },
+        "repo": "integromat/make-skills",
+        "repo_url": "https://github.com/integromat/make-skills",
+        "installs": 71,
+        "first_seen": "2026-10-07",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/integromat/make-skills/make-scenario-reference/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/integromat/make-skills/make-scenario-reference/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "fail",
+            "url": "https://www.skills.sh/integromat/make-skills/make-scenario-reference/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Comprendre les refus des outils Make",
+        "en": "Understand why Make tools refuse"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "make",
+      "layout": "directory",
+      "audience": "everyone",
+      "risk": {
+        "level": "read_only",
+        "fr": "C'est une page de repères : elle ne fait rien d'elle-même.",
+        "en": "It is a reference page: it does nothing by itself."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Si un outil Make répond « interdit » sans expliquer, ce skill donne à ton assistant la règle commune. C'est un dictionnaire des refus.",
+          "en": "If a Make tool answers “forbidden” without explaining, this skill gives your assistant the shared rule. It acts as a dictionary of refusals.",
+          "source": "https://skills.make.com/"
+        },
+        "what": {
+          "fr": "Ton assistant le charge quand un outil Make renvoie une erreur d'accès ou refuse une écriture. Il y trouve les conventions communes à tous les outils.",
+          "en": "Your assistant loads it when a Make tool returns an access error or refuses a write. It finds the conventions shared by all tools there."
+        },
+        "verify": {
+          "fr": "Provoque une erreur d'accès dans Make. Il doit expliquer qu'il faut réautoriser toute la connexion, pas un seul outil.",
+          "en": "Trigger an access error in Make. It should explain that the whole connection needs re-authorizing, not a single tool."
+        },
+        "for": {
+          "fr": "Tu utilises plusieurs skills Make et veux que ton assistant comprenne les refus au lieu de tourner en rond.",
+          "en": "You use several Make skills and want your assistant to understand refusals instead of going in circles."
+        },
+        "not_for": {
+          "fr": "Tu veux construire, expliquer ou lancer un scénario : les autres skills de Make le font.",
+          "en": "You want to build, explain or run a scenario: the other Make skills do that."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Make : skills/make-scenario-reference",
+          "url": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-reference"
+        },
+        "contains": [
+          {
+            "fr": "Expliquer les noms d'outils et leurs conventions.",
+            "en": "Explaining tool names and their conventions."
+          },
+          {
+            "fr": "Rappeler que les permissions vont ensemble, tout ou rien.",
+            "en": "Recalling that permissions go together, all or nothing."
+          },
+          {
+            "fr": "Interpréter les remarques jointes aux résultats.",
+            "en": "Interpreting the remarks attached to results."
+          },
+          {
+            "fr": "Dire quand un refus est voulu.",
+            "en": "Saying when a refusal is on purpose."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il n'agit pas : il aide seulement à comprendre les outils Make.",
+            "en": "It does not act: it only helps to understand Make's tools."
+          },
+          {
+            "fr": "Il suppose les autres skills Make installés pour les tâches courantes.",
+            "en": "It assumes the other Make skills are installed for everyday tasks."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Une écriture refusée",
+              "en": "A refused write"
+            },
+            "ask": {
+              "fr": "Make a refusé d'enregistrer mon scénario. Explique pourquoi.",
+              "en": "Make refused to save my scenario. Explain why."
+            },
+            "gain": {
+              "fr": "Un refus enfin compris.",
+              "en": "A refusal finally understood."
+            },
+            "source": "https://skills.make.com/",
+            "icon": "doc"
+          },
+          {
+            "title": {
+              "fr": "Un outil qui manque",
+              "en": "A missing tool"
+            },
+            "ask": {
+              "fr": "Aucun outil Make ne semble faire ce que je demande. Dis-moi si c'est voulu.",
+              "en": "No Make tool seems to do what I ask. Tell me whether that is on purpose."
+            },
+            "gain": {
+              "fr": "Savoir si ça vaut le coup d'insister.",
+              "en": "Knowing whether to keep trying."
+            },
+            "source": "https://skills.make.com/",
+            "icon": "search"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Réautorise la connexion en entier",
+              "en": "Reauthorize the whole connection"
+            },
+            "fr": "Une erreur d'accès demande d'accepter toutes les permissions, pas une seule.",
+            "en": "An access error calls for accepting every permission, not just one.",
+            "source": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-reference",
+            "icon": "rights"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Tout reste refusé malgré tout ?",
+              "en": "Still refused after all?"
+            },
+            "fr": "Certaines surfaces refusent volontairement une action : aucune permission ne la débloque.",
+            "en": "Some surfaces refuse an action on purpose: no permission unlocks it.",
+            "workaround": {
+              "fr": "Passe par l'interface de Make pour cette action.",
+              "en": "Use Make's interface for that action."
+            },
+            "source": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-reference",
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Make : skills",
+            "url": "https://skills.make.com/"
+          },
+          {
+            "label": "Make : dépôt du skill",
+            "url": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-reference"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant relit avant de travailler. Celui-ci vient de Make. C'est le mode d'emploi commun de ses outils de scénarios.",
+          "en": "A skill is a guide your assistant rereads before it works. This one comes from Make. It is the shared manual for its scenario tools."
+        },
+        "tagline": {
+          "fr": "Le mode d'emploi des outils Make.",
+          "en": "The manual for Make's tools."
+        },
+        "without": {
+          "fr": "ton assistant insiste devant un refus sans le comprendre.",
+          "en": "your assistant keeps pushing at a refusal without understanding it."
+        },
+        "with": {
+          "fr": "il sait pourquoi l'outil refuse et quoi faire.",
+          "en": "it knows why the tool refuses and what to do."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Make",
+            "en": "Published by Make"
+          },
+          {
+            "fr": "Il faut un compte Make et le serveur MCP",
+            "en": "Needs a Make account and the MCP server"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il explique les conventions communes aux outils Make.",
+          "en": "It explains the conventions shared by Make's tools."
+        },
+        {
+          "fr": "Il rappelle qu'une erreur d'accès demande toutes les permissions.",
+          "en": "It recalls that an access error needs every permission."
+        },
+        {
+          "fr": "Il dit quand un refus est voulu.",
+          "en": "It says when a refusal is on purpose."
         }
       ],
       "host_name": "Make"

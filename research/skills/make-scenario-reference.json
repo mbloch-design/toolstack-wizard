@@ -58,5 +58,247 @@
       "label": "Make — source consultée",
       "url": "https://github.com/integromat/make-skills"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 181,
+    "last_update": "2026-11-23",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/make-scenario-reference/SKILL.md",
+    "source": "https://github.com/integromat/make-skills/blob/main/skills/make-scenario-reference/SKILL.md",
+    "license": "MIT",
+    "lines": 101
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/integromat/make-skills/make-scenario-reference"
+    },
+    "repo": "integromat/make-skills",
+    "repo_url": "https://github.com/integromat/make-skills",
+    "installs": 71,
+    "first_seen": "2026-10-07",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/integromat/make-skills/make-scenario-reference/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/integromat/make-skills/make-scenario-reference/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "fail",
+        "url": "https://www.skills.sh/integromat/make-skills/make-scenario-reference/security/snyk"
+      }
+    ]
+  },
+  "display_name": {
+    "fr": "Comprendre les refus des outils Make",
+    "en": "Understand why Make tools refuse"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "make",
+  "layout": "directory",
+  "audience": "everyone",
+  "risk": {
+    "level": "read_only",
+    "fr": "C'est une page de repères : elle ne fait rien d'elle-même.",
+    "en": "It is a reference page: it does nothing by itself."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Si un outil Make répond « interdit » sans expliquer, ce skill donne à ton assistant la règle commune. C'est un dictionnaire des refus.",
+      "en": "If a Make tool answers “forbidden” without explaining, this skill gives your assistant the shared rule. It acts as a dictionary of refusals.",
+      "source": "https://skills.make.com/"
+    },
+    "what": {
+      "fr": "Ton assistant le charge quand un outil Make renvoie une erreur d'accès ou refuse une écriture. Il y trouve les conventions communes à tous les outils.",
+      "en": "Your assistant loads it when a Make tool returns an access error or refuses a write. It finds the conventions shared by all tools there."
+    },
+    "verify": {
+      "fr": "Provoque une erreur d'accès dans Make. Il doit expliquer qu'il faut réautoriser toute la connexion, pas un seul outil.",
+      "en": "Trigger an access error in Make. It should explain that the whole connection needs re-authorizing, not a single tool."
+    },
+    "for": {
+      "fr": "Tu utilises plusieurs skills Make et veux que ton assistant comprenne les refus au lieu de tourner en rond.",
+      "en": "You use several Make skills and want your assistant to understand refusals instead of going in circles."
+    },
+    "not_for": {
+      "fr": "Tu veux construire, expliquer ou lancer un scénario : les autres skills de Make le font.",
+      "en": "You want to build, explain or run a scenario: the other Make skills do that."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Make : skills/make-scenario-reference",
+      "url": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-reference"
+    },
+    "contains": [
+      {
+        "fr": "Expliquer les noms d'outils et leurs conventions.",
+        "en": "Explaining tool names and their conventions."
+      },
+      {
+        "fr": "Rappeler que les permissions vont ensemble, tout ou rien.",
+        "en": "Recalling that permissions go together, all or nothing."
+      },
+      {
+        "fr": "Interpréter les remarques jointes aux résultats.",
+        "en": "Interpreting the remarks attached to results."
+      },
+      {
+        "fr": "Dire quand un refus est voulu.",
+        "en": "Saying when a refusal is on purpose."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il n'agit pas : il aide seulement à comprendre les outils Make.",
+        "en": "It does not act: it only helps to understand Make's tools."
+      },
+      {
+        "fr": "Il suppose les autres skills Make installés pour les tâches courantes.",
+        "en": "It assumes the other Make skills are installed for everyday tasks."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Une écriture refusée",
+          "en": "A refused write"
+        },
+        "ask": {
+          "fr": "Make a refusé d'enregistrer mon scénario. Explique pourquoi.",
+          "en": "Make refused to save my scenario. Explain why."
+        },
+        "gain": {
+          "fr": "Un refus enfin compris.",
+          "en": "A refusal finally understood."
+        },
+        "source": "https://skills.make.com/",
+        "icon": "doc"
+      },
+      {
+        "title": {
+          "fr": "Un outil qui manque",
+          "en": "A missing tool"
+        },
+        "ask": {
+          "fr": "Aucun outil Make ne semble faire ce que je demande. Dis-moi si c'est voulu.",
+          "en": "No Make tool seems to do what I ask. Tell me whether that is on purpose."
+        },
+        "gain": {
+          "fr": "Savoir si ça vaut le coup d'insister.",
+          "en": "Knowing whether to keep trying."
+        },
+        "source": "https://skills.make.com/",
+        "icon": "search"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Réautorise la connexion en entier",
+          "en": "Reauthorize the whole connection"
+        },
+        "fr": "Une erreur d'accès demande d'accepter toutes les permissions, pas une seule.",
+        "en": "An access error calls for accepting every permission, not just one.",
+        "source": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-reference",
+        "icon": "rights"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Tout reste refusé malgré tout ?",
+          "en": "Still refused after all?"
+        },
+        "fr": "Certaines surfaces refusent volontairement une action : aucune permission ne la débloque.",
+        "en": "Some surfaces refuse an action on purpose: no permission unlocks it.",
+        "workaround": {
+          "fr": "Passe par l'interface de Make pour cette action.",
+          "en": "Use Make's interface for that action."
+        },
+        "source": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-reference",
+        "icon": "blocked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Make : skills",
+        "url": "https://skills.make.com/"
+      },
+      {
+        "label": "Make : dépôt du skill",
+        "url": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-reference"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant relit avant de travailler. Celui-ci vient de Make. C'est le mode d'emploi commun de ses outils de scénarios.",
+      "en": "A skill is a guide your assistant rereads before it works. This one comes from Make. It is the shared manual for its scenario tools."
+    },
+    "tagline": {
+      "fr": "Le mode d'emploi des outils Make.",
+      "en": "The manual for Make's tools."
+    },
+    "without": {
+      "fr": "ton assistant insiste devant un refus sans le comprendre.",
+      "en": "your assistant keeps pushing at a refusal without understanding it."
+    },
+    "with": {
+      "fr": "il sait pourquoi l'outil refuse et quoi faire.",
+      "en": "it knows why the tool refuses and what to do."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Make",
+        "en": "Published by Make"
+      },
+      {
+        "fr": "Il faut un compte Make et le serveur MCP",
+        "en": "Needs a Make account and the MCP server"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il explique les conventions communes aux outils Make.",
+      "en": "It explains the conventions shared by Make's tools."
+    },
+    {
+      "fr": "Il rappelle qu'une erreur d'accès demande toutes les permissions.",
+      "en": "It recalls that an access error needs every permission."
+    },
+    {
+      "fr": "Il dit quand un refus est voulu.",
+      "en": "It says when a refusal is on purpose."
+    }
   ]
 }
