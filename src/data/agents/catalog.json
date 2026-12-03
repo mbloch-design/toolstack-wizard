@@ -1159,7 +1159,7 @@
           }
         }
       },
-      "verified_on": "2026-11-16",
+      "verified_on": "2026-12-03",
       "access": "read_write",
       "plan": "all",
       "capabilities": [
@@ -1578,6 +1578,11 @@
           "fr": "La seule adresse officielle est https://mcp.buffer.com/mcp.",
           "en": "The only official address is https://mcp.buffer.com/mcp."
         }
+      ],
+      "transport": "remote",
+      "auth": [
+        "oauth",
+        "key"
       ],
       "host_name": "Buffer"
     },
