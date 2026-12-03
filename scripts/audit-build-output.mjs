@@ -54,7 +54,9 @@ const budgets = {
   // FR/EN, plus three document skill sheets. Measured 15,5xx files; byte ceilings unchanged.
   // 2026-11-27: skill and MCP sheet rework (R4): the Fold component and the new sheet chunks add one file (15,541). Ceiling +5; byte ceilings unchanged.
   // 2026-12-03: five MCP sheets (Qonto, Pennylane, Brevo, Pipedrive, Google Workspace) and the skill-creator skill, FR/EN, plus its SKILL.md and ZIP: measured 15,554 files. Ceiling +10; byte ceilings unchanged.
-  files: 15_564,
+  // 2026-12-03: 45 SKILL.md files published for the newly analysed skills (Stripe, Make, Webflow, Figma, Miro, Shopify,
+  // Google Analytics) and the /agents/start guide, FR/EN: measured 15,611 files (+47, all accounted for). Ceiling +10; byte ceilings unchanged.
+  files: 15_621,
   // Four-listing release: measured total 850.2 MiB after Pixlr addition.
   // 2026-10-02 (US-NAV-01): search and menu buttons in the shared topbar add
   // about 2 KB of markup and critical CSS to each of the ~13,100 pages, plus
