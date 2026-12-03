@@ -75,8 +75,8 @@
       "en": "You publish site changes for clients and want to review them before they go out."
     },
     "not_for": {
-      "fr": "Tu ne demandes jamais un audit du site avec cette fiche : elle ne fait que préparer la publication.",
-      "en": "You never ask this skill for a site audit: it only prepares the publish."
+      "fr": "Tu veux un audit de ton site : ce skill ne fait que préparer la publication.",
+      "en": "You want an audit of your site: this skill only prepares the publish."
     },
     "origin": {
       "label": "Dépôt GitHub de Webflow",

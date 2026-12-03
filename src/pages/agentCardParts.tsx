@@ -46,7 +46,7 @@ export function refinedMcpCard(card: McpCard, lang: Lang, o: { mark: ReactNode; 
   const name = serverName(card, o.toolName, o.sibling, lang);
   return {
     key: card.slug, mark: o.mark, name, to: `/mcp/${card.slug}`, by: en ? `By ${card.publisher} · Official` : `Par ${card.publisher} · Officiel`,
-    text: cardLineOf("mcp", card.slug, lang) ?? [card.card ? say(lang, card.card) : "", say(lang, card.summary)].filter(Boolean).join(" "), foot: [],
+    text: cardLineOf("mcp", card.slug, lang) ?? (card.card ? say(lang, card.card) : say(lang, card.summary)), foot: [],
     ...(o.action ? { action: o.action } : {}),
     refined: { publisher: card.publisher, showPublisher: !card.name.toLowerCase().includes(card.publisher.toLowerCase()) && !o.toolName.toLowerCase().includes(card.publisher.toLowerCase()), facts: [
       ...(card.transport === "remote" ? [{ icon: <Cloud size={14} strokeWidth={1.5} />, label: en ? "Online" : "En ligne" }] : card.transport === "local" ? [{ icon: <Laptop2 size={14} strokeWidth={1.5} />, label: en ? "On computer" : "Sur ordinateur" }] : []),

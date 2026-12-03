@@ -39,11 +39,6 @@
       "client": "any",
       "type": "command",
       "value": "npx skills add https://docs.stripe.com"
-    },
-    {
-      "client": "any",
-      "type": "command",
-      "value": "stripe agent setup"
     }
   ],
   "requires": {
@@ -81,7 +76,7 @@
       "en": "You are torn between several ways to take your first Stripe payment and want the right choice from the start."
     },
     "not_for": {
-      "fr": "Tu cherches les données de ton compte en production : cette fiche ne les lit pas, il faut le serveur MCP Stripe.",
+      "fr": "Tu cherches les données de ton compte en production : ce skill ne les lit pas, il faut le serveur MCP Stripe.",
       "en": "You want live account data: this skill does not read it, the Stripe MCP server does."
     },
     "origin": {
@@ -182,7 +177,7 @@
           "fr": "Posé à la main, il vieillit",
           "en": "Hand-installed, it ages"
         },
-        "fr": "Installée avec npx, elle ne se met pas à jour seule et peut garder des conseils dépassés.",
+        "fr": "Installé avec npx, il ne se met pas à jour seul et peut garder des conseils dépassés.",
         "en": "Installed with npx, it does not update on its own and may keep outdated advice.",
         "workaround": {
           "fr": "Lance la mise à jour de temps en temps, ou passe par le plugin Stripe, qui se met à jour seul.",

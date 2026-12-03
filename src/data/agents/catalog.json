@@ -5877,7 +5877,7 @@
           "type": "steps",
           "value": {
             "fr": "Personnaliser > Connecteurs > Découvrir > cherche Make, clique sur + ; dans l'écran d'autorisation, choisis l'organisation et les périmètres ; clique sur Autoriser.",
-            "en": "Customize > Connectors > Discover > search Make, click +; select Organization and scopes in OAuth consent; click Allow"
+            "en": "Customize > Connectors > Discover > search Make, click +; select Organization and scopes on the consent screen; click Allow"
           }
         },
         {
@@ -16382,11 +16382,6 @@
           "client": "any",
           "type": "command",
           "value": "npx skills add https://docs.stripe.com"
-        },
-        {
-          "client": "any",
-          "type": "command",
-          "value": "stripe agent setup"
         }
       ],
       "requires": {
@@ -16424,7 +16419,7 @@
           "en": "You are torn between several ways to take your first Stripe payment and want the right choice from the start."
         },
         "not_for": {
-          "fr": "Tu cherches les données de ton compte en production : cette fiche ne les lit pas, il faut le serveur MCP Stripe.",
+          "fr": "Tu cherches les données de ton compte en production : ce skill ne les lit pas, il faut le serveur MCP Stripe.",
           "en": "You want live account data: this skill does not read it, the Stripe MCP server does."
         },
         "origin": {
@@ -16525,7 +16520,7 @@
               "fr": "Posé à la main, il vieillit",
               "en": "Hand-installed, it ages"
             },
-            "fr": "Installée avec npx, elle ne se met pas à jour seule et peut garder des conseils dépassés.",
+            "fr": "Installé avec npx, il ne se met pas à jour seul et peut garder des conseils dépassés.",
             "en": "Installed with npx, it does not update on its own and may keep outdated advice.",
             "workaround": {
               "fr": "Lance la mise à jour de temps en temps, ou passe par le plugin Stripe, qui se met à jour seul.",
@@ -18282,8 +18277,8 @@
           "en": "You publish site changes for clients and want to review them before they go out."
         },
         "not_for": {
-          "fr": "Tu ne demandes jamais un audit du site avec cette fiche : elle ne fait que préparer la publication.",
-          "en": "You never ask this skill for a site audit: it only prepares the publish."
+          "fr": "Tu veux un audit de ton site : ce skill ne fait que préparer la publication.",
+          "en": "You want an audit of your site: this skill only prepares the publish."
         },
         "origin": {
           "label": "Dépôt GitHub de Webflow",

@@ -16,7 +16,7 @@ export const NEED_UNIVERSES: Array<{
   related: string[];
 }> = [
   {
-    categoryId: "organization", labelFr: "Productivité & Travail", labelEn: "Productivity & Work",
+    categoryId: "organization", labelFr: "Productivité et travail", labelEn: "Productivity & Work",
     subsFr: ["Notes", "Gestion de projet", "Gestion de tâches", "Base de connaissances"],
     subsEn: ["Notes", "Project Management", "Task Management", "Knowledge Base"],
     related: ["project-management", "productivity-tracking"],
@@ -49,7 +49,7 @@ export const NEED_UNIVERSES: Array<{
     ],
   },
   {
-    categoryId: "email-productivity", labelFr: "Marketing & Ventes", labelEn: "Marketing & Sales",
+    categoryId: "email-productivity", labelFr: "Marketing et ventes", labelEn: "Marketing & Sales",
     subsFr: ["Newsletter", "Prospection", "Réseaux sociaux", "Campagnes e-mail"],
     subsEn: ["Email Outreach", "Newsletter", "Prospecting", "Social Media"],
     related: ["crm", "analytics"],
@@ -71,7 +71,7 @@ export const NEED_UNIVERSES: Array<{
     ],
   },
   {
-    categoryId: "nocode-web", labelFr: "Développement & No-Code", labelEn: "Development & No-Code",
+    categoryId: "nocode-web", labelFr: "Développement et no-code", labelEn: "Development & No-Code",
     subsFr: ["DevOps", "Créateurs de sites", "E-commerce", "Créateurs d'apps"],
     subsEn: ["DevOps", "Website Builders", "E-commerce", "App Builders"],
     related: ["automation", "security"],
@@ -93,7 +93,7 @@ export const NEED_UNIVERSES: Array<{
     ],
   },
   {
-    categoryId: "analytics", labelFr: "Données & Analytics", labelEn: "Data & Analytics",
+    categoryId: "analytics", labelFr: "Données et analyse", labelEn: "Data & Analytics",
     subsFr: ["SEO", "Visualisation de données", "Tableaux de bord", "Recherche utilisateur"],
     subsEn: ["SEO", "Data Visualization", "Dashboards", "User Research"],
     related: ["email-productivity", "nocode-web"],

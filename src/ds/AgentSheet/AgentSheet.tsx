@@ -71,7 +71,11 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
   const clients = clientsOf(sheet);
   const everyday = clients.filter((client) => (["claude", "chatgpt", "gemini", "copilot"] as ClientId[]).includes(client));
   const hasCode = clients.some((client) => !everyday.includes(client));
-  const accessChecked = (sheet.tools ?? []).length > 0 && ((sheet.access === "read_write") === (sheet.tools ?? []).some((tool) => ["write", "delete", "send", "pay"].includes(tool.kind)));
+  // The access word is shown when the sheet backs it: by its tool list, or else by its permission rows (the « Garder la main » table).
+  const writes = (kinds: string[]) => kinds.some((kind) => ["write", "delete", "send", "pay"].includes(kind));
+  const accessChecked = (sheet.tools ?? []).length > 0
+    ? (sheet.access === "read_write") === writes((sheet.tools ?? []).map((tool) => tool.kind))
+    : (sheet.permissions ?? []).length > 0 && (sheet.access === "read_write") === writes((sheet.permissions ?? []).map((row) => row.kind));
   const accessWord = accessChecked ? (sheet.access === "read" ? t("Lecture seule", "Read only") : sheet.access === "read_write" ? t("Peut modifier", "Can change things") : undefined) : undefined;
   const planWord = ({ all: t("Tous", "All"), paid: t("Payant", "Paid"), specific: t("Certains", "Some") } as Record<string, string>)[sheet.plan];
   // The colour follows the risk, not the yes or the no: reading is neutral; to change or delete is amber; « No » on a risky power is the good news.
