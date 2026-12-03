@@ -11,7 +11,7 @@
     "en": "Inventory the site and give it a health score."
   },
   "use_case": {
-    "fr": "Passe en revue les pages et les collections CMS du site, lui donne une note de santé et propose des actions concrètes.",
+    "fr": "Passe en revue les pages et les collections CMS du site. Il lui donne une note de santé et propose des actions concrètes.",
     "en": "Reviews the site's pages and CMS collections, gives a health score and suggests concrete actions."
   },
   "example": {
@@ -55,5 +55,266 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
-  ]
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-05-09",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/site-audit/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/site-audit/SKILL.md",
+    "license": "MIT",
+    "lines": 385
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/site-audit"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 338,
+    "first_seen": "2026-01-21",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/site-audit/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/site-audit/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/webflow/webflow-skills/site-audit/security/snyk"
+      }
+    ]
+  },
+  "display_name": {
+    "fr": "Auditer ton site Webflow",
+    "en": "Audit your Webflow site"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "risk": {
+    "level": "read_only",
+    "fr": "Il lit ton site sans rien modifier : tu peux le relancer sans risque.",
+    "en": "It reads your site without changing anything: you can run it again safely."
+  },
+  "linked_tool": "webflow",
+  "summary_points": [
+    {
+      "fr": "Il fait l'inventaire des pages, statiques ou modèles CMS, avec leurs dates de publication.",
+      "en": "It lists the pages, static or CMS templates, with their publishing dates."
+    },
+    {
+      "fr": "Il décrit chaque collection : champs, éléments publiés, brouillons et archivés.",
+      "en": "It describes each collection: fields, published items, drafts and archived."
+    },
+    {
+      "fr": "Il note la santé du site et exporte le rapport en plusieurs formats.",
+      "en": "It scores the site's health and exports the report in several formats."
+    }
+  ],
+  "layout": "directory",
+  "advice": {
+    "verdict": {
+      "fr": "Pour avoir l'état des lieux d'un site Webflow en une conversation, lance cet audit : pages, collections et recommandations. Il ne modifie rien.",
+      "en": "To get a site's full picture in one conversation, run this audit: pages, collections and recommendations. It changes nothing.",
+      "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit"
+    },
+    "what": {
+      "fr": "Quand tu demandes un audit, l'assistant fait l'inventaire des pages et des collections du site. Il note leur état et propose des pistes d'amélioration.",
+      "en": "When you ask for an audit, the assistant lists the site's pages and collections. It notes their state and suggests improvements."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à faire le tour d'un site Webflow. Il lit le site, sans rien écrire.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to go over a Webflow site. It reads the site and writes nothing."
+    },
+    "tagline": {
+      "fr": "Le tour complet d'un site Webflow, sans rien modifier.",
+      "en": "A full tour of a Webflow site, changing nothing."
+    },
+    "without": {
+      "fr": "tu cliques page par page dans Webflow pour savoir ce qui existe.",
+      "en": "you click page by page in Webflow to find out what exists."
+    },
+    "with": {
+      "fr": "il liste les pages, les collections et leur état, puis te dit quoi corriger.",
+      "en": "it lists the pages, the collections and their state, then tells you what to fix."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Demande le serveur Webflow",
+        "en": "Needs the Webflow server"
+      },
+      {
+        "fr": "Lecture seule",
+        "en": "Read-only"
+      }
+    ],
+    "verify": {
+      "fr": "Demande l'audit d'un de tes sites : tu dois recevoir l'inventaire des pages et des collections.",
+      "en": "Ask for an audit of one of your sites: you should get the inventory of pages and collections."
+    },
+    "for": {
+      "fr": "Tu reprends ou gères des sites Webflow pour des clients.",
+      "en": "You take over or manage Webflow sites for clients."
+    },
+    "not_for": {
+      "fr": "Tu veux corriger le site : cet audit lit, il ne répare pas.",
+      "en": "You want to fix the site: this audit reads, it does not repair."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/site-audit",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit"
+    },
+    "contains": [
+      {
+        "fr": "Inventaire des pages : pages statiques et modèles CMS, avec dates de publication et de mise à jour.",
+        "en": "Inventory of pages: static pages and CMS templates, with publishing and update dates."
+      },
+      {
+        "fr": "Inventaire des collections : champs, éléments publiés, brouillons, archivés.",
+        "en": "Inventory of collections: fields, published items, drafts, archived."
+      },
+      {
+        "fr": "Un bilan de santé avec des recommandations comparées aux bonnes pratiques.",
+        "en": "A health check with recommendations compared to best practices."
+      },
+      {
+        "fr": "Un export du rapport en plusieurs formats.",
+        "en": "An export of the report in several formats."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il ne modifie rien : pour corriger, il faut un autre skill (liens, images, accessibilité).",
+        "en": "It changes nothing: to fix things you need another skill (links, images, accessibility)."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Reprendre un site client",
+          "en": "Take over a client site"
+        },
+        "ask": {
+          "fr": "Fais l'audit de mon site Webflow : liste les pages, les collections et ce qui n'est pas publié.",
+          "en": "Audit my Webflow site: list the pages, the collections and what is not published."
+        },
+        "gain": {
+          "fr": "L'état des lieux en un rapport.",
+          "en": "The full picture in one report."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
+        "icon": "web"
+      },
+      {
+        "title": {
+          "fr": "Préparer une migration",
+          "en": "Prepare a migration"
+        },
+        "ask": {
+          "fr": "Fais l'audit de mon site et dis-moi ce qu'il faut déplacer ou nettoyer avant la migration.",
+          "en": "Audit my site and tell me what to move or clean up before the migration."
+        },
+        "gain": {
+          "fr": "Une liste de contenus à traiter.",
+          "en": "A list of content to deal with."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
+        "icon": "task"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Compare d'une fois à l'autre",
+          "en": "Compare run to run"
+        },
+        "fr": "Relance l'audit plus tard. Le skill compare avec le passage précédent et signale ce qui a changé.",
+        "en": "Run the audit again later. The skill compares with the previous run and flags what changed.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
+        "icon": "refine"
+      },
+      {
+        "title": {
+          "fr": "Garde le rapport",
+          "en": "Keep the report"
+        },
+        "fr": "Demande l'export du rapport pour l'envoyer à ton client ou le ranger dans son dossier.",
+        "en": "Ask for the report's export to send it to your client or file it in their folder.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
+        "icon": "copy"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Seulement tes sites",
+          "en": "Only your sites"
+        },
+        "fr": "L'audit part de la liste des sites accessibles à ton compte. Un site auquel tu n'as pas accès n'y figure pas.",
+        "en": "The audit starts from the list of sites your account can reach. A site you cannot access is not in it.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
+        "icon": "rights",
+        "workaround": {
+          "fr": "Vérifie dans Webflow que ton compte a bien accès au site.",
+          "en": "Check in Webflow that your account has access to the site."
+        }
+      },
+      {
+        "title": {
+          "fr": "Une liste à trier",
+          "en": "A list to sort"
+        },
+        "fr": "Les recommandations comparent le site aux bonnes pratiques de Webflow. Elles ne connaissent pas ton client.",
+        "en": "The recommendations compare the site with Webflow's best practices. They do not know your client.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
+        "icon": "refine",
+        "workaround": {
+          "fr": "Garde ce qui compte pour ce client et laisse le reste.",
+          "en": "Keep what matters for this client and leave the rest."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow — skill site-audit",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit"
+      },
+      {
+        "label": "Webflow — skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      }
+    ]
+  }
 }

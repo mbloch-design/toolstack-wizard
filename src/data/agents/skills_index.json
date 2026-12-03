@@ -16,10 +16,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Audit d'accessibilité Webflow",
+      "en": "Webflow accessibility audit"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il peut ajouter des attributs sur tes éléments : valide les corrections avant l'application.",
+      "en": "It can add attributes to your elements: approve the fixes before it applies them."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu livres des sites Webflow et tes clients te parlent d'accessibilité.",
+      "en": "You deliver Webflow sites and your clients ask about accessibility."
+    },
+    "tagline": {
+      "fr": "L'accessibilité de tes pages Webflow, contrôlée et expliquée.",
+      "en": "Your Webflow pages' accessibility, checked and explained."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "bulk-cms-update",
@@ -410,10 +435,30 @@
       "fr": "Générer un diagramme FigJam",
       "en": "Generate a FigJam diagram"
     },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée un schéma dans FigJam : relis-le avant de le montrer à un client.",
+      "en": "It creates a diagram in FigJam: reread it before showing it to a client."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu expliques des processus ou des architectures à tes clients.",
+      "en": "You explain processes or architectures to your clients."
+    },
+    "tagline": {
+      "fr": "Un schéma FigJam généré depuis ta description.",
+      "en": "A FigJam diagram generated from your description."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-generate-library",
@@ -514,10 +559,30 @@
       "fr": "Modifier un tableau FigJam",
       "en": "Edit a FigJam board"
     },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il écrit dans ton tableau FigJam : duplique la page avant une grosse réorganisation.",
+      "en": "It writes into your FigJam board: duplicate the page before a big reorganisation."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu animes des ateliers ou des rétros dans FigJam avec tes clients.",
+      "en": "You run workshops or retros in FigJam with your clients."
+    },
+    "tagline": {
+      "fr": "Un tableau FigJam rangé et prolongé par ton assistant.",
+      "en": "A FigJam board tidied and extended by your assistant."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-use-slides",
@@ -540,10 +605,30 @@
       "fr": "Modifier une présentation Figma Slides",
       "en": "Edit a Figma Slides deck"
     },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il écrit dans ton fichier Slides : garde une copie avant une grosse refonte.",
+      "en": "It writes into your Slides file: keep a copy before a big redesign."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu fais tes présentations clients dans Figma Slides.",
+      "en": "You make your client presentations in Figma Slides."
+    },
+    "tagline": {
+      "fr": "Un deck Figma Slides monté pour toi, notes d'orateur comprises.",
+      "en": "A Figma Slides deck built for you, speaker notes included."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-use",
@@ -1167,10 +1252,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Auditer ton site Webflow",
+      "en": "Audit your Webflow site"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il lit ton site sans rien modifier : tu peux le relancer sans risque.",
+      "en": "It reads your site without changing anything: you can run it again safely."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu reprends ou gères des sites Webflow pour des clients.",
+      "en": "You take over or manage Webflow sites for clients."
+    },
+    "tagline": {
+      "fr": "Le tour complet d'un site Webflow, sans rien modifier.",
+      "en": "A full tour of a Webflow site, changing nothing."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "skill-creator",
@@ -1568,10 +1678,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Textes alternatifs des images Webflow",
+      "en": "Alt text for Webflow images"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il renomme tes images et réécrit leurs textes : valide la liste avant l'application.",
+      "en": "It renames your images and rewrites their text: approve the list before it applies."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu livres des sites Webflow et veux de bons textes alternatifs sans les écrire à la main.",
+      "en": "You deliver Webflow sites and want good alt text without writing it by hand."
+    },
+    "tagline": {
+      "fr": "Les images de ton site Webflow, décrites et bien nommées.",
+      "en": "Your Webflow site's images, described and well named."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-cli-troubleshooter",
@@ -1634,10 +1769,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Bien structurer le CMS Webflow",
+      "en": "Structure your Webflow CMS well"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il lit ta structure et conseille : il ne modifie pas ton site.",
+      "en": "It reads your structure and advises: it does not change your site."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu bâtis des sites Webflow avec du contenu qui se répète : blog, projets, équipe.",
+      "en": "You build Webflow sites with repeating content: blog, projects, team."
+    },
+    "tagline": {
+      "fr": "Un CMS Webflow mieux pensé avant d'y mettre le contenu.",
+      "en": "A better-thought Webflow CMS before you fill it."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-cms-collection-setup",
@@ -1876,10 +2036,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Réparer les liens d'un site Webflow",
+      "en": "Fix the links of a Webflow site"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il modifie les liens de ton site : valide les corrections une à une.",
+      "en": "It changes your site's links: approve the fixes one by one."
+    },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "safe",
+    "for": {
+      "fr": "Tu gères des sites Webflow et veux nettoyer les liens avant de les rendre au client.",
+      "en": "You manage Webflow sites and want to clean up the links before handing them to the client."
+    },
+    "tagline": {
+      "fr": "Les liens cassés d'un site Webflow, repérés puis réparés.",
+      "en": "A Webflow site's broken links, found then fixed."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-safe-publish",

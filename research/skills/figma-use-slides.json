@@ -61,5 +61,285 @@
       "label": "Figma — repository",
       "url": "https://github.com/figma/mcp-server-guide"
     }
-  ]
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "unknown",
+      "redistribute": false
+    },
+    "score": 80,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 2263,
+    "last_update": "2026-11-30",
+    "read_on": "2026-12-03"
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use-slides"
+    },
+    "repo": "figma/mcp-server-guide",
+    "repo_url": "https://github.com/figma/mcp-server-guide",
+    "installs": 2300,
+    "first_seen": "2026-05-13",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use-slides/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use-slides/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use-slides/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "risk": {
+    "level": "network",
+    "fr": "Il écrit dans ton fichier Slides : garde une copie avant une grosse refonte.",
+    "en": "It writes into your Slides file: keep a copy before a big redesign."
+  },
+  "linked_tool": "figma-slides",
+  "summary_points": [
+    {
+      "fr": "Il monte un deck Figma Slides de zéro ou à partir de cadres Figma existants.",
+      "en": "It builds a Figma Slides deck from scratch or from existing Figma frames."
+    },
+    {
+      "fr": "Il retouche un deck existant sur place, sans supprimer tes diapositives.",
+      "en": "It edits an existing deck in place, without deleting your slides."
+    },
+    {
+      "fr": "Il écrit des notes d'orateur quand tu les demandes, et range les diapositives en sections.",
+      "en": "It writes speaker notes when you ask and groups slides into sections."
+    }
+  ],
+  "layout": "directory",
+  "advice": {
+    "verdict": {
+      "fr": "Avec Figma Slides, ton assistant monte les diapositives et écrit les notes d'orateur à ta place. Relis le deck avant de le projeter.",
+      "en": "With Figma Slides, your assistant builds the slides and writes the speaker notes for you. Reread the deck before you present it.",
+      "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides"
+    },
+    "what": {
+      "fr": "Quand tu demandes un deck, l'assistant construit les diapositives dans Figma Slides, avec leur thème et leurs textes. Il peut aussi retoucher un deck existant sur place.",
+      "en": "When you ask for a deck, the assistant builds the slides in Figma Slides, with their theme and text. It can also edit an existing deck in place."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à bâtir une présentation Figma Slides. Il passe par le serveur Figma, branché à ton assistant.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to build a Figma Slides presentation. It goes through the Figma server, plugged into your assistant."
+    },
+    "tagline": {
+      "fr": "Un deck Figma Slides monté pour toi, notes d'orateur comprises.",
+      "en": "A Figma Slides deck built for you, speaker notes included."
+    },
+    "without": {
+      "fr": "l'assistant te donne un plan de diapositives, et tu les montes toi-même dans Figma.",
+      "en": "the assistant gives you a slide outline, and you build the slides yourself in Figma."
+    },
+    "with": {
+      "fr": "il fait d'abord un plan du deck, puis construit les diapositives dans ton fichier Slides, par lots.",
+      "en": "it first plans the deck, then builds the slides in your Slides file, in batches."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Figma",
+        "en": "Published by Figma"
+      },
+      {
+        "fr": "Demande le serveur Figma branché",
+        "en": "Needs the Figma server plugged in"
+      },
+      {
+        "fr": "Écrit dans ton fichier Slides",
+        "en": "Writes into your Slides file"
+      }
+    ],
+    "verify": {
+      "fr": "Demande une diapositive Bilan avec des notes d'orateur : elle doit apparaître dans ton fichier Slides.",
+      "en": "Ask for a Results slide with speaker notes: it should appear in your Slides file."
+    },
+    "for": {
+      "fr": "Tu fais tes présentations clients dans Figma Slides.",
+      "en": "You make your client presentations in Figma Slides."
+    },
+    "not_for": {
+      "fr": "Tes présentations sont dans PowerPoint ou Google Slides.",
+      "en": "Your presentations are in PowerPoint or Google Slides."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Figma : skills/figma-use-slides",
+      "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides"
+    },
+    "contains": [
+      {
+        "fr": "Construire un deck de zéro ou à partir de cadres de design existants.",
+        "en": "Build a deck from scratch or from existing design frames."
+      },
+      {
+        "fr": "Faire un plan de toutes les diapositives avant de construire, puis créer par lots.",
+        "en": "Plan all the slides before building, then create them in batches."
+      },
+      {
+        "fr": "Ranger les diapositives en sections, visibles aussi en vue Présentateur.",
+        "en": "Group slides into sections, also visible in Presenter View."
+      },
+      {
+        "fr": "Écrire des notes d'orateur en points courts, avec les transitions.",
+        "en": "Write speaker notes as short points, with transitions."
+      },
+      {
+        "fr": "Contrôler les éléments qui se chevauchent ou sont coupés avant de livrer.",
+        "en": "Check for overlapping or clipped elements before delivering."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Générer une image consomme des crédits IA de Figma : l'assistant te le dit après coup.",
+        "en": "Generating an image uses Figma AI credits: the assistant tells you afterwards."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Un pitch dans Figma Slides",
+          "en": "A pitch in Figma Slides"
+        },
+        "ask": {
+          "fr": "Monte un deck de pitch de huit diapositives pour le restaurant Martin, avec mes couleurs de marque.",
+          "en": "Build an eight-slide pitch deck for the Martin restaurant, with my brand colours."
+        },
+        "gain": {
+          "fr": "Un deck prêt à retoucher.",
+          "en": "A deck ready to tweak."
+        },
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides",
+        "icon": "deck"
+      },
+      {
+        "title": {
+          "fr": "Les notes d'orateur",
+          "en": "Speaker notes"
+        },
+        "ask": {
+          "fr": "Ajoute à chaque diapositive de mon deck des notes d'orateur en points courts, avec les transitions.",
+          "en": "Add speaker notes to every slide of my deck as short points, with transitions."
+        },
+        "gain": {
+          "fr": "Un deck prêt à présenter.",
+          "en": "A deck ready to present."
+        },
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides",
+        "icon": "meeting"
+      },
+      {
+        "title": {
+          "fr": "Ranger un long deck",
+          "en": "Tidy a long deck"
+        },
+        "ask": {
+          "fr": "Range mon deck en sections courtes et propose-moi leurs noms avant de rien changer.",
+          "en": "Group my deck into short sections and suggest their names before changing anything."
+        },
+        "gain": {
+          "fr": "Un deck facile à parcourir.",
+          "en": "A deck that is easy to navigate."
+        },
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides",
+        "icon": "task"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Donne ta marque d'abord",
+          "en": "Give your brand first"
+        },
+        "fr": "Colle tes couleurs, tes polices et ton ton dans la demande. L'assistant les suit au lieu d'inventer un style.",
+        "en": "Paste your colours, fonts and tone into the request. The assistant follows them instead of inventing a style.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides",
+        "icon": "brand"
+      },
+      {
+        "title": {
+          "fr": "Demande les notes",
+          "en": "Ask for the notes"
+        },
+        "fr": "Les notes d'orateur ne s'ajoutent que si tu les demandes. Précise le ton : pitch précis ou atelier décontracté.",
+        "en": "Speaker notes are only added if you ask. Say the tone: a precise pitch or a relaxed workshop.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides",
+        "icon": "brief"
+      },
+      {
+        "title": {
+          "fr": "Dis « améliorer »",
+          "en": "Say “improve”"
+        },
+        "fr": "Pour une refonte, demande d'améliorer le deck. L'assistant retouche tes diapositives sur place au lieu de les refaire.",
+        "en": "For a redesign, ask to improve the deck. The assistant edits your slides in place instead of rebuilding them.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides",
+        "icon": "refine"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Les crédits IA",
+          "en": "AI credits"
+        },
+        "fr": "Générer une image ou une illustration consomme des crédits IA de Figma. L'assistant te le signale ensuite.",
+        "en": "Generating an image or an illustration uses Figma AI credits. The assistant tells you afterwards.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides",
+        "icon": "credits",
+        "workaround": {
+          "fr": "Demande-lui de réutiliser d'abord les images de ton deck ou de ta marque.",
+          "en": "Ask it to reuse your deck's or your brand's images first."
+        }
+      },
+      {
+        "title": {
+          "fr": "Un fichier en lecture seule",
+          "en": "A read-only file"
+        },
+        "fr": "Sans droit de modification sur le fichier, l'assistant peut lire le deck mais pas le changer.",
+        "en": "Without edit access to the file, the assistant can read the deck but not change it.",
+        "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+        "icon": "rights",
+        "workaround": {
+          "fr": "Demande le droit d'édition au propriétaire du fichier.",
+          "en": "Ask the file's owner for edit access."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Figma — skill figma-use-slides",
+        "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides"
+      },
+      {
+        "label": "Figma — skills",
+        "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+      }
+    ]
+  }
 }

@@ -538,11 +538,13 @@ export function SkillSheetView({ skill, lang, logo, reportHref, related, serverL
   related?: ReactNode;
 }) {
   // One template for every skill (R4, 03/12/2026): the old sheets are gone.
-  return <SkillDirectorySheet skill={skill} advice={skill.advice} lang={lang} reportHref={reportHref} cards={relatedCards} pack={pack} linkedTool={linkedTool} publisherLink={publisherLink} more={more} />;
+  return <SkillDirectorySheet skill={skill} advice={skill.advice} lang={lang} reportHref={reportHref} cards={relatedCards} pack={pack} linkedTool={linkedTool} publisherLink={publisherLink} more={more} serverLink={serverLink} serverName={serverName} />;
 }
 
-function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, linkedTool, publisherLink, more }: {
+function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, linkedTool, publisherLink, more, serverLink, serverName }: {
   linkedTool?: ReactNode; publisherLink?: (className: string, content: ReactNode) => ReactNode; more?: ReactNode;
+  /** The skill's MCP server sheet: one line in « Installer », so the sheet says what it needs without repeating the server's page. */
+  serverLink?: (className: string, content: ReactNode) => ReactNode; serverName?: string;
   skill: SkillSheet; advice?: SkillSheet["advice"]; lang: Lang; reportHref: string;
   /** The related skills as the section's own cards (built by the page: the same card as the lists). */
   cards?: ReactNode;
@@ -605,6 +607,7 @@ function SkillDirectorySheet({ skill, advice, lang, reportHref, cards, pack, lin
               {tryText && <Prompt text={tryText} lang={lang} size="reading" quiet />}
             </Chapter>
             <Chapter id={`${skill.slug}-install-card`} chapter="install" width="wide" title={t("Installer", "Install")}>{skill.install_guide ? <SkillInstallSection skill={skill} lang={lang} /> : <SkillInstallRows skill={skill} lang={lang} />}
+              {serverLink && serverName && <p className={styles.reading}>{t("Il s'appuie sur le ", "It relies on the ")}{serverLink(linkClass("inline"), t(`serveur ${serverName}`, `${serverName} server`))}.</p>}
               {(advice?.pitfalls ?? []).length > 0 && <div className={styles.plugFoot}><Fold group icon={<HelpCircle size={16} strokeWidth={1.5} />} label={t("Si ça ne marche pas", "If it does not work")}>
                 <ul className={styles.sentences}>
                   {advice!.pitfalls.map((item) => <li key={item.fr} className={styles.reading}><span className={styles.strong}>{say(lang, item.title)}</span> {say(lang, item)}{item.workaround && <> {t("La parade : ", "The workaround: ")}{lower(say(lang, item.workaround))}</>}</li>)}

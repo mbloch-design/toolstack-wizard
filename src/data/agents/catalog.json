@@ -13117,6 +13117,271 @@
           "url": "https://developers.webflow.com/mcp/reference/skills"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-07-19",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/accessibility-audit/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/accessibility-audit/SKILL.md",
+        "license": "MIT",
+        "lines": 685
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/accessibility-audit"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 486,
+        "first_seen": "2026-01-24",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/accessibility-audit/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/accessibility-audit/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/accessibility-audit/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Audit d'accessibilité Webflow",
+        "en": "Webflow accessibility audit"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "risk": {
+        "level": "network",
+        "fr": "Il peut ajouter des attributs sur tes éléments : valide les corrections avant l'application.",
+        "en": "It can add attributes to your elements: approve the fixes before it applies them."
+      },
+      "linked_tool": "webflow",
+      "summary_points": [
+        {
+          "fr": "Il contrôle boutons, formulaires, liens, titres et navigation au clavier selon WCAG.",
+          "en": "It checks buttons, forms, links, headings and keyboard use against WCAG."
+        },
+        {
+          "fr": "Il classe les problèmes par gravité et donne une note sur cent.",
+          "en": "It ranks the problems by severity and gives a score out of one hundred."
+        },
+        {
+          "fr": "Il propose des corrections et n'applique que celles que tu valides, sans ouvrir le Designer.",
+          "en": "It suggests fixes and only applies those you approve, without opening the Designer."
+        }
+      ],
+      "layout": "directory",
+      "advice": {
+        "verdict": {
+          "fr": "Pour savoir si tes pages Webflow respectent les règles d'accessibilité, lance cet audit. Il classe les problèmes par gravité et attend ton accord pour corriger.",
+          "en": "To know whether your Webflow pages follow the accessibility rules, run this audit. It ranks the problems by severity and waits for your approval to fix them.",
+          "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit"
+        },
+        "what": {
+          "fr": "Quand tu demandes un audit d'accessibilité, l'assistant lit les boutons, formulaires, liens et titres d'une page. Il note chaque problème et propose des corrections.",
+          "en": "When you ask for an accessibility audit, the assistant reads a page's buttons, forms, links and headings. It notes each problem and suggests fixes."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à vérifier les pages d'un site Webflow selon les règles d'accessibilité WCAG. Il travaille sans ouvrir le Designer.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to check a Webflow site's pages against the WCAG accessibility rules. It works without opening the Designer."
+        },
+        "tagline": {
+          "fr": "L'accessibilité de tes pages Webflow, contrôlée et expliquée.",
+          "en": "Your Webflow pages' accessibility, checked and explained."
+        },
+        "without": {
+          "fr": "tu fais passer chaque page dans un outil, puis tu traduis son rapport.",
+          "en": "you run each page through a tool, then translate its report."
+        },
+        "with": {
+          "fr": "il lit les éléments de la page, classe les problèmes et propose des corrections simples.",
+          "en": "it reads the page's elements, ranks the problems and suggests simple fixes."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Demande le serveur Webflow",
+            "en": "Needs the Webflow server"
+          },
+          {
+            "fr": "Corrige seulement avec ton accord",
+            "en": "Fixes only with your approval"
+          }
+        ],
+        "verify": {
+          "fr": "Demande l'audit d'une page : tu dois recevoir un rapport avec une note et des problèmes classés par gravité.",
+          "en": "Ask for an audit of one page: you should get a report with a score and problems ranked by severity."
+        },
+        "for": {
+          "fr": "Tu livres des sites Webflow et tes clients te parlent d'accessibilité.",
+          "en": "You deliver Webflow sites and your clients ask about accessibility."
+        },
+        "not_for": {
+          "fr": "Tu attends un contrôle complet : contrastes et lecteur d'écran ne sont pas vérifiés.",
+          "en": "You expect a complete check: contrast and screen readers are not verified."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/accessibility-audit",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit"
+        },
+        "contains": [
+          {
+            "fr": "Contrôler boutons, champs de formulaire, liens et titres, avec leurs attributs d'accessibilité.",
+            "en": "Check buttons, form fields, links and headings, with their accessibility attributes."
+          },
+          {
+            "fr": "Vérifier la visibilité du focus et l'usage au clavier.",
+            "en": "Check focus visibility and keyboard use."
+          },
+          {
+            "fr": "Classer les problèmes par gravité, avec la règle WCAG liée à chacun.",
+            "en": "Rank the problems by severity, with the WCAG rule linked to each."
+          },
+          {
+            "fr": "Donner une note avant et après correction.",
+            "en": "Give a score before and after the fixes."
+          },
+          {
+            "fr": "Ajouter des attributs manquants, comme une étiquette de bouton, quand tu l'acceptes.",
+            "en": "Add missing attributes, like a button label, when you accept."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il ne vérifie ni les contrastes, ni le comportement d'un lecteur d'écran, ni la clarté des textes.",
+            "en": "It checks neither contrast, nor how a screen reader behaves, nor how clear the texts are."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Avant la livraison",
+              "en": "Before delivery"
+            },
+            "ask": {
+              "fr": "Fais l'audit d'accessibilité de la page d'accueil de mon site Webflow et classe les problèmes par gravité.",
+              "en": "Run an accessibility audit of my Webflow site's home page and rank the problems by severity."
+            },
+            "gain": {
+              "fr": "Un rapport classé par gravité.",
+              "en": "A report ranked by severity."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit",
+            "icon": "web"
+          },
+          {
+            "title": {
+              "fr": "Les étiquettes manquantes",
+              "en": "Missing labels"
+            },
+            "ask": {
+              "fr": "Propose des corrections pour les boutons et champs sans étiquette, et dis lesquelles changent l'apparence.",
+              "en": "Suggest fixes for buttons and fields with no label, and say which ones change the look."
+            },
+            "gain": {
+              "fr": "Des corrections sans surprise.",
+              "en": "Fixes without surprises."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit",
+            "icon": "form"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Commence par le critique",
+              "en": "Start with the critical"
+            },
+            "fr": "Demande d'abord seulement les problèmes critiques. Le rapport est plus court et les gains plus nets.",
+            "en": "First ask for the critical problems only. The report is shorter and the gains clearer.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit",
+            "icon": "refine"
+          },
+          {
+            "title": {
+              "fr": "Complète à la main",
+              "en": "Complete by hand"
+            },
+            "fr": "Vérifie ensuite avec un lecteur d'écran et vérifie les contrastes : le skill ne les couvre pas.",
+            "en": "Then test with a screen reader and check the contrast: the skill does not cover them.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit",
+            "icon": "confirm"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Un titre qui change le style",
+              "en": "A heading that changes the style"
+            },
+            "fr": "Changer le niveau d'un titre peut modifier l'apparence de la page. Le skill le signale avant de l'appliquer.",
+            "en": "Changing a heading's level can change how the page looks. The skill flags it before applying.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit",
+            "icon": "approve",
+            "workaround": {
+              "fr": "Refuse ces corrections et traite-les toi-même dans Webflow.",
+              "en": "Decline those fixes and handle them yourself in Webflow."
+            }
+          },
+          {
+            "title": {
+              "fr": "Les images ne sont pas là",
+              "en": "Images are not covered"
+            },
+            "fr": "Le texte alternatif des images n'est pas contrôlé ici. Il relève du skill d'audit des images.",
+            "en": "Image alt text is not checked here. It belongs to the image audit skill.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit",
+            "icon": "blocked",
+            "workaround": {
+              "fr": "Lance aussi l'audit des images du site.",
+              "en": "Also run the site's image audit."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow — skill accessibility-audit",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit"
+          },
+          {
+            "label": "Webflow — skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          }
+        ]
+      },
       "host_name": "Webflow"
     },
     {
@@ -15080,6 +15345,256 @@
           "url": "https://github.com/figma/mcp-server-guide"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "unknown",
+          "redistribute": false
+        },
+        "score": 80,
+        "grade": "B"
+      },
+      "vitality": {
+        "stars": 2263,
+        "last_update": "2026-09-01",
+        "read_on": "2026-12-03"
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-diagram"
+        },
+        "repo": "figma/mcp-server-guide",
+        "repo_url": "https://github.com/figma/mcp-server-guide",
+        "installs": 2600,
+        "first_seen": "2026-04-27",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-diagram/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-diagram/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-diagram/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "risk": {
+        "level": "network",
+        "fr": "Il crée un schéma dans FigJam : relis-le avant de le montrer à un client.",
+        "en": "It creates a diagram in FigJam: reread it before showing it to a client."
+      },
+      "linked_tool": "figjam",
+      "summary_points": [
+        {
+          "fr": "Il choisit le bon type de schéma : logigramme, séquence, états, planning ou modèle de données.",
+          "en": "It picks the right diagram type: flowchart, sequence, states, schedule or data model."
+        },
+        {
+          "fr": "Il génère le schéma dans FigJam, modifiable ensuite dans Figma.",
+          "en": "It generates the diagram in FigJam, editable afterwards in Figma."
+        },
+        {
+          "fr": "Il te dit tout de suite quand un type de schéma n'est pas pris en charge.",
+          "en": "It tells you right away when a diagram type is not supported."
+        }
+      ],
+      "layout": "directory",
+      "advice": {
+        "verdict": {
+          "fr": "Besoin d'un schéma de processus, d'architecture ou de planning ? Ton assistant le génère dans FigJam à partir de ta description, et tu le retouches ensuite dans Figma.",
+          "en": "Need a process, architecture or schedule diagram? Your assistant generates it in FigJam from your description, and you tweak it afterwards in Figma.",
+          "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram"
+        },
+        "what": {
+          "fr": "Quand tu décris un processus, un échange ou un planning, l'assistant prépare le schéma et le génère dans FigJam. Le résultat reste modifiable.",
+          "en": "When you describe a process, an exchange or a schedule, the assistant prepares the diagram and generates it in FigJam. The result stays editable."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à bien préparer un schéma avant que le serveur Figma le dessine dans FigJam.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to prepare a diagram well before the Figma server draws it in FigJam."
+        },
+        "tagline": {
+          "fr": "Un schéma FigJam généré depuis ta description.",
+          "en": "A FigJam diagram generated from your description."
+        },
+        "without": {
+          "fr": "tu places les formes et les flèches à la main dans FigJam.",
+          "en": "you place the shapes and arrows by hand in FigJam."
+        },
+        "with": {
+          "fr": "il choisit le bon type de schéma, le génère, et tu retouches le résultat dans Figma.",
+          "en": "it picks the right diagram type, generates it, and you tweak the result in Figma."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Figma",
+            "en": "Published by Figma"
+          },
+          {
+            "fr": "Demande le serveur Figma branché",
+            "en": "Needs the Figma server plugged in"
+          },
+          {
+            "fr": "Crée un schéma dans FigJam",
+            "en": "Creates a diagram in FigJam"
+          }
+        ],
+        "verify": {
+          "fr": "Demande le schéma d'un processus de validation client en trois étapes : un diagramme doit apparaître dans FigJam.",
+          "en": "Ask for a diagram of a three-step client approval process: a diagram should appear in FigJam."
+        },
+        "for": {
+          "fr": "Tu expliques des processus ou des architectures à tes clients.",
+          "en": "You explain processes or architectures to your clients."
+        },
+        "not_for": {
+          "fr": "Tu veux un camembert ou une carte mentale : ces types ne sont pas pris en charge.",
+          "en": "You want a pie chart or a mind map: those types are not supported."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Figma : skills/figma-generate-diagram",
+          "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram"
+        },
+        "contains": [
+          {
+            "fr": "Cinq types de schémas : logigramme, séquence, états, planning de projet et modèle de données.",
+            "en": "Five diagram types: flowchart, sequence, states, project schedule and data model."
+          },
+          {
+            "fr": "Un routage vers le bon type, avec un cas à part pour l'architecture logicielle.",
+            "en": "Routing to the right type, with a separate case for software architecture."
+          },
+          {
+            "fr": "Des règles d'écriture pour que le schéma se dessine sans erreur.",
+            "en": "Writing rules so the diagram draws without errors."
+          },
+          {
+            "fr": "Un refus clair des types non pris en charge, au lieu d'un échec.",
+            "en": "A clear refusal of unsupported types, instead of a failure."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il ne retouche pas un schéma forme par forme : pour une police ou un déplacement, tu passes par Figma.",
+            "en": "It does not tweak a diagram shape by shape: for a font or a move, you go through Figma."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Expliquer un processus",
+              "en": "Explain a process"
+            },
+            "ask": {
+              "fr": "Dessine le parcours de validation d'un devis, de la demande du client à la signature, en logigramme.",
+              "en": "Draw a quote's approval path, from the client's request to signature, as a flowchart."
+            },
+            "gain": {
+              "fr": "Un schéma prêt à montrer.",
+              "en": "A diagram ready to show."
+            },
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram",
+            "icon": "task"
+          },
+          {
+            "title": {
+              "fr": "Un planning de projet",
+              "en": "A project schedule"
+            },
+            "ask": {
+              "fr": "Génère un planning en Gantt pour la refonte du site de Studio Martin, sur six semaines.",
+              "en": "Generate a Gantt schedule for the Studio Martin site redesign, over six weeks."
+            },
+            "gain": {
+              "fr": "Un planning à partager.",
+              "en": "A schedule to share."
+            },
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram",
+            "icon": "calendar"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Donne les étapes en clair",
+              "en": "Give the steps clearly"
+            },
+            "fr": "Liste les étapes et qui fait quoi. Une description floue donne un schéma flou.",
+            "en": "List the steps and who does what. A vague description gives a vague diagram.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram",
+            "icon": "brief"
+          },
+          {
+            "title": {
+              "fr": "Régénère plutôt que retoucher",
+              "en": "Regenerate rather than tweak"
+            },
+            "fr": "Pour changer le contenu, il est souvent plus rapide de regénérer le schéma que de le corriger.",
+            "en": "To change the content, it is often faster to regenerate the diagram than to fix it.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram",
+            "icon": "refine"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Notes et couleurs perdues",
+              "en": "Lost notes and colours"
+            },
+            "fr": "Les notes d'un schéma de séquence et les couleurs d'un planning sont retirées au dessin. Elles n'apparaissent pas.",
+            "en": "A sequence diagram's notes and a schedule's colours are stripped when drawn. They do not appear.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram",
+            "icon": "blocked",
+            "workaround": {
+              "fr": "Génère le schéma de base, puis ajoute notes et couleurs dans Figma.",
+              "en": "Generate the base diagram, then add notes and colours in Figma."
+            }
+          },
+          {
+            "title": {
+              "fr": "Un type absent",
+              "en": "A missing type"
+            },
+            "fr": "Camembert, carte mentale ou diagramme de Venn ne sont pas pris en charge. L'assistant doit te le dire.",
+            "en": "Pie charts, mind maps and Venn diagrams are not supported. The assistant should tell you.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram",
+            "icon": "blocked",
+            "workaround": {
+              "fr": "Fais ces schémas directement dans FigJam.",
+              "en": "Make those diagrams directly in FigJam."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Figma — skill figma-generate-diagram",
+            "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram"
+          },
+          {
+            "label": "Figma — skills",
+            "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+          }
+        ]
+      },
       "host_name": "Figma"
     },
     {
@@ -15344,6 +15859,246 @@
           "url": "https://github.com/figma/mcp-server-guide"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "unknown",
+          "redistribute": false
+        },
+        "score": 80,
+        "grade": "B"
+      },
+      "vitality": {
+        "stars": 2263,
+        "last_update": "2026-12-02",
+        "read_on": "2026-12-03"
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use-figjam"
+        },
+        "repo": "figma/mcp-server-guide",
+        "repo_url": "https://github.com/figma/mcp-server-guide",
+        "installs": 2500,
+        "first_seen": "2026-04-27",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use-figjam/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use-figjam/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use-figjam/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "risk": {
+        "level": "network",
+        "fr": "Il écrit dans ton tableau FigJam : duplique la page avant une grosse réorganisation.",
+        "en": "It writes into your FigJam board: duplicate the page before a big reorganisation."
+      },
+      "linked_tool": "figjam",
+      "summary_points": [
+        {
+          "fr": "Il lit un tableau FigJam : pages, sections, notes et flèches.",
+          "en": "It reads a FigJam board: pages, sections, notes and arrows."
+        },
+        {
+          "fr": "Il crée, nomme et duplique des pages, et range le contenu en sections.",
+          "en": "It creates, names and duplicates pages, and groups content into sections."
+        },
+        {
+          "fr": "Il ajoute, remplace ou génère des images et des vecteurs.",
+          "en": "It adds, replaces or generates images and vectors."
+        }
+      ],
+      "layout": "directory",
+      "advice": {
+        "verdict": {
+          "fr": "Si tes ateliers et rétros vivent dans FigJam, ton assistant peut y ranger le contenu et dupliquer des pages. Garde un œil sur ce qu'il déplace.",
+          "en": "If your workshops and retros live in FigJam, your assistant can tidy the content and duplicate pages. Keep an eye on what it moves.",
+          "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam"
+        },
+        "what": {
+          "fr": "Quand tu demandes de mettre de l'ordre dans un tableau FigJam, l'assistant lit son contenu, puis le modifie. Il crée aussi des pages, des sections et des images.",
+          "en": "When you ask to tidy a FigJam board, the assistant reads its content, then changes it. It also creates pages, sections and images."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à lire et modifier un tableau FigJam. Il passe par le serveur Figma, branché à ton assistant.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to read and edit a FigJam board. It goes through the Figma server, plugged into your assistant."
+        },
+        "tagline": {
+          "fr": "Un tableau FigJam rangé et prolongé par ton assistant.",
+          "en": "A FigJam board tidied and extended by your assistant."
+        },
+        "without": {
+          "fr": "tu recrées à la main chaque semaine la même page d'atelier.",
+          "en": "you recreate the same workshop page by hand every week."
+        },
+        "with": {
+          "fr": "il duplique la page, range le contenu en sections et ajoute les images demandées.",
+          "en": "it duplicates the page, groups the content into sections and adds the images you ask for."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Figma",
+            "en": "Published by Figma"
+          },
+          {
+            "fr": "Demande le serveur Figma branché",
+            "en": "Needs the Figma server plugged in"
+          },
+          {
+            "fr": "Écrit dans ton tableau FigJam",
+            "en": "Writes into your FigJam board"
+          }
+        ],
+        "verify": {
+          "fr": "Demande de dupliquer la page de la semaine dernière en la nommant Semaine suivante : elle doit apparaître.",
+          "en": "Ask to duplicate last week's page and name it Next week: it should appear."
+        },
+        "for": {
+          "fr": "Tu animes des ateliers ou des rétros dans FigJam avec tes clients.",
+          "en": "You run workshops or retros in FigJam with your clients."
+        },
+        "not_for": {
+          "fr": "Tu veux juste un schéma depuis un texte : le skill de diagrammes est plus direct.",
+          "en": "You only want a diagram from a text: the diagram skill is more direct."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Figma : skills/figma-use-figjam",
+          "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam"
+        },
+        "contains": [
+          {
+            "fr": "Lire le contenu d'un tableau : pages, sections, notes, flèches.",
+            "en": "Read a board's content: pages, sections, notes, arrows."
+          },
+          {
+            "fr": "Créer, nommer et dupliquer des pages.",
+            "en": "Create, name and duplicate pages."
+          },
+          {
+            "fr": "Ranger le contenu en sections.",
+            "en": "Group content into sections."
+          },
+          {
+            "fr": "Ajouter, remplacer ou générer des images et des vecteurs.",
+            "en": "Add, replace or generate images and vectors."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Générer une image consomme des crédits IA de Figma : l'assistant te le dit après coup.",
+            "en": "Generating an image uses Figma AI credits: the assistant tells you afterwards."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Préparer l'atelier suivant",
+              "en": "Prepare the next workshop"
+            },
+            "ask": {
+              "fr": "Duplique la page de la semaine dernière dans mon tableau FigJam et nomme-la Semaine suivante.",
+              "en": "Duplicate last week's page in my FigJam board and name it Next week."
+            },
+            "gain": {
+              "fr": "La page prête, sans recopier.",
+              "en": "The page ready, no retyping."
+            },
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam",
+            "icon": "calendar"
+          },
+          {
+            "title": {
+              "fr": "Ranger après l'atelier",
+              "en": "Tidy after the workshop"
+            },
+            "ask": {
+              "fr": "Range les notes de mon tableau FigJam en sections par thème et donne-leur un nom court.",
+              "en": "Group my FigJam board's notes into sections by theme and give them a short name."
+            },
+            "gain": {
+              "fr": "Un tableau lisible.",
+              "en": "A readable board."
+            },
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam",
+            "icon": "feedback"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Laisse-le lire d'abord",
+              "en": "Let it read first"
+            },
+            "fr": "Demande-lui de lire le tableau avant de le modifier. Il repère ainsi les pages et sections qui existent déjà.",
+            "en": "Ask it to read the board before changing it. It then spots the pages and sections that already exist.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam",
+            "icon": "refine"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Un tableau modifié pour de bon",
+              "en": "A board really changed"
+            },
+            "fr": "Les changements s'appliquent directement dans ton tableau FigJam, pas sur une copie.",
+            "en": "Changes apply directly in your FigJam board, not on a copy.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam",
+            "icon": "confirm",
+            "workaround": {
+              "fr": "Duplique la page avant une grosse réorganisation.",
+              "en": "Duplicate the page before a big reorganisation."
+            }
+          },
+          {
+            "title": {
+              "fr": "Un fichier en lecture seule",
+              "en": "A read-only file"
+            },
+            "fr": "Sans droit de modification sur le fichier, l'assistant peut lire le tableau mais pas le changer.",
+            "en": "Without edit access to the file, the assistant can read the board but not change it.",
+            "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+            "icon": "rights",
+            "workaround": {
+              "fr": "Demande le droit d'édition au propriétaire du fichier.",
+              "en": "Ask the file's owner for edit access."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Figma — skill figma-use-figjam",
+            "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam"
+          },
+          {
+            "label": "Figma — skills",
+            "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+          }
+        ]
+      },
       "host_name": "Figma"
     },
     {
@@ -15410,6 +16165,286 @@
           "url": "https://github.com/figma/mcp-server-guide"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "unknown",
+          "redistribute": false
+        },
+        "score": 80,
+        "grade": "B"
+      },
+      "vitality": {
+        "stars": 2263,
+        "last_update": "2026-11-30",
+        "read_on": "2026-12-03"
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use-slides"
+        },
+        "repo": "figma/mcp-server-guide",
+        "repo_url": "https://github.com/figma/mcp-server-guide",
+        "installs": 2300,
+        "first_seen": "2026-05-13",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use-slides/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use-slides/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use-slides/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "risk": {
+        "level": "network",
+        "fr": "Il écrit dans ton fichier Slides : garde une copie avant une grosse refonte.",
+        "en": "It writes into your Slides file: keep a copy before a big redesign."
+      },
+      "linked_tool": "figma-slides",
+      "summary_points": [
+        {
+          "fr": "Il monte un deck Figma Slides de zéro ou à partir de cadres Figma existants.",
+          "en": "It builds a Figma Slides deck from scratch or from existing Figma frames."
+        },
+        {
+          "fr": "Il retouche un deck existant sur place, sans supprimer tes diapositives.",
+          "en": "It edits an existing deck in place, without deleting your slides."
+        },
+        {
+          "fr": "Il écrit des notes d'orateur quand tu les demandes, et range les diapositives en sections.",
+          "en": "It writes speaker notes when you ask and groups slides into sections."
+        }
+      ],
+      "layout": "directory",
+      "advice": {
+        "verdict": {
+          "fr": "Avec Figma Slides, ton assistant monte les diapositives et écrit les notes d'orateur à ta place. Relis le deck avant de le projeter.",
+          "en": "With Figma Slides, your assistant builds the slides and writes the speaker notes for you. Reread the deck before you present it.",
+          "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides"
+        },
+        "what": {
+          "fr": "Quand tu demandes un deck, l'assistant construit les diapositives dans Figma Slides, avec leur thème et leurs textes. Il peut aussi retoucher un deck existant sur place.",
+          "en": "When you ask for a deck, the assistant builds the slides in Figma Slides, with their theme and text. It can also edit an existing deck in place."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à bâtir une présentation Figma Slides. Il passe par le serveur Figma, branché à ton assistant.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to build a Figma Slides presentation. It goes through the Figma server, plugged into your assistant."
+        },
+        "tagline": {
+          "fr": "Un deck Figma Slides monté pour toi, notes d'orateur comprises.",
+          "en": "A Figma Slides deck built for you, speaker notes included."
+        },
+        "without": {
+          "fr": "l'assistant te donne un plan de diapositives, et tu les montes toi-même dans Figma.",
+          "en": "the assistant gives you a slide outline, and you build the slides yourself in Figma."
+        },
+        "with": {
+          "fr": "il fait d'abord un plan du deck, puis construit les diapositives dans ton fichier Slides, par lots.",
+          "en": "it first plans the deck, then builds the slides in your Slides file, in batches."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Figma",
+            "en": "Published by Figma"
+          },
+          {
+            "fr": "Demande le serveur Figma branché",
+            "en": "Needs the Figma server plugged in"
+          },
+          {
+            "fr": "Écrit dans ton fichier Slides",
+            "en": "Writes into your Slides file"
+          }
+        ],
+        "verify": {
+          "fr": "Demande une diapositive Bilan avec des notes d'orateur : elle doit apparaître dans ton fichier Slides.",
+          "en": "Ask for a Results slide with speaker notes: it should appear in your Slides file."
+        },
+        "for": {
+          "fr": "Tu fais tes présentations clients dans Figma Slides.",
+          "en": "You make your client presentations in Figma Slides."
+        },
+        "not_for": {
+          "fr": "Tes présentations sont dans PowerPoint ou Google Slides.",
+          "en": "Your presentations are in PowerPoint or Google Slides."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Figma : skills/figma-use-slides",
+          "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides"
+        },
+        "contains": [
+          {
+            "fr": "Construire un deck de zéro ou à partir de cadres de design existants.",
+            "en": "Build a deck from scratch or from existing design frames."
+          },
+          {
+            "fr": "Faire un plan de toutes les diapositives avant de construire, puis créer par lots.",
+            "en": "Plan all the slides before building, then create them in batches."
+          },
+          {
+            "fr": "Ranger les diapositives en sections, visibles aussi en vue Présentateur.",
+            "en": "Group slides into sections, also visible in Presenter View."
+          },
+          {
+            "fr": "Écrire des notes d'orateur en points courts, avec les transitions.",
+            "en": "Write speaker notes as short points, with transitions."
+          },
+          {
+            "fr": "Contrôler les éléments qui se chevauchent ou sont coupés avant de livrer.",
+            "en": "Check for overlapping or clipped elements before delivering."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Générer une image consomme des crédits IA de Figma : l'assistant te le dit après coup.",
+            "en": "Generating an image uses Figma AI credits: the assistant tells you afterwards."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Un pitch dans Figma Slides",
+              "en": "A pitch in Figma Slides"
+            },
+            "ask": {
+              "fr": "Monte un deck de pitch de huit diapositives pour le restaurant Martin, avec mes couleurs de marque.",
+              "en": "Build an eight-slide pitch deck for the Martin restaurant, with my brand colours."
+            },
+            "gain": {
+              "fr": "Un deck prêt à retoucher.",
+              "en": "A deck ready to tweak."
+            },
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides",
+            "icon": "deck"
+          },
+          {
+            "title": {
+              "fr": "Les notes d'orateur",
+              "en": "Speaker notes"
+            },
+            "ask": {
+              "fr": "Ajoute à chaque diapositive de mon deck des notes d'orateur en points courts, avec les transitions.",
+              "en": "Add speaker notes to every slide of my deck as short points, with transitions."
+            },
+            "gain": {
+              "fr": "Un deck prêt à présenter.",
+              "en": "A deck ready to present."
+            },
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides",
+            "icon": "meeting"
+          },
+          {
+            "title": {
+              "fr": "Ranger un long deck",
+              "en": "Tidy a long deck"
+            },
+            "ask": {
+              "fr": "Range mon deck en sections courtes et propose-moi leurs noms avant de rien changer.",
+              "en": "Group my deck into short sections and suggest their names before changing anything."
+            },
+            "gain": {
+              "fr": "Un deck facile à parcourir.",
+              "en": "A deck that is easy to navigate."
+            },
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides",
+            "icon": "task"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Donne ta marque d'abord",
+              "en": "Give your brand first"
+            },
+            "fr": "Colle tes couleurs, tes polices et ton ton dans la demande. L'assistant les suit au lieu d'inventer un style.",
+            "en": "Paste your colours, fonts and tone into the request. The assistant follows them instead of inventing a style.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides",
+            "icon": "brand"
+          },
+          {
+            "title": {
+              "fr": "Demande les notes",
+              "en": "Ask for the notes"
+            },
+            "fr": "Les notes d'orateur ne s'ajoutent que si tu les demandes. Précise le ton : pitch précis ou atelier décontracté.",
+            "en": "Speaker notes are only added if you ask. Say the tone: a precise pitch or a relaxed workshop.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides",
+            "icon": "brief"
+          },
+          {
+            "title": {
+              "fr": "Dis « améliorer »",
+              "en": "Say “improve”"
+            },
+            "fr": "Pour une refonte, demande d'améliorer le deck. L'assistant retouche tes diapositives sur place au lieu de les refaire.",
+            "en": "For a redesign, ask to improve the deck. The assistant edits your slides in place instead of rebuilding them.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides",
+            "icon": "refine"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Les crédits IA",
+              "en": "AI credits"
+            },
+            "fr": "Générer une image ou une illustration consomme des crédits IA de Figma. L'assistant te le signale ensuite.",
+            "en": "Generating an image or an illustration uses Figma AI credits. The assistant tells you afterwards.",
+            "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides",
+            "icon": "credits",
+            "workaround": {
+              "fr": "Demande-lui de réutiliser d'abord les images de ton deck ou de ta marque.",
+              "en": "Ask it to reuse your deck's or your brand's images first."
+            }
+          },
+          {
+            "title": {
+              "fr": "Un fichier en lecture seule",
+              "en": "A read-only file"
+            },
+            "fr": "Sans droit de modification sur le fichier, l'assistant peut lire le deck mais pas le changer.",
+            "en": "Without edit access to the file, the assistant can read the deck but not change it.",
+            "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+            "icon": "rights",
+            "workaround": {
+              "fr": "Demande le droit d'édition au propriétaire du fichier.",
+              "en": "Ask the file's owner for edit access."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Figma — skill figma-use-slides",
+            "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-slides"
+          },
+          {
+            "label": "Figma — skills",
+            "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+          }
+        ]
+      },
       "host_name": "Figma"
     },
     {
@@ -17997,7 +19032,7 @@
         "en": "Inventory the site and give it a health score."
       },
       "use_case": {
-        "fr": "Passe en revue les pages et les collections CMS du site, lui donne une note de santé et propose des actions concrètes.",
+        "fr": "Passe en revue les pages et les collections CMS du site. Il lui donne une note de santé et propose des actions concrètes.",
         "en": "Reviews the site's pages and CMS collections, gives a health score and suggests concrete actions."
       },
       "example": {
@@ -18042,6 +19077,267 @@
           "url": "https://developers.webflow.com/mcp/reference/skills"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-05-09",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/site-audit/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/site-audit/SKILL.md",
+        "license": "MIT",
+        "lines": 385
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/site-audit"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 338,
+        "first_seen": "2026-01-21",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/site-audit/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/site-audit/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/webflow/webflow-skills/site-audit/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Auditer ton site Webflow",
+        "en": "Audit your Webflow site"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "risk": {
+        "level": "read_only",
+        "fr": "Il lit ton site sans rien modifier : tu peux le relancer sans risque.",
+        "en": "It reads your site without changing anything: you can run it again safely."
+      },
+      "linked_tool": "webflow",
+      "summary_points": [
+        {
+          "fr": "Il fait l'inventaire des pages, statiques ou modèles CMS, avec leurs dates de publication.",
+          "en": "It lists the pages, static or CMS templates, with their publishing dates."
+        },
+        {
+          "fr": "Il décrit chaque collection : champs, éléments publiés, brouillons et archivés.",
+          "en": "It describes each collection: fields, published items, drafts and archived."
+        },
+        {
+          "fr": "Il note la santé du site et exporte le rapport en plusieurs formats.",
+          "en": "It scores the site's health and exports the report in several formats."
+        }
+      ],
+      "layout": "directory",
+      "advice": {
+        "verdict": {
+          "fr": "Pour avoir l'état des lieux d'un site Webflow en une conversation, lance cet audit : pages, collections et recommandations. Il ne modifie rien.",
+          "en": "To get a site's full picture in one conversation, run this audit: pages, collections and recommendations. It changes nothing.",
+          "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit"
+        },
+        "what": {
+          "fr": "Quand tu demandes un audit, l'assistant fait l'inventaire des pages et des collections du site. Il note leur état et propose des pistes d'amélioration.",
+          "en": "When you ask for an audit, the assistant lists the site's pages and collections. It notes their state and suggests improvements."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à faire le tour d'un site Webflow. Il lit le site, sans rien écrire.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to go over a Webflow site. It reads the site and writes nothing."
+        },
+        "tagline": {
+          "fr": "Le tour complet d'un site Webflow, sans rien modifier.",
+          "en": "A full tour of a Webflow site, changing nothing."
+        },
+        "without": {
+          "fr": "tu cliques page par page dans Webflow pour savoir ce qui existe.",
+          "en": "you click page by page in Webflow to find out what exists."
+        },
+        "with": {
+          "fr": "il liste les pages, les collections et leur état, puis te dit quoi corriger.",
+          "en": "it lists the pages, the collections and their state, then tells you what to fix."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Demande le serveur Webflow",
+            "en": "Needs the Webflow server"
+          },
+          {
+            "fr": "Lecture seule",
+            "en": "Read-only"
+          }
+        ],
+        "verify": {
+          "fr": "Demande l'audit d'un de tes sites : tu dois recevoir l'inventaire des pages et des collections.",
+          "en": "Ask for an audit of one of your sites: you should get the inventory of pages and collections."
+        },
+        "for": {
+          "fr": "Tu reprends ou gères des sites Webflow pour des clients.",
+          "en": "You take over or manage Webflow sites for clients."
+        },
+        "not_for": {
+          "fr": "Tu veux corriger le site : cet audit lit, il ne répare pas.",
+          "en": "You want to fix the site: this audit reads, it does not repair."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/site-audit",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit"
+        },
+        "contains": [
+          {
+            "fr": "Inventaire des pages : pages statiques et modèles CMS, avec dates de publication et de mise à jour.",
+            "en": "Inventory of pages: static pages and CMS templates, with publishing and update dates."
+          },
+          {
+            "fr": "Inventaire des collections : champs, éléments publiés, brouillons, archivés.",
+            "en": "Inventory of collections: fields, published items, drafts, archived."
+          },
+          {
+            "fr": "Un bilan de santé avec des recommandations comparées aux bonnes pratiques.",
+            "en": "A health check with recommendations compared to best practices."
+          },
+          {
+            "fr": "Un export du rapport en plusieurs formats.",
+            "en": "An export of the report in several formats."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il ne modifie rien : pour corriger, il faut un autre skill (liens, images, accessibilité).",
+            "en": "It changes nothing: to fix things you need another skill (links, images, accessibility)."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Reprendre un site client",
+              "en": "Take over a client site"
+            },
+            "ask": {
+              "fr": "Fais l'audit de mon site Webflow : liste les pages, les collections et ce qui n'est pas publié.",
+              "en": "Audit my Webflow site: list the pages, the collections and what is not published."
+            },
+            "gain": {
+              "fr": "L'état des lieux en un rapport.",
+              "en": "The full picture in one report."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
+            "icon": "web"
+          },
+          {
+            "title": {
+              "fr": "Préparer une migration",
+              "en": "Prepare a migration"
+            },
+            "ask": {
+              "fr": "Fais l'audit de mon site et dis-moi ce qu'il faut déplacer ou nettoyer avant la migration.",
+              "en": "Audit my site and tell me what to move or clean up before the migration."
+            },
+            "gain": {
+              "fr": "Une liste de contenus à traiter.",
+              "en": "A list of content to deal with."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
+            "icon": "task"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Compare d'une fois à l'autre",
+              "en": "Compare run to run"
+            },
+            "fr": "Relance l'audit plus tard. Le skill compare avec le passage précédent et signale ce qui a changé.",
+            "en": "Run the audit again later. The skill compares with the previous run and flags what changed.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
+            "icon": "refine"
+          },
+          {
+            "title": {
+              "fr": "Garde le rapport",
+              "en": "Keep the report"
+            },
+            "fr": "Demande l'export du rapport pour l'envoyer à ton client ou le ranger dans son dossier.",
+            "en": "Ask for the report's export to send it to your client or file it in their folder.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
+            "icon": "copy"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Seulement tes sites",
+              "en": "Only your sites"
+            },
+            "fr": "L'audit part de la liste des sites accessibles à ton compte. Un site auquel tu n'as pas accès n'y figure pas.",
+            "en": "The audit starts from the list of sites your account can reach. A site you cannot access is not in it.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
+            "icon": "rights",
+            "workaround": {
+              "fr": "Vérifie dans Webflow que ton compte a bien accès au site.",
+              "en": "Check in Webflow that your account has access to the site."
+            }
+          },
+          {
+            "title": {
+              "fr": "Une liste à trier",
+              "en": "A list to sort"
+            },
+            "fr": "Les recommandations comparent le site aux bonnes pratiques de Webflow. Elles ne connaissent pas ton client.",
+            "en": "The recommendations compare the site with Webflow's best practices. They do not know your client.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
+            "icon": "refine",
+            "workaround": {
+              "fr": "Garde ce qui compte pour ce client et laisse le reste.",
+              "en": "Keep what matters for this client and leave the rest."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow — skill site-audit",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit"
+          },
+          {
+            "label": "Webflow — skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          }
+        ]
+      },
       "host_name": "Webflow"
     },
     {
@@ -19874,6 +21170,271 @@
           "url": "https://developers.webflow.com/mcp/reference/skills"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-07-19",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-asset-audit/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/asset-audit/SKILL.md",
+        "license": "MIT",
+        "lines": 406
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/asset-audit"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 318,
+        "first_seen": "2026-01-21",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/asset-audit/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/asset-audit/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/webflow/webflow-skills/asset-audit/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Textes alternatifs des images Webflow",
+        "en": "Alt text for Webflow images"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "risk": {
+        "level": "network",
+        "fr": "Il renomme tes images et réécrit leurs textes : valide la liste avant l'application.",
+        "en": "It renames your images and rewrites their text: approve the list before it applies."
+      },
+      "linked_tool": "webflow",
+      "summary_points": [
+        {
+          "fr": "Il repère les images sans texte alternatif ou avec un texte trop pauvre.",
+          "en": "It spots images with no alt text or with a poor one."
+        },
+        {
+          "fr": "Il regarde chaque image et propose un texte et un nom adaptés au référencement.",
+          "en": "It looks at each image and suggests alt text and a search-friendly name."
+        },
+        {
+          "fr": "Il n'applique que la liste validée, et garde les anciennes valeurs pour annuler.",
+          "en": "It only applies the approved list and keeps the old values so you can undo."
+        }
+      ],
+      "layout": "directory",
+      "advice": {
+        "verdict": {
+          "fr": "Ce skill repère les images Webflow sans texte alternatif ni nom propre, et rédige les corrections. Rien ne change sans ton accord.",
+          "en": "This skill finds the Webflow images with no alt text or tidy name, and drafts the fixes. Nothing changes without your approval.",
+          "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit"
+        },
+        "what": {
+          "fr": "Quand tu demandes un audit des images, l'assistant regarde chaque fichier du site. Il propose un texte alternatif et un nom adapté, que tu valides un par un.",
+          "en": "When you ask for an image audit, the assistant looks at each file on the site. It suggests alt text and a suitable name that you approve one by one."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à soigner les images d'un site Webflow. Il rédige le texte alternatif, qui décrit l'image aux lecteurs d'écran, et le nom du fichier.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to look after a Webflow site's images. It writes the alt text, which describes the image to screen readers, and the file name."
+        },
+        "tagline": {
+          "fr": "Les images de ton site Webflow, décrites et bien nommées.",
+          "en": "Your Webflow site's images, described and well named."
+        },
+        "without": {
+          "fr": "tu ouvres chaque image dans Webflow pour écrire son texte alternatif.",
+          "en": "you open each image in Webflow to write its alt text."
+        },
+        "with": {
+          "fr": "il regarde chaque image, propose un texte et un nom, et applique ceux que tu valides.",
+          "en": "it looks at each image, suggests text and a name, and applies the ones you approve."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Demande le serveur Webflow",
+            "en": "Needs the Webflow server"
+          },
+          {
+            "fr": "Modifie ton site avec ton accord",
+            "en": "Edits your site with your approval"
+          }
+        ],
+        "verify": {
+          "fr": "Demande l'audit de tes images : tu dois recevoir la liste de celles sans texte alternatif ou mal nommées.",
+          "en": "Ask for an image audit: you should get the images with no alt text or a poor name."
+        },
+        "for": {
+          "fr": "Tu livres des sites Webflow et veux de bons textes alternatifs sans les écrire à la main.",
+          "en": "You deliver Webflow sites and want good alt text without writing it by hand."
+        },
+        "not_for": {
+          "fr": "Tu veux contrôler l'accessibilité d'un site entier : prends plutôt le skill d'audit d'accessibilité.",
+          "en": "You want to check a whole site's accessibility: take the accessibility audit skill instead."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/asset-audit",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit"
+        },
+        "contains": [
+          {
+            "fr": "Repérer les images sans texte alternatif, ou avec un texte trop court ou répétitif.",
+            "en": "Spot images with no alt text, or with text that is too short or repetitive."
+          },
+          {
+            "fr": "Repérer les noms peu parlants : photos d'appareil, captures d'écran, noms génériques.",
+            "en": "Spot uninformative names: camera uploads, screenshots, generic names."
+          },
+          {
+            "fr": "Regarder chaque image pour décrire ce qu'elle montre.",
+            "en": "Look at each image to describe what it shows."
+          },
+          {
+            "fr": "Proposer des noms lisibles par les moteurs de recherche, en minuscules et tirets.",
+            "en": "Suggest names search engines can read, in lowercase with hyphens."
+          },
+          {
+            "fr": "Garder les anciennes valeurs pour pouvoir annuler juste après.",
+            "en": "Keep the old values so you can undo right after."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Si une image ne peut pas être regardée, le skill se rabat sur son nom de fichier et le signale.",
+            "en": "If an image cannot be viewed, the skill falls back on its file name and flags it."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Après une refonte",
+              "en": "After a redesign"
+            },
+            "ask": {
+              "fr": "Audite les images de mon site Webflow : liste celles sans texte alternatif et propose un texte pour chacune.",
+              "en": "Audit my Webflow site's images: list those with no alt text and suggest text for each."
+            },
+            "gain": {
+              "fr": "Des textes prêts à valider.",
+              "en": "Texts ready to approve."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
+            "icon": "web"
+          },
+          {
+            "title": {
+              "fr": "Ranger les noms",
+              "en": "Tidy the names"
+            },
+            "ask": {
+              "fr": "Repère les images nommées IMG ou capture d'écran et propose-moi des noms clairs, sans rien appliquer encore.",
+              "en": "Find images named IMG or screenshot and suggest clear names, without applying anything yet."
+            },
+            "gain": {
+              "fr": "Un nom clair par image.",
+              "en": "A clear name for each image."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
+            "icon": "search"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Choisis ce que tu veux",
+              "en": "Choose what you want"
+            },
+            "fr": "Dis si tu veux les textes alternatifs, les noms, ou les deux. Le skill s'adapte à ta demande.",
+            "en": "Say whether you want the alt text, the names, or both. The skill adapts to your request.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
+            "icon": "brief"
+          },
+          {
+            "title": {
+              "fr": "Un modèle de nom",
+              "en": "A naming pattern"
+            },
+            "fr": "Si beaucoup d'images se ressemblent, demande un modèle de nom commun : catégorie, puis description.",
+            "en": "If many images look alike, ask for a common naming pattern: category, then description.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
+            "icon": "copy"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Un texte trop général",
+              "en": "Text that is too general"
+            },
+            "fr": "L'assistant décrit ce qu'il voit, pas ton intention. Un texte alternatif peut rester trop vague.",
+            "en": "The assistant describes what it sees, not what you intend. Alt text can stay too vague.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
+            "icon": "refine",
+            "workaround": {
+              "fr": "Relis les textes signalés comme vagues et réécris-les avec ton contexte.",
+              "en": "Reread the texts flagged as vague and rewrite them with your context."
+            }
+          },
+          {
+            "title": {
+              "fr": "Des changements en masse",
+              "en": "Bulk changes"
+            },
+            "fr": "Les noms et les textes changent dans les ressources du site. Le skill propose d'annuler juste après l'application.",
+            "en": "Names and texts change in the site's assets. The skill offers to undo right after applying.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
+            "icon": "confirm",
+            "workaround": {
+              "fr": "Applique d'abord quelques images, vérifie le site, puis continue.",
+              "en": "Apply a few images first, check the site, then carry on."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow — skill asset-audit",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit"
+          },
+          {
+            "label": "Webflow — skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          }
+        ]
+      },
       "host_name": "Webflow"
     },
     {
@@ -20054,6 +21615,271 @@
           "url": "https://developers.webflow.com/mcp/reference/skills"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-05-09",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-cms-best-practices/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/cms-best-practices/SKILL.md",
+        "license": "MIT",
+        "lines": 2111
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/cms-best-practices"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 419,
+        "first_seen": "2026-01-21",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/cms-best-practices/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/cms-best-practices/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/cms-best-practices/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Bien structurer le CMS Webflow",
+        "en": "Structure your Webflow CMS well"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "risk": {
+        "level": "read_only",
+        "fr": "Il lit ta structure et conseille : il ne modifie pas ton site.",
+        "en": "It reads your structure and advises: it does not change your site."
+      },
+      "linked_tool": "webflow",
+      "summary_points": [
+        {
+          "fr": "Il lit tes collections, leurs champs et le volume de contenu.",
+          "en": "It reads your collections, their fields and the volume of content."
+        },
+        {
+          "fr": "Il conseille une structure, des relations entre contenus et des optimisations.",
+          "en": "It advises a structure, relations between content and optimisations."
+        },
+        {
+          "fr": "Il aide à diagnostiquer un CMS lent ou un champ lié qui ne s'affiche pas.",
+          "en": "It helps diagnose a slow CMS or a linked field that does not show."
+        }
+      ],
+      "layout": "directory",
+      "advice": {
+        "verdict": {
+          "fr": "Avant de bâtir ou réparer un CMS Webflow, laisse ton assistant relire ta structure. Il lit les collections, les relations et les limites du forfait, et conseille.",
+          "en": "Before building or repairing a Webflow CMS, let your assistant reread your structure. It reads the collections, relations and plan limits, and advises.",
+          "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices"
+        },
+        "what": {
+          "fr": "Quand tu planifies ou répares un CMS, l'assistant lit tes collections et le volume de contenu. Il recommande une structure, des relations et des optimisations.",
+          "en": "When you plan or repair a CMS, the assistant reads your collections and the volume of content. It recommends a structure, relations and optimisations."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend les bonnes pratiques du CMS Webflow : structurer les collections, relier les contenus, rester rapide.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it Webflow CMS best practices: structuring collections, linking content, staying fast."
+        },
+        "tagline": {
+          "fr": "Un CMS Webflow mieux pensé avant d'y mettre le contenu.",
+          "en": "A better-thought Webflow CMS before you fill it."
+        },
+        "without": {
+          "fr": "tu inventes ta structure de collections, puis tu la refais quand le site grossit.",
+          "en": "you invent your collection structure, then redo it when the site grows."
+        },
+        "with": {
+          "fr": "il lit ce qui existe, pose les bonnes questions et propose une structure avec un plan d'étapes.",
+          "en": "it reads what exists, asks the right questions and proposes a structure with a step plan."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Demande le serveur Webflow",
+            "en": "Needs the Webflow server"
+          },
+          {
+            "fr": "Lit ton site, ne le modifie pas",
+            "en": "Reads your site, does not change it"
+          }
+        ],
+        "verify": {
+          "fr": "Demande comment structurer un blog avec auteurs et catégories : tu dois recevoir des collections et leurs relations.",
+          "en": "Ask how to structure a blog with authors and categories: you should get collections and their relations."
+        },
+        "for": {
+          "fr": "Tu bâtis des sites Webflow avec du contenu qui se répète : blog, projets, équipe.",
+          "en": "You build Webflow sites with repeating content: blog, projects, team."
+        },
+        "not_for": {
+          "fr": "Tu veux que l'assistant crée les collections : ce skill conseille seulement.",
+          "en": "You want the assistant to create the collections: this skill only advises."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/cms-best-practices",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices"
+        },
+        "contains": [
+          {
+            "fr": "Choisir les collections et les champs avant de construire.",
+            "en": "Choose the collections and fields before building."
+          },
+          {
+            "fr": "Relier les contenus entre eux, avec une référence simple ou multiple.",
+            "en": "Link content together, with a single or multiple reference."
+          },
+          {
+            "fr": "Optimiser le référencement et la vitesse des pages alimentées par le CMS.",
+            "en": "Optimise search ranking and speed for CMS-driven pages."
+          },
+          {
+            "fr": "Diagnostiquer un CMS lent ou un champ lié qui ne s'affiche pas.",
+            "en": "Diagnose a slow CMS or a linked field that does not show."
+          },
+          {
+            "fr": "Un plan en étapes, avec les gains rapides en tête.",
+            "en": "A step plan, with the quick wins first."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il ne connaît les limites de ton forfait que par ce que le serveur Webflow lui indique.",
+            "en": "It only knows your plan's limits from what the Webflow server tells it."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Planifier un blog",
+              "en": "Plan a blog"
+            },
+            "ask": {
+              "fr": "Je lance un blog avec auteurs et catégories. Propose-moi les collections et les relations à prévoir dans Webflow.",
+              "en": "I'm launching a blog with authors and categories. Suggest the collections and relations to plan in Webflow."
+            },
+            "gain": {
+              "fr": "Une structure claire avant de construire.",
+              "en": "A clear structure before building."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices",
+            "icon": "web"
+          },
+          {
+            "title": {
+              "fr": "Un CMS devenu lent",
+              "en": "A CMS that got slow"
+            },
+            "ask": {
+              "fr": "Ma collection d'articles charge lentement. Lis la structure et dis-moi quoi simplifier d'abord.",
+              "en": "My articles collection loads slowly. Read the structure and tell me what to simplify first."
+            },
+            "gain": {
+              "fr": "Des gains rapides, classés.",
+              "en": "Quick wins, ranked."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices",
+            "icon": "chart"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Donne le contexte",
+              "en": "Give the context"
+            },
+            "fr": "Dis qui édite le contenu et combien d'éléments tu attends. Le conseil dépend du volume.",
+            "en": "Say who edits the content and how many items you expect. The advice depends on volume.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices",
+            "icon": "brief"
+          },
+          {
+            "title": {
+              "fr": "Pars des gains rapides",
+              "en": "Start with quick wins"
+            },
+            "fr": "Le skill classe ses conseils par effort et par effet. Commence par les plus simples.",
+            "en": "The skill ranks its advice by effort and effect. Start with the simplest.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices",
+            "icon": "refine"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Des conseils trop généraux",
+              "en": "Advice that is too general"
+            },
+            "fr": "Le skill s'appuie sur la structure lue et sur tes réponses. Un site peu décrit donne des conseils généraux.",
+            "en": "The skill relies on the structure it reads and your answers. A poorly described site gets general advice.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices",
+            "icon": "brief",
+            "workaround": {
+              "fr": "Réponds avec précision aux questions de départ.",
+              "en": "Answer the opening questions precisely."
+            }
+          },
+          {
+            "title": {
+              "fr": "Un forfait trop juste",
+              "en": "A plan that is too tight"
+            },
+            "fr": "Les limites du forfait Webflow peuvent bloquer une structure idéale. Le skill les regarde, la décision reste à toi.",
+            "en": "Webflow plan limits can block an ideal structure. The skill looks at them, the decision stays yours.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices",
+            "icon": "limit",
+            "workaround": {
+              "fr": "Compare la structure proposée aux limites de ton forfait avant de construire.",
+              "en": "Compare the proposed structure with your plan's limits before building."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow — skill cms-best-practices",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices"
+          },
+          {
+            "label": "Webflow — skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          }
+        ]
+      },
       "host_name": "Webflow"
     },
     {
@@ -20714,6 +22540,271 @@
           "url": "https://developers.webflow.com/mcp/reference/skills"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 138,
+        "last_update": "2026-07-19",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/webflow-link-checker/SKILL.md",
+        "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/link-checker/SKILL.md",
+        "license": "MIT",
+        "lines": 1134
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/webflow/webflow-skills/link-checker"
+        },
+        "repo": "webflow/webflow-skills",
+        "repo_url": "https://github.com/webflow/webflow-skills",
+        "installs": 393,
+        "first_seen": "2026-01-21",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/link-checker/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/webflow/webflow-skills/link-checker/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/webflow/webflow-skills/link-checker/security/snyk"
+          }
+        ]
+      },
+      "display_name": {
+        "fr": "Réparer les liens d'un site Webflow",
+        "en": "Fix the links of a Webflow site"
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "risk": {
+        "level": "network",
+        "fr": "Il modifie les liens de ton site : valide les corrections une à une.",
+        "en": "It changes your site's links: approve the fixes one by one."
+      },
+      "linked_tool": "webflow",
+      "summary_points": [
+        {
+          "fr": "Il extrait les liens des pages statiques et du contenu CMS, texte riche compris.",
+          "en": "It extracts links from static pages and CMS content, rich text included."
+        },
+        {
+          "fr": "Il repère les liens cassés, en http ou redirigés, et propose une correction pour chacun.",
+          "en": "It spots broken, http or redirected links and suggests a fix for each."
+        },
+        {
+          "fr": "Il n'applique que les corrections que tu valides, et ne publie que si tu le demandes.",
+          "en": "It only applies the fixes you approve and only publishes if you ask."
+        }
+      ],
+      "layout": "directory",
+      "advice": {
+        "verdict": {
+          "fr": "Un lien cassé abîme le référencement et la confiance des visiteurs. Ce skill les repère sur tout le site, CMS compris, et tu choisis les corrections.",
+          "en": "A broken link hurts search ranking and visitors' trust. This skill finds them across the site, CMS included, and you choose the fixes.",
+          "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker"
+        },
+        "what": {
+          "fr": "Quand tu demandes un contrôle des liens, l'assistant parcourt les pages et le contenu CMS. Il liste les liens cassés ou non sécurisés et propose les réparations.",
+          "en": "When you ask for a link check, the assistant goes through the pages and CMS content. It lists the broken or insecure links and suggests repairs."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à repérer et réparer les liens d'un site Webflow. Il corrige dans tes pages et ton CMS, après ton accord.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to find and fix the links of a Webflow site. It corrects them in your pages and CMS, after your approval."
+        },
+        "tagline": {
+          "fr": "Les liens cassés d'un site Webflow, repérés puis réparés.",
+          "en": "A Webflow site's broken links, found then fixed."
+        },
+        "without": {
+          "fr": "tu cliques sur chaque lien pour voir lequel est mort.",
+          "en": "you click every link to see which one is dead."
+        },
+        "with": {
+          "fr": "il les contrôle tous, propose une correction par lien et applique celles que tu valides.",
+          "en": "it checks them all, suggests one fix per link and applies the ones you approve."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Webflow",
+            "en": "Published by Webflow"
+          },
+          {
+            "fr": "Demande le serveur Webflow",
+            "en": "Needs the Webflow server"
+          },
+          {
+            "fr": "Modifie ton site avec ton accord",
+            "en": "Edits your site with your approval"
+          }
+        ],
+        "verify": {
+          "fr": "Demande de vérifier une seule page : tu dois recevoir la liste de ses liens et leur état.",
+          "en": "Ask to check a single page: you should get the list of its links and their status."
+        },
+        "for": {
+          "fr": "Tu gères des sites Webflow et veux nettoyer les liens avant de les rendre au client.",
+          "en": "You manage Webflow sites and want to clean up the links before handing them to the client."
+        },
+        "not_for": {
+          "fr": "Tu veux seulement l'état du site : l'audit complet suffit.",
+          "en": "You only want the site's status: the full audit is enough."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Webflow : skills/link-checker",
+          "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker"
+        },
+        "contains": [
+          {
+            "fr": "Extraire les liens des pages statiques et du contenu CMS, champs de texte riche compris.",
+            "en": "Extract links from static pages and CMS content, rich text fields included."
+          },
+          {
+            "fr": "Contrôler chaque lien interne ou externe, et repérer ceux en http au lieu de https.",
+            "en": "Check every internal or external link, and spot those on http instead of https."
+          },
+          {
+            "fr": "Proposer une correction par lien : passer en https, suivre une redirection ou retirer le lien.",
+            "en": "Suggest one fix per link: switch to https, follow a redirect or remove the link."
+          },
+          {
+            "fr": "Appliquer par lots les corrections validées, puis revérifier les liens corrigés.",
+            "en": "Apply the approved fixes in batches, then recheck the fixed links."
+          },
+          {
+            "fr": "Publier les éléments CMS corrigés, seulement si tu le demandes.",
+            "en": "Publish the fixed CMS items, only if you ask."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Un lien cassé sans adresse de remplacement fiable reste à traiter à la main.",
+            "en": "A broken link with no reliable replacement address stays for you to handle."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Avant de livrer un site",
+              "en": "Before handing over a site"
+            },
+            "ask": {
+              "fr": "Vérifie tous les liens de mon site Webflow et montre-moi ceux qui sont cassés ou en http.",
+              "en": "Check all the links on my Webflow site and show me the broken or http ones."
+            },
+            "gain": {
+              "fr": "Une liste claire de liens à réparer.",
+              "en": "A clear list of links to fix."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker",
+            "icon": "link"
+          },
+          {
+            "title": {
+              "fr": "Nettoyer un blog",
+              "en": "Clean up a blog"
+            },
+            "ask": {
+              "fr": "Contrôle les liens de ma collection d'articles et propose les corrections, sans rien publier.",
+              "en": "Check the links in my articles collection and suggest fixes, without publishing anything."
+            },
+            "gain": {
+              "fr": "Un blog propre, publication à toi.",
+              "en": "A clean blog, publishing is yours."
+            },
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker",
+            "icon": "post"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Choisis par numéros",
+              "en": "Choose by number"
+            },
+            "fr": "Le skill numérote les corrections. Tape les numéros à ignorer, ou « toutes » pour tout accepter.",
+            "en": "The skill numbers the fixes. Type the numbers to skip, or “all” to accept everything.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker",
+            "icon": "approve"
+          },
+          {
+            "title": {
+              "fr": "Publie à part",
+              "en": "Publish separately"
+            },
+            "fr": "Le skill te demande s'il doit publier tout de suite. Réponds non pour relire d'abord les éléments dans Webflow.",
+            "en": "The skill asks whether to publish right away. Say no to reread the items in Webflow first.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker",
+            "icon": "draft"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Des vrais changements",
+              "en": "Real changes"
+            },
+            "fr": "Les corrections modifient tes pages et ton CMS. La publication n'a lieu que si tu l'acceptes.",
+            "en": "The fixes change your pages and CMS. Publishing only happens if you accept.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker",
+            "icon": "confirm",
+            "workaround": {
+              "fr": "Relis la liste des corrections avant de répondre « toutes ».",
+              "en": "Read the list of fixes before answering “all”."
+            }
+          },
+          {
+            "title": {
+              "fr": "Les cas à la main",
+              "en": "Manual cases"
+            },
+            "fr": "Certains liens demandent un contrôle humain. Le skill les met à part au lieu de les corriger seul.",
+            "en": "Some links need a human check. The skill sets them aside instead of fixing them alone.",
+            "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker",
+            "icon": "blocked",
+            "workaround": {
+              "fr": "Ouvre ces liens toi-même avant de décider quoi en faire.",
+              "en": "Open those links yourself before deciding what to do."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Webflow — skill link-checker",
+            "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker"
+          },
+          {
+            "label": "Webflow — skills",
+            "url": "https://developers.webflow.com/mcp/reference/skills"
+          }
+        ]
+      },
       "host_name": "Webflow"
     },
     {

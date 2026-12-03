@@ -61,5 +61,255 @@
       "label": "Figma — repository",
       "url": "https://github.com/figma/mcp-server-guide"
     }
-  ]
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "unknown",
+      "redistribute": false
+    },
+    "score": 80,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 2263,
+    "last_update": "2026-09-01",
+    "read_on": "2026-12-03"
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-diagram"
+    },
+    "repo": "figma/mcp-server-guide",
+    "repo_url": "https://github.com/figma/mcp-server-guide",
+    "installs": 2600,
+    "first_seen": "2026-04-27",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-diagram/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-diagram/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-diagram/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "risk": {
+    "level": "network",
+    "fr": "Il crée un schéma dans FigJam : relis-le avant de le montrer à un client.",
+    "en": "It creates a diagram in FigJam: reread it before showing it to a client."
+  },
+  "linked_tool": "figjam",
+  "summary_points": [
+    {
+      "fr": "Il choisit le bon type de schéma : logigramme, séquence, états, planning ou modèle de données.",
+      "en": "It picks the right diagram type: flowchart, sequence, states, schedule or data model."
+    },
+    {
+      "fr": "Il génère le schéma dans FigJam, modifiable ensuite dans Figma.",
+      "en": "It generates the diagram in FigJam, editable afterwards in Figma."
+    },
+    {
+      "fr": "Il te dit tout de suite quand un type de schéma n'est pas pris en charge.",
+      "en": "It tells you right away when a diagram type is not supported."
+    }
+  ],
+  "layout": "directory",
+  "advice": {
+    "verdict": {
+      "fr": "Besoin d'un schéma de processus, d'architecture ou de planning ? Ton assistant le génère dans FigJam à partir de ta description, et tu le retouches ensuite dans Figma.",
+      "en": "Need a process, architecture or schedule diagram? Your assistant generates it in FigJam from your description, and you tweak it afterwards in Figma.",
+      "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram"
+    },
+    "what": {
+      "fr": "Quand tu décris un processus, un échange ou un planning, l'assistant prépare le schéma et le génère dans FigJam. Le résultat reste modifiable.",
+      "en": "When you describe a process, an exchange or a schedule, the assistant prepares the diagram and generates it in FigJam. The result stays editable."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à bien préparer un schéma avant que le serveur Figma le dessine dans FigJam.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to prepare a diagram well before the Figma server draws it in FigJam."
+    },
+    "tagline": {
+      "fr": "Un schéma FigJam généré depuis ta description.",
+      "en": "A FigJam diagram generated from your description."
+    },
+    "without": {
+      "fr": "tu places les formes et les flèches à la main dans FigJam.",
+      "en": "you place the shapes and arrows by hand in FigJam."
+    },
+    "with": {
+      "fr": "il choisit le bon type de schéma, le génère, et tu retouches le résultat dans Figma.",
+      "en": "it picks the right diagram type, generates it, and you tweak the result in Figma."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Figma",
+        "en": "Published by Figma"
+      },
+      {
+        "fr": "Demande le serveur Figma branché",
+        "en": "Needs the Figma server plugged in"
+      },
+      {
+        "fr": "Crée un schéma dans FigJam",
+        "en": "Creates a diagram in FigJam"
+      }
+    ],
+    "verify": {
+      "fr": "Demande le schéma d'un processus de validation client en trois étapes : un diagramme doit apparaître dans FigJam.",
+      "en": "Ask for a diagram of a three-step client approval process: a diagram should appear in FigJam."
+    },
+    "for": {
+      "fr": "Tu expliques des processus ou des architectures à tes clients.",
+      "en": "You explain processes or architectures to your clients."
+    },
+    "not_for": {
+      "fr": "Tu veux un camembert ou une carte mentale : ces types ne sont pas pris en charge.",
+      "en": "You want a pie chart or a mind map: those types are not supported."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Figma : skills/figma-generate-diagram",
+      "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram"
+    },
+    "contains": [
+      {
+        "fr": "Cinq types de schémas : logigramme, séquence, états, planning de projet et modèle de données.",
+        "en": "Five diagram types: flowchart, sequence, states, project schedule and data model."
+      },
+      {
+        "fr": "Un routage vers le bon type, avec un cas à part pour l'architecture logicielle.",
+        "en": "Routing to the right type, with a separate case for software architecture."
+      },
+      {
+        "fr": "Des règles d'écriture pour que le schéma se dessine sans erreur.",
+        "en": "Writing rules so the diagram draws without errors."
+      },
+      {
+        "fr": "Un refus clair des types non pris en charge, au lieu d'un échec.",
+        "en": "A clear refusal of unsupported types, instead of a failure."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il ne retouche pas un schéma forme par forme : pour une police ou un déplacement, tu passes par Figma.",
+        "en": "It does not tweak a diagram shape by shape: for a font or a move, you go through Figma."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Expliquer un processus",
+          "en": "Explain a process"
+        },
+        "ask": {
+          "fr": "Dessine le parcours de validation d'un devis, de la demande du client à la signature, en logigramme.",
+          "en": "Draw a quote's approval path, from the client's request to signature, as a flowchart."
+        },
+        "gain": {
+          "fr": "Un schéma prêt à montrer.",
+          "en": "A diagram ready to show."
+        },
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram",
+        "icon": "task"
+      },
+      {
+        "title": {
+          "fr": "Un planning de projet",
+          "en": "A project schedule"
+        },
+        "ask": {
+          "fr": "Génère un planning en Gantt pour la refonte du site de Studio Martin, sur six semaines.",
+          "en": "Generate a Gantt schedule for the Studio Martin site redesign, over six weeks."
+        },
+        "gain": {
+          "fr": "Un planning à partager.",
+          "en": "A schedule to share."
+        },
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram",
+        "icon": "calendar"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Donne les étapes en clair",
+          "en": "Give the steps clearly"
+        },
+        "fr": "Liste les étapes et qui fait quoi. Une description floue donne un schéma flou.",
+        "en": "List the steps and who does what. A vague description gives a vague diagram.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram",
+        "icon": "brief"
+      },
+      {
+        "title": {
+          "fr": "Régénère plutôt que retoucher",
+          "en": "Regenerate rather than tweak"
+        },
+        "fr": "Pour changer le contenu, il est souvent plus rapide de regénérer le schéma que de le corriger.",
+        "en": "To change the content, it is often faster to regenerate the diagram than to fix it.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram",
+        "icon": "refine"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Notes et couleurs perdues",
+          "en": "Lost notes and colours"
+        },
+        "fr": "Les notes d'un schéma de séquence et les couleurs d'un planning sont retirées au dessin. Elles n'apparaissent pas.",
+        "en": "A sequence diagram's notes and a schedule's colours are stripped when drawn. They do not appear.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram",
+        "icon": "blocked",
+        "workaround": {
+          "fr": "Génère le schéma de base, puis ajoute notes et couleurs dans Figma.",
+          "en": "Generate the base diagram, then add notes and colours in Figma."
+        }
+      },
+      {
+        "title": {
+          "fr": "Un type absent",
+          "en": "A missing type"
+        },
+        "fr": "Camembert, carte mentale ou diagramme de Venn ne sont pas pris en charge. L'assistant doit te le dire.",
+        "en": "Pie charts, mind maps and Venn diagrams are not supported. The assistant should tell you.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram",
+        "icon": "blocked",
+        "workaround": {
+          "fr": "Fais ces schémas directement dans FigJam.",
+          "en": "Make those diagrams directly in FigJam."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Figma — skill figma-generate-diagram",
+        "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-diagram"
+      },
+      {
+        "label": "Figma — skills",
+        "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+      }
+    ]
+  }
 }
