@@ -505,6 +505,9 @@
       "en": "A documented mockup, nothing to install."
     },
     "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
     "access": "read_write",
     "access_checked": true,
     "plan": "all",
@@ -943,6 +946,9 @@
       "fr": "Ventes en une question, sans accès aux paiements.",
       "en": "Your sales in one question, no access to payments."
     },
+    "auth": [
+      "oauth"
+    ],
     "access": "read_write",
     "access_checked": true,
     "plan": "unknown",

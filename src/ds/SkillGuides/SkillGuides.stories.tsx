@@ -90,7 +90,7 @@ export const CardsRefined: Story = {
     const line = (kind: "mcp" | "skills", slug: string) => (cardLines as unknown as Record<string, Record<string, { fr: string; en: string }>>)[kind][slug][lang === "en" ? "en" : "fr"];
     const cards = [
       { key: "notion", mark: <Logo tool={{ name: "Notion", slug: "notion" }} size={40} localOnly fallback={<Plug />} />, name: "Notion", short: "Notion", to: "/mcp/notion-mcp", by: "", text: line("mcp", "notion-mcp"),
-        foot: [], refined: { publisher: "Notion", showPublisher: false, facts: [{ icon: <Cloud size={14} strokeWidth={1.5} />, label: lang === "en" ? "Online" : "En ligne" }, { icon: <Lock size={14} strokeWidth={1.5} />, label: "OAuth" }, { dot: "write" as const, label: lang === "en" ? "Can change things" : "Peut modifier" }] } },
+        foot: [], refined: { publisher: "Notion", showPublisher: false, facts: [{ icon: <Cloud size={14} strokeWidth={1.5} />, label: lang === "en" ? "Online" : "En ligne" }, { icon: <Lock size={14} strokeWidth={1.5} />, label: lang === "en" ? "With your account" : "Avec ton compte" }, { dot: "write" as const, label: lang === "en" ? "Can change things" : "Peut modifier" }] } },
       { key: "docx", mark: <SkillMark icon={<FileText />} palette="sky" />, name: lang === "en" ? "Word" : "Word (docx)", to: "/skills/docx", by: "", text: line("skills", "docx"), foot: [], safety: "review" as const,
         refined: { publisher: "Anthropic", showPublisher: true, facts: [{ icon: <FileText size={14} strokeWidth={1.5} />, label: "Documents" }], marks: ["claude" as const, "chatgpt" as const] } },
     ];

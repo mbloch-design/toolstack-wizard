@@ -83,7 +83,7 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
     { id: "write", label: t("Modification", "Edit"), value: power(has("write"), true) },
     { id: "delete", label: t("Suppression", "Delete"), value: power(has("delete"), true) },
     ...(sheet.transport ? [{ id: "where", label: t("Hébergement", "Hosting"), value: sheet.transport === "remote" ? t("En ligne", "Online") : t("Sur ordinateur", "On your computer") }] : []),
-    ...(sheet.auth ? [{ id: "auth", label: t("Connexion", "Sign-in"), value: sheet.auth.filter((a) => a !== "none").length === 0 ? t("Aucune", "None") : sheet.auth[0] === "oauth" ? "OAuth" : t("Clé API", "API key") }] : []),
+    ...(sheet.auth ? [{ id: "auth", label: t("Connexion", "Sign-in"), value: sheet.auth.filter((a) => a !== "none").length === 0 ? t("Aucune", "None") : sheet.auth[0] === "oauth" ? t("Avec ton compte", "With your account") : t("Clé API", "API key") }] : []),
   ];
   const verbs = (["read", "write", "delete"] as const).filter(has).map((kind) => ({ read: t("lire", "read"), write: t("modifier", "change"), delete: t("supprimer", "delete") })[kind]);
   const joined = verbs.length > 1 ? `${verbs.slice(0, -1).join(", ")} ${t("et", "and")} ${verbs[verbs.length - 1]}` : verbs[0];

@@ -103,7 +103,7 @@ const AgentsHomePage = () => {
     const tool = toolOf(card.host_tool);
     const auth = (card.auth ?? []).filter((a) => a !== "none");
     // One short word per fact: OAuth, API key or none (a server offering both shows OAuth, its first way).
-    const authLabel = card.auth === undefined ? undefined : auth.length === 0 ? t("Aucune", "None") as string : auth[0] === "oauth" ? "OAuth" : t("Clé API", "API key") as string;
+    const authLabel = card.auth === undefined ? undefined : auth.length === 0 ? t("Aucune", "None") as string : auth[0] === "oauth" ? t("Avec ton compte", "With your account") as string : t("Clé API", "API key") as string;
     const foot = [
       card.transport === "remote" ? { icon: <Cloud />, label: t("En ligne", "Online") as string } : card.transport === "local" ? { icon: <Laptop2 />, label: t("Sur ordinateur", "On computer") as string } : undefined,
       authLabel ? { icon: auth.length > 0 && auth[0] === "key" ? <Lock /> : <UserRound />, label: authLabel } : undefined,
@@ -121,7 +121,7 @@ const AgentsHomePage = () => {
     const auth = (card.auth ?? []).filter((a) => a !== "none");
     return { ...base, text: lineOf("mcp", card.slug) ?? base.text, refined: { publisher: card.publisher, showPublisher: !card.name.toLowerCase().includes(card.publisher.toLowerCase()) && !toolName(card.host_tool).toLowerCase().includes(card.publisher.toLowerCase()), facts: [
       ...(card.transport === "remote" ? [{ icon: <Cloud size={14} strokeWidth={1.5} />, label: t("En ligne", "Online") as string }] : card.transport === "local" ? [{ icon: <Laptop2 size={14} strokeWidth={1.5} />, label: t("Sur ordinateur", "On computer") as string }] : []),
-      ...(card.auth === undefined ? [] : [{ icon: <Lock size={14} strokeWidth={1.5} />, label: auth.length === 0 ? t("Aucune", "None") as string : auth[0] === "oauth" ? "OAuth" : t("Clé API", "API key") as string }]),
+      ...(card.auth === undefined ? [] : [{ icon: <Lock size={14} strokeWidth={1.5} />, label: auth.length === 0 ? t("Aucune", "None") as string : auth[0] === "oauth" ? t("Avec ton compte", "With your account") as string : t("Clé API", "API key") as string }]),
       ...(!card.access_checked ? [] : card.access === "read" ? [{ dot: "read" as const, label: t("Lecture seule", "Read only") as string }] : card.access === "read_write" ? [{ dot: "write" as const, label: t("Peut modifier", "Can change things") as string }] : []),
     ] } };
   };

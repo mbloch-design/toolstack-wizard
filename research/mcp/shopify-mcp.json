@@ -104,6 +104,9 @@
     }
   },
   "verified_on": "2026-11-16",
+  "auth": [
+    "oauth"
+  ],
   "access": "read_write",
   "plan": "unknown",
   "capabilities": [

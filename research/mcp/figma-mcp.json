@@ -83,6 +83,9 @@
     }
   },
   "verified_on": "2026-11-16",
+  "auth": [
+    "oauth"
+  ],
   "transport": "remote",
   "access": "read_write",
   "plan": "all",

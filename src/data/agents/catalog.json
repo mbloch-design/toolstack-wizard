@@ -4153,6 +4153,9 @@
         }
       },
       "verified_on": "2026-11-16",
+      "auth": [
+        "oauth"
+      ],
       "transport": "remote",
       "access": "read_write",
       "plan": "all",
@@ -5873,7 +5876,7 @@
           "client": "claude",
           "type": "steps",
           "value": {
-            "fr": "Personnaliser > Connecteurs > Découvrir > cherche Make, clique sur + ; dans l'écran d'autorisation OAuth, choisis l'organisation et les périmètres ; clique sur Autoriser.",
+            "fr": "Personnaliser > Connecteurs > Découvrir > cherche Make, clique sur + ; dans l'écran d'autorisation, choisis l'organisation et les périmètres ; clique sur Autoriser.",
             "en": "Customize > Connectors > Discover > search Make, click +; select Organization and scopes in OAuth consent; click Allow"
           }
         },
@@ -7879,6 +7882,9 @@
         }
       },
       "verified_on": "2026-11-16",
+      "auth": [
+        "oauth"
+      ],
       "access": "read_write",
       "plan": "unknown",
       "capabilities": [
