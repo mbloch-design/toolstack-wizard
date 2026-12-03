@@ -169,7 +169,7 @@ export function serverSeo(sheet: ServerInput, lang: Lang, hasSibling: boolean): 
   if (plan) faq.push({ q: two(lang, `Faut-il un forfait ${tool} payant ?`, `Do you need a paid ${tool} plan?`), a: plan });
   if (sheet.control?.length) faq.push({
     q: two(lang, "Comment garder la main ?", "How do you stay in control?"),
-    a: sheet.control.map((c) => `${pick(lang, c.title)} ${pick(lang, c)}`).join(" "),
+    a: sheet.control.map((c) => `${sentence(pick(lang, c.title))} ${sentence(pick(lang, c))}`).join(" "),
   });
 
   if (advice?.tips.length) faq.push({
