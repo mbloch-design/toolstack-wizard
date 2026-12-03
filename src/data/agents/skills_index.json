@@ -715,13 +715,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Google Analytics : API d'administration",
-      "en": "Google Analytics: Admin API basics"
+      "fr": "Gérer ton compte Google Analytics par le code",
+      "en": "Manage your Google Analytics account in code"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes gcloud pour activer l'API, et peut modifier ta configuration.",
+      "en": "It runs gcloud commands to enable the API, and can change your configuration."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu gères plusieurs propriétés Google Analytics et veux automatiser leur configuration.",
+      "en": "You manage several Google Analytics properties and want to automate their configuration."
+    },
+    "tagline": {
+      "fr": "Ta configuration Analytics, pilotée par le code.",
+      "en": "Your Analytics setup, driven by code."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "google-analytics-data-api-basics",
@@ -742,13 +762,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Google Analytics : API Data",
-      "en": "Google Analytics: Data API basics"
+      "fr": "Lire tes rapports Google Analytics par le code",
+      "en": "Read your Google Analytics reports in code"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes gcloud pour activer l'API, puis lit tes rapports sans les modifier.",
+      "en": "It runs gcloud commands to enable the API, then reads your reports without changing them."
     },
     "everyone": false,
     "listed": false,
     "installless": false,
-    "checked_on": "2026-11-18"
+    "safety": "review",
+    "for": {
+      "fr": "Tu veux des rapports Analytics dans un tableau de bord ou un script, avec les bonnes dimensions.",
+      "en": "You want Analytics reports in a dashboard or script, with the right dimensions."
+    },
+    "tagline": {
+      "fr": "Tes rapports Analytics, écrits par ton assistant.",
+      "en": "Your Analytics reports, written by your assistant."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "make-credential-requests",

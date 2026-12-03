@@ -16973,8 +16973,8 @@
       "slug": "google-analytics-admin-api-basics",
       "name": "google-analytics-admin-api-basics",
       "display_name": {
-        "fr": "Google Analytics : API d'administration",
-        "en": "Google Analytics: Admin API basics"
+        "fr": "Gérer ton compte Google Analytics par le code",
+        "en": "Manage your Google Analytics account in code"
       },
       "publisher": "Google",
       "official": true,
@@ -17022,6 +17022,244 @@
           "url": "https://developers.google.com/analytics/devguides/agent-skills"
         }
       ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [
+          "google-analytics-admin"
+        ],
+        "network": [],
+        "license": {
+          "id": "Apache-2.0",
+          "redistribute": true
+        },
+        "score": 90,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 25533,
+        "last_update": "2026-12-02",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/google-analytics-admin-api-basics/SKILL.md",
+        "source": "https://github.com/google/skills/blob/main/skills/analytics/google-analytics-admin-api-basics/SKILL.md",
+        "license": "Apache-2.0",
+        "lines": 216
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/google/skills/google-analytics-admin-api-basics"
+        },
+        "repo": "google/skills",
+        "repo_url": "https://github.com/google/skills",
+        "installs": 9590,
+        "first_seen": "2026-06-26",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/google/skills/google-analytics-admin-api-basics/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/google/skills/google-analytics-admin-api-basics/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/google/skills/google-analytics-admin-api-basics/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "google-analytics",
+      "layout": "directory",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il lance des commandes gcloud pour activer l'API, et peut modifier ta configuration.",
+        "en": "It runs gcloud commands to enable the API, and can change your configuration."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Automatiser la configuration de Google Analytics évite des heures de clics. Ce skill guide ton assistant pour activer l'API et gérer comptes et propriétés.",
+          "en": "Automating Google Analytics setup saves hours of clicking. This skill guides your assistant to enable the API and manage accounts and properties.",
+          "source": "https://developers.google.com/analytics/devguides/agent-skills"
+        },
+        "what": {
+          "fr": "Ton assistant active l'API d'administration de Google Analytics avec la ligne de commande de Google Cloud. Il liste tes comptes et gère propriétés, flux de données, dimensions et événements clés.",
+          "en": "Your assistant enables the Google Analytics Admin API with the Google Cloud command line. It lists your accounts and manages properties, data streams, dimensions and key events."
+        },
+        "verify": {
+          "fr": "Demande de lister tes comptes et propriétés Google Analytics. Il doit d'abord vérifier que l'API est activée.",
+          "en": "Ask to list your Google Analytics accounts and properties. It should first check that the API is enabled."
+        },
+        "for": {
+          "fr": "Tu gères plusieurs propriétés Google Analytics et veux automatiser leur configuration.",
+          "en": "You manage several Google Analytics properties and want to automate their configuration."
+        },
+        "not_for": {
+          "fr": "Tu veux seulement lire des rapports : le skill sur les données de rapport est plus adapté.",
+          "en": "You only want to read reports: the reporting data skill fits better."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Google : skills/analytics",
+          "url": "https://github.com/google/skills/tree/main/skills/analytics/google-analytics-admin-api-basics"
+        },
+        "contains": [
+          {
+            "fr": "Activer l'API d'administration dans ton projet Google Cloud.",
+            "en": "Enabling the Admin API in your Google Cloud project."
+          },
+          {
+            "fr": "Te connecter avec des identifiants locaux et les bonnes autorisations.",
+            "en": "Signing you in with local credentials and the right permissions."
+          },
+          {
+            "fr": "Lister comptes et propriétés, et gérer flux de données et dimensions.",
+            "en": "Listing accounts and properties, and managing data streams and dimensions."
+          },
+          {
+            "fr": "Guider l'installation de la bibliothèque dans ton langage.",
+            "en": "Guiding the library install in your language."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Une modification de la configuration demande une autorisation d'écriture en plus.",
+            "en": "Changing the configuration needs an extra write permission."
+          },
+          {
+            "fr": "Certaines fonctions n'existent que dans la version alpha de l'API.",
+            "en": "Some features only exist in the alpha version of the API."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Faire l'inventaire",
+              "en": "Taking inventory"
+            },
+            "ask": {
+              "fr": "Liste mes comptes et propriétés Google Analytics, avec leurs flux de données.",
+              "en": "List my Google Analytics accounts and properties, with their data streams."
+            },
+            "gain": {
+              "fr": "Une vue complète de ton compte.",
+              "en": "A complete view of your account."
+            },
+            "source": "https://developers.google.com/analytics/devguides/agent-skills",
+            "icon": "data"
+          },
+          {
+            "title": {
+              "fr": "Ajouter une dimension",
+              "en": "Adding a dimension"
+            },
+            "ask": {
+              "fr": "Crée une dimension personnalisée sur ma propriété pour suivre le type de client.",
+              "en": "Create a custom dimension on my property to track customer type."
+            },
+            "gain": {
+              "fr": "Un réglage fait sans cliquer partout.",
+              "en": "A setting made without clicking around."
+            },
+            "source": "https://developers.google.com/analytics/devguides/agent-skills",
+            "icon": "task"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Relis avant d'écrire",
+              "en": "Read before writing"
+            },
+            "fr": "Une modification change la configuration de ta propriété : demande à voir ce qui va changer.",
+            "en": "A change alters your property's configuration: ask to see what will change.",
+            "source": "https://github.com/google/skills/tree/main/skills/analytics/google-analytics-admin-api-basics",
+            "icon": "approve"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "L'accès est refusé ?",
+              "en": "Access is denied?"
+            },
+            "fr": "Lire la configuration et la modifier demandent deux autorisations différentes.",
+            "en": "Reading the configuration and changing it need two different permissions.",
+            "workaround": {
+              "fr": "Redonne tes identifiants locaux avec l'autorisation d'édition, puis relance.",
+              "en": "Sign in again locally with the edit permission, then rerun."
+            },
+            "source": "https://github.com/google/skills/tree/main/skills/analytics/google-analytics-admin-api-basics",
+            "icon": "rights"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Google : skills",
+            "url": "https://developers.google.com/analytics/devguides/agent-skills"
+          },
+          {
+            "label": "Google : dépôt du skill",
+            "url": "https://github.com/google/skills/tree/main/skills/analytics/google-analytics-admin-api-basics"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Google. Il couvre l'administration de Google Analytics par le code.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Google. It covers administering Google Analytics through code."
+        },
+        "tagline": {
+          "fr": "Ta configuration Analytics, pilotée par le code.",
+          "en": "Your Analytics setup, driven by code."
+        },
+        "without": {
+          "fr": "tu règles chaque propriété à la main.",
+          "en": "you set up each property by hand."
+        },
+        "with": {
+          "fr": "l'assistant active l'API et gère la configuration.",
+          "en": "the assistant enables the API and manages the configuration."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Google",
+            "en": "Published by Google"
+          },
+          {
+            "fr": "Il faut Node et un accès Analytics",
+            "en": "Needs Node and Analytics access"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il active l'API d'administration avec la ligne de commande de Google Cloud.",
+          "en": "It enables the Admin API with the Google Cloud command line."
+        },
+        {
+          "fr": "Il liste tes comptes et propriétés.",
+          "en": "It lists your accounts and properties."
+        },
+        {
+          "fr": "Il gère flux de données, dimensions et événements clés.",
+          "en": "It manages data streams, dimensions and key events."
+        }
+      ],
       "host_name": "Google Analytics",
       "og_image": "/og-screenshots/google-analytics.jpg"
     },
@@ -17029,8 +17267,8 @@
       "slug": "google-analytics-data-api-basics",
       "name": "google-analytics-data-api-basics",
       "display_name": {
-        "fr": "Google Analytics : API Data",
-        "en": "Google Analytics: Data API basics"
+        "fr": "Lire tes rapports Google Analytics par le code",
+        "en": "Read your Google Analytics reports in code"
       },
       "publisher": "Google",
       "official": true,
@@ -17076,6 +17314,244 @@
         {
           "label": "Google — skills",
           "url": "https://developers.google.com/analytics/devguides/agent-skills"
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [],
+        "runs": [],
+        "packages": [
+          "google-analytics-data"
+        ],
+        "network": [],
+        "license": {
+          "id": "Apache-2.0",
+          "redistribute": true
+        },
+        "score": 90,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 25533,
+        "last_update": "2026-12-02",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/google-analytics-data-api-basics/SKILL.md",
+        "source": "https://github.com/google/skills/blob/main/skills/analytics/google-analytics-data-api-basics/SKILL.md",
+        "license": "Apache-2.0",
+        "lines": 262
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/google/skills/google-analytics-data-api-basics"
+        },
+        "repo": "google/skills",
+        "repo_url": "https://github.com/google/skills",
+        "installs": 10027,
+        "first_seen": "2026-06-26",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/google/skills/google-analytics-data-api-basics/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/google/skills/google-analytics-data-api-basics/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/google/skills/google-analytics-data-api-basics/security/snyk"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-03",
+      "linked_tool": "google-analytics",
+      "layout": "directory",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il lance des commandes gcloud pour activer l'API, puis lit tes rapports sans les modifier.",
+        "en": "It runs gcloud commands to enable the API, then reads your reports without changing them."
+      },
+      "advice": {
+        "verdict": {
+          "fr": "Sortir un rapport Analytics sur mesure suppose de bien choisir dimensions et métriques. Ce skill guide ton assistant pour écrire le rapport et activer l'API.",
+          "en": "A custom Analytics report means choosing dimensions and metrics well. This skill guides your assistant to write the report and enable the API.",
+          "source": "https://developers.google.com/analytics/devguides/agent-skills"
+        },
+        "what": {
+          "fr": "Ton assistant active l'API de données de Google Analytics avec la ligne de commande de Google Cloud. Il écrit ensuite des rapports avec la bibliothèque officielle, dans ton langage.",
+          "en": "Your assistant enables the Google Analytics Data API with the Google Cloud command line. It then writes reports with the official library, in your language."
+        },
+        "verify": {
+          "fr": "Demande les sessions par ville le mois dernier. Il doit activer l'API, puis écrire un rapport avec la bibliothèque officielle.",
+          "en": "Ask for sessions by city last month. It should enable the API, then write a report with the official library."
+        },
+        "for": {
+          "fr": "Tu veux des rapports Analytics dans un tableau de bord ou un script, avec les bonnes dimensions.",
+          "en": "You want Analytics reports in a dashboard or script, with the right dimensions."
+        },
+        "not_for": {
+          "fr": "Tu veux modifier des propriétés ou des flux : le skill d'administration est fait pour cela.",
+          "en": "You want to change properties or streams: the Admin skill is for that."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de Google : skills/analytics",
+          "url": "https://github.com/google/skills/tree/main/skills/analytics/google-analytics-data-api-basics"
+        },
+        "contains": [
+          {
+            "fr": "Activer l'API de données dans ton projet Google Cloud.",
+            "en": "Enabling the Data API in your Google Cloud project."
+          },
+          {
+            "fr": "Te connecter avec des identifiants locaux, en lecture seule.",
+            "en": "Signing you in with local credentials, read-only."
+          },
+          {
+            "fr": "Écrire un rapport avec la bibliothèque officielle.",
+            "en": "Writing a report with the official library."
+          },
+          {
+            "fr": "Lire le guide d'installation du langage que tu choisis.",
+            "en": "Reading the install guide for the language you choose."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il lit les données : il ne modifie pas ta configuration.",
+            "en": "It reads data: it does not change your configuration."
+          },
+          {
+            "fr": "Il faut un projet Google Cloud et un accès à une propriété Analytics.",
+            "en": "It needs a Google Cloud project and access to an Analytics property."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Sessions par pays",
+              "en": "Sessions by country"
+            },
+            "ask": {
+              "fr": "Compare les sessions de mon site par pays le mois dernier.",
+              "en": "Compare my site's sessions by country for last month."
+            },
+            "gain": {
+              "fr": "Un rapport clair en une demande.",
+              "en": "A clear report in one request."
+            },
+            "source": "https://developers.google.com/analytics/devguides/agent-skills",
+            "icon": "chart"
+          },
+          {
+            "title": {
+              "fr": "Un rapport dans un script",
+              "en": "A report in a script"
+            },
+            "ask": {
+              "fr": "Écris un script Python qui lit mes pages les plus vues et les met dans un fichier.",
+              "en": "Write a Python script that reads my most viewed pages and saves them to a file."
+            },
+            "gain": {
+              "fr": "Un script prêt à relancer.",
+              "en": "A script ready to rerun."
+            },
+            "source": "https://developers.google.com/analytics/devguides/agent-skills",
+            "icon": "data"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Dis ton langage tout de suite",
+              "en": "Name your language upfront"
+            },
+            "fr": "Le skill lit le guide du langage choisi : précise-le pour éviter un détour.",
+            "en": "The skill reads the guide for the chosen language: say it to avoid a detour.",
+            "source": "https://github.com/google/skills/tree/main/skills/analytics/google-analytics-data-api-basics",
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Le rapport est refusé ?",
+              "en": "The report is rejected?"
+            },
+            "fr": "Certaines dimensions et métriques ne peuvent pas être interrogées ensemble.",
+            "en": "Some dimensions and metrics cannot be queried together.",
+            "workaround": {
+              "fr": "Demande à l'assistant de vérifier leur compatibilité avant d'écrire le rapport.",
+              "en": "Ask the assistant to check their compatibility before writing the report."
+            },
+            "source": "https://github.com/google/skills/tree/main/skills/analytics/google-analytics-data-api-basics",
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Google : skills",
+            "url": "https://developers.google.com/analytics/devguides/agent-skills"
+          },
+          {
+            "label": "Google : dépôt du skill",
+            "url": "https://github.com/google/skills/tree/main/skills/analytics/google-analytics-data-api-basics"
+          }
+        ],
+        "intro": {
+          "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Google. Il couvre les rapports de Google Analytics par le code.",
+          "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Google. It covers Google Analytics reporting through code."
+        },
+        "tagline": {
+          "fr": "Tes rapports Analytics, écrits par ton assistant.",
+          "en": "Your Analytics reports, written by your assistant."
+        },
+        "without": {
+          "fr": "tu bricoles tes rapports dimension par dimension.",
+          "en": "you tinker with reports dimension by dimension."
+        },
+        "with": {
+          "fr": "l'assistant écrit un rapport avec la bibliothèque officielle.",
+          "en": "the assistant writes a report with the official library."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Google",
+            "en": "Published by Google"
+          },
+          {
+            "fr": "Il faut Node et un accès Analytics",
+            "en": "Needs Node and Analytics access"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il active l'API de données avec la ligne de commande de Google Cloud.",
+          "en": "It enables the Data API with the Google Cloud command line."
+        },
+        {
+          "fr": "Il écrit des rapports avec la bibliothèque officielle.",
+          "en": "It writes reports with the official library."
+        },
+        {
+          "fr": "Il lit tes données, sans modifier ta configuration.",
+          "en": "It reads your data, without changing your configuration."
         }
       ],
       "host_name": "Google Analytics",
