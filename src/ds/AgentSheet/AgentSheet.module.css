@@ -3603,8 +3603,8 @@
   gap: var(--tt-space-2);
   align-items: center;
   margin: 0;
-  font: var(--tt-title-m-font);
-  letter-spacing: var(--tt-title-m-tracking, 0);
+  font: var(--tt-card-name-font);
+  letter-spacing: var(--tt-card-name-tracking);
 }
 
 .glossaryIcon {
@@ -3662,3 +3662,17 @@
 
 .glossaryTag[data-tag="new"] { background: color-mix(in oklch, var(--tt-range-2) 35%, transparent); }
 .glossaryTag[data-tag="watch"] { background: color-mix(in oklch, var(--tt-range-5) 35%, transparent); }
+
+/* One style per heading level on the guide (audit:rubrique): every H3 takes the comparison titles' weight, and the
+   sources' H2 takes the chapter titles' size, large on wide chapters, as small as them below 640px. */
+.glossaryTitle,
+.guideH3 { font-weight: var(--tt-w-em); }
+
+[data-agent-sheet="ai-tools-guide"] .sourcesTitle {
+  font: var(--tt-title-section-font);
+  letter-spacing: var(--tt-title-section-tracking, var(--tt-title-m-tracking));
+}
+
+@container (max-width: 640px) {
+  [data-agent-sheet="ai-tools-guide"] .sourcesTitle { font: var(--tt-title-h2-font); }
+}

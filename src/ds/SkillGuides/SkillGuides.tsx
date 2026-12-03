@@ -145,7 +145,7 @@ export function AiToolsGuideView({ lang, link, reportHref }: { lang: Lang; link:
             {AI_TOOLS_STEPS.map((step, index) => (
               <li key={index} className={styles.hubCard}>
                 <SkillMark icon={<span aria-hidden="true">{index + 1}</span>} palette={PALETTE[index % PALETTE.length]} />
-                <h3 className={styles.hubCardTitle}>{say(lang, step.title)}</h3>
+                <h3 className={`${styles.hubCardTitle} ${styles.guideH3}`}>{say(lang, step.title)}</h3>
                 <p className={styles.hubCardText}>{say(lang, step.text)}</p>
                 {step.link && <p className={styles.hubCardText}>{link(step.link.to, linkClass(), <>{say(lang, step.link.label)}<LinkArrow shown /></>)}</p>}
               </li>
@@ -158,7 +158,7 @@ export function AiToolsGuideView({ lang, link, reportHref }: { lang: Lang; link:
         </Chapter>
 
         <Chapter chapter="annex" tone="notes" width="wide">
-          <Sources lang={lang} reportHref={reportHref} groups={[{ title: t("Sources des éditeurs, vérifiées le 3 décembre 2026", "Vendors' sources, checked on 3 December 2026"), links: AI_TOOLS_SOURCES }]} />
+          <Sources lang={lang} reportHref={reportHref} groups={[{ title: t("Sources des éditeurs, vérifiées le 3 décembre 2026", "Vendors' sources, checked on 3 December 2026"), links: AI_TOOLS_SOURCES.map((source) => ({ label: say(lang, source.label), url: source.url })) }]} />
         </Chapter>
       </Chapters>
     </div>

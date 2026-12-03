@@ -216,25 +216,25 @@ export const AI_TOOLS_FAQ: { q: Pair; a: Pair }[] = [
 ];
 
 /** Where each vendor's name for an idea was checked (03/12/2026). */
-export const AI_TOOLS_SOURCES: { label: string; url: string }[] = [
-  { label: "Claude — Claude Cowork and chat are one Claude", url: "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude" },
-  { label: "Claude — Use the connectors directory", url: "https://support.claude.com/en/articles/11724452-use-the-connectors-directory-to-extend-claude-s-capabilities" },
-  { label: "Claude — Claude Marketplace", url: "https://claude.com/blog/claude-marketplace" },
-  { label: "Agent Skills — open standard", url: "https://agentskills.io" },
-  { label: "MCP Apps — modelcontextprotocol/ext-apps", url: "https://github.com/modelcontextprotocol/ext-apps" },
-  { label: "ChatGPT — ChatGPT agent (retired)", url: "https://help.openai.com/en/articles/11752874-chatgpt-agent" },
-  { label: "OpenAI — Introducing workspace agents in ChatGPT", url: "https://openai.com/index/introducing-workspace-agents-in-chatgpt/" },
-  { label: "Gemini — About the transition from Gems to skills", url: "https://support.google.com/gemini/answer/18560919" },
-  { label: "Google — Let skills in Gemini tackle your most repetitive tasks", url: "https://blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills/" },
-  { label: "Microsoft — What's new in Microsoft Copilot, September 2026", url: "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what-s-new-in-microsoft-copilot-september-2026/4559107" },
-  { label: "Claude — Use connectors to extend Claude's capabilities", url: "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities" },
-  { label: "Claude — Use skills in Claude", url: "https://support.claude.com/en/articles/12512180-use-skills-in-claude" },
-  { label: "Claude — Use plugins in Claude", url: "https://support.claude.com/en/articles/13837440-use-plugins-in-claude" },
-  { label: "Claude — Get started with Claude in Chrome", url: "https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome" },
-  { label: "ChatGPT — Projects in ChatGPT", url: "https://help.openai.com/en/articles/10169521-projects-in-chatgpt" },
-  { label: "ChatGPT — Connected apps in ChatGPT", url: "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt" },
-  { label: "ChatGPT — GPTs in ChatGPT", url: "https://help.openai.com/en/articles/8554407-gpts-in-chatgpt" },
-  { label: "Gemini — Use Gemini Agent for multi-step tasks", url: "https://support.google.com/gemini/answer/16596215" },
+export const AI_TOOLS_SOURCES: { label: Pair; url: string }[] = [
+  { label: { fr: "Claude : la discussion et Cowork ne font plus qu'un", en: "Claude: chat and Cowork are one" }, url: "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude" },
+  { label: { fr: "Claude : le répertoire des connecteurs", en: "Claude: the connectors directory" }, url: "https://support.claude.com/en/articles/11724452-use-the-connectors-directory-to-extend-claude-s-capabilities" },
+  { label: { fr: "Claude : la Claude Marketplace", en: "Claude: the Claude Marketplace" }, url: "https://claude.com/blog/claude-marketplace" },
+  { label: { fr: "Agent Skills : le standard ouvert des skills", en: "Agent Skills: the open skill standard" }, url: "https://agentskills.io" },
+  { label: { fr: "MCP Apps : le dépôt officiel du standard", en: "MCP Apps: the standard's official repository" }, url: "https://github.com/modelcontextprotocol/ext-apps" },
+  { label: { fr: "ChatGPT : le retrait du mode agent", en: "ChatGPT: agent mode retired" }, url: "https://help.openai.com/en/articles/11752874-chatgpt-agent" },
+  { label: { fr: "OpenAI : les agents d'équipe dans ChatGPT", en: "OpenAI: workspace agents in ChatGPT" }, url: "https://openai.com/index/introducing-workspace-agents-in-chatgpt/" },
+  { label: { fr: "Gemini : le passage des Gems aux skills", en: "Gemini: moving from Gems to skills" }, url: "https://support.google.com/gemini/answer/18560919" },
+  { label: { fr: "Google : les skills dans Gemini", en: "Google: skills in Gemini" }, url: "https://blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills/" },
+  { label: { fr: "Microsoft : les nouveautés de Copilot, septembre 2026", en: "Microsoft: what's new in Copilot, September 2026" }, url: "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what-s-new-in-microsoft-copilot-september-2026/4559107" },
+  { label: { fr: "Claude : utiliser les connecteurs", en: "Claude: using connectors" }, url: "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities" },
+  { label: { fr: "Claude : utiliser les skills", en: "Claude: using skills" }, url: "https://support.claude.com/en/articles/12512180-use-skills-in-claude" },
+  { label: { fr: "Claude : utiliser les plugins", en: "Claude: using plugins" }, url: "https://support.claude.com/en/articles/13837440-use-plugins-in-claude" },
+  { label: { fr: "Claude : bien démarrer avec Claude dans Chrome", en: "Claude: getting started with Claude in Chrome" }, url: "https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome" },
+  { label: { fr: "ChatGPT : les projets", en: "ChatGPT: projects" }, url: "https://help.openai.com/en/articles/10169521-projects-in-chatgpt" },
+  { label: { fr: "ChatGPT : les applications connectées", en: "ChatGPT: connected apps" }, url: "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt" },
+  { label: { fr: "ChatGPT : les GPTs", en: "ChatGPT: GPTs" }, url: "https://help.openai.com/en/articles/8554407-gpts-in-chatgpt" },
+  { label: { fr: "Gemini : Gemini Agent pour les tâches en plusieurs étapes", en: "Gemini: Gemini Agent for multi-step tasks" }, url: "https://support.google.com/gemini/answer/16596215" },
 ];
 
 /** « Ce qui a changé en 2026 »: dated, newest first (the page shows them oldest first), each one sourced above. */
