@@ -1,0 +1,321 @@
+{
+  "slug": "pipedrive-mcp",
+  "name": "Pipedrive MCP",
+  "publisher": "Pipedrive",
+  "official": true,
+  "host_tool": "pipedrive",
+  "category": "crm",
+  "summary": {
+    "fr": "Le serveur officiel de Pipedrive ouvre ton CRM à ton assistant : contacts, entreprises, opportunités, leads et activités. Il peut lire, créer et mettre à jour, toujours dans la limite de tes droits. Le connecteur, c'est le lien entre ton assistant et Pipedrive.",
+    "en": "Pipedrive's official server opens your CRM to your assistant: contacts, organizations, deals, leads and activities. It can read, create and update, always within your own rights. The connector is the link between your assistant and Pipedrive."
+  },
+  "card": {
+    "fr": "Tes notes d'appel deviennent des fiches CRM.",
+    "en": "Your call notes become CRM records."
+  },
+  "meta_description": {
+    "fr": "Pipedrive dans Claude ou ChatGPT : tes notes d'appel en fiches, ton pipeline en une réponse, sur tous les forfaits. L'avis d'un free, sans jargon.",
+    "en": "Pipedrive in Claude or ChatGPT: your call notes turned into records, your pipeline in one answer, on every plan. A freelancer's view, no jargon."
+  },
+  "examples": [
+    {
+      "fr": "Voici mes notes d'appel avec Sarah Lee : crée le contact et une relance vendredi.",
+      "en": "Here are my call notes with Sarah Lee: create the contact and a follow-up for Friday."
+    },
+    {
+      "fr": "Quelles opportunités n'ont pas bougé depuis deux semaines ?",
+      "en": "Which deals have not moved in two weeks?"
+    },
+    {
+      "fr": "Crée un lead pour TechCorp, avec Sarah Lee comme contact.",
+      "en": "Create a lead for TechCorp, with Sarah Lee as the contact."
+    }
+  ],
+  "for": {
+    "fr": "Tu suis tes prospects et tes ventes dans Pipedrive, et la saisie te coûte du temps.",
+    "en": "You track your prospects and sales in Pipedrive, and data entry costs you time."
+  },
+  "not_for": {
+    "fr": "Ton suivi de prospects est ailleurs, dans un tableur ou un autre CRM.",
+    "en": "Your prospect tracking lives elsewhere, in a spreadsheet or another CRM."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Tes droits, pas plus",
+        "en": "Your rights, no more"
+      },
+      "icon": "limit",
+      "fr": "Il ne voit et ne modifie que ce que ton compte Pipedrive a le droit de voir et de modifier.",
+      "en": "It only sees and edits what your Pipedrive account may see and edit."
+    },
+    {
+      "title": {
+        "fr": "Tout est dans l'historique",
+        "en": "Everything is logged"
+      },
+      "icon": "log",
+      "fr": "Chaque action de l'assistant est notée dans l'historique des modifications de Pipedrive.",
+      "en": "Every action by the assistant is recorded in Pipedrive's change history."
+    },
+    {
+      "title": {
+        "fr": "Connexion par ton compte",
+        "en": "Sign-in with your account"
+      },
+      "icon": "account",
+      "fr": "Tu te connectes avec ton compte Pipedrive, sans code ni clé à copier.",
+      "en": "You sign in with your Pipedrive account, no code or key to copy."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Disponible sur tous les forfaits Pipedrive.",
+      "en": "Available on every Pipedrive plan."
+    },
+    "advanced": {
+      "fr": "L'usage est limité par un quota de jetons inclus dans ton forfait. Tu peux en acheter en plus si besoin.",
+      "en": "Usage is capped by a token quota included in your plan. You can buy more if needed."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Quelles sont mes opportunités ouvertes, de la plus grosse à la plus petite ?",
+        "en": "Which are my open deals, largest first?"
+      },
+      {
+        "fr": "Quelles activités dois-je faire cette semaine ?",
+        "en": "Which activities do I have to do this week?"
+      },
+      {
+        "fr": "Trouve la fiche de Sarah Lee par son nom.",
+        "en": "Find Sarah Lee's record by name."
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Ajoute la note « Essai ToolTrim » sur un contact de test.",
+        "en": "Add the note “ToolTrim test” to a test contact."
+      },
+      "check": {
+        "fr": "Ouvre la fiche du contact dans Pipedrive : la note y est, et l'historique des modifications la mentionne.",
+        "en": "Open the contact in Pipedrive: the note is there, and the change history mentions it."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Tu ne vois pas certaines fiches ? L'assistant ne voit que ce que ton compte Pipedrive a le droit de voir.",
+      "en": "Can't see some records? The assistant only sees what your Pipedrive account may see."
+    },
+    {
+      "fr": "Tu atteins ta limite d'usage ? Le quota dépend de ton forfait : tu peux en acheter en plus.",
+      "en": "Hitting your usage limit? The quota depends on your plan: you can buy more."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Connexion par OAuth. L'adresse du serveur est donnée dans la documentation de Pipedrive, pas sur la page publique lue ici.",
+      "en": "Sign-in by OAuth. The server address is given in Pipedrive's documentation, not on the public page read here."
+    }
+  ],
+  "verified_on": "2026-12-03",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "plan_note": {
+    "fr": "Tous les forfaits Pipedrive. L'usage dépend d'un quota de jetons inclus dans ton forfait ; des jetons supplémentaires s'achètent.",
+    "en": "Every Pipedrive plan. Usage depends on a token quota included in your plan; extra tokens can be bought."
+  },
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Chercher et lire opportunités, contacts, entreprises, leads et activités",
+      "en": "Search and read deals, contacts, organizations, leads and activities"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer et mettre à jour opportunités, contacts, leads et activités ; ajouter des notes ; convertir un lead",
+      "en": "Create and update deals, contacts, leads and activities; add notes; convert a lead"
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "url"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Cherche « Pipedrive » dans la bibliothèque de connecteurs de l'assistant, puis connecte-toi avec ton compte Pipedrive.",
+        "en": "Search \"Pipedrive\" in the assistant's connector library, then sign in with your Pipedrive account."
+      }
+    }
+  ],
+  "docs_url": "https://www.pipedrive.com/en/features/mcp-server",
+  "sources": [
+    {
+      "label": "Pipedrive — page du serveur MCP et questions fréquentes",
+      "url": "https://www.pipedrive.com/en/features/mcp-server"
+    },
+    {
+      "label": "Pipedrive — lancement du serveur MCP (30/06/2026)",
+      "url": "https://www.pipedrive.com/en/newsroom/pipedrive-launches-native-mcp-server-bringing-crm-workflows-directly-into-ai-assistants"
+    },
+    {
+      "label": "Pipedrive — connecteur dans la bibliothèque de Claude (18/08/2026)",
+      "url": "https://www.pipedrive.com/en/newsroom/pipedrive-mcp-connector-is-now-available-in-claudes-official-marketplace"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "chercher une fiche, lister tes opportunités et tes activités",
+        "en": "find a record, list your deals and activities"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer un contact, mettre à jour une opportunité, ajouter une note",
+        "en": "create a contact, update a deal, add a note"
+      }
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Tes prospects vivent dans Pipedrive et tu détestes la saisie ? Branche ton assistant dessus. Colle tes notes d'appel : il remplit les fiches à ta place.",
+      "en": "Do your prospects live in Pipedrive and you hate data entry? Plug your assistant into it. Paste your call notes: it fills in the records for you.",
+      "source": "https://www.pipedrive.com/en/features/mcp-server"
+    },
+    "intro": {
+      "fr": "Un CRM ne sert que s'il est à jour, et la saisie se fait en fin de journée, épuisé. Ici, tu dictes tes notes et l'assistant range. Chaque geste reste visible dans l'historique de Pipedrive.",
+      "en": "A CRM is only useful when up to date, and entry happens at day's end, when you are spent. Here you dictate your notes and the assistant files them. Every move stays visible in Pipedrive's history."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Après un appel",
+          "en": "After a call"
+        },
+        "ask": {
+          "fr": "Voici mes notes d'appel avec Sarah Lee, de TechCorp : crée le contact, l'opportunité et une relance vendredi.",
+          "en": "Here are my call notes with Sarah Lee, of TechCorp: create the contact, the deal and a follow-up on Friday."
+        },
+        "gain": {
+          "fr": "Ton CRM à jour en une phrase.",
+          "en": "Your CRM updated in one sentence."
+        },
+        "source": "https://www.pipedrive.com/en/features/mcp-server",
+        "icon": "meeting"
+      },
+      {
+        "title": {
+          "fr": "Le point de la semaine",
+          "en": "The weekly review"
+        },
+        "ask": {
+          "fr": "Quelles opportunités ont le plus de chances de se conclure ce mois-ci, et quelle est la prochaine étape de chacune ?",
+          "en": "Which deals are most likely to close this month, and what is the next step on each?"
+        },
+        "gain": {
+          "fr": "Tes priorités de la semaine.",
+          "en": "Your priorities for the week."
+        },
+        "source": "https://www.pipedrive.com/en/features/mcp-server",
+        "icon": "week"
+      },
+      {
+        "title": {
+          "fr": "Un nouveau lead",
+          "en": "A new lead"
+        },
+        "ask": {
+          "fr": "Crée un lead pour TechCorp. Le contact est Sarah Lee, directrice commerciale.",
+          "en": "Create a lead for TechCorp. The contact is Sarah Lee, head of sales."
+        },
+        "gain": {
+          "fr": "Un lead créé sans formulaire.",
+          "en": "A lead created, no form."
+        },
+        "source": "https://www.pipedrive.com/en/newsroom/pipedrive-mcp-connector-is-now-available-in-claudes-official-marketplace",
+        "icon": "form"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Les skills de Pipedrive",
+          "en": "Pipedrive's own skills"
+        },
+        "fr": "Pipedrive publie des skills prêts à l'emploi pour Claude et ChatGPT. Ils guident ton assistant dans le suivi de ta semaine de vente.",
+        "en": "Pipedrive publishes ready-made skills for Claude and ChatGPT. They guide your assistant through your sales week.",
+        "source": "https://www.pipedrive.com/en/features/mcp-skills",
+        "community": false,
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Il modifie pour de vrai",
+          "en": "It really edits"
+        },
+        "fr": "Environ un tiers des usages sont des écritures. L'assistant crée et met à jour de vraies fiches dans ton CRM.",
+        "en": "About a third of uses are writes. The assistant creates and updates real records in your CRM.",
+        "workaround": {
+          "fr": "Relis chaque modification : l'historique de Pipedrive permet de la retrouver.",
+          "en": "Reread each change: Pipedrive's history lets you find it again."
+        },
+        "source": "https://www.pipedrive.com/en/newsroom/pipedrive-mcp-connector-is-now-available-in-claudes-official-marketplace",
+        "community": false,
+        "icon": "confirm"
+      },
+      {
+        "title": {
+          "fr": "Tes données chez l'assistant",
+          "en": "Your data at the assistant"
+        },
+        "fr": "Les règles de confidentialité de ton assistant s'appliquent aussi à ce qu'il lit dans ton CRM.",
+        "en": "Your assistant's privacy rules also apply to what it reads in your CRM.",
+        "workaround": {
+          "fr": "Lis ces règles avant d'y connecter des fiches de clients.",
+          "en": "Read those rules before connecting client records."
+        },
+        "source": "https://www.pipedrive.com/en/features/mcp-server",
+        "community": false,
+        "icon": "rights"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Pipedrive — page du serveur MCP et questions fréquentes",
+        "url": "https://www.pipedrive.com/en/features/mcp-server"
+      },
+      {
+        "label": "Pipedrive — connecteur dans la bibliothèque de Claude (18/08/2026)",
+        "url": "https://www.pipedrive.com/en/newsroom/pipedrive-mcp-connector-is-now-available-in-claudes-official-marketplace"
+      },
+      {
+        "label": "Pipedrive — skills pour Claude et ChatGPT",
+        "url": "https://www.pipedrive.com/en/features/mcp-skills"
+      }
+    ]
+  }
+}

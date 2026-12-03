@@ -1173,6 +1173,52 @@
     "checked_on": "2026-11-18"
   },
   {
+    "slug": "skill-creator",
+    "name": "skill-creator",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "automation",
+    "summary": {
+      "fr": "Créer et améliorer tes propres skills.",
+      "en": "Create and improve your own skills."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-12-03",
+    "display_name": {
+      "fr": "Créateur de skills",
+      "en": "Skill creator"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des scripts pour essayer ton skill : relis le skill qu'il écrit avant de l'adopter.",
+      "en": "It runs scripts to try your skill out: reread the skill it writes before you adopt it."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu refais souvent la même tâche et tu veux qu'elle soit faite à ta façon.",
+      "en": "You often redo the same task and want it done your way."
+    },
+    "tagline": {
+      "fr": "Ton assistant apprend ta façon de faire, une fois pour toutes.",
+      "en": "Your assistant learns your way of working, once and for all."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
+  },
+  {
     "slug": "status-report",
     "name": "status-report",
     "publisher": "Anthropic",

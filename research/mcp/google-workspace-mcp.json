@@ -1,0 +1,390 @@
+{
+  "slug": "google-workspace-mcp",
+  "name": "Google Workspace MCP",
+  "publisher": "Google",
+  "official": true,
+  "host_tool": "google-workspace",
+  "category": "organization",
+  "summary": {
+    "fr": "Google publie un serveur officiel par service : Gmail, Drive, Agenda, Docs, Sheets, Slides, Chat, Tasks et Contacts. Ton assistant lit tes mails, tes fichiers et ton agenda, et peut écrire. Le connecteur, c'est le lien entre ton assistant et Google.",
+    "en": "Google publishes one official server per service: Gmail, Drive, Calendar, Docs, Sheets, Slides, Chat, Tasks and Contacts. Your assistant reads your mail, files and calendar, and can write. The connector is the link between your assistant and Google."
+  },
+  "card": {
+    "fr": "Tes mails, ton agenda et Drive, sous la main.",
+    "en": "Your mail, calendar and Drive, within reach."
+  },
+  "meta_description": {
+    "fr": "Gmail, Drive et Agenda dans ton assistant via les serveurs de Google : un brouillon de réponse, un créneau trouvé. L'avis d'un free, sans détour.",
+    "en": "Gmail, Drive and Calendar in your assistant, via Google's own servers: a reply drafted, a slot found. A freelancer's view, setup effort spelled out."
+  },
+  "examples": [
+    {
+      "fr": "Cherche le dernier échange avec Dupont et prépare un brouillon de réponse.",
+      "en": "Find the latest exchange with Dupont and draft a reply."
+    },
+    {
+      "fr": "Trouve un créneau libre jeudi après-midi pour un appel d'une heure.",
+      "en": "Find a free slot Thursday afternoon for a one-hour call."
+    },
+    {
+      "fr": "Retrouve dans Drive le devis envoyé à Dupont en mars.",
+      "en": "Find in Drive the quote sent to Dupont in March."
+    }
+  ],
+  "for": {
+    "fr": "Tu veux Gmail, Drive et Agenda dans un assistant autre que Claude, avec les serveurs de Google.",
+    "en": "You want Gmail, Drive and Calendar in an assistant other than Claude, using Google's own servers."
+  },
+  "not_for": {
+    "fr": "Tu utilises Claude : il propose déjà son propre connecteur Google, bien plus simple à brancher.",
+    "en": "You use Claude: it already offers its own Google connector, far simpler to plug in."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Il te demande avant d'agir",
+        "en": "It asks before acting"
+      },
+      "icon": "confirm",
+      "fr": "Pour envoyer un mail ou modifier un événement, le serveur te demande ton accord.",
+      "en": "To send an email or change an event, the server asks for your approval."
+    },
+    {
+      "title": {
+        "fr": "Tu choisis les services",
+        "en": "You choose the services"
+      },
+      "icon": "limit",
+      "fr": "Tu n'actives que les services utiles : Gmail seul, ou Agenda seul.",
+      "en": "You turn on only the services you need: Gmail alone, or Calendar alone."
+    },
+    {
+      "title": {
+        "fr": "Tes droits, pas plus",
+        "en": "Your rights, no more"
+      },
+      "icon": "account",
+      "fr": "L'assistant voit ce que ton compte Google voit déjà, pas davantage.",
+      "en": "The assistant sees what your Google account already sees, no more."
+    },
+    {
+      "title": {
+        "fr": "En équipe, l'administrateur décide",
+        "en": "In a team, the admin decides"
+      },
+      "icon": "admin",
+      "fr": "L'administrateur de Google Workspace peut ajouter ses propres règles d'approbation.",
+      "en": "The Google Workspace admin can add their own approval rules."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "L'usage de base est gratuit, sans carte bancaire, d'après Google.",
+      "en": "Basic use is free, with no credit card, according to Google."
+    },
+    "advanced": {
+      "fr": "Le palier gratuit plafonne à cinq mille requêtes par jour, par service et par projet. Dans Claude, un connecteur personnalisé demande Pro, Max, Team ou Enterprise.",
+      "en": "The free tier is capped at five thousand requests a day, per service and per project. In Claude, a custom connector needs Pro, Max, Team or Enterprise."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Cherche mes e-mails non lus de Dupont cette semaine.",
+        "en": "Search my unread emails from Dupont this week."
+      },
+      {
+        "fr": "Que contient mon agenda demain ?",
+        "en": "What is in my calendar tomorrow?"
+      },
+      {
+        "fr": "Liste les fichiers que j'ai ouverts récemment dans Drive.",
+        "en": "List the files I opened recently in Drive."
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée un brouillon d'e-mail adressé à moi-même, avec pour objet Essai.",
+        "en": "Create a draft email addressed to myself, with the subject Test."
+      },
+      "check": {
+        "fr": "Ouvre Gmail : le brouillon est dans tes brouillons et rien n'est parti.",
+        "en": "Open Gmail: the draft is in your drafts and nothing was sent."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Tu ne peux pas créer l'accès Google ? Ton administrateur bloque peut-être la création de projets : demande-lui de l'autoriser.",
+      "en": "Can't create the Google access? Your admin may block project creation: ask them to allow it."
+    },
+    {
+      "fr": "Les actions d'envoi ou de modification manquent ? Ton assistant ne gère peut-être pas les confirmations : il n'a que la version réduite.",
+      "en": "Send or edit actions are missing? Your assistant may not handle confirmations: it only gets the reduced version."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Un projet Google Cloud et un client OAuth sont nécessaires. L'adresse de redirection de Claude est https://claude.ai/api/mcp/auth_callback.",
+      "en": "A Google Cloud project and an OAuth client are required. Claude's redirect address is https://claude.ai/api/mcp/auth_callback."
+    },
+    {
+      "fr": "Serveurs : https://gmailmcp.googleapis.com/mcp/v1, https://drivemcp.googleapis.com/mcp/v1, https://calendarmcp.googleapis.com/mcp/v1.",
+      "en": "Servers: https://gmailmcp.googleapis.com/mcp/v1, https://drivemcp.googleapis.com/mcp/v1, https://calendarmcp.googleapis.com/mcp/v1."
+    },
+    {
+      "fr": "Sans confirmations, utilise l'adresse en /mcp/v1self : elle omet les outils qui demandent ton accord.",
+      "en": "Without confirmations, use the /mcp/v1self address: it omits the tools that ask for your approval."
+    }
+  ],
+  "verified_on": "2026-12-03",
+  "status": "ga",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "unknown",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Chercher et lire mails, fichiers Drive, événements d'agenda et disponibilités",
+      "en": "Search and read emails, Drive files, calendar events and availability"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer des brouillons, étiqueter, importer des fichiers, créer et modifier des événements",
+      "en": "Create drafts, label, upload files, create and edit events"
+    },
+    {
+      "kind": "delete",
+      "fr": "Mettre mails et fichiers à la corbeille, supprimer un événement d'agenda",
+      "en": "Move emails and files to the trash, delete a calendar event"
+    },
+    {
+      "kind": "send",
+      "fr": "Envoyer un e-mail immédiatement depuis ton Gmail",
+      "en": "Send an email right away from your Gmail"
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "url"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "human_confirmation",
+    "admin_controls"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Crée d'abord un accès dans ton projet Google Cloud, puis ajoute un connecteur personnalisé dans Claude avec l'identifiant, le secret et l'adresse du service voulu.",
+        "en": "First create an access in your Google Cloud project, then add a custom connector in Claude with the ID, the secret and the address of the service you want."
+      }
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://gmailmcp.googleapis.com/mcp/v1"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://drivemcp.googleapis.com/mcp/v1"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://calendarmcp.googleapis.com/mcp/v1"
+    }
+  ],
+  "clients": [
+    "claude",
+    "antigravity"
+  ],
+  "docs_url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+  "sources": [
+    {
+      "label": "Google for Developers — configurer les serveurs MCP de Workspace",
+      "url": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+    },
+    {
+      "label": "Google for Developers — tous les outils des serveurs MCP",
+      "url": "https://developers.google.com/workspace/guides/mcp-server-tools"
+    },
+    {
+      "label": "Google for Developers — approbations de l'utilisateur",
+      "url": "https://developers.google.com/workspace/guides/mcp-elicitation"
+    },
+    {
+      "label": "Google for Developers — quotas et tarification",
+      "url": "https://developers.google.com/workspace/guides/quota-pricing"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "chercher un mail, ouvrir un fichier Drive, lister tes événements",
+        "en": "find an email, open a Drive file, list your events"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer un brouillon de mail, créer ou déplacer un événement",
+        "en": "create an email draft, create or move an event"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "mettre un mail ou un fichier à la corbeille, supprimer un événement",
+        "en": "move an email or a file to the trash, delete an event"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "envoyer un e-mail depuis ton Gmail, sur le champ",
+        "en": "send an email from your Gmail, right away"
+      }
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Tu veux Gmail, Drive et Agenda dans ton assistant ? Google fournit ses serveurs officiels, mais la mise en place est technique. Dans Claude, passe plutôt par son connecteur Google intégré.",
+      "en": "Do you want Gmail, Drive and Calendar in your assistant? Google provides its official servers, but setup is technical. In Claude, use its built-in Google connector instead.",
+      "source": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+    },
+    "intro": {
+      "fr": "Ici, pas de bouton magique : Google te demande de créer un projet, puis un accès pour ton assistant. C'est le prix d'un serveur directement signé Google, avec un serveur par service. Prévois du temps et un peu de patience.",
+      "en": "No magic button here: Google asks you to create a project, then an access for your assistant. That is the price of a server signed by Google itself, one server per service. Allow some time and a bit of patience."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Répondre à un client",
+          "en": "Replying to a client"
+        },
+        "ask": {
+          "fr": "Cherche mon dernier échange avec Dupont et prépare un brouillon de réponse. Ne l'envoie pas.",
+          "en": "Find my latest exchange with Dupont and draft a reply. Do not send it."
+        },
+        "gain": {
+          "fr": "Une réponse prête, tu relis.",
+          "en": "A reply ready, you reread."
+        },
+        "source": "https://developers.google.com/workspace/guides/mcp-server-tools",
+        "icon": "email"
+      },
+      {
+        "title": {
+          "fr": "Caler un rendez-vous",
+          "en": "Booking a meeting"
+        },
+        "ask": {
+          "fr": "Propose-moi des créneaux libres jeudi après-midi pour un appel d'une heure avec Dupont.",
+          "en": "Suggest free slots on Thursday afternoon for a one-hour call with Dupont."
+        },
+        "gain": {
+          "fr": "Des créneaux, sans aller-retour.",
+          "en": "Slots, no back-and-forth."
+        },
+        "source": "https://developers.google.com/workspace/guides/mcp-server-tools",
+        "icon": "calendar"
+      },
+      {
+        "title": {
+          "fr": "Retrouver un fichier",
+          "en": "Finding a file"
+        },
+        "ask": {
+          "fr": "Retrouve dans Drive le devis envoyé à Dupont en mars et résume-le en trois lignes.",
+          "en": "Find in Drive the quote sent to Dupont in March and sum it up in three lines."
+        },
+        "gain": {
+          "fr": "Le bon fichier, sans fouiller.",
+          "en": "The right file, no digging."
+        },
+        "source": "https://developers.google.com/workspace/guides/mcp-server-tools",
+        "icon": "search"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Commence en lecture seule",
+          "en": "Start read-only"
+        },
+        "fr": "Google propose des droits de lecture seule pour Gmail, Drive et Agenda. Ajoute l'écriture quand tu es à l'aise.",
+        "en": "Google offers read-only rights for Gmail, Drive and Calendar. Add writing once you are comfortable.",
+        "source": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+        "community": false,
+        "icon": "rights"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Une installation technique",
+          "en": "A technical setup"
+        },
+        "fr": "Il faut créer un projet Google Cloud et un accès pour ton assistant. Ce n'est pas un simple bouton.",
+        "en": "You must create a Google Cloud project and an access for your assistant. It is not a simple button.",
+        "workaround": {
+          "fr": "Dans Claude, prends son connecteur Google intégré. Garde cette fiche pour un autre assistant.",
+          "en": "In Claude, take its built-in Google connector. Keep this sheet for another assistant."
+        },
+        "source": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors",
+        "community": false,
+        "icon": "settings"
+      },
+      {
+        "title": {
+          "fr": "Le mail part tout de suite",
+          "en": "The email goes out at once"
+        },
+        "fr": "L'outil d'envoi expédie le message immédiatement depuis ton Gmail, sans passer par un brouillon.",
+        "en": "The send tool dispatches the message immediately from your Gmail, with no draft step.",
+        "workaround": {
+          "fr": "Demande un brouillon d'abord, relis-le, puis écris toi-même l'ordre d'envoyer.",
+          "en": "Ask for a draft first, reread it, then give the order to send yourself."
+        },
+        "source": "https://developers.google.com/workspace/guides/mcp-server-tools",
+        "community": false,
+        "icon": "mail"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google for Developers — configurer les serveurs MCP de Workspace",
+        "url": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+      },
+      {
+        "label": "Google for Developers — tous les outils des serveurs MCP",
+        "url": "https://developers.google.com/workspace/guides/mcp-server-tools"
+      },
+      {
+        "label": "Aide Claude — connecteurs Google Workspace",
+        "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+      },
+      {
+        "label": "Google for Developers — quotas et tarification",
+        "url": "https://developers.google.com/workspace/guides/quota-pricing"
+      },
+      {
+        "label": "Google for Developers — approbations de l'utilisateur",
+        "url": "https://developers.google.com/workspace/guides/mcp-elicitation"
+      }
+    ]
+  }
+}

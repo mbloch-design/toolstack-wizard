@@ -1,0 +1,428 @@
+{
+  "slug": "skill-creator",
+  "name": "skill-creator",
+  "display_name": {
+    "fr": "Créateur de skills",
+    "en": "Skill creator"
+  },
+  "publisher": "Anthropic",
+  "official": true,
+  "host_tool": "claude",
+  "server": null,
+  "category": "automation",
+  "summary": {
+    "fr": "Créer et améliorer tes propres skills.",
+    "en": "Create and improve your own skills."
+  },
+  "use_case": {
+    "fr": "T'interroge sur une tâche que tu répètes, écrit le skill, l'essaie sur des cas concrets et l'améliore d'après tes retours.",
+    "en": "Asks you about a task you repeat, writes the skill, tries it on real cases and improves it from your feedback."
+  },
+  "example": {
+    "fr": "Aide-moi à créer un skill pour mes relances de factures impayées.",
+    "en": "Help me create a skill for my unpaid-invoice reminders."
+  },
+  "meta_description": {
+    "fr": "Skill officiel d'Anthropic : transforme une tâche que tu répètes en skill sur mesure, essayé avant usage. À importer dans Claude ou Claude Code.",
+    "en": "Official Anthropic skill: turn a task you repeat into a custom skill, tried out first. Import it into Claude or copy it into Claude Code."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Importe le ZIP du skill depuis Personnaliser > Compétences (Customize > Skills), puis active-le avec son interrupteur.",
+        "en": "Import the skill's ZIP from Customize > Skills, then turn it on with its toggle."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "steps",
+      "value": {
+        "fr": "Copie le dossier du skill (skills/skill-creator du dépôt d'Anthropic) dans ~/.claude/skills/ pour toi, ou .claude/skills/ pour un projet.",
+        "en": "Copy the skill's folder (skills/skill-creator from Anthropic's repository) into ~/.claude/skills/ for yourself, or .claude/skills/ for a project."
+      }
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude : l'exécution de code activée. Pour régler la description du skill, il faut Claude Code.",
+    "en": "In Claude: code execution turned on. To tune the skill's description, you need Claude Code."
+  },
+  "verified_on": "2026-12-03",
+  "docs_url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+  "sources": [
+    {
+      "label": "Anthropic — skill skill-creator",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
+    },
+    {
+      "label": "Aide Claude — utiliser les skills",
+      "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    },
+    {
+      "label": "Aide Claude — créer des skills",
+      "url": "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Tu répètes la même consigne à ton assistant chaque semaine ? Ce skill t'aide à en faire un skill réutilisable, essayé avant usage.",
+      "en": "Do you repeat the same instruction to your assistant every week? This skill helps you turn it into a reusable skill, tried out before you rely on it.",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
+    },
+    "what": {
+      "fr": "Tu décris une tâche que tu refais souvent : une relance, un devis, un compte rendu. L'assistant t'interroge, écrit le skill, puis l'essaie sur des cas concrets.",
+      "en": "You describe a task you often redo: a reminder, a quote, a report. The assistant interviews you, writes the skill, then tries it on real cases."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci t'aide à écrire les tiennes, à partir de ta façon de faire. Tu gardes la main sur le résultat.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one helps you write your own, from the way you work. You keep control of the result."
+    },
+    "tagline": {
+      "fr": "Ton assistant apprend ta façon de faire, une fois pour toutes.",
+      "en": "Your assistant learns your way of working, once and for all."
+    },
+    "without": {
+      "fr": "tu recolles la même consigne dans chaque conversation et tu corriges les mêmes oublis.",
+      "en": "you paste the same instruction into every chat and fix the same slips."
+    },
+    "with": {
+      "fr": "tu décris ta tâche une fois, l'assistant écrit le skill et l'essaie avant que tu l'adoptes.",
+      "en": "you describe your task once, the assistant writes the skill and tries it before you adopt it."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Anthropic",
+        "en": "Published by Anthropic"
+      },
+      {
+        "fr": "Demande l'exécution de code",
+        "en": "Needs code execution"
+      },
+      {
+        "fr": "Aussi pour Claude Code",
+        "en": "Also for Claude Code"
+      }
+    ],
+    "verify": {
+      "fr": "Demande « Aide-moi à créer un skill pour mes relances de factures » : il doit commencer par te poser des questions.",
+      "en": "Ask “Help me create a skill for my invoice reminders”: it should start by asking you questions."
+    },
+    "for": {
+      "fr": "Tu refais souvent la même tâche et tu veux qu'elle soit faite à ta façon.",
+      "en": "You often redo the same task and want it done your way."
+    },
+    "not_for": {
+      "fr": "Tu as juste besoin d'une réponse ponctuelle : un skill serait superflu.",
+      "en": "You only need a one-off answer: a skill would be overkill."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Anthropic : skills/skill-creator",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
+    },
+    "contains": [
+      {
+        "fr": "T'interroge sur la tâche, puis écrit le skill avec ses consignes.",
+        "en": "Interviews you about the task, then writes the skill with its instructions."
+      },
+      {
+        "fr": "Essaie le skill sur des cas concrets et le compare à une réponse sans skill.",
+        "en": "Tries the skill on real cases and compares it with an answer without it."
+      },
+      {
+        "fr": "Te montre les résultats pour que tu laisses tes remarques.",
+        "en": "Shows you the results so you can leave your remarks."
+      },
+      {
+        "fr": "Améliore le skill d'après tes retours, jusqu'à ce qu'il te convienne.",
+        "en": "Improves the skill from your feedback, until it suits you."
+      },
+      {
+        "fr": "Règle la description du skill pour que l'assistant le choisisse au bon moment.",
+        "en": "Tunes the skill's description so the assistant picks it at the right time."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Régler la description automatiquement demande Claude Code, pas Claude sur le web.",
+        "en": "Tuning the description automatically needs Claude Code, not Claude on the web."
+      },
+      {
+        "fr": "Dans Claude sur le web, les essais se font un par un, sans comparaison chiffrée.",
+        "en": "In Claude on the web, trials run one by one, with no numbered comparison."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Tes relances de factures",
+          "en": "Your invoice reminders"
+        },
+        "ask": {
+          "fr": "Aide-moi à créer un skill pour mes relances de factures impayées : ton poli, trois niveaux de relance.",
+          "en": "Help me create a skill for my unpaid-invoice reminders: polite tone, three reminder levels."
+        },
+        "gain": {
+          "fr": "Tes relances écrites à ta façon.",
+          "en": "Your reminders, written your way."
+        },
+        "source": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+        "icon": "unpaid"
+      },
+      {
+        "title": {
+          "fr": "Ta trame de compte rendu",
+          "en": "Your report template"
+        },
+        "ask": {
+          "fr": "Crée un skill pour mes comptes rendus de réunion : décisions, actions, échéances, dans cet ordre.",
+          "en": "Create a skill for my meeting reports: decisions, actions, deadlines, in that order."
+        },
+        "gain": {
+          "fr": "Un compte rendu au même format.",
+          "en": "A report in the same format, every time."
+        },
+        "source": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+        "icon": "meeting"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Fais d'abord le travail",
+          "en": "Do the job first"
+        },
+        "fr": "Fais la tâche avec l'assistant et corrige-le, puis demande de la transformer en skill. Il reprend les étapes et tes corrections.",
+        "en": "Do the task with the assistant and correct it, then ask to turn it into a skill. It reuses the steps and your corrections.",
+        "source": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
+        "community": false,
+        "icon": "refine"
+      },
+      {
+        "title": {
+          "fr": "Dis ce qui te gêne",
+          "en": "Say what bothers you"
+        },
+        "fr": "Après les essais, un champ de remarque vide veut dire « c'est bon ». Écris ce qui te gêne : c'est ce qui améliore le skill.",
+        "en": "After the trials, an empty remark field means “fine”. Write what bothers you: that is what improves the skill.",
+        "source": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
+        "community": false,
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Un skill qui veut tout faire",
+          "en": "A skill doing everything"
+        },
+        "fr": "Un skill qui veut tout faire marche mal. Les meilleurs se concentrent sur une seule tâche.",
+        "en": "A skill that tries to do everything works poorly. The best ones focus on a single task.",
+        "workaround": {
+          "fr": "Crée un skill par tâche : les relances d'un côté, les devis de l'autre.",
+          "en": "Create one skill per task: reminders on one side, quotes on the other."
+        },
+        "source": "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills",
+        "community": false,
+        "icon": "limit"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anthropic — skill skill-creator",
+        "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
+      },
+      {
+        "label": "Anthropic — SKILL.md de skill-creator",
+        "url": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md"
+      },
+      {
+        "label": "Aide Claude — créer des skills",
+        "url": "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills"
+      },
+      {
+        "label": "Aide Claude — utiliser les skills",
+        "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+      }
+    ]
+  },
+  "provenance": "official",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 3,
+  "checked_on": "2026-12-03",
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il lance des scripts pour essayer ton skill : relis le skill qu'il écrit avant de l'adopter.",
+    "en": "It runs scripts to try your skill out: reread the skill it writes before you adopt it."
+  },
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [
+      "scripts/aggregate_benchmark.py",
+      "scripts/generate_report.py",
+      "scripts/improve_description.py",
+      "scripts/package_skill.py",
+      "scripts/quick_validate.py",
+      "scripts/run_eval.py",
+      "scripts/run_loop.py",
+      "scripts/utils.py"
+    ],
+    "runs": [
+      "python"
+    ],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 90,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 203837,
+    "last_update": "2026-04-20",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/skill-creator/SKILL.md",
+    "source": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 486,
+    "zip": {
+      "path": "/skill-files/skill-creator/skill-creator.zip",
+      "bytes": 73532
+    }
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : pour toi (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
+    "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: for you (~/.claude/skills/) or for a single project (.claude/skills/)."
+  },
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Automatisation",
+      "en": "Automation"
+    },
+    {
+      "fr": "Créer un skill",
+      "en": "Create a skill"
+    },
+    {
+      "fr": "Claude",
+      "en": "Claude"
+    }
+  ],
+  "install_guide": {
+    "claude_web": {
+      "steps": [
+        {
+          "fr": "Active l'exécution de code dans les réglages de Claude, si ce n'est pas déjà fait.",
+          "en": "Turn on code execution in Claude's settings, if it is not already on."
+        },
+        {
+          "fr": "Télécharge le ZIP du skill depuis cette fiche.",
+          "en": "Download the skill's ZIP from this page."
+        },
+        {
+          "fr": "Ouvre `Personnaliser > Compétences` (`Customize > Skills`) et importe le ZIP.",
+          "en": "Open `Customize > Skills` and import the ZIP."
+        },
+        {
+          "fr": "Teste : demande « Aide-moi à créer un skill pour mes relances de factures ».",
+          "en": "Test it: ask “Help me create a skill for my invoice reminders”."
+        }
+      ]
+    },
+    "code": {
+      "project": {
+        "command": "npx skills add anthropics/skills --skill skill-creator -a claude-code",
+        "where": {
+          "fr": "S'installe dans le dossier .claude/skills/ du projet où tu lances la commande.",
+          "en": "Installs into the .claude/skills/ folder of the project where you run the command."
+        }
+      },
+      "global": {
+        "command": "npx skills add anthropics/skills --skill skill-creator -a claude-code -g",
+        "where": {
+          "fr": "S'installe dans ~/.claude/skills/ : disponible dans tous tes projets.",
+          "en": "Installs into ~/.claude/skills/: available in all your projects."
+        }
+      },
+      "once": {
+        "command": "npx skills use anthropics/skills@skill-creator --agent claude-code",
+        "where": {
+          "fr": "Rien n'est installé : le skill sert une fois, sans rester.",
+          "en": "Nothing is installed: the skill is used once and does not stay."
+        }
+      },
+      "prompt": {
+        "text": {
+          "fr": "Installe le skill skill-creator d'Anthropic : récupère le dossier skills/skill-creator du dépôt anthropics/skills sur GitHub, copie-le dans ~/.claude/skills/skill-creator, puis vérifie que le fichier SKILL.md s'y trouve.",
+          "en": "Install Anthropic's skill-creator skill: fetch the skills/skill-creator folder from the anthropics/skills repository on GitHub, copy it into ~/.claude/skills/skill-creator, then check that the SKILL.md file is there."
+        },
+        "where": {
+          "fr": "À coller dans Claude Code : il récupère le dossier du skill et le copie au bon endroit.",
+          "en": "Paste it into Claude Code: it fetches the skill's folder and copies it to the right place."
+        }
+      }
+    }
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/skills/skill-creator"
+    },
+    "repo": "anthropics/skills",
+    "repo_url": "https://github.com/anthropics/skills",
+    "installs": 449600,
+    "first_seen": "2026-01-19",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/skills/skill-creator/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "warn",
+        "url": "https://www.skills.sh/anthropics/skills/skill-creator/security/socket",
+        "audited_on": "2026-09-15",
+        "level": "low",
+        "reason": {
+          "fr": "Socket signale un risque faible dans la visionneuse de résultats : elle affiche du contenu venu des essais",
+          "en": "Socket flags a low risk in the results viewer: it displays content coming from the trials"
+        }
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/skills/skill-creator/security/snyk"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il t'interroge sur ta tâche, puis écrit le skill à ta place, avec ses consignes.",
+      "en": "It interviews you about your task, then writes the skill for you, instructions included."
+    },
+    {
+      "fr": "Il essaie le skill sur des cas concrets et le compare à une réponse sans skill.",
+      "en": "It tries the skill on real cases and compares it with an answer without a skill."
+    },
+    {
+      "fr": "Il améliore le skill d'après tes remarques, jusqu'à ce qu'il te convienne.",
+      "en": "It improves the skill from your remarks, until it suits you."
+    }
+  ],
+  "linked_tool": "claude"
+}

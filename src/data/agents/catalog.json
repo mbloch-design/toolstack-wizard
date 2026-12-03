@@ -1054,6 +1054,356 @@
       "host_name": "Airtable"
     },
     {
+      "slug": "brevo-mcp",
+      "name": "Brevo MCP",
+      "publisher": "Brevo",
+      "official": true,
+      "host_tool": "brevo",
+      "category": "communication",
+      "summary": {
+        "fr": "Le serveur officiel de Brevo ouvre tes contacts, tes campagnes et ton suivi commercial à ton assistant. Il lit et crée, et peut envoyer des SMS ou des messages WhatsApp. Le connecteur, c'est le lien entre ton assistant et Brevo.",
+        "en": "Brevo's official server opens your contacts, campaigns and sales tracking to your assistant. It reads and creates, and can send SMS or WhatsApp messages. The connector is the link between your assistant and Brevo."
+      },
+      "card": {
+        "fr": "Ta liste de contacts et tes campagnes, au chat.",
+        "en": "Your contact list and campaigns, by chat."
+      },
+      "meta_description": {
+        "fr": "Brevo dans Claude ou ChatGPT : un contact ajouté, un brouillon de campagne, tes offres suivies. L'avis d'un free sur ce que l'assistant peut envoyer.",
+        "en": "Brevo in Claude or ChatGPT: a contact added, a campaign draft, your deals tracked. A freelancer's view on what the assistant can actually send for you."
+      },
+      "examples": [
+        {
+          "fr": "Combien ai-je de contacts dans ma liste Newsletter ?",
+          "en": "How many contacts are in my Newsletter list?"
+        },
+        {
+          "fr": "Crée un brouillon de campagne pour annoncer mon nouveau tarif, sans l'envoyer.",
+          "en": "Create a campaign draft announcing my new rate, without sending it."
+        },
+        {
+          "fr": "Montre-moi mes offres à l'étape Négociation.",
+          "en": "Show me my deals at the Negotiation stage."
+        }
+      ],
+      "for": {
+        "fr": "Tu envoies une newsletter ou des campagnes avec Brevo et tu veux gagner du temps.",
+        "en": "You send a newsletter or campaigns with Brevo and want to save time."
+      },
+      "not_for": {
+        "fr": "Tu envoies peu d'e-mails et ta liste tient dans un tableur.",
+        "en": "You send few emails and your list fits in a spreadsheet."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Tu te connectes avec ton compte",
+            "en": "You sign in with your account"
+          },
+          "icon": "account",
+          "fr": "Depuis la bibliothèque de Claude ou de ChatGPT, tu te connectes avec ton compte Brevo, sans clé à copier.",
+          "en": "From Claude's or ChatGPT's library, you sign in with your Brevo account, no key to copy."
+        },
+        {
+          "title": {
+            "fr": "Un module à la fois",
+            "en": "One module at a time"
+          },
+          "icon": "limit",
+          "fr": "Si tu te connectes en direct, tu peux ouvrir un seul module : contacts, campagnes ou offres.",
+          "en": "If you connect directly, you can open a single module: contacts, campaigns or deals."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "La documentation de Brevo ne cite aucun forfait Brevo exigé.",
+          "en": "Brevo's documentation names no Brevo plan required."
+        },
+        "advanced": {
+          "fr": "Dans ChatGPT, ajouter un serveur personnalisé demande un espace Business, Enterprise ou Edu. Le plugin Brevo de l'annuaire évite cette limite.",
+          "en": "In ChatGPT, adding a custom server needs a Business, Enterprise or Edu workspace. The Brevo plugin in the directory avoids that limit."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Combien ai-je de contacts ?",
+            "en": "How many contacts do I have?"
+          },
+          {
+            "fr": "Comment s'est passée ma dernière campagne ?",
+            "en": "How did my last campaign do?"
+          },
+          {
+            "fr": "Quelles offres sont à l'étape Négociation ?",
+            "en": "Which deals are at the Negotiation stage?"
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Ajoute un contact de test à une liste d'essai.",
+            "en": "Add a test contact to a trial list."
+          },
+          "check": {
+            "fr": "Ouvre Brevo : le contact est dans la liste. Supprime-le ensuite.",
+            "en": "Open Brevo: the contact is in the list. Delete it afterwards."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Tu ne peux pas ajouter de serveur personnalisé dans ChatGPT ? Cette option dépend de ton espace : prends le plugin Brevo de l'annuaire.",
+          "en": "Can't add a custom server in ChatGPT? That option depends on your workspace: take the Brevo plugin from the directory."
+        },
+        {
+          "fr": "L'assistant ne voit pas tous les outils de Brevo ? La version de l'annuaire couvre les usages courants : connecte-toi en direct avec une clé pour tout voir.",
+          "en": "The assistant doesn't see every Brevo tool? The directory version covers common uses: connect directly with a key to see everything."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur principal : https://mcp.brevo.com/v1/brevo/mcp. Connexion par OAuth 2.1, ou clé MCP dans l'en-tête Authorization (Bearer).",
+          "en": "Main server address: https://mcp.brevo.com/v1/brevo/mcp. Sign-in by OAuth 2.1, or an MCP key in the Authorization header (Bearer)."
+        },
+        {
+          "fr": "Serveurs par module : …/v1/brevo_contacts/mcp, …/v1/brevo_deals/mcp, et d'autres.",
+          "en": "Per-module servers: …/v1/brevo_contacts/mcp, …/v1/brevo_deals/mcp, and others."
+        }
+      ],
+      "verified_on": "2026-12-03",
+      "transport": "remote",
+      "auth": [
+        "oauth",
+        "key"
+      ],
+      "access": "read_write",
+      "plan": "unknown",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire contacts, listes, campagnes, statistiques de campagne, offres, entreprises et notes",
+          "en": "Read contacts, lists, campaigns, campaign statistics, deals, companies and notes"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et gérer contacts, listes, campagnes e-mail, modèles, offres, tâches et notes",
+          "en": "Create and manage contacts, lists, email campaigns, templates, deals, tasks and notes"
+        },
+        {
+          "kind": "send",
+          "fr": "Créer et envoyer des campagnes SMS et WhatsApp",
+          "en": "Create and send SMS and WhatsApp campaigns"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Cherche « Brevo » dans la bibliothèque de connecteurs de l'assistant, installe-le et connecte-toi avec ton compte Brevo.",
+            "en": "Search \"Brevo\" in the assistant's connector library, install it and sign in with your Brevo account."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude mcp add --transport http --scope user brevo https://mcp.brevo.com/v1/brevo/mcp --header \"Authorization: Bearer paste-your-mcp-key-here\""
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.brevo.com/v1/brevo/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "claude-code",
+        "cursor"
+      ],
+      "docs_url": "https://developers.brevo.com/docs/mcp-protocol",
+      "sources": [
+        {
+          "label": "Brevo Developers — Brevo MCP",
+          "url": "https://developers.brevo.com/docs/mcp-protocol"
+        },
+        {
+          "label": "Brevo Developers — connecter ton assistant",
+          "url": "https://developers.brevo.com/docs/integration-guide"
+        },
+        {
+          "label": "Brevo Developers — Brevo skills",
+          "url": "https://developers.brevo.com/docs/brevo-skills"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "compter tes contacts, lire les statistiques d'une campagne",
+            "en": "count your contacts, read a campaign's statistics"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "ajouter un contact, créer un brouillon de campagne e-mail",
+            "en": "add a contact, create an email campaign draft"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "créer et envoyer une campagne SMS ou WhatsApp",
+            "en": "create and send an SMS or WhatsApp campaign"
+          }
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Ta liste de contacts et tes campagnes sont dans Brevo ? Branche ton assistant dessus. Il y lit, ajoute et prépare, et peut envoyer SMS et WhatsApp.",
+          "en": "Are your contact list and campaigns in Brevo? Plug your assistant into it. It reads, adds and drafts there, and can send SMS and WhatsApp.",
+          "source": "https://developers.brevo.com/docs/mcp-protocol"
+        },
+        "intro": {
+          "fr": "Une newsletter, ça commence par un tableur de contacts et ça finit en soirée perdue. Brancher Brevo à ton assistant, c'est lui confier la liste et la plume. Garde pour toi la décision d'envoyer.",
+          "en": "A newsletter starts as a spreadsheet of contacts and ends as a lost evening. Plugging Brevo into your assistant hands it the list and the pen. Keep the decision to send for yourself."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Un nouveau contact",
+              "en": "A new contact"
+            },
+            "ask": {
+              "fr": "Ajoute Claire Martin, claire@exemple.fr, à ma liste Newsletter.",
+              "en": "Add Claire Martin, claire@example.com, to my Newsletter list."
+            },
+            "gain": {
+              "fr": "Ta liste à jour, sans import.",
+              "en": "Your list up to date, no import."
+            },
+            "source": "https://developers.brevo.com/docs/mcp-protocol",
+            "icon": "email"
+          },
+          {
+            "title": {
+              "fr": "Une campagne e-mail",
+              "en": "An email campaign"
+            },
+            "ask": {
+              "fr": "Crée un brouillon de campagne pour annoncer mon nouveau tarif à mes clients. Ne l'envoie pas.",
+              "en": "Create a campaign draft announcing my new rate to my clients. Do not send it."
+            },
+            "gain": {
+              "fr": "Un brouillon prêt à relire.",
+              "en": "A draft ready to reread."
+            },
+            "source": "https://developers.brevo.com/docs/mcp-protocol",
+            "icon": "post"
+          },
+          {
+            "title": {
+              "fr": "Le suivi de tes offres",
+              "en": "Tracking your deals"
+            },
+            "ask": {
+              "fr": "Montre-moi mes offres à l'étape Négociation et la dernière note de chacune.",
+              "en": "Show me my deals at the Negotiation stage and the latest note on each."
+            },
+            "gain": {
+              "fr": "Tes offres en cours, en clair.",
+              "en": "Your open deals, at a glance."
+            },
+            "source": "https://developers.brevo.com/docs/mcp-protocol",
+            "icon": "data"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Moins d'outils, meilleures réponses",
+              "en": "Fewer tools, better answers"
+            },
+            "fr": "Si tu n'as besoin que des contacts, ouvre seulement ce module. Moins d'outils, c'est de meilleures réponses, dit Brevo.",
+            "en": "If you only need contacts, open only that module. Fewer tools means better answers, Brevo says.",
+            "source": "https://developers.brevo.com/docs/mcp-protocol",
+            "community": false,
+            "icon": "limit"
+          },
+          {
+            "title": {
+              "fr": "Les skills de Brevo",
+              "en": "Brevo's own skills"
+            },
+            "fr": "Brevo publie des skills pour écrire et vérifier un e-mail avant l'envoi. Ils sont encore en bêta.",
+            "en": "Brevo publishes skills to write and check an email before sending. They are still in beta.",
+            "source": "https://developers.brevo.com/docs/brevo-skills",
+            "community": false,
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "La clé ouvre tout",
+              "en": "The key opens everything"
+            },
+            "fr": "La clé de connexion directe donne un accès complet à ton compte, en lecture comme en écriture.",
+            "en": "The direct-connection key gives full access to your account, for reading and writing alike.",
+            "workaround": {
+              "fr": "Préfère la connexion par ton compte. Si tu prends une clé, garde-la hors de la conversation.",
+              "en": "Prefer signing in with your account. If you take a key, keep it out of the chat."
+            },
+            "source": "https://developers.brevo.com/docs/mcp-protocol",
+            "community": false,
+            "icon": "key"
+          },
+          {
+            "title": {
+              "fr": "Il peut envoyer pour de vrai",
+              "en": "It can really send"
+            },
+            "fr": "Il peut créer et envoyer des campagnes SMS et WhatsApp à tes contacts. Un envoi parti ne se rappelle pas.",
+            "en": "It can create and send SMS and WhatsApp campaigns to your contacts. A sent message cannot be recalled.",
+            "workaround": {
+              "fr": "Demande d'abord un brouillon, relis-le, puis donne toi-même l'ordre d'envoyer.",
+              "en": "Ask for a draft first, reread it, then give the order to send yourself."
+            },
+            "source": "https://developers.brevo.com/docs/mcp-protocol",
+            "community": false,
+            "icon": "mail"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Brevo Developers — Brevo MCP",
+            "url": "https://developers.brevo.com/docs/mcp-protocol"
+          },
+          {
+            "label": "Brevo Developers — Brevo skills",
+            "url": "https://developers.brevo.com/docs/brevo-skills"
+          }
+        ]
+      },
+      "host_name": "Brevo",
+      "og_image": "/og-images/brevo.jpg"
+    },
+    {
       "slug": "buffer-mcp",
       "name": "Buffer MCP",
       "publisher": "Buffer",
@@ -5129,6 +5479,397 @@
       "og_image": "/og-screenshots/google-analytics.jpg"
     },
     {
+      "slug": "google-workspace-mcp",
+      "name": "Google Workspace MCP",
+      "publisher": "Google",
+      "official": true,
+      "host_tool": "google-workspace",
+      "category": "organization",
+      "summary": {
+        "fr": "Google publie un serveur officiel par service : Gmail, Drive, Agenda, Docs, Sheets, Slides, Chat, Tasks et Contacts. Ton assistant lit tes mails, tes fichiers et ton agenda, et peut écrire. Le connecteur, c'est le lien entre ton assistant et Google.",
+        "en": "Google publishes one official server per service: Gmail, Drive, Calendar, Docs, Sheets, Slides, Chat, Tasks and Contacts. Your assistant reads your mail, files and calendar, and can write. The connector is the link between your assistant and Google."
+      },
+      "card": {
+        "fr": "Tes mails, ton agenda et Drive, sous la main.",
+        "en": "Your mail, calendar and Drive, within reach."
+      },
+      "meta_description": {
+        "fr": "Gmail, Drive et Agenda dans ton assistant via les serveurs de Google : un brouillon de réponse, un créneau trouvé. L'avis d'un free, sans détour.",
+        "en": "Gmail, Drive and Calendar in your assistant, via Google's own servers: a reply drafted, a slot found. A freelancer's view, setup effort spelled out."
+      },
+      "examples": [
+        {
+          "fr": "Cherche le dernier échange avec Dupont et prépare un brouillon de réponse.",
+          "en": "Find the latest exchange with Dupont and draft a reply."
+        },
+        {
+          "fr": "Trouve un créneau libre jeudi après-midi pour un appel d'une heure.",
+          "en": "Find a free slot Thursday afternoon for a one-hour call."
+        },
+        {
+          "fr": "Retrouve dans Drive le devis envoyé à Dupont en mars.",
+          "en": "Find in Drive the quote sent to Dupont in March."
+        }
+      ],
+      "for": {
+        "fr": "Tu veux Gmail, Drive et Agenda dans un assistant autre que Claude, avec les serveurs de Google.",
+        "en": "You want Gmail, Drive and Calendar in an assistant other than Claude, using Google's own servers."
+      },
+      "not_for": {
+        "fr": "Tu utilises Claude : il propose déjà son propre connecteur Google, bien plus simple à brancher.",
+        "en": "You use Claude: it already offers its own Google connector, far simpler to plug in."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Il te demande avant d'agir",
+            "en": "It asks before acting"
+          },
+          "icon": "confirm",
+          "fr": "Pour envoyer un mail ou modifier un événement, le serveur te demande ton accord.",
+          "en": "To send an email or change an event, the server asks for your approval."
+        },
+        {
+          "title": {
+            "fr": "Tu choisis les services",
+            "en": "You choose the services"
+          },
+          "icon": "limit",
+          "fr": "Tu n'actives que les services utiles : Gmail seul, ou Agenda seul.",
+          "en": "You turn on only the services you need: Gmail alone, or Calendar alone."
+        },
+        {
+          "title": {
+            "fr": "Tes droits, pas plus",
+            "en": "Your rights, no more"
+          },
+          "icon": "account",
+          "fr": "L'assistant voit ce que ton compte Google voit déjà, pas davantage.",
+          "en": "The assistant sees what your Google account already sees, no more."
+        },
+        {
+          "title": {
+            "fr": "En équipe, l'administrateur décide",
+            "en": "In a team, the admin decides"
+          },
+          "icon": "admin",
+          "fr": "L'administrateur de Google Workspace peut ajouter ses propres règles d'approbation.",
+          "en": "The Google Workspace admin can add their own approval rules."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "L'usage de base est gratuit, sans carte bancaire, d'après Google.",
+          "en": "Basic use is free, with no credit card, according to Google."
+        },
+        "advanced": {
+          "fr": "Le palier gratuit plafonne à cinq mille requêtes par jour, par service et par projet. Dans Claude, un connecteur personnalisé demande Pro, Max, Team ou Enterprise.",
+          "en": "The free tier is capped at five thousand requests a day, per service and per project. In Claude, a custom connector needs Pro, Max, Team or Enterprise."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Cherche mes e-mails non lus de Dupont cette semaine.",
+            "en": "Search my unread emails from Dupont this week."
+          },
+          {
+            "fr": "Que contient mon agenda demain ?",
+            "en": "What is in my calendar tomorrow?"
+          },
+          {
+            "fr": "Liste les fichiers que j'ai ouverts récemment dans Drive.",
+            "en": "List the files I opened recently in Drive."
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée un brouillon d'e-mail adressé à moi-même, avec pour objet Essai.",
+            "en": "Create a draft email addressed to myself, with the subject Test."
+          },
+          "check": {
+            "fr": "Ouvre Gmail : le brouillon est dans tes brouillons et rien n'est parti.",
+            "en": "Open Gmail: the draft is in your drafts and nothing was sent."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Tu ne peux pas créer l'accès Google ? Ton administrateur bloque peut-être la création de projets : demande-lui de l'autoriser.",
+          "en": "Can't create the Google access? Your admin may block project creation: ask them to allow it."
+        },
+        {
+          "fr": "Les actions d'envoi ou de modification manquent ? Ton assistant ne gère peut-être pas les confirmations : il n'a que la version réduite.",
+          "en": "Send or edit actions are missing? Your assistant may not handle confirmations: it only gets the reduced version."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Un projet Google Cloud et un client OAuth sont nécessaires. L'adresse de redirection de Claude est https://claude.ai/api/mcp/auth_callback.",
+          "en": "A Google Cloud project and an OAuth client are required. Claude's redirect address is https://claude.ai/api/mcp/auth_callback."
+        },
+        {
+          "fr": "Serveurs : https://gmailmcp.googleapis.com/mcp/v1, https://drivemcp.googleapis.com/mcp/v1, https://calendarmcp.googleapis.com/mcp/v1.",
+          "en": "Servers: https://gmailmcp.googleapis.com/mcp/v1, https://drivemcp.googleapis.com/mcp/v1, https://calendarmcp.googleapis.com/mcp/v1."
+        },
+        {
+          "fr": "Sans confirmations, utilise l'adresse en /mcp/v1self : elle omet les outils qui demandent ton accord.",
+          "en": "Without confirmations, use the /mcp/v1self address: it omits the tools that ask for your approval."
+        }
+      ],
+      "verified_on": "2026-12-03",
+      "status": "ga",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "unknown",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Chercher et lire mails, fichiers Drive, événements d'agenda et disponibilités",
+          "en": "Search and read emails, Drive files, calendar events and availability"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer des brouillons, étiqueter, importer des fichiers, créer et modifier des événements",
+          "en": "Create drafts, label, upload files, create and edit events"
+        },
+        {
+          "kind": "delete",
+          "fr": "Mettre mails et fichiers à la corbeille, supprimer un événement d'agenda",
+          "en": "Move emails and files to the trash, delete a calendar event"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer un e-mail immédiatement depuis ton Gmail",
+          "en": "Send an email right away from your Gmail"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "admin_controls"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Crée d'abord un accès dans ton projet Google Cloud, puis ajoute un connecteur personnalisé dans Claude avec l'identifiant, le secret et l'adresse du service voulu.",
+            "en": "First create an access in your Google Cloud project, then add a custom connector in Claude with the ID, the secret and the address of the service you want."
+          }
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://gmailmcp.googleapis.com/mcp/v1"
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://drivemcp.googleapis.com/mcp/v1"
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://calendarmcp.googleapis.com/mcp/v1"
+        }
+      ],
+      "clients": [
+        "claude",
+        "antigravity"
+      ],
+      "docs_url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "sources": [
+        {
+          "label": "Google for Developers — configurer les serveurs MCP de Workspace",
+          "url": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+        },
+        {
+          "label": "Google for Developers — tous les outils des serveurs MCP",
+          "url": "https://developers.google.com/workspace/guides/mcp-server-tools"
+        },
+        {
+          "label": "Google for Developers — approbations de l'utilisateur",
+          "url": "https://developers.google.com/workspace/guides/mcp-elicitation"
+        },
+        {
+          "label": "Google for Developers — quotas et tarification",
+          "url": "https://developers.google.com/workspace/guides/quota-pricing"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "chercher un mail, ouvrir un fichier Drive, lister tes événements",
+            "en": "find an email, open a Drive file, list your events"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer un brouillon de mail, créer ou déplacer un événement",
+            "en": "create an email draft, create or move an event"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "mettre un mail ou un fichier à la corbeille, supprimer un événement",
+            "en": "move an email or a file to the trash, delete an event"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "envoyer un e-mail depuis ton Gmail, sur le champ",
+            "en": "send an email from your Gmail, right away"
+          }
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Tu veux Gmail, Drive et Agenda dans ton assistant ? Google fournit ses serveurs officiels, mais la mise en place est technique. Dans Claude, passe plutôt par son connecteur Google intégré.",
+          "en": "Do you want Gmail, Drive and Calendar in your assistant? Google provides its official servers, but setup is technical. In Claude, use its built-in Google connector instead.",
+          "source": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+        },
+        "intro": {
+          "fr": "Ici, pas de bouton magique : Google te demande de créer un projet, puis un accès pour ton assistant. C'est le prix d'un serveur directement signé Google, avec un serveur par service. Prévois du temps et un peu de patience.",
+          "en": "No magic button here: Google asks you to create a project, then an access for your assistant. That is the price of a server signed by Google itself, one server per service. Allow some time and a bit of patience."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Répondre à un client",
+              "en": "Replying to a client"
+            },
+            "ask": {
+              "fr": "Cherche mon dernier échange avec Dupont et prépare un brouillon de réponse. Ne l'envoie pas.",
+              "en": "Find my latest exchange with Dupont and draft a reply. Do not send it."
+            },
+            "gain": {
+              "fr": "Une réponse prête, tu relis.",
+              "en": "A reply ready, you reread."
+            },
+            "source": "https://developers.google.com/workspace/guides/mcp-server-tools",
+            "icon": "email"
+          },
+          {
+            "title": {
+              "fr": "Caler un rendez-vous",
+              "en": "Booking a meeting"
+            },
+            "ask": {
+              "fr": "Propose-moi des créneaux libres jeudi après-midi pour un appel d'une heure avec Dupont.",
+              "en": "Suggest free slots on Thursday afternoon for a one-hour call with Dupont."
+            },
+            "gain": {
+              "fr": "Des créneaux, sans aller-retour.",
+              "en": "Slots, no back-and-forth."
+            },
+            "source": "https://developers.google.com/workspace/guides/mcp-server-tools",
+            "icon": "calendar"
+          },
+          {
+            "title": {
+              "fr": "Retrouver un fichier",
+              "en": "Finding a file"
+            },
+            "ask": {
+              "fr": "Retrouve dans Drive le devis envoyé à Dupont en mars et résume-le en trois lignes.",
+              "en": "Find in Drive the quote sent to Dupont in March and sum it up in three lines."
+            },
+            "gain": {
+              "fr": "Le bon fichier, sans fouiller.",
+              "en": "The right file, no digging."
+            },
+            "source": "https://developers.google.com/workspace/guides/mcp-server-tools",
+            "icon": "search"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Commence en lecture seule",
+              "en": "Start read-only"
+            },
+            "fr": "Google propose des droits de lecture seule pour Gmail, Drive et Agenda. Ajoute l'écriture quand tu es à l'aise.",
+            "en": "Google offers read-only rights for Gmail, Drive and Calendar. Add writing once you are comfortable.",
+            "source": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+            "community": false,
+            "icon": "rights"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Une installation technique",
+              "en": "A technical setup"
+            },
+            "fr": "Il faut créer un projet Google Cloud et un accès pour ton assistant. Ce n'est pas un simple bouton.",
+            "en": "You must create a Google Cloud project and an access for your assistant. It is not a simple button.",
+            "workaround": {
+              "fr": "Dans Claude, prends son connecteur Google intégré. Garde cette fiche pour un autre assistant.",
+              "en": "In Claude, take its built-in Google connector. Keep this sheet for another assistant."
+            },
+            "source": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors",
+            "community": false,
+            "icon": "settings"
+          },
+          {
+            "title": {
+              "fr": "Le mail part tout de suite",
+              "en": "The email goes out at once"
+            },
+            "fr": "L'outil d'envoi expédie le message immédiatement depuis ton Gmail, sans passer par un brouillon.",
+            "en": "The send tool dispatches the message immediately from your Gmail, with no draft step.",
+            "workaround": {
+              "fr": "Demande un brouillon d'abord, relis-le, puis écris toi-même l'ordre d'envoyer.",
+              "en": "Ask for a draft first, reread it, then give the order to send yourself."
+            },
+            "source": "https://developers.google.com/workspace/guides/mcp-server-tools",
+            "community": false,
+            "icon": "mail"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Google for Developers — configurer les serveurs MCP de Workspace",
+            "url": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+          },
+          {
+            "label": "Google for Developers — tous les outils des serveurs MCP",
+            "url": "https://developers.google.com/workspace/guides/mcp-server-tools"
+          },
+          {
+            "label": "Aide Claude — connecteurs Google Workspace",
+            "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+          },
+          {
+            "label": "Google for Developers — quotas et tarification",
+            "url": "https://developers.google.com/workspace/guides/quota-pricing"
+          },
+          {
+            "label": "Google for Developers — approbations de l'utilisateur",
+            "url": "https://developers.google.com/workspace/guides/mcp-elicitation"
+          }
+        ]
+      },
+      "host_name": "Google Workspace"
+    },
+    {
       "slug": "hubspot-mcp",
       "name": "HubSpot MCP server",
       "publisher": "HubSpot",
@@ -7767,6 +8508,1080 @@
         }
       ],
       "host_name": "Notion"
+    },
+    {
+      "slug": "pennylane-mcp",
+      "name": "Pennylane MCP",
+      "publisher": "Pennylane",
+      "official": true,
+      "host_tool": "pennylane",
+      "category": "finance",
+      "summary": {
+        "fr": "Le serveur officiel de Pennylane laisse ton assistant lire ta comptabilité : factures, paiements, transactions, TVA, états financiers. Il ne peut rien créer, modifier ni supprimer. Le connecteur, c'est le lien entre ton assistant et Pennylane.",
+        "en": "Pennylane's official server lets your assistant read your accounting: invoices, payments, transactions, VAT, financial statements. It cannot create, edit or delete anything. The connector is the link between your assistant and Pennylane."
+      },
+      "card": {
+        "fr": "Tes chiffres Pennylane, en lecture seule.",
+        "en": "Your Pennylane figures, read-only."
+      },
+      "meta_description": {
+        "fr": "Pennylane dans Claude ou ChatGPT : tes factures en retard, ta TVA, ton résultat en une question. Lecture seule, rien n'est modifié. L'avis d'un free.",
+        "en": "Pennylane in Claude or ChatGPT: your late invoices, your VAT, your results in one question. Read-only, nothing is changed. A freelancer's view."
+      },
+      "examples": [
+        {
+          "fr": "Liste mes factures clients impayées, de la plus ancienne à la plus récente.",
+          "en": "List my unpaid client invoices, oldest first."
+        },
+        {
+          "fr": "Quelles sont mes dernières déclarations de TVA, et leur statut ?",
+          "en": "What are my latest VAT returns, and their status?"
+        },
+        {
+          "fr": "Montre-moi mon compte de résultat de cette année.",
+          "en": "Show me this year's income statement."
+        }
+      ],
+      "for": {
+        "fr": "Ta comptabilité est dans Pennylane et tu veux tes chiffres sans exporter de fichier.",
+        "en": "Your books are in Pennylane and you want your figures without exporting a file."
+      },
+      "not_for": {
+        "fr": "Tu attends de l'assistant qu'il saisisse ou corrige tes écritures : il ne fait que lire.",
+        "en": "You expect the assistant to enter or fix your entries: it only reads."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Lecture seule",
+            "en": "Read-only"
+          },
+          "icon": "read",
+          "fr": "Il ne peut rien créer, modifier ni supprimer dans Pennylane.",
+          "en": "It cannot create, edit or delete anything in Pennylane."
+        },
+        {
+          "title": {
+            "fr": "Tu choisis les données",
+            "en": "You choose the data"
+          },
+          "icon": "limit",
+          "fr": "À la connexion, tu acceptes les types de données un par un : factures, transactions, déclarations.",
+          "en": "When connecting, you accept the types of data one by one: invoices, transactions, returns."
+        },
+        {
+          "title": {
+            "fr": "Tes droits, pas plus",
+            "en": "Your rights, no more"
+          },
+          "icon": "account",
+          "fr": "Il voit ce que tu vois dans Pennylane, rien de plus.",
+          "en": "It sees what you see in Pennylane, nothing more."
+        },
+        {
+          "title": {
+            "fr": "Tu coupes quand tu veux",
+            "en": "You can cut it off anytime"
+          },
+          "icon": "cut",
+          "fr": "Dans les réglages de ton assistant, le bouton de suppression du connecteur coupe l'accès.",
+          "en": "In your assistant's settings, the connector's delete button cuts access."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Les cabinets d'expertise comptable y accèdent sans surcoût.",
+          "en": "Accounting firms get access at no extra cost."
+        },
+        "advanced": {
+          "fr": "Une entreprise a besoin du forfait Essentiel ou d'un forfait supérieur. Les forfaits Starter, Collaboratif et Basique ne conviennent pas.",
+          "en": "A company needs the Essentiel plan or higher. The Starter, Collaboratif and Basique plans do not qualify."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Quelles factures clients sont encore impayées ?",
+            "en": "Which client invoices are still unpaid?"
+          },
+          {
+            "fr": "Quel est mon résultat de l'année en cours ?",
+            "en": "What is my result for the current year?"
+          },
+          {
+            "fr": "Quelles déclarations de TVA ai-je déposées cette année ?",
+            "en": "Which VAT returns have I filed this year?"
+          }
+        ]
+      },
+      "troubleshoot": [
+        {
+          "fr": "Pennylane refuse la connexion ? Ton forfait n'est peut-être pas éligible : il faut Essentiel ou plus.",
+          "en": "Pennylane refuses the connection? Your plan may not qualify: you need Essentiel or higher."
+        },
+        {
+          "fr": "Ton assistant n'accepte pas le connecteur ? Il peut exiger un abonnement payant, comme ChatGPT.",
+          "en": "Your assistant will not take the connector? It may require a paid subscription, as ChatGPT does."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.pennylane.com/mcp. Connexion par OAuth, sans clé.",
+          "en": "Server address: https://mcp.pennylane.com/mcp. Sign-in by OAuth, no key."
+        },
+        {
+          "fr": "Les listes sont paginées, cent éléments au plus par page.",
+          "en": "Lists are paginated, one hundred items at most per page."
+        }
+      ],
+      "verified_on": "2026-12-03",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read",
+      "plan": "specific",
+      "plan_note": {
+        "fr": "Entreprises : forfait Essentiel ou supérieur ; Starter, Collaboratif et Basique exclus. Cabinets d'expertise comptable : sans surcoût. Claude : Pro, Max, Team ou Enterprise pour un connecteur personnalisé.",
+        "en": "Companies: Essentiel plan or higher; Starter, Collaboratif and Basique excluded. Accounting firms: no extra cost. Claude: Pro, Max, Team or Enterprise for a custom connector."
+      },
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire clients, fournisseurs, factures, paiements, transactions bancaires, écritures, TVA, liasses fiscales et états financiers",
+          "en": "Read customers, suppliers, invoices, payments, bank transactions, entries, VAT, tax returns and financial statements"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "scoped_keys",
+        "no_delete"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Ajoute un connecteur personnalisé dans les réglages de Claude, nomme-le Pennylane, colle l'adresse du serveur, puis connecte-toi à Pennylane.",
+            "en": "Add a custom connector in Claude's settings, name it Pennylane, paste the server address, then sign in to Pennylane."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude mcp add --transport http pennylane https://mcp.pennylane.com/mcp"
+        },
+        {
+          "client": "cursor",
+          "type": "config",
+          "value": "{\"mcpServers\": {\"pennylane\": {\"url\": \"https://mcp.pennylane.com/mcp\"}}}"
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.pennylane.com/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "claude-code",
+        "cursor"
+      ],
+      "docs_url": "https://pennylane-mcp.readme.io/docs/getting-started",
+      "sources": [
+        {
+          "label": "Pennylane — documentation du MCP",
+          "url": "https://pennylane-mcp.readme.io/docs/getting-started"
+        },
+        {
+          "label": "Pennylane — page MCP et questions fréquentes",
+          "url": "https://www.pennylane.com/fr/mcp"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "chercher et lire tes factures, tes transactions, ta TVA",
+            "en": "search and read your invoices, transactions and VAT"
+          }
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Ta comptabilité est dans Pennylane ? Branche ton assistant dessus. Il lit tes chiffres en direct, sans exporter de fichier, et ne touche à rien.",
+          "en": "Is your accounting in Pennylane? Plug your assistant into it. It reads your figures live, with no file export, and touches nothing.",
+          "source": "https://www.pennylane.com/fr/mcp"
+        },
+        "intro": {
+          "fr": "La comptabilité, c'est le dossier qu'on n'ouvre qu'à regret. Ici, l'assistant l'ouvre pour toi, mais sans stylo : il lit, il ne corrige rien. Pour un premier branchement sur des chiffres sensibles, c'est plutôt rassurant.",
+          "en": "Accounting is the file you only open with regret. Here the assistant opens it for you, but without a pen: it reads, it fixes nothing. For a first connection to sensitive figures, that is rather reassuring."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Factures en retard",
+              "en": "Late invoices"
+            },
+            "ask": {
+              "fr": "Récupère mes factures clients non payées, isole celles en retard et classe-les par montant décroissant.",
+              "en": "Get my unpaid client invoices, pick out the late ones and sort them by amount, largest first."
+            },
+            "gain": {
+              "fr": "Tes relances classées par priorité.",
+              "en": "Your follow-ups, ranked."
+            },
+            "source": "https://www.pennylane.com/fr/mcp",
+            "icon": "unpaid"
+          },
+          {
+            "title": {
+              "fr": "Point sur la TVA",
+              "en": "VAT check"
+            },
+            "ask": {
+              "fr": "Liste mes déclarations de TVA de l'année avec leur statut, leur échéance et le montant à payer.",
+              "en": "List this year's VAT returns with status, due date and amount payable."
+            },
+            "gain": {
+              "fr": "Tes échéances en une réponse.",
+              "en": "Your deadlines in one answer."
+            },
+            "source": "https://pennylane-mcp.readme.io/docs/getting-started",
+            "icon": "calendar"
+          },
+          {
+            "title": {
+              "fr": "Un budget pour l'an prochain",
+              "en": "A budget for next year"
+            },
+            "ask": {
+              "fr": "Prépare un budget pour l'an prochain à partir de mes chiffres de cette année, avec quatre pour cent d'inflation sur les charges externes.",
+              "en": "Draft next year's budget from this year's figures, with four percent inflation on external expenses."
+            },
+            "gain": {
+              "fr": "Un tableur de départ, à ajuster.",
+              "en": "A starting spreadsheet, to adjust."
+            },
+            "source": "https://www.pennylane.com/fr/mcp",
+            "icon": "chart"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "N'ouvre que le nécessaire",
+              "en": "Open only what you need"
+            },
+            "fr": "À la connexion, tu peux donner accès aux factures sans les transactions bancaires. Commence petit, élargis ensuite.",
+            "en": "When connecting, you can open invoices without bank transactions. Start small, widen later.",
+            "source": "https://www.pennylane.com/fr/mcp",
+            "community": false,
+            "icon": "rights"
+          },
+          {
+            "title": {
+              "fr": "Demande un tableur",
+              "en": "Ask for a spreadsheet"
+            },
+            "fr": "L'assistant n'écrit rien dans Pennylane, mais il crée tableurs, présentations et graphiques à partir de tes données.",
+            "en": "The assistant writes nothing in Pennylane, but it builds spreadsheets, slides and charts from your data.",
+            "source": "https://www.pennylane.com/fr/mcp",
+            "community": false,
+            "icon": "draft"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Rien à écrire dedans",
+              "en": "Nothing to write into it"
+            },
+            "fr": "Tu ne peux pas lui faire créer une facture ni corriger une écriture. Pennylane dit prévoir l'écriture plus tard, sans date.",
+            "en": "You cannot have it create an invoice or fix an entry. Pennylane says writing is planned for later, with no date.",
+            "workaround": {
+              "fr": "Crée et corrige dans Pennylane ; l'assistant peut ensuite relire le résultat.",
+              "en": "Create and fix in Pennylane; the assistant can then reread the result."
+            },
+            "source": "https://pennylane-mcp.readme.io/docs/getting-started",
+            "community": false,
+            "icon": "blocked"
+          },
+          {
+            "title": {
+              "fr": "Tes chiffres partent chez l'assistant",
+              "en": "Your figures leave for the assistant"
+            },
+            "fr": "Ce que l'assistant lit passe chez son éditeur, qui le traite selon ses propres règles, pas celles de Pennylane.",
+            "en": "What the assistant reads goes to its publisher, who handles it under its own rules, not Pennylane's.",
+            "workaround": {
+              "fr": "Lis les règles de ton assistant avant de lui ouvrir tes comptes.",
+              "en": "Read your assistant's rules before opening your books to it."
+            },
+            "source": "https://pennylane-mcp.readme.io/docs/getting-started",
+            "community": false,
+            "icon": "rights"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Pennylane — page MCP et questions fréquentes",
+            "url": "https://www.pennylane.com/fr/mcp"
+          },
+          {
+            "label": "Pennylane — documentation du MCP",
+            "url": "https://pennylane-mcp.readme.io/docs/getting-started"
+          }
+        ]
+      },
+      "host_name": "Pennylane"
+    },
+    {
+      "slug": "pipedrive-mcp",
+      "name": "Pipedrive MCP",
+      "publisher": "Pipedrive",
+      "official": true,
+      "host_tool": "pipedrive",
+      "category": "crm",
+      "summary": {
+        "fr": "Le serveur officiel de Pipedrive ouvre ton CRM à ton assistant : contacts, entreprises, opportunités, leads et activités. Il peut lire, créer et mettre à jour, toujours dans la limite de tes droits. Le connecteur, c'est le lien entre ton assistant et Pipedrive.",
+        "en": "Pipedrive's official server opens your CRM to your assistant: contacts, organizations, deals, leads and activities. It can read, create and update, always within your own rights. The connector is the link between your assistant and Pipedrive."
+      },
+      "card": {
+        "fr": "Tes notes d'appel deviennent des fiches CRM.",
+        "en": "Your call notes become CRM records."
+      },
+      "meta_description": {
+        "fr": "Pipedrive dans Claude ou ChatGPT : tes notes d'appel en fiches, ton pipeline en une réponse, sur tous les forfaits. L'avis d'un free, sans jargon.",
+        "en": "Pipedrive in Claude or ChatGPT: your call notes turned into records, your pipeline in one answer, on every plan. A freelancer's view, no jargon."
+      },
+      "examples": [
+        {
+          "fr": "Voici mes notes d'appel avec Sarah Lee : crée le contact et une relance vendredi.",
+          "en": "Here are my call notes with Sarah Lee: create the contact and a follow-up for Friday."
+        },
+        {
+          "fr": "Quelles opportunités n'ont pas bougé depuis deux semaines ?",
+          "en": "Which deals have not moved in two weeks?"
+        },
+        {
+          "fr": "Crée un lead pour TechCorp, avec Sarah Lee comme contact.",
+          "en": "Create a lead for TechCorp, with Sarah Lee as the contact."
+        }
+      ],
+      "for": {
+        "fr": "Tu suis tes prospects et tes ventes dans Pipedrive, et la saisie te coûte du temps.",
+        "en": "You track your prospects and sales in Pipedrive, and data entry costs you time."
+      },
+      "not_for": {
+        "fr": "Ton suivi de prospects est ailleurs, dans un tableur ou un autre CRM.",
+        "en": "Your prospect tracking lives elsewhere, in a spreadsheet or another CRM."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Tes droits, pas plus",
+            "en": "Your rights, no more"
+          },
+          "icon": "limit",
+          "fr": "Il ne voit et ne modifie que ce que ton compte Pipedrive a le droit de voir et de modifier.",
+          "en": "It only sees and edits what your Pipedrive account may see and edit."
+        },
+        {
+          "title": {
+            "fr": "Tout est dans l'historique",
+            "en": "Everything is logged"
+          },
+          "icon": "log",
+          "fr": "Chaque action de l'assistant est notée dans l'historique des modifications de Pipedrive.",
+          "en": "Every action by the assistant is recorded in Pipedrive's change history."
+        },
+        {
+          "title": {
+            "fr": "Connexion par ton compte",
+            "en": "Sign-in with your account"
+          },
+          "icon": "account",
+          "fr": "Tu te connectes avec ton compte Pipedrive, sans code ni clé à copier.",
+          "en": "You sign in with your Pipedrive account, no code or key to copy."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Disponible sur tous les forfaits Pipedrive.",
+          "en": "Available on every Pipedrive plan."
+        },
+        "advanced": {
+          "fr": "L'usage est limité par un quota de jetons inclus dans ton forfait. Tu peux en acheter en plus si besoin.",
+          "en": "Usage is capped by a token quota included in your plan. You can buy more if needed."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Quelles sont mes opportunités ouvertes, de la plus grosse à la plus petite ?",
+            "en": "Which are my open deals, largest first?"
+          },
+          {
+            "fr": "Quelles activités dois-je faire cette semaine ?",
+            "en": "Which activities do I have to do this week?"
+          },
+          {
+            "fr": "Trouve la fiche de Sarah Lee par son nom.",
+            "en": "Find Sarah Lee's record by name."
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Ajoute la note « Essai ToolTrim » sur un contact de test.",
+            "en": "Add the note “ToolTrim test” to a test contact."
+          },
+          "check": {
+            "fr": "Ouvre la fiche du contact dans Pipedrive : la note y est, et l'historique des modifications la mentionne.",
+            "en": "Open the contact in Pipedrive: the note is there, and the change history mentions it."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Tu ne vois pas certaines fiches ? L'assistant ne voit que ce que ton compte Pipedrive a le droit de voir.",
+          "en": "Can't see some records? The assistant only sees what your Pipedrive account may see."
+        },
+        {
+          "fr": "Tu atteins ta limite d'usage ? Le quota dépend de ton forfait : tu peux en acheter en plus.",
+          "en": "Hitting your usage limit? The quota depends on your plan: you can buy more."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Connexion par OAuth. L'adresse du serveur est donnée dans la documentation de Pipedrive, pas sur la page publique lue ici.",
+          "en": "Sign-in by OAuth. The server address is given in Pipedrive's documentation, not on the public page read here."
+        }
+      ],
+      "verified_on": "2026-12-03",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "plan_note": {
+        "fr": "Tous les forfaits Pipedrive. L'usage dépend d'un quota de jetons inclus dans ton forfait ; des jetons supplémentaires s'achètent.",
+        "en": "Every Pipedrive plan. Usage depends on a token quota included in your plan; extra tokens can be bought."
+      },
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Chercher et lire opportunités, contacts, entreprises, leads et activités",
+          "en": "Search and read deals, contacts, organizations, leads and activities"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et mettre à jour opportunités, contacts, leads et activités ; ajouter des notes ; convertir un lead",
+          "en": "Create and update deals, contacts, leads and activities; add notes; convert a lead"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Cherche « Pipedrive » dans la bibliothèque de connecteurs de l'assistant, puis connecte-toi avec ton compte Pipedrive.",
+            "en": "Search \"Pipedrive\" in the assistant's connector library, then sign in with your Pipedrive account."
+          }
+        }
+      ],
+      "docs_url": "https://www.pipedrive.com/en/features/mcp-server",
+      "sources": [
+        {
+          "label": "Pipedrive — page du serveur MCP et questions fréquentes",
+          "url": "https://www.pipedrive.com/en/features/mcp-server"
+        },
+        {
+          "label": "Pipedrive — lancement du serveur MCP (30/06/2026)",
+          "url": "https://www.pipedrive.com/en/newsroom/pipedrive-launches-native-mcp-server-bringing-crm-workflows-directly-into-ai-assistants"
+        },
+        {
+          "label": "Pipedrive — connecteur dans la bibliothèque de Claude (18/08/2026)",
+          "url": "https://www.pipedrive.com/en/newsroom/pipedrive-mcp-connector-is-now-available-in-claudes-official-marketplace"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "chercher une fiche, lister tes opportunités et tes activités",
+            "en": "find a record, list your deals and activities"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer un contact, mettre à jour une opportunité, ajouter une note",
+            "en": "create a contact, update a deal, add a note"
+          }
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Tes prospects vivent dans Pipedrive et tu détestes la saisie ? Branche ton assistant dessus. Colle tes notes d'appel : il remplit les fiches à ta place.",
+          "en": "Do your prospects live in Pipedrive and you hate data entry? Plug your assistant into it. Paste your call notes: it fills in the records for you.",
+          "source": "https://www.pipedrive.com/en/features/mcp-server"
+        },
+        "intro": {
+          "fr": "Un CRM ne sert que s'il est à jour, et la saisie se fait en fin de journée, épuisé. Ici, tu dictes tes notes et l'assistant range. Chaque geste reste visible dans l'historique de Pipedrive.",
+          "en": "A CRM is only useful when up to date, and entry happens at day's end, when you are spent. Here you dictate your notes and the assistant files them. Every move stays visible in Pipedrive's history."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Après un appel",
+              "en": "After a call"
+            },
+            "ask": {
+              "fr": "Voici mes notes d'appel avec Sarah Lee, de TechCorp : crée le contact, l'opportunité et une relance vendredi.",
+              "en": "Here are my call notes with Sarah Lee, of TechCorp: create the contact, the deal and a follow-up on Friday."
+            },
+            "gain": {
+              "fr": "Ton CRM à jour en une phrase.",
+              "en": "Your CRM updated in one sentence."
+            },
+            "source": "https://www.pipedrive.com/en/features/mcp-server",
+            "icon": "meeting"
+          },
+          {
+            "title": {
+              "fr": "Le point de la semaine",
+              "en": "The weekly review"
+            },
+            "ask": {
+              "fr": "Quelles opportunités ont le plus de chances de se conclure ce mois-ci, et quelle est la prochaine étape de chacune ?",
+              "en": "Which deals are most likely to close this month, and what is the next step on each?"
+            },
+            "gain": {
+              "fr": "Tes priorités de la semaine.",
+              "en": "Your priorities for the week."
+            },
+            "source": "https://www.pipedrive.com/en/features/mcp-server",
+            "icon": "week"
+          },
+          {
+            "title": {
+              "fr": "Un nouveau lead",
+              "en": "A new lead"
+            },
+            "ask": {
+              "fr": "Crée un lead pour TechCorp. Le contact est Sarah Lee, directrice commerciale.",
+              "en": "Create a lead for TechCorp. The contact is Sarah Lee, head of sales."
+            },
+            "gain": {
+              "fr": "Un lead créé sans formulaire.",
+              "en": "A lead created, no form."
+            },
+            "source": "https://www.pipedrive.com/en/newsroom/pipedrive-mcp-connector-is-now-available-in-claudes-official-marketplace",
+            "icon": "form"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Les skills de Pipedrive",
+              "en": "Pipedrive's own skills"
+            },
+            "fr": "Pipedrive publie des skills prêts à l'emploi pour Claude et ChatGPT. Ils guident ton assistant dans le suivi de ta semaine de vente.",
+            "en": "Pipedrive publishes ready-made skills for Claude and ChatGPT. They guide your assistant through your sales week.",
+            "source": "https://www.pipedrive.com/en/features/mcp-skills",
+            "community": false,
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Il modifie pour de vrai",
+              "en": "It really edits"
+            },
+            "fr": "Environ un tiers des usages sont des écritures. L'assistant crée et met à jour de vraies fiches dans ton CRM.",
+            "en": "About a third of uses are writes. The assistant creates and updates real records in your CRM.",
+            "workaround": {
+              "fr": "Relis chaque modification : l'historique de Pipedrive permet de la retrouver.",
+              "en": "Reread each change: Pipedrive's history lets you find it again."
+            },
+            "source": "https://www.pipedrive.com/en/newsroom/pipedrive-mcp-connector-is-now-available-in-claudes-official-marketplace",
+            "community": false,
+            "icon": "confirm"
+          },
+          {
+            "title": {
+              "fr": "Tes données chez l'assistant",
+              "en": "Your data at the assistant"
+            },
+            "fr": "Les règles de confidentialité de ton assistant s'appliquent aussi à ce qu'il lit dans ton CRM.",
+            "en": "Your assistant's privacy rules also apply to what it reads in your CRM.",
+            "workaround": {
+              "fr": "Lis ces règles avant d'y connecter des fiches de clients.",
+              "en": "Read those rules before connecting client records."
+            },
+            "source": "https://www.pipedrive.com/en/features/mcp-server",
+            "community": false,
+            "icon": "rights"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Pipedrive — page du serveur MCP et questions fréquentes",
+            "url": "https://www.pipedrive.com/en/features/mcp-server"
+          },
+          {
+            "label": "Pipedrive — connecteur dans la bibliothèque de Claude (18/08/2026)",
+            "url": "https://www.pipedrive.com/en/newsroom/pipedrive-mcp-connector-is-now-available-in-claudes-official-marketplace"
+          },
+          {
+            "label": "Pipedrive — skills pour Claude et ChatGPT",
+            "url": "https://www.pipedrive.com/en/features/mcp-skills"
+          }
+        ]
+      },
+      "host_name": "Pipedrive"
+    },
+    {
+      "slug": "qonto-mcp",
+      "name": "Qonto MCP",
+      "publisher": "Qonto",
+      "official": true,
+      "host_tool": "qonto",
+      "category": "finance",
+      "summary": {
+        "fr": "Le serveur officiel de Qonto ouvre ton compte pro à ton assistant : transactions, factures, devis, clients, cartes. Il lit, prépare tes factures et gère tes cartes, mais ne lance aucun virement. Le connecteur, c'est le lien entre ton assistant et Qonto.",
+        "en": "Qonto's official server opens your business account to your assistant: transactions, invoices, quotes, clients, cards. It reads, drafts your invoices and manages your cards, but starts no transfer. The connector is the link between your assistant and Qonto."
+      },
+      "card": {
+        "fr": "Tes impayés listés, sans quitter le chat.",
+        "en": "Your unpaid invoices, listed in the chat."
+      },
+      "meta_description": {
+        "fr": "Qonto dans Claude ou ChatGPT : tes impayés listés, une facture préparée en brouillon. L'assistant ne lance aucun virement. L'avis d'un free, sans jargon.",
+        "en": "Qonto in Claude or ChatGPT: your unpaid invoices listed, an invoice drafted. The assistant starts no transfer. A freelancer's view, no jargon."
+      },
+      "examples": [
+        {
+          "fr": "Liste mes factures clients encore impayées ce trimestre.",
+          "en": "List my client invoices still unpaid this quarter."
+        },
+        {
+          "fr": "Montre-moi les transactions du mois dernier sans justificatif.",
+          "en": "Show me last month's transactions with no receipt attached."
+        },
+        {
+          "fr": "Prépare un brouillon de facture pour Dupont, sans l'envoyer.",
+          "en": "Draft an invoice for Dupont, without sending it."
+        }
+      ],
+      "for": {
+        "fr": "Tu factures et tu suis tes encaissements dans Qonto, et tu perds du temps à relancer.",
+        "en": "You invoice and track payments in Qonto, and lose time chasing clients."
+      },
+      "not_for": {
+        "fr": "Tu comptes sur l'assistant pour payer à ta place : il ne lance aucun virement.",
+        "en": "You expect the assistant to pay for you: it starts no transfer."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Ton rôle fixe les droits",
+            "en": "Your role sets the rights"
+          },
+          "icon": "admin",
+          "fr": "L'assistant ne peut jamais faire plus que ton rôle dans Qonto. Un manager ou un employé doit attendre l'accord d'un administrateur.",
+          "en": "The assistant can never do more than your role in Qonto. A manager or employee must wait for an admin's go-ahead."
+        },
+        {
+          "title": {
+            "fr": "Les virements restent à toi",
+            "en": "Transfers stay yours"
+          },
+          "icon": "confirm",
+          "fr": "Il ne peut pas lancer de virement. Il peut préparer une demande, que tu signes toi-même dans Qonto.",
+          "en": "It cannot start a transfer. It can prepare a request, which you sign yourself in Qonto."
+        },
+        {
+          "title": {
+            "fr": "Tu choisis l'entreprise",
+            "en": "You choose the company"
+          },
+          "icon": "account",
+          "fr": "À la connexion, tu choisis l'entreprise Qonto à relier et tu vois les droits demandés.",
+          "en": "When connecting, you pick the Qonto company to link and see the rights requested."
+        },
+        {
+          "title": {
+            "fr": "Tu coupes quand tu veux",
+            "en": "You can cut it off anytime"
+          },
+          "icon": "cut",
+          "fr": "Tu retires l'accès depuis la liste des applications connectées de ton compte Qonto.",
+          "en": "You remove access from the list of connected apps in your Qonto account."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "La documentation de Qonto ne cite aucun forfait Qonto exigé pour le connecteur.",
+          "en": "Qonto's documentation names no Qonto plan required for the connector."
+        },
+        "advanced": {
+          "fr": "Les relances de factures demandent l'option Invoice Automation. Côté assistant : Claude Pro, Max, Team ou Enterprise ; ChatGPT Plus, Pro, Business, Enterprise ou Edu.",
+          "en": "Invoice reminders need the Invoice Automation add-on. On the assistant side: Claude Pro, Max, Team or Enterprise; ChatGPT Plus, Pro, Business, Enterprise or Edu."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Liste mes cinq dernières transactions.",
+            "en": "List my last five transactions."
+          },
+          {
+            "fr": "Quelles factures clients sont encore impayées ?",
+            "en": "Which client invoices are still unpaid?"
+          },
+          {
+            "fr": "Quels clients ne m'ont pas payé depuis soixante jours ?",
+            "en": "Which clients have not paid me in the last sixty days?"
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée un brouillon de facture de test pour un client existant, sans l'envoyer.",
+            "en": "Create a test invoice draft for an existing client, without sending it."
+          },
+          "check": {
+            "fr": "Ouvre Qonto : la facture est en brouillon et rien n'est parti chez ton client. Supprime-la ensuite.",
+            "en": "Open Qonto: the invoice is a draft and nothing went to your client. Delete it afterwards."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Aucun outil Qonto n'apparaît ? Ton rôle n'est pas autorisé : un propriétaire ou un administrateur doit activer l'accès pour les gestionnaires et les employés.",
+          "en": "No Qonto tool shows up? Your role is not allowed: an owner or an admin must turn access on for managers and employees."
+        },
+        {
+          "fr": "Une action reste en attente ? Qonto demande ta validation sur l'appli mobile : valide-la, puis préviens l'assistant.",
+          "en": "An action stays pending? Qonto asks for your approval in the mobile app: approve it, then tell the assistant."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.qonto.com/mcp, une entreprise par connexion.",
+          "en": "Server address: https://mcp.qonto.com/mcp, one company per connection."
+        },
+        {
+          "fr": "Pour plusieurs entreprises : https://mcp.qonto.com/multi-organization/mcp.",
+          "en": "For several companies: https://mcp.qonto.com/multi-organization/mcp."
+        },
+        {
+          "fr": "Connexion par OAuth, sans clé. Les mêmes limites de débit que l'API de Qonto s'appliquent.",
+          "en": "Sign-in by OAuth, no key. The same rate limits as Qonto's API apply."
+        }
+      ],
+      "verified_on": "2026-12-03",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "unknown",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire transactions, relevés, factures, devis, clients, cartes et demandes",
+          "en": "Read transactions, statements, invoices, quotes, clients, cards and requests"
+        },
+        {
+          "kind": "write",
+          "fr": "Préparer factures et devis, créer des clients et des cartes, préparer une demande de virements groupés",
+          "en": "Draft invoices and quotes, create clients and cards, prepare a bulk-transfer request"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer des brouillons de facture, des clients ; fermer une carte pour de bon",
+          "en": "Delete invoice drafts and clients; close a card for good"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer une facture ou un devis à ton client, par e-mail ou par facture électronique",
+          "en": "Send an invoice or quote to your client, by email or e-invoice"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "admin_controls"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Cherche « Qonto » dans la bibliothèque de connecteurs de l'assistant, clique sur Connecter, choisis l'entreprise et autorise l'accès.",
+            "en": "Search \"Qonto\" in the assistant's connector library, click Connect, pick the company and authorize."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Active le mode développeur dans les réglages de ChatGPT, crée un connecteur personnalisé nommé Qonto avec l'adresse du serveur, puis autorise l'accès.",
+            "en": "Turn on developer mode in ChatGPT's settings, create a custom connector named Qonto with the server address, then authorize."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude mcp add --transport http qonto-mcp https://mcp.qonto.com/mcp"
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.qonto.com/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "claude-code",
+        "cursor",
+        "vs-code"
+      ],
+      "docs_url": "https://docs.qonto.com/mcp/overview",
+      "sources": [
+        {
+          "label": "Qonto Developers — MCP, présentation",
+          "url": "https://docs.qonto.com/mcp/overview"
+        },
+        {
+          "label": "Qonto Developers — ce que le serveur permet",
+          "url": "https://docs.qonto.com/mcp/capabilities"
+        },
+        {
+          "label": "Qonto Developers — authentification et rôles",
+          "url": "https://docs.qonto.com/mcp/authentication"
+        },
+        {
+          "label": "Qonto Developers — sécurité et limites",
+          "url": "https://docs.qonto.com/mcp/security"
+        },
+        {
+          "label": "Qonto Developers — conditions et avertissements",
+          "url": "https://docs.qonto.com/mcp/terms-and-disclosures"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "lire tes transactions, tes factures et tes clients",
+            "en": "read your transactions, invoices and clients"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "préparer une facture en brouillon, créer une carte virtuelle",
+            "en": "draft an invoice, create a virtual card"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "supprimer un brouillon de facture ou un client",
+            "en": "delete an invoice draft or a client"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "envoyer une facture à ton client par e-mail",
+            "en": "send an invoice to your client by email"
+          }
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Tes factures et ton suivi d'encaissements vivent déjà dans Qonto ? Branche ton assistant dessus. Il lit et prépare, mais ne lance aucun virement.",
+          "en": "Do your invoices and payment tracking already live in Qonto? Plug your assistant into it. It reads and drafts, but starts no transfer.",
+          "source": "https://docs.qonto.com/mcp/capabilities"
+        },
+        "intro": {
+          "fr": "Soyons clairs : donner accès à ton compte pro à un assistant, ça se pense deux fois. Qonto a donc fermé la porte aux virements. Reste le quotidien : lire tes mouvements, préparer une facture, suivre qui n'a pas payé.",
+          "en": "Let's be clear: giving an assistant access to your business account deserves a second thought. So Qonto shut the door on transfers. What remains is daily life: reading your movements, drafting an invoice, seeing who has not paid."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Factures impayées",
+              "en": "Unpaid invoices"
+            },
+            "ask": {
+              "fr": "Liste mes factures clients impayées ce trimestre, de la plus ancienne à la plus récente.",
+              "en": "List my unpaid client invoices this quarter, oldest first."
+            },
+            "gain": {
+              "fr": "Tes relances à faire, en une liste.",
+              "en": "Your follow-ups, in one list."
+            },
+            "source": "https://docs.qonto.com/mcp/tools/invoices",
+            "icon": "unpaid"
+          },
+          {
+            "title": {
+              "fr": "Justificatifs manquants",
+              "en": "Missing receipts"
+            },
+            "ask": {
+              "fr": "Montre-moi les transactions de plus de cent euros du mois dernier, sans justificatif joint.",
+              "en": "Show me last month's transactions over one hundred euros with no receipt attached."
+            },
+            "gain": {
+              "fr": "Ta compta prête pour le comptable.",
+              "en": "Your books ready for the accountant."
+            },
+            "source": "https://docs.qonto.com/mcp/capabilities",
+            "icon": "data"
+          },
+          {
+            "title": {
+              "fr": "Une facture en brouillon",
+              "en": "An invoice draft"
+            },
+            "ask": {
+              "fr": "Prépare un brouillon de facture pour Dupont : conseil de juin, 1 200 euros hors taxes. Ne l'envoie pas.",
+              "en": "Draft an invoice for Dupont: June consulting, 1,200 euros before tax. Do not send it."
+            },
+            "gain": {
+              "fr": "Une facture prête, tu valides.",
+              "en": "An invoice ready, you approve."
+            },
+            "source": "https://docs.qonto.com/mcp/tools/invoices",
+            "icon": "invoice"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Brouillon d'abord",
+              "en": "Draft first"
+            },
+            "fr": "Une facture créée par l'assistant reste en brouillon tant qu'elle n'est pas finalisée. Relis-la dans Qonto avant de lui dire « envoie ».",
+            "en": "An invoice the assistant creates stays a draft until it is finalized. Reread it in Qonto before telling it “send”.",
+            "source": "https://docs.qonto.com/mcp/tools/invoices",
+            "community": false,
+            "icon": "draft"
+          },
+          {
+            "title": {
+              "fr": "Plusieurs entreprises, un branchement",
+              "en": "Several companies, one connection"
+            },
+            "fr": "Le connecteur standard relie une seule entreprise. Pour en suivre plusieurs, utilise l'adresse multi-entreprises donnée dans les détails techniques.",
+            "en": "The standard connector links one company. To follow several, use the multi-company address given in the technical details.",
+            "source": "https://docs.qonto.com/mcp/multi-organization",
+            "community": false,
+            "icon": "settings"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Aucun virement par l'assistant",
+              "en": "No transfer by the assistant"
+            },
+            "fr": "Si tu lui demandes un virement, il ne le fera pas. Au mieux, il prépare une demande de virements groupés.",
+            "en": "If you ask for a transfer, it will not do it. At best it prepares a bulk-transfer request.",
+            "workaround": {
+              "fr": "Signe la demande dans Qonto, ou fais le virement toi-même dans l'appli.",
+              "en": "Sign the request in Qonto, or make the transfer yourself in the app."
+            },
+            "source": "https://docs.qonto.com/mcp/capabilities",
+            "community": false,
+            "icon": "blocked"
+          },
+          {
+            "title": {
+              "fr": "Tes chiffres partent chez l'assistant",
+              "en": "Your figures leave for the assistant"
+            },
+            "fr": "Ce que l'assistant lit chez Qonto passe chez son éditeur. Qonto ne peut plus le reprendre, même après la déconnexion.",
+            "en": "What the assistant reads at Qonto goes to its publisher. Qonto cannot take it back, even after you disconnect.",
+            "workaround": {
+              "fr": "Utilise un compte professionnel de confiance et n'ouvre que ce qui sert.",
+              "en": "Use a trusted professional account and open only what you need."
+            },
+            "source": "https://docs.qonto.com/mcp/terms-and-disclosures",
+            "community": false,
+            "icon": "rights"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Qonto Developers — ce que le serveur permet",
+            "url": "https://docs.qonto.com/mcp/capabilities"
+          },
+          {
+            "label": "Qonto Developers — outils de facturation",
+            "url": "https://docs.qonto.com/mcp/tools/invoices"
+          },
+          {
+            "label": "Qonto Developers — plusieurs entreprises",
+            "url": "https://docs.qonto.com/mcp/multi-organization"
+          },
+          {
+            "label": "Qonto Developers — conditions et avertissements",
+            "url": "https://docs.qonto.com/mcp/terms-and-disclosures"
+          }
+        ]
+      },
+      "host_name": "Qonto"
     },
     {
       "slug": "shopify-mcp",
@@ -15892,6 +17707,435 @@
         }
       ],
       "host_name": "Webflow"
+    },
+    {
+      "slug": "skill-creator",
+      "name": "skill-creator",
+      "display_name": {
+        "fr": "Créateur de skills",
+        "en": "Skill creator"
+      },
+      "publisher": "Anthropic",
+      "official": true,
+      "host_tool": "claude",
+      "server": null,
+      "category": "automation",
+      "summary": {
+        "fr": "Créer et améliorer tes propres skills.",
+        "en": "Create and improve your own skills."
+      },
+      "use_case": {
+        "fr": "T'interroge sur une tâche que tu répètes, écrit le skill, l'essaie sur des cas concrets et l'améliore d'après tes retours.",
+        "en": "Asks you about a task you repeat, writes the skill, tries it on real cases and improves it from your feedback."
+      },
+      "example": {
+        "fr": "Aide-moi à créer un skill pour mes relances de factures impayées.",
+        "en": "Help me create a skill for my unpaid-invoice reminders."
+      },
+      "meta_description": {
+        "fr": "Skill officiel d'Anthropic : transforme une tâche que tu répètes en skill sur mesure, essayé avant usage. À importer dans Claude ou Claude Code.",
+        "en": "Official Anthropic skill: turn a task you repeat into a custom skill, tried out first. Import it into Claude or copy it into Claude Code."
+      },
+      "audience": "everyone",
+      "agents": [
+        "claude",
+        "claude-code"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Importe le ZIP du skill depuis Personnaliser > Compétences (Customize > Skills), puis active-le avec son interrupteur.",
+            "en": "Import the skill's ZIP from Customize > Skills, then turn it on with its toggle."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "steps",
+          "value": {
+            "fr": "Copie le dossier du skill (skills/skill-creator du dépôt d'Anthropic) dans ~/.claude/skills/ pour toi, ou .claude/skills/ pour un projet.",
+            "en": "Copy the skill's folder (skills/skill-creator from Anthropic's repository) into ~/.claude/skills/ for yourself, or .claude/skills/ for a project."
+          }
+        }
+      ],
+      "requires": {
+        "fr": "Dans Claude : l'exécution de code activée. Pour régler la description du skill, il faut Claude Code.",
+        "en": "In Claude: code execution turned on. To tune the skill's description, you need Claude Code."
+      },
+      "verified_on": "2026-12-03",
+      "docs_url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+      "sources": [
+        {
+          "label": "Anthropic — skill skill-creator",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
+        },
+        {
+          "label": "Aide Claude — utiliser les skills",
+          "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+        },
+        {
+          "label": "Aide Claude — créer des skills",
+          "url": "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills"
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Tu répètes la même consigne à ton assistant chaque semaine ? Ce skill t'aide à en faire un skill réutilisable, essayé avant usage.",
+          "en": "Do you repeat the same instruction to your assistant every week? This skill helps you turn it into a reusable skill, tried out before you rely on it.",
+          "source": "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
+        },
+        "what": {
+          "fr": "Tu décris une tâche que tu refais souvent : une relance, un devis, un compte rendu. L'assistant t'interroge, écrit le skill, puis l'essaie sur des cas concrets.",
+          "en": "You describe a task you often redo: a reminder, a quote, a report. The assistant interviews you, writes the skill, then tries it on real cases."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci t'aide à écrire les tiennes, à partir de ta façon de faire. Tu gardes la main sur le résultat.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one helps you write your own, from the way you work. You keep control of the result."
+        },
+        "tagline": {
+          "fr": "Ton assistant apprend ta façon de faire, une fois pour toutes.",
+          "en": "Your assistant learns your way of working, once and for all."
+        },
+        "without": {
+          "fr": "tu recolles la même consigne dans chaque conversation et tu corriges les mêmes oublis.",
+          "en": "you paste the same instruction into every chat and fix the same slips."
+        },
+        "with": {
+          "fr": "tu décris ta tâche une fois, l'assistant écrit le skill et l'essaie avant que tu l'adoptes.",
+          "en": "you describe your task once, the assistant writes the skill and tries it before you adopt it."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Anthropic",
+            "en": "Published by Anthropic"
+          },
+          {
+            "fr": "Demande l'exécution de code",
+            "en": "Needs code execution"
+          },
+          {
+            "fr": "Aussi pour Claude Code",
+            "en": "Also for Claude Code"
+          }
+        ],
+        "verify": {
+          "fr": "Demande « Aide-moi à créer un skill pour mes relances de factures » : il doit commencer par te poser des questions.",
+          "en": "Ask “Help me create a skill for my invoice reminders”: it should start by asking you questions."
+        },
+        "for": {
+          "fr": "Tu refais souvent la même tâche et tu veux qu'elle soit faite à ta façon.",
+          "en": "You often redo the same task and want it done your way."
+        },
+        "not_for": {
+          "fr": "Tu as juste besoin d'une réponse ponctuelle : un skill serait superflu.",
+          "en": "You only need a one-off answer: a skill would be overkill."
+        },
+        "origin": {
+          "label": "Dépôt GitHub d'Anthropic : skills/skill-creator",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
+        },
+        "contains": [
+          {
+            "fr": "T'interroge sur la tâche, puis écrit le skill avec ses consignes.",
+            "en": "Interviews you about the task, then writes the skill with its instructions."
+          },
+          {
+            "fr": "Essaie le skill sur des cas concrets et le compare à une réponse sans skill.",
+            "en": "Tries the skill on real cases and compares it with an answer without it."
+          },
+          {
+            "fr": "Te montre les résultats pour que tu laisses tes remarques.",
+            "en": "Shows you the results so you can leave your remarks."
+          },
+          {
+            "fr": "Améliore le skill d'après tes retours, jusqu'à ce qu'il te convienne.",
+            "en": "Improves the skill from your feedback, until it suits you."
+          },
+          {
+            "fr": "Règle la description du skill pour que l'assistant le choisisse au bon moment.",
+            "en": "Tunes the skill's description so the assistant picks it at the right time."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Régler la description automatiquement demande Claude Code, pas Claude sur le web.",
+            "en": "Tuning the description automatically needs Claude Code, not Claude on the web."
+          },
+          {
+            "fr": "Dans Claude sur le web, les essais se font un par un, sans comparaison chiffrée.",
+            "en": "In Claude on the web, trials run one by one, with no numbered comparison."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Tes relances de factures",
+              "en": "Your invoice reminders"
+            },
+            "ask": {
+              "fr": "Aide-moi à créer un skill pour mes relances de factures impayées : ton poli, trois niveaux de relance.",
+              "en": "Help me create a skill for my unpaid-invoice reminders: polite tone, three reminder levels."
+            },
+            "gain": {
+              "fr": "Tes relances écrites à ta façon.",
+              "en": "Your reminders, written your way."
+            },
+            "source": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+            "icon": "unpaid"
+          },
+          {
+            "title": {
+              "fr": "Ta trame de compte rendu",
+              "en": "Your report template"
+            },
+            "ask": {
+              "fr": "Crée un skill pour mes comptes rendus de réunion : décisions, actions, échéances, dans cet ordre.",
+              "en": "Create a skill for my meeting reports: decisions, actions, deadlines, in that order."
+            },
+            "gain": {
+              "fr": "Un compte rendu au même format.",
+              "en": "A report in the same format, every time."
+            },
+            "source": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+            "icon": "meeting"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Fais d'abord le travail",
+              "en": "Do the job first"
+            },
+            "fr": "Fais la tâche avec l'assistant et corrige-le, puis demande de la transformer en skill. Il reprend les étapes et tes corrections.",
+            "en": "Do the task with the assistant and correct it, then ask to turn it into a skill. It reuses the steps and your corrections.",
+            "source": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
+            "community": false,
+            "icon": "refine"
+          },
+          {
+            "title": {
+              "fr": "Dis ce qui te gêne",
+              "en": "Say what bothers you"
+            },
+            "fr": "Après les essais, un champ de remarque vide veut dire « c'est bon ». Écris ce qui te gêne : c'est ce qui améliore le skill.",
+            "en": "After the trials, an empty remark field means “fine”. Write what bothers you: that is what improves the skill.",
+            "source": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
+            "community": false,
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Un skill qui veut tout faire",
+              "en": "A skill doing everything"
+            },
+            "fr": "Un skill qui veut tout faire marche mal. Les meilleurs se concentrent sur une seule tâche.",
+            "en": "A skill that tries to do everything works poorly. The best ones focus on a single task.",
+            "workaround": {
+              "fr": "Crée un skill par tâche : les relances d'un côté, les devis de l'autre.",
+              "en": "Create one skill per task: reminders on one side, quotes on the other."
+            },
+            "source": "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills",
+            "community": false,
+            "icon": "limit"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Anthropic — skill skill-creator",
+            "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
+          },
+          {
+            "label": "Anthropic — SKILL.md de skill-creator",
+            "url": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md"
+          },
+          {
+            "label": "Aide Claude — créer des skills",
+            "url": "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills"
+          },
+          {
+            "label": "Aide Claude — utiliser les skills",
+            "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+          }
+        ]
+      },
+      "provenance": "official",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 3,
+      "checked_on": "2026-12-03",
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il lance des scripts pour essayer ton skill : relis le skill qu'il écrit avant de l'adopter.",
+        "en": "It runs scripts to try your skill out: reread the skill it writes before you adopt it."
+      },
+      "analysis": {
+        "checked_on": "2026-12-03",
+        "scripts": [
+          "scripts/aggregate_benchmark.py",
+          "scripts/generate_report.py",
+          "scripts/improve_description.py",
+          "scripts/package_skill.py",
+          "scripts/quick_validate.py",
+          "scripts/run_eval.py",
+          "scripts/run_loop.py",
+          "scripts/utils.py"
+        ],
+        "runs": [
+          "python"
+        ],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "Apache-2.0",
+          "redistribute": true
+        },
+        "score": 90,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 203837,
+        "last_update": "2026-04-20",
+        "read_on": "2026-12-03"
+      },
+      "skill_md": {
+        "path": "/skill-files/skill-creator/SKILL.md",
+        "source": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
+        "license": "Apache-2.0",
+        "lines": 486,
+        "zip": {
+          "path": "/skill-files/skill-creator/skill-creator.zip",
+          "bytes": 73532
+        }
+      },
+      "install_where": {
+        "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : pour toi (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
+        "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: for you (~/.claude/skills/) or for a single project (.claude/skills/)."
+      },
+      "layout": "directory",
+      "tags": [
+        {
+          "fr": "Automatisation",
+          "en": "Automation"
+        },
+        {
+          "fr": "Créer un skill",
+          "en": "Create a skill"
+        },
+        {
+          "fr": "Claude",
+          "en": "Claude"
+        }
+      ],
+      "install_guide": {
+        "claude_web": {
+          "steps": [
+            {
+              "fr": "Active l'exécution de code dans les réglages de Claude, si ce n'est pas déjà fait.",
+              "en": "Turn on code execution in Claude's settings, if it is not already on."
+            },
+            {
+              "fr": "Télécharge le ZIP du skill depuis cette fiche.",
+              "en": "Download the skill's ZIP from this page."
+            },
+            {
+              "fr": "Ouvre `Personnaliser > Compétences` (`Customize > Skills`) et importe le ZIP.",
+              "en": "Open `Customize > Skills` and import the ZIP."
+            },
+            {
+              "fr": "Teste : demande « Aide-moi à créer un skill pour mes relances de factures ».",
+              "en": "Test it: ask “Help me create a skill for my invoice reminders”."
+            }
+          ]
+        },
+        "code": {
+          "project": {
+            "command": "npx skills add anthropics/skills --skill skill-creator -a claude-code",
+            "where": {
+              "fr": "S'installe dans le dossier .claude/skills/ du projet où tu lances la commande.",
+              "en": "Installs into the .claude/skills/ folder of the project where you run the command."
+            }
+          },
+          "global": {
+            "command": "npx skills add anthropics/skills --skill skill-creator -a claude-code -g",
+            "where": {
+              "fr": "S'installe dans ~/.claude/skills/ : disponible dans tous tes projets.",
+              "en": "Installs into ~/.claude/skills/: available in all your projects."
+            }
+          },
+          "once": {
+            "command": "npx skills use anthropics/skills@skill-creator --agent claude-code",
+            "where": {
+              "fr": "Rien n'est installé : le skill sert une fois, sans rester.",
+              "en": "Nothing is installed: the skill is used once and does not stay."
+            }
+          },
+          "prompt": {
+            "text": {
+              "fr": "Installe le skill skill-creator d'Anthropic : récupère le dossier skills/skill-creator du dépôt anthropics/skills sur GitHub, copie-le dans ~/.claude/skills/skill-creator, puis vérifie que le fichier SKILL.md s'y trouve.",
+              "en": "Install Anthropic's skill-creator skill: fetch the skills/skill-creator folder from the anthropics/skills repository on GitHub, copy it into ~/.claude/skills/skill-creator, then check that the SKILL.md file is there."
+            },
+            "where": {
+              "fr": "À coller dans Claude Code : il récupère le dossier du skill et le copie au bon endroit.",
+              "en": "Paste it into Claude Code: it fetches the skill's folder and copies it to the right place."
+            }
+          }
+        }
+      },
+      "metrics": {
+        "read_on": "2026-12-03",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/anthropics/skills/skill-creator"
+        },
+        "repo": "anthropics/skills",
+        "repo_url": "https://github.com/anthropics/skills",
+        "installs": 449600,
+        "first_seen": "2026-01-19",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/skills/skill-creator/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "warn",
+            "url": "https://www.skills.sh/anthropics/skills/skill-creator/security/socket",
+            "audited_on": "2026-09-15",
+            "level": "low",
+            "reason": {
+              "fr": "Socket signale un risque faible dans la visionneuse de résultats : elle affiche du contenu venu des essais",
+              "en": "Socket flags a low risk in the results viewer: it displays content coming from the trials"
+            }
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/skills/skill-creator/security/snyk"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il t'interroge sur ta tâche, puis écrit le skill à ta place, avec ses consignes.",
+          "en": "It interviews you about your task, then writes the skill for you, instructions included."
+        },
+        {
+          "fr": "Il essaie le skill sur des cas concrets et le compare à une réponse sans skill.",
+          "en": "It tries the skill on real cases and compares it with an answer without a skill."
+        },
+        {
+          "fr": "Il améliore le skill d'après tes remarques, jusqu'à ce qu'il te convienne.",
+          "en": "It improves the skill from your remarks, until it suits you."
+        }
+      ],
+      "linked_tool": "claude",
+      "host_name": "Claude"
     },
     {
       "slug": "status-report",

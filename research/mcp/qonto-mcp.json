@@ -1,0 +1,410 @@
+{
+  "slug": "qonto-mcp",
+  "name": "Qonto MCP",
+  "publisher": "Qonto",
+  "official": true,
+  "host_tool": "qonto",
+  "category": "finance",
+  "summary": {
+    "fr": "Le serveur officiel de Qonto ouvre ton compte pro à ton assistant : transactions, factures, devis, clients, cartes. Il lit, prépare tes factures et gère tes cartes, mais ne lance aucun virement. Le connecteur, c'est le lien entre ton assistant et Qonto.",
+    "en": "Qonto's official server opens your business account to your assistant: transactions, invoices, quotes, clients, cards. It reads, drafts your invoices and manages your cards, but starts no transfer. The connector is the link between your assistant and Qonto."
+  },
+  "card": {
+    "fr": "Tes impayés listés, sans quitter le chat.",
+    "en": "Your unpaid invoices, listed in the chat."
+  },
+  "meta_description": {
+    "fr": "Qonto dans Claude ou ChatGPT : tes impayés listés, une facture préparée en brouillon. L'assistant ne lance aucun virement. L'avis d'un free, sans jargon.",
+    "en": "Qonto in Claude or ChatGPT: your unpaid invoices listed, an invoice drafted. The assistant starts no transfer. A freelancer's view, no jargon."
+  },
+  "examples": [
+    {
+      "fr": "Liste mes factures clients encore impayées ce trimestre.",
+      "en": "List my client invoices still unpaid this quarter."
+    },
+    {
+      "fr": "Montre-moi les transactions du mois dernier sans justificatif.",
+      "en": "Show me last month's transactions with no receipt attached."
+    },
+    {
+      "fr": "Prépare un brouillon de facture pour Dupont, sans l'envoyer.",
+      "en": "Draft an invoice for Dupont, without sending it."
+    }
+  ],
+  "for": {
+    "fr": "Tu factures et tu suis tes encaissements dans Qonto, et tu perds du temps à relancer.",
+    "en": "You invoice and track payments in Qonto, and lose time chasing clients."
+  },
+  "not_for": {
+    "fr": "Tu comptes sur l'assistant pour payer à ta place : il ne lance aucun virement.",
+    "en": "You expect the assistant to pay for you: it starts no transfer."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Ton rôle fixe les droits",
+        "en": "Your role sets the rights"
+      },
+      "icon": "admin",
+      "fr": "L'assistant ne peut jamais faire plus que ton rôle dans Qonto. Un manager ou un employé doit attendre l'accord d'un administrateur.",
+      "en": "The assistant can never do more than your role in Qonto. A manager or employee must wait for an admin's go-ahead."
+    },
+    {
+      "title": {
+        "fr": "Les virements restent à toi",
+        "en": "Transfers stay yours"
+      },
+      "icon": "confirm",
+      "fr": "Il ne peut pas lancer de virement. Il peut préparer une demande, que tu signes toi-même dans Qonto.",
+      "en": "It cannot start a transfer. It can prepare a request, which you sign yourself in Qonto."
+    },
+    {
+      "title": {
+        "fr": "Tu choisis l'entreprise",
+        "en": "You choose the company"
+      },
+      "icon": "account",
+      "fr": "À la connexion, tu choisis l'entreprise Qonto à relier et tu vois les droits demandés.",
+      "en": "When connecting, you pick the Qonto company to link and see the rights requested."
+    },
+    {
+      "title": {
+        "fr": "Tu coupes quand tu veux",
+        "en": "You can cut it off anytime"
+      },
+      "icon": "cut",
+      "fr": "Tu retires l'accès depuis la liste des applications connectées de ton compte Qonto.",
+      "en": "You remove access from the list of connected apps in your Qonto account."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "La documentation de Qonto ne cite aucun forfait Qonto exigé pour le connecteur.",
+      "en": "Qonto's documentation names no Qonto plan required for the connector."
+    },
+    "advanced": {
+      "fr": "Les relances de factures demandent l'option Invoice Automation. Côté assistant : Claude Pro, Max, Team ou Enterprise ; ChatGPT Plus, Pro, Business, Enterprise ou Edu.",
+      "en": "Invoice reminders need the Invoice Automation add-on. On the assistant side: Claude Pro, Max, Team or Enterprise; ChatGPT Plus, Pro, Business, Enterprise or Edu."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Liste mes cinq dernières transactions.",
+        "en": "List my last five transactions."
+      },
+      {
+        "fr": "Quelles factures clients sont encore impayées ?",
+        "en": "Which client invoices are still unpaid?"
+      },
+      {
+        "fr": "Quels clients ne m'ont pas payé depuis soixante jours ?",
+        "en": "Which clients have not paid me in the last sixty days?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée un brouillon de facture de test pour un client existant, sans l'envoyer.",
+        "en": "Create a test invoice draft for an existing client, without sending it."
+      },
+      "check": {
+        "fr": "Ouvre Qonto : la facture est en brouillon et rien n'est parti chez ton client. Supprime-la ensuite.",
+        "en": "Open Qonto: the invoice is a draft and nothing went to your client. Delete it afterwards."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Aucun outil Qonto n'apparaît ? Ton rôle n'est pas autorisé : un propriétaire ou un administrateur doit activer l'accès pour les gestionnaires et les employés.",
+      "en": "No Qonto tool shows up? Your role is not allowed: an owner or an admin must turn access on for managers and employees."
+    },
+    {
+      "fr": "Une action reste en attente ? Qonto demande ta validation sur l'appli mobile : valide-la, puis préviens l'assistant.",
+      "en": "An action stays pending? Qonto asks for your approval in the mobile app: approve it, then tell the assistant."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.qonto.com/mcp, une entreprise par connexion.",
+      "en": "Server address: https://mcp.qonto.com/mcp, one company per connection."
+    },
+    {
+      "fr": "Pour plusieurs entreprises : https://mcp.qonto.com/multi-organization/mcp.",
+      "en": "For several companies: https://mcp.qonto.com/multi-organization/mcp."
+    },
+    {
+      "fr": "Connexion par OAuth, sans clé. Les mêmes limites de débit que l'API de Qonto s'appliquent.",
+      "en": "Sign-in by OAuth, no key. The same rate limits as Qonto's API apply."
+    }
+  ],
+  "verified_on": "2026-12-03",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "unknown",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire transactions, relevés, factures, devis, clients, cartes et demandes",
+      "en": "Read transactions, statements, invoices, quotes, clients, cards and requests"
+    },
+    {
+      "kind": "write",
+      "fr": "Préparer factures et devis, créer des clients et des cartes, préparer une demande de virements groupés",
+      "en": "Draft invoices and quotes, create clients and cards, prepare a bulk-transfer request"
+    },
+    {
+      "kind": "delete",
+      "fr": "Supprimer des brouillons de facture, des clients ; fermer une carte pour de bon",
+      "en": "Delete invoice drafts and clients; close a card for good"
+    },
+    {
+      "kind": "send",
+      "fr": "Envoyer une facture ou un devis à ton client, par e-mail ou par facture électronique",
+      "en": "Send an invoice or quote to your client, by email or e-invoice"
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "url"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "human_confirmation",
+    "admin_controls"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Cherche « Qonto » dans la bibliothèque de connecteurs de l'assistant, clique sur Connecter, choisis l'entreprise et autorise l'accès.",
+        "en": "Search \"Qonto\" in the assistant's connector library, click Connect, pick the company and authorize."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Active le mode développeur dans les réglages de ChatGPT, crée un connecteur personnalisé nommé Qonto avec l'adresse du serveur, puis autorise l'accès.",
+        "en": "Turn on developer mode in ChatGPT's settings, create a custom connector named Qonto with the server address, then authorize."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude mcp add --transport http qonto-mcp https://mcp.qonto.com/mcp"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.qonto.com/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "claude-code",
+    "cursor",
+    "vs-code"
+  ],
+  "docs_url": "https://docs.qonto.com/mcp/overview",
+  "sources": [
+    {
+      "label": "Qonto Developers — MCP, présentation",
+      "url": "https://docs.qonto.com/mcp/overview"
+    },
+    {
+      "label": "Qonto Developers — ce que le serveur permet",
+      "url": "https://docs.qonto.com/mcp/capabilities"
+    },
+    {
+      "label": "Qonto Developers — authentification et rôles",
+      "url": "https://docs.qonto.com/mcp/authentication"
+    },
+    {
+      "label": "Qonto Developers — sécurité et limites",
+      "url": "https://docs.qonto.com/mcp/security"
+    },
+    {
+      "label": "Qonto Developers — conditions et avertissements",
+      "url": "https://docs.qonto.com/mcp/terms-and-disclosures"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire tes transactions, tes factures et tes clients",
+        "en": "read your transactions, invoices and clients"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "préparer une facture en brouillon, créer une carte virtuelle",
+        "en": "draft an invoice, create a virtual card"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "supprimer un brouillon de facture ou un client",
+        "en": "delete an invoice draft or a client"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "envoyer une facture à ton client par e-mail",
+        "en": "send an invoice to your client by email"
+      }
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Tes factures et ton suivi d'encaissements vivent déjà dans Qonto ? Branche ton assistant dessus. Il lit et prépare, mais ne lance aucun virement.",
+      "en": "Do your invoices and payment tracking already live in Qonto? Plug your assistant into it. It reads and drafts, but starts no transfer.",
+      "source": "https://docs.qonto.com/mcp/capabilities"
+    },
+    "intro": {
+      "fr": "Soyons clairs : donner accès à ton compte pro à un assistant, ça se pense deux fois. Qonto a donc fermé la porte aux virements. Reste le quotidien : lire tes mouvements, préparer une facture, suivre qui n'a pas payé.",
+      "en": "Let's be clear: giving an assistant access to your business account deserves a second thought. So Qonto shut the door on transfers. What remains is daily life: reading your movements, drafting an invoice, seeing who has not paid."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Factures impayées",
+          "en": "Unpaid invoices"
+        },
+        "ask": {
+          "fr": "Liste mes factures clients impayées ce trimestre, de la plus ancienne à la plus récente.",
+          "en": "List my unpaid client invoices this quarter, oldest first."
+        },
+        "gain": {
+          "fr": "Tes relances à faire, en une liste.",
+          "en": "Your follow-ups, in one list."
+        },
+        "source": "https://docs.qonto.com/mcp/tools/invoices",
+        "icon": "unpaid"
+      },
+      {
+        "title": {
+          "fr": "Justificatifs manquants",
+          "en": "Missing receipts"
+        },
+        "ask": {
+          "fr": "Montre-moi les transactions de plus de cent euros du mois dernier, sans justificatif joint.",
+          "en": "Show me last month's transactions over one hundred euros with no receipt attached."
+        },
+        "gain": {
+          "fr": "Ta compta prête pour le comptable.",
+          "en": "Your books ready for the accountant."
+        },
+        "source": "https://docs.qonto.com/mcp/capabilities",
+        "icon": "data"
+      },
+      {
+        "title": {
+          "fr": "Une facture en brouillon",
+          "en": "An invoice draft"
+        },
+        "ask": {
+          "fr": "Prépare un brouillon de facture pour Dupont : conseil de juin, 1 200 euros hors taxes. Ne l'envoie pas.",
+          "en": "Draft an invoice for Dupont: June consulting, 1,200 euros before tax. Do not send it."
+        },
+        "gain": {
+          "fr": "Une facture prête, tu valides.",
+          "en": "An invoice ready, you approve."
+        },
+        "source": "https://docs.qonto.com/mcp/tools/invoices",
+        "icon": "invoice"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Brouillon d'abord",
+          "en": "Draft first"
+        },
+        "fr": "Une facture créée par l'assistant reste en brouillon tant qu'elle n'est pas finalisée. Relis-la dans Qonto avant de lui dire « envoie ».",
+        "en": "An invoice the assistant creates stays a draft until it is finalized. Reread it in Qonto before telling it “send”.",
+        "source": "https://docs.qonto.com/mcp/tools/invoices",
+        "community": false,
+        "icon": "draft"
+      },
+      {
+        "title": {
+          "fr": "Plusieurs entreprises, un branchement",
+          "en": "Several companies, one connection"
+        },
+        "fr": "Le connecteur standard relie une seule entreprise. Pour en suivre plusieurs, utilise l'adresse multi-entreprises donnée dans les détails techniques.",
+        "en": "The standard connector links one company. To follow several, use the multi-company address given in the technical details.",
+        "source": "https://docs.qonto.com/mcp/multi-organization",
+        "community": false,
+        "icon": "settings"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Aucun virement par l'assistant",
+          "en": "No transfer by the assistant"
+        },
+        "fr": "Si tu lui demandes un virement, il ne le fera pas. Au mieux, il prépare une demande de virements groupés.",
+        "en": "If you ask for a transfer, it will not do it. At best it prepares a bulk-transfer request.",
+        "workaround": {
+          "fr": "Signe la demande dans Qonto, ou fais le virement toi-même dans l'appli.",
+          "en": "Sign the request in Qonto, or make the transfer yourself in the app."
+        },
+        "source": "https://docs.qonto.com/mcp/capabilities",
+        "community": false,
+        "icon": "blocked"
+      },
+      {
+        "title": {
+          "fr": "Tes chiffres partent chez l'assistant",
+          "en": "Your figures leave for the assistant"
+        },
+        "fr": "Ce que l'assistant lit chez Qonto passe chez son éditeur. Qonto ne peut plus le reprendre, même après la déconnexion.",
+        "en": "What the assistant reads at Qonto goes to its publisher. Qonto cannot take it back, even after you disconnect.",
+        "workaround": {
+          "fr": "Utilise un compte professionnel de confiance et n'ouvre que ce qui sert.",
+          "en": "Use a trusted professional account and open only what you need."
+        },
+        "source": "https://docs.qonto.com/mcp/terms-and-disclosures",
+        "community": false,
+        "icon": "rights"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Qonto Developers — ce que le serveur permet",
+        "url": "https://docs.qonto.com/mcp/capabilities"
+      },
+      {
+        "label": "Qonto Developers — outils de facturation",
+        "url": "https://docs.qonto.com/mcp/tools/invoices"
+      },
+      {
+        "label": "Qonto Developers — plusieurs entreprises",
+        "url": "https://docs.qonto.com/mcp/multi-organization"
+      },
+      {
+        "label": "Qonto Developers — conditions et avertissements",
+        "url": "https://docs.qonto.com/mcp/terms-and-disclosures"
+      }
+    ]
+  }
+}

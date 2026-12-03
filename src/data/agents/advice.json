@@ -65,6 +65,38 @@
       "scene": "airtable-followup"
     }
   },
+  "brevo-mcp": {
+    "examples": [
+      {
+        "fr": "Combien ai-je de contacts dans ma liste Newsletter ?",
+        "en": "How many contacts are in my Newsletter list?"
+      }
+    ],
+    "for": {
+      "fr": "Tu envoies une newsletter ou des campagnes avec Brevo et tu veux gagner du temps.",
+      "en": "You send a newsletter or campaigns with Brevo and want to save time."
+    },
+    "verdict": {
+      "fr": "Ta liste de contacts et tes campagnes sont dans Brevo ? Branche ton assistant dessus. Il y lit, ajoute et prépare, et peut envoyer SMS et WhatsApp.",
+      "en": "Are your contact list and campaigns in Brevo? Plug your assistant into it. It reads, adds and drafts there, and can send SMS and WhatsApp."
+    },
+    "situation": {
+      "title": {
+        "fr": "Un nouveau contact",
+        "en": "A new contact"
+      },
+      "ask": {
+        "fr": "Ajoute Claire Martin, claire@exemple.fr, à ma liste Newsletter.",
+        "en": "Add Claire Martin, claire@example.com, to my Newsletter list."
+      },
+      "gain": {
+        "fr": "Ta liste à jour, sans import.",
+        "en": "Your list up to date, no import."
+      },
+      "source": "https://developers.brevo.com/docs/mcp-protocol",
+      "icon": "email"
+    }
+  },
   "buffer-mcp": {
     "examples": [
       {
@@ -296,6 +328,38 @@
       "scene": "ga-report"
     }
   },
+  "google-workspace-mcp": {
+    "examples": [
+      {
+        "fr": "Cherche le dernier échange avec Dupont et prépare un brouillon de réponse.",
+        "en": "Find the latest exchange with Dupont and draft a reply."
+      }
+    ],
+    "for": {
+      "fr": "Tu veux Gmail, Drive et Agenda dans un assistant autre que Claude, avec les serveurs de Google.",
+      "en": "You want Gmail, Drive and Calendar in an assistant other than Claude, using Google's own servers."
+    },
+    "verdict": {
+      "fr": "Tu veux Gmail, Drive et Agenda dans ton assistant ? Google fournit ses serveurs officiels, mais la mise en place est technique. Dans Claude, passe plutôt par son connecteur Google intégré.",
+      "en": "Do you want Gmail, Drive and Calendar in your assistant? Google provides its official servers, but setup is technical. In Claude, use its built-in Google connector instead."
+    },
+    "situation": {
+      "title": {
+        "fr": "Répondre à un client",
+        "en": "Replying to a client"
+      },
+      "ask": {
+        "fr": "Cherche mon dernier échange avec Dupont et prépare un brouillon de réponse. Ne l'envoie pas.",
+        "en": "Find my latest exchange with Dupont and draft a reply. Do not send it."
+      },
+      "gain": {
+        "fr": "Une réponse prête, tu relis.",
+        "en": "A reply ready, you reread."
+      },
+      "source": "https://developers.google.com/workspace/guides/mcp-server-tools",
+      "icon": "email"
+    }
+  },
   "hubspot-mcp": {
     "examples": [
       {
@@ -426,6 +490,102 @@
       "source": "https://developers.notion.com/guides/mcp/overview",
       "icon": "meeting",
       "scene": "notion-meeting"
+    }
+  },
+  "pennylane-mcp": {
+    "examples": [
+      {
+        "fr": "Liste mes factures clients impayées, de la plus ancienne à la plus récente.",
+        "en": "List my unpaid client invoices, oldest first."
+      }
+    ],
+    "for": {
+      "fr": "Ta comptabilité est dans Pennylane et tu veux tes chiffres sans exporter de fichier.",
+      "en": "Your books are in Pennylane and you want your figures without exporting a file."
+    },
+    "verdict": {
+      "fr": "Ta comptabilité est dans Pennylane ? Branche ton assistant dessus. Il lit tes chiffres en direct, sans exporter de fichier, et ne touche à rien.",
+      "en": "Is your accounting in Pennylane? Plug your assistant into it. It reads your figures live, with no file export, and touches nothing."
+    },
+    "situation": {
+      "title": {
+        "fr": "Factures en retard",
+        "en": "Late invoices"
+      },
+      "ask": {
+        "fr": "Récupère mes factures clients non payées, isole celles en retard et classe-les par montant décroissant.",
+        "en": "Get my unpaid client invoices, pick out the late ones and sort them by amount, largest first."
+      },
+      "gain": {
+        "fr": "Tes relances classées par priorité.",
+        "en": "Your follow-ups, ranked."
+      },
+      "source": "https://www.pennylane.com/fr/mcp",
+      "icon": "unpaid"
+    }
+  },
+  "pipedrive-mcp": {
+    "examples": [
+      {
+        "fr": "Voici mes notes d'appel avec Sarah Lee : crée le contact et une relance vendredi.",
+        "en": "Here are my call notes with Sarah Lee: create the contact and a follow-up for Friday."
+      }
+    ],
+    "for": {
+      "fr": "Tu suis tes prospects et tes ventes dans Pipedrive, et la saisie te coûte du temps.",
+      "en": "You track your prospects and sales in Pipedrive, and data entry costs you time."
+    },
+    "verdict": {
+      "fr": "Tes prospects vivent dans Pipedrive et tu détestes la saisie ? Branche ton assistant dessus. Colle tes notes d'appel : il remplit les fiches à ta place.",
+      "en": "Do your prospects live in Pipedrive and you hate data entry? Plug your assistant into it. Paste your call notes: it fills in the records for you."
+    },
+    "situation": {
+      "title": {
+        "fr": "Après un appel",
+        "en": "After a call"
+      },
+      "ask": {
+        "fr": "Voici mes notes d'appel avec Sarah Lee, de TechCorp : crée le contact, l'opportunité et une relance vendredi.",
+        "en": "Here are my call notes with Sarah Lee, of TechCorp: create the contact, the deal and a follow-up on Friday."
+      },
+      "gain": {
+        "fr": "Ton CRM à jour en une phrase.",
+        "en": "Your CRM updated in one sentence."
+      },
+      "source": "https://www.pipedrive.com/en/features/mcp-server",
+      "icon": "meeting"
+    }
+  },
+  "qonto-mcp": {
+    "examples": [
+      {
+        "fr": "Liste mes factures clients encore impayées ce trimestre.",
+        "en": "List my client invoices still unpaid this quarter."
+      }
+    ],
+    "for": {
+      "fr": "Tu factures et tu suis tes encaissements dans Qonto, et tu perds du temps à relancer.",
+      "en": "You invoice and track payments in Qonto, and lose time chasing clients."
+    },
+    "verdict": {
+      "fr": "Tes factures et ton suivi d'encaissements vivent déjà dans Qonto ? Branche ton assistant dessus. Il lit et prépare, mais ne lance aucun virement.",
+      "en": "Do your invoices and payment tracking already live in Qonto? Plug your assistant into it. It reads and drafts, but starts no transfer."
+    },
+    "situation": {
+      "title": {
+        "fr": "Factures impayées",
+        "en": "Unpaid invoices"
+      },
+      "ask": {
+        "fr": "Liste mes factures clients impayées ce trimestre, de la plus ancienne à la plus récente.",
+        "en": "List my unpaid client invoices this quarter, oldest first."
+      },
+      "gain": {
+        "fr": "Tes relances à faire, en une liste.",
+        "en": "Your follow-ups, in one list."
+      },
+      "source": "https://docs.qonto.com/mcp/tools/invoices",
+      "icon": "unpaid"
     }
   },
   "shopify-mcp": {

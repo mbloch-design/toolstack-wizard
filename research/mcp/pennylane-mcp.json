@@ -1,0 +1,340 @@
+{
+  "slug": "pennylane-mcp",
+  "name": "Pennylane MCP",
+  "publisher": "Pennylane",
+  "official": true,
+  "host_tool": "pennylane",
+  "category": "finance",
+  "summary": {
+    "fr": "Le serveur officiel de Pennylane laisse ton assistant lire ta comptabilité : factures, paiements, transactions, TVA, états financiers. Il ne peut rien créer, modifier ni supprimer. Le connecteur, c'est le lien entre ton assistant et Pennylane.",
+    "en": "Pennylane's official server lets your assistant read your accounting: invoices, payments, transactions, VAT, financial statements. It cannot create, edit or delete anything. The connector is the link between your assistant and Pennylane."
+  },
+  "card": {
+    "fr": "Tes chiffres Pennylane, en lecture seule.",
+    "en": "Your Pennylane figures, read-only."
+  },
+  "meta_description": {
+    "fr": "Pennylane dans Claude ou ChatGPT : tes factures en retard, ta TVA, ton résultat en une question. Lecture seule, rien n'est modifié. L'avis d'un free.",
+    "en": "Pennylane in Claude or ChatGPT: your late invoices, your VAT, your results in one question. Read-only, nothing is changed. A freelancer's view."
+  },
+  "examples": [
+    {
+      "fr": "Liste mes factures clients impayées, de la plus ancienne à la plus récente.",
+      "en": "List my unpaid client invoices, oldest first."
+    },
+    {
+      "fr": "Quelles sont mes dernières déclarations de TVA, et leur statut ?",
+      "en": "What are my latest VAT returns, and their status?"
+    },
+    {
+      "fr": "Montre-moi mon compte de résultat de cette année.",
+      "en": "Show me this year's income statement."
+    }
+  ],
+  "for": {
+    "fr": "Ta comptabilité est dans Pennylane et tu veux tes chiffres sans exporter de fichier.",
+    "en": "Your books are in Pennylane and you want your figures without exporting a file."
+  },
+  "not_for": {
+    "fr": "Tu attends de l'assistant qu'il saisisse ou corrige tes écritures : il ne fait que lire.",
+    "en": "You expect the assistant to enter or fix your entries: it only reads."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Lecture seule",
+        "en": "Read-only"
+      },
+      "icon": "read",
+      "fr": "Il ne peut rien créer, modifier ni supprimer dans Pennylane.",
+      "en": "It cannot create, edit or delete anything in Pennylane."
+    },
+    {
+      "title": {
+        "fr": "Tu choisis les données",
+        "en": "You choose the data"
+      },
+      "icon": "limit",
+      "fr": "À la connexion, tu acceptes les types de données un par un : factures, transactions, déclarations.",
+      "en": "When connecting, you accept the types of data one by one: invoices, transactions, returns."
+    },
+    {
+      "title": {
+        "fr": "Tes droits, pas plus",
+        "en": "Your rights, no more"
+      },
+      "icon": "account",
+      "fr": "Il voit ce que tu vois dans Pennylane, rien de plus.",
+      "en": "It sees what you see in Pennylane, nothing more."
+    },
+    {
+      "title": {
+        "fr": "Tu coupes quand tu veux",
+        "en": "You can cut it off anytime"
+      },
+      "icon": "cut",
+      "fr": "Dans les réglages de ton assistant, le bouton de suppression du connecteur coupe l'accès.",
+      "en": "In your assistant's settings, the connector's delete button cuts access."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Les cabinets d'expertise comptable y accèdent sans surcoût.",
+      "en": "Accounting firms get access at no extra cost."
+    },
+    "advanced": {
+      "fr": "Une entreprise a besoin du forfait Essentiel ou d'un forfait supérieur. Les forfaits Starter, Collaboratif et Basique ne conviennent pas.",
+      "en": "A company needs the Essentiel plan or higher. The Starter, Collaboratif and Basique plans do not qualify."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Quelles factures clients sont encore impayées ?",
+        "en": "Which client invoices are still unpaid?"
+      },
+      {
+        "fr": "Quel est mon résultat de l'année en cours ?",
+        "en": "What is my result for the current year?"
+      },
+      {
+        "fr": "Quelles déclarations de TVA ai-je déposées cette année ?",
+        "en": "Which VAT returns have I filed this year?"
+      }
+    ]
+  },
+  "troubleshoot": [
+    {
+      "fr": "Pennylane refuse la connexion ? Ton forfait n'est peut-être pas éligible : il faut Essentiel ou plus.",
+      "en": "Pennylane refuses the connection? Your plan may not qualify: you need Essentiel or higher."
+    },
+    {
+      "fr": "Ton assistant n'accepte pas le connecteur ? Il peut exiger un abonnement payant, comme ChatGPT.",
+      "en": "Your assistant will not take the connector? It may require a paid subscription, as ChatGPT does."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.pennylane.com/mcp. Connexion par OAuth, sans clé.",
+      "en": "Server address: https://mcp.pennylane.com/mcp. Sign-in by OAuth, no key."
+    },
+    {
+      "fr": "Les listes sont paginées, cent éléments au plus par page.",
+      "en": "Lists are paginated, one hundred items at most per page."
+    }
+  ],
+  "verified_on": "2026-12-03",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read",
+  "plan": "specific",
+  "plan_note": {
+    "fr": "Entreprises : forfait Essentiel ou supérieur ; Starter, Collaboratif et Basique exclus. Cabinets d'expertise comptable : sans surcoût. Claude : Pro, Max, Team ou Enterprise pour un connecteur personnalisé.",
+    "en": "Companies: Essentiel plan or higher; Starter, Collaboratif and Basique excluded. Accounting firms: no extra cost. Claude: Pro, Max, Team or Enterprise for a custom connector."
+  },
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire clients, fournisseurs, factures, paiements, transactions bancaires, écritures, TVA, liasses fiscales et états financiers",
+      "en": "Read customers, suppliers, invoices, payments, bank transactions, entries, VAT, tax returns and financial statements"
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "url"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "url"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "scoped_keys",
+    "no_delete"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Ajoute un connecteur personnalisé dans les réglages de Claude, nomme-le Pennylane, colle l'adresse du serveur, puis connecte-toi à Pennylane.",
+        "en": "Add a custom connector in Claude's settings, name it Pennylane, paste the server address, then sign in to Pennylane."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude mcp add --transport http pennylane https://mcp.pennylane.com/mcp"
+    },
+    {
+      "client": "cursor",
+      "type": "config",
+      "value": "{\"mcpServers\": {\"pennylane\": {\"url\": \"https://mcp.pennylane.com/mcp\"}}}"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.pennylane.com/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "claude-code",
+    "cursor"
+  ],
+  "docs_url": "https://pennylane-mcp.readme.io/docs/getting-started",
+  "sources": [
+    {
+      "label": "Pennylane — documentation du MCP",
+      "url": "https://pennylane-mcp.readme.io/docs/getting-started"
+    },
+    {
+      "label": "Pennylane — page MCP et questions fréquentes",
+      "url": "https://www.pennylane.com/fr/mcp"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "chercher et lire tes factures, tes transactions, ta TVA",
+        "en": "search and read your invoices, transactions and VAT"
+      }
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Ta comptabilité est dans Pennylane ? Branche ton assistant dessus. Il lit tes chiffres en direct, sans exporter de fichier, et ne touche à rien.",
+      "en": "Is your accounting in Pennylane? Plug your assistant into it. It reads your figures live, with no file export, and touches nothing.",
+      "source": "https://www.pennylane.com/fr/mcp"
+    },
+    "intro": {
+      "fr": "La comptabilité, c'est le dossier qu'on n'ouvre qu'à regret. Ici, l'assistant l'ouvre pour toi, mais sans stylo : il lit, il ne corrige rien. Pour un premier branchement sur des chiffres sensibles, c'est plutôt rassurant.",
+      "en": "Accounting is the file you only open with regret. Here the assistant opens it for you, but without a pen: it reads, it fixes nothing. For a first connection to sensitive figures, that is rather reassuring."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Factures en retard",
+          "en": "Late invoices"
+        },
+        "ask": {
+          "fr": "Récupère mes factures clients non payées, isole celles en retard et classe-les par montant décroissant.",
+          "en": "Get my unpaid client invoices, pick out the late ones and sort them by amount, largest first."
+        },
+        "gain": {
+          "fr": "Tes relances classées par priorité.",
+          "en": "Your follow-ups, ranked."
+        },
+        "source": "https://www.pennylane.com/fr/mcp",
+        "icon": "unpaid"
+      },
+      {
+        "title": {
+          "fr": "Point sur la TVA",
+          "en": "VAT check"
+        },
+        "ask": {
+          "fr": "Liste mes déclarations de TVA de l'année avec leur statut, leur échéance et le montant à payer.",
+          "en": "List this year's VAT returns with status, due date and amount payable."
+        },
+        "gain": {
+          "fr": "Tes échéances en une réponse.",
+          "en": "Your deadlines in one answer."
+        },
+        "source": "https://pennylane-mcp.readme.io/docs/getting-started",
+        "icon": "calendar"
+      },
+      {
+        "title": {
+          "fr": "Un budget pour l'an prochain",
+          "en": "A budget for next year"
+        },
+        "ask": {
+          "fr": "Prépare un budget pour l'an prochain à partir de mes chiffres de cette année, avec quatre pour cent d'inflation sur les charges externes.",
+          "en": "Draft next year's budget from this year's figures, with four percent inflation on external expenses."
+        },
+        "gain": {
+          "fr": "Un tableur de départ, à ajuster.",
+          "en": "A starting spreadsheet, to adjust."
+        },
+        "source": "https://www.pennylane.com/fr/mcp",
+        "icon": "chart"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "N'ouvre que le nécessaire",
+          "en": "Open only what you need"
+        },
+        "fr": "À la connexion, tu peux donner accès aux factures sans les transactions bancaires. Commence petit, élargis ensuite.",
+        "en": "When connecting, you can open invoices without bank transactions. Start small, widen later.",
+        "source": "https://www.pennylane.com/fr/mcp",
+        "community": false,
+        "icon": "rights"
+      },
+      {
+        "title": {
+          "fr": "Demande un tableur",
+          "en": "Ask for a spreadsheet"
+        },
+        "fr": "L'assistant n'écrit rien dans Pennylane, mais il crée tableurs, présentations et graphiques à partir de tes données.",
+        "en": "The assistant writes nothing in Pennylane, but it builds spreadsheets, slides and charts from your data.",
+        "source": "https://www.pennylane.com/fr/mcp",
+        "community": false,
+        "icon": "draft"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Rien à écrire dedans",
+          "en": "Nothing to write into it"
+        },
+        "fr": "Tu ne peux pas lui faire créer une facture ni corriger une écriture. Pennylane dit prévoir l'écriture plus tard, sans date.",
+        "en": "You cannot have it create an invoice or fix an entry. Pennylane says writing is planned for later, with no date.",
+        "workaround": {
+          "fr": "Crée et corrige dans Pennylane ; l'assistant peut ensuite relire le résultat.",
+          "en": "Create and fix in Pennylane; the assistant can then reread the result."
+        },
+        "source": "https://pennylane-mcp.readme.io/docs/getting-started",
+        "community": false,
+        "icon": "blocked"
+      },
+      {
+        "title": {
+          "fr": "Tes chiffres partent chez l'assistant",
+          "en": "Your figures leave for the assistant"
+        },
+        "fr": "Ce que l'assistant lit passe chez son éditeur, qui le traite selon ses propres règles, pas celles de Pennylane.",
+        "en": "What the assistant reads goes to its publisher, who handles it under its own rules, not Pennylane's.",
+        "workaround": {
+          "fr": "Lis les règles de ton assistant avant de lui ouvrir tes comptes.",
+          "en": "Read your assistant's rules before opening your books to it."
+        },
+        "source": "https://pennylane-mcp.readme.io/docs/getting-started",
+        "community": false,
+        "icon": "rights"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Pennylane — page MCP et questions fréquentes",
+        "url": "https://www.pennylane.com/fr/mcp"
+      },
+      {
+        "label": "Pennylane — documentation du MCP",
+        "url": "https://pennylane-mcp.readme.io/docs/getting-started"
+      }
+    ]
+  }
+}

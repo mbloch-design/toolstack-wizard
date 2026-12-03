@@ -151,6 +151,76 @@
     "verified_on": "2026-11-16"
   },
   {
+    "slug": "brevo-mcp",
+    "name": "Brevo MCP",
+    "publisher": "Brevo",
+    "host_tool": "brevo",
+    "host_name": "Brevo",
+    "category": "communication",
+    "summary": {
+      "fr": "Le serveur officiel de Brevo ouvre tes contacts, tes campagnes et ton suivi commercial à ton assistant. Il lit et crée, et peut envoyer des SMS ou des messages WhatsApp. Le connecteur, c'est le lien entre ton assistant et Brevo.",
+      "en": "Brevo's official server opens your contacts, campaigns and sales tracking to your assistant. It reads and creates, and can send SMS or WhatsApp messages. The connector is the link between your assistant and Brevo."
+    },
+    "card": {
+      "fr": "Ta liste de contacts et tes campagnes, au chat.",
+      "en": "Your contact list and campaigns, by chat."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth",
+      "key"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "unknown",
+    "kinds": [
+      "read",
+      "write",
+      "send"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "send"
+    ],
+    "one_click": [
+      "claude",
+      "chatgpt"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "claude-code",
+      "cursor"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "plugin"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "for": {
+      "fr": "Tu envoies une newsletter ou des campagnes avec Brevo et tu veux gagner du temps.",
+      "en": "You send a newsletter or campaigns with Brevo and want to save time."
+    },
+    "not_for": {
+      "fr": "Tu envoies peu d'e-mails et ta liste tient dans un tableur.",
+      "en": "You send few emails and your list fits in a spreadsheet."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 3,
+    "verified_on": "2026-12-03"
+  },
+  {
     "slug": "buffer-mcp",
     "name": "Buffer MCP",
     "publisher": "Buffer",
@@ -620,6 +690,73 @@
     "verified_on": "2026-11-16"
   },
   {
+    "slug": "google-workspace-mcp",
+    "name": "Google Workspace MCP",
+    "publisher": "Google",
+    "host_tool": "google-workspace",
+    "host_name": "Google Workspace",
+    "category": "organization",
+    "summary": {
+      "fr": "Google publie un serveur officiel par service : Gmail, Drive, Agenda, Docs, Sheets, Slides, Chat, Tasks et Contacts. Ton assistant lit tes mails, tes fichiers et ton agenda, et peut écrire. Le connecteur, c'est le lien entre ton assistant et Google.",
+      "en": "Google publishes one official server per service: Gmail, Drive, Calendar, Docs, Sheets, Slides, Chat, Tasks and Contacts. Your assistant reads your mail, files and calendar, and can write. The connector is the link between your assistant and Google."
+    },
+    "card": {
+      "fr": "Tes mails, ton agenda et Drive, sous la main.",
+      "en": "Your mail, calendar and Drive, within reach."
+    },
+    "status": "ga",
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "unknown",
+    "kinds": [
+      "read",
+      "write",
+      "delete",
+      "send"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "delete",
+      "send"
+    ],
+    "one_click": [],
+    "clients": [
+      "claude",
+      "antigravity"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "url"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "human_confirmation",
+      "admin_controls"
+    ],
+    "for": {
+      "fr": "Tu veux Gmail, Drive et Agenda dans un assistant autre que Claude, avec les serveurs de Google.",
+      "en": "You want Gmail, Drive and Calendar in an assistant other than Claude, using Google's own servers."
+    },
+    "not_for": {
+      "fr": "Tu utilises Claude : il propose déjà son propre connecteur Google, bien plus simple à brancher.",
+      "en": "You use Claude: it already offers its own Google connector, far simpler to plug in."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 12,
+    "verified_on": "2026-12-03"
+  },
+  {
     "slug": "hubspot-mcp",
     "name": "HubSpot MCP server",
     "publisher": "HubSpot",
@@ -922,6 +1059,207 @@
     "skills": 2,
     "in_stacks": 89,
     "verified_on": "2026-11-16"
+  },
+  {
+    "slug": "pennylane-mcp",
+    "name": "Pennylane MCP",
+    "publisher": "Pennylane",
+    "host_tool": "pennylane",
+    "host_name": "Pennylane",
+    "category": "finance",
+    "summary": {
+      "fr": "Le serveur officiel de Pennylane laisse ton assistant lire ta comptabilité : factures, paiements, transactions, TVA, états financiers. Il ne peut rien créer, modifier ni supprimer. Le connecteur, c'est le lien entre ton assistant et Pennylane.",
+      "en": "Pennylane's official server lets your assistant read your accounting: invoices, payments, transactions, VAT, financial statements. It cannot create, edit or delete anything. The connector is the link between your assistant and Pennylane."
+    },
+    "card": {
+      "fr": "Tes chiffres Pennylane, en lecture seule.",
+      "en": "Your Pennylane figures, read-only."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read",
+    "access_checked": false,
+    "plan": "specific",
+    "kinds": [
+      "read"
+    ],
+    "capability_kinds": [
+      "read"
+    ],
+    "one_click": [],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "claude-code",
+      "cursor"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "url"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "url"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "scoped_keys",
+      "no_delete"
+    ],
+    "for": {
+      "fr": "Ta comptabilité est dans Pennylane et tu veux tes chiffres sans exporter de fichier.",
+      "en": "Your books are in Pennylane and you want your figures without exporting a file."
+    },
+    "not_for": {
+      "fr": "Tu attends de l'assistant qu'il saisisse ou corrige tes écritures : il ne fait que lire.",
+      "en": "You expect the assistant to enter or fix your entries: it only reads."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 4,
+    "verified_on": "2026-12-03"
+  },
+  {
+    "slug": "pipedrive-mcp",
+    "name": "Pipedrive MCP",
+    "publisher": "Pipedrive",
+    "host_tool": "pipedrive",
+    "host_name": "Pipedrive",
+    "category": "crm",
+    "summary": {
+      "fr": "Le serveur officiel de Pipedrive ouvre ton CRM à ton assistant : contacts, entreprises, opportunités, leads et activités. Il peut lire, créer et mettre à jour, toujours dans la limite de tes droits. Le connecteur, c'est le lien entre ton assistant et Pipedrive.",
+      "en": "Pipedrive's official server opens your CRM to your assistant: contacts, organizations, deals, leads and activities. It can read, create and update, always within your own rights. The connector is the link between your assistant and Pipedrive."
+    },
+    "card": {
+      "fr": "Tes notes d'appel deviennent des fiches CRM.",
+      "en": "Your call notes become CRM records."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "all",
+    "kinds": [
+      "read",
+      "write"
+    ],
+    "capability_kinds": [
+      "read",
+      "write"
+    ],
+    "one_click": [
+      "claude"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "url"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "for": {
+      "fr": "Tu suis tes prospects et tes ventes dans Pipedrive, et la saisie te coûte du temps.",
+      "en": "You track your prospects and sales in Pipedrive, and data entry costs you time."
+    },
+    "not_for": {
+      "fr": "Ton suivi de prospects est ailleurs, dans un tableur ou un autre CRM.",
+      "en": "Your prospect tracking lives elsewhere, in a spreadsheet or another CRM."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 11,
+    "verified_on": "2026-12-03"
+  },
+  {
+    "slug": "qonto-mcp",
+    "name": "Qonto MCP",
+    "publisher": "Qonto",
+    "host_tool": "qonto",
+    "host_name": "Qonto",
+    "category": "finance",
+    "summary": {
+      "fr": "Le serveur officiel de Qonto ouvre ton compte pro à ton assistant : transactions, factures, devis, clients, cartes. Il lit, prépare tes factures et gère tes cartes, mais ne lance aucun virement. Le connecteur, c'est le lien entre ton assistant et Qonto.",
+      "en": "Qonto's official server opens your business account to your assistant: transactions, invoices, quotes, clients, cards. It reads, drafts your invoices and manages your cards, but starts no transfer. The connector is the link between your assistant and Qonto."
+    },
+    "card": {
+      "fr": "Tes impayés listés, sans quitter le chat.",
+      "en": "Your unpaid invoices, listed in the chat."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "unknown",
+    "kinds": [
+      "read",
+      "write",
+      "delete",
+      "send"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "delete",
+      "send"
+    ],
+    "one_click": [
+      "claude"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "claude-code",
+      "cursor",
+      "vs-code"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "url"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "human_confirmation",
+      "admin_controls"
+    ],
+    "for": {
+      "fr": "Tu factures et tu suis tes encaissements dans Qonto, et tu perds du temps à relancer.",
+      "en": "You invoice and track payments in Qonto, and lose time chasing clients."
+    },
+    "not_for": {
+      "fr": "Tu comptes sur l'assistant pour payer à ta place : il ne lance aucun virement.",
+      "en": "You expect the assistant to pay for you: it starts no transfer."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 6,
+    "verified_on": "2026-12-03"
   },
   {
     "slug": "shopify-mcp",
