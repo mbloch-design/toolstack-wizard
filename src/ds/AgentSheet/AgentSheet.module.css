@@ -1548,9 +1548,23 @@
   background: var(--tt-bg);
   box-shadow: var(--tt-hairline);
   color: var(--tt-meta);
+  cursor: text;
+  transition: box-shadow var(--tt-dur-state) ease;
 }
 
-.hubSearch:focus-within {
+/* The convention: the border firms up under the pointer, the focus ring shows when typing; the background never changes. */
+.hubSearch:hover {
+  box-shadow: var(--tt-hairline-ink);
+}
+
+.hubSearch > svg {
+  flex: none;
+  width: var(--tt-icon-l);
+  height: var(--tt-icon-l);
+  stroke-width: var(--tt-icon-stroke);
+}
+
+.hubSearch:has(.hubSearchField:focus) {
   outline: var(--tt-focus-ring);
   outline-offset: var(--tt-focus-offset);
 }
@@ -1567,6 +1581,18 @@
 
 .hubSearchField:focus-visible {
   outline: none;
+}
+
+.hubSearchField::placeholder {
+  color: var(--tt-meta);
+}
+
+/* One clear cross only: ours. The browser's own is hidden. */
+.hubSearchField::-webkit-search-cancel-button,
+.hubSearchField::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+  display: none;
 }
 
 .hubSearchGo {
@@ -2699,12 +2725,9 @@
 /* The search field in the filters column: the hub's field, compact (the tap height), full width of the column, no button. */
 .hubSearch[data-compact] {
   min-height: var(--tt-tap);
-  padding: 0 var(--tt-space-4);
+  padding: 0 var(--tt-space-1) 0 var(--tt-space-4);
 }
 
-.hubSearch[data-compact]:hover {
-  background: var(--tt-tile);
-}
 
 /* « L'essentiel »: each question with its answer, 12 apart; the technical details folded under them. */
 .essential {
