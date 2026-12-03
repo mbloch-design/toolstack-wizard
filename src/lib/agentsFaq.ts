@@ -12,7 +12,7 @@ export function agentsCompare(lang: Lang): AgentsCompareColumn[] {
   return [
     { id: "mcp", title: t("Brancher un outil", "Plug in a tool"), kind: t("serveur MCP", "MCP server"),
       ask: t("Qu'est-ce que Dupont m'a demandé la semaine dernière ?", "What did Dupont ask me last week?"),
-      answer: t("Claude va lire dans ton Notion et te répond.", "Claude reads your Notion and answers."),
+      answer: t("Claude lit ton Notion et te répond.", "Claude reads your Notion and answers."),
       key: t("Ton IA voit tes outils.", "Your AI sees your tools.") },
     { id: "skill", title: t("Apprendre une méthode", "Teach a method"), kind: "skill",
       ask: t("Fais le devis Dupont.", "Do the Dupont quote."),

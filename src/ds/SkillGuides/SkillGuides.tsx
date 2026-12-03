@@ -96,7 +96,7 @@ export function SkillsEntryView({ lang, firstSkill, recommended, link, allHref, 
             tagline: { fr: "Un skill, c'est une compétence que tu ajoutes à ton assistant IA : une fiche de consignes qu'il relit avant de travailler.", en: "A skill is an ability you add to your AI assistant: a sheet of instructions it rereads before it works." },
             without: { fr: "tu demandes un devis, l'assistant t'écrit du texte, et tu refais la mise en page dans Word.", en: "you ask for a quote, the assistant writes text, and you redo the layout in Word." },
             with: { fr: "tu lui ajoutes le skill Word : il te rend le fichier, prêt à envoyer.", en: "you add the Word skill: it hands you the file, ready to send." },
-            facts: [{ fr: "Un dossier de consignes", en: "A folder of instructions" }, { fr: "Se choisit selon ton besoin", en: "Picked for what you need" }, { fr: "S'ajoute à ton assistant", en: "Added to your assistant" }],
+            facts: [{ fr: "Se choisit selon ton besoin", en: "Picked for what you need" }, { fr: "S'ajoute à ton assistant", en: "Added to your assistant" }],
           }} />
         </Chapter>
 

@@ -644,7 +644,7 @@ export function SkillInstallSection({ skill, lang, codeInFold = false }: { skill
   const code = { value: "code" as const, label: t("Outil de code", "Coding tool"), short: "Code" };
   const SCOPES: { id: "project" | "global" | "once"; label: string }[] = [
     { id: "project", label: t("Installer pour ce projet", "Install for this project") },
-    { id: "global", label: t("Installer pour tous tes projets (Global)", "Install for all your projects (Global)") },
+    { id: "global", label: t("Installer pour tous tes projets", "Install for all your projects") },
     { id: "once", label: t("Essayer sans installer", "Try without installing") },
   ];
   const others = SCOPES.filter((item) => item.id !== scope);

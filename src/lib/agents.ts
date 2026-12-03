@@ -391,7 +391,7 @@ export function safetyLevel(analysis?: Pick<NonNullable<SkillSheet["analysis"]>,
 }
 export const SAFETY_WORDS: Record<SafetyLevel, { label: Pair; sentence: Pair }> = {
   safe: { label: { fr: "Sûr", en: "Safe" }, sentence: { fr: "Sûr : il ne lance aucun script et n'appelle pas internet.", en: "Safe: it runs no script and makes no internet call." } },
-  review: { label: { fr: "À relire", en: "Review output" }, sentence: { fr: "À relire : il lance des scripts sur ton ordinateur pour fabriquer le fichier. C'est normal : relis le résultat.", en: "Review output: it runs scripts on your computer to build the file. That is normal: reread the result." } },
+  review: { label: { fr: "À relire", en: "Review output" }, sentence: { fr: "À relire : il lance des scripts pour fabriquer le fichier. C'est normal : relis le résultat.", en: "Review output: it runs scripts to build the file. That is normal: reread the result." } },
   careful: { label: { fr: "Prudence", en: "Caution" }, sentence: { fr: "Prudence : il appelle internet. Vérifie avant de l'utiliser.", en: "Caution: it calls the internet. Check before using it." } },
 };
 
