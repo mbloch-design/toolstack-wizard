@@ -199,6 +199,7 @@
     }
   ],
   "advice": {
+    "checked_on": "2026-11-16",
     "verdict": {
       "fr": "Tu es à l'aise avec un terminal, ou quelqu'un peut l'installer pour toi une fois ? Alors ça vaut l'effort : tu poses tes questions de trafic en français. Sinon, passe ton tour : il faut Python, un projet Google Cloud et des identifiants.",
       "en": "Are you comfortable with a terminal, or can someone set it up for you once? Then it's worth the effort: you ask your traffic questions in plain language. If not, skip it: you need Python, a Google Cloud project and credentials.",

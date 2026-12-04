@@ -473,6 +473,7 @@
     }
   ],
   "advice": {
+    "checked_on": "2026-11-16",
     "verdict": {
       "fr": "Si tes clients, projets ou contenus vivent dans Airtable, branche ton assistant dessus. Il cherche, ajoute et met à jour tes enregistrements en langage courant. Ne lui ouvre que les bases utiles, car il peut aussi supprimer des tables entières.",
       "en": "If your clients, projects or content live in Airtable, plug your assistant into it. It searches, adds and updates your records in plain language. Only give it access to the bases it needs, because it can also delete whole tables.",

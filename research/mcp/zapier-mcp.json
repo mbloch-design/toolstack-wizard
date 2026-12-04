@@ -323,6 +323,7 @@
     }
   ],
   "advice": {
+    "checked_on": "2026-11-16",
     "verdict": {
       "fr": "Si tes outils n'ont pas leur propre serveur, Zapier sert de passe-partout. E-mail, tableur, gestion de projet : tout passe depuis la conversation. Chaque action réussie puise dans tes tâches Zapier, alors fige ce qui doit l'être et surveille le compteur.",
       "en": "If your tools have no server of their own, Zapier works as a master key. Email, spreadsheet, project management: all from the chat. Each successful action draws on your Zapier tasks, so lock what needs locking and watch the counter.",

@@ -306,6 +306,7 @@
     }
   ],
   "advice": {
+    "checked_on": "2026-12-03",
     "verdict": {
       "fr": "Si tu programmes déjà tes posts avec Buffer, branche ton assistant dessus. Il rédige, met en file d'attente et te dit ce qui a marché, sans changer d'onglet. Garde les demandes de confirmation, car il sait aussi publier tout de suite.",
       "en": "If you already schedule your posts with Buffer, plug your assistant into it. It drafts, queues and tells you what worked, without switching tabs. Keep the confirmation prompts on, because it can also post right away.",

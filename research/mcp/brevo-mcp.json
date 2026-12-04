@@ -219,6 +219,7 @@
     }
   ],
   "advice": {
+    "checked_on": "2026-12-03",
     "verdict": {
       "fr": "Ta liste de contacts et tes campagnes sont dans Brevo ? Branche ton assistant dessus. Il y lit, ajoute et prépare, et peut envoyer SMS et WhatsApp.",
       "en": "Are your contact list and campaigns in Brevo? Plug your assistant into it. It reads, adds and drafts there, and can send SMS and WhatsApp.",

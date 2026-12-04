@@ -420,6 +420,7 @@
     }
   ],
   "advice": {
+    "checked_on": "2026-11-16",
     "verdict": {
       "fr": "Si tes clients réservent déjà sur Calendly, branche ton assistant dessus. Il trouve tes créneaux, crée un lien de réservation et te dit qui tu vois cette semaine. Il peut aussi annuler un rendez-vous, alors garde la main.",
       "en": "If your clients already book through Calendly, plug your assistant into it. It finds your slots, creates a booking link and tells you who you're seeing this week. It can also cancel a meeting, so keep control.",

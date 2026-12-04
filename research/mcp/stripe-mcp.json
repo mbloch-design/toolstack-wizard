@@ -336,6 +336,7 @@
     }
   ],
   "advice": {
+    "checked_on": "2026-11-16",
     "verdict": {
       "fr": "Tu factures déjà avec Stripe ? Il repère les impayés et prépare factures et liens de paiement. Attention, il agit sur ton vrai compte : commence en mode test.",
       "en": "Do you already bill with Stripe? It spots unpaid invoices and prepares invoices and payment links. Careful, it acts on your real account: start in test mode.",

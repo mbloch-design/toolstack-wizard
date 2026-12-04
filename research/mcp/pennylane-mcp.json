@@ -206,6 +206,7 @@
     }
   ],
   "advice": {
+    "checked_on": "2026-12-03",
     "verdict": {
       "fr": "Ta comptabilité est dans Pennylane ? Branche ton assistant dessus. Il lit tes chiffres en direct, sans exporter de fichier, et ne touche à rien.",
       "en": "Is your accounting in Pennylane? Plug your assistant into it. It reads your figures live, with no file export, and touches nothing.",

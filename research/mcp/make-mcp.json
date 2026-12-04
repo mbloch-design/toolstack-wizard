@@ -230,6 +230,7 @@
     }
   ],
   "advice": {
+    "checked_on": "2026-11-16",
     "verdict": {
       "fr": "Si tu as déjà des scénarios Make qui tournent, branche ton assistant dessus. Il les lance en une phrase, sur tous les forfaits. Sans scénario prêt, il n'a rien à lancer, et pour qu'il les modifie il faut un forfait payant.",
       "en": "If you already have Make scenarios running, plug your assistant into it. It runs them in one sentence, on every plan. With no scenario ready, it has nothing to run, and letting it edit them takes a paid plan.",

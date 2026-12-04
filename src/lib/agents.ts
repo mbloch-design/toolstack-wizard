@@ -106,6 +106,8 @@ export type SituationScene =
 export type AdviceIcon = "title" | "database" | "approve" | "suggest" | "click" | "guest" | "slow" | "limit" | "rights" | "brief" | "refine" | "copy" | "brand" | "settings" | "draft" | "credits" | "link" | "admin" | "sandbox" | "amount" | "key" | "mail" | "invoice" | "confirm" | "blocked" | "session";
 export type Sourced = Pair & { title: Pair; source: string; community?: boolean; icon: AdviceIcon };
 export interface McpAdvice {
+  /** R5: the day the advice was last read again against its sources (AAAA-MM-JJ). Not shown: the sheet shows verified_on. */
+  checked_on: string;
   verdict: Pair & { source: string };
   /** The peer's introduction to « D'un free à l'autre »: the scene, in a human voice. */
   intro: Pair;

@@ -432,6 +432,7 @@
     }
   ],
   "advice": {
+    "checked_on": "2026-11-16",
     "verdict": {
       "fr": "C'est la version à choisir par défaut : rien à installer, elle marche depuis Claude comme depuis un éditeur. C'est la seule qui peut dessiner dans tes fichiers. Mais l'écriture est en bêta : relis ce qu'elle produit avant de l'envoyer au client.",
       "en": "This is the default pick: nothing to install, and it works from Claude or a code editor. It is the only one that can draw in your files. But writing is in beta: review what it makes before it goes to the client.",

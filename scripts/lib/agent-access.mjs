@@ -289,6 +289,9 @@ export function validateMcpSheet(sheet, { catalogSlugs, skillSlugs } = {}) {
   if ("advice" in (sheet || {})) {
     const a = sheet.advice, sourced = (item) => isUrl(item?.source) && (item.community === undefined || typeof item.community === "boolean");
     if (!a || !isPair(a.verdict) || !isUrl(a.verdict.source)) errors.push(`${at} : advice.verdict fr/en et sa source`);
+    // R5 (04/12/2026): the day the advice was last read again against its sources; scripts/check-agent-freshness.mjs counts from it.
+    if (!DATE.test(a?.checked_on || "") || Number.isNaN(Date.parse(a.checked_on))) errors.push(`${at} : advice.checked_on, date de la dernière relecture de l'avis (AAAA-MM-JJ)`);
+    else if (DATE.test(sheet?.verified_on || "") && a.checked_on < sheet.verified_on) errors.push(`${at} : advice.checked_on avant verified_on : l'avis se relit quand les faits sont revérifiés`);
     // The peer's voice (19/11): an introduction that sets the scene, and a short title opening every tip and pitfall.
     if (!isPair(a?.intro)) errors.push(`${at} : advice.intro fr/en`);
     for (const item of [...(a?.tips ?? []), ...(a?.pitfalls ?? [])]) if (!isPair(item?.title)) errors.push(`${at} : advice, titre fr/en manquant (${item?.fr?.slice(0, 30)})`);

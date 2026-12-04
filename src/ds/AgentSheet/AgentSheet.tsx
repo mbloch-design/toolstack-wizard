@@ -41,7 +41,9 @@ const ABILITY_TAG = CONSEQUENCE;
 
 const CONTROL_ICONS = new Set(["rights", "mail", "confirm", "copy"]);
 
-export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publisher, pageUrl, reportHref, related, linkedTool, publisherLink, more }: {
+export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publisher, pageUrl, reportHref, related, linkedTool, publisherLink, more, onCopyRequest }: {
+  /** R5 (04/12/2026): told when a situation's request (1, 2, 3) is copied; the page measures, the sheet does not. */
+  onCopyRequest?: (situation: number) => void;
   /** The linked tool's card, under « L'essentiel ». */
   linkedTool?: ReactNode;
   /** The publisher's name as a link to its tool page (the byline). */
@@ -153,8 +155,8 @@ export function McpSheetView({ sheet, lang, title, logo, toolName = sheet.publis
             {advice && (
               <Chapter chapter="ask" width="wide" title={t("Ce que ça change pour toi", "What changes for you")} lead={advice ? t(`${["Zéro", "Un", "Deux", "Trois", "Quatre", "Cinq"][Math.min(advice.situations.length, 5)]} moments de ta semaine où il te fait gagner du temps.`, `${["Zero", "One", "Two", "Three", "Four", "Five"][Math.min(advice.situations.length, 5)]} moments of your week where it saves you time.`) : undefined}>
                 <ol className={styles.cards} data-count={advice.situations.length}>
-                  {advice.situations.map((situation) => (
-                    <SituationCard key={situation.ask.fr} situation={situation} lang={lang} />
+                  {advice.situations.map((situation, index) => (
+                    <SituationCard key={situation.ask.fr} situation={situation} lang={lang} onCopied={onCopyRequest && (() => onCopyRequest(index + 1))} />
                   ))}
                 </ol>
               </Chapter>
