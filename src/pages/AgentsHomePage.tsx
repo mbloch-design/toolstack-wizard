@@ -29,7 +29,7 @@ import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import mcpIndex from "@/data/agents/mcp_index.json";
 import skillsIndex from "@/data/agents/skills_index.json";
-import { skillIcon, skillPalette, cardLineOf, refinedSkillCard } from "@/pages/agentCardParts";
+import { skillIcon, skillPalette, refinedSkillCard } from "@/pages/agentCardParts";
 
 /*
  * « Outils pour l'IA » (/agents) on the hubs' template, like /tools (R4, 26/11/2026): the title alone, the filter chips and
@@ -114,12 +114,11 @@ const AgentsHomePage = () => {
       text: [card.card ? say(lang, card.card) : "", say(lang, card.summary)].filter(Boolean).join(" "), foot,
       action: <PinToolButton slug={card.host_tool} label={toolName(card.host_tool)} t={t} compact inline labelMode="icon" /> };
   };
-  // The refined cards: one concrete sentence per server or skill, written from our sheets; the facts on one small line.
-  const lineOf = (kind: "mcp" | "skills", slug: string) => cardLineOf(kind, slug, lang);
+  // The refined cards: a server's short verdict (R3), a skill's concrete request, written from our sheets; the facts on one small line.
   const refinedMcp = (card: McpCard): AgentCardData => {
     const base = mcpCard(card);
     const auth = (card.auth ?? []).filter((a) => a !== "none");
-    return { ...base, text: lineOf("mcp", card.slug) ?? base.text, refined: { publisher: card.publisher, showPublisher: !card.name.toLowerCase().includes(card.publisher.toLowerCase()) && !toolName(card.host_tool).toLowerCase().includes(card.publisher.toLowerCase()), facts: [
+    return { ...base, text: card.card ? say(lang, card.card) : say(lang, card.summary), refined: { publisher: card.publisher, showPublisher: !card.name.toLowerCase().includes(card.publisher.toLowerCase()) && !toolName(card.host_tool).toLowerCase().includes(card.publisher.toLowerCase()), facts: [
       ...(card.transport === "remote" ? [{ icon: <Cloud size={14} strokeWidth={1.5} />, label: t("En ligne", "Online") as string }] : card.transport === "local" ? [{ icon: <Laptop2 size={14} strokeWidth={1.5} />, label: t("Sur ordinateur", "On computer") as string }] : []),
       ...(card.auth === undefined ? [] : [{ icon: <Lock size={14} strokeWidth={1.5} />, label: auth.length === 0 ? t("Aucune", "None") as string : auth.includes("oauth") && auth.includes("key") ? t("Compte ou clé", "Account or key") as string : auth[0] === "oauth" ? t("Avec ton compte", "With your account") as string : t("Clé à copier", "Key to copy") as string }]),
       ...(!card.access_checked ? [] : card.access === "read" ? [{ dot: "read" as const, label: t("Lecture seule", "Read only") as string }] : card.access === "read_write" ? [{ dot: "write" as const, label: t("Peut modifier", "Can change things") as string }] : []),

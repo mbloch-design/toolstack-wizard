@@ -85,13 +85,13 @@ export const ListEmpty: Story = {
   },
 };
 
-/** The refined cards (R4): one MCP server and one skill. The publisher alone with a verified mark, one sentence that is a concrete request, a one-line foot of small facts. */
+/** The refined cards (R4): one MCP server and one skill. The publisher alone with a verified mark, one sentence (the server's short verdict, R3; the skill's concrete request), a one-line foot of small facts. */
 export const CardsRefined: Story = {
   render: (_args, context) => {
     const lang = context.globals.lang;
-    const line = (kind: "mcp" | "skills", slug: string) => (cardLines as unknown as Record<string, Record<string, { fr: string; en: string }>>)[kind][slug][lang === "en" ? "en" : "fr"];
+    const line = (kind: "skills", slug: string) => (cardLines as unknown as Record<string, Record<string, { fr: string; en: string }>>)[kind][slug][lang === "en" ? "en" : "fr"];
     const cards = [
-      { key: "notion", mark: <Logo tool={{ name: "Notion", slug: "notion" }} size={40} localOnly fallback={<Plug />} />, name: "Notion", short: "Notion", to: "/mcp/notion-mcp", by: "", text: line("mcp", "notion-mcp"),
+      { key: "notion", mark: <Logo tool={{ name: "Notion", slug: "notion" }} size={40} localOnly fallback={<Plug />} />, name: "Notion", short: "Notion", to: "/mcp/notion-mcp", by: "", text: say(lang, (mcpIndex as McpCard[]).find((card) => card.slug === "notion-mcp")!.card!),
         foot: [], refined: { publisher: "Notion", showPublisher: false, facts: [{ icon: <Cloud size={14} strokeWidth={1.5} />, label: lang === "en" ? "Online" : "En ligne" }, { icon: <Lock size={14} strokeWidth={1.5} />, label: lang === "en" ? "With your account" : "Avec ton compte" }, { dot: "write" as const, label: lang === "en" ? "Can change things" : "Peut modifier" }] } },
       { key: "docx", mark: <SkillMark icon={<FileText />} palette="sky" />, name: lang === "en" ? "Word" : "Word (docx)", to: "/skills/docx", by: "", text: line("skills", "docx"), foot: [], safety: "review" as const,
         refined: { publisher: "Anthropic", showPublisher: true, facts: [{ icon: <FileText size={14} strokeWidth={1.5} />, label: "Documents" }], marks: ["claude" as const, "chatgpt" as const] } },
@@ -106,18 +106,17 @@ export const CardsRefined: Story = {
 };
 
 /**
- * R3 (04/12/2026), to validate before it is wired: the six servers recommended on /mcp and /agents, their card saying
- * the freelancer's short verdict (`card`, 50 signs at most) instead of the example request. The other servers already
- * say it; the six would now say it too. Same card, same facts.
+ * R3 (validated by Michael, 04/12/2026): the six servers recommended on /mcp and /agents, their card saying the
+ * freelancer's short verdict (`card`, 50 signs at most), never an example request, like every other server card.
  */
 export const CardsVerdict: Story = {
-  name: "Cartes serveur avec l'avis (R3)",
+  name: "Cartes serveur avec l'avis",
   render: (_args, context) => {
     const lang = context.globals.lang;
     const servers = mcpIndex as McpCard[];
     const NAMES: Record<string, string> = { notion: "Notion", stripe: "Stripe", slack: "Slack", canva: "Canva", hubspot: "HubSpot", calendly: "Calendly" };
     const cards = ["notion-mcp", "stripe-mcp", "slack-mcp", "canva-mcp", "hubspot-mcp", "calendly-mcp"].map((slug) => servers.find((card) => card.slug === slug)!)
-      .map((card) => refinedMcpCard(card, lang, { mark: <Logo tool={{ name: NAMES[card.host_tool] ?? card.host_tool, slug: card.host_tool }} size={40} localOnly fallback={<Plug />} />, toolName: NAMES[card.host_tool] ?? card.host_tool, sibling: false, line: "verdict" }));
+      .map((card) => refinedMcpCard(card, lang, { mark: <Logo tool={{ name: NAMES[card.host_tool] ?? card.host_tool, slug: card.host_tool }} size={40} localOnly fallback={<Plug />} />, toolName: NAMES[card.host_tool] ?? card.host_tool, sibling: false }));
     return <AgentCards lang={lang} cards={cards} link={link} variant="refined" />;
   },
   play: async ({ canvasElement, globals }) => {
