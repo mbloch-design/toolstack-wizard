@@ -83,8 +83,9 @@ function Section({ kind, slug, name, account, openAuth }: { kind: ReviewKind; sl
   const visible = state.status === "ready" ? state.data : null;
   const hasMore = visible ? visible.reviews.length < visible.count && visible.reviews.length >= page * REVIEWS_PAGE : false;
   return (
+    // Nothing in the prerendered page: the block is client-only and would add ~1.5 KB to every sheet's HTML.
     <div ref={root}>
-      <Reviews lang={lang} itemName={name} state={state} signedIn={Boolean(userId)} mine={mine}
+      {near && <Reviews lang={lang} itemName={name} state={state} signedIn={Boolean(userId)} mine={mine}
         onWrite={() => openAuth("signin")}
         onSubmit={async (input: ReviewInput) => {
           const token = await account.getAccessToken();
@@ -97,7 +98,7 @@ function Section({ kind, slug, name, account, openAuth }: { kind: ReviewKind; sl
           await deleteItemReview(kind, slug, token);
           await refresh(null);
         }}
-        onMore={hasMore ? more : undefined} loadingMore={loadingMore} />
+        onMore={hasMore ? more : undefined} loadingMore={loadingMore} />}
     </div>
   );
 }
