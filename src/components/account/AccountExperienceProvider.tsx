@@ -32,6 +32,11 @@ export function useAccountExperience() {
     throw new Error("useAccountExperience requires AccountExperienceProvider");
   return value;
 }
+/** For blocks that may render outside the shell (tests, previews): null instead of throwing. */
+// eslint-disable-next-line react-refresh/only-export-components
+export function useOptionalAccountExperience() {
+  return useContext(Context);
+}
 export default function AccountExperienceProvider({
   children,
 }: {

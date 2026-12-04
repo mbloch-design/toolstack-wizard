@@ -2,10 +2,13 @@ import { normalizeOAuthAvatar } from "../src/lib/accountIdentityProfile.js";
 import type { VercelRequest, VercelResponse } from "../types/vercel-http.js";
 import { AccountApiError, accountRpcError, getAccountServiceClient, requireAccount, requireAccountsEnabled } from "./_account-auth.js";
 import { readAccountBody } from "./_account-body.js";
+import { reviewsHandler } from "./_reviews.js";
 import { AccountProfileValidationError, normalizeDisplayName, parseAccountProfile } from "../src/lib/accountProfile.js";
 
 export const config = { api: { bodyParser: false } };
 export default async function handler(req: VercelRequest, res: VercelResponse): Promise<void> {
+  // /api/reviews (avis des membres) shares this function: Vercel Hobby allows 12 and the repository has 12.
+  if (req.query?.resource === "reviews") return reviewsHandler(req, res);
   res.setHeader("Cache-Control", "no-store");
   try {
     requireAccountsEnabled();

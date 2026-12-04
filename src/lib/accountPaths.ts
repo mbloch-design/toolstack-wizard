@@ -5,7 +5,7 @@ const paths = {
   en: { signin: 'sign-in', signup: 'sign-up', callback: 'sign-in/callback', reset: 'account/reset-password', settings: 'account/settings' },
 } as const;
 export function accountPath(lang: AccountLang, kind: AccountPathKind): string { return `/${lang}/${paths[lang][kind]}`; }
-const publicPages = new Set(['', 'ma-stack', 'my-stack', 'panier', 'cart', 'tools', 'tool', 'category', 'categories', 'guides', 'guide', 'stacks', 'stack', 'comparatifs', 'comparatif', 'explorer', 'about', 'methodology', 'transparency', 'contact', 'submit', 'legal-notice', 'privacy-policy', 'terms', 'search', 'back-office']);
+const publicPages = new Set(['', 'ma-stack', 'my-stack', 'panier', 'cart', 'tools', 'tool', 'category', 'categories', 'guides', 'guide', 'stacks', 'stack', 'comparatifs', 'comparatif', 'explorer', 'about', 'methodology', 'transparency', 'contact', 'submit', 'legal-notice', 'privacy-policy', 'terms', 'search', 'back-office', 'mcp', 'skills', 'agents']);
 const transport = /^(access_token|refresh_token|provider_token|provider_refresh_token|token|token_hash|code|type|expires_in|expires_at|error|error_code|error_description|recovery)$/i;
 /** A relative, known same-origin destination. Auth transport is never navigation state. */
 export function safeAccountReturnTo(input: string | null | undefined, lang: AccountLang, origin: string): string {
