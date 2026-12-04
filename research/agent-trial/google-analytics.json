@@ -1,0 +1,25 @@
+{
+  "agent": {
+    "mcp": "official",
+    "verified_on": "2026-11-16",
+    "sources": [
+      {
+        "label": "Google for Developers — Try the Google Analytics MCP server",
+        "url": "https://developers.google.com/analytics/devguides/MCP"
+      },
+      {
+        "label": "GitHub googleanalytics/google-analytics-mcp",
+        "url": "https://github.com/googleanalytics/google-analytics-mcp"
+      }
+    ],
+    "servers": [
+      {
+        "name": "Google Analytics MCP server",
+        "transport": "local",
+        "access": "read",
+        "plan": "unknown",
+        "docs_url": "https://developers.google.com/analytics/devguides/MCP"
+      }
+    ]
+  }
+}

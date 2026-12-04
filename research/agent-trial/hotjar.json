@@ -1,0 +1,17 @@
+{
+  "agent": {
+    "mcp": "none",
+    "verified_on": "2026-11-16",
+    "sources": [
+      {
+        "label": "Contentsquare — Hotjar Free vs Contentsquare Free (« Connect your AI assistant » : — pour Hotjar)",
+        "url": "https://contentsquare.com/hotjar/free-mcp/"
+      },
+      {
+        "label": "Hotjar Documentation — recherche « MCP », aucun résultat",
+        "url": "https://help.hotjar.com/hc/en-us/search?query=MCP"
+      }
+    ],
+    "servers": []
+  }
+}
