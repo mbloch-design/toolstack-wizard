@@ -144,7 +144,7 @@ export function AiToolsGuideView({ lang, link, reportHref }: { lang: Lang; link:
           <ol className={styles.hubCards}>
             {AI_TOOLS_STEPS.map((step, index) => (
               <li key={index} className={styles.hubCard}>
-                <SkillMark icon={<span aria-hidden="true">{index + 1}</span>} palette={PALETTE[index % PALETTE.length]} />
+                <SkillMark icon={<span className={styles.guideStepNumber} aria-hidden="true">{index + 1}</span>} palette={PALETTE[index % PALETTE.length]} />
                 <h3 className={`${styles.hubCardTitle} ${styles.guideH3}`}>{say(lang, step.title)}</h3>
                 <p className={styles.hubCardText}>{say(lang, step.text)}</p>
                 {step.link && <p className={styles.hubCardText}>{link(step.link.to, linkClass(), <>{say(lang, step.link.label)}<LinkArrow shown /></>)}</p>}

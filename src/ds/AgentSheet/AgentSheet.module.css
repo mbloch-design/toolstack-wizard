@@ -2081,10 +2081,8 @@
 .filterCount {
   margin-left: var(--tt-space-2);
   color: var(--tt-brand);
-  font: var(--tt-note-font);
-  font-size: var(--tt-count-small);
-  font-weight: var(--tt-w-caps);
-  letter-spacing: var(--tt-note-tracking);
+  font: var(--tt-tag-chip-font);
+  letter-spacing: var(--tt-tag-chip-tracking);
   font-variant-numeric: tabular-nums;
   vertical-align: baseline;
 }
@@ -3597,6 +3595,7 @@
 .timelineDate {
   color: var(--tt-ink);
   font: var(--tt-title-m-font);
+  letter-spacing: var(--tt-title-m-tracking);
 }
 
 .timelineText {
@@ -3665,6 +3664,7 @@
   max-width: 680px;
   color: var(--tt-ink);
   font: var(--tt-quote-font);
+  letter-spacing: var(--tt-text-tracking);
 }
 
 .glossaryFacts {
@@ -3711,4 +3711,10 @@
 
 @container (max-width: 640px) {
   [data-agent-sheet="ai-tools-guide"] .sourcesTitle { font: var(--tt-title-h2-font); }
+}
+
+/* The step's number in its mark: the card titles' face, not the browser's default serif. */
+.guideStepNumber {
+  font: var(--tt-card-name-font);
+  letter-spacing: var(--tt-card-name-tracking);
 }
