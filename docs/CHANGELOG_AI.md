@@ -18,6 +18,11 @@
 - Le bloc ne s'écrit pas dans les pages pré-générées (rendu seulement à l'approche, côté navigateur) : rendu au chargement, il ajoutait ~1,5 Kio à chaque fiche et la CI (comptes activés) mesurait 874,3 MiB, au-delà du plafond. Corrigé : 852,9 MiB en local avec `VITE_STACK_ACCOUNT_ENABLED=true`. Comptes éteints, le build passe de 855,9 à 856,3 MiB (composant et styles dans les fichiers partagés) : plafond relevé à 858,5 MiB.
 - À distinguer de l'avis éditorial (« Notre avis », `card`).
 
+## 2026-12-04 · Roadmap · état des jalons de l'axe agents
+
+- `docs/ROADMAP.md` : R1, R2 et R4 marqués publiés sur `main` (PR #14 fusionnée le 04/12/2026), ligne « Axe agents et MCP » du suivi réécrite, R3 désigné comme prochaine étape.
+- Les lots du tableau de suivi R3/R7 et R5/R6 deviennent « Ma stack R3/R7 » et « Ma stack R5/R6 », pour ne plus se confondre avec les R1 à R6 de l'axe agents.
+
 ## 2026-12-02 · Axe MCP · R4 : les fiches skills et MCP sur un seul modèle, avec garde-fous (branche `claude/r4-skills-676f97`, non poussée)
 
 - Modèle commun : ordre narratif, panneau « L'essentiel » en 4 questions, tableau des autorisations (une ligne par type d'action, repli en liste dense avec identifiants copiables), « Mes N astuces », « Si ça ne marche pas », Source en deux groupes ; dates, typographie et redites traitées sur Word et Notion.
