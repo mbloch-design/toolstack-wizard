@@ -43,7 +43,7 @@ export function footerContent(lang: Lang) {
     { label: t(lang, "Mentions légales", "Legal notice"), to: `${prefix}/legal-notice` },
     { label: t(lang, "Confidentialité", "Privacy"), to: `${prefix}/privacy-policy` },
     { label: t(lang, "CGV", "Terms"), to: `${prefix}/terms` },
-    { label: t(lang, "Gérer les cookies", "Manage cookies"), onClick: () => undefined },
+    { label: t(lang, "Préférences cookies", "Cookie preferences"), onClick: () => undefined },
   ];
   const languages: FooterLanguage[] = (["fr", "en"] as const).map((code) => ({
     code, label: code === "fr" ? "Français" : "English", to: `/${code}/guides`, current: code === lang,

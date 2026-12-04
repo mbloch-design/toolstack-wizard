@@ -110,7 +110,7 @@ const Footer = () => {
         { label: t("Mentions légales", "Legal notice"), to: `${prefix}/legal-notice` },
         { label: t("Confidentialité", "Privacy"), to: `${prefix}/privacy-policy` },
         { label: t("CGV", "Terms"), to: `${prefix}/terms` },
-        { label: t("Gérer les cookies", "Manage cookies"), onClick: openCookiePreferences },
+        { label: t("Préférences cookies", "Cookie preferences"), onClick: openCookiePreferences },
       ]}
       languagesLabel={t("Langue", "Language")}
       languageIcon={<Languages />}
