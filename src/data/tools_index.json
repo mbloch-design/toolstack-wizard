@@ -60875,18 +60875,18 @@
     "shortDescription": "Application de bureau (Linux/macOS/Windows) qui bascule l'entrée vidéo d'un moniteur compatible DDC/CI par simple clic, et transfère texte et fichiers entre plusieurs ordinateurs sans configuration réseau ni pare-feu.",
     "shortDescriptionEn": "Desktop application (Linux/macOS/Windows) that switches a DDC/CI-compatible monitor's video input with a single click, and transfers text and files between computers with no network or firewall configuration needed.",
     "pricing": {
-      "free": "Pas de plan gratuit permanent. Essai d'un mois, carte bancaire requise, résiliable depuis le compte.",
-      "paid": "5,95 $/mois, formule unique."
+      "free": "Pas de plan gratuit permanent. Essai d'un mois sans carte bancaire, résiliable depuis le compte.",
+      "paid": "2,95 $/mois, formule unique."
     },
     "pricingEn": {
-      "free": "No permanent free plan. One-month trial, credit card required upfront, cancellable from the account.",
-      "paid": "$5.95/month, single plan."
+      "free": "No permanent free plan. One-month trial with no credit card required, cancellable from the account.",
+      "paid": "$2.95/month, single plan."
     },
-    "defaultMonthlyPrice": 5.11,
-    "compareMonthlyPrice": 5.11,
+    "defaultMonthlyPrice": 2.53,
+    "compareMonthlyPrice": 2.53,
     "nativePrices": [
       {
-        "amount": 5.95,
+        "amount": 2.95,
         "currency": "USD",
         "period": "monthly"
       }
