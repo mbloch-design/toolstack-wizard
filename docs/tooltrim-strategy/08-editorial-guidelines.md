@@ -31,6 +31,7 @@
 - Toujours tutoyer : "tu", "ton", "ta stack", "tes outils"
 - Jamais "vous" ni "votre" dans le contenu éditorial
 - Exception : communications légales ou formulaires officiels
+- Confirmé par Michael le 25/11/2026. Les articles publiés vouvoient encore en majorité (`src/data/posts-fr.json`) : ils passent au tutoiement à leur prochaine révision.
 
 ### Ce qu'on dit / ce qu'on ne dit pas
 
