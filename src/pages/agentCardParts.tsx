@@ -18,8 +18,8 @@ const CATEGORY_MARK: Record<string, { icon: ReactNode; palette: "sky" | "mint" |
 export const skillIcon = (skill: Pick<SkillCard, "slug" | "category">): ReactNode => CATEGORY_MARK[skill.category ?? ""]?.icon ?? <FileText />;
 export const skillPalette = (skill: Pick<SkillCard, "slug" | "category">) => CATEGORY_MARK[skill.category ?? ""]?.palette ?? "sky";
 
-/** The one sentence of a card (a request the freelancer can make), from research/agents/card-lines.json. */
-export const cardLineOf = (kind: "mcp" | "skills", slug: string, lang: Lang) => (cardLines as unknown as Record<string, Record<string, { fr: string; en: string }>>)[kind][slug]?.[lang === "en" ? "en" : "fr"];
+/** The one sentence of a skill's card (a request the freelancer can make), from research/agents/card-lines.json. A server's card says its short verdict instead (R3). */
+export const cardLineOf = (kind: "skills", slug: string, lang: Lang) => (cardLines as unknown as Record<string, Record<string, { fr: string; en: string }>>)[kind]?.[slug]?.[lang === "en" ? "en" : "fr"];
 
 const CATEGORY_LABEL: Record<string, [string, string]> = { documents: ["Documents", "Documents"], finance: ["Paiements", "Payments"], "nocode-web": ["Sites web", "Websites"], "design-tools": ["Design", "Design"], automation: ["Automatisation", "Automation"], analytics: ["Données", "Data"], organization: ["Rédaction", "Writing"] };
 
@@ -39,14 +39,15 @@ export function refinedSkillCard(skill: SkillCard, lang: Lang): AgentCardData {
   };
 }
 
-/** The refined card of an MCP server (publisher, one request, hosting, sign-in, what it can change), the same on /agents and on the MCP hub. */
+/** The refined card of an MCP server (publisher, the short verdict, hosting, sign-in, what it can change), the same on /agents and on the MCP hub. */
 export function refinedMcpCard(card: McpCard, lang: Lang, o: { mark: ReactNode; toolName: string; sibling: boolean; action?: ReactNode }): AgentCardData {
   const en = lang === "en";
   const auth = (card.auth ?? []).filter((a) => a !== "none");
   const name = serverName(card, o.toolName, o.sibling, lang);
   return {
     key: card.slug, mark: o.mark, name, to: `/mcp/${card.slug}`, by: en ? `By ${card.publisher} · Official` : `Par ${card.publisher} · Officiel`,
-    text: cardLineOf("mcp", card.slug, lang) ?? (card.card ? say(lang, card.card) : say(lang, card.summary)), foot: [],
+    // R3 (Michael, 04/12/2026): the freelancer's short verdict (`card`, 50 signs), never an example request.
+    text: card.card ? say(lang, card.card) : say(lang, card.summary), foot: [],
     ...(o.action ? { action: o.action } : {}),
     refined: { publisher: card.publisher, showPublisher: !card.name.toLowerCase().includes(card.publisher.toLowerCase()) && !o.toolName.toLowerCase().includes(card.publisher.toLowerCase()), facts: [
       ...(card.transport === "remote" ? [{ icon: <Cloud size={14} strokeWidth={1.5} />, label: en ? "Online" : "En ligne" }] : card.transport === "local" ? [{ icon: <Laptop2 size={14} strokeWidth={1.5} />, label: en ? "On computer" : "Sur ordinateur" }] : []),

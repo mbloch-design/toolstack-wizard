@@ -10,7 +10,9 @@ import skillsIndex from "@/data/agents/skills_index.json";
 import cardLines from "@/data/agents/card_lines.json";
 import Logo from "../Logo/Logo";
 import { Cloud, FileText, Lock, Plug } from "@/lib/icons";
-import type { SkillSheet } from "@/lib/agents";
+import { say, typo, type McpCard, type SkillSheet } from "@/lib/agents";
+import mcpIndex from "@/data/agents/mcp_index.json";
+import { refinedMcpCard } from "@/pages/agentCardParts";
 
 // R4 (26/11/2026): the skills section's guides on the sheets' chapters and cards: the entry page, a need, a vendor's guide.
 const meta: Meta<typeof AiToolsGuideView> = {
@@ -83,13 +85,13 @@ export const ListEmpty: Story = {
   },
 };
 
-/** The refined cards (R4): one MCP server and one skill. The publisher alone with a verified mark, one sentence that is a concrete request, a one-line foot of small facts. */
+/** The refined cards (R4): one MCP server and one skill. The publisher alone with a verified mark, one sentence (the server's short verdict, R3; the skill's concrete request), a one-line foot of small facts. */
 export const CardsRefined: Story = {
   render: (_args, context) => {
     const lang = context.globals.lang;
-    const line = (kind: "mcp" | "skills", slug: string) => (cardLines as unknown as Record<string, Record<string, { fr: string; en: string }>>)[kind][slug][lang === "en" ? "en" : "fr"];
+    const line = (kind: "skills", slug: string) => (cardLines as unknown as Record<string, Record<string, { fr: string; en: string }>>)[kind][slug][lang === "en" ? "en" : "fr"];
     const cards = [
-      { key: "notion", mark: <Logo tool={{ name: "Notion", slug: "notion" }} size={40} localOnly fallback={<Plug />} />, name: "Notion", short: "Notion", to: "/mcp/notion-mcp", by: "", text: line("mcp", "notion-mcp"),
+      { key: "notion", mark: <Logo tool={{ name: "Notion", slug: "notion" }} size={40} localOnly fallback={<Plug />} />, name: "Notion", short: "Notion", to: "/mcp/notion-mcp", by: "", text: say(lang, (mcpIndex as McpCard[]).find((card) => card.slug === "notion-mcp")!.card!),
         foot: [], refined: { publisher: "Notion", showPublisher: false, facts: [{ icon: <Cloud size={14} strokeWidth={1.5} />, label: lang === "en" ? "Online" : "En ligne" }, { icon: <Lock size={14} strokeWidth={1.5} />, label: lang === "en" ? "With your account" : "Avec ton compte" }, { dot: "write" as const, label: lang === "en" ? "Can change things" : "Peut modifier" }] } },
       { key: "docx", mark: <SkillMark icon={<FileText />} palette="sky" />, name: lang === "en" ? "Word" : "Word (docx)", to: "/skills/docx", by: "", text: line("skills", "docx"), foot: [], safety: "review" as const,
         refined: { publisher: "Anthropic", showPublisher: true, facts: [{ icon: <FileText size={14} strokeWidth={1.5} />, label: "Documents" }], marks: ["claude" as const, "chatgpt" as const] } },
@@ -100,6 +102,35 @@ export const CardsRefined: Story = {
     await expect(canvasElement.querySelectorAll("li[data-refined]")).toHaveLength(2);
     // French typography: no plain space before « : » or inside the guillemets in what the cards say.
     if (globals.lang !== "en") for (const line of canvasElement.querySelectorAll("p[class*=agentCardLine]")) await expect(line.textContent).not.toMatch(/ [:;?!»]|« /);
+  },
+};
+
+/**
+ * R3 (validated by Michael, 04/12/2026): the six servers recommended on /mcp and /agents, their card saying the
+ * freelancer's short verdict (`card`, 50 signs at most), never an example request, like every other server card.
+ */
+export const CardsVerdict: Story = {
+  name: "Cartes serveur avec l'avis",
+  render: (_args, context) => {
+    const lang = context.globals.lang;
+    const servers = mcpIndex as McpCard[];
+    const NAMES: Record<string, string> = { notion: "Notion", stripe: "Stripe", slack: "Slack", canva: "Canva", hubspot: "HubSpot", calendly: "Calendly" };
+    const cards = ["notion-mcp", "stripe-mcp", "slack-mcp", "canva-mcp", "hubspot-mcp", "calendly-mcp"].map((slug) => servers.find((card) => card.slug === slug)!)
+      .map((card) => refinedMcpCard(card, lang, { mark: <Logo tool={{ name: NAMES[card.host_tool] ?? card.host_tool, slug: card.host_tool }} size={40} localOnly fallback={<Plug />} />, toolName: NAMES[card.host_tool] ?? card.host_tool, sibling: false }));
+    return <AgentCards lang={lang} cards={cards} link={link} variant="refined" />;
+  },
+  play: async ({ canvasElement, globals }) => {
+    const lang = globals.lang === "en" ? "en" : "fr";
+    const lines = [...canvasElement.querySelectorAll<HTMLElement>("p[class*=agentCardLine]")];
+    await expect(lines).toHaveLength(6);
+    const verdicts = (mcpIndex as McpCard[]).filter((card) => card.card).map((card) => (lang === "en" ? say(lang, card.card!) : typo(say(lang, card.card!))).replace(/\s/g, " "));
+    for (const line of lines) {
+      const text = (line.textContent ?? "").replace(/\s/g, " ");
+      // The verdict, not the request: no « Demande … », and the sentence is the server's own `card`, whole.
+      await expect(text).not.toMatch(/^(Demande|Ask) /);
+      await expect(verdicts).toContain(text);
+      await expect(text.length).toBeLessThanOrEqual(50);
+    }
   },
 };
 

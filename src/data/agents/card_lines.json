@@ -1,30 +1,4 @@
 {
-  "mcp": {
-    "notion-mcp": {
-      "fr": "Demande « résume mes notes de Dupont » : Claude les lit dans Notion.",
-      "en": "Ask “summarise my Dupont notes”: Claude reads them in Notion."
-    },
-    "stripe-mcp": {
-      "fr": "Demande « mes factures impayées » : Claude les liste dans Stripe.",
-      "en": "Ask “my unpaid invoices”: Claude lists them in Stripe."
-    },
-    "slack-mcp": {
-      "fr": "Demande « les messages de Dupont hier » : Claude les lit dans Slack.",
-      "en": "Ask “Dupont's messages yesterday”: Claude reads them in Slack."
-    },
-    "canva-mcp": {
-      "fr": "Demande « une couverture pour Dupont » : Claude la crée dans Canva.",
-      "en": "Ask “a cover for Dupont”: Claude creates it in Canva."
-    },
-    "hubspot-mcp": {
-      "fr": "Demande « note le résumé de mon appel » : Claude l'ajoute à HubSpot.",
-      "en": "Ask “note the summary of my call”: Claude adds it to HubSpot."
-    },
-    "google-analytics-mcp": {
-      "fr": "Demande « le trafic de mon site en octobre » : Claude lit Analytics.",
-      "en": "Ask “my site traffic in October”: Claude reads Analytics."
-    }
-  },
   "skills": {
     "docx": {
       "fr": "Demande « une proposition pour Dupont » : Claude te rend un Word.",

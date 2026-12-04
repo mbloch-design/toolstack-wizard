@@ -465,11 +465,15 @@ export function safetyLevel(analysis, audits) {
   return "safe";
 }
 
-/** R4: the one sentence of a card, a concrete request the freelancer can make, for a server or a skill that exists. */
+/**
+ * R4: the one sentence of a skill's card, a concrete request the freelancer can make, for a skill that exists. A server's
+ * card says the short verdict (`card` of its sheet) instead (R3, Michael, 04/12/2026): no request line for a server.
+ */
 export function validateCardLines(table, servers, skills) {
   const errors = [];
-  const sets = { mcp: new Set(servers.map((s) => s.slug)), skills: new Set(skills.map((s) => s.slug)) };
-  for (const kind of ["mcp", "skills"]) for (const [slug, line] of Object.entries(table?.[kind] ?? {})) {
+  if (table && "mcp" in table) errors.push("card-lines mcp : une carte serveur dit l'avis court (`card` de sa fiche), pas une demande (R3, 04/12/2026)");
+  const sets = { skills: new Set(skills.map((s) => s.slug)) };
+  for (const kind of ["skills"]) for (const [slug, line] of Object.entries(table?.[kind] ?? {})) {
     if (!sets[kind].has(slug)) errors.push(`card-lines ${kind} : fiche inconnue (${slug})`);
     else if (!isPair(line) || [line.fr, line.en].some((text) => text.length > 95 || !/[«“]/.test(text))) errors.push(`card-lines ${slug} : une phrase fr/en de 95 signes au plus, avec une demande entre guillemets`);
   }
