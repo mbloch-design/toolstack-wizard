@@ -174,3 +174,40 @@ export function comparisonJsonLd(input: ComparisonJsonLdInput): Record<string, u
 export function comparisonJsonLdScript(input: ComparisonJsonLdInput): string {
   return JSON.stringify(comparisonJsonLd(input)).replace(/</g, "\\u003c");
 }
+
+/** Longueur au-delà de laquelle Google tronque la description dans ses résultats. */
+const META_DESCRIPTION_MAX = 160;
+
+const META_DESCRIPTION_SUFFIX: Record<Lang, string> = {
+  fr: " Prix vérifiés et verdict ToolTrim.",
+  en: " Verified prices and ToolTrim verdict.",
+};
+
+/**
+ * Description (balise meta, og:description et JSON-LD) d'un comparatif, la même
+ * pour le prérendu et pour le client.
+ *
+ * Avant le 04/12/2026, le prérendu écrivait la même phrase pour les 81 duels
+ * (« Comparatif X vs Y : fonctionnalités, prix réels et verdict selon
+ * tooltrim.com… ») et le client la remplaçait par une autre à l'hydratation.
+ * Google affichait donc 81 extraits identiques. La phrase vient maintenant du
+ * résumé rédigé pour chaque duel (`summary` / `summaryEn` dans
+ * `src/data/comparisons.ts`), complété par la promesse ToolTrim quand la place
+ * le permet.
+ */
+export function comparisonMetaDescription(input: {
+  lang: string;
+  toolAName: string;
+  toolBName: string;
+  summary: string;
+}): string {
+  const lang: Lang = input.lang === "en" ? "en" : "fr";
+  const label = `${input.toolAName} vs ${input.toolBName}`;
+  const summary = input.summary.trim();
+  // Un résumé qui porte déjà ses deux-points (« CRM pour petite équipe : … »)
+  // en aurait deux d'affilée : on sépare alors le duel par un point.
+  const separator = summary.includes(":") ? "." : lang === "fr" ? " :" : ":";
+  const lead = `${label}${separator} ${summary}`;
+  const withSuffix = `${lead}${META_DESCRIPTION_SUFFIX[lang]}`;
+  return withSuffix.length <= META_DESCRIPTION_MAX ? withSuffix : lead;
+}

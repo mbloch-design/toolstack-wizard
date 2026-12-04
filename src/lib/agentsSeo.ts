@@ -200,7 +200,18 @@ export function serverSeo(sheet: ServerInput, lang: Lang, hasSibling: boolean): 
   return { title, description, url, jsonLd, trail, ...(sheet.og_image ? { ogImage: `${AGENTS_SEO_BASE}${sheet.og_image}` } : {}) };
 }
 
-type SkillInput = Pick<SkillSheet, "slug" | "name" | "publisher" | "display_name" | "meta_description" | "summary">;
+type SkillInput = Pick<SkillSheet, "slug" | "name" | "publisher" | "display_name" | "meta_description" | "summary"> &
+  Partial<Pick<SkillSheet, "agents" | "works_with" | "verified_on" | "checked_on" | "analysis" | "metrics" | "docs_url">>;
+
+/**
+ * The assistant people type next to a skill's name (« skill Word Claude »): Claude when the skill works in the Claude
+ * app, Claude Code when it needs that coding tool, nothing when neither is documented.
+ */
+export function skillAssistant(skill: Pick<SkillInput, "agents" | "works_with">): string | undefined {
+  if (skill.works_with?.includes("claude_web")) return "Claude";
+  if (skill.agents?.includes("claude-code")) return "Claude Code";
+  return undefined;
+}
 
 /** Cut at a word under `max` signs, with an ellipsis. */
 const clip = (text: string, max: number) => {
@@ -211,9 +222,12 @@ const clip = (text: string, max: number) => {
 
 export function skillSeo(skill: SkillInput, lang: Lang): AgentsSeo {
   const name = skill.display_name ? pick(lang, skill.display_name) : skill.name;
+  // 04/12/2026: the assistant goes in the title, as people search it (« skill Word Claude », « Figma skill Claude
+  // Code »). Longest first; the old wording stays as the fallback when the name is long.
+  const asst = skillAssistant(skill);
   const title = firstFit(lang === "en"
-    ? [`${name}: official ${skill.publisher} skill`, `${name}: ${skill.publisher} skill`, name]
-    : [`${name} : skill officiel ${skill.publisher}`, `${name} : skill ${skill.publisher}`, name]);
+    ? [...(asst ? [`${name}: official ${skill.publisher} skill for ${asst}`, `${name}: ${skill.publisher} skill for ${asst}`, `${name}: skill for ${asst}`] : []), `${name}: official ${skill.publisher} skill`, `${name}: ${skill.publisher} skill`, name]
+    : [...(asst ? [`${name} : skill officiel ${skill.publisher} pour ${asst}`, `${name} : skill ${skill.publisher} pour ${asst}`, `${name} : skill pour ${asst}`] : []), `${name} : skill officiel ${skill.publisher}`, `${name} : skill ${skill.publisher}`, name]);
   // Without its own snippet, a template from the summary, kept within 120 to 155 signs.
   let description = skill.meta_description ? pick(lang, skill.meta_description) : "";
   if (!description) {
@@ -224,7 +238,20 @@ export function skillSeo(skill: SkillInput, lang: Lang): AgentsSeo {
   }
   const url = `${AGENTS_SEO_BASE}/${lang}/skills/${skill.slug}`;
   const trail = agentsTrail(lang, "skills", name);
-  const jsonLd = { "@context": "https://schema.org", "@graph": [breadcrumbLd(lang, trail, url)] };
+  // 04/12/2026: the skill as an application, like the server sheets (it had only its trail): its publisher, the date
+  // ToolTrim last checked it, its licence, and its documentation, facts the sheet shows. No rating:
+  // the ToolTrim grade is a safety analysis, not a review, and member reviews are not in the prerendered page.
+  const modified = skill.checked_on ?? skill.analysis?.checked_on ?? skill.verified_on;
+  const licence = skill.analysis?.license?.id;
+  const application = {
+    "@type": "SoftwareApplication", name, ...(name !== skill.name ? { alternateName: skill.name } : {}), description, url, inLanguage: lang,
+    applicationCategory: "DeveloperApplication", applicationSubCategory: two(lang, "Skill pour assistant IA", "AI assistant skill"),
+    publisher: { "@type": "Organization", name: skill.publisher },
+    ...(modified ? { dateModified: modified } : {}),
+    ...(licence && licence !== "unknown" && /^[A-Za-z0-9.+-]+$/.test(licence) ? { license: `https://spdx.org/licenses/${licence}.html` } : {}),
+    ...(skill.docs_url ? { softwareHelp: { "@type": "CreativeWork", url: skill.docs_url } } : {}),
+  };
+  const jsonLd = { "@context": "https://schema.org", "@graph": [application, breadcrumbLd(lang, trail, url)] };
   return { title, description, url, jsonLd, trail };
 }
 

@@ -18,7 +18,7 @@ import { hasEditorialSubstance } from "./src/lib/editorialSubstance";
 import { isToolSubpageIndexable } from "./src/lib/toolSubpageSeo";
 import { fitBrandedTitle } from "./src/lib/seoTitle";
 import { AGENT_SHEET_JSONLD_ID, AGENTS_JSONLD_ID, agentsIndexSeo, serverSeo, skillGuideSeo, skillSeo, aiToolsGuideSeo, type AgentsSeo } from "./src/lib/agentsSeo";
-import { comparisonJsonLdScript } from "./src/lib/comparisonSchema";
+import { comparisonJsonLdScript, comparisonMetaDescription } from "./src/lib/comparisonSchema";
 import {
   appCategoryFor,
   buildToolOffersFor,
@@ -2116,9 +2116,14 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
             const title = isFr
               ? fitBrandedTitle(`${label} : comparatif 2026`)
               : fitBrandedTitle(`${label}: comparison 2026`);
-            const description = isFr
-              ? `Comparatif ${label} : fonctionnalités, prix réels et verdict selon tooltrim.com. Quel outil choisir pour votre stack freelance en 2026 ?`
-              : `${label} comparison: features, real pricing and verdict by tooltrim.com. Which tool should you choose for your freelance stack in 2026?`;
+            // Même phrase que le client (src/lib/comparisonSchema.ts) : un résumé
+            // rédigé par duel, au lieu d'un modèle identique sur les 81 pages.
+            const description = comparisonMetaDescription({
+              lang,
+              toolAName: toolA.name,
+              toolBName: toolB.name,
+              summary: isFr ? comp.summary : comp.summaryEn,
+            });
             const url = `${BASE}/${lang}/comparatif/${comp.slugPair}`;
             const frUrl = `${BASE}/fr/comparatif/${comp.slugPair}`;
             const enUrl = `${BASE}/en/comparatif/${comp.slugPair}`;

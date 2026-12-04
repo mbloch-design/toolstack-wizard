@@ -13,7 +13,7 @@ import { COMPARISON_SLUG_REDIRECTS, FEATURED_COMPARISONS as COMPARISONS } from "
 import { BATTLE_COMPARISON_DATA, type BattleComparisonSlug } from "@/data/comparisonBattles";
 import { trackEvent } from "@/lib/analytics";
 import { comparisonPriceDisplay, comparisonPriceText } from "@/lib/comparisonPricing";
-import { comparisonJsonLd } from "@/lib/comparisonSchema";
+import { comparisonJsonLd, comparisonMetaDescription } from "@/lib/comparisonSchema";
 import { pilotComparisonGuides } from "@/data/comparisonDecisionGuidesPilot";
 import { fitBrandedTitle } from "@/lib/seoTitle";
 
@@ -2038,11 +2038,16 @@ const ComparePageContent = () => {
           ? (battleDataForSeo.comparison.decisionSummary || battleDataForSeo.comparison.mainDifference)
           : (battleDataForSeo.comparison.decisionSummary || battleDataForSeo.comparison.mainDifference))
       : (lang === "fr" ? "Deux logiques différentes, un seul bon choix selon ton usage." : "Two different logics, one right choice for your use case."));
-    const affiliateSummary = affiliateComparisonGuides[slugPair || '']
-      ? COMPARISONS.find(pair => pair.slugPair === slugPair)
-      : undefined;
-    const desc = affiliateSummary
-      ? `${toolA.name} vs ${toolB.name} : ${lang === 'fr' ? affiliateSummary.summary : affiliateSummary.summaryEn}`
+    // Même phrase que le prérendu (vite.config.ts) pour les duels publiés : le
+    // client ne réécrit plus à l'hydratation ce que Google a lu.
+    const featuredPair = COMPARISONS.find(pair => pair.slugPair === pairSlug);
+    const desc = featuredPair
+      ? comparisonMetaDescription({
+          lang,
+          toolAName: toolA.name,
+          toolBName: toolB.name,
+          summary: lang === "fr" ? featuredPair.summary : featuredPair.summaryEn,
+        })
       : lang === "fr"
       ? `${toolA.name} vs ${toolB.name} : ${decisionLine} Prix réels, verdict ToolTrim et critères de décision.`
       : `${toolA.name} vs ${toolB.name}: ${decisionLine} Real pricing, ToolTrim verdict and decision criteria.`;
