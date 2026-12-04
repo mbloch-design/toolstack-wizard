@@ -40,13 +40,16 @@ export function refinedSkillCard(skill: SkillCard, lang: Lang): AgentCardData {
 }
 
 /** The refined card of an MCP server (publisher, one request, hosting, sign-in, what it can change), the same on /agents and on the MCP hub. */
-export function refinedMcpCard(card: McpCard, lang: Lang, o: { mark: ReactNode; toolName: string; sibling: boolean; action?: ReactNode }): AgentCardData {
+export function refinedMcpCard(card: McpCard, lang: Lang, o: { mark: ReactNode; toolName: string; sibling: boolean; action?: ReactNode;
+  /** R3 (04/12/2026), to validate in Storybook before it is wired: the card says the short verdict (`card`, 50 signs) instead of the request. */
+  line?: "request" | "verdict" }): AgentCardData {
   const en = lang === "en";
+  const verdict = card.card ? say(lang, card.card) : undefined;
   const auth = (card.auth ?? []).filter((a) => a !== "none");
   const name = serverName(card, o.toolName, o.sibling, lang);
   return {
     key: card.slug, mark: o.mark, name, to: `/mcp/${card.slug}`, by: en ? `By ${card.publisher} · Official` : `Par ${card.publisher} · Officiel`,
-    text: cardLineOf("mcp", card.slug, lang) ?? (card.card ? say(lang, card.card) : say(lang, card.summary)), foot: [],
+    text: (o.line === "verdict" ? verdict : cardLineOf("mcp", card.slug, lang)) ?? verdict ?? say(lang, card.summary), foot: [],
     ...(o.action ? { action: o.action } : {}),
     refined: { publisher: card.publisher, showPublisher: !card.name.toLowerCase().includes(card.publisher.toLowerCase()) && !o.toolName.toLowerCase().includes(card.publisher.toLowerCase()), facts: [
       ...(card.transport === "remote" ? [{ icon: <Cloud size={14} strokeWidth={1.5} />, label: en ? "Online" : "En ligne" }] : card.transport === "local" ? [{ icon: <Laptop2 size={14} strokeWidth={1.5} />, label: en ? "On computer" : "Sur ordinateur" }] : []),
