@@ -78,19 +78,36 @@ jobs:
       - name: Diff hygiene
         run: git diff --check
 
+  # Public flags off: the site as visitors get it today.
   build:
-    name: Build site (${{ matrix.flags }})
+    name: Build site (public)
     runs-on: ubuntu-24.04
     timeout-minutes: 20
-    strategy:
-      matrix:
-        include:
-          # Public flags off: the site as visitors get it today.
-          - flags: public
-            account: "false"
-          # Account flags on: the build the enabled-account hydration test needs.
-          - flags: accounts
-            account: "true"
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Build
+        run: npm run build
+      - name: Share the generated site
+        uses: actions/upload-artifact@v6
+        with:
+          name: site-public
+          path: |
+            dist/
+            dist-ssr/
+          retention-days: 1
+          if-no-files-found: error
+          include-hidden-files: true
+
+  # Account flags on: the build the enabled-account hydration test needs.
+  build-accounts:
+    name: Build site (accounts)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -101,13 +118,13 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          VITE_STACK_ACCOUNT_ENABLED: ${{ matrix.account == 'true' && 'true' || '' }}
-          VITE_ACCOUNT_GOOGLE_ENABLED: ${{ matrix.account == 'true' && 'true' || '' }}
-          VITE_ACCOUNT_GITHUB_ENABLED: ${{ matrix.account == 'true' && 'true' || '' }}
+          VITE_STACK_ACCOUNT_ENABLED: "true"
+          VITE_ACCOUNT_GOOGLE_ENABLED: "true"
+          VITE_ACCOUNT_GITHUB_ENABLED: "true"
       - name: Share the generated site
         uses: actions/upload-artifact@v6
         with:
-          name: site-${{ matrix.flags }}
+          name: site-accounts
           path: |
             dist/
             dist-ssr/
@@ -234,7 +251,7 @@ jobs:
 
   accounts-hydration:
     name: Enabled-account hydration
-    needs: build
+    needs: build-accounts
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -320,7 +337,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # The section audit (about 15 minutes on one runner) is split in three.
+        # The section audit (about 15 minutes on one runner) is split in three, test by test.
         shard: [1, 2, 3]
 
     steps:
@@ -352,7 +369,7 @@ jobs:
         run: npm run audit:rubrique:text
       - name: Agents section audit (structure, axe), part ${{ matrix.shard }} of 3
         if: steps.scope.outputs.audit == 'true'
-        run: npx playwright test -c playwright.rubrique.config.ts --shard=${{ matrix.shard }}/3
+        run: npx playwright test -c playwright.rubrique.config.ts --fully-parallel --shard=${{ matrix.shard }}/3
       - name: Captures of the 7 pages at 390, 900 and 1280 (FR and EN)
         if: matrix.shard == 1
         run: npx playwright test -c playwright.rubrique.config.ts -g "capture"
