@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "mcp": "official",
+    "verified_on": "2026-11-16",
+    "sources": [
+      {
+        "label": "Ahrefs for Developers — What is Ahrefs MCP",
+        "url": "https://docs.ahrefs.com/en/mcp/docs/introduction"
+      },
+      {
+        "label": "Ahrefs Help — Getting started with Ahrefs MCP",
+        "url": "https://help.ahrefs.com/en/articles/13913559-getting-started-with-ahrefs-mcp"
+      }
+    ],
+    "servers": [
+      {
+        "name": "Ahrefs MCP",
+        "transport": "remote",
+        "auth": [
+          "oauth",
+          "key"
+        ],
+        "plan": "paid",
+        "plan_note": "Forfaits payants à partir de Lite ; chaque appel consomme des unités API du quota mensuel du forfait.",
+        "plan_note_en": "Paid plans from Lite up; each call uses API units from the plan's monthly allowance.",
+        "docs_url": "https://docs.ahrefs.com/en/mcp/docs/introduction"
+      }
+    ]
+  }
+}
