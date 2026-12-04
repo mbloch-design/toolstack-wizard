@@ -1,21 +1,20 @@
 import { useLocation } from "react-router-dom";
-import { Link } from "@/lib/routerLinks";
-import { ArrowRight } from "@/lib/icons";
-import logoToolTrim from "@/assets/logo-tooltrim.svg";
+import { Languages } from "@/lib/icons";
 import { useLang } from "@/hooks/useLang";
 import { openCookiePreferences } from "@/lib/analyticsConsent";
 import { getLanguageSwitchPath } from "@/lib/seo";
 import FooterTrim from "@/components/FooterTrim";
+import { RouterLink } from "@/components/v2shell/ShellMenuBody";
+import SiteFooter, { FooterActionArrow, footerActionAttrs, type FooterBadge, type FooterGroup } from "@/ds/Footer/Footer";
+import { Link } from "@/lib/routerLinks";
 
 /**
- * Directory badges, kept in the prerendered HTML: directories check that
- * their badge and link are on the page. One image each (8 Oct 2026): the
- * footer is always light, so the dark variants never showed, and they
- * doubled the badges' weight on 13,000+ pages. `rel` is kept per badge as
- * agreed with each directory.
+ * Directory badges, kept in the prerendered HTML of the home page: directories check that their badge and link are on
+ * the page they list (the home page). One image each (8 Oct 2026). Off every other page since 04/12/2026: they were
+ * 65 % of the footer's HTML (5.9 KB of 9 KB) on 13,000+ prerendered pages. `rel` is kept per badge as agreed with each
+ * directory.
  */
-type Badge = { href: string; rel: string; label: string; src: string; alt: string; width: number; height: number; title?: string; fallback?: string };
-const BADGES: Badge[] = [
+const BADGES: FooterBadge[] = [
   { href: "https://dang.ai", rel: "dofollow noopener", label: "Verified on DANG!", src: "https://assets.dang.ai/badges/dang-verified-dark.png", alt: "Verified on DANG!", width: 260, height: 94 },
   { href: "https://neeed.directory", rel: "noopener", label: "Featured on neeed.directory", src: "https://neeed.directory/badges/neeed-badge-light.svg", alt: "Featured on neeed.directory", width: 139, height: 44 },
   { href: "https://nicklaunches.com/products/tooltrim/?utm_source=tooltrim.com&utm_medium=badge&utm_campaign=featured", rel: "noopener", label: "ToolTrim on Nick Launches", src: "https://nicklaunches.com/badges/featured.png", alt: "ToolTrim on Nick Launches", width: 244, height: 56 },
@@ -34,136 +33,95 @@ const BADGES: Badge[] = [
   { href: "https://findly.tools/tooltrim?utm_source=tooltrim", rel: "noopener noreferrer", label: "Featured on Findly.tools", src: "https://findly.tools/badges/findly-tools-badge-light.svg", alt: "Featured on Findly.tools", width: 175, height: 55 },
   { href: "https://sellwithboost.com", rel: "noopener noreferrer", label: "Listed on Sell With boost", src: "https://sellwithboost.com/badge/listing.svg", alt: "Listed on Sell With boost", width: 160, height: 40 },
   { href: "https://twelve.tools", rel: "noopener noreferrer", label: "Featured on Twelve Tools", src: "https://twelve.tools/badge0-white.svg", alt: "Featured on Twelve Tools", width: 148, height: 40 },
-  // Served from public/ (not their CDN) because the badge code they supplied was
-  // inline <svg>: embedding that markup in this shared Footer, prerendered on
-  // ~13,000 static pages, blew the Vercel build-size budget by ~40 MiB (2026-10-09).
-  // Same visual badge, same link/rel, just referenced as an <img> like every
-  // other entry here instead of duplicated inline on every page.
+  // Served from public/ (not their CDN): the badge code they supplied was inline <svg>, too heavy to repeat (2026-10-09).
   { href: "https://francesaas.fr/saas/tooltrim", rel: "noopener", label: "Featured on FranceSaaS.fr", src: "/badges/francesaas-badge.svg", alt: "Featured on FranceSaaS.fr", width: 170, height: 54, title: "Profil du SaaS Tooltrim sur FranceSaaS.fr" },
 ];
 
-/**
- * Footer on one 12-column grid (clinical pass, 24 Oct 2026):
- *   1. Brand column (columns 1-4): the logo signs it, then the promise and
- *      the two actions
- *   2. Four link columns (columns 5-12)
- *   3. Directory badges in uniform cells, the label taking the first cell
- *   4. Legal rail: legal links left, language right
- *
- * The visitor's stack card left on 24 Oct 2026 (Michael: it added nothing).
- */
+/** The persona guides (« Par métier »): the pillar page of each trade, in both languages. */
+const TRADES = [
+  { fr: ["Designers", "meilleurs-outils-designer-freelance"], en: ["Designers", "best-tools-freelance-designer"] },
+  { fr: ["Développeurs", "meilleurs-outils-developpeur-freelance"], en: ["Developers", "best-tools-freelance-developer"] },
+  { fr: ["Consultants", "meilleurs-outils-consultant-freelance"], en: ["Consultants", "best-tools-freelance-consultant"] },
+  { fr: ["Créateurs de contenu", "meilleurs-outils-createur-contenu-freelance"], en: ["Content creators", "best-tools-freelance-content-creator"] },
+  { fr: ["Ops managers", "meilleurs-outils-ops-manager-freelance"], en: ["Ops managers", "best-tools-freelance-ops-manager"] },
+] as const;
+
 const Footer = () => {
   const { t, prefix, lang } = useLang();
-  const year = new Date().getFullYear();
   const location = useLocation();
-  // On Ma stack itself, "Build my stack" would point at the page being read.
+  const year = new Date().getFullYear();
+  // On Ma stack itself, « Construire ma stack » would point at the page being read.
   const onMyStack = /\/(ma-stack|my-stack)(\/|$)/.test(location.pathname);
-  const tagline = t("Choisir, pas empiler.", "Choose, don't stack.");
+  // The home page, where directories check their badge.
+  const onHome = /^\/(fr|en)\/?$/.test(location.pathname);
   const languagePath = (target: "fr" | "en") => `${getLanguageSwitchPath(location.pathname, target)}${location.search}`;
 
+  const groups: FooterGroup[] = [
+    { id: "tools", title: t("Outils", "Tools"), links: [
+      { label: t("Catalogue des outils", "Tool catalog"), to: `${prefix}/tools` },
+      { label: t("Catégories", "Categories"), to: `${prefix}/category` },
+      { label: t("Associer des outils", "Pair tools"), to: `${prefix}/explorer` },
+      { label: t("Soumettre un outil", "Submit a tool"), to: `${prefix}/submit` },
+    ] },
+    { id: "ai", title: t("Outils pour l'IA", "Tools for AI"), links: [
+      { label: t("Vue d'ensemble", "Overview"), to: `${prefix}/agents` },
+      { label: t("Serveurs MCP", "MCP servers"), to: `${prefix}/mcp` },
+      { label: "Skills", to: `${prefix}/skills` },
+      { label: t("Premiers pas", "First steps"), to: `${prefix}/agents/start` },
+    ] },
+    { id: "decide", title: t("Décider", "Decide"), links: [
+      { label: t("Comparatifs", "Comparisons"), to: `${prefix}/comparatifs` },
+      { label: "Stacks", to: `${prefix}/stacks` },
+      { label: "Guides", to: `${prefix}/guides` },
+      { label: t("Ma stack", "My stack"), to: `${prefix}/ma-stack` },
+    ] },
+    { id: "trades", title: t("Par métier", "By trade"), links: TRADES.map((trade) => {
+      const [label, slug] = lang === "en" ? trade.en : trade.fr;
+      return { label, to: `${prefix}/guide/${slug}` };
+    }) },
+    { id: "tooltrim", title: "ToolTrim", links: [
+      { label: t("À propos", "About"), to: `${prefix}/about` },
+      { label: t("Méthode et transparence", "Method and transparency"), to: `${prefix}/transparency` },
+      { label: t("Contact", "Contact"), to: `${prefix}/contact` },
+    ] },
+  ];
+
   return (
-    <footer className="tt-footer" role="contentinfo">
-      <div className="tt-footer-container">
-
-        {/* 1. Brand column (logo, promise, actions) and the four link
-            columns, on one grid */}
-        <div className="tt-footer-main">
-        <section className="tt-footer-top">
-          <div className="tt-footer-promise">
-            <Link to={prefix || "/"} className="tt-footer-logo" aria-label={t("ToolTrim, accueil", "ToolTrim, home")}>
-              <img src={logoToolTrim} alt="" width={96} height={21} />
-            </Link>
-            {/* The pile follows the last word, even when the line wraps. */}
-            <p className="tt-footer-tagline tt-title-section">{tagline.slice(0, tagline.lastIndexOf(" ") + 1)}<span className="tt-footer-tagline-end">{tagline.slice(tagline.lastIndexOf(" ") + 1)}<FooterTrim /></span></p>
-            <p className="tt-footer-intro tt-text">
-              {t(
-                "ToolTrim aide les freelances à choisir, comparer et rationaliser leurs outils SaaS, sans empiler les abonnements.",
-                "ToolTrim helps freelancers choose, compare and streamline their SaaS tools without piling up subscriptions.",
-              )}
-            </p>
-          </div>
-
-          <div className="tt-footer-actions" aria-label={t("Continuer avec ToolTrim", "Continue with ToolTrim")}>
-            {!onMyStack && <Link className="tt-footer-action tt-footer-action--primary" to={`${prefix}/ma-stack`}>
-              <span>{t("Construire ma stack", "Build my stack")}</span>
-              <ArrowRight aria-hidden="true" />
-            </Link>}
-            <Link className="tt-footer-action tt-footer-action--secondary" to={`${prefix}/tools`}>
-              <span>{t("Explorer les outils", "Explore tools")}</span>
-              <ArrowRight aria-hidden="true" />
-            </Link>
-          </div>
-        </section>
-
-        {/* 2. Links: four columns on the same grid */}
-        <section className="tt-footer-nav">
-          {/* Four links per column, so no column trails a gap. */}
-          <nav aria-label={t("Décider", "Decide")} className="tt-footer-col">
-            <span className="tt-footer-col-label tt-eyebrow">{t("Décider", "Decide")}</span>
-            <Link to={`${prefix}/comparatifs`}>{t("Comparatifs", "Comparisons")}</Link>
-            <Link to={`${prefix}/guides`}>{t("Guides", "Guides")}</Link>
-            <Link to={`${prefix}/stacks`}>{t("Stacks", "Stacks")}</Link>
-            <Link to={`${prefix}/ma-stack`}>{t("Ma stack", "My stack")}</Link>
-          </nav>
-          <nav aria-label={t("Explorer", "Explore")} className="tt-footer-col">
-            <span className="tt-footer-col-label tt-eyebrow">{t("Explorer", "Explore")}</span>
-            <Link to={`${prefix}/tools`}>{t("Catalogue des outils", "Tool catalog")}</Link>
-            <Link to={`${prefix}/explorer`}>{t("Associer des outils", "Pair tools")}</Link>
-            <Link to={`${prefix}/search`}>{t("Rechercher un outil", "Search a tool")}</Link>
-            <Link to={`${prefix}/category`}>{t("Toutes les catégories", "All categories")}</Link>
-          </nav>
-          {/* The categories closest to a freelancer's budget, all indexable. */}
-          <nav aria-label={t("Catégories", "Categories")} className="tt-footer-col">
-            <span className="tt-footer-col-label tt-eyebrow">{t("Catégories", "Categories")}</span>
-            <Link to={`${prefix}/category/ia-generaliste`}>{t("IA généraliste", "AI tools")}</Link>
-            <Link to={`${prefix}/category/finance-facturation`}>{t("Finance et facturation", "Finance and invoicing")}</Link>
-            <Link to={`${prefix}/category/gestion-projet`}>{t("Gestion de projet", "Project management")}</Link>
-            <Link to={`${prefix}/category/automatisation`}>{t("Automatisation", "Automation")}</Link>
-          </nav>
-          <nav aria-label="ToolTrim" className="tt-footer-col">
-            <span className="tt-footer-col-label tt-eyebrow">ToolTrim</span>
-            <Link to={`${prefix}/about`}>{t("À propos", "About")}</Link>
-            <Link to={`${prefix}/transparency`}>{t("Méthodologie et transparence", "Methodology and transparency")}</Link>
-            <Link to={`${prefix}/contact`}>{t("Contact", "Contact")}</Link>
-            <Link to={`${prefix}/submit`}>{t("Soumettre un outil", "Submit a tool")}</Link>
-          </nav>
-        </section>
-        </div>
-
-        {/* 3. Directory badges stay visible (Michael, 8 Oct 2026): uniform
-            cells, grey until hovered, the label in the first cell. */}
-        <section className="tt-footer-partners" aria-label={t("Repéré sur", "Featured on")}>
-          <span className="tt-footer-partners-label tt-eyebrow">{t("Repéré sur", "Featured on")}</span>
-            <div className="tt-footer-badges">
-              {BADGES.map((badge) => (
-                <a key={badge.href} href={badge.href} target="_blank" rel={badge.rel} title={badge.title} className="tt-footer-badge" aria-label={badge.label}>
-                  <img src={badge.src} alt={badge.alt} width={badge.width} height={badge.height} loading="lazy"
-                    onError={badge.fallback ? (event) => { event.currentTarget.style.display = "none"; event.currentTarget.parentElement?.setAttribute("data-fallback", badge.fallback as string); } : undefined} />
-                </a>
-              ))}
-          </div>
-        </section>
-
-        {/* 4. Legal rail, last, as on every product site */}
-        <section className="tt-footer-rail">
-          <div className="tt-footer-legal tt-note">
-            <span>{t(`Copyright © ${year} ToolTrim. Tous droits réservés.`, `Copyright © ${year} ToolTrim. All rights reserved.`)}</span>
-            <Link to={`${prefix}/legal-notice`}>{t("Mentions légales", "Legal notice")}</Link>
-            <Link to={`${prefix}/privacy-policy`}>{t("Confidentialité", "Privacy")}</Link>
-            <Link to={`${prefix}/terms`}>{t("CGV", "Terms")}</Link>
-            <button type="button" className="tt-footer-linkbutton" onClick={openCookiePreferences}>{t("Préférences cookies", "Cookie preferences")}</button>
-          </div>
-          {/* Language: a two-option switch, the current one filled, so it
-              reads as a choice and not as one more link. */}
-          <nav className="tt-footer-lang" aria-label={t("Langue", "Language")}>
-            {(["fr", "en"] as const).map((code) => code === lang
-              ? <span key={code} aria-current="true" lang={code} title={code === "fr" ? "Français" : "English"}>{code.toUpperCase()}</span>
-              : <Link key={code} to={languagePath(code)} hrefLang={code} lang={code} title={code === "fr" ? "Lire en français" : "Read in English"} aria-label={code === "fr" ? "Français" : "English"}>{code.toUpperCase()}</Link>)}
-          </nav>
-        </section>
-
-      </div>
-    </footer>
+    <SiteFooter
+      link={RouterLink}
+      cut
+      home={prefix || "/"}
+      homeLabel={t("ToolTrim, accueil", "ToolTrim, home")}
+      signature={t("Choisir, pas empiler.", "Choose, don't stack.")}
+      gesture={<FooterTrim />}
+      voice={t(
+        "ToolTrim aide les freelances à choisir, comparer et rationaliser leurs outils SaaS, sans empiler les abonnements.",
+        "ToolTrim helps freelancers choose, compare and streamline their SaaS tools without piling up subscriptions.",
+      )}
+      action={onMyStack ? undefined : (
+        <Link {...footerActionAttrs()} to={`${prefix}/ma-stack`}><span>{t("Construire ma stack", "Build my stack")}</span><FooterActionArrow /></Link>
+      )}
+      indexLabel={t("Plan du site", "Site map")}
+      groups={groups}
+      badges={onHome ? BADGES : undefined}
+      badgesLabel={t("Repéré sur", "Featured on")}
+      copyright={`© ${year} ToolTrim`}
+      legal={[
+        { label: t("Mentions légales", "Legal notice"), to: `${prefix}/legal-notice` },
+        { label: t("Confidentialité", "Privacy"), to: `${prefix}/privacy-policy` },
+        { label: t("CGV", "Terms"), to: `${prefix}/terms` },
+        { label: t("Gérer les cookies", "Manage cookies"), onClick: openCookiePreferences },
+      ]}
+      languagesLabel={t("Langue", "Language")}
+      languageIcon={<Languages />}
+      languages={(["fr", "en"] as const).map((code) => ({
+        code,
+        label: code === "fr" ? "Français" : "English",
+        to: languagePath(code),
+        current: code === lang,
+        title: code === "fr" ? "Lire en français" : "Read in English",
+      }))}
+    />
   );
 };
 

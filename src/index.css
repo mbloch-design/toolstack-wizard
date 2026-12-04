@@ -7730,187 +7730,6 @@ section[id]:not(.cp-guide-section) {
   outline-offset: -4px;
 }
 
-/* ─────────────────────────────────────────────────────────────────────────
-   Footer — editorial dark slab (Committed color strategy)
-   ─────────────────────────────────────────────────────────────────────────
-   Quiet utility footer. It continues the page instead of turning into a
-   decorative closing slab: light surface, compact type and deliberate air.
-   The hierarchy follows the restrained information density used by the
-   OpenAI reference while keeping ToolTrim's own navigation and product CTA.
-   ───────────────────────────────────────────────────────────────────────── */
-.tt-footer {
-  color: var(--tt-footer-text);
-  padding: clamp(64px, 6vw, 88px) 0 0;
-  margin-top: var(--tt-footer-margin-top, clamp(72px, 8vw, 128px));
-}
-.tt-footer-container {
-  max-width: var(--layout-content, 1280px);
-  margin: 0 auto;
-  padding: 0 var(--layout-gutter, 48px);
-}
-
-/* ── 1. Baseline ────────────────────────────────────────── */
-.tt-footer-tagline {
-  margin: 0 0 var(--space-md);
-}
-.tt-footer-intro {
-  margin: 0;
-  max-width: 56ch;
-}
-.tt-footer-actions {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: var(--space-sm);
-  flex-wrap: wrap;
-}
-.tt-footer-action {
-  min-height: 44px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-xs);
-  padding: 0 20px;
-  border: 1px solid var(--tt-footer-border);
-  border-radius: var(--radius-pill);
-  font-family: var(--font-ui);
-  font-size: var(--tt-size-fact-compact);
-  font-weight: 600;
-  line-height: 1;
-  text-decoration: none;
-  transition: background-color 180ms cubic-bezier(0.25, 1, 0.5, 1),
-              color 180ms cubic-bezier(0.25, 1, 0.5, 1),
-              border-color 180ms cubic-bezier(0.25, 1, 0.5, 1);
-}
-.tt-footer-action svg {
-  width: 15px;
-  height: 15px;
-  flex: 0 0 auto;
-}
-.tt-footer-action--primary {
-  color: var(--color-hover-text);
-  background: var(--tt-footer-text);
-  border-color: var(--tt-footer-text);
-}
-.tt-footer-action--primary:hover {
-  background: var(--color-hover-strong);
-  border-color: var(--color-hover-strong);
-}
-.tt-footer-action--secondary {
-  color: var(--tt-footer-text);
-  background: transparent;
-}
-.tt-footer-action--secondary:hover {
-  color: var(--tt-footer-text);
-  background: var(--color-surface-soft);
-  border-color: var(--color-border);
-}
-
-/* ── 2. Link columns ────────────────────────────────────── */
-.tt-footer-col {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-.tt-footer-col-label {
-  margin-bottom: 4px;
-}
-.tt-footer-col a {
-  text-decoration: underline;
-  text-decoration-color: transparent;
-  text-underline-offset: 4px;
-  text-decoration-thickness: 1px;
-  transition: color 180ms cubic-bezier(0.25, 1, 0.5, 1),
-              text-decoration-color 180ms cubic-bezier(0.25, 1, 0.5, 1);
-}
-.tt-footer-col a:hover {
-  color: var(--color-text-strong);
-  text-decoration-color: var(--color-text-strong);
-}
-
-/* ── 3. Quiet legal rail ────────────────────────────────── */
-.tt-footer-partners {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 14px;
-  padding: 12px 0 24px;
-  border-top: 1px solid var(--tt-footer-border);
-}
-.tt-footer-partners-label {
-  white-space: nowrap;
-}
-.tt-footer-badges {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 18px;
-}
-.tt-footer-badge {
-  display: block;
-  line-height: 0;
-  opacity: 0.45;
-  filter: grayscale(1);
-  transition: opacity 180ms cubic-bezier(0.25, 1, 0.5, 1),
-              filter 180ms cubic-bezier(0.25, 1, 0.5, 1);
-}
-.tt-footer-badge:hover,
-.tt-footer-badge:focus-visible {
-  opacity: 1;
-  filter: grayscale(0);
-}
-.tt-footer-badge img {
-  display: block;
-  width: auto;
-  height: 18px;
-  border: 0;
-}
-.tt-footer-legal {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 20px;
-}
-.tt-footer-legal a {
-  color: var(--tt-footer-muted);
-  text-decoration: underline;
-  text-decoration-color: transparent;
-  text-underline-offset: 3px;
-  text-decoration-thickness: 1px;
-  transition: color 180ms cubic-bezier(0.25, 1, 0.5, 1),
-              text-decoration-color 180ms cubic-bezier(0.25, 1, 0.5, 1);
-}
-.tt-footer-legal a:hover {
-  color: var(--tt-footer-text);
-  text-decoration-color: var(--tt-footer-text);
-}
-
-/* ── Responsive ────────────────────────────────────────── */
-@media (max-width: 900px) {
-  .tt-footer-actions {
-    justify-content: flex-start;
-  }
-}
-@media (max-width: 560px) {
-  .tt-footer-actions {
-    align-items: stretch;
-    flex-direction: column;
-  }
-  .tt-footer-action {
-    width: 100%;
-  }
-  .tt-footer-legal {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .tt-footer-partners {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-  }
-}
-
 /* Sous-page d'un besoin — rôles visibles et cartes d'outils lisibles. */
 .stack-role-section-grid {
   align-items: start;
@@ -10477,7 +10296,6 @@ section[id]:not(.cp-guide-section) {
 .sp-closing { display: flex; align-items: center; justify-content: space-between; gap: var(--space-xl); padding-block: var(--space-xl); }
 .sp-closing h2 { max-width: 24ch; margin: 0; font: 600 var(--tt-size-section-h)/1.15 var(--font-brand); letter-spacing: -.035em; text-wrap: balance; }
 .sp-closing p { max-width: 48ch; margin: var(--space-sm) 0 0; font: 400 var(--tt-size-card-body)/1.6 var(--font-ui); color: var(--color-muted); }
-.stp-page + .tt-footer { --tt-footer-margin-top: 0px; }
 .sp-contact-line { margin-block: var(--space-md) 0; padding-bottom: var(--space-2xl); font: 400 var(--tt-size-card-body)/1.6 var(--font-ui); color: var(--color-muted); }
 .sp-faq-section { padding-bottom: var(--space-xl); }
 #submit-plans-title { scroll-margin-top: var(--space-lg); }
@@ -10899,8 +10717,7 @@ section[id]:not(.cp-guide-section) {
   .ga-cta-band,
   .skip-to-content,
   header[role="banner"],
-  footer[role="contentinfo"],
-  .tt-footer {
+  footer[role="contentinfo"] {
     display: none !important;
   }
 
@@ -12098,6 +11915,8 @@ section[id]:not(.cp-guide-section) {
 @media (max-width: 640px) {
   
   .asv2-content { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
+  /* With a footer, the room for the tab bar is the footer's own end, so its ground runs to the foot of the screen. */
+  .asv2-content:has(> footer[role="contentinfo"]) { --tt-footer-tail: calc(68px + env(safe-area-inset-bottom)); padding-bottom: 0; }
 
 }
 
@@ -16075,87 +15894,6 @@ img[data-logo-loading] {
 
 @media (min-width: 641px) and (max-width: 1180px) { .asv2-root.asv2-root--rail-open { padding-left: 0; } }
 
-/* ── Footer, clinical pass (24 Oct 2026) ───────────────────────────────────
-   Michael: "plus clinique, les codes des sites tech du moment, la typo est
-   trop petite". One 12-column grid: the brand column (promise, then the
-   two actions) on columns 1-4, four link columns on 5-12.
-   White surface, hairlines split the zones. The site's own faces and
-   weights: Inter Tight 600 for the tagline and column titles (as the
-   section titles), 400 for links (15px) and fine print (13px), Uncut Sans
-   nowhere. The logo signs the brand column, small. Badges come before the legal rail, which closes
-   the page. */
-.tt-footer { border-top: 1px solid var(--tt-footer-border); }
-.tt-footer .tt-footer-main { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 56px; padding-bottom: 72px; }
-.tt-footer .tt-footer-top { grid-column: 1 / span 4; display: flex; flex-direction: column; align-items: stretch; gap: 32px; min-width: 0; }
-.tt-footer .tt-footer-promise { min-width: 0; }
-.tt-footer .tt-footer-logo { display: inline-flex; margin-bottom: 28px; border-radius: var(--radius-2xs); }
-.tt-footer .tt-footer-logo img { display: block; width: 96px; height: auto; }
-.dark .tt-footer .tt-footer-logo img { filter: invert(1); }
-.tt-footer .tt-footer-tagline { margin: 0 0 14px; }
-.tt-footer .tt-footer-intro { max-width: 40ch; }
-.tt-footer .tt-footer-actions { justify-content: flex-start; }
-.tt-footer .tt-footer-action { font: 500 14px/1 var(--font-ui); }
-
-/* Link columns: a title, then links at reading size. */
-.tt-footer .tt-footer-nav { grid-column: 5 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 24px; row-gap: 40px; align-content: start; }
-.tt-footer .tt-footer-col { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; min-width: 0; }
-.tt-footer .tt-footer-col-label { margin-bottom: 4px; }
-.tt-footer .tt-footer-col a { text-decoration: none; transition: color 160ms ease; }
-.tt-footer .tt-footer-col a:hover { color: var(--tt-footer-ink); }
-
-/* Badges: a labelled strip between two hairlines, uniform cells, grey until
-   hovered. */
-.tt-footer .tt-footer-partners { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 12px 24px; align-items: center; padding: 24px 0; border-top: 1px solid var(--tt-footer-border); }
-.tt-footer .tt-footer-badges { display: contents; }
-.tt-footer .tt-footer-badge { display: flex; align-items: center; justify-content: flex-start; height: 32px; min-width: 0; opacity: .6; filter: grayscale(1); transition: opacity 160ms ease, filter 160ms ease; }
-.tt-footer .tt-footer-badge:hover, .tt-footer .tt-footer-badge:focus-visible { opacity: 1; filter: none; }
-.tt-footer .tt-footer-badge img { width: auto !important; height: 22px !important; max-width: 100%; object-fit: contain; object-position: left center; }
-.tt-footer .tt-footer-badge[data-fallback]::after { content: attr(data-fallback); font: 500 11px/1 var(--font-ui); color: var(--tt-footer-muted); }
-
-/* Legal rail: the last line of the page, legal left, language right. */
-.tt-footer .tt-footer-rail { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 20px 0 32px; border-top: 1px solid var(--tt-footer-border); }
-.tt-footer .tt-footer-legal { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
-.tt-footer .tt-footer-legal a { font: inherit; color: inherit; text-decoration: none; }
-.tt-footer .tt-footer-legal a:hover { color: var(--tt-footer-ink); }
-.tt-footer .tt-footer-linkbutton { appearance: none; border: 0; background: none; padding: 0; cursor: pointer; font: inherit; color: inherit; }
-.tt-footer .tt-footer-linkbutton:hover { color: var(--tt-footer-ink); }
-.tt-footer .tt-footer-linkbutton:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; border-radius: var(--radius-2xs); }
-
-/* Language: a two-option switch; the current language is filled. */
-.tt-footer .tt-footer-lang { display: inline-flex; flex: none; padding: 2px; border-radius: var(--radius-pill); box-shadow: inset 0 0 0 1px var(--tt-footer-border); font: 600 13px/1 var(--font-ui); }
-.tt-footer .tt-footer-lang > * { display: inline-flex; align-items: center; justify-content: center; min-width: 40px; height: 30px; padding: 0 10px; border-radius: var(--radius-pill); color: var(--tt-footer-muted); text-decoration: none; transition: color 160ms ease, background-color 160ms ease; }
-.tt-footer .tt-footer-lang > [aria-current] { background: var(--tt-footer-ink); color: var(--tt-footer-card); }
-.tt-footer .tt-footer-lang > a:hover { color: var(--tt-footer-text); background: var(--color-surface-warm); }
-.tt-footer .tt-footer-lang > a:focus-visible { outline: 2px solid var(--tt-footer-text); outline-offset: 1px; }
-
-/* Tablet: the brand column above, the four link columns below. */
-@media (max-width: 1100px) {
-  .tt-footer .tt-footer-top, .tt-footer .tt-footer-nav { grid-column: 1 / -1; }
-  .tt-footer .tt-footer-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: end; gap: 24px 32px; }
-  /* Badges: one row that scrolls sideways, edges faded. */
-  .tt-footer .tt-footer-partners { display: flex; flex-direction: column; align-items: stretch; gap: 12px; }
-  .tt-footer .tt-footer-badges { display: flex; flex-wrap: nowrap; gap: 18px; overflow-x: auto; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent); }
-  .tt-footer .tt-footer-badges::-webkit-scrollbar { display: none; }
-  .tt-footer .tt-footer-badge { flex: none; }
-  .tt-footer .tt-footer-badge img { max-width: 120px; }
-}
-@media (max-width: 760px) {
-  .tt-footer .tt-footer-top { display: flex; align-items: stretch; }
-  .tt-footer .tt-footer-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 16px; row-gap: 36px; }
-}
-@media (max-width: 640px) {
-  .tt-footer .tt-footer-main { row-gap: 48px; padding-bottom: 48px; }
-  .tt-footer .tt-footer-actions { flex-direction: column; align-items: stretch; }
-  .tt-footer .tt-footer-action { width: 100%; }
-  .tt-footer .tt-footer-col { gap: 4px; }
-  .tt-footer .tt-footer-col-label { margin-bottom: 8px; }
-  .tt-footer .tt-footer-col a { display: flex; align-items: center; min-height: 36px; }
-  .tt-footer .tt-footer-lang > * { min-width: 48px; height: 36px; }
-  .tt-footer .tt-footer-rail { flex-direction: column; align-items: flex-start; gap: 16px; }
-  .tt-footer .tt-footer-legal { flex-direction: row; align-items: center; justify-content: flex-start; text-align: left; gap: 4px 20px; }
-  .tt-footer .tt-footer-legal > span:first-child { flex-basis: 100%; margin-bottom: 4px; }
-}
-
 /* Footer twist: the tagline acted out. A pile of five same-job tools, trimmed
    to one when the footer comes into view; hover reopens the pile. */
 .tt-trim { --ease: cubic-bezier(.34, 1.3, .64, 1); display: inline-flex; vertical-align: middle; margin: -6px 0 0 18px; }
@@ -16181,28 +15919,12 @@ img[data-logo-loading] {
 @media (prefers-reduced-motion: reduce) { .tt-trim *, .tt-trim *::before { transition: none !important; } }
 @media (max-width: 640px) { .tt-trim { margin-left: 12px; transform: scale(.85); transform-origin: left center; } }
 
-/* Footer tokens: a white surface since 24 Oct 2026 (Michael), the zones
-   split by hairlines rather than by a grey slab. */
-.tt-footer {
-  /* Three tones, as on apple.com: ink for titles and figures, a dark grey
-     for links and copy, the palette's metadata grey for fine print. The
-     site-wide --color-muted equals the text colour, so the footer sets its
-     own (design review, 8 Oct 2026). #6F6F68 on #F6F5F4 = 4.7:1, AA. */
-  --tt-footer-ink: #0F0F0F;
-  --tt-footer-text: #1D1D1F;
-  --tt-footer-link: var(--color-text-secondary, #424245);
-  --tt-footer-muted: var(--color-text-meta, #6F6F68);
-  --tt-footer-card: #FFFFFF;
-  --tt-footer-surface: #FFFFFF; --tt-footer-border: rgba(15, 15, 15, .09); background: var(--tt-footer-surface); padding-top: clamp(64px, 6vw, 88px); }
-.tt-footer .tt-footer-lang { background: var(--tt-footer-card); }
-.tt-footer .tt-footer-tagline-end { white-space: nowrap; }
-
 /* Home, design review (8 Oct 2026).
    Works with: the same filter language as Ma stack, no track, the active
    software as a dark pill. */
 /* Card titles share one line whether or not a category follows. */
-/* "See all" links and the footer legal links: at least 24px to tap. */
-.home-v2 .v2-section-link, .tt-footer .tt-footer-legal a, .tt-footer .tt-footer-linkbutton { display: inline-flex; align-items: center; min-height: 24px; }
+/* "See all" links: at least 24px to tap. */
+.home-v2 .v2-section-link { display: inline-flex; align-items: center; min-height: 24px; }
 
 /* ── Home, chapter 1 (8 Oct 2026): the stacks become four large white cards
    right after the hero, on the page's white (no grey band: Michael). The iOS folder
@@ -16603,18 +16325,6 @@ img[data-logo-loading] {
   }
 }
 
-/* ── Footer in the home's voice (29 Oct 2026): display slogan, ink text,
-   the hero's call pair (ink pill + quiet arrow link), lighter column titles. */
-.tt-footer .tt-footer-promise { color: var(--color-text-strong); font: 400 16px/1.5 var(--font-ui); letter-spacing: -.01em; }
-.tt-footer .tt-footer-nav a { color: var(--color-text-strong); font: 400 15px/1.4 var(--font-ui); }
-.tt-footer .tt-footer-nav a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
-.tt-footer .tt-footer-actions { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: var(--space-xs) var(--space-xl); }
-.tt-footer .tt-footer-action--primary { min-height: 52px; padding: 0 26px 0 30px; border: 0; background: var(--color-text-strong); color: var(--color-bg); font: 500 15px/1 var(--font-ui); letter-spacing: -.01em; }
-.tt-footer .tt-footer-action--primary:hover { background: var(--color-hover-strong); }
-.tt-footer .tt-footer-action--secondary { min-height: 36px; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; color: var(--color-text-strong); font: 500 15px/1 var(--font-ui); letter-spacing: -.01em; }
-.tt-footer .tt-footer-action--secondary:hover { background: none; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
-.tt-footer .tt-footer-action:focus-visible { outline: 2px solid var(--color-text-strong); outline-offset: 3px; }
-
 /* Comparisons (29 Oct 2026, take 5): the question is the duel. Each logo
    sits inside the sentence at text height (as Apple sets small product
    images in a headline), « ou » is the hinge in a fine italic. Two columns,
@@ -16651,7 +16361,7 @@ img[data-logo-loading] {
 @media (prefers-reduced-motion: reduce) {
   .home-v2 .sgs-folder-app, .home-v2 .sgs-item:hover .sgs-folder-app,
   .home-v2 .sgs-item:hover .sgs-folder-app:nth-child(n) { transition: none; transform: none; }
-  .home-v2 .sgs-item, .home-v2 .sgs-item:hover, .home-v2 .hv2-cta, .home-v2 .hv2-cta-secondary, .tt-footer .tt-footer-badge { transition: none; transform: none; }
+  .home-v2 .sgs-item, .home-v2 .sgs-item:hover, .home-v2 .hv2-cta, .home-v2 .hv2-cta-secondary { transition: none; transform: none; }
   .tce-hover-actions, .tt-section-action svg { transition: none !important; transform: none !important; }
 }
 /* Search block on the stack cards' 4-column grid (Michael: "ça flotte"):
@@ -16686,23 +16396,12 @@ html[data-reveal-on] [data-reveal="wait"] { opacity: 0; transform: translateY(10
   to { opacity: 1; transform: none; }
 }
 @media (prefers-reduced-motion: reduce) { .asv2-main { transition: none; } }
-/* Phone and tablet: the badge strip must scroll, not widen its column (the
-   base rule's flex-wrap made the line max-content wide, so 14 of 18 badges
-   were clipped off-screen; a11y audit, 9 Oct 2026). */
-@media (max-width: 1100px) {
-  .tt-footer .tt-footer-partners { flex-wrap: nowrap; min-width: 0; }
-  .tt-footer .tt-footer-badges { min-width: 0; max-width: 100%; }
-}
-
 /* Focus: one ring everywhere that has none of its own (zero specificity, so
    any component ring still wins; a11y review, 9 Oct 2026). */
 :where(a, button, [role="tab"], summary):focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }
 /* While the cookie banner shows, scrolling to a focused element keeps it
    above the banner (WCAG 2.4.11). */
 html, .asv2-content { scroll-padding-bottom: var(--consent-h, 0px); }
-/* The page ends into the footer with a little more air than between sections. */
-.asv2-main:has(.home-v2) + .tt-footer { --tt-footer-margin-top: calc(var(--h-gap, 72px) * 1.5); }
-@media (max-width: 640px) { .asv2-main:has(.home-v2) + .tt-footer { --tt-footer-margin-top: 72px; } }
 
 /* ── Lequel garder ? (home, 9 Oct 2026) ──────────────────────────────────
    Two tools face to face on a soft stage, tilted away from each other and
@@ -16725,17 +16424,6 @@ html, .asv2-content { scroll-padding-bottom: var(--consent-h, 0px); }
 
 /* Hero : le dégradé reste clair, son contenu garde donc les jetons clairs. */
 
-/* Footer : ses jetons locaux étaient figés en clair alors que ses liens
-   suivaient le thème (1,5:1). Variante sombre complète. */
-.dark .tt-footer {
-  --tt-footer-ink: var(--color-text-strong);
-  --tt-footer-text: var(--color-text);
-  --tt-footer-card: var(--color-surface-warm);
-  --tt-footer-surface: var(--color-surface);
-  --tt-footer-border: color-mix(in srgb, var(--color-text-strong) 12%, transparent);
-}
-.dark .tt-footer .tt-footer-lang { background: color-mix(in srgb, var(--color-text-strong) 6%, transparent); }
-
 /* Comparatif : pastilles prix et note sur la carte de marque (1,3:1). */
 .dark .cp-vs-card--brand .cp-vs-price,
 .dark .cp-vs-card--brand .cp-vs-score { background: color-mix(in srgb, var(--color-bg) 72%, transparent); color: var(--color-text-strong); }
@@ -16747,7 +16435,6 @@ html, .asv2-content { scroll-padding-bottom: var(--consent-h, 0px); }
 
 /* Liens et compteurs trop sombres sur fond sombre. */
 .dark .stp-page :is(.sp-text-link, .sp-example-link, .sp-rating-example-link, .sp-editorial-rule a) { color: hsl(224 82% 76%); }
-.dark .tt-footer .tt-footer-lang > :not([aria-current]) { color: var(--color-text-secondary); }
 .dark .gi-sort-label { color: var(--color-text-meta); }
 .dark .td-plan-condition,
 .dark .td-plan-price > span { color: var(--color-text-secondary); }
@@ -20095,8 +19782,7 @@ body { font-family: var(--tt-read); font-optical-sizing: auto; letter-spacing: 0
 .home-v2 .hv2-stage .hv2-cta,
 .td-hero-actions .td-hero-site-link,
 .td-tool-page .td-decision-cta-main,
-.cp-guide-outbound-button.cp-guide-outbound-button--primary,
-.tt-footer .tt-footer-action--primary {
+.cp-guide-outbound-button.cp-guide-outbound-button--primary {
   background: var(--tt-lead-bg); color: var(--tt-bg); box-shadow: var(--tt-lead-shadow);
   letter-spacing: 0; /* Inter Tight à 0 : règle d'interlettrage */
   transition: transform 280ms var(--tt-spring), box-shadow 220ms ease;
@@ -20105,16 +19791,14 @@ body { font-family: var(--tt-read); font-optical-sizing: auto; letter-spacing: 0
 .home-v2 .hv2-stage .hv2-cta:hover,
 .td-hero-actions .td-hero-site-link:hover,
 .td-tool-page .td-decision-cta-main:hover,
-.cp-guide-outbound-button.cp-guide-outbound-button--primary:hover,
-.tt-footer .tt-footer-action--primary:hover {
+.cp-guide-outbound-button.cp-guide-outbound-button--primary:hover {
   background: var(--tt-lead-bg); color: var(--tt-bg); box-shadow: var(--tt-lead-shadow-hover); transform: translateY(-1px);
 }
 :is(.tt-cta, .tt-page-hero-cta > .tt-button-primary, .ss-cta, .sl-final-cta, .sp-payment-cta, .sp-upgrade-cta):active,
 .home-v2 .hv2-stage .hv2-cta:active,
 .td-hero-actions .td-hero-site-link:active,
 .td-tool-page .td-decision-cta-main:active,
-.cp-guide-outbound-button.cp-guide-outbound-button--primary:active,
-.tt-footer .tt-footer-action--primary:active {
+.cp-guide-outbound-button.cp-guide-outbound-button--primary:active {
   box-shadow: var(--tt-lead-shadow-press); transform: scale(.98); transition-duration: 90ms;
 }
 /* When two offers stand as equals, the comparison stays neutral (grey pills). */
@@ -20199,11 +19883,6 @@ body { font-family: var(--tt-read); font-optical-sizing: auto; letter-spacing: 0
 /* Titres de section et leurs lignes */
 /* Groupes et cartes d'outils */
 /* « À découvrir » : cartes média et nouvelles pistes */
-/* Pied de page (tout le site) : ses éléments portent leurs classes d'atome. Les liens
-   des colonnes et des mentions héritent de l'atome de leur conteneur. */
-/* Les liens des colonnes portent l'atome label par la colonne : pas de classe par lien, 3,4 Mio de HTML en moins sur 13 000 pages. */
-.tt-footer .tt-footer-col a { font: var(--tt-label-font); letter-spacing: var(--tt-label-tracking); color: var(--tt-ink); }
-.tt-footer .tt-footer-legal :is(a, span, button) { font: inherit; letter-spacing: inherit; color: inherit; }
 /* « Vos usages » : l'organisme du système (.tt-usage), planche chapitre 06. */
 @keyframes tt-usage-in { from { opacity: 0; transform: translateX(16px); } }
 /* Les couches historiques plus spécifiques : fond radial (et sa version sombre !important), grille côte à côte. */

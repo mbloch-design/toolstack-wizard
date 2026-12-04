@@ -1,0 +1,458 @@
+/* The footer (04/12/2026). One scale, two tones, no box:
+   42 for the promise, 16 for its voice, 14 for everything else. Ink for the promise and the group headings, a shade
+   lighter for every other word (the system has no grey text: audit:typo-ds). Hierarchy by size, weight and tone,
+   never by colour.
+   The footer is part of the frame: the page above ends as a white sheet with rounded corners and the footer lies on
+   the grey of the navigation, like the sidebar (rule of 11/11/2026: the navigation on the grey, the content on the
+   white sheet). One colour only, the blue of the cut line, as in the signature gesture. */
+
+.footer {
+  /* Every word but the promise and the headings: between ink and meta, so a heading always reads above its links,
+     and never grey. */
+  --link: color-mix(in oklch, var(--tt-ink) 62%, var(--tt-meta));
+
+  /* A rule on the grey: the line of the system reads too faint there. */
+  --rule: color-mix(in oklch, var(--tt-ink) 12%, var(--tt-chrome));
+
+  /* The gesture (FooterTrim) draws its tiles with these. */
+  --tt-footer-card: var(--tt-bg);
+  --tt-footer-ink: var(--tt-ink);
+
+  /* The sheet closes a little under the page (48 + the 24 of its rounded end), not a chapter away. */
+  margin-top: var(--tt-space-12);
+  background: var(--tt-chrome);
+  color: var(--tt-ink);
+}
+
+@media (width >= 641px) {
+  .footer::before {
+    content: "";
+    display: block;
+    height: var(--tt-r-tile);
+    border-radius: 0 0 var(--tt-r-tile) var(--tt-r-tile);
+    background: var(--tt-bg);
+  }
+}
+
+.inner {
+  max-width: var(--tt-page-max);
+  margin-inline: auto;
+  padding: var(--tt-space-16) var(--tt-page-pad) 0;
+}
+
+/* ── 1. The promise ───────────────────────────────────────────────── */
+.signature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: var(--tt-space-6) var(--tt-space-10);
+}
+
+.promise {
+  min-width: 0;
+}
+
+.home {
+  display: inline-flex;
+  margin-bottom: var(--tt-space-6);
+  border-radius: var(--tt-r-chip);
+}
+
+.claim {
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-title-section-font);
+  letter-spacing: var(--tt-title-section-tracking);
+}
+
+/* The last word and the gesture never part. */
+.claimEnd {
+  white-space: nowrap;
+}
+
+.voice {
+  max-width: 46ch;
+  margin: var(--tt-space-3) 0 0;
+  color: var(--link);
+  font: var(--tt-text-font);
+  letter-spacing: var(--tt-text-tracking);
+}
+
+.action {
+  display: flex;
+}
+
+/* ── 2. The index ─────────────────────────────────────────────────── */
+.index {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: var(--tt-space-8) var(--tt-space-6);
+  margin-top: var(--tt-space-16);
+}
+
+.group {
+  min-width: 0;
+}
+
+.groupTitle {
+  margin: 0 0 var(--tt-space-4);
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  font-weight: var(--tt-w-em);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.groupToggle {
+  display: none;
+}
+
+/* The list sets the note size, so a row is as tall as its text. */
+.groupList {
+  display: grid;
+  gap: var(--tt-space-3);
+  margin: 0;
+  padding: 0;
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+  list-style: none;
+}
+
+.indexLink {
+  color: var(--link);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+  text-decoration: none;
+  text-underline-offset: 3px;
+  transition: color var(--tt-dur-press) var(--tt-ease);
+}
+
+.indexLink:hover {
+  color: var(--tt-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+/* ── 3. The badges (home page only) ───────────────────────────────── */
+.badges {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--tt-space-4) var(--tt-space-8);
+  margin-top: var(--tt-space-16);
+  padding: var(--tt-space-6) 0;
+  border-top: var(--tt-hairline-w) solid var(--rule);
+}
+
+.badgesLabel {
+  margin: 0;
+  color: var(--link);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.badgeList {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--tt-space-3) var(--tt-space-6);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  height: var(--tt-space-6);
+  opacity: var(--tt-quiet);
+  filter: grayscale(1);
+  transition: opacity var(--tt-dur-state) var(--tt-ease), filter var(--tt-dur-state) var(--tt-ease);
+}
+
+.badge:hover {
+  opacity: 1;
+  filter: none;
+}
+
+.badge img {
+  display: block;
+  width: auto;
+  height: var(--tt-space-5);
+  max-width: calc(var(--tt-space-16) * 2.5);
+  object-fit: contain;
+  object-position: left center;
+}
+
+.badge[data-fallback]::after {
+  content: attr(data-fallback);
+  color: var(--link);
+  font: var(--tt-note-font);
+}
+
+/* ── 4. The rail ──────────────────────────────────────────────────── */
+.rail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--tt-space-4) var(--tt-space-8);
+  margin-top: var(--tt-space-16);
+  padding: var(--tt-space-5) 0 var(--tt-space-8);
+  border-top: var(--tt-hairline-w) solid var(--rule);
+}
+
+.badges + .rail {
+  margin-top: 0;
+}
+
+.legal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--tt-space-2) var(--tt-space-6);
+  margin: 0;
+  color: var(--link);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.legalLink {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-decoration: none;
+  text-underline-offset: 3px;
+  cursor: pointer;
+  transition: color var(--tt-dur-press) var(--tt-ease);
+}
+
+.legalLink:hover {
+  color: var(--tt-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+.languages {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--tt-space-3);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.languageIcon {
+  display: inline-flex;
+  color: var(--tt-meta);
+}
+
+.languageIcon svg {
+  width: var(--tt-space-4);
+  height: var(--tt-space-4);
+}
+
+.language {
+  color: var(--link);
+  text-decoration: none;
+  text-underline-offset: 3px;
+}
+
+/* The language being read: ink and the emphasis weight, so the choice never rests on a tone alone. */
+.language[aria-current] {
+  color: var(--tt-ink);
+  font-weight: var(--tt-w-em);
+}
+
+a.language:hover {
+  color: var(--tt-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+/* ── 5. The cut ───────────────────────────────────────────────────── */
+
+/* The wordmark, white on the grey, as wide as the page, trimmed at 70 % of its height: what lay under the dashed line
+   is gone, the line is blue (what has been cut). Still, on a computer only. */
+.cut {
+  --cut-at: 70%;
+
+  position: relative;
+  display: block;
+  margin-top: var(--tt-space-4);
+  aspect-ratio: 9115 / 2037;
+  overflow: hidden;
+  border-radius: var(--tt-r-chip);
+  color: var(--tt-bg);
+}
+
+.cutKeep {
+  position: absolute;
+  inset: 0;
+  background: currentColor;
+  mask: url("./wordmark.svg") center / 100% 100% no-repeat;
+  clip-path: inset(0 0 calc(100% - var(--cut-at)) 0);
+}
+
+.cutLine {
+  position: absolute;
+  inset: var(--cut-at) 0 auto;
+  height: var(--tt-hairline-w);
+  background: var(--tt-cut-dash);
+}
+
+/* ── Focus ────────────────────────────────────────────────────────── */
+.home:focus-visible,
+.indexLink:focus-visible,
+.legalLink:focus-visible,
+.language:focus-visible,
+.groupToggle:focus-visible,
+.badge:focus-visible,
+.cut:focus-visible {
+  border-radius: var(--tt-r-chip);
+  outline: var(--tt-focus-ring);
+  outline-offset: var(--tt-space-1);
+}
+
+.badge:focus-visible {
+  opacity: 1;
+  filter: none;
+}
+
+/* ── Tablet: three columns ────────────────────────────────────────── */
+@media (width <= 1023px) {
+  .cut {
+    display: none;
+  }
+
+  .index {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* ── Phone: the groups fold, one row each ─────────────────────────── */
+@media (width <= 640px) {
+  /* The page may ask the footer to keep room at its end (the shell's tab bar on a phone). */
+  .inner {
+    padding-top: var(--tt-space-12);
+    padding-bottom: var(--tt-footer-tail, 0);
+  }
+
+  .signature {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .index {
+    grid-auto-flow: row;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    margin-top: var(--tt-space-12);
+    border-top: var(--tt-hairline-w) solid var(--rule);
+  }
+
+  .group {
+    border-bottom: var(--tt-hairline-w) solid var(--rule);
+  }
+
+  .groupTitle {
+    margin: 0;
+  }
+
+  .groupName {
+    display: none;
+  }
+
+  .groupToggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: var(--tt-tap);
+    padding: var(--tt-space-2) 0;
+    border: 0;
+    background: none;
+    color: var(--tt-ink);
+    font: var(--tt-label-font);
+    letter-spacing: var(--tt-label-tracking);
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .groupChevron {
+    width: var(--tt-space-4);
+    height: var(--tt-space-4);
+    fill: none;
+    stroke: var(--tt-meta);
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: transform var(--tt-dur-state) var(--tt-ease);
+  }
+
+  .group[data-open] .groupChevron {
+    transform: rotate(180deg);
+  }
+
+  .groupList {
+    gap: 0;
+    padding-bottom: var(--tt-space-3);
+  }
+
+  .group:not([data-open]) .groupList {
+    display: none;
+  }
+
+  .indexLink {
+    display: flex;
+    align-items: center;
+    min-height: var(--tt-tap);
+    font: var(--tt-text-font);
+    letter-spacing: var(--tt-text-tracking);
+  }
+
+  .badges {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: var(--tt-space-12);
+  }
+
+  .rail {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: var(--tt-space-12);
+  }
+
+  .badges + .rail {
+    margin-top: 0;
+  }
+
+  /* Under the last group's rule, the rail needs no rule of its own. */
+  .index + .rail {
+    margin-top: 0;
+    border-top: 0;
+  }
+
+  .legal > span {
+    flex-basis: 100%;
+  }
+
+  .legalLink,
+  .language {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--tt-tap);
+  }
+}
+
+/* Without motion: no transitions. */
+@media (prefers-reduced-motion: reduce) {
+  .indexLink,
+  .legalLink,
+  .badge,
+  .groupChevron {
+    transition: none;
+  }
+}

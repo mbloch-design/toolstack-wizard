@@ -2638,10 +2638,11 @@ export default defineConfig(({ mode, isSsrBuild }) => {
   publicDir: isSsrBuild ? false : undefined,
   // CSS Modules: short class names in production. They repeat in every page's critical CSS (artefact
   // budget, 11/11/2026); the name only depends on the file and the class, so the SSR and client builds agree.
-  // The shell's classes (src/ds/Shell) start with « S »: they are on every page, so their critical rules are moved
-  // into one block shared by all pages instead of being copied into each page's critical file.
+  // The shell's classes (src/ds/Shell) and the footer's (src/ds/Footer, the frame's end, 04/12/2026) start with « S »:
+  // they are on every page, so their critical rules are moved into one block shared by all pages instead of being
+  // copied into each page's critical file (the footer alone weighed 7.5 KB in each of 1,228 files).
   css: mode === "production" ? { modules: { generateScopedName: (name: string, filename: string) =>
-    `${filename.includes("/ds/Shell/") ? "S" : "t"}${crypto.createHash("sha256").update(`${filename}:${name}`).digest("base64url").slice(0, 6)}` } } : undefined,
+    `${/\/ds\/(Shell|Footer)\//.test(filename) ? "S" : "t"}${crypto.createHash("sha256").update(`${filename}:${name}`).digest("base64url").slice(0, 6)}` } } : undefined,
   server: {
     host: "::",
     port: process.env.PORT ? Number(process.env.PORT) : undefined,
