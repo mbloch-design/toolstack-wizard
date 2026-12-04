@@ -1518,6 +1518,7 @@
    colour rising from the bottom over the whole width, the frosted grain over it. Weight, and nothing more to click. */
 .hubHero[data-slab] {
   --b1: var(--tt-brand);
+
   position: relative;
   isolation: isolate;
   box-sizing: border-box;
@@ -1532,10 +1533,12 @@
   --l1: var(--tt-range-2);
   --l2: var(--tt-range-1);
   --l3: var(--tt-range-6);
+
   position: absolute;
   z-index: -1;
   inset: calc(var(--tt-space-10) * -2) -10% 0;
   pointer-events: none;
+
   /* Overlapping lights of different sizes, off-centre, so the colours mix into one another instead of sitting side by side. */
   background:
     radial-gradient(30% 42% at 22% 38%, color-mix(in oklch, var(--l1) 42%, transparent), transparent 70%),
@@ -1551,27 +1554,6 @@
   --l1: var(--tt-range-3);
   --l2: var(--tt-range-4);
   --l3: var(--tt-range-5);
-}
-
-/* On the light, the search floats instead of being drawn: no grey line, a soft lift (the glass chip's), the
-   line darkening only on hover. */
-.hubHero[data-slab] .hubSearch {
-  box-shadow: var(--tt-glass-chip-lift);
-}
-
-.hubHero[data-slab] .hubSearch:hover {
-  box-shadow: var(--tt-glass-chip-lift), var(--tt-hairline-ink);
-}
-
-/* On the band of light the grey chips would melt into it: white, with a raised hairline, like the search field. */
-.hubHero[data-slab] .chipLink {
-  background: var(--tt-bg);
-  box-shadow: var(--tt-glass-chip-edge);
-  transition: box-shadow 0.15s ease;
-}
-
-.hubHero[data-slab] .chipLink:hover {
-  box-shadow: var(--tt-glass-chip-edge), var(--tt-hairline-ink);
 }
 
 .hubHero[data-slab] > :not(.hubHeroLight) {
@@ -1622,7 +1604,7 @@
   box-shadow: var(--tt-hairline-ink);
 }
 
-.hubSearch > svg {
+.hubSearchIcon {
   flex: none;
   width: var(--tt-icon-l);
   height: var(--tt-icon-l);
@@ -1655,7 +1637,6 @@
 /* One clear cross only: ours. The browser's own is hidden. */
 .hubSearchField::-webkit-search-cancel-button,
 .hubSearchField::-webkit-search-decoration {
-  -webkit-appearance: none;
   appearance: none;
   display: none;
 }
@@ -1709,6 +1690,7 @@
   min-width: 0;
   width: 100%;
   max-width: 600px;
+
   /* A field of the search's glass, the copy button inside it: the command sits somewhere instead of floating. */
   padding: var(--tt-space-1) var(--tt-space-1) var(--tt-space-1) var(--tt-space-4);
   border-radius: var(--tt-r-pill);
@@ -1942,6 +1924,33 @@
   text-decoration: none;
 }
 
+/* On the light, the search floats instead of being drawn: no grey line, a soft lift (the glass chip's), the
+   line darkening only on hover. */
+.hubHero[data-slab] .hubSearch {
+  --search-lift: var(--tt-glass-chip-lift);
+  --search-lift-hover: var(--tt-glass-chip-lift), var(--tt-hairline-ink);
+
+  box-shadow: var(--search-lift);
+}
+
+.hubHero[data-slab] .hubSearch:hover {
+  box-shadow: var(--search-lift-hover);
+}
+
+/* On the band of light the grey chips would melt into it: white, with a raised hairline, like the search field. */
+.hubHero[data-slab] .chipLink {
+  --chip-edge-hover: var(--tt-glass-chip-edge), var(--tt-hairline-ink);
+
+  background: var(--tt-bg);
+  box-shadow: var(--tt-glass-chip-edge);
+  transition: box-shadow 0.15s ease;
+}
+
+.hubHero[data-slab] .chipLink:hover {
+  box-shadow: var(--chip-edge-hover);
+}
+
+
 .statRow {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
@@ -2066,6 +2075,7 @@
 }
 
 /* One rule for a count on a chip: in the chip, after its label, in ink (never raised to a corner). */
+
 /* The count beside a filter's label (Michael 03/12: a superscript lifts out of the pill): on the label's line, smaller,
    tabular, in the brand blue of the catalogue's counts; on the chosen (black) chip it takes the chip's ink. */
 .filterCount {
@@ -2073,7 +2083,7 @@
   color: var(--tt-brand);
   font: var(--tt-note-font);
   font-size: var(--tt-count-small);
-  font-weight: 500;
+  font-weight: var(--tt-w-caps);
   letter-spacing: var(--tt-note-tracking);
   font-variant-numeric: tabular-nums;
   vertical-align: baseline;
@@ -2129,9 +2139,7 @@
 
 @media (width >= 900px) {
   .listCols {
-    grid-template-areas: "filters count" "filters results";
-    grid-template-rows: auto 1fr;
-    grid-template-columns: 240px minmax(0, 1fr);
+    grid-template: "filters count" auto "filters results" 1fr / 240px minmax(0, 1fr);
     row-gap: var(--tt-space-6);
   }
 
@@ -2228,6 +2236,7 @@
 
 .hubInstallRow .devCode {
   font: var(--tt-code-font);
+
   /* Still scrolls (and copies whole), without a bar: its end fades out to say it goes on. */
   scrollbar-width: none;
   mask-image: linear-gradient(to right, #000 calc(100% - var(--tt-space-6)), transparent);
@@ -3271,6 +3280,17 @@
   text-align: start;
 }
 
+/* « À savoir avant de brancher », under the permissions table: the freelancer's warnings, 24 below the table, 12 under the H3. */
+.controlWarnings {
+  display: grid;
+  gap: var(--tt-space-3);
+  margin-top: var(--tt-space-6);
+}
+
+.controlWarnings > * {
+  margin: 0;
+}
+
 .permRow > * {
   padding: var(--tt-space-4) var(--tt-space-4) var(--tt-space-4) 0;
   text-align: start;
@@ -3506,16 +3526,6 @@
   gap: var(--tt-space-2) var(--tt-space-6);
 }
 
-/* « À savoir avant de brancher », under the permissions table: the freelancer's warnings, 24 below the table, 12 under the H3. */
-.controlWarnings {
-  display: grid;
-  gap: var(--tt-space-3);
-  margin-top: var(--tt-space-6);
-}
-
-.controlWarnings > * {
-  margin: 0;
-}
 
 /* « Ce qui a changé en 2026 »: oldest to newest. Narrow, the steps hang from a rail on the left; from 760px, the rail
    runs across the chapter and the seven steps share its width. No sideways scroll: every step stays in view. */
@@ -3531,8 +3541,16 @@
   display: grid;
   gap: var(--tt-space-1);
   align-content: start;
+
+  --rail: color-mix(in oklch, var(--tt-ink) 12%, transparent);
+  --rail-left: inset 2px 0 0 var(--rail);
+  --rail-top: inset 0 2px 0 var(--rail);
+  --rail-top-ink: inset 0 2px 0 var(--tt-ink);
+  --dot-ring: 0 0 0 5px var(--rail);
+  --dot-size: 8px;
+
   padding: 0 0 var(--tt-space-5) var(--tt-space-5);
-  box-shadow: inset 2px 0 0 color-mix(in oklch, var(--tt-ink) 12%, transparent);
+  box-shadow: var(--rail-left);
 }
 
 .timelineItem::before {
@@ -3540,24 +3558,40 @@
   position: absolute;
   top: 0.55em;
   left: -3px;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
+  width: var(--dot-size);
+  height: var(--dot-size);
+  border-radius: var(--tt-r-pill);
   background: var(--tt-ink);
 }
 
-.timelineItem:last-child { padding-bottom: 0; }
-.timelineItem:last-child::before { box-shadow: 0 0 0 5px color-mix(in oklch, var(--tt-ink) 12%, transparent); }
+.timelineItem:last-child {
+  padding-bottom: 0;
+}
+
+.timelineItem:last-child::before {
+  box-shadow: var(--dot-ring);
+}
 
 @container (width >= 760px) {
-  .timeline { grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; }
+  .timeline {
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+  }
+
   .timelineItem {
     gap: var(--tt-space-2);
     padding: var(--tt-space-5) var(--tt-space-4) 0 0;
-    box-shadow: inset 0 2px 0 color-mix(in oklch, var(--tt-ink) 12%, transparent);
+    box-shadow: var(--rail-top);
   }
-  .timelineItem::before { top: -3px; left: 0; }
-  .timelineItem:last-child { box-shadow: inset 0 2px 0 var(--tt-ink); }
+
+  .timelineItem::before {
+    top: calc(var(--dot-size) / -2 + 1px);
+    left: 0;
+  }
+
+  .timelineItem:last-child {
+    box-shadow: var(--rail-top-ink);
+  }
 }
 
 .timelineDate {
@@ -3587,7 +3621,10 @@
   scroll-margin-top: var(--tt-space-10);
 }
 
-.glossaryEntry:first-child { padding-top: 0; box-shadow: none; }
+.glossaryEntry:first-child {
+  padding-top: 0;
+  box-shadow: none;
+}
 
 @container (width >= 760px) {
   .glossaryEntry { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
@@ -3612,14 +3649,13 @@
   color: var(--tt-ink);
 }
 
-.glossaryIcon svg {
-  width: 20px;
-  height: 20px;
-}
 
 /* The notion's name follows the reader down its text on wide screens. */
 @container (width >= 760px) {
-  .glossaryTitle { position: sticky; top: var(--tt-space-10); }
+  .glossaryTitle {
+    position: sticky;
+    top: var(--tt-space-10);
+  }
 }
 
 /* Three levels, three sizes: the definition large, the example as body text, the landmarks small, their tags hung in a
@@ -3653,7 +3689,7 @@
 
 .glossaryTag {
   justify-self: start;
-  padding: 3px var(--tt-space-2);
+  padding: var(--tt-space-1) var(--tt-space-2);
   border-radius: var(--tt-r-pill);
   background: color-mix(in oklch, var(--tt-ink) 6%, transparent);
   color: var(--tt-ink);

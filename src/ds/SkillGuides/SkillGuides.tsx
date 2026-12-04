@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from "react";
+import { cloneElement, useState, type ReactElement, type ReactNode } from "react";
 import { ArrowUpRight, BadgeCheck, BarChart3, ShieldCheck, Check, ClipboardCheck, Code2, Copy, FileText, Globe, Megaphone, MessageSquare, Palette, PenLine, Database, Plug, Receipt, Search, UserRound, X, Workflow, HelpCircle, GitCompare, Rocket, Briefcase } from "@/lib/icons";
 import { SAFETY_WORDS, say, skillTitle, typo, type Lang, type Pair, type SafetyLevel, type SkillSheet } from "@/lib/agents";
 import { SafetyBadge, SkillInstallSection, ClientMark, CopyBlock, Sources, SkillBrief, SkillCues, SkillPlug, pageTitles, skillCues, PublisherMark } from "../AgentSheet/AgentSheet";
@@ -95,7 +95,7 @@ export function AiToolsGuideView({ lang, link, reportHref }: { lang: Lang; link:
               {group.concepts.map((concept) => (
                 <section key={concept.id} id={concept.id} className={styles.glossaryEntry} aria-labelledby={`${concept.id}-title`}>
                   <h3 id={`${concept.id}-title`} className={styles.glossaryTitle}>
-                    <span className={styles.glossaryIcon} aria-hidden="true">{ICONS[concept.id] ?? <FileText />}</span>
+                    <span className={styles.glossaryIcon} aria-hidden="true">{cloneElement((ICONS[concept.id] ?? <FileText />) as ReactElement<{ size?: number }>, { size: 20 })}</span>
                     {say(lang, concept.name)}
                   </h3>
                   <div className={styles.glossaryBody}>
@@ -332,7 +332,7 @@ export function SkillsHubView({ lang, categories, link, onSearch, command, share
             <h1 className={styles.hubTitleBig}>{t("Les skills", "Skills")}</h1>
             <p className={styles.hubSub}>{t("Des skills pour que ton IA fasse mieux tes devis, tes comptes rendus et tes présentations.", "Skills so your AI does your quotes, your reports and your decks better.")}</p>
             <form className={styles.hubSearch} role="search" onSubmit={(event) => { event.preventDefault(); onSearch(query.trim()); }}>
-              <Search aria-hidden="true" />
+              <Search className={styles.hubSearchIcon} aria-hidden="true" />
               <input className={styles.hubSearchField} type="search" value={query} onChange={(event) => setQuery(event.target.value)} aria-label={t("Chercher un skill", "Search for a skill")} placeholder={t("Devis, facture…", "Quote, invoice…")} />
               <SearchClear value={query} onClear={() => setQuery("")} label={t("Effacer la recherche", "Clear the search")} />
               <button type="submit" className={styles.hubSearchGo}>{t("Chercher", "Search")}</button>
@@ -450,7 +450,7 @@ export function McpHubView({ lang, link, shelves, query, onQuery, onSearch, reco
             <h1 className={styles.hubTitleBig}>{t("Serveurs MCP", "MCP servers")}</h1>
             <p className={styles.hubSub}>{t("Branche ton IA à tes outils : Notion, Stripe, Canva…", "Plug your AI into your tools: Notion, Stripe, Canva…")}</p>
             <form className={styles.hubSearch} role="search" onSubmit={(event) => { event.preventDefault(); onSearch(query.trim()); }}>
-              <Search aria-hidden="true" />
+              <Search className={styles.hubSearchIcon} aria-hidden="true" />
               <input className={styles.hubSearchField} type="search" value={query} onChange={(event) => onQuery(event.target.value)} aria-label={t("Chercher un serveur", "Search for a server")} placeholder={t("Notion, Stripe, Canva…", "Notion, Stripe, Canva…")} />
               <SearchClear value={query} onClear={() => onQuery("")} label={t("Effacer la recherche", "Clear the search")} />
               <button type="submit" className={styles.hubSearchGo}>{t("Chercher", "Search")}</button>
@@ -615,7 +615,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
               <button type="button" className={`${styles.chip} ${styles.filterOpen}`} aria-expanded={open} onClick={() => setOpen(!open)}>{t("Filtres", "Filters")}{active > 0 ? ` (${active})` : ""}</button>
               <div className={styles.filtersBody} data-open={open}>
                 <div className={styles.hubSearch} data-compact="" role="search">
-                  <Search aria-hidden="true" />
+                  <Search className={styles.hubSearchIcon} aria-hidden="true" />
                   <input className={styles.hubSearchField} type="search" value={params.get("q") ?? ""} onChange={(event) => setParam("q", event.target.value)} aria-label={t("Chercher un skill", "Search for a skill")} placeholder={t("Devis, facture…", "Quote, invoice…")} />
                   <SearchClear value={params.get("q") ?? ""} onClear={() => setParam("q", "")} label={t("Effacer la recherche", "Clear the search")} />
                 </div>
@@ -838,7 +838,7 @@ export function McpListView({ lang, rows, shelves, params, setParam, clear, link
               <button type="button" className={`${styles.chip} ${styles.filterOpen}`} aria-expanded={open} onClick={() => setOpen(!open)}>{t("Filtres", "Filters")}{active > 0 ? ` (${active})` : ""}</button>
               <div className={styles.filtersBody} data-open={open}>
                 <div className={styles.hubSearch} data-compact="" role="search">
-                  <Search aria-hidden="true" />
+                  <Search className={styles.hubSearchIcon} aria-hidden="true" />
                   <input className={styles.hubSearchField} type="search" value={q} onChange={(event) => setParam("q", event.target.value)} aria-label={t("Chercher un serveur", "Search for a server")} placeholder={t("Notion, paiements…", "Notion, payments…")} />
                   <SearchClear value={q} onClear={() => setParam("q", "")} label={t("Effacer la recherche", "Clear the search")} />
                 </div>

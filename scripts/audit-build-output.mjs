@@ -105,7 +105,9 @@ const budgets = {
   // 2026-11-26: the same ~60 critical-CSS variants of the MediaCard on tool pages, measured 38.3 MiB.
   // 2026-11-26: plus six submitted fiches and their critical CSS, measured 38.7 MiB
   // locally and 39.0 MiB in CI with the account flags on: the ceiling follows CI.
-  cssBytes: 39.3 * MiB,
+  // 2026-12-04: R4 merged with main (hub halo, guide, glossary and timeline styles in the shared critical CSS): 39.3 MiB
+  // locally, 39.5 MiB in CI with the account flags on. Ceiling follows CI with the same margin.
+  cssBytes: 39.8 * MiB,
   duplicateBytes: 3 * MiB,
 };
 
