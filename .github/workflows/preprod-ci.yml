@@ -239,7 +239,7 @@ jobs:
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           changed=$(git diff --name-only "${{ github.event.pull_request.base.sha }}...${{ github.event.pull_request.head.sha }}")
           echo "$changed"
-          pattern='^(src/data/agents/|src/ds/(AgentSheet|SkillGuides|AgentAccess|AgentHub)/|src/pages/(Agent[^/]*|agentCardParts)\.tsx$|research/(mcp|skills)/|e2e/rubrique\.spec\.ts$|playwright(\.rubrique)?\.config\.ts$|scripts/check-rubrique-text\.mjs$|visual/rubrique/|package(-lock)?\.json$)'
+          pattern='^(src/data/agents/|src/ds/(AgentSheet|SkillGuides|AgentAccess|AgentHub)/|src/pages/(Agent[^/]*|agentCardParts)\.tsx$|research/(mcp|skills)/|e2e/rubrique\.spec\.ts$|playwright(\.rubrique)?\.config\.ts$|scripts/check-rubrique-text\.mjs$|visual/rubrique/|package(-lock)?\.json$|\.github/workflows/preprod-ci\.yml$)'
           if echo "$changed" | grep -Eq "$pattern"; then echo "audit=true" >> "$GITHUB_OUTPUT"; else echo "audit=false" >> "$GITHUB_OUTPUT"; echo "No agents section file changed: audit skipped, captures still compared."; fi
       - name: Agents section audit (editorial text, structure, axe)
         if: steps.scope.outputs.audit == 'true'
