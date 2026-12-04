@@ -9,7 +9,9 @@ import styles from "./Shell.module.css";
  * and the actions on the right. Router-free: every link is drawn by `link`, so the site passes its router link
  * and Storybook a plain anchor.
  */
-export type ShellLinkProps = { to: string; className?: string; children: ReactNode; "aria-current"?: "page"; "aria-label"?: string; title?: string; onClick?: (event: MouseEvent<HTMLAnchorElement>) => void };
+export type ShellLinkProps = { to: string; className?: string; children: ReactNode; "aria-current"?: "page"; "aria-label"?: string; title?: string; onClick?: (event: MouseEvent<HTMLAnchorElement>) => void;
+  /** A link to the same page in another language (the footer's language). */
+  hrefLang?: string; lang?: string };
 /** Forwards its ref and any other prop: the tooltip of the folded sidebar anchors on the link itself. */
 export type ShellLink = ComponentType<ShellLinkProps & RefAttributes<HTMLAnchorElement>>;
 const PlainLink: ShellLink = forwardRef<HTMLAnchorElement, ShellLinkProps>(function PlainLink({ to, children, ...rest }, ref) { return <a ref={ref} href={to} {...rest}>{children}</a>; });
