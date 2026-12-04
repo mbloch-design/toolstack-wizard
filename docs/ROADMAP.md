@@ -28,14 +28,16 @@ Elles valent pour tous les chantiers (décidées avec Michael le 02/12/2026 : le
 
 | Chantier | Ce qui reste (état au dernier relevé daté) |
 |---|---|
-| Axe agents et MCP | Fiches MCP avec l'avis de free et les illustrations sur une branche locale, non publiées : voir [la feuille de route R1–R6](#suite-agents). S2 et S3 ci-dessous. |
+| Axe agents et MCP | R1, R2 et R4 publiés sur `main` (04/12/2026 : PR #14, rubrique « Outils pour l'IA », 19 fiches MCP, skills, guide `/agents/start`). Prochaine étape : **R3**, faire circuler l'avis sur les fiches outils et les index. Puis R5 (fraîcheur et mesure) et R6 (illustrations, décision de Michael). Voir [la feuille de route R1–R6](#suite-agents). S2 et S3 ci-dessous. |
 | Comptes (Livraison A) | Derrière des flags désactivés ; points ouverts avant activation dans [Livraison A](#livraison-a). |
-| R3/R7 — Architecture et chargement catalogue | Validés localement au 17/10, publication en attente à reconfirmer : contrôler parcours, requêtes, compression et cache CDN en production après publication. [Mesures et retour arrière](PROJECTION_INDEX_NAVIGATEUR_2026-10-08.md#r7-compact-2026-10-17). |
+| Ma stack R3/R7 — Architecture et chargement catalogue | Validés localement au 17/10, publication en attente à reconfirmer : contrôler parcours, requêtes, compression et cache CDN en production après publication. [Mesures et retour arrière](PROJECTION_INDEX_NAVIGATEUR_2026-10-08.md#r7-compact-2026-10-17). |
 | R9 — Instrumentation et essais utilisateurs | Événements acceptés par GA4 ; visibilité dans les rapports et exploitation de l'entonnoir à vérifier. Essais réels reportés par le propriétaire, protocole prêt ([R9](R9_RECETTE_UTILISATEURS.md)). |
 | R8 — Accessibilité | Couverture exhaustive, WebKit et lecteurs d'écran différés. |
 | R11 — SEO | Réexploration Google après publication, à suivre dans Search Console. |
-| R5/R6 — Relations et catalogue | Différés ; 172 ajouts en attente et 72 validations STALE conservés. Revoir processus et budget avant reprise. |
+| Ma stack R5/R6 — Relations et catalogue | Différés ; 172 ajouts en attente et 72 validations STALE conservés. Revoir processus et budget avant reprise. |
 | Soumissions et paiement | Chantier séparé : voir [Soumissions](#soumissions). Copie privée locale du jeton Redis à actualiser. |
+
+> Les R1 à R6 de l'axe agents ci-dessous sont une série distincte des lots « Ma stack » R3/R7, R5/R6, R8, R9 et R11 du tableau ci-dessus (voir [`MA_STACK_ROADMAP.md`](./MA_STACK_ROADMAP.md)).
 
 <a id="suite-agents"></a>
 <a id="axe-agentique-mcp"></a>
@@ -51,13 +53,15 @@ Retour de Michael : les fiches restaient un mode d'emploi (« trop annuaire »).
 - **Données** : bloc `advice` dans `research/mcp/<serveur>.json`, validé par `scripts/lib/agent-access.mjs` : `verdict`, `intro` (voix de pair), `situations` (2-3 : `title` court sur une ligne, `gain` titre-bénéfice, `ask`, `source`, `icon`, `scene` facultative), `tips` (3-5) et `pitfalls` (2-4, `workaround` facultatif), chacun avec `title`, `icon` (liste fermée) et sa `source` ; `community: true` pour un retour d'utilisateurs.
 - **Fiche** (`AgentSheet`) : verdict en tête ; cartes de situation (scène crayon ou pastille, surtitre, titre, demande en bulle, copie) ; « D'un free à l'autre » (introduction en chapeau, cartes de conseils et de pièges, source au pied de chaque carte) ; « Garder la main » et « Notre avis » sur le blanc ; tableau des actions structuré ; section Sources (pages de l'éditeur).
 - **Règles** : jamais « testé » ; vouvoiement ; aucun montant, quota ni durée dans la prose ; un conseil non sourcé est retiré.
-- **État au 19/11 (fin de journée)** : les 19 serveurs ont leur `advice` ; Notion, Canva et Stripe ont leurs 9 scènes au crayon ; les 48 scènes des 16 autres sont en cours (session « Cadrer les illustrations dessinées des fiches MCP »). Tout est sur la branche locale `claude/mcp-illustrations` (worktree `admiring-shaw-b9c724`), qui descend de `integration/agents-ma-stack` ; rien n'est fusionné ni poussé. `main` = `origin/main` à 09f5fe04 (CI verte).
+- **État au 19/11 (fin de journée)** : les 19 serveurs ont leur `advice` ; Notion, Canva et Stripe ont leurs 9 scènes au crayon ; les 48 scènes des 16 autres sont en cours (session « Cadrer les illustrations dessinées des fiches MCP »). Tout est sur la branche locale `claude/mcp-illustrations` (worktree `admiring-shaw-b9c724`), qui descend de `integration/agents-ma-stack` ; rien n'est fusionné ni poussé. `main` = `origin/main` à 09f5fe04 (CI verte). **Dépassé : publié sur `main`, voir R1.**
 
 ### Feuille de route après les fiches MCP (19/11/2026)
 
-Ordre recommandé : R1 puis R2 dans la foulée (ils transforment le travail fait en trafic), R3 et R4 en sessions séparées, R5 en continu. Chaque étape a son brief autonome : une session d'exécution le suit sans relire l'historique. Les points marqués **[Michael]** attendent sa décision.
+Ordre recommandé (R1, R2 et R4 faits au 04/12/2026 ; reste R3, puis R5 et R6) : R1 puis R2 dans la foulée (ils transforment le travail fait en trafic), R3 et R4 en sessions séparées, R5 en continu. Chaque étape a son brief autonome : une session d'exécution le suit sans relire l'historique. Les points marqués **[Michael]** attendent sa décision.
 
 #### R1 — Mettre en ligne (priorité 1)
+
+**Fait (relevé du 04/12/2026)** : les 19 fiches MCP et leurs illustrations sont sur `origin/main`, CI verte.
 
 **But** : le pilote et la déclinaison sur `main`, CI verte.
 **Prérequis** : les 48 scènes faites et vérifiées sur `claude/mcp-illustrations`.
@@ -68,6 +72,8 @@ Ordre recommandé : R1 puis R2 dans la foulée (ils transforment le travail fait
 
 #### R2 — Récolter le SEO du nouveau contenu (priorité 2)
 
+**Fait (relevé du 04/12/2026)** : publié sur `main` avec R1. Reste : valider le balisage dans le validateur schema.org.
+
 **But** : que moteurs et assistants lisent l'avis, pas l'ancien mode d'emploi.
 1. Réécrire `meta_description` (fr/en, 140 à 155 signes, contrôlé par la garde) des 19 serveurs à partir du verdict et d'une situation, sans prix.
 2. Données structurées dans le prérendu (`src/lib/agentsSeo.ts`, source unique avec `vite.config.ts`) : les situations en `HowTo` ou les questions en `FAQPage`, selon ce que Google affiche encore ; vérifier avec `npm run check:agents-seo` et le test de résultats enrichis.
@@ -76,6 +82,8 @@ Ordre recommandé : R1 puis R2 dans la foulée (ils transforment le travail fait
 **État au 19/11** : fait sur `claude/r2-seo-mcp-7c354f` (non poussé, à fusionner avec R1). Descriptions réécrites, FAQPage enrichie, `llms*` régénérés ; toutes les vérifications passent. Le test de résultats enrichis ne montrera rien pour la FAQ : Google a retiré ce résultat enrichi le 7 mai 2026 (et HowTo en 2023). Il reste à valider le balisage dans le validateur schema.org une fois en ligne.
 
 #### R3 — Faire circuler l'avis sur le site
+
+**Prochaine étape (04/12/2026)** : pas commencé.
 
 **But** : l'avis se voit là où le free décide.
 1. Bloc « Assistant IA » des fiches outils (`src/data/agents/advice.json`, projeté par `scripts/project-agents.mjs`) : reprendre le verdict et la première situation (scène ou pastille), lien vers la fiche MCP.
@@ -90,7 +98,7 @@ Ordre recommandé : R1 puis R2 dans la foulée (ils transforment le travail fait
 2. Recherche sourcée par lots de 10 (même brief que les serveurs, mêmes règles), relue avant intégration.
 3. `SkillSheetView` reprend les cartes de situation et de conseils de la fiche serveur.
 **État (26/11/2026)** : pilote refait en fiche complète (7 chapitres sur le modèle serveur : c'est quoi, comment l'avoir, situations, contenu, conseils et pièges, avis ; `advice` étendu avec `what`, `verify`, `for`/`not_for`, `origin`, `contains`, `limits`, `pitfalls`) ; garde `validateSkillAdvice`, `SkillAdviceSheet`, script `scripts/check-skill-advice.mjs` ; `notion-skills`, `stripe-best-practices`, `webflow-safe-publish` rédigés (1 appel Haiku). Les 57 autres gardent l'ancienne fiche tant que leur `advice` manque.
-**État (02/12/2026) — R4 fait, branche `claude/r4-skills-676f97` (non poussée)** : les 19 fiches MCP et les 9 skills en mise en page « directory » suivent un seul modèle : ordre narratif (Est-ce pour toi ?, Ce que ça change, Brancher ou Installer, Garder la main, Source), « L'essentiel » en 4 questions, carte de l'outil lié, « Mes N astuces » (3 au maximum), « Si ça ne marche pas » (problèmes en question, 4 au maximum), tableau des autorisations sur les MCP, Source en deux groupes. Garde-fous : page Conventions (Storybook), `npm run audit:rubrique` (texte, structure, axe, fil d'Ariane, curseur, chevauchement, replis, champs vides, sections creuses, captures) branché dans la CI, règles d'écriture contrôlées (phrases, jargon, vouvoiement, libellés d'interface non confirmés, désaccord entre notre analyse et un audit tiers).
+**Publié sur `main` le 04/12/2026 (PR #14, rubrique « Outils pour l'IA », guide `/agents/start`).** **État (02/12/2026) — R4 fait, branche `claude/r4-skills-676f97`** : les 19 fiches MCP et les 9 skills en mise en page « directory » suivent un seul modèle : ordre narratif (Est-ce pour toi ?, Ce que ça change, Brancher ou Installer, Garder la main, Source), « L'essentiel » en 4 questions, carte de l'outil lié, « Mes N astuces » (3 au maximum), « Si ça ne marche pas » (problèmes en question, 4 au maximum), tableau des autorisations sur les MCP, Source en deux groupes. Garde-fous : page Conventions (Storybook), `npm run audit:rubrique` (texte, structure, axe, fil d'Ariane, curseur, chevauchement, replis, champs vides, sections creuses, captures) branché dans la CI, règles d'écriture contrôlées (phrases, jargon, vouvoiement, libellés d'interface non confirmés, désaccord entre notre analyse et un audit tiers).
 **Reste (R4)** : (1) chantier catalogue d'outils, à part : descriptions gabarits (« aide à gérer signatures, contrats ou documents juridiques » sur 4 fiches), slogans à la place de descriptions (Make, Stripe, Miro, Google Analytics), `pricing` à relire fiche par fiche ; (2) références de captures de `audit:rubrique` à générer en CI (workflow `visual-baselines`, image Linux de Playwright : impossible sur macOS) ; (3) 205 avertissements de phrases de plus de 20 mots sur les fiches non mises en avant, non bloquants ; (4) pptx, xlsx et notion-skills sur l'ancienne mise en page (guide d'installation et points de résumé à écrire) ; (5) titres de dépannage en question, appliqués à HubSpot seulement ; (6) la règle des 3 astuces a retiré des astuces utiles sur 16 fiches MCP (liste dans le rapport de la branche).
 **Kits métier (03/12/2026)** : les kits « graphiste » et « consultant·e » sont des stacks, pas des skills : leurs pages restent accessibles hors de la navigation, en `noindex`, sans lien depuis les hubs ni /skills/start. À intégrer à la rubrique Stacks avec les Stacks IA.
 **Stacks IA : reportés (Michael, 26/11/2026)** : retirés de /fr/agents (section, puce de filtre, `?rayon=stacks`) ; la page de détail `/agents/stacks/<id>` n'est pas livrée (ni route, ni sitemap, ni lien). Les données restent dans `research/agents/ai-stacks.json` (validées par `validateAiStacks`, projetées en `src/data/agents/ai_stacks.json`, `label` court par skill déjà prévu) ; à reprendre quand le chantier sera relancé, avec des cartes entièrement cliquables vers cette page.
