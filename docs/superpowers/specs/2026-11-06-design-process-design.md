@@ -30,7 +30,7 @@ Hors champ : le hero, les ciseaux du logo, les pages autres que Ma stack (elles 
 | Accessibilité | addon a11y (axe). Une violation fait échouer le test. |
 | Régression visuelle | **Playwright `toHaveScreenshot`** sur chaque story, en 390, 768 et 1280, en clair et en sombre. Captures générées dans l'image Docker officielle de Playwright, pour avoir le même rendu en local et en CI. |
 | CI | `preprod-ci.yml` lance Stylelint, les tests de stories et les captures. Une différence bloque. |
-| Publication | Storybook statique sur un projet Vercel dédié, protégé par l'authentification Vercel (`design.tooltrim…`). Mis à jour à chaque push sur `main`. |
+| Publication | Storybook reste en local (`npm run storybook`) : décision de Michael du 04/12/2026, plus de mise en ligne sur Vercel (chaque push déclenchait un build payant de plus). La CI le construit encore pour les tests visuels, sans le publier. |
 
 ## Arborescence
 
