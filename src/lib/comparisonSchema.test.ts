@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { chatgptClaudeGuides } from "@/data/comparisonDecisionGuides";
-import { comparisonDates, comparisonJsonLd, comparisonJsonLdScript } from "./comparisonSchema";
+import { comparisonDates, comparisonJsonLd, comparisonJsonLdScript, comparisonMetaDescription } from "./comparisonSchema";
+import { FEATURED_COMPARISONS } from "@/data/comparisons";
 
 const toolA = { name: "ChatGPT", websiteUrl: "https://chatgpt.com" };
 const toolB = { name: "Claude", websiteUrl: "https://claude.com" };
@@ -81,5 +82,32 @@ describe("comparisonJsonLd", () => {
     expect(breadcrumb.itemListElement[1].name).toBe("Comparisons");
     expect(articleOf(en).author.jobTitle).toBe("Creative director");
     expect(articleOf(en).author.url).toBe(`${base}/en/about`);
+  });
+});
+
+describe("comparisonMetaDescription", () => {
+  it("part du résumé rédigé et ajoute la promesse quand la place le permet", () => {
+    const fr = comparisonMetaDescription({ lang: "fr", toolAName: "Notion", toolBName: "Trello", summary: "Docs ou tableau visuel ?" });
+    expect(fr).toBe("Notion vs Trello : Docs ou tableau visuel ? Prix vérifiés et verdict ToolTrim.");
+    const en = comparisonMetaDescription({ lang: "en", toolAName: "Notion", toolBName: "Trello", summary: "Docs or a visual board?" });
+    expect(en).toBe("Notion vs Trello: Docs or a visual board? Verified prices and ToolTrim verdict.");
+  });
+
+  it("n'ajoute pas la promesse au-delà de 160 signes", () => {
+    const summary = "x".repeat(130);
+    expect(comparisonMetaDescription({ lang: "fr", toolAName: "A", toolBName: "B", summary })).toBe(`A vs B : ${summary}`);
+  });
+
+  it("donne une description distincte, de 100 à 160 signes, à chaque duel publié", () => {
+    const descriptions = FEATURED_COMPARISONS.flatMap((pair) =>
+      (["fr", "en"] as const).map((lang) =>
+        comparisonMetaDescription({ lang, toolAName: pair.toolA, toolBName: pair.toolB, summary: lang === "fr" ? pair.summary : pair.summaryEn }),
+      ),
+    );
+    expect(new Set(descriptions).size).toBe(descriptions.length);
+    for (const description of descriptions) {
+      expect(description.length).toBeLessThanOrEqual(160);
+      expect(description.length).toBeGreaterThanOrEqual(100);
+    }
   });
 });

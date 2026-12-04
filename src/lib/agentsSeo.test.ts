@@ -32,6 +32,21 @@ describe("the agents section's SEO, one source (step 9)", () => {
     expect(serverSeo(desktop, "fr", true).title).toContain("(MCP de bureau)");
   });
 
+  it("names the assistant in the skill's title and gives the sheet its application (04/12/2026)", () => {
+    const word = skills.find((k) => k.slug === "docx")!;
+    expect(skillSeo(word, "fr").title).toBe("Word : skill officiel Anthropic pour Claude | ToolTrim");
+    expect(skillSeo(word, "en").title).toContain("skill for Claude");
+    for (const lang of ["fr", "en"] as const) {
+      for (const k of skills) {
+        const graph = skillSeo(k, lang).jsonLd["@graph"] as { "@type": string; publisher?: { name: string }; dateModified?: string; license?: string }[];
+        expect(graph.map((node) => node["@type"]), k.slug).toEqual(["SoftwareApplication", "BreadcrumbList"]);
+        expect(graph[0].publisher?.name, k.slug).toBe(k.publisher);
+        expect(graph[0].dateModified, k.slug).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+        if (graph[0].license) expect(graph[0].license).toMatch(/^https:\/\/spdx\.org\/licenses\/[A-Za-z0-9.+-]+\.html$/);
+      }
+    }
+  });
+
   it("elides before a vowel and never writes an English possessive", () => {
     expect(deName("Ahrefs")).toBe("d'Ahrefs");
     expect(deName("Notion")).toBe("de Notion");
