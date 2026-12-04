@@ -2,8 +2,8 @@
   "slug": "connect-recommend",
   "name": "connect-recommend",
   "display_name": {
-    "fr": "Recommandations Stripe Connect",
-    "en": "Stripe Connect recommendations"
+    "fr": "Choisir ta configuration Stripe Connect",
+    "en": "Choose your Stripe Connect setup"
   },
   "publisher": "Stripe",
   "official": true,
@@ -15,7 +15,7 @@
     "en": "Recommend the Stripe Connect setup for a marketplace or platform."
   },
   "use_case": {
-    "fr": "Recommande la configuration Stripe Connect d'une place de marché ou d'une plateforme : versements aux vendeurs, paiements partagés, vérification des vendeurs.",
+    "fr": "Recommande la configuration Stripe Connect d'une place de marché ou d'une plateforme. Couvre les versements aux vendeurs, les paiements partagés et la vérification des vendeurs.",
     "en": "Recommends the Stripe Connect setup for a marketplace or platform: payouts to sellers, split payments, verification of sellers."
   },
   "example": {
@@ -60,6 +60,242 @@
     {
       "label": "Stripe — source consultée",
       "url": "https://docs.stripe.com/.well-known/skills/index.json"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 2111,
+    "last_update": "2026-11-24",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/connect-recommend/SKILL.md",
+    "source": "https://github.com/stripe/ai/blob/main/skills/connect-recommend/SKILL.md",
+    "license": "MIT",
+    "lines": 361
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/stripe/ai/connect-recommend"
+    },
+    "repo": "stripe/ai",
+    "repo_url": "https://github.com/stripe/ai",
+    "installs": 4001,
+    "first_seen": "2026-06-17",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/connect-recommend/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/connect-recommend/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/stripe/ai/connect-recommend/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "stripe",
+  "layout": "directory",
+  "risk": {
+    "level": "read_only",
+    "fr": "Il lit ton projet et écrit un plan : à toi de décider à chaque étape.",
+    "en": "It reads your project and writes a plan: every step is your decision."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Une place de marché qui paie ses vendeurs se paramètre vite mal. Ce skill te fait choisir, une question à la fois, et te laisse un plan écrit.",
+      "en": "A marketplace that pays its sellers is easy to misconfigure. This skill has you choose, one question at a time, and leaves you a written plan.",
+      "source": "https://docs.stripe.com/skills.md"
+    },
+    "what": {
+      "fr": "Tu donnes l'adresse de ton entreprise ou tu la décris. L'assistant scanne ton projet, te pose ses questions une à une et recommande une configuration Stripe Connect.",
+      "en": "You give your company URL or describe it. The assistant scans your project, asks its questions one at a time and recommends a Stripe Connect setup."
+    },
+    "verify": {
+      "fr": "Décris une place de marché et demande une recommandation Connect. Il doit poser ses questions une à une, avec des choix numérotés.",
+      "en": "Describe a marketplace and ask for a Connect recommendation. It should ask questions one at a time, with numbered choices."
+    },
+    "for": {
+      "fr": "Tu construis une place de marché ou une plateforme qui répartit l'argent entre plusieurs parties.",
+      "en": "You build a marketplace or platform that splits money between several parties."
+    },
+    "not_for": {
+      "fr": "Ton application n'a pas de répartition d'argent entre parties : ce skill ne sert pas aux simples paiements.",
+      "en": "Your app does not route money between parties: this skill is not for plain payments."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Stripe : skills/connect-recommend",
+      "url": "https://github.com/stripe/ai/tree/main/skills/connect-recommend"
+    },
+    "contains": [
+      {
+        "fr": "Comprendre ton activité avant de scanner ton code.",
+        "en": "Understanding your business before scanning your code."
+      },
+      {
+        "fr": "Recommander une configuration Connect et un type de paiement.",
+        "en": "Recommending a Connect setup and a charge pattern."
+      },
+      {
+        "fr": "Te faire confirmer chaque décision, avec des choix numérotés.",
+        "en": "Having you confirm every decision, with numbered choices."
+      },
+      {
+        "fr": "Produire un plan de recommandation écrit.",
+        "en": "Producing a written recommendation plan."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il se limite à la configuration de Connect : il n'écrit pas ton intégration.",
+        "en": "It stays on the Connect setup: it does not write your integration."
+      },
+      {
+        "fr": "Il ne signale les limites hors sujet que si elles te concernent.",
+        "en": "It only raises out-of-scope limits when they concern you."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Lancer une place de marché",
+          "en": "Launching a marketplace"
+        },
+        "ask": {
+          "fr": "Je lance une place de marché de créateurs. Recommande-moi la configuration Stripe Connect.",
+          "en": "I am launching a creators marketplace. Recommend a Stripe Connect setup."
+        },
+        "gain": {
+          "fr": "Une configuration choisie en connaissance.",
+          "en": "A setup chosen knowingly."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "shop"
+      },
+      {
+        "title": {
+          "fr": "Relire une configuration existante",
+          "en": "Reviewing an existing setup"
+        },
+        "ask": {
+          "fr": "Scanne mon projet et dis-moi si ma configuration Connect convient à mon modèle.",
+          "en": "Scan my project and tell me whether my Connect setup fits my model."
+        },
+        "gain": {
+          "fr": "Un second avis avant de continuer.",
+          "en": "A second opinion before going on."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "search"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Donne l'adresse de ton site",
+          "en": "Give your website address"
+        },
+        "fr": "Une adresse d'entreprise suffit : le skill en tire ce qu'il faut pour commencer ses questions.",
+        "en": "A company address is enough: the skill draws what it needs to start its questions.",
+        "source": "https://github.com/stripe/ai/tree/main/skills/connect-recommend",
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Le plan semble trop générique ?",
+          "en": "The plan feels too generic?"
+        },
+        "fr": "Sans description précise de ton activité, les recommandations restent larges.",
+        "en": "Without a precise description of your business, the recommendations stay broad.",
+        "workaround": {
+          "fr": "Réponds aux questions une à une, avec le détail de ton modèle.",
+          "en": "Answer the questions one by one, with the detail of your model."
+        },
+        "source": "https://github.com/stripe/ai/tree/main/skills/connect-recommend",
+        "icon": "refine"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stripe : skills",
+        "url": "https://docs.stripe.com/skills.md"
+      },
+      {
+        "label": "Stripe : dépôt du skill",
+        "url": "https://github.com/stripe/ai/tree/main/skills/connect-recommend"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe. Il t'aide à choisir comment ta plateforme doit encaisser et payer.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe. It helps you choose how your platform should collect and pay out."
+    },
+    "tagline": {
+      "fr": "La bonne configuration Connect, pas à pas.",
+      "en": "The right Connect setup, step by step."
+    },
+    "without": {
+      "fr": "tu choisis une configuration Connect seul, au jugé.",
+      "en": "you choose a Connect setup alone, by guesswork."
+    },
+    "with": {
+      "fr": "il te guide question par question vers un plan écrit.",
+      "en": "it guides you question by question to a written plan."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Stripe",
+        "en": "Published by Stripe"
+      },
+      {
+        "fr": "Il faut un outil de code",
+        "en": "Needs a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il comprend ton activité avant de scanner ton projet.",
+      "en": "It understands your business before scanning your project."
+    },
+    {
+      "fr": "Il recommande une configuration Connect et un type de paiement.",
+      "en": "It recommends a Connect setup and a charge pattern."
+    },
+    {
+      "fr": "Il te fait confirmer chaque décision et écrit un plan.",
+      "en": "It has you confirm each decision and writes a plan."
     }
   ]
 }

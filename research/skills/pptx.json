@@ -1,0 +1,413 @@
+{
+  "slug": "pptx",
+  "name": "pptx",
+  "display_name": {
+    "fr": "PowerPoint",
+    "en": "PowerPoint"
+  },
+  "publisher": "Anthropic",
+  "official": true,
+  "host_tool": "claude",
+  "server": null,
+  "category": "documents",
+  "summary": {
+    "fr": "Créer et modifier des présentations PowerPoint.",
+    "en": "Create and edit PowerPoint presentations."
+  },
+  "use_case": {
+    "fr": "Crée des présentations PowerPoint à partir d'un thème, retouche un fichier existant et vérifie le rendu en images.",
+    "en": "Creates PowerPoint presentations from a theme, edits an existing file and checks the rendering as images."
+  },
+  "example": {
+    "fr": "Prépare une présentation de pitch pour le restaurant Martin.",
+    "en": "Prepare a pitch presentation for the Martin restaurant."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Ouvre Personnaliser > Compétences (Customize > Skills) et active ce skill avec son interrupteur : il y figure déjà.",
+        "en": "Open Customize > Skills and turn this skill on with its toggle: it is already listed."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "steps",
+      "value": {
+        "fr": "Copie le dossier du skill (skills/pptx du dépôt d'Anthropic) dans ~/.claude/skills/ pour toi, ou .claude/skills/ pour un projet.",
+        "en": "Copy the skill's folder (skills/pptx from Anthropic's repository) into ~/.claude/skills/ for yourself, or .claude/skills/ for a project."
+      }
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude, sur un forfait individuel, active « Créer et modifier des fichiers (Create and edit files) ». Tu le trouves dans Paramètres > Capacités (Settings > Capabilities).",
+    "en": "In Claude, on an individual plan: the “Create and edit files” setting turned on (Settings > Capabilities)."
+  },
+  "verified_on": "2026-11-26",
+  "docs_url": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+  "sources": [
+    {
+      "label": "Anthropic — skill pptx",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/pptx"
+    },
+    {
+      "label": "Aide Claude — utiliser les skills",
+      "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    },
+    {
+      "label": "Claude Code — skills",
+      "url": "https://code.claude.com/docs/en/skills"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Quand le pitch client doit tenir dans un PowerPoint pour demain, il t'évite la soirée de copier-coller de diapositives. Pour la touche finale, garde la main.",
+      "en": "When the client pitch has to fit a PowerPoint by tomorrow, it spares you the evening of pasting slides. For the final touch, keep your hands on it.",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/pptx"
+    },
+    "what": {
+      "fr": "Quand tu demandes une présentation (un pitch, une restitution de mission), l'assistant crée le fichier PowerPoint avec ses diapositives. Il peut aussi retoucher le tien.",
+      "en": "When you ask for a presentation (a pitch, a project debrief), the assistant builds the PowerPoint file with its slides. It can also edit yours."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à monter une présentation PowerPoint : tu décris le sujet, il te rend un fichier à projeter.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to build a PowerPoint deck: you describe the subject, it hands you a file to present."
+    },
+    "tagline": {
+      "fr": "Une présentation PowerPoint montée pour toi, pas un plan à habiller.",
+      "en": "A PowerPoint deck built for you, not an outline to dress up."
+    },
+    "without": {
+      "fr": "l'assistant te donne un plan de diapositives, et tu passes la soirée à les monter.",
+      "en": "the assistant gives you a slide outline, and you spend the evening building the slides."
+    },
+    "with": {
+      "fr": "il te rend le fichier .pptx, avec ses diapositives mises en page, et vérifie le rendu en images.",
+      "en": "it hands you the .pptx file with its slides laid out, and checks the rendering as images."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Anthropic",
+        "en": "Published by Anthropic"
+      },
+      {
+        "fr": "Déjà dans Claude, sans coder",
+        "en": "Already in Claude, no code"
+      },
+      {
+        "fr": "Aussi pour Claude Code",
+        "en": "Also for Claude Code"
+      }
+    ],
+    "verify": {
+      "fr": "Demande une présentation de trois diapositives : tu dois recevoir un fichier .pptx à ouvrir.",
+      "en": "Ask for a three-slide presentation: you should get a .pptx file to open."
+    },
+    "for": {
+      "fr": "Tu prépares des pitchs, des restitutions ou des propositions en présentation.",
+      "en": "You prepare pitches, debriefs or proposals as presentations."
+    },
+    "not_for": {
+      "fr": "Tes présentations sont déjà montées et il ne te manque que du contenu.",
+      "en": "Your decks are already built and you only lack content."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Anthropic : skills/pptx",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/pptx"
+    },
+    "contains": [
+      {
+        "fr": "Créer une présentation à partir d'un thème, de modèles de diapositives et de zones de texte.",
+        "en": "Create a presentation from a theme, slide layouts and text placeholders."
+      },
+      {
+        "fr": "Retoucher une présentation existante ou un modèle de ta marque.",
+        "en": "Edit an existing presentation or a template of your brand."
+      },
+      {
+        "fr": "Lire le contenu d'une présentation : textes, tableaux, notes.",
+        "en": "Read a presentation's content: text, tables, notes."
+      },
+      {
+        "fr": "Dupliquer, supprimer et réordonner les diapositives.",
+        "en": "Duplicate, delete and reorder slides."
+      },
+      {
+        "fr": "Vérifier le fichier, puis le rendre en images pour un contrôle visuel.",
+        "en": "Validate the file, then render it as images for a visual check."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Un réglage mal formé peut corrompre le fichier.",
+        "en": "A badly formed setting can corrupt the file."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Un pitch pour un nouveau client",
+          "en": "A pitch for a new client"
+        },
+        "ask": {
+          "fr": "Prépare une présentation de pitch pour le restaurant Martin : le problème, notre approche, trois exemples et les prochaines étapes.",
+          "en": "Prepare a pitch presentation for the Martin restaurant: the problem, our approach, three examples and next steps."
+        },
+        "gain": {
+          "fr": "Une présentation prête à projeter.",
+          "en": "A deck ready to present."
+        },
+        "source": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+        "icon": "deck"
+      },
+      {
+        "title": {
+          "fr": "Ta restitution de mission",
+          "en": "Your project debrief"
+        },
+        "ask": {
+          "fr": "Transforme mon compte rendu de mission ci-joint en présentation de restitution, une idée par diapositive.",
+          "en": "Turn my attached project report into a debrief presentation, one idea per slide."
+        },
+        "gain": {
+          "fr": "Les résultats, déjà mis en page.",
+          "en": "The results, already laid out."
+        },
+        "source": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+        "icon": "feedback"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Pars du modèle de ta marque",
+          "en": "Start from your brand template"
+        },
+        "fr": "Si tu as un modèle PowerPoint à tes couleurs, donne-le. Le skill sait retoucher un modèle existant plutôt que d'en inventer un.",
+        "en": "If you have a PowerPoint template in your colours, give it. The skill knows how to edit an existing template rather than invent one.",
+        "source": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+        "icon": "brand"
+      },
+      {
+        "title": {
+          "fr": "Ouvre le fichier avant d'envoyer",
+          "en": "Open the file before sending"
+        },
+        "fr": "Le skill contrôle le rendu en images, mais ouvre la présentation chez toi avant de l'envoyer au client.",
+        "en": "The skill checks the rendering as images, but open the deck yourself before sending it to the client.",
+        "source": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Une police s'affiche mal ?",
+          "en": "Does a font display badly?"
+        },
+        "fr": "Certaines polices (Georgia, Impact…) sont difficiles à vérifier. L'aperçu de contrôle peut ne pas montrer ce que verra le client.",
+        "en": "Some fonts (Georgia, Impact…) are hard to check: the check preview may not show what the client sees.",
+        "source": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+        "icon": "brand",
+        "workaround": {
+          "fr": "Ouvre le fichier dans PowerPoint et regarde les diapositives avant de l'envoyer.",
+          "en": "Open the file in PowerPoint and look at the slides before sending it."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anthropic — skill pptx",
+        "url": "https://github.com/anthropics/skills/tree/main/skills/pptx"
+      },
+      {
+        "label": "Aide Claude — utiliser les skills",
+        "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+      }
+    ]
+  },
+  "provenance": "official",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 2,
+  "checked_on": "2026-11-26",
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
+    "en": "It runs code to build the file: reread the result before sending it."
+  },
+  "analysis": {
+    "checked_on": "2026-11-26",
+    "scripts": [
+      "scripts/add_slide.py",
+      "scripts/apply_theme.js",
+      "scripts/clean.py",
+      "scripts/office/soffice.py",
+      "scripts/office/validate.py",
+      "scripts/slide_text.py",
+      "scripts/thumbnail.py"
+    ],
+    "runs": [
+      "pdftoppm",
+      "python",
+      "python3"
+    ],
+    "packages": [
+      "pptxgenjs",
+      "react",
+      "react-dom",
+      "react-icons",
+      "sharp"
+    ],
+    "network": [],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 80,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 200950,
+    "last_update": "2026-11-16",
+    "read_on": "2026-11-26"
+  },
+  "skill_md": {
+    "path": "/skill-files/pptx/SKILL.md",
+    "source": "https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 272,
+    "zip": {
+      "path": "/skill-files/pptx/pptx.zip",
+      "bytes": 185390
+    }
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : pour toi (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
+    "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: for you (~/.claude/skills/) or for a single project (.claude/skills/)."
+  },
+  "metrics": {
+    "read_on": "2026-11-26",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/skills/pptx"
+    },
+    "repo": "anthropics/skills",
+    "repo_url": "https://github.com/anthropics/skills",
+    "installs": 264600,
+    "first_seen": "2026-01-20",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/skills/pptx/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/skills/pptx/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "fail",
+        "url": "https://www.skills.sh/anthropics/skills/pptx/security/snyk",
+        "audited_on": "2026-11-16",
+        "level": "critical",
+        "reason": {
+          "fr": "Snyk signale l'exécution de scripts : c'est le fonctionnement normal de ce skill",
+          "en": "Snyk flags the running of scripts: that is how this skill normally works"
+        }
+      }
+    ]
+  },
+  "linked_tool": "powerpoint",
+  "summary_points": [
+    {
+      "fr": "Il crée une présentation à partir d'un thème, de modèles de diapositives et de zones de texte.",
+      "en": "It creates a presentation from a theme, slide templates and text boxes."
+    },
+    {
+      "fr": "Il retouche une présentation existante ou un modèle de ta marque.",
+      "en": "It edits an existing presentation or a template of your brand."
+    },
+    {
+      "fr": "Il lit le contenu d'une présentation, puis la rend en images pour un contrôle visuel.",
+      "en": "It reads a presentation's content, then renders it as images for a visual check."
+    }
+  ],
+  "layout": "directory",
+  "install_guide": {
+    "claude_web": {
+      "steps": [
+        {
+          "fr": "Ouvre `Paramètres > Capacités` (`Settings > Capabilities`) et active `Créer et modifier des fichiers` (`Create and edit files`).",
+          "en": "Open `Settings > Capabilities` and turn on `Create and edit files`.",
+          "link": {
+            "url": "https://claude.ai/settings/capabilities",
+            "label": {
+              "fr": "Ouvrir les réglages",
+              "en": "Open the settings"
+            }
+          },
+          "note": {
+            "fr": "Sur Free, Pro et Max, tu l'actives toi-même ; sur Team et Enterprise, c'est l'administrateur.",
+            "en": "On Free, Pro and Max you turn it on yourself; on Team and Enterprise, the administrator does."
+          }
+        },
+        {
+          "fr": "Ouvre `Personnaliser > Compétences` (`Customize > Skills`).",
+          "en": "Open `Customize > Skills`."
+        },
+        {
+          "fr": "Vérifie que l'interrupteur du skill « pptx » est activé.",
+          "en": "Check that the “pptx” skill is on: it is the toggle."
+        },
+        {
+          "fr": "Pour tester, demande-lui : « Crée une présentation de cinq diapositives ».",
+          "en": "To test it, ask: “Create a five-slide presentation”."
+        }
+      ]
+    },
+    "code": {
+      "project": {
+        "command": "npx skills add anthropics/skills --skill pptx -a claude-code",
+        "where": {
+          "fr": "S'installe dans le dossier .claude/skills/ du projet où tu lances la commande.",
+          "en": "Installs into the .claude/skills/ folder of the project where you run the command."
+        }
+      },
+      "global": {
+        "command": "npx skills add anthropics/skills --skill pptx -a claude-code -g",
+        "where": {
+          "fr": "S'installe dans ~/.claude/skills/ : disponible dans tous tes projets.",
+          "en": "Installs into ~/.claude/skills/: available in all your projects."
+        }
+      },
+      "once": {
+        "command": "npx skills use anthropics/skills@pptx --agent claude-code",
+        "where": {
+          "fr": "Rien n'est installé : le skill sert une fois, sans rester.",
+          "en": "Nothing is installed: the skill is used once and does not stay."
+        }
+      },
+      "prompt": {
+        "text": {
+          "fr": "Installe le skill PowerPoint d'Anthropic : récupère le dossier skills/pptx du dépôt anthropics/skills sur GitHub, copie-le dans ~/.claude/skills/pptx, puis vérifie que le fichier SKILL.md s'y trouve.",
+          "en": "Install Anthropic's PowerPoint skill: fetch the skills/pptx folder from the anthropics/skills repository on GitHub, copy it into ~/.claude/skills/pptx, then check that the SKILL.md file is there."
+        },
+        "where": {
+          "fr": "À coller dans Claude Code : il récupère le dossier du skill et le copie au bon endroit.",
+          "en": "Paste it into Claude Code: it fetches the skill's folder and copies it to the right place."
+        }
+      }
+    }
+  }
+}

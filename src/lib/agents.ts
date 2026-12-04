@@ -26,8 +26,12 @@ export interface McpSheet {
   examples?: Pair[]; for?: Pair; not_for?: Pair;
   /** Gestures to stay in control, the plan in plain words, first requests, what to check when it fails (vendor docs). */
   control?: { title: Pair; icon: "account" | "admin" | "cut" | "confirm" | "limit" | "read" | "cost" | "log"; fr: string; en: string }[]; plan_words?: { common: Pair; advanced?: Pair };
+  /** Technical notes, for the folded technical details only. */
+  tech_notes?: Pair[];
+  /** The permissions table (lot 15): one row per kind of action, with concrete examples. */
+  permissions?: { kind: "read" | "write" | "delete" | "send" | "pay"; examples: Pair }[];
   first_requests?: { read: Pair[]; write?: { ask: Pair; check: Pair } }; troubleshoot?: Pair[];
-  transport?: "remote" | "local"; auth?: ("oauth" | "key" | "none")[]; access?: "read" | "read_write" | "docs_only";
+  transport?: "remote" | "local"; auth?: ("oauth" | "key" | "none")[]; access?: "read" | "read_write" | "docs_only"; access_checked?: boolean;
   plan: "all" | "paid" | "specific" | "unknown"; plan_note?: Pair;
   capabilities?: { kind: AgentCapabilityKind; fr: string; en: string }[];
   setup?: { assistant: Assistant; how: "connector" | "plugin" | "url" | "local" }[];
@@ -111,6 +115,27 @@ export interface McpAdvice {
   sources: { label: string; url: string }[];
 }
 
+export interface SkillAdvice {
+  verdict: Pair & { source: string };
+  /** What the skill does, in one or two sentences, for someone who does not know what a skill is. */
+  what: Pair;
+  /** The header (26/11/2026): a benefit line, a before/after, three short markers (what it is, what it takes, the install). */
+  tagline: Pair; without: Pair; with: Pair; facts: Pair[];
+  /** The lead of « C'est quoi, ce skill ? »: what a skill is, here, in plain words. */
+  intro: Pair;
+  /** How to check it is active (or, once added, that the assistant sees it). */
+  verify: Pair;
+  /** Our view: who it is for, who it is not for. */
+  for: Pair; not_for: Pair;
+  /** The vendor's page or repository the skill comes from. */
+  origin: { label: string; url: string };
+  contains: Pair[]; limits: Pair[];
+  situations: McpAdvice["situations"];
+  tips: Sourced[];
+  pitfalls: (Sourced & { workaround: Pair })[];
+  sources: { label: string; url: string }[];
+}
+
 export interface SkillSheet {
   slug: string; name: string; publisher: string; official: true; host_tool: string; server: string | null; category: string | null;
   summary: Pair; agents: string[]; install: InstallRow[]; requires?: Pair; verified_on: string; status?: "ga" | "beta";
@@ -118,6 +143,30 @@ export interface SkillSheet {
   docs_url: string; sources: { label: string; url: string }[];
   /** Step 9 (18/11/2026), from the vendor's pages: what it does for you, a request to try, the search snippet, a readable name. */
   use_case?: Pair; example?: Pair; meta_description?: Pair; display_name?: Pair;
+  /** R4 (25/11/2026): the lighter freelancer's advice, a verdict, one or two situations, two or three tips. */
+  advice?: SkillAdvice;
+  /** « everyone »: a non-developer follows its steps (settings in Claude), though it has install rows. */
+  audience?: "everyone";
+  /** R4 v3: the five decision cues. */
+  provenance?: "official" | "vendor" | "community"; works_with?: ("claude_web" | "chatgpt" | "code_tool")[]; setup_minutes?: number;
+  risk?: Pair & { level: "read_only" | "runs_code" | "network" }; checked_on?: string;
+  /** « Analyse ToolTrim »: found by a script in the SKILL.md, never a guarantee. */
+  analysis?: { score?: number; grade?: "A" | "B" | "C" | "D"; checked_on: string; scripts: string[]; runs?: string[]; packages: string[]; network: string[]; license: { id: string; redistribute: boolean } };
+  vitality?: { stars: number; last_update: string; read_on: string };
+  install_where?: Pair;
+  /** A sheet laid out like the directories, with a step-by-step install card per assistant. */
+  layout?: "directory"; tags?: Pair[];
+  /** The catalogue tool this skill is about when it is not its host (Word: Microsoft 365): the sheet links to its tool page. */
+  linked_tool?: string;
+  install_guide?: { claude_web: { steps: (Pair & { link?: { url: string; label: Pair }; note?: Pair })[] }; code: Record<"project" | "global" | "once", { command: string; where: Pair }> & { prompt?: { text: Pair; where: Pair } } };
+  /** The reference sheet (skills.sh): public figures, each with its source and date; third-party audits as the service shows them. */
+  /** The cost line of the panel when the skill needs an account (« Il faut un compte Canva… »). */
+  cost_note?: Pair;
+  metrics?: { read_on: string; source: { label: string; url: string }; repo: string; repo_url: string; installs: number; first_seen: string; audits: { name: string; result: "pass" | "warn" | "fail"; /** The service's own page for this audit. */ url: string; audited_on?: string; /** Snyk's own risk word, when it gives one. */ level?: string; /** Why, in our words, from the audit page. */ reason?: Pair }[] };
+  /** Four points of ours before the SKILL.md: what it does, when to use it, what it does not do. */
+  summary_points?: Pair[];
+  /** The SKILL.md we serve (only under a licence that allows it), and where it comes from. */
+  skill_md?: { path: string; source: string; license: string; lines: number; zip?: { path: string; bytes: number } };
 }
 
 /** A skill's name for people: its readable name when it has one, else its own. */
@@ -127,17 +176,17 @@ export const skillTitle = (skill: Pick<SkillSheet, "name" | "display_name">, lan
  * A skill a non-developer can use (step 5, 17/11): nothing to install, it ships with the connected server (Notion
  * Skills, Zapier's). The others go through a coding tool (a command, a plugin, a file): they are « pour développeurs ».
  */
-export const forEveryone = (skill: Pick<SkillSheet, "install">) => !skill.install.length;
+export const forEveryone = (skill: Pick<SkillSheet, "install"> & { audience?: "everyone" }) => skill.audience === "everyone" || !skill.install.length;
 
 /**
  * A skill card's foot (step 5, 17/11): where it goes, the decision a reader makes. « Sans installation » when it ships
  * with the server; otherwise the coding tools the vendor documents (« Dans Claude Code, Codex, Cursor »), four named
- * at most. Never « Savoir-faire » or the vendor, already on the card.
+ * at most. Never « Skill » or the vendor, already on the card.
  */
-export function skillFoot(skill: { everyone?: boolean; install?: InstallRow[]; agents: string[] }, lang: Lang): CardFact[] {
+export function skillFoot(skill: { everyone?: boolean; installless?: boolean; install?: InstallRow[]; agents: string[] }, lang: Lang): CardFact[] {
   const en = lang === "en";
   const everyone = skill.everyone ?? (skill.install ? forEveryone({ install: skill.install }) : false);
-  if (everyone) return [{ kind: "ready", text: en ? "No install" : "Sans installation" }];
+  if (everyone) return [{ kind: "ready", text: skill.installless === false ? (en ? "No code needed" : "Sans coder") : (en ? "No install" : "Sans installation") }];
   const tools = skill.agents.filter((a) => a !== "any").map((a) => clientName(a, lang));
   // Four or fewer are all named; past that, three and how many more (« et 3 autres »).
   const more = tools.length - 3;
@@ -147,7 +196,7 @@ export function skillFoot(skill: { everyone?: boolean; install?: InstallRow[]; a
 
 export interface McpCard {
   slug: string; name: string; publisher: string; host_tool: string; host_name?: string; category: string | null; summary: Pair; card?: Pair;
-  status?: "ga" | "beta"; transport?: "remote" | "local"; auth?: ("oauth" | "key" | "none")[]; access?: string;
+  status?: "ga" | "beta"; transport?: "remote" | "local"; auth?: ("oauth" | "key" | "none")[]; access?: string; access_checked?: boolean;
   plan: McpSheet["plan"]; kinds: AgentCapabilityKind[]; capability_kinds: AgentCapabilityKind[]; one_click: Assistant[]; clients?: string[];
   setup?: McpSheet["setup"]; safeguards?: McpSheet["safeguards"]; for?: Pair; not_for?: Pair;
   tools: number; skills: number;
@@ -161,6 +210,9 @@ export interface SkillCard {
   summary: Pair; agents: string[]; verified_on: string; display_name?: Pair;
   /** Usable without a coding tool (forEveryone, projected). */
   everyone: boolean;
+  /** R4: ToolTrim's grade, a free's « for whom » line, the date of the check. */
+  safety?: SafetyLevel; for?: Pair; tagline?: Pair; recommended?: boolean; checked_on?: string;
+  works_with?: ("claude_web" | "chatgpt" | "code_tool")[];
 }
 
 export type Lang = "fr" | "en";
@@ -190,9 +242,9 @@ export const KIND_WORDS: Record<AgentCapabilityKind, readonly [string, string]> 
 /** Riskiest first: what a freelancer checks before connecting. */
 export const RISK_ORDER: AgentCapabilityKind[] = ["pay", "delete", "send", "write", "read"];
 
-// Surface words without jargon (S1 bis): « en ligne », « connexion à votre compte », never « distant » or « OAuth ».
-export const TRANSPORT_WORDS = { remote: ["En ligne", "Online"], local: ["Sur votre ordinateur", "On your computer"] } as const;
-export const AUTH_WORDS = { oauth: ["Connexion à votre compte", "Sign in to your account"], key: ["Clé d'accès", "Access key"], none: ["Aucune", "None"] } as const;
+// Surface words without jargon (S1 bis): « en ligne », « connexion à ton compte », never « distant » or « OAuth ».
+export const TRANSPORT_WORDS = { remote: ["En ligne", "Online"], local: ["Sur ton ordinateur", "On your computer"] } as const;
+export const AUTH_WORDS = { oauth: ["Connexion à ton compte", "Sign in to your account"], key: ["Clé d'accès", "Access key"], none: ["Aucune", "None"] } as const;
 export const PLAN_WORDS = {
   all: ["Tous les forfaits", "Every plan"], paid: ["Forfaits payants", "Paid plans"],
   specific: ["Certains forfaits", "Some plans"], unknown: ["Forfait non précisé", "Plan not stated"],
@@ -211,7 +263,9 @@ export const SAFEGUARD_WORDS = {
 /** A need of the hub (research/agents/needs.json, projected): it leads to a server sheet and quotes one of its requests. */
 export interface Need { id: string; fr: string; en: string; server: string; example: Pair; also: string[] }
 /** ToolTrim's words for one server, read by the tool page's gateway: one request, for whom. */
-export interface Advice { examples?: Pair[]; for?: Pair }
+/** ToolTrim's words per server for the tool pages (src/data/agents/advice.json): the freelancer's verdict and the first
+ *  situation of the sheet (R3, 20/11), and the older example request. */
+export interface Advice { examples?: Pair[]; for?: Pair; verdict?: Pair; situation?: McpAdvice["situations"][number] }
 
 const ASSISTANT_NAMES = { claude: "Claude", chatgpt: "ChatGPT", gemini: "Gemini", copilot: "Copilot" } as const;
 const ASSISTANT_ORDER: Assistant[] = ["claude", "chatgpt", "gemini", "copilot", "other"];
@@ -237,20 +291,20 @@ export function plugSteps(sheet: Pick<McpSheet, "setup" | "auth">, assistant: As
   const way = sheet.setup?.find((w) => w.assistant === assistant);
   if (!way) return [];
   const t = (fr: string, en: string) => (lang === "en" ? en : fr);
-  const who = assistant === "other" ? t("votre assistant", "your assistant") : ASSISTANT_NAMES[assistant];
+  const who = assistant === "other" ? t("ton assistant", "your assistant") : ASSISTANT_NAMES[assistant];
   const first = {
-    connector: t(`Dans ${who}, ouvrez la liste des connecteurs et choisissez ${toolName}.`, `In ${who}, open the list of connectors and pick ${toolName}.`),
-    plugin: t(`Dans ${who}, ajoutez l'application ${toolName} depuis la liste des applications.`, `In ${who}, add the ${toolName} app from the list of apps.`),
-    url: t(`Copiez l'adresse du serveur, en fin de fiche, et ajoutez-la à ${who} comme connecteur personnalisé.`, `Copy the server address, at the end of this page, and add it to ${who} as a custom connector.`),
-    local: t(`Installez le serveur sur votre ordinateur avec les instructions de fin de fiche, puis déclarez-le dans ${who}.`, `Install the server on your computer with the instructions at the end of this page, then declare it in ${who}.`),
+    connector: t(`Dans ${who}, ouvre la liste des connecteurs et choisis ${toolName}.`, `In ${who}, open the list of connectors and pick ${toolName}.`),
+    plugin: t(`Dans ${who}, ajoute l'application ${toolName} depuis la liste des applications.`, `In ${who}, add the ${toolName} app from the list of apps.`),
+    url: t(`Copie l'adresse du serveur, en fin de fiche, et ajoute-la à ${who} comme connecteur personnalisé.`, `Copy the server address, at the end of this page, and add it to ${who} as a custom connector.`),
+    local: t(`Installe le serveur sur ton ordinateur avec les instructions de fin de fiche, puis déclare-le dans ${who}.`, `Install the server on your computer with the instructions at the end of this page, then declare it in ${who}.`),
   }[way.how];
   const auth = sheet.auth ?? [];
   const second = auth.includes("oauth")
-    ? t(`Connectez-vous à votre compte ${toolName} et lisez les accès demandés avant d'accepter.`, `Sign in to your ${toolName} account and read the access requested before accepting.`)
+    ? t(`Connecte-toi à ton compte ${toolName} et lis les accès demandés avant d'accepter.`, `Sign in to your ${toolName} account and read the access requested before accepting.`)
     : auth.includes("key")
-      ? t(`Créez une clé d'accès dans ${toolName} et collez-la quand ${who} la demande.`, `Create an access key in ${toolName} and paste it when ${who} asks for it.`)
-      : t(`Autorisez l'accès à votre compte ${toolName} quand ${who} le demande.`, `Allow access to your ${toolName} account when ${who} asks.`);
-  const third = t("Commencez par une demande qui ne fait que lire, puis élargissez.", "Start with a request that only reads, then widen.");
+      ? t(`Crée une clé d'accès dans ${toolName} et colle-la quand ${who} la demande.`, `Create an access key in ${toolName} and paste it when ${who} asks for it.`)
+      : t(`Autorise l'accès à ton compte ${toolName} quand ${who} le demande.`, `Allow access to your ${toolName} account when ${who} asks.`);
+  const third = t("Commence par une demande qui ne fait que lire, puis élargis.", "Start with a request that only reads, then widen.");
   return [first, second, third];
 }
 
@@ -262,9 +316,9 @@ export function riskSentence({ kinds, safeguards, status }: Guarded, lang: Lang)
   const t = (fr: string, en: string) => (lang === "en" ? en : fr);
   const asks = safeguards?.includes("human_confirmation");
   let said: string;
-  if (kinds.includes("pay")) said = asks ? t("Peut déplacer de l'argent, après votre confirmation.", "Can move money, after your confirmation.") : t("Peut payer en votre nom.", "Can pay in your name.");
-  else if (kinds.includes("send")) said = asks ? t("Peut publier ou envoyer en votre nom ; il demande confirmation avant certaines actions.", "Can publish or send in your name; it asks before some actions.") : t("Peut publier ou envoyer en votre nom, sans confirmation documentée.", "Can publish or send in your name, with no documented confirmation.");
-  else if (kinds.includes("delete")) said = t("Peut supprimer : commencez par des demandes qui ne font que lire.", "Can delete: start with requests that only read.");
+  if (kinds.includes("pay")) said = asks ? t("Peut déplacer de l'argent, après ta confirmation.", "Can move money, after your confirmation.") : t("Peut payer en ton nom.", "Can pay in your name.");
+  else if (kinds.includes("send")) said = asks ? t("Peut publier ou envoyer en ton nom ; il demande confirmation avant certaines actions.", "Can publish or send in your name; it asks before some actions.") : t("Peut publier ou envoyer en ton nom, sans confirmation documentée.", "Can publish or send in your name, with no documented confirmation.");
+  else if (kinds.includes("delete")) said = t("Peut supprimer : commence par des demandes qui ne font que lire.", "Can delete: start with requests that only read.");
   else if (kinds.includes("write")) said = t("Peut créer et modifier, pas supprimer.", "Can create and edit, not delete.");
   else if (kinds.includes("read")) said = t("Ne fait que lire : rien n'est modifié.", "Only reads: nothing is changed.");
   else said = t("Ce qu'il peut faire n'est pas détaillé par l'éditeur.", "What it can do is not detailed by the vendor.");
@@ -283,13 +337,13 @@ export const STACK_CALL_WORDS: Record<StackCall, readonly [string, string]> = {
   plug: ["À brancher", "Plug it in"], careful: ["Avec prudence", "With care"], not_yet: ["Pas encore", "Not yet"],
 };
 
-/** « Connexion à votre compte ou clé d'accès »: the sign-in ways in one phrase. */
+/** « Connexion à ton compte ou clé d'accès »: the sign-in ways in one phrase. */
 export const authWords = (auth: NonNullable<McpSheet["auth"]>, lang: Lang) =>
   auth.map((a, i) => { const word = say(lang, AUTH_WORDS[a]); return i ? word.charAt(0).toLowerCase() + word.slice(1) : word; }).join(lang === "en" ? " or " : " ou ");
 
 /**
  * A fact at a card's foot; the card draws the icon of its kind. A server card says how it plugs into your assistant
- * and the gravest thing it can do (step 4, 17/11: no technical words such as « En ligne » or « Votre compte »).
+ * and the gravest thing it can do (step 4, 17/11: no technical words such as « En ligne » or « Ton compte »).
  */
 export type CardFact = { kind: "one_click" | "configure" | "elsewhere" | AgentCapabilityKind | "install" | "ready" | "tool"; text: string };
 /** A card sentence fits two lines of the narrowest card, a media card in a row of four (step 8d); the research validator holds the same 50. */
@@ -314,10 +368,54 @@ export const byLine = (publisher: string, lang: Lang) => (lang === "en" ? `By ${
  */
 export const CONSEQUENCE: Record<AgentCapabilityKind, readonly [string, string]> = {
   read: ["Lecture seule", "Read only"],
-  write: ["Modifie vos données", "Edits your data"],
-  send: ["Envoie en votre nom", "Sends in your name"],
+  write: ["Modifie tes données", "Edits your data"],
+  send: ["Envoie en ton nom", "Sends in your name"],
   delete: ["Supprime des données", "Deletes data"],
   pay: ["Engage un paiement", "Makes a payment"],
 };
 /** Gravest first: what the list and the risk chapter show first. */
 export const CONSEQUENCE_ORDER: AgentCapabilityKind[] = ["delete", "pay", "send", "write", "read"];
+
+
+/**
+ * The security level of a skill, in words (R4, 26/11/2026), read from ToolTrim's script analysis, no other criterion:
+ * « careful » when an internet call is found (the licence never changes the level: it is shown apart); « review » when it runs scripts
+ * or installs packages on your computer; « safe » when it does neither. A skill we have not analysed has no level.
+ * A third-party audit that warns or fails (skills.sh: Snyk, Socket, Agent Trust Hub) forbids « safe »: the level is at least « review ».
+ */
+export type SafetyLevel = "safe" | "review" | "careful";
+export function safetyLevel(analysis?: Pick<NonNullable<SkillSheet["analysis"]>, "scripts" | "packages" | "network">, audits?: { result: string }[]): SafetyLevel | undefined {
+  if (!analysis) return undefined;
+  if (analysis.network.length > 0) return "careful";
+  if (analysis.scripts.length > 0 || analysis.packages.length > 0 || (audits ?? []).some((audit) => audit.result !== "pass")) return "review";
+  return "safe";
+}
+export const SAFETY_WORDS: Record<SafetyLevel, { label: Pair; sentence: Pair }> = {
+  safe: { label: { fr: "Sûr", en: "Safe" }, sentence: { fr: "Sûr : il ne lance aucun script et n'appelle pas internet.", en: "Safe: it runs no script and makes no internet call." } },
+  review: { label: { fr: "À relire", en: "Review output" }, sentence: { fr: "À relire : il lance des scripts pour fabriquer le fichier, ou un service d'analyse a signalé une alerte. Relis le résultat.", en: "Review output: it runs scripts to build the file, or an analysis service raised an alert. Reread the result." } },
+  careful: { label: { fr: "Prudence", en: "Caution" }, sentence: { fr: "Prudence : il appelle internet. Vérifie avant de l'utiliser.", en: "Caution: it calls the internet. Check before using it." } },
+};
+
+
+/**
+ * One rule for figures (R4, 26/11/2026): a non-breaking space between a number and its unit (a visible one: the thin one all but vanished), « 226,7 k » and « 168 Ko », a decimal comma in
+ * French, rounded down to the tenth so a count is never overstated.
+ */
+const THIN = "\u00a0";
+export function formatCount(n: number, lang: Lang) {
+  if (n < 1000) return String(n);
+  const tenth = (Math.floor(n / 100) / 10).toFixed(1).replace(/\.0$/, "");
+  return `${lang === "en" ? tenth : tenth.replace(".", ",")}${THIN}k`;
+}
+export function formatBytes(bytes: number, lang: Lang) {
+  return `${Math.max(1, Math.round(bytes / 1024))}${THIN}${lang === "en" ? "KB" : "Ko"}`;
+}
+
+/** The order of the skills shown first (the documents), then the others. */
+const FIRST_SKILLS = ["docx", "pptx", "xlsx", "pdf"];
+
+/** The skills shown by default, on the hub and on /agents: for everyone and analysed (a safety level). The one place that decides it; the guard in src/lib/shownSkills.test.ts reads it. */
+export function shownSkills<T extends { slug: string; everyone?: boolean; listed?: boolean }>(index: T[]): T[] {
+  return index.filter((skill) => skill.everyone && skill.listed !== false)
+    .sort((a, b) => (FIRST_SKILLS.indexOf(a.slug) + 1 || 99) - (FIRST_SKILLS.indexOf(b.slug) + 1 || 99));
+}

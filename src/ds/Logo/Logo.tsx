@@ -1,12 +1,15 @@
+import type { ReactNode } from "react";
 import { SMALL_MARKS, useToolLogoSource, type LogoTool } from "@/lib/useToolLogoSource";
 import styles from "./Logo.module.css";
 
 export type LogoProps = {
   tool: LogoTool;
   /** Side of the tile, in pixels. */
-  size?: 24 | 32 | 40;
+  size?: 24 | 32 | 40 | 56;
   /** Our own files only (Storybook, visual tests). */
   localOnly?: boolean;
+  /** A page that never shows letters: a pictogram stands in while no file answers (and while it loads, an empty tile). */
+  fallback?: ReactNode;
 };
 
 /** Two letters that still say which tool it is: the first two words (Microsoft Dynamics: MD), the capitals of one word (CallTrackingMetrics: CT), or its first two letters (Vercel: Ve). */
@@ -23,15 +26,18 @@ export function initials(name: string): string {
  * A tool's logo on its tile. When no file answers, the tile shows two letters of its name; while a file is still on
  * its way, those letters hold the tile, so it is never an empty square (17/11/2026).
  */
-export default function Logo({ tool, size = 40, localOnly = false }: LogoProps) {
+export default function Logo({ tool, size = 40, localOnly = false, fallback }: LogoProps) {
   const { src, shown, imgRef, loaded, loading, onLoad, onError } = useToolLogoSource(tool, size, !localOnly);
   return (
     // While a file loads, its letters are drawn by CSS (data-initial): decoration, never part of the tile's text.
-    <span className={styles.tile} data-size={size} data-small={SMALL_MARKS.has(tool.slug || "") ? "" : undefined} data-initial={src && !loaded ? initials(tool.name ?? "?") : undefined}>
+    <span className={styles.tile} data-size={size} data-small={SMALL_MARKS.has(tool.slug || "") ? "" : undefined} data-initial={src && !loaded && !fallback ? initials(tool.name ?? "?") : undefined}>
       {src ? (
-        <img ref={imgRef} key={src} src={shown} alt="" width={size} height={size} loading={loading} data-loading={loaded ? undefined : ""} className={styles.image} onLoad={onLoad} onError={onError} />
+        <>
+          {fallback && !loaded && <span className={styles.initial} aria-hidden="true">{fallback}</span>}
+          <img ref={imgRef} key={src} src={shown} alt="" width={size} height={size} loading={loading} data-loading={loaded ? undefined : ""} className={styles.image} onLoad={onLoad} onError={onError} />
+        </>
       ) : (
-        <span className={styles.initial} aria-hidden="true">{initials(tool.name ?? "?")}</span>
+        <span className={styles.initial} aria-hidden="true">{fallback ?? initials(tool.name ?? "?")}</span>
       )}
     </span>
   );

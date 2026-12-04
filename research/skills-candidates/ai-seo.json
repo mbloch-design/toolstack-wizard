@@ -1,0 +1,38 @@
+{
+  "slug": "ai-seo",
+  "name": "ai-seo",
+  "publisher": "Corey Haines",
+  "official": false,
+  "repo_url": "https://github.com/coreyhaines31/marketingskills",
+  "skill_md_url": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/ai-seo/SKILL.md",
+  "skill_md_http": 200,
+  "license": "MIT",
+  "license_source": "licence du dépôt (API GitHub)",
+  "last_commit": "2026-11-20",
+  "works_with": [
+    "Claude Code",
+    "autres agents via npx skills"
+  ],
+  "install": [
+    {
+      "client": "any",
+      "type": "command",
+      "value": "npx skills add coreyhaines31/marketingskills --skill ai-seo -a claude-code"
+    }
+  ],
+  "task": "SEO",
+  "audience": "marketing",
+  "relevance": 4,
+  "fit_note": "Optimise un contenu pour être cité par les assistants IA, en plus de Google ; angle neuf à proposer aux clients.",
+  "sources": [
+    {
+      "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ai-seo/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26"
+}

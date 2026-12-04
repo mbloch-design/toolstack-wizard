@@ -45,13 +45,13 @@ export function toolTopics(tools: Tool[]): ToolTopic[] {
 }
 
 
-/** « 70 actions : 4 suppriment des données, 2 envoient en votre nom, 26 modifient, 38 en lecture seule ». */
+/** « 70 actions : 4 suppriment des données, 2 envoient en ton nom, 26 modifient, 38 en lecture seule ». */
 export function toolsSummary(tools: Tool[], lang: Lang) {
   const count = (kind: AgentCapabilityKind) => tools.filter((tool) => tool.kind === kind).length;
   const words: Record<AgentCapabilityKind, [string, string, string, string]> = {
     delete: ["supprime des données", "suppriment des données", "deletes data", "delete data"],
     pay: ["engage un paiement", "engagent un paiement", "makes a payment", "make a payment"],
-    send: ["envoie en votre nom", "envoient en votre nom", "sends in your name", "send in your name"],
+    send: ["envoie en ton nom", "envoient en ton nom", "sends in your name", "send in your name"],
     write: ["modifie", "modifient", "edits", "edit"],
     read: ["en lecture seule", "en lecture seule", "read only", "read only"],
   };
@@ -65,11 +65,11 @@ export function toolsSummary(tools: Tool[], lang: Lang) {
 }
 
 /** A source, short and in the reader's language (« Liste des outils »), with its domain; the vendor's title stays in the data. */
-export function sourceLinks(sources: { label: string; url: string }[], lang: Lang) {
+export function sourceLinks(sources: { label: string; url: string }[], lang: Lang, toolName?: string) {
   const t = (fr: string, en: string) => (lang === "en" ? en : fr);
   const short = (label: string, url: string) => {
     const said = `${label} ${url}`;
-    if (/claude\.ai\/directory/.test(url)) return t("Répertoire Claude", "Claude directory");
+    if (/claude\.ai\/directory/.test(url)) return toolName ? t(`La fiche ${toolName} dans Claude`, `The ${toolName} page in Claude`) : t("La fiche dans Claude", "The page in Claude");
     if (/supported tools|tools?\b|reference/i.test(label)) return t("Liste des outils", "List of tools");
     if (/github|readme|repo/i.test(said)) return t("Code source", "Source code");
     if (/skill/i.test(label)) return t("Skills", "Skills");
@@ -105,7 +105,7 @@ export function sheetMarkdown(sheet: McpSheet, { toolName, url, lang }: { toolNa
   const t = (fr: string, en: string) => (lang === "en" ? en : fr);
   const say = (pair: Pair | readonly [string, string]) => (Array.isArray(pair) ? (lang === "en" ? pair[1] : pair[0]) : lang === "en" ? (pair as Pair).en : (pair as Pair).fr);
   const lines = [
-    `# ${t(`Brancher ${toolName} à votre assistant IA`, `Plug ${toolName} into your AI assistant`)} (${sheet.name})`,
+    `# ${t(`Brancher ${toolName} à ton assistant IA`, `Plug ${toolName} into your AI assistant`)} (${sheet.name})`,
     "",
     say(sheet.summary),
     "",
@@ -136,8 +136,8 @@ const PLAN_PHRASE = { all: ["Le serveur est disponible sur tous les forfaits.", 
 
 /**
  * The hook under the title, composed from the data only (17/11; rewritten 19/11 after the proofreading: every sentence
- * has its subject and its verb, every verb its object). « Dans Notion, votre assistant peut lire, modifier et supprimer
- * vos données. Côté forfait : fonctionne sur tous les forfaits Notion. Le branchement se fait en un clic depuis Claude,
+ * has its subject and its verb, every verb its object). « Dans Notion, ton assistant peut lire, modifier et supprimer
+ * tes données. Côté forfait : fonctionne sur tous les forfaits Notion. Le branchement se fait en un clic depuis Claude,
  * ChatGPT ou Gemini. »
  */
 export function hookSentence(sheet: McpSheet, toolName: string, lang: Lang) {
@@ -146,19 +146,19 @@ export function hookSentence(sheet: McpSheet, toolName: string, lang: Lang) {
   const has = (kind: (typeof HOOK_KINDS)[number]) => !!sheet.capabilities?.some((line) => line.kind === kind);
   const dataVerbs = (["read", "write", "delete"] as const).filter(has).map((kind) => (lang === "en" ? DATA_VERBS[kind][1] : DATA_VERBS[kind][0]));
   const parts = [
-    dataVerbs.length ? t(`${join(dataVerbs, "et")} vos données`, `${join(dataVerbs, "and")} your data`) : null,
-    has("send") ? t("agir en votre nom (envoyer, publier ou partager)", "act on your behalf (send, publish or share)") : null,
+    dataVerbs.length ? t(`${join(dataVerbs, "et")} tes données`, `${join(dataVerbs, "and")} your data`) : null,
+    has("send") ? t("agir en ton nom (envoyer, publier ou partager)", "act on your behalf (send, publish or share)") : null,
     has("pay") ? t("engager des paiements", "make payments") : null,
   ].filter(Boolean) as string[];
   const can = parts.length === 1 && dataVerbs.length === 1 && has("read")
-    ? t(`Dans ${toolName}, votre assistant peut lire vos données, sans rien y modifier.`, `In ${toolName}, your assistant can read your data without changing anything.`)
-    : parts.length ? t(`Dans ${toolName}, votre assistant peut ${join(parts, "et")}.`, `In ${toolName}, your assistant can ${join(parts, "and")}.`)
-      : t(`Votre assistant peut travailler dans ${toolName}.`, `Your assistant can work in ${toolName}.`);
+    ? t(`Dans ${toolName}, ton assistant peut lire tes données, sans rien y modifier.`, `In ${toolName}, your assistant can read your data without changing anything.`)
+    : parts.length ? t(`Dans ${toolName}, ton assistant peut ${join(parts, "et")}.`, `In ${toolName}, your assistant can ${join(parts, "and")}.`)
+      : t(`Ton assistant peut travailler dans ${toolName}.`, `Your assistant can work in ${toolName}.`);
   const ways = (["claude", "chatgpt", "gemini", "copilot"] as const).filter((a) => sheet.setup?.some((w) => w.assistant === a && (w.how === "connector" || w.how === "plugin")));
   const names = ways.map((a) => ({ claude: "Claude", chatgpt: "ChatGPT", gemini: "Gemini", copilot: "Copilot" })[a]);
   const path = names.length ? t(`Le branchement se fait en un clic depuis ${join(names, "ou")}.`, `Connecting takes one click from ${join(names, "or")}.`)
-    : sheet.transport === "local" ? t("Le serveur tourne sur votre ordinateur.", "The server runs on your computer.")
-      : sheet.install.some((row) => row.client === "any" && row.type === "url") ? t("Le branchement se fait en ajoutant l'adresse du serveur à votre assistant.", "You connect it by adding the server's address to your assistant.") : null;
+    : sheet.transport === "local" ? t("Le serveur tourne sur ton ordinateur.", "The server runs on your computer.")
+      : sheet.install.some((row) => row.client === "any" && row.type === "url") ? t("Le branchement se fait en ajoutant l'adresse du serveur à ton assistant.", "You connect it by adding the server's address to your assistant.") : null;
   const planWords = sheet.plan_words ? say(lang, sheet.plan_words.common).replace(/\.$/, "") : null;
   const plan = planWords ? t(`Côté forfait : ${lowerFirst(planWords)}.`, `Plans: ${lowerFirst(planWords)}.`) : (PLAN_PHRASE[sheet.plan]?.[lang === "en" ? 1 : 0] ?? null);
   return [can, plan, path].filter(Boolean).join(" ");

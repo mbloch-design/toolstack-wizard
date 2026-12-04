@@ -5,6 +5,7 @@ import { buttonAttrs } from "../Button/Button";
 import { ClientMark } from "../AgentSheet/AgentSheet";
 import { agentVerdict, oneClickAssistants, type Lang } from "./agentVerdict";
 import Prompt from "../Prompt/Prompt";
+import { SituationCard } from "../Situation/SituationCard";
 import styles from "./AgentAccess.module.css";
 
 /** A tool of the same category that plugs in, offered when this one does not. */
@@ -12,9 +13,9 @@ export type AgentAlternative = { slug: string; name: string; logo: ReactNode };
 
 /*
  * The card on a tool page (step 2, 17/11/2026; made a card and moved up, step 8b, 18/11: « revoir le design de la box,
- * elle doit être plus haut dans la page »). Right after what the tool is for, as a fact of the decision: « Avec votre
+ * elle doit être plus haut dans la page »). Right after what the tool is for, as a fact of the decision: « Avec ton
  * assistant », the marks of the assistants it plugs into in one click, the verdict at 21 (your assistant named first),
- * one request to copy, then « Brancher Notion à votre assistant » as the system's secondary button (never a blue one
+ * one request to copy, then « Brancher Notion à ton assistant » as the system's secondary button (never a blue one
  * on a tool page). « none »: the same card, short — the sentence and the tools of its kind that plug in. Not checked:
  * the page renders nothing at all.
  */
@@ -40,7 +41,7 @@ export default function AgentAccess({ access, lang, toolName, advice, assistant,
   const toolLink = renderToolLink ?? ((slug: string, className: string, content: ReactNode) => <a className={className} href={`/${lang}/tool/${slug}`}>{content}</a>);
   const linked = access.servers.filter((server) => server.mcpSlug);
   const example = advice?.examples?.[0];
-  const eyebrow = <p className={styles.eyebrow}>{t("Avec votre assistant", "With your assistant")}</p>;
+  const eyebrow = <p className={styles.eyebrow}>{t("Avec ton assistant", "With your assistant")}</p>;
 
   if (access.mcp === "none") {
     return (
@@ -60,21 +61,31 @@ export default function AgentAccess({ access, lang, toolName, advice, assistant,
   }
 
   const marks = oneClickAssistants(access, assistant);
+  const actions = linked.length > 0 && (
+    <div className={styles.actions}>
+      {linked.map((server) => <span key={server.mcpSlug}>{sheetLink(server.mcpSlug!, { ...buttonAttrs("secondary") }, <>
+        {linked.length > 1 ? t(`Brancher ${toolName} : ${server.name}`, `Plug in ${toolName}: ${server.name}`) : t(`Brancher ${toolName} à ton assistant`, `Plug ${toolName} into your assistant`)}
+      </>)}</span>)}
+    </div>
+  );
+  // R3 (20/11/2026): the sheet's freelancer's verdict and its first situation come to the tool page; without them, the
+  // older example request stays.
+  const situation = advice?.situation;
   return (
-    <section className={styles.card} data-agent-access={access.mcp} aria-labelledby={titleId}>
-      {eyebrow}
-      <div className={styles.head}>
-        {marks.length > 0 && <span className={styles.marks} aria-hidden="true">{marks.map((client) => <ClientMark key={client} client={client} size={20} />)}</span>}
-        <p id={titleId} className={styles.verdict}>{typo(agentVerdict(access, lang, assistant))}</p>
-      </div>
-      {example && <Prompt text={lang === "en" ? example.en : example.fr} lang={lang} {...(marks[0] ? { mark: <ClientMark client={marks[0]} size={20} /> } : {})} />}
-      {linked.length > 0 && (
-        <div className={styles.actions}>
-          {linked.map((server) => <span key={server.mcpSlug}>{sheetLink(server.mcpSlug!, { ...buttonAttrs("secondary") }, <>
-            {linked.length > 1 ? t(`Brancher ${toolName} : ${server.name}`, `Plug in ${toolName}: ${server.name}`) : t(`Brancher ${toolName} à votre assistant`, `Plug ${toolName} into your assistant`)}
-          </>)}</span>)}
+    <section className={styles.card} data-agent-access={access.mcp} data-advice={situation ? "" : undefined} aria-labelledby={titleId}>
+      <div className={styles.main}>
+        {eyebrow}
+        <div className={styles.head}>
+          {marks.length > 0 && <span className={styles.marks} aria-hidden="true">{marks.map((client) => <ClientMark key={client} client={client} size={20} />)}</span>}
+          <p id={titleId} className={styles.verdict}>{typo(agentVerdict(access, lang, assistant))}</p>
         </div>
-      )}
+        {advice?.verdict && <p className={styles.text}><span className={styles.strong}>{t("L'avis d'un free", "A freelancer's view")}</span>{t(" : ", ": ")}{typo(lang === "en" ? advice.verdict.en : advice.verdict.fr)}</p>}
+        {!situation && example && <Prompt text={lang === "en" ? example.en : example.fr} lang={lang} {...(marks[0] ? { mark: <ClientMark client={marks[0]} size={20} /> } : {})} />}
+        {!situation && actions}
+      </div>
+      {situation && <ul className={styles.situation}><SituationCard situation={situation} lang={lang} /></ul>}
+      {/* The button closes the block (Michael, 20/11): the reader reads the advice and the example before the action. */}
+      {situation && actions}
     </section>
   );
 }

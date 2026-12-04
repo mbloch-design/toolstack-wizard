@@ -10,6 +10,7 @@
  */
 import { useId } from "react";
 import type { SituationScene } from "@/lib/agents";
+import { BLOCKS } from "./scenes/blocks";
 import type { Scene } from "./scenes/kit";
 import { LOT1 } from "./scenes/lot1";
 import { LOT2 } from "./scenes/lot2";
@@ -18,16 +19,19 @@ import { LOT4 } from "./scenes/lot4";
 import { PILOTS } from "./scenes/pilots";
 import styles from "./SituationArt.module.css";
 
-/** Every scene, by the id a situation names in its data (advice.situations[].scene). */
+/** A scene a block draws itself (BLOCKS), never named by a situation's data: the guard's list stays the situations'. */
+export type BlockScene = keyof typeof BLOCKS;
+export type SceneId = SituationScene | BlockScene;
+
+/** Every scene: by the id a situation names in its data (advice.situations[].scene), and the blocks' own. */
 export const scenes = {
   ...PILOTS,
   ...LOT1,
   ...LOT2,
   ...LOT3,
   ...LOT4,
-} satisfies Record<SituationScene, Scene>;
-
-export type SceneId = SituationScene;
+  ...BLOCKS,
+} satisfies Record<SceneId, Scene>;
 
 /** The pencil: the line trembles (a low-frequency displacement), then a fine noise eats into it (the grain). */
 function Pencil({ id }: { id: string }) {
@@ -51,13 +55,13 @@ const BAND = 140;
 const EDGE = 2.1; // on the left, half the line: the ink's outer edge lands on the text's edge
 const PAD = 4; // elsewhere, half the line plus the pencil's tremble
 
-export default function SituationArt({ scene, pencil = true }: { scene: SceneId; pencil?: boolean }) {
+export default function SituationArt({ scene, pencil = true, height }: { scene: SceneId; pencil?: boolean; /** The drawing's height in px when it is not the card's 96 (a category tile shows it at 80). */ height?: number | string }) {
   const id = `pencil-${useId().replace(/[^a-zA-Z0-9]/g, "")}`;
   const data: Scene = scenes[scene];
   const [x0, , x1, y1] = data.box;
   const viewBox = `${x0 - EDGE} ${y1 + PAD - BAND} ${x1 - x0 + EDGE + PAD} ${BAND}`;
   return (
-    <svg className={styles.sketch} viewBox={viewBox} preserveAspectRatio="xMinYMax meet" aria-hidden="true" focusable="false">
+    <svg className={styles.sketch} style={height ? { height } : undefined} viewBox={viewBox} preserveAspectRatio="xMinYMax meet" aria-hidden="true" focusable="false">
       {pencil && <defs><Pencil id={id} /></defs>}
       <g filter={pencil ? `url(#${id})` : undefined}>{data.draw(data.touch)}</g>
     </svg>

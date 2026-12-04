@@ -11,8 +11,8 @@
     "en": "Reusable instruction pages, written and shared in Notion, that any assistant connected to Notion MCP can follow."
   },
   "use_case": {
-    "fr": "Pages d'instructions réutilisables, créées et partagées dans Notion : l'assistant les suit quand la demande le justifie, et seulement si vous pouvez les voir.",
-    "en": "Reusable instruction pages written and shared in Notion: the assistant follows them when the request calls for it, and only if you can view them."
+    "fr": "Pages d'instructions réutilisables, créées et partagées dans Notion. L'assistant les suit quand la demande le justifie, et seulement si tu peux les voir.",
+    "en": "Reusable instruction pages, created and shared in Notion. The assistant follows them when the request calls for it, and only if you can see them."
   },
   "example": {
     "fr": "Prépare le compte rendu de réunion selon la page Skill de notre équipe.",
@@ -37,5 +37,183 @@
       "label": "Notion — skills",
       "url": "https://developers.notion.com/guides/mcp/notion-skills"
     }
-  ]
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Tes comptes rendus n'ont jamais deux fois la même forme ? Avec une page de consignes, l'assistant s'y reporte chaque fois : tu ne retapes plus « fais-le comme d'habitude ».",
+      "en": "Your meeting notes never look the same twice? With a page of instructions, the assistant checks it every time: you stop typing “do it like usual”.",
+      "source": "https://developers.notion.com/guides/mcp/notion-skills"
+    },
+    "what": {
+      "fr": "Écris une fois tes consignes dans une page Notion : format des comptes rendus, ton des relances. Ton assistant les applique quand tu demandes ce genre de tâche, sans que tu les recopies.",
+      "en": "Write your instructions once in a Notion page: the format of your meeting notes, the tone of your follow-ups. When you ask for that kind of task, your assistant applies them, with no copy-pasting."
+    },
+    "verify": {
+      "fr": "Demande à ton assistant quels skills il connaît, puis demande-lui de suivre ta page Skill.",
+      "en": "Ask your assistant which skills it knows, then ask it to follow your Skill page."
+    },
+    "for": {
+      "fr": "Tu redonnes les mêmes consignes de compte rendu ou de réunion à chaque nouvelle conversation.",
+      "en": "You give the same meeting or report instructions again in every new conversation."
+    },
+    "not_for": {
+      "fr": "Tu n'as pas le droit de modifier la page, donc tu ne peux pas en faire un Skill.",
+      "en": "You do not have edit access to the page, so you cannot turn it into a Skill."
+    },
+    "origin": {
+      "label": "Guide développeurs de Notion sur les Skills",
+      "url": "https://developers.notion.com/guides/mcp/notion-skills"
+    },
+    "contains": [
+      {
+        "fr": "Transformer une page de consignes en skill : un réglage dans Notion lui donne ce statut.",
+        "en": "Turn a page of instructions into a skill: one setting in Notion gives it that status."
+      },
+      {
+        "fr": "Partir d'une page que tu as déjà : son contenu ne change pas.",
+        "en": "Start from a page you already have: its content stays as it is."
+      },
+      {
+        "fr": "Joindre des fichiers à la page : l'assistant peut récupérer la page avec ses fichiers.",
+        "en": "Attach files to the page: the assistant can fetch the page along with its files."
+      },
+      {
+        "fr": "Distinguer lire et suivre : l'assistant n'applique la page que si ta demande s'y rapporte.",
+        "en": "Tell reading from following: the assistant only applies the page when your request relates to it."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Télécharger un skill ne le lance pas : ses scripts ne tournent pas.",
+        "en": "Downloading a skill does not run it: its scripts do not run."
+      },
+      {
+        "fr": "Il ne voit que les pages que tu peux consulter.",
+        "en": "It only sees the pages you can view."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Compte rendu de réunion",
+          "en": "Meeting summary"
+        },
+        "ask": {
+          "fr": "Prépare le compte rendu de la réunion client Dupont selon la page Skill de notre équipe.",
+          "en": "Prepare the Dupont client meeting summary following our team's Skill page."
+        },
+        "gain": {
+          "fr": "Le même format à chaque réunion.",
+          "en": "The same format at every meeting."
+        },
+        "source": "https://developers.notion.com/guides/mcp/notion-skills",
+        "icon": "meeting"
+      },
+      {
+        "title": {
+          "fr": "Point projet hebdomadaire",
+          "en": "Weekly project update"
+        },
+        "ask": {
+          "fr": "Rédige le point projet de cette semaine selon la page Skill Point projet.",
+          "en": "Write this week's project update following the Project update Skill page."
+        },
+        "gain": {
+          "fr": "Le ton de l'équipe, sans rien recopier.",
+          "en": "The team's tone, nothing to retype."
+        },
+        "source": "https://developers.notion.com/guides/mcp/notion-skills",
+        "icon": "doc"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Nomme la page comme la tâche",
+          "en": "Name the page after the task"
+        },
+        "fr": "Ton assistant choisit la page selon ce que tu lui demandes. Un titre comme « Compte rendu de réunion » l'aide plus qu'un « Divers ».",
+        "en": "Your assistant picks the page by what you ask. A title like “Meeting notes” helps it more than “Misc”.",
+        "source": "https://developers.notion.com/guides/mcp/notion-skills",
+        "icon": "brief"
+      },
+      {
+        "title": {
+          "fr": "Change la page, pas la conversation",
+          "en": "Edit the page, not the chat"
+        },
+        "fr": "Pour modifier une consigne, corrige la page dans Notion : c'est cette version que l'assistant ira chercher.",
+        "en": "To change an instruction, fix the page in Notion: that is the version the assistant will fetch.",
+        "source": "https://developers.notion.com/guides/mcp/notion-skills",
+        "icon": "refine"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Une page que personne ne voit",
+          "en": "A page nobody can see"
+        },
+        "fr": "Si un collègue ne voit pas la page, son assistant ne peut pas la suivre.",
+        "en": "If a colleague cannot see the page, their assistant cannot follow it.",
+        "workaround": {
+          "fr": "Partage la page dans Notion avant de demander à l'équipe de s'y fier.",
+          "en": "Share the page in Notion before asking the team to rely on it."
+        },
+        "source": "https://developers.notion.com/guides/mcp/notion-skills",
+        "icon": "rights"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Notion : skills",
+        "url": "https://developers.notion.com/guides/mcp/notion-skills"
+      }
+    ],
+    "intro": {
+      "fr": "Chez Notion, un skill est une simple page de ton espace. Tu y écris comment faire un travail ; l'assistant la suit quand tu lui demandes cette tâche.",
+      "en": "At Notion, a skill is a plain page in your workspace. You write how to do a job there; the assistant follows it when you ask for that task."
+    },
+    "tagline": {
+      "fr": "Apprends tes méthodes de travail à ton assistant IA, une fois pour toutes.",
+      "en": "Teach your AI assistant your ways of working, once and for all."
+    },
+    "without": {
+      "fr": "à chaque compte rendu, tu réexpliques à Claude ou ChatGPT ton format, tes rubriques, ton ton.",
+      "en": "for every meeting summary, you explain your format, sections and tone to Claude or ChatGPT all over again."
+    },
+    "with": {
+      "fr": "tu écris tes consignes une fois dans une page Notion, il les retrouve et les applique à chaque compte rendu.",
+      "en": "you write your instructions once in a Notion page; it finds and applies them for every report you ask for."
+    },
+    "facts": [
+      {
+        "fr": "Une fonction de Notion",
+        "en": "A Notion feature"
+      },
+      {
+        "fr": "Il faut Notion branché à ton assistant",
+        "en": "Needs Notion plugged into your assistant"
+      },
+      {
+        "fr": "Rien à installer",
+        "en": "Nothing to install"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il transforme une page de consignes en skill : un réglage dans Notion lui donne ce statut.",
+      "en": "It turns an instructions page into a skill: one setting in Notion gives it that status."
+    },
+    {
+      "fr": "Il part d'une page que tu as déjà, dont le contenu ne change pas.",
+      "en": "It starts from a page you already have, whose content does not change."
+    },
+    {
+      "fr": "Il n'applique la page que si ta demande s'y rapporte, et retrouve ses fichiers joints.",
+      "en": "It only applies the page when your request relates to it, and finds its attached files."
+    }
+  ],
+  "layout": "directory"
 }

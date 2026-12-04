@@ -6,15 +6,15 @@
   "host_tool": "miro",
   "category": "design-tools",
   "summary": {
-    "fr": "Le serveur officiel de Miro permet à votre assistant de lire et résumer vos tableaux, d'y créer cadres, notes, schémas et commentaires, et de partager tableaux et espaces avec d'autres personnes. Il fonctionne sur tous les forfaits, gratuit compris.",
-    "en": "Miro's official server lets your assistant read and summarise your boards, create frames, notes, diagrams and comments on them, and share boards and spaces with other people. It works on every plan, free included."
+    "fr": "Le serveur officiel de Miro laisse ton assistant lire et résumer tes tableaux. Il y crée cadres, notes, schémas et commentaires. Il peut aussi les partager avec d'autres personnes. Il fonctionne sur tous les forfaits, gratuit compris.",
+    "en": "Miro's official server lets your assistant read and sum up your boards. It creates frames, notes, diagrams and comments in them. It can also share them with other people. It works on every plan, free included."
   },
   "card": {
-    "fr": "Résumer vos tableaux et en créer de nouveaux.",
-    "en": "Summarise your boards and create new ones."
+    "fr": "Le compte rendu d'atelier, sans recopier.",
+    "en": "Workshop minutes, without retyping a thing."
   },
   "meta_description": {
-    "fr": "Miro dans Claude, ChatGPT ou Copilot : le compte rendu d'atelier sans recopier les post-it, le projet posé. L'assistant peut partager : gardez la main.",
+    "fr": "Miro dans Claude, ChatGPT ou Copilot : le compte rendu d'atelier sans recopier les post-it, le projet posé. L'assistant peut partager : garde la main.",
     "en": "Miro in Claude, ChatGPT or Copilot: workshop minutes without retyping sticky notes, a project laid out. The assistant can share boards: stay in control."
   },
   "examples": [
@@ -28,21 +28,21 @@
     }
   ],
   "for": {
-    "fr": "Vous animez des ateliers ou planifiez vos projets sur des tableaux Miro.",
+    "fr": "Tu animes des ateliers ou planifies tes projets sur des tableaux Miro.",
     "en": "You run workshops or plan projects on Miro boards."
   },
   "not_for": {
-    "fr": "Vos tableaux sont partagés avec des clients : l'assistant peut aussi donner des accès ou changer des rôles.",
+    "fr": "Tes tableaux sont partagés avec des clients : l'assistant peut aussi donner des accès ou changer des rôles.",
     "en": "Your boards are shared with clients: the assistant can also grant access or change roles."
   },
   "control": [
     {
       "title": {
-        "fr": "Vous choisissez l'équipe",
+        "fr": "Tu choisis l'équipe",
         "en": "You choose the team"
       },
       "icon": "account",
-      "fr": "À la connexion, vous choisissez l'équipe : il ne travaille que dans celle-là.",
+      "fr": "À la connexion, tu choisis l'équipe : il ne travaille que dans celle-là.",
       "en": "When connecting, you pick the team: it only works in that one."
     },
     {
@@ -61,7 +61,7 @@
       },
       "icon": "admin",
       "fr": "En Enterprise, l'administrateur l'ouvre à toute l'organisation ou à certaines équipes, dans Paramètres d'administration › Apps et intégrations › MCP.",
-      "en": "On Enterprise, the admin opens it to the whole organisation or some teams, under Admin settings › Apps and integrations › MCP."
+      "en": "On Enterprise, the admin opens it to the whole organisation or some teams. The setting is under Admin settings › Apps and integrations › MCP."
     }
   ],
   "plan_words": {
@@ -95,25 +95,11 @@
         "en": "Create a board “ToolTrim test”."
       },
       "check": {
-        "fr": "Il apparaît dans votre équipe Miro ; supprimez-le ensuite.",
+        "fr": "Il apparaît dans ton équipe Miro ; supprime-le ensuite.",
         "en": "It appears in your Miro team; delete it afterwards."
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "« Ce tableau appartient à une autre équipe » : reconnectez-vous en ouvrant un tableau de la bonne équipe.",
-      "en": "“This board belongs to a different team”: sign in again while viewing a board of the right team."
-    },
-    {
-      "fr": "Tableau introuvable : donnez son adresse complète.",
-      "en": "Board not found: give its full address."
-    },
-    {
-      "fr": "Rubrique MCP absente : il n'est pas activé pour votre équipe, ou il faut des droits d'administration.",
-      "en": "No MCP section: it is not enabled for your team, or admin rights are needed."
-    }
-  ],
   "verified_on": "2026-11-16",
   "transport": "remote",
   "auth": [
@@ -442,7 +428,7 @@
     {
       "name": "get_brand_context",
       "kind": "read",
-      "fr": "Lire votre charte de marque",
+      "fr": "Lire ta charte de marque",
       "en": "Read your brand guidelines"
     }
   ],
@@ -533,12 +519,12 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si vos ateliers et vos plans de projet vivent dans Miro, branchez-le, même en gratuit : il résume vos tableaux et pose un premier jet de cadres et de notes. Il peut aussi partager vos tableaux, alors gardez la main sur ces actions-là.",
-      "en": "If your workshops and project plans live in Miro, plug it in, even on the free plan: it sums up your boards and lays down a first draft of frames and notes. It can also share your boards, so keep those actions in your own hands.",
+      "fr": "Si tes ateliers et tes plans de projet vivent dans Miro, branche ton assistant dessus, même en gratuit. Il résume tes tableaux et pose un premier jet de cadres et de notes. Il peut aussi les partager, alors garde la main sur ces actions-là.",
+      "en": "If your workshops and project plans live in Miro, plug your assistant into it, even on the free plan. It sums up your boards and lays down a first draft of frames and notes. It can also share them, so keep those actions in your own hands.",
       "source": "https://developers.miro.com/docs/miro-mcp"
     },
     "intro": {
-      "fr": "Miro, c'est le tableau blanc où l'atelier client a laissé trois cents post-it et zéro compte rendu. Brancher votre assistant, c'est enfin avoir quelqu'un pour tout relire et en sortir les décisions. Il sait aussi monter un tableau neuf, cadre par cadre, mais le premier jet demande souvent une ou deux retouches. Et comme il agit avec vos droits, il peut ouvrir un tableau à d'autres : on en reparle plus bas.",
+      "fr": "Miro, c'est le tableau blanc où l'atelier client a laissé trois cents post-it et zéro compte rendu. Brancher ton assistant, c'est enfin avoir quelqu'un pour tout relire et en sortir les décisions. Il sait aussi monter un tableau neuf, cadre par cadre, mais le premier jet demande souvent une ou deux retouches. Et comme il agit avec tes droits, il peut ouvrir un tableau à d'autres : on en reparle plus bas.",
       "en": "Miro is the whiteboard where the client workshop left three hundred sticky notes and no write-up. Plugging in your assistant finally gives you someone to read it all and pull out the decisions. It can also build a fresh board, frame by frame, but the first draft often needs a pass or two. And since it acts with your rights, it can open a board to other people: more on that below."
     },
     "situations": [
@@ -586,7 +572,7 @@
           "en": "List the comments still open on this board, and mark as resolved the ones I point out."
         },
         "gain": {
-          "fr": "Vous voyez ce qui reste à traiter.",
+          "fr": "Tu vois ce qui reste à traiter.",
           "en": "You see what's left to handle."
         },
         "source": "https://developers.miro.com/docs/miro-mcp-tools",
@@ -597,10 +583,10 @@
     "tips": [
       {
         "title": {
-          "fr": "Collez l'adresse du tableau",
+          "fr": "Colle l'adresse du tableau",
           "en": "Paste the board's address"
         },
-        "fr": "Donnez l'adresse complète du tableau dans votre demande : c'est le remède que Miro conseille contre le « tableau introuvable ».",
+        "fr": "Donne l'adresse complète du tableau dans ta demande. C'est le remède que Miro conseille contre le « tableau introuvable ».",
         "en": "Put the board's full address in your request: it's Miro's own cure for “board not found”.",
         "source": "https://developers.miro.com/docs/miro-mcp-server-frequently-asked-questions",
         "community": false,
@@ -611,7 +597,7 @@
           "fr": "Dites-lui où poser",
           "en": "Tell it where to put things"
         },
-        "fr": "Précisez l'emplacement, par exemple une zone vide à côté de l'existant. Sinon, ses notes risquent de s'empiler sur les vôtres.",
+        "fr": "Précise l'emplacement, par exemple une zone vide à côté de l'existant. Sinon, ses notes risquent de s'empiler sur les tiens.",
         "en": "Say where things go, for instance an empty area next to existing work. Otherwise its notes may land on top of yours.",
         "source": "https://developers.miro.com/docs/miro-mcp-server-frequently-asked-questions",
         "community": false,
@@ -627,29 +613,18 @@
         "source": "https://developers.miro.com/docs/miro-mcp-server-frequently-asked-questions",
         "community": false,
         "icon": "refine"
-      },
-      {
-        "title": {
-          "fr": "Le partage sous approbation",
-          "en": "Sharing behind approval"
-        },
-        "fr": "Dans les réglages du connecteur, gardez le partage et les changements de rôle sous votre approbation : ce sont eux qui ouvrent vos tableaux à d'autres.",
-        "en": "In the connector's settings, keep sharing and role changes behind your approval: they are what open your boards to others.",
-        "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
-        "community": false,
-        "icon": "approve"
       }
     ],
     "pitfalls": [
       {
         "title": {
-          "fr": "Il peut partager vos tableaux",
+          "fr": "Il peut partager tes tableaux",
           "en": "It can share your boards"
         },
-        "fr": "Il peut donner accès à un tableau ou à un espace et changer les rôles, et Miro ne mentionne aucune confirmation de son côté.",
+        "fr": "Il peut donner accès à un tableau ou à un espace et changer les rôles. Miro ne mentionne aucune confirmation de son côté.",
         "en": "It can grant access to a board or space and change roles, and Miro mentions no confirmation on its side.",
         "workaround": {
-          "fr": "Faites vos partages vous-même dans Miro, surtout avec un client, et n'acceptez jamais ces actions sans les lire.",
+          "fr": "Fais tes partages toi-même dans Miro, surtout avec un client, et n'accepte jamais ces actions sans les lire.",
           "en": "Do your sharing yourself in Miro, especially with a client, and never accept those actions without reading them."
         },
         "source": "https://developers.miro.com/docs/miro-mcp-tools",
@@ -658,13 +633,13 @@
       },
       {
         "title": {
-          "fr": "Une équipe à la fois",
-          "en": "One team at a time"
+          "fr": "Un tableau renvoie une erreur ?",
+          "en": "A board returns an error?"
         },
-        "fr": "Il n'est connecté qu'à une équipe : un tableau d'une autre équipe renvoie une erreur, et se connecter ailleurs remplace la connexion précédente.",
-        "en": "It's connected to one team only: a board from another team returns an error, and signing in elsewhere replaces the previous connection.",
+        "fr": "Il n'est connecté qu'à une équipe. Un tableau d'une autre équipe renvoie une erreur, et se connecter ailleurs remplace la connexion précédente.",
+        "en": "It's connected to one team only. A board from another team returns an error, and signing in elsewhere replaces the previous connection.",
         "workaround": {
-          "fr": "Reconnectez-vous en ouvrant un tableau de la bonne équipe avant de passer d'un client à l'autre.",
+          "fr": "Reconnecte-toi en ouvrant un tableau de la bonne équipe avant de passer d'un client à l'autre.",
           "en": "Sign in again while viewing a board from the right team before switching between clients."
         },
         "source": "https://developers.miro.com/docs/miro-mcp-server-frequently-asked-questions",
@@ -673,13 +648,13 @@
       },
       {
         "title": {
-          "fr": "Un plafond quotidien invisible",
-          "en": "An invisible daily cap"
+          "fr": "Il s'arrête sans raison visible ?",
+          "en": "It stops for no visible reason?"
         },
-        "fr": "Chaque action compte dans une enveloppe quotidienne, et hors Enterprise vous ne voyez pas où vous en êtes avant d'être bloqué.",
+        "fr": "Chaque action compte dans une enveloppe quotidienne. Hors Enterprise, tu ne vois pas où tu en es avant d'être bloqué.",
         "en": "Every action counts against a daily allowance, and outside Enterprise you can't see where you stand until you're blocked.",
         "workaround": {
-          "fr": "Visez juste avec une demande précise par cadre plutôt que dix essais ; une fois bloqué, attendez la remise à zéro du lendemain.",
+          "fr": "Vise juste avec une demande précise par cadre plutôt que dix essais. Une fois bloqué, attends la remise à zéro du lendemain.",
           "en": "Aim precisely, one clear request per frame rather than ten attempts; once blocked, wait for the next day's reset."
         },
         "source": "https://developers.miro.com/docs/mcp-usage-and-daily-limits",
@@ -694,7 +669,7 @@
         "fr": "Quand il réécrit une zone du tableau, il peut aussi supprimer des éléments au passage.",
         "en": "When it rewrites an area of the board, it can also delete items along the way.",
         "workaround": {
-          "fr": "Faites-le travailler dans un cadre neuf, ou dupliquez le tableau avant de le laisser toucher à l'existant.",
+          "fr": "Fais-le travailler dans un cadre neuf, ou duplique le tableau avant de le laisser toucher à l'existant.",
           "en": "Have it work in a fresh frame, or duplicate the board before letting it touch existing work."
         },
         "source": "https://developers.miro.com/docs/miro-mcp-tools",
@@ -724,5 +699,49 @@
         "url": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire et résumer tes tableaux, chercher dans tes espaces",
+        "en": "read and sum up your boards, search your spaces"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer cadres, notes, formes et commentaires",
+        "en": "create frames, notes, shapes and comments"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "supprimer des éléments ou une section d'espace",
+        "en": "delete items or a space section"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "donner accès à des personnes, changer leur rôle",
+        "en": "give people access, change their role"
+      }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "« Ce tableau appartient à une autre équipe » : reconnecte-toi en ouvrant un tableau de la bonne équipe.",
+      "en": "“This board belongs to a different team”: sign in again while viewing a board of the right team."
+    },
+    {
+      "fr": "Tableau introuvable : donne son adresse complète.",
+      "en": "Board not found: give its full address."
+    },
+    {
+      "fr": "Rubrique MCP absente : il n'est pas activé pour ton équipe, ou il faut des droits d'administration.",
+      "en": "No MCP section: it is not enabled for your team, or admin rights are needed."
+    }
+  ]
 }

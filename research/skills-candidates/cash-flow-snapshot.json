@@ -1,0 +1,83 @@
+{
+  "slug": "cash-flow-snapshot",
+  "name": "cash-flow-snapshot",
+  "publisher": "Anthropic",
+  "official": true,
+  "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+  "skill_md_url": "https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/small-business/skills/cash-flow-snapshot/SKILL.md",
+  "skill_md_http": 200,
+  "license": "Apache-2.0",
+  "license_source": "licence du dépôt (API GitHub)",
+  "last_commit": "2026-09-15",
+  "works_with": [
+    "Claude Code",
+    "Claude Cowork"
+  ],
+  "install": [
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin install small-business@knowledge-work-plugins"
+    }
+  ],
+  "task": "données et tableaux",
+  "audience": "gestion et facturation",
+  "relevance": 4,
+  "fit_note": "Donne un instantané de la trésorerie (entrées, sorties, échéances) pour savoir où on en est ce mois-ci.",
+  "sources": [
+    {
+      "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/cash-flow-snapshot/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26",
+  "claude_ai_install": {
+    "installable": false,
+    "note": "Non : dépend de 1 à 7 fichiers partagés (../../shared/) hors de son dossier et du profil d'entreprise créé par le skill smb-onboard ; le plugin small-business entier s'installe dans Cowork ou Claude Code, pas en ZIP d'un seul skill (README du plugin, SKILL.md).",
+    "sources": [
+      "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/README.md",
+      "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    ]
+  },
+  "fr_fit": "à_adapter",
+  "fr_fit_note": "Branché sur des comptabilités américaines ou anglo-saxonnes, exemples en dollars ; ne connaît ni TVA, ni cotisations URSSAF.",
+  "safety": {
+    "level": "Prudence",
+    "score": 75,
+    "grade": "B",
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "scripts_in_skill_md": [],
+    "packages": [],
+    "network_in_skill_md": [
+      "WebFetch"
+    ],
+    "folder_scan": {
+      "files": 4,
+      "code_files": [],
+      "network_in_code": [],
+      "risky_calls": [],
+      "outside_references": [
+        "../../shared/connector-neutrality.md",
+        "../../shared/currency-and-locale.md",
+        "../../shared/artifact-style.md",
+        "../../shared/quickbooks-report-traps.md"
+      ],
+      "allowed_tools": "Read, WebFetch"
+    },
+    "checked_on": "2026-11-26",
+    "tool": "scripts/analyze-skill.mjs + scan du dossier"
+  },
+  "status": "candidate:non_installable_simplement"
+}

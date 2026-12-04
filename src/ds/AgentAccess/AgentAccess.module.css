@@ -11,6 +11,33 @@
   box-shadow: var(--tt-row-rest);
 }
 
+/* With the freelancer's advice (R3, 20/11/2026): the words on the left, the sheet's first situation on the right on a
+   wide card, side by side when both hold 320; stacked on a narrow one. */
+.card[data-advice] {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: var(--tt-space-6) var(--tt-space-8);
+  align-items: start;
+}
+
+.main {
+  display: grid;
+  gap: var(--tt-space-4);
+  justify-items: start;
+  min-width: 0;
+}
+
+.situation {
+  display: grid;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.strong {
+  composes: strong from "../atoms.module.css";
+}
+
 .eyebrow {
   composes: eyebrow from "../atoms.module.css";
   margin-bottom: calc(var(--tt-space-2) - var(--tt-space-4));
@@ -32,6 +59,11 @@
   display: flex;
   flex-wrap: wrap;
   gap: var(--tt-space-2);
+}
+
+/* The button at the foot of the block, across its columns. */
+.card[data-advice] > .actions {
+  grid-column: 1 / -1;
 }
 
 .verdict {

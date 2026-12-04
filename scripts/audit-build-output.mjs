@@ -59,7 +59,15 @@ const budgets = {
   // files; each page still loads one critical file of the usual size. Measured 15,619 files.
   // 2026-11-26: six submitted fiches (Keybrum, Ln2CRM, Commenty, BillXpert,
   // BracketView, Makelead), about 9 files each, on top of main. Both together: measured 15,689 files.
-  files: 15_700,
+  // 2026-11-26: skills restructure pilot (R4): the entry page, /skills/all, a need, two kits and a vendor guide,
+  // FR/EN, plus three document skill sheets. Measured 15,5xx files; byte ceilings unchanged.
+  // 2026-11-27: skill and MCP sheet rework (R4): the Fold component and the new sheet chunks add one file (15,541). Ceiling +5; byte ceilings unchanged.
+  // 2026-12-03: five MCP sheets (Qonto, Pennylane, Brevo, Pipedrive, Google Workspace) and the skill-creator skill, FR/EN, plus its SKILL.md and ZIP: measured 15,554 files. Ceiling +10; byte ceilings unchanged.
+  // 2026-12-03: 45 SKILL.md files published for the newly analysed skills (Stripe, Make, Webflow, Figma, Miro, Shopify,
+  // Google Analytics) and the /agents/start guide, FR/EN: measured 15,611 files (+47, all accounted for). Ceiling +10; byte ceilings unchanged.
+  // 2026-12-03: R4 merged with main (MediaCard alternatives, six submitted fiches): measured 15,832 files. The shared
+  // critical-CSS assets rise from 1,142 to 1,228 as both sides' styles combine; CSS bytes stay under their ceiling. Ceiling +10.
+  files: 15_842,
   // Four-listing release: measured total 850.2 MiB after Pixlr addition.
   // 2026-10-02 (US-NAV-01): search and menu buttons in the shared topbar add
   // about 2 KB of markup and critical CSS to each of the ~13,100 pages, plus
@@ -97,7 +105,9 @@ const budgets = {
   // 2026-11-26: the same ~60 critical-CSS variants of the MediaCard on tool pages, measured 38.3 MiB.
   // 2026-11-26: plus six submitted fiches and their critical CSS, measured 38.7 MiB
   // locally and 39.0 MiB in CI with the account flags on: the ceiling follows CI.
-  cssBytes: 39.3 * MiB,
+  // 2026-12-04: R4 merged with main (hub halo, guide, glossary and timeline styles in the shared critical CSS): 39.3 MiB
+  // locally, 39.5 MiB in CI with the account flags on. Ceiling follows CI with the same margin.
+  cssBytes: 39.8 * MiB,
   duplicateBytes: 3 * MiB,
 };
 

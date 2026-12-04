@@ -278,9 +278,9 @@
     "category": "productivity-tracking",
     "pricing": {
       "free": "Aucune offre gratuite complète (Office en ligne limité)",
-      "paid": "Personal à 6,99$/mois (69,99$/an) ; Family (jusqu'à 6 personnes) à 129,99$/an"
+      "paid": "Personnel à 10 €/mois (7 € le premier mois) ou 99 €/an ; Famille à 13 €/mois ou 129 €/an. Source : Microsoft France, relevé le 02/12/2026"
     },
-    "description_fr": "Microsoft 365 aide à gérer signatures, contrats ou documents juridiques.",
+    "description_fr": "Word, Excel, PowerPoint et Outlook dans un même abonnement.",
     "description_en": "Microsoft productivity suite: Word, Excel, PowerPoint, Outlook, Teams and more.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {

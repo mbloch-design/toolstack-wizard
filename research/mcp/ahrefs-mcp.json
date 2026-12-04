@@ -6,15 +6,15 @@
   "host_tool": "ahrefs",
   "category": "analytics",
   "summary": {
-    "fr": "Le serveur officiel d'Ahrefs apporte vos données SEO (mots-clés, backlinks, positions) dans votre assistant, et peut gérer des publications pour les réseaux sociaux. Il demande un forfait payant dès Lite et consomme les unités d'API du forfait.",
-    "en": "Ahrefs' official server brings your SEO data (keywords, backlinks, rankings) into your assistant, and can manage social media posts. It needs a paid plan from Lite and uses your plan's API units."
+    "fr": "Le serveur officiel d'Ahrefs apporte tes données SEO dans ton assistant : mots-clés, liens entrants, positions. Le connecteur, c'est le lien entre ton assistant et Ahrefs. Il faut un forfait payant, à partir de Lite.",
+    "en": "Ahrefs' official server brings your SEO data into your assistant: keywords, backlinks, rankings. The connector is the link between your assistant and Ahrefs. It needs a paid plan, from Lite upwards."
   },
   "card": {
-    "fr": "Vos mots-clés, liens et positions SEO.",
-    "en": "Your SEO keywords, links and rankings."
+    "fr": "Le bilan SEO du mois, sans exporter de tableau.",
+    "en": "The monthly SEO report, with no spreadsheet."
   },
   "meta_description": {
-    "fr": "Ahrefs dans Claude ou ChatGPT, l'avis d'un free : le bilan SEO du mois sans export, les liens des concurrents à démarcher. Des questions courtes, précises.",
+    "fr": "Ahrefs dans Claude ou ChatGPT : le bilan SEO du mois sans export, les liens des concurrents à démarcher. L'avis d'un freelance : questions précises.",
     "en": "Ahrefs in Claude or ChatGPT, a freelancer's view: the monthly SEO report with no export, competitor links to pitch. Keep each question short and precise."
   },
   "examples": [
@@ -28,11 +28,11 @@
     }
   ],
   "for": {
-    "fr": "Vous avez un forfait Ahrefs payant et suivez le référencement de votre site ou de ceux de vos clients.",
+    "fr": "Tu as un forfait Ahrefs payant et suis le référencement de ton site ou de ceux de tes clients.",
     "en": "You pay for Ahrefs and track the search rankings of your site or your clients' sites."
   },
   "not_for": {
-    "fr": "Vous n'avez pas de forfait payant : le serveur est réservé aux forfaits payants.",
+    "fr": "Tu n'as pas de forfait payant : le serveur est réservé aux forfaits payants.",
     "en": "You don't have a paid plan: the server is only available on paid plans."
   },
   "control": [
@@ -42,8 +42,8 @@
         "en": "Each request has a cost"
       },
       "icon": "cost",
-      "fr": "Chaque demande consomme au moins 50 unités d'API, partagées avec l'API Ahrefs : demandez des résultats courts.",
-      "en": "Each request uses at least 50 API units, shared with the Ahrefs API: ask for short results."
+      "fr": "Chaque demande consomme au moins 50 unités de ton forfait. Demande des résultats courts.",
+      "en": "Each request uses at least 50 units of your plan. Ask for short results."
     }
   ],
   "plan_words": {
@@ -52,7 +52,7 @@
       "en": "On Lite, Standard, Advanced and Enterprise plans, not on the free one."
     },
     "advanced": {
-      "fr": "Le quota d'unités et le nombre de lignes par demande augmentent avec le forfait : 200 000 unités et 100 lignes en Lite.",
+      "fr": "Le quota d'unités et le nombre de lignes par demande augmentent avec le forfait. En Lite : 200 000 unités et 100 lignes.",
       "en": "Your unit allowance and rows per request grow with the plan: 200,000 units and 100 rows on Lite."
     }
   },
@@ -72,16 +72,6 @@
       }
     ]
   },
-  "troubleshoot": [
-    {
-      "fr": "Une erreur 401 vient d'une clé expirée, d'un abonnement inactif ou d'une clé d'API utilisée à la place de la clé MCP.",
-      "en": "A 401 error comes from an expired key, an inactive subscription or an API key used instead of the MCP key."
-    },
-    {
-      "fr": "L'installation sur votre ordinateur n'est plus prise en charge : branchez le serveur en ligne.",
-      "en": "Installing on your computer is no longer supported: use the online server instead."
-    }
-  ],
   "verified_on": "2026-11-16",
   "transport": "remote",
   "auth": [
@@ -172,13 +162,13 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si vous payez déjà Ahrefs et passez trop de temps à exporter des tableaux pour vos clients, branchez-le : votre assistant interroge mots-clés, liens et positions à votre place. Chaque question puise dans les unités de votre forfait, alors demandez court et précis.",
-      "en": "If you already pay for Ahrefs and spend too long exporting tables for clients, plug it in: your assistant queries keywords, links and rankings for you. Every question draws on your plan's units, so keep requests short and precise.",
+      "fr": "Tu paies déjà Ahrefs et tu perds du temps à exporter des tableaux pour tes clients ? Branche ton assistant dessus : il interroge mots-clés, liens et positions à ta place. Chaque question puise dans les unités de ton forfait, alors demande court et précis.",
+      "en": "Do you already pay for Ahrefs and lose time exporting tables for clients? Plug your assistant into it: it queries keywords, links and rankings for you. Every question draws on your plan's units, so keep requests short and precise.",
       "source": "https://help.ahrefs.com/en/articles/13913559-getting-started-with-ahrefs-mcp"
     },
     "intro": {
-      "fr": "Ahrefs, c'est une mine d'or… avec un compteur à l'entrée. Brancher votre assistant, c'est lui confier la pioche : il creuse les mots-clés d'un client, les liens d'un concurrent, les positions du mois, et vous rend une réponse lisible. Mais chaque coup de pioche se paie en unités, et une question trop large peut entamer sérieusement le quota du mois. Voici comment creuser au bon endroit.",
-      "en": "Ahrefs is a gold mine… with a meter at the entrance. Plugging in your assistant hands it the pickaxe: it digs into a client's keywords, a competitor's links, this month's rankings, and gives you an answer you can read. But every swing is paid for in units, and one overly broad question can take a real bite out of your monthly allowance. Here is how to dig in the right spot."
+      "fr": "Ahrefs, c'est une mine d'or… avec un compteur à l'entrée. Brancher ton assistant, c'est lui confier la pioche. Il creuse les mots-clés d'un client, les liens d'un concurrent, les positions du mois, et te rend une réponse lisible. Mais chaque coup de pioche se paie en unités. Une question trop large peut entamer sérieusement le quota du mois. Voici comment creuser au bon endroit.",
+      "en": "Ahrefs is a gold mine… with a meter at the entrance. Plugging in your assistant hands it the pickaxe. It digs into a client's keywords, a competitor's links, this month's rankings, and gives you an answer you can read. But every swing is paid for in units. One overly broad question can take a real bite out of your monthly allowance. Here is how to dig in the right spot."
     },
     "situations": [
       {
@@ -236,10 +226,10 @@
     "tips": [
       {
         "title": {
-          "fr": "Commencez par « Avec Ahrefs »",
+          "fr": "Commence par « Avec Ahrefs »",
           "en": "Start with “Using Ahrefs”"
         },
-        "fr": "Sinon, l'assistant peut aller chercher sur le web au lieu d'interroger vos données. Ahrefs le recommande lui-même, surtout dans ChatGPT.",
+        "fr": "Sinon, l'assistant peut aller chercher sur le web au lieu d'interroger tes données. Ahrefs le recommande lui-même, surtout dans ChatGPT.",
         "en": "Otherwise the assistant may search the web instead of your data. Ahrefs itself recommends this, especially in ChatGPT.",
         "source": "https://ahrefs.com/blog/mcp-use-cases/",
         "community": false,
@@ -250,8 +240,8 @@
           "fr": "Un nombre, une période",
           "en": "A number, a time range"
         },
-        "fr": "« Les dix premiers mots-clés depuis le mois dernier » plutôt que « tous mes mots-clés » : la réponse est plus nette et la facture en unités plus légère.",
-        "en": "“The top ten keywords since last month” rather than “all my keywords”: the answer is sharper and the unit bill lighter.",
+        "fr": "Demande « les dix premiers mots-clés depuis le mois dernier » plutôt que « tous mes mots-clés ». La réponse est plus nette et la facture en unités plus légère.",
+        "en": "Ask for “the top ten keywords since last month” rather than “all my keywords”. The answer is sharper and the unit bill lighter.",
         "source": "https://help.ahrefs.com/en/articles/13913559-getting-started-with-ahrefs-mcp",
         "community": false,
         "icon": "refine"
@@ -261,35 +251,24 @@
           "fr": "Un petit échantillon suffit souvent",
           "en": "A small sample is often enough"
         },
-        "fr": "Un utilisateur qui a épluché ses relevés constate qu'une liste courte de mots-clés menait à la même conclusion qu'une longue, pour bien moins d'unités. Élargissez seulement si ça change votre décision.",
-        "en": "One user who combed through their logs found that a short keyword list led to the same conclusion as a long one, for far fewer units. Widen only if it changes your decision.",
+        "fr": "Un utilisateur a épluché ses relevés. Une liste courte de mots-clés menait à la même conclusion qu'une longue, pour bien moins d'unités. Élargis seulement si ça change ta décision.",
+        "en": "One user combed through their logs. A short keyword list led to the same conclusion as a long one, for far fewer units. Widen only if it changes your decision.",
         "source": "https://studiomeyer.io/en/blog/ahrefs-api-units-cost",
         "community": true,
         "icon": "credits"
-      },
-      {
-        "title": {
-          "fr": "Un départ, pas un verdict",
-          "en": "A starting point, not a verdict"
-        },
-        "fr": "Ahrefs prévient que l'assistant peut rendre les choses plus simples qu'elles ne sont. Vérifiez les chiffres clés dans Ahrefs avant de les mettre dans un rapport client.",
-        "en": "Ahrefs warns that the assistant can make things sound simpler than they are. Check the key figures in Ahrefs before they go into a client report.",
-        "source": "https://ahrefs.com/blog/mcp-use-cases/",
-        "community": false,
-        "icon": "confirm"
       }
     ],
     "pitfalls": [
       {
         "title": {
-          "fr": "Une clé d'API n'est pas une clé MCP",
-          "en": "An API key isn't an MCP key"
+          "fr": "La connexion échoue ?",
+          "en": "The connection fails?"
         },
-        "fr": "Une erreur 401 vient souvent d'une clé d'API collée à la place de la clé MCP, d'une clé expirée ou d'un abonnement arrêté.",
-        "en": "A 401 error often comes from an API key pasted instead of the MCP key, an expired key or a lapsed subscription.",
+        "fr": "Si la connexion échoue, tu as sans doute collé ta clé Ahrefs habituelle au lieu de celle prévue pour l'assistant.",
+        "en": "If the connection fails, you probably pasted your usual Ahrefs key instead of the one made for the assistant.",
         "workaround": {
-          "fr": "Générez une clé MCP dans Ahrefs, ou passez par le connecteur officiel de votre assistant, qui gère la connexion pour vous.",
-          "en": "Generate an MCP key in Ahrefs, or use your assistant's official connector, which handles sign-in for you."
+          "fr": "Crée cette clé dans les réglages d'Ahrefs, ou lance la connexion depuis la fiche Ahrefs des connecteurs.",
+          "en": "Create that key in Ahrefs' settings, or start the connection from the Ahrefs page in the connectors."
         },
         "source": "https://help.ahrefs.com/en/articles/13913559-getting-started-with-ahrefs-mcp",
         "community": false,
@@ -297,13 +276,13 @@
       },
       {
         "title": {
-          "fr": "Le compteur qui file",
-          "en": "The meter that runs away"
+          "fr": "Ton forfait fond trop vite ?",
+          "en": "Your plan's units drain fast?"
         },
-        "fr": "Un utilisateur raconte que trois outils, dont les listes de liens et les idées de mots-clés, ont mangé l'essentiel de ses unités.",
+        "fr": "Un utilisateur raconte que trois outils ont mangé l'essentiel de ses unités. Parmi eux, les listes de liens et les idées de mots-clés.",
         "en": "One user reports that three tools, including link lists and keyword ideas, ate most of their units.",
         "workaround": {
-          "fr": "Limitez le nombre de résultats, estimez avant un gros lot, et suivez votre consommation dans les réglages du compte Ahrefs.",
+          "fr": "Limite le nombre de résultats, estime avant un gros lot, et suis ta consommation dans les réglages du compte Ahrefs.",
           "en": "Cap the number of results, estimate before a big batch, and watch your usage in your Ahrefs account settings."
         },
         "source": "https://studiomeyer.io/en/blog/ahrefs-api-units-cost",
@@ -312,13 +291,13 @@
       },
       {
         "title": {
-          "fr": "Résultats coupés sans prévenir",
-          "en": "Results cut off silently"
+          "fr": "La réponse paraît incomplète ?",
+          "en": "The answer looks incomplete?"
         },
-        "fr": "Votre forfait plafonne le nombre de lignes par demande : une question trop large est tronquée, pas refusée.",
+        "fr": "Ton forfait plafonne le nombre de lignes par demande : une question trop large est tronquée, pas refusée.",
         "en": "Your plan caps the rows per request: an overly broad question gets truncated, not refused.",
         "workaround": {
-          "fr": "Découpez par pays, période ou top N, et vérifiez les totaux avant de conclure.",
+          "fr": "Découpe par pays, période ou top N, et vérifie les totaux avant de conclure.",
           "en": "Split by country, time range or top N, and sanity-check totals before drawing conclusions."
         },
         "source": "https://aitoolsreview.co.uk/insights/ahrefs-claude-connector",
@@ -344,5 +323,38 @@
         "url": "https://aitoolsreview.co.uk/insights/ahrefs-claude-connector"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "consulter mots-clés, liens entrants et positions",
+        "en": "check keywords, backlinks and rankings"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer et modifier des publications sociales",
+        "en": "create and edit social posts"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "supprimer des publications sociales",
+        "en": "delete social posts"
+      }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Une erreur 401 vient d'une clé expirée ou d'un abonnement inactif. Elle vient aussi d'une clé d'API utilisée à la place de la clé MCP.",
+      "en": "A 401 error comes from an expired key or an inactive subscription. It also comes from an API key used instead of the MCP key."
+    },
+    {
+      "fr": "L'installation sur ton ordinateur n'est plus prise en charge : branche le serveur en ligne.",
+      "en": "Installing on your computer is no longer supported: use the online server instead."
+    }
+  ]
 }

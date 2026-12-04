@@ -3,12 +3,10 @@
    Shared rows across a row of cards (subgrid, the grid is the sheet's `.cards`). */
 .situation {
   display: grid;
-  grid-row: span 5;
+  grid-row: span 4;
   grid-template-rows: subgrid;
   row-gap: 0;
-  padding: var(--tt-space-8);
-  border-radius: var(--tt-r-tile);
-  background: var(--tt-tile);
+  padding: var(--tt-space-6) 0 0;
   min-width: 0;
 }
 
@@ -40,7 +38,7 @@
 /* The headline: what it brings, the box's largest words (21). */
 .situationHeadline {
   composes: titleM from "../atoms.module.css";
-  padding-bottom: var(--tt-space-8);
+  padding-bottom: var(--tt-space-4);
   text-wrap: balance;
 }
 
@@ -49,21 +47,10 @@
   font-weight: var(--tt-w-em);
 }
 
-/* The request at the foot, the box's object: a white bubble, its lower corner pinched like a sent message. */
-.situationMessage {
-  composes: text from "../atoms.module.css";
-  align-self: end;
-  padding: var(--tt-space-4);
-  border-radius: var(--tt-r-card);
-  border-end-end-radius: var(--tt-space-1);
-  background: var(--tt-bg);
-}
-
-/* The copy button in the corner, as Apple's chevron. */
-.situationAction {
-  display: flex;
-  justify-content: flex-end;
-  padding-top: var(--tt-space-4);
+/* The request at the foot: the system's request bubble, on the title's left edge, 16 under the title, its quiet copy under it. */
+.situationRequest {
+  align-self: start;
+  min-width: 0;
 }
 
 .srOnly {
@@ -73,4 +60,46 @@
   overflow: hidden;
   clip-path: inset(50%);
   white-space: nowrap;
+}
+
+/* On a phone (Michael, 20/11): 16 inside instead of 32, so the request is not squeezed when the card sits in another
+   block (the tool page's « Avec votre assistant »). */
+@media (width <= 639px) {
+  .situation {
+    padding: var(--tt-space-4);
+  }
+}
+
+/* In a main column narrower than 840 (the directory-style sheets): one row per situation, the drawing at the left, the title and the request at the right. */
+@container directory (max-width: 839px) {
+  .situation {
+    grid-row: auto;
+    grid-template-rows: none;
+    grid-template-columns: calc(2 * var(--tt-space-16) + var(--tt-space-8)) minmax(0, 1fr);
+    column-gap: var(--tt-space-5);
+    align-items: start;
+  }
+
+  .situation > svg,
+  .situation > .situationIcon {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+  }
+
+  .situation > :not(svg, .situationIcon) {
+    grid-column: 2;
+  }
+
+  /* A pastel round instead of a drawing: the column is the round's width, not the drawing's 160. */
+  .situation:has(> .situationIcon) {
+    grid-template-columns: var(--tt-space-10) minmax(0, 1fr);
+  }
+}
+
+/* On the directory-style sheets the situation's title is an H3 of its section: 17 medium, never above the section's own 21. */
+@container directory (width > 0) {
+  .situation .situationHeadline {
+    font: var(--tt-subtitle-font);
+    letter-spacing: 0;
+  }
 }

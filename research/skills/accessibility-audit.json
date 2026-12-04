@@ -55,5 +55,267 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
-  ]
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-07-19",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/accessibility-audit/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/accessibility-audit/SKILL.md",
+    "license": "MIT",
+    "lines": 685
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/accessibility-audit"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 486,
+    "first_seen": "2026-01-24",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/accessibility-audit/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/accessibility-audit/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/accessibility-audit/security/snyk"
+      }
+    ]
+  },
+  "display_name": {
+    "fr": "Audit d'accessibilité Webflow",
+    "en": "Webflow accessibility audit"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "risk": {
+    "level": "network",
+    "fr": "Il peut ajouter des attributs sur tes éléments : valide les corrections avant l'application.",
+    "en": "It can add attributes to your elements: approve the fixes before it applies them."
+  },
+  "linked_tool": "webflow",
+  "summary_points": [
+    {
+      "fr": "Il contrôle boutons, formulaires, liens, titres et navigation au clavier selon WCAG.",
+      "en": "It checks buttons, forms, links, headings and keyboard use against WCAG."
+    },
+    {
+      "fr": "Il classe les problèmes par gravité et donne une note sur cent.",
+      "en": "It ranks the problems by severity and gives a score out of one hundred."
+    },
+    {
+      "fr": "Il propose des corrections et n'applique que celles que tu valides, sans ouvrir le Designer.",
+      "en": "It suggests fixes and only applies those you approve, without opening the Designer."
+    }
+  ],
+  "layout": "directory",
+  "advice": {
+    "verdict": {
+      "fr": "Pour savoir si tes pages Webflow respectent les règles d'accessibilité, lance cet audit. Il classe les problèmes par gravité et attend ton accord pour corriger.",
+      "en": "To know whether your Webflow pages follow the accessibility rules, run this audit. It ranks the problems by severity and waits for your approval to fix them.",
+      "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit"
+    },
+    "what": {
+      "fr": "Quand tu demandes un audit d'accessibilité, l'assistant lit les boutons, formulaires, liens et titres d'une page. Il note chaque problème et propose des corrections.",
+      "en": "When you ask for an accessibility audit, the assistant reads a page's buttons, forms, links and headings. It notes each problem and suggests fixes."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à vérifier les pages d'un site Webflow selon les règles d'accessibilité WCAG. Il travaille sans ouvrir le Designer.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to check a Webflow site's pages against the WCAG accessibility rules. It works without opening the Designer."
+    },
+    "tagline": {
+      "fr": "L'accessibilité de tes pages Webflow, contrôlée et expliquée.",
+      "en": "Your Webflow pages' accessibility, checked and explained."
+    },
+    "without": {
+      "fr": "tu fais passer chaque page dans un outil, puis tu traduis son rapport.",
+      "en": "you run each page through a tool, then translate its report."
+    },
+    "with": {
+      "fr": "il lit les éléments de la page, classe les problèmes et propose des corrections simples.",
+      "en": "it reads the page's elements, ranks the problems and suggests simple fixes."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Demande le serveur Webflow",
+        "en": "Needs the Webflow server"
+      },
+      {
+        "fr": "Corrige seulement avec ton accord",
+        "en": "Fixes only with your approval"
+      }
+    ],
+    "verify": {
+      "fr": "Demande l'audit d'une page : tu dois recevoir un rapport avec une note et des problèmes classés par gravité.",
+      "en": "Ask for an audit of one page: you should get a report with a score and problems ranked by severity."
+    },
+    "for": {
+      "fr": "Tu livres des sites Webflow et tes clients te parlent d'accessibilité.",
+      "en": "You deliver Webflow sites and your clients ask about accessibility."
+    },
+    "not_for": {
+      "fr": "Tu attends un contrôle complet : contrastes et lecteur d'écran ne sont pas vérifiés.",
+      "en": "You expect a complete check: contrast and screen readers are not verified."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/accessibility-audit",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit"
+    },
+    "contains": [
+      {
+        "fr": "Contrôler boutons, champs de formulaire, liens et titres, avec leurs attributs d'accessibilité.",
+        "en": "Check buttons, form fields, links and headings, with their accessibility attributes."
+      },
+      {
+        "fr": "Vérifier la visibilité du focus et l'usage au clavier.",
+        "en": "Check focus visibility and keyboard use."
+      },
+      {
+        "fr": "Classer les problèmes par gravité, avec la règle WCAG liée à chacun.",
+        "en": "Rank the problems by severity, with the WCAG rule linked to each."
+      },
+      {
+        "fr": "Donner une note avant et après correction.",
+        "en": "Give a score before and after the fixes."
+      },
+      {
+        "fr": "Ajouter des attributs manquants, comme une étiquette de bouton, quand tu l'acceptes.",
+        "en": "Add missing attributes, like a button label, when you accept."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il ne vérifie ni les contrastes, ni le comportement d'un lecteur d'écran, ni la clarté des textes.",
+        "en": "It checks neither contrast, nor how a screen reader behaves, nor how clear the texts are."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Avant la livraison",
+          "en": "Before delivery"
+        },
+        "ask": {
+          "fr": "Fais l'audit d'accessibilité de la page d'accueil de mon site Webflow et classe les problèmes par gravité.",
+          "en": "Run an accessibility audit of my Webflow site's home page and rank the problems by severity."
+        },
+        "gain": {
+          "fr": "Un rapport classé par gravité.",
+          "en": "A report ranked by severity."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit",
+        "icon": "web"
+      },
+      {
+        "title": {
+          "fr": "Les étiquettes manquantes",
+          "en": "Missing labels"
+        },
+        "ask": {
+          "fr": "Propose des corrections pour les boutons et champs sans étiquette, et dis lesquelles changent l'apparence.",
+          "en": "Suggest fixes for buttons and fields with no label, and say which ones change the look."
+        },
+        "gain": {
+          "fr": "Des corrections sans surprise.",
+          "en": "Fixes without surprises."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit",
+        "icon": "form"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Commence par le critique",
+          "en": "Start with the critical"
+        },
+        "fr": "Demande d'abord seulement les problèmes critiques. Le rapport est plus court et les gains plus nets.",
+        "en": "First ask for the critical problems only. The report is shorter and the gains clearer.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit",
+        "icon": "refine"
+      },
+      {
+        "title": {
+          "fr": "Complète à la main",
+          "en": "Complete by hand"
+        },
+        "fr": "Vérifie ensuite avec un lecteur d'écran et vérifie les contrastes : le skill ne les couvre pas.",
+        "en": "Then test with a screen reader and check the contrast: the skill does not cover them.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit",
+        "icon": "confirm"
+      },
+      {
+        "title": {
+          "fr": "Vérifie l'effet sur le style",
+          "en": "Check the effect on the style"
+        },
+        "fr": "Changer le niveau d'un titre peut modifier l'apparence de la page. Refuse ces corrections et traite-les toi-même dans Webflow.",
+        "en": "Changing a heading's level can change how the page looks. Decline those fixes and handle them yourself in Webflow.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit",
+        "icon": "approve"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Les images sont ignorées ?",
+          "en": "Are the images ignored?"
+        },
+        "fr": "Le texte alternatif des images n'est pas contrôlé ici. Il relève du skill d'audit des images.",
+        "en": "Image alt text is not checked here. It belongs to the image audit skill.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit",
+        "icon": "blocked",
+        "workaround": {
+          "fr": "Lance aussi l'audit des images du site.",
+          "en": "Also run the site's image audit."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow — skill accessibility-audit",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/accessibility-audit"
+      },
+      {
+        "label": "Webflow — skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      }
+    ]
+  },
+  "audience": "everyone"
 }

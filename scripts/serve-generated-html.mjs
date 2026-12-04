@@ -30,4 +30,4 @@ http.createServer((request, response) => {
   } catch {
     response.writeHead(400).end();
   }
-}).listen(8087, "127.0.0.1");
+}).listen(Number(process.env.SERVE_PORT) || 8087, "127.0.0.1");

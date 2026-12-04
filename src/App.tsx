@@ -32,6 +32,15 @@ const CategoryPage = lazy(() => import("@/pages/CategoryPage"));
 const HostPage = lazy(() => import("@/pages/HostPage"));
 const AgentsIndexPage = lazy(() => import("@/pages/AgentsIndexPage"));
 const AgentSheetPage = lazy(() => import("@/pages/AgentSheetPage"));
+const AiToolsGuidePage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.AiToolsGuidePage })));
+const SkillsStartRedirect = () => { const { lang } = useParams(); return <Navigate to={`/${lang}/agents/start`} replace />; };
+const SkillsHubPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillsHubPage })));
+const SkillsListPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillsListPage })));
+const McpListPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.McpListPage })));
+const SkillNeedPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillNeedPage })));
+const AgentsHubPage = lazy(() => import("@/pages/AgentsHomePage"));
+const SkillKitPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillKitPage })));
+const SkillVendorPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillVendorPage })));
 const CategoriesIndexPage = lazy(() => import("@/pages/CategoriesIndexPage"));
 const GuidesPage = lazy(() => import("@/pages/GuidesPage"));
 const StacksPage = lazy(() => import("@/pages/StacksPage"));
@@ -232,10 +241,18 @@ export const AppRoutes = () => {
       <Route path="plugins/:slug" element={<HostPage famille="plugins" />} />
       <Route path="libraries/:slug" element={<HostPage famille="libraries" />} />
       {/* Section agents (S1, 16/11/2026) : serveurs MCP et skills officiels ; remplace la page hôte « mcp ». */}
-      <Route path="agents" element={<AgentsIndexPage view="all" />} />
+      <Route path="agents" element={<AgentsHubPage />} />
+      <Route path="agents/start" element={<AiToolsGuidePage />} />
       <Route path="mcp" element={<AgentsIndexPage view="mcp" />} />
       <Route path="mcp/:slug" element={<AgentSheetPage kind="mcp" />} />
-      <Route path="skills" element={<AgentsIndexPage view="skills" />} />
+      {/* R4 (26/11/2026) : /skills est la page d'entrée « Les skills, en clair » ; la liste des skills des éditeurs est /skills/all. */}
+      <Route path="skills" element={<SkillsHubPage />} />
+      <Route path="skills/start" element={<SkillsStartRedirect />} />
+      <Route path="skills/all" element={<SkillsListPage />} />
+      <Route path="mcp/all" element={<McpListPage />} />
+      <Route path="skills/needs/:id" element={<SkillNeedPage />} />
+      <Route path="skills/kits/:id" element={<SkillKitPage />} />
+      <Route path="skills/vendors/:id" element={<SkillVendorPage />} />
       <Route path="skills/:slug" element={<AgentSheetPage kind="skill" />} />
       <Route path="guides" element={<GuidesPage />} />
       <Route path="stories" element={<RedirectStoriesToGuides />} />

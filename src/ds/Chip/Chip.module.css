@@ -52,7 +52,7 @@
 
 .chip:disabled {
   opacity: var(--tt-disabled);
-  cursor: default;
+  cursor: not-allowed;
 }
 
 .chip:hover:not(:disabled, [aria-pressed="true"], [aria-current="page"]) {

@@ -16677,6 +16677,8 @@ html[data-catalog-swap="out"] .asv2-main { opacity: 0; }
 .tt-catalog-barwrap > * { margin-top: 0; }
 /* Cards arrive (useReveal): unseen until in view, then they rise into place once, a beat apart. Only once the
    observer runs (html[data-reveal-on]), so without script or with reduced motion nothing is ever hidden. */
+/* The agents hub shows everything at once: nothing is hidden or animated on scroll (R4). */
+[data-agents-hub] [data-reveal] { opacity: 1 !important; transform: none !important; animation: none !important; }
 html[data-reveal-on] [data-reveal="wait"] { opacity: 0; transform: translateY(10px) scale(.985); }
 [data-reveal="in"] { animation: tt-reveal 560ms var(--tt-spring-card) var(--reveal-delay, 0ms) both; }
 @keyframes tt-reveal {
@@ -20250,4 +20252,9 @@ body { font-family: var(--tt-read); font-optical-sizing: auto; letter-spacing: 0
 [data-section="discovery"] a:not([data-media-link]) {
   display: inline-flex;
   align-items: center;
+}
+
+/* Anchors scroll softly (the convention), unless the reader asked for less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
 }

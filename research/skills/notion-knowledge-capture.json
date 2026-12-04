@@ -1,0 +1,328 @@
+{
+  "slug": "notion-knowledge-capture",
+  "name": "notion-knowledge-capture",
+  "display_name": {
+    "fr": "Notes de réunion",
+    "en": "Meeting notes"
+  },
+  "publisher": "Notion",
+  "official": true,
+  "host_tool": "notion",
+  "server": "notion-mcp",
+  "category": "organization",
+  "summary": {
+    "fr": "Transformer une discussion ou des notes en page Notion.",
+    "en": "Turn a discussion or notes into a Notion page."
+  },
+  "use_case": {
+    "fr": "Range des notes ou une conversation dans une page Notion claire : compte rendu, procédure, FAQ ou décision.",
+    "en": "Files notes or a conversation into a clear Notion page: meeting summary, how-to, FAQ or decision."
+  },
+  "example": {
+    "fr": "Transforme ces notes d'appel client en compte rendu dans Notion, avec décisions et actions.",
+    "en": "Turn these client call notes into a Notion summary, with decisions and actions."
+  },
+  "meta_description": {
+    "fr": "Skill de Notion : transforme des notes en page Notion propre (compte rendu, procédure, FAQ, décision). Il faut Notion branché.",
+    "en": "Notion skill: turns notes or a discussion into a clean Notion page (summary, how-to, FAQ, decision). Needs Notion plugged into your assistant."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Connecte Notion dans Claude (Customize > Connectors), puis importe le dossier du skill en ZIP depuis Personnaliser > Compétences (Customize > Skills).",
+        "en": "Connect Notion in Claude (Customize > Connectors), then import the skill folder as a ZIP from Customize > Skills."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin marketplace add makenotion/claude-code-notion-plugin"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin install notion-workspace-plugin@notion-plugin-marketplace"
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude : Notion branché à ton assistant, et l'exécution de code activée.",
+    "en": "In Claude: Notion plugged into your assistant, and code execution turned on."
+  },
+  "verified_on": "2026-11-26",
+  "docs_url": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture",
+  "sources": [
+    {
+      "label": "Notion — skill notion-knowledge-capture",
+      "url": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture"
+    },
+    {
+      "label": "Aide Claude — utiliser les skills",
+      "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Tes clients vivent dans Notion ? Ce skill transforme tes notes d'appel en page propre avant que tu aies oublié ce qui s'est dit.",
+      "en": "Do your clients live in Notion? This skill turns your call notes into a clean page before you forget what was said.",
+      "source": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture"
+    },
+    "what": {
+      "fr": "Tu donnes des notes ou une conversation : l'assistant les range dans la bonne page Notion, avec la structure qui convient au contenu.",
+      "en": "You give notes or a conversation: the assistant files them in the right Notion page, with the structure that suits the content."
+    },
+    "intro": {
+      "fr": "Ce skill apprend à l'assistant à ranger des notes dans Notion sans rien inventer. Décisions, raisons et questions restent fidèles à ce qui a été dit.",
+      "en": "This skill teaches the assistant to file notes in Notion without inventing anything. Decisions, reasons and questions stay faithful to what was said."
+    },
+    "tagline": {
+      "fr": "Tes notes d'appel rangées dans Notion, sans les retaper.",
+      "en": "Your call notes filed in Notion, without retyping."
+    },
+    "without": {
+      "fr": "tu retapes tes notes dans Notion et tu perds la moitié des décisions.",
+      "en": "you retype your notes into Notion and lose half the decisions."
+    },
+    "with": {
+      "fr": "tu colles tes notes, l'assistant crée la page, avec décisions et actions.",
+      "en": "you paste your notes, the assistant creates the page, with decisions and actions."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Notion",
+        "en": "Published by Notion"
+      },
+      {
+        "fr": "Demande Notion branché à ton assistant",
+        "en": "Needs Notion plugged into your assistant"
+      },
+      {
+        "fr": "Écrit dans ton Notion",
+        "en": "Writes into your Notion"
+      }
+    ],
+    "verify": {
+      "fr": "Colle deux lignes de notes et demande une page : un brouillon doit t'être proposé avant toute création.",
+      "en": "Paste two lines of notes and ask for a page: a draft should be offered before anything is created."
+    },
+    "for": {
+      "fr": "Tu tiens le suivi de tes clients dans Notion et prends des notes en rendez-vous.",
+      "en": "You keep your client follow-up in Notion and take notes in meetings."
+    },
+    "not_for": {
+      "fr": "Tu n'utilises pas Notion pour tes clients.",
+      "en": "You do not use Notion for your clients."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Notion : plugin Claude Code, knowledge-capture",
+      "url": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture"
+    },
+    "contains": [
+      {
+        "fr": "Des modèles de page : compte rendu, procédure, FAQ, décision.",
+        "en": "Page patterns: meeting summary, how-to, FAQ, decision record."
+      },
+      {
+        "fr": "La mise à jour d'une page existante plutôt qu'un doublon.",
+        "en": "Updating an existing page rather than creating a duplicate."
+      },
+      {
+        "fr": "Des liens vers les sources et les pages voisines.",
+        "en": "Links to sources and related pages."
+      },
+      {
+        "fr": "Un brouillon d'abord quand tu le demandes.",
+        "en": "A draft first when you ask for one."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il ne comble pas les trous : un propriétaire ou une date absents restent signalés.",
+        "en": "It does not fill gaps: a missing owner or date stays flagged."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Le compte rendu d'un appel",
+          "en": "A call summary"
+        },
+        "ask": {
+          "fr": "Transforme ces notes d'appel client en compte rendu dans Notion, avec les décisions et les actions à suivre.",
+          "en": "Turn these client call notes into a Notion summary, with decisions and actions to follow."
+        },
+        "gain": {
+          "fr": "Un compte rendu rangé et daté.",
+          "en": "A filed, dated summary."
+        },
+        "source": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture",
+        "icon": "meeting"
+      },
+      {
+        "title": {
+          "fr": "Une procédure à garder",
+          "en": "A procedure to keep"
+        },
+        "ask": {
+          "fr": "Écris dans Notion la procédure que je viens de te décrire pour livrer les fichiers à ce client.",
+          "en": "Write in Notion the procedure I just described for delivering files to this client."
+        },
+        "gain": {
+          "fr": "Une procédure réutilisable.",
+          "en": "A reusable procedure."
+        },
+        "source": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture",
+        "icon": "doc"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Demande un brouillon",
+          "en": "Ask for a draft"
+        },
+        "fr": "Dis que tu veux un brouillon : rien n'est publié tant que tu n'as pas relu.",
+        "en": "Say you want a draft: nothing is published until you have reread it.",
+        "source": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture",
+        "icon": "draft"
+      },
+      {
+        "title": {
+          "fr": "Nomme la page cible",
+          "en": "Name the target page"
+        },
+        "fr": "Donne le nom de la page ou de la base : l'assistant n'a pas à chercher et ne se trompe pas de client.",
+        "en": "Give the page or database name: the assistant does not have to search and does not mix up clients.",
+        "source": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture",
+        "icon": "link"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Page au mauvais endroit ?",
+          "en": "Page in the wrong place?"
+        },
+        "fr": "Sans destination précise, la page peut atterrir dans une zone que d'autres voient.",
+        "en": "Without a precise destination, the page can land in an area others can see.",
+        "source": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture",
+        "icon": "rights",
+        "workaround": {
+          "fr": "Indique la page cible et vérifie les droits de partage avant d'envoyer le lien.",
+          "en": "Name the target page and check the sharing rights before sending the link."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Notion — skill notion-knowledge-capture",
+        "url": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion/knowledge-capture"
+      },
+      {
+        "label": "Aide Claude — utiliser les skills",
+        "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-11-26",
+  "risk": {
+    "level": "network",
+    "fr": "Il écrit dans ton Notion : demande un brouillon d'abord et relis avant de partager la page.",
+    "en": "It writes into your Notion: ask for a draft first and reread before sharing the page."
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
+    "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
+  },
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Comptes rendus",
+      "en": "Reports"
+    },
+    {
+      "fr": "Notion",
+      "en": "Notion"
+    },
+    {
+      "fr": "Notes",
+      "en": "Notes"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-11-26",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "unknown",
+      "redistribute": false
+    },
+    "score": 80,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 513,
+    "last_update": "2026-11-04",
+    "read_on": "2026-11-26"
+  },
+  "metrics": {
+    "read_on": "2026-11-26",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/makenotion/claude-code-notion-plugin/notion-knowledge-capture"
+    },
+    "repo": "makenotion/claude-code-notion-plugin",
+    "repo_url": "https://github.com/makenotion/claude-code-notion-plugin",
+    "installs": 625,
+    "first_seen": "2026-02-07",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/makenotion/claude-code-notion-plugin/notion-knowledge-capture/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/makenotion/claude-code-notion-plugin/notion-knowledge-capture/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/makenotion/claude-code-notion-plugin/notion-knowledge-capture/security/snyk"
+      }
+    ]
+  },
+  "cost_note": {
+    "fr": "Il faut un compte Notion branché à ton assistant.",
+    "en": "It needs a Notion account plugged into your assistant."
+  },
+  "summary_points": [
+    {
+      "fr": "Il range tes notes dans un modèle de page : compte rendu, procédure, FAQ, décision.",
+      "en": "It files your notes in a page pattern: meeting summary, how-to, FAQ, decision record."
+    },
+    {
+      "fr": "Il met à jour une page existante plutôt que de créer un doublon.",
+      "en": "It updates an existing page rather than creating a duplicate."
+    },
+    {
+      "fr": "Il ajoute des liens vers les sources et les pages voisines, et fait un brouillon d'abord si tu le demandes.",
+      "en": "It adds links to sources and related pages, and drafts first if you ask."
+    }
+  ]
+}

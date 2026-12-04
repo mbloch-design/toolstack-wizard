@@ -21,7 +21,7 @@ export const TOOL_TAGLINES: Record<string, { fr: string; en: string }> = {
   pixieset: { fr: "Galeries photo", en: "Photo galleries" },
   audacity: { fr: "Montage audio", en: "Audio editing" },
   madmapper: { fr: "Mapping vidéo", en: "Video mapping" },
-  canva: { fr: "Design rapide", en: "Quick design" },
+  canva: { fr: "Design en glisser-déposer, avec modèles", en: "Drag-and-drop design with templates" },
   auphonic: { fr: "Mastering audio", en: "Audio mastering" },
   "screen-studio": { fr: "Démos écran", en: "Screen demos" },
   "opus-clip": { fr: "Clips courts", en: "Short clips" },

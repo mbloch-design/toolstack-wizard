@@ -47,7 +47,7 @@ export const Rayons: Story = {
     await expect(canvas.queryByText(fr ? /Officiel/ : /Official/)).toBeNull();
     await expect(canvas.getAllByText(fr ? "Engage un paiement" : "Makes a payment").length).toBe(1);
     await expect(canvas.queryByText(fr ? "Lecture seule" : "Read only")).toBeNull();
-    await expect(canvas.queryByText(fr ? "Modifie vos données" : "Edits your data")).toBeNull();
+    await expect(canvas.queryByText(fr ? "Modifie tes données" : "Edits your data")).toBeNull();
   },
 };
 
@@ -104,7 +104,7 @@ export const LigneDeStack: Story = {
     const line = (id: string) => canvasElement.querySelector<HTMLElement>(`[data-stack=${id}]`)!.textContent!.replace(/\u00a0/g, " ");
     await expect(line("none")).toContain(fr ? "Nous n'avons pas encore vérifié si Google Sheets et Asana se branchent à Claude" : "We have not checked yet whether Google Sheets and Asana plug into Claude");
     await expect(line("none")).toContain(fr ? "Nous le signaler" : "Tell us");
-    await expect(line("mix")).toContain(fr ? "1 de vos 2 outils se branche à Claude ; nous n'avons pas encore regardé Asana" : "1 of your 2 tools plugs into Claude; we have not looked at Asana yet");
+    await expect(line("mix")).toContain(fr ? "1 de tes 2 outils se branche à Claude ; nous n'avons pas encore regardé Asana" : "1 of your 2 tools plugs into Claude; we have not looked at Asana yet");
     await expect(line("mix")).toContain(fr ? "Voir le bilan" : "See the report");
     await expect(line("all")).not.toMatch(fr ? /regardé|vérifié/ : /looked at|checked/);
   },

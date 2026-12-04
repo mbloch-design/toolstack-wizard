@@ -55,5 +55,231 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [
+      "node"
+    ],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-05-09",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-code-component-deployment-guide/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/deploy-guide/SKILL.md",
+    "license": "MIT",
+    "lines": 493
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/webflow-code-component:deploy-guide"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 1064,
+    "first_seen": "2026-03-11",
+    "audits": []
+  },
+  "display_name": {
+    "fr": "Déployer des composants de code, pas à pas",
+    "en": "Deploy code components, step by step"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "webflow",
+  "layout": "directory",
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+    "en": "It runs Webflow CLI commands on your machine."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Un déploiement de composants tient en quatre temps : connexion, contrôles, envoi, vérification. Ce skill les déroule dans l'ordre.",
+      "en": "A component deployment takes four steps: login, checks, upload, verification. This skill runs them in order.",
+      "source": "https://developers.webflow.com/mcp/reference/skills"
+    },
+    "what": {
+      "fr": "L'assistant t'authentifie, contrôle le projet avant l'envoi, puis publie la bibliothèque. Il vérifie ensuite qu'elle est bien arrivée.",
+      "en": "The assistant signs you in, checks the project before the upload, then publishes the library. It then verifies that it arrived."
+    },
+    "verify": {
+      "fr": "Demande-lui de préparer un déploiement. Il doit contrôler le projet avant tout envoi.",
+      "en": "Ask it to prepare a deployment. It should check the project before any upload."
+    },
+    "for": {
+      "fr": "Tu as des composants de code prêts et veux les envoyer dans Webflow sans erreur.",
+      "en": "You have code components ready and want to send them to Webflow without errors."
+    },
+    "not_for": {
+      "fr": "Tu débutes un projet : le skill d'environnement de développement vient avant.",
+      "en": "You are starting a project: the development environment skill comes first."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/deploy-guide",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/deploy-guide"
+    },
+    "contains": [
+      {
+        "fr": "T'authentifier avec un jeton d'espace de travail.",
+        "en": "Signing you in with a workspace token."
+      },
+      {
+        "fr": "Contrôler le projet avant l'envoi.",
+        "en": "Checking the project before the upload."
+      },
+      {
+        "fr": "Publier la bibliothèque avec le CLI.",
+        "en": "Publishing the library with the CLI."
+      },
+      {
+        "fr": "Vérifier le résultat dans Webflow.",
+        "en": "Verifying the result in Webflow."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "En intégration continue, il faut fournir le jeton à la commande.",
+        "en": "In continuous integration, the token must be passed to the command."
+      },
+      {
+        "fr": "Il lance l'envoi et attend ton accord.",
+        "en": "It starts the upload and waits for your approval."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Un premier envoi",
+          "en": "A first upload"
+        },
+        "ask": {
+          "fr": "Prépare et déploie ma bibliothèque de composants.",
+          "en": "Prepare and deploy my component library."
+        },
+        "gain": {
+          "fr": "Une bibliothèque en ligne.",
+          "en": "A library online."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "web"
+      },
+      {
+        "title": {
+          "fr": "Un envoi automatique",
+          "en": "An automated upload"
+        },
+        "ask": {
+          "fr": "Explique-moi comment déployer depuis mon outil d'intégration continue.",
+          "en": "Explain how to deploy from my continuous integration tool."
+        },
+        "gain": {
+          "fr": "Un déploiement sans clic.",
+          "en": "A deployment without clicks."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "form"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Garde le jeton hors du code",
+          "en": "Keep the token out of code"
+        },
+        "fr": "Passe le jeton par une variable d'environnement, jamais dans un fichier versionné.",
+        "en": "Pass the token through an environment variable, never in a versioned file.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/deploy-guide",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "L'authentification est refusée ?",
+          "en": "Authentication is refused?"
+        },
+        "fr": "Le jeton d'espace de travail manque ou n'a pas les bons droits.",
+        "en": "The workspace token is missing or lacks the right permissions.",
+        "workaround": {
+          "fr": "Recrée un jeton avec les bons droits, puis relance.",
+          "en": "Create a token with the right permissions, then retry."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/deploy-guide",
+        "icon": "blocked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow : skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      },
+      {
+        "label": "Webflow : dépôt du skill",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/deploy-guide"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il t'accompagne jusqu'à la mise en ligne de tes composants.",
+      "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It takes you through to putting your components online."
+    },
+    "tagline": {
+      "fr": "De la connexion à la mise en ligne.",
+      "en": "From login to going live."
+    },
+    "without": {
+      "fr": "tu enchaînes les étapes de mémoire.",
+      "en": "you chain the steps from memory."
+    },
+    "with": {
+      "fr": "l'assistant les déroule dans l'ordre.",
+      "en": "the assistant runs them in order."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Il faut le CLI Webflow et un outil de code",
+        "en": "Needs the Webflow CLI and a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il t'authentifie avec un jeton d'espace de travail.",
+      "en": "It signs you in with a workspace token."
+    },
+    {
+      "fr": "Il contrôle le projet avant l'envoi.",
+      "en": "It checks the project before the upload."
+    },
+    {
+      "fr": "Il vérifie que la bibliothèque est arrivée.",
+      "en": "It verifies that the library arrived."
+    }
   ]
 }

@@ -6,15 +6,15 @@
   "host_tool": "make",
   "category": "automation",
   "summary": {
-    "fr": "Le serveur officiel de Make transforme vos scénarios actifs en actions que votre assistant peut lancer ; sur un forfait payant, il peut aussi consulter et modifier scénarios, connexions et data stores. Make ne publie pas de liste nominative d'outils : ils dépendent de vos scénarios et des autorisations choisies.",
-    "en": "Make's official server turns your active scenarios into actions your assistant can run; on a paid plan it can also view and edit scenarios, connections and data stores. Make publishes no named tool list: tools depend on your scenarios and the permissions you grant."
+    "fr": "Le serveur officiel de Make transforme tes scénarios actifs en actions que ton assistant peut lancer. Sur un forfait payant, il peut aussi consulter et modifier scénarios, connexions et ses bases de données internes (data stores). Make ne publie pas de liste d'outils : elle dépend de tes scénarios et des autorisations choisies.",
+    "en": "Make's official server turns your active scenarios into actions your assistant can run. On a paid plan, it can also view and edit scenarios, connections and its internal databases (data stores). Make publishes no tool list: it depends on your scenarios and the permissions you choose."
   },
   "card": {
-    "fr": "Lancer vos scénarios Make en une phrase.",
-    "en": "Run your Make scenarios in one sentence."
+    "fr": "Tes scénarios lancés en une phrase.",
+    "en": "Your scenarios run from one sentence."
   },
   "meta_description": {
-    "fr": "Make dans Claude : vos scénarios lancés en une phrase, la facture client partie sans ouvrir Make. L'avis d'un free : sans scénario prêt, rien à lancer.",
+    "fr": "Make dans Claude : tes scénarios lancés en une phrase, la facture client partie sans ouvrir Make. L'avis d'un freelance : sans scénario prêt, rien à faire.",
     "en": "Make in Claude: your scenarios run in one sentence, the client invoice sent without opening Make. A freelancer's view: no scenario ready, nothing to run."
   },
   "examples": [
@@ -28,21 +28,21 @@
     }
   ],
   "for": {
-    "fr": "Vous avez déjà des scénarios Make et voulez les lancer en une phrase.",
+    "fr": "Tu as déjà des scénarios Make et veux les lancer en une phrase.",
     "en": "You already have Make scenarios and want to run them in one sentence."
   },
   "not_for": {
-    "fr": "Vous n'avez pas encore d'automatisation : le serveur sert surtout à lancer et gérer des scénarios existants.",
+    "fr": "Tu n'as pas encore d'automatisation : le serveur sert surtout à lancer et gérer des scénarios existants.",
     "en": "You have no automation yet: the server is mostly for running and managing existing scenarios."
   },
   "control": [
     {
       "title": {
-        "fr": "Vous choisissez les autorisations",
+        "fr": "Tu choisis les autorisations",
         "en": "You choose the permissions"
       },
       "icon": "account",
-      "fr": "À la connexion, vous choisissez les autorisations : lancer vos scénarios, ou aussi les gérer.",
+      "fr": "À la connexion, tu choisis les autorisations : lancer tes scénarios, ou aussi les gérer.",
       "en": "When connecting, you choose the permissions: run your scenarios, or manage them too."
     },
     {
@@ -51,26 +51,26 @@
         "en": "A single organisation"
       },
       "icon": "limit",
-      "fr": "En vous connectant avec votre compte Make, vous pouvez limiter l'accès à une seule organisation.",
+      "fr": "En te connectant avec ton compte Make, tu peux limiter l'accès à une seule organisation.",
       "en": "With account sign-in, you can limit access to a single Make organisation."
     },
     {
       "title": {
-        "fr": "Seulement vos scénarios prêts",
+        "fr": "Seulement tes scénarios prêts",
         "en": "Only your ready scenarios"
       },
       "icon": "limit",
-      "fr": "Seuls vos scénarios actifs et lançables à la demande deviennent des actions.",
+      "fr": "Seuls tes scénarios actifs et lançables à la demande deviennent des actions.",
       "en": "Only your active, on-demand scenarios become actions."
     }
   ],
   "plan_words": {
     "common": {
-      "fr": "Lancer vos scénarios est possible sur tous les forfaits Make.",
+      "fr": "Lancer tes scénarios est possible sur tous les forfaits Make.",
       "en": "Running your scenarios works on every Make plan."
     },
     "advanced": {
-      "fr": "En plus, sur les forfaits payants : gérer vos scénarios, connexions et data stores.",
+      "fr": "En plus, sur les forfaits payants : gérer tes scénarios, connexions et data stores.",
       "en": "Plus, on paid plans: managing your scenarios, connections and data stores."
     }
   },
@@ -96,16 +96,6 @@
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "Au-delà de 25 secondes, l'assistant n'attend plus la réponse, mais le scénario continue jusqu'à 40 minutes dans Make : demandez le résultat ensuite.",
-      "en": "Past 25 seconds the assistant stops waiting for the answer, but the scenario keeps running for up to 40 minutes in Make: ask for the result afterwards."
-    },
-    {
-      "fr": "Un scénario n'apparaît que s'il est actif et planifié « à la demande ».",
-      "en": "A scenario only shows if it is active and scheduled “on demand”."
-    }
-  ],
   "verified_on": "2026-11-16",
   "transport": "remote",
   "auth": [
@@ -126,7 +116,7 @@
     },
     {
       "kind": "write",
-      "fr": "Lancer vos scénarios actifs ; modifier scénarios et data stores, inviter des membres (forfaits payants)",
+      "fr": "Lancer tes scénarios actifs ; modifier scénarios et data stores, inviter des membres (forfaits payants)",
       "en": "Run your active scenarios; edit scenarios and data stores, invite members (paid plans)"
     }
   ],
@@ -147,7 +137,7 @@
     {
       "name": "scenario run tools",
       "kind": "write",
-      "fr": "Lancer vos scénarios actifs (tous forfaits)",
+      "fr": "Lancer tes scénarios actifs (tous forfaits)",
       "en": "Run your active, on-demand scenarios (all plans)"
     },
     {
@@ -158,7 +148,7 @@
     }
   ],
   "tools_note": {
-    "fr": "Make ne nomme pas ses outils : ils sont générés depuis vos scénarios et les autorisations accordées.",
+    "fr": "Make ne nomme pas ses outils : ils sont générés depuis tes scénarios et les autorisations accordées.",
     "en": "Make does not name its tools: they are generated from your scenarios and granted permissions."
   },
   "install": [
@@ -166,8 +156,8 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Personnaliser > Connecteurs > Découvrir > cherchez Make, cliquez sur + ; dans l'écran d'autorisation OAuth, choisissez l'organisation et les périmètres ; cliquez sur Autoriser.",
-        "en": "Customize > Connectors > Discover > search Make, click +; select Organization and scopes in OAuth consent; click Allow"
+        "fr": "Personnaliser > Connecteurs > Découvrir > cherche Make, clique sur +. Dans l'écran d'autorisation, choisis l'organisation et les périmètres. Clique sur Autoriser.",
+        "en": "Customize > Connectors > Discover > search Make, click +; select Organization and scopes on the consent screen; click Allow"
       }
     },
     {
@@ -231,7 +221,7 @@
       "url": "https://developers.make.com/mcp-server/connect-using-oauth/usage-with-claude"
     },
     {
-      "label": "Make — Skills",
+      "label": "Make — skills",
       "url": "https://skills.make.com/"
     },
     {
@@ -241,13 +231,13 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si vous avez déjà des scénarios Make qui tournent, branchez-le : votre assistant les lance en une phrase, sur tous les forfaits. Sans scénario prêt, il n'a rien à lancer, et pour qu'il les modifie il faut un forfait payant.",
-      "en": "If you already have Make scenarios running, plug it in: your assistant runs them in one sentence, on every plan. With no scenario ready, it has nothing to run, and letting it edit them takes a paid plan.",
+      "fr": "Si tu as déjà des scénarios Make qui tournent, branche ton assistant dessus. Il les lance en une phrase, sur tous les forfaits. Sans scénario prêt, il n'a rien à lancer, et pour qu'il les modifie il faut un forfait payant.",
+      "en": "If you already have Make scenarios running, plug your assistant into it. It runs them in one sentence, on every plan. With no scenario ready, it has nothing to run, and letting it edit them takes a paid plan.",
       "source": "https://help.make.com/make-mcp-server"
     },
     "intro": {
-      "fr": "Make, c'est l'atelier où vous avez bricolé vos automatisations un dimanche, et que vous n'osez plus trop rouvrir. Le serveur MCP en fait une télécommande : votre assistant appuie sur le bouton à votre place et transmet les bonnes infos au scénario. Mais il n'appuie que sur les boutons que vous avez préparés, et il les comprend aussi bien que vous les avez décrits. Voici comment lui faciliter la tâche.",
-      "en": "Make is the workshop where you tinkered with your automations one Sunday, and which you'd rather not reopen. The MCP server turns it into a remote control: your assistant presses the button for you and hands over the right details. But it only presses the buttons you've prepared, and it understands them only as well as you've described them. Here's how to make its job easy."
+      "fr": "Make, c'est l'atelier où tu as bricolé tes automatisations un dimanche, et que tu n'oses plus trop rouvrir. Le serveur MCP en fait une télécommande. Ton assistant appuie sur le bouton à ta place et transmet les bonnes infos au scénario. Mais il n'appuie que sur les boutons que tu as préparés. Il les comprend aussi bien que tu les as décrits. Voici comment lui faciliter la tâche.",
+      "en": "Make is the workshop where you tinkered with your automations one Sunday, and which you'd rather not reopen. The MCP server turns it into a remote control. Your assistant presses the button for you and hands over the right details. But it only presses the buttons you've prepared, and it understands them only as well as you've described them. Here's how to make its job easy."
     },
     "situations": [
       {
@@ -269,7 +259,7 @@
       },
       {
         "title": {
-          "fr": "Vos automatisations",
+          "fr": "Tes automatisations",
           "en": "Your automations"
         },
         "ask": {
@@ -277,7 +267,7 @@
           "en": "Which Make scenarios can you run for me, and what does each one do?"
         },
         "gain": {
-          "fr": "Le mode d'emploi de votre atelier.",
+          "fr": "Le mode d'emploi de ton atelier.",
           "en": "The manual for your workshop."
         },
         "source": "https://help.make.com/make-mcp-server",
@@ -305,10 +295,10 @@
     "tips": [
       {
         "title": {
-          "fr": "Décrivez vos scénarios",
+          "fr": "Décris tes scénarios",
           "en": "Describe your scenarios"
         },
-        "fr": "Make le dit : une description détaillée aide l'assistant à choisir le bon scénario. « Scénario 7 copie » ne lui dit rien, à vous non plus.",
+        "fr": "Make le dit : une description détaillée aide l'assistant à choisir le bon scénario. « Scénario 7 copie » ne lui dit rien, à toi non plus.",
         "en": "Make says so: a detailed description helps the assistant pick the right scenario. “Scenario 7 copy” tells it nothing, and tells you nothing either.",
         "source": "https://developers.make.com/mcp-server/",
         "community": false,
@@ -319,7 +309,7 @@
           "fr": "Des entrées bien nommées",
           "en": "Well-named inputs"
         },
-        "fr": "Les entrées du scénario, c'est ce que l'assistant remplit au lancement. Nommez-les clairement (client, montant, e-mail) et il saura quoi y mettre.",
+        "fr": "Les entrées du scénario, c'est ce que l'assistant remplit au lancement. Nomme-les clairement (client, montant, e-mail) et il saura quoi y mettre.",
         "en": "Scenario inputs are what the assistant fills in when it runs it. Name them clearly (client, amount, email) and it'll know what goes where.",
         "source": "https://developers.make.com/mcp-server/",
         "community": false,
@@ -330,45 +320,23 @@
           "fr": "Actif et « à la demande »",
           "en": "Active and “on demand”"
         },
-        "fr": "Un scénario n'apparaît que s'il est actif et planifié « à la demande ». S'il manque à l'appel, vérifiez ces deux réglages avant tout.",
+        "fr": "Un scénario n'apparaît que s'il est actif et planifié « à la demande ». S'il manque à l'appel, vérifie ces deux réglages avant tout.",
         "en": "A scenario only shows up if it's active and scheduled “on demand”. If one is missing, check those two settings first.",
         "source": "https://help.make.com/make-mcp-server",
         "community": false,
         "icon": "settings"
-      },
-      {
-        "title": {
-          "fr": "Lancer d'abord, gérer plus tard",
-          "en": "Run first, manage later"
-        },
-        "fr": "À la connexion, ne cochez que les autorisations de lancement si vous ne voulez pas qu'il touche à vos scénarios. La gestion s'ajoute le jour où vous en avez besoin.",
-        "en": "When connecting, only tick the run permissions if you don't want it touching your scenarios. Management can be added the day you need it.",
-        "source": "https://help.make.com/make-mcp-server",
-        "community": false,
-        "icon": "rights"
-      },
-      {
-        "title": {
-          "fr": "Une boîte à outils sur mesure",
-          "en": "A made-to-measure toolbox"
-        },
-        "fr": "Pour n'exposer que quelques scénarios, passez par une boîte à outils MCP : vous choisissez lesquels, et vous marquez en lecture seule ceux qui ne modifient rien.",
-        "en": "To expose only a few scenarios, use an MCP toolbox: you pick which ones, and mark as read-only those that change nothing.",
-        "source": "https://help.make.com/mcp-toolboxes",
-        "community": false,
-        "icon": "limit"
       }
     ],
     "pitfalls": [
       {
         "title": {
-          "fr": "Scénario long, réponse perdue",
-          "en": "Long scenario, lost answer"
+          "fr": "Pas de réponse sur un long scénario ?",
+          "en": "No answer on a long scenario?"
         },
         "fr": "Passé un court délai, l'assistant n'attend plus la réponse, même si le scénario continue de tourner dans Make.",
         "en": "After a short wait, the assistant stops waiting for the answer, even though the scenario keeps running in Make.",
         "workaround": {
-          "fr": "Accordez la lecture des scénarios à la connexion, puis demandez-lui le résultat un peu plus tard.",
+          "fr": "Accorde la lecture des scénarios à la connexion, puis demande-lui le résultat un peu plus tard.",
           "en": "Grant scenario read access when connecting, then ask it for the result a little later."
         },
         "source": "https://developers.make.com/mcp-server/",
@@ -377,13 +345,13 @@
       },
       {
         "title": {
-          "fr": "Connecté, mais rien ne part",
-          "en": "Connected, but nothing runs"
+          "fr": "Connecté, mais rien ne part ?",
+          "en": "Connected, but nothing runs?"
         },
         "fr": "Des utilisateurs de ChatGPT signalent une connexion qui fonctionne, mais des scénarios qui ne s'exécutent jamais.",
         "en": "ChatGPT users report a working connection, but scenarios that never run.",
         "workaround": {
-          "fr": "Vérifiez que le scénario est actif et « à la demande », donnez-lui une description, puis regardez son historique dans Make.",
+          "fr": "Vérifie que le scénario est actif et « à la demande ». Donne-lui une description, puis regarde son historique dans Make.",
           "en": "Check the scenario is active and “on demand”, give it a description, then look at its history in Make."
         },
         "source": "https://community.make.com/t/make-mcp-server-chatgpt-mcp-app-connects-but-scenarios-never-execute/102464",
@@ -392,14 +360,14 @@
       },
       {
         "title": {
-          "fr": "La config à la main coince",
-          "en": "Hand-edited config gets stuck"
+          "fr": "Ta configuration à la main bloque ?",
+          "en": "Your hand-edited config is stuck?"
         },
-        "fr": "Un utilisateur de Claude Desktop qui avait ajouté Make à la main dans le fichier de configuration se heurtait à une erreur d'autorisation.",
+        "fr": "Un utilisateur de Claude Desktop avait ajouté Make à la main dans le fichier de configuration. Il se heurtait à une erreur d'autorisation.",
         "en": "A Claude Desktop user who had added Make by hand to the config file kept hitting an authorisation error.",
         "workaround": {
-          "fr": "Retirez Make du fichier de configuration et ajoutez-le comme connecteur depuis Claude, en passant par la connexion à votre compte.",
-          "en": "Remove Make from the config file and add it as a connector from Claude, signing in with your account."
+          "fr": "Retire Make du fichier de configuration, puis ajoute-le depuis Claude en te connectant à ton compte.",
+          "en": "Remove Make from the configuration file, then add it from Claude by signing in to your account."
         },
         "source": "https://community.make.com/t/failing-to-access-my-scenario-from-claude-desktop-via-makes-mcp-server/101061",
         "community": true,
@@ -407,13 +375,13 @@
       },
       {
         "title": {
-          "fr": "En gratuit, il lance seulement",
-          "en": "On free, it only runs"
+          "fr": "En gratuit, il ne fait que lancer ?",
+          "en": "On free, it only runs?"
         },
-        "fr": "Sur le forfait gratuit, il lance vos scénarios mais ne peut ni les consulter en détail ni les modifier.",
+        "fr": "Sur le forfait gratuit, il lance tes scénarios mais ne peut ni les consulter en détail ni les modifier.",
         "en": "On the free plan, it runs your scenarios but can neither inspect nor edit them.",
         "workaround": {
-          "fr": "Faites vos modifications dans Make, ou passez à un forfait payant si vous comptez lui confier l'atelier.",
+          "fr": "Fais tes modifications dans Make, ou passe à un forfait payant si tu comptes lui confier l'atelier.",
           "en": "Make your edits in Make, or move to a paid plan if you plan to hand it the workshop."
         },
         "source": "https://help.make.com/make-mcp-server",
@@ -443,5 +411,27 @@
         "url": "https://community.make.com/t/failing-to-access-my-scenario-from-claude-desktop-via-makes-mcp-server/101061"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "consulter scénarios, connexions et data stores",
+        "en": "view scenarios, connections and data stores"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "lancer un scénario actif, en modifier un, inviter des membres",
+        "en": "run an active scenario, edit one, invite members"
+      }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Au-delà de 25 secondes, l'assistant n'attend plus la réponse. Le scénario continue pourtant jusqu'à 40 minutes dans Make : demande le résultat ensuite.",
+      "en": "Past 25 seconds the assistant stops waiting for the answer. The scenario keeps running for up to 40 minutes in Make, so ask for the result afterwards."
+    }
+  ]
 }

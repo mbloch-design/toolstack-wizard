@@ -1,7 +1,10 @@
 /* A server or skill sheet (step 1 of the product analysis, 17/11): a calm head, then chapters that alternate
    (only « Brancher » is a tile), the documented actions folded, the sources. Groups and space, never a separator. */
 
+/* The rubric's sheets draw their icons with a 1.5 stroke (R4, 26/11/2026): one family, one weight, sizes 12, 14, 16 and 20. */
 .sheet {
+  --tt-icon-stroke: 1.5;
+
   display: grid;
   min-width: 0;
   container-type: inline-size;
@@ -43,7 +46,7 @@
 .reading {
   composes: text from "../atoms.module.css";
   font-size: var(--tt-lead-size);
-  max-width: 62ch;
+  max-width: min(100%, 680px);
   overflow-wrap: break-word;
 }
 
@@ -61,6 +64,7 @@
 
 .trust {
   composes: note from "../atoms.module.css";
+  margin: 0 0 var(--tt-space-4);
   color: var(--tt-ink);
 }
 
@@ -82,9 +86,8 @@
   display: flex;
   flex-direction: column;
   gap: var(--tt-space-3);
-  padding: var(--tt-space-8);
-  border-radius: var(--tt-r-tile);
-  background: var(--tt-tile);
+  padding: var(--tt-space-6) 0 0;
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
   min-width: 0;
 }
 
@@ -113,8 +116,8 @@
 }
 
 .pastille > svg {
-  width: var(--tt-icon-m);
-  height: var(--tt-icon-m);
+  width: var(--pastille-icon, var(--tt-icon-m));
+  height: var(--pastille-icon, var(--tt-icon-m));
 }
 
 .srOnly {
@@ -140,7 +143,9 @@
 
 /* A section marker, not a title: 12 in capitals. */
 .adviceHead {
-  composes: eyebrow from "../atoms.module.css";
+  color: var(--tt-ink);
+  font: var(--tt-subtitle-font);
+  letter-spacing: 0;
 }
 
 .adviceCards {
@@ -157,9 +162,8 @@
   display: grid;
   align-content: start;
   gap: var(--tt-space-2);
-  padding: var(--tt-space-8);
-  border-radius: var(--tt-r-tile);
-  background: var(--tt-tile);
+  padding: var(--tt-space-6) 0 0;
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
 }
 
 .adviceIcon {
@@ -214,7 +218,9 @@
 
 /* A column's marker inside a chapter (19/11, typographic rhythm): 12 in capitals, so the cards' titles lead under it. */
 .columnHead {
-  composes: eyebrow from "../atoms.module.css";
+  color: var(--tt-ink);
+  font: var(--tt-subtitle-font);
+  letter-spacing: 0;
 }
 
 @container (max-width: 640px) {
@@ -246,8 +252,7 @@
   min-width: 0;
 }
 
-.stepCard [data-prompt] > :first-child,
-.askCard [data-prompt] > :first-child {
+.stepCard [data-prompt] > :first-child {
   background: var(--tt-bg);
 }
 
@@ -259,15 +264,6 @@
   color: var(--tt-ink);
   font: var(--tt-title-section-font);
   letter-spacing: var(--tt-title-xl-tracking);
-}
-
-.disclosure {
-  display: grid;
-  gap: var(--tt-space-3);
-}
-
-.disclosed {
-  padding-top: var(--tt-space-2);
 }
 
 /* A card's source (19/11, « lis de manière plus maline »): at its foot, the site it comes from, a note with an arrow
@@ -303,12 +299,16 @@
 }
 
 .sourcesTitle {
-  composes: titleM from "../atoms.module.css";
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-title-h2-font);
+  letter-spacing: var(--tt-title-m-tracking);
+  text-wrap: balance;
 }
 
 .sourceGroups {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: var(--tt-gap-group) var(--tt-space-12);
   align-items: start;
 }
@@ -369,9 +369,21 @@
   align-items: center;
   justify-self: start;
   min-height: var(--tt-tap);
+  margin-top: var(--tt-space-6);
   color: var(--tt-ink);
+  text-decoration: none;
+}
+
+.report:hover {
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+.sourceExtra {
+  display: flex;
+  align-items: center;
+  min-height: var(--tt-tap);
+  padding-block: var(--tt-space-3);
 }
 
 .report svg {
@@ -433,7 +445,7 @@
 .menu {
   position: absolute;
   inset-block-start: calc(100% + var(--tt-space-2));
-  inset-inline-start: 0;
+  inset-inline-end: 0;
   z-index: 5;
   display: grid;
   gap: var(--tt-space-1);
@@ -547,10 +559,6 @@
 }
 
 
-.copyAction {
-  display: flex;
-}
-
 /* Code keeps its lines whole (an address never breaks as « …/mc p »): it scrolls sideways inside its own box. */
 .pre {
   composes: note from "../atoms.module.css";
@@ -599,72 +607,6 @@
   padding: 0;
   list-style: none;
   max-width: 62ch;
-}
-
-/* « Garder la main »: two columns built the same way, the actions on three fifths (they hold two columns of their own),
-   the safeguards on two, sticking at the top on a computer. */
-.controlGrid {
-  display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
-  gap: var(--tt-gap-group) var(--tt-space-12);
-  align-items: start;
-}
-
-/* Inside the chapter (09/11, 18/11): 24 from a column's subtitle to its content, 48 between two consequences. */
-.controlColumn {
-  display: grid;
-  gap: var(--tt-gap-group);
-  align-content: start;
-  min-width: 0;
-}
-
-/* A column's title and its note: 8 between them. */
-.columnTop {
-  display: grid;
-  gap: var(--tt-space-2);
-}
-
-
-
-.safeguards {
-  display: grid;
-  gap: var(--tt-gap-group);
-  min-width: 0;
-}
-
-/* One or two safeguards: above the actions, in one full row side by side, never a short column floating beside a
-   long table. */
-.controlGrid[data-few] {
-  grid-template-columns: minmax(0, 1fr);
-}
-
-.controlColumn[data-few] .safeguards {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
-}
-
-.controlColumn[data-column="can"] {
-  container-type: inline-size;
-}
-
-/* Without safeguards documented, the actions alone, at the three fifths they have beside them: no empty column, no
-   label far from its identifier. */
-.controlGrid:has(> :only-child) {
-  grid-template-columns: minmax(0, 720px);
-}
-
-.controlColumn[data-column="safeguards"]:not([data-few]) {
-  position: sticky;
-  top: var(--tt-space-6);
-}
-
-@container (max-width: 760px) {
-  .controlGrid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .controlColumn[data-column="safeguards"] {
-    position: static;
-  }
 }
 
 /* A safeguard (19/11, « trop de box, calme le jeu »): on the white sheet, no box — its line icon in colour, its title
@@ -724,7 +666,7 @@
 }
 
 .sectionHead[data-alert] > svg {
-  color: var(--tt-overlap);
+  color: var(--tt-review-ink);
 }
 
 /* The count in superscript, the site's charter (the catalogue's titles): brand blue, the note's type, tabular. */
@@ -746,4 +688,3033 @@
 .view {
   display: grid;
   gap: var(--tt-gap-head);
+}
+
+/* A skill's header (26/11/2026): the benefit line, the before and after on two marked lines (a label column of 64, the
+   sentence beside it; 16 between them, a hairline above), then three markers on one line, 8 between them. No box. */
+.brief {
+  display: grid;
+  gap: var(--tt-space-6);
+  max-width: 720px;
+}
+
+.beforeAfter {
+  display: grid;
+  gap: var(--tt-space-4);
+  margin: 0;
+  padding-top: var(--tt-space-6);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.beforeAfterRow {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: var(--tt-space-4);
+  align-items: baseline;
+}
+
+.beforeAfterLabel {
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  font-weight: var(--tt-w-em);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.beforeAfterText {
+  composes: text from "../atoms.module.css";
+  margin: 0;
+  font-size: var(--tt-lead-size);
+  overflow-wrap: break-word;
+}
+
+.beforeAfterRow[data-side="with"] .beforeAfterText {
+  font-weight: var(--tt-w-em);
+}
+
+.facts {
+  composes: note from "../atoms.module.css";
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-1) var(--tt-space-4);
+  padding: 0;
+  list-style: none;
+}
+
+.fact:not(:last-child)::after {
+  content: "·";
+  margin-left: var(--tt-space-4);
+}
+
+/* On a phone the three markers stack, no dangling dot at a line's end. */
+@media (width <= 640px) {
+  .facts {
+    flex-direction: column;
+  }
+
+  .fact:not(:last-child)::after {
+    content: none;
+  }
+}
+
+/* The five decision cues (R4 v3): label in capitals, value in the body size; a row of up to five that wraps. */
+.cues {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr));
+  gap: var(--tt-space-4) var(--tt-space-6);
+  margin: 0;
+  padding: var(--tt-space-4) 0 0;
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.cue {
+  display: grid;
+  gap: var(--tt-space-1);
+  align-content: start;
+  min-width: 0;
+}
+
+.cueLabel {
+  composes: eyebrow from "../atoms.module.css";
+}
+
+.cueValue {
+  composes: note from "../atoms.module.css";
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* The analysis on a directory sheet: two by two (four in a row is too tight), labels in 12 and muted, text in 14, a 16 icon with a clear state. */
+.cues[data-plain] {
+  grid-template-columns: minmax(0, 1fr);
+  padding: 0;
+  border-top: 0;
+}
+
+.cues[data-plain] .cue {
+  grid-template-columns: 128px minmax(0, 1fr);
+  gap: var(--tt-space-4);
+  padding-top: var(--tt-space-3);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.cues[data-plain] .cueLabel {
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  font-weight: var(--tt-w-em);
+  letter-spacing: var(--tt-note-tracking);
+  text-transform: none;
+}
+
+@media (width <= 639px) {
+  .cues[data-plain] .cue {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--tt-space-1);
+  }
+}
+
+.cueValue[data-ok] {
+  display: flex;
+  gap: var(--tt-space-2);
+  align-items: flex-start;
+}
+
+.cueValue[data-ok] svg {
+  flex: none;
+}
+
+.cueValue[data-ok="yes"] svg {
+  color: var(--tt-gain-ink);
+}
+
+.cueValue[data-ok="no"] svg {
+  color: var(--tt-review-ink);
+}
+
+.safetyLink {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* The SKILL.md behind « Voir le contenu du skill »: read as it is, in a scrolling box under the plain-words summary. */
+.skillMd {
+  margin: 0;
+  max-height: 480px;
+  overflow: auto;
+  padding: var(--tt-space-4);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* A directory-style sheet (26/11/2026): chips for the tags and « Fonctionne avec », a line of meta, the author at the foot. */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chip {
+  composes: note from "../atoms.module.css";
+  padding: var(--tt-space-1) var(--tt-space-3);
+  border-radius: var(--tt-r-pill, 999px);
+  background: var(--tt-tile);
+}
+
+.chipRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2) var(--tt-space-4);
+  align-items: baseline;
+}
+
+/* The directory-style sheet on two columns (26/11/2026): the content on the left, the actions on the right and in view as
+   you scroll; on a phone the actions come right under the head. */
+.cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-gap-head);
+  min-width: 0;
+}
+
+.colHead,
+.colMain,
+.colSource,
+.colAside {
+  min-width: 0;
+}
+
+/* The main column is a named container: its inner grids answer to its own width, not the window's. */
+.colHead {
+  container: directory / inline-size;
+}
+
+.colMain {
+  order: 2;
+}
+
+.colSource {
+  order: 4;
+  margin-top: var(--tt-space-12);
+  padding-top: var(--tt-space-12);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.colAside {
+  order: 3;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-6);
+  align-content: start;
+}
+
+@media (width >= 1200px) {
+  .cols {
+    grid-template-columns: minmax(0, 1fr) 300px;
+    grid-template-areas: "head aside" "main aside" "source aside";
+    align-items: start;
+    gap: 0 var(--tt-gap-head);
+  }
+
+  .colHead {
+    grid-area: head;
+  }
+
+  .colMain {
+    grid-area: main;
+  }
+
+  .colSource {
+    grid-area: source;
+  }
+
+  .colAside {
+    grid-area: aside;
+  }
+}
+
+/* A column of facts on the white sheet: it stays in view as you read and scrolls on its own when it is taller than the screen. */
+@media (width >= 1200px) {
+  .colAside {
+    position: sticky;
+    top: var(--tt-space-4);
+  }
+}
+
+/* One pill for the page (R4, 26/11/2026): the same height (24), radius, inner margin and text size for the tags, the security level, the assistants. */
+.pill {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+  height: var(--tt-space-6);
+  padding: 0 var(--tt-space-3);
+  border-radius: var(--tt-r-pill, 999px);
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+  white-space: nowrap;
+}
+
+/* The security level in words: a soft colour of its own, never grey (green, amber, muted red). */
+.safety {
+  composes: pill;
+  font-weight: var(--tt-w-em);
+}
+
+.safety[data-level="safe"] {
+  background: color-mix(in oklch, var(--tt-live) 14%, var(--tt-bg));
+  color: var(--tt-gain-ink);
+}
+
+.safety[data-level="review"] {
+  background: color-mix(in oklch, var(--tt-area-amber) 20%, var(--tt-bg));
+  color: var(--tt-review-ink);
+}
+
+.safety[data-level="careful"] {
+  background: color-mix(in oklch, var(--tt-risk) 12%, var(--tt-bg));
+  color: var(--tt-risk-ink);
+}
+
+/* ToolTrim's note, near the title: the letter, the score out of 100, the date. */
+.grade {
+  composes: note from "../atoms.module.css";
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-1) var(--tt-space-3);
+  align-items: baseline;
+}
+
+.gradeLetter {
+  white-space: nowrap;
+  padding: 0 var(--tt-space-3);
+  border-radius: var(--tt-r-pill, 999px);
+  background: var(--tt-tile);
+  font-weight: var(--tt-w-em);
+}
+
+/* A section of the facts column: no box, a hairline above and 24 of space. */
+.asideCard {
+  display: grid;
+  min-width: 0;
+  gap: var(--tt-space-3);
+  align-content: start;
+  padding-top: var(--tt-space-6);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.asideCard:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.asideCard > * {
+  margin: 0;
+}
+
+.asideTitle {
+  color: var(--tt-ink);
+  font: var(--tt-title-h2-font);
+  letter-spacing: var(--tt-title-m-tracking);
+}
+
+.asideSubtitle {
+  color: var(--tt-ink);
+  font: var(--tt-subtitle-font);
+  letter-spacing: 0;
+}
+
+/* The two figures that say how much a skill is used, side by side: the number large, its label under it. */
+.keyFigures {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--tt-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.keyFigure {
+  display: grid;
+  gap: var(--tt-space-1);
+  align-content: start;
+}
+
+.keyValue {
+  color: var(--tt-ink);
+  font: var(--tt-title-m-font);
+  letter-spacing: var(--tt-title-m-tracking);
+  white-space: nowrap;
+}
+
+.asideCard .reading {
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+/* In the aside the steps are lines, not cards: the number beside its sentence. */
+@media (width >= 1200px) {
+  .colMain {
+    padding-top: var(--tt-gap-head);
+  }
+}
+
+/* Four points of ours before the SKILL.md. */
+.summaryList {
+  display: grid;
+  gap: var(--tt-space-3);
+  margin: 0;
+  padding: 0;
+  font: var(--tt-text-font);
+  letter-spacing: var(--tt-text-tracking);
+  list-style: none;
+}
+
+.summaryItem {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--tt-space-3);
+  align-items: start;
+}
+
+.summaryIcon {
+  display: inline-grid;
+  place-items: center;
+  height: 1lh;
+  color: var(--tt-ink);
+}
+
+
+/* The skill's head as one composed block: a 56 tile, the title and its line, one meta line, the assistants as marks, the main button. */
+.skillHero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-4);
+  justify-items: start;
+}
+
+.skillHero > * {
+  margin: 0;
+}
+
+/* The tile (56) on the quiet ground, the document's pictogram inside, at the same left edge as everything below. */
+.heroTile {
+  display: inline-grid;
+  place-items: center;
+  width: calc(var(--tt-space-12) + var(--tt-space-2));
+  height: calc(var(--tt-space-12) + var(--tt-space-2));
+  border-radius: var(--tt-r-tile);
+  background: var(--pal-bg);
+  color: var(--pal-ink);
+}
+
+.heroTitles {
+  display: grid;
+  gap: var(--tt-space-2);
+  min-width: 0;
+}
+
+.heroNameRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-3);
+  align-items: center;
+}
+
+.heroNameRow > * {
+  margin: 0;
+}
+
+.heroMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2) var(--tt-space-3);
+  align-items: center;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+/* The dots between the meta items sit on one line only: when the line would wrap (a phone), the items stack and no dot is left at a line's start or end. */
+@media (width <= 639px) {
+  .heroMeta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--tt-space-1);
+  }
+
+  .metaDot {
+    display: none;
+  }
+}
+
+.heroPublisher {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+  color: var(--tt-ink);
+}
+
+.heroWorks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-3) var(--tt-space-4);
+  align-items: center;
+}
+
+.worksMarks,
+.tagList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.workItem {
+  composes: pill;
+  background: var(--tt-tile);
+  color: var(--tt-ink);
+}
+
+.tagItem {
+  composes: pill;
+  background: var(--tt-tile);
+}
+
+.verdictBlock {
+  display: grid;
+  gap: var(--tt-space-3);
+}
+
+.verdictArt {
+  --verdict-art-h: calc(var(--tt-space-16) + var(--tt-space-12));
+
+  flex: none;
+}
+
+.verdictRow {
+  display: flex;
+  min-width: 0;
+  gap: var(--tt-space-6);
+  align-items: flex-start;
+}
+
+/* The view as a quotation: 21, a 1.5 line, an accent rule on the left, 68 characters at most. */
+.verdictQuote {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  max-width: none;
+  padding-left: var(--tt-space-4);
+  border-left: 2px solid var(--tt-brand);
+  font: var(--tt-quote-font);
+  letter-spacing: var(--tt-text-tracking);
+  text-wrap: pretty;
+}
+
+/* The bubble runs to the column's right edge; the line length is limited inside it. */
+.verdictText {
+  display: block;
+  max-width: 60ch;
+}
+
+/* The skill sheet's view: a soft sky wash behind the quotation, the pencil freelancer beside it (shown here first). */
+.verdictBlock[data-ludic] {
+  margin-bottom: var(--tt-space-6);
+}
+
+.verdictBlock[data-ludic] .verdictQuote {
+  --bubble: color-mix(in oklch, var(--tt-pal-sky) 35%, var(--tt-bg));
+
+  padding: var(--tt-space-4) var(--tt-space-5);
+  border-left: 0;
+  border-radius: var(--tt-r-tile);
+  background: var(--bubble);
+}
+
+/* A comic bubble: a small tail toward the character on the left, level with its head. */
+.verdictBlock[data-ludic] .verdictQuote::before {
+  content: "";
+  position: absolute;
+  top: var(--tt-space-5);
+  left: calc(-1 * var(--tt-space-2));
+  border-block: var(--tt-space-2) solid transparent;
+  border-right: var(--tt-space-2) solid var(--bubble);
+}
+
+.verdictBlock > * {
+  margin: 0;
+}
+
+.blockTitle {
+  color: var(--tt-ink);
+  font: var(--tt-title-m-font);
+  letter-spacing: var(--tt-title-m-tracking);
+}
+
+.forGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-6);
+  margin-top: var(--tt-space-12);
+}
+
+.forCard {
+  display: grid;
+  gap: var(--tt-space-2);
+  align-content: start;
+}
+
+.forCard > * {
+  margin: 0;
+}
+
+.forCard + .forCard {
+  padding-top: var(--tt-space-6);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.forTitle {
+  display: flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+  color: var(--tt-ink);
+  font: var(--tt-subtitle-font);
+  letter-spacing: 0;
+}
+
+.forCard[data-kind="yes"] .forTitle svg {
+  color: var(--tt-gain-ink);
+}
+
+.forCard[data-kind="no"] .forTitle svg {
+  color: var(--tt-review-ink);
+}
+
+.forCard .reading {
+  font: var(--tt-text-font);
+  letter-spacing: var(--tt-text-tracking);
+}
+
+@container directory (min-width: 560px) {
+  .forGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 var(--tt-space-6);
+  }
+
+  .forCard + .forCard {
+    padding-top: 0;
+    padding-left: var(--tt-space-6);
+    border-top: 0;
+    border-left: var(--tt-hairline-w) solid var(--tt-line);
+  }
+}
+
+/* The full-width zone (other servers, other skills) opens after the two columns have closed: 96 of space, its own H2, no hairline. */
+.relatedBlock {
+  margin-top: var(--tt-gap-chapter);
+}
+
+.stepBody {
+  display: grid;
+  gap: var(--tt-space-3);
+  min-width: 0;
+  padding-inline: var(--tt-space-1);
+}
+
+.stepBody > * {
+  margin: 0;
+}
+
+/* « L'installer »: the card is lit for a moment when the button scrolls to it. */
+.factIcon {
+  display: inline-grid;
+  place-items: center;
+  margin-right: var(--tt-space-2);
+  vertical-align: middle;
+}
+
+/* The facts column: one line a fact, the label and the figure, the source and its date in small type under it. */
+.factList {
+  display: grid;
+  gap: var(--tt-space-2);
+  margin: 0;
+}
+
+.factLine {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--tt-space-4);
+  align-items: baseline;
+}
+
+.factLine dt,
+.factLine dd {
+  margin: 0;
+}
+
+.factValue {
+  min-width: 0;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+
+.factLine dt {
+  white-space: nowrap;
+}
+
+/* Labels of the facts: 12, muted, in sentence case. */
+.factLabel {
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.factNote {
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.auditList {
+  display: grid;
+  gap: var(--tt-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.auditItem {
+  display: grid;
+  gap: var(--tt-space-1);
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+/* An alert is amber, never red: the reason is said beside it, and the audit stays one click away. */
+.auditLine {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2);
+  align-items: baseline;
+}
+
+.auditResult {
+  margin-left: var(--tt-space-2);
+  color: var(--tt-gain-ink);
+}
+
+.auditItem[data-result="alert"] .auditResult {
+  color: var(--tt-review-ink);
+}
+
+/* A field for a command or a prompt: the mono font of the system, the dollar sign muted, one line that scrolls sideways, the copy button inside. */
+.field {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: var(--tt-space-3);
+  align-items: center;
+  padding: var(--tt-space-2) var(--tt-space-2) var(--tt-space-2) var(--tt-space-4);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-bg);
+  box-shadow: var(--tt-hairline);
+}
+
+.field:focus-within {
+  outline: var(--tt-focus-ring);
+  outline-offset: var(--tt-focus-offset);
+}
+
+.fieldSign {
+  color: var(--tt-ink);
+  font: var(--tt-code-font);
+  opacity: var(--tt-quiet);
+}
+
+.fieldCode {
+  min-width: 0;
+  padding: var(--tt-space-2) 0;
+  color: var(--tt-ink);
+  font: var(--tt-code-font);
+  overflow-wrap: anywhere;
+}
+
+.fieldCode:focus-visible {
+  outline: none;
+}
+
+/* A prompt is words, not code: the same field, the text of the page, over several lines. */
+.fieldText {
+  grid-column: 1 / 3;
+  margin: 0;
+  padding: var(--tt-space-2) 0;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+/* The interface of another product, drawn as interface: a quiet ground, a medium weight, a chevron between the parts. */
+.uiLabel {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+  padding: 0 var(--tt-space-2);
+  border-radius: var(--tt-r-chip);
+  background: var(--tt-tile);
+  font-size: var(--tt-count-small);
+  font-weight: var(--tt-w-em);
+  white-space: nowrap;
+}
+
+.uiLabel > span {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+}
+
+.buttonRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-3);
+}
+
+/* The hub (R4, on the directories' home): a big search bar, the tasks to try as chips, then blocks in a fixed order. */
+.search {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--tt-space-3);
+  max-width: 720px;
+}
+
+/* The skills hub, on the directories' home: a centred hero, security first, new to skills, by category, then two columns. */
+.hubHero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-5);
+  justify-items: center;
+  max-width: 760px;
+  margin: 0 auto;
+  padding-block: var(--tt-space-8) 0;
+  text-align: center;
+}
+
+.hubHero > * {
+  margin: 0;
+}
+
+/* The hero as a band of light (M01 slab colours from the brand blue): white at the top where the words are, the
+   colour rising from the bottom over the whole width, the frosted grain over it. Weight, and nothing more to click. */
+.hubHero[data-slab] {
+  --b1: var(--tt-brand);
+
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  padding: var(--tt-space-10) var(--tt-space-5) var(--tt-space-8);
+}
+
+/* No box: a soft light behind the title, without an edge, melting into the page's white. */
+.hubHeroLight {
+  /* Each hub its own colours, from the slab ranges of the design system (--tt-range-*), softened. */
+  --l1: var(--tt-range-2);
+  --l2: var(--tt-range-1);
+  --l3: var(--tt-range-6);
+
+  position: absolute;
+  z-index: -1;
+  inset: calc(var(--tt-space-10) * -2) -10% 0;
+  pointer-events: none;
+
+  /* Overlapping lights of different sizes, off-centre, so the colours mix into one another instead of sitting side by side. */
+  background:
+    radial-gradient(30% 42% at 22% 38%, color-mix(in oklch, var(--l1) 42%, transparent), transparent 70%),
+    radial-gradient(24% 50% at 40% 62%, color-mix(in oklch, var(--l2) 34%, transparent), transparent 70%),
+    radial-gradient(34% 38% at 64% 30%, color-mix(in oklch, var(--l3) 30%, transparent), transparent 70%),
+    radial-gradient(22% 46% at 82% 58%, color-mix(in oklch, var(--l1) 26%, transparent), transparent 70%),
+    radial-gradient(18% 30% at 52% 18%, color-mix(in oklch, var(--l2) 22%, transparent), transparent 70%);
+  filter: blur(48px) saturate(120%);
+  mask-image: linear-gradient(to bottom, #000 40%, transparent 95%);
+}
+
+.hubHeroLight[data-tone="skills"] {
+  --l1: var(--tt-range-3);
+  --l2: var(--tt-range-4);
+  --l3: var(--tt-range-5);
+}
+
+.hubHero[data-slab] > :not(.hubHeroLight) {
+  width: 100%;
+  max-width: 760px;
+}
+
+.hubTitleBig {
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-title-xl-font);
+  letter-spacing: var(--tt-title-xl-tracking);
+}
+
+.hubSub {
+  margin: 0;
+  max-width: 48ch;
+  color: var(--tt-ink);
+  font: var(--tt-text-font);
+  letter-spacing: var(--tt-text-tracking);
+  text-wrap: balance;
+}
+
+.hubSubLeft {
+  margin: var(--tt-space-1) 0 0;
+  color: var(--tt-ink);
+  font: var(--tt-text-font);
+  letter-spacing: var(--tt-text-tracking);
+}
+
+.hubSearch {
+  box-sizing: border-box;
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: center;
+  width: 100%;
+  padding: var(--tt-space-2) var(--tt-space-2) var(--tt-space-2) var(--tt-space-5);
+  border-radius: var(--tt-r-pill, 999px);
+  background: var(--tt-bg);
+  box-shadow: var(--tt-hairline);
+  color: var(--tt-meta);
+  cursor: text;
+  transition: box-shadow var(--tt-dur-state) ease;
+}
+
+/* The convention: the border firms up under the pointer, the focus ring shows when typing; the background never changes. */
+.hubSearch:hover {
+  box-shadow: var(--tt-hairline-ink);
+}
+
+.hubSearchIcon {
+  flex: none;
+  width: var(--tt-icon-l);
+  height: var(--tt-icon-l);
+  stroke-width: var(--tt-icon-stroke);
+}
+
+.hubSearch:has(.hubSearchField:focus) {
+  outline: var(--tt-focus-ring);
+  outline-offset: var(--tt-focus-offset);
+}
+
+.hubSearchField {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--tt-ink);
+  font: var(--tt-text-font);
+  letter-spacing: var(--tt-text-tracking);
+}
+
+.hubSearchField:focus-visible {
+  outline: none;
+}
+
+.hubSearchField::placeholder {
+  color: var(--tt-meta);
+}
+
+/* One clear cross only: ours. The browser's own is hidden. */
+.hubSearchField::-webkit-search-cancel-button,
+.hubSearchField::-webkit-search-decoration {
+  appearance: none;
+  display: none;
+}
+
+.hubSearchGo {
+  flex: none;
+  padding: var(--tt-space-3) var(--tt-space-5);
+  border: 0;
+  border-radius: var(--tt-r-pill, 999px);
+  background: var(--tt-ink);
+  color: var(--tt-bg);
+  font: var(--tt-action-link-font);
+  cursor: pointer;
+}
+
+.hubNote {
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.hubLabel {
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.hubTry {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2);
+  align-items: baseline;
+  justify-content: center;
+}
+
+.hubInstall {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-2);
+  margin-top: var(--tt-space-6);
+  justify-items: center;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.hubInstallRow {
+  display: inline-flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+  box-sizing: border-box;
+  min-width: 0;
+  width: 100%;
+  max-width: 600px;
+
+  /* A field of the search's glass, the copy button inside it: the command sits somewhere instead of floating. */
+  padding: var(--tt-space-1) var(--tt-space-1) var(--tt-space-1) var(--tt-space-4);
+  border-radius: var(--tt-r-pill);
+  background: var(--tt-bg);
+  box-shadow: var(--tt-glass-chip-lift);
+}
+
+.hubActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-3);
+  justify-content: center;
+}
+
+.hubSection {
+  display: grid;
+  gap: var(--tt-space-4);
+  justify-items: center;
+  padding-block: var(--tt-space-6);
+  text-align: center;
+}
+
+.hubSection > * {
+  margin: 0;
+}
+
+.hubTitle {
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-title-h2-font);
+  letter-spacing: var(--tt-title-l-tracking);
+}
+
+.hubTitleSmall {
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-title-h2-font);
+  letter-spacing: var(--tt-title-m-tracking);
+}
+
+.hubTrust {
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: center;
+  margin: 0;
+  padding-block: var(--tt-space-5);
+  border-block: var(--tt-hairline-w) solid var(--tt-line);
+  color: var(--tt-ink);
+  font: var(--tt-text-font);
+  letter-spacing: var(--tt-text-tracking);
+}
+
+.hubTrustMark {
+  flex: none;
+}
+
+.hubCards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-gap-group);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hubCard {
+  position: relative;
+  display: grid;
+  gap: var(--tt-space-3);
+  align-content: start;
+  padding: var(--tt-space-5);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+  cursor: pointer;
+}
+
+.hubCard:hover {
+  background: var(--tt-tile-2);
+}
+
+.hubCard:has(.hubCardLink:focus-visible) {
+  outline: var(--tt-focus-ring);
+  outline-offset: var(--tt-focus-offset);
+}
+
+.hubCardText {
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.hubCardTitle {
+  margin: 0;
+  font: var(--tt-card-name-font);
+  letter-spacing: var(--tt-card-name-tracking);
+}
+
+/* The whole card is the link (the name's, stretched); the page's press-scale would shrink it. */
+.hubCardLink {
+  composes: focus from "../atoms.module.css";
+  color: var(--tt-ink);
+  font-weight: var(--tt-w-em);
+  text-decoration: none;
+}
+
+.hubCardLink::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--tt-r-tile);
+}
+
+.hubCardLink:focus-visible {
+  outline: none;
+}
+
+.hubCardLink:active {
+  animation: none;
+}
+
+.hubHeadRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-3) var(--tt-space-6);
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: var(--tt-space-6);
+}
+
+.hubCats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+  gap: var(--tt-space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hubCat {
+  display: flex;
+  flex-direction: column;
+  gap: var(--tt-space-4);
+  align-items: flex-start;
+  padding: var(--tt-space-5);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+  color: var(--tt-ink);
+  font: var(--tt-action-link-font);
+  text-decoration: none;
+}
+
+.hubCat:hover {
+  background: var(--tt-tile-2);
+}
+
+.hubCat:focus-visible {
+  outline: var(--tt-focus-ring);
+  outline-offset: var(--tt-focus-offset);
+}
+
+.hubCatName {
+  min-width: 0;
+}
+
+.hubCatCount {
+  display: inline-block;
+  margin-left: var(--tt-space-1);
+  line-height: var(--tt-lh-tight);
+  transform: translateY(-0.4em);
+  vertical-align: baseline;
+  color: var(--tt-brand);
+  font-size: var(--tt-count-small);
+}
+
+.hubEnd {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-gap-group);
+  padding-top: var(--tt-space-6);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.hubEndCol {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: var(--tt-space-3);
+  align-content: start;
+}
+
+.hubEndCol > * {
+  margin: 0;
+}
+
+.hubEndAction {
+  align-self: end;
+}
+
+/* Three cards to a group (the AI tools guide): three columns once the container holds them, none left alone. */
+@container (width >= 760px) {
+  .hubCards[data-cols="3"] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (width >= 768px) {
+  .hubCards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hubEnd {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--tt-space-10);
+  }
+}
+
+.searchField {
+  composes: note from "../atoms.module.css";
+  min-width: 0;
+  padding: var(--tt-space-4) var(--tt-space-5);
+  border: 0;
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+  color: var(--tt-ink);
+  font-size: var(--tt-lead-size);
+}
+
+.chipLink {
+  composes: chip;
+  color: var(--tt-ink);
+  text-decoration: none;
+}
+
+/* On the light, the search floats instead of being drawn: no grey line, a soft lift (the glass chip's), the
+   line darkening only on hover. */
+.hubHero[data-slab] .hubSearch {
+  --search-lift: var(--tt-glass-chip-lift);
+  --search-lift-hover: var(--tt-glass-chip-lift), var(--tt-hairline-ink);
+
+  box-shadow: var(--search-lift);
+}
+
+.hubHero[data-slab] .hubSearch:hover {
+  box-shadow: var(--search-lift-hover);
+}
+
+/* On the band of light the grey chips would melt into it: white, with a raised hairline, like the search field. */
+.hubHero[data-slab] .chipLink {
+  --chip-edge-hover: var(--tt-glass-chip-edge), var(--tt-hairline-ink);
+
+  background: var(--tt-bg);
+  box-shadow: var(--tt-glass-chip-edge);
+  transition: box-shadow 0.15s ease;
+}
+
+.hubHero[data-slab] .chipLink:hover {
+  box-shadow: var(--chip-edge-hover);
+}
+
+
+.statRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: var(--tt-gap-group);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stat {
+  display: grid;
+  gap: var(--tt-space-1);
+}
+
+.statNumber {
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-title-section-font);
+}
+
+/* The list (R4, on the directories' category page): filters on the left, the cards on the right. */
+.listCols {
+  display: grid;
+  grid-template-areas: "filters" "count" "results";
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-6) var(--tt-gap-head);
+}
+
+/* The count sits above the results, on their left edge; the filters start on the first card's line. */
+.listCount {
+  grid-area: count;
+  margin: 0;
+}
+
+.listResults {
+  grid-area: results;
+  min-width: 0;
+}
+
+.filters {
+  grid-area: filters;
+  display: grid;
+  gap: var(--tt-gap-group);
+  align-content: start;
+  min-width: 0;
+}
+
+.filtersBody {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  min-width: 0;
+}
+
+/* Between the groups a hairline and 24 (12 each side); the field and the clear link keep the same beat. */
+.filtersBody > * {
+  padding-block: 0;
+}
+
+.filtersBody > :not(:first-child) {
+  margin-top: var(--tt-space-3);
+}
+
+.filtersBody > :first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.filtersBody[data-open="false"] {
+  display: none;
+}
+
+.filterGroup {
+  display: grid;
+  gap: var(--tt-space-2);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.filterLabel {
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  font-weight: var(--tt-w-em);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+/* A filter's choices as the system's chips: a toggle, the chosen one in ink. */
+.filterOption {
+  composes: chip;
+  border: 0;
+  color: var(--tt-ink);
+  cursor: pointer;
+  text-align: left;
+}
+
+.filterOption[aria-pressed="true"] {
+  background: var(--tt-ink);
+  color: var(--tt-bg);
+}
+
+.filterGroup > span,
+.filterGroup > .filterOption {
+  justify-self: start;
+}
+
+.filterChoice {
+  composes: note from "../atoms.module.css";
+  display: flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+}
+
+.filterOpen {
+  display: block;
+}
+
+.filterChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2);
+}
+
+/* One rule for a count on a chip: in the chip, after its label, in ink (never raised to a corner). */
+
+/* The count beside a filter's label (Michael 03/12: a superscript lifts out of the pill): on the label's line, smaller,
+   tabular, in the brand blue of the catalogue's counts; on the chosen (black) chip it takes the chip's ink. */
+.filterCount {
+  margin-left: var(--tt-space-2);
+  color: var(--tt-brand);
+  font: var(--tt-tag-chip-font);
+  letter-spacing: var(--tt-tag-chip-tracking);
+  font-variant-numeric: tabular-nums;
+  vertical-align: baseline;
+}
+
+.filterOption[aria-pressed="true"] .filterCount {
+  color: inherit;
+}
+
+.filterOption[aria-pressed="false"]:hover:not(:disabled) {
+  background: var(--tt-tile-2);
+}
+
+.filterOption:disabled {
+  cursor: not-allowed;
+  opacity: var(--tt-quiet);
+}
+
+.results {
+  display: grid;
+  gap: var(--tt-gap-group);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.resultCard {
+  display: grid;
+  gap: var(--tt-space-2);
+  align-content: start;
+  padding: var(--tt-space-6);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+}
+
+.resultHead {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-3);
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.resultText {
+  composes: text from "../atoms.module.css";
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media (width >= 900px) {
+  .listCols {
+    grid-template: "filters count" auto "filters results" 1fr / 240px minmax(0, 1fr);
+    row-gap: var(--tt-space-6);
+  }
+
+  .filtersBody[data-open="false"] {
+    display: grid;
+  }
+
+  .filterOpen {
+    display: none;
+  }
+}
+
+/* The hub, product-designed (R4): the search is the subject, then blocks at 96, a 21 title and 24 before its content. */
+.hero {
+  display: grid;
+  justify-items: center;
+  gap: var(--tt-space-6);
+  text-align: center;
+}
+
+.heroSearch .searchField {
+  height: 56px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.heroChips {
+  justify-content: center;
+}
+
+.band {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-3) var(--tt-space-5);
+  align-items: center;
+  padding: var(--tt-space-5) 0;
+  border-block: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+  gap: var(--tt-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tile {
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--tt-space-4) var(--tt-space-5);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+  color: var(--tt-ink);
+  text-decoration: none;
+  font: var(--tt-note-font);
+}
+
+.tileLead {
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: center;
+  min-width: 0;
+}
+
+
+.devLine {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2) var(--tt-space-3);
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+}
+
+.devLine .command {
+  min-width: 0;
+  max-width: min(100%, 520px);
+}
+
+.devCode {
+  composes: note from "../atoms.module.css";
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.hubInstallRow .devCode::-webkit-scrollbar { display: none; }
+
+.hubInstallRow .devCode {
+  font: var(--tt-code-font);
+
+  /* Still scrolls (and copies whole), without a bar: its end fades out to say it goes on. */
+  scrollbar-width: none;
+  mask-image: linear-gradient(to right, #000 calc(100% - var(--tt-space-6)), transparent);
+  flex: 1 1 0;
+  width: auto;
+  min-width: 0;
+}
+
+.step3Title {
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-title-m-font);
+  letter-spacing: var(--tt-title-m-tracking);
+}
+
+.tilePastille {
+  composes: pastille;
+  flex: none;
+}
+
+.tilePastille[data-shape="tile"] {
+  border-radius: var(--tt-r-chip);
+  background: var(--tt-logo-tile);
+  box-shadow: var(--tt-logo-shadow);
+}
+
+/* A skill's mark carries the weight of an MCP server's logo: the same 40 round, the pictogram at 20. */
+.tilePastille[data-size="40"] {
+  --pastille-icon: var(--tt-icon-xl);
+}
+
+.tilePastille[data-size="32"] {
+  width: var(--tt-space-8);
+  height: var(--tt-space-8);
+}
+
+.solidBand {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-4) var(--tt-space-8);
+  align-items: center;
+  padding-block: var(--tt-space-8);
+  border-block: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.bigGrade {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-bg);
+  color: var(--tt-ink);
+  font: var(--tt-title-section-font);
+}
+
+.solidText {
+  display: grid;
+  gap: var(--tt-space-2);
+  flex: 1 1 260px;
+}
+
+/* « Lequel choisir ? »: a compact table, three rows, hairlines between them. */
+.cmp {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.cmp th,
+.cmp td {
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+  padding: var(--tt-space-3) var(--tt-space-4) var(--tt-space-3) 0;
+  border-bottom: var(--tt-hairline-w) solid var(--tt-line);
+  text-align: start;
+  vertical-align: top;
+  overflow-wrap: break-word;
+}
+
+.cmp thead th {
+  font-weight: var(--tt-w-em);
+}
+
+.recentCols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-gap-head);
+}
+
+@media (width >= 700px) {
+  .recentCols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* « Outils pour l'IA », the home page mock-up: two entries of the same weight, a quotable answer, plan examples, a FAQ. */
+
+
+
+
+
+.compare {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-gap-group);
+}
+
+.compareColumn {
+  display: grid;
+  align-content: start;
+  gap: var(--tt-space-4);
+  min-width: 0;
+  padding-top: var(--tt-space-5);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.compareColumn p {
+  margin: 0;
+}
+
+.compareHead {
+  display: flex;
+  gap: var(--tt-space-4);
+  align-items: center;
+}
+
+.compareMark {
+  flex: none;
+}
+
+.compareTitles {
+  display: grid;
+}
+
+.compareTitle {
+  composes: adviceTitle;
+  font: var(--tt-card-name-font);
+  font-weight: var(--tt-w-em);
+  letter-spacing: var(--tt-card-name-tracking);
+}
+
+.compareKind {
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.compareKey {
+  color: var(--tt-ink);
+  font: var(--tt-text-font);
+  font-weight: var(--tt-w-em);
+  letter-spacing: var(--tt-text-tracking);
+}
+
+/* Two columns side by side from a tablet's width, a vertical hairline between. */
+@media (width >= 768px) {
+  .compare {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(4, auto);
+    gap: 0;
+  }
+
+  /* The columns share the rows of the block: the bubbles, the answers and the key sentences line up. */
+  .compareColumn {
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    padding-right: var(--tt-space-8);
+  }
+
+  .compareColumn + .compareColumn {
+    padding-right: 0;
+    padding-left: var(--tt-space-8);
+    border-left: var(--tt-hairline-w) solid var(--tt-line);
+  }
+}
+
+/* « Outils pour l'IA », mock-up v2: one sentence to complete, its answer below, groups of title + line + link, equal plan cards. */
+
+
+
+
+
+
+
+.hubGroup {
+  display: grid;
+  gap: var(--tt-space-2);
+  margin-bottom: var(--tt-space-6);
+}
+
+.hubGroupHead {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2) var(--tt-space-6);
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.mcpGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+
+
+
+
+
+@media (width >= 600px) {
+  .mcpGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+@media (width >= 1000px) {
+  .mcpGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* « Stacks IA »: three cards on one row, the marks in a row with their kind badge at the corner. */
+.agentCardNameRow {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+  min-width: 0;
+}
+
+
+/* The cards of /agents' sections: white, a fine line, no shadow; as many 280-wide columns as fit (three at 1280). */
+.agentCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: var(--tt-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.agentCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--tt-space-3);
+  padding: var(--tt-space-5);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+  min-width: 0;
+  position: relative;
+  cursor: pointer;
+}
+
+/* The whole card is the link: the name's link is stretched over it; the bookmark sits above, with its own click. */
+
+/* In the foot's compact cards the facts hold one line: a 16 padding and a tight beat between them. */
+.moreSheets .agentCard {
+  padding: var(--tt-space-4);
+}
+
+.agentCard:hover {
+  background: var(--tt-tile-2);
+}
+
+.agentCard:has(.agentCardTitle:focus-visible) {
+  outline: var(--tt-focus-ring);
+  outline-offset: var(--tt-focus-offset);
+}
+
+.agentCardAction {
+  position: relative;
+  z-index: 1;
+  cursor: default;
+}
+
+.agentCardHead {
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: center;
+  justify-content: space-between;
+}
+
+.agentCardName {
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: center;
+  min-width: 0;
+}
+
+.agentCardTitles {
+  display: grid;
+  min-width: 0;
+}
+
+.agentCardTitle {
+  composes: adviceTitle;
+  display: block;
+  min-width: 0;
+}
+
+.agentCardTitle:focus-visible {
+  outline: none;
+}
+
+/* The page's press-scale would make the link the containing block of its stretched ::after, and the card would stop being the target. */
+.agentCardTitle:active {
+  animation: none;
+}
+
+.agentCardTitle::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--tt-r-tile);
+}
+
+.agentCardTitleText {
+  display: block;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.agentCardBy {
+  composes: note from "../atoms.module.css";
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.agentCardText {
+  composes: text from "../atoms.module.css";
+  margin: 0;
+}
+
+.agentCardFoot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2) var(--tt-space-4);
+  align-items: center;
+  margin: auto 0 0;
+  padding: var(--tt-space-3) 0 0;
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+  list-style: none;
+}
+
+.agentCardFact {
+  composes: note from "../atoms.module.css";
+  display: inline-flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+  white-space: nowrap;
+}
+
+.agentCardGrade {
+  margin-left: auto;
+}
+
+.moreRow {
+  display: flex;
+  flex-direction: column;
+  gap: var(--tt-space-2);
+  align-items: center;
+  justify-content: center;
+  margin-top: var(--tt-space-6);
+}
+
+/* Side by side from a tablet's width: one line, centred, 24 apart, on the same middle line. */
+@media (width >= 768px) {
+  .moreRow {
+    flex-direction: row;
+    gap: var(--tt-space-6);
+  }
+}
+
+/* The refined card: the publisher in small muted type with a verified mark, one sentence, a one-line foot of small facts. */
+.agentCard[data-refined] .agentCardBy {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.verified {
+  flex: none;
+  width: 12px;
+  height: 12px;
+}
+
+/* The publisher's logo before its name, at the size of the assistants' marks. */
+.publisherMark {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  border-radius: var(--tt-radius-xs, 4px);
+  object-fit: contain;
+}
+
+.agentCardLine {
+  composes: note from "../atoms.module.css";
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.agentCardMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2);
+  align-items: center;
+  margin: auto 0 0;
+  padding: 0;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+  list-style: none;
+}
+
+.moreSheets .agentCardMeta {
+  gap: var(--tt-space-1);
+}
+
+.agentCardMetaItem {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+}
+
+/* No « · » between facts: on a wrap it would start the next line. Each fact has its own mark; the gap separates them. */
+.agentCardMeta:has(.agentCardMetaItem) {
+  column-gap: var(--tt-space-3);
+}
+
+.accessDot {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--tt-r-pill, 999px);
+  background: var(--tt-live);
+}
+
+.accessDot[data-level="write"] {
+  background: color-mix(in oklch, var(--tt-overlap) 55%, var(--tt-bg));
+}
+
+.markRow {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+}
+
+.agentCard[data-refined] .agentCardGrade {
+  margin-left: auto;
+}
+
+/* Stack cards: every card has the same structure; the trap wraps, it is never cut. */
+
+/* The install section, in the page: one level of tabs, steps in the reading size, the command full width. */
+.installSection {
+  display: grid;
+  gap: var(--tt-space-6);
+}
+
+.installPanel {
+  display: grid;
+  gap: var(--tt-space-4);
+}
+
+.installSteps {
+  display: grid;
+  gap: var(--tt-space-6);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.installStep {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--tt-space-4);
+  align-items: start;
+}
+
+.installStep .stepNumber {
+  display: inline-grid;
+  place-items: center;
+  width: var(--tt-space-6);
+  height: var(--tt-space-6);
+  border-radius: var(--tt-r-round);
+  background: var(--tt-tile);
+  font: var(--tt-note-font);
+  font-weight: var(--tt-w-em);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.scopeLinks {
+  margin: 0;
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.askClaude {
+  display: grid;
+  gap: var(--tt-space-3);
+  margin-top: var(--tt-space-4);
+}
+
+.askClaude > * {
+  margin: 0;
+}
+
+.skillFiles {
+  display: grid;
+  gap: var(--tt-space-3);
+}
+
+.skillFiles > * {
+  margin: 0;
+}
+
+.factYes {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+  color: var(--tt-gain-ink);
+}
+
+/* A step's buttons give a little slack: the button follows the pointer by a few pixels and must stay inside its row. */
+
+/* One left edge for the step's content: the button row keeps a slack for the pointer-following button, taken back by a negative margin inside the padded step. */
+.stepBody .buttonRow {
+  margin-inline: calc(-1 * var(--tt-space-1));
+  padding: var(--tt-space-1);
+}
+
+.stepBody [data-prompt] {
+  gap: var(--tt-space-2);
+  max-width: none;
+}
+
+/* « Si ça ne marche pas »: the fold on the column's full width, 24 under the last step. */
+.plugFoot {
+  margin-top: var(--tt-space-6);
+}
+
+.factWarn {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+  color: var(--tt-review-ink);
+}
+
+.accessPill {
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+  display: inline-flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+}
+
+/* The MCP hub's comparison: a title, a one-line legend, the table, the folded questions, 24 apart. */
+.compareBlock {
+  display: grid;
+  gap: var(--tt-space-6);
+}
+
+.compareBlock > * {
+  margin: 0;
+}
+
+.compareLegend {
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.compareFaq {
+  display: grid;
+  gap: var(--tt-space-4);
+}
+
+/* The list's results sit beside the filters: two columns as soon as two 300 cards fit. */
+.listCols .agentCards {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+}
+
+/* The search field in the filters column: the hub's field, compact (the tap height), full width of the column, no button. */
+.hubSearch[data-compact] {
+  min-height: var(--tt-tap);
+  padding: 0 var(--tt-space-1) 0 var(--tt-space-4);
+}
+
+
+/* « L'essentiel »: each question with its answer, 12 apart; the technical details folded under them. */
+.essential {
+  display: grid;
+  gap: var(--tt-space-2);
+}
+
+.essential > * {
+  margin: 0;
+}
+
+.techDetails {
+  display: grid;
+  gap: var(--tt-space-5);
+}
+
+.techDetails > * {
+  margin: 0;
+}
+
+.techRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--tt-space-1) var(--tt-space-3);
+}
+
+.techWhy {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.officialLine {
+  display: flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+}
+
+/* The technical details of an MCP sheet: each action with its identifier to copy. */
+.techIds {
+  display: grid;
+  gap: var(--tt-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.techId {
+  display: grid;
+  gap: var(--tt-space-1);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+/* The decision panel (lot 8): per block the question (14 medium), the answer (17), one line of support (14); a hairline and 24 between blocks. */
+.essBlock {
+  display: grid;
+  gap: var(--tt-space-2);
+  padding-top: var(--tt-space-6);
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+.essBlock > * {
+  margin: 0;
+}
+
+.essQuestion {
+  color: var(--tt-ink);
+  font: var(--tt-field-label-font);
+  font-weight: var(--tt-w-caps);
+  letter-spacing: 0;
+}
+
+.essAnswer {
+  color: var(--tt-ink);
+  font: var(--tt-text-font);
+  font-size: var(--tt-lead-size);
+  letter-spacing: var(--tt-text-tracking);
+}
+
+.essSupport {
+  display: grid;
+  gap: var(--tt-space-1);
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.essSupport > * {
+  margin: 0;
+}
+
+.essMarks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--tt-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.essMark {
+  display: inline-flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.plugCopy {
+  display: flex;
+  justify-content: flex-start;
+}
+
+/* An action in the list: its plain name, its identifier to copy under it. */
+.actionCell {
+  display: grid;
+  gap: var(--tt-space-1);
+  justify-items: start;
+  min-width: 0;
+}
+
+/* An MCP server's logo in the head: the Logo system's own 56 tile, the same size as the skill's. */
+.heroLogo {
+  display: inline-flex;
+  flex: none;
+}
+
+/* The situations: three side by side once the main column holds 840, else one row each (see the situation card). */
+.sheet[data-layout="directory"] .cards {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@container directory (min-width: 840px) {
+  .sheet[data-layout="directory"] .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .sheet[data-layout="directory"] .cards[data-count="2"],
+  .sheet[data-layout="directory"] .cards[data-count="4"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* A freelancer's tips and pitfalls, compact: two columns, a 32 round, the title in 16, the text in 14, the source on its line. */
+.sheet[data-layout="directory"] .adviceCards {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-5) var(--tt-space-6);
+}
+
+@container directory (min-width: 560px) {
+  .sheet[data-layout="directory"] .adviceCards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* An odd count: the last card takes the whole row, never a lone half. */
+  .sheet[data-layout="directory"] .adviceCards > :last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+.sheet[data-layout="directory"] .adviceCard {
+  gap: var(--tt-space-1);
+  padding-top: var(--tt-space-4);
+}
+
+.sheet[data-layout="directory"] .adviceIcon {
+  width: var(--tt-space-8);
+  height: var(--tt-space-8);
+  margin-bottom: var(--tt-space-2);
+}
+
+.sheet[data-layout="directory"] .adviceCard .adviceTitle {
+  font: var(--tt-text-font);
+  font-weight: var(--tt-w-caps);
+  letter-spacing: var(--tt-text-tracking);
+}
+
+.sheet[data-layout="directory"] .adviceCard .text {
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.sheet[data-layout="directory"] .adviceCard .strong {
+  font-weight: var(--tt-w-caps);
+}
+
+/* The byline: the publisher's name underlined, a link to its tool page. */
+.bylineLink {
+  color: var(--tt-ink);
+  text-decoration: underline;
+  text-underline-offset: var(--tt-space-1);
+}
+
+/* The view's pencil scene: 112 beside the quotation; above it, 96, in a main column narrower than 560. */
+@container directory (max-width: 559px) {
+  .verdictRow {
+    flex-direction: column;
+  }
+
+  /* On a phone the character is above: the tail points up. */
+  .verdictBlock[data-ludic] .verdictQuote::before {
+    top: calc(-1 * var(--tt-space-2));
+    left: var(--tt-space-8);
+    border-block: 0;
+    border-inline: var(--tt-space-2) solid transparent;
+    border-bottom: var(--tt-space-2) solid var(--bubble);
+    border-right-color: transparent;
+  }
+
+  .verdictArt {
+    --verdict-art-h: calc(2 * var(--tt-space-12));
+  }
+}
+
+/* The linked tool, under « L'essentiel »: one clickable grey card. */
+.linkedTool {
+  display: grid;
+}
+
+.linkedToolLink {
+  display: grid;
+  gap: var(--tt-space-2);
+  padding: var(--tt-space-5);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+  color: var(--tt-ink);
+  text-decoration: none;
+}
+
+.linkedToolLink:hover {
+  background: var(--tt-tile-2);
+}
+
+.linkedToolHead {
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: center;
+}
+
+.linkedToolLogo {
+  display: inline-flex;
+  flex: none;
+}
+
+.linkedToolName {
+  font: var(--tt-text-font);
+  font-size: var(--tt-lead-size);
+  font-weight: var(--tt-w-caps);
+}
+
+.linkedToolLine {
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.linkedToolGo {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+  font: var(--tt-field-label-font);
+  font-weight: var(--tt-w-caps);
+}
+
+.moreSheets {
+  display: grid;
+  gap: var(--tt-space-4);
+}
+
+.relatedBlock .moreSheets + .moreSheets {
+  margin-top: var(--tt-space-12);
+}
+
+/* The foot's cards answer to the page's width: three from 840, two (the third hidden) from 560, one below. */
+.moreSheets .agentCards {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@container (min-width: 560px) {
+  .moreSheets .agentCards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .moreSheets .agentCards > :nth-child(3) {
+    display: none;
+  }
+}
+
+@container (min-width: 840px) {
+  .moreSheets .agentCards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .moreSheets .agentCards > :nth-child(3) {
+    display: flex;
+  }
+}
+
+/* « Garder la main »: one flow, the effects at a glance, then the safeguards as compact cards. */
+.controlFlow {
+  display: grid;
+  gap: var(--tt-space-8);
+}
+
+.controlColumn {
+  display: grid;
+  gap: var(--tt-space-4);
+  min-width: 0;
+}
+
+.controlColumn > * {
+  margin: 0;
+}
+
+.effectChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.effectChip {
+  display: inline-flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+  padding: var(--tt-space-1) var(--tt-space-3);
+  border-radius: var(--tt-r-pill, 999px);
+  background: var(--tt-tile);
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.effectChip[data-risk] {
+  color: var(--tt-review-ink);
+}
+
+.effectCount {
+  font-weight: var(--tt-w-caps);
+}
+
+.guardCards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--tt-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@container directory (min-width: 840px) {
+  .guardCards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.guardCard {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--tt-space-1) var(--tt-space-3);
+  align-items: start;
+}
+
+.guardCard > * {
+  margin: 0;
+}
+
+.guardIcon {
+  composes: pastille;
+  grid-row: 1 / span 2;
+  width: var(--tt-space-8);
+  height: var(--tt-space-8);
+}
+
+.guardTitle {
+  color: var(--tt-ink);
+  font: var(--tt-text-font);
+  font-weight: var(--tt-w-caps);
+  letter-spacing: var(--tt-text-tracking);
+}
+
+.guardText {
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+/* « Références » as a part of « Source »: a sub-title (17 medium). */
+.sourcesSub {
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-subtitle-font);
+  letter-spacing: 0;
+}
+
+/* The bubble already leaves 48 (its 24 and the chapter's 24): the two columns under it add nothing. */
+.verdictBlock[data-ludic] + .forGrid {
+  margin-top: 0;
+}
+
+/* A block to copy keeps room on its right for the copy icon. */
+.pre[data-copyable] {
+  padding-inline-end: calc(var(--tt-space-4) + 32px);
+}
+
+/* An in-page link lands below the sticky header, not under it. */
+.sheet [id] {
+  scroll-margin-top: calc(var(--navbar-h, 68px) + var(--tt-space-4));
+}
+
+/* No result: one sentence and the way out. */
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  gap: var(--tt-space-4);
+  align-items: flex-start;
+  padding: var(--tt-space-6) 0;
+}
+
+/* The permissions table: a real table on a computer; on a phone each row is a stacked card in the same order. */
+.permissions {
+  display: grid;
+  gap: var(--tt-space-6);
+  min-width: 0;
+}
+
+.permTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.permTable thead th {
+  padding: 0 var(--tt-space-4) var(--tt-space-3) 0;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+  text-align: start;
+}
+
+/* « À savoir avant de brancher », under the permissions table: the freelancer's warnings, 24 below the table, 12 under the H3. */
+.controlWarnings {
+  display: grid;
+  gap: var(--tt-space-3);
+  margin-top: var(--tt-space-6);
+}
+
+.controlWarnings > * {
+  margin: 0;
+}
+
+.permRow > * {
+  padding: var(--tt-space-4) var(--tt-space-4) var(--tt-space-4) 0;
+  text-align: start;
+  vertical-align: middle;
+}
+
+.permKind {
+  width: calc(var(--tt-space-6) * 7 + var(--tt-space-3));
+  color: var(--tt-ink);
+  font: var(--tt-action-link-font);
+  white-space: nowrap;
+}
+
+.permKindInner {
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: center;
+}
+
+/* The row is the trigger: hand and a soft ground on hover; the chevron sits in the last narrow column. */
+.permRow[data-clickable] {
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+  cursor: pointer;
+}
+
+.permRow[data-clickable]:hover {
+  background: var(--tt-tile);
+}
+
+.permToggle {
+  width: 1%;
+  padding-inline-end: 0;
+  text-align: end;
+  white-space: nowrap;
+}
+
+.permCount {
+  color: var(--tt-ink);
+}
+
+/* Open: the turned chevron and a rule under the row, never a grey that stays. */
+.permRow[data-open] > * {
+  border-bottom: var(--tt-hairline-w) solid var(--tt-line);
+}
+
+/* The list belongs to its row: a tinted panel under it, with the row's own inner margin. */
+.permPanel {
+  margin-bottom: var(--tt-space-4);
+  padding: var(--tt-space-2) var(--tt-space-4);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-tile);
+}
+
+.permButton {
+  composes: focus from "../atoms.module.css";
+  display: inline-flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+  min-height: var(--tt-tap);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.permChevron {
+  flex: none;
+  transition: transform var(--tt-dur-fast, 150ms) ease;
+}
+
+.permRow[data-open] .permChevron {
+  transform: rotate(180deg);
+}
+
+.permIcon {
+  display: inline-flex;
+  flex: none;
+  color: var(--tt-ink);
+}
+
+.permRow[data-risk] .permIcon {
+  color: var(--tt-review-ink);
+}
+
+.permExamples {
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.permDetail td {
+  padding: 0;
+}
+
+.actionList {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  column-gap: var(--tt-space-6);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.actionRow {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  gap: var(--tt-space-4);
+  align-items: center;
+  min-height: 36px;
+  border-bottom: var(--tt-hairline-w) solid var(--tt-line);
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.actionRow:hover {
+  background: var(--tt-tile-2);
+}
+
+.actionRow:hover [data-copy-icon] {
+  opacity: 1;
+}
+
+.actionName {
+  min-width: 0;
+}
+
+.permCut {
+  display: flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-action-link-font);
+}
+
+.permNotes {
+  display: grid;
+  gap: var(--tt-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+@media (width <= 639px) {
+  .permTable thead {
+    display: none;
+  }
+
+  .permTable,
+  .permTable tbody,
+  .permRow,
+  .permDetail,
+  .permDetail td {
+    display: block;
+  }
+
+  .permRow > * {
+    display: block;
+    padding: var(--tt-space-1) 0;
+    border-top: 0;
+  }
+
+  .permRow > .permKind {
+    display: flex;
+    width: auto;
+    padding-top: var(--tt-space-4);
+  }
+
+  .permRow > .permToggle {
+    width: auto;
+    text-align: start;
+  }
+
+  .actionList {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .actionRow {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--tt-space-1);
+    align-items: start;
+    padding: var(--tt-space-2) 0;
+  }
+
+}
+
+/* « Mes 3 astuces » in the avis: a tick list, one line of action each, no pastille. */
+.tipsBlock {
+  display: grid;
+  gap: var(--tt-space-3);
+  margin-top: var(--tt-space-6);
+}
+
+.tipList {
+  display: grid;
+  gap: var(--tt-space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tipItem {
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: flex-start;
+  max-width: 62ch;
+  color: var(--tt-ink);
+  font: var(--tt-text-font);
+  letter-spacing: var(--tt-text-tracking);
+}
+
+.tipTick {
+  flex: none;
+  margin-top: var(--tt-space-1);
+}
+
+/* The notes band's pull toward the footer must not slide under the full-width zone that follows the two columns. */
+.colSource [data-chapter][data-tone="notes"] {
+  margin-block-end: 0;
+}
+
+/* Two links on one line, 24 apart (a guide's ways on). */
+.linkRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-2) var(--tt-space-6);
+}
+
+
+/* « Ce qui a changé en 2026 »: oldest to newest. Narrow, the steps hang from a rail on the left; from 760px, the rail
+   runs across the chapter and the seven steps share its width. No sideways scroll: every step stays in view. */
+.timeline {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.timelineItem {
+  position: relative;
+  display: grid;
+  gap: var(--tt-space-1);
+  align-content: start;
+
+  --rail: color-mix(in oklch, var(--tt-ink) 12%, transparent);
+  --rail-left: inset 2px 0 0 var(--rail);
+  --rail-top: inset 0 2px 0 var(--rail);
+  --rail-top-ink: inset 0 2px 0 var(--tt-ink);
+  --dot-ring: 0 0 0 5px var(--rail);
+  --dot-size: 8px;
+
+  padding: 0 0 var(--tt-space-5) var(--tt-space-5);
+  box-shadow: var(--rail-left);
+}
+
+.timelineItem::before {
+  content: "";
+  position: absolute;
+  top: 0.55em;
+  left: -3px;
+  width: var(--dot-size);
+  height: var(--dot-size);
+  border-radius: var(--tt-r-pill);
+  background: var(--tt-ink);
+}
+
+.timelineItem:last-child {
+  padding-bottom: 0;
+}
+
+.timelineItem:last-child::before {
+  box-shadow: var(--dot-ring);
+}
+
+@container (width >= 760px) {
+  .timeline {
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+  }
+
+  .timelineItem {
+    gap: var(--tt-space-2);
+    padding: var(--tt-space-5) var(--tt-space-4) 0 0;
+    box-shadow: var(--rail-top);
+  }
+
+  .timelineItem::before {
+    top: calc(var(--dot-size) / -2 + 1px);
+    left: 0;
+  }
+
+  .timelineItem:last-child {
+    box-shadow: var(--rail-top-ink);
+  }
+}
+
+.timelineDate {
+  color: var(--tt-ink);
+  font: var(--tt-title-m-font);
+  letter-spacing: var(--tt-title-m-tracking);
+}
+
+.timelineText {
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+/* « Les outils IA, en clair »: the notions read as one column, a heading and plain paragraphs each, no boxes. */
+.glossary {
+  display: grid;
+}
+
+/* One notion per row: the name on the left, the text on the right, a hairline between rows. Stacked when narrow. */
+.glossaryEntry {
+  display: grid;
+  gap: var(--tt-space-3) var(--tt-space-8);
+  align-items: start;
+  padding: var(--tt-space-10) 0;
+  box-shadow: var(--tt-hairline-top);
+  scroll-margin-top: var(--tt-space-10);
+}
+
+.glossaryEntry:first-child {
+  padding-top: 0;
+  box-shadow: none;
+}
+
+@container (width >= 760px) {
+  .glossaryEntry { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+}
+
+.glossaryBody {
+  display: grid;
+  gap: var(--tt-space-3);
+}
+
+.glossaryTitle {
+  display: flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+  margin: 0;
+  font: var(--tt-card-name-font);
+  letter-spacing: var(--tt-card-name-tracking);
+}
+
+.glossaryIcon {
+  display: inline-flex;
+  color: var(--tt-ink);
+}
+
+
+/* The notion's name follows the reader down its text on wide screens. */
+@container (width >= 760px) {
+  .glossaryTitle {
+    position: sticky;
+    top: var(--tt-space-10);
+  }
+}
+
+/* Three levels, three sizes: the definition large, the example as body text, the landmarks small, their tags hung in a
+   column of their own so every line starts on the same edge. */
+.glossaryLead {
+  margin: 0;
+  max-width: 680px;
+  color: var(--tt-ink);
+  font: var(--tt-quote-font);
+  letter-spacing: var(--tt-text-tracking);
+}
+
+.glossaryFacts {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: var(--tt-space-3) var(--tt-space-4);
+  align-items: baseline;
+  max-width: 680px;
+  margin: var(--tt-space-3) 0 0;
+  padding-top: var(--tt-space-4);
+  box-shadow: var(--tt-hairline-top);
+}
+
+.glossaryFacts dd {
+  margin: 0;
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.glossaryLink { margin: var(--tt-space-2) 0 0; }
+
+.glossaryTag {
+  justify-self: start;
+  padding: var(--tt-space-1) var(--tt-space-2);
+  border-radius: var(--tt-r-pill);
+  background: color-mix(in oklch, var(--tt-ink) 6%, transparent);
+  color: var(--tt-ink);
+  font: var(--tt-tag-chip-font);
+}
+
+.glossaryTag[data-tag="new"] { background: color-mix(in oklch, var(--tt-range-2) 35%, transparent); }
+.glossaryTag[data-tag="watch"] { background: color-mix(in oklch, var(--tt-range-5) 35%, transparent); }
+
+/* One style per heading level on the guide (audit:rubrique): every H3 takes the comparison titles' weight, and the
+   sources' H2 takes the chapter titles' size, large on wide chapters, as small as them below 640px. */
+.glossaryTitle,
+.guideH3 { font-weight: var(--tt-w-em); }
+
+[data-agent-sheet="ai-tools-guide"] .sourcesTitle {
+  font: var(--tt-title-section-font);
+  letter-spacing: var(--tt-title-section-tracking, var(--tt-title-m-tracking));
+}
+
+@container (max-width: 640px) {
+  [data-agent-sheet="ai-tools-guide"] .sourcesTitle { font: var(--tt-title-h2-font); }
+}
+
+/* The step's number in its mark: the card titles' face, not the browser's default serif. */
+.guideStepNumber {
+  font: var(--tt-card-name-font);
+  letter-spacing: var(--tt-card-name-tracking);
 }

@@ -4,7 +4,7 @@
  *   sizes 64 · 42 · 21 · 17 · 16 · 14, and 12 only in capitals; actions in Inter Tight also take 15 (small
  *   actions) and 12 (tab labels, counts);
  *   weights: the role weights of tokens.css (--tt-w-*, one step finer in dark mode);
- *   families Uncut Sans, Inter, and Inter Tight for actions only (buttons, action links, segmented controls,
+ *   families Uncut Sans, Inter, and Inter Tight for actions only (and the system's mono for code, 27/11/2026) (buttons, action links, segmented controls,
  *   the shell's navigation; arbitration of 11/11/2026, option 2);
  *   tracking: capitals +0.08 em, Uncut Sans −0.010 to −0.034 em, Inter −0.011 em at 16 and −0.004 em at 14,
  *   Inter Tight 0; no grey text.
@@ -49,11 +49,13 @@ const audit = () => {
     if (![64, 42, 21, 17, 16, 14].includes(Math.round(size)) && !(Math.round(size) === 12 && caps)
       && !(family === "Inter Tight" && [15, 12].includes(Math.round(size)))) issues.push(`taille ${size}`);
     if (!weights.includes(weight)) issues.push(`graisse ${weight}`);
-    if (!["Uncut Sans", "Inter", "Inter Tight"].includes(family)) issues.push(`famille ${family}`);
+    // 27/11/2026 (R4, fiche skill): the system's mono (--tt-mono) is allowed for code and commands only, and only in 14.
+    const mono = !!el.closest("code, pre, [data-mono]") && /monospace/i.test(s.fontFamily);
+    if (!mono && !["Uncut Sans", "Inter", "Inter Tight"].includes(family)) issues.push(`famille ${family}`);
     if (caps) { if (Math.abs(em - 0.08) > 0.005) issues.push(`capitales ${em}em`); }
     else if (family === "Uncut Sans") { if (em > -0.01 || em < -0.034) issues.push(`Uncut ${em}em`); }
     else if (family === "Inter Tight") { if (Math.abs(em) > 0.002) issues.push(`Inter Tight ${em}em`); }
-    else { const want = Math.round(size) >= 16 ? -0.011 : -0.004; if (Math.abs(em - want) > 0.002) issues.push(`Inter ${em}em`); }
+    else if (!mono) { const want = Math.round(size) >= 16 ? -0.011 : -0.004; if (Math.abs(em - want) > 0.002) issues.push(`Inter ${em}em`); }
     const [cr, cg, cb] = (s.color.match(/[\d.]+/g) || []).map(Number);
     if (Math.abs(cr - cg) < 6 && Math.abs(cg - cb) < 6 && cr > 70 && cr < 200) issues.push(`gris ${s.color}`);
     if (issues.length) out.push({ el: `${el.tagName.toLowerCase()}.${(typeof el.className === "string" ? el.className : "").split(/\s+/)[0].replace(/_[a-z0-9]{5}_\d+$/, "").replace(/^_/, "")}`, text: text.slice(0, 30), issues });

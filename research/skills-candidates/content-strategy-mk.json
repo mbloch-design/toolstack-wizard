@@ -1,0 +1,38 @@
+{
+  "slug": "content-strategy-mk",
+  "name": "content-strategy",
+  "publisher": "Corey Haines",
+  "official": false,
+  "repo_url": "https://github.com/coreyhaines31/marketingskills",
+  "skill_md_url": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/content-strategy/SKILL.md",
+  "skill_md_http": 200,
+  "license": "MIT",
+  "license_source": "licence du dépôt (API GitHub)",
+  "last_commit": "2026-11-09",
+  "works_with": [
+    "Claude Code",
+    "autres agents via npx skills"
+  ],
+  "install": [
+    {
+      "client": "any",
+      "type": "command",
+      "value": "npx skills add coreyhaines31/marketingskills --skill content-strategy -a claude-code"
+    }
+  ],
+  "task": "SEO",
+  "audience": "rédacteur·rice",
+  "relevance": 4,
+  "fit_note": "Planifie quels contenus produire pour attirer du trafic et en quel ordre ; base d'un plan éditorial.",
+  "sources": [
+    {
+      "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/content-strategy/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26"
+}

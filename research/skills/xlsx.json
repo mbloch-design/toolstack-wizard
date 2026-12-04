@@ -1,0 +1,398 @@
+{
+  "slug": "xlsx",
+  "name": "xlsx",
+  "display_name": {
+    "fr": "Excel",
+    "en": "Excel"
+  },
+  "publisher": "Anthropic",
+  "official": true,
+  "host_tool": "claude",
+  "server": null,
+  "category": "documents",
+  "summary": {
+    "fr": "Créer et modifier des classeurs Excel avec formules.",
+    "en": "Create and edit Excel workbooks with formulas."
+  },
+  "use_case": {
+    "fr": "Crée et modifie des classeurs Excel avec formules et mise en forme, et contrôle les formules par un recalcul.",
+    "en": "Creates and edits Excel workbooks with formulas and formatting, and checks the formulas with a recalculation."
+  },
+  "example": {
+    "fr": "Crée un tableau Excel de suivi de factures avec le total des impayés.",
+    "en": "Create an Excel invoice-tracking sheet with the total of unpaid invoices."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Ouvre Personnaliser > Compétences (Customize > Skills) et active ce skill avec son interrupteur : il y figure déjà.",
+        "en": "Open Customize > Skills and turn this skill on with its toggle: it is already listed."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "steps",
+      "value": {
+        "fr": "Copie le dossier du skill (skills/xlsx du dépôt d'Anthropic) dans ~/.claude/skills/ pour toi, ou .claude/skills/ pour un projet.",
+        "en": "Copy the skill's folder (skills/xlsx from Anthropic's repository) into ~/.claude/skills/ for yourself, or .claude/skills/ for a project."
+      }
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude, sur un forfait individuel, active « Créer et modifier des fichiers (Create and edit files) ». Tu le trouves dans Paramètres > Capacités (Settings > Capabilities).",
+    "en": "In Claude, on an individual plan: the “Create and edit files” setting turned on (Settings > Capabilities)."
+  },
+  "verified_on": "2026-11-26",
+  "docs_url": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+  "sources": [
+    {
+      "label": "Anthropic — skill xlsx",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/xlsx"
+    },
+    {
+      "label": "Aide Claude — utiliser les skills",
+      "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    },
+    {
+      "label": "Claude Code — skills",
+      "url": "https://code.claude.com/docs/en/skills"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Un tableau où le total se recalcule quand tu changes une ligne : voilà ce qu'il apporte. Il contrôle aussi ses propres formules avant de te le rendre.",
+      "en": "A sheet where the total updates when you change a line: that is what it brings. It also checks its own formulas before handing it over.",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx"
+    },
+    "what": {
+      "fr": "Tu demandes un tableau : un suivi de factures, un budget, un récapitulatif d'heures. L'assistant crée le classeur Excel avec ses formules, ou reprend le tien.",
+      "en": "You ask for a table: invoice tracking, a budget, an hours summary. The assistant builds the Excel workbook with its formulas, or picks up yours."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à construire des classeurs Excel où les totaux se calculent, au lieu de chiffres écrits en dur.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to build Excel workbooks where totals are calculated, instead of figures typed in."
+    },
+    "tagline": {
+      "fr": "Des tableaux Excel avec de vraies formules, pas des chiffres collés.",
+      "en": "Excel sheets with real formulas, not pasted numbers."
+    },
+    "without": {
+      "fr": "l'assistant te donne des chiffres en texte, et tu refais le tableau et ses calculs à la main.",
+      "en": "the assistant gives you figures as text, and you rebuild the table and its sums by hand."
+    },
+    "with": {
+      "fr": "il te rend un classeur .xlsx avec les formules, la mise en forme et un contrôle des erreurs.",
+      "en": "it hands you an .xlsx workbook with formulas, formatting and an error check."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Anthropic",
+        "en": "Published by Anthropic"
+      },
+      {
+        "fr": "Déjà dans Claude, sans coder",
+        "en": "Already in Claude, no code"
+      },
+      {
+        "fr": "Aussi pour Claude Code",
+        "en": "Also for Claude Code"
+      }
+    ],
+    "verify": {
+      "fr": "Demande un petit tableau avec un total. Le fichier .xlsx doit contenir une formule de somme, pas un chiffre fixe.",
+      "en": "Ask for a small table with a total: the .xlsx file should hold a sum formula, not a fixed number."
+    },
+    "for": {
+      "fr": "Tu tiens tes factures, ton budget ou tes heures dans un tableur.",
+      "en": "You keep your invoices, budget or hours in a spreadsheet."
+    },
+    "not_for": {
+      "fr": "Tu n'as besoin que d'un chiffre, pas d'un fichier.",
+      "en": "You only need one figure, not a file."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Anthropic : skills/xlsx",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/xlsx"
+    },
+    "contains": [
+      {
+        "fr": "Créer et modifier des classeurs avec formules et mise en forme.",
+        "en": "Create and edit workbooks with formulas and formatting."
+      },
+      {
+        "fr": "Contrôler les formules par un recalcul qui signale les erreurs.",
+        "en": "Check formulas with a recalculation that reports errors."
+      },
+      {
+        "fr": "Préférer des formules aux valeurs écrites en dur, et noter les hypothèses.",
+        "en": "Prefer formulas to typed-in values, and note the assumptions."
+      },
+      {
+        "fr": "Suivre les conventions des modèles financiers : couleurs, formats de nombres.",
+        "en": "Follow financial-model conventions: colours, number formats."
+      },
+      {
+        "fr": "Créer des graphiques en évitant des défauts d'affichage courants dans Excel.",
+        "en": "Create charts while avoiding common display problems in Excel."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Des fonctions récentes (XLOOKUP, FILTER, LET) restent sans résultat tant que le fichier n'est pas ouvert dans Excel.",
+        "en": "Recent functions (XLOOKUP, FILTER, LET) have no result until the file is opened in Excel."
+      },
+      {
+        "fr": "Un recalcul sans erreur ne garantit pas des résultats justes.",
+        "en": "A recalculation with no error does not guarantee correct results."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Le suivi de tes factures",
+          "en": "Tracking your invoices"
+        },
+        "ask": {
+          "fr": "Crée un tableau Excel de suivi de factures : client, montant, date, statut payé ou non, avec le total des impayés en bas.",
+          "en": "Create an Excel invoice-tracking sheet: client, amount, date, paid or not, with the total of unpaid invoices at the bottom."
+        },
+        "gain": {
+          "fr": "Un tableau qui calcule seul.",
+          "en": "A sheet that does the sums."
+        },
+        "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+        "icon": "invoice"
+      },
+      {
+        "title": {
+          "fr": "Le budget du trimestre",
+          "en": "The quarter's budget"
+        },
+        "ask": {
+          "fr": "Prépare un budget prévisionnel du trimestre : une ligne par poste, les totaux par mois et une colonne d'écart.",
+          "en": "Prepare a quarterly forecast budget: one line per item, monthly totals and a variance column."
+        },
+        "gain": {
+          "fr": "Des chiffres qui se recalculent.",
+          "en": "Figures that recalculate."
+        },
+        "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+        "icon": "chart"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Donne tes colonnes d'avance",
+          "en": "Give your columns upfront"
+        },
+        "fr": "Liste les colonnes que tu veux : l'assistant construit le tableau autour, au lieu de les deviner.",
+        "en": "List the columns you want: the assistant builds the table around them instead of guessing.",
+        "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+        "icon": "brief"
+      },
+      {
+        "title": {
+          "fr": "Vérifie les chiffres clés",
+          "en": "Check the key figures"
+        },
+        "fr": "Le recalcul repère les formules en erreur, pas les erreurs de logique. Refais à la main un total qui compte.",
+        "en": "The recalculation spots formulas in error, not logic mistakes: redo an important total by hand.",
+        "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Une cellule n'affiche aucune valeur ?",
+          "en": "Does a cell show no value?"
+        },
+        "fr": "Les fonctions comme XLOOKUP, FILTER ou LET n'ont pas de valeur affichée avant l'ouverture dans Excel.",
+        "en": "Functions like XLOOKUP, FILTER or LET show no value until the file is opened in Excel.",
+        "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+        "icon": "blocked",
+        "workaround": {
+          "fr": "Ouvre le fichier dans Excel et laisse-le recalculer avant de l'envoyer.",
+          "en": "Open the file in Excel and let it recalculate before sending it."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anthropic — skill xlsx",
+        "url": "https://github.com/anthropics/skills/tree/main/skills/xlsx"
+      },
+      {
+        "label": "Aide Claude — utiliser les skills",
+        "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+      }
+    ]
+  },
+  "provenance": "official",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 2,
+  "checked_on": "2026-11-26",
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
+    "en": "It runs code to build the file: reread the result before sending it."
+  },
+  "analysis": {
+    "checked_on": "2026-11-26",
+    "scripts": [
+      "scripts/office/soffice.py",
+      "scripts/recalc.py"
+    ],
+    "runs": [
+      "python"
+    ],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 90,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 200950,
+    "last_update": "2026-11-16",
+    "read_on": "2026-11-26"
+  },
+  "skill_md": {
+    "path": "/skill-files/xlsx/SKILL.md",
+    "source": "https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 105,
+    "zip": {
+      "path": "/skill-files/xlsx/xlsx.zip",
+      "bytes": 171793
+    }
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : pour toi (~/.claude/skills/) ou pour un seul projet (.claude/skills/).",
+    "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: for you (~/.claude/skills/) or for a single project (.claude/skills/)."
+  },
+  "metrics": {
+    "read_on": "2026-11-26",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/skills/xlsx"
+    },
+    "repo": "anthropics/skills",
+    "repo_url": "https://github.com/anthropics/skills",
+    "installs": 206800,
+    "first_seen": "2026-01-19",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/skills/xlsx/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/skills/xlsx/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/skills/xlsx/security/snyk"
+      }
+    ]
+  },
+  "linked_tool": "excel",
+  "summary_points": [
+    {
+      "fr": "Il crée et modifie des classeurs avec formules et mise en forme.",
+      "en": "It creates and edits workbooks with formulas and formatting."
+    },
+    {
+      "fr": "Il contrôle les formules par un recalcul qui signale les erreurs.",
+      "en": "It checks the formulas with a recalculation that flags errors."
+    },
+    {
+      "fr": "Il préfère des formules aux valeurs écrites en dur, et note ses hypothèses.",
+      "en": "It prefers formulas to hard-coded values, and notes its assumptions."
+    }
+  ],
+  "layout": "directory",
+  "install_guide": {
+    "claude_web": {
+      "steps": [
+        {
+          "fr": "Ouvre `Paramètres > Capacités` (`Settings > Capabilities`) et active `Créer et modifier des fichiers` (`Create and edit files`).",
+          "en": "Open `Settings > Capabilities` and turn on `Create and edit files`.",
+          "link": {
+            "url": "https://claude.ai/settings/capabilities",
+            "label": {
+              "fr": "Ouvrir les réglages",
+              "en": "Open the settings"
+            }
+          },
+          "note": {
+            "fr": "Sur Free, Pro et Max, tu l'actives toi-même ; sur Team et Enterprise, c'est l'administrateur.",
+            "en": "On Free, Pro and Max you turn it on yourself; on Team and Enterprise, the administrator does."
+          }
+        },
+        {
+          "fr": "Ouvre `Personnaliser > Compétences` (`Customize > Skills`).",
+          "en": "Open `Customize > Skills`."
+        },
+        {
+          "fr": "Vérifie que l'interrupteur du skill « xlsx » est activé.",
+          "en": "Check that the “xlsx” skill is on: it is the toggle."
+        },
+        {
+          "fr": "Pour tester, demande-lui : « Crée un tableau Excel de suivi de factures ».",
+          "en": "To test it, ask: “Create an Excel invoice-tracking spreadsheet”."
+        }
+      ]
+    },
+    "code": {
+      "project": {
+        "command": "npx skills add anthropics/skills --skill xlsx -a claude-code",
+        "where": {
+          "fr": "S'installe dans le dossier .claude/skills/ du projet où tu lances la commande.",
+          "en": "Installs into the .claude/skills/ folder of the project where you run the command."
+        }
+      },
+      "global": {
+        "command": "npx skills add anthropics/skills --skill xlsx -a claude-code -g",
+        "where": {
+          "fr": "S'installe dans ~/.claude/skills/ : disponible dans tous tes projets.",
+          "en": "Installs into ~/.claude/skills/: available in all your projects."
+        }
+      },
+      "once": {
+        "command": "npx skills use anthropics/skills@xlsx --agent claude-code",
+        "where": {
+          "fr": "Rien n'est installé : le skill sert une fois, sans rester.",
+          "en": "Nothing is installed: the skill is used once and does not stay."
+        }
+      },
+      "prompt": {
+        "text": {
+          "fr": "Installe le skill Excel d'Anthropic : récupère le dossier skills/xlsx du dépôt anthropics/skills sur GitHub, copie-le dans ~/.claude/skills/xlsx, puis vérifie que le fichier SKILL.md s'y trouve.",
+          "en": "Install Anthropic's Excel skill: fetch the skills/xlsx folder from the anthropics/skills repository on GitHub, copy it into ~/.claude/skills/xlsx, then check that the SKILL.md file is there."
+        },
+        "where": {
+          "fr": "À coller dans Claude Code : il récupère le dossier du skill et le copie au bon endroit.",
+          "en": "Paste it into Claude Code: it fetches the skill's folder and copies it to the right place."
+        }
+      }
+    }
+  }
+}

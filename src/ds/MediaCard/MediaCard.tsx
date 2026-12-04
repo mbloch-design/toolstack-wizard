@@ -6,6 +6,8 @@ import { useReveal } from "@/lib/useReveal";
 import styles from "./MediaCard.module.css";
 
 export type MediaCardProps = {
+  /** A page that must show everything at once (no appearing on scroll). */
+  noReveal?: boolean;
   lang: "fr" | "en";
   tool: LogoTool;
   /** The tool's picture (the page passes its screenshot component). Without it, the card is the tool alone on a raised tile. */
@@ -26,15 +28,17 @@ export type MediaCardProps = {
   /** Add to the stack, from a round button on the picture (a button never lives inside a link). */
   add?: { state: "idle" | "pending" | "added"; onAdd: (origin: HTMLElement) => void; disabled?: boolean };
   localLogosOnly?: boolean;
+  /** Not a tool's logo: the card's own mark (a skill's pictogram on its pastille), at the two sizes the card draws it (40 over the picture, 32 in the caption). */
+  mark?: { large: ReactNode; small: ReactNode };
   /** Stable hook for the page and its tests (the tool's slug). */
   dataTool?: string;
 };
 
 /** A tool to discover: its picture, the tool, why it is here; the add button sits on the picture. */
-export default function MediaCard({ lang, tool, image, glow, category, price, badge, size = "l", reason, renderLink, add, localLogosOnly = false, dataTool }: MediaCardProps) {
+export default function MediaCard({ lang, tool, image, glow, category, price, badge, size = "l", reason, renderLink, add, localLogosOnly = false, mark: ownMark, dataTool, noReveal = false }: MediaCardProps) {
   const t = (fr: string, en: string) => (lang === "fr" ? fr : en);
   const reveal = useReveal<HTMLLIElement>();
-  const mark = <Logo tool={tool} size={40} localOnly={localLogosOnly} />;
+  const mark = ownMark?.large ?? <Logo tool={tool} size={40} localOnly={localLogosOnly} />;
   const content = <>
     <span className={styles.glow} data-mark={image ? undefined : ""} aria-hidden="true">{glow ?? image ?? mark}</span>
     <span className={styles.shot}>
@@ -46,13 +50,13 @@ export default function MediaCard({ lang, tool, image, glow, category, price, ba
       </span>}
     </span>
     <span className={styles.caption}>
-      <Logo tool={tool} size={32} localOnly={localLogosOnly} />
+      {ownMark?.small ?? <Logo tool={tool} size={32} localOnly={localLogosOnly} />}
       <span className={styles.name}>{tool.name}</span>
       {reason && <span className={styles.reason}>{reason}</span>}
     </span>
   </>;
   return (
-    <li ref={reveal} className={styles.slot} data-size={size} data-discovery-tool={dataTool}>
+    <li ref={noReveal ? undefined : reveal} className={styles.slot} data-size={size} data-discovery-tool={dataTool}>
       {renderLink(styles.card, content)}
       {add && <button type="button" className={styles.action} data-media-add="" data-state={add.state} disabled={add.state !== "idle" || add.disabled} aria-busy={add.state === "pending" || undefined}
         aria-label={add.state === "pending" ? t(`Ajout de ${tool.name} en cours`, `Adding ${tool.name}`) : add.state === "added" ? t(`${tool.name} ajouté à ma stack`, `${tool.name} added to my stack`) : t(`Ajouter ${tool.name} à ma stack`, `Add ${tool.name} to my stack`)}
@@ -66,8 +70,10 @@ export default function MediaCard({ lang, tool, image, glow, category, price, ba
 }
 
 /** The row of media cards. */
-export function MediaCards({ label, children, listRef, size = "l" }: { label: string; children: ReactNode; listRef?: React.Ref<HTMLUListElement>; size?: "l" | "s" }) {
+export function MediaCards({ label, children, listRef, size = "l", carousel = false }: { label: string; children: ReactNode; listRef?: React.Ref<HTMLUListElement>; size?: "l" | "s";
+  /** Below a tablet width the row scrolls sideways with snapping instead of stacking (a short row of featured cards). */
+  carousel?: boolean }) {
   // Two to four cards: the row's own layout (always full); more, the catalogue's grid.
   const count = Children.toArray(children).length;
-  return <ul ref={listRef} className={styles.cards} data-size={size} data-count={count >= 2 && count <= 4 ? count : undefined} data-media-cards="" aria-label={label}>{children}</ul>;
+  return <ul ref={listRef} className={styles.cards} data-size={size} data-count={count >= 2 && count <= 4 ? count : undefined} data-carousel={carousel || undefined} data-media-cards="" aria-label={label}>{children}</ul>;
 }

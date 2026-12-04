@@ -39,11 +39,6 @@
       "client": "any",
       "type": "command",
       "value": "npx skills add https://docs.stripe.com"
-    },
-    {
-      "client": "any",
-      "type": "command",
-      "value": "stripe agent setup"
     }
   ],
   "requires": {
@@ -60,6 +55,256 @@
     {
       "label": "Stripe — source consultée",
       "url": "https://docs.stripe.com/.well-known/skills/index.json"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Si tu codes ton encaissement, c'est le relecteur qui te manque : il pose les bonnes questions avant un test. Sans code de ton côté, ce n'est pas pour toi.",
+      "en": "If you code your checkout, this is the reviewer you lack: it asks the right questions before a test payment. If you do not write code, it is not for you.",
+      "source": "https://docs.stripe.com/skills.md"
+    },
+    "what": {
+      "fr": "Ton assistant de code construit tes paiements Stripe. Il suit les règles de Stripe : bon mode de paiement, abonnements, taxes, clés secrètes à l'abri.",
+      "en": "Your coding assistant builds your Stripe payments. It follows Stripe's rules: the right payment method, subscriptions, tax, secret keys kept safe."
+    },
+    "verify": {
+      "fr": "Demande à ton assistant quels skills il connaît : stripe-best-practices doit figurer dans sa réponse.",
+      "en": "Ask your assistant which skills it knows: stripe-best-practices should appear in its answer."
+    },
+    "for": {
+      "fr": "Tu hésites entre plusieurs façons d'encaisser ton premier paiement Stripe et tu veux le bon choix dès le départ.",
+      "en": "You are torn between several ways to take your first Stripe payment and want the right choice from the start."
+    },
+    "not_for": {
+      "fr": "Tu cherches les données de ton compte en production. Ce skill ne les lit pas : il faut le serveur MCP Stripe.",
+      "en": "You want live account data: this skill does not read it, the Stripe MCP server does."
+    },
+    "origin": {
+      "label": "Index des skills Stripe",
+      "url": "https://docs.stripe.com/.well-known/skills/index.json"
+    },
+    "contains": [
+      {
+        "fr": "Choisir entre Checkout Sessions et PaymentIntents selon ton cas.",
+        "en": "Choosing between Checkout Sessions and PaymentIntents for your case."
+      },
+      {
+        "fr": "Gérer les abonnements et les taxes avec les bons réglages.",
+        "en": "Handling subscriptions and tax with the right settings."
+      },
+      {
+        "fr": "Garder les clés API hors du code et des pages publiques.",
+        "en": "Keeping API keys out of code and public pages."
+      },
+      {
+        "fr": "Prévoir un environnement de test séparé avant de passer en réel.",
+        "en": "Planning a separate test environment before going live."
+      },
+      {
+        "fr": "Relier les événements Stripe avec les webhooks et OAuth.",
+        "en": "Connecting Stripe events with webhooks and OAuth."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Ne lit pas les données de compte en production : il faut pour cela le serveur MCP Stripe.",
+        "en": "Does not read live account data: that needs the Stripe MCP server."
+      },
+      {
+        "fr": "Les skills installées à la main ne se mettent pas à jour seules.",
+        "en": "Skills installed by hand do not update on their own."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Abonnements sur mon site",
+          "en": "Subscriptions on my site"
+        },
+        "ask": {
+          "fr": "Dis-moi s'il faut Checkout ou PaymentIntents pour encaisser des abonnements sur mon site, et pourquoi.",
+          "en": "Tell me whether Checkout or PaymentIntents fits subscriptions on my site, and why."
+        },
+        "gain": {
+          "fr": "Le bon outil dès le départ.",
+          "en": "The right tool from the start."
+        },
+        "source": "https://docs.stripe.com/.well-known/skills/index.json",
+        "icon": "shop"
+      },
+      {
+        "title": {
+          "fr": "Taxes sur les ventes",
+          "en": "Sales tax"
+        },
+        "ask": {
+          "fr": "Explique-moi comment activer la taxe automatique sur mon paiement, et ce qu'il faut vérifier avant.",
+          "en": "Explain how to turn on automatic tax on my payment, and what to check first."
+        },
+        "gain": {
+          "fr": "Moins de taxes oubliées.",
+          "en": "Fewer forgotten taxes."
+        },
+        "source": "https://docs.stripe.com/.well-known/skills/index.json",
+        "icon": "invoice"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Deux jeux de clés d'emblée",
+          "en": "Two key sets, right away"
+        },
+        "fr": "Garde une clé pour le test et une pour le réel, dès le départ, pour ne jamais mélanger les deux.",
+        "en": "Keep one key for testing and one for live payments from the start, so the two never mix.",
+        "source": "https://docs.stripe.com/.well-known/skills/index.json",
+        "icon": "key"
+      },
+      {
+        "title": {
+          "fr": "Décris ton modèle d'abord",
+          "en": "Describe your model first"
+        },
+        "fr": "Dis à l'assistant si tu vends un paiement unique, un abonnement ou une place de marché. Le choix d'architecture en dépend.",
+        "en": "Tell the assistant whether you sell a one-off payment, a subscription or a marketplace: the architecture choice depends on it.",
+        "source": "https://docs.stripe.com/.well-known/skills/index.json",
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Posé à la main, il vieillit",
+          "en": "Hand-installed, it ages"
+        },
+        "fr": "Installé avec npx, il ne se met pas à jour seul et peut garder des conseils dépassés.",
+        "en": "Installed with npx, it does not update on its own and may keep outdated advice.",
+        "workaround": {
+          "fr": "Lance la mise à jour de temps en temps. Ou passe par le plugin Stripe, qui se met à jour seul.",
+          "en": "Update it from time to time, or use the Stripe plugin, which keeps itself up to date."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "settings"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stripe : skills pour les agents",
+        "url": "https://docs.stripe.com/skills.md"
+      },
+      {
+        "label": "Stripe : index des skills",
+        "url": "https://docs.stripe.com/.well-known/skills/index.json"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe : tu l'ajoutes avec une commande. L'assistant l'applique quand tu lui demandes de brancher des paiements.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe: you add it with one command. The assistant applies it when you ask it to wire up payments."
+    },
+    "tagline": {
+      "fr": "Les règles de Stripe pour coder un paiement sans se tromper.",
+      "en": "Stripe's own rules for coding a payment without getting it wrong."
+    },
+    "without": {
+      "fr": "ton assistant de code devine comment brancher Stripe.",
+      "en": "your coding assistant guesses how to wire up Stripe."
+    },
+    "with": {
+      "fr": "il suit les bonnes pratiques de Stripe : la bonne API, les taxes, les clés à l'abri.",
+      "en": "it follows Stripe's best practices: the right API, tax, keys kept safe."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Stripe",
+        "en": "Published by Stripe"
+      },
+      {
+        "fr": "Il faut un outil de code comme Claude Code",
+        "en": "Needs a coding tool like Claude Code"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 2111,
+    "last_update": "2026-11-20",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/stripe-best-practices/SKILL.md",
+    "source": "https://github.com/stripe/ai/blob/main/skills/stripe-best-practices/SKILL.md",
+    "license": "MIT",
+    "lines": 80
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/stripe/ai/stripe-best-practices"
+    },
+    "repo": "stripe/ai",
+    "repo_url": "https://github.com/stripe/ai",
+    "installs": 105509,
+    "first_seen": "2026-01-21",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/stripe-best-practices/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/stripe-best-practices/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/stripe/ai/stripe-best-practices/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "stripe",
+  "layout": "directory",
+  "risk": {
+    "level": "read_only",
+    "fr": "Il guide ton assistant de code : il ne touche pas à ton compte Stripe.",
+    "en": "It guides your coding assistant: it does not touch your Stripe account."
+  },
+  "summary_points": [
+    {
+      "fr": "Il t'aide à choisir entre Checkout Sessions et PaymentIntents.",
+      "en": "It helps you choose between Checkout Sessions and PaymentIntents."
+    },
+    {
+      "fr": "Il couvre abonnements, taxes, Connect et sécurité des clés.",
+      "en": "It covers subscriptions, tax, Connect and key security."
+    },
+    {
+      "fr": "Il recommande un environnement de test séparé et des clés restreintes.",
+      "en": "It recommends a separate test environment and restricted keys."
     }
   ]
 }

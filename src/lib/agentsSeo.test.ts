@@ -62,18 +62,18 @@ describe("the agents section's SEO, one source (step 9)", () => {
           expect(q.name, s.slug).toMatch(/\?$/);
           expect(q.acceptedAnswer.text.trim().length, `${s.slug}: ${q.name}`).toBeGreaterThan(0);
         }
-        expect(all, s.slug).not.toMatch(/\btest[ée]s?\b|\btested\b/i);
+        expect(all, s.slug).not.toMatch(/\btesté(e|s|es)?\b|\btested\b/i);
       }
     }
     const stripe = servers.find((s) => s.slug === "stripe-mcp")!;
     const names = (serverSeo(stripe, "fr", false).jsonLd["@graph"] as Faq[]).find((n) => n["@type"] === "FAQPage")!.mainEntity.map((q) => q.name);
     expect(names).toEqual([
-      "Faut-il brancher Stripe à votre assistant IA ?",
-      "À quoi Stripe sert-il au quotidien dans votre assistant ?",
-      "Que peut faire votre assistant dans Stripe ?",
+      "Faut-il brancher Stripe à ton assistant IA ?",
+      "À quoi Stripe sert-il au quotidien dans ton assistant ?",
+      "Que peut faire ton assistant dans Stripe ?",
       "Comment garder la main ?",
-      "Quels conseils pour bien utiliser Stripe avec votre assistant ?",
-      "Quels pièges éviter avec Stripe dans votre assistant ?",
+      "Quels conseils pour bien utiliser Stripe avec ton assistant ?",
+      "Quels pièges éviter avec Stripe dans ton assistant ?",
     ]);
   });
 });

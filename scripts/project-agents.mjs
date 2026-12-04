@@ -15,7 +15,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import { validateMcpSheet, validateNeeds, validateRecipes, validateSkillSheet } from "./lib/agent-access.mjs";
+import { validateMcpSheet, validateNeeds, validateRecipes, validateAiStacks, validateCardLines, validateSkillGuides, validateSkillKits, validateSkillSheet, safetyLevel } from "./lib/agent-access.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const CHECK = process.argv.includes("--check");
@@ -28,6 +28,10 @@ const catalogSlugs = new Set(tools.map((t) => t.slug || t.id));
 const serverSlugs = new Set(servers.map((s) => s.slug));
 const skillSlugs = new Set(skills.map((s) => s.slug));
 const needsTable = JSON.parse(fs.readFileSync(path.join(ROOT, "research/agents/needs.json"), "utf8"));
+const guidesTable = JSON.parse(fs.readFileSync(path.join(ROOT, "research/agents/skill-guides.json"), "utf8"));
+const kitsTable = JSON.parse(fs.readFileSync(path.join(ROOT, "research/agents/skill-kits.json"), "utf8"));
+const aiStacksTable = JSON.parse(fs.readFileSync(path.join(ROOT, "research/agents/ai-stacks.json"), "utf8"));
+const cardLinesTable = JSON.parse(fs.readFileSync(path.join(ROOT, "research/agents/card-lines.json"), "utf8"));
 const recipesTable = JSON.parse(fs.readFileSync(path.join(ROOT, "research/agents/recipes.json"), "utf8"));
 // How many of the catalogue's stacks hold each tool (step 8, 18/11): the hub's « À la une » order.
 const catalogStacks = JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/stacks-catalog-index.json"), "utf8")).stacks;
@@ -38,7 +42,12 @@ const errors = [
   ...skills.flatMap((s) => validateSkillSheet(s, { catalogSlugs, serverSlugs })),
   ...validateNeeds(needsTable, servers),
   ...validateRecipes(recipesTable, servers),
+  ...validateSkillGuides(guidesTable, skills, serverSlugs),
+  ...validateSkillKits(kitsTable, skills, serverSlugs),
+  ...validateAiStacks(aiStacksTable, servers, skills),
+  ...validateCardLines(cardLinesTable, servers, skills),
 ];
+for (const skill of skills) if (skill.skill_md && !fs.existsSync(path.join(ROOT, "public", skill.skill_md.path))) errors.push(`${skill.slug} : skill_md absent de public/`);
 for (const server of servers) for (const skill of skills.filter((k) => k.server === server.slug)) {
   if (!(server.skills ?? []).includes(skill.slug)) errors.push(`${server.slug} : ne liste pas son skill ${skill.slug}`);
 }
@@ -63,7 +72,9 @@ const kindsOf = (s) => KINDS.filter((k) => (s.capabilities ?? []).some((c) => c.
 const mcpIndex = servers.map((s) => ({
   slug: s.slug, name: s.name, publisher: s.publisher, host_tool: s.host_tool, ...(hostName(s.host_tool) ? { host_name: hostName(s.host_tool) } : {}), category: s.category, summary: s.summary, ...(s.card ? { card: s.card } : {}),
   ...(s.status ? { status: s.status } : {}), ...(s.transport ? { transport: s.transport } : {}), ...(s.auth ? { auth: s.auth } : {}),
-  ...(s.access ? { access: s.access } : {}), plan: s.plan, kinds: kindsOf(s),
+  ...(s.access ? { access: s.access } : {}),
+  // The access is shown only when the sheet's tools agree with it (R4): a server with no tool list, or whose tools say otherwise, is not asserted.
+  access_checked: (s.tools ?? []).length > 0 && ((s.access === "read_write") === (s.tools ?? []).some((t) => ["write", "delete", "send", "pay"].includes(t.kind))), plan: s.plan, kinds: kindsOf(s),
   // The risk said in words follows the capability lines shown on the sheet; the tools only when there are none.
   capability_kinds: s.capabilities?.length ? KINDS.filter((k) => s.capabilities.some((c) => c.kind === k)) : kindsOf(s),
   one_click: [...new Set((s.setup ?? []).filter((w) => ONE_CLICK.includes(w.how) && w.assistant !== "other").map((w) => w.assistant))],
@@ -74,7 +85,14 @@ const skillsIndex = skills.map((k) => ({
   slug: k.slug, name: k.name, publisher: k.publisher, host_tool: k.host_tool, server: k.server, category: k.category,
   summary: k.summary, agents: k.agents, verified_on: k.verified_on, ...(k.display_name ? { display_name: k.display_name } : {}),
   // Usable without a coding tool: nothing to install, it ships with the connected server (step 5, 17/11; forEveryone in src/lib/agents.ts).
-  everyone: !(k.install ?? []).length,
+  ...(k.provenance ? { provenance: k.provenance } : {}), ...(k.works_with ? { works_with: k.works_with } : {}), ...(k.setup_minutes ? { setup_minutes: k.setup_minutes } : {}), ...(k.risk ? { risk: k.risk } : {}),
+  everyone: k.audience === "everyone" || !(k.install ?? []).length,
+  // Shown by default on /skills and /skills/all (26/11/2026): nothing to install AND read by the script. An unanalysed skill waits behind the
+  // « Pour développeurs » filter until it is (notion-skills and the two Zapier skills ship with their server: no SKILL.md to read).
+  listed: (k.audience === "everyone" || !(k.install ?? []).length) && Boolean(k.analysis),
+  // Nothing to install at all (it ships with the server) versus steps a non-developer follows.
+  installless: !(k.install ?? []).length,
+  ...(safetyLevel(k.analysis, k.metrics?.audits) ? { safety: safetyLevel(k.analysis, k.metrics?.audits) } : {}), ...(k.advice ? { for: k.advice.for, tagline: k.advice.tagline, recommended: true } : {}), checked_on: k.checked_on ?? k.verified_on,
 }));
 
 const bySlug = new Map(servers.map((s) => [s.slug, s]));
@@ -82,8 +100,11 @@ const needs = (needsTable.needs ?? []).filter((need) => bySlug.get(need.server)?
   id: need.id, fr: need.fr, en: need.en, server: need.server, example: bySlug.get(need.server).examples[need.example], also: need.also ?? [],
 }));
 // The tool page's gateway says one request and our view: only those travel to its bundle.
-const advice = Object.fromEntries(servers.filter((s) => s.examples || s.for).map((s) => [s.slug, {
+// For the tool pages (R3, 20/11/2026): the freelancer's verdict and the first situation travel with the server, so the
+// « Avec votre assistant » card says what the sheet says, without loading the whole catalogue.
+const advice = Object.fromEntries(servers.filter((s) => s.examples || s.for || s.advice).map((s) => [s.slug, {
   ...(s.examples ? { examples: s.examples.slice(0, 1) } : {}), ...(s.for ? { for: s.for } : {}),
+  ...(s.advice ? { verdict: { fr: s.advice.verdict.fr, en: s.advice.verdict.en }, situation: s.advice.situations[0] } : {}),
 }]));
 
 // A recipe travels with each side's host tool and the gravest consequence of the tools it uses there (not the server's).
@@ -104,6 +125,11 @@ const outputs = {
   "src/data/agents/needs.json": needs,
   "src/data/agents/advice.json": advice,
   "src/data/agents/recipes.json": recipes,
+  // R4 (26/11/2026): the skills' needs and vendor guides; the pages read the skills themselves in catalog.json.
+  "src/data/agents/guides.json": guidesTable,
+  "src/data/agents/kits.json": kitsTable,
+  "src/data/agents/ai_stacks.json": aiStacksTable,
+  "src/data/agents/card_lines.json": cardLinesTable,
   "src/data/agents/checked_none.json": tools.filter((t) => t.agentAccess?.mcp === "none").map((t) => t.slug || t.id).sort(),
 };
 for (const error of errors) console.log(`✗ ${error}`);

@@ -11,8 +11,8 @@
     "en": "Understand and debug a scenario run."
   },
   "use_case": {
-    "fr": "Lance, active et désactive des scénarios, examine et débogue leurs exécutions, et enquête sur un webhook.",
-    "en": "Runs, activates and deactivates scenarios, reviews and debugs their executions, and investigates a webhook."
+    "fr": "Lance, active et désactive des scénarios. Examine et débogue leurs exécutions, et cherche pourquoi un scénario sur appel extérieur ne reçoit rien.",
+    "en": "Runs, activates and deactivates scenarios. Reviews and debugs their executions, and looks into why a scenario waiting for an outside call receives nothing."
   },
   "example": {
     "fr": "Pourquoi mon scénario d'hier a-t-il échoué ? Montre-moi l'erreur.",
@@ -57,6 +57,248 @@
     {
       "label": "Make — source consultée",
       "url": "https://github.com/integromat/make-skills"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 181,
+    "last_update": "2026-12-01",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/make-scenario-operations/SKILL.md",
+    "source": "https://github.com/integromat/make-skills/blob/main/skills/make-scenario-operations/SKILL.md",
+    "license": "MIT",
+    "lines": 91
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/integromat/make-skills/make-scenario-operations"
+    },
+    "repo": "integromat/make-skills",
+    "repo_url": "https://github.com/integromat/make-skills",
+    "installs": 72,
+    "first_seen": "2026-10-07",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/integromat/make-skills/make-scenario-operations/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/integromat/make-skills/make-scenario-operations/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "fail",
+        "url": "https://www.skills.sh/integromat/make-skills/make-scenario-operations/security/snyk"
+      }
+    ]
+  },
+  "display_name": {
+    "fr": "Lancer et déboguer tes scénarios Make",
+    "en": "Run and debug your Make scenarios"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "make",
+  "layout": "directory",
+  "audience": "everyone",
+  "risk": {
+    "level": "network",
+    "fr": "Il peut lancer, activer ou désactiver un scénario : ces actions ont de vrais effets.",
+    "en": "It can run, activate or deactivate a scenario: these actions have real effects."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Quand un scénario plante, on veut savoir où et pourquoi. Ce skill guide ton assistant du lancement jusqu'au détail de l'erreur.",
+      "en": "When a scenario fails, you want to know where and why. This skill guides your assistant from the launch down to the error detail.",
+      "source": "https://skills.make.com/"
+    },
+    "what": {
+      "fr": "L'assistant lance, active ou désactive un scénario, puis examine ses exécutions et le détail d'un échec. Il cherche aussi pourquoi un appel extérieur attendu n'arrive pas.",
+      "en": "The assistant runs, activates or deactivates a scenario, then examines its executions and a failure in detail. It also looks into why an expected outside call never arrives."
+    },
+    "verify": {
+      "fr": "Demande pourquoi ton dernier scénario a échoué. Il doit remonter l'exécution et te montrer le module en cause.",
+      "en": "Ask why your last scenario failed. It should trace the execution and show you the module at fault."
+    },
+    "for": {
+      "fr": "Tu as un scénario qui échoue, ou tu veux le lancer et l'activer sans quitter la conversation.",
+      "en": "You have a scenario that fails, or want to run and activate it without leaving the chat."
+    },
+    "not_for": {
+      "fr": "Tu veux créer ou modifier un scénario : le skill de construction est fait pour cela.",
+      "en": "You want to create or edit a scenario: the building skill is for that."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Make : skills/make-scenario-operations",
+      "url": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-operations"
+    },
+    "contains": [
+      {
+        "fr": "Lancer un scénario selon son type de déclencheur.",
+        "en": "Running a scenario according to its trigger type."
+      },
+      {
+        "fr": "Activer ou désactiver un scénario.",
+        "en": "Switching a scenario on or off."
+      },
+      {
+        "fr": "Examiner une exécution et descendre module par module.",
+        "en": "Examining an execution and drilling down module by module."
+      },
+      {
+        "fr": "Enquêter quand un scénario attend un appel extérieur qui n'arrive pas.",
+        "en": "Investigating when a scenario waits for an outside call that never comes."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Quand le scénario attend un appel extérieur, rien ne s'exécute : il faut déclencher un vrai appel.",
+        "en": "When the scenario waits for an outside call, nothing runs: a real call has to be triggered."
+      },
+      {
+        "fr": "Un nouveau scénario démarre inactif : il faut l'activer.",
+        "en": "A new scenario starts inactive: it must be activated."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Un scénario en erreur",
+          "en": "A scenario in error"
+        },
+        "ask": {
+          "fr": "Trouve pourquoi mon scénario de relance a échoué hier et montre-moi le module en cause.",
+          "en": "Find out why my reminder scenario failed yesterday and show me the module at fault."
+        },
+        "gain": {
+          "fr": "La cause, pas seulement le symptôme.",
+          "en": "The cause, not only the symptom."
+        },
+        "source": "https://skills.make.com/",
+        "icon": "task"
+      },
+      {
+        "title": {
+          "fr": "Un appel qui n'arrive pas",
+          "en": "A call that never arrives"
+        },
+        "ask": {
+          "fr": "Mon scénario attend un appel extérieur et ne reçoit rien. Aide-moi à comprendre pourquoi.",
+          "en": "My scenario waits for an outside call and receives nothing. Help me work out why."
+        },
+        "gain": {
+          "fr": "Un blocage levé plus vite.",
+          "en": "A blockage cleared sooner."
+        },
+        "source": "https://skills.make.com/",
+        "icon": "link"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Lance après avoir relu",
+          "en": "Run after reading"
+        },
+        "fr": "Un lancement agit pour de vrai sur tes applications : relis le scénario avant.",
+        "en": "A run acts for real on your apps: read the scenario first.",
+        "source": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-operations",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Le scénario ne s'active pas ?",
+          "en": "The scenario will not activate?"
+        },
+        "fr": "Un refus d'activation vient presque toujours d'un module mal configuré.",
+        "en": "An activation refusal almost always comes from a misconfigured module.",
+        "workaround": {
+          "fr": "Demande la liste des problèmes par module, puis corrige-les avant de réessayer.",
+          "en": "Ask for the issues per module, then fix them before retrying."
+        },
+        "source": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-operations",
+        "icon": "blocked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Make : skills",
+        "url": "https://skills.make.com/"
+      },
+      {
+        "label": "Make : dépôt du skill",
+        "url": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-operations"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant relit avant de travailler. Celui-ci vient de Make. Il couvre ce qui se passe une fois le scénario créé.",
+      "en": "A skill is a guide your assistant rereads before it works. This one comes from Make. It covers what happens once the scenario exists."
+    },
+    "tagline": {
+      "fr": "Lancer et comprendre les échecs.",
+      "en": "Run it and understand the failures."
+    },
+    "without": {
+      "fr": "tu fouilles l'historique à la main pour trouver l'erreur.",
+      "en": "you dig through history by hand to find the error."
+    },
+    "with": {
+      "fr": "l'assistant suit l'exécution jusqu'au module fautif.",
+      "en": "the assistant follows the execution to the faulty module."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Make",
+        "en": "Published by Make"
+      },
+      {
+        "fr": "Il faut un compte Make et le serveur MCP",
+        "en": "Needs a Make account and the MCP server"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il lance, active ou désactive un scénario.",
+      "en": "It runs, activates or deactivates a scenario."
+    },
+    {
+      "fr": "Il examine les exécutions jusqu'au module en cause.",
+      "en": "It examines executions down to the module at fault."
+    },
+    {
+      "fr": "Il enquête quand un appel extérieur n'arrive pas.",
+      "en": "It investigates when an outside call never arrives."
     }
   ]
 }

@@ -239,6 +239,19 @@
   gap: var(--tt-space-4);
 }
 
+.sectionAction {
+  position: relative;
+  flex: none;
+  white-space: nowrap;
+}
+
+/* The words are 20 high: the hit area is 44. */
+.sectionAction::before {
+  content: "";
+  position: absolute;
+  inset: calc(-1 * var(--tt-space-3)) calc(-1 * var(--tt-space-2));
+}
+
 .sectionTitle {
   margin: 0;
   color: var(--tt-ink);
@@ -932,3 +945,14 @@
   min-height: var(--tt-caption-reason);
 }
 
+
+/* A section's title and its one sentence form one group: 8 between them, the section's 24 before the list. */
+.sectionIntro {
+  display: grid;
+  gap: var(--tt-space-2);
+}
+
+.sectionLead {
+  composes: text from "../atoms.module.css";
+  margin: 0;
+}

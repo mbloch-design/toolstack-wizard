@@ -212,10 +212,20 @@ export const SITUATION_SCENES = [
 ];
 /** A tip's or a pitfall's own pictogram (19/11, « une variance de picto »), from a closed list drawn in AgentSheet. */
 const ADVICE_ICONS = ["title", "database", "approve", "suggest", "click", "guest", "slow", "limit", "rights", "brief", "refine", "copy", "brand", "settings", "draft", "credits", "link", "admin", "sandbox", "amount", "key", "mail", "invoice", "confirm", "blocked", "session"];
-const SHEET_KEYS = new Set(["slug", "name", "publisher", "official", "host_tool", "category", "summary", "card", "meta_description", "examples", "for", "not_for", "control", "plan_words", "first_requests", "troubleshoot", "verified_on", "status", "transport", "auth", "access", "plan", "plan_note", "capabilities", "setup", "safeguards", "tools", "tools_note", "install", "clients", "skills", "note", "claude_directory", "docs_url", "sources", "advice"]);
-const SKILL_KEYS = new Set(["slug", "name", "publisher", "official", "host_tool", "server", "category", "summary", "agents", "install", "requires", "verified_on", "status", "docs_url", "sources",
+const SHEET_KEYS = new Set(["slug", "name", "publisher", "official", "host_tool", "category", "summary", "card", "meta_description", "examples", "for", "not_for", "control", "permissions", "tech_notes", "plan_words", "first_requests", "troubleshoot", "verified_on", "status", "transport", "auth", "access", "plan", "plan_note", "capabilities", "setup", "safeguards", "tools", "tools_note", "install", "clients", "skills", "note", "claude_directory", "docs_url", "sources", "advice"]);
+const SKILL_KEYS = new Set(["linked_tool", "slug", "name", "publisher", "official", "host_tool", "server", "category", "summary", "agents", "install", "requires", "verified_on", "status", "docs_url", "sources",
   // Step 9 (18/11/2026), from the vendors' pages: what it does for you, a request to try, the search snippet, a readable name.
-  "use_case", "example", "meta_description", "display_name"]);
+  "use_case", "example", "meta_description", "display_name",
+  // R4 (25/11/2026): the lighter freelancer's advice, a verdict, one or two situations, two or three tips.
+  "advice", "audience",
+  // R4 v3 (26/11/2026): the five decision cues.
+  "provenance", "works_with", "setup_minutes", "risk", "checked_on",
+  // The complete sheet (26/11/2026): ToolTrim's script analysis, signs of life, where it installs, the SKILL.md we may show.
+  "analysis", "vitality", "install_where", "skill_md",
+  // A sheet laid out like the directories (26/11/2026): chips, a step-by-step install card per assistant.
+  "layout", "tags", "install_guide",
+  // The reference sheet (26/11/2026, skills.sh): public figures with their source and date, and four points of ours before the SKILL.md.
+  "metrics", "summary_points", "cost_note"]);
 const isPair = (value) => value && isText(value.fr) && isText(value.en);
 
 function validateInstall(rows, at, errors) {
@@ -249,6 +259,13 @@ export function validateMcpSheet(sheet, { catalogSlugs, skillSlugs } = {}) {
   // Step 1 of the product analysis (17/11): gestures to stay in control, the plan in plain words, first requests,
   // what to check when it fails. Each from the vendor's documentation; absent rather than empty.
   if ("troubleshoot" in (sheet || {}) && (!Array.isArray(sheet.troubleshoot) || !sheet.troubleshoot.length || !sheet.troubleshoot.every(isPair))) errors.push(`${at} : troubleshoot, phrases fr/en`);
+  // Technical notes (R4): sentences for the folded technical details, never in the text everyone reads.
+  if ("tech_notes" in (sheet || {}) && (!Array.isArray(sheet.tech_notes) || !sheet.tech_notes.length || !sheet.tech_notes.every(isPair))) errors.push(`${at} : tech_notes, phrases fr/en`);
+  // One template for every server (R4, 03/12/2026): the permissions table is required, there is no other layout.
+  if (!("permissions" in (sheet || {}))) errors.push(`${at} : permissions requis (le tableau des autorisations est le seul gabarit)`);
+  // The permissions table (R4, lot 15): one row per kind of action, an example in plain words.
+  if ("permissions" in (sheet || {}) && (!Array.isArray(sheet.permissions) || !sheet.permissions.length
+    || !sheet.permissions.every((row) => ["read", "write", "delete", "send", "pay"].includes(row?.kind) && isPair(row?.examples)))) errors.push(`${at} : permissions, [{ kind, examples fr/en }]`);
   // A safeguard: a short title, an icon of a closed set, a sentence (« Vos garde-fous », 17/11).
   const CONTROL_ICONS = ["account", "admin", "cut", "confirm", "limit", "read", "cost", "log"];
   if ("control" in (sheet || {}) && (!Array.isArray(sheet.control) || !sheet.control.length
@@ -279,7 +296,7 @@ export function validateMcpSheet(sheet, { catalogSlugs, skillSlugs } = {}) {
     for (const x of a?.situations ?? []) if (x?.scene !== undefined && !SITUATION_SCENES.includes(x.scene)) errors.push(`${at} : advice.situations, scène hors liste (${x.scene}), parmi ${SITUATION_SCENES.join(", ")}`);
     if (!Array.isArray(a?.situations) || a.situations.length < 2 || a.situations.length > 3
       || !a.situations.every((x) => isPair(x?.title) && isPair(x?.ask) && isPair(x?.gain) && isUrl(x?.source) && SITUATION_ICONS.includes(x?.icon))) errors.push(`${at} : advice.situations, 2 ou 3 (titre, demande, gain, source, icône parmi ${SITUATION_ICONS.join(", ")})`);
-    if (!Array.isArray(a?.tips) || a.tips.length < 3 || a.tips.length > 5 || !a.tips.every((x) => isPair(x) && sourced(x))) errors.push(`${at} : advice.tips, 3 à 5 conseils fr/en sourcés`);
+    if (!Array.isArray(a?.tips) || a.tips.length > 3 || !a.tips.every((x) => isPair(x) && sourced(x))) errors.push(`${at} : advice.tips, 0 à 3 conseils fr/en sourcés`);
     if (!Array.isArray(a?.pitfalls) || a.pitfalls.length < 2 || a.pitfalls.length > 4
       || !a.pitfalls.every((x) => isPair(x) && sourced(x) && (x.workaround === undefined || isPair(x.workaround)))) errors.push(`${at} : advice.pitfalls, 2 à 4 pièges fr/en sourcés`);
     if (!Array.isArray(a?.sources) || !a.sources.length || !a.sources.every((x) => isText(x?.label) && isUrl(x?.url))) errors.push(`${at} : advice.sources requises`);
@@ -318,6 +335,42 @@ export function validateSkillSheet(skill, { catalogSlugs, serverSlugs } = {}) {
   if (skill?.official !== true) errors.push(`${at} : seuls les skills officiels entrent`);
   if (!isPair(skill?.summary)) errors.push(`${at} : summary fr/en requis`);
   if (skill?.requires && !isPair(skill.requires)) errors.push(`${at} : requires fr/en`);
+  // A skill with install steps that a non-developer still follows (Claude's settings): audience "everyone".
+  if ("audience" in (skill || {}) && skill.audience !== "everyone") errors.push(`${at} : audience, « everyone » ou absent`);
+  // The five cues of a card (R4 v3): where it comes from, what it works with, minutes to set it up, the risk in plain words, our check.
+  if ("provenance" in (skill || {}) && !["official", "vendor", "community"].includes(skill.provenance)) errors.push(`${at} : provenance, official, vendor ou community`);
+  if ("works_with" in (skill || {}) && (!Array.isArray(skill.works_with) || !skill.works_with.length || !skill.works_with.every((x) => ["claude_web", "chatgpt", "code_tool"].includes(x)))) errors.push(`${at} : works_with, parmi claude_web, chatgpt, code_tool`);
+  if ("setup_minutes" in (skill || {}) && !(Number.isInteger(skill.setup_minutes) && skill.setup_minutes >= 1 && skill.setup_minutes <= 30)) errors.push(`${at} : setup_minutes, entier de 1 à 30`);
+  if ("risk" in (skill || {}) && (!["read_only", "runs_code", "network"].includes(skill.risk?.level) || !isPair(skill.risk))) errors.push(`${at} : risk (level read_only, runs_code ou network, phrase fr/en)`);
+  if ("checked_on" in (skill || {}) && !DATE.test(skill.checked_on || "")) errors.push(`${at} : checked_on, date`);
+  if ("analysis" in (skill || {})) {
+    const a = skill.analysis, names = (x) => Array.isArray(x) && x.every(isText);
+    if (a && ("score" in a || "grade" in a) && (!Number.isInteger(a.score) || a.score < 0 || a.score > 100 || !["A", "B", "C", "D"].includes(a.grade))) errors.push(`${at} : analysis.score entier de 0 à 100 et grade A à D`);
+    if (!DATE.test(a?.checked_on || "") || !names(a?.scripts) || !names(a?.packages) || !names(a?.network) || !isText(a?.license?.id) || typeof a?.license?.redistribute !== "boolean") errors.push(`${at} : analysis (checked_on, scripts, packages, network, license {id, redistribute})`);
+  }
+  if ("vitality" in (skill || {}) && !(Number.isInteger(skill.vitality?.stars) && skill.vitality.stars >= 0 && DATE.test(skill.vitality?.last_update || "") && DATE.test(skill.vitality?.read_on || ""))) errors.push(`${at} : vitality (stars, last_update, read_on)`);
+  if ("layout" in (skill || {}) && skill.layout !== "directory") errors.push(`${at} : layout, « directory » ou absent`);
+  if ("tags" in (skill || {}) && (!Array.isArray(skill.tags) || !skill.tags.every(isPair))) errors.push(`${at} : tags fr/en`);
+  if ("metrics" in (skill || {})) {
+    const m = skill.metrics, url = /^https:\/\/www\.skills\.sh\/[\w.-]+\/[\w.-]+\/[\w.:-]+$/; // the third segment may hold a colon: Webflow's CLI skills are named « webflow-cli:cloud » on skills.sh
+    if (!(DATE.test(m?.read_on || "") && url.test(m?.source?.url || "") && isText(m?.repo) && /^https:\/\/github\.com\//.test(m?.repo_url || "") && Number.isInteger(m?.installs) && m.installs >= 0 && DATE.test(m?.first_seen || "")
+      && Array.isArray(m?.audits) && m.audits.every((x) => isText(x?.name) && ["pass", "warn", "fail"].includes(x?.result) && /^https:\/\/www\.skills\.sh\/[\w.-]+\/[\w.-]+\/[\w.-]+\/security\/(agent-trust-hub|socket|snyk)$/.test(x?.url || "") && (!("reason" in x) || isPair(x.reason)) && (!("audited_on" in x) || DATE.test(x.audited_on))))) errors.push(`${at} : metrics (read_on, source skills.sh, repo, repo_url, installs, first_seen, audits pass|warn|fail)`);
+  }
+  if ("summary_points" in (skill || {}) && !(Array.isArray(skill.summary_points) && skill.summary_points.length >= 3 && skill.summary_points.length <= 4 && skill.summary_points.every((x) => isPair(x) && x.fr.length <= 170 && x.en.length <= 170))) errors.push(`${at} : summary_points (3 ou 4 phrases fr/en de 170 signes au plus)`);
+  if ("install_guide" in (skill || {})) {
+    const g = skill.install_guide, mode = (x) => isText(x?.command) && !/\n/.test(x.command) && isPair(x?.where);
+    if (!(Array.isArray(g?.claude_web?.steps) && g.claude_web.steps.length >= 2 && g.claude_web.steps.every(isPair)) || !mode(g?.code?.project) || !mode(g?.code?.global) || !mode(g?.code?.once)) errors.push(`${at} : install_guide (claude_web.steps ; code.project, code.global, code.once : commande sur une ligne et phrase « où » fr/en)`);
+    if ("prompt" in (g?.code || {}) && !(isPair(g.code.prompt?.text) && isPair(g.code.prompt?.where) && !/\n/.test(g.code.prompt.text.fr))) errors.push(`${at} : install_guide.code.prompt (text et where fr/en, le prompt tient sur une ligne)`);
+  }
+  if ("install_where" in (skill || {}) && !isPair(skill.install_where)) errors.push(`${at} : install_where fr/en`);
+  // The SKILL.md is shown and copied only when the licence lets anyone redistribute it.
+  if ("skill_md" in (skill || {})) {
+    const m = skill.skill_md;
+    if (m?.zip && !(/^\/skill-files\/[\w-]+\/[\w-]+\.zip$/.test(m.zip.path || "") && Number.isInteger(m.zip.bytes))) errors.push(`${at} : skill_md.zip (path, bytes)`);
+    if (!/^\/skill-files\/[\w-]+\/SKILL\.md$/.test(m?.path || "") || !isUrl(m?.source) || !isText(m?.license)) errors.push(`${at} : skill_md (path, source, license)`);
+    if (skill.analysis?.license?.redistribute !== true) errors.push(`${at} : skill_md sans licence qui permet la redistribution`);
+  }
+  if (skill?.provenance === "community" && !("risk" in skill)) errors.push(`${at} : un skill communautaire dit son risque`);
   if ("status" in (skill || {}) && !AGENT_VOCAB.status.includes(skill.status)) errors.push(`${at} : status hors vocabulaire`);
   if (!DATE.test(skill?.verified_on || "")) errors.push(`${at} : verified_on requis`);
   if (!Array.isArray(skill?.agents) || !skill.agents.length) errors.push(`${at} : agents attestés requis`);
@@ -330,6 +383,170 @@ export function validateSkillSheet(skill, { catalogSlugs, serverSlugs } = {}) {
   if ("example" in (skill || {}) && (!isPair(skill.example) || [skill.example.fr, skill.example.en].some((text) => text.length > 120 || /[«»“”"]/.test(text)))) errors.push(`${at} : example fr/en, 120 signes au plus, sans guillemets`);
   if ("meta_description" in (skill || {}) && (!isPair(skill.meta_description) || [skill.meta_description.fr, skill.meta_description.en].some((text) => text.length < 120 || text.length > 155))) errors.push(`${at} : meta_description fr/en, de 120 à 155 signes`);
   if ("display_name" in (skill || {}) && !isPair(skill.display_name)) errors.push(`${at} : display_name fr/en`);
+  if ("advice" in (skill || {})) errors.push(...validateSkillAdvice(skill.advice, at));
+  return errors;
+}
+
+const words = (text) => String(text).trim().split(/\s+/).length;
+
+/**
+ * R4: the skills' advice, a sheet of its own (26/11/2026): what it is, where it comes from, how to have it, two situations,
+ * what it contains and does not do, tips and pitfalls with their way around, our view. Every cited source is listed in advice.sources.
+ */
+function validateSkillAdvice(a, at) {
+  const errors = [];
+  const sourced = (item) => isUrl(item?.source);
+  if (!a || !isPair(a.verdict) || !isUrl(a.verdict.source)) errors.push(`${at} : advice.verdict fr/en et sa source`);
+  // The header (26/11/2026): a benefit line, a before/after in two lines, three short markers (what it is, what it takes, the install).
+  for (const key of ["tagline", "without", "with"]) if (!isPair(a?.[key])) errors.push(`${at} : advice.${key} fr/en (en-tête)`);
+  if (!Array.isArray(a?.facts) || a.facts.length !== 3 || !a.facts.every((x) => isPair(x) && [x.fr, x.en].every((text) => text.length <= 45)))
+    errors.push(`${at} : advice.facts, 3 repères fr/en de 45 signes au plus (de quoi il s'agit, ce qu'il faut, l'installation)`);
+  if (!isPair(a?.what)) errors.push(`${at} : advice.what fr/en (ce que fait le skill)`);
+  if (!isPair(a?.intro)) errors.push(`${at} : advice.intro fr/en (« C'est quoi, ce skill ? », en mots simples)`);
+  if (!isPair(a?.verify)) errors.push(`${at} : advice.verify fr/en (comment vérifier qu'il est actif)`);
+  if (!isPair(a?.for) || !isPair(a?.not_for)) errors.push(`${at} : advice.for et advice.not_for fr/en (notre avis)`);
+  if (!isText(a?.origin?.label) || !isUrl(a?.origin?.url)) errors.push(`${at} : advice.origin (label et url de la page ou du dépôt d'origine)`);
+  if (!Array.isArray(a?.contains) || a.contains.length < 3 || a.contains.length > 5 || !a.contains.every(isPair)) errors.push(`${at} : advice.contains, 3 à 5 points fr/en`);
+  if (!Array.isArray(a?.limits) || a.limits.length < 1 || a.limits.length > 2 || !a.limits.every(isPair)) errors.push(`${at} : advice.limits, 1 ou 2 points fr/en`);
+  if (!Array.isArray(a?.situations) || a.situations.length < 2 || a.situations.length > 3
+    || !a.situations.every((x) => isPair(x?.title) && isPair(x?.ask) && isPair(x?.gain) && sourced(x) && SITUATION_ICONS.includes(x?.icon)
+      && [x.title.fr, x.title.en].every((text) => text.length <= 60) && [x.gain.fr, x.gain.en].every((text) => words(text) <= 8)))
+    errors.push(`${at} : advice.situations, 2 ou 3 (titre sur une ligne, gain de 8 mots au plus, demande, source, icône parmi ${SITUATION_ICONS.join(", ")})`);
+  const tipOk = (x) => isPair(x) && sourced(x) && isPair(x.title) && [x.title.fr, x.title.en].every((text) => words(text) <= 6) && ADVICE_ICONS.includes(x.icon);
+  if (!Array.isArray(a?.tips) || a.tips.length > 3 || !a.tips.every(tipOk))
+    errors.push(`${at} : advice.tips, 0 à 3 conseils fr/en sourcés (titre de 6 mots au plus, icône parmi ${ADVICE_ICONS.join(", ")})`);
+  if (!Array.isArray(a?.pitfalls) || a.pitfalls.length < 1 || a.pitfalls.length > 2 || !a.pitfalls.every((x) => tipOk(x) && isPair(x.workaround)))
+    errors.push(`${at} : advice.pitfalls, 1 ou 2 pièges fr/en sourcés, avec leur parade (workaround fr/en)`);
+  if (!Array.isArray(a?.sources) || !a.sources.length || !a.sources.every((x) => isText(x?.label) && isUrl(x?.url))) errors.push(`${at} : advice.sources requises`);
+  const listed = new Set((a?.sources ?? []).map((x) => x.url));
+  for (const url of [a?.verdict?.source, a?.origin?.url, ...(a?.situations ?? []).map((x) => x.source), ...(a?.tips ?? []).map((x) => x.source), ...(a?.pitfalls ?? []).map((x) => x.source)])
+    if (url && !listed.has(url)) errors.push(`${at} : advice, source non listée ${url}`);
+  return errors;
+}
+
+/**
+ * R4 (26/11/2026): the skills' guides. Five needs (a ready one lists two or three skills, each with a full advice), and a guide
+ * per vendor whose groups cover every skill of that vendor exactly once, each group saying whether it takes code.
+ */
+/**
+ * R4 (26/11/2026): the AI stacks. A concrete need, two to four elements each a skill or a server of ours, the setup time, the
+ * cost and the trap to avoid. A fact we do not have is written « à vérifier », never invented.
+ */
+export function validateAiStacks(table, servers, skills) {
+  const errors = [];
+  const serverSlugs = new Set(servers.map((s) => s.slug)), skillSlugs = new Set(skills.map((s) => s.slug));
+  const ids = new Set();
+  for (const stack of table?.stacks ?? []) {
+    const at = `stack IA ${stack?.id ?? "?"}`;
+    if (!/^[a-z-]+$/.test(stack?.id || "") || ids.has(stack.id)) errors.push(`${at} : id unique requis`);
+    ids.add(stack?.id);
+    for (const key of ["need", "pitfall"]) if (!isPair(stack?.[key])) errors.push(`${at} : ${key} fr/en`);
+    // Setup time and cost are shown only when sourced: absent otherwise, never « à vérifier ».
+    for (const key of ["setup", "cost"]) if (key in (stack || {}) && (!isPair(stack[key]) || /à vérifier|to check/i.test(stack[key].fr + stack[key].en))) errors.push(`${at} : ${key} sourcé ou absent`);
+    if (!Array.isArray(stack?.items) || stack.items.length < 2 || stack.items.length > 4) errors.push(`${at} : 2 à 4 éléments`);
+    for (const item of stack?.items ?? []) {
+      const known = item?.type === "mcp" ? serverSlugs.has(item.slug) : item?.type === "skill" ? skillSlugs.has(item.slug) : false;
+      if (!known) errors.push(`${at} : élément inconnu (${item?.type} ${item?.slug})`);
+      if ("label" in (item || {}) && (!isPair(item.label) || item.label.fr.length > 16 || item.label.en.length > 16)) errors.push(`${at} : label court fr/en (16 signes) pour ${item?.slug}`);
+    }
+    if (stack?.pitfall && [stack.pitfall.fr, stack.pitfall.en].some((text) => text.length > 120)) errors.push(`${at} : le piège tient en une ligne (120 signes)`);
+  }
+  if (!Array.isArray(table?.stacks) || table.stacks.length < 3) errors.push("ai-stacks : 3 stacks au moins");
+  return errors;
+}
+
+/** R4 (26/11/2026): the security level in words, from the script analysis alone (the same rule as safetyLevel in src/lib/agents.ts; the licence never changes the level). */
+export function safetyLevel(analysis, audits) {
+  if (!analysis) return undefined;
+  // Licence is not safety: a missing or indirect licence only means no copy or ZIP of ours (shown on the licence line).
+  if ((analysis.network ?? []).length > 0) return "careful";
+  // A third-party audit that warns or fails (skills.sh) forbids « safe »: at least « review ».
+  if ((analysis.scripts ?? []).length > 0 || (analysis.packages ?? []).length > 0 || (audits ?? []).some((audit) => audit.result !== "pass")) return "review";
+  return "safe";
+}
+
+/** R4: the one sentence of a card, a concrete request the freelancer can make, for a server or a skill that exists. */
+export function validateCardLines(table, servers, skills) {
+  const errors = [];
+  const sets = { mcp: new Set(servers.map((s) => s.slug)), skills: new Set(skills.map((s) => s.slug)) };
+  for (const kind of ["mcp", "skills"]) for (const [slug, line] of Object.entries(table?.[kind] ?? {})) {
+    if (!sets[kind].has(slug)) errors.push(`card-lines ${kind} : fiche inconnue (${slug})`);
+    else if (!isPair(line) || [line.fr, line.en].some((text) => text.length > 95 || !/[«“]/.test(text))) errors.push(`card-lines ${slug} : une phrase fr/en de 95 signes au plus, avec une demande entre guillemets`);
+  }
+  return errors;
+}
+
+export function validateSkillKits(table, skills, serverSlugs) {
+  const errors = [];
+  const bySlug = new Map(skills.map((skill) => [skill.slug, skill]));
+  for (const kit of table?.kits ?? []) {
+    const at = `kit ${kit?.id ?? "?"}`;
+    if (!/^[a-z-]+$/.test(kit?.id || "")) errors.push(`${at} : id requis`);
+    if (!isPair(kit?.title) || !isPair(kit?.lead)) errors.push(`${at} : title et lead fr/en`);
+    if (kit?.status === "soon") continue;
+    if (!isPair(kit?.intro)) errors.push(`${at} : intro fr/en`);
+    for (const slug of kit?.mcp ?? []) if (serverSlugs && !serverSlugs.has(slug)) errors.push(`${at} : serveur MCP inconnu (${slug})`);
+    const listed = [kit?.first, ...(kit?.next ?? [])];
+    if (!kit?.first || !Array.isArray(kit?.next) || kit.next.length > 2) errors.push(`${at} : un premier skill et deux au plus ensuite`);
+    for (const slug of listed) if (!bySlug.get(slug)?.advice || !bySlug.get(slug)?.works_with) errors.push(`${at} : ${slug} sans fiche complète ni repères`);
+    if (new Set(listed).size !== listed.length) errors.push(`${at} : un skill répété`);
+  }
+  return errors;
+}
+
+export function validateSkillGuides(table, skills, serverSlugs) {
+  const errors = [];
+  // A pack of ZIPs only holds skills whose licence allows redistribution.
+  for (const pack of table?.packs ?? []) {
+    if (!/^\/skill-files\/packs\/[\w-]+\.zip$/.test(pack?.path || "") || !Array.isArray(pack?.members) || pack.members.length < 2) errors.push(`pack ${pack?.id ?? "?"} : path et au moins deux membres`);
+    for (const member of pack?.members ?? []) if (!["Apache-2.0", "MIT"].includes(member?.license)) errors.push(`pack ${pack.id} : ${member?.slug} sans licence qui permet la redistribution`);
+  }
+  const bySlug = new Map(skills.map((skill) => [skill.slug, skill]));
+  const ids = new Set();
+  const needs = table?.needs;
+  if (!Array.isArray(needs) || needs.length !== 5) errors.push("skill-guides : 5 besoins attendus");
+  for (const need of needs ?? []) {
+    const at = `besoin ${need?.id ?? "?"}`;
+    if (!/^[a-z-]+$/.test(need?.id || "") || ids.has(need.id)) errors.push(`${at} : id unique requis`);
+    ids.add(need?.id);
+    if (!isPair(need?.title) || !isPair(need?.lead)) errors.push(`${at} : title et lead fr/en`);
+    if (!["ready", "soon"].includes(need?.status)) errors.push(`${at} : status ready ou soon`);
+    if (need?.status === "ready") {
+      if (!isPair(need?.intro)) errors.push(`${at} : intro fr/en`);
+      if (!Array.isArray(need.skills) || need.skills.length < 2 || need.skills.length > 3) errors.push(`${at} : 2 ou 3 skills`);
+      for (const slug of need.skills ?? []) if (!bySlug.get(slug)?.advice) errors.push(`${at} : skill sans fiche complète (${slug})`);
+    }
+  }
+  for (const [client, how] of Object.entries(table?.howto ?? {})) {
+    if (!isUrl(how?.source) || !Array.isArray(how?.steps) || how.steps.length < 2 || how.steps.length > 5 || !how.steps.every(isPair)) errors.push(`howto ${client} : source https et 2 à 5 étapes fr/en`);
+  }
+  // The categories are freelance tasks; a skill belongs to one by name or by its old category.
+  const catIds = new Set();
+  for (const cat of table?.categories ?? []) {
+    const at = `catégorie ${cat?.id ?? "?"}`;
+    if (!/^[a-z-]+$/.test(cat?.id || "") || catIds.has(cat.id)) errors.push(`${at} : id unique requis`);
+    catIds.add(cat?.id);
+    if (!isPair(cat?.title) || !isPair(cat?.lead) || !Array.isArray(cat?.skills) || !Array.isArray(cat?.legacy)) errors.push(`${at} : title, lead fr/en, skills et legacy`);
+    for (const slug of cat?.skills ?? []) if (!bySlug.has(slug)) errors.push(`${at} : skill inconnu (${slug})`);
+    for (const slug of cat?.mcp ?? []) if (serverSlugs && !serverSlugs.has(slug)) errors.push(`${at} : serveur MCP inconnu (${slug})`);
+  }
+  if (table?.categories && (table.categories.length < 5 || table.categories.length > 10)) errors.push("categories : 5 à 10 attendues");
+  for (const vendor of table?.vendors ?? []) {
+    const at = `éditeur ${vendor?.id ?? "?"}`;
+    if (!isText(vendor?.id) || !isText(vendor?.publisher)) errors.push(`${at} : id et publisher requis`);
+    if (!isPair(vendor?.title) || !isPair(vendor?.tagline) || !isPair(vendor?.intro)) errors.push(`${at} : title, tagline et intro fr/en`);
+    const seen = new Set();
+    for (const group of vendor?.groups ?? []) {
+      if (!isPair(group?.title) || !isPair(group?.lead) || typeof group?.code !== "boolean") errors.push(`${at} : groupe ${group?.id} (title, lead fr/en, code booléen)`);
+      for (const slug of group?.skills ?? []) {
+        if (!bySlug.has(slug)) errors.push(`${at} : skill inconnu (${slug})`);
+        else if (bySlug.get(slug).publisher !== vendor.publisher) errors.push(`${at} : ${slug} n'est pas publié par ${vendor.publisher}`);
+        if (seen.has(slug)) errors.push(`${at} : ${slug} classé deux fois`);
+        seen.add(slug);
+      }
+    }
+    for (const skill of skills) if (skill.publisher === vendor.publisher && !seen.has(skill.slug)) errors.push(`${at} : ${skill.slug} n'est dans aucun groupe`);
+  }
   return errors;
 }
 

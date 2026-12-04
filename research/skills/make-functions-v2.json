@@ -58,5 +58,246 @@
       "label": "Make — source consultée",
       "url": "https://github.com/integromat/make-skills"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 181,
+    "last_update": "2026-11-19",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/make-functions-v2/SKILL.md",
+    "source": "https://github.com/integromat/make-skills/blob/main/skills/make-functions-v2/SKILL.md",
+    "license": "MIT",
+    "lines": 99
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/integromat/make-skills/make-functions-v2"
+    },
+    "repo": "integromat/make-skills",
+    "repo_url": "https://github.com/integromat/make-skills",
+    "installs": 30,
+    "first_seen": "2026-10-29",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/integromat/make-skills/make-functions-v2/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/integromat/make-skills/make-functions-v2/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/integromat/make-skills/make-functions-v2/security/snyk"
+      }
+    ]
+  },
+  "display_name": {
+    "fr": "Écrire des Functions TypeScript dans Make",
+    "en": "Write TypeScript Functions in Make"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "make",
+  "layout": "directory",
+  "risk": {
+    "level": "network",
+    "fr": "Un test en ligne s'exécute pour de vrai et peut modifier des systèmes externes.",
+    "en": "An inline test really runs and can change external systems."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Une Function Make, c'est du code TypeScript qui appelle tes applications. Ce skill guide ton assistant pour l'écrire, la publier et l'exploiter.",
+      "en": "A Make Function is TypeScript code that calls your apps. This skill guides your assistant to write, publish and operate it.",
+      "source": "https://skills.make.com/"
+    },
+    "what": {
+      "fr": "Ton assistant utilise la connexion Make existante pour créer une Function. Il découvre les Endpoints disponibles, écrit le code et les contrats, puis publie une première version inactive.",
+      "en": "Your assistant uses the existing Make connection to create a Function. It discovers the available Endpoints, writes the code and contracts, then publishes an inactive first version."
+    },
+    "verify": {
+      "fr": "Demande de créer une Function qui envoie un message. Il doit lister les Endpoints avant d'écrire du code.",
+      "en": "Ask to create a Function that sends a message. It should list the Endpoints before writing code."
+    },
+    "for": {
+      "fr": "Tu écris du TypeScript et veux le faire tourner dans Make avec ses connexions.",
+      "en": "You write TypeScript and want to run it in Make with its connections."
+    },
+    "not_for": {
+      "fr": "Tu veux un scénario visuel ou d'anciennes fonctions IML : ce skill ne les couvre pas.",
+      "en": "You want a visual scenario or legacy IML functions: this skill does not cover them."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Make : skills/make-functions-v2",
+      "url": "https://github.com/integromat/make-skills/tree/main/skills/make-functions-v2"
+    },
+    "contains": [
+      {
+        "fr": "Retrouver les Endpoints et connexions compatibles.",
+        "en": "Finding compatible Endpoints and connections."
+      },
+      {
+        "fr": "Écrire le code et les contrats d'entrée et de sortie.",
+        "en": "Writing the code and the input and output contracts."
+      },
+      {
+        "fr": "Créer la Function et publier sa première version, inactive.",
+        "en": "Creating the Function and publishing its first version, inactive."
+      },
+      {
+        "fr": "Gérer les conflits de version et les exécutions incertaines.",
+        "en": "Handling version conflicts and uncertain runs."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il faut l'accès aux Functions de seconde version : installer le skill ne l'active pas.",
+        "en": "You need access to second-version Functions: installing the skill does not enable it."
+      },
+      {
+        "fr": "Une exécution incertaine n'est jamais renvoyée automatiquement.",
+        "en": "An uncertain run is never resubmitted automatically."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Une Function qui prévient l'équipe",
+          "en": "A Function that alerts the team"
+        },
+        "ask": {
+          "fr": "Crée une Function qui envoie un message à l'équipe quand une commande dépasse un seuil.",
+          "en": "Create a Function that messages the team when an order exceeds a threshold."
+        },
+        "gain": {
+          "fr": "Du code prêt à être relu.",
+          "en": "Code ready to be reviewed."
+        },
+        "source": "https://skills.make.com/",
+        "icon": "automation"
+      },
+      {
+        "title": {
+          "fr": "Corriger une Function",
+          "en": "Fixing a Function"
+        },
+        "ask": {
+          "fr": "Corrige la Function de notification : elle envoie deux messages au lieu d'un.",
+          "en": "Fix the notification Function: it sends two messages instead of one."
+        },
+        "gain": {
+          "fr": "Une nouvelle version propre.",
+          "en": "A clean new version."
+        },
+        "source": "https://skills.make.com/",
+        "icon": "task"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Garde la Function inactive",
+          "en": "Keep the Function inactive"
+        },
+        "fr": "Une Function publiée reste inactive : relis-la avant de l'activer.",
+        "en": "A published Function stays inactive: read it before activating it.",
+        "source": "https://github.com/integromat/make-skills/tree/main/skills/make-functions-v2",
+        "icon": "approve"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Données modifiées par un test ?",
+          "en": "Data changed by a test?"
+        },
+        "fr": "Un test en ligne s'exécute pour de vrai : il peut écrire dans des systèmes externes.",
+        "en": "An inline test really runs: it can write to external systems.",
+        "workaround": {
+          "fr": "Essaie sur un compte d'essai, ou demande-lui de ne pas exécuter sans ton accord.",
+          "en": "Try it on a trial account, or tell it not to run without your approval."
+        },
+        "source": "https://github.com/integromat/make-skills/tree/main/skills/make-functions-v2",
+        "icon": "sandbox"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Make : skills",
+        "url": "https://skills.make.com/"
+      },
+      {
+        "label": "Make : dépôt du skill",
+        "url": "https://github.com/integromat/make-skills/tree/main/skills/make-functions-v2"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Make. Il couvre les Functions TypeScript de la version deux.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Make. It covers version two TypeScript Functions."
+    },
+    "tagline": {
+      "fr": "Du TypeScript qui tourne dans Make.",
+      "en": "TypeScript that runs in Make."
+    },
+    "without": {
+      "fr": "ton assistant devine les appels disponibles.",
+      "en": "your assistant guesses the available calls."
+    },
+    "with": {
+      "fr": "il lit les déclarations et écrit un code fidèle.",
+      "en": "it reads the declarations and writes faithful code."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Make",
+        "en": "Published by Make"
+      },
+      {
+        "fr": "Il faut un compte Make et le serveur MCP",
+        "en": "Needs a Make account and the MCP server"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il découvre les Endpoints et connexions compatibles.",
+      "en": "It discovers compatible Endpoints and connections."
+    },
+    {
+      "fr": "Il écrit le code TypeScript et ses contrats.",
+      "en": "It writes the TypeScript code and its contracts."
+    },
+    {
+      "fr": "Il publie une première version, laissée inactive.",
+      "en": "It publishes a first version, left inactive."
+    }
   ]
 }

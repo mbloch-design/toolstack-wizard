@@ -55,5 +55,235 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [
+      "@emotion/cache",
+      "@emotion/react",
+      "@types/styled-components",
+      "@webflow/data-types",
+      "@webflow/emotion-utils",
+      "@webflow/react",
+      "@webflow/styled-components-utils",
+      "@webflow/webflow-cli",
+      "styled-components"
+    ],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 90,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-05-09",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-convert-component/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/convert-component/SKILL.md",
+    "license": "MIT",
+    "lines": 848
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/webflow-code-component:convert-component"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 1073,
+    "first_seen": "2026-03-11",
+    "audits": []
+  },
+  "display_name": {
+    "fr": "Convertir un composant React pour Webflow",
+    "en": "Convert a React component for Webflow"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "webflow",
+  "layout": "directory",
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+    "en": "It runs Webflow CLI commands on your machine."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Ton React existant peut devenir un composant Webflow sans repartir de zéro. Ce skill fait correspondre ses propriétés.",
+      "en": "Your existing React can become a Webflow component without starting over. This skill maps its properties.",
+      "source": "https://developers.webflow.com/mcp/reference/skills"
+    },
+    "what": {
+      "fr": "L'assistant lit ton composant React. Il convertit ses propriétés TypeScript en types Webflow et écrit le fichier de définition.",
+      "en": "The assistant reads your React component. It converts its TypeScript props into Webflow types and writes the definition file."
+    },
+    "verify": {
+      "fr": "Donne-lui un composant React. Il doit montrer comment chaque propriété devient un champ Webflow.",
+      "en": "Give it a React component. It should show how each prop becomes a Webflow field."
+    },
+    "for": {
+      "fr": "Tu as déjà des composants React et veux les rendre utilisables dans Webflow.",
+      "en": "You already have React components and want to make them usable in Webflow."
+    },
+    "not_for": {
+      "fr": "Tu pars de zéro : le skill de génération crée un composant neuf.",
+      "en": "You start from scratch: the generation skill creates a new component."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/convert-component",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/convert-component"
+    },
+    "contains": [
+      {
+        "fr": "Lire le composant et ses propriétés.",
+        "en": "Reading the component and its props."
+      },
+      {
+        "fr": "Associer chaque propriété TypeScript à un type Webflow.",
+        "en": "Mapping each TypeScript prop to a Webflow type."
+      },
+      {
+        "fr": "Écrire le fichier de définition.",
+        "en": "Writing the definition file."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Certaines propriétés complexes n'ont pas d'équivalent direct.",
+        "en": "Some complex props have no direct equivalent."
+      },
+      {
+        "fr": "Les styles du site ne passent pas dans le composant.",
+        "en": "Site styles do not reach inside the component."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Un composant existant",
+          "en": "An existing component"
+        },
+        "ask": {
+          "fr": "Convertis mon composant Tarifs pour l'utiliser dans Webflow.",
+          "en": "Convert my Pricing component to use it in Webflow."
+        },
+        "gain": {
+          "fr": "Un composant réutilisé.",
+          "en": "A component reused."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "task"
+      },
+      {
+        "title": {
+          "fr": "Une bibliothèque entière",
+          "en": "A whole library"
+        },
+        "ask": {
+          "fr": "Convertis tous les composants du dossier components.",
+          "en": "Convert all the components in the components folder."
+        },
+        "gain": {
+          "fr": "Un lot converti.",
+          "en": "A batch converted."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "data"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Commence par un composant simple",
+          "en": "Start with a simple component"
+        },
+        "fr": "Un bouton ou une carte montrent vite si la correspondance te convient.",
+        "en": "A button or card quickly shows whether the mapping suits you.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/convert-component",
+        "icon": "refine"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Une propriété n'est pas convertie ?",
+          "en": "A prop is not converted?"
+        },
+        "fr": "Les types complexes ou les fonctions n'ont pas de champ Webflow.",
+        "en": "Complex types or functions have no Webflow field.",
+        "workaround": {
+          "fr": "Remplace-les par des valeurs simples avant de convertir.",
+          "en": "Replace them with simple values before converting."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/convert-component",
+        "icon": "limit"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow : skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      },
+      {
+        "label": "Webflow : dépôt du skill",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/convert-component"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il aide à faire passer du code React existant dans Webflow.",
+      "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It helps bring existing React code into Webflow."
+    },
+    "tagline": {
+      "fr": "Du React existant, pour Webflow.",
+      "en": "Existing React, for Webflow."
+    },
+    "without": {
+      "fr": "tu réécris chaque composant.",
+      "en": "you rewrite each component."
+    },
+    "with": {
+      "fr": "l'assistant adapte ceux que tu as.",
+      "en": "the assistant adapts the ones you have."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Il faut le CLI Webflow et un outil de code",
+        "en": "Needs the Webflow CLI and a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il lit ton composant React.",
+      "en": "It reads your React component."
+    },
+    {
+      "fr": "Il convertit les propriétés en types Webflow.",
+      "en": "It converts props into Webflow types."
+    },
+    {
+      "fr": "Il écrit le fichier de définition.",
+      "en": "It writes the definition file."
+    }
   ]
 }

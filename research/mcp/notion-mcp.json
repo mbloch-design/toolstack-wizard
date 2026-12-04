@@ -6,15 +6,15 @@
   "host_tool": "notion",
   "category": "organization",
   "summary": {
-    "fr": "Le serveur officiel de Notion donne à votre assistant l'accès à vos pages, bases de données, commentaires, fichiers et agenda Notion. Il peut lire, créer, modifier et mettre à la corbeille, toujours dans la limite de vos droits.",
-    "en": "Notion's official server gives your assistant access to your Notion pages, databases, comments, files and calendar. It can read, create, edit and move things to trash, always within your own permissions."
+    "fr": "Le serveur officiel de Notion donne à ton assistant l'accès à tes pages et bases de données. Il couvre aussi les commentaires, les fichiers et l'agenda Notion. Il peut lire, créer, modifier et mettre à la corbeille, toujours dans la limite de tes droits. Le connecteur, c'est le lien entre ton assistant et Notion.",
+    "en": "Notion's official server gives your assistant access to your Notion pages, databases, comments, files and calendar. It can read, create, edit and move things to trash, always within your own permissions. The connector is the link between your assistant and Notion."
   },
   "card": {
-    "fr": "Retrouver, résumer et créer des pages dans Notion.",
-    "en": "Find, summarise and create pages in Notion."
+    "fr": "Ton IA retrouve et résume tes pages Notion.",
+    "en": "Your AI finds and sums up your Notion pages."
   },
   "meta_description": {
-    "fr": "Notion dans Claude, ChatGPT ou Gemini : l'historique d'un client avant l'appel, vos relances d'impayés prêtes. L'avis d'un free, sans payer Notion AI.",
+    "fr": "Notion dans Claude, ChatGPT ou Gemini : l'historique d'un client avant l'appel, tes relances d'impayés prêtes. L'avis d'un freelance, sans payer Notion AI.",
     "en": "Notion in Claude, ChatGPT or Gemini: a client's history before the call, unpaid-invoice follow-ups ready. A freelancer's view, no Notion AI plan needed."
   },
   "examples": [
@@ -32,40 +32,40 @@
     }
   ],
   "for": {
-    "fr": "Vous rangez déjà vos notes, vos clients ou vos projets dans Notion et vous perdez du temps à les retrouver.",
-    "en": "You already keep your notes, clients or projects in Notion and lose time finding them again."
+    "fr": "Tu ranges tes clients, tes projets ou tes notes dans Notion, et tu perds du temps à les retrouver.",
+    "en": "You keep your clients, projects or notes in Notion, and lose time finding them."
   },
   "not_for": {
-    "fr": "Vous n'avez qu'un accès invité dans l'espace d'un client : les invités ne peuvent pas se connecter.",
-    "en": "You are a guest in a client's workspace: guests cannot connect."
+    "fr": "Tes infos sont éparpillées entre plusieurs outils : rassemble-les d'abord.",
+    "en": "Your info is scattered across several tools: bring it together first."
   },
   "control": [
     {
       "title": {
-        "fr": "Vous choisissez l'espace",
+        "fr": "Tu choisis l'espace",
         "en": "You choose the workspace"
       },
       "icon": "account",
-      "fr": "à la connexion ; l'assistant n'y voit que ce que votre compte voit.",
-      "en": "when connecting; the assistant only sees what your account sees."
+      "fr": "Au moment de connecter Notion, tu choisis quel espace il peut voir.",
+      "en": "When connecting Notion, you choose which workspace it can see."
     },
     {
       "title": {
-        "fr": "Un administrateur fixe les limites",
-        "en": "An admin sets the limits"
+        "fr": "En équipe, l'administrateur décide",
+        "en": "In a team, the admin decides"
       },
       "icon": "admin",
-      "fr": "dans les contrôles d'administration de Notion.",
-      "en": "in Notion's admin controls."
+      "fr": "L'administrateur de Notion peut limiter ce que l'assistant a le droit de faire.",
+      "en": "Notion's admin can limit what the assistant is allowed to do."
     },
     {
       "title": {
-        "fr": "Vous coupez quand vous voulez",
+        "fr": "Tu coupes quand tu veux",
         "en": "You can cut it off anytime"
       },
       "icon": "cut",
-      "fr": "avec « Déconnecter » ou « Effacer l'authentification » dans les réglages de l'assistant.",
-      "en": "with “Disconnect” or “Clear authentication” in the assistant's settings."
+      "fr": "Dans les réglages de ton assistant, « Déconnecter » coupe l'accès tout de suite.",
+      "en": "In your assistant's settings, “Disconnect” cuts access right away."
     }
   ],
   "plan_words": {
@@ -74,8 +74,8 @@
       "en": "Works on every Notion plan."
     },
     "advanced": {
-      "fr": "En plus, sur Business et Enterprise : connexion sans passer par le navigateur (utile aux outils de développeur) et recherche dans les sources connectées à Notion, avec Notion AI.",
-      "en": "On top of that, on Business and Enterprise: connecting without a browser (useful for developer tools) and searching connected sources, with Notion AI."
+      "fr": "En plus, sur Business et Enterprise : connexion sans navigateur, utile aux outils de développeur. Recherche aussi dans les sources connectées à Notion, avec Notion AI.",
+      "en": "On top of that, on Business and Enterprise: connecting without a browser, useful for developer tools. It also searches the sources connected to Notion, with Notion AI."
     }
   },
   "first_requests": {
@@ -99,19 +99,19 @@
         "en": "Add a “To review” comment to a test page."
       },
       "check": {
-        "fr": "Ouvrez la page dans Notion : le commentaire y est, à votre nom.",
+        "fr": "Ouvre la page dans Notion : le commentaire y est, à ton nom.",
         "en": "Open the page in Notion: the comment is there, under your name."
       }
     }
   },
   "troubleshoot": [
     {
-      "fr": "Vérifiez vos droits dans l'espace Notion visé : l'assistant ne fait que ce que votre compte permet.",
-      "en": "Check your rights in the Notion workspace you target: the assistant only does what your account allows."
+      "fr": "Tu ne vois pas certaines pages ? Ton compte Notion n'y a pas accès : l'assistant non plus.",
+      "en": "Can't see some pages? Your Notion account has no access to them: neither does the assistant."
     },
     {
-      "fr": "Dans une entreprise, un administrateur peut interdire d'ajouter de nouveaux connecteurs à l'assistant.",
-      "en": "In a company, an admin may block adding new connectors to the assistant."
+      "fr": "Tu ne peux pas lancer la connexion ? En entreprise, l'administrateur doit d'abord autoriser les connecteurs.",
+      "en": "Can't start the connection? In a company, the admin must first allow connectors."
     }
   ],
   "verified_on": "2026-11-16",
@@ -445,32 +445,32 @@
     {
       "name": "notion-convert-page-to-skill",
       "kind": "write",
-      "fr": "Transformer une page d'instructions en Skill",
-      "en": "Turn an instructions page into a Skill"
+      "fr": "Transformer une page d'instructions en skill",
+      "en": "Turn an instructions page into a skill"
     },
     {
       "name": "notion-download-skill",
       "kind": "read",
-      "fr": "Exporter une Skill",
-      "en": "Export a Skill"
+      "fr": "Exporter un skill",
+      "en": "Export a skill"
     },
     {
       "name": "notion-upload-skill",
       "kind": "write",
-      "fr": "Importer une Skill",
-      "en": "Import a Skill"
+      "fr": "Importer un skill",
+      "en": "Import a skill"
     },
     {
       "name": "notion-get-enabled-skills",
       "kind": "read",
-      "fr": "Voir les Skills actives",
-      "en": "See enabled Skills"
+      "fr": "Voir les skills actifs",
+      "en": "See enabled skills"
     },
     {
       "name": "notion-update-enabled-skills",
       "kind": "write",
-      "fr": "Activer ou désactiver des Skills",
-      "en": "Enable or disable Skills"
+      "fr": "Activer ou désactiver des skills",
+      "en": "Enable or disable skills"
     },
     {
       "name": "notion-memory-search",
@@ -505,8 +505,8 @@
     {
       "name": "notion-send-message-to-session",
       "kind": "send",
-      "fr": "Relancer une session d'agent",
-      "en": "Send a follow-up to an agent session"
+      "fr": "Envoyer un message à un agent Notion",
+      "en": "Send a message to a Notion agent"
     },
     {
       "name": "notion-get-session-status",
@@ -592,7 +592,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Cherchez « Notion » dans la bibliothèque de connecteurs ou de plugins de l'assistant, puis autorisez l'accès.",
+        "fr": "Cherche « Notion » dans la bibliothèque de connecteurs ou de plugins de l'assistant, puis autorise l'accès.",
         "en": "Search \"Notion\" in the assistant's connector or plugin library and authorize."
       }
     },
@@ -642,7 +642,8 @@
     "Pi"
   ],
   "skills": [
-    "notion-skills"
+    "notion-skills",
+    "notion-knowledge-capture"
   ],
   "claude_directory": {
     "url": "https://claude.ai/directory/notion",
@@ -668,18 +669,18 @@
       "url": "https://developers.notion.com/guides/mcp/mcp-supported-tools"
     },
     {
-      "label": "Répertoire Claude (relevé le 17/11/2026)",
+      "label": "Fiche Notion dans Claude (relevé le 17/11/2026)",
       "url": "https://claude.ai/directory/notion"
     }
   ],
   "advice": {
     "verdict": {
-      "fr": "Si vos clients et vos projets vivent déjà dans Notion et que vous utilisez Claude ou ChatGPT, branchez-le : votre assistant cherche, résume et rédige dans vos pages, sans que vous passiez au forfait qui inclut Notion AI.",
-      "en": "If your clients and projects already live in Notion and you use Claude or ChatGPT, plug it in: your assistant searches, summarises and writes in your pages, without you moving up to the plan that includes Notion AI.",
+      "fr": "Tes clients et tes projets vivent déjà dans Notion ? Branche ton assistant dessus. Il y cherche, résume et rédige pour toi, sans que tu paies Notion AI.",
+      "en": "Do your clients and projects already live in Notion? Plug your assistant into it. Your assistant searches, sums up and writes for you, without you paying for Notion AI.",
       "source": "https://developers.notion.com/guides/mcp/get-started-with-mcp"
     },
     "intro": {
-      "fr": "Soyons honnêtes : Notion, c'est souvent là où les bonnes intentions vont dormir. Des notes de réunion jamais relues, une base clients à moitié remplie… Brancher votre assistant, c'est lui confier la clé du grenier : il retrouve, résume et range à votre place. À une condition : que le grenier ait quelques étiquettes. Voici ce qui fait la différence, et les quelques portes qui restent fermées.",
+      "fr": "Soyons honnêtes : Notion, c'est souvent là où les bonnes intentions vont dormir. Des notes de réunion jamais relues, une base clients à moitié remplie… Brancher ton assistant, c'est lui confier la clé du grenier : il retrouve, résume et range à ta place. À une condition : que le grenier ait quelques étiquettes. Voici ce qui fait la différence, et les quelques portes qui restent fermées.",
       "en": "Let's be honest: Notion is often where good intentions go to sleep. Meeting notes never reread, a half-filled client database… Plugging in your assistant hands it the attic key: it finds, sums up and tidies for you. On one condition: the attic needs a few labels. Here is what makes the difference, and the few doors that stay shut."
     },
     "situations": [
@@ -710,7 +711,7 @@
           "en": "In my Projects database, list what is late or blocked and what I must deliver next week."
         },
         "gain": {
-          "fr": "Votre semaine en une réponse.",
+          "fr": "Ta semaine en une réponse.",
           "en": "Your week in one answer."
         },
         "source": "https://developers.notion.com/guides/mcp/overview",
@@ -741,52 +742,30 @@
           "fr": "Des titres qui parlent",
           "en": "Titles that say something"
         },
-        "fr": "Client, type de document, date : l'assistant s'appuie sur les titres pour comprendre ce qu'il trouve. « Notes 3 » ne l'aidera pas plus qu'il ne vous aide.",
-        "en": "Client, document type, date: the assistant relies on titles to understand what it finds. “Notes 3” won't help it any more than it helps you.",
+        "fr": "Nomme tes pages « Client – document – date ». L'assistant s'appuie sur les titres : « Notes 3 » ne lui dit rien, à toi non plus.",
+        "en": "Name your pages “Client – document – date”. The assistant relies on titles: “Notes 3” tells it nothing, and you neither.",
         "source": "https://www.notion.com/help/notion-mcp",
         "community": false,
         "icon": "title"
       },
       {
         "title": {
-          "fr": "Une base par sujet, reliées entre elles",
-          "en": "One database per subject, linked together"
+          "fr": "Une base par sujet",
+          "en": "One database per subject"
         },
-        "fr": "Clients, projets, factures, chacun dans sa base, avec les tâches reliées aux pages client : c'est ce qui permet à l'assistant de vous résumer l'avancement et les blocages.",
-        "en": "Clients, projects, invoices, each in its own database, with tasks linked to client pages: that is what lets the assistant sum up progress and blockers for you.",
+        "fr": "Clients, Projets, Factures : une base chacun, reliées entre elles. L'assistant peut alors te dire où en est chaque client.",
+        "en": "Clients, Projects, Invoices: one database each, linked together. The assistant can then tell you where each client stands.",
         "source": "https://developers.notion.com/guides/mcp/overview",
         "community": false,
         "icon": "database"
       },
       {
         "title": {
-          "fr": "Lecture libre, écriture sur demande",
-          "en": "Free reading, writing on request"
-        },
-        "fr": "Dans les réglages du connecteur, laissez-le lire librement, mais gardez la modification et la suppression sous votre approbation.",
-        "en": "In the connector's settings, let it read freely, but keep editing and deleting behind your approval.",
-        "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
-        "community": false,
-        "icon": "approve"
-      },
-      {
-        "title": {
-          "fr": "Sur une page client, une suggestion plutôt qu'une réécriture",
-          "en": "On a client page, a suggestion rather than a rewrite"
-        },
-        "fr": "Demandez à l'assistant de proposer une modification : vous l'acceptez dans Notion, et le texte que lit votre client reste le vôtre.",
-        "en": "Ask the assistant to suggest an edit: you accept it in Notion, and the text your client reads stays yours.",
-        "source": "https://developers.notion.com/guides/mcp/mcp-supported-tools",
-        "community": false,
-        "icon": "suggest"
-      },
-      {
-        "title": {
-          "fr": "Dans ChatGPT, prévoyez de cliquer",
+          "fr": "Dans ChatGPT, prévois de cliquer",
           "en": "In ChatGPT, expect to click"
         },
-        "fr": "Chaque mise à jour demande votre accord. Pour vingt fiches d'un coup, ça devient un exercice de patience : travaillez par petits lots.",
-        "en": "Every update asks for your approval. For twenty records at once, it becomes an exercise in patience: work in small batches.",
+        "fr": "Dans ChatGPT, travaille par petits lots : il demande ton accord à chaque modification.",
+        "en": "In ChatGPT, work in small batches: it asks your approval for every change.",
         "source": "https://community.openai.com/t/trusted-approval-policy-for-repeated-connector-write-actions/1381447",
         "community": true,
         "icon": "click"
@@ -795,14 +774,14 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Accès invité chez un client ? Porte fermée",
-          "en": "Guest in a client's workspace? Door shut"
+          "fr": "Invité chez un client ?",
+          "en": "A guest at a client's?"
         },
-        "fr": "Les invités d'un espace Notion ne peuvent pas brancher d'assistant.",
-        "en": "Guests in a Notion workspace cannot plug in an assistant.",
+        "fr": "Un invité ne peut pas brancher d'assistant.",
+        "en": "A guest cannot plug in an assistant.",
         "workaround": {
-          "fr": "Demandez au client de vous ajouter comme membre, ou copiez les pages utiles dans votre propre espace.",
-          "en": "Ask the client to add you as a member, or copy the pages you need into your own workspace."
+          "fr": "Demande à devenir membre de l'espace, ou copie les pages utiles chez toi.",
+          "en": "Ask to become a member of the workspace, or copy the useful pages into yours."
         },
         "source": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
         "community": false,
@@ -810,48 +789,18 @@
       },
       {
         "title": {
-          "fr": "Beaucoup de pages, lecture lente",
-          "en": "Many pages, slow reading"
+          "fr": "Notion le bloque un moment ?",
+          "en": "Notion blocks it for a while?"
         },
-        "fr": "L'assistant ouvre les pages une par une, et peut en sauter quand il y en a trop.",
-        "en": "The assistant opens pages one by one, and may skip some when there are too many.",
+        "fr": "Si tu lui en demandes trop à la fois, Notion le bloque un moment.",
+        "en": "Ask for too much at once and Notion blocks it for a while.",
         "workaround": {
-          "fr": "Pointez une page ou une base précise et travaillez par petits lots ; pour un bilan complet, partez d'un export.",
-          "en": "Point to a specific page or database and work in small batches; for a full review, start from an export."
-        },
-        "source": "https://rahulsrivathsa-website.pages.dev/thoughts/mcp-learnings",
-        "community": true,
-        "icon": "slow"
-      },
-      {
-        "title": {
-          "fr": "Les limites de requêtes",
-          "en": "Request limits"
-        },
-        "fr": "Au-delà des limites de Notion, l'action s'arrête sur une erreur au lieu d'attendre.",
-        "en": "Past Notion's limits, the action stops with an error instead of waiting.",
-        "workaround": {
-          "fr": "Demandez à l'assistant de faire moins de choses à la fois, ou réessayez un peu plus tard.",
-          "en": "Ask the assistant to do fewer things at once, or try again a little later."
+          "fr": "Découpe ta demande ou réessaie une minute plus tard.",
+          "en": "Split your request or try again a minute later."
         },
         "source": "https://developers.notion.com/guides/mcp/rate-limits",
         "community": false,
         "icon": "limit"
-      },
-      {
-        "title": {
-          "fr": "L'assistant a vos droits, tous vos droits",
-          "en": "The assistant has your permissions, all of them"
-        },
-        "fr": "Une demande mal comprise peut modifier ou mettre à la corbeille une page client.",
-        "en": "A misunderstood request can edit or trash a client page.",
-        "workaround": {
-          "fr": "Gardez l'écriture sous approbation et essayez d'abord vos demandes sur une page de test.",
-          "en": "Keep writing behind approval and try your requests on a test page first."
-        },
-        "source": "https://www.notion.com/help/notion-mcp",
-        "community": false,
-        "icon": "rights"
       }
     ],
     "sources": [
@@ -888,5 +837,35 @@
         "url": "https://rahulsrivathsa-website.pages.dev/thoughts/mcp-learnings"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "chercher, ouvrir et résumer tes pages",
+        "en": "search, open and sum up your pages"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer une page, éditer, commenter",
+        "en": "create a page, edit, comment"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "mettre une page ou une base à la corbeille",
+        "en": "move a page or a database to the trash"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "créer un événement, avec des invités prévenus",
+        "en": "create an event, with guests notified"
+      }
+    }
+  ]
 }

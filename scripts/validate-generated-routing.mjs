@@ -54,7 +54,9 @@ for (const lang of ['fr', 'en']) {
       // Agents section (S1): a server sheet and a skill sheet that exist.
       : pathname.includes('/mcp/') ? 'notion-mcp'
       : pathname.includes('/skills/') ? 'notion-skills' : 'notion';
-    pathname = pathname.replace(':slugPair', 'notion-vs-coda').replace(':slug', slug).replace(/\/\*$/, '').replace(':lang', lang);
+    // R4 (26/11/2026): the skills' guides take an id (a need, a kit, a vendor), not a slug.
+    const guideId = pathname.includes('/skills/needs/') ? 'documents' : pathname.includes('/skills/kits/') ? 'graphiste' : 'webflow';
+    pathname = pathname.replace(':id', guideId).replace(':slugPair', 'notion-vs-coda').replace(':slug', slug).replace(/\/\*$/, '').replace(':lang', lang);
     let current = pathname;
     const chain = [];
     for (let hop = 0; hop < 5; hop++) {

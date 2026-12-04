@@ -148,7 +148,7 @@ export const agentAccessStates = {
       },
       {
         "kind": "write",
-        "fr": "Créer et modifier frames, composants, variables et auto layout dans vos fichiers",
+        "fr": "Créer et modifier frames, composants, variables et auto layout dans tes fichiers",
         "en": "Create and edit frames, components, variables and auto layout in your files"
       },
       {
@@ -426,7 +426,7 @@ export const agentAccessStates = {
       "scoped_keys",
       "no_delete"
     ],
-    "note": "Serveur à installer sur votre ordinateur et à relier par des identifiants Google Cloud : une mise en place technique.",
+    "note": "Serveur à installer sur ton ordinateur et à relier par des identifiants Google Cloud : une mise en place technique.",
     "noteEn": "A server to install on your computer and connect with Google Cloud credentials: a technical setup."
   } satisfies AgentAccess,
   /** Setup and safeguards unread (vendor help page blocked): left out, never guessed. */
@@ -479,7 +479,7 @@ export const agentAccessStates = {
     "capabilities": [
       {
         "kind": "read",
-        "fr": "Rechercher et consulter vos designs, pages, dossiers et commentaires",
+        "fr": "Rechercher et consulter tes designs, pages, dossiers et commentaires",
         "en": "Search and view your designs, pages, folders and comments"
       },
       {

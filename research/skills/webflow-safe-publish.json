@@ -55,5 +55,287 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Une coquille en ligne un vendredi soir, on connaît : ce skill remet une pause avant le bouton. Il récapitule les changements et ne publie que si tu écris « publish ».",
+      "en": "A typo live on a Friday night, we know the feeling: this skill puts a pause back before the button. It recaps the changes and only publishes if you type “publish”.",
+      "source": "https://developers.webflow.com/mcp/reference/skills"
+    },
+    "what": {
+      "fr": "Quand tu demandes à ton assistant de publier ton site Webflow, il te montre d'abord ce qui a changé. Il ne publie qu'après ton mot « publish ».",
+      "en": "When you ask your assistant to publish your Webflow site, it first shows what changed. It only publishes after you type “publish”."
+    },
+    "verify": {
+      "fr": "Demande « Publie mon site » : il doit montrer les changements et attendre que tu écrives « publish ».",
+      "en": "Ask “Publish my site”: it should show the changes and wait for you to type “publish”."
+    },
+    "for": {
+      "fr": "Tu publies des modifications de site pour tes clients et veux les relire avant qu'elles partent.",
+      "en": "You publish site changes for clients and want to review them before they go out."
+    },
+    "not_for": {
+      "fr": "Tu veux un audit de ton site : ce skill ne fait que préparer la publication.",
+      "en": "You want an audit of your site: this skill only prepares the publish."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/safe-publish",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/safe-publish"
+    },
+    "contains": [
+      {
+        "fr": "Te montrer ce qui a changé depuis la dernière mise en ligne.",
+        "en": "Show you what changed since the last publish."
+      },
+      {
+        "fr": "Lancer des contrôles avant la mise en ligne, brouillons CMS compris.",
+        "en": "Run checks before going live, CMS drafts included."
+      },
+      {
+        "fr": "Te laisser choisir où publier : sous-domaine Webflow, domaines personnalisés, ou les deux.",
+        "en": "Let you choose where to publish: Webflow subdomain, custom domains, or both."
+      },
+      {
+        "fr": "Attendre que tu écrives « publish », puis vérifier le site et noter l'heure de publication.",
+        "en": "Wait for you to type “publish”, then check the site and note the publish time."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il ne réessaie pas tout seul si la publication échoue : il te le dit.",
+        "en": "It does not retry on its own if publishing fails: it tells you."
+      },
+      {
+        "fr": "Ne fonctionne qu'avec un agent compatible et le serveur MCP Webflow configuré.",
+        "en": "Works only with a compatible agent and the Webflow MCP server configured."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Mise en ligne du site",
+          "en": "Site launch"
+        },
+        "ask": {
+          "fr": "Prépare la publication de mon site, montre-moi les changements et attends ma confirmation avant de publier.",
+          "en": "Prepare my site's publication, show me the changes and wait for my confirmation before publishing."
+        },
+        "gain": {
+          "fr": "Une mise en ligne sans surprise.",
+          "en": "A launch without surprises."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "web"
+      },
+      {
+        "title": {
+          "fr": "Après une refonte de page",
+          "en": "After a page redesign"
+        },
+        "ask": {
+          "fr": "Montre les changements de la page d'accueil depuis la dernière publication, puis demande-moi de confirmer.",
+          "en": "Show the home page changes since the last publish, then ask me to confirm."
+        },
+        "gain": {
+          "fr": "Voir avant de cliquer.",
+          "en": "See before you click."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "design"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Lis le plan avant d'approuver",
+          "en": "Read the plan before approving"
+        },
+        "fr": "Le plan liste ce qui a changé : relis-le comme une dernière correction de ce qui va partir.",
+        "en": "The plan lists what changed: read it as a final proofread of what is about to go out.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/safe-publish",
+        "icon": "approve"
+      },
+      {
+        "title": {
+          "fr": "Ne confirme pas à l'aveugle",
+          "en": "Do not confirm blindly"
+        },
+        "fr": "La confirmation est la dernière barrière : un oui donné sans lire le plan ne la sert pas.",
+        "en": "Confirmation is the last barrier: a yes given without reading the plan defeats it.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/safe-publish",
+        "icon": "confirm"
+      },
+      {
+        "title": {
+          "fr": "Écris publish, pas oui",
+          "en": "Type publish, not yes"
+        },
+        "fr": "Pour publier, tu dois écrire le mot « publish ». Un simple « oui » ou « ok » ne déclenche rien.",
+        "en": "To publish, you must type the word “publish”. A plain “yes” or “ok” triggers nothing.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/safe-publish",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Rien ne se publie ?",
+          "en": "Nothing gets published?"
+        },
+        "fr": "Sans le serveur MCP Webflow configuré, le skill ne peut ni lire le site ni le publier.",
+        "en": "Without the Webflow MCP server configured, the skill cannot read the site or publish it.",
+        "workaround": {
+          "fr": "Configure le serveur MCP Webflow dans ton agent, puis relance la demande.",
+          "en": "Configure the Webflow MCP server in your agent, then repeat the request."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "link"
+      },
+      {
+        "title": {
+          "fr": "Un brouillon reste absent ?",
+          "en": "A draft stays offline?"
+        },
+        "fr": "Les éléments CMS en brouillon ne partent pas, sauf si tu les inclus. Le skill te les signale avant la publication.",
+        "en": "CMS draft items do not go out unless you include them. The skill flags them before publishing.",
+        "workaround": {
+          "fr": "Lis la liste des brouillons dans le plan, puis demande à les inclure si besoin.",
+          "en": "Read the drafts list in the plan, then ask to include them if needed."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/safe-publish",
+        "icon": "draft"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow : skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      },
+      {
+        "label": "Dépôt GitHub de Webflow",
+        "url": "https://github.com/webflow/webflow-skills"
+      },
+      {
+        "label": "Webflow — skill safe-publish",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/safe-publish"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci en a une pour publier : il te montre les changements, lance des contrôles, puis attend ton accord. Il s'ajoute avec une commande, dans un outil de code.",
+      "en": "A skill is a procedure your assistant follows for you. This one covers publishing: it shows the changes, runs checks, then waits for your agreement. You add it with one command, in a coding tool."
+    },
+    "tagline": {
+      "fr": "Une relecture avant chaque mise en ligne.",
+      "en": "A last look before every publish."
+    },
+    "without": {
+      "fr": "l'assistant publie dès que tu le demandes.",
+      "en": "the assistant publishes as soon as you ask."
+    },
+    "with": {
+      "fr": "il te montre les changements et attend ton oui.",
+      "en": "it shows you the changes and waits for your yes."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Il faut Webflow MCP et un outil de code",
+        "en": "Needs Webflow MCP and a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [
+      "WebFetch"
+    ],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 75,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-05-09",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-safe-publish/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/safe-publish/SKILL.md",
+    "license": "MIT",
+    "lines": 534
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/safe-publish"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 313,
+    "first_seen": "2026-01-21",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/safe-publish/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/safe-publish/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/safe-publish/security/snyk"
+      }
+    ]
+  },
+  "display_name": {
+    "fr": "Publier ton site Webflow sans risque",
+    "en": "Publish your Webflow site safely"
+  },
+  "audience": "everyone",
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "webflow",
+  "layout": "directory",
+  "risk": {
+    "level": "network",
+    "fr": "Il met ton site en ligne : lis le plan avant d'écrire « publish ».",
+    "en": "It puts your site live: read the plan before you type “publish”."
+  },
+  "summary_points": [
+    {
+      "fr": "Il montre ce qui a changé depuis la dernière mise en ligne : pages et éléments CMS.",
+      "en": "It shows what changed since the last publish: pages and CMS items."
+    },
+    {
+      "fr": "Il signale les brouillons qui ne partiront pas et les points à corriger.",
+      "en": "It flags the drafts that will not go out and the points to fix."
+    },
+    {
+      "fr": "Il ne publie que si tu écris « publish », jamais sur un simple « oui ».",
+      "en": "It only publishes if you type “publish”, never on a plain “yes”."
+    }
   ]
 }

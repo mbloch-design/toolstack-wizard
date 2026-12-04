@@ -11,20 +11,20 @@
   "server": "figma-mcp",
   "category": "design-tools",
   "summary": {
-    "fr": "Travailler dans un tableau FigJam : post-its, sections, connecteurs.",
-    "en": "Work in a FigJam board: stickies, sections, connectors."
+    "fr": "Travailler dans un tableau FigJam : post-its, sections, flèches de liaison.",
+    "en": "Work in a FigJam board: stickies, sections, linking arrows."
   },
   "use_case": {
-    "fr": "Modifie un tableau FigJam : post-it, sections, connecteurs, formes, tableaux et blocs de code.",
-    "en": "Edits a FigJam board: stickies, sections, connectors, shapes, tables and code blocks."
+    "fr": "Modifie un tableau FigJam : post-it, sections, flèches de liaison, formes, tableaux et blocs de code.",
+    "en": "Edits a FigJam board: stickies, sections, linking arrows, shapes, tables and code blocks."
   },
   "example": {
     "fr": "Ajoute au tableau FigJam de l'atelier une section Idées avec des post-it.",
     "en": "Add an Ideas section with stickies to the workshop FigJam board."
   },
   "meta_description": {
-    "fr": "Skill officiel Figma pour Claude Code et Cursor : modifie un tableau FigJam : post-it, sections, connecteurs. Inclus au plugin Figma. Serveur : Figma MCP.",
-    "en": "Official Figma skill for Claude Code and Cursor: edits a FigJam board: stickies, sections, connectors. Included with the Figma plugin. Server: Figma MCP."
+    "fr": "Skill officiel Figma pour Claude Code et Cursor : modifie un tableau FigJam (post-it, sections, flèches). Inclus au plugin Figma. Serveur : Figma MCP.",
+    "en": "Official Figma skill for Claude Code and Cursor: edits a FigJam board (stickies, sections, arrows). Included with the Figma plugin. Server: Figma MCP."
   },
   "agents": [
     "claude-code",
@@ -36,7 +36,7 @@
       "client": "any",
       "type": "steps",
       "value": {
-        "fr": "Installez le plugin Figma dans l'un de ces outils : les skills sont inclus automatiquement.",
+        "fr": "Installe le plugin Figma dans l'un de ces outils : les skills sont inclus automatiquement.",
         "en": "When you install the Figma plugin in one of these tools, the skills are included automatically."
       }
     },
@@ -61,5 +61,242 @@
       "label": "Figma — repository",
       "url": "https://github.com/figma/mcp-server-guide"
     }
-  ]
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "unknown",
+      "redistribute": false
+    },
+    "score": 80,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 2263,
+    "last_update": "2026-12-02",
+    "read_on": "2026-12-03"
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use-figjam"
+    },
+    "repo": "figma/mcp-server-guide",
+    "repo_url": "https://github.com/figma/mcp-server-guide",
+    "installs": 2500,
+    "first_seen": "2026-04-27",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use-figjam/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use-figjam/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-use-figjam/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "risk": {
+    "level": "network",
+    "fr": "Il écrit dans ton tableau FigJam : duplique la page avant une grosse réorganisation.",
+    "en": "It writes into your FigJam board: duplicate the page before a big reorganisation."
+  },
+  "linked_tool": "figjam",
+  "summary_points": [
+    {
+      "fr": "Il lit un tableau FigJam : pages, sections, notes et flèches.",
+      "en": "It reads a FigJam board: pages, sections, notes and arrows."
+    },
+    {
+      "fr": "Il crée, nomme et duplique des pages, et range le contenu en sections.",
+      "en": "It creates, names and duplicates pages, and groups content into sections."
+    },
+    {
+      "fr": "Il ajoute, remplace ou génère des images et des vecteurs.",
+      "en": "It adds, replaces or generates images and vectors."
+    }
+  ],
+  "layout": "directory",
+  "advice": {
+    "verdict": {
+      "fr": "Si tes ateliers et rétros vivent dans FigJam, ton assistant peut y ranger le contenu et dupliquer des pages. Garde un œil sur ce qu'il déplace.",
+      "en": "If your workshops and retros live in FigJam, your assistant can tidy the content and duplicate pages. Keep an eye on what it moves.",
+      "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam"
+    },
+    "what": {
+      "fr": "Quand tu demandes de mettre de l'ordre dans un tableau FigJam, l'assistant lit son contenu, puis le modifie. Il crée aussi des pages, des sections et des images.",
+      "en": "When you ask to tidy a FigJam board, the assistant reads its content, then changes it. It also creates pages, sections and images."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à lire et modifier un tableau FigJam. Il passe par le serveur Figma, branché à ton assistant.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to read and edit a FigJam board. It goes through the Figma server, plugged into your assistant."
+    },
+    "tagline": {
+      "fr": "Un tableau FigJam rangé et prolongé par ton assistant.",
+      "en": "A FigJam board tidied and extended by your assistant."
+    },
+    "without": {
+      "fr": "tu recrées à la main chaque semaine la même page d'atelier.",
+      "en": "you recreate the same workshop page by hand every week."
+    },
+    "with": {
+      "fr": "il duplique la page, range le contenu en sections et ajoute les images demandées.",
+      "en": "it duplicates the page, groups the content into sections and adds the images you ask for."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Figma",
+        "en": "Published by Figma"
+      },
+      {
+        "fr": "Demande le serveur Figma branché",
+        "en": "Needs the Figma server plugged in"
+      },
+      {
+        "fr": "Écrit dans ton tableau FigJam",
+        "en": "Writes into your FigJam board"
+      }
+    ],
+    "verify": {
+      "fr": "Demande de dupliquer la page de la semaine dernière en la nommant Semaine suivante : elle doit apparaître.",
+      "en": "Ask to duplicate last week's page and name it Next week: it should appear."
+    },
+    "for": {
+      "fr": "Tu animes des ateliers ou des rétros dans FigJam avec tes clients.",
+      "en": "You run workshops or retros in FigJam with your clients."
+    },
+    "not_for": {
+      "fr": "Tu veux juste un schéma depuis un texte : le skill de diagrammes est plus direct.",
+      "en": "You only want a diagram from a text: the diagram skill is more direct."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Figma : skills/figma-use-figjam",
+      "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam"
+    },
+    "contains": [
+      {
+        "fr": "Lire le contenu d'un tableau : pages, sections, notes, flèches.",
+        "en": "Read a board's content: pages, sections, notes, arrows."
+      },
+      {
+        "fr": "Créer, nommer et dupliquer des pages.",
+        "en": "Create, name and duplicate pages."
+      },
+      {
+        "fr": "Ranger le contenu en sections.",
+        "en": "Group content into sections."
+      },
+      {
+        "fr": "Ajouter, remplacer ou générer des images et des vecteurs.",
+        "en": "Add, replace or generate images and vectors."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Générer une image consomme des crédits IA de Figma : l'assistant te le dit après coup.",
+        "en": "Generating an image uses Figma AI credits: the assistant tells you afterwards."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Préparer l'atelier suivant",
+          "en": "Prepare the next workshop"
+        },
+        "ask": {
+          "fr": "Duplique la page de la semaine dernière dans mon tableau FigJam et nomme-la Semaine suivante.",
+          "en": "Duplicate last week's page in my FigJam board and name it Next week."
+        },
+        "gain": {
+          "fr": "La page prête, sans recopier.",
+          "en": "The page ready, no retyping."
+        },
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam",
+        "icon": "calendar"
+      },
+      {
+        "title": {
+          "fr": "Ranger après l'atelier",
+          "en": "Tidy after the workshop"
+        },
+        "ask": {
+          "fr": "Range les notes de mon tableau FigJam en sections par thème et donne-leur un nom court.",
+          "en": "Group my FigJam board's notes into sections by theme and give them a short name."
+        },
+        "gain": {
+          "fr": "Un tableau lisible.",
+          "en": "A readable board."
+        },
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam",
+        "icon": "feedback"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Laisse-le lire d'abord",
+          "en": "Let it read first"
+        },
+        "fr": "Demande-lui de lire le tableau avant de le modifier. Il repère ainsi les pages et sections qui existent déjà.",
+        "en": "Ask it to read the board before changing it. It then spots the pages and sections that already exist.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam",
+        "icon": "refine"
+      },
+      {
+        "title": {
+          "fr": "Duplique avant de réorganiser",
+          "en": "Duplicate before reorganising"
+        },
+        "fr": "Les changements s'appliquent directement dans ton tableau, pas sur une copie. Duplique la page avant une grosse réorganisation.",
+        "en": "Changes apply directly in your board, not on a copy. Duplicate the page before a big reorganisation.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "L'assistant ne peut rien changer ?",
+          "en": "Can't the assistant change anything?"
+        },
+        "fr": "Sans droit de modification sur le fichier, l'assistant peut lire le tableau mais pas le changer.",
+        "en": "Without edit access to the file, the assistant can read the board but not change it.",
+        "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+        "icon": "rights",
+        "workaround": {
+          "fr": "Demande le droit d'édition au propriétaire du fichier.",
+          "en": "Ask the file's owner for edit access."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Figma — skill figma-use-figjam",
+        "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-use-figjam"
+      },
+      {
+        "label": "Figma — skills",
+        "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+      }
+    ]
+  },
+  "audience": "everyone"
 }

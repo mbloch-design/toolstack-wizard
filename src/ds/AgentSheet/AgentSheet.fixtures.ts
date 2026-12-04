@@ -28,7 +28,9 @@ export const sheetStates = {
 
 export const skillStates = {
   /** A skill with an install line and a seat requirement. */
-  figmaUse: skill("figma-use"),
+  figmaUse: skill("upgrade-stripe"),
   /** Nothing to install: a page in the workspace. */
   notionSkills: skill("notion-skills"),
+  /** R4 (26/11/2026): a complete skill sheet, with its ToolTrim analysis and its SKILL.md. */
+  wordSkill: skill("docx"),
 };

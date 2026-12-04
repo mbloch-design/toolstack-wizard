@@ -1,0 +1,43 @@
+{
+  "slug": "brand-guidelines",
+  "name": "brand-guidelines",
+  "publisher": "Anthropic",
+  "official": true,
+  "repo_url": "https://github.com/anthropics/skills",
+  "skill_md_url": "https://raw.githubusercontent.com/anthropics/skills/main/skills/brand-guidelines/SKILL.md",
+  "skill_md_http": 200,
+  "license": "Apache-2.0",
+  "license_source": "LICENSE.txt du dossier du skill",
+  "last_commit": "2025-12-01",
+  "works_with": [
+    "Claude Code",
+    "Claude.ai"
+  ],
+  "install": [
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin marketplace add anthropics/skills"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin install example-skills@anthropic-agent-skills"
+    }
+  ],
+  "task": "design",
+  "audience": "graphiste",
+  "relevance": 3,
+  "fit_note": "Applique une charte graphique (couleurs, typos) à tout ce que Claude produit ; utile pour garder la cohérence d'un client, à condition d'y mettre la charte du client.",
+  "sources": [
+    {
+      "url": "https://github.com/anthropics/skills/blob/main/skills/brand-guidelines/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/anthropics/skills",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26"
+}

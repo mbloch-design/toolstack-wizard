@@ -18,7 +18,9 @@
 }
 
 .head {
-  composes: eyebrow from "../atoms.module.css";
+  font: var(--tt-field-label-font);
+  font-weight: var(--tt-w-caps);
+  letter-spacing: 0;
   padding: 0 var(--tt-space-6) var(--tt-space-3) 0;
   border-bottom: var(--tt-hairline-w) solid var(--tt-ink);
   color: var(--tt-ink);
@@ -39,6 +41,9 @@
 
 .cell {
   padding: var(--tt-space-4) 0;
+  color: var(--tt-ink);
+  font: var(--tt-text-font);
+  letter-spacing: var(--tt-text-tracking);
   vertical-align: baseline;
 }
 
@@ -74,14 +79,15 @@ tbody:first-of-type > .sectionRow > .section {
   display: flex;
   gap: var(--tt-space-1);
   align-items: center;
+  justify-content: space-between;
   width: 100%;
   min-height: var(--tt-tap);
   padding: 0;
   border: 0;
   background: none;
   color: var(--tt-ink);
-  font: var(--tt-action-small-font);
-  letter-spacing: var(--tt-action-tracking);
+  font: var(--tt-action-link-font);
+  letter-spacing: var(--tt-action-link-tracking);
   text-align: start;
   cursor: pointer;
 }
@@ -277,4 +283,26 @@ tbody:first-of-type > .sectionRow > .section {
     font: var(--tt-note-font);
     letter-spacing: var(--tt-note-tracking);
   }
+}
+
+/* The comparison table's column heads: sentence case, 12 medium, muted, like the figures' labels. */
+.compare .head {
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  font-weight: var(--tt-w-em);
+  letter-spacing: var(--tt-note-tracking);
+  text-transform: none;
+}
+
+/* A row that opens its sheet: the pointer, and a grey wash on hover (the same grey as a clickable card). */
+.compareRow[data-clickable] {
+  cursor: pointer;
+}
+
+.compareRow[data-clickable]:hover {
+  background: var(--tt-tile);
+}
+
+.mark[data-risk] {
+  color: var(--tt-review-ink);
 }

@@ -1,0 +1,334 @@
+{
+  "slug": "design-critique",
+  "name": "design-critique",
+  "display_name": {
+    "fr": "Critique de design",
+    "en": "Design critique"
+  },
+  "publisher": "Anthropic",
+  "official": true,
+  "host_tool": "claude",
+  "server": null,
+  "category": "design-tools",
+  "summary": {
+    "fr": "Obtenir un avis structuré sur une maquette.",
+    "en": "Get structured feedback on a mock-up."
+  },
+  "use_case": {
+    "fr": "Donne un retour sur une maquette ou une capture : première impression, lisibilité, hiérarchie, cohérence, accessibilité.",
+    "en": "Gives feedback on a mock-up or screenshot: first impression, usability, hierarchy, consistency, accessibility."
+  },
+  "example": {
+    "fr": "Critique cette maquette de page d'accueil avant que je la présente au client.",
+    "en": "Critique this home page mock-up before I present it to the client."
+  },
+  "meta_description": {
+    "fr": "Skill officiel d'Anthropic : un avis structuré sur une maquette (lisibilité, hiérarchie, cohérence, accessibilité). S'importe dans Claude en un ZIP.",
+    "en": "Official Anthropic skill: structured feedback on a mock-up (usability, hierarchy, consistency, accessibility). Imported into Claude as a ZIP."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Personnaliser > Compétences (Customize > Skills) avec « Upload a skill ».",
+        "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin install design@knowledge-work-plugins"
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude : l'exécution de code activée, et une capture, un lien Figma ou une description de la maquette.",
+    "en": "In Claude: code execution turned on, and a screenshot, a Figma link or a description of the mock-up."
+  },
+  "verified_on": "2026-11-26",
+  "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/design-critique",
+  "sources": [
+    {
+      "label": "Anthropic — skill design-critique (plugin design)",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/design-critique"
+    },
+    {
+      "label": "Aide Claude — utiliser les skills",
+      "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "C'est le second regard qui te manque quand tu travailles seul : il repère ce qui accroche avant le client. Il ne remplace pas ton sens esthétique, il le vérifie.",
+      "en": "It is the second pair of eyes you lack when working alone: it spots what jars before the client does. It does not replace your sense of style, it checks it.",
+      "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/design-critique"
+    },
+    "what": {
+      "fr": "Tu joins une maquette ou une capture. L'assistant la passe au crible et te rend un avis en parties, avec des pistes concrètes.",
+      "en": "You attach a mock-up or screenshot: the assistant goes through it and returns feedback in parts, with concrete leads."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui donne la grille d'un retour de design : il juge par étapes, explique pourquoi et propose une alternative.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one gives it the grid of design feedback: it judges step by step, explains why and suggests an alternative."
+    },
+    "tagline": {
+      "fr": "Un retour de design structuré avant de présenter au client.",
+      "en": "Structured design feedback before you present to the client."
+    },
+    "without": {
+      "fr": "tu présentes la maquette au client sans avoir eu un seul avis extérieur.",
+      "en": "you present the mock-up to the client without a single outside opinion."
+    },
+    "with": {
+      "fr": "tu reçois un avis en parties, avec ce qui marche et ce qu'il faut reprendre.",
+      "en": "you get feedback in parts, with what works and what to rework."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Anthropic",
+        "en": "Published by Anthropic"
+      },
+      {
+        "fr": "Aucun script ni réseau",
+        "en": "No script, no network"
+      },
+      {
+        "fr": "Import du ZIP dans Claude",
+        "en": "Import the ZIP in Claude"
+      }
+    ],
+    "verify": {
+      "fr": "Joins une capture d'écran et demande une critique. La réponse doit commencer par une première impression, puis suivre des parties.",
+      "en": "Attach a screenshot and ask for a critique: the answer should start with a first impression, then follow parts."
+    },
+    "for": {
+      "fr": "Tu crées des maquettes ou des visuels et veux un avis avant de les montrer.",
+      "en": "You create mock-ups or visuals and want an opinion before showing them."
+    },
+    "not_for": {
+      "fr": "Tu cherches un avis sur le style seul, sans lecture ni usage.",
+      "en": "You want an opinion on style alone, with no regard to reading or use."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Anthropic : plugin design, design-critique",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/design-critique"
+    },
+    "contains": [
+      {
+        "fr": "Première impression et lecture de la page.",
+        "en": "First impression and reading of the page."
+      },
+      {
+        "fr": "Contrôle de l'usage : parcours, boutons, étapes inutiles.",
+        "en": "Usability check: journey, buttons, needless steps."
+      },
+      {
+        "fr": "Hiérarchie visuelle et cohérence des éléments.",
+        "en": "Visual hierarchy and consistency of elements."
+      },
+      {
+        "fr": "Points d'accessibilité : contrastes, taille du texte.",
+        "en": "Accessibility points: contrast, text size."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il juge sur une capture ou une description, pas sur le rendu réel à l'écran.",
+        "en": "It judges from a screenshot or a description, not the real on-screen result."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Avant de présenter",
+          "en": "Before presenting"
+        },
+        "ask": {
+          "fr": "Critique cette maquette de page d'accueil pour une boulangerie avant que je la présente au client.",
+          "en": "Critique this bakery home page mock-up before I present it to the client."
+        },
+        "gain": {
+          "fr": "Les points à reprendre d'abord.",
+          "en": "The points to rework first."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/design-critique",
+        "icon": "feedback"
+      },
+      {
+        "title": {
+          "fr": "Un visuel qui ne convainc pas",
+          "en": "A visual that falls flat"
+        },
+        "ask": {
+          "fr": "Dis-moi pourquoi cette affiche ne se lit pas bien de loin et propose deux pistes.",
+          "en": "Tell me why this poster is hard to read from afar and suggest two options."
+        },
+        "gain": {
+          "fr": "Deux pistes de correction.",
+          "en": "Two ways to fix it."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/design-critique",
+        "icon": "design"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Dis le stade du travail",
+          "en": "Say the work stage"
+        },
+        "fr": "Précise si c'est une première piste ou une version finale : le retour n'est pas le même.",
+        "en": "Say whether it is a first draft or a final version: the feedback is not the same.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/design-critique",
+        "icon": "brief"
+      },
+      {
+        "title": {
+          "fr": "Indique ce qui compte",
+          "en": "Say what matters"
+        },
+        "fr": "Demande un focus, par exemple la version mobile : l'assistant creuse là où tu as un doute.",
+        "en": "Ask for a focus, for example the mobile version: the assistant digs where you have a doubt.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/design-critique",
+        "icon": "refine"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "L'avis est trop général ?",
+          "en": "Is the feedback too general?"
+        },
+        "fr": "Sans contexte, l'assistant donne un avis qui pourrait valoir pour n'importe quelle maquette.",
+        "en": "Without context, the assistant gives an opinion that could fit any mock-up.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/design-critique",
+        "icon": "limit",
+        "workaround": {
+          "fr": "Dis à qui s'adresse la maquette et ce qu'elle doit obtenir.",
+          "en": "Say who the mock-up is for and what it should achieve."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anthropic — skill design-critique (plugin design)",
+        "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/design-critique"
+      },
+      {
+        "label": "Aide Claude — utiliser les skills",
+        "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+      }
+    ]
+  },
+  "provenance": "official",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 3,
+  "checked_on": "2026-11-26",
+  "risk": {
+    "level": "read_only",
+    "fr": "Il lit ta maquette et te répond : il ne modifie aucun fichier.",
+    "en": "It reads your mock-up and answers: it changes no file."
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
+    "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
+  },
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Design",
+      "en": "Design"
+    },
+    {
+      "fr": "Retour",
+      "en": "Feedback"
+    },
+    {
+      "fr": "Maquettes",
+      "en": "Mock-ups"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-11-26",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 37059,
+    "last_update": "2026-03-13",
+    "read_on": "2026-11-26"
+  },
+  "skill_md": {
+    "path": "/skill-files/design-critique/SKILL.md",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/design/skills/design-critique/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 119,
+    "zip": {
+      "path": "/skill-files/design-critique/design-critique.zip",
+      "bytes": 6179
+    }
+  },
+  "metrics": {
+    "read_on": "2026-11-26",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/design-critique"
+    },
+    "repo": "anthropics/knowledge-work-plugins",
+    "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "installs": 6500,
+    "first_seen": "2026-02-24",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/design-critique/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/design-critique/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/design-critique/security/snyk"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il lit la page comme un premier visiteur : première impression, hiérarchie visuelle, cohérence.",
+      "en": "It reads the page like a first-time visitor: first impression, visual hierarchy, consistency."
+    },
+    {
+      "fr": "Il contrôle l'usage : parcours, boutons, étapes inutiles.",
+      "en": "It checks usability: journey, buttons, needless steps."
+    },
+    {
+      "fr": "Il relève les points d'accessibilité : contrastes, taille du texte.",
+      "en": "It flags accessibility points: contrast, text size."
+    }
+  ]
+}

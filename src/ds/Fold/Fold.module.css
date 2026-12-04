@@ -1,0 +1,64 @@
+.fold {
+  display: grid;
+  gap: 0;
+  min-width: 0;
+}
+
+.trigger {
+  box-sizing: border-box;
+  display: flex;
+  gap: var(--tt-space-3);
+  align-items: center;
+  justify-content: space-between;
+  justify-self: stretch;
+  width: 100%;
+  min-height: var(--tt-tap);
+  padding: 0;
+  border: 0;
+  border-top: var(--tt-hairline-w) solid var(--tt-line);
+  background: none;
+  text-align: start;
+  color: var(--tt-ink);
+  font: var(--tt-action-link-font);
+  letter-spacing: var(--tt-action-link-tracking);
+  cursor: pointer;
+}
+
+.trigger:hover span {
+  text-decoration: underline;
+  text-underline-offset: var(--tt-space-1);
+}
+
+.chevron {
+  flex: none;
+  transition: transform var(--tt-dur-fast, 150ms) ease;
+}
+
+.fold[data-open] .chevron {
+  transform: rotate(180deg);
+}
+
+.body {
+  display: grid;
+  gap: var(--tt-space-3);
+  padding-top: var(--tt-space-3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chevron {
+    transition: none;
+  }
+}
+
+
+.label {
+  display: inline-flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+  min-width: 0;
+}
+
+.icon {
+  display: inline-flex;
+  flex: none;
+}

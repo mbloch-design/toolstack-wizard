@@ -18,7 +18,9 @@ const PORT = 4319;
 const ALL = process.argv.includes("--all");
 const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/agents/catalog.json"), "utf8"));
 const paths = ["fr", "en"].flatMap((lang) => [
-  `/${lang}/agents`, `/${lang}/mcp`, `/${lang}/skills`,
+  `/${lang}/agents`, `/${lang}/mcp`, `/${lang}/mcp/all`, `/${lang}/skills`, `/${lang}/skills/all`, `/${lang}/agents/start`,
+  // R4 (26/11/2026): the skills' guides.
+  `/${lang}/skills/needs/documents`, `/${lang}/skills/vendors/webflow`,
   ...catalog.servers.map((s) => `/${lang}/mcp/${s.slug}`),
   ...(ALL ? catalog.skills : catalog.skills.slice(0, 5)).map((k) => `/${lang}/skills/${k.slug}`),
 ]);
@@ -50,8 +52,10 @@ try {
   for (const route of paths) {
     const want = served(route);
     if (!Object.keys(want.jsonLd).length) failures.push(`${route} : pas de JSON-LD au prérendu`);
-    await page.goto(`http://localhost:${PORT}${route}`, { waitUntil: "networkidle" });
-    await page.waitForTimeout(400);
+    // « domcontentloaded » then a pause: a blocked third-party request (an image, an analytics call) must not hold « networkidle » for ever.
+    await page.goto(`http://localhost:${PORT}${route}`, { waitUntil: "domcontentloaded" });
+    await page.waitForSelector("main h1", { timeout: 15000 }).catch(() => undefined);
+    await page.waitForTimeout(1500);
     const got = await page.evaluate((ids) => ({
       title: document.title,
       description: document.querySelector('meta[name="description"]')?.getAttribute("content") ?? "",

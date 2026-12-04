@@ -32,51 +32,51 @@ const P = (fr: string, en: string): Pair => ({ fr, en });
 export const CLIENTS: Record<ClientId, ClientEntry> = {
   claude: {
     name: P("Claude", "Claude"), group: "assistant",
-    paste: { url: P("Dans Claude, ouvrez Personnaliser > Connecteurs, cliquez sur « + Ajouter » puis « Ajouter un connecteur personnalisé », et collez l'adresse telle quelle.", "In Claude, open Customize > Connectors, click “+ Add” then “Add custom connector”, and paste the address as is.") },
+    paste: { url: P("Dans Claude, ouvre Personnaliser > Connecteurs, clique sur « + Ajouter » puis « Ajouter un connecteur personnalisé », et colle l'adresse telle quelle.", "In Claude, open Customize > Connectors, click “+ Add” then “Add custom connector”, and paste the address as is.") },
     source: "https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp",
   },
   chatgpt: {
     name: P("ChatGPT", "ChatGPT"), group: "assistant",
-    paste: { url: P("Sur chatgpt.com/plugins, cliquez sur « + » puis « Add custom MCP server », collez l'adresse sous « Connection », puis choisissez « Create as a plugin ».", "On chatgpt.com/plugins, click \u201c+\u201d then \u201cAdd custom MCP server\u201d, paste the address under \u201cConnection\u201d, then choose \u201cCreate as a plugin\u201d.") },
+    paste: { url: P("Sur chatgpt.com/plugins, clique sur « + » puis « Add custom MCP server », colle l'adresse sous « Connection », puis choisis « Create as a plugin ».", "On chatgpt.com/plugins, click \u201c+\u201d then \u201cAdd custom MCP server\u201d, paste the address under \u201cConnection\u201d, then choose \u201cCreate as a plugin\u201d.") },
     source: "https://developers.openai.com/apps-sdk/deploy/connect-chatgpt",
   },
   gemini: { name: P("Gemini", "Gemini"), group: "assistant" },
   copilot: { name: P("Copilot", "Copilot"), group: "assistant" },
   "claude-code": {
     name: P("Claude Code", "Claude Code"), group: "dev",
-    paste: { command: P("Collez-la dans votre terminal et validez : Claude Code enregistre le serveur.", "Paste it in your terminal and run it: Claude Code registers the server.") },
+    paste: { command: P("Colle-la dans ton terminal et valide : Claude Code enregistre le serveur.", "Paste it in your terminal and run it: Claude Code registers the server.") },
     source: "https://code.claude.com/docs/en/mcp",
   },
   cursor: {
     name: P("Cursor", "Cursor"), group: "dev",
     paste: {
-      config: P("Collez-la dans le fichier ~/.cursor/mcp.json pour tous vos projets, ou .cursor/mcp.json pour un seul, sous la clé « mcpServers ».", "Paste it in the ~/.cursor/mcp.json file for all your projects, or .cursor/mcp.json for one, under the \u201cmcpServers\u201d key."),
-      command: P("Collez-la dans votre terminal et validez.", "Paste it in your terminal and run it."),
+      config: P("Colle-la dans le fichier ~/.cursor/mcp.json pour tous tes projets, ou .cursor/mcp.json pour un seul, sous la clé « mcpServers ».", "Paste it in the ~/.cursor/mcp.json file for all your projects, or .cursor/mcp.json for one, under the \u201cmcpServers\u201d key."),
+      command: P("Colle-la dans ton terminal et valide.", "Paste it in your terminal and run it."),
     },
     source: "https://cursor.com/docs/context/mcp",
   },
   "vs-code": {
     name: P("VS Code", "VS Code"), group: "dev",
     paste: {
-      config: P("Dans VS Code, lancez la commande « MCP: Open User Configuration » et collez la configuration dans le fichier qui s'ouvre.", "In VS Code, run the “MCP: Open User Configuration” command and paste the configuration in the file that opens."),
-      command: P("Collez-la dans votre terminal et validez.", "Paste it in your terminal and run it."),
+      config: P("Dans VS Code, lance la commande « MCP: Open User Configuration » et colle la configuration dans le fichier qui s'ouvre.", "In VS Code, run the “MCP: Open User Configuration” command and paste the configuration in the file that opens."),
+      command: P("Colle-la dans ton terminal et valide.", "Paste it in your terminal and run it."),
     },
     source: "https://code.visualstudio.com/docs/copilot/chat/mcp-servers",
   },
   codex: {
     name: P("Codex", "Codex"), group: "dev",
     paste: {
-      command: P("Collez-la dans votre terminal et validez : Codex l'ajoute à sa configuration.", "Paste it in your terminal and run it: Codex adds it to its configuration."),
-      config: P("Ajoutez-la au fichier ~/.codex/config.toml, puis relancez Codex.", "Add it to the ~/.codex/config.toml file, then restart Codex."),
+      command: P("Colle-la dans ton terminal et valide : Codex l'ajoute à sa configuration.", "Paste it in your terminal and run it: Codex adds it to its configuration."),
+      config: P("Ajoute-la au fichier ~/.codex/config.toml, puis relance Codex.", "Add it to the ~/.codex/config.toml file, then restart Codex."),
     },
     source: "https://learn.chatgpt.com/docs/extend/mcp?surface=cli",
   },
   any: {
     name: P("Autre outil", "Another tool"), group: "other",
     paste: {
-      url: P("Collez cette adresse là où votre outil ajoute un serveur MCP distant.", "Paste this address where your tool adds a remote MCP server."),
-      config: P("Collez cette configuration dans le fichier MCP de votre outil.", "Paste this configuration in your tool's MCP file."),
-      command: P("Collez-la dans votre terminal et validez.", "Paste it in your terminal and run it."),
+      url: P("Colle cette adresse là où ton outil ajoute un serveur MCP distant.", "Paste this address where your tool adds a remote MCP server."),
+      config: P("Colle cette configuration dans le fichier MCP de ton outil.", "Paste this configuration in your tool's MCP file."),
+      command: P("Colle-la dans ton terminal et valide.", "Paste it in your terminal and run it."),
     },
   },
 };
@@ -132,7 +132,7 @@ export type CopyAction = { kind: "copy"; value: string; label: string; type: Ins
 export type PlugAction = { kind: "open"; href: string; label: string } | CopyAction;
 /**
  * A step: its words, its own action (the step holds its action, 17/11), a secondary copy under a direct link
- * (« ou copier la configuration »), and a request to copy for the assistant (« Vérifiez en lui demandant : »).
+ * (« ou copier la configuration »), and a request to copy for the assistant (« Vérifie en lui demandant : »).
  */
 export interface PlugStep { text: string; action?: PlugAction; secondary?: CopyAction; prompt?: Pair }
 
@@ -155,16 +155,16 @@ export function plugCard(sheet: McpSheet, client: ClientId, toolName: string, la
   const anyValue = row?.value ?? "";
   if (sheet.plan === "paid") steps.push({ text: t(`Il faut un forfait payant ${toolName}.`, `You need a paid ${toolName} plan.`) });
   else if (sheet.plan === "specific") steps.push({ text: t(`Il faut un forfait ${toolName} qui l'inclut (détail plus bas).`, `You need a ${toolName} plan that includes it (details below).`) });
-  else if (/\bnpx\b/.test(anyValue)) steps.push({ text: t("Node.js doit être installé sur votre ordinateur.", "Node.js must be installed on your computer.") });
-  else if (sheet.transport === "local") steps.push({ text: t(`Il fonctionne sur votre ordinateur : gardez ${toolName} ouvert pendant que vous l'utilisez.`, `It runs on your computer: keep ${toolName} open while you use it.`) });
+  else if (/\bnpx\b/.test(anyValue)) steps.push({ text: t("Node.js doit être installé sur ton ordinateur.", "Node.js must be installed on your computer.") });
+  else if (sheet.transport === "local") steps.push({ text: t(`Il fonctionne sur ton ordinateur : garde ${toolName} ouvert pendant que tu l'utilises.`, `It runs on your computer: keep ${toolName} open while you use it.`) });
 
   // 2. The action, and 3. where it goes.
   const paste = (type: InstallRow["type"]) => CLIENTS[client].paste?.[type];
   if (client === "claude" && sheet.claude_directory) {
     // Claude's own directory page (read on 17/11/2026): one click to add it from Claude.
-    steps.push({ text: t(`Ouvrez la page de ${toolName} dans le répertoire de Claude et ajoutez le connecteur.`, `Open ${toolName}'s page in Claude's directory and add the connector.`), action: { kind: "open", href: sheet.claude_directory.url, label: t("Ouvrir dans Claude", "Open in Claude") } });
+    steps.push({ text: t(`Dans Claude, ouvre la fiche ${toolName} des connecteurs et lance la connexion. Le connecteur, c'est le lien entre ton assistant et ${toolName}.`, `In Claude, open the ${toolName} page in the connectors and start the connection. The connector is the link between your assistant and ${toolName}.`), action: { kind: "open", href: sheet.claude_directory.url, label: t("Ouvrir dans Claude", "Open in Claude") } });
   } else if (row?.type === "url" && !(client === "any" || (client === "claude" && isAddress(row.value)))) {
-    steps.push({ text: t(`Ouvrez la page de ${toolName} dans ${who} et acceptez l'ajout.`, `Open ${toolName}'s page in ${who} and accept.`), action: { kind: "open", href: row.value, label: t(`Ouvrir dans ${who}`, `Open in ${who}`) } });
+    steps.push({ text: t(`Ouvre la page de ${toolName} dans ${who} et accepte l'ajout.`, `Open ${toolName}'s page in ${who} and accept.`), action: { kind: "open", href: row.value, label: t(`Ouvrir dans ${who}`, `Open in ${who}`) } });
   } else if (row) {
     const label = { url: t("Copier l'adresse", "Copy the address"), command: t("Copier la commande", "Copy the command"), config: t("Copier la configuration", "Copy the configuration"), steps: "" }[row.type];
     const what = { url: t("l'adresse du serveur", "the server address"), command: t("la commande", "the command"), config: t("la configuration", "the configuration"), steps: "" }[row.type];
@@ -172,28 +172,28 @@ export function plugCard(sheet: McpSheet, client: ClientId, toolName: string, la
     // A direct install link documented by the client (VS Code, Cursor) is the step's main action; the copy goes under it.
     const direct = client === "vs-code" ? vsCodeInstallLink(sheet) : client === "cursor" ? cursorInstallLink(sheet) : null;
     steps.push(direct
-      ? { text: t(`Ouvrez le lien dans ${who} et confirmez l'installation de ${toolName}.`, `Open the link in ${who} and confirm installing ${toolName}.`), action: { kind: "open", href: direct, label: t(`Ouvrir dans ${who}`, `Open in ${who}`) }, secondary: copy }
-      : { text: t(`Copiez ${what}.`, `Copy ${what}.`), action: copy });
+      ? { text: t(`Ouvre le lien dans ${who} et confirme l'installation de ${toolName}.`, `Open the link in ${who} and confirm installing ${toolName}.`), action: { kind: "open", href: direct, label: t(`Ouvrir dans ${who}`, `Open in ${who}`) }, secondary: copy }
+      : { text: t(`Copie ${what}.`, `Copy ${what}.`), action: copy });
     const where = paste(row.type);
     const docs = CLIENTS[client].source;
     steps.push(where ? { text: say(where, lang) }
-      : docs ? { text: t(`Pour savoir où la coller, ouvrez la documentation de ${who}.`, `To know where to paste it, open ${who}'s documentation.`), action: { kind: "open", href: docs, label: t(`Documentation de ${who}`, `${who} documentation`) } }
-      : { text: t(`${who} ne documente pas où la coller : suivez la documentation de ${toolName}, en lien dans les sources.`, `${who} does not document where to paste it: follow ${toolName}'s documentation, linked in the sources.`) });
+      : docs ? { text: t(`Pour savoir où la coller, ouvre la documentation de ${who}.`, `To know where to paste it, open ${who}'s documentation.`), action: { kind: "open", href: docs, label: t(`Documentation de ${who}`, `${who} documentation`) } }
+      : { text: t(`${who} ne documente pas où la coller : suis la documentation de ${toolName}, en lien dans les sources.`, `${who} does not document where to paste it: follow ${toolName}'s documentation, linked in the sources.`) });
   } else if (client === "cursor" && cursorInstallLink(sheet)) {
-    steps.push({ text: t(`Ouvrez le lien dans Cursor et confirmez l'installation de ${toolName}.`, `Open the link in Cursor and confirm installing ${toolName}.`), action: { kind: "open", href: cursorInstallLink(sheet)!, label: t("Ouvrir dans Cursor", "Open in Cursor") } });
+    steps.push({ text: t(`Ouvre le lien dans Cursor et confirme l'installation de ${toolName}.`, `Open the link in Cursor and confirm installing ${toolName}.`), action: { kind: "open", href: cursorInstallLink(sheet)!, label: t("Ouvrir dans Cursor", "Open in Cursor") } });
   } else if (client === "vs-code" && vsCodeInstallLink(sheet)) {
-    steps.push({ text: t(`Ouvrez le lien dans VS Code et confirmez l'installation de ${toolName}.`, `Open the link in VS Code and confirm installing ${toolName}.`), action: { kind: "open", href: vsCodeInstallLink(sheet)!, label: t("Ouvrir dans VS Code", "Open in VS Code") } });
+    steps.push({ text: t(`Ouvre le lien dans VS Code et confirme l'installation de ${toolName}.`, `Open the link in VS Code and confirm installing ${toolName}.`), action: { kind: "open", href: vsCodeInstallLink(sheet)!, label: t("Ouvrir dans VS Code", "Open in VS Code") } });
   } else if (way && (way.how === "connector" || way.how === "plugin")) {
     steps.push({ text: way.how === "connector"
-      ? t(`Dans ${who}, ouvrez la liste des connecteurs et choisissez ${toolName}.`, `In ${who}, open the list of connectors and pick ${toolName}.`)
-      : t(`Dans ${who}, ajoutez l'application ${toolName} depuis la liste des applications.`, `In ${who}, add the ${toolName} app from the list of apps.`) });
+      ? t(`Dans ${who}, ouvre la fiche ${toolName} des connecteurs et lance la connexion.`, `In ${who}, open the ${toolName} page in the connectors and start the connection.`)
+      : t(`Dans ${who}, ajoute l'application ${toolName} depuis la liste des applications.`, `In ${who}, add the ${toolName} app from the list of apps.`) });
   } else {
     const address = sheet.install.filter(isCopyRow).find((r) => r.client === "any" && r.type === "url");
     if (address && paste("url")) {
-      steps.push({ text: t("Copiez l'adresse du serveur.", "Copy the server address."), action: { kind: "copy", value: address.value, label: t("Copier l'adresse", "Copy the address"), type: "url" } });
+      steps.push({ text: t("Copie l'adresse du serveur.", "Copy the server address."), action: { kind: "copy", value: address.value, label: t("Copier l'adresse", "Copy the address"), type: "url" } });
       steps.push({ text: say(paste("url")!, lang) });
     } else {
-      steps.push({ text: t(`${toolName} ne détaille pas ce branchement pour ${who} : suivez sa documentation, en lien dans les sources.`, `${toolName} does not detail this setup for ${who}: follow its documentation, linked in the sources.`) });
+      steps.push({ text: t(`${toolName} ne détaille pas ce branchement pour ${who} : suis sa documentation, en lien dans les sources.`, `${toolName} does not detail this setup for ${who}: follow its documentation, linked in the sources.`) });
     }
   }
 
@@ -201,9 +201,9 @@ export function plugCard(sheet: McpSheet, client: ClientId, toolName: string, la
   const example = sheet.examples?.[0];
   const auth = sheet.auth ?? [];
   const sign = auth.includes("oauth")
-    ? t(`Connectez votre compte ${toolName} et lisez les accès demandés.`, `Connect your ${toolName} account and read the access requested.`)
-    : auth.includes("key") ? t(`Créez une clé d'accès dans ${toolName} et donnez-la quand elle est demandée.`, `Create an access key in ${toolName} and give it when asked.`) : "";
-  const check: PlugStep | null = example ? { text: t("Vérifiez en lui demandant :", "Check it by asking:"), prompt: example } : null;
+    ? t(`Connecte ton compte ${toolName}. ${who} te montre ce qu'il pourra voir : lis avant d'accepter.`, `Connect your ${toolName} account. ${who} shows what it will be able to see: read before accepting.`)
+    : auth.includes("key") ? t(`Crée une clé d'accès dans ${toolName} et donne-la quand elle est demandée.`, `Create an access key in ${toolName} and give it when asked.`) : "";
+  const check: PlugStep | null = example ? { text: t("Pour tester, demande-lui :", "To test it, ask:"), prompt: example } : null;
   if (sign && check && steps.length + 2 > 4) steps.push({ ...check, text: `${sign} ${check.text}` });
   else {
     if (sign) steps.push({ text: sign });

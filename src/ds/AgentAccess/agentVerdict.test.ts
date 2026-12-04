@@ -22,7 +22,7 @@ describe("agent verdict (step 2, consequence vocabulary)", () => {
   });
 
   it("says reading only and a local install in plain words", () => {
-    expect(agentVerdict(agentAccessStates.googleAnalytics, "fr")).toBe("S'installe sur votre ordinateur pour votre assistant. En lecture seule : sans effet sur vos données.");
+    expect(agentVerdict(agentAccessStates.googleAnalytics, "fr")).toBe("S'installe sur ton ordinateur pour ton assistant. En lecture seule : sans effet sur tes données.");
   });
 
   it("says « none » without a date", () => {

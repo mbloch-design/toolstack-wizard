@@ -2,8 +2,8 @@
   "slug": "figma-swiftui",
   "name": "figma-swiftui",
   "display_name": {
-    "fr": "Figma vers SwiftUI",
-    "en": "Figma to SwiftUI"
+    "fr": "Passer de Figma à SwiftUI, et inversement",
+    "en": "Go from Figma to SwiftUI and back"
   },
   "publisher": "Figma",
   "official": true,
@@ -36,7 +36,7 @@
       "client": "any",
       "type": "steps",
       "value": {
-        "fr": "Installez le plugin Figma dans l'un de ces outils : les skills sont inclus automatiquement.",
+        "fr": "Installe le plugin Figma dans l'un de ces outils : les skills sont inclus automatiquement.",
         "en": "When you install the Figma plugin in one of these tools, the skills are included automatically."
       }
     },
@@ -60,6 +60,236 @@
     {
       "label": "Figma — repository",
       "url": "https://github.com/figma/mcp-server-guide"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "unknown",
+      "redistribute": false
+    },
+    "score": 80,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 2263,
+    "last_update": "2026-10-14",
+    "read_on": "2026-12-03"
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/figma/mcp-server-guide/figma-swiftui"
+    },
+    "repo": "figma/mcp-server-guide",
+    "repo_url": "https://github.com/figma/mcp-server-guide",
+    "installs": 1794,
+    "first_seen": "2026-06-09",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-swiftui/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-swiftui/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-swiftui/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "figma",
+  "layout": "directory",
+  "risk": {
+    "level": "network",
+    "fr": "Il lit ton Figma, et peut écrire dans ton fichier ou ton projet iOS.",
+    "en": "It reads your Figma, and can write into your file or your iOS project."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Une maquette d'app iPhone doit devenir du SwiftUI propre, pas une copie pixel par pixel. Ce skill traduit dans les deux sens.",
+      "en": "An iPhone app mockup should become clean SwiftUI, not a pixel-for-pixel copy. This skill translates both ways.",
+      "source": "https://help.figma.com/hc/en-us/articles/39166810751895"
+    },
+    "what": {
+      "fr": "L'assistant demande d'abord le sens voulu : design vers code, ou code vers design. Il traduit ensuite les écrans en respectant les couleurs et symboles d'iOS.",
+      "en": "The assistant first asks the direction: design to code, or code to design. It then translates the screens, respecting iOS colors and symbols."
+    },
+    "verify": {
+      "fr": "Donne un lien Figma et des fichiers Swift sans préciser. Il doit demander le sens de la traduction avant de commencer.",
+      "en": "Give a Figma link and Swift files without details. It should ask the translation direction before starting."
+    },
+    "for": {
+      "fr": "Tu développes une app iOS en SwiftUI et travailles avec des maquettes Figma.",
+      "en": "You build an iOS app in SwiftUI and work with Figma mockups."
+    },
+    "not_for": {
+      "fr": "Tu développes pour le web ou Android : ce skill ne traduit que SwiftUI.",
+      "en": "You develop for web or Android: this skill only translates SwiftUI."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Figma : skills/figma-swiftui",
+      "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-swiftui"
+    },
+    "contains": [
+      {
+        "fr": "Demander le sens : design vers code ou code vers design.",
+        "en": "Asking the direction: design to code or code to design."
+      },
+      {
+        "fr": "Lire le design avec un cadrage propre à Swift.",
+        "en": "Reading the design with a Swift-oriented framing."
+      },
+      {
+        "fr": "Traduire les couleurs système d'iOS en couleurs sémantiques, pas en valeurs fixes.",
+        "en": "Translating iOS system colors into semantic colors, not fixed values."
+      },
+      {
+        "fr": "Garder les symboles du système par leur nom.",
+        "en": "Keeping system symbols by name."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Le code produit par l'outil de lecture sert de repère, pas de source à recopier.",
+        "en": "The code the reading tool produces is a guide, not a source to copy."
+      },
+      {
+        "fr": "Il se limite à SwiftUI.",
+        "en": "It is limited to SwiftUI."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Une maquette vers du code",
+          "en": "A mockup to code"
+        },
+        "ask": {
+          "fr": "Traduis cet écran Figma en vue SwiftUI pour mon projet iOS.",
+          "en": "Translate this Figma screen into a SwiftUI view for my iOS project."
+        },
+        "gain": {
+          "fr": "Une vue SwiftUI propre.",
+          "en": "A clean SwiftUI view."
+        },
+        "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+        "icon": "design"
+      },
+      {
+        "title": {
+          "fr": "Du code vers Figma",
+          "en": "Code to Figma"
+        },
+        "ask": {
+          "fr": "Pousse mes vues SwiftUI d'accueil dans mon fichier Figma.",
+          "en": "Push my SwiftUI home views into my Figma file."
+        },
+        "gain": {
+          "fr": "Figma aligné sur l'app.",
+          "en": "Figma aligned with the app."
+        },
+        "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+        "icon": "task"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Précise le sens tout de suite",
+          "en": "State the direction at once"
+        },
+        "fr": "Si tu donnes un lien Figma et du code, dis dans quel sens traduire.",
+        "en": "If you give both a Figma link and code, say which way to translate.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-swiftui",
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Code trop proche du design ?",
+          "en": "Code too close to the mockup?"
+        },
+        "fr": "Le code lu dans Figma est une référence de structure, pas du Swift à recopier tel quel.",
+        "en": "The code read from Figma is a structure reference, not Swift to copy as is.",
+        "workaround": {
+          "fr": "Demande une version qui suit les motifs iOS habituels.",
+          "en": "Ask for a version that follows usual iOS patterns."
+        },
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-swiftui",
+        "icon": "refine"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Figma : skills",
+        "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+      },
+      {
+        "label": "Figma : dépôt du skill",
+        "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-swiftui"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Figma. Il traduit entre Figma et SwiftUI.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Figma. It translates between Figma and SwiftUI."
+    },
+    "tagline": {
+      "fr": "Figma et SwiftUI, dans les deux sens.",
+      "en": "Figma and SwiftUI, both ways."
+    },
+    "without": {
+      "fr": "tu recopies la maquette en Swift à l'œil.",
+      "en": "you copy the mockup into Swift by eye."
+    },
+    "with": {
+      "fr": "l'assistant traduit en suivant les usages d'iOS.",
+      "en": "the assistant translates following iOS conventions."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Figma",
+        "en": "Published by Figma"
+      },
+      {
+        "fr": "Il faut le serveur MCP Figma",
+        "en": "Needs the Figma MCP server"
+      },
+      {
+        "fr": "Installé avec le plugin Figma",
+        "en": "Installed with the Figma plugin"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il demande le sens : design vers code ou l'inverse.",
+      "en": "It asks the direction: design to code or the reverse."
+    },
+    {
+      "fr": "Il traduit en suivant les couleurs et symboles d'iOS.",
+      "en": "It translates following iOS colors and symbols."
+    },
+    {
+      "fr": "Il garde la structure, pas un copier-coller du design.",
+      "en": "It keeps the structure, not a copy-paste of the design."
     }
   ]
 }

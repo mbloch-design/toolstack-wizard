@@ -1,4 +1,4 @@
-import { forwardRef, useEffect, useRef, type ComponentType, type MouseEvent, type ReactElement, type ReactNode, type RefAttributes } from "react";
+import { Fragment, forwardRef, useEffect, useRef, type ComponentType, type MouseEvent, type ReactElement, type ReactNode, type RefAttributes } from "react";
 import * as Popover from "@radix-ui/react-popover";
 import { PanelLeftClose, PanelLeftOpen, Search } from "@/lib/icons";
 import Tooltip from "../Tooltip/Tooltip";
@@ -27,7 +27,10 @@ function Count({ value, max = 99 }: { value: number; max?: number }) {
   return <span key={value} className={styles.count} data-bump={first.current ? undefined : ""} aria-hidden="true">{value > max ? `${max}+` : value}</span>;
 }
 
-export type SideItem = { id: string; label: string; to: string; icon: ReactNode; current?: boolean; count?: number };
+export type SideSubItem = { id: string; label: string; to: string; current?: boolean };
+export type SideItem = { id: string; label: string; to: string; icon: ReactNode; current?: boolean; count?: number;
+  /** A group that opens under the item while the section is open (like the docs' sidebars): the entries, the open state follows the navigation. */
+  children?: SideSubItem[]; section?: boolean };
 
 /** The sidebar: the sign, the way to fold it, the places of the site, and the submit link at the foot. */
 export function Sidebar({ link: Link = PlainLink, logo, mark, home, expanded, onToggle, label, items, nav, foot, lang }: {
@@ -51,12 +54,20 @@ export function Sidebar({ link: Link = PlainLink, logo, mark, home, expanded, on
       </div>
       {nav ?? <nav className={styles.nav} aria-label={label}>
         {items.map((item) => (
-          <Folded key={item.id} on={!expanded} label={item.label}><Link to={item.to} className={styles.sideLink} aria-current={item.current ? "page" : undefined}
-            aria-label={item.count ? `${item.label} · ${item.count}` : undefined}>
-            <span className={styles.sideIcon} aria-hidden="true" data-stack-target={item.id === "stack" ? "" : undefined}>{item.icon}{!expanded && <Count value={item.count ?? 0} />}</span>
-            <span className={styles.sideLabel}>{item.label}</span>
-            {expanded && <Count value={item.count ?? 0} />}
-          </Link></Folded>
+          <Fragment key={item.id}>
+            <Folded on={!expanded} label={item.label}><Link to={item.to} className={styles.sideLink} aria-current={item.current && !item.children ? "page" : undefined} data-section={item.section ? "" : undefined}
+              aria-label={item.count ? `${item.label} · ${item.count}` : undefined}>
+              <span className={styles.sideIcon} aria-hidden="true" data-stack-target={item.id === "stack" ? "" : undefined}>{item.icon}{!expanded && <Count value={item.count ?? 0} />}</span>
+              <span className={styles.sideLabel}>{item.label}</span>
+              {expanded && <Count value={item.count ?? 0} />}
+            </Link></Folded>
+            {/* The group opens with the navigation (no chevron to click), only when the sidebar is open. */}
+            {expanded && item.section && item.children && (
+              <ul className={styles.subNav} aria-label={item.label}>
+                {item.children.map((child) => <li key={child.id}><Link to={child.to} className={styles.subLink} aria-current={child.current ? "page" : undefined}>{child.label}</Link></li>)}
+              </ul>
+            )}
+          </Fragment>
         ))}
       </nav>}
       {foot && <div className={styles.sideFoot}>{foot}</div>}
@@ -142,8 +153,8 @@ export function MenuSetting({ name, children }: { name: string; children: ReactN
 }
 
 /** A place to go from the menu (« Paramètres », « Se déconnecter »). */
-export function MenuLink({ link: Link = PlainLink, to, icon, children, onClick }: { link?: ShellLink; to: string; icon: ReactNode; children: ReactNode; onClick?: () => void }) {
-  return <Link to={to} className={styles.menuLink} onClick={onClick}><span aria-hidden="true">{icon}</span>{children}</Link>;
+export function MenuLink({ link: Link = PlainLink, to, icon, children, onClick, sub = false }: { link?: ShellLink; to: string; icon: ReactNode; children: ReactNode; onClick?: () => void; /** An entry of the group under its parent (indented, in 14). */ sub?: boolean }) {
+  return <Link to={to} className={styles.menuLink} onClick={onClick} {...(sub ? { "data-sub": "" } : {})}><span aria-hidden="true">{icon}</span>{children}</Link>;
 }
 
 /** Phone: the way up to the parent page, in the logo's place (« ‹ Outils »). */

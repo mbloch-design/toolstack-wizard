@@ -55,5 +55,267 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
-  ]
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-07-19",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-asset-audit/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/asset-audit/SKILL.md",
+    "license": "MIT",
+    "lines": 406
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/asset-audit"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 318,
+    "first_seen": "2026-01-21",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/asset-audit/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/asset-audit/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/webflow/webflow-skills/asset-audit/security/snyk"
+      }
+    ]
+  },
+  "display_name": {
+    "fr": "Textes alternatifs des images Webflow",
+    "en": "Alt text for Webflow images"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "risk": {
+    "level": "network",
+    "fr": "Il renomme tes images et réécrit leurs textes : valide la liste avant l'application.",
+    "en": "It renames your images and rewrites their text: approve the list before it applies."
+  },
+  "linked_tool": "webflow",
+  "summary_points": [
+    {
+      "fr": "Il repère les images sans texte alternatif ou avec un texte trop pauvre.",
+      "en": "It spots images with no alt text or with a poor one."
+    },
+    {
+      "fr": "Il regarde chaque image et propose un texte et un nom adaptés au référencement.",
+      "en": "It looks at each image and suggests alt text and a search-friendly name."
+    },
+    {
+      "fr": "Il n'applique que la liste validée, et garde les anciennes valeurs pour annuler.",
+      "en": "It only applies the approved list and keeps the old values so you can undo."
+    }
+  ],
+  "layout": "directory",
+  "advice": {
+    "verdict": {
+      "fr": "Ce skill repère les images Webflow sans texte alternatif ni nom propre, et rédige les corrections. Rien ne change sans ton accord.",
+      "en": "This skill finds the Webflow images with no alt text or tidy name, and drafts the fixes. Nothing changes without your approval.",
+      "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit"
+    },
+    "what": {
+      "fr": "Quand tu demandes un audit des images, l'assistant regarde chaque fichier du site. Il propose un texte alternatif et un nom adapté, que tu valides un par un.",
+      "en": "When you ask for an image audit, the assistant looks at each file on the site. It suggests alt text and a suitable name that you approve one by one."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à soigner les images d'un site Webflow. Il rédige le texte alternatif, qui décrit l'image aux lecteurs d'écran, et le nom du fichier.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to look after a Webflow site's images. It writes the alt text, which describes the image to screen readers, and the file name."
+    },
+    "tagline": {
+      "fr": "Les images de ton site Webflow, décrites et bien nommées.",
+      "en": "Your Webflow site's images, described and well named."
+    },
+    "without": {
+      "fr": "tu ouvres chaque image dans Webflow pour écrire son texte alternatif.",
+      "en": "you open each image in Webflow to write its alt text."
+    },
+    "with": {
+      "fr": "il regarde chaque image, propose un texte et un nom, et applique ceux que tu valides.",
+      "en": "it looks at each image, suggests text and a name, and applies the ones you approve."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Demande le serveur Webflow",
+        "en": "Needs the Webflow server"
+      },
+      {
+        "fr": "Modifie ton site avec ton accord",
+        "en": "Edits your site with your approval"
+      }
+    ],
+    "verify": {
+      "fr": "Demande l'audit de tes images : tu dois recevoir la liste de celles sans texte alternatif ou mal nommées.",
+      "en": "Ask for an image audit: you should get the images with no alt text or a poor name."
+    },
+    "for": {
+      "fr": "Tu livres des sites Webflow et veux de bons textes alternatifs sans les écrire à la main.",
+      "en": "You deliver Webflow sites and want good alt text without writing it by hand."
+    },
+    "not_for": {
+      "fr": "Tu veux contrôler l'accessibilité d'un site entier : prends plutôt le skill d'audit d'accessibilité.",
+      "en": "You want to check a whole site's accessibility: take the accessibility audit skill instead."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/asset-audit",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit"
+    },
+    "contains": [
+      {
+        "fr": "Repérer les images sans texte alternatif, ou avec un texte trop court ou répétitif.",
+        "en": "Spot images with no alt text, or with text that is too short or repetitive."
+      },
+      {
+        "fr": "Repérer les noms peu parlants : photos d'appareil, captures d'écran, noms génériques.",
+        "en": "Spot uninformative names: camera uploads, screenshots, generic names."
+      },
+      {
+        "fr": "Regarder chaque image pour décrire ce qu'elle montre.",
+        "en": "Look at each image to describe what it shows."
+      },
+      {
+        "fr": "Proposer des noms lisibles par les moteurs de recherche, en minuscules et tirets.",
+        "en": "Suggest names search engines can read, in lowercase with hyphens."
+      },
+      {
+        "fr": "Garder les anciennes valeurs pour pouvoir annuler juste après.",
+        "en": "Keep the old values so you can undo right after."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Si une image ne peut pas être regardée, le skill se rabat sur son nom de fichier et le signale.",
+        "en": "If an image cannot be viewed, the skill falls back on its file name and flags it."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Après une refonte",
+          "en": "After a redesign"
+        },
+        "ask": {
+          "fr": "Audite les images de mon site Webflow : liste celles sans texte alternatif et propose un texte pour chacune.",
+          "en": "Audit my Webflow site's images: list those with no alt text and suggest text for each."
+        },
+        "gain": {
+          "fr": "Des textes prêts à valider.",
+          "en": "Texts ready to approve."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
+        "icon": "web"
+      },
+      {
+        "title": {
+          "fr": "Ranger les noms",
+          "en": "Tidy the names"
+        },
+        "ask": {
+          "fr": "Repère les images nommées IMG ou capture d'écran et propose-moi des noms clairs, sans rien appliquer encore.",
+          "en": "Find images named IMG or screenshot and suggest clear names, without applying anything yet."
+        },
+        "gain": {
+          "fr": "Un nom clair par image.",
+          "en": "A clear name for each image."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
+        "icon": "search"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Choisis ce que tu veux",
+          "en": "Choose what you want"
+        },
+        "fr": "Dis si tu veux les textes alternatifs, les noms, ou les deux. Le skill s'adapte à ta demande.",
+        "en": "Say whether you want the alt text, the names, or both. The skill adapts to your request.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
+        "icon": "brief"
+      },
+      {
+        "title": {
+          "fr": "Un modèle de nom",
+          "en": "A naming pattern"
+        },
+        "fr": "Si beaucoup d'images se ressemblent, demande un modèle de nom commun : catégorie, puis description.",
+        "en": "If many images look alike, ask for a common naming pattern: category, then description.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
+        "icon": "copy"
+      },
+      {
+        "title": {
+          "fr": "Applique par petits lots",
+          "en": "Apply in small batches"
+        },
+        "fr": "Les noms et les textes changent dans les ressources du site, et le skill propose d'annuler juste après. Applique d'abord quelques images.",
+        "en": "Names and texts change in the site's assets, and the skill offers to undo right after. Apply a few images first.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Texte alternatif trop vague ?",
+          "en": "Is the alt text too vague?"
+        },
+        "fr": "L'assistant décrit ce qu'il voit, pas ton intention. Un texte alternatif peut rester trop vague.",
+        "en": "The assistant describes what it sees, not what you intend. Alt text can stay too vague.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
+        "icon": "refine",
+        "workaround": {
+          "fr": "Relis les textes signalés comme vagues et réécris-les avec ton contexte.",
+          "en": "Reread the texts flagged as vague and rewrite them with your context."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow — skill asset-audit",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit"
+      },
+      {
+        "label": "Webflow — skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      }
+    ]
+  },
+  "audience": "everyone"
 }

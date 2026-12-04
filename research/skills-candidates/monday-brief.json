@@ -1,0 +1,43 @@
+{
+  "slug": "monday-brief",
+  "name": "monday-brief",
+  "publisher": "Anthropic",
+  "official": true,
+  "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+  "skill_md_url": "https://raw.githubusercontent.com/anthropics/knowledge-work-plugins/main/small-business/skills/monday-brief/SKILL.md",
+  "skill_md_http": 200,
+  "license": "Apache-2.0",
+  "license_source": "licence du dépôt (API GitHub)",
+  "last_commit": "2026-09-15",
+  "works_with": [
+    "Claude Code",
+    "Claude Cowork"
+  ],
+  "install": [
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin install small-business@knowledge-work-plugins"
+    }
+  ],
+  "task": "comptes rendus",
+  "audience": "consultant·e",
+  "relevance": 3,
+  "fit_note": "Résume en début de semaine ce qui est en cours et à faire ; utile pour piloter plusieurs clients en parallèle.",
+  "sources": [
+    {
+      "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/monday-brief/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26"
+}

@@ -6,15 +6,15 @@
   "host_tool": "google-analytics",
   "category": "analytics",
   "summary": {
-    "fr": "Le serveur officiel de Google Analytics permet à votre assistant de lire vos comptes, propriétés et rapports, y compris en temps réel. Il s'installe sur votre ordinateur avec Python et des identifiants Google Cloud : c'est le plus technique de la section.",
+    "fr": "Le serveur officiel de Google Analytics permet à ton assistant de lire tes comptes, propriétés et rapports. Cela inclut le temps réel. Il s'installe sur ton ordinateur avec Python et des identifiants Google Cloud : c'est le plus technique de la section.",
     "en": "Google Analytics' official server lets your assistant read your accounts, properties and reports, realtime included. It is installed on your computer with Python and Google Cloud credentials: the most technical one in this section."
   },
   "card": {
-    "fr": "Lire vos chiffres de trafic, en temps réel aussi.",
-    "en": "Read your traffic figures, realtime included."
+    "fr": "Le bilan du mois, si un terminal ne fait pas peur.",
+    "en": "The monthly review, if a terminal is fine by you."
   },
   "meta_description": {
-    "fr": "Google Analytics dans Claude : le bilan du mois et le trafic en direct, en lecture seule. L'avis d'un free : utile si un terminal ne vous fait pas peur.",
+    "fr": "Google Analytics dans Claude : le bilan du mois et le trafic en direct, en lecture seule. L'avis d'un freelance : utile si un terminal ne te fait pas peur.",
     "en": "Google Analytics in Claude: the monthly review and live traffic, read only, in plain words. A freelancer's view: worth it if a terminal doesn't scare you."
   },
   "examples": [
@@ -32,11 +32,11 @@
     }
   ],
   "for": {
-    "fr": "Vous suivez votre site dans Google Analytics et voulez des réponses sans construire de rapport.",
+    "fr": "Tu suis ton site dans Google Analytics et veux des réponses sans construire de rapport.",
     "en": "You track your site in Google Analytics and want answers without building a report."
   },
   "not_for": {
-    "fr": "Vous voulez un branchement en un clic : ce serveur s'installe sur votre ordinateur, avec Python et des identifiants Google Cloud.",
+    "fr": "Tu veux un branchement en un clic. Ce serveur s'installe sur ton ordinateur, avec Python et des identifiants Google Cloud.",
     "en": "You want a one-click setup: this server is installed on your computer, with Python and Google Cloud credentials."
   },
   "control": [
@@ -46,16 +46,16 @@
         "en": "Read only"
       },
       "icon": "read",
-      "fr": "Il ne fait que lire : il ne demande qu'un accès en lecture seule à vos données Analytics.",
+      "fr": "Il ne fait que lire : il ne demande qu'un accès en lecture seule à tes données Analytics.",
       "en": "It only reads: the access requested is read-only on your Analytics data."
     },
     {
       "title": {
-        "fr": "Vos propriétés, pas plus",
+        "fr": "Tes propriétés, pas plus",
         "en": "Your properties, no more"
       },
       "icon": "account",
-      "fr": "Il ne voit que les propriétés où votre compte a au moins le rôle Lecteur.",
+      "fr": "Il ne voit que les propriétés où ton compte a au moins le rôle Lecteur.",
       "en": "It only sees the properties where your account has at least the Viewer role."
     }
   ],
@@ -75,20 +75,6 @@
       }
     ]
   },
-  "troubleshoot": [
-    {
-      "fr": "Erreur 403 : activez les API Admin et Data dans votre projet Google Cloud, et vérifiez vos droits sur la propriété.",
-      "en": "Error 403: turn on the Admin and Data APIs in your Google Cloud project, and check your rights on the property."
-    },
-    {
-      "fr": "« Insufficient authentication scopes » : reconnectez-vous en demandant la lecture Analytics.",
-      "en": "“Insufficient authentication scopes”: sign in again asking for Analytics read access."
-    },
-    {
-      "fr": "Il faut Python 3.10 ou plus sur l'ordinateur.",
-      "en": "Python 3.10 or later is needed on the computer."
-    }
-  ],
   "verified_on": "2026-11-16",
   "transport": "local",
   "access": "read",
@@ -171,7 +157,7 @@
     }
   ],
   "tools_note": {
-    "fr": "La documentation Google présente le serveur comme en lecture seule ; le dépôt officiel décrit aussi trois outils d'écriture facultatifs, désactivés par défaut. Seule la liste de Google est reprise ici.",
+    "fr": "La documentation Google présente le serveur comme en lecture seule. Le dépôt officiel décrit aussi trois outils d'écriture facultatifs, désactivés par défaut. Seule la liste de Google est reprise ici.",
     "en": "Google's documentation says the server is read-only; the official repository also describes three optional write tools, off by default. Only Google's list is shown here."
   },
   "install": [
@@ -198,7 +184,7 @@
     "google-analytics-admin-api-basics"
   ],
   "note": {
-    "fr": "Serveur à installer sur votre ordinateur et à relier par des identifiants Google Cloud : une mise en place technique.",
+    "fr": "Serveur à installer sur ton ordinateur et à relier par des identifiants Google Cloud : une mise en place technique.",
     "en": "A server to install on your computer and connect with Google Cloud credentials: a technical setup."
   },
   "docs_url": "https://developers.google.com/analytics/devguides/MCP",
@@ -214,12 +200,12 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si vous êtes à l'aise avec un terminal, ou si quelqu'un peut l'installer pour vous une fois, ça vaut l'effort : vous posez vos questions de trafic en français au lieu de construire des rapports. Sinon, passez votre tour : il faut Python, un projet Google Cloud et des identifiants à configurer.",
-      "en": "If you're comfortable with a terminal, or someone can set it up for you once, it's worth the effort: you ask your traffic questions in plain words instead of building reports. Otherwise, skip it: it takes Python, a Google Cloud project and credentials to configure.",
+      "fr": "Tu es à l'aise avec un terminal, ou quelqu'un peut l'installer pour toi une fois ? Alors ça vaut l'effort : tu poses tes questions de trafic en français. Sinon, passe ton tour : il faut Python, un projet Google Cloud et des identifiants.",
+      "en": "Are you comfortable with a terminal, or can someone set it up for you once? Then it's worth the effort: you ask your traffic questions in plain language. If not, skip it: you need Python, a Google Cloud project and credentials.",
       "source": "https://developers.google.com/analytics/devguides/MCP"
     },
     "intro": {
-      "fr": "Google Analytics, c'est la mine d'or que tout le monde a et que personne n'a le temps de creuser. Ce serveur vous donne une pioche qui parle : « d'où viennent mes visiteurs ? », « quelles pages amènent des demandes de devis ? ». Il ne fait que lire vos chiffres, rien à casser de ce côté-là. Le prix à payer est à l'entrée : l'installation se fait sur votre ordinateur, à la main. Un utilisateur résume bien : trop dur à installer, mais « magique » une fois en route.",
+      "fr": "Google Analytics, c'est la mine d'or que tout le monde a et que personne n'a le temps de creuser. Ce serveur te donne une pioche qui parle. Tu demandes « d'où viennent mes visiteurs ? » ou « quelles pages amènent des demandes de devis ? ». Il ne fait que lire tes chiffres, rien à casser de ce côté-là. Le prix à payer est à l'entrée : l'installation se fait sur ton ordinateur, à la main. Un utilisateur résume bien : trop dur à installer, mais « magique » une fois en route.",
       "en": "Google Analytics is the gold mine everyone has and nobody has time to dig. This server hands you a pickaxe that talks: “where do my visitors come from?”, “which pages bring in quote requests?”. It only reads your numbers, so nothing to break there. The price is paid at the door: setup happens on your computer, by hand. One user puts it well: too hard to install, but “magical” once it runs."
     },
     "situations": [
@@ -267,7 +253,7 @@
           "en": "Which pages bring in the most quote requests this quarter, and through which channel do those visitors arrive?"
         },
         "gain": {
-          "fr": "Les pages qui vous ramènent des clients.",
+          "fr": "Les pages qui te ramènent des clients.",
           "en": "The pages that bring you clients."
         },
         "source": "https://github.com/googleanalytics/google-analytics-mcp",
@@ -281,7 +267,7 @@
           "fr": "Le rôle Lecteur suffit",
           "en": "Viewer role is enough"
         },
-        "fr": "Le compte utilisé n'a besoin que du rôle Lecteur sur la propriété. Pour le site d'un client, demandez-lui ce rôle, pas plus.",
+        "fr": "Le compte utilisé n'a besoin que du rôle Lecteur sur la propriété. Pour le site d'un client, demande-lui ce rôle, pas plus.",
         "en": "The account used only needs the Viewer role on the property. For a client's site, ask them for that role, nothing more.",
         "source": "https://developers.google.com/analytics/devguides/MCP",
         "community": false,
@@ -292,7 +278,7 @@
           "fr": "Des chemins complets",
           "en": "Full paths"
         },
-        "fr": "Dans le fichier de configuration, écrivez les chemins en entier : beaucoup d'assistants ne comprennent pas « ~ » ni les raccourcis du terminal.",
+        "fr": "Dans le fichier de configuration, écris les chemins en entier. Beaucoup d'assistants ne comprennent pas « ~ » ni les raccourcis du terminal.",
         "en": "In the config file, write paths out in full: many assistants don't understand “~” or terminal shortcuts.",
         "source": "https://developers.google.com/analytics/devguides/MCP",
         "community": false,
@@ -313,14 +299,14 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Une installation pour initiés",
-          "en": "A setup for insiders"
+          "fr": "L'installation n'en finit pas ?",
+          "en": "The setup takes forever?"
         },
-        "fr": "Python, projet Google Cloud, API à activer, identifiants : des utilisateurs jugent l'installation hors de portée de la plupart des non-développeurs.",
-        "en": "Python, a Google Cloud project, APIs to turn on, credentials: users find setup out of reach for most non-developers.",
+        "fr": "L'installation peut prendre une heure la première fois.",
+        "en": "Setting it up can take an hour the first time.",
         "workaround": {
-          "fr": "Faites-vous aider une fois par quelqu'un d'à l'aise, en suivant le guide de Google pas à pas.",
-          "en": "Get help once from someone comfortable with it, following Google's guide step by step."
+          "fr": "Fais-la avec quelqu'un qui connaît le terminal.",
+          "en": "Do it with someone who knows the terminal."
         },
         "source": "https://github.com/googleanalytics/google-analytics-mcp/issues/106",
         "community": true,
@@ -328,14 +314,14 @@
       },
       {
         "title": {
-          "fr": "Erreur 403 au premier essai",
-          "en": "Error 403 on first try"
+          "fr": "Erreur 403 au premier essai ?",
+          "en": "Error 403 on first try?"
         },
-        "fr": "Avec vos identifiants personnels, Google exige un projet Cloud où les API Analytics sont activées ; sans lui, l'accès est refusé.",
-        "en": "With your personal credentials, Google requires a Cloud project with the Analytics APIs turned on; without it, access is denied.",
+        "fr": "Avec tes identifiants personnels, Google exige un projet Cloud avec Analytics activé. Sans lui, l'accès est refusé.",
+        "en": "With your personal credentials, Google requires a Cloud project with Analytics turned on. Without it, access is refused.",
         "workaround": {
-          "fr": "Activez les API Admin et Data dans votre projet et indiquez son identifiant dans la configuration.",
-          "en": "Turn on the Admin and Data APIs in your project and put its ID in the config."
+          "fr": "Active Analytics Admin et Analytics Data dans ton projet, puis indique son identifiant dans la configuration.",
+          "en": "Turn on Analytics Admin and Analytics Data in your project, then give its ID in the configuration."
         },
         "source": "https://developers.google.com/analytics/devguides/MCP",
         "community": false,
@@ -343,13 +329,13 @@
       },
       {
         "title": {
-          "fr": "Sous Windows, ça mouline",
-          "en": "On Windows, it hangs"
+          "fr": "Sous Windows, ça tourne dans le vide ?",
+          "en": "On Windows, it hangs?"
         },
         "fr": "Des utilisateurs de Claude sous Windows ont vu chaque question tourner dans le vide jusqu'à l'abandon.",
         "en": "Claude users on Windows saw every question spin until it gave up.",
         "workaround": {
-          "fr": "Mettez le serveur à jour : un utilisateur confirme que la dernière version a réglé le problème.",
+          "fr": "Mets le serveur à jour : un utilisateur confirme que la dernière version a réglé le problème.",
           "en": "Update the server: one user confirms the latest version fixed it."
         },
         "source": "https://github.com/googleanalytics/google-analytics-mcp/issues/167",
@@ -358,13 +344,13 @@
       },
       {
         "title": {
-          "fr": "Les identifiants expirent",
-          "en": "Credentials expire"
+          "fr": "L'accès ne marche plus ?",
+          "en": "Access stopped working?"
         },
-        "fr": "L'accès accordé à votre ordinateur ne dure pas toujours, et un oubli de droits de lecture provoque une erreur de « scopes ».",
+        "fr": "L'accès accordé à ton ordinateur ne dure pas toujours. Un oubli de droits de lecture provoque une erreur de « scopes ».",
         "en": "The access granted to your computer doesn't always last, and missing read rights cause a “scopes” error.",
         "workaround": {
-          "fr": "Relancez la connexion Google depuis le terminal en demandant la lecture Analytics.",
+          "fr": "Relance la connexion Google depuis le terminal en demandant la lecture Analytics.",
           "en": "Run the Google sign-in again from the terminal, asking for Analytics read access."
         },
         "source": "https://developers.google.com/analytics/devguides/MCP",
@@ -390,5 +376,28 @@
         "url": "https://github.com/googleanalytics/google-analytics-mcp/issues/167"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire comptes, rapports et données en temps réel",
+        "en": "read accounts, reports and real-time data"
+      }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Erreur 403 : active les API Admin et Data dans ton projet Google Cloud. Vérifie aussi tes droits sur la propriété.",
+      "en": "Error 403: turn on the Admin and Data APIs in your Google Cloud project. Also check your rights on the property."
+    },
+    {
+      "fr": "« Insufficient authentication scopes » : reconnecte-toi en demandant la lecture Analytics.",
+      "en": "“Insufficient authentication scopes”: sign in again asking for Analytics read access."
+    },
+    {
+      "fr": "Il faut Python 3.10 ou plus sur l'ordinateur.",
+      "en": "Python 3.10 or later is needed on the computer."
+    }
+  ]
 }

@@ -1,3 +1,4 @@
+import { AGENT_NAV, currentAgentEntry } from "@/lib/agentNav";
 import { BackofficeNavigationContext, BackofficeSignOutContext, type BackofficeNavigationModel, type BackofficeSignOutModel } from "@/components/backoffice/backofficeNavigation";
 import { BackofficeNavigation } from "@/ds/BackofficeNavigation/BackofficeNavigation";
 import adminStyles from "@/ds/BackofficeNavigation/BackofficeNavigation.module.css";
@@ -250,8 +251,12 @@ export default function AppShellV2({ children }: { children: ReactNode }) {
   const isCurrent = (item: NavItem) => item.id === "home" ? relPath === "" : item.match.some((m) => relPath === m || relPath.startsWith(m));
   const stackHref = `${prefix}/ma-stack`;
   const onStack = location.pathname === stackHref;
+  const agentEntry = currentAgentEntry(relPath);
   const sideItems = [
-    ...NAV_ITEMS.map((item) => ({ id: item.id, label: t(item.labelFr, item.labelEn), to: `${prefix}${item.to}`, icon: <item.Icon />, current: isCurrent(item) })),
+    ...NAV_ITEMS.map((item) => item.id === "agents"
+      // The section opens its group under « Outils pour l'IA » while one of its pages is open (the docs' convention).
+      ? { id: item.id, label: t(item.labelFr, item.labelEn), to: `${prefix}${item.to}`, icon: <item.Icon />, current: isCurrent(item), section: isCurrent(item), children: AGENT_NAV.map((entry) => ({ id: entry.id, label: t(entry.fr, entry.en), to: `${prefix}${entry.path}`, current: agentEntry === entry.id })) }
+      : { id: item.id, label: t(item.labelFr, item.labelEn), to: `${prefix}${item.to}`, icon: <item.Icon />, current: isCurrent(item) }),
     { id: "stack", label: cartLabel, to: stackHref, icon: <Bookmark />, current: onStack, count: cartCount },
   ];
   const tabIds = ["home", "tools", "compare"];

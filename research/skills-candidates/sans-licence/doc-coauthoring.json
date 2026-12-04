@@ -1,0 +1,43 @@
+{
+  "slug": "doc-coauthoring",
+  "name": "doc-coauthoring",
+  "publisher": "Anthropic",
+  "official": true,
+  "repo_url": "https://github.com/anthropics/skills",
+  "skill_md_url": "https://raw.githubusercontent.com/anthropics/skills/main/skills/doc-coauthoring/SKILL.md",
+  "skill_md_http": 200,
+  "license": null,
+  "license_source": "aucun fichier LICENSE dans le dossier",
+  "last_commit": "2025-12-04",
+  "works_with": [
+    "Claude Code",
+    "Claude.ai"
+  ],
+  "install": [
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin marketplace add anthropics/skills"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin install example-skills@anthropic-agent-skills"
+    }
+  ],
+  "task": "documents",
+  "audience": "rédacteur·rice",
+  "relevance": 4,
+  "fit_note": "Guide la rédaction à deux d'un document long (cadrage, plan, relecture) ; bon pour propositions et cahiers des charges.",
+  "sources": [
+    {
+      "url": "https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/anthropics/skills",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26"
+}

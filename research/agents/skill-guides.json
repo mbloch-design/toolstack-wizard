@@ -1,0 +1,424 @@
+{
+  "needs": [
+    {
+      "id": "documents",
+      "status": "ready",
+      "title": {
+        "fr": "Documents et livrables",
+        "en": "Documents and deliverables"
+      },
+      "lead": {
+        "fr": "Devis, factures, présentations, rapports : les fichiers que tes clients ouvrent.",
+        "en": "Quotes, invoices, decks, reports: the files your clients open."
+      },
+      "intro": {
+        "fr": "Ton assistant sait écrire du texte, mais un client attend un fichier : un document Word, un tableau Excel, une présentation PowerPoint. Ces skills lui apprennent à les fabriquer proprement, au lieu de te laisser du texte à recopier dans une mise en page.",
+        "en": "Your assistant can write text, but a client expects a file: a Word document, an Excel sheet, a PowerPoint deck. These skills teach it to build them properly, instead of leaving you text to paste into a layout."
+      },
+      "skills": [
+        "docx",
+        "xlsx",
+        "pptx"
+      ]
+    },
+    {
+      "id": "design",
+      "status": "soon",
+      "title": {
+        "fr": "Design et identité visuelle",
+        "en": "Design and brand identity"
+      },
+      "lead": {
+        "fr": "Affiches, visuels, charte graphique appliquée.",
+        "en": "Posters, visuals, brand guidelines applied."
+      },
+      "skills": []
+    },
+    {
+      "id": "writing",
+      "status": "soon",
+      "title": {
+        "fr": "Rédaction et marketing",
+        "en": "Writing and marketing"
+      },
+      "lead": {
+        "fr": "Coécrire, relire, tenir un ton d'équipe.",
+        "en": "Co-write, proofread, keep a team tone."
+      },
+      "skills": []
+    },
+    {
+      "id": "code",
+      "status": "soon",
+      "title": {
+        "fr": "Code et sites",
+        "en": "Code and websites"
+      },
+      "lead": {
+        "fr": "Pour qui construit des sites ou des applications.",
+        "en": "For anyone building websites or apps."
+      },
+      "skills": []
+    },
+    {
+      "id": "data",
+      "status": "soon",
+      "title": {
+        "fr": "Analyse de données",
+        "en": "Data analysis"
+      },
+      "lead": {
+        "fr": "Tableaux, chiffres, comptes lisibles.",
+        "en": "Sheets, figures, readable accounts."
+      },
+      "skills": []
+    }
+  ],
+  "vendors": [
+    {
+      "id": "webflow",
+      "publisher": "Webflow",
+      "host_tool": "webflow",
+      "server": "webflow-mcp",
+      "title": {
+        "fr": "Les skills Webflow, triés par usage",
+        "en": "Webflow's skills, sorted by use"
+      },
+      "tagline": {
+        "fr": "Publier sans risque, garder un site propre, construire des composants : choisis par ce que tu veux faire.",
+        "en": "Publish safely, keep a site tidy, build components: pick by what you want to do."
+      },
+      "intro": {
+        "fr": "Webflow publie des skills pour que ton assistant travaille dans ton site avec ses méthodes à lui. Aucun ne s'utilise sans outil de code, comme Claude Code : tu ajoutes le skill avec une commande, puis tout se passe en conversation. Les premiers groupes parlent à un free qui gère des sites clients ; les derniers sont pour qui programme.",
+        "en": "Webflow publishes skills so your assistant works in your site using Webflow's own methods. None of them works without a coding tool such as Claude Code: you add the skill with one command, then everything happens in conversation. The first groups speak to a freelancer who runs client sites; the last ones are for people who write code."
+      },
+      "groups": [
+        {
+          "id": "publish",
+          "code": false,
+          "title": {
+            "fr": "Tu veux publier sans mauvaise surprise",
+            "en": "You want to publish without nasty surprises"
+          },
+          "lead": {
+            "fr": "Relire avant la mise en ligne, trouver les liens cassés, contrôler l'accessibilité et l'état général du site, soigner les images pour le référencement, suivre qui a changé quoi.",
+            "en": "Review before going live, find broken links, check accessibility and the site's overall health, tidy images for search, see who changed what."
+          },
+          "skills": [
+            "webflow-safe-publish",
+            "webflow-link-checker",
+            "site-audit",
+            "accessibility-audit",
+            "webflow-asset-audit",
+            "webflow-site-activity-log"
+          ]
+        },
+        {
+          "id": "cms",
+          "code": false,
+          "title": {
+            "fr": "Tu veux organiser le contenu du site",
+            "en": "You want to organise the site's content"
+          },
+          "lead": {
+            "fr": "Penser le CMS avant de le remplir, créer les collections, puis mettre à jour beaucoup d'éléments d'un coup en voyant les différences avant.",
+            "en": "Plan the CMS before filling it, create the collections, then update many items at once and see the differences first."
+          },
+          "skills": [
+            "webflow-cms-best-practices",
+            "webflow-cms-collection-setup",
+            "bulk-cms-update"
+          ]
+        },
+        {
+          "id": "tidy",
+          "code": false,
+          "title": {
+            "fr": "Tu veux un site propre à reprendre",
+            "en": "You want a site that is easy to take over"
+          },
+          "lead": {
+            "fr": "Des noms de classes qui suivent une règle, des scripts personnalisés rangés.",
+            "en": "Class names that follow a rule, custom scripts kept in order."
+          },
+          "skills": [
+            "webflow-flowkit-naming",
+            "webflow-custom-code-management"
+          ]
+        },
+        {
+          "id": "components",
+          "code": true,
+          "title": {
+            "fr": "Tu programmes des composants",
+            "en": "You write components"
+          },
+          "lead": {
+            "fr": "Pour développeurs : créer, convertir, vérifier et déployer des Code Components, ou étendre le Designer.",
+            "en": "For developers: create, convert, check and deploy Code Components, or extend the Designer."
+          },
+          "skills": [
+            "webflow-code-components",
+            "webflow-component-scaffold",
+            "webflow-convert-component",
+            "webflow-validate-code-components",
+            "webflow-code-component-dev-environment",
+            "webflow-code-component-deployment-guide",
+            "webflow-troubleshoot-code-component-deployment",
+            "webflow-designer-extensions"
+          ]
+        },
+        {
+          "id": "cli",
+          "code": true,
+          "title": {
+            "fr": "Tu travailles en ligne de commande",
+            "en": "You work on the command line"
+          },
+          "lead": {
+            "fr": "Pour développeurs : les commandes Webflow Cloud et DevLink, et leurs dépannages.",
+            "en": "For developers: Webflow Cloud and DevLink commands, and fixing them."
+          },
+          "skills": [
+            "webflow-cloud-commands",
+            "webflow-devlink-commands",
+            "webflow-cli-troubleshooter"
+          ]
+        }
+      ]
+    }
+  ],
+  "howto": {
+    "claude": {
+      "source": "https://support.claude.com/en/articles/12512180-using-skills-in-claude",
+      "steps": [
+        {
+          "fr": "Sur un forfait individuel, ouvre Settings > Capabilities et active « Code execution and file creation » (« Create and edit files » dans la nouvelle interface).",
+          "en": "On an individual plan, open Settings > Capabilities and turn on “Code execution and file creation” (“Create and edit files” in the new interface)."
+        },
+        {
+          "fr": "Ouvre Personnaliser > Compétences (Customize > Skills).",
+          "en": "Open Customize > Skills."
+        },
+        {
+          "fr": "Active le skill voulu avec son interrupteur : les skills de documents (Word, Excel, PowerPoint, PDF) y figurent déjà.",
+          "en": "Turn the skill you want on with its toggle: the document skills (Word, Excel, PowerPoint, PDF) are already listed."
+        }
+      ]
+    },
+    "chatgpt": {
+      "source": "https://help.openai.com/en/articles/20001066-skills-in-chatgpt",
+      "steps": [
+        {
+          "fr": "Dans la barre latérale, choisis Plugins, puis l'onglet Skills du Plugin Directory.",
+          "en": "In the sidebar, pick Plugins, then the Skills tab of the Plugin Directory."
+        },
+        {
+          "fr": "Pour créer le vôtre : Skills > Create, puis Create with chat, Create with editor ou Upload from your computer.",
+          "en": "To create your own: Skills > Create, then Create with chat, Create with editor or Upload from your computer."
+        },
+        {
+          "fr": "Vérifie que ton offre y donne accès : l'aide d'OpenAI parle des offres Business, Enterprise, Healthcare et Edu.",
+          "en": "Check that your plan includes it: OpenAI's help page mentions Business, Enterprise, Healthcare and Edu plans."
+        }
+      ]
+    },
+    "claude-code": {
+      "source": "https://code.claude.com/docs/en/skills",
+      "steps": [
+        {
+          "fr": "Un skill est un dossier avec un fichier SKILL.md. Pose-le dans ~/.claude/skills/<nom>/ pour toi, ou dans .claude/skills/<nom>/ pour un projet.",
+          "en": "A skill is a folder with a SKILL.md file. Put it in ~/.claude/skills/<name>/ for yourself, or in .claude/skills/<name>/ for a project."
+        },
+        {
+          "fr": "Si le skill n'apparaît pas, lance /reload-skills.",
+          "en": "If the skill does not appear, run /reload-skills."
+        }
+      ],
+      "commands": [
+        "/reload-skills"
+      ]
+    },
+    "codex": {
+      "source": "https://learn.chatgpt.com/docs/build-skills",
+      "steps": [
+        {
+          "fr": "Installe un skill sélectionné par son nom avec $skill-installer dans Codex.",
+          "en": "Install a curated skill by name with $skill-installer in Codex."
+        },
+        {
+          "fr": "Dans Codex CLI ou l'extension IDE, lance /skills ou tape $ pour choisir un skill ; redémarre Codex s'il n'apparaît pas.",
+          "en": "In Codex CLI or the IDE extension, run /skills or type $ to pick a skill; restart Codex if it does not appear."
+        }
+      ],
+      "commands": [
+        "/skills"
+      ]
+    }
+  },
+  "packs": [
+    {
+      "id": "documents",
+      "path": "/skill-files/packs/documents.zip",
+      "bytes": 554204,
+      "members": [
+        {
+          "slug": "docx",
+          "license": "Apache-2.0"
+        },
+        {
+          "slug": "xlsx",
+          "license": "Apache-2.0"
+        },
+        {
+          "slug": "pptx",
+          "license": "Apache-2.0"
+        },
+        {
+          "slug": "pdf",
+          "license": "Apache-2.0"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "documents",
+      "title": {
+        "fr": "Documents",
+        "en": "Documents"
+      },
+      "lead": {
+        "fr": "Word, PowerPoint : les fichiers que tes clients ouvrent.",
+        "en": "Word, PowerPoint: the files your clients open."
+      },
+      "skills": [
+        "docx",
+        "pptx"
+      ],
+      "legacy": [
+        "documents"
+      ],
+      "mcp": [
+        "canva-mcp"
+      ]
+    },
+    {
+      "id": "data",
+      "title": {
+        "fr": "Tableaux",
+        "en": "Spreadsheets"
+      },
+      "lead": {
+        "fr": "Tableaux Excel et chiffres de tes comptes.",
+        "en": "Excel sheets and your account figures."
+      },
+      "skills": [
+        "xlsx"
+      ],
+      "legacy": [
+        "analytics"
+      ],
+      "mcp": [
+        "google-analytics-mcp",
+        "airtable-mcp"
+      ]
+    },
+    {
+      "id": "invoices",
+      "title": {
+        "fr": "Paiements",
+        "en": "Payments"
+      },
+      "lead": {
+        "fr": "Encaisser et suivre tes paiements.",
+        "en": "Take and follow your payments."
+      },
+      "skills": [],
+      "legacy": [
+        "finance"
+      ],
+      "mcp": [
+        "stripe-mcp"
+      ]
+    },
+    {
+      "id": "writing",
+      "title": {
+        "fr": "Rédaction",
+        "en": "Writing"
+      },
+      "lead": {
+        "fr": "Tes consignes de rédaction, retenues une fois.",
+        "en": "Your writing instructions, kept once."
+      },
+      "skills": [
+        "notion-skills"
+      ],
+      "legacy": [
+        "organization"
+      ],
+      "mcp": [
+        "notion-mcp"
+      ]
+    },
+    {
+      "id": "design",
+      "title": {
+        "fr": "Design",
+        "en": "Design"
+      },
+      "lead": {
+        "fr": "Maquettes, tableaux blancs et schémas.",
+        "en": "Mockups, whiteboards and diagrams."
+      },
+      "skills": [],
+      "legacy": [
+        "design-tools"
+      ],
+      "mcp": [
+        "canva-mcp",
+        "figma-mcp",
+        "miro-mcp"
+      ]
+    },
+    {
+      "id": "automation",
+      "title": {
+        "fr": "Automatisations",
+        "en": "Automations"
+      },
+      "lead": {
+        "fr": "Des scénarios qui tournent sans toi.",
+        "en": "Scenarios that run without you."
+      },
+      "skills": [],
+      "legacy": [
+        "automation"
+      ],
+      "mcp": [
+        "make-mcp",
+        "zapier-mcp"
+      ]
+    },
+    {
+      "id": "web",
+      "title": {
+        "fr": "Sites web",
+        "en": "Websites"
+      },
+      "lead": {
+        "fr": "Publier et tenir un site.",
+        "en": "Publish and run a site."
+      },
+      "skills": [],
+      "legacy": [
+        "nocode-web"
+      ],
+      "mcp": [
+        "webflow-mcp",
+        "shopify-mcp"
+      ]
+    }
+  ]
+}

@@ -32,6 +32,7 @@
   --tt-brand: #1E52F1;
   --tt-live: #22B35E;      /* gain, actif */
   --tt-overlap: #E8590C;   /* doublon, à couper */
+  --tt-risk: #C23B2E;      /* prudence : un appel internet, une licence floue (R4, 26/11/2026) */
   --tt-area-violet: #6250D6;
   --tt-area-amber: #EDA100;
 
@@ -63,6 +64,7 @@
   --tt-display: "Uncut Sans", "SF Pro Display", system-ui, sans-serif;
   --tt-ui: "Inter Tight", "Inter", system-ui, sans-serif;
   --tt-read: "Inter", system-ui, sans-serif;
+  --tt-mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
 
   /* Formes */
   --tt-r-tile: 24px;
@@ -111,13 +113,19 @@
   --tt-action-link-font: var(--tt-w-action) 1rem/1.3 var(--tt-ui);
   --tt-action-small-font: var(--tt-w-action) .9375rem/1 var(--tt-ui);
   --tt-label-font: var(--tt-w-label) 1rem/1.3 var(--tt-read);   --tt-label-tracking: -.011em;
+  --tt-title-h2-font: var(--tt-w-caps) 1.3125rem/1.2 var(--tt-display);   /* a section's title (H2) on a sheet: 21 medium, so it is not mistaken for its standfirst (16) */
+  --tt-subtitle-font: var(--tt-w-caps) 1.0625rem/1.3 var(--tt-ui);   /* a sub-part of a section (H3): 17 medium, never above its H2 (21) */
+  --tt-quote-font: var(--tt-w-read) 1.3125rem/1.5 var(--tt-read);   /* a quotation: 21, a 1.5 line (the freelancer's view) */
   --tt-text-font: var(--tt-w-read) 1rem/1.55 var(--tt-read);   --tt-text-tracking: -.011em;
+  --tt-code-font: var(--tt-w-note) .875rem/1.5 var(--tt-mono);
   --tt-note-font: var(--tt-w-note) .875rem/1.4 var(--tt-read);  --tt-note-tracking: -.004em;
   /* Chiffres */
   --tt-figure-font: var(--tt-w-figure) 2.625rem/1 var(--tt-display);   --tt-figure-tracking: -.028em;
   --tt-amount-font: var(--tt-w-amount) 1.0625rem/1 var(--tt-display); --tt-amount-tracking: -.012em;
   --tt-unit-font: var(--tt-w-note) .875rem/1 var(--tt-read);  --tt-unit-tracking: -.004em;
-  --tt-gain-ink: color-mix(in oklch, var(--tt-live) 72%, var(--tt-ink));
+  --tt-gain-ink: color-mix(in oklch, var(--tt-live) 62%, var(--tt-ink)); /* AA on its own light tint (axe, 02/12/2026: 4.01 at 72 %) */
+  --tt-review-ink: color-mix(in oklch, var(--tt-area-amber) 40%, var(--tt-ink));
+  --tt-risk-ink: color-mix(in oklch, var(--tt-risk) 82%, var(--tt-ink));
   /* Surfaces */
   --tt-tile-pad: 28px;
   --tt-row-pad: 12px 18px 12px 12px;
@@ -153,6 +161,7 @@
     --tt-brand: oklch(0.52 0.27 264);
     --tt-live: oklch(0.675 0.204 151.5);
     --tt-overlap: oklch(0.644 0.23 41.7);
+    --tt-risk: oklch(0.55 0.19 27);
     --tt-area-violet: oklch(0.52 0.24 285);
     --tt-area-amber: oklch(0.78 0.19 75);
     --tt-glow-1: oklch(0.86 0.17 205);
@@ -457,4 +466,15 @@
 [data-palette]:not([data-palette="plain"]) {
   --tt-focus: var(--pal-ink);
   --tt-focus-ring: var(--tt-focus-width) solid var(--pal-ink);
+}
+
+/* The hand on everything that can be clicked, the forbidden sign on what is disabled (the convention): one rule for the
+   whole site, in :where so a component can still choose its own cursor. A card with a stretched link has the hand on its
+   whole surface through the link's ::after. */
+:where(a[href], button:not(:disabled), summary, [role="button"], [role="tab"], [role="option"], [role="menuitem"], [role="menuitemradio"], label[for], select, input[type="checkbox"], input[type="radio"], input[type="file"]) {
+  cursor: pointer;
+}
+
+:where(:disabled, [aria-disabled="true"]) {
+  cursor: not-allowed;
 }

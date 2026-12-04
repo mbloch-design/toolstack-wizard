@@ -1,0 +1,330 @@
+{
+  "slug": "theme-factory",
+  "name": "theme-factory",
+  "display_name": {
+    "fr": "Thèmes visuels",
+    "en": "Visual themes"
+  },
+  "publisher": "Anthropic",
+  "official": true,
+  "host_tool": "claude",
+  "server": null,
+  "category": "design-tools",
+  "summary": {
+    "fr": "Appliquer un thème de couleurs et de polices à un document.",
+    "en": "Apply a colour and font theme to a document."
+  },
+  "use_case": {
+    "fr": "Propose dix thèmes de couleurs et de polices, puis applique celui que tu choisis à tes diapositives ou documents.",
+    "en": "Offers ten colour and font themes, then applies the one you pick to your slides or documents."
+  },
+  "example": {
+    "fr": "Applique un thème sobre et bleu à ma présentation client.",
+    "en": "Apply a sober blue theme to my client presentation."
+  },
+  "meta_description": {
+    "fr": "Skill officiel d'Anthropic : dix thèmes de couleurs et de polices à appliquer à une présentation ou un document. S'importe dans Claude en un ZIP.",
+    "en": "Official Anthropic skill: ten colour and font themes to apply to a presentation or document. Imported into Claude as a ZIP."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Ouvre Personnaliser > Compétences (Customize > Skills) et cherche theme-factory parmi les skills d'exemple ; sinon importe son ZIP avec « Upload a skill ».",
+        "en": "Open Customize > Skills and look for theme-factory among the example skills; otherwise import its ZIP with “Upload a skill”."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin marketplace add anthropics/skills"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin install example-skills@anthropic-agent-skills"
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude : l'exécution de code activée, et un document ou une présentation à habiller.",
+    "en": "In Claude: code execution turned on, and a document or presentation to style."
+  },
+  "verified_on": "2026-11-26",
+  "docs_url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+  "sources": [
+    {
+      "label": "Anthropic — skill theme-factory",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory"
+    },
+    {
+      "label": "Aide Claude — utiliser les skills",
+      "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Quand tu n'as pas de charte sous la main, il t'épargne une heure d'hésitation entre vingt bleus. Si ton client a déjà sa charte, applique-la plutôt.",
+      "en": "When you have no brand guide to hand, it saves you an hour of choosing between twenty blues. If your client already has a brand guide, apply that instead.",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/theme-factory"
+    },
+    "what": {
+      "fr": "L'assistant te montre dix thèmes, tu en choisis un, puis il en applique les couleurs et les polices à ta présentation ou à ton document.",
+      "en": "The assistant shows you ten themes, you pick one, then it applies its colours and fonts to your presentation or document."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci contient dix palettes toutes prêtes : au lieu de choisir couleur par couleur, tu choisis une ambiance.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one holds ten ready-made palettes: instead of picking colour by colour, you pick a mood."
+    },
+    "tagline": {
+      "fr": "Une présentation habillée en un choix, pas en une heure.",
+      "en": "A presentation styled in one choice, not in an hour."
+    },
+    "without": {
+      "fr": "tu essaies des couleurs une à une et ta présentation reste en noir et blanc.",
+      "en": "you try colours one by one and your presentation stays black and white."
+    },
+    "with": {
+      "fr": "tu choisis un thème parmi dix, l'assistant l'applique partout, de façon cohérente.",
+      "en": "you pick one of ten themes, the assistant applies it everywhere, consistently."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Anthropic",
+        "en": "Published by Anthropic"
+      },
+      {
+        "fr": "Dix thèmes inclus",
+        "en": "Ten themes included"
+      },
+      {
+        "fr": "Import du ZIP dans Claude",
+        "en": "Import the ZIP in Claude"
+      }
+    ],
+    "verify": {
+      "fr": "Demande de voir les thèmes : l'assistant doit te montrer un aperçu des dix et attendre ton choix.",
+      "en": "Ask to see the themes: the assistant should show a preview of all ten and wait for your choice."
+    },
+    "for": {
+      "fr": "Tu livres des présentations ou des rapports sans charte imposée.",
+      "en": "You deliver presentations or reports with no brand guide imposed."
+    },
+    "not_for": {
+      "fr": "Tes clients t'imposent déjà leurs couleurs et leurs polices.",
+      "en": "Your clients already impose their colours and fonts."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Anthropic : skills/theme-factory",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory"
+    },
+    "contains": [
+      {
+        "fr": "Dix thèmes avec palette de couleurs et association de polices.",
+        "en": "Ten themes with a colour palette and font pairing."
+      },
+      {
+        "fr": "Un aperçu PDF pour comparer les thèmes avant de choisir.",
+        "en": "A PDF preview to compare themes before choosing."
+      },
+      {
+        "fr": "Une consigne pour créer un thème sur mesure si aucun ne convient.",
+        "en": "A prompt to build a custom theme if none fits."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Les thèmes sont génériques : ils ne remplacent pas l'identité d'un client.",
+        "en": "The themes are generic: they do not replace a client's identity."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Habiller une présentation",
+          "en": "Style a presentation"
+        },
+        "ask": {
+          "fr": "Applique un thème sobre et bleu à ma présentation client, en gardant les titres lisibles sur fond clair.",
+          "en": "Apply a sober blue theme to my client presentation, keeping titles readable on a light background."
+        },
+        "gain": {
+          "fr": "Une présentation cohérente.",
+          "en": "A consistent presentation."
+        },
+        "source": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+        "icon": "deck"
+      },
+      {
+        "title": {
+          "fr": "Un rapport au même style",
+          "en": "A report in the same style"
+        },
+        "ask": {
+          "fr": "Montre-moi les thèmes, puis applique celui que je choisis à mon rapport et à sa page de garde.",
+          "en": "Show me the themes, then apply the one I pick to my report and its cover page."
+        },
+        "gain": {
+          "fr": "Rapport et couverture assortis.",
+          "en": "Matching report and cover."
+        },
+        "source": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+        "icon": "doc"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Choisis avant de rédiger",
+          "en": "Choose before writing"
+        },
+        "fr": "Décide du thème en début de travail : c'est plus simple que de tout reprendre une fois le contenu écrit.",
+        "en": "Settle on the theme at the start: it is simpler than redoing everything once the content is written.",
+        "source": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+        "icon": "brief"
+      },
+      {
+        "title": {
+          "fr": "Dis le public visé",
+          "en": "Say the target audience"
+        },
+        "fr": "Précise à qui s'adresse le document : l'assistant t'orientera vers un thème posé ou vers un thème plus vif.",
+        "en": "Say who the document is for: the assistant will steer you toward a calm theme or a livelier one.",
+        "source": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+        "icon": "refine"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Mauvaises couleurs ?",
+          "en": "Not your client's colours?"
+        },
+        "fr": "Un thème prêt à l'emploi n'a pas les couleurs exactes de ton client.",
+        "en": "A ready-made theme does not carry your client's exact colours.",
+        "source": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+        "icon": "brand",
+        "workaround": {
+          "fr": "Donne tes codes de couleur et demande un thème sur mesure.",
+          "en": "Give your colour codes and ask for a custom theme."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anthropic — skill theme-factory",
+        "url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory"
+      },
+      {
+        "label": "Aide Claude — utiliser les skills",
+        "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+      }
+    ]
+  },
+  "provenance": "official",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 3,
+  "checked_on": "2026-11-26",
+  "risk": {
+    "level": "read_only",
+    "fr": "Il ne change que la mise en forme de ce que tu lui confies : relis le rendu avant d'envoyer.",
+    "en": "It only changes the look of what you hand over: check the result before sending."
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
+    "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
+  },
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Design",
+      "en": "Design"
+    },
+    {
+      "fr": "Présentations",
+      "en": "Presentations"
+    },
+    {
+      "fr": "Thèmes",
+      "en": "Themes"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-11-26",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 200950,
+    "last_update": "2026-04-20",
+    "read_on": "2026-11-26"
+  },
+  "skill_md": {
+    "path": "/skill-files/theme-factory/SKILL.md",
+    "source": "https://github.com/anthropics/skills/blob/main/skills/theme-factory/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 60,
+    "zip": {
+      "path": "/skill-files/theme-factory/theme-factory.zip",
+      "bytes": 123407
+    }
+  },
+  "metrics": {
+    "read_on": "2026-11-26",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/skills/theme-factory"
+    },
+    "repo": "anthropics/skills",
+    "repo_url": "https://github.com/anthropics/skills",
+    "installs": 107700,
+    "first_seen": "2026-01-19",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/skills/theme-factory/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/skills/theme-factory/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/skills/theme-factory/security/snyk"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il te propose dix thèmes, chacun avec sa palette de couleurs et ses polices.",
+      "en": "It offers ten themes, each with its colour palette and fonts."
+    },
+    {
+      "fr": "Il fait un aperçu PDF pour comparer les thèmes avant que tu choisisses.",
+      "en": "It makes a PDF preview to compare themes before you choose."
+    },
+    {
+      "fr": "Il écrit une consigne pour créer un thème sur mesure si aucun ne convient.",
+      "en": "It writes a prompt to build a custom theme if none fits."
+    }
+  ]
+}

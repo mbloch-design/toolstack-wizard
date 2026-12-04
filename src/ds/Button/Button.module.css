@@ -51,7 +51,7 @@
 
 .button:disabled {
   opacity: var(--tt-disabled);
-  cursor: default;
+  cursor: not-allowed;
 }
 
 .button[data-variant="secondary"]:hover:not(:disabled, [aria-pressed="true"]) {
@@ -211,8 +211,8 @@
 }
 
 .icon svg {
-  width: var(--tt-icon-l);
-  height: var(--tt-icon-l);
+  width: var(--tt-icon-m);
+  height: var(--tt-icon-m);
   fill: none;
   stroke: currentColor;
   stroke-width: var(--tt-icon-stroke);
@@ -222,8 +222,8 @@
 
 /* An icon inside a link styled as a button (buttonAttrs). */
 .button > svg {
-  width: var(--tt-icon-l);
-  height: var(--tt-icon-l);
+  width: var(--tt-icon-m);
+  height: var(--tt-icon-m);
   fill: none;
   stroke: currentColor;
   stroke-width: var(--tt-icon-stroke);
@@ -384,7 +384,7 @@
 }
 
 .iconButton:disabled {
-  cursor: default;
+  cursor: not-allowed;
 }
 
 .iconButton:hover:not(:disabled) {
@@ -458,4 +458,60 @@
 
 .danger {
   color: var(--tt-overlap-strong);
+}
+
+/* A file button: the label in 14 medium, its meta in 12 muted on the same line. */
+.fileLabel {
+  font: var(--tt-note-font);
+  font-weight: var(--tt-w-em);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.fileMeta {
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The ↗ of a link that leaves the site: 12, on the baseline, closer to its word than the arrow of an action. */
+.link > .externalMark {
+  width: 12px;
+  height: 12px;
+  margin-left: var(--tt-space-1);
+  vertical-align: baseline;
+}
+
+/* A block with its copy icon in the top right corner: always shown on touch, on hover or focus with a pointer. */
+.copyHost {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.copyCorner {
+  position: absolute;
+  inset-block-start: var(--tt-space-2);
+  inset-inline-end: var(--tt-space-2);
+  transition: opacity var(--tt-duration-fast, 150ms) ease;
+}
+
+@media (hover: hover) {
+  .copyCorner {
+    opacity: 0;
+  }
+
+  .copyHost:hover .copyCorner,
+  .copyHost:focus-within .copyCorner {
+    opacity: 1;
+  }
 }

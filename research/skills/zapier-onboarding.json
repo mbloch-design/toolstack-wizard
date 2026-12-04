@@ -7,11 +7,11 @@
   "server": "zapier-mcp",
   "category": "automation",
   "summary": {
-    "fr": "Faire découvrir Zapier MCP avec un premier enchaînement entre vos applications.",
+    "fr": "Faire découvrir Zapier MCP avec un premier enchaînement entre tes applications.",
     "en": "Introduce Zapier MCP with a first workflow across your apps."
   },
   "use_case": {
-    "fr": "Présente Zapier MCP et lit vos applications connectées pour vous montrer un premier workflow exemple lors de la mise en route.",
+    "fr": "Présente Zapier MCP. Lit tes applications connectées pour te montrer un premier workflow exemple lors de la mise en route.",
     "en": "Introduces Zapier MCP and reads your connected apps to show you a sample workflow when you first connect."
   },
   "example": {

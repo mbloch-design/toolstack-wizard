@@ -545,7 +545,7 @@ button.menuLink {
 
 button.menuLink:disabled {
   opacity: var(--tt-disabled);
-  cursor: default;
+  cursor: not-allowed;
 }
 
 .menuIdentity {
@@ -716,4 +716,60 @@ button.menuLink:disabled {
     transition: none;
     animation: none;
   }
+}
+
+/* The section the visitor is in: the parent keeps a quiet « section » state (the raised chip, no blue mark); its group opens under it. */
+.sideLink[data-section] {
+  background: var(--tt-bg);
+  box-shadow: var(--tt-chip-raise);
+}
+
+.subNav {
+  display: grid;
+  gap: calc(var(--tt-space-1) / 2);
+  margin: 0;
+  padding: 0 0 0 var(--tt-space-6);
+  list-style: none;
+}
+
+.subLink {
+  composes: focus from "../atoms.module.css";
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: var(--tt-tap);
+  padding: 0 var(--tt-space-4);
+  border-radius: var(--tt-r-chip);
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+  text-decoration: none;
+}
+
+.subLink:hover {
+  background: var(--tt-tile-2);
+}
+
+/* The current entry: the same blue mark as the main menu, shorter, and a soft ground. */
+.subLink[aria-current="page"] {
+  background: var(--tt-tile-2);
+  font-weight: var(--tt-w-small);
+}
+
+.subLink[aria-current="page"]::before {
+  content: "";
+  position: absolute;
+  top: var(--tt-space-3);
+  bottom: var(--tt-space-3);
+  left: calc(var(--tt-space-3) * -1);
+  width: var(--tt-mark-w);
+  border-radius: var(--tt-mark-w);
+  background: var(--tt-brand);
+  opacity: 0.6;
+}
+
+/* In the phone menu the entries sit under their parent, indented. */
+.menuLink[data-sub] {
+  padding-left: calc(var(--tt-space-6) + var(--tt-space-6));
+  font: var(--tt-note-font);
 }

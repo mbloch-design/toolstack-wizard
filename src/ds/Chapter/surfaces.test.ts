@@ -12,7 +12,13 @@ import { describe, expect, it } from "vitest";
 const FILES = ["Chapter/Chapter.module.css", "AgentSheet/AgentSheet.module.css", "AgentHub/AgentHub.module.css", "AgentAccess/AgentAccess.module.css"];
 const NAV_GREY = /var\(--tt-(tile|chrome)\)/;
 /** The cards allowed the light grey (19/11): an object on the sheet, never a chapter's ground. */
-const CARDS = new Set([".situation", ".adviceCard", ".stepCard", ".askCard"]);
+const CARDS = new Set([
+  ".stepCard",
+  // R4 (27/11/2026): grey is for what you click (a card, a tile, a result, a chip, the search field), the request bubble and the small pieces the system tints itself
+  // (a pill, a tile behind a pictogram, a step number, a code block). Never a box around reading.
+  ".agentCard", ".hubCard", ".hubCat", ".resultCard", ".chip", ".tile", ".searchField",
+  ".workItem", ".tagItem", ".heroTile", ".installStep .stepNumber", ".gradeLetter", ".skillMd", ".uiLabel", ".linkedToolLink", ".effectChip", ".permPanel",
+]);
 
 const rules = (css: string) => [...css.replace(/\/\*[\s\S]*?\*\//g, "").matchAll(/([^{}]+)\{([^{}]*)\}/g)].map(([, selector, body]) => ({ selector: selector.trim(), body }));
 

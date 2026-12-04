@@ -16,7 +16,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Audit d'accessibilité Webflow",
+      "en": "Webflow accessibility audit"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il peut ajouter des attributs sur tes éléments : valide les corrections avant l'application.",
+      "en": "It can add attributes to your elements: approve the fixes before it applies them."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu livres des sites Webflow et tes clients te parlent d'accessibilité.",
+      "en": "You deliver Webflow sites and your clients ask about accessibility."
+    },
+    "tagline": {
+      "fr": "L'accessibilité de tes pages Webflow, contrôlée et expliquée.",
+      "en": "Your Webflow pages' accessibility, checked and explained."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "bulk-cms-update",
@@ -35,7 +63,127 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Créer ou modifier plusieurs éléments du CMS d'un coup",
+      "en": "Create or update many CMS items at once"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il écrit dans ton CMS Webflow : il montre l'aperçu et garde de quoi annuler.",
+      "en": "It writes to your Webflow CMS: it shows a preview and keeps what is needed to undo."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu gères un site Webflow avec beaucoup de contenus et veux les mettre à jour sans tout ressaisir.",
+      "en": "You run a Webflow site with lots of content and want to update it without retyping everything."
+    },
+    "tagline": {
+      "fr": "Des dizaines d'éléments CMS, sous contrôle.",
+      "en": "Dozens of CMS items, under control."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "slug": "canva-create-flyer",
+    "name": "canva-create-flyer",
+    "publisher": "Canva",
+    "host_tool": "canva",
+    "server": "canva-mcp",
+    "category": "design-tools",
+    "summary": {
+      "fr": "Créer un flyer dans Canva à partir d'un brief.",
+      "en": "Create a flyer in Canva from a brief."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "Flyer dans Canva",
+      "en": "Flyer in Canva"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée un design dans ton compte Canva : relis dates, prix et contacts avant d'imprimer.",
+      "en": "It creates a design in your Canva account: reread dates, prices and contacts before printing."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "careful",
+    "for": {
+      "fr": "Tu prépares des flyers ou des affiches pour des clients, sur Canva.",
+      "en": "You prepare flyers or posters for clients, on Canva."
+    },
+    "tagline": {
+      "fr": "Un flyer modifiable dans Canva, créé à partir d'un brief.",
+      "en": "An editable flyer in Canva, created from a brief."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
+  },
+  {
+    "slug": "canva-resize-for-social-media",
+    "name": "canva-resize-for-social-media",
+    "publisher": "Canva",
+    "host_tool": "canva",
+    "server": "canva-mcp",
+    "category": "design-tools",
+    "summary": {
+      "fr": "Décliner un visuel Canva dans les formats des réseaux.",
+      "en": "Turn one Canva design into each network's formats."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "Formats réseaux",
+      "en": "Social formats"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée de nouveaux designs dans ton compte Canva à partir du tien : vérifie chaque version.",
+      "en": "It creates new designs in your Canva account from yours: check each version."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu gères les réseaux sociaux d'un client avec des visuels Canva.",
+      "en": "You manage a client's social networks with Canva visuals."
+    },
+    "tagline": {
+      "fr": "Un visuel, toutes les déclinaisons pour tes réseaux.",
+      "en": "One visual, every version for your networks."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
   },
   {
     "slug": "connect-recommend",
@@ -58,10 +206,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Recommandations Stripe Connect",
-      "en": "Stripe Connect recommendations"
+      "fr": "Choisir ta configuration Stripe Connect",
+      "en": "Choose your Stripe Connect setup"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il lit ton projet et écrit un plan : à toi de décider à chaque étape.",
+      "en": "It reads your project and writes a plan: every step is your decision."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu construis une place de marché ou une plateforme qui répartit l'argent entre plusieurs parties.",
+      "en": "You build a marketplace or platform that splits money between several parties."
+    },
+    "tagline": {
+      "fr": "La bonne configuration Connect, pas à pas.",
+      "en": "The right Connect setup, step by step."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "connect-required-verification-information",
@@ -84,10 +255,125 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Informations de vérification Stripe Connect",
-      "en": "Stripe Connect verification information"
+      "fr": "Connaître les informations à demander à tes vendeurs",
+      "en": "Know what information to ask your sellers"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il interroge Stripe pour lister les exigences : il ne modifie aucun compte.",
+      "en": "It queries Stripe to list the requirements: it changes no account."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "careful",
+    "for": {
+      "fr": "Tu construis une plateforme avec Stripe Connect et veux savoir ce que tes vendeurs devront fournir.",
+      "en": "You build a platform on Stripe Connect and want to know what your sellers must provide."
+    },
+    "tagline": {
+      "fr": "Ce que tes vendeurs devront fournir.",
+      "en": "What your sellers will have to provide."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "slug": "design-critique",
+    "name": "design-critique",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "design-tools",
+    "summary": {
+      "fr": "Obtenir un avis structuré sur une maquette.",
+      "en": "Get structured feedback on a mock-up."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "Critique de design",
+      "en": "Design critique"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il lit ta maquette et te répond : il ne modifie aucun fichier.",
+      "en": "It reads your mock-up and answers: it changes no file."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu crées des maquettes ou des visuels et veux un avis avant de les montrer.",
+      "en": "You create mock-ups or visuals and want an opinion before showing them."
+    },
+    "tagline": {
+      "fr": "Un retour de design structuré avant de présenter au client.",
+      "en": "Structured design feedback before you present to the client."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
+  },
+  {
+    "slug": "docx",
+    "name": "docx",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "documents",
+    "summary": {
+      "fr": "Créer et modifier des documents Word.",
+      "en": "Create and edit Word documents."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "Word",
+      "en": "Word"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 2,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
+      "en": "It runs code to build the file: reread the result before sending it."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tes clients te demandent des propositions, devis ou rapports au format Word.",
+      "en": "Your clients ask you for proposals, quotes or reports in Word format."
+    },
+    "tagline": {
+      "fr": "Ton assistant livre un vrai fichier Word, pas du texte à mettre en page.",
+      "en": "Your assistant hands you a real Word file, not text to lay out."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
   },
   {
     "slug": "figma-code-connect",
@@ -107,10 +393,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Relier les composants Figma à leur code",
-      "en": "Link Figma components to code"
+      "fr": "Relier tes composants Figma à ton code",
+      "en": "Link your Figma components to your code"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il lit ton Figma et écrit des fichiers de gabarit dans ton projet.",
+      "en": "It reads your Figma and writes template files into your project."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu maintiens un système de design et veux que les développeurs trouvent le code depuis Figma.",
+      "en": "You maintain a design system and want developers to find the code from Figma."
+    },
+    "tagline": {
+      "fr": "Chaque composant Figma, relié à son code.",
+      "en": "Every Figma component, tied to its code."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-code-workflows",
@@ -130,10 +439,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Importer un projet local dans Figma",
-      "en": "Import a local project into Figma"
+      "fr": "Importer un projet dans Figma",
+      "en": "Import a project into Figma"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il envoie ton projet à Figma : vérifie ce qui part avant d'accepter.",
+      "en": "It uploads your project to Figma: check what goes before you accept."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu veux voir ton application ou une page HTML dans Figma, en design ou en code.",
+      "en": "You want to see your app or an HTML page in Figma, as design or as code."
+    },
+    "tagline": {
+      "fr": "Ton projet local, importé dans Figma.",
+      "en": "Your local project, imported into Figma."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-create-new-file",
@@ -143,7 +475,7 @@
     "server": "figma-mcp",
     "category": "design-tools",
     "summary": {
-      "fr": "Créer un fichier Design ou FigJam vierge dans vos brouillons.",
+      "fr": "Créer un fichier Design ou FigJam vierge dans tes brouillons.",
       "en": "Create a blank Design or FigJam file in your drafts."
     },
     "agents": [
@@ -153,10 +485,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Créer un fichier Figma vierge",
-      "en": "Create a blank Figma file"
+      "fr": "Créer un nouveau fichier Figma",
+      "en": "Create a new Figma file"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée un fichier dans ton espace Figma, sans toucher à tes fichiers existants.",
+      "en": "It creates a file in your Figma space, without touching your existing files."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu veux démarrer un fichier Figma depuis la conversation, sans ouvrir l'application.",
+      "en": "You want to start a Figma file from the chat, without opening the app."
+    },
+    "tagline": {
+      "fr": "Un nouveau fichier Figma en une phrase.",
+      "en": "A new Figma file in one sentence."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-generate-design",
@@ -166,7 +521,7 @@
     "server": "figma-mcp",
     "category": "design-tools",
     "summary": {
-      "fr": "Composer des écrans complets avec les composants de votre design system.",
+      "fr": "Composer des écrans complets avec les composants de ton design system.",
       "en": "Compose full screens from your design system's components."
     },
     "agents": [
@@ -176,10 +531,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Générer des écrans Figma depuis le code",
-      "en": "Generate Figma screens from code"
+      "fr": "Transformer un écran de code en design Figma",
+      "en": "Turn a code screen into a Figma design"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il écrit dans ton fichier Figma : travaille sur une copie.",
+      "en": "It writes into your Figma file: work on a copy."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu as un design system publié dans Figma et du code à y faire figurer.",
+      "en": "You have a published design system in Figma and code to bring into it."
+    },
+    "tagline": {
+      "fr": "Du code à l'écran Figma, avec tes composants.",
+      "en": "From code to a Figma screen, with your components."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-generate-diagram",
@@ -202,7 +580,30 @@
       "fr": "Générer un diagramme FigJam",
       "en": "Generate a FigJam diagram"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée un schéma dans FigJam : relis-le avant de le montrer à un client.",
+      "en": "It creates a diagram in FigJam: reread it before showing it to a client."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu expliques des processus ou des architectures à tes clients.",
+      "en": "You explain processes or architectures to your clients."
+    },
+    "tagline": {
+      "fr": "Un schéma FigJam généré depuis ta description.",
+      "en": "A FigJam diagram generated from your description."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-generate-library",
@@ -222,10 +623,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Construire une bibliothèque Figma depuis le code",
-      "en": "Build a Figma library from code"
+      "fr": "Construire un design system dans Figma",
+      "en": "Build a design system in Figma"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée variables et composants dans ton fichier Figma, par étapes.",
+      "en": "It creates variables and components in your Figma file, in stages."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu veux aligner Figma sur ton code : variables, composants ou bibliothèque complète.",
+      "en": "You want to align Figma with your code: variables, components or a complete library."
+    },
+    "tagline": {
+      "fr": "Ton design system, bâti par étapes.",
+      "en": "Your design system, built in stages."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-spec",
@@ -245,10 +669,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Spécifications Figma",
-      "en": "Figma Specs"
+      "fr": "Rédiger des spécifications dans Figma",
+      "en": "Write specs in Figma"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il lit et modifie le contenu d'un document Figma Spec de ton fichier.",
+      "en": "It reads and edits the content of a Figma Spec document in your file."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu rédiges des briefs ou des spécifications produit et veux les garder dans Figma.",
+      "en": "You write briefs or product specs and want to keep them in Figma."
+    },
+    "tagline": {
+      "fr": "Tes specs vivent dans Figma.",
+      "en": "Your specs live in Figma."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-swiftui",
@@ -268,10 +715,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Figma vers SwiftUI",
-      "en": "Figma to SwiftUI"
+      "fr": "Passer de Figma à SwiftUI, et inversement",
+      "en": "Go from Figma to SwiftUI and back"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il lit ton Figma, et peut écrire dans ton fichier ou ton projet iOS.",
+      "en": "It reads your Figma, and can write into your file or your iOS project."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu développes une app iOS en SwiftUI et travailles avec des maquettes Figma.",
+      "en": "You build an iOS app in SwiftUI and work with Figma mockups."
+    },
+    "tagline": {
+      "fr": "Figma et SwiftUI, dans les deux sens.",
+      "en": "Figma and SwiftUI, both ways."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-use-figjam",
@@ -281,8 +751,8 @@
     "server": "figma-mcp",
     "category": "design-tools",
     "summary": {
-      "fr": "Travailler dans un tableau FigJam : post-its, sections, connecteurs.",
-      "en": "Work in a FigJam board: stickies, sections, connectors."
+      "fr": "Travailler dans un tableau FigJam : post-its, sections, flèches de liaison.",
+      "en": "Work in a FigJam board: stickies, sections, linking arrows."
     },
     "agents": [
       "claude-code",
@@ -294,7 +764,30 @@
       "fr": "Modifier un tableau FigJam",
       "en": "Edit a FigJam board"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il écrit dans ton tableau FigJam : duplique la page avant une grosse réorganisation.",
+      "en": "It writes into your FigJam board: duplicate the page before a big reorganisation."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu animes des ateliers ou des rétros dans FigJam avec tes clients.",
+      "en": "You run workshops or retros in FigJam with your clients."
+    },
+    "tagline": {
+      "fr": "Un tableau FigJam rangé et prolongé par ton assistant.",
+      "en": "A FigJam board tidied and extended by your assistant."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-use-slides",
@@ -317,7 +810,30 @@
       "fr": "Modifier une présentation Figma Slides",
       "en": "Edit a Figma Slides deck"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il écrit dans ton fichier Slides : garde une copie avant une grosse refonte.",
+      "en": "It writes into your Slides file: keep a copy before a big redesign."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu fais tes présentations clients dans Figma Slides.",
+      "en": "You make your client presentations in Figma Slides."
+    },
+    "tagline": {
+      "fr": "Un deck Figma Slides monté pour toi, notes d'orateur comprises.",
+      "en": "A Figma Slides deck built for you, speaker notes included."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "figma-use",
@@ -337,10 +853,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Écrire dans un fichier Figma",
-      "en": "Write to a Figma file"
+      "fr": "Écrire dans un fichier Figma Design",
+      "en": "Write into a Figma Design file"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il exécute du code dans ton fichier Figma : il peut créer et modifier des éléments.",
+      "en": "It runs code inside your Figma file: it can create and edit elements."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu veux que ton assistant construise ou modifie des éléments directement dans Figma.",
+      "en": "You want your assistant to build or edit elements directly in Figma."
+    },
+    "tagline": {
+      "fr": "Les règles pour écrire dans Figma.",
+      "en": "The rules for writing into Figma."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "google-analytics-admin-api-basics",
@@ -361,10 +900,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Google Analytics : API d'administration",
-      "en": "Google Analytics: Admin API basics"
+      "fr": "Gérer ton compte Google Analytics par le code",
+      "en": "Manage your Google Analytics account in code"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes gcloud pour activer l'API, et peut modifier ta configuration.",
+      "en": "It runs gcloud commands to enable the API, and can change your configuration."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu gères plusieurs propriétés Google Analytics et veux automatiser leur configuration.",
+      "en": "You manage several Google Analytics properties and want to automate their configuration."
+    },
+    "tagline": {
+      "fr": "Ta configuration Analytics, pilotée par le code.",
+      "en": "Your Analytics setup, driven by code."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "google-analytics-data-api-basics",
@@ -385,10 +947,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Google Analytics : API Data",
-      "en": "Google Analytics: Data API basics"
+      "fr": "Lire tes rapports Google Analytics par le code",
+      "en": "Read your Google Analytics reports in code"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes gcloud pour activer l'API, puis lit tes rapports sans les modifier.",
+      "en": "It runs gcloud commands to enable the API, then reads your reports without changing them."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu veux des rapports Analytics dans un tableau de bord ou un script, avec les bonnes dimensions.",
+      "en": "You want Analytics reports in a dashboard or script, with the right dimensions."
+    },
+    "tagline": {
+      "fr": "Tes rapports Analytics, écrits par ton assistant.",
+      "en": "Your Analytics reports, written by your assistant."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "make-credential-requests",
@@ -411,7 +996,35 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Obtenir un accès à une application sans voir les clés",
+      "en": "Get app access without seeing the keys"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée une demande d'autorisation que le propriétaire valide dans Make.",
+      "en": "It creates an authorization request that the owner approves in Make."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu utilises Make Endpoints ou essaies une application, et refuses de donner des clés à ton assistant.",
+      "en": "You use Make Endpoints or try out an app, and refuse to give keys to your assistant."
+    },
+    "tagline": {
+      "fr": "Des accès donnés sans partager de clé.",
+      "en": "Access granted without sharing a key."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "make-endpoints",
@@ -434,7 +1047,35 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Lancer des actions d'applications avec Make Endpoints",
+      "en": "Run app actions with Make Endpoints"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il appelle de vraies applications avec ta clé Make : les écritures demandent ta validation.",
+      "en": "It calls real apps with your Make key: writes need your approval."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu veux déclencher une action d'application depuis un terminal, avec une clé Make.",
+      "en": "You want to trigger an app action from a terminal, with a Make key."
+    },
+    "tagline": {
+      "fr": "Une action d'application en une commande.",
+      "en": "An app action in one command."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "make-functions-v2",
@@ -457,7 +1098,35 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Écrire des Functions TypeScript dans Make",
+      "en": "Write TypeScript Functions in Make"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Un test en ligne s'exécute pour de vrai et peut modifier des systèmes externes.",
+      "en": "An inline test really runs and can change external systems."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu écris du TypeScript et veux le faire tourner dans Make avec ses connexions.",
+      "en": "You write TypeScript and want to run it in Make with its connections."
+    },
+    "tagline": {
+      "fr": "Du TypeScript qui tourne dans Make.",
+      "en": "TypeScript that runs in Make."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "make-scenario-building",
@@ -480,7 +1149,35 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Créer ou modifier un scénario Make",
+      "en": "Create or edit a Make scenario"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Chaque enregistrement remplace le scénario : tu retrouves l'ancienne version dans l'historique.",
+      "en": "Each save replaces the scenario: you get the old version back from history."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu veux automatiser une tâche répétitive dans Make sans monter chaque module à la main.",
+      "en": "You want to automate a repetitive task in Make without wiring every module by hand."
+    },
+    "tagline": {
+      "fr": "Tes scénarios Make, montés dans le bon ordre.",
+      "en": "Your Make scenarios, built in the right order."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "make-scenario-explore",
@@ -503,7 +1200,35 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Comprendre ton compte Make et tes scénarios",
+      "en": "Understand your Make account and scenarios"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il lit ton compte Make sans rien créer, lancer ni modifier.",
+      "en": "It reads your Make account without creating, running or changing anything."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu reprends un compte Make et veux comprendre ce qui tourne avant de toucher à quoi que ce soit.",
+      "en": "You take over a Make account and want to understand what runs before touching anything."
+    },
+    "tagline": {
+      "fr": "Comprendre tes scénarios, sans y toucher.",
+      "en": "Understand your scenarios without touching them."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "make-scenario-operations",
@@ -526,7 +1251,35 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Lancer et déboguer tes scénarios Make",
+      "en": "Run and debug your Make scenarios"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il peut lancer, activer ou désactiver un scénario : ces actions ont de vrais effets.",
+      "en": "It can run, activate or deactivate a scenario: these actions have real effects."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu as un scénario qui échoue, ou tu veux le lancer et l'activer sans quitter la conversation.",
+      "en": "You have a scenario that fails, or want to run and activate it without leaving the chat."
+    },
+    "tagline": {
+      "fr": "Lancer et comprendre les échecs.",
+      "en": "Run it and understand the failures."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "make-scenario-reference",
@@ -549,7 +1302,35 @@
       "Cline"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Comprendre les refus des outils Make",
+      "en": "Understand why Make tools refuse"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "read_only",
+      "fr": "C'est une page de repères : elle ne fait rien d'elle-même.",
+      "en": "It is a reference page: it does nothing by itself."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu utilises plusieurs skills Make et veux que ton assistant comprenne les refus au lieu de tourner en rond.",
+      "en": "You use several Make skills and want your assistant to understand refusals instead of going in circles."
+    },
+    "tagline": {
+      "fr": "Le mode d'emploi des outils Make.",
+      "en": "The manual for Make's tools."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "metronome",
@@ -571,7 +1352,34 @@
       "OpenClaw"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Facturer à l'usage avec Metronome",
+      "en": "Bill by usage with Metronome"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Certaines étapes créent des objets Metronome avec ton jeton, après ta confirmation.",
+      "en": "Some steps create Metronome objects with your token, after you confirm."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu construis une facturation à l'usage et tu veux éviter les erreurs classiques d'intégration.",
+      "en": "You build usage-based billing and want to avoid the classic integration mistakes."
+    },
+    "tagline": {
+      "fr": "Une facturation à l'usage sans faux pas.",
+      "en": "Usage-based billing without missteps."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "miro-code-explain-on-board",
@@ -592,10 +1400,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Expliquer le code sur un tableau Miro",
-      "en": "Explain code on a Miro board"
+      "fr": "Expliquer ton code sur un tableau Miro",
+      "en": "Explain your code on a Miro board"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il écrit sur ton tableau Miro. Un diagramme créé ne peut plus être déplacé ni supprimé par ses outils.",
+      "en": "It writes to your Miro board. A diagram it creates can no longer be moved or deleted by its tools."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu intègres des collègues ou présentes ton architecture, et veux des schémas fidèles au code.",
+      "en": "You onboard colleagues or present your architecture, and want diagrams faithful to the code."
+    },
+    "tagline": {
+      "fr": "Ton code expliqué en schémas.",
+      "en": "Your code explained in diagrams."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "miro-code-review",
@@ -616,10 +1447,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Relecture de code sur tableau Miro",
-      "en": "Miro code review"
+      "fr": "Relire une pull request sur un tableau Miro",
+      "en": "Review a pull request on a Miro board"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance git et les outils de ta forge pour lire les changements, puis écrit sur ton tableau.",
+      "en": "It runs git and your forge's tools to read the changes, then writes to your board."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "careful",
+    "for": {
+      "fr": "Tu relis des changements importants avec des collègues et veux un support visuel plutôt qu'un long diff.",
+      "en": "You review significant changes with colleagues and want a visual aid rather than a long diff."
+    },
+    "tagline": {
+      "fr": "Une relecture de code sur un tableau.",
+      "en": "A code review on a board."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "miro-code-spec",
@@ -640,10 +1494,79 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Extraire les spécifications d'un tableau Miro",
-      "en": "Extract specs from a Miro board"
+      "fr": "Rapatrier les spécifications d'un tableau Miro",
+      "en": "Bring the specs of a Miro board into your project"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il lit ton tableau Miro et écrit des fichiers dans le dossier .miro/specs de ton projet.",
+      "en": "It reads your Miro board and writes files into the .miro/specs folder of your project."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "careful",
+    "for": {
+      "fr": "Tu planifies ou codes à partir d'un tableau Miro et veux ses specs sous la main, sans rappels répétés.",
+      "en": "You plan or code from a Miro board and want its specs at hand, without repeated lookups."
+    },
+    "tagline": {
+      "fr": "Les specs du tableau, dans ton projet.",
+      "en": "The board's specs, in your project."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "slug": "notion-knowledge-capture",
+    "name": "notion-knowledge-capture",
+    "publisher": "Notion",
+    "host_tool": "notion",
+    "server": "notion-mcp",
+    "category": "organization",
+    "summary": {
+      "fr": "Transformer une discussion ou des notes en page Notion.",
+      "en": "Turn a discussion or notes into a Notion page."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "Notes de réunion",
+      "en": "Meeting notes"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il écrit dans ton Notion : demande un brouillon d'abord et relis avant de partager la page.",
+      "en": "It writes into your Notion: ask for a draft first and reread before sharing the page."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu tiens le suivi de tes clients dans Notion et prends des notes en rendez-vous.",
+      "en": "You keep your client follow-up in Notion and take notes in meetings."
+    },
+    "tagline": {
+      "fr": "Tes notes d'appel rangées dans Notion, sans les retaper.",
+      "en": "Your call notes filed in Notion, without retyping."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
   },
   {
     "slug": "notion-skills",
@@ -660,7 +1583,157 @@
       "any"
     ],
     "verified_on": "2026-11-18",
-    "everyone": true
+    "everyone": true,
+    "listed": false,
+    "installless": true,
+    "for": {
+      "fr": "Tu redonnes les mêmes consignes de compte rendu ou de réunion à chaque nouvelle conversation.",
+      "en": "You give the same meeting or report instructions again in every new conversation."
+    },
+    "tagline": {
+      "fr": "Apprends tes méthodes de travail à ton assistant IA, une fois pour toutes.",
+      "en": "Teach your AI assistant your ways of working, once and for all."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-18"
+  },
+  {
+    "slug": "pdf",
+    "name": "pdf",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "documents",
+    "summary": {
+      "fr": "Lire, assembler, remplir et créer des PDF.",
+      "en": "Read, merge, fill and create PDFs."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "PDF",
+      "en": "PDF"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 2,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il fait tourner du code pour traiter tes fichiers : relis le PDF obtenu avant de l'envoyer.",
+      "en": "It runs code to process your files: reread the resulting PDF before sending it."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tes clients t'envoient des PDF à remplir, à assembler ou à extraire.",
+      "en": "Your clients send you PDFs to fill, merge or extract from."
+    },
+    "tagline": {
+      "fr": "Tes PDF fusionnés, remplis ou lus en une demande.",
+      "en": "Your PDFs merged, filled or read in one request."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
+  },
+  {
+    "slug": "pptx",
+    "name": "pptx",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "documents",
+    "summary": {
+      "fr": "Créer et modifier des présentations PowerPoint.",
+      "en": "Create and edit PowerPoint presentations."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "PowerPoint",
+      "en": "PowerPoint"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 2,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
+      "en": "It runs code to build the file: reread the result before sending it."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu prépares des pitchs, des restitutions ou des propositions en présentation.",
+      "en": "You prepare pitches, debriefs or proposals as presentations."
+    },
+    "tagline": {
+      "fr": "Une présentation PowerPoint montée pour toi, pas un plan à habiller.",
+      "en": "A PowerPoint deck built for you, not an outline to dress up."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
+  },
+  {
+    "slug": "seo-audit",
+    "name": "seo-audit",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "nocode-web",
+    "summary": {
+      "fr": "Auditer le référencement d'un site et classer les actions.",
+      "en": "Audit a site's SEO and rank the actions."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "Audit SEO",
+      "en": "SEO audit"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il lit des pages publiques et ne modifie rien sur le site audité.",
+      "en": "It reads public pages and changes nothing on the audited site."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "careful",
+    "for": {
+      "fr": "Tu vends ou prépares des audits de référencement pour des clients.",
+      "en": "You sell or prepare SEO audits for clients."
+    },
+    "tagline": {
+      "fr": "Un audit SEO complet, avec ses priorités, en une demande.",
+      "en": "A full SEO audit, with its priorities, in one request."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
   },
   {
     "slug": "shopify-ai-toolkit",
@@ -681,7 +1754,34 @@
       "Antigravity"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Développer pour Shopify avec ton assistant",
+      "en": "Build for Shopify with your assistant"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des scripts qui envoient à Shopify tes recherches, ton code validé et, selon l'agent, ta demande.",
+      "en": "It runs scripts that send Shopify your searches, the validated code and, depending on the agent, your request."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu développes un thème, une app ou une extension Shopify et veux du code vérifié par les outils de Shopify.",
+      "en": "You build a Shopify theme, app or extension and want code checked by Shopify's own tools."
+    },
+    "tagline": {
+      "fr": "Du code Shopify cherché, puis validé.",
+      "en": "Shopify code searched, then validated."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "site-audit",
@@ -700,7 +1800,127 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Auditer ton site Webflow",
+      "en": "Audit your Webflow site"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il lit ton site sans rien modifier : tu peux le relancer sans risque.",
+      "en": "It reads your site without changing anything: you can run it again safely."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu reprends ou gères des sites Webflow pour des clients.",
+      "en": "You take over or manage Webflow sites for clients."
+    },
+    "tagline": {
+      "fr": "Le tour complet d'un site Webflow, sans rien modifier.",
+      "en": "A full tour of a Webflow site, changing nothing."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "slug": "skill-creator",
+    "name": "skill-creator",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "automation",
+    "summary": {
+      "fr": "Créer et améliorer tes propres skills.",
+      "en": "Create and improve your own skills."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-12-03",
+    "display_name": {
+      "fr": "Créateur de skills",
+      "en": "Skill creator"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des scripts pour essayer ton skill : relis le skill qu'il écrit avant de l'adopter.",
+      "en": "It runs scripts to try your skill out: reread the skill it writes before you adopt it."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu refais souvent la même tâche et tu veux qu'elle soit faite à ta façon.",
+      "en": "You often redo the same task and want it done your way."
+    },
+    "tagline": {
+      "fr": "Ton assistant apprend ta façon de faire, une fois pour toutes.",
+      "en": "Your assistant learns your way of working, once and for all."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "slug": "status-report",
+    "name": "status-report",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "organization",
+    "summary": {
+      "fr": "Rédiger un point d'avancement avec risques et décisions.",
+      "en": "Write a status report with risks and decisions."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "Point d'avancement",
+      "en": "Status report"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il rédige à partir de ce que tu lui donnes : vérifie les faits avant d'envoyer.",
+      "en": "It writes from what you give it: check the facts before sending."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu suis des missions longues et tes clients attendent un point régulier.",
+      "en": "You run long assignments and your clients expect a regular update."
+    },
+    "tagline": {
+      "fr": "Un point d'avancement toujours bien rangé, en quelques minutes.",
+      "en": "A well-ordered status report, always, in a few minutes."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
   },
   {
     "slug": "stripe-apps",
@@ -723,10 +1943,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Applications et extensions Stripe",
-      "en": "Stripe Apps and extensions"
+      "fr": "Créer des apps pour le Dashboard Stripe",
+      "en": "Build apps for the Stripe Dashboard"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il crée et modifie des fichiers dans ton projet, selon les guides du skill.",
+      "en": "It creates and edits files in your project, following the skill's guides."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu veux personnaliser le Dashboard Stripe ou ajouter une action à tes workflows.",
+      "en": "You want to customize the Stripe Dashboard or add an action to your workflows."
+    },
+    "tagline": {
+      "fr": "Des apps Stripe écrites selon les guides.",
+      "en": "Stripe apps written by the guides."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "stripe-best-practices",
@@ -752,7 +1995,30 @@
       "fr": "Bonnes pratiques Stripe",
       "en": "Stripe best practices"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il guide ton assistant de code : il ne touche pas à ton compte Stripe.",
+      "en": "It guides your coding assistant: it does not touch your Stripe account."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu hésites entre plusieurs façons d'encaisser ton premier paiement Stripe et tu veux le bon choix dès le départ.",
+      "en": "You are torn between several ways to take your first Stripe payment and want the right choice from the start."
+    },
+    "tagline": {
+      "fr": "Les règles de Stripe pour coder un paiement sans se tromper.",
+      "en": "Stripe's own rules for coding a payment without getting it wrong."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "stripe-directory",
@@ -775,10 +2041,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Annuaire de prestataires Stripe",
-      "en": "Stripe provider directory"
+      "fr": "Trouver un prestataire et comment le payer",
+      "en": "Find a provider and how to pay it"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il interroge l'annuaire de Stripe, sans identifiants pour la recherche d'une entreprise.",
+      "en": "It queries Stripe's directory, with no credentials for a business lookup."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "careful",
+    "for": {
+      "fr": "Tu laisses ton assistant choisir ou contacter un service externe : base de données, hébergement, e-mail.",
+      "en": "You let your assistant choose or contact an outside service: database, hosting, email."
+    },
+    "tagline": {
+      "fr": "L'annuaire de services pour ton assistant.",
+      "en": "A services directory for your assistant."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "stripe-docs",
@@ -801,10 +2090,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Documentation Stripe",
-      "en": "Stripe documentation"
+      "fr": "Lire la documentation Stripe depuis le terminal",
+      "en": "Read Stripe docs from the terminal"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il lit la documentation de Stripe en ligne, et tes pages réservées si tu es connecté.",
+      "en": "It reads Stripe's online documentation, and gated pages if you are logged in."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "careful",
+    "for": {
+      "fr": "Tu codes avec Stripe et tu veux que ton assistant lise la documentation à jour.",
+      "en": "You code with Stripe and want your assistant to read up-to-date documentation."
+    },
+    "tagline": {
+      "fr": "La documentation Stripe, lue à la source.",
+      "en": "Stripe docs, read at the source."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "stripe-implementation-planner",
@@ -827,10 +2139,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Planification d'intégration Stripe",
-      "en": "Stripe integration planning"
+      "fr": "Planifier ton intégration Stripe",
+      "en": "Plan your Stripe integration"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il interroge la CLI Stripe pour obtenir un plan : il n'écrit pas ton code.",
+      "en": "It queries the Stripe CLI for a plan: it does not write your code."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu démarres avec Stripe ou tu étends une intégration existante, par exemple vers les abonnements.",
+      "en": "You are starting with Stripe or extending an existing integration, for example to subscriptions."
+    },
+    "tagline": {
+      "fr": "Un plan Stripe avant la première ligne.",
+      "en": "A Stripe plan before the first line."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "stripe-pay",
@@ -853,10 +2188,33 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Payer une entreprise Stripe",
-      "en": "Pay a Stripe business"
+      "fr": "Envoyer de l'argent à une entreprise Stripe",
+      "en": "Send money to a Stripe business"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il peut envoyer de l'argent : il montre la commande et attend ton accord.",
+      "en": "It can send money: it shows the command and waits for your approval."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu paies d'autres entreprises Stripe et veux que ton assistant prépare le virement, sans l'envoyer seul.",
+      "en": "You pay other Stripe businesses and want your assistant to prepare the transfer, not send it alone."
+    },
+    "tagline": {
+      "fr": "Un virement relu avant de partir.",
+      "en": "A transfer reviewed before it goes."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "stripe-projects",
@@ -879,10 +2237,79 @@
     ],
     "verified_on": "2026-11-18",
     "display_name": {
-      "fr": "Services via Stripe Projects",
-      "en": "Services through Stripe Projects"
+      "fr": "Créer base de données et services avec Stripe Projects",
+      "en": "Set up databases and services with Stripe Projects"
     },
-    "everyone": false
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée des services chez des tiers et rapatrie leurs clés dans ton projet.",
+      "en": "It creates services with third parties and brings their keys into your project."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "careful",
+    "for": {
+      "fr": "Tu lances un projet et veux ajouter base de données, authentification ou hébergement sans multiplier les inscriptions.",
+      "en": "You start a project and want to add a database, authentication or hosting without many sign-ups."
+    },
+    "tagline": {
+      "fr": "Des services créés sans inscription à la main.",
+      "en": "Services set up without manual sign-ups."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "slug": "theme-factory",
+    "name": "theme-factory",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "design-tools",
+    "summary": {
+      "fr": "Appliquer un thème de couleurs et de polices à un document.",
+      "en": "Apply a colour and font theme to a document."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "Thèmes visuels",
+      "en": "Visual themes"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 3,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il ne change que la mise en forme de ce que tu lui confies : relis le rendu avant d'envoyer.",
+      "en": "It only changes the look of what you hand over: check the result before sending."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu livres des présentations ou des rapports sans charte imposée.",
+      "en": "You deliver presentations or reports with no brand guide imposed."
+    },
+    "tagline": {
+      "fr": "Une présentation habillée en un choix, pas en une heure.",
+      "en": "A presentation styled in one choice, not in an hour."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
   },
   {
     "slug": "upgrade-stripe",
@@ -908,7 +2335,10 @@
       "fr": "Mise à niveau Stripe",
       "en": "Stripe upgrades"
     },
-    "everyone": false
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "checked_on": "2026-11-18"
   },
   {
     "slug": "webflow-asset-audit",
@@ -927,7 +2357,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Textes alternatifs des images Webflow",
+      "en": "Alt text for Webflow images"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il renomme tes images et réécrit leurs textes : valide la liste avant l'application.",
+      "en": "It renames your images and rewrites their text: approve the list before it applies."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu livres des sites Webflow et veux de bons textes alternatifs sans les écrire à la main.",
+      "en": "You deliver Webflow sites and want good alt text without writing it by hand."
+    },
+    "tagline": {
+      "fr": "Les images de ton site Webflow, décrites et bien nommées.",
+      "en": "Your Webflow site's images, described and well named."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-cli-troubleshooter",
@@ -946,7 +2404,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Réparer les pannes du CLI Webflow",
+      "en": "Fix Webflow CLI problems"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu développes avec le CLI Webflow et une commande échoue sans que tu saches pourquoi.",
+      "en": "You build with the Webflow CLI and a command fails without you knowing why."
+    },
+    "tagline": {
+      "fr": "Un CLI qui repart.",
+      "en": "A CLI that works again."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-cloud-commands",
@@ -965,7 +2450,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Créer et déployer une app Webflow Cloud",
+      "en": "Create and deploy a Webflow Cloud app"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "careful",
+    "for": {
+      "fr": "Tu déploies des apps sur Webflow Cloud et veux garder la main sans retenir chaque commande.",
+      "en": "You deploy apps on Webflow Cloud and want control without memorizing each command."
+    },
+    "tagline": {
+      "fr": "Webflow Cloud, depuis le terminal.",
+      "en": "Webflow Cloud, from the terminal."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-cms-best-practices",
@@ -984,7 +2496,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Bien structurer le CMS Webflow",
+      "en": "Structure your Webflow CMS well"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il lit ta structure et conseille : il ne modifie pas ton site.",
+      "en": "It reads your structure and advises: it does not change your site."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu bâtis des sites Webflow avec du contenu qui se répète : blog, projets, équipe.",
+      "en": "You build Webflow sites with repeating content: blog, projects, team."
+    },
+    "tagline": {
+      "fr": "Un CMS Webflow mieux pensé avant d'y mettre le contenu.",
+      "en": "A better-thought Webflow CMS before you fill it."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-cms-collection-setup",
@@ -1003,7 +2543,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Créer une collection CMS avec ses champs",
+      "en": "Create a CMS collection with its fields"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée une collection dans ton site Webflow, après ton accord explicite.",
+      "en": "It creates a collection in your Webflow site, after your explicit approval."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu lances un blog, un portfolio ou un catalogue sur Webflow et veux la bonne structure dès le départ.",
+      "en": "You launch a blog, portfolio or catalog on Webflow and want the right structure from the start."
+    },
+    "tagline": {
+      "fr": "La bonne structure, avant de créer.",
+      "en": "The right structure, before creating."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-code-component-deployment-guide",
@@ -1022,7 +2590,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Déployer des composants de code, pas à pas",
+      "en": "Deploy code components, step by step"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu as des composants de code prêts et veux les envoyer dans Webflow sans erreur.",
+      "en": "You have code components ready and want to send them to Webflow without errors."
+    },
+    "tagline": {
+      "fr": "De la connexion à la mise en ligne.",
+      "en": "From login to going live."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-code-component-dev-environment",
@@ -1041,7 +2636,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Préparer ton projet de composants de code",
+      "en": "Set up your code components project"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu démarres avec les composants de code Webflow et veux un projet propre.",
+      "en": "You are starting with Webflow code components and want a clean project."
+    },
+    "tagline": {
+      "fr": "Un projet prêt à coder.",
+      "en": "A project ready to code."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-code-components",
@@ -1060,7 +2682,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Gérer tes composants de code avec le CLI",
+      "en": "Manage your code components with the CLI"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu maintiens une bibliothèque de composants et veux piloter le CLI avec ton assistant.",
+      "en": "You maintain a component library and want to drive the CLI with your assistant."
+    },
+    "tagline": {
+      "fr": "Partager ou déployer, avec garde-fou.",
+      "en": "Share or deploy, with a safeguard."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-component-scaffold",
@@ -1079,7 +2728,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Générer un composant de code Webflow",
+      "en": "Generate a Webflow code component"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu crées un composant pour Webflow et veux la structure correcte du premier coup.",
+      "en": "You create a component for Webflow and want the right structure on the first try."
+    },
+    "tagline": {
+      "fr": "Un composant, prêt pour Webflow.",
+      "en": "A component, ready for Webflow."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-convert-component",
@@ -1098,7 +2774,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Convertir un composant React pour Webflow",
+      "en": "Convert a React component for Webflow"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu as déjà des composants React et veux les rendre utilisables dans Webflow.",
+      "en": "You already have React components and want to make them usable in Webflow."
+    },
+    "tagline": {
+      "fr": "Du React existant, pour Webflow.",
+      "en": "Existing React, for Webflow."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-custom-code-management",
@@ -1117,7 +2820,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Gérer le code personnalisé de ton site Webflow",
+      "en": "Manage the custom code of your Webflow site"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il modifie le code de ton site ou d'une page : retirer tout demande d'écrire « delete all ».",
+      "en": "It edits your site's or a page's code: removing everything needs you to type “delete all”."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu ajoutes des scripts de mesure ou de chat à ton site Webflow et veux un contrôle clair.",
+      "en": "You add measurement or chat scripts to your Webflow site and want clear control."
+    },
+    "tagline": {
+      "fr": "Les scripts de ton site, sous contrôle.",
+      "en": "Your site's scripts, under control."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-designer-extensions",
@@ -1136,7 +2867,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Créer une extension pour le Designer Webflow",
+      "en": "Build an extension for the Webflow Designer"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu crées une extension qui s'ajoute au Designer et veux un cadre de départ.",
+      "en": "You build an extension that adds to the Designer and want a starting frame."
+    },
+    "tagline": {
+      "fr": "Une extension, du modèle à l'essai.",
+      "en": "An extension, from template to trial."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-devlink-commands",
@@ -1155,7 +2913,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Exporter des composants Webflow vers React",
+      "en": "Export Webflow components to React"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu relies un site Webflow à une app React ou Next.js et veux réutiliser les composants.",
+      "en": "You connect a Webflow site to a React or Next.js app and want to reuse the components."
+    },
+    "tagline": {
+      "fr": "Du Designer vers ton code.",
+      "en": "From the Designer to your code."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-flowkit-naming",
@@ -1174,7 +2959,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Nommer tes classes CSS selon Flowkit",
+      "en": "Name your CSS classes the Flowkit way"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il renomme des classes dans ton site Webflow, après ta confirmation.",
+      "en": "It renames classes in your Webflow site, after your confirmation."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu construis ou reprends un site Webflow et veux des noms de classes cohérents.",
+      "en": "You build or take over a Webflow site and want consistent class names."
+    },
+    "tagline": {
+      "fr": "Des classes bien nommées, partout.",
+      "en": "Well-named classes, everywhere."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-link-checker",
@@ -1193,7 +3006,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Réparer les liens d'un site Webflow",
+      "en": "Fix the links of a Webflow site"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il modifie les liens de ton site : valide les corrections une à une.",
+      "en": "It changes your site's links: approve the fixes one by one."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu gères des sites Webflow et veux nettoyer les liens avant de les rendre au client.",
+      "en": "You manage Webflow sites and want to clean up the links before handing them to the client."
+    },
+    "tagline": {
+      "fr": "Les liens cassés d'un site Webflow, repérés puis réparés.",
+      "en": "A Webflow site's broken links, found then fixed."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-safe-publish",
@@ -1212,7 +3053,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Publier ton site Webflow sans risque",
+      "en": "Publish your Webflow site safely"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il met ton site en ligne : lis le plan avant d'écrire « publish ».",
+      "en": "It puts your site live: read the plan before you type “publish”."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "careful",
+    "for": {
+      "fr": "Tu publies des modifications de site pour tes clients et veux les relire avant qu'elles partent.",
+      "en": "You publish site changes for clients and want to review them before they go out."
+    },
+    "tagline": {
+      "fr": "Une relecture avant chaque mise en ligne.",
+      "en": "A last look before every publish."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-site-activity-log",
@@ -1231,7 +3100,35 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Lire le journal d'activité de ton site Webflow",
+      "en": "Read the activity log of your Webflow site"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "read_only",
+      "fr": "Il lit le journal d'activité sans rien modifier.",
+      "en": "It reads the activity log without changing anything."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "safe",
+    "for": {
+      "fr": "Tu travailles à plusieurs sur un site et veux savoir qui a touché à quoi.",
+      "en": "You work with others on a site and want to know who touched what."
+    },
+    "tagline": {
+      "fr": "L'historique de ton site, en clair.",
+      "en": "Your site's history, made clear."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-troubleshoot-code-component-deployment",
@@ -1250,7 +3147,34 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Comprendre un échec de déploiement de composants",
+      "en": "Understand a component deployment failure"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Ton déploiement de composants échoue et tu veux comprendre pourquoi.",
+      "en": "Your component deployment fails and you want to understand why."
+    },
+    "tagline": {
+      "fr": "Une erreur, une cause, une correction.",
+      "en": "An error, a cause, a fix."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
   },
   {
     "slug": "webflow-validate-code-components",
@@ -1269,7 +3193,80 @@
       "Grok Build"
     ],
     "verified_on": "2026-11-18",
-    "everyone": false
+    "display_name": {
+      "fr": "Contrôler tes composants avant le déploiement",
+      "en": "Check your components before deployment"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+      "en": "It runs Webflow CLI commands on your machine."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu t'apprêtes à partager des composants de code et veux éviter un échec au déploiement.",
+      "en": "You are about to share code components and want to avoid a deployment failure."
+    },
+    "tagline": {
+      "fr": "Un contrôle avant d'envoyer.",
+      "en": "A check before uploading."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-03"
+  },
+  {
+    "slug": "xlsx",
+    "name": "xlsx",
+    "publisher": "Anthropic",
+    "host_tool": "claude",
+    "server": null,
+    "category": "documents",
+    "summary": {
+      "fr": "Créer et modifier des classeurs Excel avec formules.",
+      "en": "Create and edit Excel workbooks with formulas."
+    },
+    "agents": [
+      "claude",
+      "claude-code"
+    ],
+    "verified_on": "2026-11-26",
+    "display_name": {
+      "fr": "Excel",
+      "en": "Excel"
+    },
+    "provenance": "official",
+    "works_with": [
+      "claude_web",
+      "code_tool"
+    ],
+    "setup_minutes": 2,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
+      "en": "It runs code to build the file: reread the result before sending it."
+    },
+    "everyone": true,
+    "listed": true,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu tiens tes factures, ton budget ou tes heures dans un tableur.",
+      "en": "You keep your invoices, budget or hours in a spreadsheet."
+    },
+    "tagline": {
+      "fr": "Des tableaux Excel avec de vraies formules, pas des chiffres collés.",
+      "en": "Excel sheets with real formulas, not pasted numbers."
+    },
+    "recommended": true,
+    "checked_on": "2026-11-26"
   },
   {
     "slug": "zapier-build-workflows",
@@ -1286,7 +3283,10 @@
       "any"
     ],
     "verified_on": "2026-11-16",
-    "everyone": true
+    "everyone": true,
+    "listed": false,
+    "installless": true,
+    "checked_on": "2026-11-16"
   },
   {
     "slug": "zapier-onboarding",
@@ -1296,13 +3296,16 @@
     "server": "zapier-mcp",
     "category": "automation",
     "summary": {
-      "fr": "Faire découvrir Zapier MCP avec un premier enchaînement entre vos applications.",
+      "fr": "Faire découvrir Zapier MCP avec un premier enchaînement entre tes applications.",
       "en": "Introduce Zapier MCP with a first workflow across your apps."
     },
     "agents": [
       "any"
     ],
     "verified_on": "2026-11-18",
-    "everyone": true
+    "everyone": true,
+    "listed": false,
+    "installless": true,
+    "checked_on": "2026-11-18"
   }
 ]

@@ -6,15 +6,15 @@
   "host_tool": "tally",
   "category": "communication",
   "summary": {
-    "fr": "Le serveur officiel de Tally, en bêta, permet à votre assistant de créer un formulaire à partir d'une description, de le modifier, de le publier et de lire les réponses. Il ne peut supprimer ni formulaire ni réponse, et il est gratuit sur tous les forfaits.",
-    "en": "Tally's official server, in beta, lets your assistant create a form from a description, edit it, publish it and read responses. It cannot delete forms or responses, and it is free on every plan."
+    "fr": "Le serveur officiel de Tally, en bêta, permet à ton assistant de créer un formulaire à partir d'une description. Il peut aussi le modifier, le publier et lire les réponses. Il ne peut supprimer ni formulaire ni réponse, et il est gratuit sur tous les forfaits.",
+    "en": "Tally's official server, in beta, lets your assistant create a form from a description. It can also edit it, publish it and read responses. It cannot delete forms or responses, and it is free on every plan."
   },
   "card": {
-    "fr": "Créer un formulaire et lire ses réponses.",
-    "en": "Create a form and read its responses."
+    "fr": "Un formulaire de devis monté en une phrase.",
+    "en": "A quote-request form built from one sentence."
   },
   "meta_description": {
-    "fr": "Tally dans Claude ou ChatGPT : un formulaire de devis en une phrase, les retours clients lus pour vous. Rien n'est supprimé ; serveur en bêta, relisez.",
+    "fr": "Tally dans Claude ou ChatGPT : un formulaire de devis en une phrase, les retours clients lus pour toi. Rien n'est supprimé ; serveur en bêta, relis.",
     "en": "Tally in Claude or ChatGPT: a quote-request form from one sentence, client feedback read for you. Nothing gets deleted; the server is in beta, so review."
   },
   "examples": [
@@ -28,11 +28,11 @@
     }
   ],
   "for": {
-    "fr": "Vous recueillez demandes, inscriptions ou avis avec Tally.",
+    "fr": "Tu recueilles demandes, inscriptions ou avis avec Tally.",
     "en": "You collect requests, sign-ups or feedback with Tally."
   },
   "not_for": {
-    "fr": "Vos formulaires sont critiques pour votre activité : le serveur est encore en bêta.",
+    "fr": "Tes formulaires sont critiques pour ton activité : le serveur est encore en bêta.",
     "en": "Your forms are critical to your business: the server is still in beta."
   },
   "control": [
@@ -47,20 +47,20 @@
     },
     {
       "title": {
-        "fr": "Brouillon jusqu'à votre accord",
+        "fr": "Brouillon jusqu'à ton accord",
         "en": "Draft until you say so"
       },
       "icon": "confirm",
-      "fr": "Un nouveau formulaire reste un brouillon privé tant que vous ne demandez pas de le publier.",
+      "fr": "Un nouveau formulaire reste un brouillon privé tant que tu ne demandes pas de le publier.",
       "en": "A new form stays a private draft until you ask to publish it."
     },
     {
       "title": {
-        "fr": "Vos réponses, sur demande",
+        "fr": "Tes réponses, sur demande",
         "en": "Your responses, on request"
       },
       "icon": "read",
-      "fr": "L'assistant ne lit vos réponses que si vous le demandez.",
+      "fr": "L'assistant ne lit tes réponses que si tu le demandes.",
       "en": "The assistant only reads your responses when you ask."
     }
   ],
@@ -91,17 +91,11 @@
         "en": "Create a test form with an email field."
       },
       "check": {
-        "fr": "Il apparaît en brouillon privé dans Tally ; supprimez-le ensuite.",
+        "fr": "Il apparaît en brouillon privé dans Tally ; supprime-le ensuite.",
         "en": "It appears as a private draft in Tally; delete it afterwards."
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "Dans Claude Desktop, redémarrez l'application après l'ajout.",
-      "en": "In Claude Desktop, restart the app after adding it."
-    }
-  ],
   "verified_on": "2026-11-16",
   "status": "beta",
   "transport": "remote",
@@ -114,7 +108,7 @@
   "capabilities": [
     {
       "kind": "read",
-      "fr": "Lire vos formulaires et leurs réponses",
+      "fr": "Lire tes formulaires et leurs réponses",
       "en": "Read your forms and their responses"
     },
     {
@@ -146,7 +140,7 @@
     "no_delete"
   ],
   "tools_note": {
-    "fr": "Tally décrit ce que fait le serveur (créer, modifier, publier un formulaire ; lister les formulaires ; lire les réponses) sans nommer ses outils.",
+    "fr": "Tally décrit ce que fait le serveur : créer, modifier et publier un formulaire, lister les formulaires, lire les réponses. Il ne nomme pas ses outils.",
     "en": "Tally describes what the server does (create, edit, publish a form; list forms; read responses) without naming its tools."
   },
   "install": [
@@ -154,7 +148,7 @@
       "client": "claude",
       "type": "steps",
       "value": {
-        "fr": "Claude > Personnaliser → Connecteurs → Parcourir les connecteurs ; cherchez « Tally » ; cliquez sur Connecter.",
+        "fr": "Claude > Personnaliser → Connecteurs → Parcourir les connecteurs ; cherche « Tally » ; clique sur Connecter.",
         "en": "Claude > Customize → Connectors → Browse connectors; search 'Tally'; click Connect"
       }
     },
@@ -215,12 +209,12 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si vous recueillez demandes de devis, inscriptions ou avis avec Tally, branchez-le : il monte un formulaire à partir d'une phrase et lit les réponses pour vous. Il ne supprime rien, mais il est encore en bêta : relisez avant de publier.",
-      "en": "If you collect quote requests, sign-ups or feedback with Tally, plug it in: it builds a form from one sentence and reads the responses for you. It deletes nothing, but it's still in beta: review before publishing.",
+      "fr": "Si tu recueilles demandes de devis, inscriptions ou avis avec Tally, branche ton assistant dessus. Il monte un formulaire à partir d'une phrase et lit les réponses pour toi. Il ne supprime rien, mais il est encore en bêta : relis avant de publier.",
+      "en": "If you collect quote requests, sign-ups or feedback with Tally, plug your assistant into it. It builds a form from one sentence and reads the responses for you. It deletes nothing, but it's still in beta: review before publishing.",
       "source": "https://developers.tally.so/api-reference/mcp"
     },
     "intro": {
-      "fr": "Créer un formulaire, ce n'est jamais long… jusqu'à ce qu'on hésite vingt minutes entre « Budget » et « Fourchette de budget ». Avec Tally branché, vous décrivez ce que vous voulez et l'assistant construit le formulaire en brouillon. Il sait aussi lire les réponses et en tirer les grandes lignes. Il ne peut rien supprimer, ce qui rassure ; il reste en bêta, ce qui invite à relire.",
+      "fr": "Créer un formulaire, ce n'est jamais long… Jusqu'à ce qu'on hésite vingt minutes entre « Budget » et « Fourchette de budget ». Avec Tally branché, tu décris ce que tu veux et l'assistant construit le formulaire en brouillon. Il sait aussi lire les réponses et en tirer les grandes lignes. Il ne peut rien supprimer, ce qui rassure ; il reste en bêta, ce qui invite à relire.",
       "en": "Building a form never takes long… until you spend twenty minutes choosing between “Budget” and “Budget range”. With Tally plugged in, you describe what you want and the assistant builds the form as a draft. It can also read the responses and pull out the main points. It can't delete anything, which is reassuring; it's still in beta, which is a good reason to review."
     },
     "situations": [
@@ -251,7 +245,7 @@
           "en": "Sum up the recurring themes in the long answers to my end-of-project survey."
         },
         "gain": {
-          "fr": "Les retours lus pour vous.",
+          "fr": "Les retours lus pour toi.",
           "en": "The feedback, read for you."
         },
         "source": "https://tally.so/help/mcp",
@@ -279,10 +273,10 @@
     "tips": [
       {
         "title": {
-          "fr": "Listez vos champs",
+          "fr": "Liste tes champs",
           "en": "List your fields"
         },
-        "fr": "Nommez chaque champ et dites s'il est obligatoire ou facultatif. Sinon, l'assistant choisit les champs habituels, qui ne sont pas forcément les vôtres.",
+        "fr": "Nomme chaque champ et dis s'il est obligatoire ou facultatif. Sinon, l'assistant choisit les champs habituels, qui ne sont pas forcément les tiens.",
         "en": "Name each field and say whether it's required or optional. Otherwise the assistant picks the usual fields, which aren't necessarily yours.",
         "source": "https://developers.tally.so/api-reference/mcp",
         "community": false,
@@ -290,10 +284,10 @@
       },
       {
         "title": {
-          "fr": "Donnez l'adresse du formulaire",
+          "fr": "Donne l'adresse du formulaire",
           "en": "Give the form's URL"
         },
-        "fr": "Pour modifier un formulaire existant, collez son lien dans la demande : c'est ainsi que l'assistant sait lequel toucher.",
+        "fr": "Pour modifier un formulaire existant, colle son lien dans la demande : c'est ainsi que l'assistant sait lequel toucher.",
         "en": "To edit an existing form, paste its link into the request: that's how the assistant knows which one to touch.",
         "source": "https://developers.tally.so/api-reference/mcp",
         "community": false,
@@ -301,48 +295,26 @@
       },
       {
         "title": {
-          "fr": "Publiez quand tout est prêt",
+          "fr": "Publie quand tout est prêt",
           "en": "Publish when you're ready"
         },
-        "fr": "Un nouveau formulaire reste un brouillon privé tant que vous ne demandez pas sa publication. Relisez-le dans Tally, puis dites « publie ».",
-        "en": "A new form stays a private draft until you ask to publish it. Review it in Tally, then say “publish”.",
+        "fr": "Relis le formulaire dans Tally, puis dis « publie ».",
+        "en": "Review the form in Tally, then say “publish”.",
         "source": "https://developers.tally.so/api-reference/mcp",
         "community": false,
         "icon": "confirm"
-      },
-      {
-        "title": {
-          "fr": "Une capture pour vos couleurs",
-          "en": "A screenshot for your colours"
-        },
-        "fr": "Partagez une capture de votre site ou de votre charte : l'assistant peut s'en servir pour habiller le formulaire à votre image.",
-        "en": "Share a screenshot of your site or brand guide: the assistant can use it to style the form to match.",
-        "source": "https://tally.so/help/claude-connector",
-        "community": false,
-        "icon": "brand"
-      },
-      {
-        "title": {
-          "fr": "Filtrez les réponses",
-          "en": "Filter the responses"
-        },
-        "fr": "Demandez les réponses complètes d'une période précise plutôt que tout l'historique : la synthèse sera plus juste.",
-        "en": "Ask for completed responses from a specific period rather than the whole history: the summary will be sharper.",
-        "source": "https://developers.tally.so/api-reference/mcp",
-        "community": false,
-        "icon": "refine"
       }
     ],
     "pitfalls": [
       {
         "title": {
-          "fr": "Le style change tout de suite",
-          "en": "Styling changes right away"
+          "fr": "Le style a changé en ligne ?",
+          "en": "The style changed live?"
         },
-        "fr": "Sur un formulaire en ligne, les changements de questions attendent la publication, mais ceux des réglages et du style s'appliquent immédiatement.",
+        "fr": "Sur un formulaire en ligne, les changements de questions attendent la publication. Ceux des réglages et du style s'appliquent immédiatement.",
         "en": "On a live form, question changes wait for publishing, but settings and styling changes apply immediately.",
         "workaround": {
-          "fr": "Testez vos changements de style sur une copie plutôt que sur le formulaire que vos clients remplissent.",
+          "fr": "Teste tes changements de style sur une copie plutôt que sur le formulaire que tes clients remplissent.",
           "en": "Try styling changes on a copy rather than on the form your clients are filling in."
         },
         "source": "https://developers.tally.so/api-reference/mcp",
@@ -351,13 +323,13 @@
       },
       {
         "title": {
-          "fr": "Il crée, mais ne range pas",
-          "en": "It creates, but doesn't tidy"
+          "fr": "Tes essais s'accumulent ?",
+          "en": "Your test forms pile up?"
         },
-        "fr": "L'assistant ne peut supprimer ni formulaire ni réponse : les essais s'accumulent dans votre espace.",
+        "fr": "L'assistant ne peut supprimer ni formulaire ni réponse : les essais s'accumulent dans ton espace.",
         "en": "The assistant can't delete forms or responses: test runs pile up in your workspace.",
         "workaround": {
-          "fr": "Supprimez vous-même les brouillons d'essai dans Tally de temps en temps.",
+          "fr": "Supprime toi-même les brouillons d'essai dans Tally de temps en temps.",
           "en": "Delete the test drafts yourself in Tally now and then."
         },
         "source": "https://tally.so/help/mcp",
@@ -366,13 +338,13 @@
       },
       {
         "title": {
-          "fr": "Encore en bêta",
-          "en": "Still in beta"
+          "fr": "Un comportement a changé ?",
+          "en": "Something behaves differently?"
         },
         "fr": "Tally prévient que le serveur peut évoluer : un comportement d'aujourd'hui peut changer demain.",
         "en": "Tally warns the server may change: today's behaviour may differ tomorrow.",
         "workaround": {
-          "fr": "Gardez la main sur vos formulaires essentiels et vérifiez le résultat dans Tally après chaque modification.",
+          "fr": "Garde la main sur tes formulaires essentiels et vérifie le résultat dans Tally après chaque modification.",
           "en": "Keep your essential forms in your own hands and check the result in Tally after each change."
         },
         "source": "https://developers.tally.so/api-reference/mcp",
@@ -394,5 +366,34 @@
         "url": "https://tally.so/help/claude-connector"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire tes formulaires et leurs réponses",
+        "en": "read your forms and their answers"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer ou modifier un formulaire",
+        "en": "create or edit a form"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "publier un formulaire pour le partager",
+        "en": "publish a form to share it"
+      }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Dans Claude Desktop, redémarre l'application après l'ajout.",
+      "en": "In Claude Desktop, restart the app after adding it."
+    }
+  ]
 }

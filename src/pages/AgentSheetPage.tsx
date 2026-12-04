@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, type ReactNode } from "react";
 import { useParams } from "react-router-dom";
 import { Link } from "@/lib/routerLinks";
 import { useLang } from "@/hooks/useLang";
@@ -6,7 +6,7 @@ import { useToolSummaries } from "@/hooks/useSupabaseData";
 import Breadcrumb from "@/components/Breadcrumb";
 import Page from "@/ds/Page/Page";
 import Logo from "@/ds/Logo/Logo";
-import { McpSheetView, SkillSheetView } from "@/ds/AgentSheet/AgentSheet";
+import { LinkedToolCard, McpSheetView, SkillSheetView } from "@/ds/AgentSheet/AgentSheet";
 import MediaCard, { MediaCards } from "@/ds/MediaCard/MediaCard";
 import { toolTagline } from "@/data/toolTaglines";
 import ToolMediaCard from "@/components/tool/ToolMediaCard";
@@ -14,25 +14,31 @@ import { AgentRowNote } from "@/ds/AgentHub/AgentHub";
 import { CatalogSection } from "@/ds/Catalog/Catalog";
 import { ToolRow, ToolRows } from "@/ds/ToolSheet/ToolSheet";
 import { Plug } from "@/lib/icons";
+import { AgentCards, MoreSheets } from "@/ds/SkillGuides/SkillGuides";
+import { refinedMcpCard, refinedSkillCard } from "@/pages/agentCardParts";
+import skillsIndex from "@/data/agents/skills_index.json";
+import mcpIndex from "@/data/agents/mcp_index.json";
 import { applyAgentsSeo, cleanupSeo, SEO_BASE } from "@/lib/seo";
 import { AGENT_SHEET_JSONLD_ID, serverSeo, skillSeo } from "@/lib/agentsSeo";
 import { atoms } from "@/ds/atoms";
 import { LinkArrow, linkClass } from "@/ds/Button/Button";
 import catalog from "@/data/agents/catalog.json";
-import { cardLine, skillTitle, cardSentence, clientName, forEveryone, say, serverName, skillFoot, type Lang, type McpSheet, type SkillSheet } from "@/lib/agents";
+import guides from "@/data/agents/guides.json";
+import { cardLine, shownSkills, skillTitle, cardSentence, clientName, forEveryone, say, serverName, skillFoot, type Lang, type McpCard, type McpSheet, type SkillCard, type SkillSheet } from "@/lib/agents";
 import NotFound from "@/pages/NotFound";
 import { useAgentAssistant } from "@/hooks/useAgentAssistant";
 import { serverFoot } from "@/lib/agentReport";
 
 /*
- * A sheet of the agents section: /mcp/:slug (an official MCP server, « brancher Notion à votre assistant ») or
- * /skills/:slug (an official skill, « savoir-faire »). The sheet tells a story in chapters (S1 bis); « MCP » stays
+ * A sheet of the agents section: /mcp/:slug (an official MCP server, « brancher Notion à ton assistant ») or
+ * /skills/:slug (an official skill; the word « skill » is never translated). The sheet tells a story in chapters (S1 bis); « MCP » stays
  * in the SEO title.
  * The server sheet lists its skills and the tool's alternatives that also have a server; the skill sheet
  * leads back to its server and to the tool page.
  */
 const SERVERS = catalog.servers as McpSheet[];
 const SKILLS = catalog.skills as SkillSheet[];
+const SKILL_INDEX = skillsIndex as unknown as SkillCard[];
 
 const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
   const { slug = "" } = useParams();
@@ -59,6 +65,8 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
 
   const url = `${SEO_BASE}${prefix}/${kind === "mcp" ? "mcp" : "skills"}/${sheet.slug}`;
   const reportHref = `${prefix}/contact?subject=${encodeURIComponent(t(`Correction de fiche : ${sheet.name} (${url})`, `Page correction: ${sheet.name} (${url})`) as string)}`;
+  // « Skills proches »: the same category, those with a full analysis first, three cards.
+  const relatedSkills = skill ? SKILL_INDEX.filter((k) => k.category === skill.category && k.slug !== skill.slug && (k as { listed?: boolean }).listed !== false).slice(0, 3) : [];
   const toolOf = (toolSlug: string) => tools.find((x) => (x.slug || x.id) === toolSlug);
   const logo = (toolSlug: string) => { const tool = toolOf(toolSlug); return tool ? <Logo tool={tool} size={24} /> : <Plug />; };
   const nameOf = (s: McpSheet) => serverName(s, toolOf(s.host_tool)?.name ?? s.publisher, SERVERS.some((o) => o.host_tool === s.host_tool && o.slug !== s.slug), lang);
@@ -82,12 +90,12 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
 
   let related;
   if (server) {
-    // A know-how is offered here only when a non-developer can use it: nothing to install (step 5, 17/11).
+    // A skill is offered here only when a non-developer can use it: nothing to install (step 5, 17/11).
     const skills = SKILLS.filter((k) => server.skills?.includes(k.slug) && forEveryone(k));
     const siblings = SERVERS.filter((s) => s.host_tool === server.host_tool && s.slug !== server.slug);
     const alternatives = ((host as { alternatives?: string[] } | undefined)?.alternatives ?? [])
       .flatMap((alt) => SERVERS.filter((s) => s.host_tool === alt)).slice(0, 6);
-    // « Pour aller plus loin »: the tool, an alternative that plugs in, a know-how of the vendor, on one card template;
+    // « Pour aller plus loin »: the tool, an alternative that plugs in, a skill of the vendor, on one card template;
     // empty places take other alternatives, then the tool's other server. Sentences are written for cards, never cut.
     const short = (text?: string) => { if (!text) return undefined; const first = cardSentence(text); return text.length <= 110 ? text : first.length <= 110 ? first : undefined; };
     // Step 8b (18/11/2026): the catalogue's media cards, as on /fr/tools — the tag says what the card is, the tool's card
@@ -102,40 +110,68 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
     const toolRelated = media(server.host_tool, hostName, t("La fiche de l'outil", "The tool's page") as string,
       toolTagline(server.host_tool, lang) || short((lang === "en" ? hostTool?.shortDescriptionEn : undefined) ?? hostTool?.shortDescription), `${prefix}/tool/${server.host_tool}`);
     const altRelated = (s: McpSheet) => media(s.host_tool, nameOf(s), t("Se branche aussi", "Plugs in too") as string, s.card ? say(lang, s.card) : short(say(lang, s.summary)), `${prefix}/mcp/${s.slug}`);
-    // A know-how is not a tool to add: the system's plain media card, its vendor's mark on a raised tile, no bookmark.
+    // A skill is not a tool to add: the system's plain media card, its vendor's mark on a raised tile, no bookmark.
     const skillRelated = (k: SkillSheet) => {
       const tool = toolOf(k.host_tool);
       const reason = short(say(lang, k.summary));
-      return tool ? <MediaCard key={k.slug} size="s" lang={lang} tool={{ ...tool, name: skillTitle(k, lang) }} category={t("Savoir-faire", "Know-how") as string} {...(reason ? { reason } : {})}
+      return tool ? <MediaCard key={k.slug} size="s" lang={lang} tool={{ ...tool, name: skillTitle(k, lang) }} category={t("Skill", "Skill") as string} {...(reason ? { reason } : {})}
         renderLink={(className, content) => <Link to={`${prefix}/skills/${k.slug}`} className={className}>{content}</Link>} /> : null;
     };
     const row = [toolRelated, ...alternatives.slice(0, 1).map(altRelated), ...(skills.length ? [skillRelated(skills[0])] : []),
       ...alternatives.slice(1).map(altRelated), ...siblings.map(altRelated)].filter(Boolean).slice(0, 3);
-    // The section around the sheet (step 9): the servers compared, and the guide.
-    related = <CatalogSection as="h3" id="sheet-further-title" title={t("Pour aller plus loin", "Going further")}>
-      <MediaCards size="s" label={t("Pour aller plus loin", "Going further") as string}>{row}</MediaCards>
-      <p className={atoms.text}><Link to={`${prefix}/mcp`} className={linkClass()}>{t(`Comparer les ${SERVERS.length} serveurs MCP officiels`, `Compare the ${SERVERS.length} official MCP servers`)}<LinkArrow shown /></Link></p>
-      <p className={atoms.text}><Link to={`${prefix}/guide/${lang === "en" ? "mcp-for-non-developer-freelancers" : "mcp-freelances-non-developpeurs"}`} className={linkClass()}>{t("Le guide pour bien commencer", "The guide to get started")}<LinkArrow shown /></Link></p>
-    </CatalogSection>;
+    // A single line left of « Pour aller plus loin » (the tool, its other servers and skills are in the panel and at the foot): the guide.
+    related = <Link to={`${prefix}/guide/${lang === "en" ? "mcp-for-non-developer-freelancers" : "mcp-freelances-non-developpeurs"}`} className={linkClass()}>{t("Guide ToolTrim : brancher un MCP pas à pas", "ToolTrim guide: plug in an MCP step by step")}<LinkArrow shown /></Link>;
   } else if (skill) {
     const parent = SERVERS.find((s) => s.slug === skill.server);
     const others = SKILLS.filter((k) => k.server === skill.server && k.slug !== skill.slug).slice(0, 8);
     related = <>
       <ToolRows>{parent && serverCard(parent)}{toolCard(skill.host_tool, hostName)}</ToolRows>
       {others.length > 0 && (
-        <CatalogSection id="skill-others-title" title={t(`Autres savoir-faire de ${skill.publisher}`, `Other ${skill.publisher} know-how`) as string} count={others.length}>
+        <CatalogSection id="skill-others-title" title={t(`Autres skills de ${skill.publisher}`, `Other ${skill.publisher} skills`) as string} count={others.length}>
           <ToolRows>{others.map(skillCard)}</ToolRows>
         </CatalogSection>
       )}
     </>;
   }
 
+  // The catalogue tool the sheet is about, its mark and its page: a server's host tool; a skill's own tool (Word: Microsoft 365), else its host when that is not Claude.
+  const linkedSlug = server ? server.host_tool : skill ? (skill.linked_tool ?? (skill.host_tool !== "claude" ? skill.host_tool : undefined)) : undefined;
+  const linkedObj = linkedSlug ? toolOf(linkedSlug) : undefined;
+  const toolLink = (slugTo: string) => (className: string, content: ReactNode) => <Link to={`${prefix}/tool/${slugTo}`} className={className}>{content}</Link>;
+  const priceOf = (price?: number | null) => (price && price > 0 ? (lang === "en" ? `From €${String(price).replace(",", ".")}/month` : `Dès ${String(price).replace(".", ",")} €/mois`) : undefined);
+  const linkedTool = linkedObj && linkedSlug
+    ? <LinkedToolCard lang={lang} logo={<Logo tool={linkedObj} size={40} />} name={linkedObj.name}
+        line={toolTagline(linkedSlug, lang) || (lang === "en" ? linkedObj.shortDescriptionEn : undefined) || linkedObj.shortDescription}
+        price={priceOf((linkedObj as { defaultMonthlyPrice?: number | null }).defaultMonthlyPrice)} renderLink={toolLink(linkedSlug)} />
+    : undefined;
+  const publisherTool = sheet ? toolOf(sheet.host_tool) : undefined;
+  const publisherLink = publisherTool && sheet ? toolLink(sheet.host_tool) : undefined;
+  // « D'autres serveurs MCP » and « D'autres skills »: three cards each, near by category first, then the usual first picks.
+  const cardLink = (to: string, className: string, content: ReactNode, attrs?: Record<string, string>) => <Link to={`${prefix}${to}`} className={className} {...attrs}>{content}</Link>;
+  const FIRST_SERVERS = ["notion-mcp", "stripe-mcp", "slack-mcp", "canva-mcp", "hubspot-mcp", "google-analytics-mcp"];
+  const CARDS = mcpIndex as unknown as McpCard[];
+  const serverPool = [...CARDS.filter((c) => c.slug !== slug && server && c.category === server.category), ...FIRST_SERVERS.map((x) => CARDS.find((c) => c.slug === x)).filter((c): c is McpCard => !!c)];
+  const moreServers = [...new Map(serverPool.filter((c) => c.slug !== slug).map((c) => [c.slug, c])).values()].slice(0, 3);
+  const skillPool = shownSkills(SKILL_INDEX).filter((k) => k.slug !== slug);
+  const moreSkills = [...skillPool.filter((k) => skill && k.category === skill.category), ...skillPool].filter((k, at, all) => all.findIndex((x) => x.slug === k.slug) === at).slice(0, 3);
+  const more = (
+    <>
+      <MoreSheets lang={lang} title={t("D'autres serveurs MCP", "More MCP servers") as string} link={cardLink} to="/mcp"
+        cards={moreServers.map((card) => refinedMcpCard(card, lang, { mark: toolOf(card.host_tool) ? <Logo tool={toolOf(card.host_tool)!} size={40} fallback={<Plug />} /> : <Plug />, toolName: toolOf(card.host_tool)?.name ?? card.publisher, sibling: CARDS.some((o) => o.host_tool === card.host_tool && o.slug !== card.slug) }))} />
+      <MoreSheets lang={lang} title={t("D'autres skills", "More skills") as string} link={cardLink} to="/skills/all" cards={moreSkills.map((k) => refinedSkillCard(k, lang))} />
+    </>
+  );
+
   return (
     <Page>
       <Breadcrumb includeSchema={false} items={seo!.trail.map((step) => ({ label: step.label, ...(step.path ? { href: `${prefix}${step.path}` } : {}) }))} />
       {server
-        ? <McpSheetView sheet={server} logo={host ? <Logo tool={host} size={40} /> : undefined} title={t(`Brancher ${hostName} à votre assistant`, `Plug ${hostName} into your assistant`) as string} toolName={hostName} lang={lang} pageUrl={url} reportHref={reportHref} related={related} />
-        : <SkillSheetView skill={skill!} lang={lang} logo={host ? <Logo tool={host} size={40} /> : undefined} reportHref={reportHref} related={related} />}
+        ? <McpSheetView sheet={server} linkedTool={linkedTool} publisherLink={publisherLink} more={more} logo={host ? <Logo tool={host} size={56} /> : undefined} title={t(`Brancher ${hostName} à ton assistant`, `Plug ${hostName} into your assistant`) as string} toolName={hostName} lang={lang} pageUrl={url} reportHref={reportHref} related={related} />
+        : <SkillSheetView skill={skill!} linkedTool={linkedTool} publisherLink={publisherLink} more={more} lang={lang} logo={host ? <Logo tool={host} size={40} /> : undefined} reportHref={reportHref} related={related}
+          pack={(guides.packs as unknown as { path: string; bytes: number; members: { slug: string; license: string }[] }[] | undefined)?.find((p) => p.members.some((m) => m.slug === skill!.slug))}
+          relatedCards={relatedSkills.length ? <AgentCards lang={lang} variant="refined" cards={relatedSkills.map((k) => refinedSkillCard(k, lang))}
+            link={(to, className, content, attrs) => <Link to={`${prefix}${to}`} className={className} {...attrs}>{content}</Link>} /> : undefined}
+          {...(skill!.server ? { serverName: `${hostName} MCP`, serverLink: (className: string, content: ReactNode) => <Link to={`${prefix}/mcp/${skill!.server}`} className={className}>{content}</Link> } : {})} />}
     </Page>
   );
 };

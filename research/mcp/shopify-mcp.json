@@ -6,15 +6,15 @@
   "host_tool": "shopify",
   "category": "nocode-web",
   "summary": {
-    "fr": "Shopify propose des intégrations officielles pour Claude, ChatGPT, Gemini, Copilot et d'autres assistants : lire commandes et statistiques, créer produits, collections et réductions, modifier un thème. Remboursements, paiements et réglages de la boutique restent bloqués, même avec l'accès en écriture.",
-    "en": "Shopify offers official integrations for Claude, ChatGPT, Gemini, Copilot and other assistants: read orders and analytics, create products, collections and discounts, edit a theme. Refunds, payments and store settings stay blocked, even with write access."
+    "fr": "Shopify propose des intégrations officielles pour Claude, ChatGPT, Gemini, Copilot et d'autres assistants. Elles lisent les commandes et les statistiques. Elles créent produits, collections et réductions, et modifient un thème. Remboursements, paiements et réglages de la boutique restent bloqués, même avec l'accès en écriture. Le connecteur, c'est le lien entre ton assistant et Shopify.",
+    "en": "Shopify offers official integrations for Claude, ChatGPT, Gemini, Copilot and other assistants. They read orders and analytics. They create products, collections and discounts, and edit a theme. Refunds, payments and store settings stay blocked, even with write access. The connector is the link between your assistant and Shopify."
   },
   "card": {
-    "fr": "Suivre commandes et stocks, créer des produits.",
-    "en": "Track orders and stock, create products."
+    "fr": "Ventes en une question, sans accès aux paiements.",
+    "en": "Your sales in one question, no access to payments."
   },
   "meta_description": {
-    "fr": "Shopify dans Claude, ChatGPT ou Gemini : vos ventes de la semaine en une question, les ruptures repérées à temps. Remboursements et paiements bloqués.",
+    "fr": "Shopify dans Claude, ChatGPT ou Gemini : tes ventes de la semaine en une question, les ruptures repérées à temps. Remboursements et paiements bloqués.",
     "en": "Shopify in Claude, ChatGPT or Gemini: your week of sales in one question, stock-outs spotted in time. The assistant can't touch refunds or payments."
   },
   "examples": [
@@ -32,30 +32,30 @@
     }
   ],
   "for": {
-    "fr": "Vous vendez en ligne avec une boutique Shopify.",
+    "fr": "Tu vends en ligne avec une boutique Shopify.",
     "en": "You sell online with a Shopify store."
   },
   "not_for": {
-    "fr": "Vous gérez plusieurs boutiques sans vérifier laquelle est branchée : l'assistant peut passer de l'une à l'autre.",
+    "fr": "Tu gères plusieurs boutiques sans vérifier laquelle est branchée : l'assistant peut passer de l'une à l'autre.",
     "en": "You run several stores without checking which one is connected: the assistant can switch between them."
   },
   "control": [
     {
       "title": {
-        "fr": "Vous choisissez la boutique",
+        "fr": "Tu choisis la boutique",
         "en": "You choose the store"
       },
       "icon": "account",
-      "fr": "À la connexion, vous choisissez la boutique, et vous pouvez refuser la demande.",
+      "fr": "À la connexion, tu choisis la boutique, et tu peux refuser la demande.",
       "en": "When connecting, you pick the store, and you can decline the request."
     },
     {
       "title": {
-        "fr": "Vous réglez les accès",
+        "fr": "Tu règles les accès",
         "en": "You set the access"
       },
       "icon": "admin",
-      "fr": "Vous réglez le niveau d'accès de chaque membre dans l'administration Shopify ; certaines autorisations sont en lecture seule.",
+      "fr": "Tu règles le niveau d'accès de chaque membre dans l'administration Shopify ; certaines autorisations sont en lecture seule.",
       "en": "You set each member's access level in the Shopify admin; some permissions are read-only."
     },
     {
@@ -64,16 +64,16 @@
         "en": "What it never does"
       },
       "icon": "limit",
-      "fr": "Il ne peut ni rembourser, ni annuler ou encaisser une commande, ni toucher au forfait, aux paiements, aux taxes ou aux domaines.",
+      "fr": "Il ne peut ni rembourser, ni annuler ou encaisser une commande. Il ne touche ni au forfait, ni aux paiements, ni aux taxes, ni aux domaines.",
       "en": "It cannot refund, cancel or capture an order, nor touch your plan, payments, taxes or domains."
     },
     {
       "title": {
-        "fr": "Vous coupez quand vous voulez",
+        "fr": "Tu coupes quand tu veux",
         "en": "Cut access anytime"
       },
       "icon": "cut",
-      "fr": "Pour couper l'accès : désinstallez l'intégration dans l'administration Shopify.",
+      "fr": "Pour couper l'accès : désinstalle l'intégration dans l'administration Shopify.",
       "en": "To cut access: uninstall the integration in the Shopify admin."
     }
   ],
@@ -98,26 +98,15 @@
         "en": "Create a product “ToolTrim test”."
       },
       "check": {
-        "fr": "Il apparaît dans vos produits : vérifiez qu'il n'est pas en vente, puis supprimez-le.",
+        "fr": "Il apparaît dans tes produits : vérifie qu'il n'est pas en vente, puis supprime-le.",
         "en": "It appears in your products: check it is not for sale, then delete it."
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "Après un changement de boutique, ouvrez une nouvelle conversation : l'ancienne garde la boutique précédente.",
-      "en": "After switching stores, open a new conversation: the old one keeps the previous store."
-    },
-    {
-      "fr": "Un gros lot de modifications peut s'arrêter en route : terminez dans l'administration.",
-      "en": "A large batch of changes can stop partway: finish it in the admin."
-    },
-    {
-      "fr": "Les droits de l'assistant dépendent de ceux de votre compte employé.",
-      "en": "The assistant's rights depend on those of your staff account."
-    }
-  ],
   "verified_on": "2026-11-16",
+  "auth": [
+    "oauth"
+  ],
   "access": "read_write",
   "plan": "unknown",
   "capabilities": [
@@ -425,8 +414,8 @@
     }
   ],
   "tools_note": {
-    "fr": "Liste du connecteur pour Claude ; l'application pour ChatGPT ajoute l'envoi d'images.",
-    "en": "The Claude connector's list; the ChatGPT app adds image upload."
+    "fr": "Liste du serveur pour Claude ; l'application pour ChatGPT ajoute l'envoi d'images.",
+    "en": "The server's list for Claude; the app for ChatGPT adds image upload."
   },
   "install": [
     {
@@ -486,13 +475,13 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si vous vendez avec Shopify, branchez-le : commandes, stocks, produits et codes de réduction se gèrent depuis la conversation. Remboursements, paiements et réglages de la boutique lui restent interdits, ce qui rend l'essai plutôt reposant.",
-      "en": "If you sell with Shopify, plug it in: orders, stock, products and discount codes can be handled from the chat. Refunds, payments and store settings stay off-limits, which makes trying it fairly relaxing.",
+      "fr": "Si tu vends avec Shopify, branche ton assistant dessus. Commandes, stocks, produits et codes de réduction se gèrent depuis la conversation. Remboursements, paiements et réglages de la boutique lui restent interdits, ce qui rend l'essai plutôt reposant.",
+      "en": "If you sell with Shopify, plug your assistant into it. Orders, stock, products and discount codes can be handled from the chat. Refunds, payments and store settings stay off-limits, which makes trying it fairly relaxing.",
       "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/considerations"
     },
     "intro": {
-      "fr": "Une boutique Shopify, c'est un deuxième métier qu'on exerce le soir : fiches produits, stocks, codes promo, et ce tableau de bord qu'on ouvre en se promettant de le comprendre un jour. Votre assistant branché dessus répond aux questions simples et prend les petites corvées. Bonne nouvelle : Shopify lui interdit de toucher à l'argent. Moins bonne : ce qu'il change dans vos produits, c'est vous qui en répondez.",
-      "en": "A Shopify store is a second job you do in the evenings: product pages, stock, promo codes, and that dashboard you open promising yourself you'll understand it one day. Your assistant, plugged in, answers the simple questions and takes on the small chores. Good news: Shopify won't let it touch the money. Less good: whatever it changes in your products, you answer for."
+      "fr": "Une boutique Shopify, c'est un deuxième métier qu'on exerce le soir. Il y a les fiches produits, les stocks et les codes promo. Il y a aussi ce tableau de bord qu'on ouvre en se promettant de le comprendre un jour. Ton assistant branché dessus répond aux questions simples et prend les petites corvées. Bonne nouvelle : Shopify lui interdit de toucher à l'argent. Moins bonne : ce qu'il change dans tes produits, c'est toi qui en réponds.",
+      "en": "A Shopify store is a second job you do in the evenings. There are product pages, stock and promo codes. There is also that dashboard you open promising yourself you'll understand it one day. Your assistant, plugged in, answers the simple questions and takes on the small chores. Good news: Shopify won't let it touch the money. Less good: whatever it changes in your products, you answer for."
     },
     "situations": [
       {
@@ -505,7 +494,7 @@
           "en": "Show me this week's orders and tell me which products sold best."
         },
         "gain": {
-          "fr": "Votre semaine de ventes en une question.",
+          "fr": "Ta semaine de ventes en une question.",
           "en": "Your week of sales in one question."
         },
         "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-connector-for-claude",
@@ -522,7 +511,7 @@
           "en": "How many Vanilla candles are left, and which products are nearly sold out?"
         },
         "gain": {
-          "fr": "Les ruptures repérées avant vos clients.",
+          "fr": "Les ruptures repérées avant tes clients.",
           "en": "Stock-outs spotted before your customers do."
         },
         "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-connector-for-claude",
@@ -550,10 +539,10 @@
     "tips": [
       {
         "title": {
-          "fr": "Dites « Shopify » à chaque fois",
+          "fr": "Dis « Shopify » à chaque fois",
           "en": "Say “Shopify” every time"
         },
-        "fr": "Citez Shopify dans la demande et vérifiez que le connecteur est activé dans la conversation. Sinon, l'assistant vous donne des conseils génériques au lieu d'agir.",
+        "fr": "Cite Shopify dans la demande et vérifie que le connecteur est activé dans la conversation. Sinon, l'assistant te donne des conseils génériques au lieu d'agir.",
         "en": "Name Shopify in the request and check the connector is on for the chat. Otherwise the assistant hands you generic advice instead of acting.",
         "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-connector-for-claude",
         "community": false,
@@ -575,45 +564,23 @@
           "fr": "Le stock avant la correction",
           "en": "Check stock before changing it"
         },
-        "fr": "Demandez le chiffre actuel avant de corriger un stock : vous voyez ce que vous allez écraser.",
+        "fr": "Demande le chiffre actuel avant de corriger un stock : tu vois ce que tu vas écraser.",
         "en": "Ask for the current count before correcting stock: you see what you're about to overwrite.",
         "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-connector-for-claude",
         "community": false,
         "icon": "amount"
-      },
-      {
-        "title": {
-          "fr": "Le thème, sur une copie",
-          "en": "The theme, on a copy"
-        },
-        "fr": "Il ne touche pas au thème en ligne : dupliquez-le, laissez l'assistant travailler sur la copie, puis publiez-la vous-même après relecture.",
-        "en": "It won't touch the live theme: duplicate it, let the assistant work on the copy, then publish it yourself once reviewed.",
-        "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/considerations",
-        "community": false,
-        "icon": "copy"
-      },
-      {
-        "title": {
-          "fr": "Lecture d'abord, écriture ensuite",
-          "en": "Read first, write later"
-        },
-        "fr": "Il ne modifie rien tant que vous n'avez pas approuvé l'accès en écriture. Pour le retirer ensuite, il faut désinstaller puis réinstaller l'intégration.",
-        "en": "It changes nothing until you approve write access. To take it back later, you have to uninstall and reinstall the integration.",
-        "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/authorizing-access",
-        "community": false,
-        "icon": "approve"
       }
     ],
     "pitfalls": [
       {
         "title": {
-          "fr": "Les gros lots s'arrêtent",
-          "en": "Big batches stop short"
+          "fr": "Un gros lot s'arrête en route ?",
+          "en": "A big batch stops halfway?"
         },
         "fr": "Il modifie les articles un par un, et un lot important peut s'interrompre en route.",
         "en": "It changes items one by one, and a large batch can stop partway.",
         "workaround": {
-          "fr": "Travaillez par petits lots et terminez le reste dans l'administration Shopify.",
+          "fr": "Travaille par petits lots et termine le reste dans l'administration Shopify.",
           "en": "Work in small batches and finish the rest in the Shopify admin."
         },
         "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/considerations",
@@ -622,13 +589,13 @@
       },
       {
         "title": {
-          "fr": "Une boutique par conversation",
-          "en": "One store per chat"
+          "fr": "Il agit sur la mauvaise boutique ?",
+          "en": "It acts on the wrong store?"
         },
         "fr": "Une seule boutique est branchée à la fois, et une conversation commencée avant un changement peut garder l'ancienne.",
-        "en": "Only one store is connected at a time, and a chat started before a switch can keep using the old one.",
+        "en": "Only one store is connected at a time. A chat started before a switch can keep using the old one.",
         "workaround": {
-          "fr": "Demandez-lui quelle boutique est connectée, et ouvrez une nouvelle conversation après chaque changement.",
+          "fr": "Demande-lui quelle boutique est connectée, et ouvre une nouvelle conversation après chaque changement.",
           "en": "Ask it which store is connected, and open a new chat after every switch."
         },
         "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/authorizing-access",
@@ -637,13 +604,13 @@
       },
       {
         "title": {
-          "fr": "Changement de boutique, connexion cassée",
-          "en": "Store switch, broken connection"
+          "fr": "Il te redemande de te connecter ?",
+          "en": "It keeps asking you to sign in?"
         },
-        "fr": "Un utilisateur gérant deux boutiques signale qu'après un changement, chaque action réclamait une nouvelle autorisation, sans que la reconnexion règle rien.",
+        "fr": "Un utilisateur gérant deux boutiques signale un souci après un changement de boutique. Chaque action réclamait une nouvelle autorisation, sans que la reconnexion règle rien.",
         "en": "One user running two stores reports that after a switch, every action asked for re-authorisation, and reconnecting fixed nothing.",
         "workaround": {
-          "fr": "Si la connexion ne revient pas, contactez le support d'Anthropic, que Shopify désigne pour les problèmes d'accès au connecteur.",
+          "fr": "Si la connexion ne revient pas, contacte le support d'Anthropic, que Shopify désigne pour les problèmes d'accès au connecteur.",
           "en": "If the connection won't come back, contact Anthropic support, which Shopify points to for connector access issues."
         },
         "source": "https://github.com/anthropics/claude-code/issues/61139",
@@ -655,10 +622,10 @@
           "fr": "Ses erreurs sont les vôtres",
           "en": "Its mistakes are yours"
         },
-        "fr": "Shopify ne valide pas ce que fait l'assistant : une mauvaise modification de produit reste sous votre responsabilité.",
+        "fr": "Shopify ne valide pas ce que fait l'assistant : une mauvaise modification de produit reste sous ta responsabilité.",
         "en": "Shopify doesn't review what the assistant does: a wrong product change remains your responsibility.",
         "workaround": {
-          "fr": "Gardez l'écriture sous approbation et relisez chaque changement avant de dire oui.",
+          "fr": "Garde l'écriture sous approbation et relis chaque changement avant de dire oui.",
           "en": "Keep write actions behind approval and read every change before saying yes."
         },
         "source": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/considerations",
@@ -684,5 +651,42 @@
         "url": "https://github.com/anthropics/claude-code/issues/61139"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire commandes, produits, clients et stocks",
+        "en": "read orders, products, customers and stock"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer ou modifier produits, stocks, codes de réduction",
+        "en": "create or edit products, stock and discount codes"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "publier une collection ou un thème, après confirmation",
+        "en": "publish a collection or a theme, after confirmation"
+      }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Après un changement de boutique, ouvre une nouvelle conversation : l'ancienne garde la boutique précédente.",
+      "en": "After switching stores, open a new conversation: the old one keeps the previous store."
+    },
+    {
+      "fr": "Un gros lot de modifications peut s'arrêter en route : termine dans l'administration.",
+      "en": "A large batch of changes can stop partway: finish it in the admin."
+    },
+    {
+      "fr": "Les droits de l'assistant dépendent de ceux de ton compte employé.",
+      "en": "The assistant's rights depend on those of your staff account."
+    }
+  ]
 }

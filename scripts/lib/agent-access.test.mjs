@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
-import { SITUATION_SCENES, agentAccessIndex, projectAgentAccess, validateAgentBlock, validateMcpSheet, validateNeeds, validateRecipes } from "./agent-access.mjs";
+import { SITUATION_SCENES, agentAccessIndex, projectAgentAccess, validateAgentBlock, validateMcpSheet, validateNeeds, validateRecipes, validateSkillSheet, safetyLevel } from "./agent-access.mjs";
 
 const official = {
   mcp: "official",
@@ -138,5 +138,56 @@ describe("recipes between two tools (step 6)", () => {
   it("refuses a tool the server sheet does not list, and a side with no tool", () => {
     expect(validateRecipes(recipe({ "calendly-mcp": ["meetings-delete_everything"], "notion-mcp": ["notion-create-pages"] }), servers).join(" ")).toMatch(/absent de la fiche calendly-mcp/);
     expect(validateRecipes(recipe({ "calendly-mcp": ["meetings-list_events"] }), servers).join(" ")).toMatch(/aucun outil cité pour notion-mcp/);
+  });
+});
+
+describe("validateSkillSheet advice (R4)", () => {
+  const src = "https://example.com/skill";
+  const pair = (fr, en = fr) => ({ fr, en });
+  const skill = (advice) => ({
+    slug: "demo", name: "demo", publisher: "Acme", official: true, host_tool: undefined, summary: pair("Résumé"), agents: ["any"], install: [],
+    verified_on: "2026-11-25", docs_url: src, sources: [{ label: "Docs", url: src }], ...(advice ? { advice } : {}),
+  });
+  const tip = (fr) => ({ ...pair(fr), title: pair("Partir d'un modèle"), source: src, icon: "brief" });
+  const good = () => ({
+    verdict: { ...pair("Un avis net."), source: src }, what: pair("Il apprend une procédure."), intro: pair("Une fiche de consignes."), tagline: pair("Une ligne."), without: pair("vous répétez."), with: pair("vous écrivez une fois."), facts: [pair("a"), pair("b"), pair("c")], verify: pair("Demandez la liste des skills."),
+    for: pair("Vous répétez la même tâche."), not_for: pair("Vous faites du sur-mesure."), origin: { label: "Dépôt", url: src },
+    contains: [pair("a"), pair("b"), pair("c")], limits: [pair("Ne fait pas X.")],
+    situations: [{ title: pair("Un lundi chargé"), ask: pair("Fais le point."), gain: pair("Le lundi en deux minutes"), source: src, icon: "week" },
+      { title: pair("Un envoi"), ask: pair("Prépare l'envoi."), gain: pair("Un envoi sans oubli"), source: src, icon: "email" }],
+    tips: [tip("Un conseil."), { ...tip("Un autre."), icon: "confirm" }],
+    pitfalls: [{ ...tip("Un piège."), icon: "blocked", workaround: pair("La parade.") }],
+    sources: [{ label: "Docs", url: src }],
+  });
+  it("accepts a sheet without advice and a complete one", () => {
+    expect(validateSkillSheet(skill())).toEqual([]);
+    expect(validateSkillSheet(skill(good()))).toEqual([]);
+  });
+  it("refuses a long gain, a long tip title, an unknown icon, too many tips and an unlisted source", () => {
+    const a = good(); a.situations[0].gain = pair("un gain bien trop long pour tenir en huit mots ici"); expect(validateSkillSheet(skill(a)).join()).toMatch(/situations/);
+    const b = good(); b.tips[0].title = pair("un titre de conseil beaucoup trop long ici"); expect(validateSkillSheet(skill(b)).join()).toMatch(/tips/);
+    const c = good(); c.tips[0].icon = "nope"; expect(validateSkillSheet(skill(c)).join()).toMatch(/tips/);
+    const d = good(); d.tips = [...d.tips, ...d.tips, ...d.tips]; expect(validateSkillSheet(skill(d)).join()).toMatch(/tips/);
+    const f = good(); delete f.pitfalls[0].workaround; expect(validateSkillSheet(skill(f)).join()).toMatch(/pitfalls/);
+    const e = good(); e.tips[0].source = "https://other.example/x"; expect(validateSkillSheet(skill(e)).join()).toMatch(/source non listée/);
+  });
+});
+
+describe("safetyLevel", () => {
+  const base = { scripts: [], packages: [], network: [], license: { id: "MIT", redistribute: true } };
+  it("reads the three levels from the script analysis alone", () => {
+    expect(safetyLevel(undefined)).toBeUndefined();
+    expect(safetyLevel(base)).toBe("safe");
+    // A third-party audit that warns or fails forbids « safe »: at least « review » (never lower than the analysis says).
+    expect(safetyLevel(base, [{ result: "pass" }, { result: "pass" }])).toBe("safe");
+    expect(safetyLevel(base, [{ result: "pass" }, { result: "warn" }])).toBe("review");
+    expect(safetyLevel(base, [{ result: "fail" }])).toBe("review");
+    expect(safetyLevel({ ...base, network: ["curl"] }, [{ result: "warn" }])).toBe("careful");
+    expect(safetyLevel({ ...base, scripts: ["scripts/a.py"] })).toBe("review");
+    expect(safetyLevel({ ...base, packages: ["docx"] })).toBe("review");
+    expect(safetyLevel({ ...base, network: ["curl"] })).toBe("careful");
+    expect(safetyLevel({ ...base, license: { id: "unknown", redistribute: false } })).toBe("safe");
+    expect(safetyLevel({ ...base, scripts: ["scripts/a.py"], license: { id: "unknown", redistribute: false } })).toBe("review");
+    expect(safetyLevel({ ...base, network: ["WebFetch"], license: { id: "unknown", redistribute: false } })).toBe("careful");
   });
 });

@@ -2,8 +2,8 @@
   "slug": "connect-required-verification-information",
   "name": "connect-required-verification-information",
   "display_name": {
-    "fr": "Informations de vérification Stripe Connect",
-    "en": "Stripe Connect verification information"
+    "fr": "Connaître les informations à demander à tes vendeurs",
+    "en": "Know what information to ask your sellers"
   },
   "publisher": "Stripe",
   "official": true,
@@ -15,7 +15,7 @@
     "en": "List the verification information connected accounts must provide."
   },
   "use_case": {
-    "fr": "Liste les informations de vérification que les comptes connectés doivent fournir, selon le pays, le type d'entreprise et la capacité demandée.",
+    "fr": "Liste les informations de vérification que les comptes connectés doivent fournir. Elles dépendent du pays, du type d'entreprise et de la capacité demandée.",
     "en": "Lists the verification information connected accounts must provide, by country, business type and capability."
   },
   "example": {
@@ -60,6 +60,244 @@
     {
       "label": "Stripe — source consultée",
       "url": "https://docs.stripe.com/.well-known/skills/index.json"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [
+      "curl"
+    ],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 75,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 2111,
+    "last_update": "2026-12-03",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/connect-required-verification-information/SKILL.md",
+    "source": "https://github.com/stripe/ai/blob/main/skills/connect-required-verification-information/SKILL.md",
+    "license": "MIT",
+    "lines": 418
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/stripe/ai/connect-required-verification-information"
+    },
+    "repo": "stripe/ai",
+    "repo_url": "https://github.com/stripe/ai",
+    "installs": 1663,
+    "first_seen": "2026-08-14",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/connect-required-verification-information/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/connect-required-verification-information/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/connect-required-verification-information/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "stripe",
+  "layout": "directory",
+  "risk": {
+    "level": "network",
+    "fr": "Il interroge Stripe pour lister les exigences : il ne modifie aucun compte.",
+    "en": "It queries Stripe to list the requirements: it changes no account."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Les pièces demandées aux vendeurs changent avec le pays et le type d'entreprise. Ce skill te les liste pour ton cas, en te faisant préciser chaque choix.",
+      "en": "The documents sellers must provide change with the country and business type. This skill lists them for your case, having you specify each choice.",
+      "source": "https://docs.stripe.com/skills.md"
+    },
+    "what": {
+      "fr": "L'assistant te pose des questions à choix multiples : pays, type d'entreprise, capacités. Il affiche ensuite les informations de vérification que tes comptes connectés devront fournir.",
+      "en": "The assistant asks multiple-choice questions: country, business type, capabilities. It then shows the verification information your connected accounts will have to provide."
+    },
+    "verify": {
+      "fr": "Demande les informations requises pour un vendeur dans un pays donné. Il doit te proposer des choix, un champ à la fois.",
+      "en": "Ask what a seller in a given country must provide. It should offer choices, one field at a time."
+    },
+    "for": {
+      "fr": "Tu construis une plateforme avec Stripe Connect et veux savoir ce que tes vendeurs devront fournir.",
+      "en": "You build a platform on Stripe Connect and want to know what your sellers must provide."
+    },
+    "not_for": {
+      "fr": "Tu cherches la configuration Connect adaptée à ton modèle : le skill connect-recommend sert à cela.",
+      "en": "You want the Connect setup that fits your model: the connect-recommend skill is for that."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Stripe : skills/connect-required-verification-information",
+      "url": "https://github.com/stripe/ai/tree/main/skills/connect-required-verification-information"
+    },
+    "contains": [
+      {
+        "fr": "Te poser les questions dans l'ordre, un champ après l'autre.",
+        "en": "Asking the questions in order, one field after the other."
+      },
+      {
+        "fr": "Ne proposer que des choix valides pour ta configuration.",
+        "en": "Offering only choices valid for your setup."
+      },
+      {
+        "fr": "Comparer les exigences entre deux configurations de comptes.",
+        "en": "Comparing requirements between two account setups."
+      },
+      {
+        "fr": "Parler avec des mots clairs plutôt qu'avec les noms internes de l'API.",
+        "en": "Using plain words rather than the API's internal names."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il couvre les exigences de vérification, pas l'intégration de l'onboarding.",
+        "en": "It covers verification requirements, not onboarding integration."
+      },
+      {
+        "fr": "Si tu changes un choix, il revérifie les suivants.",
+        "en": "If you change a choice, it rechecks the following ones."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Vendeurs en Allemagne",
+          "en": "Sellers in Germany"
+        },
+        "ask": {
+          "fr": "Quelles informations doit fournir un vendeur allemand pour recevoir des paiements sur ma plateforme ?",
+          "en": "What must a German seller provide to receive payments on my platform?"
+        },
+        "gain": {
+          "fr": "La liste exacte, sans deviner.",
+          "en": "The exact list, no guessing."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "form"
+      },
+      {
+        "title": {
+          "fr": "Comparer deux configurations",
+          "en": "Comparing two setups"
+        },
+        "ask": {
+          "fr": "Compare les exigences de vérification entre deux types de comptes connectés.",
+          "en": "Compare the verification requirements between two connected account types."
+        },
+        "gain": {
+          "fr": "Choisir en connaissant la charge.",
+          "en": "Choose knowing the workload."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "chart"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Change un choix pour comparer",
+          "en": "Change a choice to compare"
+        },
+        "fr": "Modifier un pays ou un type d'entreprise relance le contrôle : tu vois vite l'effet sur les exigences.",
+        "en": "Changing a country or business type reruns the check: you quickly see the effect on requirements.",
+        "source": "https://github.com/stripe/ai/tree/main/skills/connect-required-verification-information",
+        "icon": "refine"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Une option manque ?",
+          "en": "An option is missing?"
+        },
+        "fr": "Le skill n'affiche que les options valides pour ton parcours. Les autres valeurs passent par la saisie libre.",
+        "en": "The skill only shows options valid for your flow. Other values go through free entry.",
+        "workaround": {
+          "fr": "Saisis la valeur voulue dans le champ de réponse libre.",
+          "en": "Enter the wanted value in the free-response field."
+        },
+        "source": "https://github.com/stripe/ai/tree/main/skills/connect-required-verification-information",
+        "icon": "limit"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stripe : skills",
+        "url": "https://docs.stripe.com/skills.md"
+      },
+      {
+        "label": "Stripe : dépôt du skill",
+        "url": "https://github.com/stripe/ai/tree/main/skills/connect-required-verification-information"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe. Il liste ce que tes vendeurs devront fournir pour être vérifiés.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe. It lists what your sellers will have to provide to be verified."
+    },
+    "tagline": {
+      "fr": "Ce que tes vendeurs devront fournir.",
+      "en": "What your sellers will have to provide."
+    },
+    "without": {
+      "fr": "tu cherches les exigences pays par pays dans la documentation.",
+      "en": "you hunt for requirements country by country in the docs."
+    },
+    "with": {
+      "fr": "tu réponds à quelques choix et la liste s'affiche.",
+      "en": "you answer a few choices and the list appears."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Stripe",
+        "en": "Published by Stripe"
+      },
+      {
+        "fr": "Il faut un outil de code",
+        "en": "Needs a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il pose ses questions une à une, avec des choix valides.",
+      "en": "It asks its questions one at a time, with valid choices."
+    },
+    {
+      "fr": "Il liste les informations de vérification de tes comptes connectés.",
+      "en": "It lists the verification information of your connected accounts."
+    },
+    {
+      "fr": "Il compare les exigences entre deux configurations.",
+      "en": "It compares requirements between two setups."
     }
   ]
 }

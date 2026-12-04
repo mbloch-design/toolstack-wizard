@@ -11,7 +11,7 @@
     "en": "Explore existing scenarios."
   },
   "use_case": {
-    "fr": "Aide à s'orienter dans un compte Make : organisations, équipes, liste des scénarios, explication de ce que fait un scénario, état des connexions.",
+    "fr": "Aide à s'orienter dans un compte Make. Montre organisations, équipes et scénarios, explique ce que fait un scénario et donne l'état des connexions.",
     "en": "Helps you find your way in a Make account: organisations, teams, scenario list, what a scenario does, connection health."
   },
   "example": {
@@ -57,6 +57,248 @@
     {
       "label": "Make — source consultée",
       "url": "https://github.com/integromat/make-skills"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 181,
+    "last_update": "2026-11-23",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/make-scenario-explore/SKILL.md",
+    "source": "https://github.com/integromat/make-skills/blob/main/skills/make-scenario-explore/SKILL.md",
+    "license": "MIT",
+    "lines": 70
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/integromat/make-skills/make-scenario-explore"
+    },
+    "repo": "integromat/make-skills",
+    "repo_url": "https://github.com/integromat/make-skills",
+    "installs": 68,
+    "first_seen": "2026-10-07",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/integromat/make-skills/make-scenario-explore/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/integromat/make-skills/make-scenario-explore/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "fail",
+        "url": "https://www.skills.sh/integromat/make-skills/make-scenario-explore/security/snyk"
+      }
+    ]
+  },
+  "display_name": {
+    "fr": "Comprendre ton compte Make et tes scénarios",
+    "en": "Understand your Make account and scenarios"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "make",
+  "layout": "directory",
+  "audience": "everyone",
+  "risk": {
+    "level": "read_only",
+    "fr": "Il lit ton compte Make sans rien créer, lancer ni modifier.",
+    "en": "It reads your Make account without creating, running or changing anything."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Lire un scénario écrit par quelqu'un d'autre est pénible. Ce skill fait expliquer à ton assistant ce que fait chaque automatisation.",
+      "en": "Reading a scenario someone else wrote is a chore. This skill has your assistant explain what each automation does.",
+      "source": "https://skills.make.com/"
+    },
+    "what": {
+      "fr": "L'assistant liste tes organisations, équipes et scénarios. Il explique ce que fait un scénario et vérifie l'état de ses connexions.",
+      "en": "The assistant lists your organizations, teams and scenarios. It explains what a scenario does and checks the state of its connections."
+    },
+    "verify": {
+      "fr": "Demande « Que fait mon scénario de facturation ? ». Il doit décrire ses modules dans l'ordre, sans rien modifier.",
+      "en": "Ask “What does my invoicing scenario do?”. It should describe its modules in order, changing nothing."
+    },
+    "for": {
+      "fr": "Tu reprends un compte Make et veux comprendre ce qui tourne avant de toucher à quoi que ce soit.",
+      "en": "You take over a Make account and want to understand what runs before touching anything."
+    },
+    "not_for": {
+      "fr": "Tu veux créer, modifier ou lancer un scénario : d'autres skills de Make le font.",
+      "en": "You want to create, edit or run a scenario: other Make skills do that."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Make : skills/make-scenario-explore",
+      "url": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-explore"
+    },
+    "contains": [
+      {
+        "fr": "Lister tes organisations, équipes et dossiers.",
+        "en": "Listing your organizations, teams and folders."
+      },
+      {
+        "fr": "Retrouver un scénario par son nom ou son état.",
+        "en": "Finding a scenario by name or status."
+      },
+      {
+        "fr": "Expliquer un scénario module par module.",
+        "en": "Explaining a scenario module by module."
+      },
+      {
+        "fr": "Contrôler la santé des connexions.",
+        "en": "Checking the health of connections."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "La liste renvoie un nombre limité de scénarios : précise un nom ou un dossier.",
+        "en": "The list returns a limited number of scenarios: give a name or folder."
+      },
+      {
+        "fr": "Il ne lit que : aucune modification ni exécution.",
+        "en": "It only reads: no edits and no runs."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Reprendre un compte",
+          "en": "Taking over an account"
+        },
+        "ask": {
+          "fr": "Liste mes scénarios actifs et résume ce que fait chacun en une phrase.",
+          "en": "List my active scenarios and sum up what each does in one sentence."
+        },
+        "gain": {
+          "fr": "Une vue d'ensemble claire.",
+          "en": "A clear overview."
+        },
+        "source": "https://skills.make.com/",
+        "icon": "search"
+      },
+      {
+        "title": {
+          "fr": "Vérifier les connexions",
+          "en": "Checking connections"
+        },
+        "ask": {
+          "fr": "Dis-moi si une connexion de mes scénarios pose problème.",
+          "en": "Tell me whether any connection in my scenarios has a problem."
+        },
+        "gain": {
+          "fr": "Les pannes repérées tôt.",
+          "en": "Outages spotted early."
+        },
+        "source": "https://skills.make.com/",
+        "icon": "link"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Précise un dossier ou un nom",
+          "en": "Give a folder or name"
+        },
+        "fr": "Cibler un scénario évite de parcourir toute la liste.",
+        "en": "Targeting a scenario avoids paging through the whole list.",
+        "source": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-explore",
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Un scénario n'apparaît pas ?",
+          "en": "A scenario does not show up?"
+        },
+        "fr": "Une connexion liée à une seule organisation ne voit pas les autres.",
+        "en": "A connection bound to one organization does not see the others.",
+        "workaround": {
+          "fr": "Vérifie l'organisation et l'équipe visées, puis relance la liste.",
+          "en": "Check the organization and team, then rerun the list."
+        },
+        "source": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-explore",
+        "icon": "limit"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Make : skills",
+        "url": "https://skills.make.com/"
+      },
+      {
+        "label": "Make : dépôt du skill",
+        "url": "https://github.com/integromat/make-skills/tree/main/skills/make-scenario-explore"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant relit avant de travailler. Celui-ci vient de Make. Il apprend à ton assistant à lire ton compte sans rien casser.",
+      "en": "A skill is a guide your assistant rereads before it works. This one comes from Make. It teaches your assistant to read your account without breaking anything."
+    },
+    "tagline": {
+      "fr": "Comprendre tes scénarios, sans y toucher.",
+      "en": "Understand your scenarios without touching them."
+    },
+    "without": {
+      "fr": "tu ouvres chaque scénario pour comprendre ce qu'il fait.",
+      "en": "you open each scenario to understand what it does."
+    },
+    "with": {
+      "fr": "l'assistant te l'explique en lecture seule.",
+      "en": "the assistant explains it read-only."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Make",
+        "en": "Published by Make"
+      },
+      {
+        "fr": "Il faut un compte Make et le serveur MCP",
+        "en": "Needs a Make account and the MCP server"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il liste tes organisations, équipes et scénarios.",
+      "en": "It lists your organizations, teams and scenarios."
+    },
+    {
+      "fr": "Il explique ce que fait un scénario, module par module.",
+      "en": "It explains what a scenario does, module by module."
+    },
+    {
+      "fr": "Il contrôle l'état des connexions, en lecture seule.",
+      "en": "It checks the state of connections, read-only."
     }
   ]
 }

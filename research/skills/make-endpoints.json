@@ -11,7 +11,7 @@
     "en": "Work with Make endpoints."
   },
   "use_case": {
-    "fr": "Lance des actions sur vos applications via le SDK ou la CLI Endpoints de Make : découverte, connexions, appels typés, écritures soumises à validation. Bêta fermée.",
+    "fr": "Lance des actions sur tes applications via le SDK ou la CLI Endpoints de Make. Il couvre découverte, connexions, appels typés et écritures soumises à validation. Bêta fermée.",
     "en": "Runs app actions through the Make Endpoints SDK or CLI: discovery, connections, typed calls and writes that need approval. Closed beta."
   },
   "example": {
@@ -57,6 +57,282 @@
     {
       "label": "Make — source consultée",
       "url": "https://github.com/integromat/make-skills"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [
+      "\"not",
+      "400",
+      "@makehq/endpoints-sdk",
+      "@makehq/endpoints-sdk,",
+      "API",
+      "Endpoints",
+      "MAKE_API_KEY",
+      "MAKE_ZONE.",
+      "Make",
+      "a",
+      "and",
+      "are",
+      "beta,",
+      "closed",
+      "enabled",
+      "enabled\"",
+      "error",
+      "for",
+      "from",
+      "hasn't",
+      "in",
+      "key,",
+      "login",
+      "make-cli",
+      "make-endpoints-cli)",
+      "means",
+      "npx",
+      "or",
+      "organization",
+      "plus",
+      "so",
+      "the",
+      "them",
+      "yet."
+    ],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 90,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 181,
+    "last_update": "2026-11-24",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/make-endpoints/SKILL.md",
+    "source": "https://github.com/integromat/make-skills/blob/main/skills/make-endpoints/SKILL.md",
+    "license": "MIT",
+    "lines": 122
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/integromat/make-skills/make-endpoints"
+    },
+    "repo": "integromat/make-skills",
+    "repo_url": "https://github.com/integromat/make-skills",
+    "installs": 56,
+    "first_seen": "2026-10-10",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/integromat/make-skills/make-endpoints/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/integromat/make-skills/make-endpoints/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/integromat/make-skills/make-endpoints/security/snyk"
+      }
+    ]
+  },
+  "display_name": {
+    "fr": "Lancer des actions d'applications avec Make Endpoints",
+    "en": "Run app actions with Make Endpoints"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "make",
+  "layout": "directory",
+  "risk": {
+    "level": "network",
+    "fr": "Il appelle de vraies applications avec ta clé Make : les écritures demandent ta validation.",
+    "en": "It calls real apps with your Make key: writes need your approval."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Envoyer un message Slack ou lire un document sans monter un scénario, c'est ce que permettent les Endpoints. Ce skill apprend à ton assistant à les appeler.",
+      "en": "Sending a Slack message or reading a document without building a scenario is what Endpoints allow. This skill teaches your assistant to call them.",
+      "source": "https://skills.make.com/"
+    },
+    "what": {
+      "fr": "Ton assistant trouve l'équipe, liste ce qu'elle peut lancer et choisit la connexion. Il décrit le point d'entrée, puis l'appelle depuis la ligne de commande.",
+      "en": "Your assistant finds the team, lists what it can run and picks the connection. It describes the endpoint, then calls it from the command line."
+    },
+    "verify": {
+      "fr": "Demande d'envoyer un message de test sur Slack. Il doit trouver l'équipe et la connexion avant d'appeler quoi que ce soit.",
+      "en": "Ask to send a test message on Slack. It should find the team and the connection before calling anything."
+    },
+    "for": {
+      "fr": "Tu veux déclencher une action d'application depuis un terminal, avec une clé Make.",
+      "en": "You want to trigger an app action from a terminal, with a Make key."
+    },
+    "not_for": {
+      "fr": "Tu veux construire une automatisation durable : un scénario Make est plus adapté.",
+      "en": "You want a lasting automation: a Make scenario fits better."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Make : skills/make-endpoints",
+      "url": "https://github.com/integromat/make-skills/tree/main/skills/make-endpoints"
+    },
+    "contains": [
+      {
+        "fr": "Identifier l'équipe et ses connexions avant tout appel.",
+        "en": "Identifying the team and its connections before any call."
+      },
+      {
+        "fr": "Lister les applications et actions que l'équipe peut lancer.",
+        "en": "Listing the apps and actions the team can run."
+      },
+      {
+        "fr": "Décrire un point d'entrée avant le premier appel.",
+        "en": "Describing an endpoint before the first call."
+      },
+      {
+        "fr": "Appeler l'action et lire le code de sortie en cas d'erreur.",
+        "en": "Calling the action and reading the exit code on error."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il faut Node et la CLI des Endpoints, et une clé Make avec les bonnes portées.",
+        "en": "It needs Node and the Endpoints CLI, plus a Make key with the right scopes."
+      },
+      {
+        "fr": "Les Endpoints sont en bêta : une organisation peut ne pas y avoir accès.",
+        "en": "Endpoints are in beta: an organization may not have access."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Un message Slack",
+          "en": "A Slack message"
+        },
+        "ask": {
+          "fr": "Envoie un message de bienvenue sur le canal général de Slack avec Make Endpoints.",
+          "en": "Send a welcome message to the general Slack channel with Make Endpoints."
+        },
+        "gain": {
+          "fr": "Une action faite sans scénario.",
+          "en": "An action done with no scenario."
+        },
+        "source": "https://skills.make.com/",
+        "icon": "chat"
+      },
+      {
+        "title": {
+          "fr": "Lire un document",
+          "en": "Reading a document"
+        },
+        "ask": {
+          "fr": "Lis le document Google Docs que je t'indique avec Make Endpoints.",
+          "en": "Read the Google Docs document I point you to with Make Endpoints."
+        },
+        "gain": {
+          "fr": "Un contenu lu en une commande.",
+          "en": "Content read in one command."
+        },
+        "source": "https://skills.make.com/",
+        "icon": "doc"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Fais décrire avant d'appeler",
+          "en": "Have it describe first"
+        },
+        "fr": "Un point d'entrée demande souvent plus de champs que prévu : décris-le d'abord.",
+        "en": "An endpoint often needs more fields than expected: describe it first.",
+        "source": "https://github.com/integromat/make-skills/tree/main/skills/make-endpoints",
+        "icon": "settings"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Une portée manque ?",
+          "en": "A scope is missing?"
+        },
+        "fr": "L'erreur nomme la portée absente de ta clé Make, que seule une nouvelle clé corrige.",
+        "en": "The error names the scope missing from your Make key, which only a new key fixes.",
+        "workaround": {
+          "fr": "Crée une clé avec cette portée, puis relance la commande.",
+          "en": "Create a key with that scope, then rerun the command."
+        },
+        "source": "https://github.com/integromat/make-skills/tree/main/skills/make-endpoints",
+        "icon": "key"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Make : skills",
+        "url": "https://skills.make.com/"
+      },
+      {
+        "label": "Make : dépôt du skill",
+        "url": "https://github.com/integromat/make-skills/tree/main/skills/make-endpoints"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Make. Il explique comment appeler les Endpoints depuis un terminal.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Make. It explains how to call Endpoints from a terminal."
+    },
+    "tagline": {
+      "fr": "Une action d'application en une commande.",
+      "en": "An app action in one command."
+    },
+    "without": {
+      "fr": "tu montes un scénario pour une action isolée.",
+      "en": "you build a scenario for a one-off action."
+    },
+    "with": {
+      "fr": "l'assistant appelle l'action directement.",
+      "en": "the assistant calls the action directly."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Make",
+        "en": "Published by Make"
+      },
+      {
+        "fr": "Compte Make payant pour certaines portées",
+        "en": "Some scopes need a paid Make plan"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il trouve l'équipe et la connexion avant tout appel.",
+      "en": "It finds the team and connection before any call."
+    },
+    {
+      "fr": "Il décrit un point d'entrée avant de l'appeler.",
+      "en": "It describes an endpoint before calling it."
+    },
+    {
+      "fr": "Il appelle l'action depuis la ligne de commande.",
+      "en": "It calls the action from the command line."
     }
   ]
 }

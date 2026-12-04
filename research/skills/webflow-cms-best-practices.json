@@ -55,5 +55,271 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
-  ]
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-05-09",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-cms-best-practices/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/cms-best-practices/SKILL.md",
+    "license": "MIT",
+    "lines": 2111
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/cms-best-practices"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 419,
+    "first_seen": "2026-01-21",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/cms-best-practices/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/cms-best-practices/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/cms-best-practices/security/snyk"
+      }
+    ]
+  },
+  "display_name": {
+    "fr": "Bien structurer le CMS Webflow",
+    "en": "Structure your Webflow CMS well"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "risk": {
+    "level": "read_only",
+    "fr": "Il lit ta structure et conseille : il ne modifie pas ton site.",
+    "en": "It reads your structure and advises: it does not change your site."
+  },
+  "linked_tool": "webflow",
+  "summary_points": [
+    {
+      "fr": "Il lit tes collections, leurs champs et le volume de contenu.",
+      "en": "It reads your collections, their fields and the volume of content."
+    },
+    {
+      "fr": "Il conseille une structure, des relations entre contenus et des optimisations.",
+      "en": "It advises a structure, relations between content and optimisations."
+    },
+    {
+      "fr": "Il aide à diagnostiquer un CMS lent ou un champ lié qui ne s'affiche pas.",
+      "en": "It helps diagnose a slow CMS or a linked field that does not show."
+    }
+  ],
+  "layout": "directory",
+  "advice": {
+    "verdict": {
+      "fr": "Avant de bâtir ou réparer un CMS Webflow, laisse ton assistant relire ta structure. Il lit les collections, les relations et les limites du forfait, et conseille.",
+      "en": "Before building or repairing a Webflow CMS, let your assistant reread your structure. It reads the collections, relations and plan limits, and advises.",
+      "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices"
+    },
+    "what": {
+      "fr": "Quand tu planifies ou répares un CMS, l'assistant lit tes collections et le volume de contenu. Il recommande une structure, des relations et des optimisations.",
+      "en": "When you plan or repair a CMS, the assistant reads your collections and the volume of content. It recommends a structure, relations and optimisations."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend les bonnes pratiques du CMS Webflow : structurer les collections, relier les contenus, rester rapide.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it Webflow CMS best practices: structuring collections, linking content, staying fast."
+    },
+    "tagline": {
+      "fr": "Un CMS Webflow mieux pensé avant d'y mettre le contenu.",
+      "en": "A better-thought Webflow CMS before you fill it."
+    },
+    "without": {
+      "fr": "tu inventes ta structure de collections, puis tu la refais quand le site grossit.",
+      "en": "you invent your collection structure, then redo it when the site grows."
+    },
+    "with": {
+      "fr": "il lit ce qui existe, pose les bonnes questions et propose une structure avec un plan d'étapes.",
+      "en": "it reads what exists, asks the right questions and proposes a structure with a step plan."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Demande le serveur Webflow",
+        "en": "Needs the Webflow server"
+      },
+      {
+        "fr": "Lit ton site, ne le modifie pas",
+        "en": "Reads your site, does not change it"
+      }
+    ],
+    "verify": {
+      "fr": "Demande comment structurer un blog avec auteurs et catégories : tu dois recevoir des collections et leurs relations.",
+      "en": "Ask how to structure a blog with authors and categories: you should get collections and their relations."
+    },
+    "for": {
+      "fr": "Tu bâtis des sites Webflow avec du contenu qui se répète : blog, projets, équipe.",
+      "en": "You build Webflow sites with repeating content: blog, projects, team."
+    },
+    "not_for": {
+      "fr": "Tu veux que l'assistant crée les collections : ce skill conseille seulement.",
+      "en": "You want the assistant to create the collections: this skill only advises."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/cms-best-practices",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices"
+    },
+    "contains": [
+      {
+        "fr": "Choisir les collections et les champs avant de construire.",
+        "en": "Choose the collections and fields before building."
+      },
+      {
+        "fr": "Relier les contenus entre eux, avec une référence simple ou multiple.",
+        "en": "Link content together, with a single or multiple reference."
+      },
+      {
+        "fr": "Optimiser le référencement et la vitesse des pages alimentées par le CMS.",
+        "en": "Optimise search ranking and speed for CMS-driven pages."
+      },
+      {
+        "fr": "Diagnostiquer un CMS lent ou un champ lié qui ne s'affiche pas.",
+        "en": "Diagnose a slow CMS or a linked field that does not show."
+      },
+      {
+        "fr": "Un plan en étapes, avec les gains rapides en tête.",
+        "en": "A step plan, with the quick wins first."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il ne connaît les limites de ton forfait que par ce que le serveur Webflow lui indique.",
+        "en": "It only knows your plan's limits from what the Webflow server tells it."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Planifier un blog",
+          "en": "Plan a blog"
+        },
+        "ask": {
+          "fr": "Je lance un blog avec auteurs et catégories. Propose-moi les collections et les relations à prévoir dans Webflow.",
+          "en": "I'm launching a blog with authors and categories. Suggest the collections and relations to plan in Webflow."
+        },
+        "gain": {
+          "fr": "Une structure claire avant de construire.",
+          "en": "A clear structure before building."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices",
+        "icon": "web"
+      },
+      {
+        "title": {
+          "fr": "Un CMS devenu lent",
+          "en": "A CMS that got slow"
+        },
+        "ask": {
+          "fr": "Ma collection d'articles charge lentement. Lis la structure et dis-moi quoi simplifier d'abord.",
+          "en": "My articles collection loads slowly. Read the structure and tell me what to simplify first."
+        },
+        "gain": {
+          "fr": "Des gains rapides, classés.",
+          "en": "Quick wins, ranked."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices",
+        "icon": "chart"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Donne le contexte",
+          "en": "Give the context"
+        },
+        "fr": "Dis qui édite le contenu et combien d'éléments tu attends. Le conseil dépend du volume.",
+        "en": "Say who edits the content and how many items you expect. The advice depends on volume.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices",
+        "icon": "brief"
+      },
+      {
+        "title": {
+          "fr": "Pars des gains rapides",
+          "en": "Start with quick wins"
+        },
+        "fr": "Le skill classe ses conseils par effort et par effet. Commence par les plus simples.",
+        "en": "The skill ranks its advice by effort and effect. Start with the simplest.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices",
+        "icon": "refine"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Les conseils sont trop généraux ?",
+          "en": "Is the advice too general?"
+        },
+        "fr": "Le skill s'appuie sur la structure lue et sur tes réponses. Un site peu décrit donne des conseils généraux.",
+        "en": "The skill relies on the structure it reads and your answers. A poorly described site gets general advice.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices",
+        "icon": "brief",
+        "workaround": {
+          "fr": "Réponds avec précision aux questions de départ.",
+          "en": "Answer the opening questions precisely."
+        }
+      },
+      {
+        "title": {
+          "fr": "La structure dépasse ton forfait ?",
+          "en": "Does the structure exceed your plan?"
+        },
+        "fr": "Les limites du forfait Webflow peuvent bloquer une structure idéale. Le skill les regarde, la décision reste à toi.",
+        "en": "Webflow plan limits can block an ideal structure. The skill looks at them, the decision stays yours.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices",
+        "icon": "limit",
+        "workaround": {
+          "fr": "Compare la structure proposée aux limites de ton forfait avant de construire.",
+          "en": "Compare the proposed structure with your plan's limits before building."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow — skill cms-best-practices",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-best-practices"
+      },
+      {
+        "label": "Webflow — skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      }
+    ]
+  },
+  "audience": "everyone"
 }

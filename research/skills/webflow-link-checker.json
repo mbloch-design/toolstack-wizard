@@ -55,5 +55,267 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
-  ]
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-07-19",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-link-checker/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/link-checker/SKILL.md",
+    "license": "MIT",
+    "lines": 1134
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/link-checker"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 393,
+    "first_seen": "2026-01-21",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/link-checker/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/link-checker/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/webflow/webflow-skills/link-checker/security/snyk"
+      }
+    ]
+  },
+  "display_name": {
+    "fr": "Réparer les liens d'un site Webflow",
+    "en": "Fix the links of a Webflow site"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "risk": {
+    "level": "network",
+    "fr": "Il modifie les liens de ton site : valide les corrections une à une.",
+    "en": "It changes your site's links: approve the fixes one by one."
+  },
+  "linked_tool": "webflow",
+  "summary_points": [
+    {
+      "fr": "Il extrait les liens des pages statiques et du contenu CMS, texte riche compris.",
+      "en": "It extracts links from static pages and CMS content, rich text included."
+    },
+    {
+      "fr": "Il repère les liens cassés, en http ou redirigés, et propose une correction pour chacun.",
+      "en": "It spots broken, http or redirected links and suggests a fix for each."
+    },
+    {
+      "fr": "Il n'applique que les corrections que tu valides, et ne publie que si tu le demandes.",
+      "en": "It only applies the fixes you approve and only publishes if you ask."
+    }
+  ],
+  "layout": "directory",
+  "advice": {
+    "verdict": {
+      "fr": "Un lien cassé abîme le référencement et la confiance des visiteurs. Ce skill les repère sur tout le site, CMS compris, et tu choisis les corrections.",
+      "en": "A broken link hurts search ranking and visitors' trust. This skill finds them across the site, CMS included, and you choose the fixes.",
+      "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker"
+    },
+    "what": {
+      "fr": "Quand tu demandes un contrôle des liens, l'assistant parcourt les pages et le contenu CMS. Il liste les liens cassés ou non sécurisés et propose les réparations.",
+      "en": "When you ask for a link check, the assistant goes through the pages and CMS content. It lists the broken or insecure links and suggests repairs."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à repérer et réparer les liens d'un site Webflow. Il corrige dans tes pages et ton CMS, après ton accord.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to find and fix the links of a Webflow site. It corrects them in your pages and CMS, after your approval."
+    },
+    "tagline": {
+      "fr": "Les liens cassés d'un site Webflow, repérés puis réparés.",
+      "en": "A Webflow site's broken links, found then fixed."
+    },
+    "without": {
+      "fr": "tu cliques sur chaque lien pour voir lequel est mort.",
+      "en": "you click every link to see which one is dead."
+    },
+    "with": {
+      "fr": "il les contrôle tous, propose une correction par lien et applique celles que tu valides.",
+      "en": "it checks them all, suggests one fix per link and applies the ones you approve."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Demande le serveur Webflow",
+        "en": "Needs the Webflow server"
+      },
+      {
+        "fr": "Modifie ton site avec ton accord",
+        "en": "Edits your site with your approval"
+      }
+    ],
+    "verify": {
+      "fr": "Demande de vérifier une seule page : tu dois recevoir la liste de ses liens et leur état.",
+      "en": "Ask to check a single page: you should get the list of its links and their status."
+    },
+    "for": {
+      "fr": "Tu gères des sites Webflow et veux nettoyer les liens avant de les rendre au client.",
+      "en": "You manage Webflow sites and want to clean up the links before handing them to the client."
+    },
+    "not_for": {
+      "fr": "Tu veux seulement l'état du site : l'audit complet suffit.",
+      "en": "You only want the site's status: the full audit is enough."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/link-checker",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker"
+    },
+    "contains": [
+      {
+        "fr": "Extraire les liens des pages statiques et du contenu CMS, champs de texte riche compris.",
+        "en": "Extract links from static pages and CMS content, rich text fields included."
+      },
+      {
+        "fr": "Contrôler chaque lien interne ou externe, et repérer ceux en http au lieu de https.",
+        "en": "Check every internal or external link, and spot those on http instead of https."
+      },
+      {
+        "fr": "Proposer une correction par lien : passer en https, suivre une redirection ou retirer le lien.",
+        "en": "Suggest one fix per link: switch to https, follow a redirect or remove the link."
+      },
+      {
+        "fr": "Appliquer par lots les corrections validées, puis revérifier les liens corrigés.",
+        "en": "Apply the approved fixes in batches, then recheck the fixed links."
+      },
+      {
+        "fr": "Publier les éléments CMS corrigés, seulement si tu le demandes.",
+        "en": "Publish the fixed CMS items, only if you ask."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Un lien cassé sans adresse de remplacement fiable reste à traiter à la main.",
+        "en": "A broken link with no reliable replacement address stays for you to handle."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Avant de livrer un site",
+          "en": "Before handing over a site"
+        },
+        "ask": {
+          "fr": "Vérifie tous les liens de mon site Webflow et montre-moi ceux qui sont cassés ou en http.",
+          "en": "Check all the links on my Webflow site and show me the broken or http ones."
+        },
+        "gain": {
+          "fr": "Une liste claire de liens à réparer.",
+          "en": "A clear list of links to fix."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker",
+        "icon": "link"
+      },
+      {
+        "title": {
+          "fr": "Nettoyer un blog",
+          "en": "Clean up a blog"
+        },
+        "ask": {
+          "fr": "Contrôle les liens de ma collection d'articles et propose les corrections, sans rien publier.",
+          "en": "Check the links in my articles collection and suggest fixes, without publishing anything."
+        },
+        "gain": {
+          "fr": "Un blog propre, publication à toi.",
+          "en": "A clean blog, publishing is yours."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker",
+        "icon": "post"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Choisis par numéros",
+          "en": "Choose by number"
+        },
+        "fr": "Le skill numérote les corrections. Tape les numéros à ignorer, ou « toutes » pour tout accepter.",
+        "en": "The skill numbers the fixes. Type the numbers to skip, or “all” to accept everything.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker",
+        "icon": "approve"
+      },
+      {
+        "title": {
+          "fr": "Publie à part",
+          "en": "Publish separately"
+        },
+        "fr": "Le skill te demande s'il doit publier tout de suite. Réponds non pour relire d'abord les éléments dans Webflow.",
+        "en": "The skill asks whether to publish right away. Say no to reread the items in Webflow first.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker",
+        "icon": "draft"
+      },
+      {
+        "title": {
+          "fr": "Relis avant « toutes »",
+          "en": "Reread before “all”"
+        },
+        "fr": "De vrais changements s'appliquent à tes pages et à ton CMS. La publication n'a lieu que si tu l'acceptes : relis la liste avant de répondre « toutes ».",
+        "en": "Real changes apply to your pages and CMS. Publishing only happens if you accept: read the list before answering “all”.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Un lien n'est pas corrigé ?",
+          "en": "Is a link left unfixed?"
+        },
+        "fr": "Certains liens demandent un contrôle humain. Le skill les met à part au lieu de les corriger seul.",
+        "en": "Some links need a human check. The skill sets them aside instead of fixing them alone.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker",
+        "icon": "blocked",
+        "workaround": {
+          "fr": "Ouvre ces liens toi-même avant de décider quoi en faire.",
+          "en": "Open those links yourself before deciding what to do."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow — skill link-checker",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/link-checker"
+      },
+      {
+        "label": "Webflow — skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      }
+    ]
+  },
+  "audience": "everyone"
 }

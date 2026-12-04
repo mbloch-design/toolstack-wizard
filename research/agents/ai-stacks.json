@@ -1,0 +1,91 @@
+{
+  "stacks": [
+    {
+      "id": "proposer-facturer",
+      "need": {
+        "fr": "Proposer et facturer vite",
+        "en": "Quote and invoice fast"
+      },
+      "items": [
+        {
+          "type": "skill",
+          "slug": "docx",
+          "label": {
+            "fr": "Word",
+            "en": "Word"
+          }
+        },
+        {
+          "type": "skill",
+          "slug": "xlsx",
+          "label": {
+            "fr": "Excel",
+            "en": "Excel"
+          }
+        },
+        {
+          "type": "mcp",
+          "slug": "stripe-mcp"
+        }
+      ],
+      "pitfall": {
+        "fr": "Une facture finalisée n'est pas envoyée au client.",
+        "en": "A finalised invoice is not sent to the client."
+      }
+    },
+    {
+      "id": "retrouver-client",
+      "need": {
+        "fr": "Retrouver ce qu'un client a dit",
+        "en": "Find what a client said"
+      },
+      "items": [
+        {
+          "type": "mcp",
+          "slug": "notion-mcp"
+        },
+        {
+          "type": "mcp",
+          "slug": "slack-mcp"
+        },
+        {
+          "type": "skill",
+          "slug": "notion-skills",
+          "label": {
+            "fr": "Comptes rendus",
+            "en": "Meeting notes"
+          }
+        }
+      ],
+      "pitfall": {
+        "fr": "Chez un client, son Notion t'est fermé.",
+        "en": "At a client's, their Notion is closed to you."
+      }
+    },
+    {
+      "id": "pitch-client",
+      "need": {
+        "fr": "Préparer un pitch client",
+        "en": "Prepare a client pitch"
+      },
+      "items": [
+        {
+          "type": "skill",
+          "slug": "pptx",
+          "label": {
+            "fr": "PowerPoint",
+            "en": "PowerPoint"
+          }
+        },
+        {
+          "type": "mcp",
+          "slug": "canva-mcp"
+        }
+      ],
+      "pitfall": {
+        "fr": "Une demande vague donne un résultat sage.",
+        "en": "A vague request gives a tame result."
+      }
+    }
+  ]
+}

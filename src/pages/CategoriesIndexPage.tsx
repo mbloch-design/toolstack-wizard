@@ -8,7 +8,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import Page from "@/ds/Page/Page";
 import Chip from "@/ds/Chip/Chip";
 import { LinkArrow, linkClass } from "@/ds/Button/Button";
-import { CatalogSection, CatalogTitle, Chapter, FigureCard, FigureCards, FilterBar, LinkRow, LinkRows, PlaceTile, PlaceTiles } from "@/ds/Catalog/Catalog";
+import { SectionAction, CatalogSection, CatalogTitle, Chapter, FigureCard, FigureCards, FilterBar, LinkRow, LinkRows, PlaceTile, PlaceTiles } from "@/ds/Catalog/Catalog";
 import Logo from "@/ds/Logo/Logo";
 import { compareByDemand } from "@/lib/catalogFilters";
 import { runCatalogFilter, useCatalogStickyToolbar } from "@/hooks/useCatalogStickyToolbar";
@@ -276,7 +276,7 @@ const CategoriesIndexPage = () => {
       </CatalogSection>
 
       <CatalogSection id="cats-stacks" title={t("Partir d'une situation réelle", "Start from a real situation")}
-        action={<Link to={`${prefix}/stacks`} className={linkClass()}>{t("Toutes les stacks types", "All stack templates")}<LinkArrow /></Link>}>
+        action={<SectionAction renderLink={(className, content) => <Link to={`${prefix}/stacks`} className={className}>{content}</Link>}>{t("Toutes les stacks types", "All stack templates")}</SectionAction>}>
         <FigureCards label={t("Stacks types", "Stack templates") as string}>{featuredStacks.slice(0, 4).map((template) => {
           const stack = template.stack!;
           return <FigureCard key={template.slug} figure={t(`${stack.monthlyBudget} €`, `€${stack.monthlyBudget}`)} unit={t("/mois", "/mo")}

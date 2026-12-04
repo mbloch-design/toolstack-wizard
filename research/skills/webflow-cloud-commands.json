@@ -55,5 +55,236 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [
+      "node"
+    ],
+    "packages": [
+      "@astrojs/react",
+      "@webflow/webflow-cli@latest"
+    ],
+    "network": [
+      "curl"
+    ],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 65,
+    "grade": "C"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-11-16",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-cloud-commands/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/webflow-cloud-command/SKILL.md",
+    "license": "MIT",
+    "lines": 1381
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/webflow-cli:cloud"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 1111,
+    "first_seen": "2026-03-11",
+    "audits": []
+  },
+  "display_name": {
+    "fr": "Créer et déployer une app Webflow Cloud",
+    "en": "Create and deploy a Webflow Cloud app"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "webflow",
+  "layout": "directory",
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+    "en": "It runs Webflow CLI commands on your machine."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Initialiser une app, la déployer, lire les journaux, régler les variables : tout passe par une seule porte. Ce skill connaît les commandes.",
+      "en": "Initialize an app, deploy it, read the logs, set the variables: everything goes through one door. This skill knows the commands.",
+      "source": "https://developers.webflow.com/mcp/reference/skills"
+    },
+    "what": {
+      "fr": "L'assistant crée une app Webflow Cloud depuis un modèle ou un dépôt GitHub. Il la déploie, puis gère domaines, environnements, journaux et variables.",
+      "en": "The assistant creates a Webflow Cloud app from a template or a GitHub repository. It deploys it, then manages domains, environments, logs and variables."
+    },
+    "verify": {
+      "fr": "Demande de lister tes apps Cloud. Il doit lancer la commande de liste sans rien déployer.",
+      "en": "Ask to list your Cloud apps. It should run the list command without deploying anything."
+    },
+    "for": {
+      "fr": "Tu déploies des apps sur Webflow Cloud et veux garder la main sans retenir chaque commande.",
+      "en": "You deploy apps on Webflow Cloud and want control without memorizing each command."
+    },
+    "not_for": {
+      "fr": "Tu veux déployer un composant de code : les skills de composants le couvrent.",
+      "en": "You want to deploy a code component: the component skills cover that."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/webflow-cloud-command",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/webflow-cloud-command"
+    },
+    "contains": [
+      {
+        "fr": "Créer une app depuis un modèle ou un dépôt GitHub existant.",
+        "en": "Creating an app from a template or an existing GitHub repository."
+      },
+      {
+        "fr": "Déployer sur un site existant ou comme app indépendante.",
+        "en": "Deploying to an existing site or as a standalone app."
+      },
+      {
+        "fr": "Lire les journaux de build et d'exécution.",
+        "en": "Reading build and runtime logs."
+      },
+      {
+        "fr": "Gérer variables d'environnement et secrets.",
+        "en": "Managing environment variables and secrets."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Le nom canonique est apps : cloud reste un alias déprécié.",
+        "en": "The canonical name is apps: cloud remains a deprecated alias."
+      },
+      {
+        "fr": "Il demande de l'authentification avant d'agir.",
+        "en": "It asks for authentication before acting."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Un premier déploiement",
+          "en": "A first deployment"
+        },
+        "ask": {
+          "fr": "Crée une app depuis le modèle Next.js et déploie-la.",
+          "en": "Create an app from the Next.js template and deploy it."
+        },
+        "gain": {
+          "fr": "Une app en ligne.",
+          "en": "An app online."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "web"
+      },
+      {
+        "title": {
+          "fr": "Comprendre un build raté",
+          "en": "Understanding a failed build"
+        },
+        "ask": {
+          "fr": "Montre-moi les journaux du dernier déploiement qui a échoué.",
+          "en": "Show me the logs of the last failed deployment."
+        },
+        "gain": {
+          "fr": "La cause sous les yeux.",
+          "en": "The cause in front of you."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "search"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Précise l'environnement",
+          "en": "Name the environment"
+        },
+        "fr": "Dis toujours quel environnement tu vises avant un déploiement.",
+        "en": "Always say which environment you target before deploying.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/webflow-cloud-command",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Un secret est affiché ?",
+          "en": "A secret is displayed?"
+        },
+        "fr": "Les variables passent par la ligne de commande et peuvent apparaître dans la conversation.",
+        "en": "Variables go through the command line and can show up in the conversation.",
+        "workaround": {
+          "fr": "Importe-les depuis un fichier plutôt que de les coller.",
+          "en": "Import them from a file instead of pasting them."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/webflow-cloud-command",
+        "icon": "blocked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow : skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      },
+      {
+        "label": "Webflow : dépôt du skill",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/webflow-cloud-command"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il couvre le cycle de vie d'une app Webflow Cloud.",
+      "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It covers the life cycle of a Webflow Cloud app."
+    },
+    "tagline": {
+      "fr": "Webflow Cloud, depuis le terminal.",
+      "en": "Webflow Cloud, from the terminal."
+    },
+    "without": {
+      "fr": "tu cherches chaque commande dans la doc.",
+      "en": "you look up each command in the docs."
+    },
+    "with": {
+      "fr": "l'assistant les enchaîne pour toi.",
+      "en": "the assistant chains them for you."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Il faut le CLI Webflow et un outil de code",
+        "en": "Needs the Webflow CLI and a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il crée et déploie des apps Webflow Cloud.",
+      "en": "It creates and deploys Webflow Cloud apps."
+    },
+    {
+      "fr": "Il lit les journaux de build et d'exécution.",
+      "en": "It reads build and runtime logs."
+    },
+    {
+      "fr": "Il gère variables d'environnement et secrets.",
+      "en": "It manages environment variables and secrets."
+    }
   ]
 }

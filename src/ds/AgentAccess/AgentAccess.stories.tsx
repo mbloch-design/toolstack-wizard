@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { expect } from "storybook/test";
+import { expect, waitFor } from "storybook/test";
 import AgentAccess from "./AgentAccess";
 import { agentAccessStates } from "./AgentAccess.fixtures";
 import advice from "@/data/agents/advice.json";
@@ -42,12 +42,15 @@ export const Notion: Story = {
   ...state("notion", { assistant: "chatgpt" }),
   play: async ({ canvas, canvasElement, globals }) => {
     const fr = globals.lang !== "en";
-    // A card of its own (step 8b): « Avec votre assistant », no transition sentence; the reader's assistant named first.
-    await expect(canvas.getByText(fr ? "Avec votre assistant" : "With your assistant")).toBeVisible();
-    await expect(canvas.queryByText(fr ? /^Et votre propre assistant/ : /^And your own assistant/)).toBeNull();
+    // A card of its own (step 8b): « Avec ton assistant », no transition sentence; the reader's assistant named first.
+    await expect(canvas.getByText(fr ? "Avec ton assistant" : "With your assistant")).toBeVisible();
+    await expect(canvas.queryByText(fr ? /^Et ton propre assistant/ : /^And your own assistant/)).toBeNull();
     await expect(canvas.getByText(fr ? /^Se branche en un clic à ChatGPT, Claude et Gemini\. Peut supprimer des données\.$/ : "Plugs into ChatGPT, Claude and Gemini in one click. Can delete data.")).toBeVisible();
-    await expect(canvas.getByRole("button", { name: fr ? "Copier la demande" : "Copy the request" })).toBeVisible();
-    await expect(canvas.getByRole("link", { name: fr ? /brancher Notion à votre assistant/i : /plug Notion into your assistant/i })).toHaveAttribute("href", `/${fr ? "fr" : "en"}/mcp/notion-mcp`);
+    // The copy icon sits in the request's corner and shows on hover or focus (always, on touch).
+    const copy = canvas.getByRole("button", { name: fr ? "Copier la demande" : "Copy the request" });
+    copy.focus(); // the keyboard reaches it too: the icon shows with the focus
+    await waitFor(() => expect(copy).toBeVisible());
+    await expect(canvas.getByRole("link", { name: fr ? /brancher Notion à ton assistant/i : /plug Notion into your assistant/i })).toHaveAttribute("href", `/${fr ? "fr" : "en"}/mcp/notion-mcp`);
     // The system's secondary button, never a primary one on a tool page.
     await expect(canvas.getByRole("link", { name: fr ? /brancher Notion/i : /plug Notion/i })).toHaveAttribute("data-variant", "secondary");
     await repeatsNothing(canvasElement, fr);

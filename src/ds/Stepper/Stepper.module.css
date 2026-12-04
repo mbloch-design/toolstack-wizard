@@ -30,7 +30,7 @@
 
 .button[aria-disabled="true"] {
   opacity: var(--tt-disabled);
-  cursor: default;
+  cursor: not-allowed;
 }
 
 .button svg {

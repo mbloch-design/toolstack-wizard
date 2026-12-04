@@ -1,0 +1,42 @@
+{
+  "slug": "notion-meeting-intelligence",
+  "name": "notion-meeting-intelligence",
+  "publisher": "Notion",
+  "official": true,
+  "repo_url": "https://github.com/makenotion/claude-code-notion-plugin",
+  "skill_md_url": "https://raw.githubusercontent.com/makenotion/claude-code-notion-plugin/main/skills/notion/meeting-intelligence/SKILL.md",
+  "skill_md_http": 200,
+  "license": "MIT",
+  "license_source": "champ license de .claude-plugin/plugin.json",
+  "last_commit": "2026-11-04",
+  "works_with": [
+    "Claude Code"
+  ],
+  "install": [
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin marketplace add makenotion/claude-code-notion-plugin"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin install notion-workspace-plugin@notion-plugin-marketplace"
+    }
+  ],
+  "task": "comptes rendus",
+  "audience": "consultant·e",
+  "relevance": 3,
+  "fit_note": "Prépare l'ordre du jour et le dossier d'une réunion à partir des pages Notion ; demande d'avoir ses notes dans Notion.",
+  "sources": [
+    {
+      "url": "https://github.com/makenotion/claude-code-notion-plugin/blob/main/skills/notion/meeting-intelligence/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/makenotion/claude-code-notion-plugin",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26"
+}

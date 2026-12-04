@@ -11,7 +11,7 @@
     "en": "Create collections with their fields and relationships."
   },
   "use_case": {
-    "fr": "Crée une nouvelle collection CMS avec les champs et les relations que vous indiquez.",
+    "fr": "Crée une nouvelle collection CMS avec les champs et les relations que tu indiques.",
     "en": "Creates a new CMS collection with the fields and relationships you specify."
   },
   "example": {
@@ -54,6 +54,248 @@
     {
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-05-09",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-cms-collection-setup/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/cms-collection-setup/SKILL.md",
+    "license": "MIT",
+    "lines": 1286
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/cms-collection-setup"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 337,
+    "first_seen": "2026-01-21",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/cms-collection-setup/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/cms-collection-setup/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/webflow/webflow-skills/cms-collection-setup/security/snyk"
+      }
+    ]
+  },
+  "display_name": {
+    "fr": "Créer une collection CMS avec ses champs",
+    "en": "Create a CMS collection with its fields"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "webflow",
+  "layout": "directory",
+  "audience": "everyone",
+  "risk": {
+    "level": "network",
+    "fr": "Il crée une collection dans ton site Webflow, après ton accord explicite.",
+    "en": "It creates a collection in your Webflow site, after your explicit approval."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Une bonne collection se prépare : champs, types, liens entre collections. Ce skill les cadre avant de créer quoi que ce soit.",
+      "en": "A good collection takes planning: fields, types, links between collections. This skill frames them before creating anything.",
+      "source": "https://developers.webflow.com/mcp/reference/skills"
+    },
+    "what": {
+      "fr": "Tu décris le contenu à stocker. L'assistant propose champs et liens, puis crée la collection quand tu écris « create ».",
+      "en": "You describe the content to store. The assistant proposes fields and links, then creates the collection when you type “create”."
+    },
+    "verify": {
+      "fr": "Demande une collection d'équipe avec nom, poste et photo. Il doit proposer les champs et attendre ton « create ».",
+      "en": "Ask for a team collection with name, role and photo. It should propose the fields and wait for your “create”."
+    },
+    "for": {
+      "fr": "Tu lances un blog, un portfolio ou un catalogue sur Webflow et veux la bonne structure dès le départ.",
+      "en": "You launch a blog, portfolio or catalog on Webflow and want the right structure from the start."
+    },
+    "not_for": {
+      "fr": "Tu veux remplir une collection existante : le skill de mise à jour en lot le fait.",
+      "en": "You want to fill an existing collection: the bulk update skill does that."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/cms-collection-setup",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-collection-setup"
+    },
+    "contains": [
+      {
+        "fr": "Vérifier les limites de ton offre avant de créer.",
+        "en": "Checking your plan's limits before creating."
+      },
+      {
+        "fr": "Éviter un nom de collection déjà pris.",
+        "en": "Avoiding a collection name already taken."
+      },
+      {
+        "fr": "Créer champs simples, à options et liens vers d'autres collections.",
+        "en": "Creating plain fields, option fields and links to other collections."
+      },
+      {
+        "fr": "Contrôler que tous les champs existent à la fin.",
+        "en": "Checking that every field exists at the end."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Une collection ne peut avoir qu'un nombre limité de champs liés à plusieurs éléments.",
+        "en": "A collection can only have a limited number of multi-item link fields."
+      },
+      {
+        "fr": "Il ne crée qu'après ton accord explicite.",
+        "en": "It only creates after your explicit approval."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Une page d'équipe",
+          "en": "A team page"
+        },
+        "ask": {
+          "fr": "Crée une collection Équipe avec nom, poste, photo et lien vers le réseau social.",
+          "en": "Create a Team collection with name, role, photo and a social link."
+        },
+        "gain": {
+          "fr": "Une structure prête à remplir.",
+          "en": "A structure ready to fill."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "form"
+      },
+      {
+        "title": {
+          "fr": "Un blog avec auteurs",
+          "en": "A blog with authors"
+        },
+        "ask": {
+          "fr": "Crée une collection Articles reliée à une collection Auteurs.",
+          "en": "Create an Articles collection linked to an Authors collection."
+        },
+        "gain": {
+          "fr": "Des articles bien reliés à leurs auteurs.",
+          "en": "Articles properly linked to their authors."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "post"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Lis le plan d'abord",
+          "en": "Read the plan first"
+        },
+        "fr": "Le plan liste champs et limites : corrige-le avant d'autoriser la création.",
+        "en": "The plan lists fields and limits: correct it before allowing creation.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-collection-setup",
+        "icon": "approve"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "La collection dépasse les limites ?",
+          "en": "The collection exceeds the limits?"
+        },
+        "fr": "Ton offre Webflow limite les collections et leurs champs.",
+        "en": "Your Webflow plan limits collections and their fields.",
+        "workaround": {
+          "fr": "Réduis les champs, ou passe à une offre plus large.",
+          "en": "Cut some fields, or move to a bigger plan."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-collection-setup",
+        "icon": "limit"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow : skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      },
+      {
+        "label": "Webflow : dépôt du skill",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-collection-setup"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il t'aide à concevoir une collection avant de la créer.",
+      "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It helps you design a collection before creating it."
+    },
+    "tagline": {
+      "fr": "La bonne structure, avant de créer.",
+      "en": "The right structure, before creating."
+    },
+    "without": {
+      "fr": "tu bricoles tes champs au fil de l'eau.",
+      "en": "you improvise your fields as you go."
+    },
+    "with": {
+      "fr": "tu valides un plan, puis la collection est créée.",
+      "en": "you approve a plan, then the collection is created."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Il faut Webflow MCP et un outil de code",
+        "en": "Needs Webflow MCP and a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il vérifie les limites de ton offre avant de créer.",
+      "en": "It checks your plan's limits before creating."
+    },
+    {
+      "fr": "Il crée champs et liens entre collections.",
+      "en": "It creates fields and links between collections."
+    },
+    {
+      "fr": "Il attend ton « create » avant d'écrire.",
+      "en": "It waits for your “create” before writing."
     }
   ]
 }

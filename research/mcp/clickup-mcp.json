@@ -6,15 +6,15 @@
   "host_tool": "clickup",
   "category": "project-management",
   "summary": {
-    "fr": "Le serveur officiel de ClickUp permet à votre assistant de gérer tâches, documents, commentaires, temps passé et messages, en votre nom et avec vos droits. Il peut mettre une tâche à la corbeille et envoyer des messages de chat ; les appels sont plafonnés selon le forfait.",
+    "fr": "Le serveur officiel de ClickUp permet à ton assistant de gérer tâches, documents, commentaires, temps passé et messages. Il agit en ton nom et avec tes droits. Il peut mettre une tâche à la corbeille et envoyer des messages de chat. Les appels sont plafonnés selon le forfait.",
     "en": "ClickUp's official server lets your assistant manage tasks, docs, comments, time and messages, in your name and with your permissions. It can send a task to Trash and post chat messages; calls are capped by plan."
   },
   "card": {
-    "fr": "Suivre vos tâches, documents et temps passé.",
-    "en": "Track your tasks, docs and time spent."
+    "fr": "Retards repérés, heures prêtes pour la facture.",
+    "en": "Delays spotted, hours ready for the invoice."
   },
   "meta_description": {
-    "fr": "ClickUp dans Claude ou ChatGPT : retards repérés, heures prêtes pour la facture, tâches créées. L'avis d'un free : l'assistant écrit en votre nom, validez.",
+    "fr": "ClickUp dans Claude ou ChatGPT : retards repérés, heures prêtes à facturer, tâches créées. L'avis d'un freelance : il écrit en ton nom, relis avant.",
     "en": "ClickUp in Claude or ChatGPT: delays spotted, hours ready for the invoice, tasks created. A freelancer's view: the assistant writes as you, so approve."
   },
   "examples": [
@@ -32,22 +32,22 @@
     }
   ],
   "for": {
-    "fr": "Vous suivez vos projets et votre temps dans ClickUp.",
+    "fr": "Tu suis tes projets et ton temps dans ClickUp.",
     "en": "You track your projects and time in ClickUp."
   },
   "not_for": {
-    "fr": "Votre espace est partagé et vous ne voulez aucun message en votre nom : l'assistant peut écrire dans le chat ClickUp.",
-    "en": "Your workspace is shared and you don't want any message sent in your name: the assistant can write in ClickUp chat."
+    "fr": "Ton espace est partagé et tu ne veux aucun message en ton nom. L'assistant peut écrire dans le chat ClickUp.",
+    "en": "Your workspace is shared and you don't want any message sent in your name. The assistant can write in ClickUp chat."
   },
   "control": [
     {
       "title": {
-        "fr": "Vous vous connectez par OAuth",
-        "en": "You sign in through OAuth"
+        "fr": "Tu te connectes avec ton compte",
+        "en": "You sign in with your account"
       },
       "icon": "account",
-      "fr": "La connexion passe par OAuth ; ClickUp n'accepte pas de clé API ni de jeton copié à la main.",
-      "en": "Sign-in goes through OAuth; ClickUp does not accept an API key or a token pasted by hand."
+      "fr": "La connexion passe par ton compte ClickUp. ClickUp n'accepte pas de clé copiée à la main.",
+      "en": "Sign-in goes through your ClickUp account. ClickUp does not accept a key pasted by hand."
     }
   ],
   "plan_words": {
@@ -81,17 +81,11 @@
         "en": "Create a task “ToolTrim test” in a test list."
       },
       "check": {
-        "fr": "Elle apparaît dans la liste ; supprimez-la ensuite.",
+        "fr": "Elle apparaît dans la liste ; supprime-la ensuite.",
         "en": "It appears in the list; delete it afterwards."
       }
     }
   },
-  "troubleshoot": [
-    {
-      "fr": "Une fois la limite du jour atteinte, le serveur répond « RATE_LIMIT_EXCEEDED » ; elle ne se réinitialise pas, il faut attendre.",
-      "en": "Once the daily limit is reached, the server answers “RATE_LIMIT_EXCEEDED”; the limit cannot be reset, so you have to wait."
-    }
-  ],
   "verified_on": "2026-11-18",
   "transport": "remote",
   "auth": [
@@ -100,7 +94,7 @@
   "access": "read_write",
   "plan": "all",
   "plan_note": {
-    "fr": "Tous les forfaits, y compris Free Forever, avec un plafond d'appels par 24 h : 100 sur Free Forever, jusqu'à 5 000 sur Enterprise.",
+    "fr": "Tous les forfaits, y compris Free Forever, avec un plafond d'appels par 24 h. Il est de 100 sur Free Forever et va jusqu'à 5 000 sur Enterprise.",
     "en": "Every plan, including Free Forever, with a 24-hour call cap: 100 on Free Forever, up to 5,000 on Enterprise."
   },
   "capabilities": [
@@ -121,7 +115,7 @@
     },
     {
       "kind": "send",
-      "fr": "Envoyer des messages de chat en votre nom",
+      "fr": "Envoyer des messages de chat en ton nom",
       "en": "Send chat messages as you"
     }
   ],
@@ -306,7 +300,7 @@
     {
       "name": "clickup_create_comment",
       "kind": "write",
-      "fr": "Commenter en votre nom",
+      "fr": "Commenter en ton nom",
       "en": "Post a comment as you"
     },
     {
@@ -402,7 +396,7 @@
     {
       "name": "clickup_send_chat_message",
       "kind": "send",
-      "fr": "Envoyer un message en votre nom",
+      "fr": "Envoyer un message en ton nom",
       "en": "Send a chat message as you"
     },
     {
@@ -474,7 +468,7 @@
     {
       "name": "clickup_search_reminders",
       "kind": "read",
-      "fr": "Lister vos rappels",
+      "fr": "Lister tes rappels",
       "en": "List your reminders"
     },
     {
@@ -604,12 +598,12 @@
   ],
   "advice": {
     "verdict": {
-      "fr": "Si vos projets et vos heures vivent dans ClickUp, branchez-le : votre assistant repère les retards, compte votre temps et crée des tâches à votre place. Gardez l'écriture sous approbation, car il prévient vos collègues et peut écrire dans le chat en votre nom.",
-      "en": "If your projects and hours live in ClickUp, plug it in: your assistant spots what's late, adds up your time and creates tasks for you. Keep write actions behind approval, since it notifies your teammates and can post in chat as you.",
+      "fr": "Si tes projets et tes heures vivent dans ClickUp, branche ton assistant dessus. Il repère les retards, compte ton temps et crée des tâches à ta place. Garde l'écriture sous approbation, car il prévient tes collègues et peut écrire dans le chat en ton nom.",
+      "en": "If your projects and hours live in ClickUp, plug your assistant into it. It spots what's late, adds up your time and creates tasks for you. Keep write actions behind approval, since it notifies your teammates and can post in chat as you.",
       "source": "https://developer.clickup.com/docs/mcp-tools"
     },
     "intro": {
-      "fr": "ClickUp, c'est la grande armoire où tout est rangé… et où l'on ne retrouve rien le vendredi soir. Brancher votre assistant, c'est envoyer quelqu'un faire le tour des listes à votre place : retards, heures passées, tâches à créer. Il agit avec votre compte, donc vos collègues voient passer ses notifications comme si elles venaient de vous. Et le nombre d'appels par jour est compté : mieux vaut lui dire où chercher que lui demander « qu'est-ce qui m'attend ? ».",
+      "fr": "ClickUp, c'est la grande armoire où tout est rangé… et où l'on ne retrouve rien le vendredi soir. Brancher ton assistant, c'est envoyer quelqu'un faire le tour des listes à ta place. Il regarde les retards, les heures passées, les tâches à créer. Il agit avec ton compte, donc tes collègues voient passer ses notifications comme si elles venaient de toi. Et le nombre d'appels par jour est compté. Mieux vaut lui dire où chercher que lui demander « qu'est-ce qui m'attend ? ».",
       "en": "ClickUp is the big cupboard where everything is filed… and nothing can be found on a Friday evening. Plugging in your assistant sends someone round the lists for you: what's late, hours spent, tasks to create. It acts through your account, so your teammates see its notifications as if they came from you. And daily calls are limited: better to tell it where to look than to ask “what needs my attention?”."
     },
     "situations": [
@@ -640,7 +634,7 @@
           "en": "How much time did I track on client Martin's tasks this month, task by task?"
         },
         "gain": {
-          "fr": "Vos heures prêtes pour la facture.",
+          "fr": "Tes heures prêtes pour la facture.",
           "en": "Your hours ready for the invoice."
         },
         "source": "https://developer.clickup.com/docs/mcp-tools",
@@ -671,7 +665,7 @@
           "fr": "Dites-lui où chercher",
           "en": "Tell it where to look"
         },
-        "fr": "Un espace, une liste ou une période dans la demande : il fait moins d'allers-retours et use moins votre quota du jour. « Qu'est-ce qui m'attend ? » le fait fouiller partout.",
+        "fr": "Cite un espace, une liste ou une période dans la demande. Il fait moins d'allers-retours et use moins ton quota du jour. « Qu'est-ce qui m'attend ? » le fait fouiller partout.",
         "en": "A space, a list or a time window in your request: fewer round trips, less of your daily allowance used. “What needs my attention?” sends it rummaging everywhere.",
         "source": "https://clickup.com/blog/how-to-use-clickup-mcp-server/",
         "community": false,
@@ -682,22 +676,11 @@
           "fr": "Une lecture avant d'écrire",
           "en": "A read before a write"
         },
-        "fr": "Commencez par une question simple pour vérifier qu'il est branché sur le bon espace de travail. Ensuite seulement, créez ou déplacez.",
+        "fr": "Commence par une question simple pour vérifier qu'il est branché sur le bon espace de travail. Ensuite seulement, crée ou déplace.",
         "en": "Start with a simple question to check it's connected to the right workspace. Only then create or move things.",
         "source": "https://clickup.com/blog/how-to-use-clickup-mcp-server/",
         "community": false,
         "icon": "confirm"
-      },
-      {
-        "title": {
-          "fr": "L'écriture sous votre approbation",
-          "en": "Write actions need your approval"
-        },
-        "fr": "Dans les réglages du connecteur, laissez la lecture libre et gardez la création, la modification et l'envoi de messages sur « Approbation requise ».",
-        "en": "In the connector's settings, let reading run freely and keep creating, editing and sending messages on “Needs approval”.",
-        "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
-        "community": false,
-        "icon": "approve"
       },
       {
         "title": {
@@ -714,13 +697,13 @@
     "pitfalls": [
       {
         "title": {
-          "fr": "Il parle en votre nom",
+          "fr": "Il parle en ton nom",
           "en": "It speaks as you"
         },
-        "fr": "Une tâche créée prévient les personnes assignées, et un message de chat part signé de votre nom, notifications comprises.",
+        "fr": "Une tâche créée prévient les personnes assignées, et un message de chat part signé de ton nom, notifications comprises.",
         "en": "A new task notifies its assignees, and a chat message goes out under your name, notifications included.",
         "workaround": {
-          "fr": "Essayez vos demandes dans une liste de test sans personne assignée, et lisez chaque message avant de l'accepter.",
+          "fr": "Essaie tes demandes dans une liste de test sans personne assignée, et lis chaque message avant de l'accepter.",
           "en": "Try your requests in a test list with nobody assigned, and read every message before approving it."
         },
         "source": "https://developer.clickup.com/docs/mcp-tools",
@@ -729,14 +712,14 @@
       },
       {
         "title": {
-          "fr": "Le plafond du jour",
-          "en": "The daily cap"
+          "fr": "Il s'arrête sur une erreur ?",
+          "en": "It stops on an error?"
         },
-        "fr": "Une fois la limite atteinte, le serveur répond par une erreur ; aucun compteur ne prévient avant, et rien ne la remet à zéro.",
-        "en": "Once the limit is hit, the server returns an error; no counter warns you beforehand, and nothing resets the limit.",
+        "fr": "Une fois la limite atteinte, il s'arrête sur une erreur, sans prévenir avant.",
+        "en": "Once the limit is reached, it stops on an error, without warning before.",
         "workaround": {
-          "fr": "Gardez des demandes ciblées, et attendez que la fenêtre se libère plutôt que d'insister.",
-          "en": "Keep requests targeted, and wait for the window to free up rather than retrying."
+          "fr": "Fais des demandes plus petites, et réessaie plus tard. La période est de 24 heures glissantes depuis ta première demande : la limite se libère au fil de l'eau.",
+          "en": "Make smaller requests, and try again later. The period is 24 hours sliding from your first request: the limit frees up gradually."
         },
         "source": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
         "community": false,
@@ -750,7 +733,7 @@
         "fr": "Redemander une création après une erreur peut donner deux tâches, deux commentaires, ou du temps compté deux fois.",
         "en": "Asking again after an error can give you two tasks, two comments, or time counted twice.",
         "workaround": {
-          "fr": "Après un raté, demandez-lui d'abord de vérifier si l'élément existe déjà.",
+          "fr": "Après un raté, demande-lui d'abord de vérifier si l'élément existe déjà.",
           "en": "After a hiccup, ask it to check first whether the item already exists."
         },
         "source": "https://developer.clickup.com/docs/mcp-tools",
@@ -759,13 +742,13 @@
       },
       {
         "title": {
-          "fr": "Champs personnalisés mal filtrés",
-          "en": "Custom fields poorly filtered"
+          "fr": "Le filtre ignore tes champs personnalisés ?",
+          "en": "The filter ignores your custom fields?"
         },
-        "fr": "Un utilisateur signale que l'assistant filtre par liste, statut ou étiquette, mais pas par champ personnalisé, et qu'il doit alors vérifier les tâches une à une.",
-        "en": "One user reports that the assistant filters by list, status or tag, but not by custom field, so it ends up checking tasks one by one.",
+        "fr": "Un utilisateur signale que l'assistant filtre par liste, statut ou étiquette, mais pas par champ personnalisé. Il doit alors vérifier les tâches une à une.",
+        "en": "One user reports that the assistant filters by list, status or tag, but not by custom field. It then ends up checking tasks one by one.",
         "workaround": {
-          "fr": "Pour ce genre de tri, préférez une vue filtrée dans ClickUp, ou une étiquette qui reprend l'information.",
+          "fr": "Pour ce genre de tri, préfère une vue filtrée dans ClickUp, ou une étiquette qui reprend l'information.",
           "en": "For that kind of sorting, use a filtered view in ClickUp, or a tag that carries the same information."
         },
         "source": "https://feedback.clickup.com/feature-requests/p/mcp-feature-request-thread",
@@ -795,5 +778,41 @@
         "url": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
       }
     ]
-  }
+  },
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire tâches, documents, commentaires et temps passé",
+        "en": "read tasks, docs, comments and time tracked"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer ou modifier des tâches et des documents",
+        "en": "create or edit tasks and docs"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "mettre une tâche à la corbeille, supprimer un commentaire",
+        "en": "trash a task, delete a comment"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "envoyer un message de chat en ton nom",
+        "en": "send a chat message in your name"
+      }
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Une fois la limite du jour atteinte, le serveur répond « RATE_LIMIT_EXCEEDED ». Elle ne se réinitialise pas : il faut attendre.",
+      "en": "Once the daily limit is reached, the server answers “RATE_LIMIT_EXCEEDED”; the limit cannot be reset, so you have to wait."
+    }
+  ]
 }

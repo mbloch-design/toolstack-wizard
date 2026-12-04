@@ -1,0 +1,88 @@
+{
+  "slug": "pdf",
+  "name": "pdf",
+  "publisher": "Anthropic",
+  "official": true,
+  "repo_url": "https://github.com/anthropics/skills",
+  "skill_md_url": "https://raw.githubusercontent.com/anthropics/skills/main/skills/pdf/SKILL.md",
+  "skill_md_http": 200,
+  "license": "Apache-2.0",
+  "license_source": "LICENSE.txt du dossier du skill",
+  "last_commit": "2026-11-06",
+  "works_with": [
+    "Claude Code",
+    "Claude.ai"
+  ],
+  "install": [
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin marketplace add anthropics/skills"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin install document-skills@anthropic-agent-skills"
+    }
+  ],
+  "task": "documents",
+  "audience": "gestion et facturation",
+  "relevance": 4,
+  "fit_note": "Lit, remplit et assemble des PDF : pratique pour les formulaires, les contrats scannés et les factures reçues en PDF.",
+  "sources": [
+    {
+      "url": "https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/anthropics/skills",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26",
+  "claude_ai_install": {
+    "installable": true,
+    "note": "Oui : skill d'exemple Anthropic, activable ou importable en ZIP dans Customize > Skills (aide Claude). Installation dans Claude Desktop non vérifiée à l'écran.",
+    "sources": [
+      "https://support.claude.com/en/articles/12512180-using-skills-in-claude",
+      "https://github.com/anthropics/skills"
+    ]
+  },
+  "fr_fit": "ok",
+  "fr_fit_note": "Aucune hypothèse locale.",
+  "safety": {
+    "level": "À relire",
+    "score": 90,
+    "grade": "A",
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "scripts_in_skill_md": [],
+    "packages": [
+      "pdf2image",
+      "pytesseract"
+    ],
+    "network_in_skill_md": [],
+    "folder_scan": {
+      "files": 12,
+      "code_files": [
+        "scripts/check_bounding_boxes.py",
+        "scripts/check_fillable_fields.py",
+        "scripts/convert_pdf_to_images.py",
+        "scripts/create_validation_image.py",
+        "scripts/extract_form_field_info.py",
+        "scripts/extract_form_structure.py",
+        "scripts/fill_fillable_fields.py",
+        "scripts/fill_pdf_form_with_annotations.py"
+      ],
+      "network_in_code": [],
+      "risky_calls": [],
+      "outside_references": [],
+      "allowed_tools": null
+    },
+    "checked_on": "2026-11-26",
+    "tool": "scripts/analyze-skill.mjs + scan du dossier"
+  },
+  "status": "integrated:research/skills/pdf.json"
+}

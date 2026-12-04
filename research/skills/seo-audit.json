@@ -1,0 +1,350 @@
+{
+  "slug": "seo-audit",
+  "name": "seo-audit",
+  "display_name": {
+    "fr": "Audit SEO",
+    "en": "SEO audit"
+  },
+  "publisher": "Anthropic",
+  "official": true,
+  "host_tool": "claude",
+  "server": null,
+  "category": "nocode-web",
+  "summary": {
+    "fr": "Auditer le référencement d'un site et classer les actions.",
+    "en": "Audit a site's SEO and rank the actions."
+  },
+  "use_case": {
+    "fr": "Passe en revue mots-clés, pages, contenus manquants, points techniques et concurrents, puis classe les actions par priorité.",
+    "en": "Reviews keywords, pages, missing content, technical points and competitors, then ranks the actions by priority."
+  },
+  "example": {
+    "fr": "Audite le référencement de ce site de plombier et classe ce que je dois corriger d'abord.",
+    "en": "Audit this plumber's site SEO and rank what I should fix first."
+  },
+  "meta_description": {
+    "fr": "Skill officiel d'Anthropic : audit SEO d'un site (mots-clés, pages, concurrents) avec un plan d'actions classé. À importer dans Claude en ZIP.",
+    "en": "Official Anthropic skill: SEO audit of a site (keywords, pages, competitors) with a ranked action plan. Added in Claude from Customize > Skills."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Personnaliser > Compétences (Customize > Skills) avec « Upload a skill ».",
+        "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin install marketing@knowledge-work-plugins"
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude : l'exécution de code activée. Un outil SEO connecté affine les chiffres, sans être obligatoire.",
+    "en": "In Claude: code execution turned on. A connected SEO tool sharpens the figures, but is not required."
+  },
+  "verified_on": "2026-11-26",
+  "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/seo-audit",
+  "sources": [
+    {
+      "label": "Anthropic — skill seo-audit (plugin marketing)",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/seo-audit"
+    },
+    {
+      "label": "Aide Claude — utiliser les skills",
+      "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "C'est la trame d'un audit que tu peux facturer : mots-clés, pages, concurrents, puis des actions classées. Sans outil SEO connecté, les volumes de recherche restent des estimations.",
+      "en": "It is the frame of an audit you can bill for: keywords, pages, competitors, then ranked actions. Without a connected SEO tool, search volumes stay estimates.",
+      "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/seo-audit"
+    },
+    "what": {
+      "fr": "Tu donnes une adresse de site ou un sujet : l'assistant déroule l'audit et rend un rapport avec des priorités.",
+      "en": "You give a site address or a topic: the assistant runs the audit and returns a report with priorities."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui donne la méthode d'un audit SEO complet, dans l'ordre, pour ne rien oublier.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one gives it the method of a full SEO audit, in order, so nothing is forgotten."
+    },
+    "tagline": {
+      "fr": "Un audit SEO complet, avec ses priorités, en une demande.",
+      "en": "A full SEO audit, with its priorities, in one request."
+    },
+    "without": {
+      "fr": "tu coches à la main une liste d'audit, onglet après onglet.",
+      "en": "you tick an audit checklist by hand, tab after tab."
+    },
+    "with": {
+      "fr": "tu donnes l'adresse du site, l'assistant rend un rapport avec les actions à faire d'abord.",
+      "en": "you give the site address, the assistant returns a report with what to do first."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Anthropic",
+        "en": "Published by Anthropic"
+      },
+      {
+        "fr": "Rapport prêt à remettre",
+        "en": "Report ready to hand over"
+      },
+      {
+        "fr": "Import du ZIP dans Claude",
+        "en": "Import the ZIP in Claude"
+      }
+    ],
+    "verify": {
+      "fr": "Donne l'adresse d'un site et demande un audit : la réponse doit suivre des parties numérotées, des mots-clés jusqu'au plan d'actions.",
+      "en": "Give a site address and ask for an audit: the answer should follow numbered parts, from keywords to the action plan."
+    },
+    "for": {
+      "fr": "Tu vends ou prépares des audits de référencement pour des clients.",
+      "en": "You sell or prepare SEO audits for clients."
+    },
+    "not_for": {
+      "fr": "Tu veux seulement un mot-clé pour un article, sans audit de site.",
+      "en": "You only want one keyword for an article, not a site audit."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Anthropic : plugin marketing, seo-audit",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/seo-audit"
+    },
+    "contains": [
+      {
+        "fr": "Recherche de mots-clés et de leurs occasions.",
+        "en": "Keyword research and opportunities."
+      },
+      {
+        "fr": "Contrôle des pages : titres, textes, structure.",
+        "en": "Page checks: titles, copy, structure."
+      },
+      {
+        "fr": "Repérage des contenus qui manquent face aux concurrents.",
+        "en": "Spotting missing content compared with competitors."
+      },
+      {
+        "fr": "Liste de contrôle technique du site.",
+        "en": "Technical checklist for the site."
+      },
+      {
+        "fr": "Plan d'actions classé en gains rapides et chantiers.",
+        "en": "Action plan ranked into quick wins and larger projects."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Sans outil SEO connecté, les volumes et la difficulté restent approximatifs.",
+        "en": "Without a connected SEO tool, volumes and difficulty stay approximate."
+      },
+      {
+        "fr": "Il est écrit pour des recherches en anglais : donne-lui la langue et le pays visés.",
+        "en": "It is written with English searches in mind: give it the language and country you target."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Auditer le site d'un client",
+          "en": "Audit a client's site"
+        },
+        "ask": {
+          "fr": "Audite le référencement de ce site de plombier à Lyon et classe ce que je dois corriger en premier.",
+          "en": "Audit this plumber's site SEO in Lyon and rank what I should fix first."
+        },
+        "gain": {
+          "fr": "Un plan d'actions classé.",
+          "en": "A ranked action plan."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/seo-audit",
+        "icon": "search"
+      },
+      {
+        "title": {
+          "fr": "Se comparer à un concurrent",
+          "en": "Compare with a competitor"
+        },
+        "ask": {
+          "fr": "Compare mon site à celui de ce concurrent sur les mots-clés et dis-moi quels contenus me manquent.",
+          "en": "Compare my site with this competitor's on keywords and tell me which content I am missing."
+        },
+        "gain": {
+          "fr": "Les contenus à écrire.",
+          "en": "The content to write."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/seo-audit",
+        "icon": "data"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Donne langue et pays",
+          "en": "Give language and country"
+        },
+        "fr": "Dis que tu vises des recherches en français, en France : les mots-clés suivent la langue, pas la traduction.",
+        "en": "Say you target searches in French, in France: keywords follow the language, not a translation.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/seo-audit",
+        "icon": "settings"
+      },
+      {
+        "title": {
+          "fr": "Branche un outil SEO",
+          "en": "Connect an SEO tool"
+        },
+        "fr": "Si tu as un outil SEO, connecte-le : les volumes et les positions deviennent réels au lieu d'estimés.",
+        "en": "If you have an SEO tool, connect it: volumes and positions become real instead of estimated.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/seo-audit",
+        "icon": "link"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Les chiffres sont approximatifs ?",
+          "en": "Are the figures approximate?"
+        },
+        "fr": "Sans outil connecté, l'assistant s'appuie sur des recherches web : les volumes sont des ordres de grandeur.",
+        "en": "Without a connected tool, the assistant relies on web searches: volumes are orders of magnitude.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/seo-audit",
+        "icon": "amount",
+        "workaround": {
+          "fr": "Présente-les comme des estimations au client, ou croise avec ton outil.",
+          "en": "Present them to the client as estimates, or cross-check with your tool."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anthropic — skill seo-audit (plugin marketing)",
+        "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/seo-audit"
+      },
+      {
+        "label": "Aide Claude — utiliser les skills",
+        "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+      }
+    ]
+  },
+  "provenance": "official",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 3,
+  "checked_on": "2026-11-26",
+  "risk": {
+    "level": "read_only",
+    "fr": "Il lit des pages publiques et ne modifie rien sur le site audité.",
+    "en": "It reads public pages and changes nothing on the audited site."
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
+    "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
+  },
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "SEO",
+      "en": "SEO"
+    },
+    {
+      "fr": "Marketing",
+      "en": "Marketing"
+    },
+    {
+      "fr": "Audit",
+      "en": "Audit"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-11-26",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [
+      "lecture de pages web : l'adresse d'un site que tu fournis"
+    ],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 37059,
+    "last_update": "2026-03-13",
+    "read_on": "2026-11-26"
+  },
+  "skill_md": {
+    "path": "/skill-files/seo-audit/SKILL.md",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/marketing/skills/seo-audit/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 191,
+    "zip": {
+      "path": "/skill-files/seo-audit/seo-audit.zip",
+      "bytes": 8276
+    }
+  },
+  "metrics": {
+    "read_on": "2026-11-26",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/seo-audit"
+    },
+    "repo": "anthropics/knowledge-work-plugins",
+    "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "installs": 4000,
+    "first_seen": "2026-03-13",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/seo-audit/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/seo-audit/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/seo-audit/security/snyk",
+        "audited_on": "2026-09-14",
+        "level": "medium",
+        "reason": {
+          "fr": "il lit des pages web et des résultats de recherche : un contenu externe peut influencer l'IA",
+          "en": "it reads web pages and search results: outside content can steer the AI"
+        }
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il cherche des mots-clés et leurs occasions.",
+      "en": "It researches keywords and their opportunities."
+    },
+    {
+      "fr": "Il contrôle tes pages : titres, textes, structure, et la liste technique du site.",
+      "en": "It checks your pages: titles, copy, structure, and the site's technical list."
+    },
+    {
+      "fr": "Il repère les contenus qui te manquent face aux concurrents et classe un plan d'actions.",
+      "en": "It spots the content you lack compared with competitors and ranks an action plan."
+    }
+  ]
+}

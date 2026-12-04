@@ -2,8 +2,8 @@
   "slug": "figma-generate-design",
   "name": "figma-generate-design",
   "display_name": {
-    "fr": "Générer des écrans Figma depuis le code",
-    "en": "Generate Figma screens from code"
+    "fr": "Transformer un écran de code en design Figma",
+    "en": "Turn a code screen into a Figma design"
   },
   "publisher": "Figma",
   "official": true,
@@ -11,11 +11,11 @@
   "server": "figma-mcp",
   "category": "design-tools",
   "summary": {
-    "fr": "Composer des écrans complets avec les composants de votre design system.",
+    "fr": "Composer des écrans complets avec les composants de ton design system.",
     "en": "Compose full screens from your design system's components."
   },
   "use_case": {
-    "fr": "Assemble des écrans complets dans Figma à partir de votre code, avec les composants, variables et styles du design system.",
+    "fr": "Assemble des écrans complets dans Figma à partir de ton code, avec les composants, variables et styles du design system.",
     "en": "Assembles full-page screens in Figma from your codebase, using design system components, variables and styles."
   },
   "example": {
@@ -23,7 +23,7 @@
     "en": "Compose my app's home page in Figma with components from our design system."
   },
   "meta_description": {
-    "fr": "Skill officiel Figma pour Claude Code et Cursor : compose des écrans complets avec votre design system. Inclus avec le plugin Figma. Serveur : Figma MCP.",
+    "fr": "Skill officiel Figma pour Claude Code et Cursor : compose des écrans complets avec ton design system. Inclus avec le plugin Figma. Serveur : Figma MCP.",
     "en": "Official Figma skill for Claude Code and Cursor: composes full screens with your design system. Included with the Figma plugin. Server: Figma MCP."
   },
   "agents": [
@@ -36,7 +36,7 @@
       "client": "any",
       "type": "steps",
       "value": {
-        "fr": "Installez le plugin Figma dans l'un de ces outils : les skills sont inclus automatiquement.",
+        "fr": "Installe le plugin Figma dans l'un de ces outils : les skills sont inclus automatiquement.",
         "en": "When you install the Figma plugin in one of these tools, the skills are included automatically."
       }
     },
@@ -60,6 +60,236 @@
     {
       "label": "Figma — repository",
       "url": "https://github.com/figma/mcp-server-guide"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "unknown",
+      "redistribute": false
+    },
+    "score": 80,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 2263,
+    "last_update": "2026-11-30",
+    "read_on": "2026-12-03"
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-design"
+    },
+    "repo": "figma/mcp-server-guide",
+    "repo_url": "https://github.com/figma/mcp-server-guide",
+    "installs": 7086,
+    "first_seen": "2026-03-24",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-design/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-design/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/figma/mcp-server-guide/figma-generate-design/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "figma",
+  "layout": "directory",
+  "risk": {
+    "level": "network",
+    "fr": "Il écrit dans ton fichier Figma : travaille sur une copie.",
+    "en": "It writes into your Figma file: work on a copy."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Un écran codé, redessiné dans Figma à la main : on perd des heures. Ce skill le recompose avec les composants de ton système de design.",
+      "en": "A coded screen redrawn by hand in Figma costs hours. This skill recomposes it with your design system's components.",
+      "source": "https://help.figma.com/hc/en-us/articles/39166810751895"
+    },
+    "what": {
+      "fr": "Tu décris ou fournis une page de ton application. L'assistant la reconstruit dans Figma en réutilisant tes composants, variables et styles publiés.",
+      "en": "You describe or provide a page of your app. The assistant rebuilds it in Figma reusing your published components, variables and styles."
+    },
+    "verify": {
+      "fr": "Donne un écran de ton application et un fichier Figma. Il doit reconstruire des éléments modifiables, pas coller une capture.",
+      "en": "Give a screen of your app and a Figma file. It should rebuild editable elements, not paste a screenshot."
+    },
+    "for": {
+      "fr": "Tu as un design system publié dans Figma et du code à y faire figurer.",
+      "en": "You have a published design system in Figma and code to bring into it."
+    },
+    "not_for": {
+      "fr": "Tu veux créer des composants réutilisables : le skill de bibliothèque est fait pour cela.",
+      "en": "You want to create reusable components: the library skill is made for that."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Figma : skills/figma-generate-design",
+      "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-design"
+    },
+    "contains": [
+      {
+        "fr": "Reconstruire une vue avec les composants de ton système de design.",
+        "en": "Rebuilding a view with your design system's components."
+      },
+      {
+        "fr": "Produire du texte, des icônes et des composants modifiables.",
+        "en": "Producing editable text, icons and components."
+      },
+      {
+        "fr": "Générer une image ou une illustration vectorielle si besoin.",
+        "en": "Generating an image or a vector illustration when needed."
+      },
+      {
+        "fr": "Charger d'abord le skill d'écriture dans Figma.",
+        "en": "Loading the Figma writing skill first."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il faut un système de design publié, ou l'accès à une bibliothèque d'équipe.",
+        "en": "It needs a published design system, or access to a team library."
+      },
+      {
+        "fr": "Une capture d'écran ne remplace jamais la vue : il refuse de la coller.",
+        "en": "A screenshot never replaces the view: it refuses to paste it."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Un tableau de bord",
+          "en": "A dashboard"
+        },
+        "ask": {
+          "fr": "Recrée dans Figma la page tableau de bord de mon application avec mes composants.",
+          "en": "Recreate my app's dashboard page in Figma with my components."
+        },
+        "gain": {
+          "fr": "Un écran modifiable, aux bons styles.",
+          "en": "An editable screen, in the right styles."
+        },
+        "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+        "icon": "chart"
+      },
+      {
+        "title": {
+          "fr": "Mettre à jour un écran",
+          "en": "Updating a screen"
+        },
+        "ask": {
+          "fr": "Mets à jour l'écran Figma de connexion d'après le code actuel.",
+          "en": "Update the Figma login screen from the current code."
+        },
+        "gain": {
+          "fr": "Figma qui suit le code.",
+          "en": "Figma following the code."
+        },
+        "source": "https://help.figma.com/hc/en-us/articles/39166810751895",
+        "icon": "task"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Travaille sur une copie",
+          "en": "Work on a copy"
+        },
+        "fr": "L'assistant écrit dans le fichier désigné : duplique-le avant une grosse mise à jour.",
+        "en": "The assistant writes into the named file: duplicate it before a big update.",
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-design",
+        "icon": "sandbox"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "L'écran ressemble à une image ?",
+          "en": "The screen looks like an image?"
+        },
+        "fr": "Une capture collée ne se modifie pas : le skill exige du texte, des composants et une hiérarchie.",
+        "en": "A pasted capture cannot be edited: the skill requires text, components and hierarchy.",
+        "workaround": {
+          "fr": "Demande à l'assistant de reconstruire avec les composants du design system.",
+          "en": "Ask the assistant to rebuild with the design system's components."
+        },
+        "source": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-design",
+        "icon": "refine"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Figma : skills",
+        "url": "https://help.figma.com/hc/en-us/articles/39166810751895"
+      },
+      {
+        "label": "Figma : dépôt du skill",
+        "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-design"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Figma. Il fait passer tes écrans du code au design.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Figma. It carries your screens from code to design."
+    },
+    "tagline": {
+      "fr": "Du code à l'écran Figma, avec tes composants.",
+      "en": "From code to a Figma screen, with your components."
+    },
+    "without": {
+      "fr": "tu redessines chaque écran à la main.",
+      "en": "you redraw each screen by hand."
+    },
+    "with": {
+      "fr": "l'assistant le recompose avec tes composants.",
+      "en": "the assistant recomposes it with your components."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Figma",
+        "en": "Published by Figma"
+      },
+      {
+        "fr": "Il faut le serveur MCP Figma",
+        "en": "Needs the Figma MCP server"
+      },
+      {
+        "fr": "Installé avec le plugin Figma",
+        "en": "Installed with the Figma plugin"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il reconstruit une vue avec tes composants publiés.",
+      "en": "It rebuilds a view with your published components."
+    },
+    {
+      "fr": "Il produit des éléments modifiables, pas une capture.",
+      "en": "It produces editable elements, not a screenshot."
+    },
+    {
+      "fr": "Il charge d'abord le skill d'écriture dans Figma.",
+      "en": "It loads the Figma writing skill first."
     }
   ]
 }

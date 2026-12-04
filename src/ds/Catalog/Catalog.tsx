@@ -2,6 +2,7 @@ import type { CSSProperties, ReactNode, Ref } from "react";
 import { forwardRef, useEffect, useLayoutEffect, useRef, useState, type MutableRefObject } from "react";
 import { ChevronLeft, ChevronRight, Filter, X } from "@/lib/icons";
 import Matter from "../Matter/Matter";
+import { LinkArrow, linkClass } from "../Button/Button";
 import styles from "./Catalog.module.css";
 
 /**
@@ -97,17 +98,33 @@ export function FilterBar({ stuck, rail, railRef, railLabel, tail, prevLabel, ne
 }
 
 /** A section of the catalogue page: its title (a figure beside it, a link to see all), then its content. */
-export function CatalogSection({ id, title, count, action, children, as = "h2" }: { id: string; title: ReactNode; count?: number; action?: ReactNode; children: ReactNode; as?: "h2" | "h3" }) {
+export function CatalogSection({ id, title, count, action, lead, children, as = "h2" }: { id: string; title: ReactNode; count?: number; action?: ReactNode;
+  /** One sentence under the title (8 below it, 24 above the list). */
+  lead?: ReactNode; children: ReactNode; as?: "h2" | "h3" }) {
   const Heading = as;
   return (
     <section className={styles.section} aria-labelledby={id}>
-      <header className={styles.sectionHead}>
-        <Heading id={id} className={styles.sectionTitle} data-count={count !== undefined ? count : undefined}>{title}</Heading>
-        {action}
-      </header>
+      <div className={styles.sectionIntro}>
+        <header className={styles.sectionHead}>
+          <Heading id={id} className={styles.sectionTitle} data-count={count !== undefined ? count : undefined}>{title}</Heading>
+          {action}
+        </header>
+        {lead && <p className={styles.sectionLead}>{lead}</p>}
+      </div>
       {children}
     </section>
   );
+}
+
+/**
+ * The link at the end of a section's title (« Tout voir → »): the system's action link with its arrow at rest (it steps 2 px on hover),
+ * a thin underline on hover, a visible focus, and a hit area of 44 px high though the words are not. A button when it filters in place,
+ * a router link when `renderLink` is given.
+ */
+export function SectionAction({ children, onClick, renderLink }: { children: ReactNode; onClick?: () => void; renderLink?: (className: string, content: ReactNode) => ReactNode }) {
+  const className = `${linkClass()} ${styles.sectionAction}`;
+  const content = <>{children}<LinkArrow shown /></>;
+  return renderLink ? renderLink(className, content) : <button type="button" className={className} onClick={onClick}>{content}</button>;
 }
 
 /** Nothing matches: a quiet mark, one sentence, the way out. */

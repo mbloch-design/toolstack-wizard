@@ -1,3 +1,4 @@
+import { AGENT_NAV } from "@/lib/agentNav";
 import { useNavigate } from "react-router-dom";
 import { Link } from "@/lib/routerLinks";
 import { Boxes, CirclePlus, Lightbulb, LogOut, Plug, Settings2, ShieldCheck } from "@/lib/icons";
@@ -50,6 +51,7 @@ export default function ShellMenuBody({ languageHref, places = false, onDone }: 
     {places && <MenuGroup label={t("Explorer", "Explore")}>
       {/* La section agents (S1, 16/11/2026), rattachée aux outils (18/11, étape 8d) : en tête du groupe, juste après Outils de la barre d'onglets. */}
       <MenuLink link={RouterLink} to={`${prefix}/agents`} icon={<Plug />} onClick={onDone}>{t("Outils pour l'IA", "Tools for AI")}</MenuLink>
+      {AGENT_NAV.map((entry) => <MenuLink key={entry.id} sub link={RouterLink} to={`${prefix}${entry.path}`} icon={<span />} onClick={onDone}>{t(entry.fr, entry.en)}</MenuLink>)}
       <MenuLink link={RouterLink} to={`${prefix}/stacks`} icon={<Boxes />} onClick={onDone}>{t("Stacks", "Stacks")}</MenuLink>
       <MenuLink link={RouterLink} to={`${prefix}/guides`} icon={<Lightbulb />} onClick={onDone}>{t("Guides", "Guides")}</MenuLink>
       <MenuLink link={RouterLink} to={`${prefix}/submit`} icon={<CirclePlus />} onClick={onDone}>{t("Soumettre un outil", "Submit a tool")}</MenuLink>

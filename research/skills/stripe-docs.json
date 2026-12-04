@@ -2,8 +2,8 @@
   "slug": "stripe-docs",
   "name": "stripe-docs",
   "display_name": {
-    "fr": "Documentation Stripe",
-    "en": "Stripe documentation"
+    "fr": "Lire la documentation Stripe depuis le terminal",
+    "en": "Read Stripe docs from the terminal"
   },
   "publisher": "Stripe",
   "official": true,
@@ -15,7 +15,7 @@
     "en": "Read and search Stripe documentation."
   },
   "use_case": {
-    "fr": "Lit, cherche et consulte la documentation et la référence API de Stripe, y compris les pages réservées, à la place de curl ou de WebFetch.",
+    "fr": "Lit, cherche et consulte la documentation et la référence API de Stripe, pages réservées comprises. Remplace curl ou WebFetch.",
     "en": "Reads, searches and looks up Stripe documentation and API reference, including gated pages, instead of curl or WebFetch."
   },
   "example": {
@@ -60,6 +60,241 @@
     {
       "label": "Stripe — source consultée",
       "url": "https://docs.stripe.com/.well-known/skills/index.json"
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [
+      "WebFetch",
+      "curl"
+    ],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 75,
+    "grade": "B"
+  },
+  "vitality": {
+    "stars": 2111,
+    "last_update": "2026-09-09",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/stripe-docs/SKILL.md",
+    "source": "https://github.com/stripe/ai/blob/main/skills/stripe-docs/SKILL.md",
+    "license": "MIT",
+    "lines": 48
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/stripe/ai/stripe-docs"
+    },
+    "repo": "stripe/ai",
+    "repo_url": "https://github.com/stripe/ai",
+    "installs": 3127,
+    "first_seen": "2026-07-21",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/stripe-docs/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/stripe-docs/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/stripe/ai/stripe-docs/security/snyk"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "stripe",
+  "layout": "directory",
+  "risk": {
+    "level": "network",
+    "fr": "Il lit la documentation de Stripe en ligne, et tes pages réservées si tu es connecté.",
+    "en": "It reads Stripe's online documentation, and gated pages if you are logged in."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Ton assistant n'a plus à fouiller le web pour une page de Stripe. Ce skill lui donne la commande qui lit la documentation et la référence d'API.",
+      "en": "Your assistant no longer has to dig through the web for a Stripe page. This skill gives it the command that reads the docs and API reference.",
+      "source": "https://docs.stripe.com/skills.md"
+    },
+    "what": {
+      "fr": "Ton assistant utilise la commande de documentation de Stripe plutôt qu'un téléchargement brut. Il lit une page, cherche un mot ou consulte la référence d'API.",
+      "en": "Your assistant uses Stripe's docs command rather than a raw download. It reads a page, searches a keyword or looks up the API reference."
+    },
+    "verify": {
+      "fr": "Demande la référence de l'objet produit de Stripe. Il doit lancer la commande de documentation, pas ouvrir une page web.",
+      "en": "Ask for Stripe's product object reference. It should run the docs command, not open a web page."
+    },
+    "for": {
+      "fr": "Tu codes avec Stripe et tu veux que ton assistant lise la documentation à jour.",
+      "en": "You code with Stripe and want your assistant to read up-to-date documentation."
+    },
+    "not_for": {
+      "fr": "Tu veux lire les données de ton compte en production : il faut le serveur MCP Stripe.",
+      "en": "You want to read your live account data: that needs the Stripe MCP server."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Stripe : skills/stripe-docs",
+      "url": "https://github.com/stripe/ai/tree/main/skills/stripe-docs"
+    },
+    "contains": [
+      {
+        "fr": "Lire une page de documentation à partir de son chemin.",
+        "en": "Reading a documentation page from its path."
+      },
+      {
+        "fr": "Chercher un mot dans toute la documentation.",
+        "en": "Searching a keyword across the documentation."
+      },
+      {
+        "fr": "Consulter la référence d'API par ressource, méthode ou événement.",
+        "en": "Looking up the API reference by resource, method or event."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il faut la CLI Stripe, dans une version récente pour les pages réservées.",
+        "en": "It needs the Stripe CLI, in a recent version for gated pages."
+      },
+      {
+        "fr": "Les pages réservées demandent de te connecter à Stripe.",
+        "en": "Gated pages require you to log in to Stripe."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Retrouver un champ d'API",
+          "en": "Finding an API field"
+        },
+        "ask": {
+          "fr": "Cherche dans la référence de Stripe le champ qui décrit la devise d'un produit.",
+          "en": "Search Stripe's reference for the field describing a product's currency."
+        },
+        "gain": {
+          "fr": "La bonne réponse, à la source.",
+          "en": "The right answer, at the source."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "search"
+      },
+      {
+        "title": {
+          "fr": "Comprendre un événement",
+          "en": "Understanding an event"
+        },
+        "ask": {
+          "fr": "Explique l'événement de création d'un produit, d'après la documentation de Stripe.",
+          "en": "Explain the product creation event, from Stripe's documentation."
+        },
+        "gain": {
+          "fr": "Un événement bien compris.",
+          "en": "An event well understood."
+        },
+        "source": "https://docs.stripe.com/skills.md",
+        "icon": "doc"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Mets la CLI à jour",
+          "en": "Update the CLI"
+        },
+        "fr": "Une version trop ancienne ne lit pas les pages réservées : garde la CLI à jour.",
+        "en": "A version that is too old cannot read gated pages: keep the CLI up to date.",
+        "source": "https://github.com/stripe/ai/tree/main/skills/stripe-docs",
+        "icon": "settings"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Une page réservée reste fermée ?",
+          "en": "A gated page will not open?"
+        },
+        "fr": "Les pages réservées demandent une connexion et une CLI assez récente.",
+        "en": "Gated pages need a login and a recent enough CLI.",
+        "workaround": {
+          "fr": "Connecte-toi avec la commande de connexion Stripe, puis mets la CLI à jour.",
+          "en": "Log in with Stripe's login command, then update the CLI."
+        },
+        "source": "https://github.com/stripe/ai/tree/main/skills/stripe-docs",
+        "icon": "session"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stripe : skills",
+        "url": "https://docs.stripe.com/skills.md"
+      },
+      {
+        "label": "Stripe : dépôt du skill",
+        "url": "https://github.com/stripe/ai/tree/main/skills/stripe-docs"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est un guide que ton assistant de code relit avant de travailler. Celui-ci vient de Stripe. Il apprend à ton assistant à lire sa documentation proprement.",
+      "en": "A skill is a guide your coding assistant rereads before it works. This one comes from Stripe. It teaches your assistant to read its documentation properly."
+    },
+    "tagline": {
+      "fr": "La documentation Stripe, lue à la source.",
+      "en": "Stripe docs, read at the source."
+    },
+    "without": {
+      "fr": "ton assistant télécharge des pages web en vrac.",
+      "en": "your assistant downloads web pages in bulk."
+    },
+    "with": {
+      "fr": "il lit la documentation avec la commande dédiée.",
+      "en": "it reads the docs with the dedicated command."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Stripe",
+        "en": "Published by Stripe"
+      },
+      {
+        "fr": "Il faut un outil de code",
+        "en": "Needs a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il lit une page de documentation par son chemin.",
+      "en": "It reads a documentation page by its path."
+    },
+    {
+      "fr": "Il cherche un mot dans toute la documentation.",
+      "en": "It searches a keyword across all the documentation."
+    },
+    {
+      "fr": "Il consulte la référence d'API par ressource ou événement.",
+      "en": "It looks up the API reference by resource or event."
     }
   ]
 }

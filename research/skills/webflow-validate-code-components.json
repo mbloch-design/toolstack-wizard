@@ -55,5 +55,232 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [
+      "@webflow/react",
+      "@webflow/styled-components-utils"
+    ],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 90,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-05-09",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-validate-code-components/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/pre-deploy-check/SKILL.md",
+    "license": "MIT",
+    "lines": 569
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/webflow-code-component:pre-deploy-check"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 1065,
+    "first_seen": "2026-03-11",
+    "audits": []
+  },
+  "display_name": {
+    "fr": "Contrôler tes composants avant le déploiement",
+    "en": "Check your components before deployment"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "webflow",
+  "layout": "directory",
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+    "en": "It runs Webflow CLI commands on your machine."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Mieux vaut trouver un problème avant l'envoi qu'après. Ce skill passe en revue taille, dépendances, propriétés et styles avant de partager.",
+      "en": "Better to find a problem before the upload than after. This skill reviews size, dependencies, props and styles before sharing.",
+      "source": "https://developers.webflow.com/mcp/reference/skills"
+    },
+    "what": {
+      "fr": "L'assistant contrôle la taille du paquet, les dépendances, les propriétés et la compatibilité avec le rendu serveur. Il signale aussi les styles incompatibles.",
+      "en": "The assistant checks bundle size, dependencies, props and server-rendering compatibility. It also flags incompatible styles."
+    },
+    "verify": {
+      "fr": "Demande de valider ta bibliothèque. Il doit rendre une liste de points à corriger sans rien envoyer.",
+      "en": "Ask to validate your library. It should return a list of points to fix without uploading anything."
+    },
+    "for": {
+      "fr": "Tu t'apprêtes à partager des composants de code et veux éviter un échec au déploiement.",
+      "en": "You are about to share code components and want to avoid a deployment failure."
+    },
+    "not_for": {
+      "fr": "Le déploiement a déjà échoué : le skill de dépannage lit l'erreur.",
+      "en": "The deployment already failed: the troubleshooting skill reads the error."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/pre-deploy-check",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/pre-deploy-check"
+    },
+    "contains": [
+      {
+        "fr": "Mesurer la taille du paquet.",
+        "en": "Measuring the bundle size."
+      },
+      {
+        "fr": "Contrôler dépendances et propriétés.",
+        "en": "Checking dependencies and props."
+      },
+      {
+        "fr": "Vérifier la compatibilité avec le rendu serveur.",
+        "en": "Checking server-rendering compatibility."
+      },
+      {
+        "fr": "Signaler les styles du site qui ne passent pas.",
+        "en": "Flagging site styles that do not carry over."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Les classes du site ne s'appliquent pas dans le composant.",
+        "en": "Site classes do not apply inside the component."
+      },
+      {
+        "fr": "Il contrôle et ne corrige pas tout seul.",
+        "en": "It checks and does not fix on its own."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Avant un partage",
+          "en": "Before sharing"
+        },
+        "ask": {
+          "fr": "Valide ma bibliothèque avant de la partager.",
+          "en": "Validate my library before sharing it."
+        },
+        "gain": {
+          "fr": "Un envoi sans mauvaise surprise.",
+          "en": "An upload without surprises."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "search"
+      },
+      {
+        "title": {
+          "fr": "Un paquet trop lourd",
+          "en": "A bundle that is too heavy"
+        },
+        "ask": {
+          "fr": "Pourquoi ma bibliothèque est-elle si lourde ?",
+          "en": "Why is my library so heavy?"
+        },
+        "gain": {
+          "fr": "La source du poids repérée.",
+          "en": "The source of weight found."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "data"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Lance le contrôle avant chaque envoi",
+          "en": "Run the check before each upload"
+        },
+        "fr": "Un contrôle rapide évite un déploiement raté et son nettoyage.",
+        "en": "A quick check avoids a failed deployment and its cleanup.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/pre-deploy-check",
+        "icon": "confirm"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Le style ne s'applique pas ?",
+          "en": "The style does not apply?"
+        },
+        "fr": "Le composant vit dans un espace isolé : les classes du site n'y entrent pas.",
+        "en": "The component lives in an isolated space: site classes do not enter.",
+        "workaround": {
+          "fr": "Écris les styles dans le composant lui-même.",
+          "en": "Write the styles inside the component itself."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/pre-deploy-check",
+        "icon": "blocked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow : skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      },
+      {
+        "label": "Webflow : dépôt du skill",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/pre-deploy-check"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il passe tes composants en revue avant leur envoi.",
+      "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It reviews your components before they are uploaded."
+    },
+    "tagline": {
+      "fr": "Un contrôle avant d'envoyer.",
+      "en": "A check before uploading."
+    },
+    "without": {
+      "fr": "tu découvres les problèmes au déploiement.",
+      "en": "you find problems at deployment."
+    },
+    "with": {
+      "fr": "l'assistant les repère avant l'envoi.",
+      "en": "the assistant spots them before the upload."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Il faut le CLI Webflow et un outil de code",
+        "en": "Needs the Webflow CLI and a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il mesure la taille du paquet.",
+      "en": "It measures the bundle size."
+    },
+    {
+      "fr": "Il contrôle dépendances et propriétés.",
+      "en": "It checks dependencies and props."
+    },
+    {
+      "fr": "Il signale les styles incompatibles.",
+      "en": "It flags incompatible styles."
+    }
   ]
 }

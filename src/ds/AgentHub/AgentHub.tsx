@@ -18,7 +18,7 @@ export interface RecipeItem {
   /** The request to copy, in the page's language. */
   request: string;
   /** The two tools, each with its logo and the gravest consequence of what the recipe does there. */
-  sides: { name: string; logo: ReactNode; gravest?: AgentCapabilityKind }[];
+  sides: { name: string; logo: ReactNode; gravest?: AgentCapabilityKind; /** A server installed on the computer: the tag « Installation technique » says so before the click. */ technical?: boolean }[];
 }
 
 /**
@@ -28,12 +28,15 @@ export interface RecipeItem {
 export function RecipeCards({ items, lang }: { items: RecipeItem[]; lang: Lang }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   return (
-    <ul className={styles.recipes} aria-label={t("Avec deux de vos outils", "With two of your tools")}>
+    <ul className={styles.recipes} aria-label={t("Avec deux de tes outils", "With two of your tools")}>
       {items.map((item) => (
         <li key={item.id} className={styles.recipe} data-recipe={item.id}>
           <span className={styles.recipeLogos} aria-hidden="true">{item.sides.map((side) => <span key={side.name} className={styles.logo}>{side.logo}</span>)}</span>
           <Prompt text={typo(item.request)} lang={lang} />
           <ul className={styles.recipeSides} aria-label={t("Ce que chaque outil peut faire", "What each tool can do")}>
+            {item.sides.filter((side) => side.technical).map((side) => (
+              <li key={`${side.name}-technical`} className={styles.consequence}>{side.name}{lang === "en" ? ": " : "\u00a0: "}{t("installation technique", "technical setup")}</li>
+            ))}
             {item.sides.map((side) => side.gravest && (
               <li key={side.name} className={styles.consequence} data-alert={side.gravest === "delete" || side.gravest === "pay" || undefined}>
                 <span className={styles.consequenceIcon} aria-hidden="true">{KIND_ICON[side.gravest]}</span>{side.name}{lang === "en" ? ": " : "\u00a0: "}{lower(say(lang, CONSEQUENCE[side.gravest]))}
@@ -67,14 +70,14 @@ type StatusKind = "one_click" | "configure" | "elsewhere";
  * the line holds in the narrowest row. For a skill, where it works.
  */
 export function AgentRowNote({ summary, status, assistant = "Claude", gravest, meta, lang }: { summary?: string; status?: StatusKind;
-  /** The assistant the status speaks for, by name; null for « Autre » (« votre assistant »). */
+  /** The assistant the status speaks for, by name; null for « Autre » (« ton assistant »). */
   assistant?: string | null;
   gravest?: AgentCapabilityKind;
   /** A skill's one fact instead of the status (« Sans installation », « Dans Claude Code, Cursor »). */
   meta?: CardFact; lang: Lang }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const grave = gravest && GRAVE.includes(gravest) ? gravest : undefined;
-  const who = assistant ?? t("votre assistant", "your assistant");
+  const who = assistant ?? t("ton assistant", "your assistant");
   const statusText = status && { one_click: t(`En un clic avec ${who}`, `One click with ${who}`), configure: t(`À configurer pour ${who}`, `To set up for ${who}`), elsewhere: t(`Non documenté pour ${who}`, `Not documented for ${who}`) }[status];
   const pieces = [
     statusText && <span key="status" className={styles.rowFact} data-status={status}>{statusText}</span>,

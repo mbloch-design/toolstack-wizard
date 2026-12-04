@@ -55,5 +55,229 @@
       "label": "Webflow — skills",
       "url": "https://developers.webflow.com/mcp/reference/skills"
     }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-03",
+    "scripts": [],
+    "runs": [],
+    "packages": [
+      "@webflow/data-types",
+      "@webflow/react",
+      "@webflow/webflow-cli"
+    ],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 90,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 138,
+    "last_update": "2026-05-09",
+    "read_on": "2026-12-03"
+  },
+  "skill_md": {
+    "path": "/skill-files/webflow-troubleshoot-code-component-deployment/SKILL.md",
+    "source": "https://github.com/webflow/webflow-skills/blob/main/plugins/webflow-skills/skills/troubleshoot-deploy/SKILL.md",
+    "license": "MIT",
+    "lines": 164
+  },
+  "metrics": {
+    "read_on": "2026-12-03",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/webflow/webflow-skills/webflow-code-component:troubleshoot-deploy"
+    },
+    "repo": "webflow/webflow-skills",
+    "repo_url": "https://github.com/webflow/webflow-skills",
+    "installs": 1049,
+    "first_seen": "2026-03-11",
+    "audits": []
+  },
+  "display_name": {
+    "fr": "Comprendre un échec de déploiement de composants",
+    "en": "Understand a component deployment failure"
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-03",
+  "linked_tool": "webflow",
+  "layout": "directory",
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il lance des commandes du CLI Webflow sur ta machine.",
+    "en": "It runs Webflow CLI commands on your machine."
+  },
+  "advice": {
+    "verdict": {
+      "fr": "Un envoi raté affiche un message cryptique. Ce skill le rattache à une cause connue et à sa correction.",
+      "en": "A failed upload shows a cryptic message. This skill ties it to a known cause and its fix.",
+      "source": "https://developers.webflow.com/mcp/reference/skills"
+    },
+    "what": {
+      "fr": "Tu colles l'erreur. L'assistant la classe (connexion, droits, module, syntaxe) puis propose la correction.",
+      "en": "You paste the error. The assistant sorts it (login, permissions, module, syntax) then proposes the fix."
+    },
+    "verify": {
+      "fr": "Colle une erreur de déploiement. Il doit nommer sa catégorie avant de proposer une correction.",
+      "en": "Paste a deployment error. It should name its category before proposing a fix."
+    },
+    "for": {
+      "fr": "Ton déploiement de composants échoue et tu veux comprendre pourquoi.",
+      "en": "Your component deployment fails and you want to understand why."
+    },
+    "not_for": {
+      "fr": "Le CLI lui-même ne marche pas : le skill de dépannage du CLI vient d'abord.",
+      "en": "The CLI itself does not work: the CLI troubleshooting skill comes first."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de Webflow : skills/troubleshoot-deploy",
+      "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/troubleshoot-deploy"
+    },
+    "contains": [
+      {
+        "fr": "Classer l'erreur : connexion, droits, module, syntaxe.",
+        "en": "Sorting the error: login, permissions, module, syntax."
+      },
+      {
+        "fr": "Proposer la correction adaptée.",
+        "en": "Proposing the matching fix."
+      },
+      {
+        "fr": "Relancer le déploiement après correction.",
+        "en": "Rerunning the deployment after the fix."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il couvre les erreurs courantes, pas tous les cas.",
+        "en": "It covers common errors, not every case."
+      },
+      {
+        "fr": "Il lance des commandes du CLI sur ta machine.",
+        "en": "It runs CLI commands on your machine."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Une erreur de droits",
+          "en": "A permissions error"
+        },
+        "ask": {
+          "fr": "Mon déploiement dit que je n'ai pas les droits, que faire ?",
+          "en": "My deployment says I lack permissions, what now?"
+        },
+        "gain": {
+          "fr": "Une cause nommée.",
+          "en": "A named cause."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "search"
+      },
+      {
+        "title": {
+          "fr": "Un module introuvable",
+          "en": "A missing module"
+        },
+        "ask": {
+          "fr": "Le déploiement échoue avec un module introuvable.",
+          "en": "The deployment fails with a missing module."
+        },
+        "gain": {
+          "fr": "Un déploiement qui repart.",
+          "en": "A deployment that runs again."
+        },
+        "source": "https://developers.webflow.com/mcp/reference/skills",
+        "icon": "data"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Donne l'erreur entière",
+          "en": "Give the whole error"
+        },
+        "fr": "Les premières lignes ne suffisent pas : colle tout le message.",
+        "en": "The first lines are not enough: paste the whole message.",
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/troubleshoot-deploy",
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Le même échec revient ?",
+          "en": "The same failure comes back?"
+        },
+        "fr": "Une cause cachée peut rester après une première correction.",
+        "en": "A hidden cause can remain after a first fix.",
+        "workaround": {
+          "fr": "Relance en mode détaillé et colle le nouveau message.",
+          "en": "Rerun in verbose mode and paste the new message."
+        },
+        "source": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/troubleshoot-deploy",
+        "icon": "limit"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Webflow : skills",
+        "url": "https://developers.webflow.com/mcp/reference/skills"
+      },
+      {
+        "label": "Webflow : dépôt du skill",
+        "url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/troubleshoot-deploy"
+      }
+    ],
+    "intro": {
+      "fr": "Un skill, c'est une marche à suivre que ton assistant applique à ta place. Celui-ci vient de Webflow. Il t'aide à lire les erreurs de déploiement.",
+      "en": "A skill is a procedure your assistant follows for you. This one comes from Webflow. It helps you read deployment errors."
+    },
+    "tagline": {
+      "fr": "Une erreur, une cause, une correction.",
+      "en": "An error, a cause, a fix."
+    },
+    "without": {
+      "fr": "tu déchiffres le message seul.",
+      "en": "you decipher the message alone."
+    },
+    "with": {
+      "fr": "l'assistant le rattache à une cause.",
+      "en": "the assistant ties it to a cause."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Webflow",
+        "en": "Published by Webflow"
+      },
+      {
+        "fr": "Il faut le CLI Webflow et un outil de code",
+        "en": "Needs the Webflow CLI and a coding tool"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il classe l'erreur par catégorie.",
+      "en": "It sorts the error by category."
+    },
+    {
+      "fr": "Il propose la correction adaptée.",
+      "en": "It proposes the matching fix."
+    },
+    {
+      "fr": "Il relance le déploiement après correction.",
+      "en": "It reruns the deployment after the fix."
+    }
   ]
 }

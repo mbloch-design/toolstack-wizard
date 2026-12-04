@@ -1,0 +1,86 @@
+{
+  "mcp": {
+    "notion-mcp": {
+      "fr": "Demande « résume mes notes de Dupont » : Claude les lit dans Notion.",
+      "en": "Ask “summarise my Dupont notes”: Claude reads them in Notion."
+    },
+    "stripe-mcp": {
+      "fr": "Demande « mes factures impayées » : Claude les liste dans Stripe.",
+      "en": "Ask “my unpaid invoices”: Claude lists them in Stripe."
+    },
+    "slack-mcp": {
+      "fr": "Demande « les messages de Dupont hier » : Claude les lit dans Slack.",
+      "en": "Ask “Dupont's messages yesterday”: Claude reads them in Slack."
+    },
+    "canva-mcp": {
+      "fr": "Demande « une couverture pour Dupont » : Claude la crée dans Canva.",
+      "en": "Ask “a cover for Dupont”: Claude creates it in Canva."
+    },
+    "hubspot-mcp": {
+      "fr": "Demande « note le résumé de mon appel » : Claude l'ajoute à HubSpot.",
+      "en": "Ask “note the summary of my call”: Claude adds it to HubSpot."
+    },
+    "google-analytics-mcp": {
+      "fr": "Demande « le trafic de mon site en octobre » : Claude lit Analytics.",
+      "en": "Ask “my site traffic in October”: Claude reads Analytics."
+    }
+  },
+  "skills": {
+    "docx": {
+      "fr": "Demande « une proposition pour Dupont » : Claude te rend un Word.",
+      "en": "Ask “a proposal for Dupont”: Claude hands you a Word file."
+    },
+    "pptx": {
+      "fr": "Demande « un pitch pour Martin » : Claude te rend un PowerPoint.",
+      "en": "Ask “a pitch for Martin”: Claude hands you a PowerPoint."
+    },
+    "xlsx": {
+      "fr": "Demande « un suivi de mes factures » : Claude te rend un Excel.",
+      "en": "Ask “an invoice tracker”: Claude hands you an Excel file."
+    },
+    "notion-skills": {
+      "fr": "Demande « le compte rendu de lundi » : Claude suit ta page Notion.",
+      "en": "Ask “Monday's meeting notes”: Claude follows your Notion page."
+    },
+    "stripe-best-practices": {
+      "fr": "Demande « vendre un abonnement » : Claude suit les règles de Stripe.",
+      "en": "Ask “sell a subscription”: Claude follows Stripe's rules."
+    },
+    "webflow-safe-publish": {
+      "fr": "Demande « prépare la mise en ligne » : Claude montre les changements.",
+      "en": "Ask “prepare the release”: Claude shows the changes."
+    },
+    "pdf": {
+      "fr": "Demande « fusionne ces trois PDF » : Claude te rend un seul PDF.",
+      "en": "Ask “merge these three PDFs”: Claude hands you a single PDF."
+    },
+    "theme-factory": {
+      "fr": "Demande « mets ce document aux couleurs de Dupont » : Claude applique un thème.",
+      "en": "Ask “put this document in Dupont's colours”: Claude applies a theme."
+    },
+    "seo-audit": {
+      "fr": "Demande « audite le référencement de mon site » : Claude te rend un rapport.",
+      "en": "Ask “audit my site's SEO”: Claude hands you a report."
+    },
+    "design-critique": {
+      "fr": "Demande « un avis sur cette maquette » : Claude te rend une critique.",
+      "en": "Ask “feedback on this mock-up”: Claude hands you a critique."
+    },
+    "status-report": {
+      "fr": "Demande « le point d'avancement pour Dupont » : Claude te rend un compte rendu.",
+      "en": "Ask “the progress report for Dupont”: Claude hands you a status report."
+    },
+    "canva-create-flyer": {
+      "fr": "Demande « un flyer pour mon événement » : Claude le crée dans Canva.",
+      "en": "Ask “a flyer for my event”: Claude creates it in Canva."
+    },
+    "canva-resize-for-social-media": {
+      "fr": "Demande « ce visuel pour tous mes réseaux » : Claude le décline dans Canva.",
+      "en": "Ask “this visual for all my networks”: Claude resizes it in Canva."
+    },
+    "notion-knowledge-capture": {
+      "fr": "Demande « le compte rendu de lundi » : Claude le range dans Notion.",
+      "en": "Ask “Monday's meeting notes”: Claude files them in Notion."
+    }
+  }
+}

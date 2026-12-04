@@ -1,0 +1,76 @@
+{
+  "slug": "canva-resize-for-social-media",
+  "name": "canva-resize-for-social-media",
+  "publisher": "Canva",
+  "official": true,
+  "repo_url": "https://github.com/canva-sdks/canva-skills",
+  "skill_md_url": "https://raw.githubusercontent.com/canva-sdks/canva-skills/main/plugins/canva/skills/canva-resize-for-social-media/SKILL.md",
+  "skill_md_http": 200,
+  "license": "Apache-2.0",
+  "license_source": "licence du dépôt (API GitHub)",
+  "last_commit": "2026-11-20",
+  "works_with": [
+    "Claude Code",
+    "Antigravity"
+  ],
+  "install": [
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin marketplace add canva-sdks/canva-skills"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin install canva@canva-skills"
+    }
+  ],
+  "task": "réseaux sociaux",
+  "audience": "graphiste",
+  "relevance": 4,
+  "fit_note": "Décline un visuel dans les formats de chaque réseau ; supprime une tâche répétitive et peu valorisée.",
+  "sources": [
+    {
+      "url": "https://github.com/canva-sdks/canva-skills/blob/main/plugins/canva/skills/canva-resize-for-social-media/SKILL.md",
+      "consulted": "2026-11-26"
+    },
+    {
+      "url": "https://github.com/canva-sdks/canva-skills",
+      "consulted": "2026-11-26"
+    }
+  ],
+  "verified_on": "2026-11-26",
+  "claude_ai_install": {
+    "installable": true,
+    "note": "Oui avec le connecteur Canva connecté dans Claude ; ZIP importé dans Customize > Skills.",
+    "sources": [
+      "https://support.claude.com/en/articles/12512180-using-skills-in-claude",
+      "https://github.com/canva-sdks/canva-skills"
+    ]
+  },
+  "fr_fit": "ok",
+  "fr_fit_note": "Aucune hypothèse locale.",
+  "safety": {
+    "level": "Sûr",
+    "score": 100,
+    "grade": "A",
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "scripts_in_skill_md": [],
+    "packages": [],
+    "network_in_skill_md": [],
+    "folder_scan": {
+      "files": 2,
+      "code_files": [],
+      "network_in_code": [],
+      "risky_calls": [],
+      "outside_references": [],
+      "allowed_tools": null
+    },
+    "checked_on": "2026-11-26",
+    "tool": "scripts/analyze-skill.mjs + scan du dossier"
+  },
+  "status": "integrated:research/skills/canva-resize-for-social-media.json"
+}
