@@ -21,10 +21,12 @@ import {
   RefreshCw,
   ShieldAlert,
   Users,
+  MessageSquare,
 } from "@/lib/icons";
 import { CatalogDraftSession } from "./catalogDraftSession";
 import { CatalogEditor } from "./CatalogEditor";
 import { AccountDetailPanel } from "./AccountDetailPanel";
+import { ReviewsModeration } from "./ReviewsModeration";
 import {
   BackofficeOverview,
   OverviewMetrics,
@@ -32,7 +34,7 @@ import {
 } from "./BackofficeOverview";
 import { accessDenied, date, tradeLabel } from "./backofficeDisplay";
 
-type View = "overview" | "users" | "stacks" | "usage" | "sources" | "catalog";
+type View = "overview" | "users" | "stacks" | "reviews" | "usage" | "sources" | "catalog";
 export function AccountsDashboard({
   initialView = "users",
   catalogSession: suppliedSession,
@@ -237,6 +239,7 @@ export function AccountsDashboard({
       icon: Layers3,
     },
     { id: "catalog" as const, label: t("Fiches", "Records"), icon: FileText },
+    { id: "reviews" as const, label: t("Avis des membres", "Member reviews"), icon: MessageSquare },
     {
       id: "usage" as const,
       label: t("Usage du site", "Site usage"),
@@ -255,8 +258,10 @@ export function AccountsDashboard({
     usage: t("Usage du site", "Site usage"),
     sources: t("Données disponibles", "Available data"),
     catalog: t("Fiches du catalogue", "Catalogue records"),
+    reviews: t("Avis des membres", "Member reviews"),
   }[view];
   const description = {
+    reviews: t("Les derniers avis laissés sur les fiches. Masquer un avis le retire de la fiche et de la moyenne.", "The latest reviews left on the sheets. Hiding one removes it from the sheet and the average."),
     catalog: t("Modifiez les fiches et publiez toutes vos modifications ensemble.", "Edit records and publish all your changes together."),
     overview: t(
       "Qui s’inscrit, ce qui est sauvegardé et les outils qui intéressent vos utilisateurs.",
@@ -330,7 +335,8 @@ export function AccountsDashboard({
       </nav>}
       <div className="bo-content">
         {navigationError && <p role="alert">{t("Enregistrez ou abandonnez les modifications de la fiche avant de quitter cet écran.", "Save or discard your record edits before leaving this screen.")}</p>}
-        {view !== "catalog" && <BackofficePageHeading title={title} description={description} action={view === "usage" || view === "sources" ? undefined : <Button icon={<RefreshCw size={16} />} onClick={() => { setOverview(null); setReload((value) => value + 1); }} disabled={loading}>{t("Actualiser", "Refresh")}</Button>} />}
+        {view !== "catalog" && <BackofficePageHeading title={title} description={description} action={view === "usage" || view === "sources" || view === "reviews" ? undefined : <Button icon={<RefreshCw size={16} />} onClick={() => { setOverview(null); setReload((value) => value + 1); }} disabled={loading}>{t("Actualiser", "Refresh")}</Button>} />}
+        {view === "reviews" && <ReviewsModeration />}
         {view === "catalog" && <CatalogEditor onReauthenticate={onCatalogReauthenticate} session={catalogSession} onDirtyChange={setCatalogDirty} />}
         {(view === "overview" || view === "stacks") &&
           (overviewError ? (

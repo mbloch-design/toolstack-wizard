@@ -1,0 +1,20 @@
+{
+  "agent": {
+    "mcp": "official",
+    "verified_on": "2026-11-16",
+    "sources": [
+      {
+        "label": "Buffer — Buffer MCP Server",
+        "url": "https://buffer.com/mcp"
+      }
+    ],
+    "servers": [
+      {
+        "name": "Buffer MCP",
+        "access": "read_write",
+        "plan": "all",
+        "docs_url": "https://buffer.com/mcp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "agent": {
+    "mcp": "official",
+    "verified_on": "2026-11-16",
+    "sources": [
+      {
+        "label": "Shopify Help Center — Building and managing your store with third-party AI tools",
+        "url": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools"
+      },
+      {
+        "label": "Shopify Help Center — Authorizing AI tool access to your store",
+        "url": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/authorizing-access"
+      }
+    ],
+    "servers": [
+      {
+        "name": "Intégrations Shopify pour assistants IA",
+        "access": "read_write",
+        "plan": "unknown",
+        "clients": [
+          "chatgpt",
+          "claude",
+          "gemini",
+          "grok",
+          "perplexity"
+        ],
+        "docs_url": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/authorizing-access"
+      }
+    ]
+  }
+}

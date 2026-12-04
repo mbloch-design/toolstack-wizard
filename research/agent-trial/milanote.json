@@ -1,0 +1,17 @@
+{
+  "agent": {
+    "mcp": "none",
+    "verified_on": "2026-11-16",
+    "sources": [
+      {
+        "label": "Milanote Help Center — recherche « MCP », aucun résultat",
+        "url": "https://help.milanote.com/en/?q=MCP"
+      },
+      {
+        "label": "Milanote — vote sur les fonctionnalités à venir (serveur MCP demandé, non livré)",
+        "url": "https://poll.milanote.com/c/76-affiliate-programme"
+      }
+    ],
+    "servers": []
+  }
+}

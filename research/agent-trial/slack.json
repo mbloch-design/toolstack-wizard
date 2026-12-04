@@ -1,0 +1,33 @@
+{
+  "agent": {
+    "mcp": "official",
+    "verified_on": "2026-11-16",
+    "sources": [
+      {
+        "label": "Slack Developer Docs — Slack MCP server overview",
+        "url": "https://docs.slack.dev/ai/slack-mcp-server/"
+      },
+      {
+        "label": "Slack Developer Docs — Announcing the Slack MCP server",
+        "url": "https://docs.slack.dev/changelog/2026/02/17/slack-mcp/"
+      }
+    ],
+    "servers": [
+      {
+        "name": "Slack MCP server",
+        "transport": "remote",
+        "auth": [
+          "oauth"
+        ],
+        "access": "read_write",
+        "plan": "unknown",
+        "clients": [
+          "claude",
+          "cursor",
+          "perplexity"
+        ],
+        "docs_url": "https://docs.slack.dev/ai/slack-mcp-server/"
+      }
+    ]
+  }
+}

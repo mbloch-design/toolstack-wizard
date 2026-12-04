@@ -58,6 +58,12 @@ Ces quatre migrations ont été appliquées au projet ToolTrim le 23 octobre 202
 
 Le garde de suppression conserve les contributions historiques. Un compte lié à des contributions reçoit une erreur explicite et reste protégé pour reprise ; aucune cascade improvisée. L'ancienne Edge Function `delete-account` est dormante et répond 410 dans la source : ne pas la déployer comme contournement.
 
+### Avis des membres : migration du 4 décembre 2026
+
+[20261204100000_item_reviews.sql](../supabase/migrations/20261204100000_item_reviews.sql) ajoute la table `item_reviews` (une note de 1 à 5 et un texte, un avis par compte et par fiche outil, skill ou MCP) et ses fonctions, exécutables par `service_role` seulement. Additive : aucune table existante n'est modifiée ; un compte supprimé emporte ses avis. À appliquer après accord, sauvegarde faite, comme les migrations ci-dessus ; retour arrière : [rollback/20261204100000_item_reviews.sql](../supabase/rollback/20261204100000_item_reviews.sql) (détruit les avis : les sauvegarder avant). `npm run test:reviews:db` vérifie la migration, les permissions et le retour arrière sur PGlite.
+
+L'API `/api/reviews` n'est pas une fonction Vercel de plus (le Hobby plafonne à 12 et le dépôt en compte 12) : `vercel.json` la réécrit vers `/api/account-profile?resource=reviews`, qui délègue à `api/_reviews.ts`. Lecture publique (cache partagé de 60 s), écriture avec session, modération réservée à `BACKOFFICE_ADMIN_EMAILS` (onglet « Avis des membres » du back-office). Tant que la migration n'est pas appliquée, le bloc des fiches affiche « Les avis ne sont pas disponibles pour le moment. »
+
 `npm run test:accounts:db` exécute migration, assertions SQL et rollback sur PGlite PostgreSQL 18.6. Le contrôleur a aussi exécuté le même SQL sur PostgreSQL 17.5 embarqué. Ces preuves ne couvrent pas GoTrue, PostgREST, les conseillers Supabase ou deux connexions SQL indépendantes.
 
 ### Usage, métier et tarif journalier : migrations du 23 octobre 2026

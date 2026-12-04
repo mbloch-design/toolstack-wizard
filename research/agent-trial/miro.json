@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "mcp": "official",
+    "verified_on": "2026-11-16",
+    "sources": [
+      {
+        "label": "Miro Developers — MCP Server FAQ",
+        "url": "https://developers.miro.com/docs/miro-mcp-server-frequently-asked-questions"
+      },
+      {
+        "label": "Miro Developers — Miro's MCP Server",
+        "url": "https://developers.miro.com/docs/miro-mcp"
+      }
+    ],
+    "servers": [
+      {
+        "name": "Miro MCP Server",
+        "transport": "remote",
+        "auth": [
+          "oauth"
+        ],
+        "access": "read_write",
+        "plan": "all",
+        "plan_note": "Tous les forfaits. Sur Enterprise, désactivé par défaut jusqu'à activation par un administrateur.",
+        "plan_note_en": "All plans. On Enterprise, off by default until an admin turns it on.",
+        "docs_url": "https://developers.miro.com/docs/connecting-to-miro-mcp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "agent": {
+    "mcp": "official",
+    "verified_on": "2026-11-16",
+    "sources": [
+      {
+        "label": "Tally Developer Docs — MCP server",
+        "url": "https://developers.tally.so/api-reference/mcp"
+      },
+      {
+        "label": "Tally Help — Tally MCP Server",
+        "url": "https://tally.so/help/mcp"
+      }
+    ],
+    "servers": [
+      {
+        "name": "Tally MCP server (bêta)",
+        "transport": "remote",
+        "auth": [
+          "oauth",
+          "key"
+        ],
+        "access": "read_write",
+        "plan": "all",
+        "docs_url": "https://developers.tally.so/api-reference/mcp"
+      }
+    ]
+  }
+}

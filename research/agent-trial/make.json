@@ -1,0 +1,27 @@
+{
+  "agent": {
+    "mcp": "official",
+    "verified_on": "2026-11-16",
+    "sources": [
+      {
+        "label": "Make Help Center — Make MCP server",
+        "url": "https://help.make.com/make-mcp-server"
+      }
+    ],
+    "servers": [
+      {
+        "name": "Make MCP server",
+        "transport": "remote",
+        "auth": [
+          "oauth",
+          "key"
+        ],
+        "access": "read_write",
+        "plan": "all",
+        "plan_note": "Lancer des scénarios : tous les forfaits. Modifier les scénarios (portées de gestion) : forfaits payants.",
+        "plan_note_en": "Running scenarios: every plan. Editing scenarios (management scopes): paid plans.",
+        "docs_url": "https://help.make.com/make-mcp-server"
+      }
+    ]
+  }
+}

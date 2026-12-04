@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "mcp": "official",
+    "verified_on": "2026-11-16",
+    "sources": [
+      {
+        "label": "ClickUp Help — What is ClickUp MCP?",
+        "url": "https://help.clickup.com/hc/en-us/articles/33335772678423-What-is-ClickUp-MCP"
+      },
+      {
+        "label": "ClickUp Developer — ClickUp's MCP Server",
+        "url": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server"
+      }
+    ],
+    "servers": [
+      {
+        "name": "ClickUp MCP Server",
+        "transport": "remote",
+        "auth": [
+          "oauth"
+        ],
+        "access": "read_write",
+        "plan": "all",
+        "plan_note": "Tous les forfaits, y compris Free Forever, avec un plafond d'appels par 24 h : 100 sur Free Forever, jusqu'à 5 000 sur Enterprise.",
+        "plan_note_en": "Every plan, including Free Forever, with a 24-hour call cap: 100 on Free Forever, up to 5,000 on Enterprise.",
+        "docs_url": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server"
+      }
+    ]
+  }
+}

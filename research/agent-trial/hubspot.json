@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "mcp": "official",
+    "verified_on": "2026-11-16",
+    "sources": [
+      {
+        "label": "HubSpot Developers — Integrate AI tools with the HubSpot MCP server",
+        "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server"
+      },
+      {
+        "label": "HubSpot Developers — Remote HubSpot MCP server is now generally available",
+        "url": "https://developers.hubspot.com/changelog/remote-hubspot-mcp-server-is-now-generally-available"
+      }
+    ],
+    "servers": [
+      {
+        "name": "HubSpot MCP server",
+        "transport": "remote",
+        "auth": [
+          "oauth"
+        ],
+        "access": "read_write",
+        "plan": "all",
+        "plan_note": "Utilisable avec les outils gratuits ; certains outils exigent Marketing Hub ou Revenue Hub Professional ou Enterprise.",
+        "plan_note_en": "Works with free tools; some tools require Marketing Hub or Revenue Hub Professional or Enterprise.",
+        "docs_url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server"
+      }
+    ]
+  }
+}

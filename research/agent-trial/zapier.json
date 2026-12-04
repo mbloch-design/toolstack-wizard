@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "mcp": "official",
+    "verified_on": "2026-11-16",
+    "sources": [
+      {
+        "label": "Zapier Docs — Zapier MCP quickstart",
+        "url": "https://docs.zapier.com/mcp/get-started/quickstart"
+      },
+      {
+        "label": "Zapier Docs — Usage and billing",
+        "url": "https://docs.zapier.com/mcp/overview/usage"
+      }
+    ],
+    "servers": [
+      {
+        "name": "Zapier MCP",
+        "transport": "remote",
+        "auth": [
+          "key"
+        ],
+        "access": "read_write",
+        "plan": "all",
+        "plan_note": "Tous les comptes ; chaque appel réussi consomme deux tâches du forfait.",
+        "plan_note_en": "All accounts; each successful call uses two tasks from your plan.",
+        "docs_url": "https://docs.zapier.com/mcp/get-started/quickstart"
+      }
+    ]
+  }
+}

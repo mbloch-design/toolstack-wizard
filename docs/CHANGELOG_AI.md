@@ -1,3 +1,12 @@
+## 2026-12-04 · Comptes · Avis des membres sur les fiches outils, skills et MCP (PR 22, branche `claude/project-thread-zn29m4`)
+
+- Demande de Michael : une note sur 5 et un texte, comme une « note communautaire », sur les fiches outils, skills et MCP ; connexion obligatoire pour écrire ; briques existantes. Repose sur les comptes Supabase déjà en ligne (Google et GitHub vérifiés sur tooltrim.com le 04/12) ; aucun service ajouté.
+- Base : `supabase/migrations/20261204100000_item_reviews.sql` (table `item_reviews`, un avis par compte et par fiche, masquage, fonctions `service_role` seulement, suppression du compte en cascade), retour arrière et `npm run test:reviews:db` (PGlite, étape CI ajoutée). Migration appliquée par Michael dans Supabase le 04/12.
+- API : `/api/reviews` réécrit vers `/api/account-profile?resource=reviews` (Hobby : 12 fonctions au plus, le dépôt en a 12), logique dans `api/_reviews.ts`, règles partagées dans `src/lib/itemReviews.ts` ; `tests/api/reviews.test.ts` (34 cas).
+- Site : composant `src/ds/Reviews` (stories « Fiche outil / Avis des membres », à valider), `ItemReviewsSection` sous « Notre avis » sur la fiche outil et avant « D'autres… » sur les fiches agents, chargé à l'approche du bloc ; écrire ouvre la connexion ; retour après connexion autorisé vers `/mcp`, `/skills`, `/agents`. Back-office : onglet « Avis des membres » pour masquer ou rétablir.
+- Le bloc ne s'écrit pas dans les pages pré-générées (rendu seulement à l'approche, côté navigateur) : rendu au chargement, il ajoutait ~1,5 Kio à chaque fiche et la CI (comptes activés) mesurait 874,3 MiB, au-delà du plafond. Corrigé : 852,9 MiB en local avec `VITE_STACK_ACCOUNT_ENABLED=true`. Comptes éteints, le build passe de 855,9 à 856,3 MiB (composant et styles dans les fichiers partagés) : plafond relevé à 858,5 MiB.
+- À distinguer de l'avis éditorial (« Notre avis », `card`).
+
 ## 2026-12-04 · Roadmap · état des jalons de l'axe agents
 
 - `docs/ROADMAP.md` : R1, R2 et R4 marqués publiés sur `main` (PR #14 fusionnée le 04/12/2026), ligne « Axe agents et MCP » du suivi réécrite, R3 désigné comme prochaine étape.

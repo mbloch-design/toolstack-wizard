@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "mcp": "official",
+    "verified_on": "2026-11-16",
+    "sources": [
+      {
+        "label": "Webflow Help Center — Webflow MCP server overview",
+        "url": "https://help.webflow.com/hc/en-us/articles/52536562285203-Webflow-MCP-server-overview"
+      },
+      {
+        "label": "Webflow Developers — MCP getting started",
+        "url": "https://developers.webflow.com/mcp/reference/getting-started"
+      }
+    ],
+    "servers": [
+      {
+        "name": "Webflow MCP server",
+        "transport": "remote",
+        "auth": [
+          "oauth"
+        ],
+        "access": "read_write",
+        "plan": "all",
+        "plan_note": "Tous les forfaits de site, y compris Starter gratuit. Gestion des accès au Workspace : Workspace Enterprise.",
+        "plan_note_en": "All Site plans, including the free Starter plan. Workspace access management: Enterprise Workspace.",
+        "docs_url": "https://help.webflow.com/hc/en-us/articles/52536616701971-Connect-your-AI-tools-to-the-Webflow-MCP-server"
+      }
+    ]
+  }
+}

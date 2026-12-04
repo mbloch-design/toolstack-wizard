@@ -1,0 +1,29 @@
+{
+  "agent": {
+    "mcp": "official",
+    "verified_on": "2026-11-16",
+    "sources": [
+      {
+        "label": "Airtable Developers — MCP server overview",
+        "url": "https://airtable.com/developers/agents/mcp/getting-started"
+      },
+      {
+        "label": "Airtable Support — Using the Airtable MCP server",
+        "url": "https://support.airtable.com/docs/using-the-airtable-mcp-server"
+      }
+    ],
+    "servers": [
+      {
+        "name": "Airtable MCP server",
+        "transport": "remote",
+        "auth": [
+          "oauth",
+          "key"
+        ],
+        "access": "read_write",
+        "plan": "all",
+        "docs_url": "https://airtable.com/developers/agents/mcp/getting-started"
+      }
+    ]
+  }
+}
