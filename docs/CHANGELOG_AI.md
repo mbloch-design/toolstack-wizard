@@ -21,6 +21,7 @@
 ## 2026-12-04 · Roadmap · état des jalons de l'axe agents
 
 - `docs/ROADMAP.md` : R1, R2 et R4 marqués publiés sur `main` (PR #14 fusionnée le 04/12/2026), ligne « Axe agents et MCP » du suivi réécrite, R3 désigné comme prochaine étape.
+- Mise à jour du même jour : R3 marqué fait (PR #20 fusionnée), R5 outillé (PR #21).
 - Les lots du tableau de suivi R3/R7 et R5/R6 deviennent « Ma stack R3/R7 » et « Ma stack R5/R6 », pour ne plus se confondre avec les R1 à R6 de l'axe agents.
 
 ## 2026-12-02 · Axe MCP · R4 : les fiches skills et MCP sur un seul modèle, avec garde-fous (branche `claude/r4-skills-676f97`, non poussée)

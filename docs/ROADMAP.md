@@ -28,7 +28,7 @@ Elles valent pour tous les chantiers (décidées avec Michael le 02/12/2026 : le
 
 | Chantier | Ce qui reste (état au dernier relevé daté) |
 |---|---|
-| Axe agents et MCP | R1, R2 et R4 publiés sur `main` (04/12/2026 : PR #14, rubrique « Outils pour l'IA », 19 fiches MCP, skills, guide `/agents/start`). Prochaine étape : **R3**, faire circuler l'avis sur les fiches outils et les index. Puis R5 (fraîcheur et mesure) et R6 (illustrations, décision de Michael). Voir [la feuille de route R1–R6](#suite-agents). S2 et S3 ci-dessous. |
+| Axe agents et MCP | R1, R2, R3 et R4 publiés sur `main` (04/12/2026 : PR #14 pour la rubrique « Outils pour l'IA », les 19 fiches MCP, les skills et le guide `/agents/start` ; PR #20 pour l'avis court sur les cartes serveur). R5 : outillage de fraîcheur et de mesure livré (PR #21), photo de départ à prendre. Reste R6 (illustrations, décision de Michael). Voir [la feuille de route R1–R6](#suite-agents). S2 et S3 ci-dessous. |
 | Comptes (Livraison A) | Derrière des flags désactivés ; points ouverts avant activation dans [Livraison A](#livraison-a). |
 | Ma stack R3/R7 — Architecture et chargement catalogue | Validés localement au 17/10, publication en attente à reconfirmer : contrôler parcours, requêtes, compression et cache CDN en production après publication. [Mesures et retour arrière](PROJECTION_INDEX_NAVIGATEUR_2026-10-08.md#r7-compact-2026-10-17). |
 | R9 — Instrumentation et essais utilisateurs | Événements acceptés par GA4 ; visibilité dans les rapports et exploitation de l'entonnoir à vérifier. Essais réels reportés par le propriétaire, protocole prêt ([R9](R9_RECETTE_UTILISATEURS.md)). |
@@ -57,7 +57,7 @@ Retour de Michael : les fiches restaient un mode d'emploi (« trop annuaire »).
 
 ### Feuille de route après les fiches MCP (19/11/2026)
 
-Ordre recommandé (R1, R2 et R4 faits au 04/12/2026 ; reste R3, puis R5 et R6) : R1 puis R2 dans la foulée (ils transforment le travail fait en trafic), R3 et R4 en sessions séparées, R5 en continu. Chaque étape a son brief autonome : une session d'exécution le suit sans relire l'historique. Les points marqués **[Michael]** attendent sa décision.
+Ordre recommandé (R1 à R4 faits au 04/12/2026, R5 outillé ; reste R6) : R1 puis R2 dans la foulée (ils transforment le travail fait en trafic), R3 et R4 en sessions séparées, R5 en continu. Chaque étape a son brief autonome : une session d'exécution le suit sans relire l'historique. Les points marqués **[Michael]** attendent sa décision.
 
 #### R1 — Mettre en ligne (priorité 1)
 
@@ -83,7 +83,7 @@ Ordre recommandé (R1, R2 et R4 faits au 04/12/2026 ; reste R3, puis R5 et R6) :
 
 #### R3 — Faire circuler l'avis sur le site
 
-**Prochaine étape (04/12/2026)** : pas commencé.
+**Fait (04/12/2026, PR #20 fusionnée)** : le bloc « Assistant IA » des fiches outils et les rangées du hub disaient déjà l'avis ; les cartes des six serveurs recommandés de `/mcp` et `/agents` disent maintenant l'avis court (`card`) au lieu d'une demande d'exemple. Carte validée par Michael en Storybook le 04/12.
 
 **But** : l'avis se voit là où le free décide.
 1. Bloc « Assistant IA » des fiches outils (`src/data/agents/advice.json`, projeté par `scripts/project-agents.mjs`) : reprendre le verdict et la première situation (scène ou pastille), lien vers la fiche MCP.
@@ -145,7 +145,7 @@ Ordre recommandé (R1, R2 et R4 faits au 04/12/2026 ; reste R3, puis R5 et R6) :
 
 #### R5 — Entretenir et mesurer (continu)
 
-**État (04/12/2026, branche `claude/project-thread-lf1spo`)** : outillage en place, rien ne change à l'affichage (Michael, 04/12 : « Rien de plus, on est alertés », voir `DESIGN_DECISIONS.md`).
+**État (04/12/2026, PR #21, intégrée à `main`)** : outillage en place, rien ne change à l'affichage (Michael, 04/12 : « Rien de plus, on est alertés », voir `DESIGN_DECISIONS.md`).
 - **Date de relecture** : chaque `advice` de `research/mcp/*.json` porte `checked_on`, exigé par la garde et jamais antérieur à `verified_on`. Valeur de départ : `verified_on` (l'avis a été écrit sur les sources lues ce jour-là). La fiche continue d'afficher `verified_on`.
 - **Alerte** : `scripts/check-agent-freshness.mjs` (93 fiches : 24 serveurs et les skills qui ont un `advice`). Sans réseau, il liste les fiches relues il y a plus de 90 jours. Avec `--fetch`, il relit les pages citées, garde leur texte dans `research/freshness/` et dit les lignes apparues et disparues. Le workflow `agent-freshness.yml` le lance le 1er de chaque mois (ou à la main), pousse les nouveaux textes sur `fraicheur/AAAA-MM` et ouvre une issue avec le rapport. Le premier passage ne compare rien : il prend la photo de départ. Le conteneur cloud de Claude n'atteint pas les sites des éditeurs ; GitHub, oui.
 - **Mesure** : événement GA4 `copy_request` (`server_slug`, `situation` 1 à 3, `placement` `mcp_sheet` ou `tool_page`, `tool_slug` sur la page outil), envoyé seulement avec le consentement (`trackEvent`). Les composants du système reçoivent un rappel `onCopied`/`onCopyRequest`, la page mesure. Relevé à faire début janvier 2027 : réécrire les situations jamais copiées.
