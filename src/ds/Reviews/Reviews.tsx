@@ -19,23 +19,21 @@ const STARS = [1, 2, 3, 4, 5] as const;
 
 function Stars({ value, size = "s" }: { value: number; size?: "s" | "m" }) {
   const full = Math.round(value);
+  // The one accent: ToolTrim blue on the sheet's note only; each review's stars stay in ink.
+  const on = size === "m" ? styles.starAccent : styles.starOn;
   return (
     <span className={styles.stars} aria-hidden="true">
       {STARS.map((star) => star <= full
-        ? <StarSolid key={star} className={`${size === "m" ? styles.starM : styles.starS} ${styles.starOn}`} />
+        ? <StarSolid key={star} className={`${size === "m" ? styles.starM : styles.starS} ${on}`} />
         : <Star key={star} className={`${size === "m" ? styles.starM : styles.starS} ${styles.starOff}`} />)}
     </span>
   );
 }
 
-/** A member without a photo gets a pastel of the palette, always the same for the same name. */
-const AVATAR_TONES = ["sky-soft", "mint-soft", "coral-soft", "pink-soft", "butter-soft", "blue-soft"] as const;
-const toneOf = (name: string) => AVATAR_TONES[[...name].reduce((sum, char) => sum + char.codePointAt(0)!, 0) % AVATAR_TONES.length];
-
 function Avatar({ name, url }: { name: string; url: string | null }) {
   const [broken, setBroken] = useState(false);
   if (url && !broken) return <img className={styles.avatar} src={url} alt="" width={40} height={40} loading="lazy" referrerPolicy="no-referrer" onError={() => setBroken(true)} />;
-  return <span className={styles.avatar} data-palette={toneOf(name)} aria-hidden="true">{[...name.trim()][0]?.toUpperCase() ?? "?"}</span>;
+  return <span className={styles.avatar} aria-hidden="true">{[...name.trim()][0]?.toUpperCase() ?? "?"}</span>;
 }
 
 function StarPicker({ value, onChange, lang, error }: { value: number; onChange: (value: number) => void; lang: ReviewLang; error?: string }) {
@@ -99,7 +97,7 @@ function ReviewItem({ review, lang, own, actions }: { review: ItemReview; lang: 
   const name = review.author.name ?? t("Membre ToolTrim", "ToolTrim member");
   const date = new Intl.DateTimeFormat(lang === "en" ? "en-GB" : "fr-FR", { day: "numeric", month: "long", year: "numeric" }).format(new Date(review.updatedAt));
   return (
-    <article className={styles.review} data-own={own || undefined} data-palette={own ? "butter-soft" : undefined} aria-label={t(`Avis de ${name}`, `Review by ${name}`)}>
+    <article className={styles.review} data-own={own || undefined} aria-label={t(`Avis de ${name}`, `Review by ${name}`)}>
       <Avatar name={name} url={review.author.avatarUrl} />
       <div className={styles.reviewMain}>
         <header className={styles.reviewHead}>
@@ -148,7 +146,7 @@ export default function Reviews({ lang, itemName, state, signedIn, mine = null, 
     <section className={styles.reviews} aria-labelledby={titleId} data-reviews={state.status}>
       <h2 id={titleId} className={styles.title}>{t("Avis des membres", "Member reviews")}</h2>
       <div className={styles.grid}>
-        <div className={styles.summary} data-palette="sky-soft" aria-live="polite">
+        <div className={styles.summary} aria-live="polite">
           <p className={styles.eyebrow}>{t("Note des membres", "Member rating")}</p>
           <p className={styles.average}>
             <span className={styles.figure}>{average === null ? "–" : number(average, 1)}</span>
@@ -161,7 +159,7 @@ export default function Reviews({ lang, itemName, state, signedIn, mine = null, 
               const value = data?.distribution[star as 1 | 2 | 3 | 4 | 5] ?? 0;
               return (
                 <li key={star} className={styles.bar}>
-                  <span className={styles.barLabel} aria-hidden="true">{star}<StarSolid className={`${styles.starS} ${styles.starOn}`} /></span>
+                  <span className={styles.barLabel} aria-hidden="true">{star}<StarSolid className={`${styles.starS} ${styles.starOff}`} /></span>
                   <span className={styles.track} aria-hidden="true"><span className={styles.fill} style={{ inlineSize: `${count ? (value / count) * 100 : 0}%` }} /></span>
                   <span className={styles.barCount}><span className={styles.visuallyHidden}>{t(`${star} étoile${star > 1 ? "s" : ""} : `, `${star} star${star > 1 ? "s" : ""}: `)}</span>{number(value)}</span>
                 </li>
@@ -189,7 +187,7 @@ export default function Reviews({ lang, itemName, state, signedIn, mine = null, 
 
           {state.status === "error" && <p className={styles.note} role="status">{t("Les avis ne sont pas disponibles pour le moment.", "Reviews are not available right now.")}</p>}
           {state.status === "ready" && count === 0 && !mine && !writing && (
-            <div className={styles.empty} data-palette="bone">
+            <div className={styles.empty}>
               <p className={styles.emptyTitle}>{t(`Sois le premier à donner ton avis sur ${itemName}.`, `Be the first to review ${itemName}.`)}</p>
               <p className={styles.note}>{t("Dis ce qui marche et ce qui pourrait être mieux.", "Say what works and what could be better.")}</p>
             </div>

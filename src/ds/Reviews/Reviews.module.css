@@ -1,8 +1,8 @@
 /* Avis des membres (04/12/2026): a white card like « Avec ton assistant », the system's resting shadow and tile radius.
    Two columns when both hold 280 (the note on the left, the reviews on the right), stacked on a narrow screen.
-   Colour (Michael, 04/12: « un peu de rythme, couleur ? c'est fade »): the palette of Ma stack, through data-palette.
-   The note on a sky tile with its bars in ToolTrim blue, the stars in butter, a pastel per member, one's own review on
-   butter. The palette's inks keep every word at AA (invariants). */
+   Colour (Michael, 04/12: « un peu de rythme, couleur ? » then, on the palette: « pas du tout les couleurs de ToolTrim,
+   des touches subtiles, l'esprit Apple »): the site's neutrals, the note on the system's grey tile, one accent only,
+   ToolTrim blue on the note's stars and the rating picker; a review's stars in ink. Rhythm from the figure, the bars that fill once, and a hairline between reviews. */
 .reviews {
   display: grid;
   gap: var(--tt-space-6);
@@ -37,7 +37,7 @@
   min-width: 0;
   padding: var(--tt-space-6);
   border-radius: var(--tt-r-card);
-  background: var(--pal-bg);
+  background: var(--tt-tile);
   color: var(--tt-ink);
 }
 
@@ -84,7 +84,11 @@
 }
 
 .starOn {
-  color: var(--tt-pal-butter);
+  color: var(--tt-ink);
+}
+
+.starAccent {
+  color: var(--tt-brand);
 }
 
 .starOff {
@@ -126,7 +130,7 @@
   display: block;
   height: 100%;
   border-radius: var(--tt-r-pill);
-  background: var(--tt-pal-blue);
+  background: var(--tt-ink);
   transform-origin: left center;
   animation: grow var(--tt-dur-reveal) var(--tt-ease) both;
 }
@@ -182,7 +186,7 @@
   gap: var(--tt-space-1);
   padding: var(--tt-space-5) var(--tt-space-6);
   border-radius: var(--tt-r-card);
-  background: var(--pal-bg);
+  background: var(--tt-tile);
 }
 
 .emptyTitle {
@@ -206,7 +210,7 @@
 .review[data-own] {
   padding: var(--tt-space-5);
   border-radius: var(--tt-r-card);
-  background: var(--pal-bg);
+  background: var(--tt-tile);
 }
 
 .avatar {
@@ -217,7 +221,7 @@
   place-items: center;
   object-fit: cover;
   border-radius: var(--tt-r-round);
-  background: var(--pal-bg, var(--tt-tile-2));
+  background: var(--tt-tile-2);
   color: var(--tt-ink);
 }
 
@@ -306,11 +310,11 @@
 }
 
 .pickerStar[data-on] {
-  color: var(--tt-pal-butter);
+  color: var(--tt-brand);
 }
 
 .pickerStar:hover {
-  color: var(--tt-pal-butter);
+  color: var(--tt-brand);
 }
 
 .pickerStar:active {
