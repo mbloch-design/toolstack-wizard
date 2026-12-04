@@ -134,10 +134,10 @@ test("mobile menu restores focus after Escape", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/fr/tools");
   // The shell's phone menu (11/11/2026): the last tab of the tab bar opens it from the bottom.
-  const trigger = page.locator("[data-shell-tabbar]").getByRole("button", { name: "Menu", exact: true });
+  const trigger = page.locator("[data-shell-tabbar]").getByRole("button", { name: "Plus", exact: true });
   await trigger.focus();
   await page.keyboard.press("Enter");
-  const dialog = page.getByRole("dialog", { name: "Menu", exact: true });
+  const dialog = page.getByRole("dialog", { name: "Plus", exact: true });
   await expect(dialog).toBeVisible();
   expect(await dialog.evaluate((el) => el.contains(document.activeElement))).toBe(true);
   await expectNoHighImpactViolations(page, "[data-drawer]");

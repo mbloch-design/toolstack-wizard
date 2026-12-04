@@ -61,7 +61,7 @@ for (const lang of ["fr", "en"] as const) {
       // On a phone the four entries are in the menu, under the parent.
       if (width === 390) test(`${name}: phone menu`, async ({ page }) => {
         await open(page);
-        await page.getByRole("button", { name: /^Menu$/ }).click();
+        await page.getByRole("button", { name: /^(Plus|More)$/ }).click();
         for (const entry of ["/agents", "/mcp", "/skills", "/agents/start"]) await expect(page.locator(`[role=dialog] a[href="/${lang}${entry}"]`).last()).toBeVisible();
       });
 

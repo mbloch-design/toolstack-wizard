@@ -1,11 +1,11 @@
-import { AGENT_NAV } from "@/lib/agentNav";
-import { useNavigate } from "react-router-dom";
+import { AGENT_NAV, currentAgentEntry, inAgentSection } from "@/lib/agentNav";
+import { useLocation, useNavigate } from "react-router-dom";
 import { Link } from "@/lib/routerLinks";
-import { Boxes, CirclePlus, Lightbulb, LogOut, Plug, Settings2, ShieldCheck } from "@/lib/icons";
+import { Boxes, ChevronLeft, ChevronRight, CirclePlus, Info, Lightbulb, LogOut, Mail, Plug, Settings2, ShieldCheck } from "@/lib/icons";
 import Button from "@/ds/Button/Button";
 import Segmented from "@/ds/Segmented/Segmented";
-import { forwardRef, useState } from "react";
-import { MenuButton, MenuGroup, MenuIdentity, MenuLink, MenuSetting, ShellMenu, type ShellLink, type ShellLinkProps } from "@/ds/Shell/Shell";
+import { forwardRef, useEffect, useRef, useState } from "react";
+import { MenuAccount, MenuButton, MenuFoot, MenuGroup, MenuIdentity, MenuLink, MenuSetting, MenuSettings, MenuSubNav, ShellMenu, type ShellLink, type ShellLinkProps } from "@/ds/Shell/Shell";
 import { UserRound } from "@/lib/icons";
 import AccountAvatar from "@/components/account/AccountAvatar";
 import { useLang } from "@/hooks/useLang";
@@ -36,39 +36,87 @@ export function useShellAccount() {
  * The menu on the right (11/11/2026): who you are or how to sign in, then the site's settings with their state
  * written out. On a phone it also carries the places the tab bar leaves out.
  */
-export default function ShellMenuBody({ languageHref, places = false, onDone }: { languageHref: string; places?: boolean; onDone: () => void }) {
+export default function ShellMenuBody({ languageHref, places = false, onDone, view: heldView, onViewChange }: { languageHref: string; places?: boolean; onDone: () => void;
+  /** Phone: the screen shown, held by the drawer so its title follows (« Plus », then « Réglages »). */
+  view?: "main" | "settings"; onViewChange?: (next: "main" | "settings") => void }) {
   const { t, lang, prefix } = useLang();
   const { currency, setCurrency } = useCurrency();
   const { theme, toggle: toggleTheme } = useTheme();
   const navigate = useNavigate();
   const experience = useAccountExperience();
   const who = useShellAccount();
+  // Phone: the menu's two screens, the main one and the account and settings behind one row (04/12/2026).
+  const [ownView, setOwnView] = useState<"main" | "settings">("main");
+  const view = heldView ?? ownView;
+  const setView = (next: "main" | "settings") => { setOwnView(next); onViewChange?.(next); };
+  const backRef = useRef<HTMLButtonElement>(null);
+  const rowRef = useRef<HTMLButtonElement>(null);
+  const firstRender = useRef(true);
+  useEffect(() => {
+    if (firstRender.current) { firstRender.current = false; return; }
+    (view === "settings" ? backRef : rowRef).current?.focus();
+  }, [view]);
+  const location = useLocation();
+  // Where the visitor is, relative to /:lang: the phone menu marks the place open now (04/12/2026).
+  const relPath = (location.pathname.startsWith(prefix) ? location.pathname.slice(prefix.length) : location.pathname).replace(/\/$/, "");
+  const agentEntry = currentAgentEntry(relPath);
+  const on = (path: string) => relPath === path || relPath.startsWith(`${path}/`);
+  const settings = <>
+    <MenuSetting name={t("Langue", "Language")}>
+      <Segmented label={t("Langue", "Language")} value={lang === "en" ? "en" : "fr"} onChange={(next) => { if (next !== lang) { onDone(); navigate(languageHref); } }}
+        options={[{ value: "fr" as const, label: "FR", ariaLabel: "Français" }, { value: "en" as const, label: "EN", ariaLabel: "English" }]} />
+    </MenuSetting>
+    <MenuSetting name={t("Devise", "Currency")}>
+      <Segmented label={t("Devise", "Currency")} value={currency} onChange={(next: Currency) => { if (next !== currency) trackEvent("currency_switch", { from: currency, to: next }); setCurrency(next); }}
+        options={[{ value: "EUR" as const, label: "€", ariaLabel: "Euro" }, { value: "USD" as const, label: "$", ariaLabel: t("Dollar américain", "US dollar") }, { value: "GBP" as const, label: "£", ariaLabel: t("Livre sterling", "Pound sterling") }]} />
+    </MenuSetting>
+    <MenuSetting name={t("Thème", "Theme")}>
+      <Segmented label={t("Thème", "Theme")} value={theme === "dark" ? "dark" : "light"} onChange={(next) => { if (next !== theme) toggleTheme(); }}
+        options={[{ value: "light" as const, label: t("Clair", "Light") }, { value: "dark" as const, label: t("Sombre", "Dark") }]} />
+    </MenuSetting>
+  </>;
+  const settingsSummary = [lang === "en" ? "English" : "Français", currency === "USD" ? "$" : currency === "GBP" ? "£" : "€", theme === "dark" ? t("Sombre", "Dark") : t("Clair", "Light")].join(" · ");
+  // Phone (04/12/2026, v3) : inspiré de la refonte mobile de ChatGPT du 19/11/2026 (son onglet « More »). Pas de doublon
+  // avec la barre du bas (Accueil, Outils, Comparatifs, Ma stack) ni avec la loupe du haut. Explorer d'abord, puis le
+  // compte et les réglages derrière une seule ligne qui ouvre un second écran ; au pied, en petit, ce qu'on fait rarement.
+  if (places && view === "settings") return <>
+    <MenuButton icon={<ChevronLeft />} onClick={() => setView("main")} focusRef={backRef}>{t("Plus", "More")}</MenuButton>
+    {who.kind === "user" && <MenuGroup><MenuIdentity name={who.name} detail={who.email !== who.name ? who.email : undefined} /></MenuGroup>}
+    <MenuSettings>{settings}</MenuSettings>
+    {who.kind === "user" && <MenuGroup dense>
+      <MenuLink link={RouterLink} to={accountPath(lang, "settings")} icon={<Settings2 />} onClick={onDone}>{t("Paramètres du compte", "Account settings")}</MenuLink>
+      {who.backoffice && <MenuLink link={RouterLink} to={`${prefix}/back-office`} icon={<ShieldCheck />} onClick={onDone}>{t("Back-office", "Back office")}</MenuLink>}
+      <MenuButton icon={<LogOut />} disabled={who.busy} onClick={() => { onDone(); experience.requestSignOut(); }}>{t("Me déconnecter", "Sign out")}</MenuButton>
+    </MenuGroup>}
+  </>;
+  if (places) return <>
+    <MenuGroup dense label={t("Explorer", "Explore")}>
+      <MenuLink link={RouterLink} to={`${prefix}/agents`} icon={<Plug />} onClick={onDone}>{t("Outils pour l'IA", "Tools for AI")}</MenuLink>
+      <MenuSubNav link={RouterLink} label={t("Outils pour l'IA", "Tools for AI")} onClick={onDone}
+        items={AGENT_NAV.map((entry) => ({ id: entry.id, label: t(entry.fr, entry.en), to: `${prefix}${entry.path}`, current: inAgentSection(relPath) && agentEntry === entry.id }))} />
+      <MenuLink link={RouterLink} to={`${prefix}/stacks`} icon={<Boxes />} onClick={onDone} current={on("/stacks")}>{t("Stacks", "Stacks")}</MenuLink>
+      <MenuLink link={RouterLink} to={`${prefix}/guides`} icon={<Lightbulb />} onClick={onDone} current={on("/guides") || on("/guide")}>{t("Guides", "Guides")}</MenuLink>
+    </MenuGroup>
+    <MenuGroup dense>
+      {who.kind === "guest" && <Button variant="primary" onClick={() => { onDone(); experience.openAuth("signin", `${prefix}/ma-stack`); }}>{who.expired ? t("Me reconnecter", "Sign in again") : t("Se connecter", "Sign in")}</Button>}
+      {who.kind === "user"
+        ? <MenuAccount avatar={<AccountAvatar ownerId={who.id} label={who.name} avatarUrl={who.avatarUrl} />} name={who.name}
+            detail={t("Compte et réglages", "Account and settings")} trail={<ChevronRight />} onClick={() => setView("settings")} focusRef={rowRef} />
+        : <MenuAccount avatar={<Settings2 />} name={t("Réglages", "Settings")} detail={settingsSummary} trail={<ChevronRight />} onClick={() => setView("settings")} focusRef={rowRef} />}
+    </MenuGroup>
+    <MenuFoot>
+      <MenuLink link={RouterLink} to={`${prefix}/submit`} icon={<CirclePlus />} onClick={onDone} current={on("/submit")}>{t("Soumettre un outil", "Submit a tool")}</MenuLink>
+      <MenuLink link={RouterLink} to={`${prefix}/about`} icon={<Info />} onClick={onDone} current={on("/about")}>{t("À propos", "About")}</MenuLink>
+      <MenuLink link={RouterLink} to={`${prefix}/contact`} icon={<Mail />} onClick={onDone} current={on("/contact")}>{t("Contact", "Contact")}</MenuLink>
+    </MenuFoot>
+  </>;
   return <>
     {who.kind === "user" && <MenuGroup><MenuIdentity name={who.name} detail={who.email !== who.name ? who.email : undefined} /></MenuGroup>}
     {who.kind === "guest" && <MenuGroup>
       <Button variant="primary" onClick={() => { onDone(); experience.openAuth("signin", `${prefix}/ma-stack`); }}>{who.expired ? t("Me reconnecter", "Sign in again") : t("Se connecter", "Sign in")}</Button>
     </MenuGroup>}
-    {places && <MenuGroup label={t("Explorer", "Explore")}>
-      {/* La section agents (S1, 16/11/2026), rattachée aux outils (18/11, étape 8d) : en tête du groupe, juste après Outils de la barre d'onglets. */}
-      <MenuLink link={RouterLink} to={`${prefix}/agents`} icon={<Plug />} onClick={onDone}>{t("Outils pour l'IA", "Tools for AI")}</MenuLink>
-      {AGENT_NAV.map((entry) => <MenuLink key={entry.id} sub link={RouterLink} to={`${prefix}${entry.path}`} icon={<span />} onClick={onDone}>{t(entry.fr, entry.en)}</MenuLink>)}
-      <MenuLink link={RouterLink} to={`${prefix}/stacks`} icon={<Boxes />} onClick={onDone}>{t("Stacks", "Stacks")}</MenuLink>
-      <MenuLink link={RouterLink} to={`${prefix}/guides`} icon={<Lightbulb />} onClick={onDone}>{t("Guides", "Guides")}</MenuLink>
-      <MenuLink link={RouterLink} to={`${prefix}/submit`} icon={<CirclePlus />} onClick={onDone}>{t("Soumettre un outil", "Submit a tool")}</MenuLink>
-    </MenuGroup>}
     <MenuGroup label={t("Réglages", "Settings")}>
-      <MenuSetting name={t("Langue", "Language")}>
-        <Segmented label={t("Langue", "Language")} value={lang === "en" ? "en" : "fr"} onChange={(next) => { if (next !== lang) { onDone(); navigate(languageHref); } }}
-          options={[{ value: "fr" as const, label: "FR", ariaLabel: "Français" }, { value: "en" as const, label: "EN", ariaLabel: "English" }]} />
-      </MenuSetting>
-      <MenuSetting name={t("Devise", "Currency")}>
-        <Segmented label={t("Devise", "Currency")} value={currency} onChange={(next: Currency) => { if (next !== currency) trackEvent("currency_switch", { from: currency, to: next }); setCurrency(next); }}
-          options={[{ value: "EUR" as const, label: "€", ariaLabel: "Euro" }, { value: "USD" as const, label: "$", ariaLabel: t("Dollar américain", "US dollar") }, { value: "GBP" as const, label: "£", ariaLabel: t("Livre sterling", "Pound sterling") }]} />
-      </MenuSetting>
-      <MenuSetting name={t("Thème", "Theme")}>
-        <Segmented label={t("Thème", "Theme")} value={theme === "dark" ? "dark" : "light"} onChange={(next) => { if (next !== theme) toggleTheme(); }}
-          options={[{ value: "light" as const, label: t("Clair", "Light") }, { value: "dark" as const, label: t("Sombre", "Dark") }]} />
-      </MenuSetting>
+      {settings}
     </MenuGroup>
     {who.kind === "user" && <MenuGroup>
       <MenuLink link={RouterLink} to={accountPath(lang, "settings")} icon={<Settings2 />} onClick={onDone}>{t("Paramètres du compte", "Account settings")}</MenuLink>

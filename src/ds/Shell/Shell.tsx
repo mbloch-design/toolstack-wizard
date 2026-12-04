@@ -1,4 +1,4 @@
-import { Fragment, forwardRef, useEffect, useRef, type ComponentType, type MouseEvent, type ReactElement, type ReactNode, type RefAttributes } from "react";
+import { Fragment, forwardRef, useEffect, useId, useRef, useState, type ComponentType, type MouseEvent, type ReactElement, type ReactNode, type Ref, type RefAttributes } from "react";
 import * as Popover from "@radix-ui/react-popover";
 import { PanelLeftClose, PanelLeftOpen, Search } from "@/lib/icons";
 import Tooltip from "../Tooltip/Tooltip";
@@ -19,6 +19,37 @@ const PlainLink: ShellLink = forwardRef<HTMLAnchorElement, ShellLinkProps>(funct
 /** Folded sidebar: the place's name shows in the system's tooltip, on the right, on hover or keyboard focus. */
 function Folded({ on, label, children }: { on: boolean; label: string; children: ReactElement }) {
   return on ? <Tooltip label={label} side="right">{children}</Tooltip> : children;
+}
+
+/**
+ * Folded sidebar, a place with its own pages (« Outils pour l'IA »): hover or keyboard focus opens a small floating
+ * menu beside the icon, its name then its pages (04/12/2026). Drawn in place (not in a portal), so Tab walks from the
+ * icon into the pages, then on to the next place; Escape closes it and gives the focus back to the icon.
+ */
+function Flyout({ on, label, items, link: Link, children }: { on: boolean; label: string; items?: SideSubItem[]; link: ShellLink; children: ReactElement }) {
+  const [open, setOpen] = useState(false);
+  const wrap = useRef<HTMLDivElement>(null);
+  const timer = useRef<number | undefined>(undefined);
+  const quiet = useRef(false);
+  const id = useId();
+  useEffect(() => () => window.clearTimeout(timer.current), []);
+  useEffect(() => { if (!on) setOpen(false); }, [on]);
+  if (!on || !items) return children;
+  const show = () => { window.clearTimeout(timer.current); if (quiet.current) { quiet.current = false; return; } setOpen(true); };
+  const hide = (delay: number) => { window.clearTimeout(timer.current); timer.current = window.setTimeout(() => setOpen(false), delay); };
+  return (
+    <div ref={wrap} className={styles.fly} onPointerEnter={show} onPointerLeave={() => hide(180)} onFocus={show}
+      onBlur={(event) => { if (!wrap.current?.contains(event.relatedTarget as Node | null)) hide(0); }}
+      onKeyDown={(event) => { if (event.key === "Escape" && open) { event.stopPropagation(); setOpen(false); quiet.current = true; wrap.current?.querySelector<HTMLElement>("a")?.focus(); } }}>
+      {children}
+      <div className={styles.flyPanel} hidden={!open} data-shell-flyout="">
+        <p className={styles.flyTitle} id={id}>{label}</p>
+        <ul className={styles.flyList} aria-labelledby={id}>
+          {items.map((child) => <li key={child.id}><Link to={child.to} className={styles.flyLink} aria-current={child.current ? "page" : undefined} onClick={() => setOpen(false)}>{child.label}</Link></li>)}
+        </ul>
+      </div>
+    </div>
+  );
 }
 
 /** A count that bumps when it changes (planche: « le compteur rebondit »). */
@@ -57,12 +88,12 @@ export function Sidebar({ link: Link = PlainLink, logo, mark, home, expanded, on
       {nav ?? <nav className={styles.nav} aria-label={label}>
         {items.map((item) => (
           <Fragment key={item.id}>
-            <Folded on={!expanded} label={item.label}><Link to={item.to} className={styles.sideLink} aria-current={item.current && !item.children ? "page" : undefined} data-section={item.section ? "" : undefined}
+            <Flyout on={!expanded && !!item.children} label={item.label} items={item.children} link={Link}><Folded on={!expanded && !item.children} label={item.label}><Link to={item.to} className={styles.sideLink} aria-current={item.current && !item.children ? "page" : undefined} data-section={item.section ? "" : undefined}
               aria-label={item.count ? `${item.label} · ${item.count}` : undefined}>
               <span className={styles.sideIcon} aria-hidden="true" data-stack-target={item.id === "stack" ? "" : undefined}>{item.icon}{!expanded && <Count value={item.count ?? 0} />}</span>
               <span className={styles.sideLabel}>{item.label}</span>
               {expanded && <Count value={item.count ?? 0} />}
-            </Link></Folded>
+            </Link></Folded></Flyout>
             {/* The group opens with the navigation (no chevron to click), only when the sidebar is open. */}
             {expanded && item.section && item.children && (
               <ul className={styles.subNav} aria-label={item.label}>
@@ -145,8 +176,10 @@ export function ShellMenu({ trigger, label, open, onOpenChange, children, signed
 }
 
 /** A group of the menu: an optional caps label, then its rows. */
-export function MenuGroup({ label, children }: { label?: string; children: ReactNode }) {
-  return <div className={styles.menuGroup} role="group" aria-label={label}>{label && <p className={styles.menuLabel}>{label}</p>}{children}</div>;
+export function MenuGroup({ label, children, dense = false }: { label?: string; children: ReactNode;
+  /** A list of places: rows close together, as one list (phone menu, 04/12/2026). */
+  dense?: boolean }) {
+  return <div className={styles.menuGroup} data-dense={dense || undefined} role="group" aria-label={label}>{label && <p className={styles.menuLabel}>{label}</p>}{children}</div>;
 }
 
 /** A setting: its name on the left, its control on the right. */
@@ -155,8 +188,42 @@ export function MenuSetting({ name, children }: { name: string; children: ReactN
 }
 
 /** A place to go from the menu (« Paramètres », « Se déconnecter »). */
-export function MenuLink({ link: Link = PlainLink, to, icon, children, onClick, sub = false }: { link?: ShellLink; to: string; icon: ReactNode; children: ReactNode; onClick?: () => void; /** An entry of the group under its parent (indented, in 14). */ sub?: boolean }) {
-  return <Link to={to} className={styles.menuLink} onClick={onClick} {...(sub ? { "data-sub": "" } : {})}><span aria-hidden="true">{icon}</span>{children}</Link>;
+export function MenuLink({ link: Link = PlainLink, to, icon, children, onClick, current, trail }: { link?: ShellLink; to: string; icon: ReactNode; children: ReactNode; onClick?: () => void;
+  /** The page open now (« vous êtes ici »): the soft ground and the blue mark of the sidebar. */
+  current?: boolean;
+  /** Something at the row's end (a chevron). */
+  trail?: ReactNode }) {
+  return <Link to={to} className={styles.menuLink} onClick={onClick} aria-current={current ? "page" : undefined}><span aria-hidden="true">{icon}</span><span className={styles.menuLinkText}>{children}</span>{trail && <span className={styles.menuTrail} aria-hidden="true">{trail}</span>}</Link>;
+}
+
+/** Phone menu: the pages of a place, as small tiles two by two under its name, aligned on its text (04/12/2026). */
+export function MenuSubNav({ link: Link = PlainLink, label, items, onClick }: { link?: ShellLink; label: string; items: SideSubItem[]; onClick?: () => void }) {
+  return (
+    <ul className={styles.menuSub} aria-label={label}>
+      {items.map((item) => <li key={item.id}><Link to={item.to} className={styles.menuSubLink} aria-current={item.current ? "page" : undefined} onClick={onClick}>{item.label}</Link></li>)}
+    </ul>
+  );
+}
+
+/** Phone menu: one row to the second screen, the account and the settings (avatar or picto, name, summary, chevron). */
+export function MenuAccount({ avatar, name, detail, trail, onClick, focusRef }: { avatar: ReactNode; name: string; detail?: string; trail?: ReactNode; onClick: () => void; focusRef?: Ref<HTMLButtonElement> }) {
+  return (
+    <button type="button" ref={focusRef} className={styles.menuAccount} onClick={onClick}>
+      <span className={styles.menuAvatar} aria-hidden="true">{avatar}</span>
+      <span className={styles.menuIdentity}><span className={styles.menuName}>{name}</span>{detail && <span className={styles.menuDetail}>{detail}</span>}</span>
+      {trail && <span className={styles.menuTrail} aria-hidden="true">{trail}</span>}
+    </button>
+  );
+}
+
+/** Phone menu: what one rarely does from a phone (submit a tool, about, contact, sign out), quiet, at the foot. */
+export function MenuFoot({ children }: { children: ReactNode }) {
+  return <div className={styles.menuFoot}>{children}</div>;
+}
+
+/** Phone menu: the settings on one quiet grey tile, so they read as one block apart from the places. */
+export function MenuSettings({ children }: { children: ReactNode }) {
+  return <div className={styles.menuSettings}>{children}</div>;
 }
 
 /** Phone: the way up to the parent page, in the logo's place (« ‹ Outils »). */
@@ -179,8 +246,8 @@ export function TabBar({ link: Link = PlainLink, label, items }: { link?: ShellL
 }
 
 /** An action of the menu that is not a place (« Se déconnecter »). */
-export function MenuButton({ icon, children, onClick, disabled }: { icon: ReactNode; children: ReactNode; onClick: () => void; disabled?: boolean }) {
-  return <button type="button" className={styles.menuLink} onClick={onClick} disabled={disabled}><span aria-hidden="true">{icon}</span>{children}</button>;
+export function MenuButton({ icon, children, onClick, disabled, focusRef }: { icon: ReactNode; children: ReactNode; onClick: () => void; disabled?: boolean; focusRef?: Ref<HTMLButtonElement> }) {
+  return <button type="button" ref={focusRef} className={styles.menuLink} onClick={onClick} disabled={disabled}><span aria-hidden="true">{icon}</span>{children}</button>;
 }
 
 /** Who is signed in, at the top of the menu. */

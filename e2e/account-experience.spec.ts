@@ -113,7 +113,7 @@ for (const lang of ['fr', 'en'] as const) for (const width of [390, 1440]) for (
  await page.goto(`/${lang}/ma-stack`); await dismissConsent(page);
  const entry = page.getByRole('button',{name:lang==='fr'?'J’ai déjà un compte':'I already have an account',exact:true});
  // The shell (11/11/2026): the account menu is the round trigger on a computer, the tab bar's Menu on a phone.
- const header = width > 640 ? page.locator('[data-account-trigger]') : page.locator('[data-shell-tabbar]').getByRole('button', { name: 'Menu', exact: true });
+ const header = width > 640 ? page.locator('[data-account-trigger]') : page.locator('[data-shell-tabbar]').getByRole('button', { name: /^(Plus|More)$/ });
  const menuPanel = page.locator(width > 640 ? '[data-shell-menu]' : '[data-drawer]');
  await entry.focus(); await page.keyboard.press('Enter');
  const dialog = page.getByRole('dialog'); await expect(dialog).toBeVisible(); await expect(dialog.getByRole('button', { name: /Google/ })).toBeFocused();
@@ -263,7 +263,7 @@ for (const width of [390, 1440]) test(`navigation roles ${width}: cart access st
  await expect(page.getByRole('heading',{name:'Which tools do you use?',exact:true})).toBeVisible();
  await expect(page.getByRole('searchbox',{name:'Add a tool to my stack',exact:true})).toHaveCount(0);
  await login(page,'en',`navigation-${width}@example.invalid`); await saved(page);
- if(width<=640) await openPhoneMenu(page);
+ if(width<=640) await openPhoneMenu(page, 'settings');
  else await page.locator('[data-shell-topbar]').getByRole('button',{name:/^Account: /}).click();
  const menu=page.getByRole('dialog');
  await expect(menu.getByRole('link',{name:'My stack',exact:true})).toHaveCount(0);
@@ -409,7 +409,7 @@ for (const width of [390,1440]) test(`switching stack language ${width} keeps th
  await page.evaluate(()=>{(window as unknown as {languageMarker:string}).languageMarker='same-document';});
  const before=(await control(request,'state')).requests.filter((r:{path:string})=>r.path==='/api/stack-account'||r.path==='/api/account-profile').length;
  if(width===390){
-  await openPhoneMenu(page);
+  await openPhoneMenu(page, 'settings');
   await page.getByRole('dialog').getByRole('button',{name:'Français',exact:true}).click();
  }else{
   await page.locator('[data-shell-topbar]').getByRole('button',{name:/^Account: /}).click();
@@ -431,7 +431,7 @@ for(const lang of ['fr','en'] as const) test(`friendly logout ${lang}: real pend
  const fr=lang==='fr';await page.setViewportSize({width:fr?390:1440,height:900});
  await page.goto(`/${lang}/ma-stack`);await login(page,lang,`farewell-${lang}@example.invalid`);await saved(page,lang);
  await control(request,'fault',{path:'/auth/v1/logout',method:'POST',delayMs:2200});
- if(fr) await openPhoneMenu(page); else await page.locator('[data-account-trigger]').click();
+ if(fr) await openPhoneMenu(page, 'settings'); else await page.locator('[data-account-trigger]').click();
  await page.getByRole('dialog').getByRole('button',{name:fr?'Me déconnecter':'Sign out',exact:true}).click();
  const dialog=page.getByRole('dialog');await dialog.getByRole('button',{name:fr?'Me déconnecter':'Sign out',exact:true}).click();
  await expect(dialog.getByRole('heading',{name:fr?'On ferme la porte…':'Closing the door…',exact:true})).toBeVisible();
@@ -441,7 +441,7 @@ for(const lang of ['fr','en'] as const) test(`friendly logout ${lang}: real pend
  await page.screenshot({path:test.info().outputPath(`logout-${lang}.png`)});
  await expect(page).toHaveURL(`/${lang}`);await expect(dialog).toHaveCount(0);
  // Signed out: the settings trigger on a computer, the tab bar's Menu on a phone.
- if(fr) await expect(page.locator('[data-shell-tabbar]').getByRole('button',{name:'Menu',exact:true})).toBeVisible();
+ if(fr) await expect(page.locator('[data-shell-tabbar]').getByRole('button',{name:'Plus',exact:true})).toBeVisible();
  else await expect(page.locator('[data-shell-topbar]').getByRole('button',{name:'Settings',exact:true})).toBeVisible();
 });
 

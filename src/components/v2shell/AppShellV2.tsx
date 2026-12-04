@@ -10,7 +10,7 @@ import { MenuGroup, MenuLink } from "@/ds/Shell/Shell";
 import { matchPath, useLocation, useNavigate } from "react-router-dom";
 import { Link } from "@/lib/routerLinks";
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { Plug, Home, Lightbulb, ChevronLeft, Bookmark, LayoutGrid, Boxes, Columns2, CirclePlus, UserRound, Menu, Languages } from "@/lib/icons";
+import { Plug, Home, Lightbulb, ChevronLeft, Bookmark, LayoutGrid, Boxes, Columns2, CirclePlus, MoreHorizontal, Menu, Languages } from "@/lib/icons";
 import type { IconComponent } from "@/lib/icons";
 import ShellMenuBody, { RouterLink, ShellAccountMenu } from "@/components/v2shell/ShellMenuBody";
 import { BackLink, Crumbs, SearchTrigger, SideFootLink, Sidebar, StackLink, TabBar, Topbar } from "@/ds/Shell/Shell";
@@ -93,6 +93,9 @@ export default function AppShellV2({ children }: { children: ReactNode }) {
   const [chromeHidden, setChromeHidden] = useState(false);
   const topbarRef = useRef<HTMLElement>(null);
   const [menuOpen, setMenuOpen] = useState(false);
+  // The phone menu's screen (« Plus », then « Réglages »): the drawer's title follows it; a fresh menu opens on « Plus ».
+  const [menuView, setMenuView] = useState<"main" | "settings">("main");
+  useEffect(() => { if (!menuOpen) setMenuView("main"); }, [menuOpen]);
   const closeMenu = useCallback(() => {
     setMenuOpen(false);
     // Radix rend la main au bouton qui a ouvert le menu.
@@ -263,7 +266,8 @@ export default function AppShellV2({ children }: { children: ReactNode }) {
   const tabItems = [
     ...sideItems.filter((item) => tabIds.includes(item.id)),
     sideItems[sideItems.length - 1],
-    { id: "menu", label: t("Menu", "Menu"), to: "#", icon: <UserRound />, onClick: openMenu },
+    // « Plus » (04/12/2026, d'après l'onglet « More » de ChatGPT) : ce que la barre ne porte pas, plus le compte et les réglages.
+    { id: "menu", label: t("Plus", "More"), to: "#", icon: <MoreHorizontal />, onClick: openMenu },
   ];
 
   return (
@@ -326,7 +330,7 @@ export default function AppShellV2({ children }: { children: ReactNode }) {
       {searchOpen && <SearchModal onClose={() => setSearchOpen(false)} />}
       <Drawer open={menuOpen} onClose={closeMenu} closeLabel={t("Fermer le menu", "Close menu")}
         onCloseAutoFocus={(event) => { event.preventDefault(); (menuOpener.current?.isConnected ? menuOpener.current : adminMenuRef.current)?.focus(); }}>
-        <DrawerTitle>{t("Menu", "Menu")}</DrawerTitle>
+        <DrawerTitle>{isAdmin ? t("Menu", "Menu") : menuView === "settings" ? t("Réglages", "Settings") : t("Plus", "More")}</DrawerTitle>
         {isAdmin
           ? <div className="shell-drawer-menu">
               <BackofficeNavigation {...(adminNavigation ?? {})} lang={lang === "en" ? "en" : "fr"} homeHref={prefix} onDone={closeMenu} onBlocked={() => setAdminBlocked(true)} />
@@ -336,7 +340,7 @@ export default function AppShellV2({ children }: { children: ReactNode }) {
                 <MenuLink link={RouterLink} to={languageHref} icon={<Languages />}>{lang === "fr" ? "English" : "Français"}</MenuLink>
               </MenuGroup>
             </div>
-          : <div className="shell-drawer-menu"><ShellMenuBody languageHref={languageHref} places onDone={closeMenu} /></div>}
+          : <div className="shell-drawer-menu"><ShellMenuBody languageHref={languageHref} places onDone={closeMenu} view={menuView} onViewChange={setMenuView} /></div>}
       </Drawer>
     </div>
     </BackofficeSignOutContext.Provider>

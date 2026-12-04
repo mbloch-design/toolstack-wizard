@@ -531,6 +531,24 @@
   text-decoration: none;
 }
 
+/* The rare things, at the foot: note size, in meta, close together. */
+.menuFoot {
+  display: grid;
+  gap: 0;
+}
+
+:where(.menuFoot) .menuLink {
+  min-height: var(--tt-tap);
+  color: var(--tt-meta);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+:where(.menuFoot) .menuLink svg {
+  width: var(--tt-icon-m);
+  height: var(--tt-icon-m);
+}
+
 .menuLink:hover:not(:disabled) {
   background: var(--tt-tile);
 }
@@ -712,6 +730,7 @@ button.menuLink:disabled {
 @media (prefers-reduced-motion: reduce) {
   .sidebar,
   .menu,
+  .flyPanel,
   .count[data-bump] {
     transition: none;
     animation: none;
@@ -768,8 +787,267 @@ button.menuLink:disabled {
   opacity: 0.6;
 }
 
-/* In the phone menu the entries sit under their parent, indented. */
-.menuLink[data-sub] {
-  padding-left: calc(var(--tt-space-6) + var(--tt-space-6));
+/* ── Folded sidebar: the floating menu of a place with pages (04/12/2026) ── */
+.fly {
+  position: relative;
+}
+
+/* Beside the icon, on the glass of the menus. An invisible strip bridges the gap, so the pointer can cross it. */
+.flyPanel {
+  position: absolute;
+  z-index: 40;
+  top: calc(var(--tt-space-2) * -1);
+  left: calc(100% + var(--tt-space-3));
+  display: grid;
+  gap: calc(var(--tt-space-1) / 2);
+  min-width: 200px;
+  padding: var(--tt-space-2);
+  border-radius: calc(var(--tt-r-chip) + var(--tt-space-2));
+  background: var(--tt-glass-bg);
+  box-shadow: var(--tt-glass-shadow);
+  backdrop-filter: var(--tt-glass-filter);
+  color: var(--tt-ink);
+  animation: fly-in 180ms var(--tt-ease);
+}
+
+.flyPanel::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--tt-space-4) * -1);
+  width: var(--tt-space-4);
+}
+
+.flyPanel[hidden] {
+  display: none;
+}
+
+@keyframes fly-in {
+  0% {
+    opacity: 0;
+    transform: translateX(-4px);
+  }
+}
+
+.flyTitle {
+  margin: 0;
+  padding: var(--tt-space-1) var(--tt-space-3) var(--tt-space-1);
+  color: var(--tt-meta);
   font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+  white-space: nowrap;
+}
+
+.flyList {
+  display: grid;
+  gap: calc(var(--tt-space-1) / 2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.flyLink {
+  composes: focus from "../atoms.module.css";
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 var(--tt-space-3);
+  border-radius: var(--tt-r-chip);
+  color: var(--tt-ink);
+  font: var(--tt-action-small-font);
+  letter-spacing: var(--tt-action-tracking);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.flyLink:hover {
+  background: var(--tt-tile-2);
+}
+
+/* The page open now: the soft ground, the weight, and the short blue mark inside the row. */
+.flyLink[aria-current="page"] {
+  background: var(--tt-tile-2);
+  font-weight: var(--tt-w-em);
+}
+
+.flyLink[aria-current="page"]::before {
+  content: "";
+  position: absolute;
+  top: var(--tt-space-2);
+  bottom: var(--tt-space-2);
+  left: var(--tt-space-1);
+  width: var(--tt-mark-w);
+  border-radius: var(--tt-mark-w);
+  background: var(--tt-brand);
+}
+
+/* ── Phone menu (04/12/2026): tighter rows, where you are, the section's pages as tiles, settings on one tile ── */
+.menuLinkText {
+  flex: 1;
+  min-width: 0;
+}
+
+.menuTrail {
+  display: grid;
+  flex: none;
+  place-items: center;
+  color: var(--tt-meta);
+}
+
+.menuTrail svg {
+  width: var(--tt-icon-m);
+  height: var(--tt-icon-m);
+}
+
+.menuLink[aria-current="page"] {
+  position: relative;
+  background: var(--tt-tile);
+  font-weight: var(--tt-w-em);
+}
+
+.menuLink[aria-current="page"]::before {
+  content: "";
+  position: absolute;
+  top: var(--tt-space-3);
+  bottom: var(--tt-space-3);
+  left: 0;
+  width: var(--tt-mark-w);
+  border-radius: var(--tt-mark-w);
+  background: var(--tt-brand);
+}
+
+/* The section's pages: two by two, aligned on the parent's text (icon + gap), no deep indent. */
+.menuSub {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--tt-space-2);
+  margin: 0 0 var(--tt-space-2);
+  padding: 0 0 0 calc(var(--tt-icon-l) + var(--tt-space-3));
+  list-style: none;
+}
+
+.menuSubLink {
+  composes: focus from "../atoms.module.css";
+  display: flex;
+  align-items: center;
+  min-height: var(--tt-tap);
+  padding: 0 var(--tt-space-3);
+  border-radius: var(--tt-r-chip);
+  background: var(--tt-tile);
+  color: var(--tt-ink);
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+  text-decoration: none;
+}
+
+.menuSubLink:hover {
+  background: var(--tt-tile-2);
+}
+
+/* The page open now lifts onto white, as in the sidebar, with the inset blue mark. */
+.menuSubLink[aria-current="page"] {
+  position: relative;
+  background: var(--tt-bg);
+  box-shadow: var(--tt-raised);
+  font-weight: var(--tt-w-em);
+}
+
+.menuSubLink[aria-current="page"]::before {
+  content: "";
+  position: absolute;
+  top: var(--tt-space-3);
+  bottom: var(--tt-space-3);
+  left: var(--tt-space-1);
+  width: var(--tt-mark-w);
+  border-radius: var(--tt-mark-w);
+  background: var(--tt-brand);
+}
+
+/* Who is signed in: one row on the grey tile, avatar, name and address, a chevron to the account. */
+.menuAccount {
+  composes: focus from "../atoms.module.css";
+  display: flex;
+  align-items: center;
+  gap: var(--tt-space-3);
+  min-height: var(--tt-tap);
+  padding: var(--tt-space-3);
+  border-radius: calc(var(--tt-r-chip) + var(--tt-space-2));
+  background: var(--tt-tile);
+  color: var(--tt-ink);
+  text-decoration: none;
+  transition: background-color var(--tt-dur-state) ease;
+  width: 100%;
+  border: 0;
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+}
+
+.menuAccount:hover {
+  background: var(--tt-tile-2);
+}
+
+.menuAccount .menuIdentity {
+  flex: 1;
+}
+
+.menuAccount .menuName,
+.menuAccount .menuDetail {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.menuAccount .menuDetail {
+  color: var(--tt-meta);
+}
+
+.menuAvatar {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--tt-r-round);
+  background: var(--tt-bg);
+}
+
+.menuAvatar svg {
+  width: var(--tt-icon-l);
+  height: var(--tt-icon-l);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: var(--tt-icon-stroke);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* The settings on one quiet tile: they read as one block, apart from the places. */
+.menuSettings {
+  display: grid;
+  gap: var(--tt-space-2);
+  padding: var(--tt-space-2) var(--tt-space-2) var(--tt-space-2) var(--tt-space-4);
+  border-radius: calc(var(--tt-r-chip) + var(--tt-space-2));
+  background: var(--tt-tile);
+}
+
+.menuSettings .menuName {
+  font: var(--tt-action-small-font);
+  letter-spacing: var(--tt-action-tracking);
+}
+
+/* A group of places: rows close together (one list), the groups apart; the label keeps its air. */
+.menuGroup[data-dense] {
+  gap: calc(var(--tt-space-1) / 2);
+}
+
+.menuGroup[data-dense] > .menuLabel {
+  margin-bottom: var(--tt-space-2);
+}
+
+.menuTrail > span {
+  font: var(--tt-note-font);
+  font-variant-numeric: tabular-nums;
 }
