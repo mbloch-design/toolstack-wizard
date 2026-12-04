@@ -1,4 +1,5 @@
 import { cn } from "@/lib/utils";
+import ItemReviewsSection from "@/components/reviews/ItemReviewsSection";
 import { isToolCoverBlocked } from "@/lib/toolImageBlocklist";
 import { localizeGuideCategory } from "@/lib/guideCategory";
 import { useParams, useLocation } from "react-router-dom";
@@ -1265,6 +1266,14 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
               </div>
             )}
 
+            {/* Avis des membres (04/12/2026): what members say, right after ToolTrim's own verdict. */}
+            {!authorMode && !previewMode && (isPresentation || subPage === "avis") && (
+              <div className="td-subpage-content">
+                <div className="td-section">
+                  <ItemReviewsSection kind="tool" slug={tool.slug ?? tool.id} name={tool.name} />
+                </div>
+              </div>
+            )}
 
             {/* ════════════════════════════════
                 SECTION: Analyse (continued) — audience, pros/cons,

@@ -2736,12 +2736,12 @@
     "website": "https://nebulasoftware.com/product/displayswitcher/",
     "category": "organization",
     "pricing": {
-      "free": "Pas de plan gratuit permanent. Essai d'un mois, carte bancaire requise, résiliable depuis le compte.",
-      "paid": "5,95 $/mois, formule unique."
+      "free": "Pas de plan gratuit permanent. Essai d'un mois sans carte bancaire, résiliable depuis le compte.",
+      "paid": "2,95 $/mois, formule unique."
     },
     "description_fr": "Application de bureau (Linux/macOS/Windows) qui bascule l'entrée vidéo d'un moniteur compatible DDC/CI par simple clic, et transfère texte et fichiers entre plusieurs ordinateurs sans configuration réseau ni pare-feu.",
     "description_en": "Desktop application (Linux/macOS/Windows) that switches a DDC/CI-compatible monitor's video input with a single click, and transfers text and files between computers with no network or firewall configuration needed.",
-    "price_verified_on": "2026-10-29",
+    "price_verified_on": "2026-11-17",
     "verdict_fr": {
       "score": "3.2/5",
       "label": "Bon",
@@ -2753,7 +2753,7 @@
       ],
       "weaknesses": [
         "La version Mac ne fonctionne que sur Apple Silicon ; aucun support pour les Mac Intel",
-        "Essai gratuit d'un mois, mais carte bancaire requise dès l'inscription"
+        "Les transferts de texte et de fichiers passent par les serveurs de l'éditeur (connexions chiffrées) : ils dépendent du service et d'un abonnement actif"
       ]
     },
     "verdict_en": {
@@ -2767,7 +2767,7 @@
       ],
       "weaknesses": [
         "The Mac version only runs on Apple Silicon; no support for Intel Macs",
-        "One-month free trial, but a credit card is required at signup"
+        "Text and file transfers go through the vendor's servers (encrypted connections): they depend on the service and an active subscription"
       ]
     }
   }
