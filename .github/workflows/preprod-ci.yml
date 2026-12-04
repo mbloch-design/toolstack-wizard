@@ -18,12 +18,14 @@ concurrency:
   group: preprod-ci-${{ github.ref }}
   cancel-in-progress: true
 
+# The jobs run side by side: the whole run lasts as long as the longest chain.
+# Each production build is made once, then shared as an artifact with the jobs that test it.
+
 jobs:
   verify:
     name: Verify app
     runs-on: ubuntu-24.04
-    # Around 25 min since the agents pages joined the build and the e2e runs (19/11/2026): room for a slow runner.
-    timeout-minutes: 45
+    timeout-minutes: 20
 
     steps:
       - name: Checkout
@@ -73,9 +75,79 @@ jobs:
       - name: Ma stack unit and exploration tests
         run: npm run test:ma-stack
 
+      - name: Diff hygiene
+        run: git diff --check
+
+  # Public flags off: the site as visitors get it today.
+  build:
+    name: Build site (public)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
       - name: Build
         run: npm run build
+      - name: Share the generated site
+        uses: actions/upload-artifact@v6
+        with:
+          name: site-public
+          path: |
+            dist/
+            dist-ssr/
+          retention-days: 1
+          if-no-files-found: error
+          include-hidden-files: true
 
+  # Account flags on: the build the enabled-account hydration test needs.
+  build-accounts:
+    name: Build site (accounts)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Build
+        run: npm run build
+        env:
+          VITE_STACK_ACCOUNT_ENABLED: "true"
+          VITE_ACCOUNT_GOOGLE_ENABLED: "true"
+          VITE_ACCOUNT_GITHUB_ENABLED: "true"
+      - name: Share the generated site
+        uses: actions/upload-artifact@v6
+        with:
+          name: site-accounts
+          path: |
+            dist/
+            dist-ssr/
+          retention-days: 1
+          if-no-files-found: error
+          include-hidden-files: true
+
+  journeys:
+    name: Browser journeys
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Generated site (public flags off)
+        uses: actions/download-artifact@v7
+        with:
+          name: site-public
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
 
@@ -103,14 +175,11 @@ jobs:
       - name: Payment return and draft recovery (simulated provider)
         run: npm run test:e2e:payment
 
-      - name: Generated HTML hydration tests
-        run: npm run test:e2e:hydration
-
-      - name: Hydration report and failure traces
+      - name: Journey reports and failure traces
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v6
         with:
-          name: hydration-report
+          name: journeys-report
           path: |
             playwright-report/
             test-results/
@@ -123,13 +192,41 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
 
-      - name: Diff hygiene
-        run: git diff --check
+  hydration:
+    name: Generated HTML hydration
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Generated site (public flags off)
+        uses: actions/download-artifact@v7
+        with:
+          name: site-public
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Generated HTML hydration tests
+        run: npm run test:e2e:hydration
+      - name: Hydration report and failure traces
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: hydration-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7
+          if-no-files-found: ignore
 
   accounts:
     name: Account database and browser contracts
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -143,22 +240,41 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Account browser journeys (isolated simulated providers)
         run: npm run test:e2e:accounts
-      - name: Production build with account flags enabled
-        run: npm run build
-        env:
-          VITE_STACK_ACCOUNT_ENABLED: "true"
-          VITE_ACCOUNT_GOOGLE_ENABLED: "true"
-          VITE_ACCOUNT_GITHUB_ENABLED: "true"
-      - name: Enabled-account hydration with a slow route
-        run: npm run test:e2e:hydration -- --workers=1 --grep "saved stack hydrates while the detail route chunk is slow" --output=enabled-hydration-test-results
       - name: Account failure traces
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v6
         with:
           name: account-report
-          path: |
-            test-results/accounts/
-            enabled-hydration-test-results/
+          path: test-results/accounts/
+          retention-days: 7
+          if-no-files-found: ignore
+
+  accounts-hydration:
+    name: Enabled-account hydration
+    needs: build-accounts
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Generated site (account flags on)
+        uses: actions/download-artifact@v7
+        with:
+          name: site-accounts
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Enabled-account hydration with a slow route
+        run: npm run test:e2e:hydration -- --workers=1 --grep "saved stack hydrates while the detail route chunk is slow" --output=enabled-hydration-test-results
+      - name: Enabled-account failure traces
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: enabled-account-report
+          path: enabled-hydration-test-results/
           retention-days: 7
           if-no-files-found: ignore
 
@@ -212,25 +328,50 @@ jobs:
           if-no-files-found: ignore
 
   rubrique-visual:
-    name: Agents section references
+    name: Agents section references (${{ matrix.shard }}/3)
+    needs: build
     runs-on: ubuntu-24.04
     # Playwright's own image: the references are always rendered by the same Linux, fonts and Chromium.
     container: mcr.microsoft.com/playwright:v1.58.2-noble
-    # The section audit (about 20 minutes) runs here, beside « Verify app », which stays under its 45 minutes.
-    timeout-minutes: 45
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        # The section audit (about 15 minutes on one runner) is split in three, test by test.
+        shard: [1, 2, 3]
 
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v5
         with:
           node-version: 20
           cache: npm
       - run: npm ci
-      - name: Build
-        run: npm run build
-      - name: Agents section audit (editorial text, structure, axe)
-        run: npm run audit:rubrique
+      - name: Generated site (public flags off)
+        uses: actions/download-artifact@v7
+        with:
+          name: site-public
+      - name: Does this change touch the agents section?
+        id: scope
+        shell: bash
+        run: |
+          # The audit always runs outside a pull request (main, preprod, codex/**).
+          if [ "${{ github.event_name }}" != "pull_request" ]; then echo "audit=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          changed=$(git diff --name-only "${{ github.event.pull_request.base.sha }}...${{ github.event.pull_request.head.sha }}")
+          echo "$changed"
+          pattern='^(src/data/agents/|src/ds/(AgentSheet|SkillGuides|AgentAccess|AgentHub)/|src/pages/(Agent[^/]*|agentCardParts)\.tsx$|research/(mcp|skills)/|e2e/rubrique\.spec\.ts$|playwright(\.rubrique)?\.config\.ts$|scripts/check-rubrique-text\.mjs$|visual/rubrique/|package(-lock)?\.json$|\.github/workflows/preprod-ci\.yml$)'
+          if echo "$changed" | grep -Eq "$pattern"; then echo "audit=true" >> "$GITHUB_OUTPUT"; else echo "audit=false" >> "$GITHUB_OUTPUT"; echo "No agents section file changed: audit skipped, captures still compared."; fi
+      - name: Agents section editorial text
+        if: steps.scope.outputs.audit == 'true' && matrix.shard == 1
+        run: npm run audit:rubrique:text
+      - name: Agents section audit (structure, axe), part ${{ matrix.shard }} of 3
+        if: steps.scope.outputs.audit == 'true'
+        run: npx playwright test -c playwright.rubrique.config.ts --fully-parallel --shard=${{ matrix.shard }}/3
       - name: Captures of the 7 pages at 390, 900 and 1280 (FR and EN)
+        if: matrix.shard == 1
         run: npx playwright test -c playwright.rubrique.config.ts -g "capture"
         env:
           RUBRIQUE_CAPTURES: "1"
