@@ -91,7 +91,10 @@ const budgets = {
   // 735.0): the deployment counts slightly more than the local build. Ceiling
   // sized on the Vercel figure with ~2 MiB of headroom, not on the local one,
   // so a 0.1 MiB margin cannot fail the next build.
-  totalBytes: 856 * MiB,
+  // 2026-12-04: member reviews (component in the shared ds chunk, styles in the shared CSS) put the build with
+  // accounts off at 856.3 MiB (base 855.9), 0.3 over. With accounts on, the block is client-only and adds no
+  // HTML (852.9 MiB). Same ~2 MiB headroom above the local figure as on 2026-11-11.
+  totalBytes: 858.5 * MiB,
   // Three bilingual comparison pages: measured HTML 752.2 MiB (six new routes).
   htmlBytes: 738 * MiB,
   javascriptBytes: 15 * MiB,
