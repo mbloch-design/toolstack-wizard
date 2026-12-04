@@ -139,6 +139,8 @@ jobs:
       - run: npm ci
       - name: Account migrations, permissions and rollback (ephemeral PostgreSQL)
         run: npm run test:accounts:db
+      - name: Member reviews migration, permissions and rollback (ephemeral PostgreSQL)
+        run: npm run test:reviews:db
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
       - name: Account browser journeys (isolated simulated providers)

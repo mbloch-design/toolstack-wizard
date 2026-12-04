@@ -1,0 +1,362 @@
+/* Avis des membres (04/12/2026): a white card like « Avec ton assistant », the system's resting shadow and tile radius.
+   Two columns when both hold 280 (the note on the left, the reviews on the right), stacked on a narrow screen.
+   Colour (Michael, 04/12: « un peu de rythme, couleur ? c'est fade »): the palette of Ma stack, through data-palette.
+   The note on a sky tile with its bars in ToolTrim blue, the stars in butter, a pastel per member, one's own review on
+   butter. The palette's inks keep every word at AA (invariants). */
+.reviews {
+  display: grid;
+  gap: var(--tt-space-6);
+  min-width: 0;
+  padding: var(--tt-space-6);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-bg);
+  box-shadow: var(--tt-row-rest);
+}
+
+.title {
+  composes: titleM from "../atoms.module.css";
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: var(--tt-space-8);
+  align-items: start;
+}
+
+@media (width >= 900px) {
+  .grid {
+    grid-template-columns: minmax(240px, 1fr) minmax(0, 2fr);
+  }
+}
+
+.summary {
+  display: grid;
+  gap: var(--tt-space-2);
+  justify-items: start;
+  min-width: 0;
+  padding: var(--tt-space-6);
+  border-radius: var(--tt-r-card);
+  background: var(--pal-bg);
+  color: var(--tt-ink);
+}
+
+.eyebrow {
+  composes: eyebrow from "../atoms.module.css";
+}
+
+.average {
+  display: flex;
+  gap: var(--tt-space-2);
+  align-items: baseline;
+  margin: var(--tt-space-2) 0 0;
+}
+
+.figure {
+  color: var(--tt-ink);
+  font: var(--tt-figure-font);
+  letter-spacing: var(--tt-figure-tracking);
+  font-variant-numeric: tabular-nums;
+}
+
+.outOf {
+  composes: note from "../atoms.module.css";
+}
+
+.count {
+  composes: note from "../atoms.module.css";
+}
+
+.stars {
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+}
+
+.starS {
+  width: var(--tt-icon-xs);
+  height: var(--tt-icon-xs);
+}
+
+.starM {
+  width: var(--tt-icon-m);
+  height: var(--tt-icon-m);
+}
+
+.starOn {
+  color: var(--tt-pal-butter);
+}
+
+.starOff {
+  color: var(--tt-meta);
+}
+
+.bars {
+  display: grid;
+  gap: var(--tt-space-2);
+  width: 100%;
+  margin: var(--tt-space-4) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bar {
+  display: grid;
+  grid-template-columns: var(--tt-space-8) minmax(0, 1fr) var(--tt-space-8);
+  gap: var(--tt-space-3);
+  align-items: center;
+}
+
+.barLabel {
+  composes: note from "../atoms.module.css";
+  display: inline-flex;
+  gap: var(--tt-space-1);
+  align-items: center;
+}
+
+.track {
+  display: block;
+  height: var(--tt-space-2);
+  overflow: hidden;
+  border-radius: var(--tt-r-pill);
+  background: var(--tt-bg);
+}
+
+.fill {
+  display: block;
+  height: 100%;
+  border-radius: var(--tt-r-pill);
+  background: var(--tt-pal-blue);
+  transform-origin: left center;
+  animation: grow var(--tt-dur-reveal) var(--tt-ease) both;
+}
+
+@keyframes grow {
+  from { transform: scaleX(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fill {
+    animation: none;
+  }
+}
+
+.barCount {
+  composes: note from "../atoms.module.css";
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.side {
+  display: grid;
+  gap: var(--tt-space-6);
+  min-width: 0;
+}
+
+.prompt {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-3) var(--tt-space-4);
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: var(--tt-space-6);
+  box-shadow: var(--tt-hairline-bottom);
+}
+
+.question {
+  composes: label from "../atoms.module.css";
+  flex: 1 1 240px;
+}
+
+.promptNote {
+  composes: note from "../atoms.module.css";
+  flex-basis: 100%;
+}
+
+.note {
+  composes: note from "../atoms.module.css";
+}
+
+.empty {
+  display: grid;
+  gap: var(--tt-space-1);
+  padding: var(--tt-space-5) var(--tt-space-6);
+  border-radius: var(--tt-r-card);
+  background: var(--pal-bg);
+}
+
+.emptyTitle {
+  composes: label from "../atoms.module.css";
+}
+
+/* Rhythm: each review on its own band, a hairline between them. */
+.list {
+  display: grid;
+}
+
+
+
+.review {
+  display: grid;
+  grid-template-columns: var(--tt-space-10) minmax(0, 1fr);
+  gap: var(--tt-space-4);
+  align-items: start;
+}
+
+.review[data-own] {
+  padding: var(--tt-space-5);
+  border-radius: var(--tt-r-card);
+  background: var(--pal-bg);
+}
+
+.avatar {
+  composes: label from "../atoms.module.css";
+  display: grid;
+  width: var(--tt-space-10);
+  height: var(--tt-space-10);
+  place-items: center;
+  object-fit: cover;
+  border-radius: var(--tt-r-round);
+  background: var(--pal-bg, var(--tt-tile-2));
+  color: var(--tt-ink);
+}
+
+.reviewMain {
+  display: grid;
+  gap: var(--tt-space-2);
+  min-width: 0;
+}
+
+.reviewHead {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-1) var(--tt-space-3);
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.author {
+  composes: label from "../atoms.module.css";
+}
+
+.meta {
+  composes: note from "../atoms.module.css";
+  display: inline-flex;
+  gap: var(--tt-space-2);
+  align-items: center;
+}
+
+.body {
+  composes: text from "../atoms.module.css";
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.reviewActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-4);
+}
+
+.more {
+  display: flex;
+  justify-content: center;
+}
+
+.form {
+  display: grid;
+  gap: var(--tt-space-5);
+}
+
+.formActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tt-space-4);
+  align-items: center;
+}
+
+.picker {
+  display: grid;
+  gap: var(--tt-space-2);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.pickerLegend {
+  composes: label from "../atoms.module.css";
+  padding: 0;
+}
+
+.pickerStars {
+  display: flex;
+  gap: var(--tt-space-1);
+}
+
+.pickerStar {
+  position: relative;
+  display: grid;
+  width: var(--tt-tap);
+  height: var(--tt-tap);
+  place-items: center;
+  border-radius: var(--tt-r-round);
+  color: var(--tt-meta);
+  cursor: pointer;
+  transition: color var(--tt-dur-state) var(--tt-ease), transform var(--tt-dur-press) var(--tt-ease);
+}
+
+.pickerStar[data-on] {
+  color: var(--tt-pal-butter);
+}
+
+.pickerStar:hover {
+  color: var(--tt-pal-butter);
+}
+
+.pickerStar:active {
+  transform: scale(.92);
+}
+
+.pickerIcon {
+  width: var(--tt-icon-l);
+  height: var(--tt-icon-l);
+}
+
+.pickerStar:has(:focus-visible) {
+  outline: var(--tt-focus-ring);
+  outline-offset: var(--tt-focus-offset);
+}
+
+.pickerInput {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.pickerError {
+  composes: note from "../atoms.module.css";
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.list > .review {
+  padding-block: var(--tt-space-5);
+  box-shadow: var(--tt-hairline-bottom);
+}
+
+.list > .review:first-child {
+  padding-top: 0;
+}
+
+.list > .review:last-child {
+  box-shadow: none;
+}

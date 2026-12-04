@@ -1,3 +1,11 @@
+## 2026-12-04 · Comptes · Avis des membres sur les fiches outils, skills et MCP (branche `claude/project-thread-zn29m4`, non poussée)
+
+- Demande de Michael : une note sur 5 et un texte, comme une « note communautaire », sur les fiches outils, skills et MCP ; connexion obligatoire pour écrire ; briques existantes. Repose sur les comptes Supabase déjà en ligne (Google et GitHub vérifiés sur tooltrim.com le 04/12) ; aucun service ajouté.
+- Base : `supabase/migrations/20261204100000_item_reviews.sql` (table `item_reviews`, un avis par compte et par fiche, masquage, fonctions `service_role` seulement, suppression du compte en cascade), retour arrière et `npm run test:reviews:db` (PGlite, étape CI ajoutée). Migration non appliquée : à faire après accord.
+- API : `/api/reviews` réécrit vers `/api/account-profile?resource=reviews` (Hobby : 12 fonctions au plus, le dépôt en a 12), logique dans `api/_reviews.ts`, règles partagées dans `src/lib/itemReviews.ts` ; `tests/api/reviews.test.ts` (34 cas).
+- Site : composant `src/ds/Reviews` (stories « Fiche outil / Avis des membres », à valider), `ItemReviewsSection` sous « Notre avis » sur la fiche outil et avant « D'autres… » sur les fiches agents, chargé à l'approche du bloc ; écrire ouvre la connexion ; retour après connexion autorisé vers `/mcp`, `/skills`, `/agents`. Back-office : onglet « Avis des membres » pour masquer ou rétablir.
+- À distinguer de l'avis éditorial (« Notre avis », `card`).
+
 ## 2026-12-02 · Axe MCP · R4 : les fiches skills et MCP sur un seul modèle, avec garde-fous (branche `claude/r4-skills-676f97`, non poussée)
 
 - Modèle commun : ordre narratif, panneau « L'essentiel » en 4 questions, tableau des autorisations (une ligne par type d'action, repli en liste dense avec identifiants copiables), « Mes N astuces », « Si ça ne marche pas », Source en deux groupes ; dates, typographie et redites traitées sur Word et Notion.

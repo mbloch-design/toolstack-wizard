@@ -28,6 +28,7 @@ import { cardLine, shownSkills, skillTitle, cardSentence, clientName, forEveryon
 import NotFound from "@/pages/NotFound";
 import { useAgentAssistant } from "@/hooks/useAgentAssistant";
 import { serverFoot } from "@/lib/agentReport";
+import ItemReviewsSection from "@/components/reviews/ItemReviewsSection";
 
 /*
  * A sheet of the agents section: /mcp/:slug (an official MCP server, « brancher Notion à ton assistant ») or
@@ -156,6 +157,8 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
   const moreSkills = [...skillPool.filter((k) => skill && k.category === skill.category), ...skillPool].filter((k, at, all) => all.findIndex((x) => x.slug === k.slug) === at).slice(0, 3);
   const more = (
     <>
+      {/* Avis des membres (04/12/2026): before the other sheets, after everything the sheet itself says. */}
+      <ItemReviewsSection kind={kind === "mcp" ? "mcp" : "skill"} slug={sheet.slug} name={server ? nameOf(server) : skillTitle(skill!, lang)} />
       <MoreSheets lang={lang} title={t("D'autres serveurs MCP", "More MCP servers") as string} link={cardLink} to="/mcp"
         cards={moreServers.map((card) => refinedMcpCard(card, lang, { mark: toolOf(card.host_tool) ? <Logo tool={toolOf(card.host_tool)!} size={40} fallback={<Plug />} /> : <Plug />, toolName: toolOf(card.host_tool)?.name ?? card.publisher, sibling: CARDS.some((o) => o.host_tool === card.host_tool && o.slug !== card.slug) }))} />
       <MoreSheets lang={lang} title={t("D'autres skills", "More skills") as string} link={cardLink} to="/skills/all" cards={moreSkills.map((k) => refinedSkillCard(k, lang))} />
