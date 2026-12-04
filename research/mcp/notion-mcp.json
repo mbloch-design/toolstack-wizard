@@ -674,6 +674,7 @@
     }
   ],
   "advice": {
+    "checked_on": "2026-11-16",
     "verdict": {
       "fr": "Tes clients et tes projets vivent déjà dans Notion ? Branche ton assistant dessus. Il y cherche, résume et rédige pour toi, sans que tu paies Notion AI.",
       "en": "Do your clients and projects already live in Notion? Plug your assistant into it. Your assistant searches, sums up and writes for you, without you paying for Notion AI.",

@@ -19,7 +19,9 @@ export type AgentAlternative = { slug: string; name: string; logo: ReactNode };
  * on a tool page). « none »: the same card, short — the sentence and the tools of its kind that plug in. Not checked:
  * the page renders nothing at all.
  */
-export default function AgentAccess({ access, lang, toolName, advice, assistant, alternatives = [], renderSheetLink, renderToolLink }: {
+export default function AgentAccess({ access, lang, toolName, advice, assistant, alternatives = [], renderSheetLink, renderToolLink, onCopyRequest }: {
+  /** R5 (04/12/2026): told when the first situation's request is copied; the page measures. */
+  onCopyRequest?: () => void;
   access: AgentAccessData;
   lang: Lang;
   /** The tool's name (« Notion »), said in the verdict and the action. */
@@ -83,7 +85,7 @@ export default function AgentAccess({ access, lang, toolName, advice, assistant,
         {!situation && example && <Prompt text={lang === "en" ? example.en : example.fr} lang={lang} {...(marks[0] ? { mark: <ClientMark client={marks[0]} size={20} /> } : {})} />}
         {!situation && actions}
       </div>
-      {situation && <ul className={styles.situation}><SituationCard situation={situation} lang={lang} /></ul>}
+      {situation && <ul className={styles.situation}><SituationCard situation={situation} lang={lang} onCopied={onCopyRequest} /></ul>}
       {/* The button closes the block (Michael, 20/11): the reader reads the advice and the example before the action. */}
       {situation && actions}
     </section>

@@ -109,6 +109,16 @@ describe("agents hub and sheet contract", () => {
     expect(validateMcpSheet(odd).join("\n")).toContain("scène hors liste (notion-elsewhere)");
   });
 
+  it("dates the advice's last reading (R5), never before the facts were checked", () => {
+    const notion = servers.find((s) => s.slug === "notion-mcp");
+    const undated = structuredClone(notion);
+    delete undated.advice.checked_on;
+    expect(validateMcpSheet(undated).join("\n")).toContain("advice.checked_on");
+    const stale = structuredClone(notion);
+    stale.advice.checked_on = "2026-01-01";
+    expect(validateMcpSheet(stale).join("\n")).toContain("avant verified_on");
+  });
+
   it("keeps the guard's scene list and the SituationScene type the same (TypeScript checks the drawings against the type)", () => {
     const source = fs.readFileSync("src/lib/agents.ts", "utf8");
     const union = source.match(/export type SituationScene =([^;]+);/)[1];

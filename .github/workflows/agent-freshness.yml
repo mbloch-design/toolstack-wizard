@@ -1,0 +1,69 @@
+name: Fraîcheur des fiches MCP et skills
+
+# R5 (04/12/2026). Once a month, reads again every page of a vendor that a MCP or skill sheet cites, and compares its text
+# with the one kept in research/freshness/. When something changed, or a sheet is 90 days old, it pushes the new texts on
+# a branch fraicheur/AAAA-MM (the diff shows what the vendor changed) and opens an issue with the report.
+# The site does not change (Michael, 04/12/2026: « Rien de plus, on est alertés »): a person reads, corrects, dates.
+on:
+  schedule:
+    - cron: "17 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: agent-freshness
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Setup Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: 20
+
+      - name: Read the pages again
+        id: check
+        run: node scripts/check-agent-freshness.mjs --fetch --update --report "$RUNNER_TEMP/fraicheur.md"
+
+      - name: Summary
+        run: cat "$RUNNER_TEMP/fraicheur.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the new texts on a branch
+        if: steps.check.outputs.changed != '0'
+        id: branch
+        run: |
+          branch="fraicheur/$(date -u +%Y-%m)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add research/freshness
+          git commit -m "chore(fraicheur): pages des éditeurs relues le $(date -u +%d/%m/%Y)"
+          git push --force origin "$branch"
+          echo "branch=$branch" >> "$GITHUB_OUTPUT"
+
+      - name: Open the issue
+        if: steps.check.outputs.alert != '0' || steps.check.outputs.changed != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ steps.branch.outputs.branch }}
+        run: |
+          body="$RUNNER_TEMP/fraicheur.md"
+          if [ -n "$BRANCH" ]; then
+            printf '\n---\nLes nouveaux textes sont sur la branche `%s` : [voir ce qui a changé](%s/%s/compare/main...%s). La fusionner avec les fiches corrigées.\n' \
+              "$BRANCH" "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$BRANCH" >> "$body"
+          fi
+          if [ "$(wc -c < "$body")" -gt 60000 ]; then
+            head -c 60000 "$body" > "$body.cut"
+            printf '\n\n… Rapport coupé : la suite est dans le résumé de l'"'"'exécution (%s/%s/actions/runs/%s).\n' "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID" >> "$body.cut"
+            body="$body.cut"
+          fi
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "Fraîcheur des fiches MCP et skills, $(date -u +%m/%Y)" --body-file "$body"

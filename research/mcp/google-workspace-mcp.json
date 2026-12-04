@@ -255,6 +255,7 @@
     }
   ],
   "advice": {
+    "checked_on": "2026-12-03",
     "verdict": {
       "fr": "Tu veux Gmail, Drive et Agenda dans Claude ? Branche les connecteurs intégrés, c'est un clic. Les serveurs de Google, plus techniques, sont une option.",
       "en": "Do you want Gmail, Drive and Calendar in Claude? Plug in the built-in connectors, it is one click. Google's own servers, more technical, are an option.",

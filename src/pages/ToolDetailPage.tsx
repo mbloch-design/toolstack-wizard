@@ -917,6 +917,7 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                 <AgentAccess
                   access={tool.agentAccess} lang={lang === "en" ? "en" : "fr"} toolName={tool.name} assistant={agentAssistant}
                   advice={agentAdvice(tool.agentAccess)}
+                  onCopyRequest={() => trackEvent("copy_request", { server_slug: tool.agentAccess?.servers.find((server) => server.mcpSlug)?.mcpSlug, situation: 1, placement: "tool_page", tool_slug: tool.slug || tool.id })}
                   alternatives={tool.agentAccess.mcp === "none" ? pluggedAlternatives(alternatives).map((alt) => ({ slug: alt.slug || alt.id, name: alt.name, logo: <ToolLogo tool={alt} size={24} /> })) : []}
                   renderSheetLink={(slug, attrs, content) => <Link to={`${prefix}/mcp/${slug}`} {...attrs}>{content}</Link>}
                   renderToolLink={(slug, className, content) => <Link to={`${prefix}/tool/${slug}`} className={className}>{content}</Link>}

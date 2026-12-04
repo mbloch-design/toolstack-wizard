@@ -28,6 +28,7 @@ import { cardLine, shownSkills, skillTitle, cardSentence, clientName, forEveryon
 import NotFound from "@/pages/NotFound";
 import { useAgentAssistant } from "@/hooks/useAgentAssistant";
 import { serverFoot } from "@/lib/agentReport";
+import { trackEvent } from "@/lib/analytics";
 
 /*
  * A sheet of the agents section: /mcp/:slug (an official MCP server, « brancher Notion à ton assistant ») or
@@ -166,7 +167,8 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
     <Page>
       <Breadcrumb includeSchema={false} items={seo!.trail.map((step) => ({ label: step.label, ...(step.path ? { href: `${prefix}${step.path}` } : {}) }))} />
       {server
-        ? <McpSheetView sheet={server} linkedTool={linkedTool} publisherLink={publisherLink} more={more} logo={host ? <Logo tool={host} size={56} /> : undefined} title={t(`Brancher ${hostName} à ton assistant`, `Plug ${hostName} into your assistant`) as string} toolName={hostName} lang={lang} pageUrl={url} reportHref={reportHref} related={related} />
+        ? <McpSheetView sheet={server} linkedTool={linkedTool} publisherLink={publisherLink} more={more} logo={host ? <Logo tool={host} size={56} /> : undefined} title={t(`Brancher ${hostName} à ton assistant`, `Plug ${hostName} into your assistant`) as string} toolName={hostName} lang={lang} pageUrl={url} reportHref={reportHref} related={related}
+            onCopyRequest={(situation) => trackEvent("copy_request", { server_slug: server.slug, situation, placement: "mcp_sheet" })} />
         : <SkillSheetView skill={skill!} linkedTool={linkedTool} publisherLink={publisherLink} more={more} lang={lang} logo={host ? <Logo tool={host} size={40} /> : undefined} reportHref={reportHref} related={related}
           pack={(guides.packs as unknown as { path: string; bytes: number; members: { slug: string; license: string }[] }[] | undefined)?.find((p) => p.members.some((m) => m.slug === skill!.slug))}
           relatedCards={relatedSkills.length ? <AgentCards lang={lang} variant="refined" cards={relatedSkills.map((k) => refinedSkillCard(k, lang))}

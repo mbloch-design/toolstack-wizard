@@ -211,6 +211,7 @@
     }
   ],
   "advice": {
+    "checked_on": "2026-12-03",
     "verdict": {
       "fr": "Tes prospects vivent dans Pipedrive et tu détestes la saisie ? Branche ton assistant dessus. Colle tes notes d'appel : il remplit les fiches à ta place.",
       "en": "Do your prospects live in Pipedrive and you hate data entry? Plug your assistant into it. Paste your call notes: it fills in the records for you.",

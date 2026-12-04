@@ -8,7 +8,7 @@ const SITUATION_ICON = { meeting: <Handshake />, week: <Checklist />, invoice: <
 
 /** A situation with a scene (19/11) shows its pencil drawing in place of the icon round, in the same row: a band of 96
  *  on the text's left edge, 24 above the eyebrow. Without one, the round stays. */
-export function SituationCard({ situation, lang, pencil = true }: { situation: McpAdvice["situations"][number]; lang: Lang; pencil?: boolean }) {
+export function SituationCard({ situation, lang, pencil = true, onCopied }: { situation: McpAdvice["situations"][number]; lang: Lang; pencil?: boolean; /** Told when its request is copied (R5). */ onCopied?: () => void }) {
   const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
   const words = lang === "en" ? situation.ask.en : situation.ask.fr;
   return (
@@ -18,7 +18,7 @@ export function SituationCard({ situation, lang, pencil = true }: { situation: M
         : <span className={styles.situationIcon} data-palette="sky" aria-hidden="true">{SITUATION_ICON[situation.icon]}</span>}
       <p className={styles.situationEyebrow}>{say(lang, situation.title)}</p>
       <h3 className={styles.situationHeadline}>{say(lang, situation.gain)}</h3>
-      <div className={styles.situationRequest}><Prompt text={words} lang={lang} size="note" quiet /></div>
+      <div className={styles.situationRequest}><Prompt text={words} lang={lang} size="note" quiet onCopied={onCopied} /></div>
     </li>
   );
 }

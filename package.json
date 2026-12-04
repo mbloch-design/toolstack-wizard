@@ -94,7 +94,7 @@
     "audit:ds-usage": "node scripts/audit-ds-usage.mjs",
     "audit:rubrique": "node scripts/check-rubrique-text.mjs && playwright test -c playwright.rubrique.config.ts",
     "audit:rubrique:text": "node scripts/check-rubrique-text.mjs",
-    "guard:agent-access": "node scripts/project-agent-access.mjs --check && node scripts/project-agents.mjs --check && vitest run --config vitest.research.config.mjs scripts/lib/agent-access.test.mjs",
+    "guard:agent-access": "node scripts/project-agent-access.mjs --check && node scripts/project-agents.mjs --check && vitest run --config vitest.research.config.mjs scripts/lib/agent-access.test.mjs scripts/lib/agent-freshness.test.mjs",
     "planche:check": "node scripts/check-planche.mjs",
     "storybook": "storybook dev -p 6006 --no-open",
     "build-storybook": "storybook build -o storybook-static",

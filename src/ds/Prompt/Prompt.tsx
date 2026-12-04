@@ -12,7 +12,7 @@ type Lang = "fr" | "en";
  * message). The copy icon sits in its top right corner (GitHub, ChatGPT: the convention), under it an optional note (« À vérifier »).
  * the foot: in a row of cards whose content stretches, the buttons line up. « Copié » is said to screen readers.
  */
-export default function Prompt({ text, lang, size = "reading", mark, note, copyable = true, quiet = false }: {
+export default function Prompt({ text, lang, size = "reading", mark, note, copyable = true, quiet = false, onCopied }: {
   /** The request itself. */
   text: string;
   lang: Lang;
@@ -26,6 +26,8 @@ export default function Prompt({ text, lang, size = "reading", mark, note, copya
   copyable?: boolean;
   /** The copy action as a quiet text button, and the bubble no wider than a message (560). */
   quiet?: boolean;
+  /** Told once « Copier la demande » put the request in the clipboard (R5: the page measures which requests serve). */
+  onCopied?: () => void;
 }) {
   const fr = lang !== "en";
   const bubble = (
@@ -38,7 +40,7 @@ export default function Prompt({ text, lang, size = "reading", mark, note, copya
   return (
     <div className={styles.prompt} data-prompt="" data-quiet={quiet || undefined}>
       {copyable
-        ? <CopyHost value={text} label={fr ? "Copier la demande" : "Copy the request"} done={fr ? "Copié" : "Copied"} tip={fr ? "Copier" : "Copy"}>{bubble}</CopyHost>
+        ? <CopyHost value={text} label={fr ? "Copier la demande" : "Copy the request"} done={fr ? "Copié" : "Copied"} tip={fr ? "Copier" : "Copy"} onCopied={onCopied}>{bubble}</CopyHost>
         : bubble}
       {note}
     </div>
