@@ -67,7 +67,9 @@ const budgets = {
   // Google Analytics) and the /agents/start guide, FR/EN: measured 15,611 files (+47, all accounted for). Ceiling +10; byte ceilings unchanged.
   // 2026-12-03: R4 merged with main (MediaCard alternatives, six submitted fiches): measured 15,832 files. The shared
   // critical-CSS assets rise from 1,142 to 1,228 as both sides' styles combine; CSS bytes stay under their ceiling. Ceiling +10.
-  files: 15_842,
+  // 2026-12-25: ten bilingual catalogue additions and their generated routes/CSS.
+  // Measured 15,946 files (810.9 MiB total); retain 10-file headroom, byte ceilings unchanged.
+  files: 15_956,
   // Four-listing release: measured total 850.2 MiB after Pixlr addition.
   // 2026-10-02 (US-NAV-01): search and menu buttons in the shared topbar add
   // about 2 KB of markup and critical CSS to each of the ~13,100 pages, plus
