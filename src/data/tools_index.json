@@ -61754,5 +61754,434 @@
       "lemlist",
       "taplio"
     ]
+  },
+  {
+    "id": "localbg",
+    "slug": "localbg",
+    "name": "LocalBG",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 4,
+      "notedOn": "2026-12-10",
+      "lastActivityVerifiedOn": null
+    },
+    "categoryId": "creation",
+    "shortDescription": "Détourer des images sur ton ordinateur, sans les téléverser.",
+    "shortDescriptionEn": "Remove image backgrounds on your own computer, without uploading them.",
+    "pricing": {
+      "free": "Détourage local d’images à l’unité et accès CLI.",
+      "paid": "Pro : 8 € HT/mois ou 81,60 € par an selon la grille ; Lifetime : 199 € pour un appareil."
+    },
+    "pricingEn": {
+      "free": "Local background removal one image at a time, with CLI.",
+      "paid": "Pro: €8/month excl. tax or €81.60 yearly as listed; Lifetime: €199 for one device."
+    },
+    "defaultMonthlyPrice": 8,
+    "compareMonthlyPrice": 8,
+    "nativePrices": [
+      {
+        "amount": 8,
+        "currency": "EUR",
+        "period": "monthly"
+      }
+    ],
+    "websiteUrl": "https://localbg.app/",
+    "substitution_cluster_v2": "ai-image-enhancement",
+    "relevantFor": [
+      "E-commerçants.",
+      "Photographes et designers."
+    ],
+    "alternatives": [
+      "remove-bg",
+      "adobe-photoshop"
+    ]
+  },
+  {
+    "id": "cinch-reminders",
+    "slug": "cinch-reminders",
+    "name": "Cinch: Reminders & Tasks",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 5,
+      "notedOn": "2026-12-10",
+      "lastActivityVerifiedOn": null
+    },
+    "categoryId": "organization",
+    "shortDescription": "Une vue chronologique pour tes rappels Apple, sans migration.",
+    "shortDescriptionEn": "A timeline for Apple Reminders, with no migration.",
+    "pricing": {
+      "free": "Chronologie et une liste personnalisée.",
+      "paid": "Cinch Pro : 9,99 € par an sur l’App Store français."
+    },
+    "pricingEn": {
+      "free": "Timeline and one custom list.",
+      "paid": "Cinch Pro: €9.99 per year on the French App Store."
+    },
+    "defaultMonthlyPrice": 0.83,
+    "compareMonthlyPrice": 0.83,
+    "nativePrices": [
+      {
+        "amount": 9.99,
+        "currency": "EUR",
+        "period": "once"
+      }
+    ],
+    "websiteUrl": "https://getcinch.app/",
+    "substitution_cluster_v2": "personal-task-manager",
+    "relevantFor": [
+      "Utilisateurs de Rappels Apple.",
+      "Indépendants sur Mac et iPhone."
+    ],
+    "alternatives": [
+      "todoist",
+      "notion"
+    ]
+  },
+  {
+    "id": "sendable",
+    "slug": "sendable",
+    "name": "Sendable",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 3,
+      "notedOn": "2026-12-10",
+      "lastActivityVerifiedOn": null
+    },
+    "categoryId": "communication",
+    "shortDescription": "Repérer des signaux de prospection et suivre les réponses LinkedIn au même endroit.",
+    "shortDescriptionEn": "Find prospecting signals and follow LinkedIn replies in one place.",
+    "pricing": {
+      "free": "Essai de sept jours avec carte : vingt prospects qualifiés et trois signaux. Aucun plan gratuit permanent.",
+      "paid": "Pro : 69 $US HT/mois au tarif affiché ou 690 $US HT/an. Offre gérée dès 1 500 $US/mois."
+    },
+    "pricingEn": {
+      "free": "Seven-day trial with card: twenty qualified leads and three signals. No permanent free plan.",
+      "paid": "Pro: USD 69/month as displayed or USD 690/year, excluding tax. Managed service from USD 1,500/month."
+    },
+    "defaultMonthlyPrice": 63.57,
+    "compareMonthlyPrice": 63.57,
+    "nativePrices": [
+      {
+        "amount": 69,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
+    "websiteUrl": "https://getsendable.io/",
+    "substitution_cluster_v2": "crm-prospection",
+    "relevantFor": [
+      "Petites équipes de vente B2B.",
+      "Agences de prospection."
+    ],
+    "alternatives": [
+      "apollo-io",
+      "lemlist"
+    ]
+  },
+  {
+    "id": "automater-lite",
+    "slug": "automater-lite",
+    "name": "Automater Lite",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 4,
+      "notedOn": "2026-12-10",
+      "lastActivityVerifiedOn": "2026-12-09"
+    },
+    "categoryId": "ai-general",
+    "shortDescription": "Un panneau local pour retrouver tes sessions d’assistants de code.",
+    "shortDescriptionEn": "A local panel to find sessions from your coding assistants.",
+    "pricing": {
+      "free": "Panneau local et historique des sessions prises en charge.",
+      "paid": "Lite est gratuit ; l’option Automater Pro est affichée à 50 $US/an."
+    },
+    "pricingEn": {
+      "free": "Local tray view and covered session history.",
+      "paid": "Lite is free; the Automater Pro upgrade is listed at USD 50/year."
+    },
+    "compareMonthlyPrice": 0,
+    "websiteUrl": "https://automater.ai/",
+    "substitution_cluster_v2": "ai-code-assistant",
+    "relevantFor": [
+      "Développeurs solo.",
+      "Équipes utilisant plusieurs clients IA."
+    ],
+    "alternatives": [
+      "cursor",
+      "chatgpt"
+    ]
+  },
+  {
+    "id": "conceptviz",
+    "slug": "conceptviz",
+    "name": "ConceptViz",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 3,
+      "notedOn": "2026-12-10",
+      "lastActivityVerifiedOn": null
+    },
+    "categoryId": "creation",
+    "shortDescription": "Préparer une première figure scientifique ou un schéma de cours.",
+    "shortDescriptionEn": "Draft a scientific figure or teaching diagram.",
+    "pricing": {
+      "free": "L’essai à l’inscription produit des images filigranées ; les montants annuels sont facturés pour l’année.",
+      "paid": "Grille française : pack de 28 crédits à 9,99 € ; Researcher 99,90 €/an, Lab 199,90 €/an, Pro 299,90 €/an. Offre Lifetime 189 € dans la limite annoncée."
+    },
+    "pricingEn": {
+      "free": "Sign-up credits produce watermarked images; yearly prices are billed annually.",
+      "paid": "French pricing: 28 credits for €9.99; Researcher €99.90/year, Lab €199.90/year, Pro €299.90/year. Limited Lifetime offer €189."
+    },
+    "defaultMonthlyPrice": 8.33,
+    "compareMonthlyPrice": 8.33,
+    "nativePrices": [
+      {
+        "amount": 99.9,
+        "currency": "EUR",
+        "period": "once"
+      }
+    ],
+    "websiteUrl": "https://conceptviz.app/",
+    "substitution_cluster_v2": "creative-suite",
+    "relevantFor": [
+      "Chercheurs et étudiants.",
+      "Enseignants."
+    ],
+    "alternatives": [
+      "canva",
+      "figma"
+    ]
+  },
+  {
+    "id": "chatyx",
+    "slug": "chatyx",
+    "name": "Chatyx",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 3,
+      "puissance": 3,
+      "reversibilite": 3,
+      "notedOn": "2026-12-25",
+      "lastActivityVerifiedOn": null
+    },
+    "categoryId": "communication",
+    "shortDescription": "Créer un chatbot de support à partir de tes propres contenus.",
+    "shortDescriptionEn": "Build a support chatbot from your own material.",
+    "pricing": {
+      "free": "Allocation de test : 1 bot, 1 source, 250 000 tokens messages, 10 000 stockage, 100 Mo. Pas un quota mensuel permanent.",
+      "paid": "Démarrage 19 €/mois (3 M tokens), Croissance 39 € (9 M), Scale-Up 79 € (30 M), Entreprise 149 € (80 M)."
+    },
+    "pricingEn": {
+      "free": "Trial allocation: 1 bot, 1 source, 250k message tokens, 10k storage tokens, 100 MB.",
+      "paid": "Starter $21/month (3M message tokens), Growth $43 (9M), Scale $87 (30M), Enterprise $162 (80M). English pricing page; checkout confirms currency and tax."
+    },
+    "hasConfirmedFreePlan": false,
+    "compareMonthlyPrice": 19,
+    "nativePrices": [
+      {
+        "amount": 19,
+        "currency": "EUR",
+        "period": "monthly"
+      },
+      {
+        "amount": 21,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
+    "websiteUrl": "https://chatyx.fr/",
+    "substitution_cluster_v2": "ai-chatbot-builder",
+    "relevantFor": [
+      "Indépendants",
+      "Petites équipes de support"
+    ],
+    "alternatives": [
+      "crisp",
+      "chatbase"
+    ]
+  },
+  {
+    "id": "videos-social",
+    "slug": "videos-social",
+    "name": "videos.social",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 3,
+      "puissance": 3,
+      "reversibilite": 3,
+      "notedOn": "2026-12-25",
+      "lastActivityVerifiedOn": null
+    },
+    "categoryId": "ai-general",
+    "shortDescription": "Transformer tes articles en vidéos narrées, scène par scène.",
+    "shortDescriptionEn": "Turn articles into narrated videos you can revise scene by scene.",
+    "pricing": {
+      "free": "Premier export offert ; brouillons, retouches et aperçus gratuits.",
+      "paid": "Packs sans abonnement : 10 $/10 exports, 27 $/30, 80 $/100. Chaque ratio exporté séparément consomme un crédit."
+    },
+    "pricingEn": {
+      "free": "First export free; drafting, revisions and previews free.",
+      "paid": "One-off packs: $10/10 exports, $27/30, $80/100. Each separately exported ratio uses a credit."
+    },
+    "hasConfirmedFreePlan": false,
+    "nativePrices": [
+      {
+        "amount": 10,
+        "currency": "USD",
+        "period": "once"
+      }
+    ],
+    "websiteUrl": "https://videos.social/",
+    "substitution_cluster_v2": "ai-transcription-editing",
+    "relevantFor": [
+      "Créateurs de contenu",
+      "Petites équipes éditoriales"
+    ],
+    "alternatives": [
+      "descript"
+    ]
+  },
+  {
+    "id": "startup-og",
+    "slug": "startup-og",
+    "name": "Startup OG",
+    "toolTrimRating": {
+      "valeurAjoutee": 3,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 3,
+      "notedOn": "2026-12-25",
+      "lastActivityVerifiedOn": null
+    },
+    "categoryId": "communication",
+    "shortDescription": "Découvrir des logiciels et référencer ton produit dans un annuaire de startups.",
+    "shortDescriptionEn": "Discover software and list your product in a startup directory.",
+    "pricing": {
+      "free": "Consultation gratuite ; fiche vérifiée gratuite avec badge.",
+      "paid": "Fiche vérifiée sans badge : 19 $ une fois. Publicités à la semaine ou au mois, selon emplacement."
+    },
+    "pricingEn": {
+      "free": "Free browsing; verified listing free with badge.",
+      "paid": "Verified listing without a badge: $19 once. Weekly or monthly advertising by placement."
+    },
+    "hasConfirmedFreePlan": true,
+    "nativePrices": [
+      {
+        "amount": 19,
+        "currency": "USD",
+        "period": "once"
+      }
+    ],
+    "websiteUrl": "https://startupog.com/",
+    "substitution_cluster_v2": "product-discovery-platform",
+    "relevantFor": [
+      "Fondateurs",
+      "Indépendants SaaS"
+    ],
+    "alternatives": [
+      "product-hunt"
+    ]
+  },
+  {
+    "id": "backlinkgenie",
+    "slug": "backlinkgenie",
+    "name": "BacklinkGenie",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 3,
+      "puissance": 4,
+      "reversibilite": 4,
+      "notedOn": "2026-12-25",
+      "lastActivityVerifiedOn": null
+    },
+    "categoryId": "email-productivity",
+    "shortDescription": "Identifier des articles pertinents pour proposer des mentions éditoriales.",
+    "shortDescriptionEn": "Find relevant articles where your product could earn an editorial mention.",
+    "pricing": {
+      "free": "Rapport prospect gratuit, jusqu’à 40 articles. Pas d’envoi inclus.",
+      "paid": "Starter 99 $/mois, Growth 249 $, Agency 499 $. Annuel standard : 990/2 490/4 990 $. Offre de fin d’année temporaire non retenue comme prix permanent."
+    },
+    "pricingEn": {
+      "free": "Free prospect report, up to 40 pages. No outreach included.",
+      "paid": "Starter $99/month, Growth $249, Agency $499. Regular annual billing: $990/2,490/4,990. Temporary year-end sale excluded from baseline."
+    },
+    "hasConfirmedFreePlan": false,
+    "nativePrices": [
+      {
+        "amount": 99,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
+    "websiteUrl": "https://backlinkgenie.com/",
+    "substitution_cluster_v2": "outbound-email",
+    "relevantFor": [
+      "Éditeurs SaaS",
+      "Agences SEO"
+    ],
+    "alternatives": [
+      "lemlist"
+    ]
+  },
+  {
+    "id": "unorouter",
+    "slug": "unorouter",
+    "name": "UnoRouter",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 3,
+      "puissance": 4,
+      "reversibilite": 3,
+      "notedOn": "2026-12-25",
+      "lastActivityVerifiedOn": null
+    },
+    "categoryId": "ai-general",
+    "shortDescription": "Accéder à plusieurs modèles d’IA avec une API compatible OpenAI.",
+    "shortDescriptionEn": "Use models from different providers through an OpenAI-compatible API.",
+    "pricing": {
+      "free": "Modèles gratuits avec limites variables ; chat intégré sans inscription pour certains modèles.",
+      "paid": "Lite 10 $/mois pour 15 $ de crédit ; Starter 20/40 $, Pro 50/100 $, Scale 100/200 $, Max 200/400 $. Recharge : 1 $ de crédit affiché pour 1,50 $ de paiement dans le sélecteur observé."
+    },
+    "pricingEn": {
+      "free": "Free models subject to limits; built-in chat supports free models without signup.",
+      "paid": "Lite $10/month for $15 credits; Starter $20/$40, Pro $50/$100, Scale $100/$200, Max $200/$400. The observed top-up selector showed $1 credit for $1.50 payment."
+    },
+    "hasConfirmedFreePlan": true,
+    "nativePrices": [
+      {
+        "amount": 10,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
+    "websiteUrl": "https://unorouter.com/",
+    "substitution_cluster_v2": "ai-general",
+    "relevantFor": [
+      "Développeurs indépendants",
+      "Petites équipes produit"
+    ],
+    "alternatives": [
+      "helicone"
+    ]
   }
 ]

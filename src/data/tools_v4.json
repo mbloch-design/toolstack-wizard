@@ -303497,5 +303497,3192 @@
       "researchedOn": "2026-11-25",
       "sources": 8
     }
+  },
+  {
+    "id": "localbg",
+    "slug": "localbg",
+    "name": "LocalBG",
+    "category": "creation",
+    "shortDescription": "Détourer des images sur ton ordinateur, sans les téléverser.",
+    "shortDescriptionEn": "Remove image backgrounds on your own computer, without uploading them.",
+    "description": "Détourer des images sur ton ordinateur, sans les téléverser.",
+    "longDescription": "LocalBG est un logiciel de détourage local pour marchands, photographes et designers. La version gratuite traite des images à l’unité sans crédits ni quota annoncé, et propose une interface en ligne de commande. Le Pro rend le flux plus utile en production : détourage par lots, vidéo/GIF et export PSD calqué. Tu peux t’en servir pour préparer des packshots sur le même poste que ses fichiers source, pas pour y faire toute la retouche.",
+    "longDescriptionEn": "LocalBG removes backgrounds on your own computer. The free tier covers individual images without a credit budget and includes command-line access. Pro is better suited to production work, with batch processing, video and GIF support, and layered PSD export. It is a useful first pass for product imagery, not a replacement for a full image editor.",
+    "pricing": {
+      "free": "Détourage local d’images à l’unité et accès CLI.",
+      "paid": "Pro : 8 € HT/mois ou 81,60 € par an selon la grille ; Lifetime : 199 € pour un appareil."
+    },
+    "pricingEn": {
+      "free": "Local background removal one image at a time, with CLI.",
+      "paid": "Pro: €8/month excl. tax or €81.60 yearly as listed; Lifetime: €199 for one device."
+    },
+    "pricing_v5": {
+      "compare_price_monthly_eur": 8,
+      "compare_plan_name": "Pro",
+      "compare_plan_kind": "monthly",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-10",
+      "official_source_url": "https://localbg.app/pricing",
+      "source_domain": "localbg.app",
+      "location_sensitive": false,
+      "usage_sensitive": false,
+      "cautions": [
+        "Essai Pro de trois jours avec renouvellement automatique.",
+        "L’accélération varie selon la plateforme et le matériel ; consulter le guide."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Free",
+          "summary": "Détourage local d’images à l’unité et accès CLI.",
+          "featureHighlights": [
+            "Détourage local d’images à l’unité et accès CLI."
+          ],
+          "detailsSourceUrl": "https://localbg.app/pricing",
+          "pricingUnit": "plan",
+          "isFree": true,
+          "isComparePlan": false,
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "unknown",
+          "billingPeriod": "monthly"
+        },
+        {
+          "planKey": "pro",
+          "displayName": "Pro",
+          "summary": "Lots, vidéos, GIF et PSD calqués ; trois appareils.",
+          "featureHighlights": [
+            "Lots, vidéos, GIF et PSD calqués ; trois appareils."
+          ],
+          "detailsSourceUrl": "https://localbg.app/pricing",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": true,
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 8,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "excluded",
+          "billingPeriod": "monthly"
+        },
+        {
+          "planKey": "annual",
+          "displayName": "Pro annual",
+          "summary": "Pro, facturé à l’année.",
+          "featureHighlights": [
+            "Pro, facturé à l’année."
+          ],
+          "detailsSourceUrl": "https://localbg.app/pricing",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": false,
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 81.6,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "unknown",
+          "billingPeriod": "yearly"
+        },
+        {
+          "planKey": "lifetime",
+          "displayName": "Lifetime",
+          "summary": "Licence à vie pour un appareil.",
+          "featureHighlights": [
+            "Licence à vie pour un appareil."
+          ],
+          "detailsSourceUrl": "https://localbg.app/pricing",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": false,
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 199,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "unknown",
+          "billingPeriod": "one_time"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": 8,
+      "compare_plan_name": "Pro",
+      "compare_plan_kind": "monthly",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-10",
+      "official_source_url": "https://localbg.app/pricing",
+      "source_domain": "localbg.app",
+      "location_sensitive": false,
+      "usage_sensitive": false,
+      "cautions": [
+        "Three-day Pro trial with automatic renewal.",
+        "Acceleration depends on platform and hardware; check the guide."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Free",
+          "summary": "Local background removal one image at a time, with CLI.",
+          "featureHighlights": [
+            "Local background removal one image at a time, with CLI."
+          ],
+          "detailsSourceUrl": "https://localbg.app/pricing",
+          "pricingUnit": "plan",
+          "isFree": true,
+          "isComparePlan": false,
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "unknown",
+          "billingPeriod": "monthly"
+        },
+        {
+          "planKey": "pro",
+          "displayName": "Pro",
+          "summary": "Batch, video, GIF and layered PSD; three devices.",
+          "featureHighlights": [
+            "Batch, video, GIF and layered PSD; three devices."
+          ],
+          "detailsSourceUrl": "https://localbg.app/pricing",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": true,
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 8,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "excluded",
+          "billingPeriod": "monthly"
+        },
+        {
+          "planKey": "annual",
+          "displayName": "Pro annual",
+          "summary": "Pro, billed yearly.",
+          "featureHighlights": [
+            "Pro, billed yearly."
+          ],
+          "detailsSourceUrl": "https://localbg.app/pricing",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": false,
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 81.6,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "unknown",
+          "billingPeriod": "yearly"
+        },
+        {
+          "planKey": "lifetime",
+          "displayName": "Lifetime",
+          "summary": "Lifetime license for one device.",
+          "featureHighlights": [
+            "Lifetime license for one device."
+          ],
+          "detailsSourceUrl": "https://localbg.app/pricing",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": false,
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 199,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "unknown",
+          "billingPeriod": "one_time"
+        }
+      ]
+    },
+    "websiteUrl": "https://localbg.app/",
+    "affiliateLink": null,
+    "pros": [
+      "Le modèle tourne sur l’ordinateur, sans téléversement des fichiers.",
+      "Le plan Free suffit pour traiter une image à la fois.",
+      "Le Pro propose les lots, la vidéo et le PSD calqué."
+    ],
+    "prosEn": [
+      "The model runs on your computer without uploading files.",
+      "Free is sufficient to process one image at a time.",
+      "Pro adds batches, video and layered PSD."
+    ],
+    "cons": [
+      "Le flux ne remplace pas un éditeur de retouche pour les finitions.",
+      "Les fichiers exportés restent réutilisables ; le PSD calqué est réservé aux offres qui l’incluent.",
+      "La qualité des contours et les performances n’ont pas été testées ici."
+    ],
+    "consEn": [
+      "It does not replace an image editor for final cleanup.",
+      "Exports can be reused; layered PSD is limited to tiers that include it.",
+      "Edge quality and speed were not tested here."
+    ],
+    "useCases": [
+      "Détourer une photo client sur son poste.",
+      "Préparer une série de packshots.",
+      "Retoucher un bord à partir du PSD exporté."
+    ],
+    "useCasesEn": [
+      "Remove a client photo background locally.",
+      "Prepare a product photo batch.",
+      "Refine an edge in the exported PSD."
+    ],
+    "relevantFor": [
+      "E-commerçants.",
+      "Photographes et designers."
+    ],
+    "relevantForEn": [
+      "Online sellers.",
+      "Photographers and designers."
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu veux éviter d’envoyer des images à un service distant."
+      ],
+      "avoidIf": [
+        "La retouche manuelle fait déjà partie de chaque image."
+      ],
+      "threshold": "Passe au Pro si les lots ou le PSD calqué éliminent une étape répétée."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You want to avoid sending images to a remote service."
+      ],
+      "avoidIf": [
+        "Manual retouching is part of every image anyway."
+      ],
+      "threshold": "Upgrade if batches or layered PSDs remove a repeated step."
+    },
+    "alternatives": [
+      "remove-bg",
+      "adobe-photoshop"
+    ],
+    "soloRelevance": "high",
+    "teamRelevance": "medium",
+    "tool_type": "satellite",
+    "substitutable": true,
+    "substitution_cluster_v2": "ai-image-enhancement",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 4,
+      "notedOn": "2026-12-10",
+      "lastActivityVerifiedOn": null,
+      "evidence": {
+        "valeurAjoutee": "Le modèle tourne sur l’ordinateur, sans téléversement des fichiers. https://localbg.app/pricing (2026-12-10).",
+        "simplicite": "Le plan Free suffit pour traiter une image à la fois. https://localbg.app/ (2026-12-10).",
+        "utilisation": "Le Pro propose les lots, la vidéo et le PSD calqué. https://localbg.app/ (2026-12-10).",
+        "puissance": "Le flux ne remplace pas un éditeur de retouche pour les finitions. https://localbg.app/pricing (2026-12-10).",
+        "reversibilite": "Les fichiers exportés restent réutilisables ; le PSD calqué est réservé aux offres qui l’incluent. https://localbg.app/pricing (2026-12-10)."
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "The model runs on your computer without uploading files. https://localbg.app/pricing (2026-12-10).",
+        "simplicite": "Free is sufficient to process one image at a time. https://localbg.app/ (2026-12-10).",
+        "utilisation": "Pro adds batches, video and layered PSD. https://localbg.app/ (2026-12-10).",
+        "puissance": "It does not replace an image editor for final cleanup. https://localbg.app/pricing (2026-12-10).",
+        "reversibilite": "Exports can be reused; layered PSD is limited to tiers that include it. https://localbg.app/pricing (2026-12-10)."
+      }
+    },
+    "tagline": {
+      "fr": "Détourer des images sur ton ordinateur, sans les téléverser.",
+      "en": "Remove image backgrounds on your own computer, without uploading them."
+    },
+    "seo": {
+      "metaDescription": "Détourer des images sur ton ordinateur, sans les téléverser.",
+      "presentationTitleFr": "LocalBG : détourer ses images sans les téléverser",
+      "presentationMetaDescriptionFr": "Détourer des images sur ton ordinateur, sans les téléverser.",
+      "idealForFr": "E-commerçants., Photographes et designers.",
+      "prixTitleFr": "Prix de LocalBG : dès {price}",
+      "prixMetaDescriptionFr": "Pro : 8 € HT/mois ou 81,60 € par an selon la grille ; Lifetime : 199 € pour un appareil.",
+      "altTitleFr": "Alternatives à LocalBG : Remove.bg, Adobe Photoshop",
+      "altMetaDescriptionFr": "Compare LocalBG, Remove.bg, Adobe Photoshop selon ton besoin.",
+      "avisTitleFr": "Avis LocalBG",
+      "avisMetaDescriptionFr": "LocalBG, noté {rating} sur ToolTrim : Détourer des images sur ton ordinateur, sans les téléverser.",
+      "metaDescriptionEn": "Remove image backgrounds on your own computer, without uploading them.",
+      "presentationTitleEn": "LocalBG: background removal without uploading your images",
+      "presentationMetaDescriptionEn": "Remove image backgrounds on your own computer, without uploading them.",
+      "idealForEn": "Online sellers., Photographers and designers.",
+      "prixTitleEn": "LocalBG pricing: from {price}",
+      "prixMetaDescriptionEn": "Pro: €8/month excl. tax or €81.60 yearly as listed; Lifetime: €199 for one device.",
+      "altTitleEn": "LocalBG alternatives: Remove.bg, Adobe Photoshop",
+      "altMetaDescriptionEn": "Compare LocalBG, Remove.bg, Adobe Photoshop for your workflow.",
+      "avisTitleEn": "LocalBG review",
+      "avisMetaDescriptionEn": "LocalBG, rated {rating} on ToolTrim: Remove image backgrounds on your own computer, without uploading them."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-10"
+    },
+    "research": {
+      "researchedOn": "2026-12-10",
+      "sources": 5
+    },
+    "defaultMonthlyPrice": 8
+  },
+  {
+    "id": "cinch-reminders",
+    "slug": "cinch-reminders",
+    "name": "Cinch: Reminders & Tasks",
+    "category": "organization",
+    "shortDescription": "Une vue chronologique pour tes rappels Apple, sans migration.",
+    "shortDescriptionEn": "A timeline for Apple Reminders, with no migration.",
+    "description": "Une vue chronologique pour tes rappels Apple, sans migration.",
+    "longDescription": "Cinch affiche tes rappels Apple dans une interface pensée pour organiser la journée. L’app reprend tes listes existantes et garde Siri dans le parcours. Sur Mac, les raccourcis et les filtres rendent le tri plus rapide. Pro ajoute notamment les événements de Calendrier dans la vue, les listes personnalisées illimitées et les filtres avancés. La fiche App Store indique que la saisie des dates en langage naturel fonctionne actuellement en anglais.",
+    "longDescriptionEn": "Cinch gives your existing Apple reminders a day-planning interface without asking you to migrate your lists. Siri still works, while the Mac app adds shortcuts and filtering. The Pro tier adds inline Calendar events, unlimited custom lists and more advanced filtering. The App Store listing currently documents natural-language entry in English.",
+    "pricing": {
+      "free": "Chronologie et une liste personnalisée.",
+      "paid": "Cinch Pro : 9,99 € par an sur l’App Store français."
+    },
+    "pricingEn": {
+      "free": "Timeline and one custom list.",
+      "paid": "Cinch Pro: €9.99 per year on the French App Store."
+    },
+    "pricing_v5": {
+      "compare_price_monthly_eur": 0.83,
+      "compare_plan_name": "Cinch Pro",
+      "compare_plan_kind": "yearly",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-10",
+      "official_source_url": "https://apps.apple.com/fr/app/cinch-reminders-tasks/id6777175332",
+      "source_domain": "apps.apple.com",
+      "location_sensitive": true,
+      "usage_sensitive": false,
+      "cautions": [
+        "Essai Pro de quatorze jours selon l’éditeur ; le prix dépend du pays App Store."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Free",
+          "summary": "Chronologie et une liste personnalisée.",
+          "featureHighlights": [
+            "Chronologie et une liste personnalisée."
+          ],
+          "detailsSourceUrl": "https://apps.apple.com/fr/app/cinch-reminders-tasks/id6777175332",
+          "pricingUnit": "plan",
+          "isFree": true,
+          "isComparePlan": false,
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "included",
+          "billingPeriod": "monthly"
+        },
+        {
+          "planKey": "pro",
+          "displayName": "Cinch Pro",
+          "summary": "Listes illimitées, calendrier intégré et partage familial.",
+          "featureHighlights": [
+            "Listes illimitées, calendrier intégré et partage familial."
+          ],
+          "detailsSourceUrl": "https://apps.apple.com/fr/app/cinch-reminders-tasks/id6777175332",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": true,
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 9.99,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "included",
+          "billingPeriod": "yearly"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": 0.83,
+      "compare_plan_name": "Cinch Pro",
+      "compare_plan_kind": "yearly",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-10",
+      "official_source_url": "https://apps.apple.com/fr/app/cinch-reminders-tasks/id6777175332",
+      "source_domain": "apps.apple.com",
+      "location_sensitive": true,
+      "usage_sensitive": false,
+      "cautions": [
+        "The publisher documents a fourteen-day Pro trial; App Store prices depend on country."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Free",
+          "summary": "Timeline and one custom list.",
+          "featureHighlights": [
+            "Timeline and one custom list."
+          ],
+          "detailsSourceUrl": "https://apps.apple.com/fr/app/cinch-reminders-tasks/id6777175332",
+          "pricingUnit": "plan",
+          "isFree": true,
+          "isComparePlan": false,
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "included",
+          "billingPeriod": "monthly"
+        },
+        {
+          "planKey": "pro",
+          "displayName": "Cinch Pro",
+          "summary": "Unlimited custom lists, inline Calendar and Family Sharing.",
+          "featureHighlights": [
+            "Unlimited custom lists, inline Calendar and Family Sharing."
+          ],
+          "detailsSourceUrl": "https://apps.apple.com/fr/app/cinch-reminders-tasks/id6777175332",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": true,
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 9.99,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "included",
+          "billingPeriod": "yearly"
+        }
+      ]
+    },
+    "websiteUrl": "https://getcinch.app/",
+    "affiliateLink": null,
+    "pros": [
+      "Rappels conservés dans le système Apple.",
+      "Chronologie et raccourcis Mac.",
+      "Compatible avec les rappels créés par Siri."
+    ],
+    "prosEn": [
+      "Reminders stay in Apple’s system.",
+      "Timeline and Mac shortcuts.",
+      "Works with reminders created through Siri."
+    ],
+    "cons": [
+      "Réservé aux appareils Apple.",
+      "Une seule liste personnalisée en gratuit.",
+      "Saisie de dates en langage naturel documentée en anglais."
+    ],
+    "consEn": [
+      "Apple devices only.",
+      "One custom list on the free tier.",
+      "Natural-language date entry documented in English."
+    ],
+    "useCases": [
+      "Préparer sa journée sur Mac.",
+      "Reprendre un rappel dicté sur iPhone.",
+      "Voir agenda et rappels ensemble avec Pro."
+    ],
+    "useCasesEn": [
+      "Plan the day on Mac.",
+      "Pick up a reminder dictated on iPhone.",
+      "See calendar and reminders together with Pro."
+    ],
+    "relevantFor": [
+      "Utilisateurs de Rappels Apple.",
+      "Indépendants sur Mac et iPhone."
+    ],
+    "relevantForEn": [
+      "Apple Reminders users.",
+      "Independent Mac and iPhone users."
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu veux une vue chronologique sur tes rappels existants."
+      ],
+      "avoidIf": [
+        "Ton équipe utilise des plateformes mixtes."
+      ],
+      "threshold": "Reste sur Rappels Apple si ses vues suffisent ; essaie Cinch si le tri quotidien te ralentit."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You want a timeline for existing reminders."
+      ],
+      "avoidIf": [
+        "Your team uses mixed platforms."
+      ],
+      "threshold": "Keep Apple Reminders if its views are enough; try Cinch if daily triage slows you down."
+    },
+    "alternatives": [
+      "todoist",
+      "notion"
+    ],
+    "soloRelevance": "high",
+    "teamRelevance": "medium",
+    "tool_type": "satellite",
+    "substitutable": true,
+    "substitution_cluster_v2": "personal-task-manager",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 5,
+      "notedOn": "2026-12-10",
+      "lastActivityVerifiedOn": null,
+      "evidence": {
+        "valeurAjoutee": "Chronologie et filtres sans changer de base de rappels. https://getcinch.app/support/ (2026-12-10).",
+        "simplicite": "Pas de compte supplémentaire ni de migration. https://getcinch.app/support/ (2026-12-10).",
+        "utilisation": "Rappels, Siri et synchronisation via iCloud. https://getcinch.app/support/ (2026-12-10).",
+        "puissance": "Calendrier intégré et listes illimitées sur Pro ; plateformes Apple uniquement. https://getcinch.app/support/ (2026-12-10).",
+        "reversibilite": "Les rappels restent dans Rappels Apple si tu arrêtes Cinch. https://getcinch.app/support/ (2026-12-10)."
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Timeline and filters over the existing reminder store. https://getcinch.app/support/ (2026-12-10).",
+        "simplicite": "No extra account or migration. https://getcinch.app/support/ (2026-12-10).",
+        "utilisation": "Reminders, Siri and sync through iCloud. https://getcinch.app/support/ (2026-12-10).",
+        "puissance": "Inline Calendar and unlimited lists in Pro; Apple-only. https://getcinch.app/support/ (2026-12-10).",
+        "reversibilite": "Tasks stay in Apple Reminders if you leave Cinch. https://getcinch.app/support/ (2026-12-10)."
+      }
+    },
+    "tagline": {
+      "fr": "Une vue chronologique pour tes rappels Apple, sans migration.",
+      "en": "A timeline for Apple Reminders, with no migration."
+    },
+    "seo": {
+      "metaDescription": "Une vue chronologique pour tes rappels Apple, sans migration.",
+      "presentationTitleFr": "Cinch : une meilleure vue sur Rappels, sans changer de système",
+      "presentationMetaDescriptionFr": "Une vue chronologique pour tes rappels Apple, sans migration.",
+      "idealForFr": "Utilisateurs de Rappels Apple., Indépendants sur Mac et iPhone.",
+      "prixTitleFr": "Prix de Cinch: Reminders & Tasks : dès {price}",
+      "prixMetaDescriptionFr": "Cinch Pro : 9,99 € par an sur l’App Store français.",
+      "altTitleFr": "Alternatives à Cinch: Reminders & Tasks : Todoist, Notion",
+      "altMetaDescriptionFr": "Compare Cinch: Reminders & Tasks, Todoist, Notion selon ton besoin.",
+      "avisTitleFr": "Avis Cinch: Reminders & Tasks",
+      "avisMetaDescriptionFr": "Cinch: Reminders & Tasks, noté {rating} sur ToolTrim : Une vue chronologique pour tes rappels Apple, sans migration.",
+      "metaDescriptionEn": "A timeline for Apple Reminders, with no migration.",
+      "presentationTitleEn": "Cinch: a clearer view of Apple Reminders",
+      "presentationMetaDescriptionEn": "A timeline for Apple Reminders, with no migration.",
+      "idealForEn": "Apple Reminders users., Independent Mac and iPhone users.",
+      "prixTitleEn": "Cinch: Reminders & Tasks pricing: from {price}",
+      "prixMetaDescriptionEn": "Cinch Pro: €9.99 per year on the French App Store.",
+      "altTitleEn": "Cinch: Reminders & Tasks alternatives: Todoist, Notion",
+      "altMetaDescriptionEn": "Compare Cinch: Reminders & Tasks, Todoist, Notion for your workflow.",
+      "avisTitleEn": "Cinch: Reminders & Tasks review",
+      "avisMetaDescriptionEn": "Cinch: Reminders & Tasks, rated {rating} on ToolTrim: A timeline for Apple Reminders, with no migration."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-10"
+    },
+    "research": {
+      "researchedOn": "2026-12-10",
+      "sources": 3
+    },
+    "defaultMonthlyPrice": 0.83
+  },
+  {
+    "id": "sendable",
+    "slug": "sendable",
+    "name": "Sendable",
+    "category": "communication",
+    "shortDescription": "Repérer des signaux de prospection et suivre les réponses LinkedIn au même endroit.",
+    "shortDescriptionEn": "Find prospecting signals and follow LinkedIn replies in one place.",
+    "description": "Repérer des signaux de prospection et suivre les réponses LinkedIn au même endroit.",
+    "longDescription": "Sendable part de signaux comme un changement de poste, une interaction ou un recrutement. Il filtre les profils selon la cible et peut lancer une séquence qui s’arrête à la réponse. Les échanges reviennent dans une boîte partagée ; HubSpot et Attio sont proposés pour le suivi CRM. Vérifie les règles LinkedIn avant de connecter un compte que tu ne peux pas perdre.",
+    "longDescriptionEn": "Sendable looks for signals such as a job change, engagement or hiring activity, filters prospects against a defined target profile and can run a sequence that stops when someone replies. Conversations go to a shared inbox, with HubSpot and Attio available for CRM sync. Check LinkedIn’s rules before connecting a business-critical account.",
+    "pricing": {
+      "free": "Essai de sept jours avec carte : vingt prospects qualifiés et trois signaux. Aucun plan gratuit permanent.",
+      "paid": "Pro : 69 $US HT/mois au tarif affiché ou 690 $US HT/an. Offre gérée dès 1 500 $US/mois."
+    },
+    "pricingEn": {
+      "free": "Seven-day trial with card: twenty qualified leads and three signals. No permanent free plan.",
+      "paid": "Pro: USD 69/month as displayed or USD 690/year, excluding tax. Managed service from USD 1,500/month."
+    },
+    "pricing_v5": {
+      "compare_price_monthly_eur": 63.57,
+      "compare_plan_name": "Pro",
+      "compare_plan_kind": "monthly",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-10",
+      "official_source_url": "https://getsendable.io/pricing",
+      "source_domain": "getsendable.io",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Essai de sept jours avec carte : vingt prospects qualifiés et trois signaux. Aucun plan gratuit permanent.",
+        "LinkedIn interdit les outils tiers qui automatisent son activité. Vérifie le risque avant d’utiliser un compte stratégique."
+      ],
+      "plans": [
+        {
+          "planKey": "pro",
+          "displayName": "Pro",
+          "summary": "Par compte LinkedIn ; 500 prospects qualifiés et cinq signaux actifs.",
+          "featureHighlights": [
+            "Par compte LinkedIn ; 500 prospects qualifiés et cinq signaux actifs."
+          ],
+          "detailsSourceUrl": "https://getsendable.io/pricing",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": true,
+          "observedMarket": "International",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 69,
+          "nativeCurrency": "USD",
+          "taxInclusion": "excluded",
+          "billingPeriod": "monthly"
+        },
+        {
+          "planKey": "annual",
+          "displayName": "Pro annual",
+          "summary": "Mêmes limites mensuelles, règlement annuel.",
+          "featureHighlights": [
+            "Mêmes limites mensuelles, règlement annuel."
+          ],
+          "detailsSourceUrl": "https://getsendable.io/pricing",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": false,
+          "observedMarket": "International",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 690,
+          "nativeCurrency": "USD",
+          "taxInclusion": "excluded",
+          "billingPeriod": "yearly"
+        },
+        {
+          "planKey": "managed",
+          "displayName": "Done for you",
+          "summary": "Offre gérée à partir de ce prix.",
+          "featureHighlights": [
+            "Offre gérée à partir de ce prix."
+          ],
+          "detailsSourceUrl": "https://getsendable.io/pricing",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": false,
+          "observedMarket": "International",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 1500,
+          "nativeCurrency": "USD",
+          "taxInclusion": "excluded",
+          "billingPeriod": "monthly"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": 63.57,
+      "compare_plan_name": "Pro",
+      "compare_plan_kind": "monthly",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-10",
+      "official_source_url": "https://getsendable.io/pricing",
+      "source_domain": "getsendable.io",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Seven-day trial with card: twenty qualified leads and three signals. No permanent free plan.",
+        "LinkedIn prohibits third-party activity automation. Check the risk before using a business-critical account."
+      ],
+      "plans": [
+        {
+          "planKey": "pro",
+          "displayName": "Pro",
+          "summary": "Per LinkedIn account; 500 qualified leads and five active signals.",
+          "featureHighlights": [
+            "Per LinkedIn account; 500 qualified leads and five active signals."
+          ],
+          "detailsSourceUrl": "https://getsendable.io/pricing",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": true,
+          "observedMarket": "International",
+          "observedLocale": "en",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 69,
+          "nativeCurrency": "USD",
+          "taxInclusion": "excluded",
+          "billingPeriod": "monthly"
+        },
+        {
+          "planKey": "annual",
+          "displayName": "Pro annual",
+          "summary": "Same monthly limits, billed annually.",
+          "featureHighlights": [
+            "Same monthly limits, billed annually."
+          ],
+          "detailsSourceUrl": "https://getsendable.io/pricing",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": false,
+          "observedMarket": "International",
+          "observedLocale": "en",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 690,
+          "nativeCurrency": "USD",
+          "taxInclusion": "excluded",
+          "billingPeriod": "yearly"
+        },
+        {
+          "planKey": "managed",
+          "displayName": "Done for you",
+          "summary": "Managed service starting at this amount.",
+          "featureHighlights": [
+            "Managed service starting at this amount."
+          ],
+          "detailsSourceUrl": "https://getsendable.io/pricing",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": false,
+          "observedMarket": "International",
+          "observedLocale": "en",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 1500,
+          "nativeCurrency": "USD",
+          "taxInclusion": "excluded",
+          "billingPeriod": "monthly"
+        }
+      ]
+    },
+    "websiteUrl": "https://getsendable.io/",
+    "affiliateLink": null,
+    "pros": [
+      "Priorisation par signaux d’activité professionnelle.",
+      "Boîte de réception partagée.",
+      "Intégrations HubSpot et Attio annoncées."
+    ],
+    "prosEn": [
+      "Prioritization by professional activity signals.",
+      "Shared inbox.",
+      "Documented HubSpot and Attio integrations."
+    ],
+    "cons": [
+      "Risque de restriction du compte LinkedIn.",
+      "Limites par compte connecté.",
+      "Aucun résultat commercial vérifié indépendamment."
+    ],
+    "consEn": [
+      "Risk of a LinkedIn account restriction.",
+      "Limits apply per connected account.",
+      "No independently verified sales outcomes."
+    ],
+    "useCases": [
+      "Trier des prospects avant de prendre contact.",
+      "Distribuer les réponses dans une petite équipe.",
+      "Relier un signal au suivi CRM."
+    ],
+    "useCasesEn": [
+      "Prioritize prospects before reaching out.",
+      "Distribute replies across a small team.",
+      "Connect a signal to CRM follow-up."
+    ],
+    "relevantFor": [
+      "Petites équipes de vente B2B.",
+      "Agences de prospection."
+    ],
+    "relevantForEn": [
+      "Small B2B sales teams.",
+      "Outbound agencies."
+    ],
+    "verdict": {
+      "keepIf": [
+        "Ton besoin porte d’abord sur la pertinence du moment de contact."
+      ],
+      "avoidIf": [
+        "Tu ne peux pas risquer de perdre l’accès à ton compte LinkedIn."
+      ],
+      "threshold": "Garde une approche manuelle si ce compte est stratégique."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "Your first bottleneck is timing outreach."
+      ],
+      "avoidIf": [
+        "You cannot risk losing access to your LinkedIn account."
+      ],
+      "threshold": "Stay manual if the account is business-critical."
+    },
+    "alternatives": [
+      "apollo-io",
+      "lemlist"
+    ],
+    "soloRelevance": "high",
+    "teamRelevance": "medium",
+    "tool_type": "satellite",
+    "substitutable": true,
+    "substitution_cluster_v2": "crm-prospection",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 3,
+      "notedOn": "2026-12-10",
+      "lastActivityVerifiedOn": null,
+      "evidence": {
+        "valeurAjoutee": "Les signaux aident à trier des profils avant le contact ; pas de gain commercial mesuré ici. https://getsendable.io/pricing (2026-12-10).",
+        "simplicite": "Démarrage à partir d’un compte et d’un profil cible ; paramétrage nécessaire. https://getsendable.io/pricing (2026-12-10).",
+        "utilisation": "Signaux et réponses réunis dans une boîte partagée. https://getsendable.io/pricing (2026-12-10).",
+        "puissance": "Plusieurs types de signaux et intégrations CRM ; périmètre LinkedIn. https://getsendable.io/pricing (2026-12-10).",
+        "reversibilite": "Synchronisation CRM annoncée ; export exhaustif des historiques non vérifié. https://getsendable.io/pricing (2026-12-10)."
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Signals help triage profiles before contact; no sales lift measured here. https://getsendable.io/pricing (2026-12-10).",
+        "simplicite": "Setup starts from a connected account and target profile; configuration required. https://getsendable.io/pricing (2026-12-10).",
+        "utilisation": "Signals and replies feed a shared inbox. https://getsendable.io/pricing (2026-12-10).",
+        "puissance": "Several kinds of signal and CRM integrations, within LinkedIn. https://getsendable.io/pricing (2026-12-10).",
+        "reversibilite": "CRM sync is documented; full history export is unverified. https://getsendable.io/pricing (2026-12-10)."
+      }
+    },
+    "tagline": {
+      "fr": "Repérer des signaux de prospection et suivre les réponses LinkedIn au même endroit.",
+      "en": "Find prospecting signals and follow LinkedIn replies in one place."
+    },
+    "seo": {
+      "metaDescription": "Repérer des signaux de prospection et suivre les réponses LinkedIn au même endroit.",
+      "presentationTitleFr": "Sendable : prospecter au bon moment sur LinkedIn",
+      "presentationMetaDescriptionFr": "Repérer des signaux de prospection et suivre les réponses LinkedIn au même endroit.",
+      "idealForFr": "Petites équipes de vente B2B., Agences de prospection.",
+      "prixTitleFr": "Prix de Sendable : dès {price}",
+      "prixMetaDescriptionFr": "Pro : 69 $US HT/mois au tarif affiché ou 690 $US HT/an. Offre gérée dès 1 500 $US/mois.",
+      "altTitleFr": "Alternatives à Sendable : Apollo.io, Lemlist",
+      "altMetaDescriptionFr": "Compare Sendable, Apollo.io, Lemlist selon ton besoin.",
+      "avisTitleFr": "Avis Sendable",
+      "avisMetaDescriptionFr": "Sendable, noté {rating} sur ToolTrim : Repérer des signaux de prospection et suivre les réponses LinkedIn au même endroit.",
+      "metaDescriptionEn": "Find prospecting signals and follow LinkedIn replies in one place.",
+      "presentationTitleEn": "Sendable: lead with a signal, not a cold list",
+      "presentationMetaDescriptionEn": "Find prospecting signals and follow LinkedIn replies in one place.",
+      "idealForEn": "Small B2B sales teams., Outbound agencies.",
+      "prixTitleEn": "Sendable pricing: from {price}",
+      "prixMetaDescriptionEn": "Pro: USD 69/month as displayed or USD 690/year, excluding tax. Managed service from USD 1,500/month.",
+      "altTitleEn": "Sendable alternatives: Apollo.io, Lemlist",
+      "altMetaDescriptionEn": "Compare Sendable, Apollo.io, Lemlist for your workflow.",
+      "avisTitleEn": "Sendable review",
+      "avisMetaDescriptionEn": "Sendable, rated {rating} on ToolTrim: Find prospecting signals and follow LinkedIn replies in one place."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-10"
+    },
+    "research": {
+      "researchedOn": "2026-12-10",
+      "sources": 3
+    },
+    "defaultMonthlyPrice": 63.57
+  },
+  {
+    "id": "automater-lite",
+    "slug": "automater-lite",
+    "name": "Automater Lite",
+    "category": "ai-general",
+    "shortDescription": "Un panneau local pour retrouver tes sessions d’assistants de code.",
+    "shortDescriptionEn": "A local panel to find sessions from your coding assistants.",
+    "description": "Un panneau local pour retrouver tes sessions d’assistants de code.",
+    "longDescription": "Automater Lite indexe localement les historiques que ses outils compatibles écrivent déjà sur la machine. Une fenêtre permet de rechercher une session, de repérer un agent qui attend une réponse et de consulter des compteurs d’usage pour les fournisseurs couverts. C’est un poste d’observation pour les workflows multi-agents, pas un nouvel assistant de code. Le catalogue Automater distingue Lite de Mini, Desktop et Mobile.",
+    "longDescriptionEn": "Automater Lite indexes session files that supported tools already store on your computer. From one tray panel you can search previous conversations, see when an agent needs attention and check usage for supported providers. It organizes existing coding agents rather than replacing them. Automater lists Lite separately from Mini, Desktop and Mobile.",
+    "pricing": {
+      "free": "Panneau local et historique des sessions prises en charge.",
+      "paid": "Lite est gratuit ; l’option Automater Pro est affichée à 50 $US/an."
+    },
+    "pricingEn": {
+      "free": "Local tray view and covered session history.",
+      "paid": "Lite is free; the Automater Pro upgrade is listed at USD 50/year."
+    },
+    "pricing_v5": {
+      "compare_price_monthly_eur": 0,
+      "compare_plan_name": "Lite",
+      "compare_plan_kind": "free",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-10",
+      "official_source_url": "https://automater.ai/downloads/",
+      "source_domain": "automater.ai",
+      "location_sensitive": false,
+      "usage_sensitive": false,
+      "cautions": [
+        "Les téléchargements Lite sont distincts de Mini et de Desktop bêta."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Lite",
+          "summary": "Panneau local et historique des sessions prises en charge.",
+          "featureHighlights": [
+            "Panneau local et historique des sessions prises en charge."
+          ],
+          "detailsSourceUrl": "https://automater.ai/downloads/",
+          "pricingUnit": "plan",
+          "isFree": true,
+          "isComparePlan": true,
+          "observedMarket": "International",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "taxInclusion": "unknown",
+          "billingPeriod": "monthly"
+        },
+        {
+          "planKey": "pro",
+          "displayName": "Automater Pro",
+          "summary": "Option séparée : commandes, Fleet et voix cloud.",
+          "featureHighlights": [
+            "Option séparée : commandes, Fleet et voix cloud."
+          ],
+          "detailsSourceUrl": "https://automater.ai/downloads/",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": false,
+          "observedMarket": "International",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 50,
+          "nativeCurrency": "USD",
+          "taxInclusion": "unknown",
+          "billingPeriod": "yearly"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": 0,
+      "compare_plan_name": "Lite",
+      "compare_plan_kind": "free",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-10",
+      "official_source_url": "https://automater.ai/downloads/",
+      "source_domain": "automater.ai",
+      "location_sensitive": false,
+      "usage_sensitive": false,
+      "cautions": [
+        "Lite downloads are separate from Mini and Desktop beta."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Lite",
+          "summary": "Local tray view and covered session history.",
+          "featureHighlights": [
+            "Local tray view and covered session history."
+          ],
+          "detailsSourceUrl": "https://automater.ai/downloads/",
+          "pricingUnit": "plan",
+          "isFree": true,
+          "isComparePlan": true,
+          "observedMarket": "International",
+          "observedLocale": "en",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "taxInclusion": "unknown",
+          "billingPeriod": "monthly"
+        },
+        {
+          "planKey": "pro",
+          "displayName": "Automater Pro",
+          "summary": "Separate upgrade: computer control, Fleet and cloud voice.",
+          "featureHighlights": [
+            "Separate upgrade: computer control, Fleet and cloud voice."
+          ],
+          "detailsSourceUrl": "https://automater.ai/downloads/",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": false,
+          "observedMarket": "International",
+          "observedLocale": "en",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 50,
+          "nativeCurrency": "USD",
+          "taxInclusion": "unknown",
+          "billingPeriod": "yearly"
+        }
+      ]
+    },
+    "websiteUrl": "https://automater.ai/",
+    "affiliateLink": null,
+    "pros": [
+      "Une seule vue pour retrouver des sessions de plusieurs outils.",
+      "Lite est disponible sans abonnement payant.",
+      "L’index local s’appuie sur les historiques des outils compatibles."
+    ],
+    "prosEn": [
+      "One view for finding sessions across tools.",
+      "Lite is available without a paid subscription.",
+      "The local index uses history from supported tools."
+    ],
+    "cons": [
+      "Compatibilité variable selon le client de code et le système.",
+      "Les historiques restent dans les clients d’origine ; l’index n’est pas un export universel.",
+      "Les statistiques d’usage peuvent être désactivées selon l’éditeur."
+    ],
+    "consEn": [
+      "Coverage varies by coding client and platform.",
+      "Original clients retain their history; the index is not a universal export.",
+      "The publisher says usage reporting can be switched off."
+    ],
+    "useCases": [
+      "Retrouver une décision dans une session précédente.",
+      "Repérer une session qui attend de l’attention.",
+      "Consulter l’usage des fournisseurs pris en charge."
+    ],
+    "useCasesEn": [
+      "Find a decision in an earlier session.",
+      "Identify a session that needs attention.",
+      "Review usage for supported providers."
+    ],
+    "relevantFor": [
+      "Développeurs solo.",
+      "Équipes utilisant plusieurs clients IA."
+    ],
+    "relevantForEn": [
+      "Solo developers.",
+      "Teams using several AI clients."
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu alternes plusieurs historiques de code assisté."
+      ],
+      "avoidIf": [
+        "Un seul client natif couvre ton besoin."
+      ],
+      "threshold": "Reste sur Lite si la consultation suffit."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You alternate between several AI coding histories."
+      ],
+      "avoidIf": [
+        "One native client already meets your needs."
+      ],
+      "threshold": "Stay with Lite if observation is all you need."
+    },
+    "alternatives": [
+      "cursor",
+      "chatgpt"
+    ],
+    "soloRelevance": "high",
+    "teamRelevance": "medium",
+    "tool_type": "satellite",
+    "substitutable": true,
+    "substitution_cluster_v2": "ai-code-assistant",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 4,
+      "notedOn": "2026-12-10",
+      "lastActivityVerifiedOn": "2026-12-09",
+      "evidence": {
+        "valeurAjoutee": "Une seule vue pour retrouver des sessions de plusieurs outils. https://automater.ai/downloads/ (2026-12-10).",
+        "simplicite": "Lite est disponible sans abonnement payant. https://automater.ai/ (2026-12-10).",
+        "utilisation": "L’index local s’appuie sur les historiques des outils compatibles. https://automater.ai/ (2026-12-10).",
+        "puissance": "Compatibilité variable selon le client de code et le système. https://automater.ai/downloads/ (2026-12-10).",
+        "reversibilite": "Les historiques restent dans les clients d’origine ; l’index n’est pas un export universel. https://automater.ai/downloads/ (2026-12-10)."
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "One view for finding sessions across tools. https://automater.ai/downloads/ (2026-12-10).",
+        "simplicite": "Lite is available without a paid subscription. https://automater.ai/ (2026-12-10).",
+        "utilisation": "The local index uses history from supported tools. https://automater.ai/ (2026-12-10).",
+        "puissance": "Coverage varies by coding client and platform. https://automater.ai/downloads/ (2026-12-10).",
+        "reversibilite": "Original clients retain their history; the index is not a universal export. https://automater.ai/downloads/ (2026-12-10)."
+      }
+    },
+    "tagline": {
+      "fr": "Un panneau local pour retrouver tes sessions d’assistants de code.",
+      "en": "A local panel to find sessions from your coding assistants."
+    },
+    "seo": {
+      "metaDescription": "Un panneau local pour retrouver tes sessions d’assistants de code.",
+      "presentationTitleFr": "Automater Lite : retrouver ses sessions IA sans rouvrir cinq terminaux",
+      "presentationMetaDescriptionFr": "Un panneau local pour retrouver tes sessions d’assistants de code.",
+      "idealForFr": "Développeurs solo., Équipes utilisant plusieurs clients IA.",
+      "prixTitleFr": "Prix de Automater Lite",
+      "prixMetaDescriptionFr": "Lite est gratuit ; l’option Automater Pro est affichée à 50 $US/an.",
+      "altTitleFr": "Alternatives à Automater Lite : Cursor, ChatGPT",
+      "altMetaDescriptionFr": "Compare Automater Lite, Cursor, ChatGPT selon ton besoin.",
+      "avisTitleFr": "Avis Automater Lite",
+      "avisMetaDescriptionFr": "Automater Lite, noté {rating} sur ToolTrim : Un panneau local pour retrouver tes sessions d’assistants de code.",
+      "metaDescriptionEn": "A local panel to find sessions from your coding assistants.",
+      "presentationTitleEn": "Automater Lite: a local view of your AI coding sessions",
+      "presentationMetaDescriptionEn": "A local panel to find sessions from your coding assistants.",
+      "idealForEn": "Solo developers., Teams using several AI clients.",
+      "prixTitleEn": "Automater Lite pricing",
+      "prixMetaDescriptionEn": "Lite is free; the Automater Pro upgrade is listed at USD 50/year.",
+      "altTitleEn": "Automater Lite alternatives: Cursor, ChatGPT",
+      "altMetaDescriptionEn": "Compare Automater Lite, Cursor, ChatGPT for your workflow.",
+      "avisTitleEn": "Automater Lite review",
+      "avisMetaDescriptionEn": "Automater Lite, rated {rating} on ToolTrim: A local panel to find sessions from your coding assistants."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-10"
+    },
+    "research": {
+      "researchedOn": "2026-12-10",
+      "sources": 3
+    }
+  },
+  {
+    "id": "conceptviz",
+    "slug": "conceptviz",
+    "name": "ConceptViz",
+    "category": "creation",
+    "shortDescription": "Préparer une première figure scientifique ou un schéma de cours.",
+    "shortDescriptionEn": "Draft a scientific figure or teaching diagram.",
+    "description": "Préparer une première figure scientifique ou un schéma de cours.",
+    "longDescription": "ConceptViz transforme un texte ou une consigne en figure scientifique, diagramme de méthode ou graphique. On peut demander une retouche ciblée, conserver les versions et exporter en SVG ou en PowerPoint éditable. Le site prévient que l’export est un redessin : relisez les libellés, les valeurs, les flèches et la mise en page avant de réutiliser le fichier. Le texte vectorisé ne reste pas toujours éditable. Le coût SVG ou PPTX est déduit des crédits.",
+    "longDescriptionEn": "ConceptViz turns a description into a scientific illustration, methods diagram or chart. It supports targeted revisions, version history and SVG or editable PowerPoint export. The vendor describes the editable export as a redraw, so check labels, values, arrows and layout before reuse. Traced text is not always editable. SVG and PPTX exports consume credits.",
+    "pricing": {
+      "free": "L’essai à l’inscription produit des images filigranées ; les montants annuels sont facturés pour l’année.",
+      "paid": "Grille française : pack de 28 crédits à 9,99 € ; Researcher 99,90 €/an, Lab 199,90 €/an, Pro 299,90 €/an. Offre Lifetime 189 € dans la limite annoncée."
+    },
+    "pricingEn": {
+      "free": "Sign-up credits produce watermarked images; yearly prices are billed annually.",
+      "paid": "French pricing: 28 credits for €9.99; Researcher €99.90/year, Lab €199.90/year, Pro €299.90/year. Limited Lifetime offer €189."
+    },
+    "pricing_v5": {
+      "compare_price_monthly_eur": 8.33,
+      "compare_plan_name": "Researcher",
+      "compare_plan_kind": "yearly",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-10",
+      "official_source_url": "https://conceptviz.app/fr/pricing",
+      "source_domain": "conceptviz.app",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "L’essai à l’inscription produit des images filigranées ; les montants annuels sont facturés pour l’année.",
+        "Export SVG ou PPTX : respectivement deux et quatre crédits sur un plan, quatre et huit sans plan. L’export du texte peut être vectorisé."
+      ],
+      "plans": [
+        {
+          "planKey": "pack",
+          "displayName": "Essential",
+          "summary": "Pack de 28 crédits non expirants.",
+          "featureHighlights": [
+            "Pack de 28 crédits non expirants."
+          ],
+          "detailsSourceUrl": "https://conceptviz.app/fr/pricing",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": false,
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 9.99,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "unknown",
+          "billingPeriod": "one_time"
+        },
+        {
+          "planKey": "researcher",
+          "displayName": "Researcher",
+          "summary": "35 crédits par mois, un siège.",
+          "featureHighlights": [
+            "35 crédits par mois, un siège."
+          ],
+          "detailsSourceUrl": "https://conceptviz.app/fr/pricing",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": true,
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 99.9,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "unknown",
+          "billingPeriod": "yearly"
+        },
+        {
+          "planKey": "lab",
+          "displayName": "Lab",
+          "summary": "75 crédits par mois, un siège.",
+          "featureHighlights": [
+            "75 crédits par mois, un siège."
+          ],
+          "detailsSourceUrl": "https://conceptviz.app/fr/pricing",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": false,
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 199.9,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "unknown",
+          "billingPeriod": "yearly"
+        },
+        {
+          "planKey": "pro",
+          "displayName": "Pro",
+          "summary": "120 crédits par mois, accès API et sièges sur demande.",
+          "featureHighlights": [
+            "120 crédits par mois, accès API et sièges sur demande."
+          ],
+          "detailsSourceUrl": "https://conceptviz.app/fr/pricing",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": false,
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 299.9,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "unknown",
+          "billingPeriod": "yearly"
+        },
+        {
+          "planKey": "lifetime",
+          "displayName": "Lifetime",
+          "summary": "Offre saisonnière pour 650 crédits, fin annoncée le 26 décembre.",
+          "featureHighlights": [
+            "Offre saisonnière pour 650 crédits, fin annoncée le 26 décembre."
+          ],
+          "detailsSourceUrl": "https://conceptviz.app/fr/pricing",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": false,
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 189,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "unknown",
+          "billingPeriod": "one_time"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": 8.33,
+      "compare_plan_name": "Researcher",
+      "compare_plan_kind": "yearly",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-10",
+      "official_source_url": "https://conceptviz.app/fr/pricing",
+      "source_domain": "conceptviz.app",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Sign-up credits produce watermarked images; yearly prices are billed annually.",
+        "SVG or PPTX export costs two or four credits on a plan, four or eight without a plan. Text may be outlined."
+      ],
+      "plans": [
+        {
+          "planKey": "pack",
+          "displayName": "Essential",
+          "summary": "28 non-expiring credits.",
+          "featureHighlights": [
+            "28 non-expiring credits."
+          ],
+          "detailsSourceUrl": "https://conceptviz.app/fr/pricing",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": false,
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 9.99,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "unknown",
+          "billingPeriod": "one_time"
+        },
+        {
+          "planKey": "researcher",
+          "displayName": "Researcher",
+          "summary": "35 credits each month, one seat.",
+          "featureHighlights": [
+            "35 credits each month, one seat."
+          ],
+          "detailsSourceUrl": "https://conceptviz.app/fr/pricing",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": true,
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 99.9,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "unknown",
+          "billingPeriod": "yearly"
+        },
+        {
+          "planKey": "lab",
+          "displayName": "Lab",
+          "summary": "75 credits each month, one seat.",
+          "featureHighlights": [
+            "75 credits each month, one seat."
+          ],
+          "detailsSourceUrl": "https://conceptviz.app/fr/pricing",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": false,
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 199.9,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "unknown",
+          "billingPeriod": "yearly"
+        },
+        {
+          "planKey": "pro",
+          "displayName": "Pro",
+          "summary": "120 credits each month, API access and seats on request.",
+          "featureHighlights": [
+            "120 credits each month, API access and seats on request."
+          ],
+          "detailsSourceUrl": "https://conceptviz.app/fr/pricing",
+          "pricingUnit": "plan",
+          "isFree": false,
+          "isComparePlan": false,
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 299.9,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "unknown",
+          "billingPeriod": "yearly"
+        },
+        {
+          "planKey": "lifetime",
+          "displayName": "Lifetime",
+          "summary": "Seasonal offer for 650 credits, listed through December 26.",
+          "featureHighlights": [
+            "Seasonal offer for 650 credits, listed through December 26."
+          ],
+          "detailsSourceUrl": "https://conceptviz.app/fr/pricing",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": false,
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-10",
+          "lastConfirmedOn": "2026-12-10",
+          "nativeAmount": 189,
+          "nativeCurrency": "EUR",
+          "taxInclusion": "unknown",
+          "billingPeriod": "one_time"
+        }
+      ]
+    },
+    "websiteUrl": "https://conceptviz.app/",
+    "affiliateLink": null,
+    "pros": [
+      "Transforme une consigne en première composition.",
+      "La génération et ses crédits sont présentés avant la dépense.",
+      "Les formats SVG et PowerPoint sont proposés."
+    ],
+    "prosEn": [
+      "Turns a brief into an initial layout.",
+      "Generation and its credit cost are shown up front.",
+      "SVG and PowerPoint formats are available."
+    ],
+    "cons": [
+      "Une image générée ne vérifie ni les données ni les conclusions.",
+      "Le SVG issu d’une image peut être un tracé, avec texte converti en contours.",
+      "Les crédits de forfait ne se reportent pas."
+    ],
+    "consEn": [
+      "Generated imagery verifies neither the data nor the conclusions.",
+      "Image-derived SVG can be a trace with outlined text.",
+      "Plan credits do not roll over."
+    ],
+    "useCases": [
+      "Ébaucher un schéma de méthode général.",
+      "Préparer un support de cours.",
+      "Explorer la composition d’un résumé graphique."
+    ],
+    "useCasesEn": [
+      "Draft a high-level methods diagram.",
+      "Prepare a teaching visual.",
+      "Explore layouts for a graphical abstract."
+    ],
+    "relevantFor": [
+      "Chercheurs et étudiants.",
+      "Enseignants."
+    ],
+    "relevantForEn": [
+      "Researchers and students.",
+      "Teachers."
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu as besoin d’une première composition à corriger."
+      ],
+      "avoidIf": [
+        "Tu as besoin de données validées ou d’un vecteur retouchable caractère par caractère."
+      ],
+      "threshold": "Relis toutes les valeurs et vérifie les règles de la revue avant publication."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You need a first composition to refine."
+      ],
+      "avoidIf": [
+        "You need validated data or character-level editing."
+      ],
+      "threshold": "Review every value and check your journal’s rules before publication."
+    },
+    "alternatives": [
+      "canva",
+      "figma"
+    ],
+    "soloRelevance": "high",
+    "teamRelevance": "medium",
+    "tool_type": "satellite",
+    "substitutable": true,
+    "substitution_cluster_v2": "creative-suite",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 3,
+      "notedOn": "2026-12-10",
+      "lastActivityVerifiedOn": null,
+      "evidence": {
+        "valeurAjoutee": "Transforme une consigne en première composition. https://conceptviz.app/fr/pricing (2026-12-10).",
+        "simplicite": "La génération et ses crédits sont présentés avant la dépense. https://conceptviz.app/ (2026-12-10).",
+        "utilisation": "Les formats SVG et PowerPoint sont proposés. https://conceptviz.app/ (2026-12-10).",
+        "puissance": "Une image générée ne vérifie ni les données ni les conclusions. https://conceptviz.app/fr/pricing (2026-12-10).",
+        "reversibilite": "Le SVG issu d’une image peut être un tracé, avec texte converti en contours. https://conceptviz.app/fr/pricing (2026-12-10)."
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Turns a brief into an initial layout. https://conceptviz.app/fr/pricing (2026-12-10).",
+        "simplicite": "Generation and its credit cost are shown up front. https://conceptviz.app/ (2026-12-10).",
+        "utilisation": "SVG and PowerPoint formats are available. https://conceptviz.app/ (2026-12-10).",
+        "puissance": "Generated imagery verifies neither the data nor the conclusions. https://conceptviz.app/fr/pricing (2026-12-10).",
+        "reversibilite": "Image-derived SVG can be a trace with outlined text. https://conceptviz.app/fr/pricing (2026-12-10)."
+      }
+    },
+    "tagline": {
+      "fr": "Préparer une première figure scientifique ou un schéma de cours.",
+      "en": "Draft a scientific figure or teaching diagram."
+    },
+    "seo": {
+      "metaDescription": "Préparer une première figure scientifique ou un schéma de cours.",
+      "presentationTitleFr": "ConceptViz : passer d’une méthode de recherche à un premier schéma",
+      "presentationMetaDescriptionFr": "Préparer une première figure scientifique ou un schéma de cours.",
+      "idealForFr": "Chercheurs et étudiants., Enseignants.",
+      "prixTitleFr": "Prix de ConceptViz : dès {price}",
+      "prixMetaDescriptionFr": "Grille française : pack de 28 crédits à 9,99 € ; Researcher 99,90 €/an, Lab 199,90 €/an, Pro 299,90 €/an. Offre Lifetime 189 € dans la limite annoncée.",
+      "altTitleFr": "Alternatives à ConceptViz : Canva, Figma",
+      "altMetaDescriptionFr": "Compare ConceptViz, Canva, Figma selon ton besoin.",
+      "avisTitleFr": "Avis ConceptViz",
+      "avisMetaDescriptionFr": "ConceptViz, noté {rating} sur ToolTrim : Préparer une première figure scientifique ou un schéma de cours.",
+      "metaDescriptionEn": "Draft a scientific figure or teaching diagram.",
+      "presentationTitleEn": "ConceptViz: a first draft for a scientific figure",
+      "presentationMetaDescriptionEn": "Draft a scientific figure or teaching diagram.",
+      "idealForEn": "Researchers and students., Teachers.",
+      "prixTitleEn": "ConceptViz pricing: from {price}",
+      "prixMetaDescriptionEn": "French pricing: 28 credits for €9.99; Researcher €99.90/year, Lab €199.90/year, Pro €299.90/year. Limited Lifetime offer €189.",
+      "altTitleEn": "ConceptViz alternatives: Canva, Figma",
+      "altMetaDescriptionEn": "Compare ConceptViz, Canva, Figma for your workflow.",
+      "avisTitleEn": "ConceptViz review",
+      "avisMetaDescriptionEn": "ConceptViz, rated {rating} on ToolTrim: Draft a scientific figure or teaching diagram."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-10"
+    },
+    "research": {
+      "researchedOn": "2026-12-10",
+      "sources": 4
+    },
+    "defaultMonthlyPrice": 8.33
+  },
+  {
+    "id": "chatyx",
+    "slug": "chatyx",
+    "name": "Chatyx",
+    "category": "communication",
+    "shortDescription": "Créer un chatbot de support à partir de tes propres contenus.",
+    "shortDescriptionEn": "Build a support chatbot from your own material.",
+    "description": "Créer un chatbot de support à partir de tes propres contenus.",
+    "longDescription": "Chatyx indexe les pages et documents que tu lui fournis pour répondre aux questions de tes clients. Tu choisis les sources, les consignes, le ton et le canal : site, WhatsApp ou Telegram. Une réponse consomme des tokens pour la question, le contexte et la génération, ce qui rend le budget dépendant de la longueur et des sources utilisées.\n\nGarde tes documents d’origine et vérifie les réponses sensibles avant de déployer le widget. L’export de compte ne reprend pas toutes les conversations ni tous les fichiers.",
+    "longDescriptionEn": "Chatyx retrieves information from the website pages and files you provide and uses it to answer customer questions. Configure its sources, tone and instructions, then choose a website widget, WhatsApp or Telegram. The context included in each reply affects token consumption, so identical conversation counts may cost different amounts.\n\nKeep the original documents and check sensitive answers before deployment. The documented account export does not include every conversation or file.",
+    "pricing": {
+      "free": "Allocation de test : 1 bot, 1 source, 250 000 tokens messages, 10 000 stockage, 100 Mo. Pas un quota mensuel permanent.",
+      "paid": "Démarrage 19 €/mois (3 M tokens), Croissance 39 € (9 M), Scale-Up 79 € (30 M), Entreprise 149 € (80 M)."
+    },
+    "pricingEn": {
+      "free": "Trial allocation: 1 bot, 1 source, 250k message tokens, 10k storage tokens, 100 MB.",
+      "paid": "Starter $21/month (3M message tokens), Growth $43 (9M), Scale $87 (30M), Enterprise $162 (80M). English pricing page; checkout confirms currency and tax."
+    },
+    "pricing_v5": {
+      "compare_plan_name": "Démarrage",
+      "compare_plan_kind": "monthly",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-25",
+      "official_source_url": "https://chatyx.fr/tarifs",
+      "source_domain": "chatyx.fr",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Gratuit = allocation de test.",
+        "Les 200 réponses estimées à 15 000 tokens ne sont pas garanties.",
+        "Frais Meta distincts."
+      ],
+      "plans": [
+        {
+          "planKey": "starter",
+          "displayName": "Démarrage",
+          "nativeAmount": 19,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "summary": "2 bots et 5 sources ; 3 M tokens messages/mois.",
+          "featureHighlights": [
+            "2 bots et 5 sources ; 3 M tokens messages/mois."
+          ],
+          "isFree": false,
+          "isComparePlan": true,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://chatyx.fr/tarifs",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "fr",
+          "observedMarket": "France"
+        },
+        {
+          "planKey": "growth",
+          "displayName": "Croissance",
+          "nativeAmount": 39,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "summary": "9 M tokens messages/mois.",
+          "featureHighlights": [
+            "9 M tokens messages/mois."
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://chatyx.fr/tarifs",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "fr",
+          "observedMarket": "France"
+        },
+        {
+          "planKey": "scale",
+          "displayName": "Scale-Up",
+          "nativeAmount": 79,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "summary": "30 M tokens messages/mois.",
+          "featureHighlights": [
+            "30 M tokens messages/mois."
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://chatyx.fr/tarifs",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "fr",
+          "observedMarket": "France"
+        },
+        {
+          "planKey": "enterprise",
+          "displayName": "Entreprise",
+          "nativeAmount": 149,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "summary": "80 M tokens messages/mois.",
+          "featureHighlights": [
+            "80 M tokens messages/mois."
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://chatyx.fr/tarifs",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "fr",
+          "observedMarket": "France"
+        }
+      ],
+      "compare_price_monthly_eur": 19
+    },
+    "pricing_v5En": {
+      "compare_plan_name": "Starter",
+      "compare_plan_kind": "monthly",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-25",
+      "official_source_url": "https://chatyx.fr/en/tarifs",
+      "source_domain": "chatyx.fr",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Free is a trial allocation.",
+        "200 replies assumes 15k tokens each; not guaranteed.",
+        "Meta charges separately."
+      ],
+      "plans": [
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "nativeAmount": 21,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "2 bots and 5 sources; 3M monthly message tokens.",
+          "featureHighlights": [
+            "2 bots and 5 sources; 3M monthly message tokens."
+          ],
+          "isFree": false,
+          "isComparePlan": true,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://chatyx.fr/en/tarifs",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "en",
+          "observedMarket": "US English"
+        },
+        {
+          "planKey": "growth",
+          "displayName": "Growth",
+          "nativeAmount": 43,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "9M monthly message tokens.",
+          "featureHighlights": [
+            "9M monthly message tokens."
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://chatyx.fr/en/tarifs",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "en",
+          "observedMarket": "US English"
+        },
+        {
+          "planKey": "scale",
+          "displayName": "Scale-Up",
+          "nativeAmount": 87,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "30M monthly message tokens.",
+          "featureHighlights": [
+            "30M monthly message tokens."
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://chatyx.fr/en/tarifs",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "en",
+          "observedMarket": "US English"
+        },
+        {
+          "planKey": "enterprise",
+          "displayName": "Enterprise",
+          "nativeAmount": 162,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "80M monthly message tokens.",
+          "featureHighlights": [
+            "80M monthly message tokens."
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://chatyx.fr/en/tarifs",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "en",
+          "observedMarket": "US English"
+        }
+      ]
+    },
+    "websiteUrl": "https://chatyx.fr/",
+    "affiliateLink": "",
+    "pros": [
+      "Import de documents et de pages web.",
+      "Personnalisation du widget et des consignes.",
+      "Suivi des conversations et de la consommation."
+    ],
+    "prosEn": [
+      "Import website pages and documents.",
+      "Control widget appearance and response instructions.",
+      "View conversations and token usage."
+    ],
+    "cons": [
+      "Consommation variable selon le contexte.",
+      "Des frais WhatsApp peuvent s’ajouter.",
+      "L’export de compte est partiel."
+    ],
+    "consEn": [
+      "Costs vary with context size.",
+      "WhatsApp may bring separate platform charges.",
+      "Account exports are incomplete."
+    ],
+    "useCases": [
+      "Répondre aux questions fréquentes.",
+      "Qualifier les demandes entrantes.",
+      "Orienter les visiteurs vers un contact humain."
+    ],
+    "useCasesEn": [
+      "Answer routine customer questions.",
+      "Qualify incoming requests.",
+      "Route visitors to a human contact."
+    ],
+    "relevantFor": [
+      "Indépendants",
+      "Petites équipes de support"
+    ],
+    "relevantForEn": [
+      "Freelancers",
+      "Small support teams"
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu répètes les mêmes réponses et peux fournir des sources fiables."
+      ],
+      "avoidIf": [
+        "Tu veux surtout une boîte de support partagée avec plusieurs agents humains."
+      ],
+      "threshold": "Teste des questions hors de la base et des réponses longues avant de choisir un forfait."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You repeatedly answer questions covered by reliable sources."
+      ],
+      "avoidIf": [
+        "Your main need is a shared human support inbox."
+      ],
+      "threshold": "Try out-of-scope questions and lengthy answers before choosing an allowance."
+    },
+    "alternatives": [
+      "crisp",
+      "chatbase"
+    ],
+    "soloRelevance": "high",
+    "teamRelevance": "medium",
+    "tool_type": "satellite",
+    "substitutable": true,
+    "substitution_cluster_v2": "ai-chatbot-builder",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 3,
+      "puissance": 3,
+      "reversibilite": 3,
+      "notedOn": "2026-12-25",
+      "lastActivityVerifiedOn": null,
+      "evidence": {
+        "valeurAjoutee": "Import et indexation des documents. https://chatyx.fr/faq",
+        "simplicite": "Interface sans code décrite. https://chatyx.fr/faq",
+        "utilisation": "Le budget dépend des tokens. https://chatyx.fr/tarifs",
+        "puissance": "Canaux et modes ciblés, pas de fiabilité garantie. https://chatyx.fr/faq",
+        "reversibilite": "Export JSON incomplet et suppression sur demande. https://chatyx.fr/faq"
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Grounded answers from imported documents. https://chatyx.fr/faq",
+        "simplicite": "No-code setup documented. https://chatyx.fr/faq",
+        "utilisation": "Usage depends on context tokens. https://chatyx.fr/tarifs",
+        "puissance": "Specific channels and modes; reliability is not guaranteed. https://chatyx.fr/faq",
+        "reversibilite": "Partial JSON account export, deletion available. https://chatyx.fr/faq"
+      }
+    },
+    "tagline": {
+      "fr": "Créer un chatbot de support à partir de tes propres contenus.",
+      "en": "Build a support chatbot from your own material."
+    },
+    "seo": {
+      "metaDescriptionFr": "Créer un chatbot de support à partir de tes propres contenus.",
+      "presentationTitleFr": "Chatyx : pour quel usage ?",
+      "presentationMetaDescriptionFr": "Créer un chatbot de support à partir de tes propres contenus.",
+      "idealForFr": "Indépendants, Petites équipes de support",
+      "prixTitleFr": "Prix de Chatyx : {price}",
+      "prixMetaDescriptionFr": "Démarrage 19 €/mois (3 M tokens), Croissance 39 € (9 M), Scale-Up 79 € (30 M), Entreprise 149 € (80 M).",
+      "altTitleFr": "Alternatives à Chatyx",
+      "altMetaDescriptionFr": "Compare selon ton usage.",
+      "avisTitleFr": "Avis Chatyx",
+      "avisMetaDescriptionFr": "Chatyx : {rating}. Créer un chatbot de support à partir de tes propres contenus.",
+      "metaDescriptionEn": "Build a support chatbot from your own material.",
+      "presentationTitleEn": "Chatyx: who is it for?",
+      "presentationMetaDescriptionEn": "Build a support chatbot from your own material.",
+      "idealForEn": "Freelancers, Small support teams",
+      "prixTitleEn": "Pricing for Chatyx : {price}",
+      "prixMetaDescriptionEn": "Starter $21/month (3M message tokens), Growth $43 (9M), Scale $87 (30M), Enterprise $162 (80M). English pricing page; checkout confirms currency and tax.",
+      "altTitleEn": "Alternatives to Chatyx",
+      "altMetaDescriptionEn": "Compare tools for your workflow.",
+      "avisTitleEn": "Review: Chatyx",
+      "avisMetaDescriptionEn": "Chatyx : {rating}. Build a support chatbot from your own material."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-25"
+    },
+    "research": {
+      "researchedOn": "2026-12-25",
+      "sources": 6
+    }
+  },
+  {
+    "id": "videos-social",
+    "slug": "videos-social",
+    "name": "videos.social",
+    "category": "ai-general",
+    "shortDescription": "Transformer tes articles en vidéos narrées, scène par scène.",
+    "shortDescriptionEn": "Turn articles into narrated videos you can revise scene by scene.",
+    "description": "Transformer tes articles en vidéos narrées, scène par scène.",
+    "longDescription": "videos.social prépare un script et des séquences visuelles à partir d’un article, d’une URL ou d’un document. Tu peux reprendre une phrase, changer une scène, ajuster la voix et prévisualiser le montage avant l’export. L’export dans chaque format est facturé séparément.\n\nCe n’est ni un outil de tournage, ni un avatar qui parle face caméra. Le fichier livré est une vidéo finale ; ne pars pas du principe que les pistes et le projet restent éditables dans un logiciel de montage.",
+    "longDescriptionEn": "videos.social drafts a script and visual scenes from a post, URL or document. Change one line, replace a scene or adjust the voice before previewing and exporting. Each separately rendered aspect ratio uses its own credit.\n\nIt is not a footage-first editor or a talking-avatar generator. The deliverable is a finished video; do not assume project timelines transfer to your editing software.",
+    "pricing": {
+      "free": "Premier export offert ; brouillons, retouches et aperçus gratuits.",
+      "paid": "Packs sans abonnement : 10 $/10 exports, 27 $/30, 80 $/100. Chaque ratio exporté séparément consomme un crédit."
+    },
+    "pricingEn": {
+      "free": "First export free; drafting, revisions and previews free.",
+      "paid": "One-off packs: $10/10 exports, $27/30, $80/100. Each separately exported ratio uses a credit."
+    },
+    "pricing_v5": {
+      "compare_plan_name": "Starter",
+      "compare_plan_kind": "one_time",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-25",
+      "official_source_url": "https://videos.social/pricing/",
+      "source_domain": "videos.social",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Premier export offert, pas un plan gratuit illimité.",
+        "Pas de renouvellement mensuel."
+      ],
+      "plans": [
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "nativeAmount": 10,
+          "nativeCurrency": "USD",
+          "billingPeriod": "one_time",
+          "summary": "10 exports",
+          "featureHighlights": [
+            "10 exports"
+          ],
+          "isFree": false,
+          "isComparePlan": true,
+          "priceStatus": "paid",
+          "pricingUnit": "one_time",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://videos.social/pricing/",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "fr",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "weekly",
+          "displayName": "Weekly",
+          "nativeAmount": 27,
+          "nativeCurrency": "USD",
+          "billingPeriod": "one_time",
+          "summary": "30 exports",
+          "featureHighlights": [
+            "30 exports"
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "one_time",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://videos.social/pricing/",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "fr",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "volume",
+          "displayName": "Volume",
+          "nativeAmount": 80,
+          "nativeCurrency": "USD",
+          "billingPeriod": "one_time",
+          "summary": "100 exports",
+          "featureHighlights": [
+            "100 exports"
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "one_time",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://videos.social/pricing/",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "fr",
+          "observedMarket": "international"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "compare_plan_name": "Starter",
+      "compare_plan_kind": "one_time",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-25",
+      "official_source_url": "https://videos.social/pricing/",
+      "source_domain": "videos.social",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "First export free, not an unlimited free plan.",
+        "No monthly renewal."
+      ],
+      "plans": [
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "nativeAmount": 10,
+          "nativeCurrency": "USD",
+          "billingPeriod": "one_time",
+          "summary": "10 exports",
+          "featureHighlights": [
+            "10 exports"
+          ],
+          "isFree": false,
+          "isComparePlan": true,
+          "priceStatus": "paid",
+          "pricingUnit": "one_time",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://videos.social/pricing/",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "en",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "weekly",
+          "displayName": "Weekly",
+          "nativeAmount": 27,
+          "nativeCurrency": "USD",
+          "billingPeriod": "one_time",
+          "summary": "30 exports",
+          "featureHighlights": [
+            "30 exports"
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "one_time",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://videos.social/pricing/",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "en",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "volume",
+          "displayName": "Volume",
+          "nativeAmount": 80,
+          "nativeCurrency": "USD",
+          "billingPeriod": "one_time",
+          "summary": "100 exports",
+          "featureHighlights": [
+            "100 exports"
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "one_time",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://videos.social/pricing/",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "en",
+          "observedMarket": "international"
+        }
+      ]
+    },
+    "websiteUrl": "https://videos.social/",
+    "affiliateLink": "",
+    "pros": [
+      "Révision ciblée du texte et des scènes.",
+      "Prévisualisation avant de dépenser des crédits.",
+      "Formats paysage et portrait."
+    ],
+    "prosEn": [
+      "Revise individual lines and scenes.",
+      "Preview before spending export credits.",
+      "Landscape and portrait outputs."
+    ],
+    "cons": [
+      "Pas de présentateur filmé ou d’avatar parlant.",
+      "Un nouvel export consomme un crédit.",
+      "Transfert d’un projet source non confirmé."
+    ],
+    "consEn": [
+      "No talking avatar or on-camera presenter.",
+      "Every separate export costs a credit.",
+      "Editable project handoff is not confirmed."
+    ],
+    "useCases": [
+      "Recycler les articles d’un blog.",
+      "Préparer des résumés vidéo de guides.",
+      "Adapter un sujet à deux formats sociaux."
+    ],
+    "useCasesEn": [
+      "Repurpose blog posts.",
+      "Summarize guides in video.",
+      "Adapt an article to two social formats."
+    ],
+    "relevantFor": [
+      "Créateurs de contenu",
+      "Petites équipes éditoriales"
+    ],
+    "relevantForEn": [
+      "Content creators",
+      "Small editorial teams"
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu déclines des articles existants et veux corriger le brouillon avant export."
+      ],
+      "avoidIf": [
+        "Tu dois monter des rushes ou livrer un projet éditable au client."
+      ],
+      "threshold": "Teste une retouche de scène et vérifie la provenance des médias avant diffusion."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You repurpose written content and need small edits before export."
+      ],
+      "avoidIf": [
+        "You work from recorded footage or need an editable timeline handoff."
+      ],
+      "threshold": "Test a scene revision and clarify media rights before publishing."
+    },
+    "alternatives": [
+      "descript"
+    ],
+    "soloRelevance": "high",
+    "teamRelevance": "medium",
+    "tool_type": "satellite",
+    "substitutable": true,
+    "substitution_cluster_v2": "ai-transcription-editing",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 3,
+      "puissance": 3,
+      "reversibilite": 3,
+      "notedOn": "2026-12-25",
+      "lastActivityVerifiedOn": null,
+      "evidence": {
+        "valeurAjoutee": "Recyclage de textes et retouches libres avant export. https://videos.social/pricing/",
+        "simplicite": "Flux URL, brouillon, édition, aperçu. https://videos.social/pricing/",
+        "utilisation": "Les formats sont facturés séparément. https://videos.social/pricing/",
+        "puissance": "Vidéo narrative, pas avatar parlant. https://videos.social/pricing/",
+        "reversibilite": "Fichier vidéo final ; portabilité du projet non établie. https://videos.social/pricing/"
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Text reuse and revisions before export. https://videos.social/pricing/",
+        "simplicite": "Documented link-to-draft editing flow. https://videos.social/pricing/",
+        "utilisation": "Separate exports for separate formats. https://videos.social/pricing/",
+        "puissance": "Narrated scenes rather than talking avatars. https://videos.social/pricing/",
+        "reversibilite": "Finished files; editable project portability undocumented. https://videos.social/pricing/"
+      }
+    },
+    "tagline": {
+      "fr": "Transformer tes articles en vidéos narrées, scène par scène.",
+      "en": "Turn articles into narrated videos you can revise scene by scene."
+    },
+    "seo": {
+      "metaDescriptionFr": "Transformer tes articles en vidéos narrées, scène par scène.",
+      "presentationTitleFr": "videos.social : pour quel usage ?",
+      "presentationMetaDescriptionFr": "Transformer tes articles en vidéos narrées, scène par scène.",
+      "idealForFr": "Créateurs de contenu, Petites équipes éditoriales",
+      "prixTitleFr": "Prix de videos.social : {price}",
+      "prixMetaDescriptionFr": "Packs sans abonnement : 10 $/10 exports, 27 $/30, 80 $/100. Chaque ratio exporté séparément consomme un crédit.",
+      "altTitleFr": "Alternatives à videos.social",
+      "altMetaDescriptionFr": "Compare selon ton usage.",
+      "avisTitleFr": "Avis videos.social",
+      "avisMetaDescriptionFr": "videos.social : {rating}. Transformer tes articles en vidéos narrées, scène par scène.",
+      "metaDescriptionEn": "Turn articles into narrated videos you can revise scene by scene.",
+      "presentationTitleEn": "videos.social: who is it for?",
+      "presentationMetaDescriptionEn": "Turn articles into narrated videos you can revise scene by scene.",
+      "idealForEn": "Content creators, Small editorial teams",
+      "prixTitleEn": "Pricing for videos.social : {price}",
+      "prixMetaDescriptionEn": "One-off packs: $10/10 exports, $27/30, $80/100. Each separately exported ratio uses a credit.",
+      "altTitleEn": "Alternatives to videos.social",
+      "altMetaDescriptionEn": "Compare tools for your workflow.",
+      "avisTitleEn": "Review: videos.social",
+      "avisMetaDescriptionEn": "videos.social : {rating}. Turn articles into narrated videos you can revise scene by scene."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-25"
+    },
+    "research": {
+      "researchedOn": "2026-12-25",
+      "sources": 3
+    }
+  },
+  {
+    "id": "startup-og",
+    "slug": "startup-og",
+    "name": "Startup OG",
+    "category": "communication",
+    "shortDescription": "Découvrir des logiciels et référencer ton produit dans un annuaire de startups.",
+    "shortDescriptionEn": "Discover software and list your product in a startup directory.",
+    "description": "Découvrir des logiciels et référencer ton produit dans un annuaire de startups.",
+    "longDescription": "Startup OG combine un annuaire de logiciels, des comparatifs et des calculateurs accessibles sur le web. Si tu lances un SaaS, tu peux créer ou revendiquer une fiche et ajouter sa description, ses captures et son site. La vérification se fait par badge ou par paiement ponctuel.\n\nC’est un canal de découverte supplémentaire, pas une preuve de qualité ni une garantie de trafic. Pour un lancement communautaire concentré, compare Product Hunt et mesure les visites réellement attribuables à chaque canal.",
+    "longDescriptionEn": "Startup OG combines software listings, comparisons and browser-based calculators. Makers can create or claim a product profile, adding a description, images and a website link. Verification is available through a badge or a one-off fee.\n\nTreat it as another discovery channel, not an endorsement or a traffic guarantee. Product Hunt serves a concentrated community launch instead; track qualified visits before spending on placements.",
+    "pricing": {
+      "free": "Consultation gratuite ; fiche vérifiée gratuite avec badge.",
+      "paid": "Fiche vérifiée sans badge : 19 $ une fois. Publicités à la semaine ou au mois, selon emplacement."
+    },
+    "pricingEn": {
+      "free": "Free browsing; verified listing free with badge.",
+      "paid": "Verified listing without a badge: $19 once. Weekly or monthly advertising by placement."
+    },
+    "pricing_v5": {
+      "compare_plan_name": "Verified listing",
+      "compare_plan_kind": "one_time",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-25",
+      "official_source_url": "https://startupog.com/pricing",
+      "source_domain": "startupog.com",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Publicité selon emplacement ; taxes au paiement.",
+        "Aucun résultat de trafic promis."
+      ],
+      "plans": [
+        {
+          "planKey": "badge",
+          "displayName": "Badge verified",
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "one_time",
+          "summary": "Fiche vérifiée avec badge.",
+          "featureHighlights": [
+            "Fiche vérifiée avec badge."
+          ],
+          "isFree": true,
+          "isComparePlan": false,
+          "priceStatus": "free",
+          "pricingUnit": "one_time",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://startupog.com/pricing",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "fr",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "listing",
+          "displayName": "Verified listing",
+          "nativeAmount": 19,
+          "nativeCurrency": "USD",
+          "billingPeriod": "one_time",
+          "summary": "Fiche vérifiée sans badge.",
+          "featureHighlights": [
+            "Fiche vérifiée sans badge."
+          ],
+          "isFree": false,
+          "isComparePlan": true,
+          "priceStatus": "paid",
+          "pricingUnit": "one_time",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://startupog.com/pricing",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "fr",
+          "observedMarket": "international"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "compare_plan_name": "Verified listing",
+      "compare_plan_kind": "one_time",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-25",
+      "official_source_url": "https://startupog.com/pricing",
+      "source_domain": "startupog.com",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Placement fees vary, taxes at checkout.",
+        "No traffic outcome guaranteed."
+      ],
+      "plans": [
+        {
+          "planKey": "badge",
+          "displayName": "Badge verified",
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "one_time",
+          "summary": "Verified listing with badge.",
+          "featureHighlights": [
+            "Verified listing with badge."
+          ],
+          "isFree": true,
+          "isComparePlan": false,
+          "priceStatus": "free",
+          "pricingUnit": "one_time",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://startupog.com/pricing",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "en",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "listing",
+          "displayName": "Verified listing",
+          "nativeAmount": 19,
+          "nativeCurrency": "USD",
+          "billingPeriod": "one_time",
+          "summary": "Verified listing without badge.",
+          "featureHighlights": [
+            "Verified listing without badge."
+          ],
+          "isFree": false,
+          "isComparePlan": true,
+          "priceStatus": "paid",
+          "pricingUnit": "one_time",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://startupog.com/pricing",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "en",
+          "observedMarket": "international"
+        }
+      ]
+    },
+    "websiteUrl": "https://startupog.com/",
+    "affiliateLink": "",
+    "pros": [
+      "Consultation d’annuaire et comparatifs.",
+      "Fiche produit revendicable.",
+      "Mises à jour de la fiche en libre-service après vérification."
+    ],
+    "prosEn": [
+      "Browse directory and comparison pages.",
+      "Claim an existing product profile.",
+      "Self-service profile edits after verification."
+    ],
+    "cons": [
+      "Le référencement dépend du site tiers.",
+      "Trafic et conversions non garantis.",
+      "Les publicités ont un coût distinct."
+    ],
+    "consEn": [
+      "Listings depend on a third-party directory.",
+      "Traffic and sales are not guaranteed.",
+      "Advertising is sold separately."
+    ],
+    "useCases": [
+      "Repérer des concurrents.",
+      "Faire connaître un nouveau SaaS.",
+      "Tester un calculateur de gestion."
+    ],
+    "useCasesEn": [
+      "Research competing tools.",
+      "List a new software product.",
+      "Use founder calculators."
+    ],
+    "relevantFor": [
+      "Fondateurs",
+      "Indépendants SaaS"
+    ],
+    "relevantForEn": [
+      "Founders",
+      "Independent software makers"
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu veux une présence durable dans un annuaire pertinent."
+      ],
+      "avoidIf": [
+        "Tu attends une campagne de lancement ou des clients garantis."
+      ],
+      "threshold": "Vérifie si des visiteurs qualifiés arrivent avant d’acheter un emplacement publicitaire."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You need an ongoing directory presence for your product."
+      ],
+      "avoidIf": [
+        "You need a community launch campaign or guaranteed customers."
+      ],
+      "threshold": "Check attributed qualified visits before paying for advertising."
+    },
+    "alternatives": [
+      "product-hunt"
+    ],
+    "soloRelevance": "high",
+    "teamRelevance": "medium",
+    "tool_type": "satellite",
+    "substitutable": true,
+    "substitution_cluster_v2": "product-discovery-platform",
+    "toolTrimRating": {
+      "valeurAjoutee": 3,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 3,
+      "notedOn": "2026-12-25",
+      "lastActivityVerifiedOn": null,
+      "evidence": {
+        "valeurAjoutee": "Annuaire et comparatifs pour la découverte. https://startupog.com/",
+        "simplicite": "Parcours de vérification décrit. https://startupog.com/pricing",
+        "utilisation": "Mises à jour en libre-service. https://startupog.com/pricing",
+        "puissance": "Canal de découverte, pas d’acquisition garantie. https://startupog.com/pricing",
+        "reversibilite": "Fiche modifiable mais hébergée par le tiers. https://startupog.com/pricing"
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Directory and comparisons for discovery. https://startupog.com/",
+        "simplicite": "Documented verification workflow. https://startupog.com/pricing",
+        "utilisation": "Self-service profile edits. https://startupog.com/pricing",
+        "puissance": "Discovery channel rather than guaranteed acquisition. https://startupog.com/pricing",
+        "reversibilite": "Editable but third-party hosted profile. https://startupog.com/pricing"
+      }
+    },
+    "tagline": {
+      "fr": "Découvrir des logiciels et référencer ton produit dans un annuaire de startups.",
+      "en": "Discover software and list your product in a startup directory."
+    },
+    "seo": {
+      "metaDescriptionFr": "Découvrir des logiciels et référencer ton produit dans un annuaire de startups.",
+      "presentationTitleFr": "Startup OG : pour quel usage ?",
+      "presentationMetaDescriptionFr": "Découvrir des logiciels et référencer ton produit dans un annuaire de startups.",
+      "idealForFr": "Fondateurs, Indépendants SaaS",
+      "prixTitleFr": "Prix de Startup OG : {price}",
+      "prixMetaDescriptionFr": "Fiche vérifiée sans badge : 19 $ une fois. Publicités à la semaine ou au mois, selon emplacement.",
+      "altTitleFr": "Alternatives à Startup OG",
+      "altMetaDescriptionFr": "Compare selon ton usage.",
+      "avisTitleFr": "Avis Startup OG",
+      "avisMetaDescriptionFr": "Startup OG : {rating}. Découvrir des logiciels et référencer ton produit dans un annuaire de startups.",
+      "metaDescriptionEn": "Discover software and list your product in a startup directory.",
+      "presentationTitleEn": "Startup OG: who is it for?",
+      "presentationMetaDescriptionEn": "Discover software and list your product in a startup directory.",
+      "idealForEn": "Founders, Independent software makers",
+      "prixTitleEn": "Pricing for Startup OG : {price}",
+      "prixMetaDescriptionEn": "Verified listing without a badge: $19 once. Weekly or monthly advertising by placement.",
+      "altTitleEn": "Alternatives to Startup OG",
+      "altMetaDescriptionEn": "Compare tools for your workflow.",
+      "avisTitleEn": "Review: Startup OG",
+      "avisMetaDescriptionEn": "Startup OG : {rating}. Discover software and list your product in a startup directory."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-25"
+    },
+    "research": {
+      "researchedOn": "2026-12-25",
+      "sources": 3
+    }
+  },
+  {
+    "id": "backlinkgenie",
+    "slug": "backlinkgenie",
+    "name": "BacklinkGenie",
+    "category": "email-productivity",
+    "shortDescription": "Identifier des articles pertinents pour proposer des mentions éditoriales.",
+    "shortDescriptionEn": "Find relevant articles where your product could earn an editorial mention.",
+    "description": "Identifier des articles pertinents pour proposer des mentions éditoriales.",
+    "longDescription": "BacklinkGenie recherche les pages où ton outil pourrait répondre à un besoin réel, prépare les propositions de contact et suit les liens obtenus. L’éditeur annonce une boîte gérée, une revue des propositions et un suivi des mentions. Le forfait porte sur les envois et non sur les liens gagnés.\n\nPrivilégie une sélection manuelle de contacts réellement pertinents et respecte les refus. Une mention, du trafic ou une amélioration du référencement ne sont pas garantis. Les contacts et historiques sont annoncés exportables, et le domaine de messagerie peut être transféré sur demande.",
+    "longDescriptionEn": "BacklinkGenie finds pages where a product could genuinely fit, drafts outreach and monitors links. Its documented workflow includes a managed mailbox, proposal review and placement tracking. You pay for outreach capacity, not guaranteed links.\n\nUse manual review and contact only relevant publishers; honor opt-outs. Links, traffic and rankings are not guaranteed. The vendor says contacts and conversations can be exported and the sending domain transferred on request.",
+    "pricing": {
+      "free": "Rapport prospect gratuit, jusqu’à 40 articles. Pas d’envoi inclus.",
+      "paid": "Starter 99 $/mois, Growth 249 $, Agency 499 $. Annuel standard : 990/2 490/4 990 $. Offre de fin d’année temporaire non retenue comme prix permanent."
+    },
+    "pricingEn": {
+      "free": "Free prospect report, up to 40 pages. No outreach included.",
+      "paid": "Starter $99/month, Growth $249, Agency $499. Regular annual billing: $990/2,490/4,990. Temporary year-end sale excluded from baseline."
+    },
+    "pricing_v5": {
+      "compare_plan_name": "Starter",
+      "compare_plan_kind": "monthly",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-25",
+      "official_source_url": "https://backlinkgenie.com/pricing/",
+      "source_domain": "backlinkgenie.com",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Le rapport gratuit ne donne pas accès à la prospection envoyée.",
+        "Les relances comptent ; quota inférieur au démarrage.",
+        "Promotion affichée jusqu’au 31/12 : vérifier les conditions au paiement."
+      ],
+      "plans": [
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "nativeAmount": 99,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "1 site et 1 boîte ; 1 000 mails/mois après démarrage.",
+          "featureHighlights": [
+            "1 site et 1 boîte ; 1 000 mails/mois après démarrage."
+          ],
+          "isFree": false,
+          "isComparePlan": true,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://backlinkgenie.com/pricing/",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "fr",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "growth",
+          "displayName": "Growth",
+          "nativeAmount": 249,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "3 sites et 3 boîtes ; 3 000 mails/mois.",
+          "featureHighlights": [
+            "3 sites et 3 boîtes ; 3 000 mails/mois."
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://backlinkgenie.com/pricing/",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "fr",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "agency",
+          "displayName": "Agency",
+          "nativeAmount": 499,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "8 sites et 8 boîtes ; 8 000 mails/mois.",
+          "featureHighlights": [
+            "8 sites et 8 boîtes ; 8 000 mails/mois."
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://backlinkgenie.com/pricing/",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "fr",
+          "observedMarket": "international"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "compare_plan_name": "Starter",
+      "compare_plan_kind": "monthly",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-25",
+      "official_source_url": "https://backlinkgenie.com/pricing/",
+      "source_domain": "backlinkgenie.com",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Free report does not include sending.",
+        "Follow-ups count; lower first-month allowance.",
+        "Year-end sale displayed through December 31; check checkout."
+      ],
+      "plans": [
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "nativeAmount": 99,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "1 site and 1 mailbox; 1,000 emails/month after ramp-up.",
+          "featureHighlights": [
+            "1 site and 1 mailbox; 1,000 emails/month after ramp-up."
+          ],
+          "isFree": false,
+          "isComparePlan": true,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://backlinkgenie.com/pricing/",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "en",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "growth",
+          "displayName": "Growth",
+          "nativeAmount": 249,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "3 sites and mailboxes; 3,000 emails/month.",
+          "featureHighlights": [
+            "3 sites and mailboxes; 3,000 emails/month."
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://backlinkgenie.com/pricing/",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "en",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "agency",
+          "displayName": "Agency",
+          "nativeAmount": 499,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "8 sites and mailboxes; 8,000 emails/month.",
+          "featureHighlights": [
+            "8 sites and mailboxes; 8,000 emails/month."
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://backlinkgenie.com/pricing/",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "en",
+          "observedMarket": "international"
+        }
+      ]
+    },
+    "websiteUrl": "https://backlinkgenie.com/",
+    "affiliateLink": "",
+    "pros": [
+      "Recherche de pages et qualification des prospects.",
+      "Revue des propositions avant envoi en mode manuel.",
+      "Suivi des liens gagnés et perdus."
+    ],
+    "prosEn": [
+      "Finds candidate articles and qualifies prospects.",
+      "Manual review for outreach proposals.",
+      "Monitors earned and lost links."
+    ],
+    "cons": [
+      "Le volume envoyé ne garantit aucun lien.",
+      "Montée en charge progressive de la boîte.",
+      "Risque d’abîmer la réputation par des contacts mal ciblés."
+    ],
+    "consEn": [
+      "Sending capacity does not guarantee placements.",
+      "New mailboxes have a ramp-up period.",
+      "Poorly targeted outreach can harm reputation."
+    ],
+    "useCases": [
+      "Repérer des comparatifs de niche.",
+      "Documenter les propositions éditoriales.",
+      "Suivre les mentions obtenues."
+    ],
+    "useCasesEn": [
+      "Research relevant niche comparisons.",
+      "Review editorial outreach drafts.",
+      "Track received mentions."
+    ],
+    "relevantFor": [
+      "Éditeurs SaaS",
+      "Agences SEO"
+    ],
+    "relevantForEn": [
+      "Software makers",
+      "SEO agencies"
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu as un produit documenté, des cibles pertinentes et le temps de relire chaque proposition."
+      ],
+      "avoidIf": [
+        "Tu veux acheter une position ou obtenir des liens garantis."
+      ],
+      "threshold": "Évalue quelques prospects ciblés et la qualité des réponses, pas seulement le nombre de mails."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You can verify fit and review genuinely relevant proposals."
+      ],
+      "avoidIf": [
+        "You want to buy ranking or guarantee backlinks."
+      ],
+      "threshold": "Evaluate prospect fit and reply quality rather than total email volume."
+    },
+    "alternatives": [
+      "lemlist"
+    ],
+    "soloRelevance": "high",
+    "teamRelevance": "medium",
+    "tool_type": "satellite",
+    "substitutable": true,
+    "substitution_cluster_v2": "outbound-email",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 3,
+      "puissance": 4,
+      "reversibilite": 4,
+      "notedOn": "2026-12-25",
+      "lastActivityVerifiedOn": null,
+      "evidence": {
+        "valeurAjoutee": "Recherche et suivi des placements. https://backlinkgenie.com/pricing/",
+        "simplicite": "Boîte gérée ; approbation manuelle recommandée. https://backlinkgenie.com/pricing/",
+        "utilisation": "Quotas et montée en charge. https://backlinkgenie.com/pricing/",
+        "puissance": "Prospection, suivi, export et monitoring documentés. https://backlinkgenie.com/pricing/",
+        "reversibilite": "Domaine transférable sur demande et historique exportable. https://backlinkgenie.com/pricing/"
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Prospecting and monitoring. https://backlinkgenie.com/pricing/",
+        "simplicite": "Managed mailbox; manual review recommended. https://backlinkgenie.com/pricing/",
+        "utilisation": "Quotas and mailbox ramp-up. https://backlinkgenie.com/pricing/",
+        "puissance": "Prospecting, tracking and exports documented. https://backlinkgenie.com/pricing/",
+        "reversibilite": "Domain transferable on request; history exportable. https://backlinkgenie.com/pricing/"
+      }
+    },
+    "tagline": {
+      "fr": "Identifier des articles pertinents pour proposer des mentions éditoriales.",
+      "en": "Find relevant articles where your product could earn an editorial mention."
+    },
+    "seo": {
+      "metaDescriptionFr": "Identifier des articles pertinents pour proposer des mentions éditoriales.",
+      "presentationTitleFr": "BacklinkGenie : pour quel usage ?",
+      "presentationMetaDescriptionFr": "Identifier des articles pertinents pour proposer des mentions éditoriales.",
+      "idealForFr": "Éditeurs SaaS, Agences SEO",
+      "prixTitleFr": "Prix de BacklinkGenie : {price}",
+      "prixMetaDescriptionFr": "Starter 99 $/mois, Growth 249 $, Agency 499 $. Annuel standard : 990/2 490/4 990 $. Offre de fin d’année temporaire non retenue comme prix permanent.",
+      "altTitleFr": "Alternatives à BacklinkGenie",
+      "altMetaDescriptionFr": "Compare selon ton usage.",
+      "avisTitleFr": "Avis BacklinkGenie",
+      "avisMetaDescriptionFr": "BacklinkGenie : {rating}. Identifier des articles pertinents pour proposer des mentions éditoriales.",
+      "metaDescriptionEn": "Find relevant articles where your product could earn an editorial mention.",
+      "presentationTitleEn": "BacklinkGenie: who is it for?",
+      "presentationMetaDescriptionEn": "Find relevant articles where your product could earn an editorial mention.",
+      "idealForEn": "Software makers, SEO agencies",
+      "prixTitleEn": "Pricing for BacklinkGenie : {price}",
+      "prixMetaDescriptionEn": "Starter $99/month, Growth $249, Agency $499. Regular annual billing: $990/2,490/4,990. Temporary year-end sale excluded from baseline.",
+      "altTitleEn": "Alternatives to BacklinkGenie",
+      "altMetaDescriptionEn": "Compare tools for your workflow.",
+      "avisTitleEn": "Review: BacklinkGenie",
+      "avisMetaDescriptionEn": "BacklinkGenie : {rating}. Find relevant articles where your product could earn an editorial mention."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-25"
+    },
+    "research": {
+      "researchedOn": "2026-12-25",
+      "sources": 3
+    }
+  },
+  {
+    "id": "unorouter",
+    "slug": "unorouter",
+    "name": "UnoRouter",
+    "category": "ai-general",
+    "shortDescription": "Accéder à plusieurs modèles d’IA avec une API compatible OpenAI.",
+    "shortDescriptionEn": "Use models from different providers through an OpenAI-compatible API.",
+    "description": "Accéder à plusieurs modèles d’IA avec une API compatible OpenAI.",
+    "longDescription": "UnoRouter fournit un point d’accès aux modèles de différents fournisseurs. Tu peux changer le modèle demandé sans réécrire tous tes clients compatibles, puis gérer les clés et leur budget. Le coût dépend du modèle et du volume ; les abonnements distribuent des crédits chaque semaine, sans report du solde hebdomadaire.\n\nNe confonds pas compatibilité API et garanties de confidentialité ou de disponibilité. Vérifie les conditions du fournisseur choisi et garde une configuration permettant de revenir à un autre point d’accès.",
+    "longDescriptionEn": "UnoRouter exposes multiple model providers through a common endpoint. Change requested models in supported clients and configure API keys and spending controls. Costs depend on the selected model and usage; subscription credits arrive weekly and do not roll forward.\n\nAPI compatibility is not a guarantee of privacy or reliability. Check each provider’s data terms and keep a way to switch endpoints.",
+    "pricing": {
+      "free": "Modèles gratuits avec limites variables ; chat intégré sans inscription pour certains modèles.",
+      "paid": "Lite 10 $/mois pour 15 $ de crédit ; Starter 20/40 $, Pro 50/100 $, Scale 100/200 $, Max 200/400 $. Recharge : 1 $ de crédit affiché pour 1,50 $ de paiement dans le sélecteur observé."
+    },
+    "pricingEn": {
+      "free": "Free models subject to limits; built-in chat supports free models without signup.",
+      "paid": "Lite $10/month for $15 credits; Starter $20/$40, Pro $50/$100, Scale $100/$200, Max $200/$400. The observed top-up selector showed $1 credit for $1.50 payment."
+    },
+    "pricing_v5": {
+      "compare_plan_name": "Lite",
+      "compare_plan_kind": "monthly",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-25",
+      "official_source_url": "https://unorouter.com/en/pricing",
+      "source_domain": "unorouter.com",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Les crédits hebdomadaires des abonnements non utilisés expirent.",
+        "La recharge prépayée n’expire pas selon l’éditeur ; coût de paiement à vérifier."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Free models",
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "Modèles gratuits, limites variables.",
+          "featureHighlights": [
+            "Modèles gratuits, limites variables."
+          ],
+          "isFree": true,
+          "isComparePlan": false,
+          "priceStatus": "free",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://unorouter.com/en/pricing",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "fr",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "lite",
+          "displayName": "Lite",
+          "nativeAmount": 10,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "15 USD de crédit mensuel, 3.75 par semaine.",
+          "featureHighlights": [
+            "15 USD de crédit mensuel, 3.75 par semaine."
+          ],
+          "isFree": false,
+          "isComparePlan": true,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://unorouter.com/en/pricing",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "fr",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "nativeAmount": 20,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "40 USD de crédit mensuel, 10 par semaine.",
+          "featureHighlights": [
+            "40 USD de crédit mensuel, 10 par semaine."
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://unorouter.com/en/pricing",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "fr",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "pro",
+          "displayName": "Pro",
+          "nativeAmount": 50,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "100 USD de crédit mensuel, 25 par semaine.",
+          "featureHighlights": [
+            "100 USD de crédit mensuel, 25 par semaine."
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://unorouter.com/en/pricing",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "fr",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "scale",
+          "displayName": "Scale",
+          "nativeAmount": 100,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "200 USD de crédit mensuel, 50 par semaine.",
+          "featureHighlights": [
+            "200 USD de crédit mensuel, 50 par semaine."
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://unorouter.com/en/pricing",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "fr",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "max",
+          "displayName": "Max",
+          "nativeAmount": 200,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "400 USD de crédit mensuel, 100 par semaine.",
+          "featureHighlights": [
+            "400 USD de crédit mensuel, 100 par semaine."
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://unorouter.com/en/pricing",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "fr",
+          "observedMarket": "international"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "compare_plan_name": "Lite",
+      "compare_plan_kind": "monthly",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-25",
+      "official_source_url": "https://unorouter.com/en/pricing",
+      "source_domain": "unorouter.com",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Unused subscription credits expire weekly.",
+        "Prepaid credits do not expire per vendor; verify actual payment cost."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Free models",
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "Free models, variable limits.",
+          "featureHighlights": [
+            "Free models, variable limits."
+          ],
+          "isFree": true,
+          "isComparePlan": false,
+          "priceStatus": "free",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://unorouter.com/en/pricing",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "en",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "lite",
+          "displayName": "Lite",
+          "nativeAmount": 10,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "15 USD credit per month, 3.75 weekly.",
+          "featureHighlights": [
+            "15 USD credit per month, 3.75 weekly."
+          ],
+          "isFree": false,
+          "isComparePlan": true,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://unorouter.com/en/pricing",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "en",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "nativeAmount": 20,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "40 USD credit per month, 10 weekly.",
+          "featureHighlights": [
+            "40 USD credit per month, 10 weekly."
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://unorouter.com/en/pricing",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "en",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "pro",
+          "displayName": "Pro",
+          "nativeAmount": 50,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "100 USD credit per month, 25 weekly.",
+          "featureHighlights": [
+            "100 USD credit per month, 25 weekly."
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://unorouter.com/en/pricing",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "en",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "scale",
+          "displayName": "Scale",
+          "nativeAmount": 100,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "200 USD credit per month, 50 weekly.",
+          "featureHighlights": [
+            "200 USD credit per month, 50 weekly."
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://unorouter.com/en/pricing",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "en",
+          "observedMarket": "international"
+        },
+        {
+          "planKey": "max",
+          "displayName": "Max",
+          "nativeAmount": 200,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "summary": "400 USD credit per month, 100 weekly.",
+          "featureHighlights": [
+            "400 USD credit per month, 100 weekly."
+          ],
+          "isFree": false,
+          "isComparePlan": false,
+          "priceStatus": "paid",
+          "pricingUnit": "plan",
+          "taxInclusion": "unknown",
+          "detailsSourceUrl": "https://unorouter.com/en/pricing",
+          "observedOn": "2026-12-25",
+          "lastConfirmedOn": "2026-12-25",
+          "observedLocale": "en",
+          "observedMarket": "international"
+        }
+      ]
+    },
+    "websiteUrl": "https://unorouter.com/",
+    "affiliateLink": "",
+    "pros": [
+      "Point d’accès commun aux modèles.",
+      "Clés et limites de dépense configurables.",
+      "Modèles gratuits et recharge prépayée."
+    ],
+    "prosEn": [
+      "One endpoint for multiple models.",
+      "Configurable keys and spending limits.",
+      "Free models and prepaid credits."
+    ],
+    "cons": [
+      "Les limites varient selon le modèle.",
+      "Crédits hebdomadaires non reportables.",
+      "Règles de données propres aux fournisseurs."
+    ],
+    "consEn": [
+      "Model-specific limits and costs.",
+      "Unused weekly subscription credits expire.",
+      "Provider-specific data terms."
+    ],
+    "useCases": [
+      "Comparer des modèles sur une tâche identique.",
+      "Intégrer un agent dans un client compatible.",
+      "Prototyper avant de choisir un fournisseur."
+    ],
+    "useCasesEn": [
+      "Compare models on one identical task.",
+      "Connect supported agent clients.",
+      "Prototype before selecting a provider."
+    ],
+    "relevantFor": [
+      "Développeurs indépendants",
+      "Petites équipes produit"
+    ],
+    "relevantForEn": [
+      "Independent developers",
+      "Small product teams"
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu veux tester plusieurs modèles avec un minimum de réécriture."
+      ],
+      "avoidIf": [
+        "Tu as besoin d’un SLA ou d’une politique de données précisément contractualisée."
+      ],
+      "threshold": "Compare coût réel, latence, qualité et conditions de données sur le même appel."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You need to switch and compare models with minimal changes."
+      ],
+      "avoidIf": [
+        "You require a contractual service or data guarantee."
+      ],
+      "threshold": "Compare latency, quality, actual cost and data handling on the same request."
+    },
+    "alternatives": [
+      "helicone"
+    ],
+    "soloRelevance": "high",
+    "teamRelevance": "medium",
+    "tool_type": "satellite",
+    "substitutable": true,
+    "substitution_cluster_v2": "ai-general",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 3,
+      "puissance": 4,
+      "reversibilite": 3,
+      "notedOn": "2026-12-25",
+      "lastActivityVerifiedOn": null,
+      "evidence": {
+        "valeurAjoutee": "Interface multi-modèles. https://unorouter.com/en/docs/platform/quickstart",
+        "simplicite": "API compatible OpenAI documentée. https://unorouter.com/en/docs/platform/quickstart",
+        "utilisation": "Coût variable et crédits hebdomadaires. https://unorouter.com/en/pricing",
+        "puissance": "Accès à plusieurs fournisseurs, contrôles sur clés. https://unorouter.com/en/docs/platform/quickstart",
+        "reversibilite": "Endpoint standard, crédit et compte non transférables par changement de client. https://unorouter.com/en/pricing"
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Multi-model endpoint. https://unorouter.com/en/docs/platform/quickstart",
+        "simplicite": "Documented OpenAI compatibility. https://unorouter.com/en/docs/platform/quickstart",
+        "utilisation": "Variable usage and weekly credit delivery. https://unorouter.com/en/pricing",
+        "puissance": "Provider choice and key controls. https://unorouter.com/en/docs/platform/quickstart",
+        "reversibilite": "Compatible endpoint, account and credit do not migrate with the client. https://unorouter.com/en/pricing"
+      }
+    },
+    "tagline": {
+      "fr": "Accéder à plusieurs modèles d’IA avec une API compatible OpenAI.",
+      "en": "Use models from different providers through an OpenAI-compatible API."
+    },
+    "seo": {
+      "metaDescriptionFr": "Accéder à plusieurs modèles d’IA avec une API compatible OpenAI.",
+      "presentationTitleFr": "UnoRouter : pour quel usage ?",
+      "presentationMetaDescriptionFr": "Accéder à plusieurs modèles d’IA avec une API compatible OpenAI.",
+      "idealForFr": "Développeurs indépendants, Petites équipes produit",
+      "prixTitleFr": "Prix de UnoRouter : {price}",
+      "prixMetaDescriptionFr": "Lite 10 $/mois pour 15 $ de crédit ; Starter 20/40 $, Pro 50/100 $, Scale 100/200 $, Max 200/400 $. Recharge : 1 $ de crédit affiché pour 1,50 $ de paiement dans le sélecteur observé.",
+      "altTitleFr": "Alternatives à UnoRouter",
+      "altMetaDescriptionFr": "Compare selon ton usage.",
+      "avisTitleFr": "Avis UnoRouter",
+      "avisMetaDescriptionFr": "UnoRouter : {rating}. Accéder à plusieurs modèles d’IA avec une API compatible OpenAI.",
+      "metaDescriptionEn": "Use models from different providers through an OpenAI-compatible API.",
+      "presentationTitleEn": "UnoRouter: who is it for?",
+      "presentationMetaDescriptionEn": "Use models from different providers through an OpenAI-compatible API.",
+      "idealForEn": "Independent developers, Small product teams",
+      "prixTitleEn": "Pricing for UnoRouter : {price}",
+      "prixMetaDescriptionEn": "Lite $10/month for $15 credits; Starter $20/$40, Pro $50/$100, Scale $100/$200, Max $200/$400. The observed top-up selector showed $1 credit for $1.50 payment.",
+      "altTitleEn": "Alternatives to UnoRouter",
+      "altMetaDescriptionEn": "Compare tools for your workflow.",
+      "avisTitleEn": "Review: UnoRouter",
+      "avisMetaDescriptionEn": "UnoRouter : {rating}. Use models from different providers through an OpenAI-compatible API."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-25"
+    },
+    "research": {
+      "researchedOn": "2026-12-25",
+      "sources": 5
+    }
   }
 ]
