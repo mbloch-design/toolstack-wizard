@@ -4479,11 +4479,11 @@
     "longDescription": "Solution de signature électronique d'Adobe, intégrée à l'écosystème Acrobat/Document Cloud.\n\nFonctions clés : Signature électronique conforme et sécurisée ; Envoi, suivi et rappel de documents à signer ; Formulaires et flux d'approbation ; Intégration Acrobat, Document Cloud et outils tiers.\n\nAcrobat Sign s'impose quand la signature électronique est récurrente et intégrée à un flux Acrobat/PDF ; pour un besoin ponctuel, une solution dédiée ou gratuite peut suffire.",
     "longDescriptionEn": "Adobe's electronic signature solution, integrated into the Acrobat/Documents ecosystem.\n\nKey strengths: Compliant, secure electronic signature.; Send, track and remind on documents to sign.; Forms and approval workflows.; Integration with Acrobat and Document Cloud..\n\nAcrobat Sign makes sense when e-signature is recurring and integrated into an Acrobat/PDF flow; for occasional needs, a dedicated or free tool may suffice.",
     "pricing": {
-      "free": "Offres dédiées Acrobat Sign / Document Cloud (voir la fiche de la suite).",
+      "free": "Non communiqué",
       "paid": "Offres dédiées Acrobat Sign / Document Cloud (voir la fiche de la suite)."
     },
     "pricingEn": {
-      "free": "Offres dédiées Acrobat Sign / Document Cloud (voir la fiche de la suite).",
+      "free": "Not disclosed",
       "paid": "Offres dédiées Acrobat Sign / Document Cloud (voir la fiche de la suite)."
     },
     "defaultMonthlyPrice": 0,
@@ -9422,7 +9422,7 @@
     "shortDescription": "Banque d'assets sous licence (photos, vidéos, vecteurs, modèles) intégrée aux applications Creative Cloud.",
     "shortDescriptionEn": "Licensed asset library (photos, videos, vectors, templates) integrated into Adobe Creative Cloud applications.",
     "pricing": {
-      "free": "Vendu par abonnement ou à crédits ; offre « Toutes les apps + Adobe Stock » ou accès autonome (voir la fiche de la suite).",
+      "free": "Non communiqué",
       "paid": "Vendu par abonnement ou à crédits ; offre « Toutes les apps + Adobe Stock » ou accès autonome (voir la fiche de la suite)."
     },
     "defaultMonthlyPrice": 0,
@@ -9481,7 +9481,7 @@
     "longDescription": "Banque d'assets sous licence (photos, vidéos, vecteurs, modèles) intégrée aux applications Creative Cloud.\n\nFonctions clés : Photos, vidéos, vecteurs et modèles sous licence ; Intégration directe dans Photoshop, Illustrator, InDesign… ; Licence par abonnement ou par crédits ; Aperçu et essai d'assets avant licence.\n\nAdobe Stock s'impose quand tu as besoin d'assets sous licence intégrés à un flux Adobe ; pour un usage rare, des banques gratuites peuvent suffire.",
     "longDescriptionEn": "Licensed asset library (photos, videos, vectors, templates) integrated into Adobe Creative Cloud applications.\n\nKey strengths: Wide choice of licensed assets (photo, video, vector, templates).; Direct integration into Adobe apps.; Flexible licensing (subscription or credits).; Preview assets before licensing..\n\nAdobe Stock makes sense when you need licensed assets integrated into an Adobe flow; for rare use, free libraries may suffice.",
     "pricingEn": {
-      "free": "Vendu par abonnement ou à crédits ; offre « Toutes les apps + Adobe Stock » ou accès autonome (voir la fiche de la suite).",
+      "free": "Not disclosed",
       "paid": "Vendu par abonnement ou à crédits ; offre « Toutes les apps + Adobe Stock » ou accès autonome (voir la fiche de la suite)."
     },
     "pricing_v5": {
@@ -23370,8 +23370,14 @@
     "description": "Bibliothèque d'avatars personnalisables, gratuits et utilisables commercialement sans limitation. Disponible en téléchargement PNG, en fichier Figma, Sketch et Adobe XD, ainsi que via plugin Figma.",
     "longDescription": "Bibliothèque d'avatars personnalisables, gratuits et utilisables commercialement sans limitation. Disponible en téléchargement PNG, en fichier Figma, Sketch et Adobe XD, ainsi que via plugin Figma.",
     "longDescriptionEn": "Library of over 600 customizable avatars, free and available for commercial use without restriction. Available as PNG downloads, Figma files, Sketch and Adobe XD files, and via Figma plugin.",
-    "pricing": null,
-    "pricingEn": null,
+    "pricing": {
+      "free": "Bibliothèque gratuite, usage commercial compris.",
+      "paid": "Pas d'offre payante obligatoire."
+    },
+    "pricingEn": {
+      "free": "Free library, commercial use included.",
+      "paid": "No paid plan required."
+    },
     "defaultMonthlyPrice": 0,
     "pricing_v5": null,
     "affiliateLink": "",
@@ -43842,14 +43848,14 @@
     "longDescription": "Tests visuels et publication Storybook pour design systems et composants.",
     "longDescriptionEn": "Visual testing and Storybook publishing for design systems and components.",
     "pricing": {
-      "free": "",
-      "paid": "Tarif à vérifier selon plan et usage"
+      "free": "Plan gratuit : 5 000 captures facturées par mois, sur Chrome, sans carte bancaire.",
+      "paid": "179 $/mois, plan Starter."
     },
     "pricingEn": {
-      "free": "",
-      "paid": "Pricing to verify depending on plan and usage"
+      "free": "Free plan: 5,000 billed snapshots per month, on Chrome, no card required.",
+      "paid": "$179/mo, Starter plan."
     },
-    "defaultMonthlyPrice": 12,
+    "defaultMonthlyPrice": 153.73,
     "pricing_v5": null,
     "affiliateLink": "",
     "websiteUrl": "https://www.chromatic.com",
@@ -53397,8 +53403,14 @@
     "description": "Plateforme documents et collaboration multifonctionnelle incluant l'écriture, les tâches intégrées, le calendrier, les tableaux blancs, les notes quotidiennes et l'intégration de l'IA (Claude, ChatGPT). Synchronisation cross-device sur iPhone, iPad, Mac et web.",
     "longDescription": "Plateforme documents et collaboration multifonctionnelle incluant l'écriture, les tâches intégrées, le calendrier, les tableaux blancs, les notes quotidiennes et l'intégration de l'IA (Claude, ChatGPT). Synchronisation cross-device sur iPhone, iPad, Mac et web.",
     "longDescriptionEn": "Multifunctional document and collaboration platform including writing, embedded tasks, calendar, whiteboards, daily notes, and AI integration (Claude, ChatGPT). Cross-device sync iPhone, iPad, Mac, web.",
-    "pricing": null,
-    "pricingEn": null,
+    "pricing": {
+      "free": "Plan gratuit Starter : 1 500 blocs et un espace personnel.",
+      "paid": "Dès 6 €/mois en paiement annuel, plan Plus (8 € sans engagement)."
+    },
+    "pricingEn": {
+      "free": "Free Starter plan: 1,500 blocks and one personal space.",
+      "paid": "From €6/mo billed annually, Plus plan (€8 billed monthly)."
+    },
     "defaultMonthlyPrice": 0,
     "pricing_v5": null,
     "affiliateLink": "",
@@ -53478,7 +53490,7 @@
     ],
     "cons": [
       "Tarification peu lisible sur la page d'accueil : il faut ouvrir la page dédiée.",
-      "Les détails de l'offre gratuite ne sont pas spécifiés sur le site principal.",
+      "Le plan gratuit s'arrête à 1 500 blocs.",
       "Pas d'indication des limites de stockage ou des fonctionnalités premium par rapport à la version gratuite.",
       "Focus sur les appareils Apple : l'intégration Android ou Windows n'est pas claire."
     ],
@@ -82039,11 +82051,11 @@
     "longDescription": "FLUX AI couvre la génération d’images, les variations visuelles et l’exploration de direction artistique dans les workflows créatifs.",
     "longDescriptionEn": "FLUX AI covers image generation, visual variations and art-direction exploration in creative workflows.",
     "pricing": {
-      "free": "Variable selon l’interface ou le fournisseur utilisé",
+      "free": "Non communiqué",
       "paid": "Crédits ou abonnement selon plateforme"
     },
     "pricingEn": {
-      "free": "Varies depending on the interface or provider",
+      "free": "Not disclosed",
       "paid": "Credits or subscription depending on platform"
     },
     "defaultMonthlyPrice": 0,
@@ -119612,7 +119624,7 @@
     "shortDescription": "Correction grammaticale, style et orthographe multilingue.",
     "shortDescriptionEn": "Multilingual grammar, style, and spelling correction.",
     "pricing": {
-      "free": "Essai ou plan gratuit selon usage",
+      "free": "Plan gratuit Basic : corrections de base.",
       "paid": "À partir de 5€/mois environ"
     },
     "defaultMonthlyPrice": 5,
@@ -119691,7 +119703,10 @@
     "ogImageUrl": "https://languagetool.org/images/social/og_image.jpg",
     "description": "Correction grammaticale, style et orthographe multilingue.",
     "longDescriptionEn": "AI-powered writing assistant that detects grammar, spelling, punctuation, and style errors in 30+ languages. Offers rephrasing suggestions, writing statistics, and works on browser, desktop, and office plugins.",
-    "pricingEn": null,
+    "pricingEn": {
+      "free": "Free Basic plan: basic corrections.",
+      "paid": "From about €5/mo"
+    },
     "pricing_v5": null,
     "seo": {
       "presentationTitleEn": "LanguageTool: grammar checker in 30+ languages",
@@ -132011,8 +132026,14 @@
     "description": "Application chiffrée tout-en-un regroupant la gestion des tâches (Kanban, Eisenhower Matrix), le suivi des habitudes, la journalisation, le suivi de la vie (humeurs, énergie, stress), la gestion des relations (CRM personnel) et les notes. Intégrations avec l'email, une extension navigateur, Zapier et une API publique.",
     "longDescription": "Application chiffrée tout-en-un regroupant la gestion des tâches (Kanban, Eisenhower Matrix), le suivi des habitudes, la journalisation, le suivi de la vie (humeurs, énergie, stress), la gestion des relations (CRM personnel) et les notes. Intégrations avec l'email, une extension navigateur, Zapier et une API publique.",
     "longDescriptionEn": "All-in-one encrypted app combining task management (Kanban, Eisenhower Matrix), habit tracking, journaling, life tracking (moods, energy, stress), relationship management (personal CRM), and notes. Email, browser extension, Zapier, public API integrations.",
-    "pricing": null,
-    "pricingEn": null,
+    "pricing": {
+      "free": "Plan gratuit permanent : 2 domaines de vie, 7 habitudes, sans carte bancaire.",
+      "paid": "Dès 6 $/mois en paiement annuel, plan Premium (8 $ sans engagement), ou 300 $ à vie."
+    },
+    "pricingEn": {
+      "free": "Permanent free plan: 2 areas of life, 7 habits, no card required.",
+      "paid": "From $6/mo billed annually, Premium plan ($8 billed monthly), or $300 lifetime."
+    },
     "defaultMonthlyPrice": 0,
     "pricing_v5": null,
     "affiliateLink": "",
@@ -141498,8 +141519,14 @@
     "description": "Metricool, c'est analytics et planification réseaux sociaux. Entièrement gratuit.",
     "longDescription": "Metricool, c'est analytics et planification réseaux sociaux. Entièrement gratuit.",
     "longDescriptionEn": "Metricool is social media analytics and scheduling. Completely free.",
-    "pricing": null,
-    "pricingEn": null,
+    "pricing": {
+      "free": "Plan gratuit : 1 marque et 20 publications programmées par mois, hors LinkedIn et X.",
+      "paid": "Dès 16 €/mois, plan Starter."
+    },
+    "pricingEn": {
+      "free": "Free plan: 1 brand and 20 scheduled posts per month, LinkedIn and X excluded.",
+      "paid": "From €16/mo, Starter plan."
+    },
     "defaultMonthlyPrice": 0,
     "pricing_v5": null,
     "affiliateLink": "",
@@ -180352,8 +180379,14 @@
     "description": "Publer, c'est planification et analytics réseaux sociaux. Entièrement gratuit.",
     "longDescription": "Publer, c'est planification et analytics réseaux sociaux. Entièrement gratuit.",
     "longDescriptionEn": "Publer is social media scheduling and analytics. Completely free.",
-    "pricing": null,
-    "pricingEn": null,
+    "pricing": {
+      "free": "Plan gratuit permanent : 3 comptes sociaux (hors X), 10 publications programmées par compte.",
+      "paid": "Plans Professional et Business, prix selon le nombre de comptes et de membres."
+    },
+    "pricingEn": {
+      "free": "Permanent free plan: 3 social accounts (X excluded), 10 scheduled posts per account.",
+      "paid": "Professional and Business plans, priced by number of accounts and members."
+    },
     "defaultMonthlyPrice": 0,
     "pricing_v5": null,
     "affiliateLink": "",
@@ -190049,8 +190082,14 @@
     "description": "Render, c'est cloud moderne pour apps, APIs et sites. Entièrement gratuit.",
     "longDescription": "Render, c'est cloud moderne pour apps, APIs et sites. Entièrement gratuit.",
     "longDescriptionEn": "Render is modern cloud for apps, APIs, and sites. Completely free.",
-    "pricing": null,
-    "pricingEn": null,
+    "pricing": {
+      "free": "Plan gratuit Hobby : 0 $/mois, calcul facturé à part au-delà du gratuit.",
+      "paid": "Dès 25 $/mois, plan Pro, plus le calcul consommé."
+    },
+    "pricingEn": {
+      "free": "Free Hobby plan: $0/mo, compute billed separately beyond the free allowance.",
+      "paid": "From $25/mo, Pro plan, plus the compute you use."
+    },
     "defaultMonthlyPrice": 0,
     "pricing_v5": null,
     "affiliateLink": "",
@@ -193798,8 +193837,14 @@
     "description": "Plateforme de création et d'optimisation de CV basée sur l'IA, conçue pour les candidats optimisant la compatibilité ATS (Applicant Tracking System) et l'alignement avec le poste. Inclut un générateur de bullet points IA, un vérificateur ATS et un scanner de mots-clés.",
     "longDescription": "Plateforme de création et d'optimisation de CV basée sur l'IA, conçue pour les candidats optimisant la compatibilité ATS (Applicant Tracking System) et l'alignement avec le poste. Inclut un générateur de bullet points IA, un vérificateur ATS et un scanner de mots-clés.",
     "longDescriptionEn": "AI-powered resume building and optimization platform designed for job seekers optimizing ATS (Applicant Tracking System) compatibility and job fit. Includes AI bullet point generator, ATS checker, keyword scanner.",
-    "pricing": null,
-    "pricingEn": null,
+    "pricing": {
+      "free": "Plan gratuit : 1 CV actif et 3 téléchargements PDF, sans carte bancaire.",
+      "paid": "29 $/mois, plan Pro, ou 149 $ à vie."
+    },
+    "pricingEn": {
+      "free": "Free plan: 1 active resume and 3 PDF downloads, no card required.",
+      "paid": "$29/mo, Pro plan, or $149 lifetime."
+    },
     "defaultMonthlyPrice": 0,
     "pricing_v5": null,
     "affiliateLink": "",
@@ -201568,11 +201613,11 @@
       "paid": "Annuel 8,28€/mois (99$/an) · Mensuel 26,68€/mois"
     },
     "pricing": {
-      "free": "Gratuit pour enregistrer et prévisualiser",
+      "free": "Pas de plan gratuit.",
       "paid": "Annuel 9$/mois ($108/an) · Mensuel 29$/mois"
     },
     "pricingEn": {
-      "free": "Free to record and preview",
+      "free": "No free plan.",
       "paid": "Annual $9/month ($108/year) · Monthly $29/month"
     },
     "soloRelevance": "high",
@@ -226007,8 +226052,14 @@
     "description": "TablePress permet de créer des tableaux de données (comparatifs, prix, spécifications) directement dans WordPress, sans coder en HTML, avec import/export depuis Excel ou CSV — l'un des plugins de tableaux les plus utilisés sur WordPress.\n\nPour un blog comparatif ou un site qui présente des données structurées (comme un tableau de comparaison produits), c'est un moyen simple et gratuit d'éviter de coder des tableaux HTML manuellement.",
     "longDescription": "TablePress permet de créer des tableaux de données (comparatifs, prix, spécifications) directement dans WordPress, sans coder en HTML, avec import/export depuis Excel ou CSV — l'un des plugins de tableaux les plus utilisés sur WordPress.\n\nPour un blog comparatif ou un site qui présente des données structurées (comme un tableau de comparaison produits), c'est un moyen simple et gratuit d'éviter de coder des tableaux HTML manuellement.",
     "longDescriptionEn": "TablePress lets you create data tables (comparisons, prices, specifications) directly in WordPress, with no HTML coding, with import/export from Excel or CSV — one of the most widely used table plugins on WordPress.\n\nFor a comparison blog or a site presenting structured data (like a product comparison table), it's a simple, free way to avoid manually coding HTML tables.",
-    "pricing": "Gratuit, fonctionnalités premium optionnelles disponibles.",
-    "pricingEn": "Free, optional premium features available.",
+    "pricing": {
+      "free": "Extension gratuite, fonctions de base sans limite de durée.",
+      "paid": "Versions Pro et Max payantes, avec des fonctions en plus."
+    },
+    "pricingEn": {
+      "free": "Free plugin, basic features free forever.",
+      "paid": "Paid Pro and Max versions with extra features."
+    },
     "defaultMonthlyPrice": 0,
     "pricing_v5": {
       "cautions": [
@@ -228379,14 +228430,14 @@
     "shortDescriptionEn": "Simple screen and camera recording with editing for demos, tutorials and courses.",
     "longDescription": "Tella enregistre écran et caméra simultanément avec un montage léger intégré. Idéal pour vidéos démo, tutoriels et cours sans logiciel lourd. Partage via lien instantané.",
     "longDescriptionEn": "Tella records screen and camera simultaneously with lightweight built-in editing. Ideal for demo videos, tutorials and courses without heavy software. Instant link sharing.",
-    "defaultMonthlyPrice": 11.04,
+    "defaultMonthlyPrice": 13.74,
     "pricing_v5": {
       "cautions": [
         "Vérifier si le plan gratuit suffit ou si les limites imposent Pro.",
         "Prix source en USD, conversion indicative avec le taux fixe 0.92."
       ],
       "currency": "USD",
-      "verified_on": "2026-06-15",
+      "verified_on": "2026-12-26",
       "billing_model": "subscription",
       "source_domain": "tella.tv",
       "price_original": 12,
@@ -228427,19 +228478,19 @@
       "verification_status": "official_explicit",
       "conversion_rate_to_eur": 0.92,
       "price_original_currency": "USD",
-      "compare_price_monthly_eur": 11.04
+      "compare_price_monthly_eur": 13.74
     },
     "pricingTiers": {
       "free": "Plan gratuit limité",
       "paid": "Pro 12$/mois"
     },
     "pricing": {
-      "free": "Plan gratuit limité",
-      "paid": "Pro 12$/mois"
+      "free": "Pas de plan gratuit permanent, essai de 7 jours.",
+      "paid": "Dès 16 $ par utilisateur et par mois, plan Pro."
     },
     "pricingEn": {
-      "free": "Limited free plan",
-      "paid": "Pro $12/mo"
+      "free": "No permanent free plan, 7-day trial.",
+      "paid": "From $16 per user per month, Pro plan."
     },
     "soloRelevance": "high",
     "teamRelevance": "medium",
@@ -247747,11 +247798,11 @@
     "longDescription": "VWO permet de lancer des tests A/B, des tests multivariés et du split-URL testing pour optimiser un site web ou une app. C'est un outil mature et reconnu du secteur CRO (Conversion Rate Optimization).\n\nEn 2026, VWO met fin à son plan gratuit historique (plafonné à 50 000 utilisateurs suivis par mois) : les nouveaux comptes n'ont plus qu'un essai gratuit de 30 jours. Les plans payants démarrent à environ 314$/mois (Growth) et montent à 972$/mois (Pro), avec des contrats réels qui atteignent souvent 17 000$/an selon les données de marché.\n\nCe changement de politique tarifaire rend VWO nettement moins accessible pour un freelance ou une petite structure qui testait jusqu'ici gratuitement : des alternatives avec un vrai plan gratuit (Google Optimize successors, PostHog) sont à considérer en premier pour un budget serré.",
     "longDescriptionEn": "VWO runs A/B tests, multivariate tests and split-URL testing to optimise a website or app. It is a mature and recognised tool in conversion rate optimisation.\n\nIn 2026, VWO is ending its long-standing free plan, which was capped at 50,000 tracked users a month. New accounts now get only a 30-day free trial. Paid plans start around $314 a month (Growth) and reach $972 a month (Pro), with real contracts often landing near $17,000 a year according to market data.\n\nThat pricing change makes VWO considerably less accessible for a freelancer or small business that had been testing for free. Alternatives with a genuine free plan, such as the successors to Google Optimize or PostHog, are worth considering first on a tight budget.",
     "pricing": {
-      "free": "Essai gratuit 30 jours uniquement (plan gratuit permanent supprimé en 2026)",
+      "free": "Pas de plan gratuit permanent, essai de 30 jours.",
       "paid": "À partir de ~314$/mois (Growth)"
     },
     "pricingEn": {
-      "free": "30-day free trial only (permanent free plan discontinued in 2026)",
+      "free": "No permanent free plan, 30-day trial.",
       "paid": "From ~$314/mo (Growth)"
     },
     "defaultMonthlyPrice": 275,
@@ -250778,8 +250829,14 @@
     "description": "Outil de dictée voix-à-texte IA convertissant la parole en contenu écrit poli partout où l'on peut taper. Pas de plugins requis. Support pour plus de 100 langues avec détection automatique. Apprentissage du vocabulaire de l'utilisateur et adaptation du style au contexte applicatif.",
     "longDescription": "Outil de dictée voix-à-texte IA convertissant la parole en contenu écrit poli partout où l'on peut taper. Pas de plugins requis. Support pour plus de 100 langues avec détection automatique. Apprentissage du vocabulaire de l'utilisateur et adaptation du style au contexte applicatif.",
     "longDescriptionEn": "Voice-to-text AI dictation tool converting speech into polished written content anywhere you can type. No plugins required. 100+ languages auto-detection. Learns user vocabulary and adapts style to app context.",
-    "pricing": null,
-    "pricingEn": null,
+    "pricing": {
+      "free": "Plan gratuit : dictée dans toutes les applis, avec un quota par semaine.",
+      "paid": "15 $ par personne et par mois, plan Pro."
+    },
+    "pricingEn": {
+      "free": "Free plan: dictation in any app, with a weekly allowance.",
+      "paid": "$15 per person per month, Pro plan."
+    },
     "defaultMonthlyPrice": 0,
     "pricing_v5": null,
     "affiliateLink": "",
