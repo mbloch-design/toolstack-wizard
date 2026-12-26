@@ -24,7 +24,8 @@ import { atoms } from "@/ds/atoms";
 import { LinkArrow, linkClass } from "@/ds/Button/Button";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
-import { cardLine, shownSkills, skillTitle, cardSentence, clientName, forEveryone, say, serverName, skillFoot, type Lang, type McpCard, type McpSheet, type SkillCard, type SkillSheet } from "@/lib/agents";
+import { serversNearServer, serversNearSkill, skillsNearServer, skillsNearSkill } from "@/lib/agentRelated";
+import { cardLine, skillTitle, cardSentence, clientName, forEveryone, say, serverName, skillFoot, type Lang, type McpCard, type McpSheet, type SkillCard, type SkillSheet } from "@/lib/agents";
 import NotFound from "@/pages/NotFound";
 import { useAgentAssistant } from "@/hooks/useAgentAssistant";
 import { serverFoot } from "@/lib/agentReport";
@@ -148,21 +149,22 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
     : undefined;
   const publisherTool = sheet ? toolOf(sheet.host_tool) : undefined;
   const publisherLink = publisherTool && sheet ? toolLink(sheet.host_tool) : undefined;
-  // « D'autres serveurs MCP » and « D'autres skills »: three cards each, near by category first, then the usual first picks.
+  // « D'autres serveurs MCP » and « D'autres skills »: three cards each, the closest first (src/lib/agentRelated.ts).
   const cardLink = (to: string, className: string, content: ReactNode, attrs?: Record<string, string>) => <Link to={`${prefix}${to}`} className={className} {...attrs}>{content}</Link>;
-  const FIRST_SERVERS = ["notion-mcp", "stripe-mcp", "slack-mcp", "canva-mcp", "hubspot-mcp", "google-analytics-mcp"];
   const CARDS = mcpIndex as unknown as McpCard[];
-  const serverPool = [...CARDS.filter((c) => c.slug !== slug && server && c.category === server.category), ...FIRST_SERVERS.map((x) => CARDS.find((c) => c.slug === x)).filter((c): c is McpCard => !!c)];
-  const moreServers = [...new Map(serverPool.filter((c) => c.slug !== slug).map((c) => [c.slug, c])).values()].slice(0, 3);
-  const skillPool = shownSkills(SKILL_INDEX).filter((k) => k.slug !== slug);
-  const moreSkills = [...skillPool.filter((k) => skill && k.category === skill.category), ...skillPool].filter((k, at, all) => all.findIndex((x) => x.slug === k.slug) === at).slice(0, 3);
+  const current = skill ? SKILL_INDEX.find((k) => k.slug === slug) : undefined;
+  const moreServers = server ? serversNearServer(CARDS, server) : serversNearSkill(CARDS, skill!);
+  const moreSkills = server ? skillsNearServer(SKILL_INDEX, server) : current ? skillsNearSkill(SKILL_INDEX, current) : [];
+  // « Tout voir » leads to the closest guide when there is one: Word, Excel and PowerPoint, or Webflow's skills sorted by use.
+  const nearGuide = skill && (guides.needs.find((need) => need.id === "documents")?.skills as string[] | undefined)?.includes(skill.slug) ? "/skills/needs/documents"
+    : guides.vendors.some((vendor) => vendor.id === sheet.host_tool) ? `/skills/vendors/${sheet.host_tool}` : "/skills/all";
   const more = (
     <>
       {/* Avis des membres (04/12/2026): before the other sheets, after everything the sheet itself says. */}
       <ItemReviewsSection kind={kind === "mcp" ? "mcp" : "skill"} slug={sheet.slug} name={server ? nameOf(server) : skillTitle(skill!, lang)} />
       <MoreSheets lang={lang} title={t("D'autres serveurs MCP", "More MCP servers") as string} link={cardLink} to="/mcp"
         cards={moreServers.map((card) => refinedMcpCard(card, lang, { mark: toolOf(card.host_tool) ? <Logo tool={toolOf(card.host_tool)!} size={40} fallback={<Plug />} /> : <Plug />, toolName: toolOf(card.host_tool)?.name ?? card.publisher, sibling: CARDS.some((o) => o.host_tool === card.host_tool && o.slug !== card.slug) }))} />
-      <MoreSheets lang={lang} title={t("D'autres skills", "More skills") as string} link={cardLink} to="/skills/all" cards={moreSkills.map((k) => refinedSkillCard(k, lang))} />
+      <MoreSheets lang={lang} title={t("D'autres skills", "More skills") as string} link={cardLink} to={nearGuide} cards={moreSkills.map((k) => refinedSkillCard(k, lang))} />
     </>
   );
 

@@ -1748,8 +1748,8 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
               ...(["all", "mcp", "mcp-all", "skills", "skills-all"] as const).map((view) => page(agentsIndexSeo(view, lang, agents), AGENTS_JSONLD_ID)),
               page(aiToolsGuideSeo(lang), AGENTS_JSONLD_ID),
               // R4 (26/11/2026) : les besoins prêts et les guides d'éditeur.
-              ...guides.needs.filter((n: any) => n.status === "ready").map((n: any) => page(skillGuideSeo("need", n, lang), AGENT_SHEET_JSONLD_ID)),
-              ...guides.vendors.map((v: any) => page(skillGuideSeo("vendor", v, lang), AGENT_SHEET_JSONLD_ID)),
+              ...guides.needs.filter((n: any) => n.status === "ready").map((n: any) => page(skillGuideSeo("need", n, lang, agents.skills), AGENT_SHEET_JSONLD_ID)),
+              ...guides.vendors.map((v: any) => page(skillGuideSeo("vendor", v, lang, agents.skills), AGENT_SHEET_JSONLD_ID)),
               ...agents.servers.map((s: any) => page(serverSeo(s, lang, agents.servers.some((o: any) => o.host_tool === s.host_tool && o.slug !== s.slug)), AGENT_SHEET_JSONLD_ID)),
               ...agents.skills.map((k: any) => page(skillSeo(k, lang), AGENT_SHEET_JSONLD_ID)),
             );

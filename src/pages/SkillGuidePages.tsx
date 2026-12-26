@@ -108,7 +108,7 @@ export const SkillNeedPage = () => {
   const { id = "" } = useParams();
   const { lang, prefix, t, link, trail } = useGuide();
   const need = NEEDS.find((n) => n.id === id && n.status === "ready");
-  const seo = need ? skillGuideSeo("need", need, lang) : undefined;
+  const seo = need ? skillGuideSeo("need", need, lang, SKILLS) : undefined;
   useGuideSeo(seo, AGENT_SHEET_JSONLD_ID, lang);
   if (!need || !seo) return <NotFound />;
   const skills = need.skills.map((slug) => SKILLS.find((skill) => skill.slug === slug)).filter((skill): skill is SkillSheet => !!skill);
@@ -125,7 +125,7 @@ export const SkillVendorPage = () => {
   const { id = "" } = useParams();
   const { lang, link, trail } = useGuide();
   const vendor = VENDORS.find((v) => v.id === id);
-  const seo = vendor ? skillGuideSeo("vendor", vendor, lang) : undefined;
+  const seo = vendor ? skillGuideSeo("vendor", vendor, lang, SKILLS) : undefined;
   useGuideSeo(seo, AGENT_SHEET_JSONLD_ID, lang);
   if (!vendor || !seo) return <NotFound />;
   return (

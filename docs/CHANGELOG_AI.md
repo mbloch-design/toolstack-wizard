@@ -1,3 +1,13 @@
+## 2026-12-26 · Référencement · Pages IA (MCP, skills), en anglais et en français (branche `claude/seo-pages-ia`, non poussée)
+
+- Constaté : 29 skills sur 72 sans aucun lien depuis le site, 9 serveurs MCP non reliés depuis leur fiche outil, 2 pages de skills (Word/Excel/PowerPoint, Webflow) sans aucun lien, titres qui commençaient par « Brancher » ou « Connect » alors que Google complète « notion mcp ».
+- Titres : « MCP Notion : connecter Notion à Claude ou ChatGPT », « Notion MCP: connect Notion to Claude or ChatGPT ». Google Workspace se présente par « Gmail et Google Drive ». Source unique : `src/lib/agentsSeo.ts`.
+- Liens : les fiches proposées en bas de page sont les plus proches et tournent (`src/lib/agentRelated.ts`) ; `/skills/all` liste les skills pour développeurs dans un volet replié.
+- Fiches outils : sans bloc `facts.agent`, le bloc vient de la fiche MCP (`scripts/project-agent-access.mjs`). Champ `covers` : Gmail et Google Drive mènent à Google Workspace.
+- Données structurées : `CollectionPage` sur les deux guides de skills.
+- Supposé : l'effet sur les positions. À mesurer dans Search Console un mois après la mise en ligne.
+- À faire : fusion avec `claude/agents-lot-2` (ses blocs `facts.agent` l'emportent ; relancer les deux projections), puis suite e2e complète.
+
 ## 2026-12-26 · Ma stack · Échap ferme la fiche d'un outil même juste après son ouverture (branche `fix/ma-stack-echap`, non poussée)
 
 - Défaut : la touche Échap pressée dans les 20 premières millisecondes de l'ouverture était perdue (Radix n'écoute pas encore). La fiche restait ouverte, une deuxième pression la fermait. Le test `ma-stack-hero` échouait par moments pour cette raison, sur `main` aussi.

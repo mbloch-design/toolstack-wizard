@@ -24812,6 +24812,83 @@
     "research": {
       "researchedOn": "2026-12-26",
       "sources": 7
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Axonaut — serveur MCP",
+          "url": "https://axonaut.com/fonctionnalites/api/mcp"
+        },
+        {
+          "label": "Axonaut — documentation du MCP",
+          "url": "https://docs.mcp.axonaut.com/fr/"
+        },
+        {
+          "label": "Axonaut — catalogue des outils",
+          "url": "https://docs.mcp.axonaut.com/fr/clients/catalogue-outils/"
+        },
+        {
+          "label": "Axonaut — tutoriel Claude",
+          "url": "https://axonaut.com/aide/connectez-axonaut/connecter-axonaut-et-claude-tutoriel-mcp"
+        },
+        {
+          "label": "Axonaut — page tarifs",
+          "url": "https://axonaut.com/tarifs"
+        },
+        {
+          "label": "OpenAI — serveurs MCP personnalisés dans ChatGPT",
+          "url": "https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Axonaut MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "planNote": "Inclus dans l'abonnement, d'après la page tarifs d'Axonaut (lue le 26 décembre 2026).",
+          "planNoteEn": "Included in the subscription, per Axonaut's pricing page (read on 26 December 2026).",
+          "docsUrl": "https://docs.mcp.axonaut.com/fr/",
+          "mcpSlug": "axonaut-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire clients, devis, factures, dépenses, projets, temps passés et tickets",
+          "en": "Read clients, quotes, invoices, expenses, projects, time and tickets"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer devis, factures, dépenses et tâches ; noter un paiement reçu",
+          "en": "Create quotes, invoices, expenses and tasks; record a payment received"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer un e-mail préparé dans Axonaut ; programmer des factures récurrentes envoyées seules",
+          "en": "Send an email prepared in Axonaut; schedule recurring invoices that send themselves"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ]
     }
   },
   {
@@ -33191,6 +33268,69 @@
     "descriptionEn": "Brevo fits a small business combining email campaigns, transactional messages and automation. Free allows 300 emails per day, which is a constraint when a newsletter needs to reach thousands of readers at once.\n\nPaid tiers combine sending volume and stored contacts. Include the SMS, WhatsApp and sales options you need. Compare Kit for a creator-led newsletter and launches; Brevo is more directly relevant when transactional messaging and multiple channels are central.",
     "research": {
       "researchedOn": "2026-10-19"
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-03",
+      "sources": [
+        {
+          "label": "Brevo Developers — Brevo MCP",
+          "url": "https://developers.brevo.com/docs/mcp-protocol"
+        },
+        {
+          "label": "Brevo Developers — connecter ton assistant",
+          "url": "https://developers.brevo.com/docs/integration-guide"
+        },
+        {
+          "label": "Brevo Developers — Brevo skills",
+          "url": "https://developers.brevo.com/docs/brevo-skills"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Brevo MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "unknown",
+          "docsUrl": "https://developers.brevo.com/docs/mcp-protocol",
+          "mcpSlug": "brevo-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire contacts, listes, campagnes, statistiques de campagne, offres, entreprises et notes",
+          "en": "Read contacts, lists, campaigns, campaign statistics, deals, companies and notes"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et gérer contacts, listes, campagnes e-mail, modèles, offres, tâches et notes",
+          "en": "Create and manage contacts, lists, email campaigns, templates, deals, tasks and notes"
+        },
+        {
+          "kind": "send",
+          "fr": "Créer et envoyer des campagnes SMS et WhatsApp",
+          "en": "Create and send SMS and WhatsApp campaigns"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ]
     }
   },
   {
@@ -91733,6 +91873,79 @@
       "dossier": "research/dossiers/gmail.json",
       "researchedOn": "2026-09-25",
       "sources": 3
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-03",
+      "sources": [
+        {
+          "label": "Aide Claude — connecteurs Google Workspace",
+          "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+        },
+        {
+          "label": "Google for Developers — configurer les serveurs MCP de Workspace",
+          "url": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+        },
+        {
+          "label": "Google for Developers — tous les outils des serveurs MCP",
+          "url": "https://developers.google.com/workspace/guides/mcp-server-tools"
+        },
+        {
+          "label": "Google for Developers — approbations de l'utilisateur",
+          "url": "https://developers.google.com/workspace/guides/mcp-elicitation"
+        },
+        {
+          "label": "Google for Developers — quotas et tarification",
+          "url": "https://developers.google.com/workspace/guides/quota-pricing"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Google Workspace MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "planNote": "Les connecteurs Gmail, Agenda et Drive sont ouverts à tous les utilisateurs de Claude. En Team ou Enterprise, un propriétaire doit d'abord les activer.",
+          "planNoteEn": "The Gmail, Calendar and Drive connectors are open to all Claude users. On Team or Enterprise, an owner must turn them on first.",
+          "docsUrl": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+          "mcpSlug": "google-workspace-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Chercher et lire tes mails",
+          "en": "Search and read your emails"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer des brouillons et étiqueter",
+          "en": "Create drafts and add labels"
+        },
+        {
+          "kind": "delete",
+          "fr": "Mettre des mails à la corbeille",
+          "en": "Move emails to the trash"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer un e-mail immédiatement",
+          "en": "Send an email right away"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ]
     }
   },
   {
@@ -94118,6 +94331,74 @@
       "dossier": "research/dossiers/google-drive.json",
       "researchedOn": "2026-09-25",
       "sources": 3
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-03",
+      "sources": [
+        {
+          "label": "Aide Claude — connecteurs Google Workspace",
+          "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+        },
+        {
+          "label": "Google for Developers — configurer les serveurs MCP de Workspace",
+          "url": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+        },
+        {
+          "label": "Google for Developers — tous les outils des serveurs MCP",
+          "url": "https://developers.google.com/workspace/guides/mcp-server-tools"
+        },
+        {
+          "label": "Google for Developers — approbations de l'utilisateur",
+          "url": "https://developers.google.com/workspace/guides/mcp-elicitation"
+        },
+        {
+          "label": "Google for Developers — quotas et tarification",
+          "url": "https://developers.google.com/workspace/guides/quota-pricing"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Google Workspace MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "planNote": "Les connecteurs Gmail, Agenda et Drive sont ouverts à tous les utilisateurs de Claude. En Team ou Enterprise, un propriétaire doit d'abord les activer.",
+          "planNoteEn": "The Gmail, Calendar and Drive connectors are open to all Claude users. On Team or Enterprise, an owner must turn them on first.",
+          "docsUrl": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+          "mcpSlug": "google-workspace-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Chercher et lire tes fichiers",
+          "en": "Search and read your files"
+        },
+        {
+          "kind": "write",
+          "fr": "Importer des fichiers",
+          "en": "Upload files"
+        },
+        {
+          "kind": "delete",
+          "fr": "Mettre des fichiers à la corbeille",
+          "en": "Move files to the trash"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ]
     }
   },
   {
@@ -95827,7 +96108,80 @@
     "personas": [],
     "force_silence": false,
     "ogImageUrl": "https://workspace.google.com/favicon.ico",
-    "galleryImages": []
+    "galleryImages": [],
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-03",
+      "sources": [
+        {
+          "label": "Aide Claude — connecteurs Google Workspace",
+          "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+        },
+        {
+          "label": "Google for Developers — configurer les serveurs MCP de Workspace",
+          "url": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+        },
+        {
+          "label": "Google for Developers — tous les outils des serveurs MCP",
+          "url": "https://developers.google.com/workspace/guides/mcp-server-tools"
+        },
+        {
+          "label": "Google for Developers — approbations de l'utilisateur",
+          "url": "https://developers.google.com/workspace/guides/mcp-elicitation"
+        },
+        {
+          "label": "Google for Developers — quotas et tarification",
+          "url": "https://developers.google.com/workspace/guides/quota-pricing"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Google Workspace MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "planNote": "Les connecteurs Gmail, Agenda et Drive sont ouverts à tous les utilisateurs de Claude. En Team ou Enterprise, un propriétaire doit d'abord les activer.",
+          "planNoteEn": "The Gmail, Calendar and Drive connectors are open to all Claude users. On Team or Enterprise, an owner must turn them on first.",
+          "docsUrl": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+          "mcpSlug": "google-workspace-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Chercher et lire mails, fichiers Drive, événements d'agenda et disponibilités",
+          "en": "Search and read emails, Drive files, calendar events and availability"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer des brouillons, étiqueter, importer des fichiers, créer et modifier des événements",
+          "en": "Create drafts, label, upload files, create and edit events"
+        },
+        {
+          "kind": "delete",
+          "fr": "Mettre mails et fichiers à la corbeille, supprimer un événement d'agenda",
+          "en": "Move emails and files to the trash, delete a calendar event"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer un e-mail immédiatement depuis ton Gmail",
+          "en": "Send an email right away from your Gmail"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ]
+    }
   },
   {
     "id": "gorgias",
@@ -165677,6 +166031,60 @@
       "dossier": "research/dossiers/pennylane.json",
       "researchedOn": "2026-09-25",
       "sources": 1
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-03",
+      "sources": [
+        {
+          "label": "Pennylane — documentation du MCP",
+          "url": "https://pennylane-mcp.readme.io/docs/getting-started"
+        },
+        {
+          "label": "Pennylane — page MCP et questions fréquentes",
+          "url": "https://www.pennylane.com/fr/mcp"
+        },
+        {
+          "label": "Pennylane — grille tarifaire",
+          "url": "https://www.pennylane.com/fr/tarifs"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Pennylane MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read",
+          "plan": "specific",
+          "planNote": "Entreprises : offre Essentiel ou supérieure ; Starter, Collaboratif et Basique exclus. Cabinets d'expertise comptable : sans surcoût. Claude : Pro, Max, Team ou Enterprise pour un connecteur personnalisé.",
+          "planNoteEn": "Companies: Essentiel offer or higher; Starter, Collaboratif and Basique excluded. Accounting firms: no extra cost. Claude: Pro, Max, Team or Enterprise for a custom connector.",
+          "docsUrl": "https://pennylane-mcp.readme.io/docs/getting-started",
+          "mcpSlug": "pennylane-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire clients, fournisseurs, factures, paiements, transactions bancaires, écritures, TVA, liasses fiscales et états financiers",
+          "en": "Read customers, suppliers, invoices, payments, bank transactions, entries, VAT, tax returns and financial statements"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ]
     }
   },
   {
@@ -169332,7 +169740,78 @@
       "requires_context_questions": true
     },
     "force_silence": false,
-    "ogImageUrl": "https://www-cms.pipedriveassets.com/brand-half-page-illustrations/Pipedrive-product-view.png"
+    "ogImageUrl": "https://www-cms.pipedriveassets.com/brand-half-page-illustrations/Pipedrive-product-view.png",
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-03",
+      "sources": [
+        {
+          "label": "Pipedrive — page du serveur MCP et questions fréquentes",
+          "url": "https://www.pipedrive.com/en/features/mcp-server"
+        },
+        {
+          "label": "Pipedrive — lancement du serveur MCP (30/06/2026)",
+          "url": "https://www.pipedrive.com/en/newsroom/pipedrive-launches-native-mcp-server-bringing-crm-workflows-directly-into-ai-assistants"
+        },
+        {
+          "label": "Pipedrive — connecteur dans la bibliothèque de Claude (18/08/2026)",
+          "url": "https://www.pipedrive.com/en/newsroom/pipedrive-mcp-connector-is-now-available-in-claudes-official-marketplace"
+        },
+        {
+          "label": "Aide Pipedrive — le serveur MCP natif",
+          "url": "https://support.pipedrive.com/en/article/mcp"
+        },
+        {
+          "label": "Aide Pipedrive — la liste des outils MCP",
+          "url": "https://support.pipedrive.com/en/article/mcp-tools"
+        },
+        {
+          "label": "Aide Pipedrive — MCP pour Claude",
+          "url": "https://support.pipedrive.com/en/article/mcp-claude"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Pipedrive MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "planNote": "Tous les forfaits Pipedrive. L'usage dépend d'un quota de jetons inclus dans ton forfait ; des jetons supplémentaires s'achètent.",
+          "planNoteEn": "Every Pipedrive plan. Usage depends on a token quota included in your plan; extra tokens can be bought.",
+          "docsUrl": "https://www.pipedrive.com/en/features/mcp-server",
+          "mcpSlug": "pipedrive-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Chercher et lire opportunités, contacts, entreprises, leads et activités",
+          "en": "Search and read deals, contacts, organizations, leads and activities"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et mettre à jour opportunités, contacts, leads et activités ; ajouter des notes ; convertir un lead",
+          "en": "Create and update deals, contacts, leads and activities; add notes; convert a lead"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ]
+    }
   },
   {
     "id": "pipelinepro",
@@ -182112,6 +182591,87 @@
       "dossier": "research/dossiers/qonto.json",
       "researchedOn": "2026-09-25",
       "sources": 1
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-03",
+      "sources": [
+        {
+          "label": "Qonto Developers — MCP, présentation",
+          "url": "https://docs.qonto.com/mcp/overview"
+        },
+        {
+          "label": "Qonto Developers — ce que le serveur permet",
+          "url": "https://docs.qonto.com/mcp/capabilities"
+        },
+        {
+          "label": "Qonto Developers — authentification et rôles",
+          "url": "https://docs.qonto.com/mcp/authentication"
+        },
+        {
+          "label": "Qonto Developers — sécurité et limites",
+          "url": "https://docs.qonto.com/mcp/security"
+        },
+        {
+          "label": "Qonto Developers — conditions et avertissements",
+          "url": "https://docs.qonto.com/mcp/terms-and-disclosures"
+        },
+        {
+          "label": "Qonto — page tarifs",
+          "url": "https://qonto.com/fr/tarifs"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Qonto MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "planNote": "Inclus dès l'offre Basic, d'après la page tarifs de Qonto (lue le 3 décembre 2026).",
+          "planNoteEn": "Included from the Basic plan, per Qonto's pricing page (read on 3 December 2026).",
+          "docsUrl": "https://docs.qonto.com/mcp/overview",
+          "mcpSlug": "qonto-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire transactions, relevés, factures, devis, clients, cartes et demandes",
+          "en": "Read transactions, statements, invoices, quotes, clients, cards and requests"
+        },
+        {
+          "kind": "write",
+          "fr": "Préparer factures et devis, créer des clients et des cartes, préparer une demande de virements groupés",
+          "en": "Draft invoices and quotes, create clients and cards, prepare a bulk-transfer request"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer des brouillons de facture, des clients ; fermer une carte pour de bon",
+          "en": "Delete invoice drafts and clients; close a card for good"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer une facture ou un devis à ton client, par e-mail ou par facture électronique",
+          "en": "Send an invoice or quote to your client, by email or e-invoice"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ]
     }
   },
   {
@@ -204124,6 +204684,73 @@
     "research": {
       "researchedOn": "2026-12-26",
       "sources": 5
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Sellsy — connecter Sellsy à un assistant IA",
+          "url": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot"
+        },
+        {
+          "label": "Sellsy — gérer les accès au connecteur",
+          "url": "https://help.sellsy.com/fr/articles/18972876-gerer-les-acces-au-connecteur-mcp-sellsy"
+        },
+        {
+          "label": "Sellsy — intégration Claude et offres",
+          "url": "https://go.sellsy.com/applications/claude"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Sellsy MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "specific",
+          "planNote": "Offres Evolution et Elite, d'après la page de l'intégration Sellsy (lue le 26 décembre 2026).",
+          "planNoteEn": "Evolution and Elite plans, per Sellsy's integration page (read on 26 December 2026).",
+          "docsUrl": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot",
+          "mcpSlug": "sellsy-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire clients, contacts, opportunités, devis, factures et catalogue",
+          "en": "Read clients, contacts, deals, quotes, invoices and catalogue"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer clients, contacts, opportunités, devis en brouillon, tâches et rendez-vous",
+          "en": "Create clients, contacts, deals, draft quotes, tasks and meetings"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "gemini",
+          "how": "url"
+        },
+        {
+          "assistant": "copilot",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ]
     }
   },
   {
@@ -206930,6 +207557,81 @@
       "dossier": "research/dossiers/shine.json",
       "researchedOn": "2026-09-25",
       "sources": 1
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Shine Facture — documentation technique MCP",
+          "url": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp"
+        },
+        {
+          "label": "Shine Facture — utiliser Shine avec Claude",
+          "url": "https://help.shine.fr/shine-facture/fr/articles/17430566-utiliser-shine-avec-claude-mcp"
+        },
+        {
+          "label": "Shine — page Shine MCP",
+          "url": "https://www.shine.fr/facture-mcp/"
+        },
+        {
+          "label": "Shine — connecteur du compte pro, à venir",
+          "url": "https://help.shine.fr/fr/articles/17452219-utiliser-shine-avec-claude-le-connecteur-mcp"
+        },
+        {
+          "label": "OpenAI — serveurs MCP personnalisés dans ChatGPT",
+          "url": "https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt"
+        },
+        {
+          "label": "Shine Facture — tarifs",
+          "url": "https://www.shine.fr/tarifs-shine-facture/"
+        },
+        {
+          "label": "Shine Facture — comparer les offres",
+          "url": "https://help.shine.fr/shine-facture/fr/articles/13419459-comparer-les-offres-free-start-et-plus"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Shine MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "specific",
+          "planNote": "Offres Start et Plus de Shine Facture, essai compris ; offre gratuite refusée.",
+          "planNoteEn": "Shine Facture's Start and Plus plans, trial included; free plan refused.",
+          "docsUrl": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp",
+          "mcpSlug": "shine-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire factures, devis, clients, justificatifs, lignes bancaires et écritures",
+          "en": "Read invoices, quotes, clients, receipts, bank lines and entries"
+        },
+        {
+          "kind": "write",
+          "fr": "Préparer des brouillons ; créer et modifier clients, fournisseurs et produits",
+          "en": "Prepare drafts; create and edit clients, suppliers and products"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ]
     }
   },
   {
@@ -307897,6 +308599,89 @@
     "research": {
       "researchedOn": "2026-12-26",
       "sources": 8
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Abby — démarrer avec le MCP",
+          "url": "https://docs.abby.fr/mcp/demarrer"
+        },
+        {
+          "label": "Abby — outils de facturation",
+          "url": "https://docs.abby.fr/mcp/facturation"
+        },
+        {
+          "label": "Abby — outils clients",
+          "url": "https://docs.abby.fr/mcp/clients"
+        },
+        {
+          "label": "Abby — outils du catalogue",
+          "url": "https://docs.abby.fr/mcp/catalogue"
+        },
+        {
+          "label": "Abby — déclarations Urssaf",
+          "url": "https://docs.abby.fr/mcp/declarations-urssaf"
+        },
+        {
+          "label": "Abby — page tarifs",
+          "url": "https://abby.fr/tarifs"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Abby MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "specific",
+          "planNote": "Offres Plus et Premium, d'après la documentation et la page tarifs d'Abby (lues le 26 décembre 2026).",
+          "planNoteEn": "Plus and Premium plans, per Abby's documentation and pricing page (read on 26 December 2026).",
+          "docsUrl": "https://docs.abby.fr/mcp/demarrer",
+          "mcpSlug": "abby-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire factures, devis, clients, catalogue et estimation Urssaf",
+          "en": "Read invoices, quotes, clients, catalogue and the Urssaf estimate"
+        },
+        {
+          "kind": "write",
+          "fr": "Préparer, corriger et finaliser devis, factures, acomptes et avoirs",
+          "en": "Draft, edit and finalise quotes, invoices, deposits and credit notes"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer pour de bon un produit, ou un client sans facture",
+          "en": "Permanently delete a product, or a client with no invoice"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer une facture par e-mail, transmettre ta déclaration à l'Urssaf",
+          "en": "Send an invoice by email, file your return with Urssaf"
+        },
+        {
+          "kind": "pay",
+          "fr": "Payer tes cotisations Urssaf, si tu le demandes",
+          "en": "Pay your Urssaf contributions, if you ask"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ]
     }
   },
   {
@@ -308304,6 +309089,441 @@
     "research": {
       "researchedOn": "2026-12-26",
       "sources": 11
+    }
+  },
+  {
+    "id": "localdms",
+    "slug": "localdms",
+    "name": "LocalDMS",
+    "category": "storage",
+    "shortDescription": "Gérer les documents, les versions et les validations sur ton serveur ou dans le cloud.",
+    "shortDescriptionEn": "Manage documents, revisions and approvals on your own server or in the cloud.",
+    "description": "Gérer les documents, les versions et les validations sur ton serveur ou dans le cloud.",
+    "longDescription": "Un contrat rangé dans un dossier partagé reste un fichier. LocalDMS en fait un document suivi : versions, accès par rôle, recherche dans le contenu et étapes de validation. Les listes de données peuvent relier les documents à des informations métier, comme la date de renouvellement d'un contrat ou le statut d'un fournisseur. Chaque collaborateur intervient sur la même information avec un historique, plutôt que de multiplier les pièces jointes.\n\nL'installation sur site peut s'effectuer sur un PC Windows compatible ou un Windows Server (2016 ou ultérieur). La base de données est intégrée, sans licence SQL supplémentaire, et les sauvegardes peuvent être programmées depuis LocalDMS. Les collaborateurs accèdent au logiciel depuis leur navigateur. L'offre hébergée évite de gérer l'infrastructure locale ; elle fait l'objet d'un devis. L'édition Community permet de commencer gratuitement en local avec dix utilisateurs simultanés, et les licences locales payantes sont perpétuelles.\n\nLes Data Lists sont incluses dans toutes les éditions, y compris Community. La documentation décrit aussi l'OCR multilingue, le verrouillage des révisions et les signatures d'approbation internes. Avant de remplacer un système documentaire existant, utilise l'édition gratuite pour éprouver la migration d'un échantillon de documents, métadonnées et pièces liées. Vérifie la récupération des versions, la restauration des sauvegardes et l'adéquation des approbations à tes exigences. Cette appréciation repose sur les pages publiques de l'éditeur, pas sur un essai du logiciel.",
+    "longDescriptionEn": "A contract in a shared folder is still just a file. LocalDMS turns it into a managed document with revision history, role-based access, full-text search and approval steps. Data Lists can tie documents to business records, such as a contract renewal date or the status of a supplier. Colleagues can work from one tracked record instead of passing attachments around.\n\nSelf-hosting can run on a supported Windows PC or Windows Server (2016 or later). The database is bundled with no separate SQL license required, and backups can be scheduled within LocalDMS. Staff access the application in a web browser. Managed hosting removes the need to run local infrastructure and is priced by quote. Community Edition is a permanent free on-premises edition for ten concurrent users; paid on-premises licenses are perpetual.\n\nData Lists are included in every edition, including Community. The documentation also describes multilingual OCR, revision locking and internal approval signatures. Before replacing an existing system, use the free edition to test migrating a sample of documents, metadata and linked files. Check revision recovery, backup restoration and whether the approval process meets your requirements. This review is based on the vendor's public documentation rather than hands-on testing.",
+    "pricing": {
+      "free": "Community : gratuit en local jusqu'à 10 utilisateurs simultanés, sans limite de durée.",
+      "paid": "Professional : 750 $ (20 utilisateurs simultanés) ; Business : 3 000 $ (50) ; Corporate : 5 000 $ (100). Licences perpétuelles, maintenance facultative dès la deuxième année. Enterprise et SaaS hébergé sur devis."
+    },
+    "pricingEn": {
+      "free": "Community: free on-premises for up to 10 concurrent users, with no expiry.",
+      "paid": "Professional: $750 (20 concurrent users); Business: $3,000 (50); Corporate: $5,000 (100). Perpetual licenses, optional maintenance from year two. Enterprise and hosted SaaS by quote."
+    },
+    "pricing_v5": {
+      "compare_price_monthly_eur": 0,
+      "compare_plan_name": "Professional",
+      "compare_plan_kind": "one_time",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://localdms.com/pricing",
+      "source_domain": "localdms.com",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Les tarifs locaux sont des acquisitions uniques en dollars, pas des abonnements mensuels. Community : dix utilisateurs simultanés, et non dix comptes.",
+        "Maintenance facultative à partir de la deuxième année : 10 % du prix de la licence par an ; matériel, stockage de sauvegarde, temps d'administration et taxes non inclus dans les prix de licence.",
+        "Le SaaS est actuellement sur devis, sans grille publique. Les Data Lists sont incluses dans toutes les éditions locales."
+      ],
+      "plans": [
+        {
+          "planKey": "community",
+          "displayName": "Community",
+          "summary": "Dix utilisateurs simultanés ; édition locale gratuite sans limite de durée.",
+          "featureHighlights": [
+            "Dix utilisateurs simultanés ; édition locale gratuite sans limite de durée.",
+            "Documents, Data Lists et workflow inclus."
+          ],
+          "detailsSourceUrl": "https://localdms.com/pricing",
+          "pricingUnit": "one_time",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "international",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26"
+        },
+        {
+          "planKey": "professional",
+          "displayName": "Professional",
+          "summary": "Vingt utilisateurs simultanés ; licence perpétuelle.",
+          "featureHighlights": [
+            "Vingt utilisateurs simultanés ; licence perpétuelle."
+          ],
+          "detailsSourceUrl": "https://localdms.com/pricing",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 750,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "international",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26"
+        },
+        {
+          "planKey": "business",
+          "displayName": "Business",
+          "summary": "Cinquante utilisateurs simultanés ; licence perpétuelle.",
+          "featureHighlights": [
+            "Cinquante utilisateurs simultanés ; licence perpétuelle."
+          ],
+          "detailsSourceUrl": "https://localdms.com/pricing",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 3000,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "international",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26"
+        },
+        {
+          "planKey": "corporate",
+          "displayName": "Corporate",
+          "summary": "Cent utilisateurs simultanés ; licence perpétuelle.",
+          "featureHighlights": [
+            "Cent utilisateurs simultanés ; licence perpétuelle."
+          ],
+          "detailsSourceUrl": "https://localdms.com/pricing",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 5000,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "international",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26"
+        },
+        {
+          "planKey": "enterprise",
+          "displayName": "Enterprise",
+          "summary": "Au-delà de cent utilisateurs simultanés, sur devis.",
+          "featureHighlights": [
+            "Au-delà de cent utilisateurs simultanés, sur devis."
+          ],
+          "detailsSourceUrl": "https://localdms.com/pricing",
+          "pricingUnit": "custom",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": null,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "international",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26"
+        },
+        {
+          "planKey": "hosted",
+          "displayName": "SaaS / Hosted",
+          "summary": "Hébergement géré, devis selon les besoins et le stockage.",
+          "featureHighlights": [
+            "Hébergement géré, devis selon les besoins et le stockage."
+          ],
+          "detailsSourceUrl": "https://localdms.com/pricing-saas",
+          "pricingUnit": "custom",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": null,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "international",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": 0,
+      "compare_plan_name": "Professional",
+      "compare_plan_kind": "one_time",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://localdms.com/pricing",
+      "source_domain": "localdms.com",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "On-premises prices are one-off USD license purchases, not monthly subscriptions. Community covers ten concurrent users, not ten accounts.",
+        "Optional maintenance from year two is 10% of the license price per year; hardware, backup storage, administration time and taxes are not captured by license prices.",
+        "Hosted SaaS is currently quote-based with no public price list. Data Lists are included in every on-premises edition."
+      ],
+      "plans": [
+        {
+          "planKey": "community",
+          "displayName": "Community",
+          "summary": "Ten concurrent users; permanent free on-premises edition.",
+          "featureHighlights": [
+            "Ten concurrent users; permanent free on-premises edition.",
+            "Documents, Data Lists and workflow included."
+          ],
+          "detailsSourceUrl": "https://localdms.com/pricing",
+          "pricingUnit": "one_time",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "international",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26"
+        },
+        {
+          "planKey": "professional",
+          "displayName": "Professional",
+          "summary": "Twenty concurrent users; perpetual license.",
+          "featureHighlights": [
+            "Twenty concurrent users; perpetual license."
+          ],
+          "detailsSourceUrl": "https://localdms.com/pricing",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 750,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "international",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26"
+        },
+        {
+          "planKey": "business",
+          "displayName": "Business",
+          "summary": "Fifty concurrent users; perpetual license.",
+          "featureHighlights": [
+            "Fifty concurrent users; perpetual license."
+          ],
+          "detailsSourceUrl": "https://localdms.com/pricing",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 3000,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "international",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26"
+        },
+        {
+          "planKey": "corporate",
+          "displayName": "Corporate",
+          "summary": "One hundred concurrent users; perpetual license.",
+          "featureHighlights": [
+            "One hundred concurrent users; perpetual license."
+          ],
+          "detailsSourceUrl": "https://localdms.com/pricing",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 5000,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "international",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26"
+        },
+        {
+          "planKey": "enterprise",
+          "displayName": "Enterprise",
+          "summary": "More than one hundred concurrent users, by quote.",
+          "featureHighlights": [
+            "More than one hundred concurrent users, by quote."
+          ],
+          "detailsSourceUrl": "https://localdms.com/pricing",
+          "pricingUnit": "custom",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": null,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "international",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26"
+        },
+        {
+          "planKey": "hosted",
+          "displayName": "SaaS / Hosted",
+          "summary": "Managed hosting, quoted by team requirements and storage.",
+          "featureHighlights": [
+            "Managed hosting, quoted by team requirements and storage."
+          ],
+          "detailsSourceUrl": "https://localdms.com/pricing-saas",
+          "pricingUnit": "custom",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": null,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "international",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26"
+        }
+      ]
+    },
+    "websiteUrl": "https://localdms.com/",
+    "affiliateLink": "",
+    "pros": [
+      "Documents versionnés, recherche plein texte et OCR dans une même interface.",
+      "En local, licence gratuite pérenne pour une petite équipe ; licences payantes sans renouvellement obligatoire.",
+      "Approbations, droits d'accès et journal d'activité pour les documents sensibles.",
+      "Installation sur PC ou serveur Windows, base intégrée et sauvegardes programmables ; option cloud gérée disponible.",
+      "Data Lists incluses dans toutes les éditions, même Community."
+    ],
+    "prosEn": [
+      "Version-controlled documents with full-text search and OCR.",
+      "Permanent free on-premises edition for small teams; paid perpetual licenses without mandatory renewal.",
+      "Approval workflows, access controls and activity logs for sensitive documents.",
+      "Windows PC or server deployment with bundled database and scheduled backups; managed cloud option available.",
+      "Data Lists included in every edition, even Community."
+    ],
+    "cons": [
+      "L'auto-hébergement nécessite toujours une machine Windows compatible et le suivi de son infrastructure, même si les sauvegardes sont intégrées.",
+      "Tarif hébergé sur devis ; difficile de comparer immédiatement le coût total.",
+      "Les signatures sont des validations internes de documents, pas un service de signature contractuelle avec des contreparties.",
+      "Avant une migration complète, vérifier les historiques, métadonnées et documents liés dans l'édition Community gratuite."
+    ],
+    "consEn": [
+      "Self-hosting still needs a supported Windows machine and oversight of its infrastructure, despite built-in backups.",
+      "Hosted pricing is quote-based, making total cost harder to compare upfront.",
+      "Approval signatures are for internal document sign-off, not a counterparty contract e-signature service.",
+      "Before a full migration, validate histories, metadata and linked documents in the free Community Edition."
+    ],
+    "useCases": [
+      "Retrouver la version validée d'un contrat et son échéance dans un registre.",
+      "Numériser les factures et rechercher un texte extrait par OCR.",
+      "Organiser la revue et l'approbation d'une procédure qualité ou d'un dossier fournisseur."
+    ],
+    "useCasesEn": [
+      "Find a contract's approved version and renewal date in one register.",
+      "Scan invoices and search the OCR-extracted text.",
+      "Review and approve a quality procedure or supplier file."
+    ],
+    "relevantFor": [
+      "Petites équipes administratives",
+      "PME avec documents sensibles",
+      "Équipes qualité et opérations"
+    ],
+    "relevantForEn": [
+      "Small administrative teams",
+      "SMBs with sensitive documents",
+      "Quality and operations teams"
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu veux contrôler les révisions et les accès sans dépendre d'une multiplication de fichiers partagés."
+      ],
+      "avoidIf": [
+        "Tu veux seulement synchroniser des fichiers depuis un appareil mobile.",
+        "Tu ne souhaites utiliser aucune machine Windows pour l'auto-hébergement et tu n'as pas de budget pour l'offre SaaS."
+      ],
+      "threshold": "Teste gratuitement un vrai contrat dans Community : vérifie les permissions par rôle, les documents liés, la reprise des métadonnées et la récupération d'une ancienne version avant de migrer tout ton stock."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You need control over revisions and access without multiplying shared files."
+      ],
+      "avoidIf": [
+        "You only need mobile file sync.",
+        "You do not want to run a Windows machine for self-hosting and have no budget for managed SaaS."
+      ],
+      "threshold": "Test one real contract in the free Community Edition: check role permissions, linked documents, metadata migration and retrieval of an older revision before migrating the rest."
+    },
+    "alternatives": [
+      "sharepoint",
+      "box",
+      "airslate"
+    ],
+    "soloRelevance": "low",
+    "teamRelevance": "high",
+    "tool_type": "gestion",
+    "substitutable": true,
+    "substitution_cluster_v2": "file-storage",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 3,
+      "puissance": 4,
+      "reversibilite": 3,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": null,
+      "evidence": {
+        "valeurAjoutee": "Gestion documentaire, registre et approbations dans le même outil. https://localdms.com/features",
+        "simplicite": "Accès navigateur, base intégrée et sauvegardes automatiques programmables ; l'auto-hébergement nécessite une machine Windows. Installation non testée. https://localdms.com/pricing",
+        "utilisation": "Usages de gestion de contrats et documents ; interface et déploiement non testés. https://localdms.com/features",
+        "puissance": "OCR, révisions, permissions et approbations documentés ; Data Lists incluses dans toutes les éditions. https://localdms.com/pricing",
+        "reversibilite": "Export CSV des listes, édition Community gratuite pour tester la migration et option de migration SaaS/local documentée ; export exhaustif des historiques non démontré. https://localdms.com/features https://localdms.com/pricing-saas"
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Document control, business registers and approvals in one tool. https://localdms.com/features",
+        "simplicite": "Browser access, bundled database and scheduled automatic backups; self-hosting needs a Windows machine. Installation not tested. https://localdms.com/pricing",
+        "utilisation": "Contract and document workflows described; interface and deployment not tested. https://localdms.com/features",
+        "puissance": "OCR, revisions, permissions and approvals documented; Data Lists included in every edition. https://localdms.com/pricing",
+        "reversibilite": "CSV list export, free Community Edition to test migration and documented SaaS-to-on-prem migration option; full history export not demonstrated. https://localdms.com/features https://localdms.com/pricing-saas"
+      }
+    },
+    "tagline": {
+      "fr": "Gérer les documents, les versions et les validations sur ton serveur ou dans le cloud.",
+      "en": "Manage documents, revisions and approvals on your own server or in the cloud."
+    },
+    "seo": {
+      "metaDescriptionFr": "LocalDMS centralise documents, recherche OCR et validations. Découvre les licences locales, l'hébergement et les limites pour les petites équipes.",
+      "presentationTitleFr": "LocalDMS : pour quel usage ?",
+      "presentationMetaDescriptionFr": "Gérer les documents, les versions et les validations sur ton serveur ou dans le cloud.",
+      "idealForFr": "Petites équipes administratives, PME avec documents sensibles, Équipes qualité et opérations",
+      "prixTitleFr": "Prix de LocalDMS : {price}",
+      "prixMetaDescriptionFr": "Édition Community gratuite, licences perpétuelles sur PC ou serveur Windows et hébergement SaaS sur devis. Compare les capacités et les coûts.",
+      "altTitleFr": "Alternatives à LocalDMS",
+      "altMetaDescriptionFr": "Compare LocalDMS à SharePoint, Box et airSlate pour les documents et les validations.",
+      "avisTitleFr": "Avis LocalDMS",
+      "avisMetaDescriptionFr": "LocalDMS : {rating}. Contrôle documentaire et approbations, avec installation locale ou hébergée.",
+      "metaDescriptionEn": "LocalDMS brings document control, OCR and approvals together. Explore on-premises licensing, managed hosting and limitations for small teams.",
+      "presentationTitleEn": "LocalDMS: who is it for?",
+      "presentationMetaDescriptionEn": "Manage documents, revisions and approvals on your own server or in the cloud.",
+      "idealForEn": "Small administrative teams, SMBs with sensitive documents, Quality and operations teams",
+      "prixTitleEn": "LocalDMS pricing: {price}",
+      "prixMetaDescriptionEn": "Free on-premises Community edition, perpetual licenses for a Windows PC or server, and managed SaaS by quote. Compare capacities and costs.",
+      "altTitleEn": "Alternatives to LocalDMS",
+      "altMetaDescriptionEn": "Compare LocalDMS with SharePoint, Box and airSlate for document control and approvals.",
+      "avisTitleEn": "LocalDMS review",
+      "avisMetaDescriptionEn": "LocalDMS: {rating}. Document control and approvals with self-hosted or managed deployment."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-26"
+    },
+    "research": {
+      "researchedOn": "2026-12-26",
+      "sources": 3
     }
   }
 ]

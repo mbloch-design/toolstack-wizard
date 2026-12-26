@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
-import { SITUATION_SCENES, agentAccessIndex, projectAgentAccess, validateAgentBlock, validateMcpSheet, validateNeeds, validateRecipes, validateSkillKits, validateSkillSheet, safetyLevel } from "./agent-access.mjs";
+import { SITUATION_SCENES, agentAccessIndex, agentBlockFromSheets, projectAgentAccess, validateAgentBlock, validateMcpSheet, validateNeeds, validateRecipes, validateSkillKits, validateSkillSheet, safetyLevel } from "./agent-access.mjs";
 
 const official = {
   mcp: "official",
@@ -72,6 +72,32 @@ describe("agent block guard", () => {
 // S1 bis (17/11/2026): the hub starts from needs, the sheets tell a story with ToolTrim's words.
 const readJson = (file) => JSON.parse(fs.readFileSync(new URL(`../../${file}`, import.meta.url), "utf8"));
 const servers = fs.readdirSync(new URL("../../research/mcp/", import.meta.url)).filter((f) => f.endsWith(".json")).map((f) => readJson(`research/mcp/${f}`));
+
+describe("a tool page without its own block (26/12/2026)", () => {
+  const read = (slug) => JSON.parse(fs.readFileSync(`research/mcp/${slug}.json`, "utf8"));
+
+  it("takes a valid block from its MCP sheet, or nothing", () => {
+    expect(agentBlockFromSheets([])).toBeUndefined();
+    const block = agentBlockFromSheets([read("pipedrive-mcp")]);
+    expect(validateAgentBlock(block)).toEqual([]);
+    expect(block.servers[0].name).toBe(read("pipedrive-mcp").name);
+  });
+
+  it("says only what concerns the tool when the sheet is a suite's", () => {
+    const sheet = read("google-workspace-mcp");
+    const block = agentBlockFromSheets([sheet], sheet.covers.find((cover) => cover.tool === "gmail"));
+    expect(validateAgentBlock(block)).toEqual([]);
+    expect(JSON.stringify(block.capabilities)).not.toMatch(/Drive|agenda|calendar/i);
+  });
+
+  it("leaves no tool with an MCP sheet without its link", () => {
+    const tools = new Map(JSON.parse(fs.readFileSync("src/data/tools_v4.json", "utf8")).map((tool) => [tool.slug || tool.id, tool]));
+    for (const file of fs.readdirSync("research/mcp").filter((name) => name.endsWith(".json"))) {
+      const sheet = read(file.slice(0, -5));
+      expect(tools.get(sheet.host_tool)?.agentAccess?.servers.map((server) => server.mcpSlug), sheet.slug).toContain(sheet.slug);
+    }
+  });
+});
 
 describe("agents hub and sheet contract", () => {
   it("leads every need to a server sheet and one of its example requests", () => {

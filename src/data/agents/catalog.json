@@ -6254,6 +6254,53 @@
       "publisher": "Google",
       "official": true,
       "host_tool": "google-workspace",
+      "covers": [
+        {
+          "tool": "gmail",
+          "capabilities": [
+            {
+              "kind": "read",
+              "fr": "Chercher et lire tes mails",
+              "en": "Search and read your emails"
+            },
+            {
+              "kind": "write",
+              "fr": "Créer des brouillons et étiqueter",
+              "en": "Create drafts and add labels"
+            },
+            {
+              "kind": "delete",
+              "fr": "Mettre des mails à la corbeille",
+              "en": "Move emails to the trash"
+            },
+            {
+              "kind": "send",
+              "fr": "Envoyer un e-mail immédiatement",
+              "en": "Send an email right away"
+            }
+          ]
+        },
+        {
+          "tool": "google-drive",
+          "capabilities": [
+            {
+              "kind": "read",
+              "fr": "Chercher et lire tes fichiers",
+              "en": "Search and read your files"
+            },
+            {
+              "kind": "write",
+              "fr": "Importer des fichiers",
+              "en": "Upload files"
+            },
+            {
+              "kind": "delete",
+              "fr": "Mettre des fichiers à la corbeille",
+              "en": "Move files to the trash"
+            }
+          ]
+        }
+      ],
       "category": "organization",
       "summary": {
         "fr": "Dans Claude, tu branches Gmail, Drive et Agenda en un clic, avec les connecteurs intégrés. Ton assistant lit tes mails, tes fichiers et ton agenda. Le connecteur, c'est le lien entre ton assistant et Google. Google publie aussi ses propres serveurs, plus techniques.",
@@ -36279,6 +36326,10 @@
     {
       "slug": "zapier-build-workflows",
       "name": "zapier:build-workflows",
+      "display_name": {
+        "fr": "Construire un workflow Zapier",
+        "en": "Build a Zapier workflow"
+      },
       "publisher": "Zapier",
       "official": true,
       "host_tool": "zapier",
@@ -36309,6 +36360,10 @@
     {
       "slug": "zapier-onboarding",
       "name": "Onboarding",
+      "display_name": {
+        "fr": "Prendre en main Zapier MCP",
+        "en": "Get started with Zapier MCP"
+      },
       "publisher": "Zapier",
       "official": true,
       "host_tool": "zapier",

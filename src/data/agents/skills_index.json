@@ -3283,6 +3283,10 @@
       "any"
     ],
     "verified_on": "2026-11-16",
+    "display_name": {
+      "fr": "Construire un workflow Zapier",
+      "en": "Build a Zapier workflow"
+    },
     "everyone": true,
     "listed": false,
     "installless": true,
@@ -3303,6 +3307,10 @@
       "any"
     ],
     "verified_on": "2026-11-18",
+    "display_name": {
+      "fr": "Prendre en main Zapier MCP",
+      "en": "Get started with Zapier MCP"
+    },
     "everyone": true,
     "listed": false,
     "installless": true,

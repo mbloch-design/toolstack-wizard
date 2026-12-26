@@ -547,6 +547,7 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
   const radio = (key: string, value: string, label: string, current: string) => (
     <button key={value} type="button" className={styles.filterOption} aria-pressed={current === value} onClick={() => setParam(key, value)}>{label}</button>
   );
+  const forDevelopers = skills.filter((skill) => skill.listed === false);
   const visibleCategories = categories.filter((c) => skills.some((skill) => (withDev || skill.listed !== false) && (c.skills.includes(skill.slug) || (skill.category !== null && c.legacy.includes(skill.category)))));
   return (
     <div className={styles.sheet} data-agent-sheet="skills-list">
@@ -608,6 +609,18 @@ export function SkillsListView({ lang, skills, categories, params, setParam, cle
                   </li>
                 ))}
               </ul>
+              )}
+              {/* 26/12/2026: the developers' skills stay out of the list, but named and linked here, folded: 29 of their sheets
+                  had no link at all from the site. By tool; gone as soon as a filter is on. */}
+              {active === 0 && forDevelopers.length > 0 && (
+                <Fold label={t(`Skills pour développeurs (${forDevelopers.length})`, `Skills for developers (${forDevelopers.length})`)}>
+                  {[...new Set(forDevelopers.map((skill) => skill.publisher))].map((publisher) => (
+                    <div key={publisher}>
+                      <h3 className={styles.strong}>{publisher}</h3>
+                      <ul>{forDevelopers.filter((skill) => skill.publisher === publisher).map((skill) => <li key={skill.slug}>{link(`/skills/${skill.slug}`, linkClass(), skill.display_name ? say(lang, skill.display_name) : skill.name)}</li>)}</ul>
+                    </div>
+                  ))}
+                </Fold>
               )}
             </div>
           </div>

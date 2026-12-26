@@ -1,6 +1,10 @@
 {
   "slug": "zapier-onboarding",
   "name": "Onboarding",
+  "display_name": {
+    "fr": "Prendre en main Zapier MCP",
+    "en": "Get started with Zapier MCP"
+  },
   "publisher": "Zapier",
   "official": true,
   "host_tool": "zapier",

@@ -4903,7 +4903,15 @@
       "pennylane",
       "sellsy",
       "tiime"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "babylon-js",
@@ -6487,7 +6495,15 @@
       "kit",
       "mailerlite",
       "activecampaign"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-03"
+    }
   },
   {
     "id": "bricks",
@@ -18004,7 +18020,15 @@
     "alternatives": [
       "zoho",
       "microsoft-365"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-03"
+    }
   },
   {
     "id": "go",
@@ -18485,7 +18509,15 @@
       "sharepoint",
       "wetransfer"
     ],
-    "freeAlternative": "google-drive"
+    "freeAlternative": "google-drive",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-03"
+    }
   },
   {
     "id": "google-earth-studio",
@@ -18851,7 +18883,15 @@
       "Équipes distribuées",
       "Organisations Google"
     ],
-    "prescription_quality": "question"
+    "prescription_quality": "question",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-03"
+    }
   },
   {
     "id": "gorgias",
@@ -32914,7 +32954,15 @@
       "shine",
       "qonto",
       "freshbooks"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read",
+      "verifiedOn": "2026-12-03"
+    }
   },
   {
     "id": "pennylane-ai-selon-dispo",
@@ -33721,7 +33769,15 @@
     "alternatives": [
       "hubspot",
       "salesforce"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-03"
+    }
   },
   {
     "id": "pipelinepro",
@@ -36340,7 +36396,15 @@
     ],
     "alternatives": [
       "shine"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-03"
+    }
   },
   {
     "id": "quadient",
@@ -40868,7 +40932,15 @@
       "hubspot",
       "pipedrive"
     ],
-    "freeAlternative": "indy"
+    "freeAlternative": "indy",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "semgrep",
@@ -41416,7 +41488,15 @@
       "qonto",
       "indy",
       "pennylane"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "shipstation",
@@ -62422,7 +62502,15 @@
       "indy",
       "tiime",
       "shine"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "mistral-vibe",
@@ -62484,6 +62572,52 @@
       "chatgpt",
       "claude",
       "gemini"
+    ]
+  },
+  {
+    "id": "localdms",
+    "slug": "localdms",
+    "name": "LocalDMS",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 3,
+      "puissance": 4,
+      "reversibilite": 3,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": null
+    },
+    "categoryId": "storage",
+    "shortDescription": "Gérer les documents, les versions et les validations sur ton serveur ou dans le cloud.",
+    "shortDescriptionEn": "Manage documents, revisions and approvals on your own server or in the cloud.",
+    "pricing": {
+      "free": "Community : gratuit en local jusqu'à 10 utilisateurs simultanés, sans limite de durée.",
+      "paid": "Professional : 750 $ (20 utilisateurs simultanés) ; Business : 3 000 $ (50) ; Corporate : 5 000 $ (100). Licences perpétuelles, maintenance facultative dès la deuxième année. Enterprise et SaaS hébergé sur devis."
+    },
+    "pricingEn": {
+      "free": "Community: free on-premises for up to 10 concurrent users, with no expiry.",
+      "paid": "Professional: $750 (20 concurrent users); Business: $3,000 (50); Corporate: $5,000 (100). Perpetual licenses, optional maintenance from year two. Enterprise and hosted SaaS by quote."
+    },
+    "compareMonthlyPrice": 0,
+    "nativePrices": [
+      {
+        "amount": 750,
+        "currency": "USD",
+        "period": "once"
+      }
+    ],
+    "websiteUrl": "https://localdms.com/",
+    "tool_type": "gestion",
+    "substitution_cluster_v2": "file-storage",
+    "relevantFor": [
+      "Petites équipes administratives",
+      "PME avec documents sensibles",
+      "Équipes qualité et opérations"
+    ],
+    "alternatives": [
+      "sharepoint",
+      "box",
+      "airslate"
     ]
   }
 ]
