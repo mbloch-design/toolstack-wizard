@@ -247,11 +247,11 @@
     "shortDescriptionEn": "An all-in-one CRM for creative freelancers, bundling contacts, invoicing, contracts and scheduling into one flat-rate plan.",
     "pricing": {
       "free": "Plan gratuit : Contacts et projets illimités, 4 factures par trimestre, rapport de taxe de vente, modèles d'e-mails.",
-      "paid": "Dès 50 $/mois, plan 17hats."
+      "paid": "Dès 50 $/mois en paiement annuel, plan 17hats."
     },
     "pricingEn": {
       "free": "Free plan: Unlimited contacts and projects, 4 invoices per quarter, sales tax report, email templates.",
-      "paid": "From $50/mo, 17hats plan."
+      "paid": "From $50/mo billed annually, 17hats plan."
     },
     "defaultMonthlyPrice": 42.94,
     "compareMonthlyPrice": 42.94,
@@ -516,11 +516,11 @@
     "shortDescriptionEn": "Podcast hosting platform with RSS distribution, built-in ad and sponsorship monetization, and video podcast publishing on higher plans.",
     "pricing": {
       "free": "Plan gratuit : 1 émission, 5 épisodes (épisodes illimités une fois l'émission monétisée par la publicité).",
-      "paid": "Dès 14,99 $/mois, plan Essential."
+      "paid": "Dès 14,99 $/mois en paiement annuel, plan Essential."
     },
     "pricingEn": {
       "free": "Free plan: 1 show, 5 episodes (unlimited episodes once the show is monetized via ads).",
-      "paid": "From $14.99/mo, Essential plan."
+      "paid": "From $14.99/mo billed annually, Essential plan."
     },
     "defaultMonthlyPrice": 12.87,
     "compareMonthlyPrice": 12.87,
@@ -813,11 +813,11 @@
     "shortDescriptionEn": "A subscription suite for creating, editing, signing and converting PDFs, with advanced tools like redaction and OCR on higher-tier plans.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 19,99 $/mois, plan Acrobat Pro."
+      "paid": "Dès 19,99 $/mois en paiement annuel, plan Acrobat Pro."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $19.99/mo, Acrobat Pro plan."
+      "paid": "From $19.99/mo billed annually, Acrobat Pro plan."
     },
     "defaultMonthlyPrice": 17.17,
     "compareMonthlyPrice": 17.17,
@@ -1406,11 +1406,11 @@
     "shortDescriptionEn": "Professional page-layout software for brochures, magazines, books and PDFs, sold only through a monthly Adobe subscription.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 22,99 $/mois, plan InDesign (single app)."
+      "paid": "Dès 22,99 $/mois en paiement annuel, plan InDesign (single app)."
     },
     "pricingEn": {
       "free": "No permanent free plan, 7-day trial.",
-      "paid": "From $22.99/mo, InDesign (single app) plan."
+      "paid": "From $22.99/mo billed annually, InDesign (single app) plan."
     },
     "defaultMonthlyPrice": 19.74,
     "compareMonthlyPrice": 19.74,
@@ -1535,11 +1535,11 @@
     "shortDescriptionEn": "Adobe's raster image editor for photo retouching, compositing and generative fills, on desktop, web and mobile.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 19,99 $/mois, plan Photography plan."
+      "paid": "Dès 19,99 $/mois en paiement annuel, plan Photography plan."
     },
     "pricingEn": {
       "free": "No permanent free plan, 7-day trial.",
-      "paid": "From $19.99/mo, Photography plan plan."
+      "paid": "From $19.99/mo billed annually, Photography plan plan."
     },
     "defaultMonthlyPrice": 17.17,
     "compareMonthlyPrice": 17.17,
@@ -1665,11 +1665,11 @@
     "shortDescriptionEn": "Adobe's timeline video editor for editing, titles, effects and sound mixing, with review through Frame.io.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 22,99 $/mois, plan Premiere Pro (single app)."
+      "paid": "Dès 22,99 $/mois en paiement annuel, plan Premiere Pro (single app)."
     },
     "pricingEn": {
       "free": "No permanent free plan, 7-day trial.",
-      "paid": "From $22.99/mo, Premiere Pro (single app) plan."
+      "paid": "From $22.99/mo billed annually, Premiere Pro (single app) plan."
     },
     "defaultMonthlyPrice": 19.74,
     "compareMonthlyPrice": 19.74,
@@ -2191,11 +2191,11 @@
     "shortDescriptionEn": "Ahrefs is an SEO platform for backlinks, keywords, rank tracking and site audits, with plans starting at $29/month for a limited lookup tier.",
     "pricing": {
       "free": "Plan gratuit : Ahrefs Free donne un accès de base aux données du site (fonctions limitées de Site Explorer / Webmaster Tools pour les propriétaires de site vérifiés).",
-      "paid": "Dès 108 $/mois, plan Lite."
+      "paid": "Dès 108 $/mois en paiement annuel, plan Lite."
     },
     "pricingEn": {
       "free": "Free plan: Ahrefs Free gives basic access to site data (limited Site Explorer / Webmaster Tools features for verified site owners).",
-      "paid": "From $108/mo, Lite plan."
+      "paid": "From $108/mo billed annually, Lite plan."
     },
     "defaultMonthlyPrice": 92.74,
     "compareMonthlyPrice": 92.74,
@@ -2294,11 +2294,11 @@
     "shortDescriptionEn": "Cloud business phone system with call routing, IVR and CRM integrations for sales and support teams, sold per seat with a 3-seat minimum.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 22,50 $/mois, plan Essentials."
+      "paid": "Dès 22,50 $/mois en paiement annuel, plan Essentials."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $22.50/mo, Essentials plan."
+      "paid": "From $22.50/mo billed annually, Essentials plan."
     },
     "defaultMonthlyPrice": 19.32,
     "compareMonthlyPrice": 19.32,
@@ -2393,11 +2393,11 @@
     "shortDescriptionEn": "Airtable is a spreadsheet-style relational database with views and automations, free for small teams and billed per edit seat beyond that.",
     "pricing": {
       "free": "Plan gratuit : Gratuit pour les équipes ; les collaborateurs en lecture seule, les soumissions de formulaire et les liens de partage ne comptent pas dans les sièges.",
-      "paid": "Dès 20 $/mois, plan Team."
+      "paid": "Dès 20 $/mois en paiement annuel, plan Team."
     },
     "pricingEn": {
       "free": "Free plan: Free for teams; read-only collaborators, form submissions and share links do not count toward seats.",
-      "paid": "From $20/mo, Team plan."
+      "paid": "From $20/mo billed annually, Team plan."
     },
     "defaultMonthlyPrice": 17.17,
     "compareMonthlyPrice": 17.17,
@@ -2570,11 +2570,11 @@
     "shortDescriptionEn": "Aloware is a cloud call center with AI call analytics and CRM integrations, priced per seat with a minimum of 5 to 10 users.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 30 $/mois, plan iPro + AI."
+      "paid": "Dès 30 $/mois en paiement annuel, plan iPro + AI."
     },
     "pricingEn": {
       "free": "No permanent free plan, 7-day trial.",
-      "paid": "From $30/mo, iPro + AI plan."
+      "paid": "From $30/mo billed annually, iPro + AI plan."
     },
     "defaultMonthlyPrice": 25.76,
     "compareMonthlyPrice": 25.76,
@@ -2910,11 +2910,11 @@
     "shortDescriptionEn": "AI plugin that turns Figma designs into React, HTML, Vue or Tailwind code, with an AI Playground for prompting full app prototypes.",
     "pricing": {
       "free": "Plan gratuit : 5 messages par jour dans l'AI Playground, 5 imports de designs Figma ou clonages de site par jour, 5 générations de code par jour dans le plugin Figma.",
-      "paid": "Dès 20 €/mois, plan Starter."
+      "paid": "Dès 20 €/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "Free plan: 5 chat messages/day in AI Playground, 5 Figma design imports or website clones/day, 5 code generations/day in the Figma plugin.",
-      "paid": "From €20/mo, Starter plan."
+      "paid": "From €20/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 20,
     "compareMonthlyPrice": 20,
@@ -2973,11 +2973,11 @@
     "shortDescriptionEn": "Animation Composer is a Mister Horse plugin for After Effects and Premiere Pro that provides a browsable library of animation presets, free with 1,000+ assets or $16.50/month (annual) for 6,000+.",
     "pricing": {
       "free": "Plan gratuit : L'offre gratuite comprend plus de 1 000 assets et les 4 outils de gain de temps, contre plus de 6 000 assets sur l'abonnement payant ; le brief mentionne aussi une limite de bibliothèque allant jusqu'à 500 éléments sur l'offre gratuite selon les données sources.",
-      "paid": "Dès 16,50 $/mois, plan Mister Horse Subscription (annual)."
+      "paid": "Dès 16,50 $/mois en paiement annuel, plan Mister Horse Subscription (annual)."
     },
     "pricingEn": {
       "free": "Free plan: Free plan includes over 1,000 assets and the 4 time-saving tools, versus 6,000+ assets on the paid subscription; brief also notes a library limit of up to 500 items on the free tier per the seed data.",
-      "paid": "From $16.50/mo, Mister Horse Subscription (annual) plan."
+      "paid": "From $16.50/mo billed annually, Mister Horse Subscription (annual) plan."
     },
     "defaultMonthlyPrice": 14.17,
     "compareMonthlyPrice": 14.17,
@@ -3254,11 +3254,11 @@
     "shortDescriptionEn": "Apollo.io combines a 240-million-contact B2B database with email sequencing, call recording and a sales pipeline for prospecting and outbound sales.",
     "pricing": {
       "free": "Plan gratuit : Free plan for 1 user with access to the 240M contact / 30M company database; email sending limited to Gmail only; capped credits.",
-      "paid": "Dès 49 $/mois, plan Basic."
+      "paid": "Dès 49 $/mois en paiement annuel, plan Basic."
     },
     "pricingEn": {
       "free": "Free plan: Free plan for 1 user with access to the 240M contact / 30M company database; email sending limited to Gmail only; capped credits.",
-      "paid": "From $49/mo, Basic plan."
+      "paid": "From $49/mo billed annually, Basic plan."
     },
     "defaultMonthlyPrice": 42.08,
     "compareMonthlyPrice": 42.08,
@@ -3453,11 +3453,11 @@
     "shortDescriptionEn": "Archicad is Graphisoft's BIM platform for architects to design, model, and collaborate on building projects from concept through construction.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 203 €/mois, plan Archicad Studio."
+      "paid": "Dès 203 €/mois en paiement annuel, plan Archicad Studio."
     },
     "pricingEn": {
       "free": "No permanent free plan, 30-day trial.",
-      "paid": "From $201/mo, Archicad Studio plan."
+      "paid": "From $201/mo billed annually, Archicad Studio plan."
     },
     "defaultMonthlyPrice": 172.61,
     "compareMonthlyPrice": 172.61,
@@ -3741,11 +3741,11 @@
     "shortDescriptionEn": "Artlist is a royalty-free music, sound effects and footage subscription for video creators, from 9.99 EUR/month with a separate commercial-use license tier.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 24,92 €/mois, plan Music & SFX Pro."
+      "paid": "Dès 24,92 €/mois en paiement annuel, plan Music & SFX Pro."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From €24.92/mo, Music & SFX Pro plan."
+      "paid": "From €24.92/mo billed annually, Music & SFX Pro plan."
     },
     "defaultMonthlyPrice": 24.92,
     "compareMonthlyPrice": 24.92,
@@ -3801,11 +3801,11 @@
     "shortDescriptionEn": "ArtStation hosts searchable online portfolios and a marketplace for concept, 3D and game artists, with a free ad-supported tier and a paid Pro tier.",
     "pricing": {
       "free": "Plan gratuit : Portfolio gratuit et accès à la communauté avec des fonctions de base.",
-      "paid": "Dès 9,95 $/mois, plan Pro."
+      "paid": "Dès 9,95 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: Free portfolio and community access with basic features.",
-      "paid": "From $9.95/mo, Pro plan."
+      "paid": "From $9.95/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 8.54,
     "compareMonthlyPrice": 8.54,
@@ -3858,11 +3858,11 @@
     "shortDescriptionEn": "Asana is a project and task management tool with boards, timelines, calendars, workflow automation and cross-project reporting for teams.",
     "pricing": {
       "free": "Plan gratuit : Gestion de base des tâches et des projets pour les particuliers et petites équipes jusqu'à 10 membres.",
-      "paid": "Dès 9,63 $/mois, plan Starter."
+      "paid": "Dès 9,63 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "Free plan: Basic project and task management for individuals and small teams up to 10 members.",
-      "paid": "From $9.63/mo, Starter plan."
+      "paid": "From $9.63/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 8.27,
     "compareMonthlyPrice": 8.27,
@@ -3928,11 +3928,11 @@
     "shortDescriptionEn": "Ashby is a full applicant tracking system with sourcing, scheduling and AI-assisted hiring, flat-priced for companies up to 100 employees.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 360 $/mois, plan All-In-One Foundations."
+      "paid": "Dès 360 $/mois en paiement annuel, plan All-In-One Foundations."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $360/mo, All-In-One Foundations plan."
+      "paid": "From $360/mo billed annually, All-In-One Foundations plan."
     },
     "defaultMonthlyPrice": 309.15,
     "compareMonthlyPrice": 309.15,
@@ -3988,11 +3988,11 @@
     "shortDescriptionEn": "Astute Graphics is a subscription suite of Adobe Illustrator plugins for vector cleanup, sketching and ink/line work, with no standalone free version.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 12,42 $/mois, plan Individual (Annual Bundle)."
+      "paid": "Dès 12,42 $/mois en paiement annuel, plan Individual (Annual Bundle)."
     },
     "pricingEn": {
       "free": "No permanent free plan, 7-day trial.",
-      "paid": "From $12.42/mo, Individual (Annual Bundle) plan."
+      "paid": "From $12.42/mo billed annually, Individual (Annual Bundle) plan."
     },
     "defaultMonthlyPrice": 10.67,
     "compareMonthlyPrice": 10.67,
@@ -4443,11 +4443,11 @@
     "shortDescriptionEn": "AutoCAD LT is Autodesk's 2D-only drafting subscription, a lighter alternative to full AutoCAD for teams that don't need 3D modeling.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 15 jours.",
-      "paid": "Dès 45 $/mois, plan AutoCAD LT Subscription."
+      "paid": "Dès 45 $/mois en paiement annuel, plan AutoCAD LT Subscription."
     },
     "pricingEn": {
       "free": "No permanent free plan, 15-day trial.",
-      "paid": "From $45/mo, AutoCAD LT Subscription plan."
+      "paid": "From $45/mo billed annually, AutoCAD LT Subscription plan."
     },
     "defaultMonthlyPrice": 38.64,
     "compareMonthlyPrice": 38.64,
@@ -4930,11 +4930,11 @@
     "shortDescriptionEn": "A fast, intentionally low-fidelity wireframing tool for sketching app and website flows before full-fidelity design.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 16 $/mois, plan Starter."
+      "paid": "Dès 16 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $16/mo, Starter plan."
+      "paid": "From $16/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 13.74,
     "compareMonthlyPrice": 13.74,
@@ -5096,11 +5096,11 @@
     "shortDescriptionEn": "An AI tool that builds complete apps, including login and a database, from a prompt, without writing code.",
     "pricing": {
       "free": "Plan gratuit : 25 crédits de messages IA et 100 crédits d'intégration par mois, jusqu'à 5 apps, avec authentification et base de données incluses.",
-      "paid": "Dès 12,80 $/mois, plan Starter."
+      "paid": "Dès 12,80 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "Free plan: 25 AI message credits and 100 integration credits per month, up to 5 apps, with authentication and database included.",
-      "paid": "From $12.80/mo, Starter plan."
+      "paid": "From $12.80/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 10.99,
     "compareMonthlyPrice": 10.99,
@@ -5358,11 +5358,11 @@
     "shortDescriptionEn": "Better Proposals creates, tracks and gets e-signatures and payment on sales proposals, quotes and contracts in a single document.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 13 $/mois, plan Starter."
+      "paid": "Dès 13 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $13/mo, Starter plan."
+      "paid": "From $13/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 11.16,
     "compareMonthlyPrice": 11.16,
@@ -5775,11 +5775,11 @@
     "shortDescriptionEn": "Blueink sends e-signature requests by SMS and email, with bulk send, templates and an API, priced per user with a monthly envelope cap.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 15 $/mois, plan Standard."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Standard."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $15/mo, Standard plan."
+      "paid": "From $15/mo billed annually, Standard plan."
     },
     "defaultMonthlyPrice": 12.88,
     "compareMonthlyPrice": 12.88,
@@ -6098,11 +6098,11 @@
     "shortDescriptionEn": "Cloud storage and file sharing with permission controls, e-signature and Box AI, free for a single user and per-seat with a 3-seat minimum for teams.",
     "pricing": {
       "free": "Plan gratuit : 10 Go de stockage, fichiers limités à 250 Mo, 1 version de fichier, 5 demandes Box Sign par mois, un seul utilisateur.",
-      "paid": "Dès 7 $/mois, plan Business Starter."
+      "paid": "Dès 7 $/mois en paiement annuel, plan Business Starter."
     },
     "pricingEn": {
       "free": "Free plan: 10 GB storage, 250 MB file upload limit, 1 file version, 5 Box Sign requests/month, single user.",
-      "paid": "From $7/mo, Business Starter plan."
+      "paid": "From $7/mo billed annually, Business Starter plan."
     },
     "defaultMonthlyPrice": 6.01,
     "compareMonthlyPrice": 6.01,
@@ -6193,11 +6193,11 @@
     "shortDescriptionEn": "Real-time brand and keyword monitoring across social media, news and forums, with sentiment analysis.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 199 $/mois, plan Individual."
+      "paid": "Dès 199 $/mois en paiement annuel, plan Individual."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $199/mo, Individual plan."
+      "paid": "From $199/mo billed annually, Individual plan."
     },
     "defaultMonthlyPrice": 170.89,
     "compareMonthlyPrice": 170.89,
@@ -6553,11 +6553,11 @@
     "shortDescriptionEn": "Browzwear is 3D garment prototyping software (VStitcher) for fashion, with self-serve Freelancer and Teams plans and quote-based Enterprise pricing above them.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 62,50 $/mois, plan Freelancer."
+      "paid": "Dès 62,50 $/mois en paiement annuel, plan Freelancer."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $62.50/mo, Freelancer plan."
+      "paid": "From $62.50/mo billed annually, Freelancer plan."
     },
     "defaultMonthlyPrice": 53.67,
     "compareMonthlyPrice": 53.67,
@@ -6790,11 +6790,11 @@
     "shortDescriptionEn": "Schedules and publishes social posts from one calendar, free for 3 channels and priced per connected channel beyond that.",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 3 canaux, 10 publications programmées par canal, 1 utilisateur, 100 idées enregistrées, 30 jours d'historique analytique.",
-      "paid": "Dès 5 $/mois, plan Essentials."
+      "paid": "Dès 5 $/mois en paiement annuel, plan Essentials."
     },
     "pricingEn": {
       "free": "Free plan: Up to 3 channels, 10 scheduled posts per channel, 1 user, 100 saved ideas, 30-day analytics history.",
-      "paid": "From $5/mo, Essentials plan."
+      "paid": "From $5/mo billed annually, Essentials plan."
     },
     "defaultMonthlyPrice": 4.29,
     "compareMonthlyPrice": 4.29,
@@ -6890,11 +6890,11 @@
     "shortDescriptionEn": "Open-source Redis-backed job queue library for Node.js, with an optional $139-a-month Pro tier for advanced features and support.",
     "pricing": {
       "free": "Plan gratuit : Bibliothèque open source complète (licence MIT), sans limite artificielle sur le nombre de workers ou la concurrence",
-      "paid": "Dès 116,25 $/mois, plan BullMQ Pro Standard."
+      "paid": "Dès 116,25 $/mois en paiement annuel, plan BullMQ Pro Standard."
     },
     "pricingEn": {
       "free": "Free plan: Full open source library (MIT), no artificial limits on workers/concurrency",
-      "paid": "From $116.25/mo, BullMQ Pro Standard plan."
+      "paid": "From $116.25/mo billed annually, BullMQ Pro Standard plan."
     },
     "defaultMonthlyPrice": 99.83,
     "compareMonthlyPrice": 99.83,
@@ -6983,11 +6983,11 @@
     "shortDescriptionEn": "Podcast hosting with automatic distribution to 18+ platforms and IAB-certified analytics, free for 90 days or from $15/month.",
     "pricing": {
       "free": "Plan gratuit : 2 heures d'upload par mois, episodes heberges seulement 90 jours, pas de distribution video.",
-      "paid": "Dès 15 $/mois, plan Audio Podcast."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Audio Podcast."
     },
     "pricingEn": {
       "free": "Free plan: 2 hours of uploads per month, episodes hosted 90 days only, no video distribution",
-      "paid": "From $15/mo, Audio Podcast plan."
+      "paid": "From $15/mo billed annually, Audio Podcast plan."
     },
     "defaultMonthlyPrice": 12.88,
     "compareMonthlyPrice": 12.88,
@@ -7076,11 +7076,11 @@
     "shortDescriptionEn": "Cal.com is an open-source scheduling tool: a free plan for individuals, paid plans adding team routing and compliance.",
     "pricing": {
       "free": "Plan gratuit : 1 utilisateur, types d'événements et calendriers illimités, plus de 100 intégrations, gratuit à vie.",
-      "paid": "Dès 12 $/mois, plan Teams."
+      "paid": "Dès 12 $/mois en paiement annuel, plan Teams."
     },
     "pricingEn": {
       "free": "Free plan: 1 user, unlimited event types and calendars, 100+ app integrations, forever free.",
-      "paid": "From $12/mo, Teams plan."
+      "paid": "From $12/mo billed annually, Teams plan."
     },
     "defaultMonthlyPrice": 10.3,
     "compareMonthlyPrice": 10.3,
@@ -7276,11 +7276,11 @@
     "shortDescriptionEn": "CTM tracks calls, SMS, forms and chat across marketing channels and attributes each lead to its source campaign for sales and marketing teams.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 65 $/mois, plan Marketing Lite."
+      "paid": "Dès 65 $/mois en paiement annuel, plan Marketing Lite."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $65/mo, Marketing Lite plan."
+      "paid": "From $65/mo billed annually, Marketing Lite plan."
     },
     "defaultMonthlyPrice": 55.82,
     "compareMonthlyPrice": 55.82,
@@ -7323,10 +7323,23 @@
     "categoryId": "email-productivity",
     "shortDescription": "Email et SMS marketing avec logique conditionnelle dans les emails et IA générative.",
     "shortDescriptionEn": "Email and SMS marketing with conditional logic in emails and generative AI.",
-    "pricing": "Automatisations disponibles dès le plan Advanced à 35$/mois ; coût croissant avec la taille de la liste. Essai gratuit 30 jours.",
-    "pricingEn": "Automations available from the Advanced plan at $35/month; cost grows with list size. 30-day free trial.",
-    "defaultMonthlyPrice": 30.66,
-    "compareMonthlyPrice": 0,
+    "pricing": {
+      "free": "Pas de plan gratuit permanent affiché, essai gratuit.",
+      "paid": "Dès 14 $/mois pour 1 000 contacts, plan Essentials ; automatisations dès Advanced, à 35 $/mois."
+    },
+    "pricingEn": {
+      "free": "No permanent free plan shown, free trial.",
+      "paid": "From $14/mo for 1,000 contacts, Essentials plan; automation starts with Advanced at $35/mo."
+    },
+    "defaultMonthlyPrice": 12.02,
+    "compareMonthlyPrice": 12.02,
+    "nativePrices": [
+      {
+        "amount": 14,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
     "affiliateLink": "https://campaigner.com",
     "ogImageUrl": "https://www.campaigner.com/wp-content/uploads/2020/12/Campaigner-marketing-automation.png",
     "substitution_cluster_v2": "newsletter-platform",
@@ -7396,11 +7409,11 @@
     "shortDescriptionEn": "A drag-and-drop design tool with templates, AI image and video tools, and brand kits for social posts, presentations and print.",
     "pricing": {
       "free": "Plan gratuit : Plus de 1,6 million de templates, 5 Go de stockage, crédits IA limités",
-      "paid": "Dès 9,17 €/mois, plan Canva Pro."
+      "paid": "Dès 9,17 €/mois en paiement annuel, plan Canva Pro."
     },
     "pricingEn": {
       "free": "Free plan: Over 1.6M templates, 5GB storage, limited AI credits",
-      "paid": "From €9.17/mo, Canva Pro plan."
+      "paid": "From €9.17/mo billed annually, Canva Pro plan."
     },
     "defaultMonthlyPrice": 9.17,
     "compareMonthlyPrice": 9.17,
@@ -7566,11 +7579,11 @@
     "shortDescriptionEn": "Paid Canva tier unlocking Magic Studio AI tools, premium templates and a brand kit, from €9.17/month billed annually.",
     "pricing": {
       "free": "Plan gratuit : Plan Canva gratuit disponible avec des modèles limités et sans accès aux fonctions IA Magic Studio ; Canva Pro est le palier payant supérieur.",
-      "paid": "Dès 9,17 €/mois, plan Canva Pro."
+      "paid": "Dès 9,17 €/mois en paiement annuel, plan Canva Pro."
     },
     "pricingEn": {
       "free": "Free plan: Free Canva plan available with limited templates and no Magic Studio AI feature access; Canva Pro is the upgraded paid tier.",
-      "paid": "From €9.17/mo, Canva Pro plan."
+      "paid": "From €9.17/mo billed annually, Canva Pro plan."
     },
     "defaultMonthlyPrice": 9.17,
     "compareMonthlyPrice": 9.17,
@@ -7928,11 +7941,11 @@
     "shortDescriptionEn": "Professional RAW photo editing and tethering software, available as a subscription or a perpetual license.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 20,50 €/mois, plan Pro."
+      "paid": "Dès 20,50 €/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "No permanent free plan, 7-day trial.",
-      "paid": "From €20.50/mo, Pro plan."
+      "paid": "From €20.50/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 20.5,
     "compareMonthlyPrice": 20.5,
@@ -7988,11 +8001,11 @@
     "shortDescriptionEn": "A portfolio site builder for designers and artists, with collaborative editing and a built-in shop.",
     "pricing": {
       "free": "Plan gratuit : Construction et édition en privé, sans publication publique",
-      "paid": "Dès 14 $/mois, plan Standard."
+      "paid": "Dès 14 $/mois en paiement annuel, plan Standard."
     },
     "pricingEn": {
       "free": "Free plan: Build and edit privately, cannot publish the site publicly",
-      "paid": "From $14/mo, Standard plan."
+      "paid": "From $14/mo billed annually, Standard plan."
     },
     "defaultMonthlyPrice": 12.02,
     "compareMonthlyPrice": 12.02,
@@ -8383,11 +8396,11 @@
     "shortDescriptionEn": "ChartMogul tracks MRR, churn and customer segmentation from billing data, free up to $10K MRR and ARR-scaled above that.",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 10 000 $ de MRR suivi, 1 source de facturation, sources personnalisées/tierces illimitées, 2 destinations standard.",
-      "paid": "Dès 57 $/mois, plan Starter."
+      "paid": "Dès 57 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "Free plan: Up to $10K MRR tracked, 1 billing source, unlimited custom/third-party sources, 2 standard destinations.",
-      "paid": "From $57/mo, Starter plan."
+      "paid": "From $57/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 48.95,
     "compareMonthlyPrice": 48.95,
@@ -8658,11 +8671,11 @@
     "shortDescriptionEn": "Cinema 4D is a 3D modeling, animation and rendering suite for motion design, bundling the Redshift GPU renderer in every subscription.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 69,92 $/mois, plan Cinema 4D (annual billing)."
+      "paid": "Dès 69,92 $/mois en paiement annuel, plan Cinema 4D (annual billing)."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $69.92/mo, Cinema 4D (annual billing) plan."
+      "paid": "From $69.92/mo billed annually, Cinema 4D (annual billing) plan."
     },
     "defaultMonthlyPrice": 60.04,
     "compareMonthlyPrice": 60.04,
@@ -8771,15 +8784,15 @@
     "shortDescription": "Base de données journalistes et veille média entreprise, prix sur devis annuel uniquement.",
     "shortDescriptionEn": "Enterprise journalist database and media monitoring, annual custom-quote pricing only.",
     "pricing": {
-      "free": "Aucun plan gratuit",
-      "paid": "Sur devis annuel, à partir d'environ 525.6€/mois"
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "Prix non public, sur devis."
     },
     "pricingEn": {
-      "free": "No free plan",
-      "paid": "Custom annual quote, from roughly €525.6/mo"
+      "free": "No free plan shown.",
+      "paid": "Price not public, custom quote."
     },
-    "defaultMonthlyPrice": 525.6,
-    "compareMonthlyPrice": 525.6,
+    "compareMonthlyPrice": 0,
+    "priceUndisclosed": true,
     "affiliateLink": "https://cision.com",
     "ogImageUrl": "https://www.cision.com/content/dam/cision-revamp/cision-optimized/global-assets/logo-cision-dark-lg.jpg",
     "logo": "https://logo.clearbit.com/cision.com",
@@ -8806,18 +8819,25 @@
     "slug": "claude",
     "name": "Claude",
     "categoryId": "ai-general",
-    "shortDescription": "Plateforme API pour accéder aux modèles Claude (Opus, Sonnet, Haiku, Fable), avec options de prompt caching, batch processing et web search pour intégration en production.",
-    "shortDescriptionEn": "API platform for accessing Claude models (Opus, Sonnet, Haiku, Fable) with prompt caching, batch processing, and web search capabilities for production integration.",
+    "shortDescription": "Assistant IA d'Anthropic pour écrire, analyser des documents et coder, avec une API pour les développeurs.",
+    "shortDescriptionEn": "Anthropic's AI assistant for writing, analyzing documents and coding, with an API for developers.",
     "pricing": {
-      "free": "Pas d'offre gratuite ; accès via API avec facturation au token.",
-      "paid": "Claude Haiku 4.5: 1 $/M input, 5 $/M output ; Claude Sonnet 5: 2 $/M input, 10 $/M output ; Claude Opus 5: 5 $/M input, 25 $/M output ; Claude Fable 5: 10 $/M input, 50 $/M output"
+      "free": "Plan gratuit : discussion sur le web, l'ordinateur et le mobile, avec des limites d'usage.",
+      "paid": "Dès 17 $/mois en paiement annuel, plan Pro (20 $ sans engagement)."
     },
     "pricingEn": {
-      "free": "Pas d'offre gratuite ; accès via API avec facturation au token.",
-      "paid": "Claude Haiku 4.5: 1 $/M input, 5 $/M output ; Claude Sonnet 5: 2 $/M input, 10 $/M output ; Claude Opus 5: 5 $/M input, 25 $/M output ; Claude Fable 5: 10 $/M input, 50 $/M output"
+      "free": "Free plan: chat on web, desktop and mobile, with usage limits.",
+      "paid": "From $17/mo billed annually, Pro plan ($20 billed monthly)."
     },
     "defaultMonthlyPrice": 17,
     "compareMonthlyPrice": 17,
+    "nativePrices": [
+      {
+        "amount": 17,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
     "affiliateLink": "https://claude.com/",
     "ogImageUrl": "https://cdn.sanity.io/images/4zrzovbb/claude-com/6c36adaaf60ecdde313a93ad255eef573ea4de97-1200x630.jpg?w=1200&h=630&fit=crop",
     "tool_type": "ia",
@@ -8999,11 +9019,11 @@
     "shortDescriptionEn": "Authentication and user management platform with prebuilt UI, free up to 50,000 monthly retained users per app.",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 50 000 utilisateurs actifs mensuels retenus par application, jusqu'à 3 sièges de tableau de bord, durée de session fixe de 7 jours, sans carte bancaire requise",
-      "paid": "Dès 20 $/mois, plan Pro."
+      "paid": "Dès 20 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: Up to 50,000 monthly retained users per app, up to 3 dashboard seats, fixed 7-day session lifetime, no credit card required",
-      "paid": "From $20/mo, Pro plan."
+      "paid": "From $20/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 17.17,
     "compareMonthlyPrice": 17.17,
@@ -9058,11 +9078,11 @@
     "shortDescriptionEn": "All-in-one work management tool combining tasks, docs, dashboards and chat, with a 60 MB free plan and per-seat paid tiers.",
     "pricing": {
       "free": "Plan gratuit : 60 Mo de stockage, tâches illimitées, jusqu'à 2 équipes/espaces, 1 formulaire, vues de base, 100 exécutions d'automatisation par mois.",
-      "paid": "Dès 7 $/mois, plan Unlimited."
+      "paid": "Dès 7 $/mois en paiement annuel, plan Unlimited."
     },
     "pricingEn": {
       "free": "Free plan: 60 MB storage, unlimited tasks, up to 2 teams/spaces, 1 form, basic views, 100 automation executions/month.",
-      "paid": "From $7/mo, Unlimited plan."
+      "paid": "From $7/mo billed annually, Unlimited plan."
     },
     "defaultMonthlyPrice": 6.01,
     "compareMonthlyPrice": 6.01,
@@ -9308,11 +9328,11 @@
     "shortDescriptionEn": "CLO is 3D garment simulation and pattern-making software for fashion design, linking a 2D pattern live to a simulated 3D sample to cut physical prototyping.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 37,50 $/mois, plan Individual."
+      "paid": "Dès 37,50 $/mois en paiement annuel, plan Individual."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $37.50/mo, Individual plan."
+      "paid": "From $37.50/mo billed annually, Individual plan."
     },
     "defaultMonthlyPrice": 32.2,
     "compareMonthlyPrice": 32.2,
@@ -9363,11 +9383,11 @@
     "shortDescriptionEn": "Time-tracking tool with unlimited free users and paid tiers adding invoicing, scheduling, and admin controls.",
     "pricing": {
       "free": "Plan gratuit : Utilisateurs et projets illimités ; suivi du temps, feuille de temps, calendrier ; rapports limités à une plage d'un mois ; export au format PDF uniquement.",
-      "paid": "Dès 3,99 $/mois, plan Basic."
+      "paid": "Dès 3,99 $/mois en paiement annuel, plan Basic."
     },
     "pricingEn": {
       "free": "Free plan: Unlimited users and projects; time tracking, timesheet, calendar; reports limited to a 1-month range; PDF-only export.",
-      "paid": "From $3.99/mo, Basic plan."
+      "paid": "From $3.99/mo billed annually, Basic plan."
     },
     "defaultMonthlyPrice": 3.43,
     "compareMonthlyPrice": 3.43,
@@ -9524,11 +9544,11 @@
     "shortDescriptionEn": "Developer API for uploading, transforming and delivering images and video through a global CDN with automatic optimization.",
     "pricing": {
       "free": "Plan gratuit : 25 crédits mensuels, 3 utilisateurs, 1 compte.",
-      "paid": "Dès 89 $/mois, plan Plus."
+      "paid": "Dès 89 $/mois en paiement annuel, plan Plus."
     },
     "pricingEn": {
       "free": "Free plan: 25 monthly credits, 3 users, 1 account.",
-      "paid": "From $89/mo, Plus plan."
+      "paid": "From $89/mo billed annually, Plus plan."
     },
     "defaultMonthlyPrice": 76.43,
     "compareMonthlyPrice": 76.43,
@@ -10069,11 +10089,11 @@
     "shortDescriptionEn": "Contra is a commission-free platform where creative and technical freelancers publish a portfolio, find clients and collect payments.",
     "pricing": {
       "free": "Plan gratuit : Accès à la communauté, aux offres de mission, à une visibilité standard et à des paiements standards. Des frais de paiement client de 15$ ou 29$ s'appliquent sur les paiements au-dessus de 500$, et les frais sur les produits numériques sont plafonnés à 5% (entre 3$ et 29$).",
-      "paid": "Dès 16,58 $/mois, plan Pro."
+      "paid": "Dès 16,58 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: Community access, job opportunities, standard discoverability and standard payouts. Client payment fees of $15 or $29 apply on payments above $500, and digital product fees are capped at 5% ($3-$29).",
-      "paid": "From $16.58/mo, Pro plan."
+      "paid": "From $16.58/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 14.24,
     "compareMonthlyPrice": 14.24,
@@ -10204,11 +10224,11 @@
     "shortDescriptionEn": "A photorealistic render engine for 3ds Max and Cinema 4D, known for being easier to use in architectural visualization work.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 34,50 $/mois, plan Corona Solo."
+      "paid": "Dès 34,50 $/mois en paiement annuel, plan Corona Solo."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $34.50/mo, Corona Solo plan."
+      "paid": "From $34.50/mo billed annually, Corona Solo plan."
     },
     "defaultMonthlyPrice": 29.63,
     "compareMonthlyPrice": 29.63,
@@ -10373,11 +10393,11 @@
     "shortDescriptionEn": "A no-code connector that moves data from 400+ apps into spreadsheets, BI tools and data warehouses on a schedule.",
     "pricing": {
       "free": "Plan gratuit : 1 compte, 1 destination, rafraîchissement manuel, 100 lignes par exécution, 1 utilisateur",
-      "paid": "Dès 24 $/mois, plan Starter."
+      "paid": "Dès 24 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "Free plan: 1 account, 1 data destination, manual refresh only, 100 rows/run, 1 user",
-      "paid": "From $24/mo, Starter plan."
+      "paid": "From $24/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 20.61,
     "compareMonthlyPrice": 20.61,
@@ -11093,11 +11113,11 @@
     "shortDescriptionEn": "D5 Render is a real-time ray-traced rendering tool for architects and designers, with AI material generation and a free non-commercial tier.",
     "pricing": {
       "free": "Plan gratuit : Usage non commercial uniquement, crédits IA limités, stockage plafonné",
-      "paid": "Dès 30 $/mois, plan Pro."
+      "paid": "Dès 30 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: Non-commercial use only, limited AI credits, capped storage",
-      "paid": "From $30/mo, Pro plan."
+      "paid": "From $30/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 25.76,
     "compareMonthlyPrice": 25.76,
@@ -11353,11 +11373,11 @@
     "shortDescriptionEn": "Datadog is a full observability platform (infrastructure, APM, logs, security) priced per host and by usage, with a free tier for up to 5 hosts and Infrastructure Pro from $15/host/month billed annually.",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 5 hôtes, rétention des métriques sur 1 jour (offre Infrastructure gratuite)",
-      "paid": "Dès 15 $/mois, plan Infrastructure Pro."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Infrastructure Pro."
     },
     "pricingEn": {
       "free": "Free plan: Up to 5 hosts, 1-day metric retention (Infrastructure Free)",
-      "paid": "From $15/mo, Infrastructure Pro plan."
+      "paid": "From $15/mo billed annually, Infrastructure Pro plan."
     },
     "defaultMonthlyPrice": 12.88,
     "compareMonthlyPrice": 12.88,
@@ -12011,15 +12031,15 @@
     "shortDescription": "Service de postes de travail virtuels gérés par Anunta, conçu pour déployer et administrer des environnements Windows dans le cloud.",
     "shortDescriptionEn": "Managed cloud desktop service from Anunta for deploying and administering Windows work environments.",
     "pricing": {
-      "free": "Aucun palier gratuit public. Démonstration et devis auprès d'Anunta.",
-      "paid": "DesktopReady: Sur devis"
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "Prix non public, sur devis."
     },
     "pricingEn": {
-      "free": "Aucun palier gratuit public. Démonstration et devis auprès d'Anunta.",
-      "paid": "DesktopReady: Sur devis"
+      "free": "No free plan shown.",
+      "paid": "Price not public, custom quote."
     },
-    "defaultMonthlyPrice": 10,
-    "compareMonthlyPrice": 10,
+    "compareMonthlyPrice": 0,
+    "priceUndisclosed": true,
     "affiliateLink": "https://desktopready.com",
     "ogImageUrl": "https://www.anunta.com/wp-content/uploads/2024/02/DesktopReady_banner2-scaled.jpg",
     "substitution_cluster_v2": "managed-cloud-desktop",
@@ -12055,11 +12075,11 @@
     "shortDescriptionEn": "Dext captures receipts and invoices with OCR and pushes them into your accounting software, with extraction add-ons sold separately.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 25,21 $/mois, plan Base plan."
+      "paid": "Dès 25,21 $/mois en paiement annuel, plan Base plan."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $25.21/mo, Base plan plan."
+      "paid": "From $25.21/mo billed annually, Base plan plan."
     },
     "defaultMonthlyPrice": 21.65,
     "compareMonthlyPrice": 21.65,
@@ -12431,12 +12451,18 @@
     "slug": "docyt",
     "name": "Docyt",
     "categoryId": "finance",
-    "shortDescription": "Comptabilité automatisée par IA pour entreprises multi-sites avec rapprochement de revenus.",
-    "shortDescriptionEn": "AI-automated accounting for multi-location businesses with revenue reconciliation.",
-    "pricing": "Impact à 299$/mois minimum ; paliers supérieurs à 499$, 799$ et 999$+ selon le volume de transactions.",
-    "pricingEn": "Impact at $299/month minimum; higher tiers at $499, $799, and $999+ depending on transaction volume.",
-    "defaultMonthlyPrice": 261.92,
+    "shortDescription": "Comptabilité assistée par IA pour hôtels, restaurants et franchises à plusieurs sites.",
+    "shortDescriptionEn": "AI-assisted accounting for hotels, restaurants and multi-site franchises.",
+    "pricing": {
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "Prix non public : devis par établissement, utilisateurs illimités."
+    },
+    "pricingEn": {
+      "free": "No free plan shown.",
+      "paid": "Price not public: quoted per property, unlimited users."
+    },
     "compareMonthlyPrice": 0,
+    "priceUndisclosed": true,
     "affiliateLink": "https://docyt.com",
     "ogImageUrl": "https://www.docyt.com/static/img/og-default.png",
     "tool_type": "gestion",
@@ -12473,11 +12499,11 @@
     "shortDescriptionEn": "Forms a US LLC or C Corp for non-resident and solo founders, with separate paid plans for compliance and bookkeeping.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 19,75 $/mois, plan Starter."
+      "paid": "Dès 19,75 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "No permanent free plan, 30-day trial.",
-      "paid": "From $19.75/mo, Starter plan."
+      "paid": "From $19.75/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 16.96,
     "compareMonthlyPrice": 16.96,
@@ -12637,11 +12663,11 @@
     "shortDescriptionEn": "Dovetail centralizes user interviews, documents and surveys into a searchable repository with AI summaries and semantic clustering.",
     "pricing": {
       "free": "Plan gratuit : 1 canal, 1 projet, 1 tableau de bord, documents limités, requêtes de chat basiques, aucun agent IA",
-      "paid": "Dès 0 $/mois, plan Free."
+      "paid": "Dès 0 $/mois en paiement annuel, plan Free."
     },
     "pricingEn": {
       "free": "Free plan: 1 channel, 1 project, 1 dashboard, limited docs, basic chat queries, no AI agents",
-      "paid": "From $0/mo, Free plan."
+      "paid": "From $0/mo billed annually, Free plan."
     },
     "compareMonthlyPrice": 0,
     "websiteUrl": "https://dovetail.com",
@@ -12927,11 +12953,11 @@
     "shortDescriptionEn": "Dubsado is a CRM for freelancers that automates client admin, invoicing and proposals with conditional workflows on its Premier plan.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 21 jours.",
-      "paid": "Dès 43,75 $/mois, plan Premier."
+      "paid": "Dès 43,75 $/mois en paiement annuel, plan Premier."
     },
     "pricingEn": {
       "free": "No permanent free plan, 21-day trial.",
-      "paid": "From $43.75/mo, Premier plan."
+      "paid": "From $43.75/mo billed annually, Premier plan."
     },
     "defaultMonthlyPrice": 37.57,
     "compareMonthlyPrice": 37.57,
@@ -13496,11 +13522,11 @@
     "shortDescriptionEn": "ElevenLabs generates AI voices for text-to-speech, voice cloning, dubbing, speech-to-text, sound effects and music, priced by a monthly credit allowance.",
     "pricing": {
       "free": "Plan gratuit : 10 000 crédits/mois, accès à la synthèse vocale, la transcription, les effets sonores, la conception de voix, la musique, Productions, Image, jusqu'à 3 projets.",
-      "paid": "Dès 5 $/mois, plan Starter."
+      "paid": "Dès 5 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "Free plan: 10,000 credits/month, access to Text to Speech, Speech to Text, Sound Effects, Voice Design, Music, Productions, Image, up to 3 projects.",
-      "paid": "From $5/mo, Starter plan."
+      "paid": "From $5/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 4.29,
     "compareMonthlyPrice": 4.29,
@@ -13560,11 +13586,11 @@
     "shortDescriptionEn": "Elfsight is a library of 90+ no-code widgets (reviews, social feeds, popups) that install on most website platforms, priced per widget app.",
     "pricing": {
       "free": "Plan gratuit : 200 vues de widget par mois, un seul widget, sites web illimités, marque Elfsight conservée",
-      "paid": "Dès 5 $/mois, plan Basic (single app)."
+      "paid": "Dès 5 $/mois en paiement annuel, plan Basic (single app)."
     },
     "pricingEn": {
       "free": "Free plan: 200 monthly widget views, single widget, unlimited websites, Elfsight branding",
-      "paid": "From $5/mo, Basic (single app) plan."
+      "paid": "From $5/mo billed annually, Basic (single app) plan."
     },
     "defaultMonthlyPrice": 4.29,
     "compareMonthlyPrice": 4.29,
@@ -13907,11 +13933,11 @@
     "shortDescriptionEn": "Enscape is a real-time rendering plugin embedded in Revit, SketchUp, Rhino, ArchiCAD and Vectorworks, syncing instantly with the CAD model.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 44,90 €/mois, plan Enscape Solo."
+      "paid": "Dès 44,90 €/mois en paiement annuel, plan Enscape Solo."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From €44.90/mo, Enscape Solo plan."
+      "paid": "From €44.90/mo billed annually, Enscape Solo plan."
     },
     "defaultMonthlyPrice": 44.9,
     "compareMonthlyPrice": 44.9,
@@ -14005,11 +14031,11 @@
     "shortDescriptionEn": "Envato Elements is a subscription giving unlimited access to a 29M+ library of stock video, audio, graphics and templates, plus AI generation tools.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 16,50 $/mois, plan Core."
+      "paid": "Dès 16,50 $/mois en paiement annuel, plan Core."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $16.50/mo, Core plan."
+      "paid": "From $16.50/mo billed annually, Core plan."
     },
     "defaultMonthlyPrice": 14.17,
     "compareMonthlyPrice": 14.17,
@@ -14542,11 +14568,11 @@
     "shortDescriptionEn": "Fathom records and transcribes Zoom, Meet and Teams calls, producing AI summaries, action items and searchable meeting history.",
     "pricing": {
       "free": "Plan gratuit : Enregistrements et transcriptions illimités avec résumés IA instantanés, extraits et playlists, sur un seul compte.",
-      "paid": "Dès 16 $/mois, plan Premium."
+      "paid": "Dès 16 $/mois en paiement annuel, plan Premium."
     },
     "pricingEn": {
       "free": "Free plan: Unlimited recordings and transcriptions with instant AI summaries, clips and playlists, on a single account.",
-      "paid": "From $16/mo, Premium plan."
+      "paid": "From $16/mo billed annually, Premium plan."
     },
     "defaultMonthlyPrice": 13.74,
     "compareMonthlyPrice": 13.74,
@@ -14662,11 +14688,11 @@
     "shortDescriptionEn": "Feedly aggregates RSS feeds, blogs, news sites and YouTube channels into one reading stream, with AI-assisted filtering on paid plans.",
     "pricing": {
       "free": "Plan gratuit : Lecture RSS de base avec un nombre limité de sources/flux ; pas d'AI Feeds.",
-      "paid": "Dès 6,99 €/mois, plan Pro."
+      "paid": "Dès 6,99 €/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: Basic RSS reading with a limited number of sources/feeds; no AI Feeds.",
-      "paid": "From €6.99/mo, Pro plan."
+      "paid": "From €6.99/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 6.99,
     "compareMonthlyPrice": 6.99,
@@ -14719,11 +14745,11 @@
     "shortDescriptionEn": "Fellow is an AI meeting assistant with collaborative agendas, automated notes and action-item tracking, free for a lifetime cap of 5 notes.",
     "pricing": {
       "free": "Plan gratuit : 5 notes IA à vie, 5 enregistrements IA à vie, jusqu'à 5 sièges.",
-      "paid": "Dès 7 $/mois, plan Team."
+      "paid": "Dès 7 $/mois en paiement annuel, plan Team."
     },
     "pricingEn": {
       "free": "Free plan: 5 AI notes lifetime, 5 AI recordings lifetime, up to 5 seats.",
-      "paid": "From $7/mo, Team plan."
+      "paid": "From $7/mo billed annually, Team plan."
     },
     "defaultMonthlyPrice": 6.01,
     "compareMonthlyPrice": 6.01,
@@ -15238,11 +15264,11 @@
     "shortDescriptionEn": "Manages design tokens inside Figma and syncs them to code through Git, with branching on paid tiers.",
     "pricing": {
       "free": "Plan gratuit : Plugin Figma utilisable gratuitement pour la synchronisation des variables Figma ; la plateforme Studio demande un plan payant après l'essai de 14 jours.",
-      "paid": "Dès 17 €/mois, plan Starter Plus (Variables)."
+      "paid": "Dès 17 €/mois en paiement annuel, plan Starter Plus (Variables)."
     },
     "pricingEn": {
       "free": "Free plan: Figma plugin usable free for Figma variables sync; Studio platform requires a paid plan after the 14-day trial.",
-      "paid": "From €17/mo, Starter Plus (Variables) plan."
+      "paid": "From €17/mo billed annually, Starter Plus (Variables) plan."
     },
     "defaultMonthlyPrice": 17,
     "compareMonthlyPrice": 17,
@@ -15346,11 +15372,11 @@
     "shortDescriptionEn": "Fillout is a form builder with conditional logic, payments and PDF generation, priced by monthly responses rather than per seat.",
     "pricing": {
       "free": "Plan gratuit : 1 000 réponses par mois, formulaires et sièges illimités.",
-      "paid": "Dès 15 $/mois, plan Starter."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "Free plan: 1,000 responses per month, unlimited forms and unlimited seats.",
-      "paid": "From $15/mo, Starter plan."
+      "paid": "From $15/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 12.88,
     "compareMonthlyPrice": 12.88,
@@ -15566,11 +15592,11 @@
     "shortDescriptionEn": "Firecrawl is a web scraping and crawling API that turns sites into clean Markdown/JSON, with a free tier and paid plans from $19/month.",
     "pricing": {
       "free": "Plan gratuit : 1 000 crédits/mois, ~500 recherches ou 1 000 pages scrapées, 2 requêtes simultanées, support communautaire",
-      "paid": "Dès 16 $/mois, plan Hobby."
+      "paid": "Dès 16 $/mois en paiement annuel, plan Hobby."
     },
     "pricingEn": {
       "free": "Free plan: 1,000 credits/month, ~500 searches or 1,000 pages scraped, 2 concurrent requests, community support",
-      "paid": "From $16/mo, Hobby plan."
+      "paid": "From $16/mo billed annually, Hobby plan."
     },
     "defaultMonthlyPrice": 13.74,
     "compareMonthlyPrice": 13.74,
@@ -15939,11 +15965,11 @@
     "shortDescriptionEn": "FlowMapp builds collaborative sitemaps, user flows and wireframes for planning a website before high-fidelity design.",
     "pricing": {
       "free": "Plan gratuit : 1 projet actif et 20 pages, gratuit à vie, sans carte bancaire.",
-      "paid": "Dès 8,25 $/mois, plan Pro."
+      "paid": "Dès 8,25 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: 1 active project and 20 pages, forever free, no credit card required.",
-      "paid": "From $8.25/mo, Pro plan."
+      "paid": "From $8.25/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 7.08,
     "compareMonthlyPrice": 7.08,
@@ -16521,11 +16547,11 @@
     "shortDescriptionEn": "Framer is a no-code visual website builder with a built-in CMS, staging environment and AI-assisted design and content features.",
     "pricing": {
       "free": "Plan gratuit : Domaine framer.site, 1 000 pages, 10 collections CMS, 1 Go de bande passante, envois de fichiers de 5 Mo, 500 crédits IA, pas de domaine personnalisé.",
-      "paid": "Dès 10 $/mois, plan Basic."
+      "paid": "Dès 10 $/mois en paiement annuel, plan Basic."
     },
     "pricingEn": {
       "free": "Free plan: framer.site domain, 1,000 pages, 10 CMS collections, 1 GB bandwidth, 5 MB file uploads, 500 AI credits, no custom domain.",
-      "paid": "From $10/mo, Basic plan."
+      "paid": "From $10/mo billed annually, Basic plan."
     },
     "defaultMonthlyPrice": 8.59,
     "compareMonthlyPrice": 8.59,
@@ -16804,11 +16830,11 @@
     "shortDescriptionEn": "IT service and asset management platform with a per-agent pricing ladder from basic ticketing to enterprise ITSM.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 15 €/mois, plan Starter."
+      "paid": "Dès 15 €/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $19/mo, Starter plan."
+      "paid": "From $19/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 16.32,
     "compareMonthlyPrice": 16.32,
@@ -16901,11 +16927,11 @@
     "shortDescriptionEn": "Autodesk Fusion combines parametric CAD, manufacturing (CAM), simulation (CAE) and PCB design in a single cloud-connected subscription.",
     "pricing": {
       "free": "Plan gratuit : Fusion usage personnel : gratuit pour des projets non commerciaux d'amateur, fonctionnalités réduites",
-      "paid": "Dès 57 $/mois, plan Fusion (standard subscription)."
+      "paid": "Dès 57 $/mois en paiement annuel, plan Fusion (standard subscription)."
     },
     "pricingEn": {
       "free": "Free plan: Fusion for personal use: free for non-commercial hobbyist projects, reduced feature set",
-      "paid": "From $57/mo, Fusion (standard subscription) plan."
+      "paid": "From $57/mo billed annually, Fusion (standard subscription) plan."
     },
     "defaultMonthlyPrice": 48.95,
     "compareMonthlyPrice": 48.95,
@@ -17155,11 +17181,11 @@
     "shortDescriptionEn": "Gelato links an online store to a distributed print-on-demand network, creating, printing and shipping custom products automatically through Shopify, Etsy or WooCommerce integrations.",
     "pricing": {
       "free": "Plan gratuit : Accès complet au réseau de production à la demande, aux intégrations boutique (Shopify, Etsy, WooCommerce) et à la création illimitée de produits, sans les remises et extras de Gelato+.",
-      "paid": "Dès 19,99 $/mois, plan Gelato+."
+      "paid": "Dès 19,99 $/mois en paiement annuel, plan Gelato+."
     },
     "pricingEn": {
       "free": "Free plan: Full access to the print-on-demand production network, store integrations (Shopify, Etsy, WooCommerce) and unlimited product creation, without the Gelato+ discounts and extras.",
-      "paid": "From $19.99/mo, Gelato+ plan."
+      "paid": "From $19.99/mo billed annually, Gelato+ plan."
     },
     "defaultMonthlyPrice": 17.17,
     "compareMonthlyPrice": 17.17,
@@ -17773,11 +17799,11 @@
     "shortDescriptionEn": "GitLens is a VS Code extension that adds inline blame, a visual commit graph, file history and AI-assisted commit tools on top of Git.",
     "pricing": {
       "free": "Plan gratuit : Édition Community : dépôts publics et locaux uniquement, vues blame/historique basiques, prise en charge de GitHub Copilot avec un plafond hebdomadaire de crédits IA.",
-      "paid": "Dès 8 €/mois, plan Pro."
+      "paid": "Dès 8 €/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: Community edition: public and local repositories only, basic blame/history views, GitHub Copilot support with weekly AI credit cap.",
-      "paid": "From €8/mo, Pro plan."
+      "paid": "From €8/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 8,
     "compareMonthlyPrice": 8,
@@ -18272,11 +18298,11 @@
     "shortDescriptionEn": "Google Cloud Platform offers managed compute, storage, database, networking and AI/ML services, billed by actual usage.",
     "pricing": {
       "free": "Plan gratuit : Always Free : usage mensuel plafonné sur plus de 20 produits (Compute Engine, Cloud Storage, BigQuery, Cloud Run, GKE, etc.), sans date de fin mais les plafonds et conditions peuvent changer avec 30 jours de préavis",
-      "paid": "Dès 0 $/mois, plan Always Free."
+      "paid": "Dès 0 $/mois en paiement annuel, plan Always Free."
     },
     "pricingEn": {
       "free": "Free plan: Always Free: capped monthly usage of 20+ products (Compute Engine, Cloud Storage, BigQuery, Cloud Run, GKE, etc.), no end date but usage caps and terms can change with 30 days notice",
-      "paid": "From $0/mo, Always Free plan."
+      "paid": "From $0/mo billed annually, Always Free plan."
     },
     "compareMonthlyPrice": 0,
     "websiteUrl": "https://cloud.google.com",
@@ -18325,11 +18351,11 @@
     "shortDescriptionEn": "Free real-time collaborative word processor that works offline and imports/exports Microsoft Word files.",
     "pricing": {
       "free": "Plan gratuit.",
-      "paid": "Dès 0 $/mois, plan Free (personal Google account)."
+      "paid": "Dès 0 $/mois en paiement annuel, plan Free (personal Google account)."
     },
     "pricingEn": {
       "free": "Free plan.",
-      "paid": "From $0/mo, Free (personal Google account) plan."
+      "paid": "From $0/mo billed annually, Free (personal Google account) plan."
     },
     "compareMonthlyPrice": 0,
     "affiliateLink": "https://www.google.com/docs/about",
@@ -18376,11 +18402,11 @@
     "shortDescriptionEn": "The standard for cloud storage.",
     "pricing": {
       "free": "Plan gratuit : 15 Go partagés entre Drive, Gmail et Google Photos",
-      "paid": "Dès 1,67 $/mois, plan Google One Basic (100GB)."
+      "paid": "Dès 1,67 $/mois en paiement annuel, plan Google One Basic (100GB)."
     },
     "pricingEn": {
       "free": "Free plan: 15 GB shared across Drive, Gmail, and Google Photos",
-      "paid": "From $1.67/mo, Google One Basic (100GB) plan."
+      "paid": "From $1.67/mo billed annually, Google One Basic (100GB) plan."
     },
     "defaultMonthlyPrice": 1.43,
     "compareMonthlyPrice": 1.43,
@@ -19072,18 +19098,18 @@
     "slug": "greenhouse",
     "name": "Greenhouse",
     "categoryId": "hris-payroll",
-    "shortDescription": "Logiciel de recrutement (ATS) pour structurer et scaler le processus d'embauche en entreprise.",
-    "shortDescriptionEn": "Applicant tracking system (ATS) to structure and scale a company's hiring process.",
+    "shortDescription": "Logiciel de recrutement (ATS) pour les équipes RH qui embauchent en continu.",
+    "shortDescriptionEn": "Hiring software (ATS) for HR teams that recruit all year.",
     "pricing": {
-      "free": "",
-      "paid": "Sur devis, ~540€/mois minimum (facturé à l'effectif total, pas au nombre de recruteurs)"
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "Prix non public, sur devis."
     },
     "pricingEn": {
-      "free": "",
-      "paid": "Custom quote, ~$540/mo minimum (billed on total headcount, not recruiter seats)"
+      "free": "No free plan shown.",
+      "paid": "Price not public, custom quote."
     },
-    "defaultMonthlyPrice": 540,
-    "compareMonthlyPrice": 540,
+    "compareMonthlyPrice": 0,
+    "priceUndisclosed": true,
     "affiliateLink": "https://greenhouse.com",
     "ogImageUrl": "https://cdn.prod.website-files.com/6668a687e71e2722fccb8357/6838cce6a2c87094baa9dfd6_Web-Home-SEO-clusters-of-three-workflows-with-photos-of-people-working-together-and-UI.png",
     "logo": "https://logo.clearbit.com/greenhouse.com",
@@ -19198,11 +19224,11 @@
     "shortDescriptionEn": "Grok is xAI's AI assistant with real-time web and X search, multi-agent reasoning, and built-in image and video generation.",
     "pricing": {
       "free": "Plan gratuit : Utilisable gratuitement sur le web, iOS et Android avec des limites d'usage réduites ; les plafonds exacts de requêtes ne sont pas publiés sur la page tarifs officielle.",
-      "paid": "Dès 25 $/mois, plan SuperGrok."
+      "paid": "Dès 25 $/mois en paiement annuel, plan SuperGrok."
     },
     "pricingEn": {
       "free": "Free plan: Free to use on web, iOS and Android with reduced usage limits; exact query caps are not published on the official pricing page.",
-      "paid": "From $25/mo, SuperGrok plan."
+      "paid": "From $25/mo billed annually, SuperGrok plan."
     },
     "defaultMonthlyPrice": 21.47,
     "compareMonthlyPrice": 21.47,
@@ -19858,11 +19884,11 @@
     "shortDescriptionEn": "Heptabase is visual note-taking software with infinite-canvas whiteboards and a built-in AI agent, sold only as a paid subscription after a 7-day trial.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 8,99 $/mois, plan Pro."
+      "paid": "Dès 8,99 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "No permanent free plan, 7-day trial.",
-      "paid": "From $8.99/mo, Pro plan."
+      "paid": "From $8.99/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 7.72,
     "compareMonthlyPrice": 7.72,
@@ -20116,11 +20142,11 @@
     "shortDescriptionEn": "Highcharts is a JavaScript charting library for interactive charts, maps and Gantt timelines, free for non-commercial use and from $366 per developer seat per year commercially.",
     "pricing": {
       "free": "Plan gratuit : Free for non-commercial use only: personal projects, school websites, charitable and non-profit organizations. No trial license required.",
-      "paid": "Dès 30,50 $/mois, plan Highcharts Core."
+      "paid": "Dès 30,50 $/mois en paiement annuel, plan Highcharts Core."
     },
     "pricingEn": {
       "free": "Free plan: Free for non-commercial use only: personal projects, school websites, charitable and non-profit organizations. No trial license required.",
-      "paid": "From $30.50/mo, Highcharts Core plan."
+      "paid": "From $30.50/mo billed annually, Highcharts Core plan."
     },
     "defaultMonthlyPrice": 26.19,
     "compareMonthlyPrice": 26.19,
@@ -20210,11 +20236,11 @@
     "shortDescriptionEn": "Client workflow platform combining proposals, contracts, invoicing, and online payments, with a 30-day trial.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 29 $/mois, plan Starter."
+      "paid": "Dès 29 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "No permanent free plan, 30-day trial.",
-      "paid": "From $29/mo, Starter plan."
+      "paid": "From $29/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 24.9,
     "compareMonthlyPrice": 24.9,
@@ -20356,11 +20382,11 @@
     "shortDescriptionEn": "Heatmaps, session replays, and surveys to understand user behaviour.",
     "pricing": {
       "free": "Plan gratuit : Experience Analytics (heatmaps + relecture de sessions) : 200 000 sessions par mois, 1 projet. Inclut 100 réponses d'enquête par mois et 5 entretiens utilisateurs par mois (offre gratuite Voice of Customer).",
-      "paid": "Dès 39 $/mois, plan Growth."
+      "paid": "Dès 39 $/mois en paiement annuel, plan Growth."
     },
     "pricingEn": {
       "free": "Free plan: Experience Analytics (heatmaps + session replay): 200,000 sessions/month, 1 project. Includes 100 survey responses/month and 5 user interviews/month (Voice of Customer free tier).",
-      "paid": "From $39/mo, Growth plan."
+      "paid": "From $39/mo billed annually, Growth plan."
     },
     "defaultMonthlyPrice": 33.49,
     "compareMonthlyPrice": 33.49,
@@ -20427,11 +20453,11 @@
     "shortDescriptionEn": "Houdini is a node-based procedural 3D and VFX application, free for non-commercial use and $299/year for eligible small studios via the Indie tier.",
     "pricing": {
       "free": "Plan gratuit : Houdini Apprentice : usage non commercial uniquement, accès quasi complet aux fonctionnalités, rendus filigranés et format de fichier limité aux fichiers Apprentice.",
-      "paid": "Dès 24,92 $/mois, plan Houdini Indie."
+      "paid": "Dès 24,92 $/mois en paiement annuel, plan Houdini Indie."
     },
     "pricingEn": {
       "free": "Free plan: Houdini Apprentice: non-commercial use only, near-full feature access, watermarked renders and file format restricted to Apprentice-only files.",
-      "paid": "From $24.92/mo, Houdini Indie plan."
+      "paid": "From $24.92/mo billed annually, Houdini Indie plan."
     },
     "defaultMonthlyPrice": 21.4,
     "compareMonthlyPrice": 21.4,
@@ -20586,11 +20612,11 @@
     "shortDescriptionEn": "An icon library of 51,000+ UI icons across multiple styles, with dev and design formats, free for one style and paid from $8.25/month.",
     "pricing": {
       "free": "Plan gratuit : Plus de 6 000 icônes Stroke Rounded, accès à l'application web, formats dev, plugins design et dev gratuits.",
-      "paid": "Dès 8,25 $/mois, plan Pro."
+      "paid": "Dès 8,25 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: 6,000+ Stroke Rounded icons, web app access, dev formats, free design & dev plugins.",
-      "paid": "From $8.25/mo, Pro plan."
+      "paid": "From $8.25/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 7.08,
     "compareMonthlyPrice": 7.08,
@@ -21149,11 +21175,11 @@
     "shortDescriptionEn": "Indy handles invoicing, quotes and bookkeeping for French freelancers, with mandatory tax declarations added on the Premium plan.",
     "pricing": {
       "free": "Plan gratuit : Facturation électronique illimitée (plateforme agréée DGFiP), devis et factures illimités, comptabilité automatisée ; les déclarations fiscales obligatoires sont exclues",
-      "paid": "Dès 9 €/mois, plan Plus."
+      "paid": "Dès 9 €/mois en paiement annuel, plan Plus."
     },
     "pricingEn": {
       "free": "Free plan: Unlimited electronic invoicing (DGFiP-approved platform), unlimited quotes and invoices, automated bookkeeping; excludes mandatory tax declarations",
-      "paid": "From €9/mo, Plus plan."
+      "paid": "From €9/mo billed annually, Plus plan."
     },
     "defaultMonthlyPrice": 9,
     "compareMonthlyPrice": 9,
@@ -21215,11 +21241,11 @@
     "shortDescriptionEn": "Open-source secrets, access and certificate management platform for developers, with a free self-hostable core.",
     "pricing": {
       "free": "Plan gratuit : Secrets Management free tier: 5 identities, 3 environments, 10 secret syncs. Certificate Management free tier: up to 2 internal CAs, 10 SANs, ACME integration. MIT-licensed open-source core can also be self-hosted for free.",
-      "paid": "Dès 20 $/mois, plan Pro (Secrets Management)."
+      "paid": "Dès 20 $/mois en paiement annuel, plan Pro (Secrets Management)."
     },
     "pricingEn": {
       "free": "Free plan: Secrets Management free tier: 5 identities, 3 environments, 10 secret syncs. Certificate Management free tier: up to 2 internal CAs, 10 SANs, ACME integration. MIT-licensed open-source core can also be self-hosted for free.",
-      "paid": "From $20/mo, Pro (Secrets Management) plan."
+      "paid": "From $20/mo billed annually, Pro (Secrets Management) plan."
     },
     "defaultMonthlyPrice": 17.17,
     "compareMonthlyPrice": 17.17,
@@ -21969,11 +21995,11 @@
     "shortDescriptionEn": "Atlassian's issue and project tracker for software teams, with Scrum and Kanban boards and custom workflows.",
     "pricing": {
       "free": "Plan gratuit : Gratuit sans limite de durée jusqu'à 10 utilisateurs",
-      "paid": "Dès 7,91 $/mois, plan Standard."
+      "paid": "Dès 7,91 $/mois en paiement annuel, plan Standard."
     },
     "pricingEn": {
       "free": "Free plan: Free forever for up to 10 users",
-      "paid": "From $7.91/mo, Standard plan."
+      "paid": "From $7.91/mo billed annually, Standard plan."
     },
     "defaultMonthlyPrice": 6.79,
     "compareMonthlyPrice": 6.79,
@@ -22037,11 +22063,11 @@
     "shortDescriptionEn": "Field service management tool for quoting, scheduling, invoicing and payments, with no free plan and a per-extra-user fee.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 21 $/mois, plan Core."
+      "paid": "Dès 21 $/mois en paiement annuel, plan Core."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $21/mo, Core plan."
+      "paid": "From $21/mo billed annually, Core plan."
     },
     "defaultMonthlyPrice": 18.03,
     "compareMonthlyPrice": 18.03,
@@ -22125,11 +22151,11 @@
     "shortDescriptionEn": "Drag-and-drop form builder with thousands of templates, built-in payment collection and submission-triggered automations.",
     "pricing": {
       "free": "Plan gratuit : Plan Starter : 5 formulaires actifs, 100 soumissions par mois, marque Jotform incluse.",
-      "paid": "Dès 34 $/mois, plan Bronze."
+      "paid": "Dès 34 $/mois en paiement annuel, plan Bronze."
     },
     "pricingEn": {
       "free": "Free plan: Starter plan: 5 active forms, 100 monthly submissions, Jotform branding included.",
-      "paid": "From $34/mo, Bronze plan."
+      "paid": "From $34/mo billed annually, Bronze plan."
     },
     "defaultMonthlyPrice": 29.2,
     "compareMonthlyPrice": 29.2,
@@ -22375,11 +22401,11 @@
     "shortDescriptionEn": "All-in-one platform for hosting courses, communities, and sales pages with built-in payments, starting at $179 a month.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 143 $/mois, plan Basic."
+      "paid": "Dès 143 $/mois en paiement annuel, plan Basic."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $143/mo, Basic plan."
+      "paid": "From $143/mo billed annually, Basic plan."
     },
     "defaultMonthlyPrice": 122.8,
     "compareMonthlyPrice": 122.8,
@@ -23071,11 +23097,11 @@
     "shortDescriptionEn": "Unified interface aggregating 60+ AI image and video generation models with a shared compute-unit credit system.",
     "pricing": {
       "free": "Plan gratuit : 100 unités de calcul par jour.",
-      "paid": "Dès 5 $/mois, plan Basic."
+      "paid": "Dès 5 $/mois en paiement annuel, plan Basic."
     },
     "pricingEn": {
       "free": "Free plan: 100 compute units per day.",
-      "paid": "From $5/mo, Basic plan."
+      "paid": "From $5/mo billed annually, Basic plan."
     },
     "defaultMonthlyPrice": 4.29,
     "compareMonthlyPrice": 4.29,
@@ -23463,11 +23489,11 @@
     "shortDescriptionEn": "Landingi is a no-code landing page builder with an AI generator, templates, and server-side A/B testing on higher plans.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 24 €/mois, plan Build."
+      "paid": "Dès 24 €/mois en paiement annuel, plan Build."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $24/mo, Build plan."
+      "paid": "From $24/mo billed annually, Build plan."
     },
     "defaultMonthlyPrice": 20.61,
     "compareMonthlyPrice": 20.61,
@@ -23717,11 +23743,11 @@
     "shortDescriptionEn": "Social media scheduling and link-in-bio tool with a visual calendar, starting at $25 a month for one profile set.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 18,75 $/mois, plan Starter."
+      "paid": "Dès 18,75 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $18.75/mo, Starter plan."
+      "paid": "From $18.75/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 16.1,
     "compareMonthlyPrice": 16.1,
@@ -24131,11 +24157,11 @@
     "shortDescriptionEn": "Cold email and multichannel outreach platform with a built-in lead database, sender warm-up and AI personalization, no free plan.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 55 $/mois, plan Email."
+      "paid": "Dès 55 $/mois en paiement annuel, plan Email."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $55/mo, Email plan."
+      "paid": "From $55/mo billed annually, Email plan."
     },
     "defaultMonthlyPrice": 47.23,
     "compareMonthlyPrice": 47.23,
@@ -24280,11 +24306,11 @@
     "shortDescriptionEn": "Leonardo AI generates and edits images with proprietary and third-party AI models, using a token-based credit system across free and paid tiers.",
     "pricing": {
       "free": "Plan gratuit : 150 fast tokens/day, generations carry a watermark, non-commercial use only.",
-      "paid": "Dès 9,60 $/mois, plan Essential."
+      "paid": "Dès 9,60 $/mois en paiement annuel, plan Essential."
     },
     "pricingEn": {
       "free": "Free plan: 150 fast tokens/day, generations carry a watermark, non-commercial use only.",
-      "paid": "From $9.60/mo, Essential plan."
+      "paid": "From $9.60/mo billed annually, Essential plan."
     },
     "defaultMonthlyPrice": 8.24,
     "compareMonthlyPrice": 8.24,
@@ -24455,11 +24481,11 @@
     "shortDescriptionEn": "A mobile app for non-destructive photo editing and cloud sync, free to use with optional paid plans for storage and desktop tools.",
     "pricing": {
       "free": "Plan gratuit : Lightroom for mobile is a free iOS/Android app for capturing, editing and sharing photos, with in-app upgrade to premium features.",
-      "paid": "Dès 11,99 $/mois, plan Lightroom (Individual)."
+      "paid": "Dès 11,99 $/mois en paiement annuel, plan Lightroom (Individual)."
     },
     "pricingEn": {
       "free": "Free plan: Lightroom for mobile is a free iOS/Android app for capturing, editing and sharing photos, with in-app upgrade to premium features.",
-      "paid": "From $11.99/mo, Lightroom (Individual) plan."
+      "paid": "From $11.99/mo billed annually, Lightroom (Individual) plan."
     },
     "defaultMonthlyPrice": 10.3,
     "compareMonthlyPrice": 10.3,
@@ -24661,11 +24687,11 @@
     "shortDescriptionEn": "Issue tracking and project planning for product and engineering teams, with cycles, AI workflows and a free plan capped at 250 issues.",
     "pricing": {
       "free": "Plan gratuit : Membres illimités, 2 équipes, 250 tickets, fichiers de 10 Mo maximum",
-      "paid": "Dès 10 $/mois, plan Basic."
+      "paid": "Dès 10 $/mois en paiement annuel, plan Basic."
     },
     "pricingEn": {
       "free": "Free plan: Unlimited members, 2 teams, 250 issues, 10MB file upload",
-      "paid": "From $10/mo, Basic plan."
+      "paid": "From $10/mo billed annually, Basic plan."
     },
     "defaultMonthlyPrice": 8.59,
     "compareMonthlyPrice": 8.59,
@@ -24917,11 +24943,11 @@
     "shortDescriptionEn": "A link-in-bio landing page that centralizes a creator's important links, with basic free analytics and paid monetization features.",
     "pricing": {
       "free": "Plan gratuit : Liens illimités, options d'apparence de base, statistiques simples",
-      "paid": "Dès 6 €/mois, plan Starter."
+      "paid": "Dès 6 €/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "Free plan: Unlimited links, core appearance options, basic analytics",
-      "paid": "From €6/mo, Starter plan."
+      "paid": "From €6/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 6,
     "compareMonthlyPrice": 6,
@@ -25406,11 +25432,11 @@
     "shortDescriptionEn": "Loom records screen, camera and voice, then shares an instantly playable video link with transcription and comments.",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 50 membres d'espace de travail, 25 vidéos par personne, enregistrements d'écran limités à 5 minutes.",
-      "paid": "Dès 15 $/mois, plan Business."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Business."
     },
     "pricingEn": {
       "free": "Free plan: Up to 50 workspace members, 25 videos per person, 5-minute screen recordings.",
-      "paid": "From $15/mo, Business plan."
+      "paid": "From $15/mo billed annually, Business plan."
     },
     "defaultMonthlyPrice": 12.88,
     "compareMonthlyPrice": 12.88,
@@ -25585,11 +25611,11 @@
     "shortDescriptionEn": "LottieFiles hosts, optimizes and embeds Lottie vector animations, with plugins for Figma, After Effects and Canva.",
     "pricing": {
       "free": "Plan gratuit : Aperçu, test et partage illimités ; accès à la bibliothèque d'animations gratuites avec modifications basiques ; aucune mention d'hébergement privé ni de CDN sur ce palier.",
-      "paid": "Dès 19,99 $/mois, plan Individual."
+      "paid": "Dès 19,99 $/mois en paiement annuel, plan Individual."
     },
     "pricingEn": {
       "free": "Free plan: Unlimited preview, testing and sharing; access to the free animation library with basic edits; no mention of private hosting or CDN on this tier.",
-      "paid": "From $19.99/mo, Individual plan."
+      "paid": "From $19.99/mo billed annually, Individual plan."
     },
     "defaultMonthlyPrice": 17.17,
     "compareMonthlyPrice": 17.17,
@@ -25643,11 +25669,11 @@
     "shortDescriptionEn": "LottieFiles hosts, edits and exports lightweight Lottie vector animations for web, iOS and Android, with a free tier and paid plans for storage and teams.",
     "pricing": {
       "free": "Plan gratuit : Le format d'animation Lottie et ses bibliothèques d'exécution sont open source et gratuits ; la plateforme LottieFiles propose aussi un palier gratuit limité pour parcourir et héberger des animations.",
-      "paid": "Dès 19,99 $/mois, plan Individual."
+      "paid": "Dès 19,99 $/mois en paiement annuel, plan Individual."
     },
     "pricingEn": {
       "free": "Free plan: The Lottie animation format and runtime libraries are open source and free; LottieFiles the platform also offers a limited free tier for browsing/hosting animations.",
-      "paid": "From $19.99/mo, Individual plan."
+      "paid": "From $19.99/mo billed annually, Individual plan."
     },
     "defaultMonthlyPrice": 17.17,
     "compareMonthlyPrice": 17.17,
@@ -26870,11 +26896,11 @@
     "shortDescriptionEn": "Usage-based mapping platform with customizable map rendering, geocoding, and directions APIs for web and mobile apps.",
     "pricing": {
       "free": "Plan gratuit : Les quotas gratuits mensuels varient selon l'API, par exemple jusqu'à 50 000 chargements de carte Mapbox GL JS, 25 000 utilisateurs actifs mensuels sur les SDK Maps, 100 000 requêtes de géocodage.",
-      "paid": "Dès 0 $/mois, plan Free tier (per-API allowances)."
+      "paid": "Dès 0 $/mois en paiement annuel, plan Free tier (per-API allowances)."
     },
     "pricingEn": {
       "free": "Free plan: Free monthly allowances vary by API, e.g. up to 50,000 Mapbox GL JS map loads, 25,000 monthly active users on Maps SDKs, 100,000 geocoding requests.",
-      "paid": "From $0/mo, Free tier (per-API allowances) plan."
+      "paid": "From $0/mo billed annually, Free tier (per-API allowances) plan."
     },
     "compareMonthlyPrice": 0,
     "websiteUrl": "https://www.mapbox.com",
@@ -27135,11 +27161,11 @@
     "shortDescriptionEn": "React component library implementing Material Design, free and MIT-licensed at its core, with paid per-developer tiers for advanced components.",
     "pricing": {
       "free": "Plan gratuit : L'édition Community est gratuite à vie, sous licence MIT, avec plus de 40 composants gratuits et un support communautaire uniquement.",
-      "paid": "Dès 24,92 $/mois, plan Pro."
+      "paid": "Dès 24,92 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: Community edition is free forever, MIT-licensed, includes 40+ free components, community support only.",
-      "paid": "From $24.92/mo, Pro plan."
+      "paid": "From $24.92/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 21.4,
     "compareMonthlyPrice": 21.4,
@@ -27230,11 +27256,11 @@
     "shortDescriptionEn": "Subscription bundle covering 3D modeling, sculpting, GPU rendering, and VFX/motion graphics plugins in one license.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 105,42 $/mois, plan Maxon One."
+      "paid": "Dès 105,42 $/mois en paiement annuel, plan Maxon One."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $105.42/mo, Maxon One plan."
+      "paid": "From $105.42/mo billed annually, Maxon One plan."
     },
     "defaultMonthlyPrice": 90.53,
     "compareMonthlyPrice": 90.53,
@@ -27291,11 +27317,11 @@
     "shortDescriptionEn": "Autodesk Maya is a professional 3D suite for modeling, rigging, character animation, effects and rendering used by major studios.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 168 $/mois, plan Annual subscription."
+      "paid": "Dès 168 $/mois en paiement annuel, plan Annual subscription."
     },
     "pricingEn": {
       "free": "No permanent free plan, 30-day trial.",
-      "paid": "From $168/mo, Annual subscription plan."
+      "paid": "From $168/mo billed annually, Annual subscription plan."
     },
     "defaultMonthlyPrice": 144.27,
     "compareMonthlyPrice": 144.27,
@@ -27459,19 +27485,27 @@
     "slug": "megahr",
     "name": "Mega HR",
     "categoryId": "finance",
-    "shortDescription": "Solution RH et paie pour gérer salariés et congés.",
-    "shortDescriptionEn": "HR and payroll solution to manage employees and leave.",
+    "shortDescription": "Assistant IA de recrutement : tri des candidatures, entretiens et synthèses pour décider.",
+    "shortDescriptionEn": "AI hiring assistant: application screening, interviews and summaries to help you decide.",
     "pricing": {
-      "free": "Essai gratuit 15 jours",
-      "paid": "À partir de 4€/salarié/mois"
+      "free": "Pas de plan gratuit permanent affiché.",
+      "paid": "Dès 82 $/mois en paiement annuel, plan Starter ; modules d'IA en plus."
     },
     "pricingEn": {
-      "free": "15-day free trial",
-      "paid": "From €4/employee/month"
+      "free": "No permanent free plan shown.",
+      "paid": "From $82/mo billed annually, Starter plan; AI modules cost extra."
     },
-    "defaultMonthlyPrice": 8,
-    "compareMonthlyPrice": 8,
+    "defaultMonthlyPrice": 70.42,
+    "compareMonthlyPrice": 70.42,
+    "nativePrices": [
+      {
+        "amount": 82,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
     "affiliateLink": "https://try.megahr.com/j41a7b17mmfs",
+    "websiteUrl": "https://www.megahr.com/",
     "ogImageUrl": "https://tooltrim.com/og-screenshots/megahr.jpg",
     "tool_type": "gestion",
     "substitution_cluster_v2": "finance-ops",
@@ -27501,15 +27535,15 @@
     "shortDescription": "Veille média et social listening à l'échelle entreprise, prix entièrement sur devis.",
     "shortDescriptionEn": "Enterprise-scale media monitoring and social listening, fully custom-quoted pricing.",
     "pricing": {
-      "free": "Aucun plan gratuit",
-      "paid": "Sur devis, à partir d'environ 438€/mois (Starter) jusqu'à 10950€+/mois (Enterprise)"
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "Prix non public, sur devis."
     },
     "pricingEn": {
-      "free": "No free plan",
-      "paid": "Custom quote, from roughly €438/mo (Starter) up to €10950+/mo (Enterprise)"
+      "free": "No free plan shown.",
+      "paid": "Price not public, custom quote."
     },
-    "defaultMonthlyPrice": 438,
-    "compareMonthlyPrice": 438,
+    "compareMonthlyPrice": 0,
+    "priceUndisclosed": true,
     "affiliateLink": "https://meltwater.com",
     "ogImageUrl": "https://images.prismic.io/meltwater-site/afOxjsBOoF08xhUD_meta-1200x600-2.png?auto=format,compress&amp;rect=0,0,2500,1250&amp;w=1200&amp;h=600",
     "logo": "https://logo.clearbit.com/meltwater.com",
@@ -27637,11 +27671,11 @@
     "shortDescriptionEn": "No-code membership and payment gating for Webflow, WordPress or custom sites, with per-transaction fees on most paid tiers.",
     "pricing": {
       "free": "Plan gratuit : Gratuit tant que le site est en mode test/non lancé, avec accès complet aux fonctionnalités ; les coûts démarrent une fois le site lancé publiquement.",
-      "paid": "Dès 25 $/mois, plan Basic."
+      "paid": "Dès 25 $/mois en paiement annuel, plan Basic."
     },
     "pricingEn": {
       "free": "Free plan: Free while the site is in test/unlaunched mode, with full feature access; costs begin once the site is launched publicly.",
-      "paid": "From $25/mo, Basic plan."
+      "paid": "From $25/mo billed annually, Basic plan."
     },
     "defaultMonthlyPrice": 21.47,
     "compareMonthlyPrice": 21.47,
@@ -27840,11 +27874,11 @@
     "shortDescriptionEn": "Business intelligence dashboards and SQL analytics, free and unlimited self-hosted, or from $100/month for 5 cloud seats.",
     "pricing": {
       "free": "Plan gratuit : Open source, auto-heberge, utilisateurs et tableaux de bord illimites.",
-      "paid": "Dès 90 $/mois, plan Starter."
+      "paid": "Dès 90 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "Free plan: Open source, self-hosted, unlimited users and dashboards",
-      "paid": "From $90/mo, Starter plan."
+      "paid": "From $90/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 77.29,
     "compareMonthlyPrice": 77.29,
@@ -28095,11 +28129,11 @@
     "shortDescriptionEn": "Microsoft Defender for Business is AI-powered endpoint protection against malware and ransomware for organizations with up to 300 users.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 3 $/mois, plan Defender for Business (standalone)."
+      "paid": "Dès 3 $/mois en paiement annuel, plan Defender for Business (standalone)."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $3/mo, Defender for Business (standalone) plan."
+      "paid": "From $3/mo billed annually, Defender for Business (standalone) plan."
     },
     "defaultMonthlyPrice": 2.58,
     "compareMonthlyPrice": 2.58,
@@ -28438,11 +28472,11 @@
     "shortDescriptionEn": "Subscription AI tool that generates images from text prompts, billed by monthly fast GPU hours, with no free plan.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 8 $/mois, plan Basic."
+      "paid": "Dès 8 $/mois en paiement annuel, plan Basic."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $8/mo, Basic plan."
+      "paid": "From $8/mo billed annually, Basic plan."
     },
     "defaultMonthlyPrice": 6.87,
     "compareMonthlyPrice": 6.87,
@@ -28502,11 +28536,11 @@
     "shortDescriptionEn": "Milanote organizes notes, images, links and files on visual boards for creative projects, with real-time board sharing.",
     "pricing": {
       "free": "Plan gratuit : 100 notes/images/liens, 10 fichiers téléversés, tableaux partagés illimités.",
-      "paid": "Dès 9,99 $/mois, plan Personal."
+      "paid": "Dès 9,99 $/mois en paiement annuel, plan Personal."
     },
     "pricingEn": {
       "free": "Free plan: 100 notes/images/links, 10 file uploads, unlimited shared boards.",
-      "paid": "From $9.99/mo, Personal plan."
+      "paid": "From $9.99/mo billed annually, Personal plan."
     },
     "defaultMonthlyPrice": 8.58,
     "compareMonthlyPrice": 8.58,
@@ -30410,11 +30444,11 @@
     "shortDescriptionEn": "All-in-one workspace for notes, docs, wikis and databases, with a generous free plan and per-seat paid tiers.",
     "pricing": {
       "free": "Plan gratuit : Pages/blocs illimités pour un usage individuel (limité à partir de 2 membres), fichiers de 5 Mo maximum, historique des pages sur 7 jours, 10 invités",
-      "paid": "Dès 9,50 €/mois, plan Plus."
+      "paid": "Dès 9,50 €/mois en paiement annuel, plan Plus."
     },
     "pricingEn": {
       "free": "Free plan: Unlimited pages/blocks for individuals (limited for 2+ members), 5MB file uploads, 7-day page history, 10 guests",
-      "paid": "From €9.50/mo, Plus plan."
+      "paid": "From €9.50/mo billed annually, Plus plan."
     },
     "defaultMonthlyPrice": 9.5,
     "compareMonthlyPrice": 9.5,
@@ -30581,12 +30615,25 @@
     "slug": "noun-project",
     "name": "Noun Project",
     "categoryId": "design-tools",
-    "shortDescription": "Bibliothèque de plus de 5 millions d'icônes vectorielles, en abonnement ou à l'unité.",
-    "shortDescriptionEn": "Library of over 5 million vector icons, by subscription or individually.",
-    "pricing": "Gratuit avec attribution ; Pro à partir de ~40$/an pour un usage sans attribution.",
-    "pricingEn": "Free with attribution; Pro from ~$40/year for attribution-free use.",
-    "compareMonthlyPrice": 0,
-    "priceUndisclosed": true,
+    "shortDescription": "Bibliothèque de 10 millions d'icônes dessinées par des artistes, gratuite avec mention ou en abonnement.",
+    "shortDescriptionEn": "Library of 10 million artist-made icons, free with attribution or by subscription.",
+    "pricing": {
+      "free": "Gratuit : icônes PNG et SVG, avec mention de l'auteur obligatoire et sans licence commerciale.",
+      "paid": "Dès 3,33 $/mois en paiement annuel, plan Noun Pro."
+    },
+    "pricingEn": {
+      "free": "Free: PNG and SVG icons, attribution required and no commercial license.",
+      "paid": "From $3.33/mo billed annually, Noun Pro plan."
+    },
+    "defaultMonthlyPrice": 2.86,
+    "compareMonthlyPrice": 2.86,
+    "nativePrices": [
+      {
+        "amount": 3.33,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
     "affiliateLink": "https://nounproject.com",
     "ogImageUrl": "https://tooltrim.com/og-screenshots/noun-project.jpg",
     "logo": "https://logo.clearbit.com/nounproject.com",
@@ -30778,11 +30825,11 @@
     "shortDescriptionEn": "Obsidian is a free, local-first Markdown note-taking app with bidirectional linking, a plugin ecosystem, and optional paid sync and publish services.",
     "pricing": {
       "free": "Plan gratuit : L'application principale (bureau/mobile) est gratuite sans restriction de fonctionnalités ; l'usage commercial est autorisé sans paiement",
-      "paid": "Dès 4 $/mois, plan Sync."
+      "paid": "Dès 4 $/mois en paiement annuel, plan Sync."
     },
     "pricingEn": {
       "free": "Free plan: Core desktop/mobile app is free with no feature restrictions; commercial use is allowed without payment",
-      "paid": "From $4/mo, Sync plan."
+      "paid": "From $4/mo billed annually, Sync plan."
     },
     "defaultMonthlyPrice": 3.43,
     "compareMonthlyPrice": 3.43,
@@ -30842,11 +30889,11 @@
     "shortDescriptionEn": "OctaneRender is a GPU-accelerated spectral renderer with RTX support, sold as one Studio+ subscription from €23.95/month, with a 30-day trial and no free plan.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 19,99 €/mois, plan Octane Studio+."
+      "paid": "Dès 19,99 €/mois en paiement annuel, plan Octane Studio+."
     },
     "pricingEn": {
       "free": "No permanent free plan, 30-day trial.",
-      "paid": "From €19.99/mo, Octane Studio+ plan."
+      "paid": "From €19.99/mo billed annually, Octane Studio+ plan."
     },
     "defaultMonthlyPrice": 19.99,
     "compareMonthlyPrice": 19.99,
@@ -31304,11 +31351,11 @@
     "shortDescriptionEn": "Per-seat business phone numbers with calling, texting and AI call features for small teams, with no free plan and only a 7-day trial.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 15 $/mois, plan Starter."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "No permanent free plan, 7-day trial.",
-      "paid": "From $15/mo, Starter plan."
+      "paid": "From $15/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 12.88,
     "compareMonthlyPrice": 12.88,
@@ -32540,8 +32587,8 @@
     "slug": "payfit",
     "name": "PayFit",
     "categoryId": "hris-payroll",
-    "shortDescription": "Payfit structure les données collaborateurs, RH ou paie dans une stack d'entreprise.",
-    "shortDescriptionEn": "Payfit structures employee, HR, or payroll data in a company stack.",
+    "shortDescription": "Logiciel de paie et de RH pour les TPE et PME : bulletins, déclarations et congés.",
+    "shortDescriptionEn": "Payroll and HR software for small businesses: payslips, filings and leave.",
     "pricing": {
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
@@ -32566,8 +32613,9 @@
       "enterprise-ops"
     ],
     "relevantFor": [
-      "PME UK",
-      "Startups UK"
+      "TPE et PME avec salariés",
+      "Dirigeants sans service RH",
+      "Associations employeuses"
     ],
     "prescription_quality": "question"
   },
@@ -33418,11 +33466,11 @@
     "shortDescriptionEn": "A credit-based AI platform for generating and editing video, images, music and voice from text prompts, aggregating several third-party models.",
     "pricing": {
       "free": "Plan gratuit : 0 crédit par mois (achat de packs uniquement), 2 générations vidéo en parallèle et 2 générations image+audio en parallèle, tous les modèles, sans filigrane.",
-      "paid": "Dès 8 $/mois, plan Starter."
+      "paid": "Dès 8 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "Free plan: 0 credits/month (pack purchases only), 2 parallel video generations and 2 parallel image+audio generations, all models, no watermark.",
-      "paid": "From $8/mo, Starter plan."
+      "paid": "From $8/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 6.87,
     "compareMonthlyPrice": 6.87,
@@ -33624,8 +33672,8 @@
     "slug": "pipelinepro",
     "name": "PipelinePRO",
     "categoryId": "communication",
-    "shortDescription": "Plateforme de gestion de pipeline de ventes et d’automatisation marketing.",
-    "shortDescriptionEn": "Sales pipeline management and marketing automation platform.",
+    "shortDescription": "Suivi de production pour studios d'animation et de VFX : plans, tâches, retours et livraisons.",
+    "shortDescriptionEn": "Production tracking for animation and VFX studios: shots, tasks, reviews and deliveries.",
     "pricing": {
       "free": "Pas d'offre gratuite permanente.",
       "paid": "Plan Cloud à 25 € par utilisateur et par mois (2 To de stockage)."
@@ -33810,11 +33858,11 @@
     "shortDescriptionEn": "Client photo gallery delivery, portfolio website and print/digital sales for photographers, with a free plan that takes a 15% sales commission.",
     "pricing": {
       "free": "Plan gratuit : 3 Go de stockage, galeries illimitées, jusqu'à 3 applications mobiles, commission de 15 % sur les ventes en boutique",
-      "paid": "Dès 8 $/mois, plan Basic."
+      "paid": "Dès 8 $/mois en paiement annuel, plan Basic."
     },
     "pricingEn": {
       "free": "Free plan: 3 GB storage, unlimited galleries, up to 3 mobile apps, 15% commission on store sales",
-      "paid": "From $8/mo, Basic plan."
+      "paid": "From $8/mo billed annually, Basic plan."
     },
     "defaultMonthlyPrice": 6.87,
     "compareMonthlyPrice": 6.87,
@@ -34179,11 +34227,11 @@
     "shortDescriptionEn": "Plutio is an all-in-one platform for freelancers and small agencies, combining projects, invoicing, proposals and a client portal.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 15 $/mois, plan Core."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Core."
     },
     "pricingEn": {
       "free": "No permanent free plan, 7-day trial.",
-      "paid": "From $15/mo, Core plan."
+      "paid": "From $15/mo billed annually, Core plan."
     },
     "defaultMonthlyPrice": 12.88,
     "compareMonthlyPrice": 12.88,
@@ -34236,11 +34284,11 @@
     "shortDescriptionEn": "Podbean hosts podcasts and distributes them to major directories, with built-in ad insertion and listener subscriptions on paid plans.",
     "pricing": {
       "free": "Plan gratuit : Basic free account with limited storage and features, cannot be downgraded back to after subscribing",
-      "paid": "Dès 12 $/mois, plan Unlimited Audio."
+      "paid": "Dès 12 $/mois en paiement annuel, plan Unlimited Audio."
     },
     "pricingEn": {
       "free": "Free plan: Basic free account with limited storage and features, cannot be downgraded back to after subscribing",
-      "paid": "From $12/mo, Unlimited Audio plan."
+      "paid": "From $12/mo billed annually, Unlimited Audio plan."
     },
     "defaultMonthlyPrice": 10.3,
     "compareMonthlyPrice": 10.3,
@@ -34463,11 +34511,11 @@
     "shortDescriptionEn": "Bundled product analytics, session replay, feature flags, error tracking and more, each with its own free monthly allowance.",
     "pricing": {
       "free": "Plan gratuit : 1 M d'événements analytics, 5 000 enregistrements de session, 1 M de requêtes de feature flags, 100 000 événements d'erreur, 1 500 réponses de sondage, 1 M de lignes d'entrepôt de données plus historique gratuit, 10 000 événements + 1 M de lignes pour les data pipelines, 100 000 événements d'AI observability, 10 Go de logs ingérés, tout remis à zéro chaque mois.",
-      "paid": "Dès 0 $/mois, plan Free."
+      "paid": "Dès 0 $/mois en paiement annuel, plan Free."
     },
     "pricingEn": {
       "free": "Free plan: 1M analytics events, 5K session recordings, 1M feature flag requests, 100K exception events, 1,500 survey responses, 1M data warehouse rows + free historical data, 10K events + 1M rows for data pipelines, 100K AI observability events, 10 GB ingested logs, all reset monthly.",
-      "paid": "From $0/mo, Free plan."
+      "paid": "From $0/mo billed annually, Free plan."
     },
     "compareMonthlyPrice": 0,
     "affiliateLink": "https://posthog.com",
@@ -34516,11 +34564,11 @@
     "shortDescriptionEn": "An API client for building, testing, documenting, and mocking requests, free with limits, from $11/month for more integrations and API calls.",
     "pricing": {
       "free": "Plan gratuit : 50 crédits IA/mois, 1 000 requêtes Context Graph API/mois, 1 000 requêtes de monitoring, 5 intégrations, 10 000 appels API par mois.",
-      "paid": "Dès 9 $/mois, plan Solo."
+      "paid": "Dès 9 $/mois en paiement annuel, plan Solo."
     },
     "pricingEn": {
       "free": "Free plan: 50 AI credits/month, 1,000 Context Graph API queries/month, 1,000 monitoring requests, 5 integrations, 10,000 monthly API calls",
-      "paid": "From $9/mo, Solo plan."
+      "paid": "From $9/mo billed annually, Solo plan."
     },
     "defaultMonthlyPrice": 7.73,
     "compareMonthlyPrice": 7.73,
@@ -34869,11 +34917,11 @@
     "shortDescriptionEn": "Prezi builds zooming, non-linear presentations that move around a canvas instead of flipping through static slides.",
     "pricing": {
       "free": "Plan gratuit : Offre Basic, confirmée comme l'un des onglets officiels (Basic / Individuel / Étudiants et enseignants / Entreprises) ; présentations publiques uniquement, limite de stockage exacte selon une étude tarifaire tierce.",
-      "paid": "Dès 5 €/mois, plan Standard."
+      "paid": "Dès 5 €/mois en paiement annuel, plan Standard."
     },
     "pricingEn": {
       "free": "Free plan: Basic plan, confirmed as one of the official tabs (Basic / Individual / Students & Educators / Business); public presentations only, per third-party pricing research for the exact storage limit.",
-      "paid": "From €5/mo, Standard plan."
+      "paid": "From €5/mo billed annually, Standard plan."
     },
     "defaultMonthlyPrice": 5,
     "compareMonthlyPrice": 5,
@@ -34932,11 +34980,11 @@
     "shortDescriptionEn": "Print-on-demand platform for creating and fulfilling custom products, free for up to 5 connected stores.",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 5 boutiques par compte, designs de produits illimités, création de commande manuelle, intégrations avec Shopify/Etsy/eBay etc.",
-      "paid": "Dès 0 $/mois, plan Free."
+      "paid": "Dès 0 $/mois en paiement annuel, plan Free."
     },
     "pricingEn": {
       "free": "Free plan: Up to 5 stores per account, unlimited product designs, manual order creation, integrations with Shopify/Etsy/eBay etc.",
-      "paid": "From $0/mo, Free plan."
+      "paid": "From $0/mo billed annually, Free plan."
     },
     "compareMonthlyPrice": 0,
     "affiliateLink": "https://printify.com",
@@ -35713,11 +35761,11 @@
     "shortDescriptionEn": "Proposify builds, sends and tracks sales proposals with e-signature and branded templates, billed per seat.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 19 $/mois, plan Basic."
+      "paid": "Dès 19 $/mois en paiement annuel, plan Basic."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $19/mo, Basic plan."
+      "paid": "From $19/mo billed annually, Basic plan."
     },
     "defaultMonthlyPrice": 16.32,
     "compareMonthlyPrice": 16.32,
@@ -36282,11 +36330,11 @@
     "shortDescriptionEn": "QuarkXPress is professional desktop publishing software for brochures, magazines and books, sold either as an annual subscription or a one-time perpetual license.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 23,25 $/mois, plan Prepaid Annual Subscription."
+      "paid": "Dès 23,25 $/mois en paiement annuel, plan Prepaid Annual Subscription."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $23.25/mo, Prepaid Annual Subscription plan."
+      "paid": "From $23.25/mo billed annually, Prepaid Annual Subscription plan."
     },
     "defaultMonthlyPrice": 19.97,
     "compareMonthlyPrice": 19.97,
@@ -37127,11 +37175,11 @@
     "shortDescriptionEn": "A visual website builder for animated, editorial-style sites and portfolios, with custom domains and code export on higher plans.",
     "pricing": {
       "free": "Plan gratuit : Un site sur un sous-domaine Readymag, jusqu'à 10 pages.",
-      "paid": "Dès 13 €/mois, plan Personal."
+      "paid": "Dès 13 €/mois en paiement annuel, plan Personal."
     },
     "pricingEn": {
       "free": "Free plan: One site on a Readymag subdomain, up to 10 pages.",
-      "paid": "From $14/mo, Personal plan."
+      "paid": "From $14/mo billed annually, Personal plan."
     },
     "defaultMonthlyPrice": 12.02,
     "compareMonthlyPrice": 12.02,
@@ -37475,11 +37523,11 @@
     "shortDescriptionEn": "Red Giant is a professional suite of 50+ VFX and motion design plugins created by Maxon for After Effects, Premiere Pro, and video apps. Includes Trapcode (particles, lens flares, lights), Universe (transitions, effects), color tools, and specialized toolsets. Ships with monthly updates and Maxon Studio (templates).",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 53 $/mois, plan Red Giant (complet, avec Universe)."
+      "paid": "Dès 53 $/mois en paiement annuel, plan Red Giant (complet, avec Universe)."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $53/mo, Red Giant (complet, avec Universe) plan."
+      "paid": "From $53/mo billed annually, Red Giant (complet, avec Universe) plan."
     },
     "defaultMonthlyPrice": 45.51,
     "compareMonthlyPrice": 45.51,
@@ -37672,11 +37720,11 @@
     "shortDescriptionEn": "Redshift is a GPU-accelerated renderer that plugs into Houdini, Maya, 3ds Max, Blender and other 3D applications for fast photorealistic rendering.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 24,08 $/mois, plan Redshift standalone (annual billing)."
+      "paid": "Dès 24,08 $/mois en paiement annuel, plan Redshift standalone (annual billing)."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $24.08/mo, Redshift standalone (annual billing) plan."
+      "paid": "From $24.08/mo billed annually, Redshift standalone (annual billing) plan."
     },
     "defaultMonthlyPrice": 20.68,
     "compareMonthlyPrice": 20.68,
@@ -37734,11 +37782,11 @@
     "shortDescriptionEn": "Reflect is a networked note-taking app with backlinks, AI writing help and voice transcription, priced at one $12 monthly plan with no free tier.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 10 $/mois, plan Pro."
+      "paid": "Dès 10 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $10/mo, Pro plan."
+      "paid": "From $10/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 8.59,
     "compareMonthlyPrice": 8.59,
@@ -38676,11 +38724,11 @@
     "shortDescriptionEn": "Autodesk Revit is subscription-only BIM software for architecture, structural and MEP design, coordinating a single parametric building model across disciplines.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 46,67 $/mois, plan Revit LT (annual subscription)."
+      "paid": "Dès 46,67 $/mois en paiement annuel, plan Revit LT (annual subscription)."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $46.67/mo, Revit LT (annual subscription) plan."
+      "paid": "From $46.67/mo billed annually, Revit LT (annual subscription) plan."
     },
     "defaultMonthlyPrice": 40.08,
     "compareMonthlyPrice": 40.08,
@@ -39017,11 +39065,11 @@
     "shortDescriptionEn": "Riverside records separate local audio/video tracks per remote participant in up to 4K, with a free 2-hour plan and paid tiers from $29 per month.",
     "pricing": {
       "free": "Plan gratuit : 2 heures d'enregistrement multipiste au total, export vidéo jusqu'à 720p avec filigrane, enregistrement/montage monopiste illimité.",
-      "paid": "Dès 24 $/mois, plan Pro."
+      "paid": "Dès 24 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: 2 hours of multi-track recording total, up to 720p video export with watermark, unlimited single-track recording/editing.",
-      "paid": "From $24/mo, Pro plan."
+      "paid": "From $24/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 20.61,
     "compareMonthlyPrice": 20.61,
@@ -39075,11 +39123,11 @@
     "shortDescriptionEn": "Roam Research is a networked note-taking app built on bidirectional links, daily notes and block references.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 31 jours.",
-      "paid": "Dès 13,75 $/mois, plan Pro."
+      "paid": "Dès 13,75 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "No permanent free plan, 31-day trial.",
-      "paid": "From $13.75/mo, Pro plan."
+      "paid": "From $13.75/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 11.81,
     "compareMonthlyPrice": 11.81,
@@ -39135,11 +39183,11 @@
     "shortDescriptionEn": "Subscription service generating legal document templates with unlimited AI Q&A, contract review and e-signature, plus quota-based attorney access.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 12,41 $/mois, plan Standard."
+      "paid": "Dès 12,41 $/mois en paiement annuel, plan Standard."
     },
     "pricingEn": {
       "free": "No permanent free plan, 7-day trial.",
-      "paid": "From $12.41/mo, Standard plan."
+      "paid": "From $12.41/mo billed annually, Standard plan."
     },
     "defaultMonthlyPrice": 10.66,
     "compareMonthlyPrice": 10.66,
@@ -39403,11 +39451,11 @@
     "shortDescriptionEn": "AI video, image and audio generation and editing platform with multiple in-house models, 4K upscaling, and a one-time free credit grant.",
     "pricing": {
       "free": "Plan gratuit : 125 crédits ponctuels, 5 Go de stockage, usage exploratoire uniquement",
-      "paid": "Dès 12 $/mois, plan Standard."
+      "paid": "Dès 12 $/mois en paiement annuel, plan Standard."
     },
     "pricingEn": {
       "free": "Free plan: 125 one-time credits, 5GB storage, exploration-only",
-      "paid": "From $12/mo, Standard plan."
+      "paid": "From $12/mo billed annually, Standard plan."
     },
     "defaultMonthlyPrice": 10.3,
     "compareMonthlyPrice": 10.3,
@@ -39463,11 +39511,11 @@
     "shortDescriptionEn": "Rydoo scans receipts and automates expense approval for teams across multiple countries, with plans sold in blocks of at least 5 seats.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 8 €/mois, plan Essentials."
+      "paid": "Dès 8 €/mois en paiement annuel, plan Essentials."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From €8/mo, Essentials plan."
+      "paid": "From €8/mo billed annually, Essentials plan."
     },
     "defaultMonthlyPrice": 8,
     "compareMonthlyPrice": 8,
@@ -39522,11 +39570,11 @@
     "shortDescriptionEn": "Mobile app for digital inspection checklists, safety audits and training for frontline teams, formerly known as SafetyCulture/iAuditor.",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 10 utilisateurs, 5 modèles d'inspection actifs, analytique/formation/tâches de base, jusqu'à 300 crédits IA par poste et par mois.",
-      "paid": "Dès 24 $/mois, plan Premium."
+      "paid": "Dès 24 $/mois en paiement annuel, plan Premium."
     },
     "pricingEn": {
       "free": "Free plan: Up to 10 users, 5 active inspection templates, basic analytics/training/tasks, up to 300 AI credits per seat per month.",
-      "paid": "From $24/mo, Premium plan."
+      "paid": "From $24/mo billed annually, Premium plan."
     },
     "defaultMonthlyPrice": 20.61,
     "compareMonthlyPrice": 20.61,
@@ -39811,11 +39859,11 @@
     "shortDescriptionEn": "SamCart provides hosted, conversion-focused checkout pages for digital products, courses and subscriptions, with built-in AI optimization tools and a 7-day trial.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 71,25 $/mois, plan Core."
+      "paid": "Dès 71,25 $/mois en paiement annuel, plan Core."
     },
     "pricingEn": {
       "free": "No permanent free plan, 7-day trial.",
-      "paid": "From $71.25/mo, Core plan."
+      "paid": "From $71.25/mo billed annually, Core plan."
     },
     "defaultMonthlyPrice": 61.19,
     "compareMonthlyPrice": 61.19,
@@ -40400,11 +40448,11 @@
     "shortDescriptionEn": "Turns recorded on-screen workflows into step-by-step guides automatically, free for web apps or from $25/month for desktop capture.",
     "pricing": {
       "free": "Plan gratuit : Basic : documentation d'applications web, liens partageables, pas de capture bureau.",
-      "paid": "Dès 25 $/mois, plan Pro Personal."
+      "paid": "Dès 25 $/mois en paiement annuel, plan Pro Personal."
     },
     "pricingEn": {
       "free": "Free plan: Basic: web app documentation, shareable links, no desktop capture",
-      "paid": "From $25/mo, Pro Personal plan."
+      "paid": "From $25/mo billed annually, Pro Personal plan."
     },
     "defaultMonthlyPrice": 21.47,
     "compareMonthlyPrice": 21.47,
@@ -40637,11 +40685,11 @@
     "shortDescriptionEn": "Sellfy is an online storefront for digital products, physical goods and print-on-demand, with an annual sales cap on every plan.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 22 $/mois, plan Starter."
+      "paid": "Dès 22 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $22/mo, Starter plan."
+      "paid": "From $22/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 18.89,
     "compareMonthlyPrice": 18.89,
@@ -40774,11 +40822,11 @@
     "shortDescriptionEn": "An SEO and AI-search visibility platform for keyword research, rank tracking, backlink analysis, and competitor research, priced per account from $139 a month.",
     "pricing": {
       "free": "Plan gratuit : 1 projet de démo, 10 rapports par jour, fonctionnalités de visibilité IA de base.",
-      "paid": "Dès 117,33 $/mois, plan SEO."
+      "paid": "Dès 117,33 $/mois en paiement annuel, plan SEO."
     },
     "pricingEn": {
       "free": "Free plan: 1 demo project, 10 reports/day, basic AI visibility features",
-      "paid": "From $117.33/mo, SEO plan."
+      "paid": "From $117.33/mo billed annually, SEO plan."
     },
     "defaultMonthlyPrice": 100.76,
     "compareMonthlyPrice": 100.76,
@@ -40889,11 +40937,11 @@
     "shortDescriptionEn": "Sentry is an error and performance monitoring platform for applications, with a single-user free plan and a Team plan at $26/month for unlimited users plus a 50,000-error base quota.",
     "pricing": {
       "free": "Plan gratuit : 1 utilisateur ; 5 000 erreurs/mois ; 5 millions de spans ; 50 relectures de session ; 10 tableaux de bord personnalisés",
-      "paid": "Dès 26 $/mois, plan Team."
+      "paid": "Dès 26 $/mois en paiement annuel, plan Team."
     },
     "pricingEn": {
       "free": "Free plan: 1 user; 5,000 errors/month; 5M spans; 50 session replays; 10 custom dashboards",
-      "paid": "From $26/mo, Team plan."
+      "paid": "From $26/mo billed annually, Team plan."
     },
     "defaultMonthlyPrice": 22.33,
     "compareMonthlyPrice": 22.33,
@@ -41840,11 +41888,11 @@
     "shortDescriptionEn": "Platform for sending mass SMS/MMS marketing campaigns and two-way texts, priced by monthly text credits.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 23,20 $/mois, plan Standard (500 credits)."
+      "paid": "Dès 23,20 $/mois en paiement annuel, plan Standard (500 credits)."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $23.20/mo, Standard (500 credits) plan."
+      "paid": "From $23.20/mo billed annually, Standard (500 credits) plan."
     },
     "defaultMonthlyPrice": 19.92,
     "compareMonthlyPrice": 19.92,
@@ -41898,11 +41946,11 @@
     "shortDescriptionEn": "Simvoly bundles a website builder, sales funnels, email marketing and a membership community into one subscription, starting at $18 a month.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 12 $/mois, plan Starter."
+      "paid": "Dès 12 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $12/mo, Starter plan."
+      "paid": "From $12/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 10.3,
     "compareMonthlyPrice": 10.3,
@@ -42030,11 +42078,11 @@
     "shortDescriptionEn": "SketchUp Pro is Trimble's 3D modeling software for architecture, interior and product design, spanning desktop, web and mobile.",
     "pricing": {
       "free": "Plan gratuit : SketchUp for Schools est gratuit mais demande un compte Google Workspace for Education ou Microsoft Education K-12 ; non disponible pour le grand public.",
-      "paid": "Dès 33,25 $/mois, plan Pro."
+      "paid": "Dès 33,25 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: SketchUp for Schools is free but requires a K-12 Google Workspace for Education or Microsoft Education account; not available to the general public.",
-      "paid": "From $33.25/mo, Pro plan."
+      "paid": "From $33.25/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 28.55,
     "compareMonthlyPrice": 28.55,
@@ -42251,11 +42299,11 @@
     "shortDescriptionEn": "SmartSuite is a collaborative work management platform with grid, kanban, calendar and Gantt views plus built-in automation for teams.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 15 $/mois, plan Team."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Team."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $15/mo, Team plan."
+      "paid": "From $15/mo billed annually, Team plan."
     },
     "defaultMonthlyPrice": 12.88,
     "compareMonthlyPrice": 12.88,
@@ -42579,11 +42627,11 @@
     "shortDescriptionEn": "SocialBee schedules and recycles social media posts across platforms, with unlimited AI content generation on every paid plan.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 24,17 $/mois, plan Bootstrap."
+      "paid": "Dès 24,17 $/mois en paiement annuel, plan Bootstrap."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $24.17/mo, Bootstrap plan."
+      "paid": "From $24.17/mo billed annually, Bootstrap plan."
     },
     "defaultMonthlyPrice": 20.76,
     "compareMonthlyPrice": 20.76,
@@ -42641,11 +42689,11 @@
     "shortDescriptionEn": "Softr is a no-code platform for building internal tools, client portals and web apps on top of Airtable, Google Sheets or native tables.",
     "pricing": {
       "free": "Plan gratuit : Up to 3 builders and 5 combined app users; no custom domain included.",
-      "paid": "Dès 19 $/mois, plan Basic."
+      "paid": "Dès 19 $/mois en paiement annuel, plan Basic."
     },
     "pricingEn": {
       "free": "Free plan: Up to 3 builders and 5 combined app users; no custom domain included.",
-      "paid": "From $19/mo, Basic plan."
+      "paid": "From $19/mo billed annually, Basic plan."
     },
     "defaultMonthlyPrice": 16.32,
     "compareMonthlyPrice": 16.32,
@@ -43034,11 +43082,11 @@
     "shortDescriptionEn": "Spline is a browser-based tool for building interactive 2D and 3D scenes, with AI-assisted media generation and export options that scale by plan.",
     "pricing": {
       "free": "Plan gratuit : Limited number of personal files, unlimited viewers, access to the community asset library, web exports carry a watermark.",
-      "paid": "Dès 12 $/mois, plan Hobby."
+      "paid": "Dès 12 $/mois en paiement annuel, plan Hobby."
     },
     "pricingEn": {
       "free": "Free plan: Limited number of personal files, unlimited viewers, access to the community asset library, web exports carry a watermark.",
-      "paid": "From $12/mo, Hobby plan."
+      "paid": "From $12/mo billed annually, Hobby plan."
     },
     "defaultMonthlyPrice": 10.3,
     "compareMonthlyPrice": 10.3,
@@ -43190,11 +43238,11 @@
     "shortDescriptionEn": "A per-seat social media management platform: scheduling, unified inbox, listening, and reporting, starting at $99 per seat monthly.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 79 $/mois, plan Essentials."
+      "paid": "Dès 79 $/mois en paiement annuel, plan Essentials."
     },
     "pricingEn": {
       "free": "No permanent free plan, 30-day trial.",
-      "paid": "From $79/mo, Essentials plan."
+      "paid": "From $79/mo billed annually, Essentials plan."
     },
     "defaultMonthlyPrice": 67.84,
     "compareMonthlyPrice": 67.84,
@@ -43599,11 +43647,11 @@
     "shortDescriptionEn": "Subscription stock library with unlimited downloads of video, photos, and illustrations, plus AI generation tools.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 21 $/mois, plan Essentials."
+      "paid": "Dès 21 $/mois en paiement annuel, plan Essentials."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $21/mo, Essentials plan."
+      "paid": "From $21/mo billed annually, Essentials plan."
     },
     "defaultMonthlyPrice": 18.03,
     "compareMonthlyPrice": 18.03,
@@ -44243,11 +44291,11 @@
     "shortDescriptionEn": "SuiteDash bundles a white-labeled client portal, CRM, invoicing and proposals for agencies and freelancers in one subscription.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 15 $/mois, plan Start."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Start."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $15/mo, Start plan."
+      "paid": "From $15/mo billed annually, Start plan."
     },
     "defaultMonthlyPrice": 12.88,
     "compareMonthlyPrice": 12.88,
@@ -44303,11 +44351,11 @@
     "shortDescriptionEn": "AI tool that generates full songs from text prompts, free to try with paid tiers adding downloads, commercial rights and more credits.",
     "pricing": {
       "free": "Plan gratuit : 50 crédits par jour, aucun téléchargement de chanson, aucun droit commercial, file de création partagée, modèle v6-mini uniquement.",
-      "paid": "Dès 6,40 $/mois, plan Pro."
+      "paid": "Dès 6,40 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: 50 credits/day, no song downloads, no commercial rights, shared creation queue, v6-mini model only.",
-      "paid": "From $6.40/mo, Pro plan."
+      "paid": "From $6.40/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 5.5,
     "compareMonthlyPrice": 5.5,
@@ -44421,18 +44469,19 @@
     "slug": "superdev-pro",
     "name": "SuperDev Pro",
     "categoryId": "creation",
-    "shortDescription": "Suite d'outils IA pour développeurs : génération de code, revue et documentation.",
-    "shortDescriptionEn": "AI toolkit for developers: code generation, review and documentation.",
+    "shortDescription": "Extension de navigateur qui réunit plus de 50 outils pour inspecter et retoucher une page web.",
+    "shortDescriptionEn": "Browser extension with 50+ tools to inspect and tweak a web page.",
     "pricing": {
-      "free": "Plan gratuit",
-      "paid": "Pro 59$/mois"
+      "free": "Extension gratuite à installer, avec des outils limités.",
+      "paid": "Licence à vie : 79 $ (19 $ en promotion le 26/12/2026)."
     },
     "pricingEn": {
-      "free": "Free plan",
-      "paid": "Pro $59/mo"
+      "free": "Free to install, with limited tools.",
+      "paid": "Lifetime license: $79 ($19 on offer on 26 December 2026)."
     },
-    "defaultMonthlyPrice": 51,
+    "compareMonthlyPrice": 0,
     "affiliateLink": "https://superdev.pro",
+    "websiteUrl": "https://superdevpro.com/",
     "ogImageUrl": "https://tooltrim.com/og-screenshots/superdev-pro.jpg",
     "substitution_cluster_v2": "ai-coding",
     "functional_needs": [
@@ -44479,11 +44528,11 @@
     "shortDescriptionEn": "Superhuman is an AI-assisted email client that adds auto drafts, triage and CRM integrations on top of a connected inbox.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 25 $/mois, plan Starter."
+      "paid": "Dès 25 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $25/mo, Starter plan."
+      "paid": "From $25/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 21.47,
     "compareMonthlyPrice": 21.47,
@@ -44542,11 +44591,11 @@
     "shortDescriptionEn": "Superlist is a task management app with shared lists and AI features, free for up to 5 lists then from $5 per month.",
     "pricing": {
       "free": "Plan gratuit : Up to 5 private/shared lists, up to 5 people per shared list, unlimited tasks and notes, 25MB uploads and 500MB storage.",
-      "paid": "Dès 4,92 $/mois, plan Basic."
+      "paid": "Dès 4,92 $/mois en paiement annuel, plan Basic."
     },
     "pricingEn": {
       "free": "Free plan: Up to 5 private/shared lists, up to 5 people per shared list, unlimited tasks and notes, 25MB uploads and 500MB storage.",
-      "paid": "From $4.92/mo, Basic plan."
+      "paid": "From $4.92/mo billed annually, Basic plan."
     },
     "defaultMonthlyPrice": 4.22,
     "compareMonthlyPrice": 4.22,
@@ -44640,11 +44689,11 @@
     "shortDescriptionEn": "Superwhisper is AI voice dictation that works offline in any app on Mac, Windows, iOS and Android.",
     "pricing": {
       "free": "Plan gratuit : Dictée vocale dans n'importe quelle app, enregistrement/transcription de réunions, plus de 100 langues, usage illimité des modèles Whisper, contrôle de prompt personnalisé et support email, pour toujours.",
-      "paid": "Dès 7,08 $/mois, plan Pro (yearly)."
+      "paid": "Dès 7,08 $/mois en paiement annuel, plan Pro (yearly)."
     },
     "pricingEn": {
       "free": "Free plan: Voice-to-text in any app, meeting recording/transcription, 100+ languages, unlimited use of Whisper models, custom prompt control and email support, forever.",
-      "paid": "From $7.08/mo, Pro (yearly) plan."
+      "paid": "From $7.08/mo billed annually, Pro (yearly) plan."
     },
     "defaultMonthlyPrice": 6.08,
     "compareMonthlyPrice": 6.08,
@@ -44888,18 +44937,18 @@
     "slug": "sweep",
     "name": "Sweep",
     "categoryId": "finance",
-    "shortDescription": "Plateforme de gestion carbone et ESG orientée mid-market, à partir de ~250$/mois.",
-    "shortDescriptionEn": "Carbon and ESG management platform for the mid-market, from ~$250/month.",
+    "shortDescription": "Plateforme de données carbone et ESG pour les entreprises qui doivent publier un reporting.",
+    "shortDescriptionEn": "Carbon and ESG data platform for companies that have to report.",
     "pricing": {
-      "free": "",
-      "paid": "À partir de ~250$/mois (fonctionnalités limitées), niveaux supérieurs sur devis"
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "Prix non public, sur devis après une démo."
     },
     "pricingEn": {
-      "free": "",
-      "paid": "From ~$250/mo (limited features), higher tiers custom quote"
+      "free": "No free plan shown.",
+      "paid": "Price not public, quoted after a demo."
     },
-    "defaultMonthlyPrice": 250,
-    "compareMonthlyPrice": 250,
+    "compareMonthlyPrice": 0,
+    "priceUndisclosed": true,
     "affiliateLink": "https://sweep.net",
     "ogImageUrl": "https://www.sweep.net/_astro/og_image_social_ZQPNrx.webp",
     "logo": "https://logo.clearbit.com/sweep.net",
@@ -44912,9 +44961,9 @@
       "consulting"
     ],
     "relevantFor": [
-      "PME/ETI",
-      "Directeurs financiers",
-      "CFOs"
+      "Responsables RSE",
+      "ETI et grandes entreprises",
+      "Directions financières"
     ],
     "prescription_quality": "silence",
     "personas": [
@@ -45887,11 +45936,11 @@
     "shortDescriptionEn": "Thinkific hosts and sells online courses with built-in ecommerce and community features, starting at $54/month after a 30-day trial.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 40 $/mois, plan Basic."
+      "paid": "Dès 40 $/mois en paiement annuel, plan Basic."
     },
     "pricingEn": {
       "free": "No permanent free plan, 30-day trial.",
-      "paid": "From $40/mo, Basic plan."
+      "paid": "From $40/mo billed annually, Basic plan."
     },
     "defaultMonthlyPrice": 34.35,
     "compareMonthlyPrice": 34.35,
@@ -46344,15 +46393,15 @@
     "slug": "timber",
     "name": "Timber",
     "categoryId": "nocode-web",
-    "shortDescription": "Framework WordPress avec Twig pour séparer logique PHP et templates.",
-    "shortDescriptionEn": "WordPress framework using Twig to separate PHP logic and templates.",
+    "shortDescription": "Bibliothèque WordPress open source pour écrire ses thèmes avec des templates Twig.",
+    "shortDescriptionEn": "Open source WordPress library for writing themes with Twig templates.",
     "pricing": {
-      "free": "Gratuit ou open source selon usage",
-      "paid": "Options payantes possibles selon hébergement, équipe ou volume"
+      "free": "Gratuit et open source.",
+      "paid": "Pas d'offre payante obligatoire."
     },
     "pricingEn": {
-      "free": "Free or open source depending on usage",
-      "paid": "Paid options may apply depending on hosting, team, or volume"
+      "free": "Free and open source.",
+      "paid": "No paid plan required."
     },
     "websiteUrl": "https://timber.github.io/docs/",
     "ogImageUrl": "https://tooltrim.com/og-screenshots/timber.jpg",
@@ -46365,9 +46414,9 @@
       "dev-freelance"
     ],
     "relevantFor": [
-      "Développeurs Python",
-      "DevOps engineers",
-      "SREs"
+      "Développeurs WordPress",
+      "Intégrateurs",
+      "Agences web"
     ],
     "prescription_quality": "contextual",
     "personas": [
@@ -46427,11 +46476,11 @@
     "shortDescriptionEn": "TimeCamp is time-tracking software with a free plan for unlimited users and projects, and paid plans from $3.99/user/month for billing and attendance.",
     "pricing": {
       "free": "Plan gratuit : Utilisateurs et projets illimités, feuilles de temps, apps web/bureau/mobile et authentification à deux facteurs, gratuit pour toujours ; l'AI Time Tracker est facturé séparément à l'usage de tokens.",
-      "paid": "Dès 3,99 $/mois, plan Starter."
+      "paid": "Dès 3,99 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "Free plan: Unlimited users and unlimited projects, timesheets, web/desktop/mobile apps and two-factor authentication, free forever; the AI Time Tracker is billed separately by token usage.",
-      "paid": "From $3.99/mo, Starter plan."
+      "paid": "From $3.99/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 3.43,
     "compareMonthlyPrice": 3.43,
@@ -46523,11 +46572,11 @@
     "shortDescriptionEn": "A freemium time tracking tool with manual and real-time timers, team reporting, and billable rates, free for a limited team size, paid from $6/month.",
     "pricing": {
       "free": "Plan gratuit : Gratuit à vie pour un nombre limité d'utilisateurs, avec chronomètres manuels/temps réel, intégrations calendrier et indicateurs personnels.",
-      "paid": "Dès 6 $/mois, plan Starter."
+      "paid": "Dès 6 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "Free plan: Free forever for a limited number of users, with manual/real-time timers, calendar integrations, and personal-level insights.",
-      "paid": "From $6/mo, Starter plan."
+      "paid": "From $6/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 5.15,
     "compareMonthlyPrice": 5.15,
@@ -46659,11 +46708,11 @@
     "shortDescriptionEn": "Topaz Gigapixel AI is a subscription app for AI-powered image upscaling up to 16x, with unlimited local and cloud rendering and a Photoshop/Lightroom plugin.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 12,42 $/mois, plan Personal."
+      "paid": "Dès 12,42 $/mois en paiement annuel, plan Personal."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $12.42/mo, Personal plan."
+      "paid": "From $12.42/mo billed annually, Personal plan."
     },
     "defaultMonthlyPrice": 10.67,
     "compareMonthlyPrice": 10.67,
@@ -46723,11 +46772,11 @@
     "shortDescriptionEn": "A desktop app for AI photo upscaling, denoising, sharpening and lighting correction, with cloud features capped by monthly credits.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 16,58 $/mois, plan Photo (annual)."
+      "paid": "Dès 16,58 $/mois en paiement annuel, plan Photo (annual)."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $16.58/mo, Photo (annual) plan."
+      "paid": "From $16.58/mo billed annually, Photo (annual) plan."
     },
     "defaultMonthlyPrice": 14.24,
     "compareMonthlyPrice": 14.24,
@@ -46805,11 +46854,11 @@
     "shortDescriptionEn": "Desktop software (Mac/Windows) for AI video enhancement: upscaling, denoising, interpolation, and stabilization.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 25 $/mois, plan Personal."
+      "paid": "Dès 25 $/mois en paiement annuel, plan Personal."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $25/mo, Personal plan."
+      "paid": "From $25/mo billed annually, Personal plan."
     },
     "defaultMonthlyPrice": 21.47,
     "compareMonthlyPrice": 21.47,
@@ -46920,11 +46969,11 @@
     "shortDescriptionEn": "Real-time charting and technical analysis platform for stocks, crypto and forex, with a capped free plan and five paid tiers.",
     "pricing": {
       "free": "Plan gratuit : 1 chart per tab, 2 indicators per chart, 5,000 historical bars, 3 price alerts.",
-      "paid": "Dès 12,95 €/mois, plan Essential."
+      "paid": "Dès 12,95 €/mois en paiement annuel, plan Essential."
     },
     "pricingEn": {
       "free": "Free plan: 1 chart per tab, 2 indicators per chart, 5,000 historical bars, 3 price alerts.",
-      "paid": "From €12.95/mo, Essential plan."
+      "paid": "From €12.95/mo billed annually, Essential plan."
     },
     "defaultMonthlyPrice": 12.95,
     "compareMonthlyPrice": 12.95,
@@ -47167,11 +47216,11 @@
     "shortDescriptionEn": "Visual Kanban board tool with cards, lists, Power-Ups and built-in automation for lightweight project tracking.",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 10 collaborateurs et 10 tableaux par Workspace, cartes illimitées, 250 exécutions de commandes Workspace par mois, 10 Mo par fichier.",
-      "paid": "Dès 5 $/mois, plan Standard."
+      "paid": "Dès 5 $/mois en paiement annuel, plan Standard."
     },
     "pricingEn": {
       "free": "Free plan: Up to 10 collaborators and 10 boards per Workspace, unlimited cards, 250 Workspace command runs/month, 10 MB/file storage.",
-      "paid": "From $5/mo, Standard plan."
+      "paid": "From $5/mo billed annually, Standard plan."
     },
     "defaultMonthlyPrice": 4.29,
     "compareMonthlyPrice": 4.29,
@@ -47425,11 +47474,11 @@
     "shortDescriptionEn": "A YouTube toolkit that helps creators optimize titles, tags and thumbnails, track channel analytics and plan content to grow views and subscribers.",
     "pricing": {
       "free": "Plan gratuit : Outils de base pour vidéos et miniatures, avec un accès limité à des fonctions comme Next Video Ideas.",
-      "paid": "Dès 3,99 $/mois, plan Pro."
+      "paid": "Dès 3,99 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: Basic video and thumbnail tools with limited access to features like Next Video Ideas.",
-      "paid": "From $3.99/mo, Pro plan."
+      "paid": "From $3.99/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 3.43,
     "compareMonthlyPrice": 3.43,
@@ -47486,11 +47535,11 @@
     "shortDescriptionEn": "TubeBuddy is a browser extension for YouTube creators that handles keyword research, tag optimization and A/B testing of titles and thumbnails.",
     "pricing": {
       "free": "Plan gratuit : Extension installable gratuitement avec outils vidéo/miniature de base et optimisation basique des titres et tags, sans carte bancaire requise.",
-      "paid": "Dès 3,99 $/mois, plan Pro."
+      "paid": "Dès 3,99 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: Free browser extension install with basic video/thumbnail tools and basic title and tag optimization; no credit card required to start.",
-      "paid": "From $3.99/mo, Pro plan."
+      "paid": "From $3.99/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 3.43,
     "compareMonthlyPrice": 3.43,
@@ -47580,11 +47629,11 @@
     "shortDescriptionEn": "Twinmotion turns 3D models from SketchUp, Revit or Blender into real-time photorealistic renders, free for companies under $1M revenue.",
     "pricing": {
       "free": "Plan gratuit : Gratuit pour les entreprises de moins d'1 M$ de chiffre d'affaires annuel, pour les étudiants, enseignants et amateurs ; les exports ne sont pas plafonnés à 2K de résolution mais Twinmotion Cloud n'est pas inclus.",
-      "paid": "Dès 37 $/mois, plan Commercial seat (revenue over $1M or Twinmotion Cloud needed)."
+      "paid": "Dès 37 $/mois en paiement annuel, plan Commercial seat (revenue over $1M or Twinmotion Cloud needed)."
     },
     "pricingEn": {
       "free": "Free plan: Free for companies with under $1M annual revenue, for students, educators and hobbyists; exports are not capped at 2K resolution but Twinmotion Cloud is not included.",
-      "paid": "From $37/mo, Commercial seat (revenue over $1M or Twinmotion Cloud needed) plan."
+      "paid": "From $37/mo billed annually, Commercial seat (revenue over $1M or Twinmotion Cloud needed) plan."
     },
     "defaultMonthlyPrice": 31.77,
     "compareMonthlyPrice": 31.77,
@@ -47773,11 +47822,11 @@
     "shortDescriptionEn": "Interactive, conversational form and survey builder with conditional logic, free up to 100 responses a month.",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 100 réponses par mois, 1 utilisateur, formulaires et questions illimités avec une personnalisation de base",
-      "paid": "Dès 28 $/mois, plan Basic."
+      "paid": "Dès 28 $/mois en paiement annuel, plan Basic."
     },
     "pricingEn": {
       "free": "Free plan: Up to 100 responses per month, 1 user, unlimited forms and questions with basic customization",
-      "paid": "From $28/mo, Basic plan."
+      "paid": "From $28/mo billed annually, Basic plan."
     },
     "defaultMonthlyPrice": 24.04,
     "compareMonthlyPrice": 24.04,
@@ -47831,11 +47880,11 @@
     "shortDescriptionEn": "Typefully is a distraction-free editor for writing, scheduling and cross-posting X, LinkedIn and other social content.",
     "pricing": {
       "free": "Plan gratuit : 10 publications par mois, 1 social set, 1 utilisateur, uploads de médias limités.",
-      "paid": "Dès 8,25 $/mois, plan Creator."
+      "paid": "Dès 8,25 $/mois en paiement annuel, plan Creator."
     },
     "pricingEn": {
       "free": "Free plan: 10 posts per month, 1 social set, 1 user, limited media uploads.",
-      "paid": "From $8.25/mo, Creator plan."
+      "paid": "From $8.25/mo billed annually, Creator plan."
     },
     "defaultMonthlyPrice": 7.08,
     "compareMonthlyPrice": 7.08,
@@ -47942,15 +47991,15 @@
     "slug": "typotab",
     "name": "TypoTab",
     "categoryId": "ai-general",
-    "shortDescription": "Extension Chrome : assistant IA de rédaction dans chaque onglet.",
-    "shortDescriptionEn": "Chrome extension: AI writing assistant in every tab.",
+    "shortDescription": "Assistant d'écriture IA dans la barre des menus du Mac, utilisable dans toutes tes applis.",
+    "shortDescriptionEn": "AI writing assistant in the Mac menu bar, usable in all your apps.",
     "pricing": {
-      "free": "Gratuit avec fonctionnalités de base",
-      "paid": "6£/mois ou 4£/mois facturé annuellement"
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "6 £/mois, ou 4 £/mois en paiement annuel."
     },
     "pricingEn": {
-      "free": "Free with basic AI features",
-      "paid": "Monthly £6/mo · Annual £4/mo billed yearly"
+      "free": "No free plan shown.",
+      "paid": "£6/mo, or £4/mo billed annually."
     },
     "defaultMonthlyPrice": 5.52,
     "compareMonthlyPrice": 5.52,
@@ -47994,11 +48043,11 @@
     "shortDescriptionEn": "Udio generates complete AI songs with vocals from text prompts, with a credit-limited free tier and paid plans from $10/month.",
     "pricing": {
       "free": "Plan gratuit : 100 crédits par mois, environ 1 à 3 morceaux par jour.",
-      "paid": "Dès 8 $/mois, plan Standard."
+      "paid": "Dès 8 $/mois en paiement annuel, plan Standard."
     },
     "pricingEn": {
       "free": "Free plan: 100 credits/month, roughly 1-3 songs per day.",
-      "paid": "From $8/mo, Standard plan."
+      "paid": "From $8/mo billed annually, Standard plan."
     },
     "defaultMonthlyPrice": 6.87,
     "compareMonthlyPrice": 6.87,
@@ -48091,11 +48140,11 @@
     "shortDescriptionEn": "Unbounce is a landing page builder with drag-and-drop design, AI copywriting and A/B testing, priced by monthly visitor cap.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 74 $/mois, plan Build."
+      "paid": "Dès 74 $/mois en paiement annuel, plan Build."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $74/mo, Build plan."
+      "paid": "From $74/mo billed annually, Build plan."
     },
     "defaultMonthlyPrice": 63.55,
     "compareMonthlyPrice": 63.55,
@@ -48247,11 +48296,11 @@
     "shortDescriptionEn": "Unity is a real-time engine for building games and interactive 3D/AR/VR apps, free until a project crosses a revenue or funding threshold.",
     "pricing": {
       "free": "Plan gratuit : Unity Personal : gratuit pour les particuliers, créateurs individuels et petites équipes sous 200 000 $ de revenus ou de financement sur les 12 derniers mois ; publication web, bureau, AR/VR et mobile ; 1 000 crédits IA mensuels.",
-      "paid": "Dès 192,50 $/mois, plan Unity Pro."
+      "paid": "Dès 192,50 $/mois en paiement annuel, plan Unity Pro."
     },
     "pricingEn": {
       "free": "Free plan: Unity Personal: free for hobbyists, individuals and small teams with under $200K revenue/funding in the prior 12 months; publish to web, desktop, AR/VR and mobile; 1,000 monthly AI credits.",
-      "paid": "From $192.50/mo, Unity Pro plan."
+      "paid": "From $192.50/mo billed annually, Unity Pro plan."
     },
     "defaultMonthlyPrice": 165.31,
     "compareMonthlyPrice": 165.31,
@@ -48960,11 +49009,11 @@
     "shortDescriptionEn": "YouTube keyword research and AI-generated titles, descriptions and thumbnails, plus competitor analytics beyond YouTube Studio, via a free or paid browser extension.",
     "pricing": {
       "free": "Plan gratuit : 150 crédits IA par mois ; statistiques YouTube essentielles via l'extension navigateur",
-      "paid": "Dès 16,58 €/mois, plan Boost."
+      "paid": "Dès 16,58 €/mois en paiement annuel, plan Boost."
     },
     "pricingEn": {
       "free": "Free plan: 150 AI credits per month; core YouTube analytics via browser extension",
-      "paid": "From €16.58/mo, Boost plan."
+      "paid": "From €16.58/mo billed annually, Boost plan."
     },
     "defaultMonthlyPrice": 16.58,
     "compareMonthlyPrice": 16.58,
@@ -49896,11 +49945,11 @@
     "shortDescriptionEn": "Send large files by link, no account needed. Free tier capped since 2024.",
     "pricing": {
       "free": "Plan gratuit : 3 Go par transfert, plafonné à 10 transferts sur une période glissante de 30 jours, liens valables 3 jours, usage individuel non commercial uniquement, publicités affichées",
-      "paid": "Dès 7 €/mois, plan Starter."
+      "paid": "Dès 7 €/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "Free plan: 3 GB per transfer, capped at 10 transfers per rolling 30 days, links valid 3 days, individual non-commercial use only, ads shown",
-      "paid": "From €7/mo, Starter plan."
+      "paid": "From €7/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 7,
     "compareMonthlyPrice": 7,
@@ -49950,10 +49999,22 @@
     "shortDescription": "Synchronisation no-code entre Webflow, Airtable, Notion et bases de données.",
     "shortDescriptionEn": "No-code sync between Webflow, Airtable, Notion, and databases.",
     "pricing": {
-      "free": "Essai ou plan gratuit selon usage",
-      "paid": "À partir de 39€/mois environ"
+      "free": "Pas de plan gratuit pour la synchronisation, essai de 7 jours. Le produit Workflows a un plan gratuit.",
+      "paid": "Dès 20 $/mois sans engagement, plan Starter (5 000 enregistrements)."
     },
-    "defaultMonthlyPrice": 39,
+    "pricingEn": {
+      "free": "No free plan for Sync, 7-day trial. The Workflows product has a free plan.",
+      "paid": "From $20/mo billed monthly, Starter plan (5,000 records)."
+    },
+    "defaultMonthlyPrice": 17.18,
+    "compareMonthlyPrice": 17.18,
+    "nativePrices": [
+      {
+        "amount": 20,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
     "websiteUrl": "https://www.whalesync.com",
     "ogImageUrl": "https://cdn.prod.website-files.com/6683792e42237a5f054af942/68a7936c224c6e9781e20342_generic-og.png",
     "substitution_cluster_v2": "automation-orchestration",
@@ -50462,11 +50523,11 @@
     "shortDescriptionEn": "Open-source content management system, self-hosted for free or as a hosted WordPress.com plan starting at $4/month billed annually.",
     "pricing": {
       "free": "Plan gratuit : Le logiciel WordPress.org lui-même est gratuit et open source (auto-hebergement, hebergement a payer separement). Le plan gratuit WordPress.com donne un sous-domaine wordpress.com, 1 Go de stockage, pages/articles illimites, pas de domaine personnalise, pas d'acces aux extensions, statistiques basiques sur 7 jours.",
-      "paid": "Dès 4 $/mois, plan Personal (WordPress.com)."
+      "paid": "Dès 4 $/mois en paiement annuel, plan Personal (WordPress.com)."
     },
     "pricingEn": {
       "free": "Free plan: WordPress.org software itself is free and open source (self-hosted, requires separate hosting). WordPress.com free plan gives a wordpress.com subdomain, 1 GB storage, unlimited pages/posts, no custom domain, no plugin access, basic 7-day analytics.",
-      "paid": "From $4/mo, Personal (WordPress.com) plan."
+      "paid": "From $4/mo billed annually, Personal (WordPress.com) plan."
     },
     "defaultMonthlyPrice": 3.43,
     "compareMonthlyPrice": 3.43,
@@ -50523,11 +50584,11 @@
     "shortDescriptionEn": "Hosted blogging and website platform built on WordPress, with a free tier and paid plans adding a custom domain, plugins and e-commerce.",
     "pricing": {
       "free": "Plan gratuit : 1 Go de stockage, sous-domaine WordPress.com uniquement, pages et articles illimités, statistiques basiques sur 7 jours, aucun plugin ni domaine personnalisé, publicités affichées aux visiteurs.",
-      "paid": "Dès 4 $/mois, plan Personal."
+      "paid": "Dès 4 $/mois en paiement annuel, plan Personal."
     },
     "pricingEn": {
       "free": "Free plan: 1 GB storage, WordPress.com subdomain only, unlimited pages/posts, basic 7-day stats, no plugins or custom domain, ads shown to visitors.",
-      "paid": "From $4/mo, Personal plan."
+      "paid": "From $4/mo billed annually, Personal plan."
     },
     "defaultMonthlyPrice": 3.43,
     "compareMonthlyPrice": 3.43,
@@ -50583,11 +50644,11 @@
     "shortDescriptionEn": "Workable combines an applicant tracking system with HR tools: AI sourcing, hiring pipelines, onboarding and time-off management for small companies.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 15 jours.",
-      "paid": "Dès 299 $/mois, plan Standard."
+      "paid": "Dès 299 $/mois en paiement annuel, plan Standard."
     },
     "pricingEn": {
       "free": "No permanent free plan, 15-day trial.",
-      "paid": "From $299/mo, Standard plan."
+      "paid": "From $299/mo billed annually, Standard plan."
     },
     "defaultMonthlyPrice": 256.76,
     "compareMonthlyPrice": 256.76,
@@ -50631,13 +50692,18 @@
     "slug": "workday",
     "name": "Workday",
     "categoryId": "finance",
-    "shortDescription": "HCM et finance cloud pour grandes entreprises.",
-    "shortDescriptionEn": "Cloud HCM and finance for large enterprises.",
+    "shortDescription": "Logiciel RH et finance pour les grandes entreprises.",
+    "shortDescriptionEn": "HR and finance software for large companies.",
     "pricing": {
-      "free": "Aucun plan gratuit",
-      "paid": "Sur devis (à partir de 99$/utilisateur/mois)"
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "Prix non public, sur devis."
     },
-    "defaultMonthlyPrice": 99,
+    "pricingEn": {
+      "free": "No free plan shown.",
+      "paid": "Price not public, custom quote."
+    },
+    "compareMonthlyPrice": 0,
+    "priceUndisclosed": true,
     "websiteUrl": "https://www.workday.com",
     "tool_type": "core",
     "substitution_cluster_v2": "hris-payroll",
@@ -51011,17 +51077,17 @@
     "shortDescriptionEn": "Cloud accounting software for invoicing, bank reconciliation and bookkeeping, with a 30-day trial and no free plan.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 25 $/mois, plan Early."
+      "paid": "Dès 27 $/mois, plan Early."
     },
     "pricingEn": {
       "free": "No permanent free plan, 30-day trial.",
-      "paid": "From $25/mo, Early plan."
+      "paid": "From $27/mo, Early plan."
     },
-    "defaultMonthlyPrice": 21.47,
-    "compareMonthlyPrice": 21.47,
+    "defaultMonthlyPrice": 23.19,
+    "compareMonthlyPrice": 23.19,
     "nativePrices": [
       {
-        "amount": 25,
+        "amount": 27,
         "currency": "USD",
         "period": "monthly"
       }
@@ -51117,11 +51183,11 @@
     "shortDescriptionEn": "A Typeform-style form builder with conditional logic, e-signatures and Stripe payments, with a genuinely free unlimited-response plan.",
     "pricing": {
       "free": "Plan gratuit : Formulaires et réponses illimités pour un utilisateur, sous réserve d'une politique d'usage raisonnable ; téléversements plafonnés à 10 Mo.",
-      "paid": "Dès 20 $/mois, plan Pro."
+      "paid": "Dès 20 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: Unlimited forms and responses for one user, subject to fair-use limits; file uploads capped at 10MB.",
-      "paid": "From $20/mo, Pro plan."
+      "paid": "From $20/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 17.17,
     "compareMonthlyPrice": 17.17,
@@ -51178,11 +51244,11 @@
     "shortDescriptionEn": "Electronic signature for quotes, contracts and engagement letters, with identity verification for higher-trust documents.",
     "pricing": {
       "free": "Plan gratuit : 2 demandes de signature par mois, 1 utilisateur",
-      "paid": "Dès 9 €/mois, plan One."
+      "paid": "Dès 9 €/mois en paiement annuel, plan One."
     },
     "pricingEn": {
       "free": "Free plan: 2 signature requests per month, 1 user",
-      "paid": "From €9/mo, One plan."
+      "paid": "From €9/mo billed annually, One plan."
     },
     "defaultMonthlyPrice": 9,
     "compareMonthlyPrice": 9,
@@ -51419,11 +51485,11 @@
     "shortDescriptionEn": "ZBrush is Maxon's professional digital sculpting software for characters, creatures and hard-surface models, sold only as a subscription from $54/month or $35.90/month billed annually.",
     "pricing": {
       "free": "Plan gratuit : Offre gratuite de ZBrush pour iPad : 28 brosses, Dynamesh/SculptrisPro/ZSpheres/ZRemesher limités, maximum 20 millions de polygones par maillage. Pas de version bureau gratuite.",
-      "paid": "Dès 35,90 $/mois, plan ZBrush (desktop + iPad)."
+      "paid": "Dès 35,90 $/mois en paiement annuel, plan ZBrush (desktop + iPad)."
     },
     "pricingEn": {
       "free": "Free plan: ZBrush for iPad free tier: 28 brushes, limited Dynamesh/SculptrisPro/ZSpheres/ZRemesher, max 20 million polygons per mesh. No free desktop version.",
-      "paid": "From $35.90/mo, ZBrush (desktop + iPad) plan."
+      "paid": "From $35.90/mo billed annually, ZBrush (desktop + iPad) plan."
     },
     "defaultMonthlyPrice": 30.83,
     "compareMonthlyPrice": 30.83,
@@ -51625,11 +51691,11 @@
     "shortDescriptionEn": "Omnichannel customer support platform (email, chat, social, phone) with AI-assisted triage, starting from email-only ticketing.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 19 $/mois, plan Support Team."
+      "paid": "Dès 19 $/mois en paiement annuel, plan Support Team."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $19/mo, Support Team plan."
+      "paid": "From $19/mo billed annually, Support Team plan."
     },
     "defaultMonthlyPrice": 16.32,
     "compareMonthlyPrice": 16.32,
@@ -51729,11 +51795,11 @@
     "shortDescriptionEn": "Bundle of 50+ Zoho business apps under one subscription, priced per employee or per flexible user, with no free plan.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 90 $/mois, plan Flexible Users."
+      "paid": "Dès 90 $/mois en paiement annuel, plan Flexible Users."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $90/mo, Flexible Users plan."
+      "paid": "From $90/mo billed annually, Flexible Users plan."
     },
     "defaultMonthlyPrice": 77.29,
     "compareMonthlyPrice": 77.29,
@@ -51787,11 +51853,11 @@
     "shortDescriptionEn": "Video conferencing platform with cloud recording, whiteboards, and AI meeting summaries, free up to 40 minutes per group meeting.",
     "pricing": {
       "free": "Plan gratuit : Limite de 40 minutes par réunion, jusqu'à 100 participants, pas de stockage cloud, fonctions IA limitées (3 résumés/mois, 20 requêtes IA/mois)",
-      "paid": "Dès 14,16 $/mois, plan Pro."
+      "paid": "Dès 14,16 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: 40-minute limit per meeting, up to 100 participants, no cloud storage, limited AI features (3 summaries/month, 20 AI queries/month)",
-      "paid": "From $14.16/mo, Pro plan."
+      "paid": "From $14.16/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 12.16,
     "compareMonthlyPrice": 12.16,
@@ -51872,11 +51938,11 @@
     "shortDescriptionEn": "Paid Zoom plan removing the 40-minute meeting cap, with cloud recording, AI summaries and unlimited clips.",
     "pricing": {
       "free": "Plan gratuit : Réunions limitées à 40 minutes, 100 participants, 3 résumés de réunion IA par mois, 20 requêtes IA par mois, 3 tableaux blancs",
-      "paid": "Dès 14,16 $/mois, plan Pro."
+      "paid": "Dès 14,16 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: 40-minute meeting limit, 100 participants, 3 AI meeting summaries/month, 20 AI queries/month, 3 whiteboards",
-      "paid": "From $14.16/mo, Pro plan."
+      "paid": "From $14.16/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 12.16,
     "compareMonthlyPrice": 12.16,
@@ -51931,11 +51997,11 @@
     "shortDescriptionEn": "Free, open-source reference manager with 300 MB of storage; paid storage tiers start at $20/year for 2 GB.",
     "pricing": {
       "free": "Plan gratuit : 300 Mo de stockage de fichiers pour PDF, images, captures et pieces jointes ; les metadonnees de bibliotheque, notes, tags et collections se synchronisent gratuitement et sans limite quel que soit le palier de stockage de fichiers.",
-      "paid": "Dès 1,67 $/mois, plan 2 GB."
+      "paid": "Dès 1,67 $/mois en paiement annuel, plan 2 GB."
     },
     "pricingEn": {
       "free": "Free plan: 300 MB of file storage for PDFs, images, snapshots and attachments; library metadata, notes, tags and collections sync free and unlimited regardless of file storage tier.",
-      "paid": "From $1.67/mo, 2 GB plan."
+      "paid": "From $1.67/mo billed annually, 2 GB plan."
     },
     "defaultMonthlyPrice": 1.43,
     "compareMonthlyPrice": 1.43,
@@ -52634,11 +52700,11 @@
     "shortDescriptionEn": "French CRM with prospect enrichment and ICP search, flat pricing with no credit system.",
     "pricing": {
       "free": "Pas de plan gratuit permanent ; essai 7 jours sans carte, limité à 10 utilisateurs et 100 contacts/sociétés/deals",
-      "paid": "Charik 17 à 25 €HT/utilisateur/mois, Charik Pro 58 €HT/utilisateur/mois (engagement annuel), Charik Entreprise à partir de 460 €HT/mois (10+ utilisateurs, sur devis)"
+      "paid": "Charik 17 à 25 €HT/utilisateur/mois, Charik Pro 58 €HT/utilisateur/mois (engagement annuel), Charik Entreprise 490 €HT/mois pour 10 utilisateurs"
     },
     "pricingEn": {
       "free": "No permanent free plan; 7-day trial with no card, limited to 10 users and 100 contacts/companies/deals",
-      "paid": "Charik €17 to €25 excl. VAT/user/month, Charik Pro €58 excl. VAT/user/month (annual commitment), Charik Entreprise from €460 excl. VAT/month (10+ users, custom quote)"
+      "paid": "Charik €17 to €25 excl. VAT/user/month, Charik Pro €58 excl. VAT/user/month (annual commitment), Charik Entreprise €490 excl. VAT/month for 10 users"
     },
     "defaultMonthlyPrice": 17,
     "compareMonthlyPrice": 17,
