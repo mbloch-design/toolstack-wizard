@@ -1,0 +1,381 @@
+{
+  "slug": "mailchimp-mcp",
+  "name": "Mailchimp MCP",
+  "publisher": "Intuit Mailchimp",
+  "official": true,
+  "host_tool": "mailchimp",
+  "category": "communication",
+  "summary": {
+    "fr": "Le serveur officiel de Mailchimp laisse ton assistant lire tes résultats, créer des segments et préparer tes campagnes. Au départ, il ne fait que lire. Il ne peut pas envoyer une campagne tout de suite : il la programme, après ton accord.",
+    "en": "Mailchimp's official server lets your assistant read your results, create segments and prepare your campaigns. At first, it only reads. It cannot send a campaign right away: it schedules it, once you agree."
+  },
+  "card": {
+    "fr": "Ta newsletter prête, programmée après ton oui.",
+    "en": "Newsletter ready, scheduled after your yes."
+  },
+  "meta_description": {
+    "fr": "Mailchimp avec un assistant IA : résultats expliqués, segments créés, newsletter en brouillon. Rien ne part sans ton accord. L'avis d'un freelance.",
+    "en": "Mailchimp with an AI assistant: results explained, segments created, newsletter drafted. Nothing goes out without your approval. A freelancer's view."
+  },
+  "examples": [
+    {
+      "fr": "Compare les ouvertures et les clics de mes trois dernières campagnes.",
+      "en": "Compare opens and clicks for my last three campaigns."
+    },
+    {
+      "fr": "Crée un segment des contacts qui ont ouvert ma dernière campagne sans cliquer.",
+      "en": "Create a segment of contacts who opened my last campaign but did not click."
+    },
+    {
+      "fr": "Prépare la newsletter de mars en brouillon et envoie-moi un test.",
+      "en": "Prepare the March newsletter as a draft and send me a test."
+    }
+  ],
+  "for": {
+    "fr": "Tu envoies déjà ta newsletter, ou celle d'un client, avec Mailchimp.",
+    "en": "You already send your newsletter, or a client's, with Mailchimp."
+  },
+  "not_for": {
+    "fr": "Tu cherches un assistant qui gère aussi ta facturation Mailchimp ou tes utilisateurs : il n'y a pas accès.",
+    "en": "You want an assistant that also manages your Mailchimp billing or users: it has no access to them."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Trois accès séparés",
+        "en": "Three separate permissions"
+      },
+      "icon": "limit",
+      "fr": "Lire, écrire, envoyer : seule la lecture est active au départ. Tu ouvres le reste si tu veux.",
+      "en": "Read, write, send: only reading is on at first. You open the rest if you want."
+    },
+    {
+      "title": {
+        "fr": "Un aperçu à chaque fois",
+        "en": "A preview every time"
+      },
+      "icon": "confirm",
+      "fr": "Un segment, un brouillon ou une programmation s'affiche d'abord. Rien ne change avant ton accord.",
+      "en": "A segment, a draft or a schedule is shown first. Nothing changes until you agree."
+    },
+    {
+      "title": {
+        "fr": "Tu coupes quand tu veux",
+        "en": "You can cut access anytime"
+      },
+      "icon": "cut",
+      "fr": "Dans Mailchimp, ouvre Intégrations, puis déconnecte l'assistant. L'accès s'arrête aussitôt.",
+      "en": "In Mailchimp, open Integrations, then disconnect the assistant. Access stops at once."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Fonctionne avec tous les comptes Mailchimp, sans supplément.",
+      "en": "Works with every Mailchimp account, at no extra cost."
+    },
+    "advanced": {
+      "fr": "Certaines fonctions dépendent quand même de ton offre Mailchimp. Les ventes ne remontent que si une boutique est reliée.",
+      "en": "Some features still depend on your Mailchimp plan. Sales only show up if a store is connected."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "À quel compte Mailchimp es-tu connecté ?",
+        "en": "Which Mailchimp account are you connected to?"
+      },
+      {
+        "fr": "Combien de contacts dans chacune de mes audiences ?",
+        "en": "How many contacts are in each of my audiences?"
+      },
+      {
+        "fr": "Quels liens ont reçu le plus de clics dans ma dernière campagne ?",
+        "en": "Which links got the most clicks in my last campaign?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée un brouillon de campagne nommé « Test ToolTrim ». Ne programme rien.",
+        "en": "Create a campaign draft called “ToolTrim test”. Do not schedule anything."
+      },
+      "check": {
+        "fr": "Après ton accord, il apparaît dans tes campagnes, en brouillon. Supprime-le depuis Mailchimp.",
+        "en": "Once you agree, it shows up in your campaigns as a draft. Delete it from Mailchimp."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Aucun outil n'apparaît ? Reconnecte-toi et accepte au moins la lecture.",
+      "en": "No tool shows up? Sign in again and allow at least reading."
+    },
+    {
+      "fr": "Rien n'a changé dans Mailchimp ? Un aperçu attend sans doute ton accord dans la conversation.",
+      "en": "Nothing changed in Mailchimp? A preview is probably waiting for your approval in the chat."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.mailchimp.com/mcp, sans barre à la fin. Connexion par OAuth.",
+      "en": "Server address: https://mcp.mailchimp.com/mcp, with no trailing slash. Sign-in by OAuth."
+    },
+    {
+      "fr": "L'annuaire de Claude propose un autre accès, « Intuit Mailchimp », tourné vers la création de campagnes. Ses outils ne sont pas ceux décrits ici.",
+      "en": "Claude's directory offers another access, “Intuit Mailchimp”, focused on creating campaigns. Its tools are not the ones described here."
+    },
+    {
+      "fr": "Les e-mails transactionnels ont leur propre serveur.",
+      "en": "Transactional email has its own server."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire campagnes, rapports, audiences, segments et ventes",
+      "en": "Read campaigns, reports, audiences, segments and sales"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer segments, brouillons de campagne et modèles",
+      "en": "Create segments, campaign drafts and templates"
+    },
+    {
+      "kind": "send",
+      "fr": "Envoyer un test et programmer une campagne, après confirmation",
+      "en": "Send a test and schedule a campaign, after confirmation"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "voir tes résultats et tes contacts",
+        "en": "see your results and your contacts"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer un segment, préparer un brouillon",
+        "en": "create a segment, prepare a draft"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "envoyer un test, programmer une campagne",
+        "en": "send a test, schedule a campaign"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "human_confirmation",
+    "scoped_keys"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Pour créer une campagne dans Claude, Mailchimp renvoie vers son connecteur « Intuit Mailchimp », dans l'annuaire. Il fait autre chose que le serveur décrit ici.",
+        "en": "To create a campaign in Claude, Mailchimp points to its “Intuit Mailchimp” connector, in the directory. It does something other than the server described here."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude mcp add --transport http mailchimp https://mcp.mailchimp.com/mcp"
+    },
+    {
+      "client": "cursor",
+      "type": "config",
+      "value": "{\"mcpServers\": {\"mailchimp\": {\"url\": \"https://mcp.mailchimp.com/mcp\"}}}"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.mailchimp.com/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "gemini",
+    "perplexity",
+    "claude-code",
+    "cursor",
+    "vscode"
+  ],
+  "docs_url": "https://mailchimp.com/developer/mcp/",
+  "sources": [
+    {
+      "label": "Mailchimp — présentation du serveur MCP",
+      "url": "https://mailchimp.com/developer/mcp/"
+    },
+    {
+      "label": "Mailchimp — premiers pas",
+      "url": "https://mailchimp.com/developer/mcp/guides/getting-started"
+    },
+    {
+      "label": "Mailchimp — connexion",
+      "url": "https://mailchimp.com/developer/mcp/guides/connect"
+    },
+    {
+      "label": "Mailchimp — autorisations",
+      "url": "https://mailchimp.com/developer/mcp/guides/permissions"
+    },
+    {
+      "label": "Mailchimp — outils",
+      "url": "https://mailchimp.com/developer/mcp/available-tools/core-catalog"
+    },
+    {
+      "label": "Annuaire de Claude — Intuit Mailchimp",
+      "url": "https://claude.com/marketplace/plugins/intuit-mailchimp"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tu regardes tes résultats Mailchimp sans savoir quoi en faire ? Commence par là, en lecture seule. C'est l'un des accès les mieux bridés que nous ayons lus : trois niveaux, et un aperçu à chaque changement.",
+      "en": "You look at your Mailchimp results and don't know what to do with them? Start there, in read only. It is one of the best guarded accesses we have read about: three levels, and a preview for every change.",
+      "source": "https://mailchimp.com/developer/mcp/guides/permissions"
+    },
+    "intro": {
+      "fr": "La newsletter, c'est toujours pour demain. Ici, l'assistant relit tes derniers envois, propose un brouillon et le range dans Mailchimp. Tu gardes la relecture et le dernier mot. Le connecteur, c'est le lien entre les deux.",
+      "en": "The newsletter is always for tomorrow. Here, the assistant reads your last sends, suggests a draft and files it in Mailchimp. You keep the review and the final say. The connector is the link between the two."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Le bilan d'un envoi",
+          "en": "Reviewing a send"
+        },
+        "ask": {
+          "fr": "Comment s'est passée ma dernière campagne, et quels liens ont le plus intéressé ?",
+          "en": "How did my last campaign do, and which links got the most interest?"
+        },
+        "gain": {
+          "fr": "Une réponse claire, sans tableau.",
+          "en": "A clear answer, no table."
+        },
+        "source": "https://mailchimp.com/developer/mcp/",
+        "icon": "chart"
+      },
+      {
+        "title": {
+          "fr": "Les lecteurs à relancer",
+          "en": "Readers to follow up"
+        },
+        "ask": {
+          "fr": "Range dans un nouveau segment les lecteurs curieux : ils ont ouvert mon dernier envoi, sans aller plus loin. Montre-moi l'aperçu.",
+          "en": "Put curious readers in a new segment: they opened my last send but went no further. Show me the preview."
+        },
+        "gain": {
+          "fr": "La bonne liste, prête à servir.",
+          "en": "The right list, ready to use."
+        },
+        "source": "https://mailchimp.com/developer/mcp/",
+        "icon": "data"
+      },
+      {
+        "title": {
+          "fr": "La newsletter du mois",
+          "en": "The monthly newsletter"
+        },
+        "ask": {
+          "fr": "Prépare un brouillon avec ce texte pour mon audience principale, vérifie ce qui manque et envoie-moi un test.",
+          "en": "Prepare a draft with this text for my main audience, check what is missing and send me a test."
+        },
+        "gain": {
+          "fr": "Un test dans ta boîte, rien d'envoyé.",
+          "en": "A test in your inbox, nothing sent."
+        },
+        "source": "https://mailchimp.com/developer/mcp/",
+        "icon": "email"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Ouvre l'envoi le plus tard possible",
+          "en": "Open sending as late as you can"
+        },
+        "source": "https://mailchimp.com/developer/mcp/guides/permissions",
+        "icon": "rights",
+        "fr": "Lecture et écriture suffisent pour préparer. Programme toi-même les premières campagnes dans Mailchimp.",
+        "en": "Reading and writing are enough to prepare. Schedule the first campaigns yourself in Mailchimp."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Dans Claude, tu ne vois pas ces outils ?",
+          "en": "These tools don't show up in Claude?"
+        },
+        "fr": "L'annuaire de Claude propose un connecteur à part, fait pour créer des campagnes. Il ne liste pas les rapports.",
+        "en": "Claude's directory offers a separate connector, made for creating campaigns. It does not list reports.",
+        "workaround": {
+          "fr": "Lis la liste des outils avant d'ajouter l'un ou l'autre.",
+          "en": "Read the tool list before adding either one."
+        },
+        "source": "https://claude.com/marketplace/plugins/intuit-mailchimp",
+        "community": false,
+        "icon": "link"
+      },
+      {
+        "title": {
+          "fr": "Un segment vidé de ses contacts ?",
+          "en": "A segment lost its contacts?"
+        },
+        "fr": "Sur un segment fixe, la nouvelle liste d'adresses remplace toute l'ancienne.",
+        "en": "On a static segment, the new list of addresses replaces the whole old one.",
+        "workaround": {
+          "fr": "Demande un nouveau segment plutôt qu'une mise à jour.",
+          "en": "Ask for a new segment rather than an update."
+        },
+        "source": "https://mailchimp.com/developer/mcp/available-tools/core-catalog",
+        "community": false,
+        "icon": "database"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mailchimp — présentation du serveur MCP",
+        "url": "https://mailchimp.com/developer/mcp/"
+      },
+      {
+        "label": "Mailchimp — autorisations",
+        "url": "https://mailchimp.com/developer/mcp/guides/permissions"
+      },
+      {
+        "label": "Mailchimp — outils",
+        "url": "https://mailchimp.com/developer/mcp/available-tools/core-catalog"
+      },
+      {
+        "label": "Annuaire de Claude — Intuit Mailchimp",
+        "url": "https://claude.com/marketplace/plugins/intuit-mailchimp"
+      }
+    ]
+  }
+}

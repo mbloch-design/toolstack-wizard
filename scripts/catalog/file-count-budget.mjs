@@ -3,7 +3,15 @@
 // The 2026-12-26 LocalDMS release adds 13 generated files (routes/CSS).
 // Allow up to 16 files per additional distinct entry, but never let
 // deleted entries or malformed records increase the baseline allowance.
-export function catalogueFileBudget(tools) {
+// The 2026-12-26 agents batches: an MCP or skill sheet writes its FR and EN
+// pages plus, for a skill, its SKILL.md; a guide writes FR, EN and at most one
+// CSS variant. Same rule as the tools: growth above the baseline is allowed,
+// a deletion never raises the ceiling. Measured: +31 files for 9 sheets and 2 guides.
+const SHEETS_BASELINE = 100;
+const GUIDES_BASELINE = 10;
+const FILES_PER_PAGE_PAIR = 3;
+
+export function catalogueFileBudget(tools, { sheets = SHEETS_BASELINE, guides = GUIDES_BASELINE } = {}) {
   if (!Array.isArray(tools)) throw new TypeError("Tool catalogue must be an array");
   const slugs = new Set(tools.map((tool) => {
     if (typeof tool?.slug !== "string" || tool.slug.trim() === "") {
@@ -11,5 +19,6 @@ export function catalogueFileBudget(tools) {
     }
     return tool.slug;
   }));
-  return 15_956 + Math.max(0, slugs.size - 1_384) * 16;
+  return 15_956 + Math.max(0, slugs.size - 1_384) * 16
+    + (Math.max(0, sheets - SHEETS_BASELINE) + Math.max(0, guides - GUIDES_BASELINE)) * FILES_PER_PAGE_PAIR;
 }

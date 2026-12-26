@@ -250,3 +250,14 @@ describe("the kits by trade on their stacks (26/12/2026)", () => {
     expect(check([{ slug: "solo", mcp: [] }]).join()).toContain("un à trois serveurs");
   });
 });
+
+describe("server sheets and tool pages (26/12/2026)", () => {
+  it("gives every tool with a server sheet its agent block, so that its page leads to the sheet", () => {
+    const tools = new Map(JSON.parse(fs.readFileSync("src/data/tools_v4.json", "utf8")).map((tool) => [tool.slug || tool.id, tool]));
+    const orphans = fs.readdirSync("research/mcp").filter((file) => file.endsWith(".json"))
+      .map((file) => JSON.parse(fs.readFileSync(`research/mcp/${file}`, "utf8")))
+      .filter((sheet) => !tools.get(sheet.host_tool)?.agentAccess?.servers.some((server) => server.mcpSlug === sheet.slug))
+      .map((sheet) => sheet.slug);
+    expect(orphans).toEqual([]);
+  });
+});

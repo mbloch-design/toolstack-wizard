@@ -1,0 +1,366 @@
+{
+  "slug": "framer-mcp",
+  "name": "Framer MCP",
+  "publisher": "Framer",
+  "official": true,
+  "host_tool": "framer",
+  "category": "design-tools",
+  "summary": {
+    "fr": "Le serveur officiel de Framer laisse ton assistant travailler dans tes projets. Il touche aux pages, aux textes et au CMS. Tout reste modifiable dans Framer. Il peut aussi publier, donc précise quand il doit s'arrêter.",
+    "en": "Framer's official server lets your assistant work in your projects: pages, copy, layouts and CMS content. Everything stays editable in Framer. It can also publish, so say when it must stop."
+  },
+  "card": {
+    "fr": "Une page montée, à finir dans Framer.",
+    "en": "A page put together, to finish in Framer."
+  },
+  "meta_description": {
+    "fr": "Framer dans Claude, ChatGPT ou Cursor : une page montée avec tes styles, le CMS rempli, le SEO relu. Comment relire avant que tout parte en ligne.",
+    "en": "Framer in Claude, ChatGPT or Cursor: a page built with your styles, the CMS filled in, SEO reviewed. How to check the work before it all goes live."
+  },
+  "examples": [
+    {
+      "fr": "Liste les collections CMS de ce projet.",
+      "en": "List the CMS collections in this project."
+    },
+    {
+      "fr": "Crée une page Tarifs avec mes styles et mes composants.",
+      "en": "Create a Pricing page with my styles and components."
+    },
+    {
+      "fr": "Quelles images n'ont pas de texte alternatif ?",
+      "en": "Which images have no alt text?"
+    }
+  ],
+  "for": {
+    "fr": "Tu as un site Framer avec des styles propres et du contenu à tenir à jour.",
+    "en": "You have a Framer site with clean styles and content to keep up to date."
+  },
+  "not_for": {
+    "fr": "Tu cherches encore ta direction visuelle : commence sur le canevas.",
+    "en": "You are still looking for your visual direction: start on the canvas."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Une branche pour relire",
+        "en": "A branch for review"
+      },
+      "icon": "confirm",
+      "fr": "Demande le travail dans une branche. Tu compares, puis tu fusionnes.",
+      "en": "Ask for the work in a branch. You compare, then merge."
+    },
+    {
+      "title": {
+        "fr": "Rien en ligne avant publication",
+        "en": "Nothing live before publishing"
+      },
+      "icon": "read",
+      "fr": "Les changements restent dans le projet tant que toi ou l'assistant ne publiez pas.",
+      "en": "Changes stay in the project until you or the assistant publish."
+    },
+    {
+      "title": {
+        "fr": "Les droits de ton compte",
+        "en": "Your account's rights"
+      },
+      "icon": "account",
+      "fr": "L'assistant accède aux projets ouverts à ton compte Framer, pas aux autres.",
+      "en": "The assistant reaches the projects open to your Framer account, not the others."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "L'aide de Framer n'annonce aucune offre obligatoire pour se connecter.",
+      "en": "Framer's help states no required plan to connect."
+    },
+    "advanced": {
+      "fr": "Dans une équipe, l'administrateur doit parfois approuver la connexion.",
+      "en": "In a team, the admin sometimes has to approve the connection."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Liste les pages de ce projet Framer : [lien].",
+        "en": "List the pages in this Framer project: [link]."
+      },
+      {
+        "fr": "Quelles collections contient le CMS ?",
+        "en": "Which collections does the CMS contain?"
+      },
+      {
+        "fr": "Relève les titres et descriptions SEO manquants.",
+        "en": "Point out missing SEO titles and descriptions."
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée une branche « Test ToolTrim » et change le titre de l'accueil. Ne publie pas.",
+        "en": "Create a “ToolTrim test” branch and change the home page heading. Do not publish."
+      },
+      "check": {
+        "fr": "La branche apparaît dans Framer. Le site en ligne n'a pas bougé.",
+        "en": "The branch appears in Framer. The live site has not moved."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "L'assistant ouvre le mauvais projet ? Donne-lui le lien complet, pas seulement le nom.",
+      "en": "The assistant opens the wrong project? Give it the full link, not just the name."
+    },
+    {
+      "fr": "Le projet reste introuvable ? Vérifie que tu as connecté le compte Framer qui y a accès.",
+      "en": "The project cannot be found? Check that you connected the Framer account with access to it."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.framer.com/mcp. Connexion par OAuth.",
+      "en": "Server address: https://mcp.framer.com/mcp. Sign-in by OAuth."
+    },
+    {
+      "fr": "L'éditeur Framer peut rester fermé pendant le travail.",
+      "en": "The Framer editor can stay closed during the work."
+    },
+    {
+      "fr": "L'ancien outil en ligne de commande @framer/agent est en cours d'arrêt.",
+      "en": "The older @framer/agent command-line tool is being retired."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "plan_note": {
+    "fr": "L'aide de Framer ne cite aucune offre obligatoire (lue le 26 décembre 2026).",
+    "en": "Framer's help names no required plan (read on 26 December 2026)."
+  },
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire pages, contenus du CMS et réglages SEO",
+      "en": "Read pages, CMS content and SEO settings"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer et modifier pages, mises en page et contenus",
+      "en": "Create and edit pages, layouts and content"
+    },
+    {
+      "kind": "send",
+      "fr": "Publier le site, si tu le demandes",
+      "en": "Publish the site, if you ask"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "relire la structure et les textes du site",
+        "en": "review the site's structure and copy"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "monter une page, remplir une collection",
+        "en": "build a page, fill a collection"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "mettre en ligne une nouvelle version",
+        "en": "put a new version live"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Ouvre la fiche Framer dans l'annuaire de Claude, puis « Connect to Claude ». Connecte-toi à Framer et accepte.",
+        "en": "Open the Framer listing in Claude's directory, then “Connect to Claude”. Sign in to Framer and approve."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Ouvre la fiche Framer dans les plugins de ChatGPT, puis « Install Plugin ». Connecte-toi à Framer et accepte.",
+        "en": "Open the Framer listing in ChatGPT's plugins, then “Install Plugin”. Sign in to Framer and approve."
+      }
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.framer.com/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "claude-code",
+    "Codex",
+    "cursor",
+    "vscode",
+    "Grok",
+    "Windsurf",
+    "Perplexity"
+  ],
+  "docs_url": "https://www.framer.com/help/articles/getting-started-with-framer-mcp/",
+  "sources": [
+    {
+      "label": "Framer — premiers pas avec le MCP",
+      "url": "https://www.framer.com/help/articles/getting-started-with-framer-mcp/"
+    },
+    {
+      "label": "Framer — ce que permet le MCP",
+      "url": "https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/"
+    },
+    {
+      "label": "Framer — page du MCP",
+      "url": "https://www.framer.com/mcp/"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Ton site Framer a déjà ses styles et ses composants ? Confie-lui les pages répétitives et le CMS. Fais-le travailler dans une branche.",
+      "en": "Does your Framer site already have its styles and components? Hand over the repetitive pages and the CMS. Have it work in a branch.",
+      "source": "https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/"
+    },
+    "intro": {
+      "fr": "Le design est beau. Restent douze études de cas à saisir, et personne ne se dispute la place. Ici, tu fournis les textes et l'assistant remplit les pages. Le connecteur, c'est le lien entre ton assistant et Framer. La touche finale reste sur le canevas.",
+      "en": "The design looks great. Twelve case studies are left to enter, and nobody is fighting for the job. Here, you supply the copy and the assistant fills the pages. The connector is the link between your assistant and Framer. The final touch stays on the canvas."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Les études de cas à saisir",
+          "en": "The case studies to enter"
+        },
+        "ask": {
+          "fr": "Ajoute ces trois études de cas à la collection Projets, dans une branche. Ne publie pas.",
+          "en": "Add these three case studies to the Projects collection, in a branch. Do not publish."
+        },
+        "gain": {
+          "fr": "Le contenu en place, la relecture pour toi.",
+          "en": "Content in place, the review for you."
+        },
+        "source": "https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/",
+        "icon": "data"
+      },
+      {
+        "title": {
+          "fr": "La page qui manque",
+          "en": "The missing page"
+        },
+        "ask": {
+          "fr": "Crée une page Services à partir de l'accueil, avec les styles et composants du projet.",
+          "en": "Create a Services page based on the home page, with the project's styles and components."
+        },
+        "gain": {
+          "fr": "Une base cohérente à ajuster.",
+          "en": "A consistent base to adjust."
+        },
+        "source": "https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/",
+        "icon": "web"
+      },
+      {
+        "title": {
+          "fr": "La relecture avant lancement",
+          "en": "The pre-launch review"
+        },
+        "ask": {
+          "fr": "Vérifie les titres, les descriptions et les textes alternatifs. Donne-moi la liste sans rien corriger.",
+          "en": "Check headings, descriptions and alt text. Give me the list without fixing anything."
+        },
+        "gain": {
+          "fr": "Les oublis repérés avant tes visiteurs.",
+          "en": "Gaps spotted before your visitors do."
+        },
+        "source": "https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/",
+        "icon": "search"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Commence par une petite demande",
+          "en": "Start with a small request"
+        },
+        "source": "https://www.framer.com/help/articles/getting-started-with-framer-mcp/",
+        "icon": "brief",
+        "fr": "Liste d'abord les collections, ou change un seul titre. Tu verras s'il travaille dans le bon projet.",
+        "en": "List the collections first, or change a single heading. You will see if it works in the right project."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Le site a changé en ligne ?",
+          "en": "The live site changed?"
+        },
+        "fr": "L'assistant peut publier si ta demande le laisse entendre.",
+        "en": "The assistant can publish if your request suggests it.",
+        "workaround": {
+          "fr": "Termine par « ne publie pas » et mets en ligne depuis Framer.",
+          "en": "End with “do not publish” and go live from Framer."
+        },
+        "source": "https://www.framer.com/mcp/",
+        "community": false,
+        "icon": "confirm"
+      },
+      {
+        "title": {
+          "fr": "La page ne ressemble pas au reste ?",
+          "en": "The page looks out of place?"
+        },
+        "fr": "Sans consigne, l'assistant peut créer ses propres blocs au lieu de reprendre les tiens.",
+        "en": "Without guidance, the assistant may create its own blocks instead of reusing yours.",
+        "workaround": {
+          "fr": "Nomme la page modèle et demande tes styles et composants.",
+          "en": "Name the reference page and ask for your styles and components."
+        },
+        "source": "https://www.framer.com/help/articles/getting-started-with-framer-mcp/",
+        "community": false,
+        "icon": "brand"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Framer — premiers pas avec le MCP",
+        "url": "https://www.framer.com/help/articles/getting-started-with-framer-mcp/"
+      },
+      {
+        "label": "Framer — ce que permet le MCP",
+        "url": "https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/"
+      },
+      {
+        "label": "Framer — page du MCP",
+        "url": "https://www.framer.com/mcp/"
+      }
+    ]
+  }
+}

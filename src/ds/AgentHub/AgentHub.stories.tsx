@@ -81,8 +81,8 @@ export const Recettes: Story = {
   },
 };
 
-const STACKS: Record<string, string[]> = { none: ["google-sheets", "asana"], mix: ["notion", "asana"], all: ["notion", "stripe", "figma"] };
-const NAMES: Record<string, string> = { "google-sheets": "Google Sheets", asana: "Asana", notion: "Notion", stripe: "Stripe", figma: "Figma" };
+const STACKS: Record<string, string[]> = { none: ["google-sheets", "procreate"], mix: ["notion", "procreate"], all: ["notion", "stripe", "figma"] };
+const NAMES: Record<string, string> = { "google-sheets": "Google Sheets", procreate: "Procreate", notion: "Notion", stripe: "Stripe", figma: "Figma" };
 
 /**
  * The hub's line on your stack (step 8d), in plain words: none of its tools looked at yet (named, « Nous le
@@ -102,9 +102,9 @@ export const LigneDeStack: Story = {
   play: async ({ canvasElement, globals }) => {
     const fr = globals.lang !== "en";
     const line = (id: string) => canvasElement.querySelector<HTMLElement>(`[data-stack=${id}]`)!.textContent!.replace(/\u00a0/g, " ");
-    await expect(line("none")).toContain(fr ? "Nous n'avons pas encore vérifié si Google Sheets et Asana se branchent à Claude" : "We have not checked yet whether Google Sheets and Asana plug into Claude");
+    await expect(line("none")).toContain(fr ? "Nous n'avons pas encore vérifié si Google Sheets et Procreate se branchent à Claude" : "We have not checked yet whether Google Sheets and Procreate plug into Claude");
     await expect(line("none")).toContain(fr ? "Nous le signaler" : "Tell us");
-    await expect(line("mix")).toContain(fr ? "1 de tes 2 outils se branche à Claude ; nous n'avons pas encore regardé Asana" : "1 of your 2 tools plugs into Claude; we have not looked at Asana yet");
+    await expect(line("mix")).toContain(fr ? "1 de tes 2 outils se branche à Claude ; nous n'avons pas encore regardé Procreate" : "1 of your 2 tools plugs into Claude; we have not looked at Procreate yet");
     await expect(line("mix")).toContain(fr ? "Voir le bilan" : "See the report");
     await expect(line("all")).not.toMatch(fr ? /regardé|vérifié/ : /looked at|checked/);
   },

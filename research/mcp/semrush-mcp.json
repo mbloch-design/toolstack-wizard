@@ -1,0 +1,326 @@
+{
+  "slug": "semrush-mcp",
+  "name": "Semrush MCP",
+  "publisher": "Semrush",
+  "official": true,
+  "host_tool": "semrush",
+  "category": "analytics",
+  "summary": {
+    "fr": "Le serveur officiel de Semrush laisse ton assistant lire les mots-clés, les liens et le trafic d'un site. Il lit aussi tes projets, sans pouvoir les modifier. Chaque demande utilise des unités comprises dans certaines offres.",
+    "en": "Semrush's official server lets your assistant read a site's keywords, links and traffic. It also reads your projects, without being able to change them. Each request uses units included in some plans."
+  },
+  "card": {
+    "fr": "Le point SEO, sans dix rapports ouverts.",
+    "en": "The SEO check, without ten open reports."
+  },
+  "meta_description": {
+    "fr": "Semrush dans Claude ou ChatGPT : comparer deux sites, trier des mots-clés, lire un audit. Les offres qui l'ouvrent, et le compteur à surveiller.",
+    "en": "Semrush in Claude or ChatGPT: compare two sites, sort keywords, read a site audit. Which plans open it, and the usage meter you need to watch."
+  },
+  "examples": [
+    {
+      "fr": "Sur quels mots-clés mon site a-t-il reculé ?",
+      "en": "Which keywords has my site dropped on?"
+    },
+    {
+      "fr": "Compare mon site à celui de Studio Martin.",
+      "en": "Compare my site with Studio Martin's."
+    },
+    {
+      "fr": "Résume les erreurs de mon dernier audit.",
+      "en": "Summarise the errors in my latest audit."
+    }
+  ],
+  "for": {
+    "fr": "Tu paies déjà Semrush et tu passes ton temps à exporter des tableaux.",
+    "en": "You already pay for Semrush and spend your time exporting tables."
+  },
+  "not_for": {
+    "fr": "Tu suis un seul petit site : Search Console suffit pour commencer.",
+    "en": "You follow one small site: Search Console is enough to start with."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Tes projets restent intacts",
+        "en": "Your projects stay untouched"
+      },
+      "icon": "read",
+      "fr": "L'assistant lit tes projets, mais il ne peut ni en créer ni changer un réglage.",
+      "en": "The assistant reads your projects, but it cannot create one or change a setting."
+    },
+    {
+      "title": {
+        "fr": "Un compteur d'unités",
+        "en": "A unit meter"
+      },
+      "icon": "limit",
+      "fr": "Chaque demande retire des unités. Une liste longue en coûte plus qu'une courte.",
+      "en": "Each request takes units. A long list costs more than a short one."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Les offres Semrush One Starter, Pro+, SEO Classic Pro et Guru comprennent des unités.",
+      "en": "The Semrush One Starter, Pro+, SEO Classic Pro and Guru plans include units."
+    },
+    "advanced": {
+      "fr": "SEO Classic Business et Semrush One Advanced demandent un lot d'unités en plus. Les données de trafic demandent l'abonnement Trends API.",
+      "en": "SEO Classic Business and Semrush One Advanced need an extra unit package. Traffic data requires the Trends API subscription."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Donne la vue d'ensemble de mon site.",
+        "en": "Give an overview of my site."
+      },
+      {
+        "fr": "Liste dix mots-clés proches de « logo artisan ».",
+        "en": "List ten keywords close to “craft logo”."
+      },
+      {
+        "fr": "Quels sites renvoient vers le mien ?",
+        "en": "Which sites link to mine?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Compare mon site à un seul concurrent, sur dix mots-clés au plus.",
+        "en": "Compare my site with one competitor, on ten keywords at most."
+      },
+      "check": {
+        "fr": "Le tableau s'affiche dans la discussion. Regarde ensuite ton solde d'unités dans Semrush.",
+        "en": "The table appears in the chat. Then check your unit balance in Semrush."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Ton assistant n'accepte pas la connexion par compte ? Semrush permet aussi une clé d'API.",
+      "en": "Your assistant does not accept signing in with an account? Semrush also allows an API key."
+    },
+    {
+      "fr": "Claude ne va pas chercher les données ? Écris @Semrush au début de ta demande.",
+      "en": "Claude does not fetch the data? Write @Semrush at the start of your request."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.semrush.com/v2/mcp. Connexion par OAuth, ou par clé d'API.",
+      "en": "Server address: https://mcp.semrush.com/v2/mcp. Sign-in by OAuth, or with an API key."
+    },
+    {
+      "fr": "Le serveur accepte seulement le mode Streamable HTTP.",
+      "en": "The server only accepts Streamable HTTP."
+    },
+    {
+      "fr": "Semrush publie aussi des modèles de demandes et des skills à télécharger.",
+      "en": "Semrush also publishes ready-made prompts and skills to download."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth",
+    "key"
+  ],
+  "access": "read",
+  "plan": "specific",
+  "plan_note": {
+    "fr": "Semrush One Starter ou Pro+, SEO Classic Pro ou Guru. Business et Advanced demandent un lot d'unités en plus.",
+    "en": "Semrush One Starter or Pro+, SEO Classic Pro or Guru. Business and Advanced need an extra unit package."
+  },
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire les mots-clés, les liens, le trafic, les audits et le suivi de positions",
+      "en": "Read keywords, links, traffic, audits and position tracking"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "voir les mots-clés d'un concurrent",
+        "en": "see a competitor's keywords"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre Customize, puis Connect your apps. Cherche Semrush, connecte ton compte et lis les accès demandés.",
+        "en": "In Claude, open Customize, then Connect your apps. Search for Semrush, connect your account and read the access requested."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Dans ChatGPT, ajoute l'application Semrush et connecte ton compte.",
+        "en": "In ChatGPT, add the Semrush app and connect your account."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude mcp add semrush https://mcp.semrush.com/v2/mcp -t http"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.semrush.com/v2/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "claude-code",
+    "cursor",
+    "vscode",
+    "Microsoft Copilot",
+    "Perplexity",
+    "Notion"
+  ],
+  "docs_url": "https://developer.semrush.com/api/introduction/semrush-mcp/",
+  "sources": [
+    {
+      "label": "Semrush — présentation du serveur MCP",
+      "url": "https://developer.semrush.com/api/introduction/semrush-mcp/"
+    },
+    {
+      "label": "Claude — connecteur Semrush",
+      "url": "https://claude.com/marketplace/plugins/semrush"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Ton offre comprend déjà des unités ? Branche Semrush et compare un concurrent. Sinon, ne change pas d'abonnement pour ça.",
+      "en": "Does your plan already include units? Plug in Semrush and compare one competitor. If not, do not change plans for this.",
+      "source": "https://developer.semrush.com/api/introduction/semrush-mcp/"
+    },
+    "intro": {
+      "fr": "Semrush sait tout, c'est bien le problème : il faut savoir quel rapport ouvrir. Ici, tu poses la question et l'assistant choisit. Le connecteur, c'est le lien entre ton assistant et Semrush. Le compteur d'unités, lui, ne se repose jamais.",
+      "en": "Semrush knows everything, which is the trouble: you need to know which report to open. Here, you ask and the assistant picks. The connector is the link between your assistant and Semrush. The unit meter, however, never rests."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Avant un rendez-vous",
+          "en": "Before a sales meeting"
+        },
+        "ask": {
+          "fr": "Donne trois forces et trois faiblesses SEO du site de ce prospect, avec le chiffre qui les montre.",
+          "en": "Give three SEO strengths and three weaknesses of this prospect's site, with the figure behind each."
+        },
+        "gain": {
+          "fr": "Tu arrives avec des preuves, pas des impressions.",
+          "en": "You arrive with evidence, not impressions."
+        },
+        "source": "https://developer.semrush.com/api/introduction/semrush-mcp/",
+        "icon": "search"
+      },
+      {
+        "title": {
+          "fr": "Le choix des sujets",
+          "en": "Choosing topics"
+        },
+        "ask": {
+          "fr": "Trouve des questions que mes clients cherchent sur le logo artisan. Garde les dix moins disputées.",
+          "en": "Find questions my clients search about craft logos. Keep the ten least contested."
+        },
+        "gain": {
+          "fr": "Dix sujets d'article, déjà triés.",
+          "en": "Ten article topics, already sorted."
+        },
+        "source": "https://developer.semrush.com/api/introduction/semrush-mcp/",
+        "icon": "data"
+      },
+      {
+        "title": {
+          "fr": "Le compte rendu mensuel",
+          "en": "The monthly report"
+        },
+        "ask": {
+          "fr": "Résume l'évolution de mes positions ce mois-ci. Commence par ce qui baisse.",
+          "en": "Summarise how my positions moved this month. Start with what is falling."
+        },
+        "gain": {
+          "fr": "Le client lit une page, pas un export.",
+          "en": "The client reads one page, not an export."
+        },
+        "source": "https://developer.semrush.com/api/introduction/semrush-mcp/",
+        "icon": "chart"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Limite la liste",
+          "en": "Limit the list"
+        },
+        "source": "https://developer.semrush.com/api/introduction/semrush-mcp/",
+        "icon": "credits",
+        "fr": "Demande dix lignes, un pays et une période. Tu dépenses moins d'unités et tu lis mieux.",
+        "en": "Ask for ten rows, one country and one period. You spend fewer units and read better."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Tes unités fondent ?",
+          "en": "Your units are melting away?"
+        },
+        "fr": "Une question large peut lancer plusieurs rapports à la suite, et chacun consomme des unités.",
+        "en": "A broad question can start several reports in a row, and each one uses units.",
+        "workaround": {
+          "fr": "Demande quels rapports il compte ouvrir avant de le laisser faire.",
+          "en": "Ask which reports it plans to open before letting it go ahead."
+        },
+        "source": "https://developer.semrush.com/api/introduction/semrush-mcp/",
+        "community": false,
+        "icon": "credits"
+      },
+      {
+        "title": {
+          "fr": "Un chiffre te paraît étrange ?",
+          "en": "A figure looks odd?"
+        },
+        "fr": "Semrush prévient que la réponse de l'assistant peut être incomplète ou fausse.",
+        "en": "Semrush warns that the assistant's answer may be incomplete or wrong.",
+        "workaround": {
+          "fr": "Ouvre le rapport dans Semrush avant de citer le chiffre à un client.",
+          "en": "Open the report in Semrush before quoting the figure to a client."
+        },
+        "source": "https://developer.semrush.com/api/introduction/semrush-mcp/",
+        "community": false,
+        "icon": "title"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Semrush — présentation du serveur MCP",
+        "url": "https://developer.semrush.com/api/introduction/semrush-mcp/"
+      }
+    ]
+  }
+}

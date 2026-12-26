@@ -72,7 +72,11 @@ const budgets = {
   // Measured 15,946 files (810.9 MiB total); retain 10-file headroom, byte ceilings unchanged.
   // 2026-12-26: grow the file allowance with distinct catalogue records,
   // not with a manually raised fixed ceiling for every fiches release.
-  files: catalogueFileBudget(JSON.parse(fs.readFileSync("src/data/tools_v4.json", "utf8"))),
+  // The MCP and skill sheets and the best-of guides follow the same rule.
+  files: catalogueFileBudget(JSON.parse(fs.readFileSync("src/data/tools_v4.json", "utf8")), {
+    sheets: ["research/mcp", "research/skills"].flatMap((dir) => fs.readdirSync(dir)).filter((file) => file.endsWith(".json")).length,
+    guides: Object.keys(JSON.parse(fs.readFileSync("src/data/bestOfGuides.json", "utf8")).guides).length,
+  }),
   // Four-listing release: measured total 850.2 MiB after Pixlr addition.
   // 2026-10-02 (US-NAV-01): search and menu buttons in the shared topbar add
   // about 2 KB of markup and critical CSS to each of the ~13,100 pages, plus

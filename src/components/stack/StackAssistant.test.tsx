@@ -9,7 +9,7 @@ vi.mock("@/components/ToolLogo", () => ({ default: () => <span aria-hidden="true
 const tool = (id: string, name: string) => ({ id, slug: id, name }) as ToolSummary;
 // Nine tools, every status for Claude: one click, to set up, not documented, no official server, not checked.
 const PAID = [tool("notion", "Notion"), tool("stripe", "Stripe"), tool("figma", "Figma"), tool("slack", "Slack")];
-const FREE = [tool("google-analytics", "Google Analytics"), tool("canva", "Canva"), tool("hotjar", "Hotjar"), tool("milanote", "Milanote"), tool("trello", "Trello")];
+const FREE = [tool("google-analytics", "Google Analytics"), tool("canva", "Canva"), tool("hotjar", "Hotjar"), tool("milanote", "Milanote"), tool("basecamp", "Basecamp")];
 const SLUGS = [...PAID, ...FREE].map((t) => t.slug!);
 const tile = () => document.querySelector<HTMLElement>('[data-card="assistant"]')!;
 const nameOf = (slug: string) => [...PAID, ...FREE].find((t) => t.slug === slug)?.name ?? slug;
@@ -33,7 +33,7 @@ it("says the hub's verdict for the same stack once an assistant is known", () =>
   window.localStorage.setItem("tooltrim.agents.client", "claude");
   view();
   expect(tile().textContent).toContain(reportVerdict(reportRows(SLUGS, "claude"), "claude", "fr", nameOf));
-  expect(tile().textContent).toContain("nous n'avons pas encore regardé Trello");
+  expect(tile().textContent).toContain("nous n'avons pas encore regardé Basecamp");
   expect(tile().textContent).not.toContain("vérifié");
 });
 
@@ -59,7 +59,7 @@ it("shows the hub's recipes for this stack and assistant, three at most", () => 
 // A tile with nothing to say leaves (step 8d): no tool of the stack looked at yet, no assistant tile at all.
 it("shows no assistant tile when none of the stack's tools has been looked at", () => {
   window.localStorage.setItem("tooltrim.agents.client", "claude");
-  const unknown = [tool("google-sheets", "Google Sheets"), tool("asana", "Asana")];
+  const unknown = [tool("google-sheets", "Google Sheets"), tool("procreate", "Procreate")];
   render(<MemoryRouter><StackFindings lang="fr" total={0} format={(n) => `${n} €`} spend={[]} areas={[]}
     toolCount={2} fit={[]} freeTools={unknown} items={[]} saved={0} toReview={0} resolved={[]}
     onAddTool={() => {}} onReviewTools={() => {}} agentsHref="/fr/agents" /></MemoryRouter>);

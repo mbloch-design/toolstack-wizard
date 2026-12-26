@@ -3,18 +3,36 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "Pennylane — Logiciel de gestion comptable (site officiel)", "url": "https://pennylane.com" }
+    {
+      "label": "Pennylane — Logiciel de gestion comptable (site officiel)",
+      "url": "https://pennylane.com"
+    }
   ],
   "facts": {
     "what": "Logiciel français de gestion comptable tout-en-un combinant facturation, comptabilité, trésorerie, gestion des achats et rapports automatisés, conçu pour les TPE, PME et cabinets comptables en France.",
     "what_en": "All-in-one French accounting software combining invoicing, bookkeeping, cash flow management, purchase orders, and automated reporting, designed for SMEs and accounting firms in France.",
     "pricing_model": "Abonnement mensuel par plan, tarifé en fonction du nombre d'utilisateurs et des modules. Tarification progressive pour TPE, PME et cabinets comptables.",
-    "free_tier": { "exists": false, "detail": "Pas de version gratuite permanente ; essai gratuit possible, puis abonnement payant." },
+    "free_tier": {
+      "exists": false,
+      "detail": "Pas de version gratuite permanente ; essai gratuit possible, puis abonnement payant."
+    },
     "plans": [
-      { "name": "Basique (Freelancers/TPE)", "price": "À partir de 14 € HT/mois" },
-      { "name": "SME Starter", "price": "Tarification sur demande selon modules" },
-      { "name": "SME Advanced", "price": "Tarification sur demande selon modules" },
-      { "name": "Cabinet comptable", "price": "Tarification sur demande selon modules" }
+      {
+        "name": "Basique (Freelancers/TPE)",
+        "price": "À partir de 14 € HT/mois"
+      },
+      {
+        "name": "SME Starter",
+        "price": "Tarification sur demande selon modules"
+      },
+      {
+        "name": "SME Advanced",
+        "price": "Tarification sur demande selon modules"
+      },
+      {
+        "name": "Cabinet comptable",
+        "price": "Tarification sur demande selon modules"
+      }
     ],
     "key_features": [
       "Éditeur de factures avec Factur-X (conformité France 2026)",
@@ -22,7 +40,64 @@
       "Prévisions de trésorerie et monitoring temps réel",
       "Gestion des achats et des demandes d'approvisionnement",
       "Automatisation comptable et intégrations (Qonto, Payfit, Stripe, etc.)"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-03",
+      "sources": [
+        {
+          "label": "Pennylane — documentation du MCP",
+          "url": "https://pennylane-mcp.readme.io/docs/getting-started"
+        },
+        {
+          "label": "Pennylane — page MCP et questions fréquentes",
+          "url": "https://www.pennylane.com/fr/mcp"
+        },
+        {
+          "label": "Pennylane — grille tarifaire",
+          "url": "https://www.pennylane.com/fr/tarifs"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Pennylane MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read",
+          "plan": "specific",
+          "plan_note": "Entreprises : offre Essentiel ou supérieure ; Starter, Collaboratif et Basique exclus. Cabinets d'expertise comptable : sans surcoût. Claude : Pro, Max, Team ou Enterprise pour un connecteur personnalisé.",
+          "plan_note_en": "Companies: Essentiel offer or higher; Starter, Collaboratif and Basique excluded. Accounting firms: no extra cost. Claude: Pro, Max, Team or Enterprise for a custom connector.",
+          "docs_url": "https://pennylane-mcp.readme.io/docs/getting-started"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire clients, fournisseurs, factures, paiements, transactions bancaires, écritures, TVA, liasses fiscales et états financiers",
+          "en": "Read customers, suppliers, invoices, payments, bank transactions, entries, VAT, tax returns and financial statements"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "scoped_keys",
+        "no_delete"
+      ]
+    }
   },
   "fr": {
     "verdict": {
@@ -54,7 +129,11 @@
       "Automatiser le traitement des factures et des achats.",
       "Préparer les déclarations fiscales (TCF, BRN, DGFIP)."
     ],
-    "relevant_for": ["Freelanceurs français", "TPE/PME en France", "Cabinets comptables"]
+    "relevant_for": [
+      "Freelanceurs français",
+      "TPE/PME en France",
+      "Cabinets comptables"
+    ]
   },
   "en": {
     "verdict": {

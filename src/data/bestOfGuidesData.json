@@ -6782,7 +6782,8 @@
       "The Starter plan requires activating a separate Pennylane Pro account before use."
     ],
     "researchedOn": "2026-09-25",
-    "demand": 235
+    "demand": 235,
+    "mcp": "pennylane-mcp"
   },
   "qonto": {
     "id": "qonto",
@@ -6896,7 +6897,8 @@
       "Monthly transfer caps on every plan mean high-volume businesses need to upgrade tiers."
     ],
     "researchedOn": "2026-09-25",
-    "demand": 771
+    "demand": 771,
+    "mcp": "qonto-mcp"
   },
   "abby": {
     "id": "abby",
@@ -7026,7 +7028,8 @@
       "Invoicing with VAT requires the Plus plan."
     ],
     "researchedOn": "2026-12-26",
-    "demand": 0
+    "demand": 0,
+    "mcp": "abby-mcp"
   },
   "shine": {
     "id": "shine",
@@ -7162,7 +7165,8 @@
       "Premium cards and multiple sub-accounts require moving up to the Plus or Business plan."
     ],
     "researchedOn": "2026-09-25",
-    "demand": 177
+    "demand": 177,
+    "mcp": "shine-mcp"
   },
   "axonaut": {
     "id": "axonaut",
@@ -7270,7 +7274,8 @@
       "Discounts require a one- to three-year commitment."
     ],
     "researchedOn": "2026-12-26",
-    "demand": 0
+    "demand": 0,
+    "mcp": "axonaut-mcp"
   },
   "sellsy": {
     "id": "sellsy",
@@ -7378,6 +7383,637 @@
       "Twelve-month commitment, whether paid monthly or yearly."
     ],
     "researchedOn": "2026-12-26",
-    "demand": 0
+    "demand": 0,
+    "mcp": "sellsy-mcp"
+  },
+  "zapier": {
+    "id": "zapier",
+    "slug": "zapier",
+    "name": "Zapier",
+    "logo": null,
+    "websiteUrl": "https://zapier.com",
+    "tagline": null,
+    "shortDescription": "Outil d’automatisation pour connecter des applications et workflows.",
+    "shortDescriptionEn": "Automation tool for connecting applications and workflows.",
+    "pricing": {
+      "free": "Plan gratuit disponible",
+      "paid": "19,99$/mois (Professional)"
+    },
+    "pricingEn": {
+      "free": "Free plan available",
+      "paid": "$19.99/month (Professional)"
+    },
+    "defaultMonthlyPrice": 17.31,
+    "pricing_v5": {
+      "verified_on": "2026-03-13",
+      "compare_plan_name": "Professional",
+      "usage_sensitive": true,
+      "plans": []
+    },
+    "toolTrimRating": null,
+    "verdict": {
+      "keepIf": [
+        "Tu as besoin de 9000+ intégrations sans limites.",
+        "Tu cherches la plateforme la plus mature et documentée."
+      ],
+      "avoidIf": [
+        "Tu cherches la solution la moins chère (Pabbly/Integrately moins cher).",
+        "Tu as un usage très léger (tier gratuit peut suffire mais limité)."
+      ],
+      "threshold": "Zapier s'adresse aux organisations de toutes tailles cherchant la plateforme d'automation la plus complète et mature, avec 9000+ intégrations, compliance et support expert.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You need 9,000+ integrations without limits.",
+        "You seek the most mature and documented platform."
+      ],
+      "avoidIf": [
+        "You seek the cheapest solution (Pabbly/Integrately cheaper).",
+        "You have very light usage (free tier may suffice but limited)."
+      ],
+      "threshold": "Zapier targets organizations of all sizes seeking the most complete automation platform, with 9,000+ integrations, compliance, and expert support.",
+      "billingTraps": []
+    },
+    "pros": [
+      "9000+ intégrations (plus complète du marché).",
+      "Tier gratuit permanent (100 tâches/mois)."
+    ],
+    "prosEn": [
+      "9,000+ integrations (most comprehensive on market).",
+      "Permanent free tier (100 tasks/month)."
+    ],
+    "cons": [
+      "Tarification par tâches peut coûter très cher à l'échelle.",
+      "Tier gratuit très limité (100 tâches, max 2-step)."
+    ],
+    "consEn": [
+      "Per-task pricing can get very expensive at scale.",
+      "Free tier very limited (100 tasks, max 2-step)."
+    ],
+    "researchedOn": null,
+    "demand": 0,
+    "mcp": "zapier-mcp"
+  },
+  "make": {
+    "id": "make",
+    "slug": "make",
+    "name": "Make",
+    "logo": null,
+    "websiteUrl": "https://make.com",
+    "tagline": null,
+    "shortDescription": "Make relie tes applications entre elles et automatise tes tâches répétitives, dans un schéma que tu construis à la souris.",
+    "shortDescriptionEn": "Make connects your apps and automates repetitive tasks, in a diagram you build with your mouse.",
+    "pricing": {
+      "free": "Plan gratuit disponible",
+      "paid": "9$/mois (Core)"
+    },
+    "pricingEn": {
+      "free": "Free plan available",
+      "paid": "$9 USD/month (Core)"
+    },
+    "defaultMonthlyPrice": 7.79,
+    "pricing_v5": {
+      "verified_on": "2026-03-13",
+      "compare_plan_name": "Core",
+      "usage_sensitive": true,
+      "plans": []
+    },
+    "toolTrimRating": null,
+    "verdict": {
+      "keepIf": [
+        "Tu cherches un équilibre entre visuel, code et prompts naturels.",
+        "Tu as besoin de 3000+ intégrations sans limite."
+      ],
+      "avoidIf": [
+        "Tu cherches une solution ultra-simple pour non-techniciens.",
+        "Tu as un usage très léger (peu de workflows)."
+      ],
+      "threshold": "Make s'adresse aux équipes d'automatisation, aux entreprises et aux développeurs cherchant une plateforme flexible pour construire des automations et des agents IA à grande échelle.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You want a balance between visual, code, and natural language.",
+        "You need 3,000+ integrations without limits."
+      ],
+      "avoidIf": [
+        "You seek an ultra-simple solution for non-technical users.",
+        "You have very light usage (few workflows)."
+      ],
+      "threshold": "Make targets automation teams, enterprises, and developers seeking a flexible platform to build automations and AI agents at scale.",
+      "billingTraps": []
+    },
+    "pros": [
+      "3000+ intégrations pré-construites.",
+      "Interface visuelle puissante + code + prompts naturels."
+    ],
+    "prosEn": [
+      "3,000+ pre-built integrations.",
+      "Powerful visual interface + code + natural language prompts."
+    ],
+    "cons": [
+      "Tarification par tasks peut devenir chère à l'échelle.",
+      "Courbe d'apprentissage pour maîtriser tous les formats."
+    ],
+    "consEn": [
+      "Per-task pricing can get expensive at scale.",
+      "Learning curve to master all formats."
+    ],
+    "researchedOn": null,
+    "demand": 0,
+    "mcp": "make-mcp"
+  },
+  "n8n": {
+    "id": "n8n",
+    "slug": "n8n",
+    "name": "n8n",
+    "logo": "https://raw.githubusercontent.com/n8n-io/n8n/a2c19e46974990c39007ffe64ab2ae908fe2f1b9/assets/n8n-logo.png",
+    "websiteUrl": "https://n8n.io",
+    "tagline": null,
+    "shortDescription": "Automatisation par étapes, en ligne ou sur ton serveur",
+    "shortDescriptionEn": "Step-by-step automation, hosted or on your own server",
+    "pricing": {
+      "free": "Version Community gratuite, à installer sur ton serveur. En ligne : essai gratuit, sans offre gratuite.",
+      "paid": "Starter : 20 €/mois ; Pro : 50 €/mois, payés à l'année."
+    },
+    "pricingEn": {
+      "free": "Free Community version, to install on your own server. Online: free trial, no free plan.",
+      "paid": "Starter: €20/month; Pro: €50/month, billed annually."
+    },
+    "defaultMonthlyPrice": 20,
+    "pricing_v5": {
+      "verified_on": "2026-12-26",
+      "compare_plan_name": "Starter",
+      "usage_sensitive": true,
+      "plans": [
+        {
+          "planKey": "community",
+          "displayName": "Community",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        },
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 20,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-12-26",
+      "compare_plan_name": "Starter",
+      "usage_sensitive": true,
+      "plans": [
+        {
+          "planKey": "community",
+          "displayName": "Community",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        },
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 20,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 2,
+      "utilisation": 4,
+      "puissance": 5,
+      "reversibilite": 4,
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "verdict": {
+      "keepIf": [
+        "Tu as des automatisations à beaucoup d'étapes : une exécution compte pour une, même longue.",
+        "Tu sais tenir un serveur, ou tu connais quelqu'un qui le fait."
+      ],
+      "avoidIf": [
+        "Tu veux relier deux applications en cinq minutes, sans rien apprendre.",
+        "Tu veux le gratuit sans gérer de serveur."
+      ],
+      "threshold": "Teste tes premiers workflows pendant l'essai en ligne. Passe sur ton propre serveur seulement si tu acceptes de faire les mises à jour.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You have automations with many steps: one run counts as one, even a long one.",
+        "You can run a server, or know someone who does."
+      ],
+      "avoidIf": [
+        "You want to link two apps in five minutes, without learning anything.",
+        "You want free without managing a server."
+      ],
+      "threshold": "Try your first workflows during the online trial. Move to your own server only if you accept doing the updates.",
+      "billingTraps": []
+    },
+    "pros": [
+      "Le nombre d'étapes ne change pas le prix",
+      "Version gratuite sur ton serveur"
+    ],
+    "prosEn": [
+      "The number of steps does not change the price",
+      "Free version on your own server"
+    ],
+    "cons": [
+      "Plus technique que Zapier ou Make",
+      "Pas d'offre gratuite en ligne"
+    ],
+    "consEn": [
+      "More technical than Zapier or Make",
+      "No free plan online"
+    ],
+    "researchedOn": "2026-12-26",
+    "demand": 539,
+    "mcp": "n8n-mcp"
+  },
+  "mailchimp": {
+    "id": "mailchimp",
+    "slug": "mailchimp",
+    "name": "Mailchimp",
+    "logo": null,
+    "websiteUrl": "https://mailchimp.com",
+    "tagline": {
+      "fr": "Email marketing",
+      "en": "Email marketing"
+    },
+    "shortDescription": "Une plateforme d'email marketing freemium : campagnes, automatisation, segmentation, gratuite jusqu'à 250 contacts, payante dès 13 $/mois selon la taille de liste.",
+    "shortDescriptionEn": "A freemium email marketing platform: campaigns, automation, and segmentation, free up to 250 contacts, paid from $13/month, scaling with list size.",
+    "pricing": {
+      "free": "Plan gratuit : Jusqu'à 250 contacts, 500 emails/mois (max 250/jour), 1 audience, 1 siège, modèles limités, pas de planification.",
+      "paid": "Dès 13 $/mois, plan Essentials."
+    },
+    "pricingEn": {
+      "free": "Free plan: Up to 250 contacts, 500 emails/month (max 250/day), 1 audience, 1 seat, limited templates, no scheduling.",
+      "paid": "From $13/mo, Essentials plan."
+    },
+    "defaultMonthlyPrice": 11.16,
+    "pricing_v5": {
+      "verified_on": "2026-10-01",
+      "compare_plan_name": "Essentials",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Free",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "pricingUnit": "account"
+        },
+        {
+          "planKey": "essentials",
+          "displayName": "Essentials",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 13,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-10-01",
+      "compare_plan_name": "Essentials",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Free",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "pricingUnit": "account"
+        },
+        {
+          "planKey": "essentials",
+          "displayName": "Essentials",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 13,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 3,
+      "simplicite": 4,
+      "utilisation": 3,
+      "puissance": 4,
+      "reversibilite": 3,
+      "lastActivityVerifiedOn": null
+    },
+    "verdict": {
+      "keepIf": [
+        "Tu envoies des campagnes email régulières à une liste petite à moyenne et veux modèles, automatisation et reporting réunis."
+      ],
+      "avoidIf": [
+        "Ta liste de contacts est grande et grandit vite ; le prix par contact va augmenter rapidement."
+      ],
+      "threshold": "En dessous du prix affiché du forfait Essentials, 13 $/mois (environ 156 $/an avant la fin d'une éventuelle remise promotionnelle), la limite de 250 contacts du forfait gratuit suffit probablement.",
+      "billingTraps": [
+        {
+          "title": "Avant de payer",
+          "text": "Les prix mensuels affichés incluent déjà une remise promotionnelle (environ 15 % pendant les 12 premiers mois) ; vérifie le prix de renouvellement avant de t'engager."
+        }
+      ]
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You send regular email campaigns to a small-to-medium list and want templates, automation, and reporting together."
+      ],
+      "avoidIf": [
+        "Your contact list is large and growing fast; the per-contact pricing will scale up quickly."
+      ],
+      "threshold": "Below the Essentials plan's list price of $13/month (about $156/year before any promotional discount ends), the free plan's 250-contact cap likely suffices.",
+      "billingTraps": [
+        {
+          "title": "Before you pay",
+          "text": "Displayed monthly prices already include a promotional discount (about 15% for the first 12 months); confirm the renewal price before committing."
+        }
+      ]
+    },
+    "pros": [
+      "Le forfait gratuit couvre 250 contacts et 500 emails par mois sans paiement.",
+      "Les campagnes, formulaires et pages d'atterrissage basés sur des modèles ne demandent aucune compétence en design ou en code pour démarrer."
+    ],
+    "prosEn": [
+      "Free plan covers 250 contacts and 500 emails a month with no payment required.",
+      "Template-based campaigns, forms, and landing pages need no design or coding skill to start."
+    ],
+    "cons": [
+      "Le prix évolue avec la taille de la liste de contacts, donc le coût peut augmenter sensiblement à mesure que la liste grandit.",
+      "Les prix affichés incluent une remise promotionnelle de première année, donc le prix de renouvellement est probablement plus élevé."
+    ],
+    "consEn": [
+      "Pricing scales with contact list size, so cost can rise significantly as a list grows.",
+      "Displayed prices include a first-year promotional discount, so the renewal price is likely higher."
+    ],
+    "researchedOn": "2026-09-25",
+    "demand": 451,
+    "mcp": "mailchimp-mcp"
+  },
+  "brevo": {
+    "id": "brevo",
+    "slug": "brevo",
+    "name": "Brevo",
+    "logo": "/tool-media/logos/brevo.svg",
+    "websiteUrl": "https://www.brevo.com",
+    "tagline": null,
+    "shortDescription": "Campagnes email, transactionnel et automatisations pour une petite équipe multicanale.",
+    "shortDescriptionEn": "Email campaigns, transactional messaging and automation for a multichannel small team.",
+    "pricing": {
+      "free": "Gratuit sans carte bancaire : 300 emails/jour, jusqu’à 100 000 contacts. Quota quotidien non reportable.",
+      "paid": "Tarifs publics en EUR : Starter dès 7 €/mois, Standard dès 17 €/mois, Pro dès 499 €/mois. Volume, contacts et options déterminent le coût final."
+    },
+    "pricingEn": {
+      "free": "Free: 300 emails/day and up to 100,000 stored contacts.",
+      "paid": "US entry prices: Starter $9/month; Standard $18/month. Each tier sets sends and stored contacts; options can cost extra."
+    },
+    "defaultMonthlyPrice": 7,
+    "pricing_v5": {
+      "verified_on": "2026-09-26",
+      "compare_plan_name": "Starter",
+      "usage_sensitive": true,
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Gratuit",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
+          "pricingUnit": null
+        },
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 7,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
+          "pricingUnit": null
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-10-19",
+      "compare_plan_name": "Starter",
+      "usage_sensitive": true,
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Free",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "pricingUnit": null
+        },
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 9,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
+          "pricingUnit": "5,000 sends / 500 stored contacts"
+        }
+      ]
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 3,
+      "lastActivityVerifiedOn": null
+    },
+    "verdict": {
+      "keepIf": [
+        "Tu envoies régulièrement des campagnes et souhaites automatiser les suivis.",
+        "Tu as vérifié que le palier couvre à la fois tes contacts et tes emails."
+      ],
+      "avoidIf": [
+        "Tu cherches seulement un éditeur de newsletter sans gestion marketing.",
+        "Tu supposes que SMS, CRM avancé et contacts illimités sont inclus au prix d’entrée."
+      ],
+      "threshold": "Commence gratuitement pour valider le flux. Passe à Starter pour dépasser le plafond quotidien, ou à Standard pour les tests A/B et l’automatisation élargie.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You send recurring campaigns and want automated follow-ups.",
+        "Your selected tier covers both contact storage and email volume."
+      ],
+      "avoidIf": [
+        "You only need a newsletter editor without marketing operations.",
+        "You expect SMS, advanced CRM and unlimited contacts at the entry price."
+      ],
+      "threshold": "Start free to validate the workflow. Choose Starter to remove the daily send cap, or Standard for A/B testing and expanded automation.",
+      "billingTraps": []
+    },
+    "pros": [
+      "Forfait gratuit permanent sans carte bancaire.",
+      "Emails marketing et transactionnels dans la même plateforme."
+    ],
+    "prosEn": [
+      "Permanent free plan without a credit card.",
+      "Marketing and transactional email in one platform."
+    ],
+    "cons": [
+      "Gratuit limité à 300 emails par jour, sans report.",
+      "Le palier email détermine aussi la limite de contacts."
+    ],
+    "consEn": [
+      "Free plan capped at 300 emails daily with no rollover.",
+      "Email tiers also determine contact storage limits."
+    ],
+    "researchedOn": "2026-10-19",
+    "demand": 0,
+    "mcp": "brevo-mcp"
+  },
+  "mailerlite": {
+    "id": "mailerlite",
+    "slug": "mailerlite",
+    "name": "MailerLite",
+    "logo": "https://logo.clearbit.com/mailerlite.com",
+    "websiteUrl": "https://mailerlite.com",
+    "tagline": null,
+    "shortDescription": "Créer des campagnes, formulaires et automatisations email pour une petite liste.",
+    "shortDescriptionEn": "Build campaigns, signup forms and email automations for a small list.",
+    "pricing": {
+      "free": "Gratuit : 250 abonnés et 2 500 emails par mois.",
+      "paid": "Tarif selon palier dans le sélecteur officiel ; aucun ancien prix converti conservé."
+    },
+    "pricingEn": {
+      "free": "Free: 250 subscribers and 2,500 monthly emails.",
+      "paid": "Price depends on the tier in the official selector; no legacy converted amount retained."
+    },
+    "defaultMonthlyPrice": 0,
+    "pricing_v5": {
+      "verified_on": "2026-10-19",
+      "compare_plan_name": "Free",
+      "usage_sensitive": true,
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Free",
+          "isComparePlan": true,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "pricingUnit": null
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-10-19",
+      "compare_plan_name": "Free",
+      "usage_sensitive": true,
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Free",
+          "isComparePlan": true,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "pricingUnit": null
+        }
+      ]
+    },
+    "toolTrimRating": null,
+    "verdict": {
+      "keepIf": [
+        "Tu débutes avec l'e-mail et les pages d'atterrissage, et tu cherches une offre gratuite pour commencer.",
+        "Tu préfères un outil simple à une longue liste de fonctions."
+      ],
+      "avoidIf": [
+        "Tu as besoin d'automatisations très avancées.",
+        "Tu gères une très grande liste, au-delà de 50 000 contacts."
+      ],
+      "threshold": "MailerLite gagne pour débutants/creators gratuit ; pour automation avancée, ActiveCampaign/GetResponse meilleur.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You're starting email + landing pages and want a free, cheap option.",
+        "You prioritize support and ease-of-use over advanced features."
+      ],
+      "avoidIf": [
+        "You need very advanced automation.",
+        "You manage large contact bases (>50k)."
+      ],
+      "threshold": "MailerLite wins for free/cheap creator start; for advanced automation, ActiveCampaign/GetResponse better.",
+      "billingTraps": []
+    },
+    "pros": [
+      "Automatisations disponibles sur Free.",
+      "Formulaires et landing page pour commencer."
+    ],
+    "prosEn": [
+      "Automations available on Free.",
+      "Signup forms and a landing page to get started."
+    ],
+    "cons": [
+      "Free est limité à 250 abonnés et 2 500 emails mensuels.",
+      "Le coût et les plafonds payants varient selon le palier sélectionné."
+    ],
+    "consEn": [
+      "Free is capped at 250 subscribers and 2,500 monthly sends.",
+      "Paid cost and allowances depend on the selected tier."
+    ],
+    "researchedOn": "2026-10-19",
+    "demand": 5,
+    "mcp": "mailerlite-mcp"
   }
 }

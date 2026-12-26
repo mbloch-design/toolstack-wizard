@@ -3,18 +3,36 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "Shine — Compte Pro en Ligne (site officiel)", "url": "https://www.shine.fr" }
+    {
+      "label": "Shine — Compte Pro en Ligne (site officiel)",
+      "url": "https://www.shine.fr"
+    }
   ],
   "facts": {
     "what": "Compte bancaire professionnel en ligne français (digital banking) avec carte bancaire incluse, transferts SEPA, dépôts de chèques numériques et outils de gestion financière. Dédié aux freelancers et TPE/PME.",
     "what_en": "French online professional bank account (digital banking) with included debit card, SEPA transfers, digital check deposits, and financial management tools. For freelancers and SMEs.",
     "pricing_model": "Abonnement mensuel avec plan gratuit basique et plans payants escaladants (Start, Plus, Business). Premier mois gratuit à l'ouverture.",
-    "free_tier": { "exists": true, "detail": "Plan gratuit disponible : Mastercard Basic, 5 virements SEPA/mois gratuits, 3 factures/mois, pas de frais cachés." },
+    "free_tier": {
+      "exists": true,
+      "detail": "Plan gratuit disponible : Mastercard Basic, 5 virements SEPA/mois gratuits, 3 factures/mois, pas de frais cachés."
+    },
     "plans": [
-      { "name": "Gratuit (Shine Free)", "price": "0 € / mois" },
-      { "name": "Start", "price": "9 € HT / mois (le plus populaire)" },
-      { "name": "Plus", "price": "20 € HT / mois" },
-      { "name": "Business", "price": "60 € HT / mois (SMEs/équipes)"  }
+      {
+        "name": "Gratuit (Shine Free)",
+        "price": "0 € / mois"
+      },
+      {
+        "name": "Start",
+        "price": "9 € HT / mois (le plus populaire)"
+      },
+      {
+        "name": "Plus",
+        "price": "20 € HT / mois"
+      },
+      {
+        "name": "Business",
+        "price": "60 € HT / mois (SMEs/équipes)"
+      }
     ],
     "key_features": [
       "Compte IBAN français dédié professionnel.",
@@ -22,7 +40,86 @@
       "Virements SEPA illimités (selon plan) et dépôts chèques numériques.",
       "Facturation intégrée et suivi de trésorerie.",
       "Intégrations comptables (Pennylane, Sage, etc.)."
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Shine Facture — documentation technique MCP",
+          "url": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp"
+        },
+        {
+          "label": "Shine Facture — utiliser Shine avec Claude",
+          "url": "https://help.shine.fr/shine-facture/fr/articles/17430566-utiliser-shine-avec-claude-mcp"
+        },
+        {
+          "label": "Shine — page Shine MCP",
+          "url": "https://www.shine.fr/facture-mcp/"
+        },
+        {
+          "label": "Shine — connecteur du compte pro, à venir",
+          "url": "https://help.shine.fr/fr/articles/17452219-utiliser-shine-avec-claude-le-connecteur-mcp"
+        },
+        {
+          "label": "OpenAI — serveurs MCP personnalisés dans ChatGPT",
+          "url": "https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt"
+        },
+        {
+          "label": "Shine Facture — tarifs",
+          "url": "https://www.shine.fr/tarifs-shine-facture/"
+        },
+        {
+          "label": "Shine Facture — comparer les offres",
+          "url": "https://help.shine.fr/shine-facture/fr/articles/13419459-comparer-les-offres-free-start-et-plus"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Shine MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "specific",
+          "plan_note": "Offres Start et Plus de Shine Facture, essai compris ; offre gratuite refusée.",
+          "plan_note_en": "Shine Facture's Start and Plus plans, trial included; free plan refused.",
+          "docs_url": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp"
+        }
+      ],
+      "status": "beta",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire factures, devis, clients, justificatifs, lignes bancaires et écritures",
+          "en": "Read invoices, quotes, clients, receipts, bank lines and entries"
+        },
+        {
+          "kind": "write",
+          "fr": "Préparer des brouillons ; créer et modifier clients, fournisseurs et produits",
+          "en": "Prepare drafts; create and edit clients, suppliers and products"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "no_delete"
+      ]
+    }
   },
   "fr": {
     "verdict": {
@@ -55,7 +152,11 @@
       "Séparer finances persos/pro (IBAN dédié).",
       "Gérer freelance/TPE sans déplacement à la banque."
     ],
-    "relevant_for": ["Freelanceurs français", "TPE/PME", "Auto-entrepreneurs"]
+    "relevant_for": [
+      "Freelanceurs français",
+      "TPE/PME",
+      "Auto-entrepreneurs"
+    ]
   },
   "en": {
     "verdict": {

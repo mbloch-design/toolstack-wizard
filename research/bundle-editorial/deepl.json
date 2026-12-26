@@ -1,0 +1,77 @@
+{
+  "slug": "deepl",
+  "author": "ToolTrim — Mike",
+  "verified_on": "2026-12-26",
+  "sources": [
+    {
+      "label": "DeepL — serveur MCP en ligne",
+      "url": "https://developers.deepl.com/docs/mcp"
+    },
+    {
+      "label": "DeepL — page tarifs",
+      "url": "https://www.deepl.com/fr/pro"
+    }
+  ],
+  "facts": {
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "DeepL — serveur MCP en ligne",
+          "url": "https://developers.deepl.com/docs/mcp"
+        },
+        {
+          "label": "DeepL — page tarifs",
+          "url": "https://www.deepl.com/fr/pro"
+        }
+      ],
+      "servers": [
+        {
+          "name": "DeepL MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docs_url": "https://developers.deepl.com/docs/mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire tes glossaires, tes règles de style et les langues proposées",
+          "en": "Read your glossaries, style rules and available languages"
+        },
+        {
+          "kind": "write",
+          "fr": "Traduire, reformuler et corriger ; créer un glossaire",
+          "en": "Translate, rephrase and correct; create a glossary"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer un glossaire ou une règle de style",
+          "en": "Delete a glossary or a style rule"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "admin_controls"
+      ]
+    }
+  }
+}

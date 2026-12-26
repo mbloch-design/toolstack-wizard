@@ -3,19 +3,40 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "SEMrush — Marketing Platform (site officiel)", "url": "https://www.g2.com/products/semrush/pricing" }
+    {
+      "label": "SEMrush — Marketing Platform (site officiel)",
+      "url": "https://www.g2.com/products/semrush/pricing"
+    }
   ],
   "facts": {
     "what": "Suite d'outils marketing tout-en-un couvrant le SEO, la gestion des publicités, les insights concurrents et l'analyse de contenu pour optimiser la visibilité digitale.",
     "what_en": "All-in-one marketing platform for SEO, competitive analysis, content optimization, and ad management across search and social channels.",
     "pricing_model": "Abonnement par tiers selon les fonctionnalités (SEO Classic ou Semrush One). Tarification annuelle ou mensuelle avec réductions pour paiement annuel.",
-    "free_tier": { "exists": false, "detail": "Pas de plan gratuit. Trial gratuit disponible." },
+    "free_tier": {
+      "exists": false,
+      "detail": "Pas de plan gratuit. Trial gratuit disponible."
+    },
     "plans": [
-      { "name": "Pro (annuel)", "price": "117 $ / mois, 139 $ / mois (mensuel)" },
-      { "name": "Guru (annuel)", "price": "208 $ / mois, 249 $ / mois (mensuel)" },
-      { "name": "Business (annuel)", "price": "417 $ / mois, 499 $ / mois (mensuel)" },
-      { "name": "Semrush One", "price": "199 $ / mois (combine SEO + AI Visibility)" },
-      { "name": "Add-ons", "price": "Local SEO 30 $/mo, Social 20 $/mo, Content 60 $/mo, Ads 99 $/mo" }
+      {
+        "name": "Pro (annuel)",
+        "price": "117 $ / mois, 139 $ / mois (mensuel)"
+      },
+      {
+        "name": "Guru (annuel)",
+        "price": "208 $ / mois, 249 $ / mois (mensuel)"
+      },
+      {
+        "name": "Business (annuel)",
+        "price": "417 $ / mois, 499 $ / mois (mensuel)"
+      },
+      {
+        "name": "Semrush One",
+        "price": "199 $ / mois (combine SEO + AI Visibility)"
+      },
+      {
+        "name": "Add-ons",
+        "price": "Local SEO 30 $/mo, Social 20 $/mo, Content 60 $/mo, Ads 99 $/mo"
+      }
     ],
     "key_features": [
       "SEO research et keyword tracking",
@@ -23,7 +44,58 @@
       "Audit de site",
       "Insights concurrents",
       "Gestion des publicités"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Semrush — présentation du serveur MCP",
+          "url": "https://developer.semrush.com/api/introduction/semrush-mcp/"
+        },
+        {
+          "label": "Claude — connecteur Semrush",
+          "url": "https://claude.com/marketplace/plugins/semrush"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Semrush MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read",
+          "plan": "specific",
+          "plan_note": "Semrush One Starter ou Pro+, SEO Classic Pro ou Guru. Business et Advanced demandent un lot d'unités en plus.",
+          "plan_note_en": "Semrush One Starter or Pro+, SEO Classic Pro or Guru. Business and Advanced need an extra unit package.",
+          "docs_url": "https://developer.semrush.com/api/introduction/semrush-mcp/"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les mots-clés, les liens, le trafic, les audits et le suivi de positions",
+          "en": "Read keywords, links, traffic, audits and position tracking"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
+    }
   },
   "fr": {
     "verdict": {
@@ -57,7 +129,11 @@
       "Auditer un site pour identifier les problèmes SEO.",
       "Gérer les campagnes publicitaires PPC."
     ],
-    "relevant_for": ["Agences marketing", "Entreprises e-commerce", "Consultants SEO"]
+    "relevant_for": [
+      "Agences marketing",
+      "Entreprises e-commerce",
+      "Consultants SEO"
+    ]
   },
   "en": {
     "verdict": {

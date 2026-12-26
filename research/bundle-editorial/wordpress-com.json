@@ -3,19 +3,40 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "WordPress.com — Managed Website Platform (site officiel)", "url": "https://wordpress.com" }
+    {
+      "label": "WordPress.com — Managed Website Platform (site officiel)",
+      "url": "https://wordpress.com"
+    }
   ],
   "facts": {
     "what": "Plateforme WordPress managée permettant de créer et de lancer des sites web, des blogs et des boutiques e-commerce. Offre hébergement intégré, SSL, et domaine custom (après 1er an gratuit).",
     "what_en": "Managed WordPress platform for creating and launching websites, blogs, and e-commerce stores. Features integrated hosting, SSL, and custom domain (free first year).",
     "pricing_model": "Modèle freemium. Tier gratuit avec limitations, plans payants pour domaine custom, plugins, e-commerce.",
-    "free_tier": { "exists": true, "detail": "Tier gratuit : subdomaine wordpress.com, pas de domaine custom, pas de plugins, branding WordPress.com visible, pas de publicités." },
+    "free_tier": {
+      "exists": true,
+      "detail": "Tier gratuit : subdomaine wordpress.com, pas de domaine custom, pas de plugins, branding WordPress.com visible, pas de publicités."
+    },
     "plans": [
-      { "name": "Free", "price": "Gratuit avec limitations" },
-      { "name": "Personal", "price": "4 € par an (facturation annuelle) ou 9 € par mois" },
-      { "name": "Premium", "price": "8 € par an ou 18 € par mois" },
-      { "name": "Business", "price": "25 € par an ou 40 € par mois" },
-      { "name": "Commerce", "price": "45 € par an ou 70 € par mois" }
+      {
+        "name": "Free",
+        "price": "Gratuit avec limitations"
+      },
+      {
+        "name": "Personal",
+        "price": "4 € par an (facturation annuelle) ou 9 € par mois"
+      },
+      {
+        "name": "Premium",
+        "price": "8 € par an ou 18 € par mois"
+      },
+      {
+        "name": "Business",
+        "price": "25 € par an ou 40 € par mois"
+      },
+      {
+        "name": "Commerce",
+        "price": "45 € par an ou 70 € par mois"
+      }
     ],
     "key_features": [
       "Tier gratuit permanent (6GB stockage, subdomaine)",
@@ -25,7 +46,78 @@
       "50,000+ plugins disponibles (Business+)",
       "Monétisation et paiements intégrés",
       "Hébergement managé et support 24/7 (Business+)"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "WordPress.com — connecter un assistant",
+          "url": "https://wordpress.com/support/mcp/"
+        },
+        {
+          "label": "WordPress.com — utiliser Claude",
+          "url": "https://wordpress.com/support/mcp/connect-claude/"
+        },
+        {
+          "label": "WordPress.com — serveur MCP",
+          "url": "https://wordpress.com/support/mcp/mcp-server/"
+        },
+        {
+          "label": "WordPress.com — liste des outils",
+          "url": "https://wordpress.com/support/mcp/tools-reference/"
+        }
+      ],
+      "servers": [
+        {
+          "name": "WordPress.com MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docs_url": "https://wordpress.com/support/mcp/"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire articles, pages, commentaires, réglages et statistiques",
+          "en": "Read posts, pages, comments, settings and stats"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et modifier articles, pages, médias et réglages du site",
+          "en": "Create and edit posts, pages, media and site settings"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer pour de bon une image, une catégorie ou une étiquette",
+          "en": "Permanently delete an image, a category or a tag"
+        },
+        {
+          "kind": "send",
+          "fr": "Publier un article, qui part aussi par e-mail aux abonnés",
+          "en": "Publish a post, which also goes out by email to subscribers"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
+    }
   },
   "fr": {
     "verdict": {
@@ -59,7 +151,12 @@
       "Lancer une petite boutique e-commerce.",
       "Construire un site vitrine pour freelancer/PME."
     ],
-    "relevant_for": ["Bloggers", "Freelancers", "PME", "Boutiques simples"]
+    "relevant_for": [
+      "Bloggers",
+      "Freelancers",
+      "PME",
+      "Boutiques simples"
+    ]
   },
   "en": {
     "verdict": {

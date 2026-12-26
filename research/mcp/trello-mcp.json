@@ -1,0 +1,337 @@
+{
+  "slug": "trello-mcp",
+  "name": "Trello MCP",
+  "publisher": "Atlassian",
+  "official": true,
+  "host_tool": "trello",
+  "category": "project-management",
+  "summary": {
+    "fr": "Le serveur officiel de Trello laisse ton assistant lire et ranger tes tableaux : cartes, listes, étapes, commentaires et échéances. Il archive, mais ne supprime jamais pour de bon. Il marche avec toutes les offres Trello.",
+    "en": "Trello's official server lets your assistant read and tidy your boards: cards, lists, checklists, comments and due dates. It archives, but never deletes for good. It works with every Trello plan."
+  },
+  "card": {
+    "fr": "Tes cartes rangées, rien de supprimé.",
+    "en": "Your cards tidied, nothing deleted."
+  },
+  "meta_description": {
+    "fr": "Trello dans Claude ou ChatGPT : retards listés, cartes créées depuis tes notes, tableaux rangés. L'assistant archive, il ne supprime pas. Notre avis.",
+    "en": "Trello in Claude or ChatGPT: late cards listed, cards created from your notes, boards tidied up. The assistant archives, it never deletes. Our view."
+  },
+  "examples": [
+    {
+      "fr": "Qu'est-ce qui est en retard sur mes tableaux ?",
+      "en": "What is overdue across my boards?"
+    },
+    {
+      "fr": "Crée une carte par tâche à partir de ces notes de réunion.",
+      "en": "Create one card per task from these meeting notes."
+    },
+    {
+      "fr": "Résume les derniers commentaires de la carte Lancement.",
+      "en": "Summarise the latest comments on the Launch card."
+    }
+  ],
+  "for": {
+    "fr": "Tu suis tes projets dans Trello et tes tableaux débordent.",
+    "en": "You track your projects in Trello and your boards are overflowing."
+  },
+  "not_for": {
+    "fr": "Ton équipe travaille dans Jira ou Confluence : Atlassian a un autre serveur pour ça.",
+    "en": "Your team works in Jira or Confluence: Atlassian has another server for that."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Espace par espace",
+        "en": "Workspace by workspace"
+      },
+      "icon": "limit",
+      "fr": "À la connexion, tu choisis les espaces de travail ouverts. Les autres restent invisibles.",
+      "en": "When connecting, you choose which workspaces to open. The others stay invisible."
+    },
+    {
+      "title": {
+        "fr": "Pas de suppression",
+        "en": "No deletion"
+      },
+      "icon": "confirm",
+      "fr": "L'assistant peut archiver un tableau, une liste ou une carte. Il ne peut pas les supprimer.",
+      "en": "The assistant can archive a board, a list or a card. It cannot delete them."
+    },
+    {
+      "title": {
+        "fr": "Tes droits, pas plus",
+        "en": "Your rights, no more"
+      },
+      "icon": "account",
+      "fr": "Il ne fait que ce que ton compte Trello permet déjà.",
+      "en": "It only does what your Trello account already allows."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Fonctionne avec toutes les offres Trello, y compris la gratuite.",
+      "en": "Works with every Trello plan, including the free one."
+    },
+    "advanced": {
+      "fr": "Attribuer une étape ou lui donner une date demande Standard ou plus. Réserver un créneau de concentration demande Premium ou Enterprise.",
+      "en": "Assigning a checklist item or giving it a date requires Standard or above. Booking focus time requires Premium or Enterprise."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Liste mes tableaux Trello.",
+        "en": "List my Trello boards."
+      },
+      {
+        "fr": "Quelles cartes sont à rendre cette semaine ?",
+        "en": "Which cards are due this week?"
+      },
+      {
+        "fr": "Où en est le tableau Studio Martin ?",
+        "en": "Where does the Studio Martin board stand?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Ajoute une carte « Test ToolTrim » dans ma boîte de réception Trello.",
+        "en": "Add a card called “ToolTrim test” to my Trello Inbox."
+      },
+      "check": {
+        "fr": "Elle apparaît dans la boîte de réception de Trello. Archive-la ensuite.",
+        "en": "It shows up in your Trello Inbox. Archive it afterwards."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Aucun espace n'apparaît ? Tu t'es peut-être connecté avec un autre compte Atlassian que celui de Trello.",
+      "en": "No workspace shows up? You may have signed in with a different Atlassian account from your Trello one."
+    },
+    {
+      "fr": "L'accès est restreint ? L'administrateur de ton organisation doit l'autoriser.",
+      "en": "Access is restricted? Your organisation's admin has to allow it."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.trello.com/v1. Connexion par OAuth.",
+      "en": "Server address: https://mcp.trello.com/v1. Sign-in by OAuth."
+    },
+    {
+      "fr": "Un nouveau droit demande de déconnecter puis reconnecter Trello.",
+      "en": "A new permission means disconnecting and reconnecting Trello."
+    },
+    {
+      "fr": "L'assistant ajoute des liens aux cartes, pas encore des fichiers de ton ordinateur.",
+      "en": "The assistant attaches links to cards, not files from your computer yet."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire tableaux, cartes, commentaires, historique et agenda relié",
+      "en": "Read boards, cards, comments, history and linked calendar"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer, modifier, déplacer et archiver cartes et tableaux, commenter",
+      "en": "Create, edit, move and archive cards and boards, comment"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "voir tes tableaux, tes cartes et leurs commentaires",
+        "en": "see your boards, cards and their comments"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer une carte, la déplacer, l'archiver",
+        "en": "create a card, move it, archive it"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "no_delete",
+    "admin_controls"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Cherche Trello dans l'annuaire des connecteurs de Claude et connecte-toi. Choisis ensuite les espaces de travail et les droits.",
+        "en": "Search for Trello in Claude's connector directory and sign in. Then choose the workspaces and permissions."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Ouvre la page Trello dans les applications de ChatGPT, connecte-toi, puis choisis les espaces de travail.",
+        "en": "Open the Trello page in ChatGPT's apps, sign in, then choose the workspaces."
+      }
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.trello.com/v1"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "cursor",
+    "vscode",
+    "Gemini CLI"
+  ],
+  "docs_url": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+  "sources": [
+    {
+      "label": "Atlassian — connecter Trello à un assistant",
+      "url": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/"
+    },
+    {
+      "label": "Atlassian — dépôt du serveur Trello",
+      "url": "https://github.com/atlassian/trello-mcp-server"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tes tableaux Trello servent de grenier ? Branche ton assistant et fais le ménage à deux. Il ne sait qu'archiver, donc une erreur se rattrape.",
+      "en": "Your Trello boards have turned into an attic? Plug in your assistant and tidy up together. It can only archive, so a mistake can be undone.",
+      "source": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/"
+    },
+    "intro": {
+      "fr": "Un tableau Trello commence toujours propre. Trois projets plus tard, on n'ose plus ouvrir la colonne « En cours ». Ici, tu demandes ce qui traîne, et tu tranches. Le connecteur, c'est le lien entre ton assistant et tes tableaux.",
+      "en": "A Trello board always starts out clean. Three projects later, nobody dares open the “In progress” column. Here, you ask what is lingering, and you decide. The connector is the link between your assistant and your boards."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Après la réunion",
+          "en": "After the meeting"
+        },
+        "ask": {
+          "fr": "Voici mes notes. Crée une carte par tâche dans le tableau Studio Martin, avec une date quand elle est donnée.",
+          "en": "Here are my notes. Create one card per task on the Studio Martin board, with a date when there is one."
+        },
+        "gain": {
+          "fr": "Les notes deviennent des tâches.",
+          "en": "Notes become tasks."
+        },
+        "source": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+        "icon": "meeting"
+      },
+      {
+        "title": {
+          "fr": "Le point du lundi",
+          "en": "The Monday check"
+        },
+        "ask": {
+          "fr": "Montre ce qui est en retard et ce qui arrive cette semaine, tableau par tableau.",
+          "en": "Show what is overdue and what is due this week, board by board."
+        },
+        "gain": {
+          "fr": "Ta semaine, sans ouvrir dix tableaux.",
+          "en": "Your week, without opening ten boards."
+        },
+        "source": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+        "icon": "week"
+      },
+      {
+        "title": {
+          "fr": "Le grand ménage",
+          "en": "The big clean-up"
+        },
+        "ask": {
+          "fr": "Liste les cartes de ma boîte de réception qui ont plus d'un mois. Attends mon accord avant d'archiver.",
+          "en": "List the cards in my Inbox that are over a month old. Wait for my approval before archiving."
+        },
+        "gain": {
+          "fr": "Une boîte vide, sans regret.",
+          "en": "An empty inbox, no regrets."
+        },
+        "source": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+        "icon": "task"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "N'ouvre qu'un espace",
+          "en": "Open one workspace"
+        },
+        "source": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+        "icon": "limit",
+        "fr": "Commence par l'espace d'un seul projet. Tu en ajouteras d'autres en te reconnectant.",
+        "en": "Start with a single project's workspace. You can add others by reconnecting."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Ton équipe a vu passer un commentaire ?",
+          "en": "Your team saw a comment go by?"
+        },
+        "fr": "L'assistant écrit et attribue avec ton compte. Les autres membres du tableau voient le résultat.",
+        "en": "The assistant writes and assigns with your account. The other board members see the result.",
+        "workaround": {
+          "fr": "Demande le texte dans la conversation avant de le laisser commenter.",
+          "en": "Ask for the text in the chat before letting it comment."
+        },
+        "source": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+        "community": false,
+        "icon": "guest"
+      },
+      {
+        "title": {
+          "fr": "Une étape refuse sa date ?",
+          "en": "A checklist item refuses its date?"
+        },
+        "fr": "Dater ou attribuer une étape n'est pas compris dans l'offre gratuite de Trello.",
+        "en": "Dating or assigning a checklist item is not part of Trello's free plan.",
+        "workaround": {
+          "fr": "Mets la date sur la carte entière.",
+          "en": "Put the date on the whole card."
+        },
+        "source": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+        "community": false,
+        "icon": "limit"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Atlassian — connecter Trello à un assistant",
+        "url": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/"
+      }
+    ]
+  }
+}

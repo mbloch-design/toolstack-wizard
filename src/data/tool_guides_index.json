@@ -1522,7 +1522,7 @@
         {
           "slug": "n8n",
           "name": "n8n",
-          "hasPricing": false,
+          "hasPricing": true,
           "logo": "https://raw.githubusercontent.com/n8n-io/n8n/a2c19e46974990c39007ffe64ab2ae908fe2f1b9/assets/n8n-logo.png",
           "websiteUrl": "https://n8n.io"
         }
@@ -2805,7 +2805,7 @@
         {
           "slug": "n8n",
           "name": "n8n",
-          "hasPricing": false,
+          "hasPricing": true,
           "logo": "https://raw.githubusercontent.com/n8n-io/n8n/a2c19e46974990c39007ffe64ab2ae908fe2f1b9/assets/n8n-logo.png",
           "websiteUrl": "https://n8n.io"
         }

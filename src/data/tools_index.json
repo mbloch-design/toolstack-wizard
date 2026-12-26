@@ -3908,6 +3908,14 @@
       "reasonEn": "ClickUp bundles tasks, docs, chat, and automations into one tool. For comparable functional coverage, ClickUp Business ($12/month/user, annual) costs roughly half as much as Asana Advanced ($24.99/month/user).",
       "performanceGain": "ClickUp Business (12$/mois/utilisateur) couvre l'essentiel d'Asana Advanced (24,99$/mois/utilisateur) pour environ moitié moins cher, avec docs et chat en plus.",
       "performanceGainEn": "ClickUp Business ($12/month/user) covers most of what Asana Advanced ($24.99/month/user) offers for roughly half the price, with docs and chat included."
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
     }
   },
   {
@@ -7162,7 +7170,15 @@
       "calendly",
       "zcal"
     ],
-    "freeAlternative": "cal-com"
+    "freeAlternative": "cal-com",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "calendly",
@@ -10946,7 +10962,9 @@
     "alternatives": [
       "github-copilot",
       "zed",
-      "windsurf"
+      "windsurf",
+      "claude-code",
+      "codex"
     ],
     "substitutable": false
   },
@@ -14658,7 +14676,8 @@
     ],
     "alternatives": [
       "otter-ai",
-      "granola"
+      "granola",
+      "fireflies"
     ]
   },
   {
@@ -16650,6 +16669,14 @@
       "reason": "Plus structurant pour les sites complexes et les CMS avancés.",
       "saving": 0,
       "performanceGain": "CMS avancé, contrôle technique fin, meilleur pour les sites content-heavy"
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
     }
   },
   {
@@ -17824,7 +17851,9 @@
     ],
     "alternatives": [
       "cursor",
-      "windsurf"
+      "windsurf",
+      "claude-code",
+      "codex"
     ],
     "betterAlternative": {
       "tool": "cursor",
@@ -19130,7 +19159,8 @@
     "alternatives": [
       "fathom",
       "otter-ai",
-      "tldv"
+      "tldv",
+      "fireflies"
     ]
   },
   {
@@ -26636,7 +26666,15 @@
       "mailerlite",
       "activecampaign"
     ],
-    "freeAlternative": "Brevo"
+    "freeAlternative": "Brevo",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "mailerlite",
@@ -26678,7 +26716,15 @@
       "kit",
       "brevo",
       "beehiiv"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "mailgun",
@@ -28041,7 +28087,15 @@
       "Agences",
       "Créateurs multi-réseaux"
     ],
-    "prescription_quality": "silence"
+    "prescription_quality": "silence",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "microsoft-365",
@@ -28205,7 +28259,15 @@
     "prescription_quality": "ferme",
     "personas": [
       "marc"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "local"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "microsoft-defender",
@@ -29595,9 +29657,35 @@
     "id": "n8n",
     "slug": "n8n",
     "name": "n8n",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 2,
+      "utilisation": 4,
+      "puissance": 5,
+      "reversibilite": 4,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
     "categoryId": "automation",
-    "shortDescription": "Automatisation de workflows open source",
-    "shortDescriptionEn": "Open-source workflow automation.",
+    "shortDescription": "Automatisation par étapes, en ligne ou sur ton serveur",
+    "shortDescriptionEn": "Step-by-step automation, hosted or on your own server",
+    "pricing": {
+      "free": "Version Community gratuite, à installer sur ton serveur. En ligne : essai gratuit, sans offre gratuite.",
+      "paid": "Starter : 20 €/mois ; Pro : 50 €/mois, payés à l'année."
+    },
+    "pricingEn": {
+      "free": "Free Community version, to install on your own server. Online: free trial, no free plan.",
+      "paid": "Starter: €20/month; Pro: €50/month, billed annually."
+    },
+    "defaultMonthlyPrice": 20,
+    "compareMonthlyPrice": 20,
+    "nativePrices": [
+      {
+        "amount": 20,
+        "currency": "EUR",
+        "period": "monthly"
+      }
+    ],
     "websiteUrl": "https://n8n.io",
     "ogImageUrl": "https://n8niostorageaccount.blob.core.windows.net/n8nio-strapi-blobs-stage/assets/og_image_website_3_afd66761a9.png",
     "logo": "https://raw.githubusercontent.com/n8n-io/n8n/a2c19e46974990c39007ffe64ab2ae908fe2f1b9/assets/n8n-logo.png",
@@ -29615,7 +29703,15 @@
     "alternatives": [
       "zapier",
       "make"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "namecheap",
@@ -31799,7 +31895,8 @@
     ],
     "alternatives": [
       "fathom",
-      "riverside"
+      "riverside",
+      "fireflies"
     ],
     "betterAlternative": {
       "tool": "descript",
@@ -38190,7 +38287,10 @@
       "Créateurs de contenu",
       "Graphistes / marketeurs"
     ],
-    "prescription_quality": "silence"
+    "prescription_quality": "silence",
+    "alternatives": [
+      "photoroom"
+    ]
   },
   {
     "id": "render",
@@ -41034,7 +41134,15 @@
       "similarweb",
       "ahrefs",
       "screaming-frog"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "sendible",
@@ -46740,7 +46848,15 @@
       "Gestionnaires de projets simples"
     ],
     "prescription_quality": "question",
-    "freeAlternative": "todoist"
+    "freeAlternative": "todoist",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "toggl",
@@ -47447,7 +47563,15 @@
       "asana",
       "jira"
     ],
-    "freeAlternative": "Notion"
+    "freeAlternative": "Notion",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "tremor",
@@ -48048,7 +48172,15 @@
       "jotform",
       "tally",
       "fillout"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "typefully",
@@ -50303,7 +50435,8 @@
     "alternatives": [
       "miro",
       "figma",
-      "flowmapp"
+      "flowmapp",
+      "napkin"
     ]
   },
   {
@@ -50517,7 +50650,15 @@
       "wordpress-com",
       "woocommerce",
       "bubble"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "wized",
@@ -50820,7 +50961,15 @@
       "wix",
       "webflow",
       "cargo-site"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "workable",
@@ -62618,6 +62767,379 @@
       "sharepoint",
       "box",
       "airslate"
+    ]
+  },
+  {
+    "id": "deepl",
+    "slug": "deepl",
+    "name": "DeepL",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 5,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 4,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "categoryId": "ai-general",
+    "shortDescription": "Le traducteur en ligne qui accepte aussi tes fichiers Word, PowerPoint et PDF. Il corrige et reformule aussi tes textes.",
+    "shortDescriptionEn": "The online translator that also takes your Word, PowerPoint and PDF files. It also corrects and rephrases your texts.",
+    "pricing": {
+      "free": "Version gratuite : 50 000 caractères et 1 fichier par mois.",
+      "paid": "Individual : 7,49 €/mois ; Team : 24,99 €/mois par personne ; Business : 49,99 €/mois par personne. TVA incluse, facturé à l'année."
+    },
+    "pricingEn": {
+      "free": "Free version: 50,000 characters and 1 file per month.",
+      "paid": "Individual: €7.49/month; Team: €24.99/month per person; Business: €49.99/month per person. VAT included, billed yearly."
+    },
+    "defaultMonthlyPrice": 7.49,
+    "compareMonthlyPrice": 7.49,
+    "nativePrices": [
+      {
+        "amount": 7.49,
+        "currency": "EUR",
+        "period": "monthly"
+      }
+    ],
+    "websiteUrl": "https://www.deepl.com/fr/translator",
+    "logo": "https://static.deepl.com/img/logo/DeepL_Logo_darkBlue_v2.svg",
+    "tool_type": "ia",
+    "substitution_cluster_v2": "ai-translation",
+    "functional_needs": [
+      "traduction",
+      "redaction"
+    ],
+    "verticals": [
+      "consultant-b2b",
+      "newslettiste-auteur",
+      "createur-contenu"
+    ],
+    "relevantFor": [
+      "Freelances avec des clients à l'étranger",
+      "Consultants qui livrent en deux langues",
+      "Rédacteurs qui adaptent leurs contenus"
+    ],
+    "prescription_quality": "question",
+    "alternatives": [
+      "chatgpt",
+      "claude",
+      "mistral-vibe"
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
+  },
+  {
+    "id": "claude-code",
+    "slug": "claude-code",
+    "name": "Claude Code",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 5,
+      "reversibilite": 4,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "categoryId": "ai-general",
+    "shortDescription": "L'agent de code d'Anthropic. Tu décris un bug ou une fonction, il lit ton projet, modifie les fichiers et te laisse relire.",
+    "shortDescriptionEn": "Anthropic's coding agent. You describe a bug or a feature, it reads your project, edits the files and lets you review.",
+    "pricing": {
+      "free": "Pas d'accès avec l'offre gratuite de Claude.",
+      "paid": "Compris dans Claude Pro : 17 $/mois à l'année ; Max : 100 $/mois ; Ultra : 200 $/mois ; Team : 20 $/mois par personne à l'année. Hors taxes."
+    },
+    "pricingEn": {
+      "free": "Not available on Claude's free plan.",
+      "paid": "Included in Claude Pro: $17/month billed yearly; Max: $100/month; Ultra: $200/month; Team: $20/month per person billed yearly. Excluding tax."
+    },
+    "defaultMonthlyPrice": 17,
+    "compareMonthlyPrice": 17,
+    "nativePrices": [
+      {
+        "amount": 17,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
+    "websiteUrl": "https://claude.com/product/claude-code",
+    "logo": "https://claude.com/favicon.ico",
+    "tool_type": "ia",
+    "substitution_cluster_v2": "ai-code-assistant",
+    "functional_needs": [
+      "coding",
+      "documentation"
+    ],
+    "verticals": [
+      "developpeur-solo",
+      "ai-builder",
+      "cto-lead-tech"
+    ],
+    "relevantFor": [
+      "Développeurs freelances",
+      "Créateurs d'applications qui savent relire du code",
+      "Petites équipes techniques"
+    ],
+    "prescription_quality": "question",
+    "alternatives": [
+      "codex",
+      "cursor",
+      "github-copilot"
+    ]
+  },
+  {
+    "id": "codex",
+    "slug": "codex",
+    "name": "Codex",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 5,
+      "reversibilite": 4,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "categoryId": "ai-general",
+    "shortDescription": "L'agent de code d'OpenAI, compris dans ChatGPT. Il corrige un bug, écrit une fonction ou relit ton code, sur ton ordinateur ou à distance.",
+    "shortDescriptionEn": "OpenAI's coding agent, included in ChatGPT. It fixes a bug, writes a feature or reviews your code, on your computer or remotely.",
+    "pricing": {
+      "free": "Compris dans ChatGPT Free, pour de petites tâches. Go : 8 $/mois.",
+      "paid": "Compris dans ChatGPT Plus : 23 €/mois ; Pro : à partir de 103 €/mois ; Business : 21 €/mois par personne à l'année."
+    },
+    "pricingEn": {
+      "free": "Included in ChatGPT Free, for small tasks. Go: $8/month.",
+      "paid": "Included in ChatGPT Plus: €23/month; Pro: from €103/month; Business: €21/month per person billed yearly."
+    },
+    "defaultMonthlyPrice": 23,
+    "compareMonthlyPrice": 23,
+    "nativePrices": [
+      {
+        "amount": 23,
+        "currency": "EUR",
+        "period": "monthly"
+      }
+    ],
+    "websiteUrl": "https://openai.com/codex/",
+    "logo": "https://openai.com/favicon.ico",
+    "tool_type": "ia",
+    "substitution_cluster_v2": "ai-code-assistant",
+    "functional_needs": [
+      "coding",
+      "documentation"
+    ],
+    "verticals": [
+      "developpeur-solo",
+      "ai-builder",
+      "cto-lead-tech"
+    ],
+    "relevantFor": [
+      "Développeurs déjà abonnés à ChatGPT",
+      "Créateurs d'applications qui savent relire du code",
+      "Équipes qui relisent beaucoup de code"
+    ],
+    "prescription_quality": "question",
+    "alternatives": [
+      "claude-code",
+      "cursor",
+      "github-copilot"
+    ]
+  },
+  {
+    "id": "photoroom",
+    "slug": "photoroom",
+    "name": "Photoroom",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 5,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 4,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "categoryId": "creation",
+    "shortDescription": "L'application française qui détoure tes photos de produits et change le fond. Elle les prépare pour ta boutique, sur mobile et ordinateur.",
+    "shortDescriptionEn": "The French app that cuts out your product photos and changes the background. It gets them ready for your shop, on mobile and desktop.",
+    "pricing": {
+      "free": "Démarrage gratuit possible. Les limites ne sont pas chiffrées sur la page des prix.",
+      "paid": "Pro : 7,50 $/mois ; Max : 20,99 $/mois ; Ultra : 82,50 $/mois. TVA comprise, facturé à l'année."
+    },
+    "pricingEn": {
+      "free": "You can start for free. The limits are not given in figures on the pricing page.",
+      "paid": "Pro: $7.50/month; Max: $20.99/month; Ultra: $82.50/month. VAT included, billed yearly."
+    },
+    "defaultMonthlyPrice": 6.44,
+    "compareMonthlyPrice": 6.44,
+    "nativePrices": [
+      {
+        "amount": 7.5,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
+    "websiteUrl": "https://www.photoroom.com/fr",
+    "logo": "https://www.photoroom.com/favicon.ico",
+    "tool_type": "ia",
+    "substitution_cluster_v2": "ai-image-enhancement",
+    "functional_needs": [
+      "retouche-photo",
+      "generation-image",
+      "design-visuel"
+    ],
+    "verticals": [
+      "graphiste-da",
+      "createur-contenu"
+    ],
+    "relevantFor": [
+      "Créateurs qui vendent en ligne",
+      "Graphistes qui préparent des fiches produit",
+      "Petites marques sans studio photo"
+    ],
+    "prescription_quality": "question",
+    "alternatives": [
+      "remove-bg",
+      "canva",
+      "adobe-express"
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
+  },
+  {
+    "id": "fireflies",
+    "slug": "fireflies",
+    "name": "Fireflies",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 4,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "categoryId": "ai-general",
+    "shortDescription": "L'assistant qui enregistre tes réunions, les transcrit et en tire un résumé avec les actions à faire.",
+    "shortDescriptionEn": "The assistant that records your meetings, transcribes them and draws a summary with the actions to take.",
+    "pricing": {
+      "free": "Version gratuite : transcription, résumés limités et 400 minutes de stockage par équipe.",
+      "paid": "Pro : 10 $/mois ; Business : 19 $/mois ; Enterprise : 39 $/mois. Par personne, facturé à l'année."
+    },
+    "pricingEn": {
+      "free": "Free version: transcription, limited summaries and 400 minutes of storage per team.",
+      "paid": "Pro: $10/month; Business: $19/month; Enterprise: $39/month. Per person, billed yearly."
+    },
+    "defaultMonthlyPrice": 8.59,
+    "compareMonthlyPrice": 8.59,
+    "nativePrices": [
+      {
+        "amount": 10,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
+    "websiteUrl": "https://fireflies.ai/",
+    "logo": "https://fireflies.ai/apple-icon.png",
+    "tool_type": "ia",
+    "substitution_cluster_v2": "ai-note-taking",
+    "functional_needs": [
+      "meeting-notes",
+      "transcription",
+      "ai-assistant"
+    ],
+    "verticals": [
+      "consultant-b2b",
+      "business-ops"
+    ],
+    "relevantFor": [
+      "Consultants qui enchaînent les appels",
+      "Commerciaux qui suivent plusieurs clients",
+      "Petites équipes à distance"
+    ],
+    "prescription_quality": "question",
+    "alternatives": [
+      "fathom",
+      "granola",
+      "otter-ai"
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
+  },
+  {
+    "id": "napkin",
+    "slug": "napkin",
+    "name": "Napkin AI",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 5,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 4,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "categoryId": "creation",
+    "shortDescription": "Tu colles un texte, Napkin te propose des schémas, des graphiques ou des cartes mentales à retoucher.",
+    "shortDescriptionEn": "Paste a text and Napkin suggests diagrams, charts or mind maps for you to edit.",
+    "pricing": {
+      "free": "Version gratuite : 500 crédits par semaine, export PNG et PDF, avec la marque Napkin.",
+      "paid": "Plus : 9 €/mois ; Pro : 22 €/mois. Par personne, facturé à l'année."
+    },
+    "pricingEn": {
+      "free": "Free version: 500 credits per week, PNG and PDF export, with Napkin branding.",
+      "paid": "Plus: €9/month; Pro: €22/month. Per person, billed yearly."
+    },
+    "defaultMonthlyPrice": 9,
+    "compareMonthlyPrice": 9,
+    "nativePrices": [
+      {
+        "amount": 9,
+        "currency": "EUR",
+        "period": "monthly"
+      }
+    ],
+    "websiteUrl": "https://www.napkin.ai/",
+    "logo": "https://www.napkin.ai/apple-touch-icon.png",
+    "tool_type": "ia",
+    "substitution_cluster_v2": "presentation-software",
+    "functional_needs": [
+      "presentations",
+      "diagramming",
+      "creation-contenu"
+    ],
+    "verticals": [
+      "consultant-b2b",
+      "createur-contenu"
+    ],
+    "relevantFor": [
+      "Consultants qui expliquent des méthodes",
+      "Formateurs et coachs",
+      "Créateurs de contenu"
+    ],
+    "prescription_quality": "question",
+    "alternatives": [
+      "gamma",
+      "whimsical",
+      "piktochart",
+      "canva"
     ]
   }
 ]

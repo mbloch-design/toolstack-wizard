@@ -3,18 +3,36 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "Trello — pricing et plans (site officiel)", "url": "https://trello.com/pricing" }
+    {
+      "label": "Trello — pricing et plans (site officiel)",
+      "url": "https://trello.com/pricing"
+    }
   ],
   "facts": {
     "what": "Outil de gestion de projet visuellement axé sur Kanban, avec un plan gratuit pour 10 tableaux/10 collaborateurs, et plans payants scalables pour équipes illimitées et automation avancée.",
     "what_en": "Visual Kanban-based project management tool, with a free plan for 10 boards/10 collaborators, and scalable paid plans for unlimited teams and advanced automation.",
     "pricing_model": "Freemium avec abonnement par utilisateur",
-    "free_tier": { "exists": true, "detail": "Plan gratuit : jusqu'à 10 tableaux, 10 collaborateurs par Workspace, 250 automations/mois, 10 Mo/fichier." },
+    "free_tier": {
+      "exists": true,
+      "detail": "Plan gratuit : jusqu'à 10 tableaux, 10 collaborateurs par Workspace, 250 automations/mois, 10 Mo/fichier."
+    },
     "plans": [
-      { "name": "Free", "price": "Gratuit (10 tableaux, 10 collaborateurs)" },
-      { "name": "Standard", "price": "$5/user/mois en annuel ou $6/user/mois en mensuel" },
-      { "name": "Premium", "price": "$10/user/mois en annuel ou $12.50/user/mois en mensuel" },
-      { "name": "Enterprise", "price": "$17.50/user/mois en annuel (Workspaces illimités, SSO)" }
+      {
+        "name": "Free",
+        "price": "Gratuit (10 tableaux, 10 collaborateurs)"
+      },
+      {
+        "name": "Standard",
+        "price": "$5/user/mois en annuel ou $6/user/mois en mensuel"
+      },
+      {
+        "name": "Premium",
+        "price": "$10/user/mois en annuel ou $12.50/user/mois en mensuel"
+      },
+      {
+        "name": "Enterprise",
+        "price": "$17.50/user/mois en annuel (Workspaces illimités, SSO)"
+      }
     ],
     "key_features": [
       "Tableaux Kanban visuels et flexibles",
@@ -23,7 +41,63 @@
       "Automations (Standard et +)",
       "Power-Ups et intégrations (100+)",
       "Modèles de Workspace réutilisables"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Atlassian — connecter Trello à un assistant",
+          "url": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/"
+        },
+        {
+          "label": "Atlassian — dépôt du serveur Trello",
+          "url": "https://github.com/atlassian/trello-mcp-server"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Trello MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docs_url": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire tableaux, cartes, commentaires, historique et agenda relié",
+          "en": "Read boards, cards, comments, history and linked calendar"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer, modifier, déplacer et archiver cartes et tableaux, commenter",
+          "en": "Create, edit, move and archive cards and boards, comment"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "no_delete",
+        "admin_controls"
+      ]
+    }
   },
   "fr": {
     "verdict": {
@@ -58,7 +132,12 @@
       "Gérer les tâches d'une équipe marketing de 5 personnes.",
       "Suivre l'onboarding client avec checklist collaborative."
     ],
-    "relevant_for": ["Startups et PME", "Équipes marketing", "Équipes agiles", "Petits studios créatifs"]
+    "relevant_for": [
+      "Startups et PME",
+      "Équipes marketing",
+      "Équipes agiles",
+      "Petits studios créatifs"
+    ]
   },
   "en": {
     "verdict": {

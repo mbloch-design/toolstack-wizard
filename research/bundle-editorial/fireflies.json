@@ -1,0 +1,81 @@
+{
+  "slug": "fireflies",
+  "author": "ToolTrim — Mike",
+  "verified_on": "2026-12-26",
+  "sources": [
+    {
+      "label": "Fireflies — configurer le serveur MCP",
+      "url": "https://docs.fireflies.ai/getting-started/mcp-configuration"
+    },
+    {
+      "label": "Fireflies — liste des outils",
+      "url": "https://docs.fireflies.ai/mcp-tools/overview"
+    },
+    {
+      "label": "Fireflies — guide des connecteurs",
+      "url": "https://guide.fireflies.ai/articles/8272956938-learn-about-the-fireflies-mcp-server"
+    }
+  ],
+  "facts": {
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Fireflies — configurer le serveur MCP",
+          "url": "https://docs.fireflies.ai/getting-started/mcp-configuration"
+        },
+        {
+          "label": "Fireflies — liste des outils",
+          "url": "https://docs.fireflies.ai/mcp-tools/overview"
+        },
+        {
+          "label": "Fireflies — guide des connecteurs",
+          "url": "https://guide.fireflies.ai/articles/8272956938-learn-about-the-fireflies-mcp-server"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Fireflies MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docs_url": "https://docs.fireflies.ai/getting-started/mcp-configuration"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les transcriptions, les résumés et les statistiques",
+          "en": "Read transcripts, summaries and statistics"
+        },
+        {
+          "kind": "write",
+          "fr": "Partager, renommer et ranger une réunion ; créer un extrait",
+          "en": "Share, rename and file a meeting; create a clip"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "no_delete"
+      ]
+    }
+  }
+}

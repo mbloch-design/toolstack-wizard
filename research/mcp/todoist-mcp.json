@@ -1,0 +1,357 @@
+{
+  "slug": "todoist-mcp",
+  "name": "Todoist MCP",
+  "publisher": "Doist",
+  "official": true,
+  "host_tool": "todoist",
+  "category": "organization",
+  "summary": {
+    "fr": "Le serveur officiel de Todoist laisse ton assistant lire, ajouter, déplacer et terminer tes tâches. Il marche avec toutes les offres, gratuite comprise. Tu peux choisir un accès en lecture seule à la connexion.",
+    "en": "Todoist's official server lets your assistant read, add, move and complete your tasks. It works with every plan, the free one included. You can choose read-only access when connecting."
+  },
+  "card": {
+    "fr": "Tes notes en vrac, rangées en tâches.",
+    "en": "Your messy notes, sorted into tasks."
+  },
+  "meta_description": {
+    "fr": "Todoist dans Claude ou ChatGPT : des notes changées en tâches, les retards triés, la semaine préparée. Le mot à éviter avec une tâche qui se répète.",
+    "en": "Todoist in Claude or ChatGPT: notes turned into tasks, overdue items sorted, the week planned. And the one word to avoid with a task that repeats."
+  },
+  "examples": [
+    {
+      "fr": "Qu'est-ce qui est en retard dans mes projets ?",
+      "en": "What is overdue across my projects?"
+    },
+    {
+      "fr": "Ajoute « Relancer Studio Martin » pour jeudi.",
+      "en": "Add “Follow up with Studio Martin” for Thursday."
+    },
+    {
+      "fr": "Prépare un projet « Refonte du site » avec ses sections.",
+      "en": "Set up a “Website redesign” project with its sections."
+    }
+  ],
+  "for": {
+    "fr": "Tu notes tout dans Todoist, et ta boîte de réception déborde.",
+    "en": "You put everything in Todoist, and your inbox is overflowing."
+  },
+  "not_for": {
+    "fr": "Tu ajoutes trois tâches par semaine : le champ de Todoist va plus vite.",
+    "en": "You add three tasks a week: Todoist's own field is faster."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Lecture seule au choix",
+        "en": "Read only if you like"
+      },
+      "icon": "read",
+      "fr": "À la connexion, choisis « Read-only » : l'assistant regarde tes tâches sans y toucher.",
+      "en": "When connecting, choose “Read-only”: the assistant looks at your tasks without touching them."
+    },
+    {
+      "title": {
+        "fr": "Un accès à retirer quand tu veux",
+        "en": "Access you can remove anytime"
+      },
+      "icon": "cut",
+      "fr": "Dans Todoist, ouvre les réglages, puis Integrations, et retire l'assistant.",
+      "en": "In Todoist, open the settings, then Integrations, and remove the assistant."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Ouvert à toutes les offres de Todoist, gratuite comprise.",
+      "en": "Open to every Todoist plan, the free one included."
+    },
+    "advanced": {
+      "fr": "Avec Claude Team ou Enterprise, un propriétaire doit d'abord autoriser les connecteurs.",
+      "en": "With Claude Team or Enterprise, an owner must allow connectors first."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Montre mes tâches prévues aujourd'hui.",
+        "en": "Show my tasks due today."
+      },
+      {
+        "fr": "Liste mes projets Todoist.",
+        "en": "List my Todoist projects."
+      },
+      {
+        "fr": "Quelles tâches n'ont pas de date ?",
+        "en": "Which tasks have no date?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Ajoute une tâche « Test ToolTrim » pour demain dans ma boîte de réception.",
+        "en": "Add a “ToolTrim test” task for tomorrow to my inbox."
+      },
+      "check": {
+        "fr": "Elle apparaît dans la boîte de réception de Todoist. Supprime-la ensuite.",
+        "en": "It appears in your Todoist inbox. Delete it afterwards."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Un message d'erreur après « Allow access » ? Autorise les cookies de todoist.com et recommence sans attendre.",
+      "en": "An error message after “Allow access”? Allow cookies for todoist.com and try again without waiting."
+    },
+    {
+      "fr": "Claude ne voit pas Todoist ? Ouvre une nouvelle discussion : les outils se chargent au début.",
+      "en": "Claude does not see Todoist? Open a new chat: tools load at the start."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://ai.todoist.net/mcp. Connexion par OAuth.",
+      "en": "Server address: https://ai.todoist.net/mcp. Sign-in by OAuth."
+    },
+    {
+      "fr": "Le niveau d'accès ne se change pas après coup. Déconnecte Todoist, puis reconnecte-le.",
+      "en": "The access level cannot be changed later. Disconnect Todoist, then reconnect it."
+    },
+    {
+      "fr": "Le code du serveur est public.",
+      "en": "The server's code is public."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire tes tâches, tes projets et tes modèles",
+      "en": "Read your tasks, projects and templates"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer, déplacer, dater et terminer des tâches",
+      "en": "Create, move, date and complete tasks"
+    },
+    {
+      "kind": "delete",
+      "fr": "Supprimer une tâche ou un modèle enregistré",
+      "en": "Delete a task or a saved template"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "voir ce qui est en retard",
+        "en": "see what is overdue"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "ranger des notes en tâches datées",
+        "en": "sort notes into dated tasks"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "effacer des tâches devenues inutiles",
+        "en": "delete tasks you no longer need"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre l'annuaire des connecteurs et cherche Todoist. Connecte ton compte, puis choisis le niveau d'accès.",
+        "en": "In Claude, open the connector directory and search for Todoist. Connect your account, then choose the access level."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Dans ChatGPT, ouvre Plugins et cherche Todoist. Connecte ton compte, puis choisis le niveau d'accès.",
+        "en": "In ChatGPT, open Plugins and search for Todoist. Connect your account, then choose the access level."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude mcp add --transport http todoist https://ai.todoist.net/mcp"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://ai.todoist.net/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "claude-code",
+    "Codex",
+    "cursor",
+    "vscode",
+    "Gemini CLI",
+    "Meta Muse"
+  ],
+  "docs_url": "https://www.todoist.com/help/todoist/todoist-and-ai/connect-todoist-to-an-ai-assistant-xMSzFfHng",
+  "sources": [
+    {
+      "label": "Todoist — connecter un assistant",
+      "url": "https://www.todoist.com/help/todoist/todoist-and-ai/connect-todoist-to-an-ai-assistant-xMSzFfHng"
+    },
+    {
+      "label": "Todoist — utiliser Claude",
+      "url": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q"
+    },
+    {
+      "label": "Todoist — utiliser ChatGPT",
+      "url": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-chatgpt-ZvyCjjtmj"
+    },
+    {
+      "label": "Todoist — code du serveur",
+      "url": "https://github.com/todoist/todoist-mcp"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Ta liste te fait peur le lundi matin ? Branche Todoist et demande un tri. Décide toi-même de ce qui saute.",
+      "en": "Does your list scare you on Monday morning? Plug in Todoist and ask for a sort. Decide for yourself what goes.",
+      "source": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q"
+    },
+    "intro": {
+      "fr": "Une liste de tâches, c'est l'endroit où les bonnes idées vont attendre la retraite. Ici, tu demandes lesquelles méritent ta semaine. Le connecteur, c'est le lien entre ton assistant et Todoist. Il trie, tu tranches.",
+      "en": "A to-do list is where good ideas go to wait for retirement. Here, you ask which ones deserve your week. The connector is the link between your assistant and Todoist. It sorts, you decide."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Après l'appel client",
+          "en": "After the client call"
+        },
+        "ask": {
+          "fr": "Voici mes notes. Transforme-les en tâches dans le projet Studio Martin, avec les dates citées.",
+          "en": "Here are my notes. Turn them into tasks in the Studio Martin project, with the dates mentioned."
+        },
+        "gain": {
+          "fr": "Rien ne reste dans le carnet.",
+          "en": "Nothing stays in the notebook."
+        },
+        "source": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q",
+        "icon": "meeting"
+      },
+      {
+        "title": {
+          "fr": "Le tri du lundi",
+          "en": "The Monday sort"
+        },
+        "ask": {
+          "fr": "Liste mes retards par projet et propose quoi reporter ou abandonner. Ne change rien.",
+          "en": "List my overdue tasks by project and suggest what to postpone or drop. Change nothing."
+        },
+        "gain": {
+          "fr": "Une semaine qui tient dans une semaine.",
+          "en": "A week that fits in a week."
+        },
+        "source": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q",
+        "icon": "week"
+      },
+      {
+        "title": {
+          "fr": "Le nouveau client",
+          "en": "The new client"
+        },
+        "ask": {
+          "fr": "Transforme ma liste d'accueil client en modèle Todoist. Montre-moi le brouillon avant.",
+          "en": "Turn my client onboarding list into a Todoist template. Show me the draft first."
+        },
+        "gain": {
+          "fr": "Une méthode prête pour le suivant.",
+          "en": "A method ready for the next one."
+        },
+        "source": "https://www.todoist.com/help/todoist/todoist-and-ai/connect-todoist-to-an-ai-assistant-xMSzFfHng",
+        "icon": "task"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Demande un seul ajout groupé",
+          "en": "Ask for one grouped addition"
+        },
+        "source": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q",
+        "icon": "brief",
+        "fr": "Pour une longue liste, précise le projet et demande de tout ajouter en une fois.",
+        "en": "For a long list, name the project and ask to add everything in one go."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Ta tâche ne se répète plus ?",
+          "en": "Your task no longer repeats?"
+        },
+        "fr": "Avec Claude, « change la date » d'une tâche récurrente retire la répétition.",
+        "en": "With Claude, “change the date” on a recurring task removes the repeat.",
+        "workaround": {
+          "fr": "Écris « reprogramme à vendredi » : la répétition reste.",
+          "en": "Write “reschedule to Friday”: the repeat stays."
+        },
+        "source": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q",
+        "community": false,
+        "icon": "approve"
+      },
+      {
+        "title": {
+          "fr": "Tout ton compte est visible ?",
+          "en": "Your whole account is visible?"
+        },
+        "fr": "Même en lecture seule, l'accès couvre tout le compte. Tu ne peux pas choisir un seul projet.",
+        "en": "Even in read only, access covers the whole account. You cannot pick a single project.",
+        "workaround": {
+          "fr": "Garde les notes confidentielles d'un client hors de tes tâches.",
+          "en": "Keep a client's confidential notes out of your tasks."
+        },
+        "source": "https://www.todoist.com/help/todoist/todoist-and-ai/connect-todoist-to-an-ai-assistant-xMSzFfHng",
+        "community": false,
+        "icon": "rights"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Todoist — connecter un assistant",
+        "url": "https://www.todoist.com/help/todoist/todoist-and-ai/connect-todoist-to-an-ai-assistant-xMSzFfHng"
+      },
+      {
+        "label": "Todoist — utiliser Claude",
+        "url": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q"
+      }
+    ]
+  }
+}

@@ -3,25 +3,114 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "Page tarifaire officielle Metricool", "url": "https://metricool.com/pricing/" }
+    {
+      "label": "Page tarifaire officielle Metricool",
+      "url": "https://metricool.com/pricing/"
+    }
   ],
   "facts": {
     "what": "Outil d'analytics et de planification social media : publication multi-réseaux, link-in-bio, veille concurrentielle et rapports sur une dizaine de plateformes.",
     "what_en": "Social media analytics and scheduling tool: multi-network publishing, link-in-bio, competitor tracking and reporting across a dozen platforms.",
     "pricing_model": "Modèle par marque (pas par utilisateur). Palier gratuit puis abonnements (mensuel/annuel).",
-    "free_tier": { "exists": true, "detail": "Gratuit : 1 marque, planification sur les principaux réseaux (sauf LinkedIn et X), jusqu'à 20 posts/mois, 30 jours d'historique." },
+    "free_tier": {
+      "exists": true,
+      "detail": "Gratuit : 1 marque, planification sur les principaux réseaux (sauf LinkedIn et X), jusqu'à 20 posts/mois, 30 jours d'historique."
+    },
     "plans": [
-      { "name": "Free", "price": "0 $ (1 marque)" },
-      { "name": "Starter", "price": "à partir de ~20 $/mois (annuel), ~25 $ mensuel" },
-      { "name": "Advanced", "price": "à partir de ~67 $/mois (agences)" },
-      { "name": "Custom", "price": "sur devis" }
+      {
+        "name": "Free",
+        "price": "0 $ (1 marque)"
+      },
+      {
+        "name": "Starter",
+        "price": "à partir de ~20 $/mois (annuel), ~25 $ mensuel"
+      },
+      {
+        "name": "Advanced",
+        "price": "à partir de ~67 $/mois (agences)"
+      },
+      {
+        "name": "Custom",
+        "price": "sur devis"
+      }
     ],
     "key_features": [
       "Publication multi-réseaux (~11 plateformes)",
       "Analytics et rapports",
       "Veille concurrentielle",
       "Link-in-bio et intégrations (Canva, Drive)"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Metricool — connecter le serveur",
+          "url": "https://help.metricool.com/how-to-connect-metricools-mcp-eqp9h"
+        },
+        {
+          "label": "Metricool — utiliser Claude",
+          "url": "https://help.metricool.com/fr/comment-connecter-le-mcp-de-metricool-a-claude-0l84v"
+        },
+        {
+          "label": "Metricool — utiliser ChatGPT",
+          "url": "https://help.metricool.com/how-to-connect-metricools-mcp-with-chatgpt-0lrl3"
+        },
+        {
+          "label": "Metricool — limites et offres",
+          "url": "https://help.metricool.com/mcp-limits-and-plan-requirements-h72jg"
+        },
+        {
+          "label": "Metricool — questions fréquentes",
+          "url": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Metricool MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docs_url": "https://help.metricool.com/how-to-connect-metricools-mcp-eqp9h"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire marques, statistiques, posts programmés et meilleures heures",
+          "en": "Read brands, stats, scheduled posts and best times"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer un post à relire et modifier un post programmé",
+          "en": "Create a post for review and edit a scheduled post"
+        },
+        {
+          "kind": "send",
+          "fr": "Programmer un post, qui partira à l'heure dite sur tes réseaux",
+          "en": "Schedule a post, which goes out on your networks at the set time"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
+    }
   },
   "fr": {
     "verdict": {
@@ -53,7 +142,11 @@
       "Analyser la performance et surveiller les concurrents.",
       "Produire des rapports pour des clients."
     ],
-    "relevant_for": ["Community managers", "Agences", "Créateurs multi-réseaux"]
+    "relevant_for": [
+      "Community managers",
+      "Agences",
+      "Créateurs multi-réseaux"
+    ]
   },
   "en": {
     "verdict": {

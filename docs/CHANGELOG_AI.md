@@ -14,6 +14,45 @@
 - Réparation dans `src/ds/Drawer` : le panneau traite lui-même la touche quand il a le focus et que personne ne l'a prise. Un champ à l'intérieur garde son propre Échap.
 - Test : « Escape closes the tool sheet even when pressed as it opens », qui échoue à chaque fois sans la réparation.
 
+## 2026-12-26 · Référencement · Les fiches outil mènent à leur fiche MCP (branche `claude/agents-lot-2`, non poussée)
+
+- 26 outils avaient une fiche MCP sans que leur fiche outil y mène. Leur bloc `facts.agent` est ajouté dans `research/bundle-editorial/`, avec les faits déjà sourcés de la fiche MCP.
+- Un test refuse maintenant une fiche MCP dont la fiche outil n'a pas ce bloc (`scripts/lib/agent-access.test.mjs`).
+
+## 2026-12-26 · Référencement · Sixième lot « outils mondiaux » (branche `claude/agents-lot-2`, non poussée)
+
+- Cap donné par Michael : ToolTrim est international, la France n'est pas la priorité. Les lots suivants visent des outils connus partout, l'anglais a le même soin que le français, et aucun nouvel outil propre à la France n'est ajouté.
+- 3 fiches MCP : Semrush, Wix, Cal.com. Sources officielles lues le 26/12/2026, aucun essai des produits. Wix et Cal.com ne citent pas d'offre minimale (`plan: unknown`).
+
+## 2026-12-26 · Référencement · Cinquième lot « réunions, schémas et MCP » (branche `claude/agents-lot-2`, non poussée)
+
+- 2 fiches outil : Fireflies et Napkin AI. 4 fiches MCP : Fireflies, Asana, Typeform, Microsoft Clarity. Sources officielles lues le 26/12/2026, aucun essai des produits.
+- Fireflies devient une alternative de Fathom, Granola et Otter.ai, Napkin de Whimsical.
+- Un serveur qui s'installe sur l'ordinateur affiche maintenant les étapes données par son éditeur (`agentClients.ts`). Avant, la fiche Clarity disait que rien n'était expliqué pour Claude.
+- Limites des relevés : prix de Fireflies en dollars, montant en euros estimé ; Asana ne cite pas d'offre minimale pour son serveur (`plan: unknown`) ; la page de prix de tl;dv ne se lit pas automatiquement, sa fiche attend un relevé à la main.
+
+## 2026-12-26 · Référencement · Quatrième lot « MCP des outils courants » (branche `claude/agents-lot-2`, non poussée)
+
+- 5 fiches MCP : DeepL, Photoroom, Framer, Todoist, MailerLite. Sources officielles lues le 26/12/2026, aucun essai des produits.
+- La fiche MailerLite est reliée au comparatif `/fr/guide/mailchimp-brevo-mailerlite-assistant-ia`, dans les deux sens.
+- Plafond de fichiers du build : une fiche MCP, un skill ou une page « meilleurs outils » de plus ouvre 3 fichiers, comme un outil en ouvre 16. Le deuxième lot dépassait l'ancien plafond de 9 fichiers (16 013 pour 16 004). Plafonds en octets inchangés.
+- Tests du bilan d'assistant : Trello servait d'exemple d'outil jamais vérifié. Il a maintenant sa fiche, Basecamp le remplace.
+
+## 2026-12-26 · Référencement · Troisième lot « outils IA courants » (branche `claude/agents-lot-2`, non poussée)
+
+- 4 fiches outil : DeepL, Claude Code, Codex, Photoroom. Prix, limites et règles d'entraînement lus sur les sites officiels le 26/12/2026, sans essai des produits. Dossiers dans `research/submissions/`.
+- Claude Code et Codex deviennent des alternatives de Cursor et de GitHub Copilot, Photoroom de Remove.bg.
+- À relire par Michael : la note de Claude Code, rédigée par un assistant du même éditeur. Elle est identique à celle de Codex.
+- Limites des relevés : page DeepL affichée en euros pour l'Allemagne ; accès gratuit de Photoroom non chiffré par l'éditeur ; TVA non précisée sur la page de Codex.
+
+## 2026-12-26 · Référencement · Deuxième lot « outils courants et assistants IA » (branche `claude/agents-lot-2`, non poussée)
+
+- 5 fiches MCP : WordPress.com, Mailchimp, Metricool, Trello, n8n. 4 skills officiels : Airtable (marketing, ventes) et HubSpot (nettoyage, bilan des ventes), reliés à leur serveur. Sources officielles lues le 26/12/2026, aucun essai des produits.
+- 2 pages qui répondent à une question : `/fr/guide/make-zapier-n8n-assistant-ia` et `/fr/guide/mailchimp-brevo-mailerlite-assistant-ia` (et leur version anglaise). Mode `compare` de `bestOfGuides.json` : pas de classement ni de note, l'ordre du guide, des questions propres à la page.
+- Liens dans les deux sens : chaque outil d'une page « avec un assistant IA » mène à sa fiche MCP, et la fiche MCP ramène au comparatif (`src/data/agents/comparisons.json`, généré par `gen-best-of-guides-data.mjs`).
+- Fiche outil n8n réécrite : elle disait « entièrement gratuit ». Prix relevés sur n8n.io, licence expliquée.
+- Un outil payant sans relevé de prix vérifié n'est plus affiché « Gratuit » dans ces pages (Make : le site refuse la lecture automatique, prix à relever à la main).
+
 ## 2026-12-26 · Référencement · Premier lot « facturation et assistants IA » (branche `claude/project-thread-g5j05j`, non poussée)
 
 - Demande de Michael : compléter les fiches IA, skills et MCP côté référencement, à partir de l'analyse de Toolfolio. Ce lot : 4 fiches MCP (Abby, Shine, Axonaut, Sellsy), 2 fiches outils (Abby, Mistral Vibe, ex-Le Chat) et la page `/fr/guide/logiciel-facturation-assistant-ia` (`/en/guide/invoicing-software-ai-assistant`). Sources officielles lues le 26/12/2026, aucun essai des produits.

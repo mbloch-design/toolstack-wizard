@@ -149,6 +149,8 @@ export function plugCard(sheet: McpSheet, client: ClientId, toolName: string, la
   const rows = sheet.install.filter(isCopyRow).filter((row) => row.client === client);
   const row = PRIMARY.map((type) => rows.find((r) => r.type === type)).find(Boolean);
   const way = sheet.setup?.find((w) => w.assistant === (client === "any" ? "other" : client));
+  // A local server's own install steps for this client (Clarity in Claude for desktop, 26/12): said by its publisher, so they win over the generic line.
+  const written = sheet.transport === "local" && !row ? sheet.install.find((r) => r.client === client && r.type === "steps") : undefined;
   const steps: PlugStep[] = [];
 
   // 1. A prerequisite, in one line.
@@ -156,6 +158,7 @@ export function plugCard(sheet: McpSheet, client: ClientId, toolName: string, la
   if (sheet.plan === "paid") steps.push({ text: t(`Il faut un forfait payant ${toolName}.`, `You need a paid ${toolName} plan.`) });
   else if (sheet.plan === "specific") steps.push({ text: t(`Il faut un forfait ${toolName} qui l'inclut (détail plus bas).`, `You need a ${toolName} plan that includes it (details below).`) });
   else if (/\bnpx\b/.test(anyValue)) steps.push({ text: t("Node.js doit être installé sur ton ordinateur.", "Node.js must be installed on your computer.") });
+  else if (written) steps.push({ text: t("Il s'installe sur ton ordinateur, pas dans le navigateur.", "It installs on your computer, not in the browser.") });
   else if (sheet.transport === "local") steps.push({ text: t(`Il fonctionne sur ton ordinateur : garde ${toolName} ouvert pendant que tu l'utilises.`, `It runs on your computer: keep ${toolName} open while you use it.`) });
 
   // 2. The action, and 3. where it goes.
@@ -165,6 +168,8 @@ export function plugCard(sheet: McpSheet, client: ClientId, toolName: string, la
     steps.push({ text: t(`Dans Claude, ouvre la fiche ${toolName} des connecteurs et lance la connexion. Le connecteur, c'est le lien entre ton assistant et ${toolName}.`, `In Claude, open the ${toolName} page in the connectors and start the connection. The connector is the link between your assistant and ${toolName}.`), action: { kind: "open", href: sheet.claude_directory.url, label: t("Ouvrir dans Claude", "Open in Claude") } });
   } else if (row?.type === "url" && !(client === "any" || (client === "claude" && isAddress(row.value)))) {
     steps.push({ text: t(`Ouvre la page de ${toolName} dans ${who} et accepte l'ajout.`, `Open ${toolName}'s page in ${who} and accept.`), action: { kind: "open", href: row.value, label: t(`Ouvrir dans ${who}`, `Open in ${who}`) } });
+  } else if (written && typeof written.value !== "string") {
+    steps.push({ text: say(written.value, lang) });
   } else if (row) {
     const label = { url: t("Copier l'adresse", "Copy the address"), command: t("Copier la commande", "Copy the command"), config: t("Copier la configuration", "Copy the configuration"), steps: "" }[row.type];
     const what = { url: t("l'adresse du serveur", "the server address"), command: t("la commande", "the command"), config: t("la configuration", "the configuration"), steps: "" }[row.type];

@@ -1,0 +1,314 @@
+{
+  "slug": "hubspot-sales-reporting",
+  "name": "sales-reporting",
+  "display_name": {
+    "fr": "Faire le point sur tes ventes HubSpot",
+    "en": "Review your HubSpot sales"
+  },
+  "publisher": "HubSpot",
+  "official": true,
+  "host_tool": "hubspot",
+  "server": "hubspot-mcp",
+  "category": "crm",
+  "summary": {
+    "fr": "Résumer les affaires en cours, gagnées et perdues dans HubSpot.",
+    "en": "Sum up open, won and lost deals in HubSpot."
+  },
+  "use_case": {
+    "fr": "Résume tes affaires en cours par étape, ce qui se signe bientôt et ce que tu gagnes ou perds.",
+    "en": "Sums up your open deals by stage, what closes soon and what you win or lose."
+  },
+  "example": {
+    "fr": "Fais le point sur mes affaires HubSpot : ce qui se signe cette semaine et ce qui traîne.",
+    "en": "Review my HubSpot deals: what closes this week and what is lingering."
+  },
+  "meta_description": {
+    "fr": "Skill officiel de HubSpot : affaires en cours par étape, signatures proches, gagné et perdu. Il faut un terminal. Notre avis, en mots simples.",
+    "en": "Official HubSpot skill: open deals by stage, upcoming closings, won and lost. You need a terminal. Our view, in plain words."
+  },
+  "agents": [
+    "claude-code",
+    "cursor",
+    "Codex"
+  ],
+  "install": [
+    {
+      "client": "any",
+      "type": "command",
+      "value": "npx skills add HubSpot/agent-cli-skills --skill bulk-operations"
+    },
+    {
+      "client": "any",
+      "type": "command",
+      "value": "npx skills add HubSpot/agent-cli-skills --skill sales-reporting"
+    }
+  ],
+  "requires": {
+    "fr": "Un outil de code et le programme HubSpot pour assistants, « hubspot », installé et connecté. Ce n'est pas « hs », celui des développeurs.",
+    "en": "A coding tool and HubSpot's program for assistants, “hubspot”, installed and signed in. It is not “hs”, the one for developers."
+  },
+  "verified_on": "2026-12-26",
+  "docs_url": "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting",
+  "sources": [
+    {
+      "label": "HubSpot — skill sales-reporting",
+      "url": "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting"
+    },
+    {
+      "label": "HubSpot — dépôt des skills",
+      "url": "https://github.com/HubSpot/agent-cli-skills"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Ton point commercial du lundi, en une demande au lieu de trois tableaux de bord. Réserve-le à ton équipe si elle ouvre déjà un terminal sans soupirer.",
+      "en": "The Monday sales review, in one request instead of three dashboards. Keep it for people who already open a terminal without sighing.",
+      "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting"
+    },
+    "what": {
+      "fr": "Tu demandes où en sont tes ventes. L'assistant interroge HubSpot et te rend un résumé court.",
+      "en": "You ask how your sales are going. The assistant queries HubSpot and gives you a short summary."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une méthode que ton assistant suit à ta place. Celui-ci lui apprend à lire tes affaires HubSpot depuis un terminal, la fenêtre où l'on tape des commandes.",
+      "en": "A skill is a method your assistant follows for you. This one teaches it to read your HubSpot deals from a terminal, the window where you type commands."
+    },
+    "tagline": {
+      "fr": "Où en sont tes ventes, en un résumé.",
+      "en": "Where your sales stand, in one summary."
+    },
+    "without": {
+      "fr": "tu ouvres plusieurs rapports et tu refais les totaux.",
+      "en": "you open several reports and redo the totals."
+    },
+    "with": {
+      "fr": "tu demandes le point, l'assistant additionne et résume.",
+      "en": "you ask for the review, the assistant adds up and summarises."
+    },
+    "facts": [
+      {
+        "fr": "Publié par HubSpot",
+        "en": "Published by HubSpot"
+      },
+      {
+        "fr": "Il faut un terminal et HubSpot",
+        "en": "Needs a terminal and HubSpot"
+      },
+      {
+        "fr": "Deux commandes à lancer",
+        "en": "Two commands to run"
+      }
+    ],
+    "verify": {
+      "fr": "Demande tes affaires en cours par étape et compare le total avec HubSpot.",
+      "en": "Ask for your open deals by stage and compare the total with HubSpot."
+    },
+    "for": {
+      "fr": "Tu suis des ventes dans HubSpot et tu travailles déjà avec un outil de code.",
+      "en": "You follow sales in HubSpot and already work with a coding tool."
+    },
+    "not_for": {
+      "fr": "Tu cherches un joli rapport à envoyer : la réponse est du texte.",
+      "en": "You want a nice report to send: the answer is plain text."
+    },
+    "origin": {
+      "label": "Dépôt GitHub de HubSpot : sales-reporting",
+      "url": "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting"
+    },
+    "contains": [
+      {
+        "fr": "Le point du jour : ce qui se signe bientôt ou a pris du retard.",
+        "en": "The daily briefing: what closes soon or is running late."
+      },
+      {
+        "fr": "Les affaires en cours, par étape et par personne.",
+        "en": "Open deals, by stage and by person."
+      },
+      {
+        "fr": "Le gagné et le perdu sur une période.",
+        "en": "Won and lost over a period."
+      },
+      {
+        "fr": "L'accès aux rapports déjà enregistrés dans HubSpot.",
+        "en": "Access to reports already saved in HubSpot."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Les noms d'étapes peuvent rester sous forme de codes selon ta connexion.",
+        "en": "Stage names may stay as codes depending on how you sign in."
+      },
+      {
+        "fr": "Il ne marche pas dans Claude ou ChatGPT sur le web.",
+        "en": "It does not work in Claude or ChatGPT on the web."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Le lundi matin",
+          "en": "Monday morning"
+        },
+        "ask": {
+          "fr": "Quelles affaires doivent se signer cette semaine, et lesquelles ont dépassé leur date ?",
+          "en": "Which deals should close this week, and which are past their date?"
+        },
+        "gain": {
+          "fr": "Ta liste d'appels, dans l'ordre.",
+          "en": "Your call list, in order."
+        },
+        "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting",
+        "icon": "week"
+      },
+      {
+        "title": {
+          "fr": "Le bilan du trimestre",
+          "en": "The quarterly review"
+        },
+        "ask": {
+          "fr": "Compare les affaires gagnées et perdues ce trimestre, avec les montants.",
+          "en": "Compare deals won and lost this quarter, with amounts."
+        },
+        "gain": {
+          "fr": "Ce qui a marché, en chiffres.",
+          "en": "What worked, in figures."
+        },
+        "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting",
+        "icon": "chart"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Contrôle un total",
+          "en": "Check one total"
+        },
+        "fr": "Compare une fois le total avec HubSpot. Une recherche trop longue peut être coupée sans prévenir.",
+        "en": "Compare the total with HubSpot once. A search that is too long can be cut off silently.",
+        "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting",
+        "icon": "amount"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Le total semble trop rond ?",
+          "en": "The total looks too round?"
+        },
+        "fr": "HubSpot limite le nombre de lignes par recherche. Le reste manque alors au calcul.",
+        "en": "HubSpot limits the number of rows per search. The rest is then missing from the sum.",
+        "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting",
+        "icon": "limit",
+        "workaround": {
+          "fr": "Demande à l'assistant de parcourir toutes les pages de résultats.",
+          "en": "Ask the assistant to go through every page of results."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "HubSpot — skill sales-reporting",
+        "url": "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 10,
+  "checked_on": "2026-12-26",
+  "linked_tool": "hubspot",
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Ventes",
+      "en": "Sales"
+    },
+    {
+      "fr": "Bilan",
+      "en": "Reporting"
+    }
+  ],
+  "risk": {
+    "level": "runs_code",
+    "fr": "Il lance des commandes dans ton terminal et lit tes affaires HubSpot. Il sait aussi supprimer un rapport, après un aperçu.",
+    "en": "It runs commands in your terminal and reads your HubSpot deals. It can also delete a report, after a preview."
+  },
+  "summary_points": [
+    {
+      "fr": "Il liste ce qui se signe bientôt et ce qui a pris du retard.",
+      "en": "It lists what closes soon and what is running late."
+    },
+    {
+      "fr": "Il additionne les affaires par étape et par personne.",
+      "en": "It adds up deals by stage and by person."
+    },
+    {
+      "fr": "Il compare le gagné et le perdu sur une période.",
+      "en": "It compares won and lost over a period."
+    }
+  ],
+  "install_where": {
+    "fr": "Dans le projet ouvert de ton outil de code. Le skill bulk-operations doit être ajouté aussi : les autres s'appuient dessus.",
+    "en": "In the project open in your coding tool. The bulk-operations skill must be added too: the others rely on it."
+  },
+  "metrics": {
+    "read_on": "2026-12-26",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/hubspot/agent-cli-skills/sales-reporting"
+    },
+    "repo": "HubSpot/agent-cli-skills",
+    "repo_url": "https://github.com/HubSpot/agent-cli-skills",
+    "installs": 2100,
+    "first_seen": "2026-05-26",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/hubspot/agent-cli-skills/sales-reporting/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/hubspot/agent-cli-skills/sales-reporting/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/hubspot/agent-cli-skills/sales-reporting/security/snyk",
+        "audited_on": "2026-12-21",
+        "level": "medium",
+        "reason": {
+          "fr": "il lit des noms d'affaires que d'autres ont pu saisir : leur texte peut influencer l'IA",
+          "en": "it reads deal names others may have typed: their text can steer the AI"
+        }
+      }
+    ]
+  },
+  "analysis": {
+    "checked_on": "2026-12-26",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 33,
+    "last_update": "2026-10-01",
+    "read_on": "2026-12-26"
+  },
+  "skill_md": {
+    "path": "/skill-files/hubspot-sales-reporting/SKILL.md",
+    "source": "https://github.com/HubSpot/agent-cli-skills/blob/main/sales-reporting/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 160
+  }
+}

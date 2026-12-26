@@ -27,7 +27,87 @@
       "Comptabilité et rapprochement bancaire",
       "Gestion de projet et feuilles de temps",
       "OCR notes de frais et suivi des stocks"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Axonaut — serveur MCP",
+          "url": "https://axonaut.com/fonctionnalites/api/mcp"
+        },
+        {
+          "label": "Axonaut — documentation du MCP",
+          "url": "https://docs.mcp.axonaut.com/fr/"
+        },
+        {
+          "label": "Axonaut — catalogue des outils",
+          "url": "https://docs.mcp.axonaut.com/fr/clients/catalogue-outils/"
+        },
+        {
+          "label": "Axonaut — tutoriel Claude",
+          "url": "https://axonaut.com/aide/connectez-axonaut/connecter-axonaut-et-claude-tutoriel-mcp"
+        },
+        {
+          "label": "Axonaut — page tarifs",
+          "url": "https://axonaut.com/tarifs"
+        },
+        {
+          "label": "OpenAI — serveurs MCP personnalisés dans ChatGPT",
+          "url": "https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Axonaut MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "plan_note": "Inclus dans l'abonnement, d'après la page tarifs d'Axonaut (lue le 26 décembre 2026).",
+          "plan_note_en": "Included in the subscription, per Axonaut's pricing page (read on 26 December 2026).",
+          "docs_url": "https://docs.mcp.axonaut.com/fr/"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire clients, devis, factures, dépenses, projets, temps passés et tickets",
+          "en": "Read clients, quotes, invoices, expenses, projects, time and tickets"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer devis, factures, dépenses et tâches ; noter un paiement reçu",
+          "en": "Create quotes, invoices, expenses and tasks; record a payment received"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer un e-mail préparé dans Axonaut ; programmer des factures récurrentes envoyées seules",
+          "en": "Send an email prepared in Axonaut; schedule recurring invoices that send themselves"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "no_delete"
+      ]
+    }
   },
   "fr": {
     "verdict": {

@@ -1,0 +1,368 @@
+{
+  "slug": "mailerlite-mcp",
+  "name": "MailerLite MCP",
+  "publisher": "MailerLite",
+  "official": true,
+  "host_tool": "mailerlite",
+  "category": "email-productivity",
+  "summary": {
+    "fr": "Le serveur officiel de MailerLite ouvre tes campagnes, tes abonnés et tes automatisations à ton assistant. Il analyse, rédige et prépare. Il peut aussi programmer un envoi à toute ta liste, donc garde cette étape pour toi.",
+    "en": "MailerLite's official server opens your campaigns, subscribers and automations to your assistant. It analyses, writes and prepares. It can also schedule a send to your whole list, so keep that step for yourself."
+  },
+  "card": {
+    "fr": "La newsletter préparée, l'envoi pour toi.",
+    "en": "The newsletter prepared, the sending is yours."
+  },
+  "meta_description": {
+    "fr": "MailerLite dans Claude ou ChatGPT : tes meilleures newsletters comparées, la prochaine en brouillon, un parcours monté. L'envoi reste ta décision.",
+    "en": "MailerLite in Claude or ChatGPT: your best newsletters compared, the next one drafted, a welcome series built. Sending it all remains your decision."
+  },
+  "examples": [
+    {
+      "fr": "Quelles newsletters ont eu le plus de clics ?",
+      "en": "Which newsletters got the most clicks?"
+    },
+    {
+      "fr": "Prépare un brouillon de campagne pour mon atelier.",
+      "en": "Prepare a campaign draft for my workshop."
+    },
+    {
+      "fr": "Combien de personnes se sont inscrites le mois dernier ?",
+      "en": "How many people signed up last month?"
+    }
+  ],
+  "for": {
+    "fr": "Tu écris une newsletter avec MailerLite et tu regardes rarement les chiffres.",
+    "en": "You write a newsletter with MailerLite and rarely look at the numbers."
+  },
+  "not_for": {
+    "fr": "Tu utilises encore l'ancienne version, MailerLite Classic : elle a sa propre documentation.",
+    "en": "You still use the old version, MailerLite Classic: it has its own documentation."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Des automatisations éteintes",
+        "en": "Automations kept off"
+      },
+      "icon": "confirm",
+      "fr": "Un parcours construit par l'assistant arrive en brouillon et reste arrêté.",
+      "en": "A series built by the assistant arrives as a draft and stays off."
+    },
+    {
+      "title": {
+        "fr": "Un essai à blanc",
+        "en": "A dry run"
+      },
+      "icon": "read",
+      "fr": "L'assistant peut dérouler un parcours étape par étape, sans rien envoyer.",
+      "en": "The assistant can walk through a series step by step, without sending anything."
+    },
+    {
+      "title": {
+        "fr": "Une programmation annulable",
+        "en": "A schedule you can cancel"
+      },
+      "icon": "cut",
+      "fr": "Une campagne programmée peut être annulée avant son départ.",
+      "en": "A scheduled campaign can be cancelled before it goes out."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "La documentation de MailerLite n'annonce aucune offre obligatoire.",
+      "en": "MailerLite's documentation states no required plan."
+    },
+    "advanced": {
+      "fr": "Pour ChatGPT, elle demande un compte Plus ou Pro et le mode développeur.",
+      "en": "For ChatGPT, it asks for a Plus or Pro account and developer mode."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Combien d'abonnés actifs ai-je ?",
+        "en": "How many active subscribers do I have?"
+      },
+      {
+        "fr": "Classe mes dernières campagnes par taux de clic.",
+        "en": "Rank my latest campaigns by click rate."
+      },
+      {
+        "fr": "Liste mes groupes d'abonnés.",
+        "en": "List my subscriber groups."
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée un groupe vide nommé « Test ToolTrim ».",
+        "en": "Create an empty group called “ToolTrim test”."
+      },
+      "check": {
+        "fr": "Le groupe apparaît dans MailerLite, sans abonné. Supprime-le ensuite.",
+        "en": "The group appears in MailerLite, with no subscribers. Delete it afterwards."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "ChatGPT ne propose pas MailerLite ? Active le mode développeur, puis ajoute l'adresse du serveur à la main.",
+      "en": "ChatGPT does not offer MailerLite? Turn on developer mode, then add the server address by hand."
+    },
+    {
+      "fr": "L'assistant choisit le mauvais outil ? Nomme la campagne ou le groupe exact.",
+      "en": "The assistant picks the wrong tool? Name the exact campaign or group."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.mailerlite.com/mcp. Connexion par OAuth.",
+      "en": "Server address: https://mcp.mailerlite.com/mcp. Sign-in by OAuth."
+    },
+    {
+      "fr": "Le serveur couvre aussi les formulaires, les segments et les données d'une boutique.",
+      "en": "The server also covers forms, segments and shop data."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "plan_note": {
+    "fr": "La documentation ne cite aucune offre obligatoire (lue le 26 décembre 2026).",
+    "en": "The documentation names no required plan (read on 26 December 2026)."
+  },
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire campagnes, abonnés, clics et ventes",
+      "en": "Read campaigns, subscribers, clicks and sales"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer campagnes, groupes, formulaires et automatisations",
+      "en": "Create campaigns, groups, forms and automations"
+    },
+    {
+      "kind": "delete",
+      "fr": "Supprimer une campagne, un groupe ou un abonné",
+      "en": "Delete a campaign, a group or a subscriber"
+    },
+    {
+      "kind": "send",
+      "fr": "Programmer une campagne, activer une automatisation",
+      "en": "Schedule a campaign, turn on an automation"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "voir qui ouvre et qui clique",
+        "en": "see who opens and who clicks"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "préparer une campagne, créer un groupe",
+        "en": "prepare a campaign, create a group"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "effacer un groupe ou un formulaire",
+        "en": "delete a group or a form"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "programmer l'envoi à tes abonnés",
+        "en": "schedule the send to your subscribers"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "url"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "url"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre Settings, puis Connectors. Ajoute un connecteur personnalisé, colle l'adresse du serveur et connecte-toi.",
+        "en": "In Claude, open Settings, then Connectors. Add a custom connector, paste the server address and sign in."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Dans ChatGPT, active le mode développeur dans les réglages des connecteurs. Crée un connecteur avec l'adresse du serveur, puis connecte-toi.",
+        "en": "In ChatGPT, turn on developer mode in the connector settings. Create a connector with the server address, then sign in."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude mcp add --transport http mailerlite https://mcp.mailerlite.com/mcp"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.mailerlite.com/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "claude-code",
+    "Gemini CLI",
+    "cursor",
+    "vscode"
+  ],
+  "docs_url": "https://developers.mailerlite.com/mcp",
+  "sources": [
+    {
+      "label": "MailerLite — serveur MCP",
+      "url": "https://developers.mailerlite.com/mcp"
+    },
+    {
+      "label": "MailerLite — exemples de demandes",
+      "url": "https://developers.mailerlite.com/mcp/examples"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tu as des mois de newsletters jamais analysées ? Commence par là. Laisse-lui ensuite préparer la prochaine, et garde l'envoi.",
+      "en": "Months of newsletters you never analysed? Start there. Then let it prepare the next one, and keep the sending.",
+      "source": "https://developers.mailerlite.com/mcp/examples"
+    },
+    "intro": {
+      "fr": "La newsletter part le jeudi, et le jeudi arrive toujours le mercredi soir. Ici, tu demandes ce qui a plu, puis un premier jet. Le connecteur, c'est le lien entre ton assistant et MailerLite. Un e-mail envoyé ne revient pas : relis avant.",
+      "en": "The newsletter goes out on Thursday, and Thursday always shows up on Wednesday night. Here, you ask what people liked, then get a first draft. The connector is the link between your assistant and MailerLite. A sent email does not come back: read it first."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Ce qui a vraiment plu",
+          "en": "What people really liked"
+        },
+        "ask": {
+          "fr": "Classe mes dix dernières newsletters par clics et dis-moi ce que les meilleures ont en commun.",
+          "en": "Rank my last ten newsletters by clicks and tell me what the best ones have in common."
+        },
+        "gain": {
+          "fr": "Un sujet choisi sur des faits.",
+          "en": "A topic chosen on facts."
+        },
+        "source": "https://developers.mailerlite.com/mcp/examples",
+        "icon": "chart"
+      },
+      {
+        "title": {
+          "fr": "Le premier jet",
+          "en": "The first draft"
+        },
+        "ask": {
+          "fr": "Prépare une campagne en brouillon pour annoncer mon atelier. Propose trois objets. Ne programme rien.",
+          "en": "Prepare a draft campaign to announce my workshop. Suggest three subject lines. Schedule nothing."
+        },
+        "gain": {
+          "fr": "Un brouillon à relire dans MailerLite.",
+          "en": "A draft to review in MailerLite."
+        },
+        "source": "https://developers.mailerlite.com/mcp",
+        "icon": "email"
+      },
+      {
+        "title": {
+          "fr": "L'accueil des inscrits",
+          "en": "Welcoming new sign-ups"
+        },
+        "ask": {
+          "fr": "Construis un parcours d'accueil en trois e-mails. Laisse-le éteint et montre-moi les étapes.",
+          "en": "Build a three-email welcome series. Leave it off and show me the steps."
+        },
+        "gain": {
+          "fr": "Un parcours complet, encore à l'arrêt.",
+          "en": "A complete series, still switched off."
+        },
+        "source": "https://developers.mailerlite.com/mcp",
+        "icon": "automation"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Demande un e-mail d'essai",
+          "en": "Ask for a test email"
+        },
+        "source": "https://developers.mailerlite.com/mcp",
+        "icon": "mail",
+        "fr": "Avant d'activer un parcours, fais-toi envoyer ses messages et lis-les sur ton téléphone.",
+        "en": "Before turning on a series, have its messages sent to you and read them on your phone."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "La campagne est programmée ?",
+          "en": "The campaign is scheduled?"
+        },
+        "fr": "L'assistant peut choisir la date et lancer le compte à rebours vers toute ta liste.",
+        "en": "The assistant can pick the date and start the countdown to your whole list.",
+        "workaround": {
+          "fr": "Écris « laisse en brouillon ». Si c'est trop tard, demande l'annulation avant l'heure.",
+          "en": "Write “leave it as a draft”. If it is too late, ask for a cancellation before the time."
+        },
+        "source": "https://developers.mailerlite.com/mcp",
+        "community": false,
+        "icon": "confirm"
+      },
+      {
+        "title": {
+          "fr": "Ta mise en page a disparu ?",
+          "en": "Your layout is gone?"
+        },
+        "fr": "Remplacer le contenu d'un e-mail d'automatisation écrase le design existant.",
+        "en": "Replacing the content of an automation email overwrites the existing design.",
+        "workaround": {
+          "fr": "Fais modifier l'objet ou le texte, et garde le design dans MailerLite.",
+          "en": "Have the subject or text edited, and keep the design in MailerLite."
+        },
+        "source": "https://developers.mailerlite.com/mcp",
+        "community": false,
+        "icon": "copy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MailerLite — serveur MCP",
+        "url": "https://developers.mailerlite.com/mcp"
+      },
+      {
+        "label": "MailerLite — exemples de demandes",
+        "url": "https://developers.mailerlite.com/mcp/examples"
+      }
+    ]
+  }
+}

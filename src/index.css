@@ -15145,6 +15145,8 @@ img[data-logo-loading] {
   .gb-ai-item { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: var(--space-md); padding: var(--space-sm) 0; border-bottom: 1px solid var(--color-border-soft); font-family: var(--font-ui); font-size: 15px; }
   .gb-ai-name { color: var(--color-text-strong); font-weight: 600; }
   .gb-ai-text { color: var(--color-text-secondary); line-height: 1.5; }
+  .gb-ai-text a { color: var(--color-text); text-decoration: underline; text-decoration-color: var(--color-border); text-underline-offset: 3px; }
+  .gb-ai-text a:hover { text-decoration-color: currentColor; }
 
   /* Outil par outil : chaque outil au langage de sa fiche. */
   .gb-review { padding: clamp(32px, 4vw, 48px) 0; border-top: 1px solid var(--color-border-soft); scroll-margin-top: calc(var(--navbar-h, 68px) + 24px); }

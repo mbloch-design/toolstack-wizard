@@ -1,0 +1,359 @@
+{
+  "id": "photoroom",
+  "slug": "photoroom",
+  "name": "Photoroom",
+  "category": "creation",
+  "shortDescription": "L'application française qui détoure tes photos de produits et change le fond. Elle les prépare pour ta boutique, sur mobile et ordinateur.",
+  "shortDescriptionEn": "The French app that cuts out your product photos and changes the background. It gets them ready for your shop, on mobile and desktop.",
+  "description": "Photoroom part d'une photo prise au téléphone et en fait un visuel de boutique : fond retiré, décor, ombre, format. Il traite aussi un lot d'images et peut envoyer le résultat vers Shopify. Tu peux commencer gratuitement. Les images déposées dans l'application servent à entraîner ses modèles, sauf si tu le refuses dans les réglages.",
+  "longDescription": "Tu vends des bougies ou des bijoux, et tes photos sortent du téléphone. Photoroom retire le fond, pose le produit sur un décor et te rend une image nette pour ta boutique. L'application existe sur mobile et sur ordinateur. L'entreprise est installée à Paris.\n\nLes outils de base, comme le détourage, ne consomment pas de crédits. Les décors, les mannequins et les vidéos créés par IA puisent dans une réserve mensuelle. Les exports sont comptés à part. La vidéo n'arrive qu'avec Max.\n\nLe gain vient surtout du lot. Tu appliques le même traitement à toute une série, puis tu envoies vers Shopify. Pour une seule image de temps en temps, un détourage gratuit ailleurs peut suffire.\n\nDeux points à surveiller. Un décor inventé ne doit pas tromper l'acheteur : la couleur et la taille du produit doivent rester justes. Et tes images servent à entraîner les modèles par défaut. Coupe ce réglage avant de déposer les photos d'un client, car il ne vaut pas pour le passé.",
+  "longDescriptionEn": "You sell candles or jewellery, and your photos come from your phone. Photoroom removes the background, places the product in a setting and hands you a clean image for your shop. The app exists on mobile and desktop. The company is based in Paris.\n\nBasic tools, such as cut-outs, use no credits. AI-made settings, models and videos draw on a monthly allowance. Exports are counted separately. Video only comes with Max.\n\nThe gain comes mostly from batches. You apply the same treatment to a whole series, then send it to Shopify. For a single image now and then, a free cut-out elsewhere may be enough.\n\nTwo things to watch. An invented setting must not mislead the buyer: the product's colour and size must stay true. And your images are used to train the models by default. Turn that setting off before uploading a client's photos, as it does not apply to the past.",
+  "pricing": {
+    "free": "Démarrage gratuit possible. Les limites ne sont pas chiffrées sur la page des prix.",
+    "paid": "Pro : 7,50 $/mois ; Max : 20,99 $/mois ; Ultra : 82,50 $/mois. TVA comprise, facturé à l'année."
+  },
+  "pricingEn": {
+    "free": "You can start for free. The limits are not given in figures on the pricing page.",
+    "paid": "Pro: $7.50/month; Max: $20.99/month; Ultra: $82.50/month. VAT included, billed yearly."
+  },
+  "defaultMonthlyPrice": 6.44,
+  "compareMonthlyPrice": 6.44,
+  "pricing_v5": {
+    "compare_price_monthly_eur": 6.44,
+    "compare_plan_name": "Pro",
+    "compare_plan_kind": "individual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://www.photoroom.com/fr/pricing",
+    "source_domain": "photoroom.com",
+    "location_sensitive": true,
+    "usage_sensitive": true,
+    "cautions": [
+      "Prix affichés en dollars, TVA comprise, avec une facturation à l'année. L'équivalent en euros est une estimation.",
+      "Le nombre de crédits IA peut changer selon le pays.",
+      "L'accès pour les développeurs (API) a ses propres forfaits."
+    ],
+    "plans": [
+      {
+        "planKey": "pro",
+        "detailsSourceUrl": "https://www.photoroom.com/fr/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 7.5,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "included",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Pro",
+        "summary": "Pour détourer et mettre en scène tes produits.",
+        "featureHighlights": [
+          "8 000 crédits IA par mois",
+          "1 000 exports par mois"
+        ]
+      },
+      {
+        "planKey": "max",
+        "detailsSourceUrl": "https://www.photoroom.com/fr/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 20.99,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "included",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Max",
+        "summary": "Ajoute la vidéo pour les publicités et les fiches produit.",
+        "featureHighlights": [
+          "25 000 crédits IA par mois",
+          "3 000 exports par mois",
+          "Vidéo"
+        ]
+      },
+      {
+        "planKey": "ultra",
+        "detailsSourceUrl": "https://www.photoroom.com/fr/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 82.5,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "included",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Ultra",
+        "summary": "Pour de gros volumes et la très haute définition.",
+        "featureHighlights": [
+          "75 000 crédits IA par mois",
+          "10 000 exports par mois",
+          "Images 4K"
+        ]
+      }
+    ],
+    "cautionsEn": [
+      "Prices shown in dollars, VAT included, with yearly billing. The euro equivalent is an estimate.",
+      "The number of AI credits may vary by country.",
+      "Developer access (API) has its own plans."
+    ]
+  },
+  "pricing_v5En": {
+    "compare_price_monthly_eur": 6.44,
+    "compare_plan_name": "Pro",
+    "compare_plan_kind": "individual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://www.photoroom.com/fr/pricing",
+    "source_domain": "photoroom.com",
+    "location_sensitive": true,
+    "usage_sensitive": true,
+    "cautions": [
+      "Prices shown in dollars, VAT included, with yearly billing. The euro equivalent is an estimate.",
+      "The number of AI credits may vary by country.",
+      "Developer access (API) has its own plans."
+    ],
+    "plans": [
+      {
+        "planKey": "pro",
+        "detailsSourceUrl": "https://www.photoroom.com/fr/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 7.5,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "included",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Pro",
+        "summary": "To cut out and stage your products.",
+        "featureHighlights": [
+          "8,000 AI credits per month",
+          "1,000 exports per month"
+        ]
+      },
+      {
+        "planKey": "max",
+        "detailsSourceUrl": "https://www.photoroom.com/fr/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 20.99,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "included",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Max",
+        "summary": "Adds video for ads and product pages.",
+        "featureHighlights": [
+          "25,000 AI credits per month",
+          "3,000 exports per month",
+          "Video"
+        ]
+      },
+      {
+        "planKey": "ultra",
+        "detailsSourceUrl": "https://www.photoroom.com/fr/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 82.5,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "included",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Ultra",
+        "summary": "For large volumes and very high definition.",
+        "featureHighlights": [
+          "75,000 AI credits per month",
+          "10,000 exports per month",
+          "4K images"
+        ]
+      }
+    ]
+  },
+  "websiteUrl": "https://www.photoroom.com/fr",
+  "affiliateLink": "",
+  "logo": "https://www.photoroom.com/favicon.ico",
+  "ogImageUrl": "",
+  "pros": [
+    "Détourage sans crédits, sur mobile comme sur ordinateur.",
+    "Traite une série de photos d'un coup.",
+    "Envoie les images vers une boutique Shopify.",
+    "Se branche à Claude et à ChatGPT avec une offre payante."
+  ],
+  "prosEn": [
+    "Cut-outs without credits, on mobile and desktop.",
+    "Processes a series of photos in one go.",
+    "Sends images to a Shopify shop.",
+    "Connects to Claude and ChatGPT with a paid plan."
+  ],
+  "cons": [
+    "Tes images servent à l'entraînement tant que tu ne l'as pas refusé.",
+    "La vidéo demande l'offre Max.",
+    "Les exports s'arrêtent une fois la limite du mois atteinte.",
+    "Les limites de l'accès gratuit ne sont pas affichées avec les prix."
+  ],
+  "consEn": [
+    "Your images are used for training until you opt out.",
+    "Video requires the Max plan.",
+    "Exports stop once the monthly limit is reached.",
+    "The limits of free access are not shown with the prices."
+  ],
+  "useCases": [
+    "Mettre sur fond blanc les photos d'une nouvelle collection.",
+    "Placer un produit dans un décor sans séance photo.",
+    "Préparer les visuels d'une boutique Shopify."
+  ],
+  "useCasesEn": [
+    "Put a new collection's photos on a white background.",
+    "Place a product in a setting without a photo shoot.",
+    "Prepare the visuals for a Shopify shop."
+  ],
+  "relevantFor": [
+    "Créateurs qui vendent en ligne",
+    "Graphistes qui préparent des fiches produit",
+    "Petites marques sans studio photo"
+  ],
+  "relevantForEn": [
+    "Makers who sell online",
+    "Designers who prepare product pages",
+    "Small brands without a photo studio"
+  ],
+  "verdict": {
+    "keepIf": [
+      "Tu publies de nouvelles photos de produits chaque mois.",
+      "Tu veux le même rendu sur toute ta boutique."
+    ],
+    "avoidIf": [
+      "Tu détoures deux images par an.",
+      "Tu paies déjà Canva ou Photoshop et leur détourage te convient."
+    ],
+    "threshold": "Prends dix photos de ta prochaine collection et commence en gratuit. Paie Pro si tu gardes les images, et Max seulement pour la vidéo."
+  },
+  "verdictEn": {
+    "keepIf": [
+      "You publish new product photos every month.",
+      "You want the same look across your whole shop."
+    ],
+    "avoidIf": [
+      "You cut out two images a year.",
+      "You already pay for Canva or Photoshop and their cut-outs suit you."
+    ],
+    "threshold": "Take ten photos from your next collection and start for free. Pay for Pro if you keep the images, and Max only for video."
+  },
+  "alternatives": [
+    "remove-bg",
+    "canva",
+    "adobe-express"
+  ],
+  "soloRelevance": "high",
+  "teamRelevance": "medium",
+  "tool_type": "ia",
+  "substitutable": true,
+  "verticals": [
+    "graphiste-da",
+    "createur-contenu"
+  ],
+  "functional_needs": [
+    "retouche-photo",
+    "generation-image",
+    "design-visuel"
+  ],
+  "prescription_quality": "question",
+  "prescription_output": null,
+  "prescription_block_reasons": [],
+  "prescription_context_questions": [],
+  "substitution_cluster_v2": "ai-image-enhancement",
+  "decision_policy_v3": {
+    "auto_cancel_allowed": false,
+    "auto_replace_allowed": false,
+    "auto_downgrade_allowed": true,
+    "requires_context_questions": true,
+    "never_auto_cancel_reason": null,
+    "default_decision_lane": "review_then_prescribe"
+  },
+  "toolTrimRating": {
+    "valeurAjoutee": 4,
+    "simplicite": 5,
+    "utilisation": 4,
+    "puissance": 4,
+    "reversibilite": 4,
+    "notedOn": "2026-12-26",
+    "lastActivityVerifiedOn": "2026-12-26",
+    "evidence": {
+      "valeurAjoutee": "Détourage sans crédits et traitement par lot, vidéo réservée à Max. Source : photoroom.com/fr/pricing, 26 décembre 2026.",
+      "simplicite": "Une photo, un fond, un téléchargement. Lecture des pages officielles, sans essai du produit. Source : photoroom.com/tools/background-remover, 26 décembre 2026.",
+      "utilisation": "Mobile, ordinateur, Shopify et assistants IA. Source : photoroom.com et photoroom.com/mcp, 26 décembre 2026.",
+      "puissance": "Décors, mannequins et vidéo par IA, dans la limite des crédits. Source : photoroom.com/fr/pricing, 26 décembre 2026.",
+      "reversibilite": "Les images se téléchargent et s'utilisent partout. Source : photoroom.com/tools/background-remover, 26 décembre 2026."
+    },
+    "evidenceEn": {
+      "valeurAjoutee": "Cut-outs without credits and batches, video reserved for Max. Source: photoroom.com/fr/pricing, December 26, 2026.",
+      "simplicite": "One photo, one background, one download. Based on official pages, not on product use. Source: photoroom.com/tools/background-remover, December 26, 2026.",
+      "utilisation": "Mobile, desktop, Shopify and AI assistants. Source: photoroom.com and photoroom.com/mcp, December 26, 2026.",
+      "puissance": "AI settings, models and video, within the credit limit. Source: photoroom.com/fr/pricing, December 26, 2026.",
+      "reversibilite": "Images can be downloaded and used anywhere. Source: photoroom.com/tools/background-remover, December 26, 2026."
+    }
+  },
+  "tagline": {
+    "fr": "Des photos de produits prêtes à vendre",
+    "en": "Product photos ready to sell"
+  },
+  "seo": {
+    "metaDescription": "Photoroom : avis, prix et limites de l'application qui détoure tes photos de produits. Crédits, exports et réglage à couper d'abord.",
+    "metaDescriptionEn": "Photoroom: review, pricing and limits of the app that cuts out your product photos. Credits, exports and the setting to turn off first.",
+    "presentationTitleFr": "Photoroom : des photos de produits prêtes à vendre",
+    "presentationTitleEn": "Photoroom: product photos ready to sell",
+    "idealForFr": "Créateurs et petites marques qui vendent en ligne sans studio photo.",
+    "idealForEn": "Makers and small brands who sell online without a photo studio.",
+    "presentationMetaDescriptionFr": "Du détourage au décor : ce que Photoroom fait de tes photos de produits, et ce qui consomme des crédits.",
+    "presentationMetaDescriptionEn": "From cut-out to setting: what Photoroom does with your product photos, and what uses credits.",
+    "prixTitleFr": "Prix de Photoroom : Pro à {price}/mois, Max, Ultra",
+    "prixTitleEn": "Photoroom pricing: Pro at {price}/month, Max, Ultra",
+    "prixMetaDescriptionFr": "Prix de Photoroom vérifiés le {verified} : Pro à {price}/mois à l'année, Max et Ultra. Crédits, exports et vidéo par offre.",
+    "prixMetaDescriptionEn": "Photoroom pricing checked on {verified}: Pro at {price}/month billed yearly, Max and Ultra. Credits, exports and video per plan.",
+    "altTitleFr": "Alternatives à Photoroom : Remove.bg, Canva, Adobe Express",
+    "altTitleEn": "Photoroom alternatives: Remove.bg, Canva, Adobe Express",
+    "altMetaDescriptionFr": "Un simple détourage ou toute une boutique ? Remove.bg, Canva et Adobe Express comparés à Photoroom.",
+    "altMetaDescriptionEn": "A simple cut-out or a whole shop? Remove.bg, Canva and Adobe Express compared with Photoroom.",
+    "avisTitleFr": "Avis Photoroom : utile pour ta boutique en ligne ?",
+    "avisTitleEn": "Photoroom review: useful for your online shop?",
+    "avisMetaDescriptionFr": "Avis Photoroom, noté {rating} : simple pour détourer une série de produits, mais l'entraînement sur tes images est à couper.",
+    "avisMetaDescriptionEn": "Photoroom review, rated {rating}: simple for cutting out a series of products, but turn off training on your images."
+  },
+  "lifecycle": {
+    "status": "active",
+    "note": null,
+    "checkedOn": "2026-12-26"
+  },
+  "research": {
+    "researchedOn": "2026-12-26",
+    "sources": 6
+  }
+}

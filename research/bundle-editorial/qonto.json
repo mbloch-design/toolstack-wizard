@@ -31,7 +31,91 @@
       "Facturation électronique et devis illimités",
       "Gestion des dépenses d'équipe (cartes, plafonds, validation, reçus)",
       "Rémunération du compte selon le plan"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-03",
+      "sources": [
+        {
+          "label": "Qonto Developers — MCP, présentation",
+          "url": "https://docs.qonto.com/mcp/overview"
+        },
+        {
+          "label": "Qonto Developers — ce que le serveur permet",
+          "url": "https://docs.qonto.com/mcp/capabilities"
+        },
+        {
+          "label": "Qonto Developers — authentification et rôles",
+          "url": "https://docs.qonto.com/mcp/authentication"
+        },
+        {
+          "label": "Qonto Developers — sécurité et limites",
+          "url": "https://docs.qonto.com/mcp/security"
+        },
+        {
+          "label": "Qonto Developers — conditions et avertissements",
+          "url": "https://docs.qonto.com/mcp/terms-and-disclosures"
+        },
+        {
+          "label": "Qonto — page tarifs",
+          "url": "https://qonto.com/fr/tarifs"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Qonto MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "plan_note": "Inclus dès l'offre Basic, d'après la page tarifs de Qonto (lue le 3 décembre 2026).",
+          "plan_note_en": "Included from the Basic plan, per Qonto's pricing page (read on 3 December 2026).",
+          "docs_url": "https://docs.qonto.com/mcp/overview"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire transactions, relevés, factures, devis, clients, cartes et demandes",
+          "en": "Read transactions, statements, invoices, quotes, clients, cards and requests"
+        },
+        {
+          "kind": "write",
+          "fr": "Préparer factures et devis, créer des clients et des cartes, préparer une demande de virements groupés",
+          "en": "Draft invoices and quotes, create clients and cards, prepare a bulk-transfer request"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer des brouillons de facture, des clients ; fermer une carte pour de bon",
+          "en": "Delete invoice drafts and clients; close a card for good"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer une facture ou un devis à ton client, par e-mail ou par facture électronique",
+          "en": "Send an invoice or quote to your client, by email or e-invoice"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "admin_controls"
+      ]
+    }
   },
   "fr": {
     "verdict": {

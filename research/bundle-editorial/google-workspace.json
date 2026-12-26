@@ -49,7 +49,84 @@
       "Visioconférence Meet",
       "Administration et sécurité",
       "Assistant Gemini intégré"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-03",
+      "sources": [
+        {
+          "label": "Aide Claude — connecteurs Google Workspace",
+          "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+        },
+        {
+          "label": "Google for Developers — configurer les serveurs MCP de Workspace",
+          "url": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+        },
+        {
+          "label": "Google for Developers — tous les outils des serveurs MCP",
+          "url": "https://developers.google.com/workspace/guides/mcp-server-tools"
+        },
+        {
+          "label": "Google for Developers — approbations de l'utilisateur",
+          "url": "https://developers.google.com/workspace/guides/mcp-elicitation"
+        },
+        {
+          "label": "Google for Developers — quotas et tarification",
+          "url": "https://developers.google.com/workspace/guides/quota-pricing"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Google Workspace MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "plan_note": "Les connecteurs Gmail, Agenda et Drive sont ouverts à tous les utilisateurs de Claude. En Team ou Enterprise, un propriétaire doit d'abord les activer.",
+          "plan_note_en": "The Gmail, Calendar and Drive connectors are open to all Claude users. On Team or Enterprise, an owner must turn them on first.",
+          "docs_url": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+        }
+      ],
+      "status": "ga",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Chercher et lire mails, fichiers Drive, événements d'agenda et disponibilités",
+          "en": "Search and read emails, Drive files, calendar events and availability"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer des brouillons, étiqueter, importer des fichiers, créer et modifier des événements",
+          "en": "Create drafts, label, upload files, create and edit events"
+        },
+        {
+          "kind": "delete",
+          "fr": "Mettre mails et fichiers à la corbeille, supprimer un événement d'agenda",
+          "en": "Move emails and files to the trash, delete a calendar event"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer un e-mail immédiatement depuis ton Gmail",
+          "en": "Send an email right away from your Gmail"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "admin_controls"
+      ]
+    }
   },
   "fr": {
     "verdict": {

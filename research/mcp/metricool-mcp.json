@@ -1,0 +1,377 @@
+{
+  "slug": "metricool-mcp",
+  "name": "Metricool MCP",
+  "publisher": "Metricool",
+  "official": true,
+  "host_tool": "metricool",
+  "category": "creation",
+  "summary": {
+    "fr": "Le serveur officiel de Metricool relie tes réseaux sociaux à ton assistant. Il lit tes statistiques, cherche la meilleure heure et programme tes posts. Il marche avec toutes les offres, gratuite comprise. Il ne répond pas aux messages et ne gère pas tes publicités.",
+    "en": "Metricool's official server links your social networks to your assistant. It reads your stats, finds the best time and schedules your posts. It works with every plan, free included. It does not answer messages or manage your ads."
+  },
+  "card": {
+    "fr": "Tes chiffres expliqués, tes posts programmés.",
+    "en": "Your numbers explained, your posts scheduled."
+  },
+  "meta_description": {
+    "fr": "Metricool dans Claude ou ChatGPT : statistiques expliquées, posts programmés à la bonne heure, relecture avant envoi. Inclus même dans l'offre gratuite.",
+    "en": "Metricool in Claude or ChatGPT: stats explained, posts scheduled at the right time, review before they go out. Included even in the free plan."
+  },
+  "examples": [
+    {
+      "fr": "Quels posts Instagram ont le mieux marché le mois dernier ?",
+      "en": "Which Instagram posts did best last month?"
+    },
+    {
+      "fr": "Programme ce post sur LinkedIn à la meilleure heure de la semaine.",
+      "en": "Schedule this post on LinkedIn at the best time this week."
+    },
+    {
+      "fr": "Qu'est-ce qui est déjà programmé pour Studio Martin ?",
+      "en": "What is already scheduled for Studio Martin?"
+    }
+  ],
+  "for": {
+    "fr": "Tu gères plusieurs réseaux, les tiens ou ceux de clients, dans Metricool.",
+    "en": "You run several networks, yours or your clients', in Metricool."
+  },
+  "not_for": {
+    "fr": "Tu veux répondre aux commentaires ou piloter des publicités : ce n'est pas encore possible par ce biais.",
+    "en": "You want to answer comments or run ads: that is not possible this way yet."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Une étape de relecture",
+        "en": "A review step"
+      },
+      "icon": "confirm",
+      "fr": "Tu peux demander un post « à relire » au lieu d'un post programmé.",
+      "en": "You can ask for a post “for review” instead of a scheduled one."
+    },
+    {
+      "title": {
+        "fr": "Marque par marque",
+        "en": "Brand by brand"
+      },
+      "icon": "account",
+      "fr": "L'assistant voit toutes tes marques. Nomme celle du client dans chaque demande.",
+      "en": "The assistant sees all your brands. Name the client's one in every request."
+    },
+    {
+      "title": {
+        "fr": "Tu coupes côté assistant",
+        "en": "You cut access in the assistant"
+      },
+      "icon": "cut",
+      "fr": "Pour retirer l'accès, déconnecte Metricool dans l'assistant où tu l'as ajouté.",
+      "en": "To remove access, disconnect Metricool in the assistant where you added it."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Fonctionne avec toutes les offres Metricool, y compris la gratuite.",
+      "en": "Works with every Metricool plan, including the free one."
+    },
+    "advanced": {
+      "fr": "Les limites de ton offre restent les mêmes. Sur la gratuite : 20 posts programmés par mois et 30 jours de statistiques.",
+      "en": "Your plan's limits stay the same. On the free one: 20 scheduled posts a month and 30 days of stats."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Liste mes marques Metricool.",
+        "en": "List my Metricool brands."
+      },
+      {
+        "fr": "Montre les posts programmés cette semaine.",
+        "en": "Show the posts scheduled this week."
+      },
+      {
+        "fr": "Quelle est la meilleure heure pour publier sur Instagram ?",
+        "en": "What is the best time to post on Instagram?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée un post à relire, avec le texte « Test ToolTrim ». Ne le programme pas.",
+        "en": "Create a post for review with the text “ToolTrim test”. Do not schedule it."
+      },
+      "check": {
+        "fr": "Il apparaît dans la planification de Metricool, en attente de relecture. Supprime-le ensuite.",
+        "en": "It shows up in Metricool's planner, waiting for review. Delete it afterwards."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "La connexion échoue avec Claude gratuit ? Tu ne peux y garder qu'un connecteur à la fois : retire l'autre.",
+      "en": "The connection fails on free Claude? You can only keep one connector there at a time: remove the other one."
+    },
+    {
+      "fr": "Des chiffres manquent ? Vérifie d'abord la limite d'historique de ton offre Metricool.",
+      "en": "Numbers are missing? First check the history limit of your Metricool plan."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://ai.metricool.com/mcp. Connexion par OAuth.",
+      "en": "Server address: https://ai.metricool.com/mcp. Sign-in by OAuth."
+    },
+    {
+      "fr": "n8n se connecte avec une clé API, réservée aux offres Advanced et Custom.",
+      "en": "n8n connects with an API key, reserved for the Advanced and Custom plans."
+    },
+    {
+      "fr": "Le serveur MCP et l'API de Metricool sont deux accès différents.",
+      "en": "Metricool's MCP server and API are two different accesses."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth",
+    "key"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire marques, statistiques, posts programmés et meilleures heures",
+      "en": "Read brands, stats, scheduled posts and best times"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer un post à relire et modifier un post programmé",
+      "en": "Create a post for review and edit a scheduled post"
+    },
+    {
+      "kind": "send",
+      "fr": "Programmer un post, qui partira à l'heure dite sur tes réseaux",
+      "en": "Schedule a post, which goes out on your networks at the set time"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "voir tes marques, tes chiffres et ton planning",
+        "en": "see your brands, numbers and schedule"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "préparer un post à relire, corriger un post prévu",
+        "en": "prepare a post for review, fix a planned one"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "programmer un post sur tes réseaux",
+        "en": "schedule a post on your networks"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Ouvre Paramètres, Connecteurs, puis « Parcourir les connecteurs ». Cherche Metricool et autorise l'accès.",
+        "en": "Open Settings, Connectors, then “Browse connectors”. Search for Metricool and grant access."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Sur ChatGPT web, ouvre les applications, cherche Metricool et connecte ton compte.",
+        "en": "On ChatGPT web, open Apps, search for Metricool and connect your account."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude mcp add --transport http metricool https://ai.metricool.com/mcp"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://ai.metricool.com/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "claude-code",
+    "cursor",
+    "perplexity",
+    "Mistral Vibe",
+    "make",
+    "zapier",
+    "n8n",
+    "Gemini CLI"
+  ],
+  "docs_url": "https://help.metricool.com/how-to-connect-metricools-mcp-eqp9h",
+  "sources": [
+    {
+      "label": "Metricool — connecter le serveur",
+      "url": "https://help.metricool.com/how-to-connect-metricools-mcp-eqp9h"
+    },
+    {
+      "label": "Metricool — utiliser Claude",
+      "url": "https://help.metricool.com/fr/comment-connecter-le-mcp-de-metricool-a-claude-0l84v"
+    },
+    {
+      "label": "Metricool — utiliser ChatGPT",
+      "url": "https://help.metricool.com/how-to-connect-metricools-mcp-with-chatgpt-0lrl3"
+    },
+    {
+      "label": "Metricool — limites et offres",
+      "url": "https://help.metricool.com/mcp-limits-and-plan-requirements-h72jg"
+    },
+    {
+      "label": "Metricool — questions fréquentes",
+      "url": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tu fais déjà tes bilans de réseaux dans Metricool ? Branche-le d'abord pour les chiffres. La programmation vient après, avec l'étape de relecture.",
+      "en": "Already doing your social reports in Metricool? Plug it in for the numbers first. Scheduling comes next, with the review step.",
+      "source": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0"
+    },
+    "intro": {
+      "fr": "Le bilan mensuel des réseaux, c'est beaucoup de captures d'écran pour une seule question : on refait quoi ? Ici, tu la poses directement. L'assistant lit les chiffres et prépare la suite. Le connecteur, c'est le lien entre ton assistant et Metricool.",
+      "en": "The monthly social report is a lot of screenshots for one question: what do we do again? Here, you just ask it. The assistant reads the numbers and prepares what comes next. The connector is the link between your assistant and Metricool."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Le bilan d'un client",
+          "en": "A client's report"
+        },
+        "ask": {
+          "fr": "Résume les résultats Instagram et LinkedIn de Studio Martin le mois dernier, avec trois posts à refaire.",
+          "en": "Summarise Studio Martin's Instagram and LinkedIn results last month, with three posts worth repeating."
+        },
+        "gain": {
+          "fr": "Un bilan à relire, pas à monter.",
+          "en": "A report to review, not to build."
+        },
+        "source": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0",
+        "icon": "chart"
+      },
+      {
+        "title": {
+          "fr": "La semaine à venir",
+          "en": "The week ahead"
+        },
+        "ask": {
+          "fr": "Prépare trois posts à relire pour la semaine prochaine, aux meilleures heures de LinkedIn.",
+          "en": "Prepare three posts for review for next week, at LinkedIn's best times."
+        },
+        "gain": {
+          "fr": "Ta semaine posée, à valider.",
+          "en": "Your week laid out, to approve."
+        },
+        "source": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0",
+        "icon": "calendar"
+      },
+      {
+        "title": {
+          "fr": "Le post à décaler",
+          "en": "The post to move"
+        },
+        "ask": {
+          "fr": "Décale à jeudi matin le post LinkedIn prévu mardi, sans toucher au texte.",
+          "en": "Move Tuesday's LinkedIn post to Thursday morning, without touching the text."
+        },
+        "gain": {
+          "fr": "Le bon jour, le même texte.",
+          "en": "The right day, the same text."
+        },
+        "source": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0",
+        "icon": "social"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Demande « à relire »",
+          "en": "Ask for “review”"
+        },
+        "source": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0",
+        "icon": "approve",
+        "fr": "Un post programmé part tout seul. Un post à relire attend quelqu'un.",
+        "en": "A scheduled post goes out by itself. A post for review waits for someone."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "L'écran d'accès te fait peur ?",
+          "en": "The access screen looks scary?"
+        },
+        "fr": "Il annonce les messages, les avis et les publicités. Le serveur n'y touche pas pour l'instant, mais l'accord donné est bien aussi large.",
+        "en": "It mentions messages, reviews and ads. The server does not touch them for now, but the consent you give is that broad.",
+        "workaround": {
+          "fr": "N'autorise que des assistants que tu connais, et retire l'accès quand tu as fini.",
+          "en": "Only authorise assistants you know, and remove access when you are done."
+        },
+        "source": "https://help.metricool.com/mcp-limits-and-plan-requirements-h72jg",
+        "community": false,
+        "icon": "rights"
+      },
+      {
+        "title": {
+          "fr": "Un essai s'est lancé ?",
+          "en": "A trial started?"
+        },
+        "fr": "Relier LinkedIn pendant la création du compte démarre un essai sur l'offre gratuite.",
+        "en": "Connecting LinkedIn while creating your account starts a trial on the free plan.",
+        "workaround": {
+          "fr": "Lis la note affichée à cet écran avant de cliquer.",
+          "en": "Read the note on that screen before you click."
+        },
+        "source": "https://help.metricool.com/how-to-connect-metricools-mcp-eqp9h",
+        "community": false,
+        "icon": "credits"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Metricool — questions fréquentes",
+        "url": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0"
+      },
+      {
+        "label": "Metricool — limites et offres",
+        "url": "https://help.metricool.com/mcp-limits-and-plan-requirements-h72jg"
+      },
+      {
+        "label": "Metricool — connecter le serveur",
+        "url": "https://help.metricool.com/how-to-connect-metricools-mcp-eqp9h"
+      }
+    ]
+  }
+}

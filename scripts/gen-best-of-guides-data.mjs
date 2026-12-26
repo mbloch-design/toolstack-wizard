@@ -38,6 +38,13 @@ const trimPricing = (v5) => v5 && {
     })),
 };
 
+// The tool's official MCP sheet, when we have one: the guide links to it, and the sheet links back.
+const mcpOf = new Map();
+for (const file of fs.readdirSync("research/mcp").filter((f) => f.endsWith(".json")).sort()) {
+  const sheet = JSON.parse(fs.readFileSync(`research/mcp/${file}`, "utf8"));
+  if (!mcpOf.has(sheet.host_tool) || sheet.slug === `${sheet.host_tool}-mcp`) mcpOf.set(sheet.host_tool, sheet.slug);
+}
+
 const first = (list) => (Array.isArray(list) ? list.slice(0, 2) : []);
 
 const missing = [];
@@ -71,6 +78,7 @@ for (const guide of config.guides) {
       consEn: first(t.consEn),
       researchedOn: t.research?.researchedOn || null,
       demand: demand[t.slug] || 0,
+      ...(guide.ai && mcpOf.has(slug) ? { mcp: mcpOf.get(slug) } : {}),
     };
   }
 }
@@ -82,6 +90,11 @@ if (missing.length) {
 
 fs.writeFileSync("src/data/bestOfGuidesData.json", JSON.stringify(snapshot, null, 2) + "\n");
 console.log(`Pages « meilleurs outils » : ${config.guides.length} pages, ${Object.keys(snapshot).length} outils.`);
+
+// MCP sheet -> the comparison that covers its tool with an assistant: a small file, read by the sheet page.
+const comparisons = {};
+for (const guide of config.guides.filter((g) => g.ai)) for (const slug of guide.tools) if (mcpOf.has(slug)) comparisons[mcpOf.get(slug)] = { slug: guide.slug, title: guide.h1 };
+fs.writeFileSync("src/data/agents/comparisons.json", JSON.stringify(comparisons, null, 2) + "\n");
 
 // Couvertures légères pour l'index des guides (voir gen-best-of-covers.mjs).
 await import("./gen-best-of-covers.mjs");

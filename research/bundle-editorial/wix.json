@@ -47,7 +47,69 @@
       "Plus de 2 000 modèles personnalisables",
       "Hébergement géré et sécurité intégrée",
       "Boutique, paiements, réservations et marketing"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Wix — présentation du serveur MCP",
+          "url": "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp"
+        },
+        {
+          "label": "Claude — connecteur Wix",
+          "url": "https://claude.com/marketplace/plugins/wix-connector"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Wix MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "unknown",
+          "docs_url": "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire tes sites, leurs contenus et l'aide de Wix",
+          "en": "Read your sites, their content and Wix's help"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et publier un site, modifier ses contenus et sa boutique",
+          "en": "Create and publish a site, edit its content and shop"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "gemini",
+          "how": "url"
+        },
+        {
+          "assistant": "copilot",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
+    }
   },
   "fr": {
     "verdict": {
@@ -117,4 +179,3 @@
     ]
   }
 }
-
