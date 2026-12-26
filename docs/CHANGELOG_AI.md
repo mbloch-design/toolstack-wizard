@@ -1,3 +1,9 @@
+## 2026-12-26 · Ma stack · Échap ferme la fiche d'un outil même juste après son ouverture (branche `fix/ma-stack-echap`, non poussée)
+
+- Défaut : la touche Échap pressée dans les 20 premières millisecondes de l'ouverture était perdue (Radix n'écoute pas encore). La fiche restait ouverte, une deuxième pression la fermait. Le test `ma-stack-hero` échouait par moments pour cette raison, sur `main` aussi.
+- Réparation dans `src/ds/Drawer` : le panneau traite lui-même la touche quand il a le focus et que personne ne l'a prise. Un champ à l'intérieur garde son propre Échap.
+- Test : « Escape closes the tool sheet even when pressed as it opens », qui échoue à chaque fois sans la réparation.
+
 ## 2026-12-04 · Coquille · Pied de page refait : « La feuille » et « La coupe » (branche `claude/project-thread-u8fs1e`)
 
 - Demande de Michael : une repasse du footer, « digne d'un site d'une entreprise du CAC 40 dans le monde de l'IA, c'est la signature de ToolTrim ». Diagnostic et deux directions dans un Claude Doc ; direction A « La feuille » choisie, twist « La coupe » validé « sur ordinateur, sans animation », badges sur l'accueil seulement. Décisions et bilan gardé / perdu dans `docs/DESIGN_DECISIONS.md` (« Pied de page »).
