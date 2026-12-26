@@ -4,7 +4,7 @@
 - UKG Pro : la version anglaise disait à tort que Dayforce appartenait à UKG ; corrigé.
 - Prix : les descriptions Google de `videos-social`, `backlinkgenie` et `unorouter` ne citent plus que des montants de la grille vérifiée (`seoOverridePrices.spec.ts`).
 - Test `account-experience` sur téléphone : il ouvre la ligne « Compte et réglages » de l'écran « Plus » (menu du 04/12).
-- Reste : `audit:ds-usage` refuse `Checkbox`, `FormGrid` et `FormFull`, en attente de leur page depuis plus de 30 jours ; décision de Michael.
+- Système : `Checkbox`, `FormGrid` et `FormFull` gardés, délai `@ds-pending` prolongé de 30 jours (jusqu'au 25/01/2027), à confirmer par Michael ; leur page « Soumettre un outil » reste à brancher.
 
 ## 2026-12-04 · Coquille · Pied de page refait : « La feuille » et « La coupe » (branche `claude/project-thread-u8fs1e`)
 
