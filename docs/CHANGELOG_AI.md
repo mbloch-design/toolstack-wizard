@@ -2,6 +2,8 @@
 
 - 5 fiches MCP : DeepL, Photoroom, Framer, Todoist, MailerLite. Sources officielles lues le 26/12/2026, aucun essai des produits.
 - La fiche MailerLite est reliée au comparatif `/fr/guide/mailchimp-brevo-mailerlite-assistant-ia`, dans les deux sens.
+- Plafond de fichiers du build : une fiche MCP, un skill ou une page « meilleurs outils » de plus ouvre 3 fichiers, comme un outil en ouvre 16. Le deuxième lot dépassait l'ancien plafond de 9 fichiers (16 013 pour 16 004). Plafonds en octets inchangés.
+- Tests du bilan d'assistant : Trello servait d'exemple d'outil jamais vérifié. Il a maintenant sa fiche, Basecamp le remplace.
 
 ## 2026-12-26 · Référencement · Troisième lot « outils IA courants » (branche `claude/agents-lot-2`, non poussée)
 

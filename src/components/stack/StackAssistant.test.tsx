@@ -9,7 +9,7 @@ vi.mock("@/components/ToolLogo", () => ({ default: () => <span aria-hidden="true
 const tool = (id: string, name: string) => ({ id, slug: id, name }) as ToolSummary;
 // Nine tools, every status for Claude: one click, to set up, not documented, no official server, not checked.
 const PAID = [tool("notion", "Notion"), tool("stripe", "Stripe"), tool("figma", "Figma"), tool("slack", "Slack")];
-const FREE = [tool("google-analytics", "Google Analytics"), tool("canva", "Canva"), tool("hotjar", "Hotjar"), tool("milanote", "Milanote"), tool("trello", "Trello")];
+const FREE = [tool("google-analytics", "Google Analytics"), tool("canva", "Canva"), tool("hotjar", "Hotjar"), tool("milanote", "Milanote"), tool("basecamp", "Basecamp")];
 const SLUGS = [...PAID, ...FREE].map((t) => t.slug!);
 const tile = () => document.querySelector<HTMLElement>('[data-card="assistant"]')!;
 const nameOf = (slug: string) => [...PAID, ...FREE].find((t) => t.slug === slug)?.name ?? slug;
@@ -33,7 +33,7 @@ it("says the hub's verdict for the same stack once an assistant is known", () =>
   window.localStorage.setItem("tooltrim.agents.client", "claude");
   view();
   expect(tile().textContent).toContain(reportVerdict(reportRows(SLUGS, "claude"), "claude", "fr", nameOf));
-  expect(tile().textContent).toContain("nous n'avons pas encore regardé Trello");
+  expect(tile().textContent).toContain("nous n'avons pas encore regardé Basecamp");
   expect(tile().textContent).not.toContain("vérifié");
 });
 

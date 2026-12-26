@@ -17,3 +17,8 @@ test("invalid records fail instead of granting more capacity", () => {
   assert.throws(() => catalogueFileBudget({}));
   assert.throws(() => catalogueFileBudget([{ slug: "" }]));
 });
+test("sheets and guides above the baseline add their pages, deletions add nothing", () => {
+  assert.equal(catalogueFileBudget(catalogue(1387), { sheets: 109, guides: 12 }), 16037);
+  assert.ok(catalogueFileBudget(catalogue(1387), { sheets: 109, guides: 12 }) >= 16013); // measured second batch
+  assert.equal(catalogueFileBudget(catalogue(1384), { sheets: 90, guides: 8 }), 15956);
+});
