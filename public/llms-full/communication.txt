@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — communication
 # Generated from src/data/tools_index.json
-# Family: communication (63 of 1276 canonical tools)
+# Family: communication (63 of 1274 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -16,7 +16,7 @@
     "category": "communication",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 22,50 $/mois, plan Essentials."
+      "paid": "Dès 22,50 $/mois en paiement annuel, plan Essentials."
     },
     "description_fr": "Téléphonie cloud avec routage d'appels, SVI et intégrations CRM pour les équipes vente et support, vendue par poste avec un minimum de 3 postes.",
     "description_en": "Cloud business phone system with call routing, IVR and CRM integrations for sales and support teams, sold per seat with a 3-seat minimum.",
@@ -59,7 +59,7 @@
     "category": "communication",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 30 $/mois, plan iPro + AI."
+      "paid": "Dès 30 $/mois en paiement annuel, plan iPro + AI."
     },
     "description_fr": "Aloware est un centre d'appels cloud avec analyse d'appels par IA et intégrations CRM, facturé par siège avec un minimum de 5 à 10 utilisateurs.",
     "description_en": "Aloware is a cloud call center with AI call analytics and CRM integrations, priced per seat with a minimum of 5 to 10 users.",
@@ -102,7 +102,7 @@
     "category": "communication",
     "pricing": {
       "free": "Plan gratuit : Free plan for 1 user with access to the 240M contact / 30M company database; email sending limited to Gmail only; capped credits.",
-      "paid": "Dès 49 $/mois, plan Basic."
+      "paid": "Dès 49 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Apollo.io associe une base de 240 millions de contacts B2B à des séquences d'e-mails, un enregistrement d'appels et un pipeline commercial pour l'outbound.",
     "description_en": "Apollo.io combines a 240-million-contact B2B database with email sequencing, call recording and a sales pipeline for prospecting and outbound sales.",
@@ -190,7 +190,7 @@
     "category": "communication",
     "pricing": {
       "free": "Plan gratuit : 1 utilisateur, types d'événements et calendriers illimités, plus de 100 intégrations, gratuit à vie.",
-      "paid": "Dès 12 $/mois, plan Teams."
+      "paid": "Dès 12 $/mois en paiement annuel, plan Teams."
     },
     "description_fr": "Cal.com est un outil de planification open source : un plan gratuit pour les individus, des plans payants ajoutant routage d'équipe et conformité.",
     "description_en": "Cal.com is an open-source scheduling tool: a free plan for individuals, paid plans adding team routing and compliance.",
@@ -322,7 +322,7 @@
     "category": "communication",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 65 $/mois, plan Marketing Lite."
+      "paid": "Dès 65 $/mois en paiement annuel, plan Marketing Lite."
     },
     "description_fr": "CTM suit les appels, SMS, formulaires et chats sur les canaux marketing, et attribue chaque lead à sa campagne source pour les équipes ventes.",
     "description_en": "CTM tracks calls, SMS, forms and chat across marketing channels and attributes each lead to its source campaign for sales and marketing teams.",
@@ -407,12 +407,12 @@
     "website": "https://cision.com",
     "category": "communication",
     "pricing": {
-      "free": "Aucun plan gratuit",
-      "paid": "Sur devis annuel, à partir d'environ 525.6€/mois"
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "Prix non public, sur devis."
     },
     "description_fr": "Base de données journalistes et veille média entreprise, prix sur devis annuel uniquement.",
     "description_en": "Enterprise journalist database and media monitoring, annual custom-quote pricing only.",
-    "price_verified_on": "2026-06-25",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
       "keep_if": "Tu gères les relations médias à l'échelle pour une entreprise ou agence",
       "avoid_if": "Tu es une PME ou startup avec budget communication limité",
@@ -754,7 +754,7 @@
     "category": "communication",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 15 €/mois, plan Starter."
+      "paid": "Dès 15 €/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Plateforme de gestion de service et d'actifs IT avec une grille de prix par agent, du ticketing basique à l'ITSM d'entreprise.",
     "description_en": "IT service and asset management platform with a per-agent pricing ladder from basic ticketing to enterprise ITSM.",
@@ -1281,7 +1281,7 @@
     "category": "communication",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 50 membres d'espace de travail, 25 vidéos par personne, enregistrements d'écran limités à 5 minutes.",
-      "paid": "Dès 15 $/mois, plan Business."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Business."
     },
     "description_fr": "Loom enregistre l'écran, la caméra et la voix, puis partage un lien vidéo immédiatement lisible avec transcription et commentaires.",
     "description_en": "Loom records screen, camera and voice, then shares an instantly playable video link with transcription and comments.",
@@ -1323,12 +1323,12 @@
     "website": "https://meltwater.com",
     "category": "communication",
     "pricing": {
-      "free": "Aucun plan gratuit",
-      "paid": "Sur devis, à partir d'environ 438€/mois (Starter) jusqu'à 10950€+/mois (Enterprise)"
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "Prix non public, sur devis."
     },
     "description_fr": "Veille média et social listening à l'échelle entreprise, prix entièrement sur devis.",
     "description_en": "Enterprise-scale media monitoring and social listening, fully custom-quoted pricing.",
-    "price_verified_on": "2026-06-25",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
       "keep_if": "Tu gères la communication/RP pour une marque ou agence",
       "avoid_if": "Tu cherches une solution gratuite ou très bon marché",
@@ -1367,7 +1367,7 @@
     "category": "communication",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 15 $/mois, plan Starter."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Numéros de téléphone professionnels facturés par utilisateur, avec appels, SMS et IA pour petites équipes ; sans plan gratuit, essai de 7 jours seulement.",
     "description_en": "Per-seat business phone numbers with calling, texting and AI call features for small teams, with no free plan and only a 7-day trial.",
@@ -1412,8 +1412,8 @@
       "free": "Pas d'offre gratuite permanente.",
       "paid": "Plan Cloud à 25 € par utilisateur et par mois (2 To de stockage)."
     },
-    "description_fr": "Plateforme de gestion de pipeline de ventes et d’automatisation marketing.",
-    "description_en": "Sales pipeline management and marketing automation platform.",
+    "description_fr": "Suivi de production pour studios d'animation et de VFX : plans, tâches, retours et livraisons.",
+    "description_en": "Production tracking for animation and VFX studios: shots, tasks, reviews and deliveries.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
       "keep_if": "Tu diriges un studio d'animation ou VFX avec équipe distribuée",
@@ -1424,9 +1424,9 @@
         "Gestion centralisée des actifs et des versions"
       ],
       "weaknesses": [
-        "Tarification opaque (sur demande)",
-        "Complexité initiale pour la mise en place",
-        "Nécessite une équipe pour maximiser le ROI"
+        "Trop lourd pour un projet mené seul",
+        "La démo gratuite ne sert pas en production",
+        "Demande de mettre en place une méthode commune"
       ]
     },
     "verdict_en": {
@@ -1438,9 +1438,9 @@
         "Centralized asset and version management"
       ],
       "weaknesses": [
-        "Opaque pricing (quote-based)",
-        "Initial setup complexity",
-        "Requires a team to maximize ROI"
+        "Too heavy for a solo project",
+        "The free demo is not for real production",
+        "Needs the team to agree on a shared method"
       ]
     }
   },
@@ -1582,7 +1582,7 @@
     "category": "communication",
     "pricing": {
       "free": "Plan gratuit : 2 heures d'enregistrement multipiste au total, export vidéo jusqu'à 720p avec filigrane, enregistrement/montage monopiste illimité.",
-      "paid": "Dès 24 $/mois, plan Pro."
+      "paid": "Dès 24 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "Riverside enregistre des pistes audio/vidéo locales séparées par participant à distance jusqu'en 4K, avec 2h gratuites puis dès 29 $ par mois.",
     "description_en": "Riverside records separate local audio/video tracks per remote participant in up to 4K, with a free 2-hour plan and paid tiers from $29 per month.",
@@ -1811,7 +1811,7 @@
       ],
       "weaknesses": [
         "Desktop gratuit limité dans les thèmes et fonctionnalités",
-        "Ultra n'est pas indispensable si vous streamez sur une plateforme unique",
+        "Ultra n'est pas indispensable si tu streames sur une plateforme unique",
         "Concurrence avec OBS (gratuit et entièrement open source)"
       ]
     },
@@ -1839,7 +1839,7 @@
     "category": "communication",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 25 $/mois, plan Starter."
+      "paid": "Dès 25 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Superhuman est un client e-mail assisté par IA qui ajoute brouillons automatiques, tri et intégrations CRM par-dessus une boîte mail connectée.",
     "description_en": "Superhuman is an AI-assisted email client that adds auto drafts, triage and CRM integrations on top of a connected inbox.",
@@ -2356,7 +2356,7 @@
     "category": "communication",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 19 $/mois, plan Support Team."
+      "paid": "Dès 19 $/mois en paiement annuel, plan Support Team."
     },
     "description_fr": "Plateforme de support client omnicanal (e-mail, chat, réseaux sociaux, téléphone) avec triage assisté par IA, à partir du ticketing e-mail seul.",
     "description_en": "Omnichannel customer support platform (email, chat, social, phone) with AI-assisted triage, starting from email-only ticketing.",
@@ -2399,7 +2399,7 @@
     "category": "communication",
     "pricing": {
       "free": "Plan gratuit : Limite de 40 minutes par réunion, jusqu'à 100 participants, pas de stockage cloud, fonctions IA limitées (3 résumés/mois, 20 requêtes IA/mois)",
-      "paid": "Dès 14,16 $/mois, plan Pro."
+      "paid": "Dès 14,16 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "Plateforme de visioconférence avec enregistrement cloud, tableaux blancs et résumés de réunion par IA, gratuite jusqu'à 40 minutes par réunion de groupe.",
     "description_en": "Video conferencing platform with cloud recording, whiteboards, and AI meeting summaries, free up to 40 minutes per group meeting.",
@@ -2442,7 +2442,7 @@
     "category": "communication",
     "pricing": {
       "free": "Plan gratuit : Réunions limitées à 40 minutes, 100 participants, 3 résumés de réunion IA par mois, 20 requêtes IA par mois, 3 tableaux blancs",
-      "paid": "Dès 14,16 $/mois, plan Pro."
+      "paid": "Dès 14,16 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "Plan payant de Zoom qui supprime la limite de 40 minutes, avec enregistrement cloud, résumés IA et clips illimités.",
     "description_en": "Paid Zoom plan removing the 40-minute meeting cap, with cloud recording, AI summaries and unlimited clips.",

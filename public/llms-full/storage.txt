@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — storage
 # Generated from src/data/tools_index.json
-# Family: storage (10 of 1276 canonical tools)
+# Family: storage (10 of 1274 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -32,7 +32,7 @@
       ],
       "weaknesses": [
         "Coût par siège et stockage",
-        "Performance à tester sur vos fichiers"
+        "Performance à tester sur tes fichiers"
       ]
     },
     "verdict_en": {
@@ -101,7 +101,7 @@
     "category": "storage",
     "pricing": {
       "free": "Plan gratuit : 25 crédits mensuels, 3 utilisateurs, 1 compte.",
-      "paid": "Dès 89 $/mois, plan Plus."
+      "paid": "Dès 89 $/mois en paiement annuel, plan Plus."
     },
     "description_fr": "API développeur pour uploader, transformer et diffuser images et vidéos via un CDN mondial avec optimisation automatique.",
     "description_en": "Developer API for uploading, transforming and delivering images and video through a global CDN with automatic optimization.",
@@ -144,7 +144,7 @@
     "category": "storage",
     "pricing": {
       "free": "Plan gratuit : 15 Go partagés entre Drive, Gmail et Google Photos",
-      "paid": "Dès 1,67 $/mois, plan Google One Basic (100GB)."
+      "paid": "Dès 1,67 $/mois en paiement annuel, plan Google One Basic (100GB)."
     },
     "description_fr": "Le standard du stockage cloud.",
     "description_en": "The standard for cloud storage.",
@@ -367,14 +367,14 @@
     "category": "storage",
     "pricing": {
       "free": "Plan gratuit : 3 Go par transfert, plafonné à 10 transferts sur une période glissante de 30 jours, liens valables 3 jours, usage individuel non commercial uniquement, publicités affichées",
-      "paid": "Dès 7 €/mois, plan Starter."
+      "paid": "Dès 7 €/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Envoi de fichiers volumineux par lien, sans compte. Offre gratuite plafonnée depuis 2024.",
     "description_en": "Send large files by link, no account needed. Free tier capped since 2024.",
     "alternatives": [
       "Google Drive"
     ],
-    "price_verified_on": "2026-10-02",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
@@ -431,9 +431,9 @@
         "Approbations, droits d'accès et journal d'activité pour les documents sensibles"
       ],
       "weaknesses": [
-        "L'installation locale suppose une infrastructure Windows et la responsabilité des sauvegardes",
+        "L'auto-hébergement nécessite toujours une machine Windows compatible et le suivi de son infrastructure, même si les sauvegardes sont intégrées",
         "Tarif hébergé sur devis ; difficile de comparer immédiatement le coût total",
-        "Disponibilité et limites des Data Lists à confirmer par édition"
+        "Les signatures sont des validations internes de documents, pas un service de signature contractuelle avec des contreparties"
       ]
     },
     "verdict_en": {
@@ -447,9 +447,9 @@
         "Approval workflows, access controls and activity logs for sensitive documents"
       ],
       "weaknesses": [
-        "Self-hosting requires Windows infrastructure and responsibility for backups",
+        "Self-hosting still needs a supported Windows machine and oversight of its infrastructure, despite built-in backups",
         "Hosted pricing is quote-based, making total cost harder to compare upfront",
-        "Data Lists availability and limits must be confirmed by edition"
+        "Approval signatures are for internal document sign-off, not a counterparty contract e-signature service"
       ]
     }
   }

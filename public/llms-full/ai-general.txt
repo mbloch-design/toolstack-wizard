@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — ai-general
 # Generated from src/data/tools_index.json
-# Family: ai-general (69 of 1276 canonical tools)
+# Family: ai-general (70 of 1274 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -321,41 +321,41 @@
     "website": "https://claude.com/",
     "category": "ai-general",
     "pricing": {
-      "free": "Pas d'offre gratuite ; accès via API avec facturation au token.",
-      "paid": "Claude Haiku 4.5: 1 $/M input, 5 $/M output ; Claude Sonnet 5: 2 $/M input, 10 $/M output ; Claude Opus 5: 5 $/M input, 25 $/M output ; Claude Fable 5: 10 $/M input, 50 $/M output"
+      "free": "Plan gratuit : discussion sur le web, l'ordinateur et le mobile, avec des limites d'usage.",
+      "paid": "Dès 17 $/mois en paiement annuel, plan Pro (20 $ sans engagement)."
     },
-    "description_fr": "Plateforme API pour accéder aux modèles Claude (Opus, Sonnet, Haiku, Fable), avec options de prompt caching, batch processing et web search pour intégration en production.",
-    "description_en": "API platform for accessing Claude models (Opus, Sonnet, Haiku, Fable) with prompt caching, batch processing, and web search capabilities for production integration.",
+    "description_fr": "Assistant IA d'Anthropic pour écrire, analyser des documents et coder, avec une API pour les développeurs.",
+    "description_en": "Anthropic's AI assistant for writing, analyzing documents and coding, with an API for developers.",
     "alternatives": [
       "chatgpt"
     ],
-    "price_verified_on": "2026-07-24",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
-      "keep_if": "Tu développes des agents ou applications IA autonomes",
-      "avoid_if": "Tu cherches une UI conversationnelle simple (préfère claude.com/chat)",
+      "keep_if": "Tu écris ou analyses des documents chaque semaine",
+      "avoid_if": "Tu poses quelques questions par mois : le gratuit suffit",
       "strengths": [
-        "Modèles très performants et précis",
-        "Support d'un très long contexte (1M tokens)",
-        "Traitement par lots pour réduire fortement les coûts"
+        "Un plan gratuit pour essayer",
+        "À l'aise avec les longs documents",
+        "Claude Code compris dans Pro"
       ],
       "weaknesses": [
-        "Pas d'offre gratuite pour les développeurs",
-        "Coûts élevés sur gros volumes",
-        "Courbe d'apprentissage API (vs interface web)"
+        "Les limites d'usage arrivent vite sur de longues tâches",
+        "L'API n'est pas comprise dans Pro",
+        "Les réponses restent à vérifier"
       ]
     },
     "verdict_en": {
-      "keep_if": "You're building autonomous AI agents or production apps",
-      "avoid_if": "You just want to chat with an AI (use claude.com/chat)",
+      "keep_if": "You write or analyze documents every week",
+      "avoid_if": "You ask a few questions a month: the free plan is enough",
       "strengths": [
-        "Best-in-class model quality and reasoning",
-        "Up to 1M token context window",
-        "Batch processing sharply cuts costs"
+        "A free plan to try it",
+        "Comfortable with long documents",
+        "Claude Code included in Pro"
       ],
       "weaknesses": [
-        "No free tier for developers",
-        "High costs at scale",
-        "API integration required (not web-based)"
+        "Usage limits come quickly on long tasks",
+        "The API is not included in Pro",
+        "Answers still need checking"
       ]
     }
   },
@@ -495,7 +495,7 @@
     "category": "ai-general",
     "pricing": {
       "free": "Plan gratuit : 10 000 crédits/mois, accès à la synthèse vocale, la transcription, les effets sonores, la conception de voix, la musique, Productions, Image, jusqu'à 3 projets.",
-      "paid": "Dès 5 $/mois, plan Starter."
+      "paid": "Dès 5 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "ElevenLabs génère des voix IA pour synthèse vocale, clonage de voix, doublage, transcription, effets sonores et musique, avec une tarification par crédits mensuels.",
     "description_en": "ElevenLabs generates AI voices for text-to-speech, voice cloning, dubbing, speech-to-text, sound effects and music, priced by a monthly credit allowance.",
@@ -579,7 +579,7 @@
     "category": "ai-general",
     "pricing": {
       "free": "Plan gratuit : Enregistrements et transcriptions illimités avec résumés IA instantanés, extraits et playlists, sur un seul compte.",
-      "paid": "Dès 16 $/mois, plan Premium."
+      "paid": "Dès 16 $/mois en paiement annuel, plan Premium."
     },
     "description_fr": "Fathom enregistre et transcrit les appels Zoom, Meet et Teams, en produisant des résumés IA, des actions à suivre et un historique consultable.",
     "description_en": "Fathom records and transcribes Zoom, Meet and Teams calls, producing AI summaries, action items and searchable meeting history.",
@@ -622,7 +622,7 @@
     "category": "ai-general",
     "pricing": {
       "free": "Plan gratuit : 5 notes IA à vie, 5 enregistrements IA à vie, jusqu'à 5 sièges.",
-      "paid": "Dès 7 $/mois, plan Team."
+      "paid": "Dès 7 $/mois en paiement annuel, plan Team."
     },
     "description_fr": "Fellow est un assistant de réunion IA avec agendas collaboratifs, notes automatisées et suivi des actions, gratuit pour un plafond à vie de 5 notes.",
     "description_en": "Fellow is an AI meeting assistant with collaborative agendas, automated notes and action-item tracking, free for a lifetime cap of 5 notes.",
@@ -878,7 +878,7 @@
     "category": "ai-general",
     "pricing": {
       "free": "Plan gratuit : Utilisable gratuitement sur le web, iOS et Android avec des limites d'usage réduites ; les plafonds exacts de requêtes ne sont pas publiés sur la page tarifs officielle.",
-      "paid": "Dès 25 $/mois, plan SuperGrok."
+      "paid": "Dès 25 $/mois en paiement annuel, plan SuperGrok."
     },
     "description_fr": "Grok est l'assistant IA d'xAI avec recherche web et X en temps réel, raisonnement multi-agents et génération d'images et de vidéos intégrée.",
     "description_en": "Grok is xAI's AI assistant with real-time web and X search, multi-agent reasoning, and built-in image and video generation.",
@@ -961,7 +961,7 @@
       "free": "Gratuit : jusqu'à 3 guides, partage, narration IA, voix IA (avec watermark).",
       "paid": "Free: 0 $ (max 3 guides) ; Pro: 29 $/mois/user (annuel) ou mensuel (montants sur page)"
     },
-    "description_fr": "Générateur de guide vidéo automatisé : enregistrez un workflow dans le navigateur, Guideless génère script, captions, smart zooms, highlights UI, et narration IA vocale. Export MP4, pas de watermark sur Pro.",
+    "description_fr": "Générateur de guide vidéo automatisé : enregistre un workflow dans le navigateur, Guideless génère script, captions, smart zooms, highlights UI, et narration IA vocale. Export MP4, pas de watermark sur Pro.",
     "description_en": "Automated video guide generator: record a browser workflow, Guideless generates script, captions, smart zooms, UI highlights, and AI voice narration. MP4 export, no watermark on Pro.",
     "alternatives": [
       "Todoist",
@@ -1221,7 +1221,7 @@
     "category": "ai-general",
     "pricing": {
       "free": "Plan gratuit : 100 unités de calcul par jour.",
-      "paid": "Dès 5 $/mois, plan Basic."
+      "paid": "Dès 5 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Interface unifiée agrégeant plus de 60 modèles de génération d'image et vidéo par IA avec un système de crédits en unités de calcul partagé.",
     "description_en": "Unified interface aggregating 60+ AI image and video generation models with a shared compute-unit credit system.",
@@ -1350,7 +1350,7 @@
     "category": "ai-general",
     "pricing": {
       "free": "Plan gratuit : 150 fast tokens/day, generations carry a watermark, non-commercial use only.",
-      "paid": "Dès 9,60 $/mois, plan Essential."
+      "paid": "Dès 9,60 $/mois en paiement annuel, plan Essential."
     },
     "description_fr": "Leonardo AI génère et édite des images avec des modèles IA propres et tiers, via un système de jetons/crédits sur des plans gratuits et payants.",
     "description_en": "Leonardo AI generates and edits images with proprietary and third-party AI models, using a token-based credit system across free and paid tiers.",
@@ -1523,7 +1523,7 @@
       "free": "Version gratuite avec 25 notes par mois",
       "paid": "Mem Free: Gratuit (25 notes/mois) ; Mem Pro: 12 $/mois (notes illimitées)"
     },
-    "description_fr": "Application de gestion des connaissances personnelles basée sur l'IA, qui organise automatiquement les notes via un assistant conversationnel et propose une recherche intelligente parmi vos contenus.",
+    "description_fr": "Application de gestion des connaissances personnelles basée sur l'IA, qui organise automatiquement les notes via un assistant conversationnel et propose une recherche intelligente parmi tes contenus.",
     "description_en": "AI-powered personal knowledge management app that automatically organizes notes via conversational assistant and offers intelligent search across your content.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
@@ -1910,7 +1910,7 @@
     "category": "ai-general",
     "pricing": {
       "free": "Plan gratuit : 0 crédit par mois (achat de packs uniquement), 2 générations vidéo en parallèle et 2 générations image+audio en parallèle, tous les modèles, sans filigrane.",
-      "paid": "Dès 8 $/mois, plan Starter."
+      "paid": "Dès 8 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Une plateforme IA à crédits pour générer et éditer vidéo, images, musique et voix à partir de texte, en agrégeant plusieurs modèles tiers.",
     "description_en": "A credit-based AI platform for generating and editing video, images, music and voice from text prompts, aggregating several third-party models.",
@@ -2118,7 +2118,7 @@
     "category": "ai-general",
     "pricing": {
       "free": "Plan gratuit : 125 crédits ponctuels, 5 Go de stockage, usage exploratoire uniquement",
-      "paid": "Dès 12 $/mois, plan Standard."
+      "paid": "Dès 12 $/mois en paiement annuel, plan Standard."
     },
     "description_fr": "Plateforme de génération et d'édition vidéo, image et audio par IA avec plusieurs modèles maison, upscaling 4K, et des crédits gratuits accordés une seule fois.",
     "description_en": "AI video, image and audio generation and editing platform with multiple in-house models, 4K upscaling, and a one-time free credit grant.",
@@ -2204,7 +2204,7 @@
     "category": "ai-general",
     "pricing": {
       "free": "Plan gratuit : 50 crédits par jour, aucun téléchargement de chanson, aucun droit commercial, file de création partagée, modèle v6-mini uniquement.",
-      "paid": "Dès 6,40 $/mois, plan Pro."
+      "paid": "Dès 6,40 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "Outil IA qui génère des chansons complètes à partir d'un texte, gratuit à l'essai, avec des forfaits payants ajoutant téléchargements et droits commerciaux.",
     "description_en": "AI tool that generates full songs from text prompts, free to try with paid tiers adding downloads, commercial rights and more credits.",
@@ -2290,7 +2290,7 @@
     "category": "ai-general",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 25 $/mois, plan Personal."
+      "paid": "Dès 25 $/mois en paiement annuel, plan Personal."
     },
     "description_fr": "Logiciel de bureau (Mac/Windows) d'amélioration vidéo par IA : upscaling, débruitage, interpolation et stabilisation.",
     "description_en": "Desktop software (Mac/Windows) for AI video enhancement: upscaling, denoising, interpolation, and stabilization.",
@@ -2379,12 +2379,12 @@
     "website": "https://typotab.com",
     "category": "ai-general",
     "pricing": {
-      "free": "Gratuit avec fonctionnalités de base",
-      "paid": "6£/mois ou 4£/mois facturé annuellement"
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "6 £/mois, ou 4 £/mois en paiement annuel."
     },
-    "description_fr": "Extension Chrome : assistant IA de rédaction dans chaque onglet.",
-    "description_en": "Chrome extension: AI writing assistant in every tab.",
-    "price_verified_on": "2026-05-08",
+    "description_fr": "Assistant d'écriture IA dans la barre des menus du Mac, utilisable dans toutes tes applis.",
+    "description_en": "AI writing assistant in the Mac menu bar, usable in all your apps.",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
       "keep_if": "Tu écris beaucoup et utilises macOS",
       "avoid_if": "Tu utilises principalement Windows",
@@ -2423,7 +2423,7 @@
     "category": "ai-general",
     "pricing": {
       "free": "Plan gratuit : 100 crédits par mois, environ 1 à 3 morceaux par jour.",
-      "paid": "Dès 8 $/mois, plan Standard."
+      "paid": "Dès 8 $/mois en paiement annuel, plan Standard."
     },
     "description_fr": "Udio génère des morceaux complets par IA avec voix à partir de prompts textuels, avec un plan gratuit limité en crédits et des plans dès 10 $/mois.",
     "description_en": "Udio generates complete AI songs with vocals from text prompts, with a credit-limited free tier and paid plans from $10/month.",
@@ -2638,6 +2638,10 @@
     "url_en": "https://tooltrim.com/en/tool/wispr-flow",
     "website": "https://wisprflow.ai",
     "category": "ai-general",
+    "pricing": {
+      "free": "Plan gratuit : dictée dans toutes les applis, avec un quota par semaine.",
+      "paid": "15 $ par personne et par mois, plan Pro."
+    },
     "description_fr": "Outil de dictée voix-à-texte IA convertissant la parole en contenu écrit poli partout où l'on peut taper. Pas de plugins requis. Support pour plus de 100 langues avec détection automatique. Apprentissage du vocabulaire de l'utilisateur et adaptation du style au contexte applicatif.",
     "description_en": "Voice-to-text AI dictation tool converting speech into polished written content anywhere you can type. No plugins required. 100+ languages auto-detection. Learns user vocabulary and adapts style to app context.",
     "verdict_fr": {
@@ -2763,7 +2767,7 @@
       "free": "Forfait gratuit permanent, sans carte bancaire, avec 5 crédits par jour dans la limite de 30 crédits par mois.",
       "paid": "Viso Now Pro : 25 $US/mois. Business : 50 $US/mois. TVA incluse, crédits partagés entre utilisateurs. Viso Suite Enterprise : tarif sur devis selon la taille de l'entreprise et le déploiement."
     },
-    "description_fr": "Créez des applications de vision par ordinateur à partir d'une consigne, d'une vidéo ou de flux caméra.",
+    "description_fr": "Crée des applications de vision par ordinateur à partir d'une consigne, d'une vidéo ou de flux caméra.",
     "description_en": "Build computer vision applications from a prompt, video, or camera feed.",
     "price_verified_on": "2026-09-30",
     "verdict_fr": {
@@ -2810,7 +2814,7 @@
       "free": "Démonstration sur demande.",
       "paid": "Association : dès 39 €/mois pour les structures éligibles. Essentiel : dès 135 €/mois, trois utilisateurs inclus. Besoins avancés sur devis."
     },
-    "description_fr": "Recherchez dans vos documents et e-mails professionnels avec un assistant IA qui cite ses sources.",
+    "description_fr": "Recherche dans tes documents et e-mails professionnels avec un assistant IA qui cite ses sources.",
     "description_en": "Search company documents and email with an AI assistant that cites its sources.",
     "price_verified_on": "2026-11-10",
     "verdict_fr": {
@@ -2980,6 +2984,53 @@
         "Model-specific limits and costs",
         "Unused weekly subscription credits expire",
         "Provider-specific data terms"
+      ]
+    }
+  },
+  {
+    "name": "Mistral Vibe",
+    "slug": "mistral-vibe",
+    "url_fr": "https://tooltrim.com/fr/tool/mistral-vibe",
+    "url_en": "https://tooltrim.com/en/tool/mistral-vibe",
+    "website": "https://mistral.ai/products/vibe/",
+    "category": "ai-general",
+    "pricing": {
+      "free": "Free : messages, recherches, images et code en quantité limitée. Connexion à tes outils comprise.",
+      "paid": "Pro : 14,99 $ HT/mois ; Max : 74,99 $ HT/mois ; Team : 24,99 $ HT/mois par personne."
+    },
+    "description_fr": "L'assistant IA français de Mistral, anciennement Le Chat : discussion, recherche, documents, tableurs, code et connexion à tes outils, avec des données hébergées en Europe par défaut.",
+    "description_en": "Mistral's French AI assistant, formerly Le Chat: chat, search, documents, spreadsheets, code and links to your tools, with data hosted in Europe by default.",
+    "price_verified_on": "2026-12-26",
+    "verdict_fr": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "L'hébergement en Europe compte pour toi ou pour tes clients",
+      "avoid_if": "Tu paies déjà ChatGPT ou Claude et ils couvrent tes tâches : un second abonnement ferait doublon",
+      "strengths": [
+        "Éditeur français, données hébergées dans l'Union européenne par défaut",
+        "Connexion à tes outils dès l'offre gratuite",
+        "Demande ton accord avant d'envoyer, de modifier ou de supprimer"
+      ],
+      "weaknesses": [
+        "Tes conversations servent à l'entraînement tant que tu ne l'as pas refusé",
+        "Tableurs et présentations réservés aux offres payantes",
+        "Les limites de l'offre gratuite ne sont pas chiffrées sur la page des prix"
+      ]
+    },
+    "verdict_en": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "Hosting in Europe matters to you or your clients",
+      "avoid_if": "You already pay for ChatGPT or Claude and they cover your tasks: a second subscription would overlap",
+      "strengths": [
+        "French company, data hosted in the European Union by default",
+        "Links to your tools from the free plan",
+        "Asks for approval before sending, editing or deleting"
+      ],
+      "weaknesses": [
+        "Your conversations are used for training until you opt out",
+        "Spreadsheets and slides are reserved for paid plans",
+        "The free plan's limits are not given in figures on the pricing page"
       ]
     }
   }

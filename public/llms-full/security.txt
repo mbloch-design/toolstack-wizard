@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — security
 # Generated from src/data/tools_index.json
-# Family: security (38 of 1276 canonical tools)
+# Family: security (38 of 1274 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -233,7 +233,7 @@
     "category": "security",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 50 000 utilisateurs actifs mensuels retenus par application, jusqu'à 3 sièges de tableau de bord, durée de session fixe de 7 jours, sans carte bancaire requise",
-      "paid": "Dès 20 $/mois, plan Pro."
+      "paid": "Dès 20 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "Plateforme d'authentification et de gestion utilisateur avec interface préconstruite, gratuite jusqu'à 50 000 utilisateurs actifs mensuels par app.",
     "description_en": "Authentication and user management platform with prebuilt UI, free up to 50,000 monthly retained users per app.",
@@ -450,12 +450,12 @@
     "website": "https://desktopready.com",
     "category": "security",
     "pricing": {
-      "free": "Aucun palier gratuit public. Démonstration et devis auprès d'Anunta.",
-      "paid": "DesktopReady: Sur devis"
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "Prix non public, sur devis."
     },
     "description_fr": "Service de postes de travail virtuels gérés par Anunta, conçu pour déployer et administrer des environnements Windows dans le cloud.",
     "description_en": "Managed cloud desktop service from Anunta for deploying and administering Windows work environments.",
-    "price_verified_on": "2026-08-30",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
       "keep_if": "Tu dois fournir des postes Windows distants à une équipe",
       "avoid_if": "Tu cherches un simple accès distant individuel",
@@ -712,7 +712,7 @@
     "category": "security",
     "pricing": {
       "free": "Plan gratuit : Secrets Management free tier: 5 identities, 3 environments, 10 secret syncs. Certificate Management free tier: up to 2 internal CAs, 10 SANs, ACME integration. MIT-licensed open-source core can also be self-hosted for free.",
-      "paid": "Dès 20 $/mois, plan Pro (Secrets Management)."
+      "paid": "Dès 20 $/mois en paiement annuel, plan Pro (Secrets Management)."
     },
     "description_fr": "Plateforme open source de gestion de secrets, d'accès et de certificats pour développeurs, avec un cœur gratuit auto-hébergeable.",
     "description_en": "Open-source secrets, access and certificate management platform for developers, with a free self-hostable core.",
@@ -841,7 +841,7 @@
     "category": "security",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 3 $/mois, plan Defender for Business (standalone)."
+      "paid": "Dès 3 $/mois en paiement annuel, plan Defender for Business (standalone)."
     },
     "description_fr": "Microsoft Defender for Business protège les postes contre malwares et ransomwares grâce à l'IA, pour des organisations jusqu'à 300 utilisateurs.",
     "description_en": "Microsoft Defender for Business is AI-powered endpoint protection against malware and ransomware for organizations with up to 300 users.",
@@ -898,7 +898,7 @@
         "Accès conditionnel basé sur les risques IA"
       ],
       "weaknesses": [
-        "Meilleur choix si vous êtes dans écosystème Microsoft",
+        "Meilleur choix si tu es dans écosystème Microsoft",
         "Courbe d'apprentissage pour IAM complexes",
         "Moins de flexibilité hors Microsoft"
       ]

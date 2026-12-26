@@ -33,11 +33,11 @@ ToolTrim documents software pricing, positioning, alternatives, and editorial ve
 
 ## Catalogue
 
-- 1276 canonical tool records are included in the generated catalogue.
+- 1274 canonical tool records are included in the generated catalogue.
 - [Machine-readable catalogue](https://tooltrim.com/llms-full.txt) — every record in a single file.
 - The same records are also published split by category family: one shard per family, same schema (see Catalogue Shards below).
 - [Editorial index: guide and comparison summaries](https://tooltrim.com/llms-editorial.txt)
-- 108 localized guide pages and 162 localized comparison pages are included in the editorial index, generated from the same build as the sitemap.
+- 110 localized guide pages and 162 localized comparison pages are included in the editorial index, generated from the same build as the sitemap.
 - Editorial records provide localized titles, summaries and canonical URLs, not full articles. Read the linked page for the complete analysis.
 - Pricing text retains the stated currency and billing period. Missing prices are unknown, not zero; annual or lifetime offers are not converted into monthly EUR prices.
 - Prices and descriptions are editorial data, not a promise that a vendor has not changed its offer since publication.
@@ -47,20 +47,20 @@ ToolTrim documents software pricing, positioning, alternatives, and editorial ve
 
 ## Catalogue Shards
 
-The 1276 records of llms-full.txt are also published split by category family, so an agent can fetch one family instead of the whole catalogue. Every shard is a JSON array with the same record schema and the same editorial rules.
+The 1274 records of llms-full.txt are also published split by category family, so an agent can fetch one family instead of the whole catalogue. Every shard is a JSON array with the same record schema and the same editorial rules.
 
-- ai-general — 69 tools: https://tooltrim.com/llms-full/ai-general.txt
-- analytics — 81 tools: https://tooltrim.com/llms-full/analytics.txt
+- ai-general — 70 tools: https://tooltrim.com/llms-full/ai-general.txt
+- analytics — 80 tools: https://tooltrim.com/llms-full/analytics.txt
 - automation — 28 tools: https://tooltrim.com/llms-full/automation.txt
 - budgeting-fpa — 2 tools: https://tooltrim.com/llms-full/budgeting-fpa.txt
 - communication — 63 tools: https://tooltrim.com/llms-full/communication.txt
 - communication-team — 3 tools: https://tooltrim.com/llms-full/communication-team.txt
-- creation — 357 tools: https://tooltrim.com/llms-full/creation.txt
+- creation — 355 tools: https://tooltrim.com/llms-full/creation.txt
 - crm — 18 tools: https://tooltrim.com/llms-full/crm.txt
 - design-tools — 129 tools: https://tooltrim.com/llms-full/design-tools.txt
 - email-productivity — 51 tools: https://tooltrim.com/llms-full/email-productivity.txt
 - erp — 14 tools: https://tooltrim.com/llms-full/erp.txt
-- finance — 63 tools: https://tooltrim.com/llms-full/finance.txt
+- finance — 64 tools: https://tooltrim.com/llms-full/finance.txt
 - formation-education — 11 tools: https://tooltrim.com/llms-full/formation-education.txt
 - hris-payroll — 27 tools: https://tooltrim.com/llms-full/hris-payroll.txt
 - legal-contracts — 24 tools: https://tooltrim.com/llms-full/legal-contracts.txt
@@ -71,20 +71,22 @@ The 1276 records of llms-full.txt are also published split by category family, s
 - prototyping — 6 tools: https://tooltrim.com/llms-full/prototyping.txt
 - security — 38 tools: https://tooltrim.com/llms-full/security.txt
 - storage — 10 tools: https://tooltrim.com/llms-full/storage.txt
-- ui-components — 35 tools: https://tooltrim.com/llms-full/ui-components.txt
+- ui-components — 34 tools: https://tooltrim.com/llms-full/ui-components.txt
 - vendor-risk-data — 5 tools: https://tooltrim.com/llms-full/vendor-risk-data.txt
 
 ## AI Agents: MCP Servers and Skills
 
 - [AI tools hub (FR)](https://tooltrim.com/fr/agents) · [EN](https://tooltrim.com/en/agents)
-- [Official MCP servers (FR)](https://tooltrim.com/fr/mcp) · [EN](https://tooltrim.com/en/mcp) — 24 sheets, each with a freelancer's advice: verdict, situations, tips and pitfalls.
+- [Official MCP servers (FR)](https://tooltrim.com/fr/mcp) · [EN](https://tooltrim.com/en/mcp) — 28 sheets, each with a freelancer's advice: verdict, situations, tips and pitfalls.
 - [Official skills (FR)](https://tooltrim.com/fr/skills) · [EN](https://tooltrim.com/en/skills) — 72 sheets.
 - MCP server sheet: `https://tooltrim.com/{lang}/mcp/{slug}`
 - Skill sheet: `https://tooltrim.com/{lang}/skills/{slug}`
 - The full advice of every MCP sheet, in English and French, is at the top of https://tooltrim.com/llms-full.txt, before the tool catalogue.
 
+- [Abby MCP](https://tooltrim.com/en/mcp/abby-mcp): You freelance and everything goes through Abby? Plug it in. It is the only French server we list that goes all the way to the Urssaf return.
 - [Ahrefs MCP](https://tooltrim.com/en/mcp/ahrefs-mcp): Do you already pay for Ahrefs and lose time exporting tables for clients? Plug your assistant into it: it queries keywords, links and rankings for you. Every question draws on your plan's units, so keep requests short and precise.
 - [Airtable MCP server](https://tooltrim.com/en/mcp/airtable-mcp): If your clients, projects or content live in Airtable, plug your assistant into it. It searches, adds and updates your records in plain language. Only give it access to the bases it needs, because it can also delete whole tables.
+- [Axonaut MCP](https://tooltrim.com/en/mcp/axonaut-mcp): Is your whole back office in Axonaut? Plug it in: it is the broadest French server we list. Read every creation, because it is real.
 - [Brevo MCP](https://tooltrim.com/en/mcp/brevo-mcp): Are your contact list and campaigns in Brevo? Plug your assistant into it. It reads, adds and drafts there, and can send SMS and WhatsApp.
 - [Buffer MCP](https://tooltrim.com/en/mcp/buffer-mcp): If you already schedule your posts with Buffer, plug your assistant into it. It drafts, queues and tells you what worked, without switching tabs. Keep the confirmation prompts on, because it can also post right away.
 - [Calendly MCP server](https://tooltrim.com/en/mcp/calendly-mcp): If your clients already book through Calendly, plug your assistant into it. It finds your slots, creates a booking link and tells you who you're seeing this week. It can also cancel a meeting, so keep control.
@@ -101,6 +103,8 @@ The 1276 records of llms-full.txt are also published split by category family, s
 - [Pennylane MCP](https://tooltrim.com/en/mcp/pennylane-mcp): Is your accounting in Pennylane? Plug your assistant into it. It reads your figures live, with no file export, and touches nothing.
 - [Pipedrive MCP](https://tooltrim.com/en/mcp/pipedrive-mcp): Do your prospects live in Pipedrive and you hate data entry? Plug your assistant into it. Paste your call notes: it fills in the records for you.
 - [Qonto MCP](https://tooltrim.com/en/mcp/qonto-mcp): Do your invoices and payment tracking already live in Qonto? Plug your assistant into it. It reads and drafts, but starts no transfer.
+- [Sellsy MCP](https://tooltrim.com/en/mcp/sellsy-mcp): You sell with Sellsy and run from meeting to meeting? Plug it in to prepare them. It adds, but breaks nothing.
+- [Shine MCP](https://tooltrim.com/en/mcp/shine-mcp): Do you invoice with Shine? Plug it in without much worry. The assistant prepares, and you are always the one who sends.
 - [Shopify AI tool integrations](https://tooltrim.com/en/mcp/shopify-mcp): If you sell with Shopify, plug your assistant into it. Orders, stock, products and discount codes can be handled from the chat. Refunds, payments and store settings stay off-limits, which makes trying it fairly relaxing.
 - [Slack MCP server](https://tooltrim.com/en/mcp/slack-mcp): If your clients write to you in Slack, plug your assistant into it. It finds a thread or a file without ten minutes of scrolling. Keep sending behind your approval: the assistant can post in any conversation, under your name.
 - [Stripe MCP](https://tooltrim.com/en/mcp/stripe-mcp): Do you already bill with Stripe? It spots unpaid invoices and prepares invoices and payment links. Careful, it acts on your real account: start in test mode.

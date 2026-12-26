@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — productivity-tracking
 # Generated from src/data/tools_index.json
-# Family: productivity-tracking (13 of 1276 canonical tools)
+# Family: productivity-tracking (13 of 1274 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -235,7 +235,7 @@
     "website": "https://languagetool.org",
     "category": "productivity-tracking",
     "pricing": {
-      "free": "Essai ou plan gratuit selon usage",
+      "free": "Plan gratuit Basic : corrections de base.",
       "paid": "À partir de 5€/mois environ"
     },
     "description_fr": "Correction grammaticale, style et orthographe multilingue.",
@@ -452,7 +452,7 @@
     "category": "productivity-tracking",
     "pricing": {
       "free": "Plan gratuit : Dictée vocale dans n'importe quelle app, enregistrement/transcription de réunions, plus de 100 langues, usage illimité des modèles Whisper, contrôle de prompt personnalisé et support email, pour toujours.",
-      "paid": "Dès 7,08 $/mois, plan Pro (yearly)."
+      "paid": "Dès 7,08 $/mois en paiement annuel, plan Pro (yearly)."
     },
     "description_fr": "Superwhisper est une dictée vocale IA qui fonctionne hors ligne dans n'importe quelle application, sur Mac, Windows, iOS et Android.",
     "description_en": "Superwhisper is AI voice dictation that works offline in any app on Mac, Windows, iOS and Android.",
@@ -495,7 +495,7 @@
     "category": "productivity-tracking",
     "pricing": {
       "free": "Plan gratuit : Gratuit à vie pour un nombre limité d'utilisateurs, avec chronomètres manuels/temps réel, intégrations calendrier et indicateurs personnels.",
-      "paid": "Dès 6 $/mois, plan Starter."
+      "paid": "Dès 6 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Un outil de suivi du temps freemium : chronomètres manuels et temps réel, reporting équipe, taux facturables, dès 6 $/mois.",
     "description_en": "A freemium time tracking tool with manual and real-time timers, team reporting, and billable rates, free for a limited team size, paid from $6/month.",
