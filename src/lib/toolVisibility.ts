@@ -28,4 +28,7 @@ export const DEPRECATED_TOOL_SLUGS: ReadonlySet<string> = new Set([
   // apollo→apollo-io), produits arrêtés retirés (avocode, twitch-studio, pluraleyes, premiere-rush),
   // Newton 3 renommé en Newton 4 (ae-newton3→ae-newton4). 301 dans vercel.json.
   "tubebody", "lottie", "apollo", "avocode", "twitch-studio", "pluraleyes", "premiere-rush", "ae-newton3",
+  // 26/12/2026 (décision Michael) : doublons consolidés (greensock→gsap, rank-math→rankmath,
+  // surfer-ai→surferseo) et Pixco retiré (domaine en parking). 301 dans vercel.json.
+  "greensock", "rank-math", "surfer-ai", "pixco",
 ]);

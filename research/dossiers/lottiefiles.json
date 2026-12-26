@@ -209,7 +209,7 @@
       }
     },
     {
-      "slug": "greensock",
+      "slug": "gsap",
       "reason": {
         "en": "JavaScript animation library (GSAP) often used as an alternative to Lottie for web animation delivery.",
         "fr": "Bibliothèque d'animation JavaScript (GSAP) souvent utilisée en alternative à Lottie pour diffuser des animations sur le web."

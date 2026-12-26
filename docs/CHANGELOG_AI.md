@@ -1,3 +1,24 @@
+## 2026-12-26 · Référencement · Premier lot « facturation et assistants IA » (branche `claude/project-thread-g5j05j`, non poussée)
+
+- Demande de Michael : compléter les fiches IA, skills et MCP côté référencement, à partir de l'analyse de Toolfolio. Ce lot : 4 fiches MCP (Abby, Shine, Axonaut, Sellsy), 2 fiches outils (Abby, Mistral Vibe, ex-Le Chat) et la page `/fr/guide/logiciel-facturation-assistant-ia` (`/en/guide/invoicing-software-ai-assistant`). Sources officielles lues le 26/12/2026, aucun essai des produits.
+- Axonaut et Sellsy refaites : prix faux (Axonaut est par utilisateur, pas par entreprise), notes ToolTrim ajoutées, promotions signalées comme telles.
+- « Mon astuce » au singulier quand une fiche MCP n'en a qu'une.
+- 4 fiches en double ou mortes retirées avec redirections : `greensock`, `rank-math`, `surfer-ai`, `pixco` (accord de Michael).
+- Suite proposée : WordPress.com, Mailchimp, Metricool, Trello, n8n, skills Airtable et HubSpot, puis un mois de mesure dans Search Console.
+
+## 2026-12-26 · Catalogue · Descriptions passe-partout réécrites et tests de `main` réparés (branche `claude/project-thread-g5j05j`, non poussée)
+
+- 33 fiches outils partageaient une phrase passe-partout (RH, contrats, ERP, risque fournisseur, messagerie) et 4 un slogan (Make, Stripe, Miro, Google Analytics) : textes propres à chaque outil, au « tu », en français et en anglais. Relecture et sources : `research/catalog-descriptions-2026-12-26.md` (17 fiches dont le site refuse la lecture automatique, à relire en priorité).
+- UKG Pro : la version anglaise disait à tort que Dayforce appartenait à UKG ; corrigé.
+- « L'avis ToolTrim » au « tu » sur 722 fiches (4 322 textes de `verdict` : « À garder si », « À éviter si », seuil). Conversion par règles, phrases à risque relues ; une quinzaine de phrases sans verbe ou mal conjuguées corrigées au passage. Puis le reste des textes français des fiches au « tu » : avantages, inconvénients, descriptions courtes et longues, textes pour Google (1 860 textes, 953 fiches). Les articles rattachés aux fiches ne sont pas concernés.
+- Articles du blog au « tu » (30 articles, `posts-fr.json` et sa copie publique), phrases relues une à une.
+- 20 fiches incohérentes réécrites et prix relus sur les sites officiels le 26/12/2026 (Xero, WeTransfer, Claude, Noun Project, Mega HR, Whalesync, Campaigner…) ; les estimations de tiers de Greenhouse, Cision, Meltwater, Docyt et Workday sont retirées. 17 fiches ont un plan gratuit (ou son absence) corrigé.
+- « Dès X/mois » dit « en paiement annuel » quand c'est le prix annuel (177 fiches), et `scripts/research/merge.mjs` l'écrit pour les prochaines.
+- Test des comptes : le serveur de test garde ses connexions ouvertes ; la coupure à 5 s faisait rejouer une requête par le navigateur et le test échouait par moments.
+- Prix : les descriptions Google de `videos-social`, `backlinkgenie` et `unorouter` ne citent plus que des montants de la grille vérifiée (`seoOverridePrices.spec.ts`).
+- Test `account-experience` sur téléphone : il ouvre la ligne « Compte et réglages » de l'écran « Plus » (menu du 04/12).
+- Système : `Checkbox`, `FormGrid` et `FormFull` gardés, délai `@ds-pending` prolongé de 30 jours (jusqu'au 25/01/2027), à confirmer par Michael ; leur page « Soumettre un outil » reste à brancher.
+
 ## 2026-12-04 · Coquille · Pied de page refait : « La feuille » et « La coupe » (branche `claude/project-thread-u8fs1e`)
 
 - Demande de Michael : une repasse du footer, « digne d'un site d'une entreprise du CAC 40 dans le monde de l'IA, c'est la signature de ToolTrim ». Diagnostic et deux directions dans un Claude Doc ; direction A « La feuille » choisie, twist « La coupe » validé « sur ordinateur, sans animation », badges sur l'accueil seulement. Décisions et bilan gardé / perdu dans `docs/DESIGN_DECISIONS.md` (« Pied de page »).

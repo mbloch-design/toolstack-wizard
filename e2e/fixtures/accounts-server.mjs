@@ -74,6 +74,9 @@ function seed(input) {
   return user;
 }
 const fixture = { name: 'playwright-account-fixture', configureServer(server) {
+  // Node closes idle sockets after 5 s: with a 6 s delayed response the connection could be reset,
+  // and Chromium silently replays the GET, so the request log counted two for one fetch.
+  if (server.httpServer) server.httpServer.keepAliveTimeout = 120_000;
   server.middlewares.use(async (req, res, next) => {
     const url = new URL(req.url, origin), path = url.pathname;
     if (!['/__accounts-test/', '/auth/v1/', '/api/', '/rest/v1/', '/functions/v1/'].some(prefix => path.startsWith(prefix))) return next();

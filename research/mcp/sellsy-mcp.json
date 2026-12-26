@@ -1,0 +1,477 @@
+{
+  "slug": "sellsy-mcp",
+  "name": "Sellsy MCP",
+  "publisher": "Sellsy",
+  "official": true,
+  "host_tool": "sellsy",
+  "category": "crm",
+  "summary": {
+    "fr": "Le serveur officiel de Sellsy ouvre ton suivi commercial à ton assistant : clients, opportunités, devis et factures en retard. Il crée des fiches et des devis en brouillon, sans toucher à l'existant. Le connecteur, c'est le lien entre ton assistant et Sellsy.",
+    "en": "Sellsy's official server opens your sales tracking to your assistant: clients, deals, quotes and overdue invoices. It creates records and draft quotes, without touching what exists. The connector is the link between your assistant and Sellsy."
+  },
+  "card": {
+    "fr": "Ton rendez-vous client préparé en une demande.",
+    "en": "Your client meeting prepared in one request."
+  },
+  "meta_description": {
+    "fr": "Sellsy dans Claude, ChatGPT ou Mistral : rendez-vous préparé, devis en brouillon, factures en retard. Rien d'existant n'est modifié. Notre avis.",
+    "en": "Sellsy in Claude, ChatGPT or Mistral: meetings prepared, quotes drafted, overdue invoices listed. Nothing existing is changed. Our plain-words view."
+  },
+  "examples": [
+    {
+      "fr": "Prépare mon rendez-vous avec la société Dupont.",
+      "en": "Prepare my meeting with Dupont."
+    },
+    {
+      "fr": "Quelles factures sont en retard de paiement ?",
+      "en": "Which invoices are overdue?"
+    },
+    {
+      "fr": "Fais un devis de trois jours de conseil pour Dupont.",
+      "en": "Make a quote for three days of consulting for Dupont."
+    }
+  ],
+  "for": {
+    "fr": "Tu suis tes prospects et tes devis dans Sellsy, et tu prépares souvent des rendez-vous.",
+    "en": "You track leads and quotes in Sellsy, and often prepare meetings."
+  },
+  "not_for": {
+    "fr": "Tu veux corriger une fiche ou créer une facture : ça se fait encore dans Sellsy.",
+    "en": "You want to fix a record or create an invoice: that still happens in Sellsy."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Fermé par défaut",
+        "en": "Off by default"
+      },
+      "icon": "admin",
+      "fr": "Un administrateur Sellsy doit ouvrir l'accès, profil par profil.",
+      "en": "A Sellsy administrator must open access, profile by profile."
+    },
+    {
+      "title": {
+        "fr": "Un récapitulatif d'abord",
+        "en": "A summary first"
+      },
+      "icon": "confirm",
+      "fr": "L'assistant montre ce qu'il va créer. Rien n'est enregistré avant ton accord.",
+      "en": "The assistant shows what it will create. Nothing is saved before you agree."
+    },
+    {
+      "title": {
+        "fr": "L'existant ne bouge pas",
+        "en": "What exists stays put"
+      },
+      "icon": "limit",
+      "fr": "Il ajoute des éléments, mais n'en modifie et n'en supprime aucun.",
+      "en": "It adds items, but edits and deletes none."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Il faut l'offre Evolution ou Elite de Sellsy.",
+      "en": "You need Sellsy's Evolution or Elite plan."
+    },
+    "advanced": {
+      "fr": "Sellsy annonce une version bêta : des frais pourraient s'ajouter plus tard. Sur ChatGPT, l'offre Plus ne suffit pas, et Pro donne la lecture seule.",
+      "en": "Sellsy calls it a beta: fees may be added later. On ChatGPT, Plus is not enough, and Pro gives read-only access."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Où en est ma dernière opportunité ?",
+        "en": "Where does my latest deal stand?"
+      },
+      {
+        "fr": "Combien de devis attendent une réponse ?",
+        "en": "How many quotes are waiting for an answer?"
+      },
+      {
+        "fr": "Qui sont mes contacts chez Dupont ?",
+        "en": "Who are my contacts at Dupont?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée une tâche de test rattachée à un client existant.",
+        "en": "Create a test task attached to an existing client."
+      },
+      "check": {
+        "fr": "Suis le lien que donne l'assistant : la tâche est sur la fiche du client.",
+        "en": "Follow the link the assistant gives you: the task is on the client's record."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "L'accès t'est refusé ? Il est fermé par défaut : demande à ton administrateur de l'ouvrir pour ton profil.",
+      "en": "Access is denied? It is off by default: ask your administrator to open it for your profile."
+    },
+    {
+      "fr": "Tu as deux comptes Sellsy ? Claude n'en relie qu'un à la fois : déconnecte, puis reconnecte l'autre.",
+      "en": "You have two Sellsy accounts? Claude links one at a time: disconnect, then reconnect the other."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.sellsy.com/mcp. Connexion par OAuth, avec tes identifiants Sellsy.",
+      "en": "Server address: https://mcp.sellsy.com/mcp. Sign-in by OAuth, with your Sellsy login."
+    },
+    {
+      "fr": "Un récapitulatif de création reste valable environ dix minutes, puis il est refait.",
+      "en": "A creation summary stays valid for about ten minutes, then it is prepared again."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "status": "beta",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "specific",
+  "plan_note": {
+    "fr": "Offres Evolution et Elite, d'après la page de l'intégration Sellsy (lue le 26 décembre 2026).",
+    "en": "Evolution and Elite plans, per Sellsy's integration page (read on 26 December 2026)."
+  },
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire clients, contacts, opportunités, devis, factures et catalogue",
+      "en": "Read clients, contacts, deals, quotes, invoices and catalogue"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer clients, contacts, opportunités, devis en brouillon, tâches et rendez-vous",
+      "en": "Create clients, contacts, deals, draft quotes, tasks and meetings"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire la fiche d'un client et ses factures en retard",
+        "en": "read a client's record and overdue invoices"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "ajouter un prospect, préparer un devis en brouillon",
+        "en": "add a lead, prepare a draft quote"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "url"
+    },
+    {
+      "assistant": "gemini",
+      "how": "url"
+    },
+    {
+      "assistant": "copilot",
+      "how": "url"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "human_confirmation",
+    "admin_controls",
+    "no_delete"
+  ],
+  "tools": [
+    {
+      "name": "get_third_summary",
+      "kind": "read",
+      "fr": "Fiche complète d'un client ou d'un prospect",
+      "en": "Full record of a client or lead"
+    },
+    {
+      "name": "get_opportunity_summary",
+      "kind": "read",
+      "fr": "Fiche complète d'une opportunité",
+      "en": "Full record of a deal"
+    },
+    {
+      "name": "search_thirds",
+      "kind": "read",
+      "fr": "Liste des sociétés et particuliers",
+      "en": "List of companies and individuals"
+    },
+    {
+      "name": "search_contacts",
+      "kind": "read",
+      "fr": "Liste des contacts",
+      "en": "List of contacts"
+    },
+    {
+      "name": "search_opportunities",
+      "kind": "read",
+      "fr": "Liste des opportunités",
+      "en": "List of deals"
+    },
+    {
+      "name": "search_estimates",
+      "kind": "read",
+      "fr": "Liste des devis et totaux par statut",
+      "en": "List of quotes and totals by status"
+    },
+    {
+      "name": "search_invoices",
+      "kind": "read",
+      "fr": "Liste des factures et reste à encaisser",
+      "en": "List of invoices and amounts due"
+    },
+    {
+      "name": "search_items",
+      "kind": "read",
+      "fr": "Articles du catalogue",
+      "en": "Catalogue items"
+    },
+    {
+      "name": "find_any_record",
+      "kind": "read",
+      "fr": "Recherche par une partie du nom",
+      "en": "Search by part of a name"
+    },
+    {
+      "name": "search_staff",
+      "kind": "read",
+      "fr": "Recherche d'un collaborateur",
+      "en": "Search for a team member"
+    },
+    {
+      "name": "prepare_company",
+      "kind": "read",
+      "fr": "Prépare une société, sans l'enregistrer",
+      "en": "Prepares a company, without saving it"
+    },
+    {
+      "name": "prepare_contact",
+      "kind": "read",
+      "fr": "Prépare un contact, sans l'enregistrer",
+      "en": "Prepares a contact, without saving it"
+    },
+    {
+      "name": "prepare_opportunity",
+      "kind": "read",
+      "fr": "Prépare une opportunité, sans l'enregistrer",
+      "en": "Prepares a deal, without saving it"
+    },
+    {
+      "name": "prepare_estimate",
+      "kind": "read",
+      "fr": "Prépare un devis, sans l'enregistrer",
+      "en": "Prepares a quote, without saving it"
+    },
+    {
+      "name": "prepare_task",
+      "kind": "read",
+      "fr": "Prépare une tâche, sans l'enregistrer",
+      "en": "Prepares a task, without saving it"
+    },
+    {
+      "name": "prepare_event",
+      "kind": "read",
+      "fr": "Prépare un rendez-vous, sans l'enregistrer",
+      "en": "Prepares a meeting, without saving it"
+    },
+    {
+      "name": "prepare_phonecall",
+      "kind": "read",
+      "fr": "Prépare un appel, sans l'enregistrer",
+      "en": "Prepares a call, without saving it"
+    },
+    {
+      "name": "prepare_comment",
+      "kind": "read",
+      "fr": "Prépare un commentaire, sans l'enregistrer",
+      "en": "Prepares a comment, without saving it"
+    },
+    {
+      "name": "write",
+      "kind": "write",
+      "fr": "Enregistre l'élément préparé, après ton accord",
+      "en": "Saves the prepared item, once you agree"
+    }
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Ouvre Sellsy dans l'annuaire des connecteurs de Claude, clique sur Connecter, puis choisis ton compte Sellsy et valide les droits.",
+        "en": "Open Sellsy in Claude's connector directory, click Connect, then pick your Sellsy account and approve the rights."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Sur ordinateur, dans les plugins de ChatGPT, ajoute un serveur personnalisé nommé Sellsy avec l'adresse du serveur.",
+        "en": "On a computer, in ChatGPT's plugins, add a custom server named Sellsy with the server address."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude mcp add --transport http sellsy https://mcp.sellsy.com/mcp"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.sellsy.com/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "claude-code",
+    "Mistral Vibe",
+    "Gemini Enterprise",
+    "Copilot Studio"
+  ],
+  "docs_url": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot",
+  "sources": [
+    {
+      "label": "Sellsy — connecter Sellsy à un assistant IA",
+      "url": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot"
+    },
+    {
+      "label": "Sellsy — gérer les accès au connecteur",
+      "url": "https://help.sellsy.com/fr/articles/18972876-gerer-les-acces-au-connecteur-mcp-sellsy"
+    },
+    {
+      "label": "Sellsy — intégration Claude et offres",
+      "url": "https://go.sellsy.com/applications/claude"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tu vends avec Sellsy et tu enchaînes les rendez-vous ? Branche-le pour les préparer. Il ajoute, mais n'abîme rien.",
+      "en": "You sell with Sellsy and run from meeting to meeting? Plug it in to prepare them. It adds, but breaks nothing.",
+      "source": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot"
+    },
+    "intro": {
+      "fr": "Cinq minutes avant un rendez-vous, on cherche toujours les mêmes choses. Le dernier échange, le devis, le retard de paiement. L'assistant te les réunit. Et comme il ne modifie rien, l'essai est sans grand risque.",
+      "en": "Five minutes before a meeting, we always hunt for the same things: the last exchange, the quote, the late payment. The assistant gathers them. And since it edits nothing, trying it carries little risk."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Avant le rendez-vous",
+          "en": "Before the meeting"
+        },
+        "ask": {
+          "fr": "Prépare mon rendez-vous avec Dupont : contacts, devis en cours, derniers échanges, factures en retard.",
+          "en": "Prepare my meeting with Dupont: contacts, open quotes, latest exchanges, overdue invoices."
+        },
+        "gain": {
+          "fr": "Tout le dossier client, en une réponse.",
+          "en": "The whole client file, in one answer."
+        },
+        "source": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot",
+        "icon": "meeting"
+      },
+      {
+        "title": {
+          "fr": "Le devis à chaud",
+          "en": "The quote while it is fresh"
+        },
+        "ask": {
+          "fr": "Fais un devis de trois jours de conseil pour Dupont, avec les articles de mon catalogue.",
+          "en": "Make a quote for three days of consulting for Dupont, using my catalogue items."
+        },
+        "gain": {
+          "fr": "Un brouillon prêt à relire dans Sellsy.",
+          "en": "A draft ready to review in Sellsy."
+        },
+        "source": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot",
+        "icon": "invoice"
+      },
+      {
+        "title": {
+          "fr": "La relance à ne pas oublier",
+          "en": "The follow-up not to forget"
+        },
+        "ask": {
+          "fr": "Rappelle-moi de relancer Dupont vendredi, sur sa fiche client.",
+          "en": "Remind me to follow up with Dupont on Friday, on their client record."
+        },
+        "gain": {
+          "fr": "Une tâche au bon endroit.",
+          "en": "A task in the right place."
+        },
+        "source": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot",
+        "icon": "task"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Laisse lire, valide l'écriture",
+          "en": "Let it read, approve writing"
+        },
+        "source": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot",
+        "icon": "approve",
+        "fr": "Autorise librement la lecture et la préparation. Garde la validation pour l'action qui enregistre.",
+        "en": "Allow reading and preparing freely. Keep approval for the action that saves."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Il ne crée pas ta facture ?",
+          "en": "It won't create your invoice?"
+        },
+        "fr": "L'assistant lit tes factures, mais n'en crée pas. Il s'arrête au devis en brouillon.",
+        "en": "The assistant reads your invoices but creates none. It stops at the draft quote.",
+        "workaround": {
+          "fr": "Fais-lui préparer le devis, puis transforme-le en facture dans Sellsy.",
+          "en": "Have it prepare the quote, then turn it into an invoice in Sellsy."
+        },
+        "source": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot",
+        "community": false,
+        "icon": "blocked"
+      },
+      {
+        "title": {
+          "fr": "Le prix pourrait changer ?",
+          "en": "Could the price change?"
+        },
+        "fr": "Sellsy prévient que des frais pourront s'ajouter, car le connecteur est en bêta.",
+        "en": "Sellsy warns that fees may be added, because the connector is in beta.",
+        "workaround": {
+          "fr": "Ne bâtis pas toute ton organisation dessus avant la version définitive.",
+          "en": "Do not build your whole workflow on it before the final version."
+        },
+        "source": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot",
+        "community": false,
+        "icon": "credits"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sellsy — connecter Sellsy à un assistant IA",
+        "url": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot"
+      },
+      {
+        "label": "Sellsy — gérer les accès au connecteur",
+        "url": "https://help.sellsy.com/fr/articles/18972876-gerer-les-acces-au-connecteur-mcp-sellsy"
+      }
+    ]
+  }
+}

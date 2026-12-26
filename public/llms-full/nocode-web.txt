@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — nocode-web
 # Generated from src/data/tools_index.json
-# Family: nocode-web (137 of 1265 canonical tools)
+# Family: nocode-web (137 of 1276 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -21,8 +21,8 @@
     "description_fr": "Plugin WordPress pour structurer champs, contenus et interfaces d’administration.",
     "description_en": "WordPress plugin for structured fields, content, and admin interfaces.",
     "verdict_fr": {
-      "keep_if": "Vous gérez du contenu complexe sur WordPress",
-      "avoid_if": "Vous utilisez une plateforme autre que WordPress",
+      "keep_if": "Tu gères du contenu complexe sur WordPress",
+      "avoid_if": "Tu utilises une plateforme autre que WordPress",
       "strengths": [
         "Interface admin claire et intuitive",
         "Répétabilité et flexibilité des champs",
@@ -63,8 +63,8 @@
     "description_fr": "Portail Apple pour soumettre, tester et gérer les apps iOS.",
     "description_en": "Apple portal for submitting, testing, and managing iOS apps.",
     "verdict_fr": {
-      "keep_if": "Vous développez pour l'écosystème Apple (iOS, macOS)",
-      "avoid_if": "Vous ne développez pas pour Apple",
+      "keep_if": "Tu développes pour l'écosystème Apple (iOS, macOS)",
+      "avoid_if": "Tu ne développes pas pour Apple",
       "strengths": [
         "Plateforme officielle et fiable d'Apple",
         "TestFlight natif pour distribution bêta",
@@ -105,8 +105,8 @@
     "description_fr": "Low-code open source pour outils internes et interfaces CRUD.",
     "description_en": "Open-source low-code platform for internal tools and CRUD interfaces.",
     "verdict_fr": {
-      "keep_if": "Vous construisez des outils internes pour votre équipe",
-      "avoid_if": "Vous cherchez une solution client-facing complexe",
+      "keep_if": "Tu construis des outils internes pour ton équipe",
+      "avoid_if": "Tu cherches une solution client-facing complexe",
       "strengths": [
         "Open-source et auto-hébergeable",
         "Tarification transparente et prévisible",
@@ -150,7 +150,7 @@
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Toi ou ton équipe déployez et exploitez directement une infrastructure et avez besoin de la largeur de services que couvre AWS",
+      "keep_if": "Toi ou ton équipe, tu déploies et exploites directement une infrastructure et as besoin de la largeur de services que couvre AWS",
       "avoid_if": "Tu veux un prix mensuel fixe ou tu n'as pas le temps de suivre une facturation à l'usage répartie sur plusieurs services",
       "strengths": [
         "La largeur des services managés couvre calcul, stockage, base de données, réseau et IA/ML dans un seul compte",
@@ -192,8 +192,8 @@
     "description_fr": "Pattern et librairie Flutter pour séparer logique métier et interface.",
     "description_en": "Flutter pattern and library for separating business logic and UI.",
     "verdict_fr": {
-      "keep_if": "Vous développez une app Flutter ou Dart",
-      "avoid_if": "Vous ne développez pas en Flutter/Dart",
+      "keep_if": "Tu développes une app Flutter ou Dart",
+      "avoid_if": "Tu ne développes pas en Flutter/Dart",
       "strengths": [
         "Entièrement gratuit et open-source",
         "Pattern prévisible et très testable",
@@ -234,8 +234,8 @@
     "description_fr": "Builder WordPress apprécié pour performance, flexibilité et sites sur mesure.",
     "description_en": "WordPress builder valued for performance, flexibility, and custom sites.",
     "verdict_fr": {
-      "keep_if": "Vous construisez des sites WordPress performants",
-      "avoid_if": "Vous voulez une solution gratuite",
+      "keep_if": "Tu construis des sites WordPress performants",
+      "avoid_if": "Tu veux une solution gratuite",
       "strengths": [
         "Performance optimale vs Elementor/Divi",
         "WooCommerce Builder natif et puissant",
@@ -276,8 +276,8 @@
     "description_fr": "Tests cross-browser, devices réels et QA web/mobile.",
     "description_en": "Cross-browser testing, real devices, and web/mobile QA.",
     "verdict_fr": {
-      "keep_if": "Vous testez une web app sur de nombreux navigateurs",
-      "avoid_if": "Vous testez uniquement sur Chrome/Firefox",
+      "keep_if": "Tu testes une web app sur de nombreux navigateurs",
+      "avoid_if": "Tu testes uniquement sur Chrome/Firefox",
       "strengths": [
         "Accès à des milliers d'appareils réels",
         "Support du testing manuel et automatisé",
@@ -496,8 +496,8 @@
     ],
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous lancez une landing page ou micro-site rapidement",
-      "avoid_if": "Vous avez besoin d'un site multi-pages complexe",
+      "keep_if": "Tu lances une landing page ou micro-site rapidement",
+      "avoid_if": "Tu as besoin d'un site multi-pages complexe",
       "strengths": [
         "Tarif imbattable (19 euros/an pour le plan complet)",
         "Création ultra-rapide (moins d'une heure)",
@@ -538,8 +538,8 @@
     "description_fr": "Queue de tâches Python pour workers, jobs asynchrones et retries.",
     "description_en": "Python task queue for workers, async jobs, and retries.",
     "verdict_fr": {
-      "keep_if": "Vous êtes développeur Python travers des tâches asynchrones",
-      "avoid_if": "Vous voulez une solution complètement managée (pas d'ops)",
+      "keep_if": "Tu es développeur Python travers des tâches asynchrones",
+      "avoid_if": "Tu veux une solution complètement managée (pas d'ops)",
       "strengths": [
         "Entièrement gratuit et open source (BSD)",
         "Prouvé en production (Instagram, Mozilla, Robinhood)",
@@ -580,8 +580,8 @@
     "description_fr": "Outils navigateur pour debug, performance, réseau, accessibilité et CSS.",
     "description_en": "Browser tools for debugging, performance, network, accessibility, and CSS.",
     "verdict_fr": {
-      "keep_if": "Vous développez des sites web ou applications web",
-      "avoid_if": "Vous utilisez exclusivement Firefox ou Safari (utilisez les DevTools natifs)",
+      "keep_if": "Tu développes des sites web ou applications web",
+      "avoid_if": "Tu utilises exclusivement Firefox ou Safari (utilise les DevTools natifs)",
       "strengths": [
         "Entièrement gratuit et natif dans Chrome",
         "Inspection/édition DOM et CSS en direct",
@@ -622,8 +622,8 @@
     "description_fr": "Convention de naming Webflow pour rendre les projets maintenables.",
     "description_en": "Webflow naming convention for maintainable builds.",
     "verdict_fr": {
-      "keep_if": "Vous construisez des sites Webflow professionnels",
-      "avoid_if": "Vous n'utilisez pas Webflow",
+      "keep_if": "Tu construis des sites Webflow professionnels",
+      "avoid_if": "Tu n'utilises pas Webflow",
       "strengths": [
         "Entièrement gratuit et open source",
         "Standard de l'industrie Webflow (150K+ utilisateurs)",
@@ -707,8 +707,8 @@
     "description_fr": "CMS headless SaaS pour contenus structurés et équipes éditoriales.",
     "description_en": "SaaS headless CMS for structured content and editorial teams.",
     "verdict_fr": {
-      "keep_if": "Vous publiez du contenu sur multiples canaux (web, app, email)",
-      "avoid_if": "Vous cherchez un CMS gratuit simple (WordPress)",
+      "keep_if": "Tu publies du contenu sur multiples canaux (web, app, email)",
+      "avoid_if": "Tu cherches un CMS gratuit simple (WordPress)",
       "strengths": [
         "Vrai headless (séparation content/présentation)",
         "API-first (REST et GraphQL)",
@@ -749,8 +749,8 @@
     "description_fr": "Framework de test front-end et end-to-end pour applications web.",
     "description_en": "Frontend and end-to-end testing framework for web apps.",
     "verdict_fr": {
-      "keep_if": "Vous testez des applications web complexes",
-      "avoid_if": "Vous n'avez pas besoin d'e2e tests",
+      "keep_if": "Tu testes des applications web complexes",
+      "avoid_if": "Tu n'as pas besoin d'e2e tests",
       "strengths": [
         "Open source et gratuit (Cypress App)",
         "Developer experience exceptionnelle (6M+ downloads)",
@@ -792,8 +792,8 @@
     "description_en": "Google's open-source programming language, used by the Flutter framework.",
     "price_verified_on": "2026-06-15",
     "verdict_fr": {
-      "keep_if": "Vous développez des apps Flutter (Dart est requuis)",
-      "avoid_if": "Vous ne developpez pas d'apps Flutter",
+      "keep_if": "Tu développes des apps Flutter (Dart est requuis)",
+      "avoid_if": "Tu ne développes pas d'apps Flutter",
       "strengths": [
         "Entièrement gratuit et open source",
         "Requis pour Flutter (éco complet Dart+Flutter)",
@@ -877,8 +877,8 @@
     "description_fr": "Data platform / CMS headless au-dessus de bases SQL.",
     "description_en": "Data platform / headless CMS on top of SQL databases.",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'un backend flexible sans verrouillage propriétaire",
-      "avoid_if": "Vous préférez une solution tout-en-un avec interface visuelle complète",
+      "keep_if": "Tu as besoin d'un backend flexible sans verrouillage propriétaire",
+      "avoid_if": "Tu préfères une solution tout-en-un avec interface visuelle complète",
       "strengths": [
         "Interface collaborative et assistant IA pour les équipes",
         "RBAC granulaire et sécurité avancée",
@@ -919,8 +919,8 @@
     "description_fr": "Framework Python batteries-included pour applications web, back-offices et API.",
     "description_en": "Batteries-included Python framework for web apps, back offices, and APIs.",
     "verdict_fr": {
-      "keep_if": "Vous développez en Python et cherchez un framework production-ready",
-      "avoid_if": "Vous préférez un framework JavaScript ou TypeScript pour backend",
+      "keep_if": "Tu développes en Python et cherches un framework production-ready",
+      "avoid_if": "Tu préfères un framework JavaScript ou TypeScript pour backend",
       "strengths": [
         "Entièrement gratuit et open-source, zéro coût de licence",
         "Admin panel et authentification auto-générés et production-ready",
@@ -961,8 +961,8 @@
     "description_fr": "Conteneurs pour reproduire environnements, services et dépendances sans surprises.",
     "description_en": "Containers to reproduce environments, services, and dependencies reliably.",
     "verdict_fr": {
-      "keep_if": "Vous développez en équipe et avez besoin de reproductibilité",
-      "avoid_if": "Vous utilisez uniquement des binaires compilés statiques",
+      "keep_if": "Tu développes en équipe et as besoin de reproductibilité",
+      "avoid_if": "Tu utilises uniquement des binaires compilés statiques",
       "strengths": [
         "Docker Personal entièrement gratuit pour développeurs solo",
         "Standard de facto pour containerization et orchrestration",
@@ -1007,8 +1007,8 @@
     ],
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous voulez un site moderne sans code et sans maintenance serveur",
-      "avoid_if": "Vous avez besoin de fonctionnalités eCommerce avancées",
+      "keep_if": "Tu veux un site moderne sans code et sans maintenance serveur",
+      "avoid_if": "Tu as besoin de fonctionnalités eCommerce avancées",
       "strengths": [
         "Plan gratuit complet et sans limites (branding seul)",
         "IA pour génération rapide de designs et contenu",
@@ -1050,8 +1050,8 @@
     "description_en": "Open-source link shortener with advanced analytics and custom domain.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin de tracking de conversion au-delà du clic",
-      "avoid_if": "Vous avez juste besoin de raccourcissement basique",
+      "keep_if": "Tu as besoin de tracking de conversion au-delà du clic",
+      "avoid_if": "Tu as juste besoin de raccourcissement basique",
       "strengths": [
         "Plan gratuit généreux : 25 liens, 3 domaines, API complète",
         "Analytics de conversion au-delà du premier clic",
@@ -1135,8 +1135,8 @@
     "description_fr": "Builder WordPress visuel pour produire des pages vite avec écosystème riche.",
     "description_en": "Visual WordPress builder for shipping pages fast with a rich ecosystem.",
     "verdict_fr": {
-      "keep_if": "Vous construisez des sites WordPress sans code",
-      "avoid_if": "Vous préférez coder le design en HTML/CSS",
+      "keep_if": "Tu construis des sites WordPress sans code",
+      "avoid_if": "Tu préfères coder le design en HTML/CSS",
       "strengths": [
         "Plugin gratuit fonctionnel pour débuter",
         "Theme Builder et Popup Builder puissants",
@@ -1178,8 +1178,8 @@
     "description_en": "Build web and mobile apps with AI — MVP in hours, not weeks.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous voulez prototyper une app rapidement sans code",
-      "avoid_if": "Vous avez besoin de contrôle total sur l'architecture",
+      "keep_if": "Tu veux prototyper une app rapidement sans code",
+      "avoid_if": "Tu as besoin de contrôle total sur l'architecture",
       "strengths": [
         "Plan gratuit pour tester et explorer",
         "Génération complète (design + code + déploiement)",
@@ -1306,8 +1306,8 @@
     "description_fr": "Framework Python rapide pour API typées, docs OpenAPI et backends modernes.",
     "description_en": "Fast Python framework for typed APIs, OpenAPI docs, and modern backends.",
     "verdict_fr": {
-      "keep_if": "Vous construisez des APIs en Python et recherchez un framework performant",
-      "avoid_if": "Vous avez besoin d'une interface d'administration no-code",
+      "keep_if": "Tu construis des APIs en Python et recherches un framework performant",
+      "avoid_if": "Tu as besoin d'une interface d'administration no-code",
       "strengths": [
         "Très rapide et performant pour les APIs",
         "Documentation interactive automatique",
@@ -1349,8 +1349,8 @@
     "description_en": "Open-beta responsive website builder built into Figma. It turns Figma Design frames into published pages with components, interactions, CMS, code, and AI assistance.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Votre site doit reprendre fidèlement un design et un système Figma existants",
-      "avoid_if": "Vous avez besoin d'un framework, d'un backend ou d'un hébergement entièrement contrôlés",
+      "keep_if": "Ton site doit reprendre fidèlement un design et un système Figma existants",
+      "avoid_if": "Tu as besoin d'un framework, d'un backend ou d'un hébergement entièrement contrôlés",
       "strengths": [
         "Préserve les détails des frames, composants et styles existants",
         "Réunit design responsive, interactions, CMS et publication",
@@ -1438,8 +1438,8 @@
     "description_en": "Inventory management solution for high-volume sellers.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous vendez sur plusieurs canaux (Shopify + Amazon + autres)",
-      "avoid_if": "Vous n'avez qu'un seul canal de vente",
+      "keep_if": "Tu vends sur plusieurs canaux (Shopify + Amazon + autres)",
+      "avoid_if": "Tu n'as qu'un seul canal de vente",
       "strengths": [
         "Synchronisation temps réel sur 25+ canaux",
         "Prévention de la surcharge très robuste",
@@ -1480,8 +1480,8 @@
     "description_fr": "Extensions et attributs Webflow pour filtres, CMS, interactions et logique avancée.",
     "description_en": "Webflow extensions and attributes for filters, CMS, interactions, and advanced logic.",
     "verdict_fr": {
-      "keep_if": "Vous utilisez Webflow pour un site client ou marque",
-      "avoid_if": "Vous ne construisez pas sur Webflow",
+      "keep_if": "Tu utilises Webflow pour un site client ou marque",
+      "avoid_if": "Tu ne construis pas sur Webflow",
       "strengths": [
         "Suite d'outils très spécialisée pour Webflow",
         "Agence réputée avec clients de prestige (Dropbox, GitHub, etc.)",
@@ -1568,8 +1568,8 @@
     "verdict_fr": {
       "score": "4.2/5",
       "label": "Excellent",
-      "keep_if": "Vous construisez une application web Python légère",
-      "avoid_if": "Vous avez besoin d'une structure opinionée complète (essayez Django)",
+      "keep_if": "Tu construis une application web Python légère",
+      "avoid_if": "Tu as besoin d'une structure opinionée complète (essaie Django)",
       "strengths": [
         "Très simple et minimaliste",
         "Flexible — ajoutez ce que vous voulez",
@@ -1613,8 +1613,8 @@
     "description_en": "Google framework for mobile, desktop, and web apps with Dart.",
     "price_verified_on": "2026-08-28",
     "verdict_fr": {
-      "keep_if": "Vous voulez une seule base de code pour iOS et Android",
-      "avoid_if": "Vous avez besoin d'une grande spécialisation iOS ou Android native",
+      "keep_if": "Tu veux une seule base de code pour iOS et Android",
+      "avoid_if": "Tu as besoin d'une grande spécialisation iOS ou Android native",
       "strengths": [
         "Développement cross-platform de A à Z",
         "Hot Reload pour iteration extrêmement rapide",
@@ -1780,8 +1780,8 @@
     "description_fr": "Plateforme de publication et newsletter",
     "description_en": "Publishing platform and newsletter.",
     "verdict_fr": {
-      "keep_if": "Vous publiez du contenu et monétisez par abonnements",
-      "avoid_if": "Vous voulez le plus simple possible sans rien gérer (Substack)",
+      "keep_if": "Tu publies du contenu et monétises par abonnements",
+      "avoid_if": "Tu veux le plus simple possible sans rien gérer (Substack)",
       "strengths": [
         "Pas de commission sur les revenus",
         "Site, blog, newsletter et memberships réunis",
@@ -1868,8 +1868,8 @@
     "description_fr": "Langage serveur performant pour services, CLI, API et workloads simples à déployer.",
     "description_en": "Performant server language for services, CLIs, APIs, and deployable workloads.",
     "verdict_fr": {
-      "keep_if": "Vous construisez des services cloud-native ou microservices",
-      "avoid_if": "Vous faites surtout de l'interface graphique desktop",
+      "keep_if": "Tu construis des services cloud-native ou microservices",
+      "avoid_if": "Tu fais surtout de l'interface graphique desktop",
       "strengths": [
         "Compilation rapide et production de binaires statiques uniques",
         "Goroutines ultra-performantes pour la concurrence",
@@ -1994,8 +1994,8 @@
     "description_en": "E-commerce helpdesk with deep Shopify integration and automatic resolution AI.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous gérez un store e-commerce Shopify avec support client",
-      "avoid_if": "Vous n'avez pas de store Shopify (intégration principale)",
+      "keep_if": "Tu gères un store e-commerce Shopify avec support client",
+      "avoid_if": "Tu n'as pas de store Shopify (intégration principale)",
       "strengths": [
         "IA Agent performante, pré-entraînée pour e-commerce",
         "Pas de pricing par agent (scaling équipe gratuit)",
@@ -2036,8 +2036,8 @@
     "description_fr": "Langage de requête API pour données flexibles, schémas et intégrations modernes.",
     "description_en": "API query language for flexible data, schemas, and modern integrations.",
     "verdict_fr": {
-      "keep_if": "Vous construisez APIs modernes hautement flexibles",
-      "avoid_if": "Vous commencez tout juste avec APIs (REST plus simple)",
+      "keep_if": "Tu construis APIs modernes hautement flexibles",
+      "avoid_if": "Tu commences tout juste avec APIs (REST plus simple)",
       "strengths": [
         "Queries déclaratives et zéro over/under-fetching",
         "Schéma fortement typé et auto-documenté",
@@ -2078,8 +2078,8 @@
     "description_fr": "Bibliothèque d’animation web avancée pour interactions, micro-animations et expériences immersives.",
     "description_en": "Advanced web animation library for interactions, micro-animations, and immersive experiences.",
     "verdict_fr": {
-      "keep_if": "Vous créez animations web complexes et fluides",
-      "avoid_if": "Vous faites seulement des animations CSS simples",
+      "keep_if": "Tu crées animations web complexes et fluides",
+      "avoid_if": "Tu fais seulement des animations CSS simples",
       "strengths": [
         "Entièrement gratuit depuis avril 2025 (tous plugins)",
         "Performance exceptionnelle (20x + rapide que jQuery)",
@@ -2206,8 +2206,8 @@
     "description_fr": "Framework React de Shopify pour vitrines headless commerce.",
     "description_en": "Shopify React framework for headless commerce storefronts.",
     "verdict_fr": {
-      "keep_if": "Vous construisez une boutique Shopify personnalisée et performante",
-      "avoid_if": "Vous avez besoin d'une solution sans code pour démarrer rapidement",
+      "keep_if": "Tu construis une boutique Shopify personnalisée et performante",
+      "avoid_if": "Tu as besoin d'une solution sans code pour démarrer rapidement",
       "strengths": [
         "Entièrement gratuit, aucun coût de framework ou hébergement",
         "Hébergement global rapide inclus avec 300+ points de présence",
@@ -2249,8 +2249,8 @@
     "description_en": "Inventory management software for small businesses.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous vendez sur plusieurs canaux (Shopify, Amazon, WooCommerce)",
-      "avoid_if": "Votre gestion d'inventaire est très simple ou manuelle",
+      "keep_if": "Tu vends sur plusieurs canaux (Shopify, Amazon, WooCommerce)",
+      "avoid_if": "Ta gestion d'inventaire est très simple ou manuelle",
       "strengths": [
         "Synchronisation multi-canaux automatique",
         "Interface intuitive avec gestion par codes-barres",
@@ -2291,8 +2291,8 @@
     "description_fr": "Hébergement suisse pour sites, emails, cloud et outils collaboratifs.",
     "description_en": "Swiss hosting for websites, email, cloud, and collaboration tools.",
     "verdict_fr": {
-      "keep_if": "Vous privilégiez la souveraineté de données et l'infrastructure suisse",
-      "avoid_if": "Vous cherchez le prix le moins cher du marché",
+      "keep_if": "Tu privilégies la souveraineté de données et l'infrastructure suisse",
+      "avoid_if": "Tu cherches le prix le moins cher du marché",
       "strengths": [
         "Infrastructure suisse, données souveraines",
         "Hébergement écologique et certifié vert",
@@ -2333,8 +2333,8 @@
     "description_fr": "Client API pour tester REST, GraphQL et collections de requêtes.",
     "description_en": "API client for testing REST, GraphQL, and request collections.",
     "verdict_fr": {
-      "keep_if": "Vous développez ou consommez des APIs (REST, GraphQL, gRPC)",
-      "avoid_if": "Vous n'avez pas besoin de tester des APIs",
+      "keep_if": "Tu développes ou consommes des APIs (REST, GraphQL, gRPC)",
+      "avoid_if": "Tu n'as pas besoin de tester des APIs",
       "strengths": [
         "Plan gratuit puissant et sans limitations critiques",
         "Interface graphique intuitive comparée à cURL/Postman",
@@ -2375,8 +2375,8 @@
     "description_fr": "Framework de test JavaScript largement utilisé.",
     "description_en": "Widely used JavaScript testing framework.",
     "verdict_fr": {
-      "keep_if": "Vous développez en JavaScript/TypeScript et besoin de tests unitaires",
-      "avoid_if": "Vous testez surtout des interfaces utilisateur complexes (préférez Playwright, Cypress)",
+      "keep_if": "Tu développes en JavaScript/TypeScript et besoin de tests unitaires",
+      "avoid_if": "Tu testes surtout des interfaces utilisateur complexes (préfère Playwright, Cypress)",
       "strengths": [
         "Gratuit et open source, aucun coût caché",
         "Zéro configuration sur la plupart des projets",
@@ -2460,8 +2460,8 @@
     "description_fr": "Logiciel cloud de gestion manufacturière intégrée au e-commerce.",
     "description_en": "Cloud manufacturing management software integrated with e-commerce.",
     "verdict_fr": {
-      "keep_if": "Vous fabriquez et vendez des produits sur plusieurs canaux (Shopify, Amazon, etc.)",
-      "avoid_if": "Vous cherchez une solution gratuite permanente avec tous les features",
+      "keep_if": "Tu fabriques et vends des produits sur plusieurs canaux (Shopify, Amazon, etc.)",
+      "avoid_if": "Tu cherches une solution gratuite permanente avec tous les features",
       "strengths": [
         "Plan gratuit puissant pour essayer sans engagement",
         "Synchronisation multi-canaux automatique et temps réel",
@@ -2502,8 +2502,8 @@
     "description_fr": "Hébergement WordPress managé premium pour performance et support.",
     "description_en": "Premium managed WordPress hosting for performance and support.",
     "verdict_fr": {
-      "keep_if": "Vous hébergez un site WordPress important (agence, e-commerce, média)",
-      "avoid_if": "Vous cherchez l'hébergement le moins cher du marché",
+      "keep_if": "Tu héberges un site WordPress important (agence, e-commerce, média)",
+      "avoid_if": "Tu cherches l'hébergement le moins cher du marché",
       "strengths": [
         "Infrastructure isolée, performance optimale",
         "Support expert réactif 24/7 en français",
@@ -2636,8 +2636,8 @@
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Vous lancez des campagnes récurrentes",
-      "avoid_if": "Votre CMS actuel suffit",
+      "keep_if": "Tu lances des campagnes récurrentes",
+      "avoid_if": "Ton CMS actuel suffit",
       "strengths": [
         "Pages et tests réunis",
         "Tests A/B dès Grow",
@@ -2680,8 +2680,8 @@
     "description_fr": "Langage de template utilisé par Shopify pour thèmes et vitrines.",
     "description_en": "Template language used by Shopify for themes and storefronts.",
     "verdict_fr": {
-      "keep_if": "Vous customisez des thèmes Shopify pour des boutiques en ligne",
-      "avoid_if": "Vous cherchez un langage de templating avec des fonctionnalités très avancées de programmation",
+      "keep_if": "Tu customises des thèmes Shopify pour des boutiques en ligne",
+      "avoid_if": "Tu cherches un langage de templating avec des fonctionnalités très avancées de programmation",
       "strengths": [
         "Syntaxe intuitive, facile à apprendre pour les non-développeurs",
         "Sécurité : pas d'exécution de code arbitraire, safe par défaut",
@@ -2765,8 +2765,8 @@
     "description_fr": "Gestion WordPress auto-hébergée pour maintenance, mises à jour et clients.",
     "description_en": "Self-hosted WordPress management for maintenance, updates, and clients.",
     "verdict_fr": {
-      "keep_if": "Vous êtes une agence ou freelance gérant plusieurs sites clients WordPress",
-      "avoid_if": "Vous ne gérez qu'un ou deux sites WordPress",
+      "keep_if": "Tu es une agence ou freelance gérant plusieurs sites clients WordPress",
+      "avoid_if": "Tu ne gères qu'un ou deux sites WordPress",
       "strengths": [
         "Core gratuit et auto-hébergé, contrôle total",
         "Gestion d'un nombre illimité de sites sans surcoûts",
@@ -2807,8 +2807,8 @@
     "description_fr": "Gestion multi-sites WordPress : mises à jour, sauvegardes, monitoring et rapports.",
     "description_en": "Multi-site WordPress management: updates, backups, monitoring, and reports.",
     "verdict_fr": {
-      "keep_if": "Vous gérez plusieurs sites WordPress clients",
-      "avoid_if": "Vous préférez rester entièrement auto-hébergé",
+      "keep_if": "Tu gères plusieurs sites WordPress clients",
+      "avoid_if": "Tu préfères rester entièrement auto-hébergé",
       "strengths": [
         "Solution SaaS complète, aucun auto-hébergement requis",
         "Modèle freemium flexible — payez uniquement pour les modules utilisés",
@@ -2849,8 +2849,8 @@
     "description_fr": "Framework commerce headless pour boutiques et plateformes sur mesure.",
     "description_en": "Headless commerce framework for custom stores and platforms.",
     "verdict_fr": {
-      "keep_if": "Vous êtes développeur et voulez un contrôle total sur votre stack ecommerce",
-      "avoid_if": "Vous n'avez pas d'équipe développement capable de déployer l'infrastructure",
+      "keep_if": "Tu es développeur et veux un contrôle total sur ta stack ecommerce",
+      "avoid_if": "Tu n'as pas d'équipe développement capable de déployer l'infrastructure",
       "strengths": [
         "Open-source et gratuit pour le cœur",
         "Zéro frais de transaction sur vos ventes",
@@ -2934,8 +2934,8 @@
     "description_fr": "Cloud Microsoft pour infrastructure, applications, data et entreprises.",
     "description_en": "Microsoft cloud for infrastructure, applications, data, and enterprise work.",
     "verdict_fr": {
-      "keep_if": "Votre organisation utilise déjà l'écosystème Microsoft",
-      "avoid_if": "Vous voulez éviter la complexité tarifaire",
+      "keep_if": "Ton organisation utilise déjà l'écosystème Microsoft",
+      "avoid_if": "Tu veux éviter la complexité tarifaire",
       "strengths": [
         "Excellente intégration Microsoft (Office, SQL Server)",
         "Remises Hybrid Benefit intéressantes pour les licences existantes",
@@ -3022,8 +3022,8 @@
     "description_en": "ERP/MRP for small manufacturing businesses.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous êtes un petit fabricant (10-200 personnes) avec des besoins de planification",
-      "avoid_if": "Vous travaillez principalement en mode projet ou service (pas de fabrication continue)",
+      "keep_if": "Tu es un petit fabricant (10-200 personnes) avec des besoins de planification",
+      "avoid_if": "Tu travailles principalement en mode projet ou service (pas de fabrication continue)",
       "strengths": [
         "Interface intuitive, facile à prendre en main",
         "Assistance IA pour la planification et optimisation",
@@ -3195,8 +3195,8 @@
     "description_fr": "CLI Postman pour lancer collections API en CI.",
     "description_en": "Postman CLI for running API collections in CI.",
     "verdict_fr": {
-      "keep_if": "Vous automatisez le test d'API dans une pipeline CI/CD",
-      "avoid_if": "Vous n'utilisez pas Postman ou une autre source API",
+      "keep_if": "Tu automatises le test d'API dans une pipeline CI/CD",
+      "avoid_if": "Tu n'utilises pas Postman ou une autre source API",
       "strengths": [
         "Entièrement gratuit et open source",
         "Intégration transparente avec Postman",
@@ -3237,8 +3237,8 @@
     "description_fr": "Framework React pour applications, sites, dashboards et produits SaaS modernes.",
     "description_en": "React framework for modern apps, websites, dashboards, and SaaS products.",
     "verdict_fr": {
-      "keep_if": "Vous construisez une application React production",
-      "avoid_if": "Vous préférez une totale liberté de configuration",
+      "keep_if": "Tu construis une application React production",
+      "avoid_if": "Tu préfères une totale liberté de configuration",
       "strengths": [
         "Framework React mature et très adopté",
         "Optimisations automatiques intégrées (images, SEO, performances)",
@@ -3279,8 +3279,8 @@
     "description_fr": "Runtime JavaScript côté serveur pour API, scripts, intégrations et apps full-stack.",
     "description_en": "Server-side JavaScript runtime for APIs, scripts, integrations, and full-stack apps.",
     "verdict_fr": {
-      "keep_if": "Vous construisez un backend web ou une API",
-      "avoid_if": "Vous avez besoin de calculs intensifs en CPU (Node.js n'est pas optimal)",
+      "keep_if": "Tu construis un backend web ou une API",
+      "avoid_if": "Tu as besoin de calculs intensifs en CPU (Node.js n'est pas optimal)",
       "strengths": [
         "Entièrement gratuit et open source",
         "Permet de partager du code front/back en JavaScript",
@@ -3321,8 +3321,8 @@
     "description_fr": "Standard de description d’API pour docs, contrats, SDK et tests.",
     "description_en": "API description standard for docs, contracts, SDKs, and tests.",
     "verdict_fr": {
-      "keep_if": "Vous documentez ou concevez des API REST",
-      "avoid_if": "Vous construisez une API très simple ou interne sans partage externe",
+      "keep_if": "Tu documentes ou conçois des API REST",
+      "avoid_if": "Tu construis une API très simple ou interne sans partage externe",
       "strengths": [
         "Standard ouvert et vendor-agnostique (aucun verrouillage)",
         "Entièrement gratuit avec un riche écosystème d'outils open source",
@@ -3409,8 +3409,8 @@
     "description_en": "Marketplace for custom packaging.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin de packaging personnalisé pour e-commerce ou PME",
-      "avoid_if": "Vous avez besoin d'impression de 5-10 pièces seulement",
+      "keep_if": "Tu as besoin de packaging personnalisé pour e-commerce ou PME",
+      "avoid_if": "Tu as besoin d'impression de 5-10 pièces seulement",
       "strengths": [
         "Service complet en une plateforme (design + impression + logistique)",
         "Minimum de commande très bas (30 pièces)",
@@ -3451,8 +3451,8 @@
     "description_fr": "CMS headless TypeScript pour apps modernes et back-offices custom.",
     "description_en": "TypeScript headless CMS for modern apps and custom back offices.",
     "verdict_fr": {
-      "keep_if": "Vous construisez un site Next.js et avez besoin d'un CMS",
-      "avoid_if": "Vous n'êtes pas familier avec React ou TypeScript",
+      "keep_if": "Tu construis un site Next.js et as besoin d'un CMS",
+      "avoid_if": "Tu n'es pas familier avec React ou TypeScript",
       "strengths": [
         "Entièrement gratuit et open source (MIT)",
         "Intégration transparente avec Next.js (même repo)",
@@ -3533,8 +3533,8 @@
     "description_fr": "Base de données MySQL serverless avec branching de schéma, pensée pour les équipes de développement.",
     "description_en": "Serverless MySQL database with schema branching, designed for development teams.",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'une base de données MySQL/PostgreSQL scalable et gérée",
-      "avoid_if": "Vous cherchez une option entièrement gratuite",
+      "keep_if": "Tu as besoin d'une base de données MySQL/PostgreSQL scalable et gérée",
+      "avoid_if": "Tu cherches une option entièrement gratuite",
       "strengths": [
         "Branching de schéma unique pour tester les migrations",
         "Changements de schéma sans downtime en production",
@@ -3575,8 +3575,8 @@
     "description_fr": "Tests end-to-end fiables pour vérifier parcours, navigateurs et régressions UI.",
     "description_en": "Reliable end-to-end testing for flows, browsers, and UI regressions.",
     "verdict_fr": {
-      "keep_if": "Vous testez une application web moderne",
-      "avoid_if": "Vous avez des besoins de test très légers",
+      "keep_if": "Tu testes une application web moderne",
+      "avoid_if": "Tu as des besoins de test très légers",
       "strengths": [
         "Entièrement gratuit et open source",
         "Framework moderne avec excellente DX",
@@ -3617,8 +3617,8 @@
     "description_fr": "Gestion de dépendances et packaging Python pour projets maintenables.",
     "description_en": "Python dependency management and packaging for maintainable projects.",
     "verdict_fr": {
-      "keep_if": "Vous développez en Python et cherchez un workflow moderne",
-      "avoid_if": "Vous avez des projets Python très anciens utilisant pip",
+      "keep_if": "Tu développes en Python et cherches un workflow moderne",
+      "avoid_if": "Tu as des projets Python très anciens utilisant pip",
       "strengths": [
         "Entièrement gratuit et open source",
         "Workflow unifié et moderne",
@@ -3659,8 +3659,8 @@
     "description_fr": "Base de données relationnelle robuste pour SaaS, back-offices et applications métier.",
     "description_en": "Robust relational database for SaaS, back offices, and business apps.",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'une base de données SQL robuste et fiable",
-      "avoid_if": "Vous cherchez une base de données très simple (SQLite suffit)",
+      "keep_if": "Tu as besoin d'une base de données SQL robuste et fiable",
+      "avoid_if": "Tu cherches une base de données très simple (SQLite suffit)",
       "strengths": [
         "Entièrement gratuit et open source",
         "Moteur très stable avec 35+ ans de développement",
@@ -3744,8 +3744,8 @@
     "description_fr": "Formatage automatique du code pour réduire les débats et les diffs inutiles.",
     "description_en": "Automatic code formatting to reduce debates and noisy diffs.",
     "verdict_fr": {
-      "keep_if": "Votre équipe discute du formatage de code",
-      "avoid_if": "Vous préférez personnaliser entièrement votre style (utilisez ESLint)",
+      "keep_if": "Ton équipe discute du formatage de code",
+      "avoid_if": "Tu préfères personnaliser entièrement ton style (utilise ESLint)",
       "strengths": [
         "Entièrement gratuit et open source",
         "Élimine les débats de style en équipe",
@@ -3829,8 +3829,8 @@
     "description_fr": "ORM TypeScript pour modéliser la base, écrire des requêtes et accélérer les migrations.",
     "description_en": "TypeScript ORM for modeling databases, writing queries, and speeding up migrations.",
     "verdict_fr": {
-      "keep_if": "Vous développez en Node.js/TypeScript",
-      "avoid_if": "Vous développez en Python ou autre langage",
+      "keep_if": "Tu développes en Node.js/TypeScript",
+      "avoid_if": "Tu développes en Python ou autre langage",
       "strengths": [
         "Entièrement gratuit et open source",
         "Type-safety complet pour requêtes DB",
@@ -3871,8 +3871,8 @@
     "description_fr": "Framework de tests Python simple et puissant.",
     "description_en": "Simple, powerful Python testing framework.",
     "verdict_fr": {
-      "keep_if": "Vous développez en Python et testez régulièrement",
-      "avoid_if": "Vous utilisez unittest de la stdlib (pytest compatible, mais migration optionnelle)",
+      "keep_if": "Tu développes en Python et testes régulièrement",
+      "avoid_if": "Tu utilises unittest de la stdlib (pytest compatible, mais migration optionnelle)",
       "strengths": [
         "Entièrement gratuit et open source",
         "Framework simple avec assertions naturelles",
@@ -3953,8 +3953,8 @@
     "description_fr": "Plateforme de déploiement (PaaS) moderne, simple à utiliser pour héberger une app ou une base de données.",
     "description_en": "Modern deployment platform (PaaS), simple to use for hosting an app or database.",
     "verdict_fr": {
-      "keep_if": "Vous déployez des applications modernes ou APIs",
-      "avoid_if": "Vous ne déployez jamais ou très occasionnellement",
+      "keep_if": "Tu déploies des applications modernes ou APIs",
+      "avoid_if": "Tu ne déploies jamais ou très occasionnellement",
       "strengths": [
         "Interface intuitive et CLI simple",
         "Facturation granulaire (pas d'inactivité payante)",
@@ -3995,8 +3995,8 @@
     "description_fr": "Framework JavaScript pour créer des apps iOS et Android avec React.",
     "description_en": "JavaScript framework for building iOS and Android apps with React.",
     "verdict_fr": {
-      "keep_if": "Vous développez des apps mobiles iOS et Android",
-      "avoid_if": "Vous avez besoin de performance ultra-optimisée sur mobile",
+      "keep_if": "Tu développes des apps mobiles iOS et Android",
+      "avoid_if": "Tu as besoin de performance ultra-optimisée sur mobile",
       "strengths": [
         "Code partagé, développement multiplateformes rapide",
         "Forte communauté et écosystème riche",
@@ -4080,8 +4080,8 @@
     "description_fr": "Abonnements e-commerce pour Shopify : récurrence, portail client et retention.",
     "description_en": "E-commerce subscriptions for Shopify: recurring billing, customer portal, and retention.",
     "verdict_fr": {
-      "keep_if": "Vous vendez des produits d'abonnement sur Shopify",
-      "avoid_if": "Vous n'êtes pas sur Shopify",
+      "keep_if": "Tu vends des produits d'abonnement sur Shopify",
+      "avoid_if": "Tu n'es pas sur Shopify",
       "strengths": [
         "Intégration native Shopify",
         "Outils avancés de prévention du churn",
@@ -4122,8 +4122,8 @@
     "description_fr": "Stockage clé-valeur pour cache, queues, rate limiting et sessions.",
     "description_en": "Key-value store for cache, queues, rate limiting, and sessions.",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin de caching ou stockage de sessions haute performance",
-      "avoid_if": "Vous n'avez besoin que d'une base de données classique (PostgreSQL suffit)",
+      "keep_if": "Tu as besoin de caching ou stockage de sessions haute performance",
+      "avoid_if": "Tu n'as besoin que d'une base de données classique (PostgreSQL suffit)",
       "strengths": [
         "Performance extrêmement rapide (sub-milliseconde)",
         "Open-source gratuit et production-ready",
@@ -4164,8 +4164,8 @@
     "description_fr": "Sitemap, wireframes et librairie de sections pour accélérer les sites Webflow et Figma.",
     "description_en": "Sitemaps, wireframes, and section library to speed up Webflow and Figma sites.",
     "verdict_fr": {
-      "keep_if": "Vous êtes designer/dev et voulez accélérer la conception de sites",
-      "avoid_if": "Vous voulez un builder qui produit un site fini clé en main",
+      "keep_if": "Tu es designer/dev et veux accélérer la conception de sites",
+      "avoid_if": "Tu veux un builder qui produit un site fini clé en main",
       "strengths": [
         "Wireframes et sitemaps générés par IA",
         "Très large bibliothèque de composants (1000+)",
@@ -4247,8 +4247,8 @@
     "description_fr": "Cloud moderne pour apps, APIs et sites",
     "description_en": "Modern cloud for apps, APIs, and sites.",
     "verdict_fr": {
-      "keep_if": "Vous déployez du full-stack (serveurs persistants, workers, bases)",
-      "avoid_if": "Vous n'avez qu'un site statique/frontend (plateforme front plus simple)",
+      "keep_if": "Tu déploies du full-stack (serveurs persistants, workers, bases)",
+      "avoid_if": "Tu n'as qu'un site statique/frontend (plateforme front plus simple)",
       "strengths": [
         "Full-stack avec serveurs persistants",
         "Bases Postgres/Redis managées",
@@ -4289,8 +4289,8 @@
     "description_fr": "Extension VS Code pour lancer des requêtes HTTP depuis des fichiers versionnés.",
     "description_en": "VS Code extension for running HTTP requests from versioned files.",
     "verdict_fr": {
-      "keep_if": "Vous testez régulièrement des APIs REST/GraphQL",
-      "avoid_if": "Vous avez besoin d'une interface graphique très visuelle (Postman/Insomnia mieux)",
+      "keep_if": "Tu testes régulièrement des APIs REST/GraphQL",
+      "avoid_if": "Tu as besoin d'une interface graphique très visuelle (Postman/Insomnia mieux)",
       "strengths": [
         "Entièrement gratuit et intégré VS Code",
         "Fichiers .http/.rest versionnables en git",
@@ -4332,8 +4332,8 @@
     "description_en": "Build internal tools fast: dashboards, admin panels, CRUD.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous construisez des outils internes rapidement sans code",
-      "avoid_if": "Vous voulez une application client-facing simple (optez pour un CMS)",
+      "keep_if": "Tu construis des outils internes rapidement sans code",
+      "avoid_if": "Tu veux une application client-facing simple (opte pour un CMS)",
       "strengths": [
         "Formidable pour construire des tableaux de bord et outils internes rapidement",
         "Déploiement self-hosted pour garder le contrôle des données",
@@ -4374,8 +4374,8 @@
     "description_fr": "State management Flutter/Dart robuste pour apps maintenables.",
     "description_en": "Robust Flutter/Dart state management for maintainable apps.",
     "verdict_fr": {
-      "keep_if": "Vous développez des applications Flutter ou Dart",
-      "avoid_if": "Vous développez pour d'autres langages ou frameworks",
+      "keep_if": "Tu développes des applications Flutter ou Dart",
+      "avoid_if": "Tu développes pour d'autres langages ou frameworks",
       "strengths": [
         "Entièrement gratuit et open source",
         "Gestion d'état reactive et moderne pour Flutter/Dart",
@@ -4417,8 +4417,8 @@
     "description_en": "Build iOS and Android mobile apps with AI in minutes.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous voulez créer une application sans coder",
-      "avoid_if": "Vous avez besoin d'une application hautement personnalisée",
+      "keep_if": "Tu veux créer une application sans coder",
+      "avoid_if": "Tu as besoin d'une application hautement personnalisée",
       "strengths": [
         "Interface conversationnelle intuitive avec l'IA",
         "Lancement rapide d'applications mobiles",
@@ -4459,8 +4459,8 @@
     "description_fr": "Plateforme commerce GraphQL headless pour projets e-commerce avancés.",
     "description_en": "GraphQL headless commerce platform for advanced e-commerce projects.",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'une plateforme e-commerce flexible et composable",
-      "avoid_if": "Vous préférez une solution sans infrastructure technique",
+      "keep_if": "Tu as besoin d'une plateforme e-commerce flexible et composable",
+      "avoid_if": "Tu préfères une solution sans infrastructure technique",
       "strengths": [
         "Entièrement open source avec contrôle total",
         "API GraphQL puissante et flexible",
@@ -4501,8 +4501,8 @@
     "description_fr": "CMS headless structuré avec studio personnalisable et API contenu.",
     "description_en": "Structured headless CMS with customizable studio and content APIs.",
     "verdict_fr": {
-      "keep_if": "Vous gérez du contenu pour plusieurs canaux (web, mobile, agents IA)",
-      "avoid_if": "Vous préférez une solution tout-en-un avec hosting intégré",
+      "keep_if": "Tu gères du contenu pour plusieurs canaux (web, mobile, agents IA)",
+      "avoid_if": "Tu préfères une solution tout-en-un avec hosting intégré",
       "strengths": [
         "Studio d'édition hautement personnalisable",
         "Automatisation du contenu par agents IA",
@@ -4630,8 +4630,8 @@
     "description_en": "Optimization and merchandising tools for Shopify stores.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous avez une boutique Shopify",
-      "avoid_if": "Vous n'utilisez pas Shopify comme plateforme",
+      "keep_if": "Tu as une boutique Shopify",
+      "avoid_if": "Tu n'utilises pas Shopify comme plateforme",
       "strengths": [
         "Créateur de pages visuel et facile d'utilisation",
         "Tests A/B intégrés pour optimisation",
@@ -4673,8 +4673,8 @@
     "description_en": "E-commerce and supply chain management platform.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous dirigez une épicerie indépendante",
-      "avoid_if": "Vous êtes une petite boutique avec budget très limité",
+      "keep_if": "Tu diriges une épicerie indépendante",
+      "avoid_if": "Tu es une petite boutique avec budget très limité",
       "strengths": [
         "Solution complète et spécialisée pour épiceries/restaurants",
         "Omnichannel intégré (web, mobile, en magasin)",
@@ -4713,8 +4713,8 @@
     "description_en": "All-in-one e-commerce platform to sell online, in-store, and on marketplaces.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous voulez une plateforme e-commerce complète et éprouvée",
-      "avoid_if": "Vous cherchez une solution entièrement gratuite",
+      "keep_if": "Tu veux une plateforme e-commerce complète et éprouvée",
+      "avoid_if": "Tu cherches une solution entièrement gratuite",
       "strengths": [
         "Plateforme complète et éprouvée (leader du marché)",
         "Vente omnichannel (web, réseaux sociaux, POS)",
@@ -4755,8 +4755,8 @@
     "description_fr": "CLI officielle pour thèmes, apps Shopify et workflows développeur.",
     "description_en": "Official CLI for Shopify themes, apps, and developer workflows.",
     "verdict_fr": {
-      "keep_if": "Vous développez pour la plateforme Shopify",
-      "avoid_if": "Vous développez pour une autre plateforme e-commerce",
+      "keep_if": "Tu développes pour la plateforme Shopify",
+      "avoid_if": "Tu développes pour une autre plateforme e-commerce",
       "strengths": [
         "Entièrement gratuit et open source",
         "Outil officiel de Shopify",
@@ -4797,8 +4797,8 @@
     "description_fr": "ORM Python mature pour modéliser bases relationnelles et requêtes complexes.",
     "description_en": "Mature Python ORM for modeling relational databases and complex queries.",
     "verdict_fr": {
-      "keep_if": "Vous développez en Python et avez besoin d'interagir avec une base de données SQL",
-      "avoid_if": "Vous cherchez une ORM pour un autre langage que Python",
+      "keep_if": "Tu développes en Python et as besoin d'interagir avec une base de données SQL",
+      "avoid_if": "Tu cherches une ORM pour un autre langage que Python",
       "strengths": [
         "Très mature et largement adopté dans l'écosystème Python",
         "Entièrement gratuit et open source",
@@ -4840,8 +4840,8 @@
     "description_en": "Hosted platform for building websites, stores, and content spaces with a visual editor, templates, hosting, SEO, and integrated commerce tools.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous utilisez Squarespace chaque semaine pour publier ou collecter des données",
-      "avoid_if": "Votre besoin est ponctuel et très simple",
+      "keep_if": "Tu utilises Squarespace chaque semaine pour publier ou collecter des données",
+      "avoid_if": "Ton besoin est ponctuel et très simple",
       "strengths": [
         "Plateforme intégrée avec un parcours cohérent",
         "Démarrage possible sans développement spécifique",
@@ -4882,8 +4882,8 @@
     "description_fr": "CMS headless open source Node.js pour API contenu et back-office.",
     "description_en": "Open-source Node.js headless CMS for content APIs and admin panels.",
     "verdict_fr": {
-      "keep_if": "Vous construisez un site ou une application multicanal (web, mobile, etc.)",
-      "avoid_if": "Vous cherchez une solution clé en main avec hébergement et domaine inclus",
+      "keep_if": "Tu construis un site ou une application multicanal (web, mobile, etc.)",
+      "avoid_if": "Tu cherches une solution clé en main avec hébergement et domaine inclus",
       "strengths": [
         "Entièrement open source et gratuit en auto-hébergé",
         "Génération d'API automatique pour REST et GraphQL",
@@ -4968,8 +4968,8 @@
     "description_en": "Platform to create and sell online courses, coaching and digital products, with built-in sales pages and payments.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous vendez des cours ou du coaching en ligne",
-      "avoid_if": "Vous cherchez une plateforme gratuite",
+      "keep_if": "Tu vends des cours ou du coaching en ligne",
+      "avoid_if": "Tu cherches une plateforme gratuite",
       "strengths": [
         "Simple et rapide à prendre en main",
         "Pages de vente et paiements intégrés",
@@ -5010,8 +5010,8 @@
     "description_fr": "Infrastructure as code pour provisionner cloud, réseaux et services.",
     "description_en": "Infrastructure as code for provisioning cloud, networks, and services.",
     "verdict_fr": {
-      "keep_if": "Vous gérez une infrastructure cloud complexe multi-fournisseur",
-      "avoid_if": "Vous avez une infrastructure très simple (quelques VM)",
+      "keep_if": "Tu gères une infrastructure cloud complexe multi-fournisseur",
+      "avoid_if": "Tu as une infrastructure très simple (quelques VM)",
       "strengths": [
         "Gratuit et open source",
         "Support multi-cloud avec même langage",
@@ -5052,8 +5052,8 @@
     "description_fr": "Client API léger intégré à VS Code pour tester endpoints et collections simples.",
     "description_en": "Lightweight API client inside VS Code for testing endpoints and simple collections.",
     "verdict_fr": {
-      "keep_if": "Vous testez régulièrement des APIs REST",
-      "avoid_if": "Vous avez besoin de GraphQL ou des cas très complexes",
+      "keep_if": "Tu testes régulièrement des APIs REST",
+      "avoid_if": "Tu as besoin de GraphQL ou des cas très complexes",
       "strengths": [
         "Gratuit pour usage personnel",
         "Très léger et rapide, pas de context-switch de l'IDE",
@@ -5094,8 +5094,8 @@
     "description_fr": "Framework WordPress avec Twig pour séparer logique PHP et templates.",
     "description_en": "WordPress framework using Twig to separate PHP logic and templates.",
     "verdict_fr": {
-      "keep_if": "Vous loggez en Python et voulez passer à du structured logging",
-      "avoid_if": "Vous développez dans un autre langage",
+      "keep_if": "Tu logges en Python et veux passer à du structured logging",
+      "avoid_if": "Tu développes dans un autre langage",
       "strengths": [
         "Gratuit et open source",
         "Structured logging automatique avec contexte",
@@ -5140,8 +5140,8 @@
     ],
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous voulez créer un site rapidement sans coder",
-      "avoid_if": "Vous construisez une application complexe multi-pages",
+      "keep_if": "Tu veux créer un site rapidement sans coder",
+      "avoid_if": "Tu construis une application complexe multi-pages",
       "strengths": [
         "Interface unique et créative avec slash-commands",
         "Gratuit pour commencer",
@@ -5182,8 +5182,8 @@
     "description_fr": "Surcouche typée de JavaScript devenue centrale dans les stacks web modernes.",
     "description_en": "Typed JavaScript layer that has become central in modern web stacks.",
     "verdict_fr": {
-      "keep_if": "Vous développez en JavaScript sur un projet de taille moyen/grand",
-      "avoid_if": "Vous faites du pur JavaScript simple",
+      "keep_if": "Tu développes en JavaScript sur un projet de taille moyen/grand",
+      "avoid_if": "Tu fais du pur JavaScript simple",
       "strengths": [
         "Entièrement gratuit et open source",
         "Détection d'erreurs en éditeur (excellent DX)",
@@ -5267,8 +5267,8 @@
     "description_fr": "Gestionnaire Python rapide pour environnements, packages et exécution.",
     "description_en": "Fast Python manager for environments, packages, and execution.",
     "verdict_fr": {
-      "keep_if": "Vous développez en Python et cherchez une expérience plus rapide",
-      "avoid_if": "Vous ne développez pas en Python",
+      "keep_if": "Tu développes en Python et cherches une expérience plus rapide",
+      "avoid_if": "Tu ne développes pas en Python",
       "strengths": [
         "Extrêmement rapide (10-100x plus que pip)",
         "Gratuit et open source",
@@ -5352,8 +5352,8 @@
     "description_fr": "Framework de test rapide pour projets Vite, TypeScript et React.",
     "description_en": "Fast test framework for Vite, TypeScript, and React projects.",
     "verdict_fr": {
-      "keep_if": "Vous utilisez Vite comme bundler (React, Vue, Svelte projects)",
-      "avoid_if": "Vous testez un legacy non-ESM ou un monorepo très complexe",
+      "keep_if": "Tu utilises Vite comme bundler (React, Vue, Svelte projects)",
+      "avoid_if": "Tu testes un legacy non-ESM ou un monorepo très complexe",
       "strengths": [
         "Gratuit et open source (zéro coût)",
         "Configuration héritée de Vite (pas de doublons)",
@@ -5394,8 +5394,8 @@
     "description_fr": "Éditeur de code standard, léger et extensible pour projets web, mobile, data et scripts.",
     "description_en": "Standard lightweight, extensible code editor for web, mobile, data, and scripting work.",
     "verdict_fr": {
-      "keep_if": "Vous développez en JavaScript, TypeScript, Python ou multilingue",
-      "avoid_if": "Vous avez besoin d'un IDE complet avec refactoring avancé (considérez IntelliJ)",
+      "keep_if": "Tu développes en JavaScript, TypeScript, Python ou multilingue",
+      "avoid_if": "Tu as besoin d'un IDE complet avec refactoring avancé (considère IntelliJ)",
       "strengths": [
         "Gratuit et open source (zéro coût)",
         "Léger et ultra-rapide pour une grande variété de langages",
@@ -5440,8 +5440,8 @@
     ],
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous utilisez Webflow chaque semaine pour publier ou collecter des données",
-      "avoid_if": "Votre besoin est ponctuel et très simple",
+      "keep_if": "Tu utilises Webflow chaque semaine pour publier ou collecter des données",
+      "avoid_if": "Ton besoin est ponctuel et très simple",
       "strengths": [
         "Plateforme intégrée avec un parcours cohérent",
         "Démarrage possible sans développement spécifique",
@@ -5526,8 +5526,8 @@
     "description_en": "Application logic layer for Webflow: APIs, auth and dynamic data.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous utilisez Webflow et avez besoin d'une logique backend",
-      "avoid_if": "Votre app a besoin d'un backend lourd (real-time, caching avancé, microservices)",
+      "keep_if": "Tu utilises Webflow et as besoin d'une logique backend",
+      "avoid_if": "Ton app a besoin d'un backend lourd (real-time, caching avancé, microservices)",
       "strengths": [
         "Intégration seamless avec Webflow (écosystème cohérent)",
         "Pas besoin de coder du JavaScript (logique visuelle)",

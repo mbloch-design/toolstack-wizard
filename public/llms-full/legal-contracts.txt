@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — legal-contracts
 # Generated from src/data/tools_index.json
-# Family: legal-contracts (24 of 1265 canonical tools)
+# Family: legal-contracts (24 of 1276 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -65,8 +65,8 @@
     "description_en": "Adobe's electronic signature solution, integrated into the Acrobat/Documents ecosystem.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous faites signer des documents électroniquement de façon récurrente",
-      "avoid_if": "Vos besoins de signature sont rares",
+      "keep_if": "Tu fais signer des documents électroniquement de façon récurrente",
+      "avoid_if": "Tes besoins de signature sont rares",
       "strengths": [
         "Signature électronique conforme et sécurisée",
         "Envoi, suivi et rappels de documents à signer",
@@ -155,8 +155,8 @@
     "description_en": "French legaltech for legal guidance: company formation, contract drafting and legal support, on a hybrid tech + lawyers model.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous créez votre entreprise et voulez être accompagné",
-      "avoid_if": "Vous êtes à l'aise pour faire vos démarches seul",
+      "keep_if": "Tu crées ton entreprise et veux être accompagné",
+      "avoid_if": "Tu es à l'aise pour faire tes démarches seul",
       "strengths": [
         "Accompagnement humain (avocats/juristes)",
         "Couvre le cycle de vie de l'entreprise",
@@ -194,12 +194,12 @@
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
     },
-    "description_fr": "Conga aide à gérer signatures, contrats ou documents juridiques.",
+    "description_fr": "Conga génère devis, contrats et documents commerciaux à partir des données de Salesforce, puis suit leur validation.",
     "description_en": "Unified commerce platform combining document automation, contract lifecycle management, revenue and commerce capabilities, pricing optimization, and AI-driven intelligence to align sales and legal teams.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous êtes une entreprise moyenne à grande cherchant à unifier commerce et contrats",
-      "avoid_if": "Vous êtes une start-up ou PME sans budget CLM",
+      "keep_if": "Tu es une entreprise moyenne à grande cherchant à unifier commerce et contrats",
+      "avoid_if": "Tu es une start-up ou PME sans budget CLM",
       "strengths": [
         "Intégration native Salesforce et commerce",
         "Plateforme unifiée couvrant documents, contrats et tarification",
@@ -239,8 +239,8 @@
     "description_fr": "Signatures électroniques et identité numérique.",
     "description_en": "Electronic signatures and digital identity.",
     "verdict_fr": {
-      "keep_if": "Vos clients sont en France ou Belgique et utilisent FranceConnect",
-      "avoid_if": "Votre clientèle est exclusivement hors d'Europe",
+      "keep_if": "Tes clients sont en France ou Belgique et utilisent FranceConnect",
+      "avoid_if": "Ta clientèle est exclusivement hors d'Europe",
       "strengths": [
         "Seule solution avec intégration FranceConnect pour signature",
         "Conforme eIDAS et certifié ANSSI (tiers de confiance)",
@@ -329,8 +329,8 @@
     "description_en": "Leading platform for electronic signatures and contract management offering eSignature, Intelligent Agreement Management (IAM), and Contract Lifecycle Management (CLM). Supports workflows, APIs, and Salesforce/Workday integrations.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'une solution de signature électronique mature et éprouvée",
-      "avoid_if": "Vous cherchez une solution très bon marché avec peu de documents",
+      "keep_if": "Tu as besoin d'une solution de signature électronique mature et éprouvée",
+      "avoid_if": "Tu cherches une solution très bon marché avec peu de documents",
       "strengths": [
         "Leader du marché, le plus matures et reconnu",
         "Nombreuses intégrations (Salesforce, Workday, APIs)",
@@ -411,12 +411,12 @@
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
     },
-    "description_fr": "Ironclad aide à gérer signatures, contrats ou documents juridiques.",
-    "description_en": "Ironclad helps manage signatures, contracts, or legal documents.",
+    "description_fr": "Ironclad organise les contrats des équipes juridiques, de la demande à la signature, avec des agents IA pour relire et chercher.",
+    "description_en": "Ironclad runs contracts for legal teams, from request to signature, with AI agents to review and search them.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous signiez 100+ contrats par an et voulez centraliser le lifecycle",
-      "avoid_if": "Vous n'avez que quelques contrats par an à signer",
+      "keep_if": "Tu signes 100+ contrats par an et veux centraliser le lifecycle",
+      "avoid_if": "Tu n'as que quelques contrats par an à signer",
       "strengths": [
         "Jurist AI automatise examen clauses contractuelles complexes",
         "Centralise pipeline complet : création à exécution",
@@ -454,12 +454,12 @@
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
     },
-    "description_fr": "Juro aide à gérer signatures, contrats ou documents juridiques.",
+    "description_fr": "Juro permet aux équipes commerciales et RH de créer leurs contrats seules, à partir de modèles verrouillés par le juridique.",
     "description_en": "AI-powered contract lifecycle management (CLM) platform automating contract creation, review, negotiation, and approval with native CRM integration and AI assistant (Operator).",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous êtes une équipe juridique ou commerciale cherchant à accélérer l'agrément",
-      "avoid_if": "Vous gérez peu de contrats ou avez un budget très limité",
+      "keep_if": "Tu es une équipe juridique ou commerciale cherchant à accélérer l'agrément",
+      "avoid_if": "Tu gères peu de contrats ou as un budget très limité",
       "strengths": [
         "IA native pour génération, révision et analyse de contrats",
         "Assistant Operator pour requêtes en langage naturel",
@@ -543,8 +543,8 @@
     "description_fr": "Création et gestion juridique d'entreprise en ligne.",
     "description_en": "Online company creation and legal management.",
     "verdict_fr": {
-      "keep_if": "Vous créez une entreprise en France (SASU, SAS, SARL, etc)",
-      "avoid_if": "Vous créez l'entreprise en dehors France",
+      "keep_if": "Tu crées une entreprise en France (SASU, SAS, SARL, etc)",
+      "avoid_if": "Tu crées l'entreprise en dehors France",
       "strengths": [
         "Seule plateforme avec formule entièrement gratuite en France",
         "Processus entièrement en ligne, sans déplacement",
@@ -586,8 +586,8 @@
     "description_en": "Legal case management solution for B2C law firms.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous avez un cabinet d'avocats avec gestion temps/facturation critique",
-      "avoid_if": "Vous êtes freelance/consultant et n'avez pas de clients confidentiels",
+      "keep_if": "Tu as un cabinet d'avocats avec gestion temps/facturation critique",
+      "avoid_if": "Tu es freelance/consultant et n'as pas de clients confidentiels",
       "strengths": [
         "Plateforme tout-en-un : dossiers, temps, facturation, client portal",
         "AI Assistant automatise résumés, extraction faits, chronologies",
@@ -626,8 +626,8 @@
     "description_en": "Create, send, and electronically sign quotes, proposals, and contracts.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous envoyez régulièrement des propositions commerciales",
-      "avoid_if": "Vous avez seulement besoin de faire signer, sans création de documents",
+      "keep_if": "Tu envoies régulièrement des propositions commerciales",
+      "avoid_if": "Tu as seulement besoin de faire signer, sans création de documents",
       "strengths": [
         "Création de propositions et devis soignés",
         "Signature électronique intégrée",
@@ -755,8 +755,8 @@
     "description_en": "Qualified European electronic signature.",
     "price_verified_on": "2026-06-27",
     "verdict_fr": {
-      "keep_if": "Vous signez des documents en UE/Suisse/Allemagne",
-      "avoid_if": "Vous êtes hors DACH/EU (autre régulation)",
+      "keep_if": "Tu signes des documents en UE/Suisse/Allemagne",
+      "avoid_if": "Tu es hors DACH/EU (autre régulation)",
       "strengths": [
         "QES : légalement équivalent signature manuscrite (EU)",
         "Support DACH : allemand, suisse (local expertise)",
@@ -794,12 +794,12 @@
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
     },
-    "description_fr": "Tomorro aide à gérer signatures, contrats ou documents juridiques.",
+    "description_fr": "Tomorro suit les contrats de la rédaction à l'archivage, avec Oro, une IA qui relit selon tes propres règles contractuelles.",
     "description_en": "AI-powered contract lifecycle management (CLM) platform automating contract creation, negotiation, signature, and storage with Oro AI assistant for document review and data extraction.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous êtes une équipe légale ou commerciale cherchant CLM avec IA",
-      "avoid_if": "Vous gérez très peu de contrats (<50/an)",
+      "keep_if": "Tu es une équipe légale ou commerciale cherchant CLM avec IA",
+      "avoid_if": "Tu gères très peu de contrats (<50/an)",
       "strengths": [
         "Assistant Oro IA pour l'extraction de clauses",
         "Réduction des temps de négociation rapportée par l'éditeur",
@@ -929,8 +929,8 @@
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Vous devez régulièrement identifier la règle de droit social applicable à une situation précise",
-      "avoid_if": "Votre besoin est un avis juridique personnalisé, qu'un avocat doit trancher, pas un outil de recherche documentaire",
+      "keep_if": "Tu dois régulièrement identifier la règle de droit social applicable à une situation précise",
+      "avoid_if": "Ton besoin est un avis juridique personnalisé, qu'un avocat doit trancher, pas un outil de recherche documentaire",
       "strengths": [
         "Sources numérotées et consultables pour chaque réponse, pas une affirmation seule",
         "Croise Code du travail, convention collective, jurisprudence et documents internes",
@@ -976,8 +976,8 @@
     "verdict_fr": {
       "score": "3.2/5",
       "label": "Bon",
-      "keep_if": "Vous devez apposer votre signature et renvoyer un PDF depuis un iPhone ou iPad",
-      "avoid_if": "Vous cherchez un circuit de signatures avec preuves et contrôle des signataires",
+      "keep_if": "Tu dois apposer ta signature et renvoyer un PDF depuis un iPhone ou iPad",
+      "avoid_if": "Tu cherches un circuit de signatures avec preuves et contrôle des signataires",
       "strengths": [
         "Import PDF, DOCX et images",
         "Sans création de compte, documents traités localement selon l’éditeur",
@@ -1023,8 +1023,8 @@
     "verdict_fr": {
       "score": "3.8/5",
       "label": "Très bon",
-      "keep_if": "Vous modifiez régulièrement des PDF et préférez une licence sans prélèvement récurrent",
-      "avoid_if": "Votre besoin se limite à lire des PDF ou exige un circuit de signature certifié",
+      "keep_if": "Tu modifies régulièrement des PDF et préfères une licence sans prélèvement récurrent",
+      "avoid_if": "Ton besoin se limite à lire des PDF ou exige un circuit de signature certifié",
       "strengths": [
         "Édition, conversion et OCR réunis",
         "Licence à vie proposée sans paiement mensuel",

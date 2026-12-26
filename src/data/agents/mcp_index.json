@@ -1,5 +1,73 @@
 [
   {
+    "slug": "abby-mcp",
+    "name": "Abby MCP",
+    "publisher": "Abby",
+    "host_tool": "abby",
+    "host_name": "Abby",
+    "category": "finance",
+    "summary": {
+      "fr": "Le serveur officiel d'Abby ouvre ta facturation d'indépendant à ton assistant : devis, factures, clients, catalogue et déclarations Urssaf. Il peut envoyer une facture et déclarer ton chiffre d'affaires, donc relis avant de valider.",
+      "en": "Abby's official server opens your freelance invoicing to your assistant: quotes, invoices, clients, catalogue and Urssaf returns. It can send an invoice and declare your turnover, so read before you approve."
+    },
+    "card": {
+      "fr": "Du devis à l'Urssaf, sans quitter le chat.",
+      "en": "From quote to Urssaf return, in the chat."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth",
+      "key"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "specific",
+    "kinds": [
+      "read",
+      "write",
+      "delete",
+      "send",
+      "pay"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "delete",
+      "send",
+      "pay"
+    ],
+    "one_click": [],
+    "clients": [
+      "claude",
+      "cursor"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "url"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "human_confirmation"
+    ],
+    "for": {
+      "fr": "Tu es indépendant en France et tu factures déjà dans Abby.",
+      "en": "You freelance in France and already invoice in Abby."
+    },
+    "not_for": {
+      "fr": "Tu restes sur l'offre gratuite : l'accès par un assistant n'y est pas inclus.",
+      "en": "You stay on the free plan: access through an assistant is not included."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 0,
+    "verified_on": "2026-12-26"
+  },
+  {
     "slug": "ahrefs-mcp",
     "name": "Ahrefs MCP",
     "publisher": "Ahrefs",
@@ -149,6 +217,76 @@
     "skills": 0,
     "in_stacks": 37,
     "verified_on": "2026-11-16"
+  },
+  {
+    "slug": "axonaut-mcp",
+    "name": "Axonaut MCP",
+    "publisher": "Axonaut",
+    "host_tool": "axonaut",
+    "host_name": "Axonaut",
+    "category": "finance",
+    "summary": {
+      "fr": "Le serveur officiel d'Axonaut ouvre toute ta gestion à ton assistant : clients, devis, factures, dépenses, projets et tickets. Il crée et modifie, mais ne supprime rien. Le connecteur, c'est le lien entre ton assistant et Axonaut.",
+      "en": "Axonaut's official server opens your whole back office to your assistant: clients, quotes, invoices, expenses, projects and tickets. It creates and edits but deletes nothing. The connector is the link between your assistant and Axonaut."
+    },
+    "card": {
+      "fr": "Devis, impayés, tickets : demande, il cherche.",
+      "en": "Quotes, unpaid bills, tickets: just ask."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth",
+      "key"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "all",
+    "kinds": [
+      "read",
+      "write",
+      "send"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "send"
+    ],
+    "one_click": [],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "Mistral Vibe"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "url"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "url"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "human_confirmation",
+      "no_delete"
+    ],
+    "for": {
+      "fr": "Tu gères déjà clients, devis et factures dans Axonaut, seul ou en petite équipe.",
+      "en": "You already run clients, quotes and invoices in Axonaut, alone or in a small team."
+    },
+    "not_for": {
+      "fr": "Tu veux que tout reste en brouillon : une création validée est réelle dans ton compte.",
+      "en": "You want everything to stay a draft: an approved creation is real in your account."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 1,
+    "verified_on": "2026-12-26"
   },
   {
     "slug": "brevo-mcp",
@@ -1270,6 +1408,159 @@
     "skills": 0,
     "in_stacks": 6,
     "verified_on": "2026-12-03"
+  },
+  {
+    "slug": "sellsy-mcp",
+    "name": "Sellsy MCP",
+    "publisher": "Sellsy",
+    "host_tool": "sellsy",
+    "host_name": "Sellsy",
+    "category": "crm",
+    "summary": {
+      "fr": "Le serveur officiel de Sellsy ouvre ton suivi commercial à ton assistant : clients, opportunités, devis et factures en retard. Il crée des fiches et des devis en brouillon, sans toucher à l'existant. Le connecteur, c'est le lien entre ton assistant et Sellsy.",
+      "en": "Sellsy's official server opens your sales tracking to your assistant: clients, deals, quotes and overdue invoices. It creates records and draft quotes, without touching what exists. The connector is the link between your assistant and Sellsy."
+    },
+    "card": {
+      "fr": "Ton rendez-vous client préparé en une demande.",
+      "en": "Your client meeting prepared in one request."
+    },
+    "status": "beta",
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": true,
+    "plan": "specific",
+    "kinds": [
+      "read",
+      "write"
+    ],
+    "capability_kinds": [
+      "read",
+      "write"
+    ],
+    "one_click": [
+      "claude"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "claude-code",
+      "Mistral Vibe",
+      "Gemini Enterprise",
+      "Copilot Studio"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "url"
+      },
+      {
+        "assistant": "gemini",
+        "how": "url"
+      },
+      {
+        "assistant": "copilot",
+        "how": "url"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "human_confirmation",
+      "admin_controls",
+      "no_delete"
+    ],
+    "for": {
+      "fr": "Tu suis tes prospects et tes devis dans Sellsy, et tu prépares souvent des rendez-vous.",
+      "en": "You track leads and quotes in Sellsy, and often prepare meetings."
+    },
+    "not_for": {
+      "fr": "Tu veux corriger une fiche ou créer une facture : ça se fait encore dans Sellsy.",
+      "en": "You want to fix a record or create an invoice: that still happens in Sellsy."
+    },
+    "tools": 19,
+    "skills": 0,
+    "in_stacks": 1,
+    "verified_on": "2026-12-26"
+  },
+  {
+    "slug": "shine-mcp",
+    "name": "Shine MCP",
+    "publisher": "Shine",
+    "host_tool": "shine",
+    "host_name": "Shine",
+    "category": "finance",
+    "summary": {
+      "fr": "Le serveur officiel de Shine relie Shine Facture à ton assistant : factures, devis, clients, justificatifs et lignes bancaires. Il prépare des brouillons, mais n'envoie rien. Le connecteur, c'est le lien entre ton assistant et Shine.",
+      "en": "Shine's official server links Shine Facture to your assistant: invoices, quotes, clients, receipts and bank lines. It prepares drafts but sends nothing. The connector is the link between your assistant and Shine."
+    },
+    "card": {
+      "fr": "Tes brouillons prêts, rien ne part sans toi.",
+      "en": "Drafts ready, nothing leaves without you."
+    },
+    "status": "beta",
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "specific",
+    "kinds": [
+      "read",
+      "write"
+    ],
+    "capability_kinds": [
+      "read",
+      "write"
+    ],
+    "one_click": [
+      "claude"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "claude-code",
+      "cursor"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "url"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "human_confirmation",
+      "no_delete"
+    ],
+    "for": {
+      "fr": "Tu factures dans Shine Facture et tu veux gagner du temps sur les brouillons et les relances.",
+      "en": "You invoice in Shine Facture and want to save time on drafts and follow-ups."
+    },
+    "not_for": {
+      "fr": "Tu cherches un assistant qui envoie tes factures : ici, l'envoi reste entre tes mains.",
+      "en": "You want an assistant that sends your invoices: here, sending stays in your hands."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 2,
+    "verified_on": "2026-12-26"
   },
   {
     "slug": "shopify-mcp",

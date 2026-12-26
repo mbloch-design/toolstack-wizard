@@ -1,6 +1,398 @@
 {
   "servers": [
     {
+      "slug": "abby-mcp",
+      "name": "Abby MCP",
+      "publisher": "Abby",
+      "official": true,
+      "host_tool": "abby",
+      "category": "finance",
+      "summary": {
+        "fr": "Le serveur officiel d'Abby ouvre ta facturation d'indépendant à ton assistant : devis, factures, clients, catalogue et déclarations Urssaf. Il peut envoyer une facture et déclarer ton chiffre d'affaires, donc relis avant de valider.",
+        "en": "Abby's official server opens your freelance invoicing to your assistant: quotes, invoices, clients, catalogue and Urssaf returns. It can send an invoice and declare your turnover, so read before you approve."
+      },
+      "card": {
+        "fr": "Du devis à l'Urssaf, sans quitter le chat.",
+        "en": "From quote to Urssaf return, in the chat."
+      },
+      "meta_description": {
+        "fr": "Abby dans Claude : une facture préparée puis envoyée, tes retards listés, ta déclaration Urssaf vérifiée avant l'envoi. L'avis d'un freelance.",
+        "en": "Abby in Claude: an invoice drafted then sent, late payers listed, your Urssaf return previewed before it goes out. A freelancer's view, in plain words."
+      },
+      "examples": [
+        {
+          "fr": "Quelles factures sont en retard de paiement ?",
+          "en": "Which invoices are overdue?"
+        },
+        {
+          "fr": "Prépare une facture pour Dupont : deux jours de conseil. Laisse-la en brouillon.",
+          "en": "Draft an invoice for Dupont: two days of consulting. Leave it as a draft."
+        },
+        {
+          "fr": "Combien vais-je déclarer à l'Urssaf pour cette période ?",
+          "en": "How much will I declare to Urssaf for this period?"
+        }
+      ],
+      "for": {
+        "fr": "Tu es indépendant en France et tu factures déjà dans Abby.",
+        "en": "You freelance in France and already invoice in Abby."
+      },
+      "not_for": {
+        "fr": "Tu restes sur l'offre gratuite : l'accès par un assistant n'y est pas inclus.",
+        "en": "You stay on the free plan: access through an assistant is not included."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Un aperçu avant de finaliser",
+            "en": "A preview before finalising"
+          },
+          "icon": "confirm",
+          "fr": "Abby montre d'abord le client et le montant. Le document ne prend son numéro qu'après ton accord.",
+          "en": "Abby first shows the client and the amount. The document only gets its number once you agree."
+        },
+        {
+          "title": {
+            "fr": "L'Urssaf en deux temps",
+            "en": "Urssaf in two steps"
+          },
+          "icon": "confirm",
+          "fr": "Sans ton feu vert, la déclaration reste un aperçu. Rien n'est transmis.",
+          "en": "Without your go-ahead, the return stays a preview. Nothing is filed."
+        },
+        {
+          "title": {
+            "fr": "Lecture et écriture séparées",
+            "en": "Reading and writing kept apart"
+          },
+          "icon": "limit",
+          "fr": "Les droits sont découpés par domaine : facturation, catalogue, clients, déclarations.",
+          "en": "Rights are split by area: invoicing, catalogue, clients, returns."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Il faut l'offre Plus ou Premium. L'offre Plus s'appelait Pro.",
+          "en": "You need the Plus or Premium plan. Plus used to be called Pro."
+        },
+        "advanced": {
+          "fr": "Si l'essai est terminé, l'assistant reçoit un refus avec un lien pour souscrire. Se reconnecter n'y change rien.",
+          "en": "Once the trial is over, the assistant gets a refusal with a link to subscribe. Reconnecting changes nothing."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Montre-moi mes dix dernières factures.",
+            "en": "Show me my last ten invoices."
+          },
+          {
+            "fr": "Quels devis attendent encore une réponse ?",
+            "en": "Which quotes are still waiting for an answer?"
+          },
+          {
+            "fr": "Estime mes cotisations pour la période en cours.",
+            "en": "Estimate my contributions for the current period."
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée un brouillon de devis de test pour un client existant. Ne le finalise pas.",
+            "en": "Create a test quote draft for an existing client. Do not finalise it."
+          },
+          "check": {
+            "fr": "Ouvre Abby : le devis est en brouillon, sans numéro.",
+            "en": "Open Abby: the quote is a draft, with no number."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "L'assistant dit que ton offre ne convient pas ? L'accès commence à l'offre Plus, encore nommée Pro dans ce message.",
+          "en": "The assistant says your plan does not qualify? Access starts with Plus, still called Pro in that message."
+        },
+        {
+          "fr": "Une action est refusée ? Le droit correspondant n'a pas été accordé : reconnecte Abby et accepte-le.",
+          "en": "An action is refused? The matching right was not granted: reconnect Abby and accept it."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://api.abby.fr/mcp. Connexion par OAuth.",
+          "en": "Server address: https://api.abby.fr/mcp. Sign-in by OAuth."
+        },
+        {
+          "fr": "Les montants sont échangés en centimes, sauf l'estimation Urssaf, en euros.",
+          "en": "Amounts travel in cents, except the Urssaf estimate, in euros."
+        },
+        {
+          "fr": "Une clé API Abby est aussi acceptée, mais elle donne accès à tous les outils.",
+          "en": "An Abby API key also works, but it opens every tool."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth",
+        "key"
+      ],
+      "access": "read_write",
+      "plan": "specific",
+      "plan_note": {
+        "fr": "Offres Plus et Premium, d'après la documentation et la page tarifs d'Abby (lues le 26 décembre 2026).",
+        "en": "Plus and Premium plans, per Abby's documentation and pricing page (read on 26 December 2026)."
+      },
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire factures, devis, clients, catalogue et estimation Urssaf",
+          "en": "Read invoices, quotes, clients, catalogue and the Urssaf estimate"
+        },
+        {
+          "kind": "write",
+          "fr": "Préparer, corriger et finaliser devis, factures, acomptes et avoirs",
+          "en": "Draft, edit and finalise quotes, invoices, deposits and credit notes"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer pour de bon un produit, ou un client sans facture",
+          "en": "Permanently delete a product, or a client with no invoice"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer une facture par e-mail, transmettre ta déclaration à l'Urssaf",
+          "en": "Send an invoice by email, file your return with Urssaf"
+        },
+        {
+          "kind": "pay",
+          "fr": "Payer tes cotisations Urssaf, si tu le demandes",
+          "en": "Pay your Urssaf contributions, if you ask"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "lire tes factures, tes clients et tes estimations",
+            "en": "read your invoices, clients and estimates"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "préparer un devis, finaliser une facture",
+            "en": "draft a quote, finalise an invoice"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "supprimer un produit de ton catalogue",
+            "en": "delete a product from your catalogue"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "envoyer une facture à ton client, déclarer ton chiffre d'affaires",
+            "en": "send an invoice to your client, declare your turnover"
+          }
+        },
+        {
+          "kind": "pay",
+          "examples": {
+            "fr": "régler tes cotisations par prélèvement",
+            "en": "settle your contributions by direct debit"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Ajoute Abby à la configuration de Claude sur ordinateur, avec l'adresse du serveur. Claude ouvre ensuite la page d'autorisation d'Abby.",
+            "en": "Add Abby to Claude's desktop configuration, with the server address. Claude then opens Abby's authorization page."
+          }
+        },
+        {
+          "client": "cursor",
+          "type": "config",
+          "value": "{\"mcpServers\": {\"abby\": {\"url\": \"https://api.abby.fr/mcp\"}}}"
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://api.abby.fr/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "cursor"
+      ],
+      "docs_url": "https://docs.abby.fr/mcp/demarrer",
+      "sources": [
+        {
+          "label": "Abby — démarrer avec le MCP",
+          "url": "https://docs.abby.fr/mcp/demarrer"
+        },
+        {
+          "label": "Abby — outils de facturation",
+          "url": "https://docs.abby.fr/mcp/facturation"
+        },
+        {
+          "label": "Abby — outils clients",
+          "url": "https://docs.abby.fr/mcp/clients"
+        },
+        {
+          "label": "Abby — outils du catalogue",
+          "url": "https://docs.abby.fr/mcp/catalogue"
+        },
+        {
+          "label": "Abby — déclarations Urssaf",
+          "url": "https://docs.abby.fr/mcp/declarations-urssaf"
+        },
+        {
+          "label": "Abby — page tarifs",
+          "url": "https://abby.fr/tarifs"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tu es indépendant et tout passe par Abby ? Branche-le. C'est le seul de nos serveurs français qui va jusqu'à la déclaration Urssaf.",
+          "en": "You freelance and everything goes through Abby? Plug it in. It is the only French server we list that goes all the way to the Urssaf return.",
+          "source": "https://docs.abby.fr/mcp/declarations-urssaf"
+        },
+        "intro": {
+          "fr": "La facture, on la fait. C'est la suite qu'on repousse : relancer, déclarer, payer. Ici, l'assistant peut aller au bout. C'est pratique, et c'est pour ça qu'il faut lire chaque aperçu.",
+          "en": "Invoices get done. It is what follows that we put off: chasing, declaring, paying. Here the assistant can go all the way. That is handy, and it is why every preview deserves a read."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "La facture de fin de mission",
+              "en": "The end-of-project invoice"
+            },
+            "ask": {
+              "fr": "Crée une facture pour Dupont, deux jours de conseil au tarif de mon catalogue. Montre-moi l'aperçu avant de la finaliser.",
+              "en": "Create an invoice for Dupont, two days of consulting at my catalogue rate. Show me the preview before finalising it."
+            },
+            "gain": {
+              "fr": "Ta facture prête, contrôlée par toi.",
+              "en": "Your invoice ready, checked by you."
+            },
+            "source": "https://docs.abby.fr/mcp/flux-de-travail",
+            "icon": "invoice"
+          },
+          {
+            "title": {
+              "fr": "Les retards de paiement",
+              "en": "Late payments"
+            },
+            "ask": {
+              "fr": "Liste mes factures en retard, avec le client et le reste à payer.",
+              "en": "List my overdue invoices, with the client and the amount left to pay."
+            },
+            "gain": {
+              "fr": "Tes relances à faire, en une liste.",
+              "en": "Your follow-ups, in one list."
+            },
+            "source": "https://docs.abby.fr/mcp/facturation",
+            "icon": "unpaid"
+          },
+          {
+            "title": {
+              "fr": "Le point Urssaf",
+              "en": "The Urssaf check"
+            },
+            "ask": {
+              "fr": "Montre-moi mon chiffre d'affaires et mes cotisations estimées pour la période en cours. Ne déclare rien.",
+              "en": "Show me my turnover and estimated contributions for the current period. Do not file anything."
+            },
+            "gain": {
+              "fr": "Le montant à prévoir, avant l'échéance.",
+              "en": "The amount to set aside, before it is due."
+            },
+            "source": "https://docs.abby.fr/mcp/declarations-urssaf",
+            "icon": "calendar"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Précise « en brouillon »",
+              "en": "Say “as a draft”"
+            },
+            "source": "https://docs.abby.fr/mcp/facturation",
+            "icon": "draft",
+            "fr": "Tant qu'un document est en brouillon, tu peux encore changer ses lignes. Une fois finalisé, non.",
+            "en": "While a document is a draft, you can still change its lines. Once finalised, you cannot."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Il a annulé une facture trop vite ?",
+              "en": "It cancelled an invoice too fast?"
+            },
+            "fr": "L'annulation n'a pas d'aperçu. Elle crée un avoir tout de suite et ne se défait pas.",
+            "en": "Cancelling has no preview. It creates a credit note at once and cannot be undone.",
+            "workaround": {
+              "fr": "Demande d'abord le numéro et le montant de la facture visée.",
+              "en": "First ask for the number and amount of the invoice concerned."
+            },
+            "source": "https://docs.abby.fr/mcp/flux-de-travail",
+            "community": false,
+            "icon": "blocked"
+          },
+          {
+            "title": {
+              "fr": "Le montant Urssaf te semble faux ?",
+              "en": "The Urssaf amount looks wrong?"
+            },
+            "fr": "L'assistant déclare le chiffre estimé par Abby. Tu ne peux pas lui en dicter un autre.",
+            "en": "The assistant files the figure Abby estimates. You cannot dictate another one.",
+            "workaround": {
+              "fr": "Corrige d'abord tes recettes dans Abby, puis redemande l'aperçu.",
+              "en": "Fix your income in Abby first, then ask for the preview again."
+            },
+            "source": "https://docs.abby.fr/mcp/declarations-urssaf",
+            "community": false,
+            "icon": "amount"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Abby — flux de travail",
+            "url": "https://docs.abby.fr/mcp/flux-de-travail"
+          },
+          {
+            "label": "Abby — outils de facturation",
+            "url": "https://docs.abby.fr/mcp/facturation"
+          },
+          {
+            "label": "Abby — déclarations Urssaf",
+            "url": "https://docs.abby.fr/mcp/declarations-urssaf"
+          }
+        ]
+      },
+      "host_name": "Abby"
+    },
+    {
       "slug": "ahrefs-mcp",
       "name": "Ahrefs MCP",
       "publisher": "Ahrefs",
@@ -1054,6 +1446,385 @@
         }
       ],
       "host_name": "Airtable"
+    },
+    {
+      "slug": "axonaut-mcp",
+      "name": "Axonaut MCP",
+      "publisher": "Axonaut",
+      "official": true,
+      "host_tool": "axonaut",
+      "category": "finance",
+      "summary": {
+        "fr": "Le serveur officiel d'Axonaut ouvre toute ta gestion à ton assistant : clients, devis, factures, dépenses, projets et tickets. Il crée et modifie, mais ne supprime rien. Le connecteur, c'est le lien entre ton assistant et Axonaut.",
+        "en": "Axonaut's official server opens your whole back office to your assistant: clients, quotes, invoices, expenses, projects and tickets. It creates and edits but deletes nothing. The connector is the link between your assistant and Axonaut."
+      },
+      "card": {
+        "fr": "Devis, impayés, tickets : demande, il cherche.",
+        "en": "Quotes, unpaid bills, tickets: just ask."
+      },
+      "meta_description": {
+        "fr": "Axonaut dans Claude, ChatGPT ou Mistral : impayés, devis, opportunités et tickets en une demande. Ce qu'il écrit est réel. L'avis d'un freelance.",
+        "en": "Axonaut in Claude, ChatGPT or Mistral: unpaid invoices, quotes, deals and tickets in one request. What it writes is real. A freelancer's plain view."
+      },
+      "examples": [
+        {
+          "fr": "Liste les factures impayées de plus de trente jours.",
+          "en": "List the invoices unpaid for more than thirty days."
+        },
+        {
+          "fr": "Quels clients n'ont pas commandé depuis six mois ?",
+          "en": "Which clients have not ordered in six months?"
+        },
+        {
+          "fr": "Crée une tâche de relance pour Dupont demain matin.",
+          "en": "Create a follow-up task for Dupont tomorrow morning."
+        }
+      ],
+      "for": {
+        "fr": "Tu gères déjà clients, devis et factures dans Axonaut, seul ou en petite équipe.",
+        "en": "You already run clients, quotes and invoices in Axonaut, alone or in a small team."
+      },
+      "not_for": {
+        "fr": "Tu veux que tout reste en brouillon : une création validée est réelle dans ton compte.",
+        "en": "You want everything to stay a draft: an approved creation is real in your account."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Aucune suppression",
+            "en": "No deletion"
+          },
+          "icon": "limit",
+          "fr": "L'assistant peut lire, créer et modifier. Supprimer se fait seulement dans Axonaut.",
+          "en": "The assistant can read, create and edit. Deleting only happens in Axonaut."
+        },
+        {
+          "title": {
+            "fr": "Les droits de ta clé",
+            "en": "Your key's rights"
+          },
+          "icon": "account",
+          "fr": "Il agit avec les droits de la personne dont la clé d'accès a été collée.",
+          "en": "It acts with the rights of the person whose access key was pasted."
+        },
+        {
+          "title": {
+            "fr": "Tu vois avant l'écriture",
+            "en": "You see before it writes"
+          },
+          "icon": "confirm",
+          "fr": "Claude affiche ce qu'il va envoyer. Tu valides, tu corriges ou tu refuses.",
+          "en": "Claude shows what it is about to send. You approve, fix or refuse."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Axonaut l'inclut dans son abonnement, sans supplément annoncé.",
+          "en": "Axonaut includes it in its subscription, with no announced extra."
+        },
+        "advanced": {
+          "fr": "Côté assistant, l'offre gratuite de Claude suffit pour essayer. ChatGPT demande un abonnement payant.",
+          "en": "On the assistant side, Claude's free plan is enough to try. ChatGPT requires a paid subscription."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Combien de factures impayées ai-je dans Axonaut ?",
+            "en": "How many unpaid invoices do I have in Axonaut?"
+          },
+          {
+            "fr": "Liste les devis créés le mois dernier.",
+            "en": "List the quotes created last month."
+          },
+          {
+            "fr": "Résume-moi les tickets ouverts les plus urgents.",
+            "en": "Sum up the most urgent open tickets."
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée une tâche de test pour demain, à mon nom.",
+            "en": "Create a test task for tomorrow, in my name."
+          },
+          "check": {
+            "fr": "Ouvre Axonaut : la tâche est dans ta liste. Supprime-la toi-même, l'assistant ne le peut pas.",
+            "en": "Open Axonaut: the task is in your list. Delete it yourself, the assistant cannot."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Tes identifiants Axonaut sont refusés ? La page de connexion demande un compte à part : crée-le la première fois.",
+          "en": "Your Axonaut login is refused? The sign-in page needs a separate account: create it the first time."
+        },
+        {
+          "fr": "Tu ne trouves pas ta clé d'accès ? Demande à l'administrateur la permission « API ».",
+          "en": "You cannot find your access key? Ask the administrator for the “API” permission."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.axonaut.com/mcp. Connexion par OAuth, puis clé API v2 collée une seule fois.",
+          "en": "Server address: https://mcp.axonaut.com/mcp. Sign-in by OAuth, then the API v2 key pasted once."
+        },
+        {
+          "fr": "Hébergement annoncé à Paris, sans transit hors de l'Union européenne.",
+          "en": "Hosting announced in Paris, with no transit outside the European Union."
+        },
+        {
+          "fr": "Pour Mistral, le connecteur se crée dans Studio, puis s'utilise dans Vibe.",
+          "en": "For Mistral, the connector is created in Studio, then used in Vibe."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth",
+        "key"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "plan_note": {
+        "fr": "Inclus dans l'abonnement, d'après la page tarifs d'Axonaut (lue le 26 décembre 2026).",
+        "en": "Included in the subscription, per Axonaut's pricing page (read on 26 December 2026)."
+      },
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire clients, devis, factures, dépenses, projets, temps passés et tickets",
+          "en": "Read clients, quotes, invoices, expenses, projects, time and tickets"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer devis, factures, dépenses et tâches ; noter un paiement reçu",
+          "en": "Create quotes, invoices, expenses and tasks; record a payment received"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer un e-mail préparé dans Axonaut ; programmer des factures récurrentes envoyées seules",
+          "en": "Send an email prepared in Axonaut; schedule recurring invoices that send themselves"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "lire tes factures, tes clients et tes opportunités",
+            "en": "read your invoices, clients and deals"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer un devis, noter un règlement, clore un ticket",
+            "en": "create a quote, record a payment, close a ticket"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "envoyer un e-mail à un client depuis Axonaut",
+            "en": "send a client an email from Axonaut"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "no_delete"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans les réglages de Claude, ajoute un connecteur personnalisé nommé Axonaut avec l'adresse du serveur. Crée le compte demandé, colle ta clé Axonaut, puis autorise claude.ai.",
+            "en": "In Claude's settings, add a custom connector named Axonaut with the server address. Create the account it asks for, paste your Axonaut key, then authorize claude.ai."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Dans les plugins de ChatGPT, ajoute un serveur personnalisé nommé Axonaut avec la même adresse. Colle ta clé, puis autorise chatgpt.com.",
+            "en": "In ChatGPT's plugins, add a custom server named Axonaut with the same address. Paste your key, then authorize chatgpt.com."
+          }
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.axonaut.com/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "Mistral Vibe"
+      ],
+      "docs_url": "https://docs.mcp.axonaut.com/fr/",
+      "sources": [
+        {
+          "label": "Axonaut — serveur MCP",
+          "url": "https://axonaut.com/fonctionnalites/api/mcp"
+        },
+        {
+          "label": "Axonaut — documentation du MCP",
+          "url": "https://docs.mcp.axonaut.com/fr/"
+        },
+        {
+          "label": "Axonaut — catalogue des outils",
+          "url": "https://docs.mcp.axonaut.com/fr/clients/catalogue-outils/"
+        },
+        {
+          "label": "Axonaut — tutoriel Claude",
+          "url": "https://axonaut.com/aide/connectez-axonaut/connecter-axonaut-et-claude-tutoriel-mcp"
+        },
+        {
+          "label": "Axonaut — page tarifs",
+          "url": "https://axonaut.com/tarifs"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Toute ta gestion est dans Axonaut ? Branche-le : c'est le plus large de nos serveurs français. Relis chaque création, car elle est réelle.",
+          "en": "Is your whole back office in Axonaut? Plug it in: it is the broadest French server we list. Read every creation, because it is real.",
+          "source": "https://axonaut.com/fonctionnalites/api/mcp"
+        },
+        "intro": {
+          "fr": "Un logiciel de gestion, c'est vingt menus pour une question simple. Ici, tu poses la question et l'assistant fouille à ta place. Garde un œil sur ce qu'il écrit : il ne sait pas effacer ses erreurs.",
+          "en": "Management software means twenty menus for one simple question. Here you ask, and the assistant digs for you. Keep an eye on what it writes: it cannot erase its own mistakes."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Les impayés du mois",
+              "en": "This month's unpaid bills"
+            },
+            "ask": {
+              "fr": "Dans Axonaut, liste les factures impayées de plus de trente jours et rédige une relance pour chaque client.",
+              "en": "In Axonaut, list the invoices unpaid for over thirty days and write a follow-up for each client."
+            },
+            "gain": {
+              "fr": "Tes relances prêtes à partir.",
+              "en": "Follow-ups ready to go."
+            },
+            "source": "https://axonaut.com/fonctionnalites/api/mcp",
+            "icon": "unpaid"
+          },
+          {
+            "title": {
+              "fr": "Le client qui dort",
+              "en": "The dormant client"
+            },
+            "ask": {
+              "fr": "Quels clients n'ont rien commandé depuis six mois ? Donne-moi leur dernier devis.",
+              "en": "Which clients have ordered nothing for six months? Give me their latest quote."
+            },
+            "gain": {
+              "fr": "Une liste de clients à rappeler.",
+              "en": "A list of clients to call back."
+            },
+            "source": "https://axonaut.com/fonctionnalites/api/mcp",
+            "icon": "search"
+          },
+          {
+            "title": {
+              "fr": "Le devis à préparer",
+              "en": "The quote to prepare"
+            },
+            "ask": {
+              "fr": "Crée un devis pour Atelier Moreau : trois jours de conseil. Montre-moi les lignes avant de valider.",
+              "en": "Create a quote for Atelier Moreau: three days of consulting. Show me the lines before you confirm."
+            },
+            "gain": {
+              "fr": "Un devis créé sans ouvrir de menu.",
+              "en": "A quote created without opening a menu."
+            },
+            "source": "https://docs.mcp.axonaut.com/fr/clients/catalogue-outils/",
+            "icon": "invoice"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Nomme Axonaut",
+              "en": "Name Axonaut"
+            },
+            "source": "https://axonaut.com/fonctionnalites/api/mcp",
+            "icon": "brief",
+            "fr": "En début de conversation, cite Axonaut. L'assistant pense alors à consulter ton compte.",
+            "en": "At the start of a chat, mention Axonaut. The assistant then remembers to check your account."
+          },
+          {
+            "title": {
+              "fr": "Réduis la liste",
+              "en": "Narrow the list"
+            },
+            "source": "https://axonaut.com/fonctionnalites/api/mcp",
+            "icon": "limit",
+            "fr": "ChatGPT gère moins bien les longues réponses. Donne une période, ou demande la suite.",
+            "en": "ChatGPT copes less well with long answers. Give a period, or ask for the next part."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Il a créé une fausse facture ?",
+              "en": "It created a wrong invoice?"
+            },
+            "fr": "Une création validée est enregistrée pour de bon. L'assistant ne peut pas la supprimer.",
+            "en": "An approved creation is saved for good. The assistant cannot delete it.",
+            "workaround": {
+              "fr": "Vérifie le montant et la date avant de valider. Corrige ensuite dans Axonaut.",
+              "en": "Check the amount and date before approving. Then fix it in Axonaut."
+            },
+            "source": "https://axonaut.com/fonctionnalites/api/mcp",
+            "community": false,
+            "icon": "amount"
+          },
+          {
+            "title": {
+              "fr": "Une facture partirait toute seule ?",
+              "en": "Could an invoice go out by itself?"
+            },
+            "fr": "Oui, si tu lui fais créer une facturation récurrente réglée sur l'envoi automatique.",
+            "en": "Yes, if you have it create recurring billing set to send automatically.",
+            "workaround": {
+              "fr": "Demande « générer sans envoyer », puis relis le réglage dans Axonaut.",
+              "en": "Ask it to “generate without sending”, then check the setting in Axonaut."
+            },
+            "source": "https://docs.mcp.axonaut.com/fr/clients/catalogue-outils/",
+            "community": false,
+            "icon": "mail"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Axonaut — serveur MCP",
+            "url": "https://axonaut.com/fonctionnalites/api/mcp"
+          },
+          {
+            "label": "Axonaut — catalogue des outils",
+            "url": "https://docs.mcp.axonaut.com/fr/clients/catalogue-outils/"
+          }
+        ]
+      },
+      "host_name": "Axonaut"
     },
     {
       "slug": "brevo-mcp",
@@ -9837,6 +10608,852 @@
         "en": "Included from the Basic plan, per Qonto's pricing page (read on 3 December 2026)."
       },
       "host_name": "Qonto"
+    },
+    {
+      "slug": "sellsy-mcp",
+      "name": "Sellsy MCP",
+      "publisher": "Sellsy",
+      "official": true,
+      "host_tool": "sellsy",
+      "category": "crm",
+      "summary": {
+        "fr": "Le serveur officiel de Sellsy ouvre ton suivi commercial à ton assistant : clients, opportunités, devis et factures en retard. Il crée des fiches et des devis en brouillon, sans toucher à l'existant. Le connecteur, c'est le lien entre ton assistant et Sellsy.",
+        "en": "Sellsy's official server opens your sales tracking to your assistant: clients, deals, quotes and overdue invoices. It creates records and draft quotes, without touching what exists. The connector is the link between your assistant and Sellsy."
+      },
+      "card": {
+        "fr": "Ton rendez-vous client préparé en une demande.",
+        "en": "Your client meeting prepared in one request."
+      },
+      "meta_description": {
+        "fr": "Sellsy dans Claude, ChatGPT ou Mistral : rendez-vous préparé, devis en brouillon, factures en retard. Rien d'existant n'est modifié. Notre avis.",
+        "en": "Sellsy in Claude, ChatGPT or Mistral: meetings prepared, quotes drafted, overdue invoices listed. Nothing existing is changed. Our plain-words view."
+      },
+      "examples": [
+        {
+          "fr": "Prépare mon rendez-vous avec la société Dupont.",
+          "en": "Prepare my meeting with Dupont."
+        },
+        {
+          "fr": "Quelles factures sont en retard de paiement ?",
+          "en": "Which invoices are overdue?"
+        },
+        {
+          "fr": "Fais un devis de trois jours de conseil pour Dupont.",
+          "en": "Make a quote for three days of consulting for Dupont."
+        }
+      ],
+      "for": {
+        "fr": "Tu suis tes prospects et tes devis dans Sellsy, et tu prépares souvent des rendez-vous.",
+        "en": "You track leads and quotes in Sellsy, and often prepare meetings."
+      },
+      "not_for": {
+        "fr": "Tu veux corriger une fiche ou créer une facture : ça se fait encore dans Sellsy.",
+        "en": "You want to fix a record or create an invoice: that still happens in Sellsy."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Fermé par défaut",
+            "en": "Off by default"
+          },
+          "icon": "admin",
+          "fr": "Un administrateur Sellsy doit ouvrir l'accès, profil par profil.",
+          "en": "A Sellsy administrator must open access, profile by profile."
+        },
+        {
+          "title": {
+            "fr": "Un récapitulatif d'abord",
+            "en": "A summary first"
+          },
+          "icon": "confirm",
+          "fr": "L'assistant montre ce qu'il va créer. Rien n'est enregistré avant ton accord.",
+          "en": "The assistant shows what it will create. Nothing is saved before you agree."
+        },
+        {
+          "title": {
+            "fr": "L'existant ne bouge pas",
+            "en": "What exists stays put"
+          },
+          "icon": "limit",
+          "fr": "Il ajoute des éléments, mais n'en modifie et n'en supprime aucun.",
+          "en": "It adds items, but edits and deletes none."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Il faut l'offre Evolution ou Elite de Sellsy.",
+          "en": "You need Sellsy's Evolution or Elite plan."
+        },
+        "advanced": {
+          "fr": "Sellsy annonce une version bêta : des frais pourraient s'ajouter plus tard. Sur ChatGPT, l'offre Plus ne suffit pas, et Pro donne la lecture seule.",
+          "en": "Sellsy calls it a beta: fees may be added later. On ChatGPT, Plus is not enough, and Pro gives read-only access."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Où en est ma dernière opportunité ?",
+            "en": "Where does my latest deal stand?"
+          },
+          {
+            "fr": "Combien de devis attendent une réponse ?",
+            "en": "How many quotes are waiting for an answer?"
+          },
+          {
+            "fr": "Qui sont mes contacts chez Dupont ?",
+            "en": "Who are my contacts at Dupont?"
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée une tâche de test rattachée à un client existant.",
+            "en": "Create a test task attached to an existing client."
+          },
+          "check": {
+            "fr": "Suis le lien que donne l'assistant : la tâche est sur la fiche du client.",
+            "en": "Follow the link the assistant gives you: the task is on the client's record."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "L'accès t'est refusé ? Il est fermé par défaut : demande à ton administrateur de l'ouvrir pour ton profil.",
+          "en": "Access is denied? It is off by default: ask your administrator to open it for your profile."
+        },
+        {
+          "fr": "Tu as deux comptes Sellsy ? Claude n'en relie qu'un à la fois : déconnecte, puis reconnecte l'autre.",
+          "en": "You have two Sellsy accounts? Claude links one at a time: disconnect, then reconnect the other."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.sellsy.com/mcp. Connexion par OAuth, avec tes identifiants Sellsy.",
+          "en": "Server address: https://mcp.sellsy.com/mcp. Sign-in by OAuth, with your Sellsy login."
+        },
+        {
+          "fr": "Un récapitulatif de création reste valable environ dix minutes, puis il est refait.",
+          "en": "A creation summary stays valid for about ten minutes, then it is prepared again."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "status": "beta",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "specific",
+      "plan_note": {
+        "fr": "Offres Evolution et Elite, d'après la page de l'intégration Sellsy (lue le 26 décembre 2026).",
+        "en": "Evolution and Elite plans, per Sellsy's integration page (read on 26 December 2026)."
+      },
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire clients, contacts, opportunités, devis, factures et catalogue",
+          "en": "Read clients, contacts, deals, quotes, invoices and catalogue"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer clients, contacts, opportunités, devis en brouillon, tâches et rendez-vous",
+          "en": "Create clients, contacts, deals, draft quotes, tasks and meetings"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "lire la fiche d'un client et ses factures en retard",
+            "en": "read a client's record and overdue invoices"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "ajouter un prospect, préparer un devis en brouillon",
+            "en": "add a lead, prepare a draft quote"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "gemini",
+          "how": "url"
+        },
+        {
+          "assistant": "copilot",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "admin_controls",
+        "no_delete"
+      ],
+      "tools": [
+        {
+          "name": "get_third_summary",
+          "kind": "read",
+          "fr": "Fiche complète d'un client ou d'un prospect",
+          "en": "Full record of a client or lead"
+        },
+        {
+          "name": "get_opportunity_summary",
+          "kind": "read",
+          "fr": "Fiche complète d'une opportunité",
+          "en": "Full record of a deal"
+        },
+        {
+          "name": "search_thirds",
+          "kind": "read",
+          "fr": "Liste des sociétés et particuliers",
+          "en": "List of companies and individuals"
+        },
+        {
+          "name": "search_contacts",
+          "kind": "read",
+          "fr": "Liste des contacts",
+          "en": "List of contacts"
+        },
+        {
+          "name": "search_opportunities",
+          "kind": "read",
+          "fr": "Liste des opportunités",
+          "en": "List of deals"
+        },
+        {
+          "name": "search_estimates",
+          "kind": "read",
+          "fr": "Liste des devis et totaux par statut",
+          "en": "List of quotes and totals by status"
+        },
+        {
+          "name": "search_invoices",
+          "kind": "read",
+          "fr": "Liste des factures et reste à encaisser",
+          "en": "List of invoices and amounts due"
+        },
+        {
+          "name": "search_items",
+          "kind": "read",
+          "fr": "Articles du catalogue",
+          "en": "Catalogue items"
+        },
+        {
+          "name": "find_any_record",
+          "kind": "read",
+          "fr": "Recherche par une partie du nom",
+          "en": "Search by part of a name"
+        },
+        {
+          "name": "search_staff",
+          "kind": "read",
+          "fr": "Recherche d'un collaborateur",
+          "en": "Search for a team member"
+        },
+        {
+          "name": "prepare_company",
+          "kind": "read",
+          "fr": "Prépare une société, sans l'enregistrer",
+          "en": "Prepares a company, without saving it"
+        },
+        {
+          "name": "prepare_contact",
+          "kind": "read",
+          "fr": "Prépare un contact, sans l'enregistrer",
+          "en": "Prepares a contact, without saving it"
+        },
+        {
+          "name": "prepare_opportunity",
+          "kind": "read",
+          "fr": "Prépare une opportunité, sans l'enregistrer",
+          "en": "Prepares a deal, without saving it"
+        },
+        {
+          "name": "prepare_estimate",
+          "kind": "read",
+          "fr": "Prépare un devis, sans l'enregistrer",
+          "en": "Prepares a quote, without saving it"
+        },
+        {
+          "name": "prepare_task",
+          "kind": "read",
+          "fr": "Prépare une tâche, sans l'enregistrer",
+          "en": "Prepares a task, without saving it"
+        },
+        {
+          "name": "prepare_event",
+          "kind": "read",
+          "fr": "Prépare un rendez-vous, sans l'enregistrer",
+          "en": "Prepares a meeting, without saving it"
+        },
+        {
+          "name": "prepare_phonecall",
+          "kind": "read",
+          "fr": "Prépare un appel, sans l'enregistrer",
+          "en": "Prepares a call, without saving it"
+        },
+        {
+          "name": "prepare_comment",
+          "kind": "read",
+          "fr": "Prépare un commentaire, sans l'enregistrer",
+          "en": "Prepares a comment, without saving it"
+        },
+        {
+          "name": "write",
+          "kind": "write",
+          "fr": "Enregistre l'élément préparé, après ton accord",
+          "en": "Saves the prepared item, once you agree"
+        }
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Ouvre Sellsy dans l'annuaire des connecteurs de Claude, clique sur Connecter, puis choisis ton compte Sellsy et valide les droits.",
+            "en": "Open Sellsy in Claude's connector directory, click Connect, then pick your Sellsy account and approve the rights."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Sur ordinateur, dans les plugins de ChatGPT, ajoute un serveur personnalisé nommé Sellsy avec l'adresse du serveur.",
+            "en": "On a computer, in ChatGPT's plugins, add a custom server named Sellsy with the server address."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude mcp add --transport http sellsy https://mcp.sellsy.com/mcp"
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.sellsy.com/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "claude-code",
+        "Mistral Vibe",
+        "Gemini Enterprise",
+        "Copilot Studio"
+      ],
+      "docs_url": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot",
+      "sources": [
+        {
+          "label": "Sellsy — connecter Sellsy à un assistant IA",
+          "url": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot"
+        },
+        {
+          "label": "Sellsy — gérer les accès au connecteur",
+          "url": "https://help.sellsy.com/fr/articles/18972876-gerer-les-acces-au-connecteur-mcp-sellsy"
+        },
+        {
+          "label": "Sellsy — intégration Claude et offres",
+          "url": "https://go.sellsy.com/applications/claude"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tu vends avec Sellsy et tu enchaînes les rendez-vous ? Branche-le pour les préparer. Il ajoute, mais n'abîme rien.",
+          "en": "You sell with Sellsy and run from meeting to meeting? Plug it in to prepare them. It adds, but breaks nothing.",
+          "source": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot"
+        },
+        "intro": {
+          "fr": "Cinq minutes avant un rendez-vous, on cherche toujours les mêmes choses. Le dernier échange, le devis, le retard de paiement. L'assistant te les réunit. Et comme il ne modifie rien, l'essai est sans grand risque.",
+          "en": "Five minutes before a meeting, we always hunt for the same things: the last exchange, the quote, the late payment. The assistant gathers them. And since it edits nothing, trying it carries little risk."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Avant le rendez-vous",
+              "en": "Before the meeting"
+            },
+            "ask": {
+              "fr": "Prépare mon rendez-vous avec Dupont : contacts, devis en cours, derniers échanges, factures en retard.",
+              "en": "Prepare my meeting with Dupont: contacts, open quotes, latest exchanges, overdue invoices."
+            },
+            "gain": {
+              "fr": "Tout le dossier client, en une réponse.",
+              "en": "The whole client file, in one answer."
+            },
+            "source": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot",
+            "icon": "meeting"
+          },
+          {
+            "title": {
+              "fr": "Le devis à chaud",
+              "en": "The quote while it is fresh"
+            },
+            "ask": {
+              "fr": "Fais un devis de trois jours de conseil pour Dupont, avec les articles de mon catalogue.",
+              "en": "Make a quote for three days of consulting for Dupont, using my catalogue items."
+            },
+            "gain": {
+              "fr": "Un brouillon prêt à relire dans Sellsy.",
+              "en": "A draft ready to review in Sellsy."
+            },
+            "source": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot",
+            "icon": "invoice"
+          },
+          {
+            "title": {
+              "fr": "La relance à ne pas oublier",
+              "en": "The follow-up not to forget"
+            },
+            "ask": {
+              "fr": "Rappelle-moi de relancer Dupont vendredi, sur sa fiche client.",
+              "en": "Remind me to follow up with Dupont on Friday, on their client record."
+            },
+            "gain": {
+              "fr": "Une tâche au bon endroit.",
+              "en": "A task in the right place."
+            },
+            "source": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot",
+            "icon": "task"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Laisse lire, valide l'écriture",
+              "en": "Let it read, approve writing"
+            },
+            "source": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot",
+            "icon": "approve",
+            "fr": "Autorise librement la lecture et la préparation. Garde la validation pour l'action qui enregistre.",
+            "en": "Allow reading and preparing freely. Keep approval for the action that saves."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Il ne crée pas ta facture ?",
+              "en": "It won't create your invoice?"
+            },
+            "fr": "L'assistant lit tes factures, mais n'en crée pas. Il s'arrête au devis en brouillon.",
+            "en": "The assistant reads your invoices but creates none. It stops at the draft quote.",
+            "workaround": {
+              "fr": "Fais-lui préparer le devis, puis transforme-le en facture dans Sellsy.",
+              "en": "Have it prepare the quote, then turn it into an invoice in Sellsy."
+            },
+            "source": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot",
+            "community": false,
+            "icon": "blocked"
+          },
+          {
+            "title": {
+              "fr": "Le prix pourrait changer ?",
+              "en": "Could the price change?"
+            },
+            "fr": "Sellsy prévient que des frais pourront s'ajouter, car le connecteur est en bêta.",
+            "en": "Sellsy warns that fees may be added, because the connector is in beta.",
+            "workaround": {
+              "fr": "Ne bâtis pas toute ton organisation dessus avant la version définitive.",
+              "en": "Do not build your whole workflow on it before the final version."
+            },
+            "source": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot",
+            "community": false,
+            "icon": "credits"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Sellsy — connecter Sellsy à un assistant IA",
+            "url": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot"
+          },
+          {
+            "label": "Sellsy — gérer les accès au connecteur",
+            "url": "https://help.sellsy.com/fr/articles/18972876-gerer-les-acces-au-connecteur-mcp-sellsy"
+          }
+        ]
+      },
+      "host_name": "Sellsy"
+    },
+    {
+      "slug": "shine-mcp",
+      "name": "Shine MCP",
+      "publisher": "Shine",
+      "official": true,
+      "host_tool": "shine",
+      "category": "finance",
+      "summary": {
+        "fr": "Le serveur officiel de Shine relie Shine Facture à ton assistant : factures, devis, clients, justificatifs et lignes bancaires. Il prépare des brouillons, mais n'envoie rien. Le connecteur, c'est le lien entre ton assistant et Shine.",
+        "en": "Shine's official server links Shine Facture to your assistant: invoices, quotes, clients, receipts and bank lines. It prepares drafts but sends nothing. The connector is the link between your assistant and Shine."
+      },
+      "card": {
+        "fr": "Tes brouillons prêts, rien ne part sans toi.",
+        "en": "Drafts ready, nothing leaves without you."
+      },
+      "meta_description": {
+        "fr": "Shine Facture dans Claude ou ChatGPT : impayés listés, devis en brouillon, justificatifs triés. L'assistant n'envoie rien. L'avis d'un freelance.",
+        "en": "Shine Facture in Claude or ChatGPT: unpaid invoices listed, quotes drafted, receipts sorted. The assistant sends nothing. A freelancer's plain view."
+      },
+      "examples": [
+        {
+          "fr": "Qui me doit de l'argent en ce moment ?",
+          "en": "Who owes me money right now?"
+        },
+        {
+          "fr": "Prépare un brouillon de devis pour Acme : trois jours de conseil.",
+          "en": "Draft a quote for Acme: three days of consulting."
+        },
+        {
+          "fr": "Quelles lignes bancaires restent à rapprocher ?",
+          "en": "Which bank lines are still unmatched?"
+        }
+      ],
+      "for": {
+        "fr": "Tu factures dans Shine Facture et tu veux gagner du temps sur les brouillons et les relances.",
+        "en": "You invoice in Shine Facture and want to save time on drafts and follow-ups."
+      },
+      "not_for": {
+        "fr": "Tu cherches un assistant qui envoie tes factures : ici, l'envoi reste entre tes mains.",
+        "en": "You want an assistant that sends your invoices: here, sending stays in your hands."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Tout reste en brouillon",
+            "en": "Everything stays a draft"
+          },
+          "icon": "confirm",
+          "fr": "Factures, devis et avoirs attendent ta relecture. Tu les valides et les envoies dans Shine.",
+          "en": "Invoices, quotes and credit notes wait for your review. You approve and send them in Shine."
+        },
+        {
+          "title": {
+            "fr": "Tes droits, pas plus",
+            "en": "Your rights, no more"
+          },
+          "icon": "account",
+          "fr": "L'assistant ne voit et ne modifie que ce que ton compte Shine permet.",
+          "en": "The assistant only sees and edits what your Shine account allows."
+        },
+        {
+          "title": {
+            "fr": "Outil par outil",
+            "en": "Tool by tool"
+          },
+          "icon": "limit",
+          "fr": "Dans Claude, tu peux couper les outils de création et ne garder que la lecture.",
+          "en": "In Claude, you can turn off the creation tools and keep reading only."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Il faut l'offre Start ou Plus de Shine Facture. La période d'essai marche aussi.",
+          "en": "You need Shine Facture's Start or Plus plan. The trial period works too."
+        },
+        "advanced": {
+          "fr": "Avec l'offre gratuite, la connexion est refusée. Côté ChatGPT, Shine demande un abonnement payant.",
+          "en": "On the free plan, the connection is refused. For ChatGPT, Shine asks for a paid subscription."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Montre-moi mes factures impayées.",
+            "en": "Show me my unpaid invoices."
+          },
+          {
+            "fr": "Combien de justificatifs restent à traiter ?",
+            "en": "How many receipts are left to process?"
+          },
+          {
+            "fr": "Quels devis ont été acceptés ce mois-ci ?",
+            "en": "Which quotes were accepted this month?"
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée un brouillon de facture de test pour un client existant.",
+            "en": "Create a test invoice draft for an existing client."
+          },
+          "check": {
+            "fr": "Ouvre Shine Facture : la facture est en brouillon et ton client n'a rien reçu.",
+            "en": "Open Shine Facture: the invoice is a draft and your client received nothing."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "L'accès s'arrête d'un coup ? La connexion expire : reconnecte Shine dans les réglages de ton assistant.",
+          "en": "Access stops all of a sudden? The connection expires: reconnect Shine in your assistant's settings."
+        },
+        {
+          "fr": "L'assistant va chercher ailleurs ? Nomme Shine dans ta demande.",
+          "en": "The assistant looks elsewhere? Name Shine in your request."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.invoicing-accounting.shine.co/mcp, sans barre oblique finale.",
+          "en": "Server address: https://mcp.invoicing-accounting.shine.co/mcp, with no trailing slash."
+        },
+        {
+          "fr": "Connexion par OAuth, sans clé. Elle expire au bout de trente jours.",
+          "en": "Sign-in by OAuth, no key. It expires after thirty days."
+        },
+        {
+          "fr": "Shine annonce un second connecteur, en lecture seule, pour le compte pro. Son aide le présente comme à venir.",
+          "en": "Shine announces a second, read-only connector for the business account. Its help page presents it as upcoming."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "status": "beta",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "specific",
+      "plan_note": {
+        "fr": "Offres Start et Plus de Shine Facture, essai compris ; offre gratuite refusée.",
+        "en": "Shine Facture's Start and Plus plans, trial included; free plan refused."
+      },
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire factures, devis, clients, justificatifs, lignes bancaires et écritures",
+          "en": "Read invoices, quotes, clients, receipts, bank lines and entries"
+        },
+        {
+          "kind": "write",
+          "fr": "Préparer des brouillons ; créer et modifier clients, fournisseurs et produits",
+          "en": "Prepare drafts; create and edit clients, suppliers and products"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "lire tes factures, tes clients et tes lignes bancaires",
+            "en": "read your invoices, clients and bank lines"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "préparer un devis en brouillon, corriger une fiche client",
+            "en": "prepare a quote draft, fix a client record"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "no_delete"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Cherche « Shine » dans les plugins de Claude, choisis Shine Invoicing & Accounting, puis Connecter. Sélectionne France et connecte-toi à Shine.",
+            "en": "Search \"Shine\" in Claude's plugins, pick Shine Invoicing & Accounting, then Connect. Select France and sign in to Shine."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Active le mode développeur, ajoute un plugin nommé Shine avec l'adresse du serveur, puis connecte-toi à Shine.",
+            "en": "Turn on developer mode, add a plugin named Shine with the server address, then sign in to Shine."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude mcp add --transport http shine https://mcp.invoicing-accounting.shine.co/mcp"
+        },
+        {
+          "client": "cursor",
+          "type": "config",
+          "value": "{\"mcpServers\": {\"shine\": {\"url\": \"https://mcp.invoicing-accounting.shine.co/mcp\"}}}"
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.invoicing-accounting.shine.co/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "claude-code",
+        "cursor"
+      ],
+      "docs_url": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp",
+      "sources": [
+        {
+          "label": "Shine Facture — documentation technique MCP",
+          "url": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp"
+        },
+        {
+          "label": "Shine Facture — utiliser Shine avec Claude",
+          "url": "https://help.shine.fr/shine-facture/fr/articles/17430566-utiliser-shine-avec-claude-mcp"
+        },
+        {
+          "label": "Shine — page Shine MCP",
+          "url": "https://www.shine.fr/facture-mcp/"
+        },
+        {
+          "label": "Shine — connecteur du compte pro, à venir",
+          "url": "https://help.shine.fr/fr/articles/17452219-utiliser-shine-avec-claude-le-connecteur-mcp"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tu factures avec Shine ? Branche-le sans trop hésiter. L'assistant prépare, et c'est toujours toi qui envoies.",
+          "en": "Do you invoice with Shine? Plug it in without much worry. The assistant prepares, and you are always the one who sends.",
+          "source": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp"
+        },
+        "intro": {
+          "fr": "Confier ses factures à un robot, ça fait hésiter. Shine a choisi la prudence : pas d'envoi, pas de paiement, pas de suppression. Il reste la partie pénible, celle où l'on recopie des lignes.",
+          "en": "Handing your invoices to a robot gives pause. Shine chose caution: no sending, no payment, no deletion. What is left is the tedious part, where you copy lines over."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Le devis après l'appel",
+              "en": "The quote after the call"
+            },
+            "ask": {
+              "fr": "Crée un brouillon de devis pour Acme : trois jours de conseil, au prix de mon produit « Conseil ».",
+              "en": "Create a quote draft for Acme: three days of consulting, at the price of my “Consulting” product."
+            },
+            "gain": {
+              "fr": "Un devis à relire, pas à saisir.",
+              "en": "A quote to review, not to type."
+            },
+            "source": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp",
+            "icon": "invoice"
+          },
+          {
+            "title": {
+              "fr": "Qui n'a pas payé",
+              "en": "Who has not paid"
+            },
+            "ask": {
+              "fr": "Liste mes factures impayées avec le montant restant dû, et rédige un message de relance pour chacune.",
+              "en": "List my unpaid invoices with the amount due, and write a follow-up message for each."
+            },
+            "gain": {
+              "fr": "Tes relances écrites, à envoyer toi-même.",
+              "en": "Your follow-ups written, for you to send."
+            },
+            "source": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp",
+            "icon": "unpaid"
+          },
+          {
+            "title": {
+              "fr": "Les justificatifs en attente",
+              "en": "Receipts waiting"
+            },
+            "ask": {
+              "fr": "Liste les justificatifs non traités et prépare une facture fournisseur en brouillon pour le premier.",
+              "en": "List the unprocessed receipts and prepare a supplier bill draft for the first one."
+            },
+            "gain": {
+              "fr": "La pile de justificatifs qui baisse.",
+              "en": "A shrinking pile of receipts."
+            },
+            "source": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp",
+            "icon": "data"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Commence par la lecture seule",
+              "en": "Start with reading only"
+            },
+            "source": "https://help.shine.fr/shine-facture/fr/articles/17430566-utiliser-shine-avec-claude-mcp",
+            "icon": "settings",
+            "fr": "Coupe les outils de création dans Claude le temps de voir ce que l'assistant comprend de tes comptes.",
+            "en": "Turn off the creation tools in Claude while you see how well the assistant understands your books."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Une fiche client a changé ?",
+              "en": "A client record changed?"
+            },
+            "fr": "Clients, fournisseurs et produits n'ont pas de brouillon. Une modification s'enregistre tout de suite.",
+            "en": "Clients, suppliers and products have no draft stage. An edit is saved right away.",
+            "workaround": {
+              "fr": "Demande à l'assistant de te montrer la modification avant de l'appliquer, puis vérifie dans Shine.",
+              "en": "Ask the assistant to show you the edit before applying it, then check in Shine."
+            },
+            "source": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp",
+            "community": false,
+            "icon": "confirm"
+          },
+          {
+            "title": {
+              "fr": "Tu voulais interroger ton compte pro ?",
+              "en": "You wanted to query your business account?"
+            },
+            "fr": "Ce serveur couvre la facturation et la comptabilité. Le connecteur du compte pro est annoncé, en lecture seule.",
+            "en": "This server covers invoicing and accounting. The business account connector is announced, read-only.",
+            "workaround": {
+              "fr": "Relie ta banque à Shine Facture : l'assistant lira au moins les lignes bancaires.",
+              "en": "Link your bank to Shine Facture: the assistant will at least read the bank lines."
+            },
+            "source": "https://help.shine.fr/fr/articles/17452219-utiliser-shine-avec-claude-le-connecteur-mcp",
+            "community": false,
+            "icon": "limit"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Shine Facture — documentation technique MCP",
+            "url": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp"
+          },
+          {
+            "label": "Shine Facture — utiliser Shine avec Claude",
+            "url": "https://help.shine.fr/shine-facture/fr/articles/17430566-utiliser-shine-avec-claude-mcp"
+          },
+          {
+            "label": "Shine — connecteur du compte pro, à venir",
+            "url": "https://help.shine.fr/fr/articles/17452219-utiliser-shine-avec-claude-le-connecteur-mcp"
+          }
+        ]
+      },
+      "host_name": "Shine"
     },
     {
       "slug": "shopify-mcp",

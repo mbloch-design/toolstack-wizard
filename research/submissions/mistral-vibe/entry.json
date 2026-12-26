@@ -1,0 +1,407 @@
+{
+  "id": "mistral-vibe",
+  "slug": "mistral-vibe",
+  "name": "Mistral Vibe",
+  "category": "ai-general",
+  "shortDescription": "L'assistant IA français de Mistral, anciennement Le Chat : discussion, recherche, documents, tableurs, code et connexion à tes outils, avec des données hébergées en Europe par défaut.",
+  "shortDescriptionEn": "Mistral's French AI assistant, formerly Le Chat: chat, search, documents, spreadsheets, code and links to your tools, with data hosted in Europe by default.",
+  "description": "Mistral Vibe est le nouveau nom de Le Chat, l'assistant de l'éditeur français Mistral. Tu discutes, tu lui confies une tâche en plusieurs étapes, et il peut aller chercher l'information dans Gmail, Notion ou Google Drive. Il demande ton accord avant d'envoyer ou de modifier quelque chose. Les données sont hébergées dans l'Union européenne par défaut, mais tes conversations servent à entraîner les modèles tant que tu ne l'as pas refusé dans les réglages.",
+  "longDescription": "Si tu utilisais Le Chat, tu y es déjà : le compte, l'abonnement et les conversations ont suivi, à la même adresse. Vibe se présente en deux modes. Work sert au quotidien, sur le web et le mobile. Code s'adresse à ceux qui programment, dans le terminal, l'éditeur ou l'application de bureau.\n\nWork peut faire plus que répondre. Tu décris le résultat voulu, il découpe la tâche, cherche dans tes fichiers ou sur le web, puis te rend un document à relire. Les tableurs et les présentations sont réservés aux offres payantes. Les Skills, des consignes réutilisables, évitent de réexpliquer une méthode à chaque fois.\n\nLa connexion à tes outils est ouverte dès l'offre gratuite. Gmail, Google Agenda, Notion, Slack ou Stripe se branchent en quelques clics, et tu peux ajouter le serveur d'un logiciel absent de la liste. Avant d'envoyer, de créer ou de supprimer, Vibe s'arrête et demande ton accord.\n\nLe point fort attendu, c'est l'Europe : l'hébergement s'y fait par défaut. Deux nuances comptent. Certaines fonctions peuvent transférer des données hors de l'Union de façon temporaire. Et l'entraînement sur tes conversations est actif par défaut, sauf pour les grandes entreprises : pense à le couper dans la partie confidentialité.",
+  "longDescriptionEn": "If you used Le Chat, you are already there: account, subscription and conversations moved along, at the same address. Vibe comes in two modes. Work is for everyday tasks, on web and mobile. Code is for people who program, in the terminal, the editor or the desktop app.\n\nWork can do more than answer. You describe the result you want, it splits the task, searches your files or the web, then hands you a document to review. Spreadsheets and slides are reserved for paid plans. Skills, which are reusable instructions, save you from explaining a method every time.\n\nLinks to your tools are open from the free plan. Gmail, Google Calendar, Notion, Slack or Stripe connect in a few clicks, and you can add the server of a product missing from the list. Before it sends, creates or deletes, Vibe stops and asks for your approval.\n\nThe expected strength is Europe: hosting is there by default. Two caveats matter. Some features may temporarily transfer data outside the Union. And training on your conversations is on by default, except for enterprise customers: remember to turn it off in the privacy section.",
+  "pricing": {
+    "free": "Free : messages, recherches, images et code en quantité limitée. Connexion à tes outils comprise.",
+    "paid": "Pro : 14,99 $ HT/mois ; Max : 74,99 $ HT/mois ; Team : 24,99 $ HT/mois par personne."
+  },
+  "pricingEn": {
+    "free": "Free: limited messages, searches, images and code. Links to your tools included.",
+    "paid": "Pro: $14.99 excl. tax/month; Max: $74.99 excl. tax/month; Team: $24.99 excl. tax/month per person."
+  },
+  "defaultMonthlyPrice": 14.99,
+  "compareMonthlyPrice": 14.99,
+  "pricing_v5": {
+    "compare_price_monthly_eur": 14.99,
+    "compare_plan_name": "Pro",
+    "compare_plan_kind": "individual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://mistral.ai/pricing/",
+    "source_domain": "mistral.ai",
+    "location_sensitive": false,
+    "usage_sensitive": false,
+    "cautions": [
+      "Prix hors taxes. La page affiche le même montant en dollars et en euros.",
+      "Les limites d'usage ne sont pas toutes chiffrées : Mistral parle d'un usage raisonnable.",
+      "L'accès aux modèles pour les développeurs est facturé à part."
+    ],
+    "plans": [
+      {
+        "planKey": "free",
+        "detailsSourceUrl": "https://mistral.ai/pricing/",
+        "pricingUnit": "account",
+        "isFree": true,
+        "isComparePlan": false,
+        "nativeAmount": 0,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Free",
+        "summary": "Messages, recherches et images en quantité limitée.",
+        "featureHighlights": [
+          "Web et mobile",
+          "Plus de 100 connecteurs"
+        ]
+      },
+      {
+        "planKey": "pro",
+        "detailsSourceUrl": "https://mistral.ai/pricing/",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 14.99,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Pro",
+        "summary": "Plus d'usage, tableurs et présentations.",
+        "featureHighlights": [
+          "Tableurs et présentations",
+          "Code dans le terminal et l'éditeur",
+          "Support par e-mail"
+        ]
+      },
+      {
+        "planKey": "max",
+        "detailsSourceUrl": "https://mistral.ai/pricing/",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 74.99,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Max",
+        "summary": "Pour un usage intensif : cinq fois l'usage de Pro.",
+        "featureHighlights": [
+          "Accès prioritaire aux heures chargées"
+        ]
+      },
+      {
+        "planKey": "team",
+        "detailsSourceUrl": "https://mistral.ai/pricing/",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 24.99,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Team",
+        "summary": "Espace commun pour une équipe, par personne.",
+        "featureHighlights": [
+          "30 Go par personne",
+          "Export des données"
+        ]
+      }
+    ],
+    "cautionsEn": [
+      "Prices exclude tax. The page shows the same amount in dollars and euros.",
+      "Usage limits are not all given in figures: Mistral refers to fair usage.",
+      "Developer access to the models is billed separately."
+    ]
+  },
+  "pricing_v5En": {
+    "compare_price_monthly_eur": 14.99,
+    "compare_plan_name": "Pro",
+    "compare_plan_kind": "individual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://mistral.ai/pricing/",
+    "source_domain": "mistral.ai",
+    "location_sensitive": false,
+    "usage_sensitive": false,
+    "cautions": [
+      "Prices exclude tax. The page shows the same amount in dollars and euros.",
+      "Usage limits are not all given in figures: Mistral refers to fair usage.",
+      "Developer access to the models is billed separately."
+    ],
+    "plans": [
+      {
+        "planKey": "free",
+        "detailsSourceUrl": "https://mistral.ai/pricing/",
+        "pricingUnit": "account",
+        "isFree": true,
+        "isComparePlan": false,
+        "nativeAmount": 0,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Free",
+        "summary": "Limited messages, searches and images.",
+        "featureHighlights": [
+          "Web and mobile",
+          "100+ connectors"
+        ]
+      },
+      {
+        "planKey": "pro",
+        "detailsSourceUrl": "https://mistral.ai/pricing/",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 14.99,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Pro",
+        "summary": "More usage, spreadsheets and slides.",
+        "featureHighlights": [
+          "Spreadsheets and slides",
+          "Code in the terminal and editor",
+          "Email support"
+        ]
+      },
+      {
+        "planKey": "max",
+        "detailsSourceUrl": "https://mistral.ai/pricing/",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 74.99,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Max",
+        "summary": "For heavy use: five times Pro's usage.",
+        "featureHighlights": [
+          "Priority access at peak times"
+        ]
+      },
+      {
+        "planKey": "team",
+        "detailsSourceUrl": "https://mistral.ai/pricing/",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 24.99,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Team",
+        "summary": "Shared workspace for a team, per person.",
+        "featureHighlights": [
+          "30 GB per person",
+          "Data export"
+        ]
+      }
+    ]
+  },
+  "websiteUrl": "https://mistral.ai/products/vibe/",
+  "affiliateLink": "",
+  "logo": "https://mistral.ai/favicon.ico",
+  "ogImageUrl": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+  "pros": [
+    "Éditeur français, données hébergées dans l'Union européenne par défaut.",
+    "Connexion à tes outils dès l'offre gratuite.",
+    "Demande ton accord avant d'envoyer, de modifier ou de supprimer.",
+    "Un seul abonnement pour le quotidien et le code."
+  ],
+  "prosEn": [
+    "French company, data hosted in the European Union by default.",
+    "Links to your tools from the free plan.",
+    "Asks for approval before sending, editing or deleting.",
+    "One subscription for everyday work and code."
+  ],
+  "cons": [
+    "Tes conversations servent à l'entraînement tant que tu ne l'as pas refusé.",
+    "Tableurs et présentations réservés aux offres payantes.",
+    "Les limites de l'offre gratuite ne sont pas chiffrées sur la page des prix.",
+    "Sur mobile, une présentation se télécharge mais ne se modifie pas."
+  ],
+  "consEn": [
+    "Your conversations are used for training until you opt out.",
+    "Spreadsheets and slides are reserved for paid plans.",
+    "The free plan's limits are not given in figures on the pricing page.",
+    "On mobile, a presentation can be downloaded but not edited."
+  ],
+  "useCases": [
+    "Résumer tes e-mails non lus et préparer des réponses à relire.",
+    "Transformer des notes en présentation ou en tableur.",
+    "Interroger ton logiciel de gestion français, comme Axonaut ou Sellsy, depuis la discussion."
+  ],
+  "useCasesEn": [
+    "Sum up unread emails and prepare replies for you to review.",
+    "Turn notes into a slide deck or a spreadsheet.",
+    "Query your French business software, such as Axonaut or Sellsy, from the chat."
+  ],
+  "relevantFor": [
+    "Freelances qui veulent un assistant européen",
+    "Consultants attentifs à l'hébergement des données",
+    "Développeurs qui codent dans le terminal"
+  ],
+  "relevantForEn": [
+    "Freelancers who want a European assistant",
+    "Consultants who care where data is hosted",
+    "Developers who code in the terminal"
+  ],
+  "verdict": {
+    "keepIf": [
+      "L'hébergement en Europe compte pour toi ou pour tes clients.",
+      "Tu veux un assistant branché à tes outils sans payer tout de suite."
+    ],
+    "avoidIf": [
+      "Tu paies déjà ChatGPT ou Claude et ils couvrent tes tâches : un second abonnement ferait doublon.",
+      "Tu ne veux pas t'occuper du réglage qui coupe l'entraînement."
+    ],
+    "threshold": "Donne-lui cinq tâches réelles de ta semaine avec l'offre gratuite. Passe à Pro si tu butes sur les limites, ou s'il te faut des tableurs et des présentations."
+  },
+  "verdictEn": {
+    "keepIf": [
+      "Hosting in Europe matters to you or your clients.",
+      "You want an assistant linked to your tools without paying straight away."
+    ],
+    "avoidIf": [
+      "You already pay for ChatGPT or Claude and they cover your tasks: a second subscription would overlap.",
+      "You do not want to deal with the setting that turns off training."
+    ],
+    "threshold": "Give it five real tasks from your week on the free plan. Move to Pro if you hit the limits, or if you need spreadsheets and slides."
+  },
+  "alternatives": [
+    "chatgpt",
+    "claude",
+    "gemini"
+  ],
+  "soloRelevance": "high",
+  "teamRelevance": "medium",
+  "tool_type": "ia",
+  "substitutable": true,
+  "verticals": [
+    "consultant-b2b",
+    "createur-contenu",
+    "developpeur-solo",
+    "ai-builder"
+  ],
+  "functional_needs": [
+    "assistant-generaliste",
+    "analyse",
+    "recherche",
+    "redaction"
+  ],
+  "prescription_quality": "question",
+  "prescription_output": null,
+  "prescription_block_reasons": [],
+  "prescription_context_questions": [
+    "primary_ai_tasks",
+    "daily_usage_intensity",
+    "team_requirement",
+    "privacy_requirement"
+  ],
+  "substitution_cluster_v2": "ai-text-generalist",
+  "decision_policy_v3": {
+    "auto_cancel_allowed": false,
+    "auto_replace_allowed": true,
+    "auto_downgrade_allowed": true,
+    "requires_context_questions": true,
+    "never_auto_cancel_reason": null,
+    "default_decision_lane": "review_then_prescribe"
+  },
+  "toolTrimRating": {
+    "valeurAjoutee": 4,
+    "simplicite": 4,
+    "utilisation": 4,
+    "puissance": 4,
+    "reversibilite": 4,
+    "notedOn": "2026-12-26",
+    "lastActivityVerifiedOn": "2026-12-26",
+    "evidence": {
+      "valeurAjoutee": "Connexion à tes outils dès le gratuit, hébergement européen par défaut. Source : mistral.ai/pricing et help.mistral.ai, 26 décembre 2026.",
+      "simplicite": "Discussion et tâches longues réunies au même endroit, accord demandé avant une action sensible. Lecture de la documentation, sans essai du produit. Source : docs.mistral.ai/vibe, 26 décembre 2026.",
+      "utilisation": "Web, mobile, ordinateur, terminal et éditeur de code ; documents, images, tableurs et présentations. Source : docs.mistral.ai/vibe, 26 décembre 2026.",
+      "puissance": "Connecteurs, Skills et tâches programmées ; tableurs et présentations en offre payante. Source : docs.mistral.ai/vibe, 26 décembre 2026.",
+      "reversibilite": "Export des données de Vibe, fichiers téléchargeables, Skills dans un format ouvert. Source : help.mistral.ai et docs.mistral.ai, 26 décembre 2026."
+    },
+    "evidenceEn": {
+      "valeurAjoutee": "Links to your tools from the free plan, European hosting by default. Source: mistral.ai/pricing and help.mistral.ai, December 26, 2026.",
+      "simplicite": "Chat and longer tasks in one place, approval asked before a sensitive action. Based on the documentation, not on product use. Source: docs.mistral.ai/vibe, December 26, 2026.",
+      "utilisation": "Web, mobile, desktop, terminal and code editor; documents, images, spreadsheets and slides. Source: docs.mistral.ai/vibe, December 26, 2026.",
+      "puissance": "Connectors, Skills and scheduled tasks; spreadsheets and slides on paid plans. Source: docs.mistral.ai/vibe, December 26, 2026.",
+      "reversibilite": "Vibe data export, downloadable files, Skills in an open format. Source: help.mistral.ai and docs.mistral.ai, December 26, 2026."
+    }
+  },
+  "tagline": {
+    "fr": "L'assistant IA français, ex-Le Chat",
+    "en": "The French AI assistant, ex-Le Chat"
+  },
+  "seo": {
+    "metaDescription": "Mistral Vibe (ex-Le Chat) : avis, prix et limites de l'assistant IA français, ses connexions à tes outils et le réglage à changer d'abord.",
+    "metaDescriptionEn": "Mistral Vibe (formerly Le Chat): review, pricing and limits of the French AI assistant, its links to your tools and the first setting to change.",
+    "presentationTitleFr": "Mistral Vibe : l'assistant IA français, ex-Le Chat",
+    "presentationTitleEn": "Mistral Vibe: the French AI assistant, ex-Le Chat",
+    "idealForFr": "Freelances et consultants qui veulent un assistant IA hébergé en Europe et relié à leurs outils.",
+    "idealForEn": "Freelancers and consultants who want an AI assistant hosted in Europe and linked to their tools.",
+    "presentationMetaDescriptionFr": "Le Chat s'appelle maintenant Vibe. Ce que l'assistant de Mistral sait faire, ce qui reste gratuit et où vont tes données.",
+    "presentationMetaDescriptionEn": "Le Chat is now called Vibe. What Mistral's assistant can do, what stays free and where your data goes.",
+    "prixTitleFr": "Prix de Mistral Vibe : gratuit, Pro à {price}/mois",
+    "prixTitleEn": "Mistral Vibe pricing: free, Pro at {price}/month",
+    "prixMetaDescriptionFr": "Prix de Mistral Vibe vérifiés le {verified} : offre gratuite, Pro à {price}/mois, Max et Team. Ce que chaque offre ajoute vraiment.",
+    "prixMetaDescriptionEn": "Mistral Vibe pricing checked on {verified}: free plan, Pro at {price}/month, Max and Team. What each plan really adds.",
+    "altTitleFr": "Alternatives à Mistral Vibe : ChatGPT, Claude, Gemini",
+    "altTitleEn": "Mistral Vibe alternatives: ChatGPT, Claude, Gemini",
+    "altMetaDescriptionFr": "Vibe ne suffit pas ? ChatGPT, Claude et Gemini comparés à l'assistant de Mistral sur les usages, les données et le coût.",
+    "altMetaDescriptionEn": "Vibe is not enough? ChatGPT, Claude and Gemini compared with Mistral's assistant on uses, data and cost.",
+    "avisTitleFr": "Avis Mistral Vibe : faut-il quitter ChatGPT pour lui ?",
+    "avisTitleEn": "Mistral Vibe review: worth leaving ChatGPT for?",
+    "avisMetaDescriptionFr": "Avis Mistral Vibe, noté {rating} : hébergé en Europe, relié à tes outils dès le gratuit, mais l'entraînement est à couper toi-même.",
+    "avisMetaDescriptionEn": "Mistral Vibe review, rated {rating}: hosted in Europe, linked to your tools for free, but you have to turn training off yourself."
+  },
+  "lifecycle": {
+    "status": "active",
+    "note": "Nouveau nom de Le Chat.",
+    "checkedOn": "2026-12-26"
+  },
+  "research": {
+    "researchedOn": "2026-12-26",
+    "sources": 11
+  }
+}

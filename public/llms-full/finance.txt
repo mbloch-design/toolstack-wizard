@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — finance
 # Generated from src/data/tools_index.json
-# Family: finance (63 of 1265 canonical tools)
+# Family: finance (63 of 1276 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -22,8 +22,8 @@
     "description_en": "Growth funding platform for e-commerce founders.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous vendez sur Amazon ou Shopify et avez besoin de capital d'inventaire",
-      "avoid_if": "Vous avez moins de 6 mois d'antériorité ou moins de 12 k$ de chiffre d'affaires mensuel",
+      "keep_if": "Tu vends sur Amazon ou Shopify et as besoin de capital d'inventaire",
+      "avoid_if": "Tu as moins de 6 mois d'antériorité ou moins de 12 k$ de chiffre d'affaires mensuel",
       "strengths": [
         "Financement rapide (offre en ~24h)",
         "Pas d'équité ni de collatéral requis",
@@ -65,8 +65,8 @@
     "description_en": "Cash-flow forecasting and treasury management for SMEs and companies.",
     "price_verified_on": "2026-07-07",
     "verdict_fr": {
-      "keep_if": "Vous gérez une PME ou ETI avec flux de trésorerie complexes",
-      "avoid_if": "Vous cherchez un outil gratuit ou très bon marché",
+      "keep_if": "Tu gères une PME ou ETI avec flux de trésorerie complexes",
+      "avoid_if": "Tu cherches un outil gratuit ou très bon marché",
       "strengths": [
         "Agrégation temps réel de tous les flux bancaires",
         "Prévisions sophistiquées basées sur les données historiques",
@@ -108,8 +108,8 @@
     "description_en": "All-in-one French ERP for small and medium businesses: CRM, invoicing (compliant with e-invoicing), accounting, cash flow, project management, expense tracking, and inventory in one platform.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous êtes une TPE/PME française et voulez tout centraliser",
-      "avoid_if": "Vous n'avez besoin que d'un CRM ou que d'une facturation",
+      "keep_if": "Tu es une TPE/PME française et veux tout centraliser",
+      "avoid_if": "Tu n'as besoin que d'un CRM ou que d'une facturation",
       "strengths": [
         "Tout-en-un CRM + facturation + compta",
         "Conforme à la facturation électronique",
@@ -151,8 +151,8 @@
     "description_en": "R&D tax credit claim automation platform.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Votre entreprise investit en R&D et n'a jamais réclamé les crédits R&D fédéraux/étatiques",
-      "avoid_if": "Votre entreprise n'a aucune R&D ou innovation technologique",
+      "keep_if": "Ton entreprise investit en R&D et n'a jamais réclamé les crédits R&D fédéraux/étatiques",
+      "avoid_if": "Ton entreprise n'a aucune R&D ou innovation technologique",
       "strengths": [
         "Modèle contingence : zéro frais si pas de succès",
         "Automation puissante réduit préparation de 60h+ à ~5h",
@@ -234,8 +234,8 @@
     "description_en": "Fuel card and corporate card with spend control for vehicle fleets.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous gérez une flotte de véhicules ou des opérations terrain avec dépenses importantes",
-      "avoid_if": "Votre équipe est peu nombreuse et les dépenses sont minimes",
+      "keep_if": "Tu gères une flotte de véhicules ou des opérations terrain avec dépenses importantes",
+      "avoid_if": "Ton équipe est peu nombreuse et les dépenses sont minimes",
       "strengths": [
         "Modèle de tarification très transparent et prévisible",
         "Cartes spécialisées par type de dépense",
@@ -277,8 +277,8 @@
     "description_en": "Enterprise spend management and procurement platform, from $15,000/year.",
     "price_verified_on": "2026-07-07",
     "verdict_fr": {
-      "keep_if": "Vous êtes une PME ou entreprise moyenne avec procurement complexe",
-      "avoid_if": "Vous êtes une micro-entreprise ou freelance sans procurement complexe",
+      "keep_if": "Tu es une PME ou entreprise moyenne avec procurement complexe",
+      "avoid_if": "Tu es une micro-entreprise ou freelance sans procurement complexe",
       "strengths": [
         "Plateforme complète couvrant tout le procurement",
         "Automation IA pour achats on-contract",
@@ -360,8 +360,8 @@
     "description_en": "AI-automated accounting for multi-location businesses with revenue reconciliation.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous êtes un petit business ou cabaret comptable cherchant automation de la clôture mensuelle",
-      "avoid_if": "Vous êtes une micro-entreprise avec très peu de transactions",
+      "keep_if": "Tu es un petit business ou cabinet comptable cherchant automation de la clôture mensuelle",
+      "avoid_if": "Tu es une micro-entreprise avec très peu de transactions",
       "strengths": [
         "Automation IA très puissante de la comptabilité",
         "Intégrations extensives (15k+ banques)",
@@ -489,8 +489,8 @@
     "description_en": "Glyphe automates KYC collection, regulatory document generation, and signatures for French wealth management advisers.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous utilisez régulièrement le workflow central de Glyphe",
-      "avoid_if": "Votre besoin est ponctuel et un outil gratuit plus simple suffit",
+      "keep_if": "Tu utilises régulièrement le workflow central de Glyphe",
+      "avoid_if": "Ton besoin est ponctuel et un outil gratuit plus simple suffit",
       "strengths": [
         "Workflow produit bien défini",
         "Documentation officielle et développement actif",
@@ -532,8 +532,8 @@
     "description_en": "Recurring bank-debit payments platform (Direct Debit, SEPA, ACH) built for subscription billing — a bank-based alternative to card payments.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous encaissez des paiements récurrents (abonnements, factures)",
-      "avoid_if": "Vous avez besoin d'un encaissement instantané",
+      "keep_if": "Tu encaisses des paiements récurrents (abonnements, factures)",
+      "avoid_if": "Tu as besoin d'un encaissement instantané",
       "strengths": [
         "Frais souvent plus bas que la carte sur le récurrent",
         "Sans frais mensuels ni engagement",
@@ -575,8 +575,8 @@
     "description_en": "Carbon footprint and ESG reporting platform for SMEs and mid-market companies, quote-based.",
     "price_verified_on": "2026-07-07",
     "verdict_fr": {
-      "keep_if": "Votre entreprise doit se conformer à CSRD ou autres réglementations ESG",
-      "avoid_if": "Vous êtes une micro-entreprise sans obligations ESG",
+      "keep_if": "Ton entreprise doit se conformer à CSRD ou autres réglementations ESG",
+      "avoid_if": "Tu es une micro-entreprise sans obligations ESG",
       "strengths": [
         "Conforme réglementations ESG (CSRD, SBTi)",
         "Réduction importante du temps passé au reporting",
@@ -614,8 +614,8 @@
     "description_fr": "Vente de produits numériques",
     "description_en": "Digital product sales.",
     "verdict_fr": {
-      "keep_if": "Vous êtes créateur/artisan (vidéo, art digital, musique) et voulez vendre du contenu digital",
-      "avoid_if": "Vous avez un commerce physique ou services complexes",
+      "keep_if": "Tu es créateur/artisan (vidéo, art digital, musique) et veux vendre du contenu digital",
+      "avoid_if": "Tu as un commerce physique ou services complexes",
       "strengths": [
         "Plateforme très simple : upload, price, vendre",
         "Freemium : gratuitement avec commission flexible",
@@ -697,8 +697,8 @@
     "description_en": "Affiliate and partnership network at the scale of major brands, a premium alternative to Rewardful.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous avez une stratégie affiliate/partner marketing active",
-      "avoid_if": "Vous n'avez pas de partenaires ou de stratégie affiliate",
+      "keep_if": "Tu as une stratégie affiliate/partner marketing active",
+      "avoid_if": "Tu n'as pas de partenaires ou de stratégie affiliate",
       "strengths": [
         "Support multiples types de partenaires",
         "Tracking et attribution cross-device précis",
@@ -789,8 +789,8 @@
     ],
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous êtes une petite entreprise/freelance et voulez facturer gratuitement",
-      "avoid_if": "Vous êtes une entreprise complexe avec besoins comptables avancés",
+      "keep_if": "Tu es une petite entreprise/freelance et veux facturer gratuitement",
+      "avoid_if": "Tu es une entreprise complexe avec besoins comptables avancés",
       "strengths": [
         "Facturation illimitée et entièrement gratuite",
         "Interface simple et intuitive",
@@ -874,8 +874,8 @@
     "description_fr": "Paiement, taxe et merchant of record pour produits numériques.",
     "description_en": "Payments, tax, and merchant of record for digital products.",
     "verdict_fr": {
-      "keep_if": "Vous vendez du contenu numériques/SaaS à l'international",
-      "avoid_if": "Vous avez très haut volume avec marges faibles (commission peut être trop élevée)",
+      "keep_if": "Tu vends du contenu numériques/SaaS à l'international",
+      "avoid_if": "Tu as très haut volume avec marges faibles (commission peut être trop élevée)",
       "strengths": [
         "Merchant of Record : gestion TVA/tax automatique",
         "Commission simple et transparente, annoncée sans surprise",
@@ -917,8 +917,8 @@
     "description_en": "Business loan service with multiple financing options.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin de capital pour démarrer ou développer une petite entreprise",
-      "avoid_if": "Vous n'avez pas besoin de financement externe",
+      "keep_if": "Tu as besoin de capital pour démarrer ou développer une petite entreprise",
+      "avoid_if": "Tu n'as pas besoin de financement externe",
       "strengths": [
         "Accès 75+ lenders en une candidature",
         "Process ultra-simple : ~15 min vs. 25h traditionnel",
@@ -963,8 +963,8 @@
     ],
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous recrutez beaucoup et avez des équipes RH réduites",
-      "avoid_if": "Vous faites des recrutements très ponctuels (< 5/an)",
+      "keep_if": "Tu recrutes beaucoup et as des équipes RH réduites",
+      "avoid_if": "Tu fais des recrutements très ponctuels (< 5/an)",
       "strengths": [
         "Automatisation complète du pipeline : CV → entretien → décision",
         "Entretiens IA 24/7 sans limites d'horaires",
@@ -1005,8 +1005,8 @@
     "description_fr": "Gestion des dépenses et cartes d'entreprise.",
     "description_en": "Business expense management and corporate cards.",
     "verdict_fr": {
-      "keep_if": "Vous avez des équipes avec nombreuses petites dépenses (trajets, repas, fournitures)",
-      "avoid_if": "Vous n'avez que quelques transactions mensuelles",
+      "keep_if": "Tu as des équipes avec nombreuses petites dépenses (trajets, repas, fournitures)",
+      "avoid_if": "Tu n'as que quelques transactions mensuelles",
       "strengths": [
         "Cartes virtuelles illimitées pour chaque employé et budget",
         "Automatisation complète : capture reçus → codif → sync paie",
@@ -1048,8 +1048,8 @@
     "description_en": "All-in-one travel and expense management solution.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous avez une équipe avec voyages d'affaires fréquents",
-      "avoid_if": "Vous avez peu ou pas de voyages d'affaires",
+      "keep_if": "Tu as une équipe avec voyages d'affaires fréquents",
+      "avoid_if": "Tu as peu ou pas de voyages d'affaires",
       "strengths": [
         "Plateforme complète : booking + dépenses + cartes",
         "AI assistant pour booking (Navan Edge)",
@@ -1091,8 +1091,8 @@
     "description_en": "Provides funding to merchants to support their growth.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous vendez sur Amazon, Shopify ou autre plateforme eCommerce",
-      "avoid_if": "Vous avez moins de 6 mois d'antériorité ou revenu < 10k$/mois",
+      "keep_if": "Tu vends sur Amazon, Shopify ou autre plateforme eCommerce",
+      "avoid_if": "Tu as moins de 6 mois d'antériorité ou revenu < 10k$/mois",
       "strengths": [
         "Financement ultra-rapide (< 24h)",
         "Pas de vérification crédit personnel",
@@ -1133,8 +1133,8 @@
     "description_fr": "Plateforme d’enregistrement et de création d’entreprises (Canada).",
     "description_en": "Business registration and incorporation platform (Canada).",
     "verdict_fr": {
-      "keep_if": "Vous êtes entrepreneur canadien et vous voulez incorporer rapidement",
-      "avoid_if": "Vous êtes un indépendant sans intention d'incorporation",
+      "keep_if": "Tu es entrepreneur canadien et tu veux incorporer rapidement",
+      "avoid_if": "Tu es un indépendant sans intention d'incorporation",
       "strengths": [
         "Spécialisé pour Canada : conformité réglementaire",
         "Services complets : incorporation + gestion ongoing",
@@ -1176,8 +1176,8 @@
     "description_en": "SaaS payment infrastructure with built-in global tax management — commission model.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous êtes éditeur SaaS ou app devs vendant mondialement",
-      "avoid_if": "Vous vendez produits physiques",
+      "keep_if": "Tu es éditeur SaaS ou app devs vendant mondialement",
+      "avoid_if": "Tu vends produits physiques",
       "strengths": [
         "Merchant of Record : zéro tracas tax/compliance",
         "Support complet 300+ marchés",
@@ -1216,8 +1216,8 @@
     "description_en": "Partnership and affiliate management platform for B2B SaaS, more complete than Rewardful.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous êtes B2B SaaS cherchant à scaler via partenaires/affiliates",
-      "avoid_if": "Vous n'avez pas de stratégie partner/affiliate",
+      "keep_if": "Tu es B2B SaaS cherchant à scaler via partenaires/affiliates",
+      "avoid_if": "Tu n'as pas de stratégie partner/affiliate",
       "strengths": [
         "IA-native : prédiction et optimisation smart",
         "Support multiples types partenaires",
@@ -1256,8 +1256,8 @@
     "description_en": "Subscription platform for creators, directly funding their work via a loyal audience.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous êtes créateur et voulez monétiser une audience via des abonnements récurrents",
-      "avoid_if": "Votre modèle repose sur des ventes ponctuelles plutôt que sur l'abonnement récurrent",
+      "keep_if": "Tu es créateur et veux monétiser une audience via des abonnements récurrents",
+      "avoid_if": "Ton modèle repose sur des ventes ponctuelles plutôt que sur l'abonnement récurrent",
       "strengths": [
         "Solution clé en main : abonnements, paiements récurrents et gestion des membres intégrés",
         "Paliers et avantages personnalisables pour structurer son offre",
@@ -1384,8 +1384,8 @@
     "description_fr": "Paiements en ligne et transferts",
     "description_en": "Online payments and transfers.",
     "verdict_fr": {
-      "keep_if": "Vous vendez en ligne ou en personne et cherchez une solution de paiement établie",
-      "avoid_if": "Les frais de transaction vous semblent élevés (comparer avec Stripe, Razorpay)",
+      "keep_if": "Tu vends en ligne ou en personne et cherches une solution de paiement établie",
+      "avoid_if": "Les frais de transaction te semblent élevés (comparer avec Stripe, Razorpay)",
       "strengths": [
         "Reconnu mondialement, accepté par les clients partout",
         "Protection intégrée vendeur/acheteur",
@@ -1515,8 +1515,8 @@
     "description_en": "Accounts payable and accounts receivable automation solutions.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous traitez un volume élevé de factures fournisseurs (100+/mois)",
-      "avoid_if": "Votre volume de factures est faible",
+      "keep_if": "Tu traites un volume élevé de factures fournisseurs (100+/mois)",
+      "avoid_if": "Ton volume de factures est faible",
       "strengths": [
         "Automatisation complète courrier physique + digital + AP",
         "Intégrations robustes avec les plus grands ERP",
@@ -1600,8 +1600,8 @@
     "description_fr": "Passerelle de paiement et services financiers pour entreprises en Inde.",
     "description_en": "Payment gateway and financial services for businesses in India.",
     "verdict_fr": {
-      "keep_if": "Vous opérez en Inde ou acceptez des paiements indiens",
-      "avoid_if": "Vous êtes basé en Europe (disponibilité limitée)",
+      "keep_if": "Tu opères en Inde ou acceptes des paiements indiens",
+      "avoid_if": "Tu es basé en Europe (disponibilité limitée)",
       "strengths": [
         "Frais de transaction parmi les plus bas du marché",
         "Zéro frais d'inscription ni frais annuels",
@@ -1683,8 +1683,8 @@
     "description_en": "Affiliate management software for SaaS, integrated with Stripe.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous lancez un programme d'affiliation pour votre SaaS/produit",
-      "avoid_if": "Vous avez peu ou pas d'affiliés (< 5)",
+      "keep_if": "Tu lances un programme d'affiliation pour ton SaaS/produit",
+      "avoid_if": "Tu as peu ou pas d'affiliés (< 5)",
       "strengths": [
         "Automatisation complète du calcul et versement des commissions",
         "Portail affilié auto-service (pas de support manuel)",
@@ -1767,8 +1767,8 @@
     "description_fr": "Solution de paie complète pour PME.",
     "description_en": "Complete payroll solution for SMEs.",
     "verdict_fr": {
-      "keep_if": "Vous avez une équipe en France (1+ salariés)",
-      "avoid_if": "Vous avez zéro salariés (travailleur indépendant seul)",
+      "keep_if": "Tu as une équipe en France (1+ salariés)",
+      "avoid_if": "Tu as zéro salariés (travailleur indépendant seul)",
       "strengths": [
         "Solution entièrement conforme à la réglementation française (DSN, URSSAF, retraite)",
         "Automatisation complète des salaires et cotisations",
@@ -1815,8 +1815,8 @@
     "verdict_fr": {
       "score": "3.2/5",
       "label": "Bon",
-      "keep_if": "Vous vendez des formations, ebooks, ou produits numériques",
-      "avoid_if": "Vous vendez des produits physiques (meilleur avec Shopify)",
+      "keep_if": "Tu vends des formations, ebooks, ou produits numériques",
+      "avoid_if": "Tu vends des produits physiques (meilleur avec Shopify)",
       "strengths": [
         "Checkout ultra-optimisé pour conversion (1-page, upsells, bumps)",
         "SamPay sans frais plateforme (contrairement à 2025)",
@@ -1860,8 +1860,8 @@
     "description_en": "French decarbonization and ESG reporting platform, quote-based (~€75-800/month depending on size).",
     "price_verified_on": "2026-07-07",
     "verdict_fr": {
-      "keep_if": "Vous êtes une PME/ETI avec obligation CSRD (200-750 emp.)",
-      "avoid_if": "Vous êtes très petite entreprise (<50 emp.) sans obligation CSRD",
+      "keep_if": "Tu es une PME/ETI avec obligation CSRD (200-750 emp.)",
+      "avoid_if": "Tu es très petite entreprise (<50 emp.) sans obligation CSRD",
       "strengths": [
         "Solution française, réputée (#1 en France)",
         "Conformité CSRD/ISSB automatisée",
@@ -1903,8 +1903,8 @@
     "description_en": "Fintech for e-commerce merchants (funding).",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous vendez sur Amazon ou Shopify et besoin capital de travail",
-      "avoid_if": "Vous n'avez pas d'historique de ventes (< 3 mois)",
+      "keep_if": "Tu vends sur Amazon ou Shopify et besoin capital de travail",
+      "avoid_if": "Tu n'as pas d'historique de ventes (< 3 mois)",
       "strengths": [
         "Financement sans collateral ni garantie personnelle",
         "Remboursement flexible (scalé sur revenu)",
@@ -2158,8 +2158,8 @@
     "description_en": "\"Link in bio\" store to sell digital products, coaching, or courses directly from social media.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous vendez formations, ebooks ou produits numériques",
-      "avoid_if": "Vous vendez produits physiques",
+      "keep_if": "Tu vends formations, ebooks ou produits numériques",
+      "avoid_if": "Tu vends produits physiques",
       "strengths": [
         "Aucun frais de plateforme : seuls les frais Stripe s'appliquent",
         "Link-in-bio natif pour créateurs (TikTok/Instagram)",
@@ -2197,15 +2197,15 @@
       "free": "Pas d'abonnement",
       "paid": "Commission par transaction (1.5% + 0.25€ en UE)"
     },
-    "description_fr": "L'infrastructure de paiement d'internet.",
-    "description_en": "The payment infrastructure for the internet.",
+    "description_fr": "Stripe encaisse les paiements en ligne : carte, prélèvement, abonnements, ou simple lien de paiement à envoyer à un client.",
+    "description_en": "Stripe takes online payments: cards, direct debit, subscriptions, or a simple payment link to send to a client.",
     "alternatives": [
       "stripe"
     ],
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous avez une app/site web et besoin paiement intégré",
-      "avoid_if": "Vous voulez les frais absolument les plus bas (Razorpay moins cher)",
+      "keep_if": "Tu as une app/site web et besoin paiement intégré",
+      "avoid_if": "Tu veux les frais absolument les plus bas (Razorpay moins cher)",
       "strengths": [
         "API la plus flexible et robuste du marché",
         "Support 135+ pays et 135+ devises",
@@ -2247,8 +2247,8 @@
     "description_en": "Carbon and ESG management platform for the mid-market, from ~$250/month.",
     "price_verified_on": "2026-07-07",
     "verdict_fr": {
-      "keep_if": "Vous cherchez automatisation complète paiements + dépenses",
-      "avoid_if": "Vous avez structure très simple (< 5 pers)",
+      "keep_if": "Tu cherches automatisation complète paiements + dépenses",
+      "avoid_if": "Tu as structure très simple (< 5 pers)",
       "strengths": [
         "Suite paiements + dépenses intégrée",
         "Automatisation complète workflow trésorerie",
@@ -2285,8 +2285,8 @@
     "description_fr": "Comptabilité automatisée pour indépendants",
     "description_en": "Automated accounting for independents.",
     "verdict_fr": {
-      "keep_if": "Vous êtes indépendant ou micro-entrepreneur en France",
-      "avoid_if": "Vous n'exercez pas en France (contexte réglementaire spécifique)",
+      "keep_if": "Tu es indépendant ou micro-entrepreneur en France",
+      "avoid_if": "Tu n'exerces pas en France (contexte réglementaire spécifique)",
       "strengths": [
         "Offre gratuite réellement utilisable",
         "Facturation électronique incluse sans surcoût",
@@ -2325,8 +2325,8 @@
     "description_en": "Accounting, invoicing, and payments for small businesses in the US and Canada.",
     "price_verified_on": "2026-08-28",
     "verdict_fr": {
-      "keep_if": "Votre entreprise est située aux États-Unis ou au Canada",
-      "avoid_if": "Votre entreprise est basée en France ou ailleurs en Europe",
+      "keep_if": "Ton entreprise est située aux États-Unis ou au Canada",
+      "avoid_if": "Ton entreprise est basée en France ou ailleurs en Europe",
       "strengths": [
         "Plan Starter gratuit pour la comptabilité et la facturation de base",
         "Factures, estimations et écritures comptables illimitées",
@@ -2367,8 +2367,8 @@
     "description_fr": "HCM et finance cloud pour grandes entreprises.",
     "description_en": "Cloud HCM and finance for large enterprises.",
     "verdict_fr": {
-      "keep_if": "Vous êtes grande entreprise (1000+ employés)",
-      "avoid_if": "Vous êtes PME/ETI (oversize et trop cher)",
+      "keep_if": "Tu es grande entreprise (1000+ employés)",
+      "avoid_if": "Tu es PME/ETI (oversize et trop cher)",
       "strengths": [
         "Suite HCM/ERP unifiée cloud (rare)",
         "Conforme réglementations mondiales (GDPR, etc.)",
@@ -2549,8 +2549,8 @@
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Vous êtes indépendant ou dirigez une petite entreprise en Belgique",
-      "avoid_if": "Votre activité n'a pas besoin des spécificités fiscales et bancaires belges",
+      "keep_if": "Tu es indépendant ou diriges une petite entreprise en Belgique",
+      "avoid_if": "Ton activité n'a pas besoin des spécificités fiscales et bancaires belges",
       "strengths": [
         "Facturation électronique Peppol intégrée à l'environnement de gestion",
         "Import CODA, connexion bancaire et rapprochement des justificatifs",
@@ -2637,8 +2637,8 @@
     "description_en": "Manage quotes, invoices and URSSAF contributions in an app for French micro-entrepreneurs.",
     "price_verified_on": "2026-11-10",
     "verdict_fr": {
-      "keep_if": "Vous exercez en micro-entreprise et gérez vous-même la facturation",
-      "avoid_if": "Vous devez tenir la comptabilité de plusieurs sociétés",
+      "keep_if": "Tu exerces en micro-entreprise et gères toi-même la facturation",
+      "avoid_if": "Tu dois tenir la comptabilité de plusieurs sociétés",
       "strengths": [
         "Devis, factures et encaissements sont liés aux contacts",
         "Le journal de recettes peut être exporté",

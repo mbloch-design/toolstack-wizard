@@ -1,0 +1,378 @@
+{
+  "slug": "axonaut-mcp",
+  "name": "Axonaut MCP",
+  "publisher": "Axonaut",
+  "official": true,
+  "host_tool": "axonaut",
+  "category": "finance",
+  "summary": {
+    "fr": "Le serveur officiel d'Axonaut ouvre toute ta gestion à ton assistant : clients, devis, factures, dépenses, projets et tickets. Il crée et modifie, mais ne supprime rien. Le connecteur, c'est le lien entre ton assistant et Axonaut.",
+    "en": "Axonaut's official server opens your whole back office to your assistant: clients, quotes, invoices, expenses, projects and tickets. It creates and edits but deletes nothing. The connector is the link between your assistant and Axonaut."
+  },
+  "card": {
+    "fr": "Devis, impayés, tickets : demande, il cherche.",
+    "en": "Quotes, unpaid bills, tickets: just ask."
+  },
+  "meta_description": {
+    "fr": "Axonaut dans Claude, ChatGPT ou Mistral : impayés, devis, opportunités et tickets en une demande. Ce qu'il écrit est réel. L'avis d'un freelance.",
+    "en": "Axonaut in Claude, ChatGPT or Mistral: unpaid invoices, quotes, deals and tickets in one request. What it writes is real. A freelancer's plain view."
+  },
+  "examples": [
+    {
+      "fr": "Liste les factures impayées de plus de trente jours.",
+      "en": "List the invoices unpaid for more than thirty days."
+    },
+    {
+      "fr": "Quels clients n'ont pas commandé depuis six mois ?",
+      "en": "Which clients have not ordered in six months?"
+    },
+    {
+      "fr": "Crée une tâche de relance pour Dupont demain matin.",
+      "en": "Create a follow-up task for Dupont tomorrow morning."
+    }
+  ],
+  "for": {
+    "fr": "Tu gères déjà clients, devis et factures dans Axonaut, seul ou en petite équipe.",
+    "en": "You already run clients, quotes and invoices in Axonaut, alone or in a small team."
+  },
+  "not_for": {
+    "fr": "Tu veux que tout reste en brouillon : une création validée est réelle dans ton compte.",
+    "en": "You want everything to stay a draft: an approved creation is real in your account."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Aucune suppression",
+        "en": "No deletion"
+      },
+      "icon": "limit",
+      "fr": "L'assistant peut lire, créer et modifier. Supprimer se fait seulement dans Axonaut.",
+      "en": "The assistant can read, create and edit. Deleting only happens in Axonaut."
+    },
+    {
+      "title": {
+        "fr": "Les droits de ta clé",
+        "en": "Your key's rights"
+      },
+      "icon": "account",
+      "fr": "Il agit avec les droits de la personne dont la clé d'accès a été collée.",
+      "en": "It acts with the rights of the person whose access key was pasted."
+    },
+    {
+      "title": {
+        "fr": "Tu vois avant l'écriture",
+        "en": "You see before it writes"
+      },
+      "icon": "confirm",
+      "fr": "Claude affiche ce qu'il va envoyer. Tu valides, tu corriges ou tu refuses.",
+      "en": "Claude shows what it is about to send. You approve, fix or refuse."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Axonaut l'inclut dans son abonnement, sans supplément annoncé.",
+      "en": "Axonaut includes it in its subscription, with no announced extra."
+    },
+    "advanced": {
+      "fr": "Côté assistant, l'offre gratuite de Claude suffit pour essayer. ChatGPT demande un abonnement payant.",
+      "en": "On the assistant side, Claude's free plan is enough to try. ChatGPT requires a paid subscription."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Combien de factures impayées ai-je dans Axonaut ?",
+        "en": "How many unpaid invoices do I have in Axonaut?"
+      },
+      {
+        "fr": "Liste les devis créés le mois dernier.",
+        "en": "List the quotes created last month."
+      },
+      {
+        "fr": "Résume-moi les tickets ouverts les plus urgents.",
+        "en": "Sum up the most urgent open tickets."
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée une tâche de test pour demain, à mon nom.",
+        "en": "Create a test task for tomorrow, in my name."
+      },
+      "check": {
+        "fr": "Ouvre Axonaut : la tâche est dans ta liste. Supprime-la toi-même, l'assistant ne le peut pas.",
+        "en": "Open Axonaut: the task is in your list. Delete it yourself, the assistant cannot."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Tes identifiants Axonaut sont refusés ? La page de connexion demande un compte à part : crée-le la première fois.",
+      "en": "Your Axonaut login is refused? The sign-in page needs a separate account: create it the first time."
+    },
+    {
+      "fr": "Tu ne trouves pas ta clé d'accès ? Demande à l'administrateur la permission « API ».",
+      "en": "You cannot find your access key? Ask the administrator for the “API” permission."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.axonaut.com/mcp. Connexion par OAuth, puis clé API v2 collée une seule fois.",
+      "en": "Server address: https://mcp.axonaut.com/mcp. Sign-in by OAuth, then the API v2 key pasted once."
+    },
+    {
+      "fr": "Hébergement annoncé à Paris, sans transit hors de l'Union européenne.",
+      "en": "Hosting announced in Paris, with no transit outside the European Union."
+    },
+    {
+      "fr": "Pour Mistral, le connecteur se crée dans Studio, puis s'utilise dans Vibe.",
+      "en": "For Mistral, the connector is created in Studio, then used in Vibe."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth",
+    "key"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "plan_note": {
+    "fr": "Inclus dans l'abonnement, d'après la page tarifs d'Axonaut (lue le 26 décembre 2026).",
+    "en": "Included in the subscription, per Axonaut's pricing page (read on 26 December 2026)."
+  },
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire clients, devis, factures, dépenses, projets, temps passés et tickets",
+      "en": "Read clients, quotes, invoices, expenses, projects, time and tickets"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer devis, factures, dépenses et tâches ; noter un paiement reçu",
+      "en": "Create quotes, invoices, expenses and tasks; record a payment received"
+    },
+    {
+      "kind": "send",
+      "fr": "Envoyer un e-mail préparé dans Axonaut ; programmer des factures récurrentes envoyées seules",
+      "en": "Send an email prepared in Axonaut; schedule recurring invoices that send themselves"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire tes factures, tes clients et tes opportunités",
+        "en": "read your invoices, clients and deals"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer un devis, noter un règlement, clore un ticket",
+        "en": "create a quote, record a payment, close a ticket"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "envoyer un e-mail à un client depuis Axonaut",
+        "en": "send a client an email from Axonaut"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "url"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "url"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "human_confirmation",
+    "no_delete"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans les réglages de Claude, ajoute un connecteur personnalisé nommé Axonaut avec l'adresse du serveur. Crée le compte demandé, colle ta clé Axonaut, puis autorise claude.ai.",
+        "en": "In Claude's settings, add a custom connector named Axonaut with the server address. Create the account it asks for, paste your Axonaut key, then authorize claude.ai."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Dans les plugins de ChatGPT, ajoute un serveur personnalisé nommé Axonaut avec la même adresse. Colle ta clé, puis autorise chatgpt.com.",
+        "en": "In ChatGPT's plugins, add a custom server named Axonaut with the same address. Paste your key, then authorize chatgpt.com."
+      }
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.axonaut.com/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "Mistral Vibe"
+  ],
+  "docs_url": "https://docs.mcp.axonaut.com/fr/",
+  "sources": [
+    {
+      "label": "Axonaut — serveur MCP",
+      "url": "https://axonaut.com/fonctionnalites/api/mcp"
+    },
+    {
+      "label": "Axonaut — documentation du MCP",
+      "url": "https://docs.mcp.axonaut.com/fr/"
+    },
+    {
+      "label": "Axonaut — catalogue des outils",
+      "url": "https://docs.mcp.axonaut.com/fr/clients/catalogue-outils/"
+    },
+    {
+      "label": "Axonaut — tutoriel Claude",
+      "url": "https://axonaut.com/aide/connectez-axonaut/connecter-axonaut-et-claude-tutoriel-mcp"
+    },
+    {
+      "label": "Axonaut — page tarifs",
+      "url": "https://axonaut.com/tarifs"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Toute ta gestion est dans Axonaut ? Branche-le : c'est le plus large de nos serveurs français. Relis chaque création, car elle est réelle.",
+      "en": "Is your whole back office in Axonaut? Plug it in: it is the broadest French server we list. Read every creation, because it is real.",
+      "source": "https://axonaut.com/fonctionnalites/api/mcp"
+    },
+    "intro": {
+      "fr": "Un logiciel de gestion, c'est vingt menus pour une question simple. Ici, tu poses la question et l'assistant fouille à ta place. Garde un œil sur ce qu'il écrit : il ne sait pas effacer ses erreurs.",
+      "en": "Management software means twenty menus for one simple question. Here you ask, and the assistant digs for you. Keep an eye on what it writes: it cannot erase its own mistakes."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Les impayés du mois",
+          "en": "This month's unpaid bills"
+        },
+        "ask": {
+          "fr": "Dans Axonaut, liste les factures impayées de plus de trente jours et rédige une relance pour chaque client.",
+          "en": "In Axonaut, list the invoices unpaid for over thirty days and write a follow-up for each client."
+        },
+        "gain": {
+          "fr": "Tes relances prêtes à partir.",
+          "en": "Follow-ups ready to go."
+        },
+        "source": "https://axonaut.com/fonctionnalites/api/mcp",
+        "icon": "unpaid"
+      },
+      {
+        "title": {
+          "fr": "Le client qui dort",
+          "en": "The dormant client"
+        },
+        "ask": {
+          "fr": "Quels clients n'ont rien commandé depuis six mois ? Donne-moi leur dernier devis.",
+          "en": "Which clients have ordered nothing for six months? Give me their latest quote."
+        },
+        "gain": {
+          "fr": "Une liste de clients à rappeler.",
+          "en": "A list of clients to call back."
+        },
+        "source": "https://axonaut.com/fonctionnalites/api/mcp",
+        "icon": "search"
+      },
+      {
+        "title": {
+          "fr": "Le devis à préparer",
+          "en": "The quote to prepare"
+        },
+        "ask": {
+          "fr": "Crée un devis pour Atelier Moreau : trois jours de conseil. Montre-moi les lignes avant de valider.",
+          "en": "Create a quote for Atelier Moreau: three days of consulting. Show me the lines before you confirm."
+        },
+        "gain": {
+          "fr": "Un devis créé sans ouvrir de menu.",
+          "en": "A quote created without opening a menu."
+        },
+        "source": "https://docs.mcp.axonaut.com/fr/clients/catalogue-outils/",
+        "icon": "invoice"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Nomme Axonaut",
+          "en": "Name Axonaut"
+        },
+        "source": "https://axonaut.com/fonctionnalites/api/mcp",
+        "icon": "brief",
+        "fr": "En début de conversation, cite Axonaut. L'assistant pense alors à consulter ton compte.",
+        "en": "At the start of a chat, mention Axonaut. The assistant then remembers to check your account."
+      },
+      {
+        "title": {
+          "fr": "Réduis la liste",
+          "en": "Narrow the list"
+        },
+        "source": "https://axonaut.com/fonctionnalites/api/mcp",
+        "icon": "limit",
+        "fr": "ChatGPT gère moins bien les longues réponses. Donne une période, ou demande la suite.",
+        "en": "ChatGPT copes less well with long answers. Give a period, or ask for the next part."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Il a créé une fausse facture ?",
+          "en": "It created a wrong invoice?"
+        },
+        "fr": "Une création validée est enregistrée pour de bon. L'assistant ne peut pas la supprimer.",
+        "en": "An approved creation is saved for good. The assistant cannot delete it.",
+        "workaround": {
+          "fr": "Vérifie le montant et la date avant de valider. Corrige ensuite dans Axonaut.",
+          "en": "Check the amount and date before approving. Then fix it in Axonaut."
+        },
+        "source": "https://axonaut.com/fonctionnalites/api/mcp",
+        "community": false,
+        "icon": "amount"
+      },
+      {
+        "title": {
+          "fr": "Une facture partirait toute seule ?",
+          "en": "Could an invoice go out by itself?"
+        },
+        "fr": "Oui, si tu lui fais créer une facturation récurrente réglée sur l'envoi automatique.",
+        "en": "Yes, if you have it create recurring billing set to send automatically.",
+        "workaround": {
+          "fr": "Demande « générer sans envoyer », puis relis le réglage dans Axonaut.",
+          "en": "Ask it to “generate without sending”, then check the setting in Axonaut."
+        },
+        "source": "https://docs.mcp.axonaut.com/fr/clients/catalogue-outils/",
+        "community": false,
+        "icon": "mail"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Axonaut — serveur MCP",
+        "url": "https://axonaut.com/fonctionnalites/api/mcp"
+      },
+      {
+        "label": "Axonaut — catalogue des outils",
+        "url": "https://docs.mcp.axonaut.com/fr/clients/catalogue-outils/"
+      }
+    ]
+  }
+}

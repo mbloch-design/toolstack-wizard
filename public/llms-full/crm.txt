@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — crm
 # Generated from src/data/tools_index.json
-# Family: crm (18 of 1265 canonical tools)
+# Family: crm (18 of 1276 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -22,8 +22,8 @@
     "description_en": "Email marketing and customer journey automation, with segmentation and optional CRM capabilities.",
     "price_verified_on": "2026-09-26",
     "verdict_fr": {
-      "keep_if": "Vous envoyez des campagnes régulières et avez besoin de parcours conditionnels selon les comportements ou attributs des contacts",
-      "avoid_if": "Vous voulez un forfait gratuit durable ou votre liste dépasse les limites de l’essai sans budget établi",
+      "keep_if": "Tu envoies des campagnes régulières et as besoin de parcours conditionnels selon les comportements ou attributs des contacts",
+      "avoid_if": "Tu veux un forfait gratuit durable ou ta liste dépasse les limites de l’essai sans budget établi",
       "strengths": [
         "Automatisations conditionnelles pour adapter les parcours aux actions des contacts",
         "Segmentation et campagnes email réunies dans le même environnement",
@@ -65,8 +65,8 @@
     "description_en": "Modern, data-focused CRM: flexible data model, email/calendar sync and automation, designed for go-to-market teams.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous voulez un CRM flexible qui s'adapte à votre modèle de données",
-      "avoid_if": "Vous cherchez un CRM gratuit pour une grande équipe",
+      "keep_if": "Tu veux un CRM flexible qui s'adapte à ton modèle de données",
+      "avoid_if": "Tu cherches un CRM gratuit pour une grande équipe",
       "strengths": [
         "Modèle de données très flexible",
         "Interface moderne et rapide à prendre en main",
@@ -148,8 +148,8 @@
     "description_en": "Simple CRM for small businesses, with a free plan up to 250 contacts.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous gérez une petite équipe ou une freelance avec une structure de vente simple",
-      "avoid_if": "Vous avez besoin d'une solution multilingue ou d'une localisation poussée",
+      "keep_if": "Tu gères une petite équipe ou une freelance avec une structure de vente simple",
+      "avoid_if": "Tu as besoin d'une solution multilingue ou d'une localisation poussée",
       "strengths": [
         "Interface conviviale et facile à mettre en place",
         "Plan gratuit utilisable à titre permanent",
@@ -188,8 +188,8 @@
     "description_en": "Sales CRM with built-in calling, SMS, and email — no external tools.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous gérez une équipe commerciale ayant besoin d'appels intégrés au CRM",
-      "avoid_if": "Votre budget n'autorise que des micro-forfaits",
+      "keep_if": "Tu gères une équipe commerciale ayant besoin d'appels intégrés au CRM",
+      "avoid_if": "Ton budget n'autorise que des micro-forfaits",
       "strengths": [
         "Communications (appels, SMS, email) intégrées nativement",
         "Assistant IA pour la prospection et la gestion des ventes",
@@ -274,8 +274,8 @@
     "description_en": "Lightweight, collaborative CRM for relationships (recruiting, sales, partnerships), with built-in contact enrichment.",
     "price_verified_on": "2026-06-27",
     "verdict_fr": {
-      "keep_if": "Vous prospectiez beaucoup sur LinkedIn",
-      "avoid_if": "Vous ne faites pas de vente complexe B2B",
+      "keep_if": "Tu prospectes beaucoup sur LinkedIn",
+      "avoid_if": "Tu ne fais pas de vente complexe B2B",
       "strengths": [
         "Intégration LinkedIn exceptionnelle pour prospection",
         "IA performante pour suivis automatisés et enrichissement",
@@ -360,8 +360,8 @@
     "description_en": "All-in-one CRM with marketing, sales, and customer service, generous free plan to start.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous cherchez plateforme CRM complète pour croissance",
-      "avoid_if": "Vous voulez juste CRM avec rien d'autre",
+      "keep_if": "Tu cherches plateforme CRM complète pour croissance",
+      "avoid_if": "Tu veux juste CRM avec rien d'autre",
       "strengths": [
         "Vraiment tout-en-un : CRM, marketing, vente, support",
         "Free tier très généreux pour démarrer",
@@ -400,8 +400,8 @@
     "description_en": "CRM with native project management built in — won opportunities turn into projects.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous gérez simultanément ventes, projets et support client",
-      "avoid_if": "Vous cherchez un plan gratuit ou très bon marché",
+      "keep_if": "Tu gères simultanément ventes, projets et support client",
+      "avoid_if": "Tu cherches un plan gratuit ou très bon marché",
       "strengths": [
         "Plateforme unifiée : ventes, projets, support, marketing en un seul lieu",
         "AI Copilot pour automatiser les tâches répétitives",
@@ -443,8 +443,8 @@
     "description_en": "Easy-to-use CRM for sales.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous gérez une équipe de vente avec un processus d'entonnoir classique",
-      "avoid_if": "Vous cherchez un CRM gratuit",
+      "keep_if": "Tu gères une équipe de vente avec un processus d'entonnoir classique",
+      "avoid_if": "Tu cherches un CRM gratuit",
       "strengths": [
         "Pipeline visuel très intuitif et efficace",
         "Automatisations natives pour le suivi du cycle de vente",
@@ -486,8 +486,8 @@
     "description_en": "CRM for SMEs selling in B2B.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Votre équipe passe trop de temps à saisir manuellement des données CRM",
-      "avoid_if": "Vous cherchez un CRM très bon marché ou gratuit",
+      "keep_if": "Ton équipe passe trop de temps à saisir manuellement des données CRM",
+      "avoid_if": "Tu cherches un CRM très bon marché ou gratuit",
       "strengths": [
         "Automatisation aggressive de la collecte de données client",
         "Intégration directe dans le sidebar Google Workspace/Office 365",
@@ -529,8 +529,8 @@
     "description_en": "Customer relationship management software and cloud solutions.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous êtes une équipe de ventes structurée et vous avez besoin d'une source unique pour les leads et contrats",
-      "avoid_if": "Vous êtes un freelance ou une petite équipe avec un budget limité",
+      "keep_if": "Tu es une équipe de ventes structurée et tu as besoin d'une source unique pour les leads et contrats",
+      "avoid_if": "Tu es un freelance ou une petite équipe avec un budget limité",
       "strengths": [
         "Ecosystème très vaste et mature avec des décennies de mise à jour",
         "Flexibilité maximale grâce aux modules et extensions",
@@ -575,8 +575,8 @@
     ],
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous êtes agence/prestataire de services avec équipe",
-      "avoid_if": "Vous avez besoin d'un CRM très avancé (meilleur Salesforce/HubSpot)",
+      "keep_if": "Tu es agence/prestataire de services avec équipe",
+      "avoid_if": "Tu as besoin d'un CRM très avancé (meilleur Salesforce/HubSpot)",
       "strengths": [
         "Suite française entièrement intégrée (CRM + facturation + projets)",
         "Automatisations puissantes (workflows)",
@@ -620,8 +620,8 @@
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Vous exploitez un commerce physique avec des visites récurrentes",
-      "avoid_if": "Votre activité est uniquement en ligne ou repose sur des achats très peu fréquents",
+      "keep_if": "Tu exploites un commerce physique avec des visites récurrentes",
+      "avoid_if": "Ton activité est uniquement en ligne ou repose sur des achats très peu fréquents",
       "strengths": [
         "Aucune application à installer côté client",
         "Fidélité, CRM et avis Google réunis",
@@ -714,8 +714,8 @@
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Vous souhaitez regrouper contacts, relances et support dans une petite équipe",
-      "avoid_if": "Un CRM existant répond déjà au besoin ou vos automatisations sont très spécifiques",
+      "keep_if": "Tu souhaites regrouper contacts, relances et support dans une petite équipe",
+      "avoid_if": "Un CRM existant répond déjà au besoin ou tes automatisations sont très spécifiques",
       "strengths": [
         "CRM, marketing et support dans une même suite",
         "Offre gratuite pour démarrer avec une petite base",

@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — design-tools
 # Generated from src/data/tools_index.json
-# Family: design-tools (129 of 1265 canonical tools)
+# Family: design-tools (129 of 1276 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -22,8 +22,8 @@
     "description_en": "SketchUp tools for simple architectural elements: stairs, openings and construction details.",
     "price_verified_on": "2026-05-10",
     "verdict_fr": {
-      "keep_if": "Vous êtes architect ou designer et produisez beaucoup de modèles 3D",
-      "avoid_if": "Vous cherchez une solution entièrement gratuite",
+      "keep_if": "Tu es architect ou designer et produis beaucoup de modèles 3D",
+      "avoid_if": "Tu cherches une solution entièrement gratuite",
       "strengths": [
         "Gain de temps spectaculaire sur la génération d'escaliers et portes",
         "Outils très paramétriques et flexibles",
@@ -393,8 +393,8 @@
     "description_en": "UI prototyping and design (discontinued).",
     "price_verified_on": "2026-08-28",
     "verdict_fr": {
-      "keep_if": "Vous avez des projets XD existants à maintenir",
-      "avoid_if": "Vous démarrez un nouveau projet UI : XD n'est plus développé, préférez Figma",
+      "keep_if": "Tu as des projets XD existants à maintenir",
+      "avoid_if": "Tu démarres un nouveau projet UI : XD n'est plus développé, préfère Figma",
       "strengths": [
         "Design d'interface et prototypage vectoriels",
         "Repeat grid pratique pour listes et galeries",
@@ -654,8 +654,8 @@
     "description_en": "Online collaborative platform for saving, organizing, and discovering content (photos, notes, files, web pages). Editable channels for human-curated research. Active community networks without algorithmic recommendations.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous archivez du contenu créatif ou de recherche de façon régulière",
-      "avoid_if": "Vous cherchez surtout un outil de partage social (Instagram, Pinterest)",
+      "keep_if": "Tu archives du contenu créatif ou de recherche de façon régulière",
+      "avoid_if": "Tu cherches surtout un outil de partage social (Instagram, Pinterest)",
       "strengths": [
         "Plateforme indépendante, pas d'algorithme de recommandation",
         "Curation humaine dans un écosystème respectueux",
@@ -700,8 +700,8 @@
     ],
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous rendez des scènes complexes pour cinéma, TV ou jeux",
-      "avoid_if": "Vous débutez en 3D et cherchez un rendu simple et gratuit",
+      "keep_if": "Tu rends des scènes complexes pour cinéma, TV ou jeux",
+      "avoid_if": "Tu débutes en 3D et cherches un rendu simple et gratuit",
       "strengths": [
         "Rendu professionnel et prévisible pour cinéma/TV",
         "Intégration forte avec Maya/3ds Max/Houdini",
@@ -829,8 +829,8 @@
     "description_en": "Professional computer-aided design (CAD) software for modeling, technical 2D and 3D drawing. Widely used by architects, engineers, and designers for plans, schematics, and complex mockups.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous faites de la conception technique ou architecturale professionnelle",
-      "avoid_if": "Vous cherchez une solution gratuite ou peu coûteuse",
+      "keep_if": "Tu fais de la conception technique ou architecturale professionnelle",
+      "avoid_if": "Tu cherches une solution gratuite ou peu coûteuse",
       "strengths": [
         "Standard de facto pour la CAO technique",
         "Très riche ensemble d'outils de modélisation",
@@ -910,8 +910,8 @@
     "description_fr": "Bibliothèque d'avatars personnalisables, gratuits et utilisables commercialement sans limitation. Disponible en téléchargement PNG, en fichier Figma, Sketch et Adobe XD, ainsi que via plugin Figma.",
     "description_en": "Library of over 600 customizable avatars, free and available for commercial use without restriction. Available as PNG downloads, Figma files, Sketch and Adobe XD files, and via Figma plugin.",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'avatars divers pour une application, un site, ou un système de design, et vous refusez de payer pour une bibliothèque commerciale",
-      "avoid_if": "Vous avez besoin d'avatars ultra-réalistes, photographiques ou avec styles très spécifiques (illustrations maison requises)",
+      "keep_if": "Tu as besoin d'avatars divers pour une application, un site, ou un système de design, et tu refuses de payer pour une bibliothèque commerciale",
+      "avoid_if": "Tu as besoin d'avatars ultra-réalistes, photographiques ou avec styles très spécifiques (illustrations maison requises)",
       "strengths": [
         "Entièrement gratuit sans conditions : aucun coût, aucune surprise de licence, aucune attribution forcée",
         "Licence commerciale d'usage illimité : libre sur tous les projets clients et internes",
@@ -955,8 +955,8 @@
     "verdict_fr": {
       "score": "3.2/5",
       "label": "Bon",
-      "keep_if": "Vous créez régulièrement du texte ou des formes courbes et ondulantes",
-      "avoid_if": "Vous êtes débutant et voulez tester avant d'acheter (pas de démo gratuite)",
+      "keep_if": "Tu crées régulièrement du texte ou des formes courbes et ondulantes",
+      "avoid_if": "Tu es débutant et veux tester avant d'acheter (pas de démo gratuite)",
       "strengths": [
         "Déformations fluides et contrôlables avec grande précision",
         "Licence perpétuelle (pas d'abonnement)",
@@ -1086,8 +1086,8 @@
     "description_en": "Logo, business card and visual identity creator for freelancers and SMBs.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'un logo ou branding rapide sans designer",
-      "avoid_if": "Vous recherchez un résultat unique et très professionnel",
+      "keep_if": "Tu as besoin d'un logo ou branding rapide sans designer",
+      "avoid_if": "Tu recherches un résultat unique et très professionnel",
       "strengths": [
         "Accès gratuit pour explorer les templates",
         "Création rapide de multiples concepts",
@@ -1132,8 +1132,8 @@
     ],
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous cherchez un logo rapide et abordable",
-      "avoid_if": "Vous avez besoin d'un logo réellement unique et sur-mesure",
+      "keep_if": "Tu cherches un logo rapide et abordable",
+      "avoid_if": "Tu as besoin d'un logo réellement unique et sur-mesure",
       "strengths": [
         "Paiement unique, pas d'abonnement",
         "IA propose plusieurs concepts originaux",
@@ -1175,8 +1175,8 @@
     "description_en": "Brand management platform (brand guidelines) to centralize and share visual rules, logos, typography, colors with team or partners. Enables collaboration and asset validation.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous gérez une marque complexe avec multiples guideline",
-      "avoid_if": "Vous cherchez un outil de création de logos ou design (Brandpad ne crée pas, organise)",
+      "keep_if": "Tu gères une marque complexe avec multiples guideline",
+      "avoid_if": "Tu cherches un outil de création de logos ou design (Brandpad ne crée pas, organise)",
       "strengths": [
         "Plan Starter gratuit très complet",
         "Parfait pour les grands comptes et agences",
@@ -1347,8 +1347,8 @@
     "description_fr": "Collection de templates Framer sélectionnés et conçus par un créateur et quelques contributeurs de confiance, destinés aux founders et entrepreneurs qui privilégient le design. Le concept est simple : choisir un template, adapter le contenu, et lancer.",
     "description_en": "Curated collection of Framer templates designed by a creator and trusted contributors for founders and entrepreneurs who value design. The concept is simple: pick a template, swap your content, and launch.",
     "verdict_fr": {
-      "keep_if": "Vous êtes un founder ou entrepreneur qui lance un produit et avez besoin d'un site de qualité rapidement",
-      "avoid_if": "Vous voulez une offre groupée : Cosmaha ne propose que l'achat à l'unité",
+      "keep_if": "Tu es un founder ou entrepreneur qui lance un produit et as besoin d'un site de qualité rapidement",
+      "avoid_if": "Tu veux une offre groupée : Cosmaha ne propose que l'achat à l'unité",
       "strengths": [
         "Collection resserrée plutôt que pléthorique : chaque template est sélectionné avec soin",
         "Design de très haute qualité pensé pour founders et entreprises qui valorisent l'esthétique",
@@ -1390,8 +1390,8 @@
     "description_en": "SketchUp plugin to create smooth surfaces and 3D 'skins' by connecting contours. Includes: Loft by Spline, Loft along Path, Skinning. Useful for organic modeling, complex curved surfaces, product design.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous modélisez des surfaces courbes complexes en SketchUp",
-      "avoid_if": "Vous utilisez un autre logiciel 3D (Rhino, Fusion, Blender)",
+      "keep_if": "Tu modélises des surfaces courbes complexes en SketchUp",
+      "avoid_if": "Tu utilises un autre logiciel 3D (Rhino, Fusion, Blender)",
       "strengths": [
         "Versions anciennes entièrement gratuites",
         "Très efficace pour créer des surfaces lisses",
@@ -1565,8 +1565,8 @@
     "description_en": "Automated product mockup generator with API and batch export.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous vendez des produits sur e-commerce et avez besoin de mockups rapides",
-      "avoid_if": "Vous faites du design de mockup hautement personnalisé ou unique",
+      "keep_if": "Tu vends des produits sur e-commerce et as besoin de mockups rapides",
+      "avoid_if": "Tu fais du design de mockup hautement personnalisé ou unique",
       "strengths": [
         "Génération ultra-rapide de centaines de mockups",
         "API et intégrations directes aux plateformes populaires",
@@ -1689,8 +1689,8 @@
     "description_fr": "Bibliothèque de composants et de templates Framer prêts à copier-coller, conçus pour des sites SaaS, des portfolios et des pages d'atterrissage. Tous les éléments sont responsifs et optimisés pour le web moderne.",
     "description_en": "Library of 500+ copy-paste-ready Framer components and templates designed for SaaS, portfolios and landing pages. All elements are responsive and optimized for modern web standards.",
     "verdict_fr": {
-      "keep_if": "Vous travaillez fréquemment dans Framer et construisez de nombreux projets différents",
-      "avoid_if": "Vous n'utilisez Framer que de façon très ponctuelle avec peu de projets",
+      "keep_if": "Tu travailles fréquemment dans Framer et construis de nombreux projets différents",
+      "avoid_if": "Tu n'utilises Framer que de façon très ponctuelle avec peu de projets",
       "strengths": [
         "Catalogue très riche de 500+ composants et templates prêts à l'emploi",
         "Tous les éléments sont copy-paste ready, ce qui réduit drastiquement le temps d'intégration",
@@ -1732,8 +1732,8 @@
     "description_en": "Free SketchUp extension by Christina Eneroth that automatically generates all possible faces from a selection of edges.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous importez régulièrement des fichiers DWG/DWF ou wireframe en SketchUp",
-      "avoid_if": "Vous ne travaillez jamais avec des fichiers wireframe",
+      "keep_if": "Tu importes régulièrement des fichiers DWG/DWF ou wireframe en SketchUp",
+      "avoid_if": "Tu ne travailles jamais avec des fichiers wireframe",
       "strengths": [
         "Entièrement gratuit, aucun frais",
         "Économise énormément de temps sur traçage manuel de faces",
@@ -1815,8 +1815,8 @@
     "description_en": "Marketplace for ready-to-use templates, themes, graphics, and creative assets.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous cherchez un asset ou template spécifique et payez uniquement ce dont vous avez besoin",
-      "avoid_if": "Vous avez besoin de très nombreux assets régulièrement (utiliser Envato Elements)",
+      "keep_if": "Tu cherches un asset ou template spécifique et paies uniquement ce dont tu as besoin",
+      "avoid_if": "Tu as besoin de très nombreux assets régulièrement (utiliser Envato Elements)",
       "strengths": [
         "Marché décentralisé avec millions d'assets de qualité vérifiée",
         "Payez uniquement ce dont vous avez besoin, pas d'abonnement",
@@ -1990,8 +1990,8 @@
     "description_en": "Collaborative digital whiteboard by Figma for brainstorming, team alignment, and planning. Included free with all Figma plans, no additional cost.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous utilisez déjà Figma en équipe",
-      "avoid_if": "Vous cherchez un tableau blanc autonome gratuit (préférez Excalidraw)",
+      "keep_if": "Tu utilises déjà Figma en équipe",
+      "avoid_if": "Tu cherches un tableau blanc autonome gratuit (préfère Excalidraw)",
       "strengths": [
         "Inclus sans frais supplémentaires dans Figma",
         "Intégration seamless avec les designs Figma et vos outils (Asana, Jira)",
@@ -2076,8 +2076,8 @@
     "description_en": "Controlled brand templates teams can adapt at scale inside Figma.",
     "price_verified_on": "2026-08-29",
     "verdict_fr": {
-      "keep_if": "Votre équipe design doit fournir des modèles de marque réutilisables au marketing",
-      "avoid_if": "Vous cherchez un outil autonome sans dépendance à l'écosystème Figma",
+      "keep_if": "Ton équipe design doit fournir des modèles de marque réutilisables au marketing",
+      "avoid_if": "Tu cherches un outil autonome sans dépendance à l'écosystème Figma",
       "strengths": [
         "Relie directement les modèles aux ressources et composants déjà présents dans Figma",
         "Protège la cohérence visuelle grâce aux restrictions d'édition",
@@ -2119,8 +2119,8 @@
     "description_en": "Developer workspace inside Figma Design files for inspecting interfaces, connecting design and code, and managing handoff. It requires Figma and a Dev or Full seat on a paid plan.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vos développeurs livrent régulièrement des interfaces conçues dans Figma",
-      "avoid_if": "Vous n'utilisez pas Figma Design",
+      "keep_if": "Tes développeurs livrent régulièrement des interfaces conçues dans Figma",
+      "avoid_if": "Tu n'utilises pas Figma Design",
       "strengths": [
         "Centralise les spécifications dans le fichier source",
         "Relie les composants de design aux composants réels",
@@ -2162,8 +2162,8 @@
     "description_en": "Illustration workspace and advanced vector toolset built into Figma Design. Draw works inside Figma files and is not a standalone application.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous illustrez dans des fichiers Figma déjà partagés",
-      "avoid_if": "Vous n'utilisez pas Figma Design",
+      "keep_if": "Tu illustres dans des fichiers Figma déjà partagés",
+      "avoid_if": "Tu n'utilises pas Figma Design",
       "strengths": [
         "Même fichier et même collaboration que Figma Design",
         "Outils expressifs sans changer d'application",
@@ -2205,8 +2205,8 @@
     "description_en": "Collaborative presentation product built into Figma for creating decks, embedding prototypes, and engaging an audience. Advanced Design mode requires a Full seat.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous êtes sur Figma et avez besoin de présenter vos designs",
-      "avoid_if": "Vous avez besoin de transitions et animations très complexes",
+      "keep_if": "Tu es sur Figma et as besoin de présenter tes designs",
+      "avoid_if": "Tu as besoin de transitions et animations très complexes",
       "strengths": [
         "Inclus gratuit avec Figma Free et tous les plans",
         "Accès complet à Auto Layout, composants et design systems",
@@ -2291,8 +2291,8 @@
     "description_en": "SketchUp extension for architects and designers. Creates parametric, responsive architectural elements (doors, windows, stairs). Includes WallCutter for automatic opening creation in layered walls.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous êtes architecte ou designer utilisant SketchUp",
-      "avoid_if": "Vous n'utilisez pas SketchUp",
+      "keep_if": "Tu es architecte ou designer utilisant SketchUp",
+      "avoid_if": "Tu n'utilises pas SketchUp",
       "strengths": [
         "Composants paramétriques réactifs (maintiennent proportions)",
         "WallCutter automatise la découpe de murs",
@@ -2372,8 +2372,8 @@
     "description_fr": "Catalogue de templates conçus pour Framer, Webflow et Figma, couvrant SaaS, agences, portfolios, ecommerce, santé et immobilier. Chaque template est pensé pour conversion et facile à adapter.",
     "description_en": "Catalogue of templates designed for Framer, Webflow and Figma, covering SaaS, agencies, portfolios, ecommerce, healthcare and real estate. Each template is built for conversion and easy to adapt.",
     "verdict_fr": {
-      "keep_if": "Vous utilisez Framer et aimeriez un accès à des templates variés sur plusieurs segments (SaaS, portfolio, ecommerce)",
-      "avoid_if": "Vous voulez un accès illimité à tout le catalogue : Flowcub ne propose que l'achat à l'unité",
+      "keep_if": "Tu utilises Framer et aimerais un accès à des templates variés sur plusieurs segments (SaaS, portfolio, ecommerce)",
+      "avoid_if": "Tu veux un accès illimité à tout le catalogue : Flowcub ne propose que l'achat à l'unité",
       "strengths": [
         "Tarification flexible : le prix d'un template varie selon sa complexité",
         "Disponible sur trois plateformes (Framer, Webflow, Figma) pour une couverture complète",
@@ -2458,8 +2458,8 @@
     "description_en": "Simple font manager to organize, activate, and test typefaces.",
     "price_verified_on": "2026-06-15",
     "verdict_fr": {
-      "keep_if": "Vous avez une large collection de polices à organiser",
-      "avoid_if": "Vous avez très peu de polices (le finder suffit)",
+      "keep_if": "Tu as une large collection de polices à organiser",
+      "avoid_if": "Tu as très peu de polices (le finder suffit)",
       "strengths": [
         "Entièrement gratuit pour les besoins core",
         "Fonctionne identiquement sur Mac, Windows, Linux",
@@ -2587,8 +2587,8 @@
     "description_en": "Paid SketchUp desktop extension that rounds, bevels, subdivides, or chops the corners of 3D shapes. It requires LibFredo6 and SketchUcation ExtensionStore.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous arrondissez régulièrement des arêtes dans vos modèles",
-      "avoid_if": "Vous cherchez un outil gratuit pour les coins arrondis",
+      "keep_if": "Tu arrondisses régulièrement des arêtes dans tes modèles",
+      "avoid_if": "Tu cherches un outil gratuit pour les coins arrondis",
       "strengths": [
         "Outil extrêmement spécialisé et rapide",
         "Contrôle précis du rayon et des paramètres",
@@ -2717,8 +2717,8 @@
     "description_fr": "Bibliothèque et plateforme collaborative autour des fichiers CAO.",
     "description_en": "CAD file library and collaboration platform.",
     "verdict_fr": {
-      "keep_if": "Vous cherchez des modèles CAO prêts à l'emploi",
-      "avoid_if": "Vous cherchez un outil de collaboration CAO (Workbench n'existe plus)",
+      "keep_if": "Tu cherches des modèles CAO prêts à l'emploi",
+      "avoid_if": "Tu cherches un outil de collaboration CAO (Workbench n'existe plus)",
       "strengths": [
         "Bibliothèque très fournie et gratuite",
         "Communauté active de professionnels",
@@ -2760,8 +2760,8 @@
     "description_en": "Suite of Blender add-ons for non-destructive hard-surface modeling. Combines Hard Ops (boolean manager) and Boxcutter (interactive cutting tool). Optimized workflow for concept artists, weapon/prop designers, and industrial design artists.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous modélisez du hard-surface (mécanique, sci-fi, objets géométriques)",
-      "avoid_if": "Vous faites surtout du sculpting organique ou du modeling fluide",
+      "keep_if": "Tu modélises du hard-surface (mécanique, sci-fi, objets géométriques)",
+      "avoid_if": "Tu fais surtout du sculpting organique ou du modeling fluide",
       "strengths": [
         "Workflow révolutionnaire pour le hard-surface",
         "Interface ultra-rapide et intuitive",
@@ -2845,8 +2845,8 @@
     "description_en": "Access 150,000+ icons from all libraries directly in Figma.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'icônes gratuites et open source",
-      "avoid_if": "Vous cherchez des icônes premium ou très spécialisées",
+      "keep_if": "Tu as besoin d'icônes gratuites et open source",
+      "avoid_if": "Tu cherches des icônes premium ou très spécialisées",
       "strengths": [
         "Entièrement gratuit et open source",
         "Accès à 300 000+ icônes de 100+ collections",
@@ -2885,8 +2885,8 @@
     "description_en": "Library of icons, illustrations, and photos with built-in AI editing tools.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'icônes cohérentes pour vos interfaces",
-      "avoid_if": "Vous acceptez l'attribution et le gratuit vous suffit",
+      "keep_if": "Tu as besoin d'icônes cohérentes pour tes interfaces",
+      "avoid_if": "Tu acceptes l'attribution et le gratuit te suffit",
       "strengths": [
         "Très large catalogue d'assets cohérents",
         "Plugins pour les outils de design courants",
@@ -2923,8 +2923,8 @@
     "description_fr": "Catalogue de templates Framer prêts à convertir, conçus pour être faciles à personnaliser et être parfaits sur tous les appareils. Chaque template est livré avec des instructions détaillées et des mises à jour permanentes.",
     "description_en": "Catalogue of conversion-ready Framer templates designed for easy customization and responsive perfection across devices. Each template includes detailed instructions and lifetime updates.",
     "verdict_fr": {
-      "keep_if": "Vous travaillez dans Framer et livrez régulièrement des sites clients",
-      "avoid_if": "Vous n'avez besoin que d'un seul template : l'achat individuel ailleurs sera plus économique",
+      "keep_if": "Tu travailles dans Framer et livres régulièrement des sites clients",
+      "avoid_if": "Tu n'as besoin que d'un seul template : l'achat individuel ailleurs sera plus économique",
       "strengths": [
         "Templates très bien pensés pour la conversion et l'expérience utilisateur",
         "Accès permanent aux mises à jour et amélioration des templates",
@@ -2966,8 +2966,8 @@
     "description_en": "Paid SketchUp desktop extension for extruding multiple faces through thickening, tapering, molding, trimming, and hole modes. It requires LibFredo6 and SketchUcation Tools.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous modélisez en SketchUp régulièrement",
-      "avoid_if": "L'outil natif Push/Pull de SketchUp vous suffit",
+      "keep_if": "Tu modélises en SketchUp régulièrement",
+      "avoid_if": "L'outil natif Push/Pull de SketchUp te suffit",
       "strengths": [
         "Réunit plusieurs méthodes d'extrusion dans une interface cohérente",
         "Beaucoup plus puissant que l'outil natif Push/Pull",
@@ -3004,8 +3004,8 @@
     "description_fr": "Plugin Framer réunissant plus de mille sections et quatre cents composants d'interface prêts à poser, accessibles depuis le menu d'actions rapides de Framer. Destiné aux freelances et aux équipes qui produisent des sites en série.",
     "description_en": "Framer plugin bundling over a thousand ready-made sections and four hundred interface components, reachable from Framer's quick-action menu. Aimed at freelancers and teams shipping sites in volume.",
     "verdict_fr": {
-      "keep_if": "Vous travaillez déjà dans Framer et livrez des sites régulièrement",
-      "avoid_if": "Vous n'utilisez pas Framer : le plugin ne s'utilise pas seul",
+      "keep_if": "Tu travailles déjà dans Framer et livres des sites régulièrement",
+      "avoid_if": "Tu n'utilises pas Framer : le plugin ne s'utilise pas seul",
       "strengths": [
         "Bibliothèque très fournie, couvrant la plupart des sections courantes",
         "Achat unique, sans abonnement récurrent",
@@ -3042,8 +3042,8 @@
     "description_fr": "Catalogue de templates Framer premium conçus pour convertir les visiteurs en clients, adaptés aux designers indépendants et aux petites agences qui cherchent à accélérer leur production sans compromettre la qualité.",
     "description_en": "Catalogue of premium Framer templates designed to convert visitors into customers, ideal for freelance designers and small agencies who want to accelerate production without compromising quality.",
     "verdict_fr": {
-      "keep_if": "Vous livrez régulièrement des sites et voulez accélérer la phase de conception sans sacrifier la conversion",
-      "avoid_if": "Vous n'avez besoin que d'un seul template : l'achat individuel ailleurs peut être moins cher",
+      "keep_if": "Tu livres régulièrement des sites et veux accélérer la phase de conception sans sacrifier la conversion",
+      "avoid_if": "Tu n'as besoin que d'un seul template : l'achat individuel ailleurs peut être moins cher",
       "strengths": [
         "Des templates pensés pour la conversion, et pas seulement pour l'esthétique",
         "Tarification claire et affichée à l'unité, sans abonnement",
@@ -3085,8 +3085,8 @@
     "description_en": "SketchUp's professional 2D drafting and layout software that converts 3D models into comprehensive construction documentation and presentations with associative dimensions and annotations.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous travaillez avec SketchUp Pro ou Studio pour des projets d'architecture",
-      "avoid_if": "Vous cherchez un outil de mise en page autonome et gratuit",
+      "keep_if": "Tu travailles avec SketchUp Pro ou Studio pour des projets d'architecture",
+      "avoid_if": "Tu cherches un outil de mise en page autonome et gratuit",
       "strengths": [
         "Intégration native avec SketchUp Pro et Studio",
         "Cotations associatives qui se mettent à jour automatiquement",
@@ -3130,8 +3130,8 @@
     ],
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'un logo rapidement sans budget designer",
-      "avoid_if": "Vous cherchez uniquement une création gratuite sans fonction de téléchargement",
+      "keep_if": "Tu as besoin d'un logo rapidement sans budget designer",
+      "avoid_if": "Tu cherches uniquement une création gratuite sans fonction de téléchargement",
       "strengths": [
         "Générateur IA très accessible sans compétences de design",
         "Création rapide de logos professionnels",
@@ -3262,8 +3262,8 @@
     ],
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous produisez régulièrement des rendus photoréalistes pour des projets architecturaux",
-      "avoid_if": "Vous cherchez un rendu gratuit pour une visualisation ponctuelle",
+      "keep_if": "Tu produis régulièrement des rendus photoréalistes pour des projets architecturaux",
+      "avoid_if": "Tu cherches un rendu gratuit pour une visualisation ponctuelle",
       "strengths": [
         "Rendu temps réel très rapide, itération immédiate",
         "Intégration native avec SketchUp, Revit, AutoCAD",
@@ -3305,8 +3305,8 @@
     "description_en": "AI-powered UI component and prototype generator from prompts.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Votre équipe crée régulièrement des prototypes UI et cherche à accélérer l'itération",
-      "avoid_if": "Vous cherchez surtout de l'édition Figma avancée (Magic Patterns est des prototypes rapides)",
+      "keep_if": "Ton équipe crée régulièrement des prototypes UI et cherche à accélérer l'itération",
+      "avoid_if": "Tu cherches surtout de l'édition Figma avancée (Magic Patterns est des prototypes rapides)",
       "strengths": [
         "Génération de prototypes UI très rapide à partir d'idées",
         "IA adaptée aux workflows design-engineering collaboratif",
@@ -3478,12 +3478,12 @@
       "free": "Gratuit avec 3 boards modifiables",
       "paid": "Starter à 8 $ par membre et par mois, facturé annuellement"
     },
-    "description_fr": "Tableau blanc collaboratif en ligne",
-    "description_en": "Online collaborative whiteboard.",
+    "description_fr": "Miro est un tableau blanc en ligne où une équipe place post-its, schémas et documents pour réfléchir ensemble.",
+    "description_en": "Miro is an online whiteboard where a team places sticky notes, diagrams and documents to think together.",
     "price_verified_on": "2026-08-28",
     "verdict_fr": {
-      "keep_if": "Vous animez des ateliers collaboratifs à distance",
-      "avoid_if": "Un simple doc ou tableau suffit à votre équipe",
+      "keep_if": "Tu animes des ateliers collaboratifs à distance",
+      "avoid_if": "Un simple doc ou tableau suffit à ton équipe",
       "strengths": [
         "Canvas infini et collaboration fluide",
         "Nombreux modèles prêts à l'emploi",
@@ -3520,8 +3520,8 @@
     "description_fr": "Générateur de mockups en ligne proposant une vaste bibliothèque de mockups de produits en contexte réel (appareils, supports imprimés, environnements). Disponible directement en ligne, et via plugins pour Figma et Adobe Express.",
     "description_en": "Online mockup generator offering a large library of product mockups in real-world contexts (devices, print materials, environments). Available via web browser, plus plugins for Figma and Adobe Express.",
     "verdict_fr": {
-      "keep_if": "Vous produisez des visuels commerciaux (pages d'atterrissage, réseaux sociaux, portfolios) et souhaitez montrer vos créations en contexte réel sans frais de photographie",
-      "avoid_if": "Vous ne produisez que des mockups occasionnels : le coût de l'abonnement sera mal amorti",
+      "keep_if": "Tu produis des visuels commerciaux (pages d'atterrissage, réseaux sociaux, portfolios) et souhaites montrer tes créations en contexte réel sans frais de photographie",
+      "avoid_if": "Tu ne produis que des mockups occasionnels : le coût de l'abonnement sera mal amorti",
       "strengths": [
         "Bibliothèque très fournie régulièrement mise à jour, couvrant mains, appareils, supports imprimés et environnements",
         "Export illimité en 4K sur les plans payants, sans rationnement",
@@ -3691,8 +3691,8 @@
     "description_en": "Library of over 5 million vector icons, by subscription or individually.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous cherchez des icônes et illustrations pour tout type de projet",
-      "avoid_if": "Vous avez besoin de photos d'actualité très fraîches (collection moins actualisée que Reuters/Getty)",
+      "keep_if": "Tu cherches des icônes et illustrations pour tout type de projet",
+      "avoid_if": "Tu as besoin de photos d'actualité très fraîches (collection moins actualisée que Reuters/Getty)",
       "strengths": [
         "Entièrement gratuit sans limite de téléchargement",
         "Licences royalty-free claires pour usage personnel et commercial",
@@ -3733,8 +3733,8 @@
     "description_fr": "Plugin SketchUp pour débits, listes de coupe, panneaux et préparation fabrication.",
     "description_en": "SketchUp plugin for cut lists, panels, and fabrication preparation.",
     "verdict_fr": {
-      "keep_if": "Vous travaillez avec SketchUp (desktop) et faites de l'ébénisterie ou menuiserie",
-      "avoid_if": "Vous utilisez exclusivement SketchUp web (version cloud) — OpenCutList ne fonctionne qu'en desktop",
+      "keep_if": "Tu travailles avec SketchUp (desktop) et fais de l'ébénisterie ou menuiserie",
+      "avoid_if": "Tu utilises exclusivement SketchUp web (version cloud) — OpenCutList ne fonctionne qu'en desktop",
       "strengths": [
         "Entièrement gratuit et open-source — aucun frais",
         "Intégration native dans SketchUp (extension officielle)",
@@ -3821,8 +3821,8 @@
     "description_en": "Online packaging design platform providing 3D mockup generator, customizable dieline templates, and 3D modeling tools—no design experience required.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous concevez emballages et avez besoin de mockups 3D rapidement",
-      "avoid_if": "Vous cherchez CAD/modélisation 3D industrielle (préférer Plasticity ou Rhino)",
+      "keep_if": "Tu conçois emballages et as besoin de mockups 3D rapidement",
+      "avoid_if": "Tu cherches CAD/modélisation 3D industrielle (préférer Plasticity ou Rhino)",
       "strengths": [
         "Accès gratuit à 5 000+ mockups et templates dieline",
         "Générateur IA pour arrière-plans produit professionnels",
@@ -3867,8 +3867,8 @@
     ],
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous cherchez alternative gratuite à Figma ou Adobe XD",
-      "avoid_if": "Vous avez besoin de la stabilité/support commercial de Figma",
+      "keep_if": "Tu cherches alternative gratuite à Figma ou Adobe XD",
+      "avoid_if": "Tu as besoin de la stabilité/support commercial de Figma",
       "strengths": [
         "Plan gratuit complet sans limite fonctionnelle (pas de freemium crippled)",
         "Édition collaborative multiplayer native (meilleur que certains payants)",
@@ -3914,8 +3914,8 @@
     ],
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous cherchez des illustrations 3D prêtes à intégrer dans une interface ou une présentation",
-      "avoid_if": "Vous exigez une grille tarifaire centralisée avant de parcourir le catalogue",
+      "keep_if": "Tu cherches des illustrations 3D prêtes à intégrer dans une interface ou une présentation",
+      "avoid_if": "Tu exiges une grille tarifaire centralisée avant de parcourir le catalogue",
       "strengths": [
         "Ressources immédiatement utilisables dans des interfaces et supports marketing",
         "Formats raster et 3D selon les packs",
@@ -3960,8 +3960,8 @@
     ],
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous faites des présentations B2B ou pitches pour clients régulièrement",
-      "avoid_if": "Vous créez un seul deck par an (Google Slides gratuit suffit)",
+      "keep_if": "Tu fais des présentations B2B ou pitches pour clients régulièrement",
+      "avoid_if": "Tu crées un seul deck par an (Google Slides gratuit suffit)",
       "strengths": [
         "Génération IA de slides fait gagner heures de design",
         "Collaboration temps réel et smoothe",
@@ -4089,8 +4089,8 @@
     "description_en": "AI-driven prototyping platform for creating complex interactions and testing prototypes on real devices (mobile, web, automotive, IoT, gaming).",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous créez des prototypes interactifs complexes avec des gestes tactiles et des capteurs",
-      "avoid_if": "Vous prototypez des interfaces simples et linéaires",
+      "keep_if": "Tu crées des prototypes interactifs complexes avec des gestes tactiles et des capteurs",
+      "avoid_if": "Tu prototypes des interfaces simples et linéaires",
       "strengths": [
         "Simulation d'interactions complexes sans code",
         "Test sur appareils réels inclus",
@@ -4131,8 +4131,8 @@
     "description_fr": "Planche de références ultra légère pour artistes, illustrateurs et 3D.",
     "description_en": "Lightweight reference board for artists, illustrators, and 3D.",
     "verdict_fr": {
-      "keep_if": "Vous travaillez avec beaucoup d'images de référence pendant vos créations",
-      "avoid_if": "Vous faites peu ou pas d'usage de références visuelles",
+      "keep_if": "Tu travailles avec beaucoup d'images de référence pendant tes créations",
+      "avoid_if": "Tu fais peu ou pas d'usage de références visuelles",
       "strengths": [
         "Paiement à votre gré pour usage personnel (très accessible)",
         "Fenêtre always-on-top idéale pour le flux de travail",
@@ -4309,8 +4309,8 @@
     ],
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous travaillez en architecture, design ou VFX avec géométrie complexe",
-      "avoid_if": "Vous faites du modeling sculptural organique (Blender ou ZBrush convient mieux)",
+      "keep_if": "Tu travailles en architecture, design ou VFX avec géométrie complexe",
+      "avoid_if": "Tu fais du modeling sculptural organique (Blender ou ZBrush convient mieux)",
       "strengths": [
         "Licence perpétuelle unique (pas d'abonnement)",
         "NURBS et précision industrielle inégalées",
@@ -4352,8 +4352,8 @@
     "description_en": "Professional font manager for design teams and studios.",
     "price_verified_on": "2026-06-15",
     "verdict_fr": {
-      "keep_if": "Vous êtes designer sur macOS avec des centaines de polices",
-      "avoid_if": "Vous utilisez Windows (RightFont est Mac-only)",
+      "keep_if": "Tu es designer sur macOS avec des centaines de polices",
+      "avoid_if": "Tu utilises Windows (RightFont est Mac-only)",
       "strengths": [
         "Gestion centralisée de milliers de polices",
         "Activation automatique des polices manquantes dans les apps de design",
@@ -4435,8 +4435,8 @@
     "description_fr": "Générateur de mockups 3D d'appareils (téléphones, tablettes, ordinateurs portables, montres) avec capacités d'animation vidéo. Application macOS avec version web en bêta public. Import natif depuis Figma, Sketch et Adobe XD.",
     "description_en": "3D device mockup generator (phones, tablets, laptops, watches) with video animation capabilities. macOS application with public beta web version. Native import from Figma, Sketch and Adobe XD.",
     "verdict_fr": {
-      "keep_if": "Vous créez des présentations visuelles ou des vidéos mettant en scène des interfaces, et vous trouvez After Effects trop complexe ou trop coûteux",
-      "avoid_if": "Vous n'avez besoin que de mockups statiques et 2D : des outils web gratuits suffisent",
+      "keep_if": "Tu crées des présentations visuelles ou des vidéos mettant en scène des interfaces, et tu trouves After Effects trop complexe ou trop coûteux",
+      "avoid_if": "Tu n'as besoin que de mockups statiques et 2D : des outils web gratuits suffisent",
       "strengths": [
         "Spécialité reconnue : pas de faux pas de généraliste, tout est pensé pour les mockups d'appareils et les vidéos",
         "Interface minimaliste et learning curve court : quelques clics suffisent, contrairement à After Effects ou Cinema 4D",
@@ -4478,8 +4478,8 @@
     "description_en": "After Effects rigging extension for quickly building flexible limbs, connecting artwork and reusing stylized character rigs.",
     "price_verified_on": "2026-09-02",
     "verdict_fr": {
-      "keep_if": "Vous animez régulièrement des personnages stylisés dans After Effects",
-      "avoid_if": "Vous avez besoin d'un système complet de squelette, marche automatique ou synchronisation labiale",
+      "keep_if": "Tu animes régulièrement des personnages stylisés dans After Effects",
+      "avoid_if": "Tu as besoin d'un système complet de squelette, marche automatique ou synchronisation labiale",
       "strengths": [
         "Rig très rapide pour les membres flexibles",
         "Styles modifiables sans refaire les animations",
@@ -4523,8 +4523,8 @@
     "verdict_fr": {
       "score": "4.4/5",
       "label": "Excellent",
-      "keep_if": "Vous construisez une app React et voulez partir d'un système de composants solide",
-      "avoid_if": "Vous travaillez avec d'autres frameworks (Vue, Angular, Svelte)",
+      "keep_if": "Tu construis une app React et veux partir d'un système de composants solide",
+      "avoid_if": "Tu travailles avec d'autres frameworks (Vue, Angular, Svelte)",
       "strengths": [
         "Complètement gratuit et open-source",
         "Hautement personnalisable, chaque composant peut être modifié",
@@ -4568,8 +4568,8 @@
     "description_en": "Skatter is a parametric object-scattering extension for SketchUp. It populates terrain and scenes with vegetation, people, vehicles, or other assets while offering modes that limit model weight.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous utilisez déjà SketchUp et peuplez souvent des paysages ou scènes urbaines",
-      "avoid_if": "Vous n'utilisez pas SketchUp, car l'extension ne fonctionne pas seule",
+      "keep_if": "Tu utilises déjà SketchUp et peuples souvent des paysages ou scènes urbaines",
+      "avoid_if": "Tu n'utilises pas SketchUp, car l'extension ne fonctionne pas seule",
       "strengths": [
         "Contrôle précis des distributions naturelles et structurées",
         "Édition non destructive des compositions",
@@ -4610,8 +4610,8 @@
     "description_fr": "Design UI/UX pour macOS",
     "description_en": "UI/UX design tool for macOS.",
     "verdict_fr": {
-      "keep_if": "Vous êtes designer macOS et faites de la conception d'UI/UX pour le web ou le mobile",
-      "avoid_if": "Vous travaillez principalement sur Windows ou Linux",
+      "keep_if": "Tu es designer macOS et fais de la conception d'UI/UX pour le web ou le mobile",
+      "avoid_if": "Tu travailles principalement sur Windows ou Linux",
       "strengths": [
         "Application native macOS très performante",
         "Collaboration temps réel et intuitive",
@@ -4785,8 +4785,8 @@
     "description_en": "Professional 3D CAD software by Dassault Systèmes for part modeling, assemblies, and drawings. Includes simulation tools, photorealistic rendering, and data management.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous faites de l'ingénierie produit et avez besoin d'un standard industrie",
-      "avoid_if": "Vous cherchez une solution gratuite ou low-cost",
+      "keep_if": "Tu fais de l'ingénierie produit et as besoin d'un standard industrie",
+      "avoid_if": "Tu cherches une solution gratuite ou low-cost",
       "strengths": [
         "Standard industrie reconnu universellement",
         "Simulation robuste et validation d'idées",
@@ -4874,8 +4874,8 @@
     "description_en": "Figma plugin for accessibility and color contrast testing. Verifies WCAG contrast ratios, simulates color blindness, manages focus order, and checks touch targets.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous concevez des interfaces et devez respecter les normes WCAG",
-      "avoid_if": "Vous n'avez pas de contrainte d'accessibilité légale",
+      "keep_if": "Tu conçois des interfaces et dois respecter les normes WCAG",
+      "avoid_if": "Tu n'as pas de contrainte d'accessibilité légale",
       "strengths": [
         "Plan gratuit robuste pour vérifier les contrastes",
         "Simulateur daltonisme très utile",
@@ -4917,8 +4917,8 @@
     "description_en": "Integrated accessibility compliance suite to detect and fix accessibility issues. Plugins for Figma, Sketch, Adobe XD; browser extension; code repository scanning. Includes contrast checking, WCAG analysis, real-time reporting.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous faites de l'UX/UI et voulez intégrer l'accessibilité dès la conception",
-      "avoid_if": "Vous êtes développeur solo et avez un budget très réduit",
+      "keep_if": "Tu fais de l'UX/UI et veux intégrer l'accessibilité dès la conception",
+      "avoid_if": "Tu es développeur solo et as un budget très réduit",
       "strengths": [
         "Tier gratuit très utilisable (contrast + daltonisme)",
         "Détection automatisée rapide des problèmes",
@@ -4998,8 +4998,8 @@
     "description_fr": "Collection de composants Framer axés sur l'animation et la 3D, construits avec WebGL, GSAP et Three.js : galeries interactives, effets de défilement, animations typographiques, arrière-plans animés. On les insère dans un projet Framer existant.",
     "description_en": "Collection of Framer components focused on animation and 3D, built with WebGL, GSAP and Three.js: interactive galleries, scroll effects, typographic animations, animated backgrounds. They are dropped into an existing Framer project.",
     "verdict_fr": {
-      "keep_if": "Vous construisez un site Framer qui doit se démarquer visuellement",
-      "avoid_if": "Vous n'utilisez pas Framer : ces composants ne s'utilisent pas ailleurs",
+      "keep_if": "Tu construis un site Framer qui doit se démarquer visuellement",
+      "avoid_if": "Tu n'utilises pas Framer : ces composants ne s'utilisent pas ailleurs",
       "strengths": [
         "Effets 3D et animations difficiles à reproduire sans compétences techniques",
         "Composants gratuits permettant d'évaluer la qualité",
@@ -5084,8 +5084,8 @@
     "description_en": "Transmutr is a 3D asset conversion and optimization application for SketchUp with a SketchUp integration. It imports external formats, simplifies geometry, prepares materials, and generates proxies; it is not merely a plugin running inside SketchUp.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous préparez régulièrement des assets externes pour les utiliser dans SketchUp",
-      "avoid_if": "Vous n'utilisez pas SketchUp comme destination principale",
+      "keep_if": "Tu prépares régulièrement des assets externes pour les utiliser dans SketchUp",
+      "avoid_if": "Tu n'utilises pas SketchUp comme destination principale",
       "strengths": [
         "Réunit conversion, simplification et préparation des matériaux",
         "Permet de garder SketchUp plus léger grâce aux proxies",
@@ -5165,8 +5165,8 @@
     "description_fr": "Plugin gratuit pour Figma, Adobe XD et Penpot qui génère des échelles typographiques modulaires à partir d'une taille de base et d'un ratio. Suppose une licence active de l'outil de design choisi.",
     "description_en": "Free plugin for Figma, Adobe XD and Penpot that generates modular typographic scales from a base size and a ratio. Requires an active license of the chosen design tool.",
     "verdict_fr": {
-      "keep_if": "Vous utilisez Figma, Adobe XD ou Penpot et devez établir rapidement une échelle typographique cohérente et modulaire",
-      "avoid_if": "Vous n'utilisez ni Figma, ni Adobe XD, ni Penpot (le plugin n'existe pas pour d'autres outils)",
+      "keep_if": "Tu utilises Figma, Adobe XD ou Penpot et dois établir rapidement une échelle typographique cohérente et modulaire",
+      "avoid_if": "Tu n'utilises ni Figma, ni Adobe XD, ni Penpot (le plugin n'existe pas pour d'autres outils)",
       "strengths": [
         "Entièrement gratuit : aucun coût, aucune barrière à l'installation ou l'utilisation",
         "Calcul instantané : génère une échelle complète en secondes, versus minutes en calcul manuel ou recherche de tableau",
@@ -5211,8 +5211,8 @@
     ],
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous produisez des rendus photogrammetriques pour des présentations pro",
-      "avoid_if": "Vous avez un budget serré et cherchez une solution gratuite",
+      "keep_if": "Tu produis des rendus photogrammetriques pour des présentations pro",
+      "avoid_if": "Tu as un budget serré et cherches une solution gratuite",
       "strengths": [
         "Technologie photogrammetrique de renommée mondiale (Emmy/Academy)",
         "Multi-plateforme (Revit, SketchUp, Rhino, 3ds Max, Cinema 4D, Blender)",
@@ -5254,8 +5254,8 @@
     "description_en": "Generate React/Tailwind UI components from a text description.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous voulez prototyper rapidement une application web",
-      "avoid_if": "Vous avez besoin d'un contrôle total sur le code et l'architecture",
+      "keep_if": "Tu veux prototyper rapidement une application web",
+      "avoid_if": "Tu as besoin d'un contrôle total sur le code et l'architecture",
       "strengths": [
         "Génération IA ultra-rapide d'applications UI/UX",
         "Version gratuite fonctionnelle pour débuter",
@@ -5335,8 +5335,8 @@
     "description_fr": "Catalogue de templates de sites prêts à la production, déclinés pour Webflow, Framer et Figma, avec des exports HTML, Next.js et Astro selon les modèles. Chaque template existe sur plusieurs plateformes, ce qui permet de choisir son outil de production.",
     "description_en": "Catalogue of production-ready website templates available for Webflow, Framer and Figma, with HTML, Next.js and Astro exports on some models. Each template exists across several platforms, letting you pick your build tool.",
     "verdict_fr": {
-      "keep_if": "Vous livrez des sites clients et cherchez à raccourcir la phase de conception",
-      "avoid_if": "Votre positionnement repose sur des maquettes entièrement sur mesure",
+      "keep_if": "Tu livres des sites clients et cherches à raccourcir la phase de conception",
+      "avoid_if": "Ton positionnement repose sur des maquettes entièrement sur mesure",
       "strengths": [
         "Un même modèle disponible sur trois plateformes, sans refaire le travail",
         "Achat unique et accès permanent, sans renouvellement",
@@ -5378,8 +5378,8 @@
     "description_en": "Wireframes, flowcharts, mind maps and docs on infinite canvas with AI.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous faites du diagramming ou wireframing collaboratif",
-      "avoid_if": "Vous avez besoin d'outils de design graphique haute fidélité (Figma)",
+      "keep_if": "Tu fais du diagramming ou wireframing collaboratif",
+      "avoid_if": "Tu as besoin d'outils de design graphique haute fidélité (Figma)",
       "strengths": [
         "Plan gratuit fonctionnel et généreux pour les indépendants",
         "Collaboration temps réel très réactive et intuitive",
@@ -5421,8 +5421,8 @@
     "description_en": "Advanced particle and VFX plugin for Cinema 4D based on a rules system (Questions and Actions). Enables control over particle simulations, smoke/fire, fluids, cloth, and destruction effects. Now included in Insydium's Fused subscription.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous produisez du VFX ou motion graphics complexe avec Cinema 4D",
-      "avoid_if": "Vous utilisez les outils GPU natifs de Cinema 4D (suffisants pour beaucoup de cas)",
+      "keep_if": "Tu produis du VFX ou motion graphics complexe avec Cinema 4D",
+      "avoid_if": "Tu utilises les outils GPU natifs de Cinema 4D (suffisants pour beaucoup de cas)",
       "strengths": [
         "Système règle-basé très flexible et puissant",
         "Intégration native Cinema 4D complète",
@@ -5464,8 +5464,8 @@
     "description_en": "Design delivery platform for product teams. Zeplin documents designs, maps user flows, tracks versions, and generates code. Includes AI Design Review to scan off-system colors, spacing inconsistencies, typos, and accessibility issues.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous coordonnez des designs avec des développeurs et des product managers",
-      "avoid_if": "Vous cherchez une solution entièrement gratuite",
+      "keep_if": "Tu coordonnes des designs avec des développeurs et des product managers",
+      "avoid_if": "Tu cherches une solution entièrement gratuite",
       "strengths": [
         "Plateforme complète de hand-off design-dev",
         "AI Review automatisée très utile (accessibilité, spacing)",
@@ -5509,8 +5509,8 @@
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Vous cherchez des références d'interface par description en langage naturel plutôt qu'en parcourant des galeries",
-      "avoid_if": "Vous avez besoin dès maintenant d'un palier payant à volume : les offres Lite, Freelancer et Pro ne sont pas encore achetables",
+      "keep_if": "Tu cherches des références d'interface par description en langage naturel plutôt qu'en parcourant des galeries",
+      "avoid_if": "Tu as besoin dès maintenant d'un palier payant à volume : les offres Lite, Freelancer et Pro ne sont pas encore achetables",
       "strengths": [
         "Plan gratuit permanent généreux, sans carte bancaire, avec un vrai quota quotidien exploitable",
         "Base de recherche visuelle large (plus de 200 000 écrans indexés)",
@@ -5556,8 +5556,8 @@
     "verdict_fr": {
       "score": "3.2/5",
       "label": "Bon",
-      "keep_if": "Vous voulez publier un site de services sans gérer un hébergement séparé",
-      "avoid_if": "Vous exigez un hébergement indépendant avec export complet garanti",
+      "keep_if": "Tu veux publier un site de services sans gérer un hébergement séparé",
+      "avoid_if": "Tu exiges un hébergement indépendant avec export complet garanti",
       "strengths": [
         "Création assistée par IA et édition visuelle",
         "Hébergement intégré et plan gratuit pour préparer son site",

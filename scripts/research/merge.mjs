@@ -226,7 +226,10 @@ function applyDossier(tool, d) {
     // A compared plan on quote carries no amount.
     if (amount == null) return fr ? `Plan ${compare.name} sur devis.` : `${compare.name} plan on quote.`;
     const per = cp.oneTime != null ? (fr ? " (licence à vie)" : " (lifetime license)") : fr ? "/mois" : "/mo";
-    return fr ? `Dès ${money(amount, g.currency, "fr")}${per}, plan ${compare.name}.` : `From ${money(amount, g.currency, "en")}${per}, ${compare.name} plan.`;
+    // The annual rate is not what a month-to-month customer pays: say so.
+    const annual = cp.oneTime == null && cp.annualPerMonth != null && cp.annualPerMonth !== cp.monthly;
+    const commitment = annual ? (fr ? " en paiement annuel" : " billed annually") : "";
+    return fr ? `Dès ${money(amount, g.currency, "fr")}${per}${commitment}, plan ${compare.name}.` : `From ${money(amount, g.currency, "en")}${per}${commitment}, ${compare.name} plan.`;
   };
   tool.pricing = { free: freeText("fr"), paid: paidText("fr") };
   tool.pricingEn = { free: freeText("en"), paid: paidText("en") };

@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — automation
 # Generated from src/data/tools_index.json
-# Family: automation (28 of 1265 canonical tools)
+# Family: automation (28 of 1276 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -21,8 +21,8 @@
     "description_fr": "Automatisation open-source alternative à Zapier.",
     "description_en": "Open-source automation alternative to Zapier.",
     "verdict_fr": {
-      "keep_if": "Vous cherchez une plateforme open-source que vous pouvez auto-héberger",
-      "avoid_if": "Vous préférez un SaaS entièrement managé sans responsabilité technique",
+      "keep_if": "Tu cherches une plateforme open-source que tu peux auto-héberger",
+      "avoid_if": "Tu préfères un SaaS entièrement managé sans responsabilité technique",
       "strengths": [
         "Entièrement open-source et auto-hébergeable",
         "Modèle pay-per-execution : transparence et scalabilité",
@@ -64,8 +64,8 @@
     "description_en": "No-code automation platform connecting more than 1,000 apps, building multi-step workflows and offering an AI copilot and agents.",
     "price_verified_on": "2026-09-02",
     "verdict_fr": {
-      "keep_if": "Vous voulez automatiser directement vos outils sans coder",
-      "avoid_if": "Vos scénarios dépassent souvent leur forfait de transactions",
+      "keep_if": "Tu veux automatiser directement tes outils sans coder",
+      "avoid_if": "Tes scénarios dépassent souvent leur forfait de transactions",
       "strengths": [
         "Plan gratuit sans limite de durée",
         "Plus de 1 000 intégrations",
@@ -153,8 +153,8 @@
     "description_en": "Native (with code) mobile app builder.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous cherchez un équilibre entre visuel et code pour développer rapidement",
-      "avoid_if": "Vous préférez un full no-code sans accès au code",
+      "keep_if": "Tu cherches un équilibre entre visuel et code pour développer rapidement",
+      "avoid_if": "Tu préfères un full no-code sans accès au code",
       "strengths": [
         "Interface visuelle puissante combinée avec accès au code complet",
         "Support des agents IA natifs (Claude, OpenAI)",
@@ -196,8 +196,8 @@
     "description_en": "SaaS to solve email security and deliverability issues.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous gérez des domaines email et avez des problèmes de délivrabilité",
-      "avoid_if": "Vous faites de la configuration minimale et cherchez des outils gratuits uniquement",
+      "keep_if": "Tu gères des domaines email et as des problèmes de délivrabilité",
+      "avoid_if": "Tu fais de la configuration minimale et cherches des outils gratuits uniquement",
       "strengths": [
         "Outils gratuits (DMARC, SPF, DKIM checkers) sans inscription",
         "Gestion DMARC complète automatisée",
@@ -279,8 +279,8 @@
     "description_en": "Turns a Google Sheets or Airtable into a mobile app with no coding.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous avez déjà un Airtable/Google Sheets avec vos données",
-      "avoid_if": "Vous avez besoin d'une architecture backend custom complexe",
+      "keep_if": "Tu as déjà un Airtable/Google Sheets avec tes données",
+      "avoid_if": "Tu as besoin d'une architecture backend custom complexe",
       "strengths": [
         "Conversion automatique tableur → app très rapide",
         "Synchronisation temps-réel avec données sources",
@@ -322,8 +322,8 @@
     "description_en": "AI no-code automation — build intelligent workflows with drag and drop.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous cherchez à automatiser des processus complexes multi-outils avec IA",
-      "avoid_if": "Vous cherchez une solution entièrement gratuite ou low-cost",
+      "keep_if": "Tu cherches à automatiser des processus complexes multi-outils avec IA",
+      "avoid_if": "Tu cherches une solution entièrement gratuite ou low-cost",
       "strengths": [
         "300+ connecteurs pré-construits aux outils métier clés",
         "Company Brain centralisé pour contexte unifié",
@@ -407,8 +407,8 @@
     "description_fr": "Automatisations en 1 clic entre 1000+ apps.",
     "description_en": "1-click automations between 1000+ apps.",
     "verdict_fr": {
-      "keep_if": "Vous n'avez pas d'expertise technique et voulez une interface simple",
-      "avoid_if": "Vous avez besoin d'automations complexes multi-étapes",
+      "keep_if": "Tu n'as pas d'expertise technique et veux une interface simple",
+      "avoid_if": "Tu as besoin d'automations complexes multi-étapes",
       "strengths": [
         "20 millions d'automatisations pré-construites prêtes à l'emploi",
         "Interface très simple pour non-techniciens",
@@ -493,8 +493,8 @@
     "description_en": "No-code AI agent platform that automates email, meetings and workflows across 100+ integrations (email triage, meeting notes, CRM updates, multi-step workflows).",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous voulez automatiser email, réunions et tâches répétitives",
-      "avoid_if": "Vous voulez une facture parfaitement stable et prévisible",
+      "keep_if": "Tu veux automatiser email, réunions et tâches répétitives",
+      "avoid_if": "Tu veux une facture parfaitement stable et prévisible",
       "strengths": [
         "Agents IA no-code puissants",
         "Automatise email, réunions et CRM",
@@ -532,15 +532,15 @@
       "free": "Plan gratuit disponible",
       "paid": "9$/mois (Core)"
     },
-    "description_fr": "L'automatisation visuelle sans limite.",
-    "description_en": "Limitless visual automation.",
+    "description_fr": "Make relie tes applications entre elles et automatise tes tâches répétitives, dans un schéma que tu construis à la souris.",
+    "description_en": "Make connects your apps and automates repetitive tasks, in a diagram you build with your mouse.",
     "alternatives": [
       "make"
     ],
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous cherchez un équilibre entre visuel, code et prompts naturels",
-      "avoid_if": "Vous cherchez une solution ultra-simple pour non-techniciens",
+      "keep_if": "Tu cherches un équilibre entre visuel, code et prompts naturels",
+      "avoid_if": "Tu cherches une solution ultra-simple pour non-techniciens",
       "strengths": [
         "3000+ intégrations pré-construites",
         "Interface visuelle puissante + code + prompts naturels",
@@ -591,8 +591,8 @@
     "description_fr": "Automatisation sans code à prix fixe illimité.",
     "description_en": "No-code automation at unlimited flat price.",
     "verdict_fr": {
-      "keep_if": "Vous cherchez une alternative à Zapier moins chère",
-      "avoid_if": "Vous avez besoin de 3000+ intégrations (Pabbly en a moins)",
+      "keep_if": "Tu cherches une alternative à Zapier moins chère",
+      "avoid_if": "Tu as besoin de 3000+ intégrations (Pabbly en a moins)",
       "strengths": [
         "Positionné moins cher que Zapier",
         "Option lifetime deals (paiement unique)",
@@ -634,8 +634,8 @@
     "description_en": "Website and online store builder.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'un site web simple à beau rapidement",
-      "avoid_if": "Vous avez besoin d'une architecture très custom ou d'un blog complexe",
+      "keep_if": "Tu as besoin d'un site web simple à beau rapidement",
+      "avoid_if": "Tu as besoin d'une architecture très custom ou d'un blog complexe",
       "strengths": [
         "Éditeur drag-and-drop très intuitif",
         "E-commerce natif avec inventory management",
@@ -676,8 +676,8 @@
     "description_fr": "Extraction de données et automatisation LinkedIn.",
     "description_en": "Data extraction and LinkedIn automation.",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'extraire des leads de LinkedIn, Instagram ou Twitter",
-      "avoid_if": "Vous cherchez une solution gratuite permanente",
+      "keep_if": "Tu as besoin d'extraire des leads de LinkedIn, Instagram ou Twitter",
+      "avoid_if": "Tu cherches une solution gratuite permanente",
       "strengths": [
         "100+ Phantoms pré-construites et prêtes à l'emploi",
         "Extraction de données de sources multiples (LinkedIn, Instagram, Twitter)",
@@ -719,8 +719,8 @@
     "description_en": "No-code application development platform.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous gérez des projets complexes ou du terrain et avez besoin d'une app custom",
-      "avoid_if": "Vous avez un très petit budget ou cherchez une solution startup",
+      "keep_if": "Tu gères des projets complexes ou du terrain et as besoin d'une app custom",
+      "avoid_if": "Tu as un très petit budget ou cherches une solution startup",
       "strengths": [
         "Plateforme low-code mature avec intégrations robustes",
         "Apps mobiles natives (iOS et Android)",
@@ -762,8 +762,8 @@
     "description_en": "No-code platform to build and orchestrate teams of AI agents ('AI Workforce'): automates research, outbound, data enrichment and back-office tasks for GTM and ops teams.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous voulez automatiser recherche, outbound ou back-office par IA",
-      "avoid_if": "Vous cherchez une simple automatisation par règles",
+      "keep_if": "Tu veux automatiser recherche, outbound ou back-office par IA",
+      "avoid_if": "Tu cherches une simple automatisation par règles",
       "strengths": [
         "Agents IA no-code et illimités",
         "Orchestration d'équipes d'agents",
@@ -894,8 +894,8 @@
     ],
     "price_verified_on": "2026-09-26",
     "verdict_fr": {
-      "keep_if": "Vous voulez créer des automatisations en décrivant le résultat attendu en langage naturel",
-      "avoid_if": "Vous avez seulement quelques automatisations simples et préférez payer uniquement à l'usage",
+      "keep_if": "Tu veux créer des automatisations en décrivant le résultat attendu en langage naturel",
+      "avoid_if": "Tu as seulement quelques automatisations simples et préfères payer uniquement à l'usage",
       "strengths": [
         "Création de workflows à partir d'instructions en langage naturel",
         "Possibilité de tester puis planifier les automatisations",
@@ -936,8 +936,8 @@
     "description_fr": "Prospection LinkedIn automatisée.",
     "description_en": "Automated LinkedIn prospecting.",
     "verdict_fr": {
-      "keep_if": "Vous faites de la prospection LinkedIn et voulez l'automatiser simplement",
-      "avoid_if": "Vous avez besoin de beaucoup plus que LinkedIn (utilisez Make/Zapier)",
+      "keep_if": "Tu fais de la prospection LinkedIn et veux l'automatiser simplement",
+      "avoid_if": "Tu as besoin de beaucoup plus que LinkedIn (utilise Make/Zapier)",
       "strengths": [
         "Plan gratuit avec 80 invitations (pas de carte requise)",
         "Interface intuitive pour non-techniciens",
@@ -978,8 +978,8 @@
     "description_fr": "Synchronisation no-code entre Webflow, Airtable, Notion et bases de données.",
     "description_en": "No-code sync between Webflow, Airtable, Notion, and databases.",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin de synchronisation temps-réel bidirectionnelle entre apps",
-      "avoid_if": "Vous avez besoin d'automations simples unidirectionnelles (utilisez Zapier)",
+      "keep_if": "Tu as besoin de synchronisation temps-réel bidirectionnelle entre apps",
+      "avoid_if": "Tu as besoin d'automations simples unidirectionnelles (utilise Zapier)",
       "strengths": [
         "Synchronisation bidirectionnelle profonde (champs liés, images, texte)",
         "Temps-réel et monitoring avec AI-error-summary",
@@ -1064,8 +1064,8 @@
     "description_en": "Automation tool for connecting applications and workflows.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin de 9000+ intégrations sans limites",
-      "avoid_if": "Vous cherchez la solution la moins chère (Pabbly/Integrately moins cher)",
+      "keep_if": "Tu as besoin de 9000+ intégrations sans limites",
+      "avoid_if": "Tu cherches la solution la moins chère (Pabbly/Integrately moins cher)",
       "strengths": [
         "9000+ intégrations (plus complète du marché)",
         "Tier gratuit permanent (100 tâches/mois)",

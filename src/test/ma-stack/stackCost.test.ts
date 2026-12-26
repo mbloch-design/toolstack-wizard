@@ -15,12 +15,13 @@ describe("attested prices shared with tool pages", () => {
     expect(toolMonthlyCost(item, () => false, "en")).toEqual({ kind: "freemium-free" });
     expect(toolMonthlyCost(item, () => true, "en")).toEqual({ kind: "paid", monthly: 20, currency: "USD", declared: true, source: "catalog" });
   });
-  it("resolves the actual Claude and Perplexity catalogue records despite their missing plan grids", () => {
-    for (const slug of ["claude", "perplexity"]) {
+  it("resolves the actual Claude and Perplexity catalogue records, with or without a plan grid", () => {
+    // Claude has a grid (Pro, 17 USD billed annually); Perplexity still relies on its attested monthly price.
+    for (const [slug, monthly] of [["claude", 17], ["perplexity", 20]] as const) {
       const item = toolsIndex.find((item) => item.slug === slug) as ToolSummary;
       expect(item).toBeTruthy();
       expect(toolMonthlyCost(item, () => false, "en")).toEqual({ kind: "freemium-free" });
-      expect(toolMonthlyCost(item, () => true, "en")).toMatchObject({ kind: "paid", monthly: 20, currency: "USD" });
+      expect(toolMonthlyCost(item, () => true, "en")).toMatchObject({ kind: "paid", monthly, currency: "USD" });
     }
   });
   it("prefers the canonical annual plan over the older monthly fallback", () => {

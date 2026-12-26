@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — communication-team
 # Generated from src/data/tools_index.json
-# Family: communication-team (3 of 1265 canonical tools)
+# Family: communication-team (3 of 1276 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -18,12 +18,12 @@
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
     },
-    "description_fr": "Google Chat permet aux équipes de recevoir et traiter des notifications dans leur outil de communication.",
+    "description_fr": "Google Chat est la messagerie d'équipe de Google Workspace, reliée à Gmail, Drive, Agenda et Meet.",
     "description_en": "Team communication platform included with Google Workspace for real-time chat, collaboration spaces supporting up to 500,000 members, and third-party integrations (Asana, Jira, Slack, Salesforce). Powered by Gemini for summaries, translation, and message composition.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Votre équipe utilise intensément Gmail, Calendar et Google Drive et souhaite unifier communication",
-      "avoid_if": "Vous prioritisez visioconférence haute-fidélité ou screen-sharing avancé (préférez Zoom ou Teams)",
+      "keep_if": "Ton équipe utilise intensément Gmail, Calendar et Google Drive et souhaite unifier communication",
+      "avoid_if": "Tu priorises visioconférence haute-fidélité ou screen-sharing avancé (préfère Zoom ou Teams)",
       "strengths": [
         "Intégration native complète Gmail, Calendar, Drive, Meet (workflow unifié)",
         "Espaces collaboration jusqu'à 500 000 membres avec threads et reactions",
@@ -61,12 +61,12 @@
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
     },
-    "description_fr": "Microsoft Teams permet aux équipes de recevoir et traiter des notifications dans leur outil de communication.",
-    "description_en": "Microsoft communication and collaboration platform.",
+    "description_fr": "Microsoft Teams réunit messagerie, visioconférence et partage de fichiers, au cœur de Microsoft 365.",
+    "description_en": "Microsoft Teams combines chat, video meetings and file sharing at the heart of Microsoft 365.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Votre organisation utilise déjà Microsoft 365 (Office, Outlook)",
-      "avoid_if": "Vous voulez éviter les écosystèmes propriétaires fermés",
+      "keep_if": "Ton organisation utilise déjà Microsoft 365 (Office, Outlook)",
+      "avoid_if": "Tu veux éviter les écosystèmes propriétaires fermés",
       "strengths": [
         "Intégration native complète Microsoft 365 (Office, Outlook, OneDrive)",
         "Transcription automatique et sous-titres en 30+ langues",
@@ -111,8 +111,8 @@
     ],
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Votre équipe privilégie communication asynchrone et searchable",
-      "avoid_if": "Vous voulez priorité visioconférence haute-fidélité (considérez Teams/Zoom)",
+      "keep_if": "Ton équipe privilégie communication asynchrone et searchable",
+      "avoid_if": "Tu veux priorité visioconférence haute-fidélité (considère Teams/Zoom)",
       "strengths": [
         "Historique messages searchable illimité (tous plans payants)",
         "1000+ intégrations natives ou via Zapier/webhooks",

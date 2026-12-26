@@ -1,0 +1,421 @@
+{
+  "id": "abby",
+  "slug": "abby",
+  "name": "Abby",
+  "category": "finance",
+  "shortDescription": "Facturation et comptabilité pour indépendants français : devis, factures, livre des recettes et déclaration Urssaf, avec une offre gratuite et un accès pour ton assistant IA.",
+  "shortDescriptionEn": "Invoicing and accounting for French freelancers: quotes, invoices, income ledger and Urssaf returns, with a free plan and access for your AI assistant.",
+  "description": "Abby réunit la facturation et l'administratif d'un indépendant français : devis, factures, livre des recettes, estimation des cotisations et déclaration Urssaf. L'offre gratuite couvre les devis et factures sans limite de nombre, mais pas leur envoi par e-mail depuis Abby. L'offre Plus ajoute la TVA, les relances et la connexion à un assistant comme Claude. Abby est une Plateforme Agréée pour la facturation électronique.",
+  "longDescription": "Abby s'adresse d'abord aux micro-entrepreneurs. Tu crées un devis, tu le transformes en facture, et le livre des recettes se remplit. L'outil estime tes cotisations et t'alerte quand tu approches d'un seuil de TVA. Il existe aussi des parcours pour les services à la personne, l'entreprise individuelle et les sociétés.\n\nLe gratuit est réel, mais il a une limite qui compte : l'envoi des factures par e-mail et la déclaration Urssaf commencent à l'offre Start. Les factures avec TVA, les factures récurrentes et les relances automatiques demandent l'offre Plus. Le travail à plusieurs, les stocks et les devises étrangères sont réservés à Premium.\n\nCe qui distingue Abby en ce moment, c'est son accès pour les assistants IA. Depuis Claude ou Cursor, tu peux préparer une facture, l'envoyer, lister tes retards et même transmettre ta déclaration Urssaf, après un aperçu. Cet accès est réservé à Plus et Premium.\n\nCôté facturation électronique, Abby est une Plateforme Agréée : tu reçois et tu émets tes factures sans passer par un autre service. Le compte pro est fourni par Swan, un partenaire. L'export comptable au format officiel FEC est encore annoncé comme à venir : pose la question à ton comptable avant de choisir.",
+  "longDescriptionEn": "Abby is first aimed at French micro-entrepreneurs. You create a quote, turn it into an invoice, and the income ledger fills in. The tool estimates your contributions and warns you when you approach a VAT threshold. There are also paths for personal services, sole traders and companies.\n\nThe free plan is real, but one limit matters: sending invoices by email and filing Urssaf returns start with the Start plan. Invoices with VAT, recurring invoices and automatic reminders need Plus. Teamwork, stock and foreign currencies are reserved for Premium.\n\nWhat sets Abby apart right now is its access for AI assistants. From Claude or Cursor, you can prepare an invoice, send it, list late payers and even file your Urssaf return, after a preview. This access is reserved for Plus and Premium.\n\nOn e-invoicing, Abby is an approved platform (Plateforme Agréée): you receive and issue invoices without another service. The business account is provided by Swan, a partner. The accounting export in the official FEC format is still announced as upcoming: ask your accountant before you choose.",
+  "pricing": {
+    "free": "Basique, gratuit : devis et factures illimités, facturation électronique, livre des recettes. Pas d'envoi par e-mail.",
+    "paid": "Start : 9 € HT/mois ; Plus : 15 € HT/mois ; Premium : 33 € HT/mois. Essai de 14 jours."
+  },
+  "pricingEn": {
+    "free": "Basique, free: unlimited quotes and invoices, e-invoicing, income ledger. No sending by email.",
+    "paid": "Start: €9 excl. tax/month; Plus: €15 excl. tax/month; Premium: €33 excl. tax/month. 14-day trial."
+  },
+  "defaultMonthlyPrice": 9,
+  "compareMonthlyPrice": 9,
+  "pricing_v5": {
+    "compare_price_monthly_eur": 9,
+    "compare_plan_name": "Start",
+    "compare_plan_kind": "individual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://abby.fr/tarifs",
+    "source_domain": "abby.fr",
+    "location_sensitive": false,
+    "usage_sensitive": false,
+    "cautions": [
+      "Prix hors taxes, payés au mois. Le paiement annuel existe, avec une remise allant jusqu'à 20 %.",
+      "Premium est affiché 24,75 € au lieu de 33 € pendant une promotion de fin d'année.",
+      "Le paiement par carte ajoute une commission : 3,4 % + 0,60 € sur Start, 1,9 % + 0,50 € sur Plus, 1,5 % + 0,25 € sur Premium.",
+      "L'accès par un assistant IA commence à l'offre Plus."
+    ],
+    "plans": [
+      {
+        "planKey": "basique",
+        "detailsSourceUrl": "https://abby.fr/tarifs",
+        "pricingUnit": "account",
+        "isFree": true,
+        "isComparePlan": false,
+        "nativeAmount": 0,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Basique",
+        "summary": "Devis et factures illimités, sans durée limite.",
+        "featureHighlights": [
+          "Facturation électronique",
+          "Livre des recettes",
+          "Estimation Urssaf"
+        ]
+      },
+      {
+        "planKey": "start",
+        "detailsSourceUrl": "https://abby.fr/tarifs",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 9,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Start",
+        "summary": "Pour envoyer, encaisser et déclarer.",
+        "featureHighlights": [
+          "Envoi par e-mail",
+          "Déclaration Urssaf",
+          "Paiement par carte",
+          "Livre des achats"
+        ]
+      },
+      {
+        "planKey": "plus",
+        "detailsSourceUrl": "https://abby.fr/tarifs",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 15,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Plus",
+        "summary": "Pour la TVA, les relances et l'accès par un assistant IA. Anciennement Pro.",
+        "featureHighlights": [
+          "Factures avec TVA",
+          "Relances d'impayés",
+          "Compte pro",
+          "Accès MCP"
+        ]
+      },
+      {
+        "planKey": "premium",
+        "detailsSourceUrl": "https://abby.fr/tarifs",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 33,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Premium",
+        "summary": "Pour les sociétés et le travail à plusieurs. Anciennement Business.",
+        "featureHighlights": [
+          "Plusieurs utilisateurs",
+          "Déclaration d'impôts",
+          "Stocks",
+          "Devises étrangères"
+        ]
+      }
+    ],
+    "cautionsEn": [
+      "Prices exclude tax and are billed monthly. Yearly billing exists, with a discount of up to 20%.",
+      "Premium shows as €24.75 instead of €33 during a year-end promotion.",
+      "Card payments add a fee: 3.4% + €0.60 on Start, 1.9% + €0.50 on Plus, 1.5% + €0.25 on Premium.",
+      "Access through an AI assistant starts with the Plus plan."
+    ]
+  },
+  "pricing_v5En": {
+    "compare_price_monthly_eur": 9,
+    "compare_plan_name": "Start",
+    "compare_plan_kind": "individual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://abby.fr/tarifs",
+    "source_domain": "abby.fr",
+    "location_sensitive": false,
+    "usage_sensitive": false,
+    "cautions": [
+      "Prices exclude tax and are billed monthly. Yearly billing exists, with a discount of up to 20%.",
+      "Premium shows as €24.75 instead of €33 during a year-end promotion.",
+      "Card payments add a fee: 3.4% + €0.60 on Start, 1.9% + €0.50 on Plus, 1.5% + €0.25 on Premium.",
+      "Access through an AI assistant starts with the Plus plan."
+    ],
+    "plans": [
+      {
+        "planKey": "basique",
+        "detailsSourceUrl": "https://abby.fr/tarifs",
+        "pricingUnit": "account",
+        "isFree": true,
+        "isComparePlan": false,
+        "nativeAmount": 0,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Basique",
+        "summary": "Unlimited quotes and invoices, with no time limit.",
+        "featureHighlights": [
+          "E-invoicing",
+          "Income ledger",
+          "Urssaf estimate"
+        ]
+      },
+      {
+        "planKey": "start",
+        "detailsSourceUrl": "https://abby.fr/tarifs",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 9,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Start",
+        "summary": "To send, get paid and declare.",
+        "featureHighlights": [
+          "Sending by email",
+          "Urssaf return",
+          "Card payments",
+          "Purchase ledger"
+        ]
+      },
+      {
+        "planKey": "plus",
+        "detailsSourceUrl": "https://abby.fr/tarifs",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 15,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Plus",
+        "summary": "For VAT, reminders and AI assistant access. Formerly Pro.",
+        "featureHighlights": [
+          "Invoices with VAT",
+          "Payment reminders",
+          "Business account",
+          "MCP access"
+        ]
+      },
+      {
+        "planKey": "premium",
+        "detailsSourceUrl": "https://abby.fr/tarifs",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 33,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Premium",
+        "summary": "For companies and teamwork. Formerly Business.",
+        "featureHighlights": [
+          "Several users",
+          "Tax return",
+          "Stock",
+          "Foreign currencies"
+        ]
+      }
+    ]
+  },
+  "websiteUrl": "https://abby.fr/",
+  "affiliateLink": "",
+  "logo": "",
+  "ogImageUrl": null,
+  "pros": [
+    "Devis et factures illimités dès l'offre gratuite.",
+    "Déclaration Urssaf depuis l'outil, à partir de l'offre Start.",
+    "Plateforme Agréée : la facture électronique est comprise dans toutes les offres.",
+    "Ton assistant IA peut préparer et envoyer tes factures avec l'offre Plus."
+  ],
+  "prosEn": [
+    "Unlimited quotes and invoices from the free plan.",
+    "Urssaf returns filed from the tool, starting with Start.",
+    "Approved platform: e-invoicing is included in every plan.",
+    "Your AI assistant can prepare and send invoices with Plus."
+  ],
+  "cons": [
+    "L'offre gratuite n'envoie pas tes factures par e-mail.",
+    "Facturer avec TVA demande l'offre Plus.",
+    "L'export comptable FEC est annoncé, pas encore disponible.",
+    "Une seule personne par compte avant l'offre Premium."
+  ],
+  "consEn": [
+    "The free plan does not send your invoices by email.",
+    "Invoicing with VAT requires the Plus plan.",
+    "The FEC accounting export is announced, not available yet.",
+    "One person per account until Premium."
+  ],
+  "useCases": [
+    "Facturer en micro-entreprise et tenir le livre des recettes sans tableur.",
+    "Estimer puis déclarer son chiffre d'affaires à l'Urssaf.",
+    "Demander à Claude la liste des factures en retard, puis préparer les relances."
+  ],
+  "useCasesEn": [
+    "Invoice as a micro-entrepreneur and keep the income ledger without a spreadsheet.",
+    "Estimate, then declare your turnover to Urssaf.",
+    "Ask Claude for the list of overdue invoices, then prepare the follow-ups."
+  ],
+  "relevantFor": [
+    "Micro-entrepreneurs français",
+    "Indépendants des services à la personne",
+    "Freelances qui utilisent déjà un assistant IA"
+  ],
+  "relevantForEn": [
+    "French micro-entrepreneurs",
+    "Freelancers in personal services",
+    "Freelancers who already use an AI assistant"
+  ],
+  "verdict": {
+    "keepIf": [
+      "Tu es en micro-entreprise et tu veux factures et Urssaf au même endroit.",
+      "Tu veux confier la préparation de tes factures à un assistant IA."
+    ],
+    "avoidIf": [
+      "Ton comptable exige un export FEC dès maintenant.",
+      "Tu factures avec TVA et tu cherches une offre gratuite."
+    ],
+    "threshold": "Commence par le gratuit. Passe à Start quand envoyer tes factures à la main te pèse, et à Plus le jour où tu factures la TVA ou veux brancher ton assistant."
+  },
+  "verdictEn": {
+    "keepIf": [
+      "You run a micro-enterprise and want invoices and Urssaf in one place.",
+      "You want an AI assistant to prepare your invoices."
+    ],
+    "avoidIf": [
+      "Your accountant needs a FEC export right now.",
+      "You invoice with VAT and want a free plan."
+    ],
+    "threshold": "Start free. Move to Start when sending invoices by hand becomes a chore, and to Plus the day you charge VAT or want to plug in your assistant."
+  },
+  "alternatives": [
+    "indy",
+    "tiime",
+    "shine"
+  ],
+  "soloRelevance": "high",
+  "teamRelevance": "low",
+  "tool_type": "gestion",
+  "substitutable": true,
+  "verticals": [
+    "finance",
+    "solo",
+    "consultant-b2b"
+  ],
+  "functional_needs": [
+    "facturation",
+    "comptabilite",
+    "admin"
+  ],
+  "prescription_quality": "question",
+  "prescription_output": null,
+  "prescription_block_reasons": [],
+  "prescription_context_questions": [
+    "monthly_revenue",
+    "country_compliance",
+    "bank_sync_needed"
+  ],
+  "substitution_cluster_v2": "finance-ops",
+  "decision_policy_v3": {
+    "auto_cancel_allowed": false,
+    "auto_replace_allowed": false,
+    "auto_downgrade_allowed": true,
+    "requires_context_questions": true,
+    "never_auto_cancel_reason": "La facturation et les déclarations touchent au légal : le choix dépend du statut, de la TVA et du comptable.",
+    "default_decision_lane": "review_then_prescribe"
+  },
+  "toolTrimRating": {
+    "valeurAjoutee": 4,
+    "simplicite": 4,
+    "utilisation": 4,
+    "puissance": 3,
+    "reversibilite": 3,
+    "notedOn": "2026-12-26",
+    "lastActivityVerifiedOn": "2026-12-26",
+    "evidence": {
+      "valeurAjoutee": "Devis et factures illimités en gratuit, déclaration Urssaf dès Start, accès par assistant dès Plus. Source : abby.fr/tarifs, 26 décembre 2026.",
+      "simplicite": "Parcours séparés selon le statut, aperçu avant chaque finalisation et chaque déclaration. Lecture de la documentation, sans essai du produit. Source : docs.abby.fr, 26 décembre 2026.",
+      "utilisation": "Devis, factures, acomptes, avoirs, livre des recettes, achats, Urssaf, compte pro, applications iOS et Android. Source : abby.fr, 26 décembre 2026.",
+      "puissance": "TVA et relances à partir de Plus, travail à plusieurs et stocks avec Premium seulement. Source : abby.fr/tarifs, 26 décembre 2026.",
+      "reversibilite": "Export CSV et Excel à partir de Plus ; export FEC annoncé comme à venir. Source : abby.fr/tarifs, 26 décembre 2026."
+    },
+    "evidenceEn": {
+      "valeurAjoutee": "Unlimited quotes and invoices for free, Urssaf returns from Start, assistant access from Plus. Source: abby.fr/tarifs, December 26, 2026.",
+      "simplicite": "Separate paths by legal status, preview before each finalisation and each return. Based on the documentation, not on product use. Source: docs.abby.fr, December 26, 2026.",
+      "utilisation": "Quotes, invoices, deposits, credit notes, income ledger, purchases, Urssaf, business account, iOS and Android apps. Source: abby.fr, December 26, 2026.",
+      "puissance": "VAT and reminders from Plus, teamwork and stock with Premium only. Source: abby.fr/tarifs, December 26, 2026.",
+      "reversibilite": "CSV and Excel export from Plus; FEC export announced as upcoming. Source: abby.fr/tarifs, December 26, 2026."
+    }
+  },
+  "tagline": {
+    "fr": "Factures et Urssaf pour indépendants",
+    "en": "Invoices and Urssaf for freelancers"
+  },
+  "seo": {
+    "metaDescription": "Abby : avis, prix et limites du logiciel de facturation pour micro-entrepreneurs, avec déclaration Urssaf et accès pour ton assistant IA.",
+    "metaDescriptionEn": "Abby review, pricing and limits: invoicing software for French micro-entrepreneurs, with Urssaf returns and access for your AI assistant.",
+    "presentationTitleFr": "Abby : factures et Urssaf pour indépendants",
+    "presentationTitleEn": "Abby: invoices and Urssaf for freelancers",
+    "idealForFr": "Micro-entrepreneurs et indépendants français qui veulent facturer et déclarer au même endroit.",
+    "idealForEn": "French micro-entrepreneurs and freelancers who want to invoice and declare in one place.",
+    "presentationMetaDescriptionFr": "Abby réunit devis, factures, livre des recettes et déclaration Urssaf. Ce que couvre le gratuit, et à partir de quand payer.",
+    "presentationMetaDescriptionEn": "Abby brings together quotes, invoices, income ledger and Urssaf returns. What the free plan covers, and when paying makes sense.",
+    "prixTitleFr": "Prix d'Abby : gratuit, puis Start à {price}/mois",
+    "prixTitleEn": "Abby pricing: free, then Start at {price}/month",
+    "prixMetaDescriptionFr": "Prix d'Abby vérifiés le {verified} : Basique gratuit, Start à {price}/mois. Envoi des factures, TVA, assistant IA : quelle offre pour quoi.",
+    "prixMetaDescriptionEn": "Abby pricing checked on {verified}: free Basique, Start at {price}/month. Sending invoices, VAT, AI assistant: which plan covers what.",
+    "altTitleFr": "Alternatives à Abby : Indy, Tiime, Shine",
+    "altTitleEn": "Abby alternatives: Indy, Tiime, Shine",
+    "altMetaDescriptionFr": "Abby ne te convient pas ? Indy, Tiime et Shine comparés sur la facturation, la comptabilité, le compte pro et le coût pour un indépendant.",
+    "altMetaDescriptionEn": "Abby is not the right fit? Indy, Tiime and Shine compared on invoicing, accounting, business account and cost for a freelancer.",
+    "avisTitleFr": "Avis Abby : le gratuit suffit-il pour facturer ?",
+    "avisTitleEn": "Abby review: is the free plan enough to invoice?",
+    "avisMetaDescriptionFr": "Avis Abby, noté {rating} : factures illimitées en gratuit, Urssaf dès Start, assistant IA dès Plus. Les limites à connaître avant de choisir.",
+    "avisMetaDescriptionEn": "Abby review, rated {rating}: unlimited free invoices, Urssaf from Start, AI assistant from Plus. The limits to know before you choose."
+  },
+  "lifecycle": {
+    "status": "active",
+    "note": "Offres Pro et Business renommées Plus et Premium.",
+    "checkedOn": "2026-12-26"
+  },
+  "research": {
+    "researchedOn": "2026-12-26",
+    "sources": 8
+  }
+}

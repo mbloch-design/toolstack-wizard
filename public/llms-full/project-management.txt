@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — project-management
 # Generated from src/data/tools_index.json
-# Family: project-management (27 of 1265 canonical tools)
+# Family: project-management (27 of 1276 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -68,8 +68,8 @@
     "description_en": "User feedback collection and voting. Public or private roadmap.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin de centraliser les retours clients",
-      "avoid_if": "Vous êtes en phase très précoce sans feedback existant",
+      "keep_if": "Tu as besoin de centraliser les retours clients",
+      "avoid_if": "Tu es en phase très précoce sans feedback existant",
       "strengths": [
         "IA qui capture automatiquement les retours sans action manuelle",
         "Intégrations nombreuses avec l'écosystème produit",
@@ -156,8 +156,8 @@
     "description_fr": "Doc collaboratif qui fonctionne comme une app.",
     "description_en": "Collaborative doc that works like an app.",
     "verdict_fr": {
-      "keep_if": "Vous voulez fusionner documents et données dans un seul espace",
-      "avoid_if": "Vous avez besoin d'une solution ultra-minimaliste",
+      "keep_if": "Tu veux fusionner documents et données dans un seul espace",
+      "avoid_if": "Tu as besoin d'une solution ultra-minimaliste",
       "strengths": [
         "Fusion docs et données dans une seule plateforme",
         "Collaborateurs illimités (seuls les Doc Makers payent)",
@@ -242,8 +242,8 @@
     "description_en": "Multichannel marketing automation platform (email, push, in-app, SMS, webhooks) driven by first-party data, with segmentation and a visual workflow builder.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous orchestrez des messages multicanaux pilotés par la donnée",
-      "avoid_if": "Vous voulez juste envoyer une newsletter simple",
+      "keep_if": "Tu orchestres des messages multicanaux pilotés par la donnée",
+      "avoid_if": "Tu veux juste envoyer une newsletter simple",
       "strengths": [
         "Automatisation multicanal puissante",
         "Segmentation fine sur données first-party",
@@ -285,8 +285,8 @@
     "description_en": "AI-powered project management tool: tasks, docs and roadmap in one place.",
     "price_verified_on": "2026-08-26",
     "verdict_fr": {
-      "keep_if": "Vous voulez automatiser les workflows avec des agents IA",
-      "avoid_if": "Vous cherchez une solution complète avec financials et marketing",
+      "keep_if": "Tu veux automatiser les workflows avec des agents IA",
+      "avoid_if": "Tu cherches une solution complète avec financials et marketing",
       "strengths": [
         "Agents IA intégrés pour automatiser les workflows",
         "Offre gratuite généreuse (jusqu'à 4 équipiers)",
@@ -371,8 +371,8 @@
     "description_en": "Resource management software for delivery teams: plan who works on what, capacity, availability and time tracking.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous planifiez la charge d'une équipe de prestation",
-      "avoid_if": "Vous cherchez surtout un gestionnaire de tâches",
+      "keep_if": "Tu planifies la charge d'une équipe de prestation",
+      "avoid_if": "Tu cherches surtout un gestionnaire de tâches",
       "strengths": [
         "Vue claire de la capacité et des disponibilités",
         "Détection précoce des surcharges",
@@ -414,8 +414,8 @@
     "description_en": "The leading platform for versioning and code collaboration.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous développez des logiciels et avez besoin de Git",
-      "avoid_if": "Vous cherchez une solution purement de gestion de documents",
+      "keep_if": "Tu développes des logiciels et as besoin de Git",
+      "avoid_if": "Tu cherches une solution purement de gestion de documents",
       "strengths": [
         "Plateforme dominante et incontournable pour le code",
         "Intégration native des workflows dev et CI/CD",
@@ -456,8 +456,8 @@
     "description_fr": "CI/CD intégré à GitHub pour tests, builds, déploiements et automatisations repo.",
     "description_en": "CI/CD built into GitHub for tests, builds, deployments, and repo automation.",
     "verdict_fr": {
-      "keep_if": "Vous utilisez GitHub et voulez une CI/CD intégrée",
-      "avoid_if": "Vous utilisez une autre plateforme Git (GitLab, Gitea)",
+      "keep_if": "Tu utilises GitHub et veux une CI/CD intégrée",
+      "avoid_if": "Tu utilises une autre plateforme Git (GitLab, Gitea)",
       "strengths": [
         "Intégrée directement à GitHub sans outil externe",
         "Gratuite pour dépôts publics et projets open source",
@@ -499,8 +499,8 @@
     "description_en": "Revenue intelligence platform that records, transcribes and AI-analyses sales calls to surface deal risk, coaching and pipeline insights.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous avez une équipe commerciale et voulez analyser vos appels à grande échelle",
-      "avoid_if": "Vous êtes solo ou en très petite équipe",
+      "keep_if": "Tu as une équipe commerciale et veux analyser tes appels à grande échelle",
+      "avoid_if": "Tu es solo ou en très petite équipe",
       "strengths": [
         "Analyse IA riche des conversations commerciales",
         "Coaching et montée en compétence des équipes",
@@ -542,8 +542,8 @@
     "description_en": "All-in-one solution for managing residential construction projects.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous êtes entrepreneur en bâtiment ou designer d'intérieur",
-      "avoid_if": "Vous faites surtout du design graphique web",
+      "keep_if": "Tu es entrepreneur en bâtiment ou designer d'intérieur",
+      "avoid_if": "Tu fais surtout du design graphique web",
       "strengths": [
         "Suite intégrée : plans 3D, finances, marketing au même endroit",
         "Essai gratuit pour tester avant investissement",
@@ -629,8 +629,8 @@
     "description_fr": "Gestion de projet avancée Microsoft.",
     "description_en": "Advanced Microsoft project management.",
     "verdict_fr": {
-      "keep_if": "Votre équipe utilise Microsoft 365 et Office sur Windows",
-      "avoid_if": "Vous cherchez une solution gratuite",
+      "keep_if": "Ton équipe utilise Microsoft 365 et Office sur Windows",
+      "avoid_if": "Tu cherches une solution gratuite",
       "strengths": [
         "Intégration native avec l'écosystème Microsoft 365",
         "Gestion de ressources puissante et granulaire",
@@ -667,8 +667,8 @@
     "description_fr": "Gestion de projets et workflows visuels",
     "description_en": "Project management and visual workflows.",
     "verdict_fr": {
-      "keep_if": "Vous coordonnez projets et process d'équipe visuellement",
-      "avoid_if": "Vous cherchez une simple to-do individuelle",
+      "keep_if": "Tu coordonnes projets et process d'équipe visuellement",
+      "avoid_if": "Tu cherches une simple to-do individuelle",
       "strengths": [
         "Très visuel et personnalisable",
         "Automatisations et intégrations riches",
@@ -710,8 +710,8 @@
     "description_en": "Open-source Linear alternative — project and issue management for dev teams.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous valorisez l'open source et la transparence",
-      "avoid_if": "Vous avez besoin d'une interface très intuitive sans courbe d'apprentissage",
+      "keep_if": "Tu valorises l'open source et la transparence",
+      "avoid_if": "Tu as besoin d'une interface très intuitive sans courbe d'apprentissage",
       "strengths": [
         "Gratuit pour 12 utilisateurs en cloud",
         "Auto-hébergement open source sans limite de sièges",
@@ -753,8 +753,8 @@
     "description_en": "Product discovery tool: collect feedback, prioritise, roadmap.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Votre équipe produit collecte activement du feedback client",
-      "avoid_if": "Vous cherchez un outil de gestion de projet généraliste",
+      "keep_if": "Ton équipe produit collecte activement du feedback client",
+      "avoid_if": "Tu cherches un outil de gestion de projet généraliste",
       "strengths": [
         "Spark IA puissante pour analyser le feedback",
         "Feuille de route visuelle et intuitive",
@@ -839,8 +839,8 @@
     "description_en": "FF&E platform for interior designers: sourcing, schedules, suppliers, approvals and procurement.",
     "price_verified_on": "2026-05-10",
     "verdict_fr": {
-      "keep_if": "Vous êtes designer d'intérieur ou architecte",
-      "avoid_if": "Vous cherchez un outil de gestion de projet généraliste",
+      "keep_if": "Tu es designer d'intérieur ou architecte",
+      "avoid_if": "Tu cherches un outil de gestion de projet généraliste",
       "strengths": [
         "Construit pour les workflows réels de design d'intérieur",
         "Partage de bibliothèque produits avec les fournisseurs",
@@ -885,8 +885,8 @@
     ],
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous gérez des projets nécessitant approbations de fichiers",
-      "avoid_if": "Vous cherchez une solution gratuite",
+      "keep_if": "Tu gères des projets nécessitant approbations de fichiers",
+      "avoid_if": "Tu cherches une solution gratuite",
       "strengths": [
         "Tarification forfaitaire : pas de surprise avec les utilisateurs",
         "Approbation de fichiers (proofing) robuste et intuitive",
@@ -928,8 +928,8 @@
     "description_en": "Read-later and memorization tool: centralizes articles, PDFs, newsletters, RSS feeds, and highlights, with daily review and export to Notion/Obsidian. Includes the Reader app.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous lisez beaucoup et voulez retenir ce que vous surlignez",
-      "avoid_if": "Vous cherchez un simple read-later gratuit",
+      "keep_if": "Tu lis beaucoup et veux retenir ce que tu surlignes",
+      "avoid_if": "Tu cherches un simple read-later gratuit",
       "strengths": [
         "Centralise lectures et surlignages au même endroit",
         "Révision quotidienne pour mémoriser",
@@ -971,8 +971,8 @@
     "description_en": "All-in-one AI workspace: tasks, agents, docs and automations.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous cherchez un espace collaboratif avec IA intégrée",
-      "avoid_if": "Vous avez besoin d'approbations de fichiers complexes",
+      "keep_if": "Tu cherches un espace collaboratif avec IA intégrée",
+      "avoid_if": "Tu as besoin d'approbations de fichiers complexes",
       "strengths": [
         "Gratuit sans limite d'essai",
         "Agents IA et automatisations intégrés",
@@ -1013,8 +1013,8 @@
     "description_fr": "Fiches techniques mode, spécifications produit et suivi production.",
     "description_en": "Fashion tech packs, product specs, and production tracking.",
     "verdict_fr": {
-      "keep_if": "Vous dirigez une marque mode ou une fabrique",
-      "avoid_if": "Vous cherchez un outil généraliste de gestion de projet",
+      "keep_if": "Tu diriges une marque mode ou une fabrique",
+      "avoid_if": "Tu cherches un outil généraliste de gestion de projet",
       "strengths": [
         "Dédié aux processus réels de mode et fabrication",
         "Collaboration fournisseurs intégrée",
@@ -1102,8 +1102,8 @@
     "description_en": "Ticketing and event platform: online ticketing, cashless, access control, staff accreditation and CRM for trade shows, concerts, festivals and conferences.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous organisez des événements payants et vendez des billets",
-      "avoid_if": "Vous n'organisez pas d'événements",
+      "keep_if": "Tu organises des événements payants et vends des billets",
+      "avoid_if": "Tu n'organises pas d'événements",
       "strengths": [
         "Sans abonnement : on paie au billet vendu",
         "Gratuit pour les événements gratuits",
@@ -1142,8 +1142,8 @@
     "description_en": "Business messaging to reach clients on the channel they already use.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous envoyez des messages transactionnels (OTP, confirmations)",
-      "avoid_if": "Vous faites du marketing pur sans consentement client",
+      "keep_if": "Tu envoies des messages transactionnels (OTP, confirmations)",
+      "avoid_if": "Tu fais du marketing pur sans consentement client",
       "strengths": [
         "Très haute délivrabilité et ouverture (vs SMS/email)",
         "Gratuité des messages de service clientèle",

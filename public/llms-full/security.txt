@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — security
 # Generated from src/data/tools_index.json
-# Family: security (38 of 1265 canonical tools)
+# Family: security (38 of 1276 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -69,8 +69,8 @@
     "description_fr": "Librairie open source pour ajouter une authentification flexible aux apps JavaScript.",
     "description_en": "Open-source library for adding flexible authentication to JavaScript apps.",
     "verdict_fr": {
-      "keep_if": "Vous développez une application web moderne avec framework populaire",
-      "avoid_if": "Vous avez besoin de support commercial et SLA garantis",
+      "keep_if": "Tu développes une application web moderne avec framework populaire",
+      "avoid_if": "Tu as besoin de support commercial et SLA garantis",
       "strengths": [
         "Entièrement gratuit, aucun coût caché",
         "Très flexible et framework-agnostique",
@@ -111,8 +111,8 @@
     "description_fr": "Audit accessibilité dans le navigateur pour repérer erreurs WCAG fréquentes.",
     "description_en": "Browser accessibility audit for spotting common WCAG issues.",
     "verdict_fr": {
-      "keep_if": "L'accessibilité WCAG est une exigence légale pour votre produit",
-      "avoid_if": "Vous cherchez une solution entièrement manuelle et gratuite",
+      "keep_if": "L'accessibilité WCAG est une exigence légale pour ton produit",
+      "avoid_if": "Tu cherches une solution entièrement manuelle et gratuite",
       "strengths": [
         "Tests automatisés WCAG complets et fiables (zéro faux positifs)",
         "IA intelligente pour détecter des problèmes subtils",
@@ -154,8 +154,8 @@
     "description_en": "Open-source, free, cross-platform password manager.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous cherchez un gestionnaire de mots de passe open-source et de confiance",
-      "avoid_if": "Vous avez besoin du support commercial premium inclus",
+      "keep_if": "Tu cherches un gestionnaire de mots de passe open-source et de confiance",
+      "avoid_if": "Tu as besoin du support commercial premium inclus",
       "strengths": [
         "Entièrement open-source et transparent sur le chiffrement",
         "Plan gratuit complet et illimité pour particuliers",
@@ -196,8 +196,8 @@
     "description_fr": "Suite de pentest web pour proxy, scanning et tests manuels.",
     "description_en": "Web pentest suite for proxying, scanning, and manual testing.",
     "verdict_fr": {
-      "keep_if": "Vous faites du test de pénétration web ou de la sécurité applicative",
-      "avoid_if": "Vous êtes débutant complet en sécurité applicative",
+      "keep_if": "Tu fais du test de pénétration web ou de la sécurité applicative",
+      "avoid_if": "Tu es débutant complet en sécurité applicative",
       "strengths": [
         "Édition Community gratuite et puissante pour débuter",
         "Outil n°1 reconnu pour test de pénétration web",
@@ -283,8 +283,8 @@
     "description_fr": "CDN, DNS, sécurité, cache et protection edge pour sites et apps.",
     "description_en": "CDN, DNS, security, cache, and edge protection for sites and apps.",
     "verdict_fr": {
-      "keep_if": "Vous développez des applications web modernes avec code JavaScript/TypeScript",
-      "avoid_if": "Vous avez un workload traditionnel nécessitant containers",
+      "keep_if": "Tu développes des applications web modernes avec code JavaScript/TypeScript",
+      "avoid_if": "Tu as un workload traditionnel nécessitant containers",
       "strengths": [
         "Zéro cold start — code exécuté immédiatement globalement",
         "Facturation juste (temps CPU uniquement, pas durée mur-à-mur)",
@@ -326,8 +326,8 @@
     "description_en": "Enterprise endpoint security (EDR/XDR); Falcon Go for small businesses from ~€5/device/month.",
     "price_verified_on": "2026-07-07",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin de protection endpoint d'entreprise",
-      "avoid_if": "Vous avez un budget très limité pour sécurité",
+      "keep_if": "Tu as besoin de protection endpoint d'entreprise",
+      "avoid_if": "Tu as un budget très limité pour sécurité",
       "strengths": [
         "Plateforme IA-native pour détection avancée",
         "Tarification transparente par appareil",
@@ -457,8 +457,8 @@
     "description_en": "Managed cloud desktop service from Anunta for deploying and administering Windows work environments.",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous devez fournir des postes Windows distants à une équipe",
-      "avoid_if": "Vous cherchez un simple accès distant individuel",
+      "keep_if": "Tu dois fournir des postes Windows distants à une équipe",
+      "avoid_if": "Tu cherches un simple accès distant individuel",
       "strengths": [
         "Service géré de bout en bout",
         "Administration centralisée",
@@ -499,8 +499,8 @@
     "description_fr": "Gestion centralisée des secrets et variables d'environnement.",
     "description_en": "Centralised secret and environment variable management.",
     "verdict_fr": {
-      "keep_if": "Vous développez avec plusieurs équipiers ou en équipe DevOps",
-      "avoid_if": "Vous êtes solo avec peu de secrets à gérer",
+      "keep_if": "Tu développes avec plusieurs équipiers ou en équipe DevOps",
+      "avoid_if": "Tu es solo avec peu de secrets à gérer",
       "strengths": [
         "Plan gratuit généreux (3 users illimité)",
         "Agents IA inclus gratuitement dans tous les plans",
@@ -541,8 +541,8 @@
     "description_fr": "Sync et chiffrement de fichiers .env entre environnements.",
     "description_en": "Sync and encrypt .env files across environments.",
     "verdict_fr": {
-      "keep_if": "Vous utilisez dotenv et avez aimé l'expérience",
-      "avoid_if": "Vous cherchez une solution gratuite",
+      "keep_if": "Tu utilises dotenv et as aimé l'expérience",
+      "avoid_if": "Tu cherches une solution gratuite",
       "strengths": [
         "Créé par l'auteur de dotenv, expérience native",
         "Interface extrêmement simple et intuitive",
@@ -630,8 +630,8 @@
     "description_fr": "Code scanning, secret scanning et sécurité avancée dans GitHub.",
     "description_en": "Code scanning, secret scanning, and advanced security inside GitHub.",
     "verdict_fr": {
-      "keep_if": "Vous utilisez GitHub pour tous vos repos",
-      "avoid_if": "Vous utilisez GitLab ou Gitea",
+      "keep_if": "Tu utilises GitHub pour tous tes repos",
+      "avoid_if": "Tu utilises GitLab ou Gitea",
       "strengths": [
         "Intégration native GitHub, zéro friction developer",
         "Secret scanning automatique avant que secrets arrivent prod",
@@ -761,8 +761,8 @@
     "description_en": "Mainstream password manager, with a limited free version.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin gestionnaire passwords cloud simple",
-      "avoid_if": "Vous cherchez solution open-source self-hosted",
+      "keep_if": "Tu as besoin gestionnaire passwords cloud simple",
+      "avoid_if": "Tu cherches solution open-source self-hosted",
       "strengths": [
         "Plan Free très généreux (passwords illimité, monitoring dark web)",
         "Zero-knowledge encryption transparent",
@@ -890,8 +890,8 @@
     "description_en": "Cloud-based identity and access management (IAM) service providing multifactor authentication, single sign-on (SSO), conditional access, and identity governance for enterprises and external identities.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous utilisez Microsoft 365 ou Azure",
-      "avoid_if": "Vous êtes micro-entreprise sans besoins SSO",
+      "keep_if": "Tu utilises Microsoft 365 ou Azure",
+      "avoid_if": "Tu es micro-entreprise sans besoins SSO",
       "strengths": [
         "Gratuit avec Microsoft Cloud (Free tier très complet)",
         "Tarification modeste pour P1 et P2",
@@ -977,8 +977,8 @@
     "description_fr": "Lecteur d’écran Windows gratuit pour tests accessibilité.",
     "description_en": "Free Windows screen reader for accessibility testing.",
     "verdict_fr": {
-      "keep_if": "Vous êtes utilisateur malvoyant ou aveugle",
-      "avoid_if": "Vous n'avez pas de besoin d'accessibilité",
+      "keep_if": "Tu es utilisateur malvoyant ou aveugle",
+      "avoid_if": "Tu n'as pas de besoin d'accessibilité",
       "strengths": [
         "Entièrement gratuit, aucun coût accès",
         "Open-source et transparent",
@@ -1020,8 +1020,8 @@
     "description_en": "The reference identity and SSO management tool for businesses.",
     "price_verified_on": "2026-09-24",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin IAM d'entreprise pour nombreux utilisateurs",
-      "avoid_if": "Vous êtes startup solo ou PME très serrée budget",
+      "keep_if": "Tu as besoin IAM d'entreprise pour nombreux utilisateurs",
+      "avoid_if": "Tu es startup solo ou PME très serrée budget",
       "strengths": [
         "Plateforme IAM leader, reconnaissance industrie",
         "Adaptative MFA et sécurité d'entreprise robuste",
@@ -1063,8 +1063,8 @@
     "description_en": "OneLogin helps manage access, compliance, or security in a company stack.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous avez équipe 5-100+ utilisateurs avec SSO requis",
-      "avoid_if": "Vous êtes startup solo ou 2-3 personnes",
+      "keep_if": "Tu as équipe 5-100+ utilisateurs avec SSO requis",
+      "avoid_if": "Tu es startup solo ou 2-3 personnes",
       "strengths": [
         "Tarification transparente et prévisible par user",
         "Smart Hooks pour automations sans code",
@@ -1152,8 +1152,8 @@
     "description_fr": "Proxy et scanner open source pour tests sécurité web.",
     "description_en": "Open-source proxy and scanner for web security testing.",
     "verdict_fr": {
-      "keep_if": "Vous développez applications web et testez sécurité",
-      "avoid_if": "Vous avez besoin support commercial SLA",
+      "keep_if": "Tu développes applications web et testes sécurité",
+      "avoid_if": "Tu as besoin support commercial SLA",
       "strengths": [
         "Entièrement gratuit, open-source transparent",
         "Outil de scanning #1 mondial reconnu",
@@ -1194,8 +1194,8 @@
     "description_fr": "Analyse statique rapide pour règles sécurité, qualité et conformité.",
     "description_en": "Fast static analysis for security, quality, and compliance rules.",
     "verdict_fr": {
-      "keep_if": "Vous cherchez SAST + SCA + secrets dans une plateforme",
-      "avoid_if": "Vous avez budget très serré pour outils sécurité",
+      "keep_if": "Tu cherches SAST + SCA + secrets dans une plateforme",
+      "avoid_if": "Tu as budget très serré pour outils sécurité",
       "strengths": [
         "Community Edition gratuit puissant (3 000+ règles)",
         "Team gratuit pour ≤10 contributors (excellent value)",
@@ -1236,8 +1236,8 @@
     "description_fr": "Scan dépendances, containers et code pour vulnérabilités.",
     "description_en": "Dependency, container, and code scanning for vulnerabilities.",
     "verdict_fr": {
-      "keep_if": "Vous utilisez code généré par IA (Claude, Cursor, etc.)",
-      "avoid_if": "Vous êtes solo ou 2-3 personnes uniquement",
+      "keep_if": "Tu utilises code généré par IA (Claude, Cursor, etc.)",
+      "avoid_if": "Tu es solo ou 2-3 personnes uniquement",
       "strengths": [
         "Plan Free puissant sans expiration",
         "Validation code IA intégrée (cas d'usage moderne)",
@@ -1325,8 +1325,8 @@
     "description_fr": "Lecteur d’écran Apple intégré à macOS et iOS.",
     "description_en": "Apple screen reader built into macOS and iOS.",
     "verdict_fr": {
-      "keep_if": "Vous êtes utilisateur Mac malvoyant/aveugle",
-      "avoid_if": "Vous avez écran non-Apple (Windows, Linux)",
+      "keep_if": "Tu es utilisateur Mac malvoyant/aveugle",
+      "avoid_if": "Tu as écran non-Apple (Windows, Linux)",
       "strengths": [
         "Entièrement gratuit, inclus dans macOS",
         "Profondément intégré système, performant",
@@ -1367,8 +1367,8 @@
     "description_fr": "Sécurité WordPress : firewall, scans, alertes et protection brute force.",
     "description_en": "WordPress security: firewall, scans, alerts, and brute-force protection.",
     "verdict_fr": {
-      "keep_if": "Vous avez un site WordPress",
-      "avoid_if": "Vous n'utilisez pas WordPress",
+      "keep_if": "Tu as un site WordPress",
+      "avoid_if": "Tu n'utilises pas WordPress",
       "strengths": [
         "Version Free très fonctionnelle (firewall, scanner, 2FA)",
         "Plugin WordPress natif, facile installation",

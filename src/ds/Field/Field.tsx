@@ -82,7 +82,7 @@ export function SelectField({ label, help, error, valid, children, ...select }: 
   );
 }
 
-// @ds-pending 2026-11-11: form controls of the planche; their first page is « Soumettre un outil ».
+// @ds-pending 2026-12-26: extended once by 30 days (first set 2026-11-11), to be confirmed by Michael; their first page is « Soumettre un outil ».
 /** A check box with its sentence (« Prévenir quand le prix change »): the box fills in ink, a check draws itself. */
 export function Checkbox({ label, note, ...input }: Omit<InputHTMLAttributes<HTMLInputElement>, "className" | "type"> & { label: ReactNode; note?: ReactNode }) {
   return (
@@ -94,13 +94,13 @@ export function Checkbox({ label, note, ...input }: Omit<InputHTMLAttributes<HTM
   );
 }
 
-// @ds-pending 2026-11-11: form controls of the planche; their first page is « Soumettre un outil ».
+// @ds-pending 2026-12-26: extended once by 30 days (first set 2026-11-11), to be confirmed by Michael; their first page is « Soumettre un outil ».
 /** A form on two columns that becomes one on a narrow screen. */
 export function FormGrid({ children }: { children: ReactNode }) {
   return <div className={styles.grid}>{children}</div>;
 }
 
-// @ds-pending 2026-11-11: form controls of the planche; their first page is « Soumettre un outil ».
+// @ds-pending 2026-12-26: extended once by 30 days (first set 2026-11-11), to be confirmed by Michael; their first page is « Soumettre un outil ».
 /** A form row that spans both columns. */
 export function FormFull({ children }: { children: ReactNode }) {
   return <div className={styles.full}>{children}</div>;

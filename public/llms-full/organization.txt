@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — organization
 # Generated from src/data/tools_index.json
-# Family: organization (64 of 1265 canonical tools)
+# Family: organization (65 of 1276 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -65,8 +65,8 @@
     "description_en": "No-code document workflow automation with built-in e-signature.",
     "price_verified_on": "2026-06-27",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'automatiser les processus documentaires complexes",
-      "avoid_if": "Vous cherchez un outil simple pour un seul besoin (ex. signature seulement)",
+      "keep_if": "Tu as besoin d'automatiser les processus documentaires complexes",
+      "avoid_if": "Tu cherches un outil simple pour un seul besoin (ex. signature seulement)",
       "strengths": [
         "Suite complète d'outils documentaires intégrés",
         "Automatisation avancée des flux de travail",
@@ -235,8 +235,8 @@
     "description_fr": "Application de prise de notes Markdown pour les appareils Apple (Mac, iPhone, iPad) mettant l'accent sur la simplicité et le design élégant. Supporte l'édition Markdown, l'organisation flexible des tags, le scan de documents et les exports multiples (TXT, PDF, HTML, DOCX, etc.).",
     "description_en": "Markdown note-taking app for Apple devices (Mac, iPhone, iPad) emphasizing simplicity and elegant design. Markdown editing, flexible tag organization, document scanning, multiple exports (TXT, PDF, HTML, DOCX, etc.).",
     "verdict_fr": {
-      "keep_if": "Vous prenez des notes Markdown sur les appareils Apple et cherchez un design élégant",
-      "avoid_if": "Vous exigez Android ou un client Windows ; Bear est exclusif à Apple",
+      "keep_if": "Tu prends des notes Markdown sur les appareils Apple et cherches un design élégant",
+      "avoid_if": "Tu exiges Android ou un client Windows ; Bear est exclusif à Apple",
       "strengths": [
         "Design élégant et interface intuitive qui réduisent la friction à la prise de notes",
         "La synchronisation iCloud cross-device gratuite avec Pro simplifie l'utilisation multi-device",
@@ -368,7 +368,7 @@
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Vous êtes au moins 3 personnes ayant besoin de stockage cloud partagé avec des permissions fines et de la signature électronique",
+      "keep_if": "Tu es au moins 3 personnes ayant besoin de stockage cloud partagé avec des permissions fines et de la signature électronique",
       "avoid_if": "Tu travailles seul et as juste besoin de plus que les 10 Go de l'offre gratuite, car les offres business exigent un minimum de 3 postes",
       "strengths": [
         "L'offre gratuite Individual inclut déjà des demandes de signature électronique et un partage fin",
@@ -409,8 +409,8 @@
     "description_en": "Recruiting software (ATS) with customizable pipelines and multi-job-board distribution.",
     "price_verified_on": "2026-06-26",
     "verdict_fr": {
-      "keep_if": "Vous recruitez régulièrement et voulez automatiser le processus",
-      "avoid_if": "Vous ne recrulez qu'occasionnellement",
+      "keep_if": "Tu recrutes régulièrement et veux automatiser le processus",
+      "avoid_if": "Tu ne recrutes qu'occasionnellement",
       "strengths": [
         "Publication simultanée sur 50+ job boards",
         "Automatisation complète du workflow de recrutement",
@@ -452,8 +452,8 @@
     "description_en": "Visual feedback tool for websites: clients pin comments directly on the page.",
     "price_verified_on": "2026-06-27",
     "verdict_fr": {
-      "keep_if": "Vous avez souvent besoin de feedback clients sur votre site/app",
-      "avoid_if": "Vous ne testez que ponctuellement avec peu de retours",
+      "keep_if": "Tu as souvent besoin de feedback clients sur ton site/app",
+      "avoid_if": "Tu ne testes que ponctuellement avec peu de retours",
       "strengths": [
         "Feedback in-context sur live site, très intuitif pour clients",
         "Capture automatique du contexte technique et screenshot",
@@ -538,8 +538,8 @@
     "description_en": "GPS timesheets for field crews (construction, landscaping), with location tracking and base-plus-per-user billing.",
     "price_verified_on": "2026-06-27",
     "verdict_fr": {
-      "keep_if": "Vous gérez des équipes de terrain (construction, services)",
-      "avoid_if": "Votre équipe travaille entièrement en bureau",
+      "keep_if": "Tu gères des équipes de terrain (construction, services)",
+      "avoid_if": "Ton équipe travaille entièrement en bureau",
       "strengths": [
         "Géolocalisation fiable et géofencing précis",
         "Facile à mettre en place et utiliser pour équipes de terrain",
@@ -580,8 +580,8 @@
     "description_fr": "Plateforme de réservation de bureaux et salles de réunion pour le travail hybride — intégrée à Microsoft 365 et Teams, tarification sur devis. Rachetée par Eptura en 2023.",
     "description_en": "Desk and meeting room booking platform for hybrid work — integrates with Microsoft 365 and Teams, quote-based pricing. Acquired by Eptura in 2023.",
     "verdict_fr": {
-      "keep_if": "Vous êtes grande organisation (500+ employés) avec espaces multiples",
-      "avoid_if": "Vous êtes PME/startup avec budget limité",
+      "keep_if": "Tu es grande organisation (500+ employés) avec espaces multiples",
+      "avoid_if": "Tu es PME/startup avec budget limité",
       "strengths": [
         "Intégration complète Outlook et Microsoft 365 (aucune sync manuelle)",
         "Coordination d'équipe synchronisée pour in-office schedules",
@@ -666,8 +666,8 @@
     "description_en": "All-in-one app to manage field teams: scheduling, communication, and HR.",
     "price_verified_on": "2026-06-26",
     "verdict_fr": {
-      "keep_if": "Vous avez une équipe horaire (retail, restauration, santé)",
-      "avoid_if": "Vous êtes une équipe de bureau entièrement sédentaire",
+      "keep_if": "Tu as une équipe horaire (retail, restauration, santé)",
+      "avoid_if": "Tu es une équipe de bureau entièrement sédentaire",
       "strengths": [
         "Vraiment gratuit jusqu'à 10 employés sans limites",
         "Solution complète : planification, paie, communication",
@@ -704,8 +704,8 @@
     "description_fr": "Plateforme documents et collaboration multifonctionnelle incluant l'écriture, les tâches intégrées, le calendrier, les tableaux blancs, les notes quotidiennes et l'intégration de l'IA (Claude, ChatGPT). Synchronisation cross-device sur iPhone, iPad, Mac et web.",
     "description_en": "Multifunctional document and collaboration platform including writing, embedded tasks, calendar, whiteboards, daily notes, and AI integration (Claude, ChatGPT). Cross-device sync iPhone, iPad, Mac, web.",
     "verdict_fr": {
-      "keep_if": "Vous cherchez des documents, des tâches et de l'IA intégrés dans une plateforme",
-      "avoid_if": "Vous exigez des informations de tarification claires avant de vous inscrire (le site ne les spécifie pas)",
+      "keep_if": "Tu cherches des documents, des tâches et de l'IA intégrés dans une plateforme",
+      "avoid_if": "Tu exiges des informations de tarification claires avant de t'inscrire (le site ne les spécifie pas)",
       "strengths": [
         "La consolidation des documents, des tâches, du calendrier et des tableaux blancs élimine le changement d'outil",
         "Les intégrations IA natives (Claude, ChatGPT) facilitent la rédaction assistée directe",
@@ -790,8 +790,8 @@
     "description_en": "Omnichannel helpdesk with cloud or on-premise deployment of your choice.",
     "price_verified_on": "2026-09-09",
     "verdict_fr": {
-      "keep_if": "Vous gérez du support multi-canaux complexe",
-      "avoid_if": "Vous n'avez besoin que d'email support",
+      "keep_if": "Tu gères du support multi-canaux complexe",
+      "avoid_if": "Tu n'as besoin que d'email support",
       "strengths": [
         "Omnicanal vrai avec tous les canaux supportés",
         "Extrême customization et options de déploiement",
@@ -879,8 +879,8 @@
     "description_en": "Multi-channel shared inbox (email, SMS, chat) for support and sales teams.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous gérez support client sur plusieurs canaux",
-      "avoid_if": "Vous avez besoin que d'email support simple",
+      "keep_if": "Tu gères support client sur plusieurs canaux",
+      "avoid_if": "Tu as besoin que d'email support simple",
       "strengths": [
         "Vraiment omnicanal avec contexte partagé",
         "IA performante pour routing et automations",
@@ -922,8 +922,8 @@
     "description_en": "Google's collaborative spreadsheet, free and accessible anywhere.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous voulez un tableur collaboratif en temps réel",
-      "avoid_if": "Vous manipulez de très gros volumes ou des modèles financiers lourds",
+      "keep_if": "Tu veux un tableur collaboratif en temps réel",
+      "avoid_if": "Tu manipules de très gros volumes ou des modèles financiers lourds",
       "strengths": [
         "Collaboration temps réel avec historique des versions",
         "Formules, graphiques et compatibilité .xlsx/.csv",
@@ -960,8 +960,8 @@
     "description_fr": "Application de prise de notes quotidienne pour Mac et iPhone où chaque jour est une page. Intègre un calendrier, une gestion de tâches et une synchronisation iCloud avec un design centré sur la confidentialité. Stocke les notes sous forme de fichiers Markdown locaux.",
     "description_en": "Daily note-taking app for Mac and iPhone where each day is a page. Integrates calendar, task management, and iCloud sync with privacy-focused design. Stores notes as local Markdown files.",
     "verdict_fr": {
-      "keep_if": "Vous journalisez quotidiennement avec tâches et notes entrelacées",
-      "avoid_if": "Vous exigez Android ou client Windows natif",
+      "keep_if": "Tu journalises quotidiennement avec tâches et notes entrelacées",
+      "avoid_if": "Tu exiges Android ou client Windows natif",
       "strengths": [
         "Structure jour-par-jour intuitive pour la journalisation quotidienne et la rétrospective",
         "La synchronisation iCloud sans serveur tiers garantit la confidentialité totale et la propriété des données",
@@ -1046,8 +1046,8 @@
     "description_en": "Project management with multiple views (Gantt, Kanban) and built-in AI assistant Buzz.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous gérez projets multiples en parallèle",
-      "avoid_if": "Vous cherchez outil hyper-simple et léger",
+      "keep_if": "Tu gères projets multiples en parallèle",
+      "avoid_if": "Tu cherches outil hyper-simple et léger",
       "strengths": [
         "Multiples vues flexibles pour différents workflows",
         "IA performante pour suivi et automations",
@@ -1132,8 +1132,8 @@
     "description_en": "Modern ATS (Applicant Tracking System) for recruitment teams.",
     "price_verified_on": "2026-06-26",
     "verdict_fr": {
-      "keep_if": "Vous recruitez activement et régulièrement",
-      "avoid_if": "Vous recruitez très occasionnellement",
+      "keep_if": "Tu recrutes activement et régulièrement",
+      "avoid_if": "Tu recrutes très occasionnellement",
       "strengths": [
         "Interface moderne et intuitive",
         "IA pour sourcing et qualification de top candidats",
@@ -1301,8 +1301,8 @@
     "description_fr": "Application chiffrée tout-en-un regroupant la gestion des tâches (Kanban, Eisenhower Matrix), le suivi des habitudes, la journalisation, le suivi de la vie (humeurs, énergie, stress), la gestion des relations (CRM personnel) et les notes. Intégrations avec l'email, une extension navigateur, Zapier et une API publique.",
     "description_en": "All-in-one encrypted app combining task management (Kanban, Eisenhower Matrix), habit tracking, journaling, life tracking (moods, energy, stress), relationship management (personal CRM), and notes. Email, browser extension, Zapier, public API integrations.",
     "verdict_fr": {
-      "keep_if": "Vous cherchez un outil unique consolidant les tâches, les habitudes, la journalisation et le suivi de la vie",
-      "avoid_if": "Vous cherchez un outil de tâches seul sans habitudes ni journalisation",
+      "keep_if": "Tu cherches un outil unique consolidant les tâches, les habitudes, la journalisation et le suivi de la vie",
+      "avoid_if": "Tu cherches un outil de tâches seul sans habitudes ni journalisation",
       "strengths": [
         "La consolidation des tâches, des habitudes, de la journalisation et du suivi de la vie élimine le changement d'application",
         "La priorisation Must/Should/Want accessible plus la matrice Eisenhower avancée",
@@ -1392,8 +1392,8 @@
     "description_en": "Commercial proposal software for agencies.",
     "price_verified_on": "2026-06-27",
     "verdict_fr": {
-      "keep_if": "Vous créez beaucoup de propositions commerciales",
-      "avoid_if": "Vous avez très peu de propositions par an",
+      "keep_if": "Tu crées beaucoup de propositions commerciales",
+      "avoid_if": "Tu as très peu de propositions par an",
       "strengths": [
         "Spécialisé propositions : sigles, suivis et analytics intégrés",
         "Taux d'acceptation des propositions supérieur à la moyenne du secteur",
@@ -1476,8 +1476,8 @@
     "description_fr": "Application de prise de notes Markdown privée, locale-d'abord, pour la rédaction focalisée et la gestion des connaissances personnelles. Les notes sont stockées sous forme de fichiers Markdown locaux de l'utilisateur. Intégration IA optionnelle permettant à l'utilisateur de configurer un fournisseur personnel.",
     "description_en": "Private, local-first Markdown note-taking app for focused writing and personal knowledge management. Notes stored as local Markdown files. Optional AI integration configuring personal provider.",
     "verdict_fr": {
-      "keep_if": "Vous privilégiez la confidentialité totale et la propriété des fichiers locaux",
-      "avoid_if": "Vous exigez une synchronisation cloud automatique entre les appareils",
+      "keep_if": "Tu privilégies la confidentialité totale et la propriété des fichiers locaux",
+      "avoid_if": "Tu exiges une synchronisation cloud automatique entre les appareils",
       "strengths": [
         "Offline-first garantit le fonctionnement sans connexion internet continue",
         "Les fichiers Markdown locaux assurent la propriété complète et la portabilité des données",
@@ -1562,7 +1562,7 @@
     "description_en": "Process management platform for teams.",
     "price_verified_on": "2026-06-25",
     "verdict_fr": {
-      "keep_if": "Vous gérez équipes et devez faire preuve de conformité régulière",
+      "keep_if": "Tu gères équipes et dois faire preuve de conformité régulière",
       "avoid_if": "Budget très serré (plateforme enterprise)",
       "strengths": [
         "Spécialisée conformité : couvre ISO, SOC 2, SOX, FDA",
@@ -1686,8 +1686,8 @@
     "description_fr": "Plateforme de création et d'optimisation de CV basée sur l'IA, conçue pour les candidats optimisant la compatibilité ATS (Applicant Tracking System) et l'alignement avec le poste. Inclut un générateur de bullet points IA, un vérificateur ATS et un scanner de mots-clés.",
     "description_en": "AI-powered resume building and optimization platform designed for job seekers optimizing ATS (Applicant Tracking System) compatibility and job fit. Includes AI bullet point generator, ATS checker, keyword scanner.",
     "verdict_fr": {
-      "keep_if": "Vous optimisez votre candidature pour les systèmes ATS et les pools de talents automatisés",
-      "avoid_if": "Votre industrie valorise les relations personnelles plutôt que le screening automatisé",
+      "keep_if": "Tu optimises ta candidature pour les systèmes ATS et les pools de talents automatisés",
+      "avoid_if": "Ton industrie valorise les relations personnelles plutôt que le screening automatisé",
       "strengths": [
         "Rezi Score et analyse ATS validant la compatibilité avec les systèmes de suivi avant envoi",
         "Le générateur de bullet points IA personnalisé accélère la création de contenu pertinent",
@@ -1858,8 +1858,8 @@
     "description_en": "Collaborative spreadsheet built for project management, with automation and Gantt/Kanban views.",
     "price_verified_on": "2026-06-25",
     "verdict_fr": {
-      "keep_if": "Vous gérez plusieurs projets complexes et portefeuille",
-      "avoid_if": "Vous gérez un seul projet simple",
+      "keep_if": "Tu gères plusieurs projets complexes et portefeuille",
+      "avoid_if": "Tu gères un seul projet simple",
       "strengths": [
         "IA intégrée pour insights et analysis",
         "Gestion de portefeuille complète (ressources, planning)",
@@ -1944,8 +1944,8 @@
     "description_en": "Open-source IT asset management: hardware, license and consumable tracking, free self-hosted or paid cloud.",
     "price_verified_on": "2026-09-09",
     "verdict_fr": {
-      "keep_if": "Vous trackez matériel et équipements IT",
-      "avoid_if": "Vous n'avez quasi aucun matériel à tracker",
+      "keep_if": "Tu trackes matériel et équipements IT",
+      "avoid_if": "Tu n'as quasi aucun matériel à tracker",
       "strengths": [
         "Entièrement gratuit en auto-hébergement (open-source)",
         "Transparence code (pas de vendor lock-in)",
@@ -1987,8 +1987,8 @@
     "description_en": "IWMS workplace management platform (desk booking, floor plans, real estate assets) for enterprises, quote-based.",
     "price_verified_on": "2026-06-27",
     "verdict_fr": {
-      "keep_if": "Vous gérez plusieurs sites ou bureaux",
-      "avoid_if": "Vous n'avez qu'un seul petit bureau",
+      "keep_if": "Tu gères plusieurs sites ou bureaux",
+      "avoid_if": "Tu n'as qu'un seul petit bureau",
       "strengths": [
         "Spécialisée gestion espace hybride et multi-sites",
         "Prédiction headcount et planning futur",
@@ -2162,8 +2162,8 @@
     "description_en": "Studio manager for photographers and videographers, acquired by VSCO in 2025 and rebranded VSCO Workspace.",
     "price_verified_on": "2026-06-27",
     "verdict_fr": {
-      "keep_if": "Vous êtes photographe professionnel et gérez des clients au long cours",
-      "avoid_if": "Vous cherchez toujours « Táve » comme produit indépendant : la marque n'existe plus",
+      "keep_if": "Tu es photographe professionnel et gères des clients au long cours",
+      "avoid_if": "Tu cherches toujours « Táve » comme produit indépendant : la marque n'existe plus",
       "strengths": [
         "CRM pensé pour les studios photo",
         "Devis, contrats et facturation intégrés",
@@ -2205,8 +2205,8 @@
     "description_en": "Project management software for agencies and client-service teams: time tracking, invoicing, per-project profitability and multiple views (lists, boards, Gantt).",
     "price_verified_on": "2026-06-25",
     "verdict_fr": {
-      "keep_if": "Vous gérez des projets clients facturables (agence, prestataire)",
-      "avoid_if": "Vous voulez juste une to-do simple",
+      "keep_if": "Tu gères des projets clients facturables (agence, prestataire)",
+      "avoid_if": "Tu veux juste une to-do simple",
       "strengths": [
         "Pensé pour le travail client facturable",
         "Suivi du temps et rentabilité intégrés",
@@ -2248,8 +2248,8 @@
     "description_en": "Time and productivity tracking with screenshots, for distributed teams.",
     "price_verified_on": "2026-06-26",
     "verdict_fr": {
-      "keep_if": "Vous avez une équipe distante et voulez visibilité sur le temps travaillé",
-      "avoid_if": "Vous travaillez en bureau sans télétravail",
+      "keep_if": "Tu as une équipe distante et veux visibilité sur le temps travaillé",
+      "avoid_if": "Tu travailles en bureau sans télétravail",
       "strengths": [
         "Suivi automatique sans intervention utilisateur",
         "Screenshots et rapports détaillés d'activité",
@@ -2337,8 +2337,8 @@
     ],
     "price_verified_on": "2026-09-02",
     "verdict_fr": {
-      "keep_if": "Vous voulez capturer et planifier vos tâches sans administrer un outil de projet lourd",
-      "avoid_if": "Vous avez besoin de dépendances, de Gantt, de gestion de charge ou de validations avancées",
+      "keep_if": "Tu veux capturer et planifier tes tâches sans administrer un outil de projet lourd",
+      "avoid_if": "Tu as besoin de dépendances, de Gantt, de gestion de charge ou de validations avancées",
       "strengths": [
         "Saisie très rapide en langage naturel",
         "Récurrences et rappels solides pour les routines",
@@ -2379,8 +2379,8 @@
     "description_fr": "Crée, adapte et partage des CV avec modèles, exports PDF et suivi des consultations.",
     "description_en": "Creates, adapts and shares resumes with templates, PDF exports and view analytics.",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin de tracker qui ouvre votre CV et reste combien de temps",
-      "avoid_if": "Vous travaillez en équipe et cherchez collaboration/partage interne",
+      "keep_if": "Tu as besoin de tracker qui ouvre ton CV et reste combien de temps",
+      "avoid_if": "Tu travailles en équipe et cherches collaboration/partage interne",
       "strengths": [
         "Plan Free durable avec 30+ templates, exports illimités et site professionnel",
         "Analytics uniques : voir qui ouvre, durée de lecture, timestamp (absent chez concurrents)",
@@ -2465,8 +2465,8 @@
     "description_en": "Project management and collaborative work software for teams and enterprises: tasks, multiple views (Kanban, Gantt, tables), automations and reporting.",
     "price_verified_on": "2026-06-25",
     "verdict_fr": {
-      "keep_if": "Vous coordonnez des projets d'équipe avec plusieurs vues",
-      "avoid_if": "Vous cherchez une simple liste de tâches",
+      "keep_if": "Tu coordonnes des projets d'équipe avec plusieurs vues",
+      "avoid_if": "Tu cherches une simple liste de tâches",
       "strengths": [
         "Vues multiples et flexibles (Kanban, Gantt)",
         "Automatisations et reporting solides",
@@ -2604,8 +2604,8 @@
     "verdict_fr": {
       "score": "3.2/5",
       "label": "Bon",
-      "keep_if": "Vous cherchez un parcours guidé pour transformer un objectif en actions",
-      "avoid_if": "Vous avez besoin d’un CRM d’équipe ou d’une collaboration avancée déjà éprouvés",
+      "keep_if": "Tu cherches un parcours guidé pour transformer un objectif en actions",
+      "avoid_if": "Tu as besoin d’un CRM d’équipe ou d’une collaboration avancée déjà éprouvés",
       "strengths": [
         "Parcours guidé de l’objectif au calendrier",
         "Plan gratuit pour tester avant de payer",
@@ -2768,6 +2768,53 @@
       "weaknesses": [
         "The Mac version only runs on Apple Silicon; no support for Intel Macs",
         "Text and file transfers go through the vendor's servers (encrypted connections): they depend on the service and an active subscription"
+      ]
+    }
+  },
+  {
+    "name": "Cinch: Reminders & Tasks",
+    "slug": "cinch-reminders",
+    "url_fr": "https://tooltrim.com/fr/tool/cinch-reminders",
+    "url_en": "https://tooltrim.com/en/tool/cinch-reminders",
+    "website": "https://getcinch.app/",
+    "category": "organization",
+    "pricing": {
+      "free": "Chronologie et une liste personnalisée.",
+      "paid": "Cinch Pro : 9,99 € par an sur l’App Store français."
+    },
+    "description_fr": "Une vue chronologique pour tes rappels Apple, sans migration.",
+    "description_en": "A timeline for Apple Reminders, with no migration.",
+    "price_verified_on": "2026-12-10",
+    "verdict_fr": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "Tu veux une vue chronologique sur tes rappels existants",
+      "avoid_if": "Ton équipe utilise des plateformes mixtes",
+      "strengths": [
+        "Rappels conservés dans le système Apple",
+        "Chronologie et raccourcis Mac",
+        "Compatible avec les rappels créés par Siri"
+      ],
+      "weaknesses": [
+        "Réservé aux appareils Apple",
+        "Une seule liste personnalisée en gratuit",
+        "Saisie de dates en langage naturel documentée en anglais"
+      ]
+    },
+    "verdict_en": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "You want a timeline for existing reminders",
+      "avoid_if": "Your team uses mixed platforms",
+      "strengths": [
+        "Reminders stay in Apple’s system",
+        "Timeline and Mac shortcuts",
+        "Works with reminders created through Siri"
+      ],
+      "weaknesses": [
+        "Apple devices only",
+        "One custom list on the free tier",
+        "Natural-language date entry documented in English"
       ]
     }
   }
