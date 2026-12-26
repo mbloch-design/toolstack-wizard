@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import postcss from 'postcss';
 import { splitSharedCriticalCss } from './shared-critical-css.mjs';
+import { buildClassRuleIndex } from './critical-css-class-index';
 
 describe('lossless shared critical CSS extraction', () => {
   it('shares a complete prefix across content pages while leaving a bare shell untouched', () => {
@@ -28,5 +29,21 @@ describe('lossless shared critical CSS extraction', () => {
     const result=splitSharedCriticalCss(values);
     expect(result.prefix).toBe('');expect(result.suffix).toBe('');
     expect(result.parts.map(p=>p.own)).toEqual(values);
+  });
+});
+
+describe('critical CSS class indexing preserves selector semantics', () => {
+  it('does not turn a focus or hover state inside :is() into an unconditional outline', () => {
+    const css = '.td-tool-page :is(.td-decision-cta-main,.td-decision-cta-alt,.td-decision-compare):focus-visible{outline:2px solid black}.td-decision-cta-alt{display:inline-flex}.x,.y{color:red}';
+    const index = buildClassRuleIndex(css);
+    expect(index.get('td-decision-cta-alt').map(rule => rule.text)).toEqual(['.td-decision-cta-alt{display:inline-flex}']);
+    expect(index.get('x').map(rule => rule.text)).toEqual(['.x{color:red}']);
+    expect(index.get('y').map(rule => rule.text)).toEqual(['.y{color:red}']);
+  });
+  it('preserves media wrappers and compound class requirements while skipping functional pseudos', () => {
+    const index = buildClassRuleIndex('@media(max-width:767px){.a.b{display:none}.c:is(.d,.e,.f):hover{opacity:1}.g,.h{padding:0}}');
+    expect(index.get('a')).toEqual([{required:['a','b'],text:'@media(max-width:767px){.a.b{display:none}}'}]);
+    expect(index.has('e')).toBe(false);
+    expect(index.get('g')[0].text).toBe('@media(max-width:767px){.g{padding:0}}');
   });
 });
