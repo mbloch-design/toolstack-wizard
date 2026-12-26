@@ -1,3 +1,10 @@
+## 2026-12-26 · Référencement · Troisième lot « outils IA courants » (branche `claude/agents-lot-2`, non poussée)
+
+- 4 fiches outil : DeepL, Claude Code, Codex, Photoroom. Prix, limites et règles d'entraînement lus sur les sites officiels le 26/12/2026, sans essai des produits. Dossiers dans `research/submissions/`.
+- Claude Code et Codex deviennent des alternatives de Cursor et de GitHub Copilot, Photoroom de Remove.bg.
+- À relire par Michael : la note de Claude Code, rédigée par un assistant du même éditeur. Elle est identique à celle de Codex.
+- Limites des relevés : page DeepL affichée en euros pour l'Allemagne ; accès gratuit de Photoroom non chiffré par l'éditeur ; TVA non précisée sur la page de Codex.
+
 ## 2026-12-26 · Référencement · Deuxième lot « outils courants et assistants IA » (branche `claude/agents-lot-2`, non poussée)
 
 - 5 fiches MCP : WordPress.com, Mailchimp, Metricool, Trello, n8n. 4 skills officiels : Airtable (marketing, ventes) et HubSpot (nettoyage, bilan des ventes), reliés à leur serveur. Sources officielles lues le 26/12/2026, aucun essai des produits.

@@ -1,0 +1,410 @@
+{
+  "id": "deepl",
+  "slug": "deepl",
+  "name": "DeepL",
+  "category": "ai-general",
+  "shortDescription": "Le traducteur en ligne qui accepte aussi tes fichiers Word, PowerPoint et PDF. Il corrige et reformule aussi tes textes.",
+  "shortDescriptionEn": "The online translator that also takes your Word, PowerPoint and PDF files. It also corrects and rephrases your texts.",
+  "description": "DeepL traduit un texte collé, un fichier Word, PowerPoint ou PDF, ou une page web. Tu peux l'utiliser dans le navigateur, sur ordinateur, sur mobile, et depuis Claude ou ChatGPT. La version gratuite suffit pour un usage ponctuel. Mais tes textes peuvent alors servir à entraîner DeepL. Et les données personnelles y sont interdites.",
+  "longDescription": "Un client t'écrit en allemand, ou te demande ta proposition en anglais. Tu colles le texte ou tu déposes le fichier, et tu récupères la version traduite. DeepL Write fait un autre travail : il corrige et reformule un texte dans la même langue.\n\nLa version gratuite dépanne bien. Regarde quand même ses conditions. DeepL peut se servir des textes envoyés pour entraîner son service, et ses règles interdisent d'y traduire des données personnelles. Un contrat, un devis nominatif ou un dossier de client n'y ont donc pas leur place. Les offres payantes ne servent pas à l'entraînement.\n\nLe vrai motif pour payer, c'est le fichier et le vocabulaire. Le glossaire impose tes mots. Un nom de produit ou un terme de métier reste traduit pareil partout. Le nombre de fichiers par mois reste bas sur l'offre individuelle. Compte tes documents avant de choisir.\n\nDeepL se branche aussi à Claude, ChatGPT et Microsoft Copilot, avec ton compte et sans installation. L'offre gratuite y donne accès, sans glossaire ni choix du ton. Si tu paies déjà un assistant IA, essaie d'abord avec lui : pour quelques e-mails par mois, il peut suffire.",
+  "longDescriptionEn": "A client writes to you in German, or asks for your proposal in English. You paste the text or drop the file, and get the translated version back. DeepL Write does a different job: it corrects and rephrases a text in the same language.\n\nThe free version is handy in a pinch. Do look at its terms. DeepL may use the texts you send to train its service, and its rules forbid translating personal data there. A contract, a named quote or a client file has no place in it. Paid plans are not used for training.\n\nThe real reason to pay is files and vocabulary. The glossary enforces your words: a product name or a trade term is translated the same way everywhere. The number of files per month stays low on the individual plan. Count your documents before choosing.\n\nDeepL also connects to Claude, ChatGPT and Microsoft Copilot, with your account and nothing to install. The free plan gives access, without glossaries or a choice of tone. If you already pay for an AI assistant, try that first. For a few emails a month, it may be enough.",
+  "pricing": {
+    "free": "Version gratuite : 50 000 caractères et 1 fichier par mois.",
+    "paid": "Individual : 7,49 €/mois ; Team : 24,99 €/mois par personne ; Business : 49,99 €/mois par personne. TVA incluse, facturé à l'année."
+  },
+  "pricingEn": {
+    "free": "Free version: 50,000 characters and 1 file per month.",
+    "paid": "Individual: €7.49/month; Team: €24.99/month per person; Business: €49.99/month per person. VAT included, billed yearly."
+  },
+  "defaultMonthlyPrice": 7.49,
+  "compareMonthlyPrice": 7.49,
+  "pricing_v5": {
+    "compare_price_monthly_eur": 7.49,
+    "compare_plan_name": "Individual",
+    "compare_plan_kind": "individual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://www.deepl.com/fr/pro",
+    "source_domain": "deepl.com",
+    "location_sensitive": true,
+    "usage_sensitive": true,
+    "cautions": [
+      "Prix TVA incluse, avec une facturation à l'année. Au mois, c'est plus cher.",
+      "La page lue affichait les prix en euros pour l'Allemagne : vérifie le montant pour la France avant de payer.",
+      "Write Pro, l'aide à la rédaction, est un complément payant sur Individual et Team."
+    ],
+    "plans": [
+      {
+        "planKey": "free",
+        "detailsSourceUrl": "https://www.deepl.com/fr/pro",
+        "pricingUnit": "account",
+        "isFree": true,
+        "isComparePlan": false,
+        "nativeAmount": 0,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "included",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Version gratuite",
+        "summary": "Pour des textes courts et sans données sensibles.",
+        "featureHighlights": [
+          "50 000 caractères par mois",
+          "1 fichier par mois"
+        ]
+      },
+      {
+        "planKey": "individual",
+        "detailsSourceUrl": "https://www.deepl.com/fr/pro",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 7.49,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "included",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Individual",
+        "summary": "Pour une personne qui traduit chaque semaine.",
+        "featureHighlights": [
+          "300 000 caractères par mois",
+          "3 fichiers par mois",
+          "Textes non utilisés pour l'entraînement"
+        ]
+      },
+      {
+        "planKey": "team",
+        "detailsSourceUrl": "https://www.deepl.com/fr/pro",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 24.99,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "included",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Team",
+        "summary": "Pour partager glossaires et règles de style, par personne.",
+        "featureHighlights": [
+          "1 000 000 caractères par personne et par mois",
+          "20 fichiers par mois",
+          "5 glossaires"
+        ]
+      },
+      {
+        "planKey": "business",
+        "detailsSourceUrl": "https://www.deepl.com/fr/pro",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 49.99,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "included",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Business",
+        "summary": "Pour de gros volumes de documents, par personne.",
+        "featureHighlights": [
+          "100 fichiers par mois",
+          "Write Pro compris",
+          "Mémoire de traduction"
+        ]
+      }
+    ],
+    "cautionsEn": [
+      "Prices include VAT and assume yearly billing. Paying monthly costs more.",
+      "The page we read showed euro prices for Germany: check the amount for your country before paying.",
+      "Write Pro, the writing assistant, is a paid add-on on Individual and Team."
+    ]
+  },
+  "pricing_v5En": {
+    "compare_price_monthly_eur": 7.49,
+    "compare_plan_name": "Individual",
+    "compare_plan_kind": "individual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://www.deepl.com/fr/pro",
+    "source_domain": "deepl.com",
+    "location_sensitive": true,
+    "usage_sensitive": true,
+    "cautions": [
+      "Prices include VAT and assume yearly billing. Paying monthly costs more.",
+      "The page we read showed euro prices for Germany: check the amount for your country before paying.",
+      "Write Pro, the writing assistant, is a paid add-on on Individual and Team."
+    ],
+    "plans": [
+      {
+        "planKey": "free",
+        "detailsSourceUrl": "https://www.deepl.com/fr/pro",
+        "pricingUnit": "account",
+        "isFree": true,
+        "isComparePlan": false,
+        "nativeAmount": 0,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "included",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Version gratuite",
+        "summary": "For short texts with no sensitive data.",
+        "featureHighlights": [
+          "50,000 characters per month",
+          "1 file per month"
+        ]
+      },
+      {
+        "planKey": "individual",
+        "detailsSourceUrl": "https://www.deepl.com/fr/pro",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 7.49,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "included",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Individual",
+        "summary": "For one person who translates every week.",
+        "featureHighlights": [
+          "300,000 characters per month",
+          "3 files per month",
+          "Texts not used for training"
+        ]
+      },
+      {
+        "planKey": "team",
+        "detailsSourceUrl": "https://www.deepl.com/fr/pro",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 24.99,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "included",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Team",
+        "summary": "To share glossaries and style rules, per person.",
+        "featureHighlights": [
+          "1,000,000 characters per person per month",
+          "20 files per month",
+          "5 glossaries"
+        ]
+      },
+      {
+        "planKey": "business",
+        "detailsSourceUrl": "https://www.deepl.com/fr/pro",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 49.99,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "included",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Business",
+        "summary": "For large document volumes, per person.",
+        "featureHighlights": [
+          "100 files per month",
+          "Write Pro included",
+          "Translation memory"
+        ]
+      }
+    ]
+  },
+  "websiteUrl": "https://www.deepl.com/fr/translator",
+  "affiliateLink": "",
+  "logo": "https://static.deepl.com/img/logo/DeepL_Logo_darkBlue_v2.svg",
+  "ogImageUrl": "",
+  "pros": [
+    "Traduit directement un fichier Word, PowerPoint ou PDF.",
+    "Un glossaire garde tes termes de métier identiques partout.",
+    "Les textes des offres payantes ne servent pas à l'entraînement.",
+    "Se branche à Claude, ChatGPT et Copilot, même en gratuit."
+  ],
+  "prosEn": [
+    "Translates a Word, PowerPoint or PDF file directly.",
+    "A glossary keeps your trade terms the same everywhere.",
+    "Texts on paid plans are not used for training.",
+    "Connects to Claude, ChatGPT and Copilot, even for free."
+  ],
+  "cons": [
+    "En gratuit, tes textes peuvent servir à entraîner le service.",
+    "Les données personnelles sont interdites dans la version gratuite.",
+    "Peu de fichiers par mois sur l'offre individuelle.",
+    "L'aide à la rédaction Write Pro se paie en plus."
+  ],
+  "consEn": [
+    "On the free version, your texts may be used to train the service.",
+    "Personal data is not allowed in the free version.",
+    "Few files per month on the individual plan.",
+    "The Write Pro writing assistant costs extra."
+  ],
+  "useCases": [
+    "Traduire une proposition Word pour un client étranger.",
+    "Répondre à un e-mail reçu dans une langue que tu lis mal.",
+    "Garder les mêmes termes sur tout un site traduit."
+  ],
+  "useCasesEn": [
+    "Translate a Word proposal for a client abroad.",
+    "Reply to an email in a language you read poorly.",
+    "Keep the same terms across a translated site."
+  ],
+  "relevantFor": [
+    "Freelances avec des clients à l'étranger",
+    "Consultants qui livrent en deux langues",
+    "Rédacteurs qui adaptent leurs contenus"
+  ],
+  "relevantForEn": [
+    "Freelancers with clients abroad",
+    "Consultants who deliver in two languages",
+    "Writers who adapt their content"
+  ],
+  "verdict": {
+    "keepIf": [
+      "Tu traduis des fichiers entiers, pas seulement des phrases.",
+      "Tes textes de clients doivent rester hors de l'entraînement."
+    ],
+    "avoidIf": [
+      "Tu paies déjà Claude ou ChatGPT pour trois e-mails traduits par mois.",
+      "Le texte engage juridiquement : fais-le relire par un traducteur."
+    ],
+    "threshold": "Compte les fichiers traduits le mois dernier. Au-delà d'un seul, ou dès qu'un nom de client apparaît dedans, passe à Individual."
+  },
+  "verdictEn": {
+    "keepIf": [
+      "You translate whole files, not just sentences.",
+      "Your clients' texts must stay out of training."
+    ],
+    "avoidIf": [
+      "You already pay for Claude or ChatGPT and translate three emails a month.",
+      "The text is legally binding: have a translator review it."
+    ],
+    "threshold": "Count the files you translated last month. Beyond one, or as soon as a client's name appears in them, move to Individual."
+  },
+  "alternatives": [
+    "chatgpt",
+    "claude",
+    "mistral-vibe"
+  ],
+  "soloRelevance": "high",
+  "teamRelevance": "medium",
+  "tool_type": "ia",
+  "substitutable": true,
+  "verticals": [
+    "consultant-b2b",
+    "newslettiste-auteur",
+    "createur-contenu"
+  ],
+  "functional_needs": [
+    "traduction",
+    "redaction"
+  ],
+  "prescription_quality": "question",
+  "prescription_output": null,
+  "prescription_block_reasons": [],
+  "prescription_context_questions": [
+    "primary_ai_tasks",
+    "daily_usage_intensity",
+    "team_requirement",
+    "privacy_requirement"
+  ],
+  "substitution_cluster_v2": "ai-translation",
+  "decision_policy_v3": {
+    "auto_cancel_allowed": false,
+    "auto_replace_allowed": false,
+    "auto_downgrade_allowed": true,
+    "requires_context_questions": true,
+    "never_auto_cancel_reason": null,
+    "default_decision_lane": "review_then_prescribe"
+  },
+  "toolTrimRating": {
+    "valeurAjoutee": 4,
+    "simplicite": 5,
+    "utilisation": 4,
+    "puissance": 4,
+    "reversibilite": 4,
+    "notedOn": "2026-12-26",
+    "lastActivityVerifiedOn": "2026-12-26",
+    "evidence": {
+      "valeurAjoutee": "Fichiers, glossaire et textes hors entraînement en payant. Source : deepl.com/fr/pro et deepl.com/en/privacy, 26 décembre 2026.",
+      "simplicite": "On colle un texte ou on dépose un fichier. Lecture des pages officielles, sans essai du produit. Source : deepl.com/en/translator, 26 décembre 2026.",
+      "utilisation": "Web, ordinateur, mobile, extension de navigateur et assistants IA. Source : deepl.com/en/translator et developers.deepl.com/docs/mcp, 26 décembre 2026.",
+      "puissance": "Glossaires et règles de style ; nombre de fichiers limité par offre. Source : deepl.com/fr/pro, 26 décembre 2026.",
+      "reversibilite": "Le résultat est un fichier ou un texte à toi, réutilisable ailleurs. Source : developers.deepl.com/docs/mcp, 26 décembre 2026."
+    },
+    "evidenceEn": {
+      "valeurAjoutee": "Files, glossary and texts kept out of training on paid plans. Source: deepl.com/fr/pro and deepl.com/en/privacy, December 26, 2026.",
+      "simplicite": "Paste a text or drop a file. Based on official pages, not on product use. Source: deepl.com/en/translator, December 26, 2026.",
+      "utilisation": "Web, desktop, mobile, browser extension and AI assistants. Source: deepl.com/en/translator and developers.deepl.com/docs/mcp, December 26, 2026.",
+      "puissance": "Glossaries and style rules; files capped by plan. Source: deepl.com/fr/pro, December 26, 2026.",
+      "reversibilite": "The output is your own file or text, usable elsewhere. Source: developers.deepl.com/docs/mcp, December 26, 2026."
+    }
+  },
+  "tagline": {
+    "fr": "Le traducteur pour tes textes et tes fichiers",
+    "en": "The translator for your texts and files"
+  },
+  "seo": {
+    "metaDescription": "DeepL : avis, prix et limites du traducteur. Ce que la version gratuite fait de tes textes, et quand payer vaut le coup.",
+    "metaDescriptionEn": "DeepL: review, pricing and limits of the translator. What the free version does with your texts, and when paying makes sense.",
+    "presentationTitleFr": "DeepL : traduire un texte ou un fichier entier",
+    "presentationTitleEn": "DeepL: translate a text or a whole file",
+    "idealForFr": "Freelances et consultants qui travaillent avec des clients étrangers.",
+    "idealForEn": "Freelancers and consultants who work with clients abroad.",
+    "presentationMetaDescriptionFr": "Ce que DeepL traduit, ce que le glossaire change, et ce qu'il ne faut pas coller dans la version gratuite.",
+    "presentationMetaDescriptionEn": "What DeepL translates, what the glossary changes, and what not to paste into the free version.",
+    "prixTitleFr": "Prix de DeepL : gratuit, Individual à {price}/mois",
+    "prixTitleEn": "DeepL pricing: free, Individual at {price}/month",
+    "prixMetaDescriptionFr": "Prix de DeepL vérifiés le {verified} : version gratuite, Individual à {price}/mois, Team et Business. Fichiers et caractères par offre.",
+    "prixMetaDescriptionEn": "DeepL pricing checked on {verified}: free version, Individual at {price}/month, Team and Business. Files and characters per plan.",
+    "altTitleFr": "Alternatives à DeepL : ChatGPT, Claude, Mistral Vibe",
+    "altTitleEn": "DeepL alternatives: ChatGPT, Claude, Mistral Vibe",
+    "altMetaDescriptionFr": "Ton assistant IA peut-il remplacer DeepL ? ChatGPT, Claude et Mistral Vibe comparés sur les textes, les fichiers et le coût.",
+    "altMetaDescriptionEn": "Can your AI assistant replace DeepL? ChatGPT, Claude and Mistral Vibe compared on texts, files and cost.",
+    "avisTitleFr": "Avis DeepL : faut-il payer pour traduire ?",
+    "avisTitleEn": "DeepL review: should you pay to translate?",
+    "avisMetaDescriptionFr": "Avis DeepL, noté {rating} : à l'aise avec les fichiers et les termes de métier, mais la version gratuite n'est pas faite pour tes dossiers clients.",
+    "avisMetaDescriptionEn": "DeepL review, rated {rating}: at ease with files and trade terms, but the free version is not made for client files."
+  },
+  "lifecycle": {
+    "status": "active",
+    "note": null,
+    "checkedOn": "2026-12-26"
+  },
+  "research": {
+    "researchedOn": "2026-12-26",
+    "sources": 5
+  }
+}

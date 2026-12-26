@@ -1,0 +1,404 @@
+{
+  "id": "claude-code",
+  "slug": "claude-code",
+  "name": "Claude Code",
+  "category": "ai-general",
+  "shortDescription": "L'agent de code d'Anthropic. Tu décris un bug ou une fonction, il lit ton projet, modifie les fichiers et te laisse relire.",
+  "shortDescriptionEn": "Anthropic's coding agent. You describe a bug or a feature, it reads your project, edits the files and lets you review.",
+  "description": "Claude Code travaille dans ton projet. Il lit les fichiers, propose un plan, écrit le code et lance les tests. Tu l'utilises dans le terminal, l'application de bureau, VS Code, JetBrains ou le navigateur. Il est compris dans les offres payantes de Claude. En mode manuel, il demande ton accord avant de modifier un fichier ou de lancer une commande.",
+  "longDescription": "Claude répond dans une discussion. Claude Code, lui, agit dans un dossier. Tu écris « le bouton de paiement envoie deux fois la commande ». Il cherche la cause, corrige et te montre les lignes changées. Tu gardes ou tu refuses.\n\nTu peux le lancer dans le terminal, dans l'application de bureau, dans VS Code ou JetBrains, et sur le web. Le terminal n'est donc plus un passage obligé. Il sait aussi écrire des tests, mettre à jour des dépendances et préparer une demande de relecture sur GitHub.\n\nLe contrôle dépend du mode choisi. En mode manuel, il lit librement ton dossier, puis demande avant de modifier un fichier ou de lancer une commande. D'autres modes demandent moins souvent. Commence par le manuel, sur un projet sauvegardé avec Git.\n\nRegarde deux choses avant de payer. L'usage est limité par période, et un gros projet consomme vite. Sur un compte personnel, un réglage décide si tes échanges servent à améliorer les modèles. Vérifie-le avant d'ouvrir le code d'un client.",
+  "longDescriptionEn": "Claude answers in a chat. Claude Code acts inside a folder. You write “the pay button sends the order twice”. It looks for the cause, fixes it and shows you the changed lines. You keep them or refuse.\n\nYou can run it in the terminal, in the desktop app, in VS Code or JetBrains, and on the web. The terminal is no longer required. It can also write tests, update dependencies and prepare a pull request on GitHub.\n\nControl depends on the mode you choose. In manual mode, it reads your folder freely, then asks before editing a file or running a command. Other modes ask less often. Start with manual, on a project saved with Git.\n\nCheck two things before paying. Usage is limited per period, and a large project uses it up fast. On a personal account, a setting decides whether your sessions help improve the models. Check it before opening a client's code.",
+  "pricing": {
+    "free": "Pas d'accès avec l'offre gratuite de Claude.",
+    "paid": "Compris dans Claude Pro : 17 $/mois à l'année ; Max : 100 $/mois ; Ultra : 200 $/mois ; Team : 20 $/mois par personne à l'année. Hors taxes."
+  },
+  "pricingEn": {
+    "free": "Not available on Claude's free plan.",
+    "paid": "Included in Claude Pro: $17/month billed yearly; Max: $100/month; Ultra: $200/month; Team: $20/month per person billed yearly. Excluding tax."
+  },
+  "defaultMonthlyPrice": 17,
+  "compareMonthlyPrice": 17,
+  "pricing_v5": {
+    "compare_price_monthly_eur": 17,
+    "compare_plan_name": "Claude Pro",
+    "compare_plan_kind": "individual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://claude.com/pricing",
+    "source_domain": "claude.com",
+    "location_sensitive": false,
+    "usage_sensitive": true,
+    "cautions": [
+      "Claude Code n'a pas d'abonnement à lui : il est compris dans les offres payantes de Claude.",
+      "Le prix de Pro correspond à un paiement annuel. Au mois, il est de 20 $. Taxes en plus.",
+      "L'usage est limité par période de cinq heures et par semaine. Avec une clé d'API, tu paies à la consommation."
+    ],
+    "plans": [
+      {
+        "planKey": "pro",
+        "detailsSourceUrl": "https://claude.com/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 17,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Claude Pro",
+        "summary": "L'entrée pour coder seul, avec l'assistant Claude compris.",
+        "featureHighlights": [
+          "Claude Code compris",
+          "Limites par cinq heures et par semaine"
+        ]
+      },
+      {
+        "planKey": "max",
+        "detailsSourceUrl": "https://claude.com/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 100,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Claude Max",
+        "summary": "Pour coder toute la journée.",
+        "featureHighlights": [
+          "Cinq fois l'usage de Pro",
+          "Accès prioritaire aux heures chargées"
+        ]
+      },
+      {
+        "planKey": "ultra",
+        "detailsSourceUrl": "https://claude.com/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 200,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Claude Ultra",
+        "summary": "Pour les tâches les plus longues.",
+        "featureHighlights": [
+          "Dix fois l'usage hebdomadaire de Pro"
+        ]
+      },
+      {
+        "planKey": "team",
+        "detailsSourceUrl": "https://claude.com/pricing",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 20,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Claude Team",
+        "summary": "Pour une équipe, par personne, à partir de deux.",
+        "featureHighlights": [
+          "Claude Code compris",
+          "Facturation commune",
+          "Pas d'entraînement sur tes contenus par défaut"
+        ]
+      }
+    ],
+    "cautionsEn": [
+      "Claude Code has no subscription of its own: it is included in Claude's paid plans.",
+      "The Pro price assumes a yearly payment. Monthly, it is $20. Tax not included.",
+      "Usage is limited per five-hour period and per week. With an API key, you pay for what you use."
+    ]
+  },
+  "pricing_v5En": {
+    "compare_price_monthly_eur": 17,
+    "compare_plan_name": "Claude Pro",
+    "compare_plan_kind": "individual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://claude.com/pricing",
+    "source_domain": "claude.com",
+    "location_sensitive": false,
+    "usage_sensitive": true,
+    "cautions": [
+      "Claude Code has no subscription of its own: it is included in Claude's paid plans.",
+      "The Pro price assumes a yearly payment. Monthly, it is $20. Tax not included.",
+      "Usage is limited per five-hour period and per week. With an API key, you pay for what you use."
+    ],
+    "plans": [
+      {
+        "planKey": "pro",
+        "detailsSourceUrl": "https://claude.com/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 17,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Claude Pro",
+        "summary": "The way in for solo coding, with the Claude assistant included.",
+        "featureHighlights": [
+          "Claude Code included",
+          "Limits per five hours and per week"
+        ]
+      },
+      {
+        "planKey": "max",
+        "detailsSourceUrl": "https://claude.com/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 100,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Claude Max",
+        "summary": "For coding all day.",
+        "featureHighlights": [
+          "Five times Pro usage",
+          "Priority access at busy times"
+        ]
+      },
+      {
+        "planKey": "ultra",
+        "detailsSourceUrl": "https://claude.com/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 200,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Claude Ultra",
+        "summary": "For the longest tasks.",
+        "featureHighlights": [
+          "Ten times Pro's weekly usage"
+        ]
+      },
+      {
+        "planKey": "team",
+        "detailsSourceUrl": "https://claude.com/pricing",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 20,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "excluded",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Claude Team",
+        "summary": "For a team, per person, from two people.",
+        "featureHighlights": [
+          "Claude Code included",
+          "Shared billing",
+          "No training on your content by default"
+        ]
+      }
+    ]
+  },
+  "websiteUrl": "https://claude.com/product/claude-code",
+  "affiliateLink": "",
+  "logo": "https://claude.com/favicon.ico",
+  "ogImageUrl": "",
+  "pros": [
+    "Compris dans l'abonnement Claude, sans offre à part.",
+    "Terminal, bureau, éditeur de code ou navigateur, au choix.",
+    "Le mode manuel demande avant de modifier un fichier.",
+    "Lit les consignes du projet dans un simple fichier texte."
+  ],
+  "prosEn": [
+    "Included in the Claude subscription, no separate plan.",
+    "Terminal, desktop, code editor or browser, your choice.",
+    "Manual mode asks before editing a file.",
+    "Reads project instructions from a plain text file."
+  ],
+  "cons": [
+    "Aucun accès avec l'offre gratuite de Claude.",
+    "Les limites d'usage peuvent couper une longue séance.",
+    "Le réglage sur l'entraînement est à vérifier sur un compte personnel.",
+    "Il faut savoir relire du code pour s'en servir sans risque."
+  ],
+  "consEn": [
+    "No access on Claude's free plan.",
+    "Usage limits can cut a long session short.",
+    "The training setting needs checking on a personal account.",
+    "You need to be able to review code to use it safely."
+  ],
+  "useCases": [
+    "Trouver la cause d'un bug dans un projet que tu connais mal.",
+    "Écrire les tests que tu repousses depuis des mois.",
+    "Préparer une mise à jour de dépendances à relire."
+  ],
+  "useCasesEn": [
+    "Find the cause of a bug in a project you barely know.",
+    "Write the tests you have put off for months.",
+    "Prepare a dependency update for you to review."
+  ],
+  "relevantFor": [
+    "Développeurs freelances",
+    "Créateurs d'applications qui savent relire du code",
+    "Petites équipes techniques"
+  ],
+  "relevantForEn": [
+    "Freelance developers",
+    "App makers who can review code",
+    "Small technical teams"
+  ],
+  "verdict": {
+    "keepIf": [
+      "Tu codes chaque semaine et tu paies déjà Claude.",
+      "Tu veux confier une tâche entière, pas compléter des lignes."
+    ],
+    "avoidIf": [
+      "Tu ne sais pas relire ce qu'il change.",
+      "Tu paies déjà Codex ou Cursor et ils couvrent tes projets."
+    ],
+    "threshold": "Donne-lui trois tâches réelles avec Pro. Passe à Max seulement si tu butes sur les limites plusieurs fois par semaine."
+  },
+  "verdictEn": {
+    "keepIf": [
+      "You code every week and already pay for Claude.",
+      "You want to hand over a whole task, not complete lines."
+    ],
+    "avoidIf": [
+      "You cannot review what it changes.",
+      "You already pay for Codex or Cursor and they cover your projects."
+    ],
+    "threshold": "Give it three real tasks on Pro. Move to Max only if you hit the limits several times a week."
+  },
+  "alternatives": [
+    "codex",
+    "cursor",
+    "github-copilot"
+  ],
+  "soloRelevance": "high",
+  "teamRelevance": "high",
+  "tool_type": "ia",
+  "substitutable": true,
+  "verticals": [
+    "developpeur-solo",
+    "ai-builder",
+    "cto-lead-tech"
+  ],
+  "functional_needs": [
+    "coding",
+    "documentation"
+  ],
+  "prescription_quality": "question",
+  "prescription_output": null,
+  "prescription_block_reasons": [],
+  "prescription_context_questions": [
+    "primary_ai_tasks",
+    "daily_usage_intensity",
+    "team_requirement",
+    "privacy_requirement"
+  ],
+  "substitution_cluster_v2": "ai-code-assistant",
+  "decision_policy_v3": {
+    "auto_cancel_allowed": false,
+    "auto_replace_allowed": false,
+    "auto_downgrade_allowed": true,
+    "requires_context_questions": true,
+    "never_auto_cancel_reason": null,
+    "default_decision_lane": "review_then_prescribe"
+  },
+  "toolTrimRating": {
+    "valeurAjoutee": 4,
+    "simplicite": 3,
+    "utilisation": 4,
+    "puissance": 5,
+    "reversibilite": 4,
+    "notedOn": "2026-12-26",
+    "lastActivityVerifiedOn": "2026-12-26",
+    "evidence": {
+      "valeurAjoutee": "Compris dans l'abonnement Claude payant, avec des limites d'usage. Source : claude.com/pricing, 26 décembre 2026.",
+      "simplicite": "Application de bureau sans terminal, mais il faut savoir relire du code. Lecture de la documentation, sans notation à l'usage. Source : code.claude.com/docs, 26 décembre 2026.",
+      "utilisation": "Terminal, bureau, VS Code, JetBrains et web. Source : code.claude.com/docs, 26 décembre 2026.",
+      "puissance": "Plusieurs fichiers, tests, Git, serveurs MCP et Skills. Source : code.claude.com/docs, 26 décembre 2026.",
+      "reversibilite": "Ton code reste dans ton dossier ; les consignes tiennent dans un fichier texte. Source : code.claude.com/docs, 26 décembre 2026."
+    },
+    "evidenceEn": {
+      "valeurAjoutee": "Included in the paid Claude subscription, with usage limits. Source: claude.com/pricing, December 26, 2026.",
+      "simplicite": "Desktop app without a terminal, but you need to review code. Based on the documentation, not rated from use. Source: code.claude.com/docs, December 26, 2026.",
+      "utilisation": "Terminal, desktop, VS Code, JetBrains and web. Source: code.claude.com/docs, December 26, 2026.",
+      "puissance": "Several files, tests, Git, MCP servers and Skills. Source: code.claude.com/docs, December 26, 2026.",
+      "reversibilite": "Your code stays in your folder; instructions live in a text file. Source: code.claude.com/docs, December 26, 2026."
+    }
+  },
+  "tagline": {
+    "fr": "L'agent de code d'Anthropic",
+    "en": "Anthropic's coding agent"
+  },
+  "seo": {
+    "metaDescription": "Claude Code : avis, prix et limites de l'agent de code d'Anthropic. Ce qu'il change dans ton projet et ce qu'il te demande avant.",
+    "metaDescriptionEn": "Claude Code: review, pricing and limits of Anthropic's coding agent. What it changes in your project and what it asks first.",
+    "presentationTitleFr": "Claude Code : l'agent qui travaille dans ton projet",
+    "presentationTitleEn": "Claude Code: the agent that works in your project",
+    "idealForFr": "Développeurs freelances et petites équipes qui savent relire du code.",
+    "idealForEn": "Freelance developers and small teams who can review code.",
+    "presentationMetaDescriptionFr": "Ce que Claude Code fait de plus que Claude, où l'utiliser, et comment garder la main sur tes fichiers.",
+    "presentationMetaDescriptionEn": "What Claude Code does beyond Claude, where to use it, and how to stay in control of your files.",
+    "prixTitleFr": "Prix de Claude Code : compris dans Pro à {price}/mois",
+    "prixTitleEn": "Claude Code pricing: included in Pro at {price}/month",
+    "prixMetaDescriptionFr": "Prix de Claude Code vérifiés le {verified} : compris dans Claude Pro à {price}/mois, Max, Ultra et Team. Pas d'accès en gratuit.",
+    "prixMetaDescriptionEn": "Claude Code pricing checked on {verified}: included in Claude Pro at {price}/month, Max, Ultra and Team. No free access.",
+    "altTitleFr": "Alternatives à Claude Code : Codex, Cursor, Copilot",
+    "altTitleEn": "Claude Code alternatives: Codex, Cursor, Copilot",
+    "altMetaDescriptionFr": "Codex, Cursor ou GitHub Copilot à la place de Claude Code ? Le choix selon l'abonnement que tu paies déjà.",
+    "altMetaDescriptionEn": "Codex, Cursor or GitHub Copilot instead of Claude Code? The choice depends on the subscription you already pay for.",
+    "avisTitleFr": "Avis Claude Code : pour qui, et à partir de quand ?",
+    "avisTitleEn": "Claude Code review: who is it for, and when?",
+    "avisMetaDescriptionFr": "Avis Claude Code, noté {rating} : il prend une tâche entière, demande avant de modifier, mais il faut savoir le relire.",
+    "avisMetaDescriptionEn": "Claude Code review, rated {rating}: it takes on a whole task, asks before editing, but you need to be able to review it."
+  },
+  "lifecycle": {
+    "status": "active",
+    "note": null,
+    "checkedOn": "2026-12-26"
+  },
+  "research": {
+    "researchedOn": "2026-12-26",
+    "sources": 7
+  }
+}

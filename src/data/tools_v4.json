@@ -55593,7 +55593,9 @@
     "alternatives": [
       "github-copilot",
       "zed",
-      "windsurf"
+      "windsurf",
+      "claude-code",
+      "codex"
     ],
     "verdictEn": {
       "keepIf": [
@@ -90515,7 +90517,9 @@
     ],
     "alternatives": [
       "cursor",
-      "windsurf"
+      "windsurf",
+      "claude-code",
+      "codex"
     ],
     "verdictEn": {
       "keepIf": [
@@ -190385,7 +190389,9 @@
       "Créateurs de contenu",
       "Graphistes / marketeurs"
     ],
-    "alternatives": [],
+    "alternatives": [
+      "photoroom"
+    ],
     "verdict": {
       "keepIf": [
         "Tu détoures régulièrement des visuels produits ou portraits.",
@@ -308588,6 +308594,1623 @@
     "research": {
       "researchedOn": "2026-12-26",
       "sources": 11
+    }
+  },
+  {
+    "id": "deepl",
+    "slug": "deepl",
+    "name": "DeepL",
+    "category": "ai-general",
+    "shortDescription": "Le traducteur en ligne qui accepte aussi tes fichiers Word, PowerPoint et PDF. Il corrige et reformule aussi tes textes.",
+    "shortDescriptionEn": "The online translator that also takes your Word, PowerPoint and PDF files. It also corrects and rephrases your texts.",
+    "description": "DeepL traduit un texte collé, un fichier Word, PowerPoint ou PDF, ou une page web. Tu peux l'utiliser dans le navigateur, sur ordinateur, sur mobile, et depuis Claude ou ChatGPT. La version gratuite suffit pour un usage ponctuel. Mais tes textes peuvent alors servir à entraîner DeepL. Et les données personnelles y sont interdites.",
+    "longDescription": "Un client t'écrit en allemand, ou te demande ta proposition en anglais. Tu colles le texte ou tu déposes le fichier, et tu récupères la version traduite. DeepL Write fait un autre travail : il corrige et reformule un texte dans la même langue.\n\nLa version gratuite dépanne bien. Regarde quand même ses conditions. DeepL peut se servir des textes envoyés pour entraîner son service, et ses règles interdisent d'y traduire des données personnelles. Un contrat, un devis nominatif ou un dossier de client n'y ont donc pas leur place. Les offres payantes ne servent pas à l'entraînement.\n\nLe vrai motif pour payer, c'est le fichier et le vocabulaire. Le glossaire impose tes mots. Un nom de produit ou un terme de métier reste traduit pareil partout. Le nombre de fichiers par mois reste bas sur l'offre individuelle. Compte tes documents avant de choisir.\n\nDeepL se branche aussi à Claude, ChatGPT et Microsoft Copilot, avec ton compte et sans installation. L'offre gratuite y donne accès, sans glossaire ni choix du ton. Si tu paies déjà un assistant IA, essaie d'abord avec lui : pour quelques e-mails par mois, il peut suffire.",
+    "longDescriptionEn": "A client writes to you in German, or asks for your proposal in English. You paste the text or drop the file, and get the translated version back. DeepL Write does a different job: it corrects and rephrases a text in the same language.\n\nThe free version is handy in a pinch. Do look at its terms. DeepL may use the texts you send to train its service, and its rules forbid translating personal data there. A contract, a named quote or a client file has no place in it. Paid plans are not used for training.\n\nThe real reason to pay is files and vocabulary. The glossary enforces your words: a product name or a trade term is translated the same way everywhere. The number of files per month stays low on the individual plan. Count your documents before choosing.\n\nDeepL also connects to Claude, ChatGPT and Microsoft Copilot, with your account and nothing to install. The free plan gives access, without glossaries or a choice of tone. If you already pay for an AI assistant, try that first. For a few emails a month, it may be enough.",
+    "pricing": {
+      "free": "Version gratuite : 50 000 caractères et 1 fichier par mois.",
+      "paid": "Individual : 7,49 €/mois ; Team : 24,99 €/mois par personne ; Business : 49,99 €/mois par personne. TVA incluse, facturé à l'année."
+    },
+    "pricingEn": {
+      "free": "Free version: 50,000 characters and 1 file per month.",
+      "paid": "Individual: €7.49/month; Team: €24.99/month per person; Business: €49.99/month per person. VAT included, billed yearly."
+    },
+    "defaultMonthlyPrice": 7.49,
+    "compareMonthlyPrice": 7.49,
+    "pricing_v5": {
+      "compare_price_monthly_eur": 7.49,
+      "compare_plan_name": "Individual",
+      "compare_plan_kind": "individual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://www.deepl.com/fr/pro",
+      "source_domain": "deepl.com",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Prix TVA incluse, avec une facturation à l'année. Au mois, c'est plus cher.",
+        "La page lue affichait les prix en euros pour l'Allemagne : vérifie le montant pour la France avant de payer.",
+        "Write Pro, l'aide à la rédaction, est un complément payant sur Individual et Team."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "detailsSourceUrl": "https://www.deepl.com/fr/pro",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "included",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Version gratuite",
+          "summary": "Pour des textes courts et sans données sensibles.",
+          "featureHighlights": [
+            "50 000 caractères par mois",
+            "1 fichier par mois"
+          ]
+        },
+        {
+          "planKey": "individual",
+          "detailsSourceUrl": "https://www.deepl.com/fr/pro",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 7.49,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "included",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Individual",
+          "summary": "Pour une personne qui traduit chaque semaine.",
+          "featureHighlights": [
+            "300 000 caractères par mois",
+            "3 fichiers par mois",
+            "Textes non utilisés pour l'entraînement"
+          ]
+        },
+        {
+          "planKey": "team",
+          "detailsSourceUrl": "https://www.deepl.com/fr/pro",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 24.99,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "included",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Team",
+          "summary": "Pour partager glossaires et règles de style, par personne.",
+          "featureHighlights": [
+            "1 000 000 caractères par personne et par mois",
+            "20 fichiers par mois",
+            "5 glossaires"
+          ]
+        },
+        {
+          "planKey": "business",
+          "detailsSourceUrl": "https://www.deepl.com/fr/pro",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 49.99,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "included",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Business",
+          "summary": "Pour de gros volumes de documents, par personne.",
+          "featureHighlights": [
+            "100 fichiers par mois",
+            "Write Pro compris",
+            "Mémoire de traduction"
+          ]
+        }
+      ],
+      "cautionsEn": [
+        "Prices include VAT and assume yearly billing. Paying monthly costs more.",
+        "The page we read showed euro prices for Germany: check the amount for your country before paying.",
+        "Write Pro, the writing assistant, is a paid add-on on Individual and Team."
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": 7.49,
+      "compare_plan_name": "Individual",
+      "compare_plan_kind": "individual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://www.deepl.com/fr/pro",
+      "source_domain": "deepl.com",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Prices include VAT and assume yearly billing. Paying monthly costs more.",
+        "The page we read showed euro prices for Germany: check the amount for your country before paying.",
+        "Write Pro, the writing assistant, is a paid add-on on Individual and Team."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "detailsSourceUrl": "https://www.deepl.com/fr/pro",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "included",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Version gratuite",
+          "summary": "For short texts with no sensitive data.",
+          "featureHighlights": [
+            "50,000 characters per month",
+            "1 file per month"
+          ]
+        },
+        {
+          "planKey": "individual",
+          "detailsSourceUrl": "https://www.deepl.com/fr/pro",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 7.49,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "included",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Individual",
+          "summary": "For one person who translates every week.",
+          "featureHighlights": [
+            "300,000 characters per month",
+            "3 files per month",
+            "Texts not used for training"
+          ]
+        },
+        {
+          "planKey": "team",
+          "detailsSourceUrl": "https://www.deepl.com/fr/pro",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 24.99,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "included",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Team",
+          "summary": "To share glossaries and style rules, per person.",
+          "featureHighlights": [
+            "1,000,000 characters per person per month",
+            "20 files per month",
+            "5 glossaries"
+          ]
+        },
+        {
+          "planKey": "business",
+          "detailsSourceUrl": "https://www.deepl.com/fr/pro",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 49.99,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "included",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Business",
+          "summary": "For large document volumes, per person.",
+          "featureHighlights": [
+            "100 files per month",
+            "Write Pro included",
+            "Translation memory"
+          ]
+        }
+      ]
+    },
+    "websiteUrl": "https://www.deepl.com/fr/translator",
+    "affiliateLink": "",
+    "logo": "https://static.deepl.com/img/logo/DeepL_Logo_darkBlue_v2.svg",
+    "ogImageUrl": "",
+    "pros": [
+      "Traduit directement un fichier Word, PowerPoint ou PDF.",
+      "Un glossaire garde tes termes de métier identiques partout.",
+      "Les textes des offres payantes ne servent pas à l'entraînement.",
+      "Se branche à Claude, ChatGPT et Copilot, même en gratuit."
+    ],
+    "prosEn": [
+      "Translates a Word, PowerPoint or PDF file directly.",
+      "A glossary keeps your trade terms the same everywhere.",
+      "Texts on paid plans are not used for training.",
+      "Connects to Claude, ChatGPT and Copilot, even for free."
+    ],
+    "cons": [
+      "En gratuit, tes textes peuvent servir à entraîner le service.",
+      "Les données personnelles sont interdites dans la version gratuite.",
+      "Peu de fichiers par mois sur l'offre individuelle.",
+      "L'aide à la rédaction Write Pro se paie en plus."
+    ],
+    "consEn": [
+      "On the free version, your texts may be used to train the service.",
+      "Personal data is not allowed in the free version.",
+      "Few files per month on the individual plan.",
+      "The Write Pro writing assistant costs extra."
+    ],
+    "useCases": [
+      "Traduire une proposition Word pour un client étranger.",
+      "Répondre à un e-mail reçu dans une langue que tu lis mal.",
+      "Garder les mêmes termes sur tout un site traduit."
+    ],
+    "useCasesEn": [
+      "Translate a Word proposal for a client abroad.",
+      "Reply to an email in a language you read poorly.",
+      "Keep the same terms across a translated site."
+    ],
+    "relevantFor": [
+      "Freelances avec des clients à l'étranger",
+      "Consultants qui livrent en deux langues",
+      "Rédacteurs qui adaptent leurs contenus"
+    ],
+    "relevantForEn": [
+      "Freelancers with clients abroad",
+      "Consultants who deliver in two languages",
+      "Writers who adapt their content"
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu traduis des fichiers entiers, pas seulement des phrases.",
+        "Tes textes de clients doivent rester hors de l'entraînement."
+      ],
+      "avoidIf": [
+        "Tu paies déjà Claude ou ChatGPT pour trois e-mails traduits par mois.",
+        "Le texte engage juridiquement : fais-le relire par un traducteur."
+      ],
+      "threshold": "Compte les fichiers traduits le mois dernier. Au-delà d'un seul, ou dès qu'un nom de client apparaît dedans, passe à Individual."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You translate whole files, not just sentences.",
+        "Your clients' texts must stay out of training."
+      ],
+      "avoidIf": [
+        "You already pay for Claude or ChatGPT and translate three emails a month.",
+        "The text is legally binding: have a translator review it."
+      ],
+      "threshold": "Count the files you translated last month. Beyond one, or as soon as a client's name appears in them, move to Individual."
+    },
+    "alternatives": [
+      "chatgpt",
+      "claude",
+      "mistral-vibe"
+    ],
+    "soloRelevance": "high",
+    "teamRelevance": "medium",
+    "tool_type": "ia",
+    "substitutable": true,
+    "verticals": [
+      "consultant-b2b",
+      "newslettiste-auteur",
+      "createur-contenu"
+    ],
+    "functional_needs": [
+      "traduction",
+      "redaction"
+    ],
+    "prescription_quality": "question",
+    "prescription_output": null,
+    "prescription_block_reasons": [],
+    "prescription_context_questions": [
+      "primary_ai_tasks",
+      "daily_usage_intensity",
+      "team_requirement",
+      "privacy_requirement"
+    ],
+    "substitution_cluster_v2": "ai-translation",
+    "decision_policy_v3": {
+      "auto_cancel_allowed": false,
+      "auto_replace_allowed": false,
+      "auto_downgrade_allowed": true,
+      "requires_context_questions": true,
+      "never_auto_cancel_reason": null,
+      "default_decision_lane": "review_then_prescribe"
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 5,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 4,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26",
+      "evidence": {
+        "valeurAjoutee": "Fichiers, glossaire et textes hors entraînement en payant. Source : deepl.com/fr/pro et deepl.com/en/privacy, 26 décembre 2026.",
+        "simplicite": "On colle un texte ou on dépose un fichier. Lecture des pages officielles, sans essai du produit. Source : deepl.com/en/translator, 26 décembre 2026.",
+        "utilisation": "Web, ordinateur, mobile, extension de navigateur et assistants IA. Source : deepl.com/en/translator et developers.deepl.com/docs/mcp, 26 décembre 2026.",
+        "puissance": "Glossaires et règles de style ; nombre de fichiers limité par offre. Source : deepl.com/fr/pro, 26 décembre 2026.",
+        "reversibilite": "Le résultat est un fichier ou un texte à toi, réutilisable ailleurs. Source : developers.deepl.com/docs/mcp, 26 décembre 2026."
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Files, glossary and texts kept out of training on paid plans. Source: deepl.com/fr/pro and deepl.com/en/privacy, December 26, 2026.",
+        "simplicite": "Paste a text or drop a file. Based on official pages, not on product use. Source: deepl.com/en/translator, December 26, 2026.",
+        "utilisation": "Web, desktop, mobile, browser extension and AI assistants. Source: deepl.com/en/translator and developers.deepl.com/docs/mcp, December 26, 2026.",
+        "puissance": "Glossaries and style rules; files capped by plan. Source: deepl.com/fr/pro, December 26, 2026.",
+        "reversibilite": "The output is your own file or text, usable elsewhere. Source: developers.deepl.com/docs/mcp, December 26, 2026."
+      }
+    },
+    "tagline": {
+      "fr": "Le traducteur pour tes textes et tes fichiers",
+      "en": "The translator for your texts and files"
+    },
+    "seo": {
+      "metaDescription": "DeepL : avis, prix et limites du traducteur. Ce que la version gratuite fait de tes textes, et quand payer vaut le coup.",
+      "metaDescriptionEn": "DeepL: review, pricing and limits of the translator. What the free version does with your texts, and when paying makes sense.",
+      "presentationTitleFr": "DeepL : traduire un texte ou un fichier entier",
+      "presentationTitleEn": "DeepL: translate a text or a whole file",
+      "idealForFr": "Freelances et consultants qui travaillent avec des clients étrangers.",
+      "idealForEn": "Freelancers and consultants who work with clients abroad.",
+      "presentationMetaDescriptionFr": "Ce que DeepL traduit, ce que le glossaire change, et ce qu'il ne faut pas coller dans la version gratuite.",
+      "presentationMetaDescriptionEn": "What DeepL translates, what the glossary changes, and what not to paste into the free version.",
+      "prixTitleFr": "Prix de DeepL : gratuit, Individual à {price}/mois",
+      "prixTitleEn": "DeepL pricing: free, Individual at {price}/month",
+      "prixMetaDescriptionFr": "Prix de DeepL vérifiés le {verified} : version gratuite, Individual à {price}/mois, Team et Business. Fichiers et caractères par offre.",
+      "prixMetaDescriptionEn": "DeepL pricing checked on {verified}: free version, Individual at {price}/month, Team and Business. Files and characters per plan.",
+      "altTitleFr": "Alternatives à DeepL : ChatGPT, Claude, Mistral Vibe",
+      "altTitleEn": "DeepL alternatives: ChatGPT, Claude, Mistral Vibe",
+      "altMetaDescriptionFr": "Ton assistant IA peut-il remplacer DeepL ? ChatGPT, Claude et Mistral Vibe comparés sur les textes, les fichiers et le coût.",
+      "altMetaDescriptionEn": "Can your AI assistant replace DeepL? ChatGPT, Claude and Mistral Vibe compared on texts, files and cost.",
+      "avisTitleFr": "Avis DeepL : faut-il payer pour traduire ?",
+      "avisTitleEn": "DeepL review: should you pay to translate?",
+      "avisMetaDescriptionFr": "Avis DeepL, noté {rating} : à l'aise avec les fichiers et les termes de métier, mais la version gratuite n'est pas faite pour tes dossiers clients.",
+      "avisMetaDescriptionEn": "DeepL review, rated {rating}: at ease with files and trade terms, but the free version is not made for client files."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-26"
+    },
+    "research": {
+      "researchedOn": "2026-12-26",
+      "sources": 5
+    }
+  },
+  {
+    "id": "claude-code",
+    "slug": "claude-code",
+    "name": "Claude Code",
+    "category": "ai-general",
+    "shortDescription": "L'agent de code d'Anthropic. Tu décris un bug ou une fonction, il lit ton projet, modifie les fichiers et te laisse relire.",
+    "shortDescriptionEn": "Anthropic's coding agent. You describe a bug or a feature, it reads your project, edits the files and lets you review.",
+    "description": "Claude Code travaille dans ton projet. Il lit les fichiers, propose un plan, écrit le code et lance les tests. Tu l'utilises dans le terminal, l'application de bureau, VS Code, JetBrains ou le navigateur. Il est compris dans les offres payantes de Claude. En mode manuel, il demande ton accord avant de modifier un fichier ou de lancer une commande.",
+    "longDescription": "Claude répond dans une discussion. Claude Code, lui, agit dans un dossier. Tu écris « le bouton de paiement envoie deux fois la commande ». Il cherche la cause, corrige et te montre les lignes changées. Tu gardes ou tu refuses.\n\nTu peux le lancer dans le terminal, dans l'application de bureau, dans VS Code ou JetBrains, et sur le web. Le terminal n'est donc plus un passage obligé. Il sait aussi écrire des tests, mettre à jour des dépendances et préparer une demande de relecture sur GitHub.\n\nLe contrôle dépend du mode choisi. En mode manuel, il lit librement ton dossier, puis demande avant de modifier un fichier ou de lancer une commande. D'autres modes demandent moins souvent. Commence par le manuel, sur un projet sauvegardé avec Git.\n\nRegarde deux choses avant de payer. L'usage est limité par période, et un gros projet consomme vite. Sur un compte personnel, un réglage décide si tes échanges servent à améliorer les modèles. Vérifie-le avant d'ouvrir le code d'un client.",
+    "longDescriptionEn": "Claude answers in a chat. Claude Code acts inside a folder. You write “the pay button sends the order twice”. It looks for the cause, fixes it and shows you the changed lines. You keep them or refuse.\n\nYou can run it in the terminal, in the desktop app, in VS Code or JetBrains, and on the web. The terminal is no longer required. It can also write tests, update dependencies and prepare a pull request on GitHub.\n\nControl depends on the mode you choose. In manual mode, it reads your folder freely, then asks before editing a file or running a command. Other modes ask less often. Start with manual, on a project saved with Git.\n\nCheck two things before paying. Usage is limited per period, and a large project uses it up fast. On a personal account, a setting decides whether your sessions help improve the models. Check it before opening a client's code.",
+    "pricing": {
+      "free": "Pas d'accès avec l'offre gratuite de Claude.",
+      "paid": "Compris dans Claude Pro : 17 $/mois à l'année ; Max : 100 $/mois ; Ultra : 200 $/mois ; Team : 20 $/mois par personne à l'année. Hors taxes."
+    },
+    "pricingEn": {
+      "free": "Not available on Claude's free plan.",
+      "paid": "Included in Claude Pro: $17/month billed yearly; Max: $100/month; Ultra: $200/month; Team: $20/month per person billed yearly. Excluding tax."
+    },
+    "defaultMonthlyPrice": 17,
+    "compareMonthlyPrice": 17,
+    "pricing_v5": {
+      "compare_price_monthly_eur": 17,
+      "compare_plan_name": "Claude Pro",
+      "compare_plan_kind": "individual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://claude.com/pricing",
+      "source_domain": "claude.com",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Claude Code n'a pas d'abonnement à lui : il est compris dans les offres payantes de Claude.",
+        "Le prix de Pro correspond à un paiement annuel. Au mois, il est de 20 $. Taxes en plus.",
+        "L'usage est limité par période de cinq heures et par semaine. Avec une clé d'API, tu paies à la consommation."
+      ],
+      "plans": [
+        {
+          "planKey": "pro",
+          "detailsSourceUrl": "https://claude.com/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 17,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "excluded",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Claude Pro",
+          "summary": "L'entrée pour coder seul, avec l'assistant Claude compris.",
+          "featureHighlights": [
+            "Claude Code compris",
+            "Limites par cinq heures et par semaine"
+          ]
+        },
+        {
+          "planKey": "max",
+          "detailsSourceUrl": "https://claude.com/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 100,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "excluded",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Claude Max",
+          "summary": "Pour coder toute la journée.",
+          "featureHighlights": [
+            "Cinq fois l'usage de Pro",
+            "Accès prioritaire aux heures chargées"
+          ]
+        },
+        {
+          "planKey": "ultra",
+          "detailsSourceUrl": "https://claude.com/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 200,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "excluded",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Claude Ultra",
+          "summary": "Pour les tâches les plus longues.",
+          "featureHighlights": [
+            "Dix fois l'usage hebdomadaire de Pro"
+          ]
+        },
+        {
+          "planKey": "team",
+          "detailsSourceUrl": "https://claude.com/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 20,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "excluded",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Claude Team",
+          "summary": "Pour une équipe, par personne, à partir de deux.",
+          "featureHighlights": [
+            "Claude Code compris",
+            "Facturation commune",
+            "Pas d'entraînement sur tes contenus par défaut"
+          ]
+        }
+      ],
+      "cautionsEn": [
+        "Claude Code has no subscription of its own: it is included in Claude's paid plans.",
+        "The Pro price assumes a yearly payment. Monthly, it is $20. Tax not included.",
+        "Usage is limited per five-hour period and per week. With an API key, you pay for what you use."
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": 17,
+      "compare_plan_name": "Claude Pro",
+      "compare_plan_kind": "individual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://claude.com/pricing",
+      "source_domain": "claude.com",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Claude Code has no subscription of its own: it is included in Claude's paid plans.",
+        "The Pro price assumes a yearly payment. Monthly, it is $20. Tax not included.",
+        "Usage is limited per five-hour period and per week. With an API key, you pay for what you use."
+      ],
+      "plans": [
+        {
+          "planKey": "pro",
+          "detailsSourceUrl": "https://claude.com/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 17,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "excluded",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Claude Pro",
+          "summary": "The way in for solo coding, with the Claude assistant included.",
+          "featureHighlights": [
+            "Claude Code included",
+            "Limits per five hours and per week"
+          ]
+        },
+        {
+          "planKey": "max",
+          "detailsSourceUrl": "https://claude.com/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 100,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "excluded",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Claude Max",
+          "summary": "For coding all day.",
+          "featureHighlights": [
+            "Five times Pro usage",
+            "Priority access at busy times"
+          ]
+        },
+        {
+          "planKey": "ultra",
+          "detailsSourceUrl": "https://claude.com/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 200,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "excluded",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Claude Ultra",
+          "summary": "For the longest tasks.",
+          "featureHighlights": [
+            "Ten times Pro's weekly usage"
+          ]
+        },
+        {
+          "planKey": "team",
+          "detailsSourceUrl": "https://claude.com/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 20,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "excluded",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Claude Team",
+          "summary": "For a team, per person, from two people.",
+          "featureHighlights": [
+            "Claude Code included",
+            "Shared billing",
+            "No training on your content by default"
+          ]
+        }
+      ]
+    },
+    "websiteUrl": "https://claude.com/product/claude-code",
+    "affiliateLink": "",
+    "logo": "https://claude.com/favicon.ico",
+    "ogImageUrl": "",
+    "pros": [
+      "Compris dans l'abonnement Claude, sans offre à part.",
+      "Terminal, bureau, éditeur de code ou navigateur, au choix.",
+      "Le mode manuel demande avant de modifier un fichier.",
+      "Lit les consignes du projet dans un simple fichier texte."
+    ],
+    "prosEn": [
+      "Included in the Claude subscription, no separate plan.",
+      "Terminal, desktop, code editor or browser, your choice.",
+      "Manual mode asks before editing a file.",
+      "Reads project instructions from a plain text file."
+    ],
+    "cons": [
+      "Aucun accès avec l'offre gratuite de Claude.",
+      "Les limites d'usage peuvent couper une longue séance.",
+      "Le réglage sur l'entraînement est à vérifier sur un compte personnel.",
+      "Il faut savoir relire du code pour s'en servir sans risque."
+    ],
+    "consEn": [
+      "No access on Claude's free plan.",
+      "Usage limits can cut a long session short.",
+      "The training setting needs checking on a personal account.",
+      "You need to be able to review code to use it safely."
+    ],
+    "useCases": [
+      "Trouver la cause d'un bug dans un projet que tu connais mal.",
+      "Écrire les tests que tu repousses depuis des mois.",
+      "Préparer une mise à jour de dépendances à relire."
+    ],
+    "useCasesEn": [
+      "Find the cause of a bug in a project you barely know.",
+      "Write the tests you have put off for months.",
+      "Prepare a dependency update for you to review."
+    ],
+    "relevantFor": [
+      "Développeurs freelances",
+      "Créateurs d'applications qui savent relire du code",
+      "Petites équipes techniques"
+    ],
+    "relevantForEn": [
+      "Freelance developers",
+      "App makers who can review code",
+      "Small technical teams"
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu codes chaque semaine et tu paies déjà Claude.",
+        "Tu veux confier une tâche entière, pas compléter des lignes."
+      ],
+      "avoidIf": [
+        "Tu ne sais pas relire ce qu'il change.",
+        "Tu paies déjà Codex ou Cursor et ils couvrent tes projets."
+      ],
+      "threshold": "Donne-lui trois tâches réelles avec Pro. Passe à Max seulement si tu butes sur les limites plusieurs fois par semaine."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You code every week and already pay for Claude.",
+        "You want to hand over a whole task, not complete lines."
+      ],
+      "avoidIf": [
+        "You cannot review what it changes.",
+        "You already pay for Codex or Cursor and they cover your projects."
+      ],
+      "threshold": "Give it three real tasks on Pro. Move to Max only if you hit the limits several times a week."
+    },
+    "alternatives": [
+      "codex",
+      "cursor",
+      "github-copilot"
+    ],
+    "soloRelevance": "high",
+    "teamRelevance": "high",
+    "tool_type": "ia",
+    "substitutable": true,
+    "verticals": [
+      "developpeur-solo",
+      "ai-builder",
+      "cto-lead-tech"
+    ],
+    "functional_needs": [
+      "coding",
+      "documentation"
+    ],
+    "prescription_quality": "question",
+    "prescription_output": null,
+    "prescription_block_reasons": [],
+    "prescription_context_questions": [
+      "primary_ai_tasks",
+      "daily_usage_intensity",
+      "team_requirement",
+      "privacy_requirement"
+    ],
+    "substitution_cluster_v2": "ai-code-assistant",
+    "decision_policy_v3": {
+      "auto_cancel_allowed": false,
+      "auto_replace_allowed": false,
+      "auto_downgrade_allowed": true,
+      "requires_context_questions": true,
+      "never_auto_cancel_reason": null,
+      "default_decision_lane": "review_then_prescribe"
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 5,
+      "reversibilite": 4,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26",
+      "evidence": {
+        "valeurAjoutee": "Compris dans l'abonnement Claude payant, avec des limites d'usage. Source : claude.com/pricing, 26 décembre 2026.",
+        "simplicite": "Application de bureau sans terminal, mais il faut savoir relire du code. Lecture de la documentation, sans notation à l'usage. Source : code.claude.com/docs, 26 décembre 2026.",
+        "utilisation": "Terminal, bureau, VS Code, JetBrains et web. Source : code.claude.com/docs, 26 décembre 2026.",
+        "puissance": "Plusieurs fichiers, tests, Git, serveurs MCP et Skills. Source : code.claude.com/docs, 26 décembre 2026.",
+        "reversibilite": "Ton code reste dans ton dossier ; les consignes tiennent dans un fichier texte. Source : code.claude.com/docs, 26 décembre 2026."
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Included in the paid Claude subscription, with usage limits. Source: claude.com/pricing, December 26, 2026.",
+        "simplicite": "Desktop app without a terminal, but you need to review code. Based on the documentation, not rated from use. Source: code.claude.com/docs, December 26, 2026.",
+        "utilisation": "Terminal, desktop, VS Code, JetBrains and web. Source: code.claude.com/docs, December 26, 2026.",
+        "puissance": "Several files, tests, Git, MCP servers and Skills. Source: code.claude.com/docs, December 26, 2026.",
+        "reversibilite": "Your code stays in your folder; instructions live in a text file. Source: code.claude.com/docs, December 26, 2026."
+      }
+    },
+    "tagline": {
+      "fr": "L'agent de code d'Anthropic",
+      "en": "Anthropic's coding agent"
+    },
+    "seo": {
+      "metaDescription": "Claude Code : avis, prix et limites de l'agent de code d'Anthropic. Ce qu'il change dans ton projet et ce qu'il te demande avant.",
+      "metaDescriptionEn": "Claude Code: review, pricing and limits of Anthropic's coding agent. What it changes in your project and what it asks first.",
+      "presentationTitleFr": "Claude Code : l'agent qui travaille dans ton projet",
+      "presentationTitleEn": "Claude Code: the agent that works in your project",
+      "idealForFr": "Développeurs freelances et petites équipes qui savent relire du code.",
+      "idealForEn": "Freelance developers and small teams who can review code.",
+      "presentationMetaDescriptionFr": "Ce que Claude Code fait de plus que Claude, où l'utiliser, et comment garder la main sur tes fichiers.",
+      "presentationMetaDescriptionEn": "What Claude Code does beyond Claude, where to use it, and how to stay in control of your files.",
+      "prixTitleFr": "Prix de Claude Code : compris dans Pro à {price}/mois",
+      "prixTitleEn": "Claude Code pricing: included in Pro at {price}/month",
+      "prixMetaDescriptionFr": "Prix de Claude Code vérifiés le {verified} : compris dans Claude Pro à {price}/mois, Max, Ultra et Team. Pas d'accès en gratuit.",
+      "prixMetaDescriptionEn": "Claude Code pricing checked on {verified}: included in Claude Pro at {price}/month, Max, Ultra and Team. No free access.",
+      "altTitleFr": "Alternatives à Claude Code : Codex, Cursor, Copilot",
+      "altTitleEn": "Claude Code alternatives: Codex, Cursor, Copilot",
+      "altMetaDescriptionFr": "Codex, Cursor ou GitHub Copilot à la place de Claude Code ? Le choix selon l'abonnement que tu paies déjà.",
+      "altMetaDescriptionEn": "Codex, Cursor or GitHub Copilot instead of Claude Code? The choice depends on the subscription you already pay for.",
+      "avisTitleFr": "Avis Claude Code : pour qui, et à partir de quand ?",
+      "avisTitleEn": "Claude Code review: who is it for, and when?",
+      "avisMetaDescriptionFr": "Avis Claude Code, noté {rating} : il prend une tâche entière, demande avant de modifier, mais il faut savoir le relire.",
+      "avisMetaDescriptionEn": "Claude Code review, rated {rating}: it takes on a whole task, asks before editing, but you need to be able to review it."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-26"
+    },
+    "research": {
+      "researchedOn": "2026-12-26",
+      "sources": 7
+    }
+  },
+  {
+    "id": "codex",
+    "slug": "codex",
+    "name": "Codex",
+    "category": "ai-general",
+    "shortDescription": "L'agent de code d'OpenAI, compris dans ChatGPT. Il corrige un bug, écrit une fonction ou relit ton code, sur ton ordinateur ou à distance.",
+    "shortDescriptionEn": "OpenAI's coding agent, included in ChatGPT. It fixes a bug, writes a feature or reviews your code, on your computer or remotely.",
+    "description": "Codex prend en charge une tâche de code dans ton projet, avec ton compte ChatGPT. Tu l'utilises dans l'application ChatGPT, ton éditeur, le terminal ou le navigateur. Sur ton ordinateur, il travaille dans un espace limité, sans accès au réseau par défaut. L'offre gratuite permet de l'essayer sur de petites tâches.",
+    "longDescription": "Tu paies peut-être déjà Codex sans le savoir : il est compris dans ChatGPT. Tu te connectes avec le même compte, dans l'application de bureau, ton éditeur de code ou le terminal. Tu décris la tâche, il modifie les fichiers, puis tu relis.\n\nIl peut aussi travailler à distance. Codex Cloud garde un environnement par projet et continue quand tu fermes ton ordinateur. Cette partie n'est pas ouverte aux offres Free et Go. Il sait relire les demandes de fusion d'une équipe et signaler ce qui cloche.\n\nSur ta machine, Codex travaille dans un espace fermé. Les fichiers accessibles sont limités et le réseau est coupé au départ. Tes réglages décident quand il doit demander l'autorisation. Laisse ces barrières en place tant que tu découvres l'outil.\n\nL'usage est la vraie limite. Codex et ChatGPT puisent dans la même réserve, et une grosse tâche consomme plus qu'une question. Sur un compte personnel, le réglage d'entraînement de ChatGPT vaut aussi pour Codex. Coupe-le avant de travailler sur le code d'un client.",
+    "longDescriptionEn": "You may already be paying for Codex without knowing it: it is included in ChatGPT. You sign in with the same account, in the desktop app, your code editor or the terminal. You describe the task, it edits the files, then you review.\n\nIt can also work remotely. Codex Cloud keeps an environment per project and carries on when you close your computer. That part is not open to the Free and Go plans. It can review a team's pull requests and flag what looks wrong.\n\nOn your machine, Codex works in a closed space: accessible files are limited and the network is off at first. Your settings decide when it must ask for permission. Leave those barriers in place while you discover the tool.\n\nUsage is the real limit. Codex and ChatGPT draw on the same allowance, and a big task uses more than a question. On a personal account, ChatGPT's training setting also applies to Codex. Turn it off before working on a client's code.",
+    "pricing": {
+      "free": "Compris dans ChatGPT Free, pour de petites tâches. Go : 8 $/mois.",
+      "paid": "Compris dans ChatGPT Plus : 23 €/mois ; Pro : à partir de 103 €/mois ; Business : 21 €/mois par personne à l'année."
+    },
+    "pricingEn": {
+      "free": "Included in ChatGPT Free, for small tasks. Go: $8/month.",
+      "paid": "Included in ChatGPT Plus: €23/month; Pro: from €103/month; Business: €21/month per person billed yearly."
+    },
+    "defaultMonthlyPrice": 23,
+    "compareMonthlyPrice": 23,
+    "pricing_v5": {
+      "compare_price_monthly_eur": 23,
+      "compare_plan_name": "ChatGPT Plus",
+      "compare_plan_kind": "individual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://openai.com/codex/",
+      "source_domain": "openai.com",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Codex n'a pas d'abonnement à lui : il est compris dans les offres de ChatGPT, même gratuite.",
+        "Prix en euros lus sur la page française de Codex. La documentation donne 20 $ pour Plus. La page ne dit pas si la TVA est comprise.",
+        "Codex et ChatGPT partagent la même réserve d'usage. Avec une clé d'API, tu paies à la consommation."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "detailsSourceUrl": "https://learn.chatgpt.com/docs/pricing",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "ChatGPT Free",
+          "summary": "Pour essayer sur de petites tâches.",
+          "featureHighlights": [
+            "Petites tâches de code",
+            "Sans Codex Cloud"
+          ]
+        },
+        {
+          "planKey": "go",
+          "detailsSourceUrl": "https://learn.chatgpt.com/docs/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 8,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "ChatGPT Go",
+          "summary": "Pour des tâches de code légères.",
+          "featureHighlights": [
+            "Sans Codex Cloud"
+          ]
+        },
+        {
+          "planKey": "plus",
+          "detailsSourceUrl": "https://openai.com/codex/",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 23,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "ChatGPT Plus",
+          "summary": "Quelques séances de code par semaine.",
+          "featureHighlights": [
+            "Terminal, éditeur et application",
+            "Crédits en complément"
+          ]
+        },
+        {
+          "planKey": "pro",
+          "detailsSourceUrl": "https://openai.com/codex/",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 103,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "ChatGPT Pro",
+          "summary": "Premier palier pour coder toute la journée.",
+          "featureHighlights": [
+            "Limites d'usage plus hautes"
+          ]
+        },
+        {
+          "planKey": "business",
+          "detailsSourceUrl": "https://openai.com/codex/",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 21,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "ChatGPT Business",
+          "summary": "Pour une équipe, par personne, à partir de deux.",
+          "featureHighlights": [
+            "Espace commun",
+            "Contrôles d'administration"
+          ]
+        }
+      ],
+      "cautionsEn": [
+        "Codex has no subscription of its own: it is included in ChatGPT plans, even the free one.",
+        "Euro prices as shown on the Codex page from France. The documentation gives $20 for Plus. The page does not say whether VAT is included.",
+        "Codex and ChatGPT share the same usage allowance. With an API key, you pay for what you use."
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": 23,
+      "compare_plan_name": "ChatGPT Plus",
+      "compare_plan_kind": "individual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://openai.com/codex/",
+      "source_domain": "openai.com",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Codex has no subscription of its own: it is included in ChatGPT plans, even the free one.",
+        "Euro prices as shown on the Codex page from France. The documentation gives $20 for Plus. The page does not say whether VAT is included.",
+        "Codex and ChatGPT share the same usage allowance. With an API key, you pay for what you use."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "detailsSourceUrl": "https://learn.chatgpt.com/docs/pricing",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "ChatGPT Free",
+          "summary": "To try it on small tasks.",
+          "featureHighlights": [
+            "Small coding tasks",
+            "No Codex Cloud"
+          ]
+        },
+        {
+          "planKey": "go",
+          "detailsSourceUrl": "https://learn.chatgpt.com/docs/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 8,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "ChatGPT Go",
+          "summary": "For lightweight coding tasks.",
+          "featureHighlights": [
+            "No Codex Cloud"
+          ]
+        },
+        {
+          "planKey": "plus",
+          "detailsSourceUrl": "https://openai.com/codex/",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 23,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "ChatGPT Plus",
+          "summary": "A few coding sessions each week.",
+          "featureHighlights": [
+            "Terminal, editor and app",
+            "Credits as a top-up"
+          ]
+        },
+        {
+          "planKey": "pro",
+          "detailsSourceUrl": "https://openai.com/codex/",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 103,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "ChatGPT Pro",
+          "summary": "First tier for coding all day.",
+          "featureHighlights": [
+            "Higher usage limits"
+          ]
+        },
+        {
+          "planKey": "business",
+          "detailsSourceUrl": "https://openai.com/codex/",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 21,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "ChatGPT Business",
+          "summary": "For a team, per person, from two people.",
+          "featureHighlights": [
+            "Shared workspace",
+            "Admin controls"
+          ]
+        }
+      ]
+    },
+    "websiteUrl": "https://openai.com/codex/",
+    "affiliateLink": "",
+    "logo": "https://openai.com/favicon.ico",
+    "ogImageUrl": "",
+    "pros": [
+      "Compris dans ChatGPT, avec un essai possible en gratuit.",
+      "Réseau coupé par défaut sur ton ordinateur.",
+      "Continue à distance quand ton ordinateur est fermé.",
+      "Application, éditeur et terminal avec le même compte."
+    ],
+    "prosEn": [
+      "Included in ChatGPT, and you can try it for free.",
+      "Network off by default on your computer.",
+      "Carries on remotely when your computer is closed.",
+      "App, editor and terminal with the same account."
+    ],
+    "cons": [
+      "Partage sa réserve d'usage avec ChatGPT.",
+      "Le travail à distance n'est pas ouvert en Free ni en Go.",
+      "L'entraînement est à couper toi-même sur un compte personnel.",
+      "Il faut savoir relire le code qu'il propose."
+    ],
+    "consEn": [
+      "Shares its usage allowance with ChatGPT.",
+      "Remote work is not open on Free or Go.",
+      "You have to turn training off yourself on a personal account.",
+      "You need to be able to review the code it suggests."
+    ],
+    "useCases": [
+      "Corriger un bug pendant que tu avances sur autre chose.",
+      "Faire relire une demande de fusion avant un collègue.",
+      "Comprendre un projet repris à un autre développeur."
+    ],
+    "useCasesEn": [
+      "Fix a bug while you move on with something else.",
+      "Get a pull request reviewed before a colleague sees it.",
+      "Understand a project taken over from another developer."
+    ],
+    "relevantFor": [
+      "Développeurs déjà abonnés à ChatGPT",
+      "Créateurs d'applications qui savent relire du code",
+      "Équipes qui relisent beaucoup de code"
+    ],
+    "relevantForEn": [
+      "Developers already on a ChatGPT plan",
+      "App makers who can review code",
+      "Teams that review a lot of code"
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu paies déjà ChatGPT et tu codes un peu chaque semaine.",
+        "Tu veux lancer une tâche et fermer ton ordinateur."
+      ],
+      "avoidIf": [
+        "Claude Code ou Cursor couvre déjà tes projets : un second abonnement ferait doublon.",
+        "Tu cherches un outil pour créer un site sans toucher au code."
+      ],
+      "threshold": "Essaie-le avec ton offre ChatGPT actuelle, sur un vrai bug. Ne change d'offre que si la réserve se vide avant la fin de la semaine."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You already pay for ChatGPT and code a little every week.",
+        "You want to start a task and close your computer."
+      ],
+      "avoidIf": [
+        "Claude Code or Cursor already covers your projects: a second subscription would overlap.",
+        "You want a tool to build a site without touching code."
+      ],
+      "threshold": "Try it with your current ChatGPT plan, on a real bug. Change plans only if the allowance runs out before the end of the week."
+    },
+    "alternatives": [
+      "claude-code",
+      "cursor",
+      "github-copilot"
+    ],
+    "soloRelevance": "high",
+    "teamRelevance": "high",
+    "tool_type": "ia",
+    "substitutable": true,
+    "verticals": [
+      "developpeur-solo",
+      "ai-builder",
+      "cto-lead-tech"
+    ],
+    "functional_needs": [
+      "coding",
+      "documentation"
+    ],
+    "prescription_quality": "question",
+    "prescription_output": null,
+    "prescription_block_reasons": [],
+    "prescription_context_questions": [
+      "primary_ai_tasks",
+      "daily_usage_intensity",
+      "team_requirement",
+      "privacy_requirement"
+    ],
+    "substitution_cluster_v2": "ai-code-assistant",
+    "decision_policy_v3": {
+      "auto_cancel_allowed": false,
+      "auto_replace_allowed": false,
+      "auto_downgrade_allowed": true,
+      "requires_context_questions": true,
+      "never_auto_cancel_reason": null,
+      "default_decision_lane": "review_then_prescribe"
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 5,
+      "reversibilite": 4,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26",
+      "evidence": {
+        "valeurAjoutee": "Compris dans ChatGPT, essai possible en gratuit, réserve partagée. Source : openai.com/codex et learn.chatgpt.com/docs/pricing, 26 décembre 2026.",
+        "simplicite": "Même compte que ChatGPT, mais il faut savoir relire du code. Lecture de la documentation, sans essai du produit. Source : help.openai.com, 26 décembre 2026.",
+        "utilisation": "Application, éditeur, terminal et web. Source : openai.com/codex, 26 décembre 2026.",
+        "puissance": "Tâches à distance, plusieurs agents, relecture de code et extensions. Source : openai.com/codex, 26 décembre 2026.",
+        "reversibilite": "Le code reste dans ton projet, sous Git. Source : learn.chatgpt.com/docs, 26 décembre 2026."
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Included in ChatGPT, free trial use, shared allowance. Source: openai.com/codex and learn.chatgpt.com/docs/pricing, December 26, 2026.",
+        "simplicite": "Same account as ChatGPT, but you need to review code. Based on the documentation, not on product use. Source: help.openai.com, December 26, 2026.",
+        "utilisation": "App, editor, terminal and web. Source: openai.com/codex, December 26, 2026.",
+        "puissance": "Remote tasks, several agents, code review and plugins. Source: openai.com/codex, December 26, 2026.",
+        "reversibilite": "The code stays in your project, under Git. Source: learn.chatgpt.com/docs, December 26, 2026."
+      }
+    },
+    "tagline": {
+      "fr": "L'agent de code d'OpenAI, compris dans ChatGPT",
+      "en": "OpenAI's coding agent, included in ChatGPT"
+    },
+    "seo": {
+      "metaDescription": "Codex : avis, prix et limites de l'agent de code d'OpenAI. Compris dans ChatGPT, essai gratuit, et les réglages à vérifier d'abord.",
+      "metaDescriptionEn": "Codex: review, pricing and limits of OpenAI's coding agent. Included in ChatGPT, free to try, and the settings to check first.",
+      "presentationTitleFr": "Codex : l'agent de code compris dans ChatGPT",
+      "presentationTitleEn": "Codex: the coding agent included in ChatGPT",
+      "idealForFr": "Développeurs déjà abonnés à ChatGPT qui savent relire du code.",
+      "idealForEn": "Developers already on a ChatGPT plan who can review code.",
+      "presentationMetaDescriptionFr": "Ce que Codex fait dans ton projet, ce qui tourne à distance, et ce que ton offre ChatGPT comprend déjà.",
+      "presentationMetaDescriptionEn": "What Codex does in your project, what runs remotely, and what your ChatGPT plan already includes.",
+      "prixTitleFr": "Prix de Codex : compris dans ChatGPT Plus à {price}/mois",
+      "prixTitleEn": "Codex pricing: included in ChatGPT Plus at {price}/month",
+      "prixMetaDescriptionFr": "Prix de Codex vérifiés le {verified} : essai avec ChatGPT gratuit, Plus à {price}/mois, Pro et Business. Ce que chaque offre permet.",
+      "prixMetaDescriptionEn": "Codex pricing checked on {verified}: try it on free ChatGPT, Plus at {price}/month, Pro and Business. What each plan allows.",
+      "altTitleFr": "Alternatives à Codex : Claude Code, Cursor, Copilot",
+      "altTitleEn": "Codex alternatives: Claude Code, Cursor, Copilot",
+      "altMetaDescriptionFr": "Claude Code, Cursor ou GitHub Copilot à la place de Codex ? Compare selon l'abonnement que tu as déjà.",
+      "altMetaDescriptionEn": "Claude Code, Cursor or GitHub Copilot instead of Codex? Compare based on the subscription you already have.",
+      "avisTitleFr": "Avis Codex : ton abonnement ChatGPT suffit-il ?",
+      "avisTitleEn": "Codex review: is your ChatGPT plan enough?",
+      "avisMetaDescriptionFr": "Avis Codex, noté {rating} : compris dans ChatGPT et prudent par défaut, mais sa réserve d'usage est partagée avec tes discussions.",
+      "avisMetaDescriptionEn": "Codex review, rated {rating}: included in ChatGPT and careful by default, but its allowance is shared with your chats."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-26"
+    },
+    "research": {
+      "researchedOn": "2026-12-26",
+      "sources": 6
+    }
+  },
+  {
+    "id": "photoroom",
+    "slug": "photoroom",
+    "name": "Photoroom",
+    "category": "creation",
+    "shortDescription": "L'application française qui détoure tes photos de produits et change le fond. Elle les prépare pour ta boutique, sur mobile et ordinateur.",
+    "shortDescriptionEn": "The French app that cuts out your product photos and changes the background. It gets them ready for your shop, on mobile and desktop.",
+    "description": "Photoroom part d'une photo prise au téléphone et en fait un visuel de boutique : fond retiré, décor, ombre, format. Il traite aussi un lot d'images et peut envoyer le résultat vers Shopify. Tu peux commencer gratuitement. Les images déposées dans l'application servent à entraîner ses modèles, sauf si tu le refuses dans les réglages.",
+    "longDescription": "Tu vends des bougies ou des bijoux, et tes photos sortent du téléphone. Photoroom retire le fond, pose le produit sur un décor et te rend une image nette pour ta boutique. L'application existe sur mobile et sur ordinateur. L'entreprise est installée à Paris.\n\nLes outils de base, comme le détourage, ne consomment pas de crédits. Les décors, les mannequins et les vidéos créés par IA puisent dans une réserve mensuelle. Les exports sont comptés à part. La vidéo n'arrive qu'avec Max.\n\nLe gain vient surtout du lot. Tu appliques le même traitement à toute une série, puis tu envoies vers Shopify. Pour une seule image de temps en temps, un détourage gratuit ailleurs peut suffire.\n\nDeux points à surveiller. Un décor inventé ne doit pas tromper l'acheteur : la couleur et la taille du produit doivent rester justes. Et tes images servent à entraîner les modèles par défaut. Coupe ce réglage avant de déposer les photos d'un client, car il ne vaut pas pour le passé.",
+    "longDescriptionEn": "You sell candles or jewellery, and your photos come from your phone. Photoroom removes the background, places the product in a setting and hands you a clean image for your shop. The app exists on mobile and desktop. The company is based in Paris.\n\nBasic tools, such as cut-outs, use no credits. AI-made settings, models and videos draw on a monthly allowance. Exports are counted separately. Video only comes with Max.\n\nThe gain comes mostly from batches. You apply the same treatment to a whole series, then send it to Shopify. For a single image now and then, a free cut-out elsewhere may be enough.\n\nTwo things to watch. An invented setting must not mislead the buyer: the product's colour and size must stay true. And your images are used to train the models by default. Turn that setting off before uploading a client's photos, as it does not apply to the past.",
+    "pricing": {
+      "free": "Démarrage gratuit possible. Les limites ne sont pas chiffrées sur la page des prix.",
+      "paid": "Pro : 7,50 $/mois ; Max : 20,99 $/mois ; Ultra : 82,50 $/mois. TVA comprise, facturé à l'année."
+    },
+    "pricingEn": {
+      "free": "You can start for free. The limits are not given in figures on the pricing page.",
+      "paid": "Pro: $7.50/month; Max: $20.99/month; Ultra: $82.50/month. VAT included, billed yearly."
+    },
+    "defaultMonthlyPrice": 6.44,
+    "compareMonthlyPrice": 6.44,
+    "pricing_v5": {
+      "compare_price_monthly_eur": 6.44,
+      "compare_plan_name": "Pro",
+      "compare_plan_kind": "individual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://www.photoroom.com/fr/pricing",
+      "source_domain": "photoroom.com",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Prix affichés en dollars, TVA comprise, avec une facturation à l'année. L'équivalent en euros est une estimation.",
+        "Le nombre de crédits IA peut changer selon le pays.",
+        "L'accès pour les développeurs (API) a ses propres forfaits."
+      ],
+      "plans": [
+        {
+          "planKey": "pro",
+          "detailsSourceUrl": "https://www.photoroom.com/fr/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 7.5,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "included",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Pro",
+          "summary": "Pour détourer et mettre en scène tes produits.",
+          "featureHighlights": [
+            "8 000 crédits IA par mois",
+            "1 000 exports par mois"
+          ]
+        },
+        {
+          "planKey": "max",
+          "detailsSourceUrl": "https://www.photoroom.com/fr/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 20.99,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "included",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Max",
+          "summary": "Ajoute la vidéo pour les publicités et les fiches produit.",
+          "featureHighlights": [
+            "25 000 crédits IA par mois",
+            "3 000 exports par mois",
+            "Vidéo"
+          ]
+        },
+        {
+          "planKey": "ultra",
+          "detailsSourceUrl": "https://www.photoroom.com/fr/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 82.5,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "included",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Ultra",
+          "summary": "Pour de gros volumes et la très haute définition.",
+          "featureHighlights": [
+            "75 000 crédits IA par mois",
+            "10 000 exports par mois",
+            "Images 4K"
+          ]
+        }
+      ],
+      "cautionsEn": [
+        "Prices shown in dollars, VAT included, with yearly billing. The euro equivalent is an estimate.",
+        "The number of AI credits may vary by country.",
+        "Developer access (API) has its own plans."
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": 6.44,
+      "compare_plan_name": "Pro",
+      "compare_plan_kind": "individual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://www.photoroom.com/fr/pricing",
+      "source_domain": "photoroom.com",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Prices shown in dollars, VAT included, with yearly billing. The euro equivalent is an estimate.",
+        "The number of AI credits may vary by country.",
+        "Developer access (API) has its own plans."
+      ],
+      "plans": [
+        {
+          "planKey": "pro",
+          "detailsSourceUrl": "https://www.photoroom.com/fr/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 7.5,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "included",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Pro",
+          "summary": "To cut out and stage your products.",
+          "featureHighlights": [
+            "8,000 AI credits per month",
+            "1,000 exports per month"
+          ]
+        },
+        {
+          "planKey": "max",
+          "detailsSourceUrl": "https://www.photoroom.com/fr/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 20.99,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "included",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Max",
+          "summary": "Adds video for ads and product pages.",
+          "featureHighlights": [
+            "25,000 AI credits per month",
+            "3,000 exports per month",
+            "Video"
+          ]
+        },
+        {
+          "planKey": "ultra",
+          "detailsSourceUrl": "https://www.photoroom.com/fr/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 82.5,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "included",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Ultra",
+          "summary": "For large volumes and very high definition.",
+          "featureHighlights": [
+            "75,000 AI credits per month",
+            "10,000 exports per month",
+            "4K images"
+          ]
+        }
+      ]
+    },
+    "websiteUrl": "https://www.photoroom.com/fr",
+    "affiliateLink": "",
+    "logo": "https://www.photoroom.com/favicon.ico",
+    "ogImageUrl": "",
+    "pros": [
+      "Détourage sans crédits, sur mobile comme sur ordinateur.",
+      "Traite une série de photos d'un coup.",
+      "Envoie les images vers une boutique Shopify.",
+      "Se branche à Claude et à ChatGPT avec une offre payante."
+    ],
+    "prosEn": [
+      "Cut-outs without credits, on mobile and desktop.",
+      "Processes a series of photos in one go.",
+      "Sends images to a Shopify shop.",
+      "Connects to Claude and ChatGPT with a paid plan."
+    ],
+    "cons": [
+      "Tes images servent à l'entraînement tant que tu ne l'as pas refusé.",
+      "La vidéo demande l'offre Max.",
+      "Les exports s'arrêtent une fois la limite du mois atteinte.",
+      "Les limites de l'accès gratuit ne sont pas affichées avec les prix."
+    ],
+    "consEn": [
+      "Your images are used for training until you opt out.",
+      "Video requires the Max plan.",
+      "Exports stop once the monthly limit is reached.",
+      "The limits of free access are not shown with the prices."
+    ],
+    "useCases": [
+      "Mettre sur fond blanc les photos d'une nouvelle collection.",
+      "Placer un produit dans un décor sans séance photo.",
+      "Préparer les visuels d'une boutique Shopify."
+    ],
+    "useCasesEn": [
+      "Put a new collection's photos on a white background.",
+      "Place a product in a setting without a photo shoot.",
+      "Prepare the visuals for a Shopify shop."
+    ],
+    "relevantFor": [
+      "Créateurs qui vendent en ligne",
+      "Graphistes qui préparent des fiches produit",
+      "Petites marques sans studio photo"
+    ],
+    "relevantForEn": [
+      "Makers who sell online",
+      "Designers who prepare product pages",
+      "Small brands without a photo studio"
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu publies de nouvelles photos de produits chaque mois.",
+        "Tu veux le même rendu sur toute ta boutique."
+      ],
+      "avoidIf": [
+        "Tu détoures deux images par an.",
+        "Tu paies déjà Canva ou Photoshop et leur détourage te convient."
+      ],
+      "threshold": "Prends dix photos de ta prochaine collection et commence en gratuit. Paie Pro si tu gardes les images, et Max seulement pour la vidéo."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You publish new product photos every month.",
+        "You want the same look across your whole shop."
+      ],
+      "avoidIf": [
+        "You cut out two images a year.",
+        "You already pay for Canva or Photoshop and their cut-outs suit you."
+      ],
+      "threshold": "Take ten photos from your next collection and start for free. Pay for Pro if you keep the images, and Max only for video."
+    },
+    "alternatives": [
+      "remove-bg",
+      "canva",
+      "adobe-express"
+    ],
+    "soloRelevance": "high",
+    "teamRelevance": "medium",
+    "tool_type": "ia",
+    "substitutable": true,
+    "verticals": [
+      "graphiste-da",
+      "createur-contenu"
+    ],
+    "functional_needs": [
+      "retouche-photo",
+      "generation-image",
+      "design-visuel"
+    ],
+    "prescription_quality": "question",
+    "prescription_output": null,
+    "prescription_block_reasons": [],
+    "prescription_context_questions": [],
+    "substitution_cluster_v2": "ai-image-enhancement",
+    "decision_policy_v3": {
+      "auto_cancel_allowed": false,
+      "auto_replace_allowed": false,
+      "auto_downgrade_allowed": true,
+      "requires_context_questions": true,
+      "never_auto_cancel_reason": null,
+      "default_decision_lane": "review_then_prescribe"
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 5,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 4,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26",
+      "evidence": {
+        "valeurAjoutee": "Détourage sans crédits et traitement par lot, vidéo réservée à Max. Source : photoroom.com/fr/pricing, 26 décembre 2026.",
+        "simplicite": "Une photo, un fond, un téléchargement. Lecture des pages officielles, sans essai du produit. Source : photoroom.com/tools/background-remover, 26 décembre 2026.",
+        "utilisation": "Mobile, ordinateur, Shopify et assistants IA. Source : photoroom.com et photoroom.com/mcp, 26 décembre 2026.",
+        "puissance": "Décors, mannequins et vidéo par IA, dans la limite des crédits. Source : photoroom.com/fr/pricing, 26 décembre 2026.",
+        "reversibilite": "Les images se téléchargent et s'utilisent partout. Source : photoroom.com/tools/background-remover, 26 décembre 2026."
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Cut-outs without credits and batches, video reserved for Max. Source: photoroom.com/fr/pricing, December 26, 2026.",
+        "simplicite": "One photo, one background, one download. Based on official pages, not on product use. Source: photoroom.com/tools/background-remover, December 26, 2026.",
+        "utilisation": "Mobile, desktop, Shopify and AI assistants. Source: photoroom.com and photoroom.com/mcp, December 26, 2026.",
+        "puissance": "AI settings, models and video, within the credit limit. Source: photoroom.com/fr/pricing, December 26, 2026.",
+        "reversibilite": "Images can be downloaded and used anywhere. Source: photoroom.com/tools/background-remover, December 26, 2026."
+      }
+    },
+    "tagline": {
+      "fr": "Des photos de produits prêtes à vendre",
+      "en": "Product photos ready to sell"
+    },
+    "seo": {
+      "metaDescription": "Photoroom : avis, prix et limites de l'application qui détoure tes photos de produits. Crédits, exports et réglage à couper d'abord.",
+      "metaDescriptionEn": "Photoroom: review, pricing and limits of the app that cuts out your product photos. Credits, exports and the setting to turn off first.",
+      "presentationTitleFr": "Photoroom : des photos de produits prêtes à vendre",
+      "presentationTitleEn": "Photoroom: product photos ready to sell",
+      "idealForFr": "Créateurs et petites marques qui vendent en ligne sans studio photo.",
+      "idealForEn": "Makers and small brands who sell online without a photo studio.",
+      "presentationMetaDescriptionFr": "Du détourage au décor : ce que Photoroom fait de tes photos de produits, et ce qui consomme des crédits.",
+      "presentationMetaDescriptionEn": "From cut-out to setting: what Photoroom does with your product photos, and what uses credits.",
+      "prixTitleFr": "Prix de Photoroom : Pro à {price}/mois, Max, Ultra",
+      "prixTitleEn": "Photoroom pricing: Pro at {price}/month, Max, Ultra",
+      "prixMetaDescriptionFr": "Prix de Photoroom vérifiés le {verified} : Pro à {price}/mois à l'année, Max et Ultra. Crédits, exports et vidéo par offre.",
+      "prixMetaDescriptionEn": "Photoroom pricing checked on {verified}: Pro at {price}/month billed yearly, Max and Ultra. Credits, exports and video per plan.",
+      "altTitleFr": "Alternatives à Photoroom : Remove.bg, Canva, Adobe Express",
+      "altTitleEn": "Photoroom alternatives: Remove.bg, Canva, Adobe Express",
+      "altMetaDescriptionFr": "Un simple détourage ou toute une boutique ? Remove.bg, Canva et Adobe Express comparés à Photoroom.",
+      "altMetaDescriptionEn": "A simple cut-out or a whole shop? Remove.bg, Canva and Adobe Express compared with Photoroom.",
+      "avisTitleFr": "Avis Photoroom : utile pour ta boutique en ligne ?",
+      "avisTitleEn": "Photoroom review: useful for your online shop?",
+      "avisMetaDescriptionFr": "Avis Photoroom, noté {rating} : simple pour détourer une série de produits, mais l'entraînement sur tes images est à couper.",
+      "avisMetaDescriptionEn": "Photoroom review, rated {rating}: simple for cutting out a series of products, but turn off training on your images."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-26"
+    },
+    "research": {
+      "researchedOn": "2026-12-26",
+      "sources": 6
     }
   }
 ]

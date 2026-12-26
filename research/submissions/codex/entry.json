@@ -1,0 +1,444 @@
+{
+  "id": "codex",
+  "slug": "codex",
+  "name": "Codex",
+  "category": "ai-general",
+  "shortDescription": "L'agent de code d'OpenAI, compris dans ChatGPT. Il corrige un bug, écrit une fonction ou relit ton code, sur ton ordinateur ou à distance.",
+  "shortDescriptionEn": "OpenAI's coding agent, included in ChatGPT. It fixes a bug, writes a feature or reviews your code, on your computer or remotely.",
+  "description": "Codex prend en charge une tâche de code dans ton projet, avec ton compte ChatGPT. Tu l'utilises dans l'application ChatGPT, ton éditeur, le terminal ou le navigateur. Sur ton ordinateur, il travaille dans un espace limité, sans accès au réseau par défaut. L'offre gratuite permet de l'essayer sur de petites tâches.",
+  "longDescription": "Tu paies peut-être déjà Codex sans le savoir : il est compris dans ChatGPT. Tu te connectes avec le même compte, dans l'application de bureau, ton éditeur de code ou le terminal. Tu décris la tâche, il modifie les fichiers, puis tu relis.\n\nIl peut aussi travailler à distance. Codex Cloud garde un environnement par projet et continue quand tu fermes ton ordinateur. Cette partie n'est pas ouverte aux offres Free et Go. Il sait relire les demandes de fusion d'une équipe et signaler ce qui cloche.\n\nSur ta machine, Codex travaille dans un espace fermé. Les fichiers accessibles sont limités et le réseau est coupé au départ. Tes réglages décident quand il doit demander l'autorisation. Laisse ces barrières en place tant que tu découvres l'outil.\n\nL'usage est la vraie limite. Codex et ChatGPT puisent dans la même réserve, et une grosse tâche consomme plus qu'une question. Sur un compte personnel, le réglage d'entraînement de ChatGPT vaut aussi pour Codex. Coupe-le avant de travailler sur le code d'un client.",
+  "longDescriptionEn": "You may already be paying for Codex without knowing it: it is included in ChatGPT. You sign in with the same account, in the desktop app, your code editor or the terminal. You describe the task, it edits the files, then you review.\n\nIt can also work remotely. Codex Cloud keeps an environment per project and carries on when you close your computer. That part is not open to the Free and Go plans. It can review a team's pull requests and flag what looks wrong.\n\nOn your machine, Codex works in a closed space: accessible files are limited and the network is off at first. Your settings decide when it must ask for permission. Leave those barriers in place while you discover the tool.\n\nUsage is the real limit. Codex and ChatGPT draw on the same allowance, and a big task uses more than a question. On a personal account, ChatGPT's training setting also applies to Codex. Turn it off before working on a client's code.",
+  "pricing": {
+    "free": "Compris dans ChatGPT Free, pour de petites tâches. Go : 8 $/mois.",
+    "paid": "Compris dans ChatGPT Plus : 23 €/mois ; Pro : à partir de 103 €/mois ; Business : 21 €/mois par personne à l'année."
+  },
+  "pricingEn": {
+    "free": "Included in ChatGPT Free, for small tasks. Go: $8/month.",
+    "paid": "Included in ChatGPT Plus: €23/month; Pro: from €103/month; Business: €21/month per person billed yearly."
+  },
+  "defaultMonthlyPrice": 23,
+  "compareMonthlyPrice": 23,
+  "pricing_v5": {
+    "compare_price_monthly_eur": 23,
+    "compare_plan_name": "ChatGPT Plus",
+    "compare_plan_kind": "individual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://openai.com/codex/",
+    "source_domain": "openai.com",
+    "location_sensitive": true,
+    "usage_sensitive": true,
+    "cautions": [
+      "Codex n'a pas d'abonnement à lui : il est compris dans les offres de ChatGPT, même gratuite.",
+      "Prix en euros lus sur la page française de Codex. La documentation donne 20 $ pour Plus. La page ne dit pas si la TVA est comprise.",
+      "Codex et ChatGPT partagent la même réserve d'usage. Avec une clé d'API, tu paies à la consommation."
+    ],
+    "plans": [
+      {
+        "planKey": "free",
+        "detailsSourceUrl": "https://learn.chatgpt.com/docs/pricing",
+        "pricingUnit": "account",
+        "isFree": true,
+        "isComparePlan": false,
+        "nativeAmount": 0,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "ChatGPT Free",
+        "summary": "Pour essayer sur de petites tâches.",
+        "featureHighlights": [
+          "Petites tâches de code",
+          "Sans Codex Cloud"
+        ]
+      },
+      {
+        "planKey": "go",
+        "detailsSourceUrl": "https://learn.chatgpt.com/docs/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 8,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "ChatGPT Go",
+        "summary": "Pour des tâches de code légères.",
+        "featureHighlights": [
+          "Sans Codex Cloud"
+        ]
+      },
+      {
+        "planKey": "plus",
+        "detailsSourceUrl": "https://openai.com/codex/",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 23,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "ChatGPT Plus",
+        "summary": "Quelques séances de code par semaine.",
+        "featureHighlights": [
+          "Terminal, éditeur et application",
+          "Crédits en complément"
+        ]
+      },
+      {
+        "planKey": "pro",
+        "detailsSourceUrl": "https://openai.com/codex/",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 103,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "ChatGPT Pro",
+        "summary": "Premier palier pour coder toute la journée.",
+        "featureHighlights": [
+          "Limites d'usage plus hautes"
+        ]
+      },
+      {
+        "planKey": "business",
+        "detailsSourceUrl": "https://openai.com/codex/",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 21,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "ChatGPT Business",
+        "summary": "Pour une équipe, par personne, à partir de deux.",
+        "featureHighlights": [
+          "Espace commun",
+          "Contrôles d'administration"
+        ]
+      }
+    ],
+    "cautionsEn": [
+      "Codex has no subscription of its own: it is included in ChatGPT plans, even the free one.",
+      "Euro prices as shown on the Codex page from France. The documentation gives $20 for Plus. The page does not say whether VAT is included.",
+      "Codex and ChatGPT share the same usage allowance. With an API key, you pay for what you use."
+    ]
+  },
+  "pricing_v5En": {
+    "compare_price_monthly_eur": 23,
+    "compare_plan_name": "ChatGPT Plus",
+    "compare_plan_kind": "individual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://openai.com/codex/",
+    "source_domain": "openai.com",
+    "location_sensitive": true,
+    "usage_sensitive": true,
+    "cautions": [
+      "Codex has no subscription of its own: it is included in ChatGPT plans, even the free one.",
+      "Euro prices as shown on the Codex page from France. The documentation gives $20 for Plus. The page does not say whether VAT is included.",
+      "Codex and ChatGPT share the same usage allowance. With an API key, you pay for what you use."
+    ],
+    "plans": [
+      {
+        "planKey": "free",
+        "detailsSourceUrl": "https://learn.chatgpt.com/docs/pricing",
+        "pricingUnit": "account",
+        "isFree": true,
+        "isComparePlan": false,
+        "nativeAmount": 0,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "ChatGPT Free",
+        "summary": "To try it on small tasks.",
+        "featureHighlights": [
+          "Small coding tasks",
+          "No Codex Cloud"
+        ]
+      },
+      {
+        "planKey": "go",
+        "detailsSourceUrl": "https://learn.chatgpt.com/docs/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 8,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "ChatGPT Go",
+        "summary": "For lightweight coding tasks.",
+        "featureHighlights": [
+          "No Codex Cloud"
+        ]
+      },
+      {
+        "planKey": "plus",
+        "detailsSourceUrl": "https://openai.com/codex/",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 23,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "ChatGPT Plus",
+        "summary": "A few coding sessions each week.",
+        "featureHighlights": [
+          "Terminal, editor and app",
+          "Credits as a top-up"
+        ]
+      },
+      {
+        "planKey": "pro",
+        "detailsSourceUrl": "https://openai.com/codex/",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 103,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "ChatGPT Pro",
+        "summary": "First tier for coding all day.",
+        "featureHighlights": [
+          "Higher usage limits"
+        ]
+      },
+      {
+        "planKey": "business",
+        "detailsSourceUrl": "https://openai.com/codex/",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 21,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "ChatGPT Business",
+        "summary": "For a team, per person, from two people.",
+        "featureHighlights": [
+          "Shared workspace",
+          "Admin controls"
+        ]
+      }
+    ]
+  },
+  "websiteUrl": "https://openai.com/codex/",
+  "affiliateLink": "",
+  "logo": "https://openai.com/favicon.ico",
+  "ogImageUrl": "",
+  "pros": [
+    "Compris dans ChatGPT, avec un essai possible en gratuit.",
+    "Réseau coupé par défaut sur ton ordinateur.",
+    "Continue à distance quand ton ordinateur est fermé.",
+    "Application, éditeur et terminal avec le même compte."
+  ],
+  "prosEn": [
+    "Included in ChatGPT, and you can try it for free.",
+    "Network off by default on your computer.",
+    "Carries on remotely when your computer is closed.",
+    "App, editor and terminal with the same account."
+  ],
+  "cons": [
+    "Partage sa réserve d'usage avec ChatGPT.",
+    "Le travail à distance n'est pas ouvert en Free ni en Go.",
+    "L'entraînement est à couper toi-même sur un compte personnel.",
+    "Il faut savoir relire le code qu'il propose."
+  ],
+  "consEn": [
+    "Shares its usage allowance with ChatGPT.",
+    "Remote work is not open on Free or Go.",
+    "You have to turn training off yourself on a personal account.",
+    "You need to be able to review the code it suggests."
+  ],
+  "useCases": [
+    "Corriger un bug pendant que tu avances sur autre chose.",
+    "Faire relire une demande de fusion avant un collègue.",
+    "Comprendre un projet repris à un autre développeur."
+  ],
+  "useCasesEn": [
+    "Fix a bug while you move on with something else.",
+    "Get a pull request reviewed before a colleague sees it.",
+    "Understand a project taken over from another developer."
+  ],
+  "relevantFor": [
+    "Développeurs déjà abonnés à ChatGPT",
+    "Créateurs d'applications qui savent relire du code",
+    "Équipes qui relisent beaucoup de code"
+  ],
+  "relevantForEn": [
+    "Developers already on a ChatGPT plan",
+    "App makers who can review code",
+    "Teams that review a lot of code"
+  ],
+  "verdict": {
+    "keepIf": [
+      "Tu paies déjà ChatGPT et tu codes un peu chaque semaine.",
+      "Tu veux lancer une tâche et fermer ton ordinateur."
+    ],
+    "avoidIf": [
+      "Claude Code ou Cursor couvre déjà tes projets : un second abonnement ferait doublon.",
+      "Tu cherches un outil pour créer un site sans toucher au code."
+    ],
+    "threshold": "Essaie-le avec ton offre ChatGPT actuelle, sur un vrai bug. Ne change d'offre que si la réserve se vide avant la fin de la semaine."
+  },
+  "verdictEn": {
+    "keepIf": [
+      "You already pay for ChatGPT and code a little every week.",
+      "You want to start a task and close your computer."
+    ],
+    "avoidIf": [
+      "Claude Code or Cursor already covers your projects: a second subscription would overlap.",
+      "You want a tool to build a site without touching code."
+    ],
+    "threshold": "Try it with your current ChatGPT plan, on a real bug. Change plans only if the allowance runs out before the end of the week."
+  },
+  "alternatives": [
+    "claude-code",
+    "cursor",
+    "github-copilot"
+  ],
+  "soloRelevance": "high",
+  "teamRelevance": "high",
+  "tool_type": "ia",
+  "substitutable": true,
+  "verticals": [
+    "developpeur-solo",
+    "ai-builder",
+    "cto-lead-tech"
+  ],
+  "functional_needs": [
+    "coding",
+    "documentation"
+  ],
+  "prescription_quality": "question",
+  "prescription_output": null,
+  "prescription_block_reasons": [],
+  "prescription_context_questions": [
+    "primary_ai_tasks",
+    "daily_usage_intensity",
+    "team_requirement",
+    "privacy_requirement"
+  ],
+  "substitution_cluster_v2": "ai-code-assistant",
+  "decision_policy_v3": {
+    "auto_cancel_allowed": false,
+    "auto_replace_allowed": false,
+    "auto_downgrade_allowed": true,
+    "requires_context_questions": true,
+    "never_auto_cancel_reason": null,
+    "default_decision_lane": "review_then_prescribe"
+  },
+  "toolTrimRating": {
+    "valeurAjoutee": 4,
+    "simplicite": 3,
+    "utilisation": 4,
+    "puissance": 5,
+    "reversibilite": 4,
+    "notedOn": "2026-12-26",
+    "lastActivityVerifiedOn": "2026-12-26",
+    "evidence": {
+      "valeurAjoutee": "Compris dans ChatGPT, essai possible en gratuit, réserve partagée. Source : openai.com/codex et learn.chatgpt.com/docs/pricing, 26 décembre 2026.",
+      "simplicite": "Même compte que ChatGPT, mais il faut savoir relire du code. Lecture de la documentation, sans essai du produit. Source : help.openai.com, 26 décembre 2026.",
+      "utilisation": "Application, éditeur, terminal et web. Source : openai.com/codex, 26 décembre 2026.",
+      "puissance": "Tâches à distance, plusieurs agents, relecture de code et extensions. Source : openai.com/codex, 26 décembre 2026.",
+      "reversibilite": "Le code reste dans ton projet, sous Git. Source : learn.chatgpt.com/docs, 26 décembre 2026."
+    },
+    "evidenceEn": {
+      "valeurAjoutee": "Included in ChatGPT, free trial use, shared allowance. Source: openai.com/codex and learn.chatgpt.com/docs/pricing, December 26, 2026.",
+      "simplicite": "Same account as ChatGPT, but you need to review code. Based on the documentation, not on product use. Source: help.openai.com, December 26, 2026.",
+      "utilisation": "App, editor, terminal and web. Source: openai.com/codex, December 26, 2026.",
+      "puissance": "Remote tasks, several agents, code review and plugins. Source: openai.com/codex, December 26, 2026.",
+      "reversibilite": "The code stays in your project, under Git. Source: learn.chatgpt.com/docs, December 26, 2026."
+    }
+  },
+  "tagline": {
+    "fr": "L'agent de code d'OpenAI, compris dans ChatGPT",
+    "en": "OpenAI's coding agent, included in ChatGPT"
+  },
+  "seo": {
+    "metaDescription": "Codex : avis, prix et limites de l'agent de code d'OpenAI. Compris dans ChatGPT, essai gratuit, et les réglages à vérifier d'abord.",
+    "metaDescriptionEn": "Codex: review, pricing and limits of OpenAI's coding agent. Included in ChatGPT, free to try, and the settings to check first.",
+    "presentationTitleFr": "Codex : l'agent de code compris dans ChatGPT",
+    "presentationTitleEn": "Codex: the coding agent included in ChatGPT",
+    "idealForFr": "Développeurs déjà abonnés à ChatGPT qui savent relire du code.",
+    "idealForEn": "Developers already on a ChatGPT plan who can review code.",
+    "presentationMetaDescriptionFr": "Ce que Codex fait dans ton projet, ce qui tourne à distance, et ce que ton offre ChatGPT comprend déjà.",
+    "presentationMetaDescriptionEn": "What Codex does in your project, what runs remotely, and what your ChatGPT plan already includes.",
+    "prixTitleFr": "Prix de Codex : compris dans ChatGPT Plus à {price}/mois",
+    "prixTitleEn": "Codex pricing: included in ChatGPT Plus at {price}/month",
+    "prixMetaDescriptionFr": "Prix de Codex vérifiés le {verified} : essai avec ChatGPT gratuit, Plus à {price}/mois, Pro et Business. Ce que chaque offre permet.",
+    "prixMetaDescriptionEn": "Codex pricing checked on {verified}: try it on free ChatGPT, Plus at {price}/month, Pro and Business. What each plan allows.",
+    "altTitleFr": "Alternatives à Codex : Claude Code, Cursor, Copilot",
+    "altTitleEn": "Codex alternatives: Claude Code, Cursor, Copilot",
+    "altMetaDescriptionFr": "Claude Code, Cursor ou GitHub Copilot à la place de Codex ? Compare selon l'abonnement que tu as déjà.",
+    "altMetaDescriptionEn": "Claude Code, Cursor or GitHub Copilot instead of Codex? Compare based on the subscription you already have.",
+    "avisTitleFr": "Avis Codex : ton abonnement ChatGPT suffit-il ?",
+    "avisTitleEn": "Codex review: is your ChatGPT plan enough?",
+    "avisMetaDescriptionFr": "Avis Codex, noté {rating} : compris dans ChatGPT et prudent par défaut, mais sa réserve d'usage est partagée avec tes discussions.",
+    "avisMetaDescriptionEn": "Codex review, rated {rating}: included in ChatGPT and careful by default, but its allowance is shared with your chats."
+  },
+  "lifecycle": {
+    "status": "active",
+    "note": null,
+    "checkedOn": "2026-12-26"
+  },
+  "research": {
+    "researchedOn": "2026-12-26",
+    "sources": 6
+  }
+}
