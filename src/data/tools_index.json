@@ -4851,22 +4851,37 @@
     "id": "axonaut",
     "slug": "axonaut",
     "name": "Axonaut",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 3,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
     "categoryId": "finance",
-    "shortDescription": "ERP français tout-en-un pour TPE/PME : CRM, facturation (conforme facturation électronique), comptabilité, trésorerie, gestion de projet, notes de frais et stock dans une seule plateforme.",
-    "shortDescriptionEn": "All-in-one French ERP for small and medium businesses: CRM, invoicing (compliant with e-invoicing), accounting, cash flow, project management, expense tracking, and inventory in one platform.",
+    "shortDescription": "Logiciel de gestion français pour TPE et PME : clients, devis, factures, trésorerie, projets, notes de frais et stock au même endroit, avec un accès pour ton assistant IA.",
+    "shortDescriptionEn": "French business software for small companies: clients, quotes, invoices, cash flow, projects, expenses and stock in one place, with access for your AI assistant.",
     "pricing": {
-      "free": "Essai gratuit de 15 jours ; abonnement requis ensuite.",
-      "paid": "Abonnement (tout inclus): à partir de ~34,99 € HT/mois (annuel), jusqu'à ~69,99 € HT/mois sans engagement - par entreprise, options en plus"
+      "free": "Pas de plan gratuit, essai de 15 jours.",
+      "paid": "97 € HT/mois par utilisateur sans engagement ; de 77,60 € à 58,20 € selon un engagement d'un à trois ans."
     },
     "pricingEn": {
-      "free": "Essai gratuit de 15 jours ; abonnement requis ensuite.",
-      "paid": "Abonnement (tout inclus): à partir de ~34,99 € HT/mois (annuel), jusqu'à ~69,99 € HT/mois sans engagement - par entreprise, options en plus"
+      "free": "No free plan, 15-day trial.",
+      "paid": "€97 excl. tax/month per user with no commitment; from €77.60 down to €58.20 with a one- to three-year commitment."
     },
-    "compareMonthlyPrice": 0,
-    "priceUndisclosed": true,
+    "defaultMonthlyPrice": 97,
+    "compareMonthlyPrice": 97,
+    "nativePrices": [
+      {
+        "amount": 97,
+        "currency": "EUR",
+        "period": "monthly"
+      }
+    ],
     "affiliateLink": "https://axonaut.com",
     "ogImageUrl": "https://axonaut.com/assets/home/images/axonaut-crm-francais-simple-abordable.jpg",
-    "logo": "https://logo.clearbit.com/axonaut.com",
     "tool_type": "specialise",
     "substitution_cluster_v2": "erp-sync",
     "functional_needs": [
@@ -4883,6 +4898,11 @@
     "prescription_quality": "medium",
     "personas": [
       "marc"
+    ],
+    "alternatives": [
+      "pennylane",
+      "sellsy",
+      "tiime"
     ]
   },
   {
@@ -40792,21 +40812,38 @@
     "id": "sellsy",
     "slug": "sellsy",
     "name": "Sellsy",
+    "toolTrimRating": {
+      "valeurAjoutee": 3,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 2,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
     "categoryId": "crm",
-    "shortDescription": "La suite CRM + Facturation française tout-en-un.",
-    "shortDescriptionEn": "The French all-in-one CRM + Invoicing suite.",
+    "shortDescription": "Suivi commercial et facturation pour petites équipes françaises : prospects, devis, factures et relances, avec un accès pour ton assistant IA à partir de l'offre Evolution.",
+    "shortDescriptionEn": "Sales tracking and invoicing for small French teams: leads, quotes, invoices and reminders, with AI assistant access from the Evolution plan.",
     "pricing": {
-      "free": "Essai 15 jours (pas de version gratuite)",
-      "paid": "29€ HT/utilisateur/mois (minimum 2 utilisateurs = 58€/mois)"
+      "free": "Pas de plan gratuit, essai de 15 jours.",
+      "paid": "Facturation Standard : 39 € HT/mois par utilisateur ; Vente Standard : 29 € ; les deux : 49 €. Paiement annuel, deux utilisateurs au minimum."
     },
     "pricingEn": {
-      "free": "15-day trial (no free version)",
-      "paid": "€29 excl. tax/user/month (minimum 2 users = €58/month)"
+      "free": "No free plan, 15-day trial.",
+      "paid": "Facturation Standard: €39 excl. tax/month per user; Vente Standard: €29; both: €49. Billed yearly, two users minimum."
     },
-    "defaultMonthlyPrice": 29,
-    "compareMonthlyPrice": 29,
+    "defaultMonthlyPrice": 39,
+    "compareMonthlyPrice": 39,
+    "nativePrices": [
+      {
+        "amount": 39,
+        "currency": "EUR",
+        "period": "monthly"
+      }
+    ],
     "affiliateLink": "https://go.sellsy.com",
     "ogImageUrl": "https://cdn.prod.website-files.com/6058a411307dccf59c654f37/61278dc516dd6dc0ae9577ad_open-graph-sellsy.jpg",
+    "logo": "https://cdn.prod.website-files.com/6058a411307dccf59c654f37/612dde748938e88d67b08a01_Sellsy-DesktopIcon-Site-256.png",
     "tool_type": "gestion",
     "substitution_cluster_v2": "finance-ops",
     "functional_needs": [
@@ -40826,6 +40863,11 @@
       "Prestataires de services"
     ],
     "prescription_quality": "question",
+    "alternatives": [
+      "axonaut",
+      "hubspot",
+      "pipedrive"
+    ],
     "freeAlternative": "indy"
   },
   {
@@ -62322,6 +62364,126 @@
     ],
     "alternatives": [
       "helicone"
+    ]
+  },
+  {
+    "id": "abby",
+    "slug": "abby",
+    "name": "Abby",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 3,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "categoryId": "finance",
+    "shortDescription": "Facturation et comptabilité pour indépendants français : devis, factures, livre des recettes et déclaration Urssaf, avec une offre gratuite et un accès pour ton assistant IA.",
+    "shortDescriptionEn": "Invoicing and accounting for French freelancers: quotes, invoices, income ledger and Urssaf returns, with a free plan and access for your AI assistant.",
+    "pricing": {
+      "free": "Basique, gratuit : devis et factures illimités, facturation électronique, livre des recettes. Pas d'envoi par e-mail.",
+      "paid": "Start : 9 € HT/mois ; Plus : 15 € HT/mois ; Premium : 33 € HT/mois. Essai de 14 jours."
+    },
+    "pricingEn": {
+      "free": "Basique, free: unlimited quotes and invoices, e-invoicing, income ledger. No sending by email.",
+      "paid": "Start: €9 excl. tax/month; Plus: €15 excl. tax/month; Premium: €33 excl. tax/month. 14-day trial."
+    },
+    "defaultMonthlyPrice": 9,
+    "compareMonthlyPrice": 9,
+    "nativePrices": [
+      {
+        "amount": 9,
+        "currency": "EUR",
+        "period": "monthly"
+      }
+    ],
+    "websiteUrl": "https://abby.fr/",
+    "tool_type": "gestion",
+    "substitution_cluster_v2": "finance-ops",
+    "functional_needs": [
+      "facturation",
+      "comptabilite",
+      "admin"
+    ],
+    "verticals": [
+      "finance",
+      "solo",
+      "consultant-b2b"
+    ],
+    "relevantFor": [
+      "Micro-entrepreneurs français",
+      "Indépendants des services à la personne",
+      "Freelances qui utilisent déjà un assistant IA"
+    ],
+    "prescription_quality": "question",
+    "alternatives": [
+      "indy",
+      "tiime",
+      "shine"
+    ]
+  },
+  {
+    "id": "mistral-vibe",
+    "slug": "mistral-vibe",
+    "name": "Mistral Vibe",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 4,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "categoryId": "ai-general",
+    "shortDescription": "L'assistant IA français de Mistral, anciennement Le Chat : discussion, recherche, documents, tableurs, code et connexion à tes outils, avec des données hébergées en Europe par défaut.",
+    "shortDescriptionEn": "Mistral's French AI assistant, formerly Le Chat: chat, search, documents, spreadsheets, code and links to your tools, with data hosted in Europe by default.",
+    "pricing": {
+      "free": "Free : messages, recherches, images et code en quantité limitée. Connexion à tes outils comprise.",
+      "paid": "Pro : 14,99 $ HT/mois ; Max : 74,99 $ HT/mois ; Team : 24,99 $ HT/mois par personne."
+    },
+    "pricingEn": {
+      "free": "Free: limited messages, searches, images and code. Links to your tools included.",
+      "paid": "Pro: $14.99 excl. tax/month; Max: $74.99 excl. tax/month; Team: $24.99 excl. tax/month per person."
+    },
+    "defaultMonthlyPrice": 14.99,
+    "compareMonthlyPrice": 14.99,
+    "nativePrices": [
+      {
+        "amount": 14.99,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
+    "websiteUrl": "https://mistral.ai/products/vibe/",
+    "ogImageUrl": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+    "logo": "https://mistral.ai/favicon.ico",
+    "tool_type": "ia",
+    "substitution_cluster_v2": "ai-text-generalist",
+    "functional_needs": [
+      "assistant-generaliste",
+      "analyse",
+      "recherche",
+      "redaction"
+    ],
+    "verticals": [
+      "consultant-b2b",
+      "createur-contenu",
+      "developpeur-solo",
+      "ai-builder"
+    ],
+    "relevantFor": [
+      "Freelances qui veulent un assistant européen",
+      "Consultants attentifs à l'hébergement des données",
+      "Développeurs qui codent dans le terminal"
+    ],
+    "prescription_quality": "question",
+    "alternatives": [
+      "chatgpt",
+      "claude",
+      "gemini"
     ]
   }
 ]

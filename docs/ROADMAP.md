@@ -52,7 +52,7 @@ Retour de Michael : les fiches restaient un mode d'emploi (« trop annuaire »).
 
 - **Données** : bloc `advice` dans `research/mcp/<serveur>.json`, validé par `scripts/lib/agent-access.mjs` : `verdict`, `intro` (voix de pair), `situations` (2-3 : `title` court sur une ligne, `gain` titre-bénéfice, `ask`, `source`, `icon`, `scene` facultative), `tips` (3-5) et `pitfalls` (2-4, `workaround` facultatif), chacun avec `title`, `icon` (liste fermée) et sa `source` ; `community: true` pour un retour d'utilisateurs.
 - **Fiche** (`AgentSheet`) : verdict en tête ; cartes de situation (scène crayon ou pastille, surtitre, titre, demande en bulle, copie) ; « D'un free à l'autre » (introduction en chapeau, cartes de conseils et de pièges, source au pied de chaque carte) ; « Garder la main » et « Notre avis » sur le blanc ; tableau des actions structuré ; section Sources (pages de l'éditeur).
-- **Règles** : jamais « testé » ; vouvoiement ; aucun montant, quota ni durée dans la prose ; un conseil non sourcé est retiré.
+- **Règles** : jamais « testé » ; tutoiement (depuis le 26/12/2026) ; aucun montant, quota ni durée dans la prose ; un conseil non sourcé est retiré.
 - **État au 19/11 (fin de journée)** : les 19 serveurs ont leur `advice` ; Notion, Canva et Stripe ont leurs 9 scènes au crayon ; les 48 scènes des 16 autres sont en cours (session « Cadrer les illustrations dessinées des fiches MCP »). Tout est sur la branche locale `claude/mcp-illustrations` (worktree `admiring-shaw-b9c724`), qui descend de `integration/agents-ma-stack` ; rien n'est fusionné ni poussé. `main` = `origin/main` à 09f5fe04 (CI verte). **Dépassé : publié sur `main`, voir R1.**
 
 ### Feuille de route après les fiches MCP (19/11/2026)

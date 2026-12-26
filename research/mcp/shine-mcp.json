@@ -1,0 +1,367 @@
+{
+  "slug": "shine-mcp",
+  "name": "Shine MCP",
+  "publisher": "Shine",
+  "official": true,
+  "host_tool": "shine",
+  "category": "finance",
+  "summary": {
+    "fr": "Le serveur officiel de Shine relie Shine Facture à ton assistant : factures, devis, clients, justificatifs et lignes bancaires. Il prépare des brouillons, mais n'envoie rien. Le connecteur, c'est le lien entre ton assistant et Shine.",
+    "en": "Shine's official server links Shine Facture to your assistant: invoices, quotes, clients, receipts and bank lines. It prepares drafts but sends nothing. The connector is the link between your assistant and Shine."
+  },
+  "card": {
+    "fr": "Tes brouillons prêts, rien ne part sans toi.",
+    "en": "Drafts ready, nothing leaves without you."
+  },
+  "meta_description": {
+    "fr": "Shine Facture dans Claude ou ChatGPT : impayés listés, devis en brouillon, justificatifs triés. L'assistant n'envoie rien. L'avis d'un freelance.",
+    "en": "Shine Facture in Claude or ChatGPT: unpaid invoices listed, quotes drafted, receipts sorted. The assistant sends nothing. A freelancer's plain view."
+  },
+  "examples": [
+    {
+      "fr": "Qui me doit de l'argent en ce moment ?",
+      "en": "Who owes me money right now?"
+    },
+    {
+      "fr": "Prépare un brouillon de devis pour Acme : trois jours de conseil.",
+      "en": "Draft a quote for Acme: three days of consulting."
+    },
+    {
+      "fr": "Quelles lignes bancaires restent à rapprocher ?",
+      "en": "Which bank lines are still unmatched?"
+    }
+  ],
+  "for": {
+    "fr": "Tu factures dans Shine Facture et tu veux gagner du temps sur les brouillons et les relances.",
+    "en": "You invoice in Shine Facture and want to save time on drafts and follow-ups."
+  },
+  "not_for": {
+    "fr": "Tu cherches un assistant qui envoie tes factures : ici, l'envoi reste entre tes mains.",
+    "en": "You want an assistant that sends your invoices: here, sending stays in your hands."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Tout reste en brouillon",
+        "en": "Everything stays a draft"
+      },
+      "icon": "confirm",
+      "fr": "Factures, devis et avoirs attendent ta relecture. Tu les valides et les envoies dans Shine.",
+      "en": "Invoices, quotes and credit notes wait for your review. You approve and send them in Shine."
+    },
+    {
+      "title": {
+        "fr": "Tes droits, pas plus",
+        "en": "Your rights, no more"
+      },
+      "icon": "account",
+      "fr": "L'assistant ne voit et ne modifie que ce que ton compte Shine permet.",
+      "en": "The assistant only sees and edits what your Shine account allows."
+    },
+    {
+      "title": {
+        "fr": "Outil par outil",
+        "en": "Tool by tool"
+      },
+      "icon": "limit",
+      "fr": "Dans Claude, tu peux couper les outils de création et ne garder que la lecture.",
+      "en": "In Claude, you can turn off the creation tools and keep reading only."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Il faut l'offre Start ou Plus de Shine Facture. La période d'essai marche aussi.",
+      "en": "You need Shine Facture's Start or Plus plan. The trial period works too."
+    },
+    "advanced": {
+      "fr": "Avec l'offre gratuite, la connexion est refusée. Côté ChatGPT, Shine demande un abonnement payant.",
+      "en": "On the free plan, the connection is refused. For ChatGPT, Shine asks for a paid subscription."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Montre-moi mes factures impayées.",
+        "en": "Show me my unpaid invoices."
+      },
+      {
+        "fr": "Combien de justificatifs restent à traiter ?",
+        "en": "How many receipts are left to process?"
+      },
+      {
+        "fr": "Quels devis ont été acceptés ce mois-ci ?",
+        "en": "Which quotes were accepted this month?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée un brouillon de facture de test pour un client existant.",
+        "en": "Create a test invoice draft for an existing client."
+      },
+      "check": {
+        "fr": "Ouvre Shine Facture : la facture est en brouillon et ton client n'a rien reçu.",
+        "en": "Open Shine Facture: the invoice is a draft and your client received nothing."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "L'accès s'arrête d'un coup ? La connexion expire : reconnecte Shine dans les réglages de ton assistant.",
+      "en": "Access stops all of a sudden? The connection expires: reconnect Shine in your assistant's settings."
+    },
+    {
+      "fr": "L'assistant va chercher ailleurs ? Nomme Shine dans ta demande.",
+      "en": "The assistant looks elsewhere? Name Shine in your request."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.invoicing-accounting.shine.co/mcp, sans barre oblique finale.",
+      "en": "Server address: https://mcp.invoicing-accounting.shine.co/mcp, with no trailing slash."
+    },
+    {
+      "fr": "Connexion par OAuth, sans clé. Elle expire au bout de trente jours.",
+      "en": "Sign-in by OAuth, no key. It expires after thirty days."
+    },
+    {
+      "fr": "Shine annonce un second connecteur, en lecture seule, pour le compte pro. Son aide le présente comme à venir.",
+      "en": "Shine announces a second, read-only connector for the business account. Its help page presents it as upcoming."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "status": "beta",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "specific",
+  "plan_note": {
+    "fr": "Offres Start et Plus de Shine Facture, essai compris ; offre gratuite refusée.",
+    "en": "Shine Facture's Start and Plus plans, trial included; free plan refused."
+  },
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire factures, devis, clients, justificatifs, lignes bancaires et écritures",
+      "en": "Read invoices, quotes, clients, receipts, bank lines and entries"
+    },
+    {
+      "kind": "write",
+      "fr": "Préparer des brouillons ; créer et modifier clients, fournisseurs et produits",
+      "en": "Prepare drafts; create and edit clients, suppliers and products"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire tes factures, tes clients et tes lignes bancaires",
+        "en": "read your invoices, clients and bank lines"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "préparer un devis en brouillon, corriger une fiche client",
+        "en": "prepare a quote draft, fix a client record"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "url"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "human_confirmation",
+    "no_delete"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Cherche « Shine » dans les plugins de Claude, choisis Shine Invoicing & Accounting, puis Connecter. Sélectionne France et connecte-toi à Shine.",
+        "en": "Search \"Shine\" in Claude's plugins, pick Shine Invoicing & Accounting, then Connect. Select France and sign in to Shine."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Active le mode développeur, ajoute un plugin nommé Shine avec l'adresse du serveur, puis connecte-toi à Shine.",
+        "en": "Turn on developer mode, add a plugin named Shine with the server address, then sign in to Shine."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude mcp add --transport http shine https://mcp.invoicing-accounting.shine.co/mcp"
+    },
+    {
+      "client": "cursor",
+      "type": "config",
+      "value": "{\"mcpServers\": {\"shine\": {\"url\": \"https://mcp.invoicing-accounting.shine.co/mcp\"}}}"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.invoicing-accounting.shine.co/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "claude-code",
+    "cursor"
+  ],
+  "docs_url": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp",
+  "sources": [
+    {
+      "label": "Shine Facture — documentation technique MCP",
+      "url": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp"
+    },
+    {
+      "label": "Shine Facture — utiliser Shine avec Claude",
+      "url": "https://help.shine.fr/shine-facture/fr/articles/17430566-utiliser-shine-avec-claude-mcp"
+    },
+    {
+      "label": "Shine — page Shine MCP",
+      "url": "https://www.shine.fr/facture-mcp/"
+    },
+    {
+      "label": "Shine — connecteur du compte pro, à venir",
+      "url": "https://help.shine.fr/fr/articles/17452219-utiliser-shine-avec-claude-le-connecteur-mcp"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tu factures avec Shine ? Branche-le sans trop hésiter. L'assistant prépare, et c'est toujours toi qui envoies.",
+      "en": "Do you invoice with Shine? Plug it in without much worry. The assistant prepares, and you are always the one who sends.",
+      "source": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp"
+    },
+    "intro": {
+      "fr": "Confier ses factures à un robot, ça fait hésiter. Shine a choisi la prudence : pas d'envoi, pas de paiement, pas de suppression. Il reste la partie pénible, celle où l'on recopie des lignes.",
+      "en": "Handing your invoices to a robot gives pause. Shine chose caution: no sending, no payment, no deletion. What is left is the tedious part, where you copy lines over."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Le devis après l'appel",
+          "en": "The quote after the call"
+        },
+        "ask": {
+          "fr": "Crée un brouillon de devis pour Acme : trois jours de conseil, au prix de mon produit « Conseil ».",
+          "en": "Create a quote draft for Acme: three days of consulting, at the price of my “Consulting” product."
+        },
+        "gain": {
+          "fr": "Un devis à relire, pas à saisir.",
+          "en": "A quote to review, not to type."
+        },
+        "source": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp",
+        "icon": "invoice"
+      },
+      {
+        "title": {
+          "fr": "Qui n'a pas payé",
+          "en": "Who has not paid"
+        },
+        "ask": {
+          "fr": "Liste mes factures impayées avec le montant restant dû, et rédige un message de relance pour chacune.",
+          "en": "List my unpaid invoices with the amount due, and write a follow-up message for each."
+        },
+        "gain": {
+          "fr": "Tes relances écrites, à envoyer toi-même.",
+          "en": "Your follow-ups written, for you to send."
+        },
+        "source": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp",
+        "icon": "unpaid"
+      },
+      {
+        "title": {
+          "fr": "Les justificatifs en attente",
+          "en": "Receipts waiting"
+        },
+        "ask": {
+          "fr": "Liste les justificatifs non traités et prépare une facture fournisseur en brouillon pour le premier.",
+          "en": "List the unprocessed receipts and prepare a supplier bill draft for the first one."
+        },
+        "gain": {
+          "fr": "La pile de justificatifs qui baisse.",
+          "en": "A shrinking pile of receipts."
+        },
+        "source": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp",
+        "icon": "data"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Commence par la lecture seule",
+          "en": "Start with reading only"
+        },
+        "source": "https://help.shine.fr/shine-facture/fr/articles/17430566-utiliser-shine-avec-claude-mcp",
+        "icon": "settings",
+        "fr": "Coupe les outils de création dans Claude le temps de voir ce que l'assistant comprend de tes comptes.",
+        "en": "Turn off the creation tools in Claude while you see how well the assistant understands your books."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Une fiche client a changé ?",
+          "en": "A client record changed?"
+        },
+        "fr": "Clients, fournisseurs et produits n'ont pas de brouillon. Une modification s'enregistre tout de suite.",
+        "en": "Clients, suppliers and products have no draft stage. An edit is saved right away.",
+        "workaround": {
+          "fr": "Demande à l'assistant de te montrer la modification avant de l'appliquer, puis vérifie dans Shine.",
+          "en": "Ask the assistant to show you the edit before applying it, then check in Shine."
+        },
+        "source": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp",
+        "community": false,
+        "icon": "confirm"
+      },
+      {
+        "title": {
+          "fr": "Tu voulais interroger ton compte pro ?",
+          "en": "You wanted to query your business account?"
+        },
+        "fr": "Ce serveur couvre la facturation et la comptabilité. Le connecteur du compte pro est annoncé, en lecture seule.",
+        "en": "This server covers invoicing and accounting. The business account connector is announced, read-only.",
+        "workaround": {
+          "fr": "Relie ta banque à Shine Facture : l'assistant lira au moins les lignes bancaires.",
+          "en": "Link your bank to Shine Facture: the assistant will at least read the bank lines."
+        },
+        "source": "https://help.shine.fr/fr/articles/17452219-utiliser-shine-avec-claude-le-connecteur-mcp",
+        "community": false,
+        "icon": "limit"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Shine Facture — documentation technique MCP",
+        "url": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp"
+      },
+      {
+        "label": "Shine Facture — utiliser Shine avec Claude",
+        "url": "https://help.shine.fr/shine-facture/fr/articles/17430566-utiliser-shine-avec-claude-mcp"
+      },
+      {
+        "label": "Shine — connecteur du compte pro, à venir",
+        "url": "https://help.shine.fr/fr/articles/17452219-utiliser-shine-avec-claude-le-connecteur-mcp"
+      }
+    ]
+  }
+}

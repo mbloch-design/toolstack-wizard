@@ -1187,7 +1187,7 @@ function TipsBlock({ tips, lang }: { tips: McpAdvice["tips"]; lang: Lang }) {
   if (tips.length === 0) return null;
   return (
     <div className={styles.tipsBlock}>
-      <h3 className={styles.adviceHead}>{t(`Mes ${tips.length} astuces`, `My ${tips.length} tips`)}</h3>
+      <h3 className={styles.adviceHead}>{tips.length === 1 ? t("Mon astuce", "My tip") : t(`Mes ${tips.length} astuces`, `My ${tips.length} tips`)}</h3>
       <ul className={styles.tipList}>
         {tips.map((tip) => <li key={tip.fr} className={styles.tipItem}><Check className={styles.tipTick} size={16} strokeWidth={1.5} aria-hidden="true" /><span>{raise(say(lang, tip))}</span></li>)}
       </ul>

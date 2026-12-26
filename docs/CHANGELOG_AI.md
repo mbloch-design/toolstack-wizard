@@ -1,3 +1,11 @@
+## 2026-12-26 · Référencement · Premier lot « facturation et assistants IA » (branche `claude/project-thread-g5j05j`, non poussée)
+
+- Demande de Michael : compléter les fiches IA, skills et MCP côté référencement, à partir de l'analyse de Toolfolio. Ce lot : 4 fiches MCP (Abby, Shine, Axonaut, Sellsy), 2 fiches outils (Abby, Mistral Vibe, ex-Le Chat) et la page `/fr/guide/logiciel-facturation-assistant-ia` (`/en/guide/invoicing-software-ai-assistant`). Sources officielles lues le 26/12/2026, aucun essai des produits.
+- Axonaut et Sellsy refaites : prix faux (Axonaut est par utilisateur, pas par entreprise), notes ToolTrim ajoutées, promotions signalées comme telles.
+- « Mon astuce » au singulier quand une fiche MCP n'en a qu'une.
+- 4 fiches en double ou mortes retirées avec redirections : `greensock`, `rank-math`, `surfer-ai`, `pixco` (accord de Michael).
+- Suite proposée : WordPress.com, Mailchimp, Metricool, Trello, n8n, skills Airtable et HubSpot, puis un mois de mesure dans Search Console.
+
 ## 2026-12-26 · Catalogue · Descriptions passe-partout réécrites et tests de `main` réparés (branche `claude/project-thread-g5j05j`, non poussée)
 
 - 33 fiches outils partageaient une phrase passe-partout (RH, contrats, ERP, risque fournisseur, messagerie) et 4 un slogan (Make, Stripe, Miro, Google Analytics) : textes propres à chaque outil, au « tu », en français et en anglais. Relecture et sources : `research/catalog-descriptions-2026-12-26.md` (17 fiches dont le site refuse la lecture automatique, à relire en priorité).

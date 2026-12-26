@@ -127,11 +127,11 @@
     "shortDescriptionEn": "Animation Composer is a Mister Horse plugin for After Effects and Premiere Pro that provides a browsable library of animation presets, free with 1,000+ assets or $16.50/month (annual) for 6,000+.",
     "pricing": {
       "free": "Plan gratuit : L'offre gratuite comprend plus de 1 000 assets et les 4 outils de gain de temps, contre plus de 6 000 assets sur l'abonnement payant ; le brief mentionne aussi une limite de bibliothèque allant jusqu'à 500 éléments sur l'offre gratuite selon les données sources.",
-      "paid": "Dès 16,50 $/mois, plan Mister Horse Subscription (annual)."
+      "paid": "Dès 16,50 $/mois en paiement annuel, plan Mister Horse Subscription (annual)."
     },
     "pricingEn": {
       "free": "Free plan: Free plan includes over 1,000 assets and the 4 time-saving tools, versus 6,000+ assets on the paid subscription; brief also notes a library limit of up to 500 items on the free tier per the seed data.",
-      "paid": "From $16.50/mo, Mister Horse Subscription (annual) plan."
+      "paid": "From $16.50/mo billed annually, Mister Horse Subscription (annual) plan."
     },
     "defaultMonthlyPrice": 14.17,
     "pricing_v5": {
@@ -752,12 +752,12 @@
     },
     "verdict": {
       "keepIf": [
-        "Vous créez régulièrement du texte ou des formes courbes et ondulantes.",
-        "Vous avez besoin de distorsions organiques qui suivent des courbes précises."
+        "Tu crées régulièrement du texte ou des formes courbes et ondulantes.",
+        "Tu as besoin de distorsions organiques qui suivent des courbes précises."
       ],
       "avoidIf": [
-        "Vous êtes débutant et voulez tester avant d'acheter (pas de démo gratuite).",
-        "Vous faites peu d'animations complexes."
+        "Tu es débutant et veux tester avant d'acheter (pas de démo gratuite).",
+        "Tu fais peu d'animations complexes."
       ],
       "threshold": "BAO Boa s'impose pour les animateurs spécialisés dans le texte courbe et les déformations organiques ; pour un usage occasionnel, After Effects natif suffit.",
       "billingTraps": []
@@ -1095,11 +1095,11 @@
     "shortDescriptionEn": "Red Giant is a professional suite of 50+ VFX and motion design plugins created by Maxon for After Effects, Premiere Pro, and video apps. Includes Trapcode (particles, lens flares, lights), Universe (transitions, effects), color tools, and specialized toolsets. Ships with monthly updates and Maxon Studio (templates).",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 53 $/mois, plan Red Giant (complet, avec Universe)."
+      "paid": "Dès 53 $/mois en paiement annuel, plan Red Giant (complet, avec Universe)."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $53/mo, Red Giant (complet, avec Universe) plan."
+      "paid": "From $53/mo billed annually, Red Giant (complet, avec Universe) plan."
     },
     "defaultMonthlyPrice": 45.51,
     "pricing_v5": {
@@ -1209,11 +1209,11 @@
     "shortDescriptionEn": "Visual Kanban board tool with cards, lists, Power-Ups and built-in automation for lightweight project tracking.",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 10 collaborateurs et 10 tableaux par Workspace, cartes illimitées, 250 exécutions de commandes Workspace par mois, 10 Mo par fichier.",
-      "paid": "Dès 5 $/mois, plan Standard."
+      "paid": "Dès 5 $/mois en paiement annuel, plan Standard."
     },
     "pricingEn": {
       "free": "Free plan: Up to 10 collaborators and 10 boards per Workspace, unlimited cards, 250 Workspace command runs/month, 10 MB/file storage.",
-      "paid": "From $5/mo, Standard plan."
+      "paid": "From $5/mo billed annually, Standard plan."
     },
     "defaultMonthlyPrice": 4.29,
     "pricing_v5": {
@@ -1345,11 +1345,11 @@
     "shortDescriptionEn": "Asana is a project and task management tool with boards, timelines, calendars, workflow automation and cross-project reporting for teams.",
     "pricing": {
       "free": "Plan gratuit : Gestion de base des tâches et des projets pour les particuliers et petites équipes jusqu'à 10 membres.",
-      "paid": "Dès 9,63 $/mois, plan Starter."
+      "paid": "Dès 9,63 $/mois en paiement annuel, plan Starter."
     },
     "pricingEn": {
       "free": "Free plan: Basic project and task management for individuals and small teams up to 10 members.",
-      "paid": "From $9.63/mo, Starter plan."
+      "paid": "From $9.63/mo billed annually, Starter plan."
     },
     "defaultMonthlyPrice": 8.27,
     "pricing_v5": {
@@ -1481,11 +1481,11 @@
     "shortDescriptionEn": "All-in-one work management tool combining tasks, docs, dashboards and chat, with a 60 MB free plan and per-seat paid tiers.",
     "pricing": {
       "free": "Plan gratuit : 60 Mo de stockage, tâches illimitées, jusqu'à 2 équipes/espaces, 1 formulaire, vues de base, 100 exécutions d'automatisation par mois.",
-      "paid": "Dès 7 $/mois, plan Unlimited."
+      "paid": "Dès 7 $/mois en paiement annuel, plan Unlimited."
     },
     "pricingEn": {
       "free": "Free plan: 60 MB storage, unlimited tasks, up to 2 teams/spaces, 1 form, basic views, 100 automation executions/month.",
-      "paid": "From $7/mo, Unlimited plan."
+      "paid": "From $7/mo billed annually, Unlimited plan."
     },
     "defaultMonthlyPrice": 6.01,
     "pricing_v5": {
@@ -1595,11 +1595,11 @@
     "shortDescriptionEn": "All-in-one workspace for notes, docs, wikis and databases, with a generous free plan and per-seat paid tiers.",
     "pricing": {
       "free": "Plan gratuit : Pages/blocs illimités pour un usage individuel (limité à partir de 2 membres), fichiers de 5 Mo maximum, historique des pages sur 7 jours, 10 invités",
-      "paid": "Dès 9,50 €/mois, plan Plus."
+      "paid": "Dès 9,50 €/mois en paiement annuel, plan Plus."
     },
     "pricingEn": {
       "free": "Free plan: Unlimited pages/blocks for individuals (limited for 2+ members), 5MB file uploads, 7-day page history, 10 guests",
-      "paid": "From €9.50/mo, Plus plan."
+      "paid": "From €9.50/mo billed annually, Plus plan."
     },
     "defaultMonthlyPrice": 9.5,
     "pricing_v5": {
@@ -1731,11 +1731,11 @@
     "shortDescriptionEn": "Airtable is a spreadsheet-style relational database with views and automations, free for small teams and billed per edit seat beyond that.",
     "pricing": {
       "free": "Plan gratuit : Gratuit pour les équipes ; les collaborateurs en lecture seule, les soumissions de formulaire et les liens de partage ne comptent pas dans les sièges.",
-      "paid": "Dès 20 $/mois, plan Team."
+      "paid": "Dès 20 $/mois en paiement annuel, plan Team."
     },
     "pricingEn": {
       "free": "Free plan: Free for teams; read-only collaborators, form submissions and share links do not count toward seats.",
-      "paid": "From $20/mo, Team plan."
+      "paid": "From $20/mo billed annually, Team plan."
     },
     "defaultMonthlyPrice": 17.17,
     "pricing_v5": {
@@ -1993,11 +1993,11 @@
     "shortDescriptionEn": "Plutio is an all-in-one platform for freelancers and small agencies, combining projects, invoicing, proposals and a client portal.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 15 $/mois, plan Core."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Core."
     },
     "pricingEn": {
       "free": "No permanent free plan, 7-day trial.",
-      "paid": "From $15/mo, Core plan."
+      "paid": "From $15/mo billed annually, Core plan."
     },
     "defaultMonthlyPrice": 12.88,
     "pricing_v5": {
@@ -2201,11 +2201,11 @@
     "shortDescriptionEn": "Obsidian is a free, local-first Markdown note-taking app with bidirectional linking, a plugin ecosystem, and optional paid sync and publish services.",
     "pricing": {
       "free": "Plan gratuit : L'application principale (bureau/mobile) est gratuite sans restriction de fonctionnalités ; l'usage commercial est autorisé sans paiement",
-      "paid": "Dès 4 $/mois, plan Sync."
+      "paid": "Dès 4 $/mois en paiement annuel, plan Sync."
     },
     "pricingEn": {
       "free": "Free plan: Core desktop/mobile app is free with no feature restrictions; commercial use is allowed without payment",
-      "paid": "From $4/mo, Sync plan."
+      "paid": "From $4/mo billed annually, Sync plan."
     },
     "defaultMonthlyPrice": 3.43,
     "pricing_v5": {
@@ -2441,11 +2441,11 @@
     "shortDescriptionEn": "Heptabase is visual note-taking software with infinite-canvas whiteboards and a built-in AI agent, sold only as a paid subscription after a 7-day trial.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 8,99 $/mois, plan Pro."
+      "paid": "Dès 8,99 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "No permanent free plan, 7-day trial.",
-      "paid": "From $8.99/mo, Pro plan."
+      "paid": "From $8.99/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 7.72,
     "pricing_v5": {
@@ -2555,11 +2555,11 @@
     "shortDescriptionEn": "Reflect is a networked note-taking app with backlinks, AI writing help and voice transcription, priced at one $12 monthly plan with no free tier.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 10 $/mois, plan Pro."
+      "paid": "Dès 10 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $10/mo, Pro plan."
+      "paid": "From $10/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 8.59,
     "pricing_v5": {
@@ -2659,11 +2659,11 @@
     "shortDescriptionEn": "Roam Research is a networked note-taking app built on bidirectional links, daily notes and block references.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 31 jours.",
-      "paid": "Dès 13,75 $/mois, plan Pro."
+      "paid": "Dès 13,75 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "No permanent free plan, 31-day trial.",
-      "paid": "From $13.75/mo, Pro plan."
+      "paid": "From $13.75/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 11.81,
     "pricing_v5": {
@@ -2763,11 +2763,11 @@
     "shortDescriptionEn": "OctaneRender is a GPU-accelerated spectral renderer with RTX support, sold as one Studio+ subscription from €23.95/month, with a 30-day trial and no free plan.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 19,99 €/mois, plan Octane Studio+."
+      "paid": "Dès 19,99 €/mois en paiement annuel, plan Octane Studio+."
     },
     "pricingEn": {
       "free": "No permanent free plan, 30-day trial.",
-      "paid": "From €19.99/mo, Octane Studio+ plan."
+      "paid": "From €19.99/mo billed annually, Octane Studio+ plan."
     },
     "defaultMonthlyPrice": 19.99,
     "pricing_v5": {
@@ -2867,11 +2867,11 @@
     "shortDescriptionEn": "Redshift is a GPU-accelerated renderer that plugs into Houdini, Maya, 3ds Max, Blender and other 3D applications for fast photorealistic rendering.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 24,08 $/mois, plan Redshift standalone (annual billing)."
+      "paid": "Dès 24,08 $/mois en paiement annuel, plan Redshift standalone (annual billing)."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $24.08/mo, Redshift standalone (annual billing) plan."
+      "paid": "From $24.08/mo billed annually, Redshift standalone (annual billing) plan."
     },
     "defaultMonthlyPrice": 20.68,
     "pricing_v5": {
@@ -2971,11 +2971,11 @@
     "shortDescriptionEn": "A photorealistic render engine for 3ds Max and Cinema 4D, known for being easier to use in architectural visualization work.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 34,50 $/mois, plan Corona Solo."
+      "paid": "Dès 34,50 $/mois en paiement annuel, plan Corona Solo."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $34.50/mo, Corona Solo plan."
+      "paid": "From $34.50/mo billed annually, Corona Solo plan."
     },
     "defaultMonthlyPrice": 29.63,
     "pricing_v5": {
@@ -4213,12 +4213,12 @@
     "toolTrimRating": null,
     "verdict": {
       "keepIf": [
-        "Vous cherchez un gestionnaire de mots de passe open-source et de confiance.",
-        "L'auto-hébergement ou le contrôle des données est crucial pour vous."
+        "Tu cherches un gestionnaire de mots de passe open-source et de confiance.",
+        "L'auto-hébergement ou le contrôle des données est crucial pour toi."
       ],
       "avoidIf": [
-        "Vous avez besoin du support commercial premium inclus.",
-        "Vous préférez une interface web entièrement gérée."
+        "Tu as besoin du support commercial premium inclus.",
+        "Tu préfères une interface web entièrement gérée."
       ],
       "threshold": "Bitwarden convient aux équipes et entreprises valorisant l'open-source et le contrôle des données ; pour un usage très basique gratuit, des alternatives plus simples existent.",
       "billingTraps": []
@@ -4683,12 +4683,12 @@
     "toolTrimRating": null,
     "verdict": {
       "keepIf": [
-        "Vous avez besoin gestionnaire passwords cloud simple.",
-        "Vous préférez zero-knowledge encryption garantie."
+        "Tu as besoin gestionnaire passwords cloud simple.",
+        "Tu préfères zero-knowledge encryption garantie."
       ],
       "avoidIf": [
-        "Vous cherchez solution open-source self-hosted.",
-        "Vous avez besoin sync mobile ET desktop simultanément en gratuit."
+        "Tu cherches solution open-source self-hosted.",
+        "Tu as besoin sync mobile ET desktop simultanément en gratuit."
       ],
       "threshold": "LastPass convient utilisateurs cherchant gestionnaire cloud simple et de confiance ; pour open-source ou self-hosted, Bitwarden convient mieux.",
       "billingTraps": []
@@ -4738,11 +4738,11 @@
     "shortDescriptionEn": "Professional RAW photo editing and tethering software, available as a subscription or a perpetual license.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 20,50 €/mois, plan Pro."
+      "paid": "Dès 20,50 €/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "No permanent free plan, 7-day trial.",
-      "paid": "From €20.50/mo, Pro plan."
+      "paid": "From €20.50/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 20.5,
     "pricing_v5": {
@@ -5392,11 +5392,11 @@
     "shortDescriptionEn": "A portfolio site builder for designers and artists, with collaborative editing and a built-in shop.",
     "pricing": {
       "free": "Plan gratuit : Construction et édition en privé, sans publication publique",
-      "paid": "Dès 14 $/mois, plan Standard."
+      "paid": "Dès 14 $/mois en paiement annuel, plan Standard."
     },
     "pricingEn": {
       "free": "Free plan: Build and edit privately, cannot publish the site publicly",
-      "paid": "From $14/mo, Standard plan."
+      "paid": "From $14/mo billed annually, Standard plan."
     },
     "defaultMonthlyPrice": 12.02,
     "pricing_v5": {
@@ -5518,11 +5518,11 @@
     "shortDescriptionEn": "A visual website builder for animated, editorial-style sites and portfolios, with custom domains and code export on higher plans.",
     "pricing": {
       "free": "Plan gratuit : Un site sur un sous-domaine Readymag, jusqu'à 10 pages.",
-      "paid": "Dès 13 €/mois, plan Personal."
+      "paid": "Dès 13 €/mois en paiement annuel, plan Personal."
     },
     "pricingEn": {
       "free": "Free plan: One site on a Readymag subdomain, up to 10 pages.",
-      "paid": "From $14/mo, Personal plan."
+      "paid": "From $14/mo billed annually, Personal plan."
     },
     "defaultMonthlyPrice": 12.02,
     "pricing_v5": {
@@ -5748,11 +5748,11 @@
     "shortDescriptionEn": "ArtStation hosts searchable online portfolios and a marketplace for concept, 3D and game artists, with a free ad-supported tier and a paid Pro tier.",
     "pricing": {
       "free": "Plan gratuit : Portfolio gratuit et accès à la communauté avec des fonctions de base.",
-      "paid": "Dès 9,95 $/mois, plan Pro."
+      "paid": "Dès 9,95 $/mois en paiement annuel, plan Pro."
     },
     "pricingEn": {
       "free": "Free plan: Free portfolio and community access with basic features.",
-      "paid": "From $9.95/mo, Pro plan."
+      "paid": "From $9.95/mo billed annually, Pro plan."
     },
     "defaultMonthlyPrice": 8.54,
     "pricing_v5": {
@@ -5823,12 +5823,12 @@
     },
     "verdict": {
       "keepIf": [
-        "Vous êtes artiste 3D, concept ou jeu vidéo et cherchez de la visibilité.",
-        "Vous voulez vendre des ressources digitales à une audience ciblée."
+        "Tu es artiste 3D, concept ou jeu vidéo et cherches de la visibilité.",
+        "Tu veux vendre des ressources digitales à une audience ciblée."
       ],
       "avoidIf": [
-        "Votre travail n'est pas lié aux arts visuels / 3D.",
-        "Vous voulez un site totalement personnalisé et indépendant."
+        "Ton travail n'est pas lié aux arts visuels / 3D.",
+        "Tu veux un site totalement personnalisé et indépendant."
       ],
       "threshold": "ArtStation est incontournable pour se montrer dans l'industrie de l'art 3D et du jeu ; hors de ce domaine, une autre plateforme convient mieux.",
       "billingTraps": []
@@ -5878,11 +5878,11 @@
     "shortDescriptionEn": "Framer is a no-code visual website builder with a built-in CMS, staging environment and AI-assisted design and content features.",
     "pricing": {
       "free": "Plan gratuit : Domaine framer.site, 1 000 pages, 10 collections CMS, 1 Go de bande passante, envois de fichiers de 5 Mo, 500 crédits IA, pas de domaine personnalisé.",
-      "paid": "Dès 10 $/mois, plan Basic."
+      "paid": "Dès 10 $/mois en paiement annuel, plan Basic."
     },
     "pricingEn": {
       "free": "Free plan: framer.site domain, 1,000 pages, 10 CMS collections, 1 GB bandwidth, 5 MB file uploads, 500 AI credits, no custom domain.",
-      "paid": "From $10/mo, Basic plan."
+      "paid": "From $10/mo billed annually, Basic plan."
     },
     "defaultMonthlyPrice": 8.59,
     "pricing_v5": {
@@ -5992,11 +5992,11 @@
     "shortDescriptionEn": "Client photo gallery delivery, portfolio website and print/digital sales for photographers, with a free plan that takes a 15% sales commission.",
     "pricing": {
       "free": "Plan gratuit : 3 Go de stockage, galeries illimitées, jusqu'à 3 applications mobiles, commission de 15 % sur les ventes en boutique",
-      "paid": "Dès 8 $/mois, plan Basic."
+      "paid": "Dès 8 $/mois en paiement annuel, plan Basic."
     },
     "pricingEn": {
       "free": "Free plan: 3 GB storage, unlimited galleries, up to 3 mobile apps, 15% commission on store sales",
-      "paid": "From $8/mo, Basic plan."
+      "paid": "From $8/mo billed annually, Basic plan."
     },
     "defaultMonthlyPrice": 6.87,
     "pricing_v5": {
@@ -6128,11 +6128,11 @@
     "shortDescriptionEn": "ZBrush is Maxon's professional digital sculpting software for characters, creatures and hard-surface models, sold only as a subscription from $54/month or $35.90/month billed annually.",
     "pricing": {
       "free": "Plan gratuit : Offre gratuite de ZBrush pour iPad : 28 brosses, Dynamesh/SculptrisPro/ZSpheres/ZRemesher limités, maximum 20 millions de polygones par maillage. Pas de version bureau gratuite.",
-      "paid": "Dès 35,90 $/mois, plan ZBrush (desktop + iPad)."
+      "paid": "Dès 35,90 $/mois en paiement annuel, plan ZBrush (desktop + iPad)."
     },
     "pricingEn": {
       "free": "Free plan: ZBrush for iPad free tier: 28 brushes, limited Dynamesh/SculptrisPro/ZSpheres/ZRemesher, max 20 million polygons per mesh. No free desktop version.",
-      "paid": "From $35.90/mo, ZBrush (desktop + iPad) plan."
+      "paid": "From $35.90/mo billed annually, ZBrush (desktop + iPad) plan."
     },
     "defaultMonthlyPrice": 30.83,
     "pricing_v5": {
@@ -6317,12 +6317,12 @@
     },
     "verdict": {
       "keepIf": [
-        "Vous sculptez en 3D sur iPad ou tablette Android au stylet.",
-        "Vous voulez un outil pro sans abonnement."
+        "Tu sculptes en 3D sur iPad ou tablette Android au stylet.",
+        "Tu veux un outil pro sans abonnement."
       ],
       "avoidIf": [
-        "Vous travaillez uniquement sur desktop avec un pipeline lourd.",
-        "Vous avez besoin de CAO paramétrique plutôt que de sculpture."
+        "Tu travailles uniquement sur desktop avec un pipeline lourd.",
+        "Tu as besoin de CAO paramétrique plutôt que de sculpture."
       ],
       "threshold": "Nomad Sculpt est idéal pour la sculpture 3D mobile ; pour un pipeline studio desktop complet, un logiciel de bureau reste préférable.",
       "billingTraps": []
@@ -6476,11 +6476,11 @@
     "shortDescriptionEn": "Autodesk Maya is a professional 3D suite for modeling, rigging, character animation, effects and rendering used by major studios.",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 168 $/mois, plan Annual subscription."
+      "paid": "Dès 168 $/mois en paiement annuel, plan Annual subscription."
     },
     "pricingEn": {
       "free": "No permanent free plan, 30-day trial.",
-      "paid": "From $168/mo, Annual subscription plan."
+      "paid": "From $168/mo billed annually, Annual subscription plan."
     },
     "defaultMonthlyPrice": 144.27,
     "pricing_v5": {
@@ -6590,11 +6590,11 @@
     "shortDescriptionEn": "Cinema 4D is a 3D modeling, animation and rendering suite for motion design, bundling the Redshift GPU renderer in every subscription.",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 69,92 $/mois, plan Cinema 4D (annual billing)."
+      "paid": "Dès 69,92 $/mois en paiement annuel, plan Cinema 4D (annual billing)."
     },
     "pricingEn": {
       "free": "No free plan.",
-      "paid": "From $69.92/mo, Cinema 4D (annual billing) plan."
+      "paid": "From $69.92/mo billed annually, Cinema 4D (annual billing) plan."
     },
     "defaultMonthlyPrice": 60.04,
     "pricing_v5": {
@@ -6679,5 +6679,705 @@
     ],
     "researchedOn": "2026-09-25",
     "demand": 96
+  },
+  "pennylane": {
+    "id": "pennylane",
+    "slug": "pennylane",
+    "name": "Pennylane",
+    "logo": null,
+    "websiteUrl": "https://pennylane.com",
+    "tagline": {
+      "fr": "Comptabilité et facturation",
+      "en": "Accounting and invoicing"
+    },
+    "shortDescription": "Pennylane est un logiciel de facturation et comptabilité pour un seul utilisateur, pensé pour les indépendants français, avec facturation électronique incluse partout.",
+    "shortDescriptionEn": "Pennylane is single-user accounting and invoicing software for French independents, with electronic invoicing compliance included on every plan.",
+    "pricing": {
+      "free": "Pas de plan gratuit permanent, essai de 15 jours.",
+      "paid": "Dès 7 €/mois, plan Starter."
+    },
+    "pricingEn": {
+      "free": "No permanent free plan, 15-day trial.",
+      "paid": "From €7/mo, Starter plan."
+    },
+    "defaultMonthlyPrice": 7,
+    "pricing_v5": {
+      "verified_on": "2026-09-25",
+      "compare_plan_name": "Starter",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 7,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-09-25",
+      "compare_plan_name": "Starter",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "starter",
+          "displayName": "Starter",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 7,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 3,
+      "lastActivityVerifiedOn": null
+    },
+    "verdict": {
+      "keepIf": [
+        "Garde Pennylane si tu es indépendant en France et que tu veux une facturation et une comptabilité partagées en direct avec ton comptable."
+      ],
+      "avoidIf": [
+        "Évite Pennylane si tu as besoin de plusieurs utilisateurs ou de plus de 1 200 factures par an : aucun forfait ne le couvre."
+      ],
+      "threshold": "Le tarif d'entrée est de 7 € par mois (84 € par an) pour le forfait Starter, le moins cher qu'une seule personne peut utiliser pour facturer.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "Keep it if you are a solo independent in France who wants invoicing and accounting shared live with your accountant."
+      ],
+      "avoidIf": [
+        "Avoid it if you need more than one user or more than 1,200 invoices a year: no plan covers that."
+      ],
+      "threshold": "Entry cost is 7 EUR a month (84 EUR a year) for the Starter plan, the cheapest a single person can use for invoicing.",
+      "billingTraps": []
+    },
+    "pros": [
+      "La conformité à la facturation électronique est incluse sur tous les forfaits, sans coût additionnel.",
+      "L'accès partagé en temps réel permet au comptable de travailler sur les mêmes données que le dirigeant."
+    ],
+    "prosEn": [
+      "Electronic invoicing compliance is included on every plan at no extra cost.",
+      "Real-time shared access lets the accountant work from the same data as the business owner."
+    ],
+    "cons": [
+      "Chaque forfait est limité à un seul utilisateur, ce qui ne convient pas à une équipe qui grandit.",
+      "Le forfait Starter demande d'activer un compte Pennylane Pro séparé avant utilisation."
+    ],
+    "consEn": [
+      "Every plan is limited to a single user, so it does not fit a growing team.",
+      "The Starter plan requires activating a separate Pennylane Pro account before use."
+    ],
+    "researchedOn": "2026-09-25",
+    "demand": 235
+  },
+  "qonto": {
+    "id": "qonto",
+    "slug": "qonto",
+    "name": "Qonto",
+    "logo": null,
+    "websiteUrl": "https://qonto.com/fr",
+    "tagline": {
+      "fr": "Compte bancaire pro",
+      "en": "Business bank account"
+    },
+    "shortDescription": "Qonto est un compte bancaire pro français avec IBAN, cartes, facturation et synchronisation comptable pour freelances et petites équipes.",
+    "shortDescriptionEn": "Qonto is a French business bank account with IBAN, cards, invoicing and accounting sync for freelancers and small teams.",
+    "pricing": {
+      "free": "Pas de plan gratuit permanent, essai de 30 jours.",
+      "paid": "Dès 9 €/mois, plan Solo Basic."
+    },
+    "pricingEn": {
+      "free": "No permanent free plan, 30-day trial.",
+      "paid": "From €9/mo, Solo Basic plan."
+    },
+    "defaultMonthlyPrice": 9,
+    "pricing_v5": {
+      "verified_on": "2026-09-25",
+      "compare_plan_name": "Solo Basic",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "solo-basic",
+          "displayName": "Solo Basic",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 9,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "seat"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-09-25",
+      "compare_plan_name": "Solo Basic",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "solo-basic",
+          "displayName": "Solo Basic",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 9,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "seat"
+        }
+      ]
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 3,
+      "lastActivityVerifiedOn": null
+    },
+    "verdict": {
+      "keepIf": [
+        "Tu as besoin d'un compte pro français avec cartes et facturation ouvert rapidement, et ton volume de virements rentre dans le plafond d'un plan."
+      ],
+      "avoidIf": [
+        "Tu as besoin d'un compte gratuit, ou ton volume mensuel de virements dépasse régulièrement les plafonds des plans."
+      ],
+      "threshold": "Solo Basic coûte 108 euros/an hors taxes pour 30 virements par mois ; compare ce chiffre à ton volume mensuel réel avant de choisir un plan.",
+      "billingTraps": [
+        {
+          "title": "Avant de payer",
+          "text": "Les prix affichés sont hors taxes, et le taux de rémunération de la trésorerie du compte peut baisser après une période promotionnelle, deux points à vérifier avant de signer."
+        }
+      ]
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You need a French business account with cards and invoicing open quickly, and your transfer volume fits a plan's cap."
+      ],
+      "avoidIf": [
+        "You need a free account, or your monthly transfer volume regularly exceeds the plan caps."
+      ],
+      "threshold": "Solo Basic costs 108 euros/year excluding VAT for 30 transfers a month; compare that to your actual monthly transfer count before choosing a tier.",
+      "billingTraps": [
+        {
+          "title": "Before you pay",
+          "text": "Prices shown exclude VAT, and the cash remuneration rate on account balances can drop after a promotional period, both worth checking before signing."
+        }
+      ]
+    },
+    "pros": [
+      "Ouverture de compte rapide comparée à une banque traditionnelle, avec cartes et facturation disponibles rapidement.",
+      "Les comptes secondaires avec IBAN dédié simplifient la séparation des budgets à partir de Solo Smart."
+    ],
+    "prosEn": [
+      "Fast account opening compared to a traditional bank, with cards and invoicing ready quickly.",
+      "Sub-accounts with dedicated IBANs make budget separation straightforward from Solo Smart upward."
+    ],
+    "cons": [
+      "Pas de plan gratuit ; la facturation démarre à la fin de l'essai.",
+      "Les plafonds mensuels de virements sur chaque plan obligent les entreprises à fort volume à monter en gamme."
+    ],
+    "consEn": [
+      "No free plan; billing starts once the trial ends.",
+      "Monthly transfer caps on every plan mean high-volume businesses need to upgrade tiers."
+    ],
+    "researchedOn": "2026-09-25",
+    "demand": 771
+  },
+  "abby": {
+    "id": "abby",
+    "slug": "abby",
+    "name": "Abby",
+    "logo": null,
+    "websiteUrl": "https://abby.fr/",
+    "tagline": {
+      "fr": "Factures et Urssaf pour indépendants",
+      "en": "Invoices and Urssaf for freelancers"
+    },
+    "shortDescription": "Facturation et comptabilité pour indépendants français : devis, factures, livre des recettes et déclaration Urssaf, avec une offre gratuite et un accès pour ton assistant IA.",
+    "shortDescriptionEn": "Invoicing and accounting for French freelancers: quotes, invoices, income ledger and Urssaf returns, with a free plan and access for your AI assistant.",
+    "pricing": {
+      "free": "Basique, gratuit : devis et factures illimités, facturation électronique, livre des recettes. Pas d'envoi par e-mail.",
+      "paid": "Start : 9 € HT/mois ; Plus : 15 € HT/mois ; Premium : 33 € HT/mois. Essai de 14 jours."
+    },
+    "pricingEn": {
+      "free": "Basique, free: unlimited quotes and invoices, e-invoicing, income ledger. No sending by email.",
+      "paid": "Start: €9 excl. tax/month; Plus: €15 excl. tax/month; Premium: €33 excl. tax/month. 14-day trial."
+    },
+    "defaultMonthlyPrice": 9,
+    "pricing_v5": {
+      "verified_on": "2026-12-26",
+      "compare_plan_name": "Start",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "basique",
+          "displayName": "Basique",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        },
+        {
+          "planKey": "start",
+          "displayName": "Start",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 9,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-12-26",
+      "compare_plan_name": "Start",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "basique",
+          "displayName": "Basique",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        },
+        {
+          "planKey": "start",
+          "displayName": "Start",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 9,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 3,
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "verdict": {
+      "keepIf": [
+        "Tu es en micro-entreprise et tu veux factures et Urssaf au même endroit.",
+        "Tu veux confier la préparation de tes factures à un assistant IA."
+      ],
+      "avoidIf": [
+        "Ton comptable exige un export FEC dès maintenant.",
+        "Tu factures avec TVA et tu cherches une offre gratuite."
+      ],
+      "threshold": "Commence par le gratuit. Passe à Start quand envoyer tes factures à la main te pèse, et à Plus le jour où tu factures la TVA ou veux brancher ton assistant.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You run a micro-enterprise and want invoices and Urssaf in one place.",
+        "You want an AI assistant to prepare your invoices."
+      ],
+      "avoidIf": [
+        "Your accountant needs a FEC export right now.",
+        "You invoice with VAT and want a free plan."
+      ],
+      "threshold": "Start free. Move to Start when sending invoices by hand becomes a chore, and to Plus the day you charge VAT or want to plug in your assistant.",
+      "billingTraps": []
+    },
+    "pros": [
+      "Devis et factures illimités dès l'offre gratuite.",
+      "Déclaration Urssaf depuis l'outil, à partir de l'offre Start."
+    ],
+    "prosEn": [
+      "Unlimited quotes and invoices from the free plan.",
+      "Urssaf returns filed from the tool, starting with Start."
+    ],
+    "cons": [
+      "L'offre gratuite n'envoie pas tes factures par e-mail.",
+      "Facturer avec TVA demande l'offre Plus."
+    ],
+    "consEn": [
+      "The free plan does not send your invoices by email.",
+      "Invoicing with VAT requires the Plus plan."
+    ],
+    "researchedOn": "2026-12-26",
+    "demand": 0
+  },
+  "shine": {
+    "id": "shine",
+    "slug": "shine",
+    "name": "Shine",
+    "logo": null,
+    "websiteUrl": "https://www.shine.fr",
+    "tagline": {
+      "fr": "Compte pro français",
+      "en": "French business account"
+    },
+    "shortDescription": "Shine est un compte bancaire professionnel français pour indépendants avec facturation gratuite, du plan gratuit à 60 €/mois pour une équipe complète.",
+    "shortDescriptionEn": "Shine is a French business bank account for freelancers with free invoicing, from a free plan to €60/month for a full team plan.",
+    "pricing": {
+      "free": "Plan gratuit : 1 compte IBAN, 5 virements SEPA gratuits/mois (puis 0,40 € chacun), 1 Mastercard basique, cartes virtuelles optionnelles à 2 €/mois chacune",
+      "paid": "Dès 9 €/mois, plan Start."
+    },
+    "pricingEn": {
+      "free": "Free plan: 1 IBAN account, 5 free SEPA transfers/month (then 0.40 EUR each), 1 basic Mastercard, optional virtual cards at 2 EUR/month each",
+      "paid": "From €9/mo, Start plan."
+    },
+    "defaultMonthlyPrice": 9,
+    "pricing_v5": {
+      "verified_on": "2026-09-25",
+      "compare_plan_name": "Start",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Gratuit",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        },
+        {
+          "planKey": "start",
+          "displayName": "Start",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 9,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-09-25",
+      "compare_plan_name": "Start",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Gratuit",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        },
+        {
+          "planKey": "start",
+          "displayName": "Start",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 9,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "account"
+        }
+      ]
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 3,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 3,
+      "lastActivityVerifiedOn": null
+    },
+    "verdict": {
+      "keepIf": [
+        "Tu es indépendant en France et tu veux un IBAN professionnel avec facturation et suivi des dépenses intégrés, à partir du plan gratuit ou d'un plan payant abordable."
+      ],
+      "avoidIf": [
+        "Tu as besoin d'un prix annuel confirmé et cohérent avant de t'engager, car les montants annuels du dossier n'ont pas pu être vérifiés face au tarif mensuel."
+      ],
+      "threshold": "Le plan Start à 9 €/mois devient rentable dès que les 30 virements inclus et le tableau de bord de suivi remplacent un tableur et un outil de facturation séparé.",
+      "billingTraps": [
+        {
+          "title": "Avant de payer",
+          "text": "Les virements SEPA au-delà du quota coûtent 0,40 € chacun, et les virements internationaux ou paiements par carte à l'étranger ajoutent des frais de 0,45 % à 2 % ; les montants annuels affichés sur le site n'ont pas pu être réconciliés avec le tarif mensuel lors de cette relecture."
+        }
+      ]
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You are a freelancer in France who wants a business IBAN with built-in invoicing and expense tracking, from a free or low-cost paid plan."
+      ],
+      "avoidIf": [
+        "You need a confirmed, reconciled annual price before committing, since the dossier's annual figures could not be verified against the monthly rate."
+      ],
+      "threshold": "Worth the Start plan at €9/month once the 30 included transfers and the income-tracking dashboard replace a spreadsheet and a separate invoicing tool.",
+      "billingTraps": [
+        {
+          "title": "Before you pay",
+          "text": "Extra SEPA transfers beyond the plan's quota cost €0.40 each, and international transfers or card payments abroad add 0.45%-2% fees; the annual pricing figures on the site could not be reconciled with the monthly rate in this review."
+        }
+      ]
+    },
+    "pros": [
+      "Le plan gratuit est un vrai compte IBAN avec facturation, pas seulement un essai d'un compte payant.",
+      "Les sous-comptes et le tableau de bord de suivi des paiements sont inclus dès le premier plan payant plutôt que vendus séparément."
+    ],
+    "prosEn": [
+      "The free plan is a real IBAN account with invoicing, not just a trial of a paid account.",
+      "Sub-accounts and a payment-tracking dashboard are included from the entry paid plan rather than sold separately."
+    ],
+    "cons": [
+      "Les virements SEPA du plan gratuit sont limités à 5 par mois avant l'application de frais par virement.",
+      "Les cartes premium et plusieurs sous-comptes nécessitent de passer au plan Plus ou Business."
+    ],
+    "consEn": [
+      "Free-plan SEPA transfers are capped at 5 a month before a per-transfer fee kicks in.",
+      "Premium cards and multiple sub-accounts require moving up to the Plus or Business plan."
+    ],
+    "researchedOn": "2026-09-25",
+    "demand": 177
+  },
+  "axonaut": {
+    "id": "axonaut",
+    "slug": "axonaut",
+    "name": "Axonaut",
+    "logo": null,
+    "websiteUrl": "https://axonaut.com",
+    "tagline": {
+      "fr": "La gestion d'une TPE en un seul compte",
+      "en": "A small company's back office in one account"
+    },
+    "shortDescription": "Logiciel de gestion français pour TPE et PME : clients, devis, factures, trésorerie, projets, notes de frais et stock au même endroit, avec un accès pour ton assistant IA.",
+    "shortDescriptionEn": "French business software for small companies: clients, quotes, invoices, cash flow, projects, expenses and stock in one place, with access for your AI assistant.",
+    "pricing": {
+      "free": "Pas de plan gratuit, essai de 15 jours.",
+      "paid": "97 € HT/mois par utilisateur sans engagement ; de 77,60 € à 58,20 € selon un engagement d'un à trois ans."
+    },
+    "pricingEn": {
+      "free": "No free plan, 15-day trial.",
+      "paid": "€97 excl. tax/month per user with no commitment; from €77.60 down to €58.20 with a one- to three-year commitment."
+    },
+    "defaultMonthlyPrice": 97,
+    "pricing_v5": {
+      "verified_on": "2026-12-26",
+      "compare_plan_name": "TPE, sans engagement",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "tpe",
+          "displayName": "TPE, sans engagement",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 97,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "seat"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-12-26",
+      "compare_plan_name": "TPE, no commitment",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "tpe",
+          "displayName": "TPE, no commitment",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 97,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "pricingUnit": "seat"
+        }
+      ]
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 3,
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "verdict": {
+      "keepIf": [
+        "Tu gères une TPE française et tu veux clients, devis, factures et projets au même endroit.",
+        "Tu veux interroger toute ta gestion depuis un assistant IA."
+      ],
+      "avoidIf": [
+        "Tu es seul et tu n'as besoin que de facturer.",
+        "Tu ne veux pas t'engager, et le prix au mois te paraît trop élevé."
+      ],
+      "threshold": "Utilise l'essai avec un vrai client, du devis au paiement. Prends Axonaut s'il remplace au moins deux outils que tu paies déjà. Sinon, garde un logiciel de facturation simple.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You run a small French company and want clients, quotes, invoices and projects in one place.",
+        "You want to query your whole back office from an AI assistant."
+      ],
+      "avoidIf": [
+        "You work alone and only need to invoice.",
+        "You do not want to commit, and the monthly price feels too high."
+      ],
+      "threshold": "Use the trial with a real client, from quote to payment. Take Axonaut if it replaces at least two tools you already pay for. Otherwise, keep a simple invoicing tool.",
+      "billingTraps": []
+    },
+    "pros": [
+      "Tous les modules dans une seule offre, du devis au stock.",
+      "Plateforme Agréée pour la facturation électronique."
+    ],
+    "prosEn": [
+      "Every module in a single plan, from quotes to stock.",
+      "Approved platform for French e-invoicing."
+    ],
+    "cons": [
+      "Le prix se compte par utilisateur : chaque personne en plus coûte autant que la première.",
+      "Les remises demandent un engagement d'un à trois ans."
+    ],
+    "consEn": [
+      "Priced per user: each extra person costs as much as the first.",
+      "Discounts require a one- to three-year commitment."
+    ],
+    "researchedOn": "2026-12-26",
+    "demand": 0
+  },
+  "sellsy": {
+    "id": "sellsy",
+    "slug": "sellsy",
+    "name": "Sellsy",
+    "logo": "https://cdn.prod.website-files.com/6058a411307dccf59c654f37/612dde748938e88d67b08a01_Sellsy-DesktopIcon-Site-256.png",
+    "websiteUrl": "https://go.sellsy.com",
+    "tagline": {
+      "fr": "Devis, clients et factures en équipe",
+      "en": "Quotes, clients and invoices for teams"
+    },
+    "shortDescription": "Suivi commercial et facturation pour petites équipes françaises : prospects, devis, factures et relances, avec un accès pour ton assistant IA à partir de l'offre Evolution.",
+    "shortDescriptionEn": "Sales tracking and invoicing for small French teams: leads, quotes, invoices and reminders, with AI assistant access from the Evolution plan.",
+    "pricing": {
+      "free": "Pas de plan gratuit, essai de 15 jours.",
+      "paid": "Facturation Standard : 39 € HT/mois par utilisateur ; Vente Standard : 29 € ; les deux : 49 €. Paiement annuel, deux utilisateurs au minimum."
+    },
+    "pricingEn": {
+      "free": "No free plan, 15-day trial.",
+      "paid": "Facturation Standard: €39 excl. tax/month per user; Vente Standard: €29; both: €49. Billed yearly, two users minimum."
+    },
+    "defaultMonthlyPrice": 39,
+    "pricing_v5": {
+      "verified_on": "2026-12-26",
+      "compare_plan_name": "Facturation Standard",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "facturation-standard",
+          "displayName": "Facturation Standard",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 39,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "pricingUnit": "seat"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "verified_on": "2026-12-26",
+      "compare_plan_name": "Facturation Standard",
+      "usage_sensitive": false,
+      "plans": [
+        {
+          "planKey": "facturation-standard",
+          "displayName": "Facturation Standard",
+          "isComparePlan": true,
+          "isFree": false,
+          "nativeAmount": 39,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "pricingUnit": "seat"
+        }
+      ]
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 3,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 2,
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "verdict": {
+      "keepIf": [
+        "Ton équipe compte au moins deux personnes qui vendent et facturent des services.",
+        "Tu veux préparer tes rendez-vous depuis un assistant IA."
+      ],
+      "avoidIf": [
+        "Tu travailles seul : tu paierais deux utilisateurs.",
+        "Tu ne veux pas t'engager sur douze mois."
+      ],
+      "threshold": "Compte le prix réel : le niveau dont tu as besoin, fois deux utilisateurs, fois douze mois. Si tu ne suis pas d'opportunités commerciales, un logiciel de facturation seul suffit.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "Your team has at least two people selling and invoicing services.",
+        "You want to prepare meetings from an AI assistant."
+      ],
+      "avoidIf": [
+        "You work alone: you would pay for two users.",
+        "You do not want a twelve-month commitment."
+      ],
+      "threshold": "Work out the real price: the level you need, times two users, times twelve months. If you do not track sales deals, an invoicing tool alone is enough.",
+      "billingTraps": []
+    },
+    "pros": [
+      "Le devis, la facture et la relance partent de la même fiche client.",
+      "Tu peux ne prendre que la vente ou que la facturation."
+    ],
+    "prosEn": [
+      "Quote, invoice and reminder start from the same client record.",
+      "You can take sales only, or invoicing only."
+    ],
+    "cons": [
+      "Deux utilisateurs au minimum, même si tu es seul.",
+      "Engagement de douze mois, payé au mois ou à l'année."
+    ],
+    "consEn": [
+      "Two users minimum, even if you work alone.",
+      "Twelve-month commitment, whether paid monthly or yearly."
+    ],
+    "researchedOn": "2026-12-26",
+    "demand": 0
   }
 }

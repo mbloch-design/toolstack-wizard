@@ -1,0 +1,391 @@
+{
+  "slug": "abby-mcp",
+  "name": "Abby MCP",
+  "publisher": "Abby",
+  "official": true,
+  "host_tool": "abby",
+  "category": "finance",
+  "summary": {
+    "fr": "Le serveur officiel d'Abby ouvre ta facturation d'indépendant à ton assistant : devis, factures, clients, catalogue et déclarations Urssaf. Il peut envoyer une facture et déclarer ton chiffre d'affaires, donc relis avant de valider.",
+    "en": "Abby's official server opens your freelance invoicing to your assistant: quotes, invoices, clients, catalogue and Urssaf returns. It can send an invoice and declare your turnover, so read before you approve."
+  },
+  "card": {
+    "fr": "Du devis à l'Urssaf, sans quitter le chat.",
+    "en": "From quote to Urssaf return, in the chat."
+  },
+  "meta_description": {
+    "fr": "Abby dans Claude : une facture préparée puis envoyée, tes retards listés, ta déclaration Urssaf vérifiée avant l'envoi. L'avis d'un freelance.",
+    "en": "Abby in Claude: an invoice drafted then sent, late payers listed, your Urssaf return previewed before it goes out. A freelancer's view, in plain words."
+  },
+  "examples": [
+    {
+      "fr": "Quelles factures sont en retard de paiement ?",
+      "en": "Which invoices are overdue?"
+    },
+    {
+      "fr": "Prépare une facture pour Dupont : deux jours de conseil. Laisse-la en brouillon.",
+      "en": "Draft an invoice for Dupont: two days of consulting. Leave it as a draft."
+    },
+    {
+      "fr": "Combien vais-je déclarer à l'Urssaf pour cette période ?",
+      "en": "How much will I declare to Urssaf for this period?"
+    }
+  ],
+  "for": {
+    "fr": "Tu es indépendant en France et tu factures déjà dans Abby.",
+    "en": "You freelance in France and already invoice in Abby."
+  },
+  "not_for": {
+    "fr": "Tu restes sur l'offre gratuite : l'accès par un assistant n'y est pas inclus.",
+    "en": "You stay on the free plan: access through an assistant is not included."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Un aperçu avant de finaliser",
+        "en": "A preview before finalising"
+      },
+      "icon": "confirm",
+      "fr": "Abby montre d'abord le client et le montant. Le document ne prend son numéro qu'après ton accord.",
+      "en": "Abby first shows the client and the amount. The document only gets its number once you agree."
+    },
+    {
+      "title": {
+        "fr": "L'Urssaf en deux temps",
+        "en": "Urssaf in two steps"
+      },
+      "icon": "confirm",
+      "fr": "Sans ton feu vert, la déclaration reste un aperçu. Rien n'est transmis.",
+      "en": "Without your go-ahead, the return stays a preview. Nothing is filed."
+    },
+    {
+      "title": {
+        "fr": "Lecture et écriture séparées",
+        "en": "Reading and writing kept apart"
+      },
+      "icon": "limit",
+      "fr": "Les droits sont découpés par domaine : facturation, catalogue, clients, déclarations.",
+      "en": "Rights are split by area: invoicing, catalogue, clients, returns."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Il faut l'offre Plus ou Premium. L'offre Plus s'appelait Pro.",
+      "en": "You need the Plus or Premium plan. Plus used to be called Pro."
+    },
+    "advanced": {
+      "fr": "Si l'essai est terminé, l'assistant reçoit un refus avec un lien pour souscrire. Se reconnecter n'y change rien.",
+      "en": "Once the trial is over, the assistant gets a refusal with a link to subscribe. Reconnecting changes nothing."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Montre-moi mes dix dernières factures.",
+        "en": "Show me my last ten invoices."
+      },
+      {
+        "fr": "Quels devis attendent encore une réponse ?",
+        "en": "Which quotes are still waiting for an answer?"
+      },
+      {
+        "fr": "Estime mes cotisations pour la période en cours.",
+        "en": "Estimate my contributions for the current period."
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée un brouillon de devis de test pour un client existant. Ne le finalise pas.",
+        "en": "Create a test quote draft for an existing client. Do not finalise it."
+      },
+      "check": {
+        "fr": "Ouvre Abby : le devis est en brouillon, sans numéro.",
+        "en": "Open Abby: the quote is a draft, with no number."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "L'assistant dit que ton offre ne convient pas ? L'accès commence à l'offre Plus, encore nommée Pro dans ce message.",
+      "en": "The assistant says your plan does not qualify? Access starts with Plus, still called Pro in that message."
+    },
+    {
+      "fr": "Une action est refusée ? Le droit correspondant n'a pas été accordé : reconnecte Abby et accepte-le.",
+      "en": "An action is refused? The matching right was not granted: reconnect Abby and accept it."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://api.abby.fr/mcp. Connexion par OAuth.",
+      "en": "Server address: https://api.abby.fr/mcp. Sign-in by OAuth."
+    },
+    {
+      "fr": "Les montants sont échangés en centimes, sauf l'estimation Urssaf, en euros.",
+      "en": "Amounts travel in cents, except the Urssaf estimate, in euros."
+    },
+    {
+      "fr": "Une clé API Abby est aussi acceptée, mais elle donne accès à tous les outils.",
+      "en": "An Abby API key also works, but it opens every tool."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth",
+    "key"
+  ],
+  "access": "read_write",
+  "plan": "specific",
+  "plan_note": {
+    "fr": "Offres Plus et Premium, d'après la documentation et la page tarifs d'Abby (lues le 26 décembre 2026).",
+    "en": "Plus and Premium plans, per Abby's documentation and pricing page (read on 26 December 2026)."
+  },
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire factures, devis, clients, catalogue et estimation Urssaf",
+      "en": "Read invoices, quotes, clients, catalogue and the Urssaf estimate"
+    },
+    {
+      "kind": "write",
+      "fr": "Préparer, corriger et finaliser devis, factures, acomptes et avoirs",
+      "en": "Draft, edit and finalise quotes, invoices, deposits and credit notes"
+    },
+    {
+      "kind": "delete",
+      "fr": "Supprimer pour de bon un produit, ou un client sans facture",
+      "en": "Permanently delete a product, or a client with no invoice"
+    },
+    {
+      "kind": "send",
+      "fr": "Envoyer une facture par e-mail, transmettre ta déclaration à l'Urssaf",
+      "en": "Send an invoice by email, file your return with Urssaf"
+    },
+    {
+      "kind": "pay",
+      "fr": "Payer tes cotisations Urssaf, si tu le demandes",
+      "en": "Pay your Urssaf contributions, if you ask"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "lire tes factures, tes clients et tes estimations",
+        "en": "read your invoices, clients and estimates"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "préparer un devis, finaliser une facture",
+        "en": "draft a quote, finalise an invoice"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "supprimer un produit de ton catalogue",
+        "en": "delete a product from your catalogue"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "envoyer une facture à ton client, déclarer ton chiffre d'affaires",
+        "en": "send an invoice to your client, declare your turnover"
+      }
+    },
+    {
+      "kind": "pay",
+      "examples": {
+        "fr": "régler tes cotisations par prélèvement",
+        "en": "settle your contributions by direct debit"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "url"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "human_confirmation"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Ajoute Abby à la configuration de Claude sur ordinateur, avec l'adresse du serveur. Claude ouvre ensuite la page d'autorisation d'Abby.",
+        "en": "Add Abby to Claude's desktop configuration, with the server address. Claude then opens Abby's authorization page."
+      }
+    },
+    {
+      "client": "cursor",
+      "type": "config",
+      "value": "{\"mcpServers\": {\"abby\": {\"url\": \"https://api.abby.fr/mcp\"}}}"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://api.abby.fr/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "cursor"
+  ],
+  "docs_url": "https://docs.abby.fr/mcp/demarrer",
+  "sources": [
+    {
+      "label": "Abby — démarrer avec le MCP",
+      "url": "https://docs.abby.fr/mcp/demarrer"
+    },
+    {
+      "label": "Abby — outils de facturation",
+      "url": "https://docs.abby.fr/mcp/facturation"
+    },
+    {
+      "label": "Abby — outils clients",
+      "url": "https://docs.abby.fr/mcp/clients"
+    },
+    {
+      "label": "Abby — outils du catalogue",
+      "url": "https://docs.abby.fr/mcp/catalogue"
+    },
+    {
+      "label": "Abby — déclarations Urssaf",
+      "url": "https://docs.abby.fr/mcp/declarations-urssaf"
+    },
+    {
+      "label": "Abby — page tarifs",
+      "url": "https://abby.fr/tarifs"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tu es indépendant et tout passe par Abby ? Branche-le. C'est le seul de nos serveurs français qui va jusqu'à la déclaration Urssaf.",
+      "en": "You freelance and everything goes through Abby? Plug it in. It is the only French server we list that goes all the way to the Urssaf return.",
+      "source": "https://docs.abby.fr/mcp/declarations-urssaf"
+    },
+    "intro": {
+      "fr": "La facture, on la fait. C'est la suite qu'on repousse : relancer, déclarer, payer. Ici, l'assistant peut aller au bout. C'est pratique, et c'est pour ça qu'il faut lire chaque aperçu.",
+      "en": "Invoices get done. It is what follows that we put off: chasing, declaring, paying. Here the assistant can go all the way. That is handy, and it is why every preview deserves a read."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "La facture de fin de mission",
+          "en": "The end-of-project invoice"
+        },
+        "ask": {
+          "fr": "Crée une facture pour Dupont, deux jours de conseil au tarif de mon catalogue. Montre-moi l'aperçu avant de la finaliser.",
+          "en": "Create an invoice for Dupont, two days of consulting at my catalogue rate. Show me the preview before finalising it."
+        },
+        "gain": {
+          "fr": "Ta facture prête, contrôlée par toi.",
+          "en": "Your invoice ready, checked by you."
+        },
+        "source": "https://docs.abby.fr/mcp/flux-de-travail",
+        "icon": "invoice"
+      },
+      {
+        "title": {
+          "fr": "Les retards de paiement",
+          "en": "Late payments"
+        },
+        "ask": {
+          "fr": "Liste mes factures en retard, avec le client et le reste à payer.",
+          "en": "List my overdue invoices, with the client and the amount left to pay."
+        },
+        "gain": {
+          "fr": "Tes relances à faire, en une liste.",
+          "en": "Your follow-ups, in one list."
+        },
+        "source": "https://docs.abby.fr/mcp/facturation",
+        "icon": "unpaid"
+      },
+      {
+        "title": {
+          "fr": "Le point Urssaf",
+          "en": "The Urssaf check"
+        },
+        "ask": {
+          "fr": "Montre-moi mon chiffre d'affaires et mes cotisations estimées pour la période en cours. Ne déclare rien.",
+          "en": "Show me my turnover and estimated contributions for the current period. Do not file anything."
+        },
+        "gain": {
+          "fr": "Le montant à prévoir, avant l'échéance.",
+          "en": "The amount to set aside, before it is due."
+        },
+        "source": "https://docs.abby.fr/mcp/declarations-urssaf",
+        "icon": "calendar"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Précise « en brouillon »",
+          "en": "Say “as a draft”"
+        },
+        "source": "https://docs.abby.fr/mcp/facturation",
+        "icon": "draft",
+        "fr": "Tant qu'un document est en brouillon, tu peux encore changer ses lignes. Une fois finalisé, non.",
+        "en": "While a document is a draft, you can still change its lines. Once finalised, you cannot."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Il a annulé une facture trop vite ?",
+          "en": "It cancelled an invoice too fast?"
+        },
+        "fr": "L'annulation n'a pas d'aperçu. Elle crée un avoir tout de suite et ne se défait pas.",
+        "en": "Cancelling has no preview. It creates a credit note at once and cannot be undone.",
+        "workaround": {
+          "fr": "Demande d'abord le numéro et le montant de la facture visée.",
+          "en": "First ask for the number and amount of the invoice concerned."
+        },
+        "source": "https://docs.abby.fr/mcp/flux-de-travail",
+        "community": false,
+        "icon": "blocked"
+      },
+      {
+        "title": {
+          "fr": "Le montant Urssaf te semble faux ?",
+          "en": "The Urssaf amount looks wrong?"
+        },
+        "fr": "L'assistant déclare le chiffre estimé par Abby. Tu ne peux pas lui en dicter un autre.",
+        "en": "The assistant files the figure Abby estimates. You cannot dictate another one.",
+        "workaround": {
+          "fr": "Corrige d'abord tes recettes dans Abby, puis redemande l'aperçu.",
+          "en": "Fix your income in Abby first, then ask for the preview again."
+        },
+        "source": "https://docs.abby.fr/mcp/declarations-urssaf",
+        "community": false,
+        "icon": "amount"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Abby — flux de travail",
+        "url": "https://docs.abby.fr/mcp/flux-de-travail"
+      },
+      {
+        "label": "Abby — outils de facturation",
+        "url": "https://docs.abby.fr/mcp/facturation"
+      },
+      {
+        "label": "Abby — déclarations Urssaf",
+        "url": "https://docs.abby.fr/mcp/declarations-urssaf"
+      }
+    ]
+  }
+}

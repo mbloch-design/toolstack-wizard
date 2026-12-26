@@ -1,4 +1,36 @@
 {
+  "abby-mcp": {
+    "examples": [
+      {
+        "fr": "Quelles factures sont en retard de paiement ?",
+        "en": "Which invoices are overdue?"
+      }
+    ],
+    "for": {
+      "fr": "Tu es indépendant en France et tu factures déjà dans Abby.",
+      "en": "You freelance in France and already invoice in Abby."
+    },
+    "verdict": {
+      "fr": "Tu es indépendant et tout passe par Abby ? Branche-le. C'est le seul de nos serveurs français qui va jusqu'à la déclaration Urssaf.",
+      "en": "You freelance and everything goes through Abby? Plug it in. It is the only French server we list that goes all the way to the Urssaf return."
+    },
+    "situation": {
+      "title": {
+        "fr": "La facture de fin de mission",
+        "en": "The end-of-project invoice"
+      },
+      "ask": {
+        "fr": "Crée une facture pour Dupont, deux jours de conseil au tarif de mon catalogue. Montre-moi l'aperçu avant de la finaliser.",
+        "en": "Create an invoice for Dupont, two days of consulting at my catalogue rate. Show me the preview before finalising it."
+      },
+      "gain": {
+        "fr": "Ta facture prête, contrôlée par toi.",
+        "en": "Your invoice ready, checked by you."
+      },
+      "source": "https://docs.abby.fr/mcp/flux-de-travail",
+      "icon": "invoice"
+    }
+  },
   "ahrefs-mcp": {
     "examples": [
       {
@@ -63,6 +95,38 @@
       "source": "https://airtable.com/developers/agents/mcp/tools",
       "icon": "task",
       "scene": "airtable-followup"
+    }
+  },
+  "axonaut-mcp": {
+    "examples": [
+      {
+        "fr": "Liste les factures impayées de plus de trente jours.",
+        "en": "List the invoices unpaid for more than thirty days."
+      }
+    ],
+    "for": {
+      "fr": "Tu gères déjà clients, devis et factures dans Axonaut, seul ou en petite équipe.",
+      "en": "You already run clients, quotes and invoices in Axonaut, alone or in a small team."
+    },
+    "verdict": {
+      "fr": "Toute ta gestion est dans Axonaut ? Branche-le : c'est le plus large de nos serveurs français. Relis chaque création, car elle est réelle.",
+      "en": "Is your whole back office in Axonaut? Plug it in: it is the broadest French server we list. Read every creation, because it is real."
+    },
+    "situation": {
+      "title": {
+        "fr": "Les impayés du mois",
+        "en": "This month's unpaid bills"
+      },
+      "ask": {
+        "fr": "Dans Axonaut, liste les factures impayées de plus de trente jours et rédige une relance pour chaque client.",
+        "en": "In Axonaut, list the invoices unpaid for over thirty days and write a follow-up for each client."
+      },
+      "gain": {
+        "fr": "Tes relances prêtes à partir.",
+        "en": "Follow-ups ready to go."
+      },
+      "source": "https://axonaut.com/fonctionnalites/api/mcp",
+      "icon": "unpaid"
     }
   },
   "brevo-mcp": {
@@ -586,6 +650,70 @@
       },
       "source": "https://docs.qonto.com/mcp/tools/invoices",
       "icon": "unpaid"
+    }
+  },
+  "sellsy-mcp": {
+    "examples": [
+      {
+        "fr": "Prépare mon rendez-vous avec la société Dupont.",
+        "en": "Prepare my meeting with Dupont."
+      }
+    ],
+    "for": {
+      "fr": "Tu suis tes prospects et tes devis dans Sellsy, et tu prépares souvent des rendez-vous.",
+      "en": "You track leads and quotes in Sellsy, and often prepare meetings."
+    },
+    "verdict": {
+      "fr": "Tu vends avec Sellsy et tu enchaînes les rendez-vous ? Branche-le pour les préparer. Il ajoute, mais n'abîme rien.",
+      "en": "You sell with Sellsy and run from meeting to meeting? Plug it in to prepare them. It adds, but breaks nothing."
+    },
+    "situation": {
+      "title": {
+        "fr": "Avant le rendez-vous",
+        "en": "Before the meeting"
+      },
+      "ask": {
+        "fr": "Prépare mon rendez-vous avec Dupont : contacts, devis en cours, derniers échanges, factures en retard.",
+        "en": "Prepare my meeting with Dupont: contacts, open quotes, latest exchanges, overdue invoices."
+      },
+      "gain": {
+        "fr": "Tout le dossier client, en une réponse.",
+        "en": "The whole client file, in one answer."
+      },
+      "source": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot",
+      "icon": "meeting"
+    }
+  },
+  "shine-mcp": {
+    "examples": [
+      {
+        "fr": "Qui me doit de l'argent en ce moment ?",
+        "en": "Who owes me money right now?"
+      }
+    ],
+    "for": {
+      "fr": "Tu factures dans Shine Facture et tu veux gagner du temps sur les brouillons et les relances.",
+      "en": "You invoice in Shine Facture and want to save time on drafts and follow-ups."
+    },
+    "verdict": {
+      "fr": "Tu factures avec Shine ? Branche-le sans trop hésiter. L'assistant prépare, et c'est toujours toi qui envoies.",
+      "en": "Do you invoice with Shine? Plug it in without much worry. The assistant prepares, and you are always the one who sends."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le devis après l'appel",
+        "en": "The quote after the call"
+      },
+      "ask": {
+        "fr": "Crée un brouillon de devis pour Acme : trois jours de conseil, au prix de mon produit « Conseil ».",
+        "en": "Create a quote draft for Acme: three days of consulting, at the price of my “Consulting” product."
+      },
+      "gain": {
+        "fr": "Un devis à relire, pas à saisir.",
+        "en": "A quote to review, not to type."
+      },
+      "source": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp",
+      "icon": "invoice"
     }
   },
   "shopify-mcp": {

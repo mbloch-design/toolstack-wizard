@@ -235,5 +235,31 @@
         "websiteUrl": "https://www.plasticity.xyz"
       }
     ]
+  },
+  "invoicing-ai-assistant": {
+    "count": 6,
+    "checkedOn": "2026-12-26",
+    "tools": [
+      {
+        "slug": "pennylane",
+        "name": "Pennylane",
+        "websiteUrl": "https://pennylane.com"
+      },
+      {
+        "slug": "qonto",
+        "name": "Qonto",
+        "websiteUrl": "https://qonto.com/fr"
+      },
+      {
+        "slug": "abby",
+        "name": "Abby",
+        "websiteUrl": "https://abby.fr/"
+      },
+      {
+        "slug": "shine",
+        "name": "Shine",
+        "websiteUrl": "https://www.shine.fr"
+      }
+    ]
   }
 }
