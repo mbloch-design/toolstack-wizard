@@ -1,0 +1,328 @@
+{
+  "slug": "microsoft-clarity-mcp",
+  "name": "Microsoft Clarity MCP",
+  "publisher": "Microsoft",
+  "official": true,
+  "host_tool": "microsoft-clarity",
+  "category": "analytics",
+  "summary": {
+    "fr": "Le serveur officiel de Clarity laisse ton assistant interroger les visites de ton site et retrouver les bons enregistrements. Il s'installe sur ton ordinateur, dans Claude pour ordinateur ou VS Code. La page officielle ne cite pas ChatGPT.",
+    "en": "Clarity's official server lets your assistant question your site's visits and find the right recordings. It installs on your computer, in Claude for desktop or VS Code. The official page does not mention ChatGPT."
+  },
+  "card": {
+    "fr": "Où tes visiteurs décrochent, en une question.",
+    "en": "Where visitors drop off, in one question."
+  },
+  "meta_description": {
+    "fr": "Microsoft Clarity dans Claude : les pages qui perdent tes visiteurs, les visites à regarder, les erreurs sur mobile. Et ce que l'installation demande.",
+    "en": "Microsoft Clarity in Claude: the pages that lose your visitors, the recordings to watch, the errors on mobile. And what the installation asks from you."
+  },
+  "examples": [
+    {
+      "fr": "Jusqu'où les visiteurs lisent-ils sur mobile ?",
+      "en": "How far do mobile visitors read?"
+    },
+    {
+      "fr": "Trouve les visites avec une erreur JavaScript.",
+      "en": "Find the visits with a JavaScript error."
+    },
+    {
+      "fr": "Quels navigateurs utilisent mes visiteurs ?",
+      "en": "Which browsers do my visitors use?"
+    }
+  ],
+  "for": {
+    "fr": "Clarity tourne sur ton site et tu n'ouvres jamais les enregistrements.",
+    "en": "Clarity runs on your site and you never open the recordings."
+  },
+  "not_for": {
+    "fr": "Tu travailles dans le navigateur, sans application installée sur ton ordinateur.",
+    "en": "You work in the browser, with no app installed on your computer."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Tes projets seulement",
+        "en": "Your projects only"
+      },
+      "icon": "account",
+      "fr": "Il faut être administrateur ou membre d'un projet Clarity pour l'interroger.",
+      "en": "You must be an admin or member of a Clarity project to question it."
+    },
+    {
+      "title": {
+        "fr": "Une confirmation avant d'effacer",
+        "en": "A confirmation before deleting"
+      },
+      "icon": "confirm",
+      "fr": "Supprimer un sujet suivi demande d'abord ta confirmation.",
+      "en": "Deleting a tracked topic asks for your confirmation first."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Il te faut un compte Clarity relié à au moins un projet.",
+      "en": "You need a Clarity account linked to at least one project."
+    },
+    "advanced": {
+      "fr": "Les citations par les IA demandent un domaine vérifié. Le suivi des robots demande un CDN relié à Clarity.",
+      "en": "AI citations require a verified domain. Bot tracking requires a CDN linked to Clarity."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Combien de visites ces trois derniers jours ?",
+        "en": "How many visits in the last three days?"
+      },
+      {
+        "fr": "Compare mobile et ordinateur.",
+        "en": "Compare mobile and desktop."
+      },
+      {
+        "fr": "Montre les dernières visites sur mobile.",
+        "en": "Show the latest mobile visits."
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Quels sujets sont suivis dans Topic Insights ? Ne crée rien.",
+        "en": "Which topics are tracked in Topic Insights? Create nothing."
+      },
+      "check": {
+        "fr": "La liste s'affiche dans la discussion. Rien ne change dans Clarity.",
+        "en": "The list appears in the chat. Nothing changes in Clarity."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Le serveur ne démarre pas ? Vérifie que Node.js est installé, puis relance ton assistant.",
+      "en": "The server will not start? Check that Node.js is installed, then restart your assistant."
+    },
+    {
+      "fr": "La page de connexion ne s'ouvre pas ? Ouvre le lien donné dans la discussion.",
+      "en": "The sign-in page does not open? Open the link given in the chat."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Le serveur tourne sur ton ordinateur et demande Node.js 16 ou plus récent.",
+      "en": "The server runs on your computer and needs Node.js 16 or newer."
+    },
+    {
+      "fr": "La connexion par jeton d'export est en cours d'abandon. Passe à la connexion avec ton compte.",
+      "en": "Signing in with an export token is being phased out. Switch to signing in with your account."
+    },
+    {
+      "fr": "Le code du serveur est public, sous licence MIT.",
+      "en": "The server's code is public, under the MIT licence."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "local",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire les visites, les enregistrements et les citations par les IA",
+      "en": "Read visits, recordings and AI citations"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer ou relancer un sujet suivi dans Topic Insights",
+      "en": "Create or rerun a tracked topic in Topic Insights"
+    },
+    {
+      "kind": "delete",
+      "fr": "Supprimer un sujet suivi",
+      "en": "Delete a tracked topic"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "comparer la lecture sur mobile et ordinateur",
+        "en": "compare reading on mobile and desktop"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "lancer un rapport sur un sujet",
+        "en": "run a report on a topic"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "retirer un sujet et son rapport",
+        "en": "remove a topic and its report"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "local"
+    },
+    {
+      "assistant": "other",
+      "how": "local"
+    }
+  ],
+  "safeguards": [
+    "human_confirmation"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude pour ordinateur, ouvre les réglages, puis Connectors. Cherche Microsoft Clarity et installe-le.",
+        "en": "In Claude for desktop, open the settings, then Connectors. Search for Microsoft Clarity and install it."
+      }
+    },
+    {
+      "client": "any",
+      "type": "config",
+      "value": "{\"mcpServers\":{\"microsoft-clarity\":{\"command\":\"npx\",\"args\":[\"-y\",\"--prefer-online\",\"@microsoft/clarity-mcp-server@latest\"]}}}"
+    }
+  ],
+  "clients": [
+    "claude",
+    "vscode"
+  ],
+  "docs_url": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server",
+  "sources": [
+    {
+      "label": "Microsoft — serveur MCP de Clarity",
+      "url": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server"
+    },
+    {
+      "label": "Microsoft — code du serveur",
+      "url": "https://github.com/microsoft/clarity-mcp-server"
+    },
+    {
+      "label": "Claude — extension Clarity",
+      "url": "https://claude.com/marketplace/plugins/microsoft-clarity"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Clarity est posé sur ton site et tu ne l'ouvres plus ? Installe le serveur et pose une seule question par semaine.",
+      "en": "Is Clarity on your site and you no longer open it? Install the server and ask just one question a week.",
+      "source": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server"
+    },
+    "intro": {
+      "fr": "Regarder des visites enregistrées, c'est comme les vidéos de vacances : passionnant deux minutes. Ici, tu demandes lesquelles valent le détour. Le connecteur, c'est le lien entre ton assistant et Clarity. Il choisit les visites, tu regardes les bonnes.",
+      "en": "Watching recorded visits is like holiday videos: gripping for two minutes. Here, you ask which ones are worth it. The connector is the link between your assistant and Clarity. It picks the visits, you watch the right ones."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "La page qui ne convertit pas",
+          "en": "The page that does not convert"
+        },
+        "ask": {
+          "fr": "Compare la profondeur de lecture de ma page Tarifs sur mobile et sur ordinateur, sur sept jours.",
+          "en": "Compare scroll depth on my Pricing page on mobile and desktop, over seven days."
+        },
+        "gain": {
+          "fr": "Tu sais où les gens s'arrêtent.",
+          "en": "You know where people stop."
+        },
+        "source": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server",
+        "icon": "chart"
+      },
+      {
+        "title": {
+          "fr": "Le bug qu'on te signale",
+          "en": "The bug someone reports"
+        },
+        "ask": {
+          "fr": "Trouve les visites récentes avec une erreur JavaScript sur la page Contact.",
+          "en": "Find the recent visits with a JavaScript error on the Contact page."
+        },
+        "gain": {
+          "fr": "Tu vois le problème au lieu de le deviner.",
+          "en": "You see the problem instead of guessing it."
+        },
+        "source": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server",
+        "icon": "web"
+      },
+      {
+        "title": {
+          "fr": "Les IA te citent-elles ?",
+          "en": "Do AIs cite you?"
+        },
+        "ask": {
+          "fr": "Quelles pages de mon site sont citées par les IA ce mois-ci, et pour quelles questions ?",
+          "en": "Which pages of my site do AIs cite this month, and for which questions?"
+        },
+        "gain": {
+          "fr": "Tu découvres les pages qui parlent pour toi.",
+          "en": "You discover the pages that speak for you."
+        },
+        "source": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server",
+        "icon": "search"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Donne toujours une période",
+          "en": "Always give a period"
+        },
+        "source": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server",
+        "icon": "refine",
+        "fr": "Précise les dates et l'appareil. Sinon, l'assistant choisit à ta place.",
+        "en": "State the dates and the device. Otherwise, the assistant chooses for you."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Des chiffres vieux de plusieurs jours ?",
+          "en": "Figures several days old?"
+        },
+        "fr": "Un service débranché peut encore renvoyer d'anciennes données sur les robots.",
+        "en": "A disconnected service can still return old bot data.",
+        "workaround": {
+          "fr": "Demande la date des dernières données avant de conclure.",
+          "en": "Ask for the date of the latest data before concluding."
+        },
+        "source": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server",
+        "community": false,
+        "icon": "slow"
+      },
+      {
+        "title": {
+          "fr": "Un rapport vide ?",
+          "en": "An empty report?"
+        },
+        "fr": "Un rapport de sujet peut être terminé alors que ses chiffres se chargent encore.",
+        "en": "A topic report can be finished while its figures are still loading.",
+        "workaround": {
+          "fr": "Attends que l'assistant confirme que les données sont prêtes.",
+          "en": "Wait for the assistant to confirm the data is ready."
+        },
+        "source": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server",
+        "community": false,
+        "icon": "session"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Microsoft — serveur MCP de Clarity",
+        "url": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server"
+      }
+    ]
+  }
+}

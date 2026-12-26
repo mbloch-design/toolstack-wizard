@@ -97,6 +97,38 @@
       "scene": "airtable-followup"
     }
   },
+  "asana-mcp": {
+    "examples": [
+      {
+        "fr": "Quelles tâches sont en retard chez nous ?",
+        "en": "Which of our tasks are overdue?"
+      }
+    ],
+    "for": {
+      "fr": "Ton équipe vit dans Asana et tu écris les points d'avancement.",
+      "en": "Your team lives in Asana and you write the status updates."
+    },
+    "verdict": {
+      "fr": "Tu passes ton vendredi à écrire où en sont les projets ? Branche Asana et fais préparer le brouillon. Tu gardes la publication.",
+      "en": "Do you spend Fridays writing where projects stand? Plug in Asana and have the draft prepared. You keep the publishing."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le point du vendredi",
+        "en": "The Friday update"
+      },
+      "ask": {
+        "fr": "Résume l'avancement du projet Refonte : fait, en retard, bloqué. Rédige le point, ne le publie pas.",
+        "en": "Summarise progress on the Redesign project: done, late, blocked. Write the update, do not post it."
+      },
+      "gain": {
+        "fr": "Un brouillon à corriger, pas une page blanche.",
+        "en": "A draft to correct, not a blank page."
+      },
+      "source": "https://developers.asana.com/docs/mcp-tools-reference",
+      "icon": "week"
+    }
+  },
   "axonaut-mcp": {
     "examples": [
       {
@@ -391,6 +423,38 @@
       "scene": "figma-spec"
     }
   },
+  "fireflies-mcp": {
+    "examples": [
+      {
+        "fr": "Qu'a dit Studio Martin sur le budget ?",
+        "en": "What did Studio Martin say about the budget?"
+      }
+    ],
+    "for": {
+      "fr": "Tu enregistres tes appels avec Fireflies et tu ne les relis jamais.",
+      "en": "You record your calls with Fireflies and never read them again."
+    },
+    "verdict": {
+      "fr": "Tu as des mois d'appels en réserve ? Branche Fireflies et pose une vraie question. Tu verras vite si l'archive sert.",
+      "en": "Do you have months of calls in store? Plug in Fireflies and ask a real question. You will soon see whether the archive is useful."
+    },
+    "situation": {
+      "title": {
+        "fr": "Avant de rappeler un client",
+        "en": "Before calling a client back"
+      },
+      "ask": {
+        "fr": "Relis mes échanges avec Studio Martin. Donne leurs demandes, leurs doutes et ce que j'ai promis.",
+        "en": "Go through my meetings with Studio Martin. Give me their requests, their doubts and what I promised."
+      },
+      "gain": {
+        "fr": "Tu arrives en sachant où ça coince.",
+        "en": "You arrive knowing where it hurts."
+      },
+      "source": "https://docs.fireflies.ai/mcp-tools/overview",
+      "icon": "meeting"
+    }
+  },
   "framer-mcp": {
     "examples": [
       {
@@ -647,6 +711,38 @@
         "en": "A report to review, not to build."
       },
       "source": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0",
+      "icon": "chart"
+    }
+  },
+  "microsoft-clarity-mcp": {
+    "examples": [
+      {
+        "fr": "Jusqu'où les visiteurs lisent-ils sur mobile ?",
+        "en": "How far do mobile visitors read?"
+      }
+    ],
+    "for": {
+      "fr": "Clarity tourne sur ton site et tu n'ouvres jamais les enregistrements.",
+      "en": "Clarity runs on your site and you never open the recordings."
+    },
+    "verdict": {
+      "fr": "Clarity est posé sur ton site et tu ne l'ouvres plus ? Installe le serveur et pose une seule question par semaine.",
+      "en": "Is Clarity on your site and you no longer open it? Install the server and ask just one question a week."
+    },
+    "situation": {
+      "title": {
+        "fr": "La page qui ne convertit pas",
+        "en": "The page that does not convert"
+      },
+      "ask": {
+        "fr": "Compare la profondeur de lecture de ma page Tarifs sur mobile et sur ordinateur, sur sept jours.",
+        "en": "Compare scroll depth on my Pricing page on mobile and desktop, over seven days."
+      },
+      "gain": {
+        "fr": "Tu sais où les gens s'arrêtent.",
+        "en": "You know where people stop."
+      },
+      "source": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server",
       "icon": "chart"
     }
   },
@@ -1134,6 +1230,38 @@
       },
       "source": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
       "icon": "meeting"
+    }
+  },
+  "typeform-mcp": {
+    "examples": [
+      {
+        "fr": "Crée un questionnaire de satisfaction en cinq questions.",
+        "en": "Create a five-question satisfaction survey."
+      }
+    ],
+    "for": {
+      "fr": "Tu lances souvent des formulaires et tu lis les réponses trop tard.",
+      "en": "You often launch forms and read the answers too late."
+    },
+    "verdict": {
+      "fr": "Tes réponses s'empilent sans être lues ? Branche Typeform et commence par une question sur un formulaire existant. La création viendra après.",
+      "en": "Are your answers piling up unread? Plug in Typeform and start with one question about an existing form. Creating can come later."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le retour après mission",
+        "en": "The post-project feedback"
+      },
+      "ask": {
+        "fr": "Crée un formulaire de cinq questions pour mes clients livrés ce mois-ci. Montre l'aperçu, ne publie pas.",
+        "en": "Create a five-question form for the clients I delivered to this month. Show the preview, do not publish."
+      },
+      "gain": {
+        "fr": "Un questionnaire à relire, déjà en place.",
+        "en": "A survey to review, already set up."
+      },
+      "source": "https://www.typeform.com/developers/mcp/tools/",
+      "icon": "form"
     }
   },
   "webflow-mcp": {

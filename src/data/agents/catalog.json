@@ -1452,6 +1452,364 @@
       "host_name": "Airtable"
     },
     {
+      "slug": "asana-mcp",
+      "name": "Asana MCP",
+      "publisher": "Asana",
+      "official": true,
+      "host_tool": "asana",
+      "category": "organization",
+      "summary": {
+        "fr": "Le serveur officiel d'Asana laisse ton assistant chercher, créer et mettre à jour des tâches et des projets. Il voit ce que ton compte voit. Il peut aussi supprimer une tâche.",
+        "en": "Asana's official server lets your assistant search, create and update tasks and projects. It sees what your account sees. It can also delete a task."
+      },
+      "card": {
+        "fr": "Le point projet, sans ouvrir dix onglets.",
+        "en": "The project update, without ten open tabs."
+      },
+      "meta_description": {
+        "fr": "Asana dans Claude ou ChatGPT : trouver les retards, créer un projet, écrire le point d'avancement. Ce qui part sans aperçu, et comment l'éviter.",
+        "en": "Asana in Claude or ChatGPT: find what is late, create a project, write the status update. What goes out with no preview, and how you can avoid it."
+      },
+      "examples": [
+        {
+          "fr": "Quelles tâches sont en retard chez nous ?",
+          "en": "Which of our tasks are overdue?"
+        },
+        {
+          "fr": "Prépare un projet « Salon de mars » à valider.",
+          "en": "Draft a “March trade show” project for me to approve."
+        },
+        {
+          "fr": "Où en est la refonte du site ?",
+          "en": "Where is the website redesign at?"
+        }
+      ],
+      "for": {
+        "fr": "Ton équipe vit dans Asana et tu écris les points d'avancement.",
+        "en": "Your team lives in Asana and you write the status updates."
+      },
+      "not_for": {
+        "fr": "Tu travailles seul avec une courte liste : Asana suffit sans assistant.",
+        "en": "You work alone with a short list: Asana is enough without an assistant."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Tes droits, pas plus",
+            "en": "Your rights, no more"
+          },
+          "icon": "account",
+          "fr": "L'assistant ne voit pas un projet qui t'est fermé dans Asana.",
+          "en": "The assistant cannot see a project that is closed to you in Asana."
+        },
+        {
+          "title": {
+            "fr": "Un seul espace à la fois",
+            "en": "One workspace at a time"
+          },
+          "icon": "limit",
+          "fr": "À la connexion, tu choisis un espace de travail. Les autres restent hors de portée.",
+          "en": "When connecting, you pick one workspace. The others stay out of reach."
+        },
+        {
+          "title": {
+            "fr": "Le blocage par l'équipe",
+            "en": "Blocking by the team"
+          },
+          "icon": "admin",
+          "fr": "Avec l'offre Enterprise+, un administrateur peut autoriser ou bloquer chaque assistant.",
+          "en": "On the Enterprise+ plan, an admin can allow or block each assistant."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "La page d'Asana ne cite pas d'offre minimale pour se connecter.",
+          "en": "Asana's page names no minimum plan for connecting."
+        },
+        "advanced": {
+          "fr": "La recherche détaillée de tâches demande un compte Asana payant.",
+          "en": "Detailed task search requires a paid Asana account."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Montre mes tâches non terminées.",
+            "en": "Show my incomplete tasks."
+          },
+          {
+            "fr": "Liste les projets actifs de mon équipe.",
+            "en": "List my team's active projects."
+          },
+          {
+            "fr": "Résume les derniers échanges sur cette tâche.",
+            "en": "Summarise the latest comments on this task."
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée une tâche « Test ToolTrim » qui m'est assignée, sans autre participant.",
+            "en": "Create a “ToolTrim test” task assigned to me, with nobody else on it."
+          },
+          "check": {
+            "fr": "Elle apparaît dans « Mes tâches ». Supprime-la ensuite dans Asana.",
+            "en": "It appears in “My tasks”. Delete it in Asana afterwards."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "« Client not found » ? Retire Asana de ton assistant, puis ajoute-le de nouveau.",
+          "en": "“Client not found”? Remove Asana from your assistant, then add it again."
+        },
+        {
+          "fr": "La connexion demande une autorisation ? Ton administrateur a bloqué l'application : envoie-lui la demande proposée.",
+          "en": "The sign-in asks for approval? Your admin blocked the app: send them the request offered."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.asana.com/v2/mcp. Connexion par OAuth.",
+          "en": "Server address: https://mcp.asana.com/v2/mcp. Sign-in by OAuth."
+        },
+        {
+          "fr": "Asana n'offre pas d'accès partiel : la connexion ouvre tous les outils disponibles.",
+          "en": "Asana offers no partial access: signing in opens every available tool."
+        },
+        {
+          "fr": "Certains assistants demandent un identifiant d'application créé chez Asana.",
+          "en": "Some assistants need an app ID created at Asana."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "unknown",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les tâches, les projets, les portefeuilles et les commentaires",
+          "en": "Read tasks, projects, portfolios and comments"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et modifier des tâches, publier un point d'avancement",
+          "en": "Create and edit tasks, post a status update"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer une tâche et ses sous-tâches",
+          "en": "Delete a task and its subtasks"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "voir les retards d'un projet",
+            "en": "see what is late in a project"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "assigner une tâche, commenter",
+            "en": "assign a task, comment"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "effacer une tâche en double",
+            "en": "delete a duplicate task"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "admin_controls"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre l'annuaire des connecteurs, cherche Asana et connecte ton compte.",
+            "en": "In Claude, open the connector directory, search for Asana and connect your account."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Dans ChatGPT, ouvre les plugins, cherche Asana et connecte ton compte.",
+            "en": "In ChatGPT, open the plugins, search for Asana and connect your account."
+          }
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.asana.com/v2/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "claude-code",
+        "Codex",
+        "cursor",
+        "vscode"
+      ],
+      "docs_url": "https://developers.asana.com/docs/using-asanas-mcp-server",
+      "sources": [
+        {
+          "label": "Asana — utiliser le serveur MCP",
+          "url": "https://developers.asana.com/docs/using-asanas-mcp-server"
+        },
+        {
+          "label": "Asana — liste des outils",
+          "url": "https://developers.asana.com/docs/mcp-tools-reference"
+        },
+        {
+          "label": "Claude — connecteur Asana",
+          "url": "https://claude.com/marketplace/plugins/asana-connector"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tu passes ton vendredi à écrire où en sont les projets ? Branche Asana et fais préparer le brouillon. Tu gardes la publication.",
+          "en": "Do you spend Fridays writing where projects stand? Plug in Asana and have the draft prepared. You keep the publishing.",
+          "source": "https://developers.asana.com/docs/mcp-tools-reference"
+        },
+        "intro": {
+          "fr": "Dans Asana, tout est à jour, sauf la tâche que tu cherches. Ici, tu poses la question à voix haute et tu obtiens la liste. Le connecteur, c'est le lien entre ton assistant et Asana. Il lit vite, mais il écrit vite aussi.",
+          "en": "In Asana, everything is up to date, except the task you are looking for. Here, you ask the question out loud and get the list. The connector is the link between your assistant and Asana. It reads fast, but it writes fast too."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Le point du vendredi",
+              "en": "The Friday update"
+            },
+            "ask": {
+              "fr": "Résume l'avancement du projet Refonte : fait, en retard, bloqué. Rédige le point, ne le publie pas.",
+              "en": "Summarise progress on the Redesign project: done, late, blocked. Write the update, do not post it."
+            },
+            "gain": {
+              "fr": "Un brouillon à corriger, pas une page blanche.",
+              "en": "A draft to correct, not a blank page."
+            },
+            "source": "https://developers.asana.com/docs/mcp-tools-reference",
+            "icon": "week"
+          },
+          {
+            "title": {
+              "fr": "Après la réunion",
+              "en": "After the meeting"
+            },
+            "ask": {
+              "fr": "Voici mes notes. Montre-moi les tâches que tu créerais, avec un responsable et une date, avant de les ajouter.",
+              "en": "Here are my notes. Show me the tasks you would create, with an owner and a date, before adding them."
+            },
+            "gain": {
+              "fr": "Chaque décision trouve son responsable.",
+              "en": "Every decision finds its owner."
+            },
+            "source": "https://developers.asana.com/docs/mcp-tools-reference",
+            "icon": "meeting"
+          },
+          {
+            "title": {
+              "fr": "Le nouveau projet",
+              "en": "The new project"
+            },
+            "ask": {
+              "fr": "Prépare un aperçu de projet pour le salon de mars, avec ses sections et ses tâches.",
+              "en": "Prepare a project preview for the March trade show, with its sections and tasks."
+            },
+            "gain": {
+              "fr": "Un plan à valider avant que l'équipe le voie.",
+              "en": "A plan to approve before the team sees it."
+            },
+            "source": "https://developers.asana.com/docs/mcp-tools-reference",
+            "icon": "task"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Demande un aperçu",
+              "en": "Ask for a preview"
+            },
+            "source": "https://developers.asana.com/docs/mcp-tools-reference",
+            "icon": "draft",
+            "fr": "Asana propose des outils d'aperçu pour une tâche ou un projet. Écris « montre-moi l'aperçu avant de créer ».",
+            "en": "Asana offers preview tools for a task or a project. Write “show me the preview before creating”."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Vingt tâches créées d'un coup ?",
+              "en": "Twenty tasks created at once?"
+            },
+            "fr": "L'outil de création groupée n'affiche ni aperçu ni demande d'accord.",
+            "en": "The bulk creation tool shows no preview and asks for no approval.",
+            "workaround": {
+              "fr": "Exige la liste dans la discussion, puis donne ton accord.",
+              "en": "Demand the list in the chat, then give your approval."
+            },
+            "source": "https://developers.asana.com/docs/mcp-tools-reference",
+            "community": false,
+            "icon": "confirm"
+          },
+          {
+            "title": {
+              "fr": "Des sous-tâches ont disparu ?",
+              "en": "Subtasks have gone?"
+            },
+            "fr": "Supprimer une tâche efface aussi ses sous-tâches, sauf celles rangées dans un autre projet.",
+            "en": "Deleting a task also removes its subtasks, except those filed in another project.",
+            "workaround": {
+              "fr": "Fais marquer la tâche comme terminée plutôt que supprimée.",
+              "en": "Have the task marked complete instead of deleted."
+            },
+            "source": "https://developers.asana.com/docs/mcp-tools-reference",
+            "community": false,
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Asana — liste des outils",
+            "url": "https://developers.asana.com/docs/mcp-tools-reference"
+          },
+          {
+            "label": "Asana — utiliser le serveur MCP",
+            "url": "https://developers.asana.com/docs/using-asanas-mcp-server"
+          }
+        ]
+      },
+      "host_name": "Asana"
+    },
+    {
       "slug": "axonaut-mcp",
       "name": "Axonaut MCP",
       "publisher": "Axonaut",
@@ -6196,6 +6554,346 @@
       "host_name": "Figma"
     },
     {
+      "slug": "fireflies-mcp",
+      "name": "Fireflies MCP",
+      "publisher": "Fireflies.ai",
+      "official": true,
+      "host_tool": "fireflies",
+      "category": "ai-general",
+      "summary": {
+        "fr": "Le serveur officiel de Fireflies laisse ton assistant fouiller tes réunions : résumés, actions, citations exactes. Il peut aussi partager une réunion ou changer qui peut la voir.",
+        "en": "Fireflies' official server lets your assistant search your meetings: summaries, action items, exact quotes. It can also share a meeting or change who can see it."
+      },
+      "card": {
+        "fr": "Tes réunions, enfin faciles à interroger.",
+        "en": "Your meetings, easy to question at last."
+      },
+      "meta_description": {
+        "fr": "Fireflies dans Claude ou ChatGPT : retrouver une phrase, lister les actions promises, préparer un rappel client. Et le réglage de partage à surveiller.",
+        "en": "Fireflies in Claude or ChatGPT: find a sentence, list the promised actions, prepare a client call. And the sharing setting to keep a close eye on."
+      },
+      "examples": [
+        {
+          "fr": "Qu'a dit Studio Martin sur le budget ?",
+          "en": "What did Studio Martin say about the budget?"
+        },
+        {
+          "fr": "Liste les actions promises cette semaine.",
+          "en": "List the actions promised this week."
+        },
+        {
+          "fr": "Résume mes trois derniers appels clients.",
+          "en": "Summarise my last three client calls."
+        }
+      ],
+      "for": {
+        "fr": "Tu enregistres tes appels avec Fireflies et tu ne les relis jamais.",
+        "en": "You record your calls with Fireflies and never read them again."
+      },
+      "not_for": {
+        "fr": "Tes réunions sont trop confidentielles pour passer par un assistant.",
+        "en": "Your meetings are too confidential to go through an assistant."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Des autorisations à la connexion",
+            "en": "Permissions at sign-in"
+          },
+          "icon": "read",
+          "fr": "L'écran de connexion liste les accès demandés. Décoche « Fred write » pour que Fred reste en lecture.",
+          "en": "The sign-in screen lists the access requested. Untick “Fred write” to keep Fred read-only."
+        },
+        {
+          "title": {
+            "fr": "Tes droits, pas plus",
+            "en": "Your rights, no more"
+          },
+          "icon": "account",
+          "fr": "Seul le propriétaire d'une réunion, ou un administrateur, peut la partager ou la renommer.",
+          "en": "Only a meeting's owner, or an admin, can share or rename it."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Il te faut un compte Fireflies actif. La page de prix ouvre les intégrations à toutes les offres.",
+          "en": "You need an active Fireflies account. The pricing page opens integrations to every plan."
+        },
+        "advanced": {
+          "fr": "La liste des outils change selon l'offre et l'assistant.",
+          "en": "The list of tools changes with the plan and the assistant."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Montre mes cinq dernières réunions.",
+            "en": "Show my last five meetings."
+          },
+          {
+            "fr": "Résume mon dernier appel.",
+            "en": "Summarise my last call."
+          },
+          {
+            "fr": "Quelles actions me reviennent ?",
+            "en": "Which actions are mine?"
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Renomme ma dernière réunion « Test ToolTrim ».",
+            "en": "Rename my last meeting “ToolTrim test”."
+          },
+          "check": {
+            "fr": "Le titre change dans Fireflies. Remets l'ancien ensuite.",
+            "en": "The title changes in Fireflies. Put the old one back afterwards."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Une erreur 405 ou 410 ? Ton assistant utilise l'ancien mode de connexion, retiré par Fireflies.",
+          "en": "A 405 or 410 error? Your assistant uses the old connection mode, retired by Fireflies."
+        },
+        {
+          "fr": "Les outils de Fred manquent ? Déconnecte Fireflies, puis reconnecte-le.",
+          "en": "Fred's tools are missing? Disconnect Fireflies, then connect it again."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://api.fireflies.ai/mcp. Connexion par OAuth, ou par clé d'API.",
+          "en": "Server address: https://api.fireflies.ai/mcp. Sign-in by OAuth, or with an API key."
+        },
+        {
+          "fr": "Le serveur accepte seulement le mode Streamable HTTP.",
+          "en": "The server only accepts Streamable HTTP."
+        },
+        {
+          "fr": "La liste publiée ne contient aucun outil pour supprimer une réunion.",
+          "en": "The published list has no tool for deleting a meeting."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth",
+        "key"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les transcriptions, les résumés et les statistiques",
+          "en": "Read transcripts, summaries and statistics"
+        },
+        {
+          "kind": "write",
+          "fr": "Partager, renommer et ranger une réunion ; créer un extrait",
+          "en": "Share, rename and file a meeting; create a clip"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "retrouver ce qu'un client a demandé",
+            "en": "find what a client asked for"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "ouvrir une réunion à une adresse e-mail",
+            "en": "open a meeting to an email address"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "no_delete"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre l'annuaire des connecteurs, cherche Fireflies et connecte ton compte.",
+            "en": "In Claude, open the connector directory, search for Fireflies and connect your account."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "url",
+          "value": "https://api.fireflies.ai/mcp"
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude mcp add --transport http fireflies https://api.fireflies.ai/mcp"
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://api.fireflies.ai/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "claude-code",
+        "cursor",
+        "vscode",
+        "Devin"
+      ],
+      "docs_url": "https://docs.fireflies.ai/getting-started/mcp-configuration",
+      "sources": [
+        {
+          "label": "Fireflies — configurer le serveur MCP",
+          "url": "https://docs.fireflies.ai/getting-started/mcp-configuration"
+        },
+        {
+          "label": "Fireflies — liste des outils",
+          "url": "https://docs.fireflies.ai/mcp-tools/overview"
+        },
+        {
+          "label": "Fireflies — guide des connecteurs",
+          "url": "https://guide.fireflies.ai/articles/8272956938-learn-about-the-fireflies-mcp-server"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tu as des mois d'appels en réserve ? Branche Fireflies et pose une vraie question. Tu verras vite si l'archive sert.",
+          "en": "Do you have months of calls in store? Plug in Fireflies and ask a real question. You will soon see whether the archive is useful.",
+          "source": "https://docs.fireflies.ai/mcp-tools/overview"
+        },
+        "intro": {
+          "fr": "Tout est enregistré, donc personne n'a rien retenu. Ici, tu demandes ce que le client a vraiment dit, avec ses mots. Le connecteur, c'est le lien entre ton assistant et Fireflies. Il retrouve la phrase, pas l'intention.",
+          "en": "Everything is recorded, so nobody remembers a thing. Here, you ask what the client really said, in their own words. The connector is the link between your assistant and Fireflies. It finds the sentence, not the intent."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Avant de rappeler un client",
+              "en": "Before calling a client back"
+            },
+            "ask": {
+              "fr": "Relis mes échanges avec Studio Martin. Donne leurs demandes, leurs doutes et ce que j'ai promis.",
+              "en": "Go through my meetings with Studio Martin. Give me their requests, their doubts and what I promised."
+            },
+            "gain": {
+              "fr": "Tu arrives en sachant où ça coince.",
+              "en": "You arrive knowing where it hurts."
+            },
+            "source": "https://docs.fireflies.ai/mcp-tools/overview",
+            "icon": "meeting"
+          },
+          {
+            "title": {
+              "fr": "Le devis à écrire",
+              "en": "The quote to write"
+            },
+            "ask": {
+              "fr": "Dans l'appel de mardi, relève tout ce qui touche au périmètre, avec la minute de chaque phrase.",
+              "en": "In Tuesday's call, pick out everything about scope, with the minute of each sentence."
+            },
+            "gain": {
+              "fr": "Un devis fondé sur des mots, pas sur un souvenir.",
+              "en": "A quote built on words, not on a memory."
+            },
+            "source": "https://docs.fireflies.ai/mcp-tools/overview",
+            "icon": "doc"
+          },
+          {
+            "title": {
+              "fr": "Le bilan des retours",
+              "en": "The feedback review"
+            },
+            "ask": {
+              "fr": "Compare mes appels clients du mois. Quelles critiques reviennent, et chez qui ?",
+              "en": "Compare this month's client calls. Which criticisms come back, and from whom?"
+            },
+            "gain": {
+              "fr": "Les vrais sujets, triés par fréquence.",
+              "en": "The real issues, sorted by frequency."
+            },
+            "source": "https://guide.fireflies.ai/articles/8272956938-learn-about-the-fireflies-mcp-server",
+            "icon": "feedback"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Demande la citation et la minute",
+              "en": "Ask for the quote and the minute"
+            },
+            "source": "https://docs.fireflies.ai/mcp-tools/overview",
+            "icon": "brief",
+            "fr": "Chaque phrase est horodatée. Exige le repère, puis réécoute le passage avant de citer un client.",
+            "en": "Every sentence is timestamped. Ask for the marker, then listen again before quoting a client."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Une réunion devient publique ?",
+              "en": "A meeting turns public?"
+            },
+            "fr": "L'assistant peut régler une réunion sur « lien » : toute personne qui l'a peut lire.",
+            "en": "The assistant can set a meeting to “link”: anyone who has it can read.",
+            "workaround": {
+              "fr": "Refuse les changements d'accès dans la discussion et fais-les dans Fireflies.",
+              "en": "Refuse access changes in the chat and make them in Fireflies."
+            },
+            "source": "https://docs.fireflies.ai/mcp-tools/overview",
+            "community": false,
+            "icon": "guest"
+          },
+          {
+            "title": {
+              "fr": "Tes appels sortent de Fireflies ?",
+              "en": "Your calls leave Fireflies?"
+            },
+            "fr": "Ce que l'assistant lit suit ensuite les règles de Claude ou de ChatGPT, pas celles de Fireflies.",
+            "en": "What the assistant reads then follows Claude's or ChatGPT's rules, not Fireflies'.",
+            "workaround": {
+              "fr": "Vérifie le réglage d'entraînement de ton assistant avant de le brancher.",
+              "en": "Check your assistant's training setting before you connect it."
+            },
+            "source": "https://guide.fireflies.ai/articles/8272956938-learn-about-the-fireflies-mcp-server",
+            "community": false,
+            "icon": "settings"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Fireflies — liste des outils",
+            "url": "https://docs.fireflies.ai/mcp-tools/overview"
+          },
+          {
+            "label": "Fireflies — guide des connecteurs",
+            "url": "https://guide.fireflies.ai/articles/8272956938-learn-about-the-fireflies-mcp-server"
+          }
+        ]
+      },
+      "host_name": "Fireflies"
+    },
+    {
       "slug": "framer-mcp",
       "name": "Framer MCP",
       "publisher": "Framer",
@@ -9501,6 +10199,335 @@
         ]
       },
       "host_name": "Metricool"
+    },
+    {
+      "slug": "microsoft-clarity-mcp",
+      "name": "Microsoft Clarity MCP",
+      "publisher": "Microsoft",
+      "official": true,
+      "host_tool": "microsoft-clarity",
+      "category": "analytics",
+      "summary": {
+        "fr": "Le serveur officiel de Clarity laisse ton assistant interroger les visites de ton site et retrouver les bons enregistrements. Il s'installe sur ton ordinateur, dans Claude pour ordinateur ou VS Code. La page officielle ne cite pas ChatGPT.",
+        "en": "Clarity's official server lets your assistant question your site's visits and find the right recordings. It installs on your computer, in Claude for desktop or VS Code. The official page does not mention ChatGPT."
+      },
+      "card": {
+        "fr": "Où tes visiteurs décrochent, en une question.",
+        "en": "Where visitors drop off, in one question."
+      },
+      "meta_description": {
+        "fr": "Microsoft Clarity dans Claude : les pages qui perdent tes visiteurs, les visites à regarder, les erreurs sur mobile. Et ce que l'installation demande.",
+        "en": "Microsoft Clarity in Claude: the pages that lose your visitors, the recordings to watch, the errors on mobile. And what the installation asks from you."
+      },
+      "examples": [
+        {
+          "fr": "Jusqu'où les visiteurs lisent-ils sur mobile ?",
+          "en": "How far do mobile visitors read?"
+        },
+        {
+          "fr": "Trouve les visites avec une erreur JavaScript.",
+          "en": "Find the visits with a JavaScript error."
+        },
+        {
+          "fr": "Quels navigateurs utilisent mes visiteurs ?",
+          "en": "Which browsers do my visitors use?"
+        }
+      ],
+      "for": {
+        "fr": "Clarity tourne sur ton site et tu n'ouvres jamais les enregistrements.",
+        "en": "Clarity runs on your site and you never open the recordings."
+      },
+      "not_for": {
+        "fr": "Tu travailles dans le navigateur, sans application installée sur ton ordinateur.",
+        "en": "You work in the browser, with no app installed on your computer."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Tes projets seulement",
+            "en": "Your projects only"
+          },
+          "icon": "account",
+          "fr": "Il faut être administrateur ou membre d'un projet Clarity pour l'interroger.",
+          "en": "You must be an admin or member of a Clarity project to question it."
+        },
+        {
+          "title": {
+            "fr": "Une confirmation avant d'effacer",
+            "en": "A confirmation before deleting"
+          },
+          "icon": "confirm",
+          "fr": "Supprimer un sujet suivi demande d'abord ta confirmation.",
+          "en": "Deleting a tracked topic asks for your confirmation first."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Il te faut un compte Clarity relié à au moins un projet.",
+          "en": "You need a Clarity account linked to at least one project."
+        },
+        "advanced": {
+          "fr": "Les citations par les IA demandent un domaine vérifié. Le suivi des robots demande un CDN relié à Clarity.",
+          "en": "AI citations require a verified domain. Bot tracking requires a CDN linked to Clarity."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Combien de visites ces trois derniers jours ?",
+            "en": "How many visits in the last three days?"
+          },
+          {
+            "fr": "Compare mobile et ordinateur.",
+            "en": "Compare mobile and desktop."
+          },
+          {
+            "fr": "Montre les dernières visites sur mobile.",
+            "en": "Show the latest mobile visits."
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Quels sujets sont suivis dans Topic Insights ? Ne crée rien.",
+            "en": "Which topics are tracked in Topic Insights? Create nothing."
+          },
+          "check": {
+            "fr": "La liste s'affiche dans la discussion. Rien ne change dans Clarity.",
+            "en": "The list appears in the chat. Nothing changes in Clarity."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Le serveur ne démarre pas ? Vérifie que Node.js est installé, puis relance ton assistant.",
+          "en": "The server will not start? Check that Node.js is installed, then restart your assistant."
+        },
+        {
+          "fr": "La page de connexion ne s'ouvre pas ? Ouvre le lien donné dans la discussion.",
+          "en": "The sign-in page does not open? Open the link given in the chat."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Le serveur tourne sur ton ordinateur et demande Node.js 16 ou plus récent.",
+          "en": "The server runs on your computer and needs Node.js 16 or newer."
+        },
+        {
+          "fr": "La connexion par jeton d'export est en cours d'abandon. Passe à la connexion avec ton compte.",
+          "en": "Signing in with an export token is being phased out. Switch to signing in with your account."
+        },
+        {
+          "fr": "Le code du serveur est public, sous licence MIT.",
+          "en": "The server's code is public, under the MIT licence."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "local",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les visites, les enregistrements et les citations par les IA",
+          "en": "Read visits, recordings and AI citations"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer ou relancer un sujet suivi dans Topic Insights",
+          "en": "Create or rerun a tracked topic in Topic Insights"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer un sujet suivi",
+          "en": "Delete a tracked topic"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "comparer la lecture sur mobile et ordinateur",
+            "en": "compare reading on mobile and desktop"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "lancer un rapport sur un sujet",
+            "en": "run a report on a topic"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "retirer un sujet et son rapport",
+            "en": "remove a topic and its report"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "local"
+        },
+        {
+          "assistant": "other",
+          "how": "local"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude pour ordinateur, ouvre les réglages, puis Connectors. Cherche Microsoft Clarity et installe-le.",
+            "en": "In Claude for desktop, open the settings, then Connectors. Search for Microsoft Clarity and install it."
+          }
+        },
+        {
+          "client": "any",
+          "type": "config",
+          "value": "{\"mcpServers\":{\"microsoft-clarity\":{\"command\":\"npx\",\"args\":[\"-y\",\"--prefer-online\",\"@microsoft/clarity-mcp-server@latest\"]}}}"
+        }
+      ],
+      "clients": [
+        "claude",
+        "vscode"
+      ],
+      "docs_url": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server",
+      "sources": [
+        {
+          "label": "Microsoft — serveur MCP de Clarity",
+          "url": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server"
+        },
+        {
+          "label": "Microsoft — code du serveur",
+          "url": "https://github.com/microsoft/clarity-mcp-server"
+        },
+        {
+          "label": "Claude — extension Clarity",
+          "url": "https://claude.com/marketplace/plugins/microsoft-clarity"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Clarity est posé sur ton site et tu ne l'ouvres plus ? Installe le serveur et pose une seule question par semaine.",
+          "en": "Is Clarity on your site and you no longer open it? Install the server and ask just one question a week.",
+          "source": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server"
+        },
+        "intro": {
+          "fr": "Regarder des visites enregistrées, c'est comme les vidéos de vacances : passionnant deux minutes. Ici, tu demandes lesquelles valent le détour. Le connecteur, c'est le lien entre ton assistant et Clarity. Il choisit les visites, tu regardes les bonnes.",
+          "en": "Watching recorded visits is like holiday videos: gripping for two minutes. Here, you ask which ones are worth it. The connector is the link between your assistant and Clarity. It picks the visits, you watch the right ones."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "La page qui ne convertit pas",
+              "en": "The page that does not convert"
+            },
+            "ask": {
+              "fr": "Compare la profondeur de lecture de ma page Tarifs sur mobile et sur ordinateur, sur sept jours.",
+              "en": "Compare scroll depth on my Pricing page on mobile and desktop, over seven days."
+            },
+            "gain": {
+              "fr": "Tu sais où les gens s'arrêtent.",
+              "en": "You know where people stop."
+            },
+            "source": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server",
+            "icon": "chart"
+          },
+          {
+            "title": {
+              "fr": "Le bug qu'on te signale",
+              "en": "The bug someone reports"
+            },
+            "ask": {
+              "fr": "Trouve les visites récentes avec une erreur JavaScript sur la page Contact.",
+              "en": "Find the recent visits with a JavaScript error on the Contact page."
+            },
+            "gain": {
+              "fr": "Tu vois le problème au lieu de le deviner.",
+              "en": "You see the problem instead of guessing it."
+            },
+            "source": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server",
+            "icon": "web"
+          },
+          {
+            "title": {
+              "fr": "Les IA te citent-elles ?",
+              "en": "Do AIs cite you?"
+            },
+            "ask": {
+              "fr": "Quelles pages de mon site sont citées par les IA ce mois-ci, et pour quelles questions ?",
+              "en": "Which pages of my site do AIs cite this month, and for which questions?"
+            },
+            "gain": {
+              "fr": "Tu découvres les pages qui parlent pour toi.",
+              "en": "You discover the pages that speak for you."
+            },
+            "source": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server",
+            "icon": "search"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Donne toujours une période",
+              "en": "Always give a period"
+            },
+            "source": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server",
+            "icon": "refine",
+            "fr": "Précise les dates et l'appareil. Sinon, l'assistant choisit à ta place.",
+            "en": "State the dates and the device. Otherwise, the assistant chooses for you."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Des chiffres vieux de plusieurs jours ?",
+              "en": "Figures several days old?"
+            },
+            "fr": "Un service débranché peut encore renvoyer d'anciennes données sur les robots.",
+            "en": "A disconnected service can still return old bot data.",
+            "workaround": {
+              "fr": "Demande la date des dernières données avant de conclure.",
+              "en": "Ask for the date of the latest data before concluding."
+            },
+            "source": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server",
+            "community": false,
+            "icon": "slow"
+          },
+          {
+            "title": {
+              "fr": "Un rapport vide ?",
+              "en": "An empty report?"
+            },
+            "fr": "Un rapport de sujet peut être terminé alors que ses chiffres se chargent encore.",
+            "en": "A topic report can be finished while its figures are still loading.",
+            "workaround": {
+              "fr": "Attends que l'assistant confirme que les données sont prêtes.",
+              "en": "Wait for the assistant to confirm the data is ready."
+            },
+            "source": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server",
+            "community": false,
+            "icon": "session"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Microsoft — serveur MCP de Clarity",
+            "url": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server"
+          }
+        ]
+      },
+      "host_name": "Microsoft Clarity"
     },
     {
       "slug": "miro-mcp",
@@ -16806,6 +17833,349 @@
       },
       "host_name": "Trello",
       "og_image": "/og-screenshots/trello.jpg"
+    },
+    {
+      "slug": "typeform-mcp",
+      "name": "Typeform MCP",
+      "publisher": "Typeform",
+      "official": true,
+      "host_tool": "typeform",
+      "category": "email-productivity",
+      "summary": {
+        "fr": "Le serveur officiel de Typeform laisse ton assistant construire un formulaire, le publier et analyser les réponses. Il gère aussi les contacts et les e-mails automatiques. Une fonction hors de ton offre est refusée au moment de l'utiliser.",
+        "en": "Typeform's official server lets your assistant build a form, publish it and analyse the answers. It also handles contacts and automatic emails. A feature outside your plan is refused when you use it."
+      },
+      "card": {
+        "fr": "Le questionnaire écrit, puis dépouillé.",
+        "en": "The survey written, then analysed."
+      },
+      "meta_description": {
+        "fr": "Typeform dans Claude ou ChatGPT : un formulaire monté en discutant, des réponses résumées, un score suivi. Et le geste qui touche tes pages en ligne.",
+        "en": "Typeform in Claude or ChatGPT: a form built by chatting, answers summed up, a score tracked. And the one action that changes your live forms at once."
+      },
+      "examples": [
+        {
+          "fr": "Crée un questionnaire de satisfaction en cinq questions.",
+          "en": "Create a five-question satisfaction survey."
+        },
+        {
+          "fr": "Que répondent les clients mécontents ?",
+          "en": "What do unhappy clients answer?"
+        },
+        {
+          "fr": "Montre l'aperçu de mon formulaire de contact.",
+          "en": "Show the preview of my contact form."
+        }
+      ],
+      "for": {
+        "fr": "Tu lances souvent des formulaires et tu lis les réponses trop tard.",
+        "en": "You often launch forms and read the answers too late."
+      },
+      "not_for": {
+        "fr": "Ton seul formulaire tourne depuis des mois et tu n'y touches plus.",
+        "en": "Your only form has run for months and you never touch it."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Un brouillon d'abord",
+            "en": "A draft first"
+          },
+          "icon": "confirm",
+          "fr": "Les changements d'un formulaire vont dans un brouillon. La publication est une étape à part.",
+          "en": "Changes to a form go into a draft. Publishing is a separate step."
+        },
+        {
+          "title": {
+            "fr": "Un aperçu sans risque",
+            "en": "A safe preview"
+          },
+          "icon": "read",
+          "fr": "L'assistant peut afficher le formulaire comme tes clients le verront, sans enregistrer de réponse.",
+          "en": "The assistant can show the form as your clients will see it, without recording an answer."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Les outils sont les mêmes pour tous les comptes.",
+          "en": "The tools are the same for every account."
+        },
+        "advanced": {
+          "fr": "Une fonction payante, comme cacher la marque Typeform, est refusée si ton offre ne la comprend pas.",
+          "en": "A paid feature, such as hiding Typeform's branding, is refused if your plan does not include it."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Liste mes formulaires.",
+            "en": "List my forms."
+          },
+          {
+            "fr": "Combien de réponses cette semaine ?",
+            "en": "How many answers this week?"
+          },
+          {
+            "fr": "Quelle question fait décrocher ?",
+            "en": "Which question makes people leave?"
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée un formulaire « Test ToolTrim » avec une question, sans le publier.",
+            "en": "Create a “ToolTrim test” form with one question, without publishing it."
+          },
+          "check": {
+            "fr": "Il apparaît en brouillon dans Typeform. Supprime-le ensuite.",
+            "en": "It appears as a draft in Typeform. Delete it afterwards."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Une erreur « Payment required » ? Ton offre ne comprend pas la fonction demandée.",
+          "en": "A “Payment required” error? Your plan does not include the feature requested."
+        },
+        {
+          "fr": "La connexion échoue tout de suite ? Ton assistant utilise SSE, un mode que Typeform n'accepte pas.",
+          "en": "The connection fails at once? Your assistant uses SSE, a mode Typeform does not accept."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://api.typeform.com/mcp. Connexion par OAuth.",
+          "en": "Server address: https://api.typeform.com/mcp. Sign-in by OAuth."
+        },
+        {
+          "fr": "Un compte hébergé en Europe utilise une autre adresse, donnée dans la documentation.",
+          "en": "An account hosted in Europe uses another address, given in the documentation."
+        },
+        {
+          "fr": "Relier Slack ou HubSpot à une automatisation se termine dans Typeform, pas dans la discussion.",
+          "en": "Linking Slack or HubSpot to an automation is finished in Typeform, not in the chat."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les formulaires, les réponses et les statistiques",
+          "en": "Read forms, answers and statistics"
+        },
+        {
+          "kind": "write",
+          "fr": "Construire et publier un formulaire, une page ou une automatisation",
+          "en": "Build and publish a form, a page or an automation"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer un formulaire ou une page",
+          "en": "Delete a form or a page"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "lire les réponses d'un client",
+            "en": "read a client's answers"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "ajouter une question, mettre en ligne",
+            "en": "add a question, go live"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "effacer un formulaire",
+            "en": "delete a form"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre l'annuaire des connecteurs, cherche Typeform et connecte ton compte.",
+            "en": "In Claude, open the connector directory, search for Typeform and connect your account."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Dans ChatGPT, ouvre les plugins, cherche Typeform et connecte ton compte.",
+            "en": "In ChatGPT, open the plugins, search for Typeform and connect your account."
+          }
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://api.typeform.com/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt"
+      ],
+      "docs_url": "https://www.typeform.com/developers/mcp/",
+      "sources": [
+        {
+          "label": "Typeform — serveur MCP",
+          "url": "https://www.typeform.com/developers/mcp/"
+        },
+        {
+          "label": "Typeform — liste des outils",
+          "url": "https://www.typeform.com/developers/mcp/tools/"
+        },
+        {
+          "label": "Typeform — offres et accès",
+          "url": "https://www.typeform.com/developers/mcp/plans/"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tes réponses s'empilent sans être lues ? Branche Typeform et commence par une question sur un formulaire existant. La création viendra après.",
+          "en": "Are your answers piling up unread? Plug in Typeform and start with one question about an existing form. Creating can come later.",
+          "source": "https://www.typeform.com/developers/mcp/tools/"
+        },
+        "intro": {
+          "fr": "Le formulaire a pris une heure. Les réponses attendent depuis un mois. Ici, tu demandes ce qu'elles disent, et ton assistant fait le tri. Le connecteur, c'est le lien entre ton assistant et Typeform. Relis quelques réponses toi-même : une moyenne ne raconte pas tout.",
+          "en": "The form took an hour. The answers have been waiting for a month. Here, you ask what they say, and your assistant sorts them. The connector is the link between your assistant and Typeform. Read a few answers yourself: an average does not tell the whole story."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Le retour après mission",
+              "en": "The post-project feedback"
+            },
+            "ask": {
+              "fr": "Crée un formulaire de cinq questions pour mes clients livrés ce mois-ci. Montre l'aperçu, ne publie pas.",
+              "en": "Create a five-question form for the clients I delivered to this month. Show the preview, do not publish."
+            },
+            "gain": {
+              "fr": "Un questionnaire à relire, déjà en place.",
+              "en": "A survey to review, already set up."
+            },
+            "source": "https://www.typeform.com/developers/mcp/tools/",
+            "icon": "form"
+          },
+          {
+            "title": {
+              "fr": "Les réponses à trier",
+              "en": "The answers to sort"
+            },
+            "ask": {
+              "fr": "Regroupe les réponses libres de mon enquête par sujet, avec une citation pour chacun.",
+              "en": "Group the open answers in my survey by topic, with one quote for each."
+            },
+            "gain": {
+              "fr": "Les vrais motifs, avec leurs mots.",
+              "en": "The real reasons, in their words."
+            },
+            "source": "https://www.typeform.com/developers/mcp/tools/",
+            "icon": "feedback"
+          },
+          {
+            "title": {
+              "fr": "La demande de devis",
+              "en": "The quote request"
+            },
+            "ask": {
+              "fr": "Compare les demandes de devis reçues ce trimestre : budget, délai, type de projet.",
+              "en": "Compare the quote requests received this quarter: budget, deadline, type of project."
+            },
+            "gain": {
+              "fr": "Tu sais quels clients viennent vers toi.",
+              "en": "You know which clients come to you."
+            },
+            "source": "https://www.typeform.com/developers/mcp/tools/",
+            "icon": "chart"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Compte avant de lire",
+              "en": "Count before reading"
+            },
+            "source": "https://www.typeform.com/developers/mcp/tools/",
+            "icon": "refine",
+            "fr": "Pour une moyenne ou un classement, demande les statistiques. Lire chaque réponse prend plus de temps.",
+            "en": "For an average or a ranking, ask for the statistics. Reading every answer takes longer."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Tous tes formulaires changent de couleur ?",
+              "en": "All your forms change colour?"
+            },
+            "fr": "Modifier un thème agit tout de suite sur chaque formulaire en ligne qui l'utilise.",
+            "en": "Editing a theme acts at once on every live form that uses it.",
+            "workaround": {
+              "fr": "Fais dupliquer le thème, puis modifie la copie.",
+              "en": "Have the theme duplicated, then edit the copy."
+            },
+            "source": "https://www.typeform.com/developers/mcp/tools/",
+            "community": false,
+            "icon": "brand"
+          },
+          {
+            "title": {
+              "fr": "Une page supprimée par erreur ?",
+              "en": "A page deleted by mistake?"
+            },
+            "fr": "L'assistant peut supprimer une page Typeform, mais il n'a aucun outil pour la restaurer.",
+            "en": "The assistant can delete a Typeform page, but it has no tool to restore it.",
+            "workaround": {
+              "fr": "Garde les suppressions pour toi, dans Typeform.",
+              "en": "Keep deletions for yourself, in Typeform."
+            },
+            "source": "https://www.typeform.com/developers/mcp/tools/",
+            "community": false,
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Typeform — liste des outils",
+            "url": "https://www.typeform.com/developers/mcp/tools/"
+          },
+          {
+            "label": "Typeform — offres et accès",
+            "url": "https://www.typeform.com/developers/mcp/plans/"
+          }
+        ]
+      },
+      "host_name": "Typeform"
     },
     {
       "slug": "webflow-mcp",

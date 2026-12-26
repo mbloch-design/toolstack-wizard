@@ -1,0 +1,339 @@
+{
+  "slug": "fireflies-mcp",
+  "name": "Fireflies MCP",
+  "publisher": "Fireflies.ai",
+  "official": true,
+  "host_tool": "fireflies",
+  "category": "ai-general",
+  "summary": {
+    "fr": "Le serveur officiel de Fireflies laisse ton assistant fouiller tes réunions : résumés, actions, citations exactes. Il peut aussi partager une réunion ou changer qui peut la voir.",
+    "en": "Fireflies' official server lets your assistant search your meetings: summaries, action items, exact quotes. It can also share a meeting or change who can see it."
+  },
+  "card": {
+    "fr": "Tes réunions, enfin faciles à interroger.",
+    "en": "Your meetings, easy to question at last."
+  },
+  "meta_description": {
+    "fr": "Fireflies dans Claude ou ChatGPT : retrouver une phrase, lister les actions promises, préparer un rappel client. Et le réglage de partage à surveiller.",
+    "en": "Fireflies in Claude or ChatGPT: find a sentence, list the promised actions, prepare a client call. And the sharing setting to keep a close eye on."
+  },
+  "examples": [
+    {
+      "fr": "Qu'a dit Studio Martin sur le budget ?",
+      "en": "What did Studio Martin say about the budget?"
+    },
+    {
+      "fr": "Liste les actions promises cette semaine.",
+      "en": "List the actions promised this week."
+    },
+    {
+      "fr": "Résume mes trois derniers appels clients.",
+      "en": "Summarise my last three client calls."
+    }
+  ],
+  "for": {
+    "fr": "Tu enregistres tes appels avec Fireflies et tu ne les relis jamais.",
+    "en": "You record your calls with Fireflies and never read them again."
+  },
+  "not_for": {
+    "fr": "Tes réunions sont trop confidentielles pour passer par un assistant.",
+    "en": "Your meetings are too confidential to go through an assistant."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Des autorisations à la connexion",
+        "en": "Permissions at sign-in"
+      },
+      "icon": "read",
+      "fr": "L'écran de connexion liste les accès demandés. Décoche « Fred write » pour que Fred reste en lecture.",
+      "en": "The sign-in screen lists the access requested. Untick “Fred write” to keep Fred read-only."
+    },
+    {
+      "title": {
+        "fr": "Tes droits, pas plus",
+        "en": "Your rights, no more"
+      },
+      "icon": "account",
+      "fr": "Seul le propriétaire d'une réunion, ou un administrateur, peut la partager ou la renommer.",
+      "en": "Only a meeting's owner, or an admin, can share or rename it."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Il te faut un compte Fireflies actif. La page de prix ouvre les intégrations à toutes les offres.",
+      "en": "You need an active Fireflies account. The pricing page opens integrations to every plan."
+    },
+    "advanced": {
+      "fr": "La liste des outils change selon l'offre et l'assistant.",
+      "en": "The list of tools changes with the plan and the assistant."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Montre mes cinq dernières réunions.",
+        "en": "Show my last five meetings."
+      },
+      {
+        "fr": "Résume mon dernier appel.",
+        "en": "Summarise my last call."
+      },
+      {
+        "fr": "Quelles actions me reviennent ?",
+        "en": "Which actions are mine?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Renomme ma dernière réunion « Test ToolTrim ».",
+        "en": "Rename my last meeting “ToolTrim test”."
+      },
+      "check": {
+        "fr": "Le titre change dans Fireflies. Remets l'ancien ensuite.",
+        "en": "The title changes in Fireflies. Put the old one back afterwards."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Une erreur 405 ou 410 ? Ton assistant utilise l'ancien mode de connexion, retiré par Fireflies.",
+      "en": "A 405 or 410 error? Your assistant uses the old connection mode, retired by Fireflies."
+    },
+    {
+      "fr": "Les outils de Fred manquent ? Déconnecte Fireflies, puis reconnecte-le.",
+      "en": "Fred's tools are missing? Disconnect Fireflies, then connect it again."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://api.fireflies.ai/mcp. Connexion par OAuth, ou par clé d'API.",
+      "en": "Server address: https://api.fireflies.ai/mcp. Sign-in by OAuth, or with an API key."
+    },
+    {
+      "fr": "Le serveur accepte seulement le mode Streamable HTTP.",
+      "en": "The server only accepts Streamable HTTP."
+    },
+    {
+      "fr": "La liste publiée ne contient aucun outil pour supprimer une réunion.",
+      "en": "The published list has no tool for deleting a meeting."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth",
+    "key"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire les transcriptions, les résumés et les statistiques",
+      "en": "Read transcripts, summaries and statistics"
+    },
+    {
+      "kind": "write",
+      "fr": "Partager, renommer et ranger une réunion ; créer un extrait",
+      "en": "Share, rename and file a meeting; create a clip"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "retrouver ce qu'un client a demandé",
+        "en": "find what a client asked for"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "ouvrir une réunion à une adresse e-mail",
+        "en": "open a meeting to an email address"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "url"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "no_delete"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre l'annuaire des connecteurs, cherche Fireflies et connecte ton compte.",
+        "en": "In Claude, open the connector directory, search for Fireflies and connect your account."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "url",
+      "value": "https://api.fireflies.ai/mcp"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude mcp add --transport http fireflies https://api.fireflies.ai/mcp"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://api.fireflies.ai/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "claude-code",
+    "cursor",
+    "vscode",
+    "Devin"
+  ],
+  "docs_url": "https://docs.fireflies.ai/getting-started/mcp-configuration",
+  "sources": [
+    {
+      "label": "Fireflies — configurer le serveur MCP",
+      "url": "https://docs.fireflies.ai/getting-started/mcp-configuration"
+    },
+    {
+      "label": "Fireflies — liste des outils",
+      "url": "https://docs.fireflies.ai/mcp-tools/overview"
+    },
+    {
+      "label": "Fireflies — guide des connecteurs",
+      "url": "https://guide.fireflies.ai/articles/8272956938-learn-about-the-fireflies-mcp-server"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tu as des mois d'appels en réserve ? Branche Fireflies et pose une vraie question. Tu verras vite si l'archive sert.",
+      "en": "Do you have months of calls in store? Plug in Fireflies and ask a real question. You will soon see whether the archive is useful.",
+      "source": "https://docs.fireflies.ai/mcp-tools/overview"
+    },
+    "intro": {
+      "fr": "Tout est enregistré, donc personne n'a rien retenu. Ici, tu demandes ce que le client a vraiment dit, avec ses mots. Le connecteur, c'est le lien entre ton assistant et Fireflies. Il retrouve la phrase, pas l'intention.",
+      "en": "Everything is recorded, so nobody remembers a thing. Here, you ask what the client really said, in their own words. The connector is the link between your assistant and Fireflies. It finds the sentence, not the intent."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Avant de rappeler un client",
+          "en": "Before calling a client back"
+        },
+        "ask": {
+          "fr": "Relis mes échanges avec Studio Martin. Donne leurs demandes, leurs doutes et ce que j'ai promis.",
+          "en": "Go through my meetings with Studio Martin. Give me their requests, their doubts and what I promised."
+        },
+        "gain": {
+          "fr": "Tu arrives en sachant où ça coince.",
+          "en": "You arrive knowing where it hurts."
+        },
+        "source": "https://docs.fireflies.ai/mcp-tools/overview",
+        "icon": "meeting"
+      },
+      {
+        "title": {
+          "fr": "Le devis à écrire",
+          "en": "The quote to write"
+        },
+        "ask": {
+          "fr": "Dans l'appel de mardi, relève tout ce qui touche au périmètre, avec la minute de chaque phrase.",
+          "en": "In Tuesday's call, pick out everything about scope, with the minute of each sentence."
+        },
+        "gain": {
+          "fr": "Un devis fondé sur des mots, pas sur un souvenir.",
+          "en": "A quote built on words, not on a memory."
+        },
+        "source": "https://docs.fireflies.ai/mcp-tools/overview",
+        "icon": "doc"
+      },
+      {
+        "title": {
+          "fr": "Le bilan des retours",
+          "en": "The feedback review"
+        },
+        "ask": {
+          "fr": "Compare mes appels clients du mois. Quelles critiques reviennent, et chez qui ?",
+          "en": "Compare this month's client calls. Which criticisms come back, and from whom?"
+        },
+        "gain": {
+          "fr": "Les vrais sujets, triés par fréquence.",
+          "en": "The real issues, sorted by frequency."
+        },
+        "source": "https://guide.fireflies.ai/articles/8272956938-learn-about-the-fireflies-mcp-server",
+        "icon": "feedback"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Demande la citation et la minute",
+          "en": "Ask for the quote and the minute"
+        },
+        "source": "https://docs.fireflies.ai/mcp-tools/overview",
+        "icon": "brief",
+        "fr": "Chaque phrase est horodatée. Exige le repère, puis réécoute le passage avant de citer un client.",
+        "en": "Every sentence is timestamped. Ask for the marker, then listen again before quoting a client."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Une réunion devient publique ?",
+          "en": "A meeting turns public?"
+        },
+        "fr": "L'assistant peut régler une réunion sur « lien » : toute personne qui l'a peut lire.",
+        "en": "The assistant can set a meeting to “link”: anyone who has it can read.",
+        "workaround": {
+          "fr": "Refuse les changements d'accès dans la discussion et fais-les dans Fireflies.",
+          "en": "Refuse access changes in the chat and make them in Fireflies."
+        },
+        "source": "https://docs.fireflies.ai/mcp-tools/overview",
+        "community": false,
+        "icon": "guest"
+      },
+      {
+        "title": {
+          "fr": "Tes appels sortent de Fireflies ?",
+          "en": "Your calls leave Fireflies?"
+        },
+        "fr": "Ce que l'assistant lit suit ensuite les règles de Claude ou de ChatGPT, pas celles de Fireflies.",
+        "en": "What the assistant reads then follows Claude's or ChatGPT's rules, not Fireflies'.",
+        "workaround": {
+          "fr": "Vérifie le réglage d'entraînement de ton assistant avant de le brancher.",
+          "en": "Check your assistant's training setting before you connect it."
+        },
+        "source": "https://guide.fireflies.ai/articles/8272956938-learn-about-the-fireflies-mcp-server",
+        "community": false,
+        "icon": "settings"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fireflies — liste des outils",
+        "url": "https://docs.fireflies.ai/mcp-tools/overview"
+      },
+      {
+        "label": "Fireflies — guide des connecteurs",
+        "url": "https://guide.fireflies.ai/articles/8272956938-learn-about-the-fireflies-mcp-server"
+      }
+    ]
+  }
+}

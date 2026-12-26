@@ -59,7 +59,7 @@ it("shows the hub's recipes for this stack and assistant, three at most", () => 
 // A tile with nothing to say leaves (step 8d): no tool of the stack looked at yet, no assistant tile at all.
 it("shows no assistant tile when none of the stack's tools has been looked at", () => {
   window.localStorage.setItem("tooltrim.agents.client", "claude");
-  const unknown = [tool("google-sheets", "Google Sheets"), tool("asana", "Asana")];
+  const unknown = [tool("google-sheets", "Google Sheets"), tool("procreate", "Procreate")];
   render(<MemoryRouter><StackFindings lang="fr" total={0} format={(n) => `${n} €`} spend={[]} areas={[]}
     toolCount={2} fit={[]} freeTools={unknown} items={[]} saved={0} toReview={0} resolved={[]}
     onAddTool={() => {}} onReviewTools={() => {}} agentsHref="/fr/agents" /></MemoryRouter>);

@@ -14644,7 +14644,8 @@
     ],
     "alternatives": [
       "otter-ai",
-      "granola"
+      "granola",
+      "fireflies"
     ]
   },
   {
@@ -19094,7 +19095,8 @@
     "alternatives": [
       "fathom",
       "otter-ai",
-      "tldv"
+      "tldv",
+      "fireflies"
     ]
   },
   {
@@ -31789,7 +31791,8 @@
     ],
     "alternatives": [
       "fathom",
-      "riverside"
+      "riverside",
+      "fireflies"
     ],
     "betterAlternative": {
       "tool": "descript",
@@ -50256,7 +50259,8 @@
     "alternatives": [
       "miro",
       "figma",
-      "flowmapp"
+      "flowmapp",
+      "napkin"
     ]
   },
   {
@@ -62749,6 +62753,123 @@
       "remove-bg",
       "canva",
       "adobe-express"
+    ]
+  },
+  {
+    "id": "fireflies",
+    "slug": "fireflies",
+    "name": "Fireflies",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 4,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "categoryId": "ai-general",
+    "shortDescription": "L'assistant qui enregistre tes réunions, les transcrit et en tire un résumé avec les actions à faire.",
+    "shortDescriptionEn": "The assistant that records your meetings, transcribes them and draws a summary with the actions to take.",
+    "pricing": {
+      "free": "Version gratuite : transcription, résumés limités et 400 minutes de stockage par équipe.",
+      "paid": "Pro : 10 $/mois ; Business : 19 $/mois ; Enterprise : 39 $/mois. Par personne, facturé à l'année."
+    },
+    "pricingEn": {
+      "free": "Free version: transcription, limited summaries and 400 minutes of storage per team.",
+      "paid": "Pro: $10/month; Business: $19/month; Enterprise: $39/month. Per person, billed yearly."
+    },
+    "defaultMonthlyPrice": 8.59,
+    "compareMonthlyPrice": 8.59,
+    "nativePrices": [
+      {
+        "amount": 10,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
+    "websiteUrl": "https://fireflies.ai/",
+    "logo": "https://fireflies.ai/apple-icon.png",
+    "tool_type": "ia",
+    "substitution_cluster_v2": "ai-note-taking",
+    "functional_needs": [
+      "meeting-notes",
+      "transcription",
+      "ai-assistant"
+    ],
+    "verticals": [
+      "consultant-b2b",
+      "business-ops"
+    ],
+    "relevantFor": [
+      "Consultants qui enchaînent les appels",
+      "Commerciaux qui suivent plusieurs clients",
+      "Petites équipes à distance"
+    ],
+    "prescription_quality": "question",
+    "alternatives": [
+      "fathom",
+      "granola",
+      "otter-ai"
+    ]
+  },
+  {
+    "id": "napkin",
+    "slug": "napkin",
+    "name": "Napkin AI",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 5,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 4,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "categoryId": "creation",
+    "shortDescription": "Tu colles un texte, Napkin te propose des schémas, des graphiques ou des cartes mentales à retoucher.",
+    "shortDescriptionEn": "Paste a text and Napkin suggests diagrams, charts or mind maps for you to edit.",
+    "pricing": {
+      "free": "Version gratuite : 500 crédits par semaine, export PNG et PDF, avec la marque Napkin.",
+      "paid": "Plus : 9 €/mois ; Pro : 22 €/mois. Par personne, facturé à l'année."
+    },
+    "pricingEn": {
+      "free": "Free version: 500 credits per week, PNG and PDF export, with Napkin branding.",
+      "paid": "Plus: €9/month; Pro: €22/month. Per person, billed yearly."
+    },
+    "defaultMonthlyPrice": 9,
+    "compareMonthlyPrice": 9,
+    "nativePrices": [
+      {
+        "amount": 9,
+        "currency": "EUR",
+        "period": "monthly"
+      }
+    ],
+    "websiteUrl": "https://www.napkin.ai/",
+    "logo": "https://www.napkin.ai/apple-touch-icon.png",
+    "tool_type": "ia",
+    "substitution_cluster_v2": "presentation-software",
+    "functional_needs": [
+      "presentations",
+      "diagramming",
+      "creation-contenu"
+    ],
+    "verticals": [
+      "consultant-b2b",
+      "createur-contenu"
+    ],
+    "relevantFor": [
+      "Consultants qui expliquent des méthodes",
+      "Formateurs et coachs",
+      "Créateurs de contenu"
+    ],
+    "prescription_quality": "question",
+    "alternatives": [
+      "gamma",
+      "whimsical",
+      "piktochart",
+      "canva"
     ]
   }
 ]

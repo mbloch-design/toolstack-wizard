@@ -74572,7 +74572,8 @@
     ],
     "alternatives": [
       "otter-ai",
-      "granola"
+      "granola",
+      "fireflies"
     ],
     "functional_needs": [
       "ai-assistant",
@@ -96885,7 +96886,8 @@
     "alternatives": [
       "fathom",
       "otter-ai",
-      "tldv"
+      "tldv",
+      "fireflies"
     ],
     "functional_needs": [
       "ai-assistant",
@@ -160381,7 +160383,8 @@
     "longDescription": "Plateforme IA de transcription et résumés de réunions qui enregistre, transcrit et résume automatiquement les discussions, avec intégration à Zoom, Google Meet, Slack et autres outils collaboratifs.\n\nFonctions clés : Transcription temps réel en plusieurs langues avec reconnaissance du locuteur ; Résumés automatiques et identification des points d'action ; Otter Chat pour rechercher dans les réunions et applis connectées ; App de bureau sans bot tiers pour Mac et Windows ; Intégrations 30+ apps (Zoom, Meet, Slack, Notion, HubSpot, Salesforce) ; Canaux organisés par équipe ou projet.\n\nOtter.ai s'impose pour les équipes distantes ou hybrides ; pour un usage ponctuel, la version gratuite suffit.",
     "alternatives": [
       "fathom",
-      "riverside"
+      "riverside",
+      "fireflies"
     ],
     "slug": "otter-ai",
     "shortDescriptionEn": "AI meeting transcription platform that records, transcribes, and summarizes conversations automatically with integration to Zoom, Google Meet, Slack, and other collaboration tools.",
@@ -251030,7 +251033,8 @@
     "alternatives": [
       "miro",
       "figma",
-      "flowmapp"
+      "flowmapp",
+      "napkin"
     ],
     "functional_needs": [
       "collaboration",
@@ -310211,6 +310215,778 @@
     "research": {
       "researchedOn": "2026-12-26",
       "sources": 6
+    }
+  },
+  {
+    "id": "fireflies",
+    "slug": "fireflies",
+    "name": "Fireflies",
+    "category": "ai-general",
+    "shortDescription": "L'assistant qui enregistre tes réunions, les transcrit et en tire un résumé avec les actions à faire.",
+    "shortDescriptionEn": "The assistant that records your meetings, transcribes them and draws a summary with the actions to take.",
+    "description": "Fireflies rejoint tes appels Zoom, Google Meet ou Teams, écrit ce qui se dit et prépare un résumé. Tu retrouves ensuite une phrase par recherche. Il existe aussi sur ordinateur, sur mobile et en extension Chrome. L'offre gratuite limite les résumés et le stockage. Préviens toujours les participants avant d'enregistrer.",
+    "longDescription": "Tu animes l'appel ou tu prends des notes : les deux ensemble, c'est rarement bon. Fireflies écrit à ta place. Après la réunion, tu reçois un résumé, la liste des actions et le texte complet, avec le nom de chaque personne.\n\nLe robot rejoint l'appel comme un participant de plus. Certains clients n'aiment pas ça. L'extension Chrome enregistre sans lui. Dans les deux cas, demande l'accord des participants avant de commencer.\n\nL'intérêt grandit avec l'archive. Au bout de quelques mois, tu peux chercher ce qu'un client a dit d'un budget ou d'un délai. Fireflies se branche aussi à Claude et ChatGPT pour poser ces questions là-bas.\n\nRegarde deux limites. Le français fait partie des langues que la page de prix annonce encore en bêta : fais un essai sur un vrai appel. Et l'espace gratuit est partagé par toute l'équipe. Il se remplit vite à plusieurs.",
+    "longDescriptionEn": "You run the call or you take notes: doing both rarely goes well. Fireflies writes for you. After the meeting, you get a summary, the list of actions and the full text, with each person's name.\n\nThe bot joins the call as one more participant. Some clients dislike that. The Chrome extension records without it. Either way, ask participants for their consent before you start.\n\nThe value grows with the archive. After a few months, you can search for what a client said about a budget or a deadline. Fireflies also connects to Claude and ChatGPT, so you can ask those questions there.\n\nWatch two limits. The pricing page still lists languages other than English as beta: if you work in one of them, try a real call. And free storage is shared by the whole team. It fills up fast if there are several of you.",
+    "pricing": {
+      "free": "Version gratuite : transcription, résumés limités et 400 minutes de stockage par équipe.",
+      "paid": "Pro : 10 $/mois ; Business : 19 $/mois ; Enterprise : 39 $/mois. Par personne, facturé à l'année."
+    },
+    "pricingEn": {
+      "free": "Free version: transcription, limited summaries and 400 minutes of storage per team.",
+      "paid": "Pro: $10/month; Business: $19/month; Enterprise: $39/month. Per person, billed yearly."
+    },
+    "defaultMonthlyPrice": 8.59,
+    "compareMonthlyPrice": 8.59,
+    "pricing_v5": {
+      "compare_price_monthly_eur": 8.59,
+      "compare_plan_name": "Pro",
+      "compare_plan_kind": "individual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://fireflies.ai/pricing",
+      "source_domain": "fireflies.ai",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Prix par personne, avec une facturation à l'année. Au mois, Pro passe à 18 $.",
+        "La page lue affiche des dollars. Le montant en euros est une estimation.",
+        "Certaines fonctions d'IA consomment des crédits, comptés à part."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "detailsSourceUrl": "https://fireflies.ai/pricing",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Free",
+          "summary": "Pour essayer sur quelques réunions.",
+          "featureHighlights": [
+            "Résumés IA limités",
+            "400 minutes de stockage par équipe"
+          ]
+        },
+        {
+          "planKey": "pro",
+          "detailsSourceUrl": "https://fireflies.ai/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 10,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Pro",
+          "summary": "Pour une personne qui enchaîne les appels.",
+          "featureHighlights": [
+            "Résumés illimités",
+            "8 000 minutes de stockage par personne",
+            "Téléchargement des transcriptions"
+          ]
+        },
+        {
+          "planKey": "business",
+          "detailsSourceUrl": "https://fireflies.ai/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 19,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Business",
+          "summary": "Pour une équipe qui analyse ses appels.",
+          "featureHighlights": [
+            "Stockage illimité",
+            "Statistiques d'équipe",
+            "Plusieurs langues dans une réunion"
+          ]
+        },
+        {
+          "planKey": "enterprise",
+          "detailsSourceUrl": "https://fireflies.ai/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 39,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Enterprise",
+          "summary": "Pour les règles de sécurité d'une grande entreprise.",
+          "featureHighlights": [
+            "Connexion unique (SSO)",
+            "Durée de conservation au choix",
+            "Stockage privé"
+          ]
+        }
+      ],
+      "cautionsEn": [
+        "Prices are per person, billed yearly. Paying monthly, Pro costs $18.",
+        "The page we read shows dollars. The euro amount is an estimate.",
+        "Some AI features use credits, counted separately."
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": 8.59,
+      "compare_plan_name": "Pro",
+      "compare_plan_kind": "individual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://fireflies.ai/pricing",
+      "source_domain": "fireflies.ai",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Prices are per person, billed yearly. Paying monthly, Pro costs $18.",
+        "The page we read shows dollars. The euro amount is an estimate.",
+        "Some AI features use credits, counted separately."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "detailsSourceUrl": "https://fireflies.ai/pricing",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Free",
+          "summary": "To try it on a few meetings.",
+          "featureHighlights": [
+            "Limited AI summaries",
+            "400 minutes of storage per team"
+          ]
+        },
+        {
+          "planKey": "pro",
+          "detailsSourceUrl": "https://fireflies.ai/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 10,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Pro",
+          "summary": "For one person with back-to-back calls.",
+          "featureHighlights": [
+            "Unlimited summaries",
+            "8,000 minutes of storage per person",
+            "Transcript downloads"
+          ]
+        },
+        {
+          "planKey": "business",
+          "detailsSourceUrl": "https://fireflies.ai/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 19,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Business",
+          "summary": "For a team that analyses its calls.",
+          "featureHighlights": [
+            "Unlimited storage",
+            "Team statistics",
+            "Several languages in one meeting"
+          ]
+        },
+        {
+          "planKey": "enterprise",
+          "detailsSourceUrl": "https://fireflies.ai/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 39,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Enterprise",
+          "summary": "For a large company's security rules.",
+          "featureHighlights": [
+            "Single sign-on (SSO)",
+            "Custom data retention",
+            "Private storage"
+          ]
+        }
+      ]
+    },
+    "websiteUrl": "https://fireflies.ai/",
+    "affiliateLink": "",
+    "logo": "https://fireflies.ai/apple-icon.png",
+    "ogImageUrl": "",
+    "pros": [
+      "Résumé, actions et texte complet après chaque appel.",
+      "Peut enregistrer sans robot, avec l'extension Chrome.",
+      "L'éditeur dit ne pas entraîner d'IA sur tes réunions.",
+      "Se branche à Claude et ChatGPT."
+    ],
+    "prosEn": [
+      "Summary, actions and full text after each call.",
+      "Can record without a bot, with the Chrome extension.",
+      "The company says it does not train AI on your meetings.",
+      "Connects to Claude and ChatGPT."
+    ],
+    "cons": [
+      "Le français est annoncé en bêta sur la page de prix.",
+      "Le stockage gratuit est partagé par toute l'équipe.",
+      "Le robot visible peut gêner certains clients.",
+      "Télécharger ses transcriptions demande une offre payante."
+    ],
+    "consEn": [
+      "French is listed as beta on the pricing page.",
+      "Free storage is shared by the whole team.",
+      "The visible bot can bother some clients.",
+      "Downloading your transcripts requires a paid plan."
+    ],
+    "useCases": [
+      "Envoyer un compte rendu juste après un appel client.",
+      "Retrouver ce qui a été dit sur un budget.",
+      "Transcrire un entretien déjà enregistré."
+    ],
+    "useCasesEn": [
+      "Send a write-up right after a client call.",
+      "Find what was said about a budget.",
+      "Transcribe an interview you already recorded."
+    ],
+    "relevantFor": [
+      "Consultants qui enchaînent les appels",
+      "Commerciaux qui suivent plusieurs clients",
+      "Petites équipes à distance"
+    ],
+    "relevantForEn": [
+      "Consultants with back-to-back calls",
+      "Salespeople who follow several clients",
+      "Small remote teams"
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu as plusieurs appels par semaine et des comptes rendus à envoyer.",
+        "Tu veux fouiller des mois de réunions."
+      ],
+      "avoidIf": [
+        "Tes clients refusent d'être enregistrés.",
+        "Zoom, Meet ou Teams te donne déjà un résumé correct."
+      ],
+      "threshold": "Teste l'offre gratuite sur trois appels en français. Passe à Pro si tu envoies vraiment les résumés, sans tout réécrire."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You have several calls a week and write-ups to send.",
+        "You want to search months of meetings."
+      ],
+      "avoidIf": [
+        "Your clients refuse to be recorded.",
+        "Zoom, Meet or Teams already gives you a decent summary."
+      ],
+      "threshold": "Try the free plan on three real calls. Move to Pro if you really send the summaries without rewriting them."
+    },
+    "alternatives": [
+      "fathom",
+      "granola",
+      "otter-ai"
+    ],
+    "soloRelevance": "medium",
+    "teamRelevance": "high",
+    "tool_type": "ia",
+    "substitutable": true,
+    "verticals": [
+      "consultant-b2b",
+      "business-ops"
+    ],
+    "functional_needs": [
+      "meeting-notes",
+      "transcription",
+      "ai-assistant"
+    ],
+    "prescription_quality": "question",
+    "prescription_output": null,
+    "prescription_block_reasons": [],
+    "prescription_context_questions": [
+      "primary_ai_tasks",
+      "daily_usage_intensity",
+      "team_requirement",
+      "privacy_requirement"
+    ],
+    "substitution_cluster_v2": "ai-note-taking",
+    "decision_policy_v3": {
+      "auto_cancel_allowed": false,
+      "auto_replace_allowed": false,
+      "auto_downgrade_allowed": true,
+      "requires_context_questions": true,
+      "never_auto_cancel_reason": null,
+      "default_decision_lane": "review_then_prescribe"
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 4,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26",
+      "evidence": {
+        "valeurAjoutee": "Résumés, actions et recherche dans l'archive ; résumés limités en gratuit. Source : fireflies.ai/pricing, 26 décembre 2026.",
+        "simplicite": "Le robot rejoint l'appel, ou l'extension enregistre sans lui. Lecture des pages officielles, sans essai du produit. Source : fireflies.ai/pricing, 26 décembre 2026.",
+        "utilisation": "Zoom, Meet, Teams, ordinateur, mobile et Chrome ; langues hors anglais annoncées en bêta. Source : fireflies.ai/pricing, 26 décembre 2026.",
+        "puissance": "Recherche, statistiques d'équipe, API et serveur MCP. Source : docs.fireflies.ai/mcp-tools/overview, 26 décembre 2026.",
+        "reversibilite": "Transcriptions et enregistrements téléchargeables avec une offre payante. Source : fireflies.ai/pricing, 26 décembre 2026."
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Summaries, actions and archive search; summaries limited on the free plan. Source: fireflies.ai/pricing, December 26, 2026.",
+        "simplicite": "The bot joins the call, or the extension records without it. Based on official pages, not on product use. Source: fireflies.ai/pricing, December 26, 2026.",
+        "utilisation": "Zoom, Meet, Teams, desktop, mobile and Chrome; languages other than English listed as beta. Source: fireflies.ai/pricing, December 26, 2026.",
+        "puissance": "Search, team statistics, API and MCP server. Source: docs.fireflies.ai/mcp-tools/overview, December 26, 2026.",
+        "reversibilite": "Transcripts and recordings can be downloaded on a paid plan. Source: fireflies.ai/pricing, December 26, 2026."
+      }
+    },
+    "tagline": {
+      "fr": "Le compte rendu de tes réunions",
+      "en": "Your meetings, written up"
+    },
+    "seo": {
+      "metaDescription": "Fireflies : avis, prix et limites de l'assistant de réunion. Résumés, français en bêta, stockage gratuit partagé et accord à demander.",
+      "metaDescriptionEn": "Fireflies: review, pricing and limits of the meeting assistant. Summaries, beta languages, shared free storage and consent to ask for.",
+      "presentationTitleFr": "Fireflies : le compte rendu de tes réunions",
+      "presentationTitleEn": "Fireflies: your meetings, written up",
+      "idealForFr": "Consultants et petites équipes qui passent leurs journées en appel.",
+      "idealForEn": "Consultants and small teams who spend their days on calls.",
+      "presentationMetaDescriptionFr": "Ce que Fireflies fait d'un appel, ce qui reste gratuit et ce qu'il faut dire aux participants avant d'enregistrer.",
+      "presentationMetaDescriptionEn": "What Fireflies makes of a call, what stays free, and what to tell participants before you record.",
+      "prixTitleFr": "Prix de Fireflies : gratuit, Pro à {price}/mois",
+      "prixTitleEn": "Fireflies pricing: free, Pro at {price}/month",
+      "prixMetaDescriptionFr": "Prix de Fireflies vérifiés le {verified} : version gratuite, Pro à {price}/mois à l'année, Business et Enterprise. Stockage par offre.",
+      "prixMetaDescriptionEn": "Fireflies pricing checked on {verified}: free version, Pro at {price}/month billed yearly, Business and Enterprise. Storage per plan.",
+      "altTitleFr": "Alternatives à Fireflies : Fathom, Granola, Otter.ai",
+      "altTitleEn": "Fireflies alternatives: Fathom, Granola, Otter.ai",
+      "altMetaDescriptionFr": "Robot visible ou notes discrètes ? Fathom, Granola et Otter.ai comparés à Fireflies pour tes comptes rendus.",
+      "altMetaDescriptionEn": "Visible bot or discreet notes? Fathom, Granola and Otter.ai compared with Fireflies for your write-ups.",
+      "avisTitleFr": "Avis Fireflies : utile pour tes appels clients ?",
+      "avisTitleEn": "Fireflies review: useful for your client calls?",
+      "avisMetaDescriptionFr": "Avis Fireflies, noté {rating} : pratique pour fouiller des mois d'appels, mais fais un essai en français avant de payer.",
+      "avisMetaDescriptionEn": "Fireflies review, rated {rating}: handy for searching months of calls, but run a test in your language before paying."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-26"
+    },
+    "research": {
+      "researchedOn": "2026-12-26",
+      "sources": 5
+    }
+  },
+  {
+    "id": "napkin",
+    "slug": "napkin",
+    "name": "Napkin AI",
+    "category": "creation",
+    "shortDescription": "Tu colles un texte, Napkin te propose des schémas, des graphiques ou des cartes mentales à retoucher.",
+    "shortDescriptionEn": "Paste a text and Napkin suggests diagrams, charts or mind maps for you to edit.",
+    "description": "Napkin transforme un paragraphe en schéma. Tu choisis parmi plusieurs propositions, puis tu changes les couleurs, les icônes et les mots. Il crée aussi des présentations complètes. L'offre gratuite exporte en PNG et PDF, avec la marque Napkin. Pour un fichier PowerPoint ou SVG modifiable, il faut payer.",
+    "longDescription": "Ton client ne lira pas les trois paragraphes qui expliquent ta méthode. Un schéma, peut-être. Tu colles le texte dans Napkin, tu cliques, et plusieurs dessins apparaissent. Tu gardes le plus clair, puis tu le retouches.\n\nPas besoin d'écrire une longue consigne : l'outil part de ton texte. C'est aussi sa limite. Un paragraphe confus donne un schéma confus. Vérifie que les flèches disent bien ce que tu voulais dire.\n\nLe format décide du prix. En gratuit, tu sors une image ou un PDF qui porte la marque Napkin. Pour retravailler le dessin dans PowerPoint ou dans Figma, il te faut l'export PowerPoint ou SVG, donc Plus.\n\nAvant d'y coller le texte d'un client, ouvre les réglages. Sur un compte personnel, le texte choisi et tes choix de visuels peuvent servir à améliorer l'IA de Napkin, sous forme anonyme. Le réglage se coupe. Les données sont hébergées aux États-Unis.",
+    "longDescriptionEn": "Your client will not read the three paragraphs that explain your method. A diagram, maybe. You paste the text into Napkin, click, and several drawings appear. You keep the clearest one, then edit it.\n\nNo need to write a long prompt: the tool starts from your text. That is also its limit. A muddled paragraph gives a muddled diagram. Check that the arrows say what you meant.\n\nThe format decides the price. For free, you get an image or a PDF carrying Napkin's branding. To rework the drawing in PowerPoint or Figma, you need the PowerPoint or SVG export, so Plus.\n\nBefore pasting a client's text, open the settings. On a personal account, the text you select and your visual choices may help improve Napkin's AI, in anonymised form. You can turn that off. Data is hosted in the United States.",
+    "pricing": {
+      "free": "Version gratuite : 500 crédits par semaine, export PNG et PDF, avec la marque Napkin.",
+      "paid": "Plus : 9 €/mois ; Pro : 22 €/mois. Par personne, facturé à l'année."
+    },
+    "pricingEn": {
+      "free": "Free version: 500 credits per week, PNG and PDF export, with Napkin branding.",
+      "paid": "Plus: €9/month; Pro: €22/month. Per person, billed yearly."
+    },
+    "defaultMonthlyPrice": 9,
+    "compareMonthlyPrice": 9,
+    "pricing_v5": {
+      "compare_price_monthly_eur": 9,
+      "compare_plan_name": "Plus",
+      "compare_plan_kind": "individual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://www.napkin.ai/pricing/",
+      "source_domain": "napkin.ai",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Prix par personne, avec une facturation à l'année. Au mois, c'est plus cher.",
+        "La page affiche des euros depuis la France. Elle ne précise pas si la TVA est comprise.",
+        "Chaque mot choisi pour créer un visuel utilise environ un crédit."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "detailsSourceUrl": "https://www.napkin.ai/pricing/",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Free",
+          "summary": "Pour un schéma de temps en temps.",
+          "featureHighlights": [
+            "500 crédits par semaine",
+            "Export PNG et PDF illimité",
+            "Marque Napkin sur les visuels"
+          ]
+        },
+        {
+          "planKey": "plus",
+          "detailsSourceUrl": "https://www.napkin.ai/pricing/",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 9,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Plus",
+          "summary": "Pour livrer des schémas à ses clients.",
+          "featureHighlights": [
+            "10 000 crédits par mois",
+            "Export PowerPoint et SVG",
+            "Sans la marque Napkin"
+          ]
+        },
+        {
+          "planKey": "pro",
+          "detailsSourceUrl": "https://www.napkin.ai/pricing/",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 22,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Pro",
+          "summary": "Pour suivre plusieurs chartes graphiques.",
+          "featureHighlights": [
+            "30 000 crédits par mois",
+            "Chartes illimitées",
+            "Tes propres polices"
+          ]
+        }
+      ],
+      "cautionsEn": [
+        "Prices are per person, billed yearly. Paying monthly costs more.",
+        "The page shows euros when read from France. It does not say whether VAT is included.",
+        "Each word selected to create a visual uses about one credit."
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": 9,
+      "compare_plan_name": "Plus",
+      "compare_plan_kind": "individual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://www.napkin.ai/pricing/",
+      "source_domain": "napkin.ai",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Prices are per person, billed yearly. Paying monthly costs more.",
+        "The page shows euros when read from France. It does not say whether VAT is included.",
+        "Each word selected to create a visual uses about one credit."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "detailsSourceUrl": "https://www.napkin.ai/pricing/",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Free",
+          "summary": "For an occasional diagram.",
+          "featureHighlights": [
+            "500 credits per week",
+            "Unlimited PNG and PDF export",
+            "Napkin branding on visuals"
+          ]
+        },
+        {
+          "planKey": "plus",
+          "detailsSourceUrl": "https://www.napkin.ai/pricing/",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 9,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Plus",
+          "summary": "For delivering diagrams to clients.",
+          "featureHighlights": [
+            "10,000 credits per month",
+            "PowerPoint and SVG export",
+            "No Napkin branding"
+          ]
+        },
+        {
+          "planKey": "pro",
+          "detailsSourceUrl": "https://www.napkin.ai/pricing/",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 22,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Pro",
+          "summary": "For following several brand guidelines.",
+          "featureHighlights": [
+            "30,000 credits per month",
+            "Unlimited brand styles",
+            "Your own fonts"
+          ]
+        }
+      ]
+    },
+    "websiteUrl": "https://www.napkin.ai/",
+    "affiliateLink": "",
+    "logo": "https://www.napkin.ai/apple-touch-icon.png",
+    "ogImageUrl": "",
+    "pros": [
+      "Part de ton texte, sans longue consigne à écrire.",
+      "Couleurs, icônes et mots se modifient un par un.",
+      "Export PNG et PDF sans limite, même en gratuit.",
+      "Usage commercial autorisé pour les visuels complets."
+    ],
+    "prosEn": [
+      "Starts from your text, with no long prompt to write.",
+      "Colours, icons and words can be edited one by one.",
+      "Unlimited PNG and PDF export, even for free.",
+      "Commercial use allowed for complete visuals."
+    ],
+    "cons": [
+      "PowerPoint et SVG sont réservés aux offres payantes.",
+      "La marque Napkin reste sur les visuels gratuits.",
+      "Le partage pour améliorer l'IA est à couper soi-même.",
+      "Un visuel peut ressembler à celui d'un autre."
+    ],
+    "consEn": [
+      "PowerPoint and SVG are kept for paid plans.",
+      "Napkin branding stays on free visuals.",
+      "Sharing to improve the AI is yours to turn off.",
+      "A visual may look like someone else's."
+    ],
+    "useCases": [
+      "Illustrer une méthode dans une proposition.",
+      "Résumer un article en un schéma pour LinkedIn.",
+      "Expliquer les étapes d'un projet à un client."
+    ],
+    "useCasesEn": [
+      "Illustrate a method in a proposal.",
+      "Sum up an article in one diagram for LinkedIn.",
+      "Explain a project's steps to a client."
+    ],
+    "relevantFor": [
+      "Consultants qui expliquent des méthodes",
+      "Formateurs et coachs",
+      "Créateurs de contenu"
+    ],
+    "relevantForEn": [
+      "Consultants who explain methods",
+      "Trainers and coaches",
+      "Content creators"
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu expliques souvent un processus par écrit.",
+        "Tu ne sais pas dessiner un schéma propre."
+      ],
+      "avoidIf": [
+        "Tu veux une affiche ou un post très graphique : Canva va mieux.",
+        "Ton équipe dessine à plusieurs sur un tableau blanc."
+      ],
+      "threshold": "Reste en gratuit tant qu'une image suffit. Passe à Plus le jour où un client reçoit le schéma ou veut le modifier."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You often explain a process in writing.",
+        "You cannot draw a clean diagram."
+      ],
+      "avoidIf": [
+        "You want a poster or a highly visual post: Canva fits better.",
+        "Your team draws together on a whiteboard."
+      ],
+      "threshold": "Stay on the free plan while an image is enough. Move to Plus the day a client receives the diagram or wants to edit it."
+    },
+    "alternatives": [
+      "gamma",
+      "whimsical",
+      "piktochart",
+      "canva"
+    ],
+    "soloRelevance": "high",
+    "teamRelevance": "medium",
+    "tool_type": "ia",
+    "substitutable": true,
+    "verticals": [
+      "consultant-b2b",
+      "createur-contenu"
+    ],
+    "functional_needs": [
+      "presentations",
+      "diagramming",
+      "creation-contenu"
+    ],
+    "prescription_quality": "question",
+    "prescription_output": null,
+    "prescription_block_reasons": [],
+    "prescription_context_questions": [],
+    "substitution_cluster_v2": "presentation-software",
+    "decision_policy_v3": {
+      "auto_cancel_allowed": false,
+      "auto_replace_allowed": false,
+      "auto_downgrade_allowed": true,
+      "requires_context_questions": true,
+      "never_auto_cancel_reason": null,
+      "default_decision_lane": "review_then_prescribe"
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 5,
+      "utilisation": 4,
+      "puissance": 3,
+      "reversibilite": 4,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26",
+      "evidence": {
+        "valeurAjoutee": "Un texte devient un schéma modifiable ; marque visible en gratuit. Source : napkin.ai/pricing, 26 décembre 2026.",
+        "simplicite": "On colle un texte et on choisit un dessin. Lecture des pages officielles, sans essai du produit. Source : napkin.ai, 26 décembre 2026.",
+        "utilisation": "Import Word, PowerPoint, PDF et Markdown, présentations comprises. Source : help.napkin.ai, 26 décembre 2026.",
+        "puissance": "Schémas, graphiques et cartes mentales ; crédits comptés par mot. Source : napkin.ai/pricing, 26 décembre 2026.",
+        "reversibilite": "PNG et PDF pour tous, PowerPoint et SVG en payant. Source : napkin.ai/pricing, 26 décembre 2026."
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "A text becomes an editable diagram; branding shows on the free plan. Source: napkin.ai/pricing, December 26, 2026.",
+        "simplicite": "Paste a text and pick a drawing. Based on official pages, not on product use. Source: napkin.ai, December 26, 2026.",
+        "utilisation": "Word, PowerPoint, PDF and Markdown import, presentations included. Source: help.napkin.ai, December 26, 2026.",
+        "puissance": "Diagrams, charts and mind maps; credits counted per word. Source: napkin.ai/pricing, December 26, 2026.",
+        "reversibilite": "PNG and PDF for everyone, PowerPoint and SVG on paid plans. Source: napkin.ai/pricing, December 26, 2026."
+      }
+    },
+    "tagline": {
+      "fr": "Un schéma à partir de ton texte",
+      "en": "A diagram from your own text"
+    },
+    "seo": {
+      "metaDescription": "Napkin AI : avis, prix et limites de l'outil qui change ton texte en schéma. Ce que le gratuit exporte, et le réglage à couper.",
+      "metaDescriptionEn": "Napkin AI: review, pricing and limits of the tool that turns text into diagrams. What the free plan exports, and the setting to turn off.",
+      "presentationTitleFr": "Napkin AI : un schéma à partir de ton texte",
+      "presentationTitleEn": "Napkin AI: a diagram from your own text",
+      "idealForFr": "Consultants, formateurs et créateurs qui expliquent des idées par écrit.",
+      "idealForEn": "Consultants, trainers and creators who explain ideas in writing.",
+      "presentationMetaDescriptionFr": "Comment Napkin passe d'un paragraphe à un schéma, ce que tu peux retoucher et dans quel format le récupérer.",
+      "presentationMetaDescriptionEn": "How Napkin goes from a paragraph to a diagram, what you can edit and which format you get it in.",
+      "prixTitleFr": "Prix de Napkin AI : gratuit, Plus à {price}/mois",
+      "prixTitleEn": "Napkin AI pricing: free, Plus at {price}/month",
+      "prixMetaDescriptionFr": "Prix de Napkin AI vérifiés le {verified} : version gratuite, Plus à {price}/mois à l'année, Pro. Crédits et formats d'export par offre.",
+      "prixMetaDescriptionEn": "Napkin AI pricing checked on {verified}: free version, Plus at {price}/month billed yearly, Pro. Credits and export formats per plan.",
+      "altTitleFr": "Alternatives à Napkin AI : Gamma, Whimsical, Canva",
+      "altTitleEn": "Napkin AI alternatives: Gamma, Whimsical, Canva",
+      "altMetaDescriptionFr": "Un schéma, une présentation ou une infographie ? Gamma, Whimsical, Piktochart et Canva comparés à Napkin AI.",
+      "altMetaDescriptionEn": "A diagram, a presentation or an infographic? Gamma, Whimsical, Piktochart and Canva compared with Napkin AI.",
+      "avisTitleFr": "Avis Napkin AI : utile pour expliquer une idée ?",
+      "avisTitleEn": "Napkin AI review: useful to explain an idea?",
+      "avisMetaDescriptionFr": "Avis Napkin AI, noté {rating} : simple pour illustrer un texte, mais PowerPoint et SVG demandent une offre payante.",
+      "avisMetaDescriptionEn": "Napkin AI review, rated {rating}: simple for illustrating a text, but PowerPoint and SVG require a paid plan."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-26"
+    },
+    "research": {
+      "researchedOn": "2026-12-26",
+      "sources": 4
     }
   }
 ]

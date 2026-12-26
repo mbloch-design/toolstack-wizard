@@ -52,14 +52,14 @@ describe("the hub's report (step 4)", () => {
   });
 
   // Plain words (step 8d): never « vérifié » as a state; the tools not looked at yet are named, or counted past two.
-  const NAMES: Record<string, string> = { notion: "Notion", basecamp: "Basecamp", asana: "Asana", "google-sheets": "Google Sheets", hotjar: "Hotjar" };
+  const NAMES: Record<string, string> = { notion: "Notion", basecamp: "Basecamp", procreate: "Procreate", "google-sheets": "Google Sheets", hotjar: "Hotjar" };
   const nameOf = (slug: string) => NAMES[slug] ?? slug;
   it("names the tools it has not looked at yet", () => {
-    expect(reportVerdict(reportRows(["notion", "basecamp", "asana"], "claude"), "claude", "fr", nameOf)).toBe("1 de tes 3 outils se branche à Claude, en un clic ; nous n'avons pas encore regardé Basecamp et Asana. 1 peut supprimer des données.");
-    expect(reportVerdict(reportRows(["google-sheets", "asana"], "claude"), "claude", "fr", nameOf)).toBe("Nous n'avons pas encore vérifié si Google Sheets et Asana se branchent à Claude.");
-    expect(reportVerdict(reportRows(["google-sheets", "asana", "basecamp"], "claude"), "claude", "fr", nameOf)).toBe("Nous n'avons pas encore vérifié si tes 3 outils se branchent à Claude.");
-    expect(hasVerdict(reportRows(["google-sheets", "asana"], "claude"))).toBe(false);
-    expect(hasVerdict(reportRows(["notion", "asana"], "claude"))).toBe(true);
+    expect(reportVerdict(reportRows(["notion", "basecamp", "procreate"], "claude"), "claude", "fr", nameOf)).toBe("1 de tes 3 outils se branche à Claude, en un clic ; nous n'avons pas encore regardé Basecamp et Procreate. 1 peut supprimer des données.");
+    expect(reportVerdict(reportRows(["google-sheets", "procreate"], "claude"), "claude", "fr", nameOf)).toBe("Nous n'avons pas encore vérifié si Google Sheets et Procreate se branchent à Claude.");
+    expect(reportVerdict(reportRows(["google-sheets", "procreate", "basecamp"], "claude"), "claude", "fr", nameOf)).toBe("Nous n'avons pas encore vérifié si tes 3 outils se branchent à Claude.");
+    expect(hasVerdict(reportRows(["google-sheets", "procreate"], "claude"))).toBe(false);
+    expect(hasVerdict(reportRows(["notion", "procreate"], "claude"))).toBe(true);
   });
 
   it("says when nothing plugs in", () => {
@@ -67,7 +67,7 @@ describe("the hub's report (step 4)", () => {
   });
 
   it("gives the hub's line without the details", () => {
-    expect(stackHeadline(reportRows(["notion", "asana"], "claude"), "claude", "fr", nameOf).replace(/\u00a0/g, " ")).toBe("1 de tes 2 outils se branche à Claude ; nous n'avons pas encore regardé Asana");
+    expect(stackHeadline(reportRows(["notion", "procreate"], "claude"), "claude", "fr", nameOf).replace(/\u00a0/g, " ")).toBe("1 de tes 2 outils se branche à Claude ; nous n'avons pas encore regardé Procreate");
   });
 });
 

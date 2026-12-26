@@ -219,6 +219,80 @@
     "verified_on": "2026-11-16"
   },
   {
+    "slug": "asana-mcp",
+    "name": "Asana MCP",
+    "publisher": "Asana",
+    "host_tool": "asana",
+    "host_name": "Asana",
+    "category": "organization",
+    "summary": {
+      "fr": "Le serveur officiel d'Asana laisse ton assistant chercher, créer et mettre à jour des tâches et des projets. Il voit ce que ton compte voit. Il peut aussi supprimer une tâche.",
+      "en": "Asana's official server lets your assistant search, create and update tasks and projects. It sees what your account sees. It can also delete a task."
+    },
+    "card": {
+      "fr": "Le point projet, sans ouvrir dix onglets.",
+      "en": "The project update, without ten open tabs."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "unknown",
+    "kinds": [
+      "read",
+      "write",
+      "delete"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "delete"
+    ],
+    "one_click": [
+      "claude",
+      "chatgpt"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "claude-code",
+      "Codex",
+      "cursor",
+      "vscode"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "plugin"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "admin_controls"
+    ],
+    "for": {
+      "fr": "Ton équipe vit dans Asana et tu écris les points d'avancement.",
+      "en": "Your team lives in Asana and you write the status updates."
+    },
+    "not_for": {
+      "fr": "Tu travailles seul avec une courte liste : Asana suffit sans assistant.",
+      "en": "You work alone with a short list: Asana is enough without an assistant."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 3,
+    "verified_on": "2026-12-26"
+  },
+  {
     "slug": "axonaut-mcp",
     "name": "Axonaut MCP",
     "publisher": "Axonaut",
@@ -849,6 +923,78 @@
     "verified_on": "2026-11-16"
   },
   {
+    "slug": "fireflies-mcp",
+    "name": "Fireflies MCP",
+    "publisher": "Fireflies.ai",
+    "host_tool": "fireflies",
+    "host_name": "Fireflies",
+    "category": "ai-general",
+    "summary": {
+      "fr": "Le serveur officiel de Fireflies laisse ton assistant fouiller tes réunions : résumés, actions, citations exactes. Il peut aussi partager une réunion ou changer qui peut la voir.",
+      "en": "Fireflies' official server lets your assistant search your meetings: summaries, action items, exact quotes. It can also share a meeting or change who can see it."
+    },
+    "card": {
+      "fr": "Tes réunions, enfin faciles à interroger.",
+      "en": "Your meetings, easy to question at last."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth",
+      "key"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "all",
+    "kinds": [
+      "read",
+      "write"
+    ],
+    "capability_kinds": [
+      "read",
+      "write"
+    ],
+    "one_click": [
+      "claude"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "claude-code",
+      "cursor",
+      "vscode",
+      "Devin"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "url"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "no_delete"
+    ],
+    "for": {
+      "fr": "Tu enregistres tes appels avec Fireflies et tu ne les relis jamais.",
+      "en": "You record your calls with Fireflies and never read them again."
+    },
+    "not_for": {
+      "fr": "Tes réunions sont trop confidentielles pour passer par un assistant.",
+      "en": "Your meetings are too confidential to go through an assistant."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 0,
+    "verified_on": "2026-12-26"
+  },
+  {
     "slug": "framer-mcp",
     "name": "Framer MCP",
     "publisher": "Framer",
@@ -1402,6 +1548,69 @@
     "tools": 0,
     "skills": 0,
     "in_stacks": 7,
+    "verified_on": "2026-12-26"
+  },
+  {
+    "slug": "microsoft-clarity-mcp",
+    "name": "Microsoft Clarity MCP",
+    "publisher": "Microsoft",
+    "host_tool": "microsoft-clarity",
+    "host_name": "Microsoft Clarity",
+    "category": "analytics",
+    "summary": {
+      "fr": "Le serveur officiel de Clarity laisse ton assistant interroger les visites de ton site et retrouver les bons enregistrements. Il s'installe sur ton ordinateur, dans Claude pour ordinateur ou VS Code. La page officielle ne cite pas ChatGPT.",
+      "en": "Clarity's official server lets your assistant question your site's visits and find the right recordings. It installs on your computer, in Claude for desktop or VS Code. The official page does not mention ChatGPT."
+    },
+    "card": {
+      "fr": "Où tes visiteurs décrochent, en une question.",
+      "en": "Where visitors drop off, in one question."
+    },
+    "transport": "local",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "all",
+    "kinds": [
+      "read",
+      "write",
+      "delete"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "delete"
+    ],
+    "one_click": [],
+    "clients": [
+      "claude",
+      "vscode"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "local"
+      },
+      {
+        "assistant": "other",
+        "how": "local"
+      }
+    ],
+    "safeguards": [
+      "human_confirmation"
+    ],
+    "for": {
+      "fr": "Clarity tourne sur ton site et tu n'ouvres jamais les enregistrements.",
+      "en": "Clarity runs on your site and you never open the recordings."
+    },
+    "not_for": {
+      "fr": "Tu travailles dans le navigateur, sans application installée sur ton ordinateur.",
+      "en": "You work in the browser, with no app installed on your computer."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 1,
     "verified_on": "2026-12-26"
   },
   {
@@ -2534,6 +2743,74 @@
     "tools": 0,
     "skills": 0,
     "in_stacks": 3,
+    "verified_on": "2026-12-26"
+  },
+  {
+    "slug": "typeform-mcp",
+    "name": "Typeform MCP",
+    "publisher": "Typeform",
+    "host_tool": "typeform",
+    "host_name": "Typeform",
+    "category": "email-productivity",
+    "summary": {
+      "fr": "Le serveur officiel de Typeform laisse ton assistant construire un formulaire, le publier et analyser les réponses. Il gère aussi les contacts et les e-mails automatiques. Une fonction hors de ton offre est refusée au moment de l'utiliser.",
+      "en": "Typeform's official server lets your assistant build a form, publish it and analyse the answers. It also handles contacts and automatic emails. A feature outside your plan is refused when you use it."
+    },
+    "card": {
+      "fr": "Le questionnaire écrit, puis dépouillé.",
+      "en": "The survey written, then analysed."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "all",
+    "kinds": [
+      "read",
+      "write",
+      "delete"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "delete"
+    ],
+    "one_click": [
+      "claude",
+      "chatgpt"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "plugin"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [],
+    "for": {
+      "fr": "Tu lances souvent des formulaires et tu lis les réponses trop tard.",
+      "en": "You often launch forms and read the answers too late."
+    },
+    "not_for": {
+      "fr": "Ton seul formulaire tourne depuis des mois et tu n'y touches plus.",
+      "en": "Your only form has run for months and you never touch it."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 9,
     "verified_on": "2026-12-26"
   },
   {
