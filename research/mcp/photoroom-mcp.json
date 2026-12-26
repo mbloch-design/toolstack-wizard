@@ -1,0 +1,369 @@
+{
+  "slug": "photoroom-mcp",
+  "name": "Photoroom MCP",
+  "publisher": "Photoroom",
+  "official": true,
+  "host_tool": "photoroom",
+  "category": "creation",
+  "summary": {
+    "fr": "Le serveur officiel de Photoroom retouche tes photos de produits depuis la discussion : fond, décor, mannequin, vidéo courte. Il gère aussi ton catalogue de produits. Il faut une offre payante, et chaque image utilise tes crédits.",
+    "en": "Photoroom's official server edits your product photos from the chat: background, setting, model, short video. It also manages your product catalogue. You need a paid plan, and each image uses your credits."
+  },
+  "card": {
+    "fr": "La photo de produit, demandée en une phrase.",
+    "en": "The product photo, asked for in a sentence."
+  },
+  "meta_description": {
+    "fr": "Photoroom dans Claude ou ChatGPT : fond retiré, décor posé, fiche produit mise à jour. Ce qui consomme tes crédits et ce qui part dans ta boutique.",
+    "en": "Photoroom in Claude or ChatGPT: background removed, setting added, product listing updated. What uses your credits and what goes to your online shop."
+  },
+  "examples": [
+    {
+      "fr": "Retire le fond de cette photo de tasse.",
+      "en": "Remove the background from this photo of a mug."
+    },
+    {
+      "fr": "Pose cette bougie sur une table en bois clair.",
+      "en": "Place this candle on a light wooden table."
+    },
+    {
+      "fr": "Montre les produits de mon catalogue.",
+      "en": "Show the products in my catalogue."
+    }
+  ],
+  "for": {
+    "fr": "Tu vends en ligne, tu paies déjà Photoroom et tu prépares souvent des photos.",
+    "en": "You sell online, already pay for Photoroom and often prepare photos."
+  },
+  "not_for": {
+    "fr": "Tu veux régler chaque ombre à la main : l'application s'y prête mieux.",
+    "en": "You want to adjust every shadow by hand: the app suits that better."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Rien au catalogue sans demande",
+        "en": "Nothing in the catalogue unasked"
+      },
+      "icon": "confirm",
+      "fr": "Une image ne rejoint tes produits que si tu le demandes.",
+      "en": "An image only joins your products if you ask for it."
+    },
+    {
+      "title": {
+        "fr": "Un espace à la fois",
+        "en": "One space at a time"
+      },
+      "icon": "limit",
+      "fr": "À la connexion, tu choisis l'espace Photoroom que l'assistant utilisera.",
+      "en": "When connecting, you choose the Photoroom space the assistant will use."
+    },
+    {
+      "title": {
+        "fr": "Un compteur de crédits",
+        "en": "A credit counter"
+      },
+      "icon": "cost",
+      "fr": "Les images de la discussion puisent dans la réserve de ton abonnement.",
+      "en": "Images made in the chat draw on your subscription's allowance."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Il faut une offre Photoroom Pro, Max ou Ultra.",
+      "en": "You need a Photoroom Pro, Max or Ultra plan."
+    },
+    "advanced": {
+      "fr": "Un abonnement API passe par un autre serveur, à une autre adresse.",
+      "en": "An API subscription goes through another server, at another address."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Que peux-tu faire avec Photoroom ?",
+        "en": "What can you do with Photoroom?"
+      },
+      {
+        "fr": "Montre les produits de mon catalogue Photoroom.",
+        "en": "Show the products in my Photoroom catalogue."
+      },
+      {
+        "fr": "Quelle boutique est reliée à mon compte ?",
+        "en": "Which shop is linked to my account?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Retire le fond de cette photo. N'ajoute rien à mon catalogue.",
+        "en": "Remove the background from this photo. Add nothing to my catalogue."
+      },
+      "check": {
+        "fr": "L'image se télécharge depuis la discussion. Elle est aussi dans l'historique des outils IA de Photoroom.",
+        "en": "The image downloads from the chat. It is also in Photoroom's AI tools history."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Le lien de téléchargement ne marche plus ? Il expire vite. Demande-en un nouveau, l'image est gardée.",
+      "en": "The download link no longer works? It expires quickly. Ask for a new one, the image is kept."
+    },
+    {
+      "fr": "Ton abonnement API ne passe plus ? Depuis novembre 2026, il faut l'adresse qui finit par /mcp-api.",
+      "en": "Your API subscription no longer works? Since November 2026, it needs the address ending in /mcp-api."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.photoroom.com/mcp. Connexion avec ton compte, sans clé d'API.",
+      "en": "Server address: https://mcp.photoroom.com/mcp. Sign-in with your account, no API key."
+    },
+    {
+      "fr": "Dans une équipe Claude, le propriétaire ajoute d'abord le connecteur. Chacun relie ensuite son compte.",
+      "en": "In a Claude team, the owner adds the connector first. Everyone then links their own account."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "specific",
+  "plan_note": {
+    "fr": "Offres Pro, Max et Ultra, d'après le centre d'aide de Photoroom (lu le 26 décembre 2026).",
+    "en": "Pro, Max and Ultra plans, per Photoroom's help centre (read on 26 December 2026)."
+  },
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Parcourir ta boutique et tes produits",
+      "en": "Browse your store and products"
+    },
+    {
+      "kind": "write",
+      "fr": "Retoucher et créer des images, rédiger une fiche produit",
+      "en": "Edit and create images, write a product listing"
+    },
+    {
+      "kind": "send",
+      "fr": "Publier les changements d'une fiche dans ta boutique",
+      "en": "Publish listing changes to your shop"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "voir les produits de ta boutique",
+        "en": "see your shop's products"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "changer un fond, préparer une fiche",
+        "en": "change a background, prepare a listing"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "mettre à jour une fiche visible par tes clients",
+        "en": "update a listing your customers can see"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "url"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre Customize, puis Connectors. Ajoute un connecteur personnalisé, colle l'adresse du serveur et connecte Photoroom.",
+        "en": "In Claude, open Customize, then Connectors. Add a custom connector, paste the server address and connect Photoroom."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Dans ChatGPT, installe l'application officielle Photoroom depuis les plugins, puis écris @Photoroom dans ta demande.",
+        "en": "In ChatGPT, install the official Photoroom app from the plugins, then type @Photoroom in your request."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude mcp add --transport http Photoroom https://mcp.photoroom.com/mcp"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.photoroom.com/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "claude-code",
+    "Codex",
+    "cursor",
+    "Grok",
+    "Meta Muse"
+  ],
+  "docs_url": "https://help.photoroom.com/en/articles/15277320-what-is-the-photoroom-mcp",
+  "sources": [
+    {
+      "label": "Photoroom — présentation du MCP",
+      "url": "https://help.photoroom.com/en/articles/15277320-what-is-the-photoroom-mcp"
+    },
+    {
+      "label": "Photoroom — connecter Claude",
+      "url": "https://help.photoroom.com/en/articles/18851236-connect-the-photoroom-mcp-to-claude"
+    },
+    {
+      "label": "Photoroom — créer des images",
+      "url": "https://help.photoroom.com/en/articles/15271958-generate-images-with-the-photoroom-mcp"
+    },
+    {
+      "label": "Photoroom — page du MCP",
+      "url": "https://www.photoroom.com/mcp"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tu paies déjà Photoroom et tu vis dans ton assistant ? Branche-le pour les petites séries. Garde l'application pour les réglages fins.",
+      "en": "Already paying for Photoroom and living in your assistant? Plug it in for small series. Keep the app for fine adjustments.",
+      "source": "https://help.photoroom.com/en/articles/15277320-what-is-the-photoroom-mcp"
+    },
+    "intro": {
+      "fr": "La nouvelle collection est là, les photos aussi, prises sur un coin de table. Ici, tu les déposes et tu décris le décor. Le connecteur, c'est le lien entre ton assistant et Photoroom. Vérifie juste que ta tasse bleue est restée bleue.",
+      "en": "The new collection is here, and so are the photos, taken on a corner of the table. Here, you drop them in and describe the setting. The connector is the link between your assistant and Photoroom. Just check that your blue mug stayed blue."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "La nouvelle collection",
+          "en": "The new collection"
+        },
+        "ask": {
+          "fr": "Retire le fond de ces cinq photos avec Photoroom et mets-les sur blanc.",
+          "en": "Remove the background from these five photos with Photoroom and put them on white."
+        },
+        "gain": {
+          "fr": "Cinq images prêtes pour la boutique.",
+          "en": "Five images ready for the shop."
+        },
+        "source": "https://help.photoroom.com/en/articles/15271958-generate-images-with-the-photoroom-mcp",
+        "icon": "shop"
+      },
+      {
+        "title": {
+          "fr": "Le vêtement à montrer",
+          "en": "The garment to show"
+        },
+        "ask": {
+          "fr": "Crée une vue à plat de cette robe, sur fond blanc, avec Photoroom.",
+          "en": "Create a flat lay of this dress, on a white background, with Photoroom."
+        },
+        "gain": {
+          "fr": "Une vue de plus, sans séance photo.",
+          "en": "One more view, without a photo shoot."
+        },
+        "source": "https://help.photoroom.com/en/articles/15271958-generate-images-with-the-photoroom-mcp",
+        "icon": "design"
+      },
+      {
+        "title": {
+          "fr": "La fiche à rafraîchir",
+          "en": "The listing to refresh"
+        },
+        "ask": {
+          "fr": "Propose un meilleur titre et une meilleure description pour ce produit. Ne publie rien.",
+          "en": "Suggest a better title and description for this product. Publish nothing."
+        },
+        "gain": {
+          "fr": "Une proposition à valider dans ton catalogue.",
+          "en": "A suggestion to approve in your catalogue."
+        },
+        "source": "https://help.photoroom.com/en/articles/15277320-what-is-the-photoroom-mcp",
+        "icon": "post"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Règle une photo, puis la série",
+          "en": "Fix one photo, then the series"
+        },
+        "source": "https://help.photoroom.com/en/articles/15271958-generate-images-with-the-photoroom-mcp",
+        "icon": "credits",
+        "fr": "Chaque création utilise des crédits. Trouve le bon décor sur une image avant de lancer les autres.",
+        "en": "Each creation uses credits. Find the right setting on one image before running the others."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Le produit a changé d'allure ?",
+          "en": "The product looks different?"
+        },
+        "fr": "Un décor ou un mannequin créé par IA peut modifier un détail de l'objet.",
+        "en": "An AI-made setting or model can alter a detail of the object.",
+        "workaround": {
+          "fr": "Compare avec ta photo avant de publier : couleur, taille, matière.",
+          "en": "Compare with your photo before publishing: colour, size, material."
+        },
+        "source": "https://www.photoroom.com/mcp",
+        "community": false,
+        "icon": "brand"
+      },
+      {
+        "title": {
+          "fr": "Une fiche est partie en ligne ?",
+          "en": "A listing went live?"
+        },
+        "fr": "L'assistant peut aussi publier les mises à jour de ton catalogue.",
+        "en": "The assistant can also publish updates to your catalogue.",
+        "workaround": {
+          "fr": "Écris « ne publie rien », puis valide toi-même.",
+          "en": "Write “publish nothing”, then approve it yourself."
+        },
+        "source": "https://help.photoroom.com/en/articles/15277320-what-is-the-photoroom-mcp",
+        "community": false,
+        "icon": "confirm"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Photoroom — présentation du MCP",
+        "url": "https://help.photoroom.com/en/articles/15277320-what-is-the-photoroom-mcp"
+      },
+      {
+        "label": "Photoroom — créer des images",
+        "url": "https://help.photoroom.com/en/articles/15271958-generate-images-with-the-photoroom-mcp"
+      },
+      {
+        "label": "Photoroom — page du MCP",
+        "url": "https://www.photoroom.com/mcp"
+      }
+    ]
+  }
+}

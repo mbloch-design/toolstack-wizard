@@ -4790,6 +4790,355 @@
       "host_name": "ClickUp"
     },
     {
+      "slug": "deepl-mcp",
+      "name": "DeepL MCP",
+      "publisher": "DeepL",
+      "official": true,
+      "host_tool": "deepl",
+      "category": "ai-general",
+      "summary": {
+        "fr": "Le serveur officiel de DeepL traduit et corrige tes textes et tes fichiers sans quitter la discussion. L'offre gratuite y donne accès. Le ton, les glossaires et les règles de style demandent une offre payante.",
+        "en": "DeepL's official server translates and corrects your texts and files without leaving the chat. The free plan gives access. Tone, glossaries and style rules require a paid plan."
+      },
+      "card": {
+        "fr": "Un fichier traduit, sans changer d'onglet.",
+        "en": "A file translated, without switching tabs."
+      },
+      "meta_description": {
+        "fr": "DeepL dans Claude ou ChatGPT : un e-mail traduit, un devis rendu en anglais, tes termes de métier respectés. Ce que l'offre gratuite ne permet pas.",
+        "en": "DeepL in Claude or ChatGPT: an email translated, a quote turned into English, your trade terms respected. And what the free plan does not let you do."
+      },
+      "examples": [
+        {
+          "fr": "Traduis cet e-mail en allemand.",
+          "en": "Translate this email into German."
+        },
+        {
+          "fr": "Traduis ma proposition Word en anglais.",
+          "en": "Translate my Word proposal into English."
+        },
+        {
+          "fr": "Quels glossaires ai-je dans DeepL ?",
+          "en": "Which glossaries do I have in DeepL?"
+        }
+      ],
+      "for": {
+        "fr": "Tu écris à des clients étrangers et tu tiens à la qualité de DeepL.",
+        "en": "You write to clients abroad and care about DeepL's quality."
+      },
+      "not_for": {
+        "fr": "Ton assistant traduit déjà tes e-mails courts assez bien pour toi.",
+        "en": "Your assistant already translates your short emails well enough for you."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Les outils suivent ton offre",
+            "en": "Tools follow your plan"
+          },
+          "icon": "limit",
+          "fr": "L'assistant ne voit que ce que ton offre et tes droits permettent.",
+          "en": "The assistant only sees what your plan and your rights allow."
+        },
+        {
+          "title": {
+            "fr": "Un accès qui se coupe",
+            "en": "Access you can cut"
+          },
+          "icon": "cut",
+          "fr": "Quand l'assistant rend son accès, DeepL le ferme aussitôt.",
+          "en": "When the assistant gives up its access, DeepL closes it at once."
+        },
+        {
+          "title": {
+            "fr": "Le blocage par l'équipe",
+            "en": "Blocking by the team"
+          },
+          "icon": "admin",
+          "fr": "L'administrateur d'une équipe DeepL peut interdire les assistants à tout le monde.",
+          "en": "A DeepL team's admin can forbid assistants for everyone."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Ouvert dès l'offre gratuite de DeepL, pour traduire textes, fichiers et images.",
+          "en": "Open from DeepL's free plan, to translate texts, files and images."
+        },
+        "advanced": {
+          "fr": "Choisir le ton, appliquer un glossaire ou une règle de style demande une offre payante.",
+          "en": "Choosing the tone, or applying a glossary or a style rule, requires a paid plan."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Quelles langues DeepL propose-t-il ?",
+            "en": "Which languages does DeepL offer?"
+          },
+          {
+            "fr": "Liste mes glossaires.",
+            "en": "List my glossaries."
+          },
+          {
+            "fr": "Corrige les fautes de ce paragraphe.",
+            "en": "Correct the mistakes in this paragraph."
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Traduis « Bonjour, voici le devis » en anglais et en espagnol.",
+            "en": "Translate “Hello, here is the quote” into French and Spanish."
+          },
+          "check": {
+            "fr": "Les deux versions s'affichent dans la discussion. Rien ne change dans ton compte.",
+            "en": "Both versions appear in the chat. Nothing changes in your account."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Un fichier ne part pas depuis Claude ? Choisis-le dans la fenêtre d'envoi qui s'affiche dans la discussion.",
+          "en": "A file will not go through from Claude? Pick it in the upload window that appears in the chat."
+        },
+        {
+          "fr": "La connexion est refusée ? L'administrateur de ton équipe DeepL a peut-être coupé l'accès des assistants.",
+          "en": "The sign-in is refused? Your DeepL team's admin may have turned off access for assistants."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.deepl.com/v1/mcp. Connexion par OAuth, sans clé d'API.",
+          "en": "Server address: https://mcp.deepl.com/v1/mcp. Sign-in by OAuth, no API key."
+        },
+        {
+          "fr": "Un ancien serveur s'installe sur ton ordinateur avec une clé d'API. DeepL conseille celui en ligne.",
+          "en": "An older server installs on your computer with an API key. DeepL recommends the online one."
+        },
+        {
+          "fr": "Une demande vers plusieurs langues compte une traduction par langue.",
+          "en": "A request into several languages counts one translation per language."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire tes glossaires, tes règles de style et les langues proposées",
+          "en": "Read your glossaries, style rules and available languages"
+        },
+        {
+          "kind": "write",
+          "fr": "Traduire, reformuler et corriger ; créer un glossaire",
+          "en": "Translate, rephrase and correct; create a glossary"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer un glossaire ou une règle de style",
+          "en": "Delete a glossary or a style rule"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "voir les termes de tes glossaires",
+            "en": "see the terms in your glossaries"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "traduire un devis, ajouter un terme au glossaire",
+            "en": "translate a quote, add a term to the glossary"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "effacer un glossaire partagé avec l'équipe",
+            "en": "delete a glossary shared with the team"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "admin_controls"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre l'annuaire des connecteurs, cherche DeepL et connecte ton compte.",
+            "en": "In Claude, open the connector directory, search for DeepL and connect your account."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Dans ChatGPT, ouvre les plugins, cherche DeepL et connecte ton compte.",
+            "en": "In ChatGPT, open the plugins, search for DeepL and connect your account."
+          }
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.deepl.com/v1/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "Microsoft Copilot",
+        "cursor",
+        "vscode"
+      ],
+      "docs_url": "https://developers.deepl.com/docs/mcp",
+      "sources": [
+        {
+          "label": "DeepL — serveur MCP en ligne",
+          "url": "https://developers.deepl.com/docs/mcp"
+        },
+        {
+          "label": "DeepL — page tarifs",
+          "url": "https://www.deepl.com/fr/pro"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tu traduis des fichiers pour tes clients ? Branche DeepL, même en gratuit, et juge sur un vrai document. Pour deux phrases, ton assistant seul suffit.",
+          "en": "Do you translate files for clients? Plug in DeepL, even on the free plan, and judge on a real document. For two sentences, your assistant alone is enough.",
+          "source": "https://developers.deepl.com/docs/mcp"
+        },
+        "intro": {
+          "fr": "La proposition est prête, et le client demande la version anglaise pour demain. Ici, tu la déposes dans la discussion et tu la récupères traduite. Le connecteur, c'est le lien entre ton assistant et DeepL. Relis quand même : le client, lui, lira tout.",
+          "en": "The proposal is ready, and the client wants the English version by tomorrow. Here, you drop it into the chat and get it back translated. The connector is the link between your assistant and DeepL. Still, read it through: the client will."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Le devis à traduire",
+              "en": "The quote to translate"
+            },
+            "ask": {
+              "fr": "Traduis ce devis Word en anglais avec DeepL et rends-moi le fichier.",
+              "en": "Translate this Word quote into English with DeepL and give me the file back."
+            },
+            "gain": {
+              "fr": "Un fichier à relire, pas à recopier.",
+              "en": "A file to review, not to retype."
+            },
+            "source": "https://developers.deepl.com/docs/mcp",
+            "icon": "doc"
+          },
+          {
+            "title": {
+              "fr": "L'e-mail délicat",
+              "en": "The delicate email"
+            },
+            "ask": {
+              "fr": "Traduis ma réponse en allemand avec DeepL, puis explique-moi les phrases qui sonnent trop sec.",
+              "en": "Translate my reply into German with DeepL, then point out the sentences that sound too blunt."
+            },
+            "gain": {
+              "fr": "Le bon message, dans la bonne langue.",
+              "en": "The right message, in the right language."
+            },
+            "source": "https://developers.deepl.com/docs/mcp",
+            "icon": "email"
+          },
+          {
+            "title": {
+              "fr": "Les mots du métier",
+              "en": "The trade terms"
+            },
+            "ask": {
+              "fr": "Relève dans ce texte les termes à ajouter à mon glossaire. Montre-moi la liste avant de l'enregistrer.",
+              "en": "Pick out the terms in this text to add to my glossary. Show me the list before saving it."
+            },
+            "gain": {
+              "fr": "Le même mot partout, avec une offre payante.",
+              "en": "The same word everywhere, with a paid plan."
+            },
+            "source": "https://developers.deepl.com/docs/mcp",
+            "icon": "data"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Nomme DeepL dans ta demande",
+              "en": "Name DeepL in your request"
+            },
+            "source": "https://developers.deepl.com/docs/mcp",
+            "icon": "brief",
+            "fr": "Ton assistant sait aussi traduire seul. Écris « avec DeepL » pour être sûr de passer par lui.",
+            "en": "Your assistant can also translate by itself. Write “with DeepL” to be sure it goes through it."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Le glossaire est ignoré ?",
+              "en": "The glossary is ignored?"
+            },
+            "fr": "Avec l'offre gratuite, les outils de glossaire et de style sont cachés à l'assistant.",
+            "en": "On the free plan, the glossary and style tools are hidden from the assistant.",
+            "workaround": {
+              "fr": "Donne tes termes dans la demande, puis vérifie-les dans le résultat.",
+              "en": "Give your terms in the request, then check them in the result."
+            },
+            "source": "https://developers.deepl.com/docs/mcp",
+            "community": false,
+            "icon": "limit"
+          },
+          {
+            "title": {
+              "fr": "Un glossaire d'équipe a changé ?",
+              "en": "A team glossary changed?"
+            },
+            "fr": "Avec les droits nécessaires, l'assistant peut modifier ou effacer un glossaire que d'autres utilisent.",
+            "en": "With the right permissions, the assistant can edit or delete a glossary others use.",
+            "workaround": {
+              "fr": "Demande toujours la liste des changements avant de valider.",
+              "en": "Always ask for the list of changes before approving."
+            },
+            "source": "https://developers.deepl.com/docs/mcp",
+            "community": false,
+            "icon": "rights"
+          }
+        ],
+        "sources": [
+          {
+            "label": "DeepL — serveur MCP en ligne",
+            "url": "https://developers.deepl.com/docs/mcp"
+          }
+        ]
+      },
+      "host_name": "DeepL"
+    },
+    {
       "slug": "figma-mcp-desktop",
       "name": "Figma MCP server (desktop)",
       "publisher": "Figma",
@@ -5845,6 +6194,373 @@
         }
       ],
       "host_name": "Figma"
+    },
+    {
+      "slug": "framer-mcp",
+      "name": "Framer MCP",
+      "publisher": "Framer",
+      "official": true,
+      "host_tool": "framer",
+      "category": "design-tools",
+      "summary": {
+        "fr": "Le serveur officiel de Framer laisse ton assistant travailler dans tes projets. Il touche aux pages, aux textes et au CMS. Tout reste modifiable dans Framer. Il peut aussi publier, donc précise quand il doit s'arrêter.",
+        "en": "Framer's official server lets your assistant work in your projects: pages, copy, layouts and CMS content. Everything stays editable in Framer. It can also publish, so say when it must stop."
+      },
+      "card": {
+        "fr": "Une page montée, à finir dans Framer.",
+        "en": "A page put together, to finish in Framer."
+      },
+      "meta_description": {
+        "fr": "Framer dans Claude, ChatGPT ou Cursor : une page montée avec tes styles, le CMS rempli, le SEO relu. Comment relire avant que tout parte en ligne.",
+        "en": "Framer in Claude, ChatGPT or Cursor: a page built with your styles, the CMS filled in, SEO reviewed. How to check the work before it all goes live."
+      },
+      "examples": [
+        {
+          "fr": "Liste les collections CMS de ce projet.",
+          "en": "List the CMS collections in this project."
+        },
+        {
+          "fr": "Crée une page Tarifs avec mes styles et mes composants.",
+          "en": "Create a Pricing page with my styles and components."
+        },
+        {
+          "fr": "Quelles images n'ont pas de texte alternatif ?",
+          "en": "Which images have no alt text?"
+        }
+      ],
+      "for": {
+        "fr": "Tu as un site Framer avec des styles propres et du contenu à tenir à jour.",
+        "en": "You have a Framer site with clean styles and content to keep up to date."
+      },
+      "not_for": {
+        "fr": "Tu cherches encore ta direction visuelle : commence sur le canevas.",
+        "en": "You are still looking for your visual direction: start on the canvas."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Une branche pour relire",
+            "en": "A branch for review"
+          },
+          "icon": "confirm",
+          "fr": "Demande le travail dans une branche. Tu compares, puis tu fusionnes.",
+          "en": "Ask for the work in a branch. You compare, then merge."
+        },
+        {
+          "title": {
+            "fr": "Rien en ligne avant publication",
+            "en": "Nothing live before publishing"
+          },
+          "icon": "read",
+          "fr": "Les changements restent dans le projet tant que toi ou l'assistant ne publiez pas.",
+          "en": "Changes stay in the project until you or the assistant publish."
+        },
+        {
+          "title": {
+            "fr": "Les droits de ton compte",
+            "en": "Your account's rights"
+          },
+          "icon": "account",
+          "fr": "L'assistant accède aux projets ouverts à ton compte Framer, pas aux autres.",
+          "en": "The assistant reaches the projects open to your Framer account, not the others."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "L'aide de Framer n'annonce aucune offre obligatoire pour se connecter.",
+          "en": "Framer's help states no required plan to connect."
+        },
+        "advanced": {
+          "fr": "Dans une équipe, l'administrateur doit parfois approuver la connexion.",
+          "en": "In a team, the admin sometimes has to approve the connection."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Liste les pages de ce projet Framer : [lien].",
+            "en": "List the pages in this Framer project: [link]."
+          },
+          {
+            "fr": "Quelles collections contient le CMS ?",
+            "en": "Which collections does the CMS contain?"
+          },
+          {
+            "fr": "Relève les titres et descriptions SEO manquants.",
+            "en": "Point out missing SEO titles and descriptions."
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée une branche « Test ToolTrim » et change le titre de l'accueil. Ne publie pas.",
+            "en": "Create a “ToolTrim test” branch and change the home page heading. Do not publish."
+          },
+          "check": {
+            "fr": "La branche apparaît dans Framer. Le site en ligne n'a pas bougé.",
+            "en": "The branch appears in Framer. The live site has not moved."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "L'assistant ouvre le mauvais projet ? Donne-lui le lien complet, pas seulement le nom.",
+          "en": "The assistant opens the wrong project? Give it the full link, not just the name."
+        },
+        {
+          "fr": "Le projet reste introuvable ? Vérifie que tu as connecté le compte Framer qui y a accès.",
+          "en": "The project cannot be found? Check that you connected the Framer account with access to it."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.framer.com/mcp. Connexion par OAuth.",
+          "en": "Server address: https://mcp.framer.com/mcp. Sign-in by OAuth."
+        },
+        {
+          "fr": "L'éditeur Framer peut rester fermé pendant le travail.",
+          "en": "The Framer editor can stay closed during the work."
+        },
+        {
+          "fr": "L'ancien outil en ligne de commande @framer/agent est en cours d'arrêt.",
+          "en": "The older @framer/agent command-line tool is being retired."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "plan_note": {
+        "fr": "L'aide de Framer ne cite aucune offre obligatoire (lue le 26 décembre 2026).",
+        "en": "Framer's help names no required plan (read on 26 December 2026)."
+      },
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire pages, contenus du CMS et réglages SEO",
+          "en": "Read pages, CMS content and SEO settings"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et modifier pages, mises en page et contenus",
+          "en": "Create and edit pages, layouts and content"
+        },
+        {
+          "kind": "send",
+          "fr": "Publier le site, si tu le demandes",
+          "en": "Publish the site, if you ask"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "relire la structure et les textes du site",
+            "en": "review the site's structure and copy"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "monter une page, remplir une collection",
+            "en": "build a page, fill a collection"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "mettre en ligne une nouvelle version",
+            "en": "put a new version live"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Ouvre la fiche Framer dans l'annuaire de Claude, puis « Connect to Claude ». Connecte-toi à Framer et accepte.",
+            "en": "Open the Framer listing in Claude's directory, then “Connect to Claude”. Sign in to Framer and approve."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Ouvre la fiche Framer dans les plugins de ChatGPT, puis « Install Plugin ». Connecte-toi à Framer et accepte.",
+            "en": "Open the Framer listing in ChatGPT's plugins, then “Install Plugin”. Sign in to Framer and approve."
+          }
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.framer.com/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "claude-code",
+        "Codex",
+        "cursor",
+        "vscode",
+        "Grok",
+        "Windsurf",
+        "Perplexity"
+      ],
+      "docs_url": "https://www.framer.com/help/articles/getting-started-with-framer-mcp/",
+      "sources": [
+        {
+          "label": "Framer — premiers pas avec le MCP",
+          "url": "https://www.framer.com/help/articles/getting-started-with-framer-mcp/"
+        },
+        {
+          "label": "Framer — ce que permet le MCP",
+          "url": "https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/"
+        },
+        {
+          "label": "Framer — page du MCP",
+          "url": "https://www.framer.com/mcp/"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Ton site Framer a déjà ses styles et ses composants ? Confie-lui les pages répétitives et le CMS. Fais-le travailler dans une branche.",
+          "en": "Does your Framer site already have its styles and components? Hand over the repetitive pages and the CMS. Have it work in a branch.",
+          "source": "https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/"
+        },
+        "intro": {
+          "fr": "Le design est beau. Restent douze études de cas à saisir, et personne ne se dispute la place. Ici, tu fournis les textes et l'assistant remplit les pages. Le connecteur, c'est le lien entre ton assistant et Framer. La touche finale reste sur le canevas.",
+          "en": "The design looks great. Twelve case studies are left to enter, and nobody is fighting for the job. Here, you supply the copy and the assistant fills the pages. The connector is the link between your assistant and Framer. The final touch stays on the canvas."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Les études de cas à saisir",
+              "en": "The case studies to enter"
+            },
+            "ask": {
+              "fr": "Ajoute ces trois études de cas à la collection Projets, dans une branche. Ne publie pas.",
+              "en": "Add these three case studies to the Projects collection, in a branch. Do not publish."
+            },
+            "gain": {
+              "fr": "Le contenu en place, la relecture pour toi.",
+              "en": "Content in place, the review for you."
+            },
+            "source": "https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/",
+            "icon": "data"
+          },
+          {
+            "title": {
+              "fr": "La page qui manque",
+              "en": "The missing page"
+            },
+            "ask": {
+              "fr": "Crée une page Services à partir de l'accueil, avec les styles et composants du projet.",
+              "en": "Create a Services page based on the home page, with the project's styles and components."
+            },
+            "gain": {
+              "fr": "Une base cohérente à ajuster.",
+              "en": "A consistent base to adjust."
+            },
+            "source": "https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/",
+            "icon": "web"
+          },
+          {
+            "title": {
+              "fr": "La relecture avant lancement",
+              "en": "The pre-launch review"
+            },
+            "ask": {
+              "fr": "Vérifie les titres, les descriptions et les textes alternatifs. Donne-moi la liste sans rien corriger.",
+              "en": "Check headings, descriptions and alt text. Give me the list without fixing anything."
+            },
+            "gain": {
+              "fr": "Les oublis repérés avant tes visiteurs.",
+              "en": "Gaps spotted before your visitors do."
+            },
+            "source": "https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/",
+            "icon": "search"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Commence par une petite demande",
+              "en": "Start with a small request"
+            },
+            "source": "https://www.framer.com/help/articles/getting-started-with-framer-mcp/",
+            "icon": "brief",
+            "fr": "Liste d'abord les collections, ou change un seul titre. Tu verras s'il travaille dans le bon projet.",
+            "en": "List the collections first, or change a single heading. You will see if it works in the right project."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Le site a changé en ligne ?",
+              "en": "The live site changed?"
+            },
+            "fr": "L'assistant peut publier si ta demande le laisse entendre.",
+            "en": "The assistant can publish if your request suggests it.",
+            "workaround": {
+              "fr": "Termine par « ne publie pas » et mets en ligne depuis Framer.",
+              "en": "End with “do not publish” and go live from Framer."
+            },
+            "source": "https://www.framer.com/mcp/",
+            "community": false,
+            "icon": "confirm"
+          },
+          {
+            "title": {
+              "fr": "La page ne ressemble pas au reste ?",
+              "en": "The page looks out of place?"
+            },
+            "fr": "Sans consigne, l'assistant peut créer ses propres blocs au lieu de reprendre les tiens.",
+            "en": "Without guidance, the assistant may create its own blocks instead of reusing yours.",
+            "workaround": {
+              "fr": "Nomme la page modèle et demande tes styles et composants.",
+              "en": "Name the reference page and ask for your styles and components."
+            },
+            "source": "https://www.framer.com/help/articles/getting-started-with-framer-mcp/",
+            "community": false,
+            "icon": "brand"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Framer — premiers pas avec le MCP",
+            "url": "https://www.framer.com/help/articles/getting-started-with-framer-mcp/"
+          },
+          {
+            "label": "Framer — ce que permet le MCP",
+            "url": "https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/"
+          },
+          {
+            "label": "Framer — page du MCP",
+            "url": "https://www.framer.com/mcp/"
+          }
+        ]
+      },
+      "host_name": "Framer"
     },
     {
       "slug": "google-analytics-mcp",
@@ -7599,6 +8315,375 @@
         ]
       },
       "host_name": "Mailchimp"
+    },
+    {
+      "slug": "mailerlite-mcp",
+      "name": "MailerLite MCP",
+      "publisher": "MailerLite",
+      "official": true,
+      "host_tool": "mailerlite",
+      "category": "email-productivity",
+      "summary": {
+        "fr": "Le serveur officiel de MailerLite ouvre tes campagnes, tes abonnés et tes automatisations à ton assistant. Il analyse, rédige et prépare. Il peut aussi programmer un envoi à toute ta liste, donc garde cette étape pour toi.",
+        "en": "MailerLite's official server opens your campaigns, subscribers and automations to your assistant. It analyses, writes and prepares. It can also schedule a send to your whole list, so keep that step for yourself."
+      },
+      "card": {
+        "fr": "La newsletter préparée, l'envoi pour toi.",
+        "en": "The newsletter prepared, the sending is yours."
+      },
+      "meta_description": {
+        "fr": "MailerLite dans Claude ou ChatGPT : tes meilleures newsletters comparées, la prochaine en brouillon, un parcours monté. L'envoi reste ta décision.",
+        "en": "MailerLite in Claude or ChatGPT: your best newsletters compared, the next one drafted, a welcome series built. Sending it all remains your decision."
+      },
+      "examples": [
+        {
+          "fr": "Quelles newsletters ont eu le plus de clics ?",
+          "en": "Which newsletters got the most clicks?"
+        },
+        {
+          "fr": "Prépare un brouillon de campagne pour mon atelier.",
+          "en": "Prepare a campaign draft for my workshop."
+        },
+        {
+          "fr": "Combien de personnes se sont inscrites le mois dernier ?",
+          "en": "How many people signed up last month?"
+        }
+      ],
+      "for": {
+        "fr": "Tu écris une newsletter avec MailerLite et tu regardes rarement les chiffres.",
+        "en": "You write a newsletter with MailerLite and rarely look at the numbers."
+      },
+      "not_for": {
+        "fr": "Tu utilises encore l'ancienne version, MailerLite Classic : elle a sa propre documentation.",
+        "en": "You still use the old version, MailerLite Classic: it has its own documentation."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Des automatisations éteintes",
+            "en": "Automations kept off"
+          },
+          "icon": "confirm",
+          "fr": "Un parcours construit par l'assistant arrive en brouillon et reste arrêté.",
+          "en": "A series built by the assistant arrives as a draft and stays off."
+        },
+        {
+          "title": {
+            "fr": "Un essai à blanc",
+            "en": "A dry run"
+          },
+          "icon": "read",
+          "fr": "L'assistant peut dérouler un parcours étape par étape, sans rien envoyer.",
+          "en": "The assistant can walk through a series step by step, without sending anything."
+        },
+        {
+          "title": {
+            "fr": "Une programmation annulable",
+            "en": "A schedule you can cancel"
+          },
+          "icon": "cut",
+          "fr": "Une campagne programmée peut être annulée avant son départ.",
+          "en": "A scheduled campaign can be cancelled before it goes out."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "La documentation de MailerLite n'annonce aucune offre obligatoire.",
+          "en": "MailerLite's documentation states no required plan."
+        },
+        "advanced": {
+          "fr": "Pour ChatGPT, elle demande un compte Plus ou Pro et le mode développeur.",
+          "en": "For ChatGPT, it asks for a Plus or Pro account and developer mode."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Combien d'abonnés actifs ai-je ?",
+            "en": "How many active subscribers do I have?"
+          },
+          {
+            "fr": "Classe mes dernières campagnes par taux de clic.",
+            "en": "Rank my latest campaigns by click rate."
+          },
+          {
+            "fr": "Liste mes groupes d'abonnés.",
+            "en": "List my subscriber groups."
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée un groupe vide nommé « Test ToolTrim ».",
+            "en": "Create an empty group called “ToolTrim test”."
+          },
+          "check": {
+            "fr": "Le groupe apparaît dans MailerLite, sans abonné. Supprime-le ensuite.",
+            "en": "The group appears in MailerLite, with no subscribers. Delete it afterwards."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "ChatGPT ne propose pas MailerLite ? Active le mode développeur, puis ajoute l'adresse du serveur à la main.",
+          "en": "ChatGPT does not offer MailerLite? Turn on developer mode, then add the server address by hand."
+        },
+        {
+          "fr": "L'assistant choisit le mauvais outil ? Nomme la campagne ou le groupe exact.",
+          "en": "The assistant picks the wrong tool? Name the exact campaign or group."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.mailerlite.com/mcp. Connexion par OAuth.",
+          "en": "Server address: https://mcp.mailerlite.com/mcp. Sign-in by OAuth."
+        },
+        {
+          "fr": "Le serveur couvre aussi les formulaires, les segments et les données d'une boutique.",
+          "en": "The server also covers forms, segments and shop data."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "plan_note": {
+        "fr": "La documentation ne cite aucune offre obligatoire (lue le 26 décembre 2026).",
+        "en": "The documentation names no required plan (read on 26 December 2026)."
+      },
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire campagnes, abonnés, clics et ventes",
+          "en": "Read campaigns, subscribers, clicks and sales"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer campagnes, groupes, formulaires et automatisations",
+          "en": "Create campaigns, groups, forms and automations"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer une campagne, un groupe ou un abonné",
+          "en": "Delete a campaign, a group or a subscriber"
+        },
+        {
+          "kind": "send",
+          "fr": "Programmer une campagne, activer une automatisation",
+          "en": "Schedule a campaign, turn on an automation"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "voir qui ouvre et qui clique",
+            "en": "see who opens and who clicks"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "préparer une campagne, créer un groupe",
+            "en": "prepare a campaign, create a group"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "effacer un groupe ou un formulaire",
+            "en": "delete a group or a form"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "programmer l'envoi à tes abonnés",
+            "en": "schedule the send to your subscribers"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre Settings, puis Connectors. Ajoute un connecteur personnalisé, colle l'adresse du serveur et connecte-toi.",
+            "en": "In Claude, open Settings, then Connectors. Add a custom connector, paste the server address and sign in."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Dans ChatGPT, active le mode développeur dans les réglages des connecteurs. Crée un connecteur avec l'adresse du serveur, puis connecte-toi.",
+            "en": "In ChatGPT, turn on developer mode in the connector settings. Create a connector with the server address, then sign in."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude mcp add --transport http mailerlite https://mcp.mailerlite.com/mcp"
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.mailerlite.com/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "claude-code",
+        "Gemini CLI",
+        "cursor",
+        "vscode"
+      ],
+      "docs_url": "https://developers.mailerlite.com/mcp",
+      "sources": [
+        {
+          "label": "MailerLite — serveur MCP",
+          "url": "https://developers.mailerlite.com/mcp"
+        },
+        {
+          "label": "MailerLite — exemples de demandes",
+          "url": "https://developers.mailerlite.com/mcp/examples"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tu as des mois de newsletters jamais analysées ? Commence par là. Laisse-lui ensuite préparer la prochaine, et garde l'envoi.",
+          "en": "Months of newsletters you never analysed? Start there. Then let it prepare the next one, and keep the sending.",
+          "source": "https://developers.mailerlite.com/mcp/examples"
+        },
+        "intro": {
+          "fr": "La newsletter part le jeudi, et le jeudi arrive toujours le mercredi soir. Ici, tu demandes ce qui a plu, puis un premier jet. Le connecteur, c'est le lien entre ton assistant et MailerLite. Un e-mail envoyé ne revient pas : relis avant.",
+          "en": "The newsletter goes out on Thursday, and Thursday always shows up on Wednesday night. Here, you ask what people liked, then get a first draft. The connector is the link between your assistant and MailerLite. A sent email does not come back: read it first."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Ce qui a vraiment plu",
+              "en": "What people really liked"
+            },
+            "ask": {
+              "fr": "Classe mes dix dernières newsletters par clics et dis-moi ce que les meilleures ont en commun.",
+              "en": "Rank my last ten newsletters by clicks and tell me what the best ones have in common."
+            },
+            "gain": {
+              "fr": "Un sujet choisi sur des faits.",
+              "en": "A topic chosen on facts."
+            },
+            "source": "https://developers.mailerlite.com/mcp/examples",
+            "icon": "chart"
+          },
+          {
+            "title": {
+              "fr": "Le premier jet",
+              "en": "The first draft"
+            },
+            "ask": {
+              "fr": "Prépare une campagne en brouillon pour annoncer mon atelier. Propose trois objets. Ne programme rien.",
+              "en": "Prepare a draft campaign to announce my workshop. Suggest three subject lines. Schedule nothing."
+            },
+            "gain": {
+              "fr": "Un brouillon à relire dans MailerLite.",
+              "en": "A draft to review in MailerLite."
+            },
+            "source": "https://developers.mailerlite.com/mcp",
+            "icon": "email"
+          },
+          {
+            "title": {
+              "fr": "L'accueil des inscrits",
+              "en": "Welcoming new sign-ups"
+            },
+            "ask": {
+              "fr": "Construis un parcours d'accueil en trois e-mails. Laisse-le éteint et montre-moi les étapes.",
+              "en": "Build a three-email welcome series. Leave it off and show me the steps."
+            },
+            "gain": {
+              "fr": "Un parcours complet, encore à l'arrêt.",
+              "en": "A complete series, still switched off."
+            },
+            "source": "https://developers.mailerlite.com/mcp",
+            "icon": "automation"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Demande un e-mail d'essai",
+              "en": "Ask for a test email"
+            },
+            "source": "https://developers.mailerlite.com/mcp",
+            "icon": "mail",
+            "fr": "Avant d'activer un parcours, fais-toi envoyer ses messages et lis-les sur ton téléphone.",
+            "en": "Before turning on a series, have its messages sent to you and read them on your phone."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "La campagne est programmée ?",
+              "en": "The campaign is scheduled?"
+            },
+            "fr": "L'assistant peut choisir la date et lancer le compte à rebours vers toute ta liste.",
+            "en": "The assistant can pick the date and start the countdown to your whole list.",
+            "workaround": {
+              "fr": "Écris « laisse en brouillon ». Si c'est trop tard, demande l'annulation avant l'heure.",
+              "en": "Write “leave it as a draft”. If it is too late, ask for a cancellation before the time."
+            },
+            "source": "https://developers.mailerlite.com/mcp",
+            "community": false,
+            "icon": "confirm"
+          },
+          {
+            "title": {
+              "fr": "Ta mise en page a disparu ?",
+              "en": "Your layout is gone?"
+            },
+            "fr": "Remplacer le contenu d'un e-mail d'automatisation écrase le design existant.",
+            "en": "Replacing the content of an automation email overwrites the existing design.",
+            "workaround": {
+              "fr": "Fais modifier l'objet ou le texte, et garde le design dans MailerLite.",
+              "en": "Have the subject or text edited, and keep the design in MailerLite."
+            },
+            "source": "https://developers.mailerlite.com/mcp",
+            "community": false,
+            "icon": "copy"
+          }
+        ],
+        "sources": [
+          {
+            "label": "MailerLite — serveur MCP",
+            "url": "https://developers.mailerlite.com/mcp"
+          },
+          {
+            "label": "MailerLite — exemples de demandes",
+            "url": "https://developers.mailerlite.com/mcp/examples"
+          }
+        ]
+      },
+      "host_name": "MailerLite"
     },
     {
       "slug": "make-mcp",
@@ -10731,6 +11816,376 @@
         ]
       },
       "host_name": "Pennylane"
+    },
+    {
+      "slug": "photoroom-mcp",
+      "name": "Photoroom MCP",
+      "publisher": "Photoroom",
+      "official": true,
+      "host_tool": "photoroom",
+      "category": "creation",
+      "summary": {
+        "fr": "Le serveur officiel de Photoroom retouche tes photos de produits depuis la discussion : fond, décor, mannequin, vidéo courte. Il gère aussi ton catalogue de produits. Il faut une offre payante, et chaque image utilise tes crédits.",
+        "en": "Photoroom's official server edits your product photos from the chat: background, setting, model, short video. It also manages your product catalogue. You need a paid plan, and each image uses your credits."
+      },
+      "card": {
+        "fr": "La photo de produit, demandée en une phrase.",
+        "en": "The product photo, asked for in a sentence."
+      },
+      "meta_description": {
+        "fr": "Photoroom dans Claude ou ChatGPT : fond retiré, décor posé, fiche produit mise à jour. Ce qui consomme tes crédits et ce qui part dans ta boutique.",
+        "en": "Photoroom in Claude or ChatGPT: background removed, setting added, product listing updated. What uses your credits and what goes to your online shop."
+      },
+      "examples": [
+        {
+          "fr": "Retire le fond de cette photo de tasse.",
+          "en": "Remove the background from this photo of a mug."
+        },
+        {
+          "fr": "Pose cette bougie sur une table en bois clair.",
+          "en": "Place this candle on a light wooden table."
+        },
+        {
+          "fr": "Montre les produits de mon catalogue.",
+          "en": "Show the products in my catalogue."
+        }
+      ],
+      "for": {
+        "fr": "Tu vends en ligne, tu paies déjà Photoroom et tu prépares souvent des photos.",
+        "en": "You sell online, already pay for Photoroom and often prepare photos."
+      },
+      "not_for": {
+        "fr": "Tu veux régler chaque ombre à la main : l'application s'y prête mieux.",
+        "en": "You want to adjust every shadow by hand: the app suits that better."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Rien au catalogue sans demande",
+            "en": "Nothing in the catalogue unasked"
+          },
+          "icon": "confirm",
+          "fr": "Une image ne rejoint tes produits que si tu le demandes.",
+          "en": "An image only joins your products if you ask for it."
+        },
+        {
+          "title": {
+            "fr": "Un espace à la fois",
+            "en": "One space at a time"
+          },
+          "icon": "limit",
+          "fr": "À la connexion, tu choisis l'espace Photoroom que l'assistant utilisera.",
+          "en": "When connecting, you choose the Photoroom space the assistant will use."
+        },
+        {
+          "title": {
+            "fr": "Un compteur de crédits",
+            "en": "A credit counter"
+          },
+          "icon": "cost",
+          "fr": "Les images de la discussion puisent dans la réserve de ton abonnement.",
+          "en": "Images made in the chat draw on your subscription's allowance."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Il faut une offre Photoroom Pro, Max ou Ultra.",
+          "en": "You need a Photoroom Pro, Max or Ultra plan."
+        },
+        "advanced": {
+          "fr": "Un abonnement API passe par un autre serveur, à une autre adresse.",
+          "en": "An API subscription goes through another server, at another address."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Que peux-tu faire avec Photoroom ?",
+            "en": "What can you do with Photoroom?"
+          },
+          {
+            "fr": "Montre les produits de mon catalogue Photoroom.",
+            "en": "Show the products in my Photoroom catalogue."
+          },
+          {
+            "fr": "Quelle boutique est reliée à mon compte ?",
+            "en": "Which shop is linked to my account?"
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Retire le fond de cette photo. N'ajoute rien à mon catalogue.",
+            "en": "Remove the background from this photo. Add nothing to my catalogue."
+          },
+          "check": {
+            "fr": "L'image se télécharge depuis la discussion. Elle est aussi dans l'historique des outils IA de Photoroom.",
+            "en": "The image downloads from the chat. It is also in Photoroom's AI tools history."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Le lien de téléchargement ne marche plus ? Il expire vite. Demande-en un nouveau, l'image est gardée.",
+          "en": "The download link no longer works? It expires quickly. Ask for a new one, the image is kept."
+        },
+        {
+          "fr": "Ton abonnement API ne passe plus ? Depuis novembre 2026, il faut l'adresse qui finit par /mcp-api.",
+          "en": "Your API subscription no longer works? Since November 2026, it needs the address ending in /mcp-api."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.photoroom.com/mcp. Connexion avec ton compte, sans clé d'API.",
+          "en": "Server address: https://mcp.photoroom.com/mcp. Sign-in with your account, no API key."
+        },
+        {
+          "fr": "Dans une équipe Claude, le propriétaire ajoute d'abord le connecteur. Chacun relie ensuite son compte.",
+          "en": "In a Claude team, the owner adds the connector first. Everyone then links their own account."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "specific",
+      "plan_note": {
+        "fr": "Offres Pro, Max et Ultra, d'après le centre d'aide de Photoroom (lu le 26 décembre 2026).",
+        "en": "Pro, Max and Ultra plans, per Photoroom's help centre (read on 26 December 2026)."
+      },
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Parcourir ta boutique et tes produits",
+          "en": "Browse your store and products"
+        },
+        {
+          "kind": "write",
+          "fr": "Retoucher et créer des images, rédiger une fiche produit",
+          "en": "Edit and create images, write a product listing"
+        },
+        {
+          "kind": "send",
+          "fr": "Publier les changements d'une fiche dans ta boutique",
+          "en": "Publish listing changes to your shop"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "voir les produits de ta boutique",
+            "en": "see your shop's products"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "changer un fond, préparer une fiche",
+            "en": "change a background, prepare a listing"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "mettre à jour une fiche visible par tes clients",
+            "en": "update a listing your customers can see"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre Customize, puis Connectors. Ajoute un connecteur personnalisé, colle l'adresse du serveur et connecte Photoroom.",
+            "en": "In Claude, open Customize, then Connectors. Add a custom connector, paste the server address and connect Photoroom."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Dans ChatGPT, installe l'application officielle Photoroom depuis les plugins, puis écris @Photoroom dans ta demande.",
+            "en": "In ChatGPT, install the official Photoroom app from the plugins, then type @Photoroom in your request."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude mcp add --transport http Photoroom https://mcp.photoroom.com/mcp"
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.photoroom.com/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "claude-code",
+        "Codex",
+        "cursor",
+        "Grok",
+        "Meta Muse"
+      ],
+      "docs_url": "https://help.photoroom.com/en/articles/15277320-what-is-the-photoroom-mcp",
+      "sources": [
+        {
+          "label": "Photoroom — présentation du MCP",
+          "url": "https://help.photoroom.com/en/articles/15277320-what-is-the-photoroom-mcp"
+        },
+        {
+          "label": "Photoroom — connecter Claude",
+          "url": "https://help.photoroom.com/en/articles/18851236-connect-the-photoroom-mcp-to-claude"
+        },
+        {
+          "label": "Photoroom — créer des images",
+          "url": "https://help.photoroom.com/en/articles/15271958-generate-images-with-the-photoroom-mcp"
+        },
+        {
+          "label": "Photoroom — page du MCP",
+          "url": "https://www.photoroom.com/mcp"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tu paies déjà Photoroom et tu vis dans ton assistant ? Branche-le pour les petites séries. Garde l'application pour les réglages fins.",
+          "en": "Already paying for Photoroom and living in your assistant? Plug it in for small series. Keep the app for fine adjustments.",
+          "source": "https://help.photoroom.com/en/articles/15277320-what-is-the-photoroom-mcp"
+        },
+        "intro": {
+          "fr": "La nouvelle collection est là, les photos aussi, prises sur un coin de table. Ici, tu les déposes et tu décris le décor. Le connecteur, c'est le lien entre ton assistant et Photoroom. Vérifie juste que ta tasse bleue est restée bleue.",
+          "en": "The new collection is here, and so are the photos, taken on a corner of the table. Here, you drop them in and describe the setting. The connector is the link between your assistant and Photoroom. Just check that your blue mug stayed blue."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "La nouvelle collection",
+              "en": "The new collection"
+            },
+            "ask": {
+              "fr": "Retire le fond de ces cinq photos avec Photoroom et mets-les sur blanc.",
+              "en": "Remove the background from these five photos with Photoroom and put them on white."
+            },
+            "gain": {
+              "fr": "Cinq images prêtes pour la boutique.",
+              "en": "Five images ready for the shop."
+            },
+            "source": "https://help.photoroom.com/en/articles/15271958-generate-images-with-the-photoroom-mcp",
+            "icon": "shop"
+          },
+          {
+            "title": {
+              "fr": "Le vêtement à montrer",
+              "en": "The garment to show"
+            },
+            "ask": {
+              "fr": "Crée une vue à plat de cette robe, sur fond blanc, avec Photoroom.",
+              "en": "Create a flat lay of this dress, on a white background, with Photoroom."
+            },
+            "gain": {
+              "fr": "Une vue de plus, sans séance photo.",
+              "en": "One more view, without a photo shoot."
+            },
+            "source": "https://help.photoroom.com/en/articles/15271958-generate-images-with-the-photoroom-mcp",
+            "icon": "design"
+          },
+          {
+            "title": {
+              "fr": "La fiche à rafraîchir",
+              "en": "The listing to refresh"
+            },
+            "ask": {
+              "fr": "Propose un meilleur titre et une meilleure description pour ce produit. Ne publie rien.",
+              "en": "Suggest a better title and description for this product. Publish nothing."
+            },
+            "gain": {
+              "fr": "Une proposition à valider dans ton catalogue.",
+              "en": "A suggestion to approve in your catalogue."
+            },
+            "source": "https://help.photoroom.com/en/articles/15277320-what-is-the-photoroom-mcp",
+            "icon": "post"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Règle une photo, puis la série",
+              "en": "Fix one photo, then the series"
+            },
+            "source": "https://help.photoroom.com/en/articles/15271958-generate-images-with-the-photoroom-mcp",
+            "icon": "credits",
+            "fr": "Chaque création utilise des crédits. Trouve le bon décor sur une image avant de lancer les autres.",
+            "en": "Each creation uses credits. Find the right setting on one image before running the others."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Le produit a changé d'allure ?",
+              "en": "The product looks different?"
+            },
+            "fr": "Un décor ou un mannequin créé par IA peut modifier un détail de l'objet.",
+            "en": "An AI-made setting or model can alter a detail of the object.",
+            "workaround": {
+              "fr": "Compare avec ta photo avant de publier : couleur, taille, matière.",
+              "en": "Compare with your photo before publishing: colour, size, material."
+            },
+            "source": "https://www.photoroom.com/mcp",
+            "community": false,
+            "icon": "brand"
+          },
+          {
+            "title": {
+              "fr": "Une fiche est partie en ligne ?",
+              "en": "A listing went live?"
+            },
+            "fr": "L'assistant peut aussi publier les mises à jour de ton catalogue.",
+            "en": "The assistant can also publish updates to your catalogue.",
+            "workaround": {
+              "fr": "Écris « ne publie rien », puis valide toi-même.",
+              "en": "Write “publish nothing”, then approve it yourself."
+            },
+            "source": "https://help.photoroom.com/en/articles/15277320-what-is-the-photoroom-mcp",
+            "community": false,
+            "icon": "confirm"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Photoroom — présentation du MCP",
+            "url": "https://help.photoroom.com/en/articles/15277320-what-is-the-photoroom-mcp"
+          },
+          {
+            "label": "Photoroom — créer des images",
+            "url": "https://help.photoroom.com/en/articles/15271958-generate-images-with-the-photoroom-mcp"
+          },
+          {
+            "label": "Photoroom — page du MCP",
+            "url": "https://www.photoroom.com/mcp"
+          }
+        ]
+      },
+      "host_name": "Photoroom"
     },
     {
       "slug": "pipedrive-mcp",
@@ -14654,6 +16109,364 @@
         }
       ],
       "host_name": "Tally"
+    },
+    {
+      "slug": "todoist-mcp",
+      "name": "Todoist MCP",
+      "publisher": "Doist",
+      "official": true,
+      "host_tool": "todoist",
+      "category": "organization",
+      "summary": {
+        "fr": "Le serveur officiel de Todoist laisse ton assistant lire, ajouter, déplacer et terminer tes tâches. Il marche avec toutes les offres, gratuite comprise. Tu peux choisir un accès en lecture seule à la connexion.",
+        "en": "Todoist's official server lets your assistant read, add, move and complete your tasks. It works with every plan, the free one included. You can choose read-only access when connecting."
+      },
+      "card": {
+        "fr": "Tes notes en vrac, rangées en tâches.",
+        "en": "Your messy notes, sorted into tasks."
+      },
+      "meta_description": {
+        "fr": "Todoist dans Claude ou ChatGPT : des notes changées en tâches, les retards triés, la semaine préparée. Le mot à éviter avec une tâche qui se répète.",
+        "en": "Todoist in Claude or ChatGPT: notes turned into tasks, overdue items sorted, the week planned. And the one word to avoid with a task that repeats."
+      },
+      "examples": [
+        {
+          "fr": "Qu'est-ce qui est en retard dans mes projets ?",
+          "en": "What is overdue across my projects?"
+        },
+        {
+          "fr": "Ajoute « Relancer Studio Martin » pour jeudi.",
+          "en": "Add “Follow up with Studio Martin” for Thursday."
+        },
+        {
+          "fr": "Prépare un projet « Refonte du site » avec ses sections.",
+          "en": "Set up a “Website redesign” project with its sections."
+        }
+      ],
+      "for": {
+        "fr": "Tu notes tout dans Todoist, et ta boîte de réception déborde.",
+        "en": "You put everything in Todoist, and your inbox is overflowing."
+      },
+      "not_for": {
+        "fr": "Tu ajoutes trois tâches par semaine : le champ de Todoist va plus vite.",
+        "en": "You add three tasks a week: Todoist's own field is faster."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Lecture seule au choix",
+            "en": "Read only if you like"
+          },
+          "icon": "read",
+          "fr": "À la connexion, choisis « Read-only » : l'assistant regarde tes tâches sans y toucher.",
+          "en": "When connecting, choose “Read-only”: the assistant looks at your tasks without touching them."
+        },
+        {
+          "title": {
+            "fr": "Un accès à retirer quand tu veux",
+            "en": "Access you can remove anytime"
+          },
+          "icon": "cut",
+          "fr": "Dans Todoist, ouvre les réglages, puis Integrations, et retire l'assistant.",
+          "en": "In Todoist, open the settings, then Integrations, and remove the assistant."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Ouvert à toutes les offres de Todoist, gratuite comprise.",
+          "en": "Open to every Todoist plan, the free one included."
+        },
+        "advanced": {
+          "fr": "Avec Claude Team ou Enterprise, un propriétaire doit d'abord autoriser les connecteurs.",
+          "en": "With Claude Team or Enterprise, an owner must allow connectors first."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Montre mes tâches prévues aujourd'hui.",
+            "en": "Show my tasks due today."
+          },
+          {
+            "fr": "Liste mes projets Todoist.",
+            "en": "List my Todoist projects."
+          },
+          {
+            "fr": "Quelles tâches n'ont pas de date ?",
+            "en": "Which tasks have no date?"
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Ajoute une tâche « Test ToolTrim » pour demain dans ma boîte de réception.",
+            "en": "Add a “ToolTrim test” task for tomorrow to my inbox."
+          },
+          "check": {
+            "fr": "Elle apparaît dans la boîte de réception de Todoist. Supprime-la ensuite.",
+            "en": "It appears in your Todoist inbox. Delete it afterwards."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Un message d'erreur après « Allow access » ? Autorise les cookies de todoist.com et recommence sans attendre.",
+          "en": "An error message after “Allow access”? Allow cookies for todoist.com and try again without waiting."
+        },
+        {
+          "fr": "Claude ne voit pas Todoist ? Ouvre une nouvelle discussion : les outils se chargent au début.",
+          "en": "Claude does not see Todoist? Open a new chat: tools load at the start."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://ai.todoist.net/mcp. Connexion par OAuth.",
+          "en": "Server address: https://ai.todoist.net/mcp. Sign-in by OAuth."
+        },
+        {
+          "fr": "Le niveau d'accès ne se change pas après coup. Déconnecte Todoist, puis reconnecte-le.",
+          "en": "The access level cannot be changed later. Disconnect Todoist, then reconnect it."
+        },
+        {
+          "fr": "Le code du serveur est public.",
+          "en": "The server's code is public."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire tes tâches, tes projets et tes modèles",
+          "en": "Read your tasks, projects and templates"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer, déplacer, dater et terminer des tâches",
+          "en": "Create, move, date and complete tasks"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer une tâche ou un modèle enregistré",
+          "en": "Delete a task or a saved template"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "voir ce qui est en retard",
+            "en": "see what is overdue"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "ranger des notes en tâches datées",
+            "en": "sort notes into dated tasks"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "effacer des tâches devenues inutiles",
+            "en": "delete tasks you no longer need"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre l'annuaire des connecteurs et cherche Todoist. Connecte ton compte, puis choisis le niveau d'accès.",
+            "en": "In Claude, open the connector directory and search for Todoist. Connect your account, then choose the access level."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Dans ChatGPT, ouvre Plugins et cherche Todoist. Connecte ton compte, puis choisis le niveau d'accès.",
+            "en": "In ChatGPT, open Plugins and search for Todoist. Connect your account, then choose the access level."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude mcp add --transport http todoist https://ai.todoist.net/mcp"
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://ai.todoist.net/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "claude-code",
+        "Codex",
+        "cursor",
+        "vscode",
+        "Gemini CLI",
+        "Meta Muse"
+      ],
+      "docs_url": "https://www.todoist.com/help/todoist/todoist-and-ai/connect-todoist-to-an-ai-assistant-xMSzFfHng",
+      "sources": [
+        {
+          "label": "Todoist — connecter un assistant",
+          "url": "https://www.todoist.com/help/todoist/todoist-and-ai/connect-todoist-to-an-ai-assistant-xMSzFfHng"
+        },
+        {
+          "label": "Todoist — utiliser Claude",
+          "url": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q"
+        },
+        {
+          "label": "Todoist — utiliser ChatGPT",
+          "url": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-chatgpt-ZvyCjjtmj"
+        },
+        {
+          "label": "Todoist — code du serveur",
+          "url": "https://github.com/todoist/todoist-mcp"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Ta liste te fait peur le lundi matin ? Branche Todoist et demande un tri. Décide toi-même de ce qui saute.",
+          "en": "Does your list scare you on Monday morning? Plug in Todoist and ask for a sort. Decide for yourself what goes.",
+          "source": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q"
+        },
+        "intro": {
+          "fr": "Une liste de tâches, c'est l'endroit où les bonnes idées vont attendre la retraite. Ici, tu demandes lesquelles méritent ta semaine. Le connecteur, c'est le lien entre ton assistant et Todoist. Il trie, tu tranches.",
+          "en": "A to-do list is where good ideas go to wait for retirement. Here, you ask which ones deserve your week. The connector is the link between your assistant and Todoist. It sorts, you decide."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Après l'appel client",
+              "en": "After the client call"
+            },
+            "ask": {
+              "fr": "Voici mes notes. Transforme-les en tâches dans le projet Studio Martin, avec les dates citées.",
+              "en": "Here are my notes. Turn them into tasks in the Studio Martin project, with the dates mentioned."
+            },
+            "gain": {
+              "fr": "Rien ne reste dans le carnet.",
+              "en": "Nothing stays in the notebook."
+            },
+            "source": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q",
+            "icon": "meeting"
+          },
+          {
+            "title": {
+              "fr": "Le tri du lundi",
+              "en": "The Monday sort"
+            },
+            "ask": {
+              "fr": "Liste mes retards par projet et propose quoi reporter ou abandonner. Ne change rien.",
+              "en": "List my overdue tasks by project and suggest what to postpone or drop. Change nothing."
+            },
+            "gain": {
+              "fr": "Une semaine qui tient dans une semaine.",
+              "en": "A week that fits in a week."
+            },
+            "source": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q",
+            "icon": "week"
+          },
+          {
+            "title": {
+              "fr": "Le nouveau client",
+              "en": "The new client"
+            },
+            "ask": {
+              "fr": "Transforme ma liste d'accueil client en modèle Todoist. Montre-moi le brouillon avant.",
+              "en": "Turn my client onboarding list into a Todoist template. Show me the draft first."
+            },
+            "gain": {
+              "fr": "Une méthode prête pour le suivant.",
+              "en": "A method ready for the next one."
+            },
+            "source": "https://www.todoist.com/help/todoist/todoist-and-ai/connect-todoist-to-an-ai-assistant-xMSzFfHng",
+            "icon": "task"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Demande un seul ajout groupé",
+              "en": "Ask for one grouped addition"
+            },
+            "source": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q",
+            "icon": "brief",
+            "fr": "Pour une longue liste, précise le projet et demande de tout ajouter en une fois.",
+            "en": "For a long list, name the project and ask to add everything in one go."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Ta tâche ne se répète plus ?",
+              "en": "Your task no longer repeats?"
+            },
+            "fr": "Avec Claude, « change la date » d'une tâche récurrente retire la répétition.",
+            "en": "With Claude, “change the date” on a recurring task removes the repeat.",
+            "workaround": {
+              "fr": "Écris « reprogramme à vendredi » : la répétition reste.",
+              "en": "Write “reschedule to Friday”: the repeat stays."
+            },
+            "source": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q",
+            "community": false,
+            "icon": "approve"
+          },
+          {
+            "title": {
+              "fr": "Tout ton compte est visible ?",
+              "en": "Your whole account is visible?"
+            },
+            "fr": "Même en lecture seule, l'accès couvre tout le compte. Tu ne peux pas choisir un seul projet.",
+            "en": "Even in read only, access covers the whole account. You cannot pick a single project.",
+            "workaround": {
+              "fr": "Garde les notes confidentielles d'un client hors de tes tâches.",
+              "en": "Keep a client's confidential notes out of your tasks."
+            },
+            "source": "https://www.todoist.com/help/todoist/todoist-and-ai/connect-todoist-to-an-ai-assistant-xMSzFfHng",
+            "community": false,
+            "icon": "rights"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Todoist — connecter un assistant",
+            "url": "https://www.todoist.com/help/todoist/todoist-and-ai/connect-todoist-to-an-ai-assistant-xMSzFfHng"
+          },
+          {
+            "label": "Todoist — utiliser Claude",
+            "url": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q"
+          }
+        ]
+      },
+      "host_name": "Todoist"
     },
     {
       "slug": "trello-mcp",

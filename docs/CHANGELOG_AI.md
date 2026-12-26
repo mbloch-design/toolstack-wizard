@@ -1,3 +1,8 @@
+## 2026-12-26 · Référencement · Quatrième lot « MCP des outils courants » (branche `claude/agents-lot-2`, non poussée)
+
+- 5 fiches MCP : DeepL, Photoroom, Framer, Todoist, MailerLite. Sources officielles lues le 26/12/2026, aucun essai des produits.
+- La fiche MailerLite est reliée au comparatif `/fr/guide/mailchimp-brevo-mailerlite-assistant-ia`, dans les deux sens.
+
 ## 2026-12-26 · Référencement · Troisième lot « outils IA courants » (branche `claude/agents-lot-2`, non poussée)
 
 - 4 fiches outil : DeepL, Claude Code, Codex, Photoroom. Prix, limites et règles d'entraînement lus sur les sites officiels le 26/12/2026, sans essai des produits. Dossiers dans `research/submissions/`.

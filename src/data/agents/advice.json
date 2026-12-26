@@ -293,6 +293,38 @@
       "scene": "notion-week"
     }
   },
+  "deepl-mcp": {
+    "examples": [
+      {
+        "fr": "Traduis cet e-mail en allemand.",
+        "en": "Translate this email into German."
+      }
+    ],
+    "for": {
+      "fr": "Tu écris à des clients étrangers et tu tiens à la qualité de DeepL.",
+      "en": "You write to clients abroad and care about DeepL's quality."
+    },
+    "verdict": {
+      "fr": "Tu traduis des fichiers pour tes clients ? Branche DeepL, même en gratuit, et juge sur un vrai document. Pour deux phrases, ton assistant seul suffit.",
+      "en": "Do you translate files for clients? Plug in DeepL, even on the free plan, and judge on a real document. For two sentences, your assistant alone is enough."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le devis à traduire",
+        "en": "The quote to translate"
+      },
+      "ask": {
+        "fr": "Traduis ce devis Word en anglais avec DeepL et rends-moi le fichier.",
+        "en": "Translate this Word quote into English with DeepL and give me the file back."
+      },
+      "gain": {
+        "fr": "Un fichier à relire, pas à recopier.",
+        "en": "A file to review, not to retype."
+      },
+      "source": "https://developers.deepl.com/docs/mcp",
+      "icon": "doc"
+    }
+  },
   "figma-mcp-desktop": {
     "examples": [
       {
@@ -357,6 +389,38 @@
       "source": "https://developers.figma.com/docs/figma-mcp-server/tools-and-prompts/",
       "icon": "doc",
       "scene": "figma-spec"
+    }
+  },
+  "framer-mcp": {
+    "examples": [
+      {
+        "fr": "Liste les collections CMS de ce projet.",
+        "en": "List the CMS collections in this project."
+      }
+    ],
+    "for": {
+      "fr": "Tu as un site Framer avec des styles propres et du contenu à tenir à jour.",
+      "en": "You have a Framer site with clean styles and content to keep up to date."
+    },
+    "verdict": {
+      "fr": "Ton site Framer a déjà ses styles et ses composants ? Confie-lui les pages répétitives et le CMS. Fais-le travailler dans une branche.",
+      "en": "Does your Framer site already have its styles and components? Hand over the repetitive pages and the CMS. Have it work in a branch."
+    },
+    "situation": {
+      "title": {
+        "fr": "Les études de cas à saisir",
+        "en": "The case studies to enter"
+      },
+      "ask": {
+        "fr": "Ajoute ces trois études de cas à la collection Projets, dans une branche. Ne publie pas.",
+        "en": "Add these three case studies to the Projects collection, in a branch. Do not publish."
+      },
+      "gain": {
+        "fr": "Le contenu en place, la relecture pour toi.",
+        "en": "Content in place, the review for you."
+      },
+      "source": "https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/",
+      "icon": "data"
     }
   },
   "google-analytics-mcp": {
@@ -486,6 +550,38 @@
         "en": "A clear answer, no table."
       },
       "source": "https://mailchimp.com/developer/mcp/",
+      "icon": "chart"
+    }
+  },
+  "mailerlite-mcp": {
+    "examples": [
+      {
+        "fr": "Quelles newsletters ont eu le plus de clics ?",
+        "en": "Which newsletters got the most clicks?"
+      }
+    ],
+    "for": {
+      "fr": "Tu écris une newsletter avec MailerLite et tu regardes rarement les chiffres.",
+      "en": "You write a newsletter with MailerLite and rarely look at the numbers."
+    },
+    "verdict": {
+      "fr": "Tu as des mois de newsletters jamais analysées ? Commence par là. Laisse-lui ensuite préparer la prochaine, et garde l'envoi.",
+      "en": "Months of newsletters you never analysed? Start there. Then let it prepare the next one, and keep the sending."
+    },
+    "situation": {
+      "title": {
+        "fr": "Ce qui a vraiment plu",
+        "en": "What people really liked"
+      },
+      "ask": {
+        "fr": "Classe mes dix dernières newsletters par clics et dis-moi ce que les meilleures ont en commun.",
+        "en": "Rank my last ten newsletters by clicks and tell me what the best ones have in common."
+      },
+      "gain": {
+        "fr": "Un sujet choisi sur des faits.",
+        "en": "A topic chosen on facts."
+      },
+      "source": "https://developers.mailerlite.com/mcp/examples",
       "icon": "chart"
     }
   },
@@ -682,6 +778,38 @@
       },
       "source": "https://www.pennylane.com/fr/mcp",
       "icon": "unpaid"
+    }
+  },
+  "photoroom-mcp": {
+    "examples": [
+      {
+        "fr": "Retire le fond de cette photo de tasse.",
+        "en": "Remove the background from this photo of a mug."
+      }
+    ],
+    "for": {
+      "fr": "Tu vends en ligne, tu paies déjà Photoroom et tu prépares souvent des photos.",
+      "en": "You sell online, already pay for Photoroom and often prepare photos."
+    },
+    "verdict": {
+      "fr": "Tu paies déjà Photoroom et tu vis dans ton assistant ? Branche-le pour les petites séries. Garde l'application pour les réglages fins.",
+      "en": "Already paying for Photoroom and living in your assistant? Plug it in for small series. Keep the app for fine adjustments."
+    },
+    "situation": {
+      "title": {
+        "fr": "La nouvelle collection",
+        "en": "The new collection"
+      },
+      "ask": {
+        "fr": "Retire le fond de ces cinq photos avec Photoroom et mets-les sur blanc.",
+        "en": "Remove the background from these five photos with Photoroom and put them on white."
+      },
+      "gain": {
+        "fr": "Cinq images prêtes pour la boutique.",
+        "en": "Five images ready for the shop."
+      },
+      "source": "https://help.photoroom.com/en/articles/15271958-generate-images-with-the-photoroom-mcp",
+      "icon": "shop"
     }
   },
   "pipedrive-mcp": {
@@ -942,6 +1070,38 @@
       "source": "https://developers.tally.so/api-reference/mcp",
       "icon": "form",
       "scene": "tally-form"
+    }
+  },
+  "todoist-mcp": {
+    "examples": [
+      {
+        "fr": "Qu'est-ce qui est en retard dans mes projets ?",
+        "en": "What is overdue across my projects?"
+      }
+    ],
+    "for": {
+      "fr": "Tu notes tout dans Todoist, et ta boîte de réception déborde.",
+      "en": "You put everything in Todoist, and your inbox is overflowing."
+    },
+    "verdict": {
+      "fr": "Ta liste te fait peur le lundi matin ? Branche Todoist et demande un tri. Décide toi-même de ce qui saute.",
+      "en": "Does your list scare you on Monday morning? Plug in Todoist and ask for a sort. Decide for yourself what goes."
+    },
+    "situation": {
+      "title": {
+        "fr": "Après l'appel client",
+        "en": "After the client call"
+      },
+      "ask": {
+        "fr": "Voici mes notes. Transforme-les en tâches dans le projet Studio Martin, avec les dates citées.",
+        "en": "Here are my notes. Turn them into tasks in the Studio Martin project, with the dates mentioned."
+      },
+      "gain": {
+        "fr": "Rien ne reste dans le carnet.",
+        "en": "Nothing stays in the notebook."
+      },
+      "source": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q",
+      "icon": "meeting"
     }
   },
   "trello-mcp": {

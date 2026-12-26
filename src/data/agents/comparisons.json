@@ -108,5 +108,15 @@
       "en": "Mailchimp, Brevo or MailerLite: which one should you link to your AI assistant?",
       "fr": "Mailchimp, Brevo ou MailerLite : lequel brancher à ton assistant IA ?"
     }
+  },
+  "mailerlite-mcp": {
+    "slug": {
+      "en": "email-marketing-ai-assistant",
+      "fr": "mailchimp-brevo-mailerlite-assistant-ia"
+    },
+    "title": {
+      "en": "Mailchimp, Brevo or MailerLite: which one should you link to your AI assistant?",
+      "fr": "Mailchimp, Brevo ou MailerLite : lequel brancher à ton assistant IA ?"
+    }
   }
 }
