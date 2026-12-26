@@ -11222,7 +11222,7 @@ export const STACKS: StackGuide[] = [
       {
         "role": "Contrôle",
         "roleEn": "Control",
-        "slug": "rank-math",
+        "slug": "rankmath",
         "decision": "conditional",
         "reason": "À garder dans cette stack : rôle clair, usage récurrent et impact direct sur le livrable.",
         "reasonEn": "Keep in this stack: clear role, recurring use, direct impact on delivery.",
@@ -27374,16 +27374,6 @@ export const STACKS: StackGuide[] = [
         "tipEn": "Activate based on format and monetization.",
         "reason": "Recherche sourcée : utile pour sécuriser recherche dans le workflow contenu.",
         "reasonEn": "Useful to secure research in the content workflow."
-      },
-      {
-        "role": "Outil métier",
-        "roleEn": "Specialist tool",
-        "slug": "surfer-ai",
-        "decision": "challenge",
-        "tip": "À activer selon le format et la monétisation.",
-        "tipEn": "Activate based on format and monetization.",
-        "reason": "Outil métier : utile pour sécuriser plan dans le workflow contenu.",
-        "reasonEn": "Useful to secure plan in the content workflow."
       }
     ]
   },
