@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — nocode-web
 # Generated from src/data/tools_index.json
-# Family: nocode-web (137 of 1276 canonical tools)
+# Family: nocode-web (137 of 1280 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -399,7 +399,7 @@
     "category": "nocode-web",
     "pricing": {
       "free": "Plan gratuit : Bibliothèque open source complète (licence MIT), sans limite artificielle sur le nombre de workers ou la concurrence",
-      "paid": "Dès 116,25 $/mois, plan BullMQ Pro Standard."
+      "paid": "Dès 116,25 $/mois en paiement annuel, plan BullMQ Pro Standard."
     },
     "description_fr": "Bibliothèque open source de files de jobs Redis pour Node.js, avec un palier Pro payant pour les fonctions avancées.",
     "description_en": "Open-source Redis-backed job queue library for Node.js, with an optional $139-a-month Pro tier for advanced features and support.",
@@ -442,7 +442,7 @@
     "category": "nocode-web",
     "pricing": {
       "free": "Plan gratuit : Construction et édition en privé, sans publication publique",
-      "paid": "Dès 14 $/mois, plan Standard."
+      "paid": "Dès 14 $/mois en paiement annuel, plan Standard."
     },
     "description_fr": "Un créateur de sites portfolio pour designers et artistes, avec édition collaborative et boutique intégrée.",
     "description_en": "A portfolio site builder for designers and artists, with collaborative editing and a built-in shop.",
@@ -1386,7 +1386,7 @@
     "category": "nocode-web",
     "pricing": {
       "free": "Plan gratuit : 1 000 réponses par mois, formulaires et sièges illimités.",
-      "paid": "Dès 15 $/mois, plan Starter."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Fillout est un créateur de formulaires avec logique conditionnelle, paiements et génération de PDF, facturé au volume de réponses mensuelles plutôt qu'au nombre de sièges.",
     "description_en": "Fillout is a form builder with conditional logic, payments and PDF generation, priced by monthly responses rather than per seat.",
@@ -1572,7 +1572,7 @@
       "avoid_if": "Tu as besoin d'une structure opinionée complète (essaie Django)",
       "strengths": [
         "Très simple et minimaliste",
-        "Flexible — ajoutez ce que vous voulez",
+        "Flexible — ajoute ce que tu veux",
         "Excellent pour les APIs REST légères"
       ],
       "weaknesses": [
@@ -1693,7 +1693,7 @@
     "category": "nocode-web",
     "pricing": {
       "free": "Plan gratuit : Accès complet au réseau de production à la demande, aux intégrations boutique (Shopify, Etsy, WooCommerce) et à la création illimitée de produits, sans les remises et extras de Gelato+.",
-      "paid": "Dès 19,99 $/mois, plan Gelato+."
+      "paid": "Dès 19,99 $/mois en paiement annuel, plan Gelato+."
     },
     "description_fr": "Gelato relie une boutique en ligne à un réseau mondial d'impression à la demande qui crée, imprime et expédie des produits automatiquement via Shopify, Etsy ou WooCommerce.",
     "description_en": "Gelato links an online store to a distributed print-on-demand network, creating, printing and shipping custom products automatically through Shopify, Etsy or WooCommerce integrations.",
@@ -1817,7 +1817,7 @@
     "category": "nocode-web",
     "pricing": {
       "free": "Plan gratuit : Édition Community : dépôts publics et locaux uniquement, vues blame/historique basiques, prise en charge de GitHub Copilot avec un plafond hebdomadaire de crédits IA.",
-      "paid": "Dès 8 €/mois, plan Pro."
+      "paid": "Dès 8 €/mois en paiement annuel, plan Pro."
     },
     "description_fr": "GitLens est une extension VS Code qui ajoute blame en ligne, graphe de commits, historique de fichiers et outils IA au-dessus de Git.",
     "description_en": "GitLens is a VS Code extension that adds inline blame, a visual commit graph, file history and AI-assisted commit tools on top of Git.",
@@ -1905,7 +1905,7 @@
     "category": "nocode-web",
     "pricing": {
       "free": "Plan gratuit : Always Free : usage mensuel plafonné sur plus de 20 produits (Compute Engine, Cloud Storage, BigQuery, Cloud Run, GKE, etc.), sans date de fin mais les plafonds et conditions peuvent changer avec 30 jours de préavis",
-      "paid": "Dès 0 $/mois, plan Always Free."
+      "paid": "Dès 0 $/mois en paiement annuel, plan Always Free."
     },
     "description_fr": "Google Cloud Platform propose du calcul, stockage, bases de données, réseau et IA/ML managés, facturés à l'usage réel.",
     "description_en": "Google Cloud Platform offers managed compute, storage, database, networking and AI/ML services, billed by actual usage.",
@@ -2412,7 +2412,7 @@
     "category": "nocode-web",
     "pricing": {
       "free": "Plan gratuit : Plan Starter : 5 formulaires actifs, 100 soumissions par mois, marque Jotform incluse.",
-      "paid": "Dès 34 $/mois, plan Bronze."
+      "paid": "Dès 34 $/mois en paiement annuel, plan Bronze."
     },
     "description_fr": "Générateur de formulaires par glisser-déposer avec des milliers de modèles, paiement intégré et automatisations déclenchées par soumission.",
     "description_en": "Drag-and-drop form builder with thousands of templates, built-in payment collection and submission-triggered automations.",
@@ -2582,7 +2582,7 @@
     "category": "nocode-web",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 24 €/mois, plan Build."
+      "paid": "Dès 24 €/mois en paiement annuel, plan Build."
     },
     "description_fr": "Landingi est un créateur de landing pages no-code avec générateur IA, modèles et A/B testing server-side sur les plans supérieurs.",
     "description_en": "Landingi is a no-code landing page builder with an AI generator, templates, and server-side A/B testing on higher plans.",
@@ -2811,7 +2811,7 @@
       "avoid_if": "Tu préfères rester entièrement auto-hébergé",
       "strengths": [
         "Solution SaaS complète, aucun auto-hébergement requis",
-        "Modèle freemium flexible — payez uniquement pour les modules utilisés",
+        "Modèle freemium flexible — paie uniquement pour les modules utilisés",
         "Sauvegardes automatiques et monitoring continu"
       ],
       "weaknesses": [
@@ -2853,7 +2853,7 @@
       "avoid_if": "Tu n'as pas d'équipe développement capable de déployer l'infrastructure",
       "strengths": [
         "Open-source et gratuit pour le cœur",
-        "Zéro frais de transaction sur vos ventes",
+        "Zéro frais de transaction sur tes ventes",
         "Flexibilité maximale avec architecture headless"
       ],
       "weaknesses": [
@@ -2886,7 +2886,7 @@
     "category": "nocode-web",
     "pricing": {
       "free": "Plan gratuit : Gratuit tant que le site est en mode test/non lancé, avec accès complet aux fonctionnalités ; les coûts démarrent une fois le site lancé publiquement.",
-      "paid": "Dès 25 $/mois, plan Basic."
+      "paid": "Dès 25 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Membership et verrouillage de paiement no-code pour sites Webflow, WordPress ou sur mesure, avec des frais par transaction sur la plupart des formules payantes.",
     "description_en": "No-code membership and payment gating for Webflow, WordPress or custom sites, with per-transaction fees on most paid tiers.",
@@ -3696,7 +3696,7 @@
     "category": "nocode-web",
     "pricing": {
       "free": "Plan gratuit : 50 crédits IA/mois, 1 000 requêtes Context Graph API/mois, 1 000 requêtes de monitoring, 5 intégrations, 10 000 appels API par mois.",
-      "paid": "Dès 9 $/mois, plan Solo."
+      "paid": "Dès 9 $/mois en paiement annuel, plan Solo."
     },
     "description_fr": "Un client API pour construire, tester, documenter et simuler des requêtes, gratuit avec des limites, dès 11 $/mois pour plus d'intégrations et d'appels API.",
     "description_en": "An API client for building, testing, documenting, and mocking requests, free with limits, from $11/month for more integrations and API calls.",
@@ -3752,7 +3752,7 @@
         "Intégration facile en pre-commit et CI/CD"
       ],
       "weaknesses": [
-        "Peu flexible si vous avez des préférences de style fortes",
+        "Peu flexible si tu as des préférences de style fortes",
         "Peut reformatter du code existant de façon inattendue",
         "Nécessite une discipline d'équipe pour l'adopter"
       ]
@@ -3781,7 +3781,7 @@
     "category": "nocode-web",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 5 boutiques par compte, designs de produits illimités, création de commande manuelle, intégrations avec Shopify/Etsy/eBay etc.",
-      "paid": "Dès 0 $/mois, plan Free."
+      "paid": "Dès 0 $/mois en paiement annuel, plan Free."
     },
     "description_fr": "Plateforme d'impression à la demande pour créer et livrer des produits personnalisés, gratuite jusqu'à 5 boutiques connectées.",
     "description_en": "Print-on-demand platform for creating and fulfilling custom products, free for up to 5 connected stores.",
@@ -4032,7 +4032,7 @@
     "category": "nocode-web",
     "pricing": {
       "free": "Plan gratuit : Un site sur un sous-domaine Readymag, jusqu'à 10 pages.",
-      "paid": "Dès 13 €/mois, plan Personal."
+      "paid": "Dès 13 €/mois en paiement annuel, plan Personal."
     },
     "description_fr": "Un créateur de site visuel pour des sites éditoriaux animés et des portfolios, avec domaines personnalisés et export de code sur les plans supérieurs.",
     "description_en": "A visual website builder for animated, editorial-style sites and portfolios, with custom domains and code export on higher plans.",
@@ -4244,6 +4244,10 @@
     "url_en": "https://tooltrim.com/en/tool/render",
     "website": "https://render.com",
     "category": "nocode-web",
+    "pricing": {
+      "free": "Plan gratuit Hobby : 0 $/mois, calcul facturé à part au-delà du gratuit.",
+      "paid": "Dès 25 $/mois, plan Pro, plus le calcul consommé."
+    },
     "description_fr": "Cloud moderne pour apps, APIs et sites",
     "description_en": "Modern cloud for apps, APIs, and sites.",
     "verdict_fr": {
@@ -4469,7 +4473,7 @@
       "weaknesses": [
         "Requiert expertise technique pour auto-hébergement",
         "Courbe d'apprentissage importante pour GraphQL",
-        "Saleor Cloud payant si vous préférez le SaaS managé"
+        "Saleor Cloud payant si tu préfères le SaaS managé"
       ]
     },
     "verdict_en": {
@@ -4538,7 +4542,7 @@
     "category": "nocode-web",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 22 $/mois, plan Starter."
+      "paid": "Dès 22 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Sellfy est une boutique en ligne pour produits numériques, biens physiques et impression à la demande, avec un plafond de ventes annuel sur chaque forfait.",
     "description_en": "Sellfy is an online storefront for digital products, physical goods and print-on-demand, with an annual sales cap on every plan.",
@@ -5088,37 +5092,37 @@
     "website": "https://timber.github.io/docs/",
     "category": "nocode-web",
     "pricing": {
-      "free": "Gratuit ou open source selon usage",
-      "paid": "Options payantes possibles selon hébergement, équipe ou volume"
+      "free": "Gratuit et open source.",
+      "paid": "Pas d'offre payante obligatoire."
     },
-    "description_fr": "Framework WordPress avec Twig pour séparer logique PHP et templates.",
-    "description_en": "WordPress framework using Twig to separate PHP logic and templates.",
+    "description_fr": "Bibliothèque WordPress open source pour écrire ses thèmes avec des templates Twig.",
+    "description_en": "Open source WordPress library for writing themes with Twig templates.",
     "verdict_fr": {
-      "keep_if": "Tu logges en Python et veux passer à du structured logging",
-      "avoid_if": "Tu développes dans un autre langage",
+      "keep_if": "Tu codes des thèmes WordPress sur mesure",
+      "avoid_if": "Tu construis tes sites avec un éditeur visuel",
       "strengths": [
         "Gratuit et open source",
-        "Structured logging automatique avec contexte",
-        "Intégration seamless avec logging Python standard"
+        "Données en PHP, affichage en Twig : le code reste lisible",
+        "Des morceaux de page réutilisables d'un thème à l'autre"
       ],
       "weaknesses": [
-        "Service cloud optionnel est payant",
-        "Apprentissage du structured logging pour débutants",
-        "Overhead minimal mais non-nul par rapport à print()"
+        "Il faut apprendre Twig",
+        "Réservé à ceux qui codent leurs thèmes",
+        "Une dépendance de plus à maintenir chez le client"
       ]
     },
     "verdict_en": {
-      "keep_if": "You log in Python and want to move to structured logging",
-      "avoid_if": "You develop in another language",
+      "keep_if": "You code custom WordPress themes",
+      "avoid_if": "You build sites with a visual editor",
       "strengths": [
         "Free and open source",
-        "Automatic structured logging with context",
-        "Seamless integration with Python logging standard"
+        "Data in PHP, display in Twig: the code stays readable",
+        "Page parts you can reuse from one theme to the next"
       ],
       "weaknesses": [
-        "Optional cloud service is paid",
-        "Learning curve for structured logging beginners",
-        "Minimal but non-zero overhead vs print()"
+        "You have to learn Twig",
+        "Only for people who code their themes",
+        "One more dependency to maintain for the client"
       ]
     }
   },
@@ -5219,7 +5223,7 @@
     "category": "nocode-web",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 74 $/mois, plan Build."
+      "paid": "Dès 74 $/mois en paiement annuel, plan Build."
     },
     "description_fr": "Unbounce est un constructeur de landing pages en glisser-déposer avec rédaction IA et tests A/B, facturé selon un plafond de visiteurs mensuels.",
     "description_en": "Unbounce is a landing page builder with drag-and-drop design, AI copywriting and A/B testing, priced by monthly visitor cap.",
@@ -5606,7 +5610,7 @@
     "category": "nocode-web",
     "pricing": {
       "free": "Plan gratuit : Le logiciel WordPress.org lui-même est gratuit et open source (auto-hebergement, hebergement a payer separement). Le plan gratuit WordPress.com donne un sous-domaine wordpress.com, 1 Go de stockage, pages/articles illimites, pas de domaine personnalise, pas d'acces aux extensions, statistiques basiques sur 7 jours.",
-      "paid": "Dès 4 $/mois, plan Personal (WordPress.com)."
+      "paid": "Dès 4 $/mois en paiement annuel, plan Personal (WordPress.com)."
     },
     "description_fr": "Systeme de gestion de contenu open source, gratuit en auto-hebergement ou en plan heberge WordPress.com a partir de 4 $/mois facture a l'annee.",
     "description_en": "Open-source content management system, self-hosted for free or as a hosted WordPress.com plan starting at $4/month billed annually.",
@@ -5649,7 +5653,7 @@
     "category": "nocode-web",
     "pricing": {
       "free": "Plan gratuit : Formulaires et réponses illimités pour un utilisateur, sous réserve d'une politique d'usage raisonnable ; téléversements plafonnés à 10 Mo.",
-      "paid": "Dès 20 $/mois, plan Pro."
+      "paid": "Dès 20 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "Un créateur de formulaires façon Typeform avec logique conditionnelle, signatures électroniques et paiements Stripe, avec un vrai plan gratuit à réponses illimitées.",
     "description_en": "A Typeform-style form builder with conditional logic, e-signatures and Stripe payments, with a genuinely free unlimited-response plan.",

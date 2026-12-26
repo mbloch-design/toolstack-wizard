@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — vendor-risk-data
 # Generated from src/data/tools_index.json
-# Family: vendor-risk-data (5 of 1276 canonical tools)
+# Family: vendor-risk-data (5 of 1280 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -204,7 +204,7 @@
       ],
       "weaknesses": [
         "Tarifs dépendants du volume",
-        "Configuration et conformité à votre charge"
+        "Configuration et conformité à ta charge"
       ]
     },
     "verdict_en": {

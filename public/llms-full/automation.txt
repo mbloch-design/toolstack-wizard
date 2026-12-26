@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — automation
 # Generated from src/data/tools_index.json
-# Family: automation (28 of 1276 canonical tools)
+# Family: automation (28 of 1280 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -101,7 +101,7 @@
     "category": "automation",
     "pricing": {
       "free": "Plan gratuit : 25 crédits de messages IA et 100 crédits d'intégration par mois, jusqu'à 5 apps, avec authentification et base de données incluses.",
-      "paid": "Dès 12,80 $/mois, plan Starter."
+      "paid": "Dès 12,80 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Un outil IA qui construit des applications complètes, connexion et base de données incluses, à partir d'un prompt, sans écrire de code.",
     "description_en": "An AI tool that builds complete apps, including login and a database, from a prompt, without writing code.",
@@ -233,7 +233,7 @@
     "category": "automation",
     "pricing": {
       "free": "Plan gratuit : 1 000 crédits/mois, ~500 recherches ou 1 000 pages scrapées, 2 requêtes simultanées, support communautaire",
-      "paid": "Dès 16 $/mois, plan Hobby."
+      "paid": "Dès 16 $/mois en paiement annuel, plan Hobby."
     },
     "description_fr": "Firecrawl est une API de scraping et de crawling qui transforme les sites en Markdown/JSON propre, avec un palier gratuit et des plans dès 19 $/mois.",
     "description_en": "Firecrawl is a web scraping and crawling API that turns sites into clean Markdown/JSON, with a free tier and paid plans from $19/month.",
@@ -574,8 +574,41 @@
     "url_en": "https://tooltrim.com/en/tool/n8n",
     "website": "https://n8n.io",
     "category": "automation",
-    "description_fr": "Automatisation de workflows open source",
-    "description_en": "Open-source workflow automation."
+    "pricing": {
+      "free": "Version Community gratuite, à installer sur ton serveur. En ligne : essai gratuit, sans offre gratuite.",
+      "paid": "Starter : 20 €/mois ; Pro : 50 €/mois, payés à l'année."
+    },
+    "description_fr": "Automatisation par étapes, en ligne ou sur ton serveur",
+    "description_en": "Step-by-step automation, hosted or on your own server",
+    "price_verified_on": "2026-12-26",
+    "verdict_fr": {
+      "score": "3.8/5",
+      "label": "Très bon",
+      "keep_if": "Tu as des automatisations à beaucoup d'étapes : une exécution compte pour une, même longue",
+      "avoid_if": "Tu veux relier deux applications en cinq minutes, sans rien apprendre",
+      "strengths": [
+        "Le nombre d'étapes ne change pas le prix",
+        "Version gratuite sur ton serveur"
+      ],
+      "weaknesses": [
+        "Plus technique que Zapier ou Make",
+        "Pas d'offre gratuite en ligne"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.8/5",
+      "label": "Very good",
+      "keep_if": "You have automations with many steps: one run counts as one, even a long one",
+      "avoid_if": "You want to link two apps in five minutes, without learning anything",
+      "strengths": [
+        "The number of steps does not change the price",
+        "Free version on your own server"
+      ],
+      "weaknesses": [
+        "More technical than Zapier or Make",
+        "No free plan online"
+      ]
+    }
   },
   {
     "name": "Pabbly Connect",
@@ -799,7 +832,7 @@
     "category": "automation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 12 $/mois, plan Starter."
+      "paid": "Dès 12 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Simvoly regroupe créateur de site, funnels de vente, email marketing et communauté payante dans un seul abonnement, dès 18 $ par mois.",
     "description_en": "Simvoly bundles a website builder, sales funnels, email marketing and a membership community into one subscription, starting at $18 a month.",
@@ -842,7 +875,7 @@
     "category": "automation",
     "pricing": {
       "free": "Plan gratuit : Up to 3 builders and 5 combined app users; no custom domain included.",
-      "paid": "Dès 19 $/mois, plan Basic."
+      "paid": "Dès 19 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Softr est une plateforme no-code pour créer des outils internes, des portails client et des applications web au-dessus d'Airtable, Google Sheets ou de tables natives.",
     "description_en": "Softr is a no-code platform for building internal tools, client portals and web apps on top of Airtable, Google Sheets or native tables.",
@@ -887,7 +920,7 @@
       "free": "Offre gratuite : jusqu'à 3 automatisations, 100 exécutions et 100 chats",
       "paid": "Basic : 14,99 $/mois avec facturation annuelle ; Pro : 79,99 $/mois avec facturation annuelle ; Enterprise : sur devis"
     },
-    "description_fr": "Créez, testez et suivez des workflows automatisés à partir d'instructions en langage naturel.",
+    "description_fr": "Crée, teste et suis des workflows automatisés à partir d'instructions en langage naturel.",
     "description_en": "Create, test, and monitor automated workflows from natural-language instructions.",
     "alternatives": [
       "make"
@@ -904,7 +937,7 @@
       "weaknesses": [
         "Les forfaits payants affichés sont facturés annuellement",
         "Les quotas du plan gratuit peuvent être vite atteints selon le volume",
-        "Vérifiez la disponibilité des intégrations et les résultats générés avant un déploiement en production"
+        "Vérifie la disponibilité des intégrations et les résultats générés avant un déploiement en production"
       ]
     },
     "verdict_en": {
@@ -972,11 +1005,12 @@
     "website": "https://www.whalesync.com",
     "category": "automation",
     "pricing": {
-      "free": "Essai ou plan gratuit selon usage",
-      "paid": "À partir de 39€/mois environ"
+      "free": "Pas de plan gratuit pour la synchronisation, essai de 7 jours. Le produit Workflows a un plan gratuit.",
+      "paid": "Dès 20 $/mois sans engagement, plan Starter (5 000 enregistrements)."
     },
     "description_fr": "Synchronisation no-code entre Webflow, Airtable, Notion et bases de données.",
     "description_en": "No-code sync between Webflow, Airtable, Notion, and databases.",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
       "keep_if": "Tu as besoin de synchronisation temps-réel bidirectionnelle entre apps",
       "avoid_if": "Tu as besoin d'automations simples unidirectionnelles (utilise Zapier)",
@@ -986,9 +1020,9 @@
         "Connecteurs 10+ apps (Airtable, Notion, Salesforce, Webflow, WordPress)"
       ],
       "weaknesses": [
-        "Plus cher que Zapier pour automations simples",
-        "Pricing non transparent publiquement",
-        "Communauté plus petite que Zapier"
+        "Le prix monte avec le nombre d'enregistrements",
+        "HubSpot et Salesforce sont réservés au plan Plus",
+        "Trop pour une simple copie dans un seul sens"
       ]
     },
     "verdict_en": {
@@ -1000,9 +1034,9 @@
         "10+ app connectors (Airtable, Notion, Salesforce, Webflow, WordPress)"
       ],
       "weaknesses": [
-        "Pricier than Zapier for simple automations",
-        "Pricing not transparent publicly",
-        "Smaller community than Zapier"
+        "The price grows with the number of records",
+        "HubSpot and Salesforce are reserved for the Plus plan",
+        "Too much for a simple one-way copy"
       ]
     }
   },
@@ -1015,7 +1049,7 @@
     "category": "automation",
     "pricing": {
       "free": "Plan gratuit : 1 Go de stockage, sous-domaine WordPress.com uniquement, pages et articles illimités, statistiques basiques sur 7 jours, aucun plugin ni domaine personnalisé, publicités affichées aux visiteurs.",
-      "paid": "Dès 4 $/mois, plan Personal."
+      "paid": "Dès 4 $/mois en paiement annuel, plan Personal."
     },
     "description_fr": "Plateforme hébergée de blog et de site basée sur WordPress, avec un plan gratuit et des plans payants pour domaine, plugins et e-commerce.",
     "description_en": "Hosted blogging and website platform built on WordPress, with a free tier and paid plans adding a custom domain, plugins and e-commerce.",

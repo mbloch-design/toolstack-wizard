@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — design-tools
 # Generated from src/data/tools_index.json
-# Family: design-tools (129 of 1276 canonical tools)
+# Family: design-tools (129 of 1280 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -198,7 +198,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 22,99 $/mois, plan InDesign (single app)."
+      "paid": "Dès 22,99 $/mois en paiement annuel, plan InDesign (single app)."
     },
     "description_fr": "Un logiciel de mise en page professionnel pour brochures, magazines, livres et PDF, vendu uniquement par abonnement mensuel Adobe.",
     "description_en": "Professional page-layout software for brochures, magazines, books and PDFs, sold only through a monthly Adobe subscription.",
@@ -289,7 +289,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 19,99 $/mois, plan Photography plan."
+      "paid": "Dès 19,99 $/mois en paiement annuel, plan Photography plan."
     },
     "description_fr": "L'éditeur d'images matricielles d'Adobe pour la retouche, le montage et le remplissage génératif, sur ordinateur, web et mobile.",
     "description_en": "Adobe's raster image editor for photo retouching, compositing and generative fills, on desktop, web and mobile.",
@@ -339,7 +339,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 22,99 $/mois, plan Premiere Pro (single app)."
+      "paid": "Dès 22,99 $/mois en paiement annuel, plan Premiere Pro (single app)."
     },
     "description_fr": "Le logiciel de montage vidéo d'Adobe pour le montage, les titres, les effets et le mixage, avec validation via Frame.io.",
     "description_en": "Adobe's timeline video editor for editing, titles, effects and sound mixing, with review through Frame.io.",
@@ -473,7 +473,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Plan gratuit : 5 messages par jour dans l'AI Playground, 5 imports de designs Figma ou clonages de site par jour, 5 générations de code par jour dans le plugin Figma.",
-      "paid": "Dès 20 €/mois, plan Starter."
+      "paid": "Dès 20 €/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Plugin IA qui transforme des maquettes Figma en code React, HTML, Vue ou Tailwind, avec un AI Playground pour prototyper des applications par prompt.",
     "description_en": "AI plugin that turns Figma designs into React, HTML, Vue or Tailwind code, with an AI Playground for prompting full app prototypes.",
@@ -516,7 +516,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Plan gratuit : L'offre gratuite comprend plus de 1 000 assets et les 4 outils de gain de temps, contre plus de 6 000 assets sur l'abonnement payant ; le brief mentionne aussi une limite de bibliothèque allant jusqu'à 500 éléments sur l'offre gratuite selon les données sources.",
-      "paid": "Dès 16,50 $/mois, plan Mister Horse Subscription (annual)."
+      "paid": "Dès 16,50 $/mois en paiement annuel, plan Mister Horse Subscription (annual)."
     },
     "description_fr": "Animation Composer est un plugin Mister Horse pour After Effects et Premiere Pro qui fournit une bibliothèque d'animations prêtes à l'emploi, gratuite avec plus de 1 000 assets ou à 16,50 $/mois (annuel) pour plus de 6 000.",
     "description_en": "Animation Composer is a Mister Horse plugin for After Effects and Premiere Pro that provides a browsable library of animation presets, free with 1,000+ assets or $16.50/month (annual) for 6,000+.",
@@ -605,7 +605,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 203 €/mois, plan Archicad Studio."
+      "paid": "Dès 203 €/mois en paiement annuel, plan Archicad Studio."
     },
     "description_fr": "Archicad est la plateforme BIM de Graphisoft pour concevoir, modéliser et collaborer sur des projets de bâtiment, du concept à la construction.",
     "description_en": "Archicad is Graphisoft's BIM platform for architects to design, model, and collaborate on building projects from concept through construction.",
@@ -737,7 +737,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 12,42 $/mois, plan Individual (Annual Bundle)."
+      "paid": "Dès 12,42 $/mois en paiement annuel, plan Individual (Annual Bundle)."
     },
     "description_fr": "Astute Graphics est une suite d'extensions payantes pour Adobe Illustrator, pour le nettoyage vectoriel, le dessin et le travail d'encrage, sans version gratuite autonome.",
     "description_en": "Astute Graphics is a subscription suite of Adobe Illustrator plugins for vector cleanup, sketching and ink/line work, with no standalone free version.",
@@ -866,7 +866,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 15 jours.",
-      "paid": "Dès 45 $/mois, plan AutoCAD LT Subscription."
+      "paid": "Dès 45 $/mois en paiement annuel, plan AutoCAD LT Subscription."
     },
     "description_fr": "AutoCAD LT est l'abonnement de dessin 2D uniquement d'Autodesk, une alternative allégée à AutoCAD complet pour qui n'a pas besoin de modélisation 3D.",
     "description_en": "AutoCAD LT is Autodesk's 2D-only drafting subscription, a lighter alternative to full AutoCAD for teams that don't need 3D modeling.",
@@ -907,6 +907,10 @@
     "url_en": "https://tooltrim.com/en/tool/avaaatars",
     "website": "https://www.avaaatars.com/",
     "category": "design-tools",
+    "pricing": {
+      "free": "Bibliothèque gratuite, usage commercial compris.",
+      "paid": "Pas d'offre payante obligatoire."
+    },
     "description_fr": "Bibliothèque d'avatars personnalisables, gratuits et utilisables commercialement sans limitation. Disponible en téléchargement PNG, en fichier Figma, Sketch et Adobe XD, ainsi que via plugin Figma.",
     "description_en": "Library of over 600 customizable avatars, free and available for commercial use without restriction. Available as PNG downloads, Figma files, Sketch and Adobe XD files, and via Figma plugin.",
     "verdict_fr": {
@@ -1125,7 +1129,7 @@
       "free": "Génération et prévisualisation des logos gratuite. Téléchargement des fichiers et brand kit nécessite un achat unique.",
       "paid": "Basic: 35 $ (fichiers logo PNG et vecteur) ; Designer: 95 $ (fichiers source + brand guidelines + designs web/cartes/social) ; Enterprise: 195 $ (tout Designer + jusqu'à 10 concepts hand-crafted + téléchargement polices)"
     },
-    "description_fr": "Outil de création de logos alimenté par IA. Génère automatiquement plusieurs concepts de logo basés sur votre description, puis permet la customisation et le téléchargement de fichiers vecteur, PNG et brand guidelines.",
+    "description_fr": "Outil de création de logos alimenté par IA. Génère automatiquement plusieurs concepts de logo basés sur ta description, puis permet la customisation et le téléchargement de fichiers vecteur, PNG et brand guidelines.",
     "description_en": "AI-powered logo creation tool. Automatically generates multiple logo concepts based on your description, then allows customization and download of vector, PNG files, and brand guidelines.",
     "alternatives": [
       "Canva"
@@ -1140,7 +1144,7 @@
         "Résultats généralement modernes et épurés"
       ],
       "weaknesses": [
-        "IA ne comprend pas toujours votre vision unique",
+        "IA ne comprend pas toujours ta vision unique",
         "Concepts générés peuvent sembler parfois génériques",
         "Pas de révisions humaines incluses (sauf Enterprise)"
       ]
@@ -1212,7 +1216,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 20,50 €/mois, plan Pro."
+      "paid": "Dès 20,50 €/mois en paiement annuel, plan Pro."
     },
     "description_fr": "Logiciel professionnel d'édition RAW et de tethering, disponible en abonnement ou en licence perpétuelle.",
     "description_en": "Professional RAW photo editing and tethering software, available as a subscription or a perpetual license.",
@@ -1427,7 +1431,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Plan gratuit : Usage non commercial uniquement, crédits IA limités, stockage plafonné",
-      "paid": "Dès 30 $/mois, plan Pro."
+      "paid": "Dès 30 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "D5 Render est un outil de rendu ray-traced temps réel pour architectes et designers, avec génération IA de matériaux et un forfait gratuit non commercial.",
     "description_en": "D5 Render is a real-time ray-traced rendering tool for architects and designers, with AI material generation and a free non-commercial tier.",
@@ -1740,7 +1744,7 @@
         "Extension officielle stable du SketchUp Extension Warehouse"
       ],
       "weaknesses": [
-        "Utile uniquement si vous importez des fichiers wireframe CAO",
+        "Utile uniquement si tu importes des fichiers wireframe CAO",
         "Automatisation basique : génère toutes les faces, pas de sélectif",
         "Dépend de SketchUp (pas standalone)"
       ]
@@ -1769,7 +1773,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 44,90 €/mois, plan Enscape Solo."
+      "paid": "Dès 44,90 €/mois en paiement annuel, plan Enscape Solo."
     },
     "description_fr": "Enscape est un plugin de rendu temps réel intégré à Revit, SketchUp, Rhino, ArchiCAD et Vectorworks, synchronisé instantanément avec le modèle CAD.",
     "description_en": "Enscape is a real-time rendering plugin embedded in Revit, SketchUp, Rhino, ArchiCAD and Vectorworks, syncing instantly with the CAD model.",
@@ -1819,7 +1823,7 @@
       "avoid_if": "Tu as besoin de très nombreux assets régulièrement (utiliser Envato Elements)",
       "strengths": [
         "Marché décentralisé avec millions d'assets de qualité vérifiée",
-        "Payez uniquement ce dont vous avez besoin, pas d'abonnement",
+        "Paie uniquement ce dont tu as besoin, pas d'abonnement",
         "Prix justes pour créateurs, large choix de budget"
       ],
       "weaknesses": [
@@ -1852,7 +1856,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 16,50 $/mois, plan Core."
+      "paid": "Dès 16,50 $/mois en paiement annuel, plan Core."
     },
     "description_fr": "Envato Elements donne un accès illimité à une bibliothèque de plus de 29 millions d'éléments de stock (vidéo, audio, graphisme) et à des outils IA.",
     "description_en": "Envato Elements is a subscription giving unlimited access to a 29M+ library of stock video, audio, graphics and templates, plus AI generation tools.",
@@ -1994,7 +1998,7 @@
       "avoid_if": "Tu cherches un tableau blanc autonome gratuit (préfère Excalidraw)",
       "strengths": [
         "Inclus sans frais supplémentaires dans Figma",
-        "Intégration seamless avec les designs Figma et vos outils (Asana, Jira)",
+        "Intégration seamless avec les designs Figma et tes outils (Asana, Jira)",
         "Modèles riches et IA pour générer des diagrammes"
       ],
       "weaknesses": [
@@ -2242,7 +2246,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Plan gratuit : Plugin Figma utilisable gratuitement pour la synchronisation des variables Figma ; la plateforme Studio demande un plan payant après l'essai de 14 jours.",
-      "paid": "Dès 17 €/mois, plan Starter Plus (Variables)."
+      "paid": "Dès 17 €/mois en paiement annuel, plan Starter Plus (Variables)."
     },
     "description_fr": "Gère les design tokens dans Figma et les synchronise vers le code via Git, avec des branches sur les paliers payants.",
     "description_en": "Manages design tokens inside Figma and syncs them to code through Git, with branching on paid tiers.",
@@ -2381,7 +2385,7 @@
       ],
       "weaknesses": [
         "Pas d'offre groupée : chaque template s'achète à l'unité",
-        "La somme peut augmenter rapidement si vous travaillez sur plusieurs projets variés",
+        "La somme peut augmenter rapidement si tu travailles sur plusieurs projets variés",
         "Tous les templates partagés par les clients : demande du travail de différenciation"
       ]
     },
@@ -2409,7 +2413,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Plan gratuit : 1 projet actif et 20 pages, gratuit à vie, sans carte bancaire.",
-      "paid": "Dès 8,25 $/mois, plan Pro."
+      "paid": "Dès 8,25 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "FlowMapp construit des sitemaps, user flows et wireframes collaboratifs pour planifier un site avant le design haute-fidélité.",
     "description_en": "FlowMapp builds collaborative sitemaps, user flows and wireframes for planning a website before high-fidelity design.",
@@ -2495,7 +2499,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Plan gratuit : Domaine framer.site, 1 000 pages, 10 collections CMS, 1 Go de bande passante, envois de fichiers de 5 Mo, 500 crédits IA, pas de domaine personnalisé.",
-      "paid": "Dès 10 $/mois, plan Basic."
+      "paid": "Dès 10 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Framer est un créateur de sites sans code avec CMS intégré, environnement de préproduction et fonctions de conception et contenu assistées par IA.",
     "description_en": "Framer is a no-code visual website builder with a built-in CMS, staging environment and AI-assisted design and content features.",
@@ -2624,7 +2628,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Plan gratuit : Fusion usage personnel : gratuit pour des projets non commerciaux d'amateur, fonctionnalités réduites",
-      "paid": "Dès 57 $/mois, plan Fusion (standard subscription)."
+      "paid": "Dès 57 $/mois en paiement annuel, plan Fusion (standard subscription)."
     },
     "description_fr": "Autodesk Fusion combine CAO paramétrique, fabrication (CAM), simulation (CAE) et conception PCB dans un seul abonnement connecté au cloud.",
     "description_en": "Autodesk Fusion combines parametric CAD, manufacturing (CAM), simulation (CAE) and PCB design in a single cloud-connected subscription.",
@@ -2797,7 +2801,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Plan gratuit : Plus de 6 000 icônes Stroke Rounded, accès à l'application web, formats dev, plugins design et dev gratuits.",
-      "paid": "Dès 8,25 $/mois, plan Pro."
+      "paid": "Dès 8,25 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "Une bibliothèque de plus de 51 000 icônes dans plusieurs styles, avec formats dev et design, gratuite pour un style et payante dès 8,25 $/mois.",
     "description_en": "An icon library of 51,000+ UI icons across multiple styles, with dev and design formats, free for one style and paid from $8.25/month.",
@@ -2928,7 +2932,7 @@
       "strengths": [
         "Templates très bien pensés pour la conversion et l'expérience utilisateur",
         "Accès permanent aux mises à jour et amélioration des templates",
-        "Offre d'accès complet intéressante si vous livrez plusieurs sites par an"
+        "Offre d'accès complet intéressante si tu livres plusieurs sites par an"
       ],
       "weaknesses": [
         "Coût initial par template plus élevé que certains concurrents",
@@ -3095,7 +3099,7 @@
       "weaknesses": [
         "Ne s'achète pas seul, dépend d'un abonnement SketchUp",
         "Coût total de l'abonnement SketchUp peut être élevé",
-        "Courbe d'apprentissage si vous n'utilisez pas SketchUp"
+        "Courbe d'apprentissage si tu n'utilises pas SketchUp"
       ]
     },
     "verdict_en": {
@@ -3167,7 +3171,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Plan gratuit : Le format d'animation Lottie et ses bibliothèques d'exécution sont open source et gratuits ; la plateforme LottieFiles propose aussi un palier gratuit limité pour parcourir et héberger des animations.",
-      "paid": "Dès 19,99 $/mois, plan Individual."
+      "paid": "Dès 19,99 $/mois en paiement annuel, plan Individual."
     },
     "description_fr": "LottieFiles héberge, édite et exporte des animations vectorielles Lottie légères pour le web, iOS et Android, avec un palier gratuit et des plans payants pour le stockage.",
     "description_en": "LottieFiles hosts, edits and exports lightweight Lottie vector animations for web, iOS and Android, with a free tier and paid plans for storage and teams.",
@@ -3342,7 +3346,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Plan gratuit : L'édition Community est gratuite à vie, sous licence MIT, avec plus de 40 composants gratuits et un support communautaire uniquement.",
-      "paid": "Dès 24,92 $/mois, plan Pro."
+      "paid": "Dès 24,92 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "Bibliothèque de composants React au Material Design, gratuite et sous licence MIT à la base, avec des offres payantes par développeur pour les composants avancés.",
     "description_en": "React component library implementing Material Design, free and MIT-licensed at its core, with paid per-developer tiers for advanced components.",
@@ -3431,7 +3435,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Plan gratuit : 100 notes/images/liens, 10 fichiers téléversés, tableaux partagés illimités.",
-      "paid": "Dès 9,99 $/mois, plan Personal."
+      "paid": "Dès 9,99 $/mois en paiement annuel, plan Personal."
     },
     "description_fr": "Milanote organise notes, images, liens et fichiers sur des tableaux visuels pour des projets créatifs, avec partage de tableau en temps réel.",
     "description_en": "Milanote organizes notes, images, links and files on visual boards for creative projects, with real-time board sharing.",
@@ -3528,8 +3532,8 @@
         "Intégration seamless via plugin Figma et Adobe Express pour gagner du temps de copier-coller"
       ],
       "weaknesses": [
-        "Mockups partagés : vous et vos concurrents pouvez utiliser les mêmes mains ou contextes, nécessitant une différenciation au montage",
-        "Abonnement : coût récurrent, sans fin de vie claire si vous arrêtez le design",
+        "Mockups partagés : toi et tes concurrents pouvez utiliser les mêmes mains ou contextes, nécessitant une différenciation au montage",
+        "Abonnement : coût récurrent, sans fin de vie claire si tu arrêtes le design",
         "Attribution obligatoire sur le palier gratuit, limitation pour les clients exigeants"
       ]
     },
@@ -3686,36 +3690,39 @@
     "url_en": "https://tooltrim.com/en/tool/noun-project",
     "website": "https://nounproject.com",
     "category": "design-tools",
-    "pricing": "Gratuit avec attribution ; Pro à partir de ~40$/an pour un usage sans attribution.",
-    "description_fr": "Bibliothèque de plus de 5 millions d'icônes vectorielles, en abonnement ou à l'unité.",
-    "description_en": "Library of over 5 million vector icons, by subscription or individually.",
-    "price_verified_on": "2026-05-11",
+    "pricing": {
+      "free": "Gratuit : icônes PNG et SVG, avec mention de l'auteur obligatoire et sans licence commerciale.",
+      "paid": "Dès 3,33 $/mois en paiement annuel, plan Noun Pro."
+    },
+    "description_fr": "Bibliothèque de 10 millions d'icônes dessinées par des artistes, gratuite avec mention ou en abonnement.",
+    "description_en": "Library of 10 million artist-made icons, free with attribution or by subscription.",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
-      "keep_if": "Tu cherches des icônes et illustrations pour tout type de projet",
-      "avoid_if": "Tu as besoin de photos d'actualité très fraîches (collection moins actualisée que Reuters/Getty)",
+      "keep_if": "Tu cherches souvent une icône précise pour un client",
+      "avoid_if": "Une bibliothèque open source te suffit",
       "strengths": [
-        "Entièrement gratuit sans limite de téléchargement",
-        "Licences royalty-free claires pour usage personnel et commercial",
-        "Moteur de recherche IA pour trouver rapidement l'asset parfait"
+        "10 millions d'icônes, dessinées par des artistes",
+        "Formats SVG et PNG",
+        "Extensions pour Figma, PowerPoint et Adobe"
       ],
       "weaknesses": [
-        "Collection moins actualisée que des services premium (Getty, Shutterstock)",
-        "Pas de gestion d'équipe ou de workspace collaboratif en natif",
-        "Qualité inégale entre contributeurs (valider chaque asset avant usage)"
+        "Le compte gratuit impose de citer l'auteur",
+        "Pas de licence commerciale sans payer",
+        "Styles inégaux d'un auteur à l'autre"
       ]
     },
     "verdict_en": {
-      "keep_if": "You need icons and illustrations for any project type",
-      "avoid_if": "You need cutting-edge news photography (less current than Reuters/Getty)",
+      "keep_if": "You often need a specific icon for a client",
+      "avoid_if": "An open source library is enough for you",
       "strengths": [
-        "Completely free with unlimited downloads",
-        "Royalty-free licenses clearly stated—personal and commercial use allowed",
-        "AI-powered search to find the perfect asset fast"
+        "10 million icons made by artists",
+        "SVG and PNG formats",
+        "Plugins for Figma, PowerPoint and Adobe"
       ],
       "weaknesses": [
-        "Collection less current than premium services (Getty, Shutterstock)",
-        "No team workspace or native collaboration features",
-        "Uneven quality across contributors—vet each asset before use"
+        "The free account requires attribution",
+        "No commercial license without paying",
+        "Styles vary from one author to the next"
       ]
     }
   },
@@ -4134,7 +4141,7 @@
       "keep_if": "Tu travailles avec beaucoup d'images de référence pendant tes créations",
       "avoid_if": "Tu fais peu ou pas d'usage de références visuelles",
       "strengths": [
-        "Paiement à votre gré pour usage personnel (très accessible)",
+        "Paiement à ton gré pour usage personnel (très accessible)",
         "Fenêtre always-on-top idéale pour le flux de travail",
         "Interface légère et intuitive"
       ],
@@ -4257,7 +4264,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 46,67 $/mois, plan Revit LT (annual subscription)."
+      "paid": "Dès 46,67 $/mois en paiement annuel, plan Revit LT (annual subscription)."
     },
     "description_fr": "Autodesk Revit est un logiciel BIM par abonnement pour l'architecture, la structure et le génie technique, qui coordonne une maquette paramétrique unique entre disciplines.",
     "description_en": "Autodesk Revit is subscription-only BIM software for architecture, structural and MEP design, coordinating a single parametric building model across disciplines.",
@@ -4440,7 +4447,7 @@
       "strengths": [
         "Spécialité reconnue : pas de faux pas de généraliste, tout est pensé pour les mockups d'appareils et les vidéos",
         "Interface minimaliste et learning curve court : quelques clics suffisent, contrairement à After Effects ou Cinema 4D",
-        "Accès libre à l'essai sans limites ni carte bancaire : vous testez réellement avant d'acheter"
+        "Accès libre à l'essai sans limites ni carte bancaire : tu testes réellement avant d'acheter"
       ],
       "weaknesses": [
         "Application macOS avant tout : dépendance à l'écosystème Apple pour l'expérience complète (la version web est en bêta et moins mature)",
@@ -4647,7 +4654,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Plan gratuit : SketchUp for Schools est gratuit mais demande un compte Google Workspace for Education ou Microsoft Education K-12 ; non disponible pour le grand public.",
-      "paid": "Dès 33,25 $/mois, plan Pro."
+      "paid": "Dès 33,25 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "SketchUp Pro est le logiciel de modélisation 3D de Trimble pour l'architecture, l'aménagement intérieur et le design produit, sur bureau, web et mobile.",
     "description_en": "SketchUp Pro is Trimble's 3D modeling software for architecture, interior and product design, spanning desktop, web and mobile.",
@@ -4822,7 +4829,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Plan gratuit : Limited number of personal files, unlimited viewers, access to the community asset library, web exports carry a watermark.",
-      "paid": "Dès 12 $/mois, plan Hobby."
+      "paid": "Dès 12 $/mois en paiement annuel, plan Hobby."
     },
     "description_fr": "Spline est un outil dans le navigateur pour créer des scènes 2D et 3D interactives, avec génération de médias par IA.",
     "description_en": "Spline is a browser-based tool for building interactive 2D and 3D scenes, with AI-assisted media generation and export options that scale by plan.",
@@ -5035,7 +5042,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 12,42 $/mois, plan Personal."
+      "paid": "Dès 12,42 $/mois en paiement annuel, plan Personal."
     },
     "description_fr": "Topaz Gigapixel AI est une application par abonnement pour l'agrandissement d'image par IA jusqu'à 16x, avec rendu local et cloud illimité.",
     "description_en": "Topaz Gigapixel AI is a subscription app for AI-powered image upscaling up to 16x, with unlimited local and cloud rendering and a Photoshop/Lightroom plugin.",
@@ -5121,7 +5128,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Plan gratuit : Gratuit pour les entreprises de moins d'1 M$ de chiffre d'affaires annuel, pour les étudiants, enseignants et amateurs ; les exports ne sont pas plafonnés à 2K de résolution mais Twinmotion Cloud n'est pas inclus.",
-      "paid": "Dès 37 $/mois, plan Commercial seat (revenue over $1M or Twinmotion Cloud needed)."
+      "paid": "Dès 37 $/mois en paiement annuel, plan Commercial seat (revenue over $1M or Twinmotion Cloud needed)."
     },
     "description_fr": "Twinmotion transforme des modèles 3D SketchUp, Revit ou Blender en rendus photoréalistes temps réel, gratuit pour les entreprises sous 1 M$ de chiffre d'affaires.",
     "description_en": "Twinmotion turns 3D models from SketchUp, Revit or Blender into real-time photorealistic renders, free for companies under $1M revenue.",

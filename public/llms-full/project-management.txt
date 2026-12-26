@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — project-management
 # Generated from src/data/tools_index.json
-# Family: project-management (27 of 1276 canonical tools)
+# Family: project-management (27 of 1280 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -16,7 +16,7 @@
     "category": "project-management",
     "pricing": {
       "free": "Plan gratuit : Gratuit pour les équipes ; les collaborateurs en lecture seule, les soumissions de formulaire et les liens de partage ne comptent pas dans les sièges.",
-      "paid": "Dès 20 $/mois, plan Team."
+      "paid": "Dès 20 $/mois en paiement annuel, plan Team."
     },
     "description_fr": "Airtable est une base de données relationnelle façon tableur avec vues et automatisations, gratuite pour les petites équipes et facturée par siège d'édition au-delà.",
     "description_en": "Airtable is a spreadsheet-style relational database with views and automations, free for small teams and billed per edit seat beyond that.",
@@ -78,7 +78,7 @@
       "weaknesses": [
         "Tarification peut monter vite avec le nombre d'utilisateurs",
         "Nécessite une intégration avec ses outils actuels",
-        "Surdimensionné si vous collectez peu de retours utilisateurs"
+        "Surdimensionné si tu collectes peu de retours utilisateurs"
       ]
     },
     "verdict_en": {
@@ -105,7 +105,7 @@
     "category": "project-management",
     "pricing": {
       "free": "Plan gratuit : 60 Mo de stockage, tâches illimitées, jusqu'à 2 équipes/espaces, 1 formulaire, vues de base, 100 exécutions d'automatisation par mois.",
-      "paid": "Dès 7 $/mois, plan Unlimited."
+      "paid": "Dès 7 $/mois en paiement annuel, plan Unlimited."
     },
     "description_fr": "Outil de gestion de travail tout-en-un : tâches, documents, tableaux de bord et chat, plan gratuit limité, formules payantes par siège.",
     "description_en": "All-in-one work management tool combining tasks, docs, dashboards and chat, with a 60 MB free plan and per-seat paid tiers.",
@@ -166,7 +166,7 @@
       "weaknesses": [
         "Tarification peut devenir complexe avec plusieurs Doc Makers",
         "Courbe d'apprentissage pour les automations avancées",
-        "Moins pertinent si vous n'avez besoin que d'un simple document ou tableur"
+        "Moins pertinent si tu n'as besoin que d'un simple document ou tableur"
       ]
     },
     "verdict_en": {
@@ -193,7 +193,7 @@
     "category": "project-management",
     "pricing": {
       "free": "Plan gratuit : Accès à la communauté, aux offres de mission, à une visibilité standard et à des paiements standards. Des frais de paiement client de 15$ ou 29$ s'appliquent sur les paiements au-dessus de 500$, et les frais sur les produits numériques sont plafonnés à 5% (entre 3$ et 29$).",
-      "paid": "Dès 16,58 $/mois, plan Pro."
+      "paid": "Dès 16,58 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "Contra est une plateforme sans commission où les freelances créatifs et techniques publient un portfolio, trouvent des clients et encaissent leurs paiements.",
     "description_en": "Contra is a commission-free platform where creative and technical freelancers publish a portfolio, find clients and collect payments.",
@@ -322,7 +322,7 @@
     "category": "project-management",
     "pricing": {
       "free": "Plan gratuit : Lecture RSS de base avec un nombre limité de sources/flux ; pas d'AI Feeds.",
-      "paid": "Dès 6,99 €/mois, plan Pro."
+      "paid": "Dès 6,99 €/mois en paiement annuel, plan Pro."
     },
     "description_fr": "Feedly agrège les flux RSS, blogs, sites d'actualité et chaînes YouTube dans un flux unique, avec un filtrage assisté par IA sur les plans payants.",
     "description_en": "Feedly aggregates RSS feeds, blogs, news sites and YouTube channels into one reading stream, with AI-assisted filtering on paid plans.",
@@ -579,7 +579,7 @@
     "category": "project-management",
     "pricing": {
       "free": "Plan gratuit : Gratuit sans limite de durée jusqu'à 10 utilisateurs",
-      "paid": "Dès 7,91 $/mois, plan Standard."
+      "paid": "Dès 7,91 $/mois en paiement annuel, plan Standard."
     },
     "description_fr": "Le suivi de tickets et de projets d'Atlassian pour les équipes logicielles, avec tableaux Scrum et Kanban et workflows personnalisés.",
     "description_en": "Atlassian's issue and project tracker for software teams, with Scrum and Kanban boards and custom workflows.",
@@ -1050,7 +1050,7 @@
     "category": "project-management",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 10 collaborateurs et 10 tableaux par Workspace, cartes illimitées, 250 exécutions de commandes Workspace par mois, 10 Mo par fichier.",
-      "paid": "Dès 5 $/mois, plan Standard."
+      "paid": "Dès 5 $/mois en paiement annuel, plan Standard."
     },
     "description_fr": "Outil de tableaux Kanban visuels avec cartes, listes, Power-Ups et automatisation intégrée pour un suivi de projet léger.",
     "description_en": "Visual Kanban board tool with cards, lists, Power-Ups and built-in automation for lightweight project tracking.",

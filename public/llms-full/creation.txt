@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — creation
 # Generated from src/data/tools_index.json
-# Family: creation (357 of 1276 canonical tools)
+# Family: creation (357 of 1280 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -148,7 +148,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : 1 émission, 5 épisodes (épisodes illimités une fois l'émission monétisée par la publicité).",
-      "paid": "Dès 14,99 $/mois, plan Essential."
+      "paid": "Dès 14,99 $/mois en paiement annuel, plan Essential."
     },
     "description_fr": "Plateforme d'hébergement de podcast avec distribution RSS, monétisation publicitaire intégrée et publication de podcasts vidéo sur les plans supérieurs.",
     "description_en": "Podcast hosting platform with RSS distribution, built-in ad and sponsorship monetization, and video podcast publishing on higher plans.",
@@ -191,9 +191,9 @@
     "category": "creation",
     "pricing": {
       "free": "Essai de 7 jours avec 10 crédits annoncés.",
-      "paid": "Starter : 39 $US/mois en paiement mensuel, pour 10 crédits et 1 marque. L’offre annuelle affiche 20 $US/mois, facturés annuellement. Vérifiez le total, les options et le renouvellement à l’inscription."
+      "paid": "Starter : 39 $US/mois en paiement mensuel, pour 10 crédits et 1 marque. L’offre annuelle affiche 20 $US/mois, facturés annuellement. Vérifie le total, les options et le renouvellement à l’inscription."
     },
-    "description_fr": "Création de visuels publicitaires par IA, avec variantes de marque et scoring pour préparer vos tests.",
+    "description_fr": "Création de visuels publicitaires par IA, avec variantes de marque et scoring pour préparer tes tests.",
     "description_en": "AI ad creative generation, with brand variants and scoring to prepare campaign tests.",
     "alternatives": [
       "canva"
@@ -363,7 +363,7 @@
     "website": "https://stock.adobe.com/",
     "category": "creation",
     "pricing": {
-      "free": "Vendu par abonnement ou à crédits ; offre « Toutes les apps + Adobe Stock » ou accès autonome (voir la fiche de la suite).",
+      "free": "Non communiqué",
       "paid": "Vendu par abonnement ou à crédits ; offre « Toutes les apps + Adobe Stock » ou accès autonome (voir la fiche de la suite)."
     },
     "description_fr": "Banque d'assets sous licence (photos, vidéos, vecteurs, modèles) intégrée aux applications Creative Cloud.",
@@ -536,7 +536,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 24,92 €/mois, plan Music & SFX Pro."
+      "paid": "Dès 24,92 €/mois en paiement annuel, plan Music & SFX Pro."
     },
     "description_fr": "Artlist est un abonnement de musique, effets sonores et images libres de droits pour créateurs vidéo, dès 9,99 euros/mois, avec un palier pour l'usage commercial.",
     "description_en": "Artlist is a royalty-free music, sound effects and footage subscription for video creators, from 9.99 EUR/month with a separate commercial-use license tier.",
@@ -579,7 +579,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Portfolio gratuit et accès à la communauté avec des fonctions de base.",
-      "paid": "Dès 9,95 $/mois, plan Pro."
+      "paid": "Dès 9,95 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "ArtStation héberge des portfolios et une marketplace pour artistes concept, 3D et jeu vidéo, avec un plan gratuit avec pub et une offre Pro payante.",
     "description_en": "ArtStation hosts searchable online portfolios and a marketplace for concept, 3D and game artists, with a free ad-supported tier and a paid Pro tier.",
@@ -1006,7 +1006,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 62,50 $/mois, plan Freelancer."
+      "paid": "Dès 62,50 $/mois en paiement annuel, plan Freelancer."
     },
     "description_fr": "Browzwear est un logiciel de prototypage 3D de vêtements (VStitcher) pour la mode, avec des forfaits Freelancer et Teams en libre-service et un tarif Enterprise sur devis au-delà.",
     "description_en": "Browzwear is 3D garment prototyping software (VStitcher) for fashion, with self-serve Freelancer and Teams plans and quote-based Enterprise pricing above them.",
@@ -1049,7 +1049,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 3 canaux, 10 publications programmées par canal, 1 utilisateur, 100 idées enregistrées, 30 jours d'historique analytique.",
-      "paid": "Dès 5 $/mois, plan Essentials."
+      "paid": "Dès 5 $/mois en paiement annuel, plan Essentials."
     },
     "description_fr": "Programme et publie des posts sociaux depuis un calendrier unique, gratuit jusqu'à 3 canaux puis facturé par canal connecté.",
     "description_en": "Schedules and publishes social posts from one calendar, free for 3 channels and priced per connected channel beyond that.",
@@ -1092,7 +1092,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : 2 heures d'upload par mois, episodes heberges seulement 90 jours, pas de distribution video.",
-      "paid": "Dès 15 $/mois, plan Audio Podcast."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Audio Podcast."
     },
     "description_fr": "Hebergement de podcast avec distribution automatique vers plus de 18 plateformes et analytique certifiee IAB, gratuit pendant 90 jours ou a partir de 15 $/mois.",
     "description_en": "Podcast hosting with automatic distribution to 18+ platforms and IAB-certified analytics, free for 90 days or from $15/month.",
@@ -1138,7 +1138,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Plus de 1,6 million de templates, 5 Go de stockage, crédits IA limités",
-      "paid": "Dès 9,17 €/mois, plan Canva Pro."
+      "paid": "Dès 9,17 €/mois en paiement annuel, plan Canva Pro."
     },
     "description_fr": "Un outil de design glisser-déposer avec templates, outils IA image et vidéo, et kits de marque pour réseaux sociaux, présentations et impression.",
     "description_en": "A drag-and-drop design tool with templates, AI image and video tools, and brand kits for social posts, presentations and print.",
@@ -1181,7 +1181,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Plan Canva gratuit disponible avec des modèles limités et sans accès aux fonctions IA Magic Studio ; Canva Pro est le palier payant supérieur.",
-      "paid": "Dès 9,17 €/mois, plan Canva Pro."
+      "paid": "Dès 9,17 €/mois en paiement annuel, plan Canva Pro."
     },
     "description_fr": "Palier payant de Canva : outils IA Magic Studio, modèles premium et kit de marque, à partir de 9,17 €/mois facturé à l'année.",
     "description_en": "Paid Canva tier unlocking Magic Studio AI tools, premium templates and a brand kit, from €9.17/month billed annually.",
@@ -1389,7 +1389,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 69,92 $/mois, plan Cinema 4D (annual billing)."
+      "paid": "Dès 69,92 $/mois en paiement annuel, plan Cinema 4D (annual billing)."
     },
     "description_fr": "Cinema 4D est une suite de modélisation, animation et rendu 3D pour le motion design, avec le moteur GPU Redshift inclus dans chaque abonnement.",
     "description_en": "Cinema 4D is a 3D modeling, animation and rendering suite for motion design, bundling the Redshift GPU renderer in every subscription.",
@@ -1527,7 +1527,7 @@
       "free": "3 clips gratuits",
       "paid": "Starter 25$/mois"
     },
-    "description_fr": "Transforme vos longs vidéos en clips courts pour TikTok, Reels et Shorts avec l'IA.",
+    "description_fr": "Transforme tes longs vidéos en clips courts pour TikTok, Reels et Shorts avec l'IA.",
     "description_en": "Turns long videos into short clips for TikTok, Reels and Shorts using AI.",
     "alternatives": [
       "opus-clip"
@@ -1571,7 +1571,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 37,50 $/mois, plan Individual."
+      "paid": "Dès 37,50 $/mois en paiement annuel, plan Individual."
     },
     "description_fr": "CLO est un logiciel de simulation 3D de vêtements et de patronage, reliant un patron 2D en direct à un échantillon simulé.",
     "description_en": "CLO is 3D garment simulation and pattern-making software for fashion design, linking a 2D pattern live to a simulated 3D sample to cut physical prototyping.",
@@ -1657,7 +1657,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 34,50 $/mois, plan Corona Solo."
+      "paid": "Dès 34,50 $/mois en paiement annuel, plan Corona Solo."
     },
     "description_fr": "Un moteur de rendu photoréaliste pour 3ds Max et Cinema 4D, réputé plus facile à prendre en main pour la visualisation architecturale.",
     "description_en": "A photorealistic render engine for 3ds Max and Cinema 4D, known for being easier to use in architectural visualization work.",
@@ -1723,7 +1723,7 @@
       "weaknesses": [
         "Nécessite des compétences techniques pour l'intégration",
         "Coûts qui grimpent vite à fort volume",
-        "Dépendance à un service tiers pour vos données"
+        "Dépendance à un service tiers pour tes données"
       ]
     },
     "verdict_en": {
@@ -2348,7 +2348,7 @@
     "website": "https://blackforestlabs.ai",
     "category": "creation",
     "pricing": {
-      "free": "Variable selon l’interface ou le fournisseur utilisé",
+      "free": "Non communiqué",
       "paid": "Crédits ou abonnement selon plateforme"
     },
     "description_fr": "Modèle et écosystème de génération d’images utilisé pour l’exploration visuelle et la production créative.",
@@ -2528,7 +2528,7 @@
       "free": "Free : 400 crédits à l’inscription, non renouvelables ; jusqu’à 10 diapositives par invite.",
       "paid": "Prix EUR observés : Plus 10 €/utilisateur/mois, Pro 24 €, Ultra 86 € en mensuel. En annuel : Plus 96 €/an (8 €/mois), Pro 216 €/an (18 €/mois), Ultra 928 €/an. Taxes selon localisation."
     },
-    "description_fr": "Créez des présentations, documents et pages web à partir d’un plan, avec l’aide de l’IA.",
+    "description_fr": "Crée des présentations, documents et pages web à partir d’un plan, avec l’aide de l’IA.",
     "description_en": "Create presentations, documents and web pages from an outline with AI assistance.",
     "price_verified_on": "2026-09-26",
     "verdict_fr": {
@@ -2905,7 +2905,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Houdini Apprentice : usage non commercial uniquement, accès quasi complet aux fonctionnalités, rendus filigranés et format de fichier limité aux fichiers Apprentice.",
-      "paid": "Dès 24,92 $/mois, plan Houdini Indie."
+      "paid": "Dès 24,92 $/mois en paiement annuel, plan Houdini Indie."
     },
     "description_fr": "Houdini est une application 3D et VFX procédurale à nœuds, gratuite en usage non commercial et à 299 $/an via l'offre Indie.",
     "description_en": "Houdini is a node-based procedural 3D and VFX application, free for non-commercial use and $299/year for eligible small studios via the Indie tier.",
@@ -3290,7 +3290,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Lightroom for mobile is a free iOS/Android app for capturing, editing and sharing photos, with in-app upgrade to premium features.",
-      "paid": "Dès 11,99 $/mois, plan Lightroom (Individual)."
+      "paid": "Dès 11,99 $/mois en paiement annuel, plan Lightroom (Individual)."
     },
     "description_fr": "Une application mobile de retouche photo non destructive avec synchronisation cloud, gratuite, avec des offres payantes optionnelles pour le stockage et le desktop.",
     "description_en": "A mobile app for non-destructive photo editing and cloud sync, free to use with optional paid plans for storage and desktop tools.",
@@ -3373,7 +3373,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Liens illimités, options d'apparence de base, statistiques simples",
-      "paid": "Dès 6 €/mois, plan Starter."
+      "paid": "Dès 6 €/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Une page link in bio qui centralise les liens importants d'un créateur, avec des statistiques gratuites basiques et des fonctions de monétisation payantes.",
     "description_en": "A link-in-bio landing page that centralizes a creator's important links, with basic free analytics and paid monetization features.",
@@ -3978,7 +3978,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 105,42 $/mois, plan Maxon One."
+      "paid": "Dès 105,42 $/mois en paiement annuel, plan Maxon One."
     },
     "description_fr": "Bundle par abonnement qui réunit modélisation 3D, sculpture, rendu GPU et plugins VFX/motion design en une licence.",
     "description_en": "Subscription bundle covering 3D modeling, sculpting, GPU rendering, and VFX/motion graphics plugins in one license.",
@@ -4024,7 +4024,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 168 $/mois, plan Annual subscription."
+      "paid": "Dès 168 $/mois en paiement annuel, plan Annual subscription."
     },
     "description_fr": "Autodesk Maya est une suite 3D professionnelle de modélisation, rigging, animation de personnages, effets et rendu, utilisée par de grands studios.",
     "description_en": "Autodesk Maya is a professional 3D suite for modeling, rigging, character animation, effects and rendering used by major studios.",
@@ -4077,8 +4077,8 @@
       "avoid_if": "Tu veux une plateforme tout-en-un hébergée",
       "strengths": [
         "Plan gratuit pour démarrer sans coût fixe",
-        "S'intègre à votre site existant",
-        "Vous restez propriétaire de votre audience"
+        "S'intègre à ton site existant",
+        "Tu restes propriétaire de ton audience"
       ],
       "weaknesses": [
         "Commission sur chaque transaction",
@@ -4194,7 +4194,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 8 $/mois, plan Basic."
+      "paid": "Dès 8 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Outil IA par abonnement qui génère des images à partir de texte, facturé en heures de GPU rapide mensuelles, sans offre gratuite.",
     "description_en": "Subscription AI tool that generates images from text prompts, billed by monthly fast GPU hours, with no free plan.",
@@ -4667,7 +4667,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 19,99 €/mois, plan Octane Studio+."
+      "paid": "Dès 19,99 €/mois en paiement annuel, plan Octane Studio+."
     },
     "description_fr": "OctaneRender est un moteur de rendu GPU spectral avec support RTX, en abonnement Studio+ dès 23,95 €/mois, essai de 30 jours, sans plan gratuit.",
     "description_en": "OctaneRender is a GPU-accelerated spectral renderer with RTX support, sold as one Studio+ subscription from €23.95/month, with a 30-day trial and no free plan.",
@@ -4913,53 +4913,6 @@
     }
   },
   {
-    "name": "Pixco",
-    "slug": "pixco",
-    "url_fr": "https://tooltrim.com/fr/tool/pixco",
-    "url_en": "https://tooltrim.com/en/tool/pixco",
-    "website": "https://pixco.io",
-    "category": "creation",
-    "pricing": {
-      "free": "Crédits gratuits",
-      "paid": "Pro 59$/mois"
-    },
-    "description_fr": "Éditeur photo IA en ligne pour retouche, suppression de fond et amélioration d'images.",
-    "description_en": "Online AI photo editor for retouching, background removal and image enhancement.",
-    "alternatives": [
-      "Remove.bg",
-      "canva"
-    ],
-    "price_verified_on": "2026-05-08",
-    "verdict_fr": {
-      "keep_if": "Tu travailles dans Framer et cherches à accélérer la conception de sites clients",
-      "avoid_if": "Tu as besoin d'un accès illimité à de nombreux templates et préfères un modèle d'abonnement",
-      "strengths": [
-        "Templates de haute qualité pensés pour la conversion et l'expérience utilisateur",
-        "Achat à l'unité, sans engagement long terme ni abonnement",
-        "Guides complets fournis avec chaque template"
-      ],
-      "weaknesses": [
-        "La somme s'élève rapidement si vous travaillez sur plusieurs projets variés",
-        "Chaque template partagé par d'autres acheteurs : demande du travail de différenciation",
-        "Tarification éclatée : le prix varie selon le template, sans offre d'accès global"
-      ]
-    },
-    "verdict_en": {
-      "keep_if": "You work in Framer and want to speed up client website design",
-      "avoid_if": "You need unlimited access to many templates and prefer a subscription model",
-      "strengths": [
-        "High-quality templates built with conversion and UX in mind",
-        "Buy individual templates without subscription or long-term commitment",
-        "Complete implementation guides included with each template"
-      ],
-      "weaknesses": [
-        "Costs add up quickly if working on multiple varied projects",
-        "Each template is shared by other buyers: requires differentiation work",
-        "Pricing not centralized: costs vary by template with no global access bundle"
-      ]
-    }
-  },
-  {
     "name": "Pixelmator Pro",
     "slug": "pixelmator-pro",
     "url_fr": "https://tooltrim.com/fr/tool/pixelmator-pro",
@@ -5011,7 +4964,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : 3 Go de stockage, galeries illimitées, jusqu'à 3 applications mobiles, commission de 15 % sur les ventes en boutique",
-      "paid": "Dès 8 $/mois, plan Basic."
+      "paid": "Dès 8 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Livraison de galeries photo client, site portfolio et vente de tirages numériques pour photographes, avec un plan gratuit qui prélève 15% de commission sur les ventes.",
     "description_en": "Client photo gallery delivery, portfolio website and print/digital sales for photographers, with a free plan that takes a 15% sales commission.",
@@ -5094,7 +5047,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Basic free account with limited storage and features, cannot be downgraded back to after subscribing",
-      "paid": "Dès 12 $/mois, plan Unlimited Audio."
+      "paid": "Dès 12 $/mois en paiement annuel, plan Unlimited Audio."
     },
     "description_fr": "Podbean héberge des podcasts et les distribue vers les principaux annuaires, avec insertion publicitaire et abonnements auditeurs intégrés sur les plans payants.",
     "description_en": "Podbean hosts podcasts and distributes them to major directories, with built-in ad insertion and listener subscriptions on paid plans.",
@@ -5309,7 +5262,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Offre Basic, confirmée comme l'un des onglets officiels (Basic / Individuel / Étudiants et enseignants / Entreprises) ; présentations publiques uniquement, limite de stockage exacte selon une étude tarifaire tierce.",
-      "paid": "Dès 5 €/mois, plan Standard."
+      "paid": "Dès 5 €/mois en paiement annuel, plan Standard."
     },
     "description_fr": "Prezi conçoit des présentations non linéaires en zoom, qui se déplacent sur une toile plutôt que d'enchaîner des diapositives statiques.",
     "description_en": "Prezi builds zooming, non-linear presentations that move around a canvas instead of flipping through static slides.",
@@ -5608,7 +5561,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 23,25 $/mois, plan Prepaid Annual Subscription."
+      "paid": "Dès 23,25 $/mois en paiement annuel, plan Prepaid Annual Subscription."
     },
     "description_fr": "QuarkXPress est un logiciel de PAO professionnel pour brochures, magazines et livres, vendu en abonnement annuel ou en licence perpétuelle à l'achat unique.",
     "description_en": "QuarkXPress is professional desktop publishing software for brochures, magazines and books, sold either as an annual subscription or a one-time perpetual license.",
@@ -5777,7 +5730,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 53 $/mois, plan Red Giant (complet, avec Universe)."
+      "paid": "Dès 53 $/mois en paiement annuel, plan Red Giant (complet, avec Universe)."
     },
     "description_fr": "Red Giant est une suite professionnelle complète de plus de 50 plugins VFX et motion design créés par Maxon pour After Effects, Premiere Pro, et autres applications vidéo. Inclut Trapcode (particules, éclats lens, lumières), Universe (transitions, effets), effets de couleur, et toolsets spécialisés. Livré avec mises à jour mensuelles et accès à Maxon Studio (templates).",
     "description_en": "Red Giant is a professional suite of 50+ VFX and motion design plugins created by Maxon for After Effects, Premiere Pro, and video apps. Includes Trapcode (particles, lens flares, lights), Universe (transitions, effects), color tools, and specialized toolsets. Ships with monthly updates and Maxon Studio (templates).",
@@ -5835,10 +5788,12 @@
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Bibliothèque de plugins de transitions, effets vidéo et animation graphique",
-      "avoid_if": "Ton outil actuel couvre déjà ce besoin sans étape supplémentaire",
+      "keep_if": "Tu montes des vidéos avec des titres et des transitions chaque semaine",
+      "avoid_if": "Les effets de ton logiciel te suffisent",
       "strengths": [
-        "Bibliothèque de plugins de transitions, effets vidéo et animation graphique"
+        "Effets de texte, transitions, halos et rendus rétro dans une seule collection",
+        "Aperçu en temps réel grâce à la carte graphique",
+        "Fonctionne dans Premiere Pro, After Effects et Final Cut Pro"
       ],
       "weaknesses": [
         "Compatibilité et licences à vérifier selon le poste et le workflow",
@@ -5848,10 +5803,12 @@
     "verdict_en": {
       "score": "3.6/5",
       "label": "Very good",
-      "keep_if": "A plugin library for transitions, video effects and motion graphics",
-      "avoid_if": "Your existing tool already covers this need without another step",
+      "keep_if": "You edit videos with titles and transitions every week",
+      "avoid_if": "Your software's own effects are enough",
       "strengths": [
-        "A plugin library for transitions, video effects and motion graphics"
+        "Text effects, transitions, glows and retro looks in one collection",
+        "Real-time preview through the graphics card",
+        "Works in Premiere Pro, After Effects and Final Cut Pro"
       ],
       "weaknesses": [
         "Check compatibility and licensing for your workstation and workflow",
@@ -5868,7 +5825,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 24,08 $/mois, plan Redshift standalone (annual billing)."
+      "paid": "Dès 24,08 $/mois en paiement annuel, plan Redshift standalone (annual billing)."
     },
     "description_fr": "Redshift est un moteur de rendu GPU qui se connecte à Houdini, Maya, 3ds Max, Blender et d'autres applications 3D pour un rendu rapide.",
     "description_en": "Redshift is a GPU-accelerated renderer that plugs into Houdini, Maya, 3ds Max, Blender and other 3D applications for fast photorealistic rendering.",
@@ -6117,7 +6074,7 @@
     "website": "https://screen.studio",
     "category": "creation",
     "pricing": {
-      "free": "Gratuit pour enregistrer et prévisualiser",
+      "free": "Pas de plan gratuit.",
       "paid": "Annuel 9$/mois ($108/an) · Mensuel 29$/mois"
     },
     "description_fr": "Enregistreur d'écran Mac avec effets cinématiques automatiques — pour des démos pro.",
@@ -6413,7 +6370,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 79 $/mois, plan Essentials."
+      "paid": "Dès 79 $/mois en paiement annuel, plan Essentials."
     },
     "description_fr": "Une plateforme de gestion des réseaux sociaux par siège : planification, boîte de réception unifiée, veille et reporting, dès 99 $/siège/mois.",
     "description_en": "A per-seat social media management platform: scheduling, unified inbox, listening, and reporting, starting at $99 per seat monthly.",
@@ -6502,7 +6459,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 21 $/mois, plan Essentials."
+      "paid": "Dès 21 $/mois en paiement annuel, plan Essentials."
     },
     "description_fr": "Bibliothèque de stock par abonnement avec téléchargements illimités de vidéos, photos et illustrations, plus des outils de génération par IA.",
     "description_en": "Subscription stock library with unlimited downloads of video, photos, and illustrations, plus AI generation tools.",
@@ -6716,19 +6673,19 @@
     "slug": "superdev-pro",
     "url_fr": "https://tooltrim.com/fr/tool/superdev-pro",
     "url_en": "https://tooltrim.com/en/tool/superdev-pro",
-    "website": "https://superdev.pro",
+    "website": "https://superdevpro.com/",
     "category": "creation",
     "pricing": {
-      "free": "Plan gratuit",
-      "paid": "Pro 59$/mois"
+      "free": "Extension gratuite à installer, avec des outils limités.",
+      "paid": "Licence à vie : 79 $ (19 $ en promotion le 26/12/2026)."
     },
-    "description_fr": "Suite d'outils IA pour développeurs : génération de code, revue et documentation.",
-    "description_en": "AI toolkit for developers: code generation, review and documentation.",
+    "description_fr": "Extension de navigateur qui réunit plus de 50 outils pour inspecter et retoucher une page web.",
+    "description_en": "Browser extension with 50+ tools to inspect and tweak a web page.",
     "alternatives": [
       "GitHub Copilot free",
       "cursor"
     ],
-    "price_verified_on": "2026-05-08",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
       "keep_if": "Tu travailles le front-end ou le design dans le navigateur",
       "avoid_if": "Les DevTools du navigateur te suffisent déjà",
@@ -6755,46 +6712,6 @@
         "Most tools locked behind the paid plan",
         "Overlaps partly with native DevTools",
         "Reliance on a third-party extension"
-      ]
-    }
-  },
-  {
-    "name": "Surfer AI",
-    "slug": "surfer-ai",
-    "url_fr": "https://tooltrim.com/fr/tool/surfer-ai",
-    "url_en": "https://tooltrim.com/en/tool/surfer-ai",
-    "website": "https://surferai.com",
-    "category": "creation",
-    "pricing": "À partir de ~89$/mois selon le volume d'articles générés.",
-    "description_fr": "Génère des articles optimisés SEO en analysant les pages déjà bien classées sur un mot-clé.",
-    "description_en": "Generates SEO-optimized articles by analyzing already well-ranked pages for a keyword.",
-    "price_verified_on": "2026-05-11",
-    "verdict_fr": {
-      "keep_if": "Tu produis du contenu SEO régulièrement",
-      "avoid_if": "Tu publies très peu d'articles",
-      "strengths": [
-        "Score d'optimisation clair pour cadrer la rédaction",
-        "Génération d'articles optimisés avec Surfer AI",
-        "Analyse des SERP et suggestions de mots-clés"
-      ],
-      "weaknesses": [
-        "Coût qui grimpe vite avec le volume",
-        "Articles IA facturés au crédit au-delà de l'inclus",
-        "Risque de sur-optimisation si suivi aveuglément"
-      ]
-    },
-    "verdict_en": {
-      "keep_if": "You produce SEO content regularly",
-      "avoid_if": "You publish very few articles",
-      "strengths": [
-        "Clear optimization score to frame writing",
-        "Optimized article generation with Surfer AI",
-        "SERP analysis and keyword suggestions"
-      ],
-      "weaknesses": [
-        "Cost climbs quickly with volume",
-        "AI articles billed per credit beyond the included amount",
-        "Risk of over-optimization if followed blindly"
       ]
     }
   },
@@ -6845,7 +6762,10 @@
     "url_en": "https://tooltrim.com/en/tool/tablepress",
     "website": "https://tablepress.com",
     "category": "creation",
-    "pricing": "Gratuit, fonctionnalités premium optionnelles disponibles.",
+    "pricing": {
+      "free": "Extension gratuite, fonctions de base sans limite de durée.",
+      "paid": "Versions Pro et Max payantes, avec des fonctions en plus."
+    },
     "description_fr": "Plugin WordPress gratuit pour créer et gérer des tableaux de données sur un site.",
     "description_en": "Free WordPress plugin to create and manage data tables on a site.",
     "price_verified_on": "2026-05-11",
@@ -6969,15 +6889,15 @@
     "website": "https://www.tella.tv",
     "category": "creation",
     "pricing": {
-      "free": "Plan gratuit limité",
-      "paid": "Pro 12$/mois"
+      "free": "Pas de plan gratuit permanent, essai de 7 jours.",
+      "paid": "Dès 16 $ par utilisateur et par mois, plan Pro."
     },
     "description_fr": "Enregistrement et montage vidéo simple pour démos, tutoriels et cours en ligne.",
     "description_en": "Simple screen and camera recording with editing for demos, tutorials and courses.",
     "alternatives": [
       "Loom"
     ],
-    "price_verified_on": "2026-06-15",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
       "keep_if": "Tu crées des vidéos de démonstration ou tutoriels soignés",
       "avoid_if": "Tu cherches un enregistreur totalement gratuit",
@@ -7264,7 +7184,7 @@
     "category": "creation",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 16,58 $/mois, plan Photo (annual)."
+      "paid": "Dès 16,58 $/mois en paiement annuel, plan Photo (annual)."
     },
     "description_fr": "Une app de bureau pour l'agrandissement, le débruitage, l'affinage et la correction de lumière par IA, avec des fonctions cloud limitées par des crédits mensuels.",
     "description_en": "A desktop app for AI photo upscaling, denoising, sharpening and lighting correction, with cloud features capped by monthly credits.",
@@ -7350,7 +7270,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : 1 chart per tab, 2 indicators per chart, 5,000 historical bars, 3 price alerts.",
-      "paid": "Dès 12,95 €/mois, plan Essential."
+      "paid": "Dès 12,95 €/mois en paiement annuel, plan Essential."
     },
     "description_fr": "Plateforme de graphiques et d'analyse technique en temps réel pour actions, crypto et forex, avec un plan gratuit limité et cinq formules payantes.",
     "description_en": "Real-time charting and technical analysis platform for stocks, crypto and forex, with a capped free plan and five paid tiers.",
@@ -7517,7 +7437,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : 10 publications par mois, 1 social set, 1 utilisateur, uploads de médias limités.",
-      "paid": "Dès 8,25 $/mois, plan Creator."
+      "paid": "Dès 8,25 $/mois en paiement annuel, plan Creator."
     },
     "description_fr": "Typefully est un éditeur sans distraction pour rédiger, planifier et publier en croisé du contenu X, LinkedIn et d'autres réseaux sociaux.",
     "description_en": "Typefully is a distraction-free editor for writing, scheduling and cross-posting X, LinkedIn and other social content.",
@@ -7600,7 +7520,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Unity Personal : gratuit pour les particuliers, créateurs individuels et petites équipes sous 200 000 $ de revenus ou de financement sur les 12 derniers mois ; publication web, bureau, AR/VR et mobile ; 1 000 crédits IA mensuels.",
-      "paid": "Dès 192,50 $/mois, plan Unity Pro."
+      "paid": "Dès 192,50 $/mois en paiement annuel, plan Unity Pro."
     },
     "description_fr": "Unity est un moteur temps réel pour créer des jeux et des apps 3D/AR/VR, gratuit sous un seuil de revenus ou de financement.",
     "description_en": "Unity is a real-time engine for building games and interactive 3D/AR/VR apps, free until a project crosses a revenue or funding threshold.",
@@ -7726,7 +7646,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : 150 crédits IA par mois ; statistiques YouTube essentielles via l'extension navigateur",
-      "paid": "Dès 16,58 €/mois, plan Boost."
+      "paid": "Dès 16,58 €/mois en paiement annuel, plan Boost."
     },
     "description_fr": "Recherche de mots-clés YouTube et titres, descriptions et miniatures générés par IA, avec des analyses concurrentielles au-delà de YouTube Studio, via une extension gratuite ou payante.",
     "description_en": "YouTube keyword research and AI-generated titles, descriptions and thumbnails, plus competitor analytics beyond YouTube Studio, via a free or paid browser extension.",
@@ -8104,7 +8024,7 @@
     "category": "creation",
     "pricing": {
       "free": "Plan gratuit : Offre gratuite de ZBrush pour iPad : 28 brosses, Dynamesh/SculptrisPro/ZSpheres/ZRemesher limités, maximum 20 millions de polygones par maillage. Pas de version bureau gratuite.",
-      "paid": "Dès 35,90 $/mois, plan ZBrush (desktop + iPad)."
+      "paid": "Dès 35,90 $/mois en paiement annuel, plan ZBrush (desktop + iPad)."
     },
     "description_fr": "ZBrush est le logiciel de sculpture numérique professionnel de Maxon pour personnages, créatures et modèles hard-surface, vendu uniquement en abonnement dès 54 $/mois ou 35,90 $/mois facturé annuellement.",
     "description_en": "ZBrush is Maxon's professional digital sculpting software for characters, creatures and hard-surface models, sold only as a subscription from $54/month or $35.90/month billed annually.",
@@ -15274,7 +15194,7 @@
       "free": "Free : 0 $US/mois, avec 3 crédits par mois et des exports standard.",
       "paid": "Team : 39 $US/mois pour 60 crédits ; Scale : 99 $US/mois pour 200 crédits. Crédits renouvelés chaque mois ; annulation possible à tout moment selon la page tarifaire."
     },
-    "description_fr": "Transformez vos ressources produit en angles, scripts et variations vidéo pour tester des publicités e-commerce.",
+    "description_fr": "Transforme tes ressources produit en angles, scripts et variations vidéo pour tester des publicités e-commerce.",
     "description_en": "Turn product assets into angles, scripts, and video variations for ecommerce ad testing.",
     "price_verified_on": "2026-10-15",
     "verdict_fr": {
@@ -15321,7 +15241,7 @@
       "free": "Inscription sans abonnement, sans carte bancaire.",
       "paid": "Vidéo UGC : tarif du créateur + 10 % pour la marque. Influence rémunérée : 10 % prélevés sur la rémunération de l’influenceur. Collaboration en nature : 10 € par opération pour la marque."
     },
-    "description_fr": "Commandez une vidéo UGC ou organisez une publication avec un influenceur, avec contrat et paiement sur la plateforme.",
+    "description_fr": "Commande une vidéo UGC ou organise une publication avec un influenceur, avec contrat et paiement sur la plateforme.",
     "description_en": "Order a UGC video or arrange an influencer post, with contracts and payment handled on the platform.",
     "price_verified_on": "2026-11-10",
     "verdict_fr": {
@@ -15334,8 +15254,8 @@
       ],
       "weaknesses": [
         "Les droits et le coût varient selon la prestation",
-        "Le choix dépend des profils disponibles dans votre niche",
-        "La validation du contenu et la mesure de la campagne restent à votre charge"
+        "Le choix dépend des profils disponibles dans ta niche",
+        "La validation du contenu et la mesure de la campagne restent à ta charge"
       ]
     },
     "verdict_en": {
@@ -15612,6 +15532,100 @@
         "Generated imagery verifies neither the data nor the conclusions",
         "Image-derived SVG can be a trace with outlined text",
         "Plan credits do not roll over"
+      ]
+    }
+  },
+  {
+    "name": "Photoroom",
+    "slug": "photoroom",
+    "url_fr": "https://tooltrim.com/fr/tool/photoroom",
+    "url_en": "https://tooltrim.com/en/tool/photoroom",
+    "website": "https://www.photoroom.com/fr",
+    "category": "creation",
+    "pricing": {
+      "free": "Démarrage gratuit possible. Les limites ne sont pas chiffrées sur la page des prix.",
+      "paid": "Pro : 7,50 $/mois ; Max : 20,99 $/mois ; Ultra : 82,50 $/mois. TVA comprise, facturé à l'année."
+    },
+    "description_fr": "L'application française qui détoure tes photos de produits et change le fond. Elle les prépare pour ta boutique, sur mobile et ordinateur.",
+    "description_en": "The French app that cuts out your product photos and changes the background. It gets them ready for your shop, on mobile and desktop.",
+    "price_verified_on": "2026-12-26",
+    "verdict_fr": {
+      "score": "4.2/5",
+      "label": "Excellent",
+      "keep_if": "Tu publies de nouvelles photos de produits chaque mois",
+      "avoid_if": "Tu détoures deux images par an",
+      "strengths": [
+        "Détourage sans crédits, sur mobile comme sur ordinateur",
+        "Traite une série de photos d'un coup",
+        "Envoie les images vers une boutique Shopify"
+      ],
+      "weaknesses": [
+        "Tes images servent à l'entraînement tant que tu ne l'as pas refusé",
+        "La vidéo demande l'offre Max",
+        "Les exports s'arrêtent une fois la limite du mois atteinte"
+      ]
+    },
+    "verdict_en": {
+      "score": "4.2/5",
+      "label": "Excellent",
+      "keep_if": "You publish new product photos every month",
+      "avoid_if": "You cut out two images a year",
+      "strengths": [
+        "Cut-outs without credits, on mobile and desktop",
+        "Processes a series of photos in one go",
+        "Sends images to a Shopify shop"
+      ],
+      "weaknesses": [
+        "Your images are used for training until you opt out",
+        "Video requires the Max plan",
+        "Exports stop once the monthly limit is reached"
+      ]
+    }
+  },
+  {
+    "name": "Napkin AI",
+    "slug": "napkin",
+    "url_fr": "https://tooltrim.com/fr/tool/napkin",
+    "url_en": "https://tooltrim.com/en/tool/napkin",
+    "website": "https://www.napkin.ai/",
+    "category": "creation",
+    "pricing": {
+      "free": "Version gratuite : 500 crédits par semaine, export PNG et PDF, avec la marque Napkin.",
+      "paid": "Plus : 9 €/mois ; Pro : 22 €/mois. Par personne, facturé à l'année."
+    },
+    "description_fr": "Tu colles un texte, Napkin te propose des schémas, des graphiques ou des cartes mentales à retoucher.",
+    "description_en": "Paste a text and Napkin suggests diagrams, charts or mind maps for you to edit.",
+    "price_verified_on": "2026-12-26",
+    "verdict_fr": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "Tu expliques souvent un processus par écrit",
+      "avoid_if": "Tu veux une affiche ou un post très graphique : Canva va mieux",
+      "strengths": [
+        "Part de ton texte, sans longue consigne à écrire",
+        "Couleurs, icônes et mots se modifient un par un",
+        "Export PNG et PDF sans limite, même en gratuit"
+      ],
+      "weaknesses": [
+        "PowerPoint et SVG sont réservés aux offres payantes",
+        "La marque Napkin reste sur les visuels gratuits",
+        "Le partage pour améliorer l'IA est à couper soi-même"
+      ]
+    },
+    "verdict_en": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "You often explain a process in writing",
+      "avoid_if": "You want a poster or a highly visual post: Canva fits better",
+      "strengths": [
+        "Starts from your text, with no long prompt to write",
+        "Colours, icons and words can be edited one by one",
+        "Unlimited PNG and PDF export, even for free"
+      ],
+      "weaknesses": [
+        "PowerPoint and SVG are kept for paid plans",
+        "Napkin branding stays on free visuals",
+        "Sharing to improve the AI is yours to turn off"
       ]
     }
   }

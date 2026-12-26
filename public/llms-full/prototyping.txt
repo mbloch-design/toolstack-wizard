@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — prototyping
 # Generated from src/data/tools_index.json
-# Family: prototyping (6 of 1276 canonical tools)
+# Family: prototyping (6 of 1280 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -16,7 +16,7 @@
     "category": "prototyping",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 16 $/mois, plan Starter."
+      "paid": "Dès 16 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Un outil de wireframing rapide et volontairement basse fidélité pour esquisser des parcours d'applications ou de sites avant le design haute fidélité.",
     "description_en": "A fast, intentionally low-fidelity wireframing tool for sketching app and website flows before full-fidelity design.",
