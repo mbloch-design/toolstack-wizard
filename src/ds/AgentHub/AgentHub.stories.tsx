@@ -45,7 +45,7 @@ export const Rayons: Story = {
     const fr = globals.lang !== "en";
     await expect(canvasElement.querySelectorAll("[data-status]").length).toBe(cards.length);
     await expect(canvas.queryByText(fr ? /Officiel/ : /Official/)).toBeNull();
-    await expect(canvas.getAllByText(fr ? "Engage un paiement" : "Makes a payment").length).toBe(1);
+    await expect(canvas.getAllByText(fr ? "Engage un paiement" : "Makes a payment").length).toBe(cards.filter((card) => card.kinds.includes("pay")).length);
     await expect(canvas.queryByText(fr ? "Lecture seule" : "Read only")).toBeNull();
     await expect(canvas.queryByText(fr ? "Modifie tes données" : "Edits your data")).toBeNull();
   },

@@ -74,8 +74,8 @@
       "en": "Axonaut includes it in its subscription, with no announced extra."
     },
     "advanced": {
-      "fr": "Côté assistant, l'offre gratuite de Claude suffit pour essayer. ChatGPT demande un abonnement payant.",
-      "en": "On the assistant side, Claude's free plan is enough to try. ChatGPT requires a paid subscription."
+      "en": "On the assistant side, Claude's free plan is enough to try. For ChatGPT, Axonaut asks for a paid subscription, but OpenAI reserves full access for the Business, Enterprise and Edu plans.",
+      "fr": "Côté assistant, l'offre gratuite de Claude suffit pour essayer. Pour ChatGPT, Axonaut demande un abonnement payant, mais OpenAI réserve l'accès complet aux offres Business, Enterprise et Edu."
     }
   },
   "first_requests": {
@@ -247,6 +247,10 @@
     {
       "label": "Axonaut — page tarifs",
       "url": "https://axonaut.com/tarifs"
+    },
+    {
+      "label": "OpenAI — serveurs MCP personnalisés dans ChatGPT",
+      "url": "https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt"
     }
   ],
   "advice": {

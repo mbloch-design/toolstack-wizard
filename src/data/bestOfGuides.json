@@ -401,8 +401,8 @@
         "fr": "Quel logiciel de facturation brancher à ton assistant IA ?"
       },
       "intro": {
-        "en": "Six French products open their data to Claude, ChatGPT or Mistral through an official access. All of them can answer “who has not paid me?”. The real difference is elsewhere: some stop at reading or drafting, others can send an invoice to your client. First choose what you are willing to delegate, then the software.",
-        "fr": "Six logiciels français ouvrent leurs données à Claude, ChatGPT ou Mistral avec un accès officiel. Tous savent répondre à « qui ne m'a pas payé ? ». La vraie différence est ailleurs : certains s'arrêtent à la lecture ou au brouillon, d'autres peuvent envoyer une facture à ton client. Choisis d'abord ce que tu acceptes de déléguer, ensuite le logiciel."
+        "en": "These six French products open their data to Claude, ChatGPT or Mistral through an official access. All of them can answer “who has not paid me?”. The real difference is elsewhere: some stop at reading or drafting, others can send an invoice to your client. First choose what you are willing to delegate, then the software.",
+        "fr": "Ces six logiciels français ouvrent leurs données à Claude, ChatGPT ou Mistral avec un accès officiel. Tous savent répondre à « qui ne m'a pas payé ? ». La vraie différence est ailleurs : certains s'arrêtent à la lecture ou au brouillon, d'autres peuvent envoyer une facture à ton client. Choisis d'abord ce que tu acceptes de déléguer, ensuite le logiciel."
       },
       "audience": {
         "en": "for invoicing with an AI assistant",
@@ -426,8 +426,8 @@
           "fr": "Ce que l'assistant peut faire dans chaque logiciel"
         },
         "intro": {
-          "en": "Read on each vendor's official pages. In every case, read before you approve: a sent invoice cannot be called back.",
-          "fr": "Relevé sur les pages officielles de chaque éditeur. Dans tous les cas, relis avant de valider : une facture envoyée ne se rattrape pas."
+          "en": "Read on each vendor's official pages. In every case, read before you approve: a sent invoice cannot be called back. With ChatGPT, check your subscription before you start. Vendors do not all say the same thing, and OpenAI reserves full access for the Business, Enterprise and Edu plans. Evoliz also has an official access, which we have not compared yet.",
+          "fr": "Relevé sur les pages officielles de chaque éditeur. Dans tous les cas, relis avant de valider : une facture envoyée ne se rattrape pas. Avec ChatGPT, vérifie ton abonnement avant de commencer. Les éditeurs ne disent pas tous la même chose, et OpenAI réserve l'accès complet aux offres Business, Enterprise et Edu. Evoliz a aussi un accès officiel, que nous n'avons pas encore comparé."
         },
         "none": {
           "en": "No official access found.",
@@ -443,16 +443,16 @@
             "fr": "Lecture et écriture. Il prépare factures et devis, et peut les envoyer à ton client. Il ne lance aucun virement. L'accès est compris dès l'offre Basic."
           },
           "abby": {
-            "en": "Read and write. It finalises and sends an invoice, and files your Urssaf return after a preview. You need the Plus or Premium plan.",
-            "fr": "Lecture et écriture. Il finalise et envoie une facture, et transmet ta déclaration Urssaf après un aperçu. Il faut l'offre Plus ou Premium."
+            "en": "Read and write. It finalises and sends an invoice, and files your Urssaf return after a preview. Be careful with cancelling: it has no preview and creates a credit note at once. You need the Plus or Premium plan.",
+            "fr": "Lecture et écriture. Il finalise et envoie une facture, et transmet ta déclaration Urssaf après un aperçu. Attention à l'annulation : elle n'a pas d'aperçu et crée un avoir tout de suite. Il faut l'offre Plus ou Premium."
           },
           "shine": {
-            "en": "Reading and drafts. It prepares invoices and quotes, but can neither send nor delete them. You need Shine Facture's Start or Plus plan. Access is in beta.",
-            "fr": "Lecture et brouillons. Il prépare factures et devis, mais ne peut ni les envoyer ni les supprimer. Il faut l'offre Start ou Plus de Shine Facture. L'accès est en bêta."
+            "en": "Reading and drafts. It prepares invoices and quotes, but can neither send nor delete them. Client, supplier and product records, however, change right away, with no draft. You need Shine Facture's Start or Plus plan. Access is in beta.",
+            "fr": "Lecture et brouillons. Il prépare factures et devis, mais ne peut ni les envoyer ni les supprimer. Les fiches clients, fournisseurs et produits, elles, changent tout de suite, sans brouillon. Il faut l'offre Start ou Plus de Shine Facture. L'accès est en bêta."
           },
           "axonaut": {
-            "en": "Read and write, across the whole back office. It creates real quotes, invoices and tasks, and cannot delete. Access is included in the subscription.",
-            "fr": "Lecture et écriture, sur toute la gestion. Il crée devis, factures et tâches pour de vrai, sans pouvoir supprimer. L'accès est compris dans l'abonnement."
+            "en": "Read and write, across the whole back office. It creates real quotes, invoices and tasks, and cannot delete. It can also schedule recurring invoices that go out by themselves. Access is included in the subscription.",
+            "fr": "Lecture et écriture, sur toute la gestion. Il crée devis, factures et tâches pour de vrai, sans pouvoir supprimer. Il peut aussi programmer des factures récurrentes qui partent seules. L'accès est compris dans l'abonnement."
           },
           "sellsy": {
             "en": "Reading and creation. It reads invoices and creates draft quotes, but no invoice. You need the Evolution or Elite plan. Access is in beta.",
