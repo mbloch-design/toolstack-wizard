@@ -27,7 +27,7 @@ const TermsPage = () => {
           {t("Conditions générales d'utilisation", "Terms of Service")}
         </h1>
         <p className="mt-4 text-sm text-muted-foreground">
-          {t("Dernière mise à jour : 7 septembre 2026", "Last updated: September 7, 2026")}
+          {t("Dernière mise à jour : 26 décembre 2026", "Last updated: December 26, 2026")}
         </p>
 
         <div className="mt-10 space-y-8 text-sm leading-relaxed text-muted-foreground">
@@ -50,9 +50,31 @@ const TermsPage = () => {
           <section>
             <h2 className="mb-3 font-heading text-lg font-semibold text-foreground">{t("Publication prioritaire d'un outil", "Priority Tool Publication")}</h2>
             <p>{t(
-              "Les frais de publication prioritaire couvrent le travail éditorial, l'absence de badge et une mise en ligne sous cinq jours ouvrés. Ils ne garantissent ni un verdict favorable ni une position particulière dans ToolTrim. ToolTrim conserve le contrôle éditorial du contenu publié. Le paiement, les taxes applicables et les conditions de remboursement sont présentés par Creem lors du checkout.",
-              "The priority-publication fee covers editorial work, the badge-free option, and publication within five business days. It does not guarantee a favorable verdict or any particular position on ToolTrim. ToolTrim retains editorial control over published content. Payment, applicable taxes, and refund terms are presented by Creem at checkout."
+              "Les frais de publication prioritaire couvrent le travail éditorial, l'absence de badge et, pour les outils éligibles, une mise en ligne sous cinq jours ouvrés. Ils ne garantissent ni un verdict favorable ni une position particulière dans ToolTrim. ToolTrim conserve le contrôle éditorial du contenu publié. Le paiement, les taxes applicables et les conditions de remboursement sont présentés par Creem lors du checkout.",
+              "The priority-publication fee covers editorial work, the badge-free option, and, for eligible tools, publication within five business days. It does not guarantee a favorable verdict or any particular position on ToolTrim. ToolTrim retains editorial control over published content. Payment, applicable taxes, and refund terms are presented by Creem at checkout."
             )}</p>
+          </section>
+
+          <section>
+            <h2 className="mb-3 font-heading text-lg font-semibold text-foreground">{t("Éligibilité et indépendance éditoriale", "Eligibility and Editorial Independence")}</h2>
+            <div className="space-y-3">
+              <p>{t(
+                "ToolTrim référence les logiciels et services numériques destinés à améliorer le travail des indépendants, des entrepreneurs et des équipes.",
+                "ToolTrim lists software and digital services designed to improve the way freelancers, entrepreneurs and teams work."
+              )}</p>
+              <p>{t(
+                "Toute demande de référencement, gratuite ou payante, est soumise à une validation éditoriale préalable. Sont notamment exclus les contenus pour adultes, les services liés au cannabis ou au CBD, les jeux d'argent, les activités illicites, les services frauduleux ou trompeurs, ainsi que tout produit sans rapport avec le périmètre éditorial de ToolTrim.",
+                "All listing submissions, whether free or paid, are subject to prior editorial approval. Excluded categories include adult content, cannabis- or CBD-related services, gambling, unlawful activities, fraudulent or misleading services, and any product outside ToolTrim's editorial scope."
+              )}</p>
+              <p>{t(
+                "Le paiement ne constitue pas un droit automatique à la publication. Toute soumission reposant sur des informations fausses, incomplètes ou dissimulant la nature réelle du produit pourra être refusée ou retirée. Les frais correspondant au travail d'examen effectivement réalisé pourront être conservés dans les limites du droit applicable et des conditions de Creem.",
+                "Payment does not automatically entitle the submitter to publication. Submissions based on false or incomplete information, or that conceal the true nature of the product, may be rejected or removed. Fees corresponding to review work actually performed may be retained to the extent permitted by applicable law and Creem's terms."
+              )}</p>
+              <p>{t(
+                "Ces dispositions s'appliquent aux nouvelles commandes à compter de leur entrée en vigueur, sans préjudice des droits impératifs de l'acheteur.",
+                "These provisions apply to new orders from their effective date, without prejudice to the buyer's mandatory legal rights."
+              )}</p>
+            </div>
           </section>
 
           <section>
