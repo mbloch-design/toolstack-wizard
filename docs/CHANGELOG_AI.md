@@ -1,3 +1,9 @@
+## 2026-12-26 · Ma stack · Échap ferme la fiche d'un outil même juste après son ouverture (branche `fix/ma-stack-echap`, non poussée)
+
+- Défaut : la touche Échap pressée dans les 20 premières millisecondes de l'ouverture était perdue (Radix n'écoute pas encore). La fiche restait ouverte, une deuxième pression la fermait. Le test `ma-stack-hero` échouait par moments pour cette raison, sur `main` aussi.
+- Réparation dans `src/ds/Drawer` : le panneau traite lui-même la touche quand il a le focus et que personne ne l'a prise. Un champ à l'intérieur garde son propre Échap.
+- Test : « Escape closes the tool sheet even when pressed as it opens », qui échoue à chaque fois sans la réparation.
+
 ## 2026-12-26 · Référencement · Premier lot « facturation et assistants IA » (branche `claude/project-thread-g5j05j`, non poussée)
 
 - Demande de Michael : compléter les fiches IA, skills et MCP côté référencement, à partir de l'analyse de Toolfolio. Ce lot : 4 fiches MCP (Abby, Shine, Axonaut, Sellsy), 2 fiches outils (Abby, Mistral Vibe, ex-Le Chat) et la page `/fr/guide/logiciel-facturation-assistant-ia` (`/en/guide/invoicing-software-ai-assistant`). Sources officielles lues le 26/12/2026, aucun essai des produits.
