@@ -4,7 +4,8 @@
 - Données : `stacks` dans `research/agents/skill-kits.json` ; `scripts/project-agents.mjs` en tire `src/data/agents/stack_kits.json`, léger, pour ne pas charger les index des skills et des serveurs. La garde refuse une stack inconnue, une stack reliée deux fois et un serveur dont l'outil n'est pas dans la stack.
 - Affichage : `src/components/stack/StackAiKit.tsx` reprend les lignes de « Quel outil pour quoi ? », sans nouvelle règle CSS. Une stack sans kit ne change pas.
 - Deux « vous » de la page de stack passent au « tu » (« Selon tes besoins », « Ce qui mérite ton attention »).
-- Les anciennes pages `/skills/kits/*` ne changent pas (hors navigation, `noindex`).
+- Les anciennes pages `/skills/kits/graphiste` et `/skills/kits/consultant` redirigent (307) vers la section de leur stack ; page, vue du système, story et `kits.json` retirés. Chaque skill porte la phrase de risque de sa fiche.
+- Tests : `technical-audit-regressions` lit l'état personnel v4 (les anciennes clés ne servent plus qu'à la migration) et ne cherche plus une phrase disparue de Ma stack.
 
 ## 2026-12-04 · Coquille · Pied de page refait : « La feuille » et « La coupe » (branche `claude/project-thread-u8fs1e`)
 

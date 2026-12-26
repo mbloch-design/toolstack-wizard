@@ -4,20 +4,13 @@ import ToolLogo from "@/components/ToolLogo";
 import { useLang } from "@/hooks/useLang";
 import type { ToolSummary } from "@/hooks/useSupabaseData";
 import { linkClass, LinkArrow } from "@/ds/Button/Button";
-import { say, typo, type Lang, type Pair, type SafetyLevel } from "@/lib/agents";
+import { say, typo, type Lang, type Pair } from "@/lib/agents";
 import stackKits from "@/data/agents/stack_kits.json";
 
-type KitSkill = { slug: string; name: Pair; host_tool: string; line: Pair; minutes?: number; safety?: SafetyLevel };
+type KitSkill = { slug: string; name: Pair; host_tool: string; line: Pair; minutes?: number; care?: Pair };
 type KitServer = { slug: string; name: string; host_tool: string; line: Pair };
 type StackKit = { intro: Pair; claude_only: boolean; skills: KitSkill[]; servers: KitServer[] };
 const KITS = stackKits as unknown as Record<string, StackKit | undefined>;
-
-/** What the skill's safety level asks of you, in words that stand alone on a row. */
-const CARE: Record<SafetyLevel, Pair> = {
-  safe: { fr: "ni script ni internet", en: "no script, no internet" },
-  review: { fr: "relis le résultat", en: "check the result" },
-  careful: { fr: "va sur internet, vérifie avant de l'utiliser", en: "goes online, check before you use it" },
-};
 
 /**
  * The trade's kit on its stack (26/12/2026): the skill to start with, two for later, and the MCP servers of tools this
@@ -35,7 +28,7 @@ export default function StackAiKit({ slug, toolBySlug }: { slug: string; toolByS
     ...kit.skills.map((skill, i) => ({
       key: skill.slug, to: `/skills/${skill.slug}`, host: skill.host_tool, name: say(lang, skill.name), line: say(lang, skill.line), kind: "Skill",
       status: i === 0 ? t("Commence ici", "Start here") : t("Pour la suite", "For later"),
-      tip: [skill.minutes ? t(`${skill.minutes} min à installer`, `${skill.minutes} min to install`) : null, skill.safety ? fx(say(lang, CARE[skill.safety])) : null].filter(Boolean).join(" · "),
+      tip: [skill.minutes ? t(`${skill.minutes} min à installer`, `${skill.minutes} min to install`) : null, skill.care ? fx(say(lang, skill.care)) : null].filter(Boolean).join(". "),
     })),
     ...kit.servers.map((server) => ({
       key: server.slug, to: `/mcp/${server.slug}`, host: server.host_tool, name: server.name, line: say(lang, server.line),

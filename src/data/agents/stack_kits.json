@@ -18,7 +18,10 @@
           "en": "An editable flyer in Canva, created from a brief."
         },
         "minutes": 5,
-        "safety": "careful"
+        "care": {
+          "fr": "Il crée un design dans ton compte Canva : relis dates, prix et contacts avant d'imprimer.",
+          "en": "It creates a design in your Canva account: reread dates, prices and contacts before printing."
+        }
       },
       {
         "slug": "canva-resize-for-social-media",
@@ -32,7 +35,10 @@
           "en": "One visual, every version for your networks."
         },
         "minutes": 5,
-        "safety": "safe"
+        "care": {
+          "fr": "Il crée de nouveaux designs dans ton compte Canva à partir du tien : vérifie chaque version.",
+          "en": "It creates new designs in your Canva account from yours: check each version."
+        }
       },
       {
         "slug": "design-critique",
@@ -46,7 +52,10 @@
           "en": "Structured design feedback before you present to the client."
         },
         "minutes": 3,
-        "safety": "safe"
+        "care": {
+          "fr": "Il lit ta maquette et te répond : il ne modifie aucun fichier.",
+          "en": "It reads your mock-up and answers: it changes no file."
+        }
       }
     ],
     "servers": [
@@ -89,7 +98,10 @@
           "en": "An editable flyer in Canva, created from a brief."
         },
         "minutes": 5,
-        "safety": "careful"
+        "care": {
+          "fr": "Il crée un design dans ton compte Canva : relis dates, prix et contacts avant d'imprimer.",
+          "en": "It creates a design in your Canva account: reread dates, prices and contacts before printing."
+        }
       },
       {
         "slug": "canva-resize-for-social-media",
@@ -103,7 +115,10 @@
           "en": "One visual, every version for your networks."
         },
         "minutes": 5,
-        "safety": "safe"
+        "care": {
+          "fr": "Il crée de nouveaux designs dans ton compte Canva à partir du tien : vérifie chaque version.",
+          "en": "It creates new designs in your Canva account from yours: check each version."
+        }
       },
       {
         "slug": "design-critique",
@@ -117,7 +132,10 @@
           "en": "Structured design feedback before you present to the client."
         },
         "minutes": 3,
-        "safety": "safe"
+        "care": {
+          "fr": "Il lit ta maquette et te répond : il ne modifie aucun fichier.",
+          "en": "It reads your mock-up and answers: it changes no file."
+        }
       }
     ],
     "servers": [
@@ -169,7 +187,10 @@
           "en": "Your assistant hands you a real Word file, not text to lay out."
         },
         "minutes": 2,
-        "safety": "review"
+        "care": {
+          "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
+          "en": "It runs code to build the file: reread the result before sending it."
+        }
       },
       {
         "slug": "pptx",
@@ -183,7 +204,10 @@
           "en": "A PowerPoint deck built for you, not an outline to dress up."
         },
         "minutes": 2,
-        "safety": "review"
+        "care": {
+          "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
+          "en": "It runs code to build the file: reread the result before sending it."
+        }
       },
       {
         "slug": "xlsx",
@@ -197,7 +221,10 @@
           "en": "Excel sheets with real formulas, not pasted numbers."
         },
         "minutes": 2,
-        "safety": "review"
+        "care": {
+          "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
+          "en": "It runs code to build the file: reread the result before sending it."
+        }
       }
     ],
     "servers": [
@@ -249,7 +276,10 @@
           "en": "Your assistant hands you a real Word file, not text to lay out."
         },
         "minutes": 2,
-        "safety": "review"
+        "care": {
+          "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
+          "en": "It runs code to build the file: reread the result before sending it."
+        }
       },
       {
         "slug": "pptx",
@@ -263,7 +293,10 @@
           "en": "A PowerPoint deck built for you, not an outline to dress up."
         },
         "minutes": 2,
-        "safety": "review"
+        "care": {
+          "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
+          "en": "It runs code to build the file: reread the result before sending it."
+        }
       },
       {
         "slug": "xlsx",
@@ -277,7 +310,10 @@
           "en": "Excel sheets with real formulas, not pasted numbers."
         },
         "minutes": 2,
-        "safety": "review"
+        "care": {
+          "fr": "Il fait tourner du code pour fabriquer le fichier : relis le résultat avant de l'envoyer.",
+          "en": "It runs code to build the file: reread the result before sending it."
+        }
       }
     ],
     "servers": [

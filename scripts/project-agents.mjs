@@ -121,7 +121,7 @@ const recipes = (recipesTable.recipes ?? []).map((recipe) => ({
 // The kits by trade live in the Stacks (26/12/2026): each stack page gets only its own rows, without loading the skills' and servers' indexes.
 const kitSkill = (slug) => {
   const skill = skillsIndex.find((k) => k.slug === slug);
-  return { slug, name: skill.display_name ?? { fr: skill.name, en: skill.name }, host_tool: skill.host_tool, line: skill.tagline ?? skill.summary, ...(skill.setup_minutes ? { minutes: skill.setup_minutes } : {}), ...(skill.safety ? { safety: skill.safety } : {}) };
+  return { slug, name: skill.display_name ?? { fr: skill.name, en: skill.name }, host_tool: skill.host_tool, line: skill.tagline ?? skill.summary, ...(skill.setup_minutes ? { minutes: skill.setup_minutes } : {}), ...(skill.risk ? { care: { fr: skill.risk.fr, en: skill.risk.en } } : {}) };
 };
 const kitServer = (slug) => {
   const server = mcpIndex.find((s) => s.slug === slug);
@@ -141,7 +141,6 @@ const outputs = {
   "src/data/agents/recipes.json": recipes,
   // R4 (26/11/2026): the skills' needs and vendor guides; the pages read the skills themselves in catalog.json.
   "src/data/agents/guides.json": guidesTable,
-  "src/data/agents/kits.json": kitsTable,
   "src/data/agents/stack_kits.json": stackKits,
   "src/data/agents/ai_stacks.json": aiStacksTable,
   "src/data/agents/card_lines.json": cardLinesTable,
