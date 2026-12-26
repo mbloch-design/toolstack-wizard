@@ -129,7 +129,10 @@ for (const lang of ['fr', 'en'] as const) for (const width of [390, 1440]) for (
  await page.screenshot({ path: `${directory}/menu-${lang}-${width}-${theme}.png` });
  await page.keyboard.press('Escape'); await expect(menuPanel).toHaveCount(0); await expect(header).toBeFocused();
  // On a phone the tab bar slides away while the page scrolls down; focus brings it back (focus-within), a click could miss it.
- await header.focus(); await page.keyboard.press('Enter'); await page.getByRole('link', { name: lang === 'fr' ? 'Paramètres du compte' : 'Account settings', exact: true }).click();
+ await header.focus(); await page.keyboard.press('Enter');
+ // Since 04/12/2026 the phone keeps the account and the settings behind one row, which opens a second screen.
+ if (width <= 640) { await menuPanel.getByRole('button', { name: lang === 'fr' ? /Compte et réglages/ : /Account and settings/ }).focus(); await page.keyboard.press('Enter'); }
+ await page.getByRole('link', { name: lang === 'fr' ? 'Paramètres du compte' : 'Account settings', exact: true }).click();
  await expect(page.getByLabel(lang === 'fr' ? 'Nom d’affichage (facultatif)' : 'Display name (optional)', { exact: true })).toBeVisible();
  await expect(page.getByRole('heading', { level: 1 })).toHaveCount(1); await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', /noindex/);
  await expect(page.locator('html')).toHaveAttribute('lang', lang);

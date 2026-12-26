@@ -1867,8 +1867,8 @@
     "slug": "adp-workforce",
     "name": "ADP Workforce",
     "categoryId": "hris-payroll",
-    "shortDescription": "ADP Workforce structure les données collaborateurs, RH ou paie dans une stack d'entreprise.",
-    "shortDescriptionEn": "ADP Workforce structures employee, HR, or payroll data in a company stack.",
+    "shortDescription": "ADP Workforce Now réunit paie, dossiers RH, temps de travail et avantages sociaux pour les entreprises de taille moyenne.",
+    "shortDescriptionEn": "ADP Workforce Now brings payroll, HR records, time tracking and benefits together for mid-sized companies.",
     "pricing": {
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
@@ -9884,7 +9884,7 @@
     "slug": "conga",
     "name": "Conga",
     "categoryId": "legal-contracts",
-    "shortDescription": "Conga aide à gérer signatures, contrats ou documents juridiques.",
+    "shortDescription": "Conga génère devis, contrats et documents commerciaux à partir des données de Salesforce, puis suit leur validation.",
     "shortDescriptionEn": "Unified commerce platform combining document automation, contract lifecycle management, revenue and commerce capabilities, pricing optimization, and AI-driven intelligence to align sales and legal teams.",
     "pricing": {
       "free": "Non communiqué",
@@ -11535,7 +11535,7 @@
     "slug": "dayforce",
     "name": "Dayforce",
     "categoryId": "hris-payroll",
-    "shortDescription": "Dayforce structure les données collaborateurs, RH ou paie dans une stack d'entreprise.",
+    "shortDescription": "Dayforce calcule la paie en continu et la relie aux plannings, aux temps de travail et à la gestion des talents.",
     "shortDescriptionEn": "Integrated HCM platform unifying payroll, HR, talent management, workforce planning, and scheduling with real-time analytics and AI automation.",
     "pricing": {
       "free": "Non communiqué",
@@ -13028,7 +13028,7 @@
     "slug": "dun-bradstreet",
     "name": "Dun & Bradstreet",
     "categoryId": "vendor-risk-data",
-    "shortDescription": "Dun & Bradstreet fournit des données de risque ou de conformité sur les fournisseurs.",
+    "shortDescription": "Dun & Bradstreet attribue le numéro D-U-N-S et vend des rapports de solvabilité sur des entreprises du monde entier.",
     "shortDescriptionEn": "Global business data provider offering credit reports, D-U-N-S numbers, supplier monitoring, and company intelligence for compliance and commercial decision-making.",
     "pricing": {
       "free": "Non communiqué",
@@ -13383,7 +13383,7 @@
     "slug": "ecovadis",
     "name": "EcoVadis",
     "categoryId": "vendor-risk-data",
-    "shortDescription": "EcoVadis fournit des données de risque ou de conformité sur les fournisseurs.",
+    "shortDescription": "EcoVadis note la démarche RSE d'une entreprise, et ses clients s'appuient sur cette note pour choisir leurs fournisseurs.",
     "shortDescriptionEn": "ESG sustainability ratings platform for global supply chains, providing standardized supplier assessments aligned with UN Global Compact and GRI standards for buyers and suppliers.",
     "pricing": {
       "free": "Non communiqué",
@@ -14457,8 +14457,8 @@
     "slug": "factorial",
     "name": "Factorial",
     "categoryId": "hris-payroll",
-    "shortDescription": "Factorial structure les données collaborateurs, RH ou paie dans une stack d'entreprise.",
-    "shortDescriptionEn": "Factorial structures employee, HR, or payroll data in a company stack.",
+    "shortDescription": "Factorial rassemble congés, temps de travail, recrutement, documents RH et dépenses dans un logiciel pensé pour les PME.",
+    "shortDescriptionEn": "Factorial brings time off, time tracking, hiring, HR documents and expenses together in software made for small and mid-sized businesses.",
     "pricing": {
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
@@ -18149,8 +18149,8 @@
     "slug": "google-analytics",
     "name": "Google Analytics",
     "categoryId": "analytics",
-    "shortDescription": "Analytics web gratuit par Google",
-    "shortDescriptionEn": "Free web analytics by Google.",
+    "shortDescription": "Google Analytics mesure les visites de ton site : d'où viennent les gens, ce qu'ils lisent et ce qui les fait agir.",
+    "shortDescriptionEn": "Google Analytics measures visits to your site: where people come from, what they read and what makes them act.",
     "pricing": {
       "free": "Plan gratuit (Google Analytics standard).",
       "paid": "Aucune offre payante nécessaire ; Analytics 360 existe pour les grandes entreprises."
@@ -18218,7 +18218,7 @@
     "slug": "google-chat",
     "name": "Google Chat",
     "categoryId": "communication-team",
-    "shortDescription": "Google Chat permet aux équipes de recevoir et traiter des notifications dans leur outil de communication.",
+    "shortDescription": "Google Chat est la messagerie d'équipe de Google Workspace, reliée à Gmail, Drive, Agenda et Meet.",
     "shortDescriptionEn": "Team communication platform included with Google Workspace for real-time chat, collaboration spaces supporting up to 500,000 members, and third-party integrations (Asana, Jira, Slack, Salesforce). Powered by Gemini for summaries, translation, and message composition.",
     "pricing": {
       "free": "Non communiqué",
@@ -20067,7 +20067,7 @@
     "slug": "hibob",
     "name": "HiBob",
     "categoryId": "hris-payroll",
-    "shortDescription": "HiBob structure les données collaborateurs, RH ou paie dans une stack d'entreprise.",
+    "shortDescription": "HiBob, ou « Bob », centralise dossiers salariés, congés, intégration des nouveaux et entretiens pour les entreprises en croissance.",
     "shortDescriptionEn": "Modular HRIS & HCM platform for SMBs to mid-market, covering employee management, time-off, onboarding, payroll (optional), and HR analytics with workflow automation.",
     "pricing": {
       "free": "Non communiqué",
@@ -20638,7 +20638,7 @@
     "slug": "humaans",
     "name": "Humaans",
     "categoryId": "hris-payroll",
-    "shortDescription": "Humaans structure les données collaborateurs, RH ou paie dans une stack d'entreprise.",
+    "shortDescription": "Humaans tient les dossiers salariés, les absences et les arrivées, avec des agents IA qui exécutent les tâches administratives.",
     "shortDescriptionEn": "Modern HR platform for SMBs to mid-market, offering employee management, absences, onboarding, timesheets, DE&I analytics, and Athena (agentic AI for HR automation).",
     "pricing": {
       "free": "Non communiqué",
@@ -21733,8 +21733,8 @@
     "slug": "ironclad",
     "name": "Ironclad",
     "categoryId": "legal-contracts",
-    "shortDescription": "Ironclad aide à gérer signatures, contrats ou documents juridiques.",
-    "shortDescriptionEn": "Ironclad helps manage signatures, contracts, or legal documents.",
+    "shortDescription": "Ironclad organise les contrats des équipes juridiques, de la demande à la signature, avec des agents IA pour relire et chercher.",
+    "shortDescriptionEn": "Ironclad runs contracts for legal teams, from request to signature, with AI agents to review and search them.",
     "pricing": {
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
@@ -22291,7 +22291,7 @@
     "slug": "juro",
     "name": "Juro",
     "categoryId": "legal-contracts",
-    "shortDescription": "Juro aide à gérer signatures, contrats ou documents juridiques.",
+    "shortDescription": "Juro permet aux équipes commerciales et RH de créer leurs contrats seules, à partir de modèles verrouillés par le juridique.",
     "shortDescriptionEn": "AI-powered contract lifecycle management (CLM) platform automating contract creation, review, negotiation, and approval with native CRM integration and AI assistant (Operator).",
     "pricing": {
       "free": "Non communiqué",
@@ -22327,8 +22327,8 @@
     "slug": "justworks",
     "name": "Justworks",
     "categoryId": "hris-payroll",
-    "shortDescription": "Justworks structure les données collaborateurs, RH ou paie dans une stack d'entreprise.",
-    "shortDescriptionEn": "Justworks structures employee, HR, or payroll data in a company stack.",
+    "shortDescription": "Justworks devient co-employeur de tes salariés aux États-Unis et prend en charge paie, avantages sociaux et conformité.",
+    "shortDescriptionEn": "Justworks becomes co-employer of your US staff and takes care of payroll, benefits and compliance.",
     "pricing": {
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
@@ -25787,7 +25787,7 @@
     "slug": "lucca",
     "name": "Lucca",
     "categoryId": "hris-payroll",
-    "shortDescription": "Lucca structure les données collaborateurs, RH ou paie dans une stack d'entreprise.",
+    "shortDescription": "Lucca propose 15 logiciels RH français à combiner : congés, notes de frais, temps de travail, entretiens, bulletins de paie.",
     "shortDescriptionEn": "Modular French HR suite (SIRH), covering employee file, absences, talent, compensation/payroll, and expenses, with 15 interconnected solutions and AI 'Ask Lucca'.",
     "pricing": {
       "free": "Non communiqué",
@@ -26636,8 +26636,8 @@
     "slug": "make",
     "name": "Make",
     "categoryId": "automation",
-    "shortDescription": "L'automatisation visuelle sans limite.",
-    "shortDescriptionEn": "Limitless visual automation.",
+    "shortDescription": "Make relie tes applications entre elles et automatise tes tâches répétitives, dans un schéma que tu construis à la souris.",
+    "shortDescriptionEn": "Make connects your apps and automates repetitive tasks, in a diagram you build with your mouse.",
     "pricing": {
       "free": "Plan gratuit disponible",
       "paid": "9$/mois (Core)"
@@ -28201,7 +28201,7 @@
     "slug": "microsoft-dynamics-business-central",
     "name": "Microsoft Dynamics Business Central",
     "categoryId": "erp",
-    "shortDescription": "Microsoft Dynamics Business Central est un système ERP ou finance à connecter prudemment au reste de la stack.",
+    "shortDescription": "Business Central est le logiciel de gestion de Microsoft pour les PME : comptabilité, ventes, achats, stock et production.",
     "shortDescriptionEn": "Cloud ERP for SMEs and mid-market companies, integrating accounting, sales, purchasing, and manufacturing in a single platform with AI and automation.",
     "pricing": {
       "free": "Non communiqué",
@@ -28382,8 +28382,8 @@
     "slug": "microsoft-teams",
     "name": "Microsoft Teams",
     "categoryId": "communication-team",
-    "shortDescription": "Microsoft Teams permet aux équipes de recevoir et traiter des notifications dans leur outil de communication.",
-    "shortDescriptionEn": "Microsoft communication and collaboration platform.",
+    "shortDescription": "Microsoft Teams réunit messagerie, visioconférence et partage de fichiers, au cœur de Microsoft 365.",
+    "shortDescriptionEn": "Microsoft Teams combines chat, video meetings and file sharing at the heart of Microsoft 365.",
     "pricing": {
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
@@ -28562,8 +28562,8 @@
     "slug": "miro",
     "name": "Miro",
     "categoryId": "design-tools",
-    "shortDescription": "Tableau blanc collaboratif en ligne",
-    "shortDescriptionEn": "Online collaborative whiteboard.",
+    "shortDescription": "Miro est un tableau blanc en ligne où une équipe place post-its, schémas et documents pour réfléchir ensemble.",
+    "shortDescriptionEn": "Miro is an online whiteboard where a team places sticky notes, diagrams and documents to think together.",
     "pricing": {
       "free": "Gratuit avec 3 boards modifiables",
       "paid": "Starter à 8 $ par membre et par mois, facturé annuellement"
@@ -29549,7 +29549,7 @@
     "slug": "namely",
     "name": "Namely",
     "categoryId": "hris-payroll",
-    "shortDescription": "Namely structure les données collaborateurs, RH ou paie dans une stack d'entreprise.",
+    "shortDescription": "Namely réunit RH, paie et avantages sociaux pour les entreprises de taille moyenne, surtout aux États-Unis.",
     "shortDescriptionEn": "Modular HCM platform for SMBs (50-1,000 employees) unifying HR, payroll, talent, onboarding, benefits, and analytics with social employee portal.",
     "pricing": {
       "free": "Non communiqué",
@@ -34968,7 +34968,7 @@
     "slug": "priority",
     "name": "Priority",
     "categoryId": "erp",
-    "shortDescription": "Priority est un système ERP ou finance à connecter prudemment au reste de la stack.",
+    "shortDescription": "Priority est un ERP cloud pour PME et ETI, avec des versions prévues pour l'industrie, le commerce et l'hôtellerie.",
     "shortDescriptionEn": "Modular cloud ERP for SMEs and mid-market with Finance, Supply Chain, Manufacturing, and HCM, enriched with generative AI and 150+ pre-integrated connectors.",
     "pricing": {
       "free": "Non communiqué",
@@ -39566,7 +39566,7 @@
     "slug": "sage",
     "name": "Sage",
     "categoryId": "erp",
-    "shortDescription": "Sage est un système ERP ou finance à connecter prudemment au reste de la stack.",
+    "shortDescription": "Sage édite des logiciels de comptabilité, de paie et de gestion, de la petite entreprise à l'ETI.",
     "shortDescriptionEn": "Sage portfolio of ERP solutions for SMEs and mid-market (Sage 100, Sage X3, Sage Intacct) covering accounting, supply chain, manufacturing, and financials.",
     "pricing": {
       "free": "Non communiqué",
@@ -39603,7 +39603,7 @@
     "slug": "sage-intacct",
     "name": "Sage Intacct",
     "categoryId": "erp",
-    "shortDescription": "Sage Intacct est un système ERP ou finance à connecter prudemment au reste de la stack.",
+    "shortDescription": "Sage Intacct consolide la comptabilité de plusieurs sociétés et automatise la clôture, pour les directions financières.",
     "shortDescriptionEn": "Cloud financial management suite for mid-to-large organizations, specialized in multi-entity consolidation, accounting automation, and revenue recognition.",
     "pricing": {
       "free": "Non communiqué",
@@ -39996,7 +39996,7 @@
     "slug": "sap-business-bydesign",
     "name": "SAP Business ByDesign",
     "categoryId": "erp",
-    "shortDescription": "SAP Business ByDesign est un système ERP ou finance à connecter prudemment au reste de la stack.",
+    "shortDescription": "SAP Business ByDesign est un ERP cloud pour entreprises de taille moyenne : finance, achats, projets, stock et RH.",
     "shortDescriptionEn": "Cloud ERP for SMEs/mid-market (100–500 employees) covering Finance, Supply Chain, HCM, and Manufacturing in all-in-one SaaS model.",
     "pricing": {
       "free": "Non communiqué",
@@ -40033,7 +40033,7 @@
     "slug": "sap-business-one",
     "name": "SAP Business One",
     "categoryId": "erp",
-    "shortDescription": "SAP Business One est un système ERP ou finance à connecter prudemment au reste de la stack.",
+    "shortDescription": "SAP Business One est l'ERP de SAP pour les petites entreprises : comptabilité, ventes, achats, stock et clients.",
     "shortDescriptionEn": "Affordable ERP for SMEs (10–500 employees) integrating accounting, sales, purchasing, inventory, CRM, and analytics in a single system.",
     "pricing": {
       "free": "Non communiqué",
@@ -40121,7 +40121,7 @@
     "slug": "sap-successfactors",
     "name": "SAP SuccessFactors",
     "categoryId": "hris-payroll",
-    "shortDescription": "SAP SuccessFactors structure les données collaborateurs, RH ou paie dans une stack d'entreprise.",
+    "shortDescription": "SAP SuccessFactors couvre RH, paie, formation et gestion des talents pour les grands groupes présents dans plusieurs pays.",
     "shortDescriptionEn": "SAP's enterprise cloud HCM suite covering HR, global payroll, talent management, and employee experience with advanced AI and analytics.",
     "pricing": {
       "free": "Non communiqué",
@@ -43892,8 +43892,8 @@
     "slug": "stripe",
     "name": "Stripe",
     "categoryId": "finance",
-    "shortDescription": "L'infrastructure de paiement d'internet.",
-    "shortDescriptionEn": "The payment infrastructure for the internet.",
+    "shortDescription": "Stripe encaisse les paiements en ligne : carte, prélèvement, abonnements, ou simple lien de paiement à envoyer à un client.",
+    "shortDescriptionEn": "Stripe takes online payments: cards, direct debit, subscriptions, or a simple payment link to send to a client.",
     "pricing": {
       "free": "Pas d'abonnement",
       "paid": "Commission par transaction (1.5% + 0.25€ en UE)"
@@ -46572,7 +46572,7 @@
     "slug": "tomorro",
     "name": "Tomorro",
     "categoryId": "legal-contracts",
-    "shortDescription": "Tomorro aide à gérer signatures, contrats ou documents juridiques.",
+    "shortDescription": "Tomorro suit les contrats de la rédaction à l'archivage, avec Oro, une IA qui relit selon tes propres règles contractuelles.",
     "shortDescriptionEn": "AI-powered contract lifecycle management (CLM) platform automating contract creation, negotiation, signature, and storage with Oro AI assistant for document review and data extraction.",
     "pricing": {
       "free": "Non communiqué",
@@ -48042,8 +48042,8 @@
     "slug": "ukg-pro",
     "name": "UKG Pro",
     "categoryId": "hris-payroll",
-    "shortDescription": "UKG Pro structure les données collaborateurs, RH ou paie dans une stack d'entreprise.",
-    "shortDescriptionEn": "UKG's cloud HCM suite (formerly Kronos & Dayforce, now under UKG) unifying payroll, HR, time, talent, and scheduling with AI and workforce insights.",
+    "shortDescription": "UKG Pro associe paie, RH, pointage et plannings pour les grands employeurs, notamment ceux qui ont des équipes de terrain.",
+    "shortDescriptionEn": "UKG Pro combines payroll, HR, time tracking and scheduling for large employers, especially those with frontline teams.",
     "pricing": {
       "free": "Non communiqué",
       "paid": "Sur devis / prix non public"
@@ -48196,7 +48196,7 @@
     "slug": "unit4",
     "name": "Unit4",
     "categoryId": "erp",
-    "shortDescription": "Unit4 est un système ERP ou finance à connecter prudemment au reste de la stack.",
+    "shortDescription": "Unit4 est un ERP pour les organisations de services : finance, projets, RH et planification budgétaire.",
     "shortDescriptionEn": "Modular cloud ERP for SMEs/mid-market and service organizations (100–500+ employees), specialized in Financial, HCM, FP&A, and Procurement with generative AI in 2026.",
     "pricing": {
       "free": "Non communiqué",
@@ -50665,7 +50665,7 @@
     "slug": "workday-financial-management",
     "name": "Workday Financial Management",
     "categoryId": "erp",
-    "shortDescription": "Workday Financial Management est un système ERP ou finance à connecter prudemment au reste de la stack.",
+    "shortDescription": "Workday Financial Management gère comptabilité, clôture, revenus et dépenses des grandes entreprises, avec les données RH de Workday.",
     "shortDescriptionEn": "Cloud-based enterprise financial management platform, integrated within the Workday suite, automating accounting, close & consolidate, revenue management, and expenses with AI (Sana AI) and real-time analytics.",
     "pricing": {
       "free": "Non communiqué",
@@ -50701,7 +50701,7 @@
     "slug": "workday-hr",
     "name": "Workday HR",
     "categoryId": "hris-payroll",
-    "shortDescription": "Workday HR structure les données collaborateurs, RH ou paie dans une stack d'entreprise.",
+    "shortDescription": "Workday HR gère recrutement, compétences, paie et carrières des grandes entreprises, sur la même base que Workday Finance.",
     "shortDescriptionEn": "Complete Workday cloud HCM suite (Enterprise) covering HR, global payroll, talent, scheduling, learning, and analytics with AI and unified data platform.",
     "pricing": {
       "free": "Non communiqué",
@@ -51576,7 +51576,7 @@
     "slug": "zelt",
     "name": "Zelt",
     "categoryId": "hris-payroll",
-    "shortDescription": "Zelt structure les données collaborateurs, RH ou paie dans une stack d'entreprise.",
+    "shortDescription": "Zelt relie paie britannique, congés, avantages, notes de frais et matériel informatique pour les entreprises du Royaume-Uni.",
     "shortDescriptionEn": "All-in-one HR platform for SMEs, centralizing employee management, payroll, benefits, time tracking, and IT in a single system.",
     "pricing": {
       "free": "Non communiqué",
