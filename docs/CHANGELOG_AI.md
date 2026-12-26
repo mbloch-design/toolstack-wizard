@@ -1,3 +1,9 @@
+## 2026-12-26 · Ma stack · Revoir une paire gardée une fois tout réglé (branche `claude/project-thread-i0la7t`, non poussée)
+
+- Défaut : « Revoir ce choix » n'existait que pendant une autre question. Il s'affiche maintenant aussi quand il ne reste rien à trancher, une ligne par paire au-dessus de « Mes outils », en lien texte. Aucune règle CSS ajoutée.
+- Annuler la révision garde le choix et rend le focus au lien. Tests : `StackFindings.test.tsx`, `technical-audit-regressions`.
+- Analyse de Toolfolio (IA, skills, MCP) et liste de fiches à créer : `research/agents/toolfolio-analysis-2026-12-26.md`.
+
 ## 2026-12-26 · Stacks · Les kits métier rejoignent leurs stacks (branche `claude/project-thread-i0la7t`, non poussée)
 
 - Reliquat de R4 : les kits « graphiste » et « consultant·e » vivaient sur deux pages sans lien. Leur contenu s'affiche maintenant dans une section « Ton assistant IA » de 4 stacks du même métier : un skill pour commencer, deux pour la suite, puis deux ou trois serveurs MCP d'outils déjà dans la stack.

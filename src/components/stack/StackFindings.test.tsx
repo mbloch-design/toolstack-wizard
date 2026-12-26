@@ -33,6 +33,14 @@ it('keeps the currency caveat when one tool has no separate usage card',()=>{
  expect(screen.getByText('Baisse estimée : devise inconnue.')).toBeVisible();
 });
 
+it('keeps past choices reachable once nothing is left to settle, and only then',()=>{
+ const {unmount}=view({history:true});
+ expect(screen.getByText('Baisse estimée : devise inconnue.')).toBeVisible();
+ unmount();
+ view({history:true,other:true});
+ expect(screen.queryByText('Baisse estimée : devise inconnue.')).not.toBeInTheDocument();
+});
+
 it('names the quick invoice amount and currency in USD rather than euros',()=>{
  const savePrice=vi.fn();
  render(<MemoryRouter><StackFindings lang="en" currency="USD" total={200} format={n=>`$${n}`} spend={[]} areas={[]} toolCount={3} fit={[]} items={[{key:'github-price',kind:'price',tools:[tool('github','GitHub')],title:'How much does GitHub cost you a month?',detail:'Unknown price',actions:[],savePrice}]} saved={0} toReview={0} resolved={[]} onAddTool={()=>{}} onReviewTools={()=>{}} /></MemoryRouter>);

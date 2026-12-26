@@ -81,4 +81,11 @@ test("corrupt decisions do not hide valid decisions or crash my stack", async ({
   await expect(top.filter({ hasText: /Quelle formule/ })).toHaveCount(0);
   await expect(page.getByRole("button", { name: /^Garder (Figma|Canva|les deux)/ })).toHaveCount(0);
   expect(await page.evaluate(key => JSON.parse(localStorage.getItem(key) || "{}").decisions["canva|figma"]?.kind, personalKey)).toBe("keep-both");
+  // Nothing left to settle: the kept pair can still be reviewed, and cancelling keeps the choice.
+  const review = page.getByRole("button", { name: "Revoir ce choix" });
+  await review.click();
+  await expect(page.getByRole("button", { name: /^Garder les deux/ })).toBeVisible();
+  await page.getByRole("button", { name: "Annuler la révision" }).click();
+  await expect(review).toBeFocused();
+  expect(await page.evaluate(key => JSON.parse(localStorage.getItem(key) || "{}").decisions["canva|figma"]?.kind, personalKey)).toBe("keep-both");
 });

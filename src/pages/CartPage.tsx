@@ -149,7 +149,7 @@ export default function CartPage() {
   const pairReviewTrigger = useRef<HTMLButtonElement | null>(null);
   const requestedReviewKey = pairReview?.scope === reviewScope && pairReview.epoch === reviewEpoch ? pairReview.key : null;
   const reviewKey = requestedReviewKey && decisions[requestedReviewKey]?.kind === "keep-both" && requestedReviewKey.split("|").every(slug => selectedTools.some(tool => toolKey(tool) === slug)) ? requestedReviewKey : null;
-  const closePairReview = () => { setPairReview(null); requestAnimationFrame(() => { const target = pairReviewTrigger.current?.isConnected ? pairReviewTrigger.current : document.getElementById("ms-all-title"); target?.focus({ preventScroll: true }); }); };
+  const closePairReview = () => { setPairReview(null); requestAnimationFrame(() => { const target = pairReviewTrigger.current?.isConnected ? pairReviewTrigger.current : document.querySelector<HTMLElement>("[data-decision-entry] button") ?? document.getElementById("ms-all-title"); target?.focus({ preventScroll: true }); }); };
   // Monthly cost with the same rules as By use: freemium at 0 unless declared
   // paid, total converted at the site's dated rate (Michael, 7 Oct 2026).
   const plans = useStackPaidPlans();
@@ -310,7 +310,7 @@ export default function CartPage() {
       const [a,b] = key.split("|").map(slug => lookup.get(slug));
       if (!a || !b) return [];
       return [{ id: key, text: t(`${a.name} et ${b.name} : vous gardez les deux.`, `${a.name} and ${b.name}: you keep both.`),
-        action: <Button variant="secondary" onClick={event => { pairReviewTrigger.current = event.currentTarget; setPairReview({scope:reviewScope,epoch:reviewEpoch,key}); requestAnimationFrame(() => {document.querySelector('[data-card="decision"]')?.scrollIntoView({block:"center"});document.querySelector<HTMLElement>('[data-card="decision"] h3')?.focus({preventScroll:true});}); }}>{t("Revoir ce choix", "Review this choice")}</Button> }];
+        action: <TextButton onClick={event => { pairReviewTrigger.current = event.currentTarget; setPairReview({scope:reviewScope,epoch:reviewEpoch,key}); requestAnimationFrame(() => {document.querySelector('[data-card="decision"]')?.scrollIntoView({block:"center"});document.querySelector<HTMLElement>('[data-card="decision"] h3')?.focus({preventScroll:true});}); }}>{t("Revoir ce choix", "Review this choice")}</TextButton> }];
     })} />;
   const empty = state.pinnedToolSlugs.length === 0;
   const showSearch = empty || searchOpen;
