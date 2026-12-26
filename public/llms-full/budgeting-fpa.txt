@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — budgeting-fpa
 # Generated from src/data/tools_index.json
-# Family: budgeting-fpa (2 of 1265 canonical tools)
+# Family: budgeting-fpa (2 of 1276 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -65,8 +65,8 @@
     "description_en": "AI-native integrated business planning (IBP) platform with integrated architecture, 30+ native connectors, and multi-dimensional modeling for budgeting, forecasting, sales planning, and collaborative scenario building.",
     "price_verified_on": "2026-05-02",
     "verdict_fr": {
-      "keep_if": "Vous êtes une PME/ETI tech-forward avec budgets de planification",
-      "avoid_if": "Vous avez très petit budget (< 10k€/an)",
+      "keep_if": "Tu es une PME/ETI tech-forward avec budgets de planification",
+      "avoid_if": "Tu as très petit budget (< 10k€/an)",
       "strengths": [
         "UX moderne et intuitive, facile apprentissage vs Anaplan",
         "30+ connecteurs natifs : intégrations automtisées sans ETL custom",

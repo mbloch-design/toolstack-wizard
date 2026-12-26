@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — analytics
 # Generated from src/data/tools_index.json
-# Family: analytics (81 of 1265 canonical tools)
+# Family: analytics (81 of 1276 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -67,8 +67,8 @@
     "description_fr": "Connecteurs ELT open source pour synchroniser sources de données.",
     "description_en": "Open-source ELT connectors for syncing data sources.",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'intégrer plusieurs sources de données",
-      "avoid_if": "Vous n'avez qu'une ou deux intégrations simples",
+      "keep_if": "Tu as besoin d'intégrer plusieurs sources de données",
+      "avoid_if": "Tu n'as qu'une ou deux intégrations simples",
       "strengths": [
         "Plateforme gratuite et open-source",
         "Large écosystème de connecteurs",
@@ -109,8 +109,8 @@
     "description_fr": "Recherche hébergée rapide pour catalogues, contenus et apps.",
     "description_en": "Fast hosted search for catalogs, content, and apps.",
     "verdict_fr": {
-      "keep_if": "Vous cherchez une recherche AI performante pour votre site",
-      "avoid_if": "Vous cherchez une solution exclusivement gratuite",
+      "keep_if": "Tu cherches une recherche AI performante pour ton site",
+      "avoid_if": "Tu cherches une solution exclusivement gratuite",
       "strengths": [
         "Recherche IA intelligente et rapide",
         "Plan gratuit généreux pour tester",
@@ -152,8 +152,8 @@
     "description_en": "The product analytics platform to understand user behaviour.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous optimisez activement un produit digital",
-      "avoid_if": "Vous cherchez juste de l'analytics basique",
+      "keep_if": "Tu optimises activement un produit digital",
+      "avoid_if": "Tu cherches juste de l'analytics basique",
       "strengths": [
         "Free tier très généreux avec 2M événements illimités",
         "Analytics produit puissante et intuitive",
@@ -194,8 +194,8 @@
     "description_fr": "Suite SIG professionnelle pour cartographie et analyse géospatiale.",
     "description_en": "Professional GIS suite for mapping and geospatial analysis.",
     "verdict_fr": {
-      "keep_if": "Vous travaillez avec des données géographiques et des cartographies",
-      "avoid_if": "Vous cherchez un outil de cartographie gratuit",
+      "keep_if": "Tu travailles avec des données géographiques et des cartographies",
+      "avoid_if": "Tu cherches un outil de cartographie gratuit",
       "strengths": [
         "Leader du marché SIG depuis 30+ ans",
         "Infrastructure cloud entièrement gérée",
@@ -234,8 +234,8 @@
     "description_en": "Automated network monitoring with real-time mapping, for IT teams.",
     "price_verified_on": "2026-03-13",
     "verdict_fr": {
-      "keep_if": "Vous gérez une infrastructure réseau complexe",
-      "avoid_if": "Vous avez un petit réseau avec peu de dispositifs",
+      "keep_if": "Tu gères une infrastructure réseau complexe",
+      "avoid_if": "Tu as un petit réseau avec peu de dispositifs",
       "strengths": [
         "Découverte automatique des équipements réseau",
         "Alertes intelligentes et reconnaissance des problèmes",
@@ -276,8 +276,8 @@
     "description_fr": "Métriques avancées pour newsletters Beehiiv.",
     "description_en": "Advanced metrics for Beehiiv newsletters.",
     "verdict_fr": {
-      "keep_if": "Vous gérez une newsletter ou publication récurrente",
-      "avoid_if": "Vous ne publiez pas régulièrement par email",
+      "keep_if": "Tu gères une newsletter ou publication récurrente",
+      "avoid_if": "Tu ne publies pas régulièrement par email",
       "strengths": [
         "Analytics intégrés directement dans la plateforme",
         "Dashboards temps réel et intuitifs",
@@ -318,8 +318,8 @@
     "description_fr": "Monitoring uptime, logs et alerting moderne pour apps web.",
     "description_en": "Modern uptime, logs, and alerting for web apps.",
     "verdict_fr": {
-      "keep_if": "Vous gérez la disponibilité d'applications critiques",
-      "avoid_if": "Vous cherchez juste une simple surveillance de domaine",
+      "keep_if": "Tu gères la disponibilité d'applications critiques",
+      "avoid_if": "Tu cherches juste une simple surveillance de domaine",
       "strengths": [
         "Tier gratuit très généreux et utile",
         "Modèle modulaire payant à l'utilisation",
@@ -490,8 +490,8 @@
     "description_en": "FP&A and financial modelling platform: build models, connect live data and share interactive dashboards, a structured alternative to spreadsheets.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous construisez des modèles financiers et des prévisions",
-      "avoid_if": "Un simple tableur couvre vos besoins",
+      "keep_if": "Tu construis des modèles financiers et des prévisions",
+      "avoid_if": "Un simple tableur couvre tes besoins",
       "strengths": [
         "Modélisation plus lisible qu'un tableur",
         "Intégrations de données en direct",
@@ -575,8 +575,8 @@
     "description_fr": "Suivi de performance intégré ConvertKit.",
     "description_en": "Integrated ConvertKit performance tracking.",
     "verdict_fr": {
-      "keep_if": "Vous utilisez ConvertKit pour vos emails",
-      "avoid_if": "Vous ne cherchez que email marketing simple",
+      "keep_if": "Tu utilises ConvertKit pour tes emails",
+      "avoid_if": "Tu ne cherches que email marketing simple",
       "strengths": [
         "Intégré nativement dans ConvertKit",
         "Dashboards intuitifs segmentés par funnel",
@@ -708,8 +708,8 @@
     "description_fr": "Création rapide de graphiques, cartes et tables éditoriales.",
     "description_en": "Fast creation of editorial charts, maps, and tables.",
     "verdict_fr": {
-      "keep_if": "Vous créez régulièrement des visualisations pour articles ou rapports",
-      "avoid_if": "Vous avez besoin de dashboards temps réel complexes",
+      "keep_if": "Tu crées régulièrement des visualisations pour articles ou rapports",
+      "avoid_if": "Tu as besoin de dashboards temps réel complexes",
       "strengths": [
         "Interface intuitive, pas de code requis",
         "Design épuré et accessible par défaut",
@@ -882,8 +882,8 @@
     "description_fr": "Dataviz éditoriale interactive, graphiques, cartes et stories data.",
     "description_en": "Interactive editorial dataviz, charts, maps, and data stories.",
     "verdict_fr": {
-      "keep_if": "Vous créez des visualisations de données interactives",
-      "avoid_if": "Vous avez besoin de dashboards BI complexes (→ Tableau)",
+      "keep_if": "Tu crées des visualisations de données interactives",
+      "avoid_if": "Tu as besoin de dashboards BI complexes (→ Tableau)",
       "strengths": [
         "Plan gratuit très généreux et complet",
         "Pas de code requis, très accessible",
@@ -924,8 +924,8 @@
     "description_fr": "Briefs SEO, recherche SERP et optimisation de contenu.",
     "description_en": "SEO briefs, SERP research, and content optimization.",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'une approche intégrée (recherche, rédaction, optimisation, publication) pour vos contenus",
-      "avoid_if": "Vous n'avez besoin que d'audits SEO ponctuels",
+      "keep_if": "Tu as besoin d'une approche intégrée (recherche, rédaction, optimisation, publication) pour tes contenus",
+      "avoid_if": "Tu n'as besoin que d'audits SEO ponctuels",
       "strengths": [
         "Cycle de vie complet du contenu automatisé (recherche, rédaction, optimisation, publication)",
         "Optimisation pour les moteurs IA, au-delà de la simple optimisation Google SEO",
@@ -963,11 +963,11 @@
       "free": "Plan gratuit (Google Analytics standard).",
       "paid": "Aucune offre payante nécessaire ; Analytics 360 existe pour les grandes entreprises."
     },
-    "description_fr": "Analytics web gratuit par Google",
-    "description_en": "Free web analytics by Google.",
+    "description_fr": "Google Analytics mesure les visites de ton site : d'où viennent les gens, ce qu'ils lisent et ce qui les fait agir.",
+    "description_en": "Google Analytics measures visits to your site: where people come from, what they read and what makes them act.",
     "verdict_fr": {
-      "keep_if": "Vous voulez mesurer l'audience de votre site/app gratuitement",
-      "avoid_if": "Vous voulez un analytics sans cookies, orienté vie privée (RGPD strict)",
+      "keep_if": "Tu veux mesurer l'audience de ton site/app gratuitement",
+      "avoid_if": "Tu veux un analytics sans cookies, orienté vie privée (RGPD strict)",
       "strengths": [
         "Gratuit pour la plupart des sites",
         "Standard de fait, très intégré à Google",
@@ -1051,8 +1051,8 @@
     "description_fr": "Gestion de tags, pixels et tracking sans redéployer le site.",
     "description_en": "Manage tags, pixels, and tracking without redeploying the site.",
     "verdict_fr": {
-      "keep_if": "Vous déployez régulièrement de nouveaux tags de tracking (Google Ads, pixels, conversions)",
-      "avoid_if": "Vous n'avez qu'un ou deux tags simples (code direct suffira)",
+      "keep_if": "Tu déploies régulièrement de nouveaux tags de tracking (Google Ads, pixels, conversions)",
+      "avoid_if": "Tu n'as qu'un ou deux tags simples (code direct suffira)",
       "strengths": [
         "Entièrement gratuit et puissant",
         "Pas besoin de coder pour ajouter/modifier des tags",
@@ -1093,8 +1093,8 @@
     "description_fr": "Tableaux de bord logs, métriques et alerting pour stacks techniques.",
     "description_en": "Dashboards, logs, metrics, and alerting for technical stacks.",
     "verdict_fr": {
-      "keep_if": "Vous avez une infra complexe (Kubernetes, microservices, multi-cloud)",
-      "avoid_if": "Vous avez un monitoring simple (quelques serveurs classiques)",
+      "keep_if": "Tu as une infra complexe (Kubernetes, microservices, multi-cloud)",
+      "avoid_if": "Tu as un monitoring simple (quelques serveurs classiques)",
       "strengths": [
         "Plateforme unifiée pour tous les types de télémétrie",
         "Plan gratuit robuste (pas une simple démo)",
@@ -1225,8 +1225,8 @@
     "description_fr": "Notebooks pour exploration data, analyses, prototypage et documentation vivante.",
     "description_en": "Notebooks for data exploration, analysis, prototyping, and living documentation.",
     "verdict_fr": {
-      "keep_if": "Vous faites de la science des données, du machine learning ou de la recherche scientifique",
-      "avoid_if": "Vous cherchez surtout un outil de documentation / blogging (d'autres outils sont plus simples)",
+      "keep_if": "Tu fais de la science des données, du machine learning ou de la recherche scientifique",
+      "avoid_if": "Tu cherches surtout un outil de documentation / blogging (d'autres outils sont plus simples)",
       "strengths": [
         "Entièrement gratuit et open source",
         "Écosystème immense (intégrations, extensions, community)",
@@ -1268,8 +1268,8 @@
     "description_en": "Fleet management software for transport companies.",
     "price_verified_on": "2026-10-20",
     "verdict_fr": {
-      "keep_if": "Vous gérez une flotte de véhicules commerciaux (transporteurs, logistique)",
-      "avoid_if": "Vous avez une flotte petite (< 5 véhicules) et besoin de tracking simple",
+      "keep_if": "Tu gères une flotte de véhicules commerciaux (transporteurs, logistique)",
+      "avoid_if": "Tu as une flotte petite (< 5 véhicules) et besoin de tracking simple",
       "strengths": [
         "Plateforme complète et intégrée (pas besoin de plusieurs outils)",
         "Dashcams et video 360° pour sécurité et incidents",
@@ -1310,8 +1310,8 @@
     "description_fr": "Audit performance, accessibilité, SEO et bonnes pratiques depuis Chrome.",
     "description_en": "Performance, accessibility, SEO, and best-practice audit from Chrome.",
     "verdict_fr": {
-      "keep_if": "Vous optimisez les performances et l'accessibilité d'un site web",
-      "avoid_if": "Vous faites du monitoring continu de performances (Lighthouse = point-in-time; utiliser Sentry, DataDog pour continu)",
+      "keep_if": "Tu optimises les performances et l'accessibilité d'un site web",
+      "avoid_if": "Tu fais du monitoring continu de performances (Lighthouse = point-in-time; utiliser Sentry, DataDog pour continu)",
       "strengths": [
         "Entièrement gratuit et officiel (Google Chrome)",
         "Pas d'installation requise (Chrome DevTools ou PageSpeed Insights)",
@@ -1352,8 +1352,8 @@
     "description_fr": "Logs structurés et recherche via Better Stack.",
     "description_en": "Structured logs and search through Better Stack.",
     "verdict_fr": {
-      "keep_if": "Vous collectez et analysez des logs d'applications ou infra",
-      "avoid_if": "Vous cherchez surtout une observabilité complète (Grafana, Datadog meilleur fit)",
+      "keep_if": "Tu collectes et analyses des logs d'applications ou infra",
+      "avoid_if": "Tu cherches surtout une observabilité complète (Grafana, Datadog meilleur fit)",
       "strengths": [
         "Nettement moins cher que Datadog à volume équivalent",
         "Stockage logs dans votre S3 (propriété des données)",
@@ -1394,8 +1394,8 @@
     "description_fr": "Tests utilisateurs et interviews vidéo pour observer les parcours en direct ou asynchrone.",
     "description_en": "User testing and video interviews to observe journeys live or asynchronously.",
     "verdict_fr": {
-      "keep_if": "Vous menez des études utilisateur qualitatives régulières et à l'échelle",
-      "avoid_if": "Vous testez ponctuellement sans études récurrentes",
+      "keep_if": "Tu mènes des études utilisateur qualitatives régulières et à l'échelle",
+      "avoid_if": "Tu testes ponctuellement sans études récurrentes",
       "strengths": [
         "Capture et transcription automatisées avec IA",
         "Modérés et non-modérés : flexibilité du design d'étude",
@@ -1480,8 +1480,8 @@
     "description_en": "Online diagramming (flowcharts, wireframes, UML) with AI generation from text.",
     "price_verified_on": "2026-06-25",
     "verdict_fr": {
-      "keep_if": "Votre équipe crée des diagrammes techniques, processus ou architectures",
-      "avoid_if": "Vous cherchez un outil gratuit permanent et sans limite",
+      "keep_if": "Ton équipe crée des diagrammes techniques, processus ou architectures",
+      "avoid_if": "Tu cherches un outil gratuit permanent et sans limite",
       "strengths": [
         "Édition gratuite entièrement fonctionnelle pour débuter",
         "Collaboration temps réel et commentaires",
@@ -1563,8 +1563,8 @@
     "description_en": "Facebook and Instagram's advertising platform to target audiences by interests and behaviors.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin de publicité Facebook/Instagram natives",
-      "avoid_if": "Vous exigez une gestion complète multi-canaux (Google, TikTok, etc.)",
+      "keep_if": "Tu as besoin de publicité Facebook/Instagram natives",
+      "avoid_if": "Tu exiges une gestion complète multi-canaux (Google, TikTok, etc.)",
       "strengths": [
         "Plate-forme native Meta entièrement gratuite",
         "IA Meta Advantage+ pour optimisation de campagne",
@@ -1644,8 +1644,8 @@
     "description_fr": "Analytics et planification réseaux sociaux",
     "description_en": "Social media analytics and scheduling.",
     "verdict_fr": {
-      "keep_if": "Vous gérez plusieurs réseaux et voulez analytics + planification réunis",
-      "avoid_if": "Vous ne gérez qu'un seul réseau simplement",
+      "keep_if": "Tu gères plusieurs réseaux et veux analytics + planification réunis",
+      "avoid_if": "Tu ne gères qu'un seul réseau simplement",
       "strengths": [
         "Analytics et planification réunis",
         "Veille concurrentielle et rapports",
@@ -1687,8 +1687,8 @@
     "description_en": "Free, unlimited heatmaps and session recordings by Microsoft.",
     "price_verified_on": "2026-07-07",
     "verdict_fr": {
-      "keep_if": "Vous voulez une analytics web gratuite sans limite de trafic",
-      "avoid_if": "Vous avez besoin d'événements traçables personnalisés (limité en Clarity)",
+      "keep_if": "Tu veux une analytics web gratuite sans limite de trafic",
+      "avoid_if": "Tu as besoin d'événements traçables personnalisés (limité en Clarity)",
       "strengths": [
         "Entièrement gratuit sans limite de trafic",
         "Session recordings et heatmaps de qualité",
@@ -1729,8 +1729,8 @@
     "description_fr": "Tableur de référence pour données, budgets, modèles et analyses.",
     "description_en": "Reference spreadsheet for data, budgets, models, and analysis.",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin d'un tableur bureautique standard",
-      "avoid_if": "Vous ne voulez que l'outil gratuit basique",
+      "keep_if": "Tu as besoin d'un tableur bureautique standard",
+      "avoid_if": "Tu ne veux que l'outil gratuit basique",
       "strengths": [
         "Standard universel pour les données tabulaires",
         "Version web gratuite très complète",
@@ -1858,8 +1858,8 @@
     "description_en": "Enterprise platform for content, commerce and digital experimentation.",
     "price_verified_on": "2026-07-07",
     "verdict_fr": {
-      "keep_if": "Vous avez un site marchand ou contenu à grande échelle",
-      "avoid_if": "Vous cherchez une solution gratuite ou petit budget",
+      "keep_if": "Tu as un site marchand ou contenu à grande échelle",
+      "avoid_if": "Tu cherches une solution gratuite ou petit budget",
       "strengths": [
         "Suite complète : CMS + experimentation + agents IA",
         "Automation native avec agents IA",
@@ -1896,8 +1896,8 @@
     "description_fr": "Plateforme IA générant et publiant automatiquement les articles SEO-optimisés. Inclut la recherche IA de mots-clés, l'optimisation SEO, la génération d'images adaptées à la marque et la création de backlinks via un réseau. Supporte plus de 150 langues, avec des intégrations WordPress, Webflow, Shopify, Framer, Wix, Notion et Ghost.",
     "description_en": "AI platform automatically generating and publishing SEO-optimized articles. Includes AI keyword research, SEO optimization, on-brand image generation, backlink building via network. Supports 150+ languages, integrations WordPress, Webflow, Shopify, Framer, Wix, Notion, Ghost.",
     "verdict_fr": {
-      "keep_if": "Vous cherchez une croissance du trafic organique automatisée via du contenu SEO",
-      "avoid_if": "Vous exigez un contenu original créatif et personnalisé par un expert humain",
+      "keep_if": "Tu cherches une croissance du trafic organique automatisée via du contenu SEO",
+      "avoid_if": "Tu exiges un contenu original créatif et personnalisé par un expert humain",
       "strengths": [
         "L'automatisation de la génération et de la publication de 30 articles par mois réduit la charge de travail éditoriale",
         "La recherche IA de mots-clés identifie automatiquement les mots-clés à fort trafic et faible concurrence",
@@ -2024,8 +2024,8 @@
     "description_fr": "Librairie Python pour manipulation, nettoyage et analyse de données.",
     "description_en": "Python library for data manipulation, cleaning, and analysis.",
     "verdict_fr": {
-      "keep_if": "Vous travaillez avec Python et avez besoin de manipuler des données tabulaires",
-      "avoid_if": "Vous cherchez une interface graphique sans code",
+      "keep_if": "Tu travailles avec Python et as besoin de manipuler des données tabulaires",
+      "avoid_if": "Tu cherches une interface graphique sans code",
       "strengths": [
         "Écosystème Python complet et très documenté",
         "Gratuit et sans limite d'utilisation",
@@ -2066,8 +2066,8 @@
     "description_fr": "Déporte les scripts tiers dans un worker pour améliorer la performance front.",
     "description_en": "Moves third-party scripts into a worker to improve frontend performance.",
     "verdict_fr": {
-      "keep_if": "Vous chargez plusieurs scripts tiers (analytics, publicités, widgets) qui ralentissent la page",
-      "avoid_if": "Vous n'avez pas de scripts tiers ou juste un (l'impact sera minimal)",
+      "keep_if": "Tu charges plusieurs scripts tiers (analytics, publicités, widgets) qui ralentissent la page",
+      "avoid_if": "Tu n'as pas de scripts tiers ou juste un (l'impact sera minimal)",
       "strengths": [
         "Gratuit et très simple à installer (une ligne)",
         "Amélioration notable des Core Web Vitals mesurables",
@@ -2197,8 +2197,8 @@
     "description_fr": "Solution Microsoft BI pour dashboards, rapports et analyses business.",
     "description_en": "Microsoft BI solution for dashboards, reports, and business analysis.",
     "verdict_fr": {
-      "keep_if": "Vous utilisez Microsoft 365 ou écosystème Microsoft",
-      "avoid_if": "Vous refusez le vendor lock-in Microsoft",
+      "keep_if": "Tu utilises Microsoft 365 ou écosystème Microsoft",
+      "avoid_if": "Tu refuses le vendor lock-in Microsoft",
       "strengths": [
         "Desktop gratuit sans limitations de creation",
         "Intégration Excel et Microsoft 365 très serrée",
@@ -2240,8 +2240,8 @@
     "description_en": "Free SaaS revenue analytics (MRR, churn, retention) by Paddle.",
     "price_verified_on": "2026-07-07",
     "verdict_fr": {
-      "keep_if": "Vous avez un modèle de revenu d'abonnement ou SaaS",
-      "avoid_if": "Vous avez un modèle de revenue à transaction unique",
+      "keep_if": "Tu as un modèle de revenu d'abonnement ou SaaS",
+      "avoid_if": "Tu as un modèle de revenue à transaction unique",
       "strengths": [
         "Gratuit sans limite pour métriques subscription core",
         "Setup rapide via intégration Stripe ou Zapier",
@@ -2321,8 +2321,8 @@
     "description_fr": "Planification et analytics réseaux sociaux",
     "description_en": "Social media scheduling and analytics.",
     "verdict_fr": {
-      "keep_if": "Vous programmez du contenu sur plusieurs réseaux à volume",
-      "avoid_if": "Vous ne publiez que quelques posts (le gratuit suffit)",
+      "keep_if": "Tu programmes du contenu sur plusieurs réseaux à volume",
+      "avoid_if": "Tu ne publies que quelques posts (le gratuit suffit)",
       "strengths": [
         "Programmation en masse et recyclage",
         "Légendes IA et génération d'images",
@@ -2363,8 +2363,8 @@
     "description_fr": "SIG open source pour cartographie, analyse spatiale et données géographiques.",
     "description_en": "Open-source GIS for mapping, spatial analysis, and geographic data.",
     "verdict_fr": {
-      "keep_if": "Vous travaillez avec des données géospatiales ou cartographie",
-      "avoid_if": "Vous cherchez une solution SaaS cloud entièrement managée",
+      "keep_if": "Tu travailles avec des données géospatiales ou cartographie",
+      "avoid_if": "Tu cherches une solution SaaS cloud entièrement managée",
       "strengths": [
         "Entièrement gratuit et open source",
         "Professionnel de grade, utilisé par orga gouvernementales",
@@ -2405,8 +2405,8 @@
     "description_fr": "Plugin SEO WordPress pour métas, schema, sitemaps et optimisation contenu.",
     "description_en": "WordPress SEO plugin for metadata, schema, sitemaps, and content optimization.",
     "verdict_fr": {
-      "keep_if": "Vous maintenez un blog ou un site WordPress multi-pages",
-      "avoid_if": "Vous n'utilisez pas WordPress ou un site statique uniquement",
+      "keep_if": "Tu maintiens un blog ou un site WordPress multi-pages",
+      "avoid_if": "Tu n'utilises pas WordPress ou un site statique uniquement",
       "strengths": [
         "Suite complète d'outils SEO intégrés dans WordPress",
         "Suivi de classements selon le plan choisi",
@@ -2447,8 +2447,8 @@
     "description_fr": "Extension navigateur pour voir redirections et headers HTTP.",
     "description_en": "Browser extension for seeing redirects and HTTP headers.",
     "verdict_fr": {
-      "keep_if": "Vous faites des audits SEO et des migrations de sites",
-      "avoid_if": "Vous cherchez un outil complet d'audit SEO (Redirect Path fait une seule chose)",
+      "keep_if": "Tu fais des audits SEO et des migrations de sites",
+      "avoid_if": "Tu cherches un outil complet d'audit SEO (Redirect Path fait une seule chose)",
       "strengths": [
         "Entièrement gratuit, aucune limite",
         "Installation instantanée, interface épurée",
@@ -2489,8 +2489,8 @@
     "description_fr": "Crawler SEO technique pour audits, migrations et refontes.",
     "description_en": "Technical SEO crawler for audits, migrations, and redesigns.",
     "verdict_fr": {
-      "keep_if": "Vous auditez régulièrement la santé technique de sites",
-      "avoid_if": "Vous voulez une solution entièrement gratuite sans limites",
+      "keep_if": "Tu audites régulièrement la santé technique de sites",
+      "avoid_if": "Tu veux une solution entièrement gratuite sans limites",
       "strengths": [
         "Outil le plus complet pour l'audit technique SEO",
         "Version gratuite robuste (500 URLs)",
@@ -2531,8 +2531,8 @@
     "description_fr": "CDP pour collecter, router et gouverner les données clients.",
     "description_en": "CDP for collecting, routing, and governing customer data.",
     "verdict_fr": {
-      "keep_if": "Vous avez besoin de centraliser les données clients de multiples sources",
-      "avoid_if": "Vous cherchez une simple analytics (Google Analytics suffit)",
+      "keep_if": "Tu as besoin de centraliser les données clients de multiples sources",
+      "avoid_if": "Tu cherches une simple analytics (Google Analytics suffit)",
       "strengths": [
         "Plus grande couverture d'intégrations du marché",
         "Infrastructure fiable et scalable",
@@ -2616,8 +2616,8 @@
     "description_fr": "Extension pour vérifier titres, métas, headings et données SEO d’une page.",
     "description_en": "Extension for checking titles, metadata, headings, and SEO page data.",
     "verdict_fr": {
-      "keep_if": "Vous faites de l'audit SEO on-page léger et rapide",
-      "avoid_if": "Vous avez besoin d'un audit complet avec suivi de classements, backlinks, etc",
+      "keep_if": "Tu fais de l'audit SEO on-page léger et rapide",
+      "avoid_if": "Tu as besoin d'un audit complet avec suivi de classements, backlinks, etc",
       "strengths": [
         "Gratuit et sans inscription",
         "Installation instantanée, interface épurée",
@@ -2662,8 +2662,8 @@
     ],
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous velez respecter la GDPR et la vie privée des visitants",
-      "avoid_if": "Vous avez besoin de remarketing ou tracking multi-device",
+      "keep_if": "Tu veux respecter la GDPR et la vie privée des visitants",
+      "avoid_if": "Tu as besoin de remarketing ou tracking multi-device",
       "strengths": [
         "Privacy-first, sans cookies, conforme au RGPD",
         "Data en Europe, transparence garantie",
@@ -2704,8 +2704,8 @@
     "description_fr": "Data cloud / warehouse pour données, partage et workloads analytiques.",
     "description_en": "Data cloud / warehouse for data, sharing, and analytics workloads.",
     "verdict_fr": {
-      "keep_if": "Vous gérez des volumes data importants (plusieurs TB)",
-      "avoid_if": "Vous débutez en data et préférez une solution simple / low-code",
+      "keep_if": "Tu gères des volumes data importants (plusieurs TB)",
+      "avoid_if": "Tu débutes en data et préfères une solution simple / low-code",
       "strengths": [
         "Scalabilité théorique illimitée en compute et storage",
         "Cross-cloud et multi-region native",
@@ -2747,8 +2747,8 @@
     "description_en": "Marketing data integration platform that automatically extracts and moves data from 150+ channels (Google Ads, Meta, Shopify) into Sheets, Excel, Looker Studio or a warehouse.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Vous consolidez des données marketing de plusieurs canaux",
-      "avoid_if": "Vous n'avez qu'une ou deux sources simples à suivre",
+      "keep_if": "Tu consolides des données marketing de plusieurs canaux",
+      "avoid_if": "Tu n'as qu'une ou deux sources simples à suivre",
       "strengths": [
         "Très large choix de connecteurs",
         "Rapports rafraîchis automatiquement",
@@ -2789,8 +2789,8 @@
     "description_fr": "Optimisation SEO de contenus, briefs et scoring sémantique.",
     "description_en": "SEO content optimization, briefs, and semantic scoring.",
     "verdict_fr": {
-      "keep_if": "Vous gérez un site avec stratégie SEO active",
-      "avoid_if": "Votre site est très petit ou peu visité",
+      "keep_if": "Tu gères un site avec stratégie SEO active",
+      "avoid_if": "Ton site est très petit ou peu visité",
       "strengths": [
         "Suivi avancé de la visibilité IA (AI Tracker)",
         "Optimisation de contenu en temps réel",
@@ -2832,8 +2832,8 @@
     "description_en": "Free call tracking: connects inbound calls to PPC and Google Ads campaigns.",
     "price_verified_on": "2026-06-20",
     "verdict_fr": {
-      "keep_if": "Vous avez un compte Twilio établi",
-      "avoid_if": "Vous ne recevez que peu d'appels entrants",
+      "keep_if": "Tu as un compte Twilio établi",
+      "avoid_if": "Tu ne reçois que peu d'appels entrants",
       "strengths": [
         "Entièrement gratuit",
         "Intégration native avec Twilio",
@@ -2874,8 +2874,8 @@
     "description_fr": "Plateforme BI et dataviz pour dashboards et analyses avancées.",
     "description_en": "BI and dataviz platform for dashboards and advanced analysis.",
     "verdict_fr": {
-      "keep_if": "Vous avez des données complexes à explorer et visualiser",
-      "avoid_if": "Vous cherchez un outil gratuit ou très bon marché",
+      "keep_if": "Tu as des données complexes à explorer et visualiser",
+      "avoid_if": "Tu cherches un outil gratuit ou très bon marché",
       "strengths": [
         "Visualisations interactives très puissantes",
         "Connexion à presque toutes les sources de données",
@@ -2914,8 +2914,8 @@
     "description_en": "TikTok's advertising platform to target a younger audience with native video formats.",
     "price_verified_on": "2026-05-11",
     "verdict_fr": {
-      "keep_if": "Votre audience cible est active sur TikTok",
-      "avoid_if": "TikTok n'est pas pertinent pour votre cible",
+      "keep_if": "Ton audience cible est active sur TikTok",
+      "avoid_if": "TikTok n'est pas pertinent pour ta cible",
       "strengths": [
         "Accès direct à la plateforme officielle TikTok",
         "Ciblage démographique et comportemental très fin",
@@ -2957,8 +2957,8 @@
     "description_en": "E-commerce analytics and attribution platform for Shopify brands.",
     "price_verified_on": "2026-07-07",
     "verdict_fr": {
-      "keep_if": "Vous gérez une boutique e-commerce avec GMV significatif",
-      "avoid_if": "Votre boutique est très petite ou en test",
+      "keep_if": "Tu gères une boutique e-commerce avec GMV significatif",
+      "avoid_if": "Ta boutique est très petite ou en test",
       "strengths": [
         "Attribution multi-touchs très détaillée",
         "Moby AI pour recommandations d'optimisation",
@@ -3042,8 +3042,8 @@
     "description_fr": "Monitoring disponibilité simple avec alertes HTTP, ping et ports.",
     "description_en": "Simple uptime monitoring with HTTP, ping, and port alerts.",
     "verdict_fr": {
-      "keep_if": "Votre site/application est critique pour votre business",
-      "avoid_if": "Votre site est très personnel ou faible trafic",
+      "keep_if": "Ton site/application est critique pour ton business",
+      "avoid_if": "Ton site est très personnel ou faible trafic",
       "strengths": [
         "Plan gratuit généreux (50 moniteurs)",
         "Alertes rapides et fiables (< 1 min)",
@@ -3085,8 +3085,8 @@
     "description_en": "Moderated and unmoderated user testing at scale, quote-based.",
     "price_verified_on": "2026-07-07",
     "verdict_fr": {
-      "keep_if": "Vous validez régulièrement des designs avec utilisateurs réels",
-      "avoid_if": "Votre budget est limité ou vous commencez tout juste",
+      "keep_if": "Tu valides régulièrement des designs avec utilisateurs réels",
+      "avoid_if": "Ton budget est limité ou tu commences tout juste",
       "strengths": [
         "Panel de testeurs large et diversifié",
         "Tests modérés et enregistrés dans la même plateforme",
@@ -3127,8 +3127,8 @@
     "description_fr": "Analytics web et vitesse intégrés à Vercel.",
     "description_en": "Web analytics and speed insights integrated with Vercel.",
     "verdict_fr": {
-      "keep_if": "Votre app est hébergée sur Vercel",
-      "avoid_if": "Votre app n'est pas sur Vercel",
+      "keep_if": "Ton app est hébergée sur Vercel",
+      "avoid_if": "Ton app n'est pas sur Vercel",
       "strengths": [
         "Entièrement gratuit et intégré à Vercel",
         "Données anonymisées (respect de la vie privée)",
@@ -3170,8 +3170,8 @@
     "description_en": "A/B testing and experimentation platform, phasing out its free plan in 2026.",
     "price_verified_on": "2026-07-07",
     "verdict_fr": {
-      "keep_if": "Vous testez régulièrement des variations pour optimiser les conversions",
-      "avoid_if": "Votre trafic est très faible",
+      "keep_if": "Tu testes régulièrement des variations pour optimiser les conversions",
+      "avoid_if": "Ton trafic est très faible",
       "strengths": [
         "Plan gratuit utile pour débuter",
         "Suite complète (Testing, Heatmaps, Personalization)",
@@ -3212,8 +3212,8 @@
     "description_fr": "Tests de performance détaillés par localisation, réseau et navigateur.",
     "description_en": "Detailed performance tests by location, network, and browser.",
     "verdict_fr": {
-      "keep_if": "Vous optimisez la performance d'une application web",
-      "avoid_if": "Vous cherchez un dashboard temps réel permanent",
+      "keep_if": "Tu optimises la performance d'une application web",
+      "avoid_if": "Tu cherches un dashboard temps réel permanent",
       "strengths": [
         "Entièrement gratuit et open-source",
         "Analyses très détaillées et très fiables",
@@ -3254,8 +3254,8 @@
     "description_fr": "Plugin cache WordPress pour améliorer vitesse, Core Web Vitals et expérience.",
     "description_en": "WordPress cache plugin for speed, Core Web Vitals, and experience.",
     "verdict_fr": {
-      "keep_if": "Vous avez un ou plusieurs sites WordPress",
-      "avoid_if": "Vous n'avez pas WordPress (vous utilisez un autre CMS)",
+      "keep_if": "Tu as un ou plusieurs sites WordPress",
+      "avoid_if": "Tu n'as pas WordPress (tu utilises un autre CMS)",
       "strengths": [
         "Installation et configuration très simples",
         "Performance améliorée out-of-the-box",
@@ -3349,8 +3349,8 @@
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Votre équipe perd du temps à lire et classer des demandes entrantes hétérogènes",
-      "avoid_if": "Votre formulaire actuel reçoit peu de demandes ou collecte déjà les bons champs",
+      "keep_if": "Ton équipe perd du temps à lire et classer des demandes entrantes hétérogènes",
+      "avoid_if": "Ton formulaire actuel reçoit peu de demandes ou collecte déjà les bons champs",
       "strengths": [
         "Plan gratuit exploitable sur un site avec accès au tableau de bord",
         "Règles de priorité annoncées comme consultables, avec raison du score",

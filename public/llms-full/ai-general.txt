@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — ai-general
 # Generated from src/data/tools_index.json
-# Family: ai-general (66 of 1265 canonical tools)
+# Family: ai-general (69 of 1276 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -22,8 +22,8 @@
     "description_en": "Adobe AI tool (Adobe Podcast) that cleans and enhances voice recordings (removes noise, improves clarity).",
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous nettoyez rapidement des voix bruitées par IA",
-      "avoid_if": "Vous disposez déjà d'un traitement audio professionnel",
+      "keep_if": "Tu nettoies rapidement des voix bruitées par IA",
+      "avoid_if": "Tu disposes déjà d'un traitement audio professionnel",
       "strengths": [
         "Nettoyage vocal par IA très simple",
         "Rendu proche d'un enregistrement studio",
@@ -153,8 +153,8 @@
     "description_en": "Autodesk's AI-powered VFX and animation suite (formerly Wonder Studio): hardware-free motion capture, CG character animation, 3D editing with creative control, and real-time video integration.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous produisez des vidéos ou films VFX intensifs",
-      "avoid_if": "Vous n'avez besoin que d'outils traditionnels",
+      "keep_if": "Tu produis des vidéos ou films VFX intensifs",
+      "avoid_if": "Tu n'as besoin que d'outils traditionnels",
       "strengths": [
         "Automatise tâches VFX complexes et longues",
         "Pas besoin de studio motion capture onéreux",
@@ -331,8 +331,8 @@
     ],
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous développez des agents ou applications IA autonomes",
-      "avoid_if": "Vous cherchez une UI conversationnelle simple (préférez claude.com/chat)",
+      "keep_if": "Tu développes des agents ou applications IA autonomes",
+      "avoid_if": "Tu cherches une UI conversationnelle simple (préfère claude.com/chat)",
       "strengths": [
         "Modèles très performants et précis",
         "Support d'un très long contexte (1M tokens)",
@@ -369,8 +369,8 @@
     "description_fr": "Suite d'outils IA pour la rédaction et l'humanisation du contenu généré par IA. Inclut un humaniseur de contenu IA, un détecteur IA, un vérificateur de plagiat, un outil de paraphrase et un générateur d'essai IA. Supporte plus de 100 langues.",
     "description_en": "Suite of AI writing and humanization tools for AI-generated content. Includes AI humanizer, AI detector, plagiarism checker, paraphrasing tool, AI essay writer. Supports 100+ languages.",
     "verdict_fr": {
-      "keep_if": "Vous générez des essais ou du contenu IA et avez besoin de les humaniser pour une soumission académique",
-      "avoid_if": "Votre institution interdit explicitement le contournement des détecteurs IA",
+      "keep_if": "Tu génères des essais ou du contenu IA et as besoin de les humaniser pour une soumission académique",
+      "avoid_if": "Ton institution interdit explicitement le contournement des détecteurs IA",
       "strengths": [
         "Suite complète incluant humaniseur, détecteur et vérificateur de plagiat consolidant plusieurs outils",
         "Support pour plus de 100 langues avec préservation du contexte natif",
@@ -458,8 +458,8 @@
     ],
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous cherchez le meilleur rapport prix/perfo",
-      "avoid_if": "Vous ne voulez pas de fournisseur chinois",
+      "keep_if": "Tu cherches le meilleur rapport prix/perfo",
+      "avoid_if": "Tu ne veux pas de fournisseur chinois",
       "strengths": [
         "Tarification extrêmement compétitive",
         "Mise en cache des prompts très avantageuse",
@@ -542,8 +542,8 @@
     "description_fr": "Outil d'IA de réécriture textuelle qui transforme le contenu généré par IA en prose naturelle et académique. Optimise la fluidité, la personnalité et la crédibilité tout en contournant les détecteurs de contenu IA.",
     "description_en": "AI text rewriting tool transforming AI-generated content into natural and academic prose. Optimizes flow, personality, and credibility while bypassing AI content detectors.",
     "verdict_fr": {
-      "keep_if": "Vous générez du contenu IA et devez le rendre académiquement acceptable",
-      "avoid_if": "Votre institution interdit activement l'utilisation d'outils de contournement de détecteur",
+      "keep_if": "Tu génères du contenu IA et dois le rendre académiquement acceptable",
+      "avoid_if": "Ton institution interdit activement l'utilisation d'outils de contournement de détecteur",
       "strengths": [
         "Transformation efficace du contenu IA en prose naturelle et lisible",
         "L'édition sur appareil garantit la confidentialité des données textuelles",
@@ -712,8 +712,8 @@
     "description_fr": "Outil de recherche et partenaire IA Google (anciennement NotebookLM, renommé Gemini Notebook en juillet 2026). Upload jusqu'à 600 sources par notebook pour générer des résumés, des matériels d'étude et des analyses de données. La signature : Audio Overviews convertissant les documents en discussions de podcast IA.",
     "description_en": "Google AI research tool and thinking partner (formerly NotebookLM, rebranded Gemini Notebook July 2026). Upload up to 600 sources/notebook to generate summaries, study materials, data analysis. Signature: Audio Overviews converting documents into AI podcast discussions.",
     "verdict_fr": {
-      "keep_if": "Vous compilez plusieurs sources (articles, PDF, vidéos) pour un résumé IA hyper-focalisé",
-      "avoid_if": "Vous avez plus de 600 sources : Notebook est limité par notebook",
+      "keep_if": "Tu compiles plusieurs sources (articles, PDF, vidéos) pour un résumé IA hyper-focalisé",
+      "avoid_if": "Tu as plus de 600 sources : Notebook est limité par notebook",
       "strengths": [
         "Les Audio Overviews signature convertissent les documents en podcasts IA : l'apprentissage est transformé",
         "L'ancrage RAG refuse les hallucinations : l'IA reste liée aux documents uploadés",
@@ -755,8 +755,8 @@
     "description_en": "AI development assistant for GitHub: inline autocomplete, code chat, review, agent mode, and CLI. June 2026: moved to usage-based billing (credits); inline suggestions free on all plans.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous codez avec GitHub workflow",
-      "avoid_if": "Vous préférez Cursor ou autres éditeurs",
+      "keep_if": "Tu codes avec GitHub workflow",
+      "avoid_if": "Tu préfères Cursor ou autres éditeurs",
       "strengths": [
         "Autocomplétion inline totalement gratuite",
         "Intégration GitHub seamless (PRs, issues)",
@@ -841,8 +841,8 @@
     "description_en": "AI notepad for your meetings — takes notes while you listen.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous voulez une solution IA notes gratuite",
-      "avoid_if": "Vous avez besoin d'historique illimité gratuitement",
+      "keep_if": "Tu veux une solution IA notes gratuite",
+      "avoid_if": "Tu as besoin d'historique illimité gratuitement",
       "strengths": [
         "Gratuit généreux et sans limite réunions",
         "Audio device (pas données vers le cloud)",
@@ -922,8 +922,8 @@
     "description_fr": "Encyclopédie générative utilisant le modèle Grok IA de xAI pour créer des articles encyclopédiques. Le corpus, entièrement généré, s'étend rapidement depuis son lancement avec des fonctionnalités d'édition communautaire, des résumés vidéo, des panneaux de connaissances et des images générées.",
     "description_en": "Generative encyclopedia using xAI's Grok AI model to create encyclopedic articles. The fully generated corpus has been expanding rapidly since launch with community edit proposals, video summaries, knowledge panels, generated images.",
     "verdict_fr": {
-      "keep_if": "Vous cherchez des références encyclopédiques rapides générées par l'IA",
-      "avoid_if": "Vous exigez des sources vérifiables et une édition experte comme Wikipedia",
+      "keep_if": "Tu cherches des références encyclopédiques rapides générées par l'IA",
+      "avoid_if": "Tu exiges des sources vérifiables et une édition experte comme Wikipedia",
       "strengths": [
         "Couverture rapide de sujets larges via la génération Grok IA de xAI",
         "L'édition communautaire corrige progressivement les erreurs du contenu généré",
@@ -969,8 +969,8 @@
     ],
     "price_verified_on": "2026-08-30",
     "verdict_fr": {
-      "keep_if": "Vous créez de la documentation software rapidement",
-      "avoid_if": "Vous produisez des videos haute qualité polies",
+      "keep_if": "Tu crées de la documentation software rapidement",
+      "avoid_if": "Tu produis des videos haute qualité polies",
       "strengths": [
         "Gratuit avec 3 guides généreux",
         "Génération script IA impressionnante",
@@ -1012,8 +1012,8 @@
     "description_en": "LLM observability platform: logging, costs, latency, prompt/completion analysis, evaluations, caching. Proxy gateway or native integration. Open-source and managed cloud. Since March 2026: maintenance mode (acquired by Mintlify).",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous déployez des apps LLM en production",
-      "avoid_if": "Vous n'avez pas d'app LLM deployée",
+      "keep_if": "Tu déploies des apps LLM en production",
+      "avoid_if": "Tu n'as pas d'app LLM deployée",
       "strengths": [
         "Open-source (MIT) pour self-hosted",
         "Gateway pass-through (300+ modèles)",
@@ -1055,8 +1055,8 @@
     "description_en": "AI video generator with human avatars: text-to-video with realistic avatars, lip-sync, multilingual translation, asset generation, and developer API.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous produisez du contenu vidéo marketing",
-      "avoid_if": "Vous besoin de contrôle cinématique fin",
+      "keep_if": "Tu produis du contenu vidéo marketing",
+      "avoid_if": "Tu as besoin de contrôle cinématique fin",
       "strengths": [
         "Avatars ultra-réalistes et lip-sync fluide",
         "Traduction multilingue preservée",
@@ -1098,8 +1098,8 @@
     "description_en": "Empathic voice AI platform: EVI (Empathic Voice Interface) and Octave (empathic TTS). Detects vocal emotions, responds naturally. APIs for expression measurement, EVI, and connected products.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous développez une app IA conversationnelle empathique",
-      "avoid_if": "Vous besoin de TTS simple (utilisez autre)",
+      "keep_if": "Tu développes une app IA conversationnelle empathique",
+      "avoid_if": "Tu as besoin de TTS simple (utilise autre)",
       "strengths": [
         "Unique détection émotion vocale",
         "Réponses vocales naturelles et empathiques",
@@ -1141,8 +1141,8 @@
     "description_en": "AI image generator with integrated text rendering: render text in images with 90% accuracy (vs 30% Midjourney), variations, remixing, and developer API. Fast and quality modes.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous créez des designs avec du texte graphique",
-      "avoid_if": "Vous faites surtout du portrait/photo réaliste",
+      "keep_if": "Tu crées des designs avec du texte graphique",
+      "avoid_if": "Tu fais surtout du portrait/photo réaliste",
       "strengths": [
         "Rendu du texte dans les images particulièrement fidèle",
         "Free tier généreux (10 prompts/jour)",
@@ -1184,8 +1184,8 @@
     "description_en": "AI writing platform for marketing: content generation (articles, posts, campaigns), templates, chat and browser extension, with brand voice.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous produisez du contenu marketing à volume",
-      "avoid_if": "Un assistant IA généraliste (ChatGPT) vous suffit",
+      "keep_if": "Tu produis du contenu marketing à volume",
+      "avoid_if": "Un assistant IA généraliste (ChatGPT) te suffit",
       "strengths": [
         "Pensé pour le contenu marketing",
         "Voix de marque et templates",
@@ -1270,8 +1270,8 @@
     "description_en": "MIT open-source framework for building LLM apps: Python/JavaScript abstractions, 100+ LLM/tool integrations, RAG, autonomous agents, and LangGraph for agent orchestration.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous construisez une app LLM en Python/JS",
-      "avoid_if": "Vous ne codez pas (utilisez UI builder)",
+      "keep_if": "Tu construis une app LLM en Python/JS",
+      "avoid_if": "Tu ne codes pas (utilise UI builder)",
       "strengths": [
         "Framework open-source, stable et mature",
         "Large écosystème + intégrations",
@@ -1313,8 +1313,8 @@
     "description_en": "Observability and evaluation platform for LLM apps: trace logging, prompt versioning, evaluation datasets, performance monitoring, and agent debugging. LangChain complement.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous deployez une app LLM production",
-      "avoid_if": "Vous prototypez en local (Developer suffisant)",
+      "keep_if": "Tu déploies une app LLM production",
+      "avoid_if": "Tu prototypes en local (Developer suffisant)",
       "strengths": [
         "Observabilité complète pour LLM apps",
         "Debugging agents est très efficace",
@@ -1398,8 +1398,8 @@
     "description_fr": "Framework orienté données pour RAG, indexation et apps LLM.",
     "description_en": "Data-oriented framework for RAG, indexing, and LLM apps.",
     "verdict_fr": {
-      "keep_if": "Vous construisez un RAG app",
-      "avoid_if": "Vous voulez une solution sans dev",
+      "keep_if": "Tu construis un RAG app",
+      "avoid_if": "Tu veux une solution sans dev",
       "strengths": [
         "Framework OSS mature et stable",
         "100+ connecteurs data intégrés",
@@ -1527,8 +1527,8 @@
     "description_en": "AI-powered personal knowledge management app that automatically organizes notes via conversational assistant and offers intelligent search across your content.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous gérez un volume élevé d'informations quotidiennes",
-      "avoid_if": "Vous avez besoin d'une organisation stricte par dossiers",
+      "keep_if": "Tu gères un volume élevé d'informations quotidiennes",
+      "avoid_if": "Tu as besoin d'une organisation stricte par dossiers",
       "strengths": [
         "Organisation automatique sans effort manuel",
         "Recherche conversationnelle intuitive",
@@ -1570,8 +1570,8 @@
     "description_en": "AI-powered 3D model generator that converts text descriptions or images into ready-to-use 3D models for games and 3D printing.",
     "price_verified_on": "2026-08-31",
     "verdict_fr": {
-      "keep_if": "Vous créez des contenus 3D pour des jeux vidéo",
-      "avoid_if": "Vous nécessitez un contrôle total sur la géométrie",
+      "keep_if": "Tu crées des contenus 3D pour des jeux vidéo",
+      "avoid_if": "Tu nécessites un contrôle total sur la géométrie",
       "strengths": [
         "Génération rapide (moins d'une minute)",
         "Aucun abonnement obligatoire pour démarrer",
@@ -1616,8 +1616,8 @@
     ],
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous utilisez déjà Microsoft 365 quotidiennement",
-      "avoid_if": "Vous n'êtes pas utilisateur Microsoft 365",
+      "keep_if": "Tu utilises déjà Microsoft 365 quotidiennement",
+      "avoid_if": "Tu n'es pas utilisateur Microsoft 365",
       "strengths": [
         "Intégration profonde aux outils Microsoft 365",
         "Collaboration facilitée au sein des équipes",
@@ -1702,8 +1702,8 @@
     "description_en": "Suite of AI features built into Notion, including text generation, custom agents for task automation, enterprise search, and meeting summaries.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous utilisez déjà Notion pour votre gestion de projet",
-      "avoid_if": "Vous n'utilisez pas Notion actuellement",
+      "keep_if": "Tu utilises déjà Notion pour ta gestion de projet",
+      "avoid_if": "Tu n'utilises pas Notion actuellement",
       "strengths": [
         "Intégration seamless à Notion",
         "Agents personnalisés pour workflows uniques",
@@ -1745,8 +1745,8 @@
     "description_en": "AI model API for chat, generation, agents, embeddings, and tools.",
     "price_verified_on": "2026-08-28",
     "verdict_fr": {
-      "keep_if": "Vous intégrez l'IA dans une application ou service",
-      "avoid_if": "Vous cherchez une interface conviviale sans code",
+      "keep_if": "Tu intègres l'IA dans une application ou service",
+      "avoid_if": "Tu cherches une interface conviviale sans code",
       "strengths": [
         "Modèles les plus avancés du marché",
         "API bien documentée et largement adoptée",
@@ -1788,8 +1788,8 @@
     "description_en": "AI meeting transcription platform that records, transcribes, and summarizes conversations automatically with integration to Zoom, Google Meet, Slack, and other collaboration tools.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous participez à de nombreuses réunions à transcrire",
-      "avoid_if": "Vous n'avez que quelques réunions par mois",
+      "keep_if": "Tu participes à de nombreuses réunions à transcrire",
+      "avoid_if": "Tu n'as que quelques réunions par mois",
       "strengths": [
         "Transcription très précise et multi-langue",
         "Résumés et points d'action générés automatiquement",
@@ -1831,8 +1831,8 @@
     "description_en": "AI search engine with real-time answers, numbered citations, and advanced features like custom Spaces, academic search, and access to multiple frontier models.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous faites de la recherche régulière sur des sujets d'actualité",
-      "avoid_if": "Vous avez besoin surtout d'un chatbot de productivité",
+      "keep_if": "Tu fais de la recherche régulière sur des sujets d'actualité",
+      "avoid_if": "Tu as besoin surtout d'un chatbot de productivité",
       "strengths": [
         "Recherche en temps réel avec sources fiables",
         "Multiples modes Focus pour ciblage du contexte",
@@ -1873,8 +1873,8 @@
     "description_fr": "Extension PostgreSQL pour stocker et chercher des embeddings.",
     "description_en": "PostgreSQL extension for storing and searching embeddings.",
     "verdict_fr": {
-      "keep_if": "Vous construisez une application IA nécessitant recherche sémantique ou similarité vectorielle",
-      "avoid_if": "Vous avez besoin d'une base de données vectorielle spécialisée avec support commercial",
+      "keep_if": "Tu construis une application IA nécessitant recherche sémantique ou similarité vectorielle",
+      "avoid_if": "Tu as besoin d'une base de données vectorielle spécialisée avec support commercial",
       "strengths": [
         "Entièrement gratuit et open-source, aucun coût de licence",
         "Intégration native dans PostgreSQL (JOINs, transactions ACID, point-in-time recovery)",
@@ -1958,8 +1958,8 @@
     "description_fr": "Base vectorielle managée pour recherche sémantique et RAG.",
     "description_en": "Managed vector database for semantic search and RAG.",
     "verdict_fr": {
-      "keep_if": "Vous intégrez la recherche sémantique dans une application",
-      "avoid_if": "Vous n'avez pas besoin de recherche vectorielle",
+      "keep_if": "Tu intègres la recherche sémantique dans une application",
+      "avoid_if": "Tu n'as pas besoin de recherche vectorielle",
       "strengths": [
         "Performance très haute en production",
         "Scalabilité à millions de vecteurs",
@@ -2000,8 +2000,8 @@
     "description_fr": "Base vectorielle open source pour recherche sémantique et recommandations.",
     "description_en": "Open-source vector database for semantic search and recommendations.",
     "verdict_fr": {
-      "keep_if": "Vous construisez une application IA avec recherche vectorielle",
-      "avoid_if": "Vous n'avez besoin que d'une recherche textuelle classique",
+      "keep_if": "Tu construis une application IA avec recherche vectorielle",
+      "avoid_if": "Tu n'as besoin que d'une recherche textuelle classique",
       "strengths": [
         "Open-source et auto-hébergeable gratuitement",
         "Recherche hybride très performante",
@@ -2038,8 +2038,8 @@
     "description_fr": "Outil de paraphrase, de grammaire, de résumé et de traduction IA pour les étudiants et les écrivains. Modes de réécriture multiples, vérificateur de plagiat, détecteur IA et générateur de citations. Freemium avec plans Premium, Student et Teams.",
     "description_en": "AI paraphrasing, grammar, summarizer, and translation tool for students and writers. Multiple rewriting modes, plagiarism checker, AI detector, citation generator. Freemium with Premium, Student, Teams plans.",
     "verdict_fr": {
-      "keep_if": "Vous reparaphrasez le texte fréquemment avec des modes de réécriture variés",
-      "avoid_if": "Vous cherchez une rédaction originale complète plutôt que de la réécriture",
+      "keep_if": "Tu reparaphrases le texte fréquemment avec des modes de réécriture variés",
+      "avoid_if": "Tu cherches une rédaction originale complète plutôt que de la réécriture",
       "strengths": [
         "6+ modes de réécriture (Standard, Fluency, Creative, Shorten, Expand, Formal) offrent de la flexibilité",
         "Suite complète regroupant grammaire, résumé, paraphrase et plagiat dans un outil unique",
@@ -2081,8 +2081,8 @@
     "description_en": "AI app platform enabling users to create apps, websites, games, and data visualizations by describing ideas in natural language, no coding required.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous avez une idée d'app mais pas de compétence dev",
-      "avoid_if": "Vous avez besoin de contrôle architectural très fin",
+      "keep_if": "Tu as une idée d'app mais pas de compétence dev",
+      "avoid_if": "Tu as besoin de contrôle architectural très fin",
       "strengths": [
         "Création d'apps sans codage (prompt texte)",
         "Infrastructure incluse (db, auth, hosting)",
@@ -2167,8 +2167,8 @@
     "description_en": "Open-source image generation AI model freely available via cloud API (Stability.ai) or self-hosted, creating images from text descriptions.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous générez des images régulièrement pour contenu",
-      "avoid_if": "Vous n'avez besoin que d'une image occasionnelle",
+      "keep_if": "Tu génères des images régulièrement pour contenu",
+      "avoid_if": "Tu n'as besoin que d'une image occasionnelle",
       "strengths": [
         "Open-source et auto-hébergeable sans coûts",
         "Modèles entraînés sur données licenciées légalement",
@@ -2253,8 +2253,8 @@
     "description_en": "AI coding assistant offering intelligent code completion, AI chat for dev workflows, and agents for task execution, adapted to organization's architecture and standards.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous programmez quotidiennement (Python, JavaScript, etc)",
-      "avoid_if": "Vous programmez très occasionnellement",
+      "keep_if": "Tu programmes quotidiennement (Python, JavaScript, etc)",
+      "avoid_if": "Tu programmes très occasionnellement",
       "strengths": [
         "Auto-complétion très rapide et contextuelle",
         "Multi-LLM pour flexibilité",
@@ -2343,8 +2343,8 @@
     "description_en": "AI 3D model generator converting text descriptions or images into high-quality or game-optimized 3D models with automatic texturing and rigging.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous créez du contenu 3D pour jeux ou VR",
-      "avoid_if": "Vous créez des sculptures 3D ultra-complexes",
+      "keep_if": "Tu crées du contenu 3D pour jeux ou VR",
+      "avoid_if": "Tu crées des sculptures 3D ultra-complexes",
       "strengths": [
         "Génération instantanée depuis texte ou image",
         "Deux modes de sortie (haute détail vs optimisé gaming)",
@@ -2386,8 +2386,8 @@
     "description_en": "Chrome extension: AI writing assistant in every tab.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous écrivez beaucoup et utilisez macOS",
-      "avoid_if": "Vous utilisez principalement Windows",
+      "keep_if": "Tu écris beaucoup et utilises macOS",
+      "avoid_if": "Tu utilises principalement Windows",
       "strengths": [
         "Intégration seamless à toutes les apps macOS",
         "Tarif très accessible",
@@ -2471,8 +2471,8 @@
     "description_fr": "SDK TypeScript pour interfaces IA, streaming et appels modèles.",
     "description_en": "TypeScript SDK for AI interfaces, streaming, and model calls.",
     "verdict_fr": {
-      "keep_if": "Vous développez une application web/Node.js en TypeScript avec IA",
-      "avoid_if": "Vous développez en langage autre que TypeScript/JavaScript",
+      "keep_if": "Tu développes une application web/Node.js en TypeScript avec IA",
+      "avoid_if": "Tu développes en langage autre que TypeScript/JavaScript",
       "strengths": [
         "Entièrement gratuit et open-source, aucun coût SDK",
         "Support multi-fournisseur natif (basculer entre OpenAI, Anthropic, Google, etc.)",
@@ -2517,8 +2517,8 @@
     ],
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous tapez beaucoup et préférez la dictée",
-      "avoid_if": "Vous utilisez Linux ou autre OS",
+      "keep_if": "Tu tapes beaucoup et préfères la dictée",
+      "avoid_if": "Tu utilises Linux ou autre OS",
       "strengths": [
         "Offline par défaut (confidentialité garantie)",
         "Support 99 langues avec détection auto",
@@ -2560,8 +2560,8 @@
     "description_en": "OpenAI's AI audio transcription model providing accurate multilingual speech-to-text conversion via paid API with multiple performance and cost tiers.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
-      "keep_if": "Vous transcrivez régulièrement de l'audio pour contenu",
-      "avoid_if": "Vous transcrivez très occasionnellement",
+      "keep_if": "Tu transcris régulièrement de l'audio pour contenu",
+      "avoid_if": "Tu transcris très occasionnellement",
       "strengths": [
         "Modèle open-source gratuit disponible (auto-hébergement)",
         "Transcription multilingue très précise",
@@ -2603,8 +2603,8 @@
     "description_en": "Agentic AI code editor — the Cursor alternative with Cascade AI.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
-      "keep_if": "Vous programmez quotidiennement",
-      "avoid_if": "Vous programmez très ocasionnellement",
+      "keep_if": "Tu programmes quotidiennement",
+      "avoid_if": "Tu programmes très ocasionnellement",
       "strengths": [
         "Tab (auto-complétion) illimité même en gratuit",
         "Agents autonomes très puissants (Cascade)",
@@ -2641,8 +2641,8 @@
     "description_fr": "Outil de dictée voix-à-texte IA convertissant la parole en contenu écrit poli partout où l'on peut taper. Pas de plugins requis. Support pour plus de 100 langues avec détection automatique. Apprentissage du vocabulaire de l'utilisateur et adaptation du style au contexte applicatif.",
     "description_en": "Voice-to-text AI dictation tool converting speech into polished written content anywhere you can type. No plugins required. 100+ languages auto-detection. Learns user vocabulary and adapts style to app context.",
     "verdict_fr": {
-      "keep_if": "Vous tapez beaucoup et cherchez la productivité de la dictée mains-libres",
-      "avoid_if": "Vous cherchez une transcription de réunions (Wispr Flow = texte temps réel individuel)",
+      "keep_if": "Tu tapes beaucoup et cherches la productivité de la dictée mains-libres",
+      "avoid_if": "Tu cherches une transcription de réunions (Wispr Flow = texte temps réel individuel)",
       "strengths": [
         "Dictée nettement plus rapide que la frappe, avec prise en compte du contexte applicatif",
         "Support pour plus de 100 langues avec détection automatique éliminant le changement manuel de langue",
@@ -2724,8 +2724,8 @@
     "description_fr": "Assistant IA agentic pour Zoom Meetings rebaptisé ZoomMate (juin 2026) qui capture le contexte des réunions, génère des résumés, extraits des actions, et exécute des suivis automatisés dans les systèmes connectés (Salesforce, Jira, Slack, etc.).",
     "description_en": "AI assistant built into Zoom: meeting summaries, action items, smart compose.",
     "verdict_fr": {
-      "keep_if": "Vous utilisez déjà Zoom pour réunions et collaborations",
-      "avoid_if": "Vous utilisez un autre outil de réunion (Teams, Google Meet)",
+      "keep_if": "Tu utilises déjà Zoom pour réunions et collaborations",
+      "avoid_if": "Tu utilises un autre outil de réunion (Teams, Google Meet)",
       "strengths": [
         "Natif Zoom : pas d'intégration à configurer pour bases",
         "Résumés et transcriptions fiables dans 30+ langues",
@@ -2769,8 +2769,8 @@
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Vous devez transformer des flux caméra ou vidéo en détections et alertes exploitables",
-      "avoid_if": "Vous cherchez un chatbot ou un générateur d'images plutôt qu'une application de vision",
+      "keep_if": "Tu dois transformer des flux caméra ou vidéo en détections et alertes exploitables",
+      "avoid_if": "Tu cherches un chatbot ou un générateur d'images plutôt qu'une application de vision",
       "strengths": [
         "Un forfait gratuit donne accès à la création et à l'exécution d'agents sans carte bancaire",
         "Consignes en langage naturel et modèles de départ pour réduire le travail initial annoncé par l'éditeur",
@@ -2814,8 +2814,8 @@
     "description_en": "Search company documents and email with an AI assistant that cites its sources.",
     "price_verified_on": "2026-11-10",
     "verdict_fr": {
-      "keep_if": "Vos équipes cherchent régulièrement dans plusieurs espaces documentaires",
-      "avoid_if": "Vos besoins se limitent à quelques dossiers bien classés",
+      "keep_if": "Tes équipes cherchent régulièrement dans plusieurs espaces documentaires",
+      "avoid_if": "Tes besoins se limitent à quelques dossiers bien classés",
       "strengths": [
         "Les réponses renvoient aux documents utilisés",
         "La recherche peut couvrir plusieurs outils déjà en place",
@@ -2839,6 +2839,147 @@
         "Access controls and source selection require initial setup",
         "Advanced requirements are priced on request",
         "Answers about sensitive records require review"
+      ]
+    }
+  },
+  {
+    "name": "Automater Lite",
+    "slug": "automater-lite",
+    "url_fr": "https://tooltrim.com/fr/tool/automater-lite",
+    "url_en": "https://tooltrim.com/en/tool/automater-lite",
+    "website": "https://automater.ai/",
+    "category": "ai-general",
+    "pricing": {
+      "free": "Panneau local et historique des sessions prises en charge.",
+      "paid": "Lite est gratuit ; l’option Automater Pro est affichée à 50 $US/an."
+    },
+    "description_fr": "Un panneau local pour retrouver tes sessions d’assistants de code.",
+    "description_en": "A local panel to find sessions from your coding assistants.",
+    "price_verified_on": "2026-12-10",
+    "verdict_fr": {
+      "score": "3.8/5",
+      "label": "Très bon",
+      "keep_if": "Tu alternes plusieurs historiques de code assisté",
+      "avoid_if": "Un seul client natif couvre ton besoin",
+      "strengths": [
+        "Une seule vue pour retrouver des sessions de plusieurs outils",
+        "Lite est disponible sans abonnement payant",
+        "L’index local s’appuie sur les historiques des outils compatibles"
+      ],
+      "weaknesses": [
+        "Compatibilité variable selon le client de code et le système",
+        "Les historiques restent dans les clients d’origine ; l’index n’est pas un export universel",
+        "Les statistiques d’usage peuvent être désactivées selon l’éditeur"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.8/5",
+      "label": "Very good",
+      "keep_if": "You alternate between several AI coding histories",
+      "avoid_if": "One native client already meets your needs",
+      "strengths": [
+        "One view for finding sessions across tools",
+        "Lite is available without a paid subscription",
+        "The local index uses history from supported tools"
+      ],
+      "weaknesses": [
+        "Coverage varies by coding client and platform",
+        "Original clients retain their history; the index is not a universal export",
+        "The publisher says usage reporting can be switched off"
+      ]
+    }
+  },
+  {
+    "name": "videos.social",
+    "slug": "videos-social",
+    "url_fr": "https://tooltrim.com/fr/tool/videos-social",
+    "url_en": "https://tooltrim.com/en/tool/videos-social",
+    "website": "https://videos.social/",
+    "category": "ai-general",
+    "pricing": {
+      "free": "Premier export offert ; brouillons, retouches et aperçus gratuits.",
+      "paid": "Packs sans abonnement : 10 $/10 exports, 27 $/30, 80 $/100. Chaque ratio exporté séparément consomme un crédit."
+    },
+    "description_fr": "Transformer tes articles en vidéos narrées, scène par scène.",
+    "description_en": "Turn articles into narrated videos you can revise scene by scene.",
+    "price_verified_on": "2026-12-25",
+    "verdict_fr": {
+      "score": "3.4/5",
+      "label": "Bon",
+      "keep_if": "Tu déclines des articles existants et veux corriger le brouillon avant export",
+      "avoid_if": "Tu dois monter des rushes ou livrer un projet éditable au client",
+      "strengths": [
+        "Révision ciblée du texte et des scènes",
+        "Prévisualisation avant de dépenser des crédits",
+        "Formats paysage et portrait"
+      ],
+      "weaknesses": [
+        "Pas de présentateur filmé ou d’avatar parlant",
+        "Un nouvel export consomme un crédit",
+        "Transfert d’un projet source non confirmé"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.4/5",
+      "label": "Good",
+      "keep_if": "You repurpose written content and need small edits before export",
+      "avoid_if": "You work from recorded footage or need an editable timeline handoff",
+      "strengths": [
+        "Revise individual lines and scenes",
+        "Preview before spending export credits",
+        "Landscape and portrait outputs"
+      ],
+      "weaknesses": [
+        "No talking avatar or on-camera presenter",
+        "Every separate export costs a credit",
+        "Editable project handoff is not confirmed"
+      ]
+    }
+  },
+  {
+    "name": "UnoRouter",
+    "slug": "unorouter",
+    "url_fr": "https://tooltrim.com/fr/tool/unorouter",
+    "url_en": "https://tooltrim.com/en/tool/unorouter",
+    "website": "https://unorouter.com/",
+    "category": "ai-general",
+    "pricing": {
+      "free": "Modèles gratuits avec limites variables ; chat intégré sans inscription pour certains modèles.",
+      "paid": "Lite 10 $/mois pour 15 $ de crédit ; Starter 20/40 $, Pro 50/100 $, Scale 100/200 $, Max 200/400 $. Recharge : 1 $ de crédit affiché pour 1,50 $ de paiement dans le sélecteur observé."
+    },
+    "description_fr": "Accéder à plusieurs modèles d’IA avec une API compatible OpenAI.",
+    "description_en": "Use models from different providers through an OpenAI-compatible API.",
+    "price_verified_on": "2026-12-25",
+    "verdict_fr": {
+      "score": "3.6/5",
+      "label": "Très bon",
+      "keep_if": "Tu veux tester plusieurs modèles avec un minimum de réécriture",
+      "avoid_if": "Tu as besoin d’un SLA ou d’une politique de données précisément contractualisée",
+      "strengths": [
+        "Point d’accès commun aux modèles",
+        "Clés et limites de dépense configurables",
+        "Modèles gratuits et recharge prépayée"
+      ],
+      "weaknesses": [
+        "Les limites varient selon le modèle",
+        "Crédits hebdomadaires non reportables",
+        "Règles de données propres aux fournisseurs"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.6/5",
+      "label": "Very good",
+      "keep_if": "You need to switch and compare models with minimal changes",
+      "avoid_if": "You require a contractual service or data guarantee",
+      "strengths": [
+        "One endpoint for multiple models",
+        "Configurable keys and spending limits",
+        "Free models and prepaid credits"
+      ],
+      "weaknesses": [
+        "Model-specific limits and costs",
+        "Unused weekly subscription credits expire",
+        "Provider-specific data terms"
       ]
     }
   }
