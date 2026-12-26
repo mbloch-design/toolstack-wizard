@@ -6,8 +6,8 @@
   "shortDescription": "Gérer les documents, les versions et les validations sur ton serveur ou dans le cloud.",
   "shortDescriptionEn": "Manage documents, revisions and approvals on your own server or in the cloud.",
   "description": "Gérer les documents, les versions et les validations sur ton serveur ou dans le cloud.",
-  "longDescription": "Un contrat rangé dans un dossier partagé reste un fichier. LocalDMS en fait un document suivi : versions, accès par rôle, recherche dans le contenu et étapes de validation. Les listes de données peuvent relier les documents à des informations métier, comme la date de renouvellement d'un contrat ou le statut d'un fournisseur. Chaque collaborateur intervient sur la même information avec un historique, plutôt que de multiplier les pièces jointes.\n\nL'installation sur site cible Windows, mais les utilisateurs accèdent au logiciel depuis leur navigateur. L'offre hébergée évite de gérer le serveur ; elle fait l'objet d'un devis. L'édition Community permet de commencer gratuitement en local avec dix utilisateurs simultanés. Il ne faut pas confondre ce plafond avec le nombre de comptes créés. Les licences locales payantes sont perpétuelles ; la maintenance après la première année est facultative.\n\nL'éditeur documente l'OCR multilingue, le verrouillage des révisions, la recherche plein texte et les signatures d'approbation. Il demande toutefois de confirmer la disponibilité et les limites des Data Lists selon l'édition. Avant de remplacer un système documentaire existant, vérifie aussi la restauration des sauvegardes, l'export des métadonnées et de l'historique, ainsi que l'adéquation des signatures à tes exigences. Cette appréciation repose sur les pages publiques de l'éditeur, pas sur un essai du logiciel.",
-  "longDescriptionEn": "A contract in a shared folder is still just a file. LocalDMS turns it into a managed document with revision history, role-based access, full-text search and approval steps. Data Lists can tie documents to business records, such as a contract renewal date or the status of a supplier. Colleagues can work from one tracked record instead of passing attachments around.\n\nSelf-hosted deployment runs on Windows, while staff use a web browser. Managed hosting removes responsibility for the server and is priced by quote. Community Edition is a permanent free on-premises edition for ten concurrent users. That limit counts active sessions, not registered accounts. Paid on-premises licenses are perpetual; maintenance is optional after the first year.\n\nThe vendor documents multilingual OCR, revision locking, full-text search and approval signatures. However, it asks buyers to confirm Data Lists availability and limits by edition. Before replacing an existing system, also check backup restoration, export of metadata and revision histories, and whether approval signatures meet your requirements. This review is based on the vendor's public documentation rather than hands-on testing.",
+  "longDescription": "Un contrat rangé dans un dossier partagé reste un fichier. LocalDMS en fait un document suivi : versions, accès par rôle, recherche dans le contenu et étapes de validation. Les listes de données peuvent relier les documents à des informations métier, comme la date de renouvellement d'un contrat ou le statut d'un fournisseur. Chaque collaborateur intervient sur la même information avec un historique, plutôt que de multiplier les pièces jointes.\n\nL'installation sur site peut s'effectuer sur un PC Windows compatible ou un Windows Server (2016 ou ultérieur). La base de données est intégrée, sans licence SQL supplémentaire, et les sauvegardes peuvent être programmées depuis LocalDMS. Les collaborateurs accèdent au logiciel depuis leur navigateur. L'offre hébergée évite de gérer l'infrastructure locale ; elle fait l'objet d'un devis. L'édition Community permet de commencer gratuitement en local avec dix utilisateurs simultanés, et les licences locales payantes sont perpétuelles.\n\nLes Data Lists sont incluses dans toutes les éditions, y compris Community. La documentation décrit aussi l'OCR multilingue, le verrouillage des révisions et les signatures d'approbation internes. Avant de remplacer un système documentaire existant, utilise l'édition gratuite pour éprouver la migration d'un échantillon de documents, métadonnées et pièces liées. Vérifie la récupération des versions, la restauration des sauvegardes et l'adéquation des approbations à tes exigences. Cette appréciation repose sur les pages publiques de l'éditeur, pas sur un essai du logiciel.",
+  "longDescriptionEn": "A contract in a shared folder is still just a file. LocalDMS turns it into a managed document with revision history, role-based access, full-text search and approval steps. Data Lists can tie documents to business records, such as a contract renewal date or the status of a supplier. Colleagues can work from one tracked record instead of passing attachments around.\n\nSelf-hosting can run on a supported Windows PC or Windows Server (2016 or later). The database is bundled with no separate SQL license required, and backups can be scheduled within LocalDMS. Staff access the application in a web browser. Managed hosting removes the need to run local infrastructure and is priced by quote. Community Edition is a permanent free on-premises edition for ten concurrent users; paid on-premises licenses are perpetual.\n\nData Lists are included in every edition, including Community. The documentation also describes multilingual OCR, revision locking and internal approval signatures. Before replacing an existing system, use the free edition to test migrating a sample of documents, metadata and linked files. Check revision recovery, backup restoration and whether the approval process meets your requirements. This review is based on the vendor's public documentation rather than hands-on testing.",
   "pricing": {
     "free": "Community : gratuit en local jusqu'à 10 utilisateurs simultanés, sans limite de durée.",
     "paid": "Professional : 750 $ (20 utilisateurs simultanés) ; Business : 3 000 $ (50) ; Corporate : 5 000 $ (100). Licences perpétuelles, maintenance facultative dès la deuxième année. Enterprise et SaaS hébergé sur devis."
@@ -29,8 +29,8 @@
     "usage_sensitive": true,
     "cautions": [
       "Les tarifs locaux sont des acquisitions uniques en dollars, pas des abonnements mensuels. Community : dix utilisateurs simultanés, et non dix comptes.",
-      "Maintenance facultative à partir de la deuxième année : 10 % du prix de la licence par an ; infrastructure, sauvegardes, temps d'administration et taxes non inclus dans les prix de licence.",
-      "Le SaaS est sur devis, sans grille publique. Confirmer l'accès aux Data Lists et leurs limites par édition."
+      "Maintenance facultative à partir de la deuxième année : 10 % du prix de la licence par an ; matériel, stockage de sauvegarde, temps d'administration et taxes non inclus dans les prix de licence.",
+      "Le SaaS est actuellement sur devis, sans grille publique. Les Data Lists sont incluses dans toutes les éditions locales."
     ],
     "plans": [
       {
@@ -38,7 +38,8 @@
         "displayName": "Community",
         "summary": "Dix utilisateurs simultanés ; édition locale gratuite sans limite de durée.",
         "featureHighlights": [
-          "Dix utilisateurs simultanés ; édition locale gratuite sans limite de durée."
+          "Dix utilisateurs simultanés ; édition locale gratuite sans limite de durée.",
+          "Documents, Data Lists et workflow inclus."
         ],
         "detailsSourceUrl": "https://localdms.com/pricing",
         "pricingUnit": "one_time",
@@ -168,8 +169,8 @@
     "usage_sensitive": true,
     "cautions": [
       "On-premises prices are one-off USD license purchases, not monthly subscriptions. Community covers ten concurrent users, not ten accounts.",
-      "Optional maintenance from year two is 10% of the license price per year; infrastructure, backups, administration and taxes are not captured by license prices.",
-      "Hosted SaaS is quote-based. Confirm Data Lists availability and limits by edition."
+      "Optional maintenance from year two is 10% of the license price per year; hardware, backup storage, administration time and taxes are not captured by license prices.",
+      "Hosted SaaS is currently quote-based with no public price list. Data Lists are included in every on-premises edition."
     ],
     "plans": [
       {
@@ -177,7 +178,8 @@
         "displayName": "Community",
         "summary": "Ten concurrent users; permanent free on-premises edition.",
         "featureHighlights": [
-          "Ten concurrent users; permanent free on-premises edition."
+          "Ten concurrent users; permanent free on-premises edition.",
+          "Documents, Data Lists and workflow included."
         ],
         "detailsSourceUrl": "https://localdms.com/pricing",
         "pricingUnit": "one_time",
@@ -300,25 +302,27 @@
     "Documents versionnés, recherche plein texte et OCR dans une même interface.",
     "En local, licence gratuite pérenne pour une petite équipe ; licences payantes sans renouvellement obligatoire.",
     "Approbations, droits d'accès et journal d'activité pour les documents sensibles.",
-    "Hébergement au choix, sur serveur Windows ou géré par l'éditeur."
+    "Installation sur PC ou serveur Windows, base intégrée et sauvegardes programmables ; option cloud gérée disponible.",
+    "Data Lists incluses dans toutes les éditions, même Community."
   ],
   "prosEn": [
     "Version-controlled documents with full-text search and OCR.",
     "Permanent free on-premises edition for small teams; paid perpetual licenses without mandatory renewal.",
     "Approval workflows, access controls and activity logs for sensitive documents.",
-    "Choice of self-hosted Windows deployment or managed hosting."
+    "Windows PC or server deployment with bundled database and scheduled backups; managed cloud option available.",
+    "Data Lists included in every edition, even Community."
   ],
   "cons": [
-    "L'installation locale suppose une infrastructure Windows et la responsabilité des sauvegardes.",
+    "L'auto-hébergement nécessite toujours une machine Windows compatible et le suivi de son infrastructure, même si les sauvegardes sont intégrées.",
     "Tarif hébergé sur devis ; difficile de comparer immédiatement le coût total.",
-    "Disponibilité et limites des Data Lists à confirmer par édition.",
-    "Migration des historiques, métadonnées et pièces liées à éprouver avant engagement."
+    "Les signatures sont des validations internes de documents, pas un service de signature contractuelle avec des contreparties.",
+    "Avant une migration complète, vérifier les historiques, métadonnées et documents liés dans l'édition Community gratuite."
   ],
   "consEn": [
-    "Self-hosting requires Windows infrastructure and responsibility for backups.",
+    "Self-hosting still needs a supported Windows machine and oversight of its infrastructure, despite built-in backups.",
     "Hosted pricing is quote-based, making total cost harder to compare upfront.",
-    "Data Lists availability and limits must be confirmed by edition.",
-    "Test migration of histories, metadata and linked documents before committing."
+    "Approval signatures are for internal document sign-off, not a counterparty contract e-signature service.",
+    "Before a full migration, validate histories, metadata and linked documents in the free Community Edition."
   ],
   "useCases": [
     "Retrouver la version validée d'un contrat et son échéance dans un registre.",
@@ -346,9 +350,9 @@
     ],
     "avoidIf": [
       "Tu veux seulement synchroniser des fichiers depuis un appareil mobile.",
-      "Tu n'as ni infrastructure Windows ni budget pour un hébergement géré."
+      "Tu ne souhaites utiliser aucune machine Windows pour l'auto-hébergement et tu n'as pas de budget pour l'offre SaaS."
     ],
-    "threshold": "Fais circuler un vrai contrat, vérifie les permissions par rôle et tente de récupérer une ancienne version avant de migrer tout ton stock."
+    "threshold": "Teste gratuitement un vrai contrat dans Community : vérifie les permissions par rôle, les documents liés, la reprise des métadonnées et la récupération d'une ancienne version avant de migrer tout ton stock."
   },
   "verdictEn": {
     "keepIf": [
@@ -356,9 +360,9 @@
     ],
     "avoidIf": [
       "You only need mobile file sync.",
-      "You lack Windows infrastructure and budget for managed hosting."
+      "You do not want to run a Windows machine for self-hosting and have no budget for managed SaaS."
     ],
-    "threshold": "Run one real contract through approval, check permissions by role and retrieve an older revision before migrating the rest."
+    "threshold": "Test one real contract in the free Community Edition: check role permissions, linked documents, metadata migration and retrieval of an older revision before migrating the rest."
   },
   "alternatives": [
     "sharepoint",
@@ -380,17 +384,17 @@
     "lastActivityVerifiedOn": null,
     "evidence": {
       "valeurAjoutee": "Gestion documentaire, registre et approbations dans le même outil. https://localdms.com/features",
-      "simplicite": "Accès navigateur et base intégrée, mais installation et administration Windows pour un déploiement local. https://localdms.com/pricing",
+      "simplicite": "Accès navigateur, base intégrée et sauvegardes automatiques programmables ; l'auto-hébergement nécessite une machine Windows. Installation non testée. https://localdms.com/pricing",
       "utilisation": "Usages de gestion de contrats et documents ; interface et déploiement non testés. https://localdms.com/features",
-      "puissance": "OCR, révisions, permissions et approbations documentés, Data Lists à confirmer selon édition. https://localdms.com/features",
-      "reversibilite": "Export CSV des listes et hébergement local, migration SaaS/local annoncée ; export exhaustif de l'historique non démontré. https://localdms.com/pricing-saas"
+      "puissance": "OCR, révisions, permissions et approbations documentés ; Data Lists incluses dans toutes les éditions. https://localdms.com/pricing",
+      "reversibilite": "Export CSV des listes, édition Community gratuite pour tester la migration et option de migration SaaS/local documentée ; export exhaustif des historiques non démontré. https://localdms.com/features https://localdms.com/pricing-saas"
     },
     "evidenceEn": {
       "valeurAjoutee": "Document control, business registers and approvals in one tool. https://localdms.com/features",
-      "simplicite": "Browser access and bundled database, but local deployment needs Windows installation and administration. https://localdms.com/pricing",
+      "simplicite": "Browser access, bundled database and scheduled automatic backups; self-hosting needs a Windows machine. Installation not tested. https://localdms.com/pricing",
       "utilisation": "Contract and document workflows described; interface and deployment not tested. https://localdms.com/features",
-      "puissance": "OCR, revisions, permissions and approvals documented; Data Lists depend on edition. https://localdms.com/features",
-      "reversibilite": "CSV list export and self-hosting; SaaS-to-on-prem migration claimed, full history export not demonstrated. https://localdms.com/pricing-saas"
+      "puissance": "OCR, revisions, permissions and approvals documented; Data Lists included in every edition. https://localdms.com/pricing",
+      "reversibilite": "CSV list export, free Community Edition to test migration and documented SaaS-to-on-prem migration option; full history export not demonstrated. https://localdms.com/features https://localdms.com/pricing-saas"
     }
   },
   "tagline": {
@@ -403,7 +407,7 @@
     "presentationMetaDescriptionFr": "Gérer les documents, les versions et les validations sur ton serveur ou dans le cloud.",
     "idealForFr": "Petites équipes administratives, PME avec documents sensibles, Équipes qualité et opérations",
     "prixTitleFr": "Prix de LocalDMS : {price}",
-    "prixMetaDescriptionFr": "Édition Community gratuite, licences perpétuelles sur serveur Windows et hébergement SaaS sur devis. Compare les capacités et les coûts.",
+    "prixMetaDescriptionFr": "Édition Community gratuite, licences perpétuelles sur PC ou serveur Windows et hébergement SaaS sur devis. Compare les capacités et les coûts.",
     "altTitleFr": "Alternatives à LocalDMS",
     "altMetaDescriptionFr": "Compare LocalDMS à SharePoint, Box et airSlate pour les documents et les validations.",
     "avisTitleFr": "Avis LocalDMS",
@@ -413,7 +417,7 @@
     "presentationMetaDescriptionEn": "Manage documents, revisions and approvals on your own server or in the cloud.",
     "idealForEn": "Small administrative teams, SMBs with sensitive documents, Quality and operations teams",
     "prixTitleEn": "LocalDMS pricing: {price}",
-    "prixMetaDescriptionEn": "Free on-premises Community edition, perpetual Windows server licenses and managed SaaS by quote. Compare capacities and costs.",
+    "prixMetaDescriptionEn": "Free on-premises Community edition, perpetual licenses for a Windows PC or server, and managed SaaS by quote. Compare capacities and costs.",
     "altTitleEn": "Alternatives to LocalDMS",
     "altMetaDescriptionEn": "Compare LocalDMS with SharePoint, Box and airSlate for document control and approvals.",
     "avisTitleEn": "LocalDMS review",
