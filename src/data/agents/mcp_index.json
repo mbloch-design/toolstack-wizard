@@ -512,6 +512,71 @@
     "verified_on": "2026-12-03"
   },
   {
+    "slug": "cal-com-mcp",
+    "name": "Cal.com MCP",
+    "publisher": "Cal.com",
+    "host_tool": "cal-com",
+    "host_name": "Cal.com",
+    "category": "communication",
+    "summary": {
+      "fr": "Le serveur officiel de Cal.com laisse ton assistant voir tes rendez-vous, en créer, les déplacer ou les annuler. Il règle aussi tes horaires et tes absences. Tu peux limiter les outils ouverts dans l'adresse du serveur.",
+      "en": "Cal.com's official server lets your assistant see your bookings, create, move or cancel them. It also sets your hours and time off. You can limit which tools are open in the server address."
+    },
+    "card": {
+      "fr": "Tes rendez-vous, déplacés en une phrase.",
+      "en": "Your bookings, moved in one sentence."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "unknown",
+    "kinds": [
+      "read",
+      "write",
+      "delete"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "delete"
+    ],
+    "one_click": [],
+    "clients": [
+      "claude",
+      "cursor",
+      "vscode",
+      "Grok"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "url"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "scoped_keys"
+    ],
+    "for": {
+      "fr": "Tu jongles avec plusieurs types de rendez-vous et tu en déplaces souvent.",
+      "en": "You juggle several types of booking and often move them."
+    },
+    "not_for": {
+      "fr": "Ton lien de réservation tourne seul et tu n'y touches jamais.",
+      "en": "Your booking link runs by itself and you never touch it."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 0,
+    "verified_on": "2026-12-26"
+  },
+  {
     "slug": "calendly-mcp",
     "name": "Calendly MCP server",
     "publisher": "Calendly",
@@ -2226,6 +2291,77 @@
     "verified_on": "2026-12-26"
   },
   {
+    "slug": "semrush-mcp",
+    "name": "Semrush MCP",
+    "publisher": "Semrush",
+    "host_tool": "semrush",
+    "host_name": "SEMrush",
+    "category": "analytics",
+    "summary": {
+      "fr": "Le serveur officiel de Semrush laisse ton assistant lire les mots-clés, les liens et le trafic d'un site. Il lit aussi tes projets, sans pouvoir les modifier. Chaque demande utilise des unités comprises dans certaines offres.",
+      "en": "Semrush's official server lets your assistant read a site's keywords, links and traffic. It also reads your projects, without being able to change them. Each request uses units included in some plans."
+    },
+    "card": {
+      "fr": "Le point SEO, sans dix rapports ouverts.",
+      "en": "The SEO check, without ten open reports."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth",
+      "key"
+    ],
+    "access": "read",
+    "access_checked": false,
+    "plan": "specific",
+    "kinds": [
+      "read"
+    ],
+    "capability_kinds": [
+      "read"
+    ],
+    "one_click": [
+      "claude",
+      "chatgpt"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "claude-code",
+      "cursor",
+      "vscode",
+      "Microsoft Copilot",
+      "Perplexity",
+      "Notion"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "plugin"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [],
+    "for": {
+      "fr": "Tu paies déjà Semrush et tu passes ton temps à exporter des tableaux.",
+      "en": "You already pay for Semrush and spend your time exporting tables."
+    },
+    "not_for": {
+      "fr": "Tu suis un seul petit site : Search Console suffit pour commencer.",
+      "en": "You follow one small site: Search Console is enough to start with."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 6,
+    "verified_on": "2026-12-26"
+  },
+  {
     "slug": "shine-mcp",
     "name": "Shine MCP",
     "publisher": "Shine",
@@ -2889,6 +3025,88 @@
     "skills": 22,
     "in_stacks": 12,
     "verified_on": "2026-11-16"
+  },
+  {
+    "slug": "wix-mcp",
+    "name": "Wix MCP",
+    "publisher": "Wix",
+    "host_tool": "wix",
+    "host_name": "Wix",
+    "category": "nocode-web",
+    "summary": {
+      "fr": "Le serveur officiel de Wix laisse ton assistant créer un site, le publier et agir sur tes sites existants. Il touche aussi à la boutique, aux rendez-vous et aux contenus. Commence sur un site d'essai.",
+      "en": "Wix's official server lets your assistant create a site, publish it and act on your existing sites. It also reaches the shop, bookings and content. Start on a test site."
+    },
+    "card": {
+      "fr": "Ton site Wix, modifié en discutant.",
+      "en": "Your Wix site, edited by chatting."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth",
+      "key"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "unknown",
+    "kinds": [
+      "read",
+      "write"
+    ],
+    "capability_kinds": [
+      "read",
+      "write"
+    ],
+    "one_click": [
+      "claude",
+      "chatgpt",
+      "copilot"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "Gemini",
+      "Microsoft Copilot",
+      "claude-code",
+      "cursor",
+      "Codex",
+      "vscode"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "plugin"
+      },
+      {
+        "assistant": "gemini",
+        "how": "url"
+      },
+      {
+        "assistant": "copilot",
+        "how": "plugin"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [],
+    "for": {
+      "fr": "Tu gères un site Wix et ses petites mises à jour te mangent la semaine.",
+      "en": "You run a Wix site and its small updates eat up your week."
+    },
+    "not_for": {
+      "fr": "Ton site vend tous les jours et tu n'as pas de copie pour essayer.",
+      "en": "Your site sells every day and you have no copy to try on."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 0,
+    "verified_on": "2026-12-26"
   },
   {
     "slug": "wordpress-com-mcp",

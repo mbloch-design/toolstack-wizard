@@ -1,3 +1,8 @@
+## 2026-12-26 · Référencement · Sixième lot « outils mondiaux » (branche `claude/agents-lot-2`, non poussée)
+
+- Cap donné par Michael : ToolTrim est international, la France n'est pas la priorité. Les lots suivants visent des outils connus partout, l'anglais a le même soin que le français, et aucun nouvel outil propre à la France n'est ajouté.
+- 3 fiches MCP : Semrush, Wix, Cal.com. Sources officielles lues le 26/12/2026, aucun essai des produits. Wix et Cal.com ne citent pas d'offre minimale (`plan: unknown`).
+
 ## 2026-12-26 · Référencement · Cinquième lot « réunions, schémas et MCP » (branche `claude/agents-lot-2`, non poussée)
 
 - 2 fiches outil : Fireflies et Napkin AI. 4 fiches MCP : Fireflies, Asana, Typeform, Microsoft Clarity. Sources officielles lues le 26/12/2026, aucun essai des produits.

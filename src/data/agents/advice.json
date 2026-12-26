@@ -226,6 +226,38 @@
       "scene": "buffer-draft"
     }
   },
+  "cal-com-mcp": {
+    "examples": [
+      {
+        "fr": "Quels rendez-vous ai-je demain ?",
+        "en": "Which bookings do I have tomorrow?"
+      }
+    ],
+    "for": {
+      "fr": "Tu jongles avec plusieurs types de rendez-vous et tu en déplaces souvent.",
+      "en": "You juggle several types of booking and often move them."
+    },
+    "verdict": {
+      "fr": "Tu déplaces trois rendez-vous par semaine ? Branche Cal.com avec les seuls outils de réservation. Le reste peut attendre.",
+      "en": "Do you move three bookings a week? Plug in Cal.com with only the booking tools. The rest can wait."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le client qui veut décaler",
+        "en": "The client who wants to move"
+      },
+      "ask": {
+        "fr": "Trouve trois créneaux la semaine prochaine pour l'appel avec Studio Martin. Ne déplace rien encore.",
+        "en": "Find three slots next week for the call with Studio Martin. Do not move anything yet."
+      },
+      "gain": {
+        "fr": "Une réponse claire dès le premier message.",
+        "en": "A clear answer from the first message."
+      },
+      "source": "https://cal.com/docs/mcp-server",
+      "icon": "calendar"
+    }
+  },
   "calendly-mcp": {
     "examples": [
       {
@@ -1004,6 +1036,38 @@
       "icon": "meeting"
     }
   },
+  "semrush-mcp": {
+    "examples": [
+      {
+        "fr": "Sur quels mots-clés mon site a-t-il reculé ?",
+        "en": "Which keywords has my site dropped on?"
+      }
+    ],
+    "for": {
+      "fr": "Tu paies déjà Semrush et tu passes ton temps à exporter des tableaux.",
+      "en": "You already pay for Semrush and spend your time exporting tables."
+    },
+    "verdict": {
+      "fr": "Ton offre comprend déjà des unités ? Branche Semrush et compare un concurrent. Sinon, ne change pas d'abonnement pour ça.",
+      "en": "Does your plan already include units? Plug in Semrush and compare one competitor. If not, do not change plans for this."
+    },
+    "situation": {
+      "title": {
+        "fr": "Avant un rendez-vous",
+        "en": "Before a sales meeting"
+      },
+      "ask": {
+        "fr": "Donne trois forces et trois faiblesses SEO du site de ce prospect, avec le chiffre qui les montre.",
+        "en": "Give three SEO strengths and three weaknesses of this prospect's site, with the figure behind each."
+      },
+      "gain": {
+        "fr": "Tu arrives avec des preuves, pas des impressions.",
+        "en": "You arrive with evidence, not impressions."
+      },
+      "source": "https://developer.semrush.com/api/introduction/semrush-mcp/",
+      "icon": "search"
+    }
+  },
   "shine-mcp": {
     "examples": [
       {
@@ -1295,6 +1359,38 @@
       "source": "https://developers.webflow.com/mcp/tools/data-tools",
       "icon": "post",
       "scene": "webflow-draft"
+    }
+  },
+  "wix-mcp": {
+    "examples": [
+      {
+        "fr": "Liste mes sites Wix.",
+        "en": "List my Wix sites."
+      }
+    ],
+    "for": {
+      "fr": "Tu gères un site Wix et ses petites mises à jour te mangent la semaine.",
+      "en": "You run a Wix site and its small updates eat up your week."
+    },
+    "verdict": {
+      "fr": "Tu repousses toujours la mise à jour du site ? Branche Wix et commence par un site d'essai. Le vrai viendra quand tu auras compris ses gestes.",
+      "en": "Do you keep putting off the site update? Plug in Wix and start with a test site. The real one can wait until you understand its moves."
+    },
+    "situation": {
+      "title": {
+        "fr": "La boutique à remplir",
+        "en": "The shop to fill"
+      },
+      "ask": {
+        "fr": "Ajoute ces cinq bougies en produits masqués, avec le nom, le prix et la description de ma liste.",
+        "en": "Add these five candles as hidden products, with the name, price and description from my list."
+      },
+      "gain": {
+        "fr": "Tu relis cinq produits au lieu de les saisir.",
+        "en": "You review five products instead of typing them."
+      },
+      "source": "https://claude.com/marketplace/plugins/wix-connector",
+      "icon": "shop"
     }
   },
   "wordpress-com-mcp": {
