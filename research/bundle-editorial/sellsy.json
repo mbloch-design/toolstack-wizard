@@ -3,19 +3,40 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "Sellsy — CRM & Invoicing Platform (site officiel)", "url": "https://go.sellsy.com" }
+    {
+      "label": "Sellsy — CRM & Invoicing Platform (site officiel)",
+      "url": "https://go.sellsy.com"
+    }
   ],
   "facts": {
     "what": "Plateforme française (Paris) tout-en-un combinant CRM, facturation/invoicing, gestion de projets et automatisations. Dédiée aux PME, agences et prestataires de services.",
     "what_en": "French all-in-one platform combining CRM, invoicing, project management, and automation for SMEs, agencies, and service providers.",
     "pricing_model": "Abonnement par utilisateur/mois avec options par module (Suite CRM seul, Invoicing seul, ou combined). Tarification progressive selon plan.",
-    "free_tier": { "exists": false, "detail": "Essai gratuit sur demande. Abonnement payant à partir de 35 € HT/utilisateur/mois." },
+    "free_tier": {
+      "exists": false,
+      "detail": "Essai gratuit sur demande. Abonnement payant à partir de 35 € HT/utilisateur/mois."
+    },
     "plans": [
-      { "name": "Suite CRM — Standard", "price": "35 € HT / utilisateur / mois" },
-      { "name": "Suite CRM — Evolution", "price": "59 € HT / utilisateur / mois (Popular)" },
-      { "name": "Suite CRM — Elite", "price": "95 € HT / utilisateur / mois" },
-      { "name": "Invoicing & Management — Essentials", "price": "39 € HT / utilisateur / mois" },
-      { "name": "Invoicing — Advanced", "price": "59 € HT / utilisateur / mois" }
+      {
+        "name": "Suite CRM — Standard",
+        "price": "35 € HT / utilisateur / mois"
+      },
+      {
+        "name": "Suite CRM — Evolution",
+        "price": "59 € HT / utilisateur / mois (Popular)"
+      },
+      {
+        "name": "Suite CRM — Elite",
+        "price": "95 € HT / utilisateur / mois"
+      },
+      {
+        "name": "Invoicing & Management — Essentials",
+        "price": "39 € HT / utilisateur / mois"
+      },
+      {
+        "name": "Invoicing — Advanced",
+        "price": "59 € HT / utilisateur / mois"
+      }
     ],
     "key_features": [
       "CRM complet avec pipeline de ventes et contacts.",
@@ -23,7 +44,79 @@
       "Gestion de projets et timesheets.",
       "Automatisations workflow (triggers, actions).",
       "Intégrations comptables et outils tiers."
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Sellsy — connecter Sellsy à un assistant IA",
+          "url": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot"
+        },
+        {
+          "label": "Sellsy — gérer les accès au connecteur",
+          "url": "https://help.sellsy.com/fr/articles/18972876-gerer-les-acces-au-connecteur-mcp-sellsy"
+        },
+        {
+          "label": "Sellsy — intégration Claude et offres",
+          "url": "https://go.sellsy.com/applications/claude"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Sellsy MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "specific",
+          "plan_note": "Offres Evolution et Elite, d'après la page de l'intégration Sellsy (lue le 26 décembre 2026).",
+          "plan_note_en": "Evolution and Elite plans, per Sellsy's integration page (read on 26 December 2026).",
+          "docs_url": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot"
+        }
+      ],
+      "status": "beta",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire clients, contacts, opportunités, devis, factures et catalogue",
+          "en": "Read clients, contacts, deals, quotes, invoices and catalogue"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer clients, contacts, opportunités, devis en brouillon, tâches et rendez-vous",
+          "en": "Create clients, contacts, deals, draft quotes, tasks and meetings"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "gemini",
+          "how": "url"
+        },
+        {
+          "assistant": "copilot",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "admin_controls",
+        "no_delete"
+      ]
+    }
   },
   "fr": {
     "verdict": {
@@ -55,7 +148,11 @@
       "Facturation et relance automatique clients.",
       "Gestion de projets avec timesheets par consultant."
     ],
-    "relevant_for": ["Agences web/marketing", "Cabinets de conseil", "Prestataires de services"]
+    "relevant_for": [
+      "Agences web/marketing",
+      "Cabinets de conseil",
+      "Prestataires de services"
+    ]
   },
   "en": {
     "verdict": {

@@ -3,19 +3,40 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "Typeform — Form Builder Platform (site officiel)", "url": "https://typeform.com/" }
+    {
+      "label": "Typeform — Form Builder Platform (site officiel)",
+      "url": "https://typeform.com/"
+    }
   ],
   "facts": {
     "what": "Constructeur de formulaires et sondages conversationnels permettant de créer des formulaires élégants, sondages et questionnaires sans code avec une expérience utilisateur fluide.",
     "what_en": "Conversational form and survey builder enabling creation of elegant, engaging forms and surveys without coding, with smooth UX.",
     "pricing_model": "Freemium avec plan gratuit limité (10 réponses/mois). Plans payants à partir de 39 $/mois avec plus de réponses.",
-    "free_tier": { "exists": true, "detail": "Plan gratuit : 10 réponses par mois, 1 utilisateur, 10 questions par formulaire, logique basique." },
+    "free_tier": {
+      "exists": true,
+      "detail": "Plan gratuit : 10 réponses par mois, 1 utilisateur, 10 questions par formulaire, logique basique."
+    },
     "plans": [
-      { "name": "Free", "price": "0 $ / mois, 10 réponses/mois" },
-      { "name": "Basic", "price": "39 $ / mois (39 $/mo annual), 100 réponses/mois" },
-      { "name": "Plus", "price": "79 $ / mois (56 $/mo annual), 1 000 réponses/mois" },
-      { "name": "Business", "price": "129 $ / mois (91 $/mo annual), réponses illimitées" },
-      { "name": "Enterprise", "price": "Tarification personnalisée" }
+      {
+        "name": "Free",
+        "price": "0 $ / mois, 10 réponses/mois"
+      },
+      {
+        "name": "Basic",
+        "price": "39 $ / mois (39 $/mo annual), 100 réponses/mois"
+      },
+      {
+        "name": "Plus",
+        "price": "79 $ / mois (56 $/mo annual), 1 000 réponses/mois"
+      },
+      {
+        "name": "Business",
+        "price": "129 $ / mois (91 $/mo annual), réponses illimitées"
+      },
+      {
+        "name": "Enterprise",
+        "price": "Tarification personnalisée"
+      }
     ],
     "key_features": [
       "Créateur de formulaires sans code (drag-and-drop)",
@@ -23,7 +44,69 @@
       "Logique conditionnelle et sauts de questions",
       "Intégrations (Zapier, Slack, etc.)",
       "Analytics et rapports de réponses"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Typeform — serveur MCP",
+          "url": "https://www.typeform.com/developers/mcp/"
+        },
+        {
+          "label": "Typeform — liste des outils",
+          "url": "https://www.typeform.com/developers/mcp/tools/"
+        },
+        {
+          "label": "Typeform — offres et accès",
+          "url": "https://www.typeform.com/developers/mcp/plans/"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Typeform MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docs_url": "https://www.typeform.com/developers/mcp/"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les formulaires, les réponses et les statistiques",
+          "en": "Read forms, answers and statistics"
+        },
+        {
+          "kind": "write",
+          "fr": "Construire et publier un formulaire, une page ou une automatisation",
+          "en": "Build and publish a form, a page or an automation"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer un formulaire ou une page",
+          "en": "Delete a form or a page"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
+    }
   },
   "fr": {
     "verdict": {
@@ -58,7 +141,11 @@
       "Faire un quiz ou un test interactif.",
       "Collecter des inscriptions ou du feedback utilisateur."
     ],
-    "relevant_for": ["Petites entreprises", "Freelances", "Créateurs de contenu"]
+    "relevant_for": [
+      "Petites entreprises",
+      "Freelances",
+      "Créateurs de contenu"
+    ]
   },
   "en": {
     "verdict": {

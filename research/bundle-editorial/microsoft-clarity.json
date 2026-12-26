@@ -23,7 +23,67 @@
       "Copilot IA pour insights automatiques",
       "Intégrations mobiles (iOS, Android, Flutter, React Native)",
       "Compliance GDPR et CCPA"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Microsoft — serveur MCP de Clarity",
+          "url": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server"
+        },
+        {
+          "label": "Microsoft — code du serveur",
+          "url": "https://github.com/microsoft/clarity-mcp-server"
+        },
+        {
+          "label": "Claude — extension Clarity",
+          "url": "https://claude.com/marketplace/plugins/microsoft-clarity"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Microsoft Clarity MCP",
+          "transport": "local",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docs_url": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les visites, les enregistrements et les citations par les IA",
+          "en": "Read visits, recordings and AI citations"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer ou relancer un sujet suivi dans Topic Insights",
+          "en": "Create or rerun a tracked topic in Topic Insights"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer un sujet suivi",
+          "en": "Delete a tracked topic"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "local"
+        },
+        {
+          "assistant": "other",
+          "how": "local"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation"
+      ]
+    }
   },
   "fr": {
     "verdict": {

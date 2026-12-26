@@ -3,18 +3,36 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "Cal.com — logiciel de planification (site officiel)", "url": "https://cal.com" }
+    {
+      "label": "Cal.com — logiciel de planification (site officiel)",
+      "url": "https://cal.com"
+    }
   ],
   "facts": {
     "what": "Logiciel de planification de rendez-vous entièrement personnalisable et open-source pour individus, entreprises et développeurs, avec synchronisation calendaire, détection de fuseau horaire et appels vidéo intégrés.",
     "what_en": "Fully customizable, open-source appointment scheduling software for individuals, businesses, and developers, featuring calendar sync, timezone detection, and integrated video calls.",
     "pricing_model": "Plan gratuit illimité, puis abonnements mensuels pour équipes et entreprises.",
-    "free_tier": { "exists": true, "detail": "Plan gratuit complet avec types d'événements illimités, synchronisation, automatisation et intégrations Stripe et Cal Video." },
+    "free_tier": {
+      "exists": true,
+      "detail": "Plan gratuit complet avec types d'événements illimités, synchronisation, automatisation et intégrations Stripe et Cal Video."
+    },
     "plans": [
-      { "name": "Gratuit", "price": "Gratuit (complet)" },
-      { "name": "Teams", "price": "16 $/utilisateur/mois" },
-      { "name": "Organizations", "price": "37 $/utilisateur/mois" },
-      { "name": "Enterprise", "price": "Tarification personnalisée" }
+      {
+        "name": "Gratuit",
+        "price": "Gratuit (complet)"
+      },
+      {
+        "name": "Teams",
+        "price": "16 $/utilisateur/mois"
+      },
+      {
+        "name": "Organizations",
+        "price": "37 $/utilisateur/mois"
+      },
+      {
+        "name": "Enterprise",
+        "price": "Tarification personnalisée"
+      }
     ],
     "key_features": [
       "Open-source et hébergeable",
@@ -22,7 +40,59 @@
       "Détection automatique des fuseaux horaires",
       "Appels vidéo natifs (Cal Video)",
       "Automatisation des flux de travail et paiements Stripe"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Cal.com — serveur MCP",
+          "url": "https://cal.com/docs/mcp-server"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Cal.com MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "unknown",
+          "docs_url": "https://cal.com/docs/mcp-server"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire tes rendez-vous, tes horaires et tes contacts",
+          "en": "Read your bookings, hours and contacts"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer, déplacer et annuler un rendez-vous ; noter une absence",
+          "en": "Create, move and cancel a booking; set time off"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer un type de rendez-vous ou un horaire",
+          "en": "Delete an event type or a schedule"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "scoped_keys"
+      ]
+    }
   },
   "fr": {
     "verdict": {
@@ -55,7 +125,11 @@
       "Planifier des rendez-vous clients avec vidéo intégrée.",
       "Orchestrer des calendriers d'équipe complexes et flux automatisés."
     ],
-    "relevant_for": ["Freelances", "Petites équipes", "Développeurs/startups"]
+    "relevant_for": [
+      "Freelances",
+      "Petites équipes",
+      "Développeurs/startups"
+    ]
   },
   "en": {
     "verdict": {

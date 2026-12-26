@@ -3,18 +3,36 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "Mailchimp (site officiel)", "url": "https://mailchimp.com" }
+    {
+      "label": "Mailchimp (site officiel)",
+      "url": "https://mailchimp.com"
+    }
   ],
   "facts": {
     "what": "Plateforme email marketing et CRM pour SMB (Intuit-owned), avec automations \"Flows\", AI subject line generator, et rebranding 2025 vers marketing platform complète.",
     "what_en": "Email marketing and CRM platform for SMBs (Intuit-owned) with visual \"Flows\" automation, AI subject line generator, and 2025 rebrand toward complete marketing platform.",
     "pricing_model": "Plan gratuit limité + abonnements par nombre de contacts",
-    "free_tier": { "exists": true, "detail": "Plan gratuit réduit (2024-2025) : contacts et envois limités ; upgrade pour features avancées" },
+    "free_tier": {
+      "exists": true,
+      "detail": "Plan gratuit réduit (2024-2025) : contacts et envois limités ; upgrade pour features avancées"
+    },
     "plans": [
-      { "name": "Free", "price": "Gratuit (contacts/sends limités)" },
-      { "name": "Essentials", "price": "Montants sur la page officielle" },
-      { "name": "Standard", "price": "Montants sur la page officielle" },
-      { "name": "Premium", "price": "Montants sur la page officielle" }
+      {
+        "name": "Free",
+        "price": "Gratuit (contacts/sends limités)"
+      },
+      {
+        "name": "Essentials",
+        "price": "Montants sur la page officielle"
+      },
+      {
+        "name": "Standard",
+        "price": "Montants sur la page officielle"
+      },
+      {
+        "name": "Premium",
+        "price": "Montants sur la page officielle"
+      }
     ],
     "key_features": [
       "Email marketing avec AI subject line generator.",
@@ -24,7 +42,84 @@
       "E-commerce automations et abandoned cart.",
       "AI predictive analytics et segmentation.",
       "Planning automation par 11+ millions users."
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Mailchimp — présentation du serveur MCP",
+          "url": "https://mailchimp.com/developer/mcp/"
+        },
+        {
+          "label": "Mailchimp — premiers pas",
+          "url": "https://mailchimp.com/developer/mcp/guides/getting-started"
+        },
+        {
+          "label": "Mailchimp — connexion",
+          "url": "https://mailchimp.com/developer/mcp/guides/connect"
+        },
+        {
+          "label": "Mailchimp — autorisations",
+          "url": "https://mailchimp.com/developer/mcp/guides/permissions"
+        },
+        {
+          "label": "Mailchimp — outils",
+          "url": "https://mailchimp.com/developer/mcp/available-tools/core-catalog"
+        },
+        {
+          "label": "Annuaire de Claude — Intuit Mailchimp",
+          "url": "https://claude.com/marketplace/plugins/intuit-mailchimp"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Mailchimp MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docs_url": "https://mailchimp.com/developer/mcp/"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire campagnes, rapports, audiences, segments et ventes",
+          "en": "Read campaigns, reports, audiences, segments and sales"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer segments, brouillons de campagne et modèles",
+          "en": "Create segments, campaign drafts and templates"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer un test et programmer une campagne, après confirmation",
+          "en": "Send a test and schedule a campaign, after confirmation"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "scoped_keys"
+      ]
+    }
   },
   "fr": {
     "verdict": {

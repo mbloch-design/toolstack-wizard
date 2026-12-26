@@ -1,3 +1,8 @@
+## 2026-12-26 · Référencement · Les fiches outil mènent à leur fiche MCP (branche `claude/agents-lot-2`, non poussée)
+
+- 26 outils avaient une fiche MCP sans que leur fiche outil y mène. Leur bloc `facts.agent` est ajouté dans `research/bundle-editorial/`, avec les faits déjà sourcés de la fiche MCP.
+- Un test refuse maintenant une fiche MCP dont la fiche outil n'a pas ce bloc (`scripts/lib/agent-access.test.mjs`).
+
 ## 2026-12-26 · Référencement · Sixième lot « outils mondiaux » (branche `claude/agents-lot-2`, non poussée)
 
 - Cap donné par Michael : ToolTrim est international, la France n'est pas la priorité. Les lots suivants visent des outils connus partout, l'anglais a le même soin que le français, et aucun nouvel outil propre à la France n'est ajouté.

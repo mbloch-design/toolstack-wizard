@@ -40,7 +40,77 @@
       "Intégrations email et calendrier",
       "Automatisation des tâches de vente",
       "Assistants alimentés par l'IA pour l'enrichissement des contacts"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-03",
+      "sources": [
+        {
+          "label": "Pipedrive — page du serveur MCP et questions fréquentes",
+          "url": "https://www.pipedrive.com/en/features/mcp-server"
+        },
+        {
+          "label": "Pipedrive — lancement du serveur MCP (30/06/2026)",
+          "url": "https://www.pipedrive.com/en/newsroom/pipedrive-launches-native-mcp-server-bringing-crm-workflows-directly-into-ai-assistants"
+        },
+        {
+          "label": "Pipedrive — connecteur dans la bibliothèque de Claude (18/08/2026)",
+          "url": "https://www.pipedrive.com/en/newsroom/pipedrive-mcp-connector-is-now-available-in-claudes-official-marketplace"
+        },
+        {
+          "label": "Aide Pipedrive — le serveur MCP natif",
+          "url": "https://support.pipedrive.com/en/article/mcp"
+        },
+        {
+          "label": "Aide Pipedrive — la liste des outils MCP",
+          "url": "https://support.pipedrive.com/en/article/mcp-tools"
+        },
+        {
+          "label": "Aide Pipedrive — MCP pour Claude",
+          "url": "https://support.pipedrive.com/en/article/mcp-claude"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Pipedrive MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "plan_note": "Tous les forfaits Pipedrive. L'usage dépend d'un quota de jetons inclus dans ton forfait ; des jetons supplémentaires s'achètent.",
+          "plan_note_en": "Every Pipedrive plan. Usage depends on a token quota included in your plan; extra tokens can be bought.",
+          "docs_url": "https://www.pipedrive.com/en/features/mcp-server"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Chercher et lire opportunités, contacts, entreprises, leads et activités",
+          "en": "Search and read deals, contacts, organizations, leads and activities"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et mettre à jour opportunités, contacts, leads et activités ; ajouter des notes ; convertir un lead",
+          "en": "Create and update deals, contacts, leads and activities; add notes; convert a lead"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ]
+    }
   },
   "fr": {
     "verdict": {

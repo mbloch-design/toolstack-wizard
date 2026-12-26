@@ -3908,6 +3908,14 @@
       "reasonEn": "ClickUp bundles tasks, docs, chat, and automations into one tool. For comparable functional coverage, ClickUp Business ($12/month/user, annual) costs roughly half as much as Asana Advanced ($24.99/month/user).",
       "performanceGain": "ClickUp Business (12$/mois/utilisateur) couvre l'essentiel d'Asana Advanced (24,99$/mois/utilisateur) pour environ moitié moins cher, avec docs et chat en plus.",
       "performanceGainEn": "ClickUp Business ($12/month/user) covers most of what Asana Advanced ($24.99/month/user) offers for roughly half the price, with docs and chat included."
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
     }
   },
   {
@@ -4903,7 +4911,15 @@
       "pennylane",
       "sellsy",
       "tiime"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "babylon-js",
@@ -6487,7 +6503,15 @@
       "kit",
       "mailerlite",
       "activecampaign"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-03"
+    }
   },
   {
     "id": "bricks",
@@ -7146,7 +7170,15 @@
       "calendly",
       "zcal"
     ],
-    "freeAlternative": "cal-com"
+    "freeAlternative": "cal-com",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "calendly",
@@ -16637,6 +16669,14 @@
       "reason": "Plus structurant pour les sites complexes et les CMS avancés.",
       "saving": 0,
       "performanceGain": "CMS avancé, contrôle technique fin, meilleur pour les sites content-heavy"
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
     }
   },
   {
@@ -18856,7 +18896,15 @@
       "Équipes distribuées",
       "Organisations Google"
     ],
-    "prescription_quality": "question"
+    "prescription_quality": "question",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-03"
+    }
   },
   {
     "id": "gorgias",
@@ -26602,7 +26650,15 @@
       "mailerlite",
       "activecampaign"
     ],
-    "freeAlternative": "Brevo"
+    "freeAlternative": "Brevo",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "mailerlite",
@@ -26644,7 +26700,15 @@
       "kit",
       "brevo",
       "beehiiv"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "mailgun",
@@ -28007,7 +28071,15 @@
       "Agences",
       "Créateurs multi-réseaux"
     ],
-    "prescription_quality": "silence"
+    "prescription_quality": "silence",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "microsoft-365",
@@ -28171,7 +28243,15 @@
     "prescription_quality": "ferme",
     "personas": [
       "marc"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "local"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "microsoft-defender",
@@ -29607,7 +29687,15 @@
     "alternatives": [
       "zapier",
       "make"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "namecheap",
@@ -32947,7 +33035,15 @@
       "shine",
       "qonto",
       "freshbooks"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read",
+      "verifiedOn": "2026-12-03"
+    }
   },
   {
     "id": "pennylane-ai-selon-dispo",
@@ -33754,7 +33850,15 @@
     "alternatives": [
       "hubspot",
       "salesforce"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-03"
+    }
   },
   {
     "id": "pipelinepro",
@@ -36373,7 +36477,15 @@
     ],
     "alternatives": [
       "shine"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-03"
+    }
   },
   {
     "id": "quadient",
@@ -40904,7 +41016,15 @@
       "hubspot",
       "pipedrive"
     ],
-    "freeAlternative": "indy"
+    "freeAlternative": "indy",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "semgrep",
@@ -40998,7 +41118,15 @@
       "similarweb",
       "ahrefs",
       "screaming-frog"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "sendible",
@@ -41452,7 +41580,15 @@
       "qonto",
       "indy",
       "pennylane"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "shipstation",
@@ -46696,7 +46832,15 @@
       "Gestionnaires de projets simples"
     ],
     "prescription_quality": "question",
-    "freeAlternative": "todoist"
+    "freeAlternative": "todoist",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "toggl",
@@ -47403,7 +47547,15 @@
       "asana",
       "jira"
     ],
-    "freeAlternative": "Notion"
+    "freeAlternative": "Notion",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "tremor",
@@ -48004,7 +48156,15 @@
       "jotform",
       "tally",
       "fillout"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "typefully",
@@ -50474,7 +50634,15 @@
       "wordpress-com",
       "woocommerce",
       "bubble"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "wized",
@@ -50777,7 +50945,15 @@
       "wix",
       "webflow",
       "cargo-site"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "workable",
@@ -62459,7 +62635,15 @@
       "indy",
       "tiime",
       "shine"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "mistral-vibe",
@@ -62579,7 +62763,15 @@
       "chatgpt",
       "claude",
       "mistral-vibe"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "claude-code",
@@ -62753,7 +62945,15 @@
       "remove-bg",
       "canva",
       "adobe-express"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "fireflies",
@@ -62811,7 +63011,15 @@
       "fathom",
       "granola",
       "otter-ai"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "napkin",

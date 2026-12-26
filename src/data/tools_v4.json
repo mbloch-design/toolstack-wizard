@@ -20128,6 +20128,71 @@
       "dossier": "research/dossiers/asana.json",
       "researchedOn": "2026-09-25",
       "sources": 1
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Asana — utiliser le serveur MCP",
+          "url": "https://developers.asana.com/docs/using-asanas-mcp-server"
+        },
+        {
+          "label": "Asana — liste des outils",
+          "url": "https://developers.asana.com/docs/mcp-tools-reference"
+        },
+        {
+          "label": "Claude — connecteur Asana",
+          "url": "https://claude.com/marketplace/plugins/asana-connector"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Asana MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "unknown",
+          "docsUrl": "https://developers.asana.com/docs/using-asanas-mcp-server",
+          "mcpSlug": "asana-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les tâches, les projets, les portefeuilles et les commentaires",
+          "en": "Read tasks, projects, portfolios and comments"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et modifier des tâches, publier un point d'avancement",
+          "en": "Create and edit tasks, post a status update"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer une tâche et ses sous-tâches",
+          "en": "Delete a task and its subtasks"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "admin_controls"
+      ]
     }
   },
   {
@@ -24812,6 +24877,87 @@
     "research": {
       "researchedOn": "2026-12-26",
       "sources": 7
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Axonaut — serveur MCP",
+          "url": "https://axonaut.com/fonctionnalites/api/mcp"
+        },
+        {
+          "label": "Axonaut — documentation du MCP",
+          "url": "https://docs.mcp.axonaut.com/fr/"
+        },
+        {
+          "label": "Axonaut — catalogue des outils",
+          "url": "https://docs.mcp.axonaut.com/fr/clients/catalogue-outils/"
+        },
+        {
+          "label": "Axonaut — tutoriel Claude",
+          "url": "https://axonaut.com/aide/connectez-axonaut/connecter-axonaut-et-claude-tutoriel-mcp"
+        },
+        {
+          "label": "Axonaut — page tarifs",
+          "url": "https://axonaut.com/tarifs"
+        },
+        {
+          "label": "OpenAI — serveurs MCP personnalisés dans ChatGPT",
+          "url": "https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Axonaut MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "planNote": "Inclus dans l'abonnement, d'après la page tarifs d'Axonaut (lue le 26 décembre 2026).",
+          "planNoteEn": "Included in the subscription, per Axonaut's pricing page (read on 26 December 2026).",
+          "docsUrl": "https://docs.mcp.axonaut.com/fr/",
+          "mcpSlug": "axonaut-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire clients, devis, factures, dépenses, projets, temps passés et tickets",
+          "en": "Read clients, quotes, invoices, expenses, projects, time and tickets"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer devis, factures, dépenses et tâches ; noter un paiement reçu",
+          "en": "Create quotes, invoices, expenses and tasks; record a payment received"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer un e-mail préparé dans Axonaut ; programmer des factures récurrentes envoyées seules",
+          "en": "Send an email prepared in Axonaut; schedule recurring invoices that send themselves"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "no_delete"
+      ]
     }
   },
   {
@@ -33191,6 +33337,69 @@
     "descriptionEn": "Brevo fits a small business combining email campaigns, transactional messages and automation. Free allows 300 emails per day, which is a constraint when a newsletter needs to reach thousands of readers at once.\n\nPaid tiers combine sending volume and stored contacts. Include the SMS, WhatsApp and sales options you need. Compare Kit for a creator-led newsletter and launches; Brevo is more directly relevant when transactional messaging and multiple channels are central.",
     "research": {
       "researchedOn": "2026-10-19"
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-03",
+      "sources": [
+        {
+          "label": "Brevo Developers — Brevo MCP",
+          "url": "https://developers.brevo.com/docs/mcp-protocol"
+        },
+        {
+          "label": "Brevo Developers — connecter ton assistant",
+          "url": "https://developers.brevo.com/docs/integration-guide"
+        },
+        {
+          "label": "Brevo Developers — Brevo skills",
+          "url": "https://developers.brevo.com/docs/brevo-skills"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Brevo MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "unknown",
+          "docsUrl": "https://developers.brevo.com/docs/mcp-protocol",
+          "mcpSlug": "brevo-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire contacts, listes, campagnes, statistiques de campagne, offres, entreprises et notes",
+          "en": "Read contacts, lists, campaigns, campaign statistics, deals, companies and notes"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et gérer contacts, listes, campagnes e-mail, modèles, offres, tâches et notes",
+          "en": "Create and manage contacts, lists, email campaigns, templates, deals, tasks and notes"
+        },
+        {
+          "kind": "send",
+          "fr": "Créer et envoyer des campagnes SMS et WhatsApp",
+          "en": "Create and send SMS and WhatsApp campaigns"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ]
     }
   },
   {
@@ -36825,6 +37034,59 @@
       "dossier": "research/dossiers/cal-com.json",
       "researchedOn": "2026-10-07",
       "sources": 1
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Cal.com — serveur MCP",
+          "url": "https://cal.com/docs/mcp-server"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Cal.com MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "unknown",
+          "docsUrl": "https://cal.com/docs/mcp-server",
+          "mcpSlug": "cal-com-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire tes rendez-vous, tes horaires et tes contacts",
+          "en": "Read your bookings, hours and contacts"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer, déplacer et annuler un rendez-vous ; noter une absence",
+          "en": "Create, move and cancel a booking; set time off"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer un type de rendez-vous ou un horaire",
+          "en": "Delete an event type or a schedule"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "scoped_keys"
+      ]
     }
   },
   {
@@ -84519,6 +84781,71 @@
       "dossier": "research/dossiers/framer.json",
       "researchedOn": "2026-09-25",
       "sources": 1
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Framer — premiers pas avec le MCP",
+          "url": "https://www.framer.com/help/articles/getting-started-with-framer-mcp/"
+        },
+        {
+          "label": "Framer — ce que permet le MCP",
+          "url": "https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/"
+        },
+        {
+          "label": "Framer — page du MCP",
+          "url": "https://www.framer.com/mcp/"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Framer MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "planNote": "L'aide de Framer ne cite aucune offre obligatoire (lue le 26 décembre 2026).",
+          "planNoteEn": "Framer's help names no required plan (read on 26 December 2026).",
+          "docsUrl": "https://www.framer.com/help/articles/getting-started-with-framer-mcp/",
+          "mcpSlug": "framer-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire pages, contenus du CMS et réglages SEO",
+          "en": "Read pages, CMS content and SEO settings"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et modifier pages, mises en page et contenus",
+          "en": "Create and edit pages, layouts and content"
+        },
+        {
+          "kind": "send",
+          "fr": "Publier le site, si tu le demandes",
+          "en": "Publish the site, if you ask"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
     }
   },
   {
@@ -95832,7 +96159,85 @@
     "personas": [],
     "force_silence": false,
     "ogImageUrl": "https://workspace.google.com/favicon.ico",
-    "galleryImages": []
+    "galleryImages": [],
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-03",
+      "sources": [
+        {
+          "label": "Aide Claude — connecteurs Google Workspace",
+          "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+        },
+        {
+          "label": "Google for Developers — configurer les serveurs MCP de Workspace",
+          "url": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+        },
+        {
+          "label": "Google for Developers — tous les outils des serveurs MCP",
+          "url": "https://developers.google.com/workspace/guides/mcp-server-tools"
+        },
+        {
+          "label": "Google for Developers — approbations de l'utilisateur",
+          "url": "https://developers.google.com/workspace/guides/mcp-elicitation"
+        },
+        {
+          "label": "Google for Developers — quotas et tarification",
+          "url": "https://developers.google.com/workspace/guides/quota-pricing"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Google Workspace MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "planNote": "Les connecteurs Gmail, Agenda et Drive sont ouverts à tous les utilisateurs de Claude. En Team ou Enterprise, un propriétaire doit d'abord les activer.",
+          "planNoteEn": "The Gmail, Calendar and Drive connectors are open to all Claude users. On Team or Enterprise, an owner must turn them on first.",
+          "docsUrl": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+          "mcpSlug": "google-workspace-mcp"
+        }
+      ],
+      "status": "ga",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Chercher et lire mails, fichiers Drive, événements d'agenda et disponibilités",
+          "en": "Search and read emails, Drive files, calendar events and availability"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer des brouillons, étiqueter, importer des fichiers, créer et modifier des événements",
+          "en": "Create drafts, label, upload files, create and edit events"
+        },
+        {
+          "kind": "delete",
+          "fr": "Mettre mails et fichiers à la corbeille, supprimer un événement d'agenda",
+          "en": "Move emails and files to the trash, delete a calendar event"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer un e-mail immédiatement depuis ton Gmail",
+          "en": "Send an email right away from your Gmail"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "admin_controls"
+      ]
+    }
   },
   {
     "id": "gorgias",
@@ -135013,6 +135418,84 @@
       "dossier": "research/dossiers/mailchimp.json",
       "researchedOn": "2026-09-25",
       "sources": 1
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Mailchimp — présentation du serveur MCP",
+          "url": "https://mailchimp.com/developer/mcp/"
+        },
+        {
+          "label": "Mailchimp — premiers pas",
+          "url": "https://mailchimp.com/developer/mcp/guides/getting-started"
+        },
+        {
+          "label": "Mailchimp — connexion",
+          "url": "https://mailchimp.com/developer/mcp/guides/connect"
+        },
+        {
+          "label": "Mailchimp — autorisations",
+          "url": "https://mailchimp.com/developer/mcp/guides/permissions"
+        },
+        {
+          "label": "Mailchimp — outils",
+          "url": "https://mailchimp.com/developer/mcp/available-tools/core-catalog"
+        },
+        {
+          "label": "Annuaire de Claude — Intuit Mailchimp",
+          "url": "https://claude.com/marketplace/plugins/intuit-mailchimp"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Mailchimp MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docsUrl": "https://mailchimp.com/developer/mcp/",
+          "mcpSlug": "mailchimp-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire campagnes, rapports, audiences, segments et ventes",
+          "en": "Read campaigns, reports, audiences, segments and sales"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer segments, brouillons de campagne et modèles",
+          "en": "Create segments, campaign drafts and templates"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer un test et programmer une campagne, après confirmation",
+          "en": "Send a test and schedule a campaign, after confirmation"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "scoped_keys"
+      ]
     }
   },
   {
@@ -135219,6 +135702,72 @@
           "observedOn": "2026-10-19"
         }
       ]
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "MailerLite — serveur MCP",
+          "url": "https://developers.mailerlite.com/mcp"
+        },
+        {
+          "label": "MailerLite — exemples de demandes",
+          "url": "https://developers.mailerlite.com/mcp/examples"
+        }
+      ],
+      "servers": [
+        {
+          "name": "MailerLite MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "planNote": "La documentation ne cite aucune offre obligatoire (lue le 26 décembre 2026).",
+          "planNoteEn": "The documentation names no required plan (read on 26 December 2026).",
+          "docsUrl": "https://developers.mailerlite.com/mcp",
+          "mcpSlug": "mailerlite-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire campagnes, abonnés, clics et ventes",
+          "en": "Read campaigns, subscribers, clicks and sales"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer campagnes, groupes, formulaires et automatisations",
+          "en": "Create campaigns, groups, forms and automations"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer une campagne, un groupe ou un abonné",
+          "en": "Delete a campaign, a group or a subscriber"
+        },
+        {
+          "kind": "send",
+          "fr": "Programmer une campagne, activer une automatisation",
+          "en": "Schedule a campaign, turn on an automation"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
     }
   },
   {
@@ -141769,7 +142318,79 @@
     "substitution_cluster_v2": "social-media-scheduler",
     "decision_policy_v3": null,
     "force_silence": false,
-    "ogImageUrl": "https://metricool.com/wp-content/uploads/home-image-1.png"
+    "ogImageUrl": "https://metricool.com/wp-content/uploads/home-image-1.png",
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Metricool — connecter le serveur",
+          "url": "https://help.metricool.com/how-to-connect-metricools-mcp-eqp9h"
+        },
+        {
+          "label": "Metricool — utiliser Claude",
+          "url": "https://help.metricool.com/fr/comment-connecter-le-mcp-de-metricool-a-claude-0l84v"
+        },
+        {
+          "label": "Metricool — utiliser ChatGPT",
+          "url": "https://help.metricool.com/how-to-connect-metricools-mcp-with-chatgpt-0lrl3"
+        },
+        {
+          "label": "Metricool — limites et offres",
+          "url": "https://help.metricool.com/mcp-limits-and-plan-requirements-h72jg"
+        },
+        {
+          "label": "Metricool — questions fréquentes",
+          "url": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Metricool MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docsUrl": "https://help.metricool.com/how-to-connect-metricools-mcp-eqp9h",
+          "mcpSlug": "metricool-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire marques, statistiques, posts programmés et meilleures heures",
+          "en": "Read brands, stats, scheduled posts and best times"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer un post à relire et modifier un post programmé",
+          "en": "Create a post for review and edit a scheduled post"
+        },
+        {
+          "kind": "send",
+          "fr": "Programmer un post, qui partira à l'heure dite sur tes réseaux",
+          "en": "Schedule a post, which goes out on your networks at the set time"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
+    }
   },
   {
     "id": "microsoft-365",
@@ -142477,7 +143098,68 @@
     "substitution_cluster_v2": "analytics",
     "decision_policy_v3": null,
     "ogImageUrl": "https://clarity.microsoft.com/static/Facebook_og_image.png",
-    "force_silence": false
+    "force_silence": false,
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Microsoft — serveur MCP de Clarity",
+          "url": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server"
+        },
+        {
+          "label": "Microsoft — code du serveur",
+          "url": "https://github.com/microsoft/clarity-mcp-server"
+        },
+        {
+          "label": "Claude — extension Clarity",
+          "url": "https://claude.com/marketplace/plugins/microsoft-clarity"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Microsoft Clarity MCP",
+          "transport": "local",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docsUrl": "https://learn.microsoft.com/en-us/clarity/third-party-integrations/clarity-mcp-server",
+          "mcpSlug": "microsoft-clarity-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les visites, les enregistrements et les citations par les IA",
+          "en": "Read visits, recordings and AI citations"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer ou relancer un sujet suivi dans Topic Insights",
+          "en": "Create or rerun a tracked topic in Topic Insights"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer un sujet suivi",
+          "en": "Delete a tracked topic"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "local"
+        },
+        {
+          "assistant": "other",
+          "how": "local"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation"
+      ]
+    }
   },
   {
     "id": "microsoft-defender",
@@ -149419,6 +150101,84 @@
         "puissance": "Code steps, agents, data tables and assistant access. Source: n8n.io/pricing, December 26, 2026.",
         "reversibilite": "Workflows export as JSON files, source code available. Source: docs.n8n.io, December 26, 2026."
       }
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "n8n — se connecter au serveur MCP",
+          "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server"
+        },
+        {
+          "label": "n8n — liste des outils",
+          "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-server-tools-reference"
+        },
+        {
+          "label": "n8n — exemples par assistant",
+          "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-client-examples"
+        },
+        {
+          "label": "n8n — page tarifs",
+          "url": "https://n8n.io/pricing/"
+        }
+      ],
+      "servers": [
+        {
+          "name": "n8n MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "planNote": "n8n en ligne et n8n sur ton serveur, d'après la documentation (lue le 26 décembre 2026).",
+          "planNoteEn": "n8n online and self-hosted n8n, per the documentation (read on 26 December 2026).",
+          "docsUrl": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server",
+          "mcpSlug": "n8n-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire workflows ouverts, exécutions, tables et noms des accès",
+          "en": "Read opened workflows, executions, tables and credential names"
+        },
+        {
+          "kind": "write",
+          "fr": "Construire, modifier, publier et archiver des workflows",
+          "en": "Build, edit, publish and archive workflows"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer pour de bon une colonne de table, avec ses données",
+          "en": "Permanently delete a table column, with its data"
+        },
+        {
+          "kind": "send",
+          "fr": "Lancer un workflow, avec tout ce qu'il envoie",
+          "en": "Run a workflow, with everything it sends"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "admin_controls",
+        "scoped_keys"
+      ]
     }
   },
   {
@@ -165968,6 +166728,64 @@
       "dossier": "research/dossiers/pennylane.json",
       "researchedOn": "2026-09-25",
       "sources": 1
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-03",
+      "sources": [
+        {
+          "label": "Pennylane — documentation du MCP",
+          "url": "https://pennylane-mcp.readme.io/docs/getting-started"
+        },
+        {
+          "label": "Pennylane — page MCP et questions fréquentes",
+          "url": "https://www.pennylane.com/fr/mcp"
+        },
+        {
+          "label": "Pennylane — grille tarifaire",
+          "url": "https://www.pennylane.com/fr/tarifs"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Pennylane MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read",
+          "plan": "specific",
+          "planNote": "Entreprises : offre Essentiel ou supérieure ; Starter, Collaboratif et Basique exclus. Cabinets d'expertise comptable : sans surcoût. Claude : Pro, Max, Team ou Enterprise pour un connecteur personnalisé.",
+          "planNoteEn": "Companies: Essentiel offer or higher; Starter, Collaboratif and Basique excluded. Accounting firms: no extra cost. Claude: Pro, Max, Team or Enterprise for a custom connector.",
+          "docsUrl": "https://pennylane-mcp.readme.io/docs/getting-started",
+          "mcpSlug": "pennylane-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire clients, fournisseurs, factures, paiements, transactions bancaires, écritures, TVA, liasses fiscales et états financiers",
+          "en": "Read customers, suppliers, invoices, payments, bank transactions, entries, VAT, tax returns and financial statements"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "scoped_keys",
+        "no_delete"
+      ]
     }
   },
   {
@@ -169623,7 +170441,78 @@
       "requires_context_questions": true
     },
     "force_silence": false,
-    "ogImageUrl": "https://www-cms.pipedriveassets.com/brand-half-page-illustrations/Pipedrive-product-view.png"
+    "ogImageUrl": "https://www-cms.pipedriveassets.com/brand-half-page-illustrations/Pipedrive-product-view.png",
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-03",
+      "sources": [
+        {
+          "label": "Pipedrive — page du serveur MCP et questions fréquentes",
+          "url": "https://www.pipedrive.com/en/features/mcp-server"
+        },
+        {
+          "label": "Pipedrive — lancement du serveur MCP (30/06/2026)",
+          "url": "https://www.pipedrive.com/en/newsroom/pipedrive-launches-native-mcp-server-bringing-crm-workflows-directly-into-ai-assistants"
+        },
+        {
+          "label": "Pipedrive — connecteur dans la bibliothèque de Claude (18/08/2026)",
+          "url": "https://www.pipedrive.com/en/newsroom/pipedrive-mcp-connector-is-now-available-in-claudes-official-marketplace"
+        },
+        {
+          "label": "Aide Pipedrive — le serveur MCP natif",
+          "url": "https://support.pipedrive.com/en/article/mcp"
+        },
+        {
+          "label": "Aide Pipedrive — la liste des outils MCP",
+          "url": "https://support.pipedrive.com/en/article/mcp-tools"
+        },
+        {
+          "label": "Aide Pipedrive — MCP pour Claude",
+          "url": "https://support.pipedrive.com/en/article/mcp-claude"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Pipedrive MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "planNote": "Tous les forfaits Pipedrive. L'usage dépend d'un quota de jetons inclus dans ton forfait ; des jetons supplémentaires s'achètent.",
+          "planNoteEn": "Every Pipedrive plan. Usage depends on a token quota included in your plan; extra tokens can be bought.",
+          "docsUrl": "https://www.pipedrive.com/en/features/mcp-server",
+          "mcpSlug": "pipedrive-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Chercher et lire opportunités, contacts, entreprises, leads et activités",
+          "en": "Search and read deals, contacts, organizations, leads and activities"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et mettre à jour opportunités, contacts, leads et activités ; ajouter des notes ; convertir un lead",
+          "en": "Create and update deals, contacts, leads and activities; add notes; convert a lead"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ]
+    }
   },
   {
     "id": "pipelinepro",
@@ -182403,6 +183292,91 @@
       "dossier": "research/dossiers/qonto.json",
       "researchedOn": "2026-09-25",
       "sources": 1
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-03",
+      "sources": [
+        {
+          "label": "Qonto Developers — MCP, présentation",
+          "url": "https://docs.qonto.com/mcp/overview"
+        },
+        {
+          "label": "Qonto Developers — ce que le serveur permet",
+          "url": "https://docs.qonto.com/mcp/capabilities"
+        },
+        {
+          "label": "Qonto Developers — authentification et rôles",
+          "url": "https://docs.qonto.com/mcp/authentication"
+        },
+        {
+          "label": "Qonto Developers — sécurité et limites",
+          "url": "https://docs.qonto.com/mcp/security"
+        },
+        {
+          "label": "Qonto Developers — conditions et avertissements",
+          "url": "https://docs.qonto.com/mcp/terms-and-disclosures"
+        },
+        {
+          "label": "Qonto — page tarifs",
+          "url": "https://qonto.com/fr/tarifs"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Qonto MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "planNote": "Inclus dès l'offre Basic, d'après la page tarifs de Qonto (lue le 3 décembre 2026).",
+          "planNoteEn": "Included from the Basic plan, per Qonto's pricing page (read on 3 December 2026).",
+          "docsUrl": "https://docs.qonto.com/mcp/overview",
+          "mcpSlug": "qonto-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire transactions, relevés, factures, devis, clients, cartes et demandes",
+          "en": "Read transactions, statements, invoices, quotes, clients, cards and requests"
+        },
+        {
+          "kind": "write",
+          "fr": "Préparer factures et devis, créer des clients et des cartes, préparer une demande de virements groupés",
+          "en": "Draft invoices and quotes, create clients and cards, prepare a bulk-transfer request"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer des brouillons de facture, des clients ; fermer une carte pour de bon",
+          "en": "Delete invoice drafts and clients; close a card for good"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer une facture ou un devis à ton client, par e-mail ou par facture électronique",
+          "en": "Send an invoice or quote to your client, by email or e-invoice"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "admin_controls"
+      ]
     }
   },
   {
@@ -204417,6 +205391,79 @@
     "research": {
       "researchedOn": "2026-12-26",
       "sources": 5
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Sellsy — connecter Sellsy à un assistant IA",
+          "url": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot"
+        },
+        {
+          "label": "Sellsy — gérer les accès au connecteur",
+          "url": "https://help.sellsy.com/fr/articles/18972876-gerer-les-acces-au-connecteur-mcp-sellsy"
+        },
+        {
+          "label": "Sellsy — intégration Claude et offres",
+          "url": "https://go.sellsy.com/applications/claude"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Sellsy MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "specific",
+          "planNote": "Offres Evolution et Elite, d'après la page de l'intégration Sellsy (lue le 26 décembre 2026).",
+          "planNoteEn": "Evolution and Elite plans, per Sellsy's integration page (read on 26 December 2026).",
+          "docsUrl": "https://help.sellsy.com/fr/articles/16004675-connecter-sellsy-sur-un-assistant-ia-mistral-claude-chatgpt-gemini-copilot",
+          "mcpSlug": "sellsy-mcp"
+        }
+      ],
+      "status": "beta",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire clients, contacts, opportunités, devis, factures et catalogue",
+          "en": "Read clients, contacts, deals, quotes, invoices and catalogue"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer clients, contacts, opportunités, devis en brouillon, tâches et rendez-vous",
+          "en": "Create clients, contacts, deals, draft quotes, tasks and meetings"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "gemini",
+          "how": "url"
+        },
+        {
+          "assistant": "copilot",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "admin_controls",
+        "no_delete"
+      ]
     }
   },
   {
@@ -204945,6 +205992,58 @@
       "dossier": "research/dossiers/semrush.json",
       "researchedOn": "2026-09-25",
       "sources": 1
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Semrush — présentation du serveur MCP",
+          "url": "https://developer.semrush.com/api/introduction/semrush-mcp/"
+        },
+        {
+          "label": "Claude — connecteur Semrush",
+          "url": "https://claude.com/marketplace/plugins/semrush"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Semrush MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read",
+          "plan": "specific",
+          "planNote": "Semrush One Starter ou Pro+, SEO Classic Pro ou Guru. Business et Advanced demandent un lot d'unités en plus.",
+          "planNoteEn": "Semrush One Starter or Pro+, SEO Classic Pro or Guru. Business and Advanced need an extra unit package.",
+          "docsUrl": "https://developer.semrush.com/api/introduction/semrush-mcp/",
+          "mcpSlug": "semrush-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les mots-clés, les liens, le trafic, les audits et le suivi de positions",
+          "en": "Read keywords, links, traffic, audits and position tracking"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
     }
   },
   {
@@ -207223,6 +208322,86 @@
       "dossier": "research/dossiers/shine.json",
       "researchedOn": "2026-09-25",
       "sources": 1
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Shine Facture — documentation technique MCP",
+          "url": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp"
+        },
+        {
+          "label": "Shine Facture — utiliser Shine avec Claude",
+          "url": "https://help.shine.fr/shine-facture/fr/articles/17430566-utiliser-shine-avec-claude-mcp"
+        },
+        {
+          "label": "Shine — page Shine MCP",
+          "url": "https://www.shine.fr/facture-mcp/"
+        },
+        {
+          "label": "Shine — connecteur du compte pro, à venir",
+          "url": "https://help.shine.fr/fr/articles/17452219-utiliser-shine-avec-claude-le-connecteur-mcp"
+        },
+        {
+          "label": "OpenAI — serveurs MCP personnalisés dans ChatGPT",
+          "url": "https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt"
+        },
+        {
+          "label": "Shine Facture — tarifs",
+          "url": "https://www.shine.fr/tarifs-shine-facture/"
+        },
+        {
+          "label": "Shine Facture — comparer les offres",
+          "url": "https://help.shine.fr/shine-facture/fr/articles/13419459-comparer-les-offres-free-start-et-plus"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Shine MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "specific",
+          "planNote": "Offres Start et Plus de Shine Facture, essai compris ; offre gratuite refusée.",
+          "planNoteEn": "Shine Facture's Start and Plus plans, trial included; free plan refused.",
+          "docsUrl": "https://help.shine.fr/shine-facture/fr/articles/17430657-documentation-technique-mcp",
+          "mcpSlug": "shine-mcp"
+        }
+      ],
+      "status": "beta",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire factures, devis, clients, justificatifs, lignes bancaires et écritures",
+          "en": "Read invoices, quotes, clients, receipts, bank lines and entries"
+        },
+        {
+          "kind": "write",
+          "fr": "Préparer des brouillons ; créer et modifier clients, fournisseurs et produits",
+          "en": "Prepare drafts; create and edit clients, suppliers and products"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "no_delete"
+      ]
     }
   },
   {
@@ -233242,7 +234421,74 @@
       "https://res.cloudinary.com/imagist/image/fetch/q_auto,f_auto,c_scale,w_1088/https%3A%2F%2Fwww.todoist.com%2F_astro%2Fposter-image.gT-Fq9B1.png",
       "https://res.cloudinary.com/imagist/image/fetch/q_auto,f_auto,c_scale,w_1088/https%3A%2F%2Fwww.todoist.com%2F_astro%2Fai-video-thumbnail.CZxmLcd8.png",
       "https://www.todoist.com/static/ogimages/en/og-image-home.png"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Todoist — connecter un assistant",
+          "url": "https://www.todoist.com/help/todoist/todoist-and-ai/connect-todoist-to-an-ai-assistant-xMSzFfHng"
+        },
+        {
+          "label": "Todoist — utiliser Claude",
+          "url": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q"
+        },
+        {
+          "label": "Todoist — utiliser ChatGPT",
+          "url": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-chatgpt-ZvyCjjtmj"
+        },
+        {
+          "label": "Todoist — code du serveur",
+          "url": "https://github.com/todoist/todoist-mcp"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Todoist MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docsUrl": "https://www.todoist.com/help/todoist/todoist-and-ai/connect-todoist-to-an-ai-assistant-xMSzFfHng",
+          "mcpSlug": "todoist-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire tes tâches, tes projets et tes modèles",
+          "en": "Read your tasks, projects and templates"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer, déplacer, dater et terminer des tâches",
+          "en": "Create, move, date and complete tasks"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer une tâche ou un modèle enregistré",
+          "en": "Delete a task or a saved template"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
+    }
   },
   {
     "id": "toggl",
@@ -237246,6 +238492,63 @@
       "dossier": "research/dossiers/trello.json",
       "researchedOn": "2026-09-25",
       "sources": 1
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Atlassian — connecter Trello à un assistant",
+          "url": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/"
+        },
+        {
+          "label": "Atlassian — dépôt du serveur Trello",
+          "url": "https://github.com/atlassian/trello-mcp-server"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Trello MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docsUrl": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+          "mcpSlug": "trello-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire tableaux, cartes, commentaires, historique et agenda relié",
+          "en": "Read boards, cards, comments, history and linked calendar"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer, modifier, déplacer et archiver cartes et tableaux, commenter",
+          "en": "Create, edit, move and archive cards and boards, comment"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "no_delete",
+        "admin_controls"
+      ]
     }
   },
   {
@@ -240284,6 +241587,69 @@
       "dossier": "research/dossiers/typeform.json",
       "researchedOn": "2026-09-25",
       "sources": 1
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Typeform — serveur MCP",
+          "url": "https://www.typeform.com/developers/mcp/"
+        },
+        {
+          "label": "Typeform — liste des outils",
+          "url": "https://www.typeform.com/developers/mcp/tools/"
+        },
+        {
+          "label": "Typeform — offres et accès",
+          "url": "https://www.typeform.com/developers/mcp/plans/"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Typeform MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docsUrl": "https://www.typeform.com/developers/mcp/",
+          "mcpSlug": "typeform-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les formulaires, les réponses et les statistiques",
+          "en": "Read forms, answers and statistics"
+        },
+        {
+          "kind": "write",
+          "fr": "Construire et publier un formulaire, une page ou une automatisation",
+          "en": "Build and publish a form, a page or an automation"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer un formulaire ou une page",
+          "en": "Delete a form or a page"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
     }
   },
   {
@@ -252206,6 +253572,69 @@
       "dossier": "research/dossiers/wix.json",
       "researchedOn": "2026-09-25",
       "sources": 2
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Wix — présentation du serveur MCP",
+          "url": "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp"
+        },
+        {
+          "label": "Claude — connecteur Wix",
+          "url": "https://claude.com/marketplace/plugins/wix-connector"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Wix MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "unknown",
+          "docsUrl": "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp",
+          "mcpSlug": "wix-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire tes sites, leurs contenus et l'aide de Wix",
+          "en": "Read your sites, their content and Wix's help"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et publier un site, modifier ses contenus et sa boutique",
+          "en": "Create and publish a site, edit its content and shop"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "gemini",
+          "how": "url"
+        },
+        {
+          "assistant": "copilot",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
     }
   },
   {
@@ -253804,6 +255233,78 @@
       "dossier": "research/dossiers/wordpress-com.json",
       "researchedOn": "2026-09-25",
       "sources": 1
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "WordPress.com — connecter un assistant",
+          "url": "https://wordpress.com/support/mcp/"
+        },
+        {
+          "label": "WordPress.com — utiliser Claude",
+          "url": "https://wordpress.com/support/mcp/connect-claude/"
+        },
+        {
+          "label": "WordPress.com — serveur MCP",
+          "url": "https://wordpress.com/support/mcp/mcp-server/"
+        },
+        {
+          "label": "WordPress.com — liste des outils",
+          "url": "https://wordpress.com/support/mcp/tools-reference/"
+        }
+      ],
+      "servers": [
+        {
+          "name": "WordPress.com MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docsUrl": "https://wordpress.com/support/mcp/",
+          "mcpSlug": "wordpress-com-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire articles, pages, commentaires, réglages et statistiques",
+          "en": "Read posts, pages, comments, settings and stats"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et modifier articles, pages, médias et réglages du site",
+          "en": "Create and edit posts, pages, media and site settings"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer pour de bon une image, une catégorie ou une étiquette",
+          "en": "Permanently delete an image, a category or a tag"
+        },
+        {
+          "kind": "send",
+          "fr": "Publier un article, qui part aussi par e-mail aux abonnés",
+          "en": "Publish a post, which also goes out by email to subscribers"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
     }
   },
   {
@@ -308191,6 +309692,92 @@
     "research": {
       "researchedOn": "2026-12-26",
       "sources": 8
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Abby — démarrer avec le MCP",
+          "url": "https://docs.abby.fr/mcp/demarrer"
+        },
+        {
+          "label": "Abby — outils de facturation",
+          "url": "https://docs.abby.fr/mcp/facturation"
+        },
+        {
+          "label": "Abby — outils clients",
+          "url": "https://docs.abby.fr/mcp/clients"
+        },
+        {
+          "label": "Abby — outils du catalogue",
+          "url": "https://docs.abby.fr/mcp/catalogue"
+        },
+        {
+          "label": "Abby — déclarations Urssaf",
+          "url": "https://docs.abby.fr/mcp/declarations-urssaf"
+        },
+        {
+          "label": "Abby — page tarifs",
+          "url": "https://abby.fr/tarifs"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Abby MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "specific",
+          "planNote": "Offres Plus et Premium, d'après la documentation et la page tarifs d'Abby (lues le 26 décembre 2026).",
+          "planNoteEn": "Plus and Premium plans, per Abby's documentation and pricing page (read on 26 December 2026).",
+          "docsUrl": "https://docs.abby.fr/mcp/demarrer",
+          "mcpSlug": "abby-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire factures, devis, clients, catalogue et estimation Urssaf",
+          "en": "Read invoices, quotes, clients, catalogue and the Urssaf estimate"
+        },
+        {
+          "kind": "write",
+          "fr": "Préparer, corriger et finaliser devis, factures, acomptes et avoirs",
+          "en": "Draft, edit and finalise quotes, invoices, deposits and credit notes"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer pour de bon un produit, ou un client sans facture",
+          "en": "Permanently delete a product, or a client with no invoice"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer une facture par e-mail, transmettre ta déclaration à l'Urssaf",
+          "en": "Send an invoice by email, file your return with Urssaf"
+        },
+        {
+          "kind": "pay",
+          "fr": "Payer tes cotisations Urssaf, si tu le demandes",
+          "en": "Pay your Urssaf contributions, if you ask"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation"
+      ]
     }
   },
   {
@@ -309008,6 +310595,67 @@
     "research": {
       "researchedOn": "2026-12-26",
       "sources": 5
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "DeepL — serveur MCP en ligne",
+          "url": "https://developers.deepl.com/docs/mcp"
+        },
+        {
+          "label": "DeepL — page tarifs",
+          "url": "https://www.deepl.com/fr/pro"
+        }
+      ],
+      "servers": [
+        {
+          "name": "DeepL MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docsUrl": "https://developers.deepl.com/docs/mcp",
+          "mcpSlug": "deepl-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire tes glossaires, tes règles de style et les langues proposées",
+          "en": "Read your glossaries, style rules and available languages"
+        },
+        {
+          "kind": "write",
+          "fr": "Traduire, reformuler et corriger ; créer un glossaire",
+          "en": "Translate, rephrase and correct; create a glossary"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer un glossaire ou une règle de style",
+          "en": "Delete a glossary or a style rule"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "admin_controls"
+      ]
     }
   },
   {
@@ -310215,6 +311863,75 @@
     "research": {
       "researchedOn": "2026-12-26",
       "sources": 6
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Photoroom — présentation du MCP",
+          "url": "https://help.photoroom.com/en/articles/15277320-what-is-the-photoroom-mcp"
+        },
+        {
+          "label": "Photoroom — connecter Claude",
+          "url": "https://help.photoroom.com/en/articles/18851236-connect-the-photoroom-mcp-to-claude"
+        },
+        {
+          "label": "Photoroom — créer des images",
+          "url": "https://help.photoroom.com/en/articles/15271958-generate-images-with-the-photoroom-mcp"
+        },
+        {
+          "label": "Photoroom — page du MCP",
+          "url": "https://www.photoroom.com/mcp"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Photoroom MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "specific",
+          "planNote": "Offres Pro, Max et Ultra, d'après le centre d'aide de Photoroom (lu le 26 décembre 2026).",
+          "planNoteEn": "Pro, Max and Ultra plans, per Photoroom's help centre (read on 26 December 2026).",
+          "docsUrl": "https://help.photoroom.com/en/articles/15277320-what-is-the-photoroom-mcp",
+          "mcpSlug": "photoroom-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Parcourir ta boutique et tes produits",
+          "en": "Browse your store and products"
+        },
+        {
+          "kind": "write",
+          "fr": "Retoucher et créer des images, rédiger une fiche produit",
+          "en": "Edit and create images, write a product listing"
+        },
+        {
+          "kind": "send",
+          "fr": "Publier les changements d'une fiche dans ta boutique",
+          "en": "Publish listing changes to your shop"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
     }
   },
   {
@@ -310625,6 +312342,67 @@
     "research": {
       "researchedOn": "2026-12-26",
       "sources": 5
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Fireflies — configurer le serveur MCP",
+          "url": "https://docs.fireflies.ai/getting-started/mcp-configuration"
+        },
+        {
+          "label": "Fireflies — liste des outils",
+          "url": "https://docs.fireflies.ai/mcp-tools/overview"
+        },
+        {
+          "label": "Fireflies — guide des connecteurs",
+          "url": "https://guide.fireflies.ai/articles/8272956938-learn-about-the-fireflies-mcp-server"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Fireflies MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docsUrl": "https://docs.fireflies.ai/getting-started/mcp-configuration",
+          "mcpSlug": "fireflies-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les transcriptions, les résumés et les statistiques",
+          "en": "Read transcripts, summaries and statistics"
+        },
+        {
+          "kind": "write",
+          "fr": "Partager, renommer et ranger une réunion ; créer un extrait",
+          "en": "Share, rename and file a meeting; create a clip"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "no_delete"
+      ]
     }
   },
   {

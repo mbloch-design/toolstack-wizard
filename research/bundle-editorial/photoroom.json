@@ -1,0 +1,93 @@
+{
+  "slug": "photoroom",
+  "author": "ToolTrim — Mike",
+  "verified_on": "2026-12-26",
+  "sources": [
+    {
+      "label": "Photoroom — présentation du MCP",
+      "url": "https://help.photoroom.com/en/articles/15277320-what-is-the-photoroom-mcp"
+    },
+    {
+      "label": "Photoroom — connecter Claude",
+      "url": "https://help.photoroom.com/en/articles/18851236-connect-the-photoroom-mcp-to-claude"
+    },
+    {
+      "label": "Photoroom — créer des images",
+      "url": "https://help.photoroom.com/en/articles/15271958-generate-images-with-the-photoroom-mcp"
+    },
+    {
+      "label": "Photoroom — page du MCP",
+      "url": "https://www.photoroom.com/mcp"
+    }
+  ],
+  "facts": {
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Photoroom — présentation du MCP",
+          "url": "https://help.photoroom.com/en/articles/15277320-what-is-the-photoroom-mcp"
+        },
+        {
+          "label": "Photoroom — connecter Claude",
+          "url": "https://help.photoroom.com/en/articles/18851236-connect-the-photoroom-mcp-to-claude"
+        },
+        {
+          "label": "Photoroom — créer des images",
+          "url": "https://help.photoroom.com/en/articles/15271958-generate-images-with-the-photoroom-mcp"
+        },
+        {
+          "label": "Photoroom — page du MCP",
+          "url": "https://www.photoroom.com/mcp"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Photoroom MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "specific",
+          "plan_note": "Offres Pro, Max et Ultra, d'après le centre d'aide de Photoroom (lu le 26 décembre 2026).",
+          "plan_note_en": "Pro, Max and Ultra plans, per Photoroom's help centre (read on 26 December 2026).",
+          "docs_url": "https://help.photoroom.com/en/articles/15277320-what-is-the-photoroom-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Parcourir ta boutique et tes produits",
+          "en": "Browse your store and products"
+        },
+        {
+          "kind": "write",
+          "fr": "Retoucher et créer des images, rédiger une fiche produit",
+          "en": "Edit and create images, write a product listing"
+        },
+        {
+          "kind": "send",
+          "fr": "Publier les changements d'une fiche dans ta boutique",
+          "en": "Publish listing changes to your shop"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
+    }
+  }
+}

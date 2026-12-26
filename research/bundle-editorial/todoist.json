@@ -3,40 +3,183 @@
   "author": "ToolTrim - Mike",
   "verified_on": "2026-09-02",
   "sources": [
-    { "label": "Todoist - site officiel", "url": "https://www.todoist.com/" },
-    { "label": "Todoist - tarifs officiels", "url": "https://www.todoist.com/pricing" }
+    {
+      "label": "Todoist - site officiel",
+      "url": "https://www.todoist.com/"
+    },
+    {
+      "label": "Todoist - tarifs officiels",
+      "url": "https://www.todoist.com/pricing"
+    }
   ],
   "facts": {
     "what": "Gestionnaire de tâches personnel et collaboratif centré sur la capture rapide, les récurrences, les vues Today et Upcoming, le calendrier et les intégrations.",
     "what_en": "Personal and collaborative task manager focused on fast capture, recurring tasks, Today and Upcoming views, calendar planning and integrations.",
     "pricing_model": "Freemium avec un plan Beginner gratuit, un plan Pro individuel et un plan Business facturé par utilisateur. Facturation mensuelle ou annuelle.",
-    "free_tier": { "exists": true, "detail": "Beginner gratuit : 5 projets personnels et fonctions essentielles, sans limite de durée." },
+    "free_tier": {
+      "exists": true,
+      "detail": "Beginner gratuit : 5 projets personnels et fonctions essentielles, sans limite de durée."
+    },
     "plans": [
-      { "name": "Beginner", "price": "Gratuit : 5 projets personnels" },
-      { "name": "Pro", "price": "7 $/mois ou 60 $/an, soit 5 $/mois : 300 projets personnels, calendrier, durée des tâches, rappels personnalisés, Task Assist et deadlines" },
-      { "name": "Business", "price": "10 $/utilisateur/mois ou 96 $/utilisateur/an, soit 8 $/mois : espace d'équipe partagé, jusqu'à 500 projets, rôles, permissions et facturation centralisée" }
+      {
+        "name": "Beginner",
+        "price": "Gratuit : 5 projets personnels"
+      },
+      {
+        "name": "Pro",
+        "price": "7 $/mois ou 60 $/an, soit 5 $/mois : 300 projets personnels, calendrier, durée des tâches, rappels personnalisés, Task Assist et deadlines"
+      },
+      {
+        "name": "Business",
+        "price": "10 $/utilisateur/mois ou 96 $/utilisateur/an, soit 8 $/mois : espace d'équipe partagé, jusqu'à 500 projets, rôles, permissions et facturation centralisée"
+      }
     ],
-    "key_features": ["Capture en langage naturel et tâches récurrentes", "Vues Today, Upcoming, filtres et calendrier", "Priorités, libellés, durées et rappels personnalisés", "Ramble et Task Assist pour accélérer la saisie et la décomposition", "Projets partagés et espace d'équipe distinct", "Applications web, mobile et desktop", "Plus de 90 intégrations"]
+    "key_features": [
+      "Capture en langage naturel et tâches récurrentes",
+      "Vues Today, Upcoming, filtres et calendrier",
+      "Priorités, libellés, durées et rappels personnalisés",
+      "Ramble et Task Assist pour accélérer la saisie et la décomposition",
+      "Projets partagés et espace d'équipe distinct",
+      "Applications web, mobile et desktop",
+      "Plus de 90 intégrations"
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Todoist — connecter un assistant",
+          "url": "https://www.todoist.com/help/todoist/todoist-and-ai/connect-todoist-to-an-ai-assistant-xMSzFfHng"
+        },
+        {
+          "label": "Todoist — utiliser Claude",
+          "url": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-claude-ANlg7v13q"
+        },
+        {
+          "label": "Todoist — utiliser ChatGPT",
+          "url": "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-chatgpt-ZvyCjjtmj"
+        },
+        {
+          "label": "Todoist — code du serveur",
+          "url": "https://github.com/todoist/todoist-mcp"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Todoist MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docs_url": "https://www.todoist.com/help/todoist/todoist-and-ai/connect-todoist-to-an-ai-assistant-xMSzFfHng"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire tes tâches, tes projets et tes modèles",
+          "en": "Read your tasks, projects and templates"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer, déplacer, dater et terminer des tâches",
+          "en": "Create, move, date and complete tasks"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer une tâche ou un modèle enregistré",
+          "en": "Delete a task or a saved template"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
+    }
   },
   "fr": {
     "verdict": {
-      "keepIf": ["Vous voulez capturer et planifier vos tâches sans administrer un outil de projet lourd.", "Les récurrences, rappels et vues Today ou Upcoming structurent réellement votre semaine.", "Vous travaillez seul ou partagez quelques projets avec une petite équipe."],
-      "avoidIf": ["Vous avez besoin de dépendances, de Gantt, de gestion de charge ou de validations avancées.", "Votre travail vit surtout dans des documents, des bases de connaissances ou des briefs riches.", "Votre équipe nécessite des automatisations et des workflows fortement personnalisés."],
+      "keepIf": [
+        "Vous voulez capturer et planifier vos tâches sans administrer un outil de projet lourd.",
+        "Les récurrences, rappels et vues Today ou Upcoming structurent réellement votre semaine.",
+        "Vous travaillez seul ou partagez quelques projets avec une petite équipe."
+      ],
+      "avoidIf": [
+        "Vous avez besoin de dépendances, de Gantt, de gestion de charge ou de validations avancées.",
+        "Votre travail vit surtout dans des documents, des bases de connaissances ou des briefs riches.",
+        "Votre équipe nécessite des automatisations et des workflows fortement personnalisés."
+      ],
       "threshold": "Gardez Todoist si la vitesse de capture et les routines comptent davantage que le pilotage de projet. Passez à un outil de gestion de projet dès que les dépendances, les ressources ou les validations deviennent centrales."
     },
-    "pros": ["Saisie très rapide en langage naturel.", "Récurrences et rappels solides pour les routines.", "Interface cohérente sur web, mobile et desktop.", "Plan gratuit suffisant pour tester un usage personnel.", "Nombreuses intégrations avec les outils du quotidien."],
-    "cons": ["Les fonctions les plus utiles de planification sont réservées au plan Pro.", "Pas de Gantt ni de gestion avancée des ressources.", "Le plan Business est facturé par utilisateur.", "Moins adapté aux projets qui exigent beaucoup de documentation contextuelle."],
-    "use_cases": ["Centraliser tâches personnelles, relances clients et échéances.", "Créer des routines récurrentes pour l'administratif et la prospection.", "Partager des listes d'actions simples avec une petite équipe."],
-    "relevant_for": ["Indépendants", "Consultants", "Petites équipes", "Profils très mobiles"]
+    "pros": [
+      "Saisie très rapide en langage naturel.",
+      "Récurrences et rappels solides pour les routines.",
+      "Interface cohérente sur web, mobile et desktop.",
+      "Plan gratuit suffisant pour tester un usage personnel.",
+      "Nombreuses intégrations avec les outils du quotidien."
+    ],
+    "cons": [
+      "Les fonctions les plus utiles de planification sont réservées au plan Pro.",
+      "Pas de Gantt ni de gestion avancée des ressources.",
+      "Le plan Business est facturé par utilisateur.",
+      "Moins adapté aux projets qui exigent beaucoup de documentation contextuelle."
+    ],
+    "use_cases": [
+      "Centraliser tâches personnelles, relances clients et échéances.",
+      "Créer des routines récurrentes pour l'administratif et la prospection.",
+      "Partager des listes d'actions simples avec une petite équipe."
+    ],
+    "relevant_for": [
+      "Indépendants",
+      "Consultants",
+      "Petites équipes",
+      "Profils très mobiles"
+    ]
   },
   "en": {
     "verdict": {
-      "keepIf": ["You want to capture and schedule tasks without administering a heavyweight project tool.", "Recurring tasks, reminders and Today or Upcoming views genuinely structure your week.", "You work solo or share a few projects with a small team."],
-      "avoidIf": ["You need dependencies, Gantt charts, workload management or advanced approvals.", "Your work primarily lives in documents, knowledge bases or detailed briefs.", "Your team needs highly customized workflows and automation."],
+      "keepIf": [
+        "You want to capture and schedule tasks without administering a heavyweight project tool.",
+        "Recurring tasks, reminders and Today or Upcoming views genuinely structure your week.",
+        "You work solo or share a few projects with a small team."
+      ],
+      "avoidIf": [
+        "You need dependencies, Gantt charts, workload management or advanced approvals.",
+        "Your work primarily lives in documents, knowledge bases or detailed briefs.",
+        "Your team needs highly customized workflows and automation."
+      ],
       "threshold": "Keep Todoist when capture speed and routines matter more than project control. Move to a full project management tool once dependencies, resources or approvals become central."
     },
-    "pros": ["Very fast natural-language capture.", "Strong recurring tasks and reminders for routines.", "Consistent interface across web, mobile and desktop.", "A free plan that is sufficient to test personal use.", "A broad integration catalog for everyday tools."],
-    "cons": ["The most useful planning features require Pro.", "No Gantt chart or advanced resource management.", "Business is priced per user.", "Less suitable for projects requiring rich contextual documentation."],
-    "use_cases": ["Centralize personal tasks, client follow-ups and deadlines.", "Build recurring routines for admin and prospecting.", "Share straightforward action lists with a small team."]
+    "pros": [
+      "Very fast natural-language capture.",
+      "Strong recurring tasks and reminders for routines.",
+      "Consistent interface across web, mobile and desktop.",
+      "A free plan that is sufficient to test personal use.",
+      "A broad integration catalog for everyday tools."
+    ],
+    "cons": [
+      "The most useful planning features require Pro.",
+      "No Gantt chart or advanced resource management.",
+      "Business is priced per user.",
+      "Less suitable for projects requiring rich contextual documentation."
+    ],
+    "use_cases": [
+      "Centralize personal tasks, client follow-ups and deadlines.",
+      "Build recurring routines for admin and prospecting.",
+      "Share straightforward action lists with a small team."
+    ]
   }
 }
