@@ -33,13 +33,15 @@ const HostPage = lazy(() => import("@/pages/HostPage"));
 const AgentsIndexPage = lazy(() => import("@/pages/AgentsIndexPage"));
 const AgentSheetPage = lazy(() => import("@/pages/AgentSheetPage"));
 const AiToolsGuidePage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.AiToolsGuidePage })));
+// The kits by trade joined their stack (26/12/2026); vercel.json redirects the same two addresses before the app loads.
+const KIT_STACKS: Record<string, string> = { graphiste: "designer-graphique-pro", consultant: "consultant-freelance-generaliste-solopreneur" };
+const SkillKitRedirect = () => { const { lang, id = "" } = useParams(); return <Navigate to={KIT_STACKS[id] ? `/${lang}/stacks/${KIT_STACKS[id]}#assistant-ia` : `/${lang}/skills`} replace />; };
 const SkillsStartRedirect = () => { const { lang } = useParams(); return <Navigate to={`/${lang}/agents/start`} replace />; };
 const SkillsHubPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillsHubPage })));
 const SkillsListPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillsListPage })));
 const McpListPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.McpListPage })));
 const SkillNeedPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillNeedPage })));
 const AgentsHubPage = lazy(() => import("@/pages/AgentsHomePage"));
-const SkillKitPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillKitPage })));
 const SkillVendorPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillVendorPage })));
 const CategoriesIndexPage = lazy(() => import("@/pages/CategoriesIndexPage"));
 const GuidesPage = lazy(() => import("@/pages/GuidesPage"));
@@ -251,7 +253,7 @@ export const AppRoutes = () => {
       <Route path="skills/all" element={<SkillsListPage />} />
       <Route path="mcp/all" element={<McpListPage />} />
       <Route path="skills/needs/:id" element={<SkillNeedPage />} />
-      <Route path="skills/kits/:id" element={<SkillKitPage />} />
+      <Route path="skills/kits/:id" element={<SkillKitRedirect />} />
       <Route path="skills/vendors/:id" element={<SkillVendorPage />} />
       <Route path="skills/:slug" element={<AgentSheetPage kind="skill" />} />
       <Route path="guides" element={<GuidesPage />} />

@@ -13,6 +13,7 @@ import { usdFromEur } from "@/lib/currencyRates";
 import { useToolSummaries, type ToolSummary } from "@/hooks/useSupabaseData";
 import { useStackBySlug } from "@/hooks/useStackDetailData";
 import stackCatalog from "@/data/stacks-catalog-index.json";
+import StackAiKit from "@/components/stack/StackAiKit";
 import { getGuidesForTool, type ToolGuideRef } from "@/lib/toolGuides";
 import { cleanupSeo, SEO_BASE, setHreflang, setJsonLd, setSeoTags } from "@/lib/seo";
 import {
@@ -780,7 +781,7 @@ const StackDetailPage = () => {
         <ul className="sg-apps">
           {asArray(stack.tools).map((slot) => {
             const tool = toolBySlug.get(slot.slug);
-            const status = slot.decision === "core" ? t("Socle", "Core") : slot.decision === "conditional" ? t("Selon vos besoins", "If needed") : slot.decision === "challenge" ? t("À réévaluer", "Reassess") : null;
+            const status = slot.decision === "core" ? t("Socle", "Core") : slot.decision === "conditional" ? t("Selon tes besoins", "If needed") : slot.decision === "challenge" ? t("À réévaluer", "Reassess") : null;
             const body = <>
               <ToolLogo tool={tool ?? { name: slot.slug, slug: slot.slug }} size={56} className="sg-app-icon" />
               <span className="sg-app-body">
@@ -892,7 +893,7 @@ const StackDetailPage = () => {
       </section>
 
       {(hasRisks || stack.risk || asArray(stack.maturitySignals).length > 0) && <section id="limites" className="sg-section">
-        <div className="sg-section-heading"><span className="sg-eyebrow">04 / {t("Les arbitrages", "Trade-offs")}</span><h2>{t("Ce qui mérite votre attention", "What to watch out for")}</h2></div>
+        <div className="sg-section-heading"><span className="sg-eyebrow">04 / {t("Les arbitrages", "Trade-offs")}</span><h2>{t("Ce qui mérite ton attention", "What to watch out for")}</h2></div>
         {stack.risk && <div className="sg-risk-card">
           <AlertTriangle size={22} aria-hidden />
           <span className="sg-risk-label">{t("Le piège de cette stack", "The trap in this stack")}</span>
@@ -903,6 +904,8 @@ const StackDetailPage = () => {
           {asArray(stack.maturitySignals).map((signal, i) => <li key={`signal-${i}`}><Target size={18} aria-hidden /><div><h3>{t(signal.title, signal.titleEn)}</h3><p>{t(signal.detail, signal.detailEn)}</p></div></li>)}
         </ul>}
       </section>}
+
+      <StackAiKit slug={stack.slug} toolBySlug={toolBySlug} />
 
       {hasAltVariants && <section id="alternatives" className="sg-section"><div className="sg-section-heading"><h2>{t(editorial.altsTitle, editorial.altsTitleEn)}</h2></div><div className="sg-insights">{editorial.altVariants.map((variant, i) => <div key={i}><span className="sg-eyebrow">{t(variant.label, variant.labelEn)}</span><h3>{t(variant.title, variant.titleEn)}</h3><strong>{lang === "fr" ? variant.budget : variant.budget.replace("/mois", "/month").replace("Gratuit", "Free")}</strong><p>{t(variant.toolsDesc, variant.toolsDescEn)}</p><p>{t(variant.compromise, variant.compromiseEn)}</p></div>)}</div></section>}
 

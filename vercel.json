@@ -74,6 +74,8 @@
     }
   ],
   "redirects": [
+    { "source": "/:lang(fr|en)/skills/kits/graphiste", "destination": "/:lang/stacks/designer-graphique-pro#assistant-ia", "permanent": false },
+    { "source": "/:lang(fr|en)/skills/kits/consultant", "destination": "/:lang/stacks/consultant-freelance-generaliste-solopreneur#assistant-ia", "permanent": false },
     { "source": "/:lang(fr|en)/skills/start", "destination": "/:lang/agents/start", "permanent": true },
     { "source": "/:lang(fr|en)/selector/:path*", "destination": "/:lang/ma-stack", "permanent": true },
     { "source": "/:lang(fr|en)/selector", "destination": "/:lang/ma-stack", "permanent": true },

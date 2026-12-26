@@ -63,7 +63,8 @@ for (const lang of ['fr', 'en']) {
       const result = resolveRoute(current);
       chain.push({ pathname: current, ...result });
       if (result.status !== 308) break;
-      current = result.destination;
+      // A redirect may land on a section of its page: the file is found without the anchor.
+      current = result.destination.split('#')[0];
     }
     if (expectedStatus === 404) {
       if (chain[0].status !== 404) failures.push(`${pathname}: wrong-language account alias must return a direct 404`);

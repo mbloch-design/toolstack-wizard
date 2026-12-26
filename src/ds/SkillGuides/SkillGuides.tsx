@@ -25,7 +25,6 @@ import styles from "../AgentSheet/AgentSheet.module.css";
 export type GuideLink = (to: string, className: string, content: ReactNode, attrs?: Record<string, string>) => ReactNode;
 export type GuideNeed = { id: string; status: "ready" | "soon"; title: Pair; lead: Pair; intro?: Pair; skills: string[] };
 export type GuideVendor = { id: string; publisher: string; title: Pair; tagline: Pair; intro: Pair; groups: { id: string; code: boolean; title: Pair; lead: Pair; skills: string[] }[] };
-export type GuideKit = { id: string; status: "ready" | "soon"; title: Pair; lead: Pair; intro: Pair; first: string; next: string[]; mcp?: string[] };
 export type HowTo = { source: string; steps: Pair[]; commands?: string[] };
 export type HowToTable = Partial<Record<ClientId, HowTo>>;
 
@@ -239,57 +238,6 @@ export function SkillVendorView({ lang, vendor, skills, link }: { lang: Lang; ve
     </div>
   );
 }
-
-export function SkillKitView({ lang, kit, first, next, link, reportHref, mcpBlock }: { lang: Lang; kit: GuideKit; first: SkillSheet; next: SkillSheet[]; link: GuideLink; reportHref: string; /** The trade's MCP servers, in a block of their own (the page gives the catalogue's cards). */ mcpBlock?: ReactNode }) {
-  const t = (fr: string, en: string) => typo(lang === "en" ? en : fr);
-  const all = [first, ...next];
-  const sources = [...new Map(all.flatMap((skill) => [...skill.sources, ...(skill.advice?.sources ?? [])]).map((x) => [x.url, x])).values()];
-  const advice = first.advice!;
-  return (
-    <div className={styles.sheet} data-agent-sheet="skills-kit">
-      <Chapters>
-        <Chapter chapter="head" as="header">
-          <h1 className={styles.title}>{say(lang, kit.title)}</h1>
-          <p className={styles.lead}>{say(lang, kit.lead)}</p>
-          <p className={styles.reading}>{say(lang, kit.intro)}</p>
-        </Chapter>
-        <Chapter chapter="first" width="wide" title={t(`Le premier skill à installer : ${skillTitle(first, lang)}`, `The first skill to install: ${skillTitle(first, lang)}`)}>
-          <div className={styles.view}>
-            <SkillBrief advice={advice} lang={lang} />
-            <SkillCues skill={first} lang={lang} />
-            <section className={styles.adviceGroup} aria-label={t("Comment l'avoir", "How to get it")}>
-              <h3 className={styles.adviceHead}>{t("Comment l'avoir", "How to get it")}</h3>
-              <SkillPlug skill={first} advice={advice} lang={lang} />
-            </section>
-            <section className={styles.adviceGroup}>
-              <h3 className={styles.adviceHead}>{t("L'avis d'un free", "A freelancer's view")}</h3>
-              <p className={styles.reading}>{raise(say(lang, advice.verdict))}</p>
-              <p className={styles.reading}>{link(`/skills/${first.slug}`, linkClass(), <>{t("La fiche complète", "The full sheet")}<LinkArrow shown /></>)}</p>
-            </section>
-          </div>
-        </Chapter>
-        {next.length > 0 && (
-          <Chapter chapter="next" width="wide" title={t("Pour la suite", "For later")} lead={t("Quand le premier fait partie de tes habitudes, pas avant.", "Once the first is part of your routine, not before.")}>
-            <ul className={styles.adviceCards}>
-              {next.map((skill) => (
-                <GuideCard key={skill.slug} icon={<FileText />} palette="sky" title={skillTitle(skill, lang)}
-                  action={link(`/skills/${skill.slug}`, linkClass(), <>{t("Voir le skill", "See the skill")}<LinkArrow shown /></>)}>
-                  {raise(say(lang, skill.advice?.tagline ?? skill.summary))}
-                  <span className={styles.meta}> {skillCues(skill, lang).filter((cue) => cue.id !== "risk").map((cue) => cue.value).join(" · ")}</span>
-                </GuideCard>
-              ))}
-            </ul>
-          </Chapter>
-        )}
-        {mcpBlock && <Chapter chapter="mcp" width="wide" title={t("Serveurs MCP utiles", "Useful MCP servers")}>{mcpBlock}</Chapter>}
-        <Chapter chapter="annex" tone="notes" width="wide">
-          <Sources lang={lang} reportHref={reportHref} groups={[{ title: t("Pages des éditeurs", "Vendors' pages"), links: pageTitles(sources, lang) }]} />
-        </Chapter>
-      </Chapters>
-    </div>
-  );
-}
-
 
 export type HubCategory = { id: string; title: Pair; lead: Pair; count: number; /** Some of its skills sit behind the developers filter: the link opens the list with it on. */ dev?: boolean };
 

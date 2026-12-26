@@ -541,5 +541,7 @@ export default function StackFindings({ lang, currency = "EUR", converted = fals
     {rows.length > 0 && <Bento compact label={t("Étape en cours", "Current step")}>
       {rows.map((row) => <BentoRow key={row.map((tile) => tile.id).join("-")}>{row.map((tile) => tile.node(row.map((x) => x.id)))}</BentoRow>)}
     </Bento>}
+    {/* Nothing left to ask (26/12/2026): the pairs kept on purpose take the question's place, one quiet line each, so a choice can always be reviewed. */}
+    {toolCount > 1 && !top && history}
   </>;
 }

@@ -32,7 +32,7 @@ import CartPage from "@/pages/CartPage";
 import AgentsIndexPage from "@/pages/AgentsIndexPage";
 import AgentSheetPage from "@/pages/AgentSheetPage";
 import AgentsHubPage from "@/pages/AgentsHomePage";
-import { SkillKitPage, SkillNeedPage, SkillVendorPage, AiToolsGuidePage, SkillsHubPage, SkillsListPage, McpListPage } from "@/pages/SkillGuidePages";
+import { SkillNeedPage, SkillVendorPage, AiToolsGuidePage, SkillsHubPage, SkillsListPage, McpListPage } from "@/pages/SkillGuidePages";
 import SubmitToolPage from "@/pages/SubmitToolPage";
 import ExplorerPage from "@/pages/ExplorerPage";
 import PersonaPillarPage from "@/pages/PersonaPillarPage";
@@ -673,7 +673,6 @@ export async function renderAgentsPage(path: string): Promise<string> {
                 <Route path="skills/all" element={<SkillsListPage />} />
                 <Route path="mcp/all" element={<McpListPage />} />
                 <Route path="skills/needs/:id" element={<SkillNeedPage />} />
-                <Route path="skills/kits/:id" element={<SkillKitPage />} />
                 <Route path="skills/vendors/:id" element={<SkillVendorPage />} />
                 <Route path="skills/:slug" element={<AgentSheetPage kind="skill" />} />
               </Route></Routes>

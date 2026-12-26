@@ -19,6 +19,21 @@
 - Test `account-experience` sur téléphone : il ouvre la ligne « Compte et réglages » de l'écran « Plus » (menu du 04/12).
 - Système : `Checkbox`, `FormGrid` et `FormFull` gardés, délai `@ds-pending` prolongé de 30 jours (jusqu'au 25/01/2027), à confirmer par Michael ; leur page « Soumettre un outil » reste à brancher.
 
+## 2026-12-26 · Ma stack · Revoir une paire gardée une fois tout réglé (branche `claude/project-thread-i0la7t`, non poussée)
+
+- Défaut : « Revoir ce choix » n'existait que pendant une autre question. Il s'affiche maintenant aussi quand il ne reste rien à trancher, une ligne par paire au-dessus de « Mes outils », en lien texte. Aucune règle CSS ajoutée.
+- Annuler la révision garde le choix et rend le focus au lien. Tests : `StackFindings.test.tsx`, `technical-audit-regressions`.
+- Analyse de Toolfolio (IA, skills, MCP) et liste de fiches à créer : `research/agents/toolfolio-analysis-2026-12-26.md`.
+
+## 2026-12-26 · Stacks · Les kits métier rejoignent leurs stacks (branche `claude/project-thread-i0la7t`, non poussée)
+
+- Reliquat de R4 : les kits « graphiste » et « consultant·e » vivaient sur deux pages sans lien. Leur contenu s'affiche maintenant dans une section « Ton assistant IA » de 4 stacks du même métier : un skill pour commencer, deux pour la suite, puis deux ou trois serveurs MCP d'outils déjà dans la stack.
+- Données : `stacks` dans `research/agents/skill-kits.json` ; `scripts/project-agents.mjs` en tire `src/data/agents/stack_kits.json`, léger, pour ne pas charger les index des skills et des serveurs. La garde refuse une stack inconnue, une stack reliée deux fois et un serveur dont l'outil n'est pas dans la stack.
+- Affichage : `src/components/stack/StackAiKit.tsx` reprend les lignes de « Quel outil pour quoi ? », sans nouvelle règle CSS. Une stack sans kit ne change pas.
+- Deux « vous » de la page de stack passent au « tu » (« Selon tes besoins », « Ce qui mérite ton attention »).
+- Les anciennes pages `/skills/kits/graphiste` et `/skills/kits/consultant` redirigent (307) vers la section de leur stack ; page, vue du système, story et `kits.json` retirés. Chaque skill porte la phrase de risque de sa fiche.
+- Tests : `technical-audit-regressions` lit l'état personnel v4 (les anciennes clés ne servent plus qu'à la migration) et ne cherche plus une phrase disparue de Ma stack.
+
 ## 2026-12-04 · Coquille · Pied de page refait : « La feuille » et « La coupe » (branche `claude/project-thread-u8fs1e`)
 
 - Demande de Michael : une repasse du footer, « digne d'un site d'une entreprise du CAC 40 dans le monde de l'IA, c'est la signature de ToolTrim ». Diagnostic et deux directions dans un Claude Doc ; direction A « La feuille » choisie, twist « La coupe » validé « sur ordinateur, sans animation », badges sur l'accueil seulement. Décisions et bilan gardé / perdu dans `docs/DESIGN_DECISIONS.md` (« Pied de page »).

@@ -483,8 +483,10 @@ export function validateCardLines(table, servers, skills) {
   return errors;
 }
 
-export function validateSkillKits(table, skills, serverSlugs) {
+/** `context` ({ servers, stacks }) also checks where each kit shows: a known stack, once, and only servers of tools that stack holds. */
+export function validateSkillKits(table, skills, serverSlugs, context) {
   const errors = [];
+  const placed = new Set();
   const bySlug = new Map(skills.map((skill) => [skill.slug, skill]));
   for (const kit of table?.kits ?? []) {
     const at = `kit ${kit?.id ?? "?"}`;
@@ -497,6 +499,21 @@ export function validateSkillKits(table, skills, serverSlugs) {
     if (!kit?.first || !Array.isArray(kit?.next) || kit.next.length > 2) errors.push(`${at} : un premier skill et deux au plus ensuite`);
     for (const slug of listed) if (!bySlug.get(slug)?.advice || !bySlug.get(slug)?.works_with) errors.push(`${at} : ${slug} sans fiche complète ni repères`);
     if (new Set(listed).size !== listed.length) errors.push(`${at} : un skill répété`);
+    for (const place of kit?.stacks ?? []) {
+      const where = `${at}, stack ${place?.slug ?? "?"}`;
+      if (placed.has(place?.slug)) errors.push(`${where} : déjà reliée à un kit`);
+      placed.add(place?.slug);
+      if (!Array.isArray(place?.mcp) || place.mcp.length < 1 || place.mcp.length > 3) errors.push(`${where} : un à trois serveurs MCP`);
+      if (!context) continue;
+      const stack = context.stacks.find((s) => s.slug === place?.slug);
+      if (!stack) { errors.push(`${where} : stack inconnue`); continue; }
+      const held = new Set((stack.tools ?? []).map((tool) => tool.slug));
+      for (const slug of place?.mcp ?? []) {
+        const server = context.servers.find((s) => s.slug === slug);
+        if (!server) errors.push(`${where} : serveur MCP inconnu (${slug})`);
+        else if (!held.has(server.host_tool)) errors.push(`${where} : ${slug} branche un outil absent de la stack (${server.host_tool})`);
+      }
+    }
   }
   return errors;
 }
