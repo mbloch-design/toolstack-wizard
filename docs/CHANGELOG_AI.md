@@ -2,6 +2,7 @@
 
 - 2 fiches outil : Fireflies et Napkin AI. 4 fiches MCP : Fireflies, Asana, Typeform, Microsoft Clarity. Sources officielles lues le 26/12/2026, aucun essai des produits.
 - Fireflies devient une alternative de Fathom, Granola et Otter.ai, Napkin de Whimsical.
+- Un serveur qui s'installe sur l'ordinateur affiche maintenant les étapes données par son éditeur (`agentClients.ts`). Avant, la fiche Clarity disait que rien n'était expliqué pour Claude.
 - Limites des relevés : prix de Fireflies en dollars, montant en euros estimé ; Asana ne cite pas d'offre minimale pour son serveur (`plan: unknown`) ; la page de prix de tl;dv ne se lit pas automatiquement, sa fiche attend un relevé à la main.
 
 ## 2026-12-26 · Référencement · Quatrième lot « MCP des outils courants » (branche `claude/agents-lot-2`, non poussée)

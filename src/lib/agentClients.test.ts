@@ -81,4 +81,10 @@ describe("the sheet's hook (step 1, 17/11)", () => {
     expect(hookSentence(sheet("google-analytics-mcp"), "Google Analytics", "fr")).toMatch(/^Dans Google Analytics, ton assistant peut lire tes données, sans rien y modifier\..* Le serveur tourne sur ton ordinateur\.$/);
     expect(hookSentence(sheet("stripe-mcp"), "Stripe", "fr")).toBe("Dans Stripe, ton assistant peut lire et modifier tes données et engager des paiements. Le branchement se fait en un clic depuis Claude ou ChatGPT.");
   });
+
+  it("gives a local server's own install steps when its publisher wrote them", () => {
+    const card = plugCard(servers.find((s) => s.slug === "microsoft-clarity-mcp")!, "claude", "Microsoft Clarity", "fr").map((step) => step.text).join(" ");
+    expect(card).toContain("Claude pour ordinateur");
+    expect(card).not.toContain("ne détaille pas");
+  });
 });
