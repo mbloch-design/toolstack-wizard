@@ -2,7 +2,7 @@
 
 - 33 fiches outils partageaient une phrase passe-partout (RH, contrats, ERP, risque fournisseur, messagerie) et 4 un slogan (Make, Stripe, Miro, Google Analytics) : textes propres à chaque outil, au « tu », en français et en anglais. Relecture et sources : `research/catalog-descriptions-2026-12-26.md` (17 fiches dont le site refuse la lecture automatique, à relire en priorité).
 - UKG Pro : la version anglaise disait à tort que Dayforce appartenait à UKG ; corrigé.
-- « L'avis ToolTrim » au « tu » sur 722 fiches (4 322 textes de `verdict` : « À garder si », « À éviter si », seuil). Conversion par règles, phrases à risque relues ; une quinzaine de phrases sans verbe ou mal conjuguées corrigées au passage. Restent au « vous » : une partie des textes `seo.*`, `description` et `longDescription`.
+- « L'avis ToolTrim » au « tu » sur 722 fiches (4 322 textes de `verdict` : « À garder si », « À éviter si », seuil). Conversion par règles, phrases à risque relues ; une quinzaine de phrases sans verbe ou mal conjuguées corrigées au passage. Puis le reste des textes français des fiches au « tu » : avantages, inconvénients, descriptions courtes et longues, textes pour Google (1 860 textes, 953 fiches). Les articles rattachés aux fiches ne sont pas concernés.
 - Prix : les descriptions Google de `videos-social`, `backlinkgenie` et `unorouter` ne citent plus que des montants de la grille vérifiée (`seoOverridePrices.spec.ts`).
 - Test `account-experience` sur téléphone : il ouvre la ligne « Compte et réglages » de l'écran « Plus » (menu du 04/12).
 - Système : `Checkbox`, `FormGrid` et `FormFull` gardés, délai `@ds-pending` prolongé de 30 jours (jusqu'au 25/01/2027), à confirmer par Michael ; leur page « Soumettre un outil » reste à brancher.

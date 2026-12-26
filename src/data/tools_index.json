@@ -164,7 +164,7 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "email-productivity",
-    "shortDescription": "Conception collaborative d’emails HTML, sans remplacer votre plateforme d’envoi.",
+    "shortDescription": "Conception collaborative d’emails HTML, sans remplacer ta plateforme d’envoi.",
     "shortDescriptionEn": "Collaborative HTML email design without replacing your sending platform.",
     "pricing": {
       "free": "Starter : 10 designs et 6 exports par mois. Essai Business de 15 jours.",
@@ -657,11 +657,11 @@
     "slug": "adcreative-ai",
     "name": "AdCreative.ai",
     "categoryId": "creation",
-    "shortDescription": "Création de visuels publicitaires par IA, avec variantes de marque et scoring pour préparer vos tests.",
+    "shortDescription": "Création de visuels publicitaires par IA, avec variantes de marque et scoring pour préparer tes tests.",
     "shortDescriptionEn": "AI ad creative generation, with brand variants and scoring to prepare campaign tests.",
     "pricing": {
       "free": "Essai de 7 jours avec 10 crédits annoncés.",
-      "paid": "Starter : 39 $US/mois en paiement mensuel, pour 10 crédits et 1 marque. L’offre annuelle affiche 20 $US/mois, facturés annuellement. Vérifiez le total, les options et le renouvellement à l’inscription."
+      "paid": "Starter : 39 $US/mois en paiement mensuel, pour 10 crédits et 1 marque. L’offre annuelle affiche 20 $US/mois, facturés annuellement. Vérifie le total, les options et le renouvellement à l’inscription."
     },
     "pricingEn": {
       "free": "7-day trial with 10 advertised credits.",
@@ -6281,7 +6281,7 @@
     "slug": "brandmark",
     "name": "Brandmark",
     "categoryId": "design-tools",
-    "shortDescription": "Outil de création de logos alimenté par IA. Génère automatiquement plusieurs concepts de logo basés sur votre description, puis permet la customisation et le téléchargement de fichiers vecteur, PNG et brand guidelines.",
+    "shortDescription": "Outil de création de logos alimenté par IA. Génère automatiquement plusieurs concepts de logo basés sur ta description, puis permet la customisation et le téléchargement de fichiers vecteur, PNG et brand guidelines.",
     "shortDescriptionEn": "AI-powered logo creation tool. Automatically generates multiple logo concepts based on your description, then allows customization and download of vector, PNG files, and brand guidelines.",
     "pricing": {
       "free": "Génération et prévisualisation des logos gratuite. Téléchargement des fichiers et brand kit nécessite un achat unique.",
@@ -9251,7 +9251,7 @@
     "slug": "clipwing",
     "name": "Clipwing",
     "categoryId": "creation",
-    "shortDescription": "Transforme vos longs vidéos en clips courts pour TikTok, Reels et Shorts avec l'IA.",
+    "shortDescription": "Transforme tes longs vidéos en clips courts pour TikTok, Reels et Shorts avec l'IA.",
     "shortDescriptionEn": "Turns long videos into short clips for TikTok, Reels and Shorts using AI.",
     "pricing": {
       "free": "3 clips gratuits",
@@ -11855,7 +11855,7 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "ai-general",
-    "shortDescription": "Montez podcasts et vidéos en modifiant leur transcription, avec des outils audio et IA intégrés.",
+    "shortDescription": "Monte podcasts et vidéos en modifiant leur transcription, avec des outils audio et IA intégrés.",
     "shortDescriptionEn": "Edit podcasts and videos through their transcript, with built-in audio and AI tools.",
     "pricing": {
       "free": "Free : 1 h de médias/mois et 100 crédits IA une seule fois.",
@@ -17047,7 +17047,7 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "creation",
-    "shortDescription": "Créez des présentations, documents et pages web à partir d’un plan, avec l’aide de l’IA.",
+    "shortDescription": "Crée des présentations, documents et pages web à partir d’un plan, avec l’aide de l’IA.",
     "shortDescriptionEn": "Create presentations, documents and web pages from an outline with AI assistance.",
     "pricing": {
       "free": "Free : 400 crédits à l’inscription, non renouvelables ; jusqu’à 10 diapositives par invite.",
@@ -19336,7 +19336,7 @@
     "slug": "guideless",
     "name": "Guideless",
     "categoryId": "ai-general",
-    "shortDescription": "Générateur de guide vidéo automatisé : enregistrez un workflow dans le navigateur, Guideless génère script, captions, smart zooms, highlights UI, et narration IA vocale. Export MP4, pas de watermark sur Pro.",
+    "shortDescription": "Générateur de guide vidéo automatisé : enregistre un workflow dans le navigateur, Guideless génère script, captions, smart zooms, highlights UI, et narration IA vocale. Export MP4, pas de watermark sur Pro.",
     "shortDescriptionEn": "Automated video guide generator: record a browser workflow, Guideless generates script, captions, smart zooms, UI highlights, and AI voice narration. MP4 export, no watermark on Pro.",
     "pricing": {
       "free": "Gratuit : jusqu'à 3 guides, partage, narration IA, voix IA (avec watermark).",
@@ -21654,7 +21654,7 @@
     "slug": "invision",
     "name": "InVision",
     "categoryId": "design-tools",
-    "shortDescription": "InVision, plateforme de prototypage fermée fin 2024 : migrez vers Figma.",
+    "shortDescription": "InVision, plateforme de prototypage fermée fin 2024 : migre vers Figma.",
     "shortDescriptionEn": "InVision, prototyping platform shut down in late 2024: move to Figma.",
     "pricing": {
       "free": "Service fermé depuis le 31 décembre 2024"
@@ -27537,7 +27537,7 @@
     "slug": "mem-ai",
     "name": "Mem AI",
     "categoryId": "ai-general",
-    "shortDescription": "Application de gestion des connaissances personnelles basée sur l'IA, qui organise automatiquement les notes via un assistant conversationnel et propose une recherche intelligente parmi vos contenus.",
+    "shortDescription": "Application de gestion des connaissances personnelles basée sur l'IA, qui organise automatiquement les notes via un assistant conversationnel et propose une recherche intelligente parmi tes contenus.",
     "shortDescriptionEn": "AI-powered personal knowledge management app that automatically organizes notes via conversational assistant and offers intelligent search across your content.",
     "pricing": {
       "free": "Version gratuite avec 25 notes par mois",
@@ -39906,7 +39906,7 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "email-productivity",
-    "shortDescription": "Tri des emails, récapitulatifs et rappels dans votre messagerie.",
+    "shortDescription": "Tri des emails, récapitulatifs et rappels dans ta messagerie.",
     "shortDescriptionEn": "Email sorting, digests and reminders in your existing mailbox.",
     "pricing": {
       "free": "Essai de 7 jours.",
@@ -43167,9 +43167,9 @@
     ],
     "betterAlternative": {
       "tool": "buzzsprout",
-      "reason": "Analytics plus fins et meilleur support si vous monétisez",
+      "reason": "Analytics plus fins et meilleur support si tu monétises",
       "saving": -12,
-      "performanceGain": "Analytics plus fins et meilleur support si vous monétisez"
+      "performanceGain": "Analytics plus fins et meilleur support si tu monétises"
     }
   },
   {
@@ -47529,7 +47529,7 @@
     "slug": "turbotic",
     "name": "Turbotic",
     "categoryId": "automation",
-    "shortDescription": "Créez, testez et suivez des workflows automatisés à partir d'instructions en langage naturel.",
+    "shortDescription": "Crée, teste et suis des workflows automatisés à partir d'instructions en langage naturel.",
     "shortDescriptionEn": "Create, test, and monitor automated workflows from natural-language instructions.",
     "pricing": {
       "free": "Offre gratuite : jusqu'à 3 automatisations, 100 exécutions et 100 chats",
@@ -51706,9 +51706,9 @@
     ],
     "betterAlternative": {
       "tool": "figma",
-      "reason": "Figma Dev Mode remplace Zeplin — inutile si vous avez Figma",
+      "reason": "Figma Dev Mode remplace Zeplin — inutile si tu as Figma",
       "saving": 8,
-      "performanceGain": "Figma Dev Mode remplace Zeplin — inutile si vous avez Figma"
+      "performanceGain": "Figma Dev Mode remplace Zeplin — inutile si tu as Figma"
     }
   },
   {
@@ -60338,7 +60338,7 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "ai-general",
-    "shortDescription": "Créez des applications de vision par ordinateur à partir d'une consigne, d'une vidéo ou de flux caméra.",
+    "shortDescription": "Crée des applications de vision par ordinateur à partir d'une consigne, d'une vidéo ou de flux caméra.",
     "shortDescriptionEn": "Build computer vision applications from a prompt, video, or camera feed.",
     "pricing": {
       "free": "Forfait gratuit permanent, sans carte bancaire, avec 5 crédits par jour dans la limite de 30 crédits par mois.",
@@ -60664,7 +60664,7 @@
       "notedOn": "2026-10-15"
     },
     "categoryId": "creation",
-    "shortDescription": "Transformez vos ressources produit en angles, scripts et variations vidéo pour tester des publicités e-commerce.",
+    "shortDescription": "Transforme tes ressources produit en angles, scripts et variations vidéo pour tester des publicités e-commerce.",
     "shortDescriptionEn": "Turn product assets into angles, scripts, and video variations for ecommerce ad testing.",
     "pricing": {
       "free": "Free : 0 $US/mois, avec 3 crédits par mois et des exports standard.",
@@ -60819,7 +60819,7 @@
       "notedOn": "2026-10-24"
     },
     "categoryId": "analytics",
-    "shortDescription": "Créez des QR codes dynamiques, modifiez leur destination après impression et suivez les scans de vos campagnes.",
+    "shortDescription": "Crée des QR codes dynamiques, modifie leur destination après impression et suis les scans de tes campagnes.",
     "shortDescriptionEn": "Create dynamic QR codes, update destinations after printing, and track scans across your campaigns.",
     "pricing": {
       "free": "QR codes statiques gratuits, sans modification de destination ni suivi des scans. Essai des fonctions payantes : 14 jours sans carte bancaire.",
@@ -60919,7 +60919,7 @@
     "slug": "influnity",
     "name": "Influnity",
     "categoryId": "creation",
-    "shortDescription": "Commandez une vidéo UGC ou organisez une publication avec un influenceur, avec contrat et paiement sur la plateforme.",
+    "shortDescription": "Commande une vidéo UGC ou organise une publication avec un influenceur, avec contrat et paiement sur la plateforme.",
     "shortDescriptionEn": "Order a UGC video or arrange an influencer post, with contracts and payment handled on the platform.",
     "pricing": {
       "free": "Inscription sans abonnement, sans carte bancaire.",
@@ -60962,7 +60962,7 @@
     "slug": "micro-man",
     "name": "Micro Man",
     "categoryId": "finance",
-    "shortDescription": "Gérez devis, factures et cotisations URSSAF depuis un outil pensé pour les micro-entrepreneurs en France.",
+    "shortDescription": "Gère devis, factures et cotisations URSSAF depuis un outil pensé pour les micro-entrepreneurs en France.",
     "shortDescriptionEn": "Manage quotes, invoices and URSSAF contributions in an app for French micro-entrepreneurs.",
     "pricing": {
       "free": "Solo : sans abonnement, pour un contact. Chaque facture électronique coûte 0,01 €.",
@@ -61011,7 +61011,7 @@
     "slug": "noryzia",
     "name": "Noryzia",
     "categoryId": "ai-general",
-    "shortDescription": "Recherchez dans vos documents et e-mails professionnels avec un assistant IA qui cite ses sources.",
+    "shortDescription": "Recherche dans tes documents et e-mails professionnels avec un assistant IA qui cite ses sources.",
     "shortDescriptionEn": "Search company documents and email with an AI assistant that cites its sources.",
     "pricing": {
       "free": "Démonstration sur demande.",
