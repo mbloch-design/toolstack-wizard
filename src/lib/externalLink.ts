@@ -79,6 +79,8 @@ const DOMAINES_EDITORIAUX_DOFOLLOW = new Set([
   "www.nebulasoftware.com",
   "keybrum.com",
   "www.keybrum.com",
+  "localdms.com",
+  "www.localdms.com",
 ]);
 
 /** Refuse les valeurs éditoriales corrompues que le navigateur interpréterait

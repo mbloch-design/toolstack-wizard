@@ -1,0 +1,431 @@
+{
+  "id": "localdms",
+  "slug": "localdms",
+  "name": "LocalDMS",
+  "category": "storage",
+  "shortDescription": "Gérer les documents, les versions et les validations sur ton serveur ou dans le cloud.",
+  "shortDescriptionEn": "Manage documents, revisions and approvals on your own server or in the cloud.",
+  "description": "Gérer les documents, les versions et les validations sur ton serveur ou dans le cloud.",
+  "longDescription": "Un contrat rangé dans un dossier partagé reste un fichier. LocalDMS en fait un document suivi : versions, accès par rôle, recherche dans le contenu et étapes de validation. Les listes de données peuvent relier les documents à des informations métier, comme la date de renouvellement d'un contrat ou le statut d'un fournisseur. Chaque collaborateur intervient sur la même information avec un historique, plutôt que de multiplier les pièces jointes.\n\nL'installation sur site cible Windows, mais les utilisateurs accèdent au logiciel depuis leur navigateur. L'offre hébergée évite de gérer le serveur ; elle fait l'objet d'un devis. L'édition Community permet de commencer gratuitement en local avec dix utilisateurs simultanés. Il ne faut pas confondre ce plafond avec le nombre de comptes créés. Les licences locales payantes sont perpétuelles ; la maintenance après la première année est facultative.\n\nL'éditeur documente l'OCR multilingue, le verrouillage des révisions, la recherche plein texte et les signatures d'approbation. Il demande toutefois de confirmer la disponibilité et les limites des Data Lists selon l'édition. Avant de remplacer un système documentaire existant, vérifie aussi la restauration des sauvegardes, l'export des métadonnées et de l'historique, ainsi que l'adéquation des signatures à tes exigences. Cette appréciation repose sur les pages publiques de l'éditeur, pas sur un essai du logiciel.",
+  "longDescriptionEn": "A contract in a shared folder is still just a file. LocalDMS turns it into a managed document with revision history, role-based access, full-text search and approval steps. Data Lists can tie documents to business records, such as a contract renewal date or the status of a supplier. Colleagues can work from one tracked record instead of passing attachments around.\n\nSelf-hosted deployment runs on Windows, while staff use a web browser. Managed hosting removes responsibility for the server and is priced by quote. Community Edition is a permanent free on-premises edition for ten concurrent users. That limit counts active sessions, not registered accounts. Paid on-premises licenses are perpetual; maintenance is optional after the first year.\n\nThe vendor documents multilingual OCR, revision locking, full-text search and approval signatures. However, it asks buyers to confirm Data Lists availability and limits by edition. Before replacing an existing system, also check backup restoration, export of metadata and revision histories, and whether approval signatures meet your requirements. This review is based on the vendor's public documentation rather than hands-on testing.",
+  "pricing": {
+    "free": "Community : gratuit en local jusqu'à 10 utilisateurs simultanés, sans limite de durée.",
+    "paid": "Professional : 750 $ (20 utilisateurs simultanés) ; Business : 3 000 $ (50) ; Corporate : 5 000 $ (100). Licences perpétuelles, maintenance facultative dès la deuxième année. Enterprise et SaaS hébergé sur devis."
+  },
+  "pricingEn": {
+    "free": "Community: free on-premises for up to 10 concurrent users, with no expiry.",
+    "paid": "Professional: $750 (20 concurrent users); Business: $3,000 (50); Corporate: $5,000 (100). Perpetual licenses, optional maintenance from year two. Enterprise and hosted SaaS by quote."
+  },
+  "pricing_v5": {
+    "compare_price_monthly_eur": 0,
+    "compare_plan_name": "Professional",
+    "compare_plan_kind": "one_time",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://localdms.com/pricing",
+    "source_domain": "localdms.com",
+    "location_sensitive": false,
+    "usage_sensitive": true,
+    "cautions": [
+      "Les tarifs locaux sont des acquisitions uniques en dollars, pas des abonnements mensuels. Community : dix utilisateurs simultanés, et non dix comptes.",
+      "Maintenance facultative à partir de la deuxième année : 10 % du prix de la licence par an ; infrastructure, sauvegardes, temps d'administration et taxes non inclus dans les prix de licence.",
+      "Le SaaS est sur devis, sans grille publique. Confirmer l'accès aux Data Lists et leurs limites par édition."
+    ],
+    "plans": [
+      {
+        "planKey": "community",
+        "displayName": "Community",
+        "summary": "Dix utilisateurs simultanés ; édition locale gratuite sans limite de durée.",
+        "featureHighlights": [
+          "Dix utilisateurs simultanés ; édition locale gratuite sans limite de durée."
+        ],
+        "detailsSourceUrl": "https://localdms.com/pricing",
+        "pricingUnit": "one_time",
+        "isFree": true,
+        "isComparePlan": false,
+        "nativeAmount": 0,
+        "nativeCurrency": "USD",
+        "billingPeriod": null,
+        "taxInclusion": "unknown",
+        "observedMarket": "international",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26"
+      },
+      {
+        "planKey": "professional",
+        "displayName": "Professional",
+        "summary": "Vingt utilisateurs simultanés ; licence perpétuelle.",
+        "featureHighlights": [
+          "Vingt utilisateurs simultanés ; licence perpétuelle."
+        ],
+        "detailsSourceUrl": "https://localdms.com/pricing",
+        "pricingUnit": "one_time",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 750,
+        "nativeCurrency": "USD",
+        "billingPeriod": null,
+        "taxInclusion": "unknown",
+        "observedMarket": "international",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26"
+      },
+      {
+        "planKey": "business",
+        "displayName": "Business",
+        "summary": "Cinquante utilisateurs simultanés ; licence perpétuelle.",
+        "featureHighlights": [
+          "Cinquante utilisateurs simultanés ; licence perpétuelle."
+        ],
+        "detailsSourceUrl": "https://localdms.com/pricing",
+        "pricingUnit": "one_time",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 3000,
+        "nativeCurrency": "USD",
+        "billingPeriod": null,
+        "taxInclusion": "unknown",
+        "observedMarket": "international",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26"
+      },
+      {
+        "planKey": "corporate",
+        "displayName": "Corporate",
+        "summary": "Cent utilisateurs simultanés ; licence perpétuelle.",
+        "featureHighlights": [
+          "Cent utilisateurs simultanés ; licence perpétuelle."
+        ],
+        "detailsSourceUrl": "https://localdms.com/pricing",
+        "pricingUnit": "one_time",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 5000,
+        "nativeCurrency": "USD",
+        "billingPeriod": null,
+        "taxInclusion": "unknown",
+        "observedMarket": "international",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26"
+      },
+      {
+        "planKey": "enterprise",
+        "displayName": "Enterprise",
+        "summary": "Au-delà de cent utilisateurs simultanés, sur devis.",
+        "featureHighlights": [
+          "Au-delà de cent utilisateurs simultanés, sur devis."
+        ],
+        "detailsSourceUrl": "https://localdms.com/pricing",
+        "pricingUnit": "custom",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": null,
+        "nativeCurrency": "USD",
+        "billingPeriod": null,
+        "taxInclusion": "unknown",
+        "observedMarket": "international",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26"
+      },
+      {
+        "planKey": "hosted",
+        "displayName": "SaaS / Hosted",
+        "summary": "Hébergement géré, devis selon les besoins et le stockage.",
+        "featureHighlights": [
+          "Hébergement géré, devis selon les besoins et le stockage."
+        ],
+        "detailsSourceUrl": "https://localdms.com/pricing-saas",
+        "pricingUnit": "custom",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": null,
+        "nativeCurrency": "USD",
+        "billingPeriod": null,
+        "taxInclusion": "unknown",
+        "observedMarket": "international",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26"
+      }
+    ]
+  },
+  "pricing_v5En": {
+    "compare_price_monthly_eur": 0,
+    "compare_plan_name": "Professional",
+    "compare_plan_kind": "one_time",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://localdms.com/pricing",
+    "source_domain": "localdms.com",
+    "location_sensitive": false,
+    "usage_sensitive": true,
+    "cautions": [
+      "On-premises prices are one-off USD license purchases, not monthly subscriptions. Community covers ten concurrent users, not ten accounts.",
+      "Optional maintenance from year two is 10% of the license price per year; infrastructure, backups, administration and taxes are not captured by license prices.",
+      "Hosted SaaS is quote-based. Confirm Data Lists availability and limits by edition."
+    ],
+    "plans": [
+      {
+        "planKey": "community",
+        "displayName": "Community",
+        "summary": "Ten concurrent users; permanent free on-premises edition.",
+        "featureHighlights": [
+          "Ten concurrent users; permanent free on-premises edition."
+        ],
+        "detailsSourceUrl": "https://localdms.com/pricing",
+        "pricingUnit": "one_time",
+        "isFree": true,
+        "isComparePlan": false,
+        "nativeAmount": 0,
+        "nativeCurrency": "USD",
+        "billingPeriod": null,
+        "taxInclusion": "unknown",
+        "observedMarket": "international",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26"
+      },
+      {
+        "planKey": "professional",
+        "displayName": "Professional",
+        "summary": "Twenty concurrent users; perpetual license.",
+        "featureHighlights": [
+          "Twenty concurrent users; perpetual license."
+        ],
+        "detailsSourceUrl": "https://localdms.com/pricing",
+        "pricingUnit": "one_time",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 750,
+        "nativeCurrency": "USD",
+        "billingPeriod": null,
+        "taxInclusion": "unknown",
+        "observedMarket": "international",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26"
+      },
+      {
+        "planKey": "business",
+        "displayName": "Business",
+        "summary": "Fifty concurrent users; perpetual license.",
+        "featureHighlights": [
+          "Fifty concurrent users; perpetual license."
+        ],
+        "detailsSourceUrl": "https://localdms.com/pricing",
+        "pricingUnit": "one_time",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 3000,
+        "nativeCurrency": "USD",
+        "billingPeriod": null,
+        "taxInclusion": "unknown",
+        "observedMarket": "international",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26"
+      },
+      {
+        "planKey": "corporate",
+        "displayName": "Corporate",
+        "summary": "One hundred concurrent users; perpetual license.",
+        "featureHighlights": [
+          "One hundred concurrent users; perpetual license."
+        ],
+        "detailsSourceUrl": "https://localdms.com/pricing",
+        "pricingUnit": "one_time",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 5000,
+        "nativeCurrency": "USD",
+        "billingPeriod": null,
+        "taxInclusion": "unknown",
+        "observedMarket": "international",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26"
+      },
+      {
+        "planKey": "enterprise",
+        "displayName": "Enterprise",
+        "summary": "More than one hundred concurrent users, by quote.",
+        "featureHighlights": [
+          "More than one hundred concurrent users, by quote."
+        ],
+        "detailsSourceUrl": "https://localdms.com/pricing",
+        "pricingUnit": "custom",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": null,
+        "nativeCurrency": "USD",
+        "billingPeriod": null,
+        "taxInclusion": "unknown",
+        "observedMarket": "international",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26"
+      },
+      {
+        "planKey": "hosted",
+        "displayName": "SaaS / Hosted",
+        "summary": "Managed hosting, quoted by team requirements and storage.",
+        "featureHighlights": [
+          "Managed hosting, quoted by team requirements and storage."
+        ],
+        "detailsSourceUrl": "https://localdms.com/pricing-saas",
+        "pricingUnit": "custom",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": null,
+        "nativeCurrency": "USD",
+        "billingPeriod": null,
+        "taxInclusion": "unknown",
+        "observedMarket": "international",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26"
+      }
+    ]
+  },
+  "websiteUrl": "https://localdms.com/",
+  "affiliateLink": "",
+  "pros": [
+    "Documents versionnés, recherche plein texte et OCR dans une même interface.",
+    "En local, licence gratuite pérenne pour une petite équipe ; licences payantes sans renouvellement obligatoire.",
+    "Approbations, droits d'accès et journal d'activité pour les documents sensibles.",
+    "Hébergement au choix, sur serveur Windows ou géré par l'éditeur."
+  ],
+  "prosEn": [
+    "Version-controlled documents with full-text search and OCR.",
+    "Permanent free on-premises edition for small teams; paid perpetual licenses without mandatory renewal.",
+    "Approval workflows, access controls and activity logs for sensitive documents.",
+    "Choice of self-hosted Windows deployment or managed hosting."
+  ],
+  "cons": [
+    "L'installation locale suppose une infrastructure Windows et la responsabilité des sauvegardes.",
+    "Tarif hébergé sur devis ; difficile de comparer immédiatement le coût total.",
+    "Disponibilité et limites des Data Lists à confirmer par édition.",
+    "Migration des historiques, métadonnées et pièces liées à éprouver avant engagement."
+  ],
+  "consEn": [
+    "Self-hosting requires Windows infrastructure and responsibility for backups.",
+    "Hosted pricing is quote-based, making total cost harder to compare upfront.",
+    "Data Lists availability and limits must be confirmed by edition.",
+    "Test migration of histories, metadata and linked documents before committing."
+  ],
+  "useCases": [
+    "Retrouver la version validée d'un contrat et son échéance dans un registre.",
+    "Numériser les factures et rechercher un texte extrait par OCR.",
+    "Organiser la revue et l'approbation d'une procédure qualité ou d'un dossier fournisseur."
+  ],
+  "useCasesEn": [
+    "Find a contract's approved version and renewal date in one register.",
+    "Scan invoices and search the OCR-extracted text.",
+    "Review and approve a quality procedure or supplier file."
+  ],
+  "relevantFor": [
+    "Petites équipes administratives",
+    "PME avec documents sensibles",
+    "Équipes qualité et opérations"
+  ],
+  "relevantForEn": [
+    "Small administrative teams",
+    "SMBs with sensitive documents",
+    "Quality and operations teams"
+  ],
+  "verdict": {
+    "keepIf": [
+      "Tu veux contrôler les révisions et les accès sans dépendre d'une multiplication de fichiers partagés."
+    ],
+    "avoidIf": [
+      "Tu veux seulement synchroniser des fichiers depuis un appareil mobile.",
+      "Tu n'as ni infrastructure Windows ni budget pour un hébergement géré."
+    ],
+    "threshold": "Fais circuler un vrai contrat, vérifie les permissions par rôle et tente de récupérer une ancienne version avant de migrer tout ton stock."
+  },
+  "verdictEn": {
+    "keepIf": [
+      "You need control over revisions and access without multiplying shared files."
+    ],
+    "avoidIf": [
+      "You only need mobile file sync.",
+      "You lack Windows infrastructure and budget for managed hosting."
+    ],
+    "threshold": "Run one real contract through approval, check permissions by role and retrieve an older revision before migrating the rest."
+  },
+  "alternatives": [
+    "sharepoint",
+    "box",
+    "airslate"
+  ],
+  "soloRelevance": "low",
+  "teamRelevance": "high",
+  "tool_type": "gestion",
+  "substitutable": true,
+  "substitution_cluster_v2": "file-storage",
+  "toolTrimRating": {
+    "valeurAjoutee": 4,
+    "simplicite": 3,
+    "utilisation": 3,
+    "puissance": 4,
+    "reversibilite": 3,
+    "notedOn": "2026-12-26",
+    "lastActivityVerifiedOn": null,
+    "evidence": {
+      "valeurAjoutee": "Gestion documentaire, registre et approbations dans le même outil. https://localdms.com/features",
+      "simplicite": "Accès navigateur et base intégrée, mais installation et administration Windows pour un déploiement local. https://localdms.com/pricing",
+      "utilisation": "Usages de gestion de contrats et documents ; interface et déploiement non testés. https://localdms.com/features",
+      "puissance": "OCR, révisions, permissions et approbations documentés, Data Lists à confirmer selon édition. https://localdms.com/features",
+      "reversibilite": "Export CSV des listes et hébergement local, migration SaaS/local annoncée ; export exhaustif de l'historique non démontré. https://localdms.com/pricing-saas"
+    },
+    "evidenceEn": {
+      "valeurAjoutee": "Document control, business registers and approvals in one tool. https://localdms.com/features",
+      "simplicite": "Browser access and bundled database, but local deployment needs Windows installation and administration. https://localdms.com/pricing",
+      "utilisation": "Contract and document workflows described; interface and deployment not tested. https://localdms.com/features",
+      "puissance": "OCR, revisions, permissions and approvals documented; Data Lists depend on edition. https://localdms.com/features",
+      "reversibilite": "CSV list export and self-hosting; SaaS-to-on-prem migration claimed, full history export not demonstrated. https://localdms.com/pricing-saas"
+    }
+  },
+  "tagline": {
+    "fr": "Gérer les documents, les versions et les validations sur ton serveur ou dans le cloud.",
+    "en": "Manage documents, revisions and approvals on your own server or in the cloud."
+  },
+  "seo": {
+    "metaDescriptionFr": "LocalDMS centralise documents, recherche OCR et validations. Découvre les licences locales, l'hébergement et les limites pour les petites équipes.",
+    "presentationTitleFr": "LocalDMS : pour quel usage ?",
+    "presentationMetaDescriptionFr": "Gérer les documents, les versions et les validations sur ton serveur ou dans le cloud.",
+    "idealForFr": "Petites équipes administratives, PME avec documents sensibles, Équipes qualité et opérations",
+    "prixTitleFr": "Prix de LocalDMS : {price}",
+    "prixMetaDescriptionFr": "Édition Community gratuite, licences perpétuelles sur serveur Windows et hébergement SaaS sur devis. Compare les capacités et les coûts.",
+    "altTitleFr": "Alternatives à LocalDMS",
+    "altMetaDescriptionFr": "Compare LocalDMS à SharePoint, Box et airSlate pour les documents et les validations.",
+    "avisTitleFr": "Avis LocalDMS",
+    "avisMetaDescriptionFr": "LocalDMS : {rating}. Contrôle documentaire et approbations, avec installation locale ou hébergée.",
+    "metaDescriptionEn": "LocalDMS brings document control, OCR and approvals together. Explore on-premises licensing, managed hosting and limitations for small teams.",
+    "presentationTitleEn": "LocalDMS: who is it for?",
+    "presentationMetaDescriptionEn": "Manage documents, revisions and approvals on your own server or in the cloud.",
+    "idealForEn": "Small administrative teams, SMBs with sensitive documents, Quality and operations teams",
+    "prixTitleEn": "LocalDMS pricing: {price}",
+    "prixMetaDescriptionEn": "Free on-premises Community edition, perpetual Windows server licenses and managed SaaS by quote. Compare capacities and costs.",
+    "altTitleEn": "Alternatives to LocalDMS",
+    "altMetaDescriptionEn": "Compare LocalDMS with SharePoint, Box and airSlate for document control and approvals.",
+    "avisTitleEn": "LocalDMS review",
+    "avisMetaDescriptionEn": "LocalDMS: {rating}. Document control and approvals with self-hosted or managed deployment."
+  },
+  "lifecycle": {
+    "status": "active",
+    "note": null,
+    "checkedOn": "2026-12-26"
+  },
+  "research": {
+    "researchedOn": "2026-12-26",
+    "sources": 3
+  }
+}

@@ -101,6 +101,7 @@ function run(label, command, args) {
 }
 
 console.log("Tooltrim — build production reproductible");
+run("Assemblage des fiches individuelles", "node", ["scripts/catalog/materialize-submitted-tools.mjs"]);
 run("Index léger des outils", "node", ["scripts/gen-tools-index.mjs"]);
 run("Prix natifs attestés", "node", ["scripts/gen-native-prices.mjs"]);
 run("Données des pages « meilleurs outils »", "node", ["scripts/gen-best-of-guides-data.mjs"]);

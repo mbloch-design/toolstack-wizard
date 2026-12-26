@@ -94,6 +94,16 @@ Pour une fiche isolée (soumission, partenaire, demande ponctuelle) qui va direc
 `src/data/tools_v4.json`, sans passer par Supabase. But : une seule lecture du site, une seule
 rédaction, des contrôles par script, un seul build par lot.
 
+**Publication par lots, stockage individuel (26/12/2026).** Les nouvelles fiches validées sont
+déposées en fichiers `src/data/submitted-tools/<slug>.json` dans un seul commit par lot.
+L’assemblage automatique lors de npm ci, npm run dev/test/build et du build de production
+les ajoute au catalogue historique, puis régénère l’index. Le fichier volumineux historique
+reste versionné en l’état : ne pas committer ses modifications générées ni celles de l’index.
+Partir d’un checkout propre lors d’une mise à jour des fiches individuelles ; une collision
+avec un outil historique différent est bloquée, jamais écrasée silencieusement.
+L’allowlist des liens officiels reste explicite (test obligatoire pour chaque dofollow).
+Un lot = un commit et un déploiement.
+
 1. **Collecte, sans modèle.**
    `node scripts/catalog/submission-intake.mjs --url=https://exemple.com --slug=exemple`
    Un passage sur le sitemap (40 pages au plus) : badge ToolTrim présent ou absent, page et `rel`,
@@ -107,17 +117,21 @@ rédaction, des contrôles par script, un seul build par lot.
    et `pricing_v5En` ; un prix en dollars est converti au taux des autres fiches (5,11/5,95) dans
    `compare_price_monthly_eur`. Sonnet suffit pour cette étape ; Opus si le produit est technique.
 3. **Contrôle et insertion, sans modèle.**
-   `node scripts/catalog/add-submitted-tool.mjs --slug=exemple --check`, puis sans `--check`.
-   Ajouter `--dofollow` seulement sur décision de Michael (lien officiel hors `nofollow`), et
-   `--replace` pour mettre à jour une fiche existante. Le script refuse un champ vide, moins de
-   3 avantages, limites ou usages, une alternative absente du catalogue, un montant dans le texte,
-   le vouvoiement et les mots interdits, puis régénère `tools_index.json`.
-   Il supprime ensuite `intake.json` : c'est une copie brute du site, ignorée par Git, qui ne
-   sert qu'à rédiger. Une mise à jour (`--replace`) relance donc d'abord la collecte.
+   `node scripts/catalog/add-submitted-tool.mjs --slug=exemple --check` sur un checkout
+   où l’outil n’est pas encore présent. Le script contrôle champs, avantages, limites, usages,
+   alternatives, montants et style. Copier ensuite `research/submissions/<slug>/entry.json`
+   vers `src/data/submitted-tools/<slug>.json` pour chaque fiche du lot.
+   Si le lien officiel doit être dofollow sur décision de Michael, le script historique
+   exécuté localement avec `--dofollow` ajoute aussi l'hôte à l'allowlist et le test.
+   Ne committer **ni** le catalogue volumineux généré localement **ni** son index ; committer
+   seulement les fichiers individuels, les éventuels changements d'allowlist et les sources utiles.
+   Conserver `--replace` pour les interventions explicitement prévues sur le catalogue historique.
+   `npm run catalog:materialize` constitue le catalogue complet et l'index sans doublon.
 4. **Un build par lot**, pas par fiche : `npm run build` une fois les fiches du lot insérées,
    puis vérifier le `rel` du lien officiel dans `dist/fr/tool/<slug>/index.html`. Chaque fiche
-   ajoute des pages : relever le plafond de fichiers de `scripts/audit-build-output.mjs` d'après
-   le compte mesuré, avec une ligne datée.
+   ajoute des pages : le plafond de fichiers évolue avec le nombre d'entrées distinctes
+   du catalogue (voir `scripts/catalog/file-count-budget.mjs`). Les budgets en octets et
+   les autres garde-fous restent inchangés.
 5. **Rapport** de 12 lignes au plus (prompt A0), puis commit des seuls fichiers de la fiche.
 
 ## Git

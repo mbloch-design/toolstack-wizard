@@ -4,6 +4,12 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "catalog:materialize": "node scripts/catalog/materialize-submitted-tools.mjs && node scripts/gen-tools-index.mjs",
+    "postinstall": "npm run catalog:materialize",
+    "predev": "npm run catalog:materialize",
+    "test:catalog-materialization": "node --test scripts/catalog/file-count-budget.test.mjs scripts/catalog/materialize-submitted-tools.test.mjs",
+    "pretest": "npm run test:catalog-materialization && npm run catalog:materialize",
+    "prebuild:dev": "npm run catalog:materialize",
     "dev": "vite",
     "build": "node scripts/build-production.mjs",
     "gen:tools-index": "node scripts/gen-tools-index.mjs",

@@ -3,6 +3,7 @@
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
+import { catalogueFileBudget } from "./catalog/file-count-budget.mjs";
 
 const root = path.resolve("dist");
 const MiB = 1024 * 1024;
@@ -69,7 +70,9 @@ const budgets = {
   // critical-CSS assets rise from 1,142 to 1,228 as both sides' styles combine; CSS bytes stay under their ceiling. Ceiling +10.
   // 2026-12-25: ten bilingual catalogue additions and their generated routes/CSS.
   // Measured 15,946 files (810.9 MiB total); retain 10-file headroom, byte ceilings unchanged.
-  files: 15_956,
+  // 2026-12-26: grow the file allowance with distinct catalogue records,
+  // not with a manually raised fixed ceiling for every fiches release.
+  files: catalogueFileBudget(JSON.parse(fs.readFileSync("src/data/tools_v4.json", "utf8"))),
   // Four-listing release: measured total 850.2 MiB after Pixlr addition.
   // 2026-10-02 (US-NAV-01): search and menu buttons in the shared topbar add
   // about 2 KB of markup and critical CSS to each of the ~13,100 pages, plus
@@ -190,6 +193,7 @@ const largestStackCatalogShard = stackCatalogShards.reduce(
 const formatMiB = (bytes) => `${(bytes / MiB).toFixed(1)} MiB`;
 
 console.log(`Build output: ${files.length} files, ${formatMiB(totalBytes)}`);
+console.log(`  Catalogue-adjusted file budget: ${budgets.files}`);
 console.log(`  HTML: ${byExtension.get(".html")?.files || 0} files, ${formatMiB(htmlBytes)}`);
 console.log(`  JavaScript: ${byExtension.get(".js")?.files || 0} files, ${formatMiB(javascriptBytes)}`);
 console.log(`  CSS: ${byExtension.get(".css")?.files || 0} files, ${formatMiB(cssBytes)}`);
