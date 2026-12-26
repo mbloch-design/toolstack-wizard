@@ -10,7 +10,7 @@ Relevé du 26/12/2026. Mission : analyse seulement, aucune fiche rédigée ici. 
 
 1. Leur force est l'étendue, pas la profondeur : 335 serveurs MCP et 146 skills, contre 24 et 72 chez nous.
 2. Les rattraper en nombre serait une erreur : 109 outils ont un MCP chez eux et une fiche outil chez nous, mais une bonne part vise les développeurs.
-3. Leur angle mort est la France. Site en anglais seulement ; aucun des serveurs français de facturation et de banque trouvés (Abby, Shine, Sellsy, Axonaut, Evoliz, Pennylane, Qonto) n'est dans leur liste de MCP ; côté français, ils ont surtout folk et lemlist. C'est là qu'il faut commencer.
+3. Ce qui nous distingue partout dans le monde, c'est le contenu : nos 28 fiches MCP ont toutes un avis, 84 situations concrètes au total et 87 pièges, chacun avec sa source. Rien de tel n'a été vu dans les fiches MCP de Toolfolio que nous avons lues. L'angle « d'abord la France » de la première version est abandonné (décision de Michael, 26/12 : ToolTrim est international).
 4. Leurs articles répondent à des questions précises (« est-ce gratuit », « alternatives à », « comment connecter »). C'est le format à reprendre pour l'IA, avec nos mots et nos faits.
 
 ## 2. Ce qu'ils couvrent (constaté)
@@ -68,15 +68,32 @@ Sitemap de toolfolio.com : 5 547 adresses, sans version française (aucun `hrefl
 | Avis, situations, pièges | non vus | oui, sourcés |
 | Articles IA de type « gratuit ? », « alternatives » | 172 articles au total | à vérifier dans les 108 guides |
 
-**Nous manquons de** : la facturation française branchée à l'IA ; l'e-mailing hors Brevo ; WordPress ; la gestion de projet hors Notion et ClickUp ; la planification des réseaux hors Buffer ; et quelques outils d'IA courants (§5, D).
+**Nous manquons de** : l'e-mailing hors Brevo ; WordPress ; la gestion de projet hors Notion et ClickUp ; la planification des réseaux hors Buffer ; et quelques outils d'IA courants (§5, D).
 
-**Nous avons déjà mieux** : la langue, l'avis, les situations concrètes et la sécurité. Ajouter des fiches minces ferait perdre cet avantage.
+**Nous avons déjà mieux** : l'avis, les situations concrètes, les pièges sourcés, la sécurité, et les deux langues. Ajouter des fiches minces ferait perdre cet avantage.
 
 ## 5. Fiches à créer, par priorité
 
+### Ordre révisé le 26/12, pour un public international (remplace l'ordre A, B, C, D ci-dessous)
+
+Critères : outil utilisé partout, fiche outil déjà au catalogue, serveur de l'éditeur, et l'expression « nom + mcp » proposée par Google en anglais (États-Unis). Une suggestion prouve que des gens tapent ces mots, pas combien.
+
+| Lot | Fiches MCP | Remarque |
+|---|---|---|
+| 2, en cours | WordPress.com, Mailchimp, Metricool, Trello, n8n ; skills Airtable et HubSpot | inchangé, tous internationaux |
+| 3 | Asana, Todoist, Framer, Semrush, Wix, PayPal, Linear | nombreuses suggestions pour chacun ; PayPal couvre la facturation à l'international |
+| 4 | Cal.com, Typeform, MailerLite, Microsoft Clarity, Jotform, monday, Zoom | moins de suggestions pour Cal.com, Typeform, MailerLite et Jotform |
+| 5, à vérifier d'abord chez l'éditeur | QuickBooks, Xero, Kit, beehiiv, Squarespace, ElevenLabs, HeyGen, Descript, Loom, Toggl | QuickBooks et Xero : serveurs officiels à installer sur l'ordinateur, plutôt techniques ; beehiiv : ouverture progressive |
+| Écartés | FreshBooks, Wave, Harvest, Google Search Console | aucun serveur officiel trouvé, seulement des projets tiers |
+| Arrêtés | Evoliz, Systeme.io | propres à la France ou de portée limitée |
+
+Les fiches françaises déjà écrites (Abby, Shine, Axonaut, Sellsy, Pennylane, Qonto) restent, sans suite.
+Outils d'IA : DeepL, Claude Code, Codex, Fireflies, tl;dv et Synthesia avant Photoroom et Napkin.
+
+
 « Source » : page de l'éditeur ouverte le 26/12 et parlant bien du MCP, sauf mention contraire. Cela prouve l'existence du serveur, pas ses droits, son forfait ni ses limites : tout reste à lire avant d'écrire.
 
-### A. D'abord : la facturation et la gestion françaises
+### A. (Ancien ordre, abandonné) La facturation et la gestion françaises
 
 | # | Fiche MCP | Fiche outil | Source | À vérifier |
 |---:|---|---|---|---|
@@ -89,9 +106,9 @@ Sitemap de toolfolio.com : 5 547 adresses, sans version française (aucun `hrefl
 
 Indy et Tiime : aucun serveur officiel trouvé. Un projet non officiel existe pour Tiime ; ne pas en faire une fiche.
 
-**Page qui les relie** : « Quel logiciel de facturation brancher à ton assistant IA ? » (Pennylane, Qonto, Abby, Shine, Axonaut, Sellsy). C'est la page la plus originale de cette liste.
+**Page qui les relie** : « Quel logiciel de facturation brancher à ton assistant IA ? ». Écrite dans l'autre fil ; à ouvrir à Stripe et PayPal pour servir tout le monde.
 
-### B. Ensuite : les outils courants d'un freelance
+### B. Les outils courants d'un freelance
 
 Les fiches outils existent toutes.
 
@@ -163,9 +180,8 @@ Pour le référencement, elles comptent sans doute autant que les fiches (suppos
 
 ## 6. Ordre conseillé et garde-fous
 
-1. **Premier lot (7 pages)** : Abby (outil et MCP), Shine, Axonaut, Sellsy, Mistral Vibe, puis le comparatif de facturation.
-2. **Deuxième lot** : WordPress.com, Mailchimp, Metricool, Trello, n8n, plus les skills Airtable et HubSpot.
-3. Mesurer un mois dans Search Console avant le reste de la partie B.
+1. Suivre les lots 2 à 4 du tableau révisé en tête du §5, en écrivant l'anglais avec autant de soin que le français.
+2. Mesurer un mois dans Search Console entre deux lots, dans les deux langues.
 
 - La roadmap conditionne l'extension « S2 » à un contrôle de fraîcheur et à des impressions sur la première série. Le premier existe ; le second reste à regarder. Un premier lot court respecte l'esprit de la règle, mais c'est à Michael de trancher.
 - Même niveau que les 24 fiches actuelles : avis, situations, pièges, sources. Sinon, ne pas publier.
@@ -177,3 +193,4 @@ Pour le référencement, elles comptent sans doute autant que les fiches (suppos
 - Sitemap complet de toolfolio.com, 12 pages prélevées et 60 fiches MCP lues pour l'éditeur et l'identification (59 lisibles) ; `robots.txt` autorise ces pages.
 - Rapprochement des noms avec notre catalogue par slug et par nom : des homonymes sont possibles. Il complète `research/agent-trial/toolfolio-overlap-2026-11-16.json`.
 - Pages des éditeurs ouvertes une à une ; une réponse correcte ne vaut pas lecture complète.
+- Révision internationale : suggestions de Google relevées en anglais (États-Unis) le 26/12, et recherche rapide de serveurs officiels pour QuickBooks, Xero, FreshBooks, Wave, Harvest, Kit et beehiiv, non confirmée sur les pages des éditeurs.
