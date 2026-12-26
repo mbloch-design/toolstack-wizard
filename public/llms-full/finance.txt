@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — finance
 # Generated from src/data/tools_index.json
-# Family: finance (63 of 1276 canonical tools)
+# Family: finance (64 of 1273 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -101,38 +101,42 @@
     "website": "https://axonaut.com",
     "category": "finance",
     "pricing": {
-      "free": "Essai gratuit de 15 jours ; abonnement requis ensuite.",
-      "paid": "Abonnement (tout inclus): à partir de ~34,99 € HT/mois (annuel), jusqu'à ~69,99 € HT/mois sans engagement - par entreprise, options en plus"
+      "free": "Pas de plan gratuit, essai de 15 jours.",
+      "paid": "97 € HT/mois par utilisateur sans engagement ; de 77,60 € à 58,20 € selon un engagement d'un à trois ans."
     },
-    "description_fr": "ERP français tout-en-un pour TPE/PME : CRM, facturation (conforme facturation électronique), comptabilité, trésorerie, gestion de projet, notes de frais et stock dans une seule plateforme.",
-    "description_en": "All-in-one French ERP for small and medium businesses: CRM, invoicing (compliant with e-invoicing), accounting, cash flow, project management, expense tracking, and inventory in one platform.",
-    "price_verified_on": "2026-08-30",
+    "description_fr": "Logiciel de gestion français pour TPE et PME : clients, devis, factures, trésorerie, projets, notes de frais et stock au même endroit, avec un accès pour ton assistant IA.",
+    "description_en": "French business software for small companies: clients, quotes, invoices, cash flow, projects, expenses and stock in one place, with access for your AI assistant.",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
-      "keep_if": "Tu es une TPE/PME française et veux tout centraliser",
-      "avoid_if": "Tu n'as besoin que d'un CRM ou que d'une facturation",
+      "score": "3.6/5",
+      "label": "Très bon",
+      "keep_if": "Tu gères une TPE française et tu veux clients, devis, factures et projets au même endroit",
+      "avoid_if": "Tu es seul et tu n'as besoin que de facturer",
       "strengths": [
-        "Tout-en-un CRM + facturation + compta",
-        "Conforme à la facturation électronique",
-        "Tarif par entreprise, pas par utilisateur"
+        "Tous les modules dans une seule offre, du devis au stock",
+        "Plateforme Agréée pour la facturation électronique",
+        "Accès pour assistant IA compris dans l'abonnement"
       ],
       "weaknesses": [
-        "Surtout pertinent sur le marché français",
-        "Pas de palier gratuit permanent",
-        "Tout-en-un moins profond qu'un spécialiste sur chaque brique"
+        "Le prix se compte par utilisateur : chaque personne en plus coûte autant que la première",
+        "Les remises demandent un engagement d'un à trois ans",
+        "Pas de plan gratuit, seulement un essai"
       ]
     },
     "verdict_en": {
-      "keep_if": "You're a French small business and want to centralise everything",
-      "avoid_if": "You only need a CRM or only invoicing",
+      "score": "3.6/5",
+      "label": "Very good",
+      "keep_if": "You run a small French company and want clients, quotes, invoices and projects in one place",
+      "avoid_if": "You work alone and only need to invoice",
       "strengths": [
-        "All-in-one CRM + invoicing + accounting",
-        "Compliant with French e-invoicing",
-        "Per-company pricing, not per-user"
+        "Every module in a single plan, from quotes to stock",
+        "Approved platform for French e-invoicing",
+        "AI assistant access included in the subscription"
       ],
       "weaknesses": [
-        "Mostly relevant to the French market",
-        "No permanent free tier",
-        "All-in-one is shallower than a specialist per module"
+        "Priced per user: each extra person costs as much as the first",
+        "Discounts require a one- to three-year commitment",
+        "No free plan, only a trial"
       ]
     }
   },
@@ -314,7 +318,7 @@
     "category": "finance",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 25,21 $/mois, plan Base plan."
+      "paid": "Dès 25,21 $/mois en paiement annuel, plan Base plan."
     },
     "description_fr": "Dext capture justificatifs et factures par OCR et les transmet à ton logiciel de comptabilité, avec des options d'extraction vendues séparément.",
     "description_en": "Dext captures receipts and invoices with OCR and pushes them into your accounting software, with extraction add-ons sold separately.",
@@ -355,10 +359,13 @@
     "url_en": "https://tooltrim.com/en/tool/docyt",
     "website": "https://docyt.com",
     "category": "finance",
-    "pricing": "Impact à 299$/mois minimum ; paliers supérieurs à 499$, 799$ et 999$+ selon le volume de transactions.",
-    "description_fr": "Comptabilité automatisée par IA pour entreprises multi-sites avec rapprochement de revenus.",
-    "description_en": "AI-automated accounting for multi-location businesses with revenue reconciliation.",
-    "price_verified_on": "2026-03-13",
+    "pricing": {
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "Prix non public : devis par établissement, utilisateurs illimités."
+    },
+    "description_fr": "Comptabilité assistée par IA pour hôtels, restaurants et franchises à plusieurs sites.",
+    "description_en": "AI-assisted accounting for hotels, restaurants and multi-site franchises.",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
       "keep_if": "Tu es un petit business ou cabinet comptable cherchant automation de la clôture mensuelle",
       "avoid_if": "Tu es une micro-entreprise avec très peu de transactions",
@@ -368,9 +375,9 @@
         "Intelligence reporting avancée basée sur 128B+ données"
       ],
       "weaknesses": [
-        "Pas de tarification publique transparente",
-        "Peut nécessiter onboarding et configuration",
-        "Essai gratuit limité à 7 jours"
+        "Aucun prix public",
+        "Contrat annuel",
+        "Pensé pour le marché américain"
       ]
     },
     "verdict_en": {
@@ -382,9 +389,9 @@
         "Advanced reporting intelligence from 128B+ data points"
       ],
       "weaknesses": [
-        "No transparent public pricing",
-        "May require onboarding and setup",
-        "Free trial limited to 7 days"
+        "No public price",
+        "Annual contract",
+        "Built for the US market"
       ]
     }
   },
@@ -397,7 +404,7 @@
     "category": "finance",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 19,75 $/mois, plan Starter."
+      "paid": "Dès 19,75 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Crée une LLC ou une C Corp américaine pour les fondateurs non-résidents ou solo, avec des offres payantes séparées pour la conformité et la comptabilité.",
     "description_en": "Forms a US LLC or C Corp for non-resident and solo founders, with separate paid plans for compliance and bookkeeping.",
@@ -734,7 +741,7 @@
     "category": "finance",
     "pricing": {
       "free": "Plan gratuit : Facturation électronique illimitée (plateforme agréée DGFiP), devis et factures illimités, comptabilité automatisée ; les déclarations fiscales obligatoires sont exclues",
-      "paid": "Dès 9 €/mois, plan Plus."
+      "paid": "Dès 9 €/mois en paiement annuel, plan Plus."
     },
     "description_fr": "Indy gère la facturation, les devis et la comptabilité des freelances français, avec les déclarations fiscales obligatoires incluses sur le forfait Premium.",
     "description_en": "Indy handles invoicing, quotes and bookkeeping for French freelancers, with mandatory tax declarations added on the Premium plan.",
@@ -950,18 +957,18 @@
     "slug": "megahr",
     "url_fr": "https://tooltrim.com/fr/tool/megahr",
     "url_en": "https://tooltrim.com/en/tool/megahr",
-    "website": "https://try.megahr.com/j41a7b17mmfs",
+    "website": "https://www.megahr.com/",
     "category": "finance",
     "pricing": {
-      "free": "Essai gratuit 15 jours",
-      "paid": "À partir de 4€/salarié/mois"
+      "free": "Pas de plan gratuit permanent affiché.",
+      "paid": "Dès 82 $/mois en paiement annuel, plan Starter ; modules d'IA en plus."
     },
-    "description_fr": "Solution RH et paie pour gérer salariés et congés.",
-    "description_en": "HR and payroll solution to manage employees and leave.",
+    "description_fr": "Assistant IA de recrutement : tri des candidatures, entretiens et synthèses pour décider.",
+    "description_en": "AI hiring assistant: application screening, interviews and summaries to help you decide.",
     "alternatives": [
       "indy"
     ],
-    "price_verified_on": "2026-03-13",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
       "keep_if": "Tu recrutes beaucoup et as des équipes RH réduites",
       "avoid_if": "Tu fais des recrutements très ponctuels (< 5/an)",
@@ -1265,7 +1272,7 @@
       ],
       "weaknesses": [
         "Des frais de plateforme et de traitement des paiements sont prélevés sur chaque revenu",
-        "L'audience est liée à Patreon plutôt qu'à un canal que vous contrôlez",
+        "L'audience est liée à Patreon plutôt qu'à un canal que tu contrôles",
         "Moins de contrôle et de personnalisation qu'une solution auto-hébergée"
       ]
     },
@@ -1720,7 +1727,7 @@
     "category": "finance",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 8 €/mois, plan Essentials."
+      "paid": "Dès 8 €/mois en paiement annuel, plan Essentials."
     },
     "description_fr": "Rydoo numérise les reçus et automatise l'approbation des notes de frais pour des équipes dans plusieurs pays, vendu par blocs de 5 postes minimum.",
     "description_en": "Rydoo scans receipts and automates expense approval for teams across multiple countries, with plans sold in blocks of at least 5 seats.",
@@ -1804,7 +1811,7 @@
     "category": "finance",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 71,25 $/mois, plan Core."
+      "paid": "Dès 71,25 $/mois en paiement annuel, plan Core."
     },
     "description_fr": "SamCart propose des pages de paiement hébergées, optimisées pour la conversion, pour produits numériques, formations et abonnements, avec IA intégrée et essai de 7 jours.",
     "description_en": "SamCart provides hosted, conversion-focused checkout pages for digital products, courses and subscriptions, with built-in AI optimization tools and a 7-day trial.",
@@ -2240,38 +2247,38 @@
     "website": "https://sweep.net",
     "category": "finance",
     "pricing": {
-      "free": "",
-      "paid": "À partir de ~250$/mois (fonctionnalités limitées), niveaux supérieurs sur devis"
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "Prix non public, sur devis après une démo."
     },
-    "description_fr": "Plateforme de gestion carbone et ESG orientée mid-market, à partir de ~250$/mois.",
-    "description_en": "Carbon and ESG management platform for the mid-market, from ~$250/month.",
-    "price_verified_on": "2026-07-07",
+    "description_fr": "Plateforme de données carbone et ESG pour les entreprises qui doivent publier un reporting.",
+    "description_en": "Carbon and ESG data platform for companies that have to report.",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
-      "keep_if": "Tu cherches automatisation complète paiements + dépenses",
-      "avoid_if": "Tu as structure très simple (< 5 pers)",
+      "keep_if": "Tu dois publier un bilan carbone ou un rapport ESG",
+      "avoid_if": "Tu travailles seul ou dans une très petite équipe",
       "strengths": [
-        "Suite paiements + dépenses intégrée",
-        "Automatisation complète workflow trésorerie",
-        "Dashboard temps réel (cash visibility)"
+        "Données carbone et ESG réunies au même endroit",
+        "Une saisie sert à plusieurs rapports (CSRD, CDP, SB 253)",
+        "Collecte des données auprès des fournisseurs"
       ],
       "weaknesses": [
-        "Tarif de base élevé pour de petites structures",
-        "Moins flexible que solution à la carte",
-        "Documentation utilisateur limitée"
+        "Aucun prix public",
+        "Surdimensionné sans obligation de reporting",
+        "Demande une personne pour réunir et contrôler les données"
       ]
     },
     "verdict_en": {
-      "keep_if": "You need complete payment + expense automation",
-      "avoid_if": "You have very simple structure (< 5 people)",
+      "keep_if": "You have to publish a carbon footprint or an ESG report",
+      "avoid_if": "You work alone or in a very small team",
       "strengths": [
-        "Integrated payments + expense suite",
-        "Complete cash workflow automation",
-        "Real-time dashboard (cash visibility)"
+        "Carbon and ESG data in one place",
+        "One upload feeds several reports (CSRD, CDP, SB 253)",
+        "Collects data from suppliers"
       ],
       "weaknesses": [
-        "High base cost for small organisations",
-        "Less flexible than à la carte solutions",
-        "Limited user documentation"
+        "No public price",
+        "Oversized without a reporting duty",
+        "Needs someone to gather and check the data"
       ]
     }
   },
@@ -2361,11 +2368,12 @@
     "website": "https://www.workday.com",
     "category": "finance",
     "pricing": {
-      "free": "Aucun plan gratuit",
-      "paid": "Sur devis (à partir de 99$/utilisateur/mois)"
+      "free": "Pas de plan gratuit affiché.",
+      "paid": "Prix non public, sur devis."
     },
-    "description_fr": "HCM et finance cloud pour grandes entreprises.",
-    "description_en": "Cloud HCM and finance for large enterprises.",
+    "description_fr": "Logiciel RH et finance pour les grandes entreprises.",
+    "description_en": "HR and finance software for large companies.",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
       "keep_if": "Tu es grande entreprise (1000+ employés)",
       "avoid_if": "Tu es PME/ETI (oversize et trop cher)",
@@ -2404,15 +2412,15 @@
     "category": "finance",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 25 $/mois, plan Early."
+      "paid": "Dès 27 $/mois, plan Early."
     },
     "description_fr": "Logiciel de comptabilité en ligne pour la facturation, le rapprochement bancaire et la tenue de livres, avec un essai de 30 jours, sans plan gratuit.",
     "description_en": "Cloud accounting software for invoicing, bank reconciliation and bookkeeping, with a 30-day trial and no free plan.",
-    "price_verified_on": "2026-09-25",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
       "score": "2.8/5",
       "label": "Correct",
-      "keep_if": "Tu veux un seul outil cloud pour la facturation, le rapprochement et la tenue de livres, et tu peux démarrer sur le forfait Early à 25 $/mois",
+      "keep_if": "Tu veux un seul outil cloud pour la facturation, le rapprochement et la tenue de livres, et tu peux démarrer sur le forfait Early à 27 $/mois",
       "avoid_if": "Tu as besoin de connaître les limites exactes de factures ou d'utilisateurs par forfait avant de t'engager ; elles ne sont pas publiées",
       "strengths": [
         "L'essai gratuit de 30 jours permet de tester la facturation et le rapprochement avant de payer",
@@ -2420,13 +2428,13 @@
       ],
       "weaknesses": [
         "Les limites de fonctionnalités par forfait (factures, utilisateurs, comptes bancaires) ne sont pas publiées, ce qui rend difficile de savoir ce que chaque forfait plafonne réellement",
-        "La facturation aux États-Unis est mensuelle uniquement, sans réduction annuelle actuellement proposée, et les prix doivent augmenter le 1er octobre 2026"
+        "La facturation aux États-Unis est mensuelle uniquement, sans réduction annuelle actuellement proposée, et les prix ont augmenté le 1er octobre 2026"
       ]
     },
     "verdict_en": {
       "score": "2.8/5",
       "label": "Fair",
-      "keep_if": "You want a single cloud tool for invoicing, reconciliation and bookkeeping and can start on the $25/month Early plan",
+      "keep_if": "You want a single cloud tool for invoicing, reconciliation and bookkeeping and can start on the $27/month Early plan",
       "avoid_if": "You need to know exact per-plan invoice or user limits before committing; they aren't published",
       "strengths": [
         "30-day free trial lets you test invoicing and reconciliation before paying",
@@ -2434,7 +2442,7 @@
       ],
       "weaknesses": [
         "Per-plan feature limits (invoices, users, bank accounts) aren't published, so it's hard to know what each tier actually caps",
-        "US billing is monthly only, with no annual discount currently offered there, and prices are set to rise on October 1, 2026"
+        "US billing is monthly only, with no annual discount currently offered there, and prices went up on October 1, 2026"
       ]
     }
   },
@@ -2633,7 +2641,7 @@
       "free": "Solo : sans abonnement, pour un contact. Chaque facture électronique coûte 0,01 €.",
       "paid": "Mensuel : 4,99 €/mois. Annuel : 49,99 €/an. Les deux formules incluent les contacts illimités et facturent 0,01 € par facture électronique."
     },
-    "description_fr": "Gérez devis, factures et cotisations URSSAF depuis un outil pensé pour les micro-entrepreneurs en France.",
+    "description_fr": "Gère devis, factures et cotisations URSSAF depuis un outil pensé pour les micro-entrepreneurs en France.",
     "description_en": "Manage quotes, invoices and URSSAF contributions in an app for French micro-entrepreneurs.",
     "price_verified_on": "2026-11-10",
     "verdict_fr": {
@@ -2709,6 +2717,53 @@
         "Beta version: the publisher asks for separate backups and checked results before official use",
         "Windows only, with no Mac, web or mobile version",
         "Receiving e-invoices, required in France since September 2026, is not available yet"
+      ]
+    }
+  },
+  {
+    "name": "Abby",
+    "slug": "abby",
+    "url_fr": "https://tooltrim.com/fr/tool/abby",
+    "url_en": "https://tooltrim.com/en/tool/abby",
+    "website": "https://abby.fr/",
+    "category": "finance",
+    "pricing": {
+      "free": "Basique, gratuit : devis et factures illimités, facturation électronique, livre des recettes. Pas d'envoi par e-mail.",
+      "paid": "Start : 9 € HT/mois ; Plus : 15 € HT/mois ; Premium : 33 € HT/mois. Essai de 14 jours."
+    },
+    "description_fr": "Facturation et comptabilité pour indépendants français : devis, factures, livre des recettes et déclaration Urssaf, avec une offre gratuite et un accès pour ton assistant IA.",
+    "description_en": "Invoicing and accounting for French freelancers: quotes, invoices, income ledger and Urssaf returns, with a free plan and access for your AI assistant.",
+    "price_verified_on": "2026-12-26",
+    "verdict_fr": {
+      "score": "3.6/5",
+      "label": "Très bon",
+      "keep_if": "Tu es en micro-entreprise et tu veux factures et Urssaf au même endroit",
+      "avoid_if": "Ton comptable exige un export FEC dès maintenant",
+      "strengths": [
+        "Devis et factures illimités dès l'offre gratuite",
+        "Déclaration Urssaf depuis l'outil, à partir de l'offre Start",
+        "Plateforme Agréée : la facture électronique est comprise dans toutes les offres"
+      ],
+      "weaknesses": [
+        "L'offre gratuite n'envoie pas tes factures par e-mail",
+        "Facturer avec TVA demande l'offre Plus",
+        "L'export comptable FEC est annoncé, pas encore disponible"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.6/5",
+      "label": "Very good",
+      "keep_if": "You run a micro-enterprise and want invoices and Urssaf in one place",
+      "avoid_if": "Your accountant needs a FEC export right now",
+      "strengths": [
+        "Unlimited quotes and invoices from the free plan",
+        "Urssaf returns filed from the tool, starting with Start",
+        "Approved platform: e-invoicing is included in every plan"
+      ],
+      "weaknesses": [
+        "The free plan does not send your invoices by email",
+        "Invoicing with VAT requires the Plus plan",
+        "The FEC accounting export is announced, not available yet"
       ]
     }
   }

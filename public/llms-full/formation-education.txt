@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — formation-education
 # Generated from src/data/tools_index.json
-# Family: formation-education (11 of 1276 canonical tools)
+# Family: formation-education (11 of 1273 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -143,7 +143,7 @@
     "category": "formation-education",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 143 $/mois, plan Basic."
+      "paid": "Dès 143 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Plateforme tout-en-un pour héberger formations, communautés et pages de vente avec paiements intégrés, à partir de 179 dollars par mois.",
     "description_en": "All-in-one platform for hosting courses, communities, and sales pages with built-in payments, starting at $179 a month.",
@@ -313,7 +313,7 @@
     "category": "formation-education",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 40 $/mois, plan Basic."
+      "paid": "Dès 40 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Thinkific héberge et vend des cours en ligne avec ecommerce et communauté intégrés, à partir de 54 $/mois après un essai de 30 jours.",
     "description_en": "Thinkific hosts and sells online courses with built-in ecommerce and community features, starting at $54/month after a 30-day trial.",
@@ -399,7 +399,7 @@
     "category": "formation-education",
     "pricing": {
       "free": "Plan gratuit : 300 Mo de stockage de fichiers pour PDF, images, captures et pieces jointes ; les metadonnees de bibliotheque, notes, tags et collections se synchronisent gratuitement et sans limite quel que soit le palier de stockage de fichiers.",
-      "paid": "Dès 1,67 $/mois, plan 2 GB."
+      "paid": "Dès 1,67 $/mois en paiement annuel, plan 2 GB."
     },
     "description_fr": "Gestionnaire de references gratuit et open source avec 300 Mo de stockage ; les paliers payants commencent a 20 $/an pour 2 Go.",
     "description_en": "Free, open-source reference manager with 300 MB of storage; paid storage tiers start at $20/year for 2 GB.",

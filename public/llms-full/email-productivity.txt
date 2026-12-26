@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — email-productivity
 # Generated from src/data/tools_index.json
-# Family: email-productivity (51 of 1276 canonical tools)
+# Family: email-productivity (51 of 1273 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -18,7 +18,7 @@
       "free": "Starter : 10 designs et 6 exports par mois. Essai Business de 15 jours.",
       "paid": "Professional 30 USD/mois, Business 160 USD/mois en mensuel. Équivalents annuels affichés : 25 et 134 USD/mois. Enterprise sur devis. Plateforme d’envoi non incluse, taxes à confirmer."
     },
-    "description_fr": "Conception collaborative d’emails HTML, sans remplacer votre plateforme d’envoi.",
+    "description_fr": "Conception collaborative d’emails HTML, sans remplacer ta plateforme d’envoi.",
     "description_en": "Collaborative HTML email design without replacing your sending platform.",
     "price_verified_on": "2026-09-27",
     "verdict_fr": {
@@ -76,7 +76,7 @@
       ],
       "weaknesses": [
         "600 $US/mois pour l’offre Startup, avec engagement annuel",
-        "Qualité des contacts à vérifier sur votre marché",
+        "Qualité des contacts à vérifier sur ton marché",
         "Paramétrage du ciblage, des boîtes mail et du CRM nécessaire"
       ]
     },
@@ -318,10 +318,13 @@
     "url_en": "https://tooltrim.com/en/tool/campaigner",
     "website": "https://campaigner.com",
     "category": "email-productivity",
-    "pricing": "Automatisations disponibles dès le plan Advanced à 35$/mois ; coût croissant avec la taille de la liste. Essai gratuit 30 jours.",
+    "pricing": {
+      "free": "Pas de plan gratuit permanent affiché, essai gratuit.",
+      "paid": "Dès 14 $/mois pour 1 000 contacts, plan Essentials ; automatisations dès Advanced, à 35 $/mois."
+    },
     "description_fr": "Email et SMS marketing avec logique conditionnelle dans les emails et IA générative.",
     "description_en": "Email and SMS marketing with conditional logic in emails and generative AI.",
-    "price_verified_on": "2026-03-13",
+    "price_verified_on": "2026-12-26",
     "verdict_fr": {
       "keep_if": "Tu as besoin d'automation avancée et multi-variate testing",
       "avoid_if": "Tu cherches un plan gratuit ou très bon marché",
@@ -435,7 +438,7 @@
     "category": "email-productivity",
     "pricing": {
       "free": "Plan gratuit : 200 vues de widget par mois, un seul widget, sites web illimités, marque Elfsight conservée",
-      "paid": "Dès 5 $/mois, plan Basic (single app)."
+      "paid": "Dès 5 $/mois en paiement annuel, plan Basic (single app)."
     },
     "description_fr": "Elfsight est une bibliothèque de plus de 90 widgets sans code (avis, flux sociaux, popups) qui s'installent sur la plupart des sites, facturés par application.",
     "description_en": "Elfsight is a library of 90+ no-code widgets (reviews, social feeds, popups) that install on most website platforms, priced per widget app.",
@@ -916,7 +919,7 @@
     "category": "email-productivity",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 18,75 $/mois, plan Starter."
+      "paid": "Dès 18,75 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Outil de planification social media et de link in bio avec calendrier visuel, à partir de 25 dollars par mois pour un ensemble de profils.",
     "description_en": "Social media scheduling and link-in-bio tool with a visual calendar, starting at $25 a month for one profile set.",
@@ -998,7 +1001,7 @@
     "category": "email-productivity",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 55 $/mois, plan Email."
+      "paid": "Dès 55 $/mois en paiement annuel, plan Email."
     },
     "description_fr": "Plateforme de prospection email et multicanale avec base de leads intégrée, préchauffage des expéditeurs et personnalisation par IA, sans plan gratuit.",
     "description_en": "Cold email and multichannel outreach platform with a built-in lead database, sender warm-up and AI personalization, no free plan.",
@@ -1099,7 +1102,7 @@
       ],
       "weaknesses": [
         "Coût dépendant des crédits",
-        "Qualité à vérifier sur votre cible"
+        "Qualité à vérifier sur ta cible"
       ]
     },
     "verdict_en": {
@@ -1645,7 +1648,7 @@
       "free": "Essai de 7 jours.",
       "paid": "Paiement mensuel : Snack 9,49 USD, Lunch 15,99 USD, Dinner 42,99 USD. Respectivement 1, 2 et 4 comptes email ; 2, 6 ou toutes les fonctions au choix. Remises annuelles/bisannuelles distinctes, taxes à confirmer."
     },
-    "description_fr": "Tri des emails, récapitulatifs et rappels dans votre messagerie.",
+    "description_fr": "Tri des emails, récapitulatifs et rappels dans ta messagerie.",
     "description_en": "Email sorting, digests and reminders in your existing mailbox.",
     "price_verified_on": "2026-09-27",
     "verdict_fr": {
@@ -1654,7 +1657,7 @@
       "keep_if": "Le tri manuel interrompt régulièrement ton travail",
       "avoid_if": "Les filtres natifs de ta messagerie suffisent",
       "strengths": [
-        "Conserve votre messagerie",
+        "Conserve ta messagerie",
         "Rappels et tri personnalisables"
       ],
       "weaknesses": [
@@ -1702,7 +1705,7 @@
       ],
       "weaknesses": [
         "Tarifs payants sur devis",
-        "Qualité variable à tester sur votre marché"
+        "Qualité variable à tester sur ton marché"
       ]
     },
     "verdict_en": {
@@ -1729,7 +1732,7 @@
     "category": "email-productivity",
     "pricing": {
       "free": "Plan gratuit : 1 projet de démo, 10 rapports par jour, fonctionnalités de visibilité IA de base.",
-      "paid": "Dès 117,33 $/mois, plan SEO."
+      "paid": "Dès 117,33 $/mois en paiement annuel, plan SEO."
     },
     "description_fr": "Une plateforme SEO et de visibilité IA : recherche de mots-clés, suivi de position, analyse de backlinks et étude de la concurrence, dès 139 $/mois.",
     "description_en": "An SEO and AI-search visibility platform for keyword research, rank tracking, backlink analysis, and competitor research, priced per account from $139 a month.",
@@ -1858,7 +1861,7 @@
     "category": "email-productivity",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 23,20 $/mois, plan Standard (500 credits)."
+      "paid": "Dès 23,20 $/mois en paiement annuel, plan Standard (500 credits)."
     },
     "description_fr": "Plateforme d'envoi de campagnes SMS/MMS en masse et de messages bidirectionnels, facturée au crédit mensuel.",
     "description_en": "Platform for sending mass SMS/MMS marketing campaigns and two-way texts, priced by monthly text credits.",
@@ -1944,7 +1947,7 @@
     "category": "email-productivity",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 24,17 $/mois, plan Bootstrap."
+      "paid": "Dès 24,17 $/mois en paiement annuel, plan Bootstrap."
     },
     "description_fr": "SocialBee planifie et recycle les posts sur les réseaux sociaux, avec une génération de contenu IA illimitée sur chaque plan payant.",
     "description_en": "SocialBee schedules and recycles social media posts across platforms, with unlimited AI content generation on every paid plan.",
@@ -2112,7 +2115,7 @@
     "category": "email-productivity",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 100 réponses par mois, 1 utilisateur, formulaires et questions illimités avec une personnalisation de base",
-      "paid": "Dès 28 $/mois, plan Basic."
+      "paid": "Dès 28 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Créateur de formulaires et d'enquêtes interactifs et conversationnels avec logique conditionnelle, gratuit jusqu'à 100 réponses par mois.",
     "description_en": "Interactive, conversational form and survey builder with conditional logic, free up to 100 responses a month.",

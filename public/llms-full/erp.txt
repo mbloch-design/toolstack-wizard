@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — erp
 # Generated from src/data/tools_index.json
-# Family: erp (14 of 1276 canonical tools)
+# Family: erp (14 of 1273 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -575,7 +575,7 @@
     "category": "erp",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 90 $/mois, plan Flexible Users."
+      "paid": "Dès 90 $/mois en paiement annuel, plan Flexible Users."
     },
     "description_fr": "Suite de plus de 50 applications Zoho réunies sous un seul abonnement, facturée par employé ou par utilisateur flexible, sans plan gratuit.",
     "description_en": "Bundle of 50+ Zoho business apps under one subscription, priced per employee or per flexible user, with no free plan.",

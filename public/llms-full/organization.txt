@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — organization
 # Generated from src/data/tools_index.json
-# Family: organization (65 of 1276 canonical tools)
+# Family: organization (65 of 1273 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -16,7 +16,7 @@
     "category": "organization",
     "pricing": {
       "free": "Plan gratuit : Contacts et projets illimités, 4 factures par trimestre, rapport de taxe de vente, modèles d'e-mails.",
-      "paid": "Dès 50 $/mois, plan 17hats."
+      "paid": "Dès 50 $/mois en paiement annuel, plan 17hats."
     },
     "description_fr": "Un CRM tout-en-un pour freelances créatifs, qui réunit contacts, facturation, contrats et planification dans un seul plan à tarif fixe.",
     "description_en": "An all-in-one CRM for creative freelancers, bundling contacts, invoicing, contracts and scheduling into one flat-rate plan.",
@@ -102,7 +102,7 @@
     "category": "organization",
     "pricing": {
       "free": "Plan gratuit : Gestion de base des tâches et des projets pour les particuliers et petites équipes jusqu'à 10 membres.",
-      "paid": "Dès 9,63 $/mois, plan Starter."
+      "paid": "Dès 9,63 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Asana est un outil de gestion de projets et de tâches avec tableaux, frise, calendrier, automatisation des flux et reporting multi-projets pour les équipes.",
     "description_en": "Asana is a project and task management tool with boards, timelines, calendars, workflow automation and cross-project reporting for teams.",
@@ -272,7 +272,7 @@
     "category": "organization",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 13 $/mois, plan Starter."
+      "paid": "Dès 13 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "Better Proposals crée, suit et fait signer et payer des propositions commerciales, devis et contrats dans un seul document.",
     "description_en": "Better Proposals creates, tracks and gets e-signatures and payment on sales proposals, quotes and contracts in a single document.",
@@ -315,7 +315,7 @@
     "category": "organization",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 15 $/mois, plan Standard."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Standard."
     },
     "description_fr": "Blueink envoie des demandes de signature par SMS et email, avec envoi en masse, modèles et API, facturé par utilisateur avec un plafond d'enveloppes mensuel.",
     "description_en": "Blueink sends e-signature requests by SMS and email, with bulk send, templates and an API, priced per user with a monthly envelope cap.",
@@ -360,7 +360,7 @@
     "category": "organization",
     "pricing": {
       "free": "Plan gratuit : 10 Go de stockage, fichiers limités à 250 Mo, 1 version de fichier, 5 demandes Box Sign par mois, un seul utilisateur.",
-      "paid": "Dès 7 $/mois, plan Business Starter."
+      "paid": "Dès 7 $/mois en paiement annuel, plan Business Starter."
     },
     "description_fr": "Stockage cloud et partage de fichiers avec permissions, signature et Box AI, gratuit en solo, par poste avec un minimum de 3 postes en équipe.",
     "description_en": "Cloud storage and file sharing with permission controls, e-signature and Box AI, free for a single user and per-seat with a 3-seat minimum for teams.",
@@ -489,7 +489,7 @@
     "category": "organization",
     "pricing": {
       "free": "Plan gratuit : Utilisateurs et projets illimités ; suivi du temps, feuille de temps, calendrier ; rapports limités à une plage d'un mois ; export au format PDF uniquement.",
-      "paid": "Dès 3,99 $/mois, plan Basic."
+      "paid": "Dès 3,99 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Outil de suivi du temps avec utilisateurs gratuits illimités et plans payants ajoutant facturation, planification et contrôles d'administration.",
     "description_en": "Time-tracking tool with unlimited free users and paid tiers adding invoicing, scheduling, and admin controls.",
@@ -701,6 +701,10 @@
     "url_en": "https://tooltrim.com/en/tool/craft",
     "website": "https://craft.do",
     "category": "organization",
+    "pricing": {
+      "free": "Plan gratuit Starter : 1 500 blocs et un espace personnel.",
+      "paid": "Dès 6 €/mois en paiement annuel, plan Plus (8 € sans engagement)."
+    },
     "description_fr": "Plateforme documents et collaboration multifonctionnelle incluant l'écriture, les tâches intégrées, le calendrier, les tableaux blancs, les notes quotidiennes et l'intégration de l'IA (Claude, ChatGPT). Synchronisation cross-device sur iPhone, iPad, Mac et web.",
     "description_en": "Multifunctional document and collaboration platform including writing, embedded tasks, calendar, whiteboards, daily notes, and AI integration (Claude, ChatGPT). Cross-device sync iPhone, iPad, Mac, web.",
     "verdict_fr": {
@@ -713,7 +717,7 @@
       ],
       "weaknesses": [
         "Tarification peu lisible sur la page d'accueil : il faut ouvrir la page dédiée",
-        "Les détails de l'offre gratuite ne sont pas spécifiés sur le site principal",
+        "Le plan gratuit s'arrête à 1 500 blocs",
         "Pas d'indication des limites de stockage ou des fonctionnalités premium par rapport à la version gratuite"
       ]
     },
@@ -997,7 +1001,7 @@
     "category": "organization",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 8,99 $/mois, plan Pro."
+      "paid": "Dès 8,99 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "Heptabase est un outil de prise de notes visuelles à canevas infini avec IA intégrée, vendu en abonnement après un essai de 7 jours.",
     "description_en": "Heptabase is visual note-taking software with infinite-canvas whiteboards and a built-in AI agent, sold only as a paid subscription after a 7-day trial.",
@@ -1083,7 +1087,7 @@
     "category": "organization",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 21 $/mois, plan Core."
+      "paid": "Dès 21 $/mois en paiement annuel, plan Core."
     },
     "description_fr": "Outil de gestion de service terrain pour devis, planification, facturation et paiements, sans plan gratuit et avec un tarif par utilisateur supplémentaire.",
     "description_en": "Field service management tool for quoting, scheduling, invoicing and payments, with no free plan and a per-extra-user fee.",
@@ -1169,7 +1173,7 @@
     "category": "organization",
     "pricing": {
       "free": "Plan gratuit : Membres illimités, 2 équipes, 250 tickets, fichiers de 10 Mo maximum",
-      "paid": "Dès 10 $/mois, plan Basic."
+      "paid": "Dès 10 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Suivi de tickets et planification de projets pour équipes produit et ingénierie, avec cycles, flux IA et un plan gratuit limité à 250 tickets.",
     "description_en": "Issue tracking and project planning for product and engineering teams, with cycles, AI workflows and a free plan capped at 250 issues.",
@@ -1298,6 +1302,10 @@
     "url_en": "https://tooltrim.com/en/tool/lunatask",
     "website": "https://lunatask.app",
     "category": "organization",
+    "pricing": {
+      "free": "Plan gratuit permanent : 2 domaines de vie, 7 habitudes, sans carte bancaire.",
+      "paid": "Dès 6 $/mois en paiement annuel, plan Premium (8 $ sans engagement), ou 300 $ à vie."
+    },
     "description_fr": "Application chiffrée tout-en-un regroupant la gestion des tâches (Kanban, Eisenhower Matrix), le suivi des habitudes, la journalisation, le suivi de la vie (humeurs, énergie, stress), la gestion des relations (CRM personnel) et les notes. Intégrations avec l'email, une extension navigateur, Zapier et une API publique.",
     "description_en": "All-in-one encrypted app combining task management (Kanban, Eisenhower Matrix), habit tracking, journaling, life tracking (moods, energy, stress), relationship management (personal CRM), and notes. Email, browser extension, Zapier, public API integrations.",
     "verdict_fr": {
@@ -1338,7 +1346,7 @@
     "category": "organization",
     "pricing": {
       "free": "Plan gratuit : Pages/blocs illimités pour un usage individuel (limité à partir de 2 membres), fichiers de 5 Mo maximum, historique des pages sur 7 jours, 10 invités",
-      "paid": "Dès 9,50 €/mois, plan Plus."
+      "paid": "Dès 9,50 €/mois en paiement annuel, plan Plus."
     },
     "description_fr": "Espace de travail tout-en-un pour notes, documents, wikis et bases de données, avec un plan gratuit généreux et des paliers payants par siège.",
     "description_en": "All-in-one workspace for notes, docs, wikis and databases, with a generous free plan and per-seat paid tiers.",
@@ -1429,7 +1437,7 @@
     "category": "organization",
     "pricing": {
       "free": "Plan gratuit : L'application principale (bureau/mobile) est gratuite sans restriction de fonctionnalités ; l'usage commercial est autorisé sans paiement",
-      "paid": "Dès 4 $/mois, plan Sync."
+      "paid": "Dès 4 $/mois en paiement annuel, plan Sync."
     },
     "description_fr": "Obsidian est une application gratuite de prise de notes en Markdown, locale par défaut, avec liens bidirectionnels et un écosystème de plugins.",
     "description_en": "Obsidian is a free, local-first Markdown note-taking app with bidirectional linking, a plugin ecosystem, and optional paid sync and publish services.",
@@ -1513,7 +1521,7 @@
     "category": "organization",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 15 $/mois, plan Core."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Core."
     },
     "description_fr": "Plutio est une plateforme tout-en-un pour indépendants et petites agences, combinant projets, facturation, propositions et portail client.",
     "description_en": "Plutio is an all-in-one platform for freelancers and small agencies, combining projects, invoicing, proposals and a client portal.",
@@ -1599,7 +1607,7 @@
     "category": "organization",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 19 $/mois, plan Basic."
+      "paid": "Dès 19 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Proposify crée, envoie et suit des propositions commerciales avec signature électronique et modèles de marque, facturé par utilisateur.",
     "description_en": "Proposify builds, sends and tracks sales proposals with e-signature and branded templates, billed per seat.",
@@ -1642,7 +1650,7 @@
     "category": "organization",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 10 $/mois, plan Pro."
+      "paid": "Dès 10 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "Reflect est une appli de notes en réseau avec liens retour, IA d'écriture et transcription vocale, à 12 $ par mois sans plan gratuit.",
     "description_en": "Reflect is a networked note-taking app with backlinks, AI writing help and voice transcription, priced at one $12 monthly plan with no free tier.",
@@ -1683,6 +1691,10 @@
     "url_en": "https://tooltrim.com/en/tool/rezi",
     "website": "https://rezi.ai",
     "category": "organization",
+    "pricing": {
+      "free": "Plan gratuit : 1 CV actif et 3 téléchargements PDF, sans carte bancaire.",
+      "paid": "29 $/mois, plan Pro, ou 149 $ à vie."
+    },
     "description_fr": "Plateforme de création et d'optimisation de CV basée sur l'IA, conçue pour les candidats optimisant la compatibilité ATS (Applicant Tracking System) et l'alignement avec le poste. Inclut un générateur de bullet points IA, un vérificateur ATS et un scanner de mots-clés.",
     "description_en": "AI-powered resume building and optimization platform designed for job seekers optimizing ATS (Applicant Tracking System) compatibility and job fit. Includes AI bullet point generator, ATS checker, keyword scanner.",
     "verdict_fr": {
@@ -1723,7 +1735,7 @@
     "category": "organization",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 31 jours.",
-      "paid": "Dès 13,75 $/mois, plan Pro."
+      "paid": "Dès 13,75 $/mois en paiement annuel, plan Pro."
     },
     "description_fr": "Roam Research est une application de prise de notes en réseau basée sur les liens bidirectionnels, les notes quotidiennes et les références de blocs.",
     "description_en": "Roam Research is a networked note-taking app built on bidirectional links, daily notes and block references.",
@@ -1766,7 +1778,7 @@
     "category": "organization",
     "pricing": {
       "free": "Plan gratuit : Jusqu'à 10 utilisateurs, 5 modèles d'inspection actifs, analytique/formation/tâches de base, jusqu'à 300 crédits IA par poste et par mois.",
-      "paid": "Dès 24 $/mois, plan Premium."
+      "paid": "Dès 24 $/mois en paiement annuel, plan Premium."
     },
     "description_fr": "Application mobile pour des listes de contrôle d'inspection, des audits de sécurité et de la formation pour les équipes de terrain, anciennement SafetyCulture/iAuditor.",
     "description_en": "Mobile app for digital inspection checklists, safety audits and training for frontline teams, formerly known as SafetyCulture/iAuditor.",
@@ -1809,7 +1821,7 @@
     "category": "organization",
     "pricing": {
       "free": "Plan gratuit : Basic : documentation d'applications web, liens partageables, pas de capture bureau.",
-      "paid": "Dès 25 $/mois, plan Pro Personal."
+      "paid": "Dès 25 $/mois en paiement annuel, plan Pro Personal."
     },
     "description_fr": "Transforme des workflows enregistres en guides pas a pas automatiques, gratuit pour le web ou a partir de 25 $/mois pour le bureau.",
     "description_en": "Turns recorded on-screen workflows into step-by-step guides automatically, free for web apps or from $25/month for desktop capture.",
@@ -1895,7 +1907,7 @@
     "category": "organization",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 15 $/mois, plan Team."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Team."
     },
     "description_fr": "SmartSuite est une plateforme de gestion du travail collaborative avec plusieurs vues (grille, kanban, calendrier, Gantt) et de l'automatisation intégrée pour les équipes.",
     "description_en": "SmartSuite is a collaborative work management platform with grid, kanban, calendar and Gantt views plus built-in automation for teams.",
@@ -2024,7 +2036,7 @@
     "category": "organization",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 15 $/mois, plan Start."
+      "paid": "Dès 15 $/mois en paiement annuel, plan Start."
     },
     "description_fr": "SuiteDash regroupe un portail client en marque blanche, un CRM, la facturation et les propositions pour agences et freelances dans un seul abonnement.",
     "description_en": "SuiteDash bundles a white-labeled client portal, CRM, invoicing and proposals for agencies and freelancers in one subscription.",
@@ -2067,7 +2079,7 @@
     "category": "organization",
     "pricing": {
       "free": "Plan gratuit : Up to 5 private/shared lists, up to 5 people per shared list, unlimited tasks and notes, 25MB uploads and 500MB storage.",
-      "paid": "Dès 4,92 $/mois, plan Basic."
+      "paid": "Dès 4,92 $/mois en paiement annuel, plan Basic."
     },
     "description_fr": "Superlist est une application de gestion de tâches avec listes partagées et fonctions IA, gratuite jusqu'à 5 listes puis dès 5 $ par mois.",
     "description_en": "Superlist is a task management app with shared lists and AI features, free for up to 5 lists then from $5 per month.",
@@ -2285,7 +2297,7 @@
     "category": "organization",
     "pricing": {
       "free": "Plan gratuit : Utilisateurs et projets illimités, feuilles de temps, apps web/bureau/mobile et authentification à deux facteurs, gratuit pour toujours ; l'AI Time Tracker est facturé séparément à l'usage de tokens.",
-      "paid": "Dès 3,99 $/mois, plan Starter."
+      "paid": "Dès 3,99 $/mois en paiement annuel, plan Starter."
     },
     "description_fr": "TimeCamp est un logiciel de suivi du temps gratuit et illimité en utilisateurs et projets, avec des offres payantes dès 3,99 $/utilisateur/mois.",
     "description_en": "TimeCamp is time-tracking software with a free plan for unlimited users and projects, and paid plans from $3.99/user/month for billing and attendance.",
@@ -2416,7 +2428,7 @@
     "category": "organization",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 15 jours.",
-      "paid": "Dès 299 $/mois, plan Standard."
+      "paid": "Dès 299 $/mois en paiement annuel, plan Standard."
     },
     "description_fr": "Workable est un logiciel de recrutement et RH qui combine sourcing, suivi des candidatures, onboarding et gestion des congés pour les petites entreprises.",
     "description_en": "Workable combines an applicant tracking system with HR tools: AI sourcing, hiring pipelines, onboarding and time-off management for small companies.",

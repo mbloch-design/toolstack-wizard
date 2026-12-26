@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — legal-contracts
 # Generated from src/data/tools_index.json
-# Family: legal-contracts (24 of 1276 canonical tools)
+# Family: legal-contracts (24 of 1273 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -16,7 +16,7 @@
     "category": "legal-contracts",
     "pricing": {
       "free": "Pas de plan gratuit.",
-      "paid": "Dès 19,99 $/mois, plan Acrobat Pro."
+      "paid": "Dès 19,99 $/mois en paiement annuel, plan Acrobat Pro."
     },
     "description_fr": "Une suite par abonnement pour créer, modifier, signer et convertir des PDF, avec des outils avancés comme la rédaction et l'OCR sur les offres supérieures.",
     "description_en": "A subscription suite for creating, editing, signing and converting PDFs, with advanced tools like redaction and OCR on higher-tier plans.",
@@ -58,7 +58,7 @@
     "website": "https://www.adobe.com/sign.html",
     "category": "legal-contracts",
     "pricing": {
-      "free": "Offres dédiées Acrobat Sign / Document Cloud (voir la fiche de la suite).",
+      "free": "Non communiqué",
       "paid": "Offres dédiées Acrobat Sign / Document Cloud (voir la fiche de la suite)."
     },
     "description_fr": "Solution de signature électronique d'Adobe, intégrée à l'écosystème Acrobat/Document Cloud.",
@@ -366,7 +366,7 @@
     "category": "legal-contracts",
     "pricing": {
       "free": "Plan gratuit.",
-      "paid": "Dès 0 $/mois, plan Free (personal Google account)."
+      "paid": "Dès 0 $/mois en paiement annuel, plan Free (personal Google account)."
     },
     "description_fr": "Traitement de texte collaboratif gratuit en temps réel, utilisable hors ligne et compatible avec les fichiers Microsoft Word.",
     "description_en": "Free real-time collaborative word processor that works offline and imports/exports Microsoft Word files.",
@@ -663,7 +663,7 @@
     "category": "legal-contracts",
     "pricing": {
       "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 12,41 $/mois, plan Standard."
+      "paid": "Dès 12,41 $/mois en paiement annuel, plan Standard."
     },
     "description_fr": "Service par abonnement qui génère des modèles de documents juridiques, avec questions-réponses IA et relecture de contrats illimitées, signature électronique et avocats selon quota.",
     "description_en": "Subscription service generating legal document templates with unlimited AI Q&A, contract review and e-signature, plus quota-based attorney access.",
@@ -878,7 +878,7 @@
     "category": "legal-contracts",
     "pricing": {
       "free": "Plan gratuit : 2 demandes de signature par mois, 1 utilisateur",
-      "paid": "Dès 9 €/mois, plan One."
+      "paid": "Dès 9 €/mois en paiement annuel, plan One."
     },
     "description_fr": "Signature électronique pour devis, contrats et lettres de mission, avec vérification d'identité pour les documents à plus forte confiance.",
     "description_en": "Electronic signature for quotes, contracts and engagement letters, with identity verification for higher-trust documents.",
