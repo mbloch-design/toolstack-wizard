@@ -1523,8 +1523,8 @@
           "en": "Axonaut includes it in its subscription, with no announced extra."
         },
         "advanced": {
-          "fr": "Côté assistant, l'offre gratuite de Claude suffit pour essayer. ChatGPT demande un abonnement payant.",
-          "en": "On the assistant side, Claude's free plan is enough to try. ChatGPT requires a paid subscription."
+          "en": "On the assistant side, Claude's free plan is enough to try. For ChatGPT, Axonaut asks for a paid subscription, but OpenAI reserves full access for the Business, Enterprise and Edu plans.",
+          "fr": "Côté assistant, l'offre gratuite de Claude suffit pour essayer. Pour ChatGPT, Axonaut demande un abonnement payant, mais OpenAI réserve l'accès complet aux offres Business, Enterprise et Edu."
         }
       },
       "first_requests": {
@@ -1696,6 +1696,10 @@
         {
           "label": "Axonaut — page tarifs",
           "url": "https://axonaut.com/tarifs"
+        },
+        {
+          "label": "OpenAI — serveurs MCP personnalisés dans ChatGPT",
+          "url": "https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt"
         }
       ],
       "advice": {
@@ -11163,8 +11167,8 @@
           "en": "You need Shine Facture's Start or Plus plan. The trial period works too."
         },
         "advanced": {
-          "fr": "Avec l'offre gratuite, la connexion est refusée. Côté ChatGPT, Shine demande un abonnement payant.",
-          "en": "On the free plan, the connection is refused. For ChatGPT, Shine asks for a paid subscription."
+          "en": "On the free plan, the connection is refused. Shine asks for a paid ChatGPT plan, but OpenAI reserves full access for Business, Enterprise and Edu. For Start, the pricing page says 30 clients and the help page says unlimited: ask for confirmation before you pay.",
+          "fr": "Avec l'offre gratuite, la connexion est refusée. Shine demande un ChatGPT payant, mais OpenAI réserve l'accès complet aux offres Business, Enterprise et Edu. Pour Start, la page tarifs annonce 30 clients et l'aide un nombre illimité : demande confirmation avant de payer."
         }
       },
       "first_requests": {
@@ -11331,6 +11335,18 @@
         {
           "label": "Shine — connecteur du compte pro, à venir",
           "url": "https://help.shine.fr/fr/articles/17452219-utiliser-shine-avec-claude-le-connecteur-mcp"
+        },
+        {
+          "label": "OpenAI — serveurs MCP personnalisés dans ChatGPT",
+          "url": "https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt"
+        },
+        {
+          "label": "Shine Facture — tarifs",
+          "url": "https://www.shine.fr/tarifs-shine-facture/"
+        },
+        {
+          "label": "Shine Facture — comparer les offres",
+          "url": "https://help.shine.fr/shine-facture/fr/articles/13419459-comparer-les-offres-free-start-et-plus"
         }
       ],
       "advice": {
