@@ -1,3 +1,11 @@
+## 2026-12-26 · Stacks · Les kits métier rejoignent leurs stacks (branche `claude/project-thread-i0la7t`, non poussée)
+
+- Reliquat de R4 : les kits « graphiste » et « consultant·e » vivaient sur deux pages sans lien. Leur contenu s'affiche maintenant dans une section « Ton assistant IA » de 4 stacks du même métier : un skill pour commencer, deux pour la suite, puis deux ou trois serveurs MCP d'outils déjà dans la stack.
+- Données : `stacks` dans `research/agents/skill-kits.json` ; `scripts/project-agents.mjs` en tire `src/data/agents/stack_kits.json`, léger, pour ne pas charger les index des skills et des serveurs. La garde refuse une stack inconnue, une stack reliée deux fois et un serveur dont l'outil n'est pas dans la stack.
+- Affichage : `src/components/stack/StackAiKit.tsx` reprend les lignes de « Quel outil pour quoi ? », sans nouvelle règle CSS. Une stack sans kit ne change pas.
+- Deux « vous » de la page de stack passent au « tu » (« Selon tes besoins », « Ce qui mérite ton attention »).
+- Les anciennes pages `/skills/kits/*` ne changent pas (hors navigation, `noindex`).
+
 ## 2026-12-04 · Coquille · Pied de page refait : « La feuille » et « La coupe » (branche `claude/project-thread-u8fs1e`)
 
 - Demande de Michael : une repasse du footer, « digne d'un site d'une entreprise du CAC 40 dans le monde de l'IA, c'est la signature de ToolTrim ». Diagnostic et deux directions dans un Claude Doc ; direction A « La feuille » choisie, twist « La coupe » validé « sur ordinateur, sans animation », badges sur l'accueil seulement. Décisions et bilan gardé / perdu dans `docs/DESIGN_DECISIONS.md` (« Pied de page »).

@@ -24,6 +24,23 @@
         "canva-mcp",
         "figma-mcp",
         "miro-mcp"
+      ],
+      "stacks": [
+        {
+          "slug": "designer-graphique-pro",
+          "mcp": [
+            "canva-mcp",
+            "figma-mcp"
+          ]
+        },
+        {
+          "slug": "designer-freelance-solo",
+          "mcp": [
+            "canva-mcp",
+            "figma-mcp",
+            "miro-mcp"
+          ]
+        }
       ]
     },
     {
@@ -50,6 +67,24 @@
         "notion-mcp",
         "hubspot-mcp",
         "slack-mcp"
+      ],
+      "stacks": [
+        {
+          "slug": "consultant-freelance-generaliste-solopreneur",
+          "mcp": [
+            "notion-mcp",
+            "hubspot-mcp",
+            "calendly-mcp"
+          ]
+        },
+        {
+          "slug": "consultant-b2b-propre",
+          "mcp": [
+            "notion-mcp",
+            "pipedrive-mcp",
+            "calendly-mcp"
+          ]
+        }
       ]
     },
     {
