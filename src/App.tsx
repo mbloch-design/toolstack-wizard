@@ -33,6 +33,7 @@ const HostPage = lazy(() => import("@/pages/HostPage"));
 const AgentsIndexPage = lazy(() => import("@/pages/AgentsIndexPage"));
 const AgentSheetPage = lazy(() => import("@/pages/AgentSheetPage"));
 const AiToolsGuidePage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.AiToolsGuidePage })));
+const ConnectPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.ConnectPage })));
 const SkillsStartRedirect = () => { const { lang } = useParams(); return <Navigate to={`/${lang}/agents/start`} replace />; };
 const SkillsHubPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillsHubPage })));
 const SkillsListPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillsListPage })));
@@ -243,6 +244,7 @@ export const AppRoutes = () => {
       {/* Section agents (S1, 16/11/2026) : serveurs MCP et skills officiels ; remplace la page hôte « mcp ». */}
       <Route path="agents" element={<AgentsHubPage />} />
       <Route path="agents/start" element={<AiToolsGuidePage />} />
+      <Route path="agents/connect" element={<ConnectPage />} />
       <Route path="mcp" element={<AgentsIndexPage view="mcp" />} />
       <Route path="mcp/:slug" element={<AgentSheetPage kind="mcp" />} />
       {/* R4 (26/11/2026) : /skills est la page d'entrée « Les skills, en clair » ; la liste des skills des éditeurs est /skills/all. */}

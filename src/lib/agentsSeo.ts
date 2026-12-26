@@ -7,6 +7,7 @@ import { fitBrandedTitle, TITLE_MAX_CHARS } from "./seoTitle";
 import type { Lang, McpSheet, Pair, SkillSheet } from "./agents";
 import { agentsFaqLd } from "./agentsFaq";
 import { AI_TOOLS_FAQ, AI_TOOLS_GROUPS } from "../data/agents/aiToolsGuide";
+import { CONNECT_CHECKED, CONNECT_FAQ } from "../data/agents/connectGuide";
 
 export const AGENTS_SEO_BASE = "https://tooltrim.com";
 export type AgentsView = "all" | "mcp" | "mcp-all" | "skills" | "skills-all";
@@ -275,6 +276,26 @@ export function aiToolsGuideSeo(lang: Lang): AgentsSeo {
         hasDefinedTerm: terms.map((term) => ({ "@type": "DefinedTerm", name: pick(lang, term.name), description: pick(lang, term.what), url: `${url}#${term.id}` })),
       },
       { "@type": "FAQPage", inLanguage: lang, mainEntity: AI_TOOLS_FAQ.map((item) => ({ "@type": "Question", name: pick(lang, item.q), acceptedAnswer: { "@type": "Answer", text: pick(lang, item.a) } })) },
+      breadcrumbLd(lang, trail, url),
+    ],
+  };
+  return { title, description, url, jsonLd, trail };
+}
+
+/** « ToolTrim dans ton assistant » (/agents/connect, 26/12/2026). */
+export function connectSeo(lang: Lang): AgentsSeo {
+  const title = fitBrandedTitle(two(lang, "Brancher ToolTrim à Claude ou ChatGPT (MCP)", "Connect ToolTrim to Claude or ChatGPT (MCP)"));
+  const description = two(lang,
+    "Branche ToolTrim à Claude ou ChatGPT et demande quel outil choisir : nos avis, des prix datés et des pièges sourcés. Gratuit, sans compte.",
+    "Connect ToolTrim to Claude or ChatGPT and ask which tool to pick: our verdicts, dated prices and sourced pitfalls. Free, with no account.");
+  const url = `${AGENTS_SEO_BASE}/${lang}/agents/connect`;
+  const name = two(lang, "ToolTrim dans ton assistant", "ToolTrim in your assistant");
+  const trail: TrailStep[] = [{ label: pick(lang, AGENTS_LABELS.all), path: "/agents" }, { label: name }];
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "WebPage", name, description, url, inLanguage: lang, dateModified: CONNECT_CHECKED, publisher: { "@type": "Organization", name: "ToolTrim" } },
+      { "@type": "FAQPage", inLanguage: lang, mainEntity: CONNECT_FAQ.map((item) => ({ "@type": "Question", name: pick(lang, item.q), acceptedAnswer: { "@type": "Answer", text: pick(lang, item.a) } })) },
       breadcrumbLd(lang, trail, url),
     ],
   };

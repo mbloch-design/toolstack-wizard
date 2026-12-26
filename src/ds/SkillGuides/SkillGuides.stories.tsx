@@ -1,8 +1,8 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { expect, within } from "storybook/test";
+import { expect, userEvent, within } from "storybook/test";
 import { SafetyBadge } from "../AgentSheet/AgentSheet";
 import { agentsCompare } from "@/lib/agentsFaq";
-import { McpListView, type McpListRow, AgentCards, AgentsCompare, AgentsTrust, SkillMark, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, AiToolsGuideView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
+import { McpListView, type McpListRow, AgentCards, AgentsCompare, AgentsTrust, SkillMark, SkillKitView, SkillsHubView, SkillsListView, type ListCategory, type ListSkill, SkillNeedView, SkillVendorView, AiToolsGuideView, ConnectView, type GuideLink, type GuideKit, type GuideNeed, type GuideVendor, type HowToTable } from "./SkillGuides";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
 import kitsData from "@/data/agents/kits.json";
@@ -156,6 +156,20 @@ export const Entry: Story = {
     // Ten words, each with an example and when to use it.
     await expect(canvasElement.querySelectorAll("[data-chapter=base] section, [data-chapter=add] section, [data-chapter=act] section, [data-chapter=dev] section")).toHaveLength(14);
     await expect(canvasElement.querySelectorAll("[data-chapter=start] ol > li")).toHaveLength(4);
+  },
+};
+
+/** « ToolTrim dans ton assistant »: the address per assistant, four requests to copy, what comes back, the questions. */
+export const Connect: Story = {
+  render: (_args, context) => <ConnectView lang={context.globals.lang} reportHref="/fr/contact" />,
+  play: async ({ canvas, canvasElement, globals }) => {
+    const fr = globals.lang !== "en";
+    await expect(chapters(canvasElement)).toEqual(["head", "add", "ask", "gets", "faq", "annex"]);
+    await assertHeadings(canvasElement);
+    await expect(canvasElement.querySelector("[data-chapter=add] pre")).toHaveTextContent("https://tooltrim.com/api/mcp");
+    await userEvent.click(canvas.getByRole("tab", { name: "Claude Code" }));
+    await expect(canvasElement.querySelector("[data-chapter=add] pre")).toHaveTextContent("claude mcp add --transport http tooltrim https://tooltrim.com/api/mcp");
+    await expect(canvas.getAllByRole("button", { name: fr ? "Copier la demande" : "Copy the request" })).toHaveLength(4);
   },
 };
 

@@ -6,9 +6,9 @@ import { useLang } from "@/hooks/useLang";
 import Breadcrumb from "@/components/Breadcrumb";
 import Page from "@/ds/Page/Page";
 import NotFound from "@/pages/NotFound";
-import { AgentCards, McpListView, type McpListRow, SkillKitView, SkillNeedView, SkillVendorView, AiToolsGuideView, SkillsHubView, SkillsListView, type HubCategory, type ListCategory, type ListSkill, type GuideKit, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
+import { AgentCards, McpListView, type McpListRow, SkillKitView, SkillNeedView, SkillVendorView, AiToolsGuideView, ConnectView, SkillsHubView, SkillsListView, type HubCategory, type ListCategory, type ListSkill, type GuideKit, type GuideLink, type GuideNeed, type GuideVendor, type HowToTable } from "@/ds/SkillGuides/SkillGuides";
 import { applyAgentsSeo, cleanupSeo } from "@/lib/seo";
-import { AGENTS_JSONLD_ID, AGENT_SHEET_JSONLD_ID, agentsIndexSeo, agentsTrail, skillGuideSeo, aiToolsGuideSeo, type AgentsSeo } from "@/lib/agentsSeo";
+import { AGENTS_JSONLD_ID, AGENT_SHEET_JSONLD_ID, agentsIndexSeo, agentsTrail, skillGuideSeo, aiToolsGuideSeo, connectSeo, type AgentsSeo } from "@/lib/agentsSeo";
 import { cardLine, say, shownSkills, type Lang, type McpCard, type SkillCard, type SkillSheet } from "@/lib/agents";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
@@ -102,6 +102,20 @@ export const AiToolsGuidePage = () => {
     <Page>
       <Breadcrumb includeSchema={false} items={trail(seo.trail)} />
       <AiToolsGuideView lang={lang} link={link} reportHref={reportHref} />
+    </Page>
+  );
+};
+
+/** « ToolTrim dans ton assistant » (/agents/connect): how to plug our own MCP server in. */
+export const ConnectPage = () => {
+  const { lang, prefix, t, trail } = useGuide();
+  const seo = connectSeo(lang);
+  useGuideSeo(seo, AGENTS_JSONLD_ID, lang);
+  const reportHref = `${prefix}/contact?subject=${encodeURIComponent(t(`Correction de page : ToolTrim dans ton assistant (${seo.url})`, `Page correction: ToolTrim in your assistant (${seo.url})`) as string)}`;
+  return (
+    <Page>
+      <Breadcrumb includeSchema={false} items={trail(seo.trail)} />
+      <ConnectView lang={lang} reportHref={reportHref} />
     </Page>
   );
 };

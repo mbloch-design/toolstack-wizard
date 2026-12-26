@@ -164,7 +164,7 @@ Ordre recommandé (R1 à R4 faits au 04/12/2026, R5 outillé ; reste R6) : R1 pu
 ### Plus tard : S2 et S3
 
 - **S2 — Extension** : les ~130 serveurs officiels d'outils du catalogue, puis les serveurs officiels sans outil hôte ; filtre Explorer « connectable à mon assistant » ; signal dans Ma stack ; critère dans les comparatifs.
-- **S3 — Serveur MCP ToolTrim** : catalogue et Ma stack interrogeables depuis un assistant. À décider après S2.
+- **S3 — Serveur MCP ToolTrim** : première version faite en local le 26/12/2026, avancée à la demande de Michael (branche `claude/project-thread-bu2174`, non poussée). Adresse `/api/mcp`, lecture seule, sans compte, en français et en anglais : outils, serveurs MCP et skills, avec avis, situations et pièges sourcés. Page `/agents/connect`. Reste : l'essayer depuis Claude et ChatGPT une fois en ligne (ils n'acceptent qu'une adresse publique), l'inscrire dans les annuaires de connecteurs (accord de Michael), et Ma stack, qui demanderait un compte.
 
 <a id="critere-s2"></a>
 **Critère pour passer à S2 :** un contrôle automatisé de fraîcheur signale les écarts sur les fiches serveur ; et la section S1 montre des impressions ou des clics après un mois.

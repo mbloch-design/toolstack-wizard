@@ -1,3 +1,13 @@
+## 2026-12-26 · Agents · ToolTrim interrogeable depuis un assistant (S3, branche `claude/project-thread-bu2174`)
+
+- Demande de Michael : « ouvre les autre chantier pour être meilleur que toolfolio », puis « on est inter, pas que français » : le serveur et sa page existent à égalité en français et en anglais.
+- Serveur : `api/_mcp.ts`, cinq outils en lecture seule (`search_tools`, `get_tool`, `search_mcp_servers`, `get_mcp_server`, `search_skills`). Sans dépendance, sans session, sans compte, aucune question enregistrée. Il parle la révision MCP 2026-07-28 et celles de 2025.
+- `/api/mcp` est réécrit vers `/api/tool-md?resource=mcp` : Vercel Hobby s'arrête à 12 fonctions et le dépôt en a 12.
+- Données : `scripts/emit-mcp-catalogue.mjs` écrit `dist/mcp-catalogue.json` à la fin du build, avec les seules fiches du sitemap. Une nouvelle fiche publiée y entre sans rien faire.
+- Recherche : les deux langues à la fois ; un mot rare pèse plus ; « facturé par siège » n'est pas de la facturation. Sans résultat, le serveur le dit.
+- Page `/agents/connect` (story `Connect`), composants existants seulement ; un lien depuis les questions de `/mcp`.
+- Tests : `tests/api/tooltrim-mcp.test.ts`, sur les vraies données.
+
 ## 2026-12-04 · Coquille · Pied de page refait : « La feuille » et « La coupe » (branche `claude/project-thread-u8fs1e`)
 
 - Demande de Michael : une repasse du footer, « digne d'un site d'une entreprise du CAC 40 dans le monde de l'IA, c'est la signature de ToolTrim ». Diagnostic et deux directions dans un Claude Doc ; direction A « La feuille » choisie, twist « La coupe » validé « sur ordinateur, sans animation », badges sur l'accueil seulement. Décisions et bilan gardé / perdu dans `docs/DESIGN_DECISIONS.md` (« Pied de page »).
