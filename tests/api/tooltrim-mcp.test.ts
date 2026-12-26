@@ -104,6 +104,12 @@ describe("ToolTrim MCP: answers", () => {
     expect(text).not.toContain("## Stripe MCP");
   });
 
+  it("names the servers that match but can also write, when none is read-only", async () => {
+    const text = await say("search_mcp_servers", { query: "design files", read_only: true });
+    expect(text).toContain("None of the matching servers is read-only");
+    expect(text).toContain("get_mcp_server: notion-mcp");
+  });
+
   it("says when nothing matches, or when nothing plugs in, instead of guessing", async () => {
     expect(await say("search_tools", { query: "zzzz" })).toContain("No result in ToolTrim");
     expect(await say("search_tools", { query: "time tracking", connects_to: "claude" })).toMatch(/lists no official MCP server|No result/);

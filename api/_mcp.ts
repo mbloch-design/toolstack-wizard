@@ -236,7 +236,13 @@ export const TOOLS: Tool[] = [
       const assistant = oneOf(args, "assistant", ASSISTANTS) ?? "any";
       if (args.read_only !== undefined && typeof args.read_only !== "boolean") throw new BadArgument('"read_only" must be true or false.');
       const limit = limitOf(args);
-      const all = (wanted ? search(index.servers, wanted) : index.data.servers).filter((server) => servesAssistant(server, assistant) && (!args.read_only || server.access === "read"));
+      const matching = (wanted ? search(index.servers, wanted) : index.data.servers).filter((server) => servesAssistant(server, assistant));
+      const all = matching.filter((server) => !args.read_only || server.access === "read");
+      // « Nothing » would be false when the only matches can also write: name them, and say so.
+      if (!all.length && matching.length) return [
+        two(lang, "Aucun de ces serveurs n'est limité à la lecture. Ceux-ci correspondent, mais peuvent aussi modifier :", "None of the matching servers is read-only. These match, but can also make changes:"),
+        ...matching.slice(0, limit).map((server) => `- ${server.name}: ${url(lang, `/mcp/${server.slug}`)} (get_mcp_server: ${server.slug})`),
+      ].join("\n");
       if (!all.length) return nothing(lang, two(lang, "serveurs MCP officiels", "official MCP servers"), wanted || assistant);
       const more = all.length - limit;
       return [...all.slice(0, limit).flatMap((server, i) => [
