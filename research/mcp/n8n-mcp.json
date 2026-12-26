@@ -1,0 +1,378 @@
+{
+  "slug": "n8n-mcp",
+  "name": "n8n MCP",
+  "publisher": "n8n",
+  "official": true,
+  "host_tool": "n8n",
+  "category": "automation",
+  "summary": {
+    "fr": "Le serveur officiel de n8n laisse ton assistant chercher, construire, corriger et lancer tes automatisations. Un workflow, c'est une suite d'étapes qui s'enchaînent seules. Au départ, l'accès est coupé : tu choisis lesquelles tu ouvres.",
+    "en": "n8n's official server lets your assistant find, build, fix and run your automations. A workflow is a series of steps that run by themselves. At first, access is off: you choose which ones to open."
+  },
+  "card": {
+    "fr": "Tes automatisations décrites, puis construites.",
+    "en": "Automations described, then built for you."
+  },
+  "meta_description": {
+    "fr": "n8n dans Claude ou ChatGPT : une automatisation décrite avec tes mots, construite, vérifiée, puis lancée. Ce qu'il faut couper avant de commencer.",
+    "en": "n8n in Claude or ChatGPT: an automation described in your own words, built, checked, then run. What to switch off before you start using it."
+  },
+  "examples": [
+    {
+      "fr": "Quelles automatisations ont échoué cette semaine, et pourquoi ?",
+      "en": "Which automations failed this week, and why?"
+    },
+    {
+      "fr": "Construis un workflow qui range chaque réponse de formulaire dans un tableau.",
+      "en": "Build a workflow that files each form response in a table."
+    },
+    {
+      "fr": "Explique-moi ce que fait le workflow Facturation.",
+      "en": "Explain what the Invoicing workflow does."
+    }
+  ],
+  "for": {
+    "fr": "Tu as déjà un n8n, en ligne ou sur ton serveur, et tu veux construire plus vite.",
+    "en": "You already have an n8n, online or on your own server, and want to build faster."
+  },
+  "not_for": {
+    "fr": "Tu n'as jamais relié deux outils entre eux : commence par une automatisation simple, à la main.",
+    "en": "You have never linked two tools together: start with one simple automation, by hand."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Coupé au départ",
+        "en": "Off at first"
+      },
+      "icon": "admin",
+      "fr": "Le propriétaire ou un administrateur doit activer l'accès dans les réglages.",
+      "en": "The owner or an admin has to turn access on in the settings."
+    },
+    {
+      "title": {
+        "fr": "Workflow par workflow",
+        "en": "Workflow by workflow"
+      },
+      "icon": "limit",
+      "fr": "L'assistant ne modifie et ne lance que ceux que tu as ouverts. Il voit quand même le nom des autres.",
+      "en": "The assistant only edits and runs the ones you opened. It still sees the names of the others."
+    },
+    {
+      "title": {
+        "fr": "Tu coupes en un clic",
+        "en": "You cut access in one click"
+      },
+      "icon": "cut",
+      "fr": "La page des réglages liste les assistants connectés. « Revoke access » les coupe aussitôt.",
+      "en": "The settings page lists connected assistants. “Revoke access” cuts them off at once."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Fonctionne en ligne chez n8n comme sur ton propre serveur.",
+      "en": "Works online with n8n as well as on your own server."
+    },
+    "advanced": {
+      "fr": "Chez n8n, l'offre se compte en exécutions par mois. Sur ton serveur, il faut une version récente, à partir de la 2.13 pour construire.",
+      "en": "With n8n's hosting, plans are counted in executions per month. On your own server, you need a recent version, from 2.13 on to build."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Cherche mes workflows liés à la facturation.",
+        "en": "Find my workflows about invoicing."
+      },
+      {
+        "fr": "Montre les dernières exécutions en erreur.",
+        "en": "Show the latest failed executions."
+      },
+      {
+        "fr": "Explique ce workflow étape par étape.",
+        "en": "Explain this workflow step by step."
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée un workflow nommé « Test ToolTrim » avec une seule étape manuelle. Ne le publie pas.",
+        "en": "Create a workflow called “ToolTrim test” with a single manual step. Do not publish it."
+      },
+      "check": {
+        "fr": "Il apparaît dans ton espace personnel n8n, non publié. Archive-le ensuite.",
+        "en": "It shows up in your personal n8n space, unpublished. Archive it afterwards."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "La connexion échoue ? L'adresse à coller finit par /mcp-server/http. Ce n'est pas celle de ton navigateur.",
+      "en": "The connection fails? The address to paste ends in /mcp-server/http. It is not the one in your browser."
+    },
+    {
+      "fr": "Un workflow est introuvable ? Active « Available in MCP » dans ses réglages.",
+      "en": "A workflow cannot be found? Turn on “Available in MCP” in its settings."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Chaque n8n a sa propre adresse de serveur, affichée dans Instance settings, Instance-level MCP.",
+      "en": "Each n8n has its own server address, shown in Instance settings, Instance-level MCP."
+    },
+    {
+      "fr": "Le nœud MCP Server Trigger est autre chose : il n'expose qu'un seul workflow.",
+      "en": "The MCP Server Trigger node is something else: it exposes a single workflow."
+    },
+    {
+      "fr": "Un workflow créé par l'assistant est ouvert au MCP d'office.",
+      "en": "A workflow created by the assistant is open to MCP by default."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth",
+    "key"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "plan_note": {
+    "fr": "n8n en ligne et n8n sur ton serveur, d'après la documentation (lue le 26 décembre 2026).",
+    "en": "n8n online and self-hosted n8n, per the documentation (read on 26 December 2026)."
+  },
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire workflows ouverts, exécutions, tables et noms des accès",
+      "en": "Read opened workflows, executions, tables and credential names"
+    },
+    {
+      "kind": "write",
+      "fr": "Construire, modifier, publier et archiver des workflows",
+      "en": "Build, edit, publish and archive workflows"
+    },
+    {
+      "kind": "delete",
+      "fr": "Supprimer pour de bon une colonne de table, avec ses données",
+      "en": "Permanently delete a table column, with its data"
+    },
+    {
+      "kind": "send",
+      "fr": "Lancer un workflow, avec tout ce qu'il envoie",
+      "en": "Run a workflow, with everything it sends"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "voir tes automatisations et leurs erreurs",
+        "en": "see your automations and their errors"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "construire un workflow, le corriger, le publier",
+        "en": "build a workflow, fix it, publish it"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "effacer une colonne d'une table n8n",
+        "en": "delete a column from an n8n table"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "lancer un workflow qui envoie des e-mails",
+        "en": "run a workflow that sends emails"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "url"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "admin_controls",
+    "scoped_keys"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans n8n, ouvre Instance settings, puis Instance-level MCP, et active l'accès. Clique « Connect », choisis Claude et approuve.",
+        "en": "In n8n, open Instance settings, then Instance-level MCP, and turn access on. Click “Connect”, choose Claude and approve."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Au même endroit, choisis ChatGPT. n8n affiche l'adresse à copier et les étapes.",
+        "en": "In the same place, choose ChatGPT. n8n shows the address to copy and the steps."
+      }
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "claude-code",
+    "Codex",
+    "cursor",
+    "vscode",
+    "Gemini CLI",
+    "Mistral Vibe",
+    "Windsurf",
+    "Lovable"
+  ],
+  "docs_url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server",
+  "sources": [
+    {
+      "label": "n8n — se connecter au serveur MCP",
+      "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server"
+    },
+    {
+      "label": "n8n — liste des outils",
+      "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-server-tools-reference"
+    },
+    {
+      "label": "n8n — exemples par assistant",
+      "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-client-examples"
+    },
+    {
+      "label": "n8n — page tarifs",
+      "url": "https://n8n.io/pricing/"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tu as n8n et une liste d'automatisations jamais construites ? C'est le bon moment. Décris, relis, et garde pour toi le bouton de publication.",
+      "en": "You have n8n and a list of automations you never built? Now is the time. Describe, review, and keep the publish button for yourself.",
+      "source": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server"
+    },
+    "intro": {
+      "fr": "n8n, c'est la boîte à outils qu'on installe un dimanche et qu'on rouvre en jurant. Ici, tu décris le besoin et l'assistant assemble les étapes. Le connecteur, c'est le lien entre ton assistant et n8n. Il reste à vérifier, et ça, personne ne le fera pour toi.",
+      "en": "n8n is the toolbox you install on a Sunday and reopen while swearing. Here, you describe the need and the assistant assembles the steps. The connector is the link between your assistant and n8n. Checking is still on you, and nobody will do it in your place."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "L'automatisation repoussée",
+          "en": "The one you kept postponing"
+        },
+        "ask": {
+          "fr": "Construis un workflow qui ajoute chaque demande de contact à mon tableau et me prévient. Laisse-le en brouillon.",
+          "en": "Build a workflow that adds each contact request to my table and lets me know. Leave it as a draft."
+        },
+        "gain": {
+          "fr": "Un premier jet à relire dans n8n.",
+          "en": "A first version to review in n8n."
+        },
+        "source": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server",
+        "icon": "automation"
+      },
+      {
+        "title": {
+          "fr": "La panne du matin",
+          "en": "The morning breakdown"
+        },
+        "ask": {
+          "fr": "Le workflow Devis a échoué cette nuit. Trouve l'étape en cause et propose une correction.",
+          "en": "The Quotes workflow failed last night. Find the step at fault and suggest a fix."
+        },
+        "gain": {
+          "fr": "La cause, en mots simples.",
+          "en": "The cause, in plain words."
+        },
+        "source": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-server-tools-reference",
+        "icon": "search"
+      },
+      {
+        "title": {
+          "fr": "Le workflow d'un autre",
+          "en": "Someone else's workflow"
+        },
+        "ask": {
+          "fr": "Explique ce que fait ce workflow, étape par étape, et ce qu'il envoie à l'extérieur.",
+          "en": "Explain what this workflow does, step by step, and what it sends outside."
+        },
+        "gain": {
+          "fr": "Comprendre avant de toucher.",
+          "en": "Understand before touching."
+        },
+        "source": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-server-tools-reference",
+        "icon": "doc"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Demande un test, pas un lancement",
+          "en": "Ask for a test, not a run"
+        },
+        "source": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-server-tools-reference",
+        "icon": "sandbox",
+        "fr": "Le test remplace par des données simulées les étapes reliées à tes comptes. Le lancement, lui, travaille pour de vrai.",
+        "en": "A test uses simulated data for the steps linked to your accounts. A run does the real work."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Des e-mails sont vraiment partis ?",
+          "en": "Emails really went out?"
+        },
+        "fr": "Par défaut, lancer un workflow exécute sa version publiée, avec tes vrais comptes.",
+        "en": "By default, running a workflow executes its published version, with your real accounts.",
+        "workaround": {
+          "fr": "N'ouvre pas à l'assistant les workflows qui écrivent à tes clients.",
+          "en": "Do not open workflows that write to your clients."
+        },
+        "source": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-server-tools-reference",
+        "community": false,
+        "icon": "mail"
+      },
+      {
+        "title": {
+          "fr": "Un autre assistant voit tout ?",
+          "en": "Another assistant sees everything?"
+        },
+        "fr": "Les workflows ouverts le sont pour tous les assistants que tu connectes. Impossible d'en réserver un à Claude.",
+        "en": "Opened workflows are open to every assistant you connect. You cannot reserve one for Claude.",
+        "workaround": {
+          "fr": "Retire les assistants dont tu ne te sers plus.",
+          "en": "Remove the assistants you no longer use."
+        },
+        "source": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server",
+        "community": false,
+        "icon": "rights"
+      }
+    ],
+    "sources": [
+      {
+        "label": "n8n — se connecter au serveur MCP",
+        "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server"
+      },
+      {
+        "label": "n8n — liste des outils",
+        "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-server-tools-reference"
+      }
+    ]
+  }
+}

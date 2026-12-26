@@ -24,6 +24,7 @@ import { atoms } from "@/ds/atoms";
 import { LinkArrow, linkClass } from "@/ds/Button/Button";
 import catalog from "@/data/agents/catalog.json";
 import guides from "@/data/agents/guides.json";
+import comparisons from "@/data/agents/comparisons.json";
 import { cardLine, shownSkills, skillTitle, cardSentence, clientName, forEveryone, say, serverName, skillFoot, type Lang, type McpCard, type McpSheet, type SkillCard, type SkillSheet } from "@/lib/agents";
 import NotFound from "@/pages/NotFound";
 import { useAgentAssistant } from "@/hooks/useAgentAssistant";
@@ -122,7 +123,12 @@ const AgentSheetPage = ({ kind }: { kind: "mcp" | "skill" }) => {
     const row = [toolRelated, ...alternatives.slice(0, 1).map(altRelated), ...(skills.length ? [skillRelated(skills[0])] : []),
       ...alternatives.slice(1).map(altRelated), ...siblings.map(altRelated)].filter(Boolean).slice(0, 3);
     // A single line left of « Pour aller plus loin » (the tool, its other servers and skills are in the panel and at the foot): the guide.
-    related = <Link to={`${prefix}/guide/${lang === "en" ? "mcp-for-non-developer-freelancers" : "mcp-freelances-non-developpeurs"}`} className={linkClass()}>{t("Guide ToolTrim : brancher un MCP pas à pas", "ToolTrim guide: plug in an MCP step by step")}<LinkArrow shown /></Link>;
+    const comparison = (comparisons as Record<string, { slug: { fr: string; en: string }; title: { fr: string; en: string } }>)[server.slug];
+    const stepGuide = <Link to={`${prefix}/guide/${lang === "en" ? "mcp-for-non-developer-freelancers" : "mcp-freelances-non-developpeurs"}`} className={linkClass()}>{t("Guide ToolTrim : brancher un MCP pas à pas", "ToolTrim guide: plug in an MCP step by step")}<LinkArrow shown /></Link>;
+    // The comparison that covers this tool with an assistant, when there is one, before the general guide.
+    related = comparison
+      ? <><Link to={`${prefix}/guide/${comparison.slug[lang]}`} className={linkClass()}>{comparison.title[lang]}<LinkArrow shown /></Link><br />{stepGuide}</>
+      : stepGuide;
   } else if (skill) {
     const parent = SERVERS.find((s) => s.slug === skill.server);
     const others = SKILLS.filter((k) => k.server === skill.server && k.slug !== skill.slug).slice(0, 8);

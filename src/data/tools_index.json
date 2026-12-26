@@ -29555,9 +29555,35 @@
     "id": "n8n",
     "slug": "n8n",
     "name": "n8n",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 2,
+      "utilisation": 4,
+      "puissance": 5,
+      "reversibilite": 4,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
     "categoryId": "automation",
-    "shortDescription": "Automatisation de workflows open source",
-    "shortDescriptionEn": "Open-source workflow automation.",
+    "shortDescription": "Automatisation par étapes, en ligne ou sur ton serveur",
+    "shortDescriptionEn": "Step-by-step automation, hosted or on your own server",
+    "pricing": {
+      "free": "Version Community gratuite, à installer sur ton serveur. En ligne : essai gratuit, sans offre gratuite.",
+      "paid": "Starter : 20 €/mois ; Pro : 50 €/mois, payés à l'année."
+    },
+    "pricingEn": {
+      "free": "Free Community version, to install on your own server. Online: free trial, no free plan.",
+      "paid": "Starter: €20/month; Pro: €50/month, billed annually."
+    },
+    "defaultMonthlyPrice": 20,
+    "compareMonthlyPrice": 20,
+    "nativePrices": [
+      {
+        "amount": 20,
+        "currency": "EUR",
+        "period": "monthly"
+      }
+    ],
     "websiteUrl": "https://n8n.io",
     "ogImageUrl": "https://n8niostorageaccount.blob.core.windows.net/n8nio-strapi-blobs-stage/assets/og_image_website_3_afd66761a9.png",
     "logo": "https://raw.githubusercontent.com/n8n-io/n8n/a2c19e46974990c39007ffe64ab2ae908fe2f1b9/assets/n8n-logo.png",

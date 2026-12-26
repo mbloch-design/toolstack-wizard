@@ -1,0 +1,329 @@
+{
+  "slug": "airtable-marketing-ops",
+  "name": "marketing-ops",
+  "display_name": {
+    "fr": "Organiser ton marketing dans Airtable",
+    "en": "Run your marketing in Airtable"
+  },
+  "publisher": "Airtable",
+  "official": true,
+  "host_tool": "airtable",
+  "server": "airtable-mcp",
+  "category": "project-management",
+  "summary": {
+    "fr": "Construire une base Airtable pour tes campagnes et tes demandes clients.",
+    "en": "Build an Airtable base for your campaigns and client requests."
+  },
+  "use_case": {
+    "fr": "Pose quelques questions sur ton équipe et tes clients, puis construit la base Airtable qui va avec.",
+    "en": "Asks a few questions about your team and clients, then builds the matching Airtable base."
+  },
+  "example": {
+    "fr": "Crée une base Airtable pour suivre les campagnes de mes trois clients, avec les livrables.",
+    "en": "Create an Airtable base to track my three clients' campaigns, with deliverables."
+  },
+  "meta_description": {
+    "fr": "Skill officiel d'Airtable : il te questionne, puis construit la base de suivi de tes campagnes. Pour Claude Code et les outils de code.",
+    "en": "Official Airtable skill: it asks questions, then builds the base that tracks your campaigns. For Claude Code and other coding tools."
+  },
+  "agents": [
+    "claude-code",
+    "cursor",
+    "Codex"
+  ],
+  "install": [
+    {
+      "client": "any",
+      "type": "command",
+      "value": "npx skills add airtable/skills --skill marketing-ops"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin marketplace add airtable/skills"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin install airtable@airtable-skills"
+    }
+  ],
+  "requires": {
+    "fr": "Un outil de code comme Claude Code, et ton compte Airtable connecté.",
+    "en": "A coding tool such as Claude Code, and your Airtable account connected."
+  },
+  "verified_on": "2026-12-26",
+  "docs_url": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops",
+  "sources": [
+    {
+      "label": "Airtable — skill marketing-ops",
+      "url": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops"
+    },
+    {
+      "label": "Airtable — dépôt des skills",
+      "url": "https://github.com/Airtable/skills"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Tu jongles entre un tableur, une messagerie et un dossier partagé par client ? Ce skill te questionne avant de construire, et c'est tout son intérêt.",
+      "en": "Juggling a spreadsheet, a chat and a shared folder per client? This skill asks before it builds, and that is the whole point.",
+      "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops"
+    },
+    "what": {
+      "fr": "Tu décris ce que tu suis : campagnes, demandes, contenus. L'assistant te questionne, puis crée les tables dans Airtable.",
+      "en": "You describe what you track: campaigns, requests, content. The assistant asks questions, then creates the tables in Airtable."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une méthode que ton assistant suit à ta place. Celui-ci vient d'Airtable et couvre le suivi marketing, y compris pour une agence avec plusieurs clients.",
+      "en": "A skill is a method your assistant follows for you. This one comes from Airtable and covers marketing tracking, including for an agency with several clients."
+    },
+    "tagline": {
+      "fr": "Une base marketing pensée avant d'être construite.",
+      "en": "A marketing base thought through before it is built."
+    },
+    "without": {
+      "fr": "tu pars d'un modèle tout fait et tu supprimes la moitié des colonnes.",
+      "en": "you start from a ready-made template and delete half the columns."
+    },
+    "with": {
+      "fr": "tu réponds à quelques questions et la base suit ta façon de travailler.",
+      "en": "you answer a few questions and the base follows the way you work."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Airtable",
+        "en": "Published by Airtable"
+      },
+      {
+        "fr": "Il faut un outil de code et Airtable",
+        "en": "Needs a coding tool and Airtable"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ],
+    "verify": {
+      "fr": "Demande une base de suivi de campagnes : il doit d'abord te poser des questions, pas créer des tables.",
+      "en": "Ask for a campaign tracking base: it should first ask you questions, not create tables."
+    },
+    "for": {
+      "fr": "Tu gères le marketing de plusieurs clients et tu veux tout voir au même endroit.",
+      "en": "You run marketing for several clients and want to see it all in one place."
+    },
+    "not_for": {
+      "fr": "Tu veux envoyer des e-mails : Airtable suit les campagnes, il ne remplace pas ton outil d'envoi.",
+      "en": "You want to send emails: Airtable tracks campaigns, it does not replace your sending tool."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Airtable : marketing-ops",
+      "url": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops"
+    },
+    "contains": [
+      {
+        "fr": "Des questions sur ton équipe, ton besoin et tes clients.",
+        "en": "Questions about your team, your need and your clients."
+      },
+      {
+        "fr": "Des modèles de base, du simple suivi à l'agence.",
+        "en": "Base models, from simple tracking to an agency."
+      },
+      {
+        "fr": "La création des tables et des liens entre elles.",
+        "en": "Creating the tables and the links between them."
+      },
+      {
+        "fr": "La liste des vues et automatisations à régler ensuite.",
+        "en": "The list of views and automations to set up next."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Les vues, formulaires et automatisations restent à faire dans Airtable.",
+        "en": "Views, forms and automations are still yours to set up in Airtable."
+      },
+      {
+        "fr": "Le texte du skill est en anglais ; tu peux lui parler en français.",
+        "en": "The skill's text is in English; you can talk to it in French."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Plusieurs clients, une base",
+          "en": "Several clients, one base"
+        },
+        "ask": {
+          "fr": "Crée une base pour suivre les campagnes de mes clients, avec les livrables et les dates de validation.",
+          "en": "Create a base to track my clients' campaigns, with deliverables and approval dates."
+        },
+        "gain": {
+          "fr": "Tout le monde au même endroit.",
+          "en": "Everyone in the same place."
+        },
+        "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops",
+        "icon": "data"
+      },
+      {
+        "title": {
+          "fr": "Les demandes en vrac",
+          "en": "Scattered requests"
+        },
+        "ask": {
+          "fr": "Mes clients m'écrivent partout. Prépare une base pour ranger leurs demandes et suivre leur avancement.",
+          "en": "My clients write to me everywhere. Prepare a base to file their requests and track progress."
+        },
+        "gain": {
+          "fr": "Plus de demande perdue.",
+          "en": "No more lost requests."
+        },
+        "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops",
+        "icon": "form"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Réponds court, mais réponds",
+          "en": "Answer briefly, but do answer"
+        },
+        "fr": "Les premières questions décident de la forme de la base. Sauter cette étape, c'est la refaire plus tard.",
+        "en": "The first questions decide the shape of the base. Skip them and you will rebuild it later.",
+        "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops",
+        "icon": "brief"
+      },
+      {
+        "title": {
+          "fr": "Commence petit",
+          "en": "Start small"
+        },
+        "fr": "Demande la version légère. Ajouter une table plus tard est plus simple que d'en retirer une.",
+        "en": "Ask for the light version. Adding a table later is easier than removing one.",
+        "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops",
+        "icon": "refine"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "La base est trop grosse ?",
+          "en": "Is the base too big?"
+        },
+        "fr": "Le skill sait aussi construire pour de grandes équipes. Sans précision, tu peux te retrouver avec des tables inutiles.",
+        "en": "The skill also builds for large teams. Without details, you may end up with tables you do not need.",
+        "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops",
+        "icon": "limit",
+        "workaround": {
+          "fr": "Dis que tu travailles seul et combien de clients tu suis.",
+          "en": "Say that you work alone and how many clients you follow."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Airtable — skill marketing-ops",
+        "url": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-26",
+  "linked_tool": "airtable",
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Marketing",
+      "en": "Marketing"
+    },
+    {
+      "fr": "Organisation",
+      "en": "Organisation"
+    }
+  ],
+  "risk": {
+    "level": "network",
+    "fr": "Il crée des tables dans ton compte Airtable. Si la base reçoit des formulaires, l'assistant lira aussi ce que d'autres y écrivent.",
+    "en": "It creates tables in your Airtable account. If the base receives forms, the assistant will also read what others write there."
+  },
+  "summary_points": [
+    {
+      "fr": "Il te questionne sur ton équipe et tes clients avant de créer quoi que ce soit.",
+      "en": "It asks about your team and clients before creating anything."
+    },
+    {
+      "fr": "Il prévoit un modèle pour une agence avec plusieurs clients.",
+      "en": "It has a model for an agency with several clients."
+    },
+    {
+      "fr": "Il te laisse régler les vues et les formulaires dans Airtable.",
+      "en": "It leaves views and forms for you to set up in Airtable."
+    }
+  ],
+  "install_where": {
+    "fr": "Dans ton outil de code, pour un projet ou pour tous. Le plugin complet règle aussi la connexion à Airtable.",
+    "en": "In your coding tool, for one project or all of them. The full plugin also sets up the Airtable connection."
+  },
+  "metrics": {
+    "read_on": "2026-12-26",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/airtable/skills/marketing-ops"
+    },
+    "repo": "Airtable/skills",
+    "repo_url": "https://github.com/Airtable/skills",
+    "installs": 118,
+    "first_seen": "2026-06-09",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/airtable/skills/marketing-ops/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/airtable/skills/marketing-ops/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/airtable/skills/marketing-ops/security/snyk",
+        "audited_on": "2026-06-14",
+        "level": "medium",
+        "reason": {
+          "fr": "il peut lire des formulaires remplis par d'autres : leur texte peut influencer l'IA",
+          "en": "it can read forms filled in by others: their text can steer the AI"
+        }
+      }
+    ]
+  },
+  "analysis": {
+    "checked_on": "2026-12-26",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 57,
+    "last_update": "2026-06-09",
+    "read_on": "2026-12-26"
+  },
+  "skill_md": {
+    "path": "/skill-files/airtable-marketing-ops/SKILL.md",
+    "source": "https://github.com/Airtable/skills/blob/main/plugins/airtable/skills/marketing-ops/SKILL.md",
+    "license": "MIT",
+    "lines": 225
+  }
+}

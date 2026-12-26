@@ -261,5 +261,50 @@
         "websiteUrl": "https://www.shine.fr"
       }
     ]
+  },
+  "automation-ai-assistant": {
+    "count": 3,
+    "checkedOn": "2026-12-26",
+    "tools": [
+      {
+        "slug": "zapier",
+        "name": "Zapier",
+        "websiteUrl": "https://zapier.com"
+      },
+      {
+        "slug": "make",
+        "name": "Make",
+        "websiteUrl": "https://make.com"
+      },
+      {
+        "slug": "n8n",
+        "name": "n8n",
+        "logo": "https://raw.githubusercontent.com/n8n-io/n8n/a2c19e46974990c39007ffe64ab2ae908fe2f1b9/assets/n8n-logo.png",
+        "websiteUrl": "https://n8n.io"
+      }
+    ]
+  },
+  "emailing-ai-assistant": {
+    "count": 3,
+    "checkedOn": "2026-10-19",
+    "tools": [
+      {
+        "slug": "mailchimp",
+        "name": "Mailchimp",
+        "websiteUrl": "https://mailchimp.com"
+      },
+      {
+        "slug": "brevo",
+        "name": "Brevo",
+        "logo": "/tool-media/logos/brevo.svg",
+        "websiteUrl": "https://www.brevo.com"
+      },
+      {
+        "slug": "mailerlite",
+        "name": "MailerLite",
+        "logo": "https://logo.clearbit.com/mailerlite.com",
+        "websiteUrl": "https://mailerlite.com"
+      }
+    ]
   }
 }

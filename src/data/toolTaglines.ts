@@ -100,7 +100,7 @@ export const TOOL_TAGLINES: Record<string, { fr: string; en: string }> = {
   lemlist: { fr: "Prospection email", en: "Cold outreach" },
   clay: { fr: "Enrichissement de leads", en: "Lead enrichment" },
   make: { fr: "Automatisation visuelle", en: "Visual automation" },
-  n8n: { fr: "Automatisation open source", en: "Open-source automation" },
+  n8n: { fr: "Automatisation, en ligne ou chez toi", en: "Automation, online or self-hosted" },
   zapier: { fr: "Automatisation", en: "Automation" },
   lindy: { fr: "Agents IA", en: "AI agents" },
   calendly: { fr: "Prise de rendez-vous", en: "Scheduling" },

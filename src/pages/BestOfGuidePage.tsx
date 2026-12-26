@@ -6,7 +6,7 @@ import GuideCover from "@/components/guide/GuideCover";
 import BestOfCard from "@/components/guide/BestOfCard";
 import ToolLogo from "@/components/ToolLogo";
 import { setSeoTags, SEO_BASE } from "@/lib/seo";
-import { quickPicks, rankTools, type BestOfTool, type Lang, type RankedTool } from "@/lib/bestOfRanking";
+import { listTools, quickPicks, rankTools, type BestOfTool, type Lang, type RankedTool } from "@/lib/bestOfRanking";
 import { ArrowRight, Check, ChevronDown, ShieldCheck, X, Cpu, AlertTriangle, Minus } from "@/lib/icons";
 import config from "@/data/bestOfGuides.json";
 import data from "@/data/bestOfGuidesData.json";
@@ -35,6 +35,9 @@ interface GuideConfig {
   angle?: Localized;
   ai?: { title: Localized; intro: Localized; notes: Record<string, Localized>; none: Localized };
   tools: string[];
+  /** A comparison, not a ranking: the guide's own order, no rank, no score, its own questions. */
+  compare?: boolean;
+  faqs?: { question: Localized; answer: Localized }[];
 }
 
 export const BEST_OF_GUIDES = (config as { guides: GuideConfig[] }).guides;
@@ -51,6 +54,7 @@ const priceLabel = (row: RankedTool, lang: Lang) => {
     case "free": return t("Gratuit", "Free");
     case "quote": return t("Prix non public", "Price not public");
     case "usage": return row.priceText ? t(`Dès ${row.priceText}, à l'usage`, `From ${row.priceText}, usage-based`) : t("À l'usage", "Usage-based");
+    case "unlisted": return row.hasFreePlan ? t("Offre gratuite, puis payant", "Free plan, then paid") : t("Payant", "Paid");
     case "one_time": return t(`${row.priceText}, licence à vie`, `${row.priceText} one-time`);
     default: return t(`Dès ${row.priceText}/mois`, `From ${row.priceText}/mo`);
   }
@@ -67,8 +71,8 @@ export default function BestOfGuidePage({ guideId, lang }: Props) {
   const t = (fr: string, en: string) => (lang === "fr" ? fr : en);
   const L = (v: Localized) => v[lang];
 
-  const rows = useMemo(() => rankTools(guide.tools.map((slug) => TOOLS[slug]).filter(Boolean), lang), [guide, lang]);
-  const picks = useMemo(() => quickPicks(rows), [rows]);
+  const rows = useMemo(() => (guide.compare ? listTools : rankTools)(guide.tools.map((slug) => TOOLS[slug]).filter(Boolean), lang), [guide, lang]);
+  const picks = useMemo(() => (guide.compare ? { overall: null, free: null, budget: null } : quickPicks(rows)), [guide, rows]);
   const latestCheck = useMemo(
     () => rows.map((r) => (lang === "en" ? r.tool.pricing_v5En : r.tool.pricing_v5)?.verified_on).filter(Boolean).sort().pop() as string | undefined,
     [rows, lang],
@@ -87,7 +91,7 @@ export default function BestOfGuidePage({ guideId, lang }: Props) {
     `/${lang}/tool/${slug}${sub === "pricing" ? (lang === "fr" ? "/prix" : "/pricing") : sub === "alternatives" ? "/alternatives" : ""}`;
 
   // FAQ tirée des mêmes données que le classement, pour ne jamais contredire la page.
-  const faqs = [
+  const faqs = guide.compare ? (guide.faqs ?? []).map((f) => ({ question: L(f.question), answer: L(f.answer) })) : [
     picks.overall && {
       question: t(`Quel est le meilleur outil ${L(guide.audience)} ?`, `What is the best option ${L(guide.audience)}?`),
       answer: t(
@@ -122,7 +126,7 @@ export default function BestOfGuidePage({ guideId, lang }: Props) {
     "@context": "https://schema.org",
     "@type": "ItemList",
     name: L(guide.h1),
-    itemListOrder: "https://schema.org/ItemListOrderDescending",
+    itemListOrder: `https://schema.org/${guide.compare ? "ItemListUnordered" : "ItemListOrderDescending"}`,
     numberOfItems: rows.length,
     itemListElement: rows.map((r) => ({ "@type": "ListItem", position: r.rank, name: r.tool.name, url: `${SEO_BASE}${toolHref(r.tool.slug)}` })),
   };
@@ -162,10 +166,10 @@ export default function BestOfGuidePage({ guideId, lang }: Props) {
     : null;
   // Same table of contents as an article: the page sections, then each ranked tool.
   const toc = [
-    { id: "gb-picks", text: t("Nos choix", "Our picks") },
+    { id: "gb-picks", text: guide.compare ? t("Notre avis", "Our take") : t("Nos choix", "Our picks") },
     { id: "gb-table", text: t("Le comparatif", "The comparison") },
-    ...rows.map((r) => ({ id: r.tool.slug, text: `${r.rank}. ${r.tool.name}` })),
-    { id: "gb-method", text: t("Notre méthode", "How we rank") },
+    ...rows.map((r) => ({ id: r.tool.slug, text: guide.compare ? r.tool.name : `${r.rank}. ${r.tool.name}` })),
+    { id: "gb-method", text: guide.compare ? t("Notre méthode", "How we compare") : t("Notre méthode", "How we rank") },
     { id: "gb-faq", text: t("Questions fréquentes", "FAQ") },
   ];
   // Three other rankings, starting after this one, so every page links onward.
@@ -192,7 +196,7 @@ export default function BestOfGuidePage({ guideId, lang }: Props) {
             <div className="ga-hero-main">
               <Breadcrumb items={[{ label: t("Guides", "Guides"), href: `/${lang}/guides` }, { label: L(guide.h1) }]} />
               <div className="ga-eyebrow-row">
-                <span className="ga-eyebrow-item">{t("Classement", "Ranking")}</span>
+                <span className="ga-eyebrow-item">{guide.compare ? t("Comparatif", "Comparison") : t("Classement", "Ranking")}</span>
                 <span className="ga-eyebrow-item">{rows.length} {t("outils comparés", "tools compared")}</span>
                 {checkedLabel ? <span className="ga-eyebrow-item">{t(`Prix vérifiés le ${checkedLabel}`, `Prices checked ${checkedLabel}`)}</span> : null}
               </div>
@@ -213,8 +217,8 @@ export default function BestOfGuidePage({ guideId, lang }: Props) {
         <div className="ga-body-grid">
           <article className="gb-article">
             <section id="gb-picks" className="gb-section" aria-labelledby="gb-picks-title">
-              <h2 id="gb-picks-title" className="gb-h2">{t("Nos choix en bref", "Our picks at a glance")}</h2>
-              <div className="gb-picks">
+              <h2 id="gb-picks-title" className="gb-h2">{guide.compare ? t("Notre avis en bref", "Our take at a glance") : t("Nos choix en bref", "Our picks at a glance")}</h2>
+              {pickCards.length > 0 && <div className="gb-picks">
                 {pickCards.filter((c) => c.row).map(({ key, label, row }) => (
                   <a key={key} href={`#${row!.tool.slug}`} className="gb-pick">
                     <ToolLogo tool={row!.tool as any} size={44} alt="" />
@@ -226,7 +230,7 @@ export default function BestOfGuidePage({ guideId, lang }: Props) {
                     </span>
                   </a>
                 ))}
-              </div>
+              </div>}
               {guide.angle && (
                 <aside className="gb-take">
                   <p className="gb-take-label">{t("L'avis ToolTrim", "The ToolTrim take")}</p>
@@ -241,17 +245,17 @@ export default function BestOfGuidePage({ guideId, lang }: Props) {
                 <table className="gb-table">
                   <thead>
                     <tr>
-                      <th scope="col">#</th>
+                      {!guide.compare && <th scope="col">#</th>}
                       <th scope="col">{t("Outil", "Tool")}</th>
                       <th scope="col">{t("Prix d'entrée", "Entry price")}</th>
                       <th scope="col">{t("Plan gratuit", "Free plan")}</th>
-                      <th scope="col">{t("Note", "Score")}</th>
+                      {!guide.compare && <th scope="col">{t("Note", "Score")}</th>}
                     </tr>
                   </thead>
                   <tbody>
                     {rows.map((r) => (
                       <tr key={r.tool.slug}>
-                        <td className="gb-rank">{r.rank}</td>
+                        {!guide.compare && <td className="gb-rank">{r.rank}</td>}
                         <td>
                           <a href={`#${r.tool.slug}`} className="gb-table-tool">
                             <ToolLogo tool={r.tool as any} size={28} alt="" />
@@ -269,7 +273,7 @@ export default function BestOfGuidePage({ guideId, lang }: Props) {
                               ? <span className="gb-table-tagline">{t("Non commercial seulement", "Non-commercial only")}</span>
                               : <Minus className="gb-icon gb-no" aria-label={t("Non", "No")} />}
                         </td>
-                        <td className="gb-score">{fmtScore(r.score, lang)}</td>
+                        {!guide.compare && <td className="gb-score">{fmtScore(r.score, lang)}</td>}
                       </tr>
                     ))}
                   </tbody>
@@ -291,7 +295,7 @@ export default function BestOfGuidePage({ guideId, lang }: Props) {
                   {rows.map((r) => (
                     <li key={r.tool.slug} className="gb-ai-item">
                       <span className="gb-ai-name">{r.tool.name}</span>
-                      <span className="gb-ai-text">{guide.ai!.notes[r.tool.slug] ? L(guide.ai!.notes[r.tool.slug]) : L(guide.ai!.none)}</span>
+                      <span className="gb-ai-text">{guide.ai!.notes[r.tool.slug] ? L(guide.ai!.notes[r.tool.slug]) : L(guide.ai!.none)}{r.tool.mcp && <>{" "}<Link to={`/${lang}/mcp/${r.tool.mcp}`}>{t(`Brancher ${r.tool.name} pas à pas`, `Plug in ${r.tool.name} step by step`)}</Link></>}</span>
                     </li>
                   ))}
                 </ul>
@@ -312,15 +316,15 @@ export default function BestOfGuidePage({ guideId, lang }: Props) {
                 return (
                   <article key={r.tool.slug} id={r.tool.slug} className="gb-review">
                     <header className="gb-review-head">
-                      <span className="gb-review-rank" aria-hidden="true">{r.rank}</span>
+                      {!guide.compare && <span className="gb-review-rank" aria-hidden="true">{r.rank}</span>}
                       <ToolLogo tool={r.tool as any} size={52} alt="" />
                       <div className="gb-review-id">
-                        <h3 className="gb-h3"><span className="sr-only">{r.rank}. </span>{r.tool.name}</h3>
+                        <h3 className="gb-h3">{!guide.compare && <span className="sr-only">{r.rank}. </span>}{r.tool.name}</h3>
                         {r.tool.tagline?.[lang] && <p className="gb-review-tagline">{r.tool.tagline[lang]}</p>}
                       </div>
                       <p className="gb-facts">
                         <span>{priceLabel(r, lang)}</span>
-                        {r.score != null && <span>{fmtScore(r.score, lang)} · {r.scoreLabel}</span>}
+                        {!guide.compare && r.score != null && <span>{fmtScore(r.score, lang)} · {r.scoreLabel}</span>}
                       </p>
                     </header>
                     {desc && <p className="gb-text">{desc}</p>}
@@ -375,9 +379,12 @@ export default function BestOfGuidePage({ guideId, lang }: Props) {
             </section>
 
             <section id="gb-method" className="gb-section gb-method" aria-labelledby="gb-method-title">
-              <h2 id="gb-method-title" className="gb-h2"><ShieldCheck className="gb-icon" aria-hidden="true" />{t("Notre méthode", "How we rank")}</h2>
+              <h2 id="gb-method-title" className="gb-h2"><ShieldCheck className="gb-icon" aria-hidden="true" />{guide.compare ? t("Notre méthode", "How we compare") : t("Notre méthode", "How we rank")}</h2>
               <p className="gb-text">
-                {t(
+                {guide.compare ? t(
+                  "Ce comparatif ne donne pas de classement : le bon choix dépend de ce que tu veux confier à ton assistant. Tout vient de la documentation officielle de chaque éditeur, lue par nous, sans essai du produit. Les liens vers les éditeurs peuvent être affiliés ; ils ne changent pas notre avis.",
+                  "This comparison gives no ranking: the right choice depends on what you want to hand over to your assistant. Everything comes from each vendor's official documentation, which we read, without using the product. Links to vendors may be affiliate links; they do not change our view.",
+                ) : t(
                   "Le classement suit la note ToolTrim sur cinq axes, chacune appuyée par une source citée dans la fiche de l'outil. À note égale, l'outil le plus recherché passe devant. Les prix viennent de la page officielle de chaque éditeur, sans conversion. Les liens vers les éditeurs peuvent être affiliés ; ils ne changent ni la note ni la place.",
                   "The ranking follows the ToolTrim five-axis score, each axis backed by a source cited on the tool's page. When two scores tie, the more searched tool goes first. Prices come from each vendor's official page, never converted. Links to vendors may be affiliate links; they change neither the score nor the position.",
                 )}

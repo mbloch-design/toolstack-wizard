@@ -1,0 +1,112 @@
+{
+  "pennylane-mcp": {
+    "slug": {
+      "en": "invoicing-software-ai-assistant",
+      "fr": "logiciel-facturation-assistant-ia"
+    },
+    "title": {
+      "en": "Which French invoicing software should you link to your AI assistant?",
+      "fr": "Quel logiciel de facturation brancher à ton assistant IA ?"
+    }
+  },
+  "qonto-mcp": {
+    "slug": {
+      "en": "invoicing-software-ai-assistant",
+      "fr": "logiciel-facturation-assistant-ia"
+    },
+    "title": {
+      "en": "Which French invoicing software should you link to your AI assistant?",
+      "fr": "Quel logiciel de facturation brancher à ton assistant IA ?"
+    }
+  },
+  "abby-mcp": {
+    "slug": {
+      "en": "invoicing-software-ai-assistant",
+      "fr": "logiciel-facturation-assistant-ia"
+    },
+    "title": {
+      "en": "Which French invoicing software should you link to your AI assistant?",
+      "fr": "Quel logiciel de facturation brancher à ton assistant IA ?"
+    }
+  },
+  "shine-mcp": {
+    "slug": {
+      "en": "invoicing-software-ai-assistant",
+      "fr": "logiciel-facturation-assistant-ia"
+    },
+    "title": {
+      "en": "Which French invoicing software should you link to your AI assistant?",
+      "fr": "Quel logiciel de facturation brancher à ton assistant IA ?"
+    }
+  },
+  "axonaut-mcp": {
+    "slug": {
+      "en": "invoicing-software-ai-assistant",
+      "fr": "logiciel-facturation-assistant-ia"
+    },
+    "title": {
+      "en": "Which French invoicing software should you link to your AI assistant?",
+      "fr": "Quel logiciel de facturation brancher à ton assistant IA ?"
+    }
+  },
+  "sellsy-mcp": {
+    "slug": {
+      "en": "invoicing-software-ai-assistant",
+      "fr": "logiciel-facturation-assistant-ia"
+    },
+    "title": {
+      "en": "Which French invoicing software should you link to your AI assistant?",
+      "fr": "Quel logiciel de facturation brancher à ton assistant IA ?"
+    }
+  },
+  "zapier-mcp": {
+    "slug": {
+      "en": "automation-tool-ai-assistant",
+      "fr": "make-zapier-n8n-assistant-ia"
+    },
+    "title": {
+      "en": "Make, Zapier or n8n: which one should you link to your AI assistant?",
+      "fr": "Make, Zapier ou n8n : lequel brancher à ton assistant IA ?"
+    }
+  },
+  "make-mcp": {
+    "slug": {
+      "en": "automation-tool-ai-assistant",
+      "fr": "make-zapier-n8n-assistant-ia"
+    },
+    "title": {
+      "en": "Make, Zapier or n8n: which one should you link to your AI assistant?",
+      "fr": "Make, Zapier ou n8n : lequel brancher à ton assistant IA ?"
+    }
+  },
+  "n8n-mcp": {
+    "slug": {
+      "en": "automation-tool-ai-assistant",
+      "fr": "make-zapier-n8n-assistant-ia"
+    },
+    "title": {
+      "en": "Make, Zapier or n8n: which one should you link to your AI assistant?",
+      "fr": "Make, Zapier ou n8n : lequel brancher à ton assistant IA ?"
+    }
+  },
+  "mailchimp-mcp": {
+    "slug": {
+      "en": "email-marketing-ai-assistant",
+      "fr": "mailchimp-brevo-mailerlite-assistant-ia"
+    },
+    "title": {
+      "en": "Mailchimp, Brevo or MailerLite: which one should you link to your AI assistant?",
+      "fr": "Mailchimp, Brevo ou MailerLite : lequel brancher à ton assistant IA ?"
+    }
+  },
+  "brevo-mcp": {
+    "slug": {
+      "en": "email-marketing-ai-assistant",
+      "fr": "mailchimp-brevo-mailerlite-assistant-ia"
+    },
+    "title": {
+      "en": "Mailchimp, Brevo or MailerLite: which one should you link to your AI assistant?",
+      "fr": "Mailchimp, Brevo ou MailerLite : lequel brancher à ton assistant IA ?"
+    }
+  }
+}

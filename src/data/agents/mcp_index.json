@@ -214,7 +214,7 @@
       "en": "You connect an important base with no backup: the assistant can also delete whole tables."
     },
     "tools": 41,
-    "skills": 0,
+    "skills": 2,
     "in_stacks": 37,
     "verified_on": "2026-11-16"
   },
@@ -957,9 +957,85 @@
       "en": "You only use HubSpot as an address book: the connector is mostly for sales follow-up."
     },
     "tools": 36,
-    "skills": 0,
+    "skills": 2,
     "in_stacks": 16,
     "verified_on": "2026-11-16"
+  },
+  {
+    "slug": "mailchimp-mcp",
+    "name": "Mailchimp MCP",
+    "publisher": "Intuit Mailchimp",
+    "host_tool": "mailchimp",
+    "host_name": "Mailchimp",
+    "category": "communication",
+    "summary": {
+      "fr": "Le serveur officiel de Mailchimp laisse ton assistant lire tes résultats, créer des segments et préparer tes campagnes. Au départ, il ne fait que lire. Il ne peut pas envoyer une campagne tout de suite : il la programme, après ton accord.",
+      "en": "Mailchimp's official server lets your assistant read your results, create segments and prepare your campaigns. At first, it only reads. It cannot send a campaign right away: it schedules it, once you agree."
+    },
+    "card": {
+      "fr": "Ta newsletter prête, programmée après ton oui.",
+      "en": "Newsletter ready, scheduled after your yes."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "all",
+    "kinds": [
+      "read",
+      "write",
+      "send"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "send"
+    ],
+    "one_click": [
+      "claude",
+      "chatgpt"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "gemini",
+      "perplexity",
+      "claude-code",
+      "cursor",
+      "vscode"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "plugin"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "human_confirmation",
+      "scoped_keys"
+    ],
+    "for": {
+      "fr": "Tu envoies déjà ta newsletter, ou celle d'un client, avec Mailchimp.",
+      "en": "You already send your newsletter, or a client's, with Mailchimp."
+    },
+    "not_for": {
+      "fr": "Tu cherches un assistant qui gère aussi ta facturation Mailchimp ou tes utilisateurs : il n'y a pas accès.",
+      "en": "You want an assistant that also manages your Mailchimp billing or users: it has no access to them."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 1,
+    "verified_on": "2026-12-26"
   },
   {
     "slug": "make-mcp",
@@ -1031,6 +1107,83 @@
     "skills": 7,
     "in_stacks": 14,
     "verified_on": "2026-11-16"
+  },
+  {
+    "slug": "metricool-mcp",
+    "name": "Metricool MCP",
+    "publisher": "Metricool",
+    "host_tool": "metricool",
+    "host_name": "Metricool",
+    "category": "creation",
+    "summary": {
+      "fr": "Le serveur officiel de Metricool relie tes réseaux sociaux à ton assistant. Il lit tes statistiques, cherche la meilleure heure et programme tes posts. Il marche avec toutes les offres, gratuite comprise. Il ne répond pas aux messages et ne gère pas tes publicités.",
+      "en": "Metricool's official server links your social networks to your assistant. It reads your stats, finds the best time and schedules your posts. It works with every plan, free included. It does not answer messages or manage your ads."
+    },
+    "card": {
+      "fr": "Tes chiffres expliqués, tes posts programmés.",
+      "en": "Your numbers explained, your posts scheduled."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth",
+      "key"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "all",
+    "kinds": [
+      "read",
+      "write",
+      "send"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "send"
+    ],
+    "one_click": [
+      "claude",
+      "chatgpt"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "claude-code",
+      "cursor",
+      "perplexity",
+      "Mistral Vibe",
+      "make",
+      "zapier",
+      "n8n",
+      "Gemini CLI"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "plugin"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [],
+    "for": {
+      "fr": "Tu gères plusieurs réseaux, les tiens ou ceux de clients, dans Metricool.",
+      "en": "You run several networks, yours or your clients', in Metricool."
+    },
+    "not_for": {
+      "fr": "Tu veux répondre aux commentaires ou piloter des publicités : ce n'est pas encore possible par ce biais.",
+      "en": "You want to answer comments or run ads: that is not possible this way yet."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 7,
+    "verified_on": "2026-12-26"
   },
   {
     "slug": "miro-mcp",
@@ -1119,6 +1272,87 @@
     "skills": 3,
     "in_stacks": 19,
     "verified_on": "2026-11-16"
+  },
+  {
+    "slug": "n8n-mcp",
+    "name": "n8n MCP",
+    "publisher": "n8n",
+    "host_tool": "n8n",
+    "host_name": "n8n",
+    "category": "automation",
+    "summary": {
+      "fr": "Le serveur officiel de n8n laisse ton assistant chercher, construire, corriger et lancer tes automatisations. Un workflow, c'est une suite d'étapes qui s'enchaînent seules. Au départ, l'accès est coupé : tu choisis lesquelles tu ouvres.",
+      "en": "n8n's official server lets your assistant find, build, fix and run your automations. A workflow is a series of steps that run by themselves. At first, access is off: you choose which ones to open."
+    },
+    "card": {
+      "fr": "Tes automatisations décrites, puis construites.",
+      "en": "Automations described, then built for you."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth",
+      "key"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "all",
+    "kinds": [
+      "read",
+      "write",
+      "delete",
+      "send"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "delete",
+      "send"
+    ],
+    "one_click": [
+      "claude"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "claude-code",
+      "Codex",
+      "cursor",
+      "vscode",
+      "Gemini CLI",
+      "Mistral Vibe",
+      "Windsurf",
+      "Lovable"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "url"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "admin_controls",
+      "scoped_keys"
+    ],
+    "for": {
+      "fr": "Tu as déjà un n8n, en ligne ou sur ton serveur, et tu veux construire plus vite.",
+      "en": "You already have an n8n, online or on your own server, and want to build faster."
+    },
+    "not_for": {
+      "fr": "Tu n'as jamais relié deux outils entre eux : commence par une automatisation simple, à la main.",
+      "en": "You have never linked two tools together: start with one simple automation, by hand."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 5,
+    "verified_on": "2026-12-26"
   },
   {
     "slug": "notion-mcp",
@@ -1866,6 +2100,78 @@
     "verified_on": "2026-11-16"
   },
   {
+    "slug": "trello-mcp",
+    "name": "Trello MCP",
+    "publisher": "Atlassian",
+    "host_tool": "trello",
+    "host_name": "Trello",
+    "category": "project-management",
+    "summary": {
+      "fr": "Le serveur officiel de Trello laisse ton assistant lire et ranger tes tableaux : cartes, listes, étapes, commentaires et échéances. Il archive, mais ne supprime jamais pour de bon. Il marche avec toutes les offres Trello.",
+      "en": "Trello's official server lets your assistant read and tidy your boards: cards, lists, checklists, comments and due dates. It archives, but never deletes for good. It works with every Trello plan."
+    },
+    "card": {
+      "fr": "Tes cartes rangées, rien de supprimé.",
+      "en": "Your cards tidied, nothing deleted."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "all",
+    "kinds": [
+      "read",
+      "write"
+    ],
+    "capability_kinds": [
+      "read",
+      "write"
+    ],
+    "one_click": [
+      "claude",
+      "chatgpt"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "cursor",
+      "vscode",
+      "Gemini CLI"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "plugin"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "no_delete",
+      "admin_controls"
+    ],
+    "for": {
+      "fr": "Tu suis tes projets dans Trello et tes tableaux débordent.",
+      "en": "You track your projects in Trello and your boards are overflowing."
+    },
+    "not_for": {
+      "fr": "Ton équipe travaille dans Jira ou Confluence : Atlassian a un autre serveur pour ça.",
+      "en": "Your team works in Jira or Confluence: Atlassian has another server for that."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 3,
+    "verified_on": "2026-12-26"
+  },
+  {
     "slug": "webflow-mcp",
     "name": "Webflow MCP server",
     "publisher": "Webflow",
@@ -1941,6 +2247,81 @@
     "skills": 22,
     "in_stacks": 12,
     "verified_on": "2026-11-16"
+  },
+  {
+    "slug": "wordpress-com-mcp",
+    "name": "WordPress.com MCP",
+    "publisher": "Automattic",
+    "host_tool": "wordpress-com",
+    "host_name": "WordPress.com",
+    "category": "nocode-web",
+    "summary": {
+      "fr": "Le serveur officiel de WordPress.com ouvre tes sites à ton assistant : articles, pages, commentaires, médias, réglages et statistiques. Il est inclus partout, même sur un site gratuit. Un site WordPress hébergé ailleurs marche aussi, s'il est relié par Jetpack.",
+      "en": "WordPress.com's official server opens your sites to your assistant: posts, pages, comments, media, settings and stats. It is included everywhere, even on a free site. A WordPress site hosted elsewhere works too, if it is linked through Jetpack."
+    },
+    "card": {
+      "fr": "Un article en brouillon, un site à jour.",
+      "en": "A post drafted, a site kept up to date."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "all",
+    "kinds": [
+      "read",
+      "write",
+      "delete",
+      "send"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "delete",
+      "send"
+    ],
+    "one_click": [
+      "claude",
+      "chatgpt"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "claude-code",
+      "Codex",
+      "vscode",
+      "Grok Build",
+      "Antigravity"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "plugin"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [],
+    "for": {
+      "fr": "Tu tiens un site sur WordPress.com, ou relié par Jetpack, et tu repousses les mises à jour.",
+      "en": "You run a site on WordPress.com, or linked through Jetpack, and keep putting off updates."
+    },
+    "not_for": {
+      "fr": "Ton WordPress est installé chez un hébergeur, sans Jetpack : ce serveur ne le voit pas.",
+      "en": "Your WordPress is installed with a host, without Jetpack: this server cannot see it."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 0,
+    "verified_on": "2026-12-26"
   },
   {
     "slug": "zapier-mcp",

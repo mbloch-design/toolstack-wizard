@@ -1,0 +1,321 @@
+{
+  "slug": "airtable-sales-ops",
+  "name": "sales-ops",
+  "display_name": {
+    "fr": "Suivre tes prospects dans Airtable",
+    "en": "Track your leads in Airtable"
+  },
+  "publisher": "Airtable",
+  "official": true,
+  "host_tool": "airtable",
+  "server": "airtable-mcp",
+  "category": "crm",
+  "summary": {
+    "fr": "Construire un suivi commercial Airtable à ta taille.",
+    "en": "Build an Airtable sales tracker that fits your size."
+  },
+  "use_case": {
+    "fr": "Construit un suivi de prospects dans Airtable, de la simple liste au vrai carnet commercial.",
+    "en": "Builds a lead tracker in Airtable, from a simple list to a full sales book."
+  },
+  "example": {
+    "fr": "Crée un suivi de prospects simple dans Airtable : contacts, devis en cours, prochaine action.",
+    "en": "Create a simple lead tracker in Airtable: contacts, open quotes, next action."
+  },
+  "meta_description": {
+    "fr": "Skill officiel d'Airtable : un suivi de prospects construit à ta taille, après quelques questions. Pour Claude Code et les outils de code.",
+    "en": "Official Airtable skill: a lead tracker built to your size, after a few questions. For Claude Code and other coding tools. Our plain view."
+  },
+  "agents": [
+    "claude-code",
+    "cursor",
+    "Codex"
+  ],
+  "install": [
+    {
+      "client": "any",
+      "type": "command",
+      "value": "npx skills add airtable/skills --skill sales-ops"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin marketplace add airtable/skills"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "/plugin install airtable@airtable-skills"
+    }
+  ],
+  "requires": {
+    "fr": "Un outil de code comme Claude Code, et ton compte Airtable connecté.",
+    "en": "A coding tool such as Claude Code, and your Airtable account connected."
+  },
+  "verified_on": "2026-12-26",
+  "docs_url": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops",
+  "sources": [
+    {
+      "label": "Airtable — skill sales-ops",
+      "url": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops"
+    },
+    {
+      "label": "Airtable — dépôt des skills",
+      "url": "https://github.com/Airtable/skills"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Un indépendant n'a pas besoin d'un gros logiciel commercial pour suivre une poignée de devis. Ce skill le sait : il prévoit une version à une ou deux tables, faite pour ça.",
+      "en": "A freelancer does not need heavy sales software to follow a handful of quotes. This skill knows it: it has a version with one or two tables, made for that.",
+      "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops"
+    },
+    "what": {
+      "fr": "Tu dis si tu vends seul ou en équipe, et ce que tu vends. L'assistant crée la base de suivi, avec les étapes de tes affaires.",
+      "en": "You say whether you sell alone or in a team, and what you sell. The assistant creates the tracking base, with your deal stages."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une méthode que ton assistant suit à ta place. Celui-ci construit un suivi commercial dans Airtable et commence par demander si tu as déjà un outil pour ça.",
+      "en": "A skill is a method your assistant follows for you. This one builds a sales tracker in Airtable and first asks whether you already have a tool for it."
+    },
+    "tagline": {
+      "fr": "Un suivi commercial qui reste à ta taille.",
+      "en": "A sales tracker that stays your size."
+    },
+    "without": {
+      "fr": "tes prospects vivent dans ta boîte mail, et les relances dans ta tête.",
+      "en": "your leads live in your inbox, and the follow-ups in your head."
+    },
+    "with": {
+      "fr": "chaque prospect a une étape, une valeur et une prochaine action.",
+      "en": "each lead has a stage, a value and a next action."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Airtable",
+        "en": "Published by Airtable"
+      },
+      {
+        "fr": "Il faut un outil de code et Airtable",
+        "en": "Needs a coding tool and Airtable"
+      },
+      {
+        "fr": "Une commande à lancer",
+        "en": "One command to run"
+      }
+    ],
+    "verify": {
+      "fr": "Demande un suivi de prospects : il doit te demander si tu utilises déjà un logiciel commercial.",
+      "en": "Ask for a lead tracker: it should ask whether you already use sales software."
+    },
+    "for": {
+      "fr": "Tu vends seul ou en petite équipe et tes prospects sont éparpillés.",
+      "en": "You sell alone or in a small team and your leads are scattered."
+    },
+    "not_for": {
+      "fr": "Tu as déjà un logiciel commercial qui te convient : garde-le.",
+      "en": "You already have sales software that suits you: keep it."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Airtable : sales-ops",
+      "url": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops"
+    },
+    "contains": [
+      {
+        "fr": "Des questions sur ta taille, ton outil actuel et ton métier.",
+        "en": "Questions about your size, your current tool and your trade."
+      },
+      {
+        "fr": "Un modèle léger : prospects et contacts.",
+        "en": "A light model: leads and contacts."
+      },
+      {
+        "fr": "Un modèle plus complet avec comptes, contacts et affaires.",
+        "en": "A fuller model with accounts, contacts and deals."
+      },
+      {
+        "fr": "Des variantes par métier, comme l'immobilier ou les appels d'offres.",
+        "en": "Variants by trade, such as real estate or tenders."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il ne relance pas tes prospects à ta place.",
+        "en": "It does not follow up with your leads for you."
+      },
+      {
+        "fr": "Les vues et les automatisations restent à régler dans Airtable.",
+        "en": "Views and automations are still yours to set up in Airtable."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Les devis en attente",
+          "en": "Pending quotes"
+        },
+        "ask": {
+          "fr": "Crée une base légère pour suivre mes devis : client, montant, étape et date de relance.",
+          "en": "Create a light base to track my quotes: client, amount, stage and follow-up date."
+        },
+        "gain": {
+          "fr": "Tu sais qui relancer.",
+          "en": "You know who to follow up."
+        },
+        "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops",
+        "icon": "unpaid"
+      },
+      {
+        "title": {
+          "fr": "Quitter le tableur",
+          "en": "Leaving the spreadsheet"
+        },
+        "ask": {
+          "fr": "J'ai une liste de prospects dans un tableur. Propose une base Airtable adaptée avant de la créer.",
+          "en": "I have a list of leads in a spreadsheet. Suggest a suitable Airtable base before creating it."
+        },
+        "gain": {
+          "fr": "Un plan avant les tables.",
+          "en": "A plan before the tables."
+        },
+        "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops",
+        "icon": "data"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Dis que tu es seul",
+          "en": "Say you work alone"
+        },
+        "fr": "La taille de l'équipe est la première question. Ta réponse évite une base pensée pour un service commercial entier.",
+        "en": "Team size is the first question. Your answer avoids a base designed for a whole sales department.",
+        "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops",
+        "icon": "brief"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Deux outils pour rien ?",
+          "en": "Two tools for nothing?"
+        },
+        "fr": "Si tu as déjà un logiciel commercial, le skill peut proposer une base à côté. Tu aurais alors deux endroits à tenir à jour.",
+        "en": "If you already have sales software, the skill may suggest a base next to it. You would then have two places to keep up to date.",
+        "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops",
+        "icon": "copy",
+        "workaround": {
+          "fr": "Choisis d'abord lequel fait foi, et dis-le à l'assistant.",
+          "en": "First choose which one is the reference, and tell the assistant."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Airtable — skill sales-ops",
+        "url": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops"
+      }
+    ]
+  },
+  "provenance": "vendor",
+  "works_with": [
+    "code_tool"
+  ],
+  "setup_minutes": 5,
+  "checked_on": "2026-12-26",
+  "linked_tool": "airtable",
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Prospection",
+      "en": "Sales"
+    },
+    {
+      "fr": "Organisation",
+      "en": "Organisation"
+    }
+  ],
+  "risk": {
+    "level": "network",
+    "fr": "Il crée des tables dans ton compte Airtable et peut lire des pages web pour enrichir tes fiches.",
+    "en": "It creates tables in your Airtable account and may read web pages to enrich your records."
+  },
+  "summary_points": [
+    {
+      "fr": "Il demande d'abord si tu as déjà un logiciel commercial.",
+      "en": "It first asks whether you already have sales software."
+    },
+    {
+      "fr": "Il prévoit un modèle léger pour qui vend seul.",
+      "en": "It has a light model for people who sell alone."
+    },
+    {
+      "fr": "Il propose des variantes par métier.",
+      "en": "It offers variants by trade."
+    }
+  ],
+  "install_where": {
+    "fr": "Dans ton outil de code, pour un projet ou pour tous. Le plugin complet règle aussi la connexion à Airtable.",
+    "en": "In your coding tool, for one project or all of them. The full plugin also sets up the Airtable connection."
+  },
+  "metrics": {
+    "read_on": "2026-12-26",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/airtable/skills/sales-ops"
+    },
+    "repo": "Airtable/skills",
+    "repo_url": "https://github.com/Airtable/skills",
+    "installs": 119,
+    "first_seen": "2026-06-09",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/airtable/skills/sales-ops/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/airtable/skills/sales-ops/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/airtable/skills/sales-ops/security/snyk",
+        "audited_on": "2026-06-14",
+        "level": "medium",
+        "reason": {
+          "fr": "il peut lire des pages web pour enrichir tes contacts : un contenu externe peut influencer l'IA",
+          "en": "it can read web pages to enrich your contacts: outside content can steer the AI"
+        }
+      }
+    ]
+  },
+  "analysis": {
+    "checked_on": "2026-12-26",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [
+      "lecture de pages web : l'aide d'Airtable, et des pages publiques pour enrichir tes contacts"
+    ],
+    "license": {
+      "id": "MIT",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 57,
+    "last_update": "2026-06-09",
+    "read_on": "2026-12-26"
+  },
+  "skill_md": {
+    "path": "/skill-files/airtable-sales-ops/SKILL.md",
+    "source": "https://github.com/Airtable/skills/blob/main/plugins/airtable/skills/sales-ops/SKILL.md",
+    "license": "MIT",
+    "lines": 238
+  }
+}

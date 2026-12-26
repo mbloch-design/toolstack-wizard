@@ -457,6 +457,38 @@
       "scene": "hubspot-call"
     }
   },
+  "mailchimp-mcp": {
+    "examples": [
+      {
+        "fr": "Compare les ouvertures et les clics de mes trois dernières campagnes.",
+        "en": "Compare opens and clicks for my last three campaigns."
+      }
+    ],
+    "for": {
+      "fr": "Tu envoies déjà ta newsletter, ou celle d'un client, avec Mailchimp.",
+      "en": "You already send your newsletter, or a client's, with Mailchimp."
+    },
+    "verdict": {
+      "fr": "Tu regardes tes résultats Mailchimp sans savoir quoi en faire ? Commence par là, en lecture seule. C'est l'un des accès les mieux bridés que nous ayons lus : trois niveaux, et un aperçu à chaque changement.",
+      "en": "You look at your Mailchimp results and don't know what to do with them? Start there, in read only. It is one of the best guarded accesses we have read about: three levels, and a preview for every change."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le bilan d'un envoi",
+        "en": "Reviewing a send"
+      },
+      "ask": {
+        "fr": "Comment s'est passée ma dernière campagne, et quels liens ont le plus intéressé ?",
+        "en": "How did my last campaign do, and which links got the most interest?"
+      },
+      "gain": {
+        "fr": "Une réponse claire, sans tableau.",
+        "en": "A clear answer, no table."
+      },
+      "source": "https://mailchimp.com/developer/mcp/",
+      "icon": "chart"
+    }
+  },
   "make-mcp": {
     "examples": [
       {
@@ -490,6 +522,38 @@
       "scene": "make-invoice"
     }
   },
+  "metricool-mcp": {
+    "examples": [
+      {
+        "fr": "Quels posts Instagram ont le mieux marché le mois dernier ?",
+        "en": "Which Instagram posts did best last month?"
+      }
+    ],
+    "for": {
+      "fr": "Tu gères plusieurs réseaux, les tiens ou ceux de clients, dans Metricool.",
+      "en": "You run several networks, yours or your clients', in Metricool."
+    },
+    "verdict": {
+      "fr": "Tu fais déjà tes bilans de réseaux dans Metricool ? Branche-le d'abord pour les chiffres. La programmation vient après, avec l'étape de relecture.",
+      "en": "Already doing your social reports in Metricool? Plug it in for the numbers first. Scheduling comes next, with the review step."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le bilan d'un client",
+        "en": "A client's report"
+      },
+      "ask": {
+        "fr": "Résume les résultats Instagram et LinkedIn de Studio Martin le mois dernier, avec trois posts à refaire.",
+        "en": "Summarise Studio Martin's Instagram and LinkedIn results last month, with three posts worth repeating."
+      },
+      "gain": {
+        "fr": "Un bilan à relire, pas à monter.",
+        "en": "A report to review, not to build."
+      },
+      "source": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0",
+      "icon": "chart"
+    }
+  },
   "miro-mcp": {
     "examples": [
       {
@@ -521,6 +585,38 @@
       "source": "https://developers.miro.com/docs/miro-mcp",
       "icon": "feedback",
       "scene": "miro-recap"
+    }
+  },
+  "n8n-mcp": {
+    "examples": [
+      {
+        "fr": "Quelles automatisations ont échoué cette semaine, et pourquoi ?",
+        "en": "Which automations failed this week, and why?"
+      }
+    ],
+    "for": {
+      "fr": "Tu as déjà un n8n, en ligne ou sur ton serveur, et tu veux construire plus vite.",
+      "en": "You already have an n8n, online or on your own server, and want to build faster."
+    },
+    "verdict": {
+      "fr": "Tu as n8n et une liste d'automatisations jamais construites ? C'est le bon moment. Décris, relis, et garde pour toi le bouton de publication.",
+      "en": "You have n8n and a list of automations you never built? Now is the time. Describe, review, and keep the publish button for yourself."
+    },
+    "situation": {
+      "title": {
+        "fr": "L'automatisation repoussée",
+        "en": "The one you kept postponing"
+      },
+      "ask": {
+        "fr": "Construis un workflow qui ajoute chaque demande de contact à mon tableau et me prévient. Laisse-le en brouillon.",
+        "en": "Build a workflow that adds each contact request to my table and lets me know. Leave it as a draft."
+      },
+      "gain": {
+        "fr": "Un premier jet à relire dans n8n.",
+        "en": "A first version to review in n8n."
+      },
+      "source": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server",
+      "icon": "automation"
     }
   },
   "notion-mcp": {
@@ -848,6 +944,38 @@
       "scene": "tally-form"
     }
   },
+  "trello-mcp": {
+    "examples": [
+      {
+        "fr": "Qu'est-ce qui est en retard sur mes tableaux ?",
+        "en": "What is overdue across my boards?"
+      }
+    ],
+    "for": {
+      "fr": "Tu suis tes projets dans Trello et tes tableaux débordent.",
+      "en": "You track your projects in Trello and your boards are overflowing."
+    },
+    "verdict": {
+      "fr": "Tes tableaux Trello servent de grenier ? Branche ton assistant et fais le ménage à deux. Il ne sait qu'archiver, donc une erreur se rattrape.",
+      "en": "Your Trello boards have turned into an attic? Plug in your assistant and tidy up together. It can only archive, so a mistake can be undone."
+    },
+    "situation": {
+      "title": {
+        "fr": "Après la réunion",
+        "en": "After the meeting"
+      },
+      "ask": {
+        "fr": "Voici mes notes. Crée une carte par tâche dans le tableau Studio Martin, avec une date quand elle est donnée.",
+        "en": "Here are my notes. Create one card per task on the Studio Martin board, with a date when there is one."
+      },
+      "gain": {
+        "fr": "Les notes deviennent des tâches.",
+        "en": "Notes become tasks."
+      },
+      "source": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+      "icon": "meeting"
+    }
+  },
   "webflow-mcp": {
     "examples": [
       {
@@ -879,6 +1007,38 @@
       "source": "https://developers.webflow.com/mcp/tools/data-tools",
       "icon": "post",
       "scene": "webflow-draft"
+    }
+  },
+  "wordpress-com-mcp": {
+    "examples": [
+      {
+        "fr": "Écris un brouillon d'article sur le chantier que je viens de finir.",
+        "en": "Write a draft post about the project I just finished."
+      }
+    ],
+    "for": {
+      "fr": "Tu tiens un site sur WordPress.com, ou relié par Jetpack, et tu repousses les mises à jour.",
+      "en": "You run a site on WordPress.com, or linked through Jetpack, and keep putting off updates."
+    },
+    "verdict": {
+      "fr": "Ton site WordPress.com dort depuis des mois ? Branche ton assistant et commence en lecture seule. Passe à l'écriture quand tu sais ce que tu veux lui confier.",
+      "en": "Has your WordPress.com site been asleep for months? Plug in your assistant and start in read only. Move to writing once you know what you want to hand over."
+    },
+    "situation": {
+      "title": {
+        "fr": "La réalisation du mois",
+        "en": "This month's project"
+      },
+      "ask": {
+        "fr": "Écris un brouillon d'article sur la boutique que je viens de livrer à Studio Martin, dans le style de mes derniers articles.",
+        "en": "Write a draft post about the shop I just delivered to Studio Martin, in the style of my latest posts."
+      },
+      "gain": {
+        "fr": "Un article à relire, pas à écrire.",
+        "en": "A post to review, not to write."
+      },
+      "source": "https://wordpress.com/support/mcp/connect-claude/",
+      "icon": "post"
     }
   },
   "zapier-mcp": {

@@ -47,6 +47,98 @@
     "checked_on": "2026-12-03"
   },
   {
+    "slug": "airtable-marketing-ops",
+    "name": "marketing-ops",
+    "publisher": "Airtable",
+    "host_tool": "airtable",
+    "server": "airtable-mcp",
+    "category": "project-management",
+    "summary": {
+      "fr": "Construire une base Airtable pour tes campagnes et tes demandes clients.",
+      "en": "Build an Airtable base for your campaigns and client requests."
+    },
+    "agents": [
+      "claude-code",
+      "cursor",
+      "Codex"
+    ],
+    "verified_on": "2026-12-26",
+    "display_name": {
+      "fr": "Organiser ton marketing dans Airtable",
+      "en": "Run your marketing in Airtable"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée des tables dans ton compte Airtable. Si la base reçoit des formulaires, l'assistant lira aussi ce que d'autres y écrivent.",
+      "en": "It creates tables in your Airtable account. If the base receives forms, the assistant will also read what others write there."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu gères le marketing de plusieurs clients et tu veux tout voir au même endroit.",
+      "en": "You run marketing for several clients and want to see it all in one place."
+    },
+    "tagline": {
+      "fr": "Une base marketing pensée avant d'être construite.",
+      "en": "A marketing base thought through before it is built."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-26"
+  },
+  {
+    "slug": "airtable-sales-ops",
+    "name": "sales-ops",
+    "publisher": "Airtable",
+    "host_tool": "airtable",
+    "server": "airtable-mcp",
+    "category": "crm",
+    "summary": {
+      "fr": "Construire un suivi commercial Airtable à ta taille.",
+      "en": "Build an Airtable sales tracker that fits your size."
+    },
+    "agents": [
+      "claude-code",
+      "cursor",
+      "Codex"
+    ],
+    "verified_on": "2026-12-26",
+    "display_name": {
+      "fr": "Suivre tes prospects dans Airtable",
+      "en": "Track your leads in Airtable"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 5,
+    "risk": {
+      "level": "network",
+      "fr": "Il crée des tables dans ton compte Airtable et peut lire des pages web pour enrichir tes fiches.",
+      "en": "It creates tables in your Airtable account and may read web pages to enrich your records."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "careful",
+    "for": {
+      "fr": "Tu vends seul ou en petite équipe et tes prospects sont éparpillés.",
+      "en": "You sell alone or in a small team and your leads are scattered."
+    },
+    "tagline": {
+      "fr": "Un suivi commercial qui reste à ta taille.",
+      "en": "A sales tracker that stays your size."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-26"
+  },
+  {
     "slug": "bulk-cms-update",
     "name": "Bulk CMS update",
     "publisher": "Webflow",
@@ -974,6 +1066,98 @@
     },
     "recommended": true,
     "checked_on": "2026-12-03"
+  },
+  {
+    "slug": "hubspot-crm-data-quality",
+    "name": "crm-data-quality",
+    "publisher": "HubSpot",
+    "host_tool": "hubspot",
+    "server": "hubspot-mcp",
+    "category": "crm",
+    "summary": {
+      "fr": "Repérer les fiches incomplètes et les doublons dans HubSpot.",
+      "en": "Find incomplete records and duplicates in HubSpot."
+    },
+    "agents": [
+      "claude-code",
+      "cursor",
+      "Codex"
+    ],
+    "verified_on": "2026-12-26",
+    "display_name": {
+      "fr": "Nettoyer tes contacts HubSpot",
+      "en": "Clean up your HubSpot contacts"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 10,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes qui modifient ton HubSpot. Une fusion est définitive : lis l'aperçu.",
+      "en": "It runs commands that change your HubSpot. A merge is final: read the preview."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu tiens un HubSpot, le tien ou celui d'un client, et tu es à l'aise avec un terminal.",
+      "en": "You look after a HubSpot, yours or a client's, and are comfortable with a terminal."
+    },
+    "tagline": {
+      "fr": "Des contacts propres, avec un aperçu avant chaque retouche.",
+      "en": "Clean contacts, with a preview before every edit."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-26"
+  },
+  {
+    "slug": "hubspot-sales-reporting",
+    "name": "sales-reporting",
+    "publisher": "HubSpot",
+    "host_tool": "hubspot",
+    "server": "hubspot-mcp",
+    "category": "crm",
+    "summary": {
+      "fr": "Résumer les affaires en cours, gagnées et perdues dans HubSpot.",
+      "en": "Sum up open, won and lost deals in HubSpot."
+    },
+    "agents": [
+      "claude-code",
+      "cursor",
+      "Codex"
+    ],
+    "verified_on": "2026-12-26",
+    "display_name": {
+      "fr": "Faire le point sur tes ventes HubSpot",
+      "en": "Review your HubSpot sales"
+    },
+    "provenance": "vendor",
+    "works_with": [
+      "code_tool"
+    ],
+    "setup_minutes": 10,
+    "risk": {
+      "level": "runs_code",
+      "fr": "Il lance des commandes dans ton terminal et lit tes affaires HubSpot. Il sait aussi supprimer un rapport, après un aperçu.",
+      "en": "It runs commands in your terminal and reads your HubSpot deals. It can also delete a report, after a preview."
+    },
+    "everyone": false,
+    "listed": false,
+    "installless": false,
+    "safety": "review",
+    "for": {
+      "fr": "Tu suis des ventes dans HubSpot et tu travailles déjà avec un outil de code.",
+      "en": "You follow sales in HubSpot and already work with a coding tool."
+    },
+    "tagline": {
+      "fr": "Où en sont tes ventes, en un résumé.",
+      "en": "Where your sales stand, in one summary."
+    },
+    "recommended": true,
+    "checked_on": "2026-12-26"
   },
   {
     "slug": "make-credential-requests",

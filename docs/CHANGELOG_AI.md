@@ -1,3 +1,11 @@
+## 2026-12-26 · Référencement · Deuxième lot « outils courants et assistants IA » (branche `claude/agents-lot-2`, non poussée)
+
+- 5 fiches MCP : WordPress.com, Mailchimp, Metricool, Trello, n8n. 4 skills officiels : Airtable (marketing, ventes) et HubSpot (nettoyage, bilan des ventes), reliés à leur serveur. Sources officielles lues le 26/12/2026, aucun essai des produits.
+- 2 pages qui répondent à une question : `/fr/guide/make-zapier-n8n-assistant-ia` et `/fr/guide/mailchimp-brevo-mailerlite-assistant-ia` (et leur version anglaise). Mode `compare` de `bestOfGuides.json` : pas de classement ni de note, l'ordre du guide, des questions propres à la page.
+- Liens dans les deux sens : chaque outil d'une page « avec un assistant IA » mène à sa fiche MCP, et la fiche MCP ramène au comparatif (`src/data/agents/comparisons.json`, généré par `gen-best-of-guides-data.mjs`).
+- Fiche outil n8n réécrite : elle disait « entièrement gratuit ». Prix relevés sur n8n.io, licence expliquée.
+- Un outil payant sans relevé de prix vérifié n'est plus affiché « Gratuit » dans ces pages (Make : le site refuse la lecture automatique, prix à relever à la main).
+
 ## 2026-12-26 · Référencement · Premier lot « facturation et assistants IA » (branche `claude/project-thread-g5j05j`, non poussée)
 
 - Demande de Michael : compléter les fiches IA, skills et MCP côté référencement, à partir de l'analyse de Toolfolio. Ce lot : 4 fiches MCP (Abby, Shine, Axonaut, Sellsy), 2 fiches outils (Abby, Mistral Vibe, ex-Le Chat) et la page `/fr/guide/logiciel-facturation-assistant-ia` (`/en/guide/invoicing-software-ai-assistant`). Sources officielles lues le 26/12/2026, aucun essai des produits.

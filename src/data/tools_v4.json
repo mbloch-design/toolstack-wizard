@@ -135127,14 +135127,14 @@
     ],
     "verdict": {
       "keepIf": [
-        "Tu débutes email + landing pages et cherches plan gratuit bon marché.",
-        "Tu priorises support et ease-of-use sur features avancées.",
-        "Tu es creator cherchant alternative zéro-commission."
+        "Tu débutes avec l'e-mail et les pages d'atterrissage, et tu cherches une offre gratuite pour commencer.",
+        "Tu préfères un outil simple à une longue liste de fonctions.",
+        "Tu vends tes créations et tu ne veux pas de commission."
       ],
       "avoidIf": [
-        "Tu as besoin automation très avancée.",
-        "Tu gères base massive de contacts (>50k).",
-        "Tu cherches multi-canal (SMS, etc)."
+        "Tu as besoin d'automatisations très avancées.",
+        "Tu gères une très grande liste, au-delà de 50 000 contacts.",
+        "Tu veux aussi écrire par SMS."
       ],
       "threshold": "MailerLite gagne pour débutants/creators gratuit ; pour automation avancée, ActiveCampaign/GetResponse meilleur."
     },
@@ -149057,15 +149057,132 @@
     "slug": "n8n",
     "name": "n8n",
     "category": "automation",
-    "shortDescription": "Automatisation de workflows open source",
-    "shortDescriptionEn": "Open-source workflow automation.",
-    "description": "n8n, c'est automatisation de workflows open source. Entièrement gratuit.",
-    "longDescription": "n8n, c'est automatisation de workflows open source. Entièrement gratuit.",
-    "longDescriptionEn": "n8n is open-source workflow automation. Completely free.",
-    "pricing": null,
-    "pricingEn": null,
-    "defaultMonthlyPrice": 0,
-    "pricing_v5": null,
+    "shortDescription": "Automatisation par étapes, en ligne ou sur ton serveur",
+    "shortDescriptionEn": "Step-by-step automation, hosted or on your own server",
+    "description": "n8n relie tes outils et enchaîne des actions sans toi. Tu l'utilises en ligne, avec un abonnement, ou gratuitement sur ton propre serveur.",
+    "longDescription": "n8n relie tes outils et enchaîne des actions sans toi : une demande arrive, une fiche se crée, un message part. Tu dessines la suite d'étapes sur un schéma, et tu peux y glisser du code. Il existe en ligne, avec un abonnement, ou en version gratuite à installer sur ton serveur. Cette version gratuite sert à tes propres besoins : sa licence ne permet pas de la revendre.",
+    "longDescriptionEn": "n8n links your tools and chains actions without you: a request comes in, a record is created, a message goes out. You draw the series of steps on a diagram, and can add code. It exists online, with a subscription, or as a free version to install on your own server. That free version is for your own needs: its licence does not let you resell it.",
+    "pricing": {
+      "free": "Version Community gratuite, à installer sur ton serveur. En ligne : essai gratuit, sans offre gratuite.",
+      "paid": "Starter : 20 €/mois ; Pro : 50 €/mois, payés à l'année."
+    },
+    "pricingEn": {
+      "free": "Free Community version, to install on your own server. Online: free trial, no free plan.",
+      "paid": "Starter: €20/month; Pro: €50/month, billed annually."
+    },
+    "defaultMonthlyPrice": 20,
+    "pricing_v5": {
+      "compare_price_monthly_eur": 20,
+      "compare_plan_name": "Starter",
+      "compare_plan_kind": "individual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://n8n.io/pricing/",
+      "source_domain": "n8n.io",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Prix affichés pour un paiement annuel. Au mois, c'est plus cher.",
+        "L'offre se compte en exécutions : un workflow lancé compte pour une, quel que soit le nombre d'étapes.",
+        "La version gratuite s'installe sur ton propre serveur, que tu paies et que tu entretiens."
+      ],
+      "plans": [
+        {
+          "planKey": "community",
+          "detailsSourceUrl": "https://n8n.io/pricing/",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Community",
+          "summary": "À installer sur ton propre serveur.",
+          "featureHighlights": [
+            "Tous les connecteurs",
+            "Accès MCP",
+            "Sans partage entre utilisateurs"
+          ]
+        },
+        {
+          "planKey": "starter",
+          "detailsSourceUrl": "https://n8n.io/pricing/",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 20,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Starter",
+          "summary": "Hébergé par n8n, 2 500 exécutions par mois.",
+          "featureHighlights": [
+            "Utilisateurs illimités",
+            "1 projet partagé",
+            "Accès MCP"
+          ]
+        },
+        {
+          "planKey": "pro",
+          "detailsSourceUrl": "https://n8n.io/pricing/",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 50,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Pro",
+          "summary": "Hébergé par n8n, 10 000 exécutions par mois.",
+          "featureHighlights": [
+            "3 projets partagés",
+            "Historique des workflows",
+            "Rôles d'administration"
+          ]
+        },
+        {
+          "planKey": "business",
+          "detailsSourceUrl": "https://n8n.io/pricing/",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 667,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Business",
+          "summary": "Pour les entreprises, sur leur propre serveur.",
+          "featureHighlights": [
+            "Connexion unique (SSO)",
+            "Environnements",
+            "Versions avec Git"
+          ]
+        }
+      ],
+      "cautionsEn": [
+        "Prices shown are for annual billing. Paying monthly costs more.",
+        "Plans are counted in executions: one workflow run counts as one, whatever the number of steps.",
+        "The free version is installed on your own server, which you pay for and maintain."
+      ]
+    },
     "affiliateLink": "",
     "websiteUrl": "https://n8n.io",
     "logo": "https://raw.githubusercontent.com/n8n-io/n8n/a2c19e46974990c39007ffe64ab2ae908fe2f1b9/assets/n8n-logo.png",
@@ -149096,12 +149213,44 @@
       "zapier",
       "make"
     ],
-    "verdict": null,
-    "verdictEn": null,
-    "pros": [],
-    "prosEn": null,
-    "cons": [],
-    "consEn": null,
+    "verdict": {
+      "keepIf": [
+        "Tu as des automatisations à beaucoup d'étapes : une exécution compte pour une, même longue.",
+        "Tu sais tenir un serveur, ou tu connais quelqu'un qui le fait."
+      ],
+      "avoidIf": [
+        "Tu veux relier deux applications en cinq minutes, sans rien apprendre.",
+        "Tu veux le gratuit sans gérer de serveur."
+      ],
+      "threshold": "Teste tes premiers workflows pendant l'essai en ligne. Passe sur ton propre serveur seulement si tu acceptes de faire les mises à jour."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You have automations with many steps: one run counts as one, even a long one.",
+        "You can run a server, or know someone who does."
+      ],
+      "avoidIf": [
+        "You want to link two apps in five minutes, without learning anything.",
+        "You want free without managing a server."
+      ],
+      "threshold": "Try your first workflows during the online trial. Move to your own server only if you accept doing the updates."
+    },
+    "pros": [
+      "Le nombre d'étapes ne change pas le prix",
+      "Version gratuite sur ton serveur"
+    ],
+    "prosEn": [
+      "The number of steps does not change the price",
+      "Free version on your own server"
+    ],
+    "cons": [
+      "Plus technique que Zapier ou Make",
+      "Pas d'offre gratuite en ligne"
+    ],
+    "consEn": [
+      "More technical than Zapier or Make",
+      "No free plan online"
+    ],
     "useCases": [],
     "useCasesEn": null,
     "personas": [],
@@ -149129,7 +149278,142 @@
     "substitution_cluster_v2": "automation-orchestration",
     "decision_policy_v3": null,
     "force_silence": false,
-    "ogImageUrl": "https://n8niostorageaccount.blob.core.windows.net/n8nio-strapi-blobs-stage/assets/og_image_website_3_afd66761a9.png"
+    "ogImageUrl": "https://n8niostorageaccount.blob.core.windows.net/n8nio-strapi-blobs-stage/assets/og_image_website_3_afd66761a9.png",
+    "compareMonthlyPrice": 20,
+    "pricing_v5En": {
+      "compare_price_monthly_eur": 20,
+      "compare_plan_name": "Starter",
+      "compare_plan_kind": "individual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://n8n.io/pricing/",
+      "source_domain": "n8n.io",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Prices shown are for annual billing. Paying monthly costs more.",
+        "Plans are counted in executions: one workflow run counts as one, whatever the number of steps.",
+        "The free version is installed on your own server, which you pay for and maintain."
+      ],
+      "plans": [
+        {
+          "planKey": "community",
+          "detailsSourceUrl": "https://n8n.io/pricing/",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Community",
+          "summary": "To install on your own server.",
+          "featureHighlights": [
+            "Every integration",
+            "MCP access",
+            "No sharing between users"
+          ]
+        },
+        {
+          "planKey": "starter",
+          "detailsSourceUrl": "https://n8n.io/pricing/",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 20,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Starter",
+          "summary": "Hosted by n8n, 2,500 executions a month.",
+          "featureHighlights": [
+            "Unlimited users",
+            "1 shared project",
+            "MCP access"
+          ]
+        },
+        {
+          "planKey": "pro",
+          "detailsSourceUrl": "https://n8n.io/pricing/",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 50,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Pro",
+          "summary": "Hosted by n8n, 10,000 executions a month.",
+          "featureHighlights": [
+            "3 shared projects",
+            "Workflow history",
+            "Admin roles"
+          ]
+        },
+        {
+          "planKey": "business",
+          "detailsSourceUrl": "https://n8n.io/pricing/",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 667,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Business",
+          "summary": "For companies, on their own server.",
+          "featureHighlights": [
+            "Single sign-on (SSO)",
+            "Environments",
+            "Versioning with Git"
+          ]
+        }
+      ]
+    },
+    "research": {
+      "researchedOn": "2026-12-26",
+      "sources": 6
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 2,
+      "utilisation": 4,
+      "puissance": 5,
+      "reversibilite": 4,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26",
+      "evidence": {
+        "valeurAjoutee": "Prix au nombre d'exécutions, sans compter les étapes ; version gratuite à installer soi-même. Source : n8n.io/pricing, 26 décembre 2026.",
+        "simplicite": "Schéma visuel, mais vocabulaire technique et serveur à gérer pour la version gratuite. Lecture de la documentation, sans essai du produit. Source : docs.n8n.io, 26 décembre 2026.",
+        "utilisation": "Toutes les intégrations et les utilisateurs illimités dans chaque offre. Source : n8n.io/pricing, 26 décembre 2026.",
+        "puissance": "Étapes de code, agents, tables de données et accès par assistant. Source : n8n.io/pricing, 26 décembre 2026.",
+        "reversibilite": "Workflows exportables en fichiers JSON, code source accessible. Source : docs.n8n.io, 26 décembre 2026."
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Priced by executions, without counting steps; free version to install yourself. Source: n8n.io/pricing, December 26, 2026.",
+        "simplicite": "Visual diagram, but technical vocabulary and a server to manage for the free version. Based on the documentation, not on product use. Source: docs.n8n.io, December 26, 2026.",
+        "utilisation": "Every integration and unlimited users in every plan. Source: n8n.io/pricing, December 26, 2026.",
+        "puissance": "Code steps, agents, data tables and assistant access. Source: n8n.io/pricing, December 26, 2026.",
+        "reversibilite": "Workflows export as JSON files, source code available. Source: docs.n8n.io, December 26, 2026."
+      }
+    }
   },
   {
     "id": "namecheap",

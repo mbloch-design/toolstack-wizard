@@ -1445,6 +1445,10 @@
           "en": "The assistant creates at most 10 records per request."
         }
       ],
+      "skills": [
+        "airtable-marketing-ops",
+        "airtable-sales-ops"
+      ],
       "host_name": "Airtable"
     },
     {
@@ -7208,7 +7212,393 @@
           "en": "After permissions are added, reconnect your assistant to HubSpot."
         }
       ],
+      "skills": [
+        "hubspot-crm-data-quality",
+        "hubspot-sales-reporting"
+      ],
       "host_name": "HubSpot"
+    },
+    {
+      "slug": "mailchimp-mcp",
+      "name": "Mailchimp MCP",
+      "publisher": "Intuit Mailchimp",
+      "official": true,
+      "host_tool": "mailchimp",
+      "category": "communication",
+      "summary": {
+        "fr": "Le serveur officiel de Mailchimp laisse ton assistant lire tes résultats, créer des segments et préparer tes campagnes. Au départ, il ne fait que lire. Il ne peut pas envoyer une campagne tout de suite : il la programme, après ton accord.",
+        "en": "Mailchimp's official server lets your assistant read your results, create segments and prepare your campaigns. At first, it only reads. It cannot send a campaign right away: it schedules it, once you agree."
+      },
+      "card": {
+        "fr": "Ta newsletter prête, programmée après ton oui.",
+        "en": "Newsletter ready, scheduled after your yes."
+      },
+      "meta_description": {
+        "fr": "Mailchimp avec un assistant IA : résultats expliqués, segments créés, newsletter en brouillon. Rien ne part sans ton accord. L'avis d'un freelance.",
+        "en": "Mailchimp with an AI assistant: results explained, segments created, newsletter drafted. Nothing goes out without your approval. A freelancer's view."
+      },
+      "examples": [
+        {
+          "fr": "Compare les ouvertures et les clics de mes trois dernières campagnes.",
+          "en": "Compare opens and clicks for my last three campaigns."
+        },
+        {
+          "fr": "Crée un segment des contacts qui ont ouvert ma dernière campagne sans cliquer.",
+          "en": "Create a segment of contacts who opened my last campaign but did not click."
+        },
+        {
+          "fr": "Prépare la newsletter de mars en brouillon et envoie-moi un test.",
+          "en": "Prepare the March newsletter as a draft and send me a test."
+        }
+      ],
+      "for": {
+        "fr": "Tu envoies déjà ta newsletter, ou celle d'un client, avec Mailchimp.",
+        "en": "You already send your newsletter, or a client's, with Mailchimp."
+      },
+      "not_for": {
+        "fr": "Tu cherches un assistant qui gère aussi ta facturation Mailchimp ou tes utilisateurs : il n'y a pas accès.",
+        "en": "You want an assistant that also manages your Mailchimp billing or users: it has no access to them."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Trois accès séparés",
+            "en": "Three separate permissions"
+          },
+          "icon": "limit",
+          "fr": "Lire, écrire, envoyer : seule la lecture est active au départ. Tu ouvres le reste si tu veux.",
+          "en": "Read, write, send: only reading is on at first. You open the rest if you want."
+        },
+        {
+          "title": {
+            "fr": "Un aperçu à chaque fois",
+            "en": "A preview every time"
+          },
+          "icon": "confirm",
+          "fr": "Un segment, un brouillon ou une programmation s'affiche d'abord. Rien ne change avant ton accord.",
+          "en": "A segment, a draft or a schedule is shown first. Nothing changes until you agree."
+        },
+        {
+          "title": {
+            "fr": "Tu coupes quand tu veux",
+            "en": "You can cut access anytime"
+          },
+          "icon": "cut",
+          "fr": "Dans Mailchimp, ouvre Intégrations, puis déconnecte l'assistant. L'accès s'arrête aussitôt.",
+          "en": "In Mailchimp, open Integrations, then disconnect the assistant. Access stops at once."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Fonctionne avec tous les comptes Mailchimp, sans supplément.",
+          "en": "Works with every Mailchimp account, at no extra cost."
+        },
+        "advanced": {
+          "fr": "Certaines fonctions dépendent quand même de ton offre Mailchimp. Les ventes ne remontent que si une boutique est reliée.",
+          "en": "Some features still depend on your Mailchimp plan. Sales only show up if a store is connected."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "À quel compte Mailchimp es-tu connecté ?",
+            "en": "Which Mailchimp account are you connected to?"
+          },
+          {
+            "fr": "Combien de contacts dans chacune de mes audiences ?",
+            "en": "How many contacts are in each of my audiences?"
+          },
+          {
+            "fr": "Quels liens ont reçu le plus de clics dans ma dernière campagne ?",
+            "en": "Which links got the most clicks in my last campaign?"
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée un brouillon de campagne nommé « Test ToolTrim ». Ne programme rien.",
+            "en": "Create a campaign draft called “ToolTrim test”. Do not schedule anything."
+          },
+          "check": {
+            "fr": "Après ton accord, il apparaît dans tes campagnes, en brouillon. Supprime-le depuis Mailchimp.",
+            "en": "Once you agree, it shows up in your campaigns as a draft. Delete it from Mailchimp."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Aucun outil n'apparaît ? Reconnecte-toi et accepte au moins la lecture.",
+          "en": "No tool shows up? Sign in again and allow at least reading."
+        },
+        {
+          "fr": "Rien n'a changé dans Mailchimp ? Un aperçu attend sans doute ton accord dans la conversation.",
+          "en": "Nothing changed in Mailchimp? A preview is probably waiting for your approval in the chat."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.mailchimp.com/mcp, sans barre à la fin. Connexion par OAuth.",
+          "en": "Server address: https://mcp.mailchimp.com/mcp, with no trailing slash. Sign-in by OAuth."
+        },
+        {
+          "fr": "L'annuaire de Claude propose un autre accès, « Intuit Mailchimp », tourné vers la création de campagnes. Ses outils ne sont pas ceux décrits ici.",
+          "en": "Claude's directory offers another access, “Intuit Mailchimp”, focused on creating campaigns. Its tools are not the ones described here."
+        },
+        {
+          "fr": "Les e-mails transactionnels ont leur propre serveur.",
+          "en": "Transactional email has its own server."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire campagnes, rapports, audiences, segments et ventes",
+          "en": "Read campaigns, reports, audiences, segments and sales"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer segments, brouillons de campagne et modèles",
+          "en": "Create segments, campaign drafts and templates"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer un test et programmer une campagne, après confirmation",
+          "en": "Send a test and schedule a campaign, after confirmation"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "voir tes résultats et tes contacts",
+            "en": "see your results and your contacts"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer un segment, préparer un brouillon",
+            "en": "create a segment, prepare a draft"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "envoyer un test, programmer une campagne",
+            "en": "send a test, schedule a campaign"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "scoped_keys"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Pour créer une campagne dans Claude, Mailchimp renvoie vers son connecteur « Intuit Mailchimp », dans l'annuaire. Il fait autre chose que le serveur décrit ici.",
+            "en": "To create a campaign in Claude, Mailchimp points to its “Intuit Mailchimp” connector, in the directory. It does something other than the server described here."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude mcp add --transport http mailchimp https://mcp.mailchimp.com/mcp"
+        },
+        {
+          "client": "cursor",
+          "type": "config",
+          "value": "{\"mcpServers\": {\"mailchimp\": {\"url\": \"https://mcp.mailchimp.com/mcp\"}}}"
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.mailchimp.com/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "gemini",
+        "perplexity",
+        "claude-code",
+        "cursor",
+        "vscode"
+      ],
+      "docs_url": "https://mailchimp.com/developer/mcp/",
+      "sources": [
+        {
+          "label": "Mailchimp — présentation du serveur MCP",
+          "url": "https://mailchimp.com/developer/mcp/"
+        },
+        {
+          "label": "Mailchimp — premiers pas",
+          "url": "https://mailchimp.com/developer/mcp/guides/getting-started"
+        },
+        {
+          "label": "Mailchimp — connexion",
+          "url": "https://mailchimp.com/developer/mcp/guides/connect"
+        },
+        {
+          "label": "Mailchimp — autorisations",
+          "url": "https://mailchimp.com/developer/mcp/guides/permissions"
+        },
+        {
+          "label": "Mailchimp — outils",
+          "url": "https://mailchimp.com/developer/mcp/available-tools/core-catalog"
+        },
+        {
+          "label": "Annuaire de Claude — Intuit Mailchimp",
+          "url": "https://claude.com/marketplace/plugins/intuit-mailchimp"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tu regardes tes résultats Mailchimp sans savoir quoi en faire ? Commence par là, en lecture seule. C'est l'un des accès les mieux bridés que nous ayons lus : trois niveaux, et un aperçu à chaque changement.",
+          "en": "You look at your Mailchimp results and don't know what to do with them? Start there, in read only. It is one of the best guarded accesses we have read about: three levels, and a preview for every change.",
+          "source": "https://mailchimp.com/developer/mcp/guides/permissions"
+        },
+        "intro": {
+          "fr": "La newsletter, c'est toujours pour demain. Ici, l'assistant relit tes derniers envois, propose un brouillon et le range dans Mailchimp. Tu gardes la relecture et le dernier mot. Le connecteur, c'est le lien entre les deux.",
+          "en": "The newsletter is always for tomorrow. Here, the assistant reads your last sends, suggests a draft and files it in Mailchimp. You keep the review and the final say. The connector is the link between the two."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Le bilan d'un envoi",
+              "en": "Reviewing a send"
+            },
+            "ask": {
+              "fr": "Comment s'est passée ma dernière campagne, et quels liens ont le plus intéressé ?",
+              "en": "How did my last campaign do, and which links got the most interest?"
+            },
+            "gain": {
+              "fr": "Une réponse claire, sans tableau.",
+              "en": "A clear answer, no table."
+            },
+            "source": "https://mailchimp.com/developer/mcp/",
+            "icon": "chart"
+          },
+          {
+            "title": {
+              "fr": "Les lecteurs à relancer",
+              "en": "Readers to follow up"
+            },
+            "ask": {
+              "fr": "Range dans un nouveau segment les lecteurs curieux : ils ont ouvert mon dernier envoi, sans aller plus loin. Montre-moi l'aperçu.",
+              "en": "Put curious readers in a new segment: they opened my last send but went no further. Show me the preview."
+            },
+            "gain": {
+              "fr": "La bonne liste, prête à servir.",
+              "en": "The right list, ready to use."
+            },
+            "source": "https://mailchimp.com/developer/mcp/",
+            "icon": "data"
+          },
+          {
+            "title": {
+              "fr": "La newsletter du mois",
+              "en": "The monthly newsletter"
+            },
+            "ask": {
+              "fr": "Prépare un brouillon avec ce texte pour mon audience principale, vérifie ce qui manque et envoie-moi un test.",
+              "en": "Prepare a draft with this text for my main audience, check what is missing and send me a test."
+            },
+            "gain": {
+              "fr": "Un test dans ta boîte, rien d'envoyé.",
+              "en": "A test in your inbox, nothing sent."
+            },
+            "source": "https://mailchimp.com/developer/mcp/",
+            "icon": "email"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Ouvre l'envoi le plus tard possible",
+              "en": "Open sending as late as you can"
+            },
+            "source": "https://mailchimp.com/developer/mcp/guides/permissions",
+            "icon": "rights",
+            "fr": "Lecture et écriture suffisent pour préparer. Programme toi-même les premières campagnes dans Mailchimp.",
+            "en": "Reading and writing are enough to prepare. Schedule the first campaigns yourself in Mailchimp."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Dans Claude, tu ne vois pas ces outils ?",
+              "en": "These tools don't show up in Claude?"
+            },
+            "fr": "L'annuaire de Claude propose un connecteur à part, fait pour créer des campagnes. Il ne liste pas les rapports.",
+            "en": "Claude's directory offers a separate connector, made for creating campaigns. It does not list reports.",
+            "workaround": {
+              "fr": "Lis la liste des outils avant d'ajouter l'un ou l'autre.",
+              "en": "Read the tool list before adding either one."
+            },
+            "source": "https://claude.com/marketplace/plugins/intuit-mailchimp",
+            "community": false,
+            "icon": "link"
+          },
+          {
+            "title": {
+              "fr": "Un segment vidé de ses contacts ?",
+              "en": "A segment lost its contacts?"
+            },
+            "fr": "Sur un segment fixe, la nouvelle liste d'adresses remplace toute l'ancienne.",
+            "en": "On a static segment, the new list of addresses replaces the whole old one.",
+            "workaround": {
+              "fr": "Demande un nouveau segment plutôt qu'une mise à jour.",
+              "en": "Ask for a new segment rather than an update."
+            },
+            "source": "https://mailchimp.com/developer/mcp/available-tools/core-catalog",
+            "community": false,
+            "icon": "database"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Mailchimp — présentation du serveur MCP",
+            "url": "https://mailchimp.com/developer/mcp/"
+          },
+          {
+            "label": "Mailchimp — autorisations",
+            "url": "https://mailchimp.com/developer/mcp/guides/permissions"
+          },
+          {
+            "label": "Mailchimp — outils",
+            "url": "https://mailchimp.com/developer/mcp/available-tools/core-catalog"
+          },
+          {
+            "label": "Annuaire de Claude — Intuit Mailchimp",
+            "url": "https://claude.com/marketplace/plugins/intuit-mailchimp"
+          }
+        ]
+      },
+      "host_name": "Mailchimp"
     },
     {
       "slug": "make-mcp",
@@ -7648,6 +8038,384 @@
         }
       ],
       "host_name": "Make"
+    },
+    {
+      "slug": "metricool-mcp",
+      "name": "Metricool MCP",
+      "publisher": "Metricool",
+      "official": true,
+      "host_tool": "metricool",
+      "category": "creation",
+      "summary": {
+        "fr": "Le serveur officiel de Metricool relie tes réseaux sociaux à ton assistant. Il lit tes statistiques, cherche la meilleure heure et programme tes posts. Il marche avec toutes les offres, gratuite comprise. Il ne répond pas aux messages et ne gère pas tes publicités.",
+        "en": "Metricool's official server links your social networks to your assistant. It reads your stats, finds the best time and schedules your posts. It works with every plan, free included. It does not answer messages or manage your ads."
+      },
+      "card": {
+        "fr": "Tes chiffres expliqués, tes posts programmés.",
+        "en": "Your numbers explained, your posts scheduled."
+      },
+      "meta_description": {
+        "fr": "Metricool dans Claude ou ChatGPT : statistiques expliquées, posts programmés à la bonne heure, relecture avant envoi. Inclus même dans l'offre gratuite.",
+        "en": "Metricool in Claude or ChatGPT: stats explained, posts scheduled at the right time, review before they go out. Included even in the free plan."
+      },
+      "examples": [
+        {
+          "fr": "Quels posts Instagram ont le mieux marché le mois dernier ?",
+          "en": "Which Instagram posts did best last month?"
+        },
+        {
+          "fr": "Programme ce post sur LinkedIn à la meilleure heure de la semaine.",
+          "en": "Schedule this post on LinkedIn at the best time this week."
+        },
+        {
+          "fr": "Qu'est-ce qui est déjà programmé pour Studio Martin ?",
+          "en": "What is already scheduled for Studio Martin?"
+        }
+      ],
+      "for": {
+        "fr": "Tu gères plusieurs réseaux, les tiens ou ceux de clients, dans Metricool.",
+        "en": "You run several networks, yours or your clients', in Metricool."
+      },
+      "not_for": {
+        "fr": "Tu veux répondre aux commentaires ou piloter des publicités : ce n'est pas encore possible par ce biais.",
+        "en": "You want to answer comments or run ads: that is not possible this way yet."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Une étape de relecture",
+            "en": "A review step"
+          },
+          "icon": "confirm",
+          "fr": "Tu peux demander un post « à relire » au lieu d'un post programmé.",
+          "en": "You can ask for a post “for review” instead of a scheduled one."
+        },
+        {
+          "title": {
+            "fr": "Marque par marque",
+            "en": "Brand by brand"
+          },
+          "icon": "account",
+          "fr": "L'assistant voit toutes tes marques. Nomme celle du client dans chaque demande.",
+          "en": "The assistant sees all your brands. Name the client's one in every request."
+        },
+        {
+          "title": {
+            "fr": "Tu coupes côté assistant",
+            "en": "You cut access in the assistant"
+          },
+          "icon": "cut",
+          "fr": "Pour retirer l'accès, déconnecte Metricool dans l'assistant où tu l'as ajouté.",
+          "en": "To remove access, disconnect Metricool in the assistant where you added it."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Fonctionne avec toutes les offres Metricool, y compris la gratuite.",
+          "en": "Works with every Metricool plan, including the free one."
+        },
+        "advanced": {
+          "fr": "Les limites de ton offre restent les mêmes. Sur la gratuite : 20 posts programmés par mois et 30 jours de statistiques.",
+          "en": "Your plan's limits stay the same. On the free one: 20 scheduled posts a month and 30 days of stats."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Liste mes marques Metricool.",
+            "en": "List my Metricool brands."
+          },
+          {
+            "fr": "Montre les posts programmés cette semaine.",
+            "en": "Show the posts scheduled this week."
+          },
+          {
+            "fr": "Quelle est la meilleure heure pour publier sur Instagram ?",
+            "en": "What is the best time to post on Instagram?"
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée un post à relire, avec le texte « Test ToolTrim ». Ne le programme pas.",
+            "en": "Create a post for review with the text “ToolTrim test”. Do not schedule it."
+          },
+          "check": {
+            "fr": "Il apparaît dans la planification de Metricool, en attente de relecture. Supprime-le ensuite.",
+            "en": "It shows up in Metricool's planner, waiting for review. Delete it afterwards."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "La connexion échoue avec Claude gratuit ? Tu ne peux y garder qu'un connecteur à la fois : retire l'autre.",
+          "en": "The connection fails on free Claude? You can only keep one connector there at a time: remove the other one."
+        },
+        {
+          "fr": "Des chiffres manquent ? Vérifie d'abord la limite d'historique de ton offre Metricool.",
+          "en": "Numbers are missing? First check the history limit of your Metricool plan."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://ai.metricool.com/mcp. Connexion par OAuth.",
+          "en": "Server address: https://ai.metricool.com/mcp. Sign-in by OAuth."
+        },
+        {
+          "fr": "n8n se connecte avec une clé API, réservée aux offres Advanced et Custom.",
+          "en": "n8n connects with an API key, reserved for the Advanced and Custom plans."
+        },
+        {
+          "fr": "Le serveur MCP et l'API de Metricool sont deux accès différents.",
+          "en": "Metricool's MCP server and API are two different accesses."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth",
+        "key"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire marques, statistiques, posts programmés et meilleures heures",
+          "en": "Read brands, stats, scheduled posts and best times"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer un post à relire et modifier un post programmé",
+          "en": "Create a post for review and edit a scheduled post"
+        },
+        {
+          "kind": "send",
+          "fr": "Programmer un post, qui partira à l'heure dite sur tes réseaux",
+          "en": "Schedule a post, which goes out on your networks at the set time"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "voir tes marques, tes chiffres et ton planning",
+            "en": "see your brands, numbers and schedule"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "préparer un post à relire, corriger un post prévu",
+            "en": "prepare a post for review, fix a planned one"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "programmer un post sur tes réseaux",
+            "en": "schedule a post on your networks"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Ouvre Paramètres, Connecteurs, puis « Parcourir les connecteurs ». Cherche Metricool et autorise l'accès.",
+            "en": "Open Settings, Connectors, then “Browse connectors”. Search for Metricool and grant access."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Sur ChatGPT web, ouvre les applications, cherche Metricool et connecte ton compte.",
+            "en": "On ChatGPT web, open Apps, search for Metricool and connect your account."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude mcp add --transport http metricool https://ai.metricool.com/mcp"
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://ai.metricool.com/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "claude-code",
+        "cursor",
+        "perplexity",
+        "Mistral Vibe",
+        "make",
+        "zapier",
+        "n8n",
+        "Gemini CLI"
+      ],
+      "docs_url": "https://help.metricool.com/how-to-connect-metricools-mcp-eqp9h",
+      "sources": [
+        {
+          "label": "Metricool — connecter le serveur",
+          "url": "https://help.metricool.com/how-to-connect-metricools-mcp-eqp9h"
+        },
+        {
+          "label": "Metricool — utiliser Claude",
+          "url": "https://help.metricool.com/fr/comment-connecter-le-mcp-de-metricool-a-claude-0l84v"
+        },
+        {
+          "label": "Metricool — utiliser ChatGPT",
+          "url": "https://help.metricool.com/how-to-connect-metricools-mcp-with-chatgpt-0lrl3"
+        },
+        {
+          "label": "Metricool — limites et offres",
+          "url": "https://help.metricool.com/mcp-limits-and-plan-requirements-h72jg"
+        },
+        {
+          "label": "Metricool — questions fréquentes",
+          "url": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tu fais déjà tes bilans de réseaux dans Metricool ? Branche-le d'abord pour les chiffres. La programmation vient après, avec l'étape de relecture.",
+          "en": "Already doing your social reports in Metricool? Plug it in for the numbers first. Scheduling comes next, with the review step.",
+          "source": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0"
+        },
+        "intro": {
+          "fr": "Le bilan mensuel des réseaux, c'est beaucoup de captures d'écran pour une seule question : on refait quoi ? Ici, tu la poses directement. L'assistant lit les chiffres et prépare la suite. Le connecteur, c'est le lien entre ton assistant et Metricool.",
+          "en": "The monthly social report is a lot of screenshots for one question: what do we do again? Here, you just ask it. The assistant reads the numbers and prepares what comes next. The connector is the link between your assistant and Metricool."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Le bilan d'un client",
+              "en": "A client's report"
+            },
+            "ask": {
+              "fr": "Résume les résultats Instagram et LinkedIn de Studio Martin le mois dernier, avec trois posts à refaire.",
+              "en": "Summarise Studio Martin's Instagram and LinkedIn results last month, with three posts worth repeating."
+            },
+            "gain": {
+              "fr": "Un bilan à relire, pas à monter.",
+              "en": "A report to review, not to build."
+            },
+            "source": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0",
+            "icon": "chart"
+          },
+          {
+            "title": {
+              "fr": "La semaine à venir",
+              "en": "The week ahead"
+            },
+            "ask": {
+              "fr": "Prépare trois posts à relire pour la semaine prochaine, aux meilleures heures de LinkedIn.",
+              "en": "Prepare three posts for review for next week, at LinkedIn's best times."
+            },
+            "gain": {
+              "fr": "Ta semaine posée, à valider.",
+              "en": "Your week laid out, to approve."
+            },
+            "source": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0",
+            "icon": "calendar"
+          },
+          {
+            "title": {
+              "fr": "Le post à décaler",
+              "en": "The post to move"
+            },
+            "ask": {
+              "fr": "Décale à jeudi matin le post LinkedIn prévu mardi, sans toucher au texte.",
+              "en": "Move Tuesday's LinkedIn post to Thursday morning, without touching the text."
+            },
+            "gain": {
+              "fr": "Le bon jour, le même texte.",
+              "en": "The right day, the same text."
+            },
+            "source": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0",
+            "icon": "social"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Demande « à relire »",
+              "en": "Ask for “review”"
+            },
+            "source": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0",
+            "icon": "approve",
+            "fr": "Un post programmé part tout seul. Un post à relire attend quelqu'un.",
+            "en": "A scheduled post goes out by itself. A post for review waits for someone."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "L'écran d'accès te fait peur ?",
+              "en": "The access screen looks scary?"
+            },
+            "fr": "Il annonce les messages, les avis et les publicités. Le serveur n'y touche pas pour l'instant, mais l'accord donné est bien aussi large.",
+            "en": "It mentions messages, reviews and ads. The server does not touch them for now, but the consent you give is that broad.",
+            "workaround": {
+              "fr": "N'autorise que des assistants que tu connais, et retire l'accès quand tu as fini.",
+              "en": "Only authorise assistants you know, and remove access when you are done."
+            },
+            "source": "https://help.metricool.com/mcp-limits-and-plan-requirements-h72jg",
+            "community": false,
+            "icon": "rights"
+          },
+          {
+            "title": {
+              "fr": "Un essai s'est lancé ?",
+              "en": "A trial started?"
+            },
+            "fr": "Relier LinkedIn pendant la création du compte démarre un essai sur l'offre gratuite.",
+            "en": "Connecting LinkedIn while creating your account starts a trial on the free plan.",
+            "workaround": {
+              "fr": "Lis la note affichée à cet écran avant de cliquer.",
+              "en": "Read the note on that screen before you click."
+            },
+            "source": "https://help.metricool.com/how-to-connect-metricools-mcp-eqp9h",
+            "community": false,
+            "icon": "credits"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Metricool — questions fréquentes",
+            "url": "https://help.metricool.com/faqs-about-the-metricool-mcp-1i3w0"
+          },
+          {
+            "label": "Metricool — limites et offres",
+            "url": "https://help.metricool.com/mcp-limits-and-plan-requirements-h72jg"
+          },
+          {
+            "label": "Metricool — connecter le serveur",
+            "url": "https://help.metricool.com/how-to-connect-metricools-mcp-eqp9h"
+          }
+        ]
+      },
+      "host_name": "Metricool"
     },
     {
       "slug": "miro-mcp",
@@ -8397,6 +9165,385 @@
         }
       ],
       "host_name": "Miro"
+    },
+    {
+      "slug": "n8n-mcp",
+      "name": "n8n MCP",
+      "publisher": "n8n",
+      "official": true,
+      "host_tool": "n8n",
+      "category": "automation",
+      "summary": {
+        "fr": "Le serveur officiel de n8n laisse ton assistant chercher, construire, corriger et lancer tes automatisations. Un workflow, c'est une suite d'étapes qui s'enchaînent seules. Au départ, l'accès est coupé : tu choisis lesquelles tu ouvres.",
+        "en": "n8n's official server lets your assistant find, build, fix and run your automations. A workflow is a series of steps that run by themselves. At first, access is off: you choose which ones to open."
+      },
+      "card": {
+        "fr": "Tes automatisations décrites, puis construites.",
+        "en": "Automations described, then built for you."
+      },
+      "meta_description": {
+        "fr": "n8n dans Claude ou ChatGPT : une automatisation décrite avec tes mots, construite, vérifiée, puis lancée. Ce qu'il faut couper avant de commencer.",
+        "en": "n8n in Claude or ChatGPT: an automation described in your own words, built, checked, then run. What to switch off before you start using it."
+      },
+      "examples": [
+        {
+          "fr": "Quelles automatisations ont échoué cette semaine, et pourquoi ?",
+          "en": "Which automations failed this week, and why?"
+        },
+        {
+          "fr": "Construis un workflow qui range chaque réponse de formulaire dans un tableau.",
+          "en": "Build a workflow that files each form response in a table."
+        },
+        {
+          "fr": "Explique-moi ce que fait le workflow Facturation.",
+          "en": "Explain what the Invoicing workflow does."
+        }
+      ],
+      "for": {
+        "fr": "Tu as déjà un n8n, en ligne ou sur ton serveur, et tu veux construire plus vite.",
+        "en": "You already have an n8n, online or on your own server, and want to build faster."
+      },
+      "not_for": {
+        "fr": "Tu n'as jamais relié deux outils entre eux : commence par une automatisation simple, à la main.",
+        "en": "You have never linked two tools together: start with one simple automation, by hand."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Coupé au départ",
+            "en": "Off at first"
+          },
+          "icon": "admin",
+          "fr": "Le propriétaire ou un administrateur doit activer l'accès dans les réglages.",
+          "en": "The owner or an admin has to turn access on in the settings."
+        },
+        {
+          "title": {
+            "fr": "Workflow par workflow",
+            "en": "Workflow by workflow"
+          },
+          "icon": "limit",
+          "fr": "L'assistant ne modifie et ne lance que ceux que tu as ouverts. Il voit quand même le nom des autres.",
+          "en": "The assistant only edits and runs the ones you opened. It still sees the names of the others."
+        },
+        {
+          "title": {
+            "fr": "Tu coupes en un clic",
+            "en": "You cut access in one click"
+          },
+          "icon": "cut",
+          "fr": "La page des réglages liste les assistants connectés. « Revoke access » les coupe aussitôt.",
+          "en": "The settings page lists connected assistants. “Revoke access” cuts them off at once."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Fonctionne en ligne chez n8n comme sur ton propre serveur.",
+          "en": "Works online with n8n as well as on your own server."
+        },
+        "advanced": {
+          "fr": "Chez n8n, l'offre se compte en exécutions par mois. Sur ton serveur, il faut une version récente, à partir de la 2.13 pour construire.",
+          "en": "With n8n's hosting, plans are counted in executions per month. On your own server, you need a recent version, from 2.13 on to build."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Cherche mes workflows liés à la facturation.",
+            "en": "Find my workflows about invoicing."
+          },
+          {
+            "fr": "Montre les dernières exécutions en erreur.",
+            "en": "Show the latest failed executions."
+          },
+          {
+            "fr": "Explique ce workflow étape par étape.",
+            "en": "Explain this workflow step by step."
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée un workflow nommé « Test ToolTrim » avec une seule étape manuelle. Ne le publie pas.",
+            "en": "Create a workflow called “ToolTrim test” with a single manual step. Do not publish it."
+          },
+          "check": {
+            "fr": "Il apparaît dans ton espace personnel n8n, non publié. Archive-le ensuite.",
+            "en": "It shows up in your personal n8n space, unpublished. Archive it afterwards."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "La connexion échoue ? L'adresse à coller finit par /mcp-server/http. Ce n'est pas celle de ton navigateur.",
+          "en": "The connection fails? The address to paste ends in /mcp-server/http. It is not the one in your browser."
+        },
+        {
+          "fr": "Un workflow est introuvable ? Active « Available in MCP » dans ses réglages.",
+          "en": "A workflow cannot be found? Turn on “Available in MCP” in its settings."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Chaque n8n a sa propre adresse de serveur, affichée dans Instance settings, Instance-level MCP.",
+          "en": "Each n8n has its own server address, shown in Instance settings, Instance-level MCP."
+        },
+        {
+          "fr": "Le nœud MCP Server Trigger est autre chose : il n'expose qu'un seul workflow.",
+          "en": "The MCP Server Trigger node is something else: it exposes a single workflow."
+        },
+        {
+          "fr": "Un workflow créé par l'assistant est ouvert au MCP d'office.",
+          "en": "A workflow created by the assistant is open to MCP by default."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth",
+        "key"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "plan_note": {
+        "fr": "n8n en ligne et n8n sur ton serveur, d'après la documentation (lue le 26 décembre 2026).",
+        "en": "n8n online and self-hosted n8n, per the documentation (read on 26 December 2026)."
+      },
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire workflows ouverts, exécutions, tables et noms des accès",
+          "en": "Read opened workflows, executions, tables and credential names"
+        },
+        {
+          "kind": "write",
+          "fr": "Construire, modifier, publier et archiver des workflows",
+          "en": "Build, edit, publish and archive workflows"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer pour de bon une colonne de table, avec ses données",
+          "en": "Permanently delete a table column, with its data"
+        },
+        {
+          "kind": "send",
+          "fr": "Lancer un workflow, avec tout ce qu'il envoie",
+          "en": "Run a workflow, with everything it sends"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "voir tes automatisations et leurs erreurs",
+            "en": "see your automations and their errors"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "construire un workflow, le corriger, le publier",
+            "en": "build a workflow, fix it, publish it"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "effacer une colonne d'une table n8n",
+            "en": "delete a column from an n8n table"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "lancer un workflow qui envoie des e-mails",
+            "en": "run a workflow that sends emails"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "admin_controls",
+        "scoped_keys"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans n8n, ouvre Instance settings, puis Instance-level MCP, et active l'accès. Clique « Connect », choisis Claude et approuve.",
+            "en": "In n8n, open Instance settings, then Instance-level MCP, and turn access on. Click “Connect”, choose Claude and approve."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Au même endroit, choisis ChatGPT. n8n affiche l'adresse à copier et les étapes.",
+            "en": "In the same place, choose ChatGPT. n8n shows the address to copy and the steps."
+          }
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "claude-code",
+        "Codex",
+        "cursor",
+        "vscode",
+        "Gemini CLI",
+        "Mistral Vibe",
+        "Windsurf",
+        "Lovable"
+      ],
+      "docs_url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server",
+      "sources": [
+        {
+          "label": "n8n — se connecter au serveur MCP",
+          "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server"
+        },
+        {
+          "label": "n8n — liste des outils",
+          "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-server-tools-reference"
+        },
+        {
+          "label": "n8n — exemples par assistant",
+          "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-client-examples"
+        },
+        {
+          "label": "n8n — page tarifs",
+          "url": "https://n8n.io/pricing/"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tu as n8n et une liste d'automatisations jamais construites ? C'est le bon moment. Décris, relis, et garde pour toi le bouton de publication.",
+          "en": "You have n8n and a list of automations you never built? Now is the time. Describe, review, and keep the publish button for yourself.",
+          "source": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server"
+        },
+        "intro": {
+          "fr": "n8n, c'est la boîte à outils qu'on installe un dimanche et qu'on rouvre en jurant. Ici, tu décris le besoin et l'assistant assemble les étapes. Le connecteur, c'est le lien entre ton assistant et n8n. Il reste à vérifier, et ça, personne ne le fera pour toi.",
+          "en": "n8n is the toolbox you install on a Sunday and reopen while swearing. Here, you describe the need and the assistant assembles the steps. The connector is the link between your assistant and n8n. Checking is still on you, and nobody will do it in your place."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "L'automatisation repoussée",
+              "en": "The one you kept postponing"
+            },
+            "ask": {
+              "fr": "Construis un workflow qui ajoute chaque demande de contact à mon tableau et me prévient. Laisse-le en brouillon.",
+              "en": "Build a workflow that adds each contact request to my table and lets me know. Leave it as a draft."
+            },
+            "gain": {
+              "fr": "Un premier jet à relire dans n8n.",
+              "en": "A first version to review in n8n."
+            },
+            "source": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server",
+            "icon": "automation"
+          },
+          {
+            "title": {
+              "fr": "La panne du matin",
+              "en": "The morning breakdown"
+            },
+            "ask": {
+              "fr": "Le workflow Devis a échoué cette nuit. Trouve l'étape en cause et propose une correction.",
+              "en": "The Quotes workflow failed last night. Find the step at fault and suggest a fix."
+            },
+            "gain": {
+              "fr": "La cause, en mots simples.",
+              "en": "The cause, in plain words."
+            },
+            "source": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-server-tools-reference",
+            "icon": "search"
+          },
+          {
+            "title": {
+              "fr": "Le workflow d'un autre",
+              "en": "Someone else's workflow"
+            },
+            "ask": {
+              "fr": "Explique ce que fait ce workflow, étape par étape, et ce qu'il envoie à l'extérieur.",
+              "en": "Explain what this workflow does, step by step, and what it sends outside."
+            },
+            "gain": {
+              "fr": "Comprendre avant de toucher.",
+              "en": "Understand before touching."
+            },
+            "source": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-server-tools-reference",
+            "icon": "doc"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Demande un test, pas un lancement",
+              "en": "Ask for a test, not a run"
+            },
+            "source": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-server-tools-reference",
+            "icon": "sandbox",
+            "fr": "Le test remplace par des données simulées les étapes reliées à tes comptes. Le lancement, lui, travaille pour de vrai.",
+            "en": "A test uses simulated data for the steps linked to your accounts. A run does the real work."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Des e-mails sont vraiment partis ?",
+              "en": "Emails really went out?"
+            },
+            "fr": "Par défaut, lancer un workflow exécute sa version publiée, avec tes vrais comptes.",
+            "en": "By default, running a workflow executes its published version, with your real accounts.",
+            "workaround": {
+              "fr": "N'ouvre pas à l'assistant les workflows qui écrivent à tes clients.",
+              "en": "Do not open workflows that write to your clients."
+            },
+            "source": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-server-tools-reference",
+            "community": false,
+            "icon": "mail"
+          },
+          {
+            "title": {
+              "fr": "Un autre assistant voit tout ?",
+              "en": "Another assistant sees everything?"
+            },
+            "fr": "Les workflows ouverts le sont pour tous les assistants que tu connectes. Impossible d'en réserver un à Claude.",
+            "en": "Opened workflows are open to every assistant you connect. You cannot reserve one for Claude.",
+            "workaround": {
+              "fr": "Retire les assistants dont tu ne te sers plus.",
+              "en": "Remove the assistants you no longer use."
+            },
+            "source": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server",
+            "community": false,
+            "icon": "rights"
+          }
+        ],
+        "sources": [
+          {
+            "label": "n8n — se connecter au serveur MCP",
+            "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server"
+          },
+          {
+            "label": "n8n — liste des outils",
+            "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-server-tools-reference"
+          }
+        ]
+      },
+      "host_name": "n8n"
     },
     {
       "slug": "notion-mcp",
@@ -13509,6 +14656,345 @@
       "host_name": "Tally"
     },
     {
+      "slug": "trello-mcp",
+      "name": "Trello MCP",
+      "publisher": "Atlassian",
+      "official": true,
+      "host_tool": "trello",
+      "category": "project-management",
+      "summary": {
+        "fr": "Le serveur officiel de Trello laisse ton assistant lire et ranger tes tableaux : cartes, listes, étapes, commentaires et échéances. Il archive, mais ne supprime jamais pour de bon. Il marche avec toutes les offres Trello.",
+        "en": "Trello's official server lets your assistant read and tidy your boards: cards, lists, checklists, comments and due dates. It archives, but never deletes for good. It works with every Trello plan."
+      },
+      "card": {
+        "fr": "Tes cartes rangées, rien de supprimé.",
+        "en": "Your cards tidied, nothing deleted."
+      },
+      "meta_description": {
+        "fr": "Trello dans Claude ou ChatGPT : retards listés, cartes créées depuis tes notes, tableaux rangés. L'assistant archive, il ne supprime pas. Notre avis.",
+        "en": "Trello in Claude or ChatGPT: late cards listed, cards created from your notes, boards tidied up. The assistant archives, it never deletes. Our view."
+      },
+      "examples": [
+        {
+          "fr": "Qu'est-ce qui est en retard sur mes tableaux ?",
+          "en": "What is overdue across my boards?"
+        },
+        {
+          "fr": "Crée une carte par tâche à partir de ces notes de réunion.",
+          "en": "Create one card per task from these meeting notes."
+        },
+        {
+          "fr": "Résume les derniers commentaires de la carte Lancement.",
+          "en": "Summarise the latest comments on the Launch card."
+        }
+      ],
+      "for": {
+        "fr": "Tu suis tes projets dans Trello et tes tableaux débordent.",
+        "en": "You track your projects in Trello and your boards are overflowing."
+      },
+      "not_for": {
+        "fr": "Ton équipe travaille dans Jira ou Confluence : Atlassian a un autre serveur pour ça.",
+        "en": "Your team works in Jira or Confluence: Atlassian has another server for that."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Espace par espace",
+            "en": "Workspace by workspace"
+          },
+          "icon": "limit",
+          "fr": "À la connexion, tu choisis les espaces de travail ouverts. Les autres restent invisibles.",
+          "en": "When connecting, you choose which workspaces to open. The others stay invisible."
+        },
+        {
+          "title": {
+            "fr": "Pas de suppression",
+            "en": "No deletion"
+          },
+          "icon": "confirm",
+          "fr": "L'assistant peut archiver un tableau, une liste ou une carte. Il ne peut pas les supprimer.",
+          "en": "The assistant can archive a board, a list or a card. It cannot delete them."
+        },
+        {
+          "title": {
+            "fr": "Tes droits, pas plus",
+            "en": "Your rights, no more"
+          },
+          "icon": "account",
+          "fr": "Il ne fait que ce que ton compte Trello permet déjà.",
+          "en": "It only does what your Trello account already allows."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Fonctionne avec toutes les offres Trello, y compris la gratuite.",
+          "en": "Works with every Trello plan, including the free one."
+        },
+        "advanced": {
+          "fr": "Attribuer une étape ou lui donner une date demande Standard ou plus. Réserver un créneau de concentration demande Premium ou Enterprise.",
+          "en": "Assigning a checklist item or giving it a date requires Standard or above. Booking focus time requires Premium or Enterprise."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Liste mes tableaux Trello.",
+            "en": "List my Trello boards."
+          },
+          {
+            "fr": "Quelles cartes sont à rendre cette semaine ?",
+            "en": "Which cards are due this week?"
+          },
+          {
+            "fr": "Où en est le tableau Studio Martin ?",
+            "en": "Where does the Studio Martin board stand?"
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Ajoute une carte « Test ToolTrim » dans ma boîte de réception Trello.",
+            "en": "Add a card called “ToolTrim test” to my Trello Inbox."
+          },
+          "check": {
+            "fr": "Elle apparaît dans la boîte de réception de Trello. Archive-la ensuite.",
+            "en": "It shows up in your Trello Inbox. Archive it afterwards."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Aucun espace n'apparaît ? Tu t'es peut-être connecté avec un autre compte Atlassian que celui de Trello.",
+          "en": "No workspace shows up? You may have signed in with a different Atlassian account from your Trello one."
+        },
+        {
+          "fr": "L'accès est restreint ? L'administrateur de ton organisation doit l'autoriser.",
+          "en": "Access is restricted? Your organisation's admin has to allow it."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.trello.com/v1. Connexion par OAuth.",
+          "en": "Server address: https://mcp.trello.com/v1. Sign-in by OAuth."
+        },
+        {
+          "fr": "Un nouveau droit demande de déconnecter puis reconnecter Trello.",
+          "en": "A new permission means disconnecting and reconnecting Trello."
+        },
+        {
+          "fr": "L'assistant ajoute des liens aux cartes, pas encore des fichiers de ton ordinateur.",
+          "en": "The assistant attaches links to cards, not files from your computer yet."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire tableaux, cartes, commentaires, historique et agenda relié",
+          "en": "Read boards, cards, comments, history and linked calendar"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer, modifier, déplacer et archiver cartes et tableaux, commenter",
+          "en": "Create, edit, move and archive cards and boards, comment"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "voir tes tableaux, tes cartes et leurs commentaires",
+            "en": "see your boards, cards and their comments"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer une carte, la déplacer, l'archiver",
+            "en": "create a card, move it, archive it"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "no_delete",
+        "admin_controls"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Cherche Trello dans l'annuaire des connecteurs de Claude et connecte-toi. Choisis ensuite les espaces de travail et les droits.",
+            "en": "Search for Trello in Claude's connector directory and sign in. Then choose the workspaces and permissions."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Ouvre la page Trello dans les applications de ChatGPT, connecte-toi, puis choisis les espaces de travail.",
+            "en": "Open the Trello page in ChatGPT's apps, sign in, then choose the workspaces."
+          }
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.trello.com/v1"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "cursor",
+        "vscode",
+        "Gemini CLI"
+      ],
+      "docs_url": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+      "sources": [
+        {
+          "label": "Atlassian — connecter Trello à un assistant",
+          "url": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/"
+        },
+        {
+          "label": "Atlassian — dépôt du serveur Trello",
+          "url": "https://github.com/atlassian/trello-mcp-server"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tes tableaux Trello servent de grenier ? Branche ton assistant et fais le ménage à deux. Il ne sait qu'archiver, donc une erreur se rattrape.",
+          "en": "Your Trello boards have turned into an attic? Plug in your assistant and tidy up together. It can only archive, so a mistake can be undone.",
+          "source": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/"
+        },
+        "intro": {
+          "fr": "Un tableau Trello commence toujours propre. Trois projets plus tard, on n'ose plus ouvrir la colonne « En cours ». Ici, tu demandes ce qui traîne, et tu tranches. Le connecteur, c'est le lien entre ton assistant et tes tableaux.",
+          "en": "A Trello board always starts out clean. Three projects later, nobody dares open the “In progress” column. Here, you ask what is lingering, and you decide. The connector is the link between your assistant and your boards."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Après la réunion",
+              "en": "After the meeting"
+            },
+            "ask": {
+              "fr": "Voici mes notes. Crée une carte par tâche dans le tableau Studio Martin, avec une date quand elle est donnée.",
+              "en": "Here are my notes. Create one card per task on the Studio Martin board, with a date when there is one."
+            },
+            "gain": {
+              "fr": "Les notes deviennent des tâches.",
+              "en": "Notes become tasks."
+            },
+            "source": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+            "icon": "meeting"
+          },
+          {
+            "title": {
+              "fr": "Le point du lundi",
+              "en": "The Monday check"
+            },
+            "ask": {
+              "fr": "Montre ce qui est en retard et ce qui arrive cette semaine, tableau par tableau.",
+              "en": "Show what is overdue and what is due this week, board by board."
+            },
+            "gain": {
+              "fr": "Ta semaine, sans ouvrir dix tableaux.",
+              "en": "Your week, without opening ten boards."
+            },
+            "source": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+            "icon": "week"
+          },
+          {
+            "title": {
+              "fr": "Le grand ménage",
+              "en": "The big clean-up"
+            },
+            "ask": {
+              "fr": "Liste les cartes de ma boîte de réception qui ont plus d'un mois. Attends mon accord avant d'archiver.",
+              "en": "List the cards in my Inbox that are over a month old. Wait for my approval before archiving."
+            },
+            "gain": {
+              "fr": "Une boîte vide, sans regret.",
+              "en": "An empty inbox, no regrets."
+            },
+            "source": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+            "icon": "task"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "N'ouvre qu'un espace",
+              "en": "Open one workspace"
+            },
+            "source": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+            "icon": "limit",
+            "fr": "Commence par l'espace d'un seul projet. Tu en ajouteras d'autres en te reconnectant.",
+            "en": "Start with a single project's workspace. You can add others by reconnecting."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Ton équipe a vu passer un commentaire ?",
+              "en": "Your team saw a comment go by?"
+            },
+            "fr": "L'assistant écrit et attribue avec ton compte. Les autres membres du tableau voient le résultat.",
+            "en": "The assistant writes and assigns with your account. The other board members see the result.",
+            "workaround": {
+              "fr": "Demande le texte dans la conversation avant de le laisser commenter.",
+              "en": "Ask for the text in the chat before letting it comment."
+            },
+            "source": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+            "community": false,
+            "icon": "guest"
+          },
+          {
+            "title": {
+              "fr": "Une étape refuse sa date ?",
+              "en": "A checklist item refuses its date?"
+            },
+            "fr": "Dater ou attribuer une étape n'est pas compris dans l'offre gratuite de Trello.",
+            "en": "Dating or assigning a checklist item is not part of Trello's free plan.",
+            "workaround": {
+              "fr": "Mets la date sur la carte entière.",
+              "en": "Put the date on the whole card."
+            },
+            "source": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+            "community": false,
+            "icon": "limit"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Atlassian — connecter Trello à un assistant",
+            "url": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/"
+          }
+        ]
+      },
+      "host_name": "Trello",
+      "og_image": "/og-screenshots/trello.jpg"
+    },
+    {
       "slug": "webflow-mcp",
       "name": "Webflow MCP server",
       "publisher": "Webflow",
@@ -14162,6 +15648,384 @@
         }
       ],
       "host_name": "Webflow"
+    },
+    {
+      "slug": "wordpress-com-mcp",
+      "name": "WordPress.com MCP",
+      "publisher": "Automattic",
+      "official": true,
+      "host_tool": "wordpress-com",
+      "category": "nocode-web",
+      "summary": {
+        "fr": "Le serveur officiel de WordPress.com ouvre tes sites à ton assistant : articles, pages, commentaires, médias, réglages et statistiques. Il est inclus partout, même sur un site gratuit. Un site WordPress hébergé ailleurs marche aussi, s'il est relié par Jetpack.",
+        "en": "WordPress.com's official server opens your sites to your assistant: posts, pages, comments, media, settings and stats. It is included everywhere, even on a free site. A WordPress site hosted elsewhere works too, if it is linked through Jetpack."
+      },
+      "card": {
+        "fr": "Un article en brouillon, un site à jour.",
+        "en": "A post drafted, a site kept up to date."
+      },
+      "meta_description": {
+        "fr": "WordPress.com dans Claude ou ChatGPT : articles en brouillon, commentaires triés, pages corrigées. Ce qui part aux abonnés et ce qui s'efface pour de bon.",
+        "en": "WordPress.com in Claude or ChatGPT: posts drafted, comments sorted, pages fixed. What goes out to subscribers, and what gets deleted for good."
+      },
+      "examples": [
+        {
+          "fr": "Écris un brouillon d'article sur le chantier que je viens de finir.",
+          "en": "Write a draft post about the project I just finished."
+        },
+        {
+          "fr": "Quels articles ont été les plus lus ce mois-ci ?",
+          "en": "Which posts were read the most this month?"
+        },
+        {
+          "fr": "Corrige le numéro de téléphone sur ma page Contact.",
+          "en": "Fix the phone number on my Contact page."
+        }
+      ],
+      "for": {
+        "fr": "Tu tiens un site sur WordPress.com, ou relié par Jetpack, et tu repousses les mises à jour.",
+        "en": "You run a site on WordPress.com, or linked through Jetpack, and keep putting off updates."
+      },
+      "not_for": {
+        "fr": "Ton WordPress est installé chez un hébergeur, sans Jetpack : ce serveur ne le voit pas.",
+        "en": "Your WordPress is installed with a host, without Jetpack: this server cannot see it."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Lecture seule possible",
+            "en": "Read only is an option"
+          },
+          "icon": "read",
+          "fr": "À la connexion, choisis « Read only » : l'assistant regarde, sans rien changer.",
+          "en": "When connecting, choose “Read only”: the assistant looks and changes nothing."
+        },
+        {
+          "title": {
+            "fr": "Un site à l'écart",
+            "en": "Keep one site out"
+          },
+          "icon": "limit",
+          "fr": "Dans les réglages, tu peux exclure un site. Pratique pour celui d'un client.",
+          "en": "In the settings, you can exclude a site. Handy for a client's one."
+        },
+        {
+          "title": {
+            "fr": "Un journal des changements",
+            "en": "A log of changes"
+          },
+          "icon": "log",
+          "fr": "Ce que l'assistant modifie s'inscrit dans le journal d'activité du site.",
+          "en": "What the assistant changes is recorded in the site's activity log."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Inclus sur tous les sites WordPress.com, gratuits compris.",
+          "en": "Included on every WordPress.com site, free ones included."
+        },
+        "advanced": {
+          "fr": "Avec Jetpack, aucun forfait Jetpack n'est demandé. Restaurer une sauvegarde demande l'offre Business ou Commerce.",
+          "en": "With Jetpack, no Jetpack plan is required. Restoring a backup requires the Business or Commerce plan."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Liste mes sites WordPress.com.",
+            "en": "List my WordPress.com sites."
+          },
+          {
+            "fr": "Montre mes derniers articles et leur statut.",
+            "en": "Show my latest posts and their status."
+          },
+          {
+            "fr": "Résume les commentaires récents.",
+            "en": "Summarise the recent comments."
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée un brouillon d'article nommé « Test ToolTrim ». Ne le publie pas.",
+            "en": "Create a draft post called “ToolTrim test”. Do not publish it."
+          },
+          "check": {
+            "fr": "Il apparaît dans tes brouillons WordPress.com. Mets-le ensuite à la corbeille.",
+            "en": "It shows up in your WordPress.com drafts. Then move it to the trash."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "L'assistant ne trouve plus ton site ? Relance-le et ouvre une nouvelle conversation, puis reconnecte WordPress.com.",
+          "en": "The assistant no longer finds your site? Restart it and open a new chat, then reconnect WordPress.com."
+        },
+        {
+          "fr": "Un outil est refusé ? Certains restent coupés tant que tu ne les actives pas un par un dans la page AI and MCP.",
+          "en": "A tool is refused? Some stay off until you turn them on one by one in the AI and MCP page."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://public-api.wordpress.com/wpcom/v2/mcp/v1. Connexion par OAuth.",
+          "en": "Server address: https://public-api.wordpress.com/wpcom/v2/mcp/v1. Sign-in by OAuth."
+        },
+        {
+          "fr": "Les sites reliés par Jetpack passent par la même adresse.",
+          "en": "Jetpack-connected sites use the same address."
+        },
+        {
+          "fr": "L'extension ChatGPT a sa propre liste d'actions, plus courte.",
+          "en": "The ChatGPT plugin has its own, shorter list of actions."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire articles, pages, commentaires, réglages et statistiques",
+          "en": "Read posts, pages, comments, settings and stats"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et modifier articles, pages, médias et réglages du site",
+          "en": "Create and edit posts, pages, media and site settings"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer pour de bon une image, une catégorie ou une étiquette",
+          "en": "Permanently delete an image, a category or a tag"
+        },
+        {
+          "kind": "send",
+          "fr": "Publier un article, qui part aussi par e-mail aux abonnés",
+          "en": "Publish a post, which also goes out by email to subscribers"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "voir tes articles, tes commentaires et ton trafic",
+            "en": "see your posts, comments and traffic"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "corriger une page, préparer un brouillon",
+            "en": "fix a page, prepare a draft"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "effacer une image de la médiathèque",
+            "en": "delete an image from the media library"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "publier un article et prévenir tes abonnés",
+            "en": "publish a post and notify your subscribers"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Ouvre la page AI and MCP de ton compte WordPress.com, puis « Add connector » sur la carte Claude. Choisis le niveau d'accès et autorise.",
+            "en": "Open the AI and MCP page of your WordPress.com account, then “Add connector” on the Claude card. Choose the access level and allow."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Sur la même page, clique « Add plugin » sur la carte ChatGPT, puis installe l'extension WordPress.",
+            "en": "On the same page, click “Add plugin” on the ChatGPT card, then install the WordPress plugin."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude mcp add --transport http wpcom-mcp https://public-api.wordpress.com/wpcom/v2/mcp/v1"
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://public-api.wordpress.com/wpcom/v2/mcp/v1"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "claude-code",
+        "Codex",
+        "vscode",
+        "Grok Build",
+        "Antigravity"
+      ],
+      "docs_url": "https://wordpress.com/support/mcp/",
+      "sources": [
+        {
+          "label": "WordPress.com — connecter un assistant",
+          "url": "https://wordpress.com/support/mcp/"
+        },
+        {
+          "label": "WordPress.com — utiliser Claude",
+          "url": "https://wordpress.com/support/mcp/connect-claude/"
+        },
+        {
+          "label": "WordPress.com — serveur MCP",
+          "url": "https://wordpress.com/support/mcp/mcp-server/"
+        },
+        {
+          "label": "WordPress.com — liste des outils",
+          "url": "https://wordpress.com/support/mcp/tools-reference/"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Ton site WordPress.com dort depuis des mois ? Branche ton assistant et commence en lecture seule. Passe à l'écriture quand tu sais ce que tu veux lui confier.",
+          "en": "Has your WordPress.com site been asleep for months? Plug in your assistant and start in read only. Move to writing once you know what you want to hand over.",
+          "source": "https://wordpress.com/support/mcp/connect-claude/"
+        },
+        "intro": {
+          "fr": "Le site vitrine, c'est le client qu'on sert en dernier. Ici, tu dictes la réalisation du mois et l'article attend en brouillon. Le connecteur, c'est le lien entre ton assistant et ton site. Garde la main sur un mot : « publie ».",
+          "en": "Your own website is the client you serve last. Here, you dictate this month's project and the post waits as a draft. The connector is the link between your assistant and your site. Keep control of one word: “publish”."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "La réalisation du mois",
+              "en": "This month's project"
+            },
+            "ask": {
+              "fr": "Écris un brouillon d'article sur la boutique que je viens de livrer à Studio Martin, dans le style de mes derniers articles.",
+              "en": "Write a draft post about the shop I just delivered to Studio Martin, in the style of my latest posts."
+            },
+            "gain": {
+              "fr": "Un article à relire, pas à écrire.",
+              "en": "A post to review, not to write."
+            },
+            "source": "https://wordpress.com/support/mcp/connect-claude/",
+            "icon": "post"
+          },
+          {
+            "title": {
+              "fr": "La page à corriger",
+              "en": "The page to fix"
+            },
+            "ask": {
+              "fr": "Sur ma page Services, remplace l'ancien tarif par le nouveau. Montre-moi le texte avant de l'enregistrer.",
+              "en": "On my Services page, replace the old rate with the new one. Show me the text before saving it."
+            },
+            "gain": {
+              "fr": "Une page juste, sans ouvrir l'éditeur.",
+              "en": "A correct page, without opening the editor."
+            },
+            "source": "https://wordpress.com/support/mcp/connect-claude/",
+            "icon": "web"
+          },
+          {
+            "title": {
+              "fr": "Les commentaires en attente",
+              "en": "Pending comments"
+            },
+            "ask": {
+              "fr": "Résume les commentaires en attente et dis-moi lesquels ressemblent à du spam. Ne supprime rien.",
+              "en": "Summarise the pending comments and tell me which look like spam. Delete nothing."
+            },
+            "gain": {
+              "fr": "Le tri fait, la décision à toi.",
+              "en": "Sorting done, the decision is yours."
+            },
+            "source": "https://wordpress.com/support/mcp/connect-claude/",
+            "icon": "chat"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Dis « en brouillon »",
+              "en": "Say “as a draft”"
+            },
+            "source": "https://wordpress.com/support/mcp/tools-reference/",
+            "icon": "draft",
+            "fr": "Un nouvel article reste en brouillon, sauf si la demande dit de le publier. Autant l'écrire noir sur blanc.",
+            "en": "A new post stays a draft unless the request says to publish it. Better to spell it out."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Tes abonnés ont reçu l'article ?",
+              "en": "Your subscribers got the post?"
+            },
+            "fr": "Publier un article l'envoie aussi par e-mail aux abonnés du site, sauf si l'article le refuse.",
+            "en": "Publishing a post also emails it to the site's subscribers, unless the post opts out.",
+            "workaround": {
+              "fr": "Demande un brouillon, puis publie toi-même depuis WordPress.com.",
+              "en": "Ask for a draft, then publish it yourself from WordPress.com."
+            },
+            "source": "https://wordpress.com/support/mcp/tools-reference/",
+            "community": false,
+            "icon": "mail"
+          },
+          {
+            "title": {
+              "fr": "Une image a disparu ?",
+              "en": "An image is gone?"
+            },
+            "fr": "Les articles et les pages passent par la corbeille. Les images, catégories et étiquettes s'effacent pour de bon.",
+            "en": "Posts and pages go through the trash. Images, categories and tags are deleted for good.",
+            "workaround": {
+              "fr": "Garde une copie de tes images et demande la liste avant tout ménage.",
+              "en": "Keep a copy of your images and ask for the list before any clean-up."
+            },
+            "source": "https://wordpress.com/support/mcp/connect-claude/",
+            "community": false,
+            "icon": "blocked"
+          }
+        ],
+        "sources": [
+          {
+            "label": "WordPress.com — utiliser Claude",
+            "url": "https://wordpress.com/support/mcp/connect-claude/"
+          },
+          {
+            "label": "WordPress.com — liste des outils",
+            "url": "https://wordpress.com/support/mcp/tools-reference/"
+          }
+        ]
+      },
+      "host_name": "WordPress.com"
     },
     {
       "slug": "zapier-mcp",
@@ -15037,6 +16901,658 @@
       },
       "audience": "everyone",
       "host_name": "Webflow"
+    },
+    {
+      "slug": "airtable-marketing-ops",
+      "name": "marketing-ops",
+      "display_name": {
+        "fr": "Organiser ton marketing dans Airtable",
+        "en": "Run your marketing in Airtable"
+      },
+      "publisher": "Airtable",
+      "official": true,
+      "host_tool": "airtable",
+      "server": "airtable-mcp",
+      "category": "project-management",
+      "summary": {
+        "fr": "Construire une base Airtable pour tes campagnes et tes demandes clients.",
+        "en": "Build an Airtable base for your campaigns and client requests."
+      },
+      "use_case": {
+        "fr": "Pose quelques questions sur ton équipe et tes clients, puis construit la base Airtable qui va avec.",
+        "en": "Asks a few questions about your team and clients, then builds the matching Airtable base."
+      },
+      "example": {
+        "fr": "Crée une base Airtable pour suivre les campagnes de mes trois clients, avec les livrables.",
+        "en": "Create an Airtable base to track my three clients' campaigns, with deliverables."
+      },
+      "meta_description": {
+        "fr": "Skill officiel d'Airtable : il te questionne, puis construit la base de suivi de tes campagnes. Pour Claude Code et les outils de code.",
+        "en": "Official Airtable skill: it asks questions, then builds the base that tracks your campaigns. For Claude Code and other coding tools."
+      },
+      "agents": [
+        "claude-code",
+        "cursor",
+        "Codex"
+      ],
+      "install": [
+        {
+          "client": "any",
+          "type": "command",
+          "value": "npx skills add airtable/skills --skill marketing-ops"
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "/plugin marketplace add airtable/skills"
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "/plugin install airtable@airtable-skills"
+        }
+      ],
+      "requires": {
+        "fr": "Un outil de code comme Claude Code, et ton compte Airtable connecté.",
+        "en": "A coding tool such as Claude Code, and your Airtable account connected."
+      },
+      "verified_on": "2026-12-26",
+      "docs_url": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops",
+      "sources": [
+        {
+          "label": "Airtable — skill marketing-ops",
+          "url": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops"
+        },
+        {
+          "label": "Airtable — dépôt des skills",
+          "url": "https://github.com/Airtable/skills"
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Tu jongles entre un tableur, une messagerie et un dossier partagé par client ? Ce skill te questionne avant de construire, et c'est tout son intérêt.",
+          "en": "Juggling a spreadsheet, a chat and a shared folder per client? This skill asks before it builds, and that is the whole point.",
+          "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops"
+        },
+        "what": {
+          "fr": "Tu décris ce que tu suis : campagnes, demandes, contenus. L'assistant te questionne, puis crée les tables dans Airtable.",
+          "en": "You describe what you track: campaigns, requests, content. The assistant asks questions, then creates the tables in Airtable."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une méthode que ton assistant suit à ta place. Celui-ci vient d'Airtable et couvre le suivi marketing, y compris pour une agence avec plusieurs clients.",
+          "en": "A skill is a method your assistant follows for you. This one comes from Airtable and covers marketing tracking, including for an agency with several clients."
+        },
+        "tagline": {
+          "fr": "Une base marketing pensée avant d'être construite.",
+          "en": "A marketing base thought through before it is built."
+        },
+        "without": {
+          "fr": "tu pars d'un modèle tout fait et tu supprimes la moitié des colonnes.",
+          "en": "you start from a ready-made template and delete half the columns."
+        },
+        "with": {
+          "fr": "tu réponds à quelques questions et la base suit ta façon de travailler.",
+          "en": "you answer a few questions and the base follows the way you work."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Airtable",
+            "en": "Published by Airtable"
+          },
+          {
+            "fr": "Il faut un outil de code et Airtable",
+            "en": "Needs a coding tool and Airtable"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ],
+        "verify": {
+          "fr": "Demande une base de suivi de campagnes : il doit d'abord te poser des questions, pas créer des tables.",
+          "en": "Ask for a campaign tracking base: it should first ask you questions, not create tables."
+        },
+        "for": {
+          "fr": "Tu gères le marketing de plusieurs clients et tu veux tout voir au même endroit.",
+          "en": "You run marketing for several clients and want to see it all in one place."
+        },
+        "not_for": {
+          "fr": "Tu veux envoyer des e-mails : Airtable suit les campagnes, il ne remplace pas ton outil d'envoi.",
+          "en": "You want to send emails: Airtable tracks campaigns, it does not replace your sending tool."
+        },
+        "origin": {
+          "label": "Dépôt GitHub d'Airtable : marketing-ops",
+          "url": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops"
+        },
+        "contains": [
+          {
+            "fr": "Des questions sur ton équipe, ton besoin et tes clients.",
+            "en": "Questions about your team, your need and your clients."
+          },
+          {
+            "fr": "Des modèles de base, du simple suivi à l'agence.",
+            "en": "Base models, from simple tracking to an agency."
+          },
+          {
+            "fr": "La création des tables et des liens entre elles.",
+            "en": "Creating the tables and the links between them."
+          },
+          {
+            "fr": "La liste des vues et automatisations à régler ensuite.",
+            "en": "The list of views and automations to set up next."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Les vues, formulaires et automatisations restent à faire dans Airtable.",
+            "en": "Views, forms and automations are still yours to set up in Airtable."
+          },
+          {
+            "fr": "Le texte du skill est en anglais ; tu peux lui parler en français.",
+            "en": "The skill's text is in English; you can talk to it in French."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Plusieurs clients, une base",
+              "en": "Several clients, one base"
+            },
+            "ask": {
+              "fr": "Crée une base pour suivre les campagnes de mes clients, avec les livrables et les dates de validation.",
+              "en": "Create a base to track my clients' campaigns, with deliverables and approval dates."
+            },
+            "gain": {
+              "fr": "Tout le monde au même endroit.",
+              "en": "Everyone in the same place."
+            },
+            "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops",
+            "icon": "data"
+          },
+          {
+            "title": {
+              "fr": "Les demandes en vrac",
+              "en": "Scattered requests"
+            },
+            "ask": {
+              "fr": "Mes clients m'écrivent partout. Prépare une base pour ranger leurs demandes et suivre leur avancement.",
+              "en": "My clients write to me everywhere. Prepare a base to file their requests and track progress."
+            },
+            "gain": {
+              "fr": "Plus de demande perdue.",
+              "en": "No more lost requests."
+            },
+            "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops",
+            "icon": "form"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Réponds court, mais réponds",
+              "en": "Answer briefly, but do answer"
+            },
+            "fr": "Les premières questions décident de la forme de la base. Sauter cette étape, c'est la refaire plus tard.",
+            "en": "The first questions decide the shape of the base. Skip them and you will rebuild it later.",
+            "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops",
+            "icon": "brief"
+          },
+          {
+            "title": {
+              "fr": "Commence petit",
+              "en": "Start small"
+            },
+            "fr": "Demande la version légère. Ajouter une table plus tard est plus simple que d'en retirer une.",
+            "en": "Ask for the light version. Adding a table later is easier than removing one.",
+            "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops",
+            "icon": "refine"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "La base est trop grosse ?",
+              "en": "Is the base too big?"
+            },
+            "fr": "Le skill sait aussi construire pour de grandes équipes. Sans précision, tu peux te retrouver avec des tables inutiles.",
+            "en": "The skill also builds for large teams. Without details, you may end up with tables you do not need.",
+            "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops",
+            "icon": "limit",
+            "workaround": {
+              "fr": "Dis que tu travailles seul et combien de clients tu suis.",
+              "en": "Say that you work alone and how many clients you follow."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Airtable — skill marketing-ops",
+            "url": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/marketing-ops"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-26",
+      "linked_tool": "airtable",
+      "layout": "directory",
+      "tags": [
+        {
+          "fr": "Marketing",
+          "en": "Marketing"
+        },
+        {
+          "fr": "Organisation",
+          "en": "Organisation"
+        }
+      ],
+      "risk": {
+        "level": "network",
+        "fr": "Il crée des tables dans ton compte Airtable. Si la base reçoit des formulaires, l'assistant lira aussi ce que d'autres y écrivent.",
+        "en": "It creates tables in your Airtable account. If the base receives forms, the assistant will also read what others write there."
+      },
+      "summary_points": [
+        {
+          "fr": "Il te questionne sur ton équipe et tes clients avant de créer quoi que ce soit.",
+          "en": "It asks about your team and clients before creating anything."
+        },
+        {
+          "fr": "Il prévoit un modèle pour une agence avec plusieurs clients.",
+          "en": "It has a model for an agency with several clients."
+        },
+        {
+          "fr": "Il te laisse régler les vues et les formulaires dans Airtable.",
+          "en": "It leaves views and forms for you to set up in Airtable."
+        }
+      ],
+      "install_where": {
+        "fr": "Dans ton outil de code, pour un projet ou pour tous. Le plugin complet règle aussi la connexion à Airtable.",
+        "en": "In your coding tool, for one project or all of them. The full plugin also sets up the Airtable connection."
+      },
+      "metrics": {
+        "read_on": "2026-12-26",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/airtable/skills/marketing-ops"
+        },
+        "repo": "Airtable/skills",
+        "repo_url": "https://github.com/Airtable/skills",
+        "installs": 118,
+        "first_seen": "2026-06-09",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/airtable/skills/marketing-ops/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/airtable/skills/marketing-ops/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/airtable/skills/marketing-ops/security/snyk",
+            "audited_on": "2026-06-14",
+            "level": "medium",
+            "reason": {
+              "fr": "il peut lire des formulaires remplis par d'autres : leur texte peut influencer l'IA",
+              "en": "it can read forms filled in by others: their text can steer the AI"
+            }
+          }
+        ]
+      },
+      "analysis": {
+        "checked_on": "2026-12-26",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 57,
+        "last_update": "2026-06-09",
+        "read_on": "2026-12-26"
+      },
+      "skill_md": {
+        "path": "/skill-files/airtable-marketing-ops/SKILL.md",
+        "source": "https://github.com/Airtable/skills/blob/main/plugins/airtable/skills/marketing-ops/SKILL.md",
+        "license": "MIT",
+        "lines": 225
+      },
+      "host_name": "Airtable"
+    },
+    {
+      "slug": "airtable-sales-ops",
+      "name": "sales-ops",
+      "display_name": {
+        "fr": "Suivre tes prospects dans Airtable",
+        "en": "Track your leads in Airtable"
+      },
+      "publisher": "Airtable",
+      "official": true,
+      "host_tool": "airtable",
+      "server": "airtable-mcp",
+      "category": "crm",
+      "summary": {
+        "fr": "Construire un suivi commercial Airtable à ta taille.",
+        "en": "Build an Airtable sales tracker that fits your size."
+      },
+      "use_case": {
+        "fr": "Construit un suivi de prospects dans Airtable, de la simple liste au vrai carnet commercial.",
+        "en": "Builds a lead tracker in Airtable, from a simple list to a full sales book."
+      },
+      "example": {
+        "fr": "Crée un suivi de prospects simple dans Airtable : contacts, devis en cours, prochaine action.",
+        "en": "Create a simple lead tracker in Airtable: contacts, open quotes, next action."
+      },
+      "meta_description": {
+        "fr": "Skill officiel d'Airtable : un suivi de prospects construit à ta taille, après quelques questions. Pour Claude Code et les outils de code.",
+        "en": "Official Airtable skill: a lead tracker built to your size, after a few questions. For Claude Code and other coding tools. Our plain view."
+      },
+      "agents": [
+        "claude-code",
+        "cursor",
+        "Codex"
+      ],
+      "install": [
+        {
+          "client": "any",
+          "type": "command",
+          "value": "npx skills add airtable/skills --skill sales-ops"
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "/plugin marketplace add airtable/skills"
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "/plugin install airtable@airtable-skills"
+        }
+      ],
+      "requires": {
+        "fr": "Un outil de code comme Claude Code, et ton compte Airtable connecté.",
+        "en": "A coding tool such as Claude Code, and your Airtable account connected."
+      },
+      "verified_on": "2026-12-26",
+      "docs_url": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops",
+      "sources": [
+        {
+          "label": "Airtable — skill sales-ops",
+          "url": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops"
+        },
+        {
+          "label": "Airtable — dépôt des skills",
+          "url": "https://github.com/Airtable/skills"
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Un indépendant n'a pas besoin d'un gros logiciel commercial pour suivre une poignée de devis. Ce skill le sait : il prévoit une version à une ou deux tables, faite pour ça.",
+          "en": "A freelancer does not need heavy sales software to follow a handful of quotes. This skill knows it: it has a version with one or two tables, made for that.",
+          "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops"
+        },
+        "what": {
+          "fr": "Tu dis si tu vends seul ou en équipe, et ce que tu vends. L'assistant crée la base de suivi, avec les étapes de tes affaires.",
+          "en": "You say whether you sell alone or in a team, and what you sell. The assistant creates the tracking base, with your deal stages."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une méthode que ton assistant suit à ta place. Celui-ci construit un suivi commercial dans Airtable et commence par demander si tu as déjà un outil pour ça.",
+          "en": "A skill is a method your assistant follows for you. This one builds a sales tracker in Airtable and first asks whether you already have a tool for it."
+        },
+        "tagline": {
+          "fr": "Un suivi commercial qui reste à ta taille.",
+          "en": "A sales tracker that stays your size."
+        },
+        "without": {
+          "fr": "tes prospects vivent dans ta boîte mail, et les relances dans ta tête.",
+          "en": "your leads live in your inbox, and the follow-ups in your head."
+        },
+        "with": {
+          "fr": "chaque prospect a une étape, une valeur et une prochaine action.",
+          "en": "each lead has a stage, a value and a next action."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Airtable",
+            "en": "Published by Airtable"
+          },
+          {
+            "fr": "Il faut un outil de code et Airtable",
+            "en": "Needs a coding tool and Airtable"
+          },
+          {
+            "fr": "Une commande à lancer",
+            "en": "One command to run"
+          }
+        ],
+        "verify": {
+          "fr": "Demande un suivi de prospects : il doit te demander si tu utilises déjà un logiciel commercial.",
+          "en": "Ask for a lead tracker: it should ask whether you already use sales software."
+        },
+        "for": {
+          "fr": "Tu vends seul ou en petite équipe et tes prospects sont éparpillés.",
+          "en": "You sell alone or in a small team and your leads are scattered."
+        },
+        "not_for": {
+          "fr": "Tu as déjà un logiciel commercial qui te convient : garde-le.",
+          "en": "You already have sales software that suits you: keep it."
+        },
+        "origin": {
+          "label": "Dépôt GitHub d'Airtable : sales-ops",
+          "url": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops"
+        },
+        "contains": [
+          {
+            "fr": "Des questions sur ta taille, ton outil actuel et ton métier.",
+            "en": "Questions about your size, your current tool and your trade."
+          },
+          {
+            "fr": "Un modèle léger : prospects et contacts.",
+            "en": "A light model: leads and contacts."
+          },
+          {
+            "fr": "Un modèle plus complet avec comptes, contacts et affaires.",
+            "en": "A fuller model with accounts, contacts and deals."
+          },
+          {
+            "fr": "Des variantes par métier, comme l'immobilier ou les appels d'offres.",
+            "en": "Variants by trade, such as real estate or tenders."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il ne relance pas tes prospects à ta place.",
+            "en": "It does not follow up with your leads for you."
+          },
+          {
+            "fr": "Les vues et les automatisations restent à régler dans Airtable.",
+            "en": "Views and automations are still yours to set up in Airtable."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Les devis en attente",
+              "en": "Pending quotes"
+            },
+            "ask": {
+              "fr": "Crée une base légère pour suivre mes devis : client, montant, étape et date de relance.",
+              "en": "Create a light base to track my quotes: client, amount, stage and follow-up date."
+            },
+            "gain": {
+              "fr": "Tu sais qui relancer.",
+              "en": "You know who to follow up."
+            },
+            "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops",
+            "icon": "unpaid"
+          },
+          {
+            "title": {
+              "fr": "Quitter le tableur",
+              "en": "Leaving the spreadsheet"
+            },
+            "ask": {
+              "fr": "J'ai une liste de prospects dans un tableur. Propose une base Airtable adaptée avant de la créer.",
+              "en": "I have a list of leads in a spreadsheet. Suggest a suitable Airtable base before creating it."
+            },
+            "gain": {
+              "fr": "Un plan avant les tables.",
+              "en": "A plan before the tables."
+            },
+            "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops",
+            "icon": "data"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Dis que tu es seul",
+              "en": "Say you work alone"
+            },
+            "fr": "La taille de l'équipe est la première question. Ta réponse évite une base pensée pour un service commercial entier.",
+            "en": "Team size is the first question. Your answer avoids a base designed for a whole sales department.",
+            "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops",
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Deux outils pour rien ?",
+              "en": "Two tools for nothing?"
+            },
+            "fr": "Si tu as déjà un logiciel commercial, le skill peut proposer une base à côté. Tu aurais alors deux endroits à tenir à jour.",
+            "en": "If you already have sales software, the skill may suggest a base next to it. You would then have two places to keep up to date.",
+            "source": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops",
+            "icon": "copy",
+            "workaround": {
+              "fr": "Choisis d'abord lequel fait foi, et dis-le à l'assistant.",
+              "en": "First choose which one is the reference, and tell the assistant."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Airtable — skill sales-ops",
+            "url": "https://github.com/Airtable/skills/tree/main/plugins/airtable/skills/sales-ops"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 5,
+      "checked_on": "2026-12-26",
+      "linked_tool": "airtable",
+      "layout": "directory",
+      "tags": [
+        {
+          "fr": "Prospection",
+          "en": "Sales"
+        },
+        {
+          "fr": "Organisation",
+          "en": "Organisation"
+        }
+      ],
+      "risk": {
+        "level": "network",
+        "fr": "Il crée des tables dans ton compte Airtable et peut lire des pages web pour enrichir tes fiches.",
+        "en": "It creates tables in your Airtable account and may read web pages to enrich your records."
+      },
+      "summary_points": [
+        {
+          "fr": "Il demande d'abord si tu as déjà un logiciel commercial.",
+          "en": "It first asks whether you already have sales software."
+        },
+        {
+          "fr": "Il prévoit un modèle léger pour qui vend seul.",
+          "en": "It has a light model for people who sell alone."
+        },
+        {
+          "fr": "Il propose des variantes par métier.",
+          "en": "It offers variants by trade."
+        }
+      ],
+      "install_where": {
+        "fr": "Dans ton outil de code, pour un projet ou pour tous. Le plugin complet règle aussi la connexion à Airtable.",
+        "en": "In your coding tool, for one project or all of them. The full plugin also sets up the Airtable connection."
+      },
+      "metrics": {
+        "read_on": "2026-12-26",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/airtable/skills/sales-ops"
+        },
+        "repo": "Airtable/skills",
+        "repo_url": "https://github.com/Airtable/skills",
+        "installs": 119,
+        "first_seen": "2026-06-09",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/airtable/skills/sales-ops/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/airtable/skills/sales-ops/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/airtable/skills/sales-ops/security/snyk",
+            "audited_on": "2026-06-14",
+            "level": "medium",
+            "reason": {
+              "fr": "il peut lire des pages web pour enrichir tes contacts : un contenu externe peut influencer l'IA",
+              "en": "it can read web pages to enrich your contacts: outside content can steer the AI"
+            }
+          }
+        ]
+      },
+      "analysis": {
+        "checked_on": "2026-12-26",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [
+          "lecture de pages web : l'aide d'Airtable, et des pages publiques pour enrichir tes contacts"
+        ],
+        "license": {
+          "id": "MIT",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 57,
+        "last_update": "2026-06-09",
+        "read_on": "2026-12-26"
+      },
+      "skill_md": {
+        "path": "/skill-files/airtable-sales-ops/SKILL.md",
+        "source": "https://github.com/Airtable/skills/blob/main/plugins/airtable/skills/sales-ops/SKILL.md",
+        "license": "MIT",
+        "lines": 238
+      },
+      "host_name": "Airtable"
     },
     {
       "slug": "bulk-cms-update",
@@ -21302,6 +23818,636 @@
       ],
       "host_name": "Google Analytics",
       "og_image": "/og-screenshots/google-analytics.jpg"
+    },
+    {
+      "slug": "hubspot-crm-data-quality",
+      "name": "crm-data-quality",
+      "display_name": {
+        "fr": "Nettoyer tes contacts HubSpot",
+        "en": "Clean up your HubSpot contacts"
+      },
+      "publisher": "HubSpot",
+      "official": true,
+      "host_tool": "hubspot",
+      "server": "hubspot-mcp",
+      "category": "crm",
+      "summary": {
+        "fr": "Repérer les fiches incomplètes et les doublons dans HubSpot.",
+        "en": "Find incomplete records and duplicates in HubSpot."
+      },
+      "use_case": {
+        "fr": "Trouve les fiches incomplètes, harmonise les valeurs et fusionne les doublons, avec un aperçu avant chaque changement.",
+        "en": "Finds incomplete records, harmonises values and merges duplicates, with a preview before each change."
+      },
+      "example": {
+        "fr": "Trouve les contacts HubSpot sans adresse e-mail et les doublons. Ne modifie rien.",
+        "en": "Find HubSpot contacts with no email address, and duplicates. Change nothing."
+      },
+      "meta_description": {
+        "fr": "Skill officiel de HubSpot : fiches incomplètes, valeurs mal écrites et doublons, avec un aperçu avant chaque changement. Il faut un terminal.",
+        "en": "Official HubSpot skill: incomplete records, messy values and duplicates, with a preview before every change. You need a terminal."
+      },
+      "agents": [
+        "claude-code",
+        "cursor",
+        "Codex"
+      ],
+      "install": [
+        {
+          "client": "any",
+          "type": "command",
+          "value": "npx skills add HubSpot/agent-cli-skills --skill bulk-operations"
+        },
+        {
+          "client": "any",
+          "type": "command",
+          "value": "npx skills add HubSpot/agent-cli-skills --skill crm-data-quality"
+        }
+      ],
+      "requires": {
+        "fr": "Un outil de code et le programme HubSpot pour assistants, « hubspot », installé et connecté. Ce n'est pas « hs », celui des développeurs.",
+        "en": "A coding tool and HubSpot's program for assistants, “hubspot”, installed and signed in. It is not “hs”, the one for developers."
+      },
+      "verified_on": "2026-12-26",
+      "docs_url": "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality",
+      "sources": [
+        {
+          "label": "HubSpot — skill crm-data-quality",
+          "url": "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality"
+        },
+        {
+          "label": "HubSpot — dépôt des skills",
+          "url": "https://github.com/HubSpot/agent-cli-skills"
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Personne n'aime trier des contacts, et ça se voit dans tous les HubSpot. Ce skill fait le tri, mais il demande un terminal : fais-toi aider si le mot t'inquiète.",
+          "en": "Nobody likes sorting contacts, and every HubSpot shows it. This skill does the sorting, but it needs a terminal: get help if the word worries you.",
+          "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality"
+        },
+        "what": {
+          "fr": "Tu demandes ce qui cloche dans tes contacts. L'assistant liste les trous et les doublons, puis corrige après ton accord.",
+          "en": "You ask what is wrong with your contacts. The assistant lists gaps and duplicates, then fixes them once you agree."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une méthode que ton assistant suit à ta place. Celui-ci vient de HubSpot et passe par un terminal, la fenêtre où l'on tape des commandes.",
+          "en": "A skill is a method your assistant follows for you. This one comes from HubSpot and works through a terminal, the window where you type commands."
+        },
+        "tagline": {
+          "fr": "Des contacts propres, avec un aperçu avant chaque retouche.",
+          "en": "Clean contacts, with a preview before every edit."
+        },
+        "without": {
+          "fr": "tu fusionnes les doublons un par un, un vendredi de pluie.",
+          "en": "you merge duplicates one by one, on a rainy Friday."
+        },
+        "with": {
+          "fr": "l'assistant dresse la liste, tu valides, il corrige.",
+          "en": "the assistant makes the list, you approve, it fixes."
+        },
+        "facts": [
+          {
+            "fr": "Publié par HubSpot",
+            "en": "Published by HubSpot"
+          },
+          {
+            "fr": "Il faut un terminal et HubSpot",
+            "en": "Needs a terminal and HubSpot"
+          },
+          {
+            "fr": "Deux commandes à lancer",
+            "en": "Two commands to run"
+          }
+        ],
+        "verify": {
+          "fr": "Demande les contacts sans téléphone : il doit afficher une liste, sans rien modifier.",
+          "en": "Ask for contacts with no phone number: it should show a list, without changing anything."
+        },
+        "for": {
+          "fr": "Tu tiens un HubSpot, le tien ou celui d'un client, et tu es à l'aise avec un terminal.",
+          "en": "You look after a HubSpot, yours or a client's, and are comfortable with a terminal."
+        },
+        "not_for": {
+          "fr": "Tu veux seulement poser des questions à HubSpot : le serveur MCP de HubSpot suffit, sans terminal.",
+          "en": "You only want to ask HubSpot questions: HubSpot's MCP server is enough, with no terminal."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de HubSpot : crm-data-quality",
+          "url": "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality"
+        },
+        "contains": [
+          {
+            "fr": "La recherche des fiches où il manque une information.",
+            "en": "Finding records with missing information."
+          },
+          {
+            "fr": "La remise en forme de valeurs écrites de plusieurs façons.",
+            "en": "Tidying values written in several ways."
+          },
+          {
+            "fr": "La fusion des doublons, par paire ou en série.",
+            "en": "Merging duplicates, in pairs or in bulk."
+          },
+          {
+            "fr": "L'inventaire des champs personnalisés.",
+            "en": "An inventory of custom fields."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Une fusion ne se défait pas.",
+            "en": "A merge cannot be undone."
+          },
+          {
+            "fr": "Il ne marche pas dans Claude ou ChatGPT sur le web.",
+            "en": "It does not work in Claude or ChatGPT on the web."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Avant une campagne",
+              "en": "Before a campaign"
+            },
+            "ask": {
+              "fr": "Liste les contacts sans adresse e-mail et ceux dont le nom d'entreprise est écrit de plusieurs façons.",
+              "en": "List contacts with no email address and those whose company name is written in several ways."
+            },
+            "gain": {
+              "fr": "Une liste propre avant d'envoyer.",
+              "en": "A clean list before you send."
+            },
+            "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality",
+            "icon": "email"
+          },
+          {
+            "title": {
+              "fr": "Les doublons",
+              "en": "Duplicates"
+            },
+            "ask": {
+              "fr": "Trouve les contacts en double par adresse e-mail et montre l'aperçu de la fusion. N'exécute rien.",
+              "en": "Find contacts duplicated by email address and show the merge preview. Run nothing."
+            },
+            "gain": {
+              "fr": "Tu vois avant de fusionner.",
+              "en": "You see before you merge."
+            },
+            "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality",
+            "icon": "data"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Commence par regarder",
+              "en": "Start by looking"
+            },
+            "fr": "Les recherches ne changent rien. Fais une première séance sans aucune correction.",
+            "en": "Searches change nothing. Do a first session with no fixes at all.",
+            "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality",
+            "icon": "brief"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Mauvaise fiche gardée ?",
+              "en": "Wrong record kept?"
+            },
+            "fr": "Lors d'une fusion, une fiche absorbe l'autre et l'opération est définitive.",
+            "en": "In a merge, one record absorbs the other and the operation is final.",
+            "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality",
+            "icon": "blocked",
+            "workaround": {
+              "fr": "Vérifie dans l'aperçu quelle fiche reste, sur une seule paire d'abord.",
+              "en": "Check in the preview which record stays, on a single pair first."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "HubSpot — skill crm-data-quality",
+            "url": "https://github.com/HubSpot/agent-cli-skills/tree/main/crm-data-quality"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 10,
+      "checked_on": "2026-12-26",
+      "linked_tool": "hubspot",
+      "layout": "directory",
+      "tags": [
+        {
+          "fr": "Contacts",
+          "en": "Contacts"
+        },
+        {
+          "fr": "Nettoyage",
+          "en": "Clean-up"
+        }
+      ],
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il lance des commandes qui modifient ton HubSpot. Une fusion est définitive : lis l'aperçu.",
+        "en": "It runs commands that change your HubSpot. A merge is final: read the preview."
+      },
+      "summary_points": [
+        {
+          "fr": "Il liste les fiches incomplètes sans rien changer.",
+          "en": "It lists incomplete records without changing anything."
+        },
+        {
+          "fr": "Il montre un aperçu avant chaque correction ou fusion.",
+          "en": "It shows a preview before every fix or merge."
+        },
+        {
+          "fr": "Il demande un terminal et le programme HubSpot pour assistants.",
+          "en": "It needs a terminal and HubSpot's program for assistants."
+        }
+      ],
+      "install_where": {
+        "fr": "Dans le projet ouvert de ton outil de code. Le skill bulk-operations doit être ajouté aussi : les autres s'appuient dessus.",
+        "en": "In the project open in your coding tool. The bulk-operations skill must be added too: the others rely on it."
+      },
+      "metrics": {
+        "read_on": "2026-12-26",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/hubspot/agent-cli-skills/crm-data-quality"
+        },
+        "repo": "HubSpot/agent-cli-skills",
+        "repo_url": "https://github.com/HubSpot/agent-cli-skills",
+        "installs": 2200,
+        "first_seen": "2026-05-26",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/hubspot/agent-cli-skills/crm-data-quality/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/hubspot/agent-cli-skills/crm-data-quality/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/hubspot/agent-cli-skills/crm-data-quality/security/snyk",
+            "audited_on": "2026-12-21",
+            "level": "medium",
+            "reason": {
+              "fr": "il lit tous tes contacts, dont des textes saisis par d'autres, et peut supprimer des options de champ",
+              "en": "it reads all your contacts, including text typed by others, and can delete field options"
+            }
+          }
+        ]
+      },
+      "analysis": {
+        "checked_on": "2026-12-26",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "Apache-2.0",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 33,
+        "last_update": "2026-09-30",
+        "read_on": "2026-12-26"
+      },
+      "skill_md": {
+        "path": "/skill-files/hubspot-crm-data-quality/SKILL.md",
+        "source": "https://github.com/HubSpot/agent-cli-skills/blob/main/crm-data-quality/SKILL.md",
+        "license": "Apache-2.0",
+        "lines": 135
+      },
+      "host_name": "HubSpot"
+    },
+    {
+      "slug": "hubspot-sales-reporting",
+      "name": "sales-reporting",
+      "display_name": {
+        "fr": "Faire le point sur tes ventes HubSpot",
+        "en": "Review your HubSpot sales"
+      },
+      "publisher": "HubSpot",
+      "official": true,
+      "host_tool": "hubspot",
+      "server": "hubspot-mcp",
+      "category": "crm",
+      "summary": {
+        "fr": "Résumer les affaires en cours, gagnées et perdues dans HubSpot.",
+        "en": "Sum up open, won and lost deals in HubSpot."
+      },
+      "use_case": {
+        "fr": "Résume tes affaires en cours par étape, ce qui se signe bientôt et ce que tu gagnes ou perds.",
+        "en": "Sums up your open deals by stage, what closes soon and what you win or lose."
+      },
+      "example": {
+        "fr": "Fais le point sur mes affaires HubSpot : ce qui se signe cette semaine et ce qui traîne.",
+        "en": "Review my HubSpot deals: what closes this week and what is lingering."
+      },
+      "meta_description": {
+        "fr": "Skill officiel de HubSpot : affaires en cours par étape, signatures proches, gagné et perdu. Il faut un terminal. Notre avis, en mots simples.",
+        "en": "Official HubSpot skill: open deals by stage, upcoming closings, won and lost. You need a terminal. Our view, in plain words."
+      },
+      "agents": [
+        "claude-code",
+        "cursor",
+        "Codex"
+      ],
+      "install": [
+        {
+          "client": "any",
+          "type": "command",
+          "value": "npx skills add HubSpot/agent-cli-skills --skill bulk-operations"
+        },
+        {
+          "client": "any",
+          "type": "command",
+          "value": "npx skills add HubSpot/agent-cli-skills --skill sales-reporting"
+        }
+      ],
+      "requires": {
+        "fr": "Un outil de code et le programme HubSpot pour assistants, « hubspot », installé et connecté. Ce n'est pas « hs », celui des développeurs.",
+        "en": "A coding tool and HubSpot's program for assistants, “hubspot”, installed and signed in. It is not “hs”, the one for developers."
+      },
+      "verified_on": "2026-12-26",
+      "docs_url": "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting",
+      "sources": [
+        {
+          "label": "HubSpot — skill sales-reporting",
+          "url": "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting"
+        },
+        {
+          "label": "HubSpot — dépôt des skills",
+          "url": "https://github.com/HubSpot/agent-cli-skills"
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Ton point commercial du lundi, en une demande au lieu de trois tableaux de bord. Réserve-le à ton équipe si elle ouvre déjà un terminal sans soupirer.",
+          "en": "The Monday sales review, in one request instead of three dashboards. Keep it for people who already open a terminal without sighing.",
+          "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting"
+        },
+        "what": {
+          "fr": "Tu demandes où en sont tes ventes. L'assistant interroge HubSpot et te rend un résumé court.",
+          "en": "You ask how your sales are going. The assistant queries HubSpot and gives you a short summary."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une méthode que ton assistant suit à ta place. Celui-ci lui apprend à lire tes affaires HubSpot depuis un terminal, la fenêtre où l'on tape des commandes.",
+          "en": "A skill is a method your assistant follows for you. This one teaches it to read your HubSpot deals from a terminal, the window where you type commands."
+        },
+        "tagline": {
+          "fr": "Où en sont tes ventes, en un résumé.",
+          "en": "Where your sales stand, in one summary."
+        },
+        "without": {
+          "fr": "tu ouvres plusieurs rapports et tu refais les totaux.",
+          "en": "you open several reports and redo the totals."
+        },
+        "with": {
+          "fr": "tu demandes le point, l'assistant additionne et résume.",
+          "en": "you ask for the review, the assistant adds up and summarises."
+        },
+        "facts": [
+          {
+            "fr": "Publié par HubSpot",
+            "en": "Published by HubSpot"
+          },
+          {
+            "fr": "Il faut un terminal et HubSpot",
+            "en": "Needs a terminal and HubSpot"
+          },
+          {
+            "fr": "Deux commandes à lancer",
+            "en": "Two commands to run"
+          }
+        ],
+        "verify": {
+          "fr": "Demande tes affaires en cours par étape et compare le total avec HubSpot.",
+          "en": "Ask for your open deals by stage and compare the total with HubSpot."
+        },
+        "for": {
+          "fr": "Tu suis des ventes dans HubSpot et tu travailles déjà avec un outil de code.",
+          "en": "You follow sales in HubSpot and already work with a coding tool."
+        },
+        "not_for": {
+          "fr": "Tu cherches un joli rapport à envoyer : la réponse est du texte.",
+          "en": "You want a nice report to send: the answer is plain text."
+        },
+        "origin": {
+          "label": "Dépôt GitHub de HubSpot : sales-reporting",
+          "url": "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting"
+        },
+        "contains": [
+          {
+            "fr": "Le point du jour : ce qui se signe bientôt ou a pris du retard.",
+            "en": "The daily briefing: what closes soon or is running late."
+          },
+          {
+            "fr": "Les affaires en cours, par étape et par personne.",
+            "en": "Open deals, by stage and by person."
+          },
+          {
+            "fr": "Le gagné et le perdu sur une période.",
+            "en": "Won and lost over a period."
+          },
+          {
+            "fr": "L'accès aux rapports déjà enregistrés dans HubSpot.",
+            "en": "Access to reports already saved in HubSpot."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Les noms d'étapes peuvent rester sous forme de codes selon ta connexion.",
+            "en": "Stage names may stay as codes depending on how you sign in."
+          },
+          {
+            "fr": "Il ne marche pas dans Claude ou ChatGPT sur le web.",
+            "en": "It does not work in Claude or ChatGPT on the web."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Le lundi matin",
+              "en": "Monday morning"
+            },
+            "ask": {
+              "fr": "Quelles affaires doivent se signer cette semaine, et lesquelles ont dépassé leur date ?",
+              "en": "Which deals should close this week, and which are past their date?"
+            },
+            "gain": {
+              "fr": "Ta liste d'appels, dans l'ordre.",
+              "en": "Your call list, in order."
+            },
+            "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting",
+            "icon": "week"
+          },
+          {
+            "title": {
+              "fr": "Le bilan du trimestre",
+              "en": "The quarterly review"
+            },
+            "ask": {
+              "fr": "Compare les affaires gagnées et perdues ce trimestre, avec les montants.",
+              "en": "Compare deals won and lost this quarter, with amounts."
+            },
+            "gain": {
+              "fr": "Ce qui a marché, en chiffres.",
+              "en": "What worked, in figures."
+            },
+            "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting",
+            "icon": "chart"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Contrôle un total",
+              "en": "Check one total"
+            },
+            "fr": "Compare une fois le total avec HubSpot. Une recherche trop longue peut être coupée sans prévenir.",
+            "en": "Compare the total with HubSpot once. A search that is too long can be cut off silently.",
+            "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting",
+            "icon": "amount"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Le total semble trop rond ?",
+              "en": "The total looks too round?"
+            },
+            "fr": "HubSpot limite le nombre de lignes par recherche. Le reste manque alors au calcul.",
+            "en": "HubSpot limits the number of rows per search. The rest is then missing from the sum.",
+            "source": "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting",
+            "icon": "limit",
+            "workaround": {
+              "fr": "Demande à l'assistant de parcourir toutes les pages de résultats.",
+              "en": "Ask the assistant to go through every page of results."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "HubSpot — skill sales-reporting",
+            "url": "https://github.com/HubSpot/agent-cli-skills/tree/main/sales-reporting"
+          }
+        ]
+      },
+      "provenance": "vendor",
+      "works_with": [
+        "code_tool"
+      ],
+      "setup_minutes": 10,
+      "checked_on": "2026-12-26",
+      "linked_tool": "hubspot",
+      "layout": "directory",
+      "tags": [
+        {
+          "fr": "Ventes",
+          "en": "Sales"
+        },
+        {
+          "fr": "Bilan",
+          "en": "Reporting"
+        }
+      ],
+      "risk": {
+        "level": "runs_code",
+        "fr": "Il lance des commandes dans ton terminal et lit tes affaires HubSpot. Il sait aussi supprimer un rapport, après un aperçu.",
+        "en": "It runs commands in your terminal and reads your HubSpot deals. It can also delete a report, after a preview."
+      },
+      "summary_points": [
+        {
+          "fr": "Il liste ce qui se signe bientôt et ce qui a pris du retard.",
+          "en": "It lists what closes soon and what is running late."
+        },
+        {
+          "fr": "Il additionne les affaires par étape et par personne.",
+          "en": "It adds up deals by stage and by person."
+        },
+        {
+          "fr": "Il compare le gagné et le perdu sur une période.",
+          "en": "It compares won and lost over a period."
+        }
+      ],
+      "install_where": {
+        "fr": "Dans le projet ouvert de ton outil de code. Le skill bulk-operations doit être ajouté aussi : les autres s'appuient dessus.",
+        "en": "In the project open in your coding tool. The bulk-operations skill must be added too: the others rely on it."
+      },
+      "metrics": {
+        "read_on": "2026-12-26",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/hubspot/agent-cli-skills/sales-reporting"
+        },
+        "repo": "HubSpot/agent-cli-skills",
+        "repo_url": "https://github.com/HubSpot/agent-cli-skills",
+        "installs": 2100,
+        "first_seen": "2026-05-26",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/hubspot/agent-cli-skills/sales-reporting/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/hubspot/agent-cli-skills/sales-reporting/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/hubspot/agent-cli-skills/sales-reporting/security/snyk",
+            "audited_on": "2026-12-21",
+            "level": "medium",
+            "reason": {
+              "fr": "il lit des noms d'affaires que d'autres ont pu saisir : leur texte peut influencer l'IA",
+              "en": "it reads deal names others may have typed: their text can steer the AI"
+            }
+          }
+        ]
+      },
+      "analysis": {
+        "checked_on": "2026-12-26",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "Apache-2.0",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 33,
+        "last_update": "2026-10-01",
+        "read_on": "2026-12-26"
+      },
+      "skill_md": {
+        "path": "/skill-files/hubspot-sales-reporting/SKILL.md",
+        "source": "https://github.com/HubSpot/agent-cli-skills/blob/main/sales-reporting/SKILL.md",
+        "license": "Apache-2.0",
+        "lines": 160
+      },
+      "host_name": "HubSpot"
     },
     {
       "slug": "make-credential-requests",

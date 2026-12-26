@@ -460,6 +460,200 @@
           }
         }
       }
+    },
+    {
+      "id": "automation-ai-assistant",
+      "slug": {
+        "en": "automation-tool-ai-assistant",
+        "fr": "make-zapier-n8n-assistant-ia"
+      },
+      "title": {
+        "en": "Make, Zapier or n8n: which one works best with Claude or ChatGPT?",
+        "fr": "Make, Zapier ou n8n : lequel brancher à Claude ou ChatGPT ?"
+      },
+      "description": {
+        "en": "Make, Zapier or n8n with an AI assistant: what it can run, build or send in each one, and what it uses up in your plan.",
+        "fr": "Make, Zapier ou n8n avec un assistant IA : ce qu'il peut lancer, construire ou envoyer avec chacun, et ce que ça consomme dans ton offre."
+      },
+      "h1": {
+        "en": "Make, Zapier or n8n: which one should you link to your AI assistant?",
+        "fr": "Make, Zapier ou n8n : lequel brancher à ton assistant IA ?"
+      },
+      "intro": {
+        "en": "All three give Claude, ChatGPT and other assistants an official access. They do not serve the same purpose. Zapier lends your assistant the actions of your apps. Make lets it run the scenarios you already built. n8n lets it build the automation with you. Start from what you want to hand over, not from the logo.",
+        "fr": "Les trois ouvrent un accès officiel à Claude, ChatGPT et d'autres assistants. Ils ne servent pas à la même chose. Zapier prête à ton assistant les actions de tes applications. Make lui fait lancer les scénarios que tu as déjà construits. n8n le laisse construire l'automatisation avec toi. Pars de ce que tu veux lui confier, pas du logo."
+      },
+      "audience": {
+        "en": "for automating with an AI assistant",
+        "fr": "pour automatiser avec un assistant IA"
+      },
+      "tools": [
+        "zapier",
+        "make",
+        "n8n"
+      ],
+      "angle": {
+        "en": "Keep the tool where your automations already run. If you start from scratch and only want your assistant to act in your apps, begin with Zapier. If you want to run a well-tuned series of steps on demand, take Make. If you want to build and fix by chatting, look at n8n, as long as you accept a more technical tool.",
+        "fr": "Garde l'outil où tournent déjà tes automatisations. Si tu pars de zéro et que tu veux seulement que ton assistant agisse dans tes applications, commence par Zapier. Si tu veux lancer à la demande une suite d'étapes bien réglée, prends Make. Si tu veux construire et corriger en discutant, regarde n8n, à condition d'accepter un outil plus technique."
+      },
+      "ai": {
+        "title": {
+          "en": "What the assistant can do with each tool",
+          "fr": "Ce que l'assistant peut faire avec chaque outil"
+        },
+        "intro": {
+          "en": "Read on each vendor's official pages. A launched automation does real work: it can write to a client or change a record. Start with an automation that sends nothing, and review what the assistant suggests.",
+          "fr": "Relevé sur les pages officielles de chaque éditeur. Une automatisation lancée travaille pour de vrai : elle peut écrire à un client ou modifier une fiche. Commence par une automatisation sans envoi, et relis ce que l'assistant propose."
+        },
+        "none": {
+          "en": "No official access found.",
+          "fr": "Aucun accès officiel relevé."
+        },
+        "notes": {
+          "make": {
+            "en": "It runs your active, on-demand scenarios, on every plan. Viewing and editing scenarios requires a paid plan. You choose the permissions when connecting.",
+            "fr": "Il lance tes scénarios actifs et prévus pour être lancés à la demande, avec toutes les offres. Consulter et modifier les scénarios demande une offre payante. Tu choisis les autorisations à la connexion."
+          },
+          "zapier": {
+            "en": "It searches, creates and sends in the apps linked to Zapier. You choose which actions to open. Each successful action uses two tasks from your plan, so keep an eye on your counter.",
+            "fr": "Il cherche, crée et envoie dans tes applications reliées à Zapier. Tu choisis les actions ouvertes. Chaque action réussie consomme deux tâches de ton offre, donc surveille ton compteur."
+          },
+          "n8n": {
+            "en": "It builds, fixes, publishes and runs workflows. Access is off at first, then opens workflow by workflow. Careful: running a workflow executes its published version, with your real accounts. Ask for a test first.",
+            "fr": "Il construit, corrige, publie et lance des workflows. L'accès est coupé au départ, puis s'ouvre workflow par workflow. Attention : lancer un workflow exécute sa version publiée, avec tes vrais comptes. Demande un test d'abord."
+          }
+        }
+      },
+      "compare": true,
+      "faqs": [
+        {
+          "question": {
+            "en": "Is it free to link Zapier, Make or n8n to an AI assistant?",
+            "fr": "Est-ce gratuit de brancher Zapier, Make ou n8n à un assistant IA ?"
+          },
+          "answer": {
+            "en": "Access is included in each tool, with no extra charge announced. Zapier counts two tasks from your plan per successful action. With Make, running your scenarios works on every plan, but editing them requires a paid one. n8n is free on your own server, and paid online after the trial.",
+            "fr": "L'accès est compris dans chaque outil, sans supplément annoncé. Zapier décompte deux tâches de ton offre par action réussie. Avec Make, lancer tes scénarios marche sur toutes les offres, mais les modifier demande une offre payante. n8n est gratuit sur ton propre serveur, et payant en ligne après l'essai."
+          }
+        },
+        {
+          "question": {
+            "en": "Which one can build an automation for me?",
+            "fr": "Lequel peut construire une automatisation à ma place ?"
+          },
+          "answer": {
+            "en": "n8n goes the furthest: the assistant builds, fixes and publishes a workflow. Make lets it edit scenarios on a paid plan. Zapier keeps its building tools in early access. In every case, review before you turn it on.",
+            "fr": "n8n va le plus loin : l'assistant construit, corrige et publie un workflow. Make laisse modifier les scénarios avec une offre payante. Zapier garde ses outils de construction en accès anticipé. Dans tous les cas, relis avant d'activer."
+          }
+        },
+        {
+          "question": {
+            "en": "Can the assistant send an email without asking me?",
+            "fr": "Est-ce que l'assistant peut envoyer un e-mail sans me demander ?"
+          },
+          "answer": {
+            "en": "Yes, if you open an action or a workflow that sends. With Zapier, do not open the sending action at first. With Make and n8n, keep aside the automations that write to your clients.",
+            "fr": "Oui, si tu lui ouvres une action ou un workflow qui envoie. Avec Zapier, n'ouvre pas l'action d'envoi au début. Avec Make et n8n, garde de côté les automatisations qui écrivent à tes clients."
+          }
+        }
+      ]
+    },
+    {
+      "id": "emailing-ai-assistant",
+      "slug": {
+        "en": "email-marketing-ai-assistant",
+        "fr": "mailchimp-brevo-mailerlite-assistant-ia"
+      },
+      "title": {
+        "en": "Mailchimp, Brevo or MailerLite with Claude or ChatGPT",
+        "fr": "Mailchimp, Brevo ou MailerLite avec Claude ou ChatGPT"
+      },
+      "description": {
+        "en": "Newsletters and AI assistants: what Claude or ChatGPT can read, prepare or schedule in Mailchimp, Brevo and MailerLite, and what goes out without you.",
+        "fr": "Newsletter et assistant IA : ce que Claude ou ChatGPT peut lire, préparer ou programmer dans Mailchimp, Brevo et MailerLite, et ce qui part sans toi."
+      },
+      "h1": {
+        "en": "Mailchimp, Brevo or MailerLite: which one should you link to your AI assistant?",
+        "fr": "Mailchimp, Brevo ou MailerLite : lequel brancher à ton assistant IA ?"
+      },
+      "intro": {
+        "en": "All three have an official access. Your assistant can read your results, sort your contacts and prepare the next newsletter. The difference comes down to one question: what stops it from writing to your whole list? Mailchimp has its own brakes. With MailerLite, some of the brakes are set in your assistant. With Brevo, it is up to you to open as little as possible.",
+        "fr": "Les trois ont un accès officiel. Ton assistant peut lire tes résultats, ranger tes contacts et préparer la prochaine newsletter. La différence tient à une question : qu'est-ce qui l'empêche d'écrire à toute ta liste ? Mailchimp a prévu ses propres freins. Chez MailerLite, une partie des freins se règle dans ton assistant. Chez Brevo, c'est à toi d'ouvrir le moins possible."
+      },
+      "audience": {
+        "en": "for preparing your newsletter with an AI assistant",
+        "fr": "pour préparer ta newsletter avec un assistant IA"
+      },
+      "tools": [
+        "mailchimp",
+        "brevo",
+        "mailerlite"
+      ],
+      "angle": {
+        "en": "Stay where you are: moving a contact list takes more effort than the assistant saves. If you are choosing now and sending by mistake worries you, Mailchimp is the most careful of the three on paper. If you also write by SMS or WhatsApp, look at Brevo. If you want to build automatic email series by chatting, MailerLite goes the furthest.",
+        "fr": "Reste chez toi : déménager une liste de contacts coûte plus d'efforts que l'assistant n'en épargne. Si tu choisis maintenant et que l'envoi par erreur t'inquiète, Mailchimp est le plus prudent des trois sur le papier. Si tu écris aussi par SMS ou WhatsApp, regarde Brevo. Si tu veux construire des séries d'e-mails automatiques en discutant, MailerLite va le plus loin."
+      },
+      "ai": {
+        "title": {
+          "en": "What the assistant can do in each tool",
+          "fr": "Ce que l'assistant peut faire dans chaque outil"
+        },
+        "intro": {
+          "en": "Read on each vendor's official pages. A sent email cannot be recalled: always ask for a draft, then a test in your own inbox. Think of your readers too, since the assistant sees their addresses.",
+          "fr": "Relevé sur les pages officielles de chaque éditeur. Un e-mail parti ne se rappelle pas : demande toujours un brouillon, puis un test dans ta propre boîte. Pense aussi à tes lecteurs, car l'assistant voit leurs adresses."
+        },
+        "none": {
+          "en": "No official access found.",
+          "fr": "Aucun accès officiel relevé."
+        },
+        "notes": {
+          "mailchimp": {
+            "en": "Read only at first. Writing and sending are turned on separately. Every change shows a preview and waits for your approval. It schedules a campaign, but cannot send it right away. In Claude, Mailchimp offers a different connector, focused on creating campaigns.",
+            "fr": "Lecture seule au départ. Écrire et envoyer s'activent à part. Chaque changement montre un aperçu et attend ton accord. Il programme une campagne, sans pouvoir l'envoyer tout de suite. Dans Claude, Mailchimp propose un autre connecteur, tourné vers la création de campagnes."
+          },
+          "brevo": {
+            "en": "Reading and writing on contacts, campaigns, templates and sales tracking. It can create and send SMS and WhatsApp campaigns. A direct connection with a key opens the whole account: prefer signing in with your Brevo account.",
+            "fr": "Lecture et écriture sur les contacts, les campagnes, les modèles et le suivi commercial. Il peut créer et envoyer des campagnes SMS et WhatsApp. Une connexion directe par clé ouvre tout le compte : préfère la connexion avec ton compte Brevo."
+          },
+          "mailerlite": {
+            "en": "Reading and writing, free plan included. It schedules or cancels a campaign, and builds an automatic series that stays off at first. It can also delete subscribers. You block sensitive actions in your assistant's settings.",
+            "fr": "Lecture et écriture, offre gratuite comprise. Il programme ou annule une campagne, et construit une série automatique qui reste éteinte au départ. Il peut aussi supprimer des abonnés. Tu bloques les actions sensibles dans les réglages de ton assistant."
+          }
+        }
+      },
+      "compare": true,
+      "faqs": [
+        {
+          "question": {
+            "en": "Can the assistant send my newsletter by itself?",
+            "fr": "L'assistant peut-il envoyer ma newsletter tout seul ?"
+          },
+          "answer": {
+            "en": "With Mailchimp, it can only schedule it, once you agree. MailerLite also lets it schedule a campaign: block that action in your assistant's settings if you want to be the only one who sends. With Brevo, it can send SMS and WhatsApp campaigns. For email, its documentation mentions creating and managing campaigns, without spelling out sending.",
+            "fr": "Avec Mailchimp, il peut seulement la programmer, après ton accord. MailerLite lui permet aussi de programmer une campagne : bloque cette action dans les réglages de ton assistant si tu veux rester seul à envoyer. Avec Brevo, il peut envoyer des campagnes SMS et WhatsApp. Pour les e-mails, sa documentation parle de créer et gérer des campagnes, sans préciser l'envoi."
+          }
+        },
+        {
+          "question": {
+            "en": "Does it work with the free plan?",
+            "fr": "Est-ce que ça marche avec l'offre gratuite ?"
+          },
+          "answer": {
+            "en": "Yes for Mailchimp and MailerLite, which announce it for all their accounts. Brevo names no required plan in its documentation. On the assistant side, MailerLite says that Claude and ChatGPT also work in their free versions.",
+            "fr": "Oui pour Mailchimp et MailerLite, qui l'annoncent pour tous leurs comptes. Brevo ne cite aucune offre exigée dans sa documentation. Côté assistant, MailerLite indique que Claude et ChatGPT marchent aussi en version gratuite."
+          }
+        },
+        {
+          "question": {
+            "en": "How do I cut access?",
+            "fr": "Comment couper l'accès ?"
+          },
+          "answer": {
+            "en": "In Mailchimp, open Integrations and disconnect the assistant. In MailerLite, open Integrations, then “AI tools, MCP”, and click “Disconnect”. In Brevo, delete the key if you created one, and remove Brevo in your assistant's settings.",
+            "fr": "Chez Mailchimp, ouvre Intégrations et déconnecte l'assistant. Chez MailerLite, ouvre Integrations, puis « AI tools, MCP », et clique « Disconnect ». Chez Brevo, supprime la clé si tu en as créé une, et retire Brevo dans les réglages de ton assistant."
+          }
+        }
+      ]
     }
   ]
 }

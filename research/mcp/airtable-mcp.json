@@ -688,5 +688,9 @@
       "fr": "L'assistant crée au plus 10 enregistrements par demande.",
       "en": "The assistant creates at most 10 records per request."
     }
+  ],
+  "skills": [
+    "airtable-marketing-ops",
+    "airtable-sales-ops"
   ]
 }
