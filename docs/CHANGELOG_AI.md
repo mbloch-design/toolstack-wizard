@@ -1,3 +1,9 @@
+## 2026-12-26 · Référencement · Septième lot et guide facturation (branche `claude/agents-lot-2`, non poussée)
+
+- 6 fiches MCP : PayPal, Linear, Jotform, monday.com, Zoom, GitHub. 2 fiches outil : Synthesia et Manus. Sources officielles lues le 26/12/2026, aucun essai des produits.
+- Le guide `/fr/guide/logiciel-facturation-assistant-ia` et sa version anglaise s'ouvrent à l'international : Stripe et PayPal passent en tête, les six logiciels français restent.
+- Limites des relevés : prix de Synthesia et de Manus en dollars, montants en euros estimés ; la page de confidentialité de Manus ne se lit pas automatiquement, la fiche invite à la lire.
+
 ## 2026-12-26 · Référencement · Les fiches outil mènent à leur fiche MCP (branche `claude/agents-lot-2`, non poussée)
 
 - 26 outils avaient une fiche MCP sans que leur fiche outil y mène. Leur bloc `facts.agent` est ajouté dans `research/bundle-editorial/`, avec les faits déjà sourcés de la fiche MCP.

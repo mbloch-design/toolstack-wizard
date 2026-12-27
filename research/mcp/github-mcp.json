@@ -1,0 +1,340 @@
+{
+  "slug": "github-mcp",
+  "name": "GitHub MCP",
+  "publisher": "GitHub",
+  "official": true,
+  "host_tool": "github",
+  "category": "project-management",
+  "summary": {
+    "fr": "Le serveur officiel de GitHub laisse ton assistant lire du code, ouvrir des tickets et préparer des pull requests. Toutes les offres y ont droit. Il vise surtout les éditeurs de code et Claude Code.",
+    "en": "GitHub's official server lets your assistant read code, open issues and prepare pull requests. Every plan can use it. It is mainly aimed at code editors and Claude Code."
+  },
+  "card": {
+    "fr": "Ton projet GitHub, expliqué en clair.",
+    "en": "Your GitHub project, in plain words."
+  },
+  "meta_description": {
+    "fr": "GitHub dans Claude Code, Cursor ou VS Code : comprendre un projet, ouvrir un ticket, suivre une erreur. Et comment rester en lecture seule au début.",
+    "en": "GitHub in Claude Code, Cursor or VS Code: understand a project, open an issue, follow an error. And how to stay in read-only mode when you start."
+  },
+  "examples": [
+    {
+      "fr": "Explique ce que fait ce projet.",
+      "en": "Explain what this project does."
+    },
+    {
+      "fr": "Quels tickets sont ouverts ?",
+      "en": "Which issues are open?"
+    },
+    {
+      "fr": "Pourquoi la dernière mise en ligne a échoué ?",
+      "en": "Why did the last deployment fail?"
+    }
+  ],
+  "for": {
+    "fr": "Tu codes un peu, ou tu suis le travail d'un développeur.",
+    "en": "You code a little, or you follow a developer's work."
+  },
+  "not_for": {
+    "fr": "Tu n'utilises ni éditeur de code ni terminal.",
+    "en": "You use neither a code editor nor a terminal."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "La lecture seule existe",
+        "en": "Read-only exists"
+      },
+      "icon": "read",
+      "fr": "Un réglage retire tous les outils qui modifient. Commence par là sur un projet client.",
+      "en": "One setting removes every tool that makes changes. Start there on a client project."
+    },
+    {
+      "title": {
+        "fr": "Une clé bien limitée",
+        "en": "A well-limited key"
+      },
+      "icon": "limit",
+      "fr": "Si tu utilises une clé personnelle, coche seulement les droits utiles et les projets concernés.",
+      "en": "If you use a personal key, tick only the rights you need and the projects concerned."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Toutes les offres de GitHub, gratuite comprise.",
+      "en": "Every GitHub plan, free included."
+    },
+    "advanced": {
+      "fr": "Certains outils suivent la fonction d'origine : ceux de l'agent Copilot demandent une licence Copilot payante.",
+      "en": "Some tools follow the original feature: those for the Copilot agent require a paid Copilot licence."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Liste mes projets récents.",
+        "en": "List my recent repositories."
+      },
+      {
+        "fr": "Résume les tickets ouverts de ce projet.",
+        "en": "Sum up this repository's open issues."
+      },
+      {
+        "fr": "Montre ce qui a changé cette semaine.",
+        "en": "Show what changed this week."
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Ouvre un ticket « Test ToolTrim » dans un projet d'essai.",
+        "en": "Open a “ToolTrim test” issue in a trial repository."
+      },
+      "check": {
+        "fr": "Il apparaît dans l'onglet Issues. Ferme-le ensuite.",
+        "en": "It appears in the Issues tab. Close it afterwards."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Claude sur ordinateur refuse l'adresse en ligne ? GitHub indique que cette connexion n'y est pas encore possible. Passe par Claude Code.",
+      "en": "Claude on desktop refuses the online address? GitHub says this connection is not possible there yet. Use Claude Code instead."
+    },
+    {
+      "fr": "Un projet d'entreprise est invisible ? Son administrateur doit autoriser les serveurs MCP.",
+      "en": "A company repository is invisible? Its administrator must allow MCP servers."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://api.githubcopilot.com/mcp/. Connexion par OAuth ou par jeton, selon l'assistant.",
+      "en": "Server address: https://api.githubcopilot.com/mcp/. Sign-in by OAuth or with a token, depending on the assistant."
+    },
+    {
+      "fr": "Une version à installer sur l'ordinateur existe. Elle passe en général par Docker.",
+      "en": "A version to install on your computer exists. It usually runs through Docker."
+    },
+    {
+      "fr": "Le mode Lockdown limite ce que l'assistant lit dans les projets publics.",
+      "en": "Lockdown mode limits what the assistant reads in public repositories."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth",
+    "key"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire le code, les tickets, les pull requests et les résultats d'Actions",
+      "en": "Read code, issues, pull requests and Actions results"
+    },
+    {
+      "kind": "write",
+      "fr": "Ouvrir un ticket, créer une branche, modifier un fichier, préparer une pull request",
+      "en": "Open an issue, create a branch, edit a file, prepare a pull request"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "expliquer un projet",
+        "en": "explain a project"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "ouvrir un ticket",
+        "en": "open an issue"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "plugin"
+    },
+    {
+      "assistant": "copilot",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "scoped_keys",
+    "admin_controls"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude Code, installe le plugin GitHub depuis la place de marché de Claude, puis connecte ton compte.",
+        "en": "In Claude Code, install the GitHub plugin from Claude's marketplace, then connect your account."
+      }
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://api.githubcopilot.com/mcp/"
+    }
+  ],
+  "clients": [
+    "claude-code",
+    "vscode",
+    "cursor",
+    "Codex",
+    "Windsurf",
+    "Zed",
+    "JetBrains",
+    "Xcode"
+  ],
+  "docs_url": "https://github.com/github/github-mcp-server",
+  "sources": [
+    {
+      "label": "GitHub — dépôt du serveur MCP",
+      "url": "https://github.com/github/github-mcp-server"
+    },
+    {
+      "label": "GitHub Docs — installer le serveur MCP",
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server"
+    },
+    {
+      "label": "GitHub — installation dans Claude",
+      "url": "https://github.com/github/github-mcp-server/blob/main/docs/installation-guides/install-claude.md"
+    },
+    {
+      "label": "GitHub — serveur en ligne",
+      "url": "https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md"
+    },
+    {
+      "label": "Claude — plugin GitHub",
+      "url": "https://claude.com/marketplace/plugins/github"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tu codes avec un assistant ? Branche GitHub, en lecture seule d'abord. Sinon, demande un résumé à ton développeur.",
+      "en": "Do you code with an assistant? Plug in GitHub, read-only first. If not, ask your developer for a summary.",
+      "source": "https://github.com/github/github-mcp-server"
+    },
+    "intro": {
+      "fr": "Un client t'envoie le lien de son projet GitHub. Trois cents fichiers, aucun mode d'emploi. Ici, tu demandes par où commencer. Le connecteur, c'est le lien entre ton assistant et GitHub. Il lit tout, même les commentaires que personne n'assume.",
+      "en": "A client sends you the link to their GitHub project. Three hundred files, no manual. Here, you ask where to start. The connector is the link between your assistant and GitHub. It reads everything, even the comments nobody owns up to."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Le projet repris",
+          "en": "The project you inherit"
+        },
+        "ask": {
+          "fr": "Explique ce projet simplement : à quoi il sert, comment le lancer, ce qui semble cassé.",
+          "en": "Explain this project simply: what it does, how to run it, what looks broken."
+        },
+        "gain": {
+          "fr": "Tu chiffres la reprise avec des faits.",
+          "en": "You quote the job based on facts."
+        },
+        "source": "https://claude.com/marketplace/plugins/github",
+        "icon": "search"
+      },
+      {
+        "title": {
+          "fr": "Le site ne se met plus en ligne",
+          "en": "The site no longer deploys"
+        },
+        "ask": {
+          "fr": "Regarde la dernière exécution en échec et dis-moi la cause la plus probable.",
+          "en": "Look at the last failed run and tell me the most likely cause."
+        },
+        "gain": {
+          "fr": "Tu sais quoi corriger, ou qui appeler.",
+          "en": "You know what to fix, or who to call."
+        },
+        "source": "https://claude.com/marketplace/plugins/github",
+        "icon": "web"
+      },
+      {
+        "title": {
+          "fr": "Les retours du client",
+          "en": "The client's feedback"
+        },
+        "ask": {
+          "fr": "Transforme ces retours en tickets séparés. Montre la liste avant de les ouvrir.",
+          "en": "Turn this feedback into separate issues. Show the list before opening them."
+        },
+        "gain": {
+          "fr": "Chaque retour a son suivi.",
+          "en": "Each piece of feedback is tracked."
+        },
+        "source": "https://claude.com/marketplace/plugins/github",
+        "icon": "feedback"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Ouvre peu d'outils",
+          "en": "Open few tools"
+        },
+        "source": "https://github.com/github/github-mcp-server",
+        "icon": "settings",
+        "fr": "Le serveur range ses outils par groupes. Garde ceux des tickets et du code pour commencer.",
+        "en": "The server sorts its tools into groups. Keep the ones for issues and code to begin with."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Un message piégé dans un ticket ?",
+          "en": "A trap hidden in an issue?"
+        },
+        "fr": "N'importe qui peut écrire dans un projet public, y compris des consignes destinées à ton assistant.",
+        "en": "Anyone can write in a public repository, including instructions aimed at your assistant.",
+        "workaround": {
+          "fr": "Active le mode Lockdown et relis chaque action proposée.",
+          "en": "Turn on Lockdown mode and check every suggested action."
+        },
+        "source": "https://github.com/github/github-mcp-server",
+        "community": false,
+        "icon": "blocked"
+      },
+      {
+        "title": {
+          "fr": "Une clé copiée dans un fichier ?",
+          "en": "A key pasted into a file?"
+        },
+        "fr": "Une clé visible donne accès à tes projets.",
+        "en": "A visible key gives access to your projects.",
+        "workaround": {
+          "fr": "Préfère la connexion par compte. Sinon, garde la clé hors du projet partagé.",
+          "en": "Prefer signing in with your account. Otherwise, keep the key out of the shared project."
+        },
+        "source": "https://github.com/github/github-mcp-server",
+        "community": false,
+        "icon": "key"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GitHub — dépôt du serveur MCP",
+        "url": "https://github.com/github/github-mcp-server"
+      },
+      {
+        "label": "Claude — plugin GitHub",
+        "url": "https://claude.com/marketplace/plugins/github"
+      }
+    ]
+  }
+}

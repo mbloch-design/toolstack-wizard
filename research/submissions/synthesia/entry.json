@@ -1,0 +1,409 @@
+{
+  "id": "synthesia",
+  "slug": "synthesia",
+  "name": "Synthesia",
+  "category": "ai-general",
+  "shortDescription": "Tu écris un texte, un présentateur virtuel le dit face caméra, dans plus de 140 langues.",
+  "shortDescriptionEn": "You write a script and a virtual presenter says it to camera, in more than 140 languages.",
+  "description": "Synthesia crée une vidéo à partir d'un texte, d'un document ou d'un PowerPoint. Un avatar parle à ta place. C'est pratique pour un tutoriel, une formation ou une vidéo d'accueil. Tu corriges une phrase sans rien refilmer. L'offre gratuite garde le logo Synthesia et ne permet pas de télécharger.",
+  "longDescription": "Tu as raté la prise douze fois, et le voisin perce un mur. Synthesia retire la caméra du problème. Tu écris le texte, tu choisis un présentateur et la vidéo se fabrique. Pour changer un prix ou un nom, tu modifies la phrase.\n\nL'outil brille sur les contenus qui expliquent : mode d'emploi, formation, accueil d'un client. La traduction garde la même mise en scène d'une langue à l'autre. Fais relire chaque version par quelqu'un qui la parle.\n\nUn avatar reste un avatar. Pour une vidéo de vente personnelle ou un portrait de marque, ton vrai visage crée plus de confiance. Dis aussi clairement que le présentateur est virtuel.\n\nDepuis peu, Synthesia se pilote dans ChatGPT et Claude. Tu décris la vidéo dans la discussion et tu récupères un lien. Les mêmes crédits s'appliquent. Regarde ton solde : ceux de ton offre ne passent pas à la période suivante.",
+  "longDescriptionEn": "You missed the take twelve times, and the neighbour is drilling a wall. Synthesia takes the camera out of the problem. You write the script, pick a presenter, and the video gets made. To change a price or a name, you edit the sentence.\n\nThe tool shines on content that explains: how-to guides, training, client onboarding. Translation keeps the same staging from one language to the next. Have each version checked by someone who speaks it.\n\nAn avatar is still an avatar. For a personal sales video or a brand portrait, your real face builds more trust. Also say clearly that the presenter is virtual.\n\nSynthesia can now be run from ChatGPT and Claude. You describe the video in the chat and get a link back. The same credits apply. Watch your balance: your plan's credits do not carry over to the next period.",
+  "pricing": {
+    "free": "Version gratuite : 500 crédits par mois, 9 avatars, avec le logo Synthesia.",
+    "paid": "Starter : 14 $/mois ; Pro : 59 $/mois ; Team : 79 $/mois par personne. Facturé à l'année."
+  },
+  "pricingEn": {
+    "free": "Free version: 500 credits per month, 9 avatars, with the Synthesia logo.",
+    "paid": "Starter: $14/month; Pro: $59/month; Team: $79/month per person. Billed yearly."
+  },
+  "defaultMonthlyPrice": 12.03,
+  "compareMonthlyPrice": 12.03,
+  "pricing_v5": {
+    "compare_price_monthly_eur": 12.03,
+    "compare_plan_name": "Starter",
+    "compare_plan_kind": "individual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://www.synthesia.io/pricing",
+    "source_domain": "synthesia.io",
+    "location_sensitive": false,
+    "usage_sensitive": true,
+    "cautions": [
+      "Prix facturé à l'année. Au mois, Starter passe à 19 $.",
+      "La page lue affiche des dollars. Le montant en euros est une estimation.",
+      "Une promotion s'affiche jusqu'au 11 janvier 2027. Elle ne porte que sur la première période.",
+      "Les vidéos, les traductions et les sondages puisent dans les mêmes crédits."
+    ],
+    "plans": [
+      {
+        "planKey": "basic",
+        "detailsSourceUrl": "https://www.synthesia.io/pricing",
+        "pricingUnit": "account",
+        "isFree": true,
+        "isComparePlan": false,
+        "nativeAmount": 0,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Basic",
+        "summary": "Pour voir si un présentateur virtuel te convient.",
+        "featureHighlights": [
+          "500 crédits par mois",
+          "9 avatars",
+          "Logo Synthesia sur les vidéos"
+        ]
+      },
+      {
+        "planKey": "starter",
+        "detailsSourceUrl": "https://www.synthesia.io/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 14,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Starter",
+        "summary": "Pour livrer quelques vidéos sans logo.",
+        "featureHighlights": [
+          "15 000 crédits par an",
+          "Plus de 125 avatars",
+          "Téléchargement sans logo"
+        ]
+      },
+      {
+        "planKey": "pro",
+        "detailsSourceUrl": "https://www.synthesia.io/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 59,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Pro",
+        "summary": "Pour produire des vidéos chaque semaine.",
+        "featureHighlights": [
+          "72 000 crédits par an",
+          "5 avatars personnels",
+          "Vidéos interactives et polices à toi"
+        ]
+      },
+      {
+        "planKey": "team",
+        "detailsSourceUrl": "https://www.synthesia.io/pricing",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 79,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Team",
+        "summary": "Pour une petite équipe qui crée ensemble.",
+        "featureHighlights": [
+          "Jusqu'à 5 créateurs",
+          "Invités illimités",
+          "Crédits partagés"
+        ]
+      }
+    ],
+    "cautionsEn": [
+      "Price billed yearly. Paying monthly, Starter costs $19.",
+      "The page we read shows dollars. The euro amount is an estimate.",
+      "A promotion is displayed until January 11, 2027. It only covers the first billing period.",
+      "Videos, translations and surveys all draw on the same credits."
+    ]
+  },
+  "pricing_v5En": {
+    "compare_price_monthly_eur": 12.03,
+    "compare_plan_name": "Starter",
+    "compare_plan_kind": "individual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://www.synthesia.io/pricing",
+    "source_domain": "synthesia.io",
+    "location_sensitive": false,
+    "usage_sensitive": true,
+    "cautions": [
+      "Price billed yearly. Paying monthly, Starter costs $19.",
+      "The page we read shows dollars. The euro amount is an estimate.",
+      "A promotion is displayed until January 11, 2027. It only covers the first billing period.",
+      "Videos, translations and surveys all draw on the same credits."
+    ],
+    "plans": [
+      {
+        "planKey": "basic",
+        "detailsSourceUrl": "https://www.synthesia.io/pricing",
+        "pricingUnit": "account",
+        "isFree": true,
+        "isComparePlan": false,
+        "nativeAmount": 0,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Basic",
+        "summary": "To see whether a virtual presenter suits you.",
+        "featureHighlights": [
+          "500 credits per month",
+          "9 avatars",
+          "Synthesia logo on videos"
+        ]
+      },
+      {
+        "planKey": "starter",
+        "detailsSourceUrl": "https://www.synthesia.io/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 14,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Starter",
+        "summary": "For delivering a few videos without the logo.",
+        "featureHighlights": [
+          "15,000 credits per year",
+          "125+ avatars",
+          "Downloads without the logo"
+        ]
+      },
+      {
+        "planKey": "pro",
+        "detailsSourceUrl": "https://www.synthesia.io/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 59,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Pro",
+        "summary": "For producing videos every week.",
+        "featureHighlights": [
+          "72,000 credits per year",
+          "5 personal avatars",
+          "Interactive videos and your own fonts"
+        ]
+      },
+      {
+        "planKey": "team",
+        "detailsSourceUrl": "https://www.synthesia.io/pricing",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 79,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "annual_prepaid",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Team",
+        "summary": "For a small team creating together.",
+        "featureHighlights": [
+          "Up to 5 editors",
+          "Unlimited guests",
+          "Shared credits"
+        ]
+      }
+    ]
+  },
+  "websiteUrl": "https://www.synthesia.io/",
+  "affiliateLink": "",
+  "logo": "https://cdn.prod.website-files.com/65e89895c5a4b8d764c0d710/6618fd69d436784c0bba5e9e_webclip.png",
+  "ogImageUrl": "https://cdn.prod.website-files.com/65e89895c5a4b8d764c0d710/6a69f92081e7150b43394a9f_OG-Image-EN.jpg",
+  "pros": [
+    "Corriger une phrase suffit, sans refilmer.",
+    "Plus de 140 langues et voix.",
+    "Part d'un texte, d'un document ou d'un PowerPoint.",
+    "Se pilote aussi dans ChatGPT et Claude."
+  ],
+  "prosEn": [
+    "Fixing a sentence is enough, with no reshoot.",
+    "More than 140 languages and voices.",
+    "Starts from a script, a document or a PowerPoint.",
+    "Can also be run from ChatGPT and Claude."
+  ],
+  "cons": [
+    "Le logo reste sur les vidéos gratuites.",
+    "Télécharger la vidéo demande une offre payante.",
+    "Les crédits de l'offre ne se reportent pas.",
+    "Un avatar convainc moins qu'un vrai visage."
+  ],
+  "consEn": [
+    "The logo stays on free videos.",
+    "Downloading the video requires a paid plan.",
+    "Plan credits do not carry over.",
+    "An avatar is less convincing than a real face."
+  ],
+  "useCases": [
+    "Expliquer à un client comment utiliser son site.",
+    "Traduire une formation en plusieurs langues.",
+    "Mettre à jour un tutoriel sans refilmer."
+  ],
+  "useCasesEn": [
+    "Show a client how to use their website.",
+    "Translate a course into several languages.",
+    "Update a tutorial without filming again."
+  ],
+  "relevantFor": [
+    "Formateurs et créateurs de cours",
+    "Freelances qui livrent des modes d'emploi",
+    "Petites équipes avec des clients dans plusieurs pays"
+  ],
+  "relevantForEn": [
+    "Trainers and course creators",
+    "Freelancers who deliver how-to guides",
+    "Small teams with clients in several countries"
+  ],
+  "verdict": {
+    "keepIf": [
+      "Tu refais les mêmes explications en vidéo.",
+      "Tu livres dans plusieurs langues."
+    ],
+    "avoidIf": [
+      "Ta vidéo doit créer un lien personnel.",
+      "Tu veux des images de cinéma : regarde plutôt Runway."
+    ],
+    "threshold": "Fais une vraie vidéo courte en gratuit et montre-la à un client. Prends Starter seulement si l'avatar ne le gêne pas."
+  },
+  "verdictEn": {
+    "keepIf": [
+      "You keep recording the same explanations.",
+      "You deliver in several languages."
+    ],
+    "avoidIf": [
+      "Your video has to build a personal bond.",
+      "You want cinematic footage: look at Runway instead."
+    ],
+    "threshold": "Make one real short video for free and show it to a client. Take Starter only if the avatar does not bother them."
+  },
+  "alternatives": [
+    "heygen",
+    "runway"
+  ],
+  "soloRelevance": "medium",
+  "teamRelevance": "high",
+  "tool_type": "ia",
+  "substitutable": true,
+  "verticals": [
+    "createur-contenu",
+    "consultant-b2b"
+  ],
+  "functional_needs": [
+    "video-generation",
+    "video-editing",
+    "ai-assistant"
+  ],
+  "prescription_quality": "question",
+  "prescription_output": null,
+  "prescription_block_reasons": [],
+  "prescription_context_questions": [],
+  "substitution_cluster_v2": "ai-avatar-video",
+  "decision_policy_v3": {
+    "auto_cancel_allowed": false,
+    "auto_replace_allowed": false,
+    "auto_downgrade_allowed": true,
+    "requires_context_questions": true,
+    "never_auto_cancel_reason": null,
+    "default_decision_lane": "review_then_prescribe"
+  },
+  "toolTrimRating": {
+    "valeurAjoutee": 4,
+    "simplicite": 4,
+    "utilisation": 4,
+    "puissance": 4,
+    "reversibilite": 3,
+    "notedOn": "2026-12-26",
+    "lastActivityVerifiedOn": "2026-12-26",
+    "evidence": {
+      "valeurAjoutee": "Vidéos avec présentateur, traduction et modification du texte ; logo en gratuit. Source : synthesia.io/pricing, 26 décembre 2026.",
+      "simplicite": "On écrit un texte et on choisit un avatar. Lecture des pages officielles, sans essai du produit. Source : synthesia.io, 26 décembre 2026.",
+      "utilisation": "Import de documents et de PowerPoint, plus de 140 langues, ChatGPT et Claude. Source : synthesia.io/mcp, 26 décembre 2026.",
+      "puissance": "Avatars personnels, vidéos interactives, sondages et API. Source : synthesia.io/pricing, 26 décembre 2026.",
+      "reversibilite": "Vidéos téléchargeables avec une offre payante ; les avatars restent chez Synthesia. Source : synthesia.io/pricing, 26 décembre 2026."
+    },
+    "evidenceEn": {
+      "valeurAjoutee": "Presenter videos, translation and script edits; logo on the free plan. Source: synthesia.io/pricing, December 26, 2026.",
+      "simplicite": "Write a script and pick an avatar. Based on official pages, not on product use. Source: synthesia.io, December 26, 2026.",
+      "utilisation": "Document and PowerPoint import, 140+ languages, ChatGPT and Claude. Source: synthesia.io/mcp, December 26, 2026.",
+      "puissance": "Personal avatars, interactive videos, surveys and API. Source: synthesia.io/pricing, December 26, 2026.",
+      "reversibilite": "Videos can be downloaded on a paid plan; avatars stay with Synthesia. Source: synthesia.io/pricing, December 26, 2026."
+    }
+  },
+  "tagline": {
+    "fr": "Une vidéo avec présentateur, sans caméra",
+    "en": "A presenter video, without a camera"
+  },
+  "seo": {
+    "metaDescription": "Synthesia : avis, prix et limites des vidéos avec présentateur virtuel. Ce que le gratuit permet, les crédits et les cas où filmer vaut mieux.",
+    "metaDescriptionEn": "Synthesia: review, pricing and limits of videos with a virtual presenter. What the free plan allows, how credits work and when to film instead.",
+    "presentationTitleFr": "Synthesia : une vidéo avec présentateur virtuel",
+    "presentationTitleEn": "Synthesia: videos with a virtual presenter",
+    "idealForFr": "Formateurs, freelances et petites équipes qui expliquent en vidéo.",
+    "idealForEn": "Trainers, freelancers and small teams who explain things on video.",
+    "presentationMetaDescriptionFr": "Comment Synthesia passe d'un texte à une vidéo, ce qui se corrige sans refilmer et quand garder ton vrai visage.",
+    "presentationMetaDescriptionEn": "How Synthesia goes from a script to a video, what you can fix without filming again and when to keep your real face.",
+    "prixTitleFr": "Prix de Synthesia : gratuit, Starter à {price}/mois",
+    "prixTitleEn": "Synthesia pricing: free, Starter at {price}/month",
+    "prixMetaDescriptionFr": "Prix de Synthesia vérifiés le {verified} : version gratuite, Starter à {price}/mois à l'année, Pro et Team. Crédits, avatars et logo.",
+    "prixMetaDescriptionEn": "Synthesia pricing checked on {verified}: free version, Starter at {price}/month billed yearly, Pro and Team. Credits, avatars and logo.",
+    "altTitleFr": "Alternatives à Synthesia : HeyGen et Runway",
+    "altTitleEn": "Synthesia alternatives: HeyGen and Runway",
+    "altMetaDescriptionFr": "Un présentateur virtuel ou des images créées par IA ? HeyGen et Runway comparés à Synthesia selon ta vidéo.",
+    "altMetaDescriptionEn": "A virtual presenter or AI-made footage? HeyGen and Runway compared with Synthesia, depending on your video.",
+    "avisTitleFr": "Avis Synthesia : utile sans caméra ?",
+    "avisTitleEn": "Synthesia review: useful without a camera?",
+    "avisMetaDescriptionFr": "Avis Synthesia, noté {rating} : pratique pour expliquer et traduire, moins pour créer un lien personnel avec un client.",
+    "avisMetaDescriptionEn": "Synthesia review, rated {rating}: handy for explaining and translating, less so for building a personal bond with a client."
+  },
+  "lifecycle": {
+    "status": "active",
+    "note": null,
+    "checkedOn": "2026-12-26"
+  },
+  "research": {
+    "researchedOn": "2026-12-26",
+    "sources": 5
+  }
+}

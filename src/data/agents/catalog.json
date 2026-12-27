@@ -7581,6 +7581,347 @@
       "host_name": "Framer"
     },
     {
+      "slug": "github-mcp",
+      "name": "GitHub MCP",
+      "publisher": "GitHub",
+      "official": true,
+      "host_tool": "github",
+      "category": "project-management",
+      "summary": {
+        "fr": "Le serveur officiel de GitHub laisse ton assistant lire du code, ouvrir des tickets et préparer des pull requests. Toutes les offres y ont droit. Il vise surtout les éditeurs de code et Claude Code.",
+        "en": "GitHub's official server lets your assistant read code, open issues and prepare pull requests. Every plan can use it. It is mainly aimed at code editors and Claude Code."
+      },
+      "card": {
+        "fr": "Ton projet GitHub, expliqué en clair.",
+        "en": "Your GitHub project, in plain words."
+      },
+      "meta_description": {
+        "fr": "GitHub dans Claude Code, Cursor ou VS Code : comprendre un projet, ouvrir un ticket, suivre une erreur. Et comment rester en lecture seule au début.",
+        "en": "GitHub in Claude Code, Cursor or VS Code: understand a project, open an issue, follow an error. And how to stay in read-only mode when you start."
+      },
+      "examples": [
+        {
+          "fr": "Explique ce que fait ce projet.",
+          "en": "Explain what this project does."
+        },
+        {
+          "fr": "Quels tickets sont ouverts ?",
+          "en": "Which issues are open?"
+        },
+        {
+          "fr": "Pourquoi la dernière mise en ligne a échoué ?",
+          "en": "Why did the last deployment fail?"
+        }
+      ],
+      "for": {
+        "fr": "Tu codes un peu, ou tu suis le travail d'un développeur.",
+        "en": "You code a little, or you follow a developer's work."
+      },
+      "not_for": {
+        "fr": "Tu n'utilises ni éditeur de code ni terminal.",
+        "en": "You use neither a code editor nor a terminal."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "La lecture seule existe",
+            "en": "Read-only exists"
+          },
+          "icon": "read",
+          "fr": "Un réglage retire tous les outils qui modifient. Commence par là sur un projet client.",
+          "en": "One setting removes every tool that makes changes. Start there on a client project."
+        },
+        {
+          "title": {
+            "fr": "Une clé bien limitée",
+            "en": "A well-limited key"
+          },
+          "icon": "limit",
+          "fr": "Si tu utilises une clé personnelle, coche seulement les droits utiles et les projets concernés.",
+          "en": "If you use a personal key, tick only the rights you need and the projects concerned."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Toutes les offres de GitHub, gratuite comprise.",
+          "en": "Every GitHub plan, free included."
+        },
+        "advanced": {
+          "fr": "Certains outils suivent la fonction d'origine : ceux de l'agent Copilot demandent une licence Copilot payante.",
+          "en": "Some tools follow the original feature: those for the Copilot agent require a paid Copilot licence."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Liste mes projets récents.",
+            "en": "List my recent repositories."
+          },
+          {
+            "fr": "Résume les tickets ouverts de ce projet.",
+            "en": "Sum up this repository's open issues."
+          },
+          {
+            "fr": "Montre ce qui a changé cette semaine.",
+            "en": "Show what changed this week."
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Ouvre un ticket « Test ToolTrim » dans un projet d'essai.",
+            "en": "Open a “ToolTrim test” issue in a trial repository."
+          },
+          "check": {
+            "fr": "Il apparaît dans l'onglet Issues. Ferme-le ensuite.",
+            "en": "It appears in the Issues tab. Close it afterwards."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Claude sur ordinateur refuse l'adresse en ligne ? GitHub indique que cette connexion n'y est pas encore possible. Passe par Claude Code.",
+          "en": "Claude on desktop refuses the online address? GitHub says this connection is not possible there yet. Use Claude Code instead."
+        },
+        {
+          "fr": "Un projet d'entreprise est invisible ? Son administrateur doit autoriser les serveurs MCP.",
+          "en": "A company repository is invisible? Its administrator must allow MCP servers."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://api.githubcopilot.com/mcp/. Connexion par OAuth ou par jeton, selon l'assistant.",
+          "en": "Server address: https://api.githubcopilot.com/mcp/. Sign-in by OAuth or with a token, depending on the assistant."
+        },
+        {
+          "fr": "Une version à installer sur l'ordinateur existe. Elle passe en général par Docker.",
+          "en": "A version to install on your computer exists. It usually runs through Docker."
+        },
+        {
+          "fr": "Le mode Lockdown limite ce que l'assistant lit dans les projets publics.",
+          "en": "Lockdown mode limits what the assistant reads in public repositories."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth",
+        "key"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire le code, les tickets, les pull requests et les résultats d'Actions",
+          "en": "Read code, issues, pull requests and Actions results"
+        },
+        {
+          "kind": "write",
+          "fr": "Ouvrir un ticket, créer une branche, modifier un fichier, préparer une pull request",
+          "en": "Open an issue, create a branch, edit a file, prepare a pull request"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "expliquer un projet",
+            "en": "explain a project"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "ouvrir un ticket",
+            "en": "open an issue"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "plugin"
+        },
+        {
+          "assistant": "copilot",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "scoped_keys",
+        "admin_controls"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude Code, installe le plugin GitHub depuis la place de marché de Claude, puis connecte ton compte.",
+            "en": "In Claude Code, install the GitHub plugin from Claude's marketplace, then connect your account."
+          }
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://api.githubcopilot.com/mcp/"
+        }
+      ],
+      "clients": [
+        "claude-code",
+        "vscode",
+        "cursor",
+        "Codex",
+        "Windsurf",
+        "Zed",
+        "JetBrains",
+        "Xcode"
+      ],
+      "docs_url": "https://github.com/github/github-mcp-server",
+      "sources": [
+        {
+          "label": "GitHub — dépôt du serveur MCP",
+          "url": "https://github.com/github/github-mcp-server"
+        },
+        {
+          "label": "GitHub Docs — installer le serveur MCP",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server"
+        },
+        {
+          "label": "GitHub — installation dans Claude",
+          "url": "https://github.com/github/github-mcp-server/blob/main/docs/installation-guides/install-claude.md"
+        },
+        {
+          "label": "GitHub — serveur en ligne",
+          "url": "https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md"
+        },
+        {
+          "label": "Claude — plugin GitHub",
+          "url": "https://claude.com/marketplace/plugins/github"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tu codes avec un assistant ? Branche GitHub, en lecture seule d'abord. Sinon, demande un résumé à ton développeur.",
+          "en": "Do you code with an assistant? Plug in GitHub, read-only first. If not, ask your developer for a summary.",
+          "source": "https://github.com/github/github-mcp-server"
+        },
+        "intro": {
+          "fr": "Un client t'envoie le lien de son projet GitHub. Trois cents fichiers, aucun mode d'emploi. Ici, tu demandes par où commencer. Le connecteur, c'est le lien entre ton assistant et GitHub. Il lit tout, même les commentaires que personne n'assume.",
+          "en": "A client sends you the link to their GitHub project. Three hundred files, no manual. Here, you ask where to start. The connector is the link between your assistant and GitHub. It reads everything, even the comments nobody owns up to."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Le projet repris",
+              "en": "The project you inherit"
+            },
+            "ask": {
+              "fr": "Explique ce projet simplement : à quoi il sert, comment le lancer, ce qui semble cassé.",
+              "en": "Explain this project simply: what it does, how to run it, what looks broken."
+            },
+            "gain": {
+              "fr": "Tu chiffres la reprise avec des faits.",
+              "en": "You quote the job based on facts."
+            },
+            "source": "https://claude.com/marketplace/plugins/github",
+            "icon": "search"
+          },
+          {
+            "title": {
+              "fr": "Le site ne se met plus en ligne",
+              "en": "The site no longer deploys"
+            },
+            "ask": {
+              "fr": "Regarde la dernière exécution en échec et dis-moi la cause la plus probable.",
+              "en": "Look at the last failed run and tell me the most likely cause."
+            },
+            "gain": {
+              "fr": "Tu sais quoi corriger, ou qui appeler.",
+              "en": "You know what to fix, or who to call."
+            },
+            "source": "https://claude.com/marketplace/plugins/github",
+            "icon": "web"
+          },
+          {
+            "title": {
+              "fr": "Les retours du client",
+              "en": "The client's feedback"
+            },
+            "ask": {
+              "fr": "Transforme ces retours en tickets séparés. Montre la liste avant de les ouvrir.",
+              "en": "Turn this feedback into separate issues. Show the list before opening them."
+            },
+            "gain": {
+              "fr": "Chaque retour a son suivi.",
+              "en": "Each piece of feedback is tracked."
+            },
+            "source": "https://claude.com/marketplace/plugins/github",
+            "icon": "feedback"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Ouvre peu d'outils",
+              "en": "Open few tools"
+            },
+            "source": "https://github.com/github/github-mcp-server",
+            "icon": "settings",
+            "fr": "Le serveur range ses outils par groupes. Garde ceux des tickets et du code pour commencer.",
+            "en": "The server sorts its tools into groups. Keep the ones for issues and code to begin with."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Un message piégé dans un ticket ?",
+              "en": "A trap hidden in an issue?"
+            },
+            "fr": "N'importe qui peut écrire dans un projet public, y compris des consignes destinées à ton assistant.",
+            "en": "Anyone can write in a public repository, including instructions aimed at your assistant.",
+            "workaround": {
+              "fr": "Active le mode Lockdown et relis chaque action proposée.",
+              "en": "Turn on Lockdown mode and check every suggested action."
+            },
+            "source": "https://github.com/github/github-mcp-server",
+            "community": false,
+            "icon": "blocked"
+          },
+          {
+            "title": {
+              "fr": "Une clé copiée dans un fichier ?",
+              "en": "A key pasted into a file?"
+            },
+            "fr": "Une clé visible donne accès à tes projets.",
+            "en": "A visible key gives access to your projects.",
+            "workaround": {
+              "fr": "Préfère la connexion par compte. Sinon, garde la clé hors du projet partagé.",
+              "en": "Prefer signing in with your account. Otherwise, keep the key out of the shared project."
+            },
+            "source": "https://github.com/github/github-mcp-server",
+            "community": false,
+            "icon": "key"
+          }
+        ],
+        "sources": [
+          {
+            "label": "GitHub — dépôt du serveur MCP",
+            "url": "https://github.com/github/github-mcp-server"
+          },
+          {
+            "label": "Claude — plugin GitHub",
+            "url": "https://claude.com/marketplace/plugins/github"
+          }
+        ]
+      },
+      "host_name": "GitHub"
+    },
+    {
       "slug": "google-analytics-mcp",
       "name": "Google Analytics MCP server",
       "publisher": "Google",
@@ -8951,6 +9292,664 @@
         "hubspot-sales-reporting"
       ],
       "host_name": "HubSpot"
+    },
+    {
+      "slug": "jotform-mcp",
+      "name": "Jotform MCP",
+      "publisher": "Jotform",
+      "official": true,
+      "host_tool": "jotform",
+      "category": "nocode-web",
+      "summary": {
+        "fr": "Le serveur officiel de Jotform laisse ton assistant créer un formulaire, le modifier et lire les réponses. Il marche avec toutes les offres, même gratuite. Les réponses de tes clients passent alors par ton assistant.",
+        "en": "Jotform's official server lets your assistant create a form, edit it and read the responses. It works with every plan, even the free one. Your clients' answers then go through your assistant."
+      },
+      "card": {
+        "fr": "Un formulaire décrit, un formulaire prêt.",
+        "en": "Describe a form, get a form."
+      },
+      "meta_description": {
+        "fr": "Jotform dans Claude ou ChatGPT : créer un formulaire, ajouter un champ, résumer des réponses. Ouvert à toutes les offres, avec un point à surveiller.",
+        "en": "Jotform in Claude or ChatGPT: create a form, add a field, sum up the responses. Open to every plan, with one point about client data to keep in mind."
+      },
+      "examples": [
+        {
+          "fr": "Crée un formulaire de demande de devis.",
+          "en": "Create a quote request form."
+        },
+        {
+          "fr": "Résume les réponses de la semaine.",
+          "en": "Sum up this week's responses."
+        },
+        {
+          "fr": "Ajoute un champ budget à mon formulaire.",
+          "en": "Add a budget field to my form."
+        }
+      ],
+      "for": {
+        "fr": "Tu refais souvent des formulaires de brief, d'avis ou d'inscription.",
+        "en": "You often rebuild brief, feedback or sign-up forms."
+      },
+      "not_for": {
+        "fr": "Ton formulaire recueille des données de santé sans cadre prévu.",
+        "en": "Your form collects health data without the right safeguards."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "La liste des accès",
+            "en": "The access list"
+          },
+          "icon": "cut",
+          "fr": "Dans Jotform, ouvre My Account, puis Connected Apps. Tu y retires un assistant en un clic.",
+          "en": "In Jotform, open My Account, then Connected Apps. You can remove an assistant there in one click."
+        },
+        {
+          "title": {
+            "fr": "Ton compte, tes droits",
+            "en": "Your account, your rights"
+          },
+          "icon": "account",
+          "fr": "L'assistant voit les formulaires que ton compte peut ouvrir, équipe comprise.",
+          "en": "The assistant sees the forms your account can open, team included."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Toutes les offres, gratuite comprise, sans supplément.",
+          "en": "Every plan, free included, at no extra cost."
+        },
+        "advanced": {
+          "fr": "Les limites de ton offre s'appliquent aux formulaires créés et aux réponses reçues.",
+          "en": "Your plan's limits apply to the forms you create and the responses you receive."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Liste mes formulaires.",
+            "en": "List my forms."
+          },
+          {
+            "fr": "Montre les dernières réponses reçues.",
+            "en": "Show the latest responses."
+          },
+          {
+            "fr": "Quels champs contient mon formulaire de contact ?",
+            "en": "Which fields does my contact form contain?"
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée un formulaire « Test ToolTrim » avec un nom et un e-mail.",
+            "en": "Create a “ToolTrim test” form with a name and an email."
+          },
+          "check": {
+            "fr": "Il apparaît dans ta liste. Supprime-le depuis Jotform.",
+            "en": "It appears in your list. Delete it from Jotform."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Un formulaire est introuvable ? Vérifie quel compte Jotform est connecté, surtout si tu en as deux.",
+          "en": "A form cannot be found? Check which Jotform account is connected, especially if you have two."
+        },
+        {
+          "fr": "L'accès est refusé ? Retire Jotform de ton assistant, ajoute-le à nouveau et autorise-le.",
+          "en": "Access is refused? Remove Jotform from your assistant, add it again and authorise it."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.jotform.com. Connexion par OAuth seulement.",
+          "en": "Server address: https://mcp.jotform.com. Sign-in by OAuth only."
+        },
+        {
+          "fr": "Dans une équipe, seul un administrateur peut installer l'application MCP.",
+          "en": "In a team, only an administrator can install the MCP app."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les formulaires et leurs réponses",
+          "en": "Read forms and their responses"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer, copier et modifier un formulaire ; ajouter une réponse",
+          "en": "Create, copy and edit a form; add a response"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "résumer les avis reçus",
+            "en": "sum up the feedback received"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "ajouter une question",
+            "en": "add a question"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "admin_controls"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre Connectors, cherche Jotform et autorise ton compte.",
+            "en": "In Claude, open Connectors, search for Jotform and authorise your account."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Dans ChatGPT, ouvre la liste des applications, cherche Jotform et connecte ton compte.",
+            "en": "In ChatGPT, open the app list, search for Jotform and connect your account."
+          }
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.jotform.com"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "cursor",
+        "Manus"
+      ],
+      "docs_url": "https://www.jotform.com/mcp/",
+      "sources": [
+        {
+          "label": "Jotform — page du serveur MCP",
+          "url": "https://www.jotform.com/mcp/"
+        },
+        {
+          "label": "Claude — connecteur Jotform",
+          "url": "https://claude.com/marketplace/plugins/jotform"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tu refais un formulaire par projet ? Branche Jotform, l'offre gratuite suffit pour essayer. Relis chaque question avant de partager.",
+          "en": "Do you rebuild a form for each project? Plug in Jotform, the free plan is enough to try. Read every question before sharing.",
+          "source": "https://www.jotform.com/mcp/"
+        },
+        "intro": {
+          "fr": "Ton formulaire de brief a vingt questions, et les clients s'arrêtent à la sixième. Ici, tu demandes une version courte, puis tu lis le résumé des réponses. Le connecteur, c'est le lien entre ton assistant et Jotform. Couper les questions inutiles reste un plaisir humain.",
+          "en": "Your brief form has twenty questions, and clients stop at the sixth. Here, you ask for a short version, then read the summary of the answers. The connector is the link between your assistant and Jotform. Cutting useless questions remains a human pleasure."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Le brief d'un nouveau client",
+              "en": "A new client's brief"
+            },
+            "ask": {
+              "fr": "Crée un formulaire de brief pour un site vitrine. Huit questions courtes, une seule obligatoire.",
+              "en": "Create a brief form for a small business site. Eight short questions, only one required."
+            },
+            "gain": {
+              "fr": "Un brief que les clients terminent.",
+              "en": "A brief that clients actually finish."
+            },
+            "source": "https://claude.com/marketplace/plugins/jotform",
+            "icon": "form"
+          },
+          {
+            "title": {
+              "fr": "Les avis de fin de projet",
+              "en": "End-of-project feedback"
+            },
+            "ask": {
+              "fr": "Lis les réponses de mon formulaire d'avis. Donne trois points forts et deux points à corriger.",
+              "en": "Read the responses to my feedback form. Give three strengths and two things to fix."
+            },
+            "gain": {
+              "fr": "Tu sais quoi changer au prochain projet.",
+              "en": "You know what to change on the next project."
+            },
+            "source": "https://claude.com/marketplace/plugins/jotform",
+            "icon": "feedback"
+          },
+          {
+            "title": {
+              "fr": "L'atelier à remplir",
+              "en": "The workshop to fill"
+            },
+            "ask": {
+              "fr": "Combien de personnes sont inscrites à mon atelier, et quelles questions reviennent ?",
+              "en": "How many people signed up for my workshop, and which questions come up?"
+            },
+            "gain": {
+              "fr": "Tu prépares l'atelier avec leurs vraies questions.",
+              "en": "You prepare the workshop with their real questions."
+            },
+            "source": "https://claude.com/marketplace/plugins/jotform",
+            "icon": "social"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Donne le nom exact du formulaire",
+              "en": "Give the exact form name"
+            },
+            "source": "https://www.jotform.com/mcp/",
+            "icon": "title",
+            "fr": "Plusieurs formulaires se ressemblent vite. Le nom exact évite de modifier le mauvais.",
+            "en": "Several forms soon look alike. The exact name avoids editing the wrong one."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Un formulaire en ligne a changé ?",
+              "en": "A live form has changed?"
+            },
+            "fr": "Une modification touche le formulaire que tes clients remplissent déjà.",
+            "en": "An edit affects the form your clients are already filling in.",
+            "workaround": {
+              "fr": "Demande une copie, modifie-la, puis remplace l'ancien lien.",
+              "en": "Ask for a copy, edit it, then replace the old link."
+            },
+            "source": "https://claude.com/marketplace/plugins/jotform",
+            "community": false,
+            "icon": "copy"
+          },
+          {
+            "title": {
+              "fr": "Des données privées dans les réponses ?",
+              "en": "Private data in the responses?"
+            },
+            "fr": "Noms, e-mails et numéros arrivent dans la discussion avec les réponses.",
+            "en": "Names, emails and numbers land in the chat along with the responses.",
+            "workaround": {
+              "fr": "Demande un résumé sans nom ni coordonnées.",
+              "en": "Ask for a summary without names or contact details."
+            },
+            "source": "https://www.jotform.com/mcp/",
+            "community": false,
+            "icon": "rights"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Jotform — page du serveur MCP",
+            "url": "https://www.jotform.com/mcp/"
+          },
+          {
+            "label": "Claude — connecteur Jotform",
+            "url": "https://claude.com/marketplace/plugins/jotform"
+          }
+        ]
+      },
+      "host_name": "Jotform"
+    },
+    {
+      "slug": "linear-mcp",
+      "name": "Linear MCP",
+      "publisher": "Linear",
+      "official": true,
+      "host_tool": "linear",
+      "category": "project-management",
+      "summary": {
+        "fr": "Le serveur officiel de Linear laisse ton assistant chercher, créer et modifier des tickets, des projets et des commentaires. Tu peux choisir un accès en lecture seule. Tu peux aussi le limiter à certaines équipes.",
+        "en": "Linear's official server lets your assistant find, create and update issues, projects and comments. You can choose read-only access. You can also limit it to certain teams."
+      },
+      "card": {
+        "fr": "Tes tickets Linear, triés en discutant.",
+        "en": "Your Linear issues, sorted by chatting."
+      },
+      "meta_description": {
+        "fr": "Linear dans Claude, ChatGPT ou Cursor : créer des tickets, résumer un cycle, noter un blocage. Et comment choisir un accès en lecture seule.",
+        "en": "Linear in Claude, ChatGPT or Cursor: create issues, sum up a cycle, record a blocker. And how to pick read-only access when you first connect it."
+      },
+      "examples": [
+        {
+          "fr": "Quels tickets me sont assignés ?",
+          "en": "Which issues are assigned to me?"
+        },
+        {
+          "fr": "Transforme ces notes en tickets.",
+          "en": "Turn these notes into issues."
+        },
+        {
+          "fr": "Où en est le projet Refonte ?",
+          "en": "Where does the Redesign project stand?"
+        }
+      ],
+      "for": {
+        "fr": "Tu suis des projets de site ou d'application dans Linear.",
+        "en": "You track website or app projects in Linear."
+      },
+      "not_for": {
+        "fr": "Tu gères trois tâches par semaine : une liste simple suffit.",
+        "en": "You handle three tasks a week: a simple list is enough."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "La lecture seule existe",
+            "en": "Read-only exists"
+          },
+          "icon": "read",
+          "fr": "Choisis-la sur l'écran d'accord. L'assistant voit alors les tickets sans pouvoir les changer.",
+          "en": "Pick it on the consent screen. The assistant then sees issues without being able to change them."
+        },
+        {
+          "title": {
+            "fr": "Une équipe à la fois",
+            "en": "One team at a time"
+          },
+          "icon": "limit",
+          "fr": "Tu peux n'ouvrir que certaines équipes. Les données communes à l'espace restent visibles.",
+          "en": "You can open only some teams. Data shared by the whole workspace stays visible."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "La page de Linear ne cite pas d'offre minimale pour se connecter.",
+          "en": "Linear's page names no minimum plan for connecting."
+        },
+        "advanced": {
+          "fr": "La connexion automatique d'une équipe entière demande les offres Business ou Enterprise.",
+          "en": "Connecting a whole team automatically requires the Business or Enterprise plan."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Montre mes tickets ouverts.",
+            "en": "Show my open issues."
+          },
+          {
+            "fr": "Résume le dernier cycle terminé.",
+            "en": "Sum up the last completed cycle."
+          },
+          {
+            "fr": "Quels tickets sont bloqués ?",
+            "en": "Which issues are blocked?"
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée un ticket « Test ToolTrim » dans mon équipe.",
+            "en": "Create a “ToolTrim test” issue in my team."
+          },
+          "check": {
+            "fr": "Il apparaît dans l'équipe choisie. Archive-le depuis Linear.",
+            "en": "It appears in the team you chose. Archive it from Linear."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "La connexion ne répond plus ? Déconnecte Linear dans ton assistant, puis reconnecte-le.",
+          "en": "The connection stopped responding? Disconnect Linear in your assistant, then connect it again."
+        },
+        {
+          "fr": "Une équipe n'apparaît pas ? Reconnecte-toi et coche-la sur l'écran d'accord.",
+          "en": "A team is missing? Sign in again and tick it on the consent screen."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.linear.app/mcp. Connexion par OAuth, ou avec une clé d'API.",
+          "en": "Server address: https://mcp.linear.app/mcp. Sign-in by OAuth, or with an API key."
+        },
+        {
+          "fr": "Pour la lecture seule, une adresse dédiée existe : https://mcp.linear.app/mcp/readonly.",
+          "en": "For read-only, a dedicated address exists: https://mcp.linear.app/mcp/readonly."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth",
+        "key"
+      ],
+      "access": "read_write",
+      "plan": "unknown",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les tickets, projets, cycles, documents et commentaires",
+          "en": "Read issues, projects, cycles, documents and comments"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et modifier un ticket ou un projet ; ajouter un commentaire",
+          "en": "Create and update an issue or a project; add a comment"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "voir les tickets d'un cycle",
+            "en": "see a cycle's issues"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer un ticket depuis des notes",
+            "en": "create an issue from notes"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "scoped_keys",
+        "admin_controls"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre les réglages, puis Connectors. Cherche Linear et connecte ton compte.",
+            "en": "In Claude, open Settings, then Connectors. Search for Linear and connect your account."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Dans ChatGPT, ouvre la liste des plugins, cherche Linear et connecte ton compte.",
+            "en": "In ChatGPT, open the plugin list, search for Linear and connect your account."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude mcp add --transport http linear-server https://mcp.linear.app/mcp"
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.linear.app/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "claude-code",
+        "Codex",
+        "cursor",
+        "vscode",
+        "Windsurf",
+        "Zed",
+        "v0"
+      ],
+      "docs_url": "https://linear.app/docs/mcp",
+      "sources": [
+        {
+          "label": "Linear — documentation du serveur MCP",
+          "url": "https://linear.app/docs/mcp"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tes notes de réunion deviennent des tickets à la main ? Branche Linear. Demande toujours la liste avant la création.",
+          "en": "Do you turn meeting notes into issues by hand? Plug in Linear. Always ask for the list before anything is created.",
+          "source": "https://linear.app/docs/mcp"
+        },
+        "intro": {
+          "fr": "La réunion est finie, et douze « il faudrait » flottent dans tes notes. Ici, ils deviennent des tickets que tu relis. Le connecteur, c'est le lien entre ton assistant et Linear. Il range vite, mais il ne sait pas ce qui est urgent.",
+          "en": "The meeting is over, and twelve “we should” are floating in your notes. Here, they become issues you review. The connector is the link between your assistant and Linear. It files fast, but it does not know what is urgent."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Après la réunion client",
+              "en": "After the client meeting"
+            },
+            "ask": {
+              "fr": "Voici mes notes. Propose des tickets avec un titre clair, puis attends mon accord.",
+              "en": "Here are my notes. Suggest issues with a clear title, then wait for my approval."
+            },
+            "gain": {
+              "fr": "Les demandes du client ont chacune leur ticket.",
+              "en": "Every client request has its own issue."
+            },
+            "source": "https://linear.app/docs/mcp",
+            "icon": "task"
+          },
+          {
+            "title": {
+              "fr": "Le point du lundi",
+              "en": "The Monday check-in"
+            },
+            "ask": {
+              "fr": "Résume ce qui est terminé, en cours et bloqué dans le projet Refonte.",
+              "en": "Sum up what is done, in progress and blocked in the Redesign project."
+            },
+            "gain": {
+              "fr": "Le point est prêt avant le café.",
+              "en": "The update is ready before coffee."
+            },
+            "source": "https://linear.app/docs/mcp",
+            "icon": "week"
+          },
+          {
+            "title": {
+              "fr": "Le bug raconté par e-mail",
+              "en": "The bug reported by email"
+            },
+            "ask": {
+              "fr": "Transforme ce message en ticket : problème, étapes, résultat attendu.",
+              "en": "Turn this message into an issue: problem, steps, expected result."
+            },
+            "gain": {
+              "fr": "Le développeur comprend sans te rappeler.",
+              "en": "The developer understands without calling you back."
+            },
+            "source": "https://linear.app/docs/mcp",
+            "icon": "email"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Montre un bon ticket",
+              "en": "Show a good issue"
+            },
+            "source": "https://linear.app/docs/mcp",
+            "icon": "brief",
+            "fr": "Donne le numéro d'un ticket bien écrit. Demande le même modèle pour les suivants.",
+            "en": "Give the number of a well-written issue. Ask for the same format for the next ones."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Des doublons dans la liste ?",
+              "en": "Duplicates in the list?"
+            },
+            "fr": "L'assistant peut créer un ticket déjà ouvert sous un autre titre.",
+            "en": "The assistant can create an issue that is already open under another title.",
+            "workaround": {
+              "fr": "Demande-lui de chercher les tickets proches avant d'en créer un.",
+              "en": "Ask it to search for similar issues before creating one."
+            },
+            "source": "https://linear.app/docs/mcp",
+            "community": false,
+            "icon": "database"
+          },
+          {
+            "title": {
+              "fr": "Un commentaire sur le mauvais ticket ?",
+              "en": "A comment on the wrong issue?"
+            },
+            "fr": "Des notes vagues peuvent être rattachées au mauvais sujet.",
+            "en": "Vague notes can end up on the wrong topic.",
+            "workaround": {
+              "fr": "Demande la liste des tickets visés avant chaque modification.",
+              "en": "Ask for the list of targeted issues before each change."
+            },
+            "source": "https://linear.app/docs/mcp",
+            "community": false,
+            "icon": "approve"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Linear — documentation du serveur MCP",
+            "url": "https://linear.app/docs/mcp"
+          }
+        ]
+      },
+      "host_name": "Linear"
     },
     {
       "slug": "mailchimp-mcp",
@@ -11599,6 +12598,356 @@
       "host_name": "Miro"
     },
     {
+      "slug": "monday-mcp",
+      "name": "monday MCP",
+      "publisher": "monday.com",
+      "official": true,
+      "host_tool": "monday-com",
+      "category": "project-management",
+      "summary": {
+        "fr": "Le serveur officiel de monday.com laisse ton assistant lire tes tableaux, créer des éléments et changer un statut. Toutes les offres y ont droit. Un administrateur doit d'abord installer l'application monday MCP.",
+        "en": "monday.com's official server lets your assistant read your boards, create items and change a status. Every plan can use it. An administrator must first install the monday MCP app."
+      },
+      "card": {
+        "fr": "Tes tableaux monday, à jour sans cliquer.",
+        "en": "Your monday boards, updated without clicks."
+      },
+      "meta_description": {
+        "fr": "monday.com dans Claude ou ChatGPT : mettre à jour un tableau, repérer un retard, créer des tâches. L'application à installer, et les accès à limiter.",
+        "en": "monday.com in Claude or ChatGPT: update a board, spot a late task, create items. The app you need to install first, and how to limit the access."
+      },
+      "examples": [
+        {
+          "fr": "Quelles tâches sont en retard ?",
+          "en": "Which tasks are late?"
+        },
+        {
+          "fr": "Passe la maquette en « Validé ».",
+          "en": "Set the mockup to “Approved”."
+        },
+        {
+          "fr": "Crée un tableau pour le projet Martin.",
+          "en": "Create a board for the Martin project."
+        }
+      ],
+      "for": {
+        "fr": "Ton client ou ton équipe travaille dans monday.com, et toi aussi.",
+        "en": "Your client or your team works in monday.com, and so do you."
+      },
+      "not_for": {
+        "fr": "Tu travailles seul avec une petite liste de tâches.",
+        "en": "You work alone with a short task list."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Un espace à la fois",
+            "en": "One workspace at a time"
+          },
+          "icon": "limit",
+          "fr": "L'administrateur peut limiter l'accès à certains espaces de travail.",
+          "en": "The administrator can limit access to certain workspaces."
+        },
+        {
+          "title": {
+            "fr": "Tes droits, pas plus",
+            "en": "Your rights, no more"
+          },
+          "icon": "account",
+          "fr": "L'assistant fait seulement ce que ton compte monday.com a le droit de faire.",
+          "en": "The assistant only does what your monday.com account is allowed to do."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Toutes les offres de monday.com, sans supplément.",
+          "en": "Every monday.com plan, at no extra cost."
+        },
+        "advanced": {
+          "fr": "Un administrateur installe l'application monday MCP depuis la boutique de monday.",
+          "en": "An administrator installs the monday MCP app from the monday marketplace."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Liste mes tableaux.",
+            "en": "List my boards."
+          },
+          {
+            "fr": "Montre les éléments en retard.",
+            "en": "Show late items."
+          },
+          {
+            "fr": "Résume les derniers commentaires du projet.",
+            "en": "Sum up the latest updates on the project."
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée un élément « Test ToolTrim » dans un tableau que tu choisis.",
+            "en": "Create a “ToolTrim test” item in a board you pick."
+          },
+          "check": {
+            "fr": "Il apparaît dans le tableau. Archive-le depuis monday.com.",
+            "en": "It appears in the board. Archive it from monday.com."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "La connexion est refusée ? Demande à l'administrateur d'installer l'application monday MCP.",
+          "en": "The connection is refused? Ask the administrator to install the monday MCP app."
+        },
+        {
+          "fr": "Un tableau manque ? Vérifie que son espace de travail est ouvert à l'assistant.",
+          "en": "A board is missing? Check that its workspace is open to the assistant."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.monday.com/mcp. Connexion par OAuth.",
+          "en": "Server address: https://mcp.monday.com/mcp. Sign-in by OAuth."
+        },
+        {
+          "fr": "Une version à installer sur l'ordinateur existe aussi, avec un jeton personnel.",
+          "en": "A version to install on your computer also exists, with a personal token."
+        },
+        {
+          "fr": "Un outil encore en bêta peut lancer n'importe quelle commande de monday.com. Laisse-le coupé.",
+          "en": "A tool still in beta can run any monday.com command. Leave it off."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les tableaux, les éléments, les commentaires et les membres",
+          "en": "Read boards, items, updates and members"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer un tableau ou un élément ; changer un statut, une date, un responsable",
+          "en": "Create a board or an item; change a status, a date, an owner"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer un élément ou une colonne, sans retour possible selon l'éditeur",
+          "en": "Delete an item or a column, permanently according to the publisher"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "voir les tâches en retard",
+            "en": "see late tasks"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "changer un statut",
+            "en": "change a status"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "effacer un élément",
+            "en": "delete an item"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        },
+        {
+          "assistant": "copilot",
+          "how": "connector"
+        }
+      ],
+      "safeguards": [
+        "admin_controls",
+        "scoped_keys"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre l'annuaire des connecteurs, cherche monday.com et connecte ton compte.",
+            "en": "In Claude, open the connector directory, search for monday.com and connect your account."
+          }
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.monday.com/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "cursor",
+        "Microsoft Copilot",
+        "Gemini CLI",
+        "Mistral Vibe"
+      ],
+      "docs_url": "https://monday.com/w/mcp",
+      "sources": [
+        {
+          "label": "monday.com — page du serveur MCP",
+          "url": "https://monday.com/w/mcp"
+        },
+        {
+          "label": "monday.com — dépôt GitHub du serveur",
+          "url": "https://github.com/mondaycom/mcp"
+        },
+        {
+          "label": "Claude — connecteur monday.com",
+          "url": "https://claude.com/marketplace/plugins/monday"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Ton client suit tout dans monday.com ? Branche-le pour lire et mettre à jour. Garde les suppressions pour toi.",
+          "en": "Does your client track everything in monday.com? Plug it in to read and update. Keep deletions for yourself.",
+          "source": "https://monday.com/w/mcp"
+        },
+        "intro": {
+          "fr": "Vingt colonnes, six couleurs, et une question simple : qu'est-ce qui bloque ? Ici, tu la poses. Le connecteur, c'est le lien entre ton assistant et monday.com. Il lit les couleurs mieux que nous, mais il ne sait pas qui est en vacances.",
+          "en": "Twenty columns, six colours and one simple question: what is stuck? Here, you just ask. The connector is the link between your assistant and monday.com. It reads the colours better than we do, but it does not know who is on holiday."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Le point avec le client",
+              "en": "The client check-in"
+            },
+            "ask": {
+              "fr": "Liste les tâches en retard du projet Martin, avec le responsable et la date prévue.",
+              "en": "List the late tasks on the Martin project, with the owner and due date."
+            },
+            "gain": {
+              "fr": "Tu arrives avec la liste, pas avec des excuses.",
+              "en": "You arrive with the list, not with excuses."
+            },
+            "source": "https://claude.com/marketplace/plugins/monday",
+            "icon": "meeting"
+          },
+          {
+            "title": {
+              "fr": "Le nouveau projet",
+              "en": "The new project"
+            },
+            "ask": {
+              "fr": "Crée un tableau pour une refonte de site : quatre étapes et une colonne de validation.",
+              "en": "Create a board for a site redesign: four stages and an approval column."
+            },
+            "gain": {
+              "fr": "Le tableau est prêt, tu ajustes le reste.",
+              "en": "The board is ready, you adjust the rest."
+            },
+            "source": "https://claude.com/marketplace/plugins/monday",
+            "icon": "task"
+          },
+          {
+            "title": {
+              "fr": "Les notes à ranger",
+              "en": "The notes to file"
+            },
+            "ask": {
+              "fr": "Transforme ces notes en éléments du tableau Martin. Montre la liste avant de créer.",
+              "en": "Turn these notes into items on the Martin board. Show the list before creating."
+            },
+            "gain": {
+              "fr": "Les notes deviennent des tâches relues.",
+              "en": "Notes become reviewed tasks."
+            },
+            "source": "https://monday.com/w/mcp",
+            "icon": "doc"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Ouvre un seul espace",
+              "en": "Open one workspace"
+            },
+            "source": "https://monday.com/w/mcp",
+            "icon": "settings",
+            "fr": "Commence par l'espace d'un seul projet. Tu verras vite si l'assistant comprend tes colonnes.",
+            "en": "Start with a single project's workspace. You will soon see whether the assistant understands your columns."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Un statut change et des e-mails partent ?",
+              "en": "A status changes and emails go out?"
+            },
+            "fr": "Une modification peut déclencher tes automatisations, comme un clic de ta main.",
+            "en": "A change can trigger your automations, just as your own click would.",
+            "workaround": {
+              "fr": "Demande la liste des changements avant de les valider.",
+              "en": "Ask for the list of changes before you approve them."
+            },
+            "source": "https://monday.com/w/mcp",
+            "community": false,
+            "icon": "mail"
+          },
+          {
+            "title": {
+              "fr": "Une colonne supprimée par erreur ?",
+              "en": "A column deleted by mistake?"
+            },
+            "fr": "La liste des outils comprend la suppression d'éléments et de colonnes.",
+            "en": "The tool list includes deleting items and columns.",
+            "workaround": {
+              "fr": "Règle ces deux outils sur « demander » dans ton assistant.",
+              "en": "Set those two tools to “ask” in your assistant."
+            },
+            "source": "https://github.com/mondaycom/mcp",
+            "community": false,
+            "icon": "confirm"
+          }
+        ],
+        "sources": [
+          {
+            "label": "monday.com — page du serveur MCP",
+            "url": "https://monday.com/w/mcp"
+          },
+          {
+            "label": "monday.com — dépôt GitHub du serveur",
+            "url": "https://github.com/mondaycom/mcp"
+          },
+          {
+            "label": "Claude — connecteur monday.com",
+            "url": "https://claude.com/marketplace/plugins/monday"
+          }
+        ]
+      },
+      "host_name": "monday.com"
+    },
+    {
       "slug": "n8n-mcp",
       "name": "n8n MCP",
       "publisher": "n8n",
@@ -12849,6 +14198,343 @@
         }
       ],
       "host_name": "Notion"
+    },
+    {
+      "slug": "paypal-mcp",
+      "name": "PayPal MCP",
+      "publisher": "PayPal",
+      "official": true,
+      "host_tool": "paypal",
+      "category": "finance",
+      "summary": {
+        "fr": "Le serveur officiel de PayPal laisse ton assistant créer une facture, l'envoyer et relancer un client. Il lit aussi tes transactions et tes litiges. Il peut rembourser : garde la validation pour toi.",
+        "en": "PayPal's official server lets your assistant create an invoice, send it and chase a client. It also reads your transactions and disputes. It can issue refunds: keep the approval for yourself."
+      },
+      "card": {
+        "fr": "Tes factures PayPal, écrites en une phrase.",
+        "en": "Your PayPal invoices, written in a sentence."
+      },
+      "meta_description": {
+        "fr": "PayPal dans Claude : créer une facture, relancer un client, retrouver un paiement. Ce que l'assistant peut rembourser, et l'espace de test à utiliser.",
+        "en": "PayPal in Claude: create an invoice, chase a client, find a payment. What the assistant is able to refund, and the test space to use before going live."
+      },
+      "examples": [
+        {
+          "fr": "Quelles factures attendent un paiement ?",
+          "en": "Which invoices are waiting for payment?"
+        },
+        {
+          "fr": "Prépare une facture pour Studio Martin.",
+          "en": "Prepare an invoice for Studio Martin."
+        },
+        {
+          "fr": "Ai-je un litige ouvert ?",
+          "en": "Do I have an open dispute?"
+        }
+      ],
+      "for": {
+        "fr": "Tes clients te paient par PayPal, souvent depuis l'étranger.",
+        "en": "Your clients pay you through PayPal, often from abroad."
+      },
+      "not_for": {
+        "fr": "Tu cherches une comptabilité complète : PayPal ne la fait pas.",
+        "en": "You want full bookkeeping: PayPal does not do it."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Ton compte, ton accord",
+            "en": "Your account, your consent"
+          },
+          "icon": "account",
+          "fr": "PayPal ouvre sa page de connexion et te demande d'autoriser l'assistant.",
+          "en": "PayPal opens its login page and asks you to authorise the assistant."
+        },
+        {
+          "title": {
+            "fr": "De vrais mouvements d'argent",
+            "en": "Real money moves"
+          },
+          "icon": "confirm",
+          "fr": "La liste des outils comprend le remboursement et l'acceptation d'un litige. Règle-les sur « demander ».",
+          "en": "The tool list includes refunds and accepting a dispute claim. Set them to “ask”."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "La page de PayPal ne cite pas d'offre particulière pour se connecter.",
+          "en": "PayPal's page names no particular plan for connecting."
+        },
+        "advanced": {
+          "fr": "Le serveur s'adresse aux comptes qui encaissent des paiements.",
+          "en": "The server is meant for accounts that take payments."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Liste mes factures du mois dernier.",
+            "en": "List last month's invoices."
+          },
+          {
+            "fr": "Montre mes dernières transactions.",
+            "en": "Show my latest transactions."
+          },
+          {
+            "fr": "Quels litiges sont encore ouverts ?",
+            "en": "Which disputes are still open?"
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Prépare une facture de test à mon nom, sans l'envoyer.",
+            "en": "Prepare a test invoice in my name, without sending it."
+          },
+          "check": {
+            "fr": "Elle reste en brouillon dans PayPal. Supprime-la là-bas ensuite.",
+            "en": "It stays as a draft in PayPal. Delete it there afterwards."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "La connexion échoue ? Ferme ton assistant, rouvre-le, puis reconnecte PayPal.",
+          "en": "The connection fails? Close your assistant, open it again, then reconnect PayPal."
+        },
+        {
+          "fr": "Rien ne s'affiche ? Vérifie que tu n'es pas connecté à l'espace de test : il ne contient pas tes vrais paiements.",
+          "en": "Nothing shows up? Check you are not connected to the test space: it does not hold your real payments."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.paypal.com/http. L'espace de test a la sienne : https://mcp.sandbox.paypal.com/http.",
+          "en": "Server address: https://mcp.paypal.com/http. The test space has its own: https://mcp.sandbox.paypal.com/http."
+        },
+        {
+          "fr": "Une version à installer sur l'ordinateur existe aussi. Elle demande un jeton d'accès.",
+          "en": "A version to install on your computer also exists. It needs an access token."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth",
+        "key"
+      ],
+      "access": "read_write",
+      "plan": "unknown",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les factures, les transactions, les litiges et les commandes",
+          "en": "Read invoices, transactions, disputes and orders"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer une facture, un produit ou un abonnement ; annuler une facture envoyée",
+          "en": "Create an invoice, a product or a subscription; cancel a sent invoice"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer une facture ou une relance au client",
+          "en": "Send an invoice or a reminder to the client"
+        },
+        {
+          "kind": "pay",
+          "fr": "Rembourser un paiement ou accepter un litige",
+          "en": "Refund a payment or accept a dispute claim"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "voir les factures en attente",
+            "en": "see pending invoices"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "préparer une facture",
+            "en": "prepare an invoice"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "relancer un client",
+            "en": "chase a client"
+          }
+        },
+        {
+          "kind": "pay",
+          "examples": {
+            "fr": "rembourser une commande",
+            "en": "refund an order"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre l'annuaire des connecteurs, cherche PayPal, puis connecte ton compte.",
+            "en": "In Claude, open the connector directory, search for PayPal, then connect your account."
+          }
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.paypal.com/http"
+        }
+      ],
+      "clients": [
+        "claude",
+        "cursor",
+        "Cline"
+      ],
+      "docs_url": "https://developer.paypal.com/ai-tools/mcp-server",
+      "sources": [
+        {
+          "label": "PayPal — guide du serveur MCP",
+          "url": "https://developer.paypal.com/ai-tools/mcp-server"
+        },
+        {
+          "label": "Claude — connecteur PayPal",
+          "url": "https://claude.com/marketplace/plugins/paypal-connector"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tu factures déjà avec PayPal ? Branche-le pour préparer et relancer. Les remboursements, fais-les toi-même.",
+          "en": "Do you already invoice with PayPal? Plug it in to prepare and chase. Refunds, do them yourself.",
+          "source": "https://claude.com/marketplace/plugins/paypal-connector"
+        },
+        "intro": {
+          "fr": "« Je t'ai payé, non ? » Tu ouvres PayPal, tu cherches, tu doutes. Ici, tu poses la question et la réponse arrive avec la date. Le connecteur, c'est le lien entre ton assistant et PayPal. Il ne rougit pas au moment de relancer.",
+          "en": "“I paid you, didn't I?” You open PayPal, you search, you wonder. Here, you ask and the answer comes with the date. The connector is the link between your assistant and PayPal. It never blushes when it is time to chase."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Le client à l'étranger",
+              "en": "The client abroad"
+            },
+            "ask": {
+              "fr": "Prépare une facture en dollars pour le logo de Studio Martin. Montre-la avant de l'envoyer.",
+              "en": "Prepare an invoice in dollars for Studio Martin's logo. Show it to me before sending."
+            },
+            "gain": {
+              "fr": "Une facture juste, relue avant de partir.",
+              "en": "A correct invoice, checked before it leaves."
+            },
+            "source": "https://developer.paypal.com/ai-tools/mcp-server",
+            "icon": "invoice"
+          },
+          {
+            "title": {
+              "fr": "La relance qui traîne",
+              "en": "The overdue reminder"
+            },
+            "ask": {
+              "fr": "Liste les factures en retard et propose un rappel poli pour chacune. N'envoie rien.",
+              "en": "List overdue invoices and suggest a polite reminder for each. Send nothing."
+            },
+            "gain": {
+              "fr": "Tu relances sans y passer l'après-midi.",
+              "en": "You chase payments without losing the afternoon."
+            },
+            "source": "https://claude.com/marketplace/plugins/paypal-connector",
+            "icon": "unpaid"
+          },
+          {
+            "title": {
+              "fr": "Le paiement introuvable",
+              "en": "The missing payment"
+            },
+            "ask": {
+              "fr": "Cherche un paiement de Studio Martin en décembre et donne sa date.",
+              "en": "Look for a payment from Studio Martin in December and give its date."
+            },
+            "gain": {
+              "fr": "La réponse avant la fin de l'appel.",
+              "en": "The answer before the call ends."
+            },
+            "source": "https://claude.com/marketplace/plugins/paypal-connector",
+            "icon": "search"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Commence dans l'espace de test",
+              "en": "Start in the test space"
+            },
+            "source": "https://developer.paypal.com/ai-tools/mcp-server",
+            "icon": "sandbox",
+            "fr": "PayPal fournit une adresse séparée, avec de faux paiements. Tu peux tout essayer sans toucher à ton argent.",
+            "en": "PayPal provides a separate address, with fake payments. You can try everything without touching your money."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Une facture partie avec une erreur ?",
+              "en": "An invoice sent with a mistake?"
+            },
+            "fr": "L'assistant peut créer et envoyer dans la même demande.",
+            "en": "The assistant can create and send in the same request.",
+            "workaround": {
+              "fr": "Demande d'abord un brouillon, vérifie le montant et la devise, puis envoie.",
+              "en": "Ask for a draft first, check the amount and the currency, then send."
+            },
+            "source": "https://claude.com/marketplace/plugins/paypal-connector",
+            "community": false,
+            "icon": "amount"
+          },
+          {
+            "title": {
+              "fr": "Un litige accepté trop vite ?",
+              "en": "A dispute accepted too fast?"
+            },
+            "fr": "Accepter une réclamation peut te coûter le paiement.",
+            "en": "Accepting a claim can cost you the payment.",
+            "workaround": {
+              "fr": "Lis les litiges avec l'assistant, mais réponds dans PayPal.",
+              "en": "Read disputes with the assistant, but answer them in PayPal."
+            },
+            "source": "https://claude.com/marketplace/plugins/paypal-connector",
+            "community": false,
+            "icon": "confirm"
+          }
+        ],
+        "sources": [
+          {
+            "label": "PayPal — guide du serveur MCP",
+            "url": "https://developer.paypal.com/ai-tools/mcp-server"
+          },
+          {
+            "label": "Claude — connecteur PayPal",
+            "url": "https://claude.com/marketplace/plugins/paypal-connector"
+          }
+        ]
+      },
+      "host_name": "PayPal"
     },
     {
       "slug": "pennylane-mcp",
@@ -20749,6 +22435,351 @@
         }
       ],
       "host_name": "Zapier"
+    },
+    {
+      "slug": "zoom-mcp",
+      "name": "Zoom MCP",
+      "publisher": "Zoom",
+      "official": true,
+      "host_tool": "zoom",
+      "category": "communication",
+      "summary": {
+        "fr": "Le serveur officiel de Zoom laisse ton assistant retrouver une réunion, son résumé et sa transcription. Il peut aussi créer ou annuler une réunion. Il faut une offre Zoom payante et le résumé activé.",
+        "en": "Zoom's official server lets your assistant find a meeting, its summary and its transcript. It can also create or cancel a meeting. You need a paid Zoom plan with meeting summaries turned on."
+      },
+      "card": {
+        "fr": "Ce qui s'est dit, retrouvé en une question.",
+        "en": "What was said, found with one question."
+      },
+      "meta_description": {
+        "fr": "Zoom dans Claude ou ChatGPT : retrouver une décision, une transcription, une action à faire. L'offre qu'il faut, et le réglage à activer avant.",
+        "en": "Zoom in Claude or ChatGPT: find a decision, a transcript, an action to take. The plan you need, and the setting to turn on before your next call."
+      },
+      "examples": [
+        {
+          "fr": "Qu'a-t-on décidé sur le budget ?",
+          "en": "What did we decide about the budget?"
+        },
+        {
+          "fr": "Résume mon dernier appel client.",
+          "en": "Sum up my latest client call."
+        },
+        {
+          "fr": "Qui doit envoyer les textes ?",
+          "en": "Who has to send the copy?"
+        }
+      ],
+      "for": {
+        "fr": "Tu enchaînes les appels Zoom et tu perds des décisions en route.",
+        "en": "You have back-to-back Zoom calls and lose decisions along the way."
+      },
+      "not_for": {
+        "fr": "Tu utilises Zoom gratuit : la connexion demande une licence payante.",
+        "en": "You use free Zoom: connecting requires a paid licence."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Un accord avant d'agir",
+            "en": "An approval before acting"
+          },
+          "icon": "confirm",
+          "fr": "Claude et ChatGPT demandent ton accord avant de créer, modifier ou annuler.",
+          "en": "Claude and ChatGPT ask for your approval before creating, changing or cancelling."
+        },
+        {
+          "title": {
+            "fr": "Tes réunions seulement",
+            "en": "Your meetings only"
+          },
+          "icon": "account",
+          "fr": "L'assistant voit les réunions que tu as animées ou que l'on a partagées avec toi.",
+          "en": "The assistant sees meetings you hosted or that were shared with you."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Une licence Zoom Workplace Pro ou supérieure.",
+          "en": "A Zoom Workplace Pro licence or higher."
+        },
+        "advanced": {
+          "fr": "L'outil Ask, qui cherche partout à la fois, demande une licence ZoomMate.",
+          "en": "The Ask tool, which searches everywhere at once, requires a ZoomMate licence."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Trouve ma dernière réunion avec Studio Martin.",
+            "en": "Find my latest meeting with Studio Martin."
+          },
+          {
+            "fr": "Montre son résumé.",
+            "en": "Show its summary."
+          },
+          {
+            "fr": "Liste les actions qui me concernent.",
+            "en": "List the actions that concern me."
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée une réunion « Test ToolTrim » demain, sans invité.",
+            "en": "Create a “ToolTrim test” meeting tomorrow, with no guests."
+          },
+          "check": {
+            "fr": "Elle apparaît dans Zoom. Annule-la ensuite.",
+            "en": "It appears in Zoom. Cancel it afterwards."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Aucune réunion trouvée ? Active le résumé de réunion ou Smart Recording dans Zoom. Les appels passés sans ce réglage restent vides.",
+          "en": "No meeting found? Turn on meeting summaries or Smart Recording in Zoom. Past calls without that setting stay empty."
+        },
+        {
+          "fr": "Tu vois « Request » au lieu de « Add » ? L'administrateur du compte Zoom doit approuver l'application.",
+          "en": "You see “Request” instead of “Add”? The Zoom account administrator must approve the app."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.zoom.us/mcp/zoom/streamable. Connexion par OAuth.",
+          "en": "Server address: https://mcp.zoom.us/mcp/zoom/streamable. Sign-in by OAuth."
+        },
+        {
+          "fr": "Pour Cursor ou VS Code, il faut d'abord créer une application dans Zoom App Marketplace.",
+          "en": "For Cursor or VS Code, you must first create an app in the Zoom App Marketplace."
+        },
+        {
+          "fr": "Des adresses par région existent, dont une pour l'Union européenne.",
+          "en": "Regional addresses exist, including one for the European Union."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "paid",
+      "plan_note": {
+        "fr": "Zoom Workplace Pro, Pro Plus, Business, Business Plus ou Enterprise.",
+        "en": "Zoom Workplace Pro, Pro Plus, Business, Business Plus or Enterprise."
+      },
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les résumés, transcriptions, enregistrements, notes et messages",
+          "en": "Read summaries, transcripts, recordings, notes and messages"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer ou modifier une réunion ; écrire un document et le partager",
+          "en": "Create or change a meeting; write a document and share it"
+        },
+        {
+          "kind": "delete",
+          "fr": "Annuler une réunion",
+          "en": "Cancel a meeting"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "retrouver une décision",
+            "en": "find a decision"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "planifier un appel",
+            "en": "schedule a call"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "annuler un appel",
+            "en": "cancel a call"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "copilot",
+          "how": "connector"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "admin_controls"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre Customize, puis Connectors et Discover. Cherche Zoom, connecte-toi et lis les droits demandés.",
+            "en": "In Claude, open Customize, then Connectors and Discover. Search for Zoom, sign in and read the permissions requested."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Dans ChatGPT, ouvre Plugins, cherche Zoom, installe-le et connecte ton compte.",
+            "en": "In ChatGPT, open Plugins, search for Zoom, install it and connect your account."
+          }
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "claude-code",
+        "Codex",
+        "slack",
+        "Microsoft Copilot"
+      ],
+      "docs_url": "https://developers.zoom.us/docs/mcp/",
+      "sources": [
+        {
+          "label": "Zoom — documentation MCP",
+          "url": "https://developers.zoom.us/docs/mcp/"
+        },
+        {
+          "label": "Zoom — documentation MCP complète",
+          "url": "https://developers.zoom.us/docs/mcp/llms-full.txt"
+        },
+        {
+          "label": "Claude — connecteur Zoom",
+          "url": "https://claude.com/marketplace/plugins/zoom-for-claude"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tu as déjà Zoom Pro ? Active les résumés, puis branche-le. Sinon, un outil de prise de notes gratuit peut suffire.",
+          "en": "Do you already have Zoom Pro? Turn on summaries, then plug it in. If not, a free note-taking tool may be enough.",
+          "source": "https://developers.zoom.us/docs/mcp/llms-full.txt"
+        },
+        "intro": {
+          "fr": "« On avait dit quoi, déjà ? » Personne ne sait, et l'enregistrement dure une heure. Ici, tu poses la question et la réponse cite la réunion. Le connecteur, c'est le lien entre ton assistant et Zoom. Il écoute mieux que nous après le déjeuner.",
+          "en": "“What did we say again?” Nobody knows, and the recording lasts an hour. Here, you ask and the answer points to the meeting. The connector is the link between your assistant and Zoom. It listens better than we do after lunch."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "L'appel vient de finir",
+              "en": "The call has just ended"
+            },
+            "ask": {
+              "fr": "Résume mon appel avec Studio Martin : décisions, actions et personne chargée de chacune.",
+              "en": "Sum up my call with Studio Martin: decisions, actions and who handles each."
+            },
+            "gain": {
+              "fr": "Le compte rendu part le jour même.",
+              "en": "The write-up leaves the same day."
+            },
+            "source": "https://developers.zoom.us/docs/mcp/llms-full.txt",
+            "icon": "meeting"
+          },
+          {
+            "title": {
+              "fr": "Le client conteste",
+              "en": "The client disagrees"
+            },
+            "ask": {
+              "fr": "Trouve le moment où nous avons parlé du nombre de retouches.",
+              "en": "Find the moment when we talked about the number of revisions."
+            },
+            "gain": {
+              "fr": "Tu réponds avec la phrase exacte.",
+              "en": "You answer with the exact sentence."
+            },
+            "source": "https://developers.zoom.us/docs/mcp/llms-full.txt",
+            "icon": "search"
+          },
+          {
+            "title": {
+              "fr": "Le rendez-vous à préparer",
+              "en": "The meeting to prepare"
+            },
+            "ask": {
+              "fr": "Relis mes deux derniers appels avec ce client. Liste ce qui reste à faire.",
+              "en": "Go through my last two calls with this client. List what is left to do."
+            },
+            "gain": {
+              "fr": "Tu reprends le fil au bon endroit.",
+              "en": "You pick up where you left off."
+            },
+            "source": "https://developers.zoom.us/docs/mcp/llms-full.txt",
+            "icon": "week"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Active le résumé avant l'appel",
+              "en": "Turn on summaries before the call"
+            },
+            "source": "https://developers.zoom.us/docs/mcp/llms-full.txt",
+            "icon": "settings",
+            "fr": "L'assistant lit ce que Zoom a gardé. Sans résumé ni enregistrement, il n'a rien à lire.",
+            "en": "The assistant reads what Zoom kept. Without a summary or a recording, it has nothing to read."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Tes invités le savent-ils ?",
+              "en": "Do your guests know?"
+            },
+            "fr": "Une réunion résumée garde aussi les paroles des autres.",
+            "en": "A summarised meeting also keeps what others said.",
+            "workaround": {
+              "fr": "Préviens-les au début et demande leur accord.",
+              "en": "Tell them at the start and ask for their consent."
+            },
+            "source": "https://developers.zoom.us/docs/mcp/llms-full.txt",
+            "community": false,
+            "icon": "guest"
+          },
+          {
+            "title": {
+              "fr": "Une action attribuée à la mauvaise personne ?",
+              "en": "An action given to the wrong person?"
+            },
+            "fr": "La transcription peut confondre deux voix ou mal écrire un nom.",
+            "en": "The transcript can mix up two voices or misspell a name.",
+            "workaround": {
+              "fr": "Relis les noms et les dates avant d'envoyer le compte rendu.",
+              "en": "Check the names and dates before sending the write-up."
+            },
+            "source": "https://developers.zoom.us/docs/mcp/llms-full.txt",
+            "community": false,
+            "icon": "approve"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Zoom — documentation MCP complète",
+            "url": "https://developers.zoom.us/docs/mcp/llms-full.txt"
+          }
+        ]
+      },
+      "host_name": "Zoom"
     }
   ],
   "skills": [
