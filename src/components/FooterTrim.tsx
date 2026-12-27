@@ -19,7 +19,7 @@ import ToolLogo from "@/components/ToolLogo";
 const PILE = [
   { id: "asana", slug: "asana", name: "Asana" },
   { id: "trello", slug: "trello", name: "Trello" },
-  { id: "monday", slug: "monday", name: "Monday.com", websiteUrl: "https://monday.com" },
+  { id: "monday-com", slug: "monday-com", name: "Monday.com", websiteUrl: "https://monday.com" },
   { id: "jira", slug: "jira", name: "Jira" },
   { id: "clickup", slug: "clickup", name: "ClickUp", websiteUrl: "https://clickup.com" },
 ];

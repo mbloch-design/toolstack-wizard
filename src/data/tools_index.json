@@ -3897,7 +3897,7 @@
     ],
     "alternatives": [
       "clickup",
-      "monday",
+      "monday-com",
       "trello",
       "notion"
     ],
@@ -9179,7 +9179,7 @@
     ],
     "alternatives": [
       "asana",
-      "monday",
+      "monday-com",
       "trello"
     ],
     "freeAlternative": "notion",
@@ -28996,6 +28996,14 @@
     "categoryId": "project-management",
     "shortDescription": "Gestion de projets et workflows visuels",
     "shortDescriptionEn": "Project management and visual workflows.",
+    "pricing": {
+      "free": "Gratuit jusqu'à 2 sièges",
+      "paid": "Basic 9 $ · Standard 12 $ · Pro 19 $ par siège et par mois (annuel, 3 sièges au minimum)"
+    },
+    "pricingEn": {
+      "free": "Free up to 2 seats",
+      "paid": "Basic $9 · Standard $12 · Pro $19 per seat per month (yearly, 3-seat minimum)"
+    },
     "defaultMonthlyPrice": 9,
     "websiteUrl": "https://monday.com",
     "ogImageUrl": "https://s3.amazonaws.com/general-assets/monday-1200x628.png",
@@ -29014,6 +29022,11 @@
       "Chefs de projet"
     ],
     "prescription_quality": "silence",
+    "alternatives": [
+      "notion",
+      "clickup",
+      "asana"
+    ],
     "agentAccess": {
       "mcp": "official",
       "transport": [
@@ -29022,49 +29035,6 @@
       "access": "read_write",
       "verifiedOn": "2026-12-26"
     }
-  },
-  {
-    "id": "monday",
-    "slug": "monday",
-    "name": "monday.com",
-    "categoryId": "project-management",
-    "shortDescription": "Plateforme de gestion de projets et CRM visuelle pour équipes de toutes tailles.",
-    "shortDescriptionEn": "Visual project management and CRM platform for teams of all sizes.",
-    "pricing": {
-      "free": "Gratuit jusqu'à 2 sièges",
-      "paid": "Basic 9$/siège/mois · Standard 12$ · Pro 19$ (annuel, min 3 sièges)"
-    },
-    "pricingEn": {
-      "free": "Free up to 2 seats",
-      "paid": "Basic $9/seat/month · Standard $12 · Pro $19 (annual, min 3 seats)"
-    },
-    "defaultMonthlyPrice": 8.28,
-    "compareMonthlyPrice": 8.28,
-    "websiteUrl": "https://monday.com",
-    "ogImageUrl": "https://s3.amazonaws.com/general-assets/monday-1200x628.png",
-    "substitution_cluster_v2": "project-management-general",
-    "functional_needs": [
-      "collaboration",
-      "crm",
-      "project-management",
-      "task-management"
-    ],
-    "verticals": [
-      "manager-dsi",
-      "fondateur-saas",
-      "consultant-b2b"
-    ],
-    "relevantFor": [
-      "consultant",
-      "ops",
-      "other"
-    ],
-    "prescription_quality": "question",
-    "alternatives": [
-      "notion",
-      "clickup",
-      "asana"
-    ]
   },
   {
     "id": "mongodb-atlas",
@@ -35974,7 +35944,7 @@
     ],
     "alternatives": [
       "asana",
-      "monday",
+      "monday-com",
       "basecamp"
     ],
     "freeAlternative": "Trello"

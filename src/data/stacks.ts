@@ -41100,7 +41100,7 @@ export const STACK_USES: Record<string, StackUseCase[]> = {
           "toolSlugs": [
               "vectorworks",
               "indesign",
-              "monday",
+              "monday-com",
               "open-cut-list"
           ],
           "workflow": [
@@ -41168,7 +41168,7 @@ export const STACK_USES: Record<string, StackUseCase[]> = {
           "toolSlugs": [
               "notion",
               "airtable",
-              "monday",
+              "monday-com",
               "google-drive"
           ],
           "workflow": [
@@ -42893,7 +42893,7 @@ export const STACK_USES: Record<string, StackUseCase[]> = {
               "notion",
               "clickup",
               "wrike",
-              "monday"
+              "monday-com"
           ],
           "workflow": [
               "Je rassemble brief, références et contraintes.",
@@ -43299,7 +43299,7 @@ export const STACK_USES: Record<string, StackUseCase[]> = {
           "descriptionEn": "Clarify brief, references, and constraints before production.",
           "toolSlugs": [
               "notion",
-              "monday",
+              "monday-com",
               "airtable",
               "google-sheets"
           ],

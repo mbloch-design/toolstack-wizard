@@ -19741,7 +19741,7 @@
     },
     "alternatives": [
       "clickup",
-      "monday",
+      "monday-com",
       "trello",
       "notion"
     ],
@@ -46680,7 +46680,7 @@
     ],
     "alternatives": [
       "asana",
-      "monday",
+      "monday-com",
       "trello"
     ],
     "seo": {
@@ -146847,8 +146847,14 @@
     "description": "Monday.com, c'est gestion de projets et workflows visuels. À partir de 9€/mois.",
     "longDescription": "Monday.com, c'est gestion de projets et workflows visuels. À partir de 9€/mois.",
     "longDescriptionEn": "Monday.com is project management and visual workflows. Starting at €9/month.",
-    "pricing": null,
-    "pricingEn": null,
+    "pricing": {
+      "free": "Gratuit jusqu'à 2 sièges",
+      "paid": "Basic 9 $ · Standard 12 $ · Pro 19 $ par siège et par mois (annuel, 3 sièges au minimum)"
+    },
+    "pricingEn": {
+      "free": "Free up to 2 seats",
+      "paid": "Basic $9 · Standard $12 · Pro $19 per seat per month (yearly, 3-seat minimum)"
+    },
     "defaultMonthlyPrice": 9,
     "pricing_v5": null,
     "affiliateLink": "",
@@ -146878,14 +146884,18 @@
       "task-management"
     ],
     "freeAlternative": null,
-    "soloRelevance": null,
-    "teamRelevance": null,
+    "soloRelevance": "low",
+    "teamRelevance": "high",
     "relevantFor": [
       "Petites et moyennes équipes",
       "Équipes marketing",
       "Chefs de projet"
     ],
-    "alternatives": [],
+    "alternatives": [
+      "notion",
+      "clickup",
+      "asana"
+    ],
     "verdict": {
       "keepIf": [
         "Tu coordonnes projets et process d'équipe visuellement.",
@@ -147039,206 +147049,6 @@
         "scoped_keys"
       ]
     }
-  },
-  {
-    "id": "monday",
-    "slug": "monday",
-    "name": "monday.com",
-    "category": "project-management",
-    "websiteUrl": "https://monday.com",
-    "shortDescription": "Plateforme de gestion de projets et CRM visuelle pour équipes de toutes tailles.",
-    "shortDescriptionEn": "Visual project management and CRM platform for teams of all sizes.",
-    "longDescription": "Monday.com est une plateforme de gestion du travail tout-en-un : gestion de projets, CRM, gestion des tâches, tableaux kanban, Gantt, automatisations et formulaires. Elle s'adapte à des dizaines de cas d'usage grâce à ses templates et ses 200+ intégrations.\n\nLe plan Basic à 9$/siège/mois (≈8,28€) en facturation annuelle est le plan d'entrée, mais attention : minimum 3 sièges obligatoires, soit 27$/mois minimum. Le plan Standard (12$/siège/mois) est le plus populaire — il ajoute les automatisations, les Gantt et le calendrier.\n\nPour les freelances solo, Monday peut être surdimensionné — Notion ou ClickUp couvrent souvent les mêmes besoins à moindre coût. Mais pour les consultants qui gèrent des équipes client de 3-10 personnes, la clarté visuelle et les automatisations de Monday ont une vraie valeur ajoutée.",
-    "longDescriptionEn": "Monday.com is an all-in-one work management platform: project management, CRM, task management, kanban boards, Gantt, automations and forms. It adapts to dozens of use cases through templates and 200+ integrations.\n\nThe Basic plan at $9/seat/month (≈€8.28) billed annually is the entry plan, but note: minimum 3 seats required, so minimum $27/month. The Standard plan ($12/seat/month) is most popular — it adds automations, Gantt and calendar.\n\nFor solo freelancers, Monday can be oversized — Notion or ClickUp often cover the same needs at lower cost. But for consultants managing client teams of 3-10 people, Monday's visual clarity and automations provide real added value.",
-    "defaultMonthlyPrice": 8.28,
-    "pricing_v5": {
-      "cautions": [
-        "Minimum de 3 sièges imposé sur tous les plans payants ; facturation annuelle pour le tarif affiché."
-      ],
-      "minSeats": 3,
-      "cautionsEn": [
-        "3-seat minimum enforced on all paid plans; annual billing for the listed price."
-      ],
-      "verified_on": "2026-05-08",
-      "tcoExampleEn": "Concrete example: a 3-person team billing $50/h on average, each losing 1h/month chasing task status by email, is losing $150/month in hidden time. The 3-seat minimum on Basic ($27/month) is easily worth it once the tool prevents that loss — but paying for 5 seats when the team only has 4 (forced banding) has to be part of the real math.",
-      "tcoExampleFr": "Exemple concret : une équipe de 3 personnes facturant en moyenne 50$/h qui perd chacune 1h/mois à chercher le statut d'une tâche par e-mail perd 150$/mois en temps masqué. Le minimum de 3 sièges sur Basic (27$/mois) est largement rentabilisé dès que l'outil évite cette perte — mais payer pour 5 sièges quand l'équipe n'en compte que 4 (palier imposé) doit être intégré au calcul réel.",
-      "source_domain": "monday.com",
-      "usage_sensitive": false,
-      "compare_plan_kind": "per_user",
-      "compare_plan_name": "Basic (par siège, annuel)",
-      "price_reliability": "high",
-      "location_sensitive": false,
-      "official_source_url": "https://monday.com/pricing",
-      "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 8.28
-    },
-    "pricingTiers": {
-      "free": "Gratuit — 2 sièges max, fonctions limitées",
-      "paid": "Basic 8,28€/siège/mois · Standard 11,04€ · Pro 17,48€ (annuel, min 3 sièges)"
-    },
-    "pricing": {
-      "free": "Gratuit jusqu'à 2 sièges",
-      "paid": "Basic 9$/siège/mois · Standard 12$ · Pro 19$ (annuel, min 3 sièges)"
-    },
-    "pricingEn": {
-      "free": "Free up to 2 seats",
-      "paid": "Basic $9/seat/month · Standard $12 · Pro $19 (annual, min 3 seats)"
-    },
-    "soloRelevance": "low",
-    "teamRelevance": "high",
-    "prescription_quality": "question",
-    "relevantFor": [
-      "consultant",
-      "ops",
-      "other"
-    ],
-    "bestFor": [
-      "ops",
-      "consultant"
-    ],
-    "pros": [
-      "Interface visuelle très intuitive — idéal pour les équipes non-techniques",
-      "Flexibilité maximale : kanban, Gantt, formulaires, CRM dans un seul outil",
-      "200+ intégrations avec Slack, HubSpot, Google Workspace, etc.",
-      "Automatisations puissantes sans code sur les plans Standard+",
-      "Templates pour quasiment chaque cas d'usage (marketing, RH, dev, etc.)"
-    ],
-    "prosEn": [
-      "Very intuitive visual interface — ideal for non-technical teams",
-      "Maximum flexibility: kanban, Gantt, forms, CRM in one tool",
-      "200+ integrations with Slack, HubSpot, Google Workspace, etc.",
-      "Powerful no-code automations on Standard+ plans",
-      "Templates for almost every use case (marketing, HR, dev, etc.)"
-    ],
-    "cons": [
-      "Minimum 3 sièges : un solo ne peut pas l'utiliser seul à bon prix",
-      "Peut vite devenir cher pour les grandes équipes vs Notion ou ClickUp",
-      "Courbe d'apprentissage pour configurer des workflows complexes",
-      "Fonctionnalités avancées réservées aux plans Pro/Enterprise"
-    ],
-    "consEn": [
-      "Minimum 3 seats: a solo can't use it alone at a good price",
-      "Can quickly become expensive for large teams vs Notion or ClickUp",
-      "Learning curve for setting up complex workflows",
-      "Advanced features reserved for Pro/Enterprise plans"
-    ],
-    "verdict": {
-      "keepIf": [
-        "Tu gères une équipe de 3+ personnes avec des projets multiples en parallèle",
-        "Tu veux un outil visuel que tout le monde peut utiliser sans formation",
-        "Tu as besoin d'automatisations et d'un CRM léger intégré"
-      ],
-      "avoidIf": [
-        "Tu es solo — le minimum 3 sièges te fait payer pour des sièges inutilisés",
-        "Tu cherches un outil de notes ou de PKM — Notion est mieux",
-        "Tu as un budget serré — ClickUp ou Trello offrent plus de valeur à moindre coût"
-      ],
-      "threshold": "Le bon choix pour une équipe de 3-15 personnes qui veut une visibilité claire sur les projets sans complexité technique.",
-      "billingTraps": [
-        {
-          "text": "Monday impose un minimum de 3 sièges sur tous les plans payants (Basic dès 9$/siège/mois, soit 27$/mois minimum même à deux). Au-delà, les sièges s'achètent par paliers de 5 : une équipe de 4 ou 6 personnes paie pour 5 ou 10 sièges.",
-          "title": "Le minimum de 3 sièges et les paliers imposés"
-        },
-        {
-          "text": "Le plan Individual gratuit est limité à 2 utilisateurs et 3 tableaux pour tout le compte (pas par utilisateur), sans automatisations ni invités.",
-          "title": "Le plan gratuit verrouillé à 2 sièges et 3 tableaux"
-        },
-        {
-          "text": "Payer au mois plutôt qu'à l'année renchérit chaque plan de 18 à 33% selon le palier (ex: Pro passe de 19$ à 24$/siège/mois).",
-          "title": "La facturation mensuelle coûte 18 à 33% plus cher"
-        }
-      ]
-    },
-    "verdictEn": {
-      "keepIf": [
-        "You manage a team of 3+ people with multiple parallel projects",
-        "You want a visual tool that everyone can use without training",
-        "You need automations and a lightweight integrated CRM"
-      ],
-      "avoidIf": [
-        "You're solo — the 3-seat minimum makes you pay for unused seats",
-        "You're looking for a notes or PKM tool — Notion is better",
-        "You're on a tight budget — ClickUp or Trello offer more value at lower cost"
-      ],
-      "threshold": "The right choice for a team of 3-15 people wanting clear visibility on projects without technical complexity.",
-      "billingTraps": [
-        {
-          "text": "Monday enforces a 3-seat minimum on every paid plan (Basic from $9/seat/month, so $27/month minimum for as few as two people). Beyond that, seats are sold in increments of 5 — a 4- or 6-person team pays for 5 or 10 seats.",
-          "title": "The 3-seat minimum and forced increments"
-        },
-        {
-          "text": "The free Individual plan is capped at 2 users and 3 boards for the whole account (not per user), with no automations and no guests.",
-          "title": "The free plan locked to 2 seats and 3 boards"
-        },
-        {
-          "text": "Paying monthly instead of annually raises every tier by 18-33% depending on the plan (e.g. Pro goes from $19 to $24/seat/month).",
-          "title": "Monthly billing costs 18-33% more"
-        }
-      ]
-    },
-    "useCases": [
-      "Coordonner un projet client de 5 personnes avec kanban + Gantt + deadlines",
-      "Créer un CRM léger pour suivre les prospects et opportunités commerciales",
-      "Automatiser l'onboarding client avec des workflows déclenchés par formulaire"
-    ],
-    "useCasesEn": [
-      "Coordinate a 5-person client project with kanban + Gantt + deadlines",
-      "Create a lightweight CRM to track prospects and business opportunities",
-      "Automate client onboarding with form-triggered workflows"
-    ],
-    "alternatives": [
-      "notion",
-      "clickup",
-      "asana"
-    ],
-    "functional_needs": [
-      "collaboration",
-      "crm",
-      "project-management",
-      "task-management"
-    ],
-    "seo": {
-      "aiAngle": {
-        "stance": "augmente",
-        "aiTools": [
-          "chatgpt"
-        ],
-        "augmentEn": "monday.com added monday AI to generate automations, summarize updates and create boards from a prompt.",
-        "augmentFr": "monday.com a ajouté monday AI pour générer des automatisations, résumer des updates et créer des tableaux à partir d'un prompt.",
-        "replaceEn": "Replace monday with an AI? No: visualizing and coordinating team work on customized boards remains a structural need. Verdict: AI configures faster, the management tool stays essential.",
-        "replaceFr": "Remplacer monday par une IA ? Non : visualiser et coordonner le travail d'équipe sur des tableaux personnalisés reste un besoin structurel. Verdict : l'IA configure plus vite, l'outil de gestion reste indispensable."
-      },
-      "idealForEn": "Ideal for a team of 3+ people wanting a visual tool with no training. The 3-seat minimum makes it a poor fit for solo use.",
-      "idealForFr": "Idéal pour une équipe de 3+ personnes qui veut un outil visuel sans formation. Le minimum de 3 sièges le rend peu adapté à un usage solo.",
-      "metaDescription": "Monday.com avis 2026 : gestion de projets visuelle pour équipes. Prix 8,28€/siège/mois, alternatives Notion, ClickUp."
-    },
-    "verticals": [
-      "manager-dsi",
-      "fondateur-saas",
-      "consultant-b2b"
-    ],
-    "ogImageUrl": "https://s3.amazonaws.com/general-assets/monday-1200x628.png",
-    "description": "Monday.com est une plateforme de gestion du travail tout-en-un : gestion de projets, CRM, gestion des tâches, tableaux kanban, Gantt, automatisations et formulaires. Elle s'adapte à des dizaines de cas d'usage grâce à ses templates et ses 200+ intégrations.\n\nLe plan Basic à 9$/siège/mois (≈8,28€) en facturation annuelle est le plan d'entrée, mais attention : minimum 3 sièges obligatoires, soit 27$/mois minimum. Le plan Standard (12$/siège/mois) est le plus populaire — il ajoute les automatisations, les Gantt et le calendrier.\n\nPour les freelances solo, Monday peut être surdimensionné — Notion ou ClickUp couvrent souvent les mêmes besoins à moindre coût. Mais pour les consultants qui gèrent des équipes client de 3-10 personnes, la clarté visuelle et les automatisations de Monday ont une vraie valeur ajoutée.",
-    "affiliateLink": null,
-    "logo": null,
-    "articles": [],
-    "covers": [],
-    "freeAlternative": null,
-    "personas": [],
-    "tool_type": "satellite",
-    "substitutable": true,
-    "host_app": null,
-    "bundle_parent": null,
-    "ia_use_case": null,
-    "betterAlternative": null,
-    "migrationGuide": null,
-    "downgradePlan": null,
-    "prescription_output": null,
-    "prescription_block_reasons": [],
-    "prescription_context_questions": [],
-    "substitution_cluster_v2": "project-management-general",
-    "decision_policy_v3": null,
-    "force_silence": false
   },
   {
     "id": "mongodb-atlas",
@@ -180868,7 +180678,7 @@
     ],
     "alternatives": [
       "asana",
-      "monday",
+      "monday-com",
       "basecamp"
     ],
     "freeAlternative": "Trello",
