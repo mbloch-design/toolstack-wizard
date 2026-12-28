@@ -24060,6 +24060,355 @@
       "host_name": "Webflow"
     },
     {
+      "slug": "call-prep",
+      "name": "call-prep",
+      "display_name": {
+        "fr": "Préparation d'appel",
+        "en": "Call prep"
+      },
+      "publisher": "Anthropic",
+      "official": true,
+      "host_tool": "claude",
+      "server": null,
+      "category": "crm",
+      "summary": {
+        "fr": "Préparer un appel client sur une seule page.",
+        "en": "Prepare a client call on a single page."
+      },
+      "use_case": {
+        "fr": "Rassemble l'historique d'un client, les questions à poser et les objections probables avant ton rendez-vous.",
+        "en": "Gathers a client's history, the questions to ask and the likely objections before your meeting."
+      },
+      "example": {
+        "fr": "J'appelle Dupont demain à dix heures. Voici nos derniers e-mails, prépare-moi l'appel.",
+        "en": "I am calling Dupont tomorrow at ten. Here are our latest emails, prepare the call for me."
+      },
+      "meta_description": {
+        "fr": "Skill officiel d'Anthropic : préparer un appel client sur une page, avec historique, questions et objections. Marche avec tes notes. ZIP à importer.",
+        "en": "Official Anthropic skill: prepare a client call on one page, with history, questions and objections. Works from your notes. Import the ZIP."
+      },
+      "audience": "everyone",
+      "agents": [
+        "claude",
+        "claude-code"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Personnaliser > Compétences (Customize > Skills) avec « Upload a skill ».",
+            "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude plugin install sales@knowledge-work-plugins"
+        }
+      ],
+      "requires": {
+        "fr": "Dans Claude : l'exécution de code activée, et tes notes ou e-mails. Agenda et CRM branchés évitent de les coller.",
+        "en": "In Claude: code execution turned on, and your notes or emails. A connected calendar and CRM save you pasting them."
+      },
+      "verified_on": "2026-12-28",
+      "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep",
+      "sources": [
+        {
+          "label": "Anthropic — skill call-prep (plugin sales)",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep"
+        },
+        {
+          "label": "Aide Claude — utiliser les skills",
+          "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Arriver préparé en une page, c'est la promesse, et il la tient aussi avec de simples notes collées. Il a été pensé pour des équipes de vente : ignore le vocabulaire commercial en trop.",
+          "en": "Arriving prepared with one page is the promise, and it also works with plain pasted notes. It was designed for sales teams: ignore any surplus sales vocabulary.",
+          "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep"
+        },
+        "what": {
+          "fr": "Il retrouve qui sera là, ce qui a été dit, ce qui reste ouvert, puis propose un plan d'appel.",
+          "en": "It finds who will be there, what was said and what is still open. Then it suggests a plan for the call."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à préparer un rendez-vous client à partir de tes échanges passés.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to prepare a client meeting from your past exchanges."
+        },
+        "tagline": {
+          "fr": "Une page à lire avant de décrocher.",
+          "en": "One page to read before you pick up the phone."
+        },
+        "without": {
+          "fr": "tu relis d'anciens e-mails deux minutes avant l'appel.",
+          "en": "you reread old emails two minutes before the call."
+        },
+        "with": {
+          "fr": "tu ouvres une page : qui, historique, points ouverts, questions à poser.",
+          "en": "you open one page: who, history, open points, questions to ask."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Anthropic",
+            "en": "Published by Anthropic"
+          },
+          {
+            "fr": "Marche avec des notes collées",
+            "en": "Works with pasted notes"
+          },
+          {
+            "fr": "Import du ZIP dans Claude",
+            "en": "Import the ZIP in Claude"
+          }
+        ],
+        "verify": {
+          "fr": "Colle un échange d'e-mails et annonce un appel : chaque ligne de la page doit dire d'où elle vient.",
+          "en": "Paste an email exchange and announce a call: each line of the page should say where it comes from."
+        },
+        "for": {
+          "fr": "Tu enchaînes les rendez-vous avec des clients et des prospects.",
+          "en": "You go from meeting to meeting with clients and prospects."
+        },
+        "not_for": {
+          "fr": "C'est un premier contact sans aucun échange passé : il aura peu de matière.",
+          "en": "It is a first contact with no past exchange: it will have little to work with."
+        },
+        "origin": {
+          "label": "Dépôt GitHub d'Anthropic : plugin sales, call-prep",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep"
+        },
+        "contains": [
+          {
+            "fr": "Qui sera là, et ce qui compte pour chacun.",
+            "en": "Who will be there, and what matters to each."
+          },
+          {
+            "fr": "Le résumé des derniers échanges.",
+            "en": "A summary of the latest exchanges."
+          },
+          {
+            "fr": "Les promesses faites et les questions ouvertes.",
+            "en": "Promises made and open questions."
+          },
+          {
+            "fr": "L'objectif de l'appel et les questions à poser.",
+            "en": "The goal of the call and the questions to ask."
+          },
+          {
+            "fr": "Les objections probables et ce qu'il faut apporter.",
+            "en": "Likely objections and what to bring."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il ne fait que lire : il n'écrit ni dans ton agenda ni dans ton CRM.",
+            "en": "It only reads: it writes neither in your calendar nor in your CRM."
+          },
+          {
+            "fr": "Il ne voit pas les fichiers rangés dans un Drive partagé d'équipe.",
+            "en": "It does not see files kept in a team's shared drive."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Préparer un premier appel",
+              "en": "Prepare a first call"
+            },
+            "ask": {
+              "fr": "J'ai un appel avec Dupont demain. Voici sa demande et son site, prépare mes questions.",
+              "en": "I have a call with Dupont tomorrow. Here is their request and their site, prepare my questions."
+            },
+            "gain": {
+              "fr": "Des questions utiles, déjà prêtes.",
+              "en": "Useful questions, already prepared."
+            },
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep",
+            "icon": "meeting"
+          },
+          {
+            "title": {
+              "fr": "Reprendre un projet en pause",
+              "en": "Resume a paused project"
+            },
+            "ask": {
+              "fr": "Voici nos échanges depuis le début. Résume ce qui a été promis et ce qui reste à décider avant l'appel.",
+              "en": "Here are our exchanges from the start. Sum up what was promised and what is left to decide before the call."
+            },
+            "gain": {
+              "fr": "Rien d'oublié pendant l'appel.",
+              "en": "Nothing forgotten during the call."
+            },
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep",
+            "icon": "chat"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Donne l'objectif",
+              "en": "Give the goal"
+            },
+            "fr": "Dis ce que tu veux obtenir : un accord, un budget, une date. Les questions seront plus justes.",
+            "en": "Say what you want to get: an agreement, a budget, a date. The questions will be sharper.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep",
+            "icon": "brief"
+          },
+          {
+            "title": {
+              "fr": "Colle les échanges complets",
+              "en": "Paste the full exchanges"
+            },
+            "fr": "Un extrait donne un résumé faux. Fournis le fil entier, réponses comprises.",
+            "en": "An excerpt gives a wrong summary. Provide the whole thread, replies included.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep",
+            "icon": "copy"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Un e-mail contient une consigne ?",
+              "en": "Does an email give it orders?"
+            },
+            "fr": "Il lit des messages écrits par d'autres. Il doit te signaler une consigne cachée, pas la suivre.",
+            "en": "It reads messages written by others. It should report a hidden instruction, not follow it.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep",
+            "icon": "mail",
+            "workaround": {
+              "fr": "Relis la page avant l'appel et ne valide aucune action surprenante.",
+              "en": "Reread the page before the call and approve no surprising action."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Anthropic — skill call-prep (plugin sales)",
+            "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep"
+          },
+          {
+            "label": "Aide Claude — utiliser les skills",
+            "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+          }
+        ]
+      },
+      "provenance": "official",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 3,
+      "checked_on": "2026-12-28",
+      "risk": {
+        "level": "read_only",
+        "fr": "Il lit tes échanges et rend une page : il n'envoie et ne modifie rien.",
+        "en": "It reads your exchanges and returns a page: it sends and changes nothing."
+      },
+      "install_where": {
+        "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
+        "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
+      },
+      "layout": "directory",
+      "tags": [
+        {
+          "fr": "Vente",
+          "en": "Sales"
+        },
+        {
+          "fr": "Rendez-vous",
+          "en": "Meetings"
+        },
+        {
+          "fr": "Clients",
+          "en": "Clients"
+        }
+      ],
+      "metrics": {
+        "read_on": "2026-12-28",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/call-prep"
+        },
+        "repo": "anthropics/knowledge-work-plugins",
+        "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+        "installs": 3400,
+        "first_seen": "2026-01-31",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/call-prep/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/call-prep/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/call-prep/security/snyk",
+            "audited_on": "2026-12-22",
+            "level": "medium",
+            "reason": {
+              "fr": "il lit des e-mails et des invitations écrits par d'autres : leur texte peut influencer l'IA",
+              "en": "it reads emails and invitations written by others: their text can steer the AI"
+            }
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il résume l'historique du client et dit d'où vient chaque ligne.",
+          "en": "It sums up the client's history and says where each line comes from."
+        },
+        {
+          "fr": "Il prépare l'objectif, les questions et les objections probables.",
+          "en": "It prepares the goal, the questions and the likely objections."
+        },
+        {
+          "fr": "Il marche avec un agenda et un CRM branchés, ou avec de simples notes.",
+          "en": "It works with a connected calendar and CRM, or with plain notes."
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-28",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "Apache-2.0",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 38705,
+        "last_update": "2026-10-21",
+        "read_on": "2026-12-28"
+      },
+      "skill_md": {
+        "path": "/skill-files/call-prep/SKILL.md",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/call-prep/SKILL.md",
+        "license": "Apache-2.0",
+        "lines": 113,
+        "zip": {
+          "path": "/skill-files/call-prep/call-prep.zip",
+          "bytes": 9157
+        }
+      },
+      "host_name": "Claude"
+    },
+    {
       "slug": "canva-create-flyer",
       "name": "canva-create-flyer",
       "display_name": {
@@ -24744,6 +25093,357 @@
       "og_image": "/og-screenshots/canva.jpg"
     },
     {
+      "slug": "competitive-brief",
+      "name": "competitive-brief",
+      "display_name": {
+        "fr": "Étude de concurrents",
+        "en": "Competitor brief"
+      },
+      "publisher": "Anthropic",
+      "official": true,
+      "host_tool": "claude",
+      "server": null,
+      "category": "analytics",
+      "summary": {
+        "fr": "Comparer tes concurrents et trouver ta place.",
+        "en": "Compare your competitors and find your place."
+      },
+      "use_case": {
+        "fr": "Étudie le site, les contenus, les avis et l'actualité de tes concurrents, puis montre les places encore libres.",
+        "en": "Studies your competitors' sites, content, reviews and news, then shows the positions still open."
+      },
+      "example": {
+        "fr": "Compare ces deux studios de design à mon offre et montre-moi ce qu'ils ne disent pas.",
+        "en": "Compare these two design studios with my offer and show me what they do not say."
+      },
+      "meta_description": {
+        "fr": "Skill officiel d'Anthropic : étudier tes concurrents (message, contenus, avis) et repérer une place à prendre. ZIP à importer dans Claude.",
+        "en": "Official Anthropic skill: study your competitors (message, content, reviews) and spot a position to take. Import the ZIP in Claude."
+      },
+      "audience": "everyone",
+      "agents": [
+        "claude",
+        "claude-code"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Personnaliser > Compétences (Customize > Skills) avec « Upload a skill ».",
+            "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude plugin install marketing@knowledge-work-plugins"
+        }
+      ],
+      "requires": {
+        "fr": "Dans Claude : l'exécution de code et la recherche web activées, plus le nom de tes concurrents.",
+        "en": "In Claude: code execution and web search turned on, plus your competitors' names."
+      },
+      "verified_on": "2026-12-28",
+      "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief",
+      "sources": [
+        {
+          "label": "Anthropic — skill competitive-brief (plugin marketing)",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief"
+        },
+        {
+          "label": "Aide Claude — utiliser les skills",
+          "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Pour revoir ton offre ou préparer celle d'un client, le tableau comparatif vaut à lui seul le détour. Vérifie les prix et les nouveautés sur le site des concurrents avant de les citer.",
+          "en": "To rework your offer or prepare a client's, the comparison table alone is worth it. Check prices and news on the competitors' sites before you quote them.",
+          "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief"
+        },
+        "what": {
+          "fr": "Tu nommes un ou plusieurs concurrents : l'assistant les étudie et rend une comparaison, avec des actions à mener.",
+          "en": "You name one or more competitors: the assistant studies them and returns a comparison, with actions to take."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui donne la méthode d'une étude de concurrence, des pages publiques aux conclusions.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one gives it the method of a competitor study, from public pages to conclusions."
+        },
+        "tagline": {
+          "fr": "Tes concurrents côte à côte, et la place qu'ils laissent.",
+          "en": "Your competitors side by side, and the space they leave."
+        },
+        "without": {
+          "fr": "tu ouvres dix onglets et tu gardes une vague impression.",
+          "en": "you open ten tabs and keep a vague impression."
+        },
+        "with": {
+          "fr": "tu donnes des noms, l'assistant rend un tableau, des forces, des faiblesses et des idées.",
+          "en": "you give names, the assistant returns a table, strengths, weaknesses and ideas."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Anthropic",
+            "en": "Published by Anthropic"
+          },
+          {
+            "fr": "Recherche web nécessaire",
+            "en": "Web search needed"
+          },
+          {
+            "fr": "Import du ZIP dans Claude",
+            "en": "Import the ZIP in Claude"
+          }
+        ],
+        "verify": {
+          "fr": "Donne le nom d'un concurrent : le rapport doit être daté et finir par des actions concrètes.",
+          "en": "Give a competitor's name: the report should be dated and end with concrete actions."
+        },
+        "for": {
+          "fr": "Tu lances une offre, ou tu conseilles des clients sur la leur.",
+          "en": "You are launching an offer, or advising clients on theirs."
+        },
+        "not_for": {
+          "fr": "Tu veux des chiffres de vente précis : ils sont rarement publics.",
+          "en": "You want exact sales figures: they are rarely public."
+        },
+        "origin": {
+          "label": "Dépôt GitHub d'Anthropic : plugin marketing, competitive-brief",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief"
+        },
+        "contains": [
+          {
+            "fr": "Le portrait de chaque concurrent.",
+            "en": "A portrait of each competitor."
+          },
+          {
+            "fr": "Un tableau des messages, côte à côte.",
+            "en": "A table of messages, side by side."
+          },
+          {
+            "fr": "Les sujets qu'ils traitent et pas toi.",
+            "en": "The topics they cover and you do not."
+          },
+          {
+            "fr": "Les places libres et les menaces.",
+            "en": "Open positions and threats."
+          },
+          {
+            "fr": "Une fiche pour répondre aux objections en rendez-vous.",
+            "en": "A sheet for answering objections in meetings."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il ne voit que ce qui est public.",
+            "en": "It only sees what is public."
+          },
+          {
+            "fr": "L'étude vieillit vite : refais-la avant une décision importante.",
+            "en": "The study ages quickly: redo it before an important decision."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Préparer une nouvelle offre",
+              "en": "Prepare a new offer"
+            },
+            "ask": {
+              "fr": "Compare ces deux studios à mon offre et propose des angles qu'aucun des deux n'utilise.",
+              "en": "Compare these two studios with my offer and suggest angles neither of them uses."
+            },
+            "gain": {
+              "fr": "Des angles encore libres.",
+              "en": "Angles still open."
+            },
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief",
+            "icon": "search"
+          },
+          {
+            "title": {
+              "fr": "Répondre face à un rival",
+              "en": "Answer against a rival"
+            },
+            "ask": {
+              "fr": "Un prospect hésite avec ce concurrent. Prépare les objections probables et mes réponses, sans le dénigrer.",
+              "en": "A prospect is hesitating with this competitor. Prepare the likely objections and my answers, without running it down."
+            },
+            "gain": {
+              "fr": "Des réponses prêtes, sans dénigrer.",
+              "en": "Answers ready, without running anyone down."
+            },
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief",
+            "icon": "meeting"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Décris ton offre d'abord",
+              "en": "Describe your offer first"
+            },
+            "fr": "Dis ce que tu vends et à qui. Sans cela, il décrit les concurrents sans te situer.",
+            "en": "Say what you sell and to whom. Without that, it describes competitors without placing you.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief",
+            "icon": "brief"
+          },
+          {
+            "title": {
+              "fr": "Choisis un angle",
+              "en": "Choose an angle"
+            },
+            "fr": "Demande seulement les messages, les contenus ou les prix. Le rapport complet est long à lire.",
+            "en": "Ask only for the messages, the content or the prices. The full report is long to read.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief",
+            "icon": "refine"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Une information est-elle périmée ?",
+              "en": "Is a fact out of date?"
+            },
+            "fr": "Il lit des pages et des avis de dates différentes. Un ancien prix peut passer pour le prix actuel.",
+            "en": "It reads pages and reviews of different dates. An old price can pass for the current one.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief",
+            "icon": "link",
+            "workaround": {
+              "fr": "Demande le lien de chaque fait, puis ouvre ceux que tu comptes citer.",
+              "en": "Ask for the link behind each fact, then open the ones you plan to quote."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Anthropic — skill competitive-brief (plugin marketing)",
+            "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief"
+          },
+          {
+            "label": "Aide Claude — utiliser les skills",
+            "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+          }
+        ]
+      },
+      "provenance": "official",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 3,
+      "checked_on": "2026-12-28",
+      "risk": {
+        "level": "read_only",
+        "fr": "Il lit des pages publiques et rend un rapport : il ne modifie rien.",
+        "en": "It reads public pages and returns a report: it changes nothing."
+      },
+      "install_where": {
+        "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
+        "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
+      },
+      "layout": "directory",
+      "tags": [
+        {
+          "fr": "Concurrence",
+          "en": "Competitors"
+        },
+        {
+          "fr": "Marketing",
+          "en": "Marketing"
+        },
+        {
+          "fr": "Étude",
+          "en": "Research"
+        }
+      ],
+      "metrics": {
+        "read_on": "2026-12-28",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/competitive-brief"
+        },
+        "repo": "anthropics/knowledge-work-plugins",
+        "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+        "installs": 4000,
+        "first_seen": "2026-03-13",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/competitive-brief/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/competitive-brief/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/competitive-brief/security/snyk",
+            "audited_on": "2026-12-22",
+            "level": "medium",
+            "reason": {
+              "fr": "il lit des avis, des forums et des pages web : un contenu externe peut influencer l'IA",
+              "en": "it reads reviews, forums and web pages: outside content can steer the AI"
+            }
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il étudie le site, les contenus, les avis et l'actualité de chaque concurrent.",
+          "en": "It studies each competitor's site, content, reviews and news."
+        },
+        {
+          "fr": "Il compare les messages dans un tableau et montre les places libres.",
+          "en": "It compares the messages in a table and shows the open positions."
+        },
+        {
+          "fr": "Il finit par quelques actions à mener.",
+          "en": "It ends with a few actions to take."
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-28",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [
+          "recherches web sur les concurrents que tu nommes"
+        ],
+        "license": {
+          "id": "Apache-2.0",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 38705,
+        "last_update": "2026-03-13",
+        "read_on": "2026-12-28"
+      },
+      "skill_md": {
+        "path": "/skill-files/competitive-brief/SKILL.md",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/marketing/skills/competitive-brief/SKILL.md",
+        "license": "Apache-2.0",
+        "lines": 332,
+        "zip": {
+          "path": "/skill-files/competitive-brief/competitive-brief.zip",
+          "bytes": 9677
+        }
+      },
+      "host_name": "Claude"
+    },
+    {
       "slug": "connect-recommend",
       "name": "connect-recommend",
       "display_name": {
@@ -25348,6 +26048,373 @@
         }
       ],
       "host_name": "Stripe"
+    },
+    {
+      "slug": "contract-review",
+      "name": "contract-review",
+      "display_name": {
+        "fr": "Relecture de contrat",
+        "en": "Contract review"
+      },
+      "publisher": "Anthropic",
+      "official": true,
+      "host_tool": "claude",
+      "server": null,
+      "category": "documents",
+      "summary": {
+        "fr": "Relire un contrat et repérer ce qui mérite une négociation.",
+        "en": "Review a contract and spot what is worth negotiating."
+      },
+      "use_case": {
+        "fr": "Lit un contrat ou un accord de confidentialité, classe les clauses à risque et propose d'autres formulations.",
+        "en": "Reads a contract or a non-disclosure agreement, ranks the risky clauses and suggests other wording."
+      },
+      "example": {
+        "fr": "Relis ce contrat de prestation, je suis le prestataire, et dis-moi ce que je dois négocier.",
+        "en": "Review this service contract, I am the supplier, and tell me what I should negotiate."
+      },
+      "meta_description": {
+        "fr": "Skill officiel d'Anthropic : relire un contrat avant de signer, repérer les clauses à risque et préparer ta négociation. Ne remplace pas un avocat.",
+        "en": "Official Anthropic skill: review a contract before you sign, spot the risky clauses and prepare your negotiation. It does not replace a lawyer."
+      },
+      "audience": "everyone",
+      "agents": [
+        "claude",
+        "claude-code"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre Personnaliser > Plugins (Customize > Plugins), puis l'onglet Découvrir (Discover). Choisis « Small Business » et clique sur « Add ».",
+            "en": "In Claude, open Customize > Plugins, then the Discover tab. Choose “Small Business” and click “Add”."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude plugin install small-business@knowledge-work-plugins"
+        }
+      ],
+      "requires": {
+        "fr": "Dans Claude : le plugin Small Business et ton contrat, en fichier ou en texte collé.",
+        "en": "In Claude: the Small Business plugin and your contract, as a file or pasted text."
+      },
+      "verified_on": "2026-12-28",
+      "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review",
+      "sources": [
+        {
+          "label": "Anthropic — skill contract-review (plugin small-business)",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review"
+        },
+        {
+          "label": "Claude — plugin Small Business",
+          "url": "https://claude.com/marketplace/plugins/small-business"
+        },
+        {
+          "label": "Aide Claude — utiliser les plugins",
+          "url": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude"
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Chaque contrat mérite une seconde lecture : chaque clause gênante est citée, expliquée et reformulée. Ce n'est pas un avis juridique, et il te dit quoi montrer à un avocat.",
+          "en": "Before you sign, it is a good second read: each awkward clause is quoted, explained and reworded. It is not legal advice, and it tells you what to show a lawyer.",
+          "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review"
+        },
+        "what": {
+          "fr": "Il lit le contrat entier, annexes comprises, et classe les clauses en trois niveaux avec des idées de négociation.",
+          "en": "It reads the whole contract, schedules included, and sorts the clauses into three levels with negotiation ideas."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui donne une grille de relecture pensée pour une petite entreprise sans juriste.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one gives it a review grid made for a small business with no lawyer on staff."
+        },
+        "tagline": {
+          "fr": "Comprendre un contrat avant de le signer.",
+          "en": "Understand a contract before you sign it."
+        },
+        "without": {
+          "fr": "tu survoles les pages et tu signes en espérant que tout va bien.",
+          "en": "you skim the pages and sign, hoping all is well."
+        },
+        "with": {
+          "fr": "tu donnes le contrat, l'assistant te montre les clauses à négocier et comment le demander.",
+          "en": "you give the contract, the assistant shows you the clauses to negotiate and how to ask."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Anthropic",
+            "en": "Published by Anthropic"
+          },
+          {
+            "fr": "Un contrat en PDF, Word ou texte",
+            "en": "A contract in PDF, Word or text"
+          },
+          {
+            "fr": "Plugin à ajouter dans Claude",
+            "en": "Plugin to add in Claude"
+          }
+        ],
+        "verify": {
+          "fr": "Donne un contrat : la réponse doit citer les clauses exactes et finir par ce qu'un avocat devrait voir.",
+          "en": "Give a contract: the answer should quote the exact clauses and end with what a lawyer should see."
+        },
+        "for": {
+          "fr": "Tu reçois des contrats de clients et tu les signes seul.",
+          "en": "You receive client contracts and sign them on your own."
+        },
+        "not_for": {
+          "fr": "L'enjeu est lourd ou le litige a commencé : va voir un avocat.",
+          "en": "The stakes are high or a dispute has started: see a lawyer."
+        },
+        "origin": {
+          "label": "Dépôt GitHub d'Anthropic : plugin small-business, contract-review",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review"
+        },
+        "contains": [
+          {
+            "fr": "Paiement, responsabilité, résiliation et propriété de ton travail.",
+            "en": "Payment, liability, termination and ownership of your work."
+          },
+          {
+            "fr": "Périmètre, exclusivité, confidentialité et renouvellement automatique.",
+            "en": "Scope, exclusivity, confidentiality and automatic renewal."
+          },
+          {
+            "fr": "Trois niveaux : à refuser, à négocier, à connaître.",
+            "en": "Three levels: push back, negotiate, be aware."
+          },
+          {
+            "fr": "Un plan de négociation, point par point.",
+            "en": "A negotiation plan, point by point."
+          },
+          {
+            "fr": "Une version Word avec les changements proposés.",
+            "en": "A Word version with the suggested changes."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "C'est une lecture d'affaires, pas un conseil juridique.",
+            "en": "It is a business read, not legal advice."
+          },
+          {
+            "fr": "Ses repères de marché ne tiennent pas compte de ton pays : précise le droit applicable.",
+            "en": "Its market norms do not account for your country: state the governing law."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Relire un contrat client",
+              "en": "Review a client contract"
+            },
+            "ask": {
+              "fr": "Relis ce contrat, je suis le prestataire. Cite les clauses gênantes et propose une autre formulation.",
+              "en": "Review this contract, I am the supplier. Quote the awkward clauses and suggest other wording."
+            },
+            "gain": {
+              "fr": "Les clauses à négocier, citées.",
+              "en": "The clauses to negotiate, quoted."
+            },
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review",
+            "icon": "doc"
+          },
+          {
+            "title": {
+              "fr": "Vérifier un accord secret",
+              "en": "Check a confidentiality deal"
+            },
+            "ask": {
+              "fr": "Lis cet accord de confidentialité et dis-moi s'il m'empêche de travailler avec d'autres clients.",
+              "en": "Read this non-disclosure agreement and tell me whether it stops me working with other clients."
+            },
+            "gain": {
+              "fr": "Tes limites, en clair.",
+              "en": "Your limits, in plain words."
+            },
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review",
+            "icon": "search"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Dis de quel côté tu es",
+              "en": "Say which side you are on"
+            },
+            "fr": "Prestataire ou acheteur : la même clause n'a pas le même sens. Donne ton rôle dès la demande.",
+            "en": "Supplier or buyer: the same clause does not mean the same thing. Give your role in the request.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review",
+            "icon": "brief"
+          },
+          {
+            "title": {
+              "fr": "Donne aussi les annexes",
+              "en": "Give the schedules too"
+            },
+            "fr": "Les clauses dangereuses se cachent souvent à la fin. Joins le document complet.",
+            "en": "Dangerous clauses often hide at the end. Attach the full document.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review",
+            "icon": "link"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Prêt à signer après lui ?",
+              "en": "Ready to sign after it?"
+            },
+            "fr": "Non : il termine toujours par les points à montrer à un avocat. Son avis reste celui d'une IA.",
+            "en": "No: it always ends with the points to show a lawyer. Its view remains that of an AI.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review",
+            "icon": "limit",
+            "workaround": {
+              "fr": "Garde ces points et pose-les à un professionnel avant de signer.",
+              "en": "Keep these points and put them to a professional before you sign."
+            }
+          },
+          {
+            "title": {
+              "fr": "Copier le fichier seul suffit ?",
+              "en": "Is copying the file enough?"
+            },
+            "fr": "Non : il s'appuie sur des fiches communes au plugin, rangées hors de son dossier. Seul, il perd ces consignes.",
+            "en": "No: it relies on sheets shared across the plugin, kept outside its folder. On its own, it loses those instructions.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review",
+            "icon": "settings",
+            "workaround": {
+              "fr": "Ajoute le plugin Small Business entier depuis les réglages de Claude.",
+              "en": "Add the whole Small Business plugin from Claude's settings."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Anthropic — skill contract-review (plugin small-business)",
+            "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review"
+          },
+          {
+            "label": "Claude — plugin Small Business",
+            "url": "https://claude.com/marketplace/plugins/small-business"
+          },
+          {
+            "label": "Aide Claude — utiliser les plugins",
+            "url": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude"
+          }
+        ]
+      },
+      "provenance": "official",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 3,
+      "checked_on": "2026-12-28",
+      "risk": {
+        "level": "read_only",
+        "fr": "Il lit le contrat et propose une version corrigée. Il n'envoie rien à l'autre partie sans ton accord.",
+        "en": "It reads the contract and suggests a corrected version. It sends nothing to the other party without your approval."
+      },
+      "install_where": {
+        "fr": "Dans Claude : pour tout ton compte, avec le plugin Small Business (Personnaliser > Plugins). Dans Claude Code : avec la commande du dépôt.",
+        "en": "In Claude: for your whole account, with the Small Business plugin (Customize > Plugins). In Claude Code: with the repository's command."
+      },
+      "layout": "directory",
+      "tags": [
+        {
+          "fr": "Contrat",
+          "en": "Contract"
+        },
+        {
+          "fr": "Négociation",
+          "en": "Negotiation"
+        },
+        {
+          "fr": "Documents",
+          "en": "Documents"
+        }
+      ],
+      "metrics": {
+        "read_on": "2026-12-28",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/contract-review"
+        },
+        "repo": "anthropics/knowledge-work-plugins",
+        "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+        "installs": 3100,
+        "first_seen": "2026-01-31",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/contract-review/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/contract-review/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/contract-review/security/snyk",
+            "audited_on": "2026-12-18",
+            "level": "medium",
+            "reason": {
+              "fr": "il lit des contrats envoyés par d'autres : leur texte peut influencer l'IA",
+              "en": "it reads contracts sent by others: their text can steer the AI"
+            }
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il lit tout le contrat, annexes comprises, et cite les clauses exactes.",
+          "en": "It reads the whole contract, schedules included, and quotes the exact clauses."
+        },
+        {
+          "fr": "Il classe les risques et propose une autre formulation pour chacun.",
+          "en": "It ranks the risks and suggests other wording for each."
+        },
+        {
+          "fr": "Il finit par les points qui méritent un avocat.",
+          "en": "It ends with the points that deserve a lawyer."
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-28",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "Apache-2.0",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 38705,
+        "last_update": "2026-12-17",
+        "read_on": "2026-12-28"
+      },
+      "skill_md": {
+        "path": "/skill-files/contract-review/SKILL.md",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/contract-review/SKILL.md",
+        "license": "Apache-2.0",
+        "lines": 158
+      },
+      "host_name": "Claude"
     },
     {
       "slug": "design-critique",
@@ -26104,6 +27171,698 @@
         }
       ],
       "linked_tool": "microsoft-365",
+      "host_name": "Claude"
+    },
+    {
+      "slug": "draft-content",
+      "name": "draft-content",
+      "display_name": {
+        "fr": "Rédaction de contenu",
+        "en": "Content drafting"
+      },
+      "publisher": "Anthropic",
+      "official": true,
+      "host_tool": "claude",
+      "server": null,
+      "category": "creation",
+      "summary": {
+        "fr": "Rédiger un article, un post, une newsletter ou une page de vente.",
+        "en": "Draft an article, a post, a newsletter or a landing page."
+      },
+      "use_case": {
+        "fr": "Pose les bonnes questions, puis rédige un article, un post, une newsletter ou une page de vente.",
+        "en": "Asks the right questions, then drafts an article, a post, a newsletter or a landing page."
+      },
+      "example": {
+        "fr": "Rédige un article de blog sur le choix d'un logo, pour des artisans, ton simple et concret.",
+        "en": "Draft a blog article on choosing a logo, for tradespeople, in a plain, concrete tone."
+      },
+      "meta_description": {
+        "fr": "Skill officiel d'Anthropic : rédiger un article, un post, une newsletter ou une page de vente, avec titres au choix et conseils SEO. ZIP à importer.",
+        "en": "Official Anthropic skill: draft an article, a post, a newsletter or a landing page, with headline options and SEO tips. Import the ZIP in Claude."
+      },
+      "audience": "everyone",
+      "agents": [
+        "claude",
+        "claude-code"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Personnaliser > Compétences (Customize > Skills) avec « Upload a skill ».",
+            "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude plugin install marketing@knowledge-work-plugins"
+        }
+      ],
+      "requires": {
+        "fr": "Dans Claude : l'exécution de code activée. Une charte de ton, si tu en as une, donne un texte plus proche de toi.",
+        "en": "In Claude: code execution turned on. Tone guidelines, if you have some, give a text closer to you."
+      },
+      "verified_on": "2026-12-28",
+      "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content",
+      "sources": [
+        {
+          "label": "Anthropic — skill draft-content (plugin marketing)",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content"
+        },
+        {
+          "label": "Aide Claude — utiliser les skills",
+          "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Fini la page blanche : il te demande le sujet, le public et le message avant d'écrire. Le premier jet est bien construit, mais les exemples vécus doivent venir de toi.",
+          "en": "No more blank page: it asks for the topic, the audience and the message before writing. The first draft is well built, but the real-life examples must come from you.",
+          "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content"
+        },
+        "what": {
+          "fr": "Tu choisis un format et un sujet : l'assistant te questionne, puis rend un texte structuré avec plusieurs titres.",
+          "en": "You choose a format and a topic: the assistant asks you questions, then returns a structured text with several headlines."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui donne le plan attendu pour chaque format, de l'article au communiqué de presse.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one gives it the expected outline for each format, from article to press release."
+        },
+        "tagline": {
+          "fr": "Un premier jet bien construit, pour chaque format.",
+          "en": "A well-built first draft, for every format."
+        },
+        "without": {
+          "fr": "tu demandes un article et tu reçois un texte plat, sans public ni but.",
+          "en": "you ask for an article and get a flat text, with no audience or purpose."
+        },
+        "with": {
+          "fr": "l'assistant demande ce qu'il lui faut, puis rend un texte au bon format.",
+          "en": "the assistant asks for what it needs, then returns a text in the right format."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Anthropic",
+            "en": "Published by Anthropic"
+          },
+          {
+            "fr": "Aucun outil à brancher",
+            "en": "No tool to connect"
+          },
+          {
+            "fr": "Import du ZIP dans Claude",
+            "en": "Import the ZIP in Claude"
+          }
+        ],
+        "verify": {
+          "fr": "Demande un article sans rien préciser : il doit te questionner sur le public, les messages et le ton.",
+          "en": "Ask for an article with no detail: it should ask you about the audience, the messages and the tone."
+        },
+        "for": {
+          "fr": "Tu écris pour toi ou pour des clients, dans plusieurs formats.",
+          "en": "You write for yourself or for clients, in several formats."
+        },
+        "not_for": {
+          "fr": "Tu cherches une série d'e-mails automatiques : prends le skill Série d'e-mails.",
+          "en": "You want a series of automated emails: use the Email sequence skill."
+        },
+        "origin": {
+          "label": "Dépôt GitHub d'Anthropic : plugin marketing, draft-content",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content"
+        },
+        "contains": [
+          {
+            "fr": "Le plan d'un article, avec plusieurs titres.",
+            "en": "The outline of an article, with several headlines."
+          },
+          {
+            "fr": "Les codes de chaque réseau social.",
+            "en": "The codes of each social network."
+          },
+          {
+            "fr": "Une newsletter, avec objet et texte d'aperçu.",
+            "en": "A newsletter, with subject line and preview text."
+          },
+          {
+            "fr": "Une page de vente, un communiqué, une étude de cas.",
+            "en": "A landing page, a press release, a case study."
+          },
+          {
+            "fr": "Des conseils SEO : mot-clé, liens et description.",
+            "en": "SEO tips: keyword, links and description."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il laisse des emplacements vides pour les citations et les chiffres : à toi de les fournir.",
+            "en": "It leaves blanks for quotes and figures: you provide them."
+          },
+          {
+            "fr": "Les conseils SEO sont généraux : il ne mesure pas les recherches réelles.",
+            "en": "The SEO tips are general: it does not measure real searches."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Écrire un article de blog",
+              "en": "Write a blog article"
+            },
+            "ask": {
+              "fr": "Rédige un article sur le choix d'un logo, pour des artisans, avec plusieurs titres et un appel à me contacter.",
+              "en": "Draft an article on choosing a logo, for tradespeople, with several headlines and a call to contact me."
+            },
+            "gain": {
+              "fr": "Un article structuré à relire.",
+              "en": "A structured article to review."
+            },
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content",
+            "icon": "doc"
+          },
+          {
+            "title": {
+              "fr": "Raconter un projet client",
+              "en": "Tell a client project"
+            },
+            "ask": {
+              "fr": "Fais une étude de cas à partir de ces notes de projet et demande-moi les chiffres qui manquent.",
+              "en": "Write a case study from these project notes and ask me for the missing figures."
+            },
+            "gain": {
+              "fr": "Une étude de cas à publier.",
+              "en": "A case study to publish."
+            },
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content",
+            "icon": "feedback"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Donne ton vrai ton",
+              "en": "Give your real tone"
+            },
+            "fr": "Colle un texte que tu aimes, ou ta charte. Sinon, il écrit sur un ton neutre et professionnel.",
+            "en": "Paste a text you like, or your guidelines. Otherwise, it writes in a neutral, professional tone.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content",
+            "icon": "copy"
+          },
+          {
+            "title": {
+              "fr": "Demande une variante",
+              "en": "Ask for a variation"
+            },
+            "fr": "À la fin, demande le même contenu pour un autre canal. Il garde le message et change la forme.",
+            "en": "At the end, ask for the same content for another channel. It keeps the message and changes the form.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content",
+            "icon": "refine"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Un chiffre sans source ?",
+              "en": "A figure with no source?"
+            },
+            "fr": "Le plan demande des exemples et des données. L'IA peut en proposer qui n'existent pas.",
+            "en": "The outline calls for examples and data. The AI may suggest some that do not exist.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content",
+            "icon": "draft",
+            "workaround": {
+              "fr": "Fournis tes propres chiffres et retire tout ce que tu ne peux pas prouver.",
+              "en": "Provide your own figures and remove anything you cannot prove."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Anthropic — skill draft-content (plugin marketing)",
+            "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content"
+          },
+          {
+            "label": "Aide Claude — utiliser les skills",
+            "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+          }
+        ]
+      },
+      "provenance": "official",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 3,
+      "checked_on": "2026-12-28",
+      "risk": {
+        "level": "read_only",
+        "fr": "Il rédige du texte et ne publie rien : vérifie les faits avant de mettre en ligne.",
+        "en": "It writes text and publishes nothing: check the facts before you put it online."
+      },
+      "install_where": {
+        "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
+        "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
+      },
+      "layout": "directory",
+      "tags": [
+        {
+          "fr": "Rédaction",
+          "en": "Writing"
+        },
+        {
+          "fr": "Blog",
+          "en": "Blog"
+        },
+        {
+          "fr": "Marketing",
+          "en": "Marketing"
+        }
+      ],
+      "metrics": {
+        "read_on": "2026-12-28",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/draft-content"
+        },
+        "repo": "anthropics/knowledge-work-plugins",
+        "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+        "installs": 3400,
+        "first_seen": "2026-03-13",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/draft-content/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/draft-content/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/draft-content/security/snyk"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il demande le sujet, le public, les messages et le ton avant d'écrire.",
+          "en": "It asks for the topic, audience, messages and tone before writing."
+        },
+        {
+          "fr": "Il suit le plan propre à chaque format : article, post, newsletter, page de vente.",
+          "en": "It follows the outline of each format: article, post, newsletter, landing page."
+        },
+        {
+          "fr": "Il propose plusieurs titres et des conseils SEO.",
+          "en": "It offers several headlines and SEO tips."
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-28",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "Apache-2.0",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 38705,
+        "last_update": "2026-03-13",
+        "read_on": "2026-12-28"
+      },
+      "skill_md": {
+        "path": "/skill-files/draft-content/SKILL.md",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/marketing/skills/draft-content/SKILL.md",
+        "license": "Apache-2.0",
+        "lines": 118,
+        "zip": {
+          "path": "/skill-files/draft-content/draft-content.zip",
+          "bytes": 6541
+        }
+      },
+      "host_name": "Claude"
+    },
+    {
+      "slug": "email-sequence",
+      "name": "email-sequence",
+      "display_name": {
+        "fr": "Série d'e-mails",
+        "en": "Email sequence"
+      },
+      "publisher": "Anthropic",
+      "official": true,
+      "host_tool": "claude",
+      "server": null,
+      "category": "email-productivity",
+      "summary": {
+        "fr": "Écrire une série d'e-mails automatiques, du premier au dernier.",
+        "en": "Write a series of automated emails, from first to last."
+      },
+      "use_case": {
+        "fr": "Conçoit une série de bienvenue, de relance ou de lancement : textes, objets, délais et conditions de sortie.",
+        "en": "Designs a welcome, follow-up or launch series: texts, subject lines, timing and exit conditions."
+      },
+      "example": {
+        "fr": "Écris une série de bienvenue pour les inscrits à ma newsletter de photographe.",
+        "en": "Write a welcome series for the subscribers to my photography newsletter."
+      },
+      "meta_description": {
+        "fr": "Skill officiel d'Anthropic : écrire une série d'e-mails de bienvenue, de relance ou de lancement, avec objets, délais et conditions. ZIP à importer.",
+        "en": "Official Anthropic skill: write a welcome, follow-up or launch email series, with subject lines, timing and exit conditions. Import the ZIP."
+      },
+      "audience": "everyone",
+      "agents": [
+        "claude",
+        "claude-code"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Personnaliser > Compétences (Customize > Skills) avec « Upload a skill ».",
+            "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude plugin install marketing@knowledge-work-plugins"
+        }
+      ],
+      "requires": {
+        "fr": "Dans Claude : l'exécution de code activée. Ton outil d'e-mailing n'a pas besoin d'être branché.",
+        "en": "In Claude: code execution turned on. Your email tool does not need to be connected."
+      },
+      "verified_on": "2026-12-28",
+      "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence",
+      "sources": [
+        {
+          "label": "Anthropic — skill email-sequence (plugin marketing)",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence"
+        },
+        {
+          "label": "Aide Claude — utiliser les skills",
+          "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Penser la série avant d'écrire change tout : chaque message a un rôle, jusqu'à la sortie. Il reste à recopier les textes dans ton outil d'envoi.",
+          "en": "Planning the series before writing changes everything: each message has a role, and readers leave once they have acted. You still have to copy the texts into your sending tool.",
+          "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence"
+        },
+        "what": {
+          "fr": "Tu donnes le but et le public : l'assistant rend tous les messages, leur rythme et un schéma du parcours.",
+          "en": "You give the goal and the audience: the assistant returns every message, their pace and a diagram of the journey."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à construire une suite d'e-mails qui se répondent, avec un début et une fin.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to build linked emails, with a start and an end."
+        },
+        "tagline": {
+          "fr": "Toute ta série d'e-mails, prête à copier dans ton outil.",
+          "en": "Your whole email series, ready to copy into your tool."
+        },
+        "without": {
+          "fr": "tu écris un premier e-mail, puis tu ne sais plus quoi dire ensuite.",
+          "en": "you write a first email, then no longer know what to say next."
+        },
+        "with": {
+          "fr": "tu reçois la série complète, avec le moment d'envoi de chaque message.",
+          "en": "you get the full series, with the sending time of each message."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Anthropic",
+            "en": "Published by Anthropic"
+          },
+          {
+            "fr": "Textes prêts à copier",
+            "en": "Texts ready to copy"
+          },
+          {
+            "fr": "Import du ZIP dans Claude",
+            "en": "Import the ZIP in Claude"
+          }
+        ],
+        "verify": {
+          "fr": "Demande une série de bienvenue : tu dois recevoir des objets au choix, les textes et un schéma du parcours.",
+          "en": "Ask for a welcome series: you should get subject lines, texts and a diagram of the journey."
+        },
+        "for": {
+          "fr": "Tu as une liste d'inscrits et aucun message automatique.",
+          "en": "You have a subscriber list and no automated message."
+        },
+        "not_for": {
+          "fr": "Tu envoies une seule newsletter : le skill Rédaction de contenu suffit.",
+          "en": "You send a single newsletter: the Content drafting skill is enough."
+        },
+        "origin": {
+          "label": "Dépôt GitHub d'Anthropic : plugin marketing, email-sequence",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence"
+        },
+        "contains": [
+          {
+            "fr": "Des modèles : bienvenue, relance, lancement, reconquête et autres.",
+            "en": "Templates: welcome, follow-up, launch, win-back and more."
+          },
+          {
+            "fr": "Plusieurs objets et un texte d'aperçu par message.",
+            "en": "Several subject lines and a preview text per message."
+          },
+          {
+            "fr": "Le moment d'envoi de chaque message.",
+            "en": "The sending time of each message."
+          },
+          {
+            "fr": "Les conditions qui font sortir quelqu'un de la série.",
+            "en": "The conditions that take someone out of the series."
+          },
+          {
+            "fr": "Des idées de comparaison et les chiffres à suivre.",
+            "en": "Comparison ideas and the figures to follow."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il écrit la série mais ne la programme pas dans ton outil.",
+            "en": "It writes the series but does not schedule it in your tool."
+          },
+          {
+            "fr": "Ses repères de résultats sont des moyennes : compare plutôt avec tes propres envois.",
+            "en": "Its result benchmarks are averages: compare with your own sends instead."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Accueillir de nouveaux inscrits",
+              "en": "Welcome new subscribers"
+            },
+            "ask": {
+              "fr": "Écris une série de bienvenue pour ma newsletter de photographe, avec une offre dans le dernier message.",
+              "en": "Write a welcome series for my photography newsletter, with an offer in the last message."
+            },
+            "gain": {
+              "fr": "Une série prête à programmer.",
+              "en": "A series ready to schedule."
+            },
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence",
+            "icon": "email"
+          },
+          {
+            "title": {
+              "fr": "Réveiller d'anciens clients",
+              "en": "Wake up past customers"
+            },
+            "ask": {
+              "fr": "Prépare une courte série pour des clients sans nouvelles depuis longtemps, sans remise.",
+              "en": "Prepare a short series for customers I have not heard from in a long time, with no discount."
+            },
+            "gain": {
+              "fr": "Des clients recontactés sans forcer.",
+              "en": "Customers contacted again, without pressure."
+            },
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence",
+            "icon": "feedback"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Dis quand la série s'arrête",
+              "en": "Say when the series stops"
+            },
+            "fr": "Précise l'action attendue : une réponse, un achat, un rendez-vous. Le skill en fait la sortie de la série.",
+            "en": "State the action you expect: a reply, a purchase, a meeting. The skill makes it the exit of the series.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence",
+            "icon": "brief"
+          },
+          {
+            "title": {
+              "fr": "Vérifie les branches",
+              "en": "Check the branches"
+            },
+            "fr": "Une série avec des conditions demande un outil d'envoi qui les gère. Demande une version simple sinon.",
+            "en": "A series with conditions needs a sending tool that handles them. Ask for a simple version otherwise.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence",
+            "icon": "settings"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Trop de messages ?",
+              "en": "Too many messages?"
+            },
+            "fr": "Sans consigne, il suit la longueur type de chaque modèle. Elle peut être trop forte pour une petite liste.",
+            "en": "With no instruction, it follows the usual length of each template. That can be too much for a small list.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence",
+            "icon": "mail",
+            "workaround": {
+              "fr": "Fixe toi-même le nombre de messages et leur rythme.",
+              "en": "Set the number of messages and their pace yourself."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Anthropic — skill email-sequence (plugin marketing)",
+            "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence"
+          },
+          {
+            "label": "Aide Claude — utiliser les skills",
+            "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+          }
+        ]
+      },
+      "provenance": "official",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 3,
+      "checked_on": "2026-12-28",
+      "risk": {
+        "level": "read_only",
+        "fr": "Il écrit les messages et n'envoie rien : relis tes liens et tes offres avant de programmer.",
+        "en": "It writes the messages and sends nothing: reread your links and offers before scheduling."
+      },
+      "install_where": {
+        "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
+        "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
+      },
+      "layout": "directory",
+      "tags": [
+        {
+          "fr": "E-mail",
+          "en": "Email"
+        },
+        {
+          "fr": "Marketing",
+          "en": "Marketing"
+        },
+        {
+          "fr": "Newsletter",
+          "en": "Newsletter"
+        }
+      ],
+      "metrics": {
+        "read_on": "2026-12-28",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/email-sequence"
+        },
+        "repo": "anthropics/knowledge-work-plugins",
+        "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+        "installs": 3400,
+        "first_seen": "2026-03-13",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/email-sequence/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/email-sequence/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/email-sequence/security/snyk",
+            "audited_on": "2026-12-22",
+            "level": "medium",
+            "reason": {
+              "fr": "branché à un CRM, il peut lire des textes saisis par tes contacts, qui peuvent influencer l'IA",
+              "en": "connected to a CRM, it can read text typed by your contacts, which can steer the AI"
+            }
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il donne un rôle à chaque message avant d'écrire.",
+          "en": "It gives each message a role before writing."
+        },
+        {
+          "fr": "Il rend les textes, plusieurs objets et le moment d'envoi.",
+          "en": "It returns the texts, several subject lines and the sending time."
+        },
+        {
+          "fr": "Il prévoit quand quelqu'un sort de la série.",
+          "en": "It plans when someone leaves the series."
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-28",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "Apache-2.0",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 38705,
+        "last_update": "2026-03-13",
+        "read_on": "2026-12-28"
+      },
+      "skill_md": {
+        "path": "/skill-files/email-sequence/SKILL.md",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/marketing/skills/email-sequence/SKILL.md",
+        "license": "Apache-2.0",
+        "lines": 221,
+        "zip": {
+          "path": "/skill-files/email-sequence/email-sequence.zip",
+          "bytes": 8934
+        }
+      },
       "host_name": "Claude"
     },
     {
@@ -29435,6 +31194,345 @@
       "host_name": "Figma"
     },
     {
+      "slug": "frontend-design",
+      "name": "frontend-design",
+      "display_name": {
+        "fr": "Design de page web",
+        "en": "Web page design"
+      },
+      "publisher": "Anthropic",
+      "official": true,
+      "host_tool": "claude",
+      "server": null,
+      "category": "design-tools",
+      "summary": {
+        "fr": "Créer une page web qui ne ressemble pas aux autres.",
+        "en": "Create a web page that does not look like all the others."
+      },
+      "use_case": {
+        "fr": "Pousse l'IA à choisir un style propre à ton projet : couleurs, polices, mise en page.",
+        "en": "Pushes the AI to choose a style specific to your project: colours, fonts, layout."
+      },
+      "example": {
+        "fr": "Crée la page d'accueil d'un torréfacteur de quartier, sans style de page générée par IA.",
+        "en": "Create the home page of a local coffee roaster, without the look of an AI-made page."
+      },
+      "meta_description": {
+        "fr": "Skill officiel d'Anthropic : créer une page web au style propre à ton projet, sans l'allure d'une page générée par IA. ZIP à importer dans Claude.",
+        "en": "Official Anthropic skill: create a web page with a style of its own, without the look of an AI-made page. Import the ZIP in Claude."
+      },
+      "audience": "everyone",
+      "agents": [
+        "claude",
+        "claude-code"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Personnaliser > Compétences (Customize > Skills) avec « Upload a skill ».",
+            "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude plugin marketplace add anthropics/skills"
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude plugin install example-skills@anthropic-agent-skills"
+        }
+      ],
+      "requires": {
+        "fr": "Dans Claude : l'exécution de code activée. Un brief précis compte plus que tout réglage.",
+        "en": "In Claude: code execution turned on. A precise brief matters more than any setting."
+      },
+      "verified_on": "2026-12-28",
+      "docs_url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "sources": [
+        {
+          "label": "Anthropic — skill frontend-design",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+        },
+        {
+          "label": "Aide Claude — utiliser les skills",
+          "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Les pages faites par IA se ressemblent, et ce skill nomme justement leurs tics pour les éviter. Il aide pour une maquette ou une page simple, mais ne remplace pas un vrai travail de marque.",
+          "en": "AI-made pages look alike, and this skill names their habits so as to avoid them. It helps with a mock-up or a simple page, but does not replace real brand work.",
+          "source": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+        },
+        "what": {
+          "fr": "Tu décris un projet : l'assistant propose une direction, la critique, puis écrit la page.",
+          "en": "You describe a project: the assistant suggests a direction, critiques it, then writes the page."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui demande de travailler comme un directeur artistique, avec des choix assumés.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one asks it to work like an art director, making deliberate choices."
+        },
+        "tagline": {
+          "fr": "Une page web avec un vrai parti pris.",
+          "en": "A web page with a real point of view."
+        },
+        "without": {
+          "fr": "tu reçois la même page beige à cartes arrondies que tout le monde.",
+          "en": "you get the same beige page with rounded cards as everyone else."
+        },
+        "with": {
+          "fr": "tu reçois un plan de style propre au sujet, puis une page qui le suit.",
+          "en": "you get a style plan specific to the subject, then a page that follows it."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Anthropic",
+            "en": "Published by Anthropic"
+          },
+          {
+            "fr": "Rend une page en code",
+            "en": "Returns a page as code"
+          },
+          {
+            "fr": "Import du ZIP dans Claude",
+            "en": "Import the ZIP in Claude"
+          }
+        ],
+        "verify": {
+          "fr": "Demande une page : il doit d'abord te montrer un plan avec couleurs, polices et mise en page.",
+          "en": "Ask for a page: it should first show you a plan with colours, fonts and layout."
+        },
+        "for": {
+          "fr": "Tu montres des maquettes ou tu crées des pages simples avec l'IA.",
+          "en": "You show mock-ups or create simple pages with AI."
+        },
+        "not_for": {
+          "fr": "Ton site vit dans un éditeur visuel : reprendre du code n'y est pas simple.",
+          "en": "Your site lives in a visual editor: bringing code in is not simple."
+        },
+        "origin": {
+          "label": "Dépôt GitHub d'Anthropic : skills, frontend-design",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+        },
+        "contains": [
+          {
+            "fr": "Un plan : couleurs, polices, mise en page et principes.",
+            "en": "A plan: colours, fonts, layout and principles."
+          },
+          {
+            "fr": "La liste des tics visuels des pages faites par IA.",
+            "en": "A list of the visual habits of AI-made pages."
+          },
+          {
+            "fr": "Des règles de lisibilité, sur mobile comme sur ordinateur.",
+            "en": "Readability rules, on mobile as on a computer."
+          },
+          {
+            "fr": "Des conseils pour écrire des boutons et des messages clairs.",
+            "en": "Tips for writing clear buttons and messages."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il rend du code : pour mettre la page en ligne, il te faut un hébergement.",
+            "en": "It returns code: to put the page online, you need hosting."
+          },
+          {
+            "fr": "Il invente les textes manquants si ton brief n'en donne pas.",
+            "en": "It makes up missing texts if your brief gives none."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Maquetter une page d'accueil",
+              "en": "Mock up a home page"
+            },
+            "ask": {
+              "fr": "Crée la page d'accueil d'un torréfacteur de quartier. Montre-moi d'abord ton plan de style.",
+              "en": "Create the home page of a local coffee roaster. Show me your style plan first."
+            },
+            "gain": {
+              "fr": "Une maquette à montrer au client.",
+              "en": "A mock-up to show the client."
+            },
+            "source": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+            "icon": "web"
+          },
+          {
+            "title": {
+              "fr": "Refaire une page trop banale",
+              "en": "Rework a bland page"
+            },
+            "ask": {
+              "fr": "Voici le code de ma page. Garde le contenu et propose une direction visuelle plus personnelle.",
+              "en": "Here is my page's code. Keep the content and suggest a more personal visual direction."
+            },
+            "gain": {
+              "fr": "Une page qui te ressemble.",
+              "en": "A page that looks like you."
+            },
+            "source": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+            "icon": "design"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Fixe ce qui est non négociable",
+              "en": "Set what is fixed"
+            },
+            "fr": "Donne tes couleurs, ta police ou un style à garder. Ton brief passe avant les règles du skill.",
+            "en": "Give your colours, your font or a style to keep. Your brief comes before the skill's rules.",
+            "source": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+            "icon": "brand"
+          },
+          {
+            "title": {
+              "fr": "Discute le plan d'abord",
+              "en": "Discuss the plan first"
+            },
+            "fr": "Corrige la direction avant que la page soit écrite. C'est plus simple que de reprendre le résultat.",
+            "en": "Correct the direction before the page is written. It is simpler than reworking the result.",
+            "source": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+            "icon": "approve"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Des textes inventés ?",
+              "en": "Texts you did not write?"
+            },
+            "fr": "Sans contenu fourni, il rédige des textes d'exemple. Un avis ou un chiffre inventé peut passer inaperçu.",
+            "en": "With no content provided, it writes sample texts. An invented review or figure can go unnoticed.",
+            "source": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+            "icon": "draft",
+            "workaround": {
+              "fr": "Fournis tes vrais textes et relis toute la page avant de la publier.",
+              "en": "Provide your real texts and reread the whole page before publishing."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Anthropic — skill frontend-design",
+            "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+          },
+          {
+            "label": "Aide Claude — utiliser les skills",
+            "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+          }
+        ]
+      },
+      "provenance": "official",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 3,
+      "checked_on": "2026-12-28",
+      "risk": {
+        "level": "read_only",
+        "fr": "Il écrit le code d'une page et ne met rien en ligne : relis les textes avant de publier.",
+        "en": "It writes the code of a page and puts nothing online: reread the texts before publishing."
+      },
+      "install_where": {
+        "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
+        "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
+      },
+      "layout": "directory",
+      "tags": [
+        {
+          "fr": "Design",
+          "en": "Design"
+        },
+        {
+          "fr": "Site web",
+          "en": "Website"
+        },
+        {
+          "fr": "Maquette",
+          "en": "Mock-up"
+        }
+      ],
+      "metrics": {
+        "read_on": "2026-12-28",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/anthropics/skills/frontend-design"
+        },
+        "repo": "anthropics/skills",
+        "repo_url": "https://github.com/anthropics/skills",
+        "installs": 1300000,
+        "first_seen": "2026-01-19",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/skills/frontend-design/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/skills/frontend-design/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/skills/frontend-design/security/snyk"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il propose une direction visuelle propre à ton sujet, puis la critique.",
+          "en": "It suggests a visual direction specific to your subject, then critiques it."
+        },
+        {
+          "fr": "Il évite les tics visuels des pages faites par IA.",
+          "en": "It avoids the visual habits of AI-made pages."
+        },
+        {
+          "fr": "Il écrit la page, lisible sur mobile, avec des textes clairs.",
+          "en": "It writes the page, readable on mobile, with clear texts."
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-28",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [],
+        "license": {
+          "id": "Apache-2.0",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 212835,
+        "last_update": "2026-09-03",
+        "read_on": "2026-12-28"
+      },
+      "skill_md": {
+        "path": "/skill-files/frontend-design/SKILL.md",
+        "source": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+        "license": "Apache-2.0",
+        "lines": 72,
+        "zip": {
+          "path": "/skill-files/frontend-design/frontend-design.zip",
+          "bytes": 8234
+        }
+      },
+      "host_name": "Claude"
+    },
+    {
       "slug": "google-analytics-admin-api-basics",
       "name": "google-analytics-admin-api-basics",
       "display_name": {
@@ -30651,6 +32749,375 @@
         "lines": 160
       },
       "host_name": "HubSpot"
+    },
+    {
+      "slug": "invoice-chase",
+      "name": "invoice-chase",
+      "display_name": {
+        "fr": "Relance de factures",
+        "en": "Invoice chaser"
+      },
+      "publisher": "Anthropic",
+      "official": true,
+      "host_tool": "claude",
+      "server": null,
+      "category": "finance",
+      "summary": {
+        "fr": "Relancer les factures en retard, avec le bon ton.",
+        "en": "Chase overdue invoices, in the right tone."
+      },
+      "use_case": {
+        "fr": "Repère les factures en retard, écarte celles qui semblent payées, puis rédige une relance adaptée à chaque client.",
+        "en": "Finds overdue invoices, sets aside those that look paid, then writes a reminder suited to each customer."
+      },
+      "example": {
+        "fr": "Relance mes clients en retard de paiement : un message chacun, sans rien envoyer.",
+        "en": "Chase my late-paying customers: one message each, without sending anything."
+      },
+      "meta_description": {
+        "fr": "Skill officiel d'Anthropic : relancer les factures en retard avec un ton adapté à chaque client. Rien ne part sans ton accord, même sans outil branché.",
+        "en": "Official Anthropic skill: chase overdue invoices in a tone suited to each customer. Nothing goes out without your approval, even with no tool connected."
+      },
+      "audience": "everyone",
+      "agents": [
+        "claude",
+        "claude-code"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre Personnaliser > Plugins (Customize > Plugins), puis l'onglet Découvrir (Discover). Choisis « Small Business » et clique sur « Add ».",
+            "en": "In Claude, open Customize > Plugins, then the Discover tab. Choose “Small Business” and click “Add”."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude plugin install small-business@knowledge-work-plugins"
+        }
+      ],
+      "requires": {
+        "fr": "Dans Claude : le plugin Small Business. Un export de tes factures en retard suffit, un outil de facturation branché évite l'export.",
+        "en": "In Claude: the Small Business plugin. An export of your overdue invoices is enough, a connected billing tool saves you the export."
+      },
+      "verified_on": "2026-12-28",
+      "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase",
+      "sources": [
+        {
+          "label": "Anthropic — skill invoice-chase (plugin small-business)",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase"
+        },
+        {
+          "label": "Claude — plugin Small Business",
+          "url": "https://claude.com/marketplace/plugins/small-business"
+        },
+        {
+          "label": "Aide Claude — utiliser les plugins",
+          "url": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude"
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Relancer sans vexer un bon client, c'est tout l'intérêt : le ton suit son historique de paiement. Tu relis chaque message, et rien ne part sans ton accord.",
+          "en": "Chasing without upsetting a good customer is the whole point: the tone follows their payment history. You reread every message, and nothing goes out without your approval.",
+          "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase"
+        },
+        "what": {
+          "fr": "Il part de tes factures en retard, écarte les clients qui semblent avoir payé et rédige un message par client.",
+          "en": "It starts from your overdue invoices, sets aside customers who seem to have paid and writes one message per customer."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à relancer tes factures en retard, du message amical au rappel ferme.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to chase your overdue invoices, from a friendly note to a firm reminder."
+        },
+        "tagline": {
+          "fr": "Une relance par client, au bon ton, que tu valides.",
+          "en": "One reminder per customer, in the right tone, that you approve."
+        },
+        "without": {
+          "fr": "tu repousses les relances, puis tu cherches tes mots pour chaque client.",
+          "en": "you put reminders off, then search for the right words for each customer."
+        },
+        "with": {
+          "fr": "tu donnes tes factures en retard, l'assistant te montre un tableau et un message par client.",
+          "en": "you give your overdue invoices, the assistant shows you a table and one message per customer."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Anthropic",
+            "en": "Published by Anthropic"
+          },
+          {
+            "fr": "Marche avec un simple export",
+            "en": "Works with a simple export"
+          },
+          {
+            "fr": "Plugin à ajouter dans Claude",
+            "en": "Plugin to add in Claude"
+          }
+        ],
+        "verify": {
+          "fr": "Donne un export de factures en retard : tu dois voir un tableau, puis chaque message en entier.",
+          "en": "Give an export of overdue invoices: you should see a table, then each message in full."
+        },
+        "for": {
+          "fr": "Tu factures des clients et tu relances toujours trop tard.",
+          "en": "You invoice customers and always chase too late."
+        },
+        "not_for": {
+          "fr": "Ton outil de facturation envoie déjà des relances qui te conviennent.",
+          "en": "Your billing tool already sends reminders that suit you."
+        },
+        "origin": {
+          "label": "Dépôt GitHub d'Anthropic : plugin small-business, invoice-chase",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase"
+        },
+        "contains": [
+          {
+            "fr": "Tri des factures en retard et des paiements récents.",
+            "en": "Sorting of overdue invoices and recent payments."
+          },
+          {
+            "fr": "Trois tons : amical, neutre ou ferme, selon l'historique du client.",
+            "en": "Three tones: friendly, neutral or firm, based on the customer's history."
+          },
+          {
+            "fr": "Un seul message par client, même avec plusieurs factures.",
+            "en": "One message per customer, even with several invoices."
+          },
+          {
+            "fr": "Un tableau de contrôle avant tout envoi.",
+            "en": "A table to check before anything is sent."
+          },
+          {
+            "fr": "Des exemples de relance amicale et de relance ferme.",
+            "en": "Examples of a friendly and a firm reminder."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Hors PayPal, il prépare des brouillons d'e-mail : c'est toi qui les envoies.",
+            "en": "Outside PayPal, it prepares email drafts: you are the one who sends them."
+          },
+          {
+            "fr": "Avec peu de factures passées, il ne peut pas juger un client et reste sur un ton neutre.",
+            "en": "With few past invoices, it cannot judge a customer and keeps a neutral tone."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Relancer sans outil branché",
+              "en": "Chase with no tool connected"
+            },
+            "ask": {
+              "fr": "Voici l'export de mes factures en retard. Prépare une relance par client et montre-moi le tableau d'abord.",
+              "en": "Here is my overdue invoice export. Prepare one reminder per customer and show me the table first."
+            },
+            "gain": {
+              "fr": "Des relances prêtes à envoyer.",
+              "en": "Reminders ready to send."
+            },
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase",
+            "icon": "unpaid"
+          },
+          {
+            "title": {
+              "fr": "Regrouper plusieurs factures",
+              "en": "Group several invoices"
+            },
+            "ask": {
+              "fr": "Ce client a plusieurs factures en retard. Écris un seul message, ferme et poli, avec la liste et le total.",
+              "en": "This customer has several overdue invoices. Write a single message, firm and polite, with the list and the total."
+            },
+            "gain": {
+              "fr": "Un seul message, avec le total.",
+              "en": "A single message, with the total."
+            },
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase",
+            "icon": "invoice"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Demande le tableau d'abord",
+              "en": "Ask for the table first"
+            },
+            "fr": "Il liste client, montant, retard et ton choisi. Corrige un ton ici, avant de lire les messages.",
+            "en": "It lists customer, amount, delay and chosen tone. Correct a tone here, before reading the messages.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase",
+            "icon": "approve"
+          },
+          {
+            "title": {
+              "fr": "Donne les paiements récents",
+              "en": "Give recent payments"
+            },
+            "fr": "Sans outil de paiement branché, ajoute tes derniers encaissements. Tu évites de relancer quelqu'un qui vient de payer.",
+            "en": "With no payment tool connected, add your latest payments received. You avoid chasing someone who has just paid.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase",
+            "icon": "invoice"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Un client a déjà payé ?",
+              "en": "Has a customer already paid?"
+            },
+            "fr": "Le rapprochement se fait par e-mail ou par nom. Avec un nom seul, il garde le client et te demande de vérifier.",
+            "en": "Matching is done by email or by name. With a name alone, it keeps the customer and asks you to check.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase",
+            "icon": "confirm",
+            "workaround": {
+              "fr": "Regarde les lignes marquées à vérifier avant de donner ton accord.",
+              "en": "Look at the rows marked to verify before you approve."
+            }
+          },
+          {
+            "title": {
+              "fr": "Copier le fichier seul suffit ?",
+              "en": "Is copying the file enough?"
+            },
+            "fr": "Non : il s'appuie sur des fiches communes au plugin, rangées hors de son dossier. Seul, il perd ces consignes.",
+            "en": "No: it relies on sheets shared across the plugin, kept outside its folder. On its own, it loses those instructions.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase",
+            "icon": "settings",
+            "workaround": {
+              "fr": "Ajoute le plugin Small Business entier depuis les réglages de Claude.",
+              "en": "Add the whole Small Business plugin from Claude's settings."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Anthropic — skill invoice-chase (plugin small-business)",
+            "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase"
+          },
+          {
+            "label": "Claude — plugin Small Business",
+            "url": "https://claude.com/marketplace/plugins/small-business"
+          },
+          {
+            "label": "Aide Claude — utiliser les plugins",
+            "url": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude"
+          }
+        ]
+      },
+      "provenance": "official",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 3,
+      "checked_on": "2026-12-28",
+      "risk": {
+        "level": "network",
+        "fr": "Il peut envoyer une relance par PayPal ou préparer des brouillons, seulement après ton accord.",
+        "en": "It can send a reminder through PayPal or prepare drafts, only after your approval."
+      },
+      "install_where": {
+        "fr": "Dans Claude : pour tout ton compte, avec le plugin Small Business (Personnaliser > Plugins). Dans Claude Code : avec la commande du dépôt.",
+        "en": "In Claude: for your whole account, with the Small Business plugin (Customize > Plugins). In Claude Code: with the repository's command."
+      },
+      "layout": "directory",
+      "tags": [
+        {
+          "fr": "Factures",
+          "en": "Invoices"
+        },
+        {
+          "fr": "Relance",
+          "en": "Reminders"
+        },
+        {
+          "fr": "E-mail",
+          "en": "Email"
+        }
+      ],
+      "metrics": {
+        "read_on": "2026-12-28",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/invoice-chase"
+        },
+        "repo": "anthropics/knowledge-work-plugins",
+        "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+        "installs": 2500,
+        "first_seen": "2026-05-13",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/invoice-chase/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/invoice-chase/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/invoice-chase/security/snyk",
+            "audited_on": "2026-12-21",
+            "level": "medium",
+            "reason": {
+              "fr": "il lit des données saisies par tes clients et touche à l'encaissement : relances et liens de paiement",
+              "en": "it reads data typed by your customers and deals with money collection: reminders and payment links"
+            }
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il repère les factures en retard et écarte les clients qui semblent avoir payé.",
+          "en": "It finds overdue invoices and sets aside customers who seem to have paid."
+        },
+        {
+          "fr": "Il choisit un ton amical, neutre ou ferme selon l'historique de chaque client.",
+          "en": "It picks a friendly, neutral or firm tone from each customer's history."
+        },
+        {
+          "fr": "Il te montre tout avant l'envoi : rien ne part sans ton accord.",
+          "en": "It shows you everything before sending: nothing goes out without your approval."
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-28",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [
+          "envoi de relances par PayPal si tu l'as branché, après ton accord"
+        ],
+        "license": {
+          "id": "Apache-2.0",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 38705,
+        "last_update": "2026-12-17",
+        "read_on": "2026-12-28"
+      },
+      "skill_md": {
+        "path": "/skill-files/invoice-chase/SKILL.md",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/invoice-chase/SKILL.md",
+        "license": "Apache-2.0",
+        "lines": 131
+      },
+      "host_name": "Claude"
     },
     {
       "slug": "make-credential-requests",
@@ -35317,6 +37784,375 @@
       "host_name": "Claude"
     },
     {
+      "slug": "proposal-builder",
+      "name": "proposal-builder",
+      "display_name": {
+        "fr": "Proposition commerciale",
+        "en": "Proposal builder"
+      },
+      "publisher": "Anthropic",
+      "official": true,
+      "host_tool": "claude",
+      "server": null,
+      "category": "crm",
+      "summary": {
+        "fr": "Transformer tes notes de rendez-vous en proposition chiffrée.",
+        "en": "Turn your meeting notes into a costed proposal."
+      },
+      "use_case": {
+        "fr": "Part d'une transcription, de photos ou de notes, chiffre d'après tes anciens projets et rend un Word et un PDF.",
+        "en": "Starts from a transcript, photos or notes, prices from your past projects and returns a Word file and a PDF."
+      },
+      "example": {
+        "fr": "Voici mes notes d'appel avec Dupont et ma grille de tarifs. Prépare la proposition.",
+        "en": "Here are my call notes with Dupont and my rate card. Prepare the proposal."
+      },
+      "meta_description": {
+        "fr": "Skill officiel d'Anthropic : transforme tes notes de rendez-vous en proposition commerciale chiffrée avec tes propres tarifs, en Word et en PDF.",
+        "en": "Official Anthropic skill: turns your meeting notes into a proposal costed with your own rates, as a Word file and a PDF, ready for you to check."
+      },
+      "audience": "everyone",
+      "agents": [
+        "claude",
+        "claude-code"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre Personnaliser > Plugins (Customize > Plugins), puis l'onglet Découvrir (Discover). Choisis « Small Business » et clique sur « Add ».",
+            "en": "In Claude, open Customize > Plugins, then the Discover tab. Choose “Small Business” and click “Add”."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude plugin install small-business@knowledge-work-plugins"
+        }
+      ],
+      "requires": {
+        "fr": "Dans Claude : le plugin Small Business, plus tes notes et ta grille de tarifs. Un modèle à toi donne un meilleur résultat.",
+        "en": "In Claude: the Small Business plugin, plus your notes and your rate card. A template of your own gives a better result."
+      },
+      "verified_on": "2026-12-28",
+      "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder",
+      "sources": [
+        {
+          "label": "Anthropic — skill proposal-builder (plugin small-business)",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder"
+        },
+        {
+          "label": "Claude — plugin Small Business",
+          "url": "https://claude.com/marketplace/plugins/small-business"
+        },
+        {
+          "label": "Aide Claude — utiliser les plugins",
+          "url": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude"
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Tes tarifs, pas une moyenne du marché : il part de tes anciens projets et n'invente aucun prix. La partie « non inclus » t'évite bien des discussions.",
+          "en": "Your rates, not a market average: it starts from your past projects and invents no price. The “not included” part saves you many arguments.",
+          "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder"
+        },
+        "what": {
+          "fr": "Il lit tes notes, relève ce qui manque, chiffre d'après tes projets passés et rédige la proposition sur ton modèle.",
+          "en": "It reads your notes and points out what is missing. Then it prices from your past projects and writes the proposal."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à passer d'un premier rendez-vous à une proposition que ton client peut signer.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to go from a first meeting to a proposal your client can sign."
+        },
+        "tagline": {
+          "fr": "De tes notes de rendez-vous à une proposition prête à signer.",
+          "en": "From your meeting notes to a proposal ready to sign."
+        },
+        "without": {
+          "fr": "tu passes ta soirée à recopier tes notes dans une vieille proposition.",
+          "en": "you spend your evening copying notes into an old proposal."
+        },
+        "with": {
+          "fr": "tu donnes tes notes et tes tarifs, l'assistant rend la proposition et te signale les risques à part.",
+          "en": "you give your notes and rates, the assistant returns the proposal and flags the risks to you separately."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Anthropic",
+            "en": "Published by Anthropic"
+          },
+          {
+            "fr": "Rend un Word et un PDF",
+            "en": "Returns a Word file and a PDF"
+          },
+          {
+            "fr": "Plugin à ajouter dans Claude",
+            "en": "Plugin to add in Claude"
+          }
+        ],
+        "verify": {
+          "fr": "Donne quelques notes sans tarif : il doit laisser le prix à compléter, jamais en inventer un.",
+          "en": "Give a few notes without a rate: it should leave the price to fill in, never invent one."
+        },
+        "for": {
+          "fr": "Tu vends des prestations sur mesure et chaque proposition te prend une soirée.",
+          "en": "You sell custom services and each proposal costs you an evening."
+        },
+        "not_for": {
+          "fr": "Tu vends toujours la même offre au même prix : un modèle suffit.",
+          "en": "You always sell the same offer at the same price: a template is enough."
+        },
+        "origin": {
+          "label": "Dépôt GitHub d'Anthropic : plugin small-business, proposal-builder",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder"
+        },
+        "contains": [
+          {
+            "fr": "Lecture de transcriptions, mémos vocaux, photos, plans et appels d'offres.",
+            "en": "Reading of transcripts, voice memos, photos, drawings and tenders."
+          },
+          {
+            "fr": "Une méthode de prix fondée sur tes projets comparables.",
+            "en": "A pricing method based on your comparable projects."
+          },
+          {
+            "fr": "Une structure type si tu n'as pas de modèle.",
+            "en": "A standard structure if you have no template."
+          },
+          {
+            "fr": "Une partie « non inclus », écrite noir sur blanc.",
+            "en": "A “not included” part, in black and white."
+          },
+          {
+            "fr": "Une liste de risques pour toi seul, hors du document client.",
+            "en": "A list of risks for your eyes only, outside the client document."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Sans ancien projet ni grille de tarifs, les prix restent à remplir par toi.",
+            "en": "With no past project or rate card, the prices are left for you to fill in."
+          },
+          {
+            "fr": "DocuSign n'accepte pas le fichier directement : il faut un modèle déjà présent dans ton compte.",
+            "en": "DocuSign does not take the file directly: a template must already exist in your account."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Rédiger après un appel",
+              "en": "Write up after a call"
+            },
+            "ask": {
+              "fr": "Voici la transcription de mon appel et ma grille de tarifs. Prépare la proposition et dis-moi ce qui manque.",
+              "en": "Here is my call transcript and my rate card. Prepare the proposal and tell me what is missing."
+            },
+            "gain": {
+              "fr": "Une proposition à relire, pas à écrire.",
+              "en": "A proposal to review, not to write."
+            },
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder",
+            "icon": "meeting"
+          },
+          {
+            "title": {
+              "fr": "Répondre à un appel d'offres",
+              "en": "Answer a tender"
+            },
+            "ask": {
+              "fr": "Lis cet appel d'offres, signale les demandes inhabituelles, puis rédige ma réponse sur mon modèle.",
+              "en": "Read this tender, flag the unusual requests, then draft my answer on my template."
+            },
+            "gain": {
+              "fr": "Les exigences coûteuses repérées avant.",
+              "en": "Costly demands spotted beforehand."
+            },
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder",
+            "icon": "doc"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Joins une ancienne proposition",
+              "en": "Attach a past proposal"
+            },
+            "fr": "Donne une proposition que tu as déjà envoyée. Il reprend sa mise en page et ses tournures.",
+            "en": "Give a proposal you have already sent. It reuses its layout and wording.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder",
+            "icon": "brief"
+          },
+          {
+            "title": {
+              "fr": "Lis les risques d'abord",
+              "en": "Read the risks first"
+            },
+            "fr": "Il te dit à part ce qui l'inquiète : délai fragile, périmètre flou, paiement tardif. Le client ne voit pas cette note.",
+            "en": "It tells you separately what worries it: a fragile deadline, a vague scope, late payment. The client does not see this note.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder",
+            "icon": "approve"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Un prix sans base ?",
+              "en": "A price with no basis?"
+            },
+            "fr": "Il doit citer les projets qui ont servi au calcul. Un seul projet comparable, c'est peu.",
+            "en": "It should name the projects used for the calculation. A single comparable project is thin.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder",
+            "icon": "amount",
+            "workaround": {
+              "fr": "Demande sur quoi repose chaque ligne avant d'envoyer.",
+              "en": "Ask what each line is based on before you send."
+            }
+          },
+          {
+            "title": {
+              "fr": "Copier le fichier seul suffit ?",
+              "en": "Is copying the file enough?"
+            },
+            "fr": "Non : il s'appuie sur des fiches communes au plugin, rangées hors de son dossier. Seul, il perd ces consignes.",
+            "en": "No: it relies on sheets shared across the plugin, kept outside its folder. On its own, it loses those instructions.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder",
+            "icon": "settings",
+            "workaround": {
+              "fr": "Ajoute le plugin Small Business entier depuis les réglages de Claude.",
+              "en": "Add the whole Small Business plugin from Claude's settings."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Anthropic — skill proposal-builder (plugin small-business)",
+            "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder"
+          },
+          {
+            "label": "Claude — plugin Small Business",
+            "url": "https://claude.com/marketplace/plugins/small-business"
+          },
+          {
+            "label": "Aide Claude — utiliser les plugins",
+            "url": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude"
+          }
+        ]
+      },
+      "provenance": "official",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 3,
+      "checked_on": "2026-12-28",
+      "risk": {
+        "level": "network",
+        "fr": "Il peut lancer une signature ou créer une facture d'acompte, seulement après ton accord.",
+        "en": "It can start a signature or create a deposit invoice, only after your approval."
+      },
+      "install_where": {
+        "fr": "Dans Claude : pour tout ton compte, avec le plugin Small Business (Personnaliser > Plugins). Dans Claude Code : avec la commande du dépôt.",
+        "en": "In Claude: for your whole account, with the Small Business plugin (Customize > Plugins). In Claude Code: with the repository's command."
+      },
+      "layout": "directory",
+      "tags": [
+        {
+          "fr": "Proposition",
+          "en": "Proposal"
+        },
+        {
+          "fr": "Vente",
+          "en": "Sales"
+        },
+        {
+          "fr": "Documents",
+          "en": "Documents"
+        }
+      ],
+      "metrics": {
+        "read_on": "2026-12-28",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/proposal-builder"
+        },
+        "repo": "anthropics/knowledge-work-plugins",
+        "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+        "installs": 825,
+        "first_seen": "2026-09-15",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/proposal-builder/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/proposal-builder/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "warn",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/proposal-builder/security/snyk",
+            "audited_on": "2026-12-21",
+            "level": "medium",
+            "reason": {
+              "fr": "il lit des transcriptions où d'autres parlent, et peut créer une facture d'acompte ou un lien de paiement",
+              "en": "it reads transcripts where others speak, and can create a deposit invoice or a payment link"
+            }
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il lit tes notes, transcriptions, photos ou appels d'offres, et nomme ce qui manque.",
+          "en": "It reads your notes, transcripts, photos or tenders, and names what is missing."
+        },
+        {
+          "fr": "Il chiffre d'après tes projets passés et n'invente aucun tarif.",
+          "en": "It prices from your past projects and invents no rate."
+        },
+        {
+          "fr": "Il rend un Word et un PDF, avec une partie « non inclus ».",
+          "en": "It returns a Word file and a PDF, with a “not included” part."
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-28",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [
+          "envoi en signature par DocuSign et facture d'acompte, si tu les as branchés et après ton accord"
+        ],
+        "license": {
+          "id": "Apache-2.0",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 38705,
+        "last_update": "2026-12-17",
+        "read_on": "2026-12-28"
+      },
+      "skill_md": {
+        "path": "/skill-files/proposal-builder/SKILL.md",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/proposal-builder/SKILL.md",
+        "license": "Apache-2.0",
+        "lines": 168
+      },
+      "host_name": "Claude"
+    },
+    {
       "slug": "seo-audit",
       "name": "seo-audit",
       "display_name": {
@@ -36692,6 +39528,369 @@
         }
       ],
       "linked_tool": "claude",
+      "host_name": "Claude"
+    },
+    {
+      "slug": "social-content-engine",
+      "name": "social-content-engine",
+      "display_name": {
+        "fr": "Calendrier de posts",
+        "en": "Social content calendar"
+      },
+      "publisher": "Anthropic",
+      "official": true,
+      "host_tool": "claude",
+      "server": null,
+      "category": "creation",
+      "summary": {
+        "fr": "Tenir un calendrier de posts et rédiger dans ta voix.",
+        "en": "Keep a posting calendar and write in your voice."
+      },
+      "use_case": {
+        "fr": "Apprend ton style, tient un calendrier de publication, écrit les légendes et prépare les visuels dans Canva.",
+        "en": "Learns your style, keeps a posting calendar, writes the captions and prepares visuals in Canva."
+      },
+      "example": {
+        "fr": "Voici mes derniers posts LinkedIn. Prépare un mois de publications dans le même style.",
+        "en": "Here are my latest LinkedIn posts. Prepare a month of posts in the same style."
+      },
+      "meta_description": {
+        "fr": "Skill officiel d'Anthropic : un calendrier de posts tenu à jour, des légendes dans ta voix et des visuels Canva. Tu valides avant toute publication.",
+        "en": "Official Anthropic skill: a posting calendar kept up to date, captions in your voice and Canva visuals. You approve before anything is published."
+      },
+      "audience": "everyone",
+      "agents": [
+        "claude",
+        "claude-code"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre Personnaliser > Plugins (Customize > Plugins), puis l'onglet Découvrir (Discover). Choisis « Small Business » et clique sur « Add ».",
+            "en": "In Claude, open Customize > Plugins, then the Discover tab. Choose “Small Business” and click “Add”."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude plugin install small-business@knowledge-work-plugins"
+        }
+      ],
+      "requires": {
+        "fr": "Dans Claude : le plugin Small Business et quelques textes à toi. Canva branché pour les visuels, sans être obligatoire.",
+        "en": "In Claude: the Small Business plugin and a few texts of yours. Canva connected for visuals, but not required."
+      },
+      "verified_on": "2026-12-28",
+      "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine",
+      "sources": [
+        {
+          "label": "Anthropic — skill social-content-engine (plugin small-business)",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine"
+        },
+        {
+          "label": "Claude — plugin Small Business",
+          "url": "https://claude.com/marketplace/plugins/small-business"
+        },
+        {
+          "label": "Aide Claude — utiliser les plugins",
+          "url": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude"
+        }
+      ],
+      "advice": {
+        "verdict": {
+          "fr": "Publier régulièrement devient tenable, car le calendrier reste d'une fois sur l'autre. Le skill commence par apprendre ta façon d'écrire : donne-lui de vrais textes.",
+          "en": "Posting regularly becomes manageable, because the calendar carries over from one session to the next. The skill starts by learning how you write: give it real texts.",
+          "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine"
+        },
+        "what": {
+          "fr": "Il apprend ton style, prolonge ton calendrier, rédige chaque post et prépare les visuels, avec ton accord à chaque étape.",
+          "en": "It learns your style, extends your calendar, writes each post and prepares the visuals, with your approval at each step."
+        },
+        "intro": {
+          "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à tenir ta présence sur les réseaux, semaine après semaine.",
+          "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to keep up your social media presence, week after week."
+        },
+        "tagline": {
+          "fr": "Des posts prêts pour les semaines à venir, dans ta voix.",
+          "en": "Posts ready for the coming weeks, in your voice."
+        },
+        "without": {
+          "fr": "tu publies trois jours de suite, puis plus rien pendant un mois.",
+          "en": "you post three days in a row, then nothing for a month."
+        },
+        "with": {
+          "fr": "tu valides un calendrier, puis des posts déjà écrits, un par un.",
+          "en": "you approve a calendar, then posts already written, one by one."
+        },
+        "facts": [
+          {
+            "fr": "Publié par Anthropic",
+            "en": "Published by Anthropic"
+          },
+          {
+            "fr": "Visuels dans Canva, si branché",
+            "en": "Visuals in Canva, if connected"
+          },
+          {
+            "fr": "Plugin à ajouter dans Claude",
+            "en": "Plugin to add in Claude"
+          }
+        ],
+        "verify": {
+          "fr": "Demande un mois de posts : il doit te montrer un calendrier à valider avant de créer le moindre visuel.",
+          "en": "Ask for a month of posts: it should show you a calendar to approve before creating any visual."
+        },
+        "for": {
+          "fr": "Tu veux publier régulièrement sans y penser chaque matin.",
+          "en": "You want to post regularly without thinking about it every morning."
+        },
+        "not_for": {
+          "fr": "Tu cherches un outil qui publie tout seul : ici, tu valides et tu lances.",
+          "en": "You want a tool that posts on its own: here, you approve and launch."
+        },
+        "origin": {
+          "label": "Dépôt GitHub d'Anthropic : plugin small-business, social-content-engine",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine"
+        },
+        "contains": [
+          {
+            "fr": "Un calendrier que l'assistant prolonge au lieu de repartir de zéro.",
+            "en": "A calendar the assistant extends instead of starting over."
+          },
+          {
+            "fr": "Un profil de ta voix, tiré de tes textes.",
+            "en": "A profile of your voice, drawn from your texts."
+          },
+          {
+            "fr": "Des légendes courtes, avec une seule idée par post.",
+            "en": "Short captions, with a single idea per post."
+          },
+          {
+            "fr": "La déclinaison d'un visuel validé en plusieurs formats.",
+            "en": "One approved visual adapted to several formats."
+          },
+          {
+            "fr": "Un fichier à importer dans ton outil de publication.",
+            "en": "A file to import into your scheduling tool."
+          }
+        ],
+        "limits": [
+          {
+            "fr": "Il prépare les publications mais ne publie rien lui-même.",
+            "en": "It prepares the posts but publishes nothing itself."
+          },
+          {
+            "fr": "Les visuels passent par Canva, et seulement pour les réseaux sociaux, pas les e-mails.",
+            "en": "Visuals go through Canva, and only for social media, not emails."
+          }
+        ],
+        "situations": [
+          {
+            "title": {
+              "fr": "Préparer un mois de posts",
+              "en": "Prepare a month of posts"
+            },
+            "ask": {
+              "fr": "Voici mes derniers posts. Propose un calendrier pour le mois prochain, puis rédige les textes après mon accord.",
+              "en": "Here are my latest posts. Suggest a calendar for next month, then write the texts once I approve."
+            },
+            "gain": {
+              "fr": "Un mois de posts à valider.",
+              "en": "A month of posts to approve."
+            },
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine",
+            "icon": "calendar"
+          },
+          {
+            "title": {
+              "fr": "Décliner un seul contenu",
+              "en": "Reuse one piece of content"
+            },
+            "ask": {
+              "fr": "Pars de cet article et tire-en un post LinkedIn, une légende Instagram et un texte de newsletter.",
+              "en": "Start from this article and turn it into a LinkedIn post, an Instagram caption and a newsletter text."
+            },
+            "gain": {
+              "fr": "Un contenu, plusieurs formats.",
+              "en": "One piece, several formats."
+            },
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine",
+            "icon": "social"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Donne de vrais textes",
+              "en": "Give real texts"
+            },
+            "fr": "Colle des posts et des e-mails écrits par toi. Sans eux, il ne devine pas ta voix.",
+            "en": "Paste posts and emails you wrote. Without them, it does not guess your voice.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine",
+            "icon": "copy"
+          },
+          {
+            "title": {
+              "fr": "Valide le calendrier d'abord",
+              "en": "Approve the calendar first"
+            },
+            "fr": "Corriger une date sur le calendrier ne coûte rien. Après la création des visuels, tout est à refaire.",
+            "en": "Fixing a date on the calendar costs nothing. Once the visuals exist, you start again.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine",
+            "icon": "approve"
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Des images inconnues ?",
+              "en": "Unknown images in a visual?"
+            },
+            "fr": "Un modèle Canva avec trop d'emplacements se remplit de photos de remplacement. Le visuel semble fini, mais ne l'est pas.",
+            "en": "A Canva template with too many slots fills up with stand-in photos. The visual looks finished, but it is not.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine",
+            "icon": "copy",
+            "workaround": {
+              "fr": "Donne assez de photos, ou demande un modèle plus simple.",
+              "en": "Give enough photos, or ask for a simpler template."
+            }
+          },
+          {
+            "title": {
+              "fr": "Copier le fichier seul suffit ?",
+              "en": "Is copying the file enough?"
+            },
+            "fr": "Non : il s'appuie sur des fiches communes au plugin, rangées hors de son dossier. Seul, il perd ces consignes.",
+            "en": "No: it relies on sheets shared across the plugin, kept outside its folder. On its own, it loses those instructions.",
+            "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine",
+            "icon": "settings",
+            "workaround": {
+              "fr": "Ajoute le plugin Small Business entier depuis les réglages de Claude.",
+              "en": "Add the whole Small Business plugin from Claude's settings."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": "Anthropic — skill social-content-engine (plugin small-business)",
+            "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine"
+          },
+          {
+            "label": "Claude — plugin Small Business",
+            "url": "https://claude.com/marketplace/plugins/small-business"
+          },
+          {
+            "label": "Aide Claude — utiliser les plugins",
+            "url": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude"
+          }
+        ]
+      },
+      "provenance": "official",
+      "works_with": [
+        "claude_web",
+        "code_tool"
+      ],
+      "setup_minutes": 3,
+      "checked_on": "2026-12-28",
+      "risk": {
+        "level": "network",
+        "fr": "Il crée des visuels dans Canva et peut programmer des posts dans HubSpot : tu valides chaque étape.",
+        "en": "It creates visuals in Canva and can stage posts in HubSpot: you approve each step."
+      },
+      "install_where": {
+        "fr": "Dans Claude : pour tout ton compte, avec le plugin Small Business (Personnaliser > Plugins). Dans Claude Code : avec la commande du dépôt.",
+        "en": "In Claude: for your whole account, with the Small Business plugin (Customize > Plugins). In Claude Code: with the repository's command."
+      },
+      "layout": "directory",
+      "tags": [
+        {
+          "fr": "Réseaux sociaux",
+          "en": "Social media"
+        },
+        {
+          "fr": "Contenu",
+          "en": "Content"
+        },
+        {
+          "fr": "Marketing",
+          "en": "Marketing"
+        }
+      ],
+      "metrics": {
+        "read_on": "2026-12-28",
+        "source": {
+          "label": "skills.sh",
+          "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/social-content-engine"
+        },
+        "repo": "anthropics/knowledge-work-plugins",
+        "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+        "installs": 671,
+        "first_seen": "2026-09-15",
+        "audits": [
+          {
+            "name": "Gen Agent Trust Hub",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/social-content-engine/security/agent-trust-hub"
+          },
+          {
+            "name": "Socket",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/social-content-engine/security/socket"
+          },
+          {
+            "name": "Snyk",
+            "result": "pass",
+            "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/social-content-engine/security/snyk"
+          }
+        ]
+      },
+      "summary_points": [
+        {
+          "fr": "Il apprend ta façon d'écrire à partir de tes vrais textes.",
+          "en": "It learns how you write from your real texts."
+        },
+        {
+          "fr": "Il tient un calendrier et le prolonge d'une séance à l'autre.",
+          "en": "It keeps a calendar and extends it from one session to the next."
+        },
+        {
+          "fr": "Il rédige les posts et prépare les visuels, que tu valides avant publication.",
+          "en": "It writes the posts and prepares the visuals, which you approve before publishing."
+        }
+      ],
+      "analysis": {
+        "checked_on": "2026-12-28",
+        "scripts": [],
+        "runs": [],
+        "packages": [],
+        "network": [
+          "création de visuels dans Canva et mise en attente de posts dans HubSpot, si tu les as branchés"
+        ],
+        "license": {
+          "id": "Apache-2.0",
+          "redistribute": true
+        },
+        "score": 100,
+        "grade": "A"
+      },
+      "vitality": {
+        "stars": 38705,
+        "last_update": "2026-12-17",
+        "read_on": "2026-12-28"
+      },
+      "skill_md": {
+        "path": "/skill-files/social-content-engine/SKILL.md",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/social-content-engine/SKILL.md",
+        "license": "Apache-2.0",
+        "lines": 162
+      },
       "host_name": "Claude"
     },
     {

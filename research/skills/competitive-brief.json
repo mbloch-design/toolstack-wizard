@@ -1,0 +1,350 @@
+{
+  "slug": "competitive-brief",
+  "name": "competitive-brief",
+  "display_name": {
+    "fr": "Étude de concurrents",
+    "en": "Competitor brief"
+  },
+  "publisher": "Anthropic",
+  "official": true,
+  "host_tool": "claude",
+  "server": null,
+  "category": "analytics",
+  "summary": {
+    "fr": "Comparer tes concurrents et trouver ta place.",
+    "en": "Compare your competitors and find your place."
+  },
+  "use_case": {
+    "fr": "Étudie le site, les contenus, les avis et l'actualité de tes concurrents, puis montre les places encore libres.",
+    "en": "Studies your competitors' sites, content, reviews and news, then shows the positions still open."
+  },
+  "example": {
+    "fr": "Compare ces deux studios de design à mon offre et montre-moi ce qu'ils ne disent pas.",
+    "en": "Compare these two design studios with my offer and show me what they do not say."
+  },
+  "meta_description": {
+    "fr": "Skill officiel d'Anthropic : étudier tes concurrents (message, contenus, avis) et repérer une place à prendre. ZIP à importer dans Claude.",
+    "en": "Official Anthropic skill: study your competitors (message, content, reviews) and spot a position to take. Import the ZIP in Claude."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Télécharge le ZIP du skill sur cette page, puis importe-le depuis Personnaliser > Compétences (Customize > Skills) avec « Upload a skill ».",
+        "en": "Download the skill's ZIP from this page, then import it from Customize > Skills with “Upload a skill”."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin install marketing@knowledge-work-plugins"
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude : l'exécution de code et la recherche web activées, plus le nom de tes concurrents.",
+    "en": "In Claude: code execution and web search turned on, plus your competitors' names."
+  },
+  "verified_on": "2026-12-28",
+  "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief",
+  "sources": [
+    {
+      "label": "Anthropic — skill competitive-brief (plugin marketing)",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief"
+    },
+    {
+      "label": "Aide Claude — utiliser les skills",
+      "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Pour revoir ton offre ou préparer celle d'un client, le tableau comparatif vaut à lui seul le détour. Vérifie les prix et les nouveautés sur le site des concurrents avant de les citer.",
+      "en": "To rework your offer or prepare a client's, the comparison table alone is worth it. Check prices and news on the competitors' sites before you quote them.",
+      "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief"
+    },
+    "what": {
+      "fr": "Tu nommes un ou plusieurs concurrents : l'assistant les étudie et rend une comparaison, avec des actions à mener.",
+      "en": "You name one or more competitors: the assistant studies them and returns a comparison, with actions to take."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui donne la méthode d'une étude de concurrence, des pages publiques aux conclusions.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one gives it the method of a competitor study, from public pages to conclusions."
+    },
+    "tagline": {
+      "fr": "Tes concurrents côte à côte, et la place qu'ils laissent.",
+      "en": "Your competitors side by side, and the space they leave."
+    },
+    "without": {
+      "fr": "tu ouvres dix onglets et tu gardes une vague impression.",
+      "en": "you open ten tabs and keep a vague impression."
+    },
+    "with": {
+      "fr": "tu donnes des noms, l'assistant rend un tableau, des forces, des faiblesses et des idées.",
+      "en": "you give names, the assistant returns a table, strengths, weaknesses and ideas."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Anthropic",
+        "en": "Published by Anthropic"
+      },
+      {
+        "fr": "Recherche web nécessaire",
+        "en": "Web search needed"
+      },
+      {
+        "fr": "Import du ZIP dans Claude",
+        "en": "Import the ZIP in Claude"
+      }
+    ],
+    "verify": {
+      "fr": "Donne le nom d'un concurrent : le rapport doit être daté et finir par des actions concrètes.",
+      "en": "Give a competitor's name: the report should be dated and end with concrete actions."
+    },
+    "for": {
+      "fr": "Tu lances une offre, ou tu conseilles des clients sur la leur.",
+      "en": "You are launching an offer, or advising clients on theirs."
+    },
+    "not_for": {
+      "fr": "Tu veux des chiffres de vente précis : ils sont rarement publics.",
+      "en": "You want exact sales figures: they are rarely public."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Anthropic : plugin marketing, competitive-brief",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief"
+    },
+    "contains": [
+      {
+        "fr": "Le portrait de chaque concurrent.",
+        "en": "A portrait of each competitor."
+      },
+      {
+        "fr": "Un tableau des messages, côte à côte.",
+        "en": "A table of messages, side by side."
+      },
+      {
+        "fr": "Les sujets qu'ils traitent et pas toi.",
+        "en": "The topics they cover and you do not."
+      },
+      {
+        "fr": "Les places libres et les menaces.",
+        "en": "Open positions and threats."
+      },
+      {
+        "fr": "Une fiche pour répondre aux objections en rendez-vous.",
+        "en": "A sheet for answering objections in meetings."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il ne voit que ce qui est public.",
+        "en": "It only sees what is public."
+      },
+      {
+        "fr": "L'étude vieillit vite : refais-la avant une décision importante.",
+        "en": "The study ages quickly: redo it before an important decision."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Préparer une nouvelle offre",
+          "en": "Prepare a new offer"
+        },
+        "ask": {
+          "fr": "Compare ces deux studios à mon offre et propose des angles qu'aucun des deux n'utilise.",
+          "en": "Compare these two studios with my offer and suggest angles neither of them uses."
+        },
+        "gain": {
+          "fr": "Des angles encore libres.",
+          "en": "Angles still open."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief",
+        "icon": "search"
+      },
+      {
+        "title": {
+          "fr": "Répondre face à un rival",
+          "en": "Answer against a rival"
+        },
+        "ask": {
+          "fr": "Un prospect hésite avec ce concurrent. Prépare les objections probables et mes réponses, sans le dénigrer.",
+          "en": "A prospect is hesitating with this competitor. Prepare the likely objections and my answers, without running it down."
+        },
+        "gain": {
+          "fr": "Des réponses prêtes, sans dénigrer.",
+          "en": "Answers ready, without running anyone down."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief",
+        "icon": "meeting"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Décris ton offre d'abord",
+          "en": "Describe your offer first"
+        },
+        "fr": "Dis ce que tu vends et à qui. Sans cela, il décrit les concurrents sans te situer.",
+        "en": "Say what you sell and to whom. Without that, it describes competitors without placing you.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief",
+        "icon": "brief"
+      },
+      {
+        "title": {
+          "fr": "Choisis un angle",
+          "en": "Choose an angle"
+        },
+        "fr": "Demande seulement les messages, les contenus ou les prix. Le rapport complet est long à lire.",
+        "en": "Ask only for the messages, the content or the prices. The full report is long to read.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief",
+        "icon": "refine"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Une information est-elle périmée ?",
+          "en": "Is a fact out of date?"
+        },
+        "fr": "Il lit des pages et des avis de dates différentes. Un ancien prix peut passer pour le prix actuel.",
+        "en": "It reads pages and reviews of different dates. An old price can pass for the current one.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief",
+        "icon": "link",
+        "workaround": {
+          "fr": "Demande le lien de chaque fait, puis ouvre ceux que tu comptes citer.",
+          "en": "Ask for the link behind each fact, then open the ones you plan to quote."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anthropic — skill competitive-brief (plugin marketing)",
+        "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/competitive-brief"
+      },
+      {
+        "label": "Aide Claude — utiliser les skills",
+        "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+      }
+    ]
+  },
+  "provenance": "official",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 3,
+  "checked_on": "2026-12-28",
+  "risk": {
+    "level": "read_only",
+    "fr": "Il lit des pages publiques et rend un rapport : il ne modifie rien.",
+    "en": "It reads public pages and returns a report: it changes nothing."
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout ton compte, depuis Personnaliser > Compétences (Customize > Skills). Dans Claude Code : avec la commande du dépôt.",
+    "en": "In Claude: for your whole account, from Customize > Skills. In Claude Code: with the repository's command."
+  },
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Concurrence",
+      "en": "Competitors"
+    },
+    {
+      "fr": "Marketing",
+      "en": "Marketing"
+    },
+    {
+      "fr": "Étude",
+      "en": "Research"
+    }
+  ],
+  "metrics": {
+    "read_on": "2026-12-28",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/competitive-brief"
+    },
+    "repo": "anthropics/knowledge-work-plugins",
+    "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "installs": 4000,
+    "first_seen": "2026-03-13",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/competitive-brief/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/competitive-brief/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/competitive-brief/security/snyk",
+        "audited_on": "2026-12-22",
+        "level": "medium",
+        "reason": {
+          "fr": "il lit des avis, des forums et des pages web : un contenu externe peut influencer l'IA",
+          "en": "it reads reviews, forums and web pages: outside content can steer the AI"
+        }
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il étudie le site, les contenus, les avis et l'actualité de chaque concurrent.",
+      "en": "It studies each competitor's site, content, reviews and news."
+    },
+    {
+      "fr": "Il compare les messages dans un tableau et montre les places libres.",
+      "en": "It compares the messages in a table and shows the open positions."
+    },
+    {
+      "fr": "Il finit par quelques actions à mener.",
+      "en": "It ends with a few actions to take."
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-28",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [
+      "recherches web sur les concurrents que tu nommes"
+    ],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 38705,
+    "last_update": "2026-03-13",
+    "read_on": "2026-12-28"
+  },
+  "skill_md": {
+    "path": "/skill-files/competitive-brief/SKILL.md",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/marketing/skills/competitive-brief/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 332,
+    "zip": {
+      "path": "/skill-files/competitive-brief/competitive-brief.zip",
+      "bytes": 9677
+    }
+  }
+}

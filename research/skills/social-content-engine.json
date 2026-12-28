@@ -1,0 +1,362 @@
+{
+  "slug": "social-content-engine",
+  "name": "social-content-engine",
+  "display_name": {
+    "fr": "Calendrier de posts",
+    "en": "Social content calendar"
+  },
+  "publisher": "Anthropic",
+  "official": true,
+  "host_tool": "claude",
+  "server": null,
+  "category": "creation",
+  "summary": {
+    "fr": "Tenir un calendrier de posts et rédiger dans ta voix.",
+    "en": "Keep a posting calendar and write in your voice."
+  },
+  "use_case": {
+    "fr": "Apprend ton style, tient un calendrier de publication, écrit les légendes et prépare les visuels dans Canva.",
+    "en": "Learns your style, keeps a posting calendar, writes the captions and prepares visuals in Canva."
+  },
+  "example": {
+    "fr": "Voici mes derniers posts LinkedIn. Prépare un mois de publications dans le même style.",
+    "en": "Here are my latest LinkedIn posts. Prepare a month of posts in the same style."
+  },
+  "meta_description": {
+    "fr": "Skill officiel d'Anthropic : un calendrier de posts tenu à jour, des légendes dans ta voix et des visuels Canva. Tu valides avant toute publication.",
+    "en": "Official Anthropic skill: a posting calendar kept up to date, captions in your voice and Canva visuals. You approve before anything is published."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre Personnaliser > Plugins (Customize > Plugins), puis l'onglet Découvrir (Discover). Choisis « Small Business » et clique sur « Add ».",
+        "en": "In Claude, open Customize > Plugins, then the Discover tab. Choose “Small Business” and click “Add”."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin install small-business@knowledge-work-plugins"
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude : le plugin Small Business et quelques textes à toi. Canva branché pour les visuels, sans être obligatoire.",
+    "en": "In Claude: the Small Business plugin and a few texts of yours. Canva connected for visuals, but not required."
+  },
+  "verified_on": "2026-12-28",
+  "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine",
+  "sources": [
+    {
+      "label": "Anthropic — skill social-content-engine (plugin small-business)",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine"
+    },
+    {
+      "label": "Claude — plugin Small Business",
+      "url": "https://claude.com/marketplace/plugins/small-business"
+    },
+    {
+      "label": "Aide Claude — utiliser les plugins",
+      "url": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Publier régulièrement devient tenable, car le calendrier reste d'une fois sur l'autre. Le skill commence par apprendre ta façon d'écrire : donne-lui de vrais textes.",
+      "en": "Posting regularly becomes manageable, because the calendar carries over from one session to the next. The skill starts by learning how you write: give it real texts.",
+      "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine"
+    },
+    "what": {
+      "fr": "Il apprend ton style, prolonge ton calendrier, rédige chaque post et prépare les visuels, avec ton accord à chaque étape.",
+      "en": "It learns your style, extends your calendar, writes each post and prepares the visuals, with your approval at each step."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à tenir ta présence sur les réseaux, semaine après semaine.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to keep up your social media presence, week after week."
+    },
+    "tagline": {
+      "fr": "Des posts prêts pour les semaines à venir, dans ta voix.",
+      "en": "Posts ready for the coming weeks, in your voice."
+    },
+    "without": {
+      "fr": "tu publies trois jours de suite, puis plus rien pendant un mois.",
+      "en": "you post three days in a row, then nothing for a month."
+    },
+    "with": {
+      "fr": "tu valides un calendrier, puis des posts déjà écrits, un par un.",
+      "en": "you approve a calendar, then posts already written, one by one."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Anthropic",
+        "en": "Published by Anthropic"
+      },
+      {
+        "fr": "Visuels dans Canva, si branché",
+        "en": "Visuals in Canva, if connected"
+      },
+      {
+        "fr": "Plugin à ajouter dans Claude",
+        "en": "Plugin to add in Claude"
+      }
+    ],
+    "verify": {
+      "fr": "Demande un mois de posts : il doit te montrer un calendrier à valider avant de créer le moindre visuel.",
+      "en": "Ask for a month of posts: it should show you a calendar to approve before creating any visual."
+    },
+    "for": {
+      "fr": "Tu veux publier régulièrement sans y penser chaque matin.",
+      "en": "You want to post regularly without thinking about it every morning."
+    },
+    "not_for": {
+      "fr": "Tu cherches un outil qui publie tout seul : ici, tu valides et tu lances.",
+      "en": "You want a tool that posts on its own: here, you approve and launch."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Anthropic : plugin small-business, social-content-engine",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine"
+    },
+    "contains": [
+      {
+        "fr": "Un calendrier que l'assistant prolonge au lieu de repartir de zéro.",
+        "en": "A calendar the assistant extends instead of starting over."
+      },
+      {
+        "fr": "Un profil de ta voix, tiré de tes textes.",
+        "en": "A profile of your voice, drawn from your texts."
+      },
+      {
+        "fr": "Des légendes courtes, avec une seule idée par post.",
+        "en": "Short captions, with a single idea per post."
+      },
+      {
+        "fr": "La déclinaison d'un visuel validé en plusieurs formats.",
+        "en": "One approved visual adapted to several formats."
+      },
+      {
+        "fr": "Un fichier à importer dans ton outil de publication.",
+        "en": "A file to import into your scheduling tool."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Il prépare les publications mais ne publie rien lui-même.",
+        "en": "It prepares the posts but publishes nothing itself."
+      },
+      {
+        "fr": "Les visuels passent par Canva, et seulement pour les réseaux sociaux, pas les e-mails.",
+        "en": "Visuals go through Canva, and only for social media, not emails."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Préparer un mois de posts",
+          "en": "Prepare a month of posts"
+        },
+        "ask": {
+          "fr": "Voici mes derniers posts. Propose un calendrier pour le mois prochain, puis rédige les textes après mon accord.",
+          "en": "Here are my latest posts. Suggest a calendar for next month, then write the texts once I approve."
+        },
+        "gain": {
+          "fr": "Un mois de posts à valider.",
+          "en": "A month of posts to approve."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine",
+        "icon": "calendar"
+      },
+      {
+        "title": {
+          "fr": "Décliner un seul contenu",
+          "en": "Reuse one piece of content"
+        },
+        "ask": {
+          "fr": "Pars de cet article et tire-en un post LinkedIn, une légende Instagram et un texte de newsletter.",
+          "en": "Start from this article and turn it into a LinkedIn post, an Instagram caption and a newsletter text."
+        },
+        "gain": {
+          "fr": "Un contenu, plusieurs formats.",
+          "en": "One piece, several formats."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine",
+        "icon": "social"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Donne de vrais textes",
+          "en": "Give real texts"
+        },
+        "fr": "Colle des posts et des e-mails écrits par toi. Sans eux, il ne devine pas ta voix.",
+        "en": "Paste posts and emails you wrote. Without them, it does not guess your voice.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine",
+        "icon": "copy"
+      },
+      {
+        "title": {
+          "fr": "Valide le calendrier d'abord",
+          "en": "Approve the calendar first"
+        },
+        "fr": "Corriger une date sur le calendrier ne coûte rien. Après la création des visuels, tout est à refaire.",
+        "en": "Fixing a date on the calendar costs nothing. Once the visuals exist, you start again.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine",
+        "icon": "approve"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Des images inconnues ?",
+          "en": "Unknown images in a visual?"
+        },
+        "fr": "Un modèle Canva avec trop d'emplacements se remplit de photos de remplacement. Le visuel semble fini, mais ne l'est pas.",
+        "en": "A Canva template with too many slots fills up with stand-in photos. The visual looks finished, but it is not.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine",
+        "icon": "copy",
+        "workaround": {
+          "fr": "Donne assez de photos, ou demande un modèle plus simple.",
+          "en": "Give enough photos, or ask for a simpler template."
+        }
+      },
+      {
+        "title": {
+          "fr": "Copier le fichier seul suffit ?",
+          "en": "Is copying the file enough?"
+        },
+        "fr": "Non : il s'appuie sur des fiches communes au plugin, rangées hors de son dossier. Seul, il perd ces consignes.",
+        "en": "No: it relies on sheets shared across the plugin, kept outside its folder. On its own, it loses those instructions.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine",
+        "icon": "settings",
+        "workaround": {
+          "fr": "Ajoute le plugin Small Business entier depuis les réglages de Claude.",
+          "en": "Add the whole Small Business plugin from Claude's settings."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anthropic — skill social-content-engine (plugin small-business)",
+        "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine"
+      },
+      {
+        "label": "Claude — plugin Small Business",
+        "url": "https://claude.com/marketplace/plugins/small-business"
+      },
+      {
+        "label": "Aide Claude — utiliser les plugins",
+        "url": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude"
+      }
+    ]
+  },
+  "provenance": "official",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 3,
+  "checked_on": "2026-12-28",
+  "risk": {
+    "level": "network",
+    "fr": "Il crée des visuels dans Canva et peut programmer des posts dans HubSpot : tu valides chaque étape.",
+    "en": "It creates visuals in Canva and can stage posts in HubSpot: you approve each step."
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout ton compte, avec le plugin Small Business (Personnaliser > Plugins). Dans Claude Code : avec la commande du dépôt.",
+    "en": "In Claude: for your whole account, with the Small Business plugin (Customize > Plugins). In Claude Code: with the repository's command."
+  },
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Réseaux sociaux",
+      "en": "Social media"
+    },
+    {
+      "fr": "Contenu",
+      "en": "Content"
+    },
+    {
+      "fr": "Marketing",
+      "en": "Marketing"
+    }
+  ],
+  "metrics": {
+    "read_on": "2026-12-28",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/social-content-engine"
+    },
+    "repo": "anthropics/knowledge-work-plugins",
+    "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "installs": 671,
+    "first_seen": "2026-09-15",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/social-content-engine/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/social-content-engine/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/social-content-engine/security/snyk"
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il apprend ta façon d'écrire à partir de tes vrais textes.",
+      "en": "It learns how you write from your real texts."
+    },
+    {
+      "fr": "Il tient un calendrier et le prolonge d'une séance à l'autre.",
+      "en": "It keeps a calendar and extends it from one session to the next."
+    },
+    {
+      "fr": "Il rédige les posts et prépare les visuels, que tu valides avant publication.",
+      "en": "It writes the posts and prepares the visuals, which you approve before publishing."
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-28",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [
+      "création de visuels dans Canva et mise en attente de posts dans HubSpot, si tu les as branchés"
+    ],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 38705,
+    "last_update": "2026-12-17",
+    "read_on": "2026-12-28"
+  },
+  "skill_md": {
+    "path": "/skill-files/social-content-engine/SKILL.md",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/social-content-engine/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 162
+  }
+}
