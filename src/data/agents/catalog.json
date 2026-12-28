@@ -9741,8 +9741,8 @@
       "host_tool": "heygen",
       "category": "creation",
       "summary": {
-        "fr": "Le serveur officiel de HeyGen laisse ton assistant créer une vidéo avec un avatar, traduire une vidéo ou retirer les hésitations. Il utilise les crédits de ton offre HeyGen. Il peut aussi supprimer une vidéo pour de bon.",
-        "en": "HeyGen's official server lets your assistant create a video with an avatar, translate a video or cut out filler words. It uses the credits in your HeyGen plan. It can also delete a video for good."
+        "fr": "Le serveur officiel de HeyGen laisse ton assistant créer une vidéo avec un avatar ou traduire une vidéo. Il utilise les crédits de ton offre HeyGen. Il peut aussi supprimer une vidéo pour de bon.",
+        "en": "HeyGen's official server lets your assistant create a video with an avatar or translate a video. It uses the credits in your HeyGen plan. It can also delete a video for good."
       },
       "card": {
         "fr": "Une vidéo avec avatar, depuis la discussion.",
@@ -9811,8 +9811,8 @@
             "en": "Show my latest videos."
           },
           {
-            "fr": "Combien de crédits me reste-t-il ?",
-            "en": "How many credits do I have left?"
+            "fr": "Liste mes avatars.",
+            "en": "List my avatars."
           },
           {
             "fr": "Quels styles de vidéo sont proposés ?",
