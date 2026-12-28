@@ -1,0 +1,354 @@
+{
+  "slug": "granola-mcp",
+  "name": "Granola MCP",
+  "publisher": "Granola",
+  "official": true,
+  "host_tool": "granola",
+  "category": "ai-general",
+  "summary": {
+    "fr": "Le serveur officiel de Granola laisse ton assistant chercher dans tes notes de réunion. L'offre gratuite donne accès aux notes récentes. Les transcriptions et les modifications demandent une offre payante.",
+    "en": "Granola's official server lets your assistant search your meeting notes. The free plan gives access to recent notes. Transcripts and edits require a paid plan."
+  },
+  "card": {
+    "fr": "Tes notes de réunion répondent enfin.",
+    "en": "Your meeting notes finally answer back."
+  },
+  "meta_description": {
+    "fr": "Granola dans Claude, ChatGPT ou Gemini : retrouver une décision, lister les actions, écrire le suivi. Ce que l'offre gratuite montre, et ses limites.",
+    "en": "Granola in Claude, ChatGPT or Gemini: find a decision, list the actions, write the follow-up. What the free plan shows, and what it leaves out."
+  },
+  "examples": [
+    {
+      "fr": "Qu'a-t-on décidé sur les prix ?",
+      "en": "What did we decide about pricing?"
+    },
+    {
+      "fr": "Où en est-on avec Studio Martin ?",
+      "en": "Where do things stand with Studio Martin?"
+    },
+    {
+      "fr": "Écris le suivi de l'appel d'aujourd'hui.",
+      "en": "Write the follow-up for today's call."
+    }
+  ],
+  "for": {
+    "fr": "Tu prends déjà tes notes de réunion avec Granola.",
+    "en": "You already take your meeting notes with Granola."
+  },
+  "not_for": {
+    "fr": "Tu as deux réunions par mois : relire tes notes suffit.",
+    "en": "You have two meetings a month: rereading your notes is enough."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Seulement tes notes",
+        "en": "Your notes only"
+      },
+      "icon": "account",
+      "fr": "L'assistant voit ce que tu peux déjà ouvrir dans Granola, un espace de travail à la fois.",
+      "en": "The assistant sees what you can already open in Granola, one workspace at a time."
+    },
+    {
+      "title": {
+        "fr": "Un partage toujours confirmé",
+        "en": "Sharing is always confirmed"
+      },
+      "icon": "confirm",
+      "fr": "Granola te demande de confirmer avant de partager une note avec quelqu'un.",
+      "en": "Granola asks you to confirm before sharing a note with someone."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Toutes les offres se connectent. La gratuite se limite aux notes récentes, sans transcription.",
+      "en": "Every plan connects. The free one is limited to recent notes, with no transcript."
+    },
+    "advanced": {
+      "fr": "Les offres payantes ajoutent les transcriptions, tout l'historique et la modification des notes.",
+      "en": "Paid plans add transcripts, the full history and note editing."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Avec quel compte Granola suis-je connecté ?",
+        "en": "Which Granola account am I signed in with?"
+      },
+      {
+        "fr": "Montre mes réunions de la semaine.",
+        "en": "Show this week's meetings."
+      },
+      {
+        "fr": "Quelles actions me reviennent ?",
+        "en": "Which actions are mine?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Importe ces quelques lignes comme note « Test ToolTrim ».",
+        "en": "Import these few lines as a “ToolTrim test” note."
+      },
+      "check": {
+        "fr": "Une note privée apparaît dans Granola. Supprime-la là-bas.",
+        "en": "A private note appears in Granola. Delete it there."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Une note manque ? Demande quel compte et quel espace sont actifs, puis change d'espace.",
+      "en": "A note is missing? Ask which account and workspace are active, then switch workspace."
+    },
+    {
+      "fr": "Claude n'affiche aucun outil ? Déconnecte Granola dans les connecteurs, puis reconnecte-le aussitôt.",
+      "en": "Claude shows no tools? Disconnect Granola in the connectors, then connect it again right away."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.granola.ai/mcp. Connexion par OAuth, sans clé d'API.",
+      "en": "Server address: https://mcp.granola.ai/mcp. Sign-in by OAuth, with no API key."
+    },
+    {
+      "fr": "Changer d'espace par l'assistant le change aussi dans l'application Granola.",
+      "en": "Switching workspace through the assistant also switches it in the Granola app."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Chercher dans les réunions, les notes et les transcriptions",
+      "en": "Search meetings, notes and transcripts"
+    },
+    {
+      "kind": "write",
+      "fr": "Ranger et renommer une réunion, corriger un résumé, importer une transcription",
+      "en": "File and rename a meeting, correct a summary, import a transcript"
+    },
+    {
+      "kind": "send",
+      "fr": "Partager une note, après ta confirmation",
+      "en": "Share a note, once you confirm"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "retrouver une décision",
+        "en": "find a decision"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "corriger un nom dans un résumé",
+        "en": "fix a name in a summary"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "partager une note avec un collègue",
+        "en": "share a note with a colleague"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "gemini",
+      "how": "connector"
+    },
+    {
+      "assistant": "copilot",
+      "how": "connector"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "human_confirmation",
+    "admin_controls"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre Settings > Connectors, cherche Granola et connecte ton compte.",
+        "en": "In Claude, open Settings > Connectors, search for Granola and connect your account."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Dans ChatGPT, ouvre les réglages, cherche Granola et connecte ton compte.",
+        "en": "In ChatGPT, open Settings, search for Granola and connect your account."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude mcp add granola --transport http https://mcp.granola.ai/mcp"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.granola.ai/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "gemini",
+    "claude-code",
+    "cursor",
+    "Perplexity"
+  ],
+  "docs_url": "https://docs.granola.ai/help-center/sharing/integrations/mcp",
+  "sources": [
+    {
+      "label": "Granola — documentation du serveur MCP",
+      "url": "https://docs.granola.ai/help-center/sharing/integrations/mcp"
+    },
+    {
+      "label": "Claude — connecteur Granola",
+      "url": "https://claude.com/marketplace/plugins/granola"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Si tes réunions sont déjà dans Granola, branche-le : une question remplace dix notes à ouvrir. Commence avec l'offre gratuite. Passe à la payante si les citations exactes te manquent.",
+      "en": "If your meetings are already in Granola, plug it in: one question replaces ten notes to open. Start with the free plan. Move to a paid one if you miss exact quotes.",
+      "source": "https://docs.granola.ai/help-center/sharing/integrations/mcp"
+    },
+    "intro": {
+      "fr": "« On avait dit bleu, non ? » Personne ne sait, tout le monde est sûr. Ici, tu demandes et la réunion concernée sort des archives. Le connecteur, c'est le lien entre ton assistant et Granola. Il a de la mémoire, et aucune susceptibilité.",
+      "en": "“We said blue, didn't we?” Nobody knows, everybody is certain. Here, you ask and the right meeting comes out of the archive. The connector is the link between your assistant and Granola. It has a memory, and no ego."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Le suivi après l'appel",
+          "en": "The follow-up after the call"
+        },
+        "ask": {
+          "fr": "À partir de l'appel d'aujourd'hui avec Studio Martin, écris l'e-mail de suivi. Je le relis avant de l'envoyer.",
+          "en": "From today's call with Studio Martin, write the follow-up email. I will review it before sending."
+        },
+        "gain": {
+          "fr": "Le suivi part pendant que c'est frais.",
+          "en": "The follow-up goes out while it is fresh."
+        },
+        "source": "https://claude.com/marketplace/plugins/granola",
+        "icon": "email"
+      },
+      {
+        "title": {
+          "fr": "La décision contestée",
+          "en": "The disputed decision"
+        },
+        "ask": {
+          "fr": "Retrouve quand on a parlé de la date de mise en ligne et ce qui a été convenu.",
+          "en": "Find when we talked about the launch date and what was agreed."
+        },
+        "gain": {
+          "fr": "Une date et une réunion, pas un souvenir.",
+          "en": "A date and a meeting, not a memory."
+        },
+        "source": "https://docs.granola.ai/help-center/sharing/integrations/mcp",
+        "icon": "search"
+      },
+      {
+        "title": {
+          "fr": "Le bilan d'un client",
+          "en": "A client's overview"
+        },
+        "ask": {
+          "fr": "Résume où en est Studio Martin sur tous nos appels : fait, promis, en attente.",
+          "en": "Sum up where Studio Martin stands across all our calls: done, promised, pending."
+        },
+        "gain": {
+          "fr": "Tout le dossier en une page.",
+          "en": "The whole file on one page."
+        },
+        "source": "https://claude.com/marketplace/plugins/granola",
+        "icon": "meeting"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Vérifie le compte connecté",
+          "en": "Check the connected account"
+        },
+        "source": "https://docs.granola.ai/help-center/sharing/integrations/mcp",
+        "icon": "settings",
+        "fr": "Pose la question avant la première recherche. Un mauvais espace donne des réponses vides, sans prévenir.",
+        "en": "Ask before your first search. The wrong workspace gives empty answers, with no warning."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Une vieille réunion est introuvable ?",
+          "en": "An old meeting cannot be found?"
+        },
+        "fr": "L'offre gratuite ne montre à l'assistant que les notes récentes.",
+        "en": "The free plan only shows the assistant recent notes.",
+        "workaround": {
+          "fr": "Ouvre l'ancienne note dans Granola et colle son texte dans la discussion.",
+          "en": "Open the old note in Granola and paste its text into the chat."
+        },
+        "source": "https://docs.granola.ai/help-center/sharing/integrations/mcp",
+        "community": false,
+        "icon": "limit"
+      },
+      {
+        "title": {
+          "fr": "Une note visible par l'équipe ?",
+          "en": "A note the team can see?"
+        },
+        "fr": "Ajouter une note à un dossier la montre à tous ceux qui ont accès au dossier.",
+        "en": "Adding a note to a folder shows it to everyone with access to that folder.",
+        "workaround": {
+          "fr": "Demande qui voit le dossier avant d'y ranger une note de client.",
+          "en": "Check who can see the folder before filing a client note there."
+        },
+        "source": "https://docs.granola.ai/help-center/sharing/integrations/mcp",
+        "community": false,
+        "icon": "guest"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Granola — documentation du serveur MCP",
+        "url": "https://docs.granola.ai/help-center/sharing/integrations/mcp"
+      },
+      {
+        "label": "Claude — connecteur Granola",
+        "url": "https://claude.com/marketplace/plugins/granola"
+      }
+    ]
+  }
+}

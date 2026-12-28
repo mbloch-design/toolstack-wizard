@@ -3,16 +3,28 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "Beehiiv (site officiel)", "url": "https://beehiiv.com" }
+    {
+      "label": "Beehiiv (site officiel)",
+      "url": "https://beehiiv.com"
+    }
   ],
   "facts": {
     "what": "Plateforme de newsletter orientée croissance et monétisation, avec outils de recommandation croisée, analytics avancées, et marketplace de découverte pour les creators.",
     "what_en": "Newsletter platform focused on growth and monetization, featuring cross-recommendation tools, advanced analytics, and discovery marketplace for creators.",
     "pricing_model": "Plan gratuit + abonnements ; commissions uniques (0%) contrairement à Substack (10%)",
-    "free_tier": { "exists": true, "detail": "Plan gratuit avec fonctionnalités core pour newsletters petites" },
+    "free_tier": {
+      "exists": true,
+      "detail": "Plan gratuit avec fonctionnalités core pour newsletters petites"
+    },
     "plans": [
-      { "name": "Free", "price": "Gratuit (montants limités)" },
-      { "name": "Paid tiers", "price": "Montants sur la page officielle" }
+      {
+        "name": "Free",
+        "price": "Gratuit (montants limités)"
+      },
+      {
+        "name": "Paid tiers",
+        "price": "Montants sur la page officielle"
+      }
     ],
     "key_features": [
       "Recommandations croisées entre newsletters dans l'écosystème.",
@@ -21,7 +33,63 @@
       "Polls, surveys, et engagement communautaire.",
       "Advanced segmentation et analytics détaillées.",
       "Système de referrals pour croissance organique."
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "beehiiv — démarrer avec le MCP",
+          "url": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp"
+        },
+        {
+          "label": "beehiiv — page du MCP",
+          "url": "https://www.beehiiv.com/features/mcp"
+        }
+      ],
+      "servers": [
+        {
+          "name": "beehiiv MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docs_url": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les numéros, l'audience, les résultats et le site",
+          "en": "Read issues, audience, results and website"
+        },
+        {
+          "kind": "write",
+          "fr": "Préparer un numéro, un segment, un sondage ou une automatisation",
+          "en": "Prepare an issue, a segment, a poll or an automation"
+        },
+        {
+          "kind": "send",
+          "fr": "Programmer ou envoyer un numéro, avec les offres Pro et Enterprise",
+          "en": "Schedule or send an issue, on the Pro and Enterprise plans"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "admin_controls"
+      ]
+    }
   },
   "fr": {
     "verdict": {

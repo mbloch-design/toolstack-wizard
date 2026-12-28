@@ -35,7 +35,67 @@
       "Clonage de voix (instantané, puis professionnel)",
       "Doublage (localisation audio/vidéo)",
       "Effets sonores, isolation de voix, génération musicale"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "ElevenLabs — serveur MCP",
+          "url": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server"
+        },
+        {
+          "label": "ElevenLabs — serveur MCP des agents",
+          "url": "https://elevenlabs.io/docs/eleven-agents/operate/hosted-mcp"
+        }
+      ],
+      "servers": [
+        {
+          "name": "ElevenLabs MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "unknown",
+          "docs_url": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les voix, les agents, les conversations et les transcriptions",
+          "en": "Read voices, agents, conversations and transcripts"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer une voix off, une image, une vidéo ou un son ; créer et modifier un agent",
+          "en": "Create a voiceover, an image, a video or a sound; create and edit an agent"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer un agent",
+          "en": "Delete an agent"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "admin_controls"
+      ]
+    }
   },
   "fr": {
     "verdict": {

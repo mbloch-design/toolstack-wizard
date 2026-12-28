@@ -1,0 +1,343 @@
+{
+  "slug": "elevenlabs-mcp",
+  "name": "ElevenLabs MCP",
+  "publisher": "ElevenLabs",
+  "official": true,
+  "host_tool": "elevenlabs",
+  "category": "creation",
+  "summary": {
+    "fr": "Le serveur officiel d'ElevenLabs laisse ton assistant créer une voix off, une image, une vidéo ou un effet sonore. Il gère aussi tes agents vocaux. Chaque création consomme les crédits de ton compte.",
+    "en": "ElevenLabs' official server lets your assistant create a voiceover, an image, a video or a sound effect. It also manages your voice agents. Every creation spends your account's credits."
+  },
+  "card": {
+    "fr": "Tes voix off, demandées en une phrase.",
+    "en": "Your voiceovers, asked for in a sentence."
+  },
+  "meta_description": {
+    "fr": "ElevenLabs dans Claude ou ChatGPT : créer une voix off, transcrire un entretien, gérer un agent vocal. Et la version complète à choisir dans Claude.",
+    "en": "ElevenLabs in Claude or ChatGPT: create a voiceover, transcribe an interview, manage a voice agent. And which of the two versions to pick in Claude."
+  },
+  "examples": [
+    {
+      "fr": "Lis ce texte avec une voix posée.",
+      "en": "Read this text in a calm voice."
+    },
+    {
+      "fr": "Transcris cet entretien et nomme les voix.",
+      "en": "Transcribe this interview and name the speakers."
+    },
+    {
+      "fr": "Quels appels mon agent a-t-il ratés ?",
+      "en": "Which calls did my agent miss?"
+    }
+  ],
+  "for": {
+    "fr": "Tu produis des voix off, des podcasts ou des vidéos pour des clients.",
+    "en": "You produce voiceovers, podcasts or videos for clients."
+  },
+  "not_for": {
+    "fr": "Tu enregistres toujours ta propre voix, au micro.",
+    "en": "You always record your own voice, at the microphone."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "L'écran d'accord",
+        "en": "The consent screen"
+      },
+      "icon": "account",
+      "fr": "À la connexion, tu choisis l'espace de travail et tu relis les accès demandés.",
+      "en": "At sign-in, you choose the workspace and review the access requested."
+    },
+    {
+      "title": {
+        "fr": "Outil par outil",
+        "en": "Tool by tool"
+      },
+      "icon": "confirm",
+      "fr": "Dans Claude, règle chaque outil : automatique, sur demande ou coupé.",
+      "en": "In Claude, set each tool: automatic, on request or off."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "La documentation ne cite pas d'offre minimale pour se connecter.",
+      "en": "The documentation names no minimum plan for connecting."
+    },
+    "advanced": {
+      "fr": "Les créations utilisent les crédits de l'espace choisi à la connexion.",
+      "en": "Creations use the credits of the workspace chosen at sign-in."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Liste les voix de mon espace.",
+        "en": "List the voices in my workspace."
+      },
+      {
+        "fr": "Montre mes agents vocaux.",
+        "en": "Show my voice agents."
+      },
+      {
+        "fr": "Quels modèles de voix puis-je utiliser ?",
+        "en": "Which voice models can I use?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Lis « Bonjour, ceci est un essai » avec une voix de mon espace.",
+        "en": "Read “Hello, this is a trial” with a voice from my workspace."
+      },
+      "check": {
+        "fr": "L'assistant te donne un lien vers le résultat, à écouter dans ElevenLabs.",
+        "en": "The assistant gives you a link to the result, to listen to in ElevenLabs."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Pas d'image ni de musique dans Claude ? Tu as pris la version de l'annuaire. Ajoute le connecteur personnalisé.",
+      "en": "No images or music in Claude? You picked the directory version. Add the custom connector."
+    },
+    {
+      "fr": "Ton compte est hébergé dans une région à part ? Utilise l'adresse de cette région.",
+      "en": "Is your account hosted in a separate region? Use that region's address."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://api.elevenlabs.io/v1/mcp. Connexion par OAuth, sans clé d'API.",
+      "en": "Server address: https://api.elevenlabs.io/v1/mcp. Sign-in by OAuth, with no API key."
+    },
+    {
+      "fr": "L'ancien serveur ouvert, à installer sur l'ordinateur, demande une clé d'API.",
+      "en": "The older open-source server, installed on your computer, needs an API key."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "unknown",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire les voix, les agents, les conversations et les transcriptions",
+      "en": "Read voices, agents, conversations and transcripts"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer une voix off, une image, une vidéo ou un son ; créer et modifier un agent",
+      "en": "Create a voiceover, an image, a video or a sound; create and edit an agent"
+    },
+    {
+      "kind": "delete",
+      "fr": "Supprimer un agent",
+      "en": "Delete an agent"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "relire les appels d'un agent",
+        "en": "go over an agent's calls"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "créer une voix off",
+        "en": "create a voiceover"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "supprimer un agent",
+        "en": "delete an agent"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "url"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "admin_controls"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre Settings > Connectors, puis « Add custom connector ». Nomme-le ElevenLabs, colle https://api.elevenlabs.io/v1/mcp et connecte ton compte.",
+        "en": "In Claude, open Settings > Connectors, then “Add custom connector”. Name it ElevenLabs, paste https://api.elevenlabs.io/v1/mcp and connect your account."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Dans ChatGPT, ouvre la liste des plugins, cherche ElevenLabs et connecte ton compte.",
+        "en": "In ChatGPT, open the plugin list, search for ElevenLabs and connect your account."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude mcp add --transport http elevenlabs https://api.elevenlabs.io/v1/mcp"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://api.elevenlabs.io/v1/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "claude-code",
+    "cursor"
+  ],
+  "docs_url": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server",
+  "sources": [
+    {
+      "label": "ElevenLabs — serveur MCP",
+      "url": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server"
+    },
+    {
+      "label": "ElevenLabs — serveur MCP des agents",
+      "url": "https://elevenlabs.io/docs/eleven-agents/operate/hosted-mcp"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tu fais déjà tes voix off avec ElevenLabs ? Branche-le pour enchaîner les prises sans changer d'onglet. Fixe le texte avant de lancer, car chaque essai coûte des crédits.",
+      "en": "Do you already make voiceovers with ElevenLabs? Plug it in to run takes without switching tabs. Settle the text before you start, because every try costs credits.",
+      "source": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server"
+    },
+    "intro": {
+      "fr": "Le client veut la même phrase, mais « plus chaleureuse ». Ici, tu le demandes avec ses mots et tu écoutes la nouvelle prise. Le connecteur, c'est le lien entre ton assistant et ElevenLabs. Il ne soupire jamais à la septième version.",
+      "en": "The client wants the same sentence, but “warmer”. Here, you ask in their own words and listen to the new take. The connector is the link between your assistant and ElevenLabs. It never sighs at the seventh version."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "La voix off d'une vidéo",
+          "en": "A video voiceover"
+        },
+        "ask": {
+          "fr": "Écris une voix off courte pour cette vidéo, puis lis-la avec une voix chaleureuse.",
+          "en": "Write a short voiceover for this video, then read it in a warm voice."
+        },
+        "gain": {
+          "fr": "Une voix à poser sur le montage.",
+          "en": "A voice ready to lay over the edit."
+        },
+        "source": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server",
+        "icon": "design"
+      },
+      {
+        "title": {
+          "fr": "L'entretien à transcrire",
+          "en": "The interview to transcribe"
+        },
+        "ask": {
+          "fr": "Transcris cet entretien, indique qui parle et relève les meilleures citations.",
+          "en": "Transcribe this interview, say who is speaking and pick out the best quotes."
+        },
+        "gain": {
+          "fr": "Tes citations, sans tout réécouter.",
+          "en": "Your quotes, without listening to it all again."
+        },
+        "source": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server",
+        "icon": "doc"
+      },
+      {
+        "title": {
+          "fr": "Le suivi d'un agent vocal",
+          "en": "Checking a voice agent"
+        },
+        "ask": {
+          "fr": "Lis les dernières conversations de mon agent. Quelles questions restent sans réponse ?",
+          "en": "Read my agent's latest conversations. Which questions go unanswered?"
+        },
+        "gain": {
+          "fr": "Tu sais quoi corriger dans l'agent.",
+          "en": "You know what to fix in the agent."
+        },
+        "source": "https://elevenlabs.io/docs/eleven-agents/operate/hosted-mcp",
+        "icon": "feedback"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Choisis la voix d'abord",
+          "en": "Choose the voice first"
+        },
+        "source": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server",
+        "icon": "draft",
+        "fr": "Demande quelques propositions de voix sur une phrase courte. Lance le texte entier une fois la voix choisie.",
+        "en": "Ask for a few voice options on one short sentence. Run the full text once the voice is chosen."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Des crédits partis deux fois ?",
+          "en": "Credits spent twice?"
+        },
+        "fr": "Relancer une création encore en cours en démarre une autre, comptée elle aussi.",
+        "en": "Retrying a creation still in progress starts another one, which is charged too.",
+        "workaround": {
+          "fr": "Attends la fin, ou ouvre le lien du projet pour voir où ça en est.",
+          "en": "Wait for it to finish, or open the project link to see where it stands."
+        },
+        "source": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server",
+        "community": false,
+        "icon": "credits"
+      },
+      {
+        "title": {
+          "fr": "L'agent en ligne a changé ?",
+          "en": "The live agent has changed?"
+        },
+        "fr": "Modifier un agent par ce serveur publie le changement tout de suite, sans brouillon.",
+        "en": "Editing an agent through this server publishes the change straight away, with no draft.",
+        "workaround": {
+          "fr": "Demande une copie de l'agent et essaie dessus.",
+          "en": "Ask for a copy of the agent and try things there."
+        },
+        "source": "https://elevenlabs.io/docs/eleven-agents/operate/hosted-mcp",
+        "community": false,
+        "icon": "copy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ElevenLabs — serveur MCP",
+        "url": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server"
+      },
+      {
+        "label": "ElevenLabs — serveur MCP des agents",
+        "url": "https://elevenlabs.io/docs/eleven-agents/operate/hosted-mcp"
+      }
+    ]
+  }
+}

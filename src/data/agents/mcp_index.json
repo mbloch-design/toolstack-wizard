@@ -363,6 +363,72 @@
     "verified_on": "2026-12-26"
   },
   {
+    "slug": "beehiiv-mcp",
+    "name": "beehiiv MCP",
+    "publisher": "beehiiv",
+    "host_tool": "beehiiv",
+    "host_name": "beehiiv",
+    "category": "email-productivity",
+    "summary": {
+      "fr": "Le serveur officiel de beehiiv est ouvert à toutes les offres. La gratuite permet de lire et d'analyser. Les offres payantes ajoutent les modifications, et les plus hautes l'envoi.",
+      "en": "beehiiv's official server is open to every plan. The free one lets you read and analyse. Paid plans add changes, and the higher ones add sending."
+    },
+    "card": {
+      "fr": "Les chiffres de ta newsletter, expliqués.",
+      "en": "Your newsletter figures, explained."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "all",
+    "kinds": [
+      "read",
+      "write",
+      "send"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "send"
+    ],
+    "one_click": [],
+    "clients": [
+      "claude",
+      "claude-code",
+      "cursor",
+      "Codex",
+      "chatgpt"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "url"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "admin_controls"
+    ],
+    "for": {
+      "fr": "Tu publies ta newsletter, ou celle d'un client, sur beehiiv.",
+      "en": "You publish your newsletter, or a client's, on beehiiv."
+    },
+    "not_for": {
+      "fr": "Tu n'as pas encore de lecteurs : il n'y a rien à analyser.",
+      "en": "You have no readers yet: there is nothing to analyse."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 6,
+    "verified_on": "2026-12-26"
+  },
+  {
     "slug": "brevo-mcp",
     "name": "Brevo MCP",
     "publisher": "Brevo",
@@ -853,6 +919,77 @@
     "verified_on": "2026-12-26"
   },
   {
+    "slug": "elevenlabs-mcp",
+    "name": "ElevenLabs MCP",
+    "publisher": "ElevenLabs",
+    "host_tool": "elevenlabs",
+    "host_name": "ElevenLabs",
+    "category": "creation",
+    "summary": {
+      "fr": "Le serveur officiel d'ElevenLabs laisse ton assistant créer une voix off, une image, une vidéo ou un effet sonore. Il gère aussi tes agents vocaux. Chaque création consomme les crédits de ton compte.",
+      "en": "ElevenLabs' official server lets your assistant create a voiceover, an image, a video or a sound effect. It also manages your voice agents. Every creation spends your account's credits."
+    },
+    "card": {
+      "fr": "Tes voix off, demandées en une phrase.",
+      "en": "Your voiceovers, asked for in a sentence."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "unknown",
+    "kinds": [
+      "read",
+      "write",
+      "delete"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "delete"
+    ],
+    "one_click": [
+      "chatgpt"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "claude-code",
+      "cursor"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "url"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "plugin"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "admin_controls"
+    ],
+    "for": {
+      "fr": "Tu produis des voix off, des podcasts ou des vidéos pour des clients.",
+      "en": "You produce voiceovers, podcasts or videos for clients."
+    },
+    "not_for": {
+      "fr": "Tu enregistres toujours ta propre voix, au micro.",
+      "en": "You always record your own voice, at the microphone."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 1,
+    "verified_on": "2026-12-26"
+  },
+  {
     "slug": "figma-mcp-desktop",
     "name": "Figma MCP server (desktop)",
     "publisher": "Figma",
@@ -1340,6 +1477,162 @@
     "verified_on": "2026-12-03"
   },
   {
+    "slug": "granola-mcp",
+    "name": "Granola MCP",
+    "publisher": "Granola",
+    "host_tool": "granola",
+    "host_name": "Granola",
+    "category": "ai-general",
+    "summary": {
+      "fr": "Le serveur officiel de Granola laisse ton assistant chercher dans tes notes de réunion. L'offre gratuite donne accès aux notes récentes. Les transcriptions et les modifications demandent une offre payante.",
+      "en": "Granola's official server lets your assistant search your meeting notes. The free plan gives access to recent notes. Transcripts and edits require a paid plan."
+    },
+    "card": {
+      "fr": "Tes notes de réunion répondent enfin.",
+      "en": "Your meeting notes finally answer back."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "all",
+    "kinds": [
+      "read",
+      "write",
+      "send"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "send"
+    ],
+    "one_click": [
+      "claude",
+      "chatgpt",
+      "gemini",
+      "copilot"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "gemini",
+      "claude-code",
+      "cursor",
+      "Perplexity"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "plugin"
+      },
+      {
+        "assistant": "gemini",
+        "how": "connector"
+      },
+      {
+        "assistant": "copilot",
+        "how": "connector"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "human_confirmation",
+      "admin_controls"
+    ],
+    "for": {
+      "fr": "Tu prends déjà tes notes de réunion avec Granola.",
+      "en": "You already take your meeting notes with Granola."
+    },
+    "not_for": {
+      "fr": "Tu as deux réunions par mois : relire tes notes suffit.",
+      "en": "You have two meetings a month: rereading your notes is enough."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 0,
+    "verified_on": "2026-12-26"
+  },
+  {
+    "slug": "heygen-mcp",
+    "name": "HeyGen MCP",
+    "publisher": "HeyGen",
+    "host_tool": "heygen",
+    "host_name": "HeyGen",
+    "category": "creation",
+    "summary": {
+      "fr": "Le serveur officiel de HeyGen laisse ton assistant créer une vidéo avec un avatar, traduire une vidéo ou retirer les hésitations. Il utilise les crédits de ton offre HeyGen. Il peut aussi supprimer une vidéo pour de bon.",
+      "en": "HeyGen's official server lets your assistant create a video with an avatar, translate a video or cut out filler words. It uses the credits in your HeyGen plan. It can also delete a video for good."
+    },
+    "card": {
+      "fr": "Une vidéo avec avatar, depuis la discussion.",
+      "en": "An avatar video, straight from the chat."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "unknown",
+    "kinds": [
+      "read",
+      "write",
+      "delete"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "delete"
+    ],
+    "one_click": [
+      "chatgpt"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "cursor",
+      "gemini",
+      "Codex",
+      "Manus"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "url"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "plugin"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [],
+    "for": {
+      "fr": "Tu fais des vidéos d'explication ou de formation, parfois en plusieurs langues.",
+      "en": "You make explainer or training videos, sometimes in several languages."
+    },
+    "not_for": {
+      "fr": "Tes clients veulent te voir en vrai, sans avatar.",
+      "en": "Your clients want to see the real you, not an avatar."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 2,
+    "verified_on": "2026-12-26"
+  },
+  {
     "slug": "hubspot-mcp",
     "name": "HubSpot MCP server",
     "publisher": "HubSpot",
@@ -1464,6 +1757,81 @@
     "tools": 0,
     "skills": 0,
     "in_stacks": 0,
+    "verified_on": "2026-12-26"
+  },
+  {
+    "slug": "kit-mcp",
+    "name": "Kit MCP",
+    "publisher": "Kit",
+    "host_tool": "kit",
+    "host_name": "Kit",
+    "category": "email-productivity",
+    "summary": {
+      "fr": "Le serveur officiel de Kit laisse ton assistant lire ta liste, ranger tes abonnés et préparer un e-mail. L'envoi se confirme dans Kit, jamais dans la discussion. Il faut une offre Kit payante.",
+      "en": "Kit's official server lets your assistant read your list, organise your subscribers and prepare an email. Sending is confirmed in Kit, never in the chat. You need a paid Kit plan."
+    },
+    "card": {
+      "fr": "Ta newsletter Kit, préparée en discutant.",
+      "en": "Your Kit newsletter, prepared by chatting."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "paid",
+    "kinds": [
+      "read",
+      "write",
+      "delete",
+      "send"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "delete",
+      "send"
+    ],
+    "one_click": [
+      "claude"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "cursor",
+      "claude-code",
+      "Windsurf",
+      "gemini"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "url"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "human_confirmation"
+    ],
+    "for": {
+      "fr": "Tu envoies ta newsletter avec Kit, sur une offre payante.",
+      "en": "You send your newsletter with Kit, on a paid plan."
+    },
+    "not_for": {
+      "fr": "Tu es sur l'offre gratuite : la connexion marche, pas les actions.",
+      "en": "You are on the free plan: connecting works, the actions do not."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 4,
     "verified_on": "2026-12-26"
   },
   {
@@ -2942,6 +3310,73 @@
     "skills": 0,
     "in_stacks": 8,
     "verified_on": "2026-11-16"
+  },
+  {
+    "slug": "squarespace-mcp",
+    "name": "Squarespace MCP",
+    "publisher": "Squarespace",
+    "host_tool": "squarespace",
+    "host_name": "Squarespace",
+    "category": "nocode-web",
+    "summary": {
+      "fr": "Le serveur officiel de Squarespace laisse ton assistant chercher un nom de domaine. Il suit aussi ta boutique : commandes, produits, contacts. Il ne modifie pas les pages de ton site.",
+      "en": "Squarespace's official server lets your assistant look for a domain name and follow your store: orders, products, contacts. It does not edit your site's pages."
+    },
+    "card": {
+      "fr": "Ta boutique Squarespace, sans les menus.",
+      "en": "Your Squarespace store, minus the menus."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth",
+      "none"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "unknown",
+    "kinds": [
+      "read",
+      "write"
+    ],
+    "capability_kinds": [
+      "read",
+      "write"
+    ],
+    "one_click": [
+      "claude",
+      "chatgpt"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "plugin"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [],
+    "for": {
+      "fr": "Tu vends en ligne avec Squarespace, ou tu cherches un nom de domaine.",
+      "en": "You sell online with Squarespace, or you are looking for a domain name."
+    },
+    "not_for": {
+      "fr": "Tu veux changer les textes ou le design de ton site.",
+      "en": "You want to change your site's copy or design."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 0,
+    "verified_on": "2026-12-26"
   },
   {
     "slug": "stripe-mcp",

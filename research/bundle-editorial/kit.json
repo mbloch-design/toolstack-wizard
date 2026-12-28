@@ -3,17 +3,32 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "Kit (site officiel)", "url": "https://kit.com" }
+    {
+      "label": "Kit (site officiel)",
+      "url": "https://kit.com"
+    }
   ],
   "facts": {
     "what": "Plateforme email pour creators vendant newsletters, courses et digital products, avec automation visuelle, templates et intégration native MCP Claude pour management depuis chat.",
     "what_en": "Email platform for creators selling newsletters, courses and digital products, with visual automation, templates and native Claude MCP integration for chat-based management.",
     "pricing_model": "Plan gratuit + abonnements par nombre d'abonnés ; 0% commission contrairement à competitors",
-    "free_tier": { "exists": true, "detail": "Plan Newsletter gratuit : jusqu'à 10,000 abonnés avec 1 sequence automation" },
+    "free_tier": {
+      "exists": true,
+      "detail": "Plan Newsletter gratuit : jusqu'à 10,000 abonnés avec 1 sequence automation"
+    },
     "plans": [
-      { "name": "Newsletter", "price": "Gratuit (10k abonnés)" },
-      { "name": "Creator", "price": "39 $/mois (1000 abonnés, ou 33 $/mois annuel)" },
-      { "name": "Advanced", "price": "Montants sur la page officielle" }
+      {
+        "name": "Newsletter",
+        "price": "Gratuit (10k abonnés)"
+      },
+      {
+        "name": "Creator",
+        "price": "39 $/mois (1000 abonnés, ou 33 $/mois annuel)"
+      },
+      {
+        "name": "Advanced",
+        "price": "Montants sur la page officielle"
+      }
     ],
     "key_features": [
       "Visual automation builder flowchart-based.",
@@ -22,7 +37,74 @@
       "Audience segmentation et analytics.",
       "Intégration MCP Claude native (May 2026 launch).",
       "0% commission vs competitors."
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Kit — connecter Kit à ton assistant",
+          "url": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools"
+        },
+        {
+          "label": "Kit — documentation du serveur MCP",
+          "url": "https://developers.kit.com/mcp/kit-mcp"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Kit MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "paid",
+          "plan_note": "Offres Creator et Pro.",
+          "plan_note_en": "Creator and Pro plans.",
+          "docs_url": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les abonnés, les envois, les étiquettes et les résultats",
+          "en": "Read subscribers, broadcasts, tags and results"
+        },
+        {
+          "kind": "write",
+          "fr": "Étiqueter des abonnés, préparer un e-mail ou une séquence, modifier une page",
+          "en": "Tag subscribers, prepare an email or a sequence, edit a page"
+        },
+        {
+          "kind": "send",
+          "fr": "Préparer un envoi, à confirmer dans Kit",
+          "en": "Prepare a send, to be confirmed in Kit"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer une séquence ou une étiquette",
+          "en": "Delete a sequence or a tag"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation"
+      ]
+    }
   },
   "fr": {
     "verdict": {

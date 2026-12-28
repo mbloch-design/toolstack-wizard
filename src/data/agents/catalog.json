@@ -2193,6 +2193,334 @@
       "host_name": "Axonaut"
     },
     {
+      "slug": "beehiiv-mcp",
+      "name": "beehiiv MCP",
+      "publisher": "beehiiv",
+      "official": true,
+      "host_tool": "beehiiv",
+      "category": "email-productivity",
+      "summary": {
+        "fr": "Le serveur officiel de beehiiv est ouvert à toutes les offres. La gratuite permet de lire et d'analyser. Les offres payantes ajoutent les modifications, et les plus hautes l'envoi.",
+        "en": "beehiiv's official server is open to every plan. The free one lets you read and analyse. Paid plans add changes, and the higher ones add sending."
+      },
+      "card": {
+        "fr": "Les chiffres de ta newsletter, expliqués.",
+        "en": "Your newsletter figures, explained."
+      },
+      "meta_description": {
+        "fr": "beehiiv dans Claude, Cursor ou Codex : analyser ta newsletter, préparer un numéro, trier ton audience. Ce que chaque offre permet, jusqu'à l'envoi.",
+        "en": "beehiiv in Claude, Cursor or Codex: analyse your newsletter, prepare an issue, sort your audience. What each plan allows, all the way up to sending."
+      },
+      "examples": [
+        {
+          "fr": "Quels numéros ont le mieux marché ?",
+          "en": "Which issues did best?"
+        },
+        {
+          "fr": "D'où viennent mes désabonnements ?",
+          "en": "Where do my unsubscribes come from?"
+        },
+        {
+          "fr": "Propose un calendrier pour janvier.",
+          "en": "Suggest a calendar for January."
+        }
+      ],
+      "for": {
+        "fr": "Tu publies ta newsletter, ou celle d'un client, sur beehiiv.",
+        "en": "You publish your newsletter, or a client's, on beehiiv."
+      },
+      "not_for": {
+        "fr": "Tu n'as pas encore de lecteurs : il n'y a rien à analyser.",
+        "en": "You have no readers yet: there is nothing to analyse."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Ton rôle fixe l'accès",
+            "en": "Your role sets the access"
+          },
+          "icon": "account",
+          "fr": "L'assistant voit seulement ce que ton rôle permet dans beehiiv.",
+          "en": "The assistant only sees what your role allows in beehiiv."
+        },
+        {
+          "title": {
+            "fr": "Commence en lecture",
+            "en": "Start read-only"
+          },
+          "icon": "read",
+          "fr": "L'offre gratuite ne permet aucune modification. C'est un bon terrain pour essayer.",
+          "en": "The free plan allows no changes. It is a good place to try things out."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Toutes les offres, gratuite comprise. La gratuite est en lecture seule.",
+          "en": "Every plan, free included. The free one is read-only."
+        },
+        "advanced": {
+          "fr": "Lite ajoute les modifications. Pro et Enterprise ajoutent la programmation et l'envoi.",
+          "en": "Lite adds changes. Pro and Enterprise add scheduling and sending."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Résume mes derniers numéros.",
+            "en": "Sum up my latest issues."
+          },
+          {
+            "fr": "Quels segments se désabonnent le plus ?",
+            "en": "Which segments unsubscribe the most?"
+          },
+          {
+            "fr": "Montre les résultats de mon site.",
+            "en": "Show my website's results."
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée un brouillon « Test ToolTrim », sans le programmer.",
+            "en": "Create a “ToolTrim test” draft, without scheduling it."
+          },
+          "check": {
+            "fr": "Il faut une offre payante. Le brouillon apparaît dans beehiiv, supprime-le là-bas.",
+            "en": "You need a paid plan. The draft appears in beehiiv, delete it there."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Un nouvel outil n'apparaît pas ? Dans Claude, choisis « Refresh tools list ».",
+          "en": "A new tool does not show up? In Claude, choose “Refresh tools list”."
+        },
+        {
+          "fr": "Une modification est refusée ? Vérifie ton offre, puis ton rôle dans l'espace de travail.",
+          "en": "A change is refused? Check your plan, then your role in the workspace."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.beehiiv.com/mcp. Le guide de connexion se trouve dans Settings > MCP, sur beehiiv.",
+          "en": "Server address: https://mcp.beehiiv.com/mcp. The connection guide is under Settings > MCP, in beehiiv."
+        },
+        {
+          "fr": "Pour plusieurs espaces, ajoute un connecteur par espace, avec ?account=1, ?account=2 à la fin.",
+          "en": "For several workspaces, add one connector each, ending in ?account=1, ?account=2."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les numéros, l'audience, les résultats et le site",
+          "en": "Read issues, audience, results and website"
+        },
+        {
+          "kind": "write",
+          "fr": "Préparer un numéro, un segment, un sondage ou une automatisation",
+          "en": "Prepare an issue, a segment, a poll or an automation"
+        },
+        {
+          "kind": "send",
+          "fr": "Programmer ou envoyer un numéro, avec les offres Pro et Enterprise",
+          "en": "Schedule or send an issue, on the Pro and Enterprise plans"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "comparer deux numéros",
+            "en": "compare two issues"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "préparer un brouillon",
+            "en": "prepare a draft"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "programmer le numéro du jeudi",
+            "en": "schedule Thursday's issue"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "admin_controls"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans beehiiv, ouvre Settings > MCP et choisis Claude. Suis les étapes, puis autorise ton compte.",
+            "en": "In beehiiv, open Settings > MCP and choose Claude. Follow the steps, then authorise your account."
+          }
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.beehiiv.com/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "claude-code",
+        "cursor",
+        "Codex",
+        "chatgpt"
+      ],
+      "docs_url": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp",
+      "sources": [
+        {
+          "label": "beehiiv — démarrer avec le MCP",
+          "url": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp"
+        },
+        {
+          "label": "beehiiv — page du MCP",
+          "url": "https://www.beehiiv.com/features/mcp"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "L'offre gratuite suffit pour interroger tes chiffres, alors essaie. Pour écrire depuis l'assistant, compte une offre payante. Garde l'envoi dans beehiiv au début.",
+          "en": "The free plan is enough to question your figures, so try it. To write from the assistant, count on a paid plan. Keep sending inside beehiiv at first.",
+          "source": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp"
+        },
+        "intro": {
+          "fr": "Ton dernier numéro a perdu des lecteurs, et tu soupçonnes la blague du troisième paragraphe. Ici, tu compares les numéros au lieu de deviner. Le connecteur, c'est le lien entre ton assistant et beehiiv. Il accuse rarement la blague.",
+          "en": "Your last issue lost readers, and you suspect the joke in the third paragraph. Here, you compare issues instead of guessing. The connector is the link between your assistant and beehiiv. It rarely blames the joke."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Comprendre ce qui plaît",
+              "en": "Understand what readers like"
+            },
+            "ask": {
+              "fr": "Analyse mes dix derniers numéros. Quels sujets et quels objets ont le mieux marché ?",
+              "en": "Analyse my last ten issues. Which topics and subject lines did best?"
+            },
+            "gain": {
+              "fr": "Les sujets à garder, chiffres à l'appui.",
+              "en": "The topics to keep, with figures."
+            },
+            "source": "https://www.beehiiv.com/features/mcp",
+            "icon": "data"
+          },
+          {
+            "title": {
+              "fr": "Le calendrier du mois",
+              "en": "The month's calendar"
+            },
+            "ask": {
+              "fr": "Propose quatre sujets pour janvier, à partir de mes numéros les plus lus.",
+              "en": "Suggest four topics for January, based on my most read issues."
+            },
+            "gain": {
+              "fr": "Quatre idées qui ont déjà leur public.",
+              "en": "Four ideas with an audience already."
+            },
+            "source": "https://www.beehiiv.com/features/mcp",
+            "icon": "calendar"
+          },
+          {
+            "title": {
+              "fr": "La newsletter d'un client",
+              "en": "A client's newsletter"
+            },
+            "ask": {
+              "fr": "Prépare le bilan du mois pour mon client : lecteurs gagnés, perdus, meilleur numéro.",
+              "en": "Prepare the monthly review for my client: readers gained, lost, best issue."
+            },
+            "gain": {
+              "fr": "Un bilan prêt à commenter.",
+              "en": "A review ready to discuss."
+            },
+            "source": "https://www.beehiiv.com/features/mcp",
+            "icon": "meeting"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Un connecteur par client",
+              "en": "One connector per client"
+            },
+            "source": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp",
+            "icon": "title",
+            "fr": "Ajoute chaque espace séparément et donne-lui un nom clair. Précise ce nom dans ta demande.",
+            "en": "Add each workspace separately and give it a clear name. Mention that name in your request."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Une automatisation ne part pas ?",
+              "en": "An automation does not start?"
+            },
+            "fr": "L'assistant peut la construire, mais pas l'activer.",
+            "en": "The assistant can build it, but not turn it on.",
+            "workaround": {
+              "fr": "Ouvre-la dans beehiiv, relis chaque étape, puis active-la.",
+              "en": "Open it in beehiiv, review each step, then activate it."
+            },
+            "source": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp",
+            "community": false,
+            "icon": "settings"
+          },
+          {
+            "title": {
+              "fr": "Un numéro parti trop tôt ?",
+              "en": "An issue sent too soon?"
+            },
+            "fr": "Avec Pro ou Enterprise, l'assistant peut programmer et envoyer.",
+            "en": "On Pro or Enterprise, the assistant can schedule and send.",
+            "workaround": {
+              "fr": "Écris « brouillon seulement » dans ta demande, et envoie depuis beehiiv.",
+              "en": "Write “draft only” in your request, and send from beehiiv."
+            },
+            "source": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp",
+            "community": false,
+            "icon": "mail"
+          }
+        ],
+        "sources": [
+          {
+            "label": "beehiiv — démarrer avec le MCP",
+            "url": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp"
+          },
+          {
+            "label": "beehiiv — page du MCP",
+            "url": "https://www.beehiiv.com/features/mcp"
+          }
+        ]
+      },
+      "host_name": "beehiiv"
+    },
+    {
       "slug": "brevo-mcp",
       "name": "Brevo MCP",
       "publisher": "Brevo",
@@ -5817,6 +6145,350 @@
       "host_name": "DeepL"
     },
     {
+      "slug": "elevenlabs-mcp",
+      "name": "ElevenLabs MCP",
+      "publisher": "ElevenLabs",
+      "official": true,
+      "host_tool": "elevenlabs",
+      "category": "creation",
+      "summary": {
+        "fr": "Le serveur officiel d'ElevenLabs laisse ton assistant créer une voix off, une image, une vidéo ou un effet sonore. Il gère aussi tes agents vocaux. Chaque création consomme les crédits de ton compte.",
+        "en": "ElevenLabs' official server lets your assistant create a voiceover, an image, a video or a sound effect. It also manages your voice agents. Every creation spends your account's credits."
+      },
+      "card": {
+        "fr": "Tes voix off, demandées en une phrase.",
+        "en": "Your voiceovers, asked for in a sentence."
+      },
+      "meta_description": {
+        "fr": "ElevenLabs dans Claude ou ChatGPT : créer une voix off, transcrire un entretien, gérer un agent vocal. Et la version complète à choisir dans Claude.",
+        "en": "ElevenLabs in Claude or ChatGPT: create a voiceover, transcribe an interview, manage a voice agent. And which of the two versions to pick in Claude."
+      },
+      "examples": [
+        {
+          "fr": "Lis ce texte avec une voix posée.",
+          "en": "Read this text in a calm voice."
+        },
+        {
+          "fr": "Transcris cet entretien et nomme les voix.",
+          "en": "Transcribe this interview and name the speakers."
+        },
+        {
+          "fr": "Quels appels mon agent a-t-il ratés ?",
+          "en": "Which calls did my agent miss?"
+        }
+      ],
+      "for": {
+        "fr": "Tu produis des voix off, des podcasts ou des vidéos pour des clients.",
+        "en": "You produce voiceovers, podcasts or videos for clients."
+      },
+      "not_for": {
+        "fr": "Tu enregistres toujours ta propre voix, au micro.",
+        "en": "You always record your own voice, at the microphone."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "L'écran d'accord",
+            "en": "The consent screen"
+          },
+          "icon": "account",
+          "fr": "À la connexion, tu choisis l'espace de travail et tu relis les accès demandés.",
+          "en": "At sign-in, you choose the workspace and review the access requested."
+        },
+        {
+          "title": {
+            "fr": "Outil par outil",
+            "en": "Tool by tool"
+          },
+          "icon": "confirm",
+          "fr": "Dans Claude, règle chaque outil : automatique, sur demande ou coupé.",
+          "en": "In Claude, set each tool: automatic, on request or off."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "La documentation ne cite pas d'offre minimale pour se connecter.",
+          "en": "The documentation names no minimum plan for connecting."
+        },
+        "advanced": {
+          "fr": "Les créations utilisent les crédits de l'espace choisi à la connexion.",
+          "en": "Creations use the credits of the workspace chosen at sign-in."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Liste les voix de mon espace.",
+            "en": "List the voices in my workspace."
+          },
+          {
+            "fr": "Montre mes agents vocaux.",
+            "en": "Show my voice agents."
+          },
+          {
+            "fr": "Quels modèles de voix puis-je utiliser ?",
+            "en": "Which voice models can I use?"
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Lis « Bonjour, ceci est un essai » avec une voix de mon espace.",
+            "en": "Read “Hello, this is a trial” with a voice from my workspace."
+          },
+          "check": {
+            "fr": "L'assistant te donne un lien vers le résultat, à écouter dans ElevenLabs.",
+            "en": "The assistant gives you a link to the result, to listen to in ElevenLabs."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Pas d'image ni de musique dans Claude ? Tu as pris la version de l'annuaire. Ajoute le connecteur personnalisé.",
+          "en": "No images or music in Claude? You picked the directory version. Add the custom connector."
+        },
+        {
+          "fr": "Ton compte est hébergé dans une région à part ? Utilise l'adresse de cette région.",
+          "en": "Is your account hosted in a separate region? Use that region's address."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://api.elevenlabs.io/v1/mcp. Connexion par OAuth, sans clé d'API.",
+          "en": "Server address: https://api.elevenlabs.io/v1/mcp. Sign-in by OAuth, with no API key."
+        },
+        {
+          "fr": "L'ancien serveur ouvert, à installer sur l'ordinateur, demande une clé d'API.",
+          "en": "The older open-source server, installed on your computer, needs an API key."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "unknown",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les voix, les agents, les conversations et les transcriptions",
+          "en": "Read voices, agents, conversations and transcripts"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer une voix off, une image, une vidéo ou un son ; créer et modifier un agent",
+          "en": "Create a voiceover, an image, a video or a sound; create and edit an agent"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer un agent",
+          "en": "Delete an agent"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "relire les appels d'un agent",
+            "en": "go over an agent's calls"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "créer une voix off",
+            "en": "create a voiceover"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "supprimer un agent",
+            "en": "delete an agent"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "admin_controls"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre Settings > Connectors, puis « Add custom connector ». Nomme-le ElevenLabs, colle https://api.elevenlabs.io/v1/mcp et connecte ton compte.",
+            "en": "In Claude, open Settings > Connectors, then “Add custom connector”. Name it ElevenLabs, paste https://api.elevenlabs.io/v1/mcp and connect your account."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Dans ChatGPT, ouvre la liste des plugins, cherche ElevenLabs et connecte ton compte.",
+            "en": "In ChatGPT, open the plugin list, search for ElevenLabs and connect your account."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude mcp add --transport http elevenlabs https://api.elevenlabs.io/v1/mcp"
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://api.elevenlabs.io/v1/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "claude-code",
+        "cursor"
+      ],
+      "docs_url": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server",
+      "sources": [
+        {
+          "label": "ElevenLabs — serveur MCP",
+          "url": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server"
+        },
+        {
+          "label": "ElevenLabs — serveur MCP des agents",
+          "url": "https://elevenlabs.io/docs/eleven-agents/operate/hosted-mcp"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Tu fais déjà tes voix off avec ElevenLabs ? Branche-le pour enchaîner les prises sans changer d'onglet. Fixe le texte avant de lancer, car chaque essai coûte des crédits.",
+          "en": "Do you already make voiceovers with ElevenLabs? Plug it in to run takes without switching tabs. Settle the text before you start, because every try costs credits.",
+          "source": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server"
+        },
+        "intro": {
+          "fr": "Le client veut la même phrase, mais « plus chaleureuse ». Ici, tu le demandes avec ses mots et tu écoutes la nouvelle prise. Le connecteur, c'est le lien entre ton assistant et ElevenLabs. Il ne soupire jamais à la septième version.",
+          "en": "The client wants the same sentence, but “warmer”. Here, you ask in their own words and listen to the new take. The connector is the link between your assistant and ElevenLabs. It never sighs at the seventh version."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "La voix off d'une vidéo",
+              "en": "A video voiceover"
+            },
+            "ask": {
+              "fr": "Écris une voix off courte pour cette vidéo, puis lis-la avec une voix chaleureuse.",
+              "en": "Write a short voiceover for this video, then read it in a warm voice."
+            },
+            "gain": {
+              "fr": "Une voix à poser sur le montage.",
+              "en": "A voice ready to lay over the edit."
+            },
+            "source": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server",
+            "icon": "design"
+          },
+          {
+            "title": {
+              "fr": "L'entretien à transcrire",
+              "en": "The interview to transcribe"
+            },
+            "ask": {
+              "fr": "Transcris cet entretien, indique qui parle et relève les meilleures citations.",
+              "en": "Transcribe this interview, say who is speaking and pick out the best quotes."
+            },
+            "gain": {
+              "fr": "Tes citations, sans tout réécouter.",
+              "en": "Your quotes, without listening to it all again."
+            },
+            "source": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server",
+            "icon": "doc"
+          },
+          {
+            "title": {
+              "fr": "Le suivi d'un agent vocal",
+              "en": "Checking a voice agent"
+            },
+            "ask": {
+              "fr": "Lis les dernières conversations de mon agent. Quelles questions restent sans réponse ?",
+              "en": "Read my agent's latest conversations. Which questions go unanswered?"
+            },
+            "gain": {
+              "fr": "Tu sais quoi corriger dans l'agent.",
+              "en": "You know what to fix in the agent."
+            },
+            "source": "https://elevenlabs.io/docs/eleven-agents/operate/hosted-mcp",
+            "icon": "feedback"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Choisis la voix d'abord",
+              "en": "Choose the voice first"
+            },
+            "source": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server",
+            "icon": "draft",
+            "fr": "Demande quelques propositions de voix sur une phrase courte. Lance le texte entier une fois la voix choisie.",
+            "en": "Ask for a few voice options on one short sentence. Run the full text once the voice is chosen."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Des crédits partis deux fois ?",
+              "en": "Credits spent twice?"
+            },
+            "fr": "Relancer une création encore en cours en démarre une autre, comptée elle aussi.",
+            "en": "Retrying a creation still in progress starts another one, which is charged too.",
+            "workaround": {
+              "fr": "Attends la fin, ou ouvre le lien du projet pour voir où ça en est.",
+              "en": "Wait for it to finish, or open the project link to see where it stands."
+            },
+            "source": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server",
+            "community": false,
+            "icon": "credits"
+          },
+          {
+            "title": {
+              "fr": "L'agent en ligne a changé ?",
+              "en": "The live agent has changed?"
+            },
+            "fr": "Modifier un agent par ce serveur publie le changement tout de suite, sans brouillon.",
+            "en": "Editing an agent through this server publishes the change straight away, with no draft.",
+            "workaround": {
+              "fr": "Demande une copie de l'agent et essaie dessus.",
+              "en": "Ask for a copy of the agent and try things there."
+            },
+            "source": "https://elevenlabs.io/docs/eleven-agents/operate/hosted-mcp",
+            "community": false,
+            "icon": "copy"
+          }
+        ],
+        "sources": [
+          {
+            "label": "ElevenLabs — serveur MCP",
+            "url": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server"
+          },
+          {
+            "label": "ElevenLabs — serveur MCP des agents",
+            "url": "https://elevenlabs.io/docs/eleven-agents/operate/hosted-mcp"
+          }
+        ]
+      },
+      "host_name": "ElevenLabs"
+    },
+    {
       "slug": "figma-mcp-desktop",
       "name": "Figma MCP server (desktop)",
       "publisher": "Figma",
@@ -8707,6 +9379,700 @@
       "host_name": "Google Workspace"
     },
     {
+      "slug": "granola-mcp",
+      "name": "Granola MCP",
+      "publisher": "Granola",
+      "official": true,
+      "host_tool": "granola",
+      "category": "ai-general",
+      "summary": {
+        "fr": "Le serveur officiel de Granola laisse ton assistant chercher dans tes notes de réunion. L'offre gratuite donne accès aux notes récentes. Les transcriptions et les modifications demandent une offre payante.",
+        "en": "Granola's official server lets your assistant search your meeting notes. The free plan gives access to recent notes. Transcripts and edits require a paid plan."
+      },
+      "card": {
+        "fr": "Tes notes de réunion répondent enfin.",
+        "en": "Your meeting notes finally answer back."
+      },
+      "meta_description": {
+        "fr": "Granola dans Claude, ChatGPT ou Gemini : retrouver une décision, lister les actions, écrire le suivi. Ce que l'offre gratuite montre, et ses limites.",
+        "en": "Granola in Claude, ChatGPT or Gemini: find a decision, list the actions, write the follow-up. What the free plan shows, and what it leaves out."
+      },
+      "examples": [
+        {
+          "fr": "Qu'a-t-on décidé sur les prix ?",
+          "en": "What did we decide about pricing?"
+        },
+        {
+          "fr": "Où en est-on avec Studio Martin ?",
+          "en": "Where do things stand with Studio Martin?"
+        },
+        {
+          "fr": "Écris le suivi de l'appel d'aujourd'hui.",
+          "en": "Write the follow-up for today's call."
+        }
+      ],
+      "for": {
+        "fr": "Tu prends déjà tes notes de réunion avec Granola.",
+        "en": "You already take your meeting notes with Granola."
+      },
+      "not_for": {
+        "fr": "Tu as deux réunions par mois : relire tes notes suffit.",
+        "en": "You have two meetings a month: rereading your notes is enough."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Seulement tes notes",
+            "en": "Your notes only"
+          },
+          "icon": "account",
+          "fr": "L'assistant voit ce que tu peux déjà ouvrir dans Granola, un espace de travail à la fois.",
+          "en": "The assistant sees what you can already open in Granola, one workspace at a time."
+        },
+        {
+          "title": {
+            "fr": "Un partage toujours confirmé",
+            "en": "Sharing is always confirmed"
+          },
+          "icon": "confirm",
+          "fr": "Granola te demande de confirmer avant de partager une note avec quelqu'un.",
+          "en": "Granola asks you to confirm before sharing a note with someone."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Toutes les offres se connectent. La gratuite se limite aux notes récentes, sans transcription.",
+          "en": "Every plan connects. The free one is limited to recent notes, with no transcript."
+        },
+        "advanced": {
+          "fr": "Les offres payantes ajoutent les transcriptions, tout l'historique et la modification des notes.",
+          "en": "Paid plans add transcripts, the full history and note editing."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Avec quel compte Granola suis-je connecté ?",
+            "en": "Which Granola account am I signed in with?"
+          },
+          {
+            "fr": "Montre mes réunions de la semaine.",
+            "en": "Show this week's meetings."
+          },
+          {
+            "fr": "Quelles actions me reviennent ?",
+            "en": "Which actions are mine?"
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Importe ces quelques lignes comme note « Test ToolTrim ».",
+            "en": "Import these few lines as a “ToolTrim test” note."
+          },
+          "check": {
+            "fr": "Une note privée apparaît dans Granola. Supprime-la là-bas.",
+            "en": "A private note appears in Granola. Delete it there."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "Une note manque ? Demande quel compte et quel espace sont actifs, puis change d'espace.",
+          "en": "A note is missing? Ask which account and workspace are active, then switch workspace."
+        },
+        {
+          "fr": "Claude n'affiche aucun outil ? Déconnecte Granola dans les connecteurs, puis reconnecte-le aussitôt.",
+          "en": "Claude shows no tools? Disconnect Granola in the connectors, then connect it again right away."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.granola.ai/mcp. Connexion par OAuth, sans clé d'API.",
+          "en": "Server address: https://mcp.granola.ai/mcp. Sign-in by OAuth, with no API key."
+        },
+        {
+          "fr": "Changer d'espace par l'assistant le change aussi dans l'application Granola.",
+          "en": "Switching workspace through the assistant also switches it in the Granola app."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "all",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Chercher dans les réunions, les notes et les transcriptions",
+          "en": "Search meetings, notes and transcripts"
+        },
+        {
+          "kind": "write",
+          "fr": "Ranger et renommer une réunion, corriger un résumé, importer une transcription",
+          "en": "File and rename a meeting, correct a summary, import a transcript"
+        },
+        {
+          "kind": "send",
+          "fr": "Partager une note, après ta confirmation",
+          "en": "Share a note, once you confirm"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "retrouver une décision",
+            "en": "find a decision"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "corriger un nom dans un résumé",
+            "en": "fix a name in a summary"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "partager une note avec un collègue",
+            "en": "share a note with a colleague"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "gemini",
+          "how": "connector"
+        },
+        {
+          "assistant": "copilot",
+          "how": "connector"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "admin_controls"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre Settings > Connectors, cherche Granola et connecte ton compte.",
+            "en": "In Claude, open Settings > Connectors, search for Granola and connect your account."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Dans ChatGPT, ouvre les réglages, cherche Granola et connecte ton compte.",
+            "en": "In ChatGPT, open Settings, search for Granola and connect your account."
+          }
+        },
+        {
+          "client": "claude-code",
+          "type": "command",
+          "value": "claude mcp add granola --transport http https://mcp.granola.ai/mcp"
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.granola.ai/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "gemini",
+        "claude-code",
+        "cursor",
+        "Perplexity"
+      ],
+      "docs_url": "https://docs.granola.ai/help-center/sharing/integrations/mcp",
+      "sources": [
+        {
+          "label": "Granola — documentation du serveur MCP",
+          "url": "https://docs.granola.ai/help-center/sharing/integrations/mcp"
+        },
+        {
+          "label": "Claude — connecteur Granola",
+          "url": "https://claude.com/marketplace/plugins/granola"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Si tes réunions sont déjà dans Granola, branche-le : une question remplace dix notes à ouvrir. Commence avec l'offre gratuite. Passe à la payante si les citations exactes te manquent.",
+          "en": "If your meetings are already in Granola, plug it in: one question replaces ten notes to open. Start with the free plan. Move to a paid one if you miss exact quotes.",
+          "source": "https://docs.granola.ai/help-center/sharing/integrations/mcp"
+        },
+        "intro": {
+          "fr": "« On avait dit bleu, non ? » Personne ne sait, tout le monde est sûr. Ici, tu demandes et la réunion concernée sort des archives. Le connecteur, c'est le lien entre ton assistant et Granola. Il a de la mémoire, et aucune susceptibilité.",
+          "en": "“We said blue, didn't we?” Nobody knows, everybody is certain. Here, you ask and the right meeting comes out of the archive. The connector is the link between your assistant and Granola. It has a memory, and no ego."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Le suivi après l'appel",
+              "en": "The follow-up after the call"
+            },
+            "ask": {
+              "fr": "À partir de l'appel d'aujourd'hui avec Studio Martin, écris l'e-mail de suivi. Je le relis avant de l'envoyer.",
+              "en": "From today's call with Studio Martin, write the follow-up email. I will review it before sending."
+            },
+            "gain": {
+              "fr": "Le suivi part pendant que c'est frais.",
+              "en": "The follow-up goes out while it is fresh."
+            },
+            "source": "https://claude.com/marketplace/plugins/granola",
+            "icon": "email"
+          },
+          {
+            "title": {
+              "fr": "La décision contestée",
+              "en": "The disputed decision"
+            },
+            "ask": {
+              "fr": "Retrouve quand on a parlé de la date de mise en ligne et ce qui a été convenu.",
+              "en": "Find when we talked about the launch date and what was agreed."
+            },
+            "gain": {
+              "fr": "Une date et une réunion, pas un souvenir.",
+              "en": "A date and a meeting, not a memory."
+            },
+            "source": "https://docs.granola.ai/help-center/sharing/integrations/mcp",
+            "icon": "search"
+          },
+          {
+            "title": {
+              "fr": "Le bilan d'un client",
+              "en": "A client's overview"
+            },
+            "ask": {
+              "fr": "Résume où en est Studio Martin sur tous nos appels : fait, promis, en attente.",
+              "en": "Sum up where Studio Martin stands across all our calls: done, promised, pending."
+            },
+            "gain": {
+              "fr": "Tout le dossier en une page.",
+              "en": "The whole file on one page."
+            },
+            "source": "https://claude.com/marketplace/plugins/granola",
+            "icon": "meeting"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Vérifie le compte connecté",
+              "en": "Check the connected account"
+            },
+            "source": "https://docs.granola.ai/help-center/sharing/integrations/mcp",
+            "icon": "settings",
+            "fr": "Pose la question avant la première recherche. Un mauvais espace donne des réponses vides, sans prévenir.",
+            "en": "Ask before your first search. The wrong workspace gives empty answers, with no warning."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Une vieille réunion est introuvable ?",
+              "en": "An old meeting cannot be found?"
+            },
+            "fr": "L'offre gratuite ne montre à l'assistant que les notes récentes.",
+            "en": "The free plan only shows the assistant recent notes.",
+            "workaround": {
+              "fr": "Ouvre l'ancienne note dans Granola et colle son texte dans la discussion.",
+              "en": "Open the old note in Granola and paste its text into the chat."
+            },
+            "source": "https://docs.granola.ai/help-center/sharing/integrations/mcp",
+            "community": false,
+            "icon": "limit"
+          },
+          {
+            "title": {
+              "fr": "Une note visible par l'équipe ?",
+              "en": "A note the team can see?"
+            },
+            "fr": "Ajouter une note à un dossier la montre à tous ceux qui ont accès au dossier.",
+            "en": "Adding a note to a folder shows it to everyone with access to that folder.",
+            "workaround": {
+              "fr": "Demande qui voit le dossier avant d'y ranger une note de client.",
+              "en": "Check who can see the folder before filing a client note there."
+            },
+            "source": "https://docs.granola.ai/help-center/sharing/integrations/mcp",
+            "community": false,
+            "icon": "guest"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Granola — documentation du serveur MCP",
+            "url": "https://docs.granola.ai/help-center/sharing/integrations/mcp"
+          },
+          {
+            "label": "Claude — connecteur Granola",
+            "url": "https://claude.com/marketplace/plugins/granola"
+          }
+        ]
+      },
+      "host_name": "Granola"
+    },
+    {
+      "slug": "heygen-mcp",
+      "name": "HeyGen MCP",
+      "publisher": "HeyGen",
+      "official": true,
+      "host_tool": "heygen",
+      "category": "creation",
+      "summary": {
+        "fr": "Le serveur officiel de HeyGen laisse ton assistant créer une vidéo avec un avatar, traduire une vidéo ou retirer les hésitations. Il utilise les crédits de ton offre HeyGen. Il peut aussi supprimer une vidéo pour de bon.",
+        "en": "HeyGen's official server lets your assistant create a video with an avatar, translate a video or cut out filler words. It uses the credits in your HeyGen plan. It can also delete a video for good."
+      },
+      "card": {
+        "fr": "Une vidéo avec avatar, depuis la discussion.",
+        "en": "An avatar video, straight from the chat."
+      },
+      "meta_description": {
+        "fr": "HeyGen dans Claude ou ChatGPT : créer une vidéo avec avatar, traduire une vidéo, couper les hésitations. Les crédits utilisés et l'accord à demander.",
+        "en": "HeyGen in Claude or ChatGPT: create an avatar video, translate a video, cut filler words. Which credits it uses, and whose consent you need to ask for."
+      },
+      "examples": [
+        {
+          "fr": "Fais une courte vidéo sur mon offre.",
+          "en": "Make a short video about my offer."
+        },
+        {
+          "fr": "Traduis cette vidéo en espagnol.",
+          "en": "Translate this video into Spanish."
+        },
+        {
+          "fr": "Combien de crédits me reste-t-il ?",
+          "en": "How many credits do I have left?"
+        }
+      ],
+      "for": {
+        "fr": "Tu fais des vidéos d'explication ou de formation, parfois en plusieurs langues.",
+        "en": "You make explainer or training videos, sometimes in several languages."
+      },
+      "not_for": {
+        "fr": "Tes clients veulent te voir en vrai, sans avatar.",
+        "en": "Your clients want to see the real you, not an avatar."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Connexion par ton compte",
+            "en": "Sign-in with your account"
+          },
+          "icon": "account",
+          "fr": "HeyGen ouvre sa page de connexion et te demande ton accord. Aucune clé à copier.",
+          "en": "HeyGen opens its sign-in page and asks for your approval. No key to copy."
+        },
+        {
+          "title": {
+            "fr": "Garde les demandes d'accord",
+            "en": "Keep the approval prompts"
+          },
+          "icon": "confirm",
+          "fr": "HeyGen propose de tout autoriser d'office dans Claude. Laisse plutôt Claude demander avant une création ou une suppression.",
+          "en": "HeyGen suggests always allowing everything in Claude. Let Claude ask before a creation or a deletion instead."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Le serveur utilise les crédits déjà compris dans ton offre HeyGen.",
+          "en": "The server uses the credits already included in your HeyGen plan."
+        },
+        "advanced": {
+          "fr": "Pour Claude sur le web, HeyGen demande une offre Claude payante et conseille son offre Creator ou plus.",
+          "en": "For Claude on the web, HeyGen asks for a paid Claude plan and recommends its Creator plan or above."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Montre mes dernières vidéos.",
+            "en": "Show my latest videos."
+          },
+          {
+            "fr": "Combien de crédits me reste-t-il ?",
+            "en": "How many credits do I have left?"
+          },
+          {
+            "fr": "Quels styles de vidéo sont proposés ?",
+            "en": "Which video styles are available?"
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Crée une vidéo très courte où un avatar public dit bonjour.",
+            "en": "Create a very short video where a public avatar says hello."
+          },
+          "check": {
+            "fr": "Elle apparaît dans Projects, sur HeyGen. Elle consomme des crédits.",
+            "en": "It appears under Projects, in HeyGen. It uses credits."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "La vidéo n'arrive pas ? Le rendu prend du temps : demande où en est la vidéo, sans relancer.",
+          "en": "The video does not arrive? Rendering takes time: ask how the video is doing, without starting again."
+        },
+        {
+          "fr": "Un type d'avatar est refusé ? Il n'est peut-être pas compris dans ton offre.",
+          "en": "An avatar type is refused? It may not be included in your plan."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.heygen.com/mcp/v1/. Connexion par OAuth.",
+          "en": "Server address: https://mcp.heygen.com/mcp/v1/. Sign-in by OAuth."
+        },
+        {
+          "fr": "Pour ChatGPT et Codex, HeyGen conseille son plugin, qui ajoute ses skills vidéo.",
+          "en": "For ChatGPT and Codex, HeyGen recommends its plugin, which adds its video skills."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "unknown",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Voir tes vidéos, tes avatars, tes voix et tes crédits",
+          "en": "See your videos, avatars, voices and credits"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer une vidéo, un avatar ou une voix ; traduire une vidéo",
+          "en": "Create a video, an avatar or a voice; translate a video"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer une vidéo, un avatar ou une traduction, sans retour possible",
+          "en": "Delete a video, an avatar or a translation, with no way back"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "vérifier les crédits restants",
+            "en": "check the remaining credits"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "traduire une vidéo de formation",
+            "en": "translate a training video"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "supprimer une ancienne vidéo",
+            "en": "delete an old video"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre Connectors > Manage connectors, puis « Add custom connector ». Nomme-le HeyGen, colle https://mcp.heygen.com/mcp/v1/ et connecte ton compte.",
+            "en": "In Claude, open Connectors > Manage connectors, then “Add custom connector”. Name it HeyGen, paste https://mcp.heygen.com/mcp/v1/ and connect your account."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Dans ChatGPT, ouvre la liste des plugins, cherche HeyGen et connecte ton compte.",
+            "en": "In ChatGPT, open the plugin list, search for HeyGen and connect your account."
+          }
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.heygen.com/mcp/v1/"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "cursor",
+        "gemini",
+        "Codex",
+        "Manus"
+      ],
+      "docs_url": "https://developers.heygen.com/docs/mcp",
+      "sources": [
+        {
+          "label": "HeyGen — serveur MCP",
+          "url": "https://developers.heygen.com/docs/mcp"
+        },
+        {
+          "label": "HeyGen — connexion à Claude",
+          "url": "https://developers.heygen.com/docs/mcp/claude"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Pour des vidéos d'explication ou des traductions, HeyGen dans l'assistant t'évite bien des clics. Fais valider le script avant de lancer le rendu. Demande toujours l'accord de la personne filmée.",
+          "en": "For explainer videos or translations, HeyGen inside your assistant saves you many clicks. Get the script approved before you start rendering. Always ask for the consent of the person filmed.",
+          "source": "https://developers.heygen.com/docs/mcp"
+        },
+        "intro": {
+          "fr": "Tu as bafouillé onze fois devant la caméra, et le chat est passé à la douzième. Ici, tu écris le message et un avatar le dit. Le connecteur, c'est le lien entre ton assistant et HeyGen. Le chat, lui, reste gratuit.",
+          "en": "You stumbled eleven times in front of the camera, and the cat walked by on the twelfth. Here, you write the message and an avatar says it. The connector is the link between your assistant and HeyGen. The cat remains free of charge."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Présenter une offre",
+              "en": "Present an offer"
+            },
+            "ask": {
+              "fr": "Écris un script court sur mon offre de refonte de site. Après mon accord, fais la vidéo.",
+              "en": "Write a short script about my website redesign offer. Once I approve, make the video."
+            },
+            "gain": {
+              "fr": "Une vidéo à mettre sur ta page.",
+              "en": "A video to put on your page."
+            },
+            "source": "https://developers.heygen.com/docs/mcp/claude",
+            "icon": "web"
+          },
+          {
+            "title": {
+              "fr": "Une formation en deux langues",
+              "en": "Training in two languages"
+            },
+            "ask": {
+              "fr": "Traduis cette vidéo de formation en espagnol et garde le sens de chaque étape.",
+              "en": "Translate this training video into Spanish and keep the meaning of each step."
+            },
+            "gain": {
+              "fr": "Le client espagnol suit sans sous-titres.",
+              "en": "The Spanish client follows without subtitles."
+            },
+            "source": "https://developers.heygen.com/docs/mcp",
+            "icon": "doc"
+          },
+          {
+            "title": {
+              "fr": "Une prise pleine d'hésitations",
+              "en": "A take full of hesitation"
+            },
+            "ask": {
+              "fr": "Retire les hésitations et les longs silences de cette vidéo.",
+              "en": "Remove the filler words and long silences from this video."
+            },
+            "gain": {
+              "fr": "Une prise nette, sans recommencer.",
+              "en": "A clean take, without starting over."
+            },
+            "source": "https://developers.heygen.com/docs/mcp",
+            "icon": "design"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Pars d'un modèle",
+              "en": "Start from a template"
+            },
+            "source": "https://developers.heygen.com/docs/mcp",
+            "icon": "brand",
+            "fr": "Crée un modèle dans HeyGen, avec des zones à remplir. L'assistant change le texte et garde ta mise en page.",
+            "en": "Create a template in HeyGen, with areas to fill in. The assistant changes the text and keeps your layout."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Le visage de quelqu'un d'autre ?",
+              "en": "Someone else's face?"
+            },
+            "fr": "Un avatar tiré d'une vraie personne demande son accord, par un lien que HeyGen lui envoie valider.",
+            "en": "An avatar made from a real person needs their consent, through a HeyGen link they approve.",
+            "workaround": {
+              "fr": "Demande cet accord avant le tournage, ou prends un avatar public.",
+              "en": "Ask for it before filming, or use a public avatar."
+            },
+            "source": "https://developers.heygen.com/docs/mcp",
+            "community": false,
+            "icon": "rights"
+          },
+          {
+            "title": {
+              "fr": "Une vidéo effacée par erreur ?",
+              "en": "A video deleted by mistake?"
+            },
+            "fr": "La suppression est définitive, fichiers compris.",
+            "en": "Deletion is permanent, files included.",
+            "workaround": {
+              "fr": "Refuse les suppressions dans la discussion et fais-les dans HeyGen.",
+              "en": "Refuse deletions in the chat and do them in HeyGen."
+            },
+            "source": "https://developers.heygen.com/docs/mcp",
+            "community": false,
+            "icon": "confirm"
+          }
+        ],
+        "sources": [
+          {
+            "label": "HeyGen — serveur MCP",
+            "url": "https://developers.heygen.com/docs/mcp"
+          },
+          {
+            "label": "HeyGen — connexion à Claude",
+            "url": "https://developers.heygen.com/docs/mcp/claude"
+          }
+        ]
+      },
+      "host_name": "HeyGen"
+    },
+    {
       "slug": "hubspot-mcp",
       "name": "HubSpot MCP server",
       "publisher": "HubSpot",
@@ -9619,6 +10985,365 @@
         ]
       },
       "host_name": "Jotform"
+    },
+    {
+      "slug": "kit-mcp",
+      "name": "Kit MCP",
+      "publisher": "Kit",
+      "official": true,
+      "host_tool": "kit",
+      "category": "email-productivity",
+      "summary": {
+        "fr": "Le serveur officiel de Kit laisse ton assistant lire ta liste, ranger tes abonnés et préparer un e-mail. L'envoi se confirme dans Kit, jamais dans la discussion. Il faut une offre Kit payante.",
+        "en": "Kit's official server lets your assistant read your list, organise your subscribers and prepare an email. Sending is confirmed in Kit, never in the chat. You need a paid Kit plan."
+      },
+      "card": {
+        "fr": "Ta newsletter Kit, préparée en discutant.",
+        "en": "Your Kit newsletter, prepared by chatting."
+      },
+      "meta_description": {
+        "fr": "Kit (ex-ConvertKit) dans Claude ou ChatGPT : analyser tes envois, trier tes abonnés, préparer un e-mail. L'offre requise et ce qui se confirme dans Kit.",
+        "en": "Kit (formerly ConvertKit) in Claude or ChatGPT: analyse your sends, sort subscribers, prepare an email. The plan you need and what Kit asks you to confirm."
+      },
+      "examples": [
+        {
+          "fr": "Quels objets ont le mieux marché ?",
+          "en": "Which subject lines worked best?"
+        },
+        {
+          "fr": "Qui sont mes abonnés les plus actifs ?",
+          "en": "Who are my most active subscribers?"
+        },
+        {
+          "fr": "Prépare un e-mail pour mon atelier.",
+          "en": "Prepare an email for my workshop."
+        }
+      ],
+      "for": {
+        "fr": "Tu envoies ta newsletter avec Kit, sur une offre payante.",
+        "en": "You send your newsletter with Kit, on a paid plan."
+      },
+      "not_for": {
+        "fr": "Tu es sur l'offre gratuite : la connexion marche, pas les actions.",
+        "en": "You are on the free plan: connecting works, the actions do not."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "L'envoi se confirme dans Kit",
+            "en": "Sending is confirmed in Kit"
+          },
+          "icon": "confirm",
+          "fr": "Pour un envoi ou une suppression, l'assistant te donne un lien. Rien ne se passe avant ton clic dans Kit.",
+          "en": "For a send or a deletion, the assistant gives you a link. Nothing happens before you click in Kit."
+        },
+        {
+          "title": {
+            "fr": "Couper l'accès",
+            "en": "Cutting access"
+          },
+          "icon": "cut",
+          "fr": "Dans les réglages MCP de Kit, clique sur « Revoke access ». C'est immédiat.",
+          "en": "In Kit's MCP settings, click “Revoke access”. It is immediate."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "Il faut une offre Kit payante, Creator ou Pro.",
+          "en": "You need a paid Kit plan, Creator or Pro."
+        },
+        "advanced": {
+          "fr": "Avec l'offre gratuite, tu vois les outils mais chaque action propose de changer d'offre.",
+          "en": "On the free plan, you see the tools but every action suggests an upgrade."
+        }
+      },
+      "plan_note": {
+        "fr": "Offres Creator et Pro.",
+        "en": "Creator and Pro plans."
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Résume mes cinq derniers envois.",
+            "en": "Sum up my last five broadcasts."
+          },
+          {
+            "fr": "Quelles étiquettes ne servent plus ?",
+            "en": "Which tags are no longer used?"
+          },
+          {
+            "fr": "Comment évolue mon taux d'ouverture ?",
+            "en": "How is my open rate changing?"
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Prépare un brouillon « Test ToolTrim », sans l'envoyer.",
+            "en": "Prepare a “ToolTrim test” draft, without sending it."
+          },
+          "check": {
+            "fr": "Le brouillon apparaît dans Kit. Supprime-le là-bas.",
+            "en": "The draft appears in Kit. Delete it there."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "La page de connexion ne s'ouvre pas ? Autorise les fenêtres surgissantes pour app.kit.com.",
+          "en": "The sign-in page does not open? Allow pop-ups for app.kit.com."
+        },
+        {
+          "fr": "Des outils échouent dans ChatGPT ? Supprime l'application, puis recrée-la sous un autre nom.",
+          "en": "Some tools fail in ChatGPT? Delete the app, then create it again under another name."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://app.kit.com/mcp. Connexion par OAuth.",
+          "en": "Server address: https://app.kit.com/mcp. Sign-in by OAuth."
+        },
+        {
+          "fr": "Dans ChatGPT, Kit demande d'activer le mode développeur, sur le web.",
+          "en": "In ChatGPT, Kit asks you to turn on developer mode, on the web."
+        },
+        {
+          "fr": "Pour plusieurs comptes Kit, ajoute un connecteur par compte, avec une adresse légèrement différente.",
+          "en": "For several Kit accounts, add one connector per account, with a slightly different address."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth"
+      ],
+      "access": "read_write",
+      "plan": "paid",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les abonnés, les envois, les étiquettes et les résultats",
+          "en": "Read subscribers, broadcasts, tags and results"
+        },
+        {
+          "kind": "write",
+          "fr": "Étiqueter des abonnés, préparer un e-mail ou une séquence, modifier une page",
+          "en": "Tag subscribers, prepare an email or a sequence, edit a page"
+        },
+        {
+          "kind": "send",
+          "fr": "Préparer un envoi, à confirmer dans Kit",
+          "en": "Prepare a send, to be confirmed in Kit"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer une séquence ou une étiquette",
+          "en": "Delete a sequence or a tag"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "comparer des taux d'ouverture",
+            "en": "compare open rates"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "étiqueter les lecteurs actifs",
+            "en": "tag active readers"
+          }
+        },
+        {
+          "kind": "send",
+          "examples": {
+            "fr": "préparer l'envoi de mardi",
+            "en": "prepare Tuesday's send"
+          }
+        },
+        {
+          "kind": "delete",
+          "examples": {
+            "fr": "supprimer une étiquette vide",
+            "en": "delete an empty tag"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation"
+      ],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre Customize > Connectors, cherche Kit et connecte ton compte. S'il manque, ajoute l'adresse https://app.kit.com/mcp.",
+            "en": "In Claude, open Customize > Connectors, search for Kit and connect your account. If it is missing, add the address https://app.kit.com/mcp."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "url",
+          "value": "https://app.kit.com/mcp"
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://app.kit.com/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt",
+        "cursor",
+        "claude-code",
+        "Windsurf",
+        "gemini"
+      ],
+      "docs_url": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools",
+      "sources": [
+        {
+          "label": "Kit — connecter Kit à ton assistant",
+          "url": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools"
+        },
+        {
+          "label": "Kit — documentation du serveur MCP",
+          "url": "https://developers.kit.com/mcp/kit-mcp"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Avec une offre Kit payante, branche-le d'abord pour comprendre ta liste. Les brouillons viennent ensuite. Relis chaque tri d'abonnés, car il change ta vraie liste.",
+          "en": "On a paid Kit plan, plug it in first to understand your list. Drafts come next. Review every subscriber change, because it alters your real list.",
+          "source": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools"
+        },
+        "intro": {
+          "fr": "Tu fixes l'objet de ta newsletter depuis un quart d'heure, et il dit « Newsletter de mars ». Ici, tu demandes ce qui a marché avant et tu pars de là. Le connecteur, c'est le lien entre ton assistant et Kit. Le bouton d'envoi reste sous ton doigt.",
+          "en": "You have been staring at your newsletter's subject line for a quarter of an hour, and it says “March newsletter”. Here, you ask what worked before and start from there. The connector is the link between your assistant and Kit. The send button stays under your finger."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Trouver le bon objet",
+              "en": "Find the right subject line"
+            },
+            "ask": {
+              "fr": "Compare mes derniers envois. Quels types d'objet marchent le mieux ? Propose trois idées pour mardi.",
+              "en": "Compare my latest broadcasts. Which kinds of subject line work best? Suggest three ideas for Tuesday."
+            },
+            "gain": {
+              "fr": "Des idées tirées de tes propres chiffres.",
+              "en": "Ideas drawn from your own figures."
+            },
+            "source": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools",
+            "icon": "email"
+          },
+          {
+            "title": {
+              "fr": "Accueillir les nouveaux inscrits",
+              "en": "Welcome new subscribers"
+            },
+            "ask": {
+              "fr": "Prépare une séquence de bienvenue à partir de mes meilleurs e-mails. Laisse tout en brouillon.",
+              "en": "Prepare a welcome sequence from my best emails. Leave everything as a draft."
+            },
+            "gain": {
+              "fr": "Une série de bienvenue à relire.",
+              "en": "A welcome series to review."
+            },
+            "source": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools",
+            "icon": "automation"
+          },
+          {
+            "title": {
+              "fr": "Faire le ménage dans la liste",
+              "en": "Tidy up the list"
+            },
+            "ask": {
+              "fr": "Liste mes étiquettes sans activité et celles qui font double emploi. Ne change rien.",
+              "en": "List my tags with no activity and those that overlap. Change nothing."
+            },
+            "gain": {
+              "fr": "Une liste enfin lisible.",
+              "en": "A list you can read at last."
+            },
+            "source": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools",
+            "icon": "data"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Demande un plan avant l'action",
+              "en": "Ask for a plan first"
+            },
+            "source": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools",
+            "icon": "approve",
+            "fr": "Pour un tri d'abonnés, demande combien de personnes sont touchées. Donne ton accord ensuite.",
+            "en": "For a subscriber change, ask how many people are affected. Approve afterwards."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "Une page en ligne a changé ?",
+              "en": "A live page has changed?"
+            },
+            "fr": "L'assistant peut modifier une page de capture et publier le changement aussitôt.",
+            "en": "The assistant can edit a landing page and publish the change at once.",
+            "workaround": {
+              "fr": "Demande à voir le nouveau texte avant toute modification.",
+              "en": "Ask to see the new text before any edit."
+            },
+            "source": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools",
+            "community": false,
+            "icon": "approve"
+          },
+          {
+            "title": {
+              "fr": "Ton équipe a aussi accès ?",
+              "en": "Does your team have access too?"
+            },
+            "fr": "Les autres utilisateurs de ton compte peuvent brancher leur propre assistant.",
+            "en": "Other users on your account can connect their own assistant.",
+            "workaround": {
+              "fr": "Relis la liste des utilisateurs dans Kit avant de commencer.",
+              "en": "Review the list of users in Kit before you start."
+            },
+            "source": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools",
+            "community": false,
+            "icon": "guest"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Kit — connecter Kit à ton assistant",
+            "url": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools"
+          },
+          {
+            "label": "Kit — documentation du serveur MCP",
+            "url": "https://developers.kit.com/mcp/kit-mcp"
+          }
+        ]
+      },
+      "host_name": "Kit",
+      "og_image": "/og-images/kit.jpg"
     },
     {
       "slug": "linear-mcp",
@@ -18514,6 +20239,330 @@
         }
       ],
       "host_name": "Slack"
+    },
+    {
+      "slug": "squarespace-mcp",
+      "name": "Squarespace MCP",
+      "publisher": "Squarespace",
+      "official": true,
+      "host_tool": "squarespace",
+      "category": "nocode-web",
+      "summary": {
+        "fr": "Le serveur officiel de Squarespace laisse ton assistant chercher un nom de domaine. Il suit aussi ta boutique : commandes, produits, contacts. Il ne modifie pas les pages de ton site.",
+        "en": "Squarespace's official server lets your assistant look for a domain name and follow your store: orders, products, contacts. It does not edit your site's pages."
+      },
+      "card": {
+        "fr": "Ta boutique Squarespace, sans les menus.",
+        "en": "Your Squarespace store, minus the menus."
+      },
+      "meta_description": {
+        "fr": "Squarespace dans Claude ou ChatGPT : trouver un nom de domaine, suivre une commande, ajouter un produit. Et ce que le connecteur ne fait pas.",
+        "en": "Squarespace in Claude or ChatGPT: find a domain name, follow an order, add a product. And what the connector does not change on your website."
+      },
+      "examples": [
+        {
+          "fr": "Ce nom de domaine est-il libre ?",
+          "en": "Is this domain name available?"
+        },
+        {
+          "fr": "Quelles commandes attendent un envoi ?",
+          "en": "Which orders are waiting to ship?"
+        },
+        {
+          "fr": "Quelles tailles reste-t-il pour ce tablier ?",
+          "en": "Which sizes does this apron come in?"
+        }
+      ],
+      "for": {
+        "fr": "Tu vends en ligne avec Squarespace, ou tu cherches un nom de domaine.",
+        "en": "You sell online with Squarespace, or you are looking for a domain name."
+      },
+      "not_for": {
+        "fr": "Tu veux changer les textes ou le design de ton site.",
+        "en": "You want to change your site's copy or design."
+      },
+      "control": [
+        {
+          "title": {
+            "fr": "Deux niveaux d'accès",
+            "en": "Two levels of access"
+          },
+          "icon": "account",
+          "fr": "Chercher un domaine ne demande aucun compte. Pour la boutique, tu te connectes et tu choisis un site.",
+          "en": "Looking for a domain needs no account. For the store, you sign in and choose a site."
+        },
+        {
+          "title": {
+            "fr": "Le retrait se fait dans l'assistant",
+            "en": "Removal happens in the assistant"
+          },
+          "icon": "cut",
+          "fr": "La connexion n'apparaît pas dans Squarespace. Retire-la dans les réglages de Claude ou de ChatGPT.",
+          "en": "The connection does not show in Squarespace. Remove it in Claude's or ChatGPT's settings."
+        }
+      ],
+      "plan_words": {
+        "common": {
+          "fr": "La page d'aide ne cite pas d'offre minimale. Un compte n'est pas requis pour les domaines.",
+          "en": "The help page names no minimum plan. No account is required for domains."
+        },
+        "advanced": {
+          "fr": "Les outils de boutique demandent le rôle Administrator ou Store Manager.",
+          "en": "Store tools require the Administrator or Store Manager role."
+        }
+      },
+      "first_requests": {
+        "read": [
+          {
+            "fr": "Propose des noms pour un atelier de céramique.",
+            "en": "Suggest names for a ceramics studio."
+          },
+          {
+            "fr": "Montre les commandes en attente.",
+            "en": "Show pending orders."
+          },
+          {
+            "fr": "Liste mes produits avec leurs prix.",
+            "en": "List my products with their prices."
+          }
+        ],
+        "write": {
+          "ask": {
+            "fr": "Ajoute un contact « Test ToolTrim » avec ma propre adresse.",
+            "en": "Add a “ToolTrim test” contact with my own address."
+          },
+          "check": {
+            "fr": "Il apparaît dans tes contacts Squarespace. Supprime-le là-bas.",
+            "en": "It appears in your Squarespace contacts. Delete it there."
+          }
+        }
+      },
+      "troubleshoot": [
+        {
+          "fr": "L'assistant répond sans regarder ta boutique ? Écris « Squarespace » dans ta demande.",
+          "en": "The assistant answers without looking at your store? Mention “Squarespace” in your request."
+        },
+        {
+          "fr": "Les outils de boutique manquent ? Ils marchent seulement dans Claude et ChatGPT.",
+          "en": "Store tools are missing? They only work in Claude and ChatGPT."
+        }
+      ],
+      "tech_notes": [
+        {
+          "fr": "Adresse du serveur : https://mcp.squarespace.com/mcp. Connexion à ton compte seulement pour la boutique.",
+          "en": "Server address: https://mcp.squarespace.com/mcp. Account sign-in is only for the store."
+        },
+        {
+          "fr": "Les outils travaillent sur un site à la fois. Demande à changer de site si besoin.",
+          "en": "The tools work on one site at a time. Ask to switch site if needed."
+        }
+      ],
+      "verified_on": "2026-12-26",
+      "transport": "remote",
+      "auth": [
+        "oauth",
+        "none"
+      ],
+      "access": "read_write",
+      "plan": "unknown",
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Chercher un domaine ; lire les commandes, les produits et les contacts",
+          "en": "Look for a domain; read orders, products and contacts"
+        },
+        {
+          "kind": "write",
+          "fr": "Ajouter un produit ou un contact ; mettre à jour une commande",
+          "en": "Add a product or a contact; update an order"
+        }
+      ],
+      "permissions": [
+        {
+          "kind": "read",
+          "examples": {
+            "fr": "voir les commandes à envoyer",
+            "en": "see orders to ship"
+          }
+        },
+        {
+          "kind": "write",
+          "examples": {
+            "fr": "ajouter un numéro de suivi",
+            "en": "add a tracking number"
+          }
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [],
+      "install": [
+        {
+          "client": "claude",
+          "type": "steps",
+          "value": {
+            "fr": "Dans Claude, ouvre les connecteurs, cherche Squarespace et ajoute-le. Connecte ton compte pour la boutique.",
+            "en": "In Claude, open Connectors, search for Squarespace and add it. Connect your account for the store."
+          }
+        },
+        {
+          "client": "chatgpt",
+          "type": "steps",
+          "value": {
+            "fr": "Dans ChatGPT, ouvre la liste des plugins, cherche Squarespace et connecte-le.",
+            "en": "In ChatGPT, open the plugin list, search for Squarespace and connect it."
+          }
+        },
+        {
+          "client": "any",
+          "type": "url",
+          "value": "https://mcp.squarespace.com/mcp"
+        }
+      ],
+      "clients": [
+        "claude",
+        "chatgpt"
+      ],
+      "docs_url": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant",
+      "sources": [
+        {
+          "label": "Squarespace — connecter un assistant IA",
+          "url": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant"
+        },
+        {
+          "label": "Claude — connecteur Squarespace",
+          "url": "https://claude.com/marketplace/plugins/squarespace"
+        }
+      ],
+      "advice": {
+        "checked_on": "2026-12-26",
+        "verdict": {
+          "fr": "Pour une boutique Squarespace, il est pratique au quotidien : commandes, contacts, produits. Pour les pages du site, reste dans l'éditeur. La recherche de domaine s'essaie sans compte.",
+          "en": "For a Squarespace store, it is handy day to day: orders, contacts, products. For the site's pages, stay in the editor. You can try the domain search without an account.",
+          "source": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant"
+        },
+        "intro": {
+          "fr": "Le nom parfait t'est venu sous la douche, et il est pris depuis longtemps. Ici, tu demandes dix variantes et tu vois lesquelles sont libres. Le connecteur, c'est le lien entre ton assistant et Squarespace. Il ne juge pas les jeux de mots.",
+          "en": "The perfect name came to you in the shower, and it was taken long ago. Here, you ask for ten variations and see which are free. The connector is the link between your assistant and Squarespace. It does not judge puns."
+        },
+        "situations": [
+          {
+            "title": {
+              "fr": "Nommer un nouveau projet",
+              "en": "Name a new project"
+            },
+            "ask": {
+              "fr": "Propose des noms pour un atelier de céramique et vérifie quels domaines sont libres.",
+              "en": "Suggest names for a ceramics studio and check which domains are free."
+            },
+            "gain": {
+              "fr": "Des noms que tu peux vraiment prendre.",
+              "en": "Names you can actually take."
+            },
+            "source": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant",
+            "icon": "web"
+          },
+          {
+            "title": {
+              "fr": "Les envois du matin",
+              "en": "The morning shipments"
+            },
+            "ask": {
+              "fr": "Montre les commandes en attente de cette semaine, de la plus ancienne à la plus récente.",
+              "en": "Show this week's pending orders, from oldest to newest."
+            },
+            "gain": {
+              "fr": "Tu sais quel colis faire d'abord.",
+              "en": "You know which parcel comes first."
+            },
+            "source": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant",
+            "icon": "shop"
+          },
+          {
+            "title": {
+              "fr": "Le client qui écrit",
+              "en": "The customer who writes in"
+            },
+            "ask": {
+              "fr": "Retrouve l'historique de commandes de ce client et prépare une réponse. Je l'enverrai moi-même.",
+              "en": "Find this customer's order history and prepare a reply. I will send it myself."
+            },
+            "gain": {
+              "fr": "Une réponse juste, sans fouiller.",
+              "en": "An accurate reply, without digging."
+            },
+            "source": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant",
+            "icon": "email"
+          }
+        ],
+        "tips": [
+          {
+            "title": {
+              "fr": "Nomme le site",
+              "en": "Name the site"
+            },
+            "source": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant",
+            "icon": "title",
+            "fr": "Si tu gères plusieurs sites, écris lequel dès la première demande. L'assistant garde ce choix ensuite.",
+            "en": "If you run several sites, say which one in your first request. The assistant then keeps that choice."
+          }
+        ],
+        "pitfalls": [
+          {
+            "title": {
+              "fr": "L'adresse d'une commande a changé ?",
+              "en": "An order's address has changed?"
+            },
+            "fr": "L'assistant peut modifier une vraie commande, livraison comprise.",
+            "en": "The assistant can edit a real order, delivery included.",
+            "workaround": {
+              "fr": "Fais-lui relire le numéro et la nouvelle adresse avant d'accepter.",
+              "en": "Have it read back the number and the new address before you accept."
+            },
+            "source": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant",
+            "community": false,
+            "icon": "confirm"
+          },
+          {
+            "title": {
+              "fr": "Un prix de domaine différent ?",
+              "en": "A different domain price?"
+            },
+            "fr": "Le prix affiché dans la discussion peut ne pas être le dernier.",
+            "en": "The price shown in the chat may not be the latest.",
+            "workaround": {
+              "fr": "Fie-toi au prix de la page de paiement de Squarespace.",
+              "en": "Trust the price on Squarespace's checkout page."
+            },
+            "source": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant",
+            "community": false,
+            "icon": "amount"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Squarespace — connecter un assistant IA",
+            "url": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant"
+          },
+          {
+            "label": "Claude — connecteur Squarespace",
+            "url": "https://claude.com/marketplace/plugins/squarespace"
+          }
+        ]
+      },
+      "host_name": "Squarespace"
     },
     {
       "slug": "stripe-mcp",

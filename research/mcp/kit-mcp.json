@@ -1,0 +1,357 @@
+{
+  "slug": "kit-mcp",
+  "name": "Kit MCP",
+  "publisher": "Kit",
+  "official": true,
+  "host_tool": "kit",
+  "category": "email-productivity",
+  "summary": {
+    "fr": "Le serveur officiel de Kit laisse ton assistant lire ta liste, ranger tes abonnés et préparer un e-mail. L'envoi se confirme dans Kit, jamais dans la discussion. Il faut une offre Kit payante.",
+    "en": "Kit's official server lets your assistant read your list, organise your subscribers and prepare an email. Sending is confirmed in Kit, never in the chat. You need a paid Kit plan."
+  },
+  "card": {
+    "fr": "Ta newsletter Kit, préparée en discutant.",
+    "en": "Your Kit newsletter, prepared by chatting."
+  },
+  "meta_description": {
+    "fr": "Kit (ex-ConvertKit) dans Claude ou ChatGPT : analyser tes envois, trier tes abonnés, préparer un e-mail. L'offre requise et ce qui se confirme dans Kit.",
+    "en": "Kit (formerly ConvertKit) in Claude or ChatGPT: analyse your sends, sort subscribers, prepare an email. The plan you need and what Kit asks you to confirm."
+  },
+  "examples": [
+    {
+      "fr": "Quels objets ont le mieux marché ?",
+      "en": "Which subject lines worked best?"
+    },
+    {
+      "fr": "Qui sont mes abonnés les plus actifs ?",
+      "en": "Who are my most active subscribers?"
+    },
+    {
+      "fr": "Prépare un e-mail pour mon atelier.",
+      "en": "Prepare an email for my workshop."
+    }
+  ],
+  "for": {
+    "fr": "Tu envoies ta newsletter avec Kit, sur une offre payante.",
+    "en": "You send your newsletter with Kit, on a paid plan."
+  },
+  "not_for": {
+    "fr": "Tu es sur l'offre gratuite : la connexion marche, pas les actions.",
+    "en": "You are on the free plan: connecting works, the actions do not."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "L'envoi se confirme dans Kit",
+        "en": "Sending is confirmed in Kit"
+      },
+      "icon": "confirm",
+      "fr": "Pour un envoi ou une suppression, l'assistant te donne un lien. Rien ne se passe avant ton clic dans Kit.",
+      "en": "For a send or a deletion, the assistant gives you a link. Nothing happens before you click in Kit."
+    },
+    {
+      "title": {
+        "fr": "Couper l'accès",
+        "en": "Cutting access"
+      },
+      "icon": "cut",
+      "fr": "Dans les réglages MCP de Kit, clique sur « Revoke access ». C'est immédiat.",
+      "en": "In Kit's MCP settings, click “Revoke access”. It is immediate."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Il faut une offre Kit payante, Creator ou Pro.",
+      "en": "You need a paid Kit plan, Creator or Pro."
+    },
+    "advanced": {
+      "fr": "Avec l'offre gratuite, tu vois les outils mais chaque action propose de changer d'offre.",
+      "en": "On the free plan, you see the tools but every action suggests an upgrade."
+    }
+  },
+  "plan_note": {
+    "fr": "Offres Creator et Pro.",
+    "en": "Creator and Pro plans."
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Résume mes cinq derniers envois.",
+        "en": "Sum up my last five broadcasts."
+      },
+      {
+        "fr": "Quelles étiquettes ne servent plus ?",
+        "en": "Which tags are no longer used?"
+      },
+      {
+        "fr": "Comment évolue mon taux d'ouverture ?",
+        "en": "How is my open rate changing?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Prépare un brouillon « Test ToolTrim », sans l'envoyer.",
+        "en": "Prepare a “ToolTrim test” draft, without sending it."
+      },
+      "check": {
+        "fr": "Le brouillon apparaît dans Kit. Supprime-le là-bas.",
+        "en": "The draft appears in Kit. Delete it there."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "La page de connexion ne s'ouvre pas ? Autorise les fenêtres surgissantes pour app.kit.com.",
+      "en": "The sign-in page does not open? Allow pop-ups for app.kit.com."
+    },
+    {
+      "fr": "Des outils échouent dans ChatGPT ? Supprime l'application, puis recrée-la sous un autre nom.",
+      "en": "Some tools fail in ChatGPT? Delete the app, then create it again under another name."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://app.kit.com/mcp. Connexion par OAuth.",
+      "en": "Server address: https://app.kit.com/mcp. Sign-in by OAuth."
+    },
+    {
+      "fr": "Dans ChatGPT, Kit demande d'activer le mode développeur, sur le web.",
+      "en": "In ChatGPT, Kit asks you to turn on developer mode, on the web."
+    },
+    {
+      "fr": "Pour plusieurs comptes Kit, ajoute un connecteur par compte, avec une adresse légèrement différente.",
+      "en": "For several Kit accounts, add one connector per account, with a slightly different address."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "paid",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire les abonnés, les envois, les étiquettes et les résultats",
+      "en": "Read subscribers, broadcasts, tags and results"
+    },
+    {
+      "kind": "write",
+      "fr": "Étiqueter des abonnés, préparer un e-mail ou une séquence, modifier une page",
+      "en": "Tag subscribers, prepare an email or a sequence, edit a page"
+    },
+    {
+      "kind": "send",
+      "fr": "Préparer un envoi, à confirmer dans Kit",
+      "en": "Prepare a send, to be confirmed in Kit"
+    },
+    {
+      "kind": "delete",
+      "fr": "Supprimer une séquence ou une étiquette",
+      "en": "Delete a sequence or a tag"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "comparer des taux d'ouverture",
+        "en": "compare open rates"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "étiqueter les lecteurs actifs",
+        "en": "tag active readers"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "préparer l'envoi de mardi",
+        "en": "prepare Tuesday's send"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "supprimer une étiquette vide",
+        "en": "delete an empty tag"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "url"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "human_confirmation"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre Customize > Connectors, cherche Kit et connecte ton compte. S'il manque, ajoute l'adresse https://app.kit.com/mcp.",
+        "en": "In Claude, open Customize > Connectors, search for Kit and connect your account. If it is missing, add the address https://app.kit.com/mcp."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "url",
+      "value": "https://app.kit.com/mcp"
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://app.kit.com/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "cursor",
+    "claude-code",
+    "Windsurf",
+    "gemini"
+  ],
+  "docs_url": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools",
+  "sources": [
+    {
+      "label": "Kit — connecter Kit à ton assistant",
+      "url": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools"
+    },
+    {
+      "label": "Kit — documentation du serveur MCP",
+      "url": "https://developers.kit.com/mcp/kit-mcp"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Avec une offre Kit payante, branche-le d'abord pour comprendre ta liste. Les brouillons viennent ensuite. Relis chaque tri d'abonnés, car il change ta vraie liste.",
+      "en": "On a paid Kit plan, plug it in first to understand your list. Drafts come next. Review every subscriber change, because it alters your real list.",
+      "source": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools"
+    },
+    "intro": {
+      "fr": "Tu fixes l'objet de ta newsletter depuis un quart d'heure, et il dit « Newsletter de mars ». Ici, tu demandes ce qui a marché avant et tu pars de là. Le connecteur, c'est le lien entre ton assistant et Kit. Le bouton d'envoi reste sous ton doigt.",
+      "en": "You have been staring at your newsletter's subject line for a quarter of an hour, and it says “March newsletter”. Here, you ask what worked before and start from there. The connector is the link between your assistant and Kit. The send button stays under your finger."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Trouver le bon objet",
+          "en": "Find the right subject line"
+        },
+        "ask": {
+          "fr": "Compare mes derniers envois. Quels types d'objet marchent le mieux ? Propose trois idées pour mardi.",
+          "en": "Compare my latest broadcasts. Which kinds of subject line work best? Suggest three ideas for Tuesday."
+        },
+        "gain": {
+          "fr": "Des idées tirées de tes propres chiffres.",
+          "en": "Ideas drawn from your own figures."
+        },
+        "source": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools",
+        "icon": "email"
+      },
+      {
+        "title": {
+          "fr": "Accueillir les nouveaux inscrits",
+          "en": "Welcome new subscribers"
+        },
+        "ask": {
+          "fr": "Prépare une séquence de bienvenue à partir de mes meilleurs e-mails. Laisse tout en brouillon.",
+          "en": "Prepare a welcome sequence from my best emails. Leave everything as a draft."
+        },
+        "gain": {
+          "fr": "Une série de bienvenue à relire.",
+          "en": "A welcome series to review."
+        },
+        "source": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools",
+        "icon": "automation"
+      },
+      {
+        "title": {
+          "fr": "Faire le ménage dans la liste",
+          "en": "Tidy up the list"
+        },
+        "ask": {
+          "fr": "Liste mes étiquettes sans activité et celles qui font double emploi. Ne change rien.",
+          "en": "List my tags with no activity and those that overlap. Change nothing."
+        },
+        "gain": {
+          "fr": "Une liste enfin lisible.",
+          "en": "A list you can read at last."
+        },
+        "source": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools",
+        "icon": "data"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Demande un plan avant l'action",
+          "en": "Ask for a plan first"
+        },
+        "source": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools",
+        "icon": "approve",
+        "fr": "Pour un tri d'abonnés, demande combien de personnes sont touchées. Donne ton accord ensuite.",
+        "en": "For a subscriber change, ask how many people are affected. Approve afterwards."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Une page en ligne a changé ?",
+          "en": "A live page has changed?"
+        },
+        "fr": "L'assistant peut modifier une page de capture et publier le changement aussitôt.",
+        "en": "The assistant can edit a landing page and publish the change at once.",
+        "workaround": {
+          "fr": "Demande à voir le nouveau texte avant toute modification.",
+          "en": "Ask to see the new text before any edit."
+        },
+        "source": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools",
+        "community": false,
+        "icon": "approve"
+      },
+      {
+        "title": {
+          "fr": "Ton équipe a aussi accès ?",
+          "en": "Does your team have access too?"
+        },
+        "fr": "Les autres utilisateurs de ton compte peuvent brancher leur propre assistant.",
+        "en": "Other users on your account can connect their own assistant.",
+        "workaround": {
+          "fr": "Relis la liste des utilisateurs dans Kit avant de commencer.",
+          "en": "Review the list of users in Kit before you start."
+        },
+        "source": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools",
+        "community": false,
+        "icon": "guest"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kit — connecter Kit à ton assistant",
+        "url": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools"
+      },
+      {
+        "label": "Kit — documentation du serveur MCP",
+        "url": "https://developers.kit.com/mcp/kit-mcp"
+      }
+    ]
+  }
+}
