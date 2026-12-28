@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — creation
 # Generated from src/data/tools_index.json
-# Family: creation (355 of 1274 canonical tools)
+# Family: creation (357 of 1280 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -15532,6 +15532,100 @@
         "Generated imagery verifies neither the data nor the conclusions",
         "Image-derived SVG can be a trace with outlined text",
         "Plan credits do not roll over"
+      ]
+    }
+  },
+  {
+    "name": "Photoroom",
+    "slug": "photoroom",
+    "url_fr": "https://tooltrim.com/fr/tool/photoroom",
+    "url_en": "https://tooltrim.com/en/tool/photoroom",
+    "website": "https://www.photoroom.com/fr",
+    "category": "creation",
+    "pricing": {
+      "free": "Démarrage gratuit possible. Les limites ne sont pas chiffrées sur la page des prix.",
+      "paid": "Pro : 7,50 $/mois ; Max : 20,99 $/mois ; Ultra : 82,50 $/mois. TVA comprise, facturé à l'année."
+    },
+    "description_fr": "L'application française qui détoure tes photos de produits et change le fond. Elle les prépare pour ta boutique, sur mobile et ordinateur.",
+    "description_en": "The French app that cuts out your product photos and changes the background. It gets them ready for your shop, on mobile and desktop.",
+    "price_verified_on": "2026-12-26",
+    "verdict_fr": {
+      "score": "4.2/5",
+      "label": "Excellent",
+      "keep_if": "Tu publies de nouvelles photos de produits chaque mois",
+      "avoid_if": "Tu détoures deux images par an",
+      "strengths": [
+        "Détourage sans crédits, sur mobile comme sur ordinateur",
+        "Traite une série de photos d'un coup",
+        "Envoie les images vers une boutique Shopify"
+      ],
+      "weaknesses": [
+        "Tes images servent à l'entraînement tant que tu ne l'as pas refusé",
+        "La vidéo demande l'offre Max",
+        "Les exports s'arrêtent une fois la limite du mois atteinte"
+      ]
+    },
+    "verdict_en": {
+      "score": "4.2/5",
+      "label": "Excellent",
+      "keep_if": "You publish new product photos every month",
+      "avoid_if": "You cut out two images a year",
+      "strengths": [
+        "Cut-outs without credits, on mobile and desktop",
+        "Processes a series of photos in one go",
+        "Sends images to a Shopify shop"
+      ],
+      "weaknesses": [
+        "Your images are used for training until you opt out",
+        "Video requires the Max plan",
+        "Exports stop once the monthly limit is reached"
+      ]
+    }
+  },
+  {
+    "name": "Napkin AI",
+    "slug": "napkin",
+    "url_fr": "https://tooltrim.com/fr/tool/napkin",
+    "url_en": "https://tooltrim.com/en/tool/napkin",
+    "website": "https://www.napkin.ai/",
+    "category": "creation",
+    "pricing": {
+      "free": "Version gratuite : 500 crédits par semaine, export PNG et PDF, avec la marque Napkin.",
+      "paid": "Plus : 9 €/mois ; Pro : 22 €/mois. Par personne, facturé à l'année."
+    },
+    "description_fr": "Tu colles un texte, Napkin te propose des schémas, des graphiques ou des cartes mentales à retoucher.",
+    "description_en": "Paste a text and Napkin suggests diagrams, charts or mind maps for you to edit.",
+    "price_verified_on": "2026-12-26",
+    "verdict_fr": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "Tu expliques souvent un processus par écrit",
+      "avoid_if": "Tu veux une affiche ou un post très graphique : Canva va mieux",
+      "strengths": [
+        "Part de ton texte, sans longue consigne à écrire",
+        "Couleurs, icônes et mots se modifient un par un",
+        "Export PNG et PDF sans limite, même en gratuit"
+      ],
+      "weaknesses": [
+        "PowerPoint et SVG sont réservés aux offres payantes",
+        "La marque Napkin reste sur les visuels gratuits",
+        "Le partage pour améliorer l'IA est à couper soi-même"
+      ]
+    },
+    "verdict_en": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "You often explain a process in writing",
+      "avoid_if": "You want a poster or a highly visual post: Canva fits better",
+      "strengths": [
+        "Starts from your text, with no long prompt to write",
+        "Colours, icons and words can be edited one by one",
+        "Unlimited PNG and PDF export, even for free"
+      ],
+      "weaknesses": [
+        "PowerPoint and SVG are kept for paid plans",
+        "Napkin branding stays on free visuals",
+        "Sharing to improve the AI is yours to turn off"
       ]
     }
   }

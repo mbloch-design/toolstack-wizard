@@ -1,6 +1,6 @@
 # ToolTrim editorial index
 # Generated from dist/sitemap.xml and its canonical prerendered pages.
-# Records: 272 (110 guides, 162 comparisons, localized FR/EN pages)
+# Records: 276 (114 guides, 162 comparisons, localized FR/EN pages)
 # Titles and available source summaries only. A missing summary is not inferred. Consult each canonical URL for full content and current offers.
 
 [
@@ -2179,5 +2179,37 @@
     "url": "https://tooltrim.com/en/guide/invoicing-software-ai-assistant",
     "title": "French invoicing software that works with Claude or ChatGPT",
     "summary": "Pennylane, Qonto, Abby, Shine, Axonaut and Sellsy: what your AI assistant can read, prepare or send in each one, and the plan you need."
+  },
+  {
+    "type": "guide",
+    "language": "fr",
+    "slug": "make-zapier-n8n-assistant-ia",
+    "url": "https://tooltrim.com/fr/guide/make-zapier-n8n-assistant-ia",
+    "title": "Make, Zapier ou n8n : lequel brancher à Claude ou ChatGPT ?",
+    "summary": "Make, Zapier ou n8n avec un assistant IA : ce qu'il peut lancer, construire ou envoyer avec chacun, et ce que ça consomme dans ton offre."
+  },
+  {
+    "type": "guide",
+    "language": "en",
+    "slug": "automation-tool-ai-assistant",
+    "url": "https://tooltrim.com/en/guide/automation-tool-ai-assistant",
+    "title": "Make, Zapier or n8n: which one works best with Claude or ChatGPT?",
+    "summary": "Make, Zapier or n8n with an AI assistant: what it can run, build or send in each one, and what it uses up in your plan."
+  },
+  {
+    "type": "guide",
+    "language": "fr",
+    "slug": "mailchimp-brevo-mailerlite-assistant-ia",
+    "url": "https://tooltrim.com/fr/guide/mailchimp-brevo-mailerlite-assistant-ia",
+    "title": "Mailchimp, Brevo ou MailerLite avec Claude ou ChatGPT",
+    "summary": "Newsletter et assistant IA : ce que Claude ou ChatGPT peut lire, préparer ou programmer dans Mailchimp, Brevo et MailerLite, et ce qui part sans toi."
+  },
+  {
+    "type": "guide",
+    "language": "en",
+    "slug": "email-marketing-ai-assistant",
+    "url": "https://tooltrim.com/en/guide/email-marketing-ai-assistant",
+    "title": "Mailchimp, Brevo or MailerLite with Claude or ChatGPT",
+    "summary": "Newsletters and AI assistants: what Claude or ChatGPT can read, prepare or schedule in Mailchimp, Brevo and MailerLite, and what goes out without you."
   }
 ]

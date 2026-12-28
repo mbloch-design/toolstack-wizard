@@ -33,11 +33,11 @@ ToolTrim documents software pricing, positioning, alternatives, and editorial ve
 
 ## Catalogue
 
-- 1274 canonical tool records are included in the generated catalogue.
+- 1280 canonical tool records are included in the generated catalogue.
 - [Machine-readable catalogue](https://tooltrim.com/llms-full.txt) — every record in a single file.
 - The same records are also published split by category family: one shard per family, same schema (see Catalogue Shards below).
 - [Editorial index: guide and comparison summaries](https://tooltrim.com/llms-editorial.txt)
-- 110 localized guide pages and 162 localized comparison pages are included in the editorial index, generated from the same build as the sitemap.
+- 114 localized guide pages and 162 localized comparison pages are included in the editorial index, generated from the same build as the sitemap.
 - Editorial records provide localized titles, summaries and canonical URLs, not full articles. Read the linked page for the complete analysis.
 - Pricing text retains the stated currency and billing period. Missing prices are unknown, not zero; annual or lifetime offers are not converted into monthly EUR prices.
 - Prices and descriptions are editorial data, not a promise that a vendor has not changed its offer since publication.
@@ -47,15 +47,15 @@ ToolTrim documents software pricing, positioning, alternatives, and editorial ve
 
 ## Catalogue Shards
 
-The 1274 records of llms-full.txt are also published split by category family, so an agent can fetch one family instead of the whole catalogue. Every shard is a JSON array with the same record schema and the same editorial rules.
+The 1280 records of llms-full.txt are also published split by category family, so an agent can fetch one family instead of the whole catalogue. Every shard is a JSON array with the same record schema and the same editorial rules.
 
-- ai-general — 70 tools: https://tooltrim.com/llms-full/ai-general.txt
+- ai-general — 74 tools: https://tooltrim.com/llms-full/ai-general.txt
 - analytics — 80 tools: https://tooltrim.com/llms-full/analytics.txt
 - automation — 28 tools: https://tooltrim.com/llms-full/automation.txt
 - budgeting-fpa — 2 tools: https://tooltrim.com/llms-full/budgeting-fpa.txt
 - communication — 63 tools: https://tooltrim.com/llms-full/communication.txt
 - communication-team — 3 tools: https://tooltrim.com/llms-full/communication-team.txt
-- creation — 355 tools: https://tooltrim.com/llms-full/creation.txt
+- creation — 357 tools: https://tooltrim.com/llms-full/creation.txt
 - crm — 18 tools: https://tooltrim.com/llms-full/crm.txt
 - design-tools — 129 tools: https://tooltrim.com/llms-full/design-tools.txt
 - email-productivity — 51 tools: https://tooltrim.com/llms-full/email-productivity.txt
@@ -77,8 +77,8 @@ The 1274 records of llms-full.txt are also published split by category family, s
 ## AI Agents: MCP Servers and Skills
 
 - [AI tools hub (FR)](https://tooltrim.com/fr/agents) · [EN](https://tooltrim.com/en/agents)
-- [Official MCP servers (FR)](https://tooltrim.com/fr/mcp) · [EN](https://tooltrim.com/en/mcp) — 28 sheets, each with a freelancer's advice: verdict, situations, tips and pitfalls.
-- [Official skills (FR)](https://tooltrim.com/fr/skills) · [EN](https://tooltrim.com/en/skills) — 72 sheets.
+- [Official MCP servers (FR)](https://tooltrim.com/fr/mcp) · [EN](https://tooltrim.com/en/mcp) — 45 sheets, each with a freelancer's advice: verdict, situations, tips and pitfalls.
+- [Official skills (FR)](https://tooltrim.com/fr/skills) · [EN](https://tooltrim.com/en/skills) — 76 sheets.
 - MCP server sheet: `https://tooltrim.com/{lang}/mcp/{slug}`
 - Skill sheet: `https://tooltrim.com/{lang}/skills/{slug}`
 - The full advice of every MCP sheet, in English and French, is at the top of https://tooltrim.com/llms-full.txt, before the tool catalogue.
@@ -86,30 +86,47 @@ The 1274 records of llms-full.txt are also published split by category family, s
 - [Abby MCP](https://tooltrim.com/en/mcp/abby-mcp): You freelance and everything goes through Abby? Plug it in. It is the only French server we list that goes all the way to the Urssaf return.
 - [Ahrefs MCP](https://tooltrim.com/en/mcp/ahrefs-mcp): Do you already pay for Ahrefs and lose time exporting tables for clients? Plug your assistant into it: it queries keywords, links and rankings for you. Every question draws on your plan's units, so keep requests short and precise.
 - [Airtable MCP server](https://tooltrim.com/en/mcp/airtable-mcp): If your clients, projects or content live in Airtable, plug your assistant into it. It searches, adds and updates your records in plain language. Only give it access to the bases it needs, because it can also delete whole tables.
+- [Asana MCP](https://tooltrim.com/en/mcp/asana-mcp): Do you spend Fridays writing where projects stand? Plug in Asana and have the draft prepared. You keep the publishing.
 - [Axonaut MCP](https://tooltrim.com/en/mcp/axonaut-mcp): Is your whole back office in Axonaut? Plug it in: it is the broadest French server we list. Read every creation, because it is real.
 - [Brevo MCP](https://tooltrim.com/en/mcp/brevo-mcp): Are your contact list and campaigns in Brevo? Plug your assistant into it. It reads, adds and drafts there, and can send SMS and WhatsApp.
 - [Buffer MCP](https://tooltrim.com/en/mcp/buffer-mcp): If you already schedule your posts with Buffer, plug your assistant into it. It drafts, queues and tells you what worked, without switching tabs. Keep the confirmation prompts on, because it can also post right away.
+- [Cal.com MCP](https://tooltrim.com/en/mcp/cal-com-mcp): Do you move three bookings a week? Plug in Cal.com with only the booking tools. The rest can wait.
 - [Calendly MCP server](https://tooltrim.com/en/mcp/calendly-mcp): If your clients already book through Calendly, plug your assistant into it. It finds your slots, creates a booking link and tells you who you're seeing this week. It can also cancel a meeting, so keep control.
 - [Canva AI Connector](https://tooltrim.com/en/mcp/canva-mcp): If you already make your visuals in Canva, plug your assistant into it: it works with a free account. But it doesn't replace Canva Pro: the advanced features stay paid.
 - [ClickUp MCP Server](https://tooltrim.com/en/mcp/clickup-mcp): If your projects and hours live in ClickUp, plug your assistant into it. It spots what's late, adds up your time and creates tasks for you. Keep write actions behind approval, since it notifies your teammates and can post in chat as you.
+- [DeepL MCP](https://tooltrim.com/en/mcp/deepl-mcp): Do you translate files for clients? Plug in DeepL, even on the free plan, and judge on a real document. For two sentences, your assistant alone is enough.
 - [Figma MCP server (desktop)](https://tooltrim.com/en/mcp/figma-mcp-desktop): For people who code in Claude Code, Cursor or VS Code, with the Figma app open beside. The assistant reads the frame you select, without touching the mock-up. For everything else, Figma recommends its online server.
 - [Figma MCP server (remote)](https://tooltrim.com/en/mcp/figma-mcp): This is the default pick: nothing to install, and it works from Claude or a code editor. It is the only one that can draw in your files. But writing is in beta: review what it makes before it goes to the client.
+- [Fireflies MCP](https://tooltrim.com/en/mcp/fireflies-mcp): Do you have months of calls in store? Plug in Fireflies and ask a real question. You will soon see whether the archive is useful.
+- [Framer MCP](https://tooltrim.com/en/mcp/framer-mcp): Does your Framer site already have its styles and components? Hand over the repetitive pages and the CMS. Have it work in a branch.
 - [Google Analytics MCP server](https://tooltrim.com/en/mcp/google-analytics-mcp): Are you comfortable with a terminal, or can someone set it up for you once? Then it's worth the effort: you ask your traffic questions in plain language. If not, skip it: you need Python, a Google Cloud project and credentials.
 - [Google Workspace MCP](https://tooltrim.com/en/mcp/google-workspace-mcp): Do you want Gmail, Drive and Calendar in Claude? Plug in the built-in connectors, it is one click. Google's own servers, more technical, are an option.
 - [HubSpot MCP server](https://tooltrim.com/en/mcp/hubspot-mcp): If your sales follow-up lives in HubSpot, plug your assistant into it. It reads contacts and deals and updates your records, even on the free tools. It deletes nothing, and every change waits for your go-ahead.
+- [Mailchimp MCP](https://tooltrim.com/en/mcp/mailchimp-mcp): You look at your Mailchimp results and don't know what to do with them? Start there, in read only. It is one of the best guarded accesses we have read about: three levels, and a preview for every change.
+- [MailerLite MCP](https://tooltrim.com/en/mcp/mailerlite-mcp): Months of newsletters you never analysed? Start there. Then let it prepare the next one, and keep the sending.
 - [Make MCP server](https://tooltrim.com/en/mcp/make-mcp): If you already have Make scenarios running, plug your assistant into it. It runs them in one sentence, on every plan. With no scenario ready, it has nothing to run, and letting it edit them takes a paid plan.
+- [Metricool MCP](https://tooltrim.com/en/mcp/metricool-mcp): Already doing your social reports in Metricool? Plug it in for the numbers first. Scheduling comes next, with the review step.
+- [Microsoft Clarity MCP](https://tooltrim.com/en/mcp/microsoft-clarity-mcp): Is Clarity on your site and you no longer open it? Install the server and ask just one question a week.
 - [Miro MCP Server](https://tooltrim.com/en/mcp/miro-mcp): If your workshops and project plans live in Miro, plug your assistant into it, even on the free plan. It sums up your boards and lays down a first draft of frames and notes. It can also share them, so keep those actions in your own hands.
+- [n8n MCP](https://tooltrim.com/en/mcp/n8n-mcp): You have n8n and a list of automations you never built? Now is the time. Describe, review, and keep the publish button for yourself.
 - [Notion MCP](https://tooltrim.com/en/mcp/notion-mcp): Do your clients and projects already live in Notion? Plug your assistant into it. Your assistant searches, sums up and writes for you, without you paying for Notion AI.
 - [Pennylane MCP](https://tooltrim.com/en/mcp/pennylane-mcp): Is your accounting in Pennylane? Plug your assistant into it. It reads your figures live, with no file export, and touches nothing.
+- [Photoroom MCP](https://tooltrim.com/en/mcp/photoroom-mcp): Already paying for Photoroom and living in your assistant? Plug it in for small series. Keep the app for fine adjustments.
 - [Pipedrive MCP](https://tooltrim.com/en/mcp/pipedrive-mcp): Do your prospects live in Pipedrive and you hate data entry? Plug your assistant into it. Paste your call notes: it fills in the records for you.
 - [Qonto MCP](https://tooltrim.com/en/mcp/qonto-mcp): Do your invoices and payment tracking already live in Qonto? Plug your assistant into it. It reads and drafts, but starts no transfer.
 - [Sellsy MCP](https://tooltrim.com/en/mcp/sellsy-mcp): You sell with Sellsy and run from meeting to meeting? Plug it in to prepare them. It adds, but breaks nothing.
+- [Semrush MCP](https://tooltrim.com/en/mcp/semrush-mcp): Does your plan already include units? Plug in Semrush and compare one competitor. If not, do not change plans for this.
 - [Shine MCP](https://tooltrim.com/en/mcp/shine-mcp): Do you invoice with Shine? Plug it in without much worry. The assistant prepares, and you are always the one who sends.
 - [Shopify AI tool integrations](https://tooltrim.com/en/mcp/shopify-mcp): If you sell with Shopify, plug your assistant into it. Orders, stock, products and discount codes can be handled from the chat. Refunds, payments and store settings stay off-limits, which makes trying it fairly relaxing.
 - [Slack MCP server](https://tooltrim.com/en/mcp/slack-mcp): If your clients write to you in Slack, plug your assistant into it. It finds a thread or a file without ten minutes of scrolling. Keep sending behind your approval: the assistant can post in any conversation, under your name.
 - [Stripe MCP](https://tooltrim.com/en/mcp/stripe-mcp): Do you already bill with Stripe? It spots unpaid invoices and prepares invoices and payment links. Careful, it acts on your real account: start in test mode.
 - [Tally MCP server](https://tooltrim.com/en/mcp/tally-mcp): If you collect quote requests, sign-ups or feedback with Tally, plug your assistant into it. It builds a form from one sentence and reads the responses for you. It deletes nothing, but it's still in beta: review before publishing.
+- [Todoist MCP](https://tooltrim.com/en/mcp/todoist-mcp): Does your list scare you on Monday morning? Plug in Todoist and ask for a sort. Decide for yourself what goes.
+- [Trello MCP](https://tooltrim.com/en/mcp/trello-mcp): Your Trello boards have turned into an attic? Plug in your assistant and tidy up together. It can only archive, so a mistake can be undone.
+- [Typeform MCP](https://tooltrim.com/en/mcp/typeform-mcp): Are your answers piling up unread? Plug in Typeform and start with one question about an existing form. Creating can come later.
 - [Webflow MCP server](https://tooltrim.com/en/mcp/webflow-mcp): If your sites or your clients' run on Webflow, plug your assistant into it. It helps with the CMS, audits and small fixes. Publishing is the step to watch: always ask to see what changed before going live.
+- [Wix MCP](https://tooltrim.com/en/mcp/wix-mcp): Do you keep putting off the site update? Plug in Wix and start with a test site. The real one can wait until you understand its moves.
+- [WordPress.com MCP](https://tooltrim.com/en/mcp/wordpress-com-mcp): Has your WordPress.com site been asleep for months? Plug in your assistant and start in read only. Move to writing once you know what you want to hand over.
 - [Zapier MCP](https://tooltrim.com/en/mcp/zapier-mcp): If your tools have no server of their own, Zapier works as a master key. Email, spreadsheet, project management: all from the chat. Each successful action draws on your Zapier tasks, so lock what needs locking and watch the counter.
 
 ## Citation

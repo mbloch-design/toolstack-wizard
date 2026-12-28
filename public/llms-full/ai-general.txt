@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — ai-general
 # Generated from src/data/tools_index.json
-# Family: ai-general (70 of 1274 canonical tools)
+# Family: ai-general (74 of 1280 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -3031,6 +3031,194 @@
         "Your conversations are used for training until you opt out",
         "Spreadsheets and slides are reserved for paid plans",
         "The free plan's limits are not given in figures on the pricing page"
+      ]
+    }
+  },
+  {
+    "name": "DeepL",
+    "slug": "deepl",
+    "url_fr": "https://tooltrim.com/fr/tool/deepl",
+    "url_en": "https://tooltrim.com/en/tool/deepl",
+    "website": "https://www.deepl.com/fr/translator",
+    "category": "ai-general",
+    "pricing": {
+      "free": "Version gratuite : 50 000 caractères et 1 fichier par mois.",
+      "paid": "Individual : 7,49 €/mois ; Team : 24,99 €/mois par personne ; Business : 49,99 €/mois par personne. TVA incluse, facturé à l'année."
+    },
+    "description_fr": "Le traducteur en ligne qui accepte aussi tes fichiers Word, PowerPoint et PDF. Il corrige et reformule aussi tes textes.",
+    "description_en": "The online translator that also takes your Word, PowerPoint and PDF files. It also corrects and rephrases your texts.",
+    "price_verified_on": "2026-12-26",
+    "verdict_fr": {
+      "score": "4.2/5",
+      "label": "Excellent",
+      "keep_if": "Tu traduis des fichiers entiers, pas seulement des phrases",
+      "avoid_if": "Tu paies déjà Claude ou ChatGPT pour trois e-mails traduits par mois",
+      "strengths": [
+        "Traduit directement un fichier Word, PowerPoint ou PDF",
+        "Un glossaire garde tes termes de métier identiques partout",
+        "Les textes des offres payantes ne servent pas à l'entraînement"
+      ],
+      "weaknesses": [
+        "En gratuit, tes textes peuvent servir à entraîner le service",
+        "Les données personnelles sont interdites dans la version gratuite",
+        "Peu de fichiers par mois sur l'offre individuelle"
+      ]
+    },
+    "verdict_en": {
+      "score": "4.2/5",
+      "label": "Excellent",
+      "keep_if": "You translate whole files, not just sentences",
+      "avoid_if": "You already pay for Claude or ChatGPT and translate three emails a month",
+      "strengths": [
+        "Translates a Word, PowerPoint or PDF file directly",
+        "A glossary keeps your trade terms the same everywhere",
+        "Texts on paid plans are not used for training"
+      ],
+      "weaknesses": [
+        "On the free version, your texts may be used to train the service",
+        "Personal data is not allowed in the free version",
+        "Few files per month on the individual plan"
+      ]
+    }
+  },
+  {
+    "name": "Claude Code",
+    "slug": "claude-code",
+    "url_fr": "https://tooltrim.com/fr/tool/claude-code",
+    "url_en": "https://tooltrim.com/en/tool/claude-code",
+    "website": "https://claude.com/product/claude-code",
+    "category": "ai-general",
+    "pricing": {
+      "free": "Pas d'accès avec l'offre gratuite de Claude.",
+      "paid": "Compris dans Claude Pro : 17 $/mois à l'année ; Max : 100 $/mois ; Ultra : 200 $/mois ; Team : 20 $/mois par personne à l'année. Hors taxes."
+    },
+    "description_fr": "L'agent de code d'Anthropic. Tu décris un bug ou une fonction, il lit ton projet, modifie les fichiers et te laisse relire.",
+    "description_en": "Anthropic's coding agent. You describe a bug or a feature, it reads your project, edits the files and lets you review.",
+    "price_verified_on": "2026-12-26",
+    "verdict_fr": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "Tu codes chaque semaine et tu paies déjà Claude",
+      "avoid_if": "Tu ne sais pas relire ce qu'il change",
+      "strengths": [
+        "Compris dans l'abonnement Claude, sans offre à part",
+        "Terminal, bureau, éditeur de code ou navigateur, au choix",
+        "Le mode manuel demande avant de modifier un fichier"
+      ],
+      "weaknesses": [
+        "Aucun accès avec l'offre gratuite de Claude",
+        "Les limites d'usage peuvent couper une longue séance",
+        "Le réglage sur l'entraînement est à vérifier sur un compte personnel"
+      ]
+    },
+    "verdict_en": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "You code every week and already pay for Claude",
+      "avoid_if": "You cannot review what it changes",
+      "strengths": [
+        "Included in the Claude subscription, no separate plan",
+        "Terminal, desktop, code editor or browser, your choice",
+        "Manual mode asks before editing a file"
+      ],
+      "weaknesses": [
+        "No access on Claude's free plan",
+        "Usage limits can cut a long session short",
+        "The training setting needs checking on a personal account"
+      ]
+    }
+  },
+  {
+    "name": "Codex",
+    "slug": "codex",
+    "url_fr": "https://tooltrim.com/fr/tool/codex",
+    "url_en": "https://tooltrim.com/en/tool/codex",
+    "website": "https://openai.com/codex/",
+    "category": "ai-general",
+    "pricing": {
+      "free": "Compris dans ChatGPT Free, pour de petites tâches. Go : 8 $/mois.",
+      "paid": "Compris dans ChatGPT Plus : 23 €/mois ; Pro : à partir de 103 €/mois ; Business : 21 €/mois par personne à l'année."
+    },
+    "description_fr": "L'agent de code d'OpenAI, compris dans ChatGPT. Il corrige un bug, écrit une fonction ou relit ton code, sur ton ordinateur ou à distance.",
+    "description_en": "OpenAI's coding agent, included in ChatGPT. It fixes a bug, writes a feature or reviews your code, on your computer or remotely.",
+    "price_verified_on": "2026-12-26",
+    "verdict_fr": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "Tu paies déjà ChatGPT et tu codes un peu chaque semaine",
+      "avoid_if": "Claude Code ou Cursor couvre déjà tes projets : un second abonnement ferait doublon",
+      "strengths": [
+        "Compris dans ChatGPT, avec un essai possible en gratuit",
+        "Réseau coupé par défaut sur ton ordinateur",
+        "Continue à distance quand ton ordinateur est fermé"
+      ],
+      "weaknesses": [
+        "Partage sa réserve d'usage avec ChatGPT",
+        "Le travail à distance n'est pas ouvert en Free ni en Go",
+        "L'entraînement est à couper toi-même sur un compte personnel"
+      ]
+    },
+    "verdict_en": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "You already pay for ChatGPT and code a little every week",
+      "avoid_if": "Claude Code or Cursor already covers your projects: a second subscription would overlap",
+      "strengths": [
+        "Included in ChatGPT, and you can try it for free",
+        "Network off by default on your computer",
+        "Carries on remotely when your computer is closed"
+      ],
+      "weaknesses": [
+        "Shares its usage allowance with ChatGPT",
+        "Remote work is not open on Free or Go",
+        "You have to turn training off yourself on a personal account"
+      ]
+    }
+  },
+  {
+    "name": "Fireflies",
+    "slug": "fireflies",
+    "url_fr": "https://tooltrim.com/fr/tool/fireflies",
+    "url_en": "https://tooltrim.com/en/tool/fireflies",
+    "website": "https://fireflies.ai/",
+    "category": "ai-general",
+    "pricing": {
+      "free": "Version gratuite : transcription, résumés limités et 400 minutes de stockage par équipe.",
+      "paid": "Pro : 10 $/mois ; Business : 19 $/mois ; Enterprise : 39 $/mois. Par personne, facturé à l'année."
+    },
+    "description_fr": "L'assistant qui enregistre tes réunions, les transcrit et en tire un résumé avec les actions à faire.",
+    "description_en": "The assistant that records your meetings, transcribes them and draws a summary with the actions to take.",
+    "price_verified_on": "2026-12-26",
+    "verdict_fr": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "Tu as plusieurs appels par semaine et des comptes rendus à envoyer",
+      "avoid_if": "Tes clients refusent d'être enregistrés",
+      "strengths": [
+        "Résumé, actions et texte complet après chaque appel",
+        "Peut enregistrer sans robot, avec l'extension Chrome",
+        "L'éditeur dit ne pas entraîner d'IA sur tes réunions"
+      ],
+      "weaknesses": [
+        "Le français est annoncé en bêta sur la page de prix",
+        "Le stockage gratuit est partagé par toute l'équipe",
+        "Le robot visible peut gêner certains clients"
+      ]
+    },
+    "verdict_en": {
+      "score": "4/5",
+      "label": "Excellent",
+      "keep_if": "You have several calls a week and write-ups to send",
+      "avoid_if": "Your clients refuse to be recorded",
+      "strengths": [
+        "Summary, actions and full text after each call",
+        "Can record without a bot, with the Chrome extension",
+        "The company says it does not train AI on your meetings"
+      ],
+      "weaknesses": [
+        "French is listed as beta on the pricing page",
+        "Free storage is shared by the whole team",
+        "The visible bot can bother some clients"
       ]
     }
   }

@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — email-productivity
 # Generated from src/data/tools_index.json
-# Family: email-productivity (51 of 1274 canonical tools)
+# Family: email-productivity (51 of 1280 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -1181,8 +1181,8 @@
     "description_en": "Build campaigns, signup forms and email automations for a small list.",
     "price_verified_on": "2026-10-19",
     "verdict_fr": {
-      "keep_if": "Tu débutes email + landing pages et cherches plan gratuit bon marché",
-      "avoid_if": "Tu as besoin automation très avancée",
+      "keep_if": "Tu débutes avec l'e-mail et les pages d'atterrissage, et tu cherches une offre gratuite pour commencer",
+      "avoid_if": "Tu as besoin d'automatisations très avancées",
       "strengths": [
         "Automatisations disponibles sur Free",
         "Formulaires et landing page pour commencer",
