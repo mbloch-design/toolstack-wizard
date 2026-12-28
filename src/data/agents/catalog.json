@@ -9684,8 +9684,8 @@
             },
             "source": "https://docs.granola.ai/help-center/sharing/integrations/mcp",
             "icon": "settings",
-            "fr": "Pose la question avant la première recherche. Un mauvais espace donne des réponses vides, sans prévenir.",
-            "en": "Ask before your first search. The wrong workspace gives empty answers, with no warning."
+            "fr": "Demande quel compte est connecté avant ta première recherche. Un mauvais espace donne des réponses vides, sans prévenir.",
+            "en": "Ask which account is connected before your first search. The wrong workspace gives empty answers, with no warning."
           }
         ],
         "pitfalls": [
@@ -35000,8 +35000,8 @@
               "fr": "Demande le tableau d'abord",
               "en": "Ask for the table first"
             },
-            "fr": "Il liste client, montant, retard et ton choisi. Corrige un ton ici, avant de lire les messages.",
-            "en": "It lists customer, amount, delay and chosen tone. Correct a tone here, before reading the messages.",
+            "fr": "Demande d'abord le tableau : client, montant, retard et ton choisi. Corrige un ton là, avant de lire les messages.",
+            "en": "Ask for the table first: customer, amount, delay and chosen tone. Correct a tone there, before reading the messages.",
             "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase",
             "icon": "approve"
           },
@@ -40043,8 +40043,8 @@
               "fr": "Lis les risques d'abord",
               "en": "Read the risks first"
             },
-            "fr": "Il te dit à part ce qui l'inquiète : délai fragile, périmètre flou, paiement tardif. Le client ne voit pas cette note.",
-            "en": "It tells you separately what worries it: a fragile deadline, a vague scope, late payment. The client does not see this note.",
+            "fr": "Lis d'abord sa note de risques : délai fragile, périmètre flou, paiement tardif. Le client ne voit pas cette note.",
+            "en": "Read its risk note first: a fragile deadline, a vague scope, late payment. The client does not see this note.",
             "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder",
             "icon": "approve"
           }

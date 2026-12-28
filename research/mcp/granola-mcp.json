@@ -304,8 +304,8 @@
         },
         "source": "https://docs.granola.ai/help-center/sharing/integrations/mcp",
         "icon": "settings",
-        "fr": "Pose la question avant la première recherche. Un mauvais espace donne des réponses vides, sans prévenir.",
-        "en": "Ask before your first search. The wrong workspace gives empty answers, with no warning."
+        "fr": "Demande quel compte est connecté avant ta première recherche. Un mauvais espace donne des réponses vides, sans prévenir.",
+        "en": "Ask which account is connected before your first search. The wrong workspace gives empty answers, with no warning."
       }
     ],
     "pitfalls": [

@@ -209,8 +209,8 @@
           "fr": "Lis les risques d'abord",
           "en": "Read the risks first"
         },
-        "fr": "Il te dit à part ce qui l'inquiète : délai fragile, périmètre flou, paiement tardif. Le client ne voit pas cette note.",
-        "en": "It tells you separately what worries it: a fragile deadline, a vague scope, late payment. The client does not see this note.",
+        "fr": "Lis d'abord sa note de risques : délai fragile, périmètre flou, paiement tardif. Le client ne voit pas cette note.",
+        "en": "Read its risk note first: a fragile deadline, a vague scope, late payment. The client does not see this note.",
         "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder",
         "icon": "approve"
       }

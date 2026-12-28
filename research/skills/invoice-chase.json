@@ -199,8 +199,8 @@
           "fr": "Demande le tableau d'abord",
           "en": "Ask for the table first"
         },
-        "fr": "Il liste client, montant, retard et ton choisi. Corrige un ton ici, avant de lire les messages.",
-        "en": "It lists customer, amount, delay and chosen tone. Correct a tone here, before reading the messages.",
+        "fr": "Demande d'abord le tableau : client, montant, retard et ton choisi. Corrige un ton là, avant de lire les messages.",
+        "en": "Ask for the table first: customer, amount, delay and chosen tone. Correct a tone there, before reading the messages.",
         "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase",
         "icon": "approve"
       },
