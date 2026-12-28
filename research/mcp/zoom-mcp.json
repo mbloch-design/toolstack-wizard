@@ -1,0 +1,344 @@
+{
+  "slug": "zoom-mcp",
+  "name": "Zoom MCP",
+  "publisher": "Zoom",
+  "official": true,
+  "host_tool": "zoom",
+  "category": "communication",
+  "summary": {
+    "fr": "Le serveur officiel de Zoom laisse ton assistant retrouver une réunion, son résumé et sa transcription. Il peut aussi créer ou annuler une réunion. Il faut une offre Zoom payante et le résumé activé.",
+    "en": "Zoom's official server lets your assistant find a meeting, its summary and its transcript. It can also create or cancel a meeting. You need a paid Zoom plan with meeting summaries turned on."
+  },
+  "card": {
+    "fr": "Ce qui s'est dit, retrouvé en une question.",
+    "en": "What was said, found with one question."
+  },
+  "meta_description": {
+    "fr": "Zoom dans Claude ou ChatGPT : retrouver une décision, une transcription, une action à faire. L'offre qu'il faut, et le réglage à activer avant.",
+    "en": "Zoom in Claude or ChatGPT: find a decision, a transcript, an action to take. The plan you need, and the setting to turn on before your next call."
+  },
+  "examples": [
+    {
+      "fr": "Qu'a-t-on décidé sur le budget ?",
+      "en": "What did we decide about the budget?"
+    },
+    {
+      "fr": "Résume mon dernier appel client.",
+      "en": "Sum up my latest client call."
+    },
+    {
+      "fr": "Qui doit envoyer les textes ?",
+      "en": "Who has to send the copy?"
+    }
+  ],
+  "for": {
+    "fr": "Tu enchaînes les appels Zoom et tu perds des décisions en route.",
+    "en": "You have back-to-back Zoom calls and lose decisions along the way."
+  },
+  "not_for": {
+    "fr": "Tu utilises Zoom gratuit : la connexion demande une licence payante.",
+    "en": "You use free Zoom: connecting requires a paid licence."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Un accord avant d'agir",
+        "en": "An approval before acting"
+      },
+      "icon": "confirm",
+      "fr": "Claude et ChatGPT demandent ton accord avant de créer, modifier ou annuler.",
+      "en": "Claude and ChatGPT ask for your approval before creating, changing or cancelling."
+    },
+    {
+      "title": {
+        "fr": "Tes réunions seulement",
+        "en": "Your meetings only"
+      },
+      "icon": "account",
+      "fr": "L'assistant voit les réunions que tu as animées ou que l'on a partagées avec toi.",
+      "en": "The assistant sees meetings you hosted or that were shared with you."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Une licence Zoom Workplace Pro ou supérieure.",
+      "en": "A Zoom Workplace Pro licence or higher."
+    },
+    "advanced": {
+      "fr": "L'outil Ask, qui cherche partout à la fois, demande une licence ZoomMate.",
+      "en": "The Ask tool, which searches everywhere at once, requires a ZoomMate licence."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Trouve ma dernière réunion avec Studio Martin.",
+        "en": "Find my latest meeting with Studio Martin."
+      },
+      {
+        "fr": "Montre son résumé.",
+        "en": "Show its summary."
+      },
+      {
+        "fr": "Liste les actions qui me concernent.",
+        "en": "List the actions that concern me."
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée une réunion « Test ToolTrim » demain, sans invité.",
+        "en": "Create a “ToolTrim test” meeting tomorrow, with no guests."
+      },
+      "check": {
+        "fr": "Elle apparaît dans Zoom. Annule-la ensuite.",
+        "en": "It appears in Zoom. Cancel it afterwards."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Aucune réunion trouvée ? Active le résumé de réunion ou Smart Recording dans Zoom. Les appels passés sans ce réglage restent vides.",
+      "en": "No meeting found? Turn on meeting summaries or Smart Recording in Zoom. Past calls without that setting stay empty."
+    },
+    {
+      "fr": "Tu vois « Request » au lieu de « Add » ? L'administrateur du compte Zoom doit approuver l'application.",
+      "en": "You see “Request” instead of “Add”? The Zoom account administrator must approve the app."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.zoom.us/mcp/zoom/streamable. Connexion par OAuth.",
+      "en": "Server address: https://mcp.zoom.us/mcp/zoom/streamable. Sign-in by OAuth."
+    },
+    {
+      "fr": "Pour Cursor ou VS Code, il faut d'abord créer une application dans Zoom App Marketplace.",
+      "en": "For Cursor or VS Code, you must first create an app in the Zoom App Marketplace."
+    },
+    {
+      "fr": "Des adresses par région existent, dont une pour l'Union européenne.",
+      "en": "Regional addresses exist, including one for the European Union."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "paid",
+  "plan_note": {
+    "fr": "Zoom Workplace Pro, Pro Plus, Business, Business Plus ou Enterprise.",
+    "en": "Zoom Workplace Pro, Pro Plus, Business, Business Plus or Enterprise."
+  },
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire les résumés, transcriptions, enregistrements, notes et messages",
+      "en": "Read summaries, transcripts, recordings, notes and messages"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer ou modifier une réunion ; écrire un document et le partager",
+      "en": "Create or change a meeting; write a document and share it"
+    },
+    {
+      "kind": "delete",
+      "fr": "Annuler une réunion",
+      "en": "Cancel a meeting"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "retrouver une décision",
+        "en": "find a decision"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "planifier un appel",
+        "en": "schedule a call"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "annuler un appel",
+        "en": "cancel a call"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "copilot",
+      "how": "connector"
+    }
+  ],
+  "safeguards": [
+    "human_confirmation",
+    "admin_controls"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre Customize, puis Connectors et Discover. Cherche Zoom, connecte-toi et lis les droits demandés.",
+        "en": "In Claude, open Customize, then Connectors and Discover. Search for Zoom, sign in and read the permissions requested."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Dans ChatGPT, ouvre Plugins, cherche Zoom, installe-le et connecte ton compte.",
+        "en": "In ChatGPT, open Plugins, search for Zoom, install it and connect your account."
+      }
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "claude-code",
+    "Codex",
+    "slack",
+    "Microsoft Copilot"
+  ],
+  "docs_url": "https://developers.zoom.us/docs/mcp/",
+  "sources": [
+    {
+      "label": "Zoom — documentation MCP",
+      "url": "https://developers.zoom.us/docs/mcp/"
+    },
+    {
+      "label": "Zoom — documentation MCP complète",
+      "url": "https://developers.zoom.us/docs/mcp/llms-full.txt"
+    },
+    {
+      "label": "Claude — connecteur Zoom",
+      "url": "https://claude.com/marketplace/plugins/zoom-for-claude"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tu as déjà Zoom Pro ? Active les résumés, puis branche-le. Sinon, un outil de prise de notes gratuit peut suffire.",
+      "en": "Do you already have Zoom Pro? Turn on summaries, then plug it in. If not, a free note-taking tool may be enough.",
+      "source": "https://developers.zoom.us/docs/mcp/llms-full.txt"
+    },
+    "intro": {
+      "fr": "« On avait dit quoi, déjà ? » Personne ne sait, et l'enregistrement dure une heure. Ici, tu poses la question et la réponse cite la réunion. Le connecteur, c'est le lien entre ton assistant et Zoom. Il écoute mieux que nous après le déjeuner.",
+      "en": "“What did we say again?” Nobody knows, and the recording lasts an hour. Here, you ask and the answer points to the meeting. The connector is the link between your assistant and Zoom. It listens better than we do after lunch."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "L'appel vient de finir",
+          "en": "The call has just ended"
+        },
+        "ask": {
+          "fr": "Résume mon appel avec Studio Martin : décisions, actions et personne chargée de chacune.",
+          "en": "Sum up my call with Studio Martin: decisions, actions and who handles each."
+        },
+        "gain": {
+          "fr": "Le compte rendu part le jour même.",
+          "en": "The write-up leaves the same day."
+        },
+        "source": "https://developers.zoom.us/docs/mcp/llms-full.txt",
+        "icon": "meeting"
+      },
+      {
+        "title": {
+          "fr": "Le client conteste",
+          "en": "The client disagrees"
+        },
+        "ask": {
+          "fr": "Trouve le moment où nous avons parlé du nombre de retouches.",
+          "en": "Find the moment when we talked about the number of revisions."
+        },
+        "gain": {
+          "fr": "Tu réponds avec la phrase exacte.",
+          "en": "You answer with the exact sentence."
+        },
+        "source": "https://developers.zoom.us/docs/mcp/llms-full.txt",
+        "icon": "search"
+      },
+      {
+        "title": {
+          "fr": "Le rendez-vous à préparer",
+          "en": "The meeting to prepare"
+        },
+        "ask": {
+          "fr": "Relis mes deux derniers appels avec ce client. Liste ce qui reste à faire.",
+          "en": "Go through my last two calls with this client. List what is left to do."
+        },
+        "gain": {
+          "fr": "Tu reprends le fil au bon endroit.",
+          "en": "You pick up where you left off."
+        },
+        "source": "https://developers.zoom.us/docs/mcp/llms-full.txt",
+        "icon": "week"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Active le résumé avant l'appel",
+          "en": "Turn on summaries before the call"
+        },
+        "source": "https://developers.zoom.us/docs/mcp/llms-full.txt",
+        "icon": "settings",
+        "fr": "L'assistant lit ce que Zoom a gardé. Sans résumé ni enregistrement, il n'a rien à lire.",
+        "en": "The assistant reads what Zoom kept. Without a summary or a recording, it has nothing to read."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Tes invités le savent-ils ?",
+          "en": "Do your guests know?"
+        },
+        "fr": "Une réunion résumée garde aussi les paroles des autres.",
+        "en": "A summarised meeting also keeps what others said.",
+        "workaround": {
+          "fr": "Préviens-les au début et demande leur accord.",
+          "en": "Tell them at the start and ask for their consent."
+        },
+        "source": "https://developers.zoom.us/docs/mcp/llms-full.txt",
+        "community": false,
+        "icon": "guest"
+      },
+      {
+        "title": {
+          "fr": "Une action attribuée à la mauvaise personne ?",
+          "en": "An action given to the wrong person?"
+        },
+        "fr": "La transcription peut confondre deux voix ou mal écrire un nom.",
+        "en": "The transcript can mix up two voices or misspell a name.",
+        "workaround": {
+          "fr": "Relis les noms et les dates avant d'envoyer le compte rendu.",
+          "en": "Check the names and dates before sending the write-up."
+        },
+        "source": "https://developers.zoom.us/docs/mcp/llms-full.txt",
+        "community": false,
+        "icon": "approve"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Zoom — documentation MCP complète",
+        "url": "https://developers.zoom.us/docs/mcp/llms-full.txt"
+      }
+    ]
+  }
+}

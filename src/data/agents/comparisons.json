@@ -1,11 +1,31 @@
 {
+  "stripe-mcp": {
+    "slug": {
+      "en": "invoicing-software-ai-assistant",
+      "fr": "logiciel-facturation-assistant-ia"
+    },
+    "title": {
+      "en": "Which invoicing software should you link to your AI assistant?",
+      "fr": "Quel logiciel de facturation brancher à ton assistant IA ?"
+    }
+  },
+  "paypal-mcp": {
+    "slug": {
+      "en": "invoicing-software-ai-assistant",
+      "fr": "logiciel-facturation-assistant-ia"
+    },
+    "title": {
+      "en": "Which invoicing software should you link to your AI assistant?",
+      "fr": "Quel logiciel de facturation brancher à ton assistant IA ?"
+    }
+  },
   "pennylane-mcp": {
     "slug": {
       "en": "invoicing-software-ai-assistant",
       "fr": "logiciel-facturation-assistant-ia"
     },
     "title": {
-      "en": "Which French invoicing software should you link to your AI assistant?",
+      "en": "Which invoicing software should you link to your AI assistant?",
       "fr": "Quel logiciel de facturation brancher à ton assistant IA ?"
     }
   },
@@ -15,7 +35,7 @@
       "fr": "logiciel-facturation-assistant-ia"
     },
     "title": {
-      "en": "Which French invoicing software should you link to your AI assistant?",
+      "en": "Which invoicing software should you link to your AI assistant?",
       "fr": "Quel logiciel de facturation brancher à ton assistant IA ?"
     }
   },
@@ -25,7 +45,7 @@
       "fr": "logiciel-facturation-assistant-ia"
     },
     "title": {
-      "en": "Which French invoicing software should you link to your AI assistant?",
+      "en": "Which invoicing software should you link to your AI assistant?",
       "fr": "Quel logiciel de facturation brancher à ton assistant IA ?"
     }
   },
@@ -35,7 +55,7 @@
       "fr": "logiciel-facturation-assistant-ia"
     },
     "title": {
-      "en": "Which French invoicing software should you link to your AI assistant?",
+      "en": "Which invoicing software should you link to your AI assistant?",
       "fr": "Quel logiciel de facturation brancher à ton assistant IA ?"
     }
   },
@@ -45,7 +65,7 @@
       "fr": "logiciel-facturation-assistant-ia"
     },
     "title": {
-      "en": "Which French invoicing software should you link to your AI assistant?",
+      "en": "Which invoicing software should you link to your AI assistant?",
       "fr": "Quel logiciel de facturation brancher à ton assistant IA ?"
     }
   },
@@ -55,7 +75,7 @@
       "fr": "logiciel-facturation-assistant-ia"
     },
     "title": {
-      "en": "Which French invoicing software should you link to your AI assistant?",
+      "en": "Which invoicing software should you link to your AI assistant?",
       "fr": "Quel logiciel de facturation brancher à ton assistant IA ?"
     }
   },

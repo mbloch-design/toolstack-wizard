@@ -6,13 +6,20 @@
 - Fiches outils : sans bloc `facts.agent`, le bloc vient de la fiche MCP (`scripts/project-agent-access.mjs`). Champ `covers` : Gmail et Google Drive mènent à Google Workspace.
 - Données structurées : `CollectionPage` sur les deux guides de skills.
 - Supposé : l'effet sur les positions. À mesurer dans Search Console un mois après la mise en ligne.
-- À faire : fusion avec `claude/agents-lot-2` (ses blocs `facts.agent` l'emportent ; relancer les deux projections), puis suite e2e complète.
+- Fusion avec `claude/agents-lot-2` faite en local dans `integration/essai-2026-12-26-b`.
 
 ## 2026-12-26 · Ma stack · Échap ferme la fiche d'un outil même juste après son ouverture (branche `fix/ma-stack-echap`, non poussée)
 
 - Défaut : la touche Échap pressée dans les 20 premières millisecondes de l'ouverture était perdue (Radix n'écoute pas encore). La fiche restait ouverte, une deuxième pression la fermait. Le test `ma-stack-hero` échouait par moments pour cette raison, sur `main` aussi.
 - Réparation dans `src/ds/Drawer` : le panneau traite lui-même la touche quand il a le focus et que personne ne l'a prise. Un champ à l'intérieur garde son propre Échap.
 - Test : « Escape closes the tool sheet even when pressed as it opens », qui échoue à chaque fois sans la réparation.
+
+## 2026-12-26 · Référencement · Septième lot, guide facturation et doublon monday.com (branche `claude/agents-lot-2`, non poussée)
+
+- 6 fiches MCP : PayPal, Linear, Jotform, monday.com, Zoom, GitHub. 2 fiches outil : Synthesia et Manus. Sources officielles lues le 26/12/2026, aucun essai des produits.
+- Le guide `/fr/guide/logiciel-facturation-assistant-ia` et sa version anglaise s'ouvrent à l'international : Stripe et PayPal passent en tête, les six logiciels français restent.
+- Doublon monday.com, à valider par Michael : la fiche `monday`, déjà cachée et redirigée, sort du catalogue. `monday-com` reste seule ; stacks, alternatives et pied de page pointent vers elle.
+- Limites des relevés : prix de Synthesia et de Manus en dollars, montants en euros estimés ; la page de confidentialité de Manus ne se lit pas automatiquement, la fiche invite à la lire.
 
 ## 2026-12-26 · Référencement · Les fiches outil mènent à leur fiche MCP (branche `claude/agents-lot-2`, non poussée)
 

@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — project-management
 # Generated from src/data/tools_index.json
-# Family: project-management (27 of 1280 canonical tools)
+# Family: project-management (27 of 1282 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -664,6 +664,10 @@
     "url_en": "https://tooltrim.com/en/tool/monday-com",
     "website": "https://monday.com",
     "category": "project-management",
+    "pricing": {
+      "free": "Gratuit jusqu'à 2 sièges",
+      "paid": "Basic 9 $ · Standard 12 $ · Pro 19 $ par siège et par mois (annuel, 3 sièges au minimum)"
+    },
     "description_fr": "Gestion de projets et workflows visuels",
     "description_en": "Project management and visual workflows.",
     "verdict_fr": {

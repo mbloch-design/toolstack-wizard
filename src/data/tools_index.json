@@ -3897,7 +3897,7 @@
     ],
     "alternatives": [
       "clickup",
-      "monday",
+      "monday-com",
       "trello",
       "notion"
     ],
@@ -9179,7 +9179,7 @@
     ],
     "alternatives": [
       "asana",
-      "monday",
+      "monday-com",
       "trello"
     ],
     "freeAlternative": "notion",
@@ -17735,7 +17735,15 @@
       "alix",
       "marc"
     ],
-    "substitutable": false
+    "substitutable": false,
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "github-actions",
@@ -20192,6 +20200,9 @@
       "sofia",
       "theo",
       "alix"
+    ],
+    "alternatives": [
+      "synthesia"
     ]
   },
   {
@@ -22299,7 +22310,15 @@
       "typeform",
       "tally",
       "fillout"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "jquery",
@@ -24841,7 +24860,15 @@
       "jira",
       "notion",
       "asana"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "link-in-bio",
@@ -28985,6 +29012,14 @@
     "categoryId": "project-management",
     "shortDescription": "Gestion de projets et workflows visuels",
     "shortDescriptionEn": "Project management and visual workflows.",
+    "pricing": {
+      "free": "Gratuit jusqu'à 2 sièges",
+      "paid": "Basic 9 $ · Standard 12 $ · Pro 19 $ par siège et par mois (annuel, 3 sièges au minimum)"
+    },
+    "pricingEn": {
+      "free": "Free up to 2 seats",
+      "paid": "Basic $9 · Standard $12 · Pro $19 per seat per month (yearly, 3-seat minimum)"
+    },
     "defaultMonthlyPrice": 9,
     "websiteUrl": "https://monday.com",
     "ogImageUrl": "https://s3.amazonaws.com/general-assets/monday-1200x628.png",
@@ -29002,50 +29037,20 @@
       "Équipes marketing",
       "Chefs de projet"
     ],
-    "prescription_quality": "silence"
-  },
-  {
-    "id": "monday",
-    "slug": "monday",
-    "name": "monday.com",
-    "categoryId": "project-management",
-    "shortDescription": "Plateforme de gestion de projets et CRM visuelle pour équipes de toutes tailles.",
-    "shortDescriptionEn": "Visual project management and CRM platform for teams of all sizes.",
-    "pricing": {
-      "free": "Gratuit jusqu'à 2 sièges",
-      "paid": "Basic 9$/siège/mois · Standard 12$ · Pro 19$ (annuel, min 3 sièges)"
-    },
-    "pricingEn": {
-      "free": "Free up to 2 seats",
-      "paid": "Basic $9/seat/month · Standard $12 · Pro $19 (annual, min 3 seats)"
-    },
-    "defaultMonthlyPrice": 8.28,
-    "compareMonthlyPrice": 8.28,
-    "websiteUrl": "https://monday.com",
-    "ogImageUrl": "https://s3.amazonaws.com/general-assets/monday-1200x628.png",
-    "substitution_cluster_v2": "project-management-general",
-    "functional_needs": [
-      "collaboration",
-      "crm",
-      "project-management",
-      "task-management"
-    ],
-    "verticals": [
-      "manager-dsi",
-      "fondateur-saas",
-      "consultant-b2b"
-    ],
-    "relevantFor": [
-      "consultant",
-      "ops",
-      "other"
-    ],
-    "prescription_quality": "question",
+    "prescription_quality": "silence",
     "alternatives": [
       "notion",
       "clickup",
       "asana"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "mongodb-atlas",
@@ -32990,7 +32995,15 @@
       "Prestataires de services",
       "Entreprises B2C internationales"
     ],
-    "prescription_quality": "silence"
+    "prescription_quality": "silence",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "pennylane",
@@ -35947,7 +35960,7 @@
     ],
     "alternatives": [
       "asana",
-      "monday",
+      "monday-com",
       "basecamp"
     ],
     "freeAlternative": "Trello"
@@ -39734,7 +39747,8 @@
     ],
     "alternatives": [
       "pika-labs",
-      "kling"
+      "kling",
+      "synthesia"
     ]
   },
   {
@@ -52237,7 +52251,15 @@
     "alternatives": [
       "google-meet",
       "microsoft-teams"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "zoom-ai-companion",
@@ -63140,6 +63162,123 @@
       "whimsical",
       "piktochart",
       "canva"
+    ]
+  },
+  {
+    "id": "synthesia",
+    "slug": "synthesia",
+    "name": "Synthesia",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 3,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "categoryId": "ai-general",
+    "shortDescription": "Tu écris un texte, un présentateur virtuel le dit face caméra, dans plus de 140 langues.",
+    "shortDescriptionEn": "You write a script and a virtual presenter says it to camera, in more than 140 languages.",
+    "pricing": {
+      "free": "Version gratuite : 500 crédits par mois, 9 avatars, avec le logo Synthesia.",
+      "paid": "Starter : 14 $/mois ; Pro : 59 $/mois ; Team : 79 $/mois par personne. Facturé à l'année."
+    },
+    "pricingEn": {
+      "free": "Free version: 500 credits per month, 9 avatars, with the Synthesia logo.",
+      "paid": "Starter: $14/month; Pro: $59/month; Team: $79/month per person. Billed yearly."
+    },
+    "defaultMonthlyPrice": 12.03,
+    "compareMonthlyPrice": 12.03,
+    "nativePrices": [
+      {
+        "amount": 14,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
+    "websiteUrl": "https://www.synthesia.io/",
+    "ogImageUrl": "https://cdn.prod.website-files.com/65e89895c5a4b8d764c0d710/6a69f92081e7150b43394a9f_OG-Image-EN.jpg",
+    "logo": "https://cdn.prod.website-files.com/65e89895c5a4b8d764c0d710/6618fd69d436784c0bba5e9e_webclip.png",
+    "tool_type": "ia",
+    "substitution_cluster_v2": "ai-avatar-video",
+    "functional_needs": [
+      "video-generation",
+      "video-editing",
+      "ai-assistant"
+    ],
+    "verticals": [
+      "createur-contenu",
+      "consultant-b2b"
+    ],
+    "relevantFor": [
+      "Formateurs et créateurs de cours",
+      "Freelances qui livrent des modes d'emploi",
+      "Petites équipes avec des clients dans plusieurs pays"
+    ],
+    "prescription_quality": "question",
+    "alternatives": [
+      "heygen",
+      "runway"
+    ]
+  },
+  {
+    "id": "manus",
+    "slug": "manus",
+    "name": "Manus",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 5,
+      "reversibilite": 3,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26"
+    },
+    "categoryId": "ai-general",
+    "shortDescription": "Tu donnes un objectif, Manus cherche, écrit, fabrique un site ou des slides et rend un résultat.",
+    "shortDescriptionEn": "You give it a goal, and Manus researches, writes, builds a site or slides and hands back a result.",
+    "pricing": {
+      "free": "Version gratuite : 300 crédits par jour et 3 tâches à la fois.",
+      "paid": "Pro : 20 $/mois ; Max : 200 $/mois."
+    },
+    "pricingEn": {
+      "free": "Free version: 300 credits per day and 3 tasks at once.",
+      "paid": "Pro: $20/month; Max: $200/month."
+    },
+    "defaultMonthlyPrice": 17.18,
+    "compareMonthlyPrice": 17.18,
+    "nativePrices": [
+      {
+        "amount": 20,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
+    "websiteUrl": "https://manus.im/",
+    "ogImageUrl": "https://files.manuscdn.com/webapp/media/ogBanner.png",
+    "logo": "https://manus.im/favicon.ico",
+    "tool_type": "ia",
+    "substitution_cluster_v2": "ai-agent",
+    "functional_needs": [
+      "ai-assistant",
+      "research",
+      "automation"
+    ],
+    "verticals": [
+      "consultant-b2b",
+      "fondateur-saas"
+    ],
+    "relevantFor": [
+      "Consultants qui font des recherches longues",
+      "Fondateurs seuls",
+      "Freelances qui préparent des dossiers"
+    ],
+    "prescription_quality": "question",
+    "alternatives": [
+      "chatgpt",
+      "claude",
+      "perplexity"
     ]
   }
 ]

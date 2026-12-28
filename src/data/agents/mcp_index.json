@@ -1135,6 +1135,82 @@
     "verified_on": "2026-12-26"
   },
   {
+    "slug": "github-mcp",
+    "name": "GitHub MCP",
+    "publisher": "GitHub",
+    "host_tool": "github",
+    "host_name": "GitHub",
+    "category": "project-management",
+    "summary": {
+      "fr": "Le serveur officiel de GitHub laisse ton assistant lire du code, ouvrir des tickets et préparer des pull requests. Toutes les offres y ont droit. Il vise surtout les éditeurs de code et Claude Code.",
+      "en": "GitHub's official server lets your assistant read code, open issues and prepare pull requests. Every plan can use it. It is mainly aimed at code editors and Claude Code."
+    },
+    "card": {
+      "fr": "Ton projet GitHub, expliqué en clair.",
+      "en": "Your GitHub project, in plain words."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth",
+      "key"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "all",
+    "kinds": [
+      "read",
+      "write"
+    ],
+    "capability_kinds": [
+      "read",
+      "write"
+    ],
+    "one_click": [
+      "claude",
+      "copilot"
+    ],
+    "clients": [
+      "claude-code",
+      "vscode",
+      "cursor",
+      "Codex",
+      "Windsurf",
+      "Zed",
+      "JetBrains",
+      "Xcode"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "plugin"
+      },
+      {
+        "assistant": "copilot",
+        "how": "plugin"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "scoped_keys",
+      "admin_controls"
+    ],
+    "for": {
+      "fr": "Tu codes un peu, ou tu suis le travail d'un développeur.",
+      "en": "You code a little, or you follow a developer's work."
+    },
+    "not_for": {
+      "fr": "Tu n'utilises ni éditeur de code ni terminal.",
+      "en": "You use neither a code editor nor a terminal."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 9,
+    "verified_on": "2026-12-26"
+  },
+  {
     "slug": "google-analytics-mcp",
     "name": "Google Analytics MCP server",
     "publisher": "Google",
@@ -1319,6 +1395,153 @@
     "skills": 2,
     "in_stacks": 16,
     "verified_on": "2026-11-16"
+  },
+  {
+    "slug": "jotform-mcp",
+    "name": "Jotform MCP",
+    "publisher": "Jotform",
+    "host_tool": "jotform",
+    "host_name": "Jotform",
+    "category": "nocode-web",
+    "summary": {
+      "fr": "Le serveur officiel de Jotform laisse ton assistant créer un formulaire, le modifier et lire les réponses. Il marche avec toutes les offres, même gratuite. Les réponses de tes clients passent alors par ton assistant.",
+      "en": "Jotform's official server lets your assistant create a form, edit it and read the responses. It works with every plan, even the free one. Your clients' answers then go through your assistant."
+    },
+    "card": {
+      "fr": "Un formulaire décrit, un formulaire prêt.",
+      "en": "Describe a form, get a form."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "all",
+    "kinds": [
+      "read",
+      "write"
+    ],
+    "capability_kinds": [
+      "read",
+      "write"
+    ],
+    "one_click": [
+      "claude",
+      "chatgpt"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "cursor",
+      "Manus"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "plugin"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "admin_controls"
+    ],
+    "for": {
+      "fr": "Tu refais souvent des formulaires de brief, d'avis ou d'inscription.",
+      "en": "You often rebuild brief, feedback or sign-up forms."
+    },
+    "not_for": {
+      "fr": "Ton formulaire recueille des données de santé sans cadre prévu.",
+      "en": "Your form collects health data without the right safeguards."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 0,
+    "verified_on": "2026-12-26"
+  },
+  {
+    "slug": "linear-mcp",
+    "name": "Linear MCP",
+    "publisher": "Linear",
+    "host_tool": "linear",
+    "host_name": "Linear",
+    "category": "project-management",
+    "summary": {
+      "fr": "Le serveur officiel de Linear laisse ton assistant chercher, créer et modifier des tickets, des projets et des commentaires. Tu peux choisir un accès en lecture seule. Tu peux aussi le limiter à certaines équipes.",
+      "en": "Linear's official server lets your assistant find, create and update issues, projects and comments. You can choose read-only access. You can also limit it to certain teams."
+    },
+    "card": {
+      "fr": "Tes tickets Linear, triés en discutant.",
+      "en": "Your Linear issues, sorted by chatting."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth",
+      "key"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "unknown",
+    "kinds": [
+      "read",
+      "write"
+    ],
+    "capability_kinds": [
+      "read",
+      "write"
+    ],
+    "one_click": [
+      "claude",
+      "chatgpt"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "claude-code",
+      "Codex",
+      "cursor",
+      "vscode",
+      "Windsurf",
+      "Zed",
+      "v0"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "plugin"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [
+      "scoped_keys",
+      "admin_controls"
+    ],
+    "for": {
+      "fr": "Tu suis des projets de site ou d'application dans Linear.",
+      "en": "You track website or app projects in Linear."
+    },
+    "not_for": {
+      "fr": "Tu gères trois tâches par semaine : une liste simple suffit.",
+      "en": "You handle three tasks a week: a simple list is enough."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 4,
+    "verified_on": "2026-12-26"
   },
   {
     "slug": "mailchimp-mcp",
@@ -1767,6 +1990,86 @@
     "verified_on": "2026-11-16"
   },
   {
+    "slug": "monday-mcp",
+    "name": "monday MCP",
+    "publisher": "monday.com",
+    "host_tool": "monday-com",
+    "host_name": "monday.com",
+    "category": "project-management",
+    "summary": {
+      "fr": "Le serveur officiel de monday.com laisse ton assistant lire tes tableaux, créer des éléments et changer un statut. Toutes les offres y ont droit. Un administrateur doit d'abord installer l'application monday MCP.",
+      "en": "monday.com's official server lets your assistant read your boards, create items and change a status. Every plan can use it. An administrator must first install the monday MCP app."
+    },
+    "card": {
+      "fr": "Tes tableaux monday, à jour sans cliquer.",
+      "en": "Your monday boards, updated without clicks."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "all",
+    "kinds": [
+      "read",
+      "write",
+      "delete"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "delete"
+    ],
+    "one_click": [
+      "claude",
+      "chatgpt",
+      "copilot"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "cursor",
+      "Microsoft Copilot",
+      "Gemini CLI",
+      "Mistral Vibe"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "plugin"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      },
+      {
+        "assistant": "copilot",
+        "how": "connector"
+      }
+    ],
+    "safeguards": [
+      "admin_controls",
+      "scoped_keys"
+    ],
+    "for": {
+      "fr": "Ton client ou ton équipe travaille dans monday.com, et toi aussi.",
+      "en": "Your client or your team works in monday.com, and so do you."
+    },
+    "not_for": {
+      "fr": "Tu travailles seul avec une petite liste de tâches.",
+      "en": "You work alone with a short task list."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 7,
+    "verified_on": "2026-12-26"
+  },
+  {
     "slug": "n8n-mcp",
     "name": "n8n MCP",
     "publisher": "n8n",
@@ -1934,6 +2237,73 @@
     "skills": 2,
     "in_stacks": 89,
     "verified_on": "2026-11-16"
+  },
+  {
+    "slug": "paypal-mcp",
+    "name": "PayPal MCP",
+    "publisher": "PayPal",
+    "host_tool": "paypal",
+    "host_name": "PayPal",
+    "category": "finance",
+    "summary": {
+      "fr": "Le serveur officiel de PayPal laisse ton assistant créer une facture, l'envoyer et relancer un client. Il lit aussi tes transactions et tes litiges. Il peut rembourser : garde la validation pour toi.",
+      "en": "PayPal's official server lets your assistant create an invoice, send it and chase a client. It also reads your transactions and disputes. It can issue refunds: keep the approval for yourself."
+    },
+    "card": {
+      "fr": "Tes factures PayPal, écrites en une phrase.",
+      "en": "Your PayPal invoices, written in a sentence."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth",
+      "key"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "unknown",
+    "kinds": [
+      "read",
+      "write",
+      "send",
+      "pay"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "send",
+      "pay"
+    ],
+    "one_click": [
+      "claude"
+    ],
+    "clients": [
+      "claude",
+      "cursor",
+      "Cline"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "other",
+        "how": "url"
+      }
+    ],
+    "safeguards": [],
+    "for": {
+      "fr": "Tes clients te paient par PayPal, souvent depuis l'étranger.",
+      "en": "Your clients pay you through PayPal, often from abroad."
+    },
+    "not_for": {
+      "fr": "Tu cherches une comptabilité complète : PayPal ne la fait pas.",
+      "en": "You want full bookkeeping: PayPal does not do it."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 0,
+    "verified_on": "2026-12-26"
   },
   {
     "slug": "pennylane-mcp",
@@ -3265,5 +3635,81 @@
     "skills": 2,
     "in_stacks": 11,
     "verified_on": "2026-11-16"
+  },
+  {
+    "slug": "zoom-mcp",
+    "name": "Zoom MCP",
+    "publisher": "Zoom",
+    "host_tool": "zoom",
+    "host_name": "Zoom",
+    "category": "communication",
+    "summary": {
+      "fr": "Le serveur officiel de Zoom laisse ton assistant retrouver une réunion, son résumé et sa transcription. Il peut aussi créer ou annuler une réunion. Il faut une offre Zoom payante et le résumé activé.",
+      "en": "Zoom's official server lets your assistant find a meeting, its summary and its transcript. It can also create or cancel a meeting. You need a paid Zoom plan with meeting summaries turned on."
+    },
+    "card": {
+      "fr": "Ce qui s'est dit, retrouvé en une question.",
+      "en": "What was said, found with one question."
+    },
+    "transport": "remote",
+    "auth": [
+      "oauth"
+    ],
+    "access": "read_write",
+    "access_checked": false,
+    "plan": "paid",
+    "kinds": [
+      "read",
+      "write",
+      "delete"
+    ],
+    "capability_kinds": [
+      "read",
+      "write",
+      "delete"
+    ],
+    "one_click": [
+      "claude",
+      "chatgpt",
+      "copilot"
+    ],
+    "clients": [
+      "claude",
+      "chatgpt",
+      "claude-code",
+      "Codex",
+      "slack",
+      "Microsoft Copilot"
+    ],
+    "setup": [
+      {
+        "assistant": "claude",
+        "how": "connector"
+      },
+      {
+        "assistant": "chatgpt",
+        "how": "plugin"
+      },
+      {
+        "assistant": "copilot",
+        "how": "connector"
+      }
+    ],
+    "safeguards": [
+      "human_confirmation",
+      "admin_controls"
+    ],
+    "for": {
+      "fr": "Tu enchaînes les appels Zoom et tu perds des décisions en route.",
+      "en": "You have back-to-back Zoom calls and lose decisions along the way."
+    },
+    "not_for": {
+      "fr": "Tu utilises Zoom gratuit : la connexion demande une licence payante.",
+      "en": "You use free Zoom: connecting requires a paid licence."
+    },
+    "tools": 0,
+    "skills": 0,
+    "in_stacks": 3,
+    "verified_on": "2026-12-26"
   }
 ]

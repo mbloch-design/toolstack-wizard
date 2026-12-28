@@ -237,9 +237,19 @@
     ]
   },
   "invoicing-ai-assistant": {
-    "count": 6,
+    "count": 8,
     "checkedOn": "2026-12-26",
     "tools": [
+      {
+        "slug": "stripe",
+        "name": "Stripe",
+        "websiteUrl": "https://stripe.com"
+      },
+      {
+        "slug": "paypal",
+        "name": "PayPal",
+        "websiteUrl": "https://paypal.com"
+      },
       {
         "slug": "pennylane",
         "name": "Pennylane",
@@ -249,16 +259,6 @@
         "slug": "qonto",
         "name": "Qonto",
         "websiteUrl": "https://qonto.com/fr"
-      },
-      {
-        "slug": "abby",
-        "name": "Abby",
-        "websiteUrl": "https://abby.fr/"
-      },
-      {
-        "slug": "shine",
-        "name": "Shine",
-        "websiteUrl": "https://www.shine.fr"
       }
     ]
   },

@@ -6680,6 +6680,139 @@
     "researchedOn": "2026-09-25",
     "demand": 96
   },
+  "stripe": {
+    "id": "stripe",
+    "slug": "stripe",
+    "name": "Stripe",
+    "logo": null,
+    "websiteUrl": "https://stripe.com",
+    "tagline": null,
+    "shortDescription": "Stripe encaisse les paiements en ligne : carte, prélèvement, abonnements, ou simple lien de paiement à envoyer à un client.",
+    "shortDescriptionEn": "Stripe takes online payments: cards, direct debit, subscriptions, or a simple payment link to send to a client.",
+    "pricing": {
+      "free": "Pas d'abonnement",
+      "paid": "Commission par transaction (1.5% + 0.25€ en UE)"
+    },
+    "pricingEn": {
+      "free": "No subscription",
+      "paid": "Transaction fee (1.5% + 0.25€ in EU)"
+    },
+    "defaultMonthlyPrice": 0,
+    "pricing_v5": {
+      "verified_on": "2026-03-13",
+      "compare_plan_name": "Standard processing",
+      "usage_sensitive": false,
+      "plans": []
+    },
+    "toolTrimRating": null,
+    "verdict": {
+      "keepIf": [
+        "Tu as une app/site web et besoin paiement intégré.",
+        "Tu cherches API robuste et flexible."
+      ],
+      "avoidIf": [
+        "Tu veux les frais absolument les plus bas (Razorpay moins cher).",
+        "Tu es sur Shopify (Shopify Payments plus simple)."
+      ],
+      "threshold": "Stripe convient à la plupart des développeurs/apps ; pour ecommerce Shopify, utiliser Shopify Payments. Pour très volume, négocier tarifs.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You have a web/mobile app needing payment integration.",
+        "You want robust, flexible API."
+      ],
+      "avoidIf": [
+        "You want absolutely lowest fees (Razorpay cheaper).",
+        "You're on Shopify (Shopify Payments simpler)."
+      ],
+      "threshold": "Stripe suits most developers/apps; for Shopify ecommerce, use Shopify Payments. For very high volume, negotiate rates.",
+      "billingTraps": []
+    },
+    "pros": [
+      "API la plus flexible et robuste du marché.",
+      "Support 135+ pays et 135+ devises."
+    ],
+    "prosEn": [
+      "Most flexible and robust API on market.",
+      "Support 135+ countries and 135+ currencies."
+    ],
+    "cons": [
+      "Frais légèrement plus hauts que alternatives (Razorpay, Adyen).",
+      "Cartes internationales : frais supplémentaires."
+    ],
+    "consEn": [
+      "Fees slightly higher than alternatives (Razorpay, Adyen).",
+      "International cards: additional fees."
+    ],
+    "researchedOn": null,
+    "demand": 218,
+    "mcp": "stripe-mcp"
+  },
+  "paypal": {
+    "id": "paypal",
+    "slug": "paypal",
+    "name": "PayPal",
+    "logo": null,
+    "websiteUrl": "https://paypal.com",
+    "tagline": null,
+    "shortDescription": "Paiements en ligne et transferts",
+    "shortDescriptionEn": "Online payments and transfers.",
+    "pricing": {
+      "free": "Compte personnel gratuit",
+      "paid": "Encaissement pro : 2,99% + 0,49$ par transaction domestique (+ 1,5% pour les paiements internationaux)"
+    },
+    "pricingEn": {
+      "free": "Free personal account",
+      "paid": "Business receiving: 2.99% + $0.49 per domestic transaction (+1.5% for international payments)"
+    },
+    "defaultMonthlyPrice": 0,
+    "pricing_v5": null,
+    "toolTrimRating": null,
+    "verdict": {
+      "keepIf": [
+        "Tu vends en ligne ou en personne et cherches une solution de paiement établie.",
+        "Tu as une clientèle internationale ou multi-devises."
+      ],
+      "avoidIf": [
+        "Les frais de transaction te semblent élevés (comparer avec Stripe, Razorpay).",
+        "Tu as un volume très élevé et peux négocier des tarifs customs."
+      ],
+      "threshold": "PayPal convient à la plupart des vendeurs en ligne ; pour un volume très élevé ou des besoins spécialisés, négocier des tarifs customs ou explorer Stripe peut réduire les frais.",
+      "billingTraps": []
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You sell online or in-person and need an established payment solution.",
+        "You have international customers or multi-currency needs."
+      ],
+      "avoidIf": [
+        "Transaction fees feel too high (compare with Stripe, Razorpay).",
+        "You have very high volume and can negotiate custom rates."
+      ],
+      "threshold": "PayPal suits most online sellers; for very high volume or specialized needs, negotiating custom rates or exploring Stripe may reduce fees.",
+      "billingTraps": []
+    },
+    "pros": [
+      "Reconnu mondialement, accepté par les clients partout.",
+      "Protection intégrée vendeur/acheteur."
+    ],
+    "prosEn": [
+      "Globally recognized and accepted everywhere.",
+      "Built-in buyer and seller protection."
+    ],
+    "cons": [
+      "Frais de transaction parmi les plus élevés du marché.",
+      "Frais de litige et de contrepassation élevés."
+    ],
+    "consEn": [
+      "Transaction fees among the highest on the market.",
+      "High dispute and chargeback fees."
+    ],
+    "researchedOn": null,
+    "demand": 0,
+    "mcp": "paypal-mcp"
+  },
   "pennylane": {
     "id": "pennylane",
     "slug": "pennylane",

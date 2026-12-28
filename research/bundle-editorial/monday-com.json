@@ -3,26 +3,116 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "Page tarifaire officielle monday.com", "url": "https://monday.com/pricing" }
+    {
+      "label": "Page tarifaire officielle monday.com",
+      "url": "https://monday.com/pricing"
+    }
   ],
   "facts": {
     "what": "Plateforme visuelle de work management : tableaux personnalisables, automatisations, vues multiples (Gantt, calendrier, timeline) pour coordonner projets et process d'équipe.",
     "what_en": "Visual work management platform: customisable boards, automations and multiple views (Gantt, calendar, timeline) to coordinate team projects and processes.",
     "pricing_model": "Palier gratuit puis abonnements par siège (mensuel/annuel), minimum 3 sièges sur les plans payants.",
-    "free_tier": { "exists": true, "detail": "Plan gratuit (petites équipes) ; les plans payants imposent un minimum de 3 sièges." },
+    "free_tier": {
+      "exists": true,
+      "detail": "Plan gratuit (petites équipes) ; les plans payants imposent un minimum de 3 sièges."
+    },
     "plans": [
-      { "name": "Free", "price": "0 $ (jusqu'à 2 sièges)" },
-      { "name": "Basic", "price": "9 $/siège/mois (annuel), min. 3 sièges" },
-      { "name": "Standard", "price": "12 $/siège/mois (annuel) — automatisations, Gantt" },
-      { "name": "Pro", "price": "19 $/siège/mois (annuel) — automatisation avancée, time tracking" },
-      { "name": "Enterprise", "price": "sur devis" }
+      {
+        "name": "Free",
+        "price": "0 $ (jusqu'à 2 sièges)"
+      },
+      {
+        "name": "Basic",
+        "price": "9 $/siège/mois (annuel), min. 3 sièges"
+      },
+      {
+        "name": "Standard",
+        "price": "12 $/siège/mois (annuel) — automatisations, Gantt"
+      },
+      {
+        "name": "Pro",
+        "price": "19 $/siège/mois (annuel) — automatisation avancée, time tracking"
+      },
+      {
+        "name": "Enterprise",
+        "price": "sur devis"
+      }
     ],
     "key_features": [
       "Tableaux visuels personnalisables",
       "Automatisations et intégrations",
       "Vues Gantt, calendrier, timeline",
       "Time tracking et tableaux de bord (paliers élevés)"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "monday.com — page du serveur MCP",
+          "url": "https://monday.com/w/mcp"
+        },
+        {
+          "label": "monday.com — dépôt GitHub du serveur",
+          "url": "https://github.com/mondaycom/mcp"
+        },
+        {
+          "label": "Claude — connecteur monday.com",
+          "url": "https://claude.com/marketplace/plugins/monday"
+        }
+      ],
+      "servers": [
+        {
+          "name": "monday MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docs_url": "https://monday.com/w/mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les tableaux, les éléments, les commentaires et les membres",
+          "en": "Read boards, items, updates and members"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer un tableau ou un élément ; changer un statut, une date, un responsable",
+          "en": "Create a board or an item; change a status, a date, an owner"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer un élément ou une colonne, sans retour possible selon l'éditeur",
+          "en": "Delete an item or a column, permanently according to the publisher"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        },
+        {
+          "assistant": "copilot",
+          "how": "connector"
+        }
+      ],
+      "safeguards": [
+        "admin_controls",
+        "scoped_keys"
+      ]
+    }
   },
   "fr": {
     "verdict": {
@@ -54,7 +144,11 @@
       "Automatiser des workflows récurrents.",
       "Suivre l'avancement via tableaux de bord."
     ],
-    "relevant_for": ["Petites et moyennes équipes", "Équipes marketing", "Chefs de projet"]
+    "relevant_for": [
+      "Petites et moyennes équipes",
+      "Équipes marketing",
+      "Chefs de projet"
+    ]
   },
   "en": {
     "verdict": {

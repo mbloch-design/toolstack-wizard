@@ -1,0 +1,336 @@
+{
+  "slug": "paypal-mcp",
+  "name": "PayPal MCP",
+  "publisher": "PayPal",
+  "official": true,
+  "host_tool": "paypal",
+  "category": "finance",
+  "summary": {
+    "fr": "Le serveur officiel de PayPal laisse ton assistant créer une facture, l'envoyer et relancer un client. Il lit aussi tes transactions et tes litiges. Il peut rembourser : garde la validation pour toi.",
+    "en": "PayPal's official server lets your assistant create an invoice, send it and chase a client. It also reads your transactions and disputes. It can issue refunds: keep the approval for yourself."
+  },
+  "card": {
+    "fr": "Tes factures PayPal, écrites en une phrase.",
+    "en": "Your PayPal invoices, written in a sentence."
+  },
+  "meta_description": {
+    "fr": "PayPal dans Claude : créer une facture, relancer un client, retrouver un paiement. Ce que l'assistant peut rembourser, et l'espace de test à utiliser.",
+    "en": "PayPal in Claude: create an invoice, chase a client, find a payment. What the assistant is able to refund, and the test space to use before going live."
+  },
+  "examples": [
+    {
+      "fr": "Quelles factures attendent un paiement ?",
+      "en": "Which invoices are waiting for payment?"
+    },
+    {
+      "fr": "Prépare une facture pour Studio Martin.",
+      "en": "Prepare an invoice for Studio Martin."
+    },
+    {
+      "fr": "Ai-je un litige ouvert ?",
+      "en": "Do I have an open dispute?"
+    }
+  ],
+  "for": {
+    "fr": "Tes clients te paient par PayPal, souvent depuis l'étranger.",
+    "en": "Your clients pay you through PayPal, often from abroad."
+  },
+  "not_for": {
+    "fr": "Tu cherches une comptabilité complète : PayPal ne la fait pas.",
+    "en": "You want full bookkeeping: PayPal does not do it."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Ton compte, ton accord",
+        "en": "Your account, your consent"
+      },
+      "icon": "account",
+      "fr": "PayPal ouvre sa page de connexion et te demande d'autoriser l'assistant.",
+      "en": "PayPal opens its login page and asks you to authorise the assistant."
+    },
+    {
+      "title": {
+        "fr": "De vrais mouvements d'argent",
+        "en": "Real money moves"
+      },
+      "icon": "confirm",
+      "fr": "La liste des outils comprend le remboursement et l'acceptation d'un litige. Règle-les sur « demander ».",
+      "en": "The tool list includes refunds and accepting a dispute claim. Set them to “ask”."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "La page de PayPal ne cite pas d'offre particulière pour se connecter.",
+      "en": "PayPal's page names no particular plan for connecting."
+    },
+    "advanced": {
+      "fr": "Le serveur s'adresse aux comptes qui encaissent des paiements.",
+      "en": "The server is meant for accounts that take payments."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Liste mes factures du mois dernier.",
+        "en": "List last month's invoices."
+      },
+      {
+        "fr": "Montre mes dernières transactions.",
+        "en": "Show my latest transactions."
+      },
+      {
+        "fr": "Quels litiges sont encore ouverts ?",
+        "en": "Which disputes are still open?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Prépare une facture de test à mon nom, sans l'envoyer.",
+        "en": "Prepare a test invoice in my name, without sending it."
+      },
+      "check": {
+        "fr": "Elle reste en brouillon dans PayPal. Supprime-la là-bas ensuite.",
+        "en": "It stays as a draft in PayPal. Delete it there afterwards."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "La connexion échoue ? Ferme ton assistant, rouvre-le, puis reconnecte PayPal.",
+      "en": "The connection fails? Close your assistant, open it again, then reconnect PayPal."
+    },
+    {
+      "fr": "Rien ne s'affiche ? Vérifie que tu n'es pas connecté à l'espace de test : il ne contient pas tes vrais paiements.",
+      "en": "Nothing shows up? Check you are not connected to the test space: it does not hold your real payments."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.paypal.com/http. L'espace de test a la sienne : https://mcp.sandbox.paypal.com/http.",
+      "en": "Server address: https://mcp.paypal.com/http. The test space has its own: https://mcp.sandbox.paypal.com/http."
+    },
+    {
+      "fr": "Une version à installer sur l'ordinateur existe aussi. Elle demande un jeton d'accès.",
+      "en": "A version to install on your computer also exists. It needs an access token."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth",
+    "key"
+  ],
+  "access": "read_write",
+  "plan": "unknown",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire les factures, les transactions, les litiges et les commandes",
+      "en": "Read invoices, transactions, disputes and orders"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer une facture, un produit ou un abonnement ; annuler une facture envoyée",
+      "en": "Create an invoice, a product or a subscription; cancel a sent invoice"
+    },
+    {
+      "kind": "send",
+      "fr": "Envoyer une facture ou une relance au client",
+      "en": "Send an invoice or a reminder to the client"
+    },
+    {
+      "kind": "pay",
+      "fr": "Rembourser un paiement ou accepter un litige",
+      "en": "Refund a payment or accept a dispute claim"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "voir les factures en attente",
+        "en": "see pending invoices"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "préparer une facture",
+        "en": "prepare an invoice"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "relancer un client",
+        "en": "chase a client"
+      }
+    },
+    {
+      "kind": "pay",
+      "examples": {
+        "fr": "rembourser une commande",
+        "en": "refund an order"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "connector"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre l'annuaire des connecteurs, cherche PayPal, puis connecte ton compte.",
+        "en": "In Claude, open the connector directory, search for PayPal, then connect your account."
+      }
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.paypal.com/http"
+    }
+  ],
+  "clients": [
+    "claude",
+    "cursor",
+    "Cline"
+  ],
+  "docs_url": "https://developer.paypal.com/ai-tools/mcp-server",
+  "sources": [
+    {
+      "label": "PayPal — guide du serveur MCP",
+      "url": "https://developer.paypal.com/ai-tools/mcp-server"
+    },
+    {
+      "label": "Claude — connecteur PayPal",
+      "url": "https://claude.com/marketplace/plugins/paypal-connector"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Tu factures déjà avec PayPal ? Branche-le pour préparer et relancer. Les remboursements, fais-les toi-même.",
+      "en": "Do you already invoice with PayPal? Plug it in to prepare and chase. Refunds, do them yourself.",
+      "source": "https://claude.com/marketplace/plugins/paypal-connector"
+    },
+    "intro": {
+      "fr": "« Je t'ai payé, non ? » Tu ouvres PayPal, tu cherches, tu doutes. Ici, tu poses la question et la réponse arrive avec la date. Le connecteur, c'est le lien entre ton assistant et PayPal. Il ne rougit pas au moment de relancer.",
+      "en": "“I paid you, didn't I?” You open PayPal, you search, you wonder. Here, you ask and the answer comes with the date. The connector is the link between your assistant and PayPal. It never blushes when it is time to chase."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Le client à l'étranger",
+          "en": "The client abroad"
+        },
+        "ask": {
+          "fr": "Prépare une facture en dollars pour le logo de Studio Martin. Montre-la avant de l'envoyer.",
+          "en": "Prepare an invoice in dollars for Studio Martin's logo. Show it to me before sending."
+        },
+        "gain": {
+          "fr": "Une facture juste, relue avant de partir.",
+          "en": "A correct invoice, checked before it leaves."
+        },
+        "source": "https://developer.paypal.com/ai-tools/mcp-server",
+        "icon": "invoice"
+      },
+      {
+        "title": {
+          "fr": "La relance qui traîne",
+          "en": "The overdue reminder"
+        },
+        "ask": {
+          "fr": "Liste les factures en retard et propose un rappel poli pour chacune. N'envoie rien.",
+          "en": "List overdue invoices and suggest a polite reminder for each. Send nothing."
+        },
+        "gain": {
+          "fr": "Tu relances sans y passer l'après-midi.",
+          "en": "You chase payments without losing the afternoon."
+        },
+        "source": "https://claude.com/marketplace/plugins/paypal-connector",
+        "icon": "unpaid"
+      },
+      {
+        "title": {
+          "fr": "Le paiement introuvable",
+          "en": "The missing payment"
+        },
+        "ask": {
+          "fr": "Cherche un paiement de Studio Martin en décembre et donne sa date.",
+          "en": "Look for a payment from Studio Martin in December and give its date."
+        },
+        "gain": {
+          "fr": "La réponse avant la fin de l'appel.",
+          "en": "The answer before the call ends."
+        },
+        "source": "https://claude.com/marketplace/plugins/paypal-connector",
+        "icon": "search"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Commence dans l'espace de test",
+          "en": "Start in the test space"
+        },
+        "source": "https://developer.paypal.com/ai-tools/mcp-server",
+        "icon": "sandbox",
+        "fr": "PayPal fournit une adresse séparée, avec de faux paiements. Tu peux tout essayer sans toucher à ton argent.",
+        "en": "PayPal provides a separate address, with fake payments. You can try everything without touching your money."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Une facture partie avec une erreur ?",
+          "en": "An invoice sent with a mistake?"
+        },
+        "fr": "L'assistant peut créer et envoyer dans la même demande.",
+        "en": "The assistant can create and send in the same request.",
+        "workaround": {
+          "fr": "Demande d'abord un brouillon, vérifie le montant et la devise, puis envoie.",
+          "en": "Ask for a draft first, check the amount and the currency, then send."
+        },
+        "source": "https://claude.com/marketplace/plugins/paypal-connector",
+        "community": false,
+        "icon": "amount"
+      },
+      {
+        "title": {
+          "fr": "Un litige accepté trop vite ?",
+          "en": "A dispute accepted too fast?"
+        },
+        "fr": "Accepter une réclamation peut te coûter le paiement.",
+        "en": "Accepting a claim can cost you the payment.",
+        "workaround": {
+          "fr": "Lis les litiges avec l'assistant, mais réponds dans PayPal.",
+          "en": "Read disputes with the assistant, but answer them in PayPal."
+        },
+        "source": "https://claude.com/marketplace/plugins/paypal-connector",
+        "community": false,
+        "icon": "confirm"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PayPal — guide du serveur MCP",
+        "url": "https://developer.paypal.com/ai-tools/mcp-server"
+      },
+      {
+        "label": "Claude — connecteur PayPal",
+        "url": "https://claude.com/marketplace/plugins/paypal-connector"
+      }
+    ]
+  }
+}

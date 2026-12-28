@@ -1,0 +1,366 @@
+{
+  "id": "manus",
+  "slug": "manus",
+  "name": "Manus",
+  "category": "ai-general",
+  "shortDescription": "Tu donnes un objectif, Manus cherche, écrit, fabrique un site ou des slides et rend un résultat.",
+  "shortDescriptionEn": "You give it a goal, and Manus researches, writes, builds a site or slides and hands back a result.",
+  "description": "Manus est un agent IA : il ne se contente pas de répondre, il travaille par étapes sur un ordinateur en ligne. Tu peux lui demander une étude, une présentation ou un petit site. Il se branche à Gmail, Notion ou Slack. Chaque tâche utilise des crédits. Relis toujours le résultat avant de l'envoyer.",
+  "longDescription": "Un chatbot te donne une liste d'étapes. Manus essaie de les faire. Tu écris « compare ces dix concurrents dans un tableau », il ouvre des pages, prend des notes et rend un fichier. Tu peux suivre, l'arrêter ou le corriger.\n\nIl travaille sur un ordinateur en ligne, séparé du tien. Il peut y créer un document, des slides, un site ou un petit programme. Les tâches longues sont son terrain. Pour une simple question, ChatGPT ou Claude vont plus vite.\n\nLe point sensible, ce sont les crédits. Une demande floue le fait tourner en rond, et tu paies les tours. Donne le format attendu, le nombre d'exemples et la limite à ne pas dépasser. Regarde le premier résultat avant d'en demander dix.\n\nTu peux relier Manus à tes applications. Commence sans rien brancher, avec des informations publiques. Lis sa page de confidentialité avant de lui donner un fichier de client.",
+  "longDescriptionEn": "A chatbot gives you a list of steps. Manus tries to do them. You write “compare these ten competitors in a table”, and it opens pages, takes notes and hands back a file. You can follow along, stop it or correct it.\n\nIt works on an online computer, separate from yours. There it can create a document, slides, a website or a small program. Long tasks are its home ground. For a simple question, ChatGPT or Claude are faster.\n\nThe sensitive point is credits. A vague request sends it round in circles, and you pay for the laps. Give the format you expect, the number of examples and the limit not to cross. Look at the first result before asking for ten.\n\nYou can link Manus to your apps. Start with nothing connected, using public information. Read its privacy page before giving it a client's file.",
+  "pricing": {
+    "free": "Version gratuite : 300 crédits par jour et 3 tâches à la fois.",
+    "paid": "Pro : 20 $/mois ; Max : 200 $/mois."
+  },
+  "pricingEn": {
+    "free": "Free version: 300 credits per day and 3 tasks at once.",
+    "paid": "Pro: $20/month; Max: $200/month."
+  },
+  "defaultMonthlyPrice": 17.18,
+  "compareMonthlyPrice": 17.18,
+  "pricing_v5": {
+    "compare_price_monthly_eur": 17.18,
+    "compare_plan_name": "Pro",
+    "compare_plan_kind": "individual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://manus.im/pricing",
+    "source_domain": "manus.im",
+    "location_sensitive": false,
+    "usage_sensitive": true,
+    "cautions": [
+      "Prix au mois. La page annonce une réduction à l'année.",
+      "La page affiche des dollars. Le montant en euros est une estimation.",
+      "Une tâche longue consomme plus de crédits qu'une courte. Le nombre exact varie."
+    ],
+    "plans": [
+      {
+        "planKey": "free",
+        "detailsSourceUrl": "https://manus.im/pricing",
+        "pricingUnit": "account",
+        "isFree": true,
+        "isComparePlan": false,
+        "nativeAmount": 0,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Free",
+        "summary": "Pour essayer sur des tâches simples.",
+        "featureHighlights": [
+          "300 crédits par jour",
+          "3 tâches à la fois",
+          "Manus 2.0 Lite"
+        ]
+      },
+      {
+        "planKey": "pro",
+        "detailsSourceUrl": "https://manus.im/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 20,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Pro",
+        "summary": "Pour un usage régulier au travail.",
+        "featureHighlights": [
+          "4 000 crédits par mois",
+          "20 tâches à la fois",
+          "Manus 2.0 et 2.0 Max"
+        ]
+      },
+      {
+        "planKey": "max",
+        "detailsSourceUrl": "https://manus.im/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 200,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Max",
+        "summary": "Pour lui confier de gros volumes.",
+        "featureHighlights": [
+          "40 000 crédits par mois",
+          "Paiement à l'usage ensuite",
+          "Assistance prioritaire"
+        ]
+      }
+    ],
+    "cautionsEn": [
+      "Monthly price. The page announces a discount for paying yearly.",
+      "The page shows dollars. The euro amount is an estimate.",
+      "A long task uses more credits than a short one. The exact number varies."
+    ]
+  },
+  "pricing_v5En": {
+    "compare_price_monthly_eur": 17.18,
+    "compare_plan_name": "Pro",
+    "compare_plan_kind": "individual",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-26",
+    "official_source_url": "https://manus.im/pricing",
+    "source_domain": "manus.im",
+    "location_sensitive": false,
+    "usage_sensitive": true,
+    "cautions": [
+      "Monthly price. The page announces a discount for paying yearly.",
+      "The page shows dollars. The euro amount is an estimate.",
+      "A long task uses more credits than a short one. The exact number varies."
+    ],
+    "plans": [
+      {
+        "planKey": "free",
+        "detailsSourceUrl": "https://manus.im/pricing",
+        "pricingUnit": "account",
+        "isFree": true,
+        "isComparePlan": false,
+        "nativeAmount": 0,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Free",
+        "summary": "To try it on simple tasks.",
+        "featureHighlights": [
+          "300 credits per day",
+          "3 tasks at once",
+          "Manus 2.0 Lite"
+        ]
+      },
+      {
+        "planKey": "pro",
+        "detailsSourceUrl": "https://manus.im/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": true,
+        "nativeAmount": 20,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Pro",
+        "summary": "For regular use at work.",
+        "featureHighlights": [
+          "4,000 credits per month",
+          "20 tasks at once",
+          "Manus 2.0 and 2.0 Max"
+        ]
+      },
+      {
+        "planKey": "max",
+        "detailsSourceUrl": "https://manus.im/pricing",
+        "pricingUnit": "account",
+        "isFree": false,
+        "isComparePlan": false,
+        "nativeAmount": 200,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "taxInclusion": "unknown",
+        "observedMarket": "France",
+        "observedLocale": "en",
+        "observedOn": "2026-12-26",
+        "lastConfirmedOn": "2026-12-26",
+        "displayName": "Max",
+        "summary": "For handing it large volumes.",
+        "featureHighlights": [
+          "40,000 credits per month",
+          "Pay as you go afterwards",
+          "Priority support"
+        ]
+      }
+    ]
+  },
+  "websiteUrl": "https://manus.im/",
+  "affiliateLink": "",
+  "logo": "https://manus.im/favicon.ico",
+  "ogImageUrl": "https://files.manuscdn.com/webapp/media/ogBanner.png",
+  "pros": [
+    "Rend un fichier, un site ou des slides, pas juste un texte.",
+    "Tu peux suivre le travail et le corriger.",
+    "Se branche à Gmail, Notion, Slack et GitHub.",
+    "Les crédits achetés en plus n'expirent pas."
+  ],
+  "prosEn": [
+    "Hands back a file, a site or slides, not just text.",
+    "You can follow the work and correct it.",
+    "Connects to Gmail, Notion, Slack and GitHub.",
+    "Extra credits you buy do not expire."
+  ],
+  "cons": [
+    "Le coût d'une tâche varie selon sa difficulté.",
+    "Les crédits de l'offre repartent à zéro chaque mois.",
+    "Trop lourd pour une simple question.",
+    "Un résultat soigné peut contenir une erreur."
+  ],
+  "consEn": [
+    "A task's cost varies with its difficulty.",
+    "Plan credits reset every month.",
+    "Too heavy for a simple question.",
+    "A polished result can still contain an error."
+  ],
+  "useCases": [
+    "Comparer des concurrents dans un tableau.",
+    "Préparer une première version de présentation.",
+    "Créer une page de lancement à retravailler."
+  ],
+  "useCasesEn": [
+    "Compare competitors in a table.",
+    "Prepare a first version of a deck.",
+    "Build a launch page to refine."
+  ],
+  "relevantFor": [
+    "Consultants qui font des recherches longues",
+    "Fondateurs seuls",
+    "Freelances qui préparent des dossiers"
+  ],
+  "relevantForEn": [
+    "Consultants who do long research",
+    "Solo founders",
+    "Freelancers who prepare files for clients"
+  ],
+  "verdict": {
+    "keepIf": [
+      "Tu délègues des tâches en plusieurs étapes.",
+      "Tu sais décrire le résultat attendu."
+    ],
+    "avoidIf": [
+      "Tu poses surtout des questions courtes.",
+      "Tu manipules des données confidentielles."
+    ],
+    "threshold": "Confie-lui une vraie tâche avec les crédits gratuits. Passe à Pro si le résultat te fait gagner une demi-journée, relecture comprise."
+  },
+  "verdictEn": {
+    "keepIf": [
+      "You delegate tasks with several steps.",
+      "You can describe the result you expect."
+    ],
+    "avoidIf": [
+      "You mostly ask short questions.",
+      "You handle confidential data."
+    ],
+    "threshold": "Give it one real task with the free credits. Move to Pro if the result saves you half a day, review included."
+  },
+  "alternatives": [
+    "chatgpt",
+    "claude",
+    "perplexity"
+  ],
+  "soloRelevance": "medium",
+  "teamRelevance": "medium",
+  "tool_type": "ia",
+  "substitutable": true,
+  "verticals": [
+    "consultant-b2b",
+    "fondateur-saas"
+  ],
+  "functional_needs": [
+    "ai-assistant",
+    "research",
+    "automation"
+  ],
+  "prescription_quality": "question",
+  "prescription_output": null,
+  "prescription_block_reasons": [],
+  "prescription_context_questions": [
+    "primary_ai_tasks",
+    "daily_usage_intensity",
+    "team_requirement",
+    "privacy_requirement"
+  ],
+  "substitution_cluster_v2": "ai-agent",
+  "decision_policy_v3": {
+    "auto_cancel_allowed": false,
+    "auto_replace_allowed": false,
+    "auto_downgrade_allowed": true,
+    "requires_context_questions": true,
+    "never_auto_cancel_reason": null,
+    "default_decision_lane": "review_then_prescribe"
+  },
+  "toolTrimRating": {
+    "valeurAjoutee": 4,
+    "simplicite": 3,
+    "utilisation": 4,
+    "puissance": 5,
+    "reversibilite": 3,
+    "notedOn": "2026-12-26",
+    "lastActivityVerifiedOn": "2026-12-26",
+    "evidence": {
+      "valeurAjoutee": "Rend des fichiers, des slides et des sites, selon les crédits. Source : manus.im/pricing, 26 décembre 2026.",
+      "simplicite": "Une phrase suffit pour lancer, mais il faut cadrer pour éviter de gaspiller des crédits. Lecture des pages officielles, sans essai du produit. Source : manus.im/docs, 26 décembre 2026.",
+      "utilisation": "Web, ordinateur, mobile et connexions à d'autres applications. Source : manus.im/docs, 26 décembre 2026.",
+      "puissance": "Tâches longues, recherche large, sites et automatisations. Source : manus.im/docs, 26 décembre 2026.",
+      "reversibilite": "Les fichiers produits se récupèrent ; les automatisations sont à refaire ailleurs. Source : manus.im/docs, 26 décembre 2026."
+    },
+    "evidenceEn": {
+      "valeurAjoutee": "Hands back files, slides and websites, depending on credits. Source: manus.im/pricing, December 26, 2026.",
+      "simplicite": "One sentence starts it, but you need clear limits to avoid wasting credits. Based on official pages, not on product use. Source: manus.im/docs, December 26, 2026.",
+      "utilisation": "Web, desktop, mobile and connections to other apps. Source: manus.im/docs, December 26, 2026.",
+      "puissance": "Long tasks, wide research, websites and automations. Source: manus.im/docs, December 26, 2026.",
+      "reversibilite": "The files it makes can be kept; automations must be rebuilt elsewhere. Source: manus.im/docs, December 26, 2026."
+    }
+  },
+  "tagline": {
+    "fr": "Un assistant qui va au bout de la tâche",
+    "en": "An assistant that finishes the task"
+  },
+  "seo": {
+    "metaDescription": "Manus : avis, prix et limites de l'agent IA qui travaille par étapes. Ce que le gratuit permet, et comment éviter de brûler tes crédits.",
+    "metaDescriptionEn": "Manus: review, pricing and limits of the AI agent that works step by step. What the free plan allows, and how to avoid burning your credits.",
+    "presentationTitleFr": "Manus : l'agent IA qui finit la tâche",
+    "presentationTitleEn": "Manus: the AI agent that finishes the task",
+    "idealForFr": "Consultants, fondateurs et freelances qui délèguent des tâches longues.",
+    "idealForEn": "Consultants, founders and freelancers who delegate long tasks.",
+    "presentationMetaDescriptionFr": "Ce que Manus sait rendre, ce qui le distingue d'un chatbot et comment cadrer une demande sans gaspiller tes crédits.",
+    "presentationMetaDescriptionEn": "What Manus can hand back, how it differs from a chatbot and how to frame a request without wasting your credits.",
+    "prixTitleFr": "Prix de Manus : gratuit, Pro à {price}/mois",
+    "prixTitleEn": "Manus pricing: free, Pro at {price}/month",
+    "prixMetaDescriptionFr": "Prix de Manus vérifiés le {verified} : version gratuite, Pro à {price}/mois et Max. Crédits, tâches à la fois et modèles par offre.",
+    "prixMetaDescriptionEn": "Manus pricing checked on {verified}: free version, Pro at {price}/month and Max. Credits, tasks at once and models per plan.",
+    "altTitleFr": "Alternatives à Manus : ChatGPT, Claude, Perplexity",
+    "altTitleEn": "Manus alternatives: ChatGPT, Claude, Perplexity",
+    "altMetaDescriptionFr": "Un agent qui travaille seul ou un assistant qui répond ? ChatGPT, Claude et Perplexity comparés à Manus.",
+    "altMetaDescriptionEn": "An agent that works alone or an assistant that answers? ChatGPT, Claude and Perplexity compared with Manus.",
+    "avisTitleFr": "Avis Manus : utile pour un indépendant ?",
+    "avisTitleEn": "Manus review: useful for a freelancer?",
+    "avisMetaDescriptionFr": "Avis Manus, noté {rating} : fort sur les longues recherches, mais les crédits partent vite si ta demande est floue.",
+    "avisMetaDescriptionEn": "Manus review, rated {rating}: strong on long research, but credits go fast if your request is vague."
+  },
+  "lifecycle": {
+    "status": "active",
+    "note": null,
+    "checkedOn": "2026-12-26"
+  },
+  "research": {
+    "researchedOn": "2026-12-26",
+    "sources": 4
+  }
+}

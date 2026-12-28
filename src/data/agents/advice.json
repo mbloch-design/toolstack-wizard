@@ -519,6 +519,38 @@
       "icon": "data"
     }
   },
+  "github-mcp": {
+    "examples": [
+      {
+        "fr": "Explique ce que fait ce projet.",
+        "en": "Explain what this project does."
+      }
+    ],
+    "for": {
+      "fr": "Tu codes un peu, ou tu suis le travail d'un développeur.",
+      "en": "You code a little, or you follow a developer's work."
+    },
+    "verdict": {
+      "fr": "Tu codes avec un assistant ? Branche GitHub, en lecture seule d'abord. Sinon, demande un résumé à ton développeur.",
+      "en": "Do you code with an assistant? Plug in GitHub, read-only first. If not, ask your developer for a summary."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le projet repris",
+        "en": "The project you inherit"
+      },
+      "ask": {
+        "fr": "Explique ce projet simplement : à quoi il sert, comment le lancer, ce qui semble cassé.",
+        "en": "Explain this project simply: what it does, how to run it, what looks broken."
+      },
+      "gain": {
+        "fr": "Tu chiffres la reprise avec des faits.",
+        "en": "You quote the job based on facts."
+      },
+      "source": "https://claude.com/marketplace/plugins/github",
+      "icon": "search"
+    }
+  },
   "google-analytics-mcp": {
     "examples": [
       {
@@ -615,6 +647,70 @@
       "source": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server",
       "icon": "meeting",
       "scene": "hubspot-call"
+    }
+  },
+  "jotform-mcp": {
+    "examples": [
+      {
+        "fr": "Crée un formulaire de demande de devis.",
+        "en": "Create a quote request form."
+      }
+    ],
+    "for": {
+      "fr": "Tu refais souvent des formulaires de brief, d'avis ou d'inscription.",
+      "en": "You often rebuild brief, feedback or sign-up forms."
+    },
+    "verdict": {
+      "fr": "Tu refais un formulaire par projet ? Branche Jotform, l'offre gratuite suffit pour essayer. Relis chaque question avant de partager.",
+      "en": "Do you rebuild a form for each project? Plug in Jotform, the free plan is enough to try. Read every question before sharing."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le brief d'un nouveau client",
+        "en": "A new client's brief"
+      },
+      "ask": {
+        "fr": "Crée un formulaire de brief pour un site vitrine. Huit questions courtes, une seule obligatoire.",
+        "en": "Create a brief form for a small business site. Eight short questions, only one required."
+      },
+      "gain": {
+        "fr": "Un brief que les clients terminent.",
+        "en": "A brief that clients actually finish."
+      },
+      "source": "https://claude.com/marketplace/plugins/jotform",
+      "icon": "form"
+    }
+  },
+  "linear-mcp": {
+    "examples": [
+      {
+        "fr": "Quels tickets me sont assignés ?",
+        "en": "Which issues are assigned to me?"
+      }
+    ],
+    "for": {
+      "fr": "Tu suis des projets de site ou d'application dans Linear.",
+      "en": "You track website or app projects in Linear."
+    },
+    "verdict": {
+      "fr": "Tes notes de réunion deviennent des tickets à la main ? Branche Linear. Demande toujours la liste avant la création.",
+      "en": "Do you turn meeting notes into issues by hand? Plug in Linear. Always ask for the list before anything is created."
+    },
+    "situation": {
+      "title": {
+        "fr": "Après la réunion client",
+        "en": "After the client meeting"
+      },
+      "ask": {
+        "fr": "Voici mes notes. Propose des tickets avec un titre clair, puis attends mon accord.",
+        "en": "Here are my notes. Suggest issues with a clear title, then wait for my approval."
+      },
+      "gain": {
+        "fr": "Les demandes du client ont chacune leur ticket.",
+        "en": "Every client request has its own issue."
+      },
+      "source": "https://linear.app/docs/mcp",
+      "icon": "task"
     }
   },
   "mailchimp-mcp": {
@@ -811,6 +907,38 @@
       "scene": "miro-recap"
     }
   },
+  "monday-mcp": {
+    "examples": [
+      {
+        "fr": "Quelles tâches sont en retard ?",
+        "en": "Which tasks are late?"
+      }
+    ],
+    "for": {
+      "fr": "Ton client ou ton équipe travaille dans monday.com, et toi aussi.",
+      "en": "Your client or your team works in monday.com, and so do you."
+    },
+    "verdict": {
+      "fr": "Ton client suit tout dans monday.com ? Branche-le pour lire et mettre à jour. Garde les suppressions pour toi.",
+      "en": "Does your client track everything in monday.com? Plug it in to read and update. Keep deletions for yourself."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le point avec le client",
+        "en": "The client check-in"
+      },
+      "ask": {
+        "fr": "Liste les tâches en retard du projet Martin, avec le responsable et la date prévue.",
+        "en": "List the late tasks on the Martin project, with the owner and due date."
+      },
+      "gain": {
+        "fr": "Tu arrives avec la liste, pas avec des excuses.",
+        "en": "You arrive with the list, not with excuses."
+      },
+      "source": "https://claude.com/marketplace/plugins/monday",
+      "icon": "meeting"
+    }
+  },
   "n8n-mcp": {
     "examples": [
       {
@@ -874,6 +1002,38 @@
       "source": "https://developers.notion.com/guides/mcp/overview",
       "icon": "meeting",
       "scene": "notion-meeting"
+    }
+  },
+  "paypal-mcp": {
+    "examples": [
+      {
+        "fr": "Quelles factures attendent un paiement ?",
+        "en": "Which invoices are waiting for payment?"
+      }
+    ],
+    "for": {
+      "fr": "Tes clients te paient par PayPal, souvent depuis l'étranger.",
+      "en": "Your clients pay you through PayPal, often from abroad."
+    },
+    "verdict": {
+      "fr": "Tu factures déjà avec PayPal ? Branche-le pour préparer et relancer. Les remboursements, fais-les toi-même.",
+      "en": "Do you already invoice with PayPal? Plug it in to prepare and chase. Refunds, do them yourself."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le client à l'étranger",
+        "en": "The client abroad"
+      },
+      "ask": {
+        "fr": "Prépare une facture en dollars pour le logo de Studio Martin. Montre-la avant de l'envoyer.",
+        "en": "Prepare an invoice in dollars for Studio Martin's logo. Show it to me before sending."
+      },
+      "gain": {
+        "fr": "Une facture juste, relue avant de partir.",
+        "en": "A correct invoice, checked before it leaves."
+      },
+      "source": "https://developer.paypal.com/ai-tools/mcp-server",
+      "icon": "invoice"
     }
   },
   "pennylane-mcp": {
@@ -1456,6 +1616,38 @@
       "source": "https://docs.zapier.com/mcp/get-started/connect/claude",
       "icon": "email",
       "scene": "zapier-followup"
+    }
+  },
+  "zoom-mcp": {
+    "examples": [
+      {
+        "fr": "Qu'a-t-on décidé sur le budget ?",
+        "en": "What did we decide about the budget?"
+      }
+    ],
+    "for": {
+      "fr": "Tu enchaînes les appels Zoom et tu perds des décisions en route.",
+      "en": "You have back-to-back Zoom calls and lose decisions along the way."
+    },
+    "verdict": {
+      "fr": "Tu as déjà Zoom Pro ? Active les résumés, puis branche-le. Sinon, un outil de prise de notes gratuit peut suffire.",
+      "en": "Do you already have Zoom Pro? Turn on summaries, then plug it in. If not, a free note-taking tool may be enough."
+    },
+    "situation": {
+      "title": {
+        "fr": "L'appel vient de finir",
+        "en": "The call has just ended"
+      },
+      "ask": {
+        "fr": "Résume mon appel avec Studio Martin : décisions, actions et personne chargée de chacune.",
+        "en": "Sum up my call with Studio Martin: decisions, actions and who handles each."
+      },
+      "gain": {
+        "fr": "Le compte rendu part le jour même.",
+        "en": "The write-up leaves the same day."
+      },
+      "source": "https://developers.zoom.us/docs/mcp/llms-full.txt",
+      "icon": "meeting"
     }
   }
 }

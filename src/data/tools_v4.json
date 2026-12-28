@@ -19741,7 +19741,7 @@
     },
     "alternatives": [
       "clickup",
-      "monday",
+      "monday-com",
       "trello",
       "notion"
     ],
@@ -46680,7 +46680,7 @@
     ],
     "alternatives": [
       "asana",
-      "monday",
+      "monday-com",
       "trello"
     ],
     "seo": {
@@ -90415,7 +90415,77 @@
       "requires_context_questions": true
     },
     "force_silence": false,
-    "ogImageUrl": "https://images.ctfassets.net/8aevphvgewt8/4pe4eOtUJ0ARpZRE4fNekf/f52b1f9c52f059a33170229883731ed0/GH-Homepage-Universe-img.png"
+    "ogImageUrl": "https://images.ctfassets.net/8aevphvgewt8/4pe4eOtUJ0ARpZRE4fNekf/f52b1f9c52f059a33170229883731ed0/GH-Homepage-Universe-img.png",
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "GitHub — dépôt du serveur MCP",
+          "url": "https://github.com/github/github-mcp-server"
+        },
+        {
+          "label": "GitHub Docs — installer le serveur MCP",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server"
+        },
+        {
+          "label": "GitHub — installation dans Claude",
+          "url": "https://github.com/github/github-mcp-server/blob/main/docs/installation-guides/install-claude.md"
+        },
+        {
+          "label": "GitHub — serveur en ligne",
+          "url": "https://github.com/github/github-mcp-server/blob/main/docs/remote-server.md"
+        },
+        {
+          "label": "Claude — plugin GitHub",
+          "url": "https://claude.com/marketplace/plugins/github"
+        }
+      ],
+      "servers": [
+        {
+          "name": "GitHub MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docsUrl": "https://github.com/github/github-mcp-server",
+          "mcpSlug": "github-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire le code, les tickets, les pull requests et les résultats d'Actions",
+          "en": "Read code, issues, pull requests and Actions results"
+        },
+        {
+          "kind": "write",
+          "fr": "Ouvrir un ticket, créer une branche, modifier un fichier, préparer une pull request",
+          "en": "Open an issue, create a branch, edit a file, prepare a pull request"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "plugin"
+        },
+        {
+          "assistant": "copilot",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "scoped_keys",
+        "admin_controls"
+      ]
+    }
   },
   {
     "id": "github-actions",
@@ -102576,7 +102646,9 @@
       "Équipes product",
       "Creators contenu"
     ],
-    "alternatives": [],
+    "alternatives": [
+      "synthesia"
+    ],
     "verdictEn": {
       "keepIf": [
         "You produce marketing video content.",
@@ -113433,6 +113505,62 @@
       "dossier": "research/dossiers/jotform.json",
       "researchedOn": "2026-09-25",
       "sources": 1
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Jotform — page du serveur MCP",
+          "url": "https://www.jotform.com/mcp/"
+        },
+        {
+          "label": "Claude — connecteur Jotform",
+          "url": "https://claude.com/marketplace/plugins/jotform"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Jotform MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docsUrl": "https://www.jotform.com/mcp/",
+          "mcpSlug": "jotform-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les formulaires et leurs réponses",
+          "en": "Read forms and their responses"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer, copier et modifier un formulaire ; ajouter une réponse",
+          "en": "Create, copy and edit a form; add a response"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "admin_controls"
+      ]
     }
   },
   {
@@ -125912,6 +126040,60 @@
       "dossier": "research/dossiers/linear.json",
       "researchedOn": "2026-09-25",
       "sources": 2
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Linear — documentation du serveur MCP",
+          "url": "https://linear.app/docs/mcp"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Linear MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "unknown",
+          "docsUrl": "https://linear.app/docs/mcp",
+          "mcpSlug": "linear-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les tickets, projets, cycles, documents et commentaires",
+          "en": "Read issues, projects, cycles, documents and comments"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer et modifier un ticket ou un projet ; ajouter un commentaire",
+          "en": "Create and update an issue or a project; add a comment"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "scoped_keys",
+        "admin_controls"
+      ]
     }
   },
   {
@@ -146806,8 +146988,14 @@
     "description": "Monday.com, c'est gestion de projets et workflows visuels. À partir de 9€/mois.",
     "longDescription": "Monday.com, c'est gestion de projets et workflows visuels. À partir de 9€/mois.",
     "longDescriptionEn": "Monday.com is project management and visual workflows. Starting at €9/month.",
-    "pricing": null,
-    "pricingEn": null,
+    "pricing": {
+      "free": "Gratuit jusqu'à 2 sièges",
+      "paid": "Basic 9 $ · Standard 12 $ · Pro 19 $ par siège et par mois (annuel, 3 sièges au minimum)"
+    },
+    "pricingEn": {
+      "free": "Free up to 2 seats",
+      "paid": "Basic $9 · Standard $12 · Pro $19 per seat per month (yearly, 3-seat minimum)"
+    },
     "defaultMonthlyPrice": 9,
     "pricing_v5": null,
     "affiliateLink": "",
@@ -146837,14 +147025,18 @@
       "task-management"
     ],
     "freeAlternative": null,
-    "soloRelevance": null,
-    "teamRelevance": null,
+    "soloRelevance": "low",
+    "teamRelevance": "high",
     "relevantFor": [
       "Petites et moyennes équipes",
       "Équipes marketing",
       "Chefs de projet"
     ],
-    "alternatives": [],
+    "alternatives": [
+      "notion",
+      "clickup",
+      "asana"
+    ],
     "verdict": {
       "keepIf": [
         "Tu coordonnes projets et process d'équipe visuellement.",
@@ -146927,207 +147119,77 @@
     "substitution_cluster_v2": "project-management-general",
     "decision_policy_v3": null,
     "force_silence": false,
-    "ogImageUrl": "https://s3.amazonaws.com/general-assets/monday-1200x628.png"
-  },
-  {
-    "id": "monday",
-    "slug": "monday",
-    "name": "monday.com",
-    "category": "project-management",
-    "websiteUrl": "https://monday.com",
-    "shortDescription": "Plateforme de gestion de projets et CRM visuelle pour équipes de toutes tailles.",
-    "shortDescriptionEn": "Visual project management and CRM platform for teams of all sizes.",
-    "longDescription": "Monday.com est une plateforme de gestion du travail tout-en-un : gestion de projets, CRM, gestion des tâches, tableaux kanban, Gantt, automatisations et formulaires. Elle s'adapte à des dizaines de cas d'usage grâce à ses templates et ses 200+ intégrations.\n\nLe plan Basic à 9$/siège/mois (≈8,28€) en facturation annuelle est le plan d'entrée, mais attention : minimum 3 sièges obligatoires, soit 27$/mois minimum. Le plan Standard (12$/siège/mois) est le plus populaire — il ajoute les automatisations, les Gantt et le calendrier.\n\nPour les freelances solo, Monday peut être surdimensionné — Notion ou ClickUp couvrent souvent les mêmes besoins à moindre coût. Mais pour les consultants qui gèrent des équipes client de 3-10 personnes, la clarté visuelle et les automatisations de Monday ont une vraie valeur ajoutée.",
-    "longDescriptionEn": "Monday.com is an all-in-one work management platform: project management, CRM, task management, kanban boards, Gantt, automations and forms. It adapts to dozens of use cases through templates and 200+ integrations.\n\nThe Basic plan at $9/seat/month (≈€8.28) billed annually is the entry plan, but note: minimum 3 seats required, so minimum $27/month. The Standard plan ($12/seat/month) is most popular — it adds automations, Gantt and calendar.\n\nFor solo freelancers, Monday can be oversized — Notion or ClickUp often cover the same needs at lower cost. But for consultants managing client teams of 3-10 people, Monday's visual clarity and automations provide real added value.",
-    "defaultMonthlyPrice": 8.28,
-    "pricing_v5": {
-      "cautions": [
-        "Minimum de 3 sièges imposé sur tous les plans payants ; facturation annuelle pour le tarif affiché."
-      ],
-      "minSeats": 3,
-      "cautionsEn": [
-        "3-seat minimum enforced on all paid plans; annual billing for the listed price."
-      ],
-      "verified_on": "2026-05-08",
-      "tcoExampleEn": "Concrete example: a 3-person team billing $50/h on average, each losing 1h/month chasing task status by email, is losing $150/month in hidden time. The 3-seat minimum on Basic ($27/month) is easily worth it once the tool prevents that loss — but paying for 5 seats when the team only has 4 (forced banding) has to be part of the real math.",
-      "tcoExampleFr": "Exemple concret : une équipe de 3 personnes facturant en moyenne 50$/h qui perd chacune 1h/mois à chercher le statut d'une tâche par e-mail perd 150$/mois en temps masqué. Le minimum de 3 sièges sur Basic (27$/mois) est largement rentabilisé dès que l'outil évite cette perte — mais payer pour 5 sièges quand l'équipe n'en compte que 4 (palier imposé) doit être intégré au calcul réel.",
-      "source_domain": "monday.com",
-      "usage_sensitive": false,
-      "compare_plan_kind": "per_user",
-      "compare_plan_name": "Basic (par siège, annuel)",
-      "price_reliability": "high",
-      "location_sensitive": false,
-      "official_source_url": "https://monday.com/pricing",
-      "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 8.28
-    },
-    "pricingTiers": {
-      "free": "Gratuit — 2 sièges max, fonctions limitées",
-      "paid": "Basic 8,28€/siège/mois · Standard 11,04€ · Pro 17,48€ (annuel, min 3 sièges)"
-    },
-    "pricing": {
-      "free": "Gratuit jusqu'à 2 sièges",
-      "paid": "Basic 9$/siège/mois · Standard 12$ · Pro 19$ (annuel, min 3 sièges)"
-    },
-    "pricingEn": {
-      "free": "Free up to 2 seats",
-      "paid": "Basic $9/seat/month · Standard $12 · Pro $19 (annual, min 3 seats)"
-    },
-    "soloRelevance": "low",
-    "teamRelevance": "high",
-    "prescription_quality": "question",
-    "relevantFor": [
-      "consultant",
-      "ops",
-      "other"
-    ],
-    "bestFor": [
-      "ops",
-      "consultant"
-    ],
-    "pros": [
-      "Interface visuelle très intuitive — idéal pour les équipes non-techniques",
-      "Flexibilité maximale : kanban, Gantt, formulaires, CRM dans un seul outil",
-      "200+ intégrations avec Slack, HubSpot, Google Workspace, etc.",
-      "Automatisations puissantes sans code sur les plans Standard+",
-      "Templates pour quasiment chaque cas d'usage (marketing, RH, dev, etc.)"
-    ],
-    "prosEn": [
-      "Very intuitive visual interface — ideal for non-technical teams",
-      "Maximum flexibility: kanban, Gantt, forms, CRM in one tool",
-      "200+ integrations with Slack, HubSpot, Google Workspace, etc.",
-      "Powerful no-code automations on Standard+ plans",
-      "Templates for almost every use case (marketing, HR, dev, etc.)"
-    ],
-    "cons": [
-      "Minimum 3 sièges : un solo ne peut pas l'utiliser seul à bon prix",
-      "Peut vite devenir cher pour les grandes équipes vs Notion ou ClickUp",
-      "Courbe d'apprentissage pour configurer des workflows complexes",
-      "Fonctionnalités avancées réservées aux plans Pro/Enterprise"
-    ],
-    "consEn": [
-      "Minimum 3 seats: a solo can't use it alone at a good price",
-      "Can quickly become expensive for large teams vs Notion or ClickUp",
-      "Learning curve for setting up complex workflows",
-      "Advanced features reserved for Pro/Enterprise plans"
-    ],
-    "verdict": {
-      "keepIf": [
-        "Tu gères une équipe de 3+ personnes avec des projets multiples en parallèle",
-        "Tu veux un outil visuel que tout le monde peut utiliser sans formation",
-        "Tu as besoin d'automatisations et d'un CRM léger intégré"
-      ],
-      "avoidIf": [
-        "Tu es solo — le minimum 3 sièges te fait payer pour des sièges inutilisés",
-        "Tu cherches un outil de notes ou de PKM — Notion est mieux",
-        "Tu as un budget serré — ClickUp ou Trello offrent plus de valeur à moindre coût"
-      ],
-      "threshold": "Le bon choix pour une équipe de 3-15 personnes qui veut une visibilité claire sur les projets sans complexité technique.",
-      "billingTraps": [
-        {
-          "text": "Monday impose un minimum de 3 sièges sur tous les plans payants (Basic dès 9$/siège/mois, soit 27$/mois minimum même à deux). Au-delà, les sièges s'achètent par paliers de 5 : une équipe de 4 ou 6 personnes paie pour 5 ou 10 sièges.",
-          "title": "Le minimum de 3 sièges et les paliers imposés"
-        },
-        {
-          "text": "Le plan Individual gratuit est limité à 2 utilisateurs et 3 tableaux pour tout le compte (pas par utilisateur), sans automatisations ni invités.",
-          "title": "Le plan gratuit verrouillé à 2 sièges et 3 tableaux"
-        },
-        {
-          "text": "Payer au mois plutôt qu'à l'année renchérit chaque plan de 18 à 33% selon le palier (ex: Pro passe de 19$ à 24$/siège/mois).",
-          "title": "La facturation mensuelle coûte 18 à 33% plus cher"
-        }
-      ]
-    },
-    "verdictEn": {
-      "keepIf": [
-        "You manage a team of 3+ people with multiple parallel projects",
-        "You want a visual tool that everyone can use without training",
-        "You need automations and a lightweight integrated CRM"
-      ],
-      "avoidIf": [
-        "You're solo — the 3-seat minimum makes you pay for unused seats",
-        "You're looking for a notes or PKM tool — Notion is better",
-        "You're on a tight budget — ClickUp or Trello offer more value at lower cost"
-      ],
-      "threshold": "The right choice for a team of 3-15 people wanting clear visibility on projects without technical complexity.",
-      "billingTraps": [
-        {
-          "text": "Monday enforces a 3-seat minimum on every paid plan (Basic from $9/seat/month, so $27/month minimum for as few as two people). Beyond that, seats are sold in increments of 5 — a 4- or 6-person team pays for 5 or 10 seats.",
-          "title": "The 3-seat minimum and forced increments"
-        },
-        {
-          "text": "The free Individual plan is capped at 2 users and 3 boards for the whole account (not per user), with no automations and no guests.",
-          "title": "The free plan locked to 2 seats and 3 boards"
-        },
-        {
-          "text": "Paying monthly instead of annually raises every tier by 18-33% depending on the plan (e.g. Pro goes from $19 to $24/seat/month).",
-          "title": "Monthly billing costs 18-33% more"
-        }
-      ]
-    },
-    "useCases": [
-      "Coordonner un projet client de 5 personnes avec kanban + Gantt + deadlines",
-      "Créer un CRM léger pour suivre les prospects et opportunités commerciales",
-      "Automatiser l'onboarding client avec des workflows déclenchés par formulaire"
-    ],
-    "useCasesEn": [
-      "Coordinate a 5-person client project with kanban + Gantt + deadlines",
-      "Create a lightweight CRM to track prospects and business opportunities",
-      "Automate client onboarding with form-triggered workflows"
-    ],
-    "alternatives": [
-      "notion",
-      "clickup",
-      "asana"
-    ],
-    "functional_needs": [
-      "collaboration",
-      "crm",
-      "project-management",
-      "task-management"
-    ],
-    "seo": {
-      "aiAngle": {
-        "stance": "augmente",
-        "aiTools": [
-          "chatgpt"
-        ],
-        "augmentEn": "monday.com added monday AI to generate automations, summarize updates and create boards from a prompt.",
-        "augmentFr": "monday.com a ajouté monday AI pour générer des automatisations, résumer des updates et créer des tableaux à partir d'un prompt.",
-        "replaceEn": "Replace monday with an AI? No: visualizing and coordinating team work on customized boards remains a structural need. Verdict: AI configures faster, the management tool stays essential.",
-        "replaceFr": "Remplacer monday par une IA ? Non : visualiser et coordonner le travail d'équipe sur des tableaux personnalisés reste un besoin structurel. Verdict : l'IA configure plus vite, l'outil de gestion reste indispensable."
-      },
-      "idealForEn": "Ideal for a team of 3+ people wanting a visual tool with no training. The 3-seat minimum makes it a poor fit for solo use.",
-      "idealForFr": "Idéal pour une équipe de 3+ personnes qui veut un outil visuel sans formation. Le minimum de 3 sièges le rend peu adapté à un usage solo.",
-      "metaDescription": "Monday.com avis 2026 : gestion de projets visuelle pour équipes. Prix 8,28€/siège/mois, alternatives Notion, ClickUp."
-    },
-    "verticals": [
-      "manager-dsi",
-      "fondateur-saas",
-      "consultant-b2b"
-    ],
     "ogImageUrl": "https://s3.amazonaws.com/general-assets/monday-1200x628.png",
-    "description": "Monday.com est une plateforme de gestion du travail tout-en-un : gestion de projets, CRM, gestion des tâches, tableaux kanban, Gantt, automatisations et formulaires. Elle s'adapte à des dizaines de cas d'usage grâce à ses templates et ses 200+ intégrations.\n\nLe plan Basic à 9$/siège/mois (≈8,28€) en facturation annuelle est le plan d'entrée, mais attention : minimum 3 sièges obligatoires, soit 27$/mois minimum. Le plan Standard (12$/siège/mois) est le plus populaire — il ajoute les automatisations, les Gantt et le calendrier.\n\nPour les freelances solo, Monday peut être surdimensionné — Notion ou ClickUp couvrent souvent les mêmes besoins à moindre coût. Mais pour les consultants qui gèrent des équipes client de 3-10 personnes, la clarté visuelle et les automatisations de Monday ont une vraie valeur ajoutée.",
-    "affiliateLink": null,
-    "logo": null,
-    "articles": [],
-    "covers": [],
-    "freeAlternative": null,
-    "personas": [],
-    "tool_type": "satellite",
-    "substitutable": true,
-    "host_app": null,
-    "bundle_parent": null,
-    "ia_use_case": null,
-    "betterAlternative": null,
-    "migrationGuide": null,
-    "downgradePlan": null,
-    "prescription_output": null,
-    "prescription_block_reasons": [],
-    "prescription_context_questions": [],
-    "substitution_cluster_v2": "project-management-general",
-    "decision_policy_v3": null,
-    "force_silence": false
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "monday.com — page du serveur MCP",
+          "url": "https://monday.com/w/mcp"
+        },
+        {
+          "label": "monday.com — dépôt GitHub du serveur",
+          "url": "https://github.com/mondaycom/mcp"
+        },
+        {
+          "label": "Claude — connecteur monday.com",
+          "url": "https://claude.com/marketplace/plugins/monday"
+        }
+      ],
+      "servers": [
+        {
+          "name": "monday MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docsUrl": "https://monday.com/w/mcp",
+          "mcpSlug": "monday-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les tableaux, les éléments, les commentaires et les membres",
+          "en": "Read boards, items, updates and members"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer un tableau ou un élément ; changer un statut, une date, un responsable",
+          "en": "Create a board or an item; change a status, a date, an owner"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer un élément ou une colonne, sans retour possible selon l'éditeur",
+          "en": "Delete an item or a column, permanently according to the publisher"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        },
+        {
+          "assistant": "copilot",
+          "how": "connector"
+        }
+      ],
+      "safeguards": [
+        "admin_controls",
+        "scoped_keys"
+      ]
+    }
   },
   {
     "id": "mongodb-atlas",
@@ -166469,7 +166531,68 @@
     "substitution_cluster_v2": "checkout-platforms",
     "decision_policy_v3": null,
     "force_silence": false,
-    "ogImageUrl": "https://www.paypalobjects.com/marketing/web23/uk/en/ppe/homepage-consumer/meta_size-all.jpg"
+    "ogImageUrl": "https://www.paypalobjects.com/marketing/web23/uk/en/ppe/homepage-consumer/meta_size-all.jpg",
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "PayPal — guide du serveur MCP",
+          "url": "https://developer.paypal.com/ai-tools/mcp-server"
+        },
+        {
+          "label": "Claude — connecteur PayPal",
+          "url": "https://claude.com/marketplace/plugins/paypal-connector"
+        }
+      ],
+      "servers": [
+        {
+          "name": "PayPal MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "key"
+          ],
+          "access": "read_write",
+          "plan": "unknown",
+          "docsUrl": "https://developer.paypal.com/ai-tools/mcp-server",
+          "mcpSlug": "paypal-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les factures, les transactions, les litiges et les commandes",
+          "en": "Read invoices, transactions, disputes and orders"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer une facture, un produit ou un abonnement ; annuler une facture envoyée",
+          "en": "Create an invoice, a product or a subscription; cancel a sent invoice"
+        },
+        {
+          "kind": "send",
+          "fr": "Envoyer une facture ou une relance au client",
+          "en": "Send an invoice or a reminder to the client"
+        },
+        {
+          "kind": "pay",
+          "fr": "Rembourser un paiement ou accepter un litige",
+          "en": "Refund a payment or accept a dispute claim"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
+    }
   },
   {
     "id": "pennylane",
@@ -180696,7 +180819,7 @@
     ],
     "alternatives": [
       "asana",
-      "monday",
+      "monday-com",
       "basecamp"
     ],
     "freeAlternative": "Trello",
@@ -198783,7 +198906,8 @@
     ],
     "alternatives": [
       "pika-labs",
-      "kling"
+      "kling",
+      "synthesia"
     ],
     "seo": {
       "aiAngle": {
@@ -261703,6 +261827,74 @@
       "dossier": "research/dossiers/zoom.json",
       "researchedOn": "2026-09-25",
       "sources": 1
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Zoom — documentation MCP",
+          "url": "https://developers.zoom.us/docs/mcp/"
+        },
+        {
+          "label": "Zoom — documentation MCP complète",
+          "url": "https://developers.zoom.us/docs/mcp/llms-full.txt"
+        },
+        {
+          "label": "Claude — connecteur Zoom",
+          "url": "https://claude.com/marketplace/plugins/zoom-for-claude"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Zoom MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "paid",
+          "planNote": "Zoom Workplace Pro, Pro Plus, Business, Business Plus ou Enterprise.",
+          "planNoteEn": "Zoom Workplace Pro, Pro Plus, Business, Business Plus or Enterprise.",
+          "docsUrl": "https://developers.zoom.us/docs/mcp/",
+          "mcpSlug": "zoom-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les résumés, transcriptions, enregistrements, notes et messages",
+          "en": "Read summaries, transcripts, recordings, notes and messages"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer ou modifier une réunion ; écrire un document et le partager",
+          "en": "Create or change a meeting; write a document and share it"
+        },
+        {
+          "kind": "delete",
+          "fr": "Annuler une réunion",
+          "en": "Cancel a meeting"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "copilot",
+          "how": "connector"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "admin_controls"
+      ]
     }
   },
   {
@@ -313332,6 +313524,781 @@
       "avisTitleEn": "Napkin AI review: useful to explain an idea?",
       "avisMetaDescriptionFr": "Avis Napkin AI, noté {rating} : simple pour illustrer un texte, mais PowerPoint et SVG demandent une offre payante.",
       "avisMetaDescriptionEn": "Napkin AI review, rated {rating}: simple for illustrating a text, but PowerPoint and SVG require a paid plan."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-26"
+    },
+    "research": {
+      "researchedOn": "2026-12-26",
+      "sources": 4
+    }
+  },
+  {
+    "id": "synthesia",
+    "slug": "synthesia",
+    "name": "Synthesia",
+    "category": "ai-general",
+    "shortDescription": "Tu écris un texte, un présentateur virtuel le dit face caméra, dans plus de 140 langues.",
+    "shortDescriptionEn": "You write a script and a virtual presenter says it to camera, in more than 140 languages.",
+    "description": "Synthesia crée une vidéo à partir d'un texte, d'un document ou d'un PowerPoint. Un avatar parle à ta place. C'est pratique pour un tutoriel, une formation ou une vidéo d'accueil. Tu corriges une phrase sans rien refilmer. L'offre gratuite garde le logo Synthesia et ne permet pas de télécharger.",
+    "longDescription": "Tu as raté la prise douze fois, et le voisin perce un mur. Synthesia retire la caméra du problème. Tu écris le texte, tu choisis un présentateur et la vidéo se fabrique. Pour changer un prix ou un nom, tu modifies la phrase.\n\nL'outil brille sur les contenus qui expliquent : mode d'emploi, formation, accueil d'un client. La traduction garde la même mise en scène d'une langue à l'autre. Fais relire chaque version par quelqu'un qui la parle.\n\nUn avatar reste un avatar. Pour une vidéo de vente personnelle ou un portrait de marque, ton vrai visage crée plus de confiance. Dis aussi clairement que le présentateur est virtuel.\n\nDepuis peu, Synthesia se pilote dans ChatGPT et Claude. Tu décris la vidéo dans la discussion et tu récupères un lien. Les mêmes crédits s'appliquent. Regarde ton solde : ceux de ton offre ne passent pas à la période suivante.",
+    "longDescriptionEn": "You missed the take twelve times, and the neighbour is drilling a wall. Synthesia takes the camera out of the problem. You write the script, pick a presenter, and the video gets made. To change a price or a name, you edit the sentence.\n\nThe tool shines on content that explains: how-to guides, training, client onboarding. Translation keeps the same staging from one language to the next. Have each version checked by someone who speaks it.\n\nAn avatar is still an avatar. For a personal sales video or a brand portrait, your real face builds more trust. Also say clearly that the presenter is virtual.\n\nSynthesia can now be run from ChatGPT and Claude. You describe the video in the chat and get a link back. The same credits apply. Watch your balance: your plan's credits do not carry over to the next period.",
+    "pricing": {
+      "free": "Version gratuite : 500 crédits par mois, 9 avatars, avec le logo Synthesia.",
+      "paid": "Starter : 14 $/mois ; Pro : 59 $/mois ; Team : 79 $/mois par personne. Facturé à l'année."
+    },
+    "pricingEn": {
+      "free": "Free version: 500 credits per month, 9 avatars, with the Synthesia logo.",
+      "paid": "Starter: $14/month; Pro: $59/month; Team: $79/month per person. Billed yearly."
+    },
+    "defaultMonthlyPrice": 12.03,
+    "compareMonthlyPrice": 12.03,
+    "pricing_v5": {
+      "compare_price_monthly_eur": 12.03,
+      "compare_plan_name": "Starter",
+      "compare_plan_kind": "individual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://www.synthesia.io/pricing",
+      "source_domain": "synthesia.io",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Prix facturé à l'année. Au mois, Starter passe à 19 $.",
+        "La page lue affiche des dollars. Le montant en euros est une estimation.",
+        "Une promotion s'affiche jusqu'au 11 janvier 2027. Elle ne porte que sur la première période.",
+        "Les vidéos, les traductions et les sondages puisent dans les mêmes crédits."
+      ],
+      "plans": [
+        {
+          "planKey": "basic",
+          "detailsSourceUrl": "https://www.synthesia.io/pricing",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Basic",
+          "summary": "Pour voir si un présentateur virtuel te convient.",
+          "featureHighlights": [
+            "500 crédits par mois",
+            "9 avatars",
+            "Logo Synthesia sur les vidéos"
+          ]
+        },
+        {
+          "planKey": "starter",
+          "detailsSourceUrl": "https://www.synthesia.io/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 14,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Starter",
+          "summary": "Pour livrer quelques vidéos sans logo.",
+          "featureHighlights": [
+            "15 000 crédits par an",
+            "Plus de 125 avatars",
+            "Téléchargement sans logo"
+          ]
+        },
+        {
+          "planKey": "pro",
+          "detailsSourceUrl": "https://www.synthesia.io/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 59,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Pro",
+          "summary": "Pour produire des vidéos chaque semaine.",
+          "featureHighlights": [
+            "72 000 crédits par an",
+            "5 avatars personnels",
+            "Vidéos interactives et polices à toi"
+          ]
+        },
+        {
+          "planKey": "team",
+          "detailsSourceUrl": "https://www.synthesia.io/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 79,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Team",
+          "summary": "Pour une petite équipe qui crée ensemble.",
+          "featureHighlights": [
+            "Jusqu'à 5 créateurs",
+            "Invités illimités",
+            "Crédits partagés"
+          ]
+        }
+      ],
+      "cautionsEn": [
+        "Price billed yearly. Paying monthly, Starter costs $19.",
+        "The page we read shows dollars. The euro amount is an estimate.",
+        "A promotion is displayed until January 11, 2027. It only covers the first billing period.",
+        "Videos, translations and surveys all draw on the same credits."
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": 12.03,
+      "compare_plan_name": "Starter",
+      "compare_plan_kind": "individual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://www.synthesia.io/pricing",
+      "source_domain": "synthesia.io",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Price billed yearly. Paying monthly, Starter costs $19.",
+        "The page we read shows dollars. The euro amount is an estimate.",
+        "A promotion is displayed until January 11, 2027. It only covers the first billing period.",
+        "Videos, translations and surveys all draw on the same credits."
+      ],
+      "plans": [
+        {
+          "planKey": "basic",
+          "detailsSourceUrl": "https://www.synthesia.io/pricing",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Basic",
+          "summary": "To see whether a virtual presenter suits you.",
+          "featureHighlights": [
+            "500 credits per month",
+            "9 avatars",
+            "Synthesia logo on videos"
+          ]
+        },
+        {
+          "planKey": "starter",
+          "detailsSourceUrl": "https://www.synthesia.io/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 14,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Starter",
+          "summary": "For delivering a few videos without the logo.",
+          "featureHighlights": [
+            "15,000 credits per year",
+            "125+ avatars",
+            "Downloads without the logo"
+          ]
+        },
+        {
+          "planKey": "pro",
+          "detailsSourceUrl": "https://www.synthesia.io/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 59,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Pro",
+          "summary": "For producing videos every week.",
+          "featureHighlights": [
+            "72,000 credits per year",
+            "5 personal avatars",
+            "Interactive videos and your own fonts"
+          ]
+        },
+        {
+          "planKey": "team",
+          "detailsSourceUrl": "https://www.synthesia.io/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 79,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "annual_prepaid",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Team",
+          "summary": "For a small team creating together.",
+          "featureHighlights": [
+            "Up to 5 editors",
+            "Unlimited guests",
+            "Shared credits"
+          ]
+        }
+      ]
+    },
+    "websiteUrl": "https://www.synthesia.io/",
+    "affiliateLink": "",
+    "logo": "https://cdn.prod.website-files.com/65e89895c5a4b8d764c0d710/6618fd69d436784c0bba5e9e_webclip.png",
+    "ogImageUrl": "https://cdn.prod.website-files.com/65e89895c5a4b8d764c0d710/6a69f92081e7150b43394a9f_OG-Image-EN.jpg",
+    "pros": [
+      "Corriger une phrase suffit, sans refilmer.",
+      "Plus de 140 langues et voix.",
+      "Part d'un texte, d'un document ou d'un PowerPoint.",
+      "Se pilote aussi dans ChatGPT et Claude."
+    ],
+    "prosEn": [
+      "Fixing a sentence is enough, with no reshoot.",
+      "More than 140 languages and voices.",
+      "Starts from a script, a document or a PowerPoint.",
+      "Can also be run from ChatGPT and Claude."
+    ],
+    "cons": [
+      "Le logo reste sur les vidéos gratuites.",
+      "Télécharger la vidéo demande une offre payante.",
+      "Les crédits de l'offre ne se reportent pas.",
+      "Un avatar convainc moins qu'un vrai visage."
+    ],
+    "consEn": [
+      "The logo stays on free videos.",
+      "Downloading the video requires a paid plan.",
+      "Plan credits do not carry over.",
+      "An avatar is less convincing than a real face."
+    ],
+    "useCases": [
+      "Expliquer à un client comment utiliser son site.",
+      "Traduire une formation en plusieurs langues.",
+      "Mettre à jour un tutoriel sans refilmer."
+    ],
+    "useCasesEn": [
+      "Show a client how to use their website.",
+      "Translate a course into several languages.",
+      "Update a tutorial without filming again."
+    ],
+    "relevantFor": [
+      "Formateurs et créateurs de cours",
+      "Freelances qui livrent des modes d'emploi",
+      "Petites équipes avec des clients dans plusieurs pays"
+    ],
+    "relevantForEn": [
+      "Trainers and course creators",
+      "Freelancers who deliver how-to guides",
+      "Small teams with clients in several countries"
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu refais les mêmes explications en vidéo.",
+        "Tu livres dans plusieurs langues."
+      ],
+      "avoidIf": [
+        "Ta vidéo doit créer un lien personnel.",
+        "Tu veux des images de cinéma : regarde plutôt Runway."
+      ],
+      "threshold": "Fais une vraie vidéo courte en gratuit et montre-la à un client. Prends Starter seulement si l'avatar ne le gêne pas."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You keep recording the same explanations.",
+        "You deliver in several languages."
+      ],
+      "avoidIf": [
+        "Your video has to build a personal bond.",
+        "You want cinematic footage: look at Runway instead."
+      ],
+      "threshold": "Make one real short video for free and show it to a client. Take Starter only if the avatar does not bother them."
+    },
+    "alternatives": [
+      "heygen",
+      "runway"
+    ],
+    "soloRelevance": "medium",
+    "teamRelevance": "high",
+    "tool_type": "ia",
+    "substitutable": true,
+    "verticals": [
+      "createur-contenu",
+      "consultant-b2b"
+    ],
+    "functional_needs": [
+      "video-generation",
+      "video-editing",
+      "ai-assistant"
+    ],
+    "prescription_quality": "question",
+    "prescription_output": null,
+    "prescription_block_reasons": [],
+    "prescription_context_questions": [],
+    "substitution_cluster_v2": "ai-avatar-video",
+    "decision_policy_v3": {
+      "auto_cancel_allowed": false,
+      "auto_replace_allowed": false,
+      "auto_downgrade_allowed": true,
+      "requires_context_questions": true,
+      "never_auto_cancel_reason": null,
+      "default_decision_lane": "review_then_prescribe"
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 4,
+      "utilisation": 4,
+      "puissance": 4,
+      "reversibilite": 3,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26",
+      "evidence": {
+        "valeurAjoutee": "Vidéos avec présentateur, traduction et modification du texte ; logo en gratuit. Source : synthesia.io/pricing, 26 décembre 2026.",
+        "simplicite": "On écrit un texte et on choisit un avatar. Lecture des pages officielles, sans essai du produit. Source : synthesia.io, 26 décembre 2026.",
+        "utilisation": "Import de documents et de PowerPoint, plus de 140 langues, ChatGPT et Claude. Source : synthesia.io/mcp, 26 décembre 2026.",
+        "puissance": "Avatars personnels, vidéos interactives, sondages et API. Source : synthesia.io/pricing, 26 décembre 2026.",
+        "reversibilite": "Vidéos téléchargeables avec une offre payante ; les avatars restent chez Synthesia. Source : synthesia.io/pricing, 26 décembre 2026."
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Presenter videos, translation and script edits; logo on the free plan. Source: synthesia.io/pricing, December 26, 2026.",
+        "simplicite": "Write a script and pick an avatar. Based on official pages, not on product use. Source: synthesia.io, December 26, 2026.",
+        "utilisation": "Document and PowerPoint import, 140+ languages, ChatGPT and Claude. Source: synthesia.io/mcp, December 26, 2026.",
+        "puissance": "Personal avatars, interactive videos, surveys and API. Source: synthesia.io/pricing, December 26, 2026.",
+        "reversibilite": "Videos can be downloaded on a paid plan; avatars stay with Synthesia. Source: synthesia.io/pricing, December 26, 2026."
+      }
+    },
+    "tagline": {
+      "fr": "Une vidéo avec présentateur, sans caméra",
+      "en": "A presenter video, without a camera"
+    },
+    "seo": {
+      "metaDescription": "Synthesia : avis, prix et limites des vidéos avec présentateur virtuel. Ce que le gratuit permet, les crédits et les cas où filmer vaut mieux.",
+      "metaDescriptionEn": "Synthesia: review, pricing and limits of videos with a virtual presenter. What the free plan allows, how credits work and when to film instead.",
+      "presentationTitleFr": "Synthesia : une vidéo avec présentateur virtuel",
+      "presentationTitleEn": "Synthesia: videos with a virtual presenter",
+      "idealForFr": "Formateurs, freelances et petites équipes qui expliquent en vidéo.",
+      "idealForEn": "Trainers, freelancers and small teams who explain things on video.",
+      "presentationMetaDescriptionFr": "Comment Synthesia passe d'un texte à une vidéo, ce qui se corrige sans refilmer et quand garder ton vrai visage.",
+      "presentationMetaDescriptionEn": "How Synthesia goes from a script to a video, what you can fix without filming again and when to keep your real face.",
+      "prixTitleFr": "Prix de Synthesia : gratuit, Starter à {price}/mois",
+      "prixTitleEn": "Synthesia pricing: free, Starter at {price}/month",
+      "prixMetaDescriptionFr": "Prix de Synthesia vérifiés le {verified} : version gratuite, Starter à {price}/mois à l'année, Pro et Team. Crédits, avatars et logo.",
+      "prixMetaDescriptionEn": "Synthesia pricing checked on {verified}: free version, Starter at {price}/month billed yearly, Pro and Team. Credits, avatars and logo.",
+      "altTitleFr": "Alternatives à Synthesia : HeyGen et Runway",
+      "altTitleEn": "Synthesia alternatives: HeyGen and Runway",
+      "altMetaDescriptionFr": "Un présentateur virtuel ou des images créées par IA ? HeyGen et Runway comparés à Synthesia selon ta vidéo.",
+      "altMetaDescriptionEn": "A virtual presenter or AI-made footage? HeyGen and Runway compared with Synthesia, depending on your video.",
+      "avisTitleFr": "Avis Synthesia : utile sans caméra ?",
+      "avisTitleEn": "Synthesia review: useful without a camera?",
+      "avisMetaDescriptionFr": "Avis Synthesia, noté {rating} : pratique pour expliquer et traduire, moins pour créer un lien personnel avec un client.",
+      "avisMetaDescriptionEn": "Synthesia review, rated {rating}: handy for explaining and translating, less so for building a personal bond with a client."
+    },
+    "lifecycle": {
+      "status": "active",
+      "note": null,
+      "checkedOn": "2026-12-26"
+    },
+    "research": {
+      "researchedOn": "2026-12-26",
+      "sources": 5
+    }
+  },
+  {
+    "id": "manus",
+    "slug": "manus",
+    "name": "Manus",
+    "category": "ai-general",
+    "shortDescription": "Tu donnes un objectif, Manus cherche, écrit, fabrique un site ou des slides et rend un résultat.",
+    "shortDescriptionEn": "You give it a goal, and Manus researches, writes, builds a site or slides and hands back a result.",
+    "description": "Manus est un agent IA : il ne se contente pas de répondre, il travaille par étapes sur un ordinateur en ligne. Tu peux lui demander une étude, une présentation ou un petit site. Il se branche à Gmail, Notion ou Slack. Chaque tâche utilise des crédits. Relis toujours le résultat avant de l'envoyer.",
+    "longDescription": "Un chatbot te donne une liste d'étapes. Manus essaie de les faire. Tu écris « compare ces dix concurrents dans un tableau », il ouvre des pages, prend des notes et rend un fichier. Tu peux suivre, l'arrêter ou le corriger.\n\nIl travaille sur un ordinateur en ligne, séparé du tien. Il peut y créer un document, des slides, un site ou un petit programme. Les tâches longues sont son terrain. Pour une simple question, ChatGPT ou Claude vont plus vite.\n\nLe point sensible, ce sont les crédits. Une demande floue le fait tourner en rond, et tu paies les tours. Donne le format attendu, le nombre d'exemples et la limite à ne pas dépasser. Regarde le premier résultat avant d'en demander dix.\n\nTu peux relier Manus à tes applications. Commence sans rien brancher, avec des informations publiques. Lis sa page de confidentialité avant de lui donner un fichier de client.",
+    "longDescriptionEn": "A chatbot gives you a list of steps. Manus tries to do them. You write “compare these ten competitors in a table”, and it opens pages, takes notes and hands back a file. You can follow along, stop it or correct it.\n\nIt works on an online computer, separate from yours. There it can create a document, slides, a website or a small program. Long tasks are its home ground. For a simple question, ChatGPT or Claude are faster.\n\nThe sensitive point is credits. A vague request sends it round in circles, and you pay for the laps. Give the format you expect, the number of examples and the limit not to cross. Look at the first result before asking for ten.\n\nYou can link Manus to your apps. Start with nothing connected, using public information. Read its privacy page before giving it a client's file.",
+    "pricing": {
+      "free": "Version gratuite : 300 crédits par jour et 3 tâches à la fois.",
+      "paid": "Pro : 20 $/mois ; Max : 200 $/mois."
+    },
+    "pricingEn": {
+      "free": "Free version: 300 credits per day and 3 tasks at once.",
+      "paid": "Pro: $20/month; Max: $200/month."
+    },
+    "defaultMonthlyPrice": 17.18,
+    "compareMonthlyPrice": 17.18,
+    "pricing_v5": {
+      "compare_price_monthly_eur": 17.18,
+      "compare_plan_name": "Pro",
+      "compare_plan_kind": "individual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://manus.im/pricing",
+      "source_domain": "manus.im",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Prix au mois. La page annonce une réduction à l'année.",
+        "La page affiche des dollars. Le montant en euros est une estimation.",
+        "Une tâche longue consomme plus de crédits qu'une courte. Le nombre exact varie."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "detailsSourceUrl": "https://manus.im/pricing",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Free",
+          "summary": "Pour essayer sur des tâches simples.",
+          "featureHighlights": [
+            "300 crédits par jour",
+            "3 tâches à la fois",
+            "Manus 2.0 Lite"
+          ]
+        },
+        {
+          "planKey": "pro",
+          "detailsSourceUrl": "https://manus.im/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 20,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Pro",
+          "summary": "Pour un usage régulier au travail.",
+          "featureHighlights": [
+            "4 000 crédits par mois",
+            "20 tâches à la fois",
+            "Manus 2.0 et 2.0 Max"
+          ]
+        },
+        {
+          "planKey": "max",
+          "detailsSourceUrl": "https://manus.im/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 200,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Max",
+          "summary": "Pour lui confier de gros volumes.",
+          "featureHighlights": [
+            "40 000 crédits par mois",
+            "Paiement à l'usage ensuite",
+            "Assistance prioritaire"
+          ]
+        }
+      ],
+      "cautionsEn": [
+        "Monthly price. The page announces a discount for paying yearly.",
+        "The page shows dollars. The euro amount is an estimate.",
+        "A long task uses more credits than a short one. The exact number varies."
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": 17.18,
+      "compare_plan_name": "Pro",
+      "compare_plan_kind": "individual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-26",
+      "official_source_url": "https://manus.im/pricing",
+      "source_domain": "manus.im",
+      "location_sensitive": false,
+      "usage_sensitive": true,
+      "cautions": [
+        "Monthly price. The page announces a discount for paying yearly.",
+        "The page shows dollars. The euro amount is an estimate.",
+        "A long task uses more credits than a short one. The exact number varies."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "detailsSourceUrl": "https://manus.im/pricing",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Free",
+          "summary": "To try it on simple tasks.",
+          "featureHighlights": [
+            "300 credits per day",
+            "3 tasks at once",
+            "Manus 2.0 Lite"
+          ]
+        },
+        {
+          "planKey": "pro",
+          "detailsSourceUrl": "https://manus.im/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 20,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Pro",
+          "summary": "For regular use at work.",
+          "featureHighlights": [
+            "4,000 credits per month",
+            "20 tasks at once",
+            "Manus 2.0 and 2.0 Max"
+          ]
+        },
+        {
+          "planKey": "max",
+          "detailsSourceUrl": "https://manus.im/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 200,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "France",
+          "observedLocale": "en",
+          "observedOn": "2026-12-26",
+          "lastConfirmedOn": "2026-12-26",
+          "displayName": "Max",
+          "summary": "For handing it large volumes.",
+          "featureHighlights": [
+            "40,000 credits per month",
+            "Pay as you go afterwards",
+            "Priority support"
+          ]
+        }
+      ]
+    },
+    "websiteUrl": "https://manus.im/",
+    "affiliateLink": "",
+    "logo": "https://manus.im/favicon.ico",
+    "ogImageUrl": "https://files.manuscdn.com/webapp/media/ogBanner.png",
+    "pros": [
+      "Rend un fichier, un site ou des slides, pas juste un texte.",
+      "Tu peux suivre le travail et le corriger.",
+      "Se branche à Gmail, Notion, Slack et GitHub.",
+      "Les crédits achetés en plus n'expirent pas."
+    ],
+    "prosEn": [
+      "Hands back a file, a site or slides, not just text.",
+      "You can follow the work and correct it.",
+      "Connects to Gmail, Notion, Slack and GitHub.",
+      "Extra credits you buy do not expire."
+    ],
+    "cons": [
+      "Le coût d'une tâche varie selon sa difficulté.",
+      "Les crédits de l'offre repartent à zéro chaque mois.",
+      "Trop lourd pour une simple question.",
+      "Un résultat soigné peut contenir une erreur."
+    ],
+    "consEn": [
+      "A task's cost varies with its difficulty.",
+      "Plan credits reset every month.",
+      "Too heavy for a simple question.",
+      "A polished result can still contain an error."
+    ],
+    "useCases": [
+      "Comparer des concurrents dans un tableau.",
+      "Préparer une première version de présentation.",
+      "Créer une page de lancement à retravailler."
+    ],
+    "useCasesEn": [
+      "Compare competitors in a table.",
+      "Prepare a first version of a deck.",
+      "Build a launch page to refine."
+    ],
+    "relevantFor": [
+      "Consultants qui font des recherches longues",
+      "Fondateurs seuls",
+      "Freelances qui préparent des dossiers"
+    ],
+    "relevantForEn": [
+      "Consultants who do long research",
+      "Solo founders",
+      "Freelancers who prepare files for clients"
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu délègues des tâches en plusieurs étapes.",
+        "Tu sais décrire le résultat attendu."
+      ],
+      "avoidIf": [
+        "Tu poses surtout des questions courtes.",
+        "Tu manipules des données confidentielles."
+      ],
+      "threshold": "Confie-lui une vraie tâche avec les crédits gratuits. Passe à Pro si le résultat te fait gagner une demi-journée, relecture comprise."
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You delegate tasks with several steps.",
+        "You can describe the result you expect."
+      ],
+      "avoidIf": [
+        "You mostly ask short questions.",
+        "You handle confidential data."
+      ],
+      "threshold": "Give it one real task with the free credits. Move to Pro if the result saves you half a day, review included."
+    },
+    "alternatives": [
+      "chatgpt",
+      "claude",
+      "perplexity"
+    ],
+    "soloRelevance": "medium",
+    "teamRelevance": "medium",
+    "tool_type": "ia",
+    "substitutable": true,
+    "verticals": [
+      "consultant-b2b",
+      "fondateur-saas"
+    ],
+    "functional_needs": [
+      "ai-assistant",
+      "research",
+      "automation"
+    ],
+    "prescription_quality": "question",
+    "prescription_output": null,
+    "prescription_block_reasons": [],
+    "prescription_context_questions": [
+      "primary_ai_tasks",
+      "daily_usage_intensity",
+      "team_requirement",
+      "privacy_requirement"
+    ],
+    "substitution_cluster_v2": "ai-agent",
+    "decision_policy_v3": {
+      "auto_cancel_allowed": false,
+      "auto_replace_allowed": false,
+      "auto_downgrade_allowed": true,
+      "requires_context_questions": true,
+      "never_auto_cancel_reason": null,
+      "default_decision_lane": "review_then_prescribe"
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 4,
+      "puissance": 5,
+      "reversibilite": 3,
+      "notedOn": "2026-12-26",
+      "lastActivityVerifiedOn": "2026-12-26",
+      "evidence": {
+        "valeurAjoutee": "Rend des fichiers, des slides et des sites, selon les crédits. Source : manus.im/pricing, 26 décembre 2026.",
+        "simplicite": "Une phrase suffit pour lancer, mais il faut cadrer pour éviter de gaspiller des crédits. Lecture des pages officielles, sans essai du produit. Source : manus.im/docs, 26 décembre 2026.",
+        "utilisation": "Web, ordinateur, mobile et connexions à d'autres applications. Source : manus.im/docs, 26 décembre 2026.",
+        "puissance": "Tâches longues, recherche large, sites et automatisations. Source : manus.im/docs, 26 décembre 2026.",
+        "reversibilite": "Les fichiers produits se récupèrent ; les automatisations sont à refaire ailleurs. Source : manus.im/docs, 26 décembre 2026."
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Hands back files, slides and websites, depending on credits. Source: manus.im/pricing, December 26, 2026.",
+        "simplicite": "One sentence starts it, but you need clear limits to avoid wasting credits. Based on official pages, not on product use. Source: manus.im/docs, December 26, 2026.",
+        "utilisation": "Web, desktop, mobile and connections to other apps. Source: manus.im/docs, December 26, 2026.",
+        "puissance": "Long tasks, wide research, websites and automations. Source: manus.im/docs, December 26, 2026.",
+        "reversibilite": "The files it makes can be kept; automations must be rebuilt elsewhere. Source: manus.im/docs, December 26, 2026."
+      }
+    },
+    "tagline": {
+      "fr": "Un assistant qui va au bout de la tâche",
+      "en": "An assistant that finishes the task"
+    },
+    "seo": {
+      "metaDescription": "Manus : avis, prix et limites de l'agent IA qui travaille par étapes. Ce que le gratuit permet, et comment éviter de brûler tes crédits.",
+      "metaDescriptionEn": "Manus: review, pricing and limits of the AI agent that works step by step. What the free plan allows, and how to avoid burning your credits.",
+      "presentationTitleFr": "Manus : l'agent IA qui finit la tâche",
+      "presentationTitleEn": "Manus: the AI agent that finishes the task",
+      "idealForFr": "Consultants, fondateurs et freelances qui délèguent des tâches longues.",
+      "idealForEn": "Consultants, founders and freelancers who delegate long tasks.",
+      "presentationMetaDescriptionFr": "Ce que Manus sait rendre, ce qui le distingue d'un chatbot et comment cadrer une demande sans gaspiller tes crédits.",
+      "presentationMetaDescriptionEn": "What Manus can hand back, how it differs from a chatbot and how to frame a request without wasting your credits.",
+      "prixTitleFr": "Prix de Manus : gratuit, Pro à {price}/mois",
+      "prixTitleEn": "Manus pricing: free, Pro at {price}/month",
+      "prixMetaDescriptionFr": "Prix de Manus vérifiés le {verified} : version gratuite, Pro à {price}/mois et Max. Crédits, tâches à la fois et modèles par offre.",
+      "prixMetaDescriptionEn": "Manus pricing checked on {verified}: free version, Pro at {price}/month and Max. Credits, tasks at once and models per plan.",
+      "altTitleFr": "Alternatives à Manus : ChatGPT, Claude, Perplexity",
+      "altTitleEn": "Manus alternatives: ChatGPT, Claude, Perplexity",
+      "altMetaDescriptionFr": "Un agent qui travaille seul ou un assistant qui répond ? ChatGPT, Claude et Perplexity comparés à Manus.",
+      "altMetaDescriptionEn": "An agent that works alone or an assistant that answers? ChatGPT, Claude and Perplexity compared with Manus.",
+      "avisTitleFr": "Avis Manus : utile pour un indépendant ?",
+      "avisTitleEn": "Manus review: useful for a freelancer?",
+      "avisMetaDescriptionFr": "Avis Manus, noté {rating} : fort sur les longues recherches, mais les crédits partent vite si ta demande est floue.",
+      "avisMetaDescriptionEn": "Manus review, rated {rating}: strong on long research, but credits go fast if your request is vague."
     },
     "lifecycle": {
       "status": "active",

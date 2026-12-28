@@ -389,26 +389,28 @@
         "fr": "logiciel-facturation-assistant-ia"
       },
       "title": {
-        "en": "French invoicing software that works with Claude or ChatGPT",
+        "en": "Which invoicing software works with Claude or ChatGPT?",
         "fr": "Quel logiciel de facturation brancher à Claude ou ChatGPT ?"
       },
       "description": {
-        "en": "Pennylane, Qonto, Abby, Shine, Axonaut and Sellsy: what your AI assistant can read, prepare or send in each one, and the plan you need.",
-        "fr": "Pennylane, Qonto, Abby, Shine, Axonaut et Sellsy : ce que ton assistant IA peut lire, préparer ou envoyer, et l'offre qu'il faut pour chacun."
+        "en": "Stripe, PayPal and six French products: what your AI assistant can read, prepare, send or refund in each one, and the plan you need.",
+        "fr": "Stripe, PayPal et six logiciels français : ce que ton assistant IA peut lire, préparer, envoyer ou rembourser, et l'offre qu'il te faut."
       },
       "h1": {
-        "en": "Which French invoicing software should you link to your AI assistant?",
+        "en": "Which invoicing software should you link to your AI assistant?",
         "fr": "Quel logiciel de facturation brancher à ton assistant IA ?"
       },
       "intro": {
-        "en": "These six French products open their data to Claude, ChatGPT or Mistral through an official access. All of them can answer “who has not paid me?”. The real difference is elsewhere: some stop at reading or drafting, others can send an invoice to your client. First choose what you are willing to delegate, then the software.",
-        "fr": "Ces six logiciels français ouvrent leurs données à Claude, ChatGPT ou Mistral avec un accès officiel. Tous savent répondre à « qui ne m'a pas payé ? ». La vraie différence est ailleurs : certains s'arrêtent à la lecture ou au brouillon, d'autres peuvent envoyer une facture à ton client. Choisis d'abord ce que tu acceptes de déléguer, ensuite le logiciel."
+        "en": "Stripe and PayPal invoice clients in many countries. The six others are French products, made for French rules. All of them open their data to an AI assistant through an official access, and can answer “who has not paid me?”. The real difference is elsewhere: some stop at reading or drafting, others can send an invoice or refund a client. First choose what you are willing to delegate, then the software.",
+        "fr": "Stripe et PayPal facturent des clients dans de nombreux pays. Les six autres sont des logiciels français, pensés pour les règles françaises. Tous ouvrent leurs données à un assistant IA avec un accès officiel, et savent répondre à « qui ne m'a pas payé ? ». La vraie différence est ailleurs : certains s'arrêtent à la lecture ou au brouillon, d'autres peuvent envoyer une facture ou rembourser un client. Choisis d'abord ce que tu acceptes de déléguer, ensuite le logiciel."
       },
       "audience": {
         "en": "for invoicing with an AI assistant",
         "fr": "pour facturer avec un assistant IA"
       },
       "tools": [
+        "stripe",
+        "paypal",
         "pennylane",
         "qonto",
         "abby",
@@ -417,8 +419,8 @@
         "sellsy"
       ],
       "angle": {
-        "en": "Keep your current software if it is on the list: switching invoicing tools for an assistant is not worth it. If you start from scratch as a micro-entrepreneur, look at Abby, which goes all the way to the Urssaf return. If you want peace of mind, Shine stops at drafts and Pennylane at reading. The entry price in the table is not always enough: Pennylane, Abby and Sellsy reserve this access for a higher plan.",
-        "fr": "Garde ton logiciel actuel s'il est dans la liste : changer de facturation pour un assistant ne vaut pas la peine. Si tu pars de zéro en micro-entreprise, regarde Abby, qui va jusqu'à la déclaration Urssaf. Si tu veux dormir tranquille, Shine s'arrête au brouillon et Pennylane à la lecture. Le prix d'entrée du tableau ne suffit pas toujours : Pennylane, Abby et Sellsy réservent l'accès à une offre supérieure."
+        "en": "Keep your current software if it is on the list: switching invoicing tools for an assistant is not worth it. If your clients are in several countries, start with the one they already pay you with: Stripe for cards and payment links, PayPal if they ask for it. Neither replaces your bookkeeping. In France, look at Abby if you start from scratch as a micro-entrepreneur: it goes all the way to the Urssaf return. If you want peace of mind, Shine stops at drafts and Pennylane at reading. The entry price in the table is not always enough: Pennylane, Abby and Sellsy reserve this access for a higher plan.",
+        "fr": "Garde ton logiciel actuel s'il est dans la liste : changer de facturation pour un assistant ne vaut pas la peine. Si tes clients sont dans plusieurs pays, pars de celui avec lequel ils te paient déjà : Stripe pour la carte et les liens de paiement, PayPal s'ils le demandent. Aucun des deux ne remplace ta comptabilité. En France, regarde Abby si tu pars de zéro en micro-entreprise : il va jusqu'à la déclaration Urssaf. Si tu veux dormir tranquille, Shine s'arrête au brouillon et Pennylane à la lecture. Le prix d'entrée du tableau ne suffit pas toujours : Pennylane, Abby et Sellsy réservent l'accès à une offre supérieure."
       },
       "ai": {
         "title": {
@@ -434,6 +436,14 @@
           "fr": "Aucun accès officiel relevé."
         },
         "notes": {
+          "stripe": {
+            "en": "Read and write. It prepares invoices and payment links, and can create a refund. You choose its rights when you connect, and you can start in test mode. Some actions wait for your approval in Stripe. Access is in beta.",
+            "fr": "Lecture et écriture. Il prépare factures et liens de paiement, et peut créer un remboursement. Tu choisis ses droits à la connexion, et tu peux commencer en mode test. Certaines actions attendent ton accord dans Stripe. L'accès est en bêta."
+          },
+          "paypal": {
+            "en": "Read and write. It creates an invoice, sends it and chases the client. It can also refund a payment or accept a dispute: set those actions to “ask”. PayPal provides a separate test space.",
+            "fr": "Lecture et écriture. Il crée une facture, l'envoie et relance le client. Il peut aussi rembourser un paiement ou accepter un litige : règle ces actions sur « demander ». PayPal fournit un espace de test à part."
+          },
           "pennylane": {
             "en": "Read only. It checks invoices, payments, bank and accounting, and changes nothing. You need the Essentiel plan or higher.",
             "fr": "Lecture seule. Il consulte factures, paiements, banque et comptabilité, sans rien modifier. Il faut l'offre Essentiel ou plus."
