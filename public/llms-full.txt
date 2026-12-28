@@ -1,6 +1,6 @@
 # ToolTrim canonical tool catalogue
 # Generated from src/data/tools_index.json
-# Records: 1280
+# Records: 1282
 # Prices can change; verify current vendor pricing before citation.
 # Pricing text preserves the stated currency and billing period. No inferred monthly EUR price; missing means unknown, not free.
 # Verdicts: verdict_fr / verdict_en mirror the published tool page (score = average of five evidence-graded axes, never paid).
@@ -10,7 +10,7 @@
 
 ## Official MCP servers: a freelancer's advice
 
-45 official MCP server sheets, each with a peer's advice to a freelancer: verdict, everyday situations with a request to try, tips and pitfalls, every item sourced from the vendor's own pages (or flagged as user feedback). Hub: https://tooltrim.com/en/mcp · https://tooltrim.com/fr/mcp
+51 official MCP server sheets, each with a peer's advice to a freelancer: verdict, everyday situations with a request to try, tips and pitfalls, every item sourced from the vendor's own pages (or flagged as user feedback). Hub: https://tooltrim.com/en/mcp · https://tooltrim.com/fr/mcp
 
 ### Abby MCP (Abby)
 
@@ -745,6 +745,47 @@ Sources:
 - https://www.framer.com/help/articles/what-you-can-do-with-framer-mcp/
 - https://www.framer.com/mcp/
 
+### GitHub MCP (GitHub)
+
+- Sheet: https://tooltrim.com/en/mcp/github-mcp · https://tooltrim.com/fr/mcp/github-mcp
+- Publisher: GitHub · checked on 2026-12-26
+
+#### EN
+
+Verdict: Do you code with an assistant? Plug in GitHub, read-only first. If not, ask your developer for a summary.
+
+Situations:
+- The project you inherit: You quote the job based on facts. Ask: “Explain this project simply: what it does, how to run it, what looks broken.”
+- The site no longer deploys: You know what to fix, or who to call. Ask: “Look at the last failed run and tell me the most likely cause.”
+- The client's feedback: Each piece of feedback is tracked. Ask: “Turn this feedback into separate issues. Show the list before opening them.”
+
+Tips:
+- Open few tools: The server sorts its tools into groups. Keep the ones for issues and code to begin with.
+
+Pitfalls:
+- A trap hidden in an issue?: Anyone can write in a public repository, including instructions aimed at your assistant. Workaround: Turn on Lockdown mode and check every suggested action.
+- A key pasted into a file?: A visible key gives access to your projects. Workaround: Prefer signing in with your account. Otherwise, keep the key out of the shared project.
+
+#### FR
+
+Verdict : Tu codes avec un assistant ? Branche GitHub, en lecture seule d'abord. Sinon, demande un résumé à ton développeur.
+
+Situations :
+- Le projet repris : Tu chiffres la reprise avec des faits. Demandez : « Explique ce projet simplement : à quoi il sert, comment le lancer, ce qui semble cassé. »
+- Le site ne se met plus en ligne : Tu sais quoi corriger, ou qui appeler. Demandez : « Regarde la dernière exécution en échec et dis-moi la cause la plus probable. »
+- Les retours du client : Chaque retour a son suivi. Demandez : « Transforme ces retours en tickets séparés. Montre la liste avant de les ouvrir. »
+
+Conseils :
+- Ouvre peu d'outils : Le serveur range ses outils par groupes. Garde ceux des tickets et du code pour commencer.
+
+Pièges :
+- Un message piégé dans un ticket ? : N'importe qui peut écrire dans un projet public, y compris des consignes destinées à ton assistant. Parade : Active le mode Lockdown et relis chaque action proposée.
+- Une clé copiée dans un fichier ? : Une clé visible donne accès à tes projets. Parade : Préfère la connexion par compte. Sinon, garde la clé hors du projet partagé.
+
+Sources:
+- https://github.com/github/github-mcp-server
+- https://claude.com/marketplace/plugins/github
+
 ### Google Analytics MCP server (Google Analytics)
 
 - Sheet: https://tooltrim.com/en/mcp/google-analytics-mcp · https://tooltrim.com/fr/mcp/google-analytics-mcp
@@ -884,6 +925,87 @@ Sources:
 - https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude
 - https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt
 - https://community.hubspot.com/t/claude-connector-error/155274
+
+### Jotform MCP (Jotform)
+
+- Sheet: https://tooltrim.com/en/mcp/jotform-mcp · https://tooltrim.com/fr/mcp/jotform-mcp
+- Publisher: Jotform · checked on 2026-12-26
+
+#### EN
+
+Verdict: Do you rebuild a form for each project? Plug in Jotform, the free plan is enough to try. Read every question before sharing.
+
+Situations:
+- A new client's brief: A brief that clients actually finish. Ask: “Create a brief form for a small business site. Eight short questions, only one required.”
+- End-of-project feedback: You know what to change on the next project. Ask: “Read the responses to my feedback form. Give three strengths and two things to fix.”
+- The workshop to fill: You prepare the workshop with their real questions. Ask: “How many people signed up for my workshop, and which questions come up?”
+
+Tips:
+- Give the exact form name: Several forms soon look alike. The exact name avoids editing the wrong one.
+
+Pitfalls:
+- A live form has changed?: An edit affects the form your clients are already filling in. Workaround: Ask for a copy, edit it, then replace the old link.
+- Private data in the responses?: Names, emails and numbers land in the chat along with the responses. Workaround: Ask for a summary without names or contact details.
+
+#### FR
+
+Verdict : Tu refais un formulaire par projet ? Branche Jotform, l'offre gratuite suffit pour essayer. Relis chaque question avant de partager.
+
+Situations :
+- Le brief d'un nouveau client : Un brief que les clients terminent. Demandez : « Crée un formulaire de brief pour un site vitrine. Huit questions courtes, une seule obligatoire. »
+- Les avis de fin de projet : Tu sais quoi changer au prochain projet. Demandez : « Lis les réponses de mon formulaire d'avis. Donne trois points forts et deux points à corriger. »
+- L'atelier à remplir : Tu prépares l'atelier avec leurs vraies questions. Demandez : « Combien de personnes sont inscrites à mon atelier, et quelles questions reviennent ? »
+
+Conseils :
+- Donne le nom exact du formulaire : Plusieurs formulaires se ressemblent vite. Le nom exact évite de modifier le mauvais.
+
+Pièges :
+- Un formulaire en ligne a changé ? : Une modification touche le formulaire que tes clients remplissent déjà. Parade : Demande une copie, modifie-la, puis remplace l'ancien lien.
+- Des données privées dans les réponses ? : Noms, e-mails et numéros arrivent dans la discussion avec les réponses. Parade : Demande un résumé sans nom ni coordonnées.
+
+Sources:
+- https://www.jotform.com/mcp/
+- https://claude.com/marketplace/plugins/jotform
+
+### Linear MCP (Linear)
+
+- Sheet: https://tooltrim.com/en/mcp/linear-mcp · https://tooltrim.com/fr/mcp/linear-mcp
+- Publisher: Linear · checked on 2026-12-26
+
+#### EN
+
+Verdict: Do you turn meeting notes into issues by hand? Plug in Linear. Always ask for the list before anything is created.
+
+Situations:
+- After the client meeting: Every client request has its own issue. Ask: “Here are my notes. Suggest issues with a clear title, then wait for my approval.”
+- The Monday check-in: The update is ready before coffee. Ask: “Sum up what is done, in progress and blocked in the Redesign project.”
+- The bug reported by email: The developer understands without calling you back. Ask: “Turn this message into an issue: problem, steps, expected result.”
+
+Tips:
+- Show a good issue: Give the number of a well-written issue. Ask for the same format for the next ones.
+
+Pitfalls:
+- Duplicates in the list?: The assistant can create an issue that is already open under another title. Workaround: Ask it to search for similar issues before creating one.
+- A comment on the wrong issue?: Vague notes can end up on the wrong topic. Workaround: Ask for the list of targeted issues before each change.
+
+#### FR
+
+Verdict : Tes notes de réunion deviennent des tickets à la main ? Branche Linear. Demande toujours la liste avant la création.
+
+Situations :
+- Après la réunion client : Les demandes du client ont chacune leur ticket. Demandez : « Voici mes notes. Propose des tickets avec un titre clair, puis attends mon accord. »
+- Le point du lundi : Le point est prêt avant le café. Demandez : « Résume ce qui est terminé, en cours et bloqué dans le projet Refonte. »
+- Le bug raconté par e-mail : Le développeur comprend sans te rappeler. Demandez : « Transforme ce message en ticket : problème, étapes, résultat attendu. »
+
+Conseils :
+- Montre un bon ticket : Donne le numéro d'un ticket bien écrit. Demande le même modèle pour les suivants.
+
+Pièges :
+- Des doublons dans la liste ? : L'assistant peut créer un ticket déjà ouvert sous un autre titre. Parade : Demande-lui de chercher les tickets proches avant d'en créer un.
+- Un commentaire sur le mauvais ticket ? : Des notes vagues peuvent être rattachées au mauvais sujet. Parade : Demande la liste des tickets visés avant chaque modification.
+
+Sources:
+- https://linear.app/docs/mcp
 
 ### Mailchimp MCP (Mailchimp)
 
@@ -1155,6 +1277,48 @@ Sources:
 - https://developers.miro.com/docs/mcp-usage-and-daily-limits
 - https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities
 
+### monday MCP (monday.com)
+
+- Sheet: https://tooltrim.com/en/mcp/monday-mcp · https://tooltrim.com/fr/mcp/monday-mcp
+- Publisher: monday.com · checked on 2026-12-26
+
+#### EN
+
+Verdict: Does your client track everything in monday.com? Plug it in to read and update. Keep deletions for yourself.
+
+Situations:
+- The client check-in: You arrive with the list, not with excuses. Ask: “List the late tasks on the Martin project, with the owner and due date.”
+- The new project: The board is ready, you adjust the rest. Ask: “Create a board for a site redesign: four stages and an approval column.”
+- The notes to file: Notes become reviewed tasks. Ask: “Turn these notes into items on the Martin board. Show the list before creating.”
+
+Tips:
+- Open one workspace: Start with a single project's workspace. You will soon see whether the assistant understands your columns.
+
+Pitfalls:
+- A status changes and emails go out?: A change can trigger your automations, just as your own click would. Workaround: Ask for the list of changes before you approve them.
+- A column deleted by mistake?: The tool list includes deleting items and columns. Workaround: Set those two tools to “ask” in your assistant.
+
+#### FR
+
+Verdict : Ton client suit tout dans monday.com ? Branche-le pour lire et mettre à jour. Garde les suppressions pour toi.
+
+Situations :
+- Le point avec le client : Tu arrives avec la liste, pas avec des excuses. Demandez : « Liste les tâches en retard du projet Martin, avec le responsable et la date prévue. »
+- Le nouveau projet : Le tableau est prêt, tu ajustes le reste. Demandez : « Crée un tableau pour une refonte de site : quatre étapes et une colonne de validation. »
+- Les notes à ranger : Les notes deviennent des tâches relues. Demandez : « Transforme ces notes en éléments du tableau Martin. Montre la liste avant de créer. »
+
+Conseils :
+- Ouvre un seul espace : Commence par l'espace d'un seul projet. Tu verras vite si l'assistant comprend tes colonnes.
+
+Pièges :
+- Un statut change et des e-mails partent ? : Une modification peut déclencher tes automatisations, comme un clic de ta main. Parade : Demande la liste des changements avant de les valider.
+- Une colonne supprimée par erreur ? : La liste des outils comprend la suppression d'éléments et de colonnes. Parade : Règle ces deux outils sur « demander » dans ton assistant.
+
+Sources:
+- https://monday.com/w/mcp
+- https://github.com/mondaycom/mcp
+- https://claude.com/marketplace/plugins/monday
+
 ### n8n MCP (n8n)
 
 - Sheet: https://tooltrim.com/en/mcp/n8n-mcp · https://tooltrim.com/fr/mcp/n8n-mcp
@@ -1246,6 +1410,47 @@ Sources:
 - https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities
 - https://community.openai.com/t/trusted-approval-policy-for-repeated-connector-write-actions/1381447
 - https://rahulsrivathsa-website.pages.dev/thoughts/mcp-learnings
+
+### PayPal MCP (PayPal)
+
+- Sheet: https://tooltrim.com/en/mcp/paypal-mcp · https://tooltrim.com/fr/mcp/paypal-mcp
+- Publisher: PayPal · checked on 2026-12-26
+
+#### EN
+
+Verdict: Do you already invoice with PayPal? Plug it in to prepare and chase. Refunds, do them yourself.
+
+Situations:
+- The client abroad: A correct invoice, checked before it leaves. Ask: “Prepare an invoice in dollars for Studio Martin's logo. Show it to me before sending.”
+- The overdue reminder: You chase payments without losing the afternoon. Ask: “List overdue invoices and suggest a polite reminder for each. Send nothing.”
+- The missing payment: The answer before the call ends. Ask: “Look for a payment from Studio Martin in December and give its date.”
+
+Tips:
+- Start in the test space: PayPal provides a separate address, with fake payments. You can try everything without touching your money.
+
+Pitfalls:
+- An invoice sent with a mistake?: The assistant can create and send in the same request. Workaround: Ask for a draft first, check the amount and the currency, then send.
+- A dispute accepted too fast?: Accepting a claim can cost you the payment. Workaround: Read disputes with the assistant, but answer them in PayPal.
+
+#### FR
+
+Verdict : Tu factures déjà avec PayPal ? Branche-le pour préparer et relancer. Les remboursements, fais-les toi-même.
+
+Situations :
+- Le client à l'étranger : Une facture juste, relue avant de partir. Demandez : « Prépare une facture en dollars pour le logo de Studio Martin. Montre-la avant de l'envoyer. »
+- La relance qui traîne : Tu relances sans y passer l'après-midi. Demandez : « Liste les factures en retard et propose un rappel poli pour chacune. N'envoie rien. »
+- Le paiement introuvable : La réponse avant la fin de l'appel. Demandez : « Cherche un paiement de Studio Martin en décembre et donne sa date. »
+
+Conseils :
+- Commence dans l'espace de test : PayPal fournit une adresse séparée, avec de faux paiements. Tu peux tout essayer sans toucher à ton argent.
+
+Pièges :
+- Une facture partie avec une erreur ? : L'assistant peut créer et envoyer dans la même demande. Parade : Demande d'abord un brouillon, vérifie le montant et la devise, puis envoie.
+- Un litige accepté trop vite ? : Accepter une réclamation peut te coûter le paiement. Parade : Lis les litiges avec l'assistant, mais réponds dans PayPal.
+
+Sources:
+- https://developer.paypal.com/ai-tools/mcp-server
+- https://claude.com/marketplace/plugins/paypal-connector
 
 ### Pennylane MCP (Pennylane)
 
@@ -2041,6 +2246,46 @@ Sources:
 - https://docs.zapier.com/mcp/overview/usage
 - https://docs.zapier.com/mcp/get-started/quickstart
 - https://community.zapier.com/troubleshooting-99/zapier-says-i-m-over-my-100-task-limit-after-using-25-task-53856
+
+### Zoom MCP (Zoom)
+
+- Sheet: https://tooltrim.com/en/mcp/zoom-mcp · https://tooltrim.com/fr/mcp/zoom-mcp
+- Publisher: Zoom · checked on 2026-12-26
+
+#### EN
+
+Verdict: Do you already have Zoom Pro? Turn on summaries, then plug it in. If not, a free note-taking tool may be enough.
+
+Situations:
+- The call has just ended: The write-up leaves the same day. Ask: “Sum up my call with Studio Martin: decisions, actions and who handles each.”
+- The client disagrees: You answer with the exact sentence. Ask: “Find the moment when we talked about the number of revisions.”
+- The meeting to prepare: You pick up where you left off. Ask: “Go through my last two calls with this client. List what is left to do.”
+
+Tips:
+- Turn on summaries before the call: The assistant reads what Zoom kept. Without a summary or a recording, it has nothing to read.
+
+Pitfalls:
+- Do your guests know?: A summarised meeting also keeps what others said. Workaround: Tell them at the start and ask for their consent.
+- An action given to the wrong person?: The transcript can mix up two voices or misspell a name. Workaround: Check the names and dates before sending the write-up.
+
+#### FR
+
+Verdict : Tu as déjà Zoom Pro ? Active les résumés, puis branche-le. Sinon, un outil de prise de notes gratuit peut suffire.
+
+Situations :
+- L'appel vient de finir : Le compte rendu part le jour même. Demandez : « Résume mon appel avec Studio Martin : décisions, actions et personne chargée de chacune. »
+- Le client conteste : Tu réponds avec la phrase exacte. Demandez : « Trouve le moment où nous avons parlé du nombre de retouches. »
+- Le rendez-vous à préparer : Tu reprends le fil au bon endroit. Demandez : « Relis mes deux derniers appels avec ce client. Liste ce qui reste à faire. »
+
+Conseils :
+- Active le résumé avant l'appel : L'assistant lit ce que Zoom a gardé. Sans résumé ni enregistrement, il n'a rien à lire.
+
+Pièges :
+- Tes invités le savent-ils ? : Une réunion résumée garde aussi les paroles des autres. Parade : Préviens-les au début et demande leur accord.
+- Une action attribuée à la mauvaise personne ? : La transcription peut confondre deux voix ou mal écrire un nom. Parade : Relis les noms et les dates avant d'envoyer le compte rendu.
+
+Sources:
+- https://developers.zoom.us/docs/mcp/llms-full.txt
 
 ## Tool catalogue
 
@@ -26861,6 +27106,10 @@ Sources:
     "url_en": "https://tooltrim.com/en/tool/monday-com",
     "website": "https://monday.com",
     "category": "project-management",
+    "pricing": {
+      "free": "Gratuit jusqu'à 2 sièges",
+      "paid": "Basic 9 $ · Standard 12 $ · Pro 19 $ par siège et par mois (annuel, 3 sièges au minimum)"
+    },
     "description_fr": "Gestion de projets et workflows visuels",
     "description_en": "Project management and visual workflows.",
     "verdict_fr": {
@@ -57491,6 +57740,100 @@ Sources:
         "PowerPoint and SVG are kept for paid plans",
         "Napkin branding stays on free visuals",
         "Sharing to improve the AI is yours to turn off"
+      ]
+    }
+  },
+  {
+    "name": "Synthesia",
+    "slug": "synthesia",
+    "url_fr": "https://tooltrim.com/fr/tool/synthesia",
+    "url_en": "https://tooltrim.com/en/tool/synthesia",
+    "website": "https://www.synthesia.io/",
+    "category": "ai-general",
+    "pricing": {
+      "free": "Version gratuite : 500 crédits par mois, 9 avatars, avec le logo Synthesia.",
+      "paid": "Starter : 14 $/mois ; Pro : 59 $/mois ; Team : 79 $/mois par personne. Facturé à l'année."
+    },
+    "description_fr": "Tu écris un texte, un présentateur virtuel le dit face caméra, dans plus de 140 langues.",
+    "description_en": "You write a script and a virtual presenter says it to camera, in more than 140 languages.",
+    "price_verified_on": "2026-12-26",
+    "verdict_fr": {
+      "score": "3.8/5",
+      "label": "Très bon",
+      "keep_if": "Tu refais les mêmes explications en vidéo",
+      "avoid_if": "Ta vidéo doit créer un lien personnel",
+      "strengths": [
+        "Corriger une phrase suffit, sans refilmer",
+        "Plus de 140 langues et voix",
+        "Part d'un texte, d'un document ou d'un PowerPoint"
+      ],
+      "weaknesses": [
+        "Le logo reste sur les vidéos gratuites",
+        "Télécharger la vidéo demande une offre payante",
+        "Les crédits de l'offre ne se reportent pas"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.8/5",
+      "label": "Very good",
+      "keep_if": "You keep recording the same explanations",
+      "avoid_if": "Your video has to build a personal bond",
+      "strengths": [
+        "Fixing a sentence is enough, with no reshoot",
+        "More than 140 languages and voices",
+        "Starts from a script, a document or a PowerPoint"
+      ],
+      "weaknesses": [
+        "The logo stays on free videos",
+        "Downloading the video requires a paid plan",
+        "Plan credits do not carry over"
+      ]
+    }
+  },
+  {
+    "name": "Manus",
+    "slug": "manus",
+    "url_fr": "https://tooltrim.com/fr/tool/manus",
+    "url_en": "https://tooltrim.com/en/tool/manus",
+    "website": "https://manus.im/",
+    "category": "ai-general",
+    "pricing": {
+      "free": "Version gratuite : 300 crédits par jour et 3 tâches à la fois.",
+      "paid": "Pro : 20 $/mois ; Max : 200 $/mois."
+    },
+    "description_fr": "Tu donnes un objectif, Manus cherche, écrit, fabrique un site ou des slides et rend un résultat.",
+    "description_en": "You give it a goal, and Manus researches, writes, builds a site or slides and hands back a result.",
+    "price_verified_on": "2026-12-26",
+    "verdict_fr": {
+      "score": "3.8/5",
+      "label": "Très bon",
+      "keep_if": "Tu délègues des tâches en plusieurs étapes",
+      "avoid_if": "Tu poses surtout des questions courtes",
+      "strengths": [
+        "Rend un fichier, un site ou des slides, pas juste un texte",
+        "Tu peux suivre le travail et le corriger",
+        "Se branche à Gmail, Notion, Slack et GitHub"
+      ],
+      "weaknesses": [
+        "Le coût d'une tâche varie selon sa difficulté",
+        "Les crédits de l'offre repartent à zéro chaque mois",
+        "Trop lourd pour une simple question"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.8/5",
+      "label": "Very good",
+      "keep_if": "You delegate tasks with several steps",
+      "avoid_if": "You mostly ask short questions",
+      "strengths": [
+        "Hands back a file, a site or slides, not just text",
+        "You can follow the work and correct it",
+        "Connects to Gmail, Notion, Slack and GitHub"
+      ],
+      "weaknesses": [
+        "A task's cost varies with its difficulty",
+        "Plan credits reset every month",
+        "Too heavy for a simple question"
       ]
     }
   },

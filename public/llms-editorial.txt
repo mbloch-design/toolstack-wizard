@@ -2170,15 +2170,15 @@
     "slug": "logiciel-facturation-assistant-ia",
     "url": "https://tooltrim.com/fr/guide/logiciel-facturation-assistant-ia",
     "title": "Quel logiciel de facturation brancher à Claude ou ChatGPT ?",
-    "summary": "Pennylane, Qonto, Abby, Shine, Axonaut et Sellsy : ce que ton assistant IA peut lire, préparer ou envoyer, et l'offre qu'il faut pour chacun."
+    "summary": "Stripe, PayPal et six logiciels français : ce que ton assistant IA peut lire, préparer, envoyer ou rembourser, et l'offre qu'il te faut."
   },
   {
     "type": "guide",
     "language": "en",
     "slug": "invoicing-software-ai-assistant",
     "url": "https://tooltrim.com/en/guide/invoicing-software-ai-assistant",
-    "title": "French invoicing software that works with Claude or ChatGPT",
-    "summary": "Pennylane, Qonto, Abby, Shine, Axonaut and Sellsy: what your AI assistant can read, prepare or send in each one, and the plan you need."
+    "title": "Which invoicing software works with Claude or ChatGPT?",
+    "summary": "Stripe, PayPal and six French products: what your AI assistant can read, prepare, send or refund in each one, and the plan you need."
   },
   {
     "type": "guide",
