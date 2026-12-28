@@ -650,6 +650,11 @@
   composes: strong from "../atoms.module.css";
 }
 
+/* A small heading: the site's tight spacing is for large titles only. */
+h3.strong {
+  letter-spacing: 0;
+}
+
 /* A consequence's head row in the actions table (step 8d): its 20 px mark in its colour, the label in bold, the count,
    a quiet note at its right. */
 .sectionHead {
