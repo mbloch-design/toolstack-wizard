@@ -8,6 +8,7 @@ import ToolCardEditorial from '@/components/ToolCardEditorial';
 import Breadcrumb from '@/components/Breadcrumb';
 import { ArrowRight, ChevronDown, CheckCircle2, RefreshCw } from '@/lib/icons';
 import { ComparisonOfferLinks, ComparisonSourceLinks } from './ComparisonOutboundLinks';
+import { affiliateDisclosureText } from '@/lib/externalLink';
 import type { Tool } from '@/data/types';
 import type { CompareEditorialContent } from '@/pages/ComparePage';
 import { activeCampaignKlaviyoGuides, chatgptClaudeGuides, type ComparisonDecisionGuide } from '@/data/comparisonDecisionGuides';
@@ -47,6 +48,7 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
   const affiliateComparison = slugPair === 'activecampaign-vs-klaviyo';
   const newGuide = affiliateComparisonGuides[slugPair]?.[lang];
   const offers = comparisonOffers[slugPair];
+  const hasGetResponseOffer = offers?.some(offer => offer.affiliated && offer.name === 'GetResponse');
   const activeCampaignOffers = affiliateComparison ? [
     { name: 'ActiveCampaign', slug: 'activecampaign', url: 'https://try.activecampaign.com/twe5oenri4zv-b9q17i', affiliated: true, label: t('Essayer ActiveCampaign pendant 14 jours', 'Try ActiveCampaign for 14 days') },
     { name: 'Klaviyo', slug: 'klaviyo', url: 'https://www.klaviyo.com/pricing/', affiliated: false, primary: false, label: t('Voir les offres Klaviyo', 'View Klaviyo plans') },
@@ -81,6 +83,7 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
           {date && <time dateTime={date}>{t('Revue éditoriale', 'Editorial review')} · {new Date(`${date}T12:00:00Z`).toLocaleDateString(lang === 'fr' ? 'fr-FR' : 'en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })}</time>}
         </div>
         <h1 className="cp-vs-title">{toolA.name} <span>vs</span> {toolB.name}</h1>
+        {hasGetResponseOffer && <p className="td-stack-note">{affiliateDisclosureText(lang, 'getresponse')}</p>}
         <p className="cp-guide-intro">{reviewed?.intro || pick(content.framing, content.framingEn)}</p>
         {/* The duel, App Store style: two app cards face to face, each with
             its icon, pitch, price and ToolTrim score, one link per card. */}

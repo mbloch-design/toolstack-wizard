@@ -316,3 +316,18 @@ it('renders the verified PDF Agile primary href on its public EN fiche and no re
   expect(hero).toHaveAttribute('rel','sponsored noopener noreferrer');
   expect(container.querySelector('.td-editorial-official-link')).toHaveAttribute('href','https://www.pdfagile.com/');
 });
+
+it.each(['en','fr'] as const)('shows GetResponse disclosure before selling copy and CTA on public fiche (%s)', (lang) => {
+  loaders.summaries.mockReturnValue({tools:[]}); loaders.categories.mockReturnValue({categories:[]});
+  const Presentation = present();
+  const tool=mapToolFromJson({...raw,id:'getresponse',slug:'getresponse',name:'GetResponse',websiteUrl:'https://www.getresponse.com/',affiliateLink:'https://try.getresponsetoday.com/fixture',longDescriptionEn:'Actual product description.',useCases:['Public tool workflow'],useCasesEn:['Public tool workflow']});
+  const {container}=render(<MemoryRouter><Presentation tool={tool} tools={[]} categories={[]} lang={lang} currency={lang==='fr'?'EUR':'USD'} subPage="presentation" privateMode={false}/></MemoryRouter>);
+  const disclosure=container.querySelector('#tool-affiliate-disclosure')!;
+  const description=container.querySelector('.td-hero-desc')!;
+  const hero=container.querySelector('.td-hero-site-link')!;
+  expect(disclosure).toHaveTextContent(lang==='fr'?'ToolTrim est affilié à GetResponse':'ToolTrim is a GetResponse affiliate');
+  expect(disclosure.compareDocumentPosition(description) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  expect(disclosure.compareDocumentPosition(hero) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  expect(hero).toHaveAttribute('aria-describedby','tool-affiliate-disclosure');
+  expect(container.querySelectorAll('#tool-affiliate-disclosure')).toHaveLength(1);
+});

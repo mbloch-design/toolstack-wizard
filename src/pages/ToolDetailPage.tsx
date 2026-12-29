@@ -461,6 +461,7 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
     slug: tool.slug || tool.id, lang, context: 'fiche', fallback: safeAffiliateUrl,
   })) || safeWebsiteUrl;
   const primaryIsAffiliate = isAffiliateDestination(primaryCtaUrl, safeAffiliateUrl, safeWebsiteUrl);
+  const earlyAffiliateDisclosure = !privateMode && !authorMode && primaryIsAffiliate && (tool.slug || tool.id) === "getresponse";
   const officialWebsiteUrl = safeUntrackedSource(safeWebsiteUrl, safeAffiliateUrl, safeWebsiteUrl);
   const isFree        = displayPrice === 0 && !tool.pricing?.paid;
   const primaryCtaLabel = tool.slug === "tapstitch" ? t("Créer mon premier produit", "Create my first product") : (lang === "en" ? tool.affiliateCtaLabelEn : tool.affiliateCtaLabelFr) || t(`Visiter ${tool.name}`, `Visit ${tool.name}`);
@@ -674,6 +675,7 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                               <strong className="td-hero-promo-code">{tool.promoCode}</strong>
                             </span>}
                           </div>
+                          {earlyAffiliateDisclosure && <small id="tool-affiliate-disclosure" className="td-stack-note">{affiliateDisclosureText(lang, "getresponse")}</small>}
                           {(tool.shortDescription || editing) && (
                             <DescriptionTag className="td-hero-desc">
                               {editing ? editing.field([lang === "en" ? "shortDescriptionEn" : "shortDescription"], t(tool.shortDescription, (tool as any).shortDescriptionEn || tool.shortDescription)) : t(tool.shortDescription, (tool as any).shortDescriptionEn || tool.shortDescription)}
@@ -696,7 +698,7 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                         </a>}
                         {!privateMode && <PinToolButton slug={tool.slug || tool.id} label={tool.name} t={t} labelMode="full" flyFrom=".td-hero-logo" />}
                         </div>
-                        {!authorMode && primaryIsAffiliate && <small id="tool-affiliate-disclosure" className="td-stack-note">{affiliateDisclosureText(lang, tool.slug || tool.id)}</small>}
+                        {!authorMode && primaryIsAffiliate && !earlyAffiliateDisclosure && <small id="tool-affiliate-disclosure" className="td-stack-note">{affiliateDisclosureText(lang, tool.slug || tool.id)}</small>}
                         {!privateMode && <ToolStackOverlapNote tool={tool} prefix={prefix} lang={lang} t={t} />}
                       </div>
 

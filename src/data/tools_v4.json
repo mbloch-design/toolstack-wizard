@@ -12052,12 +12052,12 @@
   {
     "id": "aircall-inc",
     "name": "Aircall",
-    "shortDescription": "Téléphonie cloud avec routage d'appels, SVI et intégrations CRM pour les équipes vente et support, vendue par poste avec un minimum de 3 postes.",
+    "shortDescription": "Téléphonie cloud avec routage d'appels, SVI et intégrations CRM pour les équipes vente et support, Essentials et Professional à partir de 3 postes.",
     "description": "Aircall connecte les appels commerciaux et le support au CRM. Routage, enregistrements et historique partagé facilitent le suivi client. ToolTrim le retient pour une équipe avec un volume régulier d’appels, plutôt que pour un indépendant seul : Essentials et Professional imposent trois licences minimum. Les fonctions de supervision, de prospection et d’IA dépendent du forfait. Comparez le coût complet des licences, numéros et communications avant de vous engager.",
     "category": "communication",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 22,50 $/mois, plan Essentials."
+      "free": "Essai proposé ; pas de forfait gratuit permanent annoncé.",
+      "paid": "France : Essentials 30 €/licence/mois et Professional 50 €, en facturation annuelle. Minimum 3 licences : 90 € ou 150 €/mois équivalents, hors options. Enterprise sur devis."
     },
     "website": "https://aircall.io",
     "affiliateLink": "https://get.aircall.io/inlxr1yjycil",
@@ -12066,7 +12066,7 @@
       "Enterprise inclut les appels internationaux illimités au lieu de facturer les minutes internationales à part."
     ],
     "cons": [
-      "Aucune offre ne peut s'acheter pour un seul utilisateur ; chaque offre impose un minimum de postes.",
+      "Essentials et Professional exigent 3 licences ; un indépendant doit vérifier la disponibilité et le tarif du forfait Starter AI (1 utilisateur), plutôt que supposer un accès à Essentials pour un poste.",
       "L'analyse de conversation et l'accès API complet exigent l'offre Professional, pas Essentials."
     ],
     "bestFor": [
@@ -12080,10 +12080,10 @@
     "freeAlternative": null,
     "soloRelevance": "low",
     "teamRelevance": "high",
-    "defaultMonthlyPrice": 19.32,
+    "defaultMonthlyPrice": 30,
     "pricingTiers": {
       "free": "Essai proposé ; pas de forfait gratuit permanent annoncé.",
-      "paid": "Tarifs US, facturation annuelle : Essentials 30 $US/licence/mois, minimum 3 licences (90 $US/mois). Professional 50 $US/licence/mois, minimum 3 licences (150 $US/mois). Enterprise sur devis. Communications, taxes et options à vérifier selon le pays."
+      "paid": "France : Essentials 30 €/licence/mois et Professional 50 €, en facturation annuelle. Minimum 3 licences : 90 € ou 150 €/mois équivalents, hors options. Enterprise sur devis."
     },
     "relevantFor": [
       "Équipes commerciales",
@@ -12095,14 +12095,14 @@
         "Tu mets en place une ligne téléphonique partagée pour au moins 3 personnes en vente ou support avec des intégrations CRM."
       ],
       "avoidIf": [
-        "Tu es seul ou en équipe de 1 à 2 personnes, car aucune offre Aircall ne peut s'acheter en dessous de 3 postes."
+        "Tu es seul ou à deux et cherches uniquement une ligne simple : Essentials et Professional imposent 3 licences ; vérifie séparément Starter AI ou une alternative."
       ],
-      "threshold": "Essentials coûte 22,50 USD par mois et par poste en facturation annuelle avec un minimum de 3 postes, donc le coût d'entrée réel est de 67,50 USD par mois pour la plus petite équipe possible.",
-      "faqPriceAnswer": "Essentials coûte 30 $US par licence et par mois avec paiement annuel, avec un minimum de trois licences : comptez au moins 90 $US par mois. Professional est à 50 $US par licence, soit 150 $US par mois minimum. Tarifs US ; communications et options peuvent augmenter le total.",
+      "threshold": "Essentials : minimum 3 licences à 30 €, soit 90 € par mois équivalents (1 080 € par an). Professional : 150 €/mois équivalents. Tarifs France, facturation annuelle ; taxes, communications et options à vérifier.",
+      "faqPriceAnswer": "Essentials : minimum 3 licences à 30 €, soit 90 € par mois équivalents (1 080 € par an). Professional : 150 €/mois équivalents. Tarifs France, facturation annuelle ; taxes, communications et options à vérifier.",
       "billingTraps": [
         {
           "title": "Avant de payer",
-          "text": "Chaque offre impose un minimum strict de postes (3 pour Essentials/Professional, 25 pour Enterprise), et les appels internationaux sont facturés à part en dessous d'Enterprise."
+          "text": "Essentials/Professional : 3 licences minimum ; Enterprise : 25. Starter AI est mentionné séparément par le centre d’aide, à confirmer. Les appels internationaux et modules supplémentaires peuvent s’ajouter au prix."
         }
       ]
     },
@@ -12131,16 +12131,16 @@
       "presentationMetaDescriptionFr": "Aircall est une téléphonie pro dans le cloud, avec routage, SVI et intégrations CRM pour ventes et support. Essentials dès {price} par poste, 3 minimum.",
       "prixTitleEn": "Aircall pricing: {price}/seat, 3 seats minimum",
       "prixTitleFr": "Prix d'Aircall : {price} par poste, 3 minimum",
-      "prixMetaDescriptionEn": "Aircall pricing: Essentials at {price} per seat a month with a 3-seat minimum, so no single-user plan. Conversation intelligence and API need Professional.",
-      "prixMetaDescriptionFr": "Prix d'Aircall : Essentials à {price} par poste et par mois, 3 postes minimum, donc pas d'offre solo. Analyse des appels et API exigent Professional.",
+      "prixMetaDescriptionEn": "Essentials at {price} per license/month billed annually, 3 licenses minimum. Professional adds conversation intelligence and API; check total team cost.",
+      "prixMetaDescriptionFr": "Essentials à {price} par licence/mois en annuel, 3 licences minimum. Professional ajoute l’analyse des appels et l’API ; calculez le coût équipe.",
       "altTitleEn": "Aircall alternatives: OpenPhone, Kixie, CallHippo",
       "altTitleFr": "Alternatives à Aircall : OpenPhone, Kixie, CallHippo",
-      "altMetaDescriptionEn": "Solo or a team of two, below Aircall's 3-seat minimum? OpenPhone, Kixie, Aloware and CallHippo compared on price per user and CRM links.",
-      "altMetaDescriptionFr": "Seul ou à deux, sous le minimum de 3 postes d'Aircall ? OpenPhone, Kixie, Aloware et CallHippo comparés sur le prix par utilisateur et le CRM.",
+      "altMetaDescriptionEn": "Solo or two-person team? Compare OpenPhone, Kixie, Aloware and CallHippo with Aircall’s full team cost; Essentials and Professional need 3 licenses.",
+      "altMetaDescriptionFr": "Seul ou à deux ? Comparez OpenPhone, Kixie, Aloware et CallHippo au budget équipe Aircall : Essentials et Professional exigent 3 licences.",
       "avisTitleEn": "Aircall review: for teams of 3 or more",
       "avisTitleFr": "Avis Aircall : pour les équipes de 3 et plus",
-      "avisMetaDescriptionEn": "Aircall review, rated {rating}: a solid shared line with CRM integrations for sales or support teams of 3+; not an option for solo users.",
-      "avisMetaDescriptionFr": "Avis Aircall, noté {rating} : une ligne partagée solide avec intégrations CRM pour équipes de 3 et plus ; pas une option pour un indépendant."
+      "avisMetaDescriptionEn": "Aircall review, rated {rating}: shared business line with CRM integrations; Essentials and Professional require 3 licenses.",
+      "avisMetaDescriptionFr": "Avis Aircall, noté {rating} : ligne partagée avec intégrations CRM ; Essentials et Professional exigent 3 licences."
     },
     "articles": [],
     "tool_type": "gestion",
@@ -12160,68 +12160,70 @@
     "host_app": null,
     "ia_use_case": null,
     "slug": "aircall",
-    "shortDescriptionEn": "Cloud business phone system with call routing, IVR and CRM integrations for sales and support teams, sold per seat with a 3-seat minimum.",
-    "longDescription": "Aircall est un système téléphonique d'entreprise dans le cloud pour les équipes vente et support, avec routage d'appels, SVI, numéros partagés et des intégrations CRM comme HubSpot, Salesforce et Zendesk. Professional ajoute les résumés d'appel IA, le routage intelligent et un Power Dialer pour les campagnes sortantes.\n\nEssentials démarre à 22,50 USD par mois et par poste en facturation annuelle, Professional à 37,50 USD, les deux exigeant un minimum de 3 postes ; Enterprise est sur devis avec un minimum de 25 postes et ajoute conformité et SSO. Les minimums de postes font que l'outil convient à une petite équipe plutôt qu'à un utilisateur seul.",
-    "longDescriptionEn": "Aircall is a cloud business phone system built for sales and support teams, with call routing, IVR, shared numbers and deep CRM/helpdesk integrations like HubSpot, Salesforce and Zendesk. Professional adds AI call summaries, smart routing and a Power Dialer for outbound campaigns.\n\nEssentials starts at $22.50/month per seat billed annually, Professional at $37.50/month per seat, both requiring a minimum of 3 seats; Enterprise is quote-based with a 25-seat minimum and adds compliance certifications and SSO. The seat minimums mean it fits a small sales or support team rather than a solo user.",
+    "shortDescriptionEn": "Cloud business phone system with call routing, IVR and CRM integrations for sales and support teams, Essentials and Professional start at 3 seats.",
+    "longDescription": "Aircall est un système téléphonique d'entreprise dans le cloud pour les équipes vente et support : routage, SVI, numéros partagés et intégrations CRM. Professional ajoute les résumés d'appel IA, le routage intelligent et un Power Dialer.\n\nEn France, Essentials coûte 30 €/licence/mois et Professional 50 €, en facturation annuelle. Tous deux imposent 3 licences : le budget minimum équivaut donc à 90 € ou 150 €/mois (1 080 € ou 1 800 € par an), avant communications et options. Enterprise est sur devis, à partir de 25 licences. Le centre d'aide mentionne aussi Starter AI pour 1 utilisateur ; prix et disponibilité locale à confirmer. Ce n'est pas une réduction du minimum des deux forfaits affichés.",
+    "longDescriptionEn": "Aircall is a cloud business phone system for sales and support teams, with call routing, IVR, shared numbers and CRM integrations. Professional adds AI call summaries, smart routing and a Power Dialer.\n\nIn the US, Essentials costs $30/license/month and Professional $50, billed annually. Both require 3 licenses: budget at least $90 or $150/month equivalent ($1,080 or $1,800/year), before call charges and add-ons. Enterprise is quote-based, from 25 licenses. The help center also describes a one-user Starter AI plan; confirm local availability and pricing. This is distinct from the minimum on the two published plans.",
     "pricingEn": {
-      "free": "No free plan.",
-      "paid": "From $22.50/mo, Essentials plan."
+      "free": "Trial available; no permanent free plan advertised.",
+      "paid": "US: Essentials $30/license/month or Professional $50, billed annually. Minimum 3 licenses: $90 or $150/month equivalent, before add-ons. Enterprise by quote."
     },
     "pricing_v5": {
       "cautions": [
-        "Essentials et Professional exigent un minimum de 3 postes, et Enterprise un minimum de 25, donc le prix par poste annoncé ne peut pas s'acheter pour un seul utilisateur.",
-        "Les appels sortants internationaux sont facturés séparément (tarifs sur demande), sauf sur Enterprise qui inclut les appels internationaux illimités."
+        "Essentials et Professional : minimum 3 licences, facturation annuelle. Enterprise : à partir de 25. Le centre d’aide mentionne Starter AI pour un utilisateur ; prix et disponibilité à confirmer.",
+        "Appels internationaux, numéros supplémentaires, usage IA et modules additionnels peuvent augmenter le budget."
       ],
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-29",
       "source_domain": "aircall.io",
       "usage_sensitive": false,
       "compare_plan_kind": "seat",
       "compare_plan_name": "Essentials",
       "price_reliability": "high",
       "location_sensitive": true,
-      "official_source_url": "https://aircall.io/pricing/",
+      "official_source_url": "https://aircall.io/fr/prix/",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 19.32,
+      "compare_price_monthly_eur": 30,
       "plans": [
         {
           "planKey": "essentials",
           "displayName": "Essentials",
-          "summary": "30 $/mois sans engagement. Par utilisateur, 3 minimum.",
+          "summary": "Minimum 3 licences, 90 €/mois équivalents pour trois, facturation annuelle.",
           "featureHighlights": [
-            "Minimum 3 postes. Appels illimités vers les États-Unis et le Canada, SMS/MMS, plus de 250 intégrations, 50 minutes d'agent vocal IA par mois, 6 mois d'historique analytique."
+            "Minimum 3 licences. Appels entrants illimités, 1 000 minutes d’appels sortants nationaux par utilisateur/mois selon conditions, plus de 250 intégrations et 50 min d’AI Voice Agents/mois."
           ],
-          "detailsSourceUrl": "https://aircall.io/pricing/",
+          "detailsSourceUrl": "https://aircall.io/fr/prix/",
           "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 22.5,
-          "nativeCurrency": "USD",
+          "nativeAmount": 30,
+          "nativeCurrency": "EUR",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedMarket": "FR",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "professional",
           "displayName": "Professional",
-          "summary": "50 $/mois sans engagement. Par utilisateur, 3 minimum.",
+          "summary": "Minimum 3 licences, 150 €/mois équivalents pour trois, facturation annuelle.",
           "featureHighlights": [
             "Minimum 3 postes. Ajoute les résumés d'appel IA et l'analyse de conversation, le routage intelligent, le rappel en file d'attente, le Power Dialer, les campagnes sortantes, la supervision en direct et l'accès API complet."
           ],
-          "detailsSourceUrl": "https://aircall.io/pricing/",
+          "detailsSourceUrl": "https://aircall.io/fr/prix/",
           "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 37.5,
-          "nativeCurrency": "USD",
+          "nativeAmount": 50,
+          "nativeCurrency": "EUR",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedMarket": "FR",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "enterprise",
@@ -12230,23 +12232,24 @@
           "featureHighlights": [
             "Minimum 25 postes. Appels internationaux illimités, conformité HIPAA/RGPD/SOC2, SSO et SCIM, support dédié et accès API développeur."
           ],
-          "detailsSourceUrl": "https://aircall.io/pricing/",
+          "detailsSourceUrl": "https://aircall.io/fr/prix/",
           "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": null,
-          "nativeCurrency": "USD",
+          "nativeCurrency": "EUR",
           "billingPeriod": "monthly",
           "billingCommitment": null,
           "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedMarket": "FR",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "quote"
         }
       ],
       "cautionsEn": [
-        "Essentials and Professional require a minimum of 3 seats, and Enterprise a minimum of 25, so the advertised per-seat price cannot be bought for a single user.",
-        "International outbound calling is billed separately (rates on request) except on Enterprise, which includes unlimited global calls."
+        "Essentials and Professional: minimum 3 licenses, billed annually. Enterprise: from 25. The one-user Starter AI plan mentioned in help has no confirmed public price in the displayed plans.",
+        "International calls, extra numbers, AI usage and additional modules can increase the actual bill."
       ],
       "minSeats": 3
     },
@@ -12257,14 +12260,14 @@
         "You are setting up a shared phone line for at least 3 people in sales or support with CRM integrations."
       ],
       "avoidIf": [
-        "You are a solo user or a 1-2 person team, since no Aircall plan can be bought below 3 seats."
+        "You are a solo user or a two-person team seeking a simple line: Essentials and Professional require 3 licenses; check Starter AI separately or consider an alternative."
       ],
-      "threshold": "Essentials costs $22.50/month per seat billed annually with a 3-seat minimum, so the real entry cost is $67.50/month for the smallest possible team.",
-      "faqPriceAnswer": "Essentials costs $30 per license per month billed annually, with at least three licenses: a minimum of $90 per month. Professional is $50 per license, or at least $150 per month. US pricing; calling charges and add-ons can increase the total.",
+      "threshold": "Essentials: minimum 3 licenses at $30, or $90/month equivalent ($1,080/year). Professional: $150/month equivalent. US prices, annual billing; confirm taxes, calling charges and add-ons.",
+      "faqPriceAnswer": "Essentials: minimum 3 licenses at $30, or $90/month equivalent ($1,080/year). Professional: $150/month equivalent. US prices, annual billing; confirm taxes, calling charges and add-ons.",
       "billingTraps": [
         {
           "title": "Before you pay",
-          "text": "Every tier has a hard seat minimum (3 for Essentials/Professional, 25 for Enterprise), and international calling is billed separately below Enterprise."
+          "text": "Essentials/Professional: 3 licenses minimum; Enterprise: 25. The help center separately mentions Starter AI, with availability to confirm. International calls and additional modules may increase the bill."
         }
       ]
     },
@@ -12273,7 +12276,7 @@
       "Enterprise includes unlimited global calls instead of billing international minutes separately."
     ],
     "consEn": [
-      "No plan can be bought for a single user; every tier has a seat minimum.",
+      "Essentials and Professional require 3 licenses; solo operators must check availability and pricing of the one-user Starter AI plan rather than assume Essentials can be bought for one seat.",
       "Conversation intelligence and full API access require the Professional tier, not Essentials."
     ],
     "useCases": [
@@ -12318,10 +12321,10 @@
     ],
     "pricing_v5En": {
       "cautions": [
-        "Essentials and Professional require a minimum of 3 seats, and Enterprise a minimum of 25, so the advertised per-seat price cannot be bought for a single user.",
-        "International outbound calling is billed separately (rates on request) except on Enterprise, which includes unlimited global calls."
+        "Essentials and Professional: minimum 3 licenses, billed annually. Enterprise: from 25. The one-user Starter AI plan mentioned in help has no confirmed public price in the displayed plans.",
+        "International calls, extra numbers, AI usage and additional modules can increase the actual bill."
       ],
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-29",
       "source_domain": "aircall.io",
       "usage_sensitive": false,
       "compare_plan_kind": "seat",
@@ -12330,12 +12333,12 @@
       "location_sensitive": true,
       "official_source_url": "https://aircall.io/pricing/",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 19.32,
+      "compare_price_monthly_eur": 30,
       "plans": [
         {
           "planKey": "essentials",
           "displayName": "Essentials",
-          "summary": "$30/mo billed monthly. Per user, 3 minimum.",
+          "summary": "Minimum 3 licenses; $90/month equivalent for three, annual billing.",
           "featureHighlights": [
             "Minimum 3 seats. Unlimited US/Canada calls, SMS/MMS, 250+ integrations, 50 AI Voice Agent minutes/month, 6 months of dashboard analytics history."
           ],
@@ -12343,19 +12346,20 @@
           "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 22.5,
+          "nativeAmount": 30,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "professional",
           "displayName": "Professional",
-          "summary": "$50/mo billed monthly. Per user, 3 minimum.",
+          "summary": "Minimum 3 licenses; $150/month equivalent for three, annual billing.",
           "featureHighlights": [
             "Minimum 3 seats. Adds AI call summaries and conversation intelligence, smart routing, queue callback, Power Dialer, outbound campaigns, live monitoring, full API access."
           ],
@@ -12363,14 +12367,15 @@
           "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 37.5,
+          "nativeAmount": 50,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "enterprise",
@@ -12389,8 +12394,9 @@
           "billingCommitment": null,
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "quote"
         }
       ],
       "minSeats": 3
@@ -12407,14 +12413,14 @@
       "puissance": 4,
       "reversibilite": 3,
       "evidence": {
-        "valeurAjoutee": "Le minimum de 3 postes sur chaque offre fait qu'une équipe très réduite paie pour des postes dont elle n'a pas forcément besoin, ce qui nuance le prix par poste annoncé.",
+        "valeurAjoutee": "Le minimum de 3 licences sur Essentials et Professional rend les coûts moins adaptés aux très petites équipes ; le centre d’aide mentionne un Starter AI distinct pour un seul utilisateur, dont le prix reste à confirmer.",
         "simplicite": "Note neutre : le temps de mise en place du routage d'appels et du SVI pour une première ligne fonctionnelle ne figure pas dans les sources relevées.",
         "utilisation": "Le routage d'appels, le SVI, les numéros partagés et les résumés d'appel IA fonctionnent comme annoncé sur les offres concernées, sans contournement décrit.",
         "puissance": "Enterprise ajoute les appels internationaux illimités, la conformité HIPAA/RGPD/SOC2, le SSO et le SCIM, ce qui indique un plafond de capacité élevé pour les équipes réglementées ou internationales.",
         "reversibilite": "Note neutre : les options d'export de l'historique d'appels et des données en cas de départ d'Aircall ne figurent pas dans les sources relevées."
       },
       "evidenceEn": {
-        "valeurAjoutee": "The 3-seat minimum on every tier means even a very small team pays for seats it may not need, which tempers the per-seat price advertised.",
+        "valeurAjoutee": "The 3-license minimum on Essentials and Professional makes costs less suitable for very small teams; the help center mentions a separate one-user Starter AI plan, whose price must be confirmed.",
         "simplicite": "Neutral score: time to set up call routing and IVR for a first working line is not covered by the collected sources.",
         "utilisation": "Call routing, IVR, shared numbers and AI call summaries work as advertised on the stated tiers, without described workarounds.",
         "puissance": "Enterprise adds unlimited global calls, HIPAA/GDPR/SOC2 compliance, SSO and SCIM, indicating a high capability ceiling for regulated or global teams.",
@@ -61464,59 +61470,61 @@
     "category": "finance",
     "shortDescription": "Dext capture justificatifs et factures par OCR et les transmet à ton logiciel de comptabilité, avec des options d'extraction vendues séparément.",
     "shortDescriptionEn": "Dext captures receipts and invoices with OCR and pushes them into your accounting software, with extraction add-ons sold separately.",
-    "longDescription": "Dext capture justificatifs et factures par OCR, gère les notes de frais et stocke les documents, puis les transmet au logiciel de comptabilité connecté pour préparer la comptabilité. L'extraction plus poussée, lignes, relevés fournisseurs, relevés bancaires, est vendue en options séparées plutôt qu'incluse.\n\nPas d'offre gratuite : l'abonnement de base démarre à 25,21 $/mois pour 5 utilisateurs et 250 documents, avec un tarif sur mesure pour des volumes plus élevés ou 5 entités et plus. Convient à une indépendante ou une petite équipe qui prépare sa propre comptabilité, ou à un petit cabinet comptable, plus qu'à une entreprise qui veut les options d'extraction incluses d'emblée.",
-    "longDescriptionEn": "Dext captures receipts and invoices with OCR, manages expenses and stores documents, then pushes them into connected accounting software for bookkeeping prep. More advanced extraction, line items, supplier statements, bank statements, is sold as separate add-ons rather than included.\n\nThere's no free plan: the base subscription starts at $25.21/month for 5 users and 250 documents, with custom pricing for higher volumes or 5+ entities. It fits a solo operator or small team preparing their own bookkeeping, or a small accounting practice, more than a business needing extraction add-ons bundled in from the start.",
+    "longDescription": "Dext collecte les justificatifs et factures par OCR, gère les notes de frais et prépare les données pour le logiciel de comptabilité connecté. En France, Dext Business revient à 25 € HT/mois sous engagement annuel (300 € HT/an), pour 1 à 5 utilisateurs et 250 documents/mois. Les paliers augmentent le quota ; certaines extractions avancées ont des crédits inclus puis des options payantes.\n\nLe compte Dext Facturation gratuit, distinct de Business, couvre 1 utilisateur, 5 factures électroniques émises/an, réception et collecte/stockage de pièces ; il ne remplace pas l’OCR et l’automatisation comptable payants. Testez le flux avec votre comptable sur vos propres documents et vérifiez les quotas ; cabinets et réseaux d’entreprises ont des tarifs distincts.",
+    "longDescriptionEn": "Dext collects receipts and invoices with OCR, expenses and document storage, then sends prepared data into compatible accounting software. In the US, Business costs $302.50/year excluding tax ($25.21/month equivalent), with 5 users included and 250 documents/month. Tiers scale with volume; some advanced extraction has included credits, then paid overages or bundles.\n\nA 14-day Business trial is advertised. France has a separate free invoicing account for one user, not equivalent to paid Business automation; compare your local offer. Test a representative set of receipts with your accountant, check the export and estimate usage. Accounting practices and multi-entity businesses have separate pricing.",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 25,21 $/mois, plan Base plan."
+      "free": "Dext Business : essai de 14 jours, pas de forfait Business gratuit. France : compte Dext Facturation distinct, gratuit pour 1 utilisateur, jusqu’à 5 factures électroniques émises/an ; réception et stockage.",
+      "paid": "France : Dext Business 25 € HT/mois équivalents avec engagement annuel (300 € HT/an), pour 1 à 5 utilisateurs et 250 documents/mois. Options et paliers en plus."
     },
     "pricingEn": {
-      "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $25.21/mo, Base plan plan."
+      "free": "Dext Business: no permanent free plan; 14-day trial. France has a separate limited free invoicing account, not free Business automation.",
+      "paid": "US: Business $302.50/year excluding tax ($25.21/month equivalent), 5 users included and 250 documents/month. Extraction overages and add-ons may cost extra."
     },
-    "defaultMonthlyPrice": 21.65,
+    "defaultMonthlyPrice": 25,
     "pricing_v5": {
       "cautions": [
-        "Le quota de documents du plan de base (250/mois) est vite dépassé pour une comptabilité active ; les fonctions d'extraction au-delà de la capture de justificatifs simple (lignes, relevés fournisseurs, relevés bancaires) sont des options facturées séparément, en forfait mensuel ou au document.",
-        "Un tarif sur mesure s'applique pour les entreprises à fort volume de documents ou gérant 5 entités ou plus : le prix de base affiché ne s'étend pas de façon linéaire pour les structures plus grandes."
+        "Dext Business : 250 documents/mois et 1 à 5 utilisateurs en France. Volume supérieur : palier supérieur. Certains crédits d’extraction sont inclus ; packs ou dépassements facturés séparément.",
+        "Dext Facturation gratuit en France : 1 utilisateur et 5 factures électroniques émises/an ; distinct de Business. Cabinets et franchises : tarif spécifique."
       ],
-      "verified_on": "2026-10-01",
+      "verified_on": "2026-12-29",
       "source_domain": "dext.com",
-      "usage_sensitive": false,
+      "usage_sensitive": true,
       "compare_plan_kind": "account",
-      "compare_plan_name": "Base plan",
+      "compare_plan_name": "Business",
       "price_reliability": "high",
       "location_sensitive": true,
-      "official_source_url": "https://dext.com/en/business/pricing",
+      "official_source_url": "https://dext.com/fr/tarifs/entreprise-tpe-pme",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 21.65,
+      "compare_price_monthly_eur": 25,
       "plans": [
         {
           "planKey": "base",
-          "displayName": "Base plan",
-          "summary": "25,21 $/mois sans engagement.",
+          "displayName": "Business",
+          "summary": "25 € HT/mois équivalents, engagement annuel (300 € HT/an).",
           "featureHighlights": [
-            "250 documents/mois, 5 utilisateurs inclus ; facturation annuelle disponible à 302,50 $/an (jusqu'à 20 % d'économie par rapport au mensuel)."
+            "250 documents/mois et 1 à 5 utilisateurs.",
+            "Crédits d’extraction inclus limités ; options ou dépassements payants.",
+            "Compte Facturation gratuit distinct, non équivalent à Business."
           ],
-          "detailsSourceUrl": "https://dext.com/en/business/pricing",
+          "detailsSourceUrl": "https://dext.com/fr/tarifs/entreprise-tpe-pme",
           "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 25.21,
-          "nativeCurrency": "USD",
-          "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
+          "nativeAmount": 300,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "annual",
+          "billingCommitment": null,
           "taxInclusion": "ht",
-          "observedMarket": "US",
-          "observedOn": "2026-10-01",
-          "lastConfirmedOn": "2026-10-01"
+          "observedMarket": "FR",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         }
       ],
       "cautionsEn": [
-        "The base plan's document allowance (250/month) is easy to exceed for active bookkeeping use; extraction features beyond basic receipt capture (line items, supplier statements, bank statements) are unbundled add-ons billed separately, either as a flat monthly fee or per document.",
-        "Custom pricing applies for businesses with high document volumes or 5+ entities, so the listed base price does not scale linearly for larger operations."
-      ],
-      "minSeats": 5
+        "250 documents/month and 5 users included in the US base Business plan. Extra document volume requires a higher tier; certain advanced extraction credits are included, with additional usage or bundles billed separately.",
+        "For more than 5 business entities, request a custom quote. Practice pricing differs from Business."
+      ]
     },
     "affiliateLink": "https://join.dext.com/n2kppk0g4xq5",
     "websiteUrl": "https://dext.com",
@@ -61528,16 +61536,16 @@
       "idealForEn": "An ops-minded solo operator or small team lead preparing their own bookkeeping, or a small accounting practice handling a few clients.",
       "presentationTitleEn": "Dext: receipt and invoice capture",
       "presentationTitleFr": "Dext : capture des reçus et factures",
-      "presentationMetaDescriptionEn": "Dext captures receipts and invoices with OCR and pushes them straight into your accounting software. Base plan from {price}/mo for 250 documents.",
-      "presentationMetaDescriptionFr": "Dext capture reçus et factures par OCR et les envoie directement dans votre logiciel comptable. Offre de base dès {price}/mois pour 250 documents.",
-      "prixTitleEn": "Dext pricing: base plan from {price}/mo",
-      "prixTitleFr": "Prix de Dext : offre de base dès {price}/mois",
-      "prixMetaDescriptionEn": "Dext pricing: the base plan from {price}/mo covers 250 documents and 5 users after a 14-day trial. Line items and statements are paid add-ons.",
-      "prixMetaDescriptionFr": "Prix de Dext : l'offre de base dès {price}/mois couvre 250 documents et 5 utilisateurs, après 14 jours d'essai. Lignes et relevés sont en option.",
+      "presentationMetaDescriptionEn": "Dext captures receipts and invoices for bookkeeping. Business starts at {price}/month equivalent with annual billing, 250 documents and 5 users.",
+      "presentationMetaDescriptionFr": "Dext capture reçus et factures pour préparer la comptabilité. Business dès {price}/mois en annuel, 250 documents et 1 à 5 utilisateurs.",
+      "prixTitleEn": "Dext pricing: Business {price}/mo equivalent",
+      "prixTitleFr": "Prix Dext Business : {price}/mois en annuel",
+      "prixMetaDescriptionEn": "Dext Business starts at {price}/month equivalent on annual billing. 250 documents, 5 users included; check extraction credits and overages.",
+      "prixMetaDescriptionFr": "Dext Business à {price}/mois en annuel : 250 documents et 1 à 5 utilisateurs. Facturation gratuit distinct ; vérifiez crédits et options.",
       "altTitleEn": "Dext alternatives: QuickBooks, Xero, Pennylane",
       "altTitleFr": "Alternatives à Dext : QuickBooks, Xero, Pennylane",
-      "altMetaDescriptionEn": "Need line-item or bank-statement extraction without stacked add-ons? QuickBooks, Xero and Pennylane compared with Dext on capture and price.",
-      "altMetaDescriptionFr": "Besoin d'extraire lignes ou relevés bancaires sans empiler les options ? QuickBooks, Xero et Pennylane comparés à Dext sur la capture et le prix.",
+      "altMetaDescriptionEn": "Compare Dext with QuickBooks, Xero and Pennylane for document capture and accounting workflow. Check included extraction credits and overages.",
+      "altMetaDescriptionFr": "Comparez Dext à QuickBooks, Xero et Pennylane sur la collecte de pièces et le flux comptable ; vérifiez crédits d’extraction et dépassements.",
       "avisTitleEn": "Dext review: less manual bookkeeping",
       "avisTitleFr": "Avis Dext : moins de saisie comptable",
       "avisMetaDescriptionEn": "Dext review, rated {rating}: receipts and invoices go straight into your books; active bookkeepers outgrow 250 documents and pay add-ons.",
@@ -61552,20 +61560,20 @@
       "14-day trial available before the base subscription is required."
     ],
     "cons": [
-      "Pas d'offre gratuite ; l'abonnement de base n'inclut que 250 documents/mois pour 5 utilisateurs.",
-      "L'extraction des lignes, des relevés fournisseurs et des relevés bancaires est vendue en options séparées."
+      "Dext Business est payant ; le forfait de base couvre 250 documents/mois et jusqu’à 5 utilisateurs. Dext Facturation gratuit en France est un produit limité, sans automatisation comptable Business.",
+      "Les crédits d’extraction de lignes, relevés fournisseurs et relevés bancaires sont limités ; au-delà, options ou facturation à l’usage."
     ],
     "consEn": [
-      "No free plan; the base subscription includes only 250 documents/month for 5 users.",
-      "Line item, supplier statement and bank statement extraction are unbundled, separately priced add-ons."
+      "Dext Business is paid; the US base plan covers 250 documents/month with 5 users included. France has a distinct limited free invoicing offer.",
+      "Line-item, supplier-statement and bank-statement extraction have limited included credits; extra usage or bundles cost more."
     ],
     "useCases": [
       "Capturer : scanner justificatifs et factures par OCR sur le plan de base et les transmettre directement au logiciel de comptabilité connecté.",
-      "Extraire : ajouter l'option Bank Statement ou Line Item Extraction quand la simple capture de justificatifs du plan de base ne suffit pas en détail."
+      "Extraire : vérifie les crédits d’extraction inclus pour relevés et lignes ; chiffre les packs ou dépassements sur un lot réel de documents."
     ],
     "useCasesEn": [
       "Capture: scan receipts and invoices with OCR on the base plan and push them directly into the connected accounting software.",
-      "Extract: add the Bank Statement or Line Item Extraction add-on when the base plan's receipt capture alone is not enough detail."
+      "Extract: check included statement and line-item extraction credits; estimate bundles or overages from a representative batch."
     ],
     "covers": [
       "bookkeeping-prep",
@@ -61590,18 +61598,18 @@
         "Tu veux que la capture de justificatifs et factures aille directement dans ton logiciel de comptabilité et que 250 documents/mois couvrent ton volume."
       ],
       "avoidIf": [
-        "Tu as régulièrement besoin d'extraction de lignes, de relevés fournisseurs ou de relevés bancaires, ce qui fait grimper le coût mensuel réel bien au-delà du prix de base."
+        "Tu as des besoins fréquents d’extraction de lignes, relevés fournisseurs ou bancaires sans budget pour les crédits au-delà de l’allocation incluse."
       ],
-      "threshold": "Le plan de base coûte 302,50 $/an en facturation annuelle pour 5 utilisateurs et 250 documents/mois ; prévois les options séparément si tu as besoin d'une extraction plus poussée."
+      "threshold": "France : Dext Business 25 € HT/mois équivalents en annuel (300 € HT/an), 1 à 5 utilisateurs et 250 documents/mois. Vérifie les paliers, crédits et prix des options."
     },
     "verdictEn": {
       "keepIf": [
         "You want receipt and invoice capture pushed straight into your accounting software and 250 documents/month covers your volume."
       ],
       "avoidIf": [
-        "You regularly need line-item, supplier-statement or bank-statement extraction, which pushes the real monthly cost well past the base price."
+        "You frequently extract lines or supplier/bank statements without budget for credits beyond the included allowance."
       ],
-      "threshold": "The base plan costs $302.50/year on annual billing for 5 users and 250 documents/month; budget add-ons separately if you need deeper extraction."
+      "threshold": "US: Business costs $302.50/year excluding tax ($25.21/month equivalent), 5 users included and 250 documents/month. Check tiers, included credits and overages."
     },
     "articles": [],
     "timeGainedHoursPerMonth": null,
@@ -61648,47 +61656,48 @@
       "/tool-media/dext/expenses.webp"
     ],
     "pricingTiers": {
-      "free": "France : compte gratuit pour 1 utilisateur, jusqu’à 5 factures électroniques émises/an et réception illimitée.",
-      "paid": "Repère France : 25 € HT/mois avec engagement annuel, 250 documents/mois et 1 à 5 utilisateurs. Prix à confirmer dans le configurateur. Cabinets : selon dossiers clients. Autres pays et options : tarifs distincts."
+      "free": "Dext Business : essai de 14 jours, pas de forfait Business gratuit. France : compte Dext Facturation distinct, gratuit pour 1 utilisateur, jusqu’à 5 factures électroniques émises/an ; réception et stockage.",
+      "paid": "France : Dext Business 25 € HT/mois équivalents avec engagement annuel (300 € HT/an), pour 1 à 5 utilisateurs et 250 documents/mois. Options et paliers en plus."
     },
     "pricing_v5En": {
       "cautions": [
-        "The base plan's document allowance (250/month) is easy to exceed for active bookkeeping use; extraction features beyond basic receipt capture (line items, supplier statements, bank statements) are unbundled add-ons billed separately, either as a flat monthly fee or per document.",
-        "Custom pricing applies for businesses with high document volumes or 5+ entities, so the listed base price does not scale linearly for larger operations."
+        "250 documents/month and 5 users included in the US base Business plan. Extra document volume requires a higher tier; certain advanced extraction credits are included, with additional usage or bundles billed separately.",
+        "For more than 5 business entities, request a custom quote. Practice pricing differs from Business."
       ],
-      "verified_on": "2026-10-01",
+      "verified_on": "2026-12-29",
       "source_domain": "dext.com",
-      "usage_sensitive": false,
+      "usage_sensitive": true,
       "compare_plan_kind": "account",
-      "compare_plan_name": "Base plan",
+      "compare_plan_name": "Business",
       "price_reliability": "high",
       "location_sensitive": true,
-      "official_source_url": "https://dext.com/en/business/pricing",
+      "official_source_url": "https://dext.com/us/business/pricing",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 21.65,
+      "compare_price_monthly_eur": 25,
       "plans": [
         {
           "planKey": "base",
-          "displayName": "Base plan",
-          "summary": "$25.21/mo billed monthly.",
+          "displayName": "Business",
+          "summary": "$302.50/year excluding tax; $25.21/month equivalent.",
           "featureHighlights": [
-            "250 documents/month, 5 users included; annual billing option available at $302.50/year (up to 20% savings versus monthly)."
+            "250 documents/month, 5 users included.",
+            "Limited included extraction credits; paid bundles or overages may apply."
           ],
-          "detailsSourceUrl": "https://dext.com/en/business/pricing",
+          "detailsSourceUrl": "https://dext.com/us/business/pricing",
           "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 25.21,
+          "nativeAmount": 302.5,
           "nativeCurrency": "USD",
-          "billingPeriod": "monthly",
+          "billingPeriod": "annual",
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-10-01",
-          "lastConfirmedOn": "2026-10-01"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         }
-      ],
-      "minSeats": 5
+      ]
     },
     "toolTrimRating": {
       "valeurAjoutee": 3,
@@ -61700,14 +61709,14 @@
         "valeurAjoutee": "Automatise la capture des justificatifs et factures dans la comptabilité, mais le plafond de 250 documents/mois du plan de base et les options d'extraction séparées augmentent le coût réel pour un usage actif.",
         "simplicite": "La capture de justificatifs par OCR et la transmission au logiciel de comptabilité fonctionnent comme un flux standard, sans configuration spécialisée.",
         "utilisation": "Assure la capture OCR, la gestion des notes de frais et le stockage de documents comme promis, avec une intégration directe au logiciel de comptabilité.",
-        "puissance": "Couvre bien la capture standard de justificatifs et factures, mais les lignes, relevés fournisseurs et relevés bancaires demandent tous des options payantes séparées plutôt qu'être intégrés.",
+        "puissance": "Couvre la capture standard de pièces ; les extractions avancées disposent de crédits inclus limités, puis de packs ou de frais à l’usage.",
         "reversibilite": "Note neutre : le format d'export et la portabilité des données hors de Dext ne figurent pas dans les sources relevées."
       },
       "evidenceEn": {
         "valeurAjoutee": "Automates receipt and invoice capture into the books, but the 250-document monthly cap on the base plan and unbundled extraction add-ons raise the real cost for active use.",
         "simplicite": "Receipt capture with OCR and push to accounting software works as a standard workflow without specialist setup.",
         "utilisation": "Delivers OCR capture, expense management and document storage as promised, with direct accounting software integration.",
-        "puissance": "Covers standard receipt/invoice capture well, but line items, supplier statements and bank statements all require separate paid add-ons rather than being built in.",
+        "puissance": "Covers standard receipt/invoice capture; advanced extraction has limited included credits, then bundles or pay-as-you-go fees.",
         "reversibilite": "Neutral score: export format and data portability out of Dext are not covered by the collected sources."
       },
       "lastActivityVerifiedOn": null,

@@ -178,13 +178,17 @@ export function safeUntrackedSource(href: string | null | undefined, affiliate?:
   return target;
 }
 
-export const affiliateDisclosureText = (lang: string, slug?: string): string => slug === 'b12'
-  ? (lang === 'fr'
-      ? "ToolTrim est affilié à B12 et peut percevoir une commission si vous achetez via ce lien. La note éditoriale reste indépendante."
-      : "ToolTrim is a B12 affiliate and may earn a commission if you purchase through this link. The editorial rating remains independent.")
-  : lang === "fr"
-  ? "Lien affilié : ToolTrim peut percevoir une commission si vous achetez via ce lien. La note éditoriale reste indépendante."
-  : "Affiliate link: ToolTrim may receive a commission if you purchase through this link. The editorial rating remains independent.";
+export const affiliateDisclosureText = (lang: string, slug?: string): string => {
+  // Named disclosures are stipulated by these specific programmes. No global
+  // rel/referrer or affiliate classification changes.
+  const programme = slug === 'b12' ? 'B12' : slug === 'krispcall' ? 'KrispCall' : slug === 'getresponse' ? 'GetResponse' : undefined;
+  if (programme) return lang === 'fr'
+    ? `ToolTrim est affilié à ${programme} et peut percevoir une commission si vous achetez via ce lien. La note éditoriale reste indépendante.`
+    : `ToolTrim is a ${programme} affiliate and may earn a commission if you purchase through this link. The editorial rating remains independent.`;
+  return lang === 'fr'
+    ? "Lien affilié : ToolTrim peut percevoir une commission si vous achetez via ce lien. La note éditoriale reste indépendante."
+    : "Affiliate link: ToolTrim may receive a commission if you purchase through this link. The editorial rating remains independent.";
+};
 
 /**
  * Cas des fiches outil : le CTA émet `affiliate_link` quand il existe, sinon
