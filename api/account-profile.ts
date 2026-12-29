@@ -4,6 +4,7 @@ import { AccountApiError, accountRpcError, getAccountServiceClient, requireAccou
 import { readAccountBody } from "./_account-body.js";
 import { reviewsHandler } from "./_reviews.js";
 import { stackAlertsHandler } from "./_stack-alerts.js";
+import { assistantsHandler } from "./_assistants.js";
 import { AccountProfileValidationError, normalizeDisplayName, parseAccountProfile } from "../src/lib/accountProfile.js";
 
 export const config = { api: { bodyParser: false } };
@@ -11,6 +12,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
   // /api/reviews (avis des membres) shares this function: Vercel Hobby allows 12 and the repository has 12.
   if (req.query?.resource === "reviews") return reviewsHandler(req, res);
   if (req.query?.resource === "stack-alerts") return stackAlertsHandler(req, res);
+  if (req.query?.resource === "assistants") return assistantsHandler(req, res);
   res.setHeader("Cache-Control", "no-store");
   try {
     requireAccountsEnabled();

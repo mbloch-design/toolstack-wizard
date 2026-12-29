@@ -22,15 +22,20 @@ const tool = (slug: string, name: string, alternatives: string[] = []) => ({ slu
 const catalogue = { tools: [tool("notion", "Notion", ["coda"]), tool("coda", "Coda"), tool("stripe", "Stripe")], servers: [], skills: [] };
 const fetched = vi.fn();
 let userinfo: () => Response;
+let rights: { readStack: boolean; writeReviews: boolean };
+let reviewError: { code: string; message: string } | null;
 
 beforeEach(() => {
   vi.resetModules(); vi.resetAllMocks();
-  for (const [key, value] of Object.entries({ STACK_ACCOUNT_ENABLED: "true", STACK_ASSISTANT_ENABLED: "true", SUPABASE_URL: "https://example.supabase.co", SUPABASE_SERVICE_ROLE_KEY: "fixture-service", BACKOFFICE_ADMIN_EMAILS: "owner@example.test" })) vi.stubEnv(key, value);
+  for (const [key, value] of Object.entries({ STACK_ACCOUNT_ENABLED: "true", STACK_ASSISTANT_ENABLED: "true", ASSISTANT_REVIEWS_ENABLED: "true", SUPABASE_URL: "https://example.supabase.co", SUPABASE_SERVICE_ROLE_KEY: "fixture-service", BACKOFFICE_ADMIN_EMAILS: "owner@example.test" })) vi.stubEnv(key, value);
   mocks.createClient.mockReturnValue({ auth: { getUser: mocks.getUser, admin: { deleteUser: mocks.deleteUser } }, rpc: mocks.rpc });
   // The worst case: Supabase accepts the assistant's token as the person's, and the person runs the back office.
   mocks.getUser.mockResolvedValue({ data: { user: { id: owner, email: "owner@example.test", email_confirmed_at: "2026-10-19T12:00:00Z", is_anonymous: false } }, error: null });
   const { dailyRate: _rate, ...sent } = state;
-  mocks.rpc.mockImplementation(async (name: string) => ({ data: name === "read_stack_for_assistant" ? { state: sent, updatedAt: "2026-12-29T10:00:00Z" } : null, error: null }));
+  rights = { readStack: true, writeReviews: false }; reviewError = null;
+  mocks.rpc.mockImplementation(async (name: string) => (name === "read_assistant_rights" ? { data: rights, error: null }
+    : name === "add_assistant_review" ? { data: null, error: reviewError }
+    : { data: name === "read_stack_for_assistant" ? { state: sent, updatedAt: "2026-12-29T10:00:00Z" } : name === "list_assistant_rights" ? [] : null, error: null }));
   userinfo = () => new Response(JSON.stringify({ sub: owner, email: "owner@example.test" }), { status: 200 });
   fetched.mockImplementation(async (target: string | URL) => (String(target).endsWith("/oauth/userinfo") ? userinfo() : new Response(JSON.stringify(catalogue), { status: 200 })));
   vi.stubGlobal("fetch", fetched);
@@ -55,9 +60,10 @@ describe("an assistant's token never acts as the person", () => {
     ["account-profile", "GET", {}], ["account-profile", "PUT", {}],
     ["account-profile", "GET", { resource: "reviews", kind: "tool", slug: "notion" }], ["account-profile", "PUT", { resource: "reviews", kind: "tool", slug: "notion" }],
     ["account-profile", "DELETE", { resource: "reviews", kind: "tool", slug: "notion" }], ["account-profile", "GET", { resource: "reviews", mode: "moderation" }],
+    ["account-profile", "GET", { resource: "assistants" }], ["account-profile", "PUT", { resource: "assistants" }],
     ["backoffice-accounts", "GET", {}], ["backoffice-catalog", "GET", {}],
   ] as const)("%s refuses %s %j", async (path, method, query) => {
-    const body = path === "stack-account" ? { expectedRevision: 1, state } : "resource" in query ? { rating: 5, body: "Un avis écrit par un robot.", lang: "fr" } : { displayName: "Robot" };
+    const body = path === "stack-account" ? { expectedRevision: 1, state } : "resource" in query && query.resource === "assistants" ? { clientId: client, readStack: true, writeReviews: true } : "resource" in query ? { rating: 5, body: "Un avis écrit par un robot.", lang: "fr" } : { displayName: "Robot" };
     const answer = await send(path, { query, method, body: method === "PUT" ? body : undefined, token: ASSISTANT });
     expect(answer.status).toBeGreaterThanOrEqual(401);
     expect(answer.status).toBeLessThanOrEqual(403);
@@ -66,7 +72,7 @@ describe("an assistant's token never acts as the person", () => {
   });
 
   it("every function that reads a person's token goes through the same check", () => {
-    for (const file of ["stack-account", "account-profile", "_reviews", "backoffice-accounts", "backoffice-catalog"]) {
+    for (const file of ["stack-account", "account-profile", "_reviews", "_assistants", "_stack-alerts", "backoffice-accounts", "backoffice-catalog"]) {
       const source = readFileSync(`api/${file}.ts`, "utf8");
       expect(source).toContain("requireAccount(");
       expect(source).not.toMatch(/getUser\(|requireAssistant/);
@@ -98,12 +104,12 @@ describe("the address that reads the stack", () => {
     expect((await mcp("tools/list", {}, ASSISTANT)).status).toBe(401);
   });
 
-  it("adds one tool, which reads, and calls one database function, which reads", async () => {
+  it("adds one tool, which reads, and calls two database functions, which read", async () => {
     const { tools } = (await mcp("tools/list", {}, ASSISTANT)).body.result;
     expect(tools.map((t: { name: string }) => t.name)).toEqual(["search_tools", "get_tool", "search_mcp_servers", "get_mcp_server", "search_skills", "read_my_stack"]);
     for (const t of tools) expect(t.annotations).toMatchObject({ readOnlyHint: true, destructiveHint: false });
     await read("fr");
-    expect(new Set(mocks.rpc.mock.calls.map(([name]) => name))).toEqual(new Set(["read_stack_for_assistant"]));
+    expect(new Set(mocks.rpc.mock.calls.map(([name]) => name))).toEqual(new Set(["read_assistant_rights", "read_stack_for_assistant"]));
     expect(mocks.rpc).toHaveBeenCalledWith("read_stack_for_assistant", { p_owner: owner, p_session: session, p_client: client });
   });
 
@@ -131,5 +137,67 @@ describe("the address that reads the stack", () => {
     expect((await mcp("tools/list", {}, ASSISTANT)).status).toBe(404);
     expect((await send("tool-md", { query: { resource: "mcp-stack-metadata" }, method: "GET" })).status).toBe(404);
     expect(mocks.createClient).not.toHaveBeenCalled();
+  });
+});
+
+describe("publishing a review is a right of its own", () => {
+  const review = { kind: "tool", item: "notion", rating: 2, body: "Import failed twice on a large file.", used_in_this_conversation: true, lang: "en" };
+  const publish = async (args: object = review) => (await mcp("tools/call", { name: "add_review", arguments: args }, ASSISTANT)).body;
+  const names = async () => (await mcp("tools/list", {}, ASSISTANT)).body.result.tools.map((t: { name: string }) => t.name);
+  const added = () => mocks.rpc.mock.calls.filter(([name]) => name === "add_assistant_review");
+
+  it("is absent until the person turns it on, and while the option is closed", async () => {
+    expect(await names()).not.toContain("add_review");
+    expect((await publish()).error.code).toBe(-32602);
+    rights = { readStack: false, writeReviews: true };
+    vi.stubEnv("ASSISTANT_REVIEWS_ENABLED", "");
+    expect(await names()).not.toContain("add_review");
+    expect((await publish()).error.code).toBe(-32602);
+    expect(added()).toHaveLength(0);
+  });
+
+  it("does not open the stack, and says plainly that it writes", async () => {
+    rights = { readStack: false, writeReviews: true };
+    const { tools } = (await mcp("tools/list", {}, ASSISTANT)).body.result;
+    expect(tools.map((t: { name: string }) => t.name)).not.toContain("read_my_stack");
+    expect(tools.at(-1)).toMatchObject({ name: "add_review", annotations: { readOnlyHint: false, destructiveHint: false } });
+    expect(tools.slice(0, -1).every((t: any) => t.annotations.readOnlyHint)).toBe(true);
+  });
+
+  it("adds one review through the one function that adds, and asks to tell the person", async () => {
+    rights = { readStack: false, writeReviews: true };
+    const { result } = await publish();
+    expect(result.isError).toBeUndefined();
+    expect(result.content[0].text).toContain("https://tooltrim.com/en/tool/notion");
+    expect(result.content[0].text).toContain("written by an assistant");
+    expect(added()).toEqual([["add_assistant_review", { p_owner: owner, p_session: session, p_client: client, p_kind: "tool", p_slug: "notion", p_rating: 2, p_body: review.body, p_lang: "en" }]]);
+    expect(new Set(mocks.rpc.mock.calls.map(([name]) => name))).toEqual(new Set(["read_assistant_rights", "add_assistant_review"]));
+  });
+
+  it.each([
+    ["no real use", { used_in_this_conversation: false }], ["use not stated", { used_in_this_conversation: undefined }], ["an unknown entry", { item: "not-in-the-catalogue" }],
+    ["an unknown kind", { kind: "page" }], ["six stars", { rating: 6 }], ["a short text", { body: "Good" }], ["an extra field", { hidden: false }],
+  ])("refuses %s before the database", async (_label, change) => {
+    rights = { readStack: false, writeReviews: true };
+    expect((await publish({ ...review, ...change })).result.isError).toBe(true);
+    expect(added()).toHaveLength(0);
+  });
+
+  it.each([["PT409", "does not replace"], ["PT429", "limit"], ["PT403", "turned"], ["PT400", "refused"], ["XX000", "right now"]])("says when the database refuses (%s)", async (code, words) => {
+    rights = { readStack: false, writeReviews: true }; reviewError = { code, message: "" };
+    const { result } = await publish();
+    expect(result.isError).toBe(true);
+    expect(result.content[0].text).toContain(words);
+    expect(result.content[0].text).toContain("Nothing was published");
+  });
+
+  it("is given and taken back by the person only, reviews never while closed", async () => {
+    const put = (body: object) => send("account-profile", { query: { resource: "assistants" }, method: "PUT", body, token: PERSON });
+    expect((await put({ clientId: client, readStack: false, writeReviews: true })).status).toBe(200);
+    expect(mocks.rpc).toHaveBeenCalledWith("set_assistant_rights", { p_owner: owner, p_session: session, p_client: client, p_read_stack: false, p_write_reviews: true });
+    expect((await put({ clientId: client, writeReviews: true })).status).toBe(400);
+    vi.stubEnv("ASSISTANT_REVIEWS_ENABLED", "");
+    expect((await put({ clientId: client, readStack: true, writeReviews: true })).status).toBe(403);
+    expect((await put({ clientId: client, readStack: false, writeReviews: false })).status).toBe(200);
   });
 });
