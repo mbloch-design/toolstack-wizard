@@ -117,11 +117,11 @@
     "shortDescriptionEn": "Shared media library, AI search and review for creative teams.",
     "pricing": {
       "free": "Essai annoncé ; durée et conditions à confirmer.",
-      "paid": "Growth : 29,75 USD/siège/mois équivalent en facturation annuelle, 35 USD affichés comme référence. 500 Go de stockage actif par siège, jusqu’à 15 sièges. Enterprise sur devis. Stockage supplémentaire et taxes à confirmer."
+      "paid": "Growth : 29,75 $US/siège/mois facturés à l’année, ou 35 $US/siège/mois facturés au mois. 500 Go de stockage actif par siège. Enterprise sur devis. Stockage supplémentaire et taxes à confirmer."
     },
     "pricingEn": {
       "free": "Trial advertised; confirm duration and terms.",
-      "paid": "Growth: $29.75/seat/month equivalent with annual billing, $35 shown as the reference price. 500 GB active storage per seat, up to 15 seats. Enterprise by quote. Confirm extra storage and taxes."
+      "paid": "Growth: US$29.75/seat/month billed annually, or US$35/seat/month billed monthly. 500 GB of active storage per seat. Enterprise by quote. Confirm extra storage and taxes."
     },
     "nativePrices": [
       {
@@ -153,7 +153,7 @@
   {
     "id": "beefree",
     "slug": "beefree",
-    "name": "Beefree",
+    "name": "RGE Studio (ex-Beefree App)",
     "toolTrimRating": {
       "valeurAjoutee": 4,
       "simplicite": 4,
@@ -167,13 +167,14 @@
     "shortDescription": "Conception collaborative d’emails HTML, sans remplacer ta plateforme d’envoi.",
     "shortDescriptionEn": "Collaborative HTML email design without replacing your sending platform.",
     "pricing": {
-      "free": "Starter : 10 designs et 6 exports par mois. Essai Business de 15 jours.",
-      "paid": "Professional 30 USD/mois, Business 160 USD/mois en mensuel. Équivalents annuels affichés : 25 et 134 USD/mois. Enterprise sur devis. Plateforme d’envoi non incluse, taxes à confirmer."
+      "free": "Starter : jusqu'à 10 designs enregistrés, 6 exports par mois. Essai Business 15 jours.",
+      "paid": "Professional 30 $/mois et Business 160 $/mois, au mois. En annuel, équivalents mensuels affichés à 25 et 134 $. Enterprise sur devis. Plateforme d'envoi distincte ; taxes à confirmer."
     },
     "pricingEn": {
-      "free": "Starter: 10 designs and 6 exports per month. 15-day Business trial.",
-      "paid": "Professional $30/month, Business $160/month with monthly billing. Displayed annual equivalents: $25 and $134/month. Enterprise by quote. Sending platform not included; tax treatment unconfirmed."
+      "free": "Starter: up to 10 stored designs, six exports per month. 15-day Business trial.",
+      "paid": "Professional $30/month and Business $160/month on monthly billing; displayed yearly equivalents $25 and $134/month. Enterprise by quote. Separate sending platform required; taxes unconfirmed."
     },
+    "hasConfirmedFreePlan": true,
     "nativePrices": [
       {
         "amount": 30,
@@ -2290,21 +2291,26 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "communication",
-    "shortDescription": "Téléphonie cloud avec routage d'appels, SVI et intégrations CRM pour les équipes vente et support, vendue par poste avec un minimum de 3 postes.",
-    "shortDescriptionEn": "Cloud business phone system with call routing, IVR and CRM integrations for sales and support teams, sold per seat with a 3-seat minimum.",
+    "shortDescription": "Téléphonie cloud avec routage d'appels, SVI et intégrations CRM pour les équipes vente et support, Essentials et Professional à partir de 3 postes.",
+    "shortDescriptionEn": "Cloud business phone system with call routing, IVR and CRM integrations for sales and support teams, Essentials and Professional start at 3 seats.",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 22,50 $/mois en paiement annuel, plan Essentials."
+      "free": "Essai proposé ; pas de forfait gratuit permanent annoncé.",
+      "paid": "France : Essentials 30 €/licence/mois et Professional 50 €, en facturation annuelle. Minimum 3 licences : 90 € ou 150 €/mois équivalents, hors options. Enterprise sur devis."
     },
     "pricingEn": {
-      "free": "No free plan.",
-      "paid": "From $22.50/mo billed annually, Essentials plan."
+      "free": "Trial available; no permanent free plan advertised.",
+      "paid": "US: Essentials $30/license/month or Professional $50, billed annually. Minimum 3 licenses: $90 or $150/month equivalent, before add-ons. Enterprise by quote."
     },
-    "defaultMonthlyPrice": 19.32,
-    "compareMonthlyPrice": 19.32,
+    "hasConfirmedFreePlan": false,
+    "compareMonthlyPrice": 30,
     "nativePrices": [
       {
-        "amount": 22.5,
+        "amount": 30,
+        "currency": "EUR",
+        "period": "monthly"
+      },
+      {
+        "amount": 30,
         "currency": "USD",
         "period": "monthly"
       }
@@ -2969,15 +2975,15 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "design-tools",
-    "shortDescription": "Animation Composer est un plugin Mister Horse pour After Effects et Premiere Pro qui fournit une bibliothèque d'animations prêtes à l'emploi, gratuite avec plus de 1 000 assets ou à 16,50 $/mois (annuel) pour plus de 6 000.",
-    "shortDescriptionEn": "Animation Composer is a Mister Horse plugin for After Effects and Premiere Pro that provides a browsable library of animation presets, free with 1,000+ assets or $16.50/month (annual) for 6,000+.",
+    "shortDescription": "Animation Composer de Mister Horse est un plugin de presets et de composants animés pour After Effects et Premiere Pro, avec une bibliothèque gratuite et des packs payants.",
+    "shortDescriptionEn": "Mister Horse Animation Composer is a preset and animated-component plug-in for After Effects and Premiere Pro, with a free library and paid packs.",
     "pricing": {
-      "free": "Plan gratuit : L'offre gratuite comprend plus de 1 000 assets et les 4 outils de gain de temps, contre plus de 6 000 assets sur l'abonnement payant ; le brief mentionne aussi une limite de bibliothèque allant jusqu'à 500 éléments sur l'offre gratuite selon les données sources.",
-      "paid": "Dès 16,50 $/mois en paiement annuel, plan Mister Horse Subscription (annual)."
+      "free": "Plus de 1 000 ressources et quatre outils gratuits ; bibliothèque personnelle limitée à 500 éléments dans After Effects.",
+      "paid": "19,90 $/mois ou 198 $/an (16,50 $/mois facturés à l’année)."
     },
     "pricingEn": {
-      "free": "Free plan: Free plan includes over 1,000 assets and the 4 time-saving tools, versus 6,000+ assets on the paid subscription; brief also notes a library limit of up to 500 items on the free tier per the seed data.",
-      "paid": "From $16.50/mo billed annually, Mister Horse Subscription (annual) plan."
+      "free": "Over 1,000 assets and four free tools; personal library limited to 500 items in After Effects.",
+      "paid": "$19.90/month or $198/year ($16.50/month billed annually)."
     },
     "defaultMonthlyPrice": 14.17,
     "compareMonthlyPrice": 14.17,
@@ -2989,6 +2995,7 @@
       }
     ],
     "affiliateLink": "https://misterhorse.com/animation-composer",
+    "websiteUrl": "https://misterhorse.com/animation-composer-for-after-effects",
     "ogImageUrl": "https://d23mmnx9ld45h.cloudfront.net/misterhorse.com_web_v3/Products/Animation%20Composer/20260609/ac.png",
     "tool_type": "plugin",
     "host_app": "adobe-after-effects",
@@ -3011,6 +3018,7 @@
     ],
     "alternatives": [
       "motion-bro",
+      "aescripts-flow",
       "ae-red-giant"
     ],
     "substitutable": false
@@ -3992,23 +4000,23 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "design-tools",
-    "shortDescription": "Astute Graphics est une suite d'extensions payantes pour Adobe Illustrator, pour le nettoyage vectoriel, le dessin et le travail d'encrage, sans version gratuite autonome.",
-    "shortDescriptionEn": "Astute Graphics is a subscription suite of Adobe Illustrator plugins for vector cleanup, sketching and ink/line work, with no standalone free version.",
+    "shortDescription": "Plugins pour Adobe Illustrator : outils gratuits à conserver et collection annuelle pour le dessin, les corrections et la géométrie vectorielle.",
+    "shortDescriptionEn": "Adobe Illustrator plugins: free tools to keep and an annual bundle for drawing, cleanup and vector geometry.",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 12,42 $/mois en paiement annuel, plan Individual (Annual Bundle)."
+      "free": "Essai premium de 7 jours sans carte ; 4 plugins à garder gratuitement après l'essai.",
+      "paid": "Individual : 179 € HT/an affichés en euros, facturé à l'année."
     },
     "pricingEn": {
-      "free": "No permanent free plan, 7-day trial.",
-      "paid": "From $12.42/mo billed annually, Individual (Annual Bundle) plan."
+      "free": "7-day premium trial without payment details; four plugins to keep free after trial.",
+      "paid": "Individual: €179/year before applicable tax, billed annually."
     },
-    "defaultMonthlyPrice": 10.67,
-    "compareMonthlyPrice": 10.67,
+    "hasConfirmedFreePlan": true,
+    "compareMonthlyPrice": 14.916666666666666,
     "nativePrices": [
       {
-        "amount": 12.42,
-        "currency": "USD",
-        "period": "monthly"
+        "amount": 179,
+        "currency": "EUR",
+        "period": "annual"
       }
     ],
     "websiteUrl": "https://astutegraphics.com",
@@ -4033,7 +4041,7 @@
     ],
     "alternatives": [
       "adobe-illustrator",
-      "affinity-photo",
+      "affinity-designer",
       "figma"
     ]
   },
@@ -12152,20 +12160,25 @@
     "shortDescription": "Dext capture justificatifs et factures par OCR et les transmet à ton logiciel de comptabilité, avec des options d'extraction vendues séparément.",
     "shortDescriptionEn": "Dext captures receipts and invoices with OCR and pushes them into your accounting software, with extraction add-ons sold separately.",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 25,21 $/mois en paiement annuel, plan Base plan."
+      "free": "Dext Business : essai de 14 jours, pas de forfait Business gratuit. France : compte Dext Facturation distinct, gratuit pour 1 utilisateur, jusqu’à 5 factures électroniques émises/an ; réception et stockage.",
+      "paid": "France : Dext Business 25 € HT/mois équivalents avec engagement annuel (300 € HT/an), pour 1 à 5 utilisateurs et 250 documents/mois. Options et paliers en plus."
     },
     "pricingEn": {
-      "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $25.21/mo billed annually, Base plan plan."
+      "free": "Dext Business: no permanent free plan; 14-day trial. France has a separate limited free invoicing account, not free Business automation.",
+      "paid": "US: Business $302.50/year excluding tax ($25.21/month equivalent), 5 users included and 250 documents/month. Extraction overages and add-ons may cost extra."
     },
-    "defaultMonthlyPrice": 21.65,
-    "compareMonthlyPrice": 21.65,
+    "hasConfirmedFreePlan": false,
+    "compareMonthlyPrice": 25,
     "nativePrices": [
       {
-        "amount": 25.21,
+        "amount": 300,
+        "currency": "EUR",
+        "period": "annual"
+      },
+      {
+        "amount": 302.5,
         "currency": "USD",
-        "period": "monthly"
+        "period": "annual"
       }
     ],
     "affiliateLink": "https://join.dext.com/n2kppk0g4xq5",
@@ -14957,11 +14970,11 @@
     "shortDescriptionEn": "Vector-based interface design tool with real-time collaboration, components and a Dev Mode handoff to code.",
     "pricing": {
       "free": "Plan gratuit : Brouillons illimités, kits d'interface et modèles, 150 crédits IA par jour (500 max par mois)",
-      "paid": "Dès 16 $/mois, plan Professional (Full seat)."
+      "paid": "16 USD/mois par siège Professional Full, facturé à l’année."
     },
     "pricingEn": {
       "free": "Free plan: Unlimited drafts, UI kits and templates, 150 AI credits/day (max 500/mo)",
-      "paid": "From $16/mo, Professional (Full seat) plan."
+      "paid": "USD 16/month equivalent per Professional Full seat, billed annually."
     },
     "defaultMonthlyPrice": 13.74,
     "compareMonthlyPrice": 13.74,
@@ -15964,14 +15977,14 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "design-tools",
-    "shortDescription": "Flow est une extension After Effects qui remplace le Graph Editor natif par un éditeur de courbes d'easing moderne et une bibliothèque de presets réutilisables.",
-    "shortDescriptionEn": "Flow is an After Effects extension that replaces the native Graph Editor with a modern easing-curve editor and a reusable preset library.",
+    "shortDescription": "Flow est un plugin d’easing pour After Effects : dessine une courbe d’accélération, applique-la aux images clés et conserve-la pour tes prochains projets.",
+    "shortDescriptionEn": "Flow is an After Effects easing plug-in: shape a motion curve, apply it to keyframes and save it for your next project.",
     "pricing": {
-      "free": "Pas de plan gratuit.",
+      "free": "Essai gratuit ; pas de plan gratuit permanent.",
       "paid": "Dès 35 $ (licence à vie), plan Flow (Single User License)."
     },
     "pricingEn": {
-      "free": "No free plan.",
+      "free": "Free trial; no permanent free plan.",
       "paid": "From $35 (lifetime license), Flow (Single User License) plan."
     },
     "compareMonthlyPrice": 0,
@@ -16775,22 +16788,29 @@
       "utilisation": 3,
       "puissance": 3,
       "reversibilite": 3,
-      "notedOn": "2026-09-25",
+      "notedOn": "2026-12-29",
       "lastActivityVerifiedOn": null
     },
     "categoryId": "design-tools",
-    "shortDescription": "Fredo6 Bundle regroupe plus de 40 extensions de modélisation gratuites pour SketchUp (FredoScale, Curviloft, etc.), avec quelques-unes vendues séparément.",
-    "shortDescriptionEn": "Fredo6 Bundle is a collection of over 40 free SketchUp modeling plugins (FredoScale, Curviloft and others), with a couple sold separately.",
+    "shortDescription": "Fredo6 Bundle 2022 est un pack payant de huit extensions SketchUp pour les courbes, extrusions, transformations et surfaces, avec licences perpétuelles.",
+    "shortDescriptionEn": "Fredo6 Bundle 2022 is a paid pack of eight perpetual SketchUp extension licenses for curves, extrusions, transformations and surfaces.",
     "pricing": {
-      "free": "Plan gratuit : La plupart des extensions Fredo6 (FredoScale, FredoCorner, FredoBend, Curviloft, etc.) sont gratuites ; seules quelques-unes (FredoPortrait, FredoSpline) sont payantes sous licence",
-      "paid": "Dès 0 $ (licence à vie), plan Free plugins."
+      "free": "Pas de plan gratuit permanent pour le bundle de huit licences. FredoScale, Curviloft et Joint Push Pull proposent un essai complet de 30 jours par extension.",
+      "paid": "50 $ en paiement unique pour huit licences perpétuelles. Tarif de 30 $ réservé aux membres Premium SketchUcation ; TVA UE éventuellement ajoutée."
     },
     "pricingEn": {
-      "free": "Free plan: Most Fredo6 plugins (FredoScale, FredoCorner, FredoBend, Curviloft, etc.) are free; only a few (FredoPortrait, FredoSpline) are marked licensed/paid",
-      "paid": "From $0 (lifetime license), Free plugins plan."
+      "free": "No permanent free plan for the eight-license bundle. FredoScale, Curviloft and Joint Push Pull each offer a 30-day full-feature trial.",
+      "paid": "USD 50 one-time for eight perpetual licenses. USD 30 for SketchUcation Premium members only; EU VAT may be added."
     },
     "compareMonthlyPrice": 0,
-    "affiliateLink": "https://sketchucation.com/pluginstore?pauthor=fredo6",
+    "nativePrices": [
+      {
+        "amount": 50,
+        "currency": "USD",
+        "period": "once"
+      }
+    ],
+    "affiliateLink": "https://sketchucation.com/shop/bundles/fredo6-bundle-2022",
     "ogImageUrl": "/og-screenshots/fredo6-bundle.jpg",
     "tool_type": "metier",
     "substitution_cluster_v2": "plugin-sketchup",
@@ -17541,11 +17561,11 @@
     "shortDescription": "Newsletters, automatisations et parcours e-commerce, avec webinaires et cours selon le forfait.",
     "shortDescriptionEn": "Email campaigns, automation and e-commerce journeys, with webinars and courses on selected plans.",
     "pricing": {
-      "free": "Jusqu’à 500 contacts et 2 500 messages/mois. Essai premium de 14 jours sans carte bancaire.",
+      "free": "Compte gratuit permanent : 500 contacts et 2 500 emails/mois, avec 14 jours d’accès premium sans carte bancaire.",
       "paid": "Pour 1 000 abonnés : Starter 19 $US/mois, Marketer 59 $, Creator 69 $ en mensuel, hors taxes. Équivalents mensuels en annuel : 15,58 $, 48,38 $ et 56,58 $. Enterprise sur devis."
     },
     "pricingEn": {
-      "free": "Up to 500 contacts and 2,500 messages/month. 14-day premium trial without a credit card.",
+      "free": "Permanent free account: 500 contacts and 2,500 emails/month, with 14 days of premium access and no credit card.",
       "paid": "For 1,000 subscribers: Starter US$19/month, Marketer $59, Creator $69 billed monthly, excluding taxes. Annual billing equivalents: $15.58, $48.38 and $56.58/month. Enterprise is custom-priced."
     },
     "nativePrices": [
@@ -22257,15 +22277,22 @@
     "shortDescription": "Extension payante pour SketchUp desktop qui extrude plusieurs faces avec des modes d'épaississement, tapering, moulage, découpe et trous. Elle dépend de LibFredo6 et de SketchUcation Tools.",
     "shortDescriptionEn": "Paid SketchUp desktop extension for extruding multiple faces through thickening, tapering, molding, trimming, and hole modes. It requires LibFredo6 and SketchUcation Tools.",
     "pricing": {
-      "free": "Essai complet de 30 jours dès la première utilisation, puis licence requise.",
-      "paid": "Licence perpétuelle, 3 postes: Montant affiché dans le panier officiel ; Fredo6Bundle2022, 8 extensions: Montant affiché dans le panier officiel"
+      "free": "Pas de plan gratuit permanent ; essai complet de 30 jours dès la première utilisation.",
+      "paid": "15 $ en licence perpétuelle pour 3 postes. L'extension fait aussi partie du Fredo6 Bundle 2022 à 50 $."
     },
     "pricingEn": {
-      "free": "Essai complet de 30 jours dès la première utilisation, puis licence requise.",
-      "paid": "Licence perpétuelle, 3 postes: Montant affiché dans le panier officiel ; Fredo6Bundle2022, 8 extensions: Montant affiché dans le panier officiel"
+      "free": "No permanent free plan; full-feature trial for 30 days from first use.",
+      "paid": "USD 15 perpetual license for 3 seats. Also included in the USD 50 Fredo6 Bundle 2022."
     },
     "compareMonthlyPrice": 0,
-    "affiliateLink": "https://sketchucation.com/pluginstore",
+    "nativePrices": [
+      {
+        "amount": 15,
+        "currency": "USD",
+        "period": "once"
+      }
+    ],
+    "affiliateLink": "https://sketchucation.com/extensions/JointPushPull",
     "ogImageUrl": "https://pluginrepo.sketchucation.com/image/JointPushPull/JointPushPull_Summary_of_Tools.png",
     "tool_type": "metier",
     "substitution_cluster_v2": "plugin-sketchup",
@@ -24059,19 +24086,18 @@
     "shortDescription": "Landing pages assistées par IA, tests A/B et collecte de prospects.",
     "shortDescriptionEn": "AI-assisted landing pages, A/B testing and lead capture.",
     "pricing": {
-      "free": "Essai de 7 jours avec carte bancaire.",
-      "paid": "EUR affichés : Grow 115 €/mois, Optimize 229 €, Scale 399 € en mensuel. Équivalents mensuels payés annuellement : 91,67 €, 183,33 €, 319,17 €. HTML Pub distinct. Taxes à confirmer."
+      "free": "Essai mensuel de sept jours avec carte. Certaines offres annuelles sont payées immédiatement, sans essai.",
+      "paid": "Tarifs USD réguliers : Pro 29 $, Business 49 $, Grow 99 $, Optimize 199 $/mois. Enterprise dès 399 $ à confirmer. Grow 948 $/an ; Optimize 1 908 $/an. Taxes et prix locaux à confirmer."
     },
     "pricingEn": {
-      "free": "7-day trial requiring a payment card.",
-      "paid": "Observed EUR prices: Grow €115/month, Optimize €229, Scale €399 monthly. Annual monthly equivalents: €91.67, €183.33, €319.17, paid annually. HTML Pub is separate. Tax treatment to confirm."
+      "free": "Seven-day monthly trial requiring a card. Some annual offers charge upfront with no trial.",
+      "paid": "Regular USD rates: Pro $29, Business $49, Grow $99, Optimize $199/month. Enterprise from $399, confirm terms. Grow $948/year, Optimize $1,908/year. Local prices and taxes unconfirmed."
     },
-    "defaultMonthlyPrice": 115,
-    "compareMonthlyPrice": 115,
+    "hasConfirmedFreePlan": false,
     "nativePrices": [
       {
-        "amount": 115,
-        "currency": "EUR",
+        "amount": 99,
+        "currency": "USD",
         "period": "monthly"
       }
     ],
@@ -26561,22 +26587,21 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "creation",
-    "shortDescription": "Magnific (ex-Freepik) réunit l'agrandisseur d'images Magnific, des modèles IA image, vidéo et audio et 250 millions de médias, payés en crédits.",
-    "shortDescriptionEn": "Magnific (formerly Freepik) combines the Magnific image upscaler, AI image, video and audio models and 250M stock assets, paid in credits.",
+    "shortDescription": "Magnific (ex-Freepik) rassemble l'image, la vidéo, l'audio, l'agrandissement et les médias de stock ; magnific.ai reste réservé aux abonnés existants.",
+    "shortDescriptionEn": "Magnific (formerly Freepik) combines image, video, audio, upscaling and stock; magnific.ai remains available to existing subscribers.",
     "pricing": {
-      "free": "Pas d'offre gratuite dans la grille publiée (seuls des médias de stock gratuits sont proposés).",
-      "paid": "Premium dès 12 €/mois facturés à l'année (16 € en mensuel), 240 000 crédits par an ; Premium+ 27 €, Pro Starter 66 €. Prix HT, usage décompté en crédits."
+      "free": "Free : accès IA et stock limité, usage personnel avec attribution ; pas de licence commerciale.",
+      "paid": "Grille publique USD HT (mensuel) : Premium 20 $, Plus 45 $, Pro dès 110 $. Prix annuels variables selon l'offre et le marché."
     },
     "pricingEn": {
-      "free": "No free plan in the published grid (only free stock assets).",
-      "paid": "Premium from €12/month billed yearly (€16 monthly), 240,000 credits a year; Premium+ €27, Pro Starter €66. Prices before tax, usage counted in credits."
+      "free": "Free: limited AI and stock access, personal use with attribution; no commercial license.",
+      "paid": "Public USD rates before tax (monthly): Premium $20, Plus $45, Pro from $110. Annual rates vary by offer and market."
     },
-    "defaultMonthlyPrice": 12,
-    "compareMonthlyPrice": 12,
+    "hasConfirmedFreePlan": true,
     "nativePrices": [
       {
-        "amount": 12,
-        "currency": "EUR",
+        "amount": 20,
+        "currency": "USD",
         "period": "monthly"
       }
     ],
@@ -26622,18 +26647,17 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "ai-general",
-    "shortDescription": "Magnific agrandit et améliore les images par IA de façon créative, intégré à la suite plus large image, vidéo et audio de Freepik.",
-    "shortDescriptionEn": "Magnific upscales and creatively enhances images with AI, bundled into Freepik's broader image, video and audio suite.",
+    "shortDescription": "Magnific (ex-Freepik) rassemble l'image, la vidéo, l'audio, l'agrandissement et les médias de stock ; magnific.ai reste réservé aux abonnés existants.",
+    "shortDescriptionEn": "Magnific (formerly Freepik) combines image, video, audio, upscaling and stock; magnific.ai remains available to existing subscribers.",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 20 $/mois, plan Premium."
+      "free": "Free : accès IA et stock limité, usage personnel avec attribution ; pas de licence commerciale.",
+      "paid": "Grille publique USD HT (mensuel) : Premium 20 $, Plus 45 $, Pro dès 110 $. Prix annuels variables selon l'offre et le marché."
     },
     "pricingEn": {
-      "free": "No free plan.",
-      "paid": "From $20/mo, Premium plan."
+      "free": "Free: limited AI and stock access, personal use with attribution; no commercial license.",
+      "paid": "Public USD rates before tax (monthly): Premium $20, Plus $45, Pro from $110. Annual rates vary by offer and market."
     },
-    "defaultMonthlyPrice": 17.17,
-    "compareMonthlyPrice": 17.17,
+    "hasConfirmedFreePlan": true,
     "nativePrices": [
       {
         "amount": 20,
@@ -29230,13 +29254,21 @@
     "shortDescription": "Outil d’email marketing et d’automatisation.",
     "shortDescriptionEn": "Email marketing and automation tool.",
     "pricing": {
-      "free": "Pas d'offre gratuite permanente.",
-      "paid": "Plan Pro à 7 $/mois en facturation annuelle pour 500 contacts (9 $ en mensuel), envois illimités."
+      "free": "Pas de plan gratuit permanent. Essai gratuit de 30 jours, jusqu’à 1 000 contacts, sans carte.",
+      "paid": "Pro : référence éditeur à 9 $ US/mois pour 500 contacts, envois illimités. Le prix varie selon le nombre de contacts et la durée d’engagement ; crédits d’envoi disponibles séparément."
     },
     "pricingEn": {
-      "free": "No permanent free plan.",
-      "paid": "Pro plan at $7/month billed yearly for 500 contacts ($9 monthly), unlimited sends."
+      "free": "No permanent free plan. 30-day free trial for up to 1,000 contacts, no credit card.",
+      "paid": "Pro: vendor reference price $9/month for 500 contacts, unlimited sends. Price changes by contact count and billing term; send credits are sold separately."
     },
+    "hasConfirmedFreePlan": false,
+    "nativePrices": [
+      {
+        "amount": 9,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
     "affiliateLink": "https://moosend.com",
     "ogImageUrl": "https://moosend.com/wp-content/uploads/2026/06/Featured-image-new-ctct-logo.png",
     "substitution_cluster_v2": "email-outreach",
@@ -30299,15 +30331,15 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "design-tools",
-    "shortDescription": "Newton 4 est un plugin After Effects qui donne aux calques une physique 2D réaliste (gravité, collisions, ressorts) sans animation manuelle, en licence à vie.",
-    "shortDescriptionEn": "Newton 4 is an After Effects plugin that gives layers realistic 2D physics (gravity, collisions, springs) without manual keyframing, sold as a one-time license.",
+    "shortDescription": "Newton 4 simule la gravité, les collisions et les rebonds des calques 2D dans After Effects, puis exporte le mouvement en images clés.",
+    "shortDescriptionEn": "Newton 4 simulates gravity, collisions and bounces on 2D After Effects layers, then exports motion as editable keyframes.",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 249,99 $ (licence à vie), plan Newton 4 (current version)."
+      "free": "Pas de plan gratuit permanent. Essai gratuit sans limite de temps, export limité à 25 images.",
+      "paid": "249,99 $ en achat unique."
     },
     "pricingEn": {
-      "free": "No free plan.",
-      "paid": "From $249.99 (lifetime license), Newton 4 (current version) plan."
+      "free": "No permanent free plan. Free trial with no time limit; exports capped at 25 frames.",
+      "paid": "$249.99 one-time purchase."
     },
     "compareMonthlyPrice": 0,
     "nativePrices": [
@@ -30519,24 +30551,29 @@
       "utilisation": 4,
       "puissance": 4,
       "reversibilite": 3,
-      "notedOn": "2026-09-25",
+      "notedOn": "2026-12-29",
       "lastActivityVerifiedOn": null
     },
     "categoryId": "creation",
-    "shortDescription": "Nomad Sculpt est une appli de sculpture et peinture 3D avec sculpture multirésolution, tessellation dynamique et matériaux PBR, vendue à l'achat unique par plateforme.",
-    "shortDescriptionEn": "Nomad Sculpt is a 3D sculpting and painting app with multires sculpting, dynamic tessellation and PBR materials, sold as a one-time purchase per platform.",
+    "shortDescription": "Sculpture et peinture 3D sur iPad, iPhone, Android, Windows et macOS, avec achat séparé par plateforme.",
+    "shortDescriptionEn": "3D sculpting and painting for iPad, iPhone, Android, Windows and macOS, purchased separately by platform.",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 15 $ (licence à vie), plan Mobile license (iPad/iPhone/Android, per platform)."
+      "free": "Pas de plan gratuit complet ; démo ordinateur avec outils d’édition limités.",
+      "paid": "iPhone/iPad : 22,99 € sur l’App Store France, achat unique. Ordinateur : environ 35 $ US pour deux postes. Android : montant à vérifier dans la boutique ; chaque plateforme est achetée séparément."
     },
     "pricingEn": {
-      "free": "No free plan.",
-      "paid": "From $15 (lifetime license), Mobile license (iPad/iPhone/Android, per platform) plan."
+      "free": "No full free plan; desktop demo with limited editing tools.",
+      "paid": "iPhone/iPad: $19.99 on the US App Store, one-time purchase. Desktop: about US$35 for two computers. Android: check your store for pricing; each platform is purchased separately."
     },
     "compareMonthlyPrice": 0,
     "nativePrices": [
       {
-        "amount": 15,
+        "amount": 22.99,
+        "currency": "EUR",
+        "period": "once"
+      },
+      {
+        "amount": 19.99,
         "currency": "USD",
         "period": "once"
       }
@@ -31122,15 +31159,15 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "creation",
-    "shortDescription": "OctaneRender est un moteur de rendu GPU spectral avec support RTX, en abonnement Studio+ dès 23,95 €/mois, essai de 30 jours, sans plan gratuit.",
-    "shortDescriptionEn": "OctaneRender is a GPU-accelerated spectral renderer with RTX support, sold as one Studio+ subscription from €23.95/month, with a 30-day trial and no free plan.",
+    "shortDescription": "OctaneRender est un moteur de rendu GPU spectral. Studio+ coûte 19,99 €/mois en équivalent annuel ou 23,95 €/mois en facturation mensuelle.",
+    "shortDescriptionEn": "OctaneRender is a spectral GPU renderer. Studio+ costs €19.99/month billed annually or €23.95/month billed monthly.",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 19,99 €/mois en paiement annuel, plan Octane Studio+."
+      "free": "Prime : licence gratuite à renouvellement automatique, un GPU, certains plugins uniquement, sans rendu réseau ni Standalone CUDA.",
+      "paid": "Studio+ : 19,99 €/mois facturés à l’année, ou 23,95 €/mois facturés au mois."
     },
     "pricingEn": {
-      "free": "No permanent free plan, 30-day trial.",
-      "paid": "From €19.99/mo billed annually, Octane Studio+ plan."
+      "free": "Prime: free auto-renewing licence, one GPU, limited plug-ins, no network rendering or CUDA Standalone.",
+      "paid": "Studio+: €19.99/month billed annually, or €23.95/month billed monthly."
     },
     "defaultMonthlyPrice": 19.99,
     "compareMonthlyPrice": 19.99,
@@ -37797,22 +37834,22 @@
       "lastActivityVerifiedOn": "2026-09-25"
     },
     "categoryId": "creation",
-    "shortDescription": "Red Giant est une suite professionnelle complète de plus de 50 plugins VFX et motion design créés par Maxon pour After Effects, Premiere Pro, et autres applications vidéo. Inclut Trapcode (particules, éclats lens, lumières), Universe (transitions, effets), effets de couleur, et toolsets spécialisés. Livré avec mises à jour mensuelles et accès à Maxon Studio (templates).",
-    "shortDescriptionEn": "Red Giant is a professional suite of 50+ VFX and motion design plugins created by Maxon for After Effects, Premiere Pro, and video apps. Includes Trapcode (particles, lens flares, lights), Universe (transitions, effects), color tools, and specialized toolsets. Ships with monthly updates and Maxon Studio (templates).",
+    "shortDescription": "La suite Maxon réunit Trapcode, Universe, Magic Bullet, VFX et Maxon Studio pour le motion design, le montage et la postproduction.",
+    "shortDescriptionEn": "Maxon's suite combines Trapcode, Universe, Magic Bullet, VFX and Maxon Studio for motion design, editing and postproduction.",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 53 $/mois en paiement annuel, plan Red Giant (complet, avec Universe)."
+      "free": "Pas de plan gratuit permanent ; essai Maxon One de 14 jours.",
+      "paid": "Boutique France : 59,90 €/mois équivalent annuel (718,80 €/an), ou 94,80 €/mois en facturation mensuelle. TVA potentielle incluse."
     },
     "pricingEn": {
-      "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $53/mo billed annually, Red Giant (complet, avec Universe) plan."
+      "free": "No permanent free plan; 14-day Maxon One trial.",
+      "paid": "French store: €59.90/month annual equivalent (€718.80/year) or €94.80 billed monthly. Potential VAT included."
     },
-    "defaultMonthlyPrice": 45.51,
-    "compareMonthlyPrice": 45.51,
+    "defaultMonthlyPrice": 59.9,
+    "compareMonthlyPrice": 59.9,
     "nativePrices": [
       {
-        "amount": 53,
-        "currency": "USD",
+        "amount": 59.9,
+        "currency": "EUR",
         "period": "monthly"
       }
     ],
@@ -37842,8 +37879,8 @@
     ],
     "alternatives": [
       "motion-bro",
-      "magic-bullet",
-      "davinci-resolve"
+      "davinci-resolve",
+      "red-giant-universe"
     ],
     "freeAlternative": "DaVinci Resolve"
   },
@@ -40308,13 +40345,21 @@
     "shortDescription": "CMS headless structuré avec studio personnalisable et API contenu.",
     "shortDescriptionEn": "Structured headless CMS with customizable studio and content APIs.",
     "pricing": {
-      "free": "Gratuit ou open source selon usage",
-      "paid": "Options payantes possibles selon hébergement, équipe ou volume"
+      "free": "Free : permanent, 20 sièges, 2 jeux de données publics.",
+      "paid": "Growth : 15 $ US par siège facturable et par mois. Rôle Viewer gratuit ; dépassements de quotas et modules optionnels en supplément. Enterprise sur devis."
     },
     "pricingEn": {
-      "free": "Free or open source depending on usage",
-      "paid": "Paid options may apply depending on hosting, team, or volume"
+      "free": "Free: permanent, up to 20 seats and 2 public datasets.",
+      "paid": "Growth: $15 per billable seat per month. Viewer role is free; overages and add-ons cost extra. Enterprise is quote-based."
     },
+    "hasConfirmedFreePlan": true,
+    "nativePrices": [
+      {
+        "amount": 15,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
     "websiteUrl": "https://www.sanity.io",
     "ogImageUrl": "https://cdn.sanity.io/images/3do82whm/next/f21df064721ee7867372278bcbd0de4b512de556-1200x630.png",
     "tool_type": "metier",
@@ -48192,18 +48237,17 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "email-productivity",
-    "shortDescription": "Créateur de formulaires et d'enquêtes interactifs et conversationnels avec logique conditionnelle, gratuit jusqu'à 100 réponses par mois.",
-    "shortDescriptionEn": "Interactive, conversational form and survey builder with conditional logic, free up to 100 responses a month.",
+    "shortDescription": "Formulaires conversationnels et enquêtes avec logique conditionnelle. Offre gratuite limitée à 10 réponses mensuelles.",
+    "shortDescriptionEn": "Conversational forms and surveys with conditional logic. Free plan limited to 10 responses a month.",
     "pricing": {
-      "free": "Plan gratuit : Jusqu'à 100 réponses par mois, 1 utilisateur, formulaires et questions illimités avec une personnalisation de base",
-      "paid": "Dès 28 $/mois en paiement annuel, plan Basic."
+      "free": "Plan gratuit : 10 réponses par mois au total, 1 utilisateur, formulaires illimités.",
+      "paid": "Basic : 39 $ US/mois en mensuel ou 28 $ US/mois facturé à l’année (336 $ US/an), 100 réponses incluses ; supplément possible jusqu’à 750/mois."
     },
     "pricingEn": {
-      "free": "Free plan: Up to 100 responses per month, 1 user, unlimited forms and questions with basic customization",
-      "paid": "From $28/mo billed annually, Basic plan."
+      "free": "Free plan: 10 responses per month across all forms, 1 user, unlimited forms.",
+      "paid": "Basic: $39 billed monthly or $28/month equivalent billed annually ($336/year), 100 responses included; paid add-ons up to 750/month."
     },
-    "defaultMonthlyPrice": 24.04,
-    "compareMonthlyPrice": 24.04,
+    "hasConfirmedFreePlan": true,
     "nativePrices": [
       {
         "amount": 28,
@@ -48521,15 +48565,14 @@
     "shortDescription": "Unbounce est un constructeur de landing pages en glisser-déposer avec rédaction IA et tests A/B, facturé selon un plafond de visiteurs mensuels.",
     "shortDescriptionEn": "Unbounce is a landing page builder with drag-and-drop design, AI copywriting and A/B testing, priced by monthly visitor cap.",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 74 $/mois en paiement annuel, plan Build."
+      "free": "Essai 14 jours, sans domaine personnalisé et limité en trafic. Conditions de carte à vérifier.",
+      "paid": "Starter 29 $, Build 99 $, Experiment 149 $, Optimize 249 $/mois. Équivalents annuels affichés 22/74/112/187 $. Frais de dépassement éventuels au compte."
     },
     "pricingEn": {
-      "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $74/mo billed annually, Build plan."
+      "free": "14-day trial, no custom domain and limited traffic. Check card requirements at signup.",
+      "paid": "Starter $29, Build $99, Experiment $149, Optimize $249 monthly. Displayed annual equivalents $22/$74/$112/$187. Account-wide visitor overage fees may apply."
     },
-    "defaultMonthlyPrice": 63.55,
-    "compareMonthlyPrice": 63.55,
+    "hasConfirmedFreePlan": false,
     "nativePrices": [
       {
         "amount": 74,
@@ -49139,15 +49182,21 @@
     "shortDescription": "Vectorworks est une plateforme CAO/BIM 3D avec des gammes spécialisées pour l'architecture, le paysage, l'éclairage et la scénographie.",
     "shortDescriptionEn": "Vectorworks is a 3D CAD/BIM platform with discipline-specific lines for architecture, landscape, lighting and scenic design.",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Plans payants affichés à prix promotionnel ; prix hors promotion non publié."
+      "free": "Pas d'offre professionnelle gratuite permanente.",
+      "paid": "Fundamentals, boutique US : 120 $/mois ou 1 080 $/an (90 $/mois équivalent). Autres éditions et marchés : vérifier le tarif."
     },
     "pricingEn": {
-      "free": "No free plan.",
-      "paid": "Paid plans shown at promotional prices; regular price not published."
+      "free": "No permanent free professional plan.",
+      "paid": "US Fundamentals: $120/month or $1,080/year ($90/month equivalent). Check other editions and markets separately."
     },
-    "compareMonthlyPrice": 0,
-    "priceUndisclosed": true,
+    "hasConfirmedFreePlan": false,
+    "nativePrices": [
+      {
+        "amount": 1080,
+        "currency": "USD",
+        "period": "annual"
+      }
+    ],
     "websiteUrl": "https://www.vectorworks.net",
     "ogImageUrl": "/og-screenshots/vectorworks.jpg",
     "substitution_cluster_v2": "3d-software",
@@ -54531,8 +54580,8 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "creation",
-    "shortDescription": "Déformer une image à partir d'un autre calque tout en séparant ses couleurs.",
-    "shortDescriptionEn": "Displace an image using another layer while separating its colours.",
+    "shortDescription": "Effet Red Giant qui déforme un calque selon le relief d’un autre et dissocie les couleurs pour simuler une réfraction.",
+    "shortDescriptionEn": "Red Giant effect that distorts a layer using another as a height map, with adjustable colour separation for refraction.",
     "pricing": {
       "free": "Essai de la suite, pas une version gratuite permanente.",
       "paid": "Inclus dans Red Giant. Licence de suite requise ; pas de tarif autonome confirmé."
@@ -54555,12 +54604,6 @@
     "verticals": [
       "motion-video",
       "creative"
-    ],
-    "alternatives": [
-      "red-giant-depth-generator",
-      "red-giant-reflection",
-      "red-giant-lens-distortion-matcher",
-      "red-giant-shadow"
     ]
   },
   {
@@ -55711,8 +55754,8 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "creation",
-    "shortDescription": "Construire un rendu colorimétrique en combinant des outils de correction et des looks personnalisables.",
-    "shortDescriptionEn": "Build a colour treatment by combining correction tools and customisable looks.",
+    "shortDescription": "Plugin d'étalonnage créatif Red Giant : plus de 300 looks personnalisables et outils à combiner dans un logiciel hôte compatible.",
+    "shortDescriptionEn": "Red Giant creative grading plugin: 300+ customizable looks and stackable tools in a compatible host.",
     "pricing": {
       "free": "Essai de la suite, pas une version gratuite permanente.",
       "paid": "Inclus dans Red Giant. Licence de suite requise ; pas de tarif autonome confirmé."
@@ -55737,10 +55780,9 @@
       "creative"
     ],
     "alternatives": [
+      "davinci-resolve",
       "red-giant-colorista",
-      "red-giant-mojo",
-      "red-giant-film",
-      "red-giant-cosmo"
+      "red-giant-mojo"
     ]
   },
   {
@@ -62599,11 +62641,11 @@
     "shortDescriptionEn": "Find relevant articles where your product could earn an editorial mention.",
     "pricing": {
       "free": "Rapport prospect gratuit, jusqu’à 40 articles. Pas d’envoi inclus.",
-      "paid": "Starter 99 $/mois, Growth 249 $, Agency 499 $. Annuel standard : 990/2 490/4 990 $. Offre de fin d’année temporaire non retenue comme prix permanent."
+      "paid": "Tarifs standard hors promotion : Starter 99 $/mois, Growth 249 $/mois, Agency 499 $/mois. La facturation annuelle standard correspond à dix mensualités ; offres promotionnelles à vérifier chez l’éditeur."
     },
     "pricingEn": {
       "free": "Free prospect report, up to 40 pages. No outreach included.",
-      "paid": "Starter $99/month, Growth $249, Agency $499. Regular annual billing: $990/2,490/4,990. Temporary year-end sale excluded from baseline."
+      "paid": "Standard rates excluding promotions: Starter $99/month, Growth $249/month, Agency $499/month. Regular annual billing costs ten monthly payments; check promotional terms with the vendor."
     },
     "hasConfirmedFreePlan": false,
     "nativePrices": [
@@ -62641,11 +62683,11 @@
     "shortDescriptionEn": "Use models from different providers through an OpenAI-compatible API.",
     "pricing": {
       "free": "Modèles gratuits avec limites variables ; chat intégré sans inscription pour certains modèles.",
-      "paid": "Lite 10 $/mois pour 15 $ de crédit ; Starter 20/40 $, Pro 50/100 $, Scale 100/200 $, Max 200/400 $. Recharge : 1 $ de crédit affiché pour 1,50 $ de paiement dans le sélecteur observé."
+      "paid": "Lite 10 $/mois pour 15 $ de crédit ; Starter 20 $ pour 40 $ de crédit, Pro 50 $ pour 100 $, Scale 100 $ pour 200 $, Max 200 $ pour 400 $. Recharge à l’usage : le sélecteur Creem affichait 1 $ de crédit pour 1,50 $ de paiement ; frais et taxes à vérifier selon le mode de paiement."
     },
     "pricingEn": {
       "free": "Free models subject to limits; built-in chat supports free models without signup.",
-      "paid": "Lite $10/month for $15 credits; Starter $20/$40, Pro $50/$100, Scale $100/$200, Max $200/$400. The observed top-up selector showed $1 credit for $1.50 payment."
+      "paid": "Lite $10/month for $15 in credits; Starter $20 for $40 in credits, Pro $50 for $100, Scale $100 for $200, Max $200 for $400. Pay-as-you-go: the Creem selector showed $1 of credit for a $1.50 payment; verify fees and taxes for your payment method."
     },
     "hasConfirmedFreePlan": true,
     "nativePrices": [
@@ -63327,6 +63369,225 @@
       "chatgpt",
       "claude",
       "perplexity"
+    ]
+  },
+  {
+    "id": "hubstaff",
+    "slug": "hubstaff",
+    "name": "Hubstaff",
+    "toolTrimRating": {
+      "valeurAjoutee": 3,
+      "simplicite": 3,
+      "utilisation": 3,
+      "puissance": 4,
+      "reversibilite": 3,
+      "notedOn": "2026-12-29",
+      "lastActivityVerifiedOn": null
+    },
+    "categoryId": "productivity-tracking",
+    "shortDescription": "Du temps passé sur les projets aux feuilles d’heures et aux paiements d’équipe.",
+    "shortDescriptionEn": "Project time tracking, timesheets and team payments in one workflow.",
+    "pricing": {
+      "free": "Essai de 14 jours sans carte bancaire. Le support décrit une formule gratuite pour un seul propriétaire, mais la FAQ commerciale actuelle n'annonce que l'essai : disponibilité du gratuit à confirmer, notamment après l'essai.",
+      "paid": "Starter 7 $/siège/mois au mois (4,99 $ équivalent mensuel payé à l'année), Grow 9 $ (7,50 $ annuels), Team 12 $ (10 $ annuels) ; deux sièges minimum. Enterprise : conditions et prix à confirmer. Essentials, offre annuelle conditionnelle pour certaines nouvelles organisations : 144 $/an pour trois sièges et le propriétaire gratuit, quatre membres maximum. Taxes, extensions et frais de prestataires à vérifier."
+    },
+    "pricingEn": {
+      "free": "14-day trial, no credit card required. The help centre describes a one-owner free plan, but the current commercial FAQ only advertises a trial: confirm free-plan availability, particularly after the trial.",
+      "paid": "Starter $7/seat/month billed monthly ($4.99/month annual equivalent), Grow $9 ($7.50 annual equivalent), Team $12 ($10 annual equivalent); two-seat minimum. Enterprise terms and price need confirmation. Conditional Essentials annual offer for eligible new organizations: $144/year for three seats plus the free owner seat, four members maximum. Check taxes, add-ons and payment-provider fees separately."
+    },
+    "hasConfirmedFreePlan": false,
+    "nativePrices": [
+      {
+        "amount": 7,
+        "currency": "USD",
+        "period": "monthly"
+      }
+    ],
+    "websiteUrl": "https://hubstaff.com/",
+    "substitution_cluster_v2": "time-tracking",
+    "functional_needs": [
+      "time-tracking",
+      "facturation",
+      "project-management"
+    ],
+    "verticals": [
+      "consultant-b2b"
+    ],
+    "relevantFor": [
+      "Agences de services",
+      "Petites équipes distantes",
+      "Indépendants qui coordonnent des prestataires"
+    ],
+    "prescription_quality": "contextual",
+    "alternatives": [
+      "toggl",
+      "clockify",
+      "harvest"
+    ]
+  },
+  {
+    "id": "magix-video-deluxe",
+    "slug": "magix-video-deluxe",
+    "name": "MAGIX Video deluxe",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 3,
+      "puissance": 4,
+      "reversibilite": 2,
+      "notedOn": "2026-12-29",
+      "lastActivityVerifiedOn": null
+    },
+    "categoryId": "creation",
+    "shortDescription": "Monter des interviews et des projets multicaméra sur Windows avec une licence perpétuelle.",
+    "shortDescriptionEn": "Edit interviews and multicamera projects on Windows with a perpetual license.",
+    "pricing": {
+      "free": "Essai téléchargeable ; aucune édition gratuite pérenne annoncée.",
+      "paid": "Licences perpétuelles. Prix promotionnels affichés en France pour une nouvelle licence : Plus 44,99 €, Premium 59,99 €, Ultimate 99,99 €, hors code additionnel. Ces tarifs ponctuels peuvent changer."
+    },
+    "pricingEn": {
+      "free": "Downloadable trial; no permanent free edition advertised.",
+      "paid": "Perpetual licenses. US promotional new-license prices observed: Plus $44.99, Premium $59.99, Ultimate $99.99 before an additional discount code. These temporary prices may change."
+    },
+    "hasConfirmedFreePlan": false,
+    "compareMonthlyPrice": 44.99,
+    "nativePrices": [
+      {
+        "amount": 44.99,
+        "currency": "EUR",
+        "period": "once"
+      },
+      {
+        "amount": 44.99,
+        "currency": "USD",
+        "period": "once"
+      }
+    ],
+    "websiteUrl": "https://www.magix.com/us/video-editor/video-deluxe/",
+    "substitution_cluster_v2": "design-support",
+    "functional_needs": [
+      "montage-video",
+      "color-grading",
+      "export-multi-formats"
+    ],
+    "verticals": [
+      "motion-video"
+    ],
+    "relevantFor": [
+      "Monteurs sur Windows",
+      "Indépendants vidéo",
+      "Petites équipes événementielles"
+    ],
+    "prescription_quality": "question",
+    "alternatives": [
+      "davinci-resolve",
+      "adobe-premiere-pro",
+      "flexclip"
+    ]
+  },
+  {
+    "id": "movavi-video-editor",
+    "slug": "movavi-video-editor",
+    "name": "Movavi Video Editor",
+    "toolTrimRating": {
+      "valeurAjoutee": 3,
+      "simplicite": 3,
+      "utilisation": 3,
+      "puissance": 3,
+      "reversibilite": 2,
+      "notedOn": "2026-12-29",
+      "lastActivityVerifiedOn": null
+    },
+    "categoryId": "creation",
+    "shortDescription": "Monter des démonstrations, des interviews et des contenus courts sur PC ou Mac.",
+    "shortDescriptionEn": "Edit product demos, interviews and short videos on Windows or Mac.",
+    "pricing": {
+      "free": "Essai limité, pas de formule gratuite pérenne. Selon le build, filigrane et/ou durée d'export limitée.",
+      "paid": "Business : tarif public de 94,95 $US TTC/an pour l'offre affichée Video Editor 2024 Business ; vérifier la version et le tarif actuel avant achat. L'offre personnelle affichée à 19,95 $US/mois ne couvre pas les prestations clients. Licence personnelle annuelle ou à vie disponible selon l'offre."
+    },
+    "pricingEn": {
+      "free": "Restricted trial, no permanent free tier. Depending on the build, exports may be watermarked and/or limited in duration.",
+      "paid": "Business: the listing for Video Editor 2024 Business displays $94.95/year including VAT; confirm the current version and price before purchase. The $19.95/month personal offer does not cover client work. Annual and lifetime personal options are advertised."
+    },
+    "hasConfirmedFreePlan": false,
+    "compareMonthlyPrice": 0,
+    "priceUndisclosed": true,
+    "websiteUrl": "https://www.movavi.com/video-editor-edits/",
+    "substitution_cluster_v2": "content-creation",
+    "functional_needs": [
+      "montage-video",
+      "montage-video-court",
+      "creation-contenu-video"
+    ],
+    "verticals": [
+      "motion-video",
+      "createur-contenu"
+    ],
+    "relevantFor": [
+      "Indépendants qui montent leurs contenus",
+      "Petites équipes marketing",
+      "Créateurs vidéo occasionnels"
+    ],
+    "prescription_quality": "question",
+    "alternatives": [
+      "davinci-resolve",
+      "flexclip",
+      "adobe-premiere-pro"
+    ]
+  },
+  {
+    "id": "videoscribe",
+    "slug": "videoscribe",
+    "name": "VideoScribe",
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 3,
+      "puissance": 3,
+      "reversibilite": 2,
+      "notedOn": "2026-12-29",
+      "lastActivityVerifiedOn": null
+    },
+    "categoryId": "creation",
+    "shortDescription": "Expliquer un concept en vidéo dessinée, avec illustrations et narration.",
+    "shortDescriptionEn": "Explain a concept with illustrated, drawing-style video and narration.",
+    "pricing": {
+      "free": "Essai 7 jours sans carte ; 3 téléchargements, durée maximale 5 min, filigrane. Pas de plan gratuit permanent.",
+      "paid": "Tarifs annuels USD affichés par licence : Lite 150 $/an (12,50 $/mois équivalent), Core 255 $/an (21,25 $/mois), Max 320 $/an (26,67 $/mois arrondi). Facturation annuelle ; prix mensuels sans engagement non vérifiés."
+    },
+    "pricingEn": {
+      "free": "Seven-day trial without a card; three downloads, five-minute maximum duration and watermark. No permanent free plan.",
+      "paid": "Displayed annual USD price per license: Lite $150/year ($12.50/month equivalent), Core $255/year ($21.25/month), Max $320/year (rounded $26.67/month). Annual billing; flexible monthly prices not verified."
+    },
+    "hasConfirmedFreePlan": false,
+    "nativePrices": [
+      {
+        "amount": 150,
+        "currency": "USD",
+        "period": "annual"
+      }
+    ],
+    "websiteUrl": "https://www.videoscribe.co/",
+    "substitution_cluster_v2": "content-creation",
+    "functional_needs": [
+      "creation-contenu-video",
+      "montage-video",
+      "presentations"
+    ],
+    "verticals": [
+      "coach-formateur",
+      "createur-contenu"
+    ],
+    "relevantFor": [
+      "Formateurs",
+      "Créateurs de contenus pédagogiques",
+      "Indépendants et agences de communication"
+    ],
+    "prescription_quality": "question",
+    "alternatives": [
+      "canva",
+      "adobe-after-effects",
+      "flexclip"
     ]
   }
 ]

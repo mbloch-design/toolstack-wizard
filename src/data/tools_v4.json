@@ -315947,5 +315947,1405 @@
       "researchedOn": "2026-12-26",
       "sources": 4
     }
+  },
+  {
+    "id": "hubstaff",
+    "slug": "hubstaff",
+    "name": "Hubstaff",
+    "websiteUrl": "https://hubstaff.com/",
+    "affiliateLink": "",
+    "category": "productivity-tracking",
+    "tool_type": "satellite",
+    "substitutable": true,
+    "substitution_cluster_v2": "time-tracking",
+    "covers": [
+      "time-tracking",
+      "facturation",
+      "project-management"
+    ],
+    "functional_needs": [
+      "time-tracking",
+      "facturation",
+      "project-management"
+    ],
+    "alternatives": [
+      "toggl",
+      "clockify",
+      "harvest"
+    ],
+    "soloRelevance": "medium",
+    "teamRelevance": "high",
+    "verticals": [
+      "consultant-b2b"
+    ],
+    "prescription_quality": "contextual",
+    "defaultMonthlyPrice": 0,
+    "operatingSystems": [
+      "Web",
+      "Windows",
+      "macOS",
+      "Linux",
+      "iOS",
+      "Android"
+    ],
+    "lifecycle": {
+      "status": "active",
+      "checkedOn": "2026-12-29",
+      "note": null
+    },
+    "shortDescription": "Du temps passé sur les projets aux feuilles d’heures et aux paiements d’équipe.",
+    "description": "Du temps passé sur les projets aux feuilles d’heures et aux paiements d’équipe.",
+    "shortDescriptionEn": "Project time tracking, timesheets and team payments in one workflow.",
+    "tagline": {
+      "fr": "Du temps passé sur les projets aux feuilles d’heures et aux paiements d’équipe.",
+      "en": "Project time tracking, timesheets and team payments in one workflow."
+    },
+    "longDescription": "Une agence qui travaille avec trois prestataires à distance a deux besoins différents : vérifier combien d'heures ont été consacrées à chaque projet, puis régler les heures validées. Hubstaff rapproche ces deux opérations. Les membres enregistrent leurs sessions par projet ou tâche depuis un ordinateur, un navigateur ou un mobile. Les heures remontent dans des relevés consultables et exportables. Grow ajoute les budgets projet et les dépenses ; Team permet notamment d'approuver les feuilles d'heures, d'organiser les horaires et de préparer ou automatiser des paiements via des services compatibles. Hubstaff ne calcule pas les taxes de paie : il ne remplace donc pas à lui seul un logiciel de paie ou la comptabilité.\n\nLa différence avec un simple compteur d'heures tient au suivi d'activité. Selon le type d'application et les réglages, Hubstaff peut relever les applications et sites utilisés, la fréquence d'activité clavier/souris et prendre des captures d'écran. Il ne mémorise pas les touches frappées, mais une capture peut contenir des informations confidentielles. Une réunion, une lecture ou un travail de réflexion ne se mesure pas au nombre de mouvements de souris. Pour gérer des budgets et facturer des prestations, privilégie les heures par tâche et les livrables ; active uniquement les collectes nécessaires, après vérification de leur proportionnalité, information des personnes et conditions applicables. Le dialogue de consentement du chronomètre désactive le démarrage du suivi si la personne refuse ; il ne suffit pas à démontrer la conformité d’un dispositif de surveillance. En France, la CNIL demande notamment information préalable et proportionnalité. L'éditeur documente aussi un mode automatique sur appareils professionnels : ne pas confondre cette option avec le chronomètre démarré par l'utilisateur.\n\nLe prix se calcule sur les sièges et sur les fonctions nécessaires. Une équipe de quatre membres sur Grow paie 360 $/an au tarif annuel publié, contre 480 $/an pour Team. Les 120 $ d'écart par an se justifient si l'approbation des heures, les horaires et les paiements intégrés sont utiles. Si le besoin s'arrête aux relevés d'heures, compare d'abord Toggl ou Clockify ; pour les budgets et factures clients, Harvest est également pertinent. Analyse fondée sur la documentation publique, sans essai en conditions réelles.",
+    "longDescriptionEn": "An agency working with several remote contractors needs to know how much time went into each client project and how much to pay the people who worked on it. Hubstaff brings those records together. Team members log time against projects or tasks using desktop, browser or mobile timers. That time flows into reports and exportable timesheets. Grow adds project budgets and expenses; Team adds features such as timesheet approvals, scheduling and payments through supported providers. Hubstaff does not handle payroll taxes, so it is not a substitute for a complete local payroll or accounting system.\n\nUnlike a basic timer, Hubstaff also offers activity monitoring. Depending on the app and configuration, it can record computer applications and URLs, keyboard and mouse activity rates, and screenshots. It does not record the keys typed, but screenshots can expose sensitive information. A low activity reading says little about someone attending a meeting, reading a specification or thinking through a design. For billing and budget management, start with task-level hours and deliverables. Limit collection to what is needed, tell people what is recorded and check the applicable privacy and employment requirements. Declining data collection in the desktop consent dialog disables the timer’s start button; that dialog alone does not establish workplace privacy compliance. Automatic tracking on managed company devices is a separate option from a user-controlled timer.\n\nChoose the plan based on who needs a seat and what you need to do with the hours. Four members on Grow cost $360 a year at the published annual rate; Team costs $480. That $120 annual difference makes sense if approvals, scheduling and integrated payments replace work you already do. For straightforward time logs, compare Toggl or Clockify first; for project budgets and client invoices, consider Harvest. This assessment is based on public documentation, not hands-on testing.",
+    "pros": [
+      "Associe heures, tâches et projets ; feuilles d'heures exportables en CSV/PDF.",
+      "Grow ajoute budgets, dépenses et une intégration.",
+      "Team ajoute validation des relevés, horaires et paiements via prestataires compatibles.",
+      "Capture d'écran et suivi des sites/applications configurables ; ils peuvent être désactivés."
+    ],
+    "cons": [
+      "Starter, Grow et Team : deux sièges payants minimum, même si une seule personne utilise le suivi.",
+      "Les captures d'écran et les indicateurs clavier/souris peuvent porter atteinte à la confidentialité ; ils ne démontrent pas la qualité du travail.",
+      "Les budgets, le planning et l'approbation des feuilles d'heures n'arrivent pas tous sur Starter.",
+      "Paiements : connexion à un prestataire nécessaire, fiscalité non prise en charge par Hubstaff."
+    ],
+    "useCases": [
+      "Rassembler les heures de sous-traitants par projet avant facturation client.",
+      "Sur Grow, suivre les heures et dépenses d'une prestation en regard du budget.",
+      "Sur Team, valider les feuilles d'heures avant de payer une équipe à distance.",
+      "Exporter les relevés pour un rapprochement avec la facturation existante."
+    ],
+    "relevantFor": [
+      "Agences de services",
+      "Petites équipes distantes",
+      "Indépendants qui coordonnent des prestataires"
+    ],
+    "prosEn": [
+      "Links time entries to projects and tasks, with CSV/PDF timesheet exports.",
+      "Grow adds project budgets, expenses and one integration.",
+      "Team adds timesheet approval, scheduling and payments via supported providers.",
+      "Screenshot and app/URL collection can be switched off."
+    ],
+    "consEn": [
+      "Starter, Grow and Team require at least two paid seats, even if only one member tracks time.",
+      "Screenshots and keyboard/mouse metrics create privacy risks and do not establish work quality.",
+      "Starter does not include all budget, scheduling and approval features.",
+      "Payment workflows require a supported provider; Hubstaff does not handle payroll taxes."
+    ],
+    "useCasesEn": [
+      "Consolidate contractor time by project before invoicing a client.",
+      "On Grow, track project hours and expenses against a budget.",
+      "On Team, approve timesheets before paying a remote team.",
+      "Export work records for reconciliation with existing invoicing software."
+    ],
+    "relevantForEn": [
+      "Service agencies",
+      "Small distributed teams",
+      "Freelancers coordinating contractors"
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu factures ou pilotes régulièrement le temps de plusieurs collaborateurs par projet.",
+        "Tu as besoin de valider les relevés avant des paiements périodiques et Team remplace des manipulations existantes.",
+        "Tu peux définir, expliquer et limiter les données réellement nécessaires."
+      ],
+      "avoidIf": [
+        "Tu travailles seul et veux seulement un compteur d'heures gratuit ou très simple.",
+        "Tu as besoin d'une paie complète avec calcul fiscal ou déclarations locales.",
+        "Tu cherches à déduire la productivité individuelle de captures d'écran ou d'activité clavier/souris."
+      ],
+      "threshold": "Le choix devient pertinent lorsqu'il relie des heures multi-projets à des décisions de budget ou de paiement. Pour un relevé simple, n'ajoute pas une couche de surveillance ou plusieurs licences.",
+      "billingTraps": [
+        {
+          "title": "Deux sièges minimum",
+          "text": "À deux sièges, Starter revient à 14 $/mois ou 119,76 $/an au tarif annuel publié. À quatre sièges, Grow revient à 36 $/mois (360 $/an si annuel), Team à 48 $/mois (480 $/an si annuel). Le tarif annuel est payé à l'avance ; au mois, un siège ajouté est facturé pour le cycle entier. La suppression d'un membre ne rembourse pas le siège en cours de période. L'offre Essentials n'est pas universellement disponible."
+        }
+      ]
+    },
+    "verdictEn": {
+      "keepIf": [
+        "You regularly bill or manage project time across several people.",
+        "Timesheet approvals and recurring payments replace manual work you already do.",
+        "You can make monitoring settings necessary, proportionate and transparent."
+      ],
+      "avoidIf": [
+        "You work alone and only need a free or simple timer.",
+        "You need full local payroll, tax calculations or filings.",
+        "You intend to grade individuals solely by screenshots or keyboard/mouse activity."
+      ],
+      "threshold": "Choose Hubstaff when several people's project hours feed budget or payment decisions. For simple time logs, avoid buying extra seats or adding unnecessary monitoring.",
+      "billingTraps": [
+        {
+          "title": "Two-seat minimum",
+          "text": "Two Starter seats cost $14 per month or $119.76 annually at the published yearly rate. With four seats, Grow costs $36 monthly or $360 annually; Team costs $48 monthly or $480 annually. Annual billing is upfront. Monthly additions are billed for the full cycle; removed seats are not refunded during the current billing term. Essentials is not offered to every organization."
+        }
+      ]
+    },
+    "pricing": {
+      "free": "Essai de 14 jours sans carte bancaire. Le support décrit une formule gratuite pour un seul propriétaire, mais la FAQ commerciale actuelle n'annonce que l'essai : disponibilité du gratuit à confirmer, notamment après l'essai.",
+      "paid": "Starter 7 $/siège/mois au mois (4,99 $ équivalent mensuel payé à l'année), Grow 9 $ (7,50 $ annuels), Team 12 $ (10 $ annuels) ; deux sièges minimum. Enterprise : conditions et prix à confirmer. Essentials, offre annuelle conditionnelle pour certaines nouvelles organisations : 144 $/an pour trois sièges et le propriétaire gratuit, quatre membres maximum. Taxes, extensions et frais de prestataires à vérifier."
+    },
+    "pricingEn": {
+      "free": "14-day trial, no credit card required. The help centre describes a one-owner free plan, but the current commercial FAQ only advertises a trial: confirm free-plan availability, particularly after the trial.",
+      "paid": "Starter $7/seat/month billed monthly ($4.99/month annual equivalent), Grow $9 ($7.50 annual equivalent), Team $12 ($10 annual equivalent); two-seat minimum. Enterprise terms and price need confirmation. Conditional Essentials annual offer for eligible new organizations: $144/year for three seats plus the free owner seat, four members maximum. Check taxes, add-ons and payment-provider fees separately."
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 3,
+      "simplicite": 3,
+      "utilisation": 3,
+      "puissance": 4,
+      "reversibilite": 3,
+      "evidence": {
+        "valeurAjoutee": "Liaison heures, budgets et paiements selon forfait ; coût minimum de deux sièges. Analyse documentaire, sans essai. https://hubstaff.com/hubstaff-pricing-guide",
+        "simplicite": "Chronomètres multi-support et paramétrage documentés, prise en main non testée. Analyse documentaire, sans essai. https://support.hubstaff.com/time-tracker-apps-overview/",
+        "utilisation": "Usages projet et paiement réguliers ; collecte de données à limiter. Analyse documentaire, sans essai. https://hubstaff.com/how-tracking-works Choix de collecte et limites : https://support.hubstaff.com/hubstaff-data-collection-consent/ ; https://www.cnil.fr/fr/controle-de-lactivite-des-personnes-employees",
+        "puissance": "Budgets Grow ; approbations, horaires et paiements Team, fiscalité non calculée. Analyse documentaire, sans essai. https://support.hubstaff.com/new-pricing-and-plans/",
+        "reversibilite": "Exports CSV/PDF documentés ; restauration et migration complètes non testées. Analyse documentaire, sans essai. https://support.hubstaff.com/export-timesheet/"
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Links time, budgets and payments by plan; two-seat minimum. Documentation-based assessment, not hands-on testing. https://hubstaff.com/hubstaff-pricing-guide",
+        "simplicite": "Multi-device timers and configuration documented; learning time not tested. Documentation-based assessment, not hands-on testing. https://support.hubstaff.com/time-tracker-apps-overview/",
+        "utilisation": "Recurring project and payment workflows; monitoring must be limited. Documentation-based assessment, not hands-on testing. https://hubstaff.com/how-tracking-works Collection settings and limits: https://support.hubstaff.com/hubstaff-data-collection-consent/ ; https://www.cnil.fr/fr/controle-de-lactivite-des-personnes-employees",
+        "puissance": "Grow budgets; Team approvals, scheduling and payments, taxes not handled. Documentation-based assessment, not hands-on testing. https://support.hubstaff.com/new-pricing-and-plans/",
+        "reversibilite": "CSV/PDF exports documented; complete migration and restoration not tested. Documentation-based assessment, not hands-on testing. https://support.hubstaff.com/export-timesheet/"
+      },
+      "notedOn": "2026-12-29",
+      "lastActivityVerifiedOn": null
+    },
+    "research": {
+      "researchedOn": "2026-12-29",
+      "sources": 8
+    },
+    "pricing_v5": {
+      "compare_price_monthly_eur": null,
+      "compare_plan_name": "Starter — 2 sièges min.",
+      "compare_plan_kind": "paid",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://hubstaff.com/pricing",
+      "source_domain": "hubstaff.com",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Starter 7 $/siège/mois au mois (4,99 $ équivalent mensuel payé à l'année), Grow 9 $ (7,50 $ annuels), Team 12 $ (10 $ annuels) ; deux sièges minimum. Enterprise : conditions et prix à confirmer. Essentials, offre annuelle conditionnelle pour certaines nouvelles organisations : 144 $/an pour trois sièges et le propriétaire gratuit, quatre membres maximum. Taxes, extensions et frais de prestataires à vérifier.",
+        "Essai de 14 jours sans carte bancaire. Le support décrit une formule gratuite pour un seul propriétaire, mais la FAQ commerciale actuelle n'annonce que l'essai : disponibilité du gratuit à confirmer, notamment après l'essai."
+      ],
+      "plans": [
+        {
+          "planKey": "starter",
+          "displayName": "Starter — 2 sièges min.",
+          "nativeAmount": 7,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "7 $/siège/mois au mois ; 4,99 $ équiv. mensuel annuel. Deux sièges minimum. Suivi du temps, relevés, 5 clients ; captures et suivi apps/URL limités.",
+          "featureHighlights": [
+            "Suivi du temps, relevés, 5 clients ; captures et suivi apps/URL limités."
+          ],
+          "detailsSourceUrl": "https://hubstaff.com/hubstaff-pricing-guide",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": true,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "grow",
+          "displayName": "Grow — 2 sièges min.",
+          "nativeAmount": 9,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "9 $/siège/mois au mois ; 7,5 $ équiv. mensuel annuel. Deux sièges minimum. Budgets projet, dépenses, rapports planifiés, une intégration.",
+          "featureHighlights": [
+            "Budgets projet, dépenses, rapports planifiés, une intégration."
+          ],
+          "detailsSourceUrl": "https://hubstaff.com/hubstaff-pricing-guide",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "team",
+          "displayName": "Team — 2 sièges min.",
+          "nativeAmount": 12,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "12 $/siège/mois au mois ; 10 $ équiv. mensuel annuel. Deux sièges minimum. Approbations, horaires, paiements et intégrations ; Insights essai 3 mois.",
+          "featureHighlights": [
+            "Approbations, horaires, paiements et intégrations ; Insights essai 3 mois."
+          ],
+          "detailsSourceUrl": "https://hubstaff.com/hubstaff-pricing-guide",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "enterprise",
+          "displayName": "Enterprise",
+          "nativeAmount": null,
+          "nativeCurrency": null,
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "summary": "Conditions et prix à confirmer.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://hubstaff.com/pricing",
+          "pricingUnit": "custom",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "unknown"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": null,
+      "compare_plan_name": "Starter — 2-seat min.",
+      "compare_plan_kind": "paid",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://hubstaff.com/pricing",
+      "source_domain": "hubstaff.com",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Starter $7/seat/month billed monthly ($4.99/month annual equivalent), Grow $9 ($7.50 annual equivalent), Team $12 ($10 annual equivalent); two-seat minimum. Enterprise terms and price need confirmation. Conditional Essentials annual offer for eligible new organizations: $144/year for three seats plus the free owner seat, four members maximum. Check taxes, add-ons and payment-provider fees separately.",
+        "14-day trial, no credit card required. The help centre describes a one-owner free plan, but the current commercial FAQ only advertises a trial: confirm free-plan availability, particularly after the trial."
+      ],
+      "plans": [
+        {
+          "planKey": "starter",
+          "displayName": "Starter — 2-seat min.",
+          "nativeAmount": 7,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "$7/seat/month monthly; $4.99 monthly equivalent annually. Two-seat minimum. Time tracking, timesheets, five clients; limited screenshots and app/URL tracking.",
+          "featureHighlights": [
+            "Time tracking, timesheets, five clients; limited screenshots and app/URL tracking."
+          ],
+          "detailsSourceUrl": "https://hubstaff.com/hubstaff-pricing-guide",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": true,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "grow",
+          "displayName": "Grow — 2-seat min.",
+          "nativeAmount": 9,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "$9/seat/month monthly; $7.5 monthly equivalent annually. Two-seat minimum. Project budgets, expenses, scheduled reports, one integration.",
+          "featureHighlights": [
+            "Project budgets, expenses, scheduled reports, one integration."
+          ],
+          "detailsSourceUrl": "https://hubstaff.com/hubstaff-pricing-guide",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "team",
+          "displayName": "Team — 2-seat min.",
+          "nativeAmount": 12,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "$12/seat/month monthly; $10 monthly equivalent annually. Two-seat minimum. Approvals, scheduling, payments and integrations; three-month Insights trial.",
+          "featureHighlights": [
+            "Approvals, scheduling, payments and integrations; three-month Insights trial."
+          ],
+          "detailsSourceUrl": "https://hubstaff.com/hubstaff-pricing-guide",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "enterprise",
+          "displayName": "Enterprise",
+          "nativeAmount": null,
+          "nativeCurrency": null,
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "summary": "Confirm price and terms.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://hubstaff.com/pricing",
+          "pricingUnit": "custom",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "unknown"
+        }
+      ]
+    },
+    "seo": {
+      "presentationTitleFr": "Hubstaff : suivi du temps et paiements d’équipe",
+      "presentationTitleEn": "Hubstaff: team time tracking and payments",
+      "presentationMetaDescriptionFr": "Suivi des heures par projet, budgets Grow et paiements Team, avec les limites du suivi d’activité.",
+      "presentationMetaDescriptionEn": "Track hours by project, manage budgets on Grow and team payments on Team, with activity monitoring limits explained.",
+      "prixTitleFr": "Prix Hubstaff : combien coûtent les sièges ?",
+      "prixTitleEn": "Hubstaff pricing: minimum seats and real cost",
+      "prixMetaDescriptionFr": "Starter, Grow, Team : tarifs par siège, minimum de deux et coût réel pour deux ou quatre membres.",
+      "prixMetaDescriptionEn": "Starter, Grow, Team: per-seat pricing, two-seat minimum and actual costs for two or four members.",
+      "altTitleFr": "Alternatives à Hubstaff : Toggl, Clockify, Harvest",
+      "altTitleEn": "Hubstaff alternatives: Toggl, Clockify, Harvest",
+      "altMetaDescriptionFr": "Toggl ou Clockify pour les relevés ; Harvest pour les factures et budgets. Quand choisir Hubstaff ?",
+      "altMetaDescriptionEn": "Toggl or Clockify for time records; Harvest for budgeting and billing. When does Hubstaff make sense?",
+      "avisTitleFr": "Avis Hubstaff : budgets, heures et confidentialité",
+      "avisTitleEn": "Hubstaff review: project time, payments and privacy",
+      "avisMetaDescriptionFr": "Hubstaff, {rating} : évaluation documentaire du suivi des heures, des budgets et des risques de confidentialité.",
+      "avisMetaDescriptionEn": "Hubstaff, {rating}: a documentation-based assessment of project time, budgets and privacy risks."
+    }
+  },
+  {
+    "id": "magix-video-deluxe",
+    "slug": "magix-video-deluxe",
+    "name": "MAGIX Video deluxe",
+    "websiteUrl": "https://www.magix.com/us/video-editor/video-deluxe/",
+    "affiliateLink": "",
+    "category": "creation",
+    "tool_type": "satellite",
+    "substitutable": true,
+    "substitution_cluster_v2": "design-support",
+    "covers": [
+      "montage-video",
+      "color-grading",
+      "export-multi-formats"
+    ],
+    "functional_needs": [
+      "montage-video",
+      "color-grading",
+      "export-multi-formats"
+    ],
+    "alternatives": [
+      "davinci-resolve",
+      "adobe-premiere-pro",
+      "flexclip"
+    ],
+    "soloRelevance": "high",
+    "teamRelevance": "medium",
+    "description": "Monter des interviews et des projets multicaméra sur Windows avec une licence perpétuelle.",
+    "tagline": {
+      "fr": "Monter des interviews et des projets multicaméra sur Windows avec une licence perpétuelle.",
+      "en": "Edit interviews and multicamera projects on Windows with a perpetual license."
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 3,
+      "puissance": 4,
+      "reversibilite": 2,
+      "evidence": {
+        "valeurAjoutee": "Plus comprend multicaméra, proxies et achat unique ; coût compétitif pour l'usage ciblé. Source : https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+        "simplicite": "Deux modes de montage documentés, apprentissage non testé. Source : https://www.magix.com/us/video-editor/video-deluxe/",
+        "utilisation": "Import/export et montage documentés ; résultat non testé. Source : https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+        "puissance": "200 pistes et quatre caméras, plugins spécialisés selon édition. Source : https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+        "reversibilite": "Export vidéo et archives/restauration documentés ; échange de projets éditables avec d'autres logiciels non confirmé. Source : https://www.magix.com/us/video-editor/video-deluxe/pricing/"
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Plus includes multicamera and proxy editing in a one-off purchase; suitable economics for the targeted workflow. Source: https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+        "simplicite": "Editing modes documented, learning curve not tested. Source: https://www.magix.com/us/video-editor/video-deluxe/",
+        "utilisation": "Import/export and editing documented; output not tested. Source: https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+        "puissance": "200 tracks, four cameras, specialist add-ons by edition. Source: https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+        "reversibilite": "Video export and archive/restore documented; cross-editor editable project interchange not verified. Source: https://www.magix.com/us/video-editor/video-deluxe/pricing/"
+      },
+      "notedOn": "2026-12-29",
+      "lastActivityVerifiedOn": null
+    },
+    "lifecycle": {
+      "status": "active",
+      "checkedOn": "2026-12-29",
+      "note": null
+    },
+    "research": {
+      "researchedOn": "2026-12-29",
+      "sources": 4
+    },
+    "shortDescription": "Monter des interviews et des projets multicaméra sur Windows avec une licence perpétuelle.",
+    "longDescription": "MAGIX Video deluxe est un éditeur vidéo pour Windows. Plus suffit déjà à monter une interview tournée avec plusieurs caméras : jusqu'à quatre angles, 200 pistes, montage par proxies pour les fichiers lourds et correction colorimétrique. Pour une petite équipe qui produit des interviews ou des vidéos événementielles, l'intérêt est l'achat de la version plutôt qu'un abonnement permanent au logiciel de montage.\n\nLes éditions supérieures n'augmentent pas le nombre de caméras ni de pistes. Premium ajoute notamment proDAD Hide V2, le son multicanal et davantage de crédits en ligne. Ultimate ajoute des modules proDAD supplémentaires, dont Mercalli V6 pour la stabilisation, et des ressources créatives. Les voix et sous-titres hors ligne sont annoncés sans quota dans les trois éditions, distinctement des crédits cloud.\n\nSi tu montes sur Mac, écarte Video deluxe. Sur Windows, vérifie les spécifications pour tes codecs et ta résolution, puis teste une séquence multicaméra avec tes propres fichiers. Avant un projet client, contrôle les droits d'utilisation des contenus stock et plugins livrés avec l'édition. Évaluation basée sur la documentation, pas sur un essai du logiciel.",
+    "pricing": {
+      "free": "Essai téléchargeable ; aucune édition gratuite pérenne annoncée.",
+      "paid": "Licences perpétuelles. Prix promotionnels affichés en France pour une nouvelle licence : Plus 44,99 €, Premium 59,99 €, Ultimate 99,99 €, hors code additionnel. Ces tarifs ponctuels peuvent changer."
+    },
+    "pros": [
+      "Montage multicaméra jusqu'à quatre angles et 200 pistes dès Plus.",
+      "Correction colorimétrique et montage proxy inclus dans les trois éditions.",
+      "Acquisition en licence perpétuelle plutôt qu'un abonnement obligatoire au montage.",
+      "Voix et sous-titres hors ligne annoncés sans quota."
+    ],
+    "cons": [
+      "Windows 10/11 64 bits uniquement ; pas de version macOS.",
+      "Plus limité à l'audio stéréo ; Premium nécessaire pour le multicanal.",
+      "Crédits de génération cloud et téléchargements stock non illimités.",
+      "Les extensions et logiciels complémentaires sont activables sur un seul appareil."
+    ],
+    "useCases": [
+      "Assembler les quatre angles d'une interview ou d'une table ronde.",
+      "Utiliser les proxies pour préparer un montage à partir de rushes lourds.",
+      "Stabiliser des plans difficiles avec le module Mercalli inclus dans Ultimate."
+    ],
+    "relevantFor": [
+      "Monteurs sur Windows",
+      "Indépendants vidéo",
+      "Petites équipes événementielles"
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu édites sur Windows et préfères acheter une version de logiciel.",
+        "Tu veux monter jusqu'à quatre caméras avec titres et audio."
+      ],
+      "avoidIf": [
+        "Tu travailles sur Mac ou Linux.",
+        "Ton besoin dépend d'un format de projet partagé entre plusieurs monteurs : confirme la compatibilité des échanges."
+      ],
+      "threshold": "Commence par Plus ; monte un extrait en multicaméra et ne passe à Premium ou Ultimate que pour un plugin, du multicanal ou un quota dont tu as besoin.",
+      "billingTraps": [
+        {
+          "title": "Faut-il Ultimate pour quatre caméras ou la 8K ?",
+          "text": "Non. Les trois éditions annoncent quatre caméras, 200 pistes, proxies et prise en charge UHD/8K. Les exigences matérielles restent à respecter."
+        },
+        {
+          "title": "L'achat unique donne-t-il des crédits cloud illimités ?",
+          "text": "Non. Les quotas de sous-titres en ligne, voix de synthèse et contenus stock diffèrent par édition. La grille distingue ces crédits des fonctions de sous-titrage et voix hors ligne."
+        }
+      ]
+    },
+    "shortDescriptionEn": "Edit interviews and multicamera projects on Windows with a perpetual license.",
+    "longDescriptionEn": "MAGIX Video deluxe is a Windows video editor. The Plus edition already supports interview footage from up to four cameras, 200 tracks, proxy editing for demanding media and color adjustments. For a small team producing interviews or event videos, buying a version rather than paying a recurring editing subscription may be attractive.\n\nThe higher editions do not increase the track or camera count. Premium adds proDAD Hide V2, multichannel audio and more online credits. Ultimate includes additional proDAD tools, including Mercalli V6 stabilization, and creative assets. Offline voiceovers and captions are listed without quotas in all three editions, distinct from cloud credits.\n\nIf you edit on a Mac, rule out Video deluxe. On Windows, check hardware requirements for your footage and codecs and try a real multicamera sequence. Before client work, verify the usage rights for bundled stock content and plugins. This assessment is based on vendor documentation, not hands-on testing.",
+    "pricingEn": {
+      "free": "Downloadable trial; no permanent free edition advertised.",
+      "paid": "Perpetual licenses. US promotional new-license prices observed: Plus $44.99, Premium $59.99, Ultimate $99.99 before an additional discount code. These temporary prices may change."
+    },
+    "prosEn": [
+      "Up to four cameras and 200 tracks from Plus.",
+      "Color adjustments and proxy editing in all three editions.",
+      "Perpetual license purchase rather than a mandatory recurring editing subscription.",
+      "Offline voiceovers and captions listed without quotas."
+    ],
+    "consEn": [
+      "Windows 10/11 64-bit only; no macOS edition.",
+      "Plus supports stereo audio; Premium is needed for multichannel audio.",
+      "Cloud-generation credits and stock downloads are limited.",
+      "Bundled plugins and additional software can be activated on one device."
+    ],
+    "useCasesEn": [
+      "Cut a four-angle interview or panel discussion.",
+      "Use proxies to edit demanding footage.",
+      "Stabilize difficult shots with Mercalli, bundled with Ultimate."
+    ],
+    "relevantForEn": [
+      "Windows video editors",
+      "Independent video producers",
+      "Small event teams"
+    ],
+    "verdictEn": {
+      "keepIf": [
+        "You edit on Windows and prefer purchasing a software version.",
+        "You need a timeline for up to four cameras, titles and audio."
+      ],
+      "avoidIf": [
+        "You work on Mac or Linux.",
+        "You must exchange editable projects with other editors; confirm interchange compatibility first."
+      ],
+      "threshold": "Start with Plus. Try a multicamera excerpt and only buy a higher edition for a specific plugin, multichannel audio or additional credits.",
+      "billingTraps": [
+        {
+          "title": "Do I need Ultimate for four cameras or 8K?",
+          "text": "No. All three editions advertise four-camera editing, 200 tracks, proxies and UHD/8K support. Hardware requirements still matter."
+        },
+        {
+          "title": "Do perpetual licenses include unlimited cloud credits?",
+          "text": "No. Online captions, text-to-speech and stock-download allowances differ by edition. The pricing table distinguishes those credits from offline captions and voiceovers."
+        }
+      ]
+    },
+    "seo": {
+      "metaDescriptionFr": "Monter des interviews et des projets multicaméra sur Windows avec une licence perpétuelle.",
+      "presentationTitleFr": "MAGIX Video deluxe : montage multicaméra sous Windows",
+      "presentationMetaDescriptionFr": "Montage vidéo multicaméra sur Windows. Licence en achat unique : prix promotionnels à vérifier avant achat.",
+      "prixTitleFr": "Prix MAGIX Video deluxe : Plus, Premium, Ultimate",
+      "prixMetaDescriptionFr": "Compare les licences perpétuelles, les quotas et les extensions des trois éditions.",
+      "altTitleFr": "Alternatives à MAGIX Video deluxe",
+      "altMetaDescriptionFr": "DaVinci Resolve, Premiere Pro et FlexClip selon tes besoins de montage sur ordinateur ou dans le navigateur.",
+      "avisTitleFr": "Avis MAGIX Video deluxe",
+      "avisMetaDescriptionFr": "MAGIX Video deluxe, {rating} : montage multicaméra, licence perpétuelle, limites Windows et plugins.",
+      "idealForFr": "Monteurs sur Windows, Indépendants vidéo, Petites équipes événementielles",
+      "metaDescriptionEn": "Edit interviews and multicamera projects on Windows with a perpetual license.",
+      "presentationTitleEn": "MAGIX Video deluxe: multicamera editing on Windows",
+      "presentationMetaDescriptionEn": "Multicamera editing on Windows with a one-time license purchase. Verify the current promotional price before buying.",
+      "prixTitleEn": "MAGIX Video deluxe pricing: Plus, Premium, Ultimate",
+      "prixMetaDescriptionEn": "Compare perpetual licenses, usage credits and bundled plugins across the three editions.",
+      "altTitleEn": "MAGIX Video deluxe alternatives",
+      "altMetaDescriptionEn": "DaVinci Resolve, Premiere Pro and FlexClip for desktop or browser video editing.",
+      "avisTitleEn": "MAGIX Video deluxe review",
+      "avisMetaDescriptionEn": "MAGIX Video deluxe, {rating}: multicamera editing, perpetual licensing, Windows limitations and plugins.",
+      "idealForEn": "Windows video editors, Independent video producers, Small event teams"
+    },
+    "pricing_v5": {
+      "compare_price_monthly_eur": null,
+      "compare_plan_name": "Plus",
+      "compare_plan_kind": "one_time",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://www.magix.com/fr/montage-video/video-deluxe/prix/",
+      "source_domain": "www.magix.com",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Prix promotionnels temporaires, nouvelle licence, avant code additionnel."
+      ],
+      "plans": [
+        {
+          "planKey": "plus",
+          "displayName": "Plus",
+          "nativeAmount": 44.99,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "one_time",
+          "billingCommitment": null,
+          "summary": "4 caméras, 200 pistes, proxies. Prix promotionnel, achat unique.",
+          "detailsSourceUrl": "https://www.magix.com/fr/montage-video/video-deluxe/prix/",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": true,
+          "taxInclusion": "unknown",
+          "observedMarket": "FR",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "premium",
+          "displayName": "Premium",
+          "nativeAmount": 59.99,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "one_time",
+          "billingCommitment": null,
+          "summary": "Multicanal et Hide V2. Prix promotionnel, achat unique.",
+          "detailsSourceUrl": "https://www.magix.com/fr/montage-video/video-deluxe/prix/",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "FR",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "ultimate",
+          "displayName": "Ultimate",
+          "nativeAmount": 99.99,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "one_time",
+          "billingCommitment": null,
+          "summary": "Mercalli V6 et autres modules. Prix promotionnel, achat unique.",
+          "detailsSourceUrl": "https://www.magix.com/fr/montage-video/video-deluxe/prix/",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "FR",
+          "observedLocale": "fr",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": null,
+      "compare_plan_name": "Plus",
+      "compare_plan_kind": "one_time",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+      "source_domain": "www.magix.com",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Temporary promotional new-license prices, before additional code."
+      ],
+      "plans": [
+        {
+          "planKey": "plus",
+          "displayName": "Plus",
+          "nativeAmount": 44.99,
+          "nativeCurrency": "USD",
+          "billingPeriod": "one_time",
+          "billingCommitment": null,
+          "summary": "Four cameras, 200 tracks, proxies. Promotional one-time purchase price.",
+          "detailsSourceUrl": "https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": true,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "premium",
+          "displayName": "Premium",
+          "nativeAmount": 59.99,
+          "nativeCurrency": "USD",
+          "billingPeriod": "one_time",
+          "billingCommitment": null,
+          "summary": "Multichannel audio and Hide V2. Promotional one-time purchase price.",
+          "detailsSourceUrl": "https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "ultimate",
+          "displayName": "Ultimate",
+          "nativeAmount": 99.99,
+          "nativeCurrency": "USD",
+          "billingPeriod": "one_time",
+          "billingCommitment": null,
+          "summary": "Mercalli V6 and other add-ons. Promotional one-time purchase price.",
+          "detailsSourceUrl": "https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+          "pricingUnit": "one_time",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        }
+      ]
+    },
+    "verticals": [
+      "motion-video"
+    ],
+    "prescription_quality": "question",
+    "prescription_context_questions": [
+      "publishing_frequency",
+      "distribution_requirement"
+    ],
+    "defaultMonthlyPrice": 0,
+    "operatingSystems": [
+      "Windows"
+    ]
+  },
+  {
+    "id": "movavi-video-editor",
+    "slug": "movavi-video-editor",
+    "name": "Movavi Video Editor",
+    "websiteUrl": "https://www.movavi.com/video-editor-edits/",
+    "affiliateLink": "",
+    "category": "creation",
+    "tool_type": "satellite",
+    "substitutable": true,
+    "substitution_cluster_v2": "content-creation",
+    "covers": [
+      "montage-video",
+      "montage-video-court",
+      "creation-contenu-video"
+    ],
+    "functional_needs": [
+      "montage-video",
+      "montage-video-court",
+      "creation-contenu-video"
+    ],
+    "alternatives": [
+      "davinci-resolve",
+      "flexclip",
+      "adobe-premiere-pro"
+    ],
+    "soloRelevance": "high",
+    "teamRelevance": "medium",
+    "description": "Monter des démonstrations, des interviews et des contenus courts sur PC ou Mac.",
+    "tagline": {
+      "fr": "Monter des démonstrations, des interviews et des contenus courts sur PC ou Mac.",
+      "en": "Edit product demos, interviews and short videos on Windows or Mac."
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 3,
+      "simplicite": 3,
+      "utilisation": 3,
+      "puissance": 3,
+      "reversibilite": 2,
+      "evidence": {
+        "valeurAjoutee": "Un éditeur réunit fonctions de montage et d'audio ; intérêt économique dépend de la licence Business. Source : https://www.movavi.com/video-editor-edits/ et https://help.movavi.com/kb/license-usage-rules/license-types-personal-business-and-educational",
+        "simplicite": "Timeline et outils assistés documentés ; apprentissage réel non testé. Source : https://www.movavi.com/video-editor-edits/",
+        "utilisation": "Usages et limites d'export de l'essai documentés ; exécution non testée. Source : https://www.movavi.com/video-editor-edits/",
+        "puissance": "Fonctions de suivi, réduction du bruit et coupes ; workflow avancé non validé. Source : https://www.movavi.com/video-editor-plus/buy-now.html",
+        "reversibilite": "Licence à vie liée à la version et export vidéo ; échange de projets tiers non établi. Source : https://help.movavi.com/kb/license-usage-rules/subscription-vs-lifetime-license-whats-the-difference et https://www.movavi.com/video-editor-edits/"
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "One editor covers editing and audio; economic value depends on Business licensing. Source: https://www.movavi.com/video-editor-edits/ and https://help.movavi.com/kb/license-usage-rules/license-types-personal-business-and-educational",
+        "simplicite": "Timeline and assisted tools documented; learning time not tested. Source: https://www.movavi.com/video-editor-edits/",
+        "utilisation": "Use cases and trial restrictions documented; execution not tested. Source: https://www.movavi.com/video-editor-edits/",
+        "puissance": "Tracking, noise reduction and editing tools documented; advanced workflow not verified. Source: https://www.movavi.com/video-editor-plus/buy-now.html",
+        "reversibilite": "Lifetime rights are version-specific; editable project interchange not established. Source: https://help.movavi.com/kb/license-usage-rules/subscription-vs-lifetime-license-whats-the-difference and https://www.movavi.com/video-editor-edits/"
+      },
+      "notedOn": "2026-12-29",
+      "lastActivityVerifiedOn": null
+    },
+    "lifecycle": {
+      "status": "active",
+      "checkedOn": "2026-12-29",
+      "note": null
+    },
+    "research": {
+      "researchedOn": "2026-12-29",
+      "sources": 6
+    },
+    "shortDescription": "Monter des démonstrations, des interviews et des contenus courts sur PC ou Mac.",
+    "longDescription": "Movavi Video Editor est un logiciel de montage pour Windows et macOS. Il rassemble les coupes, titres, transitions et traitements audio dans une timeline, avec des fonctions assistées de recadrage, suppression d'arrière-plan et réduction du bruit. L'intérêt pour un indépendant qui monte ses propres contenus est de pouvoir produire une vidéo complète sans empiler les logiciels.\n\nLa question décisive n'est pourtant pas le nombre d'effets, mais le droit d'utiliser la licence. Pour des vidéos commandées par un client ou produites au nom d'une entreprise, Movavi exige une licence Business. Une licence personnelle peut suffire pour une chaîne YouTube personnelle monétisée à condition de créditer Movavi et de faire un lien vers son site, selon les conditions de l'éditeur. Ne confonds pas cette exception avec le travail pour une marque.\n\nAvant de choisir, monte une courte interview à partir de tes propres fichiers, exporte-la et vérifie les sous-titres, le son et les codecs. L'essai peut limiter l'export et ajouter un filigrane. Le prix des effets payants est séparé du logiciel : ne les prends que s'ils remplacent un achat nécessaire. Évaluation documentaire, sans essai pratique.",
+    "pricing": {
+      "free": "Essai limité, pas de formule gratuite pérenne. Selon le build, filigrane et/ou durée d'export limitée.",
+      "paid": "Business : tarif public de 94,95 $US TTC/an pour l'offre affichée Video Editor 2024 Business ; vérifier la version et le tarif actuel avant achat. L'offre personnelle affichée à 19,95 $US/mois ne couvre pas les prestations clients. Licence personnelle annuelle ou à vie disponible selon l'offre."
+    },
+    "pros": [
+      "Montage, titrage, transitions et traitements audio réunis dans un éditeur.",
+      "Fonctions de montage assisté, notamment réduction du bruit et suivi de mouvement.",
+      "Versions Windows et macOS ; licence annuelle ou à vie pour la gamme personnelle."
+    ],
+    "cons": [
+      "Licence Business nécessaire pour les prestations professionnelles, y compris les indépendants.",
+      "Essai avec restrictions d'export selon la version ; pas de gratuit permanent.",
+      "Les effets premium ont leur propre abonnement ; la licence à vie ne garantit pas les futures versions majeures.",
+      "Export d'un projet éditable vers les autres monteurs non établi par les sources consultées."
+    ],
+    "useCases": [
+      "Assembler une vidéo de présentation produit avec titres et plans de coupe.",
+      "Monter une interview pour son site avec nettoyage de l'audio.",
+      "Décliner un extrait court à partir d'un contenu existant."
+    ],
+    "relevantFor": [
+      "Indépendants qui montent leurs contenus",
+      "Petites équipes marketing",
+      "Créateurs vidéo occasionnels"
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu privilégies les coupes, titres et retouches courantes sur ordinateur.",
+        "Tu as vérifié le tarif Business pour ton usage professionnel."
+      ],
+      "avoidIf": [
+        "Tu veux une chaîne de postproduction avancée ou un logiciel gratuit pérenne.",
+        "Tes clients demandent des projets éditables compatibles avec leur NLE : vérifie d'abord les échanges de projet."
+      ],
+      "threshold": "Si tu factures une vidéo, compare l'offre Business avec DaVinci Resolve gratuit avant de choisir.",
+      "billingTraps": [
+        {
+          "title": "La licence personnelle est-elle suffisante pour mes clients ?",
+          "text": "Non selon les conditions de Movavi : une utilisation professionnelle nécessite Business, même en freelance. Le tarif personnel ne constitue pas un devis pour ton activité."
+        },
+        {
+          "title": "L'essai des effets vaut-il l'achat du logiciel ?",
+          "text": "Non. Les effets premium sont un service distinct. L'offre consultée annonce 7 jours d'essai puis 49,95 $US/mois pour Movavi Effects. Vérifie que cette option n'est pas ajoutée si tu ne la veux pas."
+        }
+      ]
+    },
+    "shortDescriptionEn": "Edit product demos, interviews and short videos on Windows or Mac.",
+    "longDescriptionEn": "Movavi Video Editor is a desktop editor for Windows and macOS. Cuts, titles, transitions and audio tools share a timeline, alongside assisted reframing, background removal and noise reduction. For an independent creator, the appeal is finishing a video without maintaining several editing apps.\n\nThe key buying decision is licensing, not the number of effects. Movavi requires a Business license for client work or videos made on behalf of a company. Its terms allow monetized videos on a personal YouTube channel under the personal license if Movavi is credited and linked; that exception does not cover work for a brand.\n\nBefore paying, edit a short interview using your own footage and check captions, sound and codec support on export. Trial builds can limit output and add a watermark. Premium effects are sold separately, so only consider them if they replace assets you actually need to buy. This is a documentation-based assessment, not a hands-on test.",
+    "pricingEn": {
+      "free": "Restricted trial, no permanent free tier. Depending on the build, exports may be watermarked and/or limited in duration.",
+      "paid": "Business: the listing for Video Editor 2024 Business displays $94.95/year including VAT; confirm the current version and price before purchase. The $19.95/month personal offer does not cover client work. Annual and lifetime personal options are advertised."
+    },
+    "prosEn": [
+      "Cuts, titles, transitions and audio adjustments in one editor.",
+      "Assisted editing tools such as noise reduction and motion tracking.",
+      "Windows and macOS versions; personal annual and lifetime licensing options."
+    ],
+    "consEn": [
+      "Business licensing required for professional client work, including freelancers.",
+      "Trial export restrictions; no permanent free tier.",
+      "Premium effects are separately licensed; a lifetime license does not include future major releases.",
+      "Editable project exchange with other editing apps is not established by the reviewed documentation."
+    ],
+    "useCasesEn": [
+      "Assemble a product demo with captions and cutaways.",
+      "Edit an interview for your own website and clean up its audio.",
+      "Cut a short excerpt from an existing recording."
+    ],
+    "relevantForEn": [
+      "Independent content creators",
+      "Small marketing teams",
+      "Occasional video editors"
+    ],
+    "verdictEn": {
+      "keepIf": [
+        "You primarily edit, title and clean up video on a desktop.",
+        "You have confirmed the Business price for your intended professional use."
+      ],
+      "avoidIf": [
+        "You need a high-end finishing workflow or a permanent free editor.",
+        "Your clients require editable projects compatible with their NLE; confirm interchange first."
+      ],
+      "threshold": "If you invoice for video work, compare Business pricing with the free DaVinci Resolve edition.",
+      "billingTraps": [
+        {
+          "title": "Will a personal license cover my client work?",
+          "text": "Not under Movavi's published terms: professional use requires Business, including freelancers. The personal price is not a quote for a commercial project."
+        },
+        {
+          "title": "Is the effects trial part of the editor?",
+          "text": "No. Premium effects have separate billing. The offer reviewed lists seven trial days followed by $49.95/month for Movavi Effects. Check that the add-on is not selected if you do not need it."
+        }
+      ]
+    },
+    "seo": {
+      "metaDescriptionFr": "Monter des démonstrations, des interviews et des contenus courts sur PC ou Mac.",
+      "presentationTitleFr": "Movavi Video Editor : montage vidéo sur PC et Mac",
+      "presentationMetaDescriptionFr": "Monter des démonstrations, des interviews et des contenus courts sur PC ou Mac.",
+      "prixTitleFr": "Prix Movavi : licence Business ou personnelle ?",
+      "prixMetaDescriptionFr": "Licences personnelles et Business, abonnement ou achat unique : vérifie les droits professionnels et les effets séparés.",
+      "altTitleFr": "Alternatives à Movavi Video Editor",
+      "altMetaDescriptionFr": "DaVinci Resolve, FlexClip et Premiere Pro selon le type de montage et de projet.",
+      "avisTitleFr": "Avis Movavi Video Editor : pour quel montage ?",
+      "avisMetaDescriptionFr": "Movavi Video Editor, {rating} : montage, limites de licence et export. Évaluation documentaire.",
+      "idealForFr": "Indépendants qui montent leurs contenus, Petites équipes marketing, Créateurs vidéo occasionnels",
+      "metaDescriptionEn": "Edit product demos, interviews and short videos on Windows or Mac.",
+      "presentationTitleEn": "Movavi Video Editor: desktop video editing",
+      "presentationMetaDescriptionEn": "Edit product demos, interviews and short videos on Windows or Mac.",
+      "prixTitleEn": "Movavi pricing: Business or personal license?",
+      "prixMetaDescriptionEn": "Check professional usage rights, subscription and lifetime options, and separately billed effects.",
+      "altTitleEn": "Movavi Video Editor alternatives",
+      "altMetaDescriptionEn": "DaVinci Resolve, FlexClip and Premiere Pro for different editing workflows.",
+      "avisTitleEn": "Movavi Video Editor review",
+      "avisMetaDescriptionEn": "Movavi Video Editor, {rating}: editing, licensing and export limitations. Documentation-based assessment.",
+      "idealForEn": "Independent content creators, Small marketing teams, Occasional video editors"
+    },
+    "pricing_v5": {
+      "compare_price_monthly_eur": null,
+      "compare_plan_name": "Business : prix actuel à confirmer",
+      "compare_plan_kind": "paid",
+      "price_reliability": "medium",
+      "verification_status": "official_contextual",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://www.movavi.com/business-video-editor/buynow.html",
+      "source_domain": "www.movavi.com",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Tarif Business actuel à confirmer ; offre affichée datée 2024. Le prix personnel n'est pas représentatif du coût professionnel."
+      ],
+      "plans": [
+        {
+          "planKey": "business",
+          "displayName": "Business",
+          "nativeAmount": null,
+          "nativeCurrency": null,
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "summary": "Offre Business affichée : 94,95 $US/an TTC pour la version 2024 ; vérifier offre actuelle.",
+          "detailsSourceUrl": "https://www.movavi.com/business-video-editor/buynow.html",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": true,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": null,
+          "priceStatus": "unknown"
+        },
+        {
+          "planKey": "personal-monthly",
+          "displayName": "Personal (monthly)",
+          "nativeAmount": 19.95,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "Usage non professionnel ; voir exception YouTube personnelle.",
+          "detailsSourceUrl": "https://www.movavi.com/video-editor-plus/buy-now.html",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "ttc",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": null,
+      "compare_plan_name": "Business: confirm current price",
+      "compare_plan_kind": "paid",
+      "price_reliability": "medium",
+      "verification_status": "official_contextual",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://www.movavi.com/business-video-editor/buynow.html",
+      "source_domain": "www.movavi.com",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Current Business price needs confirmation; the listed offer refers to 2024. Personal pricing is not a professional price."
+      ],
+      "plans": [
+        {
+          "planKey": "business",
+          "displayName": "Business",
+          "nativeAmount": null,
+          "nativeCurrency": null,
+          "billingPeriod": null,
+          "billingCommitment": null,
+          "summary": "Business listing: $94.95/year incl. VAT for 2024; confirm current version.",
+          "detailsSourceUrl": "https://www.movavi.com/business-video-editor/buynow.html",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": true,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": null,
+          "priceStatus": "unknown"
+        },
+        {
+          "planKey": "personal-monthly",
+          "displayName": "Personal (monthly)",
+          "nativeAmount": 19.95,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "Non-professional use; see personal YouTube exception.",
+          "detailsSourceUrl": "https://www.movavi.com/video-editor-plus/buy-now.html",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "ttc",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        }
+      ]
+    },
+    "verticals": [
+      "motion-video",
+      "createur-contenu"
+    ],
+    "prescription_quality": "question",
+    "prescription_context_questions": [
+      "publishing_frequency",
+      "distribution_requirement"
+    ],
+    "defaultMonthlyPrice": 0,
+    "operatingSystems": [
+      "Windows",
+      "macOS"
+    ]
+  },
+  {
+    "id": "videoscribe",
+    "slug": "videoscribe",
+    "name": "VideoScribe",
+    "websiteUrl": "https://www.videoscribe.co/",
+    "affiliateLink": "",
+    "category": "creation",
+    "tool_type": "satellite",
+    "substitutable": true,
+    "substitution_cluster_v2": "content-creation",
+    "covers": [
+      "creation-contenu-video",
+      "montage-video",
+      "presentations"
+    ],
+    "functional_needs": [
+      "creation-contenu-video",
+      "montage-video",
+      "presentations"
+    ],
+    "alternatives": [
+      "canva",
+      "adobe-after-effects",
+      "flexclip"
+    ],
+    "soloRelevance": "high",
+    "teamRelevance": "medium",
+    "description": "Expliquer un concept en vidéo dessinée, avec illustrations et narration.",
+    "tagline": {
+      "fr": "Expliquer un concept en vidéo dessinée, avec illustrations et narration.",
+      "en": "Explain a concept with illustrated, drawing-style video and narration."
+    },
+    "toolTrimRating": {
+      "valeurAjoutee": 4,
+      "simplicite": 3,
+      "utilisation": 3,
+      "puissance": 3,
+      "reversibilite": 2,
+      "evidence": {
+        "valeurAjoutee": "Animation dessinée, narration et ressources intégrées ; prix dépend des droits client. Source : https://www.videoscribe.co/pricing/ et https://help.videoscribe.co/knowledge/make-money-from-scribe-videos",
+        "simplicite": "Bibliothèque et animation préconfigurée documentées ; temps de production non testé. Source : https://www.videoscribe.co/pricing/",
+        "utilisation": "Import et export vidéo documentés ; production réelle non testée. Source : https://help.videoscribe.co/knowledge/finding-images-in-our-library et https://help.videoscribe.co/knowledge/publish-and-share-projects",
+        "puissance": "Caméra, visuels, voix et quotas de durée ; plafond 20 minutes. Source : https://www.videoscribe.co/pricing/",
+        "reversibilite": "Export MP4 et GIF, mais pas de partage autonome de projet éditable dans la version actuelle. Source : https://help.videoscribe.co/knowledge/publish-and-share-projects et https://help.videoscribe.co/knowledge/switching-from-videoscribe-legacy-guide"
+      },
+      "evidenceEn": {
+        "valeurAjoutee": "Drawing animation, narration and assets combined; client rights determine pricing. Source: https://www.videoscribe.co/pricing/ and https://help.videoscribe.co/knowledge/make-money-from-scribe-videos",
+        "simplicite": "Library and preset animation documented; production time not tested. Source: https://www.videoscribe.co/pricing/",
+        "utilisation": "Image import and video export documented; real production not tested. Source: https://help.videoscribe.co/knowledge/finding-images-in-our-library and https://help.videoscribe.co/knowledge/publish-and-share-projects",
+        "puissance": "Camera, visuals, narration and runtime limits; twenty-minute ceiling. Source: https://www.videoscribe.co/pricing/",
+        "reversibilite": "MP4 and GIF export, but no self-service editable-project sharing in the current version. Source: https://help.videoscribe.co/knowledge/publish-and-share-projects and https://help.videoscribe.co/knowledge/switching-from-videoscribe-legacy-guide"
+      },
+      "notedOn": "2026-12-29",
+      "lastActivityVerifiedOn": null
+    },
+    "lifecycle": {
+      "status": "active",
+      "checkedOn": "2026-12-29",
+      "note": null
+    },
+    "research": {
+      "researchedOn": "2026-12-29",
+      "sources": 7
+    },
+    "shortDescription": "Expliquer un concept en vidéo dessinée, avec illustrations et narration.",
+    "longDescription": "VideoScribe sert à fabriquer des vidéos d'explication où les dessins, textes et schémas apparaissent progressivement. Il permet de choisir des illustrations, d'importer ses images, de régler les mouvements de caméra et d'ajouter la narration. L'application existe sur navigateur, Windows et Mac ; sur petit écran mobile, l'éditeur indique que seules prévisualisation et téléchargement sont proposés. Ce n'est pas un substitut à un logiciel de montage généraliste : son intérêt est de transformer un sujet abstrait en séquence illustrée sans animer chaque tracé à la main.\n\nPour une équipe qui produit des modules de formation, Lite suffit si les vidéos restent inférieures ou égales à cinq minutes, avec cinq téléchargements par mois et sans illustration premium nécessaire. Core monte à dix minutes et trente téléchargements, supprime le filigrane des contenus premium et permet de partager un lien de prévisualisation. Max atteint vingt minutes, retire la limite mensuelle de téléchargements et apporte les droits de revente.\n\nCes droits changent le choix du forfait : si tu factures une vidéo à un client, Max est nécessaire même pour un seul clip. Si tu produis uniquement les vidéos de ton entreprise, Lite ou Core peuvent convenir. L'essai de sept jours permet de tester un véritable script, mais ses trois téléchargements sont limités et les vidéos portent un filigrane. Évaluation documentaire, sans test de production.",
+    "pricing": {
+      "free": "Essai 7 jours sans carte ; 3 téléchargements, durée maximale 5 min, filigrane. Pas de plan gratuit permanent.",
+      "paid": "Tarifs annuels USD affichés par licence : Lite 150 $/an (12,50 $/mois équivalent), Core 255 $/an (21,25 $/mois), Max 320 $/an (26,67 $/mois arrondi). Facturation annuelle ; prix mensuels sans engagement non vérifiés."
+    },
+    "pros": [
+      "Animation dessinée et mouvements de caméra avec narration.",
+      "Import de JPEG, PNG, SVG et GIF documenté.",
+      "Export MP4 Full HD et projets sans plafond dans les abonnements.",
+      "Prévisualisation par lien avec Core/Max."
+    ],
+    "cons": [
+      "Max nécessaire pour facturer des productions à des tiers.",
+      "Lite limité à cinq téléchargements de cinq minutes par mois et filigrane si image premium.",
+      "Vidéos limitées à vingt minutes même avec Max ; générations IA soumises à des quotas.",
+      "Dans la version actuelle, pas de partage autonome du projet éditable avec un autre utilisateur ; ne promets pas un fichier source modifiable par le client."
+    ],
+    "useCases": [
+      "Expliquer les étapes d'un processus de service dans un tutoriel illustré.",
+      "Créer une vidéo pédagogique à partir d'un script de formation.",
+      "Livrer une vidéo dessinée à un client avec le forfait Max."
+    ],
+    "relevantFor": [
+      "Formateurs",
+      "Créateurs de contenus pédagogiques",
+      "Indépendants et agences de communication"
+    ],
+    "verdict": {
+      "keepIf": [
+        "Tu veux un format d'explication par dessin plutôt qu'un montage de rushes.",
+        "Tu comptes le nombre de téléchargements, la durée et les droits nécessaires."
+      ],
+      "avoidIf": [
+        "Tu veux créer des films à partir de rushes ou faire du compositing complexe.",
+        "Tu factures des vidéos aux clients et ton budget ne couvre pas Max."
+      ],
+      "threshold": "Pour une vidéo vendue à un client, choisis Max. Pour une communication interne, essaie Lite ou Core selon la longueur et le nombre d'exports.",
+      "billingTraps": [
+        {
+          "title": "Puis-je vendre une vidéo faite avec Lite ou Core ?",
+          "text": "Non selon l'éditeur. Tous les abonnements autorisent la promotion de sa propre activité, mais Max seul inclut les droits de revente à des clients. Max coûte 320 $US/an par licence au tarif affiché."
+        },
+        {
+          "title": "Cinq téléchargements, est-ce cinq projets ?",
+          "text": "Non. Les projets sont sans limite annoncée ; Lite limite les téléchargements de vidéos à cinq par mois et cinq minutes par vidéo. Si tu dois exporter plusieurs versions, utilise les liens de prévisualisation avec Core ou Max pour les retours."
+        }
+      ]
+    },
+    "shortDescriptionEn": "Explain a concept with illustrated, drawing-style video and narration.",
+    "longDescriptionEn": "VideoScribe creates explainer videos in which drawings, text and diagrams appear progressively. You can choose illustrations, import images, control camera movement and add narration. The app runs in a browser and on Windows or Mac; small mobile screens are limited to previews and downloads. It is not a general-purpose video editor: its appeal is building an illustrated sequence without animating every stroke manually.\n\nFor a team making short training clips, Lite may suffice for videos no longer than five minutes, with five downloads each month and no need for premium images. Core supports ten-minute videos and thirty downloads, removes premium-image watermarks and adds preview links. Max extends the limit to twenty minutes, removes the monthly download cap and includes reseller rights.\n\nThose rights determine the plan when you invoice a client, even for one video: Max is required. If you only create videos for your own business, Lite or Core may cover your workflow. The seven-day trial lets you try a genuine script but limits downloads to three and watermarks the resulting videos. This is a documentation-based assessment, not a production test.",
+    "pricingEn": {
+      "free": "Seven-day trial without a card; three downloads, five-minute maximum duration and watermark. No permanent free plan.",
+      "paid": "Displayed annual USD price per license: Lite $150/year ($12.50/month equivalent), Core $255/year ($21.25/month), Max $320/year (rounded $26.67/month). Annual billing; flexible monthly prices not verified."
+    },
+    "prosEn": [
+      "Drawing-style animation and camera movement with narration.",
+      "JPEG, PNG, SVG and GIF import documented.",
+      "Full HD MP4 output and unlimited project count on paid plans.",
+      "Shareable previews with Core and Max."
+    ],
+    "consEn": [
+      "Max required for paid client work.",
+      "Lite: five monthly downloads, five-minute videos and premium-image watermarks.",
+      "Even Max caps video duration at twenty minutes; AI generation has quotas.",
+      "The current version does not offer self-service sharing of editable project files with another user; do not promise an editable client deliverable."
+    ],
+    "useCasesEn": [
+      "Explain the steps of a service process in an illustrated tutorial.",
+      "Make a training video from a short script.",
+      "Deliver a whiteboard-style client video with a Max subscription."
+    ],
+    "relevantForEn": [
+      "Training teams",
+      "Educational content creators",
+      "Independent creators and agencies"
+    ],
+    "verdictEn": {
+      "keepIf": [
+        "You need illustrated explanations rather than footage editing.",
+        "You know your download count, runtime and licensing needs."
+      ],
+      "avoidIf": [
+        "You primarily edit recorded footage or need complex compositing.",
+        "You sell videos to clients but cannot budget for Max."
+      ],
+      "threshold": "Choose Max for commissioned videos; for in-house communication, consider Lite or Core based on runtime and exports.",
+      "billingTraps": [
+        {
+          "title": "Can I sell videos under Lite or Core?",
+          "text": "Not under VideoScribe's published terms. All paid plans cover promoting your own business, but only Max includes reseller rights for paid third-party videos. Its listed annual price is $320 per license."
+        },
+        {
+          "title": "Do five downloads mean five projects?",
+          "text": "No. Project count is unlimited on paid plans; Lite caps video downloads at five a month and video length at five minutes. For multiple rounds of edits, use preview links for feedback with Core or Max."
+        }
+      ]
+    },
+    "seo": {
+      "metaDescriptionFr": "Expliquer un concept en vidéo dessinée, avec illustrations et narration.",
+      "presentationTitleFr": "VideoScribe : animation dessinée et vidéo explicative",
+      "presentationMetaDescriptionFr": "Vidéo explicative dessinée sur ordinateur ou navigateur. Tarifs de référence en équivalent mensuel facturé à l'année ; Max pour les prestations clients.",
+      "prixTitleFr": "Prix VideoScribe : Lite, Core ou Max ?",
+      "prixMetaDescriptionFr": "Compare le nombre d'exports, la durée des vidéos et les droits de revente inclus dans Max.",
+      "altTitleFr": "Alternatives à VideoScribe",
+      "altMetaDescriptionFr": "Canva, After Effects et FlexClip : autres façons de produire une explication animée, selon le style.",
+      "avisTitleFr": "Avis VideoScribe : vidéo dessinée",
+      "avisMetaDescriptionFr": "VideoScribe, {rating} : animation dessinée, durée, téléchargements et droits de revente.",
+      "idealForFr": "Formateurs, Créateurs de contenus pédagogiques, Indépendants et agences de communication",
+      "metaDescriptionEn": "Explain a concept with illustrated, drawing-style video and narration.",
+      "presentationTitleEn": "VideoScribe: whiteboard animation and explainer videos",
+      "presentationMetaDescriptionEn": "Drawing-style explainers for desktop and web. Reference price is a monthly equivalent billed annually; Max is required for client work.",
+      "prixTitleEn": "VideoScribe pricing: Lite, Core or Max?",
+      "prixMetaDescriptionEn": "Compare download allowances, video lengths and Max reseller rights.",
+      "altTitleEn": "VideoScribe alternatives",
+      "altMetaDescriptionEn": "Canva, After Effects and FlexClip offer different approaches to animated explainers.",
+      "avisTitleEn": "VideoScribe review: illustrated explainers",
+      "avisMetaDescriptionEn": "VideoScribe, {rating}: drawing-style animation, runtime, downloads and reseller rights.",
+      "idealForEn": "Training teams, Educational content creators, Independent creators and agencies"
+    },
+    "pricing_v5": {
+      "compare_price_monthly_eur": null,
+      "compare_plan_name": "Lite",
+      "compare_plan_kind": "annual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://www.videoscribe.co/pricing/",
+      "source_domain": "www.videoscribe.co",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Lite représente l'entrée payante, mais Max est obligatoire pour les vidéos facturées aux tiers ; prix annuel par licence."
+      ],
+      "plans": [
+        {
+          "planKey": "lite",
+          "displayName": "Lite",
+          "nativeAmount": 150,
+          "nativeCurrency": "USD",
+          "billingPeriod": "annual",
+          "billingCommitment": "annual_prepaid",
+          "summary": "5 exports/mois, 5 minutes. Par licence, facturation annuelle.",
+          "detailsSourceUrl": "https://www.videoscribe.co/pricing/",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": true,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "core",
+          "displayName": "Core",
+          "nativeAmount": 255,
+          "nativeCurrency": "USD",
+          "billingPeriod": "annual",
+          "billingCommitment": "annual_prepaid",
+          "summary": "30 exports/mois, 10 minutes, prévisualisation. Par licence, facturation annuelle.",
+          "detailsSourceUrl": "https://www.videoscribe.co/pricing/",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "max",
+          "displayName": "Max",
+          "nativeAmount": 320,
+          "nativeCurrency": "USD",
+          "billingPeriod": "annual",
+          "billingCommitment": "annual_prepaid",
+          "summary": "Exports sans plafond, 20 minutes, droits de revente. Par licence, facturation annuelle.",
+          "detailsSourceUrl": "https://www.videoscribe.co/pricing/",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": null,
+      "compare_plan_name": "Lite",
+      "compare_plan_kind": "annual",
+      "price_reliability": "official_explicit",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://www.videoscribe.co/pricing/",
+      "source_domain": "www.videoscribe.co",
+      "location_sensitive": true,
+      "usage_sensitive": true,
+      "cautions": [
+        "Lite is the entry price, but Max is required for paid third-party video work; annual per-license pricing."
+      ],
+      "plans": [
+        {
+          "planKey": "lite",
+          "displayName": "Lite",
+          "nativeAmount": 150,
+          "nativeCurrency": "USD",
+          "billingPeriod": "annual",
+          "billingCommitment": "annual_prepaid",
+          "summary": "5 downloads/month, 5 minutes. Per license, annual billing.",
+          "detailsSourceUrl": "https://www.videoscribe.co/pricing/",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": true,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "core",
+          "displayName": "Core",
+          "nativeAmount": 255,
+          "nativeCurrency": "USD",
+          "billingPeriod": "annual",
+          "billingCommitment": "annual_prepaid",
+          "summary": "30 downloads/month, 10 minutes, preview links. Per license, annual billing.",
+          "detailsSourceUrl": "https://www.videoscribe.co/pricing/",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "max",
+          "displayName": "Max",
+          "nativeAmount": 320,
+          "nativeCurrency": "USD",
+          "billingPeriod": "annual",
+          "billingCommitment": "annual_prepaid",
+          "summary": "Unlimited downloads, 20 minutes, reseller rights. Per license, annual billing.",
+          "detailsSourceUrl": "https://www.videoscribe.co/pricing/",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        }
+      ]
+    },
+    "verticals": [
+      "coach-formateur",
+      "createur-contenu"
+    ],
+    "prescription_quality": "question",
+    "prescription_context_questions": [
+      "publishing_frequency",
+      "distribution_requirement"
+    ],
+    "defaultMonthlyPrice": 0,
+    "operatingSystems": [
+      "Web",
+      "Windows",
+      "macOS"
+    ]
   }
 ]

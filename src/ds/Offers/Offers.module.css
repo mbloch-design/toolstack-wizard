@@ -1,0 +1,177 @@
+/* Three separate boxes (Michael, 29/12/2026): Toolfolio's structure in ToolTrim's own light. The decision on a grey
+   ground, what comes with it on white. The boxes share the grid's rows (subgrid), so prices, results, actions and lists
+   sit at the same height whatever their text. Three boxes or one per line, never two. */
+.offers {
+  --edge: color-mix(in oklch, var(--tt-ink) 22%, var(--tt-bg));
+
+  display: grid;
+  gap: var(--tt-space-8);
+  max-width: 460px;
+  margin: 0 auto;
+  color: var(--tt-ink);
+}
+
+.grid {
+  display: grid;
+  gap: var(--tt-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  overflow: hidden;
+  border: var(--tt-hairline-w) solid var(--edge);
+  border-radius: var(--tt-r-tile);
+  background: var(--tt-bg);
+}
+
+.card[data-lead] {
+  border-color: var(--tt-brand-mark);
+}
+
+.top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  padding: var(--tt-space-6);
+  background: var(--tt-tile);
+}
+
+/* The recommended one: a blue edge, a breath of blue behind its decision and one small label. */
+.card[data-lead] .top {
+  background: color-mix(in oklch, var(--tt-brand-mark) 12%, var(--tt-bg));
+}
+
+/* The contrast comes from the type: name and price strong, the rest smaller and lighter, always in full ink. */
+.name {
+  margin: 0;
+  font: var(--tt-title-h2-font);
+  letter-spacing: var(--tt-title-m-tracking);
+}
+
+.head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--tt-space-2);
+  margin-top: var(--tt-space-3);
+}
+
+.recommended {
+  align-self: center;
+  padding: var(--tt-space-1) var(--tt-space-2);
+  border-radius: var(--tt-r-check);
+  background: var(--tt-brand);
+  color: var(--tt-on-brand);
+  font: var(--tt-tag-font);
+  letter-spacing: var(--tt-tag-tracking);
+}
+
+.price {
+  margin: 0;
+  font: var(--tt-figure-strong-font);
+  letter-spacing: var(--tt-figure-tracking);
+  white-space: nowrap;
+}
+
+.from {
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+}
+
+.result {
+  margin: var(--tt-space-3) 0 0;
+  font: var(--tt-note-font);
+  letter-spacing: var(--tt-note-tracking);
+  text-wrap: pretty;
+}
+
+.action {
+  align-self: end;
+  margin-top: var(--tt-space-6);
+}
+
+.action > * {
+  min-height: 44px;
+  padding-inline: var(--tt-space-4);
+}
+
+.bottom {
+  padding: var(--tt-space-6);
+}
+
+.includes {
+  display: flex;
+  align-items: start;
+  gap: var(--tt-space-2);
+  margin: 0 0 var(--tt-space-4);
+  font: var(--tt-label-font);
+  letter-spacing: var(--tt-label-tracking);
+  text-wrap: pretty;
+}
+
+.benefits {
+  display: grid;
+  gap: var(--tt-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.benefits li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--tt-space-2);
+  font: var(--tt-label-font);
+  letter-spacing: var(--tt-label-tracking);
+  text-wrap: pretty;
+}
+
+/* As tall as the first line, so the icon stays centred on it when the text wraps. */
+.benefits svg,
+.includes svg {
+  flex: none;
+  width: var(--tt-icon-xl);
+  height: 1lh;
+}
+
+/* What the three offers share, once, under them. */
+.common {
+  display: grid;
+  gap: var(--tt-space-2);
+  justify-items: center;
+  text-align: center;
+  text-wrap: balance;
+}
+
+@media (width >= 1100px) {
+  .offers {
+    max-width: none;
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(5, auto);
+    row-gap: 0;
+  }
+
+  .card {
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+  }
+
+  .top {
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+  }
+}
+
+/* The narrowest columns: a little less air on the sides, so the longest action holds on its line. */
+@media (width <= 360px), (1100px <= width <= 1320px) {
+  .top,
+  .bottom {
+    padding-inline: var(--tt-space-5);
+  }
+}

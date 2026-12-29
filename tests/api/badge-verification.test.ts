@@ -34,7 +34,7 @@ describe("public badge URLs", () => {
 });
 
 describe("badge markup", () => {
-  it.each([badgeHtml, '<a href="https://www.tooltrim.com/fr"><img src="https://tooltrim.com/tooltrim-badge-dark.svg" /></a>'])("accepts a linked light/dark badge", html => {
+  it.each([badgeHtml, '<a href="https://tooltrim.com/en?utm_source=dfd&amp;utm_medium=badge"\n   target="_blank" rel="noopener">\n  <img src="https://tooltrim.com/tooltrim-badge-dark.svg"\n       alt="ToolTrim – Discover" width="216" height="54">\n</a>', '<a rel="nofollow" href="https://tooltrim.com/en"><img src="https://tooltrim.com/tooltrim-badge.svg" /></a>', '<a href="https://www.tooltrim.com/fr"><img src="https://tooltrim.com/tooltrim-badge-dark.svg" /></a>'])("accepts a linked light/dark badge", html => {
     expect(containsVisibleLinkedBadge(html, new URL("https://example.com"))).toBe(true);
   });
   it.each([

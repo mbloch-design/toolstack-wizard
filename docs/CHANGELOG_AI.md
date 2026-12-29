@@ -5,8 +5,13 @@
 
 ## 2026-12-29 · Soumettre · La page après l'envoi gratuit vend le coupe-file (branche `claude/project-thread-gmdt7o`, local)
 
-- « {outil} fait la queue. » : deux cartes, file gratuite et coupe-file, avec leurs dates calculées, puis « Passer devant · 9 $ ». Remboursement, badge, nofollow et publication non garantie sont lisibles avant de payer. FR et EN.
-- L'offre à 29 $ ne concurrence plus le coupe-file : elle apparaît une fois que la personne choisit de rester dans la file gratuite.
+- « {outil} est dans la file d’attente. » : deux cartes, file gratuite et coupe-file, avec leurs dates calculées, puis « Accélérer l’examen de ma fiche · 9 $ ». Remboursement, badge, nofollow et publication non garantie sont lisibles avant de payer. FR et EN.
+- La fiche prioritaire à 29 $ a sa propre carte, avec le lien dofollow en titre. La page distingue la date de notre réponse et la publication, qui vient ensuite.
+- Page après le paiement du coupe-file : date de réponse dans une carte, puis la fiche à 29 $ avec son lien dofollow ; le formulaire s’ouvre avec l’outil déjà rempli, à 14,50 $ (code -50 %, essai). 
+- Code du badge : lien direct vers la page de la langue (plus de redirection), texte alternatif qui décrit ToolTrim, largeur déclarée. Les badges déjà posés restent valides.
+- Page Soumettre : les trois offres se comparent d’un regard, sans image (composant `src/ds/Offers`), anciens styles `sp-plan-*` retirés de `src/index.css`. Prix, parcours et paiement inchangés.
+- Étape du badge raccourcie : offre à 29 $ compacte, avec ses arguments concrets (sans badge, lien dofollow DR 43, 5 jours ouvrés au lieu de 4 à 6 semaines), aperçu réduit, bouton « Copier le code », plus d’adresse à redonner ni de case à cocher : le badge est vérifié sur la page soumise.
+- Page Soumettre et emails : la fiche à 29 $ est publiée sous 5 jours ouvrés, sauf outil contraire aux conditions ; la note n’en dépend jamais. Le gratuit et le coupe-file restent soumis à la sélection. Conditions générales mises en accord ; les 29 $ sont des frais de traitement de dossier, sans remboursement annoncé en cas de refus (décision de Michael). Le coupe-file à 9 $ reste remboursé.
 - Quand le paiement est confirmé dans ce navigateur, la page ne propose plus de payer pour la même demande.
 - Le nombre de demandes devant n'est pas affiché : les demandes gratuites traitées ne sont marquées nulle part.
 

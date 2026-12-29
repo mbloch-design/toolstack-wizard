@@ -42,6 +42,49 @@
   gap: var(--tt-space-2) var(--tt-space-4);
 }
 
+/* A long action wraps on the narrowest phones instead of pushing the page. */
+.notice .actions > * {
+  max-width: 100%;
+  text-align: start;
+  white-space: normal;
+}
+
+/* An offer: what it adds on the left, its action on the right. */
+.notice[data-offer] .body {
+  flex-basis: 260px;
+}
+
+.notice[data-offer] .actions {
+  display: grid;
+  justify-items: start;
+}
+
+.notice[data-offer] .title {
+  margin-bottom: var(--tt-space-1);
+  font: var(--tt-subtitle-font);
+}
+
+.notice[data-offer] button {
+  min-height: 44px;
+}
+
+/* On a phone the action takes the full width and its label stays on one line. */
+@media (width <= 480px) {
+  .notice[data-offer] .actions {
+    width: 100%;
+    justify-items: stretch;
+  }
+
+  .notice[data-offer] button {
+    padding-inline: var(--tt-space-3);
+  }
+}
+
+/* On the narrowest phones the label may take two lines; the arrow is never cut. */
+.notice[data-offer] button > [aria-hidden] {
+  flex: none;
+}
+
 .icon {
   display: inline-grid;
   flex: none;
@@ -59,6 +102,33 @@
   display: flex;
   align-items: center;
   gap: var(--tt-space-2);
+}
+
+/* What an offer adds: the icon alone carries the blue. */
+.line[data-accent] {
+  align-items: start;
+  color: var(--tt-ink);
+}
+
+.line[data-accent] .icon {
+  color: var(--tt-brand);
+}
+
+.line[data-accent] .icon svg {
+  width: var(--tt-icon-l);
+  height: var(--tt-icon-l);
+}
+
+.text a {
+  border-radius: var(--tt-space-1);
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.text a:focus-visible {
+  outline: var(--tt-focus-ring);
+  outline-offset: var(--tt-focus-offset);
 }
 
 .mark {
