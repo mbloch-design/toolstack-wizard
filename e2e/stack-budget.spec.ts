@@ -22,6 +22,11 @@ async function answerPlan(deck: import("@playwright/test").Locator, paid: boolea
 }
 
 
+// The first paid plan of the catalogue, per month: Claude Pro billed yearly, Perplexity Pro.
+const MONTHLY: Record<string, Record<string, RegExp | string>> = {
+  Claude: { fr: /^14,60\s€\/mois$/, en: "$17/mo" },
+  Perplexity: { fr: /^17,17\s€\/mois$/, en: "$20/mo" },
+};
 const slugs = ["substance-3d-painter", "ae-red-giant", "red-giant-shine", "adobe-creative-cloud", "claude", "gemini", "perplexity", "notebook-lm"];
 for (const lang of ["fr", "en"]) for (const width of [390, 1440]) {
   test(`budget ${lang} ${width}px: every tool is accessible, including unpriced tools`, async ({ page }) => {
@@ -54,7 +59,7 @@ for (const lang of ["fr", "en"]) for (const width of [390, 1440]) {
       await answerPlan(deck, paid, lang as "fr" | "en");
       await expect(top).not.toHaveText(title);
     }
-    for (const name of ["Claude", "Perplexity"]) await expect(map.getByRole("button", { name: new RegExp(`^${name}, `) }).locator("[data-amount]")).toHaveText(lang === "fr" ? /^17,17\s€\/mois$/ : "$20/mo");
+    for (const name of ["Claude", "Perplexity"]) await expect(map.getByRole("button", { name: new RegExp(`^${name}, `) }).locator("[data-amount]")).toHaveText(MONTHLY[name][lang]);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     fs.mkdirSync("/private/tmp/tooltrim-stack-budget", { recursive: true });
     await map.screenshot({ path: `/private/tmp/tooltrim-stack-budget/${lang}-${width}.png` });
@@ -65,6 +70,6 @@ for (const lang of ["fr", "en"]) for (const width of [390, 1440]) {
     await expect(page.locator("[data-drawer]")).toBeVisible();
     await page.keyboard.press("Escape");
     await page.reload({ waitUntil: "domcontentloaded" });
-    for (const name of ["Claude", "Perplexity"]) await expect(map.getByRole("button", { name: new RegExp(`^${name}, `) }).locator("[data-amount]")).toHaveText(lang === "fr" ? /^17,17\s€\/mois$/ : "$20/mo");
+    for (const name of ["Claude", "Perplexity"]) await expect(map.getByRole("button", { name: new RegExp(`^${name}, `) }).locator("[data-amount]")).toHaveText(MONTHLY[name][lang]);
   });
 }

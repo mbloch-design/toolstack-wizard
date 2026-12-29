@@ -60,7 +60,7 @@ for (const lang of ["fr", "en"]) {
       localStorage.setItem(key, JSON.stringify(state));
     });
     await page.reload({ waitUntil: "domcontentloaded" });
-    await expect(page.locator('[data-card="price"]')).toContainText(lang === "fr" ? "Confirmer 1 prix et 1 formule" : "Confirm 1 price and 1 plan");
+    await expect(page.locator('[data-card="price"]')).toContainText(lang === "fr" ? "1 payant et 1 à préciser" : "1 paid and 1 to check");
     await expect(page.locator("[data-tool-id]")).toHaveCount(2);
   });
 }

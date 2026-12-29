@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 
 // The optimisation answers live in the personal stack (they follow the account).
-const slugs = ["workable", "sysaid"];
+const slugs = ["workable", "sysaid", "pennylane"];
 test("a usage answer is saved in the personal stack and survives a reload", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.emulateMedia({ reducedMotion: "reduce" });
@@ -13,7 +13,7 @@ test("a usage answer is saved in the personal stack and survives a reload", asyn
       toolEntries: ids.map((toolSlug) => ({ toolSlug, needIds: [], intent: "stack", addedAt: "2026-10-13T00:00:00.000Z", assignmentMode: "pending" })) }));
   }, slugs);
   await page.goto("/fr/ma-stack", { waitUntil: "domcontentloaded" });
-  // The question comes once every price is known, the most expensive tool first (11/11/2026: the page told as one story).
+  // The bonus question comes once the stack is on point (prices known, no overlap, invoicing covered), the most expensive tool first.
   const fit = page.locator("[data-card=usage-tile]");
   await expect(fit).toContainText("Workable, tu t'en sers vraiment ?");
   await fit.getByRole("button", { name: /Prend la poussière/ }).first().click();
