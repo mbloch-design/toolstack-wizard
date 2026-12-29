@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — communication
 # Generated from src/data/tools_index.json
-# Family: communication (63 of 1282 canonical tools)
+# Family: communication (63 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -15,23 +15,23 @@
     "website": "https://aircall.io",
     "category": "communication",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 22,50 $/mois en paiement annuel, plan Essentials."
+      "free": "Essai proposé ; pas de forfait gratuit permanent annoncé.",
+      "paid": "France : Essentials 30 €/licence/mois et Professional 50 €, en facturation annuelle. Minimum 3 licences : 90 € ou 150 €/mois équivalents, hors options. Enterprise sur devis."
     },
-    "description_fr": "Téléphonie cloud avec routage d'appels, SVI et intégrations CRM pour les équipes vente et support, vendue par poste avec un minimum de 3 postes.",
-    "description_en": "Cloud business phone system with call routing, IVR and CRM integrations for sales and support teams, sold per seat with a 3-seat minimum.",
-    "price_verified_on": "2026-09-25",
+    "description_fr": "Téléphonie cloud avec routage d'appels, SVI et intégrations CRM pour les équipes vente et support, Essentials et Professional à partir de 3 postes.",
+    "description_en": "Cloud business phone system with call routing, IVR and CRM integrations for sales and support teams, Essentials and Professional start at 3 seats.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
       "keep_if": "Tu mets en place une ligne téléphonique partagée pour au moins 3 personnes en vente ou support avec des intégrations CRM",
-      "avoid_if": "Tu es seul ou en équipe de 1 à 2 personnes, car aucune offre Aircall ne peut s'acheter en dessous de 3 postes",
+      "avoid_if": "Tu es seul ou à deux et cherches uniquement une ligne simple : Essentials et Professional imposent 3 licences ; vérifie séparément Starter AI ou une alternative",
       "strengths": [
         "Intégrations CRM et support poussées disponibles dès l'offre d'entrée Essentials",
         "Enterprise inclut les appels internationaux illimités au lieu de facturer les minutes internationales à part"
       ],
       "weaknesses": [
-        "Aucune offre ne peut s'acheter pour un seul utilisateur ; chaque offre impose un minimum de postes",
+        "Essentials et Professional exigent 3 licences ; un indépendant doit vérifier la disponibilité et le tarif du forfait Starter AI (1 utilisateur), plutôt que supposer un accès à Essentials pour un poste",
         "L'analyse de conversation et l'accès API complet exigent l'offre Professional, pas Essentials"
       ]
     },
@@ -39,13 +39,13 @@
       "score": "3.4/5",
       "label": "Good",
       "keep_if": "You are setting up a shared phone line for at least 3 people in sales or support with CRM integrations",
-      "avoid_if": "You are a solo user or a 1-2 person team, since no Aircall plan can be bought below 3 seats",
+      "avoid_if": "You are a solo user or a two-person team seeking a simple line: Essentials and Professional require 3 licenses; check Starter AI separately or consider an alternative",
       "strengths": [
         "Deep CRM and helpdesk integrations available from the entry Essentials tier",
         "Enterprise includes unlimited global calls instead of billing international minutes separately"
       ],
       "weaknesses": [
-        "No plan can be bought for a single user; every tier has a seat minimum",
+        "Essentials and Professional require 3 licenses; solo operators must check availability and pricing of the one-user Starter AI plan rather than assume Essentials can be bought for one seat",
         "Conversation intelligence and full API access require the Professional tier, not Essentials"
       ]
     }

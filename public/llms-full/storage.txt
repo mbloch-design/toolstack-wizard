@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — storage
 # Generated from src/data/tools_index.json
-# Family: storage (10 of 1282 canonical tools)
+# Family: storage (10 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -16,11 +16,11 @@
     "category": "storage",
     "pricing": {
       "free": "Essai annoncé ; durée et conditions à confirmer.",
-      "paid": "Growth : 29,75 USD/siège/mois équivalent en facturation annuelle, 35 USD affichés comme référence. 500 Go de stockage actif par siège, jusqu’à 15 sièges. Enterprise sur devis. Stockage supplémentaire et taxes à confirmer."
+      "paid": "Growth : 29,75 $US/siège/mois facturés à l’année, ou 35 $US/siège/mois facturés au mois. 500 Go de stockage actif par siège. Enterprise sur devis. Stockage supplémentaire et taxes à confirmer."
     },
     "description_fr": "Bibliothèque de médias partagée, recherche IA et revue pour équipes créatives.",
     "description_en": "Shared media library, AI search and review for creative teams.",
-    "price_verified_on": "2026-09-27",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",

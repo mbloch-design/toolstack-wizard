@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — productivity-tracking
 # Generated from src/data/tools_index.json
-# Family: productivity-tracking (13 of 1282 canonical tools)
+# Family: productivity-tracking (14 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -571,6 +571,53 @@
         "Young product (2026)",
         "Shell ecosystem less mature than bash alone",
         "May have undiscovered bugs"
+      ]
+    }
+  },
+  {
+    "name": "Hubstaff",
+    "slug": "hubstaff",
+    "url_fr": "https://tooltrim.com/fr/tool/hubstaff",
+    "url_en": "https://tooltrim.com/en/tool/hubstaff",
+    "website": "https://hubstaff.com/",
+    "category": "productivity-tracking",
+    "pricing": {
+      "free": "Essai de 14 jours sans carte bancaire. Le support décrit une formule gratuite pour un seul propriétaire, mais la FAQ commerciale actuelle n'annonce que l'essai : disponibilité du gratuit à confirmer, notamment après l'essai.",
+      "paid": "Starter 7 $/siège/mois au mois (4,99 $ équivalent mensuel payé à l'année), Grow 9 $ (7,50 $ annuels), Team 12 $ (10 $ annuels) ; deux sièges minimum. Enterprise : conditions et prix à confirmer. Essentials, offre annuelle conditionnelle pour certaines nouvelles organisations : 144 $/an pour trois sièges et le propriétaire gratuit, quatre membres maximum. Taxes, extensions et frais de prestataires à vérifier."
+    },
+    "description_fr": "Du temps passé sur les projets aux feuilles d’heures et aux paiements d’équipe.",
+    "description_en": "Project time tracking, timesheets and team payments in one workflow.",
+    "price_verified_on": "2026-12-29",
+    "verdict_fr": {
+      "score": "3.2/5",
+      "label": "Bon",
+      "keep_if": "Tu factures ou pilotes régulièrement le temps de plusieurs collaborateurs par projet",
+      "avoid_if": "Tu travailles seul et veux seulement un compteur d'heures gratuit ou très simple",
+      "strengths": [
+        "Associe heures, tâches et projets ; feuilles d'heures exportables en CSV/PDF",
+        "Grow ajoute budgets, dépenses et une intégration",
+        "Team ajoute validation des relevés, horaires et paiements via prestataires compatibles"
+      ],
+      "weaknesses": [
+        "Starter, Grow et Team : deux sièges payants minimum, même si une seule personne utilise le suivi",
+        "Les captures d'écran et les indicateurs clavier/souris peuvent porter atteinte à la confidentialité ; ils ne démontrent pas la qualité du travail",
+        "Les budgets, le planning et l'approbation des feuilles d'heures n'arrivent pas tous sur Starter"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.2/5",
+      "label": "Good",
+      "keep_if": "You regularly bill or manage project time across several people",
+      "avoid_if": "You work alone and only need a free or simple timer",
+      "strengths": [
+        "Links time entries to projects and tasks, with CSV/PDF timesheet exports",
+        "Grow adds project budgets, expenses and one integration",
+        "Team adds timesheet approval, scheduling and payments via supported providers"
+      ],
+      "weaknesses": [
+        "Starter, Grow and Team require at least two paid seats, even if only one member tracks time",
+        "Screenshots and keyboard/mouse metrics create privacy risks and do not establish work quality",
+        "Starter does not include all budget, scheduling and approval features"
       ]
     }
   }

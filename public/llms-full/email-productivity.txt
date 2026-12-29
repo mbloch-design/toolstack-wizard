@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — email-productivity
 # Generated from src/data/tools_index.json
-# Family: email-productivity (51 of 1282 canonical tools)
+# Family: email-productivity (51 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -8,19 +8,19 @@
 
 [
   {
-    "name": "Beefree",
+    "name": "RGE Studio (ex-Beefree App)",
     "slug": "beefree",
     "url_fr": "https://tooltrim.com/fr/tool/beefree",
     "url_en": "https://tooltrim.com/en/tool/beefree",
     "website": "https://beefree.io/",
     "category": "email-productivity",
     "pricing": {
-      "free": "Starter : 10 designs et 6 exports par mois. Essai Business de 15 jours.",
-      "paid": "Professional 30 USD/mois, Business 160 USD/mois en mensuel. Équivalents annuels affichés : 25 et 134 USD/mois. Enterprise sur devis. Plateforme d’envoi non incluse, taxes à confirmer."
+      "free": "Starter : jusqu'à 10 designs enregistrés, 6 exports par mois. Essai Business 15 jours.",
+      "paid": "Professional 30 $/mois et Business 160 $/mois, au mois. En annuel, équivalents mensuels affichés à 25 et 134 $. Enterprise sur devis. Plateforme d'envoi distincte ; taxes à confirmer."
     },
     "description_fr": "Conception collaborative d’emails HTML, sans remplacer ta plateforme d’envoi.",
     "description_en": "Collaborative HTML email design without replacing your sending platform.",
-    "price_verified_on": "2026-09-27",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "4/5",
       "label": "Excellent",
@@ -480,7 +480,7 @@
     "website": "https://www.getresponse.com",
     "category": "email-productivity",
     "pricing": {
-      "free": "Jusqu’à 500 contacts et 2 500 messages/mois. Essai premium de 14 jours sans carte bancaire.",
+      "free": "Compte gratuit permanent : 500 contacts et 2 500 emails/mois, avec 14 jours d’accès premium sans carte bancaire.",
       "paid": "Pour 1 000 abonnés : Starter 19 $US/mois, Marketer 59 $, Creator 69 $ en mensuel, hors taxes. Équivalents mensuels en annuel : 15,58 $, 48,38 $ et 56,58 $. Enterprise sur devis."
     },
     "description_fr": "Newsletters, automatisations et parcours e-commerce, avec webinaires et cours selon le forfait.",
@@ -1255,11 +1255,12 @@
     "website": "https://moosend.com",
     "category": "email-productivity",
     "pricing": {
-      "free": "Pas d'offre gratuite permanente.",
-      "paid": "Plan Pro à 7 $/mois en facturation annuelle pour 500 contacts (9 $ en mensuel), envois illimités."
+      "free": "Pas de plan gratuit permanent. Essai gratuit de 30 jours, jusqu’à 1 000 contacts, sans carte.",
+      "paid": "Pro : référence éditeur à 9 $ US/mois pour 500 contacts, envois illimités. Le prix varie selon le nombre de contacts et la durée d’engagement ; crédits d’envoi disponibles séparément."
     },
     "description_fr": "Outil d’email marketing et d’automatisation.",
     "description_en": "Email marketing and automation tool.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "keep_if": "Tu cherches une solution email marketing simple et abordable",
       "avoid_if": "Tu as des besoins SMS ou multichannel avancés",
@@ -2114,12 +2115,12 @@
     "website": "https://typeform.com",
     "category": "email-productivity",
     "pricing": {
-      "free": "Plan gratuit : Jusqu'à 100 réponses par mois, 1 utilisateur, formulaires et questions illimités avec une personnalisation de base",
-      "paid": "Dès 28 $/mois en paiement annuel, plan Basic."
+      "free": "Plan gratuit : 10 réponses par mois au total, 1 utilisateur, formulaires illimités.",
+      "paid": "Basic : 39 $ US/mois en mensuel ou 28 $ US/mois facturé à l’année (336 $ US/an), 100 réponses incluses ; supplément possible jusqu’à 750/mois."
     },
-    "description_fr": "Créateur de formulaires et d'enquêtes interactifs et conversationnels avec logique conditionnelle, gratuit jusqu'à 100 réponses par mois.",
-    "description_en": "Interactive, conversational form and survey builder with conditional logic, free up to 100 responses a month.",
-    "price_verified_on": "2026-09-25",
+    "description_fr": "Formulaires conversationnels et enquêtes avec logique conditionnelle. Offre gratuite limitée à 10 réponses mensuelles.",
+    "description_en": "Conversational forms and surveys with conditional logic. Free plan limited to 10 responses a month.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
@@ -2131,7 +2132,7 @@
         "L'offre Business ajoute des statistiques d'abandon et de conversion absentes des créateurs de formulaires moins chers"
       ],
       "weaknesses": [
-        "L'offre payante la moins chère plafonne quand même les réponses à 750 par mois, une limite stricte pour des formulaires actifs",
+        "Basic inclut 100 réponses par mois ; le plafond peut atteindre 750 avec supplément payant",
         "Retirer la marque Typeform exige de passer au-dessus de l'offre Basic d'entrée"
       ]
     },
@@ -2146,7 +2147,7 @@
         "Business plan adds drop-off and conversion analytics missing from cheaper form builders"
       ],
       "weaknesses": [
-        "The cheapest paid plan still caps responses at 750 a month, a hard limit for active forms",
+        "Basic includes 100 monthly responses; paid add-ons can raise the cap to 750",
         "Removing Typeform branding requires upgrading past the entry Basic plan"
       ]
     }
@@ -2160,7 +2161,7 @@
     "category": "email-productivity",
     "pricing": {
       "free": "Rapport prospect gratuit, jusqu’à 40 articles. Pas d’envoi inclus.",
-      "paid": "Starter 99 $/mois, Growth 249 $, Agency 499 $. Annuel standard : 990/2 490/4 990 $. Offre de fin d’année temporaire non retenue comme prix permanent."
+      "paid": "Tarifs standard hors promotion : Starter 99 $/mois, Growth 249 $/mois, Agency 499 $/mois. La facturation annuelle standard correspond à dix mensualités ; offres promotionnelles à vérifier chez l’éditeur."
     },
     "description_fr": "Identifier des articles pertinents pour proposer des mentions éditoriales.",
     "description_en": "Find relevant articles where your product could earn an editorial mention.",

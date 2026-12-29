@@ -1,7 +1,7 @@
 {
   "after-effects-plugins": {
-    "count": 11,
-    "checkedOn": "2026-10-02",
+    "count": 10,
+    "checkedOn": "2026-12-29",
     "tools": [
       {
         "slug": "motion-bro",
@@ -11,7 +11,7 @@
       {
         "slug": "ae-animation-composer",
         "name": "Animation Composer 3",
-        "websiteUrl": "https://misterhorse.com/animation-composer"
+        "websiteUrl": "https://misterhorse.com/animation-composer-for-after-effects"
       },
       {
         "slug": "ae-gifgun",
@@ -80,7 +80,7 @@
   },
   "3d-render-engines": {
     "count": 5,
-    "checkedOn": "2026-10-02",
+    "checkedOn": "2026-12-29",
     "tools": [
       {
         "slug": "octane-render",
@@ -211,7 +211,7 @@
   },
   "digital-sculpting-software": {
     "count": 6,
-    "checkedOn": "2026-10-02",
+    "checkedOn": "2026-12-29",
     "tools": [
       {
         "slug": "zbrush",

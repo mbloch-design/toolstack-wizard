@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — design-tools
 # Generated from src/data/tools_index.json
-# Family: design-tools (129 of 1282 canonical tools)
+# Family: design-tools (129 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -512,15 +512,15 @@
     "slug": "ae-animation-composer",
     "url_fr": "https://tooltrim.com/fr/tool/ae-animation-composer",
     "url_en": "https://tooltrim.com/en/tool/ae-animation-composer",
-    "website": "https://misterhorse.com/animation-composer",
+    "website": "https://misterhorse.com/animation-composer-for-after-effects",
     "category": "design-tools",
     "pricing": {
-      "free": "Plan gratuit : L'offre gratuite comprend plus de 1 000 assets et les 4 outils de gain de temps, contre plus de 6 000 assets sur l'abonnement payant ; le brief mentionne aussi une limite de bibliothèque allant jusqu'à 500 éléments sur l'offre gratuite selon les données sources.",
-      "paid": "Dès 16,50 $/mois en paiement annuel, plan Mister Horse Subscription (annual)."
+      "free": "Plus de 1 000 ressources et quatre outils gratuits ; bibliothèque personnelle limitée à 500 éléments dans After Effects.",
+      "paid": "19,90 $/mois ou 198 $/an (16,50 $/mois facturés à l’année)."
     },
-    "description_fr": "Animation Composer est un plugin Mister Horse pour After Effects et Premiere Pro qui fournit une bibliothèque d'animations prêtes à l'emploi, gratuite avec plus de 1 000 assets ou à 16,50 $/mois (annuel) pour plus de 6 000.",
-    "description_en": "Animation Composer is a Mister Horse plugin for After Effects and Premiere Pro that provides a browsable library of animation presets, free with 1,000+ assets or $16.50/month (annual) for 6,000+.",
-    "price_verified_on": "2026-09-25",
+    "description_fr": "Animation Composer de Mister Horse est un plugin de presets et de composants animés pour After Effects et Premiere Pro, avec une bibliothèque gratuite et des packs payants.",
+    "description_en": "Mister Horse Animation Composer is a preset and animated-component plug-in for After Effects and Premiere Pro, with a free library and paid packs.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
@@ -532,7 +532,7 @@
       ],
       "weaknesses": [
         "C'est un plugin, pas un outil autonome, donc il s'ajoute au coût d'un abonnement Adobe Creative Cloud existant plutôt que de le remplacer",
-        "Ajouter un membre d'équipe est facturé au prorata plutôt qu'à un tarif fixe par siège, donc le coût d'équipe n'est pas un simple multiple du prix individuel"
+        "Les contenus et formats disponibles varient selon l’application ; chaque utilisateur de l’équipe doit être licencié"
       ]
     },
     "verdict_en": {
@@ -546,7 +546,7 @@
       ],
       "weaknesses": [
         "It is a plugin, not a standalone tool, so it adds to an existing Adobe Creative Cloud subscription cost rather than replacing it",
-        "Adding a team member is billed pro-rata rather than at a flat per-seat rate, so team cost is not a simple multiple of the individual price"
+        "Available assets and formats depend on the host app; each team member needs a license"
       ]
     }
   },
@@ -736,38 +736,42 @@
     "website": "https://astutegraphics.com",
     "category": "design-tools",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 12,42 $/mois en paiement annuel, plan Individual (Annual Bundle)."
+      "free": "Essai premium de 7 jours sans carte ; 4 plugins à garder gratuitement après l'essai.",
+      "paid": "Individual : 179 € HT/an affichés en euros, facturé à l'année."
     },
-    "description_fr": "Astute Graphics est une suite d'extensions payantes pour Adobe Illustrator, pour le nettoyage vectoriel, le dessin et le travail d'encrage, sans version gratuite autonome.",
-    "description_en": "Astute Graphics is a subscription suite of Adobe Illustrator plugins for vector cleanup, sketching and ink/line work, with no standalone free version.",
-    "price_verified_on": "2026-09-25",
+    "description_fr": "Plugins pour Adobe Illustrator : outils gratuits à conserver et collection annuelle pour le dessin, les corrections et la géométrie vectorielle.",
+    "description_en": "Adobe Illustrator plugins: free tools to keep and an annual bundle for drawing, cleanup and vector geometry.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3/5",
       "label": "Bon",
-      "keep_if": "Illustrator est déjà l'outil vectoriel principal et des plugins de précision pour le nettoyage, le dessin ou l'encrage accéléreraient un travail récurrent",
-      "avoid_if": "Illustrator ne fait pas partie du flux de travail, ou le modèle d'accès uniquement par abonnement (pas de possession permanente) est un frein",
+      "keep_if": "Illustrator est ton outil principal et les opérations vectorielles répétées justifient un plugin spécialisé",
+      "avoid_if": "Les quatre outils gratuits ou les fonctions natives suffisent, ou tu n'utilises pas Illustrator",
       "strengths": [
-        "Un seul abonnement débloque toute la collection de plugins au lieu d'acheter chaque outil séparément",
-        "L'essai de 7 jours ne demande aucune information de paiement avant de s'engager"
+        "Quatre plugins à conserver gratuitement après l'essai",
+        "Essai de la collection premium 7 jours sans moyen de paiement",
+        "Outils spécialisés utilisables dans Adobe Illustrator compatible"
       ],
       "weaknesses": [
-        "Laisser l'abonnement expirer coupe l'accès à tous les plugins, selon la FAQ officielle sur l'abonnement",
-        "Ne fait qu'étendre Adobe Illustrator ; inutilisable sans une installation Illustrator active et compatible"
+        "Le pack premium exige un abonnement en plus d'Illustrator",
+        "Les quatre plugins gratuits ne remplacent pas les outils premium de nettoyage et de dessin",
+        "Dépendance à Illustrator et à la compatibilité des plugins"
       ]
     },
     "verdict_en": {
       "score": "3/5",
       "label": "Good",
-      "keep_if": "Illustrator is already the main vector tool and precision cleanup, sketching or inking plugins would speed up recurring work",
-      "avoid_if": "Illustrator isn't part of the workflow, or the subscription-only access model (no permanent ownership) is a dealbreaker",
+      "keep_if": "Illustrator is your main tool and repeated vector tasks justify a specialized plugin",
+      "avoid_if": "The four free tools or native features suffice, or you do not use Illustrator",
       "strengths": [
-        "One subscription unlocks the whole plugin collection instead of buying each tool separately",
-        "7-day trial requires no payment details before committing"
+        "Four plugins to keep free after the trial",
+        "Seven-day trial of the premium bundle without payment details",
+        "Specialist tools inside compatible Adobe Illustrator"
       ],
       "weaknesses": [
-        "Letting the subscription lapse ends access to all plugins, per the official subscription FAQ",
-        "Only extends Adobe Illustrator; it is not usable without an active, compatible Illustrator installation"
+        "The premium bundle requires a subscription in addition to Illustrator",
+        "Four free plugins do not replace premium cleanup and drawing tools",
+        "Depends on Illustrator and plugin compatibility"
       ]
     }
   },
@@ -2031,7 +2035,7 @@
     "category": "design-tools",
     "pricing": {
       "free": "Plan gratuit : Brouillons illimités, kits d'interface et modèles, 150 crédits IA par jour (500 max par mois)",
-      "paid": "Dès 16 $/mois, plan Professional (Full seat)."
+      "paid": "16 USD/mois par siège Professional Full, facturé à l’année."
     },
     "description_fr": "Outil de design d'interface vectoriel avec collaboration en temps réel, composants et transmission au code via Dev Mode.",
     "description_en": "Vector-based interface design tool with real-time collaboration, components and a Dev Mode handoff to code.",
@@ -2331,12 +2335,12 @@
     "website": "https://aescripts.com/flow/",
     "category": "design-tools",
     "pricing": {
-      "free": "Pas de plan gratuit.",
+      "free": "Essai gratuit ; pas de plan gratuit permanent.",
       "paid": "Dès 35 $ (licence à vie), plan Flow (Single User License)."
     },
-    "description_fr": "Flow est une extension After Effects qui remplace le Graph Editor natif par un éditeur de courbes d'easing moderne et une bibliothèque de presets réutilisables.",
-    "description_en": "Flow is an After Effects extension that replaces the native Graph Editor with a modern easing-curve editor and a reusable preset library.",
-    "price_verified_on": "2026-10-01",
+    "description_fr": "Flow est un plugin d’easing pour After Effects : dessine une courbe d’accélération, applique-la aux images clés et conserve-la pour tes prochains projets.",
+    "description_en": "Flow is an After Effects easing plug-in: shape a motion curve, apply it to keyframes and save it for your next project.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3/5",
       "label": "Bon",
@@ -2538,41 +2542,45 @@
     "slug": "fredo6-bundle",
     "url_fr": "https://tooltrim.com/fr/tool/fredo6-bundle",
     "url_en": "https://tooltrim.com/en/tool/fredo6-bundle",
-    "website": "https://sketchucation.com/pluginstore?pauthor=fredo6",
+    "website": "https://sketchucation.com/shop/bundles/fredo6-bundle-2022",
     "category": "design-tools",
     "pricing": {
-      "free": "Plan gratuit : La plupart des extensions Fredo6 (FredoScale, FredoCorner, FredoBend, Curviloft, etc.) sont gratuites ; seules quelques-unes (FredoPortrait, FredoSpline) sont payantes sous licence",
-      "paid": "Dès 0 $ (licence à vie), plan Free plugins."
+      "free": "Pas de plan gratuit permanent pour le bundle de huit licences. FredoScale, Curviloft et Joint Push Pull proposent un essai complet de 30 jours par extension.",
+      "paid": "50 $ en paiement unique pour huit licences perpétuelles. Tarif de 30 $ réservé aux membres Premium SketchUcation ; TVA UE éventuellement ajoutée."
     },
-    "description_fr": "Fredo6 Bundle regroupe plus de 40 extensions de modélisation gratuites pour SketchUp (FredoScale, Curviloft, etc.), avec quelques-unes vendues séparément.",
-    "description_en": "Fredo6 Bundle is a collection of over 40 free SketchUp modeling plugins (FredoScale, Curviloft and others), with a couple sold separately.",
-    "price_verified_on": "2026-09-25",
+    "description_fr": "Fredo6 Bundle 2022 est un pack payant de huit extensions SketchUp pour les courbes, extrusions, transformations et surfaces, avec licences perpétuelles.",
+    "description_en": "Fredo6 Bundle 2022 is a paid pack of eight perpetual SketchUp extension licenses for curves, extrusions, transformations and surfaces.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3/5",
       "label": "Bon",
-      "keep_if": "Garde Fredo6 Bundle si tu modélises déjà dans SketchUp et que tu veux des outils gratuits et spécialisés pour le redimensionnement, les courbes ou les angles",
-      "avoid_if": "Évite-le si tu veux un seul installeur et un seul changelog : chaque extension se gère séparément sur SketchUcation",
+      "keep_if": "Choisis ce pack si tu travailles régulièrement dans SketchUp et utilises plusieurs de ses huit extensions",
+      "avoid_if": "Évite le pack si le Pousser/Tirer natif suffit ou si une seule extension résout ton besoin",
       "strengths": [
-        "La plupart des 40+ extensions sont gratuites et couvrent un large éventail de besoins de modélisation (redimensionnement, angles, surfaces courbes)",
-        "Chaque extension est ciblée, donc on installe facilement seulement ce dont une tâche de modélisation a besoin"
+        "Huit outils spécialisés pour arrondir, extruder, transformer, créer des surfaces et traiter des terrains dans SketchUp",
+        "Le pack coûte moins que quatre licences individuelles à 15 $ au tarif public",
+        "Licences perpétuelles, sans abonnement obligatoire au pack"
       ],
       "weaknesses": [
-        "Pas un produit unifié : chaque extension s'installe et se met à jour séparément, sans page d'achat groupée",
-        "Demande d'installer d'abord la bibliothèque partagée LibFredo6, une étape de configuration supplémentaire avant que les extensions fonctionnent"
+        "Pack destiné à SketchUp desktop, pas une application autonome",
+        "Installation des extensions et de la bibliothèque LibFredo6 ; outils de licence à configurer",
+        "Le pack ne comprend pas toutes les extensions du développeur ; le tarif Premium est conditionnel"
       ]
     },
     "verdict_en": {
       "score": "3/5",
       "label": "Good",
-      "keep_if": "Keep it if you already model in SketchUp and want free, specialized tools for scaling, curves or edge work",
-      "avoid_if": "Avoid it if you want one installer and one changelog: each plugin is managed separately on SketchUcation",
+      "keep_if": "Choose the pack if you work regularly in SketchUp and use several of these eight extensions",
+      "avoid_if": "Skip the pack if native Push/Pull or just one extension meets your needs",
       "strengths": [
-        "Most of the 40+ plugins are free, covering a wide range of modeling needs (scaling, corners, curved surfaces)",
-        "Each plugin is narrowly focused, so it is easy to install only what a specific modeling task needs"
+        "Eight focused tools for rounding, extrusion, transformation, surfaces and terrain in SketchUp",
+        "The bundle costs less than four individual $15 licenses at list price",
+        "Perpetual licenses, with no mandatory bundle subscription"
       ],
       "weaknesses": [
-        "Not a unified product: each plugin installs and updates separately, with no single bundle purchase page",
-        "Requires installing the shared LibFredo6 library first, an extra setup step before any plugin works"
+        "For desktop SketchUp, not a standalone application",
+        "Requires plugin installation and LibFredo6; licensing tools need setup",
+        "Does not include every plugin by this developer; Premium pricing is conditional"
       ]
     }
   },
@@ -2960,15 +2968,15 @@
     "slug": "joint-push-pull",
     "url_fr": "https://tooltrim.com/fr/tool/joint-push-pull",
     "url_en": "https://tooltrim.com/en/tool/joint-push-pull",
-    "website": "https://sketchucation.com/pluginstore",
+    "website": "https://sketchucation.com/extensions/JointPushPull",
     "category": "design-tools",
     "pricing": {
-      "free": "Essai complet de 30 jours dès la première utilisation, puis licence requise.",
-      "paid": "Licence perpétuelle, 3 postes: Montant affiché dans le panier officiel ; Fredo6Bundle2022, 8 extensions: Montant affiché dans le panier officiel"
+      "free": "Pas de plan gratuit permanent ; essai complet de 30 jours dès la première utilisation.",
+      "paid": "15 $ en licence perpétuelle pour 3 postes. L'extension fait aussi partie du Fredo6 Bundle 2022 à 50 $."
     },
     "description_fr": "Extension payante pour SketchUp desktop qui extrude plusieurs faces avec des modes d'épaississement, tapering, moulage, découpe et trous. Elle dépend de LibFredo6 et de SketchUcation Tools.",
     "description_en": "Paid SketchUp desktop extension for extruding multiple faces through thickening, tapering, molding, trimming, and hole modes. It requires LibFredo6 and SketchUcation Tools.",
-    "price_verified_on": "2026-08-30",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "keep_if": "Tu modélises en SketchUp régulièrement",
       "avoid_if": "L'outil natif Push/Pull de SketchUp te suffit",
@@ -2980,7 +2988,7 @@
       "weaknesses": [
         "Courbe d'apprentissage pour découvrir tous les modes",
         "Nécessite SketchUp 2017+",
-        "Le montant actuel n'est visible qu'au moment de l'achat"
+        "Licence payante après l'essai ; bibliothèque et outils SketchUcation requis"
       ]
     },
     "verdict_en": {
@@ -2994,7 +3002,7 @@
       "weaknesses": [
         "Learning curve to discover all modes",
         "Requires SketchUp 2017+",
-        "The current amount is only visible during purchase"
+        "Paid license after the trial; requires the shared library and SketchUcation tools"
       ]
     }
   },
@@ -3605,38 +3613,40 @@
     "website": "https://aescripts.com/newton",
     "category": "design-tools",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 249,99 $ (licence à vie), plan Newton 4 (current version)."
+      "free": "Pas de plan gratuit permanent. Essai gratuit sans limite de temps, export limité à 25 images.",
+      "paid": "249,99 $ en achat unique."
     },
-    "description_fr": "Newton 4 est un plugin After Effects qui donne aux calques une physique 2D réaliste (gravité, collisions, ressorts) sans animation manuelle, en licence à vie.",
-    "description_en": "Newton 4 is an After Effects plugin that gives layers realistic 2D physics (gravity, collisions, springs) without manual keyframing, sold as a one-time license.",
-    "price_verified_on": "2026-10-02",
+    "description_fr": "Newton 4 simule la gravité, les collisions et les rebonds des calques 2D dans After Effects, puis exporte le mouvement en images clés.",
+    "description_en": "Newton 4 simulates gravity, collisions and bounces on 2D After Effects layers, then exports motion as editable keyframes.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3/5",
       "label": "Bon",
-      "keep_if": "Tu animes dans After Effects et tu as régulièrement besoin d'un mouvement réaliste piloté par la physique, comme des rebonds, collisions ou ressorts",
-      "avoid_if": "Tu n'utilises pas After Effects, ou tu n'as besoin de ce type de mouvement qu'occasionnellement et peux l'animer à la main",
+      "keep_if": "Les collisions, empilements ou cascades d'objets reviennent dans tes projets After Effects",
+      "avoid_if": "Un rebond simple peut être fait avec des images clés natives, ou ton besoin est en 3D",
       "strengths": [
-        "Remplace l'animation manuelle par images clés pour les rebonds, collisions et ressorts par une simulation physique",
-        "Licence à vie, sans abonnement récurrent, avec une mise à niveau à prix réduit pour les propriétaires de Newton 3"
+        "Les collisions entre plusieurs calques se calculent dans la simulation",
+        "Les mouvements exportés deviennent des images clés After Effects éditables",
+        "Achat unique, sans abonnement"
       ],
       "weaknesses": [
-        "Les exports de l'essai gratuit sont limités à 25 images, trop court pour valider un plan complet avant d'acheter",
-        "Fonctionne uniquement dans After Effects, sans usage autonome"
+        "Essai limité à 25 images par export, même sans limite de temps",
+        "Plugin 2D dans After Effects ; ne remplace pas un moteur physique 3D"
       ]
     },
     "verdict_en": {
       "score": "3/5",
       "label": "Good",
-      "keep_if": "You animate in After Effects and regularly need realistic physics-driven motion like bounces, collisions or springs",
-      "avoid_if": "You don't use After Effects, or you only need this kind of motion occasionally and can hand-keyframe it",
+      "keep_if": "Collisions, stacks or cascades of objects recur in your After Effects projects",
+      "avoid_if": "A simple bounce can use native keyframes, or you need 3D physics",
       "strengths": [
-        "Replaces manual keyframing for bounces, collisions and springs with a physics simulation",
-        "One-time license with no recurring subscription fee, and a discounted upgrade path for Newton 3 owners"
+        "The simulation calculates collisions between multiple layers",
+        "Exported motion becomes editable After Effects keyframes",
+        "One-time purchase, no subscription"
       ],
       "weaknesses": [
-        "The free trial exports are capped at 25 frames, too short to validate a full shot before buying",
-        "Works only inside After Effects, with no standalone use"
+        "Trial exports are capped at 25 frames, though there is no time limit",
+        "2D After Effects plugin, not a 3D physics engine"
       ]
     }
   },
@@ -5297,38 +5307,38 @@
     "website": "https://www.vectorworks.net",
     "category": "design-tools",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Plans payants affichés à prix promotionnel ; prix hors promotion non publié."
+      "free": "Pas d'offre professionnelle gratuite permanente.",
+      "paid": "Fundamentals, boutique US : 120 $/mois ou 1 080 $/an (90 $/mois équivalent). Autres éditions et marchés : vérifier le tarif."
     },
     "description_fr": "Vectorworks est une plateforme CAO/BIM 3D avec des gammes spécialisées pour l'architecture, le paysage, l'éclairage et la scénographie.",
     "description_en": "Vectorworks is a 3D CAD/BIM platform with discipline-specific lines for architecture, landscape, lighting and scenic design.",
-    "price_verified_on": "2026-09-25",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.2/5",
       "label": "Bon",
-      "keep_if": "Tu as besoin d'un BIM/CAO spécialisé par discipline (architecture, paysage, éclairage ou scénographie) et tu peux passer par un revendeur ou un devis",
-      "avoid_if": "Tu veux un prix publié à comparer avant de parler au commercial, ou un seul outil CAO généraliste sans gammes spécialisées par discipline",
+      "keep_if": "Tu produis régulièrement des plans et documents techniques dans une des disciplines couvertes",
+      "avoid_if": "Un outil généraliste répond à ton besoin de volumes ou de dessin sans documentation professionnelle",
       "strengths": [
         "La création BIM native et la documentation de projet vivent dans le même fichier",
         "Quatre gammes spécialisées visent directement l'architecture, le paysage, l'éclairage et la scénographie"
       ],
       "weaknesses": [
-        "Pas de grille tarifaire publique ; chaque achat passe par un revendeur ou un devis commercial",
-        "Choisir entre abonnement et licence perpétuelle, et entre quatre gammes de produits, ajoute de la complexité au départ"
+        "Les tarifs varient selon l'édition et le pays : Fundamentals n'est pas le prix de Spotlight",
+        "Un abonnement professionnel récurrent et des modules spécialisés peuvent représenter un coût important"
       ]
     },
     "verdict_en": {
       "score": "3.2/5",
       "label": "Good",
-      "keep_if": "You need discipline-specific BIM/CAD (architecture, landscape, lighting or scenic design) and can go through a reseller or sales quote",
-      "avoid_if": "You want a published price to compare before talking to sales, or a single general-purpose CAD tool without discipline-specific lines",
+      "keep_if": "You regularly deliver plans and technical documentation in a supported discipline",
+      "avoid_if": "A general-purpose tool covers your modeling or drawing without professional documentation",
       "strengths": [
         "Native BIM authoring and project documentation live in the same file",
         "Four discipline-specific product lines target architecture, landscape, lighting and scenic design directly"
       ],
       "weaknesses": [
-        "No public price list; every purchase goes through a reseller or sales quote",
-        "Choosing between subscription and perpetual license, and between four product lines, adds setup complexity upfront"
+        "Prices vary by edition and market: Fundamentals is not Spotlight pricing",
+        "A recurring professional subscription and specialist modules can add significant cost"
       ]
     }
   },

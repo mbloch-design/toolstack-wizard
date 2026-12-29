@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — creation
 # Generated from src/data/tools_index.json
-# Family: creation (357 of 1282 canonical tools)
+# Family: creation (360 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -2702,11 +2702,11 @@
     },
     "description_fr": "Un outil gratuit dans le navigateur qui transforme l'imagerie satellite et 3D de Google Earth en animations de caméra par images clés pour la vidéo.",
     "description_en": "A free browser-based tool that turns Google Earth's satellite and 3D imagery into keyframed camera animations for video production.",
-    "price_verified_on": "2026-09-25",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Tu as besoin d'un survol de carte ou satellite pour une vidéo et tu travailles déjà avec Adobe After Effects",
+      "keep_if": "Tu veux un survol réaliste pour un usage autorisé par Google, avec attribution visible",
       "avoid_if": "Tu dois travailler hors de Chrome sur ordinateur, ou tu veux un accès immédiat sans étape de demande",
       "strengths": [
         "Entièrement gratuit, sans aucune offre payante",
@@ -2714,13 +2714,14 @@
       ],
       "weaknesses": [
         "Fonctionne uniquement sur Chrome ordinateur, sans application native ni support mobile",
-        "L'accès demande une requête et une approbation avant utilisation, pas d'accès immédiat en libre-service"
+        "L'accès demande une requête et une approbation avant utilisation, pas d'accès immédiat en libre-service",
+        "Films promotionnels et publicités exclus par les règles de Google ; attribution à conserver à l'écran"
       ]
     },
     "verdict_en": {
       "score": "3.4/5",
       "label": "Good",
-      "keep_if": "You need a map or satellite flythrough for a video and already work in Adobe After Effects",
+      "keep_if": "You need a realistic flythrough for a use permitted by Google, with visible attribution",
       "avoid_if": "You need to work outside Chrome desktop, or want instant access without a request step",
       "strengths": [
         "Entirely free, with no paid tier at all",
@@ -2728,7 +2729,8 @@
       ],
       "weaknesses": [
         "Runs only in desktop Chrome, with no native app or mobile support",
-        "Access requires a request and approval before use, not instant self-serve"
+        "Access requires a request and approval before use, not instant self-serve",
+        "Google's guidelines exclude promotional films and advertising; on-screen attribution must remain"
       ]
     }
   },
@@ -3712,40 +3714,42 @@
     "website": "https://www.magnific.com",
     "category": "creation",
     "pricing": {
-      "free": "Pas d'offre gratuite dans la grille publiée (seuls des médias de stock gratuits sont proposés).",
-      "paid": "Premium dès 12 €/mois facturés à l'année (16 € en mensuel), 240 000 crédits par an ; Premium+ 27 €, Pro Starter 66 €. Prix HT, usage décompté en crédits."
+      "free": "Free : accès IA et stock limité, usage personnel avec attribution ; pas de licence commerciale.",
+      "paid": "Grille publique USD HT (mensuel) : Premium 20 $, Plus 45 $, Pro dès 110 $. Prix annuels variables selon l'offre et le marché."
     },
-    "description_fr": "Magnific (ex-Freepik) réunit l'agrandisseur d'images Magnific, des modèles IA image, vidéo et audio et 250 millions de médias, payés en crédits.",
-    "description_en": "Magnific (formerly Freepik) combines the Magnific image upscaler, AI image, video and audio models and 250M stock assets, paid in credits.",
-    "price_verified_on": "2026-10-20",
+    "description_fr": "Magnific (ex-Freepik) rassemble l'image, la vidéo, l'audio, l'agrandissement et les médias de stock ; magnific.ai reste réservé aux abonnés existants.",
+    "description_en": "Magnific (formerly Freepik) combines image, video, audio, upscaling and stock; magnific.ai remains available to existing subscribers.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Tu veux de l'upscaling d'image par IA regroupé avec des outils de génération image, vidéo et audio plus larges sur un seul abonnement",
-      "avoid_if": "Tu as seulement besoin d'upscaling dédié et tu ne veux pas payer pour un pool de crédits partagé avec d'autres outils IA",
+      "keep_if": "Tu enchaînes génération, retouche et agrandissement régulièrement et veux centraliser ces étapes",
+      "avoid_if": "Un agrandisseur seul ou les outils déjà disponibles répondent au besoin, ou le brief exige une fidélité impossible à garantir par génération",
       "strengths": [
-        "Agrandisseur Magnific réputé (créativité, ressemblance, HDR, mode Precision) dans le même abonnement qu'une trentaine de modèles image, vidéo et audio",
-        "Coût par action publié pour chaque modèle (par exemple 90 crédits par agrandissement 2K), ce qui permet d'estimer sa consommation",
-        "S'intègre à d'autres outils : MCP pour Claude et ChatGPT, ComfyUI, API, plugins"
+        "Image, vidéo, édition et agrandissement dans un seul environnement",
+        "Canevas Spaces pour connecter plusieurs étapes de production",
+        "Coût en crédits affiché avant les actions IA ; plan gratuit pour se familiariser"
       ],
       "weaknesses": [
-        "Pas d'offre gratuite dans la grille publiée ; tester l'outil suppose un abonnement",
-        "Facturation en crédits partagés entre image, vidéo, audio et agrandissement : le coût réel dépend de l'usage, et la vidéo épuise vite le pool"
+        "Le plan gratuit est limité à l'usage personnel avec attribution selon la documentation",
+        "Les crédits IA sont partagés ; les essais vidéo et les modèles coûteux peuvent consommer le budget rapidement",
+        "Les détails générés ne sont pas toujours fidèles à l'original : vérifier textes, logos et textures"
       ]
     },
     "verdict_en": {
       "score": "3.6/5",
       "label": "Very good",
-      "keep_if": "You want AI image upscaling bundled with broader image, video and audio generation tools on one subscription",
-      "avoid_if": "You only need dedicated upscaling and don't want to pay for a shared credit pool covering other AI tools",
+      "keep_if": "You regularly combine generation, editing and upscaling and want to centralize those stages",
+      "avoid_if": "A standalone upscaler or your existing tools meet the need, or the brief requires fidelity that generation cannot guarantee",
       "strengths": [
-        "The well-known Magnific upscaler (creativity, resemblance, HDR, Precision mode) on the same plan as about thirty image, video and audio models",
-        "Published per-action cost for each model (for example 90 credits per 2K upscale), so usage can be estimated",
-        "Plugs into other tools: MCP for Claude and ChatGPT, ComfyUI, API, plugins"
+        "Image, video, editing and upscaling in one workspace",
+        "Spaces canvas connects multiple production stages",
+        "AI actions show their credit cost; Free lets you explore the basics"
       ],
       "weaknesses": [
-        "No free plan in the published grid; trying it means subscribing",
-        "Credits are shared across image, video, audio and upscaling: real cost depends on usage, and video drains the pool fast"
+        "The documented Free plan is limited to personal use with attribution",
+        "AI credits are shared; video retries and expensive models may consume the budget quickly",
+        "Generated details may not match the original: check lettering, logos and textures"
       ]
     }
   },
@@ -4488,45 +4492,45 @@
     "website": "https://nomadsculpt.com",
     "category": "creation",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 15 $ (licence à vie), plan Mobile license (iPad/iPhone/Android, per platform)."
+      "free": "Pas de plan gratuit complet ; démo ordinateur avec outils d’édition limités.",
+      "paid": "iPhone/iPad : 22,99 € sur l’App Store France, achat unique. Ordinateur : environ 35 $ US pour deux postes. Android : montant à vérifier dans la boutique ; chaque plateforme est achetée séparément."
     },
-    "description_fr": "Nomad Sculpt est une appli de sculpture et peinture 3D avec sculpture multirésolution, tessellation dynamique et matériaux PBR, vendue à l'achat unique par plateforme.",
-    "description_en": "Nomad Sculpt is a 3D sculpting and painting app with multires sculpting, dynamic tessellation and PBR materials, sold as a one-time purchase per platform.",
+    "description_fr": "Sculpture et peinture 3D sur iPad, iPhone, Android, Windows et macOS, avec achat séparé par plateforme.",
+    "description_en": "3D sculpting and painting for iPad, iPhone, Android, Windows and macOS, purchased separately by platform.",
     "alternatives": [
       "blender"
     ],
-    "price_verified_on": "2026-09-25",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
-      "keep_if": "Tu sculptes en 3D sur iPad ou tablette Android au stylet",
-      "avoid_if": "Tu travailles uniquement sur desktop avec un pipeline lourd",
+      "keep_if": "Tu veux sculpter au stylet ou au bureau sans abonnement",
+      "avoid_if": "Tu dois animer et rigger des personnages dans le même logiciel",
       "strengths": [
-        "Achat unique, sans abonnement",
-        "Très abordable pour un outil pro",
-        "Système de couches et PBR complets"
+        "Achat unique plutôt qu’un abonnement",
+        "Calques de sculpture et peinture, multirésolution et matériaux PBR",
+        "Export STL pour l’impression et glTF/GLB pour la suite du pipeline"
       ],
       "weaknesses": [
-        "Limité aux appareils mobiles compatibles",
-        "Moins puissant qu'un logiciel desktop haut de gamme",
-        "Pas de version d'essai gratuite permanente"
+        "Nouvel achat en changeant de boutique ou de plateforme",
+        "Sur iPhone/iPad, Quad Remesher est un achat intégré distinct",
+        "Les scènes denses peuvent ralentir selon la mémoire et le matériel"
       ]
     },
     "verdict_en": {
       "score": "3.6/5",
       "label": "Very good",
-      "keep_if": "You sculpt in 3D on an iPad or Android tablet with a stylus",
-      "avoid_if": "You work only on desktop with a heavy pipeline",
+      "keep_if": "You want to sculpt with a stylus or at a desk without a subscription",
+      "avoid_if": "You need to animate and rig characters in the same software",
       "strengths": [
-        "One-time purchase, no subscription",
-        "Very affordable for a pro tool",
-        "Full layer system and PBR"
+        "One-time purchase rather than a subscription",
+        "Sculpting and painting layers, multiresolution and PBR materials",
+        "STL export for printing and glTF/GLB for the next stage of production"
       ],
       "weaknesses": [
-        "Limited to compatible mobile devices",
-        "Less powerful than high-end desktop software",
-        "No permanent free trial version"
+        "A new purchase when switching store or platform",
+        "On iPhone/iPad, Quad Remesher is a separate in-app purchase",
+        "Dense scenes can slow down depending on device memory and hardware"
       ]
     }
   },
@@ -4666,41 +4670,41 @@
     "website": "https://home.otoy.com/render/octane-render/",
     "category": "creation",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 19,99 €/mois en paiement annuel, plan Octane Studio+."
+      "free": "Prime : licence gratuite à renouvellement automatique, un GPU, certains plugins uniquement, sans rendu réseau ni Standalone CUDA.",
+      "paid": "Studio+ : 19,99 €/mois facturés à l’année, ou 23,95 €/mois facturés au mois."
     },
-    "description_fr": "OctaneRender est un moteur de rendu GPU spectral avec support RTX, en abonnement Studio+ dès 23,95 €/mois, essai de 30 jours, sans plan gratuit.",
-    "description_en": "OctaneRender is a GPU-accelerated spectral renderer with RTX support, sold as one Studio+ subscription from €23.95/month, with a 30-day trial and no free plan.",
+    "description_fr": "OctaneRender est un moteur de rendu GPU spectral. Studio+ coûte 19,99 €/mois en équivalent annuel ou 23,95 €/mois en facturation mensuelle.",
+    "description_en": "OctaneRender is a spectral GPU renderer. Studio+ costs €19.99/month billed annually or €23.95/month billed monthly.",
     "alternatives": [
       "blender"
     ],
-    "price_verified_on": "2026-10-02",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
-      "keep_if": "Tu rends déjà sur des GPU NVIDIA et tu veux un seul abonnement couvrant le rendu spectral, le débruitage par IA et le rendu réseau illimité",
-      "avoid_if": "Tu rends principalement sur du matériel non NVIDIA, car les gains d'accélération RTX ne s'appliqueront pas",
+      "keep_if": "Tu disposes d’un GPU compatible et veux du rendu spectral avec débruitage IA et jusqu’à dix nœuds de rendu réseau natif par défaut",
+      "avoid_if": "Ton poste ne répond pas aux exigences matérielles d’Octane ou tu recherches une licence perpétuelle",
       "strengths": [
-        "L'accélération RTX offre un gain mesuré de 2 à 5x sur les GPU NVIDIA, plutôt qu'une promesse de performance vague",
-        "Un seul abonnement Studio+ inclut le rendu réseau illimité sur 10+ nœuds, au lieu d'une licence par nœud"
+        "Accélération GPU avec RTX sur les cartes NVIDIA compatibles ; Octane X sur Apple Silicon",
+        "Studio+ inclut dix nœuds de rendu réseau natif par défaut, sans limite de GPU par machine ; au-delà, contacter OTOY"
       ],
       "weaknesses": [
-        "Les gains de vitesse RTX dépendent de posséder des GPU NVIDIA ; le moteur est moins avantageux sur un autre matériel",
-        "Les pages marketing ne détaillent pas les applications hôtes prises en charge (3ds Max, Cinema 4D, Blender), donc la compatibilité des plugins doit être vérifiée séparément"
+        "Sous Windows et Linux, le rendu exige une carte NVIDIA compatible CUDA ; Octane X a ses propres exigences matérielles",
+        "Deadline et Team Render nécessitent une licence Studio+ par nœud. Vérifie la compatibilité avec la version de ton logiciel 3D"
       ]
     },
     "verdict_en": {
       "score": "3.4/5",
       "label": "Good",
-      "keep_if": "You already render on NVIDIA GPUs and want one subscription covering spectral rendering, AI denoising and unlimited network rendering",
-      "avoid_if": "You render mainly on non-NVIDIA hardware, since the RTX-accelerated speedups will not apply",
+      "keep_if": "You have a compatible GPU and want spectral rendering with AI denoising and up to ten native network render nodes by default",
+      "avoid_if": "Your workstation does not meet Octane’s hardware requirements or you need a perpetual licence",
       "strengths": [
-        "RTX acceleration gives a measured 2-5x speedup on NVIDIA GPUs instead of a vague performance claim",
-        "One Studio+ subscription includes unlimited network rendering across 10+ nodes instead of per-node licensing"
+        "GPU acceleration with RTX on supported NVIDIA cards; Octane X on Apple Silicon",
+        "Studio+ includes ten native network render nodes by default, with no GPU limit per machine; contact OTOY for more"
       ],
       "weaknesses": [
-        "RTX speed gains depend on owning NVIDIA GPUs; the renderer is less advantageous on other hardware",
-        "The marketing pages do not detail which host applications (3ds Max, Cinema 4D, Blender) are supported, so plugin compatibility needs checking separately"
+        "On Windows and Linux, rendering requires a compatible NVIDIA CUDA card; Octane X has separate hardware requirements",
+        "Deadline and Team Render require a Studio+ licence per node. Check compatibility with your 3D software version"
       ]
     }
   },
@@ -5729,45 +5733,45 @@
     "website": "https://www.maxon.net/en/red-giant",
     "category": "creation",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 53 $/mois en paiement annuel, plan Red Giant (complet, avec Universe)."
+      "free": "Pas de plan gratuit permanent ; essai Maxon One de 14 jours.",
+      "paid": "Boutique France : 59,90 €/mois équivalent annuel (718,80 €/an), ou 94,80 €/mois en facturation mensuelle. TVA potentielle incluse."
     },
-    "description_fr": "Red Giant est une suite professionnelle complète de plus de 50 plugins VFX et motion design créés par Maxon pour After Effects, Premiere Pro, et autres applications vidéo. Inclut Trapcode (particules, éclats lens, lumières), Universe (transitions, effets), effets de couleur, et toolsets spécialisés. Livré avec mises à jour mensuelles et accès à Maxon Studio (templates).",
-    "description_en": "Red Giant is a professional suite of 50+ VFX and motion design plugins created by Maxon for After Effects, Premiere Pro, and video apps. Includes Trapcode (particles, lens flares, lights), Universe (transitions, effects), color tools, and specialized toolsets. Ships with monthly updates and Maxon Studio (templates).",
+    "description_fr": "La suite Maxon réunit Trapcode, Universe, Magic Bullet, VFX et Maxon Studio pour le motion design, le montage et la postproduction.",
+    "description_en": "Maxon's suite combines Trapcode, Universe, Magic Bullet, VFX and Maxon Studio for motion design, editing and postproduction.",
     "alternatives": [
       "DaVinci Resolve"
     ],
-    "price_verified_on": "2026-09-25",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.2/5",
       "label": "Bon",
-      "keep_if": "Tu travailles déjà quotidiennement dans After Effects ou Premiere Pro et utilises régulièrement des effets d'au moins deux ou trois des quatre suites (particules, transitions, couleur, VFX)",
-      "avoid_if": "Tu n'as besoin que d'un seul type d'effet précis (par ex. juste des transitions, ou juste l'étalonnage) ou tu n'utilises pas déjà une application Adobe hôte compatible",
+      "keep_if": "Plusieurs familles d'effets reviennent régulièrement dans tes projets et sont compatibles avec tes hôtes",
+      "avoid_if": "Tu n'utilises que les transitions ou l'étalonnage, et une solution ciblée ou native suffit",
       "strengths": [
         "Couverture très large des besoins VFX/motion design (particules, transitions, couleur, incrustation) dans un seul pack",
         "Intégration profonde et native dans le panneau d'effets d'After Effects et Premiere Pro",
         "Installeur unique et mises à jour régulières qui gardent les quatre suites à jour ensemble"
       ],
       "weaknesses": [
-        "Tarification uniquement par abonnement, sans option de licence perpétuelle, contrairement à certains concurrents",
-        "Nécessite une application hôte compatible pour fonctionner ; inutilisable en tant que logiciel autonome",
-        "Mauvais rapport qualité-prix pour quelqu'un qui n'a besoin que d'une seule catégorie d'effets restreinte, car le prix couvre tout le pack de plus de 50 plugins"
+        "Abonnement récurrent ; coût élevé si une seule famille d'effets suffit",
+        "Chaque plugin exige un hôte compatible, pas un logiciel autonome",
+        "Rendu et modifications des effets dépendants de la disponibilité du plugin et de sa licence"
       ]
     },
     "verdict_en": {
       "score": "3.2/5",
       "label": "Good",
-      "keep_if": "You already work daily in After Effects or Premiere Pro and regularly use effects from at least two or three of the four suites (particles, transitions, color, VFX)",
-      "avoid_if": "You only need one specific effect type (e.g. just transitions, or just color grading) or don't already use a compatible Adobe host app",
+      "keep_if": "You regularly use several effect categories and they are compatible with your host apps",
+      "avoid_if": "You only need transitions or color grading, and a focused or built-in solution is sufficient",
       "strengths": [
         "Very wide coverage of VFX/motion design needs (particles, transitions, color, keying) in one bundle",
         "Deep, native-feeling integration inside After Effects and Premiere Pro's own effects panel",
         "Single unified installer and regular version updates keep all four suites current together"
       ],
       "weaknesses": [
-        "Subscription-only pricing with no perpetual license option, unlike some competitors",
-        "Requires a compatible host app to function at all; it is not usable as standalone software",
-        "Poor value for someone who only needs one narrow effect category, since the price covers the whole 50+ plugin bundle"
+        "Recurring subscription; expensive if only one kind of effect is needed",
+        "Each plugin requires a compatible host, not a standalone app",
+        "Rendering or editing plugin effects depends on plugin availability and licensing"
       ]
     }
   },
@@ -5837,28 +5841,28 @@
       "score": "3.4/5",
       "label": "Bon",
       "keep_if": "Tu utilises déjà Houdini, Maya, 3ds Max ou Blender et as besoin d'un rendu GPU rapide sans passer à Cinema 4D",
-      "avoid_if": "Tu as déjà un abonnement Cinema 4D ou Maxon One, puisque Redshift est déjà inclus sans coût supplémentaire",
+      "avoid_if": "Tu as déjà Cinema 4D ou Maxon One et ne rends que sur ton poste principal : un abonnement Redshift séparé n’est pas nécessaire",
       "strengths": [
         "Se connecte à la plupart des grandes applications 3D (Houdini, Maya, 3ds Max, Blender), donc un studio n'a pas besoin de changer de logiciel principal pour obtenir le rendu GPU",
-        "Déjà inclus gratuitement avec Cinema 4D et Maxon One, donc les clients Maxon existants l'obtiennent sans abonnement supplémentaire"
+        "Redshift GPU est inclus avec Cinema 4D et Maxon One sur le poste licencié"
       ],
       "weaknesses": [
         "Aucun palier gratuit pour une utilisation autonome, contrairement à certaines alternatives open source",
-        "Seul, il ne sert à rien sans une application 3D hôte compatible et un GPU, donc il s'ajoute à une facture logicielle existante plutôt que d'en remplacer une"
+        "Nécessite un hôte 3D compatible ; peut utiliser le CPU ou un GPU compatible. Les nœuds de rendu GPU supplémentaires nécessitent leur propre licence"
       ]
     },
     "verdict_en": {
       "score": "3.4/5",
       "label": "Good",
       "keep_if": "You already use Houdini, Maya, 3ds Max or Blender and need fast GPU rendering without switching to Cinema 4D",
-      "avoid_if": "You already have a Cinema 4D or Maxon One subscription, since Redshift is already included at no extra cost",
+      "avoid_if": "You already subscribe to Cinema 4D or Maxon One and render only on your primary workstation: no separate Redshift subscription is needed",
       "strengths": [
         "Plugs into most major 3D applications (Houdini, Maya, 3ds Max, Blender), so a studio does not need to switch its main software to get GPU rendering",
-        "Already included free with Cinema 4D and Maxon One, so existing Maxon customers get it without an extra subscription"
+        "Redshift GPU is included with Cinema 4D and Maxon One on the licensed workstation"
       ],
       "weaknesses": [
         "No free tier at all for standalone use, unlike some open-source alternatives",
-        "On its own it does nothing without a compatible host 3D application and a GPU, so it adds to an existing software bill rather than replacing one"
+        "Requires a compatible 3D host; can render using the CPU or a supported GPU. Additional GPU render nodes need their own licence"
       ]
     }
   },
@@ -9004,37 +9008,39 @@
       "free": "Essai de la suite, pas une version gratuite permanente.",
       "paid": "Inclus dans Red Giant. Licence de suite requise ; pas de tarif autonome confirmé."
     },
-    "description_fr": "Déformer une image à partir d'un autre calque tout en séparant ses couleurs.",
-    "description_en": "Displace an image using another layer while separating its colours.",
-    "price_verified_on": "2026-09-28",
+    "description_fr": "Effet Red Giant qui déforme un calque selon le relief d’un autre et dissocie les couleurs pour simuler une réfraction.",
+    "description_en": "Red Giant effect that distorts a layer using another as a height map, with adjustable colour separation for refraction.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.2/5",
       "label": "Bon",
-      "keep_if": "Déformer une image à partir d'un autre calque tout en séparant ses couleurs",
-      "avoid_if": "Un effet natif répond déjà au besoin",
+      "keep_if": "Tu réalises régulièrement des effets de réfraction colorée",
+      "avoid_if": "Tu cherches seulement un déplacement géométrique simple ou travailles exclusivement dans Resolve",
       "strengths": [
-        "Déformer une image à partir d'un autre calque tout en séparant ses couleurs",
-        "Intégration au workflow du logiciel hôte compatible"
+        "Le calque de déplacement pilote à la fois le relief et la réfraction",
+        "Réglages indépendants de dispersion chromatique et d’adoucissement",
+        "Aucun achat supplémentaire si la licence Red Giant ou Maxon One le couvre"
       ],
       "weaknesses": [
-        "Licence de suite nécessaire ; aucun prix individuel confirmé",
-        "Compatibilité variable selon le plugin et le logiciel hôte",
-        "Projet éditable dépendant de la disponibilité du plugin"
+        "Licence de suite requise ; pas de prix autonome confirmé",
+        "Pas de compatibilité listée pour DaVinci Resolve",
+        "Un effet natif peut suffire pour une simple distorsion"
       ]
     },
     "verdict_en": {
       "score": "3.2/5",
       "label": "Good",
-      "keep_if": "Displace an image using another layer while separating its colours",
-      "avoid_if": "A native effect already meets the need",
+      "keep_if": "You regularly create coloured refraction effects",
+      "avoid_if": "You only need basic geometric displacement or work exclusively in Resolve",
       "strengths": [
-        "Displace an image using another layer while separating its colours",
-        "Works within a compatible host workflow"
+        "The map layer drives relief and refraction",
+        "Separate controls for chroma spread and softening",
+        "No additional purchase if your Red Giant or Maxon One licence includes it"
       ],
       "weaknesses": [
-        "Suite licence required; no individual price confirmed",
-        "Compatibility varies by plugin and host application",
-        "Editable projects depend on plugin availability"
+        "Suite licence required; no confirmed standalone price",
+        "Not listed as compatible with DaVinci Resolve",
+        "A native effect may suffice for simple distortion"
       ]
     }
   },
@@ -10174,17 +10180,17 @@
       "free": "Essai de la suite, pas une version gratuite permanente.",
       "paid": "Inclus dans Red Giant. Licence de suite requise ; pas de tarif autonome confirmé."
     },
-    "description_fr": "Construire un rendu colorimétrique en combinant des outils de correction et des looks personnalisables.",
-    "description_en": "Build a colour treatment by combining correction tools and customisable looks.",
-    "price_verified_on": "2026-09-28",
+    "description_fr": "Plugin d'étalonnage créatif Red Giant : plus de 300 looks personnalisables et outils à combiner dans un logiciel hôte compatible.",
+    "description_en": "Red Giant creative grading plugin: 300+ customizable looks and stackable tools in a compatible host.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.2/5",
       "label": "Bon",
       "keep_if": "Construire un rendu colorimétrique en combinant des outils de correction et des looks personnalisables",
       "avoid_if": "Un effet natif répond déjà au besoin",
       "strengths": [
-        "Construire un rendu colorimétrique en combinant des outils de correction et des looks personnalisables",
-        "Intégration au workflow du logiciel hôte compatible"
+        "Plus de 300 looks personnalisables, combinables avec les outils de traitement",
+        "Gestion ACES/OCIO et scopes documentés"
       ],
       "weaknesses": [
         "Licence de suite nécessaire ; aucun prix individuel confirmé",
@@ -10198,8 +10204,8 @@
       "keep_if": "Build a colour treatment by combining correction tools and customisable looks",
       "avoid_if": "A native effect already meets the need",
       "strengths": [
-        "Build a colour treatment by combining correction tools and customisable looks",
-        "Works within a compatible host workflow"
+        "300+ customizable looks alongside stackable processing tools",
+        "Documented ACES/OCIO support and scopes"
       ],
       "weaknesses": [
         "Suite licence required; no individual price confirmed",
@@ -15626,6 +15632,147 @@
         "PowerPoint and SVG are kept for paid plans",
         "Napkin branding stays on free visuals",
         "Sharing to improve the AI is yours to turn off"
+      ]
+    }
+  },
+  {
+    "name": "MAGIX Video deluxe",
+    "slug": "magix-video-deluxe",
+    "url_fr": "https://tooltrim.com/fr/tool/magix-video-deluxe",
+    "url_en": "https://tooltrim.com/en/tool/magix-video-deluxe",
+    "website": "https://www.magix.com/us/video-editor/video-deluxe/",
+    "category": "creation",
+    "pricing": {
+      "free": "Essai téléchargeable ; aucune édition gratuite pérenne annoncée.",
+      "paid": "Licences perpétuelles. Prix promotionnels affichés en France pour une nouvelle licence : Plus 44,99 €, Premium 59,99 €, Ultimate 99,99 €, hors code additionnel. Ces tarifs ponctuels peuvent changer."
+    },
+    "description_fr": "Monter des interviews et des projets multicaméra sur Windows avec une licence perpétuelle.",
+    "description_en": "Edit interviews and multicamera projects on Windows with a perpetual license.",
+    "price_verified_on": "2026-12-29",
+    "verdict_fr": {
+      "score": "3.2/5",
+      "label": "Bon",
+      "keep_if": "Tu édites sur Windows et préfères acheter une version de logiciel",
+      "avoid_if": "Tu travailles sur Mac ou Linux",
+      "strengths": [
+        "Montage multicaméra jusqu'à quatre angles et 200 pistes dès Plus",
+        "Correction colorimétrique et montage proxy inclus dans les trois éditions",
+        "Acquisition en licence perpétuelle plutôt qu'un abonnement obligatoire au montage"
+      ],
+      "weaknesses": [
+        "Windows 10/11 64 bits uniquement ; pas de version macOS",
+        "Plus limité à l'audio stéréo ; Premium nécessaire pour le multicanal",
+        "Crédits de génération cloud et téléchargements stock non illimités"
+      ]
+    },
+    "verdict_en": {
+      "score": "3.2/5",
+      "label": "Good",
+      "keep_if": "You edit on Windows and prefer purchasing a software version",
+      "avoid_if": "You work on Mac or Linux",
+      "strengths": [
+        "Up to four cameras and 200 tracks from Plus",
+        "Color adjustments and proxy editing in all three editions",
+        "Perpetual license purchase rather than a mandatory recurring editing subscription"
+      ],
+      "weaknesses": [
+        "Windows 10/11 64-bit only; no macOS edition",
+        "Plus supports stereo audio; Premium is needed for multichannel audio",
+        "Cloud-generation credits and stock downloads are limited"
+      ]
+    }
+  },
+  {
+    "name": "Movavi Video Editor",
+    "slug": "movavi-video-editor",
+    "url_fr": "https://tooltrim.com/fr/tool/movavi-video-editor",
+    "url_en": "https://tooltrim.com/en/tool/movavi-video-editor",
+    "website": "https://www.movavi.com/video-editor-edits/",
+    "category": "creation",
+    "pricing": {
+      "free": "Essai limité, pas de formule gratuite pérenne. Selon le build, filigrane et/ou durée d'export limitée.",
+      "paid": "Business : tarif public de 94,95 $US TTC/an pour l'offre affichée Video Editor 2024 Business ; vérifier la version et le tarif actuel avant achat. L'offre personnelle affichée à 19,95 $US/mois ne couvre pas les prestations clients. Licence personnelle annuelle ou à vie disponible selon l'offre."
+    },
+    "description_fr": "Monter des démonstrations, des interviews et des contenus courts sur PC ou Mac.",
+    "description_en": "Edit product demos, interviews and short videos on Windows or Mac.",
+    "price_verified_on": "2026-12-29",
+    "verdict_fr": {
+      "score": "2.8/5",
+      "label": "Correct",
+      "keep_if": "Tu privilégies les coupes, titres et retouches courantes sur ordinateur",
+      "avoid_if": "Tu veux une chaîne de postproduction avancée ou un logiciel gratuit pérenne",
+      "strengths": [
+        "Montage, titrage, transitions et traitements audio réunis dans un éditeur",
+        "Fonctions de montage assisté, notamment réduction du bruit et suivi de mouvement",
+        "Versions Windows et macOS ; licence annuelle ou à vie pour la gamme personnelle"
+      ],
+      "weaknesses": [
+        "Licence Business nécessaire pour les prestations professionnelles, y compris les indépendants",
+        "Essai avec restrictions d'export selon la version ; pas de gratuit permanent",
+        "Les effets premium ont leur propre abonnement ; la licence à vie ne garantit pas les futures versions majeures"
+      ]
+    },
+    "verdict_en": {
+      "score": "2.8/5",
+      "label": "Fair",
+      "keep_if": "You primarily edit, title and clean up video on a desktop",
+      "avoid_if": "You need a high-end finishing workflow or a permanent free editor",
+      "strengths": [
+        "Cuts, titles, transitions and audio adjustments in one editor",
+        "Assisted editing tools such as noise reduction and motion tracking",
+        "Windows and macOS versions; personal annual and lifetime licensing options"
+      ],
+      "weaknesses": [
+        "Business licensing required for professional client work, including freelancers",
+        "Trial export restrictions; no permanent free tier",
+        "Premium effects are separately licensed; a lifetime license does not include future major releases"
+      ]
+    }
+  },
+  {
+    "name": "VideoScribe",
+    "slug": "videoscribe",
+    "url_fr": "https://tooltrim.com/fr/tool/videoscribe",
+    "url_en": "https://tooltrim.com/en/tool/videoscribe",
+    "website": "https://www.videoscribe.co/",
+    "category": "creation",
+    "pricing": {
+      "free": "Essai 7 jours sans carte ; 3 téléchargements, durée maximale 5 min, filigrane. Pas de plan gratuit permanent.",
+      "paid": "Tarifs annuels USD affichés par licence : Lite 150 $/an (12,50 $/mois équivalent), Core 255 $/an (21,25 $/mois), Max 320 $/an (26,67 $/mois arrondi). Facturation annuelle ; prix mensuels sans engagement non vérifiés."
+    },
+    "description_fr": "Expliquer un concept en vidéo dessinée, avec illustrations et narration.",
+    "description_en": "Explain a concept with illustrated, drawing-style video and narration.",
+    "price_verified_on": "2026-12-29",
+    "verdict_fr": {
+      "score": "3/5",
+      "label": "Bon",
+      "keep_if": "Tu veux un format d'explication par dessin plutôt qu'un montage de rushes",
+      "avoid_if": "Tu veux créer des films à partir de rushes ou faire du compositing complexe",
+      "strengths": [
+        "Animation dessinée et mouvements de caméra avec narration",
+        "Import de JPEG, PNG, SVG et GIF documenté",
+        "Export MP4 Full HD et projets sans plafond dans les abonnements"
+      ],
+      "weaknesses": [
+        "Max nécessaire pour facturer des productions à des tiers",
+        "Lite limité à cinq téléchargements de cinq minutes par mois et filigrane si image premium",
+        "Vidéos limitées à vingt minutes même avec Max ; générations IA soumises à des quotas"
+      ]
+    },
+    "verdict_en": {
+      "score": "3/5",
+      "label": "Good",
+      "keep_if": "You need illustrated explanations rather than footage editing",
+      "avoid_if": "You primarily edit recorded footage or need complex compositing",
+      "strengths": [
+        "Drawing-style animation and camera movement with narration",
+        "JPEG, PNG, SVG and GIF import documented",
+        "Full HD MP4 output and unlimited project count on paid plans"
+      ],
+      "weaknesses": [
+        "Max required for paid client work",
+        "Lite: five monthly downloads, five-minute videos and premium-image watermarks",
+        "Even Max caps video duration at twenty minutes; AI generation has quotas"
       ]
     }
   }

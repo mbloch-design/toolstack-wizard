@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — nocode-web
 # Generated from src/data/tools_index.json
-# Family: nocode-web (137 of 1282 canonical tools)
+# Family: nocode-web (137 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -2627,12 +2627,12 @@
     "website": "https://leadpages.com/",
     "category": "nocode-web",
     "pricing": {
-      "free": "Essai de 7 jours avec carte bancaire.",
-      "paid": "EUR affichés : Grow 115 €/mois, Optimize 229 €, Scale 399 € en mensuel. Équivalents mensuels payés annuellement : 91,67 €, 183,33 €, 319,17 €. HTML Pub distinct. Taxes à confirmer."
+      "free": "Essai mensuel de sept jours avec carte. Certaines offres annuelles sont payées immédiatement, sans essai.",
+      "paid": "Tarifs USD réguliers : Pro 29 $, Business 49 $, Grow 99 $, Optimize 199 $/mois. Enterprise dès 399 $ à confirmer. Grow 948 $/an ; Optimize 1 908 $/an. Taxes et prix locaux à confirmer."
     },
     "description_fr": "Landing pages assistées par IA, tests A/B et collecte de prospects.",
     "description_en": "AI-assisted landing pages, A/B testing and lead capture.",
-    "price_verified_on": "2026-09-26",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
@@ -2645,7 +2645,7 @@
       ],
       "weaknesses": [
         "Coût élevé pour une page occasionnelle",
-        "Cartes de chaleur dès Optimize seulement",
+        "Une page avec carte de chaleur sur Grow ; cartes de chaleur sur toutes les pages et Smart Traffic à partir d’Optimize",
         "Quotas IA et connexions selon forfait"
       ]
     },
@@ -2661,7 +2661,7 @@
       ],
       "weaknesses": [
         "Costly for an occasional page",
-        "Heatmaps require Optimize or above",
+        "One page heatmap on Grow; all-page heatmaps and Smart Traffic from Optimize",
         "Tier-specific AI and connection limits"
       ]
     }
@@ -4499,11 +4499,12 @@
     "website": "https://www.sanity.io",
     "category": "nocode-web",
     "pricing": {
-      "free": "Gratuit ou open source selon usage",
-      "paid": "Options payantes possibles selon hébergement, équipe ou volume"
+      "free": "Free : permanent, 20 sièges, 2 jeux de données publics.",
+      "paid": "Growth : 15 $ US par siège facturable et par mois. Rôle Viewer gratuit ; dépassements de quotas et modules optionnels en supplément. Enterprise sur devis."
     },
     "description_fr": "CMS headless structuré avec studio personnalisable et API contenu.",
     "description_en": "Structured headless CMS with customizable studio and content APIs.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "keep_if": "Tu gères du contenu pour plusieurs canaux (web, mobile, agents IA)",
       "avoid_if": "Tu préfères une solution tout-en-un avec hosting intégré",
@@ -5222,12 +5223,12 @@
     "website": "https://unbounce.com",
     "category": "nocode-web",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 74 $/mois en paiement annuel, plan Build."
+      "free": "Essai 14 jours, sans domaine personnalisé et limité en trafic. Conditions de carte à vérifier.",
+      "paid": "Starter 29 $, Build 99 $, Experiment 149 $, Optimize 249 $/mois. Équivalents annuels affichés 22/74/112/187 $. Frais de dépassement éventuels au compte."
     },
     "description_fr": "Unbounce est un constructeur de landing pages en glisser-déposer avec rédaction IA et tests A/B, facturé selon un plafond de visiteurs mensuels.",
     "description_en": "Unbounce is a landing page builder with drag-and-drop design, AI copywriting and A/B testing, priced by monthly visitor cap.",
-    "price_verified_on": "2026-09-25",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.4/5",
       "label": "Bon",
@@ -5239,7 +5240,7 @@
       ],
       "weaknesses": [
         "Les tests A/B, la fonctionnalité centrale d'optimisation de conversion, sont réservés au plan Experiment et au-delà",
-        "Chaque plan impose un plafond de visiteurs mensuels, donc un pic de trafic peut forcer une mise à niveau imprévue"
+        "Quota de visiteurs au compte : le dépassement peut entraîner 80 $ par tranche entamée de 10 000 visites supplémentaires"
       ]
     },
     "verdict_en": {
@@ -5253,7 +5254,7 @@
       ],
       "weaknesses": [
         "A/B testing, the tool's core conversion-optimization feature, is locked behind the Experiment plan and above",
-        "Every plan enforces a monthly visitor cap, so a traffic spike can force an unplanned upgrade"
+        "Account-wide visitor allowance: exceeding it can incur $80 per extra block of 10,000 visits, rounded up"
       ]
     }
   },

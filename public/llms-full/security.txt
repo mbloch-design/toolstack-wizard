@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — security
 # Generated from src/data/tools_index.json
-# Family: security (38 of 1282 canonical tools)
+# Family: security (38 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.

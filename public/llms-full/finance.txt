@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — finance
 # Generated from src/data/tools_index.json
-# Family: finance (64 of 1282 canonical tools)
+# Family: finance (64 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -317,38 +317,38 @@
     "website": "https://dext.com",
     "category": "finance",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 25,21 $/mois en paiement annuel, plan Base plan."
+      "free": "Dext Business : essai de 14 jours, pas de forfait Business gratuit. France : compte Dext Facturation distinct, gratuit pour 1 utilisateur, jusqu’à 5 factures électroniques émises/an ; réception et stockage.",
+      "paid": "France : Dext Business 25 € HT/mois équivalents avec engagement annuel (300 € HT/an), pour 1 à 5 utilisateurs et 250 documents/mois. Options et paliers en plus."
     },
     "description_fr": "Dext capture justificatifs et factures par OCR et les transmet à ton logiciel de comptabilité, avec des options d'extraction vendues séparément.",
     "description_en": "Dext captures receipts and invoices with OCR and pushes them into your accounting software, with extraction add-ons sold separately.",
-    "price_verified_on": "2026-10-01",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.2/5",
       "label": "Bon",
       "keep_if": "Tu veux que la capture de justificatifs et factures aille directement dans ton logiciel de comptabilité et que 250 documents/mois couvrent ton volume",
-      "avoid_if": "Tu as régulièrement besoin d'extraction de lignes, de relevés fournisseurs ou de relevés bancaires, ce qui fait grimper le coût mensuel réel bien au-delà du prix de base",
+      "avoid_if": "Tu as des besoins fréquents d’extraction de lignes, relevés fournisseurs ou bancaires sans budget pour les crédits au-delà de l’allocation incluse",
       "strengths": [
         "La capture OCR transmet directement justificatifs et factures au logiciel de comptabilité connecté",
         "Essai de 14 jours disponible avant que l'abonnement de base ne devienne obligatoire"
       ],
       "weaknesses": [
-        "Pas d'offre gratuite ; l'abonnement de base n'inclut que 250 documents/mois pour 5 utilisateurs",
-        "L'extraction des lignes, des relevés fournisseurs et des relevés bancaires est vendue en options séparées"
+        "Dext Business est payant ; le forfait de base couvre 250 documents/mois et jusqu’à 5 utilisateurs. Dext Facturation gratuit en France est un produit limité, sans automatisation comptable Business",
+        "Les crédits d’extraction de lignes, relevés fournisseurs et relevés bancaires sont limités ; au-delà, options ou facturation à l’usage"
       ]
     },
     "verdict_en": {
       "score": "3.2/5",
       "label": "Good",
       "keep_if": "You want receipt and invoice capture pushed straight into your accounting software and 250 documents/month covers your volume",
-      "avoid_if": "You regularly need line-item, supplier-statement or bank-statement extraction, which pushes the real monthly cost well past the base price",
+      "avoid_if": "You frequently extract lines or supplier/bank statements without budget for credits beyond the included allowance",
       "strengths": [
         "OCR capture pushes receipts and invoices directly into connected accounting software",
         "14-day trial available before the base subscription is required"
       ],
       "weaknesses": [
-        "No free plan; the base subscription includes only 250 documents/month for 5 users",
-        "Line item, supplier statement and bank statement extraction are unbundled, separately priced add-ons"
+        "Dext Business is paid; the US base plan covers 250 documents/month with 5 users included. France has a distinct limited free invoicing offer",
+        "Line-item, supplier-statement and bank-statement extraction have limited included credits; extra usage or bundles cost more"
       ]
     }
   },

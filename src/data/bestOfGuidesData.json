@@ -118,24 +118,24 @@
     "slug": "ae-animation-composer",
     "name": "Animation Composer 3",
     "logo": null,
-    "websiteUrl": "https://misterhorse.com/animation-composer",
+    "websiteUrl": "https://misterhorse.com/animation-composer-for-after-effects",
     "tagline": {
       "fr": "Presets d'animation AE",
       "en": "AE animation presets"
     },
-    "shortDescription": "Animation Composer est un plugin Mister Horse pour After Effects et Premiere Pro qui fournit une bibliothèque d'animations prêtes à l'emploi, gratuite avec plus de 1 000 assets ou à 16,50 $/mois (annuel) pour plus de 6 000.",
-    "shortDescriptionEn": "Animation Composer is a Mister Horse plugin for After Effects and Premiere Pro that provides a browsable library of animation presets, free with 1,000+ assets or $16.50/month (annual) for 6,000+.",
+    "shortDescription": "Animation Composer de Mister Horse est un plugin de presets et de composants animés pour After Effects et Premiere Pro, avec une bibliothèque gratuite et des packs payants.",
+    "shortDescriptionEn": "Mister Horse Animation Composer is a preset and animated-component plug-in for After Effects and Premiere Pro, with a free library and paid packs.",
     "pricing": {
-      "free": "Plan gratuit : L'offre gratuite comprend plus de 1 000 assets et les 4 outils de gain de temps, contre plus de 6 000 assets sur l'abonnement payant ; le brief mentionne aussi une limite de bibliothèque allant jusqu'à 500 éléments sur l'offre gratuite selon les données sources.",
-      "paid": "Dès 16,50 $/mois en paiement annuel, plan Mister Horse Subscription (annual)."
+      "free": "Plus de 1 000 ressources et quatre outils gratuits ; bibliothèque personnelle limitée à 500 éléments dans After Effects.",
+      "paid": "19,90 $/mois ou 198 $/an (16,50 $/mois facturés à l’année)."
     },
     "pricingEn": {
-      "free": "Free plan: Free plan includes over 1,000 assets and the 4 time-saving tools, versus 6,000+ assets on the paid subscription; brief also notes a library limit of up to 500 items on the free tier per the seed data.",
-      "paid": "From $16.50/mo billed annually, Mister Horse Subscription (annual) plan."
+      "free": "Over 1,000 assets and four free tools; personal library limited to 500 items in After Effects.",
+      "paid": "$19.90/month or $198/year ($16.50/month billed annually)."
     },
     "defaultMonthlyPrice": 14.17,
     "pricing_v5": {
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-29",
       "compare_plan_name": "Mister Horse Subscription (annual)",
       "usage_sensitive": false,
       "plans": [
@@ -147,7 +147,7 @@
           "nativeAmount": 0,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
+          "billingCommitment": null,
           "pricingUnit": "account"
         },
         {
@@ -164,7 +164,7 @@
       ]
     },
     "pricing_v5En": {
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-29",
       "compare_plan_name": "Mister Horse Subscription (annual)",
       "usage_sensitive": false,
       "plans": [
@@ -176,7 +176,7 @@
           "nativeAmount": 0,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
+          "billingCommitment": null,
           "pricingUnit": "account"
         },
         {
@@ -207,11 +207,11 @@
       "avoidIf": [
         "Tu n'utilises ni After Effects ni Premiere Pro, car Animation Composer ne fonctionne qu'en plugin dans ces deux applications."
       ],
-      "threshold": "L'abonnement annuel à 16,50 $/mois (environ 198 $/an) vaut le coût dès que la bibliothèque plus large de 6 000+ assets et les 4 outils gain de temps font gagner plus de temps de montage que ce que couvre déjà le palier gratuit avec 1 000+ assets.",
+      "threshold": "Commence gratuitement. Paie seulement si les ressources supplémentaires ou la bibliothèque personnelle illimitée répondent à un besoin récurrent.",
       "billingTraps": [
         {
           "title": "Avant de payer",
-          "text": "Ajouter des membres d'équipe est facturé au prorata plutôt qu'à un tarif fixe par siège, et les anciens possesseurs de licence perpétuelle peuvent voir un tarif de mise à niveau différent, visible seulement après connexion, non affiché sur la page tarifs publique."
+          "text": "Chaque utilisateur est licencié ; ajout de nouveaux sièges au prorata du cycle de facturation. Une remise de mise à niveau peut être proposée aux anciens acheteurs après connexion."
         }
       ]
     },
@@ -222,11 +222,11 @@
       "avoidIf": [
         "You do not use After Effects or Premiere Pro, since Animation Composer only works as a plugin inside those two apps."
       ],
-      "threshold": "Worth the $16.50/month annual subscription (about $198/year) once the larger 6,000+ asset library and the 4 time-saving tools save more editing time than the free tier's 1,000+ assets already cover.",
+      "threshold": "Start free. Pay only if extra assets or the unlimited personal library solve a recurring need.",
       "billingTraps": [
         {
           "title": "Before you pay",
-          "text": "Adding team members is prorated rather than billed at a flat per-seat fee, and prior perpetual-license owners may see different upgrade pricing only visible after logging in, not shown on the public pricing page."
+          "text": "Licensing is per user; new seats are prorated for the billing cycle. Prior perpetual-license customers may see upgrade discounts after signing in."
         }
       ]
     },
@@ -240,11 +240,11 @@
     ],
     "cons": [
       "C'est un plugin, pas un outil autonome, donc il s'ajoute au coût d'un abonnement Adobe Creative Cloud existant plutôt que de le remplacer.",
-      "Ajouter un membre d'équipe est facturé au prorata plutôt qu'à un tarif fixe par siège, donc le coût d'équipe n'est pas un simple multiple du prix individuel."
+      "Les contenus et formats disponibles varient selon l’application ; chaque utilisateur de l’équipe doit être licencié."
     ],
     "consEn": [
       "It is a plugin, not a standalone tool, so it adds to an existing Adobe Creative Cloud subscription cost rather than replacing it.",
-      "Adding a team member is billed pro-rata rather than at a flat per-seat rate, so team cost is not a simple multiple of the individual price."
+      "Available assets and formats depend on the host app; each team member needs a license."
     ],
     "researchedOn": "2026-09-25",
     "demand": 1526
@@ -591,19 +591,19 @@
       "fr": "Éditeur d'easing After Effects",
       "en": "After Effects easing editor"
     },
-    "shortDescription": "Flow est une extension After Effects qui remplace le Graph Editor natif par un éditeur de courbes d'easing moderne et une bibliothèque de presets réutilisables.",
-    "shortDescriptionEn": "Flow is an After Effects extension that replaces the native Graph Editor with a modern easing-curve editor and a reusable preset library.",
+    "shortDescription": "Flow est un plugin d’easing pour After Effects : dessine une courbe d’accélération, applique-la aux images clés et conserve-la pour tes prochains projets.",
+    "shortDescriptionEn": "Flow is an After Effects easing plug-in: shape a motion curve, apply it to keyframes and save it for your next project.",
     "pricing": {
-      "free": "Pas de plan gratuit.",
+      "free": "Essai gratuit ; pas de plan gratuit permanent.",
       "paid": "Dès 35 $ (licence à vie), plan Flow (Single User License)."
     },
     "pricingEn": {
-      "free": "No free plan.",
+      "free": "Free trial; no permanent free plan.",
       "paid": "From $35 (lifetime license), Flow (Single User License) plan."
     },
     "defaultMonthlyPrice": 0,
     "pricing_v5": {
-      "verified_on": "2026-10-01",
+      "verified_on": "2026-12-29",
       "compare_plan_name": "Flow (Single User License)",
       "usage_sensitive": false,
       "plans": [
@@ -614,14 +614,14 @@
           "isFree": false,
           "nativeAmount": 35,
           "nativeCurrency": "USD",
-          "billingPeriod": null,
+          "billingPeriod": "one_time",
           "billingCommitment": null,
           "pricingUnit": "one_time"
         }
       ]
     },
     "pricing_v5En": {
-      "verified_on": "2026-10-01",
+      "verified_on": "2026-12-29",
       "compare_plan_name": "Flow (Single User License)",
       "usage_sensitive": false,
       "plans": [
@@ -632,7 +632,7 @@
           "isFree": false,
           "nativeAmount": 35,
           "nativeCurrency": "USD",
-          "billingPeriod": null,
+          "billingPeriod": "one_time",
           "billingCommitment": null,
           "pricingUnit": "one_time"
         }
@@ -907,25 +907,25 @@
       "fr": "Plugin physique pour AE",
       "en": "AE physics plugin"
     },
-    "shortDescription": "Newton 4 est un plugin After Effects qui donne aux calques une physique 2D réaliste (gravité, collisions, ressorts) sans animation manuelle, en licence à vie.",
-    "shortDescriptionEn": "Newton 4 is an After Effects plugin that gives layers realistic 2D physics (gravity, collisions, springs) without manual keyframing, sold as a one-time license.",
+    "shortDescription": "Newton 4 simule la gravité, les collisions et les rebonds des calques 2D dans After Effects, puis exporte le mouvement en images clés.",
+    "shortDescriptionEn": "Newton 4 simulates gravity, collisions and bounces on 2D After Effects layers, then exports motion as editable keyframes.",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 249,99 $ (licence à vie), plan Newton 4 (current version)."
+      "free": "Pas de plan gratuit permanent. Essai gratuit sans limite de temps, export limité à 25 images.",
+      "paid": "249,99 $ en achat unique."
     },
     "pricingEn": {
-      "free": "No free plan.",
-      "paid": "From $249.99 (lifetime license), Newton 4 (current version) plan."
+      "free": "No permanent free plan. Free trial with no time limit; exports capped at 25 frames.",
+      "paid": "$249.99 one-time purchase."
     },
     "defaultMonthlyPrice": 0,
     "pricing_v5": {
-      "verified_on": "2026-10-02",
-      "compare_plan_name": "Newton 4 (current version)",
+      "verified_on": "2026-12-29",
+      "compare_plan_name": "Newton 4",
       "usage_sensitive": false,
       "plans": [
         {
           "planKey": "newton4",
-          "displayName": "Newton 4 (current version)",
+          "displayName": "Newton 4",
           "isComparePlan": true,
           "isFree": false,
           "nativeAmount": 249.99,
@@ -937,13 +937,13 @@
       ]
     },
     "pricing_v5En": {
-      "verified_on": "2026-10-02",
-      "compare_plan_name": "Newton 4 (current version)",
+      "verified_on": "2026-12-29",
+      "compare_plan_name": "Newton 4",
       "usage_sensitive": false,
       "plans": [
         {
           "planKey": "newton4",
-          "displayName": "Newton 4 (current version)",
+          "displayName": "Newton 4",
           "isComparePlan": true,
           "isFree": false,
           "nativeAmount": 249.99,
@@ -964,122 +964,42 @@
     },
     "verdict": {
       "keepIf": [
-        "Tu animes dans After Effects et tu as régulièrement besoin d'un mouvement réaliste piloté par la physique, comme des rebonds, collisions ou ressorts."
+        "Les collisions, empilements ou cascades d'objets reviennent dans tes projets After Effects."
       ],
       "avoidIf": [
-        "Tu n'utilises pas After Effects, ou tu n'as besoin de ce type de mouvement qu'occasionnellement et peux l'animer à la main."
+        "Un rebond simple peut être fait avec des images clés natives, ou ton besoin est en 3D."
       ],
-      "threshold": "À 249,99 $ en achat unique (ou 99,99 $ pour la mise à niveau depuis Newton 3), ça devient rentable dès que l'animation pilotée par la physique revient régulièrement dans ton travail de motion design.",
+      "threshold": "Teste 25 images d'une collision réelle, puis compare le temps gagné sur les révisions d'un projet récurrent.",
       "billingTraps": []
     },
     "verdictEn": {
       "keepIf": [
-        "You animate in After Effects and regularly need realistic physics-driven motion like bounces, collisions or springs."
+        "Collisions, stacks or cascades of objects recur in your After Effects projects."
       ],
       "avoidIf": [
-        "You don't use After Effects, or you only need this kind of motion occasionally and can hand-keyframe it."
+        "A simple bounce can use native keyframes, or you need 3D physics."
       ],
-      "threshold": "At 249.99 USD one-time (or 99.99 USD to upgrade from Newton 3), it pays off once physics-driven animation becomes a recurring part of your motion design work.",
+      "threshold": "Test 25 frames of a real collision, then compare the revision time on a recurring project.",
       "billingTraps": []
     },
     "pros": [
-      "Remplace l'animation manuelle par images clés pour les rebonds, collisions et ressorts par une simulation physique.",
-      "Licence à vie, sans abonnement récurrent, avec une mise à niveau à prix réduit pour les propriétaires de Newton 3."
+      "Les collisions entre plusieurs calques se calculent dans la simulation.",
+      "Les mouvements exportés deviennent des images clés After Effects éditables."
     ],
     "prosEn": [
-      "Replaces manual keyframing for bounces, collisions and springs with a physics simulation.",
-      "One-time license with no recurring subscription fee, and a discounted upgrade path for Newton 3 owners."
+      "The simulation calculates collisions between multiple layers.",
+      "Exported motion becomes editable After Effects keyframes."
     ],
     "cons": [
-      "Les exports de l'essai gratuit sont limités à 25 images, trop court pour valider un plan complet avant d'acheter.",
-      "Fonctionne uniquement dans After Effects, sans usage autonome."
+      "Essai limité à 25 images par export, même sans limite de temps.",
+      "Plugin 2D dans After Effects ; ne remplace pas un moteur physique 3D."
     ],
     "consEn": [
-      "The free trial exports are capped at 25 frames, too short to validate a full shot before buying.",
-      "Works only inside After Effects, with no standalone use."
+      "Trial exports are capped at 25 frames, though there is no time limit.",
+      "2D After Effects plugin, not a 3D physics engine."
     ],
     "researchedOn": "2026-09-25",
     "demand": 0
-  },
-  "magic-bullet": {
-    "id": "magic-bullet",
-    "slug": "magic-bullet",
-    "name": "Magic Bullet",
-    "logo": "https://mxwebnuxtprod01.blob.core.windows.net/media/images/Products/Red-Giant/RedGiant_icon.svg",
-    "websiteUrl": "https://www.maxon.net/en/product-detail/red-giant/color/magicbullet-looks",
-    "tagline": {
-      "fr": "Plugin d'étalonnage",
-      "en": "Color grading plugin"
-    },
-    "shortDescription": "Un plugin d'étalonnage et d'émulation film pour monteurs vidéo, inclus dans l'abonnement Red Giant Complete à un prix non publié.",
-    "shortDescriptionEn": "A color grading and film emulation plugin for video editors, bundled inside the Red Giant Complete subscription at an unpublished price.",
-    "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Plans payants affichés à prix promotionnel ; prix hors promotion non publié."
-    },
-    "pricingEn": {
-      "free": "No free plan.",
-      "paid": "Paid plans shown at promotional prices; regular price not published."
-    },
-    "defaultMonthlyPrice": 0,
-    "pricing_v5": {
-      "verified_on": "2026-07-24",
-      "compare_plan_name": "Prix non public",
-      "usage_sensitive": false,
-      "plans": []
-    },
-    "pricing_v5En": {
-      "verified_on": "2026-07-24",
-      "compare_plan_name": "Prix non public",
-      "usage_sensitive": false,
-      "plans": []
-    },
-    "toolTrimRating": {
-      "valeurAjoutee": 3,
-      "simplicite": 3,
-      "utilisation": 4,
-      "puissance": 3,
-      "reversibilite": 2,
-      "lastActivityVerifiedOn": null
-    },
-    "verdict": {
-      "keepIf": [
-        "Tu montes déjà dans un logiciel hôte compatible et veux des préréglages d'étalonnage cinématographique sans changer d'outil."
-      ],
-      "avoidIf": [
-        "Tu veux uniquement l'étalonnage, sans payer pour le reste du bundle Red Giant et ses 100+ outils."
-      ],
-      "threshold": "Le prix de Red Giant Complete n'étant pas publié, compare-le aux outils d'étalonnage intégrés et gratuits de DaVinci Resolve avant de t'engager sur le bundle.",
-      "billingTraps": []
-    },
-    "verdictEn": {
-      "keepIf": [
-        "You already edit in a supported host app and want cinematic color presets without switching tools."
-      ],
-      "avoidIf": [
-        "You want color grading only, without paying for the rest of the 100+ tool Red Giant bundle."
-      ],
-      "threshold": "Since the Red Giant Complete price isn't published, compare it against DaVinci Resolve's built-in, free color grading tools before committing to the bundle.",
-      "billingTraps": []
-    },
-    "pros": [
-      "S'installe directement dans les principaux logiciels hôtes (Premiere Pro, After Effects, DaVinci Resolve, et plus) sans application séparée à apprendre.",
-      "Accès groupé à la boîte à outils Red Giant plus large (100+ outils), pas seulement l'étalonnage, dans le même abonnement."
-    ],
-    "prosEn": [
-      "Installs directly inside major host editors (Premiere Pro, After Effects, DaVinci Resolve, and more) without a separate app to learn.",
-      "Bundled access to the wider 100+ tool Red Giant toolkit, not just color grading, inside the same subscription."
-    ],
-    "cons": [
-      "Ne peut pas être acheté seul ; le prix n'est publié que dans le cadre du bundle Red Giant Complete complet.",
-      "Nécessite un logiciel de montage hôte compatible pour fonctionner ; ce n'est pas une application autonome."
-    ],
-    "consEn": [
-      "Cannot be bought standalone; the price is only published as part of the full Red Giant Complete bundle.",
-      "Requires a supported host video editor to run at all; it isn't a standalone application."
-    ],
-    "researchedOn": "2026-09-25",
-    "demand": 431
   },
   "ae-red-giant": {
     "id": "ae-red-giant",
@@ -1091,29 +1011,29 @@
       "fr": "Suite VFX complète",
       "en": "VFX plugin powerhouse"
     },
-    "shortDescription": "Red Giant est une suite professionnelle complète de plus de 50 plugins VFX et motion design créés par Maxon pour After Effects, Premiere Pro, et autres applications vidéo. Inclut Trapcode (particules, éclats lens, lumières), Universe (transitions, effets), effets de couleur, et toolsets spécialisés. Livré avec mises à jour mensuelles et accès à Maxon Studio (templates).",
-    "shortDescriptionEn": "Red Giant is a professional suite of 50+ VFX and motion design plugins created by Maxon for After Effects, Premiere Pro, and video apps. Includes Trapcode (particles, lens flares, lights), Universe (transitions, effects), color tools, and specialized toolsets. Ships with monthly updates and Maxon Studio (templates).",
+    "shortDescription": "La suite Maxon réunit Trapcode, Universe, Magic Bullet, VFX et Maxon Studio pour le motion design, le montage et la postproduction.",
+    "shortDescriptionEn": "Maxon's suite combines Trapcode, Universe, Magic Bullet, VFX and Maxon Studio for motion design, editing and postproduction.",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 53 $/mois en paiement annuel, plan Red Giant (complet, avec Universe)."
+      "free": "Pas de plan gratuit permanent ; essai Maxon One de 14 jours.",
+      "paid": "Boutique France : 59,90 €/mois équivalent annuel (718,80 €/an), ou 94,80 €/mois en facturation mensuelle. TVA potentielle incluse."
     },
     "pricingEn": {
-      "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $53/mo billed annually, Red Giant (complet, avec Universe) plan."
+      "free": "No permanent free plan; 14-day Maxon One trial.",
+      "paid": "French store: €59.90/month annual equivalent (€718.80/year) or €94.80 billed monthly. Potential VAT included."
     },
-    "defaultMonthlyPrice": 45.51,
+    "defaultMonthlyPrice": 59.9,
     "pricing_v5": {
-      "verified_on": "2026-09-25",
-      "compare_plan_name": "Red Giant (complet, avec Universe)",
+      "verified_on": "2026-12-29",
+      "compare_plan_name": "Red Giant",
       "usage_sensitive": false,
       "plans": [
         {
           "planKey": "red-giant-universe",
-          "displayName": "Red Giant (complet, avec Universe)",
+          "displayName": "Red Giant",
           "isComparePlan": true,
           "isFree": false,
-          "nativeAmount": 53,
-          "nativeCurrency": "USD",
+          "nativeAmount": 59.9,
+          "nativeCurrency": "EUR",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
           "pricingUnit": "seat"
@@ -1121,17 +1041,17 @@
       ]
     },
     "pricing_v5En": {
-      "verified_on": "2026-09-25",
-      "compare_plan_name": "Red Giant (complet, avec Universe)",
+      "verified_on": "2026-12-29",
+      "compare_plan_name": "Red Giant",
       "usage_sensitive": false,
       "plans": [
         {
           "planKey": "red-giant-universe",
-          "displayName": "Red Giant (complet, avec Universe)",
+          "displayName": "Red Giant",
           "isComparePlan": true,
           "isFree": false,
-          "nativeAmount": 53,
-          "nativeCurrency": "USD",
+          "nativeAmount": 59.9,
+          "nativeCurrency": "EUR",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
           "pricingUnit": "seat"
@@ -1148,31 +1068,31 @@
     },
     "verdict": {
       "keepIf": [
-        "Tu travailles déjà quotidiennement dans After Effects ou Premiere Pro et utilises régulièrement des effets d'au moins deux ou trois des quatre suites (particules, transitions, couleur, VFX)."
+        "Plusieurs familles d'effets reviennent régulièrement dans tes projets et sont compatibles avec tes hôtes."
       ],
       "avoidIf": [
-        "Tu n'as besoin que d'un seul type d'effet précis (par ex. juste des transitions, ou juste l'étalonnage) ou tu n'utilises pas déjà une application Adobe hôte compatible."
+        "Tu n'utilises que les transitions ou l'étalonnage, et une solution ciblée ou native suffit."
       ],
-      "threshold": "Si tu utilises moins de deux des quatre suites incluses sur une base régulière, un plugin plus ciblé (par ex. Universe seul, ou un seul outil Trapcode) est généralement plus rentable.",
+      "threshold": "Compare le coût annuel à la marge conservée sur les projets récurrents ; teste les effets précis dans ton logiciel.",
       "billingTraps": [
         {
           "title": "Avant de payer",
-          "text": "La facturation mensuelle à 85 USD/mois coûte près de 60% de plus par mois que le tarif effectif de 53 USD/mois en facturation annuelle ; vérifie si l'annulation en cours de cycle conserve l'accès jusqu'à la fin de la période avant de t'engager."
+          "text": "Le tarif annuel correspond à une année facturée d'avance, pas à un prélèvement mensuel. Vérifie le pays, la TVA et les conditions d'annulation."
         }
       ]
     },
     "verdictEn": {
       "keepIf": [
-        "You already work daily in After Effects or Premiere Pro and regularly use effects from at least two or three of the four suites (particles, transitions, color, VFX)."
+        "You regularly use several effect categories and they are compatible with your host apps."
       ],
       "avoidIf": [
-        "You only need one specific effect type (e.g. just transitions, or just color grading) or don't already use a compatible Adobe host app."
+        "You only need transitions or color grading, and a focused or built-in solution is sufficient."
       ],
-      "threshold": "If you're using fewer than two of the four bundled suites on a regular basis, a narrower plugin (e.g. Universe alone, or a single Trapcode tool) is usually more cost-effective.",
+      "threshold": "Compare annual cost against margin retained on recurring projects; try the exact effects in your host.",
       "billingTraps": [
         {
-          "title": "Before you pay",
-          "text": "Monthly billing at $85/month is nearly 60% more expensive per month than the $53/month effective rate on annual billing; check whether canceling mid-cycle keeps access until the period ends before committing."
+          "title": "Before paying",
+          "text": "Annual pricing means a year billed upfront, not monthly installments. Check region, VAT and cancellation terms."
         }
       ]
     },
@@ -1185,12 +1105,12 @@
       "Deep, native-feeling integration inside After Effects and Premiere Pro's own effects panel."
     ],
     "cons": [
-      "Tarification uniquement par abonnement, sans option de licence perpétuelle, contrairement à certains concurrents.",
-      "Nécessite une application hôte compatible pour fonctionner ; inutilisable en tant que logiciel autonome."
+      "Abonnement récurrent ; coût élevé si une seule famille d'effets suffit.",
+      "Chaque plugin exige un hôte compatible, pas un logiciel autonome."
     ],
     "consEn": [
-      "Subscription-only pricing with no perpetual license option, unlike some competitors.",
-      "Requires a compatible host app to function at all; it is not usable as standalone software."
+      "Recurring subscription; expensive if only one kind of effect is needed.",
+      "Each plugin requires a compatible host, not a standalone app."
     ],
     "researchedOn": "2026-09-25",
     "demand": 2997
@@ -2759,25 +2679,25 @@
       "fr": "Rendu GPU",
       "en": "GPU rendering"
     },
-    "shortDescription": "OctaneRender est un moteur de rendu GPU spectral avec support RTX, en abonnement Studio+ dès 23,95 €/mois, essai de 30 jours, sans plan gratuit.",
-    "shortDescriptionEn": "OctaneRender is a GPU-accelerated spectral renderer with RTX support, sold as one Studio+ subscription from €23.95/month, with a 30-day trial and no free plan.",
+    "shortDescription": "OctaneRender est un moteur de rendu GPU spectral. Studio+ coûte 19,99 €/mois en équivalent annuel ou 23,95 €/mois en facturation mensuelle.",
+    "shortDescriptionEn": "OctaneRender is a spectral GPU renderer. Studio+ costs €19.99/month billed annually or €23.95/month billed monthly.",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 30 jours.",
-      "paid": "Dès 19,99 €/mois en paiement annuel, plan Octane Studio+."
+      "free": "Prime : licence gratuite à renouvellement automatique, un GPU, certains plugins uniquement, sans rendu réseau ni Standalone CUDA.",
+      "paid": "Studio+ : 19,99 €/mois facturés à l’année, ou 23,95 €/mois facturés au mois."
     },
     "pricingEn": {
-      "free": "No permanent free plan, 30-day trial.",
-      "paid": "From €19.99/mo billed annually, Octane Studio+ plan."
+      "free": "Prime: free auto-renewing licence, one GPU, limited plug-ins, no network rendering or CUDA Standalone.",
+      "paid": "Studio+: €19.99/month billed annually, or €23.95/month billed monthly."
     },
     "defaultMonthlyPrice": 19.99,
     "pricing_v5": {
-      "verified_on": "2026-10-02",
-      "compare_plan_name": "Octane Studio+",
+      "verified_on": "2026-12-29",
+      "compare_plan_name": "Octane Studio+ (annuel)",
       "usage_sensitive": false,
       "plans": [
         {
           "planKey": "studio-plus",
-          "displayName": "Octane Studio+",
+          "displayName": "Octane Studio+ (annual)",
           "isComparePlan": true,
           "isFree": false,
           "nativeAmount": 19.99,
@@ -2785,23 +2705,45 @@
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
           "pricingUnit": "account"
+        },
+        {
+          "planKey": "prime",
+          "displayName": "OctaneRender Prime",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
+          "pricingUnit": "account"
         }
       ]
     },
     "pricing_v5En": {
-      "verified_on": "2026-10-02",
-      "compare_plan_name": "Octane Studio+",
+      "verified_on": "2026-12-29",
+      "compare_plan_name": "Octane Studio+ (annual)",
       "usage_sensitive": false,
       "plans": [
         {
           "planKey": "studio-plus",
-          "displayName": "Octane Studio+",
+          "displayName": "Octane Studio+ (annual)",
           "isComparePlan": true,
           "isFree": false,
           "nativeAmount": 19.99,
           "nativeCurrency": "EUR",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
+          "pricingUnit": "account"
+        },
+        {
+          "planKey": "prime",
+          "displayName": "OctaneRender Prime",
+          "isComparePlan": false,
+          "isFree": true,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
           "pricingUnit": "account"
         }
       ]
@@ -2816,39 +2758,39 @@
     },
     "verdict": {
       "keepIf": [
-        "Tu rends déjà sur des GPU NVIDIA et tu veux un seul abonnement couvrant le rendu spectral, le débruitage par IA et le rendu réseau illimité."
+        "Tu disposes d’un GPU compatible et veux du rendu spectral avec débruitage IA et jusqu’à dix nœuds de rendu réseau natif par défaut."
       ],
       "avoidIf": [
-        "Tu rends principalement sur du matériel non NVIDIA, car les gains d'accélération RTX ne s'appliqueront pas."
+        "Ton poste ne répond pas aux exigences matérielles d’Octane ou tu recherches une licence perpétuelle."
       ],
-      "threshold": "Rentable dès que les 23,95 €/mois (ou 19,99 €/mois en facturation annuelle) remplacent une licence de rendu par nœud pour un studio avec 10 nœuds de rendu ou plus.",
+      "threshold": "Pour plusieurs machines, compare les nœuds natifs inclus au coût de tes autres licences. Pour un gestionnaire de ferme tiers, compte une licence Studio+ par nœud.",
       "billingTraps": []
     },
     "verdictEn": {
       "keepIf": [
-        "You already render on NVIDIA GPUs and want one subscription covering spectral rendering, AI denoising and unlimited network rendering."
+        "You have a compatible GPU and want spectral rendering with AI denoising and up to ten native network render nodes by default."
       ],
       "avoidIf": [
-        "You render mainly on non-NVIDIA hardware, since the RTX-accelerated speedups will not apply."
+        "Your workstation does not meet Octane’s hardware requirements or you need a perpetual licence."
       ],
-      "threshold": "Worth it once the €23.95/month (or €19.99/month billed annually) replaces a per-node rendering license for a studio with 10 or more render nodes.",
+      "threshold": "Compare included native nodes with your other licences. For a third-party render manager, budget one Studio+ licence per node.",
       "billingTraps": []
     },
     "pros": [
-      "L'accélération RTX offre un gain mesuré de 2 à 5x sur les GPU NVIDIA, plutôt qu'une promesse de performance vague.",
-      "Un seul abonnement Studio+ inclut le rendu réseau illimité sur 10+ nœuds, au lieu d'une licence par nœud."
+      "Accélération GPU avec RTX sur les cartes NVIDIA compatibles ; Octane X sur Apple Silicon.",
+      "Studio+ inclut dix nœuds de rendu réseau natif par défaut, sans limite de GPU par machine ; au-delà, contacter OTOY."
     ],
     "prosEn": [
-      "RTX acceleration gives a measured 2-5x speedup on NVIDIA GPUs instead of a vague performance claim.",
-      "One Studio+ subscription includes unlimited network rendering across 10+ nodes instead of per-node licensing."
+      "GPU acceleration with RTX on supported NVIDIA cards; Octane X on Apple Silicon.",
+      "Studio+ includes ten native network render nodes by default, with no GPU limit per machine; contact OTOY for more."
     ],
     "cons": [
-      "Les gains de vitesse RTX dépendent de posséder des GPU NVIDIA ; le moteur est moins avantageux sur un autre matériel.",
-      "Les pages marketing ne détaillent pas les applications hôtes prises en charge (3ds Max, Cinema 4D, Blender), donc la compatibilité des plugins doit être vérifiée séparément."
+      "Sous Windows et Linux, le rendu exige une carte NVIDIA compatible CUDA ; Octane X a ses propres exigences matérielles.",
+      "Deadline et Team Render nécessitent une licence Studio+ par nœud. Vérifie la compatibilité avec la version de ton logiciel 3D."
     ],
     "consEn": [
-      "RTX speed gains depend on owning NVIDIA GPUs; the renderer is less advantageous on other hardware.",
-      "The marketing pages do not detail which host applications (3ds Max, Cinema 4D, Blender) are supported, so plugin compatibility needs checking separately."
+      "On Windows and Linux, rendering requires a compatible NVIDIA CUDA card; Octane X has separate hardware requirements.",
+      "Deadline and Team Render require a Studio+ licence per node. Check compatibility with your 3D software version."
     ],
     "researchedOn": "2026-09-25",
     "demand": 177
@@ -2923,9 +2865,9 @@
         "Tu utilises déjà Houdini, Maya, 3ds Max ou Blender et as besoin d'un rendu GPU rapide sans passer à Cinema 4D."
       ],
       "avoidIf": [
-        "Tu as déjà un abonnement Cinema 4D ou Maxon One, puisque Redshift est déjà inclus sans coût supplémentaire."
+        "Tu as déjà Cinema 4D ou Maxon One et ne rends que sur ton poste principal : un abonnement Redshift séparé n’est pas nécessaire."
       ],
-      "threshold": "Prévois environ 49 $/mois en autonome (environ 24 $/mois sur un plan annuel selon un revendeur) avant de l'acheter hors d'un pack Maxon.",
+      "threshold": "Pour étendre une ferme GPU, compte une licence par machine de rendu supplémentaire, et non une licence par carte graphique.",
       "billingTraps": []
     },
     "verdictEn": {
@@ -2933,26 +2875,26 @@
         "You already use Houdini, Maya, 3ds Max or Blender and need fast GPU rendering without switching to Cinema 4D."
       ],
       "avoidIf": [
-        "You already have a Cinema 4D or Maxon One subscription, since Redshift is already included at no extra cost."
+        "You already subscribe to Cinema 4D or Maxon One and render only on your primary workstation: no separate Redshift subscription is needed."
       ],
-      "threshold": "Budget around $49/month standalone (about $24/month on an annual plan per a reseller listing) before buying it outside a Maxon bundle.",
+      "threshold": "To extend a GPU render farm, budget for one licence per additional render machine, not per graphics card.",
       "billingTraps": []
     },
     "pros": [
       "Se connecte à la plupart des grandes applications 3D (Houdini, Maya, 3ds Max, Blender), donc un studio n'a pas besoin de changer de logiciel principal pour obtenir le rendu GPU.",
-      "Déjà inclus gratuitement avec Cinema 4D et Maxon One, donc les clients Maxon existants l'obtiennent sans abonnement supplémentaire."
+      "Redshift GPU est inclus avec Cinema 4D et Maxon One sur le poste licencié."
     ],
     "prosEn": [
       "Plugs into most major 3D applications (Houdini, Maya, 3ds Max, Blender), so a studio does not need to switch its main software to get GPU rendering.",
-      "Already included free with Cinema 4D and Maxon One, so existing Maxon customers get it without an extra subscription."
+      "Redshift GPU is included with Cinema 4D and Maxon One on the licensed workstation."
     ],
     "cons": [
       "Aucun palier gratuit pour une utilisation autonome, contrairement à certaines alternatives open source.",
-      "Seul, il ne sert à rien sans une application 3D hôte compatible et un GPU, donc il s'ajoute à une facture logicielle existante plutôt que d'en remplacer une."
+      "Nécessite un hôte 3D compatible ; peut utiliser le CPU ou un GPU compatible. Les nœuds de rendu GPU supplémentaires nécessitent leur propre licence."
     ],
     "consEn": [
       "No free tier at all for standalone use, unlike some open-source alternatives.",
-      "On its own it does nothing without a compatible host 3D application and a GPU, so it adds to an existing software bill rather than replacing one."
+      "Requires a compatible 3D host; can render using the CPU or a supported GPU. Additional GPU render nodes need their own licence."
     ],
     "researchedOn": "2026-09-25",
     "demand": 96
@@ -6258,31 +6200,31 @@
     "websiteUrl": "https://nomadsculpt.com",
     "tagline": {
       "fr": "Sculpture numérique 3D",
-      "en": "Mobile 3D sculpting"
+      "en": "3D sculpting and painting"
     },
-    "shortDescription": "Nomad Sculpt est une appli de sculpture et peinture 3D avec sculpture multirésolution, tessellation dynamique et matériaux PBR, vendue à l'achat unique par plateforme.",
-    "shortDescriptionEn": "Nomad Sculpt is a 3D sculpting and painting app with multires sculpting, dynamic tessellation and PBR materials, sold as a one-time purchase per platform.",
+    "shortDescription": "Sculpture et peinture 3D sur iPad, iPhone, Android, Windows et macOS, avec achat séparé par plateforme.",
+    "shortDescriptionEn": "3D sculpting and painting for iPad, iPhone, Android, Windows and macOS, purchased separately by platform.",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 15 $ (licence à vie), plan Mobile license (iPad/iPhone/Android, per platform)."
+      "free": "Pas de plan gratuit complet ; démo ordinateur avec outils d’édition limités.",
+      "paid": "iPhone/iPad : 22,99 € sur l’App Store France, achat unique. Ordinateur : environ 35 $ US pour deux postes. Android : montant à vérifier dans la boutique ; chaque plateforme est achetée séparément."
     },
     "pricingEn": {
-      "free": "No free plan.",
-      "paid": "From $15 (lifetime license), Mobile license (iPad/iPhone/Android, per platform) plan."
+      "free": "No full free plan; desktop demo with limited editing tools.",
+      "paid": "iPhone/iPad: $19.99 on the US App Store, one-time purchase. Desktop: about US$35 for two computers. Android: check your store for pricing; each platform is purchased separately."
     },
     "defaultMonthlyPrice": 0,
     "pricing_v5": {
-      "verified_on": "2026-09-25",
-      "compare_plan_name": "Mobile license (iPad/iPhone/Android, per platform)",
+      "verified_on": "2026-12-29",
+      "compare_plan_name": "iPhone / iPad (App Store)",
       "usage_sensitive": false,
       "plans": [
         {
           "planKey": "mobile",
-          "displayName": "Mobile license (iPad/iPhone/Android, per platform)",
+          "displayName": "iPhone / iPad (App Store)",
           "isComparePlan": true,
           "isFree": false,
-          "nativeAmount": 15,
-          "nativeCurrency": "USD",
+          "nativeAmount": 22.99,
+          "nativeCurrency": "EUR",
           "billingPeriod": null,
           "billingCommitment": null,
           "pricingUnit": "one_time"
@@ -6290,16 +6232,16 @@
       ]
     },
     "pricing_v5En": {
-      "verified_on": "2026-09-25",
-      "compare_plan_name": "Mobile license (iPad/iPhone/Android, per platform)",
+      "verified_on": "2026-12-29",
+      "compare_plan_name": "iPhone / iPad (App Store)",
       "usage_sensitive": false,
       "plans": [
         {
           "planKey": "mobile",
-          "displayName": "Mobile license (iPad/iPhone/Android, per platform)",
+          "displayName": "iPhone / iPad (App Store)",
           "isComparePlan": true,
           "isFree": false,
-          "nativeAmount": 15,
+          "nativeAmount": 19.99,
           "nativeCurrency": "USD",
           "billingPeriod": null,
           "billingCommitment": null,
@@ -6317,43 +6259,43 @@
     },
     "verdict": {
       "keepIf": [
-        "Tu sculptes en 3D sur iPad ou tablette Android au stylet.",
-        "Tu veux un outil pro sans abonnement."
+        "Tu veux sculpter au stylet ou au bureau sans abonnement.",
+        "Tu privilégies les formes et matières au rigging ou à la CAO paramétrique."
       ],
       "avoidIf": [
-        "Tu travailles uniquement sur desktop avec un pipeline lourd.",
-        "Tu as besoin de CAO paramétrique plutôt que de sculpture."
+        "Tu dois animer et rigger des personnages dans le même logiciel.",
+        "Tu as besoin d’un modèle paramétrique aux cotes précises."
       ],
-      "threshold": "Nomad Sculpt est idéal pour la sculpture 3D mobile ; pour un pipeline studio desktop complet, un logiciel de bureau reste préférable.",
+      "threshold": "Nomad est un atelier de sculpture ; utilise Blender ou ton logiciel 3D de production pour animation et rigging.",
       "billingTraps": []
     },
     "verdictEn": {
       "keepIf": [
-        "You sculpt in 3D on an iPad or Android tablet with a stylus.",
-        "You want a pro tool with no subscription."
+        "You want to sculpt with a stylus or at a desk without a subscription.",
+        "You prioritise shapes and materials over rigging or parametric CAD."
       ],
       "avoidIf": [
-        "You work only on desktop with a heavy pipeline.",
-        "You need parametric CAD rather than sculpting."
+        "You need to animate and rig characters in the same software.",
+        "You need a dimension-constrained parametric model."
       ],
-      "threshold": "Nomad Sculpt is ideal for mobile 3D sculpting; for a full desktop studio pipeline, a desktop app is still better.",
+      "threshold": "Nomad is a sculpting workspace; use Blender or your production 3D package for animation and rigging.",
       "billingTraps": []
     },
     "pros": [
-      "Achat unique, sans abonnement.",
-      "Très abordable pour un outil pro."
+      "Achat unique plutôt qu’un abonnement.",
+      "Calques de sculpture et peinture, multirésolution et matériaux PBR."
     ],
     "prosEn": [
-      "One-time purchase, no subscription.",
-      "Very affordable for a pro tool."
+      "One-time purchase rather than a subscription.",
+      "Sculpting and painting layers, multiresolution and PBR materials."
     ],
     "cons": [
-      "Limité aux appareils mobiles compatibles.",
-      "Moins puissant qu'un logiciel desktop haut de gamme."
+      "Nouvel achat en changeant de boutique ou de plateforme.",
+      "Sur iPhone/iPad, Quad Remesher est un achat intégré distinct."
     ],
     "consEn": [
-      "Limited to compatible mobile devices.",
-      "Less powerful than high-end desktop software."
+      "A new purchase when switching store or platform.",
+      "On iPhone/iPad, Quad Remesher is a separate in-app purchase."
     ],
     "researchedOn": "2026-09-25",
     "demand": 342
@@ -8016,7 +7958,16 @@
         "Tu supposes que SMS, CRM avancé et contacts illimités sont inclus au prix d’entrée."
       ],
       "threshold": "Commence gratuitement pour valider le flux. Passe à Starter pour dépasser le plafond quotidien, ou à Standard pour les tests A/B et l’automatisation élargie.",
-      "billingTraps": []
+      "billingTraps": [
+        {
+          "title": "5 000 emails suffisent-ils pour 1 200 contacts ?",
+          "text": "Quatre newsletters vers 1 200 abonnés représentent 4 800 emails, mais le premier palier Starter ou Standard, à 5 000 emails mensuels, ne permet de stocker que 500 contacts. Pour conserver les 1 200 abonnés, regarde le palier de 10 000 emails et 1 500 contacts. Si tu dépasses ensuite 1 500 contacts, Brevo indique un passage automatique au palier suivant."
+        },
+        {
+          "title": "Une newsletter urgente sur le gratuit ?",
+          "text": "Avec 1 000 destinataires et le quota de 300 emails par jour, les 300 premiers emails partent le premier jour et il faut relancer l’envoi vers les contacts restants les jours suivants. Compte quatre jours au minimum si tout le quota sert à cette campagne."
+        }
+      ]
     },
     "verdictEn": {
       "keepIf": [
@@ -8028,7 +7979,16 @@
         "You expect SMS, advanced CRM and unlimited contacts at the entry price."
       ],
       "threshold": "Start free to validate the workflow. Choose Starter to remove the daily send cap, or Standard for A/B testing and expanded automation.",
-      "billingTraps": []
+      "billingTraps": [
+        {
+          "title": "Are 5,000 emails enough for 1,200 contacts?",
+          "text": "Four newsletters to 1,200 subscribers require 4,800 emails, but the first Starter or Standard tier with 5,000 monthly sends only stores 500 contacts. To keep all 1,200, look at the 10,000-send tier with storage for 1,500 contacts. If you subsequently exceed 1,500 contacts, Brevo says it automatically moves you to the next tier."
+        },
+        {
+          "title": "Need a time-sensitive newsletter on Free?",
+          "text": "With 1,000 recipients and the 300-email daily quota, the first 300 emails go out on day one and you need to resend the campaign to remaining contacts on subsequent days. Allow at least four days if the whole quota is used for this campaign."
+        }
+      ]
     },
     "pros": [
       "Forfait gratuit permanent sans carte bancaire.",

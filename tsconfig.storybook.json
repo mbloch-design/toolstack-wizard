@@ -1,5 +1,5 @@
 {
   "extends": "./tsconfig.app.json",
-  "include": ["src/ds/**/*.stories.ts", "src/ds/**/*.stories.tsx"],
+  "include": ["src/vite-env.d.ts", "src/ds/**/*.stories.ts", "src/ds/**/*.stories.tsx"],
   "exclude": []
 }

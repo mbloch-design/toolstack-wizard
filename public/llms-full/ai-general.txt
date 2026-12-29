@@ -1,6 +1,6 @@
 # ToolTrim tool catalogue — ai-general
 # Generated from src/data/tools_index.json
-# Family: ai-general (76 of 1282 canonical tools)
+# Family: ai-general (76 of 1286 canonical tools)
 # Complete catalogue: https://tooltrim.com/llms-full.txt
 # Record schema and citation rules: https://tooltrim.com/llms.txt
 # Prices can change; verify current vendor pricing before citation. Missing means unknown, not free.
@@ -2949,7 +2949,7 @@
     "category": "ai-general",
     "pricing": {
       "free": "Modèles gratuits avec limites variables ; chat intégré sans inscription pour certains modèles.",
-      "paid": "Lite 10 $/mois pour 15 $ de crédit ; Starter 20/40 $, Pro 50/100 $, Scale 100/200 $, Max 200/400 $. Recharge : 1 $ de crédit affiché pour 1,50 $ de paiement dans le sélecteur observé."
+      "paid": "Lite 10 $/mois pour 15 $ de crédit ; Starter 20 $ pour 40 $ de crédit, Pro 50 $ pour 100 $, Scale 100 $ pour 200 $, Max 200 $ pour 400 $. Recharge à l’usage : le sélecteur Creem affichait 1 $ de crédit pour 1,50 $ de paiement ; frais et taxes à vérifier selon le mode de paiement."
     },
     "description_fr": "Accéder à plusieurs modèles d’IA avec une API compatible OpenAI.",
     "description_en": "Use models from different providers through an OpenAI-compatible API.",
