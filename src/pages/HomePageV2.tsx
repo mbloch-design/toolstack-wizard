@@ -88,15 +88,22 @@ function withHomeAssets<T extends { id: string; name: string; slug?: string; ogI
 }
 
 /* ── Generic section header ── */
-function SectionHead({ label, to, linkLabel }: { label: string; to: string; linkLabel: string }) {
+function SectionHead({ label, to, linkLabel, secondaryLink }: { label: string; to: string; linkLabel: string; secondaryLink?: { to: string; label: string } }) {
   return (
     <div className="v2-section-head">
       <div className="v2-section-heading-copy">
         <h2 className="v2-section-title">{label}</h2>
       </div>
-      <Link to={to} className="tt-section-action v2-section-link">
+      {secondaryLink ? <div className="v2-section-actions">
+        <Link to={secondaryLink.to} className="tt-section-action v2-section-link">
+          {secondaryLink.label} <ArrowRight aria-hidden />
+        </Link>
+        <Link to={to} className="tt-section-action v2-section-link">
+          {linkLabel} <ArrowRight aria-hidden />
+        </Link>
+      </div> : <Link to={to} className="tt-section-action v2-section-link">
         {linkLabel} <ArrowRight aria-hidden />
-      </Link>
+      </Link>}
     </div>
   );
 }
@@ -258,6 +265,7 @@ export default function HomePageV2() {
               label={t("Explorer par besoin", "Explore by need")}
               to={`${prefix}/tools`}
               linkLabel={t("Tous les outils", "All tools")}
+              secondaryLink={{ to: `${prefix}/explorer`, label: t("Associer des outils", "Find related tools") }}
             />
             <div className="v2-shelf-grid">
               {NEED_UNIVERSES.map((universe) => {

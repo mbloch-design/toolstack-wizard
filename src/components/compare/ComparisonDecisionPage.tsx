@@ -85,6 +85,10 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
         <h1 className="cp-vs-title">{toolA.name} <span>vs</span> {toolB.name}</h1>
         {hasGetResponseOffer && <p className="td-stack-note">{affiliateDisclosureText(lang, 'getresponse')}</p>}
         <p className="cp-guide-intro">{reviewed?.intro || pick(content.framing, content.framingEn)}</p>
+        <nav className="cp-guide-shortcuts" aria-label={t('Accès rapide au comparatif', 'Quick comparison navigation')}>
+          <a href="#decision" className="tt-section-action">{t('Notre avis', 'Our verdict')} <ArrowRight aria-hidden /></a>
+          <a href="#cout" className="tt-section-action">{t('Tarifs', 'Pricing')} <ArrowRight aria-hidden /></a>
+        </nav>
         {/* The duel, App Store style: two app cards face to face, each with
             its icon, pitch, price and ToolTrim score, one link per card. */}
         <div className="cp-vs-duel">
@@ -118,7 +122,7 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
           Two compact cards, the reason in one or two sentences, at most two
           watch-outs. The screenshots that used to sit here pushed it below
           the fold. */}
-      <section id="decision" className="cp-guide-section cp-glance" aria-labelledby="cp-decision-title">
+      <section id="decision" tabIndex={-1} className="cp-guide-section cp-glance" aria-labelledby="cp-decision-title">
         <h2 id="cp-decision-title">{t('Notre avis', 'Our verdict')}</h2>
         {(() => {
           // Generated pages build the lead from the same reasons as the cards
@@ -169,7 +173,7 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
         <img src={visual.src} alt={t(`Aperçu officiel du produit ${visual.name}`, `Official ${visual.name} product preview`)} loading="lazy" />
         <figcaption>{t('Visuel fourni par', 'Visual supplied by')} {visual.name}.</figcaption>
       </figure>}
-      <section id="cout" className="cp-guide-section" aria-labelledby="cp-pricing-title">
+      <section id="cout" tabIndex={-1} className="cp-guide-section" aria-labelledby="cp-pricing-title">
 
         <h2 id="cp-pricing-title">{t('Tarifs', 'Pricing')}</h2>
 

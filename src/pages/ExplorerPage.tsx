@@ -597,6 +597,32 @@ export default function ExplorerPage() {
     });
   }
 
+  // The unseeded landing is an entry point, not a missing tool. Keep the
+  // existing error for an invalid explicit source and the empty-stack state.
+  if (!source && !routeSlug && !searchParams.has("type") && !searchParams.has("source")) {
+    const examples = ["notion", "figma", "canva"].flatMap((slug) => {
+      const tool = toolBySlug.get(slug);
+      return tool ? [tool] : [];
+    });
+    return (
+      <section className="ex-page ex-page--empty ex-entry" aria-labelledby="ex-entry-title">
+        <Compass size={28} aria-hidden />
+        <h1 id="ex-entry-title">{t("Partez d’un outil que vous utilisez.", "Start with a tool you use.")}</h1>
+        <p>{t("Trouvez les outils qui le complètent ou qui peuvent le remplacer.", "Find tools that complement it or could replace it.")}</p>
+        {examples.length > 0 && <nav aria-label={t("Exemples pour commencer", "Examples to get started")}>
+          <ul className="ex-entry-links">
+            {examples.map((tool) => <li key={tool.id}>
+              <Link to={getExplorerHref(prefix, { type: "outil", slug: getExplorationToolKey(tool) })}>
+                {t(`Autour de ${tool.name}`, `Around ${tool.name}`)}
+              </Link>
+            </li>)}
+          </ul>
+        </nav>}
+        <Link to={`${prefix}/tools`}>{t("Choisir un outil dans le catalogue", "Choose a tool from the catalogue")}</Link>
+      </section>
+    );
+  }
+
   if (!source || sourceTools.length === 0) {
     return (
       <main className="ex-page ex-page--empty">

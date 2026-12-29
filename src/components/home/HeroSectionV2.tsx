@@ -87,7 +87,7 @@ const HeroSectionV2 = () => {
                 <ArrowRight className="hv2-cta-arrow" aria-hidden />
               </Link>
               <Link to={`${prefix}/tools`} className="hv2-cta-secondary">
-                <span>{t("Explorer les outils", "Explore tools")}</span>
+                <span>{t("Voir le catalogue", "Browse the catalogue")}</span>
                 <ArrowRight className="hv2-cta-arrow" aria-hidden />
               </Link>
             </div>
