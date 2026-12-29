@@ -43,7 +43,7 @@ for (const lang of ["fr", "en"]) for (const width of [390, 1440]) {
     await expect(map.locator("[data-tool-id] [data-amount]")).toHaveCount(8);
     // The same attested fallback as the tool page powers the free-tier
     // question and the monthly budget after declaring a payment.
-    for (const name of ["Claude", "Perplexity"]) await expect(map.getByRole("button", { name: new RegExp(`^${name}, `) })).toContainText("Freemium");
+    for (const name of ["Claude", "Perplexity"]) await expect(map.getByRole("button", { name: new RegExp(`^${name}, `) })).toContainText(lang === "fr" ? "Prix à préciser" : "Price to confirm");
     const deck = page.locator("[data-card=decision]");
     const top = deck.locator("h3");
     await expect(top).toBeVisible();
@@ -54,7 +54,7 @@ for (const lang of ["fr", "en"]) for (const width of [390, 1440]) {
       await answerPlan(deck, paid, lang as "fr" | "en");
       await expect(top).not.toHaveText(title);
     }
-    for (const name of ["Claude", "Perplexity"]) await expect(map.getByRole("button", { name: new RegExp(`^${name}, `) }).locator("[data-amount]")).toHaveText(lang === "fr" ? "17 €/mois" : "$20/mo");
+    for (const name of ["Claude", "Perplexity"]) await expect(map.getByRole("button", { name: new RegExp(`^${name}, `) }).locator("[data-amount]")).toHaveText(lang === "fr" ? /^17,17\s€\/mois$/ : "$20/mo");
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     fs.mkdirSync("/private/tmp/tooltrim-stack-budget", { recursive: true });
     await map.screenshot({ path: `/private/tmp/tooltrim-stack-budget/${lang}-${width}.png` });
@@ -65,6 +65,6 @@ for (const lang of ["fr", "en"]) for (const width of [390, 1440]) {
     await expect(page.locator("[data-drawer]")).toBeVisible();
     await page.keyboard.press("Escape");
     await page.reload({ waitUntil: "domcontentloaded" });
-    for (const name of ["Claude", "Perplexity"]) await expect(map.getByRole("button", { name: new RegExp(`^${name}, `) }).locator("[data-amount]")).toHaveText(lang === "fr" ? "17 €/mois" : "$20/mo");
+    for (const name of ["Claude", "Perplexity"]) await expect(map.getByRole("button", { name: new RegExp(`^${name}, `) }).locator("[data-amount]")).toHaveText(lang === "fr" ? /^17,17\s€\/mois$/ : "$20/mo");
   });
 }
