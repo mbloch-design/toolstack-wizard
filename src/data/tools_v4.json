@@ -93867,15 +93867,16 @@
     "websiteUrl": "https://www.google.com/earth/studio/",
     "logo": "",
     "category": "creation",
-    "longDescription": "Google Earth Studio est un outil d'animation gratuit dans le navigateur qui applique des techniques d'images clés, proches des logiciels de motion design classiques, à l'imagerie satellite et 3D de Google Earth. Il propose des modèles pour les mouvements courants (orbites, trajets point à point), avec des réglages pour le soleil, le champ de vision de la caméra et les étiquettes de carte.\n\nL'outil est entièrement gratuit mais demande Chrome sur ordinateur et un compte Google, l'accès n'étant accordé qu'après une demande. Les données de caméra s'exportent vers Adobe After Effects pour la suite du montage, ce qui en fait un outil pour les motion designers qui ont besoin de survols de carte ou de globe sans terrain 3D.",
+    "longDescription": "Google Earth Studio transforme les images satellite et 3D de Google Earth en plans animés. Tu peux programmer une orbite, un zoom ou un trajet en images clés et exporter des données de caméra vers After Effects pour ajouter des annotations. L'accès gratuit nécessite un compte Google, une demande et Chrome sur ordinateur.\n\nLa question décisive est le droit d'utilisation des images. Google autorise notamment certains usages documentaires, éducatifs et de divertissement, même monétisés sous conditions, mais exclut les films promotionnels et les publicités. L'attribution visible à Google et aux fournisseurs d'images est obligatoire pendant toute la séquence. Consulte les règles officielles avant de promettre un survol à un client.\n\nPour une carte interactive de marque, Mapbox permet de personnaliser le style et d'intégrer un globe dans une application ; pour un film avec une caméra et un rendu maîtrisés, Blender permet de construire le plan à partir de données et de textures autorisées. Ce ne sont pas des remplaçants directs du globe déjà prêt à l'emploi.",
     "verdict": {
       "keepIf": [
-        "Tu as besoin d'un survol de carte ou satellite pour une vidéo et tu travailles déjà avec Adobe After Effects."
+        "Tu veux un survol réaliste pour un usage autorisé par Google, avec attribution visible."
       ],
       "avoidIf": [
-        "Tu dois travailler hors de Chrome sur ordinateur, ou tu veux un accès immédiat sans étape de demande."
+        "Tu dois travailler hors de Chrome sur ordinateur, ou tu veux un accès immédiat sans étape de demande.",
+        "Le brief est publicitaire ou promotionnel, ou impose de retirer les crédits."
       ],
-      "threshold": "Aucun seuil de coût : l'outil est entièrement gratuit, le seul investissement est le temps de demander l'accès et d'apprendre le flux par images clés."
+      "threshold": "Gratuit ne veut pas dire libre de droits : vérifier le brief, la diffusion et les crédits avant de démarrer."
     },
     "pros": [
       "Entièrement gratuit, sans aucune offre payante.",
@@ -93883,11 +93884,12 @@
     ],
     "cons": [
       "Fonctionne uniquement sur Chrome ordinateur, sans application native ni support mobile.",
-      "L'accès demande une requête et une approbation avant utilisation, pas d'accès immédiat en libre-service."
+      "L'accès demande une requête et une approbation avant utilisation, pas d'accès immédiat en libre-service.",
+      "Films promotionnels et publicités exclus par les règles de Google ; attribution à conserver à l'écran."
     ],
     "useCases": [
-      "Intro vidéo : animer une orbite satellite ou un trajet de vol vers une ville ou un monument pour ouvrir une vidéo ou un générique.",
-      "Post-production : exporter les mouvements de caméra vers Adobe After Effects pour ajouter des graphismes ou des images par-dessus l'imagerie Earth."
+      "Introduire un documentaire géographique par un survol satellite, avec les mentions requises.",
+      "Exporter la caméra vers After Effects pour ajouter titres et repères à un plan éducatif autorisé."
     ],
     "covers": [
       "animation",
@@ -93932,8 +93934,8 @@
     "prescription_context_questions": [],
     "substitution_cluster_v2": "motion-compositing",
     "ogImageUrl": "https://www.google.com/earth/studio/assets/static/images/social.jpg",
-    "description": "Animation de cartes et vues satellite pour vidéos et cartographie narrative.",
-    "longDescriptionEn": "Google Earth Studio is a free, browser-based animation tool that applies keyframe techniques, familiar from standard motion design software, to Google Earth's satellite and 3D imagery. It includes templates for common moves like orbits and point-to-point flights, plus controls for sun position, camera field of view and map labels.\n\nThe tool is entirely free but requires desktop Chrome and a Google account, with access granted only after requesting it. Camera data exports to Adobe After Effects for further compositing, which makes it a fit for motion designers who need map or globe flythroughs without building 3D terrain from scratch.",
+    "description": "Google Earth Studio transforme les images satellite et 3D de Google Earth en plans animés. Tu peux programmer une orbite, un zoom ou un trajet en images clés et exporter des données de caméra vers After Effects pour ajouter des annotations. L'accès gratuit nécessite un compte Google, une demande et Chrome sur ordinateur.\n\nLa question décisive est le droit d'utilisation des images. Google autorise notamment certains usages documentaires, éducatifs et de divertissement, même monétisés sous conditions, mais exclut les films promotionnels et les publicités. L'attribution visible à Google et aux fournisseurs d'images est obligatoire pendant toute la séquence. Consulte les règles officielles avant de promettre un survol à un client.\n\nPour une carte interactive de marque, Mapbox permet de personnaliser le style et d'intégrer un globe dans une application ; pour un film avec une caméra et un rendu maîtrisés, Blender permet de construire le plan à partir de données et de textures autorisées. Ce ne sont pas des remplaçants directs du globe déjà prêt à l'emploi.",
+    "longDescriptionEn": "Google Earth Studio turns Google Earth's satellite and 3D imagery into animated shots. Keyframe an orbit, zoom or flight, then export camera data to After Effects to add graphics. Free access requires a Google account, an access request and desktop Chrome.\n\nImage rights are the deciding factor. Google permits certain documentary, educational and entertainment uses, including some monetized work subject to its rules, but excludes promotional films and advertising. On-screen attribution to Google and imagery providers is mandatory throughout the shot. Check the official guidelines before promising a flythrough to a client.\n\nFor a branded interactive map, Mapbox offers custom styles and a globe that you can embed in an application; for a film where you need control over camera and rendering, Blender lets you build a shot from properly licensed data and textures. Neither is a direct replacement for a ready-made photographic globe.",
     "pricingEn": {
       "free": "Free plan: Full tool free; requires Chrome desktop and a Google account, access granted after signup request.",
       "paid": "No paid plan required."
@@ -93944,12 +93946,16 @@
       "compare_plan_kind": "free",
       "price_reliability": "high",
       "verification_status": "official_explicit",
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-29",
       "official_source_url": "https://www.google.com/earth/studio/",
       "source_domain": "google.com",
       "usage_sensitive": false,
-      "cautions": [],
-      "cautionsEn": [],
+      "cautions": [
+        "Le prix de l'outil n'inclut aucun droit d'usage publicitaire des images. Attribution obligatoire."
+      ],
+      "cautionsEn": [
+        "Free access does not grant advertising rights to the imagery. Attribution required."
+      ],
       "plans": [
         {
           "planKey": "free",
@@ -93968,8 +93974,8 @@
           "billingCommitment": "monthly",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
       ]
     },
@@ -93978,16 +93984,16 @@
       "idealForEn": "Motion designers and video editors who need map or globe flythroughs without 3D terrain modeling.",
       "presentationTitleEn": "Google Earth Studio: free map flythroughs",
       "presentationTitleFr": "Google Earth Studio : survols de cartes gratuits",
-      "presentationMetaDescriptionEn": "Google Earth Studio turns Google Earth's satellite and 3D imagery into keyframed camera animations for video, free, with export to After Effects.",
-      "presentationMetaDescriptionFr": "Google Earth Studio transforme les images satellite et 3D de Google Earth en animations de caméra pour la vidéo, gratuitement, avec export After Effects.",
+      "presentationMetaDescriptionEn": "Animate satellite flythroughs free and export camera data to After Effects. Request access and check Google's imagery usage rules.",
+      "presentationMetaDescriptionFr": "Anime gratuitement des survols et exporte la caméra vers After Effects. Accès sur demande et imagerie soumise aux règles d'usage Google.",
       "prixTitleEn": "Is Google Earth Studio free? Yes",
       "prixTitleFr": "Google Earth Studio est-il gratuit ? Oui",
-      "prixMetaDescriptionEn": "Google Earth Studio pricing: entirely free, with no paid tier. Access needs a request and approval, and it runs only in desktop Chrome.",
-      "prixMetaDescriptionFr": "Prix de Google Earth Studio : entièrement gratuit, sans offre payante. L'accès se fait sur demande et validation, et seulement dans Chrome sur ordinateur.",
-      "altTitleEn": "Google Earth Studio alternatives: Blender, Mapbox",
-      "altTitleFr": "Alternatives à Google Earth Studio : Blender, Mapbox",
-      "altMetaDescriptionEn": "Need to work outside Chrome or without an access request? Blender and Mapbox compared with Google Earth Studio for map animations.",
-      "altMetaDescriptionFr": "Besoin de travailler hors de Chrome ou sans demande d'accès ? Blender et Mapbox comparés à Google Earth Studio pour animer des cartes.",
+      "prixMetaDescriptionEn": "Google Earth Studio is free on request in Chrome; Google's imagery usage restrictions and attribution rules still apply.",
+      "prixMetaDescriptionFr": "Google Earth Studio est gratuit sur demande, dans Chrome. Les images restent soumises aux règles d'utilisation de Google.",
+      "altTitleEn": "Google Earth Studio alternatives: maps and 3D",
+      "altTitleFr": "Alternatives à Google Earth Studio : cartes et 3D",
+      "altMetaDescriptionEn": "Need a map flythrough for a client video? Compare Blender and Mapbox by output, customization, cost and imagery rights.",
+      "altMetaDescriptionFr": "Survol de carte pour une vidéo client ? Compare Blender et Mapbox selon le rendu, la personnalisation, le coût et les droits des images.",
       "avisTitleEn": "Google Earth Studio review: free flythroughs",
       "avisTitleFr": "Avis Google Earth Studio : des survols gratuits",
       "avisMetaDescriptionEn": "Google Earth Studio review, rated {rating}: free satellite flythroughs that slot into an After Effects workflow; Chrome desktop only, after approval.",
@@ -93995,12 +94001,13 @@
     },
     "verdictEn": {
       "keepIf": [
-        "You need a map or satellite flythrough for a video and already work in Adobe After Effects."
+        "You need a realistic flythrough for a use permitted by Google, with visible attribution."
       ],
       "avoidIf": [
-        "You need to work outside Chrome desktop, or want instant access without a request step."
+        "You need to work outside Chrome desktop, or want instant access without a request step.",
+        "The brief is advertising or promotional, or requires removing attribution."
       ],
-      "threshold": "No cost threshold: the tool is entirely free, so the only investment is the time to request access and learn the keyframe workflow."
+      "threshold": "Free does not mean rights-free: check the brief, distribution and attribution before starting."
     },
     "prosEn": [
       "Entirely free, with no paid tier at all.",
@@ -94008,11 +94015,12 @@
     ],
     "consEn": [
       "Runs only in desktop Chrome, with no native app or mobile support.",
-      "Access requires a request and approval before use, not instant self-serve."
+      "Access requires a request and approval before use, not instant self-serve.",
+      "Google's guidelines exclude promotional films and advertising; on-screen attribution must remain."
     ],
     "useCasesEn": [
-      "Video intro: animate a satellite orbit or flight path into a city or landmark to open a video or title sequence.",
-      "Post-production: export camera moves to Adobe After Effects to composite additional graphics or footage over the Earth imagery."
+      "Open a geographic documentary with a satellite flythrough and required attribution.",
+      "Export the camera to After Effects to add titles and markers to a permitted educational shot."
     ],
     "decision_policy_v3": null,
     "force_silence": false,
@@ -94027,11 +94035,13 @@
       "compare_plan_kind": "free",
       "price_reliability": "high",
       "verification_status": "official_explicit",
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-29",
       "official_source_url": "https://www.google.com/earth/studio/",
       "source_domain": "google.com",
       "usage_sensitive": false,
-      "cautions": [],
+      "cautions": [
+        "Free software access does not grant advertising rights to the imagery. Attribution required."
+      ],
       "plans": [
         {
           "planKey": "free",
@@ -94050,9 +94060,12 @@
           "billingCommitment": "monthly",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
+      ],
+      "cautionsEn": [
+        "Free access does not grant advertising rights to the imagery. Attribution required."
       ]
     },
     "toolTrimRating": {
@@ -94066,14 +94079,14 @@
         "simplicite": "L'animation par images clés suit un flux de motion design familier, mais l'accès demande une étape de requête et d'approbation avant la première utilisation.",
         "utilisation": "Il tient sa promesse directement : les modèles d'orbites et de trajets produisent des animations de caméra utilisables sur de l'imagerie de carte réelle.",
         "puissance": "L'outil se limite aux survols de carte/globe plutôt qu'à l'animation 3D générale, sans application native ni support mobile.",
-        "reversibilite": "Note neutre : la portabilité des données ou du projet hors de Google Earth Studio, au-delà de l'export caméra vers After Effects, ne figure pas dans les sources relevées."
+        "reversibilite": "Les images se rendent en séquences et la caméra peut s'exporter vers After Effects ; les images restent soumises aux conditions Google."
       },
       "evidenceEn": {
         "valeurAjoutee": "The tool is entirely free and covers a specific motion-design job (map/satellite flythroughs) that would otherwise need paid 3D terrain tools.",
         "simplicite": "Keyframe animation follows a familiar motion-design workflow, but access requires a request and approval step before first use.",
         "utilisation": "It delivers its stated promise directly: templates for orbits and flights produce usable camera animations over real map imagery.",
         "puissance": "The tool is narrowly scoped to map/globe flythroughs rather than general 3D animation, with no native app or mobile support.",
-        "reversibilite": "Neutral score: data or project portability out of Google Earth Studio beyond the After Effects camera export is not covered by the collected sources."
+        "reversibilite": "Image sequences can be rendered and camera data exported to After Effects; imagery remains subject to Google's terms."
       },
       "lastActivityVerifiedOn": null,
       "notedOn": "2026-09-25"
@@ -151537,34 +151550,35 @@
     "name": "Newton 4",
     "slug": "ae-newton4",
     "category": "design-tools",
-    "shortDescription": "Newton 4 est un plugin After Effects qui donne aux calques une physique 2D réaliste (gravité, collisions, ressorts) sans animation manuelle, en licence à vie.",
-    "longDescription": "Newton 4 est un plugin de simulation physique 2D pour After Effects : il fait se comporter le texte, les formes et les autres calques comme des objets solides, avec gravité, collisions, friction et ressorts, sans animation manuelle par images clés. C'est la version actuelle, qui succède à Newton 3.\n\nNewton 4 est un achat unique à 249,99 $, avec une mise à niveau fidélité à 99,99 $ pour les propriétaires de Newton 3 ; un essai gratuit est disponible, avec des exports limités à 25 images. Il convient à un motion designer qui anime dans After Effects et veut un mouvement piloté par la physique, sans valeur hors de ce logiciel.",
+    "shortDescription": "Newton 4 simule la gravité, les collisions et les rebonds des calques 2D dans After Effects, puis exporte le mouvement en images clés.",
+    "longDescription": "Newton 4 est un moteur de physique 2D pour Adobe After Effects. Transforme les calques en corps physiques, règle la gravité, les collisions, les rebonds et les ressorts, puis prévisualise la simulation. Une fois le mouvement choisi, Newton le traduit en images clés After Effects éditables. C'est utile pour des titres qui s'entrechoquent, une cascade d'objets ou un logo qui rebondit de manière cohérente.\n\nL'achat unique à 249,99 USD n'est pertinent que si les simulations reviennent dans tes projets. Pour un seul rebond sur une icône, l'éditeur de courbes et des images clés suffisent souvent. Newton reste un plugin 2D : ce n'est pas un moteur de simulation 3D et il faut une version compatible d'After Effects. L'essai sans limite de temps plafonne chaque export à 25 images ; teste d'abord une courte collision sur de vrais calques. Les images clés exportées restent manipulables ; pour recalculer la simulation, conserve le plugin et le projet source.",
     "affiliateLink": "https://aescripts.com/newton",
     "websiteUrl": "https://aescripts.com/newton",
     "defaultMonthlyPrice": 0,
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 249,99 $ (licence à vie), plan Newton 4 (current version)."
+      "free": "Pas de plan gratuit permanent. Essai gratuit sans limite de temps, export limité à 25 images.",
+      "paid": "249,99 $ en achat unique."
     },
     "logo": "",
     "soloRelevance": "high",
     "teamRelevance": "low",
     "verdict": {
       "keepIf": [
-        "Tu animes dans After Effects et tu as régulièrement besoin d'un mouvement réaliste piloté par la physique, comme des rebonds, collisions ou ressorts."
+        "Les collisions, empilements ou cascades d'objets reviennent dans tes projets After Effects."
       ],
       "avoidIf": [
-        "Tu n'utilises pas After Effects, ou tu n'as besoin de ce type de mouvement qu'occasionnellement et peux l'animer à la main."
+        "Un rebond simple peut être fait avec des images clés natives, ou ton besoin est en 3D."
       ],
-      "threshold": "À 249,99 $ en achat unique (ou 99,99 $ pour la mise à niveau depuis Newton 3), ça devient rentable dès que l'animation pilotée par la physique revient régulièrement dans ton travail de motion design."
+      "threshold": "Teste 25 images d'une collision réelle, puis compare le temps gagné sur les révisions d'un projet récurrent."
     },
     "pros": [
-      "Remplace l'animation manuelle par images clés pour les rebonds, collisions et ressorts par une simulation physique.",
-      "Licence à vie, sans abonnement récurrent, avec une mise à niveau à prix réduit pour les propriétaires de Newton 3."
+      "Les collisions entre plusieurs calques se calculent dans la simulation.",
+      "Les mouvements exportés deviennent des images clés After Effects éditables.",
+      "Achat unique, sans abonnement."
     ],
     "cons": [
-      "Les exports de l'essai gratuit sont limités à 25 images, trop court pour valider un plan complet avant d'acheter.",
-      "Fonctionne uniquement dans After Effects, sans usage autonome."
+      "Essai limité à 25 images par export, même sans limite de temps.",
+      "Plugin 2D dans After Effects ; ne remplace pas un moteur physique 3D."
     ],
     "useCases": [
       "Cas d'usage : faire rebondir et entrer en collision de manière réaliste du texte ou des formes animées pour une intro de motion design, sans animer chaque rebond à la main.",
@@ -151582,25 +151596,26 @@
     ],
     "alternatives": [],
     "seo": {
-      "metaDescription": "Newton 3 en 2026 : le moteur de physique 2D pour After Effects, prix (achat unique) et à qui ça sert. Le verdict ToolTrim.",
+      "metaDescription": "Newton 4 : moteur physique 2D pour After Effects, achat unique, essai 25 images et export en images clés.",
       "idealForFr": "Motion designers qui travaillent dans After Effects et ont besoin d'un mouvement réaliste piloté par la physique (rebonds, collisions, ressorts) sans animation manuelle par images clés.",
       "idealForEn": "Motion designers working in After Effects who need realistic physics-driven motion (bounces, collisions, springs) without manual keyframing.",
-      "presentationTitleEn": "Newton 4: 2D physics for After Effects",
-      "presentationTitleFr": "Newton 4 : la physique 2D dans After Effects",
-      "presentationMetaDescriptionEn": "Newton 4 gives After Effects layers realistic 2D physics, gravity, collisions and springs, without manual keyframing. One-time license for {price}.",
-      "presentationMetaDescriptionFr": "Newton 4 donne aux calques After Effects une physique 2D réaliste, gravité, collisions et ressorts, sans images clés manuelles. Licence unique {price}.",
+      "presentationTitleEn": "Newton 4: After Effects 2D physics plugin",
+      "presentationTitleFr": "Newton 4 : plugin physique 2D pour After Effects",
+      "presentationMetaDescriptionEn": "Simulate 2D bounces and collisions in After Effects, then export editable keyframes. One-time purchase, trial exports capped at 25 frames.",
+      "presentationMetaDescriptionFr": "Simule rebonds et collisions 2D dans After Effects, puis exporte en images clés éditables. Achat unique, essai limité à 25 images.",
       "prixTitleEn": "Newton 4 pricing: {price} one-time",
       "prixTitleFr": "Prix de Newton 4 : {price} en achat unique",
-      "prixMetaDescriptionEn": "Newton 4 pricing: a one-time license for {price} with no subscription, plus a discounted upgrade for Newton 3 owners. The trial caps exports at 25 frames.",
-      "prixMetaDescriptionFr": "Prix de Newton 4 : une licence unique à {price}, sans abonnement, avec une mise à jour réduite pour Newton 3. L'essai limite les exports à 25 images.",
+      "prixMetaDescriptionEn": "Newton 4 costs {price} once. The trial has no time limit, but each export is capped at 25 frames.",
+      "prixMetaDescriptionFr": "Newton 4 coûte {price} en achat unique. L'essai sans limite de temps plafonne les exports à 25 images.",
       "altTitleEn": "Newton 4 alternatives for motion physics",
       "altTitleFr": "Alternatives à Newton 4 pour animer la physique",
       "altMetaDescriptionEn": "Only need physics motion now and then? What to compare in After Effects physics plugins and manual keyframing workflows before buying Newton 4.",
       "altMetaDescriptionFr": "Des effets physiques ponctuels ? Ce qu'il faut comparer dans les plugins de physique After Effects et l'animation à la main face à Newton 4.",
-      "avisTitleEn": "Newton 4 review: bounces without keyframes",
-      "avisTitleFr": "Avis Newton 4 : des rebonds sans images clés",
-      "avisMetaDescriptionEn": "Newton 4 review, rated {rating}: physics simulation replaces keyframing for bounces and collisions, bought once; the trial is too short, After Effects only.",
-      "avisMetaDescriptionFr": "Avis Newton 4, noté {rating} : la simulation remplace les images clés pour rebonds et collisions, achat unique ; essai trop court, After Effects seul."
+      "avisTitleEn": "Newton 4 review: 2D bounces and collisions",
+      "avisTitleFr": "Avis Newton 4 : rebonds et collisions 2D",
+      "avisMetaDescriptionEn": "Newton 4 review, rated {rating}: 2D simulation with editable keyframes. Consider for recurring collisions, not a single bounce.",
+      "avisMetaDescriptionFr": "Newton 4, noté {rating} : simulation 2D et export en images clés. À envisager pour des collisions récurrentes, pas un rebond isolé.",
+      "metaDescriptionEn": "Newton 4: 2D physics for After Effects, one-time purchase, 25-frame trial exports and editable keyframes."
     },
     "articles": [],
     "timeGainedHoursPerMonth": 4,
@@ -151639,30 +151654,28 @@
     "substitution_cluster_v2": "plugin-after-effects",
     "pricing_v5": {
       "cautions": [
-        "Newton 3 n'est plus la version en vente actuelle ; la page officielle vend désormais Newton 4 à 249,99 $ en achat unique, avec un prix de mise à niveau fidélité à 99,99 $ pour les propriétaires de Newton 3 (150,00 $ depuis Newton 2). Aucun prix public pour Newton 3 seul ne figure sur la page en ligne.",
-        "Un essai gratuit pleinement fonctionnel est disponible pour Newton 4, avec des exports limités à 25 images ; c'est un essai limité en fonctionnalités, pas dans le temps, donc il n'est pas enregistré dans pricing.trial."
+        "Vérifier l'éligibilité et le tarif d'une mise à niveau selon la licence détenue."
       ],
-      "verified_on": "2026-10-02",
+      "verified_on": "2026-12-29",
       "source_domain": "aescripts.com",
       "usage_sensitive": false,
       "compare_plan_kind": "one_time",
-      "compare_plan_name": "Newton 4 (current version)",
+      "compare_plan_name": "Newton 4",
       "price_reliability": "high",
       "location_sensitive": false,
       "official_source_url": "https://aescripts.com/newton/",
       "verification_status": "official_explicit",
       "compare_price_monthly_eur": 0,
       "cautionsEn": [
-        "Newton 3 is no longer the current sale version; the official page now sells Newton 4 at 249.99 USD one-time, with a 99.99 USD loyalty upgrade price for Newton 3 owners (150.00 USD from Newton 2). No public price for standalone Newton 3 remains on the live page.",
-        "A fully functional free trial is available for Newton 4, with exports limited to 25 frames; this is a feature-limited trial, not a time-limited one, so it is not recorded in pricing.trial."
+        "Confirm upgrade eligibility and price for your existing license."
       ],
       "plans": [
         {
           "planKey": "newton4",
-          "displayName": "Newton 4 (current version)",
-          "summary": "Licence à vie, paiement unique.",
+          "displayName": "Newton 4",
+          "summary": "Achat unique, sans abonnement.",
           "featureHighlights": [
-            "Perpetual license, no subscription; fully functional free trial available (export limited to 25 frames); 50% student/faculty discount with valid ID."
+            "Essai sans limite de temps ; export limité à 25 images."
           ],
           "detailsSourceUrl": "https://aescripts.com/newton/",
           "pricingUnit": "one_time",
@@ -151674,28 +151687,8 @@
           "billingCommitment": null,
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-10-02",
-          "lastConfirmedOn": "2026-10-02"
-        },
-        {
-          "planKey": "newton3-to-4-upgrade",
-          "displayName": "Newton 3 to 4 upgrade",
-          "summary": "Licence à vie, paiement unique.",
-          "featureHighlights": [
-            "Discounted loyalty upgrade price for existing Newton 3 license owners (upgrade from Newton 2 is 150.00 USD)."
-          ],
-          "detailsSourceUrl": "https://aescripts.com/newton/",
-          "pricingUnit": "one_time",
-          "isFree": false,
-          "isComparePlan": false,
-          "nativeAmount": 99.99,
-          "nativeCurrency": "USD",
-          "billingPeriod": null,
-          "billingCommitment": null,
-          "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-10-02",
-          "lastConfirmedOn": "2026-10-02"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
       ]
     },
@@ -151707,15 +151700,16 @@
       "never_auto_cancel_reason": "Couche non substituable par défaut.",
       "requires_context_questions": true
     },
-    "shortDescriptionEn": "Newton 4 is an After Effects plugin that gives layers realistic 2D physics (gravity, collisions, springs) without manual keyframing, sold as a one-time license.",
-    "longDescriptionEn": "Newton 4 is a 2D physics simulation plugin for After Effects: it makes text, shape and other layers behave like solid objects, with gravity, collisions, friction and springs, applying realistic bounces and oscillations without manual keyframing. It is the current version, succeeding Newton 3.\n\nNewton 4 is a one-time purchase at 249.99 USD, with a 99.99 USD discounted loyalty upgrade for existing Newton 3 owners (150.00 USD from Newton 2); a fully functional free trial is available, with exports capped at 25 frames. It suits a motion designer who animates directly in After Effects and wants physics-driven motion, and adds no value outside that software.",
+    "shortDescriptionEn": "Newton 4 simulates gravity, collisions and bounces on 2D After Effects layers, then exports motion as editable keyframes.",
+    "longDescriptionEn": "Newton 4 is a 2D physics engine for Adobe After Effects. Turn layers into physical bodies, set gravity, collisions, bounces and springs, and preview the simulation. Newton converts the result into editable After Effects keyframes. This is useful for colliding titles, cascading objects or a consistently bouncing logo.\n\nThe $249.99 one-time purchase is worth considering only if simulation recurs in your projects. For a single icon bounce, the graph editor and keyframes are often enough. Newton is a 2D plugin, not a 3D simulation engine, and requires a compatible version of After Effects. The trial has no time limit but caps each export at 25 frames; try a short collision with your own layers first. Exported keyframes remain editable; keep the plugin and source project if you need to re-run the simulation.",
     "prosEn": [
-      "Replaces manual keyframing for bounces, collisions and springs with a physics simulation.",
-      "One-time license with no recurring subscription fee, and a discounted upgrade path for Newton 3 owners."
+      "The simulation calculates collisions between multiple layers.",
+      "Exported motion becomes editable After Effects keyframes.",
+      "One-time purchase, no subscription."
     ],
     "consEn": [
-      "The free trial exports are capped at 25 frames, too short to validate a full shot before buying.",
-      "Works only inside After Effects, with no standalone use."
+      "Trial exports are capped at 25 frames, though there is no time limit.",
+      "2D After Effects plugin, not a 3D physics engine."
     ],
     "useCasesEn": [
       "Use case: make animated text or shape layers bounce and collide realistically for a motion graphics intro, without hand-keyframing each bounce.",
@@ -151723,47 +151717,46 @@
     ],
     "verdictEn": {
       "keepIf": [
-        "You animate in After Effects and regularly need realistic physics-driven motion like bounces, collisions or springs."
+        "Collisions, stacks or cascades of objects recur in your After Effects projects."
       ],
       "avoidIf": [
-        "You don't use After Effects, or you only need this kind of motion occasionally and can hand-keyframe it."
+        "A simple bounce can use native keyframes, or you need 3D physics."
       ],
-      "threshold": "At 249.99 USD one-time (or 99.99 USD to upgrade from Newton 3), it pays off once physics-driven animation becomes a recurring part of your motion design work."
+      "threshold": "Test 25 frames of a real collision, then compare the revision time on a recurring project."
     },
     "pricingEn": {
-      "free": "No free plan.",
-      "paid": "From $249.99 (lifetime license), Newton 4 (current version) plan."
+      "free": "No permanent free plan. Free trial with no time limit; exports capped at 25 frames.",
+      "paid": "$249.99 one-time purchase."
     },
     "force_silence": false,
-    "description": "Newton 3 (et son successeur Newton 4) est un moteur de simulation physique 2D pour After Effects qui fait se comporter les calques comme des objets solides avec gravité, collision, friction et ressorts. Permite d'appliquer des forces réalistes (rebonds, oscillations) à du texte, formes et éléments sans keyframing manuel.\n\nFonctions clés : Simulation physique 2D (gravité, collision, friction) ; 6 types d'objets (statique, dynamique, cinématique, AEmatic, dormant, dead) ; 6 types de joints (distance, pivot, piston, ressort, roue, blob) ; Animation automatique des keyframes (conversion en keyframes AE standard) ; Contrôle des propriétés physiques (rebond, amortissement, masse) ; Export et animation de résultats sans recalcul.\n\nNewton 3 justifie son investissement pour animations physiques fréquentes ; pour un usage occasionnel, les effets natifs After Effects suffisent.",
+    "description": "Newton 4 est un moteur de physique 2D pour Adobe After Effects. Transforme les calques en corps physiques, règle la gravité, les collisions, les rebonds et les ressorts, puis prévisualise la simulation. Une fois le mouvement choisi, Newton le traduit en images clés After Effects éditables. C'est utile pour des titres qui s'entrechoquent, une cascade d'objets ou un logo qui rebondit de manière cohérente.\n\nL'achat unique à 249,99 USD n'est pertinent que si les simulations reviennent dans tes projets. Pour un seul rebond sur une icône, l'éditeur de courbes et des images clés suffisent souvent. Newton reste un plugin 2D : ce n'est pas un moteur de simulation 3D et il faut une version compatible d'After Effects. L'essai sans limite de temps plafonne chaque export à 25 images ; teste d'abord une courte collision sur de vrais calques. Les images clés exportées restent manipulables ; pour recalculer la simulation, conserve le plugin et le projet source.",
     "ogImageUrl": "/og-screenshots/ae-newton3.jpg",
     "galleryImages": [],
     "lifecycle": {
       "status": "active",
-      "note": "Newton 4 is the current version sold on the official page, succeeding Newton 3; Newton 3 owners get a discounted loyalty upgrade path to Newton 4.",
+      "note": "Newton 4 is the version described here; check the vendor for new versions and upgrade eligibility.",
       "checkedOn": "2026-09-25"
     },
     "pricing_v5En": {
       "compare_price_monthly_eur": 0,
-      "compare_plan_name": "Newton 4 (current version)",
+      "compare_plan_name": "Newton 4",
       "compare_plan_kind": "one_time",
       "price_reliability": "high",
       "verification_status": "official_explicit",
-      "verified_on": "2026-10-02",
+      "verified_on": "2026-12-29",
       "official_source_url": "https://aescripts.com/newton/",
       "source_domain": "aescripts.com",
       "usage_sensitive": false,
       "cautions": [
-        "Newton 3 is no longer the current sale version; the official page now sells Newton 4 at 249.99 USD one-time, with a 99.99 USD loyalty upgrade price for Newton 3 owners (150.00 USD from Newton 2). No public price for standalone Newton 3 remains on the live page.",
-        "A fully functional free trial is available for Newton 4, with exports limited to 25 frames; this is a feature-limited trial, not a time-limited one, so it is not recorded in pricing.trial."
+        "Confirm upgrade eligibility and price for your existing license."
       ],
       "plans": [
         {
           "planKey": "newton4",
-          "displayName": "Newton 4 (current version)",
-          "summary": "Lifetime license, one-time payment.",
+          "displayName": "Newton 4",
+          "summary": "One-time purchase, no subscription.",
           "featureHighlights": [
-            "Perpetual license, no subscription; fully functional free trial available (export limited to 25 frames); 50% student/faculty discount with valid ID."
+            "Trial with no time limit; exports capped at 25 frames."
           ],
           "detailsSourceUrl": "https://aescripts.com/newton/",
           "pricingUnit": "one_time",
@@ -151775,29 +151768,12 @@
           "billingCommitment": null,
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-10-02",
-          "lastConfirmedOn": "2026-10-02"
-        },
-        {
-          "planKey": "newton3-to-4-upgrade",
-          "displayName": "Newton 3 to 4 upgrade",
-          "summary": "Lifetime license, one-time payment.",
-          "featureHighlights": [
-            "Discounted loyalty upgrade price for existing Newton 3 license owners (upgrade from Newton 2 is 150.00 USD)."
-          ],
-          "detailsSourceUrl": "https://aescripts.com/newton/",
-          "pricingUnit": "one_time",
-          "isFree": false,
-          "isComparePlan": false,
-          "nativeAmount": 99.99,
-          "nativeCurrency": "USD",
-          "billingPeriod": null,
-          "billingCommitment": null,
-          "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-10-02",
-          "lastConfirmedOn": "2026-10-02"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
+      ],
+      "cautionsEn": [
+        "Confirm upgrade eligibility and price for your existing license."
       ]
     },
     "toolTrimRating": {
@@ -151807,18 +151783,18 @@
       "puissance": 3,
       "reversibilite": 3,
       "evidence": {
-        "valeurAjoutee": "Une licence à vie à 249,99 $ pour Newton 4 (ou une mise à niveau à 99,99 $ pour les propriétaires de Newton 3) remplace des heures d'animation manuelle par images clés pour un mouvement physique, et un essai gratuit limité en fonctionnalités permet de vérifier l'adéquation avant d'acheter.",
+        "valeurAjoutee": "Achat unique à 249,99 USD ; essai limité en export. Rentabilité à vérifier sur un besoin récurrent, pas de mesure de temps ToolTrim.",
         "simplicite": "Note neutre : le temps et la compétence nécessaires pour un premier résultat utile ne figurent pas dans les sources relevées.",
         "utilisation": "Applique des forces physiques (gravité, collisions, friction, ressorts, rebonds, oscillations) aux calques comme décrit, sans nécessiter un outil physique séparé hors After Effects.",
         "puissance": "Couvre la physique 2D de base (gravité, collisions, friction, ressorts) pour les calques After Effects, une capacité ciblée mais réelle plutôt qu'une suite de simulation généraliste.",
-        "reversibilite": "Note neutre : la portabilité du projet ou l'export en cas d'arrêt du plugin ne figure pas dans les sources relevées."
+        "reversibilite": "La simulation exporte des images clés AE éditables ; recalculer exige le plugin."
       },
       "evidenceEn": {
-        "valeurAjoutee": "A one-time 249.99 USD license for Newton 4 (or 99.99 USD upgrade for existing Newton 3 owners) replaces hours of manual keyframing for physics-like motion, and a feature-limited free trial lets buyers confirm fit before paying.",
+        "valeurAjoutee": "One-time $249.99 purchase; export-limited trial. Value depends on recurring use, not a measured ToolTrim time saving.",
         "simplicite": "Neutral score: time and skill needed to get a first useful result are not covered by the collected sources.",
         "utilisation": "Applies physics forces (gravity, collisions, friction, springs, bounces, oscillations) to layers as described, without needing a separate physics tool outside After Effects.",
         "puissance": "Covers core 2D rigid-body physics (gravity, collisions, friction, springs) for After Effects layers, a focused but real capability rather than a general-purpose simulation suite.",
-        "reversibilite": "Neutral score: project portability or export when stopping use of the plugin is not covered by the collected sources."
+        "reversibilite": "Simulation exports editable AE keyframes; re-running the simulation requires the plugin."
       },
       "lastActivityVerifiedOn": null,
       "notedOn": "2026-09-25"
@@ -187513,30 +187489,30 @@
     "name": "Red Giant",
     "slug": "ae-red-giant",
     "category": "creation",
-    "shortDescription": "Red Giant est une suite professionnelle complète de plus de 50 plugins VFX et motion design créés par Maxon pour After Effects, Premiere Pro, et autres applications vidéo. Inclut Trapcode (particules, éclats lens, lumières), Universe (transitions, effets), effets de couleur, et toolsets spécialisés. Livré avec mises à jour mensuelles et accès à Maxon Studio (templates).",
-    "longDescription": "Red Giant regroupe quatre suites de plugins historiquement séparées (Trapcode, Universe, Magic Bullet et VFX) dans un seul abonnement, désormais installées via un unique installeur Maxon. Elle s'exécute dans une application vidéo hôte, principalement Adobe After Effects et Premiere Pro, et ajoute des systèmes de particules, des transitions, de l'étalonnage, de l'incrustation et des effets VFX cinématiques qu'il faudrait sinon recréer via du scripting sur mesure.\n\nLa suite est particulièrement adaptée aux motion designers solos et petites structures qui travaillent déjà dans l'écosystème Adobe et veulent une bibliothèque d'effets large et prête à l'emploi plutôt que d'assembler plusieurs petits plugins. Le compromis est un coût récurrent qui ne se justifie que si plusieurs des quatre suites sont utilisées régulièrement, et une dépendance forte à l'application hôte : sans elle et sans abonnement actif, rien ne fonctionne et les projets existants deviennent inexploitables.",
+    "shortDescription": "La suite Maxon réunit Trapcode, Universe, Magic Bullet, VFX et Maxon Studio pour le motion design, le montage et la postproduction.",
+    "longDescription": "Red Giant de Maxon regroupe les particules de Trapcode, les transitions et effets d'Universe, les outils d'étalonnage de Magic Bullet, les effets de compositing de VFX et les modèles Maxon Studio. Les plugins s'utilisent dans un logiciel hôte compatible. After Effects, Premiere Pro et DaVinci Resolve sont notamment pris en charge selon le plugin ; vérifie les versions exactes sur le tableau de compatibilité de Maxon.\n\nPour un freelance, le bon indicateur est la fréquence réelle des besoins : une campagne qui combine animation de particules, transitions et étalonnage peut justifier le pack. Un monteur qui ne cherche que des transitions peut comparer Universe seul ou Motion Bro ; un besoin uniquement colorimétrique mérite d'abord un essai des outils natifs ou de DaVinci Resolve. Magic Bullet fait partie de Red Giant, pas d'une offre concurrente indépendante.\n\nRed Giant est vendu sur abonnement. En France, la boutique affiche 59,90 €/mois équivalent annuel (718,80 € payés sur l'année), ou 94,80 € en facturation mensuelle, avec TVA potentielle maximale incluse. Le montant final dépend du pays et de la TVA. Conserve les rendus et sources de projets : sans licence active, la réédition ou le rendu des plans utilisant les plugins peut nécessiter un renouvellement.",
     "affiliateLink": "",
     "websiteUrl": "https://www.maxon.net/en/red-giant",
-    "defaultMonthlyPrice": 45.51,
+    "defaultMonthlyPrice": 59.9,
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 14 jours.",
-      "paid": "Dès 53 $/mois, plan Red Giant (complet, avec Universe)."
+      "free": "Pas de plan gratuit permanent ; essai Maxon One de 14 jours.",
+      "paid": "Boutique France : 59,90 €/mois équivalent annuel (718,80 €/an), ou 94,80 €/mois en facturation mensuelle. TVA potentielle incluse."
     },
     "logo": "https://mxwebnuxtprod01.blob.core.windows.net/media/images/Products/Red-Giant/RedGiant_icon.svg",
     "soloRelevance": "high",
     "teamRelevance": "medium",
     "verdict": {
       "keepIf": [
-        "Tu travailles déjà quotidiennement dans After Effects ou Premiere Pro et utilises régulièrement des effets d'au moins deux ou trois des quatre suites (particules, transitions, couleur, VFX)."
+        "Plusieurs familles d'effets reviennent régulièrement dans tes projets et sont compatibles avec tes hôtes."
       ],
       "avoidIf": [
-        "Tu n'as besoin que d'un seul type d'effet précis (par ex. juste des transitions, ou juste l'étalonnage) ou tu n'utilises pas déjà une application Adobe hôte compatible."
+        "Tu n'utilises que les transitions ou l'étalonnage, et une solution ciblée ou native suffit."
       ],
-      "threshold": "Si tu utilises moins de deux des quatre suites incluses sur une base régulière, un plugin plus ciblé (par ex. Universe seul, ou un seul outil Trapcode) est généralement plus rentable.",
+      "threshold": "Compare le coût annuel à la marge conservée sur les projets récurrents ; teste les effets précis dans ton logiciel.",
       "billingTraps": [
         {
           "title": "Avant de payer",
-          "text": "La facturation mensuelle à 85 USD/mois coûte près de 60% de plus par mois que le tarif effectif de 53 USD/mois en facturation annuelle ; vérifie si l'annulation en cours de cycle conserve l'accès jusqu'à la fin de la période avant de t'engager."
+          "text": "Le tarif annuel correspond à une année facturée d'avance, pas à un prélèvement mensuel. Vérifie le pays, la TVA et les conditions d'annulation."
         }
       ]
     },
@@ -187546,9 +187522,9 @@
       "Installeur unique et mises à jour régulières qui gardent les quatre suites à jour ensemble."
     ],
     "cons": [
-      "Tarification uniquement par abonnement, sans option de licence perpétuelle, contrairement à certains concurrents.",
-      "Nécessite une application hôte compatible pour fonctionner ; inutilisable en tant que logiciel autonome.",
-      "Mauvais rapport qualité-prix pour quelqu'un qui n'a besoin que d'une seule catégorie d'effets restreinte, car le prix couvre tout le pack de plus de 50 plugins."
+      "Abonnement récurrent ; coût élevé si une seule famille d'effets suffit.",
+      "Chaque plugin exige un hôte compatible, pas un logiciel autonome.",
+      "Rendu et modifications des effets dépendants de la disponibilité du plugin et de sa licence."
     ],
     "useCases": [
       "Ajouter des effets de particules organiques, des éclats lumineux et des animations 3D à une composition After Effects avec Trapcode.",
@@ -187566,26 +187542,26 @@
     ],
     "alternatives": [
       "motion-bro",
-      "magic-bullet",
-      "davinci-resolve"
+      "davinci-resolve",
+      "red-giant-universe"
     ],
     "seo": {
       "metaDescription": "Red Giant : usages, licence, limites et avis ToolTrim. Plugins de particules, étalonnage et compositing pour la postproduction, avec Universe et Maxon Studio.",
       "metaDescriptionEn": "Red Giant: uses, licensing, limitations and ToolTrim review. Particle, colour and compositing plugins for postproduction, including Universe and Maxon Studio.",
       "idealForFr": "Freelances motion design et monteurs vidéo qui travaillent déjà dans After Effects ou Premiere Pro et veulent une boîte à outils large et prête à l'emploi pour les particules, transitions, étalonnage et effets VFX, sans repartir de zéro.",
       "idealForEn": "Freelance motion designers and video editors who already work inside After Effects or Premiere Pro and want a broad, ready-made toolkit for particles, transitions, color grading, and VFX shots without building custom effects from scratch.",
-      "presentationTitleEn": "Red Giant: 50+ VFX plugins for After Effects",
-      "presentationTitleFr": "Red Giant : plus de 50 plugins VFX pour After Effects",
-      "presentationMetaDescriptionEn": "Red Giant bundles 50+ Maxon plugins for After Effects and Premiere Pro: Trapcode, Universe, color and VFX tools. Subscription from {price}/mo.",
-      "presentationMetaDescriptionFr": "Red Giant réunit plus de 50 plugins Maxon pour After Effects et Premiere Pro : Trapcode, Universe, couleur et VFX. Abonnement dès {price}/mois.",
-      "prixTitleEn": "Red Giant pricing: {price}/mo, subscription only",
-      "prixTitleFr": "Prix de Red Giant : {price}/mois, abonnement uniquement",
-      "prixMetaDescriptionEn": "Red Giant pricing: the full suite with Universe from {price}/mo, with no lifetime license. Let it lapse and projects using its effects stop working.",
-      "prixMetaDescriptionFr": "Prix de Red Giant : la suite complète avec Universe dès {price}/mois, sans licence à vie. Si l'abonnement s'arrête, vos projets qui l'utilisent aussi.",
-      "altTitleEn": "Red Giant alternatives: Motion Bro, Magic Bullet",
-      "altTitleFr": "Alternatives à Red Giant : Motion Bro, Magic Bullet",
-      "altMetaDescriptionEn": "Only need transitions or color grading, not all of Red Giant? Motion Bro, Magic Bullet and DaVinci Resolve compared on price and licensing.",
-      "altMetaDescriptionFr": "Besoin seulement de transitions ou d'étalonnage, pas de toute la suite Red Giant ? Motion Bro, Magic Bullet et DaVinci Resolve comparés.",
+      "presentationTitleEn": "Red Giant Maxon: VFX and motion design plugins",
+      "presentationTitleFr": "Red Giant Maxon : plugins VFX et motion design",
+      "presentationMetaDescriptionEn": "Compare Trapcode, Universe, Magic Bullet and VFX by use, host compatibility and licensing. When is the full Red Giant suite worth it?",
+      "presentationMetaDescriptionFr": "Trapcode, Universe, Magic Bullet et VFX : usages, compatibilité et abonnement Maxon. Quand choisir la suite Red Giant plutôt qu'un plugin ciblé ?",
+      "prixTitleEn": "Red Giant pricing: monthly vs annual billing",
+      "prixTitleFr": "Prix Red Giant : abonnement mensuel ou annuel",
+      "prixMetaDescriptionEn": "Compare monthly and annual Red Giant subscriptions and license limits. Listed French store rates; final pricing varies by region.",
+      "prixMetaDescriptionFr": "Compare les deux modes de facturation Red Giant et les limites de licence. Tarifs de la boutique France, prix final selon la région.",
+      "altTitleEn": "Red Giant alternatives: transitions and color",
+      "altTitleFr": "Alternatives à Red Giant : transitions et couleur",
+      "altMetaDescriptionEn": "Only need transitions or color grading? Compare Motion Bro, Universe and DaVinci Resolve before buying the full suite.",
+      "altMetaDescriptionFr": "Besoin seulement de transitions ou d'étalonnage ? Compare Motion Bro, Universe et DaVinci Resolve avant de prendre tout le pack.",
       "avisTitleEn": "Red Giant review: worth the full suite?",
       "avisTitleFr": "Avis Red Giant : la suite complète en vaut-elle la peine ?",
       "avisMetaDescriptionEn": "Red Giant review, rated {rating}: worth it if you use effects from two or three of its suites daily in After Effects; overkill for a single effect.",
@@ -187625,46 +187601,65 @@
     ],
     "substitution_cluster_v2": "plugin-after-effects",
     "pricing_v5": {
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-29",
       "source_domain": "maxon.net",
       "usage_sensitive": false,
       "location_sensitive": true,
-      "compare_price_monthly_eur": 45.51,
+      "compare_price_monthly_eur": 59.9,
       "official_source_url": "https://www.maxon.net/en/buy?product=red-giant",
       "compare_plan_kind": "seat",
-      "compare_plan_name": "Red Giant (complet, avec Universe)",
+      "compare_plan_name": "Red Giant",
       "price_reliability": "high",
       "verification_status": "official_explicit",
       "cautions": [
-        "Plus aucune licence perpétuelle n'est vendue ; l'accès à tous les plugins s'arrête si l'abonnement expire, et les projets After Effects/Premiere utilisant des effets Red Giant deviennent inexploitables sans réabonnement.",
-        "Les tarifs peuvent varier selon la région et sont sujets à des ajustements périodiques liés au taux de change, selon la page d'achat officielle de Maxon."
+        "Tarifs observés dans la boutique France, TVA potentielle maximale incluse ; tarif exact au panier et prix variables selon la région.",
+        "Les fichiers de projet dépendants des plugins peuvent nécessiter une licence active pour modifier ou rendre les effets."
       ],
       "plans": [
         {
           "planKey": "red-giant-universe",
-          "displayName": "Red Giant (complet, avec Universe)",
-          "summary": "85 $/mois sans engagement. Par utilisateur.",
+          "displayName": "Red Giant",
+          "summary": "Facturation annuelle : 718,80 €, soit 59,90 €/mois.",
           "featureHighlights": [
-            "Inclut toute la suite Red Giant : Trapcode, Magic Bullet, VFX, Universe et les modèles Maxon Studio, installés via un seul installeur unifié.",
-            "La facturation mensuelle est de 85 USD/mois sans engagement ; la facturation annuelle est de 639 USD/an (environ 53 USD/mois), l'option la moins chère."
+            "Inclut Trapcode, Magic Bullet, VFX, Universe et Maxon Studio."
           ],
-          "detailsSourceUrl": "https://www.maxon.net/en/red-giant",
+          "detailsSourceUrl": "https://www.maxon.net/en/buy?product=red-giant",
           "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 53,
-          "nativeCurrency": "USD",
+          "nativeAmount": 59.9,
+          "nativeCurrency": "EUR",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
-          "taxInclusion": "ht",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "taxInclusion": "ttc",
+          "observedMarket": "FR",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "red-giant-monthly",
+          "displayName": "Red Giant (monthly)",
+          "summary": "Facturation mensuelle : 94,80 €.",
+          "featureHighlights": [
+            "Inclut Trapcode, Magic Bullet, VFX, Universe et Maxon Studio."
+          ],
+          "detailsSourceUrl": "https://www.maxon.net/en/buy?product=red-giant",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 94.8,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "ttc",
+          "observedMarket": "FR",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
       ],
       "cautionsEn": [
-        "No perpetual license is sold anymore; access to all plugins stops if the subscription lapses, and existing After Effects/Premiere projects using Red Giant effects become unusable without renewing.",
-        "Pricing may vary by region and is subject to periodic exchange-rate adjustments according to Maxon's own buy page."
+        "Observed French store prices include the highest potential VAT; final cart price and regional rates may differ.",
+        "Plugin-dependent project files may require an active license to edit or render effects."
       ]
     },
     "decision_policy_v3": {
@@ -187675,17 +187670,17 @@
       "never_auto_cancel_reason": "Couche non substituable par défaut.",
       "requires_context_questions": true
     },
-    "shortDescriptionEn": "Red Giant is a professional suite of 50+ VFX and motion design plugins created by Maxon for After Effects, Premiere Pro, and video apps. Includes Trapcode (particles, lens flares, lights), Universe (transitions, effects), color tools, and specialized toolsets. Ships with monthly updates and Maxon Studio (templates).",
-    "longDescriptionEn": "Red Giant bundles four historically separate plugin suites (Trapcode, Universe, Magic Bullet and VFX) into one subscription, now installed through a single Maxon installer. It runs inside a host video app, mainly Adobe After Effects and Premiere Pro, and adds particle systems, transitions, color grading, keying and cinematic VFX that would otherwise take custom scripting to replicate.\n\nThe suite is strongest for solo motion designers and small studios that live inside the Adobe ecosystem and want a wide, ready-made effects library rather than assembling one from many smaller plugin vendors. The tradeoff is a recurring cost that only makes sense if several of the four suites get used regularly, and a plugin-dependent workflow: without a host app and an active subscription, none of it works and existing project files become unusable.",
+    "shortDescriptionEn": "Maxon's suite combines Trapcode, Universe, Magic Bullet, VFX and Maxon Studio for motion design, editing and postproduction.",
+    "longDescriptionEn": "Maxon Red Giant combines Trapcode particle effects, Universe transitions and effects, Magic Bullet color tools, VFX compositing effects, and Maxon Studio templates. Plugins run in compatible host applications. After Effects, Premiere Pro and DaVinci Resolve are among the supported hosts, depending on the plugin; check Maxon's exact version matrix.\n\nFor freelancers, the deciding factor is recurring need. A campaign that combines particles, transitions and color grading may justify the bundle. Editors who only need transitions should compare Universe alone or Motion Bro; for color alone, try built-in tools or DaVinci Resolve first. Magic Bullet is part of Red Giant, not an independent competing offer.\n\nRed Giant is sold by subscription. The French store displays €59.90/month equivalent on annual billing (€718.80 charged for the year), or €94.80 billed monthly, inclusive of the highest potential VAT. Final pricing depends on region and VAT. Keep rendered files and source projects: re-editing or rendering plugin-dependent shots without an active license may require renewal.",
     "prosEn": [
       "Very wide coverage of VFX/motion design needs (particles, transitions, color, keying) in one bundle.",
       "Deep, native-feeling integration inside After Effects and Premiere Pro's own effects panel.",
       "Single unified installer and regular version updates keep all four suites current together."
     ],
     "consEn": [
-      "Subscription-only pricing with no perpetual license option, unlike some competitors.",
-      "Requires a compatible host app to function at all; it is not usable as standalone software.",
-      "Poor value for someone who only needs one narrow effect category, since the price covers the whole 50+ plugin bundle."
+      "Recurring subscription; expensive if only one kind of effect is needed.",
+      "Each plugin requires a compatible host, not a standalone app.",
+      "Rendering or editing plugin effects depends on plugin availability and licensing."
     ],
     "useCasesEn": [
       "Adding organic particle effects, light flares and 3D-aware motion graphics to an After Effects composition with Trapcode.",
@@ -187694,25 +187689,25 @@
     ],
     "verdictEn": {
       "keepIf": [
-        "You already work daily in After Effects or Premiere Pro and regularly use effects from at least two or three of the four suites (particles, transitions, color, VFX)."
+        "You regularly use several effect categories and they are compatible with your host apps."
       ],
       "avoidIf": [
-        "You only need one specific effect type (e.g. just transitions, or just color grading) or don't already use a compatible Adobe host app."
+        "You only need transitions or color grading, and a focused or built-in solution is sufficient."
       ],
-      "threshold": "If you're using fewer than two of the four bundled suites on a regular basis, a narrower plugin (e.g. Universe alone, or a single Trapcode tool) is usually more cost-effective.",
+      "threshold": "Compare annual cost against margin retained on recurring projects; try the exact effects in your host.",
       "billingTraps": [
         {
-          "title": "Before you pay",
-          "text": "Monthly billing at $85/month is nearly 60% more expensive per month than the $53/month effective rate on annual billing; check whether canceling mid-cycle keeps access until the period ends before committing."
+          "title": "Before paying",
+          "text": "Annual pricing means a year billed upfront, not monthly installments. Check region, VAT and cancellation terms."
         }
       ]
     },
     "pricingEn": {
-      "free": "No permanent free plan, 14-day trial.",
-      "paid": "From $53/mo, Red Giant (complet, avec Universe) plan."
+      "free": "No permanent free plan; 14-day Maxon One trial.",
+      "paid": "French store: €59.90/month annual equivalent (€718.80/year) or €94.80 billed monthly. Potential VAT included."
     },
     "force_silence": false,
-    "description": "Red Giant : Plugins de particules, étalonnage et compositing pour la postproduction, avec Universe et Maxon Studio.\n\nRed Giant réunit les outils historiquement associés à Trapcode, Magic Bullet et VFX Suite, ainsi qu'Universe. Le catalogue est désormais organisé par fonction. Vérifie la compatibilité du plugin précis avec ton logiciel : tous les effets ne fonctionnent pas dans tous les hôtes. La suite est surtout pertinente si plusieurs de ces familles servent régulièrement tes productions.\n\nAvant de choisir, vérifie les prérequis de ta machine, le format de livraison et les licences déjà incluses dans ta stack. Cette fiche repose sur la documentation officielle, pas sur un test pratique.",
+    "description": "Red Giant de Maxon regroupe les particules de Trapcode, les transitions et effets d'Universe, les outils d'étalonnage de Magic Bullet, les effets de compositing de VFX et les modèles Maxon Studio. Les plugins s'utilisent dans un logiciel hôte compatible. After Effects, Premiere Pro et DaVinci Resolve sont notamment pris en charge selon le plugin ; vérifie les versions exactes sur le tableau de compatibilité de Maxon.\n\nPour un freelance, le bon indicateur est la fréquence réelle des besoins : une campagne qui combine animation de particules, transitions et étalonnage peut justifier le pack. Un monteur qui ne cherche que des transitions peut comparer Universe seul ou Motion Bro ; un besoin uniquement colorimétrique mérite d'abord un essai des outils natifs ou de DaVinci Resolve. Magic Bullet fait partie de Red Giant, pas d'une offre concurrente indépendante.\n\nRed Giant est vendu sur abonnement. En France, la boutique affiche 59,90 €/mois équivalent annuel (718,80 € payés sur l'année), ou 94,80 € en facturation mensuelle, avec TVA potentielle maximale incluse. Le montant final dépend du pays et de la TVA. Conserve les rendus et sources de projets : sans licence active, la réédition ou le rendu des plans utilisant les plugins peut nécessiter un renouvellement.",
     "ogImageUrl": "https://mxwebnuxtprod01.blob.core.windows.net/media/images/Products/Red-Giant/Red-Giant-Hero_banner-AUV_Creative_darker.jpg",
     "galleryImages": [
       "https://mxwebnuxtprod01.blob.core.windows.net/media/images/Products/Red-Giant/Built_the_way_you-1-Motion_designers.jpg",
@@ -187724,42 +187719,65 @@
       "checkedOn": "2026-09-25"
     },
     "pricing_v5En": {
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-29",
       "source_domain": "maxon.net",
       "usage_sensitive": false,
       "location_sensitive": true,
-      "compare_price_monthly_eur": 45.51,
+      "compare_price_monthly_eur": 59.9,
       "official_source_url": "https://www.maxon.net/en/buy?product=red-giant",
       "compare_plan_kind": "seat",
-      "compare_plan_name": "Red Giant (complet, avec Universe)",
+      "compare_plan_name": "Red Giant",
       "price_reliability": "high",
       "verification_status": "official_explicit",
       "cautions": [
-        "No perpetual license is sold anymore; access to all plugins stops if the subscription lapses, and existing After Effects/Premiere projects using Red Giant effects become unusable without renewing.",
-        "Pricing may vary by region and is subject to periodic exchange-rate adjustments according to Maxon's own buy page."
+        "Observed French store prices include the highest potential VAT; final cart price and regional rates may differ.",
+        "Plugin-dependent project files may require an active license to edit or render effects."
       ],
       "plans": [
         {
           "planKey": "red-giant-universe",
-          "displayName": "Red Giant (complet, avec Universe)",
-          "summary": "$85/mo billed monthly. Per user.",
+          "displayName": "Red Giant",
+          "summary": "French store annual billing: €718.80, equivalent to €59.90/month.",
           "featureHighlights": [
-            "Includes the full Red Giant suite: Trapcode, Magic Bullet, VFX, Universe, and Maxon Studio project templates, installed via a single unified installer.",
-            "Monthly billing is $85/month with no commitment; annual billing is $639/year (about $53/month), the officially cheaper option."
+            "Includes Trapcode, Magic Bullet, VFX, Universe and Maxon Studio."
           ],
-          "detailsSourceUrl": "https://www.maxon.net/en/red-giant",
+          "detailsSourceUrl": "https://www.maxon.net/en/buy?product=red-giant",
           "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 53,
-          "nativeCurrency": "USD",
+          "nativeAmount": 59.9,
+          "nativeCurrency": "EUR",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
-          "taxInclusion": "ht",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "taxInclusion": "ttc",
+          "observedMarket": "FR",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "red-giant-monthly",
+          "displayName": "Red Giant (monthly)",
+          "summary": "French store monthly billing: €94.80.",
+          "featureHighlights": [
+            "Includes Trapcode, Magic Bullet, VFX, Universe and Maxon Studio."
+          ],
+          "detailsSourceUrl": "https://www.maxon.net/en/buy?product=red-giant",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 94.8,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "ttc",
+          "observedMarket": "FR",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
+      ],
+      "cautionsEn": [
+        "Observed French store prices include the highest potential VAT; final cart price and regional rates may differ.",
+        "Plugin-dependent project files may require an active license to edit or render effects."
       ]
     },
     "toolTrimRating": {
@@ -187769,18 +187787,18 @@
       "puissance": 4,
       "reversibilite": 2,
       "evidence": {
-        "valeurAjoutee": "À 53-85 USD/mois pour un pack de plus de 50 plugins, le prix est correct pour des studios utilisant plusieurs suites, mais élevé pour un freelance qui n'a besoin que d'un ou deux outils (par ex. seulement les transitions Universe).",
+        "valeurAjoutee": "L'abonnement est à comparer au besoin récurrent de plusieurs familles d'effets ; une solution ciblée peut suffire.",
         "simplicite": "L'installation est désormais unifiée via un seul installeur Red Giant, mais la suite reste composée de dizaines de plugins répartis sur quatre ensembles, donc l'interface globale reste dense.",
         "utilisation": "Une fois installés, les plugins s'intègrent directement dans le panneau d'effets natif et la timeline d'After Effects/Premiere Pro, ce qui garde un flux de travail familier pour les utilisateurs de ces logiciels.",
         "puissance": "Les suites Trapcode (particules), Universe (transitions) et Magic Bullet (couleur) de Red Giant sont des outils établis et reconnus dans l'industrie du motion design et des VFX, couvrant un très large éventail de catégories d'effets.",
-        "reversibilite": "Uniquement en abonnement ; les effets sont intégrés aux fichiers de projet de l'application hôte sous forme de calques dépendants du plugin, donc les projets deviennent inutilisables ou doivent être retravaillés si l'abonnement s'arrête, sans format d'export autonome pour emporter le travail ailleurs."
+        "reversibilite": "Conserver sources et rendus ; modifier ou rendre les effets dépendants peut nécessiter une licence active."
       },
       "evidenceEn": {
-        "valeurAjoutee": "At $53-85/month for a bundle of 50+ plugins the price is fair for studios using several suites, but steep for a freelancer who only needs one or two tools (e.g. just Universe transitions).",
+        "valeurAjoutee": "Compare recurring suite cost against use of multiple effect categories; a narrower tool may suffice.",
         "simplicite": "Installation is now unified through a single Red Giant installer, but the suite still spans dozens of plugins across four toolsets, so the overall menu and settings surface stays large.",
         "utilisation": "Once installed, the plugins integrate directly into After Effects/Premiere Pro's native effects panel and timeline, which keeps the day-to-day workflow familiar for existing users of those apps.",
         "puissance": "Red Giant's Trapcode (particles), Universe (transitions) and Magic Bullet (color) suites are long-established, well-regarded tools in the motion design and VFX industry, covering a very wide range of effect categories.",
-        "reversibilite": "Subscription-only; effects are baked into host-app project files as plugin-dependent layers, so projects become unusable or need re-editing if the subscription lapses, and there is no standalone export format to take the work elsewhere."
+        "reversibilite": "Keep source files and renders; editing or rendering plugin-dependent effects may require an active license."
       },
       "lastActivityVerifiedOn": "2026-09-25",
       "notedOn": "2026-09-25"
@@ -274901,17 +274919,17 @@
     "timeGainedHoursPerMonth": null,
     "bundle_parent": "ae-red-giant",
     "host_app": "adobe-after-effects",
-    "shortDescription": "Construire un rendu colorimétrique en combinant des outils de correction et des looks personnalisables.",
-    "shortDescriptionEn": "Build a colour treatment by combining correction tools and customisable looks.",
-    "longDescription": "Magic Bullet Looks est un plugin de Red Giant destiné à la postproduction. Sa fonction : construire un rendu colorimétrique en combinant des outils de correction et des looks personnalisables.\n\nCompare le résultat aux fonctions déjà présentes dans ton logiciel hôte. Le bon critère est le contrôle obtenu sur un plan réel, pas le nombre de presets disponibles.\n\nL'accès passe par Red Giant, également inclus dans Maxon One. Ce n'est pas un achat autonome facturé au prix de la suite. Vérifie la compatibilité du plugin avec la version exacte de ton logiciel. Archive les sources et un rendu final pour ne pas dépendre uniquement d'un projet lié au plugin.",
-    "longDescriptionEn": "Magic Bullet Looks is a Red Giant postproduction plugin. Its purpose: build a colour treatment by combining correction tools and customisable looks.\n\nCompare the result with functions already available in your host. Judge control over a real shot rather than the number of available presets.\n\nAccess is through Red Giant, also included in Maxon One. This is not a standalone purchase priced at the cost of the suite. Check the plugin against your exact host version. Archive source material and a final render rather than relying only on a plugin-dependent project.",
+    "shortDescription": "Plugin d'étalonnage créatif Red Giant : plus de 300 looks personnalisables et outils à combiner dans un logiciel hôte compatible.",
+    "shortDescriptionEn": "Red Giant creative grading plugin: 300+ customizable looks and stackable tools in a compatible host.",
+    "longDescription": "Magic Bullet Looks sert à construire une esthétique colorimétrique et optique sur un plan, plutôt qu'à appliquer un filtre définitif. Les plus de 300 presets personnalisables sont des points de départ : combine les outils de couleur, contraste, diffusion et finition dans une chaîne de traitement. Les fonctions documentées comprennent la gestion ACES/OCIO et les scopes.\n\nPour une vidéo de marque à décliner en plusieurs formats, tu peux créer un look sur un plan de référence et l'adapter aux rushs. Fais d'abord la balance et les corrections d'exposition dans ton workflow ; Colorista, dans la même suite, cible davantage ces corrections. Une nouvelle licence ne se justifie pas si des réglages natifs suffisent ou si tu peux étalonner directement dans DaVinci Resolve.\n\nLooks est inclus dans Red Giant et Maxon One, aucun tarif autonome n'a été confirmé. Vérifie ton application et ta version dans la matrice Maxon. Archive les sources et un rendu final pour éviter une dépendance totale au plugin lors des révisions.",
+    "longDescriptionEn": "Magic Bullet Looks builds the color and optical treatment of a shot rather than applying a fixed filter. Its 300+ customizable presets are starting points: combine color, contrast, diffusion and finishing tools in a processing chain. Documented features include ACES/OCIO and scopes.\n\nFor a brand video that needs multiple deliverables, create a look on a reference shot and adapt it to the footage. Balance and correct exposure in your workflow first; Colorista, in the same suite, focuses more on those corrections. A new suite license makes little sense if native controls suffice or you can grade directly in DaVinci Resolve.\n\nLooks is included in Red Giant and Maxon One; no standalone price was confirmed. Check your host application and version against Maxon's matrix. Keep source files and a final render so revisions do not depend entirely on the plugin.",
     "pros": [
-      "Construire un rendu colorimétrique en combinant des outils de correction et des looks personnalisables.",
-      "Intégration au workflow du logiciel hôte compatible."
+      "Plus de 300 looks personnalisables, combinables avec les outils de traitement.",
+      "Gestion ACES/OCIO et scopes documentés."
     ],
     "prosEn": [
-      "Build a colour treatment by combining correction tools and customisable looks.",
-      "Works within a compatible host workflow."
+      "300+ customizable looks alongside stackable processing tools.",
+      "Documented ACES/OCIO support and scopes."
     ],
     "cons": [
       "Licence de suite nécessaire ; aucun prix individuel confirmé.",
@@ -274924,10 +274942,12 @@
       "Editable projects depend on plugin availability."
     ],
     "useCases": [
-      "Construire un rendu colorimétrique en combinant des outils de correction et des looks personnalisables."
+      "Créer une esthétique couleur de référence pour une série de vidéos de marque.",
+      "Adapter un look stylisé aux différents plans d'un montage après correction d'exposition."
     ],
     "useCasesEn": [
-      "Build a colour treatment by combining correction tools and customisable looks."
+      "Create a reference color treatment for a series of brand videos.",
+      "Adapt a stylized look across footage after balancing exposure."
     ],
     "verdict": {
       "keepIf": [
@@ -274950,10 +274970,9 @@
       "threshold": "Test a real shot in your exact host version before subscribing to a suite."
     },
     "alternatives": [
+      "davinci-resolve",
       "red-giant-colorista",
-      "red-giant-mojo",
-      "red-giant-film",
-      "red-giant-cosmo"
+      "red-giant-mojo"
     ],
     "pricing": {
       "free": "Essai de la suite, pas une version gratuite permanente.",
@@ -274964,7 +274983,7 @@
       "paid": "Included in Red Giant. Suite licence required; no standalone price confirmed."
     },
     "pricing_v5": {
-      "verified_on": "2026-09-28",
+      "verified_on": "2026-12-29",
       "source_domain": "maxon.net",
       "usage_sensitive": false,
       "location_sensitive": true,
@@ -274980,7 +274999,7 @@
       "plans": []
     },
     "pricing_v5En": {
-      "verified_on": "2026-09-28",
+      "verified_on": "2026-12-29",
       "source_domain": "maxon.net",
       "usage_sensitive": false,
       "location_sensitive": true,
@@ -275007,14 +275026,14 @@
         "valeurAjoutee": "Construire un rendu colorimétrique en combinant des outils de correction et des looks personnalisables. Analyse documentaire des sources officielles, sans test pratique.",
         "simplicite": "Paramètres documentés ; prise en main non testée. Analyse documentaire des sources officielles, sans test pratique.",
         "utilisation": "Fonction spécialisée, utile surtout lorsque ce besoin revient. Analyse documentaire des sources officielles, sans test pratique.",
-        "puissance": "Contrôles évalués dans le périmètre de cet effet, pas comme un logiciel complet. Analyse documentaire des sources officielles, sans test pratique.",
+        "puissance": "Plus de 300 looks personnalisables et gestion ACES/OCIO documentée ; aucun test pratique ToolTrim.",
         "reversibilite": "Un rendu final reste partageable ; modifier le projet peut nécessiter le plugin et sa licence. Analyse documentaire des sources officielles, sans test pratique."
       },
       "evidenceEn": {
         "valeurAjoutee": "Build a colour treatment by combining correction tools and customisable looks. Documentary review of official sources; not a hands-on test.",
         "simplicite": "Documented controls; usability not tested. Documentary review of official sources; not a hands-on test.",
         "utilisation": "A specialised function, most relevant for recurring needs. Documentary review of official sources; not a hands-on test.",
-        "puissance": "Controls assessed within this effect’s scope, not as a complete application. Documentary review of official sources; not a hands-on test.",
+        "puissance": "300+ customizable looks and documented ACES/OCIO support; no hands-on ToolTrim test.",
         "reversibilite": "A final render can be shared; editing the project may require the plugin and its licence. Documentary review of official sources; not a hands-on test."
       }
     },
@@ -275025,28 +275044,28 @@
       "https://mxwebnuxtprod01.blob.core.windows.net/media/images/Magic_Bullet_Looks_September_2023_Presets.jpg"
     ],
     "seo": {
-      "metaDescription": "Magic Bullet Looks : usages, licence, limites et avis ToolTrim. Construire un rendu colorimétrique en combinant des outils de correction et des looks personnali",
-      "metaDescriptionEn": "Magic Bullet Looks: uses, licensing, limitations and ToolTrim review. Build a colour treatment by combining correction tools and customisable looks.",
+      "metaDescription": "Crée un rendu couleur avec plus de 300 looks personnalisables, ACES/OCIO et scopes. Plugin inclus dans Red Giant, sans tarif seul confirmé.",
+      "metaDescriptionEn": "Build creative grades with 300+ customizable looks, ACES/OCIO and scopes. Included in Red Giant, no confirmed standalone price.",
       "idealForFr": "Construire un rendu colorimétrique en combinant des outils de correction et des looks personnalisables.",
       "idealForEn": "Build a colour treatment by combining correction tools and customisable looks.",
-      "presentationTitleEn": "Magic Bullet Looks: build cinematic color looks",
-      "presentationTitleFr": "Magic Bullet Looks : des looks couleur ciné",
-      "presentationMetaDescriptionEn": "Magic Bullet Looks is a Red Giant plugin to build a color treatment by combining correction tools and customizable looks, inside compatible host apps.",
-      "presentationMetaDescriptionFr": "Magic Bullet Looks est un plugin Red Giant pour construire un rendu colorimétrique en combinant des outils de correction et des looks personnalisables.",
+      "presentationTitleEn": "Magic Bullet Looks: Red Giant color grading plugin",
+      "presentationTitleFr": "Magic Bullet Looks : étalonnage créatif Red Giant",
+      "presentationMetaDescriptionEn": "Build creative grades with 300+ customizable looks, ACES/OCIO and scopes. Included in Red Giant, no confirmed standalone price.",
+      "presentationMetaDescriptionFr": "Crée un rendu couleur avec plus de 300 looks personnalisables, ACES/OCIO et scopes. Plugin inclus dans Red Giant, sans tarif seul confirmé.",
       "prixTitleEn": "Magic Bullet Looks pricing: included in Red Giant",
       "prixTitleFr": "Prix de Magic Bullet Looks : inclus dans Red Giant",
       "prixMetaDescriptionEn": "Magic Bullet Looks pricing: no standalone price confirmed; it comes with the Red Giant subscription, alongside the suite's other effects.",
       "prixMetaDescriptionFr": "Prix de Magic Bullet Looks : aucun prix à l'unité confirmé. Il est fourni avec l'abonnement Red Giant, qui comprend aussi les autres effets de la suite.",
-      "altTitleEn": "Magic Bullet Looks alternatives: Colorista",
-      "altTitleFr": "Alternatives à Magic Bullet Looks : Colorista",
-      "altMetaDescriptionEn": "Is a native effect enough? Colorista, Magic Bullet Mojo and built-in tools compared with Magic Bullet Looks on result, control and licensing.",
-      "altMetaDescriptionFr": "Un effet natif suffit-il ? Colorista, Magic Bullet Mojo et les outils intégrés comparés à Magic Bullet Looks sur le rendu, le contrôle et la licence.",
+      "altTitleEn": "Magic Bullet Looks alternatives: DaVinci Resolve",
+      "altTitleFr": "Alternatives à Magic Bullet Looks : DaVinci Resolve",
+      "altMetaDescriptionEn": "Compare host tools, Resolve and other Red Giant color effects by workflow and creative need.",
+      "altMetaDescriptionFr": "Compare les outils natifs, Resolve et les effets couleur de la suite Red Giant selon le workflow et le besoin créatif.",
       "avisTitleEn": "Magic Bullet Looks review: is it worth it?",
       "avisTitleFr": "Avis Magic Bullet Looks : ce que vaut l'effet",
       "avisMetaDescriptionEn": "Magic Bullet Looks review, rated {rating}: build cinematic color looks within Red Giant; suite license required, performance not tested by ToolTrim.",
       "avisMetaDescriptionFr": "Avis Magic Bullet Looks, noté {rating} : des looks couleur ciné dans Red Giant ; licence de la suite requise, performances non testées par ToolTrim."
     },
-    "description": "Magic Bullet Looks est un plugin de Red Giant destiné à la postproduction. Sa fonction : construire un rendu colorimétrique en combinant des outils de correction et des looks personnalisables.\n\nCompare le résultat aux fonctions déjà présentes dans ton logiciel hôte. Le bon critère est le contrôle obtenu sur un plan réel, pas le nombre de presets disponibles.\n\nL'accès passe par Red Giant, également inclus dans Maxon One. Ce n'est pas un achat autonome facturé au prix de la suite. Vérifie la compatibilité du plugin avec la version exacte de ton logiciel. Archive les sources et un rendu final pour ne pas dépendre uniquement d'un projet lié au plugin.",
+    "description": "Magic Bullet Looks sert à construire une esthétique colorimétrique et optique sur un plan, plutôt qu'à appliquer un filtre définitif. Les plus de 300 presets personnalisables sont des points de départ : combine les outils de couleur, contraste, diffusion et finition dans une chaîne de traitement. Les fonctions documentées comprennent la gestion ACES/OCIO et les scopes.\n\nPour une vidéo de marque à décliner en plusieurs formats, tu peux créer un look sur un plan de référence et l'adapter aux rushs. Fais d'abord la balance et les corrections d'exposition dans ton workflow ; Colorista, dans la même suite, cible davantage ces corrections. Une nouvelle licence ne se justifie pas si des réglages natifs suffisent ou si tu peux étalonner directement dans DaVinci Resolve.\n\nLooks est inclus dans Red Giant et Maxon One, aucun tarif autonome n'a été confirmé. Vérifie ton application et ta version dans la matrice Maxon. Archive les sources et un rendu final pour éviter une dépendance totale au plugin lors des révisions.",
     "substitution_cluster_v2": "red-giant-color"
   },
   {

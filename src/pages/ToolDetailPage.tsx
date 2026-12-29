@@ -28,6 +28,7 @@ import ToolPricingSection from "@/components/tool/ToolPricingSection";
 import EvidenceInfo from "@/components/tool/EvidenceInfo";
 import ToolBundleSection from "@/components/tool/ToolBundleSection";
 import ToolFeaturesBlock from "@/components/tool/ToolFeaturesBlock";
+import EarthStudioAlternativeGuide from "@/components/tool/EarthStudioAlternativeGuide";
 import { MediaCards } from "@/ds/MediaCard/MediaCard";
 import ToolMediaCard from "@/components/tool/ToolMediaCard";
 import { toolTagline } from "@/data/toolTaglines";
@@ -1012,6 +1013,9 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
 
                   {editing?.block(["alternatives", "betterAlternative", "freeAlternative", "downgradePlan", "migrationGuide", "relations"], t("Alternatives et migration", "Alternatives and migration"), { advanced: true })}
                   {!authorMode && <>
+                  {!privateMode && subPage === "alternatives" && tool.slug === "google-earth-studio" && (
+                    <EarthStudioAlternativeGuide lang={lang === "en" ? "en" : "fr"} />
+                  )}
                   {/* All the alternatives, in the catalogue's media cards (26/11/2026: the card system, no
                       carousel): the entry price as the tag, what the tool does as the reason. No category tag:
                       alternatives share the page's category, as on a category page. */}
