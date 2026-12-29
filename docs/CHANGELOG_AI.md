@@ -1,3 +1,7 @@
+## 2026-12-29 · Agents · Guides de connexion complétés (branche `claude/guide-assistant`)
+
+- Après lecture du texte de Toolfolio : l'assistant fait lui-même ce qu'il peut après l'accord, vérifie avec `claude mcp get`, active ToolTrim dans la conversation Claude, et sait quoi faire selon l'erreur. FR et EN, catalogue et Ma stack.
+
 ## 2026-12-29 · Accueil · « Connecter mon assistant » devient un vrai bouton (branche `claude/accueil-assistant`)
 
 - Deuxième bouton clair à côté de « Construire ma stack », avec les logos de Claude et ChatGPT en une seule couleur. « Explorer les outils » est retiré à la demande de Michael : les outils restent dans le menu et plus bas sur la page. Sous 1 400 px, les deux boutons passent l'un sous l'autre, à la même largeur.

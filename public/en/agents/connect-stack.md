@@ -14,7 +14,7 @@ If this address answers “not open yet”, the option is not open. Say so, and 
 1. If you already have the `read_my_stack` tool, call it. If it answers, say My stack is connected and stop there.
 2. If a `tooltrim` server already exists, keep it: it works without an account. This one goes next to it, under the name `tooltrim-stack`.
 3. Follow only the part for the application you are running in. If you do not know which one, ask.
-4. Tell the person what you are about to add, and wait for their agreement before you run a command or change a setting.
+4. Tell the person what you are about to add, and wait for their agreement before you run a command or change a setting. Then do everything your application lets you do yourself: do not hand them a command you can run.
 5. If you have to edit a settings file, add your entry and keep everything else.
 6. Never ask for a password, a code or a token, and never write one anywhere. The person signs in themselves, and they are the one who clicks “Allow reading”.
 
@@ -27,7 +27,7 @@ claude mcp add --transport http --scope user tooltrim-stack https://tooltrim.com
 claude mcp login tooltrim-stack
 ```
 
-The second command opens the browser. Then ask the person to restart Claude Code.
+The second command opens the browser. Then run `claude mcp get tooltrim-stack` to see whether the connection answers. If the tools do not appear in the open session, ask the person to restart Claude Code.
 
 ## Codex
 
@@ -45,6 +45,7 @@ You cannot add it yourself: guide the person, one step at a time.
 1. In Claude, open Customize > Connectors.
 2. Click “Add”, then “Add custom connector”.
 3. Paste `https://tooltrim.com/api/mcp/stack`, confirm, then click “Connect” and agree on the ToolTrim page.
+4. In a chat, click “+”, find ToolTrim under “Connectors” or “Plugins”, and turn it on if it is off.
 
 Claude's free plan accepts a single custom connector: this address also gives the catalogue, so it can replace the other one.
 
@@ -61,6 +62,18 @@ You cannot add it yourself: guide the person, one step at a time.
 Call `read_my_stack` with `lang` = “en”. You should receive the person's tools, or a message saying their stack is empty. A catalogue search does not prove access to My stack. Otherwise give the exact error, and never make up a result.
 
 End with one sentence: either “My stack is connected”, with a question to try (“Where can I save money?”), or the single step that is left.
+
+## If it gets stuck
+
+- The address does not answer, or error 503: ToolTrim may be unavailable. Remove nothing, try once more, then offer to come back later.
+- Error 405 when the address is opened in a browser: this is normal, it is made for assistants.
+- Error 401: the person has to sign in, or access was removed. Start one browser sign-in again, then wait for their agreement.
+- Error 404: the option is not open yet. Offer the catalogue without an account.
+- The search answers with no result: the connection works. Try other words.
+- The server is saved but its tools are missing: restart the application, or open a new chat.
+- The application refuses remote servers, or the team blocks them: say so and stop there. Do not install anything else to get around it.
+
+Give only the next useful step, not the list of what you tried.
 
 ## Remove
 
