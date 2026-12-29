@@ -1,3 +1,9 @@
+## 2026-12-29 · Accueil · Emplacement « Sponsorisé », invisible sans client (branche `claude/project-thread-pb6o88`, local)
+
+- La page Soumettre vend une mise en avant sur l'accueil (« à partir de 99 $ », par le formulaire Contact, sans paiement en ligne), mais l'accueil n'avait pas d'emplacement. Il vient de `catalogPlacements.ts`, comme Outils et les catégories : `{ placement: "home", slug, sponsored: true, until }`, trois au plus.
+- Sans entrée payée, rien ne s'affiche, ni titre ni espace. Avec une entrée : titre « Sponsorisé », étiquette sur chaque outil, et la phrase qui dit que la note n'en dépend pas. Une entrée sans `sponsored` ou terminée est ignorée.
+- `catalogPlacements` sort du paquet partagé du catalogue, pour ne pas le charger sur l'accueil.
+
 ## 2026-12-29 · Confiance · Liens à commission annoncés partout où ils apparaissent (branche `claude/project-thread-pb6o88`, local)
 
 - La fiche outil était seule à le dire. La même phrase (`mentionCommission`) est maintenant sous « Ouvrir … » dans Ma stack, sous les boutons des comparatifs, en tête des guides concernés et à côté de chacun de leurs liens. FR et EN, seulement quand un lien rapporte vraiment.

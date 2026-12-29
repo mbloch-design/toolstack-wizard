@@ -2621,7 +2621,8 @@ export default defineConfig(({ mode, isSsrBuild }) => {
           if (id.includes("/src/data/posts-en.json")) return "data-posts-en";
           // Catalogue helpers shared by /tools and the category pages: one
           // chunk instead of one per module (the artefact has a file budget).
-          if (/\/src\/(data\/(catalogPlacements|catalogNeeds|toolTaglines)\.ts|data\/tool_demand\.json|lib\/(catalogFilters|categorySeo)\.ts)/.test(id)) return "catalog-shared";
+          // catalogPlacements stays out: the homepage reads it too, and must not load the catalogue for it.
+          if (/\/src\/(data\/(catalogNeeds|toolTaglines)\.ts|data\/tool_demand\.json|lib\/(catalogFilters|categorySeo)\.ts)/.test(id)) return "catalog-shared";
           // The design system (src/ds): one chunk, not one JS + CSS pair per component shared by two pages (file budget, 11/11/2026).
           if (id.includes("/src/ds/") && !/\.(stories|test)\./.test(id)) return "ds";
           return undefined;
