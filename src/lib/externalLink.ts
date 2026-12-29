@@ -178,7 +178,11 @@ export function safeUntrackedSource(href: string | null | undefined, affiliate?:
   return target;
 }
 
-export const affiliateDisclosureText = (lang: string): string => lang === "fr"
+export const affiliateDisclosureText = (lang: string, slug?: string): string => slug === 'b12'
+  ? (lang === 'fr'
+      ? "ToolTrim est affilié à B12 et peut percevoir une commission si vous achetez via ce lien. La note éditoriale reste indépendante."
+      : "ToolTrim is a B12 affiliate and may earn a commission if you purchase through this link. The editorial rating remains independent.")
+  : lang === "fr"
   ? "Lien affilié : ToolTrim peut percevoir une commission si vous achetez via ce lien. La note éditoriale reste indépendante."
   : "Affiliate link: ToolTrim may receive a commission if you purchase through this link. The editorial rating remains independent.";
 

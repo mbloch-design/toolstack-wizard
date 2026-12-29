@@ -17,6 +17,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import { setSeoTags, setMeta, setHreflang, setNoindex, cleanupSeo, SEO_BASE } from "@/lib/seo";
 import { isToolSubpageIndexable } from "@/lib/toolSubpageSeo";
 import { trackEvent } from "@/lib/analytics";
+import { resolveAwinPlacement } from "@/lib/awinPlacement";
 import { trackToolOutboundClick } from "@/lib/affiliateOutbound";
 import { FEATURED_COMPARISONS } from "@/data/comparisons";
 import { getToolDomain, getDomainFromUrl, formatPriceLabel, isOneTimePrice, resolveVerdict, resolveToolOverview } from "@/lib/toolUtils";
@@ -456,7 +457,9 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
   const domain        = getDomainFromUrl(tool.websiteUrl) || getToolDomain(tool);
   const safeAffiliateUrl = safeExternalUrl(tool.affiliateLink);
   const safeWebsiteUrl = safeExternalUrl(tool.websiteUrl);
-  const primaryCtaUrl = safeAffiliateUrl || safeWebsiteUrl;
+  const primaryCtaUrl = (privateMode ? safeAffiliateUrl : resolveAwinPlacement({
+    slug: tool.slug || tool.id, lang, context: 'fiche', fallback: safeAffiliateUrl,
+  })) || safeWebsiteUrl;
   const primaryIsAffiliate = isAffiliateDestination(primaryCtaUrl, safeAffiliateUrl, safeWebsiteUrl);
   const officialWebsiteUrl = safeUntrackedSource(safeWebsiteUrl, safeAffiliateUrl, safeWebsiteUrl);
   const isFree        = displayPrice === 0 && !tool.pricing?.paid;
@@ -693,7 +696,7 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                         </a>}
                         {!privateMode && <PinToolButton slug={tool.slug || tool.id} label={tool.name} t={t} labelMode="full" flyFrom=".td-hero-logo" />}
                         </div>
-                        {!authorMode && primaryIsAffiliate && <small id="tool-affiliate-disclosure" className="td-stack-note">{affiliateDisclosureText(lang)}</small>}
+                        {!authorMode && primaryIsAffiliate && <small id="tool-affiliate-disclosure" className="td-stack-note">{affiliateDisclosureText(lang, tool.slug || tool.id)}</small>}
                         {!privateMode && <ToolStackOverlapNote tool={tool} prefix={prefix} lang={lang} t={t} />}
                       </div>
 
@@ -970,7 +973,7 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                   {pricingDetail && <ToolPricingAnswer detail={pricingDetail} />}
                   <ToolPricingSection
                     tool={tool} displayPrice={displayPrice}
-                    lang={lang} t={t} controlledCurrency={currency} editing={editing}
+                    lang={lang} t={t} controlledCurrency={currency} editing={editing} enablePlacementLinks={!privateMode}
                     onOfficialClick={(href) => trackOutbound("tool_pricing", "official_pricing", href)}
                     onAffiliateClick={(href) => trackOutbound("tool_pricing_offer", "affiliate_offer", href, href)}
                   />
@@ -1409,7 +1412,7 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
               {primaryCtaUrl && <a className="td-next-primary" href={primaryCtaUrl} target="_blank" rel={relPourLienOutil(primaryCtaUrl, tool.affiliateLink, tool.websiteUrl)} onClick={() => trackOutbound("tool_next_step", "visit_tool")}>
                 {primaryCtaLabel}<ExternalLink aria-hidden />
               </a>}
-              {primaryIsAffiliate && <small className="td-stack-note">{affiliateDisclosureText(lang)}</small>}
+              {primaryIsAffiliate && <small className="td-stack-note">{affiliateDisclosureText(lang, tool.slug || tool.id)}</small>}
               {clusterTools[0] && <Link className="td-next-alt" to={`${prefix}/tool/${clusterTools[0].slug || clusterTools[0].id}`} onClick={() => trackAlternative(clusterTools[0].slug || clusterTools[0].id, "tool_next_step")}>
                 <ToolLogo tool={clusterTools[0]} size={28} />
                 <span>{t("Alternative la plus proche :", "Closest alternative:")} <strong>{clusterTools[0].name}</strong></span>

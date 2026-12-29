@@ -4,6 +4,7 @@ import type { Currency } from "@/lib/currencyRates";
 import type { Tool } from "@/data/types";
 import { ExternalLink, Package } from "@/lib/icons";
 import { hasConfirmedFreeTier, hasGenuineFreeTier, isPlaceholderPricingText, isPriceUndisclosed } from "@/lib/pricing";
+import { resolveAwinPlacement } from "@/lib/awinPlacement";
 import { affiliateDisclosureText, isAffiliateDestination, relExterne, relPourLienOutil, safeExternalUrl, safeUntrackedSource } from "@/lib/externalLink";
 import { localizePlanName } from "@/lib/planNames";
 import { useCurrency } from "@/hooks/useCurrency";
@@ -23,6 +24,7 @@ interface Props {
   onAffiliateClick?: (href: string) => void;
   controlledCurrency?: Currency;
   editing?: CatalogEditingPresentation;
+  enablePlacementLinks?: boolean;
 }
 
 /** A plan's content is often one long comma list. Split it into short lines at
@@ -76,7 +78,7 @@ function isUntranslated(en: { free?: string; paid?: string } | null | undefined,
   return en.paid === fr.paid && FRENCH_MARKERS.test(en.paid);
 }
 
-export default function ToolPricingSection({ tool, displayPrice, lang, t, onOfficialClick, onAffiliateClick, controlledCurrency, editing }: Props) {
+export default function ToolPricingSection({ tool, displayPrice, lang, t, onOfficialClick, onAffiliateClick, controlledCurrency, editing, enablePlacementLinks = false }: Props) {
   const { currency: contextCurrency } = useCurrency();
   const currency = controlledCurrency ?? contextCurrency;
   const pricingRoot = lang === "en" ? "pricing_v5En" : "pricing_v5";
@@ -113,7 +115,11 @@ export default function ToolPricingSection({ tool, displayPrice, lang, t, onOffi
   const hasFree = hasConfirmedFreeTier(tool) && !isPlaceholderPricingText(pricing?.free);
   const hasPaid = pricing?.paid && !pricing.paid.toLowerCase().includes("non public") && !isPlaceholderPricingText(pricing.paid);
   const affiliateCandidate = safeExternalUrl(pv5?.affiliate_url) || safeExternalUrl(tool.affiliateLink);
-  const affiliateUrl = isAffiliateDestination(affiliateCandidate, affiliateCandidate, tool.websiteUrl) ? affiliateCandidate : undefined;
+  const affiliateUrl = isAffiliateDestination(affiliateCandidate, affiliateCandidate, tool.websiteUrl)
+    ? (enablePlacementLinks && !editing ? resolveAwinPlacement({
+        slug: tool.slug || tool.id, lang, context: 'pricing', fallback: affiliateCandidate,
+      }) : affiliateCandidate)
+    : undefined;
   const isOneTime = pv5?.compare_plan_kind === "one_time";
   // Même calcul que le titre et la description (toolSeo.ts) : le montant
   // publié par l'éditeur dans sa devise, sans conversion. Le bloc convertissait
@@ -282,7 +288,7 @@ export default function ToolPricingSection({ tool, displayPrice, lang, t, onOffi
               {t("Découvrir les offres (lien affilié)", "Explore plans (affiliate link)")}
               <ExternalLink aria-hidden />
             </a>
-            <span>{affiliateDisclosureText(lang || "fr")}</span>
+            <span>{affiliateDisclosureText(lang || "fr", tool.slug || tool.id)}</span>
           </>}
         </p>
       )}

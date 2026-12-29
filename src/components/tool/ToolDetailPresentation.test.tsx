@@ -304,3 +304,15 @@ it('separates the official site from the paid CTA on the actual public fiche and
   expect(events[1][1]).toMatchObject({is_affiliate:false,destination_domain:'example.com',cta_location:'tool_facts_rail'});
   expect(JSON.stringify(events)).not.toContain('fixture-token');
 });
+
+it('renders the verified PDF Agile primary href on its public EN fiche and no replacement of the evidence link', () => {
+  loaders.summaries.mockReturnValue({tools:[]});
+  loaders.categories.mockReturnValue({categories:[]});
+  const Presentation = present();
+  const tool=mapToolFromJson({...raw,id:'pdf-agile',slug:'pdf-agile',name:'PDF Agile',websiteUrl:'https://www.pdfagile.com/',affiliateLink:'https://tidd.ly/4iWjapP',longDescriptionEn:'Actual product description.',useCases:['Public tool workflow'],useCasesEn:['Public tool workflow']});
+  const {container}=render(<MemoryRouter><Presentation tool={tool} tools={[]} categories={[]} lang="en" currency="USD" subPage="presentation" privateMode={false}/></MemoryRouter>);
+  const hero=container.querySelector<HTMLAnchorElement>('.td-hero-site-link');
+  expect(new URL(hero!.href).searchParams.get('clickref')).toBe('tt-pdf-agile-en-fiche');
+  expect(hero).toHaveAttribute('rel','sponsored noopener noreferrer');
+  expect(container.querySelector('.td-editorial-official-link')).toHaveAttribute('href','https://www.pdfagile.com/');
+});
