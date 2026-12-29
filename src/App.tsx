@@ -1,3 +1,4 @@
+import { FAST_TRACK_LANG_KEY } from "@/lib/fastTrack";
 import { loadStackPage } from "@/lib/stackPageLoader";
 import AccountExperienceProvider from "@/components/account/AccountExperienceProvider";
 import { lazy, Suspense } from "react";
@@ -449,15 +450,16 @@ function RedirectCategoryToEn() {
   return <Navigate to={`/en/category/${slug}`} replace />;
 }
 
-/** Creem's Return URL has no language segment; recover it from the saved draft and re-enter the flow. */
+/** Creem's Return URL has no language segment: the saved draft knows it, then the fast-track link (its draft is already sent), then the browser. */
 function RedirectSubmitReturn() {
   const location = useLocation();
-  let lang = "fr";
+  let lang = /^fr\b/i.test(window.navigator.language) ? "fr" : "en";
   try {
     const draft = window.localStorage.getItem("tt_submit_draft");
-    if (draft) lang = JSON.parse(draft).lang === "en" ? "en" : "fr";
+    const known = draft ? JSON.parse(draft).lang ?? "fr" : window.localStorage.getItem(FAST_TRACK_LANG_KEY);
+    if (known) lang = known === "en" ? "en" : "fr";
   } catch {
-    // ignore malformed/unavailable storage, fall back to fr
+    // ignore malformed/unavailable storage, keep the browser's language
   }
   return <Navigate to={`/${lang}/submit${location.search}`} replace />;
 }
