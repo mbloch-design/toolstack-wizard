@@ -43,6 +43,10 @@ export function appCategoryFor(tool: any): string {
 }
 
 export function operatingSystemFor(tool: any): string | undefined {
+  const documented = Array.isArray(tool?.operatingSystems)
+    ? tool.operatingSystems.filter((os: unknown): os is string => typeof os === "string" && !!os.trim())
+    : [];
+  if (documented.length) return documented.join(", ");
   const host = String(tool?.host_app || "").toLowerCase();
   if (host === "macos") return "macOS";
   if (host) return undefined;
@@ -211,6 +215,18 @@ export function toolSoftwareApplicationSchema(params: {
     (isFr ? `${name} : avis ToolTrim.` : `${name} review by ToolTrim.`);
   const os = operatingSystemFor(tool);
   const offers = buildToolOffersFor(tool, toolOfferPrice(tool, lang), productUrl, currency);
+  // AggregateOffer retains the displayed free-to-reference amount. Clarify
+  // the cycle in the description instead of presenting it as an upfront fee.
+  const figmaAnnual = (tool.slug || tool.id) === "figma"
+    && tool.pricing_v5?.plans?.some((p: any) => p.planKey === "professional-full-seat" &&
+      p.isComparePlan && p.billingCommitment === "annual_prepaid" && p.billingPeriod === "monthly");
+  const localizedOffers = offers && figmaAnnual
+    ? { ...offers, description: isFr
+        ? "Starter gratuit ; tarif du siège Professional Full en équivalent mensuel, facturé à l’année."
+        : "Free Starter; Professional Full seat reference price is a monthly equivalent, billed annually." }
+    : offers && ["typeform", "sanity", "moosend"].includes(tool.slug || tool.id) && tool.pricing_v5?.plans?.length
+      ? { ...offers, description: isFr ? tool.pricing?.paid : tool.pricingEn?.paid }
+      : offers;
 
   return {
     "@context": "https://schema.org",
@@ -224,7 +240,7 @@ export function toolSoftwareApplicationSchema(params: {
     description: toolSeoDescription(tool, "presentation", lang, TOOL_SCHEMA_YEAR),
     applicationCategory: appCategoryFor(tool),
     ...(os ? { operatingSystem: os } : {}),
-    ...(offers ? { offers } : {}),
+    ...(localizedOffers ? { offers: localizedOffers } : {}),
     mainEntityOfPage: { "@type": "WebPage", "@id": canonicalUrl },
     ...(hasScore
       ? {

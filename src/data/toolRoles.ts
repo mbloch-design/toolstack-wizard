@@ -107,6 +107,7 @@ export const TOOL_ROLES: Record<string, [fr: string, en: string]> = {
   qonto: ["Compte bancaire pro", "Business bank account"],
   milanote: ["Tableaux d'idées visuels", "Visual idea boards"],
   "magnific-ai": ["Agrandissement d'images par IA", "AI image upscaling"],
+  "magnific": ["Création et agrandissement d'images par IA", "AI image creation and upscaling"],
   logseq: ["Notes reliées en local", "Linked local notes"],
   madmapper: ["Vidéo projetée sur des surfaces", "Projection mapping"],
   touchdesigner: ["Visuels interactifs en temps réel", "Real-time interactive visuals"],

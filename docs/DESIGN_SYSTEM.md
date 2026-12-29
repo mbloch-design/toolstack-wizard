@@ -4,7 +4,7 @@ Référence du système de design éditorial. Mis à jour au fil des sessions.
 
 ---
 
-## Storybook est la référence (6 nov. 2026)
+## Storybook est la référence locale (6 nov. 2026 ; local-only depuis le 29 déc. 2026)
 
 Les vrais composants React sont la seule source. Chacun est montré, testé et validé dans tous ses états réels avant d'arriver sur le site. Spec : `docs/superpowers/specs/2026-11-06-design-process-design.md`. Plan : `docs/superpowers/plans/2026-11-06-design-process-plan.md`.
 
@@ -15,10 +15,10 @@ Les vrais composants React sont la seule source. Chacun est montré, testé et v
 2. Stories d'abord, à partir des pires données.
 3. Composant, jusqu'à ce que `lint:ds`, `test:ds` et `typecheck` passent.
 4. Revue indépendante : un sous-agent design-review qui n'a pas écrit le code reçoit les captures et la liste de contrôle (coupures, vides, alignements, contrastes, langue, ton).
-5. Validation de Michael dans Storybook. Les captures validées deviennent les références (workflow « Visual baselines », lancé à la main avec la note de validation).
+5. Validation de Michael dans Storybook. Les captures validées restent des références de revue locale. Le workflow « Visual baselines » ne concerne que les captures des pages agents réellement rendues.
 6. Intégration : la page importe le composant sans style ajouté, et l'ancien code est supprimé dans le même commit.
 
-**Typographie « délicate » (9 nov. 2026, validée par Michael).** Elle remplace la règle 400/500 du 29 oct. Graisses fines par rôle (`--tt-w-*` dans `src/ds/tokens.css`), compensées à l'œil : plus un texte est petit, plus il prend un cran. 64 : 280, 42 : 300, 21 : 400, 17 : 430, libellés et boutons 16 : 440, texte clair sur l'encre : 420, puces et étiquettes 14 : 460, capitales 12 : 480, texte 16 : 370, note 14 : 390, emphase : 470 ; 30 de moins en sombre. Inter pour toute l'interface et la lecture (Inter Tight serre trop sous 21 px), interlettrage d'Inter : −0,011 em à 16, −0,004 em à 14. Uncut Sans de −0,012 em (17) à −0,032 em (64). Une police de rôle se pose toujours avec son jeton `--tt-*-tracking`, et un `font: inherit` avec `letter-spacing: inherit`. Spécimen : Storybook, Fondations / Typographie. `audit:typo-ds` bloque tout écart en CI.
+**Typographie « délicate » (9 nov. 2026, validée par Michael).** Elle remplace la règle 400/500 du 29 oct. Graisses fines par rôle (`--tt-w-*` dans `src/ds/tokens.css`), compensées à l'œil : plus un texte est petit, plus il prend un cran. 64 : 280, 42 : 300, 21 : 400, 17 : 430, libellés et boutons 16 : 440, texte clair sur l'encre : 420, puces et étiquettes 14 : 460, capitales 12 : 480, texte 16 : 370, note 14 : 390, emphase : 470 ; 30 de moins en sombre. Inter pour toute l'interface et la lecture (Inter Tight serre trop sous 21 px), interlettrage d'Inter : −0,011 em à 16, −0,004 em à 14. Uncut Sans de −0,012 em (17) à −0,032 em (64). Une police de rôle se pose toujours avec son jeton `--tt-*-tracking`, et un `font: inherit` avec `letter-spacing: inherit`. Spécimen : Storybook, Fondations / Typographie. `audit:typo-ds` signale tout écart au cours de la revue locale.
 
 **Trois étages (9 nov. 2026).**
 - Atomes : `src/ds/atoms.module.css`, composés par `composes`. Texte (`eyebrow`, `titleM`, `label`, `text`, `note`, `strong`), surfaces (`tile` : carte du tableau ; `raised` : carte blanche soulevée), `focus`. Jetons de fondation : `--tt-focus-ring` / `--tt-focus-offset`, `--tt-press` / `--tt-press-round`, `--tt-disabled`, `--tt-badge-cut`, icônes `--tt-icon-xs` à `--tt-icon-xl` et `--tt-icon-stroke(-bold)`. Stylelint impose les jetons aussi pour `outline` et `outline-offset`. Pages Storybook « Fondations » : Typographie, Couleurs (contrastes calculés en direct), Espacements, Surfaces, Icônes, États, Mouvement.
@@ -30,8 +30,9 @@ Les vrais composants React sont la seule source. Chacun est montré, testé et v
 - `npm run lint:ds` : Stylelint, uniquement des jetons, ni `!important` ni `:global`.
 - `npm run build-storybook && npm run audit:typo-ds` : sur chaque story (390 clair, 1280 clair et sombre), tout texte visible suit la règle typographique : tailles 64/42/21/17/16/14 (12 en capitales seulement), graisses 400/500 (370/470 en sombre), familles, interlettrage, aucun texte gris. `TYPO_PROBE=1` injecte un faux texte pour prouver que l'audit voit les écarts.
 - `npm run test:ds` : en vrai navigateur, sur chaque story, les invariants de mise en page (aucun mot coupé, aucun montant séparé de son unité marquée `data-nowrap`, rien qui dépasse de son parent) et l'accessibilité (axe, bloquant).
-- `npm run build-storybook && npm run test:visual` : captures de chaque story en 3 largeurs, FR/EN, clair/sombre. Comparées au pixel en CI uniquement, dans l'image Playwright 1.58.2 (`visual/__screenshots__`). En local, elles sont écrites dans `visual/__local__/` pour être regardées.
-- CI : job « Design system » de `preprod-ci.yml`.
+- `npm run build-storybook && npm run test:visual` : captures de chaque story en 3 largeurs, FR/EN, clair/sombre. Les captures restent dans `visual/__local__/` pour la revue locale, sans comparaison CI.
+- `npm run typecheck:storybook`, `npm run audit:ds-usage` : contrôles locaux des stories et de leur usage, inchangés sur le fond.
+- CI : job « Design system » de `preprod-ci.yml` conserve `lint:ds` et `test:ds:ci` (tests indépendants des stories dans un navigateur réel). Le build de l’application, les tests de tokens, d’accessibilité des parcours et les références des pages agents restent obligatoires ; Storybook n’est ni construit ni testé ni déployé en CI.
 
 **Ce qui est gelé.** La planche HTML (`design-system/planche.html`, artefact) n'est plus la référence : elle reste lisible jusqu'à la migration de Ma stack, puis elle sera archivée. On ne pose plus d'étiquette `planche-validee-*`.
 

@@ -2,6 +2,7 @@ const PRIVATE_QUERY_PARAMS = new Set([
   "email", "name", "displayname", "fullname", "givenname", "familyname",
   "code", "state", "nonce", "error", "errorcode", "errordescription", "sessionid",
   "returnto", "redirectto", "redirecturi",
+  "checkoutid", "orderid", "customerid", "subscriptionid", "productid", "requestid", "signature",
 ]);
 function privateQueryKey(key: string): boolean {
   const normalized = key.replace(/[_-]/g, "").toLowerCase();

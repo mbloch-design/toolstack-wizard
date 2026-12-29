@@ -23,6 +23,14 @@ export const comparisonOffers: Record<string, { name: string; url: string; affil
     { name: 'Kit', url: kitAffiliateUrl, affiliated: true },
     { name: 'GetResponse', url: 'https://try.getresponsetoday.com/k3g20w6hpboy', affiliated: true },
   ],
+  'mailchimp-vs-getresponse': [
+    { name: 'Mailchimp', url: 'https://mailchimp.com/', affiliated: false },
+    { name: 'GetResponse', url: 'https://try.getresponsetoday.com/k3g20w6hpboy', affiliated: true },
+  ],
+  'mailchimp-vs-brevo': [
+    { name: 'Mailchimp', url: 'https://mailchimp.com/', affiliated: false },
+    { name: 'Brevo', url: 'https://get.brevo.com/k11w0iqmh2r0-m7y3c', affiliated: true },
+  ],
   ...creativeOffers,
   ...websiteOffers,
   'getresponse-vs-brevo': [
@@ -50,6 +58,8 @@ const crmSources = [
 const videoSources = [
   { label: 'FlexClip · Pricing', url: 'https://www.flexclip.com/pricing.html' },
   { label: 'Canva · Video editor', url: 'https://www.canva.com/video-editor/' },
+  { label: 'FlexClip · Video editor plan benefits', url: 'https://help.flexclip.com/en/articles/7226714-video-editor-plan-benefits' },
+  { label: 'Canva · Video export', url: 'https://www.canva.com/help/download-as-video/' },
 ];
 
 export const affiliateComparisonGuides: Record<string, Record<'fr' | 'en', ComparisonDecisionGuide>> = {
@@ -174,19 +184,19 @@ export const affiliateComparisonGuides: Record<string, Record<'fr' | 'en', Compa
   },
   'flexclip-vs-canva': {
     fr: {
-      checkedAt: '2026-09-27', scope: '',
-      intro: 'FlexClip vs Canva : faut-il un outil centré sur la vidéo ou conserver un espace de création polyvalent ? Comparez un même clip, son export et les ressources réellement utilisées.',
+      checkedAt: '2026-12-29', scope: '',
+      intro: 'Pour une vidéo en 1080p, Canva Free peut suffire avec des ressources gratuites. FlexClip Free est limité à 720p. Si tu produis régulièrement des clips marketing, compare les quotas de stock et de crédits IA de FlexClip avant d’ajouter un abonnement.',
       scenarios: [
         { situation: 'Vidéo récurrente', choice: 'FlexClip pour un travail centré sur la vidéo', reason: 'À essayer si vos livrables récurrents sont des clips marketing plutôt que des présentations ou documents.', limit: 'Résolution, médias stock et crédits IA dépendent du plan. Un abonnement ne signifie pas génération IA illimitée.' },
         { situation: 'Création polyvalente', choice: 'Canva pour rester dans votre espace créatif', reason: 'Si vos modèles et votre marque y sont déjà organisés, commencez par son éditeur vidéo avant d’ajouter un abonnement.', limit: 'Un export gratuit sans filigrane suppose de ne pas utiliser d’éléments payants.' },
       ],
       criteria: [
-        { title: 'Format livré', a: 'Éditeur vidéo en ligne ; Plus en 1080p, Business en 4K.', b: 'Montage vidéo avec timeline multicouche et export MP4 ou GIF.', takeaway: 'Fixez résolution, durée et ratio dans le brief avant le test.', source: 1 },
+        { title: 'Format livré', a: 'Free en 720p, Plus en 1080p, Business en 4K.', b: 'Export MP4 gratuit en 1080p par défaut avec des ressources gratuites.', takeaway: 'Ne payez pas un abonnement uniquement pour le 1080p si Canva Free répond déjà au brief.', source: 4 },
         { title: 'Ressources', a: 'Quotas distincts pour stock, stockage et crédits IA.', b: 'Les éléments gratuits et Pro ne donnent pas les mêmes conditions d’export.', takeaway: 'Vérifiez les ressources dans le projet final, pas seulement dans la bibliothèque.', source: 2 },
         { title: 'Choix pratique', a: 'Mesurez le temps nécessaire pour passer du brief au clip exporté.', b: 'Comptez aussi le temps économisé en réutilisant vos modèles existants.', takeaway: 'Ce protocole départage votre usage ; aucun test de vitesse ToolTrim n’est revendiqué.' },
       ],
       prices: [
-        { label: 'Tester gratuitement', a: 'Free : export 720p.', b: 'Export sans filigrane avec des éléments gratuits.', note: 'Faites un export complet pour voir si le gratuit répond à votre besoin.' },
+        { label: 'Tester gratuitement', a: 'Free : export 720p.', b: 'Export MP4 1080p par défaut, sans filigrane avec des éléments gratuits.', note: 'Pour un premier clip en Full HD, essayez Canva Free avant d’acheter un plan FlexClip.' },
         { label: 'Paiement annuel', a: 'Plus : 143,88 $US/an. Business : 239,88 $US/an.', b: 'Canva Pro : montant local à confirmer au paiement ; aucun montant unique vérifié ici.', note: 'FlexClip : équivalents de 11,99 et 19,99 $US/mois, mais paiement annuel. Ce ne sont pas des forfaits mensuels sans engagement.' },
       ],
       priceNote: 'FlexClip : montants annuels observés le 27 septembre 2026, conservés en USD. Aucune conversion en EUR ni comparaison de prix Canva non vérifié. Contrôlez taxes, licences des médias, quotas et renouvellement.',
@@ -202,19 +212,19 @@ export const affiliateComparisonGuides: Record<string, Record<'fr' | 'en', Compa
       alternatives: [{ slug: 'descript', name: 'Descript', reason: 'Montage de contenus parlés.' }], sources: videoSources,
     },
     en: {
-      checkedAt: '2026-09-27', scope: '',
-      intro: 'FlexClip vs Canva: do you need a video-focused tool or a broader creative workspace? Compare the same clip, its export and the assets actually used.',
+      checkedAt: '2026-12-29', scope: '',
+      intro: 'For a 1080p video, Canva Free may be enough if you use free assets. FlexClip Free is limited to 720p. If you regularly produce marketing videos, compare FlexClip’s stock and AI-credit limits before adding another subscription.',
       scenarios: [
         { situation: 'Recurring video work', choice: 'FlexClip for video-focused production', reason: 'Worth trying when your recurring deliverables are marketing clips rather than presentations or documents.', limit: 'Resolution, stock assets and AI credits vary by plan. A subscription does not mean unlimited AI generation.' },
         { situation: 'Broader creative work', choice: 'Canva for your existing creative workspace', reason: 'If your templates and brand already live there, start with its video editor before adding a subscription.', limit: 'Watermark-free exports on Free require avoiding paid elements.' },
       ],
       criteria: [
-        { title: 'Deliverable', a: 'Online video editor; Plus offers 1080p, Business 4K.', b: 'Multi-layer video timeline with MP4 or GIF export.', takeaway: 'Set resolution, duration and aspect ratio before the test.', source: 1 },
+        { title: 'Deliverable', a: 'Free offers 720p; Plus 1080p; Business 4K.', b: 'Free default 1080p MP4 export with free assets.', takeaway: 'Do not buy another subscription just for 1080p if Canva Free already meets the brief.', source: 4 },
         { title: 'Assets', a: 'Separate allowances for stock, storage and AI credits.', b: 'Free and Pro elements have different export conditions.', takeaway: 'Check assets in the finished project, not just the library.', source: 2 },
         { title: 'Practical fit', a: 'Measure the time from brief to exported clip.', b: 'Include time saved by reusing existing templates.', takeaway: 'This tests your workflow; no hands-on ToolTrim speed benchmark is claimed.' },
       ],
       prices: [
-        { label: 'Try for free', a: 'Free: 720p export.', b: 'Watermark-free export using free elements.', note: 'Finish an export to check whether Free meets your needs.' },
+        { label: 'Try for free', a: 'Free: 720p export.', b: 'Default 1080p MP4 export, watermark-free with free assets.', note: 'For an initial Full HD clip, try Canva Free before buying a FlexClip plan.' },
         { label: 'Annual payment', a: 'Plus: US$143.88/year. Business: US$239.88/year.', b: 'Canva Pro: confirm local pricing at checkout; no single amount verified here.', note: 'FlexClip equivalents are US$11.99 and US$19.99/month, paid annually. These are not flexible monthly subscriptions.' },
       ],
       priceNote: 'FlexClip annual amounts observed on 27 September 2026, retained in USD. No EUR conversion or unverified Canva price comparison. Check taxes, asset licences, allowances and renewal.',

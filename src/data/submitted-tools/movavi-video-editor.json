@@ -1,0 +1,307 @@
+{
+  "id": "movavi-video-editor",
+  "slug": "movavi-video-editor",
+  "name": "Movavi Video Editor",
+  "websiteUrl": "https://www.movavi.com/video-editor-edits/",
+  "affiliateLink": "",
+  "category": "creation",
+  "tool_type": "satellite",
+  "substitutable": true,
+  "substitution_cluster_v2": "content-creation",
+  "covers": [
+    "montage-video",
+    "montage-video-court",
+    "creation-contenu-video"
+  ],
+  "functional_needs": [
+    "montage-video",
+    "montage-video-court",
+    "creation-contenu-video"
+  ],
+  "alternatives": [
+    "davinci-resolve",
+    "flexclip",
+    "adobe-premiere-pro"
+  ],
+  "soloRelevance": "high",
+  "teamRelevance": "medium",
+  "description": "Monter des démonstrations, des interviews et des contenus courts sur PC ou Mac.",
+  "tagline": {
+    "fr": "Monter des démonstrations, des interviews et des contenus courts sur PC ou Mac.",
+    "en": "Edit product demos, interviews and short videos on Windows or Mac."
+  },
+  "toolTrimRating": {
+    "valeurAjoutee": 3,
+    "simplicite": 3,
+    "utilisation": 3,
+    "puissance": 3,
+    "reversibilite": 2,
+    "evidence": {
+      "valeurAjoutee": "Un éditeur réunit fonctions de montage et d'audio ; intérêt économique dépend de la licence Business. Source : https://www.movavi.com/video-editor-edits/ et https://help.movavi.com/kb/license-usage-rules/license-types-personal-business-and-educational",
+      "simplicite": "Timeline et outils assistés documentés ; apprentissage réel non testé. Source : https://www.movavi.com/video-editor-edits/",
+      "utilisation": "Usages et limites d'export de l'essai documentés ; exécution non testée. Source : https://www.movavi.com/video-editor-edits/",
+      "puissance": "Fonctions de suivi, réduction du bruit et coupes ; workflow avancé non validé. Source : https://www.movavi.com/video-editor-plus/buy-now.html",
+      "reversibilite": "Licence à vie liée à la version et export vidéo ; échange de projets tiers non établi. Source : https://help.movavi.com/kb/license-usage-rules/subscription-vs-lifetime-license-whats-the-difference et https://www.movavi.com/video-editor-edits/"
+    },
+    "evidenceEn": {
+      "valeurAjoutee": "One editor covers editing and audio; economic value depends on Business licensing. Source: https://www.movavi.com/video-editor-edits/ and https://help.movavi.com/kb/license-usage-rules/license-types-personal-business-and-educational",
+      "simplicite": "Timeline and assisted tools documented; learning time not tested. Source: https://www.movavi.com/video-editor-edits/",
+      "utilisation": "Use cases and trial restrictions documented; execution not tested. Source: https://www.movavi.com/video-editor-edits/",
+      "puissance": "Tracking, noise reduction and editing tools documented; advanced workflow not verified. Source: https://www.movavi.com/video-editor-plus/buy-now.html",
+      "reversibilite": "Lifetime rights are version-specific; editable project interchange not established. Source: https://help.movavi.com/kb/license-usage-rules/subscription-vs-lifetime-license-whats-the-difference and https://www.movavi.com/video-editor-edits/"
+    },
+    "notedOn": "2026-12-29",
+    "lastActivityVerifiedOn": null
+  },
+  "lifecycle": {
+    "status": "active",
+    "checkedOn": "2026-12-29",
+    "note": null
+  },
+  "research": {
+    "researchedOn": "2026-12-29",
+    "sources": 6
+  },
+  "shortDescription": "Monter des démonstrations, des interviews et des contenus courts sur PC ou Mac.",
+  "longDescription": "Movavi Video Editor est un logiciel de montage pour Windows et macOS. Il rassemble les coupes, titres, transitions et traitements audio dans une timeline, avec des fonctions assistées de recadrage, suppression d'arrière-plan et réduction du bruit. L'intérêt pour un indépendant qui monte ses propres contenus est de pouvoir produire une vidéo complète sans empiler les logiciels.\n\nLa question décisive n'est pourtant pas le nombre d'effets, mais le droit d'utiliser la licence. Pour des vidéos commandées par un client ou produites au nom d'une entreprise, Movavi exige une licence Business. Une licence personnelle peut suffire pour une chaîne YouTube personnelle monétisée à condition de créditer Movavi et de faire un lien vers son site, selon les conditions de l'éditeur. Ne confonds pas cette exception avec le travail pour une marque.\n\nAvant de choisir, monte une courte interview à partir de tes propres fichiers, exporte-la et vérifie les sous-titres, le son et les codecs. L'essai peut limiter l'export et ajouter un filigrane. Le prix des effets payants est séparé du logiciel : ne les prends que s'ils remplacent un achat nécessaire. Évaluation documentaire, sans essai pratique.",
+  "pricing": {
+    "free": "Essai limité, pas de formule gratuite pérenne. Selon le build, filigrane et/ou durée d'export limitée.",
+    "paid": "Business : tarif public de 94,95 $US TTC/an pour l'offre affichée Video Editor 2024 Business ; vérifier la version et le tarif actuel avant achat. L'offre personnelle affichée à 19,95 $US/mois ne couvre pas les prestations clients. Licence personnelle annuelle ou à vie disponible selon l'offre."
+  },
+  "pros": [
+    "Montage, titrage, transitions et traitements audio réunis dans un éditeur.",
+    "Fonctions de montage assisté, notamment réduction du bruit et suivi de mouvement.",
+    "Versions Windows et macOS ; licence annuelle ou à vie pour la gamme personnelle."
+  ],
+  "cons": [
+    "Licence Business nécessaire pour les prestations professionnelles, y compris les indépendants.",
+    "Essai avec restrictions d'export selon la version ; pas de gratuit permanent.",
+    "Les effets premium ont leur propre abonnement ; la licence à vie ne garantit pas les futures versions majeures.",
+    "Export d'un projet éditable vers les autres monteurs non établi par les sources consultées."
+  ],
+  "useCases": [
+    "Assembler une vidéo de présentation produit avec titres et plans de coupe.",
+    "Monter une interview pour son site avec nettoyage de l'audio.",
+    "Décliner un extrait court à partir d'un contenu existant."
+  ],
+  "relevantFor": [
+    "Indépendants qui montent leurs contenus",
+    "Petites équipes marketing",
+    "Créateurs vidéo occasionnels"
+  ],
+  "verdict": {
+    "keepIf": [
+      "Tu privilégies les coupes, titres et retouches courantes sur ordinateur.",
+      "Tu as vérifié le tarif Business pour ton usage professionnel."
+    ],
+    "avoidIf": [
+      "Tu veux une chaîne de postproduction avancée ou un logiciel gratuit pérenne.",
+      "Tes clients demandent des projets éditables compatibles avec leur NLE : vérifie d'abord les échanges de projet."
+    ],
+    "threshold": "Si tu factures une vidéo, compare l'offre Business avec DaVinci Resolve gratuit avant de choisir.",
+    "billingTraps": [
+      {
+        "title": "La licence personnelle est-elle suffisante pour mes clients ?",
+        "text": "Non selon les conditions de Movavi : une utilisation professionnelle nécessite Business, même en freelance. Le tarif personnel ne constitue pas un devis pour ton activité."
+      },
+      {
+        "title": "L'essai des effets vaut-il l'achat du logiciel ?",
+        "text": "Non. Les effets premium sont un service distinct. L'offre consultée annonce 7 jours d'essai puis 49,95 $US/mois pour Movavi Effects. Vérifie que cette option n'est pas ajoutée si tu ne la veux pas."
+      }
+    ]
+  },
+  "shortDescriptionEn": "Edit product demos, interviews and short videos on Windows or Mac.",
+  "longDescriptionEn": "Movavi Video Editor is a desktop editor for Windows and macOS. Cuts, titles, transitions and audio tools share a timeline, alongside assisted reframing, background removal and noise reduction. For an independent creator, the appeal is finishing a video without maintaining several editing apps.\n\nThe key buying decision is licensing, not the number of effects. Movavi requires a Business license for client work or videos made on behalf of a company. Its terms allow monetized videos on a personal YouTube channel under the personal license if Movavi is credited and linked; that exception does not cover work for a brand.\n\nBefore paying, edit a short interview using your own footage and check captions, sound and codec support on export. Trial builds can limit output and add a watermark. Premium effects are sold separately, so only consider them if they replace assets you actually need to buy. This is a documentation-based assessment, not a hands-on test.",
+  "pricingEn": {
+    "free": "Restricted trial, no permanent free tier. Depending on the build, exports may be watermarked and/or limited in duration.",
+    "paid": "Business: the listing for Video Editor 2024 Business displays $94.95/year including VAT; confirm the current version and price before purchase. The $19.95/month personal offer does not cover client work. Annual and lifetime personal options are advertised."
+  },
+  "prosEn": [
+    "Cuts, titles, transitions and audio adjustments in one editor.",
+    "Assisted editing tools such as noise reduction and motion tracking.",
+    "Windows and macOS versions; personal annual and lifetime licensing options."
+  ],
+  "consEn": [
+    "Business licensing required for professional client work, including freelancers.",
+    "Trial export restrictions; no permanent free tier.",
+    "Premium effects are separately licensed; a lifetime license does not include future major releases.",
+    "Editable project exchange with other editing apps is not established by the reviewed documentation."
+  ],
+  "useCasesEn": [
+    "Assemble a product demo with captions and cutaways.",
+    "Edit an interview for your own website and clean up its audio.",
+    "Cut a short excerpt from an existing recording."
+  ],
+  "relevantForEn": [
+    "Independent content creators",
+    "Small marketing teams",
+    "Occasional video editors"
+  ],
+  "verdictEn": {
+    "keepIf": [
+      "You primarily edit, title and clean up video on a desktop.",
+      "You have confirmed the Business price for your intended professional use."
+    ],
+    "avoidIf": [
+      "You need a high-end finishing workflow or a permanent free editor.",
+      "Your clients require editable projects compatible with their NLE; confirm interchange first."
+    ],
+    "threshold": "If you invoice for video work, compare Business pricing with the free DaVinci Resolve edition.",
+    "billingTraps": [
+      {
+        "title": "Will a personal license cover my client work?",
+        "text": "Not under Movavi's published terms: professional use requires Business, including freelancers. The personal price is not a quote for a commercial project."
+      },
+      {
+        "title": "Is the effects trial part of the editor?",
+        "text": "No. Premium effects have separate billing. The offer reviewed lists seven trial days followed by $49.95/month for Movavi Effects. Check that the add-on is not selected if you do not need it."
+      }
+    ]
+  },
+  "seo": {
+    "metaDescriptionFr": "Monter des démonstrations, des interviews et des contenus courts sur PC ou Mac.",
+    "presentationTitleFr": "Movavi Video Editor : montage vidéo sur PC et Mac",
+    "presentationMetaDescriptionFr": "Monter des démonstrations, des interviews et des contenus courts sur PC ou Mac.",
+    "prixTitleFr": "Prix Movavi : licence Business ou personnelle ?",
+    "prixMetaDescriptionFr": "Licences personnelles et Business, abonnement ou achat unique : vérifie les droits professionnels et les effets séparés.",
+    "altTitleFr": "Alternatives à Movavi Video Editor",
+    "altMetaDescriptionFr": "DaVinci Resolve, FlexClip et Premiere Pro selon le type de montage et de projet.",
+    "avisTitleFr": "Avis Movavi Video Editor : pour quel montage ?",
+    "avisMetaDescriptionFr": "Movavi Video Editor, {rating} : montage, limites de licence et export. Évaluation documentaire.",
+    "idealForFr": "Indépendants qui montent leurs contenus, Petites équipes marketing, Créateurs vidéo occasionnels",
+    "metaDescriptionEn": "Edit product demos, interviews and short videos on Windows or Mac.",
+    "presentationTitleEn": "Movavi Video Editor: desktop video editing",
+    "presentationMetaDescriptionEn": "Edit product demos, interviews and short videos on Windows or Mac.",
+    "prixTitleEn": "Movavi pricing: Business or personal license?",
+    "prixMetaDescriptionEn": "Check professional usage rights, subscription and lifetime options, and separately billed effects.",
+    "altTitleEn": "Movavi Video Editor alternatives",
+    "altMetaDescriptionEn": "DaVinci Resolve, FlexClip and Premiere Pro for different editing workflows.",
+    "avisTitleEn": "Movavi Video Editor review",
+    "avisMetaDescriptionEn": "Movavi Video Editor, {rating}: editing, licensing and export limitations. Documentation-based assessment.",
+    "idealForEn": "Independent content creators, Small marketing teams, Occasional video editors"
+  },
+  "pricing_v5": {
+    "compare_price_monthly_eur": null,
+    "compare_plan_name": "Business : prix actuel à confirmer",
+    "compare_plan_kind": "paid",
+    "price_reliability": "medium",
+    "verification_status": "official_contextual",
+    "verified_on": "2026-12-29",
+    "official_source_url": "https://www.movavi.com/business-video-editor/buynow.html",
+    "source_domain": "www.movavi.com",
+    "location_sensitive": true,
+    "usage_sensitive": true,
+    "cautions": [
+      "Tarif Business actuel à confirmer ; offre affichée datée 2024. Le prix personnel n'est pas représentatif du coût professionnel."
+    ],
+    "plans": [
+      {
+        "planKey": "business",
+        "displayName": "Business",
+        "nativeAmount": null,
+        "nativeCurrency": null,
+        "billingPeriod": null,
+        "billingCommitment": null,
+        "summary": "Offre Business affichée : 94,95 $US/an TTC pour la version 2024 ; vérifier offre actuelle.",
+        "detailsSourceUrl": "https://www.movavi.com/business-video-editor/buynow.html",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": true,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": null,
+        "priceStatus": "unknown"
+      },
+      {
+        "planKey": "personal-monthly",
+        "displayName": "Personal (monthly)",
+        "nativeAmount": 19.95,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "summary": "Usage non professionnel ; voir exception YouTube personnelle.",
+        "detailsSourceUrl": "https://www.movavi.com/video-editor-plus/buy-now.html",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "taxInclusion": "ttc",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      }
+    ]
+  },
+  "pricing_v5En": {
+    "compare_price_monthly_eur": null,
+    "compare_plan_name": "Business: confirm current price",
+    "compare_plan_kind": "paid",
+    "price_reliability": "medium",
+    "verification_status": "official_contextual",
+    "verified_on": "2026-12-29",
+    "official_source_url": "https://www.movavi.com/business-video-editor/buynow.html",
+    "source_domain": "www.movavi.com",
+    "location_sensitive": true,
+    "usage_sensitive": true,
+    "cautions": [
+      "Current Business price needs confirmation; the listed offer refers to 2024. Personal pricing is not a professional price."
+    ],
+    "plans": [
+      {
+        "planKey": "business",
+        "displayName": "Business",
+        "nativeAmount": null,
+        "nativeCurrency": null,
+        "billingPeriod": null,
+        "billingCommitment": null,
+        "summary": "Business listing: $94.95/year incl. VAT for 2024; confirm current version.",
+        "detailsSourceUrl": "https://www.movavi.com/business-video-editor/buynow.html",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": true,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": null,
+        "priceStatus": "unknown"
+      },
+      {
+        "planKey": "personal-monthly",
+        "displayName": "Personal (monthly)",
+        "nativeAmount": 19.95,
+        "nativeCurrency": "USD",
+        "billingPeriod": "monthly",
+        "billingCommitment": "monthly",
+        "summary": "Non-professional use; see personal YouTube exception.",
+        "detailsSourceUrl": "https://www.movavi.com/video-editor-plus/buy-now.html",
+        "pricingUnit": "seat",
+        "isFree": false,
+        "isComparePlan": false,
+        "taxInclusion": "ttc",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      }
+    ]
+  },
+  "verticals": [
+    "motion-video",
+    "createur-contenu"
+  ],
+  "prescription_quality": "question",
+  "prescription_context_questions": [
+    "publishing_frequency",
+    "distribution_requirement"
+  ],
+  "defaultMonthlyPrice": 0,
+  "operatingSystems": [
+    "Windows",
+    "macOS"
+  ]
+}

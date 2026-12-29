@@ -17,6 +17,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 import { setSeoTags, setMeta, setHreflang, setNoindex, cleanupSeo, SEO_BASE } from "@/lib/seo";
 import { isToolSubpageIndexable } from "@/lib/toolSubpageSeo";
 import { trackEvent } from "@/lib/analytics";
+import { resolveAwinPlacement } from "@/lib/awinPlacement";
+import { trackToolOutboundClick } from "@/lib/affiliateOutbound";
 import { FEATURED_COMPARISONS } from "@/data/comparisons";
 import { getToolDomain, getDomainFromUrl, formatPriceLabel, isOneTimePrice, resolveVerdict, resolveToolOverview } from "@/lib/toolUtils";
 import { stripLeadingEmoji } from "@/lib/text";
@@ -28,6 +30,7 @@ import ToolPricingSection from "@/components/tool/ToolPricingSection";
 import EvidenceInfo from "@/components/tool/EvidenceInfo";
 import ToolBundleSection from "@/components/tool/ToolBundleSection";
 import ToolFeaturesBlock from "@/components/tool/ToolFeaturesBlock";
+import EarthStudioAlternativeGuide from "@/components/tool/EarthStudioAlternativeGuide";
 import { MediaCards } from "@/ds/MediaCard/MediaCard";
 import ToolMediaCard from "@/components/tool/ToolMediaCard";
 import { toolTagline } from "@/data/toolTaglines";
@@ -53,6 +56,7 @@ import { getGuidesForTool } from "@/lib/toolGuides";
 import { getStacksForTool } from "@/lib/toolStacks";
 import { buildPricingDetail, isPricingDetailPilot } from "@/lib/toolPricingDetail";
 import { ToolPricingAnswer, ToolPricingExtras } from "@/components/tool/ToolPricingDetail";
+import { hasIntentPilot, ToolIntentPilot } from "@/components/tool/ToolIntentPilot";
 import ToolJsonLd from "@/components/tool/ToolJsonLd";
 import PinToolButton from "@/components/PinToolButton";
 import StickyDecisionCard from "@/components/tool/StickyDecisionCard";
@@ -61,7 +65,7 @@ import ToolExplorePanel from "@/components/tool/ToolExplorePanel";
 import ToolStackOverlapNote from "@/components/tool/ToolStackOverlapNote";
 import toolAccents from "@/data/toolAccents.json";
 import TapstitchDecision from "@/components/tool/TapstitchDecision";
-import { lienAvecCommission, mentionCommission, relPourLienOutil, safeExternalUrl } from "@/lib/externalLink";
+import { affiliateDisclosureText, isAffiliateDestination, lienAvecCommission, relPourLienOutil, safeExternalUrl, safeUntrackedSource } from "@/lib/externalLink";
 import { splitRatingEvidence, collectRatingSources } from "@/lib/ratingEvidence";
 import { hasEditorialSubstance } from "@/lib/editorialSubstance";
 import { toolPageHeadingSuffix, toolSeoDescription, toolSeoTitle, type ToolSeoPage } from "@/lib/toolSeo";
@@ -453,7 +457,13 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
   const domain        = getDomainFromUrl(tool.websiteUrl) || getToolDomain(tool);
   const safeAffiliateUrl = safeExternalUrl(tool.affiliateLink);
   const safeWebsiteUrl = safeExternalUrl(tool.websiteUrl);
-  const primaryCtaUrl = safeAffiliateUrl || safeWebsiteUrl;
+  const primaryCtaUrl = (privateMode ? safeAffiliateUrl : resolveAwinPlacement({
+    slug: tool.slug || tool.id, lang, context: 'fiche', fallback: safeAffiliateUrl,
+  })) || safeWebsiteUrl;
+  // lienAvecCommission also catches a sheet whose only recorded site is its referral link (Prezi, Landingi, LearnWorlds).
+  const primaryIsAffiliate = isAffiliateDestination(primaryCtaUrl, safeAffiliateUrl, safeWebsiteUrl) || lienAvecCommission(primaryCtaUrl);
+  const earlyAffiliateDisclosure = !privateMode && !authorMode && primaryIsAffiliate && (tool.slug || tool.id) === "getresponse";
+  const officialWebsiteUrl = safeUntrackedSource(safeWebsiteUrl, safeAffiliateUrl, safeWebsiteUrl);
   const isFree        = displayPrice === 0 && !tool.pricing?.paid;
   const primaryCtaLabel = tool.slug === "tapstitch" ? t("Créer mon premier produit", "Create my first product") : (lang === "en" ? tool.affiliateCtaLabelEn : tool.affiliateCtaLabelFr) || t(`Visiter ${tool.name}`, `Visit ${tool.name}`);
   // The bottom bar already names the tool next to its logo: its button only
@@ -461,15 +471,11 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
   const mobileCtaLabel = tool.slug !== "tapstitch" && !(lang === "en" ? tool.affiliateCtaLabelEn : tool.affiliateCtaLabelFr)
     ? t("Visiter le site", "Visit site")
     : primaryCtaLabel;
-  const trackOutbound = (location: string, label: string) => !privateMode && trackEvent("outbound_tool_click", {
-    tool_slug: tool.slug || tool.id,
-    tool_name: tool.name,
-    cta_location: location,
-    cta_label: label,
-    destination_domain: getDomainFromUrl(primaryCtaUrl),
-    language: lang,
-    is_affiliate: Boolean(safeAffiliateUrl && primaryCtaUrl === safeAffiliateUrl),
-  });
+  const trackOutbound = (location: string, label: string, href = primaryCtaUrl, declaredAffiliate = safeAffiliateUrl) => {
+    if (privateMode || !href) return;
+    trackToolOutboundClick({ href, toolSlug: tool.slug || tool.id, lang, location, label,
+      isAffiliate: isAffiliateDestination(href, declaredAffiliate, safeWebsiteUrl) });
+  };
   const trackAlternative = (to: string, source: string) => !privateMode && trackEvent("alternative_click", { tool_slug: tool.slug || tool.id, to_slug: to, source });
   const hasFreeplan   = hasGenuineFreeTier(tool.pricing?.free);
   // Was `!!(tool.pricing?.free && tool.pricing?.paid)` — pure truthiness,
@@ -509,7 +515,8 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
     (tool as any).verticals?.length > 0;
   const showEditorialOverview = !!editing || hasEditorialIntro || hasEditorialFacts;
   const isPresentation = subPage === "presentation";
-  const showAnalysis = !!editing || isPresentation || subPage === "avis";
+  const intentPilot = !privateMode && !editing && !authorMode && !previewMode && hasIntentPilot(tool);
+  const showAnalysis = !!editing || isPresentation || (subPage === "avis" && !intentPilot);
   const showPricing = !!editing || isPresentation || subPage === "prix";
   const showAlternatives = !!editing || isPresentation || subPage === "alternatives";
   const showDeepDive = !!editing || isPresentation;
@@ -610,15 +617,8 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                 target="_blank"
                 rel={relPourLienOutil(primaryCtaUrl, tool.affiliateLink, tool.websiteUrl)}
                 className="td-localnav-cta"
-                onClick={() => !privateMode && trackEvent("outbound_tool_click", {
-                  tool_slug: tool.slug || tool.id,
-                  tool_name: tool.name,
-                  cta_location: "tool_local_nav",
-                  cta_label: primaryCtaLabel,
-                  destination_domain: getDomainFromUrl(primaryCtaUrl),
-                  language: lang,
-                  is_affiliate: Boolean(safeAffiliateUrl && primaryCtaUrl === safeAffiliateUrl),
-                })}
+                aria-describedby={primaryIsAffiliate ? "tool-affiliate-disclosure" : undefined}
+                onClick={() => trackOutbound("tool_local_nav", "visit_tool")}
               >
                 {primaryCtaLabel}
               </a>
@@ -676,6 +676,7 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                               <strong className="td-hero-promo-code">{tool.promoCode}</strong>
                             </span>}
                           </div>
+                          {earlyAffiliateDisclosure && <small id="tool-affiliate-disclosure" className="td-stack-note">{affiliateDisclosureText(lang, "getresponse")}</small>}
                           {(tool.shortDescription || editing) && (
                             <DescriptionTag className="td-hero-desc">
                               {editing ? editing.field([lang === "en" ? "shortDescriptionEn" : "shortDescription"], t(tool.shortDescription, (tool as any).shortDescriptionEn || tool.shortDescription)) : t(tool.shortDescription, (tool as any).shortDescriptionEn || tool.shortDescription)}
@@ -690,22 +691,15 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                           target="_blank"
                           rel={relPourLienOutil(primaryCtaUrl, tool.affiliateLink, tool.websiteUrl)}
                           className="td-hero-site-link"
-                          onClick={() => !privateMode && trackEvent("outbound_tool_click", {
-                            tool_slug: tool.slug || tool.id,
-                            tool_name: tool.name,
-                            cta_location: "tool_hero",
-                            cta_label: primaryCtaLabel,
-                            destination_domain: getDomainFromUrl(primaryCtaUrl),
-                            language: lang,
-                            is_affiliate: Boolean(safeAffiliateUrl && primaryCtaUrl === safeAffiliateUrl),
-                          })}
+                          aria-describedby={primaryIsAffiliate ? "tool-affiliate-disclosure" : undefined}
+                          onClick={() => trackOutbound("tool_hero", "visit_tool")}
                         >
                           {primaryCtaLabel}
                           <ExternalLink aria-hidden />
                         </a>}
                         {!privateMode && <PinToolButton slug={tool.slug || tool.id} label={tool.name} t={t} labelMode="full" flyFrom=".td-hero-logo" />}
                         </div>
-                        {!authorMode && lienAvecCommission(primaryCtaUrl) && <div className="td-hero-actions"><small>{mentionCommission(lang)}</small></div>}
+                        {!authorMode && primaryIsAffiliate && !earlyAffiliateDisclosure && <small id="tool-affiliate-disclosure" className="td-stack-note">{affiliateDisclosureText(lang, tool.slug || tool.id)}</small>}
                         {!privateMode && <ToolStackOverlapNote tool={tool} prefix={prefix} lang={lang} t={t} />}
                       </div>
 
@@ -757,6 +751,8 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                 </Link>
               ))}
             </nav>}
+
+            {intentPilot && subPage === "avis" && <ToolIntentPilot tool={tool} lang={lang === "fr" ? "fr" : "en"} kind="review" basePath={baseToolPath} />}
 
             {/* Editorial overview: the reference layout is reproduced inside
                 the content itself — analysis on the left, factual rail on the
@@ -856,18 +852,10 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                     )}
                   </dl>
 
-                  {!authorMode && primaryCtaUrl && (
+                  {!authorMode && officialWebsiteUrl && (
                     <section className="td-editorial-fact-group">
                       <h3>{t("Lien", "Link")}</h3>
-                      <a className="td-editorial-official-link" href={primaryCtaUrl} target="_blank" rel={relPourLienOutil(primaryCtaUrl, tool.affiliateLink, tool.websiteUrl)} onClick={() => !privateMode && trackEvent("outbound_tool_click", {
-                        tool_slug: tool.slug || tool.id,
-                        tool_name: tool.name,
-                        cta_location: "tool_facts_rail",
-                        cta_label: "official_website",
-                        destination_domain: getDomainFromUrl(primaryCtaUrl),
-                        language: lang,
-                        is_affiliate: Boolean(safeAffiliateUrl && primaryCtaUrl === safeAffiliateUrl),
-                      })}>
+                      <a className="td-editorial-official-link" href={officialWebsiteUrl} target="_blank" rel={relPourLienOutil(officialWebsiteUrl, tool.affiliateLink, tool.websiteUrl)} onClick={() => trackOutbound("tool_facts_rail", "official_website", officialWebsiteUrl)}>
                         <span>{t("Site officiel", "Official website")}</span>
                         <ExternalLink aria-hidden />
                       </a>
@@ -988,11 +976,13 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                   {pricingDetail && <ToolPricingAnswer detail={pricingDetail} />}
                   <ToolPricingSection
                     tool={tool} displayPrice={displayPrice}
-                    lang={lang} t={t} controlledCurrency={currency} editing={editing}
-                    onOfficialClick={() => trackOutbound("tool_pricing", "official_pricing")}
+                    lang={lang} t={t} controlledCurrency={currency} editing={editing} enablePlacementLinks={!privateMode}
+                    onOfficialClick={(href) => trackOutbound("tool_pricing", "official_pricing", href)}
+                    onAffiliateClick={(href) => trackOutbound("tool_pricing_offer", "affiliate_offer", href, href)}
                   />
                   {editing?.block(["pricing", "pricingEn", "defaultMonthlyPrice", "pricing_v5", "pricing_v5En"], t("Sources, textes et paramètres tarifaires", "Pricing sources, descriptions and settings"), { advanced: true, omit: ["plans"] })}
                   {pricingDetail && <ToolPricingExtras detail={pricingDetail} toolName={tool.name} t={t} />}
+                  {intentPilot && subPage === "prix" && <ToolIntentPilot tool={tool} lang={lang === "fr" ? "fr" : "en"} kind="pricing" basePath={baseToolPath} />}
                   <ToolBillingTrapsBlock tool={tool} lang={lang} t={t} />
                   {!authorMode && <ToolBundleSection controlled={privateMode} tool={tool} tools={tools} lang={lang} t={t} />}
                   {subPage === "prix" && renderSubpageLinks("prix")}
@@ -1013,6 +1003,9 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
 
                   {editing?.block(["alternatives", "betterAlternative", "freeAlternative", "downgradePlan", "migrationGuide", "relations"], t("Alternatives et migration", "Alternatives and migration"), { advanced: true })}
                   {!authorMode && <>
+                  {!privateMode && subPage === "alternatives" && tool.slug === "google-earth-studio" && (
+                    <EarthStudioAlternativeGuide lang={lang === "en" ? "en" : "fr"} />
+                  )}
                   {/* All the alternatives, in the catalogue's media cards (26/11/2026: the card system, no
                       carousel): the entry price as the tag, what the tool does as the reason. No category tag:
                       alternatives share the page's category, as on a category page. */}
@@ -1254,7 +1247,7 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                       )}
 
                       {!authorMode && primaryCtaUrl && <div className="td-decision-cta">
-                        <a className="td-decision-cta-main" href={primaryCtaUrl} target="_blank" rel={relPourLienOutil(primaryCtaUrl, tool.affiliateLink, tool.websiteUrl)} onClick={() => trackOutbound("tool_review", "decided_visit")}>
+                        <a className="td-decision-cta-main" aria-describedby={primaryIsAffiliate ? "tool-affiliate-disclosure" : undefined} href={primaryCtaUrl} target="_blank" rel={relPourLienOutil(primaryCtaUrl, tool.affiliateLink, tool.websiteUrl)} onClick={() => trackOutbound("tool_review", "decided_visit")}>
                           {t(`Ta décision est prise ? Visiter ${tool.name}`, `Decided? Visit ${tool.name}`)}<ExternalLink aria-hidden />
                         </a>
                         <Link className="td-decision-cta-alt" to={`${baseToolPath}/alternatives`} onClick={() => trackAlternative("alternatives_page", "tool_review")}>
@@ -1408,15 +1401,8 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                   rel={relPourLienOutil(primaryCtaUrl, tool.affiliateLink, tool.websiteUrl)}
                   className="td-mobile-actionbar-cta"
                   aria-label={primaryCtaLabel}
-                  onClick={() => !privateMode && trackEvent("outbound_tool_click", {
-                    tool_slug: tool.slug || tool.id,
-                    tool_name: tool.name,
-                    cta_location: "tool_mobile_bar",
-                    cta_label: mobileCtaLabel,
-                    destination_domain: getDomainFromUrl(primaryCtaUrl),
-                    language: lang,
-                    is_affiliate: Boolean(safeAffiliateUrl && primaryCtaUrl === safeAffiliateUrl),
-                  })}
+                  aria-describedby={primaryIsAffiliate ? "tool-affiliate-disclosure" : undefined}
+                  onClick={() => trackOutbound("tool_mobile_bar", "visit_tool")}
                 >
                   <span>{mobileCtaLabel}</span>
                   <ExternalLink aria-hidden />
@@ -1426,9 +1412,10 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
 
             {!authorMode && <div className="td-sidebar-mobile td-reading-actions">
               <h2 className="td-title">{t("Ta prochaine étape.", "Your next step.")}</h2>
-              {primaryCtaUrl && <a className="td-next-primary" href={primaryCtaUrl} target="_blank" rel={relPourLienOutil(primaryCtaUrl, tool.affiliateLink, tool.websiteUrl)} onClick={() => trackOutbound("tool_next_step", primaryCtaLabel)}>
+              {primaryCtaUrl && <a className="td-next-primary" href={primaryCtaUrl} target="_blank" rel={relPourLienOutil(primaryCtaUrl, tool.affiliateLink, tool.websiteUrl)} onClick={() => trackOutbound("tool_next_step", "visit_tool")}>
                 {primaryCtaLabel}<ExternalLink aria-hidden />
               </a>}
+              {primaryIsAffiliate && <small className="td-stack-note">{affiliateDisclosureText(lang, tool.slug || tool.id)}</small>}
               {clusterTools[0] && <Link className="td-next-alt" to={`${prefix}/tool/${clusterTools[0].slug || clusterTools[0].id}`} onClick={() => trackAlternative(clusterTools[0].slug || clusterTools[0].id, "tool_next_step")}>
                 <ToolLogo tool={clusterTools[0]} size={28} />
                 <span>{t("Alternative la plus proche :", "Closest alternative:")} <strong>{clusterTools[0].name}</strong></span>

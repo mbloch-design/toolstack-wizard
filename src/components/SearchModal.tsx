@@ -77,7 +77,7 @@ function writeRecent(list: string[]) {
 
 const GROUP_LIMITS = { tool: 6, compare: 4, stack: 3, category: 3, guide: 3 };
 
-export function SearchModal({ onClose: close }: { onClose: () => void }) {
+export function SearchModal({ onClose: close, returnFocusTo }: { onClose: () => void; returnFocusTo?: HTMLElement | null }) {
   const { t, prefix, lang } = useLang();
   // Sortie courte (120 ms) avant de démonter : la fenêtre se retire au lieu
   // de disparaître d'un coup. Immédiate si l'utilisateur réduit les animations.
@@ -107,7 +107,7 @@ export function SearchModal({ onClose: close }: { onClose: () => void }) {
   const previousFocusRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
-    previousFocusRef.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    previousFocusRef.current = returnFocusTo ?? (document.activeElement instanceof HTMLElement ? document.activeElement : null);
     const focusTimer = window.setTimeout(() => inputRef.current?.focus(), 30);
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
@@ -128,9 +128,9 @@ export function SearchModal({ onClose: close }: { onClose: () => void }) {
       window.clearTimeout(focusTimer);
       document.body.style.overflow = previousOverflow;
       document.removeEventListener("keydown", onKey);
-      previousFocusRef.current?.focus();
+      if (previousFocusRef.current?.isConnected) previousFocusRef.current.focus();
     };
-  }, [onClose]);
+  }, [onClose, returnFocusTo]);
 
   const toolBySlug = useMemo(() => new Map(tools.map((tool) => [tool.slug || tool.id, tool])), [tools]);
   // Système ToolTrim, les verbes : face à la stack de la personne, un résultat

@@ -20,7 +20,7 @@ import { useLang } from "@/hooks/useLang";
 import { useStackPins } from "@/hooks/useStackPins";
 import logoToolTrim from "@/assets/logo-tooltrim.svg";
 import pictoToolTrim from "@/assets/picto-logo.svg";
-import { SearchModal } from "@/components/SearchModal";
+import DeferredSearchModal from "@/components/v2shell/DeferredSearchModal";
 import Footer from "@/components/Footer";
 import { getLanguageSwitchPath } from "@/lib/seo";
 import { TopbarBreadcrumbContext, type TopbarBreadcrumbItem } from "@/contexts/TopbarBreadcrumbContext";
@@ -74,6 +74,13 @@ export default function AppShellV2({ children }: { children: ReactNode }) {
   const menuOpener = useRef<HTMLElement | null>(null);
   const openMenu = () => { menuOpener.current = document.activeElement instanceof HTMLElement ? document.activeElement : null; setMenuOpen(true); };
   const [searchOpen, setSearchOpen] = useState(false);
+  const searchOpener = useRef<HTMLElement | null>(null);
+  const openSearch = useCallback((opener?: HTMLElement | null) => {
+    if (searchOpen) return;
+    searchOpener.current = opener ?? (document.activeElement instanceof HTMLElement ? document.activeElement : null);
+    setSearchOpen(true);
+  }, [searchOpen]);
+  const closeSearch = useCallback(() => setSearchOpen(false), []);
   // The labelled navigation is the canonical desktop state. The compact rail
   // remains available as a deliberate choice and is remembered per browser.
   // Read the stored choice in the first render, not after mounting: most pages
@@ -180,12 +187,12 @@ export default function AppShellV2({ children }: { children: ReactNode }) {
     const onKey = (event: KeyboardEvent) => {
       if (!isAdmin && (event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
         event.preventDefault();
-        setSearchOpen(true);
+        openSearch();
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [isAdmin]);
+  }, [isAdmin, openSearch]);
 
   // De 641 à 1 180 px, la barre est une colonne imposée pour laisser la place
   // au contenu. Elle peut quand même se déplier : elle pousse alors le contenu,
@@ -305,7 +312,7 @@ export default function AppShellV2({ children }: { children: ReactNode }) {
                 : <Link to={prefix || "/"} aria-label="ToolTrim" className="shell-phone-logo"><img className="shell-logo-full" src={logoToolTrim} alt="ToolTrim" width={110} height={24} /></Link>)
               : isHome ? <HomeGreeting /> : breadcrumb ? <Crumbs link={RouterLink} homeIcon={<Home />} label={t("Fil d’Ariane", "Breadcrumb")} items={breadcrumb.map((item) => ({ label: item.label, to: item.href }))} /> : null}
             end={<>
-              <SearchTrigger label={t("Rechercher", "Search")} shortcut={shortcut} onClick={() => setSearchOpen(true)} />
+              <SearchTrigger label={t("Rechercher", "Search")} shortcut={shortcut} onClick={() => openSearch(topbarRef.current?.querySelector<HTMLButtonElement>("button[aria-keyshortcuts]") ?? null)} />
               {!phone && <ShellAccountMenu languageHref={languageHref} />}
               {!phone && <StackLink link={RouterLink} to={stackHref} label={cartLabel} icon={<Bookmark />} count={cartCount} current={onStack} />}
             </>} />}
@@ -328,7 +335,7 @@ export default function AppShellV2({ children }: { children: ReactNode }) {
         <TabBar link={RouterLink} label={t("Navigation", "Navigation")} items={tabItems} />
       </div>}
 
-      {searchOpen && <SearchModal onClose={() => setSearchOpen(false)} />}
+      {searchOpen && <DeferredSearchModal onClose={closeSearch} returnFocusTo={searchOpener.current} />}
       <Drawer open={menuOpen} onClose={closeMenu} closeLabel={t("Fermer le menu", "Close menu")}
         onCloseAutoFocus={(event) => { event.preventDefault(); (menuOpener.current?.isConnected ? menuOpener.current : adminMenuRef.current)?.focus(); }}>
         <DrawerTitle>{isAdmin ? t("Menu", "Menu") : menuView === "settings" ? t("Réglages", "Settings") : t("Plus", "More")}</DrawerTitle>

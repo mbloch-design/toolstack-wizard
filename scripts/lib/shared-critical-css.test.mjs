@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import postcss from 'postcss';
 import { splitSharedCriticalCss } from './shared-critical-css.mjs';
-import { buildClassRuleIndex } from './critical-css-class-index';
+import { buildClassRuleIndex, selectUsedClassRules } from './critical-css-class-index';
 
 describe('lossless shared critical CSS extraction', () => {
   it('shares a complete prefix across content pages while leaving a bare shell untouched', () => {
@@ -42,8 +42,29 @@ describe('critical CSS class indexing preserves selector semantics', () => {
   });
   it('preserves media wrappers and compound class requirements while skipping functional pseudos', () => {
     const index = buildClassRuleIndex('@media(max-width:767px){.a.b{display:none}.c:is(.d,.e,.f):hover{opacity:1}.g,.h{padding:0}}');
-    expect(index.get('a')).toEqual([{required:['a','b'],text:'@media(max-width:767px){.a.b{display:none}}'}]);
+    expect(index.get('a')).toEqual([{required:['a','b'],text:'@media(max-width:767px){.a.b{display:none}}',order:0}]);
     expect(index.has('e')).toBe(false);
     expect(index.get('g')[0].text).toBe('@media(max-width:767px){.g{padding:0}}');
+  });
+});
+
+describe('critical CSS cascade follows compiled stylesheet order', () => {
+  it('retains the position of each simple rule, including repeated text and media rules', () => {
+    const index = buildClassRuleIndex('.z{color:red}.a{color:blue}.z{color:red}@media(max-width:767px){.z.a{color:green}}');
+    expect(index.get('z').map(rule => rule.order)).toEqual([0,2,3]);
+    expect(index.get('a').map(rule => rule.order)).toEqual([1,3]);
+  });
+  it('deduplicates DOM permutations while preserving the original repeated and media rules', () => {
+    const css = '.z{color:red}.a{color:blue}.z{color:red}@media(max-width:767px){.z.a{color:green}}';
+    const index = buildClassRuleIndex(css);
+    expect(selectUsedClassRules(index,[new Set(['z','a'])]).join('')).toBe(css);
+    expect(selectUsedClassRules(index,[new Set(['a','z']),new Set(['z'])]).join('')).toBe(css);
+  });
+  it('never matches a compound across distinct elements or loses a mixed shell selector', () => {
+    const css = '.shell{display:block}.a{color:red}.a.shell{color:green}@supports(display:grid){.b.a{display:grid}}';
+    const index = buildClassRuleIndex(css);
+    const skip = cls => cls === 'shell';
+    expect(selectUsedClassRules(index,[new Set(['a']),new Set(['shell']),new Set(['b'])],skip).join('')).toBe('.a{color:red}');
+    expect(selectUsedClassRules(index,[new Set(['shell','a','b'])],skip).join('')).toBe('.a{color:red}.a.shell{color:green}@supports(display:grid){.b.a{display:grid}}');
   });
 });

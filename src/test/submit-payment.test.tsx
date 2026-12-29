@@ -3,10 +3,13 @@ import { act, cleanup, render, screen, waitFor, fireEvent } from "@testing-libra
 import { MemoryRouter } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
 import SubmitToolPage from "../pages/SubmitToolPage";
+import { trackEvent } from "@/lib/analytics";
+vi.mock("@/lib/analytics", () => ({ trackEvent: vi.fn() }));
 
 const draft = { toolName: "Sample", toolUrl: "https://example.com/", email: "ada@example.com", name: "Ada", submitterRole: "founder", message: "A useful tool", badgeUrl: "", verificationToken: "", paymentReference: "7ec2090a-9157-43c9-9238-f8931667420d" };
 const request = vi.fn<typeof fetch>();
 beforeEach(() => {
+  vi.mocked(trackEvent).mockClear();
   const values = new Map<string,string>();
   vi.stubGlobal("localStorage", { getItem:(key:string)=>values.get(key) ?? null, setItem:(key:string,value:string)=>values.set(key,value), removeItem:(key:string)=>values.delete(key), clear:()=>values.clear(), key:(index:number)=>Array.from(values.keys())[index] ?? null, get length(){return values.size;} });
   window.localStorage.clear(); window.localStorage.setItem("tt_submit_draft", JSON.stringify(draft));
@@ -207,4 +210,18 @@ it.each(['<!doctype html><title>Vite</title>', '{}', '{"token":""}', '{"token":7
  expect(screen.queryByText('Badge vérifié : revue standard')).not.toBeInTheDocument();
  expect(window.localStorage.getItem('tt_submit_draft')).not.toBeNull();
  expect(request.mock.calls.some(([url]) => String(url).endsWith('/contact'))).toBe(false);
+});
+
+it("counts a freshly saved application once and omits untrusted form fields from analytics", async()=>{
+ window.localStorage.clear();request.mockImplementation(async url=>new Response(JSON.stringify(String(url).endsWith('/verify-badge')?{token:'badge-proof'}:{success:true})));
+ const view=mount('/fr/submit');await completeFreeBadge();await screen.findByText('Badge vérifié : revue standard');
+ expect(trackEvent).toHaveBeenCalledWith('submit_start',{plan:'free'});
+ expect(vi.mocked(trackEvent).mock.calls.filter(([name])=>name==='submit_start')).toHaveLength(1);
+ view.unmount();mount('/fr/submit');await completeFreeBadge();await screen.findByText('Badge vérifié : revue standard');
+ expect(vi.mocked(trackEvent).mock.calls.filter(([name])=>name==='submit_start')).toHaveLength(1);
+ fireEvent.change(screen.getByLabelText("Votre lien avec l'outil"),{target:{value:'founder'}});fireEvent.change(screen.getByLabelText('Votre nom'),{target:{value:'Ada'}});fireEvent.change(screen.getByLabelText('Ce que nous devons comprendre'),{target:{value:'Full description'}});
+ fireEvent.click(screen.getByRole('button',{name:'Envoyer pour revue →'}));await screen.findByText(/est dans la file de revue standard\./);
+ expect(trackEvent).toHaveBeenCalledWith('submit_tool',{submitter_role:'founder',plan:'free'});
+ expect(vi.mocked(trackEvent).mock.calls.filter(([name])=>name==='submit_tool')).toHaveLength(1);
+ expect(JSON.stringify(vi.mocked(trackEvent).mock.calls)).not.toMatch(/Sample|Ada|example.com|badge-proof/);
 });

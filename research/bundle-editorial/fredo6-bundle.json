@@ -1,53 +1,81 @@
 {
   "slug": "fredo6-bundle",
   "author": "ToolTrim — Mike",
-  "verified_on": "2026-07-24",
+  "verified_on": "2026-12-29",
   "sources": [
-    { "label": "SketchUcation PluginStore — Fredo6 (site officiel)", "url": "https://sketchucation.com/pluginstore?pauthor=fredo6" }
+    {
+      "label": "Fredo6 Bundle 2022 official shop",
+      "url": "https://sketchucation.com/shop/bundles/fredo6-bundle-2022"
+    },
+    {
+      "label": "Fredo6 creator catalogue",
+      "url": "https://sketchucation.com/creators/83/fredo6"
+    },
+    {
+      "label": "FredoScale current licensing",
+      "url": "https://sketchucation.com/extensions/FredoScale"
+    },
+    {
+      "label": "Curviloft current licensing",
+      "url": "https://sketchucation.com/extensions/Curviloft"
+    },
+    {
+      "label": "Joint Push Pull Interactive current licensing",
+      "url": "https://sketchucation.com/extensions/JointPushPull"
+    }
   ],
   "facts": {
-    "what": "Suite de plugins SketchUp spécialisés dans la modélisation avancée. Le bundle Fredo6 regroupe des outils comme FredoCorner (coins arrondis), FredoScale (transformations), FredoBend (déformation de géométrie), et autres extensions pour optimiser les workflows de conception architecturale et paramétrique.",
-    "what_en": "Suite of specialized SketchUp plugins for advanced modeling. The Fredo6 Bundle groups together tools like FredoCorner (rounded corners), FredoScale (geometric transformations), FredoBend (geometry deformation), and other extensions to optimize architectural and parametric design workflows.",
-    "pricing_model": "Licence payante par plugin ou bundle groupé. Accès pérenne après achat.",
-    "free_tier": { "exists": false, "detail": "Certains plugins Fredo6 (comme LibFredo6, Joint Push Pull) restent gratuits ; le bundle payant comprend les extensions avancées." },
+    "what": "Fredo6 Bundle 2022 est un pack payant de huit extensions SketchUp pour les courbes, extrusions, transformations et surfaces, avec licences perpétuelles.",
+    "what_en": "Fredo6 Bundle 2022 is a paid pack of eight perpetual SketchUp extension licenses for curves, extrusions, transformations and surfaces.",
+    "pricing_model": "Licences perpétuelles en paiement unique.",
+    "free_tier": {
+      "exists": false,
+      "detail": "Pas de plan gratuit permanent pour le bundle de huit licences. FredoScale, Curviloft et Joint Push Pull proposent un essai complet de 30 jours par extension."
+    },
     "plans": [
-      { "name": "Bundle Fredo6", "price": "Montants sur la page officielle SketchUcation" },
-      { "name": "Plugin individual", "price": "Montants sur la page officielle SketchUcation" }
+      {
+        "name": "Fredo6 Bundle 2022",
+        "price": "50 USD ; TVA UE éventuellement ajoutée"
+      },
+      {
+        "name": "Premium SketchUcation",
+        "price": "30 USD uniquement pour les membres Premium"
+      },
+      {
+        "name": "FredoScale, Curviloft, Joint Push Pull",
+        "price": "15 USD par extension"
+      }
     ],
     "key_features": [
-      "FredoCorner — arrondissement des coins et bords",
-      "FredoScale — transformations géométriques (mise à l'échelle, effilement)",
-      "FredoBend — déformation de géométrie confinée",
-      "Curviloft — génération de surfaces à partir de contours",
-      "Joint Push Pull — extrusion de faces avec plusieurs méthodes",
-      "Compatibilité SketchUp 2017+"
+      "RoundCorner",
+      "Joint Push Pull Interactive",
+      "Curviloft",
+      "FredoScale",
+      "TopoShaper",
+      "Curvizard",
+      "VisuHole",
+      "Tools On Surface"
     ]
   },
   "fr": {
     "verdict": {
       "keepIf": [
-        "Vous travaillez en architecture et avez besoin d'outils de modélisation paramétriques.",
-        "Vous arrondissez régulièrement des coins et edges.",
-        "Vous manipulez des géométries complexes et non linéaires."
+        "Choisis ce pack si tu travailles régulièrement dans SketchUp et utilises plusieurs de ses huit extensions."
       ],
       "avoidIf": [
-        "Vous recherchez une solution gratuite complète.",
-        "Vous faites surtout de la modélisation simple et linéaire.",
-        "SketchUp n'est pas votre CAO principal."
+        "Évite le pack si le Pousser/Tirer natif suffit ou si une seule extension résout ton besoin."
       ],
-      "threshold": "Le bundle Fredo6 s'impose pour les architects et modélisateurs SketchUp sérieux ; pour un usage occasionnel, les plugins gratuits suffisent."
+      "threshold": "Le pack est pertinent lorsque plusieurs extensions sont utiles régulièrement ; privilégie un achat individuel pour un seul besoin."
     },
     "pros": [
-      "Outils de modélisation avancée et très spécialisés.",
-      "Banque massive de plugins couvrant de nombreux cas d'usage.",
-      "Intégration serrée avec SketchUp.",
-      "Communauté large et bien documentée."
+      "Huit outils spécialisés pour arrondir, extruder, transformer, créer des surfaces et traiter des terrains dans SketchUp.",
+      "Le pack peut revenir moins cher que plusieurs licences séparées.",
+      "Licences perpétuelles, sans abonnement obligatoire au pack."
     ],
     "cons": [
-      "Passé d'une économie gratuite à un modèle payant partiellement.",
-      "Nombreuses dépendances entre plugins (nécessite LibFredo6).",
-      "Tarification non transparente sur la page officielle.",
-      "Apprentissage de chaque outil peut être long."
+      "Pack destiné à SketchUp desktop, pas une application autonome.",
+      "Installation des extensions et de la bibliothèque LibFredo6 ; outils de licence à configurer.",
+      "Le pack ne comprend pas toutes les extensions du développeur ; le tarif Premium est conditionnel."
     ],
     "use_cases": [
       "Concevoir des escaliers et éléments architecturaux paramétriques.",
@@ -55,33 +83,31 @@
       "Générer des surfaces complexes à partir de contours.",
       "Exécuter des modélisations booléennes avancées."
     ],
-    "relevant_for": ["Architectes SketchUp", "Modélisateurs 3D", "Designers produit"]
+    "relevant_for": [
+      "Architectes SketchUp",
+      "Modélisateurs 3D",
+      "Designers produit"
+    ]
   },
   "en": {
     "verdict": {
       "keepIf": [
-        "You are a SketchUp architect needing parametric modeling tools.",
-        "You frequently round edges and corners.",
-        "You handle complex, non-linear geometries."
+        "Choose the pack if you work regularly in SketchUp and use several of these eight extensions."
       ],
       "avoidIf": [
-        "You want a completely free solution.",
-        "You mainly do simple, linear modeling.",
-        "SketchUp is not your primary CAD tool."
+        "Skip the pack if native Push/Pull or just one extension meets your needs."
       ],
-      "threshold": "The Fredo6 Bundle makes sense for serious SketchUp architects and modelers; for occasional use, free plugins suffice."
+      "threshold": "The bundle is useful when several extensions are needed regularly; choose an individual license for a single task."
     },
     "pros": [
-      "Advanced and highly specialized modeling tools.",
-      "Massive collection of plugins covering many use cases.",
-      "Tight integration with SketchUp.",
-      "Large and well-documented community."
+      "Eight focused tools for rounding, extrusion, transformation, surfaces and terrain in SketchUp.",
+      "The pack can cost less than multiple separate licenses.",
+      "Perpetual licenses, with no mandatory bundle subscription."
     ],
     "cons": [
-      "Transitioned from free to partially paid model.",
-      "Many inter-plugin dependencies (requires LibFredo6).",
-      "Pricing is not transparent on the official page.",
-      "Learning each tool takes time."
+      "For desktop SketchUp, not a standalone application.",
+      "Requires plugin installation and LibFredo6; licensing tools need setup.",
+      "Does not include every plugin by this developer; Premium pricing is conditional."
     ],
     "use_cases": [
       "Design parametric staircases and architectural elements.",

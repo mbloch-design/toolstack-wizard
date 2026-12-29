@@ -62,6 +62,7 @@ export function mapToolFromJson(raw: unknown): Tool {
     tool_type: t.tool_type || "satellite",
     substitutable: t.substitutable ?? true,
     host_app: t.host_app || null,
+    ...(Array.isArray(t.operatingSystems) ? { operatingSystems: t.operatingSystems } : {}),
     bundle_parent: t.bundle_parent || null,
     verticals: t.verticals || [],
     functional_needs: t.functional_needs || t.covers || [],

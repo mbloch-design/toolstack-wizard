@@ -283,3 +283,51 @@ it("keeps an accepted CAD offer amount in its native currency in the actual pric
     /CA\$|CAD/,
   );
 });
+
+it('separates the official site from the paid CTA on the actual public fiche and attributes each actual destination', async () => {
+  const {trackEvent}=await import('@/lib/analytics');
+  loaders.summaries.mockReturnValue({tools:[]});
+  loaders.categories.mockReturnValue({categories:[]});
+  const Presentation = present();
+  const link='https://tidd.ly/fixture-token'; const official='https://example.com/';
+  const {container}=render(<MemoryRouter><Presentation tool={mapToolFromJson({...raw,websiteUrl:official,affiliateLink:link,longDescriptionEn:'Actual product description.',useCases:['Public tool workflow'],useCasesEn:['Public tool workflow']})} tools={[]} categories={[]} lang="en" currency="USD" subPage="presentation" privateMode={false}/></MemoryRouter>);
+  const hero=container.querySelector<HTMLAnchorElement>('.td-hero-site-link');
+  const source=container.querySelector<HTMLAnchorElement>('.td-editorial-official-link');
+  expect(hero).toHaveAttribute('href',link); expect(hero).toHaveAttribute('rel','sponsored noopener noreferrer');
+  expect(source).toHaveAttribute('href',official); expect(source?.getAttribute('rel')).not.toContain('sponsored');
+  expect(container.querySelector('#tool-affiliate-disclosure')).toHaveTextContent(/earn a commission/);
+  hero?.addEventListener('click',e=>e.preventDefault());source?.addEventListener('click',e=>e.preventDefault());
+  fireEvent.click(hero!);fireEvent.click(source!);
+  const events=vi.mocked(trackEvent).mock.calls.filter(c=>c[0]==='outbound_tool_click');
+  expect(events).toHaveLength(2);
+  expect(events[0][1]).toMatchObject({is_affiliate:true,destination_domain:'tidd.ly',affiliate_network:'awin',cta_location:'tool_hero'});
+  expect(events[1][1]).toMatchObject({is_affiliate:false,destination_domain:'example.com',cta_location:'tool_facts_rail'});
+  expect(JSON.stringify(events)).not.toContain('fixture-token');
+});
+
+it('renders the verified PDF Agile primary href on its public EN fiche and no replacement of the evidence link', () => {
+  loaders.summaries.mockReturnValue({tools:[]});
+  loaders.categories.mockReturnValue({categories:[]});
+  const Presentation = present();
+  const tool=mapToolFromJson({...raw,id:'pdf-agile',slug:'pdf-agile',name:'PDF Agile',websiteUrl:'https://www.pdfagile.com/',affiliateLink:'https://tidd.ly/4iWjapP',longDescriptionEn:'Actual product description.',useCases:['Public tool workflow'],useCasesEn:['Public tool workflow']});
+  const {container}=render(<MemoryRouter><Presentation tool={tool} tools={[]} categories={[]} lang="en" currency="USD" subPage="presentation" privateMode={false}/></MemoryRouter>);
+  const hero=container.querySelector<HTMLAnchorElement>('.td-hero-site-link');
+  expect(new URL(hero!.href).searchParams.get('clickref')).toBe('tt-pdf-agile-en-fiche');
+  expect(hero).toHaveAttribute('rel','sponsored noopener noreferrer');
+  expect(container.querySelector('.td-editorial-official-link')).toHaveAttribute('href','https://www.pdfagile.com/');
+});
+
+it.each(['en','fr'] as const)('shows GetResponse disclosure before selling copy and CTA on public fiche (%s)', (lang) => {
+  loaders.summaries.mockReturnValue({tools:[]}); loaders.categories.mockReturnValue({categories:[]});
+  const Presentation = present();
+  const tool=mapToolFromJson({...raw,id:'getresponse',slug:'getresponse',name:'GetResponse',websiteUrl:'https://www.getresponse.com/',affiliateLink:'https://try.getresponsetoday.com/fixture',longDescriptionEn:'Actual product description.',useCases:['Public tool workflow'],useCasesEn:['Public tool workflow']});
+  const {container}=render(<MemoryRouter><Presentation tool={tool} tools={[]} categories={[]} lang={lang} currency={lang==='fr'?'EUR':'USD'} subPage="presentation" privateMode={false}/></MemoryRouter>);
+  const disclosure=container.querySelector('#tool-affiliate-disclosure')!;
+  const description=container.querySelector('.td-hero-desc')!;
+  const hero=container.querySelector('.td-hero-site-link')!;
+  expect(disclosure).toHaveTextContent(lang==='fr'?'ToolTrim est affilié à GetResponse':'ToolTrim is a GetResponse affiliate');
+  expect(disclosure.compareDocumentPosition(description) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  expect(disclosure.compareDocumentPosition(hero) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  expect(hero).toHaveAttribute('aria-describedby','tool-affiliate-disclosure');
+  expect(container.querySelectorAll('#tool-affiliate-disclosure')).toHaveLength(1);
+});

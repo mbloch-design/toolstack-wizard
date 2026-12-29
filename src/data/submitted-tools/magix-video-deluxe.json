@@ -1,0 +1,345 @@
+{
+  "id": "magix-video-deluxe",
+  "slug": "magix-video-deluxe",
+  "name": "MAGIX Video deluxe",
+  "websiteUrl": "https://www.magix.com/us/video-editor/video-deluxe/",
+  "affiliateLink": "",
+  "category": "creation",
+  "tool_type": "satellite",
+  "substitutable": true,
+  "substitution_cluster_v2": "design-support",
+  "covers": [
+    "montage-video",
+    "color-grading",
+    "export-multi-formats"
+  ],
+  "functional_needs": [
+    "montage-video",
+    "color-grading",
+    "export-multi-formats"
+  ],
+  "alternatives": [
+    "davinci-resolve",
+    "adobe-premiere-pro",
+    "flexclip"
+  ],
+  "soloRelevance": "high",
+  "teamRelevance": "medium",
+  "description": "Monter des interviews et des projets multicaméra sur Windows avec une licence perpétuelle.",
+  "tagline": {
+    "fr": "Monter des interviews et des projets multicaméra sur Windows avec une licence perpétuelle.",
+    "en": "Edit interviews and multicamera projects on Windows with a perpetual license."
+  },
+  "toolTrimRating": {
+    "valeurAjoutee": 4,
+    "simplicite": 3,
+    "utilisation": 3,
+    "puissance": 4,
+    "reversibilite": 2,
+    "evidence": {
+      "valeurAjoutee": "Plus comprend multicaméra, proxies et achat unique ; coût compétitif pour l'usage ciblé. Source : https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+      "simplicite": "Deux modes de montage documentés, apprentissage non testé. Source : https://www.magix.com/us/video-editor/video-deluxe/",
+      "utilisation": "Import/export et montage documentés ; résultat non testé. Source : https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+      "puissance": "200 pistes et quatre caméras, plugins spécialisés selon édition. Source : https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+      "reversibilite": "Export vidéo et archives/restauration documentés ; échange de projets éditables avec d'autres logiciels non confirmé. Source : https://www.magix.com/us/video-editor/video-deluxe/pricing/"
+    },
+    "evidenceEn": {
+      "valeurAjoutee": "Plus includes multicamera and proxy editing in a one-off purchase; suitable economics for the targeted workflow. Source: https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+      "simplicite": "Editing modes documented, learning curve not tested. Source: https://www.magix.com/us/video-editor/video-deluxe/",
+      "utilisation": "Import/export and editing documented; output not tested. Source: https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+      "puissance": "200 tracks, four cameras, specialist add-ons by edition. Source: https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+      "reversibilite": "Video export and archive/restore documented; cross-editor editable project interchange not verified. Source: https://www.magix.com/us/video-editor/video-deluxe/pricing/"
+    },
+    "notedOn": "2026-12-29",
+    "lastActivityVerifiedOn": null
+  },
+  "lifecycle": {
+    "status": "active",
+    "checkedOn": "2026-12-29",
+    "note": null
+  },
+  "research": {
+    "researchedOn": "2026-12-29",
+    "sources": 4
+  },
+  "shortDescription": "Monter des interviews et des projets multicaméra sur Windows avec une licence perpétuelle.",
+  "longDescription": "MAGIX Video deluxe est un éditeur vidéo pour Windows. Plus suffit déjà à monter une interview tournée avec plusieurs caméras : jusqu'à quatre angles, 200 pistes, montage par proxies pour les fichiers lourds et correction colorimétrique. Pour une petite équipe qui produit des interviews ou des vidéos événementielles, l'intérêt est l'achat de la version plutôt qu'un abonnement permanent au logiciel de montage.\n\nLes éditions supérieures n'augmentent pas le nombre de caméras ni de pistes. Premium ajoute notamment proDAD Hide V2, le son multicanal et davantage de crédits en ligne. Ultimate ajoute des modules proDAD supplémentaires, dont Mercalli V6 pour la stabilisation, et des ressources créatives. Les voix et sous-titres hors ligne sont annoncés sans quota dans les trois éditions, distinctement des crédits cloud.\n\nSi tu montes sur Mac, écarte Video deluxe. Sur Windows, vérifie les spécifications pour tes codecs et ta résolution, puis teste une séquence multicaméra avec tes propres fichiers. Avant un projet client, contrôle les droits d'utilisation des contenus stock et plugins livrés avec l'édition. Évaluation basée sur la documentation, pas sur un essai du logiciel.",
+  "pricing": {
+    "free": "Essai téléchargeable ; aucune édition gratuite pérenne annoncée.",
+    "paid": "Licences perpétuelles. Prix promotionnels affichés en France pour une nouvelle licence : Plus 44,99 €, Premium 59,99 €, Ultimate 99,99 €, hors code additionnel. Ces tarifs ponctuels peuvent changer."
+  },
+  "pros": [
+    "Montage multicaméra jusqu'à quatre angles et 200 pistes dès Plus.",
+    "Correction colorimétrique et montage proxy inclus dans les trois éditions.",
+    "Acquisition en licence perpétuelle plutôt qu'un abonnement obligatoire au montage.",
+    "Voix et sous-titres hors ligne annoncés sans quota."
+  ],
+  "cons": [
+    "Windows 10/11 64 bits uniquement ; pas de version macOS.",
+    "Plus limité à l'audio stéréo ; Premium nécessaire pour le multicanal.",
+    "Crédits de génération cloud et téléchargements stock non illimités.",
+    "Les extensions et logiciels complémentaires sont activables sur un seul appareil."
+  ],
+  "useCases": [
+    "Assembler les quatre angles d'une interview ou d'une table ronde.",
+    "Utiliser les proxies pour préparer un montage à partir de rushes lourds.",
+    "Stabiliser des plans difficiles avec le module Mercalli inclus dans Ultimate."
+  ],
+  "relevantFor": [
+    "Monteurs sur Windows",
+    "Indépendants vidéo",
+    "Petites équipes événementielles"
+  ],
+  "verdict": {
+    "keepIf": [
+      "Tu édites sur Windows et préfères acheter une version de logiciel.",
+      "Tu veux monter jusqu'à quatre caméras avec titres et audio."
+    ],
+    "avoidIf": [
+      "Tu travailles sur Mac ou Linux.",
+      "Ton besoin dépend d'un format de projet partagé entre plusieurs monteurs : confirme la compatibilité des échanges."
+    ],
+    "threshold": "Commence par Plus ; monte un extrait en multicaméra et ne passe à Premium ou Ultimate que pour un plugin, du multicanal ou un quota dont tu as besoin.",
+    "billingTraps": [
+      {
+        "title": "Faut-il Ultimate pour quatre caméras ou la 8K ?",
+        "text": "Non. Les trois éditions annoncent quatre caméras, 200 pistes, proxies et prise en charge UHD/8K. Les exigences matérielles restent à respecter."
+      },
+      {
+        "title": "L'achat unique donne-t-il des crédits cloud illimités ?",
+        "text": "Non. Les quotas de sous-titres en ligne, voix de synthèse et contenus stock diffèrent par édition. La grille distingue ces crédits des fonctions de sous-titrage et voix hors ligne."
+      }
+    ]
+  },
+  "shortDescriptionEn": "Edit interviews and multicamera projects on Windows with a perpetual license.",
+  "longDescriptionEn": "MAGIX Video deluxe is a Windows video editor. The Plus edition already supports interview footage from up to four cameras, 200 tracks, proxy editing for demanding media and color adjustments. For a small team producing interviews or event videos, buying a version rather than paying a recurring editing subscription may be attractive.\n\nThe higher editions do not increase the track or camera count. Premium adds proDAD Hide V2, multichannel audio and more online credits. Ultimate includes additional proDAD tools, including Mercalli V6 stabilization, and creative assets. Offline voiceovers and captions are listed without quotas in all three editions, distinct from cloud credits.\n\nIf you edit on a Mac, rule out Video deluxe. On Windows, check hardware requirements for your footage and codecs and try a real multicamera sequence. Before client work, verify the usage rights for bundled stock content and plugins. This assessment is based on vendor documentation, not hands-on testing.",
+  "pricingEn": {
+    "free": "Downloadable trial; no permanent free edition advertised.",
+    "paid": "Perpetual licenses. US promotional new-license prices observed: Plus $44.99, Premium $59.99, Ultimate $99.99 before an additional discount code. These temporary prices may change."
+  },
+  "prosEn": [
+    "Up to four cameras and 200 tracks from Plus.",
+    "Color adjustments and proxy editing in all three editions.",
+    "Perpetual license purchase rather than a mandatory recurring editing subscription.",
+    "Offline voiceovers and captions listed without quotas."
+  ],
+  "consEn": [
+    "Windows 10/11 64-bit only; no macOS edition.",
+    "Plus supports stereo audio; Premium is needed for multichannel audio.",
+    "Cloud-generation credits and stock downloads are limited.",
+    "Bundled plugins and additional software can be activated on one device."
+  ],
+  "useCasesEn": [
+    "Cut a four-angle interview or panel discussion.",
+    "Use proxies to edit demanding footage.",
+    "Stabilize difficult shots with Mercalli, bundled with Ultimate."
+  ],
+  "relevantForEn": [
+    "Windows video editors",
+    "Independent video producers",
+    "Small event teams"
+  ],
+  "verdictEn": {
+    "keepIf": [
+      "You edit on Windows and prefer purchasing a software version.",
+      "You need a timeline for up to four cameras, titles and audio."
+    ],
+    "avoidIf": [
+      "You work on Mac or Linux.",
+      "You must exchange editable projects with other editors; confirm interchange compatibility first."
+    ],
+    "threshold": "Start with Plus. Try a multicamera excerpt and only buy a higher edition for a specific plugin, multichannel audio or additional credits.",
+    "billingTraps": [
+      {
+        "title": "Do I need Ultimate for four cameras or 8K?",
+        "text": "No. All three editions advertise four-camera editing, 200 tracks, proxies and UHD/8K support. Hardware requirements still matter."
+      },
+      {
+        "title": "Do perpetual licenses include unlimited cloud credits?",
+        "text": "No. Online captions, text-to-speech and stock-download allowances differ by edition. The pricing table distinguishes those credits from offline captions and voiceovers."
+      }
+    ]
+  },
+  "seo": {
+    "metaDescriptionFr": "Monter des interviews et des projets multicaméra sur Windows avec une licence perpétuelle.",
+    "presentationTitleFr": "MAGIX Video deluxe : montage multicaméra sous Windows",
+    "presentationMetaDescriptionFr": "Montage vidéo multicaméra sur Windows. Licence en achat unique : prix promotionnels à vérifier avant achat.",
+    "prixTitleFr": "Prix MAGIX Video deluxe : Plus, Premium, Ultimate",
+    "prixMetaDescriptionFr": "Compare les licences perpétuelles, les quotas et les extensions des trois éditions.",
+    "altTitleFr": "Alternatives à MAGIX Video deluxe",
+    "altMetaDescriptionFr": "DaVinci Resolve, Premiere Pro et FlexClip selon tes besoins de montage sur ordinateur ou dans le navigateur.",
+    "avisTitleFr": "Avis MAGIX Video deluxe",
+    "avisMetaDescriptionFr": "MAGIX Video deluxe, {rating} : montage multicaméra, licence perpétuelle, limites Windows et plugins.",
+    "idealForFr": "Monteurs sur Windows, Indépendants vidéo, Petites équipes événementielles",
+    "metaDescriptionEn": "Edit interviews and multicamera projects on Windows with a perpetual license.",
+    "presentationTitleEn": "MAGIX Video deluxe: multicamera editing on Windows",
+    "presentationMetaDescriptionEn": "Multicamera editing on Windows with a one-time license purchase. Verify the current promotional price before buying.",
+    "prixTitleEn": "MAGIX Video deluxe pricing: Plus, Premium, Ultimate",
+    "prixMetaDescriptionEn": "Compare perpetual licenses, usage credits and bundled plugins across the three editions.",
+    "altTitleEn": "MAGIX Video deluxe alternatives",
+    "altMetaDescriptionEn": "DaVinci Resolve, Premiere Pro and FlexClip for desktop or browser video editing.",
+    "avisTitleEn": "MAGIX Video deluxe review",
+    "avisMetaDescriptionEn": "MAGIX Video deluxe, {rating}: multicamera editing, perpetual licensing, Windows limitations and plugins.",
+    "idealForEn": "Windows video editors, Independent video producers, Small event teams"
+  },
+  "pricing_v5": {
+    "compare_price_monthly_eur": null,
+    "compare_plan_name": "Plus",
+    "compare_plan_kind": "one_time",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-29",
+    "official_source_url": "https://www.magix.com/fr/montage-video/video-deluxe/prix/",
+    "source_domain": "www.magix.com",
+    "location_sensitive": true,
+    "usage_sensitive": true,
+    "cautions": [
+      "Prix promotionnels temporaires, nouvelle licence, avant code additionnel."
+    ],
+    "plans": [
+      {
+        "planKey": "plus",
+        "displayName": "Plus",
+        "nativeAmount": 44.99,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "one_time",
+        "billingCommitment": null,
+        "summary": "4 caméras, 200 pistes, proxies. Prix promotionnel, achat unique.",
+        "detailsSourceUrl": "https://www.magix.com/fr/montage-video/video-deluxe/prix/",
+        "pricingUnit": "one_time",
+        "isFree": false,
+        "isComparePlan": true,
+        "taxInclusion": "unknown",
+        "observedMarket": "FR",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      },
+      {
+        "planKey": "premium",
+        "displayName": "Premium",
+        "nativeAmount": 59.99,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "one_time",
+        "billingCommitment": null,
+        "summary": "Multicanal et Hide V2. Prix promotionnel, achat unique.",
+        "detailsSourceUrl": "https://www.magix.com/fr/montage-video/video-deluxe/prix/",
+        "pricingUnit": "one_time",
+        "isFree": false,
+        "isComparePlan": false,
+        "taxInclusion": "unknown",
+        "observedMarket": "FR",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      },
+      {
+        "planKey": "ultimate",
+        "displayName": "Ultimate",
+        "nativeAmount": 99.99,
+        "nativeCurrency": "EUR",
+        "billingPeriod": "one_time",
+        "billingCommitment": null,
+        "summary": "Mercalli V6 et autres modules. Prix promotionnel, achat unique.",
+        "detailsSourceUrl": "https://www.magix.com/fr/montage-video/video-deluxe/prix/",
+        "pricingUnit": "one_time",
+        "isFree": false,
+        "isComparePlan": false,
+        "taxInclusion": "unknown",
+        "observedMarket": "FR",
+        "observedLocale": "fr",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      }
+    ]
+  },
+  "pricing_v5En": {
+    "compare_price_monthly_eur": null,
+    "compare_plan_name": "Plus",
+    "compare_plan_kind": "one_time",
+    "price_reliability": "official_explicit",
+    "verification_status": "official_explicit",
+    "verified_on": "2026-12-29",
+    "official_source_url": "https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+    "source_domain": "www.magix.com",
+    "location_sensitive": true,
+    "usage_sensitive": true,
+    "cautions": [
+      "Temporary promotional new-license prices, before additional code."
+    ],
+    "plans": [
+      {
+        "planKey": "plus",
+        "displayName": "Plus",
+        "nativeAmount": 44.99,
+        "nativeCurrency": "USD",
+        "billingPeriod": "one_time",
+        "billingCommitment": null,
+        "summary": "Four cameras, 200 tracks, proxies. Promotional one-time purchase price.",
+        "detailsSourceUrl": "https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+        "pricingUnit": "one_time",
+        "isFree": false,
+        "isComparePlan": true,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      },
+      {
+        "planKey": "premium",
+        "displayName": "Premium",
+        "nativeAmount": 59.99,
+        "nativeCurrency": "USD",
+        "billingPeriod": "one_time",
+        "billingCommitment": null,
+        "summary": "Multichannel audio and Hide V2. Promotional one-time purchase price.",
+        "detailsSourceUrl": "https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+        "pricingUnit": "one_time",
+        "isFree": false,
+        "isComparePlan": false,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      },
+      {
+        "planKey": "ultimate",
+        "displayName": "Ultimate",
+        "nativeAmount": 99.99,
+        "nativeCurrency": "USD",
+        "billingPeriod": "one_time",
+        "billingCommitment": null,
+        "summary": "Mercalli V6 and other add-ons. Promotional one-time purchase price.",
+        "detailsSourceUrl": "https://www.magix.com/us/video-editor/video-deluxe/pricing/",
+        "pricingUnit": "one_time",
+        "isFree": false,
+        "isComparePlan": false,
+        "taxInclusion": "unknown",
+        "observedMarket": "US",
+        "observedLocale": "en",
+        "observedOn": "2026-12-29",
+        "lastConfirmedOn": "2026-12-29",
+        "priceStatus": "paid"
+      }
+    ]
+  },
+  "verticals": [
+    "motion-video"
+  ],
+  "prescription_quality": "question",
+  "prescription_context_questions": [
+    "publishing_frequency",
+    "distribution_requirement"
+  ],
+  "defaultMonthlyPrice": 0,
+  "operatingSystems": [
+    "Windows"
+  ]
+}

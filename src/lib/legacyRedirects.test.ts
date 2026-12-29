@@ -59,3 +59,35 @@ describe("legacy article redirects", () => {
     expect(sitemapSources).not.toContain('path: "/en/free-saas-audit"');
   });
 });
+
+describe("GSC 404 aliases observed on 25 Dec 2026 and rechecked live", () => {
+  const cases = [
+    ["/fr/tool/convertkit", "/fr/tool/kit"],
+    ["/fr/tool/convertkit/prix", "/fr/tool/kit/prix"],
+    ["/en/tool/convertkit/reviews", "/en/tool/kit/reviews"],
+    ["/fr/tool/aircall-inc", "/fr/tool/aircall"],
+    ["/en/tool/aircall-inc/alternatives", "/en/tool/aircall/alternatives"],
+    ["/en/tool/aircall-inc/prix", "/en/tool/aircall/pricing"],
+    ["/fr/explorer/around/ae-newton3", "/fr/explorer/around/ae-newton4"],
+    ["/en/explorer/around/ae-newton3", "/en/explorer/around/ae-newton4"],
+    ["/en/explorer/around/apollo", "/en/explorer/around/apollo-io"],
+    ["/en/explorer/around/anchor-spotify", "/en/explorer/around/spotify-for-podcasters"],
+    ["/guide/claude-opus-4-6-guide-freelances", "/fr/guide/claude-opus-4-6-guide-complet-freelances"],
+    ["/guide/notion-gratuit-ou-payant", "/fr/guide/notion-gratuit-ou-payant"],
+    ["/guide/chatgpt-plus-utile-ou-inutile", "/fr/guide/chatgpt-plus-utile-ou-inutile"],
+    ["/guide/stack-minimaliste-freelance-2026", "/fr/guide/stack-minimaliste-freelance-2026"],
+    ["/guide/perplexity-vs-chatgpt-recherche", "/fr/guide/perplexity-vs-chatgpt-recherche"],
+    ["/methodologie", "/fr/transparency"],
+    ["/tool/cargo-site/", "/en/tool/cargo-site"],
+  ];
+  it.each(cases)("%s resolves to the same product or guide", (source, destination) => {
+    expect(redirectMap.get(source)).toEqual({source, destination, permanent: true});
+    expect(redirectMap.has(destination)).toBe(false);
+  });
+  it("puts the observed wrong-language Aircall subroute before general pricing normalization", () => {
+    const exact = config.redirects.findIndex(r=>r.source==="/en/tool/aircall-inc/prix");
+    const generic = config.redirects.findIndex(r=>r.source==="/en/tool/:slug/prix");
+    expect(exact).toBeGreaterThanOrEqual(0);
+    expect(exact).toBeLessThan(generic);
+  });
+});

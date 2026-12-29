@@ -291,6 +291,8 @@ const SubmitForm = () => {
     try {
       const next = { ...submission, toolUrl: site.url, submissionId: submission.submissionId || crypto.randomUUID(), ...(plan === 'paid' ? { paymentReference: submission.paymentReference || crypto.randomUUID(), checkoutId: '' } : {}) };
       saveDraft(next); setSubmission(next);
+      // A fresh durable draft is a funnel start; reopening a draft is not a new lead.
+      if (!submission.submissionId) trackEvent("submit_start", { plan: plan === "paid" ? "paid" : "free" });
       void sendProgress(1, plan === "paid", next).catch(() => undefined);
       setStep(2); setStatus("idle");
       document.getElementById("submit-form")?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -349,7 +351,7 @@ const SubmitForm = () => {
       setError(t("Autorise le stockage du brouillon dans ce navigateur avant de continuer.", "Allow draft storage in this browser before continuing."));
       return;
     }
-    trackEvent("submit_priority_checkout", { tool_name: submission.toolName, price: 29, currency: "USD" });
+    trackEvent("submit_priority_checkout", { price: 29, currency: "USD" });
     void sendProgress(2, true).catch(() => undefined);
   };
   const submit = async (event: FormEvent<HTMLFormElement>) => {
@@ -365,8 +367,12 @@ const SubmitForm = () => {
       });
       const payload = await response.json().catch(() => ({}));
       if (!response.ok || payload.success !== true) throw new Error(payload.error || "submission_failed");
-      trackEvent("submit_tool", { tool_name: submission.toolName, submitter_role: submission.submitterRole, plan: paid ? "paid" : "free" });
-      submissionAcceptedRef.current = true;
+      if (!submissionAcceptedRef.current) {
+        submissionAcceptedRef.current = true;
+        // Only a successful server response; never include free-form names or payment IDs.
+        const role = ["founder", "user", "agency", "other"].includes(submission.submitterRole) ? submission.submitterRole : "other";
+        trackEvent("submit_tool", { submitter_role: role, plan: paid ? "paid" : "free" });
+      }
       try {
         if (parseDraft(window.localStorage.getItem(DRAFT_KEY))?.paymentReference === submission.paymentReference) window.localStorage.removeItem(DRAFT_KEY);
         if (submission.paymentReference) window.localStorage.removeItem(`${DRAFT_KEY}:${submission.paymentReference}`);

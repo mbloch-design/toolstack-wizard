@@ -12,7 +12,30 @@ function classesOfSimpleSelector(selector: string): string[] | null {
   return tokens.map((t) => t.slice(1).replace(/\\(.)/g, "$1"));
 }
 
-export interface IndexedRule { required: string[]; text: string }
+export interface IndexedRule { required: string[]; text: string; order: number }
+
+/** Select matching rules in compiled source order, not DOM encounter order.
+ * One rule may be reached through several classes; repeated rules at distinct
+ * source positions must still remain because the later occurrence can win a
+ * cascade tie. */
+export function selectUsedClassRules(
+  index: Map<string, IndexedRule[]>,
+  classGroups: Iterable<Set<string>>,
+  skipClass: (cls: string) => boolean = () => false,
+): string[] {
+  const matched = new Map<number, IndexedRule>();
+  for (const group of classGroups) {
+    for (const cls of group) {
+      if (skipClass(cls)) continue;
+      for (const candidate of index.get(cls) ?? []) {
+        if (!matched.has(candidate.order) && candidate.required.every(c => group.has(c))) {
+          matched.set(candidate.order, candidate);
+        }
+      }
+    }
+  }
+  return [...matched.values()].sort((a, b) => a.order - b.order).map(rule => rule.text);
+}
 
 // Walks the compiled CSS (top-level rules, plus one level inside @media/
 // @supports) and indexes every simple class selector under each class it
@@ -31,6 +54,7 @@ export interface IndexedRule { required: string[]; text: string }
 // rules apply correctly from the very first paint.
 export function buildClassRuleIndex(css: string): Map<string, IndexedRule[]> {
   const index = new Map<string, IndexedRule[]>();
+  let order = 0;
   function addRule(selectors: string, body: string, wrapBefore: string, wrapAfter: string) {
     // Split only top-level commas: commas inside :is(), :not(), :has(), or
     // quoted attributes must never create unconditional selector fragments.
@@ -38,9 +62,10 @@ export function buildClassRuleIndex(css: string): Map<string, IndexedRule[]> {
       const required = classesOfSimpleSelector(selector.trim());
       if (!required || required.length === 0) continue;
       const text = `${wrapBefore}${selector.trim()}${body}${wrapAfter}`;
+      const candidate = { required, text, order: order++ };
       for (const c of required) {
         const list = index.get(c) ?? [];
-        list.push({ required, text });
+        list.push(candidate);
         index.set(c, list);
       }
     }

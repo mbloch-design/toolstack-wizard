@@ -7,7 +7,7 @@ import path from "path";
 import fs from "fs";
 import crypto from "crypto";
 import postcss from "postcss";
-import { buildClassRuleIndex, type IndexedRule } from "./scripts/lib/critical-css-class-index";
+import { buildClassRuleIndex, selectUsedClassRules, type IndexedRule } from "./scripts/lib/critical-css-class-index";
 import { assertSsrRenderers, projectToolBootstrap } from "./scripts/lib/ssr-contract.mjs";
 import { transformSync } from "esbuild";
 import { STACKS } from "./src/data/stacks";
@@ -2489,8 +2489,6 @@ function extractUsedUtilityCss(markup: string, compiledCssPath: string): string 
     if (group.size) classGroups.push(group);
   }
 
-  const seen = new Set<string>();
-  const rules: string[] = [];
   // The shell's rules come first, all of them and in one fixed order on every page: a prefix the critical CSS
   // externaliser shares once instead of repeating it per page (artefact budget, 11/11/2026).
   if (shellCriticalCss === null) {
@@ -2501,18 +2499,11 @@ function extractUsedUtilityCss(markup: string, compiledCssPath: string): string 
     }
     shellCriticalCss = shell.sort().join("");
   }
-  for (const group of classGroups) {
-    for (const cls of group) {
-      if (SHELL_CLASS.test(cls)) continue;
-      for (const candidate of classRuleIndex.get(cls) ?? []) {
-        if (seen.has(candidate.text)) continue;
-        if (candidate.required.every((c) => group.has(c))) {
-          seen.add(candidate.text);
-          rules.push(candidate.text);
-        }
-      }
-    }
-  }
+  // The same matched rules must produce the same asset regardless of the
+  // order elements or classes appear in SSR. Preserve the compiled stylesheet
+  // order (including media and repeated rules) rather than sorting selectors
+  // alphabetically: otherwise ties in the CSS cascade could change.
+  const rules = selectUsedClassRules(classRuleIndex, classGroups, cls => SHELL_CLASS.test(cls));
   return minifyCss(shellCriticalCss + rules.join(""));
 }
 const SHELL_CLASS = /^S[A-Za-z0-9_-]{6}$/;

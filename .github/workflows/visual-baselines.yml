@@ -1,6 +1,6 @@
 name: Visual baselines
 
-# Run by hand, only after Michael validated the stories in Storybook. Rewrites the references of the chosen branch.
+# Manual update of the actual agents section screenshots (not Storybook).
 on:
   workflow_dispatch:
     inputs:
@@ -30,13 +30,8 @@ jobs:
           node-version: 20
           cache: npm
 
-      - name: Install and build Storybook
-        run: npm ci && npm run build-storybook
-
-      - name: Capture references
-        run: npx playwright test -c visual/playwright.visual.config.ts --update-snapshots
-        env:
-          CI: "true"
+      - name: Install
+        run: npm ci
 
       - name: Build the site for the agents section's references
         run: npm run build
@@ -53,6 +48,6 @@ jobs:
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add visual/__screenshots__ visual/rubrique/__screenshots__
-          git commit -m "test(ds): visual baselines, $NOTE" || echo "Rien à changer"
+          git add visual/rubrique/__screenshots__
+          git commit -m "test(agents): visual baselines, $NOTE" || echo "Rien à changer"
           git push

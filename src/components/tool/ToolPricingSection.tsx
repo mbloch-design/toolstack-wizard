@@ -4,7 +4,8 @@ import type { Currency } from "@/lib/currencyRates";
 import type { Tool } from "@/data/types";
 import { ExternalLink, Package } from "@/lib/icons";
 import { hasConfirmedFreeTier, hasGenuineFreeTier, isPlaceholderPricingText, isPriceUndisclosed } from "@/lib/pricing";
-import { relPourLienOutil, safeExternalUrl } from "@/lib/externalLink";
+import { resolveAwinPlacement } from "@/lib/awinPlacement";
+import { affiliateDisclosureText, isAffiliateDestination, relExterne, relPourLienOutil, safeExternalUrl, safeUntrackedSource } from "@/lib/externalLink";
 import { localizePlanName } from "@/lib/planNames";
 import { useCurrency } from "@/hooks/useCurrency";
 import { formatCurrencyAmount } from "@/lib/currency";
@@ -19,9 +20,11 @@ interface Props {
   displayPrice: number;
   lang?: string;
   t: (fr: string, en: string) => string;
-  onOfficialClick?: () => void;
+  onOfficialClick?: (href: string) => void;
+  onAffiliateClick?: (href: string) => void;
   controlledCurrency?: Currency;
   editing?: CatalogEditingPresentation;
+  enablePlacementLinks?: boolean;
 }
 
 /** A plan's content is often one long comma list. Split it into short lines at
@@ -75,7 +78,7 @@ function isUntranslated(en: { free?: string; paid?: string } | null | undefined,
   return en.paid === fr.paid && FRENCH_MARKERS.test(en.paid);
 }
 
-export default function ToolPricingSection({ tool, displayPrice, lang, t, onOfficialClick, controlledCurrency, editing }: Props) {
+export default function ToolPricingSection({ tool, displayPrice, lang, t, onOfficialClick, onAffiliateClick, controlledCurrency, editing, enablePlacementLinks = false }: Props) {
   const { currency: contextCurrency } = useCurrency();
   const currency = controlledCurrency ?? contextCurrency;
   const pricingRoot = lang === "en" ? "pricing_v5En" : "pricing_v5";
@@ -111,7 +114,12 @@ export default function ToolPricingSection({ tool, displayPrice, lang, t, onOffi
   // payantes possibles… ») are not facts: no card is drawn from them.
   const hasFree = hasConfirmedFreeTier(tool) && !isPlaceholderPricingText(pricing?.free);
   const hasPaid = pricing?.paid && !pricing.paid.toLowerCase().includes("non public") && !isPlaceholderPricingText(pricing.paid);
-  const affiliateUrl = safeExternalUrl(pv5?.affiliate_url) || safeExternalUrl(tool.affiliateLink);
+  const affiliateCandidate = safeExternalUrl(pv5?.affiliate_url) || safeExternalUrl(tool.affiliateLink);
+  const affiliateUrl = isAffiliateDestination(affiliateCandidate, affiliateCandidate, tool.websiteUrl)
+    ? (enablePlacementLinks && !editing ? resolveAwinPlacement({
+        slug: tool.slug || tool.id, lang, context: 'pricing', fallback: affiliateCandidate,
+      }) : affiliateCandidate)
+    : undefined;
   const isOneTime = pv5?.compare_plan_kind === "one_time";
   // Même calcul que le titre et la description (toolSeo.ts) : le montant
   // publié par l'éditeur dans sa devise, sans conversion. Le bloc convertissait
@@ -138,7 +146,8 @@ export default function ToolPricingSection({ tool, displayPrice, lang, t, onOffi
 
   // Un seul lien officiel pour toute la section (il était répété sous chaque
   // plan) et la date de vérification à côté.
-  const officialUrl = affiliateUrl || safeExternalUrl(pv5?.official_source_url) || null;
+  const officialSource = safeUntrackedSource(pv5?.official_source_url, tool.affiliateLink, tool.websiteUrl);
+  const officialUrl = safeUntrackedSource(officialSource, affiliateCandidate, tool.websiteUrl) || null;
   const verifiedOn = pv5?.verified_on || null;
   const formatDay = (iso: string) =>
     new Intl.DateTimeFormat(lang === "en" ? "en-US" : "fr-FR", { day: "numeric", month: "long", year: "numeric" }).format(new Date(`${iso}T00:00:00`));
@@ -265,15 +274,22 @@ export default function ToolPricingSection({ tool, displayPrice, lang, t, onOffi
       )}
       {editing?.planCollection(pricingRoot)}
       {editing?.priceSummary(currency)}
-      {(officialUrl || verifiedOn) && (
+      {(officialUrl || affiliateUrl || verifiedOn) && (
         <p className="td-plans-foot">
           {verifiedOn && <span>{t(`Vérifiés le ${formatDay(verifiedOn)}`, `Checked on ${formatDay(verifiedOn)}`)}</span>}
           {!editing && officialUrl && (
-            <a href={officialUrl} target="_blank" rel={relPourLienOutil(officialUrl, affiliateUrl, tool.websiteUrl)} onClick={onOfficialClick}>
+            <a href={officialUrl} target="_blank" rel={relPourLienOutil(officialUrl, affiliateCandidate, tool.websiteUrl)} onClick={() => onOfficialClick?.(officialUrl)}>
               {t("Tarifs officiels", "Official pricing")}
               <ExternalLink aria-hidden />
             </a>
           )}
+          {!editing && affiliateUrl && <>
+            <a href={affiliateUrl} target="_blank" rel={relExterne("affilie")} onClick={() => onAffiliateClick?.(affiliateUrl)}>
+              {t("Découvrir les offres (lien affilié)", "Explore plans (affiliate link)")}
+              <ExternalLink aria-hidden />
+            </a>
+            <span>{affiliateDisclosureText(lang || "fr", tool.slug || tool.id)}</span>
+          </>}
         </p>
       )}
     </section>

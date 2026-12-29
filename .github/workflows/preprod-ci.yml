@@ -38,6 +38,23 @@ jobs:
       - name: Install
         run: npm ci
 
+      - name: Agent block vocabularies (MCP)
+        run: npm run guard:agent-access
+
+      - name: Design tokens gate
+        run: npm run validate:design-tokens
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: API compiler compatibility
+        run: npx tsc -p tsconfig.api.json --lib ES2020,DOM,DOM.Iterable
+
+      # The LLM catalogue and guide projections are generated from the real
+      # prerendered sitemap and HTML. Test the current artifacts, not stale files.
+      - name: Build
+        run: npm run build
+
       - name: Application unit tests
         run: npm test
 
@@ -58,23 +75,8 @@ jobs:
       - name: SEO build contract fixtures
         run: npm run test:seo-contracts
 
-      - name: Agent block vocabularies (MCP)
-        run: npm run guard:agent-access
-
-      - name: Design tokens gate
-        run: npm run validate:design-tokens
-
-      - name: Typecheck
-        run: npm run typecheck
-
-      - name: API compiler compatibility
-        run: npx tsc -p tsconfig.api.json --lib ES2020,DOM,DOM.Iterable
-
       - name: Ma stack unit and exploration tests
         run: npm run test:ma-stack
-
-      - name: Build
-        run: npm run build
 
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
@@ -189,31 +191,10 @@ jobs:
       - name: Module CSS uses tokens only
         run: npm run lint:ds
 
-      - name: Storybook keeps only what lives
-        run: npm run audit:ds-usage
-
-      - name: Layout invariants, a11y and story tests
-        run: npm run test:ds
-
-      - name: Build Storybook
-        run: npm run build-storybook
-
-      - name: Typography rule on every story
-        run: npm run audit:typo-ds
-
-      - name: Visual comparison
-        run: npm run test:visual
-        env:
-          CI: "true"
-
-      - name: Visual differences
-        if: failure()
-        uses: actions/upload-artifact@v6
-        with:
-          name: visual-diff
-          path: visual/test-results/
-          retention-days: 7
-          if-no-files-found: ignore
+      # Storybook review, stories and snapshots are local-only. Keep the
+      # browser invariants/contrast and component tests independent of stories.
+      - name: Design system browser unit tests
+        run: npm run test:ds:ci
 
   rubrique-visual:
     name: Agents section references

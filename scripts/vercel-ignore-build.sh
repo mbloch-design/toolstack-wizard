@@ -2,10 +2,10 @@
 # Vercel "Ignored Build Step" (vercel.json ignoreCommand).
 # Exit 0 = skip the build, exit 1 = build.
 #
-# A push that only touches research/ or docs/ (cloud research sessions,
-# to-do updates) changes nothing on the site, so it is skipped. Anything
-# else builds. visual/ holds only the reference images and their test setup:
-# the robot's commit of new references needs no deployment. When the comparison cannot be made (shallow clone without the
+# A push that only touches research/, docs/ or local-only Storybook files
+# changes nothing on the site, so it is skipped. Anything else builds. visual/rubrique/__screenshots__ holds only
+# reference images: the robot's commit of new references needs no deployment.
+# When the comparison cannot be made (shallow clone without the
 # previous deployed commit), we build rather than fail: the first version of
 # this rule ran `git diff` directly, and a missing commit made Vercel report
 # an Error on every research push.
@@ -31,10 +31,16 @@ if [ -z "$base" ] || ! has_commit "$base"; then
   exit 1
 fi
 
-git diff --quiet "$base" HEAD -- . ':(exclude)research' ':(exclude)docs' ':(exclude)visual'
+git diff --quiet "$base" HEAD -- . ':(exclude)research' ':(exclude)docs' \
+  ':(exclude).storybook' ':(exclude)storybook-static' \
+  ':(exclude,glob)src/ds/**/*.stories.ts' ':(exclude,glob)src/ds/**/*.stories.tsx' \
+  ':(exclude)src/ds/Conventions/Conventions.mdx' \
+  ':(exclude)visual' \
+  ':(exclude)vitest.ds.config.ts' ':(exclude)tsconfig.storybook.json' \
+  ':(exclude)scripts/audit-ds-usage.mjs' ':(exclude)scripts/audit-typo-ds.mjs'
 status=$?
 if [ "$status" -eq 0 ]; then
-  echo "Only research/, docs/ or visual/ changed since $base: skipping the build."
+  echo "Only research/, docs/, visual/ or local Storybook files changed since $base: skipping the build."
   exit 0
 fi
 echo "Site files changed since $base (or diff failed with $status): building."

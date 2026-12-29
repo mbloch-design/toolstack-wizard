@@ -129,10 +129,31 @@ for (const lang of ['fr', 'en'] as const) for (const width of [390, 1440]) for (
  await page.screenshot({ path: `${directory}/menu-${lang}-${width}-${theme}.png` });
  await page.keyboard.press('Escape'); await expect(menuPanel).toHaveCount(0); await expect(header).toBeFocused();
  // On a phone the tab bar slides away while the page scrolls down; focus brings it back (focus-within), a click could miss it.
- await header.focus(); await page.keyboard.press('Enter');
- // Since 04/12/2026 the phone keeps the account and the settings behind one row, which opens a second screen.
- if (width <= 640) { await menuPanel.getByRole('button', { name: lang === 'fr' ? /Compte et réglages/ : /Account and settings/ }).focus(); await page.keyboard.press('Enter'); }
- await page.getByRole('link', { name: lang === 'fr' ? 'Paramètres du compte' : 'Account settings', exact: true }).click();
+ await header.focus(); await page.keyboard.press('Enter'); await expect(menuPanel).toBeVisible();
+ const settingsLink = menuPanel.getByRole('link', { name: lang === 'fr' ? 'Paramètres du compte' : 'Account settings', exact: true });
+ // The mobile More drawer deliberately has a second screen for account/settings (04/12/2026).
+ // Traverse it with the keyboard rather than expecting the desktop link in the first screen.
+ const tabTo = async (target: import('@playwright/test').Locator) => {
+   for (let i = 0; i < 20 && !await target.evaluate(node => node === document.activeElement); i++) {
+     await page.keyboard.press('Tab'); expect(await menuPanel.evaluate(node => node.contains(document.activeElement))).toBe(true);
+   }
+   await expect(target).toBeFocused();
+ };
+ if (width <= 640) {
+   const accountRow = menuPanel.getByRole('button', { name: lang === 'fr' ? /Compte et réglages/ : /Account and settings/ });
+   await expect(accountRow).toBeVisible(); await expect(settingsLink).toHaveCount(0);
+   await tabTo(accountRow); await page.keyboard.press('Enter');
+   const back = menuPanel.getByRole('button', { name: lang === 'fr' ? 'Plus' : 'More', exact: true });
+   await expect(back).toBeFocused(); await expect(settingsLink).toBeVisible();
+   await expect(menuPanel.getByRole('heading', { name: lang === 'fr' ? 'Réglages' : 'Settings', exact: true })).toBeVisible();
+   await page.keyboard.press('Enter'); await expect(accountRow).toBeFocused(); await expect(settingsLink).toHaveCount(0);
+   await page.keyboard.press('Enter'); await expect(back).toBeFocused(); await expect(settingsLink).toBeVisible();
+   await page.keyboard.press('Escape'); await expect(menuPanel).toHaveCount(0); await expect(header).toBeFocused();
+   // Reopen after closing the nested view: the drawer must reset to More, not stale Settings.
+   await page.keyboard.press('Enter'); await expect(accountRow).toBeVisible(); await expect(settingsLink).toHaveCount(0);
+   await tabTo(accountRow); await page.keyboard.press('Enter'); await expect(back).toBeFocused();
+ }
+ await expect(settingsLink).toBeVisible(); await tabTo(settingsLink); await page.keyboard.press('Enter');
  await expect(page.getByLabel(lang === 'fr' ? 'Nom d’affichage (facultatif)' : 'Display name (optional)', { exact: true })).toBeVisible();
  await expect(page.getByRole('heading', { level: 1 })).toHaveCount(1); await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', /noindex/);
  await expect(page.locator('html')).toHaveAttribute('lang', lang);

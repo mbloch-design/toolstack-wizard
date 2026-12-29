@@ -7,7 +7,8 @@ import ToolLogo from '@/components/ToolLogo';
 import ToolCardEditorial from '@/components/ToolCardEditorial';
 import Breadcrumb from '@/components/Breadcrumb';
 import { ArrowRight, ChevronDown, CheckCircle2, RefreshCw } from '@/lib/icons';
-import { mentionCommission, relExterne } from '@/lib/externalLink';
+import { ComparisonOfferLinks, ComparisonSourceLinks } from './ComparisonOutboundLinks';
+import { affiliateDisclosureText } from '@/lib/externalLink';
 import type { Tool } from '@/data/types';
 import type { CompareEditorialContent } from '@/pages/ComparePage';
 import { activeCampaignKlaviyoGuides, chatgptClaudeGuides, type ComparisonDecisionGuide } from '@/data/comparisonDecisionGuides';
@@ -47,6 +48,11 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
   const affiliateComparison = slugPair === 'activecampaign-vs-klaviyo';
   const newGuide = affiliateComparisonGuides[slugPair]?.[lang];
   const offers = comparisonOffers[slugPair];
+  const hasGetResponseOffer = offers?.some(offer => offer.affiliated && offer.name === 'GetResponse');
+  const activeCampaignOffers = affiliateComparison ? [
+    { name: 'ActiveCampaign', slug: 'activecampaign', url: 'https://try.activecampaign.com/twe5oenri4zv-b9q17i', affiliated: true, label: t('Essayer ActiveCampaign pendant 14 jours', 'Try ActiveCampaign for 14 days') },
+    { name: 'Klaviyo', slug: 'klaviyo', url: 'https://www.klaviyo.com/pricing/', affiliated: false, primary: false, label: t('Voir les offres Klaviyo', 'View Klaviyo plans') },
+  ] : undefined;
   const visual = comparisonVisuals[slugPair];
   const reviewed = newGuide || pilotComparisonGuides[slugPair]?.[lang] || (affiliateComparison ? activeCampaignKlaviyoGuides[lang] : slugPair === 'chatgpt-vs-claude' ? chatgptClaudeGuides[lang] : undefined);
   const curated = reviewed || (slugPair === 'chatgpt-vs-claude' ? chatgptClaudeGuides[lang] : undefined);
@@ -77,7 +83,12 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
           {date && <time dateTime={date}>{t('Revue éditoriale', 'Editorial review')} · {new Date(`${date}T12:00:00Z`).toLocaleDateString(lang === 'fr' ? 'fr-FR' : 'en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })}</time>}
         </div>
         <h1 className="cp-vs-title">{toolA.name} <span>vs</span> {toolB.name}</h1>
+        {hasGetResponseOffer && <p className="td-stack-note">{affiliateDisclosureText(lang, 'getresponse')}</p>}
         <p className="cp-guide-intro">{reviewed?.intro || pick(content.framing, content.framingEn)}</p>
+        <nav className="cp-guide-shortcuts" aria-label={t('Accès rapide au comparatif', 'Quick comparison navigation')}>
+          <a href="#decision" className="tt-section-action">{t('Notre avis', 'Our verdict')} <ArrowRight aria-hidden /></a>
+          <a href="#cout" className="tt-section-action">{t('Tarifs', 'Pricing')} <ArrowRight aria-hidden /></a>
+        </nav>
         {/* The duel, App Store style: two app cards face to face, each with
             its icon, pitch, price and ToolTrim score, one link per card. */}
         <div className="cp-vs-duel">
@@ -111,7 +122,7 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
           Two compact cards, the reason in one or two sentences, at most two
           watch-outs. The screenshots that used to sit here pushed it below
           the fold. */}
-      <section id="decision" className="cp-guide-section cp-glance" aria-labelledby="cp-decision-title">
+      <section id="decision" tabIndex={-1} className="cp-guide-section cp-glance" aria-labelledby="cp-decision-title">
         <h2 id="cp-decision-title">{t('Notre avis', 'Our verdict')}</h2>
         {(() => {
           // Generated pages build the lead from the same reasons as the cards
@@ -130,25 +141,8 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
           </article>)}
         </div>
       </section>
-      {affiliateComparison && <aside className="cp-guide-outbound" aria-label={t('Accéder aux offres', 'Explore the plans')}>
-        <h2>{t('Essayez sur vos propres campagnes.', 'Try it with your own campaigns.')}</h2>
-        <div className="cp-guide-outbound-grid">
-          <div className="cp-guide-outbound-item">
-            <a className="cp-guide-outbound-button cp-guide-outbound-button--primary" href="https://try.activecampaign.com/twe5oenri4zv-b9q17i" target="_blank" rel={relExterne('affilie')}>{t('Essayer ActiveCampaign pendant 14 jours', 'Try ActiveCampaign for 14 days')}<ArrowRight aria-hidden="true" /></a>
-          </div>
-          <div className="cp-guide-outbound-item">
-            <a className="cp-guide-outbound-button" href="https://www.klaviyo.com/pricing/" target="_blank" rel={relExterne('source')}>{t('Voir les offres Klaviyo', 'View Klaviyo plans')}<ArrowRight aria-hidden="true" /></a>
-          </div>
-        </div>
-        <p className="cp-guide-source-note">ActiveCampaign. {mentionCommission(lang, 'avis')}</p>
-      </aside>}
-      {offers && <aside className="cp-guide-outbound" aria-label={t('Accéder aux offres', 'Explore the plans')}>
-        <h2>{t('Passez au test sur votre propre projet.', 'Try it on your own project.')}</h2>
-        <div className="cp-guide-outbound-grid">{offers.map(offer => <div className="cp-guide-outbound-item" key={offer.name}>
-          <a className="cp-guide-outbound-button cp-guide-outbound-button--primary" href={offer.url} target="_blank" rel={relExterne(offer.affiliated ? 'affilie' : 'source')}>{t(`Découvrir ${offer.name}`, `Explore ${offer.name}`)}<ArrowRight aria-hidden="true" /></a>
-        </div>)}</div>
-        {offers.some(offer => offer.affiliated) && <p className="cp-guide-source-note">{offers.filter(offer => offer.affiliated).map(offer => offer.name).join(', ')}. {mentionCommission(lang, 'avis')}</p>}
-      </aside>}
+      {activeCampaignOffers && <ComparisonOfferLinks offers={activeCampaignOffers} tools={tools} lang={lang} slugPair={slugPair} title={t('Essaie sur tes propres campagnes.', 'Try it with your own campaigns.')} />}
+      {offers && <ComparisonOfferLinks offers={offers} tools={tools} lang={lang} slugPair={slugPair} title={t('Teste sur ton propre projet.', 'Try it on your own project.')} />}
       {/* Spec sheet, Apple "Compare" style: criteria down the left, the two
           tools in aligned columns, so a row reads in one sweep. */}
       {/* Personal follow-up of "Compare" from My stack: decide for my stack
@@ -179,7 +173,7 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
         <img src={visual.src} alt={t(`Aperçu officiel du produit ${visual.name}`, `Official ${visual.name} product preview`)} loading="lazy" />
         <figcaption>{t('Visuel fourni par', 'Visual supplied by')} {visual.name}.</figcaption>
       </figure>}
-      <section id="cout" className="cp-guide-section" aria-labelledby="cp-pricing-title">
+      <section id="cout" tabIndex={-1} className="cp-guide-section" aria-labelledby="cp-pricing-title">
 
         <h2 id="cp-pricing-title">{t('Tarifs', 'Pricing')}</h2>
 
@@ -287,13 +281,7 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
       <section id="sources" className="cp-guide-section cp-guide-method" aria-label={t('Sources et méthode', 'Sources and methodology')}>
         <details className="cp-guide-disclosure"><summary>{t('Sources, conditions et méthode', 'Sources, terms and methodology')}<ChevronDown aria-hidden="true" /></summary>
           <p>{t('Les recommandations sont des appréciations éditoriales, fondées sur les offres documentées. Aucun benchmark pratique ToolTrim n’est présenté ici.', 'Recommendations are editorial judgements based on documented plans. No hands-on ToolTrim benchmark is presented here.')}</p>
-          {curated && <><p>{curated.priceNote}</p><ol className="cp-guide-sources">{curated.sources.map((source, index) => {
-            const offer = offers?.[index];
-            return <li key={source.url}>{offer ? <>
-              <span>{source.label}</span><span className="cp-guide-source-url">{source.url}</span>
-              <a href={offer.url} target="_blank" rel={relExterne(offer.affiliated ? 'affilie' : 'source')}>{t(`Accéder à ${offer.name}`, `Visit ${offer.name}`)}{offer.affiliated && t(' (lien affilié)', ' (affiliate link)')}<ArrowRight aria-hidden="true" /></a>
-            </> : <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}<ArrowRight aria-hidden="true" /></a>}</li>;
-          })}</ol></>}
+          {curated && <><p>{curated.priceNote}</p><ComparisonSourceLinks sources={curated.sources} offers={offers || activeCampaignOffers} /></>}
           <Link to={`${prefix}/transparency`}>{t('Lire la méthode ToolTrim', 'Read the ToolTrim methodology')} →</Link>
         </details>
       </section>

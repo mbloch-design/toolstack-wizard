@@ -19,14 +19,14 @@ export const creativeOffers = {
     { name: 'Photopea', url: 'https://www.photopea.com/', affiliated: false },
   ],
 };
-const pdfSources = [{ label: 'PDF Agile · Pricing', url: 'https://www.pdfagile.com/pricing' }, { label: 'Adobe Acrobat · Pricing', url: 'https://www.adobe.com/acrobat/pricing.html' }];
+const pdfSources = [{ label: 'PDF Agile · Pricing', url: 'https://www.pdfagile.com/pricing' }, { label: 'Adobe Acrobat · Pricing', url: 'https://www.adobe.com/acrobat/pricing.html' }, { label: 'PDF Agile · Plan pricing', url: 'https://www.pdfagile.com/features/adobe-acrobat-alternative' }];
 const infographicSources = [{ label: 'Piktochart · Pricing', url: 'https://piktochart.com/pricing/' }, { label: 'Canva · Plans and features', url: 'https://www.canva.com/pricing/' }];
 const photoSources = [{ label: 'Pixlr · Pricing', url: 'https://pixlr.com/pricing/' }, { label: 'Photopea · Open and Save', url: 'https://www.photopea.com/learn/opening-saving' }];
 
 export const creativeComparisonGuides: Record<string, Record<'fr' | 'en', ComparisonDecisionGuide>> = {
   'pdf-agile-vs-adobe-acrobat': {
     fr: {
-      checkedAt: '2026-09-27', scope: '',
+      checkedAt: '2026-12-29', scope: '',
       intro: 'PDF Agile vs Adobe Acrobat Pro : le choix dépend de vos documents et de leur circuit de validation. Pour corriger et convertir vos propres PDF, testez PDF Agile. Pour un processus partagé de signature ou de contrôle documentaire, examinez Acrobat Pro.',
       scenarios: [
         { situation: 'Édition individuelle', choice: 'PDF Agile pour vos PDF du quotidien', reason: 'À essayer pour modifier, convertir et traiter des scans, avec une licence payée une seule fois.', limit: 'Vérifiez la mise en page sur vos documents réels. Un prix inférieur ne prouve pas une qualité OCR équivalente.' },
@@ -41,14 +41,14 @@ export const creativeComparisonGuides: Record<string, Record<'fr' | 'en', Compar
         { label: 'Licence et abonnement', a: 'Annual : 59 $ en paiement unique, avec un an de mises à jour et de support.', b: 'Pro : 19,99 $/mois, engagement annuel facturé mensuellement, sur la page US.', note: 'Deux modèles commerciaux différents : ne pas présenter ces montants comme deux abonnements mensuels.' },
         { label: 'Sur la durée', a: 'Lifetime : 119 $ en paiement unique, prix promotionnel observé. Mises à jour et support à vie annoncés.', b: '239,88 $ pour douze mensualités de 19,99 $, hors variations et taxes applicables.', note: 'La comparaison ne garantit ni les promotions futures ni une équivalence fonctionnelle.' },
       ],
-      priceNote: 'Observation du 27 septembre 2026, en USD, sans conversion en euros. Confirmez le pays, les taxes et les conditions au paiement. Adobe indique des frais possibles en cas de résiliation anticipée après 14 jours.',
+      priceNote: 'Observation du 29 décembre 2026, en USD, sans conversion en euros. Confirmez le pays, les taxes et les conditions au paiement. Adobe indique des frais possibles en cas de résiliation anticipée après 14 jours.',
       switching: [{ title: 'Garder Acrobat', text: 'Vos clients ou collègues dépendent déjà de ses validations ? Testez le circuit complet avant de supprimer votre abonnement.' }, { title: 'Passer à PDF Agile', text: 'Vous gérez principalement vos propres fichiers ? Vérifiez les exports et l’OCR, puis choisissez la licence correspondant à la durée de mises à jour voulue.' }],
       trial: ['Préparez un PDF avec tableaux, un scan et un formulaire sans données sensibles.', 'Corrigez le même passage et exportez les fichiers dans les deux outils.', 'Ouvrez le résultat dans un autre lecteur et faites valider le document par son destinataire.'],
-      faq: [{ question: 'PDF Agile peut-il remplacer Acrobat Pro ?', answer: 'Pour certaines tâches individuelles, il mérite un essai. La réponse dépend de la fidélité des exports et de votre besoin de signatures, de formulaires ou de caviardage. Ce comparatif documentaire ne présente pas de test de qualité OCR réalisé par ToolTrim.' }, { question: 'La licence à vie est-elle facturée chaque mois ?', answer: 'Non. Le tarif Lifetime observé est un paiement unique de 119 $, sans mensualisation. Confirmez les conditions de licence, d’activation et de support avant achat.' }],
+      faq: [{ question: 'Faut-il réellement Acrobat Pro ?', answer: 'Pour modifier ou convertir des PDF et collecter des signatures, Acrobat Standard mérite aussi d’être considéré : 14,99 $US/mois avec engagement annuel et facturation mensuelle, contre 19,99 $US pour Pro. Pro devient pertinent lorsque tu as besoin de caviardage, de modifier des scans ou de créer des formulaires web.' }, { question: 'PDF Agile peut-il remplacer Acrobat Pro ?', answer: 'Pour certaines tâches individuelles, il mérite un essai. La réponse dépend de la fidélité des exports et de votre besoin de signatures, de formulaires ou de caviardage. Ce comparatif documentaire ne présente pas de test de qualité OCR réalisé par ToolTrim.' }, { question: 'La licence à vie est-elle facturée chaque mois ?', answer: 'Non. Le tarif Lifetime observé est un paiement unique de 119 $, sans mensualisation. Confirmez les conditions de licence, d’activation et de support avant achat.' }],
       alternatives: [], sources: pdfSources,
     },
     en: {
-      checkedAt: '2026-09-27', scope: '',
+      checkedAt: '2026-12-29', scope: '',
       intro: 'PDF Agile vs Adobe Acrobat Pro: choose around your documents and approval process. Try PDF Agile for editing and converting your own PDFs. Examine Acrobat Pro for shared signing and document-control workflows.',
       scenarios: [
         { situation: 'Individual editing', choice: 'PDF Agile for everyday PDFs', reason: 'Worth trying for edits, conversion and scans, with a one-time licence purchase.', limit: 'Check layout on real files. A lower price does not establish equal OCR accuracy.' },
@@ -63,10 +63,10 @@ export const creativeComparisonGuides: Record<string, Record<'fr' | 'en', Compar
         { label: 'Licence and subscription', a: 'Annual: $59 one-time, including one year of updates and support.', b: 'Pro: $19.99/month, annual commitment billed monthly, on the US page.', note: 'Different purchase models, not two comparable monthly subscriptions.' },
         { label: 'Longer-term cost', a: 'Lifetime: $119 one-time promotional price observed, with lifetime updates and support advertised.', b: '$239.88 for twelve payments of $19.99, before changes and applicable taxes.', note: 'This does not guarantee future promotions or equivalent functionality.' },
       ],
-      priceNote: 'Observed on 27 September 2026 in USD, without currency conversion. Confirm country, tax and checkout terms. Adobe warns of possible early cancellation fees after 14 days.',
+      priceNote: 'Observed on 29 December 2026 in USD, without currency conversion. Confirm country, tax and checkout terms. Adobe warns of possible early cancellation fees after 14 days.',
       switching: [{ title: 'Keep Acrobat', text: 'Clients or colleagues depend on its approvals? Test the whole workflow before cancelling.' }, { title: 'Move to PDF Agile', text: 'Mostly handling your own files? Validate exports and OCR, then choose the update period you need.' }],
       trial: ['Prepare a PDF with tables, a scan and a form without sensitive data.', 'Make the same edit and export the files in both tools.', 'Open the output in another reader and ask the recipient to validate it.'],
-      faq: [{ question: 'Can PDF Agile replace Acrobat Pro?', answer: 'It is worth testing for some individual tasks. The answer depends on export fidelity and your signing, form or redaction requirements. This documentary comparison does not report an OCR quality benchmark carried out by ToolTrim.' }, { question: 'Is the lifetime licence charged monthly?', answer: 'No. The observed Lifetime price is a single $119 payment, not a monthly amount. Confirm licensing, activation and support terms before buying.' }],
+      faq: [{ question: 'Do you actually need Acrobat Pro?', answer: 'If you edit or convert PDFs and collect signatures, Acrobat Standard is also worth considering: US$14.99/month on an annual commitment billed monthly, compared with $19.99 for Pro. Pro becomes more relevant when you need redaction, editable scans or web forms.' }, { question: 'Can PDF Agile replace Acrobat Pro?', answer: 'It is worth testing for some individual tasks. The answer depends on export fidelity and your signing, form or redaction requirements. This documentary comparison does not report an OCR quality benchmark carried out by ToolTrim.' }, { question: 'Is the lifetime licence charged monthly?', answer: 'No. The observed Lifetime price is a single $119 payment, not a monthly amount. Confirm licensing, activation and support terms before buying.' }],
       alternatives: [], sources: pdfSources,
     },
   },

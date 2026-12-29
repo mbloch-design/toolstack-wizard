@@ -103,10 +103,12 @@ export function priceOf(tool: BestOfTool, lang: Lang): { kind: PriceKind; text: 
   const native = nativePriceFromTool(tool, currency);
   const amount = native?.amount ?? plan.nativeAmount;
   const cur = (native?.currency ?? plan.nativeCurrency) as Currency;
-  const kind: PriceKind = plan.billingPeriod == null ? "one_time" : "recurring";
+  const kind: PriceKind = plan.billingPeriod == null || ["one_time", "one-time"].includes(plan.billingPeriod) || plan.pricingUnit === "one_time" ? "one_time" : "recurring";
   // Comparer deux licences publiées dans des devises différentes demande un
   // taux : il ne sert qu'au tri, jamais à l'affichage.
-  const sortEur = kind === "one_time" ? convertAmount(amount, cur, "EUR") : Number(tool.defaultMonthlyPrice) || 0;
+  // Native recurring amounts are already normalized to a month by nativePriceFromTool.
+  // The legacy defaultMonthlyPrice may be zero or stale despite a verified paid plan.
+  const sortEur = convertAmount(amount, cur, "EUR");
   return { kind, text: formatAmount(amount, cur, lang), sortEur };
 }
 
@@ -143,10 +145,10 @@ export function listTools(tools: BestOfTool[], lang: Lang): RankedTool[] {
 
 export function quickPicks(rows: RankedTool[]): QuickPicks {
   const overall = rows[0] || null;
-  // Meilleur gratuit : le mieux noté parmi ceux qui ont un vrai plan gratuit,
-  // autre que le choix global quand c'est possible.
+  // Meilleur gratuit : le mieux noté parmi ceux qui ont un vrai plan gratuit.
+  // La carte fusionne les étiquettes si le même outil gagne plusieurs choix.
   const freeRows = rows.filter((r) => r.hasFreePlan);
-  const free = freeRows.find((r) => r !== overall) || freeRows[0] || null;
+  const free = freeRows[0] || null;
   // Moins cher pour démarrer : seulement parmi des prix comparables entre eux.
   // Un abonnement mensuel et une licence à vie ne se comparent pas : on prend
   // la famille la plus représentée sur la page.
@@ -154,8 +156,8 @@ export function quickPicks(rows: RankedTool[]): QuickPicks {
   const oneTime = rows.filter((r) => r.priceKind === "one_time" && r.sortPrice > 0);
   const pool = recurring.length >= oneTime.length ? recurring : oneTime;
   const cheapest = [...pool].sort((a, b) => a.sortPrice - b.sortPrice || a.tool.name.localeCompare(b.tool.name));
-  // Trois choix distincts quand la page le permet : un outil déjà désigné ne
-  // reprend une place que s'il n'y a pas d'autre candidat.
-  const budget = pool.length >= 2 ? cheapest.find((r) => r !== overall && r !== free) || cheapest[0] : null;
+  // Le prix le plus bas reste le prix le plus bas, même si l’outil a déjà
+  // remporté un autre titre. Ne pas substituer un outil plus cher pour la forme.
+  const budget = pool.length >= 2 ? cheapest[0] : null;
   return { overall, free, budget };
 }

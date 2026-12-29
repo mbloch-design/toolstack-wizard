@@ -90,7 +90,7 @@ export function safeExternalUrl(url: string | null | undefined): string | undefi
   if (!value) return undefined;
   try {
     const parsed = new URL(value);
-    return parsed.protocol === "http:" || parsed.protocol === "https:" ? parsed.toString() : undefined;
+    return (parsed.protocol === "http:" || parsed.protocol === "https:") && !parsed.username && !parsed.password ? parsed.toString() : undefined;
   } catch {
     return undefined;
   }
@@ -130,14 +130,69 @@ export function relExterne(nature: NatureLien = "autre"): string {
  * non déclaré est une infraction aux consignes Google, quel que soit le champ
  * de la base où il a atterri.
  */
-const PARAM_TRACKING = /[?&](via|ref|referral|aff|affiliate|fpr|partner|sponsor|rfsn|tap_a|tap_s|lmref|irclickid|deal|promo)=/i;
-const PLATEFORMES_AFFILIATION = /(^|\.)(partnerstack|impact|shareasale|cj|awin|refersion|tapfiliate|firstpromoter|affilae|lemonsqueezy|gumroad)\.(com|net|io)|partnerstack\.[a-z0-9-]+\.com|partners\.kit\.com/i;
-
-export function estLienRemunere(url: string | null | undefined): boolean {
-  const u = (url || "").trim();
-  if (!u) return false;
-  return PARAM_TRACKING.test(u) || PLATEFORMES_AFFILIATION.test(u);
+const PARAM_TRACKING = /[?&](via|ref|referral|aff|affiliate|fpr|partner|sponsor|rfsn|tap_a|tap_s|lmref|irclickid|deal|promo|awinaffid|awinmid)=/i;
+const PLATFORM_HOST = /(^|\.)(partnerstack|impact|shareasale|cj|awin|refersion|tapfiliate|firstpromoter|affilae|lemonsqueezy|gumroad)\.(com|net|io)$/i;
+// Confirmed programme domains (not prefixes on arbitrary websites). The platform
+// shown here identifies the observed link family, not a conversion or active status.
+const PARTNERSTACK_HOSTS = new Set([
+  "join.shade.inc", "get.brevo.com", "join.dext.com", "try.getresponsetoday.com",
+  "get.aircall.io", "grow.amplemarket.com", "partners.kit.com", "get.socialbee.io",
+  "try.krispcall.com", "get.deel.com", "free-trial.adcreative.ai", "partnerstack.lusha.com",
+]);
+const exactDomain = (host: string, root: string) => host === root || host.endsWith(`.${root}`);
+export type AffiliateNetwork = "awin" | "partnerstack" | "impact" | "unknown";
+export function affiliateNetworkFromUrl(url: string | null | undefined, confirmedPaid = false): AffiliateNetwork {
+  const safe = safeExternalUrl(url);
+  if (!safe) return "unknown";
+  const parsed = new URL(safe);
+  const host = parsed.hostname.toLowerCase();
+  // The dashboard verified this hosted Leadpages referral family. The host
+  // alone is not a paid-link signal: only label an independently confirmed
+  // paid click with its observed HTTPS referral path shape.
+  if (confirmedPaid && host === "try.leadpages.com" && parsed.protocol === "https:" && !parsed.port
+    && /^\/[a-z0-9]{12}\/?$/.test(parsed.pathname) && !parsed.search && !parsed.hash) return "partnerstack";
+  if (["awin.com", "awin1.com", "tidd.ly"].some(root => exactDomain(host, root))) return "awin";
+  if (PARTNERSTACK_HOSTS.has(host) || exactDomain(host, "partnerstack.com") || exactDomain(host, "partnerlinks.io")) return "partnerstack";
+  if (["impact.com", "pxf.io", "sjv.io"].some(root => exactDomain(host, root))) return "impact";
+  return "unknown";
 }
+export function estLienRemunere(url: string | null | undefined): boolean {
+  const safe = safeExternalUrl(url);
+  if (!safe) return false;
+  const parsed = new URL(safe);
+  const host = parsed.hostname.toLowerCase();
+  return PARAM_TRACKING.test(parsed.search) || PLATFORM_HOST.test(host) || /^partnerstack\.[a-z0-9-]+\.com$/i.test(host) || affiliateNetworkFromUrl(safe) !== "unknown";
+}
+
+/** A valid emitted URL is paid only when a tracking form is recognised or it
+ * matches the explicit, distinct affiliate destination. Normalise both fields
+ * before comparing (https://example.com and https://example.com/ are equal). */
+export function isAffiliateDestination(href: string | null | undefined, affiliate: string | null | undefined, official: string | null | undefined): boolean {
+  const target = safeExternalUrl(href);
+  const paid = safeExternalUrl(affiliate);
+  const source = safeExternalUrl(official);
+  return Boolean(target && (estLienRemunere(target) || (paid && source && target === paid && paid !== source)));
+}
+
+/** Never strip tracking parameters or follow a redirect to guess a source. */
+export function safeUntrackedSource(href: string | null | undefined, affiliate?: string | null, official?: string | null): string | undefined {
+  const target = safeExternalUrl(href);
+  if (!target || isAffiliateDestination(target, affiliate, official)) return undefined;
+  // If the only recorded URL is the declared offer and no verified website
+  // exists, its independence as a source has not been established.
+  if (!safeExternalUrl(official) && target === safeExternalUrl(affiliate)) return undefined;
+  return target;
+}
+
+export const affiliateDisclosureText = (lang: string, slug?: string): string => {
+  // Named disclosures are stipulated by these specific programmes. No global
+  // rel/referrer or affiliate classification changes.
+  const programme = slug === 'b12' ? 'B12' : slug === 'krispcall' ? 'KrispCall' : slug === 'getresponse' ? 'GetResponse' : undefined;
+  if (programme) return lang === 'fr'
+    ? `ToolTrim est affilié à ${programme} et peut percevoir une commission si tu achètes via ce lien. La note éditoriale reste indépendante.`
+    : `ToolTrim is a ${programme} affiliate and may earn a commission if you purchase through this link. The editorial rating remains independent.`;
+  return mentionCommission(lang);
+};
 
 /**
  * Le lien rapporte-t-il une commission à ToolTrim ? Sert à la mention VISIBLE sur la fiche, donc plus strict que
@@ -181,11 +236,12 @@ export function relPourLienOutil(
   affiliateLink: string | null | undefined,
   websiteUrl: string | null | undefined,
 ): string {
-  const href = (hrefEmis || "").trim();
-  const affilie = (affiliateLink || "").trim();
-  const officiel = (websiteUrl || "").trim();
-  const declareAffilie = !!href && !!affilie && href === affilie && affilie !== officiel;
-  const remunere = declareAffilie || lienAvecCommission(href);
+  const href = safeExternalUrl(hrefEmis) || "";
+  // Keep the conservative sponsored SEO relation when a legacy affiliate field
+  // has no official counterpart. Do not treat this ambiguity as a proven
+  // affiliate analytics conversion; isAffiliateDestination stays strict.
+  const ambiguousLegacyOffer = Boolean(href && href === safeExternalUrl(affiliateLink) && !safeExternalUrl(websiteUrl));
+  const remunere = isAffiliateDestination(href, affiliateLink, websiteUrl) || lienAvecCommission(href) || ambiguousLegacyOffer;
   if (!remunere && estLienEditorialDofollow(href)) return BASE;
   return relExterne(remunere ? "affilie" : "source");
 }
