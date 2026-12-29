@@ -146741,8 +146741,8 @@
     "description": "Moosend, c'est outil d’email marketing et d’automatisation. Pensé pour les e-commerçants et les fondateurs SaaS.\n\nSpécialisé en email marketing, et interface professionnelle. Gain de temps estimé : 3h/mois.\n\nÀ garder si : usage régulier ou fonctionnalités essentielles. À éviter si : usage ponctuel ou budget serré. Limite principale : prix à vérifier selon usage.",
     "category": "email-productivity",
     "pricing": {
-      "free": "Pas d'offre gratuite permanente.",
-      "paid": "Plan Pro à 7 $/mois en facturation annuelle pour 500 contacts (9 $ en mensuel), envois illimités."
+      "free": "Pas de plan gratuit permanent. Essai gratuit de 30 jours, jusqu’à 1 000 contacts, sans carte.",
+      "paid": "Pro : référence éditeur à 9 $ US/mois pour 500 contacts, envois illimités. Le prix varie selon le nombre de contacts et la durée d’engagement ; crédits d’envoi disponibles séparément."
     },
     "website": "https://moosend.com",
     "affiliateLink": "https://moosend.com",
@@ -146768,7 +146768,7 @@
     "freeAlternative": null,
     "soloRelevance": "high",
     "teamRelevance": "medium",
-    "defaultMonthlyPrice": 0,
+    "defaultMonthlyPrice": 7.73,
     "pricingTiers": {
       "free": "Fonctionnalités de base",
       "paid": "Toutes les fonctionnalités"
@@ -146798,10 +146798,10 @@
       "presentationTitleFr": "Moosend : e-mailing et automatisation abordables",
       "presentationMetaDescriptionEn": "Moosend sends email campaigns and automations with unlimited sends, built-in landing pages and signup forms, at a price that suits growing businesses.",
       "presentationMetaDescriptionFr": "Moosend envoie campagnes et automatisations e-mail avec envois illimités, landing pages et formulaires intégrés, à prix adapté aux PME en croissance.",
-      "prixTitleEn": "Moosend pricing: paid plans by contacts",
-      "prixTitleFr": "Prix de Moosend : offres payantes selon les contacts",
-      "prixMetaDescriptionEn": "Moosend pricing: paid plans scaled by contacts, with unlimited email sends included and no permanent free tier. Start with the trial to test.",
-      "prixMetaDescriptionFr": "Prix de Moosend : des offres payantes selon le nombre de contacts, envois illimités inclus, sans offre gratuite permanente. Testez d'abord l'essai.",
+      "prixTitleEn": "Moosend pricing: Pro from $9/mo, 500 contacts",
+      "prixTitleFr": "Prix Moosend : Pro dès 9 $ US/mois, 500 contacts",
+      "prixMetaDescriptionEn": "Moosend: 30-day trial, then Pro from $9/month for 500 contacts with unlimited sends. Subscriptions scale by contacts; optional send credits.",
+      "prixMetaDescriptionFr": "Moosend : essai 30 jours, puis Pro dès 9 $ US/mois pour 500 contacts, envois illimités. Forfaits selon les contacts ou crédits d’envoi.",
       "altTitleEn": "Moosend alternatives: MailerLite, Brevo",
       "altTitleFr": "Alternatives à Moosend : MailerLite, Brevo",
       "altMetaDescriptionEn": "Need SMS and push in the same tool? MailerLite, Brevo and other email platforms compared with Moosend on channels, templates and price.",
@@ -146831,8 +146831,8 @@
     "longDescription": "Moosend, c'est outil d’email marketing et d’automatisation. Pensé pour les e-commerçants et les fondateurs SaaS.\n\nSpécialisé en email marketing, et interface professionnelle. Gain de temps estimé : 3h/mois.\n\nÀ garder si : usage régulier ou fonctionnalités essentielles. À éviter si : usage ponctuel ou budget serré. Limite principale : prix à vérifier selon usage.",
     "longDescriptionEn": "Moosend is email marketing and automation tool. Built for e-commerce sellers and SaaS founders.\n\nSpecialized in email marketing, and professional interface. Estimated time saving: 3h/month.\n\nKeep it if: regular use or essential features. Skip it if: occasional use or tight budget. Main limit: price to be verified based on usage.",
     "pricingEn": {
-      "free": "No permanent free plan.",
-      "paid": "Pro plan at $7/month billed yearly for 500 contacts ($9 monthly), unlimited sends."
+      "free": "No permanent free plan. 30-day free trial for up to 1,000 contacts, no credit card.",
+      "paid": "Pro: vendor reference price $9/month for 500 contacts, unlimited sends. Price changes by contact count and billing term; send credits are sold separately."
     },
     "websiteUrl": "https://moosend.com",
     "logo": "",
@@ -146893,7 +146893,179 @@
       "requires_context_questions": true
     },
     "force_silence": false,
-    "ogImageUrl": "https://moosend.com/wp-content/uploads/2026/06/Featured-image-new-ctct-logo.png"
+    "ogImageUrl": "https://moosend.com/wp-content/uploads/2026/06/Featured-image-new-ctct-logo.png",
+    "pricing_v5": {
+      "compare_price_monthly_eur": 7.73,
+      "compare_plan_name": "Pro",
+      "compare_plan_kind": "usage",
+      "price_reliability": "high",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://moosend.com/pricing/",
+      "source_domain": "moosend.com",
+      "usage_sensitive": true,
+      "location_sensitive": false,
+      "showCostTable": false,
+      "cautions": [
+        "Les abonnements comptent les abonnés actifs uniques et incluent les envois illimités. Les crédits représentent des envois : 500 destinataires utilisent 500 crédits. Vérifier le tarif par taille de liste et cycle dans le calculateur officiel."
+      ],
+      "cautionsEn": [
+        "Subscriptions count unique active subscribers and include unlimited sends. Credits count sends: a campaign to 500 recipients uses 500 credits. Check the official calculator for list size and billing term."
+      ],
+      "plans": [
+        {
+          "planKey": "pro",
+          "displayName": "Pro",
+          "summary": "Référence éditeur pour 500 contacts ; tarif selon la liste. Essai gratuit de 30 jours, sans forfait gratuit permanent.",
+          "featureHighlights": [
+            "Envois illimités",
+            "Automatisations et formulaires",
+            "Pages de destination"
+          ],
+          "detailsSourceUrl": "https://moosend.com/blog/bulk-email-service-providers/",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 9,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "credits",
+          "displayName": "Crédits d’envoi",
+          "summary": "Paiement selon le nombre d’envois.",
+          "featureHighlights": [
+            "Débités à chaque destinataire"
+          ],
+          "detailsSourceUrl": "https://docs.moosend.com/user-guide/articles/KnowledgeBase/54463-Subscription-plans-and-credits?lang=en_US",
+          "pricingUnit": "usage",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": null,
+          "nativeCurrency": "USD",
+          "billingPeriod": "usage",
+          "billingCommitment": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "usage"
+        },
+        {
+          "planKey": "enterprise",
+          "displayName": "Enterprise",
+          "summary": "Sur devis.",
+          "featureHighlights": [
+            "Fonctions avancées et support dédié"
+          ],
+          "detailsSourceUrl": "https://moosend.com/pricing/",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": null,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "quote"
+        }
+      ]
+    },
+    "pricing_v5En": {
+      "compare_price_monthly_eur": 7.73,
+      "compare_plan_name": "Pro",
+      "compare_plan_kind": "usage",
+      "price_reliability": "high",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://moosend.com/pricing/",
+      "source_domain": "moosend.com",
+      "usage_sensitive": true,
+      "location_sensitive": false,
+      "showCostTable": false,
+      "cautions": [
+        "Subscriptions count unique active subscribers and include unlimited sends. Credits count sends: a campaign to 500 recipients uses 500 credits. Check the official calculator for list size and billing term."
+      ],
+      "cautionsEn": [
+        "Subscriptions count unique active subscribers and include unlimited sends. Credits count sends: a campaign to 500 recipients uses 500 credits. Check the official calculator for list size and billing term."
+      ],
+      "plans": [
+        {
+          "planKey": "pro",
+          "displayName": "Pro",
+          "summary": "Vendor reference for 500 contacts; price scales with list size. 30-day trial, no permanent free plan.",
+          "featureHighlights": [
+            "Unlimited sends",
+            "Automation and signup forms",
+            "Landing pages"
+          ],
+          "detailsSourceUrl": "https://moosend.com/blog/bulk-email-service-providers/",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 9,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "credits",
+          "displayName": "Send credits",
+          "summary": "Pay for email sends.",
+          "featureHighlights": [
+            "Consumed per recipient"
+          ],
+          "detailsSourceUrl": "https://docs.moosend.com/user-guide/articles/KnowledgeBase/54463-Subscription-plans-and-credits?lang=en_US",
+          "pricingUnit": "usage",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": null,
+          "nativeCurrency": "USD",
+          "billingPeriod": "usage",
+          "billingCommitment": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "usage"
+        },
+        {
+          "planKey": "enterprise",
+          "displayName": "Enterprise",
+          "summary": "Custom quote.",
+          "featureHighlights": [
+            "Advanced features and dedicated support"
+          ],
+          "detailsSourceUrl": "https://moosend.com/pricing/",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": null,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "quote"
+        }
+      ]
+    }
   },
   {
     "id": "moss",
@@ -200274,15 +200446,104 @@
     "longDescription": "CMS headless structuré avec studio personnalisable et API contenu.",
     "longDescriptionEn": "Structured headless CMS with customizable studio and content APIs.",
     "pricing": {
-      "free": "Gratuit ou open source selon usage",
-      "paid": "Options payantes possibles selon hébergement, équipe ou volume"
+      "free": "Free : permanent, 20 sièges, 2 jeux de données publics.",
+      "paid": "Growth : 15 $ US par siège facturable et par mois. Rôle Viewer gratuit ; dépassements de quotas et modules optionnels en supplément. Enterprise sur devis."
     },
     "pricingEn": {
-      "free": "Free or open source depending on usage",
-      "paid": "Paid options may apply depending on hosting, team, or volume"
+      "free": "Free: permanent, up to 20 seats and 2 public datasets.",
+      "paid": "Growth: $15 per billable seat per month. Viewer role is free; overages and add-ons cost extra. Enterprise is quote-based."
     },
-    "defaultMonthlyPrice": 0,
-    "pricing_v5": null,
+    "defaultMonthlyPrice": 12.88,
+    "pricing_v5": {
+      "compare_price_monthly_eur": 12.88,
+      "compare_plan_name": "Growth",
+      "compare_plan_kind": "seat",
+      "price_reliability": "high",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://www.sanity.io/pricing",
+      "source_domain": "sanity.io",
+      "usage_sensitive": true,
+      "location_sensitive": false,
+      "showCostTable": false,
+      "cautions": [
+        "Sur Growth, 2 éditeurs et 3 lecteurs au seul rôle Viewer coûtent 30 $ US/mois avant dépassements et options. Si un lecteur a un autre rôle, le siège devient facturable.",
+        "Free n’autorise pas les dépassements payants de quotas API, CDN et bande passante ; Growth les facture à l’usage."
+      ],
+      "cautionsEn": [
+        "On Growth, 2 editors and 3 people with only the Viewer role cost $30/month before overages and add-ons. Adding another role makes a Viewer billable.",
+        "Free does not allow paid API, CDN or bandwidth overages; Growth bills these on usage."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Free",
+          "summary": null,
+          "featureHighlights": [
+            "20 sièges maximum",
+            "2 jeux de données publics"
+          ],
+          "detailsSourceUrl": "https://www.sanity.io/pricing",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "free"
+        },
+        {
+          "planKey": "growth",
+          "displayName": "Growth",
+          "summary": "Par siège facturable ; rôle Viewer gratuit.",
+          "featureHighlights": [
+            "Jusqu’à 50 sièges",
+            "2 jeux de données publics ou privés",
+            "Dépassements payants de quotas"
+          ],
+          "detailsSourceUrl": "https://www.sanity.io/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 15,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "enterprise",
+          "displayName": "Enterprise",
+          "summary": "Sur devis.",
+          "featureHighlights": [
+            "Sièges et quotas personnalisés",
+            "SSO et support dédié"
+          ],
+          "detailsSourceUrl": "https://www.sanity.io/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": null,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "quote"
+        }
+      ]
+    },
     "affiliateLink": "",
     "websiteUrl": "https://www.sanity.io",
     "logo": "",
@@ -200300,10 +200561,10 @@
       "presentationTitleFr": "Sanity : CMS headless avec studio sur mesure",
       "presentationMetaDescriptionEn": "Sanity is a structured headless CMS with a customizable editing studio and content APIs, delivering content to web, mobile and AI agents.",
       "presentationMetaDescriptionFr": "Sanity est un CMS headless structuré, avec un studio d'édition personnalisable et des API de contenu, pour diffuser sur web, mobile et agents IA.",
-      "prixTitleEn": "Sanity pricing: usage-based paid plans",
-      "prixTitleFr": "Prix de Sanity : offres payantes à l'usage",
-      "prixMetaDescriptionEn": "Sanity pricing: paid plans with costs that vary with usage, such as API calls and seats, so the bill depends on how much content you serve.",
-      "prixMetaDescriptionFr": "Prix de Sanity : des offres payantes dont le coût varie selon l'usage, appels API et utilisateurs, donc la facture dépend du contenu que vous servez.",
+      "prixTitleEn": "Sanity pricing: Free and Growth at $15/seat/mo",
+      "prixTitleFr": "Prix Sanity : gratuit, Growth à 15 $ US/siège/mois",
+      "prixMetaDescriptionEn": "Sanity Free: 20 seats, 2 public datasets. Growth: $15 per seat/month, Viewer roles free; extra usage costs more. See when Free is enough.",
+      "prixMetaDescriptionFr": "Sanity Free : 20 sièges, 2 jeux de données publics. Growth : 15 $ US/siège/mois, rôle Viewer gratuit ; dépassements facturés.",
       "altTitleEn": "Sanity alternatives for content management",
       "altTitleFr": "Alternatives à Sanity pour gérer vos contenus",
       "altMetaDescriptionEn": "Prefer an all-in-one CMS with hosting built in? What to compare with Sanity before choosing a headless content platform.",
@@ -200416,7 +200677,97 @@
       "auto_downgrade_allowed": false
     },
     "ogImageUrl": "https://cdn.sanity.io/images/3do82whm/next/f21df064721ee7867372278bcbd0de4b512de556-1200x630.png",
-    "force_silence": false
+    "force_silence": false,
+    "pricing_v5En": {
+      "compare_price_monthly_eur": 12.88,
+      "compare_plan_name": "Growth",
+      "compare_plan_kind": "seat",
+      "price_reliability": "high",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://www.sanity.io/pricing",
+      "source_domain": "sanity.io",
+      "usage_sensitive": true,
+      "location_sensitive": false,
+      "showCostTable": false,
+      "cautions": [
+        "On Growth, 2 editors and 3 people with only the Viewer role cost $30/month before overages and add-ons. Adding another role makes a Viewer billable.",
+        "Free does not allow paid API, CDN or bandwidth overages; Growth bills these on usage."
+      ],
+      "cautionsEn": [
+        "On Growth, 2 editors and 3 people with only the Viewer role cost $30/month before overages and add-ons. Adding another role makes a Viewer billable.",
+        "Free does not allow paid API, CDN or bandwidth overages; Growth bills these on usage."
+      ],
+      "plans": [
+        {
+          "planKey": "free",
+          "displayName": "Free",
+          "summary": null,
+          "featureHighlights": [
+            "Up to 20 seats",
+            "2 public datasets"
+          ],
+          "detailsSourceUrl": "https://www.sanity.io/pricing",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "free"
+        },
+        {
+          "planKey": "growth",
+          "displayName": "Growth",
+          "summary": "Per billable seat; Viewer role is free.",
+          "featureHighlights": [
+            "Up to 50 seats",
+            "2 public or private datasets",
+            "Pay-as-you-go overages"
+          ],
+          "detailsSourceUrl": "https://www.sanity.io/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": true,
+          "nativeAmount": 15,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
+        },
+        {
+          "planKey": "enterprise",
+          "displayName": "Enterprise",
+          "summary": "Custom quote.",
+          "featureHighlights": [
+            "Custom seats and quotas",
+            "SSO and dedicated support"
+          ],
+          "detailsSourceUrl": "https://www.sanity.io/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": null,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "quote"
+        }
+      ]
+    }
   },
   {
     "id": "sap-business-bydesign",
@@ -239160,12 +239511,12 @@
   {
     "id": "typeform",
     "name": "Typeform",
-    "shortDescription": "Créateur de formulaires et d'enquêtes interactifs et conversationnels avec logique conditionnelle, gratuit jusqu'à 100 réponses par mois.",
-    "description": "Typeform, c'est outil en ligne de création de formulaires et enquêtes interactifs. À partir de 15€/mois. Pensé pour les e-commerçants et les fondateurs SaaS.\n\nSpécialisé en form builder, et interface professionnelle. Gain de temps estimé : 3h/mois.\n\nÀ garder si : usage régulier ou fonctionnalités essentielles. À éviter si : usage ponctuel ou budget serré. Limite principale : prix à vérifier selon usage. Dès que l'outil vous fait gagner plus de 15€/mois.",
+    "shortDescription": "Formulaires conversationnels et enquêtes avec logique conditionnelle. Offre gratuite limitée à 10 réponses mensuelles.",
+    "description": "Typeform permet de créer des formulaires conversationnels et de collecter des réponses structurées. L’offre gratuite comprend 10 réponses par mois au total sur tous les formulaires. Basic inclut 100 réponses mensuelles pour 39 $ US/mois ou 28 $ US en équivalent mensuel avec paiement annuel. Il est possible d’acheter un supplément jusqu’à 750 réponses par mois. Plus inclut 1 000 réponses, jusqu’à trois utilisateurs et permet de retirer la marque Typeform ; le prix est celui du forfait et non de chaque utilisateur. Les limites de réponses sont mensuelles, même en facturation annuelle.",
     "category": "email-productivity",
     "pricing": {
-      "free": "Plan gratuit : Jusqu'à 100 réponses par mois, 1 utilisateur, formulaires et questions illimités avec une personnalisation de base",
-      "paid": "Dès 28 $/mois, plan Basic."
+      "free": "Plan gratuit : 10 réponses par mois au total, 1 utilisateur, formulaires illimités.",
+      "paid": "Basic : 39 $ US/mois en mensuel ou 28 $ US/mois facturé à l’année (336 $ US/an), 100 réponses incluses ; supplément possible jusqu’à 750/mois."
     },
     "website": "https://typeform.com",
     "affiliateLink": "https://typeform.com",
@@ -239175,7 +239526,7 @@
       "L'offre Business ajoute des statistiques d'abandon et de conversion absentes des créateurs de formulaires moins chers."
     ],
     "cons": [
-      "L'offre payante la moins chère plafonne quand même les réponses à 750 par mois, une limite stricte pour des formulaires actifs.",
+      "Basic inclut 100 réponses par mois ; le plafond peut atteindre 750 avec supplément payant.",
       "Retirer la marque Typeform exige de passer au-dessus de l'offre Basic d'entrée."
     ],
     "bestFor": [
@@ -239204,7 +239555,7 @@
       "avoidIf": [
         "Tu as besoin de formulaires sans marque avec un petit budget, ou ton volume de réponses dépasse régulièrement ce qu'incluent les offres Basic ou Plus."
       ],
-      "threshold": "L'offre Basic coûte 39 $ par mois (28 $ par mois en facturation annuelle, environ 336 $ par an) pour un maximum de 750 réponses."
+      "threshold": "Basic inclut 100 réponses/mois pour 39 $ US en mensuel ou 336 $ US/an. Au-delà, prévoir un supplément ; Plus est nécessaire pour retirer la marque."
     },
     "alternatives": [
       "jotform",
@@ -239223,16 +239574,16 @@
         "replaceFr": "Remplacer Typeform par une IA ? Non : collecter des réponses structurées avec une belle expérience utilisateur reste un besoin de formulaire, pas de conversation libre. Un chatbot IA peut remplacer un formulaire simple dans certains cas, mais perd la structure de données propre. Verdict : l'IA aide à créer le formulaire plus vite, elle ne le remplace pas pour de la collecte structurée."
       },
       "metaDescription": "Typeform : Outil en ligne de création de formulaires et enquêtes interactifs. Découvrez si cet outil vaut le coup pour votre activité freelance.",
-      "idealForFr": "Un créateur solo ou une petite équipe qui construit des formulaires et enquêtes interactifs pour collecter des leads ou des retours, et qui dépasse 100 réponses par mois.",
-      "idealForEn": "A solo creator or small team building interactive forms and surveys to collect leads or feedback, who needs more than 100 responses a month.",
+      "idealForFr": "Créateurs et petites équipes qui privilégient les formulaires conversationnels et connaissent leur volume de réponses mensuel.",
+      "idealForEn": "Creators and small teams who need conversational forms and know their monthly response volume.",
       "presentationTitleEn": "Typeform: conversational forms and surveys",
       "presentationTitleFr": "Typeform : formulaires et sondages conversationnels",
-      "presentationMetaDescriptionEn": "Typeform builds conversational forms and surveys, one question at a time, with conditional logic. Free up to 100 responses a month, Basic from {price}/mo.",
-      "presentationMetaDescriptionFr": "Typeform crée des formulaires et sondages conversationnels, une question à la fois, avec logique conditionnelle. Gratuit à 100 réponses, Basic dès {price}.",
-      "prixTitleEn": "Typeform pricing: free, Basic from {price}/mo",
-      "prixTitleFr": "Prix de Typeform : gratuit, Basic dès {price}/mois",
-      "prixMetaDescriptionEn": "Typeform pricing: free for 100 responses a month, Basic from {price}/mo capped at 750 responses. Removing Typeform branding needs a higher plan.",
-      "prixMetaDescriptionFr": "Prix de Typeform : gratuit pour 100 réponses par mois, Basic dès {price}/mois limité à 750 réponses. Retirer la marque exige une offre supérieure.",
+      "presentationMetaDescriptionEn": "Conversational forms and surveys: 10 free responses per month, Basic 100 responses from $28/mo billed annually.",
+      "presentationMetaDescriptionFr": "Formulaires et sondages conversationnels : 10 réponses gratuites par mois, Basic 100 réponses dès 28 $ US/mois en équivalent annuel.",
+      "prixTitleEn": "Typeform pricing: 10 free responses, Basic plans",
+      "prixTitleFr": "Prix Typeform : 10 réponses gratuites, offres Basic",
+      "prixMetaDescriptionEn": "Free: 10 responses/month. Basic: 100 for $39 monthly or $28/mo billed annually. Extra responses cost more; Plus removes branding.",
+      "prixMetaDescriptionFr": "Gratuit : 10 réponses/mois. Basic : 100 à 39 $ US en mensuel ou 28 $ US/mois en annuel. Les réponses supplémentaires sont payantes.",
       "altTitleEn": "Typeform alternatives: Jotform, Tally, Fillout",
       "altTitleFr": "Alternatives à Typeform : Jotform, Tally, Fillout",
       "altMetaDescriptionEn": "Need unbranded forms or more responses on a budget? Jotform, Tally and Fillout compared with Typeform on limits, branding and price.",
@@ -239258,42 +239609,64 @@
     "host_app": null,
     "ia_use_case": null,
     "slug": "typeform",
-    "shortDescriptionEn": "Interactive, conversational form and survey builder with conditional logic, free up to 100 responses a month.",
-    "longDescription": "Typeform construit des formulaires et enquêtes interactifs et conversationnels, une question à la fois, avec logique conditionnelle et création assistée par IA. L'offre gratuite couvre jusqu'à 100 réponses par mois pour un utilisateur, suffisant pour tester un formulaire avant de payer.\n\nL'offre Basic d'entrée coûte 39 $ par mois (28 $ en facturation annuelle) et relève le plafond à 750 réponses, mais retirer la marque et obtenir un sous-domaine personnalisé n'arrivent qu'avec Plus. Business ajoute les statistiques d'abandon et de conversion, tandis qu'une offre Growth Flow séparée, au-dessus de l'échelle standard, ajoute l'enrichissement de leads et l'intégration Salesforce pour les équipes commerciales.",
-    "longDescriptionEn": "Typeform builds interactive, conversational forms and surveys, one question at a time, with conditional logic and AI-assisted creation. The free plan covers up to 100 responses a month for a single user, enough to test a form before deciding to pay.\n\nThe entry Basic plan costs 39 USD a month (28 USD on annual billing) and raises the cap to 750 responses, but branding removal and a custom subdomain only arrive on Plus. Business adds drop-off and conversion analytics, while a separate Growth Flow plan above the standard ladder adds lead enrichment and Salesforce integration for sales-driven teams.",
+    "shortDescriptionEn": "Conversational forms and surveys with conditional logic. Free plan limited to 10 responses a month.",
+    "longDescription": "Typeform permet de créer des formulaires conversationnels et de collecter des réponses structurées. L’offre gratuite comprend 10 réponses par mois au total sur tous les formulaires. Basic inclut 100 réponses mensuelles pour 39 $ US/mois ou 28 $ US en équivalent mensuel avec paiement annuel. Il est possible d’acheter un supplément jusqu’à 750 réponses par mois. Plus inclut 1 000 réponses, jusqu’à trois utilisateurs et permet de retirer la marque Typeform ; le prix est celui du forfait et non de chaque utilisateur. Les limites de réponses sont mensuelles, même en facturation annuelle.",
+    "longDescriptionEn": "Typeform builds conversational forms and surveys that collect structured responses. The free plan includes 10 responses a month across all forms. Basic includes 100 monthly responses for $39 billed monthly or a $28 monthly equivalent billed annually. Paid response add-ons can raise Basic to 750 responses per month. Plus includes 1,000 responses, up to three users and Typeform branding removal; the published price is per plan, not per user. Response allowances reset monthly even with annual billing.",
     "pricingEn": {
-      "free": "Free plan: Up to 100 responses per month, 1 user, unlimited forms and questions with basic customization",
-      "paid": "From $28/mo, Basic plan."
+      "free": "Free plan: 10 responses per month across all forms, 1 user, unlimited forms.",
+      "paid": "Basic: $39 billed monthly or $28/month equivalent billed annually ($336/year), 100 responses included; paid add-ons up to 750/month."
     },
     "pricing_v5": {
-      "cautions": [
-        "Il existe aussi une offre séparée « Growth Flow » à 379 $/mois (266 $/mois en annuel) avec enrichissement de leads et intégration Salesforce, positionnée au-dessus de Business plutôt que dans l'échelle d'offres standard.",
-        "Les limites de réponses sont des plafonds stricts par offre ; dépasser le nombre de réponses mensuelles incluses exige une mise à niveau."
-      ],
-      "verified_on": "2026-09-25",
-      "source_domain": "typeform.com",
-      "usage_sensitive": false,
-      "compare_plan_kind": "seat",
-      "compare_plan_name": "Basic",
-      "price_reliability": "high",
-      "location_sensitive": false,
-      "official_source_url": "https://www.typeform.com/pricing/",
-      "verification_status": "official_explicit",
       "compare_price_monthly_eur": 24.04,
+      "compare_plan_name": "Basic",
+      "compare_plan_kind": "account",
+      "price_reliability": "high",
+      "verification_status": "official_explicit",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://www.typeform.com/pricing/",
+      "source_domain": "typeform.com",
+      "usage_sensitive": true,
+      "location_sensitive": false,
+      "showCostTable": false,
+      "cautions": [
+        "Les tarifs et quotas peuvent varier selon les essais tarifaires de Typeform. Les quotas sont mensuels et communs aux formulaires du compte ; les réponses supplémentaires coûtent plus cher."
+      ],
       "cautionsEn": [
-        "There is also a separate 'Growth Flow' plan at $379/month ($266/month annual) with lead enrichment and Salesforce integration, positioned above Business rather than in the standard tier ladder.",
-        "Response limits are hard caps per plan; exceeding the included monthly responses requires an upgrade."
+        "Typeform experiments with plan pricing and allowances. Monthly response quotas apply across the account’s forms; additional responses cost extra."
       ],
       "plans": [
         {
+          "planKey": "free",
+          "displayName": "Free",
+          "summary": null,
+          "featureHighlights": [
+            "10 réponses mensuelles au total",
+            "1 utilisateur"
+          ],
+          "detailsSourceUrl": "https://help.typeform.com/hc/en-us/articles/360032972852-Free-plan",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "free"
+        },
+        {
           "planKey": "basic",
           "displayName": "Basic",
-          "summary": "39 $/mois sans engagement. Par utilisateur.",
+          "summary": "39 $ US/mois en mensuel ; tarif du forfait.",
           "featureHighlights": [
-            "100 réponses/mois incluses, maximum 750/mois ; 1 utilisateur"
+            "100 réponses/mois incluses ; jusqu’à 750 avec supplément",
+            "1 utilisateur"
           ],
           "detailsSourceUrl": "https://www.typeform.com/pricing/",
-          "pricingUnit": "seat",
+          "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": true,
           "nativeAmount": 28,
@@ -239302,18 +239675,19 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "plus",
           "displayName": "Plus",
-          "summary": "79 $/mois sans engagement. Par utilisateur.",
+          "summary": "79 $ US/mois en mensuel ; tarif du forfait.",
           "featureHighlights": [
             "1 000 réponses/mois incluses, maximum 2 500/mois ; jusqu'à 3 utilisateurs ; retire la marque Typeform, sous-domaine personnalisé"
           ],
           "detailsSourceUrl": "https://www.typeform.com/pricing/",
-          "pricingUnit": "seat",
+          "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": 56,
@@ -239322,18 +239696,19 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "business",
           "displayName": "Business",
-          "summary": "129 $/mois sans engagement. Par utilisateur.",
+          "summary": "129 $ US/mois en mensuel ; tarif du forfait.",
           "featureHighlights": [
             "10 000 réponses/mois incluses, maximum 50 000/mois ; jusqu'à 5 utilisateurs ; taux d'abandon, suivi de conversion, support prioritaire"
           ],
           "detailsSourceUrl": "https://www.typeform.com/pricing/",
-          "pricingUnit": "seat",
+          "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": 91,
@@ -239342,18 +239717,19 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "talent",
           "displayName": "Talent",
-          "summary": "169 $/mois sans engagement. Par utilisateur.",
+          "summary": "169 $ US/mois en mensuel ; tarif du forfait.",
           "featureHighlights": [
             "3 000 réponses/mois incluses ; jusqu'à 3 utilisateurs ; questions-réponses vidéo, support multilingue, clarification par IA"
           ],
           "detailsSourceUrl": "https://www.typeform.com/pricing/",
-          "pricingUnit": "seat",
+          "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": 119,
@@ -239362,18 +239738,19 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "enterprise",
           "displayName": "Enterprise",
-          "summary": "Sur devis. Par utilisateur, 6 minimum.",
+          "summary": "Sur devis.",
           "featureHighlights": [
-            "Réponses personnalisées/illimitées ; 6 utilisateurs et plus avec SSO, support dédié, conformité HIPAA/RGPD, domaines personnalisés"
+            "Quotas personnalisés, SSO et support dédié"
           ],
           "detailsSourceUrl": "https://www.typeform.com/pricing/",
-          "pricingUnit": "seat",
+          "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": null,
@@ -239382,8 +239759,9 @@
           "billingCommitment": null,
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "quote"
         }
       ]
     },
@@ -239396,7 +239774,7 @@
       "avoidIf": [
         "You need unbranded forms on a tight budget, or your response volume regularly exceeds what the Basic or Plus plan includes."
       ],
-      "threshold": "The Basic plan costs 39 USD a month (28 USD a month billed annually, about 336 USD a year) for up to 750 responses."
+      "threshold": "Basic includes 100 monthly responses for $39 billed monthly or $336 annually. Higher allowances cost extra; Plus is needed to remove branding."
     },
     "prosEn": [
       "Conversational, one-question-at-a-time format that tends to improve completion rates.",
@@ -239404,15 +239782,15 @@
       "Business plan adds drop-off and conversion analytics missing from cheaper form builders."
     ],
     "consEn": [
-      "The cheapest paid plan still caps responses at 750 a month, a hard limit for active forms.",
+      "Basic includes 100 monthly responses; paid add-ons can raise the cap to 750.",
       "Removing Typeform branding requires upgrading past the entry Basic plan."
     ],
     "useCases": [
-      "Créateur solo : construire un formulaire de capture de leads conversationnel avec logique conditionnelle, et passer à Basic une fois le plafond gratuit de 100 réponses dépassé.",
+      "Créateur solo : tester un formulaire de capture de leads, puis passer à Basic si les 10 réponses mensuelles du plan gratuit ne suffisent plus.",
       "Petite équipe : suivre les taux d'abandon et la conversion d'une enquête de retour client grâce aux statistiques de l'offre Business."
     ],
     "useCasesEn": [
-      "Solo creator: build a conversational lead-capture form with conditional logic and upgrade to Basic once monthly responses pass the free 100 cap.",
+      "Solo creator: test a lead capture form, then move to Basic if the free allowance of 10 monthly responses is insufficient.",
       "Small team: track drop-off rates and conversion on a client feedback survey using the Business plan's analytics."
     ],
     "personas": [
@@ -239453,27 +239831,54 @@
     "pricing_v5En": {
       "compare_price_monthly_eur": 24.04,
       "compare_plan_name": "Basic",
-      "compare_plan_kind": "seat",
+      "compare_plan_kind": "account",
       "price_reliability": "high",
       "verification_status": "official_explicit",
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-29",
       "official_source_url": "https://www.typeform.com/pricing/",
       "source_domain": "typeform.com",
-      "usage_sensitive": false,
+      "usage_sensitive": true,
+      "location_sensitive": false,
+      "showCostTable": false,
       "cautions": [
-        "There is also a separate 'Growth Flow' plan at $379/month ($266/month annual) with lead enrichment and Salesforce integration, positioned above Business rather than in the standard tier ladder.",
-        "Response limits are hard caps per plan; exceeding the included monthly responses requires an upgrade."
+        "Typeform experiments with plan pricing and allowances. Monthly response quotas apply across the account’s forms; additional responses cost extra."
+      ],
+      "cautionsEn": [
+        "Typeform experiments with plan pricing and allowances. Monthly response quotas apply across the account’s forms; additional responses cost extra."
       ],
       "plans": [
         {
+          "planKey": "free",
+          "displayName": "Free",
+          "summary": null,
+          "featureHighlights": [
+            "10 monthly responses across all forms",
+            "1 user"
+          ],
+          "detailsSourceUrl": "https://help.typeform.com/hc/en-us/articles/360032972852-Free-plan",
+          "pricingUnit": "account",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": null,
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "free"
+        },
+        {
           "planKey": "basic",
           "displayName": "Basic",
-          "summary": "$39/mo billed monthly. Per user.",
+          "summary": "$39 billed monthly; plan price.",
           "featureHighlights": [
-            "100 responses/month included, max 750/month; 1 user"
+            "100 responses/month included; up to 750 with paid add-ons",
+            "1 user"
           ],
           "detailsSourceUrl": "https://www.typeform.com/pricing/",
-          "pricingUnit": "seat",
+          "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": true,
           "nativeAmount": 28,
@@ -239482,18 +239887,19 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "plus",
           "displayName": "Plus",
-          "summary": "$79/mo billed monthly. Per user.",
+          "summary": "$79 billed monthly; plan price.",
           "featureHighlights": [
             "1,000 responses/month included, max 2,500/month; up to 3 users; removes Typeform branding, custom subdomain"
           ],
           "detailsSourceUrl": "https://www.typeform.com/pricing/",
-          "pricingUnit": "seat",
+          "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": 56,
@@ -239502,18 +239908,19 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "business",
           "displayName": "Business",
-          "summary": "$129/mo billed monthly. Per user.",
+          "summary": "$129 billed monthly; plan price.",
           "featureHighlights": [
             "10,000 responses/month included, max 50,000/month; up to 5 users; drop-off rates, conversion tracking, priority support"
           ],
           "detailsSourceUrl": "https://www.typeform.com/pricing/",
-          "pricingUnit": "seat",
+          "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": 91,
@@ -239522,18 +239929,19 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "talent",
           "displayName": "Talent",
-          "summary": "$169/mo billed monthly. Per user.",
+          "summary": "$169 billed monthly; plan price.",
           "featureHighlights": [
             "3,000 responses/month included; up to 3 users; video Q&A, multi-language support, AI clarification"
           ],
           "detailsSourceUrl": "https://www.typeform.com/pricing/",
-          "pricingUnit": "seat",
+          "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": 119,
@@ -239542,18 +239950,19 @@
           "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "paid"
         },
         {
           "planKey": "enterprise",
           "displayName": "Enterprise",
-          "summary": "Custom quote. Per user, 6 minimum.",
+          "summary": "Custom quote.",
           "featureHighlights": [
-            "Custom/unlimited responses; 6+ users with SSO, dedicated support, HIPAA/GDPR compliance, custom domains"
+            "Custom allowances, SSO and dedicated support"
           ],
           "detailsSourceUrl": "https://www.typeform.com/pricing/",
-          "pricingUnit": "seat",
+          "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": null,
@@ -239562,8 +239971,9 @@
           "billingCommitment": null,
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "priceStatus": "quote"
         }
       ]
     },
@@ -239574,14 +239984,14 @@
       "puissance": 4,
       "reversibilite": 3,
       "evidence": {
-        "valeurAjoutee": "L'offre payante la moins chère monte à 39 $ par mois pour seulement 750 réponses, un coût d'entrée élevé une fois le plafond gratuit de 100 réponses dépassé.",
+        "valeurAjoutee": "Le plan gratuit comprend 10 réponses par mois. Basic inclut 100 réponses à 39 $ US/mois en mensuel ; jusqu’à 750 avec supplément.",
         "simplicite": "Le créateur de formulaires repose sur une interface conversationnelle, une question à la fois, avec une création assistée par IA, ce qui permet en général de publier un formulaire utilisable rapidement.",
         "utilisation": "Typeform livre des formulaires interactifs avec logique conditionnelle comme promis, et les statistiques de réponses sur les offres supérieures confirment la capacité de suivi de conversion annoncée.",
         "puissance": "Les statistiques d'abandon, l'intégration Salesforce et une offre Growth Flow dédiée avec enrichissement de leads montrent une capacité bien au-dessus d'un simple créateur de formulaires.",
         "reversibilite": "Note neutre : les formats d'export des réponses collectées et de la structure des formulaires ne figurent pas dans les sources relevées."
       },
       "evidenceEn": {
-        "valeurAjoutee": "The cheapest paid plan jumps to 39 USD a month for only 750 responses, which is a steep entry cost once the 100-response free plan is exhausted.",
+        "valeurAjoutee": "Free includes 10 monthly responses. Basic includes 100 for $39 billed monthly; paid add-ons raise the cap to 750.",
         "simplicite": "The form builder is designed around a conversational, one-question-at-a-time interface with AI-assisted creation, which typically gets a usable form live quickly.",
         "utilisation": "Typeform delivers interactive forms with conditional logic as promised, and response analytics on higher plans confirm the stated conversion-tracking capability.",
         "puissance": "Drop-off analytics, Salesforce integration, and a dedicated Growth Flow plan with lead enrichment show capability well above a basic form builder.",
@@ -239597,7 +240007,7 @@
     "research": {
       "dossier": "research/dossiers/typeform.json",
       "researchedOn": "2026-09-25",
-      "sources": 1
+      "sources": 3
     }
   },
   {

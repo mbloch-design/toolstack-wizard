@@ -76,7 +76,9 @@ export function buildToolFaqs(
     },
     {
       q: isFr ? `Combien coûte ${tool.name} ?` : `How much does ${tool.name} cost?`,
-      a: figmaAnnual
+      a: ["typeform", "sanity", "moosend"].includes(tool.slug || tool.id) && tool.pricing_v5?.plans?.length
+        ? (isFr ? `${tool.pricing?.free || ""} ${tool.pricing?.paid || ""}${verifiedSuffixFr}` : `${tool.pricingEn?.free || ""} ${tool.pricingEn?.paid || ""}${verifiedSuffixEn}`)
+        : figmaAnnual
         ? (isFr ? `${tool.name} propose Starter gratuitement. Le siège Professional Full est affiché à ${formatToolPrice(tool, displayPrice, "EUR", "fr").text}/mois, facturé à l’année. La facturation mensuelle a un tarif distinct.${verifiedSuffixFr}` : `${tool.name} offers free Starter. A Professional Full seat is ${formatToolPrice(tool, displayPrice, "USD", "en").text}/month equivalent, billed annually. Month-to-month pricing differs.${verifiedSuffixEn}`)
         : maxonAnnual
         ? (isFr ? `${tool.name} coûte ${formatCurrencyAmount(maxonAnnual.nativeAmount!, maxonCurrency, "fr")} par an, avec paiement annuel anticipé. Le montant définitif dépend du pays et des taxes affichées au panier.${verifiedSuffixFr}` : `${tool.name} costs ${formatCurrencyAmount(maxonAnnual.nativeAmount!, maxonCurrency, "en")} per year, billed annually upfront. Final pricing depends on region and taxes at checkout.${verifiedSuffixEn}`)

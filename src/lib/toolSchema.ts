@@ -224,7 +224,9 @@ export function toolSoftwareApplicationSchema(params: {
     ? { ...offers, description: isFr
         ? "Starter gratuit ; tarif du siège Professional Full en équivalent mensuel, facturé à l’année."
         : "Free Starter; Professional Full seat reference price is a monthly equivalent, billed annually." }
-    : offers;
+    : offers && ["typeform", "sanity", "moosend"].includes(tool.slug || tool.id) && tool.pricing_v5?.plans?.length
+      ? { ...offers, description: isFr ? tool.pricing?.paid : tool.pricingEn?.paid }
+      : offers;
 
   return {
     "@context": "https://schema.org",
