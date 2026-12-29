@@ -12,7 +12,7 @@ import { assertSsrRenderers, projectToolBootstrap } from "./scripts/lib/ssr-cont
 import { transformSync } from "esbuild";
 import { STACKS } from "./src/data/stacks";
 import { FEATURED_COMPARISONS } from "./src/data/comparisons";
-import { computeToolTrimScore } from "./src/lib/toolTrimScore";
+import { publishedToolTrimScore } from "./src/lib/toolTrimScore";
 import { hasConfirmedFreeTier, hasGenuineFreeTier, isPriceUndisclosed, resolveMonthlyPrice } from "./src/lib/pricing";
 import { formatToolPrice, nativePriceFromTool, usdFromEur } from "./src/lib/currencyRates";
 import { hasEditorialSubstance } from "./src/lib/editorialSubstance";
@@ -1230,7 +1230,7 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
               };
 
               const subProductUrl = tool.websiteUrl || tool.affiliateLink || tool.website_url || tool.affiliate_link || "";
-              const subScore = computeToolTrimScore(tool);
+              const subScore = publishedToolTrimScore(tool);
 
               // Nœud SoftwareApplication complet (name + offers + review) émis
               // sur /avis et /prix : le rich result Google exige offers ET review
@@ -1700,8 +1700,8 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
           { path: "/en/stacks",     lang: "en", title: "SaaS stack templates for freelancers | ToolTrim",          description: "Lean SaaS stack templates by freelance profile, budget, and maturity. Tool combinations designed to sell, deliver, and pay less." },
           { path: "/fr/comparatifs",lang: "fr", title: "Comparatifs d'outils SaaS 2026 | ToolTrim",              description: "Comparez les meilleurs outils SaaS face à face : fonctionnalités, prix réels et verdict pour chaque profil freelance." },
           { path: "/en/comparatifs",lang: "en", title: "SaaS tool comparisons 2026 | ToolTrim",                  description: "Compare the best SaaS tools head-to-head: features, real pricing and verdict for every freelance profile." },
-          { path: "/fr/about",      lang: "fr", title: "À propos de ToolTrim | Audit SaaS indépendant",           description: "ToolTrim est un comparateur indépendant d'outils SaaS. Prix vérifiés manuellement, aucune affiliation commerciale. Notre mission : vous aider à payer moins." },
-          { path: "/en/about",      lang: "en", title: "About ToolTrim | Independent SaaS auditor",               description: "ToolTrim is an independent SaaS tool comparator. Manually verified pricing, no commercial affiliation. Our mission: help you pay less." },
+          { path: "/fr/about",      lang: "fr", title: "À propos de ToolTrim | Audit SaaS indépendant",           description: "ToolTrim est un comparateur indépendant d'outils SaaS. Avis sourcés, prix datés et financement expliqué. Notre mission : vous aider à payer moins." },
+          { path: "/en/about",      lang: "en", title: "About ToolTrim | Independent SaaS auditor",               description: "ToolTrim is an independent SaaS tool comparator. Sourced verdicts, dated prices and a clear account of how we make money. Our mission: help you pay less." },
           { path: "/fr/contact",    lang: "fr", title: "Contactez ToolTrim | Questions et suggestions",           description: "Vous avez une question sur ToolTrim ou une suggestion d'outil ? Contactez-nous, on répond à tous les messages." },
           { path: "/en/contact",    lang: "en", title: "Contact ToolTrim | Questions and suggestions",            description: "Have a question about ToolTrim or a tool suggestion? Contact us, we reply to every message." },
           { path: "/fr/submit",     lang: "fr", title: "Soumettre un outil SaaS : fiche indépendante en 5 jours | ToolTrim",                         description: "Ta fiche rédigée par l’équipe ToolTrim, vue par les freelances et petites équipes qui choisissent leurs outils. En ligne sous 5 jours, option gratuite." },

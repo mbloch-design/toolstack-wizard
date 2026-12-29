@@ -14,7 +14,7 @@ import { fitBrandedTitle } from "./seoTitle";
 import { formatToolPrice, nativePriceFromTool } from "./currencyRates";
 import { hasConfirmedFreeTier, resolveMonthlyPrice } from "./pricing";
 import { localizePlanName } from "./planNames";
-import { computeToolTrimScore } from "./toolTrimScore";
+import { publishedToolTrimScore } from "./toolTrimScore";
 
 const MONTHS_FR = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 const MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -29,9 +29,11 @@ export function verifiedMonth(tool: SeoTool, lang: string, now = Date.now()): st
   return `${(lang === "fr" ? MONTHS_FR : MONTHS_EN)[date.getUTCMonth()]} ${date.getUTCFullYear()}`;
 }
 
-/** The score shown on the fiche, « 3,6/5 » / « 3.6/5 ». */
-export function ratingLabel(tool: SeoTool, lang: string): string {
-  const score = computeToolTrimScore(tool).score.toFixed(1);
+/** The score shown on the fiche, « 3,6/5 » / « 3.6/5 », or null when the tool is not scored. */
+export function ratingLabel(tool: SeoTool, lang: string): string | null {
+  const published = publishedToolTrimScore(tool);
+  if (!published) return null;
+  const score = published.score.toFixed(1);
   return `${lang === "fr" ? score.replace(".", ",") : score}/5`;
 }
 
@@ -140,7 +142,12 @@ function override(tool: SeoTool, page: ToolSeoPage, field: "Title" | "MetaDescri
     if (!month) return undefined;
     text = text.split("{verified}").join(month);
   }
-  if (text.includes("{rating}")) text = text.split("{rating}").join(ratingLabel(tool, lang));
+  if (text.includes("{rating}")) {
+    const rating = ratingLabel(tool, lang);
+    // Not scored: « Avis Demo, noté {rating} : … » loses its mention of a score and keeps the rest.
+    text = rating ? text.split("{rating}").join(rating) : text.replace(/,?\s*(?:notée?|note|rated|score)\s+\{rating\}/gi, "");
+    if (text.includes("{rating}")) return undefined;
+  }
   if (text.includes("{year}")) text = text.split("{year}").join(String(year ?? new Date().getFullYear()));
   return text;
 }

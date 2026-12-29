@@ -35,7 +35,8 @@ const TransparencyPage = () => {
     return () => observer.disconnect();
   }, []);
 
-  const now = new Date();
+  // Date de la dernière révision du texte, à changer avec lui : jamais la date du jour.
+  const now = new Date("2026-12-28T12:00:00Z");
   const monthFr = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
   const monthEn = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   const stamp = lang === "fr"
@@ -120,14 +121,14 @@ const TransparencyPage = () => {
             <div className="ab-prose">
               <p>
                 {t(
-                  "Liens affiliés sur les outils qu'on recommande déjà. Quand vous souscrivez via un de ces liens, on touche une commission, sans surcoût pour vous. C'est notre seule source de revenu.",
-                  "Affiliate links on the tools we already recommend. When you subscribe through one of these links, we receive a commission, at no extra cost to you. That's our only source of revenue.",
+                  "Liens affiliés sur les outils qu'on recommande déjà. Quand vous souscrivez via un de ces liens, on touche une commission, sans surcoût pour vous.",
+                  "Affiliate links on the tools we already recommend. When you subscribe through one of these links, we receive a commission, at no extra cost to you.",
                 )}
               </p>
               <p>
                 {t(
-                  "Les liens affiliés sont identifiés explicitement sur les fiches concernées. Ils ne sont jamais cachés derrière du texte neutre.",
-                  "Affiliate links are explicitly identified on the relevant pages. They are never hidden behind neutral text.",
+                  "Sur la fiche d'un outil, une ligne sous le bouton de visite le dit quand le lien est affilié.",
+                  "On a tool page, a line under the visit button says so when the link is an affiliate one.",
                 )}
               </p>
               <p>
@@ -157,8 +158,8 @@ const TransparencyPage = () => {
             <div className="ab-prose">
               <p>
                 {t(
-                  "Aucun éditeur SaaS ne paie pour apparaître dans le catalogue, améliorer son classement organique, ou recevoir un meilleur verdict. Le classement éditorial est strictement séparé du programme d'affiliation.",
-                  "No SaaS vendor pays to appear in the catalog, improve their organic ranking, or receive a better verdict. Editorial ranking is strictly separated from the affiliate program.",
+                  "Aucun éditeur SaaS ne peut payer pour être accepté dans le catalogue, améliorer son classement organique, ou recevoir un meilleur verdict. Le classement éditorial est strictement séparé du programme d'affiliation.",
+                  "No SaaS vendor can pay to be accepted into the catalog, improve their organic ranking, or receive a better verdict. Editorial ranking is strictly separated from the affiliate program.",
                 )}
               </p>
               <p>
@@ -176,8 +177,8 @@ const TransparencyPage = () => {
             <div className="ab-prose">
               <p>
                 {t(
-                  "Tous les prix proviennent directement des pages pricing officielles des éditeurs. Vérifiés à la main, à intervalles réguliers, avec date de vérification visible sur chaque fiche.",
-                  "All prices come directly from vendors' official pricing pages. Manually verified, at regular intervals, with the verification date visible on each page.",
+                  "Les prix sont relevés sur les pages tarifs officielles des éditeurs. Quand un prix a été vérifié, sa date de vérification est affichée sur la fiche. Sans date, prenez-le comme une indication et contrôlez-le chez l'éditeur.",
+                  "Prices are read on vendors' official pricing pages. When a price has been verified, its verification date is shown on the tool page. Without a date, treat it as an indication and check it with the vendor.",
                 )}
               </p>
               <p>
@@ -208,8 +209,8 @@ const TransparencyPage = () => {
               </p>
               <p>
                 {t(
-                  "La note sur 5 affichée sur chaque fiche outil suit la même logique : chaque recommandation est explicable, jamais une moyenne d'avis clients. On note cinq critères factuels, chacun à partir d'une preuve citée.",
-                  "The score out of 5 shown on every tool page follows the same logic: every recommendation is explainable, never an average of customer reviews. We grade five factual criteria, each from a cited piece of evidence.",
+                  "La note sur 5 suit la même logique. Elle n'apparaît que sur les fiches où les cinq critères ont une preuve : chaque recommandation est explicable, jamais une moyenne d'avis clients. On note cinq critères factuels, chacun à partir d'une preuve citée.",
+                  "The score out of 5 follows the same logic. It only appears on pages where all five criteria have evidence: every recommendation is explainable, never an average of customer reviews. We grade five factual criteria, each from a cited piece of evidence.",
                 )}
               </p>
             </div>
@@ -238,13 +239,6 @@ const TransparencyPage = () => {
                 )}
               </p>
             </div>
-            <div className="ab-prose">
-              <p>
-                <Link to={`${prefix}/transparency#notation`} className="ab-inline-link">
-                  {t("Lire le détail de chaque critère", "Read the detail on each criterion")}
-                </Link>
-              </p>
-            </div>
           </section>
 
           {/* ── 5. Données ── */}
@@ -270,9 +264,6 @@ const TransparencyPage = () => {
           <div className="ab-cta">
             <Link to={`${prefix}/contact`} className="tt-button-primary">
               {t("Une question ? Écrivez-nous →", "A question? Write to us →")}
-            </Link>
-            <Link to={`${prefix}/transparency`} className="ab-cta-secondary">
-              {t("Voir la méthodologie", "See the methodology")}
             </Link>
           </div>
 

@@ -1,7 +1,7 @@
 import { nativePriceFromTool } from "./currencyRates";
 import { hasConfirmedFreeTier, isPriceUndisclosed, resolveMonthlyPrice } from "./pricing";
 import { buildToolFaqs } from "./toolFaq";
-import { computeToolTrimScore } from "./toolTrimScore";
+import { publishedToolTrimScore } from "./toolTrimScore";
 import { toolSeoDescription, toolSeoTitle, type ToolSeoPage } from "./toolSeo";
 
 /**
@@ -202,7 +202,7 @@ export function toolSoftwareApplicationSchema(params: {
   const verifiedOn = tool.pricing_v5?.verified_on || null;
   // La note est calculée : une fiche sans données de notation ne doit pas
   // faire échouer le build entier (l'ancien prérendu testait `score`).
-  const score = computeToolTrimScore(tool);
+  const score = publishedToolTrimScore(tool);
   const hasScore = !!score && typeof score.score === "number" && Number.isFinite(score.score);
   const reviewBody =
     (isFr ? tool.verdict?.threshold : tool.verdictEn?.threshold) ||

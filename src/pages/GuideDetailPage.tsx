@@ -15,6 +15,7 @@ import ToolLogo from "@/components/ToolLogo";
 import brandColors from "@/data/brandColors.json";
 import GuideCover from "@/components/guide/GuideCover";
 import { smartQuotes } from "@/lib/typography";
+import { Notice, NoticeText } from "@/ds/Notice/Notice";
 import { ChevronRight } from "@/lib/icons";
 
 /**
@@ -244,6 +245,15 @@ const GuideDetailPage = () => {
           <article>
             {!isStory && h2Toc.length > 1 ? (
               <MobileTableOfContents items={h2Toc} label={t("Sur cette page", "On this page") as string} />
+            ) : null}
+
+            {isStory ? (
+              <Notice name="fiction" title={t("Récit fictif", "Fictional story")}>
+                <NoticeText>{t(
+                  "Les personnes, les entreprises et les citations de cette page sont inventées par ToolTrim pour montrer une façon de travailler. Les outils cités existent.",
+                  "The people, companies and quotes on this page are invented by ToolTrim to show a way of working. The tools mentioned are real.",
+                )}</NoticeText>
+              </Notice>
             ) : null}
 
             <div className="ga-content" dangerouslySetInnerHTML={{ __html: htmlContent }} />

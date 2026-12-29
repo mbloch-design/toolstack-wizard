@@ -61,7 +61,7 @@ import ToolExplorePanel from "@/components/tool/ToolExplorePanel";
 import ToolStackOverlapNote from "@/components/tool/ToolStackOverlapNote";
 import toolAccents from "@/data/toolAccents.json";
 import TapstitchDecision from "@/components/tool/TapstitchDecision";
-import { relPourLienOutil, safeExternalUrl } from "@/lib/externalLink";
+import { lienAvecCommission, relPourLienOutil, safeExternalUrl } from "@/lib/externalLink";
 import { splitRatingEvidence, collectRatingSources } from "@/lib/ratingEvidence";
 import { hasEditorialSubstance } from "@/lib/editorialSubstance";
 import { toolPageHeadingSuffix, toolSeoDescription, toolSeoTitle, type ToolSeoPage } from "@/lib/toolSeo";
@@ -705,6 +705,7 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                         </a>}
                         {!privateMode && <PinToolButton slug={tool.slug || tool.id} label={tool.name} t={t} labelMode="full" flyFrom=".td-hero-logo" />}
                         </div>
+                        {!authorMode && lienAvecCommission(primaryCtaUrl) && <div className="td-hero-actions"><small>{t("Lien affilié : on touche une commission si tu t’abonnes, sans surcoût pour toi. La note n’en dépend pas.", "Affiliate link: we earn a commission if you subscribe, at no extra cost to you. It doesn't affect the score.")}</small></div>}
                         {!privateMode && <ToolStackOverlapNote tool={tool} prefix={prefix} lang={lang} t={t} />}
                       </div>
 
@@ -1244,7 +1245,7 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                         <div className="td-review-rationale">
                           <div>
                             <span className="td-eyebrow td-eyebrow--tight">{t("Pourquoi ce verdict", "Why this verdict")}</span>
-                            <p className="td-review-label">{t(ts.labelFr, ts.labelEn)}</p>
+                            <p className="td-review-label">{t("Pas encore noté", "Not scored yet")}</p>
                           </div>
                           <p className="td-score-text">
                             {t(`${tool.name} est ${scoreReasonFr}.`, `${tool.name} is ${scoreReasonEn}.`)}

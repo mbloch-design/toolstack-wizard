@@ -335,7 +335,7 @@ function StoriesRow({
   return (
     <section className="gi-stories-row" aria-labelledby="guides-stories-title">
       <div className="gi-stories-row-header">
-        <h2 id="guides-stories-title">{lang === "fr" ? "Stories" : "Stories"}</h2>
+        <h2 id="guides-stories-title">{lang === "fr" ? "Récits fictifs" : "Fictional stories"}</h2>
         <Link to={storyPath(firstStory)}>
           {lang === "fr" ? "Tout voir" : "View all"}
         </Link>

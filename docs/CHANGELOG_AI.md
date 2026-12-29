@@ -1,3 +1,12 @@
+## 2026-12-28 · Confiance · Ne rien afficher qu'on ne puisse prouver (branche `claude/project-thread-pb6o88`, local)
+
+- Demande de Michael : gagner en notoriété et en sérieux face à Toolfolio, son concurrent principal.
+- Note : seule la note v2, appuyée sur les cinq critères, est publiée (`publishedToolTrimScore`) sur la fiche, les comparatifs, les titres de recherche et les données structurées. La formule héritée ne sert plus qu'à trier. Les 664 fiches publiées concernées affichent « Pas encore noté » et n'envoient plus d'avis à Google.
+- Récits : les Stories aux personnages inventés portent la mention « Récit fictif » ; la rangée des guides devient « Récits fictifs ».
+- Affiliation : une ligne sous les boutons de la fiche outil annonce la commission (`lienAvecCommission`, 63 outils du catalogue). La mention manque encore dans les comparatifs et les guides.
+- À propos, Transparence et métadonnées : retrait des affirmations inexactes (vérification humaine de tous les prix, absence d'affiliation) ; date de révision fixe. Contact garde une date automatique ; les mentions légales restent à compléter.
+- Vérifié : `typecheck`, `lint:ds`, `npx vitest run` (1 243 tests réussis, 1 échec déjà présent sans ces changements : `seoOverridePrices.spec.ts`), build production PASS (15 962 fichiers pour un plafond de 15 972), captures ordinateur et téléphone. Non lancé : `test:ds`, e2e.
+
 ## 2026-12-26 · Référencement · Pages IA (MCP, skills), en anglais et en français (branche `claude/seo-pages-ia`, non poussée)
 
 - Constaté : 29 skills sur 72 sans aucun lien depuis le site, 9 serveurs MCP non reliés depuis leur fiche outil, 2 pages de skills (Word/Excel/PowerPoint, Webflow) sans aucun lien, titres qui commençaient par « Brancher » ou « Connect » alors que Google complète « notion mcp ».

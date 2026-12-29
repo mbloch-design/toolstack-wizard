@@ -140,6 +140,31 @@ export function estLienRemunere(url: string | null | undefined): boolean {
 }
 
 /**
+ * Le lien rapporte-t-il une commission à ToolTrim ? Sert à la mention VISIBLE sur la fiche, donc plus strict que
+ * `relPourLienOutil` : une adresse qui diffère du site officiel sans porter de suivi (apollo.com, platform.claude.com)
+ * n'est pas un lien affilié, et l'annoncer comme tel serait faux.
+ *  - réseaux : Affilae, Awin (tidd.ly, awin1.com), PartnerStack (partnerlinks.io) ;
+ *  - paramètre `ae=` d'Affilae sur le site du partenaire ;
+ *  - sous-domaine de campagne suivi d'un jeton opaque (`try.gamma.app/bu5hfvmiagd8`).
+ */
+const RESEAUX_COMMISSION = /^(tidd\.ly|(www\.)?awin1\.com|lb\.affilae\.com|[a-z0-9-]+\.partnerlinks\.io)$/i;
+const SOUS_DOMAINE_CAMPAGNE = /^(get|try|join|grow|go|start|free-trial|partners?|affiliates?|partnerstack)\./i;
+const JETON_OPAQUE = /^\/(?=[a-z0-9-]*\d)[a-z0-9-]{10,}\/?$/i;
+
+export function lienAvecCommission(url: string | null | undefined): boolean {
+  const u = (url || "").trim();
+  if (!u) return false;
+  if (estLienRemunere(u)) return true;
+  try {
+    const { hostname, pathname, searchParams } = new URL(u);
+    return RESEAUX_COMMISSION.test(hostname) || searchParams.has("ae")
+      || (SOUS_DOMAINE_CAMPAGNE.test(hostname) && JETON_OPAQUE.test(pathname));
+  } catch {
+    return false;
+  }
+}
+
+/**
  * Cas des fiches outil : le CTA émet `affiliate_link` quand il existe, sinon
  * l'URL officielle. Le lien est rémunéré si l'URL émise est le lien affilié
  * déclaré, OU si sa forme trahit un tracking quel que soit le champ d'origine.

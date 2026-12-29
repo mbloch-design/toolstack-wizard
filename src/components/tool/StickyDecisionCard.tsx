@@ -5,7 +5,7 @@ import ToolLogo from "@/components/ToolLogo";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import type { Tool } from "@/data/types";
 import { getExplorerHref } from "@/lib/toolExploration";
-import { computeToolTrimScore } from "@/lib/toolTrimScore";
+import { publishedToolTrimScore } from "@/lib/toolTrimScore";
 import { trackEvent } from "@/lib/analytics";
 import TapstitchDecision from "./TapstitchDecision";
 
@@ -25,13 +25,13 @@ export default function StickyDecisionCard({ tool, prefix, t, alternatives, sect
   // Desktop sidebar foot: share and report only, the exploration panel
   // above already carries "Explore around this tool".
   const compactUtilities = section === "share";
-  const toolTrimScore = computeToolTrimScore(tool);
+  const toolTrimScore = publishedToolTrimScore(tool);
   const verdict = prefix === "/en" ? tool.verdictEn : tool.verdict;
   const conclusion = verdict?.threshold?.trim();
   const keepIf = verdict?.keepIf?.[0]?.trim();
   const avoidIf = verdict?.avoidIf?.[0]?.trim();
   const sentence = (text: string) => text.replace(/[.\s]+$/, "");
-  const scoreTone = toolTrimScore.score >= 3.5 ? "pro" : toolTrimScore.score >= 2.5 ? "neutral" : "con";
+  const scoreTone = !toolTrimScore ? "neutral" : toolTrimScore.score >= 3.5 ? "pro" : toolTrimScore.score >= 2.5 ? "neutral" : "con";
   const [fitTab, setFitTab] = useState<"keep" | "avoid">("keep");
   const isEn = prefix === "/en";
   const rating = tool.toolTrimRating;
@@ -120,7 +120,7 @@ export default function StickyDecisionCard({ tool, prefix, t, alternatives, sect
   const shareUrl = typeof window === "undefined" ? "" : window.location.href;
   const shareText = t(`Découvre ${tool.name} sur ToolTrim`, `Discover ${tool.name} on ToolTrim`);
 
-  const scoreText = t(toolTrimScore.score.toFixed(1).replace(".", ","), toolTrimScore.score.toFixed(1));
+  const scoreText = !toolTrimScore ? "" : t(toolTrimScore.score.toFixed(1).replace(".", ","), toolTrimScore.score.toFixed(1));
 
   return (
     <div className="td-decision-card td-decision-card--utility">
@@ -142,7 +142,7 @@ export default function StickyDecisionCard({ tool, prefix, t, alternatives, sect
         </span>
         {/* Score as an activity ring in the tool's colour: it draws itself to the
             score once (pathLength 100 keeps the arc in attributes, no inline style). */}
-        <span className="td-verdict-hero">
+        {toolTrimScore && <span className="td-verdict-hero">
           <a className="td-verdict-ring" href={reviewHref} onClick={openScoreDetail}
             aria-label={t(`Note ${scoreText} sur 5 : voir le détail`, `Score ${scoreText} out of 5: see the breakdown`)}>
             <svg viewBox="0 0 88 88" aria-hidden="true">
@@ -167,7 +167,7 @@ export default function StickyDecisionCard({ tool, prefix, t, alternatives, sect
               </span>
             ) : <span className="td-verdict-out">{t("sur 5", "out of 5")}</span>}
           </span>
-        </span>
+        </span>}
         {" "}
         {keepIf ? <div className="td-fit">
           {avoidIf && (

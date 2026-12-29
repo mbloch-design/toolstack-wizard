@@ -25,7 +25,8 @@ const AboutPage = () => {
     categories: categories.length,
   }), [tools, categories]);
 
-  const now = new Date();
+  // Date de la dernière révision du texte, à changer avec lui : jamais la date du jour.
+  const now = new Date("2026-12-28T12:00:00Z");
   const monthFr = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
   const monthEn = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   const stamp = lang === "fr"
@@ -115,14 +116,14 @@ const AboutPage = () => {
             <div className="ab-prose">
               <p>
                 {t(
-                  `Aujourd'hui, ${stats.tools} outils audités sur ${stats.categories} catégories. Pour chacun : prix réel (pas le tarif marketing), profil cible (solo, équipe, agence), alternatives gratuites identifiées, verdict en une phrase.`,
-                  `Today, ${stats.tools} tools audited across ${stats.categories} categories. For each: real pricing (not the marketing tier), target profile (solo, team, agency), free alternatives identified, verdict in one sentence.`,
+                  `Aujourd'hui, ${stats.tools} outils dans ${stats.categories} catégories. Les fiches les plus complètes donnent le prix réel (pas le tarif marketing), le profil cible (solo, équipe, agence), les alternatives, et un verdict noté sur cinq critères.`,
+                  `Today, ${stats.tools} tools across ${stats.categories} categories. The most complete pages give the real price (not the marketing tier), the target profile (solo, team, agency), the alternatives, and a verdict scored on five criteria.`,
                 )}
               </p>
               <p>
                 {t(
-                  "Notre méthode est publique. Chaque verdict est daté, chaque source est citée. Quand un outil change de prix, le verdict est réécrit. Quand un nouveau concurrent rend une recommandation obsolète, la page est mise à jour.",
-                  "Our methodology is public. Every verdict is dated, every source is cited. When a tool changes price, the verdict is rewritten. When a new competitor makes a recommendation obsolete, the page is updated.",
+                  "Notre méthode est publique. Une note n'est publiée que si ses cinq critères s'appuient sur une preuve. Un prix vérifié porte sa date de vérification. Une erreur ? Écrivez-nous, on corrige la page.",
+                  "Our methodology is public. A score is only published when all five criteria rest on evidence. A verified price carries its verification date. Spotted a mistake? Write to us and we fix the page.",
                 )}
               </p>
               <p>
@@ -140,15 +141,15 @@ const AboutPage = () => {
               <li>
                 <strong>{t("Prescription, pas catalogue.", "Prescription, not catalog.")}</strong>{" "}
                 {t(
-                  "Un verdict par outil, pas un score à 5 étoiles. Garder, remplacer ou supprimer.",
-                  "One verdict per tool, not a 5-star score. Keep, replace, or drop.",
+                  "Une note expliquée critère par critère, puis une décision : garder, remplacer ou supprimer.",
+                  "A score explained criterion by criterion, then a decision: keep, replace, or drop.",
                 )}
               </li>
               <li>
                 <strong>{t("Transparence totale.", "Full transparency.")}</strong>{" "}
                 {t(
-                  "Sources citées, prix vérifiés, liens affiliés signalés. Zéro contenu sponsorisé.",
-                  "Sources cited, prices verified, affiliate links flagged. Zero sponsored content.",
+                  "Prix datés, liens affiliés signalés sur les fiches, emplacements payants marqués « Sponsorisé ».",
+                  "Dated prices, affiliate links flagged on tool pages, paid placements marked \"Sponsored\".",
                 )}
               </li>
               <li>
@@ -200,12 +201,6 @@ const AboutPage = () => {
                 {t(
                   "Un projet indépendant. Pas une équipe de 20, pas une startup, pas un fonds. Une rédaction — au sens journalistique du terme — qui s'occupe des verdicts, des sources, et des mises à jour.",
                   "An independent project. Not a 20-person team, not a startup, not a fund. A newsroom — in the journalistic sense — taking care of verdicts, sources, and updates.",
-                )}
-              </p>
-              <p>
-                {t(
-                  "On utilise nous-mêmes les outils qu'on recommande. Quand on remplace un outil de notre stack, ça finit en page. Quand un de nos verdicts vieillit mal, on l'écrit en haut de la page.",
-                  "We use the tools we recommend ourselves. When we replace a tool in our own stack, it ends up on a page. When a verdict ages badly, we say so at the top of the page.",
                 )}
               </p>
             </div>

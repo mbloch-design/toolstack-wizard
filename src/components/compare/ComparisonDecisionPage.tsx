@@ -14,7 +14,7 @@ import { activeCampaignKlaviyoGuides, chatgptClaudeGuides, type ComparisonDecisi
 import { pilotComparisonGuides } from '@/data/comparisonDecisionGuidesPilot';
 import { useToolSummaries } from '@/hooks/useSupabaseData';
 import { comparisonPriceDisplay, comparisonPriceText } from '@/lib/comparisonPricing';
-import { computeToolTrimScore } from '@/lib/toolTrimScore';
+import { publishedToolTrimScore } from '@/lib/toolTrimScore';
 import { localizePlanName } from '@/lib/planNames';
 import brandColors from '@/data/brandColors.json';
 import StackCompareDecision from '@/components/stack/StackCompareDecision';
@@ -82,7 +82,7 @@ export default function ComparisonDecisionPage({ toolA, toolB, content, slugPair
             its icon, pitch, price and ToolTrim score, one link per card. */}
         <div className="cp-vs-duel">
           {tools.map((tool) => {
-            const score = computeToolTrimScore(tool);
+            const score = publishedToolTrimScore(tool);
             const pitch = slugPair === 'chatgpt-vs-claude'
               ? t('Application d’assistance au travail : conversations, rédaction et analyse de documents.', 'Work assistant app for conversations, writing and document analysis.')
               : lang === 'en' ? (tool.shortDescriptionEn || tool.shortDescription) : tool.shortDescription;
