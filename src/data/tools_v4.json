@@ -305733,8 +305733,8 @@
       "presentationTitleFr": "videos.social : pour quel usage ?",
       "presentationMetaDescriptionFr": "Transformer tes articles en vidéos narrées, scène par scène.",
       "idealForFr": "Créateurs de contenu, Petites équipes éditoriales",
-      "prixTitleFr": "Prix de videos.social : {price}",
-      "prixMetaDescriptionFr": "Packs sans abonnement : 10 $/10 exports, 27 $/30, 80 $/100. Chaque ratio exporté séparément consomme un crédit.",
+      "prixTitleFr": "Prix de videos.social : crédits sans abonnement",
+      "prixMetaDescriptionFr": "Premier export offert. Pack Starter à 10 $ pour dix exports, sans abonnement. Brouillons et retouches gratuits.",
       "altTitleFr": "Alternatives à videos.social",
       "altMetaDescriptionFr": "Compare selon ton usage.",
       "avisTitleFr": "Avis videos.social",
@@ -305743,8 +305743,8 @@
       "presentationTitleEn": "videos.social: who is it for?",
       "presentationMetaDescriptionEn": "Turn articles into narrated videos you can revise scene by scene.",
       "idealForEn": "Content creators, Small editorial teams",
-      "prixTitleEn": "Pricing for videos.social : {price}",
-      "prixMetaDescriptionEn": "One-off packs: $10/10 exports, $27/30, $80/100. Each separately exported ratio uses a credit.",
+      "prixTitleEn": "videos.social pricing: pay per export",
+      "prixMetaDescriptionEn": "First export free. Starter pack costs $10 for ten exports, without a subscription. Drafts and edits are free.",
       "altTitleEn": "Alternatives to videos.social",
       "altMetaDescriptionEn": "Compare tools for your workflow.",
       "avisTitleEn": "Review: videos.social",
@@ -306033,11 +306033,11 @@
     "longDescriptionEn": "BacklinkGenie finds pages where a product could genuinely fit, drafts outreach and monitors links. Its documented workflow includes a managed mailbox, proposal review and placement tracking. You pay for outreach capacity, not guaranteed links.\n\nUse manual review and contact only relevant publishers; honor opt-outs. Links, traffic and rankings are not guaranteed. The vendor says contacts and conversations can be exported and the sending domain transferred on request.",
     "pricing": {
       "free": "Rapport prospect gratuit, jusqu’à 40 articles. Pas d’envoi inclus.",
-      "paid": "Starter 99 $/mois, Growth 249 $, Agency 499 $. Annuel standard : 990/2 490/4 990 $. Offre de fin d’année temporaire non retenue comme prix permanent."
+      "paid": "Tarifs standard hors promotion : Starter 99 $/mois, Growth 249 $/mois, Agency 499 $/mois. La facturation annuelle standard correspond à dix mensualités ; offres promotionnelles à vérifier chez l’éditeur."
     },
     "pricingEn": {
       "free": "Free prospect report, up to 40 pages. No outreach included.",
-      "paid": "Starter $99/month, Growth $249, Agency $499. Regular annual billing: $990/2,490/4,990. Temporary year-end sale excluded from baseline."
+      "paid": "Standard rates excluding promotions: Starter $99/month, Growth $249/month, Agency $499/month. Regular annual billing costs ten monthly payments; check promotional terms with the vendor."
     },
     "pricing_v5": {
       "compare_plan_name": "Starter",
@@ -306052,7 +306052,7 @@
       "cautions": [
         "Le rapport gratuit ne donne pas accès à la prospection envoyée.",
         "Les relances comptent ; quota inférieur au démarrage.",
-        "Promotion affichée jusqu’au 31/12 : vérifier les conditions au paiement."
+        "Les promotions peuvent modifier le tarif effectif ; vérifier les conditions au paiement."
       ],
       "plans": [
         {
@@ -306133,7 +306133,7 @@
       "cautions": [
         "Free report does not include sending.",
         "Follow-ups count; lower first-month allowance.",
-        "Year-end sale displayed through December 31; check checkout."
+        "Promotions may change the actual price; check checkout terms."
       ],
       "plans": [
         {
@@ -306299,8 +306299,8 @@
       "presentationTitleFr": "BacklinkGenie : pour quel usage ?",
       "presentationMetaDescriptionFr": "Identifier des articles pertinents pour proposer des mentions éditoriales.",
       "idealForFr": "Éditeurs SaaS, Agences SEO",
-      "prixTitleFr": "Prix de BacklinkGenie : {price}",
-      "prixMetaDescriptionFr": "Starter 99 $/mois, Growth 249 $, Agency 499 $. Annuel standard : 990/2 490/4 990 $. Offre de fin d’année temporaire non retenue comme prix permanent.",
+      "prixTitleFr": "Prix de BacklinkGenie : plans et rapport gratuit",
+      "prixMetaDescriptionFr": "Rapport prospect gratuit, envoi payant. Starter à 99 $ par mois au tarif standard, hors promotion. Découvrez les quotas et options.",
       "altTitleFr": "Alternatives à BacklinkGenie",
       "altMetaDescriptionFr": "Compare selon ton usage.",
       "avisTitleFr": "Avis BacklinkGenie",
@@ -306309,8 +306309,8 @@
       "presentationTitleEn": "BacklinkGenie: who is it for?",
       "presentationMetaDescriptionEn": "Find relevant articles where your product could earn an editorial mention.",
       "idealForEn": "Software makers, SEO agencies",
-      "prixTitleEn": "Pricing for BacklinkGenie : {price}",
-      "prixMetaDescriptionEn": "Starter $99/month, Growth $249, Agency $499. Regular annual billing: $990/2,490/4,990. Temporary year-end sale excluded from baseline.",
+      "prixTitleEn": "BacklinkGenie pricing: plans and free report",
+      "prixMetaDescriptionEn": "Free prospect report, paid outreach. Starter costs $99 per month at the standard rate, excluding promotions. Compare plans and allowances.",
       "altTitleEn": "Alternatives to BacklinkGenie",
       "altMetaDescriptionEn": "Compare tools for your workflow.",
       "avisTitleEn": "Review: BacklinkGenie",
@@ -306338,11 +306338,11 @@
     "longDescriptionEn": "UnoRouter exposes multiple model providers through a common endpoint. Change requested models in supported clients and configure API keys and spending controls. Costs depend on the selected model and usage; subscription credits arrive weekly and do not roll forward.\n\nAPI compatibility is not a guarantee of privacy or reliability. Check each provider’s data terms and keep a way to switch endpoints.",
     "pricing": {
       "free": "Modèles gratuits avec limites variables ; chat intégré sans inscription pour certains modèles.",
-      "paid": "Lite 10 $/mois pour 15 $ de crédit ; Starter 20/40 $, Pro 50/100 $, Scale 100/200 $, Max 200/400 $. Recharge : 1 $ de crédit affiché pour 1,50 $ de paiement dans le sélecteur observé."
+      "paid": "Lite 10 $/mois pour 15 $ de crédit ; Starter 20 $ pour 40 $ de crédit, Pro 50 $ pour 100 $, Scale 100 $ pour 200 $, Max 200 $ pour 400 $. Recharge à l’usage : le sélecteur Creem affichait 1 $ de crédit pour 1,50 $ de paiement ; frais et taxes à vérifier selon le mode de paiement."
     },
     "pricingEn": {
       "free": "Free models subject to limits; built-in chat supports free models without signup.",
-      "paid": "Lite $10/month for $15 credits; Starter $20/$40, Pro $50/$100, Scale $100/$200, Max $200/$400. The observed top-up selector showed $1 credit for $1.50 payment."
+      "paid": "Lite $10/month for $15 in credits; Starter $20 for $40 in credits, Pro $50 for $100, Scale $100 for $200, Max $200 for $400. Pay-as-you-go: the Creem selector showed $1 of credit for a $1.50 payment; verify fees and taxes for your payment method."
     },
     "pricing_v5": {
       "compare_plan_name": "Lite",
@@ -306728,8 +306728,8 @@
       "presentationTitleFr": "UnoRouter : pour quel usage ?",
       "presentationMetaDescriptionFr": "Accéder à plusieurs modèles d’IA avec une API compatible OpenAI.",
       "idealForFr": "Développeurs indépendants, Petites équipes produit",
-      "prixTitleFr": "Prix de UnoRouter : {price}",
-      "prixMetaDescriptionFr": "Lite 10 $/mois pour 15 $ de crédit ; Starter 20/40 $, Pro 50/100 $, Scale 100/200 $, Max 200/400 $. Recharge : 1 $ de crédit affiché pour 1,50 $ de paiement dans le sélecteur observé.",
+      "prixTitleFr": "Prix UnoRouter : modèles gratuits et crédits API",
+      "prixMetaDescriptionFr": "Modèles gratuits limités, recharge à l’usage ou abonnement Lite à 10 $ par mois. Comparez les crédits et conditions de facturation.",
       "altTitleFr": "Alternatives à UnoRouter",
       "altMetaDescriptionFr": "Compare selon ton usage.",
       "avisTitleFr": "Avis UnoRouter",
@@ -306738,8 +306738,8 @@
       "presentationTitleEn": "UnoRouter: who is it for?",
       "presentationMetaDescriptionEn": "Use models from different providers through an OpenAI-compatible API.",
       "idealForEn": "Independent developers, Small product teams",
-      "prixTitleEn": "Pricing for UnoRouter : {price}",
-      "prixMetaDescriptionEn": "Lite $10/month for $15 credits; Starter $20/$40, Pro $50/$100, Scale $100/$200, Max $200/$400. The observed top-up selector showed $1 credit for $1.50 payment.",
+      "prixTitleEn": "UnoRouter pricing: free models and API credits",
+      "prixMetaDescriptionEn": "Limited free models, pay-as-you-go credits or Lite subscription at $10 per month. Compare credit allowances and billing terms.",
       "altTitleEn": "Alternatives to UnoRouter",
       "altMetaDescriptionEn": "Compare tools for your workflow.",
       "avisTitleEn": "Review: UnoRouter",
