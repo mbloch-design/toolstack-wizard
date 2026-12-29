@@ -21,7 +21,17 @@ describe('Mailchimp comparison affiliate coverage', () => {
       expect(affiliate).toHaveAttribute('href',partner.affiliateLink!);
       expect(affiliate.getAttribute('rel')).toContain('sponsored');
       expect(neutral.getAttribute('rel')).not.toContain('sponsored');
-      expect(screen.getByText(lang === 'fr' ? /ToolTrim peut percevoir une commission/ : /ToolTrim may receive a commission/)).toBeVisible();
+      // GetResponse requires a named programme disclosure; Brevo remains the
+      // generic affiliate notice. Assert the exact wording in both locales,
+      // including the commission and editorial independence clauses.
+      const disclosure = slug === 'getresponse'
+        ? lang === 'fr'
+          ? 'ToolTrim est affilié à GetResponse et peut percevoir une commission si vous achetez via ce lien. La note éditoriale reste indépendante.'
+          : 'ToolTrim is a GetResponse affiliate and may earn a commission if you purchase through this link. The editorial rating remains independent.'
+        : lang === 'fr'
+          ? 'Lien affilié : ToolTrim peut percevoir une commission si vous achetez via ce lien. La note éditoriale reste indépendante.'
+          : 'Affiliate link: ToolTrim may receive a commission if you purchase through this link. The editorial rating remains independent.';
+      expect(screen.getByText(disclosure, { exact: true })).toBeVisible();
       cleanup();
     }
   });
