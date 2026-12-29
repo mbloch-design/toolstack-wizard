@@ -93,7 +93,9 @@
 - Fiche `grok` : plans Plus, Premium, Super et Ultra relevés sur docs.grok.com et grok.com. Les plans SuperGrok ne sont plus vendus.
 - Logo : cursor.com montre « Grok Build » avec le même cube. Il ne change pas.
 - La date du 30/11/2026 est retirée du site, faute de confirmation officielle.
-- Reste à faire : les fiches Copilot, Windsurf, Tabnine, Zed et Replit citent encore Cursor, et la fiche Copilot dit à tort que Cursor intègre Copilot. Deux articles aussi, dont un avec l'ancien prix.
+- Fiches Copilot, Windsurf, Tabnine, Zed et Replit, et quatre articles : nouveau nom. La fiche Copilot ne dit plus que Cursor intègre Copilot, et ses prix sont relus sur la page officielle.
+- Budget cible de la stack « IA code » : 24 € au lieu de 40 €, d'après les prix actuels de Grok Build et de Claude. Les autres budgets sont des repères larges, inchangés.
+- Reste à faire : seize autres fiches citent encore Cursor sous son ancien nom, sans prix faux.
 
 ## 2026-12-28 · Confiance · Ne rien afficher qu'on ne puisse prouver (branche `claude/project-thread-pb6o88`, local)
 

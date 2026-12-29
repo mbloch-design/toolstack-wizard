@@ -91037,8 +91037,8 @@
     "shortDescription": "Assistant IA pour développeurs GitHub : auto-complétion inline, chat code, review, agent mode, et CLI. Juin 2026 : passage à facturation usage-based (crédits) ; suggestions inline gratuites sur tous les plans.",
     "defaultMonthlyPrice": 8.66,
     "pricing": {
-      "free": "Gratuit : 5 messages/jour (allotment crédit gratuit), suggestions inline gratuites (pas crédit).",
-      "paid": "Free: 0 $ (5 crédits/jour) ; Pro: 10 $/mois (15 $ crédit inclus) ; Pro+: 39 $/mois (70 $ crédit inclus) ; Max: 100 $/mois (200 $ crédit inclus) ; Business: 19 $/seat/mois"
+      "free": "Plan gratuit : 2 000 complétions par mois, avec un usage limité du chat et de l'agent.",
+      "paid": "Pro : 10 $/mois (15 $ de crédits) ; Pro+ : 39 $/mois (70 $ de crédits) ; Max : 100 $/mois (200 $ de crédits) ; Business : 19 $/mois par personne."
     },
     "covers": [
       "coding",
@@ -91070,26 +91070,26 @@
         "Tu aimes l'intégration VS Code native."
       ],
       "avoidIf": [
-        "Tu préfères Cursor ou autres éditeurs.",
+        "Tu veux un éditeur construit autour d'un agent, comme Grok Build (ex-Cursor).",
         "Tu veux une solution IA standalone.",
         "Tu utilises un éditeur autre que GitHub ou VS Code."
       ],
-      "threshold": "GitHub Copilot s'impose pour équipes GitHub ; solo, Cursor offre plus de puissance IA."
+      "threshold": "Copilot convient si tu gardes ton éditeur ou si tu codes avec Claude ou GPT. Grok Build (ex-Cursor) convient mieux si tu veux un éditeur construit autour d'un agent."
     },
     "timeGainedHoursPerMonth": 8,
     "freeAlternative": null,
     "betterAlternative": {
       "tool": "cursor",
-      "reason": "Cursor intègre Copilot et ajoute la compréhension du codebase entier + chat contextuel",
+      "reason": "Grok Build, l'ancien Cursor, est un éditeur construit autour d'un agent. À choisir si les modèles Grok te suffisent : Claude et GPT s'y paient en plus.",
       "saving": 0,
-      "performanceGain": "Cursor intègre Copilot et ajoute la compréhension du codebase entier + chat contextuel"
+      "performanceGain": "Grok Build, l'ancien Cursor, est un éditeur construit autour d'un agent. À choisir si les modèles Grok te suffisent : Claude et GPT s'y paient en plus."
     },
     "migrationGuide": {
       "steps": [
-        "Installe Cursor (basé sur VS Code, même interface)",
-        "Tes extensions VS Code sont automatiquement importées",
-        "Configure ton modèle IA préféré dans les settings",
-        "Annule GitHub Copilot Individual"
+        "Installe Grok Build (ex-Cursor), basé sur VS Code",
+        "Importe tes réglages et extensions VS Code ; certaines manquent sur Open VSX",
+        "Essaie les modèles Grok sur ton projet",
+        "Annule GitHub Copilot si le résultat te convient"
       ],
       "dataLoss": "Aucune",
       "timeEstimate": "15 minutes"
@@ -91097,12 +91097,12 @@
     "host_app": null,
     "slug": "github-copilot",
     "shortDescriptionEn": "AI development assistant for GitHub: inline autocomplete, code chat, review, agent mode, and CLI. June 2026: moved to usage-based billing (credits); inline suggestions free on all plans.",
-    "description": "Assistant IA pour développeurs GitHub : auto-complétion inline, chat code, review, agent mode, et CLI. Juin 2026 : passage à facturation usage-based (crédits) ; suggestions inline gratuites sur tous les plans.\n\nFonctions clés : Autocomplétion inline (gratuit tous plans) ; Code chat (consomme crédit) ; Code review avec IA (crédit) ; Agent mode (tâches background, crédit) ; Copilot CLI pour shell.\n\nGitHub Copilot s'impose pour équipes GitHub ; solo, Cursor offre plus de puissance IA.",
-    "longDescription": "Assistant IA pour développeurs GitHub : auto-complétion inline, chat code, review, agent mode, et CLI. Juin 2026 : passage à facturation usage-based (crédits) ; suggestions inline gratuites sur tous les plans.\n\nFonctions clés : Autocomplétion inline (gratuit tous plans) ; Code chat (consomme crédit) ; Code review avec IA (crédit) ; Agent mode (tâches background, crédit) ; Copilot CLI pour shell.\n\nGitHub Copilot s'impose pour équipes GitHub ; solo, Cursor offre plus de puissance IA.",
-    "longDescriptionEn": "AI development assistant for GitHub: inline autocomplete, code chat, review, agent mode, and CLI. June 2026: moved to usage-based billing (credits); inline suggestions free on all plans.\n\nKey strengths: Inline autocomplete is completely free.; Seamless GitHub integration (PRs, issues).; Transparent pricing (clear credits).; Mature enterprise support..\n\nGitHub Copilot is standard for GitHub teams; solo, Cursor packs more AI power.",
+    "description": "Assistant IA pour développeurs GitHub : auto-complétion inline, chat code, review, agent mode, et CLI. Juin 2026 : passage à facturation usage-based (crédits) ; suggestions inline gratuites sur tous les plans.\n\nFonctions clés : Autocomplétion inline (gratuit tous plans) ; Code chat (consomme crédit) ; Code review avec IA (crédit) ; Agent mode (tâches background, crédit) ; Copilot CLI pour shell.\n\nCopilot convient si tu gardes ton éditeur ou si tu codes avec Claude ou GPT. Grok Build (ex-Cursor) convient mieux si tu veux un éditeur construit autour d'un agent.",
+    "longDescription": "Assistant IA pour développeurs GitHub : auto-complétion inline, chat code, review, agent mode, et CLI. Juin 2026 : passage à facturation usage-based (crédits) ; suggestions inline gratuites sur tous les plans.\n\nFonctions clés : Autocomplétion inline (gratuit tous plans) ; Code chat (consomme crédit) ; Code review avec IA (crédit) ; Agent mode (tâches background, crédit) ; Copilot CLI pour shell.\n\nCopilot convient si tu gardes ton éditeur ou si tu codes avec Claude ou GPT. Grok Build (ex-Cursor) convient mieux si tu veux un éditeur construit autour d'un agent.",
+    "longDescriptionEn": "AI development assistant for GitHub: inline autocomplete, code chat, review, agent mode, and CLI. June 2026: moved to usage-based billing (credits); inline suggestions free on all plans.\n\nKey strengths: Inline autocomplete is completely free.; Seamless GitHub integration (PRs, issues).; Transparent pricing (clear credits).; Mature enterprise support..\n\nCopilot fits if you keep your editor or code with Claude or GPT. Grok Build (ex-Cursor) fits better if you want an editor built around an agent.",
     "pricingEn": {
-      "free": "Gratuit : 5 messages/jour (allotment crédit gratuit), suggestions inline gratuites (pas crédit).",
-      "paid": "Free: 0 $ (5 crédits/jour) ; Pro: 10 $/mois (15 $ crédit inclus) ; Pro+: 39 $/mois (70 $ crédit inclus) ; Max: 100 $/mois (200 $ crédit inclus) ; Business: 19 $/seat/mois"
+      "free": "Free plan: 2,000 completions a month, with limited chat and agent usage.",
+      "paid": "Pro: $10/month ($15 of credits); Pro+: $39/month ($70 of credits); Max: $100/month ($200 of credits); Business: $19/month per person."
     },
     "pricing_v5": {
       "cautions": [],
@@ -91127,10 +91127,10 @@
           "chatgpt",
           "claude"
         ],
-        "augmentEn": "Copilot completes your code line by line right in VS Code or any compatible editor, and its agent mode can now open entire pull requests. It's the most integrated option for those who stay on their usual editor rather than migrating to Cursor.",
-        "augmentFr": "Copilot complète ton code ligne par ligne directement dans VS Code ou tout autre éditeur compatible, et son mode agent peut désormais ouvrir des pull requests entières. C'est l'option la plus intégrée pour qui reste sur son éditeur habituel plutôt que de migrer vers Cursor.",
-        "replaceEn": "Replace Copilot with a general AI? ChatGPT or Claude can generate code in chat, but without the open file's context or real-time editor integration. For continuous autocomplete while coding, Copilot or its direct competitor (Cursor) stay more effective. Verdict: Copilot augments the developer, it doesn't replace them.",
-        "replaceFr": "Remplacer Copilot par une IA généraliste ? ChatGPT ou Claude peuvent générer du code dans le chat, mais sans le contexte du fichier ouvert ni l'intégration en temps réel dans l'éditeur. Pour de l'autocomplétion continue pendant qu'on code, Copilot ou ses concurrents directs (Cursor) restent plus efficaces. Verdict : Copilot augmente le développeur, il ne le remplace pas."
+        "augmentEn": "Copilot completes your code line by line right in VS Code or any compatible editor, and its agent mode can now open entire pull requests. It's the most integrated option for those who stay on their usual editor rather than migrating to Grok Build (ex-Cursor).",
+        "augmentFr": "Copilot complète ton code ligne par ligne directement dans VS Code ou tout autre éditeur compatible, et son mode agent peut désormais ouvrir des pull requests entières. C'est l'option la plus intégrée pour qui reste sur son éditeur habituel plutôt que de migrer vers Grok Build (ex-Cursor).",
+        "replaceEn": "Replace Copilot with a general AI? ChatGPT or Claude can generate code in chat, but without the open file's context or real-time editor integration. For continuous autocomplete while coding, Copilot or its direct competitor, Grok Build (ex-Cursor), stay more effective. Verdict: Copilot augments the developer, it doesn't replace them.",
+        "replaceFr": "Remplacer Copilot par une IA généraliste ? ChatGPT ou Claude peuvent générer du code dans le chat, mais sans le contexte du fichier ouvert ni l'intégration en temps réel dans l'éditeur. Pour de l'autocomplétion continue pendant qu'on code, Copilot ou ses concurrents directs, comme Grok Build (ex-Cursor), restent plus efficaces. Verdict : Copilot augmente le développeur, il ne le remplace pas."
       },
       "presentationTitleEn": "GitHub Copilot: AI coding assistant",
       "presentationTitleFr": "GitHub Copilot : l'assistant IA pour coder",
@@ -91140,10 +91140,10 @@
       "prixTitleFr": "Prix de GitHub Copilot : gratuit, Pro {price}/mois",
       "prixMetaDescriptionEn": "GitHub Copilot pricing: inline suggestions free on every plan, Pro at {price}/mo, and usage-based credits for chat, code review and agent mode.",
       "prixMetaDescriptionFr": "Prix de GitHub Copilot : suggestions en ligne gratuites partout, Pro à {price}/mois, et des crédits à l'usage pour le chat, la revue et les agents.",
-      "altTitleEn": "GitHub Copilot alternatives: Cursor, Windsurf",
-      "altTitleFr": "Alternatives à GitHub Copilot : Cursor, Windsurf",
-      "altMetaDescriptionEn": "Prefer an AI-first editor or more model choice? Cursor and Windsurf compared with GitHub Copilot on agents, models and price.",
-      "altMetaDescriptionFr": "Tu préfères un éditeur pensé IA ou plus de choix de modèles ? Cursor et Windsurf comparés à GitHub Copilot sur les agents, les modèles et le prix.",
+      "altTitleEn": "GitHub Copilot alternatives: Grok Build (ex-Cursor)",
+      "altTitleFr": "Alternatives à GitHub Copilot : Grok Build (ex-Cursor)",
+      "altMetaDescriptionEn": "Want an editor built around an agent? Grok Build (ex-Cursor) and Windsurf compared with GitHub Copilot on agents, models and price.",
+      "altMetaDescriptionFr": "Tu veux un éditeur construit autour d'un agent ? Grok Build (ex-Cursor) et Windsurf comparés à GitHub Copilot sur les agents, les modèles et le prix.",
       "avisTitleEn": "GitHub Copilot review: best inside GitHub",
       "avisTitleFr": "Avis GitHub Copilot : idéal dans GitHub",
       "avisMetaDescriptionEn": "GitHub Copilot review, rated {rating}: free inline autocomplete and seamless PR and issue integration; chat and review burn credits, fewer models.",
@@ -91170,11 +91170,11 @@
         "You like native VS Code integration."
       ],
       "avoidIf": [
-        "You prefer Cursor or other editors.",
+        "You want an editor built around an agent, like Grok Build (ex-Cursor).",
         "You want a standalone AI solution.",
         "You use an editor other than GitHub or VS Code."
       ],
-      "threshold": "GitHub Copilot is standard for GitHub teams; solo, Cursor packs more AI power."
+      "threshold": "Copilot fits if you keep your editor or code with Claude or GPT. Grok Build (ex-Cursor) fits better if you want an editor built around an agent."
     },
     "pros": [
       "Autocomplétion inline totalement gratuite.",
@@ -192691,9 +192691,9 @@
     "freeAlternative": null,
     "betterAlternative": {
       "tool": "cursor",
-      "reason": "Cursor + Vercel = workflow plus pro et plus rapide pour les projets sérieux",
+      "reason": "Grok Build (ex-Cursor) + Vercel = workflow plus pro et plus rapide pour les projets sérieux",
       "saving": 0,
-      "performanceGain": "Cursor + Vercel = workflow plus pro et plus rapide pour les projets sérieux"
+      "performanceGain": "Grok Build (ex-Cursor) + Vercel = workflow plus pro et plus rapide pour les projets sérieux"
     },
     "migrationGuide": null,
     "downgradePlan": null,
@@ -192749,10 +192749,10 @@
       "prixTitleFr": "Prix de Replit : gratuit, payant dès {price}/mois",
       "prixMetaDescriptionEn": "Replit pricing: a free plan to explore, then paid plans from {price}/mo with Agent credits, private apps and more compute; heavy AI use costs extra.",
       "prixMetaDescriptionFr": "Prix de Replit : un gratuit pour découvrir, puis des offres dès {price}/mois avec crédits d'agent, applis privées et plus de calcul ; IA intensive en sus.",
-      "altTitleEn": "Replit alternatives: Lovable, Bolt, Cursor",
-      "altTitleFr": "Alternatives à Replit : Lovable, Bolt, Cursor",
-      "altMetaDescriptionEn": "Need fine architectural control? Lovable, Bolt.new and Cursor compared with Replit on code control, hosting and price.",
-      "altMetaDescriptionFr": "Besoin d'un contrôle fin de l'architecture ? Lovable, Bolt.new et Cursor comparés à Replit sur la maîtrise du code, l'hébergement et le prix.",
+      "altTitleEn": "Replit alternatives: Lovable, Bolt, Grok Build (ex-Cursor)",
+      "altTitleFr": "Alternatives à Replit : Lovable, Grok Build (ex-Cursor)",
+      "altMetaDescriptionEn": "Need fine architectural control? Lovable, Bolt.new and Grok Build (ex-Cursor) compared with Replit on code control, hosting and price.",
+      "altMetaDescriptionFr": "Besoin de contrôler l'architecture ? Lovable, Bolt.new et Grok Build (ex-Cursor) comparés à Replit sur le code, l'hébergement et le prix.",
       "avisTitleEn": "Replit review: from idea to MVP in hours",
       "avisTitleFr": "Avis Replit : de l'idée au MVP en quelques heures",
       "avisMetaDescriptionEn": "Replit review, rated {rating}: apps from a text prompt with infrastructure included, fast to an MVP; less control than coding yourself, Agent limits apply.",
@@ -228874,9 +228874,9 @@
     "freeAlternative": null,
     "betterAlternative": {
       "tool": "cursor",
-      "reason": "Cursor comprend tout le codebase, pas seulement la ligne courante",
-      "saving": -8,
-      "performanceGain": "Cursor comprend tout le codebase, pas seulement la ligne courante"
+      "reason": "Grok Build, l'ancien Cursor, travaille sur tout le projet avec un agent, pas seulement sur la ligne en cours.",
+      "saving": 3,
+      "performanceGain": "Grok Build, l'ancien Cursor, travaille sur tout le projet avec un agent, pas seulement sur la ligne en cours."
     },
     "migrationGuide": null,
     "downgradePlan": {
@@ -228924,10 +228924,10 @@
       "prixTitleFr": "Prix de Tabnine : gratuit, payant dès {price}/mois",
       "prixMetaDescriptionEn": "Tabnine pricing: a free tier for basic completion, then paid plans from {price}/mo per seat, with enterprise pricing on request.",
       "prixMetaDescriptionFr": "Prix de Tabnine : un gratuit pour l'autocomplétion de base, puis des offres dès {price}/mois par poste, avec un tarif entreprise sur demande.",
-      "altTitleEn": "Tabnine alternatives: GitHub Copilot, Cursor",
-      "altTitleFr": "Alternatives à Tabnine : GitHub Copilot, Cursor",
-      "altMetaDescriptionEn": "Coding only now and then? GitHub Copilot, Cursor and Windsurf compared with Tabnine on completion, agents and price.",
-      "altMetaDescriptionFr": "Tu codes de temps en temps ? GitHub Copilot, Cursor et Windsurf comparés à Tabnine sur l'autocomplétion, les agents et le prix.",
+      "altTitleEn": "Tabnine alternatives: Copilot, Grok Build (ex-Cursor)",
+      "altTitleFr": "Alternatives à Tabnine : Copilot, Grok Build (ex-Cursor)",
+      "altMetaDescriptionEn": "Coding only now and then? GitHub Copilot, Grok Build (ex-Cursor) and Windsurf compared with Tabnine on completion, agents and price.",
+      "altMetaDescriptionFr": "Tu codes de temps en temps ? GitHub Copilot, Grok Build (ex-Cursor) et Windsurf comparés à Tabnine sur l'autocomplétion, les agents et le prix.",
       "avisTitleEn": "Tabnine review: AI that follows your standards",
       "avisTitleFr": "Avis Tabnine : une IA qui suit tes standards",
       "avisMetaDescriptionEn": "Tabnine review, rated {rating}: fast contextual completion, multi-LLM and an enterprise context engine; pricing on request, advanced use takes learning.",
@@ -253472,10 +253472,10 @@
     "name": "Windsurf",
     "category": "ai-general",
     "websiteUrl": "https://windsurf.com",
-    "shortDescription": "Éditeur de code IA agentique — l'alternative à Cursor avec Cascade AI.",
-    "shortDescriptionEn": "Agentic AI code editor — the Cursor alternative with Cascade AI.",
-    "longDescription": "Windsurf (anciennement Codeium) est un éditeur de code IA agentique qui concurrence directement Cursor. Son moteur Cascade AI peut non seulement écrire du code mais aussi raisonner sur une codebase entière, exécuter des commandes terminal, débugger et déployer de manière autonome.\n\nLe plan Pro à 15$/mois (≈13,80€) donne 500 crédits/mois pour accéder aux modèles premium (Claude, GPT-4o) et des interactions illimitées avec les modèles de base. La version gratuite inclut 25 crédits/mois et un accès complet à Cascade.\n\nDifférence clé avec Cursor (20$/mois) : Windsurf est 25% moins cher et son agent Cascade est réputé plus autonome sur les tâches multi-fichiers complexes. Pour les développeurs qui passent plus de 2h/jour à coder, c'est l'un des meilleurs ROI outils IA actuellement disponibles.",
-    "longDescriptionEn": "Windsurf (formerly Codeium) is an agentic AI code editor that directly competes with Cursor. Its Cascade AI engine can not only write code but also reason about an entire codebase, execute terminal commands, debug and deploy autonomously.\n\nThe Pro plan at $15/month (≈€13.80) gives 500 credits/month for accessing premium models (Claude, GPT-4o) and unlimited interactions with base models. The free version includes 25 credits/month and full access to Cascade.\n\nKey difference from Cursor ($20/month): Windsurf is 25% cheaper and its Cascade agent is reputed to be more autonomous on complex multi-file tasks. For developers who spend more than 2h/day coding, it's one of the best AI tool ROIs currently available.",
+    "shortDescription": "Éditeur de code IA agentique — l'alternative à Grok Build (ex-Cursor) avec Cascade AI.",
+    "shortDescriptionEn": "Agentic AI code editor — the Grok Build (ex-Cursor) alternative with Cascade AI.",
+    "longDescription": "Windsurf (anciennement Codeium) est un éditeur de code IA agentique qui concurrence directement Grok Build (ex-Cursor). Son moteur Cascade AI peut non seulement écrire du code mais aussi raisonner sur une codebase entière, exécuter des commandes terminal, débugger et déployer de manière autonome.\n\nLe plan Pro à 15$/mois (≈13,80€) donne 500 crédits/mois pour accéder aux modèles premium (Claude, GPT-4o) et des interactions illimitées avec les modèles de base. La version gratuite inclut 25 crédits/mois et un accès complet à Cascade.\n\nFace à Grok Build, compare d'abord les modèles. Il commence à 8 $/mois avec les modèles Grok ; Claude et GPT s'y paient en plus, à partir du plan à 30 $/mois.",
+    "longDescriptionEn": "Windsurf (formerly Codeium) is an agentic AI code editor that directly competes with Grok Build (ex-Cursor). Its Cascade AI engine can not only write code but also reason about an entire codebase, execute terminal commands, debug and deploy autonomously.\n\nThe Pro plan at $15/month (≈€13.80) gives 500 credits/month for accessing premium models (Claude, GPT-4o) and unlimited interactions with base models. The free version includes 25 credits/month and full access to Cascade.\n\nAgainst Grok Build, compare the models first. Grok Build starts at $8/month with Grok models; Claude and GPT are paid on top there, from the $30/month plan up.",
     "defaultMonthlyPrice": 13.8,
     "pricing_v5": {
       "cautions": [
@@ -253595,12 +253595,12 @@
       "aiAngle": {
         "stance": "augmente",
         "aiTools": [],
-        "augmentEn": "Windsurf is an IDE built around an AI agent capable of autonomously navigating and modifying an entire codebase, positioned as a direct competitor to Cursor on AI-assisted development.",
-        "augmentFr": "Windsurf est un IDE construit autour d'un agent IA capable de naviguer et modifier une base de code entière de façon autonome, positionné comme concurrent direct de Cursor sur le développement assisté par IA.",
+        "augmentEn": "Windsurf is an IDE built around an AI agent capable of autonomously navigating and modifying an entire codebase, positioned as a direct competitor to Grok Build (ex-Cursor) on AI-assisted development.",
+        "augmentFr": "Windsurf est un IDE construit autour d'un agent IA capable de naviguer et modifier une base de code entière de façon autonome, positionné comme concurrent direct de Grok Build (ex-Cursor) sur le développement assisté par IA.",
         "replaceEn": "Does Windsurf replace the developer? No: it strongly speeds up writing repetitive code and exploring a codebase, but software architecture and business decisions remain human. Verdict: AI augments development speed, engineering judgment remains essential.",
         "replaceFr": "Windsurf remplace-t-il le développeur ? Non : il accélère fortement l'écriture de code répétitif et l'exploration d'une base de code, mais l'architecture logicielle et les décisions métier restent humaines. Verdict : l'IA augmente la vitesse de développement, le jugement d'ingénierie reste indispensable."
       },
-      "metaDescription": "Windsurf avis 2026 : éditeur IA agentique avec Cascade. Prix 13,80€/mois, comparatif Cursor, GitHub Copilot. Verdict.",
+      "metaDescription": "Windsurf avis 2026 : éditeur IA agentique avec Cascade. Prix 13,80€/mois, comparatif Grok Build (ex-Cursor), GitHub Copilot. Verdict.",
       "presentationTitleEn": "Windsurf: agentic AI code editor",
       "presentationTitleFr": "Windsurf : l'éditeur de code IA agentique",
       "presentationMetaDescriptionEn": "Windsurf is an AI code editor with unlimited Tab autocomplete and Cascade, an autonomous agent that edits across files using Claude, GPT and SWE models.",
@@ -253609,17 +253609,17 @@
       "prixTitleFr": "Prix de Windsurf : gratuit, puis Pro",
       "prixMetaDescriptionEn": "Windsurf pricing: a free plan with unlimited Tab autocomplete, then Pro and higher tiers with more agent credits. Cascade uses credits quickly.",
       "prixMetaDescriptionFr": "Prix de Windsurf : une offre gratuite avec autocomplétion Tab illimitée, puis Pro et des paliers avec plus de crédits d'agent. Cascade les consomme vite.",
-      "altTitleEn": "Windsurf alternatives: Cursor, GitHub Copilot",
-      "altTitleFr": "Alternatives à Windsurf : Cursor, GitHub Copilot",
-      "altMetaDescriptionEn": "Code only occasionally? Cursor, GitHub Copilot and Tabnine compared with Windsurf on agents, autocomplete and price.",
-      "altMetaDescriptionFr": "Tu codes de temps en temps ? Cursor, GitHub Copilot et Tabnine comparés à Windsurf sur les agents, l'autocomplétion et le prix.",
+      "altTitleEn": "Windsurf alternatives: Grok Build (ex-Cursor), Copilot",
+      "altTitleFr": "Alternatives à Windsurf : Grok Build (ex-Cursor), Copilot",
+      "altMetaDescriptionEn": "Code only occasionally? Grok Build (ex-Cursor), GitHub Copilot and Tabnine compared with Windsurf on agents, autocomplete and price.",
+      "altMetaDescriptionFr": "Tu codes de temps en temps ? Grok Build (ex-Cursor), GitHub Copilot et Tabnine comparés à Windsurf sur les agents, l'autocomplétion et le prix.",
       "avisTitleEn": "Windsurf review: Cascade agents for daily coding",
       "avisTitleFr": "Avis Windsurf : les agents Cascade au quotidien",
       "avisMetaDescriptionEn": "Windsurf review, rated {rating}: unlimited Tab on free, powerful Cascade agents and several models; agent quotas run out fast, top tier is pricey.",
       "avisMetaDescriptionFr": "Avis Windsurf, noté {rating} : Tab illimité en gratuit, agents Cascade puissants et plusieurs modèles ; quotas d'agent vite épuisés, palier max coûteux."
     },
     "ogImageUrl": "https://devin.ai/assets/images/desktop/og-desktop.png",
-    "description": "Windsurf (anciennement Codeium) est un éditeur de code IA agentique qui concurrence directement Cursor. Son moteur Cascade AI peut non seulement écrire du code mais aussi raisonner sur une codebase entière, exécuter des commandes terminal, débugger et déployer de manière autonome.\n\nLe plan Pro à 15$/mois (≈13,80€) donne 500 crédits/mois pour accéder aux modèles premium (Claude, GPT-4o) et des interactions illimitées avec les modèles de base. La version gratuite inclut 25 crédits/mois et un accès complet à Cascade.\n\nDifférence clé avec Cursor (20$/mois) : Windsurf est 25% moins cher et son agent Cascade est réputé plus autonome sur les tâches multi-fichiers complexes. Pour les développeurs qui passent plus de 2h/jour à coder, c'est l'un des meilleurs ROI outils IA actuellement disponibles.",
+    "description": "Windsurf (anciennement Codeium) est un éditeur de code IA agentique qui concurrence directement Grok Build (ex-Cursor). Son moteur Cascade AI peut non seulement écrire du code mais aussi raisonner sur une codebase entière, exécuter des commandes terminal, débugger et déployer de manière autonome.\n\nLe plan Pro à 15$/mois (≈13,80€) donne 500 crédits/mois pour accéder aux modèles premium (Claude, GPT-4o) et des interactions illimitées avec les modèles de base. La version gratuite inclut 25 crédits/mois et un accès complet à Cascade.\n\nFace à Grok Build, compare d'abord les modèles. Il commence à 8 $/mois avec les modèles Grok ; Claude et GPT s'y paient en plus, à partir du plan à 30 $/mois.",
     "affiliateLink": null,
     "logo": null,
     "articles": [],
@@ -260706,10 +260706,10 @@
       "prixTitleFr": "Prix de Zed : gratuit, Pro dès {price}/mois",
       "prixMetaDescriptionEn": "Zed pricing: free with an AI edit-prediction quota, Pro from {price}/mo with a small included token budget, then usage-based charges or your own keys.",
       "prixMetaDescriptionFr": "Prix de Zed : gratuit avec un quota de prédictions IA, Pro dès {price}/mois avec un petit budget de tokens inclus, puis facturation à l'usage ou tes clés.",
-      "altTitleEn": "Zed alternatives: Cursor, Windsurf, Copilot",
-      "altTitleFr": "Alternatives à Zed : Cursor, Windsurf, Copilot",
-      "altMetaDescriptionEn": "Heavy daily AI use with a predictable fee? Cursor, Windsurf and GitHub Copilot compared with Zed on AI limits, pricing and editor features.",
-      "altMetaDescriptionFr": "Un usage IA intensif avec un prix prévisible ? Cursor, Windsurf et GitHub Copilot comparés à Zed sur les limites IA, le prix et l'éditeur.",
+      "altTitleEn": "Zed alternatives: Grok Build (ex-Cursor), Windsurf, Copilot",
+      "altTitleFr": "Alternatives à Zed : Grok Build (ex-Cursor), Windsurf",
+      "altMetaDescriptionEn": "Heavy daily AI use with a predictable fee? Grok Build (ex-Cursor), Windsurf and GitHub Copilot compared with Zed on AI limits, pricing and editor features.",
+      "altMetaDescriptionFr": "Un usage IA intensif avec un prix prévisible ? Grok Build (ex-Cursor), Windsurf et GitHub Copilot comparés à Zed sur les limites IA, le prix et l'éditeur.",
       "avisTitleEn": "Zed review: speed first, AI your way",
       "avisTitleFr": "Avis Zed : la vitesse d'abord, l'IA à ta façon",
       "avisMetaDescriptionEn": "Zed review, rated {rating}: a very fast native editor with live collaboration and bring-your-own AI keys; Pro's included AI budget is small.",
