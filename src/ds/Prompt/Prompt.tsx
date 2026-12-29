@@ -1,9 +1,12 @@
-import { type ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import { CopyHost } from "../Button/Button";
 import { typo } from "@/lib/agents";
 import styles from "./Prompt.module.css";
 
 type Lang = "fr" | "en";
+
+/** A web address may break after each of its slashes, so that a phone shows it whole; the copied text is unchanged. */
+const withBreaks = (text: string) => text.split(/(?<=[^/\s]\/)(?=[^/\s])/).map((part, index) => <Fragment key={index}>{index > 0 && <wbr />}{part}</Fragment>);
 
 /*
  * A request to the assistant that ToolTrim proposes (17/11/2026: « je veux bien un bouton pour le copier-coller »;
@@ -34,7 +37,7 @@ export default function Prompt({ text, lang, size = "reading", mark, note, copya
     <div className={styles.message} data-copyable={copyable || undefined}>
       {mark && <span className={styles.mark} aria-hidden="true">{mark}</span>}
       {/* French typography on what is shown (no line starts with a closing guillemet or a colon); the copy keeps the raw words for the assistant. */}
-      <p className={styles.words} data-size={size}>{lang === "en" ? text : typo(text)}</p>
+      <p className={styles.words} data-size={size}>{withBreaks(lang === "en" ? text : typo(text))}</p>
     </div>
   );
   return (

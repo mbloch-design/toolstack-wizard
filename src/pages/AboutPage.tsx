@@ -97,8 +97,8 @@ const AboutPage = () => {
             <div className="ab-prose">
               <p>
                 {t(
-                  "Les freelances et fondateurs solo ne manquent pas d'options. Ils manquent de décisions. Entre Notion et Airtable, entre Cursor et Copilot, entre Make et Zapier, le marché vous laisse seul devant 40 onglets ouverts.",
-                  "Freelancers and solo founders don't lack options. They lack decisions. Between Notion and Airtable, between Cursor and Copilot, between Make and Zapier, the market leaves you alone with 40 open tabs.",
+                  "Les freelances et fondateurs solo ne manquent pas d'options. Ils manquent de décisions. Entre Notion et Airtable, entre Grok Build et Copilot, entre Make et Zapier, le marché vous laisse seul devant 40 onglets ouverts.",
+                  "Freelancers and solo founders don't lack options. They lack decisions. Between Notion and Airtable, between Grok Build and Copilot, between Make and Zapier, the market leaves you alone with 40 open tabs.",
                 )}
               </p>
               <p>

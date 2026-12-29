@@ -63,7 +63,7 @@ export async function login(page: Page, lang: 'fr' | 'en', email: string, passwo
 export async function saved(page: Page, lang: 'fr' | 'en' = 'en') {
   // An empty account has synchronized, but must not claim a saved stack.
   await expect(page.locator('[data-notice="account"] [role=status], [data-status-line], [data-status-mark]')).toHaveText(lang === 'fr'
-    ? /^(Stack enregistrée|Vos ajouts seront enregistrés automatiquement\.)$/
+    ? /^(Stack enregistrée|Tes ajouts seront enregistrés automatiquement\.)$/
     : /^(Stack saved|Your additions will be saved automatically\.)$/);
 }
 export async function signOut(page: Page, lang: 'fr' | 'en' = 'en') {
@@ -71,7 +71,7 @@ export async function signOut(page: Page, lang: 'fr' | 'en' = 'en') {
   if ((page.viewportSize()?.width ?? 1280) <= 640) await openPhoneMenu(page, 'settings');
   else await page.locator('[data-account-trigger]').click();
   await page.getByRole('dialog').getByRole('button', { name: lang === 'fr' ? 'Me déconnecter' : 'Sign out', exact: true }).click();
-  const dialog = page.getByRole('dialog', {name: lang === 'fr' ? 'Vous déconnecter ?' : 'Sign out?', exact: true});
+  const dialog = page.getByRole('dialog', {name: lang === 'fr' ? 'Te déconnecter ?' : 'Sign out?', exact: true});
   await dialog.getByRole('button', { name: lang === 'fr' ? 'Me déconnecter' : 'Sign out', exact: true }).click();
   await expect(page.locator('[data-account-trigger][data-signed-in]')).toHaveCount(0);
   await expect(dialog).toHaveCount(0);

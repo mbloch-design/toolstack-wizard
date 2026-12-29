@@ -37,7 +37,7 @@ const TRADES: Array<{ id: StackPersona; icon: IconComponent; fr: string; en: str
   { id: "designer", icon: Palette, fr: "Design", en: "Design", peopleFr: "designers", peopleEn: "designers", quipFr: "Adobe, Figma, Canva… On ne juge pas. Enfin, un peu.", quipEn: "Adobe, Figma, Canva… No judgement. Well, a little." },
   { id: "consultant", icon: Briefcase, fr: "Conseil", en: "Consulting", peopleFr: "consultants", peopleEn: "consultants", quipFr: "Un tableur pour tout ? On a des solutions. Et des tableurs.", quipEn: "A spreadsheet for everything? We have answers. And spreadsheets." },
   { id: "content", icon: Video, fr: "Création de contenu", en: "Content creation", peopleFr: "créateurs de contenu", peopleEn: "content creators", quipFr: "Tourner, monter, publier. Et payer chaque étape.", quipEn: "Shoot, edit, publish. And pay for every step." },
-  { id: "ops", icon: Workflow, fr: "Opérations", en: "Operations", peopleFr: "responsables des opérations", peopleEn: "operations leads", quipFr: "Vous savez où est tout. Même les abonnements ?", quipEn: "You know where everything is. Even the subscriptions?" },
+  { id: "ops", icon: Workflow, fr: "Opérations", en: "Operations", peopleFr: "responsables des opérations", peopleEn: "operations leads", quipFr: "Tu sais où est tout. Même les abonnements ?", quipEn: "You know where everything is. Even the subscriptions?" },
   { id: "solo", icon: Rocket, fr: "Un peu de tout", en: "A bit of everything", peopleFr: "indépendants touche-à-tout", peopleEn: "all-round freelancers", quipFr: "Une casquette par métier. Et un abonnement par casquette.", quipEn: "One hat per job. And one subscription per hat." },
 ];
 const reduced = () => typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
@@ -146,11 +146,11 @@ export default function StackOnboarding({ onOpen }: { onOpen: (slugs: string[], 
       </h1>
       <div className="so-hello-rest" data-on={landed ? "" : undefined}>
         <p className="so-lead">{handed.length > 0
-          ? t(`Bienvenue chez vous. Vos ${handed.length} outil${s(handed.length)} ${handed.length > 1 ? "ont" : "a"} déjà pris place. Deux questions, et l’espace est à votre image.`, `Welcome home. Your ${handed.length} tool${handed.length > 1 ? "s have" : " has"} already moved in. Two questions, and this space is yours.`)
-          : t("Bienvenue chez vous. Deux questions, et l’espace est à votre image. Promis, pas de formulaire de 12 pages.", "Welcome home. Two questions, and this space is yours. No 12-page form, promise.")}</p>
+          ? t(`Bienvenue chez toi. Tes ${handed.length} outil${s(handed.length)} ${handed.length > 1 ? "ont" : "a"} déjà pris place. Deux questions, et l’espace est à ton image.`, `Welcome home. Your ${handed.length} tool${handed.length > 1 ? "s have" : " has"} already moved in. Two questions, and this space is yours.`)
+          : t("Bienvenue chez toi. Deux questions, et l’espace est à ton image. Promis, pas de formulaire de 12 pages.", "Welcome home. Two questions, and this space is yours. No 12-page form, promise.")}</p>
         {!fromAccount && <label className="so-name">
-          <span>{t("Comment doit-on vous appeler ?", "What should we call you?")}</span>
-          <input ref={nameField} type="text" value={typed} maxLength={40} autoComplete="given-name" placeholder={t("Votre prénom", "Your first name")} onChange={(event) => setTyped(event.target.value)} onKeyDown={(event) => { if (event.key === "Enter") begin(); }} />
+          <span>{t("Comment doit-on t'appeler ?", "What should we call you?")}</span>
+          <input ref={nameField} type="text" value={typed} maxLength={40} autoComplete="given-name" placeholder={t("Ton prénom", "Your first name")} onChange={(event) => setTyped(event.target.value)} onKeyDown={(event) => { if (event.key === "Enter") begin(); }} />
         </label>}
         <button type="button" className="so-primary" onClick={begin}>{t("C’est parti", "Let’s go")}<ArrowRight size={18} aria-hidden /></button>
       </div>
@@ -158,8 +158,8 @@ export default function StackOnboarding({ onOpen }: { onOpen: (slugs: string[], 
 
     {step === "trade" && <div className="so-step" key="trade">
       {progress}
-      <h1 id="ss-title">{name ? t(`Que faites-vous, ${name} ?`, `What do you do, ${name}?`) : t("Que faites-vous ?", "What do you do?")}</h1>
-      <p className="so-lead">{t("Vos outils de métier passeront en premier. Les autres attendront leur tour, sans rancune.", "The tools of your trade go first. The rest can wait their turn, no hard feelings.")}</p>
+      <h1 id="ss-title">{name ? t(`Que fais-tu, ${name} ?`, `What do you do, ${name}?`) : t("Que fais-tu ?", "What do you do?")}</h1>
+      <p className="so-lead">{t("Tes outils de métier passeront en premier. Les autres attendront leur tour, sans rancune.", "The tools of your trade go first. The rest can wait their turn, no hard feelings.")}</p>
       <ul className="so-trades">{TRADES.map((item, at) => { const Icon = item.icon; return <li key={item.id} style={{ animationDelay: `${at * 50}ms` }}>
         <button type="button" aria-pressed={trade === item.id} onClick={() => { setTrade(item.id); setStep("rate"); }}>
           <span className="so-trade-icon" aria-hidden="true"><Icon size={22} /></span>
@@ -171,17 +171,17 @@ export default function StackOnboarding({ onOpen }: { onOpen: (slugs: string[], 
 
     {step === "rate" && <div className="so-step" key="rate">
       {progress}
-      <h1 id="ss-title">{name ? t(`Et votre tarif journalier, ${name} ?`, `And your day rate, ${name}?`) : t("Et votre tarif journalier ?", "And your day rate?")}</h1>
-      <p className="so-lead">{t("Promis, ça reste entre nous. Il sert à chiffrer ce que vos outils vous font gagner. Ou perdre.", "Promise, it stays between us. It prices what your tools save you. Or cost you.")}</p>
+      <h1 id="ss-title">{name ? t(`Et ton tarif journalier, ${name} ?`, `And your day rate, ${name}?`) : t("Et ton tarif journalier ?", "And your day rate?")}</h1>
+      <p className="so-lead">{t("Promis, ça reste entre nous. Il sert à chiffrer ce que tes outils te font gagner. Ou perdre.", "Promise, it stays between us. It prices what your tools save you. Or cost you.")}</p>
       <div className="so-rate">
         <div className="so-rate-dial">
           <button type="button" className="so-rate-step" onClick={() => nudge(-25)} aria-label={t("Baisser de 25", "Lower by 25")}><Minus size={20} aria-hidden /></button>
-          <output className="so-rate-value" aria-live="off" key={rate ?? "none"}>{rate ? <>{fmt(rate)}<small>{t("/jour", "/day")}</small></> : <span className="so-rate-empty">{t("Choisissez", "Pick one")}</span>}</output>
+          <output className="so-rate-value" aria-live="off" key={rate ?? "none"}>{rate ? <>{fmt(rate)}<small>{t("/jour", "/day")}</small></> : <span className="so-rate-empty">{t("Choisis", "Pick one")}</span>}</output>
           <button type="button" className="so-rate-step" onClick={() => nudge(25)} aria-label={t("Augmenter de 25", "Raise by 25")}><Plus size={20} aria-hidden /></button>
         </div>
         <div className="so-rate-chips" role="group" aria-label={t("Tarifs courants", "Common rates")}>{RATES.map((value) => <button key={value} type="button" aria-pressed={rate === value} onClick={() => setRate(value)}>{fmt(value)}</button>)}</div>
         <p className="so-rate-hint">{hourly
-          ? t(`Votre heure vaut environ ${fmt(hourly)}, sur une journée de ${HOURS_PER_DAY} heures.`, `Your hour is worth about ${fmt(hourly)}, on a ${HOURS_PER_DAY}-hour day.`)
+          ? t(`Ton heure vaut environ ${fmt(hourly)}, sur une journée de ${HOURS_PER_DAY} heures.`, `Your hour is worth about ${fmt(hourly)}, on a ${HOURS_PER_DAY}-hour day.`)
           : t("Un ordre de grandeur suffit.", "A ballpark is enough.")}</p>
       </div>
       <button type="button" className="so-primary" disabled={!rate} onClick={() => { keepRate(rate); setStep("tools"); }}>{t("Continuer", "Continue")}<ArrowRight size={18} aria-hidden /></button>
@@ -194,7 +194,7 @@ export default function StackOnboarding({ onOpen }: { onOpen: (slugs: string[], 
         cta={t("Continuer", "Continue")} onPicksChange={setPicks} onFinish={(slugs) => { setPicks(slugs); setStep("ready"); }}
         intro={<>
           <p className="ss-eyebrow">{t(current.fr, current.en)}</p>
-          <h1 id="ss-title">{t("Vos trois premiers outils.", "Your first three tools.")}</h1>
+          <h1 id="ss-title">{t("Tes trois premiers outils.", "Your first three tools.")}</h1>
           <p className="ss-lead">{t(current.quipFr, current.quipEn)} {t(`On commence par trois, choisis parmi ceux qui reviennent le plus dans nos stacks de ${current.peopleFr}. Le reste viendra tout seul.`, `We start with three, from the ones that come up most in our ${current.peopleEn} stacks. The rest will follow.`)}</p>
         </>} />
     </div>}
@@ -215,13 +215,13 @@ export default function StackOnboarding({ onOpen }: { onOpen: (slugs: string[], 
         <div data-alert={reading.pairs.length > 0 ? "" : undefined}><dt>{t("Doublons", "Duplicates")}</dt><dd>{Math.round(doubles)}</dd></div>
       </dl>
       {reading.known > 0 && <p className="so-year">{t(`Au moins ${reading.money(reading.known * 12)} par an, d’après les prix publics. On regarde ça de près ensemble.`, `At least ${reading.money(reading.known * 12)} a year, from public prices. We’ll look at it closely together.`)}</p>}
-      {hourly && <p className="so-hour"><b>{t(`Votre heure vaut environ ${fmt(hourly)}.`, `Your hour is worth about ${fmt(hourly)}.`)}</b> {t(`Un outil qui vous fait gagner une heure par mois est rentable sous ${fmt(hourly)}/mois.`, `A tool that saves you one hour a month pays for itself under ${fmt(hourly)}/month.`)}</p>}
+      {hourly && <p className="so-hour"><b>{t(`Ton heure vaut environ ${fmt(hourly)}.`, `Your hour is worth about ${fmt(hourly)}.`)}</b> {t(`Un outil qui te fait gagner une heure par mois est rentable sous ${fmt(hourly)}/mois.`, `A tool that saves you one hour a month pays for itself under ${fmt(hourly)}/month.`)}</p>}
       {reading.shownPairs.length > 0 && <ul className="so-pairs">{reading.shownPairs.map(({ shown, other, why }) => <li key={`${shown.id}|${other.id}`}>
         <span className="so-pair-logos" aria-hidden="true"><ToolLogo tool={shown} size={26} /><i>{t("ou", "or")}</i><ToolLogo tool={other} size={26} /></span>
         <span><b>{t(`${shown.name} ou ${other.name}`, `${shown.name} or ${other.name}`)}</b><small>{why}</small></span>
       </li>)}</ul>}
-      <p className="so-next">{t("La suite ? Ajoutez vos autres outils quand vous voulez. Et maintenant, profitez.", "What’s next? Add your other tools whenever you like. Now, enjoy.")}</p>
-      <button type="button" className="so-primary" onClick={() => { if (trade) saved.setTrade(trade); onOpen(picks, name ? t(`Bienvenue chez vous, ${name}. Profitez-en.`, `Welcome home, ${name}. Enjoy.`) : t("Bienvenue chez vous. Profitez-en.", "Welcome home. Enjoy.")); }}>
+      <p className="so-next">{t("La suite ? Ajoute tes autres outils quand tu veux. Et maintenant, profite.", "What’s next? Add your other tools whenever you like. Now, enjoy.")}</p>
+      <button type="button" className="so-primary" onClick={() => { if (trade) saved.setTrade(trade); onOpen(picks, name ? t(`Bienvenue chez toi, ${name}. Profites-en.`, `Welcome home, ${name}. Enjoy.`) : t("Bienvenue chez toi. Profites-en.", "Welcome home. Enjoy.")); }}>
         <Check size={18} aria-hidden />{t("Ouvrir mon espace", "Open my space")}
       </button>
     </div>}

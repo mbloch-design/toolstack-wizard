@@ -4,7 +4,8 @@
 #
 # A push that only touches research/ or docs/ (cloud research sessions,
 # to-do updates) changes nothing on the site, so it is skipped. Anything
-# else builds. When the comparison cannot be made (shallow clone without the
+# else builds. visual/ holds only the reference images and their test setup:
+# the robot's commit of new references needs no deployment. When the comparison cannot be made (shallow clone without the
 # previous deployed commit), we build rather than fail: the first version of
 # this rule ran `git diff` directly, and a missing commit made Vercel report
 # an Error on every research push.
@@ -30,10 +31,10 @@ if [ -z "$base" ] || ! has_commit "$base"; then
   exit 1
 fi
 
-git diff --quiet "$base" HEAD -- . ':(exclude)research' ':(exclude)docs'
+git diff --quiet "$base" HEAD -- . ':(exclude)research' ':(exclude)docs' ':(exclude)visual'
 status=$?
 if [ "$status" -eq 0 ]; then
-  echo "Only research/ or docs/ changed since $base: skipping the build."
+  echo "Only research/, docs/ or visual/ changed since $base: skipping the build."
   exit 0
 fi
 echo "Site files changed since $base (or diff failed with $status): building."

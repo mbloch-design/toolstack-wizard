@@ -33,10 +33,10 @@ const TRADE_ICONS: Record<(typeof CORE_TRADES)[number], ReactNode> = { create: <
 /** What the first missing job says, with a smile at the situation, never at the person (M01). */
 const TRADE_JOKES: Record<(typeof CORE_TRADES)[number], [string, string]> = {
   create: ["Rien pour créer. Tout à la main, comme au temps des Lumières.", "Nothing to create with. All by hand, like in the Enlightenment."],
-  organize: ["Rien pour s'organiser. Vos projets vivent dans votre tête ?", "Nothing to get organised. Do your projects live in your head?"],
+  organize: ["Rien pour s'organiser. Tes projets vivent dans ta tête ?", "Nothing to get organised. Do your projects live in your head?"],
   communicate: ["Rien pour échanger. Les pigeons voyageurs, c'est charmant mais lent.", "Nothing to talk with. Carrier pigeons are charming, but slow."],
-  build: ["Pas de site. Votre portfolio vit sur Instagram, c'est ça ?", "No website. Your portfolio lives on Instagram, right?"],
-  manage: ["Rien pour facturer. Vos clients adorent, votre banquier moins.", "Nothing to invoice. Your clients love it, your banker less so."],
+  build: ["Pas de site. Ton portfolio vit sur Instagram, c'est ça ?", "No website. Your portfolio lives on Instagram, right?"],
+  manage: ["Rien pour facturer. Tes clients adorent, ton banquier moins.", "Nothing to invoice. Your clients love it, your banker less so."],
 };
 const TRADE_NAMES: Record<(typeof CORE_TRADES)[number], [string, string]> = {
   create: ["Créer", "Create"], organize: ["Organiser", "Organise"], communicate: ["Échanger", "Talk"], build: ["Sites", "Sites"], manage: ["Gérer", "Manage"],
@@ -253,15 +253,15 @@ export default function StackFindings({ lang, currency = "EUR", converted = fals
           }) : null;
         const chosen = tiles?.find((plan) => plan.key === seatPlan);
         const max = Math.max(1, ...(tiles ?? []).map((x) => x.monthly));
-        const workTime = (monthly: number) => { if (!hourly) return null; if (monthly === 0) return t("0 min de votre travail", "0 min of your work"); const minutes = Math.max(1, Math.round((monthly / hourly) * 60)); return minutes < 60 ? t(`≈ ${minutes} min de votre travail`, `≈ ${minutes} min of your work`) : t(`≈ ${Math.floor(minutes / 60)} h ${String(minutes % 60).padStart(2, "0")} de votre travail`, `≈ ${Math.floor(minutes / 60)} h ${String(minutes % 60).padStart(2, "0")} of your work`); };
+        const workTime = (monthly: number) => { if (!hourly) return null; if (monthly === 0) return t("0 min de ton travail", "0 min of your work"); const minutes = Math.max(1, Math.round((monthly / hourly) * 60)); return minutes < 60 ? t(`≈ ${minutes} min de ton travail`, `≈ ${minutes} min of your work`) : t(`≈ ${Math.floor(minutes / 60)} h ${String(minutes % 60).padStart(2, "0")} de ton travail`, `≈ ${Math.floor(minutes / 60)} h ${String(minutes % 60).padStart(2, "0")} of your work`); };
         const per = t("/mois", "/mo");
         return <Decision dense key={`${top.key}-${flash}`} lang={fr ? "fr" : "en"} kind={top.kind} label={t("Prochaine décision", "Next decision")} flash={!!flash}
-          eyebrow={guide && (top.kind === "price" || top.kind === "freemium") ? t("Étape suivante", "Next step") : t("Votre décision", "Your decision")}
+          eyebrow={guide && (top.kind === "price" || top.kind === "freemium") ? t("Étape suivante", "Next step") : t("Ta décision", "Your decision")}
           step={peak > 1 ? { current: step, total: peak } : undefined}
           media={top.kind !== "pair" ? <Logo tool={top.tools[0]} size={40} />
             : top.tools.length > 1 ? <Meet play={picked === 0 || picked === 1} kept={picked === 1 ? "right" : "left"} badge={t("Doublon", "Duplicate")} left={<Logo tool={top.tools[0]} size={32} />} right={<Logo tool={top.tools[1]} size={32} />} /> : undefined}
-          title={top.kind === "price" && !(top.plans && top.plans.length) ? t(`Combien vous coûte ${top.tools[0].name} par mois\u00a0?`, `How much does ${top.tools[0].name} cost you a month?`) : top.title}
-          detail={guide && (top.kind === "price" || top.kind === "freemium") ? t("Pour un budget juste, dites-nous laquelle vous payez. Gratuite, ça compte aussi.", "For an honest budget, tell us which one you pay. Free counts too.") : top.detail}
+          title={top.kind === "price" && !(top.plans && top.plans.length) ? t(`Combien te coûte ${top.tools[0].name} par mois\u00a0?`, `How much does ${top.tools[0].name} cost you a month?`) : top.title}
+          detail={guide && (top.kind === "price" || top.kind === "freemium") ? t("Pour un budget juste, dis-nous laquelle tu payes. Gratuite, ça compte aussi.", "For an honest budget, tell us which one you pay. Free counts too.") : top.detail}
           links={links}
           preview={showPreview ? {
             label: partial ? t("Budget partiel", "Partial budget") : t("Budget estimé", "Estimated budget"),
@@ -294,7 +294,7 @@ export default function StackFindings({ lang, currency = "EUR", converted = fals
           {chosen && <Seats lang={fr ? "fr" : "en"} plan={chosen.label} seats={seats} total={format(chosen.monthly * seats)}
             onChange={(n) => { setSeats(n); setPreview(total + chosen.monthly * n); }} onConfirm={() => chosen.pick(seats)} onChangePlan={() => { setSeatPlan(null); setPreview(null); }} />}
           {/* A plan question: one row per plan, the price on the right. */}
-          {tiles && !chosen && <Choices radio layout="cards" label={t("Votre formule", "Your plan")}>
+          {tiles && !chosen && <Choices radio layout="cards" label={t("Ta formule", "Your plan")}>
             {tiles.map((plan) => {
               const [, main, qualifier] = /^(.*?)\s*\((.+)\)\s*$/.exec(plan.label) ?? [null, plan.label, null];
               const PlanIcon = plan.monthly === 0 ? Moon : plan.monthly >= max ? Rocket : Zap;
@@ -369,7 +369,7 @@ export default function StackFindings({ lang, currency = "EUR", converted = fals
   useEffect(() => () => trimTimers.current.forEach((timer) => window.clearTimeout(timer)), []);
   const tiles: { id: string; node: (row: string[]) => ReactNode }[] = [];
   const condensed = (id: string, row: string[]) => !!openTile && openTile !== id && row.includes(openTile);
-  // The split left the bento for its own section, « Où va votre budget » (M01, 14/11/2026).
+  // The split left the bento for its own section, « Où va ton budget » (M01, 14/11/2026).
   if (decision && top) tiles.push({ id: "decision", node: (row) => <Tile key="decision" span={12} tone="question" palette="plain"
     label={`${top.kind === "pair" ? t("Ce qui se recoupe", "What overlaps") : t("Ce qui reste à préciser", "What is left to confirm")}${peak > 1 ? ` · ${t(`${step} sur ${peak}`, `${step} of ${peak}`)}` : ""}`}
     condensed={condensed("decision", row)}>{decision}</Tile> });
@@ -380,8 +380,8 @@ export default function StackFindings({ lang, currency = "EUR", converted = fals
     detail={<StackUsagePlay key={`${scope}:${scopeEpoch}`} rows={fit} lang={lang} format={format} dense
       freeOnly={total === 0 && freeTools.length === toolCount} history={top ? history : undefined} onReviewTools={onReviewTools} />}
     {...toggle("usage", row)}>
-    {next && <Question media={<Logo tool={next.tool} size={40} />}>{t(`${next.tool.name}, vous vous en servez vraiment ?`, `${next.tool.name}, do you really use it?`)}</Question>}
-    {next && <Answers label={t("Votre réponse", "Your answer")}>
+    {next && <Question media={<Logo tool={next.tool} size={40} />}>{t(`${next.tool.name}, tu t'en sers vraiment ?`, `${next.tool.name}, do you really use it?`)}</Question>}
+    {next && <Answers label={t("Ta réponse", "Your answer")}>
       {([[5, "Tous les jours", "Every day"], [3, "Parfois", "Sometimes"], [1, "Prend la poussière", "Gathers dust"]] as const).map(([level, a, b]) => <Answer key={level} name={t(a, b)} tone={level === 1 ? "cut" : "ink"} onClick={() => next.setUsage(level)} />)}
     </Answers>}
   </Tile> });
@@ -431,7 +431,7 @@ export default function StackFindings({ lang, currency = "EUR", converted = fals
               ? `${t(`${pairs[0].tools[0].name} et ${pairs[0].tools[1]?.name ?? ""}`, `${pairs[0].tools[0].name} and ${pairs[0].tools[1]?.name ?? ""}`)}${pairs.length > 1 ? t(`, et ${pairs.length - 1} autre${pairs.length > 2 ? "s" : ""}`, `, and ${pairs.length - 1} more`) : ""}`
               : t("Chacun son rôle", "Each to its role")} renderLink={go('[data-card="decision"]')} />
           <FigureCard palette="mint" icon={<PiggyBank />} tone={saved > 0 ? "gain" : "ink"} figure={saved > 0 ? `−${format(Math.round(saved))}` : format(0)} unit={t("/mois", "/mo")} name={t("Économisé", "Saved")}
-            detail={saved > 0 ? t("par vos décisions", "by your decisions") : t("La tirelire attend son premier choix", "The piggy bank awaits your first call")} renderLink={go('[data-card="decision"]')} />
+            detail={saved > 0 ? t("par tes décisions", "by your decisions") : t("La tirelire attend son premier choix", "The piggy bank awaits your first call")} renderLink={go('[data-card="decision"]')} />
         </FigureCards>
 </div>;
       })()}
@@ -462,14 +462,14 @@ export default function StackFindings({ lang, currency = "EUR", converted = fals
         [t("En vrac", "All over the place"), t("Un peu le tiroir à câbles. On range ensemble, en trois étapes.", "A bit like the cable drawer. Let's tidy up, in three steps.")],
         [t("Ça prend forme", "Taking shape"), t("Encore deux étapes et c'est rangé.", "Two more steps and it's tidy.")],
         [t("Presque au top", "Nearly there"), t("Une dernière étape.", "One last step.")],
-        [t("Stack au top", "Stack on point"), t("Rangée, chiffrée, complète. Allez prendre un café.", "Tidy, priced, complete. Go grab a coffee.")],
+        [t("Stack au top", "Stack on point"), t("Rangée, chiffrée, complète. Va prendre un café.", "Tidy, priced, complete. Go grab a coffee.")],
       ][done];
       return <Bento compact label={t("Ma stack en bref", "My stack at a glance")}>
         <BentoRow>
-          <Tile span={7} label={t("Vos métiers", "Your trades")} palette="bone"
+          <Tile span={7} label={t("Tes métiers", "Your trades")} palette="bone"
             statement={<><Key>{coveredCount}</Key>{t(` sur ${CORE_TRADES.length}`, ` of ${CORE_TRADES.length}`)}</>}
             status={{ text: (() => { const missing = CORE_TRADES.find((id) => !covered.includes(id)); return missing ? t(...TRADE_JOKES[missing]) : t("Tout le métier est couvert. Rien ne dépasse.", "The whole job is covered. Nothing sticks out."); })(), done: coveredCount === CORE_TRADES.length }}
-            footer={<div style={{ display: "grid", gap: "var(--tt-space-8)" }}><TradeMap label={t("Vos métiers", "Your trades")} addLabel={(name) => t(`Ajouter un outil pour ${name}`, `Add a tool for ${name}`)} onAdd={() => onAddTool()}
+            footer={<div style={{ display: "grid", gap: "var(--tt-space-8)" }}><TradeMap label={t("Tes métiers", "Your trades")} addLabel={(name) => t(`Ajouter un outil pour ${name}`, `Add a tool for ${name}`)} onAdd={() => onAddTool()}
               trades={CORE_TRADES.map((id) => ({ id, name: t(...TRADE_NAMES[id]), icon: TRADE_ICONS[id], tools: territories.find((territory) => territory.id === id)?.tools ?? [], color: ["var(--tt-slab-teal)", "var(--tt-slab-blue)", "var(--tt-slab-aqua)"][CORE_TRADES.indexOf(id) % 3] }))} />
               {coveredCount < CORE_TRADES.length && <span><TextButton arrow onClick={onAddTool}>{t(`Compléter ma stack · ${CORE_TRADES.length - coveredCount} métier${CORE_TRADES.length - coveredCount > 1 ? "s" : ""} à couvrir`, `Complete my stack · ${CORE_TRADES.length - coveredCount} trade${CORE_TRADES.length - coveredCount > 1 ? "s" : ""} to cover`)}</TextButton></span>}
             </div>} />
@@ -493,7 +493,7 @@ export default function StackFindings({ lang, currency = "EUR", converted = fals
                 ? <><Key tone="overlap">{format(Math.round(saveable))}</Key>{t(" par mois à trancher", " a month to settle")}</>
                 : <><Key>{topShare}{"\u00a0"}%</Key>{t(` pour ${top.tool.name}`, ` for ${top.tool.name}`)}</>}
               status={{ text: saveable > 0
-                ? t("C'est ce que coûte le moins cher de chaque doublon. À vous de choisir lequel garder.", "That's what the cheaper tool of each overlap costs. You choose which one to keep.")
+                ? t("C'est ce que coûte le moins cher de chaque doublon. À toi de choisir lequel garder.", "That's what the cheaper tool of each overlap costs. You choose which one to keep.")
                 : topShare >= 50 ? t("Il a le sens des priorités. Ou de l'addition.", "It knows its priorities. Or the bill.") : t("L'argent est bien réparti. Rien ne fait de l'ombre au reste.", "The money is well spread. Nothing overshadows the rest.") }}
               footer={<SpendBar label={t("Répartition par outil", "Split by tool")} format={format}
                 items={spend.map((row) => ({ id: row.tool.id, tool: row.tool, amount: row.amount, area: areaOf(row.tool.id), overlapWith: overlapOf(row.tool.id) }))}
@@ -505,7 +505,7 @@ export default function StackFindings({ lang, currency = "EUR", converted = fals
         })()}
         {onRenewal && <StackUpcoming lang={fr ? "fr" : "en"} entries={renewals} spend={spend} format={format} onOpen={onRenewal} />}
         {(() => {
-          // « Votre assistant IA »: a question tile until answered (it leaves once answered, 09/11), then the hub's
+          // « Ton assistant IA »: a question tile until answered (it leaves once answered, 09/11), then the hub's
           // verdict for this stack, word for word (agentReport); the hub lists every tool to plug in (step 8: the report lives here).
           const stackTools = [...spend.map((row) => row.tool), ...freeTools, ...pending].filter((tool, index, list) => list.findIndex((x) => x.id === tool.id) === index);
           const slugs = stackTools.map((tool) => toolKey(tool));
@@ -520,8 +520,8 @@ export default function StackFindings({ lang, currency = "EUR", converted = fals
           if (!checked) return null;
           const nameOf = (slug: string) => stackTools.find((tool) => toolKey(tool) === slug)?.name ?? slug;
           return <BentoRow>
-            <Tile span={12} card="assistant" tone={asking ? "question" : "tile"} palette="pink-soft" label={t("Votre assistant IA", "Your AI assistant")}
-              control={asking ? undefined : <ChoiceMenu label={t("Votre assistant", "Your assistant")} closeLabel={t("Fermer", "Close")} value={assistant}
+            <Tile span={12} card="assistant" tone={asking ? "question" : "tile"} palette="pink-soft" label={t("Ton assistant IA", "Your AI assistant")}
+              control={asking ? undefined : <ChoiceMenu label={t("Ton assistant", "Your assistant")} closeLabel={t("Fermer", "Close")} value={assistant}
                 onChange={(value) => { trackEvent("stack_assistant_answer", { assistant: value, source: "tile" }); setAssistant(value); }}
                 options={HUB_ASSISTANTS.map((value) => ({ value, label: value === "other" ? t("Autre", "Other") : HUB_ASSISTANT_NAMES[value], icon: <ClientMark client={value === "other" ? "any" : value} size={20} /> }))} />}
               statement={asking ? undefined : <><Key tone={plugged ? "brand" : undefined}>{plugged}</Key>{t(` sur ${rows.length}`, ` of ${rows.length}`)}</>}
@@ -534,8 +534,8 @@ export default function StackFindings({ lang, currency = "EUR", converted = fals
                 {agentsHref && <span><Link to={agentsHref} className={linkClass()} onClick={() => trackEvent("stack_assistant_detail", { assistant })}>{t("Tous les outils à brancher", "Every tool to plug in")}<LinkArrow shown /></Link></span>}
               </div>}>
               {/* Only the question has a body: a finding without it leaves no empty row under its label (step 8d). */}
-              {asking ? <><Question>{t("Quel assistant utilisez-vous ?", "Which assistant do you use?")}</Question>
-              <Answers label={t("Votre assistant", "Your assistant")}>
+              {asking ? <><Question>{t("Quel assistant utilises-tu ?", "Which assistant do you use?")}</Question>
+              <Answers label={t("Ton assistant", "Your assistant")}>
                 {HUB_ASSISTANTS.map((value) => <Answer key={value} name={value === "other" ? t("Autre", "Other") : HUB_ASSISTANT_NAMES[value]}
                   onClick={() => { trackEvent("stack_assistant_answer", { assistant: value }); setAssistant(value); }} />)}
               </Answers></> : undefined}

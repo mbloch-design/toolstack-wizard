@@ -905,16 +905,16 @@
     "language": "fr",
     "slug": "github-copilot-vs-cursor",
     "url": "https://tooltrim.com/fr/comparatif/github-copilot-vs-cursor",
-    "title": "GitHub Copilot vs Cursor : comparatif 2026 | ToolTrim",
-    "summary": "GitHub Copilot vs Cursor. Garder ton éditeur ou changer d’environnement pour coder avec l’IA : évalue le gain sur ton dépôt. Prix vérifiés et verdict ToolTrim."
+    "title": "GitHub Copilot vs Grok Build (ex-Cursor) : comparatif 2026",
+    "summary": "GitHub Copilot vs Grok Build (ex-Cursor). Garder ton éditeur ou changer d’environnement pour coder avec l’IA : évalue le gain sur ton dépôt."
   },
   {
     "type": "comparison",
     "language": "en",
     "slug": "github-copilot-vs-cursor",
     "url": "https://tooltrim.com/en/comparatif/github-copilot-vs-cursor",
-    "title": "GitHub Copilot vs Cursor: comparison 2026 | ToolTrim",
-    "summary": "GitHub Copilot vs Cursor. Keep your editor or change environments to code with AI: assess the benefit on your repository. Verified prices and ToolTrim verdict."
+    "title": "GitHub Copilot vs Grok Build (ex-Cursor): comparison 2026",
+    "summary": "GitHub Copilot vs Grok Build (ex-Cursor). Keep your editor or change environments to code with AI: assess the benefit on your repository."
   },
   {
     "type": "comparison",

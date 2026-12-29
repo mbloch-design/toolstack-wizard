@@ -7,7 +7,7 @@ afterEach(() => vi.useRealTimers());
 it("shows no amounts or invented tools, and acknowledges a slow response without fake progress", () => {
  vi.useFakeTimers();const view=render(<StackArrival />);
  expect(screen.getByRole('heading')).toHaveTextContent('Ma stack');
- expect(screen.getByRole('status')).toHaveTextContent('On retrouve vos outils');
+ expect(screen.getByRole('status')).toHaveTextContent('On retrouve tes outils');
  expect(view.container.querySelector('[role=progressbar]')).toBeNull();
  expect(view.container.textContent).not.toMatch(/0 ?€|0 outil/);
  act(()=>vi.advanceTimersByTime(8000));

@@ -6,7 +6,7 @@ import { Notice, NoticeText, StatusLine } from "@/ds/Notice/Notice";
 import { useLang } from "@/hooks/useLang";
 import { ArrowRight, Clock } from "@/lib/icons";
 import { trackEvent } from "@/lib/analytics";
-import { FAST_TRACK_DAYS, FAST_TRACK_PRICE, FAST_TRACK_PRODUCT_ID, formatDay, isDay } from "@/lib/fastTrack";
+import { FAST_TRACK_DAYS, FAST_TRACK_LANG_KEY, FAST_TRACK_PRICE, FAST_TRACK_PRODUCT_ID, formatDay, isDay } from "@/lib/fastTrack";
 import { fastTrackCheckoutUrl, fastTrackOpen } from "@/lib/fastTrackSite";
 
 const usePrice = () => { const { t } = useLang(); return t(`${FAST_TRACK_PRICE} $`, `$${FAST_TRACK_PRICE}`); };
@@ -21,15 +21,19 @@ export function FastTrackHint() {
 
 /** After a free request is recorded. Ignoring it changes nothing. */
 export function FastTrackOffer({ submissionId, toolUrl }: { submissionId: string; toolUrl: string }) {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const price = usePrice();
   if (!fastTrackOpen || !submissionId) return null;
+  const leave = () => {
+    try { window.localStorage.setItem(FAST_TRACK_LANG_KEY, lang); } catch { /* The browser's language is used on return. */ }
+    trackEvent("submit_fast_track_checkout", { price: FAST_TRACK_PRICE, currency: "USD" });
+  };
   const href = fastTrackCheckoutUrl(submissionId, toolUrl);
   const creem = FAST_TRACK_PRODUCT_ID ? { "data-creem-checkout": "", "data-creem-url": href } : {};
   return (
     <Notice name="fast-track" icon={<Clock />} label={t("Coupe-file", "Fast track")}
       title={t(`Une réponse en ${FAST_TRACK_DAYS} jours ouvrés ?`, `An answer within ${FAST_TRACK_DAYS} business days?`)}
-      actions={<a {...buttonAttrs("raised")} {...creem} href={href} onClick={() => trackEvent("submit_fast_track_checkout", { price: FAST_TRACK_PRICE, currency: "USD" })}>{t(`Passer devant · ${price}`, `Skip the line · ${price}`)}</a>}>
+      actions={<a {...buttonAttrs("raised")} {...creem} href={href} onClick={leave}>{t(`Passer devant · ${price}`, `Skip the line · ${price}`)}</a>}>
       <NoticeText>{t(
         "Le coupe-file fait passer votre demande devant les autres. Remboursé si nous ne retenons pas votre outil. Le badge, le lien nofollow et notre décision ne changent pas.",
         "The fast track moves your request ahead of the others. Refunded if we do not select your tool. The badge, the nofollow link and our decision stay the same.",

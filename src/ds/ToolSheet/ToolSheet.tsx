@@ -94,6 +94,8 @@ export function ToolRows({ children }: { children: ReactNode }) {
 }
 
 /** The actions of a tool I use: open it, read its profile, or let it go. */
-export function SheetFoot({ actions, remove }: { actions: ReactNode; remove: ReactNode }) {
-  return <footer className={styles.foot}><div className={styles.footActions}>{actions}</div>{remove}</footer>;
+export function SheetFoot({ actions, remove, note }: { actions: ReactNode; remove: ReactNode;
+  /** What the buttons have to declare (a link that earns a commission), right under them. */
+  note?: ReactNode }) {
+  return <footer className={styles.foot}><div className={styles.footActions}>{actions}</div>{note && <p className={styles.footNote}>{note}</p>}{remove}</footer>;
 }

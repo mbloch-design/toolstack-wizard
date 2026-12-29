@@ -77,20 +77,20 @@ export default function AccountRecoveryPage() {
           </p>
         ) : !account.authInitialized ? (
           <p role="status">
-            {t("Vérification de votre lien…", "Checking your recovery link…")}
+            {t("Vérification de ton lien…", "Checking your recovery link…")}
           </p>
         ) : done ? (
           <>
             <p className="ac-notice" role="status">
               {t(
-                "Votre mot de passe a été modifié.",
+                "Ton mot de passe a été modifié.",
                 "Your password has been changed.",
               )}
             </p>
             {warning && (
               <p className="ac-error" role="alert">
                 {t(
-                  "La fermeture des autres sessions n’a pas été confirmée. Le nouveau mot de passe est enregistré ; contactez ToolTrim si vous devez sécuriser ces autres sessions.",
+                  "La fermeture des autres sessions n’a pas été confirmée. Le nouveau mot de passe est enregistré ; contacte ToolTrim si tu dois sécuriser ces autres sessions.",
                   "Closing other sessions was not confirmed. Your new password is saved; contact ToolTrim if you need to secure those other sessions.",
                 )}
               </p>
@@ -168,7 +168,7 @@ export default function AccountRecoveryPage() {
           <>
             <p role="status">
               {t(
-                "Votre mot de passe a été modifié.",
+                "Ton mot de passe a été modifié.",
                 "Your password has been changed.",
               )}
             </p>
@@ -180,7 +180,7 @@ export default function AccountRecoveryPage() {
           <>
             <p className="ac-error">
               {t(
-                "Ce lien est invalide ou expiré. Demandez un nouveau lien.",
+                "Ce lien est invalide ou expiré. Demande un nouveau lien.",
                 "This link is invalid or expired. Request a new link.",
               )}
             </p>

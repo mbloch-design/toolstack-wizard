@@ -19,7 +19,7 @@ export function buildAlertMail({ to, lang, token, items, name }: { to: string; l
     const tool = name(item.slug), url = `${SITE}/${lang}/ma-stack?outil=${encodeURIComponent(item.slug)}&rappel=email`;
     if (item.kind === "renewal") {
       const when = item.days === 0 ? t("aujourd'hui", "today") : item.days === 1 ? t("demain", "tomorrow") : t(`le ${day(item.date)}`, `on ${day(item.date)}`);
-      return { url, title: item.repeat === "yearly" ? t(`${tool} se renouvelle ${when}`, `${tool} renews ${when}`) : t(`${tool} : votre offre se termine ${when}`, `${tool}: your offer ends ${when}`),
+      return { url, title: item.repeat === "yearly" ? t(`${tool} se renouvelle ${when}`, `${tool} renews ${when}`) : t(`${tool} : ton offre se termine ${when}`, `${tool}: your offer ends ${when}`),
         detail: t("Garder ou arrêter ? C'est le bon moment pour décider.", "Keep or stop? Now is the right time to decide.") };
     }
     const { change } = item, per = change.period === "monthly" ? t("/mois", "/mo") : t("/an", "/yr");
@@ -29,7 +29,7 @@ export function buildAlertMail({ to, lang, token, items, name }: { to: string; l
   });
   const subject = (items.length === 1 ? rows[0].title : t(`${rows[0].title}, et ${items.length - 1} autre${items.length > 2 ? "s" : ""} à regarder`, `${rows[0].title}, and ${items.length - 1} more to check`)).replace(/[\r\n]+/g, " ");
   const stop = `${SITE}/api/stack-alerts?stop=${token}&lang=${lang}`;
-  const why = t("Vous recevez ce message car vous avez demandé les alertes de Ma stack.", "You are receiving this because you asked for My stack alerts.");
+  const why = t("Tu reçois ce message car tu as demandé les alertes de Ma stack.", "You are receiving this because you asked for My stack alerts.");
   const cta = t("Ouvrir Ma stack", "Open My stack");
   const html = `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${escapeHtml(subject)}</title></head>
 <body style="margin:0;padding:0;background:#F6F5F4;color:#0F0F0F;font-family:'Uncut Sans',Arial,Helvetica,sans-serif;">
@@ -51,8 +51,8 @@ ${rows.map((row) => `<div style="padding:20px 0;border-bottom:1px solid #E6E6E6;
 export function stopPage(lang: "fr" | "en", state: "ask" | "done"): string {
   const t = (fr: string, en: string) => (lang === "fr" ? fr : en);
   const title = state === "ask" ? t("Arrêter les alertes ?", "Stop the alerts?") : t("C'est arrêté", "Alerts stopped");
-  const body = state === "ask" ? t("Votre compte et votre stack restent en place.", "Your account and your stack stay in place.")
-    : t("Vous ne recevrez plus d'alerte de Ma stack. Vous pouvez les remettre à tout moment depuis Ma stack.", "You will get no more My stack alerts. You can turn them back on any time from My stack.");
+  const body = state === "ask" ? t("Ton compte et ta stack restent en place.", "Your account and your stack stay in place.")
+    : t("Tu ne recevras plus d'alerte de Ma stack. Tu peux les remettre à tout moment depuis Ma stack.", "You will get no more My stack alerts. You can turn them back on any time from My stack.");
   const button = "display:inline-block;padding:13px 20px;background:#0F0F0F;border:0;border-radius:7px;color:#FFFFFF;font:700 15px Arial,Helvetica,sans-serif;text-decoration:none;cursor:pointer;";
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>${title} · ToolTrim</title></head>
 <body style="margin:0;background:#F6F5F4;color:#0F0F0F;font-family:'Uncut Sans',Arial,Helvetica,sans-serif;"><main style="max-width:440px;margin:15vh auto 0;padding:32px;background:#FFFFFF;border:1px solid #E6E6E6;border-radius:12px;">

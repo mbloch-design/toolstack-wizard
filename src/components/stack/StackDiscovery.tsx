@@ -45,7 +45,7 @@ export default function StackDiscovery({ candidates, lang, prefix, sourceIds, se
   };
   // The section and its cards are design system components (src/ds); the page only passes its router links and screenshots.
   return <Section labelledBy="ms-recos-title" name="discovery">
-    <SectionHead title={t('Et pour la suite ?', 'And next?')} titleId="ms-recos-title" note={note ?? t('D’autres approches autour de vos outils. La prochaine bonne pioche est peut-être ici.', 'Fresh approaches around your tools. Your next good find could be here.')}
+    <SectionHead title={t('Et pour la suite ?', 'And next?')} titleId="ms-recos-title" note={note ?? t('D’autres approches autour de tes outils. La prochaine bonne pioche est peut-être ici.', 'Fresh approaches around your tools. Your next good find could be here.')}
       action={<Link className={linkClass()} to={getExplorerHref(prefix, { type: 'stack' })} state={{ explorerCanGoBack: true, explorerReturnTo: `${prefix}/ma-stack`, ...(explorerSources?.length ? { explorerStackSources: explorerSources } : {}) }} onClick={() => trackEvent('stack_explorer_click', { source: 'recos' })}>{t('Explorer les pistes', 'Explore more ideas')}<LinkArrow /></Link>} />
     {round.cards.length > 0 ? <MediaCards listRef={list} label={t("Idées à découvrir", "Ideas to discover")}>{round.cards.map(candidate => {
       const { tool } = candidate;
@@ -56,7 +56,7 @@ export default function StackDiscovery({ candidates, lang, prefix, sourceIds, se
         reason={(lang === 'fr' ? candidate.reasonFr : candidate.reasonEn) || undefined}
         renderLink={(className, content) => <Link className={className} data-media-link="" to={`${prefix}/tool/${tool.slug ?? tool.id}`} aria-label={t(`Voir la fiche de ${tool.name}`, `View ${tool.name}`)} onClick={() => trackEvent('stack_reco_click', { tool: tool.slug || tool.id })}>{content}</Link>}
         add={{ state: pending ? 'pending' : added ? 'added' : 'idle', disabled: !!pendingSlug, onAdd: (origin) => onAdd(tool, origin) }} />;
-    })}</MediaCards> : <p className={atoms.text}>{t('La curiosité ne s’arrête pas aux liens du catalogue. Ouvrez l’Explorer pour choisir votre piste.', 'Curiosity goes beyond catalogue connections. Open the Explorer to choose your direction.')}</p>}
+    })}</MediaCards> : <p className={atoms.text}>{t('La curiosité ne s’arrête pas aux liens du catalogue. Ouvre l’Explorer pour choisir ta piste.', 'Curiosity goes beyond catalogue connections. Open the Explorer to choose your direction.')}</p>}
     {/* The site's convention (src/pages/ToolsPage.tsx): the way to everything sits in the section head, « Afficher plus »
         ends the list and loads the next ones in place, after the others. */}
     {more && <SectionFoot><Button variant="raised" icon={<ChevronDown aria-hidden />} onClick={loadMore}>{t('Afficher plus', 'Show more')}</Button></SectionFoot>}

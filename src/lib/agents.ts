@@ -182,14 +182,15 @@ export const forEveryone = (skill: Pick<SkillSheet, "install"> & { audience?: "e
 
 /**
  * A skill card's foot (step 5, 17/11): where it goes, the decision a reader makes. « Sans installation » when it ships
- * with the server; otherwise the coding tools the vendor documents (« Dans Claude Code, Codex, Cursor »), four named
+ * with the server; otherwise the coding tools the vendor documents (« Dans Claude Code, Codex, Grok Build »), four named
  * at most. Never « Skill » or the vendor, already on the card.
  */
 export function skillFoot(skill: { everyone?: boolean; installless?: boolean; install?: InstallRow[]; agents: string[] }, lang: Lang): CardFact[] {
   const en = lang === "en";
   const everyone = skill.everyone ?? (skill.install ? forEveryone({ install: skill.install }) : false);
   if (everyone) return [{ kind: "ready", text: skill.installless === false ? (en ? "No code needed" : "Sans coder") : (en ? "No install" : "Sans installation") }];
-  const tools = skill.agents.filter((a) => a !== "any").map((a) => clientName(a, lang));
+  // One line on a card: a former name in brackets (« Grok Build (ex-Cursor) ») stays for the sheet.
+  const tools = skill.agents.filter((a) => a !== "any").map((a) => clientName(a, lang).replace(/ \(ex-.+\)$/, ""));
   // Four or fewer are all named; past that, three and how many more (« et 3 autres »).
   const more = tools.length - 3;
   const named = tools.length > 4 ? `${tools.slice(0, 3).join(", ")}${en ? ` and ${more} more` : ` et ${more} autres`}` : tools.join(", ");
@@ -230,7 +231,7 @@ export const say = (lang: Lang, pair: Pair | readonly [string, string]) =>
 
 /** Names of the clients the vendors name; anything else is shown as written. */
 const CLIENT_NAMES: Record<string, string> = {
-  claude: "Claude", chatgpt: "ChatGPT", gemini: "Gemini", copilot: "Copilot", "claude-code": "Claude Code", cursor: "Cursor",
+  claude: "Claude", chatgpt: "ChatGPT", gemini: "Gemini", copilot: "Copilot", "claude-code": "Claude Code", cursor: "Grok Build (ex-Cursor)",
   "vs-code": "VS Code", codex: "Codex", replit: "Replit", linear: "Linear", warp: "Warp", devin: "Devin", antigravity: "Antigravity",
   lovable: "Lovable", perplexity: "Perplexity", grok: "Grok", notion: "Notion", zapier: "Zapier", slack: "Slack", clickup: "ClickUp",
 };

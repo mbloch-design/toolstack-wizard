@@ -1,3 +1,5 @@
+import { currentToolSlug } from "./mergedTools.js";
+
 export const STACK_STATE_VERSION = 3 as const;
 export const STACK_STATE_STORAGE_KEY = "tooltrim-ma-stack-mvp-v3";
 export const STACK_STATE_BACKUP_STORAGE_KEY = `${STACK_STATE_STORAGE_KEY}-backup`;
@@ -146,14 +148,23 @@ export function normalizeToolCartState(value: unknown): ToolCartState {
   const record = asRecord(value);
   if (!record) return createDefaultToolCartState();
 
-  const legacySlugs = uniqueStrings(record.pinnedToolSlugs);
+  const legacySlugs = uniqueStrings(uniqueStrings(record.pinnedToolSlugs).map(currentToolSlug));
   const rawEntries = Array.isArray(record.toolEntries)
     ? record.toolEntries.map(normalizeEntry).filter((entry): entry is StackToolEntry => !!entry)
     : [];
   const entryBySlug = new Map<string, StackToolEntry>();
 
-  rawEntries.forEach((entry) => {
+  rawEntries.filter((entry) => currentToolSlug(entry.toolSlug) === entry.toolSlug).forEach((entry) => {
     if (!entryBySlug.has(entry.toolSlug)) entryBySlug.set(entry.toolSlug, entry);
+  });
+  // Entries saved on a sheet merged since then. When both were saved, the kept
+  // sheet wins, but a tool the person uses never falls back to a wish.
+  rawEntries.forEach((entry) => {
+    const toolSlug = currentToolSlug(entry.toolSlug);
+    if (toolSlug === entry.toolSlug) return;
+    const kept = entryBySlug.get(toolSlug);
+    if (!kept) entryBySlug.set(toolSlug, { ...entry, toolSlug });
+    else if (entry.intent === "stack" && kept.intent === "wishlist") entryBySlug.set(toolSlug, { ...kept, intent: "stack" });
   });
   legacySlugs.forEach((toolSlug) => {
     if (!entryBySlug.has(toolSlug)) {

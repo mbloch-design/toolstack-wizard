@@ -4,6 +4,7 @@ import { AccountApiError, accountRpcError, getAccountServiceClient, requireAccou
 import { readAccountBody } from "./_account-body.js";
 import { reviewsHandler } from "./_reviews.js";
 import { stackAlertsHandler } from "./_stack-alerts.js";
+import { assistantsHandler } from "./_assistants.js";
 import { creemWebhookHandler, fastTrackAdminHandler } from "./_fast-track.js";
 import { AccountProfileValidationError, normalizeDisplayName, parseAccountProfile } from "../src/lib/accountProfile.js";
 
@@ -12,6 +13,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
   // /api/reviews (avis des membres) shares this function: Vercel Hobby allows 12 and the repository has 12.
   if (req.query?.resource === "reviews") return reviewsHandler(req, res);
   if (req.query?.resource === "stack-alerts") return stackAlertsHandler(req, res);
+  if (req.query?.resource === "assistants") return assistantsHandler(req, res);
   if (req.query?.resource === "fast-track") return fastTrackAdminHandler(req, res);
   // Here and not in verify-payment: the signature needs the untouched body (bodyParser: false).
   if (req.query?.resource === "creem-webhook") return creemWebhookHandler(req, res);

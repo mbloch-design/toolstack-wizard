@@ -14,8 +14,8 @@ export default function Starter({ lang, tool, onAddTool, localLogosOnly = false 
         <span className={styles.seat}>{plus}</span>
         <span className={styles.seat}>{plus}</span>
       </span>
-      <h2 className={styles.titleM}>{t("Votre stack prend forme.", "Your stack is taking shape.")}</h2>
-      <p className={styles.text}>{t("Un outil, c’est un début. Ajoutez les autres : dès deux, on repère ce qui se recoupe et ce que ça coûte.", "One tool is a start. Add the others: from two on, we spot what overlaps and what it costs.")}</p>
+      <h2 className={styles.titleM}>{t("Ta stack prend forme.", "Your stack is taking shape.")}</h2>
+      <p className={styles.text}>{t("Un outil, c’est un début. Ajoute les autres : dès deux, on repère ce qui se recoupe et ce que ça coûte.", "One tool is a start. Add the others: from two on, we spot what overlaps and what it costs.")}</p>
       <Button variant="primary" icon={plus} onClick={onAddTool}>{t("Ajouter un autre outil", "Add another tool")}</Button>
     </article>
   );

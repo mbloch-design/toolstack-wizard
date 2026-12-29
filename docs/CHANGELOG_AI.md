@@ -1,3 +1,33 @@
+## 2026-12-29 · Accueil · Emplacement « Sponsorisé », invisible sans client (branche `claude/project-thread-pb6o88`, local)
+
+- La page Soumettre vend une mise en avant sur l'accueil (« à partir de 99 $ », par le formulaire Contact, sans paiement en ligne), mais l'accueil n'avait pas d'emplacement. Il vient de `catalogPlacements.ts`, comme Outils et les catégories : `{ placement: "home", slug, sponsored: true, until }`, trois au plus.
+- Sans entrée payée, rien ne s'affiche, ni titre ni espace. Avec une entrée : titre « Sponsorisé », étiquette sur chaque outil, et la phrase qui dit que la note n'en dépend pas. Une entrée sans `sponsored` ou terminée est ignorée.
+- `catalogPlacements` sort du paquet partagé du catalogue, pour ne pas le charger sur l'accueil.
+
+## 2026-12-29 · Confiance · Liens à commission annoncés partout où ils apparaissent (branche `claude/project-thread-pb6o88`, local)
+
+- La fiche outil était seule à le dire. La même phrase (`mentionCommission`) est maintenant sous « Ouvrir … » dans Ma stack, sous les boutons des comparatifs, en tête des guides concernés et à côté de chacun de leurs liens. FR et EN, seulement quand un lien rapporte vraiment.
+- Moteurs : les liens d'un guide passés par un sous-domaine de campagne ou un réseau (`try.gamma.app/…`, `tidd.ly`) sortaient en `nofollow` ; ils sortent en `sponsored`, avec la même détection que la mention.
+- Affirmations inexactes retirées : « sans affiliation » et « outils testés » (description de secours des guides), « 100 % indépendant, sans accord commercial » (page Méthode).
+
+## 2026-12-29 · Agents · Le compte et Ma stack au centre de la connexion (branche `claude/assistant-compte`, fermé par défaut)
+
+- Michael : se connecter permet d'agir sur sa stack, et ToolTrim est là pour gagner de l'argent et apprendre. La fenêtre met « avec Ma stack » en avant dès que l'option est ouverte ; le catalogue sans compte devient un lien discret. Option éteinte : fenêtre inchangée. Publier des avis demande Ma stack et n'est jamais coché d'avance.
+- Mesures avec consentement, jusqu'à la stack connectée. Essai réel préparé sur un projet Supabase de test : `scripts/assistant-essai.mjs`. Étude des changements proposés par l'assistant, sans rien construire. Tout est dans `docs/ASSISTANT_STACK.md`.
+- Le script a tourné contre un faux Supabase local. Restent le vrai projet de test, Storybook et la construction complète.
+
+## 2026-12-29 · Accueil · Titre et textes d'entrée au « tu » (branche `claude/project-thread-pb6o88`, local)
+
+- Décision de Michael : « Oui, tout au tu » pour l'accueil. Titre, sous-titre et textes des visiteurs de retour ou connectés. L'anglais et les boutons ne changent pas.
+- Le titre et la description Google (`HomePageV2`, `vite.config.ts`) restent au « vous » : le référencement est chez Codex. Les phrases qui décrivent les outils viennent du catalogue et ne changent pas.
+
+## 2026-12-29 · Ma stack et comptes · Passage au « tu » (branche `claude/project-thread-pb6o88`, local)
+
+- La charte (`docs/tooltrim-strategy/08-editorial-guidelines.md`) demande « tu ». Ma stack, échéances, e-mail d'alerte et sa page d'arrêt, écrans de compte, accord donné à un assistant et titre des pistes tirées de Ma stack la suivent. L'anglais ne change pas.
+- Restent au « vous » : textes légaux, consentement, formulaires Soumettre et Contact, accueil, autres pages du site, et les modèles d'e-mails Supabase (`supabase/templates/account`), à changer avec le tableau de bord. « Vous êtes combien à l'utiliser ? » est un vrai pluriel.
+- Un seul commit de textes, sans changement de logique : `git revert` suffit pour revenir en arrière.
+- Vérifié : `typecheck`, `npx vitest run` (1 289), `test:api`, `test:ma-stack` (238), `lint:ds`, e2e comptes et Ma stack. 16 essais anciens (`ma-stack`, `pricing-audit-regressions`, `stack-budget`, `stack-usage`) échouent aussi sans ce commit. Construction complète non relancée.
+
 ## 2026-12-29 · Soumission · Coupe-file à 9 $ pour l'offre gratuite (branche `claude/project-thread-gmdt7o`, local, éteint)
 
 - Décision de Michael : 9 $, réponse en 10 jours ouvrés, remboursé si l'outil est refusé. Le coupe-file vend la vitesse seulement ; la fiche à 29 $ reste la recommandée.
@@ -6,6 +36,15 @@
 - Page fermée après le paiement : Creem prévient aussi le serveur (`/api/creem-webhook`, signature vérifiée, paiement relu). Secret à poser par Michael.
 - Produit créé dans Creem et option allumée dans le code le 29/12/2026 : ouverture à la prochaine mise en ligne. Activation : `docs/EXPLOITATION_SOUMISSIONS.md`.
 - Vérifié : `typecheck`, `lint:ds`, tests API avec un vrai Redis local, tests de la page et du back-office, parcours FR et EN avec Creem simulé. Non lancés : construction complète, Storybook, e2e.
+
+## 2026-12-29 · Agents · Guides de connexion complétés (branche `claude/guide-assistant`)
+
+- Après lecture du texte de Toolfolio : l'assistant fait lui-même ce qu'il peut après l'accord, vérifie avec `claude mcp get`, active ToolTrim dans la conversation Claude, et sait quoi faire selon l'erreur. FR et EN, catalogue et Ma stack.
+
+## 2026-12-29 · Accueil · « Connecter mon assistant » devient un vrai bouton (branche `claude/accueil-assistant`)
+
+- Deuxième bouton clair à côté de « Construire ma stack », avec les logos de Claude et ChatGPT en une seule couleur. « Explorer les outils » est retiré à la demande de Michael : les outils restent dans le menu et plus bas sur la page. Sous 1 400 px, les deux boutons passent l'un sous l'autre, à la même largeur.
+- Logos limités aux assistants couverts par le guide : `src/data/assistantGlyphs.ts`.
 
 ## 2026-12-29 · Ma stack · Une raison de revenir : échéances, puis alerte par e-mail (branche `claude/project-thread-pb6o88`, local)
 
@@ -18,6 +57,12 @@
 - Données structurées des comparatifs : l'auteur est ToolTrim, sans nom de personne (Michael : « Non, rester anonyme »).
 - Aucun e-mail réel envoyé, aucune migration appliquée, aucun compte créé.
 - Vérifié : `typecheck`, `npx vitest run` (1 268), `test:api`, `test:ma-stack` (236), `test:accounts:db`, `test:alerts:db`, `lint:ds`, e2e Ma stack et barre latérale (16), e2e comptes (53 : « late A response… » échouait déjà sur `7bb25219`, car il cliquait un écran d'accueil qui disparaît aussitôt après la déconnexion ; test corrigé, aucun défaut du site). Non lancé : `test:ds`.
+
+## 2026-12-29 · Agents · Un assistant peut publier des avis (branche `claude/avis-assistant`, fermé par défaut)
+
+- Choix de Michael : l'avis part sans relecture, avec la mention « Écrit par un assistant ». Droit à part de la lecture de Ma stack, décoché au départ, retirable dans les paramètres du compte.
+- Un avis par fiche et par personne, 3 par jour, 20 par mois, ajout seulement. Comptés à part de la note des membres. Détails et limites : `docs/ASSISTANT_STACK.md`.
+- Vérifié en local : base éphémère, tests API et page d'accord. Rien d'appliqué dans le Supabase en ligne ; restent Storybook, le navigateur et un vrai serveur OAuth.
 
 ## 2026-12-29 · Agents · « Connecter mon assistant » (branche `claude/copier-ma-stack`)
 
@@ -49,6 +94,20 @@
 - 6 fiches MCP : ElevenLabs, HeyGen, Kit, beehiiv, Granola, Squarespace. Documentations officielles lues le 28/12/2026, aucun essai. ElevenLabs, HeyGen et Squarespace ne citent pas d'offre minimale (`plan: unknown`).
 - Kit : sa page pour développeurs dit que l'assistant n'envoie jamais, son aide parle d'un envoi confirmé dans Kit. La fiche retient le point commun : rien ne part sans un clic dans Kit.
 - Reste à faire : construction et tests complets, puis fichiers llms.
+
+## 29/12/2026 : Cursor devient Grok Build
+
+- Vérifié le 29/12/2026 sur les sites officiels : cursor.com affiche « Cursor is now Grok Build », et ses pages de documentation et de prix redirigent vers docs.grok.com et grok.com. Même produit, nouveau nom. La date du 30/11/2026 vient de la presse.
+- Fiche `cursor` : nom « Grok Build (ex-Cursor) », textes et SEO en français et en anglais, adresse inchangée. Prix des nouveaux clients : Plus à 8 $, Premium à 30 $, Super à 100 $, Ultra à 200 $. Les modèles tiers se paient en plus. Les anciens plans continuent sans être vendus.
+- Fiches MCP et skills : nom et source du client mis à jour. `~/.cursor/mcp.json` et le lien `cursor://` restent documentés par l'éditeur ; personne ne les a essayés depuis le changement.
+- Comparatif GitHub Copilot / Grok Build réécrit en français et en anglais, adresse inchangée. L'ancien promettait un remplacement de Claude ou ChatGPT, un prix fixe chez Copilot et un mode 100 % local : tout est retiré.
+- Page dev freelance, stacks et page À propos : nouveau nom, et conseils corrigés sur Copilot, Claude et AGENTS.md. Les budgets des stacks n'ont pas été recalculés.
+- Fiche `grok` : plans Plus, Premium, Super et Ultra relevés sur docs.grok.com et grok.com. Les plans SuperGrok ne sont plus vendus.
+- Logo : cursor.com montre « Grok Build » avec le même cube. Il ne change pas.
+- La date du 30/11/2026 est retirée du site, faute de confirmation officielle.
+- Fiches Copilot, Windsurf, Tabnine, Zed et Replit, et quatre articles : nouveau nom. La fiche Copilot ne dit plus que Cursor intègre Copilot, et ses prix sont relus sur la page officielle.
+- Budget cible de la stack « IA code » : 24 € au lieu de 40 €, d'après les prix actuels de Grok Build et de Claude. Les autres budgets sont des repères larges, inchangés.
+- Reste à faire : seize autres fiches citent encore Cursor sous son ancien nom, sans prix faux.
 
 ## 2026-12-28 · Confiance · Ne rien afficher qu'on ne puisse prouver (branche `claude/project-thread-pb6o88`, local)
 

@@ -4,6 +4,7 @@ import { ArrowRight } from "@/lib/icons";
 import { useLang } from "@/hooks/useLang";
 import { useStackPins } from "@/hooks/useStackPins";
 import { HERO_GLYPHS } from "@/data/heroGlyphs";
+import { ASSISTANT_GLYPHS } from "@/data/assistantGlyphs";
 import { useToolSummaries } from "@/hooks/useSupabaseData";
 import ToolLogo from "@/components/ToolLogo";
 import { useStackAccount } from "@/hooks/useStackAccount";
@@ -36,10 +37,10 @@ const HeroSectionV2 = () => {
   const evening = hour >= 18 || hour < 5;
   // Signed in: warm, polite, a little humour; the line follows the time of day.
   const greetingTitle = hour >= 5 && hour < 12
-    ? t("Vos outils sont déjà au café.", "Your tools are already on their coffee.")
+    ? t("Tes outils sont déjà au café.", "Your tools are already on their coffee.")
     : hour >= 12 && hour < 18
-      ? t("Vos outils vous attendaient. Sagement.", "Your tools waited for you. Patiently.")
-      : t("Vos outils font des heures sup. Vous, on espère que non.", "Your tools are working late. We hope you aren't.");
+      ? t("Tes outils t'attendaient. Sagement.", "Your tools waited for you. Patiently.")
+      : t("Tes outils font des heures sup. Toi, on espère que non.", "Your tools are working late. We hope you aren't.");
   const returning = cartCount > 0;
   const stackFaces = cartCount > 0 ? cartState.pinnedToolSlugs.flatMap((slug) => tools.find((tool) => tool.slug === slug || tool.id === slug) ?? []).slice(0, 3) : [];
   const cartLabel = cartCount > 0
@@ -58,24 +59,24 @@ const HeroSectionV2 = () => {
             <span className="hv2-eyebrow">
               {signedIn
                 ? firstName ? t(`${evening ? "Bonsoir" : "Bonjour"}, ${firstName}`, `${evening ? "Good evening" : "Hello"}, ${firstName}`) : t(evening ? "Bonsoir" : "Bonjour", evening ? "Good evening" : "Hello")
-                : returning ? t("Votre stack", "Your stack") : t("Pour les freelances et petites équipes", "For freelancers and small teams")}
+                : returning ? t("Ta stack", "Your stack") : t("Pour les freelances et petites équipes", "For freelancers and small teams")}
             </span>
 
             <h1 className="hv2-title">
               {returning
-                ? signedIn ? greetingTitle : t("Votre stack vous attend.", "Your stack is waiting.")
+                ? signedIn ? greetingTitle : t("Ta stack t'attend.", "Your stack is waiting.")
                 : lang === "fr"
-                  ? <>Décidez quels logiciels garder,<br />remplacer ou ajouter.</>
+                  ? <>Décide quels logiciels garder,<br />remplacer ou ajouter.</>
                   : <>Decide which software to keep,<br />replace, or add.</>}
             </h1>
 
             <p className="hv2-subtitle">
               {returning
                 ? signedIn
-                  ? t(`${cartCount} outil${cartCount > 1 ? "s" : ""}, tous à leur poste. Reprenez où vous en étiez : on vous a gardé la place au chaud.`, `${cartCount} tool${cartCount > 1 ? "s" : ""}, all at their desks. Pick up where you left off: we kept your seat warm.`)
-                  : t(`${cartCount} outil${cartCount > 1 ? "s" : ""} dans votre stack. Reprenez où vous en étiez, ou voyez ce qui pourrait s’y ajouter.`, `${cartCount} tool${cartCount > 1 ? "s" : ""} in your stack. Pick up where you left off, or see what could join it.`)
+                  ? t(`${cartCount} outil${cartCount > 1 ? "s" : ""}, tous à leur poste. Reprends où tu en étais : on t'a gardé la place au chaud.`, `${cartCount} tool${cartCount > 1 ? "s" : ""}, all at their desks. Pick up where you left off: we kept your seat warm.`)
+                  : t(`${cartCount} outil${cartCount > 1 ? "s" : ""} dans ta stack. Reprends où tu en étais, ou vois ce qui pourrait s’y ajouter.`, `${cartCount} tool${cartCount > 1 ? "s" : ""} in your stack. Pick up where you left off, or see what could join it.`)
                 : t(
-                  "Construisez votre stack et voyez où vous payez trop, ce qui fait doublon et ce qui vous manque.",
+                  "Construis ta stack et vois où tu payes trop, ce qui fait doublon et ce qui te manque.",
                   "Build your stack and see where you're overspending, overlapping, or missing the right tool.",
                 )}
             </p>
@@ -87,12 +88,11 @@ const HeroSectionV2 = () => {
                 {cartCount > 0 && <span className="hv2-cta-count" aria-hidden="true">{cartCount}</span>}
                 <ArrowRight className="hv2-cta-arrow" aria-hidden />
               </Link>
-              <Link to={`${prefix}/tools`} className="hv2-cta-secondary">
-                <span>{t("Explorer les outils", "Explore tools")}</span>
-                <ArrowRight className="hv2-cta-arrow" aria-hidden />
-              </Link>
               <ConnectAssistantButton place="home" render={(label, open) => (
-                <button type="button" className="hv2-cta-secondary" aria-haspopup="dialog" onClick={open}><span>{label}</span></button>
+                <button type="button" className="hv2-cta-assistant" aria-haspopup="dialog" onClick={open}>
+                  <span>{label}</span>
+                  <span className="hv2-assistant-marks" aria-hidden="true">{ASSISTANT_GLYPHS.map(({ name, path }) => <svg key={name} viewBox="0 0 24 24"><path d={path} /></svg>)}</span>
+                </button>
               )} />
             </div>
           </div>

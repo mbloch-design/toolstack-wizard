@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, fn, userEvent } from "storybook/test";
 import Reviews from "./Reviews";
-import { extremePage, myHiddenReview, myReview, notionPage, reviewsEmpty } from "./Reviews.fixtures";
+import { assistantReview, extremePage, mixedPage, myHiddenReview, myReview, notionPage, reviewsEmpty } from "./Reviews.fixtures";
 
 // Avis des membres, sous « Notre avis » sur une fiche outil, skill ou MCP. Lire est libre ; écrire demande d'être connecté.
 const meta: Meta<typeof Reviews> = {
@@ -93,4 +93,16 @@ export const Loading: Story = {
 /** The service is down: the block says so quietly, the button still works. */
 export const Unavailable: Story = {
   render: (args, { globals }) => <Reviews {...args} lang={lang(globals)} signedIn={false} state={{ status: "error" }} />,
+};
+
+/** An assistant's review says so, and leaves the members' rating as it was. */
+export const WithAssistantReview: Story = {
+  render: (args, { globals }) => <Reviews {...args} lang={lang(globals)} signedIn={false} state={{ status: "ready", data: mixedPage }} />,
+  play: async ({ canvas, globals }) => {
+    const en = globals.lang === "en";
+    await expect(canvas.getByText(en ? "Written by an assistant" : "Écrit par un assistant")).toBeVisible();
+    await expect(canvas.getByText(assistantReview.body)).toBeVisible();
+    await expect(canvas.getByText(en ? "12 reviews" : "12 avis")).toBeVisible();
+    await expect(canvas.getByText(en ? /^Not counted/ : /^Non compté/)).toBeVisible();
+  },
 };

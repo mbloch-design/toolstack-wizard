@@ -54,6 +54,11 @@ export default function ToolGallery({ images, imageAlts = [], videos = [], toolN
   const safeActive = Math.min(active, visible.length - 1);
   const item = visible[safeActive];
 
+  const drop = (key: string) => {
+    setFailed((current) => new Set([...current, key]));
+    setActive(0);
+  };
+
   const renderMedia = (media: GalleryItem, index: number) => media.type === "image" ? (
     <img
       key={media.key}
@@ -62,10 +67,9 @@ export default function ToolGallery({ images, imageAlts = [], videos = [], toolN
       className="tg-main-img"
       loading={index === 0 ? "eager" : "lazy"}
       {...{ fetchpriority: index === 0 ? "high" : "auto" }}
-      onError={() => {
-        setFailed((current) => new Set([...current, media.key]));
-        setActive(0);
-      }}
+      // The page is prerendered: an image can fail before React listens, and its error is then never heard.
+      ref={(node) => { if (node?.complete && node.naturalWidth === 0) drop(media.key); }}
+      onError={() => drop(media.key)}
     />
   ) : playingVideoId === media.video.videoId && media.video.provider === 'native' ? (
     <video key={media.key} className="tg-main-video" src={media.video.videoUrl}

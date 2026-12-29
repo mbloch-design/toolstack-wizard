@@ -145,3 +145,54 @@ for (const lang of ['fr', 'en'] as const) {
   await expect(page.getByRole('button',{name:lang==='fr'?'Envoyer pour revue →':'Submit for review →'})).toHaveCount(0);
  });
 }
+
+// The fast track, sold once a free request is recorded. Creem is a stand-in page that comes back to the product's return address.
+const FAST_TRACK = 'prod_6Yb9oo1gHOY72T3fW8dfkS';
+for (const [lang, width] of [['fr', 1280], ['en', 1280], ['fr', 390], ['en', 390]] as const) {
+ const t = (fr: string, en: string) => lang === 'fr' ? fr : en;
+ test(`fast track: free request, simulated Creem, answer date (${lang} ${width})`, async ({page}) => {
+  await page.setViewportSize({width, height: 844});
+  let checkout: URL | undefined; const verified: unknown[] = []; let free: Record<string, unknown> = {};
+  await page.route('**/api/verify-badge', route => route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({token:'recipe-only-badge-proof'})}));
+  await page.route('**/api/contact', route => { free = route.request().postDataJSON(); return route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({success:true})}); });
+  await page.route('**/api/verify-payment', route => {
+   verified.push(route.request().postDataJSON());
+   // Creem unreachable the first time: the person must be able to retry, never to pay again.
+   return verified.length === 1 ? route.fulfill({status:503,contentType:'application/json',body:'{"error":"down"}'})
+    : route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({verified:true,toolName:'Sample',dueOn:'2027-01-13',lang,duplicate:false})});
+  });
+  await page.route('https://www.creem.io/payment/**', (route, request) => {
+   checkout = new URL(request.url());
+   return route.fulfill({status:200,contentType:'text/html',body:`<!doctype html><title>Simulated</title><a href="${new URL(page.url()).origin}/submit?fast_track=1&checkout_id=ch_simulated1&product_id=${FAST_TRACK}">Pay</a>`});
+  });
+  await page.goto(`/${lang}/submit`);
+  await page.getByRole('button',{name:t('Rejoindre la revue standard →','Join the standard review →')}).click();
+  await page.getByLabel(t('Site officiel','Official website')).fill('https://example.com');
+  await page.getByLabel(t("Nom de l'outil",'Tool name')).fill('Sample');
+  await page.getByLabel('Email',{exact:true}).fill('ada@example.com');
+  await page.getByRole('button',{name:t('Continuer vers le badge →','Continue to the badge →')}).click();
+  await page.getByRole('checkbox').check();
+  await page.getByLabel(t('URL de la page avec le badge','URL of the page with the badge')).fill('https://example.com/badge');
+  await page.getByRole('button',{name:t('Valider et continuer →','Validate and continue →')}).click();
+  await page.locator('select').first().selectOption('founder');
+  await page.getByLabel(t('Votre nom','Your name')).fill('Ada');
+  await page.locator('textarea').first().fill('A useful tool');
+  await page.getByRole('button',{name:t('Envoyer pour revue →','Submit for review →')}).click();
+  const pay = page.getByRole('link',{name:t('Passer devant · 9 $','Skip the line · $9')});
+  await expect(pay).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await pay.click();
+  await page.getByRole('link',{name:'Pay'}).click();
+  expect(checkout!.pathname).toBe(`/payment/${FAST_TRACK}`);
+  expect(checkout!.searchParams.get('metadata[tooltrim_submission_id]')).toBe(free.submissionId);
+  // The server matches the payment by the request's id; the address is only there to read.
+  expect(checkout!.searchParams.get('metadata[tooltrim_tool_url]')).toBe('https://example.com');
+  await expect(page.getByRole('alert')).toContainText(t('Ne payez pas une seconde fois','Do not pay again'));
+  await page.getByRole('button',{name:t('Réessayer la vérification','Retry verification')}).click();
+  await expect(page.getByRole('heading',{name:t('Votre demande passe devant.','Your request moves to the front.')})).toBeVisible();
+  await expect(page.getByText(t('13 janvier 2027','13 January 2027'))).toBeVisible();
+  await expect(page).toHaveURL(new RegExp(`/${lang}/submit\\?`));
+  expect(verified.length).toBeGreaterThan(1);
+  for (const body of verified) expect(body).toEqual({kind:'fast_track',checkoutId:'ch_simulated1'});
+ });
+}

@@ -30,7 +30,7 @@ describe("StackFindings", () => {
     fireEvent.click(both);
     await waitFor(() => expect(keepBoth).toHaveBeenCalledOnce());
   });
-  const card = (key: string, onClick = vi.fn()): Finding => ({ key, kind: "freemium", tools: [tool(key)], title: `Payez-vous ${key} ?`, detail: "", actions: [{ label: "Oui, payant", primary: true, onClick }] });
+  const card = (key: string, onClick = vi.fn()): Finding => ({ key, kind: "freemium", tools: [tool(key)], title: `Tu payes ${key} ?`, detail: "", actions: [{ label: "Oui, payant", primary: true, onClick }] });
   const pair: Finding = { key: "pair", kind: "pair", tools: [tool("Asana"), tool("Linear")], title: "Asana ou Linear ?", detail: "", costs: [33, 40], stake: 33, actions: [{ label: "Garder Asana", onClick: vi.fn() }] };
   const module = (items: Finding[], extra: Partial<Parameters<typeof StackFindings>[0]> = {}) => render(<MemoryRouter><StackFindings lang="fr" total={446} format={(n) => `${Math.round(n)} €`} toolCount={4}
     spend={[{ tool: tool("Workable"), amount: 257 }, { tool: tool("SysAid"), amount: 76 }]} areas={[{ id: "rh", label: "RH", amount: 257, color: "#2A78D6" }, { id: "it", label: "IT", amount: 76, color: "#EDA100" }, { id: "ia", label: "IA", amount: 0, color: "#6250D6" }]} fit={[]} items={items} saved={0} toReview={33} resolved={[]} onAddTool={vi.fn()} onReviewTools={vi.fn()} {...extra} /></MemoryRouter>);
@@ -56,7 +56,7 @@ describe("StackFindings", () => {
     });
     it("a saving is said in words, never only in colour", () => {
       const { container } = module([], { saved: 24 });
-      expect(container.textContent).toMatch(/−24\s€\/moisÉconomisépar vos décisions/);
+      expect(container.textContent).toMatch(/−24\s€\/moisÉconomisépar tes décisions/);
     });
     it("the first visit names the question « Étape suivante »", () => {
       module([card("Canva")], { guide: true });
@@ -68,7 +68,7 @@ describe("StackFindings", () => {
     module([card("Canva"), card("Slack"), card("Notion")], { toolCount: 5 });
     expect(screen.getByRole("list", { name: "Ma stack en chiffres" }).textContent).toMatch(/446\s€\/mois/);
     expect(screen.getByRole("region", { name: "Prochaine décision" })).toBeTruthy();
-    expect(screen.getByText("Payez-vous Canva ?")).toBeTruthy();
+    expect(screen.getByText("Tu payes Canva ?")).toBeTruthy();
     // The price count moved from the hero to the state of the stack (M01 design v2).
     expect(screen.getAllByText(/à préciser/).length).toBeGreaterThan(0);
     expect(screen.getByLabelText("Étape 1 sur 3")).toBeTruthy();
@@ -110,7 +110,7 @@ describe("StackFindings", () => {
   it("guides the first paid tool instead of showing a full dashboard",()=>{
     const add=vi.fn();const{container}=module([],{toolCount:1,total:11,spend:[{tool:tool("Notion"),amount:11}],onAddTool:add});
     expect(container.querySelector('.mf-balance')).toBeNull();
-    expect(screen.getByText('Votre stack prend forme.')).toBeTruthy();
+    expect(screen.getByText('Ta stack prend forme.')).toBeTruthy();
     fireEvent.click(screen.getByRole('button',{name:'Ajouter un autre outil'}));expect(add).toHaveBeenCalledOnce();
   });
   it("shows a pair as two faces, each with what it saves, and tags the cheaper one", () => {
@@ -138,12 +138,12 @@ describe("StackFindings", () => {
   it("sends a decision to the back", () => {
     module([card("Canva"), card("Slack")]);
     fireEvent.click(screen.getByRole("button", { name: "Plus tard" }));
-    expect(screen.getByText("Payez-vous Slack ?")).toBeTruthy();
+    expect(screen.getByText("Tu payes Slack ?")).toBeTruthy();
   });
   it("drops the decision card once nothing is left, the saving stays on the price card", () => {
     const { container } = module([], { saved: 67, total: 379, toReview: 0 });
     expect(container.querySelector('[data-card="decision"]:not([data-done])')).toBeNull();
-    expect(container.textContent).toMatch(/−67\s€\/moisÉconomisépar vos décisions/);
+    expect(container.textContent).toMatch(/−67\s€\/moisÉconomisépar tes décisions/);
   });
 });
 

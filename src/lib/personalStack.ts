@@ -3,6 +3,7 @@ import type { PlanChoice } from "./stackPlanChoice.js";
 import { normalizeStackDecisions, type StackDecision } from "./stackDecisions.js";
 import { isCurrency } from "./currencyRates.js";
 import { isRenewal, type Renewal } from "./stackRenewals.js";
+import { currentToolSlug, withCurrentToolKeys } from "./mergedTools.js";
 
 export type PersonalStackV4 = {
   version: 4;
@@ -63,6 +64,28 @@ function strings(value: unknown): string[] {
   return Array.isArray(value) ? [...new Set(value.filter(isString))] : [];
 }
 
+function toolSlugs(value: unknown): string[] {
+  return [...new Set(strings(value).map(currentToolSlug))];
+}
+
+/** Decisions name two tools, in their key and in kept/removed. */
+function currentDecisions(decisions: Record<string, StackDecision>): Record<string, StackDecision> {
+  return Object.fromEntries(Object.entries(decisions).flatMap(([key, decision]) => {
+    const pair = key.split("|");
+    const current = pair.map(currentToolSlug);
+    if (pair.every((slug, index) => slug === current[index])
+      && currentToolSlug(decision.kept) === decision.kept
+      && (decision.removed === undefined || currentToolSlug(decision.removed) === decision.removed)) return [[key, decision]];
+    const kept = currentToolSlug(decision.kept);
+    const removed = decision.removed === undefined ? undefined : currentToolSlug(decision.removed);
+    // Choosing between the two old sheets of one tool no longer means anything.
+    if (kept === removed || new Set(current).size < current.length) return [];
+    const nextKey = current.length > 1 ? [...current].sort().join("|") : current[0];
+    if (nextKey !== key && Object.prototype.hasOwnProperty.call(decisions, nextKey)) return [];
+    return [[nextKey, { ...decision, kept, ...(removed !== undefined ? { removed } : {}) }]];
+  }));
+}
+
 function isPlanChoice(value: unknown): value is PlanChoice {
   return isRecord(value)
     && (value.source === "plan" || value.source === "custom")
@@ -91,8 +114,8 @@ function usageLevels(value: unknown): Record<string, UsageLevel> {
 
 function renewalDates(value: unknown): Record<string, Renewal> {
   if (!isRecord(value)) return {};
-  return Object.fromEntries(Object.entries(value).flatMap(([slug, renewal]) =>
-    isString(slug) && isRenewal(renewal) ? [[slug, { date: renewal.date, repeat: renewal.repeat }]] : []));
+  return withCurrentToolKeys(Object.fromEntries(Object.entries(value).flatMap(([slug, renewal]) =>
+    isString(slug) && isRenewal(renewal) ? [[slug, { date: renewal.date, repeat: renewal.repeat }]] : [])));
 }
 
 function copyChoice(choice: PlanChoice): PlanChoice {
@@ -144,16 +167,16 @@ export function normalizePersonalStack(input: unknown): PersonalStackV4 {
   const envelope = isRecord(input) && (input.version === 4 || "selection" in input) ? input : null;
   const billing = envelope && isRecord(envelope.billing) ? envelope.billing : {};
   const choices = isRecord(billing.choices) ? billing.choices : {};
-  const decisions = normalizeStackDecisions(envelope?.decisions);
+  const decisions = currentDecisions(normalizeStackDecisions(envelope?.decisions));
   const renewals = renewalDates(envelope?.renewals);
   return {
     version: 4,
     selection: normalizeToolCartState(envelope ? envelope.selection : input),
     billing: {
-      paid: strings(billing.paid),
-      reviewed: strings(billing.reviewed),
-      choices: Object.fromEntries(Object.entries(choices).filter(([slug, value]) => isString(slug) && isPlanChoice(value))
-        .map(([slug, value]) => [slug, copyChoice(value as PlanChoice)])),
+      paid: toolSlugs(billing.paid),
+      reviewed: toolSlugs(billing.reviewed),
+      choices: withCurrentToolKeys(Object.fromEntries(Object.entries(choices).filter(([slug, value]) => isString(slug) && isPlanChoice(value))
+        .map(([slug, value]) => [slug, copyChoice(value as PlanChoice)]))),
     },
     // Keep missing currencies missing: consumers must treat those savings as historical.
     decisions: Object.fromEntries(Object.entries(decisions).map(([key, decision]) => [key, {
@@ -162,7 +185,7 @@ export function normalizePersonalStack(input: unknown): PersonalStackV4 {
       ...(decision.savingCurrency !== undefined ? { savingCurrency: decision.savingCurrency } : {}),
     }])),
     // Absent in snapshots saved before usage existed: an empty record, never an error.
-    usage: usageLevels(envelope?.usage),
+    usage: withCurrentToolKeys(usageLevels(envelope?.usage)),
     trade: isTrade(envelope?.trade) ? envelope.trade : null,
     dailyRate: isDailyRate(envelope?.dailyRate) ? { amount: envelope.dailyRate.amount, currency: envelope.dailyRate.currency } : null,
     ...(Object.keys(renewals).length > 0 ? { renewals } : {}),

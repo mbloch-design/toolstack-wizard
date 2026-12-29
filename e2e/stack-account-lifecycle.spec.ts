@@ -34,7 +34,7 @@ for (const lang of ["fr", "en"] as const) test(`account deletion ${lang}: explic
   await trigger.click(); await confirm.click();
   await expect(page.getByRole("dialog").getByRole("alert")).toContainText(lang === "fr" ? "Cette action est indisponible" : "This action is unavailable");
   await confirm.click();
-  await expect(page.getByText(lang === "fr" ? "Votre compte a été supprimé." : "Your account was deleted.", { exact: true })).toBeVisible();
+  await expect(page.getByText(lang === "fr" ? "Ton compte a été supprimé." : "Your account was deleted.", { exact: true })).toBeVisible();
   expect(deleteCalls).toBe(2);
   expect(await page.evaluate(() => {
     const keys = Object.keys(localStorage).filter(key => key.startsWith("tooltrim-personal-stack-v4:account:"));

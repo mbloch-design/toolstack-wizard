@@ -162,7 +162,7 @@ export default function AccountExperienceProvider({
               onSignedOut={() => {
                 setIntent(null);
                 navigate(`/${lang}`, { replace: true });
-                toast.success(t("Vous êtes déconnecté. À très vite !", "You’re signed out. See you soon!"));
+                toast.success(t("Tu es déconnecté. À très vite !", "You’re signed out. See you soon!"));
               }}
               onClose={() => setLifecycle(null)}
               restoreFocus={restoreFocus}

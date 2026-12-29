@@ -22,7 +22,7 @@ const ASSISTANTS = [{ value: "claude", label: "Claude" }, { value: "chatgpt", la
 
 function Surface({ palette }: { palette: Palette }) {
   return (
-    <Tile span={6} palette={palette} label={palette} control={<ChoiceMenu label="Votre assistant" closeLabel="Fermer" value="claude" onChange={() => {}} options={ASSISTANTS} />}
+    <Tile span={6} palette={palette} label={palette} control={<ChoiceMenu label="Ton assistant" closeLabel="Fermer" value="claude" onChange={() => {}} options={ASSISTANTS} />}
       statement="2 étapes" footer={<div style={{ display: "grid", gap: 16 }}>
         <Checkpoints layout="list" label="Étapes" steps={[
           { id: "a", name: "Doublons", note: "Notion ou Milanote ?", done: false, icon: <Copy />, action: <TextButton arrow>Départager</TextButton> },
@@ -82,9 +82,9 @@ export const Matrice: Story = {
 export const Agents: Story = {
   render: () => (
     <div style={{ display: "grid", gap: 32 }}>
-      <Tabs label="Où utilisez-vous l'IA ?" value="claude" onChange={() => {}} tabs={[{ value: "claude", label: "Claude" }, { value: "chatgpt", label: "ChatGPT" }]}
+      <Tabs label="Où utilises-tu l'IA ?" value="claude" onChange={() => {}} tabs={[{ value: "claude", label: "Claude" }, { value: "chatgpt", label: "ChatGPT" }]}
         more={{ label: "Outil de code", short: "Code", menuLabel: "Outil de code", closeLabel: "Fermer", options: [{ value: "cursor", label: "Cursor" }, { value: "any", label: "Adresse du serveur (autre outil)" }] }} />
-      <Table columns={["Action", "Identifiant"]} sections={[{ key: "write", head: <span className={atoms.strong}>Modifie vos données · 8</span>, visible: 6, hideLabel: "Réduire", showLabel: (n) => `Voir les ${n} autres actions`,
+      <Table columns={["Action", "Identifiant"]} sections={[{ key: "write", head: <span className={atoms.strong}>Modifie tes données · 8</span>, visible: 6, hideLabel: "Réduire", showLabel: (n) => `Voir les ${n} autres actions`,
         rows: Array.from({ length: 8 }, (_, i) => ({ key: String(i), cells: [`Action ${i + 1}`, <CopyText key={i} value={`tool_${i + 1}`} lang="fr" />] })) }]} />
       <ToolRows>
         <ToolRow logo={<span style={{ width: 40, height: 40, display: "inline-block" }} />} name="Notion" note="Retrouver, résumer et créer des pages." renderMain={(className, content) => <a className={className} href="#">{content}</a>} />

@@ -69,23 +69,23 @@ export default function AccountLifecycleDialog({
           {leaving ? <span className="ac-farewell-mark" aria-hidden><img src={picto} alt="" width={48} height={48} /><span /></span> : <span className="ac-lifecycle-icon" aria-hidden><StatusIcon size={23} /></span>}
           <Dialog.Title className="ac-title">
             {leaving ? t("On ferme la porte…", "Closing the door…") : kind === "delete"
-              ? t("Supprimer votre compte ?", "Delete your account?")
-              : t("Vous déconnecter ?", "Sign out?")}
+              ? t("Supprimer ton compte ?", "Delete your account?")
+              : t("Te déconnecter ?", "Sign out?")}
           </Dialog.Title>
           </div>
           <Dialog.Description className="ac-intro">
-            {leaving ? t("Vous, vous pouvez décrocher. À très vite !", "Time to switch off. See you soon!") : kind === "delete"
+            {leaving ? t("Toi, tu peux décrocher. À très vite !", "Time to switch off. See you soon!") : kind === "delete"
               ? t(
-                  "Votre compte et sa stack enregistrée seront supprimés définitivement. Les modifications non enregistrées seront abandonnées.",
+                  "Ton compte et sa stack enregistrée seront supprimés définitivement. Les modifications non enregistrées seront abandonnées.",
                   "Your account and saved stack will be permanently deleted. Unsaved changes will be discarded.",
                 )
               : account.hasUnsavedChanges
                 ? t(
-                    "Certaines modifications ne sont pas enregistrées. Les abandonner en vous déconnectant ?",
+                    "Certaines modifications ne sont pas enregistrées. Les abandonner en te déconnectant ?",
                     "Some changes are not saved. Discard them and sign out?",
                   )
                 : t(
-                    "Vous pourrez retrouver votre stack en vous reconnectant.",
+                    "Tu pourras retrouver ta stack en te reconnectant.",
                     "You can access your stack again by signing in.",
                   )}
           </Dialog.Description>
@@ -107,7 +107,7 @@ export default function AccountLifecycleDialog({
             >
               {!busy && <StatusIcon size={17} aria-hidden />}
               {busy
-                ? t("Patientez…", "Please wait…")
+                ? t("Patiente…", "Please wait…")
                 : kind === "delete"
                   ? t(
                       "Supprimer définitivement mon compte",

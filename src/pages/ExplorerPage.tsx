@@ -601,7 +601,7 @@ export default function ExplorerPage() {
     return (
       <main className="ex-page ex-page--empty">
         <Compass size={28} aria-hidden />
-        <h1>{isStackSource ? t("Ajoutez un outil pour explorer", "Add a tool to start exploring") : t("Cette source n’est plus disponible", "This source is no longer available")}</h1>
+        <h1>{isStackSource ? t("Ajoute un outil pour explorer", "Add a tool to start exploring") : t("Cette source n’est plus disponible", "This source is no longer available")}</h1>
         {!isStackSource && <p>{t("Revenez au catalogue pour choisir un outil à explorer.", "Return to the catalog and choose a tool to explore.")}</p>}
         <Link to={`${prefix}/${isStackSource ? "ma-stack" : "tools"}`}>{isStackSource ? t("Ma stack", "My stack") : t("Voir les outils", "View tools")}</Link>
       </main>
@@ -787,7 +787,7 @@ export default function ExplorerPage() {
           </button>
           <div className="ex-objective-heading">
             <span>{t("Exploration continue", "Continuous exploration")}</span>
-            <h1 id="explorer-title">{t("Des pistes à partir de votre stack", "Ideas from your stack")}</h1>
+            <h1 id="explorer-title">{t("Des pistes à partir de ta stack", "Ideas from your stack")}</h1>
           </div>
         </header>
       ) : isObjectiveSource ? (

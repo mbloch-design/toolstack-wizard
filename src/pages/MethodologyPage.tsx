@@ -82,14 +82,14 @@ const MethodologyPage = () => {
         { them: "Prix génériques copiés-collés", us: "Prix vérifiés sur les pages officielles" },
         { them: "Recommandations globales", us: "Adaptées à votre TJM et à votre profil" },
         { them: "Aucune détection de doublon", us: "Doublons identifiés outil par outil" },
-        { them: "Affilié aux résultats", us: "100 % indépendant, sans accord commercial" },
+        { them: "Affilié aux résultats", us: "Liens à commission annoncés, sans effet sur la note" },
       ]
     : [
         { them: "List the tools", us: "Analyze your actual stack" },
         { them: "Generic copy-pasted pricing", us: "Pricing verified on official pages" },
         { them: "Global recommendations", us: "Tailored to your day rate and profile" },
         { them: "No duplicate detection", us: "Duplicates flagged tool by tool" },
-        { them: "Affiliated to the results", us: "100% independent, no commercial deal" },
+        { them: "Affiliated to the results", us: "Affiliate links disclosed, with no effect on the score" },
       ];
 
   const cars = [

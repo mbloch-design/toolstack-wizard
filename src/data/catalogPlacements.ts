@@ -1,11 +1,13 @@
 /**
- * Promoted placements on the tools catalogue (/tools).
+ * Promoted placements on the tools catalogue (/tools) and the homepage.
  *
  * One place to decide what the catalogue puts forward, editorial or paid:
  *   - placement "spotlight": the "Featured" band of large cards at the top;
  *   - placement "<categoryId>": pinned first in that category's shelf;
  *   - placement "need:<needId>" (ids in catalogNeeds.ts): first of the three
- *     top picks shown when a visitor opens that need, e.g. "need:design".
+ *     top picks shown when a visitor opens that need, e.g. "need:design";
+ *   - placement "home": the "Sponsored" row of the homepage, three at most. Paid
+ *     entries only; without one the row does not exist.
  *
  * A paid placement MUST set `sponsored: true`: the page then labels it
  * "Sponsored" (advertising has to be identifiable as such, French and EU

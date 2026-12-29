@@ -12,6 +12,7 @@ import { setSeoTags, setHreflang, setJsonLd, cleanupSeo, SEO_BASE } from "@/lib/
 import { categoryDisplayName } from "@/lib/text";
 import ToolLogo from "@/components/ToolLogo";
 import HeroSectionV2 from "@/components/home/HeroSectionV2";
+import HomeSponsored from "@/components/home/HomeSponsored";
 import StackGoalsSection from "@/components/home/StackGoalsSection";
 import ToolCardImage from "@/components/tool/ToolCardImage";
 import HOME_POSTS from "@/data/home-posts-index.json";
@@ -335,6 +336,8 @@ export default function HomePageV2() {
               </ul>
             </section>
           )}
+
+          <HomeSponsored tools={tools} lang={lang} prefix={prefix} t={t as (fr: string, en: string) => string} />
 
           {/* ══ Lequel garder ? Two tools face to face, joined by Ma stack's swap
                badge; the comparison's own decision line under them. ══ */}

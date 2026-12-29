@@ -60,7 +60,7 @@ export default function StackWelcome() {
           </div>
           <h3>{t("Les doublons.", "Duplicates.")}</h3>
           <p>{t("Deux outils, un seul travail.", "Two tools. One job.")}</p>
-          <p className="sl-fix">{t("Face à face, vous tranchez.", "Face to face, you decide.")}</p>
+          <p className="sl-fix">{t("Face à face, tu tranches.", "Face to face, you decide.")}</p>
         </li>
         <li data-tone="alert">
           <div className="sl-art" aria-hidden="true">
@@ -92,9 +92,9 @@ export default function StackWelcome() {
       <h2 id="sl-how">{t("Trois étapes.", "Three steps.")}<span>{t(" Aucune surprise.", " No surprises.")}</span></h2>
       <ol className="sl-steps">
         {[
-          { icon: Check, title: t("Choisissez.", "Pick."), text: t("Trente secondes, sans formulaire.", "Thirty seconds. No form.") },
-          { icon: Eye, title: t("Lisez.", "Read."), text: t("Doublons, coûts, usage.", "Overlaps, costs, usage.") },
-          { icon: Scissors, title: t("Décidez.", "Decide."), text: t("Rien ne change sans vous.", "Nothing changes without you.") },
+          { icon: Check, title: t("Choisis.", "Pick."), text: t("Trente secondes, sans formulaire.", "Thirty seconds. No form.") },
+          { icon: Eye, title: t("Lis.", "Read."), text: t("Doublons, coûts, usage.", "Overlaps, costs, usage.") },
+          { icon: Scissors, title: t("Décide.", "Decide."), text: t("Rien ne change sans toi.", "Nothing changes without you.") },
         ].map(({ icon: Icon, title, text }, index) => <li key={title}>
           <span className="sl-step-n" aria-hidden="true"><Icon size={22} /><b>{index + 1}</b></span>
           <h3>{title}</h3><p>{text}</p>
@@ -108,9 +108,9 @@ export default function StackWelcome() {
       <h2 id="sl-faq">{t("Simple.", "Simple.")}<span>{t(" Et sans engagement.", " And no strings attached.")}</span></h2>
       <dl className="sl-faq">
         {[
-          { icon: HelpCircle, q: t("Pourquoi un compte ?", "Why an account?"), a: t("Pour retrouver votre stack et vos décisions sur tous vos appareils.", "To find your stack and your decisions on every device.") },
+          { icon: HelpCircle, q: t("Pourquoi un compte ?", "Why an account?"), a: t("Pour retrouver ta stack et tes décisions sur tous tes appareils.", "To find your stack and your decisions on every device.") },
           { icon: CreditCard, q: t("C’est payant ?", "Does it cost anything?"), a: t("Non. C’est gratuit, sans carte bancaire.", "No. It’s free, no card needed.") },
-          { icon: ShieldCheck, q: t("Et mes données ?", "What about my data?"), a: t("Elles restent à vous. Supprimez-les quand vous voulez.", "They stay yours. Delete them whenever you like.") },
+          { icon: ShieldCheck, q: t("Et mes données ?", "What about my data?"), a: t("Elles restent à toi. Supprime-les quand tu veux.", "They stay yours. Delete them whenever you like.") },
         ].map(({ icon: Icon, q, a }) => <div key={q}><span className="sl-faq-icon" aria-hidden="true"><Icon size={18} /></span><dt>{q}</dt><dd>{a}</dd></div>)}
       </dl>
     </section>
@@ -118,7 +118,7 @@ export default function StackWelcome() {
     {/* The last call carries the visitor's own logos: what they built is waiting. */}
     <section className="sl-final" aria-labelledby="sl-final-title">
       {count > 0 && <span className="sl-final-logos" aria-hidden="true">{mine.slice(0, 6).map((tool, index) => <span key={tool.id} style={{ animationDelay: `${index * 70}ms` }}><ToolLogo tool={tool} size={30} /></span>)}</span>}
-      <h2 id="sl-final-title">{count > 1 ? t(`Vos ${count} outils vous attendent.`, `Your ${count} tools are waiting.`) : count === 1 ? t("Votre outil vous attend.", "Your tool is waiting.") : t("Prêt en trente secondes.", "Ready in thirty seconds.")}</h2>
+      <h2 id="sl-final-title">{count > 1 ? t(`Tes ${count} outils t'attendent.`, `Your ${count} tools are waiting.`) : count === 1 ? t("Ton outil t'attend.", "Your tool is waiting.") : t("Prêt en trente secondes.", "Ready in thirty seconds.")}</h2>
       <button type="button" className="sl-final-cta" disabled={count > 0 && !account.authInitialized} onClick={count > 0 ? reveal : start}>
         {count > 0 ? t("Voir mon diagnostic", "See my diagnosis") : t("Commencer", "Start")}<ArrowRight size={18} aria-hidden />
       </button>
