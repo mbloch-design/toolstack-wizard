@@ -10,7 +10,7 @@
 
 ## Official MCP servers: a freelancer's advice
 
-51 official MCP server sheets, each with a peer's advice to a freelancer: verdict, everyday situations with a request to try, tips and pitfalls, every item sourced from the vendor's own pages (or flagged as user feedback). Hub: https://tooltrim.com/en/mcp · https://tooltrim.com/fr/mcp
+57 official MCP server sheets, each with a peer's advice to a freelancer: verdict, everyday situations with a request to try, tips and pitfalls, every item sourced from the vendor's own pages (or flagged as user feedback). Hub: https://tooltrim.com/en/mcp · https://tooltrim.com/fr/mcp
 
 ### Abby MCP (Abby)
 
@@ -237,6 +237,47 @@ Pièges :
 Sources:
 - https://axonaut.com/fonctionnalites/api/mcp
 - https://docs.mcp.axonaut.com/fr/clients/catalogue-outils/
+
+### beehiiv MCP (beehiiv)
+
+- Sheet: https://tooltrim.com/en/mcp/beehiiv-mcp · https://tooltrim.com/fr/mcp/beehiiv-mcp
+- Publisher: beehiiv · checked on 2026-12-26
+
+#### EN
+
+Verdict: The free plan is enough to question your figures, so try it. To write from the assistant, count on a paid plan. Keep sending inside beehiiv at first.
+
+Situations:
+- Understand what readers like: The topics to keep, with figures. Ask: “Analyse my last ten issues. Which topics and subject lines did best?”
+- The month's calendar: Four ideas with an audience already. Ask: “Suggest four topics for January, based on my most read issues.”
+- A client's newsletter: A review ready to discuss. Ask: “Prepare the monthly review for my client: readers gained, lost, best issue.”
+
+Tips:
+- One connector per client: Add each workspace separately and give it a clear name. Mention that name in your request.
+
+Pitfalls:
+- An automation does not start?: The assistant can build it, but not turn it on. Workaround: Open it in beehiiv, review each step, then activate it.
+- An issue sent too soon?: On Pro or Enterprise, the assistant can schedule and send. Workaround: Write “draft only” in your request, and send from beehiiv.
+
+#### FR
+
+Verdict : L'offre gratuite suffit pour interroger tes chiffres, alors essaie. Pour écrire depuis l'assistant, compte une offre payante. Garde l'envoi dans beehiiv au début.
+
+Situations :
+- Comprendre ce qui plaît : Les sujets à garder, chiffres à l'appui. Demandez : « Analyse mes dix derniers numéros. Quels sujets et quels objets ont le mieux marché ? »
+- Le calendrier du mois : Quatre idées qui ont déjà leur public. Demandez : « Propose quatre sujets pour janvier, à partir de mes numéros les plus lus. »
+- La newsletter d'un client : Un bilan prêt à commenter. Demandez : « Prépare le bilan du mois pour mon client : lecteurs gagnés, perdus, meilleur numéro. »
+
+Conseils :
+- Un connecteur par client : Ajoute chaque espace séparément et donne-lui un nom clair. Précise ce nom dans ta demande.
+
+Pièges :
+- Une automatisation ne part pas ? : L'assistant peut la construire, mais pas l'activer. Parade : Ouvre-la dans beehiiv, relis chaque étape, puis active-la.
+- Un numéro parti trop tôt ? : Avec Pro ou Enterprise, l'assistant peut programmer et envoyer. Parade : Écris « brouillon seulement » dans ta demande, et envoie depuis beehiiv.
+
+Sources:
+- https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp
+- https://www.beehiiv.com/features/mcp
 
 ### Brevo MCP (Brevo)
 
@@ -560,6 +601,47 @@ Pièges :
 Sources:
 - https://developers.deepl.com/docs/mcp
 
+### ElevenLabs MCP (ElevenLabs)
+
+- Sheet: https://tooltrim.com/en/mcp/elevenlabs-mcp · https://tooltrim.com/fr/mcp/elevenlabs-mcp
+- Publisher: ElevenLabs · checked on 2026-12-26
+
+#### EN
+
+Verdict: Do you already make voiceovers with ElevenLabs? Plug it in to run takes without switching tabs. Settle the text before you start, because every try costs credits.
+
+Situations:
+- A video voiceover: A voice ready to lay over the edit. Ask: “Write a short voiceover for this video, then read it in a warm voice.”
+- The interview to transcribe: Your quotes, without listening to it all again. Ask: “Transcribe this interview, say who is speaking and pick out the best quotes.”
+- Checking a voice agent: You know what to fix in the agent. Ask: “Read my agent's latest conversations. Which questions go unanswered?”
+
+Tips:
+- Choose the voice first: Ask for a few voice options on one short sentence. Run the full text once the voice is chosen.
+
+Pitfalls:
+- Credits spent twice?: Retrying a creation still in progress starts another one, which is charged too. Workaround: Wait for it to finish, or open the project link to see where it stands.
+- The live agent has changed?: Editing an agent through this server publishes the change straight away, with no draft. Workaround: Ask for a copy of the agent and try things there.
+
+#### FR
+
+Verdict : Tu fais déjà tes voix off avec ElevenLabs ? Branche-le pour enchaîner les prises sans changer d'onglet. Fixe le texte avant de lancer, car chaque essai coûte des crédits.
+
+Situations :
+- La voix off d'une vidéo : Une voix à poser sur le montage. Demandez : « Écris une voix off courte pour cette vidéo, puis lis-la avec une voix chaleureuse. »
+- L'entretien à transcrire : Tes citations, sans tout réécouter. Demandez : « Transcris cet entretien, indique qui parle et relève les meilleures citations. »
+- Le suivi d'un agent vocal : Tu sais quoi corriger dans l'agent. Demandez : « Lis les dernières conversations de mon agent. Quelles questions restent sans réponse ? »
+
+Conseils :
+- Choisis la voix d'abord : Demande quelques propositions de voix sur une phrase courte. Lance le texte entier une fois la voix choisie.
+
+Pièges :
+- Des crédits partis deux fois ? : Relancer une création encore en cours en démarre une autre, comptée elle aussi. Parade : Attends la fin, ou ouvre le lien du projet pour voir où ça en est.
+- L'agent en ligne a changé ? : Modifier un agent par ce serveur publie le changement tout de suite, sans brouillon. Parade : Demande une copie de l'agent et essaie dessus.
+
+Sources:
+- https://elevenlabs.io/docs/eleven-api/resources/mcp-server
+- https://elevenlabs.io/docs/eleven-agents/operate/hosted-mcp
+
 ### Figma MCP server (desktop) (Figma)
 
 - Sheet: https://tooltrim.com/en/mcp/figma-mcp-desktop · https://tooltrim.com/fr/mcp/figma-mcp-desktop
@@ -879,6 +961,88 @@ Sources:
 - https://developers.google.com/workspace/guides/quota-pricing
 - https://developers.google.com/workspace/guides/mcp-elicitation
 
+### Granola MCP (Granola)
+
+- Sheet: https://tooltrim.com/en/mcp/granola-mcp · https://tooltrim.com/fr/mcp/granola-mcp
+- Publisher: Granola · checked on 2026-12-26
+
+#### EN
+
+Verdict: If your meetings are already in Granola, plug it in: one question replaces ten notes to open. Start with the free plan. Move to a paid one if you miss exact quotes.
+
+Situations:
+- The follow-up after the call: The follow-up goes out while it is fresh. Ask: “From today's call with Studio Martin, write the follow-up email. I will review it before sending.”
+- The disputed decision: A date and a meeting, not a memory. Ask: “Find when we talked about the launch date and what was agreed.”
+- A client's overview: The whole file on one page. Ask: “Sum up where Studio Martin stands across all our calls: done, promised, pending.”
+
+Tips:
+- Check the connected account: Ask which account is connected before your first search. The wrong workspace gives empty answers, with no warning.
+
+Pitfalls:
+- An old meeting cannot be found?: The free plan only shows the assistant recent notes. Workaround: Open the old note in Granola and paste its text into the chat.
+- A note the team can see?: Adding a note to a folder shows it to everyone with access to that folder. Workaround: Check who can see the folder before filing a client note there.
+
+#### FR
+
+Verdict : Si tes réunions sont déjà dans Granola, branche-le : une question remplace dix notes à ouvrir. Commence avec l'offre gratuite. Passe à la payante si les citations exactes te manquent.
+
+Situations :
+- Le suivi après l'appel : Le suivi part pendant que c'est frais. Demandez : « À partir de l'appel d'aujourd'hui avec Studio Martin, écris l'e-mail de suivi. Je le relis avant de l'envoyer. »
+- La décision contestée : Une date et une réunion, pas un souvenir. Demandez : « Retrouve quand on a parlé de la date de mise en ligne et ce qui a été convenu. »
+- Le bilan d'un client : Tout le dossier en une page. Demandez : « Résume où en est Studio Martin sur tous nos appels : fait, promis, en attente. »
+
+Conseils :
+- Vérifie le compte connecté : Demande quel compte est connecté avant ta première recherche. Un mauvais espace donne des réponses vides, sans prévenir.
+
+Pièges :
+- Une vieille réunion est introuvable ? : L'offre gratuite ne montre à l'assistant que les notes récentes. Parade : Ouvre l'ancienne note dans Granola et colle son texte dans la discussion.
+- Une note visible par l'équipe ? : Ajouter une note à un dossier la montre à tous ceux qui ont accès au dossier. Parade : Demande qui voit le dossier avant d'y ranger une note de client.
+
+Sources:
+- https://docs.granola.ai/help-center/sharing/integrations/mcp
+- https://claude.com/marketplace/plugins/granola
+
+### HeyGen MCP (HeyGen)
+
+- Sheet: https://tooltrim.com/en/mcp/heygen-mcp · https://tooltrim.com/fr/mcp/heygen-mcp
+- Publisher: HeyGen · checked on 2026-12-26
+
+#### EN
+
+Verdict: For explainer videos or translations, HeyGen inside your assistant saves you many clicks. Get the script approved before you start rendering. Always ask for the consent of the person filmed.
+
+Situations:
+- Present an offer: A video to put on your page. Ask: “Write a short script about my website redesign offer. Once I approve, make the video.”
+- Training in two languages: The Spanish client follows without subtitles. Ask: “Translate this training video into Spanish and keep the meaning of each step.”
+- A take full of hesitation: A clean take, without starting over. Ask: “Remove the filler words and long silences from this video.”
+
+Tips:
+- Start from a template: Create a template in HeyGen, with areas to fill in. The assistant changes the text and keeps your layout.
+
+Pitfalls:
+- Someone else's face?: An avatar made from a real person needs their consent, through a HeyGen link they approve. Workaround: Ask for it before filming, or use a public avatar.
+- A video deleted by mistake?: Deletion is permanent, files included. Workaround: Refuse deletions in the chat and do them in HeyGen.
+
+#### FR
+
+Verdict : Pour des vidéos d'explication ou des traductions, HeyGen dans l'assistant t'évite bien des clics. Fais valider le script avant de lancer le rendu. Demande toujours l'accord de la personne filmée.
+
+Situations :
+- Présenter une offre : Une vidéo à mettre sur ta page. Demandez : « Écris un script court sur mon offre de refonte de site. Après mon accord, fais la vidéo. »
+- Une formation en deux langues : Le client espagnol suit sans sous-titres. Demandez : « Traduis cette vidéo de formation en espagnol et garde le sens de chaque étape. »
+- Une prise pleine d'hésitations : Une prise nette, sans recommencer. Demandez : « Retire les hésitations et les longs silences de cette vidéo. »
+
+Conseils :
+- Pars d'un modèle : Crée un modèle dans HeyGen, avec des zones à remplir. L'assistant change le texte et garde ta mise en page.
+
+Pièges :
+- Le visage de quelqu'un d'autre ? : Un avatar tiré d'une vraie personne demande son accord, par un lien que HeyGen lui envoie valider. Parade : Demande cet accord avant le tournage, ou prends un avatar public.
+- Une vidéo effacée par erreur ? : La suppression est définitive, fichiers compris. Parade : Refuse les suppressions dans la discussion et fais-les dans HeyGen.
+
+Sources:
+- https://developers.heygen.com/docs/mcp
+- https://developers.heygen.com/docs/mcp/claude
+
 ### HubSpot MCP server (HubSpot)
 
 - Sheet: https://tooltrim.com/en/mcp/hubspot-mcp · https://tooltrim.com/fr/mcp/hubspot-mcp
@@ -966,6 +1130,47 @@ Pièges :
 Sources:
 - https://www.jotform.com/mcp/
 - https://claude.com/marketplace/plugins/jotform
+
+### Kit MCP (Kit)
+
+- Sheet: https://tooltrim.com/en/mcp/kit-mcp · https://tooltrim.com/fr/mcp/kit-mcp
+- Publisher: Kit · checked on 2026-12-26
+
+#### EN
+
+Verdict: On a paid Kit plan, plug it in first to understand your list. Drafts come next. Review every subscriber change, because it alters your real list.
+
+Situations:
+- Find the right subject line: Ideas drawn from your own figures. Ask: “Compare my latest broadcasts. Which kinds of subject line work best? Suggest three ideas for Tuesday.”
+- Welcome new subscribers: A welcome series to review. Ask: “Prepare a welcome sequence from my best emails. Leave everything as a draft.”
+- Tidy up the list: A list you can read at last. Ask: “List my tags with no activity and those that overlap. Change nothing.”
+
+Tips:
+- Ask for a plan first: For a subscriber change, ask how many people are affected. Approve afterwards.
+
+Pitfalls:
+- A live page has changed?: The assistant can edit a landing page and publish the change at once. Workaround: Ask to see the new text before any edit.
+- Does your team have access too?: Other users on your account can connect their own assistant. Workaround: Review the list of users in Kit before you start.
+
+#### FR
+
+Verdict : Avec une offre Kit payante, branche-le d'abord pour comprendre ta liste. Les brouillons viennent ensuite. Relis chaque tri d'abonnés, car il change ta vraie liste.
+
+Situations :
+- Trouver le bon objet : Des idées tirées de tes propres chiffres. Demandez : « Compare mes derniers envois. Quels types d'objet marchent le mieux ? Propose trois idées pour mardi. »
+- Accueillir les nouveaux inscrits : Une série de bienvenue à relire. Demandez : « Prépare une séquence de bienvenue à partir de mes meilleurs e-mails. Laisse tout en brouillon. »
+- Faire le ménage dans la liste : Une liste enfin lisible. Demandez : « Liste mes étiquettes sans activité et celles qui font double emploi. Ne change rien. »
+
+Conseils :
+- Demande un plan avant l'action : Pour un tri d'abonnés, demande combien de personnes sont touchées. Donne ton accord ensuite.
+
+Pièges :
+- Une page en ligne a changé ? : L'assistant peut modifier une page de capture et publier le changement aussitôt. Parade : Demande à voir le nouveau texte avant toute modification.
+- Ton équipe a aussi accès ? : Les autres utilisateurs de ton compte peuvent brancher leur propre assistant. Parade : Relis la liste des utilisateurs dans Kit avant de commencer.
+
+Sources:
+- https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools
+- https://developers.kit.com/mcp/kit-mcp
 
 ### Linear MCP (Linear)
 
@@ -1839,6 +2044,47 @@ Sources:
 - https://claude.com/docs/connectors/slack
 - https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities
 - https://forum.cursor.com/t/slack-mcp-oauth-requests-may-2026-scopes-but-slack-marks-them-unapproved-so-cursor-only-exposes-old-14-tools/165743
+
+### Squarespace MCP (Squarespace)
+
+- Sheet: https://tooltrim.com/en/mcp/squarespace-mcp · https://tooltrim.com/fr/mcp/squarespace-mcp
+- Publisher: Squarespace · checked on 2026-12-26
+
+#### EN
+
+Verdict: For a Squarespace store, it is handy day to day: orders, contacts, products. For the site's pages, stay in the editor. You can try the domain search without an account.
+
+Situations:
+- Name a new project: Names you can actually take. Ask: “Suggest names for a ceramics studio and check which domains are free.”
+- The morning shipments: You know which parcel comes first. Ask: “Show this week's pending orders, from oldest to newest.”
+- The customer who writes in: An accurate reply, without digging. Ask: “Find this customer's order history and prepare a reply. I will send it myself.”
+
+Tips:
+- Name the site: If you run several sites, say which one in your first request. The assistant then keeps that choice.
+
+Pitfalls:
+- An order's address has changed?: The assistant can edit a real order, delivery included. Workaround: Have it read back the number and the new address before you accept.
+- A different domain price?: The price shown in the chat may not be the latest. Workaround: Trust the price on Squarespace's checkout page.
+
+#### FR
+
+Verdict : Pour une boutique Squarespace, il est pratique au quotidien : commandes, contacts, produits. Pour les pages du site, reste dans l'éditeur. La recherche de domaine s'essaie sans compte.
+
+Situations :
+- Nommer un nouveau projet : Des noms que tu peux vraiment prendre. Demandez : « Propose des noms pour un atelier de céramique et vérifie quels domaines sont libres. »
+- Les envois du matin : Tu sais quel colis faire d'abord. Demandez : « Montre les commandes en attente de cette semaine, de la plus ancienne à la plus récente. »
+- Le client qui écrit : Une réponse juste, sans fouiller. Demandez : « Retrouve l'historique de commandes de ce client et prépare une réponse. Je l'enverrai moi-même. »
+
+Conseils :
+- Nomme le site : Si tu gères plusieurs sites, écris lequel dès la première demande. L'assistant garde ce choix ensuite.
+
+Pièges :
+- L'adresse d'une commande a changé ? : L'assistant peut modifier une vraie commande, livraison comprise. Parade : Fais-lui relire le numéro et la nouvelle adresse avant d'accepter.
+- Un prix de domaine différent ? : Le prix affiché dans la discussion peut ne pas être le dernier. Parade : Fie-toi au prix de la page de paiement de Squarespace.
+
+Sources:
+- https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant
+- https://claude.com/marketplace/plugins/squarespace
 
 ### Stripe MCP (Stripe)
 
