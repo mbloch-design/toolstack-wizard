@@ -1,3 +1,15 @@
+## 2026-12-29 · Ma stack · Une raison de revenir : échéances, puis alerte par e-mail (branche `claude/project-thread-pb6o88`, local)
+
+- Demande de Michael : des visiteurs qui reviennent et des comptes créés, pour les freelances. Le référencement est confié à Codex.
+- Constat : du 30/10 au 26/12, le catalogue ne montre que trois outils au prix modifié. Xero est une vraie hausse annoncée ; WeTransfer est une correction de source ; DisplaySwitcher n'est pas vérifié. Une alerte de prix seule serait presque muette ; un renouvellement, lui, arrive à coup sûr.
+- Échéances : la fiche d'un outil payant de Ma stack accepte une date (renouvellement annuel ou fin d'essai) et la donne à l'agenda (`.ics`, une semaine avant). Tuile « À venir ». Champ facultatif `renewals` de la stack v4, sans changement du validateur SQL.
+- Alerte par e-mail, éteinte par défaut (`VITE_STACK_ALERTS_ENABLED`, `STACK_ALERTS_ENABLED`) : case jamais cochée d'avance, dans la tuile et dans les paramètres du compte. Une semaine avant une date, ou quand un éditeur annonce un prix. Les prix viennent de `src/lib/priceChanges.ts`, rempli à la main après lecture de la page officielle, jamais d'un écart entre deux relevés.
+- Arrêt en un clic sans connexion ; ouvrir le lien n'arrête rien. Chaque ligne n'est envoyée qu'une fois. Activation : `docs/STACK_ACCOUNT_OPERATIONS.md`, « Alertes de Ma stack ».
+- Migration renumérotée `20261229170000` à la réunion : `20261229150000` était déjà pris par la lecture de Ma stack par un assistant.
+- Données structurées des comparatifs : l'auteur est ToolTrim, sans nom de personne (Michael : « Non, rester anonyme »).
+- Aucun e-mail réel envoyé, aucune migration appliquée, aucun compte créé.
+- Vérifié : `typecheck`, `npx vitest run` (1 268), `test:api`, `test:ma-stack` (236), `test:accounts:db`, `test:alerts:db`, `lint:ds`, e2e Ma stack et barre latérale (16), e2e comptes (52 sur 53 : « late A response… » échoue aussi sans ces changements, sur `7bb25219`). Non lancé : `test:ds`.
+
 ## 2026-12-29 · Agents · « Connecter mon assistant » (branche `claude/copier-ma-stack`)
 
 - Demande de Michael, d'après la fenêtre de Toolfolio, dans le style ToolTrim : trois étapes, un bouton qui copie la ligne, le guide. Bouton secondaire sur l'accueil, principal en haut d'Outils pour l'IA, et dans la page Ma stack. La fenêtre se charge au premier clic. Mesure : `assistant_connect_open`, `assistant_connect_copy`.

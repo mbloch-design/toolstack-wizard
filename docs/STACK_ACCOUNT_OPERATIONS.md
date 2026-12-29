@@ -66,6 +66,18 @@ L'API `/api/reviews` n'est pas une fonction Vercel de plus (le Hobby plafonne à
 
 `npm run test:accounts:db` exécute migration, assertions SQL et rollback sur PGlite PostgreSQL 18.6. Le contrôleur a aussi exécuté le même SQL sur PostgreSQL 17.5 embarqué. Ces preuves ne couvrent pas GoTrue, PostgREST, les conseillers Supabase ou deux connexions SQL indépendantes.
 
+### Alertes de Ma stack : préparées le 29 décembre 2026, éteintes
+
+Rien ne part tant que ces étapes ne sont pas faites, chacune avec l'accord de Michael :
+
+1. Appliquer `supabase/migrations/20261229170000_stack_alerts.sql` (additive ; retour arrière dans `supabase/rollback/`). Test local : `npm run test:alerts:db`.
+2. Expéditeur : `alertes@tooltrim.com` (`ALERT_FROM` dans `api/_stack-alert-mail.ts`), sur le domaine déjà vérifié chez Resend. Les réponses vont à `contact@tooltrim.com`.
+3. Variables Vercel : `STACK_ALERTS_ENABLED=true`, `VITE_STACK_ALERTS_ENABLED=true`, `CRON_SECRET` (16 caractères ou plus). `RESEND_API_KEY` existe déjà.
+4. Tâche quotidienne dans `vercel.json` : `"crons": [{ "path": "/api/account-profile?resource=stack-alerts&mode=daily", "schedule": "0 7 * * *" }]`. Volontairement absente pour l'instant.
+5. Essai sur le seul compte de Michael avant d'ouvrir à tous.
+
+L'envoi s'arrête à 80 messages par jour (`DAILY_LIMIT`), car l'offre gratuite de Resend en permet 100, partagés avec les autres e-mails du site ; le reste part le lendemain. Pour annoncer un prix, ajouter une ligne à `src/lib/priceChanges.ts` après lecture de la page officielle.
+
 ### Usage, métier et tarif journalier : migrations du 23 octobre 2026
 
 Deux migrations à appliquer dans cet ordre, après les quatre précédentes :

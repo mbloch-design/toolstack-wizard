@@ -96,6 +96,7 @@
     "test:accounts:db": "node scripts/test-accounts-db.mjs",
     "test:reviews:db": "node scripts/test-reviews-db.mjs",
     "test:assistant:db": "node scripts/test-assistant-db.mjs",
+    "test:alerts:db": "node scripts/test-stack-alerts-db.mjs",
     "test:accounts:runtime": "node --test scripts/accounts-runtime.test.mjs",
     "audit:typo": "node scripts/audit-typo-ma-stack.mjs",
     "audit:typo-ds": "node scripts/audit-typo-ds.mjs",

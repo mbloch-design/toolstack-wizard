@@ -54,7 +54,8 @@ import { stackForAssistant } from "@/lib/stackExport";
 import ConnectAssistantButton from "@/components/agents/ConnectAssistantButton";
 import { convertAmount, formatAmount } from "@/lib/currencyRates";
 import { pairKey, useStackDecisions } from "@/hooks/useStackDecisions";
-import { trackEvent } from "@/lib/analytics";
+import { trackEvent, whenAnalyticsReady } from "@/lib/analytics";
+import { useStackRenewals } from "@/hooks/useStackRenewals";
 import { getExplorerHref } from "@/lib/toolExploration";
 import { SEO_BASE, setHreflang, setNoindex, setSeoTags } from "@/lib/seo";
 
@@ -113,6 +114,15 @@ export default function CartPage() {
     id = requestAnimationFrame(land);
     return () => cancelAnimationFrame(id);
   }, []);
+  const { renewals } = useStackRenewals();
+  const [renewalSlug, setRenewalSlug] = useState<string | null>(null);
+  // Back from a reminder (?rappel=agenda or email): counted once, then the address is clean again.
+  useEffect(() => {
+    const from = params.get("rappel");
+    if (from !== "agenda" && from !== "email") return;
+    const next = new URLSearchParams(params); next.delete("rappel"); setParams(next, { replace: true });
+    return whenAnalyticsReady(() => trackEvent("stack_reminder_return", { source: from }));
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const [domainFilter, setDomainFilter] = useState("all");
   const [searchOpen, setSearchOpen] = useState(false);
   const [query, setQuery] = useState("");
@@ -349,7 +359,8 @@ export default function CartPage() {
     }
   }, [selectedSlug, selected, state.pinnedToolSlugs, params, setParams]);
 
-  function selectTool(slug: string, editCost = false) {
+  function selectTool(slug: string, editCost = false, renewal = false) {
+    setRenewalSlug(renewal ? slug : null);
     setCostEditorRequest(previous => editCost ? {slug, sequence:(previous?.sequence ?? 0) + 1, scope:reviewScope, epoch:reviewEpoch} : null);
     const target = lookup.get(slug);
     if (target && !visibleIds.has(target.id)) setDomainFilter("all");
@@ -360,6 +371,7 @@ export default function CartPage() {
   }
   function closeInspector() {
     setCostEditorRequest(null);
+    setRenewalSlug(null);
     const selectedId = selected?.id;
     if (!lastToolButton.current?.isConnected && selectedId) {
       lastToolButton.current = document.querySelector<HTMLButtonElement>(`[data-tool-id="${CSS.escape(selectedId)}"]`);
@@ -533,6 +545,8 @@ export default function CartPage() {
           onReviewTools={() => { document.getElementById("ms-all-title")?.scrollIntoView({ block: "start", behavior: reducedMotion() ? "auto" : "smooth" }); document.getElementById("ms-all-title")?.focus({ preventScroll: true }); }}
           areas={areaCosts.map((area) => ({ id: area.id, label: area.id === "assist" ? t("IA", "AI") : area.label, amount: area.cost, color: colorOf(area.id), tools: (mapTerritories.find((territory) => territory.id === area.id)?.tools || []).map((tool) => ({ tool, amount: monthlyOf(tool) })).filter((row) => row.amount > 0).sort((x, y) => y.amount - x.amount) }))}
           spend={selectedTools.filter((tool) => monthlyOf(tool) > 0).map((tool) => ({ tool, amount: monthlyOf(tool) })).sort((x, y) => y.amount - x.amount)}
+          renewals={selectedTools.map((tool) => ({ tool, renewal: renewals[toolKey(tool)] }))}
+          onRenewal={(tool) => { lastToolButton.current = document.activeElement instanceof HTMLButtonElement ? document.activeElement : null; selectTool(toolKey(tool), false, true); }}
           items={deckItems} reviewFindingKey={reviewingFinding?.key} saved={saved} toReview={overlapScore.doubleTotal} resolved={resolved} history={history}
           onAddTool={() => { setEditing(false); setSearchOpen(true); requestAnimationFrame(() => document.getElementById("ms-search")?.scrollIntoView({ block: "center" })); }}
           trades={mapTerritories.filter((territory) => territory.tools.length > 0).length}
@@ -600,7 +614,7 @@ export default function CartPage() {
           onAdd={(tool, origin) => addToStack(toolKey(tool), tool.name, { origin, onAdded: () => trackEvent("stack_reco_add", { tool: toolKey(tool) }) })} />
       </Page>
 
-      <StackToolSheet key={`${reviewScope}:${reviewEpoch}`} editCostRequest={costEditorRequest?.scope === reviewScope && costEditorRequest.epoch === reviewEpoch ? costEditorRequest : null} tool={selected || null} detail={resolved} pairs={overlapScore.pairs} categories={categories} paid={plans} currency={currency} prefix={prefix} lang={lang}
+      <StackToolSheet key={`${reviewScope}:${reviewEpoch}`} openRenewal={!!selected && renewalSlug === toolKey(selected)} editCostRequest={costEditorRequest?.scope === reviewScope && costEditorRequest.epoch === reviewEpoch ? costEditorRequest : null} tool={selected || null} detail={resolved} pairs={overlapScore.pairs} categories={categories} paid={plans} currency={currency} prefix={prefix} lang={lang}
         catalog={tools} stackIds={existingIds}
         onClose={closeInspector} onReturnFocus={() => { if (lastToolButton.current?.isConnected) lastToolButton.current.focus({ preventScroll: true }); }} onSelect={selectTool}
         onRemove={() => selected && removeTool(state.pinnedToolSlugs.find((slug) => lookup.get(slug)?.id === selected.id) || toolKey(selected), selected.name)} />

@@ -1,3 +1,4 @@
+import { STACK_ALERTS_ENABLED } from "@/config/features";
 import { useEffect } from "react";
 import { useLang } from "@/hooks/useLang";
 import { setSeoTags, setHreflang, setNoindex, cleanupSeo, SEO_BASE } from "@/lib/seo";
@@ -41,7 +42,7 @@ const PrivacyPolicyPage = () => {
               <li>{t("Outils sélectionnés dans le diagnostic", "Tools selected in the diagnostic")}</li>
               <li>{t("Profil utilisateur (type d'activité, maturité tech)", "User profile (activity type, tech maturity)")}</li>
               <li>{t("Pour votre compte : adresse e-mail, nom d’affichage et, si vous utilisez Google ou GitHub, les informations d’identité de base transmises par ce fournisseur, dont votre avatar.", "For your account: email address, display name and, when signing in with Google or GitHub, the basic identity information provided by that service, including your avatar.")}</li>
-              <li>{t("Pour votre stack sauvegardée : outils, abonnements et montants renseignés, choix et usages déclarés, ainsi que votre métier et votre tarif journalier si vous les indiquez.", "For your saved stack: tools, recorded plans and amounts, declared choices and usage, plus your trade and daily rate if you provide them.")}</li>
+              <li>{t("Pour votre stack sauvegardée : outils, abonnements et montants renseignés, choix et usages déclarés, ainsi que votre métier, votre tarif journalier et vos dates de renouvellement si vous les indiquez.", "For your saved stack: tools, recorded plans and amounts, declared choices and usage, plus your trade, daily rate and renewal dates if you provide them.")}</li>
               <li>{t("Signaux de mesure limités sans cookies via Google Analytics ; dans l’EEE, au Royaume-Uni et en Suisse, cookies et interactions détaillées uniquement après consentement", "Limited cookieless measurement signals via Google Analytics; in the EEA, the UK and Switzerland, cookies and detailed interactions only after consent")}</li>
             </ul>
           </section>
@@ -51,6 +52,7 @@ const PrivacyPolicyPage = () => {
             <ul className="space-y-1 pl-4 list-disc">
               <li>{t("Générer vos résultats de diagnostic personnalisés", "Generate your personalized diagnostic results")}</li>
               <li>{t("Vous connecter à votre espace, retrouver votre stack sur vos appareils et envoyer les e-mails nécessaires à la confirmation ou à la récupération de votre compte.", "Sign you in to your space, make your stack available across devices and send the emails needed to confirm or recover your account.")}</li>
+              {STACK_ALERTS_ENABLED && <li>{t("Si vous le demandez, vous prévenir par e-mail avant un renouvellement ou quand un éditeur annonce un nouveau prix. Chaque message contient un lien pour arrêter.", "If you ask for it, tell you by email before a renewal or when a publisher announces a new price. Every message carries a link to stop.")}</li>}
               <li>{t("Améliorer la qualité de nos recommandations", "Improve the quality of our recommendations")}</li>
               <li>{t("Vous recontacter si vous avez opté pour le suivi", "Follow up if you opted in for communication")}</li>
               <li>{t("Analyser le trafic du site de manière agrégée", "Analyze site traffic in aggregate")}</li>

@@ -7,3 +7,6 @@ export const STACK_ASSISTANT_ENABLED = STACK_ACCOUNT_ENABLED && import.meta.env.
 
 export const ACCOUNT_GOOGLE_ENABLED = import.meta.env.VITE_ACCOUNT_GOOGLE_ENABLED === "true";
 export const ACCOUNT_GITHUB_ENABLED = import.meta.env.VITE_ACCOUNT_GITHUB_ENABLED === "true";
+
+/** E-mail alerts of Ma stack (29/12/2026): off until the sending is set up; the server has its own STACK_ALERTS_ENABLED. */
+export const STACK_ALERTS_ENABLED = import.meta.env.VITE_STACK_ALERTS_ENABLED === "true";

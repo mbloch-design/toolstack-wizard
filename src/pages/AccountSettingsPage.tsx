@@ -12,6 +12,7 @@ import AccountPageFrame from "@/components/account/AccountPageFrame";
 import ConnectedAssistants from "@/components/account/ConnectedAssistants";
 import { STACK_ASSISTANT_ENABLED } from "@/config/features";
 import AccountStackStatus from "@/components/account/AccountStackStatus";
+import StackAlertOptIn from "@/components/stack/StackAlertOptIn";
 import { accountErrorMessage } from "@/components/account/accountMessages";
 import { accountPath } from "@/lib/accountPaths";
 import {
@@ -426,6 +427,7 @@ export default function AccountSettingsPage() {
             </div>
             <div className="ac-section-content">
               <AccountStackStatus key={account.user?.id} />
+              <StackAlertOptIn placement="settings" />
               <div className="ac-actions">
                 <Link className="ac-button" to={`${prefix}/ma-stack`}>
                   {t("Ouvrir Ma stack", "Open My stack")}

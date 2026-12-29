@@ -1,5 +1,6 @@
 import { useLayoutEffect, useRef, useState } from "react";
 import StackCostEditor from "@/components/stack/StackCostEditor";
+import StackRenewal from "@/components/stack/StackRenewal";
 import { ValueChange, Collapse } from "@/ds/Motion/Motion";
 import Drawer from "@/ds/Drawer/Drawer";
 import Switch from "@/ds/Switch/Switch";
@@ -38,6 +39,8 @@ import { useAgentAssistant } from "@/hooks/useAgentAssistant";
 
 interface Props {
   editCostRequest?: {slug:string;sequence:number}|null;
+  /** Opened from « À venir »: the renewal row is already unfolded. */
+  openRenewal?: boolean;
   /** The stack's summary of the tool: prices and uses come from it (attested nativePrices). */
   tool: ToolSummary | null;
   /** Full catalogue record when loaded, for the description only. */
@@ -57,7 +60,7 @@ interface Props {
   stackIds: Set<string>;
 }
 
-export default function StackToolSheet({ editCostRequest, tool, detail, pairs, categories, paid, currency, prefix, lang, onClose, onReturnFocus, onSelect, onRemove, catalog, stackIds }: Props) {
+export default function StackToolSheet({ editCostRequest, openRenewal, tool, detail, pairs, categories, paid, currency, prefix, lang, onClose, onReturnFocus, onSelect, onRemove, catalog, stackIds }: Props) {
   const en = lang === "en";
   const [assistant] = useAgentAssistant();
   const [editing, setEditing] = useState<string | null>(null);
@@ -139,6 +142,8 @@ export default function StackToolSheet({ editCostRequest, tool, detail, pairs, c
                         closeCostEditor();
                       }} />
                   </CardPanel></Collapse>
+                  {/* A free trial counts too: only a tool with nothing to pay ever has no date. */}
+                  {cost.kind !== "free" && <StackRenewal key={slug} slug={slug} name={tool.name} lang={lang} startOpen={openRenewal} />}
                 </>;
               })()}
             </CostCard>

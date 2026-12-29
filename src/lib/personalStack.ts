@@ -2,6 +2,7 @@ import { normalizeToolCartState, type ToolCartState, type StackNeed } from "./st
 import type { PlanChoice } from "./stackPlanChoice.js";
 import { normalizeStackDecisions, type StackDecision } from "./stackDecisions.js";
 import { isCurrency } from "./currencyRates.js";
+import { isRenewal, type Renewal } from "./stackRenewals.js";
 
 export type PersonalStackV4 = {
   version: 4;
@@ -14,6 +15,8 @@ export type PersonalStackV4 = {
   trade: Trade | null;
   /** The person's daily rate, from the onboarding: it prices their time in recommendations. */
   dailyRate: DailyRate | null;
+  /** Renewal or trial-end date of a tool, written by the person. Left out while empty: older snapshots stay identical. */
+  renewals?: Record<string, Renewal>;
 };
 
 export type DailyRate = { amount: number; currency: "EUR" | "USD" | "GBP" };
@@ -86,6 +89,12 @@ function usageLevels(value: unknown): Record<string, UsageLevel> {
   }));
 }
 
+function renewalDates(value: unknown): Record<string, Renewal> {
+  if (!isRecord(value)) return {};
+  return Object.fromEntries(Object.entries(value).flatMap(([slug, renewal]) =>
+    isString(slug) && isRenewal(renewal) ? [[slug, { date: renewal.date, repeat: renewal.repeat }]] : []));
+}
+
 function copyChoice(choice: PlanChoice): PlanChoice {
   return {
     source: choice.source, amount: choice.amount, currency: choice.currency, period: choice.period,
@@ -136,6 +145,7 @@ export function normalizePersonalStack(input: unknown): PersonalStackV4 {
   const billing = envelope && isRecord(envelope.billing) ? envelope.billing : {};
   const choices = isRecord(billing.choices) ? billing.choices : {};
   const decisions = normalizeStackDecisions(envelope?.decisions);
+  const renewals = renewalDates(envelope?.renewals);
   return {
     version: 4,
     selection: normalizeToolCartState(envelope ? envelope.selection : input),
@@ -155,6 +165,7 @@ export function normalizePersonalStack(input: unknown): PersonalStackV4 {
     usage: usageLevels(envelope?.usage),
     trade: isTrade(envelope?.trade) ? envelope.trade : null,
     dailyRate: isDailyRate(envelope?.dailyRate) ? { amount: envelope.dailyRate.amount, currency: envelope.dailyRate.currency } : null,
+    ...(Object.keys(renewals).length > 0 ? { renewals } : {}),
   };
 }
 
@@ -204,6 +215,10 @@ export function validatePersonalStack(input: unknown): PersonalStackV4 {
   // Optional too; when sent, null or one of the known trades.
   if (input.trade !== undefined) requireValid(input.trade === null || isTrade(input.trade), "trade");
   if (input.dailyRate !== undefined) requireValid(input.dailyRate === null || isDailyRate(input.dailyRate), "dailyRate");
+  if (input.renewals !== undefined) {
+    requireValid(isRecord(input.renewals), "renewals");
+    for (const [slug, renewal] of Object.entries(input.renewals)) requireValid(isString(slug) && isRenewal(renewal), `renewals.${slug}`);
+  }
   return normalizePersonalStack(input);
 }
 
@@ -287,6 +302,7 @@ export function mergeAnonymousDraft(saved: PersonalStackV4, draft: PersonalStack
     // Same rule: the account's trade wins, the draft fills it in when the account has none.
     trade: retained.trade ?? incoming.trade,
     dailyRate: retained.dailyRate ?? incoming.dailyRate,
+    renewals: { ...Object.fromEntries(Object.entries(incoming.renewals ?? {}).filter(([slug]) => selected.has(slug))), ...retained.renewals },
   });
 }
 

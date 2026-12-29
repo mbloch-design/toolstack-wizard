@@ -47,6 +47,8 @@ import { Link } from "@/lib/routerLinks";
 import { trackEvent } from "@/lib/analytics";
 import { Clock, Copy, Euro, FolderKanban, Globe, MessagesSquare, Palette, PiggyBank, Plus, Receipt, Wallet } from "@/lib/icons";
 import { Checkpoints, SpendBar, TradeMap } from "@/ds/StackBoard/StackBoard";
+import StackUpcoming from "@/components/stack/StackUpcoming";
+import type { Renewal } from "@/lib/stackRenewals";
 import StackProfile from "@/components/stack/StackProfile";
 import { FigureCard, FigureCards } from "@/ds/Catalog/Catalog";
 import { useNavigate } from "react-router-dom";
@@ -123,6 +125,10 @@ interface Props {
   welcome?: StackWelcome & { titleRef?: Ref<HTMLHeadingElement>; action?: ReactNode; secondary?: ReactNode };
   /** The hub /agents, where the assistant finding's detail lives (one row per tool), with the page's language prefix. */
   agentsHref?: string;
+  /** Every tool with the renewal or trial-end date the person wrote, if any. */
+  renewals?: { tool: ToolSummary; renewal: Renewal | undefined }[];
+  /** Opens a tool's sheet on its date. */
+  onRenewal?: (tool: ToolSummary) => void;
 }
 
 export type FitRow = { tool: ToolSummary; cost: number; usage?: number; setUsage: (value: number | null) => void; detailHref: string };
@@ -133,7 +139,7 @@ export type FitRow = { tool: ToolSummary; cost: number; usage?: number; setUsage
 // costs, then the one thing to decide now, then, quietly, what comes next.
 // Settling the current finding brings the next one in; once nothing is left,
 // the space becomes the summary of what was decided and what it saved.
-export default function StackFindings({ lang, currency = "EUR", converted = false, total, format, spend, areas, toolCount, freeTools = [], fit, items, reviewFindingKey, saved, toReview, resolved, history, onAddTool, onReviewTools, exploreHref, guide, hourly, welcome, trades, gaps = [], covered = [], territories = [], agentsHref }: Props) {
+export default function StackFindings({ lang, currency = "EUR", converted = false, total, format, spend, areas, toolCount, freeTools = [], fit, items, reviewFindingKey, saved, toReview, resolved, history, onAddTool, onReviewTools, exploreHref, guide, hourly, welcome, trades, gaps = [], covered = [], territories = [], agentsHref, renewals = [], onRenewal }: Props) {
   const fr = lang === "fr";
   const t = (a: string, b: string) => (fr ? a : b);
   const navigate = useNavigate();
@@ -497,6 +503,7 @@ export default function StackFindings({ lang, currency = "EUR", converted = fals
                 note={converted ? t(`Montants convertis au taux de référence du ${rateDate}.`, `Amounts converted at the reference rate of ${rateDate}.`) : undefined} />} />
           </BentoRow>;
         })()}
+        {onRenewal && <StackUpcoming lang={fr ? "fr" : "en"} entries={renewals} spend={spend} format={format} onOpen={onRenewal} />}
         {(() => {
           // « Votre assistant IA »: a question tile until answered (it leaves once answered, 09/11), then the hub's
           // verdict for this stack, word for word (agentReport); the hub lists every tool to plug in (step 8: the report lives here).
