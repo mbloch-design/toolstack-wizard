@@ -16118,6 +16118,23 @@ img[data-logo-loading] {
 .home-v2 .hv2-stage .hv2-cta-secondary:hover { background: none; border-color: transparent; }
 .home-v2 .hv2-stage .hv2-cta-secondary span { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; padding-bottom: 2px; transition: background-size 220ms ease; }
 .home-v2 .hv2-stage .hv2-cta-secondary:hover span { background-size: 100% 1px; }
+/* « Connecter mon assistant » (29/12/2026): the main call's shape on a light, translucent fill, with the marks of the assistants
+   the guide covers, in one ink. « Explorer les outils » steps down to a quiet link under the two buttons. */
+.home-v2 .hv2-stage .hv2-actions:has(.hv2-cta-assistant) { gap: var(--space-sm); }
+/* The two buttons keep one line: the row may run past the text column, over the start of the glow. */
+@media (min-width: 1400px) { .home-v2 .hv2-stage .hv2-actions:has(.hv2-cta-assistant) { margin-right: -96px; } }
+.home-v2 .hv2-stage .hv2-cta-assistant { display: inline-flex; align-items: center; justify-content: center; gap: 14px; min-height: 52px; padding: 0 22px 0 24px; border: 0; border-radius: var(--radius-pill); background: color-mix(in srgb, var(--color-surface) 78%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--color-text-strong) 12%, transparent), 0 10px 24px -18px rgb(0 0 0 / .35); color: var(--color-text-strong); font: 500 15px/1 var(--font-ui); cursor: pointer; transition: transform 280ms var(--tt-spring), background-color 180ms ease; }
+.home-v2 .hv2-stage .hv2-cta-assistant:hover { background: var(--color-surface); transform: translateY(-1px); }
+.home-v2 .hv2-stage .hv2-cta-assistant:active { transform: scale(.98); transition-duration: 90ms; }
+.home-v2 .hv2-stage .hv2-cta-assistant:focus-visible { outline: 2px solid var(--color-text-strong); outline-offset: 3px; }
+.home-v2 .hv2-assistant-marks { display: inline-flex; align-items: center; gap: 9px; }
+.home-v2 .hv2-assistant-marks svg { width: 18px; height: 18px; fill: currentColor; }
+.home-v2 .hv2-stage .hv2-actions:has(.hv2-cta-assistant) .hv2-cta-secondary { flex-basis: 100%; min-height: 44px; margin-left: 2px; font-size: 14px; }
+@media (max-width: 480px) {
+  .home-v2 .hv2-stage .hv2-actions:has(.hv2-cta-assistant) .hv2-cta, .home-v2 .hv2-stage .hv2-cta-assistant { width: 100%; justify-content: center; }
+  .home-v2 .hv2-stage .hv2-actions:has(.hv2-cta-assistant) .hv2-cta-secondary { justify-content: center; margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .home-v2 .hv2-stage .hv2-cta-assistant { transition: none; } .home-v2 .hv2-stage .hv2-cta-assistant:hover { transform: none; } }
 .home-v2 .hv2-stage .hv2-cta-arrow { width: 16px; height: 16px; stroke-width: 1.6; transition: transform 200ms cubic-bezier(.2, .8, .2, 1); }
 .home-v2 .hv2-stage .hv2-cta:hover .hv2-cta-arrow, .home-v2 .hv2-stage .hv2-cta-secondary:hover .hv2-cta-arrow { transform: translateX(2px); }
 .home-v2 .hv2-stage .hv2-cta:focus-visible, .home-v2 .hv2-stage .hv2-cta-secondary:focus-visible { outline: 2px solid var(--color-text-strong); outline-offset: 3px; }

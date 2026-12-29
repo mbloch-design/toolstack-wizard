@@ -1,3 +1,8 @@
+## 2026-12-29 · Accueil · « Connecter mon assistant » devient un vrai bouton (branche `claude/accueil-assistant`)
+
+- Deuxième bouton clair à côté de « Construire ma stack », avec les logos de Claude et ChatGPT en une seule couleur. « Explorer les outils » devient un lien discret dessous. Boutons pleine largeur sur téléphone.
+- Logos limités aux assistants couverts par le guide : `src/data/assistantGlyphs.ts`.
+
 ## 2026-12-29 · Ma stack · Une raison de revenir : échéances, puis alerte par e-mail (branche `claude/project-thread-pb6o88`, local)
 
 - Demande de Michael : des visiteurs qui reviennent et des comptes créés, pour les freelances. Le référencement est confié à Codex.
