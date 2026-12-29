@@ -33,11 +33,11 @@
         "Vous aimez l'intégration VS Code native."
       ],
       "avoidIf": [
-        "Vous préférez Cursor ou autres éditeurs.",
+        "Tu veux un éditeur construit autour d'un agent, comme Grok Build (ex-Cursor).",
         "Vous voulez une solution IA standalone.",
         "Vous utilisez un éditeur autre que GitHub ou VS Code."
       ],
-      "threshold": "GitHub Copilot s'impose pour équipes GitHub ; solo, Cursor offre plus de puissance IA."
+      "threshold": "Copilot convient si tu gardes ton éditeur ou si tu codes avec Claude ou GPT. Grok Build (ex-Cursor) convient mieux si tu veux un éditeur construit autour d'un agent."
     },
     "pros": [
       "Autocomplétion inline totalement gratuite.",
@@ -65,11 +65,11 @@
         "You like native VS Code integration."
       ],
       "avoidIf": [
-        "You prefer Cursor or other editors.",
+        "You want an editor built around an agent, like Grok Build (ex-Cursor).",
         "You want a standalone AI solution.",
         "You use an editor other than GitHub or VS Code."
       ],
-      "threshold": "GitHub Copilot is standard for GitHub teams; solo, Cursor packs more AI power."
+      "threshold": "Copilot fits if you keep your editor or code with Claude or GPT. Grok Build (ex-Cursor) fits better if you want an editor built around an agent."
     },
     "pros": [
       "Inline autocomplete is completely free.",

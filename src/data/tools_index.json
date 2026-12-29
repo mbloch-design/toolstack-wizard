@@ -17840,12 +17840,12 @@
     "shortDescription": "Assistant IA pour développeurs GitHub : auto-complétion inline, chat code, review, agent mode, et CLI. Juin 2026 : passage à facturation usage-based (crédits) ; suggestions inline gratuites sur tous les plans.",
     "shortDescriptionEn": "AI development assistant for GitHub: inline autocomplete, code chat, review, agent mode, and CLI. June 2026: moved to usage-based billing (credits); inline suggestions free on all plans.",
     "pricing": {
-      "free": "Gratuit : 5 messages/jour (allotment crédit gratuit), suggestions inline gratuites (pas crédit).",
-      "paid": "Free: 0 $ (5 crédits/jour) ; Pro: 10 $/mois (15 $ crédit inclus) ; Pro+: 39 $/mois (70 $ crédit inclus) ; Max: 100 $/mois (200 $ crédit inclus) ; Business: 19 $/seat/mois"
+      "free": "Plan gratuit : 2 000 complétions par mois, avec un usage limité du chat et de l'agent.",
+      "paid": "Pro : 10 $/mois (15 $ de crédits) ; Pro+ : 39 $/mois (70 $ de crédits) ; Max : 100 $/mois (200 $ de crédits) ; Business : 19 $/mois par personne."
     },
     "pricingEn": {
-      "free": "Gratuit : 5 messages/jour (allotment crédit gratuit), suggestions inline gratuites (pas crédit).",
-      "paid": "Free: 0 $ (5 crédits/jour) ; Pro: 10 $/mois (15 $ crédit inclus) ; Pro+: 39 $/mois (70 $ crédit inclus) ; Max: 100 $/mois (200 $ crédit inclus) ; Business: 19 $/seat/mois"
+      "free": "Free plan: 2,000 completions a month, with limited chat and agent usage.",
+      "paid": "Pro: $10/month ($15 of credits); Pro+: $39/month ($70 of credits); Max: $100/month ($200 of credits); Business: $19/month per person."
     },
     "defaultMonthlyPrice": 8.66,
     "compareMonthlyPrice": 7.22,
@@ -17881,9 +17881,9 @@
     ],
     "betterAlternative": {
       "tool": "cursor",
-      "reason": "Cursor intègre Copilot et ajoute la compréhension du codebase entier + chat contextuel",
+      "reason": "Grok Build, l'ancien Cursor, est un éditeur construit autour d'un agent. À choisir si les modèles Grok te suffisent : Claude et GPT s'y paient en plus.",
       "saving": 0,
-      "performanceGain": "Cursor intègre Copilot et ajoute la compréhension du codebase entier + chat contextuel"
+      "performanceGain": "Grok Build, l'ancien Cursor, est un éditeur construit autour d'un agent. À choisir si les modèles Grok te suffisent : Claude et GPT s'y paient en plus."
     }
   },
   {
@@ -38462,9 +38462,9 @@
     ],
     "betterAlternative": {
       "tool": "cursor",
-      "reason": "Cursor + Vercel = workflow plus pro et plus rapide pour les projets sérieux",
+      "reason": "Grok Build (ex-Cursor) + Vercel = workflow plus pro et plus rapide pour les projets sérieux",
       "saving": 0,
-      "performanceGain": "Cursor + Vercel = workflow plus pro et plus rapide pour les projets sérieux"
+      "performanceGain": "Grok Build (ex-Cursor) + Vercel = workflow plus pro et plus rapide pour les projets sérieux"
     }
   },
   {
@@ -45555,9 +45555,9 @@
     ],
     "betterAlternative": {
       "tool": "cursor",
-      "reason": "Cursor comprend tout le codebase, pas seulement la ligne courante",
-      "saving": -8,
-      "performanceGain": "Cursor comprend tout le codebase, pas seulement la ligne courante"
+      "reason": "Grok Build, l'ancien Cursor, travaille sur tout le projet avec un agent, pas seulement sur la ligne en cours.",
+      "saving": 3,
+      "performanceGain": "Grok Build, l'ancien Cursor, travaille sur tout le projet avec un agent, pas seulement sur la ligne en cours."
     }
   },
   {
@@ -50532,8 +50532,8 @@
     "slug": "windsurf",
     "name": "Windsurf",
     "categoryId": "ai-general",
-    "shortDescription": "Éditeur de code IA agentique — l'alternative à Cursor avec Cascade AI.",
-    "shortDescriptionEn": "Agentic AI code editor — the Cursor alternative with Cascade AI.",
+    "shortDescription": "Éditeur de code IA agentique — l'alternative à Grok Build (ex-Cursor) avec Cascade AI.",
+    "shortDescriptionEn": "Agentic AI code editor — the Grok Build (ex-Cursor) alternative with Cascade AI.",
     "pricing": {
       "free": "Gratuit avec 25 crédits/mois et accès Cascade",
       "paid": "Pro 15$/mois · Teams 30$/utilisateur/mois · Enterprise 60$/utilisateur"

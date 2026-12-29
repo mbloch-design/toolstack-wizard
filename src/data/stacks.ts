@@ -9257,7 +9257,7 @@ export const STACKS: StackGuide[] = [
     subProfiles: ["ai-coding", "web", "product"],
     stage: "lean",
     budget: "under50",
-    monthlyBudget: 40,
+    monthlyBudget: 24,
     savings: 50,
     risk: "Payer trois outils d'autocomplétion qui tournent tous sur le même dépôt, sans vraiment savoir lequel t'aide le plus.",
     riskEn: "Paying for 3 AI copilots that all do autocompletion on the same repo.",
