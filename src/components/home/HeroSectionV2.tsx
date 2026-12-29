@@ -94,10 +94,6 @@ const HeroSectionV2 = () => {
                   <span className="hv2-assistant-marks" aria-hidden="true">{ASSISTANT_GLYPHS.map(({ name, path }) => <svg key={name} viewBox="0 0 24 24"><path d={path} /></svg>)}</span>
                 </button>
               )} />
-              <Link to={`${prefix}/tools`} className="hv2-cta-secondary">
-                <span>{t("Explorer les outils", "Explore tools")}</span>
-                <ArrowRight className="hv2-cta-arrow" aria-hidden />
-              </Link>
             </div>
           </div>
 
