@@ -7927,7 +7927,7 @@
         "stance": "augmente",
         "aiTools": [
           "luminar-neo",
-          "magnific-ai"
+          "magnific"
         ],
         "augmentEn": "Lightroom is packed with Adobe AI: stunning AI denoise, automatic masking (sky, subject, background), generative object removal. To go further, Luminar Neo pushes AI retouching (sky, portrait) even further, and Magnific handles creative upscaling.",
         "augmentFr": "Lightroom est bourré d'IA Adobe : débruitage IA bluffant, masquage automatique (ciel, sujet, arrière-plan), suppression d'objets générative. Pour aller plus loin, Luminar Neo pousse les retouches IA (ciel, portrait) encore plus loin, et Magnific gère l'upscaling créatif.",
@@ -8390,7 +8390,7 @@
       "aiAngle": {
         "stance": "challenge",
         "aiTools": [
-          "magnific-ai",
+          "magnific",
           "krea-ai",
           "midjourney",
           "canva",
@@ -18484,7 +18484,7 @@
         "stance": "augmente",
         "aiTools": [
           "meshy",
-          "magnific-ai"
+          "magnific"
         ],
         "augmentEn": "Arnold benefits from AI denoising (Noice/OptiX) for faster renders, and generative 3D (Meshy) feeds its scenes. AI is a production accelerator.",
         "augmentFr": "Arnold bénéficie du débruitage IA (Noice/OptiX) pour des rendus plus rapides, et la 3D générative (Meshy) alimente ses scènes. L'IA est un accélérateur de production.",
@@ -52129,7 +52129,7 @@
         "stance": "augmente",
         "aiTools": [
           "meshy",
-          "magnific-ai"
+          "magnific"
         ],
         "augmentEn": "Corona gains speed from AI denoising, and you can bring it generated assets (Meshy) or upscale its outputs (Magnific). AI serves the flow, it does not break it.",
         "augmentFr": "Corona gagne en vitesse grâce au débruitage IA, et tu peux lui amener des assets générés (Meshy) ou upscaler ses sorties (Magnific). L'IA sert le flux, elle ne le casse pas.",
@@ -56503,7 +56503,7 @@
       "aiAngle": {
         "stance": "augmente",
         "aiTools": [
-          "magnific-ai",
+          "magnific",
           "krea-ai"
         ],
         "augmentEn": "D5 already integrates AI to speed up rendering (denoising, automatic vegetation and crowd population). To go further on a hero image, running a D5 export through Magnific or Krea pushes photorealism or restyles the render without starting over.",
@@ -70838,7 +70838,7 @@
       "aiAngle": {
         "stance": "augmente",
         "aiTools": [
-          "magnific-ai",
+          "magnific",
           "krea-ai"
         ],
         "augmentEn": "Enscape's strength is live-sync with Revit, SketchUp or Rhino: what you model updates in real time in the render. AI doesn't play a role there, but it can rework a fixed exported image (Magnific, Krea) for a more polished marketing visual.",
@@ -131811,7 +131811,7 @@
       "aiAngle": {
         "stance": "challenge",
         "aiTools": [
-          "magnific-ai",
+          "magnific",
           "krea-ai"
         ],
         "augmentEn": "Lumion sells a ready-made asset library and a cinematic mood. To push a hero image even further, a pass through Magnific or Krea adds detail and photorealism to a Lumion export.",
@@ -133576,163 +133576,131 @@
     "slug": "magnific",
     "name": "Magnific",
     "category": "creation",
-    "shortDescription": "Magnific (ex-Freepik) réunit l'agrandisseur d'images Magnific, des modèles IA image, vidéo et audio et 250 millions de médias, payés en crédits.",
-    "shortDescriptionEn": "Magnific (formerly Freepik) combines the Magnific image upscaler, AI image, video and audio models and 250M stock assets, paid in credits.",
-    "description": "Magnific est le nouveau nom de Freepik depuis 2026. La plateforme garde l'agrandisseur d'images qui a fait connaître Magnific AI (réglages de créativité, ressemblance et HDR, mode Precision plus fidèle à l'original) et l'entoure d'une suite complète : une trentaine de modèles de génération d'image, vidéo et audio (Magnific One, Nano Banana, Kling, Seedance, Veo, Flux, ElevenLabs…), des outils d'édition, un canevas partagé (Spaces) et plus de 250 millions de photos, vidéos, vecteurs et PSD.",
-    "longDescription": "Magnific est le nouveau nom de Freepik depuis 2026. La plateforme garde l'agrandisseur d'images qui a fait connaître Magnific AI (réglages de créativité, ressemblance et HDR, mode Precision plus fidèle à l'original) et l'entoure d'une suite complète : une trentaine de modèles de génération d'image, vidéo et audio (Magnific One, Nano Banana, Kling, Seedance, Veo, Flux, ElevenLabs…), des outils d'édition, un canevas partagé (Spaces) et plus de 250 millions de photos, vidéos, vecteurs et PSD.\n\nTout se paie en crédits. Premium coûte 12 € HT par mois en annuel (16 € en mensuel) pour 240 000 crédits par an ; un agrandissement Precision en 2K en consomme 90, une image Nano Banana 2 75, cinq secondes de vidéo Kling 3.0 Pro 450. Premium+ (27 €) ajoute des générations illimitées sur certains modèles et l'upscaler Topaz, Pro Starter (66 €) vise la production en volume. Pas d'offre gratuite dans la grille publiée.\n\nCôté écosystème, Magnific s'utilise aussi hors de l'application web : serveur MCP pour Claude et ChatGPT, nœuds ComfyUI, API facturée en crédits, plugins, application de bureau et mobile.",
-    "longDescriptionEn": "Magnific is Freepik's new name since 2026. The platform keeps the upscaler that made Magnific AI known (creativity, resemblance and HDR controls, plus a Precision mode that stays closer to the original) and wraps it in a full suite: about thirty image, video and audio generation models (Magnific One, Nano Banana, Kling, Seedance, Veo, Flux, ElevenLabs…), editing tools, a shared canvas (Spaces) and over 250 million photos, videos, vectors and PSDs.\n\nEverything is paid in credits. Premium costs €12 a month before tax billed yearly (€16 monthly) for 240,000 credits a year; a 2K Precision upscale uses 90, a Nano Banana 2 image 75, five seconds of Kling 3.0 Pro video 450. Premium+ (€27) adds unlimited generations on some models and the Topaz upscaler; Pro Starter (€66) targets volume production. No free plan in the published grid.\n\nBeyond the web app, Magnific plugs into other tools: an MCP server for Claude and ChatGPT, ComfyUI nodes, a credit-billed API, plugins, and desktop and mobile apps.",
+    "shortDescription": "Magnific (ex-Freepik) rassemble l'image, la vidéo, l'audio, l'agrandissement et les médias de stock ; magnific.ai reste réservé aux abonnés existants.",
+    "shortDescriptionEn": "Magnific (formerly Freepik) combines image, video, audio, upscaling and stock; magnific.ai remains available to existing subscribers.",
+    "description": "Magnific est le nouveau nom de Freepik depuis avril 2026. La plateforme magnific.com combine génération et édition d'images, vidéo, audio, agrandissement d'images, canevas de production Spaces et médias de stock. L'ancien service magnific.ai reste accessible aux abonnés existants, qui conservent leurs créations et leurs jetons ; les nouvelles souscriptions passent par magnific.com. Les crédits et projets de l'ancien service ne sont pas à confondre avec ceux de la plateforme actuelle.",
+    "longDescription": "Magnific est le nouveau nom de Freepik depuis avril 2026. La plateforme magnific.com combine génération et édition d'images, vidéo, audio, agrandissement d'images, canevas de production Spaces et médias de stock. L'ancien service magnific.ai reste accessible aux abonnés existants, qui conservent leurs créations et leurs jetons ; les nouvelles souscriptions passent par magnific.com. Les crédits et projets de l'ancien service ne sont pas à confondre avec ceux de la plateforme actuelle.\n\nPour préparer une image client, distingue un agrandissement fidèle (modèle Precision) d'une réinterprétation de détails (modèle Creative). Teste les contours, les textures et les logos sur une zone représentative avant de traiter la série. Spaces permet d'enchaîner génération, retouche et agrandissement sur le même canevas.\n\nLe plan Free permet de découvrir les fonctions de base, avec un usage personnel et attribution. Pour un livrable commercial, la documentation recommande Premium ou supérieur. La grille publique en dollars affiche Premium à 20 $ HT/mois pour 20 000 crédits, Plus à 45 $ HT/mois pour 45 000 crédits et Pro dès 110 $ HT/mois pour 112 500 crédits, en facturation mensuelle. L'annuel a son propre volume de crédits ; vérifie le prix d'engagement et de renouvellement au paiement. Les crédits financent les actions IA, pas les téléchargements de stock. Certains modèles disposent d'un mode Relax sur des plans éligibles, mais ce n'est pas un accès illimité à tous les modèles. Pour un budget réel, multiplie les essais nécessaires par le tarif en crédits affiché pour chaque réglage.",
+    "longDescriptionEn": "Magnific is Freepik's new name since April 2026. The magnific.com platform combines image generation and editing, video, audio, upscaling, Spaces production canvases and stock assets. The original magnific.ai service still serves existing subscribers, who retain their generations and tokens; new subscriptions go through magnific.com. Do not confuse the legacy service's tokens and projects with the current platform's credits and projects.\n\nFor client imagery, distinguish faithful enlargement (Precision) from creative reinterpretation of details (Creative). Check edges, textures and logos on a representative area before processing a batch. Spaces lets you chain generation, editing and upscaling on the same canvas.\n\nThe Free plan provides basic tools for personal use with attribution; for commercial deliverables, the documentation specifies Premium or higher. Public USD monthly rates are $20 before tax for Premium (20,000 credits), $45 for Plus (45,000 credits) and $110 for entry Pro (112,500 credits). Annual billing comes with its own credit allowance; check the commitment and renewal price at checkout. Credits pay for AI actions, not stock downloads. Relax mode covers selected models on eligible plans, not unlimited access to every model. Estimate real cost by multiplying the planned attempts by the displayed credit rate for each setting.",
     "pricing": {
-      "free": "Pas d'offre gratuite dans la grille publiée (seuls des médias de stock gratuits sont proposés).",
-      "paid": "Premium dès 12 €/mois facturés à l'année (16 € en mensuel), 240 000 crédits par an ; Premium+ 27 €, Pro Starter 66 €. Prix HT, usage décompté en crédits."
+      "free": "Free : accès IA et stock limité, usage personnel avec attribution ; pas de licence commerciale.",
+      "paid": "Grille publique USD HT (mensuel) : Premium 20 $, Plus 45 $, Pro dès 110 $. Prix annuels variables selon l'offre et le marché."
     },
     "pricingEn": {
-      "free": "No free plan in the published grid (only free stock assets).",
-      "paid": "Premium from €12/month billed yearly (€16 monthly), 240,000 credits a year; Premium+ €27, Pro Starter €66. Prices before tax, usage counted in credits."
+      "free": "Free: limited AI and stock access, personal use with attribution; no commercial license.",
+      "paid": "Public USD rates before tax (monthly): Premium $20, Plus $45, Pro from $110. Annual rates vary by offer and market."
     },
-    "defaultMonthlyPrice": 12,
+    "defaultMonthlyPrice": 0,
     "pricing_v5": {
       "price_reliability": "high",
       "verification_status": "official_explicit",
-      "verified_on": "2026-10-20",
-      "official_source_url": "https://www.magnific.com/pricing",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://www.magnific.com/pricing?opt=monthly",
       "source_domain": "magnific.com",
       "usage_sensitive": true,
       "location_sensitive": true,
       "compare_plan_name": "Premium",
       "compare_plan_kind": "account",
-      "compare_price_monthly_eur": 12,
+      "compare_price_monthly_eur": null,
       "cautions": [
-        "Facturation en crédits : chaque génération consomme un nombre de crédits qui dépend du modèle et de la résolution (par exemple 90 crédits pour un agrandissement Magnific Precision en 2K, 75 pour une image Nano Banana 2, 450 pour 5 s de vidéo Kling 3.0 Pro). Le coût réel dépend donc de l'usage, pas seulement de l'abonnement.",
-        "Les crédits sont communs à tous les outils (image, vidéo, audio, agrandissement) : un usage vidéo intensif réduit la capacité d'agrandissement.",
-        "En annuel, les crédits sont versés pour 12 mois ; en mensuel, ils sont versés chaque mois. Des recharges de crédits sont possibles.",
-        "Prix relevés en euros, hors TVA ; la page ne propose pas de sélecteur de devise, aucun prix en dollars n'a été vérifié."
+        "Le plan Free est personnel, avec attribution. Vérifier la licence de l'asset et le plan avant livraison.",
+        "Les crédits IA sont mutualisés. Le coût affiché dépend du modèle et des paramètres ; le stock a des limites séparées.",
+        "Les crédits annuels ne sont pas des quotas mensuels ; vérifier expiration et prix de renouvellement.",
+        "La documentation réserve Relax et recharges à certains plans. La grille affiche aussi des avantages pouvant varier selon l'offre : vérifier les conditions dans le compte."
       ],
       "cautionsEn": [
-        "Credit-based billing: each generation burns credits that depend on model and resolution (for example 90 credits for a 2K Magnific Precision upscale, 75 for a Nano Banana 2 image, 450 for 5 s of Kling 3.0 Pro video). Real cost depends on usage, not only on the subscription.",
-        "Credits are shared across every tool (image, video, audio, upscaling): heavy video use cuts upscaling capacity.",
-        "Annual plans grant credits for 12 months; monthly plans grant them each month. Credit top-ups are available.",
-        "Prices observed in euros, before VAT; the page has no currency selector and no dollar price was verified."
+        "Free is personal with attribution; check asset and plan license before delivery.",
+        "AI credits are shared. The displayed cost depends on model and settings; stock has separate limits.",
+        "Annual allowances are not monthly quotas; check expiration and renewal pricing.",
+        "Documentation limits Relax and top-ups to selected plans. Listed perks may vary by offer; verify account terms."
       ],
       "plans": [
         {
-          "planKey": "premium-annual-eur",
-          "displayName": "Premium",
-          "summary": "12 €/mois facturés à l'année (144 € HT), au lieu de 16 € en mensuel.",
+          "planKey": "free",
+          "displayName": "Free",
+          "summary": "Usage personnel, attribution.",
           "featureHighlights": [
-            "240 000 crédits pour l'année, valables 12 mois sans remise à zéro mensuelle."
+            "Accès quotidien limité ; aucun solde de crédits."
           ],
-          "detailsSourceUrl": "https://www.magnific.com/pricing",
+          "detailsSourceUrl": "https://www.magnific.com/ai/docs/plans-and-pricing",
           "pricingUnit": "account",
+          "priceStatus": "free",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": null,
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "premium-monthly-usd",
+          "displayName": "Premium",
+          "summary": "Facturation mensuelle.",
+          "featureHighlights": [
+            "20 000 crédits/mois ; 240 000/an en facturation annuelle distincte."
+          ],
+          "detailsSourceUrl": "https://www.magnific.com/pricing?opt=monthly",
+          "pricingUnit": "account",
+          "priceStatus": "paid",
           "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 12,
-          "nativeCurrency": "EUR",
-          "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
-          "taxInclusion": "ht",
-          "observedMarket": "EU",
-          "observedOn": "2026-10-20",
-          "lastConfirmedOn": "2026-10-20"
-        },
-        {
-          "planKey": "premium-monthly-eur",
-          "displayName": "Premium",
-          "summary": "Sans engagement.",
-          "featureHighlights": [
-            "20 000 crédits par mois."
-          ],
-          "detailsSourceUrl": "https://www.magnific.com/pricing",
-          "pricingUnit": "account",
-          "isFree": false,
-          "isComparePlan": false,
-          "nativeAmount": 16,
-          "nativeCurrency": "EUR",
+          "nativeAmount": 20,
+          "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
           "taxInclusion": "ht",
-          "observedMarket": "EU",
-          "observedOn": "2026-10-20",
-          "lastConfirmedOn": "2026-10-20"
+          "observedMarket": null,
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
-          "planKey": "premium-plus-annual-eur",
-          "displayName": "Premium+",
-          "summary": "27 €/mois facturés à l'année (324 € HT), au lieu de 36 € en mensuel.",
+          "planKey": "plus-monthly-usd",
+          "displayName": "Plus",
+          "summary": "Ancien Premium+.",
           "featureHighlights": [
-            "600 000 crédits pour l'année, générations illimitées sur Nano Banana 2 en 1K, upscalers Magnific et Topaz, licence musique."
+            "45 000 crédits/mois ; 600 000/an en facturation annuelle distincte."
           ],
-          "detailsSourceUrl": "https://www.magnific.com/pricing",
+          "detailsSourceUrl": "https://www.magnific.com/pricing?opt=monthly",
           "pricingUnit": "account",
+          "priceStatus": "paid",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 27,
-          "nativeCurrency": "EUR",
-          "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
-          "taxInclusion": "ht",
-          "observedMarket": "EU",
-          "observedOn": "2026-10-20",
-          "lastConfirmedOn": "2026-10-20"
-        },
-        {
-          "planKey": "premium-plus-monthly-eur",
-          "displayName": "Premium+",
-          "summary": "Sans engagement.",
-          "featureHighlights": [
-            "45 000 crédits par mois."
-          ],
-          "detailsSourceUrl": "https://www.magnific.com/pricing",
-          "pricingUnit": "account",
-          "isFree": false,
-          "isComparePlan": false,
-          "nativeAmount": 36,
-          "nativeCurrency": "EUR",
+          "nativeAmount": 45,
+          "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
           "taxInclusion": "ht",
-          "observedMarket": "EU",
-          "observedOn": "2026-10-20",
-          "lastConfirmedOn": "2026-10-20"
+          "observedMarket": null,
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
-          "planKey": "pro-starter-annual-eur",
-          "displayName": "Pro Starter",
-          "summary": "66 €/mois facturés à l'année pour le palier 1,5 million de crédits ; un palier 4 millions existe, prix affiché après sélection.",
+          "planKey": "pro-monthly-usd",
+          "displayName": "Pro",
+          "summary": "Premier palier Pro.",
           "featureHighlights": [
-            "1,5 million de crédits pour l'année."
+            "112 500 crédits/mois ; 1,5 M/an en facturation annuelle distincte."
           ],
-          "detailsSourceUrl": "https://www.magnific.com/pricing",
+          "detailsSourceUrl": "https://www.magnific.com/pricing?opt=monthly",
           "pricingUnit": "account",
+          "priceStatus": "paid",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 66,
-          "nativeCurrency": "EUR",
-          "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
-          "taxInclusion": "ht",
-          "observedMarket": "EU",
-          "observedOn": "2026-10-20",
-          "lastConfirmedOn": "2026-10-20"
-        },
-        {
-          "planKey": "pro-starter-monthly-eur",
-          "displayName": "Pro Starter",
-          "summary": "Sans engagement, palier 112 500 crédits par mois.",
-          "featureHighlights": [
-            "112 500 crédits par mois."
-          ],
-          "detailsSourceUrl": "https://www.magnific.com/pricing",
-          "pricingUnit": "account",
-          "isFree": false,
-          "isComparePlan": false,
-          "nativeAmount": 88,
-          "nativeCurrency": "EUR",
+          "nativeAmount": 110,
+          "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
           "taxInclusion": "ht",
-          "observedMarket": "EU",
-          "observedOn": "2026-10-20",
-          "lastConfirmedOn": "2026-10-20"
+          "observedMarket": null,
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
       ]
     },
@@ -133742,46 +133710,52 @@
     "seo": {
       "idealForFr": "Une designer qui doit agrandir et améliorer des images générées par IA ou en basse résolution pour un rendu livrable au client.",
       "idealForEn": "A designer who needs to upscale and enhance AI-generated or low-resolution images for client-ready output.",
-      "presentationTitleFr": "Magnific (ex-Freepik) : avis, prix et crédits 2026 | ToolTrim",
-      "presentationTitleEn": "Magnific (formerly Freepik): review, pricing and credits 2026 | ToolTrim",
-      "presentationMetaDescriptionFr": "Magnific, ex-Freepik : upscaler IA, modèles image, vidéo et audio. Premium dès 12 €/mois en annuel, 240 000 crédits par an. Coût réel par image et vidéo.",
-      "presentationMetaDescriptionEn": "Magnific, formerly Freepik: AI upscaler plus image, video and audio models. Premium from €12/month yearly, 240,000 credits a year. Real cost per image.",
-      "prixMetaDescriptionFr": "Prix Magnific (ex-Freepik) 2026 : Premium 12 €/mois en annuel ou 16 € en mensuel, Premium+ 27 €, Pro Starter 66 €. Combien de crédits par image et vidéo.",
-      "prixMetaDescriptionEn": "Magnific (formerly Freepik) pricing 2026: Premium €12/month yearly or €16 monthly, Premium+ €27, Pro Starter €66. How many credits per image and video.",
+      "presentationTitleFr": "Magnific AI (ex-Freepik) : suite IA et upscaling",
+      "presentationTitleEn": "Magnific AI (formerly Freepik): AI suite and upscaling",
+      "presentationMetaDescriptionFr": "Magnific AI : image, vidéo, Spaces et agrandissement. Comprendre la transition de magnific.ai, le plan Free et les crédits avant de choisir.",
+      "presentationMetaDescriptionEn": "Magnific AI: image, video, Spaces and upscaling. Understand the magnific.ai transition, Free plan and credit costs before choosing.",
+      "prixMetaDescriptionFr": "Compare les crédits mensuels et annuels de Magnific, l'usage gratuit personnel et la licence commerciale des plans payants.",
+      "prixMetaDescriptionEn": "Compare Magnific monthly and annual credits, personal-use free access and commercial licensing on paid plans.",
       "altTitleEn": "Magnific alternatives: Krea, Topaz, Firefly",
       "altTitleFr": "Alternatives à Magnific : Krea, Topaz, Firefly",
       "altMetaDescriptionEn": "Only need upscaling, not a shared credit pool? Krea AI, Topaz Gigapixel AI, Leonardo AI and Adobe Firefly compared with Magnific on quality and cost.",
       "altMetaDescriptionFr": "Seulement besoin d'upscaling, sans pot de crédits partagé ? Krea AI, Topaz Gigapixel AI, Leonardo AI et Adobe Firefly comparés à Magnific sur le coût.",
       "avisTitleEn": "Magnific review: upscaler plus AI studio",
       "avisTitleFr": "Avis Magnific : upscaler et studio IA réunis",
-      "avisMetaDescriptionEn": "Magnific review, rated {rating}: the renowned upscaler plus thirty image, video and audio models on one plan; no free plan, and video drains credits fast.",
-      "avisMetaDescriptionFr": "Avis Magnific, noté {rating} : l'upscaler réputé et une trentaine de modèles image, vidéo et audio ; pas d'offre gratuite, la vidéo épuise vite les crédits."
+      "avisMetaDescriptionEn": "Magnific review, rated {rating}: generate and upscale images in one suite. Check retry costs and fidelity to the source.",
+      "avisMetaDescriptionFr": "Magnific, noté {rating} : une suite IA pour produire et agrandir des images. Coût par essai et fidélité des détails à vérifier.",
+      "prixTitleFr": "Prix Magnific AI : Free, Premium, Plus et Pro",
+      "prixTitleEn": "Magnific AI pricing: Free, Premium, Plus and Pro"
     },
     "pros": [
-      "Agrandisseur Magnific réputé (créativité, ressemblance, HDR, mode Precision) dans le même abonnement qu'une trentaine de modèles image, vidéo et audio.",
-      "Coût par action publié pour chaque modèle (par exemple 90 crédits par agrandissement 2K), ce qui permet d'estimer sa consommation.",
-      "S'intègre à d'autres outils : MCP pour Claude et ChatGPT, ComfyUI, API, plugins."
+      "Image, vidéo, édition et agrandissement dans un seul environnement.",
+      "Canevas Spaces pour connecter plusieurs étapes de production.",
+      "Coût en crédits affiché avant les actions IA ; plan gratuit pour se familiariser."
     ],
     "prosEn": [
-      "The well-known Magnific upscaler (creativity, resemblance, HDR, Precision mode) on the same plan as about thirty image, video and audio models.",
-      "Published per-action cost for each model (for example 90 credits per 2K upscale), so usage can be estimated.",
-      "Plugs into other tools: MCP for Claude and ChatGPT, ComfyUI, API, plugins."
+      "Image, video, editing and upscaling in one workspace.",
+      "Spaces canvas connects multiple production stages.",
+      "AI actions show their credit cost; Free lets you explore the basics."
     ],
     "cons": [
-      "Pas d'offre gratuite dans la grille publiée ; tester l'outil suppose un abonnement.",
-      "Facturation en crédits partagés entre image, vidéo, audio et agrandissement : le coût réel dépend de l'usage, et la vidéo épuise vite le pool."
+      "Le plan gratuit est limité à l'usage personnel avec attribution selon la documentation.",
+      "Les crédits IA sont partagés ; les essais vidéo et les modèles coûteux peuvent consommer le budget rapidement.",
+      "Les détails générés ne sont pas toujours fidèles à l'original : vérifier textes, logos et textures."
     ],
     "consEn": [
-      "No free plan in the published grid; trying it means subscribing.",
-      "Credits are shared across image, video, audio and upscaling: real cost depends on usage, and video drains the pool fast."
+      "The documented Free plan is limited to personal use with attribution.",
+      "AI credits are shared; video retries and expensive models may consume the budget quickly.",
+      "Generated details may not match the original: check lettering, logos and textures."
     ],
     "useCases": [
-      "Agrandir : transformer une image générée par IA en basse résolution en fichier prêt à imprimer grâce aux réglages de créativité et HDR.",
-      "Améliorer : réinterpréter une photo client avec des réglages de ressemblance ajustables, sur un seul abonnement incluant les autres outils IA de Freepik."
+      "Agrandir une image client en comparant Precision et Creative sur les détails à préserver.",
+      "Construire dans Spaces une série de variantes d'images puis les agrandir avec des réglages cohérents.",
+      "Estimer les crédits d'un projet vidéo en comptant les essais, pas seulement les plans livrés."
     ],
     "useCasesEn": [
-      "Upscale: turn a low-resolution AI-generated image into a print-ready file using creativity and HDR controls.",
-      "Enhance: reimagine a client photo with adjustable resemblance settings while staying on a single subscription with Freepik's other AI tools."
+      "Upscale a client image by comparing Precision and Creative on details that must be preserved.",
+      "Build variations in Spaces and upscale them with consistent settings.",
+      "Budget video credits using all attempts, not just delivered shots."
     ],
     "covers": [
       "creator-workflow"
@@ -133803,31 +133777,31 @@
     ],
     "verdict": {
       "keepIf": [
-        "Tu veux de l'upscaling d'image par IA regroupé avec des outils de génération image, vidéo et audio plus larges sur un seul abonnement."
+        "Tu enchaînes génération, retouche et agrandissement régulièrement et veux centraliser ces étapes."
       ],
       "avoidIf": [
-        "Tu as seulement besoin d'upscaling dédié et tu ne veux pas payer pour un pool de crédits partagé avec d'autres outils IA."
+        "Un agrandisseur seul ou les outils déjà disponibles répondent au besoin, ou le brief exige une fidélité impossible à garantir par génération."
       ],
-      "threshold": "Premium revient à 144 € HT par an : avec 90 crédits par agrandissement 2K, les 240 000 crédits couvrent environ 2 600 agrandissements si rien d'autre ne les consomme.",
+      "threshold": "Vérifie le coût en crédits des essais et le droit d'usage du plan avant de le refacturer au client.",
       "billingTraps": [
         {
           "title": "Avant de payer",
-          "text": "Le prix bas (12 €/mois) suppose un an payé d'avance ; sans engagement, Premium coûte 16 €/mois. Les crédits sont partagés entre image, vidéo et audio, et une vidéo 4K peut consommer plusieurs milliers de crédits en quelques secondes."
+          "text": "Les crédits mensuels et annuels ne sont pas interchangeables ; l'annuel est payé d'avance. Vérifie prix de renouvellement, expiration, conditions Relax et recharge dans ton compte."
         }
       ]
     },
     "verdictEn": {
       "keepIf": [
-        "You want AI image upscaling bundled with broader image, video and audio generation tools on one subscription."
+        "You regularly combine generation, editing and upscaling and want to centralize those stages."
       ],
       "avoidIf": [
-        "You only need dedicated upscaling and don't want to pay for a shared credit pool covering other AI tools."
+        "A standalone upscaler or your existing tools meet the need, or the brief requires fidelity that generation cannot guarantee."
       ],
-      "threshold": "Premium costs €144 a year before tax: at 90 credits per 2K upscale, 240,000 credits cover about 2,600 upscales if nothing else draws on them.",
+      "threshold": "Check trial-and-error credit cost and plan usage rights before quoting a client.",
       "billingTraps": [
         {
-          "title": "Before you pay",
-          "text": "The low price (€12/month) assumes a year paid upfront; with no commitment, Premium is €16/month. Credits are shared across image, video and audio, and a 4K video can burn thousands of credits in a few seconds."
+          "title": "Before paying",
+          "text": "Monthly and annual credit allowances differ; annual billing is upfront. Check renewal price, expiration, Relax and top-up terms for your account."
         }
       ]
     },
@@ -133861,149 +133835,123 @@
     "lifecycle": {
       "status": "renamed",
       "note": {
-        "en": "Magnific AI's standalone upscaler was folded into a unified Freepik/Magnific creative platform (single credit-based subscription) as of 2026; magnific.ai now redirects to magnific.com.",
-        "fr": "L'upscaler autonome de Magnific AI a été intégré dans une plateforme créative unifiée Freepik/Magnific (abonnement unique à crédits) depuis 2026 ; magnific.ai redirige désormais vers magnific.com."
+        "fr": "Freepik a adopté le nom Magnific en avril 2026. L'ancien magnific.ai reste utilisable par les abonnés existants ; les nouvelles souscriptions se font sur magnific.com.",
+        "en": "Freepik adopted the Magnific name in April 2026. The original magnific.ai remains available to existing subscribers; new subscriptions go through magnific.com."
       },
-      "checkedOn": "2026-09-25"
+      "checkedOn": "2026-12-29"
     },
     "pricing_v5En": {
       "price_reliability": "high",
       "verification_status": "official_explicit",
-      "verified_on": "2026-10-20",
-      "official_source_url": "https://www.magnific.com/pricing",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://www.magnific.com/pricing?opt=monthly",
       "source_domain": "magnific.com",
       "usage_sensitive": true,
       "location_sensitive": true,
       "compare_plan_name": "Premium",
       "compare_plan_kind": "account",
-      "compare_price_monthly_eur": 12,
+      "compare_price_monthly_eur": null,
       "cautions": [
-        "Credit-based billing: each generation burns credits that depend on model and resolution (for example 90 credits for a 2K Magnific Precision upscale, 75 for a Nano Banana 2 image, 450 for 5 s of Kling 3.0 Pro video). Real cost depends on usage, not only on the subscription.",
-        "Credits are shared across every tool (image, video, audio, upscaling): heavy video use cuts upscaling capacity.",
-        "Annual plans grant credits for 12 months; monthly plans grant them each month. Credit top-ups are available.",
-        "Prices observed in euros, before VAT; the page has no currency selector and no dollar price was verified."
+        "Free is personal with attribution; check asset and plan license before delivery.",
+        "AI credits are shared. The displayed cost depends on model and settings; stock has separate limits.",
+        "Annual allowances are not monthly quotas; check expiration and renewal pricing.",
+        "Documentation limits Relax and top-ups to selected plans. Listed perks may vary by offer; verify account terms."
       ],
       "plans": [
         {
-          "planKey": "premium-annual-eur",
-          "displayName": "Premium",
-          "summary": "€12/month billed yearly (€144 before tax), instead of €16 monthly.",
+          "planKey": "free",
+          "displayName": "Free",
+          "summary": "Personal use, attribution.",
           "featureHighlights": [
-            "240,000 credits for the year, valid 12 months with no monthly reset."
+            "Limited daily access; no credit balance."
           ],
-          "detailsSourceUrl": "https://www.magnific.com/pricing",
+          "detailsSourceUrl": "https://www.magnific.com/ai/docs/plans-and-pricing",
           "pricingUnit": "account",
+          "priceStatus": "free",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": null,
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "premium-monthly-usd",
+          "displayName": "Premium",
+          "summary": "Billed monthly.",
+          "featureHighlights": [
+            "20,000 credits/month; 240,000/year on separate annual billing."
+          ],
+          "detailsSourceUrl": "https://www.magnific.com/pricing?opt=monthly",
+          "pricingUnit": "account",
+          "priceStatus": "paid",
           "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 12,
-          "nativeCurrency": "EUR",
-          "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
-          "taxInclusion": "ht",
-          "observedMarket": "EU",
-          "observedOn": "2026-10-20",
-          "lastConfirmedOn": "2026-10-20"
-        },
-        {
-          "planKey": "premium-monthly-eur",
-          "displayName": "Premium",
-          "summary": "No commitment.",
-          "featureHighlights": [
-            "20,000 credits per month."
-          ],
-          "detailsSourceUrl": "https://www.magnific.com/pricing",
-          "pricingUnit": "account",
-          "isFree": false,
-          "isComparePlan": false,
-          "nativeAmount": 16,
-          "nativeCurrency": "EUR",
+          "nativeAmount": 20,
+          "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
           "taxInclusion": "ht",
-          "observedMarket": "EU",
-          "observedOn": "2026-10-20",
-          "lastConfirmedOn": "2026-10-20"
+          "observedMarket": null,
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
-          "planKey": "premium-plus-annual-eur",
-          "displayName": "Premium+",
-          "summary": "€27/month billed yearly (€324 before tax), instead of €36 monthly.",
+          "planKey": "plus-monthly-usd",
+          "displayName": "Plus",
+          "summary": "Former Premium+.",
           "featureHighlights": [
-            "600,000 credits for the year, unlimited Nano Banana 2 generations at 1K, Magnific and Topaz upscalers, music rights."
+            "45,000 credits/month; 600,000/year on separate annual billing."
           ],
-          "detailsSourceUrl": "https://www.magnific.com/pricing",
+          "detailsSourceUrl": "https://www.magnific.com/pricing?opt=monthly",
           "pricingUnit": "account",
+          "priceStatus": "paid",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 27,
-          "nativeCurrency": "EUR",
-          "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
-          "taxInclusion": "ht",
-          "observedMarket": "EU",
-          "observedOn": "2026-10-20",
-          "lastConfirmedOn": "2026-10-20"
-        },
-        {
-          "planKey": "premium-plus-monthly-eur",
-          "displayName": "Premium+",
-          "summary": "No commitment.",
-          "featureHighlights": [
-            "45,000 credits per month."
-          ],
-          "detailsSourceUrl": "https://www.magnific.com/pricing",
-          "pricingUnit": "account",
-          "isFree": false,
-          "isComparePlan": false,
-          "nativeAmount": 36,
-          "nativeCurrency": "EUR",
+          "nativeAmount": 45,
+          "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
           "taxInclusion": "ht",
-          "observedMarket": "EU",
-          "observedOn": "2026-10-20",
-          "lastConfirmedOn": "2026-10-20"
+          "observedMarket": null,
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
-          "planKey": "pro-starter-annual-eur",
-          "displayName": "Pro Starter",
-          "summary": "€66/month billed yearly for the 1.5M-credit tier; a 4M tier exists, priced after selection.",
+          "planKey": "pro-monthly-usd",
+          "displayName": "Pro",
+          "summary": "Entry Pro tier.",
           "featureHighlights": [
-            "1.5 million credits for the year."
+            "112,500 credits/month; 1.5M/year on separate annual billing."
           ],
-          "detailsSourceUrl": "https://www.magnific.com/pricing",
+          "detailsSourceUrl": "https://www.magnific.com/pricing?opt=monthly",
           "pricingUnit": "account",
+          "priceStatus": "paid",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 66,
-          "nativeCurrency": "EUR",
-          "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
-          "taxInclusion": "ht",
-          "observedMarket": "EU",
-          "observedOn": "2026-10-20",
-          "lastConfirmedOn": "2026-10-20"
-        },
-        {
-          "planKey": "pro-starter-monthly-eur",
-          "displayName": "Pro Starter",
-          "summary": "No commitment, 112,500-credit monthly tier.",
-          "featureHighlights": [
-            "112,500 credits per month."
-          ],
-          "detailsSourceUrl": "https://www.magnific.com/pricing",
-          "pricingUnit": "account",
-          "isFree": false,
-          "isComparePlan": false,
-          "nativeAmount": 88,
-          "nativeCurrency": "EUR",
+          "nativeAmount": 110,
+          "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
           "taxInclusion": "ht",
-          "observedMarket": "EU",
-          "observedOn": "2026-10-20",
-          "lastConfirmedOn": "2026-10-20"
+          "observedMarket": null,
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
+      ],
+      "cautionsEn": [
+        "Free is personal with attribution; check asset and plan license before delivery.",
+        "AI credits are shared. The displayed cost depends on model and settings; stock has separate limits.",
+        "Annual allowances are not monthly quotas; check expiration and renewal pricing.",
+        "Documentation limits Relax and top-ups to selected plans. Listed perks may vary by offer; verify account terms."
       ]
     },
     "toolTrimRating": {
@@ -134013,18 +133961,18 @@
       "puissance": 4,
       "reversibilite": 3,
       "evidence": {
-        "valeurAjoutee": "Le plan d'entrée Premium regroupe l'agrandissement, une large suite IA et une bibliothèque de médias pour 12 €/mois en annuel, mais les crédits sont partagés entre les outils et un usage vidéo peut épuiser le pool rapidement.",
-        "simplicite": "Les réglages de créativité, ressemblance et HDR donnent un résultat utilisable rapidement sans formation spécialisée.",
-        "utilisation": "Assure l'agrandissement d'image et la réinterprétation créative comme annoncé, avec les modèles de génération de Freepik en plus.",
-        "puissance": "Premium+ débloque une licence commerciale et un accès illimité à un modèle phare, ce qui en fait une option solide pour un usage professionnel.",
-        "reversibilite": "Note neutre : les formats d'export et la portabilité des données ne figurent pas dans les sources relevées."
+        "valeurAjoutee": "Prix Premium vérifié en facturation mensuelle USD, budget dépendant du coût en crédits et des essais.",
+        "simplicite": "Réglages et canevas documentés ; aucun test pratique ToolTrim de rapidité.",
+        "utilisation": "Image, vidéo, édition, agrandissement et Spaces documentés sur la plateforme actuelle.",
+        "puissance": "Plusieurs modèles et fonctions ; licence commerciale documentée dès Premium, accès Relax conditionnel selon les plans.",
+        "reversibilite": "L'ancien service permet un export ZIP des créations selon l'éditeur ; reprise des workflows à vérifier sur la plateforme actuelle."
       },
       "evidenceEn": {
-        "valeurAjoutee": "The entry Premium plan bundles upscaling, a broad AI suite and a stock library for €12/month billed yearly, but credits are shared across tools and video use can drain the pool quickly.",
-        "simplicite": "Creativity, resemblance and HDR controls give a usable result quickly without specialist training.",
-        "utilisation": "Delivers image upscaling and creative reimagining as advertised, bundled with Freepik's generation models.",
-        "puissance": "Premium+ unlocks a commercial license and unlimited access to a flagship model, positioning it as a strong option for professional output.",
-        "reversibilite": "Neutral score: export formats and data portability are not covered by the collected sources."
+        "valeurAjoutee": "Premium USD monthly rate verified; value depends on credits and retries.",
+        "simplicite": "Controls and canvas documented; no hands-on ToolTrim speed test.",
+        "utilisation": "Image, video, editing, upscaling and Spaces documented on the current platform.",
+        "puissance": "Multiple models and features; commercial license documented from Premium, conditional Relax access depending on plan.",
+        "reversibilite": "Vendor documents ZIP export of legacy creations; migration of workflows should be checked on the current platform."
       },
       "lastActivityVerifiedOn": null,
       "notedOn": "2026-09-25"
@@ -134044,45 +133992,47 @@
     "name": "Magnific AI",
     "slug": "magnific-ai",
     "category": "ai-general",
-    "shortDescription": "Magnific agrandit et améliore les images par IA de façon créative, intégré à la suite plus large image, vidéo et audio de Freepik.",
-    "longDescription": "Magnific (anciennement Magnific AI) agrandit et réinterprète les images de façon créative, avec des réglages ajustables de créativité, ressemblance et HDR. Ce n'est plus un upscaler autonome : il est intégré à la plateforme créative unifiée de Freepik, donc l'abonnement donne aussi accès aux modèles de génération d'image, vidéo et audio, plus une bibliothèque de plus de 250 millions de médias.\n\nLes plans démarrent à 20 $/mois pour Premium (240 000 crédits/an, partagés entre tous les outils IA de Freepik), jusqu'à 110 $/mois pour Pro Starter, niveau agence. Pas de plan gratuit. Convient à une designer qui a besoin d'images agrandies prêtes pour le client et accepte de partager un pool de crédits avec d'autres usages IA.",
+    "shortDescription": "Magnific (ex-Freepik) rassemble l'image, la vidéo, l'audio, l'agrandissement et les médias de stock ; magnific.ai reste réservé aux abonnés existants.",
+    "longDescription": "Magnific est le nouveau nom de Freepik depuis avril 2026. La plateforme magnific.com combine génération et édition d'images, vidéo, audio, agrandissement d'images, canevas de production Spaces et médias de stock. L'ancien service magnific.ai reste accessible aux abonnés existants, qui conservent leurs créations et leurs jetons ; les nouvelles souscriptions passent par magnific.com. Les crédits et projets de l'ancien service ne sont pas à confondre avec ceux de la plateforme actuelle.\n\nPour préparer une image client, distingue un agrandissement fidèle (modèle Precision) d'une réinterprétation de détails (modèle Creative). Teste les contours, les textures et les logos sur une zone représentative avant de traiter la série. Spaces permet d'enchaîner génération, retouche et agrandissement sur le même canevas.\n\nLe plan Free permet de découvrir les fonctions de base, avec un usage personnel et attribution. Pour un livrable commercial, la documentation recommande Premium ou supérieur. La grille publique en dollars affiche Premium à 20 $ HT/mois pour 20 000 crédits, Plus à 45 $ HT/mois pour 45 000 crédits et Pro dès 110 $ HT/mois pour 112 500 crédits, en facturation mensuelle. L'annuel a son propre volume de crédits ; vérifie le prix d'engagement et de renouvellement au paiement. Les crédits financent les actions IA, pas les téléchargements de stock. Certains modèles disposent d'un mode Relax sur des plans éligibles, mais ce n'est pas un accès illimité à tous les modèles. Pour un budget réel, multiplie les essais nécessaires par le tarif en crédits affiché pour chaque réglage.",
     "affiliateLink": "https://www.magnific.com",
     "websiteUrl": "https://www.magnific.com",
-    "defaultMonthlyPrice": 17.17,
+    "defaultMonthlyPrice": 0,
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 20 $/mois, plan Premium."
+      "free": "Free : accès IA et stock limité, usage personnel avec attribution ; pas de licence commerciale.",
+      "paid": "Grille publique USD HT (mensuel) : Premium 20 $, Plus 45 $, Pro dès 110 $. Prix annuels variables selon l'offre et le marché."
     },
     "logo": "",
     "soloRelevance": "high",
     "teamRelevance": "low",
     "verdict": {
       "keepIf": [
-        "Tu veux de l'upscaling d'image par IA regroupé avec des outils de génération image, vidéo et audio plus larges sur un seul abonnement."
+        "Tu enchaînes génération, retouche et agrandissement régulièrement et veux centraliser ces étapes."
       ],
       "avoidIf": [
-        "Tu as seulement besoin d'upscaling dédié et tu ne veux pas payer pour un pool de crédits partagé avec d'autres outils IA."
+        "Un agrandisseur seul ou les outils déjà disponibles répondent au besoin, ou le brief exige une fidélité impossible à garantir par génération."
       ],
-      "threshold": "Premium coûte 240 $/an au tarif mensuel normal ; compare ce coût au nombre d'images à agrandir réellement chaque mois.",
+      "threshold": "Vérifie le coût en crédits des essais et le droit d'usage du plan avant de le refacturer au client.",
       "billingTraps": [
         {
           "title": "Avant de payer",
-          "text": "Le prix annuel affiché (par exemple 7,25 $/mois pour Premium) est un tarif promotionnel à -50 % ; le prix mensuel normal sans engagement est plus élevé (20 $/mois), donc vérifie quel tarif s'applique avant de t'abonner."
+          "text": "Les crédits mensuels et annuels ne sont pas interchangeables ; l'annuel est payé d'avance. Vérifie prix de renouvellement, expiration, conditions Relax et recharge dans ton compte."
         }
       ]
     },
     "pros": [
-      "Regroupe l'upscaling avec une large suite de génération IA et une grande bibliothèque de médias sur un seul abonnement.",
-      "Réglages fins de créativité, ressemblance et HDR pour ajuster le résultat de l'amélioration.",
-      "Premium+ inclut une licence commerciale et un accès illimité à un modèle phare."
+      "Image, vidéo, édition et agrandissement dans un seul environnement.",
+      "Canevas Spaces pour connecter plusieurs étapes de production.",
+      "Coût en crédits affiché avant les actions IA ; plan gratuit pour se familiariser."
     ],
     "cons": [
-      "Pas de plan gratuit ; tester l'outil nécessite un abonnement payant.",
-      "Les crédits sont partagés entre génération d'image, vidéo et audio, donc un usage intensif d'upscaling entre en concurrence avec les autres usages."
+      "Le plan gratuit est limité à l'usage personnel avec attribution selon la documentation.",
+      "Les crédits IA sont partagés ; les essais vidéo et les modèles coûteux peuvent consommer le budget rapidement.",
+      "Les détails générés ne sont pas toujours fidèles à l'original : vérifier textes, logos et textures."
     ],
     "useCases": [
-      "Agrandir : transformer une image générée par IA en basse résolution en fichier prêt à imprimer grâce aux réglages de créativité et HDR.",
-      "Améliorer : réinterpréter une photo client avec des réglages de ressemblance ajustables, sur un seul abonnement incluant les autres outils IA de Freepik."
+      "Agrandir une image client en comparant Precision et Creative sur les détails à préserver.",
+      "Construire dans Spaces une série de variantes d'images puis les agrandir avec des réglages cohérents.",
+      "Estimer les crédits d'un projet vidéo en comptant les essais, pas seulement les plans livrés."
     ],
     "covers": [
       "generation-image",
@@ -134111,7 +134061,7 @@
         "replaceEn": "Does Magnific AI replace a designer or photographer? For generic visuals or upscaling, partly yes. For coherent brand art direction, human expertise remains differentiating. Verdict: AI strongly augments visual production, without replacing expert art direction.",
         "replaceFr": "Magnific AI remplace-t-il un designer ou photographe ? Pour des visuels génériques ou de l'upscaling, oui en partie. Pour une direction artistique de marque cohérente, l'expertise humaine reste différenciante. Verdict : l'IA augmente fortement la production visuelle, sans remplacer la direction artistique experte."
       },
-      "metaDescription": "Magnific (ex-Freepik) en 2026 : la plateforme IA tout-en-un (image, vidéo, 3D, 40+ modèles). Prix réels, scope et concurrents (Krea, Figma Weave). Le verdict ToolTrim.",
+      "metaDescription": "Ancien magnific.ai : service maintenu pour les abonnés existants. Nouvelles souscriptions sur Magnific.com (ex-Freepik).",
       "idealForFr": "Une designer qui doit agrandir et améliorer des images générées par IA ou en basse résolution pour un rendu livrable au client.",
       "idealForEn": "A designer who needs to upscale and enhance AI-generated or low-resolution images for client-ready output."
     },
@@ -134158,34 +134108,61 @@
     "prescription_context_questions": [],
     "substitution_cluster_v2": "ai-image-enhancement",
     "pricing_v5": {
-      "cautions": [
-        "Les prix affichés excluent la TVA et les taxes locales ; un tarif promotionnel à -50 % est affiché à côté du prix normal pour la facturation annuelle, et les prix mensuels normaux s'appliquent sans engagement.",
-        "Les crédits sont mutualisés sur l'année entre les outils image, vidéo et audio de Freepik plutôt que réservés à l'upscaler, donc la capacité réelle d'upscaling par plan varie selon les autres usages."
-      ],
-      "verified_on": "2026-09-25",
-      "source_domain": "magnific.com",
-      "usage_sensitive": false,
-      "compare_plan_kind": "account",
-      "compare_plan_name": "Premium",
       "price_reliability": "high",
-      "location_sensitive": false,
-      "official_source_url": "https://www.magnific.com/pricing",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 17.17,
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://www.magnific.com/pricing?opt=monthly",
+      "source_domain": "magnific.com",
+      "usage_sensitive": true,
+      "location_sensitive": true,
+      "compare_plan_name": "Premium",
+      "compare_plan_kind": "account",
+      "compare_price_monthly_eur": null,
+      "cautions": [
+        "Le plan Free est personnel, avec attribution. Vérifier la licence de l'asset et le plan avant livraison.",
+        "Les crédits IA sont mutualisés. Le coût affiché dépend du modèle et des paramètres ; le stock a des limites séparées.",
+        "Les crédits annuels ne sont pas des quotas mensuels ; vérifier expiration et prix de renouvellement.",
+        "La documentation réserve Relax et recharges à certains plans. La grille affiche aussi des avantages pouvant varier selon l'offre : vérifier les conditions dans le compte."
+      ],
       "cautionsEn": [
-        "Displayed prices exclude VAT and local taxes; a 50%-off promotional rate is shown alongside the regular price for annual billing, and regular monthly prices apply without commitment.",
-        "Credits are pooled annually across Freepik's image, video and audio tools rather than dedicated solely to the upscaler, so real upscaling capacity per plan varies with other usage."
+        "Free is personal with attribution; check asset and plan license before delivery.",
+        "AI credits are shared. The displayed cost depends on model and settings; stock has separate limits.",
+        "Annual allowances are not monthly quotas; check expiration and renewal pricing.",
+        "Documentation limits Relax and top-ups to selected plans. Listed perks may vary by offer; verify account terms."
       ],
       "plans": [
         {
-          "planKey": "premium",
-          "displayName": "Premium",
-          "summary": "Offre de lancement à 7,25 $/mois sur la première période ; prix de renouvellement non publié.",
+          "planKey": "free",
+          "displayName": "Free",
+          "summary": "Usage personnel, attribution.",
           "featureHighlights": [
-            "240 000 crédits/an (environ 3 200 images), accès aux modèles de génération d'image, vidéo et audio, plus plus de 250 millions de médias libres de droits."
+            "Accès quotidien limité ; aucun solde de crédits."
           ],
-          "detailsSourceUrl": "https://www.magnific.com/pricing",
+          "detailsSourceUrl": "https://www.magnific.com/ai/docs/plans-and-pricing",
           "pricingUnit": "account",
+          "priceStatus": "free",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": null,
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "premium-monthly-usd",
+          "displayName": "Premium",
+          "summary": "Facturation mensuelle.",
+          "featureHighlights": [
+            "20 000 crédits/mois ; 240 000/an en facturation annuelle distincte."
+          ],
+          "detailsSourceUrl": "https://www.magnific.com/pricing?opt=monthly",
+          "pricingUnit": "account",
+          "priceStatus": "paid",
           "isFree": false,
           "isComparePlan": true,
           "nativeAmount": 20,
@@ -134194,18 +134171,20 @@
           "billingCommitment": "monthly",
           "taxInclusion": "ht",
           "observedMarket": null,
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
-          "planKey": "premium-plus",
-          "displayName": "Premium+",
-          "summary": "Offre de lancement à 33,75 $/mois sur la première période ; prix de renouvellement non publié.",
+          "planKey": "plus-monthly-usd",
+          "displayName": "Plus",
+          "summary": "Ancien Premium+.",
           "featureHighlights": [
-            "600 000 crédits/an (environ 8 000 images), licence commerciale, accès illimité au modèle Nano Banana 2."
+            "45 000 crédits/mois ; 600 000/an en facturation annuelle distincte."
           ],
-          "detailsSourceUrl": "https://www.magnific.com/pricing",
+          "detailsSourceUrl": "https://www.magnific.com/pricing?opt=monthly",
           "pricingUnit": "account",
+          "priceStatus": "paid",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": 45,
@@ -134214,18 +134193,20 @@
           "billingCommitment": "monthly",
           "taxInclusion": "ht",
           "observedMarket": null,
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
-          "planKey": "pro-starter",
-          "displayName": "Pro Starter",
-          "summary": "Offre de lancement à 82,50 $/mois sur la première période ; prix de renouvellement non publié.",
+          "planKey": "pro-monthly-usd",
+          "displayName": "Pro",
+          "summary": "Premier palier Pro.",
           "featureHighlights": [
-            "1,5 million de crédits/an, destiné à une production de contenu de niveau professionnel/agence."
+            "112 500 crédits/mois ; 1,5 M/an en facturation annuelle distincte."
           ],
-          "detailsSourceUrl": "https://www.magnific.com/pricing",
+          "detailsSourceUrl": "https://www.magnific.com/pricing?opt=monthly",
           "pricingUnit": "account",
+          "priceStatus": "paid",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": 110,
@@ -134234,8 +134215,9 @@
           "billingCommitment": "monthly",
           "taxInclusion": "ht",
           "observedMarket": null,
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
       ]
     },
@@ -134247,76 +134229,104 @@
       "never_auto_cancel_reason": null,
       "requires_context_questions": true
     },
-    "shortDescriptionEn": "Magnific upscales and creatively enhances images with AI, bundled into Freepik's broader image, video and audio suite.",
-    "longDescriptionEn": "Magnific (formerly Magnific AI) upscales and creatively reimagines images with adjustable creativity, resemblance and HDR controls. It is no longer a standalone upscaler: it was folded into Freepik's unified creative platform, so a subscription also grants access to image, video and audio generation models plus a stock library of over 250 million assets.\n\nPlans start at $20/month for Premium (240,000 credits/year, shared across all Freepik AI tools), up to $110/month for Pro Starter aimed at agency-level output. There is no free plan. It fits a designer who needs client-ready upscaled images and is fine sharing a credit pool with other AI generation needs.",
+    "shortDescriptionEn": "Magnific (formerly Freepik) combines image, video, audio, upscaling and stock; magnific.ai remains available to existing subscribers.",
+    "longDescriptionEn": "Magnific is Freepik's new name since April 2026. The magnific.com platform combines image generation and editing, video, audio, upscaling, Spaces production canvases and stock assets. The original magnific.ai service still serves existing subscribers, who retain their generations and tokens; new subscriptions go through magnific.com. Do not confuse the legacy service's tokens and projects with the current platform's credits and projects.\n\nFor client imagery, distinguish faithful enlargement (Precision) from creative reinterpretation of details (Creative). Check edges, textures and logos on a representative area before processing a batch. Spaces lets you chain generation, editing and upscaling on the same canvas.\n\nThe Free plan provides basic tools for personal use with attribution; for commercial deliverables, the documentation specifies Premium or higher. Public USD monthly rates are $20 before tax for Premium (20,000 credits), $45 for Plus (45,000 credits) and $110 for entry Pro (112,500 credits). Annual billing comes with its own credit allowance; check the commitment and renewal price at checkout. Credits pay for AI actions, not stock downloads. Relax mode covers selected models on eligible plans, not unlimited access to every model. Estimate real cost by multiplying the planned attempts by the displayed credit rate for each setting.",
     "prosEn": [
-      "Bundles upscaling with a broad AI generation suite and large stock library on one subscription.",
-      "Fine-grained creativity, resemblance and HDR controls for tuning the enhancement result.",
-      "Premium+ includes a commercial license and unlimited access to a flagship model."
+      "Image, video, editing and upscaling in one workspace.",
+      "Spaces canvas connects multiple production stages.",
+      "AI actions show their credit cost; Free lets you explore the basics."
     ],
     "consEn": [
-      "No free plan; testing requires a paid subscription.",
-      "Credits are shared across image, video and audio generation, so heavy upscaling use competes with other usage."
+      "The documented Free plan is limited to personal use with attribution.",
+      "AI credits are shared; video retries and expensive models may consume the budget quickly.",
+      "Generated details may not match the original: check lettering, logos and textures."
     ],
     "useCasesEn": [
-      "Upscale: turn a low-resolution AI-generated image into a print-ready file using creativity and HDR controls.",
-      "Enhance: reimagine a client photo with adjustable resemblance settings while staying on a single subscription with Freepik's other AI tools."
+      "Upscale a client image by comparing Precision and Creative on details that must be preserved.",
+      "Build variations in Spaces and upscale them with consistent settings.",
+      "Budget video credits using all attempts, not just delivered shots."
     ],
     "verdictEn": {
       "keepIf": [
-        "You want AI image upscaling bundled with broader image, video and audio generation tools on one subscription."
+        "You regularly combine generation, editing and upscaling and want to centralize those stages."
       ],
       "avoidIf": [
-        "You only need dedicated upscaling and don't want to pay for a shared credit pool covering other AI tools."
+        "A standalone upscaler or your existing tools meet the need, or the brief requires fidelity that generation cannot guarantee."
       ],
-      "threshold": "Premium costs $240/year at the regular monthly rate; compare that to how many images per month you actually need upscaled.",
+      "threshold": "Check trial-and-error credit cost and plan usage rights before quoting a client.",
       "billingTraps": [
         {
-          "title": "Before you pay",
-          "text": "The annual price shown (e.g. $7.25/month for Premium) is a 50%-off promotional rate; the regular monthly price without commitment is higher ($20/month), so check which rate applies before subscribing."
+          "title": "Before paying",
+          "text": "Monthly and annual credit allowances differ; annual billing is upfront. Check renewal price, expiration, Relax and top-up terms for your account."
         }
       ]
     },
     "pricingEn": {
-      "free": "No free plan.",
-      "paid": "From $20/mo, Premium plan."
+      "free": "Free: limited AI and stock access, personal use with attribution; no commercial license.",
+      "paid": "Public USD rates before tax (monthly): Premium $20, Plus $45, Pro from $110. Annual rates vary by offer and market."
     },
     "force_silence": false,
-    "description": "Magnific AI améliore, agrandit, transforme et génère des images en combinant prompts et réglages de créativité, ressemblance et HDR.\n\nFonctions clés : Upscaling haute résolution ; Amélioration guidée par prompt ; Contrôles de créativité et ressemblance ; Transformation d'images ; Génération visuelle.\n\nRetenez-le lorsque l'usage récurrent remplace un workflow manuel ou fragmenté clairement identifié.",
+    "description": "Magnific est le nouveau nom de Freepik depuis avril 2026. La plateforme magnific.com combine génération et édition d'images, vidéo, audio, agrandissement d'images, canevas de production Spaces et médias de stock. L'ancien service magnific.ai reste accessible aux abonnés existants, qui conservent leurs créations et leurs jetons ; les nouvelles souscriptions passent par magnific.com. Les crédits et projets de l'ancien service ne sont pas à confondre avec ceux de la plateforme actuelle.",
     "ogImageUrl": "https://media.magnific.com/meta-tags-social/mg-home-og.jpg?w=1200&h=675",
     "galleryImages": [],
     "lifecycle": {
       "status": "renamed",
       "note": {
-        "en": "Magnific AI's standalone upscaler was folded into a unified Freepik/Magnific creative platform (single credit-based subscription) as of 2026; magnific.ai now redirects to magnific.com.",
-        "fr": "L'upscaler autonome de Magnific AI a été intégré dans une plateforme créative unifiée Freepik/Magnific (abonnement unique à crédits) depuis 2026 ; magnific.ai redirige désormais vers magnific.com."
+        "fr": "Freepik a adopté le nom Magnific en avril 2026. L'ancien magnific.ai reste utilisable par les abonnés existants ; les nouvelles souscriptions se font sur magnific.com.",
+        "en": "Freepik adopted the Magnific name in April 2026. The original magnific.ai remains available to existing subscribers; new subscriptions go through magnific.com."
       },
-      "checkedOn": "2026-09-25"
+      "checkedOn": "2026-12-29"
     },
     "pricing_v5En": {
-      "compare_price_monthly_eur": 17.17,
-      "compare_plan_name": "Premium",
-      "compare_plan_kind": "account",
       "price_reliability": "high",
       "verification_status": "official_explicit",
-      "verified_on": "2026-09-25",
-      "official_source_url": "https://www.magnific.com/pricing",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://www.magnific.com/pricing?opt=monthly",
       "source_domain": "magnific.com",
-      "usage_sensitive": false,
+      "usage_sensitive": true,
+      "location_sensitive": true,
+      "compare_plan_name": "Premium",
+      "compare_plan_kind": "account",
+      "compare_price_monthly_eur": null,
       "cautions": [
-        "Displayed prices exclude VAT and local taxes; a 50%-off promotional rate is shown alongside the regular price for annual billing, and regular monthly prices apply without commitment.",
-        "Credits are pooled annually across Freepik's image, video and audio tools rather than dedicated solely to the upscaler, so real upscaling capacity per plan varies with other usage."
+        "Free is personal with attribution; check asset and plan license before delivery.",
+        "AI credits are shared. The displayed cost depends on model and settings; stock has separate limits.",
+        "Annual allowances are not monthly quotas; check expiration and renewal pricing.",
+        "Documentation limits Relax and top-ups to selected plans. Listed perks may vary by offer; verify account terms."
       ],
       "plans": [
         {
-          "planKey": "premium",
-          "displayName": "Premium",
-          "summary": "Introductory offer at $7.25/mo for the first term; renewal price not published.",
+          "planKey": "free",
+          "displayName": "Free",
+          "summary": "Personal use, attribution.",
           "featureHighlights": [
-            "240,000 credits/year (~3,200 images), access to image, video and audio generation models plus 250M+ stock assets."
+            "Limited daily access; no credit balance."
           ],
-          "detailsSourceUrl": "https://www.magnific.com/pricing",
+          "detailsSourceUrl": "https://www.magnific.com/ai/docs/plans-and-pricing",
           "pricingUnit": "account",
+          "priceStatus": "free",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": null,
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "premium-monthly-usd",
+          "displayName": "Premium",
+          "summary": "Billed monthly.",
+          "featureHighlights": [
+            "20,000 credits/month; 240,000/year on separate annual billing."
+          ],
+          "detailsSourceUrl": "https://www.magnific.com/pricing?opt=monthly",
+          "pricingUnit": "account",
+          "priceStatus": "paid",
           "isFree": false,
           "isComparePlan": true,
           "nativeAmount": 20,
@@ -134325,18 +134335,20 @@
           "billingCommitment": "monthly",
           "taxInclusion": "ht",
           "observedMarket": null,
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
-          "planKey": "premium-plus",
-          "displayName": "Premium+",
-          "summary": "Introductory offer at $33.75/mo for the first term; renewal price not published.",
+          "planKey": "plus-monthly-usd",
+          "displayName": "Plus",
+          "summary": "Former Premium+.",
           "featureHighlights": [
-            "600,000 credits/year (~8,000 images), commercial license, unlimited access to the Nano Banana 2 model."
+            "45,000 credits/month; 600,000/year on separate annual billing."
           ],
-          "detailsSourceUrl": "https://www.magnific.com/pricing",
+          "detailsSourceUrl": "https://www.magnific.com/pricing?opt=monthly",
           "pricingUnit": "account",
+          "priceStatus": "paid",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": 45,
@@ -134345,18 +134357,20 @@
           "billingCommitment": "monthly",
           "taxInclusion": "ht",
           "observedMarket": null,
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
-          "planKey": "pro-starter",
-          "displayName": "Pro Starter",
-          "summary": "Introductory offer at $82.50/mo for the first term; renewal price not published.",
+          "planKey": "pro-monthly-usd",
+          "displayName": "Pro",
+          "summary": "Entry Pro tier.",
           "featureHighlights": [
-            "1.5M credits/year, aimed at professional/agency-level content production."
+            "112,500 credits/month; 1.5M/year on separate annual billing."
           ],
-          "detailsSourceUrl": "https://www.magnific.com/pricing",
+          "detailsSourceUrl": "https://www.magnific.com/pricing?opt=monthly",
           "pricingUnit": "account",
+          "priceStatus": "paid",
           "isFree": false,
           "isComparePlan": false,
           "nativeAmount": 110,
@@ -134365,9 +134379,16 @@
           "billingCommitment": "monthly",
           "taxInclusion": "ht",
           "observedMarket": null,
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedLocale": "en",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
+      ],
+      "cautionsEn": [
+        "Free is personal with attribution; check asset and plan license before delivery.",
+        "AI credits are shared. The displayed cost depends on model and settings; stock has separate limits.",
+        "Annual allowances are not monthly quotas; check expiration and renewal pricing.",
+        "Documentation limits Relax and top-ups to selected plans. Listed perks may vary by offer; verify account terms."
       ]
     },
     "toolTrimRating": {
@@ -134377,18 +134398,18 @@
       "puissance": 4,
       "reversibilite": 3,
       "evidence": {
-        "valeurAjoutee": "Le plan d'entrée Premium regroupe l'upscaling avec une large suite IA et une bibliothèque de médias, mais à 20 $/mois avec des crédits partagés entre les outils, un usage intensif d'upscaling peut épuiser le pool rapidement.",
-        "simplicite": "Les réglages de créativité, ressemblance et HDR donnent un résultat utilisable rapidement sans formation spécialisée.",
-        "utilisation": "Assure l'agrandissement d'image et la réinterprétation créative comme annoncé, avec les modèles de génération de Freepik en plus.",
-        "puissance": "Premium+ débloque une licence commerciale et un accès illimité à un modèle phare, ce qui en fait une option solide pour un usage professionnel.",
-        "reversibilite": "Note neutre : les formats d'export et la portabilité des données ne figurent pas dans les sources relevées."
+        "valeurAjoutee": "Prix Premium vérifié en facturation mensuelle USD, budget dépendant du coût en crédits et des essais.",
+        "simplicite": "Réglages et canevas documentés ; aucun test pratique ToolTrim de rapidité.",
+        "utilisation": "Image, vidéo, édition, agrandissement et Spaces documentés sur la plateforme actuelle.",
+        "puissance": "Plusieurs modèles et fonctions ; licence commerciale documentée dès Premium, accès Relax conditionnel selon les plans.",
+        "reversibilite": "L'ancien service permet un export ZIP des créations selon l'éditeur ; reprise des workflows à vérifier sur la plateforme actuelle."
       },
       "evidenceEn": {
-        "valeurAjoutee": "The entry Premium plan bundles upscaling with a broad AI suite and stock library, but at $20/month with credits shared across tools, heavy upscaling users may exhaust their pool quickly.",
-        "simplicite": "Creativity, resemblance and HDR controls give a usable result quickly without specialist training.",
-        "utilisation": "Delivers image upscaling and creative reimagining as advertised, bundled with Freepik's generation models.",
-        "puissance": "Premium+ unlocks a commercial license and unlimited access to a flagship model, positioning it as a strong option for professional output.",
-        "reversibilite": "Neutral score: export formats and data portability are not covered by the collected sources."
+        "valeurAjoutee": "Premium USD monthly rate verified; value depends on credits and retries.",
+        "simplicite": "Controls and canvas documented; no hands-on ToolTrim speed test.",
+        "utilisation": "Image, video, editing, upscaling and Spaces documented on the current platform.",
+        "puissance": "Multiple models and features; commercial license documented from Premium, conditional Relax access depending on plan.",
+        "reversibilite": "Vendor documents ZIP export of legacy creations; migration of workflows should be checked on the current platform."
       },
       "lastActivityVerifiedOn": null,
       "notedOn": "2026-09-25"
@@ -155743,7 +155764,7 @@
         "stance": "augmente",
         "aiTools": [
           "meshy",
-          "magnific-ai"
+          "magnific"
         ],
         "augmentEn": "Octane benefits from AI denoising to render even faster, and generative 3D (Meshy, Tripo) feeds it objects to stage. AI is fuel, not a rival.",
         "augmentFr": "Octane profite du débruitage IA pour rendre encore plus vite, et la 3D générative (Meshy, Tripo) lui fournit des objets à mettre en scène. L'IA est un carburant, pas un rival.",
@@ -190068,7 +190089,7 @@
         "stance": "augmente",
         "aiTools": [
           "meshy",
-          "magnific-ai"
+          "magnific"
         ],
         "augmentEn": "Even at Pixar, AI serves rendering rather than replacing it: AI denoising and generated upstream assets. RenderMan stays the engine that faithfully computes film shots.",
         "augmentFr": "Même chez Pixar, l'IA sert le rendu plutôt qu'elle ne le remplace : débruitage IA et assets générés en amont. RenderMan reste le moteur qui calcule fidèlement des plans de cinéma.",
@@ -238288,7 +238309,7 @@
       "aiAngle": {
         "stance": "challenge",
         "aiTools": [
-          "magnific-ai",
+          "magnific",
           "krea-ai"
         ],
         "augmentEn": "Twinmotion mainly serves to quickly produce a convincing image or walkthrough from a 3D model. For the final render, image AIs like Magnific or Krea can rework a Twinmotion export to push photorealism on a hero image, without touching the model.",
@@ -243080,7 +243101,7 @@
         "stance": "augmente",
         "aiTools": [
           "meshy",
-          "magnific-ai"
+          "magnific"
         ],
         "augmentEn": "For V-Ray, AI is mostly an accelerator: AI denoising at render time, and generated assets (Meshy) to integrate. To upscale a final render, a Magnific goes beyond the native output.",
         "augmentFr": "Pour V-Ray, l'IA est surtout un accélérateur : débruitage IA au rendu, et assets générés (Meshy) à intégrer. Pour upscaler un rendu final, un Magnific va plus loin que la sortie native.",

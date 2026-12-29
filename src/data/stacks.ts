@@ -41995,7 +41995,7 @@ export const STACK_USES: Record<string, StackUseCase[]> = {
               "midjourney",
               "krea-ai",
               "firefly",
-              "magnific-ai"
+              "magnific"
           ],
           "workflow": [
               "Je range sources, exports et versions finales.",
@@ -43012,7 +43012,7 @@ export const STACK_USES: Record<string, StackUseCase[]> = {
           "description": "Livrer proprement, archiver les sources et garder la trace business.",
           "descriptionEn": "Deliver cleanly, archive sources, and keep business trace.",
           "toolSlugs": [
-              "magnific-ai",
+              "magnific",
               "topaz-gigapixel",
               "adobe-photoshop",
               "figma"
