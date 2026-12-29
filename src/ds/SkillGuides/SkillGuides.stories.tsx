@@ -159,17 +159,17 @@ export const Entry: Story = {
   },
 };
 
-/** « ToolTrim dans ton assistant »: the address per assistant, four requests to copy, what comes back, the questions. */
+/** « ToolTrim dans ton assistant »: the one line to paste, the address per assistant, four requests to copy, what comes back, the questions. */
 export const Connect: Story = {
   render: (_args, context) => <ConnectView lang={context.globals.lang} reportHref="/fr/contact" />,
   play: async ({ canvas, canvasElement, globals }) => {
     const fr = globals.lang !== "en";
-    await expect(chapters(canvasElement)).toEqual(["head", "add", "ask", "gets", "faq", "annex"]);
+    await expect(chapters(canvasElement)).toEqual(["head", "line", "add", "ask", "gets", "faq", "annex"]);
     await assertHeadings(canvasElement);
     await expect(canvasElement.querySelector("[data-chapter=add] pre")).toHaveTextContent("https://tooltrim.com/api/mcp");
     await userEvent.click(canvas.getByRole("tab", { name: "Claude Code" }));
-    await expect(canvasElement.querySelector("[data-chapter=add] pre")).toHaveTextContent("claude mcp add --transport http tooltrim https://tooltrim.com/api/mcp");
-    await expect(canvas.getAllByRole("button", { name: fr ? "Copier la demande" : "Copy the request" })).toHaveLength(4);
+    await expect(canvasElement.querySelector("[data-chapter=add] pre")).toHaveTextContent("claude mcp add --transport http --scope user tooltrim https://tooltrim.com/api/mcp");
+    await expect(canvas.getAllByRole("button", { name: fr ? "Copier la demande" : "Copy the request" })).toHaveLength(5);
   },
 };
 

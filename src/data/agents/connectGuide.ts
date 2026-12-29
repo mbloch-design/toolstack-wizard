@@ -6,6 +6,14 @@ import type { Pair } from "../../lib/agents";
 
 export const CONNECT_ADDRESS = "https://tooltrim.com/api/mcp";
 export const CONNECT_CHECKED = "2026-12-26";
+/**
+ * The one line to paste (29/12/2026): it points to a guide the assistant reads, public/<lang>/agents/connect.md. The same
+ * steps as below, kept in step by src/test/agents/connectGuide.test.ts.
+ */
+export const CONNECT_LINE: Pair = {
+  fr: "Lis https://tooltrim.com/fr/agents/connect.md et branche ToolTrim à mon assistant.",
+  en: "Read https://tooltrim.com/en/agents/connect.md and connect ToolTrim to my assistant.",
+};
 
 type ConnectClient = "claude" | "chatgpt" | "claude-code" | "codex";
 export const CONNECT_HOWTO: Record<ConnectClient, { source: string; steps: Pair[]; address?: string; commands?: string[] }> = {
@@ -29,7 +37,7 @@ export const CONNECT_HOWTO: Record<ConnectClient, { source: string; steps: Pair[
   },
   "claude-code": {
     source: "https://code.claude.com/docs/en/mcp",
-    commands: [`claude mcp add --transport http tooltrim ${CONNECT_ADDRESS}`],
+    commands: [`claude mcp add --transport http --scope user tooltrim ${CONNECT_ADDRESS}`],
     steps: [
       { fr: "Colle cette commande dans ton terminal.", en: "Paste this command in your terminal." },
       { fr: "Relance Claude Code et pose ta question.", en: "Restart Claude Code and ask your question." },

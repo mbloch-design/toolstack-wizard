@@ -11,7 +11,7 @@ import Prompt from "../Prompt/Prompt";
 import Chapter, { Chapters } from "../Chapter/Chapter";
 import { agentsCompare } from "@/lib/agentsFaq";
 import { AI_TOOLS_CHANGES, AI_TOOLS_FAQ, AI_TOOLS_GROUPS, AI_TOOLS_NAMES, AI_TOOLS_SOURCES, AI_TOOLS_STEPS } from "@/data/agents/aiToolsGuide";
-import { CONNECT_ASKS, CONNECT_FAQ, CONNECT_GETS, CONNECT_HOWTO, CONNECT_SOURCES } from "@/data/agents/connectGuide";
+import { CONNECT_ASKS, CONNECT_FAQ, CONNECT_GETS, CONNECT_HOWTO, CONNECT_LINE, CONNECT_SOURCES } from "@/data/agents/connectGuide";
 import { MCP_TRY_CHIPS, TRY_CHIPS, matchesServer, matchesSkill, recommendedRank } from "@/lib/skillSearch";
 import SituationArt, { type SceneId } from "../Situation/SituationArt";
 // The same wide chapters and grey cards as the sheets: their stylesheet, not a copy of it.
@@ -181,7 +181,11 @@ export function ConnectView({ lang, reportHref }: { lang: Lang; reportHref: stri
             <p className={styles.hubSub}>{t("Demande à Claude ou ChatGPT quel outil choisir. Il répond avec nos avis, nos prix datés et nos pièges sourcés.", "Ask Claude or ChatGPT which tool to pick. It answers with our verdicts, our dated prices and our sourced pitfalls.")}</p>
           </div>
         </Chapter>
-        <Chapter id="add" chapter="add" width="wide" title={t("Où utilises-tu l'IA ?", "Where do you use AI?")} lead={t("Une adresse à coller, une seule fois.", "One address to paste, just once.")}>
+        <Chapter id="line" chapter="line" width="wide" title={t("Une ligne à coller", "One line to paste")} lead={t("Claude Code et Codex l'ajoutent avec ton accord. Claude et ChatGPT te guident pas à pas.", "Claude Code and Codex add it once you agree. Claude and ChatGPT guide you step by step.")}>
+          <Prompt text={lang === "en" ? CONNECT_LINE.en : CONNECT_LINE.fr} lang={lang} size="lead" />
+          <p className={styles.meta}><a className={linkClass()} href={`/${lang}/agents/connect.md`}>{t("Lire ce que ton assistant va lire", "Read what your assistant will read")}</a></p>
+        </Chapter>
+        <Chapter id="add" chapter="add" width="wide" title={t("Où utilises-tu l'IA ?", "Where do you use AI?")} lead={t("Tu préfères le faire toi-même ? Une adresse à coller, une seule fois.", "Rather do it yourself? One address to paste, just once.")}>
           <HowToAdd howto={CONNECT_HOWTO} lang={lang} />
         </Chapter>
         <Chapter id="ask" chapter="ask" width="wide" title={t("Que lui demander ?", "What to ask it?")} lead={t("Copie une demande, puis remplace l'outil par le tien.", "Copy a request, then swap in your own tool.")}>

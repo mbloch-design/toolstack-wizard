@@ -1,3 +1,9 @@
+## 2026-12-29 · Agents · Brancher ToolTrim en une ligne (branche `claude/project-thread-bu2174`)
+
+- `/agents/connect` s'ouvre sur une ligne à coller dans l'assistant, qui lit un guide public (`public/<langue>/agents/connect.md`) : demander l'accord, n'ajouter que ce serveur, vérifier, retirer. Les étapes à la main restent dessous.
+- La commande Claude Code passe en `--scope user` : sans cela, ToolTrim n'était branché que dans le dossier courant.
+- `src/test/agents/connectGuide.test.ts` garde le guide et la page d'accord. Construction et tests navigateur restent à passer.
+
 ## 2026-12-26 · Agents · ToolTrim interrogeable depuis un assistant (S3, branche `claude/project-thread-bu2174`)
 
 - Demande de Michael : « ouvre les autre chantier pour être meilleur que toolfolio », puis « on est inter, pas que français » : le serveur et sa page existent à égalité en français et en anglais.
