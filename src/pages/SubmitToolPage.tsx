@@ -1,13 +1,19 @@
 import type React from "react";
 import { FormEvent, MouseEvent, useEffect, useRef, useState } from "react";
-import { useSearchParams } from "react-router-dom";
+import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { Link } from "@/lib/routerLinks";
 import Breadcrumb from "@/components/Breadcrumb";
 import ToolLogo from "@/components/ToolLogo";
-import { FastTrackHint, FastTrackReturn, FreeRequestSent } from "@/components/FastTrack";
+import { FastTrackReturn, FreeRequestSent } from "@/components/FastTrack";
+import { PRIORITY_PROMO, PRIORITY_PROMO_KEY } from "@/lib/fastTrack";
 import { fastTrackOpen, isFastTrackReturn } from "@/lib/fastTrackSite";
+import Button, { buttonAttrs, ClipboardButton } from "@/ds/Button/Button";
+import { Notice, NoticeText, StatusLine } from "@/ds/Notice/Notice";
+import { Offers } from "@/ds/Offers/Offers";
+import { InfoLink } from "@/ds/Tooltip/Tooltip";
+import Segmented from "@/ds/Segmented/Segmented";
 import { useLang } from "@/hooks/useLang";
-import { ArrowRight, ArrowUpRight, Check, Clock, Copy, CreditCard, FileText, Gauge, Globe, Link2, Mail, Minus, PenLine, Scale, ShieldCheck, StarSolid, User } from "@/lib/icons";
+import { ArrowRight, ArrowUpRight, Check, Clock, CreditCard, FileText, Gauge, Globe, Link2, Mail, Minus, PenLine, Scale, ShieldCheck, StarSolid, User, BadgeCheck, SearchCheck, Home, Layers, Megaphone } from "@/lib/icons";
 import { cleanupSeo, SEO_BASE, setHreflang, setSeoTags } from "@/lib/seo";
 import { trackEvent } from "@/lib/analytics";
 import { normalizeSiteUrl, type NormalizeUrlFailure } from "@/lib/normalizeSiteUrl";
@@ -67,6 +73,8 @@ function readDrafts(): Submission[] {
 const SubmitForm = () => {
   const { t, lang, prefix } = useLang();
   const [searchParams, setSearchParams] = useSearchParams();
+  const location = useLocation();
+  const navigate = useNavigate();
   const [plan, setPlan] = useState<ReviewPlan>(null);
   const [step, setStep] = useState<Step>(1);
   const [status, setStatus] = useState<Status>("idle");
@@ -74,11 +82,14 @@ const SubmitForm = () => {
   const [paymentRecovery, setPaymentRecovery] = useState(false);
   const [paymentRetry, setPaymentRetry] = useState(0);
   const [badgeTheme, setBadgeTheme] = useState<"light" | "dark">("light");
-  const [badgeInstalled, setBadgeInstalled] = useState(false);
-  const [codeCopied, setCodeCopied] = useState(false);
   const [error, setError] = useState("");
+  // The half-price priority review, for someone who has just paid the fast track. Kept for the tab: Creem's back button must not lose it.
+  const [promo, setPromo] = useState(() => { try { return PRIORITY_PROMO.code !== "" && window.sessionStorage.getItem(PRIORITY_PROMO_KEY) === "1"; } catch { return false; } });
+  const keepPromo = (on: boolean) => {
+    setPromo(on);
+    try { if (on) window.sessionStorage.setItem(PRIORITY_PROMO_KEY, "1"); else window.sessionStorage.removeItem(PRIORITY_PROMO_KEY); } catch { /* The code can still be typed at checkout. */ }
+  };
   const [submission, setSubmission] = useState<Submission>(EMPTY_SUBMISSION);
-  const badgeUrlRef = useRef<HTMLInputElement>(null);
   const submissionAcceptedRef = useRef(false);
   const sentProgressRef = useRef(new Set<string>());
 
@@ -186,6 +197,17 @@ const SubmitForm = () => {
     }
   }, [inviteName, inviteUrl, inviteEmail, inviteContact]);
 
+  // Coming from the paid fast track: the priority review, with the tool already filled in. Read once, then cleared from the history.
+  useEffect(() => {
+    const priority = (location.state as { priority?: { toolName?: unknown; toolUrl?: unknown; promo?: unknown } } | null)?.priority;
+    if (!priority) return;
+    const text = (value: unknown) => typeof value === "string" ? value : "";
+    setSubmission({ ...EMPTY_SUBMISSION, toolName: text(priority.toolName), toolUrl: text(priority.toolUrl) });
+    choosePlan("paid", "fast_track_paid");
+    keepPromo(priority.promo === true && PRIORITY_PROMO.code !== "");
+    navigate({ pathname: location.pathname, search: location.search }, { replace: true, state: null });
+  }, []);
+
   useEffect(() => {
     const root = document.querySelector(".stp-page");
     if (!root || !("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -242,7 +264,7 @@ const SubmitForm = () => {
     return t("Cette adresse ne semble pas valide. Exemple : exemple.com", "This address does not look valid. Example: example.com");
   };
   /** Rewrites the field in place so the person sees exactly what we will fetch. */
-  const tidyUrlField = (field: "toolUrl" | "badgeUrl") => {
+  const tidyUrlField = (field: "toolUrl") => {
     const current = submission[field];
     if (!current.trim()) return;
     const result = normalizeSiteUrl(current);
@@ -251,20 +273,22 @@ const SubmitForm = () => {
   const source = submission.toolName.trim().toLowerCase().normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "submitted-tool";
   const badgeAsset = badgeTheme === "dark" ? "tooltrim-badge-dark.svg" : "tooltrim-badge.svg";
-  const badgeAlt = `Discover ToolTrim via ${submission.toolName || "this tool"}`;
-  const escapedAlt = badgeAlt.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;");
-  const badgeHref = `https://tooltrim.com/?utm_source=${encodeURIComponent(source)}&utm_medium=badge&utm_campaign=tool_submission`;
-  const badgeHtml = `<a target="_blank" href="${badgeHref}"><img src="https://tooltrim.com/${badgeAsset}" alt="${escapedAlt}" height="54" loading="lazy"></a>`;
+  const badgeAlt = t("ToolTrim : choisir ses logiciels quand on est freelance", "ToolTrim: choose the right software as a freelancer");
+  // Straight to the page of the visitor's language: the bare domain only redirects. The width keeps the page from moving while the image loads.
+  const badgeHtml = `<a href="https://tooltrim.com/${lang}?utm_source=${encodeURIComponent(source)}&amp;utm_medium=badge&amp;utm_campaign=tool_submission" target="_blank" rel="noopener"><img src="https://tooltrim.com/${badgeAsset}" alt="${badgeAlt}" width="216" height="54" loading="lazy"></a>`;
   const price = t("29 $", "$29");
+  const planPrice = promo ? t(PRIORITY_PROMO.fr, PRIORITY_PROMO.en) : price;
+  /** The listed page as people write it: example.com, example.com/product. */
+  const badgePlace = submission.toolUrl.replace(/^https?:\/\/(www\.)?/i, "").replace(/\/$/, "") || t("votre site", "your site");
 
   const choosePlan = (next: Exclude<ReviewPlan, null>, source = "offers") => {
-    setPlan(next); setPaid(false); setStep(1); setStatus("idle"); setError("");
+    setPlan(next); setPaid(false); setStep(1); setStatus("idle"); setError(""); keepPromo(false);
     trackEvent("submit_plan_select", { plan: next, source, personalized: Boolean(inviteName) });
   };
   const upgradeToPaid = () => {
     const next = { ...submission, submissionId: submission.submissionId || crypto.randomUUID(), paymentReference: submission.paymentReference || crypto.randomUUID(), checkoutId: "" };
     try { saveDraft(next); }
-    catch { setError(t("Autorise le stockage du brouillon dans ce navigateur avant de continuer.", "Allow draft storage in this browser before continuing.")); return; }
+    catch { setError(t("Autorisez le stockage du brouillon dans ce navigateur avant de continuer.", "Allow draft storage in this browser before continuing.")); return; }
     setSubmission(next);
     setPlan("paid"); setPaid(false); setStep(2); setStatus("idle"); setError("");
     trackEvent("submit_plan_upgrade", { from: "free", to: "paid", source: "badge_step" });
@@ -289,32 +313,18 @@ const SubmitForm = () => {
     if (site.changed) update("toolUrl", site.url);
     setStatus("saving"); setError("");
     try {
-      const next = { ...submission, toolUrl: site.url, submissionId: submission.submissionId || crypto.randomUUID(), ...(plan === 'paid' ? { paymentReference: submission.paymentReference || crypto.randomUUID(), checkoutId: '' } : {}) };
+      // Most badges sit in the footer of the home page: the address is ready, and can be changed.
+      const next = { ...submission, toolUrl: site.url, badgeUrl: plan === "free" ? site.url : "", submissionId: submission.submissionId || crypto.randomUUID(), ...(plan === 'paid' ? { paymentReference: submission.paymentReference || crypto.randomUUID(), checkoutId: '' } : {}) };
       saveDraft(next); setSubmission(next);
       void sendProgress(1, plan === "paid", next).catch(() => undefined);
       setStep(2); setStatus("idle");
       document.getElementById("submit-form")?.scrollIntoView({ behavior: "smooth", block: "start" });
     } catch { setStatus("error"); setError(t("L'enregistrement a échoué. Réessayez.", "This step could not be saved. Try again.")); }
   };
-  const copyBadge = async () => {
-    try { await navigator.clipboard.writeText(badgeHtml); }
-    catch {
-      const area = document.createElement("textarea"); area.value = badgeHtml; area.style.position = "fixed"; area.style.opacity = "0";
-      document.body.appendChild(area); area.select(); document.execCommand("copy"); area.remove();
-    }
-    setCodeCopied(true); window.setTimeout(() => setCodeCopied(false), 1800);
-  };
   const verifyBadge = async () => {
-    const badgePage = normalizeSiteUrl(submission.badgeUrl);
-    if (!badgePage.ok) {
-      setStatus("error");
-      setError(badgePage.reason === "empty"
-        ? t("Saisis l'URL publique complète de la page avec le badge.", "Enter the complete public URL of the page with the badge.")
-        : urlErrorMessage(badgePage.reason));
-      badgeUrlRef.current?.focus();
-      return;
-    }
-    if (badgePage.changed) update("badgeUrl", badgePage.url);
+    // The badge goes on the page we list: the one given at the first step, never asked twice.
+    const badgePage = normalizeSiteUrl(submission.toolUrl);
+    if (!badgePage.ok) { setStatus("error"); setError(urlErrorMessage(badgePage.reason)); return; }
     setStatus("checking"); setError("");
     try {
       const endpoint = "/api/verify-badge";
@@ -332,24 +342,25 @@ const SubmitForm = () => {
       setError(reason === "badge_wrong_domain"
         ? t("L'URL du badge doit appartenir au site soumis.", "The badge URL must be on the submitted website.")
         : reason === "page_unreachable"
-          ? t("La page indiquée est inaccessible.", "The page cannot be reached.")
+          ? t(`Nous n’arrivons pas à ouvrir ${badgePlace}. Vérifiez que la page est en ligne, puis réessayez.`, `We cannot open ${badgePlace}. Check that the page is live, then try again.`)
           : reason === "server_unavailable" || reason === "verification_unavailable"
             ? t("La vérification est momentanément indisponible de notre côté. Votre badge n'est pas en cause : réessayez dans quelques minutes ou écrivez à contact@tooltrim.com.", "Verification is temporarily unavailable on our side. Your badge is not the problem: try again in a few minutes or email contact@tooltrim.com.")
-            : t("Badge introuvable dans le HTML public de la page.", "Badge not found in the page's public HTML."));
+            : t(`Badge introuvable sur ${badgePlace}. Publiez la page avec le code, puis réessayez.`, `Badge not found on ${badgePlace}. Publish the page with the code, then try again.`));
     }
   };
   const checkoutUrl = new URL(PAYMENT_URL);
   checkoutUrl.searchParams.set("metadata[tooltrim_submission_id]", submission.paymentReference);
   const checkoutSite = normalizeSiteUrl(submission.toolUrl);
   checkoutUrl.searchParams.set("metadata[tooltrim_tool_url]", checkoutSite.ok ? new URL(checkoutSite.url).href : "");
+  if (promo) checkoutUrl.searchParams.set("discount_code", PRIORITY_PROMO.code);
   const beginCheckout = (event: MouseEvent<HTMLAnchorElement>) => {
     try { saveDraft(submission); }
     catch {
       event.preventDefault(); event.stopPropagation();
-      setError(t("Autorise le stockage du brouillon dans ce navigateur avant de continuer.", "Allow draft storage in this browser before continuing."));
+      setError(t("Autorisez le stockage du brouillon dans ce navigateur avant de continuer.", "Allow draft storage in this browser before continuing."));
       return;
     }
-    trackEvent("submit_priority_checkout", { tool_name: submission.toolName, price: 29, currency: "USD" });
+    trackEvent("submit_priority_checkout", { tool_name: submission.toolName, price: promo ? PRIORITY_PROMO.amount : 29, currency: "USD" });
     void sendProgress(2, true).catch(() => undefined);
   };
   const submit = async (event: FormEvent<HTMLFormElement>) => {
@@ -380,7 +391,7 @@ const SubmitForm = () => {
       const reason = caught instanceof Error ? caught.message : "submission_failed";
       setStatus("error");
       setError(reason === "Badge must still be installed when the submission is sent"
-        ? t("Le badge n’est plus détecté sur la page indiquée. Réinstalle-le avant d’envoyer le formulaire.", "The badge is no longer detected on the submitted page. Reinstall it before sending the form.")
+        ? t("Le badge n’est plus détecté sur la page indiquée. Réinstallez-le avant d’envoyer le formulaire.", "The badge is no longer detected on the submitted page. Reinstall it before sending the form.")
         : t("L'envoi n'a pas abouti. Réessayez ou contactez-nous.", "The submission could not be sent. Try again or contact us."));
     }
   };
@@ -390,7 +401,7 @@ const SubmitForm = () => {
       {paid ? <>
         <span className="tt-page-hero-eyebrow">{t("Demande reçue", "Request received")}</span>
         <h1>{t("Votre fiche prioritaire est lancée.", "Your priority review is underway.")}</h1>
-        <p>{t("Votre outil sera publié sous cinq jours ouvrés, sans badge requis. Le paiement n'influence ni le verdict ni le classement.", "Your tool will be published within five business days, with no badge required. Payment does not influence the verdict or ranking.")}</p>
+        <p>{t("Elle est en ligne sous 5 jours ouvrés, sans badge, sauf outil contraire à nos conditions. Le paiement n'influence ni la note, ni le verdict, ni le classement.", "It goes live within 5 business days, with no badge, unless the tool breaches our terms. Payment does not influence the score, verdict or ranking.")}</p>
         <Link to={`${prefix}/tool/commutebar`} className="sp-success-link">{t("Voir une fiche publiée", "See a published review")}<ArrowRight size={15} /></Link>
       </> : <FreeRequestSent submissionId={submission.submissionId} toolName={submission.toolName} toolUrl={submission.toolUrl} priorityPrice={price}
         onPriority={() => { setSubmission((current) => ({ ...current, submissionId: "", paymentReference: "", checkoutId: "", attemptPayload: "", verificationToken: "", badgeUrl: "" })); submissionAcceptedRef.current = false; setStatus("idle"); choosePlan("paid", "success_upsell"); }} />}
@@ -462,46 +473,25 @@ const SubmitForm = () => {
 
     <div className="sp-page-body">
       {!paymentRecovery && <><section className="sp-overview" aria-labelledby="submit-plans-title"><div className="sp-overview-inner">
-        <div className="sp-overview-heading" data-reveal><h2 id="submit-plans-title">{lang === "fr" ? <>Choisissez votre chemin. <span className="tt-title-muted">Le verdict reste indépendant.</span></> : <>Pick your path. <span className="tt-title-muted">The verdict stays independent.</span></>}</h2><p>{t("Payer t’achète la rapidité, la certitude et un lien dofollow. Jamais une meilleure note.", "Paying buys speed, certainty and a dofollow link. Never a better score.")}</p></div>
-        <div className="sp-plan-grid" data-reveal>
-          <article className="sp-plan-card sp-plan-card--free">
-            <div className="sp-plan-card-head"><div><span className="sp-plan-price">{t("0 $", "$0")}</span><span className="sp-plan-period">{t("avec un badge", "with a badge")}</span></div><span className="sp-plan-name">{t("Revue standard", "Standard review")}</span></div>
-            <ul className="sp-plan-args sp-plan-args--limits">
-              <li><Minus size={16} />{t("Lien nofollow", "Nofollow link")}</li>
-              <li><Minus size={16} />{t("Publiée seulement si retenue", "Published only if selected")}</li>
-              <li><Minus size={16} />{t("En ligne en 4 à 6 semaines environ", "Live in about 4 to 6 weeks")}</li>
-              <li><Minus size={16} />{t("Badge ToolTrim requis sur votre site", "ToolTrim badge required on your site")}</li>
-              <li><Minus size={16} />{t("Corrections factuelles après publication", "Fact fixes after publication")}</li>
-              <li><Check size={16} />{t("Rédigée par notre équipe, note expliquée", "Written by our editors, score explained")}</li>
-            </ul>
-            <FastTrackHint />
-            <button type="button" className="sp-plan-free-link" onClick={() => choosePlan("free")}>{t("Rejoindre la revue standard →", "Join the standard review →")}</button>
-          </article>
-          <article className="sp-plan-card sp-plan-card--highlight">
-            <span className="sp-plan-badge">{t("Recommandé", "Recommended")}</span>
-            <div className="sp-plan-card-head"><div><span className="sp-plan-price">{price}</span><span className="sp-plan-period">{t("paiement unique", "one-time")}</span></div><span className="sp-plan-name">{t("Fiche prioritaire", "Priority review")}</span></div>
-            <ul className="sp-plan-args">
-              <li><Link2 size={16} /><strong>{t("Lien dofollow depuis un site DR 43", "Dofollow link from a DR 43 site")}</strong></li>
-              <li><Check size={16} />{t("Publication garantie", "Publication guaranteed")}</li>
-              <li><Check size={16} />{t("En ligne sous 5 jours ouvrés", "Live within 5 business days")}</li>
-              <li><Check size={16} />{t("Rien à installer", "Nothing to install")}</li>
-              <li><Check size={16} />{t("Vous vérifiez les faits avant publication", "You check the facts before it goes live")}</li>
-              <li><Check size={16} />{t("Rédigée par notre équipe, note expliquée", "Written by our editors, score explained")}</li>
-            </ul>
-            <button type="button" className="tt-button-primary sp-plan-cta" onClick={() => choosePlan("paid")}>{t(`Commencer · ${price}`, `Get started · ${price}`)}<ArrowRight size={16} /></button>
-          </article>
-          <article className="sp-plan-card sp-plan-card--featured">
-            <div className="sp-plan-card-head"><div><span className="sp-plan-from">{t("à partir de", "from")}</span><span className="sp-plan-price">{t("99 $", "$99")}</span></div><span className="sp-plan-name">{t("Mise en avant", "Featured")}</span></div>
-            <p className="sp-plan-includes">{t("Tout ce qu’inclut la fiche prioritaire, plus :", "Everything in Priority, plus:")}</p>
-            <ul className="sp-plan-args">
-              <li><Check size={16} /><strong>{t("Mise en avant sur la page d’accueil", "Featured on the homepage")}</strong></li>
-              <li><Check size={16} /><strong>{t("Présence dans les stacks pertinents", "Placement in relevant stacks")}</strong></li>
-              <li><Check size={16} />{t("Présence dans les comparatifs et les articles", "Placement in comparisons and articles")}</li>
-              <li><Check size={16} />{t("Emplacements signalés comme sponsorisés", "Placements clearly labeled sponsored")}</li>
-            </ul>
-            <Link className="sp-plan-contact" to={`${prefix}/contact?subject=partnership`}>{t("Parlons-en", "Let’s talk")}<ArrowRight size={16} /></Link>
-          </article>
-        </div>
+        <div className="sp-overview-heading" data-reveal><h2 id="submit-plans-title">{lang === "fr" ? <>Choisissez votre chemin. <span className="tt-title-muted">Voici ce que vous obtenez.</span></> : <>Pick your path. <span className="tt-title-muted">Here’s what you get.</span></>}</h2></div>
+        <div data-reveal><Offers label={t("Les offres de soumission", "Submission offers")} plans={[
+          { name: t("Revue standard", "Standard review"), price: t("0\u00a0$", "$0"),
+            result: t("Faites découvrir votre outil.", "Get your tool discovered."),
+            benefits: [{ icon: BadgeCheck, text: t("Installation du badge requise", "Badge installation required") }, { icon: Clock, text: t("Examen de la demande en 4\u00a0à\u00a06\u00a0semaines environ", "Request reviewed in about 4\u00a0to\u00a06\u00a0weeks") }, { icon: Link2, text: t("Lien nofollow si l’outil est retenu", "Nofollow link if the tool is selected") }],
+            action: <Button variant="raised" arrow onClick={() => choosePlan("free")}>{t("Soumettre gratuitement", "Submit for free")}</Button> },
+          { name: t("Publication prioritaire", "Priority publication"), price: price.replace(" ", "\u00a0"), recommended: t("Recommandée", "Recommended"),
+            result: t("Votre outil en\u00a0ligne, sans badge.", "Your tool live, no badge."),
+            benefits: [{ icon: Clock, text: t("Publication garantie sous 5\u00a0jours ouvrés*", "Guaranteed live in 5\u00a0business\u00a0days*") }, { icon: Link2, text: t("Lien dofollow depuis ToolTrim", "Dofollow link from ToolTrim") }, { icon: BadgeCheck, text: t("Aucun badge à installer", "No badge to install") }, { icon: SearchCheck, text: t("Vérification des informations avant publication", "You check the facts before it goes live") }],
+            action: <Button variant="primary" arrow onClick={() => choosePlan("paid")}>{t(`Publier sans badge ·\u00a0${price.replace(" ", "\u00a0")}`, `Publish, no badge ·\u00a0${price}`)}</Button> },
+          { name: t("Visibilité renforcée", "Extra visibility"), from: t("À partir de", "From"), price: t("99\u00a0$", "$99"),
+            result: t("Donnez plus de visibilité à votre outil.", "Give your tool more visibility."),
+            includes: t("Tout ce qu’inclut la publication prioritaire", "Everything in priority publication"),
+            benefits: [{ icon: Home, text: t("Mise en avant sur l’accueil", "Featured on the homepage") }, { icon: Layers, text: t("Présence dans les stacks, comparatifs et contenus pertinents selon l’offre", "Placement in relevant stacks, comparisons and content, depending on the offer") }, { icon: Megaphone, text: t("Emplacements sponsorisés clairement identifiés", "Sponsored placements clearly labeled") }],
+            action: <Link {...buttonAttrs("raised")} to={`${prefix}/contact?subject=partnership`}>{t("Parlons de votre visibilité", "Let’s talk visibility")}<ArrowRight aria-hidden /></Link> },
+        ]}>
+          <NoticeText>{t("Dans les trois offres : une rédaction indépendante et une note expliquée, que le paiement ne change jamais.", "In all three offers: independent writing and an explained score, which payment never changes.")}</NoticeText>
+          <NoticeText>{t("* Publication garantie sous réserve des ", "* Guaranteed publication, subject to our ")}<Link to={`${prefix}/terms`}>{t("conditions générales", "terms and conditions")}</Link>.</NoticeText>
+        </Offers></div>
         <aside className="sp-rating-proof" data-reveal id="submit-score" aria-labelledby="submit-score-title">
           <div className="sp-rating-proof-copy">
             <h3 id="submit-score-title" className="sp-score-title">{t("5 critères.", "5 criteria.")}</h3>
@@ -541,7 +531,7 @@ const SubmitForm = () => {
 
       </>}
       {plan && <section className="sp-shell" id="submit-form">
-        <div className="sp-selected-plan"><span>{t("Votre formule", "Your option")} <strong>{plan === "paid" ? t(`Fiche prioritaire · ${price}`, `Priority review · ${price}`) : t("Revue standard · gratuite", "Standard review · free")}</strong></span><ShieldCheck size={18} /></div>
+        <div className="sp-selected-plan"><span>{t("Votre formule", "Your option")} <strong>{plan === "paid" ? t(`Fiche prioritaire · ${planPrice}`, `Priority review · ${planPrice}`) : t("Revue standard · gratuite", "Standard review · free")}</strong></span><ShieldCheck size={18} /></div>
         <ol className="sp-steps" aria-label={t("Étapes de la soumission", "Submission steps")}>
           {[1, 2, 3].map((number) => (
             <li key={number} className="sp-step-item">
@@ -555,7 +545,7 @@ const SubmitForm = () => {
         </ol>
         <div className="sp-card">
           {step === 1 && <form onSubmit={continueFromContact} className="sp-form">
-            <div className="sp-section-heading"><span>01</span><div><h2>{t("Commençons par votre outil.", "Let’s start with your tool.")}</h2><p>{inviteName && submission.toolName === inviteName && submission.email ? t("Tout est déjà renseigné : vérifie et continue.", "Everything is filled in: just check and continue.") : inviteName && submission.toolName === inviteName ? t(`${inviteName} est déjà renseigné : il ne manque que ton email.`, `${inviteName} is already filled in: we only need your email.`) : t("Trois informations pour commencer. Vous pourrez préciser les détails à la dernière étape.", "Three details to get started. You can add more context in the final step.")}</p></div></div>
+            <div className="sp-section-heading"><span>01</span><div><h2>{t("Commençons par votre outil.", "Let’s start with your tool.")}</h2><p>{inviteName && submission.toolName === inviteName && submission.email ? t("Tout est déjà renseigné : vérifiez et continuez.", "Everything is filled in: just check and continue.") : inviteName && submission.toolName === inviteName ? t(`${inviteName} est déjà renseigné : il ne manque que votre email.`, `${inviteName} is already filled in: we only need your email.`) : t("Trois informations pour commencer. Vous pourrez préciser les détails à la dernière étape.", "Three details to get started. You can add more context in the final step.")}</p></div></div>
             <div className="sp-form-grid"><div className="tt-form-field"><label className="tt-form-label" htmlFor="submit-tool-url">{t("Site officiel", "Official website")}</label><div className="sp-input-wrap"><Globe size={16} /><input className="tt-form-input" id="submit-tool-url" required type="text" inputMode="url" autoComplete="url" spellCheck={false} maxLength={300} value={submission.toolUrl} onChange={(event) => update("toolUrl", event.target.value)} onBlur={() => tidyUrlField("toolUrl")} placeholder={t("exemple.com", "example.com")} /></div></div><div className="tt-form-field"><label className="tt-form-label" htmlFor="submit-tool-name">{t("Nom de l'outil", "Tool name")}</label><div className="sp-input-wrap"><User size={16} /><input className="tt-form-input" id="submit-tool-name" required maxLength={100} value={submission.toolName} onChange={(event) => update("toolName", event.target.value)} placeholder="Acme" /></div></div></div>
             <div className="tt-form-field"><label className="tt-form-label" htmlFor="submit-email">Email</label><div className="sp-input-wrap"><Mail size={16} /><input className="tt-form-input" id="submit-email" required type="email" autoComplete="email" maxLength={200} value={submission.email} onChange={(event) => update("email", event.target.value)} placeholder="you@example.com" /></div></div>
             {error && <p className="tt-form-error" role="alert">{error}</p>}
@@ -564,41 +554,36 @@ const SubmitForm = () => {
 
           {step === 2 && plan === "paid" && <section className="sp-form">
             <div className="sp-section-heading"><span>02</span><div><h2>{t("Confirmer votre fiche prioritaire", "Confirm your priority review")}</h2><p>{t("Votre outil passe directement à la rédaction, sans installation sur votre site.", "Your tool goes directly to the editorial team, with nothing to install on your site.")}</p></div></div>
-            <div className="sp-payment-summary"><div><span>{t("FICHE PRIORITAIRE", "PRIORITY REVIEW")}</span><strong>{submission.toolName}</strong><small>{submission.toolUrl}</small></div><strong>{price}</strong></div>
-            <ul className="sp-payment-recap"><li><Link2 size={16} /><strong>{t("Lien dofollow depuis un site DR 43", "Dofollow link from a DR 43 site")}</strong></li><li><Check size={16} />{t("En ligne sous 5 jours ouvrés, garanti", "Live within 5 business days, guaranteed")}</li><li><Check size={16} />{t("Vous vérifiez les faits avant publication", "You check the facts before it goes live")}</li></ul>
-                        <a href={checkoutUrl.href} data-creem-checkout data-creem-url={checkoutUrl.href} className="tt-button-primary sp-payment-cta" onClick={beginCheckout}><CreditCard size={17} />{t(`Payer ${price} et lancer ma fiche`, `Pay ${price} and start my review`)}</a>
+            <div className="sp-payment-summary"><div><span>{t("FICHE PRIORITAIRE", "PRIORITY REVIEW")}</span><strong>{submission.toolName}</strong><small>{submission.toolUrl}</small></div><strong>{planPrice}</strong></div>
+            {promo && <NoticeText>{t(`-${PRIORITY_PROMO.percent}\u00a0% avec votre code ${PRIORITY_PROMO.code}, au lieu de ${price}. S’il n’apparaît pas au paiement, saisissez-le.`, `${PRIORITY_PROMO.percent}% off with your code ${PRIORITY_PROMO.code}, instead of ${price}. If it is missing at checkout, enter it there.`)}</NoticeText>}
+            <ul className="sp-payment-recap"><li><Link2 size={16} /><strong>{t("Lien dofollow depuis un site DR 43", "Dofollow link from a DR 43 site")}</strong></li><li><Check size={16} />{t("En ligne sous 5 jours ouvrés", "Live within 5 business days")}</li><li><Check size={16} />{t("Vous vérifiez les faits avant publication", "You check the facts before it goes live")}</li></ul>
+                        <a href={checkoutUrl.href} data-creem-checkout data-creem-url={checkoutUrl.href} className="tt-button-primary sp-payment-cta" onClick={beginCheckout}><CreditCard size={17} />{t(`Payer ${planPrice} et lancer ma fiche`, `Pay ${planPrice} and start my review`)}</a>
             {error && <p className="tt-form-error" role="alert">{error}</p>}
-            <p className="sp-payment-meta">{t("Paiement unique sécurisé par Creem. Aucun abonnement.", "Secure one-time payment via Creem. No subscription.")}</p>
+            <p className="sp-payment-meta">{t("Paiement unique sécurisé par Creem. Aucun abonnement. Fiche publiée sauf outil contraire à nos ", "Secure one-time payment via Creem. No subscription. Published unless the tool breaches our ")}<Link to={`${prefix}/terms`}>{t("conditions", "terms")}</Link>{t(". La note reste indépendante du paiement.", ". The score stays independent of payment.")}</p>
             <div className="sp-actions"><button type="button" className="sp-button-secondary" onClick={() => setStep(1)}>{t("← Modifier les informations", "← Edit information")}</button></div>
           </section>}
 
           {step === 2 && plan === "free" && <section className="sp-form">
             <div className="sp-section-heading"><span>02</span><div><h2>{t("Installer le badge ToolTrim", "Install the ToolTrim badge")}</h2><p>{t("Il débloque la revue standard sans influencer notre décision.", "It unlocks the standard review without influencing our decision.")}</p></div></div>
-            <aside className="sp-upgrade-note" aria-labelledby="submit-upgrade-title">
-              <p className="sp-upgrade-kicker">{t("La revue gratuite demande une modification de votre site.", "The free review needs a change on your site.")}</p>
-              <div className="sp-upgrade-compare">
-                <div><span>{t("Gratuit", "Free")}</span><ul><li><Minus size={14} />{t("Lien nofollow", "Nofollow link")}</li><li><Minus size={14} />{t("En ligne en 4 à 6 semaines environ", "Live in about 4 to 6 weeks")}</li><li><Minus size={14} />{t("Publiée seulement si retenue", "Published only if selected")}</li></ul></div>
-                <div><span id="submit-upgrade-title">{t(`Fiche prioritaire · ${price}`, `Priority review · ${price}`)}</span><ul><li><Link2 size={14} /><strong>{t("Lien dofollow depuis un site DR 43", "Dofollow link from a DR 43 site")}</strong></li><li><Check size={14} />{t("En ligne sous 5 jours ouvrés", "Live within 5 business days")}</li><li><Check size={14} />{t("Rien à installer", "Nothing to install")}</li></ul></div>
-              </div>
-              <button type="button" className="sp-upgrade-cta" onClick={upgradeToPaid}>{t(`Passer à la fiche prioritaire · ${price}`, `Switch to the priority review · ${price}`)}<ArrowRight size={15} /></button>
-            </aside>
+            <Notice name="submit-upgrade" title={t("Votre fiche, sans badge.", "Your review, no badge.")}
+              actions={<Button variant="raised" arrow onClick={upgradeToPaid}>{t(`Continuer sans badge ·\u00a0${price.replace(" ", "\u00a0")}`, `Skip the badge ·\u00a0${price}`)}</Button>} offer>
+              <StatusLine accent icon={<Clock />}>{t("Publication garantie sous 5\u00a0jours ouvrés", "Guaranteed live in 5\u00a0business\u00a0days")}<InfoLink label={t("Voir les conditions", "See the terms")} href={`${prefix}/terms`} newTab={t("nouvel onglet", "new tab")} /></StatusLine>
+              <StatusLine accent icon={<Link2 />}>{t("Lien dofollow depuis ToolTrim (DR\u00a043)", "Dofollow link from ToolTrim (DR\u00a043)")}</StatusLine>
+            </Notice>
             <ol className="sp-badge-steps">
               <li>
                 <span className="sp-badge-step-title">{t("Choisissez le style du badge", "Pick the badge style")}</span>
-                <div className="sp-badge-themes" role="group" aria-label={t("Version du badge", "Badge version")}><button type="button" className={badgeTheme === "light" ? "sp-badge-theme--active" : ""} onClick={() => setBadgeTheme("light")}>{t("Clair", "Light")}</button><button type="button" className={badgeTheme === "dark" ? "sp-badge-theme--active" : ""} onClick={() => setBadgeTheme("dark")}>{t("Sombre", "Dark")}</button></div>
+                <div><Segmented label={t("Version du badge", "Badge version")} value={badgeTheme} onChange={setBadgeTheme} options={[{ value: "light", label: t("Clair", "Light") }, { value: "dark", label: t("Sombre", "Dark") }]} /></div>
                 <div className={`sp-badge-preview sp-badge-preview--${badgeTheme}`}><img src={`/${badgeAsset}`} alt={badgeAlt} width={216} height={54} /></div>
               </li>
               <li>
-                <span className="sp-badge-step-title">{t("Collez ce code sur votre site", "Paste this code on your site")}</span>
-                <div className="sp-code-wrap"><code className="sp-code">{badgeHtml}</code><button type="button" className="sp-copy-button" onClick={copyBadge} aria-label={t("Copier le code du badge", "Copy badge code")}>{codeCopied ? <Check size={17} /> : <Copy size={17} />}</button></div>
-                <label className="sp-installed-check"><input type="checkbox" checked={badgeInstalled} onChange={(event) => setBadgeInstalled(event.target.checked)} />{t("J'ai ajouté le badge sur mon site", "I've added the badge to my website")}</label>
-              </li>
-              <li>
-                <div className="tt-form-field"><label className="tt-form-label sp-badge-step-title" htmlFor="submit-badge-url">{t("URL de la page avec le badge", "URL of the page with the badge")}</label><input ref={badgeUrlRef} className="tt-form-input" id="submit-badge-url" type="text" inputMode="url" autoComplete="url" spellCheck={false} maxLength={300} value={submission.badgeUrl} onChange={(event) => update("badgeUrl", event.target.value)} onBlur={() => tidyUrlField("badgeUrl")} placeholder={`${t("ex.", "e.g.")} ${submission.toolUrl.replace(/\/$/, "") || "https://example.com"}/partners`} aria-invalid={Boolean(error) || undefined} aria-describedby={error ? "submit-badge-error" : undefined} /></div>
-                {error && <p className="tt-form-error" id="submit-badge-error" role="alert">{error}</p>}
+                <span className="sp-badge-step-title">{t(`Collez ce code sur ${badgePlace}`, `Paste this code on ${badgePlace}`)}</span>
+                <code className="sp-code">{badgeHtml}</code>
+                <div><ClipboardButton value={badgeHtml} label={t("Copier le code", "Copy the code")} done={t("Copié", "Copied")} /></div>
               </li>
             </ol>
-            <div className="sp-actions sp-actions--split"><button type="button" className="sp-button-secondary" onClick={() => setStep(1)}>{t("← Modifier", "← Edit")}</button><button type="button" className="tt-button-primary" disabled={!badgeInstalled || status === "checking"} onClick={verifyBadge}>{status === "checking" ? t("Validation…", "Validating…") : t("Valider et continuer →", "Validate and continue →")}</button></div>
+            {error && <p className="tt-form-error" id="submit-badge-error" role="alert">{error}</p>}
+            <div className="sp-actions sp-actions--split"><button type="button" className="sp-button-secondary" onClick={() => setStep(1)}>{t("← Modifier", "← Edit")}</button><button type="button" className="tt-button-primary" disabled={status === "checking"} onClick={verifyBadge}>{status === "checking" ? t("Vérification…", "Checking…") : t("Vérifier le badge et continuer →", "Check the badge and continue →")}</button></div>
           </section>}
 
           {step === 3 && <form className="sp-form" onSubmit={submit}>
@@ -607,7 +592,7 @@ const SubmitForm = () => {
             <div className="tt-form-field"><label className="tt-form-label" htmlFor="submit-role">{t("Votre lien avec l'outil", "Your relationship to the tool")}</label><select className="tt-form-input" id="submit-role" required value={submission.submitterRole} onChange={(event) => update("submitterRole", event.target.value)}><option value="" disabled>{t("Sélectionner…", "Select…")}</option><option value="founder">{t("Fondateur·rice / équipe", "Founder / team")}</option><option value="user">{t("Utilisateur·rice", "User")}</option><option value="agency">{t("Agence / partenaire", "Agency / partner")}</option><option value="other">{t("Autre", "Other")}</option></select></div>
             <div className="tt-form-field"><label className="tt-form-label" htmlFor="submit-name">{t("Votre nom", "Your name")}</label><input className="tt-form-input" id="submit-name" required autoComplete="name" maxLength={100} value={submission.name} onChange={(event) => update("name", event.target.value)} /></div>
             <div className="tt-form-field"><label className="tt-form-label" htmlFor="submit-description">{t("Ce que nous devons comprendre", "What we should understand")}</label><textarea className="tt-form-input tt-form-textarea" id="submit-description" required maxLength={2000} rows={6} value={submission.message} onChange={(event) => update("message", event.target.value)} placeholder={t("À qui s'adresse l'outil, quel problème résout-il et qu'est-ce qui le distingue ?", "Who is the tool for, what problem does it solve, and what makes it different?")} /></div>
-            <p className="sp-publication-note">{paid ? t("La publication est prioritaire. ToolTrim conserve le dernier mot sur le verdict et le contenu éditorial.", "Publication is prioritized. ToolTrim retains final say over the verdict and editorial content.") : t("ToolTrim choisit librement de publier et conserve le dernier mot sur le verdict. Les erreurs factuelles peuvent être corrigées.", "ToolTrim independently decides whether to publish and retains final say over the verdict. Factual errors can be corrected.")}</p>
+            <p className="sp-publication-note">{paid ? t("Votre fiche est publiée, sauf outil contraire à nos conditions. ToolTrim garde le dernier mot sur la note, le verdict et le contenu éditorial.", "Your review is published, unless the tool breaches our terms. ToolTrim retains final say over the score, verdict and editorial content.") : t("ToolTrim choisit librement de publier et conserve le dernier mot sur le verdict. Les erreurs factuelles peuvent être corrigées.", "ToolTrim independently decides whether to publish and retains final say over the verdict. Factual errors can be corrected.")}</p>
             {error && <p className="tt-form-error" role="alert">{error}</p>}<div className="sp-actions"><button type="submit" className="tt-button-primary" disabled={status === "submitting"}>{status === "submitting" ? t("Envoi…", "Submitting…") : t("Envoyer pour revue →", "Submit for review →")}</button></div>
           </form>}
         </div>
@@ -638,7 +623,8 @@ const SubmitForm = () => {
 /** A fast-track payment comes back to the same address as the priority review, but it is about a request already sent. */
 const SubmitToolPage = () => {
   const [searchParams] = useSearchParams();
-  return isFastTrackReturn(searchParams) ? <FastTrackReturn /> : <SubmitForm />;
+  const { t } = useLang();
+  return isFastTrackReturn(searchParams) ? <FastTrackReturn priorityPrice={t("29 $", "$29")} /> : <SubmitForm />;
 };
 
 export default SubmitToolPage;

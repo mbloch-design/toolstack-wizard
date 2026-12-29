@@ -93,12 +93,12 @@ it("keeps the accepted success screen even if clearing storage fails",async()=>{
 });
 it("binds payments started from a free-plan upgrade",async()=>{
  request.mockImplementation(async()=>new Response(JSON.stringify({success:true})));
- mount("/fr/submit");fireEvent.click(screen.getByRole("button",{name:"Rejoindre la revue standard →"}));
+ mount("/fr/submit");fireEvent.click(screen.getByRole("button",{name:"Soumettre gratuitement"}));
  fireEvent.change(screen.getByLabelText("Site officiel"),{target:{value:"https://example.com/"}});
  fireEvent.change(screen.getByLabelText("Nom de l'outil"),{target:{value:"Sample"}});
  fireEvent.change(screen.getByLabelText("Email"),{target:{value:"ada@example.com"}});
  fireEvent.click(screen.getByRole("button",{name:"Continuer vers le badge →"}));
- fireEvent.click(await screen.findByRole("button",{name:"Passer à la fiche prioritaire · 29 $"}));
+ fireEvent.click(await screen.findByRole("button",{name:/^Continuer sans badge ·\s29\s\$/}));
  const link=await screen.findByRole("link",{name:"Payer 29 $ et lancer ma fiche"});
  expect(new URL(link.getAttribute("href")!).searchParams.get("metadata[tooltrim_submission_id]")).toMatch(/^[a-f0-9-]{36}$/);
 });
@@ -134,12 +134,12 @@ it('legacy_paid_reference_preserved_as_stable_submission_id',async()=>{
 });
 it('free_draft_id_survives_reload_and_retry',async()=>{
  window.localStorage.clear();request.mockImplementation(async()=>new Response(JSON.stringify({success:true})));
- const page=mount('/fr/submit');fireEvent.click(screen.getAllByRole('button',{name:/Rejoindre la revue standard/})[0]);
+ const page=mount('/fr/submit');fireEvent.click(screen.getAllByRole('button',{name:/^Soumettre gratuitement/})[0]);
  fireEvent.change(screen.getByLabelText('Site officiel'),{target:{value:'example.com'}});fireEvent.change(screen.getByLabelText("Nom de l'outil"),{target:{value:'Sample'}});fireEvent.change(screen.getByLabelText('Email'),{target:{value:'ada@example.com'}});
  fireEvent.click(screen.getByRole('button',{name:/Continuer/}));
  await waitFor(()=>expect(JSON.parse(window.localStorage.getItem('tt_submit_draft')||'{}').submissionId).toMatch(/^[a-f0-9-]{36}$/));
  const id=JSON.parse(window.localStorage.getItem('tt_submit_draft')!).submissionId;
- page.unmount();mount('/fr/submit');fireEvent.click(screen.getAllByRole('button',{name:/Rejoindre la revue standard/})[0]);
+ page.unmount();mount('/fr/submit');fireEvent.click(screen.getAllByRole('button',{name:/^Soumettre gratuitement/})[0]);
  expect(screen.getByLabelText('Email')).toHaveValue('ada@example.com');
  fireEvent.click(screen.getByRole('button',{name:/Continuer/}));
  await waitFor(()=>expect(JSON.parse(window.localStorage.getItem('tt_submit_draft')!).submissionId).toBe(id));
@@ -152,12 +152,23 @@ it('notification_failure_does_not_block_the_saved_draft_or_checkout',async()=>{
  await screen.findByRole('link',{name:'Payer 29 $ et lancer ma fiche'});expect(window.localStorage.getItem('tt_submit_draft')).not.toBeNull();
 });
 async function completeFreeBadge(){
- fireEvent.click(screen.getByRole('button',{name:'Rejoindre la revue standard →'}));
+ fireEvent.click(screen.getByRole('button',{name:'Soumettre gratuitement'}));
  fireEvent.change(screen.getByLabelText('Site officiel'),{target:{value:'example.com'}});fireEvent.change(screen.getByLabelText("Nom de l'outil"),{target:{value:'Sample'}});fireEvent.change(screen.getByLabelText('Email'),{target:{value:'ada@example.com'}});
  fireEvent.click(screen.getByRole('button',{name:'Continuer vers le badge →'}));
- fireEvent.click(await screen.findByLabelText("J'ai ajouté le badge sur mon site"));fireEvent.change(screen.getByLabelText('URL de la page avec le badge'),{target:{value:'https://example.com/badge'}});
- fireEvent.click(screen.getByRole('button',{name:'Valider et continuer →'}));
+ await screen.findByText('Collez ce code sur example.com');
+ fireEvent.click(screen.getByRole('button',{name:'Vérifier le badge et continuer →'}));
 }
+it('badge_step_checks_the_submitted_site_without_asking_for_it_again',async()=>{
+ window.localStorage.clear();request.mockImplementation(async()=>new Response('{}'));mount('/fr/submit');
+ fireEvent.click(screen.getByRole('button',{name:'Soumettre gratuitement'}));
+ fireEvent.change(screen.getByLabelText('Site officiel'),{target:{value:'example.com'}});fireEvent.change(screen.getByLabelText("Nom de l'outil"),{target:{value:'Sample'}});fireEvent.change(screen.getByLabelText('Email'),{target:{value:'ada@example.com'}});
+ fireEvent.click(screen.getByRole('button',{name:'Continuer vers le badge →'}));
+ expect(await screen.findByText('Collez ce code sur example.com')).toBeInTheDocument();expect(screen.queryByRole('textbox')).toBeNull();
+ expect(screen.getByRole('button',{name:'Vérifier le badge et continuer →'})).toBeEnabled();expect(screen.queryByRole('checkbox')).toBeNull();
+ fireEvent.click(screen.getByRole('button',{name:'Vérifier le badge et continuer →'}));
+ expect(await screen.findByRole('alert')).toBeInTheDocument();
+ const sent=request.mock.calls.find(([url])=>String(url).includes('verify-badge'));expect(JSON.parse(String(sent?.[1]?.body))).toEqual({badgeUrl:'https://example.com',toolUrl:'https://example.com'});
+});
 it('successful_free_badge_is_not_blocked_by_progress_email_failure',async()=>{
  window.localStorage.clear();request.mockImplementation(async url=>new Response(JSON.stringify(String(url).endsWith('/verify-badge')?{token:'badge-proof'}:{error:'email down'}),{status:String(url).endsWith('/verify-badge')?200:503}));
  mount('/fr/submit');await completeFreeBadge();await screen.findByText('Badge vérifié : revue standard');expect(screen.queryByRole('alert')).not.toBeInTheDocument();
@@ -167,7 +178,7 @@ it('complete_free_details_survive_failed_submission_and_reload',async()=>{
  const view=mount('/fr/submit');await completeFreeBadge();await screen.findByText('Badge vérifié : revue standard');
  fireEvent.change(screen.getByLabelText("Votre lien avec l'outil"),{target:{value:'founder'}});fireEvent.change(screen.getByLabelText('Votre nom'),{target:{value:'Ada'}});fireEvent.change(screen.getByLabelText('Ce que nous devons comprendre'),{target:{value:'Complete description'}});
  fireEvent.click(screen.getByRole('button',{name:'Envoyer pour revue →'}));await screen.findByRole('alert');
- const saved=JSON.parse(window.localStorage.getItem('tt_submit_draft')!);expect(saved).toMatchObject({name:'Ada',submitterRole:'founder',message:'Complete description',badgeUrl:'https://example.com/badge',verificationToken:'badge-proof'});
+ const saved=JSON.parse(window.localStorage.getItem('tt_submit_draft')!);expect(saved).toMatchObject({name:'Ada',submitterRole:'founder',message:'Complete description',badgeUrl:'https://example.com',verificationToken:'badge-proof'});
  view.unmount();mount('/fr/submit');await completeFreeBadge();await screen.findByText('Badge vérifié : revue standard');expect(screen.getByLabelText('Ce que nous devons comprendre')).toHaveValue('Complete description');
 });
 it('lost_accepted_paid_reply_recovers_on_reload_when_creem_is_down',async()=>{
@@ -196,7 +207,7 @@ it('lost_accepted_free_reply_recovers_without_rechecking_an_unavailable_badge_pa
  window.localStorage.clear();request.mockImplementation(async url=>{if(String(url).endsWith('/contact'))throw new TypeError('lost reply');return new Response(JSON.stringify(String(url).endsWith('/verify-badge')?{token:'badge-proof'}:{success:true}));});
  const view=mount('/fr/submit');await completeFreeBadge();await screen.findByText('Badge vérifié : revue standard');fireEvent.change(screen.getByLabelText("Votre lien avec l'outil"),{target:{value:'founder'}});fireEvent.change(screen.getByLabelText('Votre nom'),{target:{value:'Ada'}});fireEvent.change(screen.getByLabelText('Ce que nous devons comprendre'),{target:{value:'Full free details'}});fireEvent.click(screen.getByRole('button',{name:'Envoyer pour revue →'}));await screen.findByRole('alert');view.unmount();
  request.mockClear();request.mockImplementation(async url=>new Response(JSON.stringify(String(url).endsWith('/contact')?{success:true}:{error:'page_unreachable'}),{status:String(url).endsWith('/contact')?200:503}));
- mount('/fr/submit');await screen.findByText(/fait la queue\./);expect(JSON.parse(String(request.mock.calls[0][1]?.body)).replayOnly).toBe(true);expect(request.mock.calls.some(([url])=>String(url).endsWith('/verify-badge'))).toBe(false);
+ mount('/fr/submit');await screen.findByText(/est dans la file d’attente\./);expect(JSON.parse(String(request.mock.calls[0][1]?.body)).replayOnly).toBe(true);expect(request.mock.calls.some(([url])=>String(url).endsWith('/verify-badge'))).toBe(false);
 });
 
 it.each(['<!doctype html><title>Vite</title>', '{}', '{"token":""}', '{"token":7}'])('missing local badge API never confirms a badge: %s', async body => {
@@ -207,4 +218,16 @@ it.each(['<!doctype html><title>Vite</title>', '{}', '{"token":""}', '{"token":7
  expect(screen.queryByText('Badge vérifié : revue standard')).not.toBeInTheDocument();
  expect(window.localStorage.getItem('tt_submit_draft')).not.toBeNull();
  expect(request.mock.calls.some(([url]) => String(url).endsWith('/contact'))).toBe(false);
+});
+
+// Content contract of the three offers (29/12/2026): no picture, no fast track, a visible way to the terms.
+it('the three offers carry their terms, without picture or fast track', () => {
+ window.localStorage.clear(); mount('/fr/submit');
+ const offers = document.querySelector('[data-offers]')!;
+ const cards = [...offers.querySelectorAll(':scope > ul > li')].map(card => card.textContent ?? '');
+ expect(cards).toHaveLength(3);
+ expect(offers.querySelector('img')).toBeNull();
+ for (const card of cards) expect(card).not.toMatch(/coupe-file|option payante|(^|\D)9\s\$/i);
+ expect(cards[0]).toContain('nofollow'); expect(cards[1]).toContain('Lien dofollow');
+ expect(offers.querySelector('a[href="/fr/terms"]')).not.toBeNull();
 });

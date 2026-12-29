@@ -5,14 +5,16 @@ import styles from "./Notice.module.css";
  * Something the page has to say about itself: where the stack is saved, a browser that cannot save,
  * tools that left the catalogue. A tile (to act on) or a quiet line (all is well), never an alarm.
  */
-export function Notice({ icon, title, children, actions, tone = "tile", label, role, name }: {
+export function Notice({ icon, title, children, actions, offer = false, tone = "tile", label, role, name }: {
   /** For the page and its tests: data-notice="account". */
   name?: string;
   icon?: ReactNode; title?: ReactNode; children?: ReactNode; actions?: ReactNode;
+  /** An offer: what it adds on the left, its action on the right; one column on a phone. */
+  offer?: boolean;
   tone?: "tile" | "line"; label?: string; role?: "status" | "alert";
 }) {
   return (
-    <section className={styles.notice} data-tone={tone} aria-label={label} role={role} data-notice={name ?? ""}>
+    <section className={styles.notice} data-tone={tone} aria-label={label} role={role} data-notice={name ?? ""} data-offer={offer || undefined}>
       <div className={styles.body}>
         {title && <p className={styles.title}>{icon && <span className={styles.icon} aria-hidden="true">{icon}</span>}{title}</p>}
         {children}
@@ -34,9 +36,9 @@ export function StatusMark({ icon, label, live = false, focusable = false }: { i
   </span>;
 }
 
-/** A quiet line with an icon (« Tes ajouts seront enregistrés automatiquement. »). */
-export function StatusLine({ icon, children, live = false }: { icon: ReactNode; children: ReactNode; live?: boolean }) {
-  return <p className={styles.line} role={live ? "status" : undefined} data-status-line=""><span className={styles.icon} aria-hidden="true">{icon}</span>{children}</p>;
+/** A quiet line with an icon (« Tes ajouts seront enregistrés automatiquement. »). `accent`: what an offer adds, its icon in brand blue. */
+export function StatusLine({ icon, children, live = false, accent = false }: { icon: ReactNode; children: ReactNode; live?: boolean; accent?: boolean }) {
+  return <p className={styles.line} role={live ? "status" : undefined} data-status-line="" data-accent={accent || undefined}><span className={styles.icon} aria-hidden="true">{icon}</span><span>{children}</span></p>;
 }
 
 /** Rows inside a notice: a name and its action (« Retirer de ma stack »). */

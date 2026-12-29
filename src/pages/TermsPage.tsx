@@ -28,7 +28,7 @@ const TermsPage = () => {
           {t("Conditions générales d'utilisation", "Terms of Service")}
         </h1>
         <p className="mt-4 text-sm text-muted-foreground">
-          {t("Dernière mise à jour : 26 décembre 2026", "Last updated: December 26, 2026")}
+          {t("Dernière mise à jour : 29 décembre 2026", "Last updated: December 29, 2026")}
         </p>
 
         <div className="mt-10 space-y-8 text-sm leading-relaxed text-muted-foreground">
@@ -68,8 +68,8 @@ const TermsPage = () => {
                 "All listing submissions, whether free or paid, are subject to prior editorial approval. Excluded categories include adult content, cannabis- or CBD-related services, gambling, unlawful activities, fraudulent or misleading services, and any product outside ToolTrim's editorial scope."
               )}</p>
               <p>{t(
-                "Le paiement ne constitue pas un droit automatique à la publication. Toute soumission reposant sur des informations fausses, incomplètes ou dissimulant la nature réelle du produit pourra être refusée ou retirée. Les frais correspondant au travail d'examen effectivement réalisé pourront être conservés dans les limites du droit applicable et des conditions de Creem.",
-                "Payment does not automatically entitle the submitter to publication. Submissions based on false or incomplete information, or that conceal the true nature of the product, may be rejected or removed. Fees corresponding to review work actually performed may be retained to the extent permitted by applicable law and Creem's terms."
+                "Le paiement de la fiche prioritaire couvre les frais de traitement du dossier. L'outil est publié sous cinq jours ouvrés, sauf s'il relève des exclusions ci-dessus. Toute soumission reposant sur des informations fausses, incomplètes ou dissimulant la nature réelle du produit pourra être refusée ou retirée. Le paiement n'influence ni la note, ni le verdict, ni le classement. Les frais correspondant au travail d'examen effectivement réalisé pourront être conservés dans les limites du droit applicable et des conditions de Creem.",
+                "The priority review fee covers the cost of processing the submission. The tool is published within five business days, unless it falls under the exclusions above. Submissions based on false or incomplete information, or that conceal the true nature of the product, may be rejected or removed. Payment never influences the score, verdict or ranking. Fees corresponding to review work actually performed may be retained to the extent permitted by applicable law and Creem's terms."
               )}</p>
               {fastTrackOpen && <p>{t(
                 "Le coupe-file accélère l'examen d'une soumission gratuite déjà envoyée : ToolTrim répond en dix jours ouvrés après le paiement. Il ne garantit ni la publication, ni un verdict favorable. Si l'outil n'est pas retenu, le coupe-file est intégralement remboursé, par exception au paragraphe précédent.",

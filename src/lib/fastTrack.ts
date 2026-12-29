@@ -15,6 +15,15 @@ export const FREE_QUEUE_WEEKS = [4, 6] as const;
 export const FAST_TRACK_PENDING_KEY = "tooltrim:fast-track:pending";
 export const FAST_TRACK_PAID_KEY = "tooltrim:fast-track:paid";
 export const FAST_TRACK_LANG_KEY = "tt_fast_track_lang";
+/** Le site de la demande partie payer : la fiche prioritaire proposée au retour le reprend. */
+export const FAST_TRACK_SITE_KEY = "tooltrim:fast-track:site";
+/**
+ * Essai de Michael (29/12/2026) : qui vient de payer le coupe-file a la fiche prioritaire à -50 %, au lieu d'un remboursement des 9 $.
+ * Le code existe dans Creem, sur ce seul produit. Vide = plus de remise. `discount_code` dans le lien l'applique (constaté, non documenté) :
+ * la page affiche donc aussi le code, à saisir au paiement si besoin.
+ */
+export const PRIORITY_PROMO = { code: "T6OVH6I6B5", percent: 50, fr: "14,50\u00a0$", en: "$14.50", amount: 14.5 };
+export const PRIORITY_PROMO_KEY = "tooltrim:priority-promo";
 
 /**
  * Le dernier jour pour répondre (AAAA-MM-JJ, heure de Paris) : 10 jours ouvrés après le jour du paiement.
