@@ -51,6 +51,7 @@ import { useStackPaidPlans, type PlanChoice } from "@/hooks/useStackPaidPlans";
 import { usablePlans } from "@/components/stack/StackCostEditor";
 import { stackMonthlyCost, toolMonthlyCost } from "@/lib/stackCost";
 import { stackForAssistant } from "@/lib/stackExport";
+import ConnectAssistantButton from "@/components/agents/ConnectAssistantButton";
 import { convertAmount, formatAmount } from "@/lib/currencyRates";
 import { pairKey, useStackDecisions } from "@/hooks/useStackDecisions";
 import { trackEvent } from "@/lib/analytics";
@@ -581,13 +582,14 @@ export default function CartPage() {
             </>;
           })()}
           {/* The stack as words for any assistant, with no account (29/12/2026). It says what leaves, before the click. */}
-          <Notice name="copy-for-assistant" title={t("Ma stack, pour mon assistant IA", "My stack, for my AI assistant")} actions={
+          <Notice name="copy-for-assistant" title={t("Ma stack, pour mon assistant IA", "My stack, for my AI assistant")} actions={<>
+            <ConnectAssistantButton place="ma-stack" />
             <ClipboardButton label={t("Copier ma stack", "Copy my stack")} done={t("Copié", "Copied")} onCopied={() => trackEvent("stack_copy_for_assistant", { tools: selectedTools.length })}
               value={async () => stackForAssistant({ lang, currency, total: stackCost.total, trade: trade ? t(...TRADE_LABELS[trade]) : undefined, date: new Date(),
                 overlaps: overlapScore.pairs.map((pair) => [pair.a.name, pair.b.name]),
                 tools: [...selectedTools].sort((x, y) => monthlyOf(y) - monthlyOf(x)).map((tool) => { const level = usage[toolKey(tool)]; return { tool, area: mapTerritories.find((territory) => territory.tools.some((member) => member.id === tool.id))?.label,
-                  cost: toolMonthlyCost(tool, plans.isPaid, lang), usage: isUsageLevel(level) ? level : undefined }; }) })} />}>
-            <NoticeText>{t("Noms, coûts et usage, à coller dans Claude, ChatGPT ou un autre. Le tarif journalier n'est pas copié.", "Names, costs and use, to paste into Claude, ChatGPT or another. The day rate is not copied.")}</NoticeText>
+                  cost: toolMonthlyCost(tool, plans.isPaid, lang), usage: isUsageLevel(level) ? level : undefined }; }) })} /></>}>
+            <NoticeText>{t("Demandez-lui où économiser. Connectez-le à ToolTrim, ou copiez votre stack pour la coller dans la conversation. Le tarif journalier n'est pas copié.", "Ask it where to save money. Connect it to ToolTrim, or copy your stack to paste into the chat. The day rate is not copied.")}</NoticeText>
           </Notice>
         </Section>
 

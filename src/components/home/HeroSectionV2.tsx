@@ -1,4 +1,5 @@
 import { Link } from "@/lib/routerLinks";
+import ConnectAssistantButton from "@/components/agents/ConnectAssistantButton";
 import { ArrowRight } from "@/lib/icons";
 import { useLang } from "@/hooks/useLang";
 import { useStackPins } from "@/hooks/useStackPins";
@@ -90,6 +91,9 @@ const HeroSectionV2 = () => {
                 <span>{t("Explorer les outils", "Explore tools")}</span>
                 <ArrowRight className="hv2-cta-arrow" aria-hidden />
               </Link>
+              <ConnectAssistantButton place="home" render={(label, open) => (
+                <button type="button" className="hv2-cta-secondary" aria-haspopup="dialog" onClick={open}><span>{label}</span></button>
+              )} />
             </div>
           </div>
 

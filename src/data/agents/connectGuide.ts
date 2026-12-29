@@ -15,6 +15,13 @@ export const CONNECT_LINE: Pair = {
   en: "Read https://tooltrim.com/en/agents/connect.md and connect ToolTrim to my assistant.",
 };
 
+/** The same, with « Ma stack » (29/12/2026): its own address asks for the account, read-only (public/<lang>/agents/connect-stack.md). */
+export const CONNECT_STACK_ADDRESS = "https://tooltrim.com/api/mcp/stack";
+export const CONNECT_STACK_LINE: Pair = {
+  fr: "Lis https://tooltrim.com/fr/agents/connect-stack.md et branche ToolTrim et ma stack à mon assistant, en lecture seule.",
+  en: "Read https://tooltrim.com/en/agents/connect-stack.md and connect ToolTrim and my stack to my assistant, read-only.",
+};
+
 type ConnectClient = "claude" | "chatgpt" | "claude-code" | "codex";
 export const CONNECT_HOWTO: Record<ConnectClient, { source: string; steps: Pair[]; address?: string; commands?: string[] }> = {
   claude: {
