@@ -5,7 +5,7 @@
  *
  * Vide = éteint partout (page, API, conditions). Y mettre l'identifiant du produit Creem (« prod_… ») l'allume.
  */
-export const FAST_TRACK_PRODUCT_ID: string = "";
+export const FAST_TRACK_PRODUCT_ID: string = "prod_6Yb9oo1gHOY72T3fW8dfkS";
 export const FAST_TRACK_PRICE = 9;
 export const FAST_TRACK_DAYS = 10;
 

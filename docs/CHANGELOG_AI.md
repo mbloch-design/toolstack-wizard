@@ -4,7 +4,7 @@
 - Proposé une fois la demande gratuite enregistrée, et en une ligne sous l'offre gratuite. L'ignorer ne change rien.
 - Paiement relu chez Creem par le serveur (`api/_fast-track.ts`, servi par `verify-payment` : toujours 12 fonctions). Back-office : section « Coupe-file », la plus urgente en premier.
 - Page fermée après le paiement : Creem prévient aussi le serveur (`/api/creem-webhook`, signature vérifiée, paiement relu). Secret à poser par Michael.
-- Éteint tant que le produit Creem n'existe pas. Activation : `docs/EXPLOITATION_SOUMISSIONS.md`.
+- Produit créé dans Creem et option allumée dans le code le 29/12/2026 : ouverture à la prochaine mise en ligne. Activation : `docs/EXPLOITATION_SOUMISSIONS.md`.
 - Vérifié : `typecheck`, `lint:ds`, tests API avec un vrai Redis local, tests de la page et du back-office, parcours FR et EN avec Creem simulé. Non lancés : construction complète, Storybook, e2e.
 
 ## 2026-12-29 · Ma stack · Une raison de revenir : échéances, puis alerte par e-mail (branche `claude/project-thread-pb6o88`, local)
