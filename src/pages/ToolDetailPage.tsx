@@ -54,6 +54,7 @@ import { getGuidesForTool } from "@/lib/toolGuides";
 import { getStacksForTool } from "@/lib/toolStacks";
 import { buildPricingDetail, isPricingDetailPilot } from "@/lib/toolPricingDetail";
 import { ToolPricingAnswer, ToolPricingExtras } from "@/components/tool/ToolPricingDetail";
+import { hasIntentPilot, ToolIntentPilot } from "@/components/tool/ToolIntentPilot";
 import ToolJsonLd from "@/components/tool/ToolJsonLd";
 import PinToolButton from "@/components/PinToolButton";
 import StickyDecisionCard from "@/components/tool/StickyDecisionCard";
@@ -510,7 +511,8 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
     (tool as any).verticals?.length > 0;
   const showEditorialOverview = !!editing || hasEditorialIntro || hasEditorialFacts;
   const isPresentation = subPage === "presentation";
-  const showAnalysis = !!editing || isPresentation || subPage === "avis";
+  const intentPilot = !privateMode && !editing && !authorMode && !previewMode && hasIntentPilot(tool);
+  const showAnalysis = !!editing || isPresentation || (subPage === "avis" && !intentPilot);
   const showPricing = !!editing || isPresentation || subPage === "prix";
   const showAlternatives = !!editing || isPresentation || subPage === "alternatives";
   const showDeepDive = !!editing || isPresentation;
@@ -758,6 +760,8 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
               ))}
             </nav>}
 
+            {intentPilot && subPage === "avis" && <ToolIntentPilot tool={tool} lang={lang === "fr" ? "fr" : "en"} kind="review" basePath={baseToolPath} />}
+
             {/* Editorial overview: the reference layout is reproduced inside
                 the content itself — analysis on the left, factual rail on the
                 right. The global sticky decision card remains action-only. */}
@@ -993,6 +997,7 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                   />
                   {editing?.block(["pricing", "pricingEn", "defaultMonthlyPrice", "pricing_v5", "pricing_v5En"], t("Sources, textes et paramètres tarifaires", "Pricing sources, descriptions and settings"), { advanced: true, omit: ["plans"] })}
                   {pricingDetail && <ToolPricingExtras detail={pricingDetail} toolName={tool.name} t={t} />}
+                  {intentPilot && subPage === "prix" && <ToolIntentPilot tool={tool} lang={lang === "fr" ? "fr" : "en"} kind="pricing" basePath={baseToolPath} />}
                   <ToolBillingTrapsBlock tool={tool} lang={lang} t={t} />
                   {!authorMode && <ToolBundleSection controlled={privateMode} tool={tool} tools={tools} lang={lang} t={t} />}
                   {subPage === "prix" && renderSubpageLinks("prix")}
