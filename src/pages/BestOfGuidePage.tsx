@@ -103,7 +103,7 @@ export default function BestOfGuidePage({ guideId, lang }: Props) {
       ),
     },
     picks.budget && {
-      question: t("Quelle est l'option payante la moins chère ?", "What is the cheapest paid option?"),
+      question: picks.budget.priceKind === "one_time" ? t("Quelle est la licence en achat unique la moins chère ?", "What is the cheapest one-time licence?") : t("Quel est l’abonnement le moins cher ?", "What is the cheapest subscription?"),
       answer: t(
         `${picks.budget.tool.name}, à partir de ${priceLabel(picks.budget, lang).replace(/^Dès /, "")}, d'après le prix publié par l'éditeur.`,
         `${picks.budget.tool.name}, ${priceLabel(picks.budget, lang).replace(/^From /, "from ")}, based on the price the vendor publishes.`,
@@ -149,7 +149,7 @@ export default function BestOfGuidePage({ guideId, lang }: Props) {
   for (const card of [
     { key: "overall", label: t("Meilleur choix global", "Best overall"), row: picks.overall },
     { key: "free", label: t("Meilleur choix gratuit", "Best free option"), row: picks.free },
-    { key: "budget", label: t("Le moins cher pour démarrer", "Cheapest to start"), row: picks.budget },
+    { key: "budget", label: picks.budget?.priceKind === "one_time" ? t("Achat unique le moins cher", "Cheapest one-time licence") : t("Abonnement le moins cher", "Cheapest subscription"), row: picks.budget },
   ]) {
     if (!card.row) continue;
     const same = pickCards.find((c) => c.row === card.row);
@@ -221,7 +221,7 @@ export default function BestOfGuidePage({ guideId, lang }: Props) {
                     <span className="gb-pick-label">{label}</span>
                     <span className="gb-pick-name">{row!.tool.name}</span>
                     <span className="gb-pick-meta">
-                      {key === "free" && row!.priceKind !== "free" ? t("Plan gratuit, puis ", "Free plan, then ") + priceLabel(row!, lang).replace(/^(Dès|From) /, (m) => m.toLowerCase()) : priceLabel(row!, lang)}
+                      {row === picks.free && row!.priceKind !== "free" ? t("Plan gratuit, puis ", "Free plan, then ") + priceLabel(row!, lang).replace(/^(Dès|From) /, (m) => m.toLowerCase()) : priceLabel(row!, lang)}
                       {row!.score != null ? ` · ${fmtScore(row!.score, lang)}` : ""}
                     </span>
                   </a>
