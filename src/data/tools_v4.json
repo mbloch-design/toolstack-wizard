@@ -20471,40 +20471,36 @@
     "slug": "astute-graphics",
     "name": "Astute Graphics",
     "categoryId": "design-tools",
-    "shortDescription": "Astute Graphics est une suite d'extensions payantes pour Adobe Illustrator, pour le nettoyage vectoriel, le dessin et le travail d'encrage, sans version gratuite autonome.",
-    "shortDescriptionEn": "Astute Graphics is a subscription suite of Adobe Illustrator plugins for vector cleanup, sketching and ink/line work, with no standalone free version.",
+    "shortDescription": "Plugins pour Adobe Illustrator : outils gratuits à conserver et collection annuelle pour le dessin, les corrections et la géométrie vectorielle.",
+    "shortDescriptionEn": "Adobe Illustrator plugins: free tools to keep and an annual bundle for drawing, cleanup and vector geometry.",
     "pricing": {
-      "free": "Pas de plan gratuit permanent, essai de 7 jours.",
-      "paid": "Dès 12,42 $/mois, plan Individual (Annual Bundle)."
+      "free": "Essai premium de 7 jours sans carte ; 4 plugins à garder gratuitement après l'essai.",
+      "paid": "Individual : 179 € HT/an affichés en euros, facturé à l'année."
     },
-    "defaultMonthlyPrice": 10.67,
+    "defaultMonthlyPrice": 14.916666666666666,
     "affiliateLink": "",
     "websiteUrl": "https://astutegraphics.com",
     "logo": "",
     "category": "design-tools",
-    "longDescription": "Astute Graphics est une collection d'environ 18 à 21 plugins spécialisés qui étendent Adobe Illustrator : outils de nettoyage vectoriel, dessin au stylet, travail d'encrage et de lignes, et utilitaires de couleur/géométrie. L'abonnement couvre toute la collection plus un an de mises à jour, tutoriels et support, plutôt que de vendre les plugins séparément.\n\nLe plan Individual coûte environ 149 $ par an, sans version gratuite autonome au-delà d'un essai de 7 jours. Il convient aux designers et illustrateurs travaillant sous Illustrator qui veulent des outils de précision en plus dans leur flux existant, pas à ceux qui cherchent un remplaçant d'Illustrator.",
+    "longDescription": "Astute Graphics complète Adobe Illustrator plutôt que de le remplacer. Vector First Aid aide au nettoyage de tracés complexes ; DynamicSketch concerne le dessin, InkFlow le travail du trait et Phantasm les effets de couleur. Pour un graphiste indépendant, l'intérêt est surtout d'éviter les opérations manuelles qui se répètent sur les logos, illustrations et fichiers clients.\n\nL'éditeur propose un essai de sept jours de la collection sans carte bancaire. Il indique quatre plugins que l'on peut garder gratuitement après l'essai : MirrorMe, Autosaviour, Astute Buddy et DirectPrefs. Ils ne donnent pas accès à la collection premium. Le plan Individual affiché en euros coûte 179 € par an, hors TVA et taxes applicables. Il couvre la suite Illustrator, mises à jour et support ; pas de facturation mensuelle vérifiée. Le tarif équipe dépend du nombre de sièges.\n\nTeste un fichier réel : nettoie plusieurs tracés et compare le temps, les possibilités d'édition et la qualité du fichier livré face aux fonctions natives d'Illustrator. Si les quatre outils gratuits couvrent ton besoin, le pack n'est pas nécessaire. Affinity Designer est une autre application vectorielle, pas un plugin équivalent.",
     "verdict": {
       "keepIf": [
-        "Illustrator est déjà l'outil vectoriel principal et des plugins de précision pour le nettoyage, le dessin ou l'encrage accéléreraient un travail récurrent."
+        "Illustrator est ton outil principal et les opérations vectorielles répétées justifient un plugin spécialisé."
       ],
       "avoidIf": [
-        "Illustrator ne fait pas partie du flux de travail, ou le modèle d'accès uniquement par abonnement (pas de possession permanente) est un frein."
+        "Les quatre outils gratuits ou les fonctions natives suffisent, ou tu n'utilises pas Illustrator."
       ],
-      "threshold": "Prévoir environ 149 $/an pour le plan Individual, en plus d'un abonnement Adobe Illustrator existant.",
-      "billingTraps": [
-        {
-          "title": "Avant de payer",
-          "text": "L'accès à toute la collection de plugins s'arrête immédiatement si l'abonnement expire, sans repli partiel ou gratuit indiqué."
-        }
-      ]
+      "threshold": "Compare le temps économisé sur un fichier récurrent avec les 179 € HT annuels affichés, en plus d'Illustrator."
     },
     "pros": [
-      "Un seul abonnement débloque toute la collection de plugins au lieu d'acheter chaque outil séparément.",
-      "L'essai de 7 jours ne demande aucune information de paiement avant de s'engager."
+      "Quatre plugins à conserver gratuitement après l'essai.",
+      "Essai de la collection premium 7 jours sans moyen de paiement.",
+      "Outils spécialisés utilisables dans Adobe Illustrator compatible."
     ],
     "cons": [
-      "Laisser l'abonnement expirer coupe l'accès à tous les plugins, selon la FAQ officielle sur l'abonnement.",
-      "Ne fait qu'étendre Adobe Illustrator ; inutilisable sans une installation Illustrator active et compatible."
+      "Le pack premium exige un abonnement en plus d'Illustrator.",
+      "Les quatre plugins gratuits ne remplacent pas les outils premium de nettoyage et de dessin.",
+      "Dépendance à Illustrator et à la compatibilité des plugins."
     ],
     "useCases": [
       "Nettoyage vectoriel : corriger des tracés et points d'ancrage désordonnés issus d'un croquis scanné grâce aux outils Vector First Aid.",
@@ -20526,7 +20522,7 @@
     "teamRelevance": "medium",
     "alternatives": [
       "adobe-illustrator",
-      "affinity-photo",
+      "affinity-designer",
       "figma"
     ],
     "articles": [],
@@ -20552,115 +20548,110 @@
     "prescription_context_questions": [],
     "substitution_cluster_v2": "plugin-illustrator",
     "ogImageUrl": "https://astute-graphics.imgix.net/plugins/astutebuddy-media/astutebuddy-image.png?ixlib=php-3.3.1&w=660",
-    "description": "Suite de plugins pour Adobe Illustrator offrant 18-21 outils spécialisés pour accélérer le workflow de design vectoriel. Inclut Vector First Aid (nettoyage), DynamicSketch (sketch vectoriel), InkFlow, et utilitaires avancés de couleur et géométrie. Utilisée par des entreprises comme NASA, Adidas, Discord.\n\nFonctions clés : Vector First Aid — nettoyage de formes complexes ; DynamicSketch — dessin vectoriel intuitif ; InkFlow — gestion des traits et tracés ; Phantasm — effets vectoriels ; ColliderScribe et SubScribe — géométrie avancée ; Randomino, Stipplism, Texturino — effets de texture ; WidthScribe — gestion des épaisseurs de trait ; FindReplace, Reform — modulation des formes.\n\nAstute Graphics s'impose pour les illustrateurs et designers vectoriels professionnels ; pour usage occasionnel ou budget limité, Illustrator natif + plugins gratuits peut suffire.",
-    "longDescriptionEn": "Astute Graphics is a collection of about 18 to 21 specialized plugins that extend Adobe Illustrator: vector cleanup tools, stylus-based sketching, ink and line work, and color/geometry utilities. The subscription covers the whole collection plus a year of updates, tutorials and support rather than selling plugins individually.\n\nThe Individual plan costs roughly $149 a year, with no standalone free version beyond a 7-day trial. It suits Illustrator-based designers and illustrators who want extra precision tools inside their existing workflow, not people looking for a replacement for Illustrator itself.",
+    "description": "Astute Graphics complète Adobe Illustrator plutôt que de le remplacer. Vector First Aid aide au nettoyage de tracés complexes ; DynamicSketch concerne le dessin, InkFlow le travail du trait et Phantasm les effets de couleur. Pour un graphiste indépendant, l'intérêt est surtout d'éviter les opérations manuelles qui se répètent sur les logos, illustrations et fichiers clients.",
+    "longDescriptionEn": "Astute Graphics extends Adobe Illustrator rather than replacing it. Vector First Aid targets complex path cleanup, DynamicSketch drawing, InkFlow line work and Phantasm color effects. For a freelance designer, the value is primarily reducing recurring manual steps on logos, illustrations and client files.\n\nThe vendor offers a seven-day trial of the collection without payment details. It identifies four plugins users can keep free after the trial: MirrorMe, Autosaviour, Astute Buddy and DirectPrefs. They do not unlock the premium bundle. The displayed EUR Individual plan is €179 per year, excluding applicable VAT and taxes. It includes the Illustrator suite, updates and support; no monthly billing was confirmed. Team pricing depends on seats.\n\nTry a real file: clean up several paths and compare time, editability and output quality with native Illustrator functions. If the four free tools cover the job, skip the bundle. Affinity Designer is a different vector app, not an equivalent plugin.",
     "pricingEn": {
-      "free": "No permanent free plan, 7-day trial.",
-      "paid": "From $12.42/mo, Individual (Annual Bundle) plan."
+      "free": "7-day premium trial without payment details; four plugins to keep free after trial.",
+      "paid": "Individual: €179/year before applicable tax, billed annually."
     },
     "pricing_v5": {
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-29",
       "official_source_url": "https://astutegraphics.com/pricing",
       "source_domain": "astutegraphics.com",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 10.67,
-      "compare_plan_name": "Individual (Annual Bundle)",
+      "compare_price_monthly_eur": 14.916666666666666,
+      "compare_plan_name": "Individual",
       "compare_plan_kind": "seat",
       "price_reliability": "high",
       "usage_sensitive": false,
       "cautions": [
-        "La page tarifs n'affichait pas directement le montant exact du plan individuel pendant cette session ; le chiffre couramment cité de 149 $/an provient de sources officielles/docs trouvées via recherche et devrait être revérifié lors d'un prochain passage.",
-        "La fin de l'abonnement coupe totalement l'accès aux plugins selon la FAQ officielle sur l'abonnement ; elle ne confirme aucun plugin restant utilisable gratuitement après annulation, contredisant certaines affirmations tierces."
+        "Quatre plugins gratuits après essai ; pas la collection premium.",
+        "Prix affiché en EUR HT, tarif régional à vérifier ; le pack annuel s'ajoute à Illustrator."
       ],
       "cautionsEn": [
-        "The pricing page did not display the exact individual-plan dollar amount directly in this session; the commonly cited USD 149/year figure comes from official/docs sources found via search and should be re-verified on a future pass.",
-        "Subscription lapses end plugin access entirely per the official subscription FAQ; it does not confirm any plugins remaining usable for free after cancellation, contradicting some third-party claims."
+        "Four plugins remain free after the trial; not the premium collection.",
+        "Displayed EUR price before applicable tax; verify regional rates. Annual bundle is additional to Illustrator."
       ],
       "plans": [
         {
-          "planKey": "individual",
-          "displayName": "Individual (Annual Bundle)",
-          "summary": "Par utilisateur.",
-          "featureHighlights": [
-            "Environ 149 $/an (environ 12,42 $/mois équivalent) pour la collection complète de plugins Adobe Illustrator, 12 mois de mises à jour, tutoriels et support ; le chiffre exact n'est pas affiché sur la page tarifs elle-même mais confirmé via une recherche de sources officielles/docs ; le prix a augmenté en février 2026 pour les nouveaux et anciens clients."
-          ],
-          "detailsSourceUrl": "https://astutegraphics.com/pricing",
+          "planKey": "four-free-plugins",
+          "displayName": "4 free plugins",
+          "summary": "MirrorMe, Autosaviour, Astute Buddy, DirectPrefs.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://astutegraphics.com/freetrial/",
           "pricingUnit": "seat",
-          "isFree": false,
-          "isComparePlan": true,
-          "nativeAmount": 12.42,
-          "nativeCurrency": "USD",
+          "priceStatus": "free",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
           "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
-          "taxInclusion": "ht",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": null,
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
-          "planKey": "enterprise",
-          "displayName": "Enterprise",
-          "summary": "Sur devis. Par utilisateur, 5 minimum.",
-          "featureHighlights": [
-            "Tarif annuel par siège avec remises de volume pour les équipes de 5 et 11+ membres ; montant exact non public, sur devis."
-          ],
+          "planKey": "individual-annual-eur",
+          "displayName": "Individual",
+          "summary": "Facturé à l'année, par utilisateur.",
+          "featureHighlights": [],
           "detailsSourceUrl": "https://astutegraphics.com/pricing",
           "pricingUnit": "seat",
+          "priceStatus": "paid",
           "isFree": false,
-          "isComparePlan": false,
-          "nativeAmount": null,
-          "nativeCurrency": "USD",
-          "billingPeriod": "monthly",
-          "billingCommitment": null,
+          "isComparePlan": true,
+          "nativeAmount": 179,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "annual",
+          "billingCommitment": "annual_prepaid",
           "taxInclusion": "ht",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedMarket": null,
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
-      ]
+      ],
+      "location_sensitive": true
     },
     "seo": {
       "idealForFr": "Designer ou illustrateur travaillant sous Illustrator qui veut des outils spécialisés de nettoyage vectoriel, de dessin et d'encrage au-delà des outils natifs d'Illustrator.",
       "idealForEn": "Illustrator-based designer or illustrator who wants specialized vector cleanup, sketching and inking tools beyond Illustrator's native toolset.",
       "presentationTitleEn": "Astute Graphics: Illustrator plugin suite",
       "presentationTitleFr": "Astute Graphics : plugins pour Illustrator",
-      "presentationMetaDescriptionEn": "Astute Graphics is a suite of Adobe Illustrator plugins for vector cleanup, sketching and inking, all in one subscription from {price}/mo billed yearly.",
-      "presentationMetaDescriptionFr": "Astute Graphics est une suite de plugins Adobe Illustrator pour nettoyer, esquisser et encrer vos vecteurs, en abonnement dès {price}/mois à l'année.",
-      "prixTitleEn": "Astute Graphics pricing: {price}/mo yearly",
-      "prixTitleFr": "Prix d'Astute Graphics : {price}/mois à l'année",
-      "prixMetaDescriptionEn": "Astute Graphics pricing: the individual bundle works out to {price}/mo billed yearly, after a 7-day trial with no card. Access ends if you stop paying.",
-      "prixMetaDescriptionFr": "Prix d'Astute Graphics : le pack individuel revient à {price}/mois facturé à l'année, après 7 jours d'essai sans carte. L'accès s'arrête si vous arrêtez.",
-      "altTitleEn": "Astute Graphics alternatives: Affinity, Figma",
-      "altTitleFr": "Alternatives à Astute Graphics : Affinity, Figma",
-      "altMetaDescriptionEn": "Not working in Illustrator, or want to own your tools? Adobe Illustrator's built-in tools, Affinity Photo and Figma compared with Astute Graphics.",
-      "altMetaDescriptionFr": "Vous ne travaillez pas sous Illustrator, ou voulez posséder vos outils ? Les outils d'Illustrator, Affinity Photo et Figma comparés à Astute Graphics.",
+      "presentationMetaDescriptionEn": "Astute Graphics for Illustrator: four free plugins after trial, annual bundle and specialized vector tools.",
+      "presentationMetaDescriptionFr": "Astute Graphics pour Illustrator : quatre plugins gratuits après essai, pack annuel et outils spécialisés pour les tracés.",
+      "prixTitleEn": "Astute Graphics pricing: 4 free plugins and annual bundle",
+      "prixTitleFr": "Prix Astute Graphics : 4 plugins gratuits et pack annuel",
+      "prixMetaDescriptionEn": "Four plugins remain free after a seven-day trial. Individual is billed annually, €179 before applicable tax in the EUR display.",
+      "prixMetaDescriptionFr": "Quatre plugins gratuits après sept jours d'essai. Individual est facturé à l'année, 179 € HT affichés en euros.",
+      "altTitleEn": "Astute Graphics alternatives: Illustrator and Affinity Designer",
+      "altTitleFr": "Alternatives à Astute Graphics : Illustrator et Affinity Designer",
+      "altMetaDescriptionEn": "Compare native Illustrator tools and a separate vector app like Affinity Designer according to your workflow.",
+      "altMetaDescriptionFr": "Compare les fonctions natives Illustrator et une autre application vectorielle comme Affinity Designer selon tes besoins.",
       "avisTitleEn": "Astute Graphics review: faster Illustrator work",
       "avisTitleFr": "Avis Astute Graphics : Illustrator en plus rapide",
-      "avisMetaDescriptionEn": "Astute Graphics review, rated {rating}: a whole plugin collection that speeds up cleanup and inking in Illustrator; subscription only, no ownership.",
-      "avisMetaDescriptionFr": "Avis Astute Graphics, noté {rating} : une collection de plugins qui accélère nettoyage et encrage dans Illustrator ; en abonnement seul, sans propriété."
+      "avisMetaDescriptionEn": "Astute Graphics review, rated {rating}: specialist tools for Illustrator, four free and an annual bundle.",
+      "avisMetaDescriptionFr": "Astute Graphics, noté {rating} : outils vectoriels spécialisés pour Illustrator, quatre gratuits et un pack annuel."
     },
     "verdictEn": {
       "keepIf": [
-        "Illustrator is already the main vector tool and precision cleanup, sketching or inking plugins would speed up recurring work."
+        "Illustrator is your main tool and repeated vector tasks justify a specialized plugin."
       ],
       "avoidIf": [
-        "Illustrator isn't part of the workflow, or the subscription-only access model (no permanent ownership) is a dealbreaker."
+        "The four free tools or native features suffice, or you do not use Illustrator."
       ],
-      "threshold": "Budget roughly $149/year for the Individual plan on top of an existing Adobe Illustrator subscription.",
-      "billingTraps": [
-        {
-          "title": "Before you pay",
-          "text": "Access to the entire plugin collection ends immediately if the subscription lapses, with no stated partial or free fallback."
-        }
-      ]
+      "threshold": "Compare time saved on recurring files against the displayed €179 annual fee before tax, on top of Illustrator."
     },
     "prosEn": [
-      "One subscription unlocks the whole plugin collection instead of buying each tool separately.",
-      "7-day trial requires no payment details before committing."
+      "Four plugins to keep free after the trial.",
+      "Seven-day trial of the premium bundle without payment details.",
+      "Specialist tools inside compatible Adobe Illustrator."
     ],
     "consEn": [
-      "Letting the subscription lapse ends access to all plugins, per the official subscription FAQ.",
-      "Only extends Adobe Illustrator; it is not usable without an active, compatible Illustrator installation."
+      "The premium bundle requires a subscription in addition to Illustrator.",
+      "Four free plugins do not replace premium cleanup and drawing tools.",
+      "Depends on Illustrator and plugin compatibility."
     ],
     "useCasesEn": [
       "Vector cleanup: fix messy paths and anchor points from a scanned sketch or import using the Vector First Aid tools.",
@@ -20679,60 +20670,63 @@
       "checkedOn": "2026-09-25"
     },
     "pricing_v5En": {
-      "compare_price_monthly_eur": 10.67,
-      "compare_plan_name": "Individual (Annual Bundle)",
+      "compare_price_monthly_eur": 14.916666666666666,
+      "compare_plan_name": "Individual",
       "compare_plan_kind": "seat",
       "price_reliability": "high",
       "verification_status": "official_explicit",
-      "verified_on": "2026-09-25",
+      "verified_on": "2026-12-29",
       "official_source_url": "https://astutegraphics.com/pricing",
       "source_domain": "astutegraphics.com",
       "usage_sensitive": false,
       "cautions": [
-        "The pricing page did not display the exact individual-plan dollar amount directly in this session; the commonly cited USD 149/year figure comes from official/docs sources found via search and should be re-verified on a future pass.",
-        "Subscription lapses end plugin access entirely per the official subscription FAQ; it does not confirm any plugins remaining usable for free after cancellation, contradicting some third-party claims."
+        "Four plugins remain free after the trial; not the premium collection.",
+        "Displayed EUR price before applicable tax; verify regional rates. Annual bundle is additional to Illustrator."
       ],
       "plans": [
         {
-          "planKey": "individual",
-          "displayName": "Individual (Annual Bundle)",
-          "summary": "Per user.",
-          "featureHighlights": [
-            "Approx. USD 149/year (about USD 12.42/month equivalent) for the full collection of Adobe Illustrator plugins, 12 months of updates, tutorials and support; exact figure not shown on the pricing page itself but confirmed via search of official/docs sources; price rose in February 2026 for new and existing customers."
-          ],
-          "detailsSourceUrl": "https://astutegraphics.com/pricing",
+          "planKey": "four-free-plugins",
+          "displayName": "4 free plugins",
+          "summary": "MirrorMe, Autosaviour, Astute Buddy, DirectPrefs.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://astutegraphics.com/freetrial/",
           "pricingUnit": "seat",
-          "isFree": false,
-          "isComparePlan": true,
-          "nativeAmount": 12.42,
-          "nativeCurrency": "USD",
+          "priceStatus": "free",
+          "isFree": true,
+          "isComparePlan": false,
+          "nativeAmount": 0,
+          "nativeCurrency": "EUR",
           "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
-          "taxInclusion": "ht",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": null,
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
-          "planKey": "enterprise",
-          "displayName": "Enterprise",
-          "summary": "Custom quote. Per user, 5 minimum.",
-          "featureHighlights": [
-            "Per-seat annual pricing with volume discounts for teams of 5 and 11+ members; exact amount not public, requires quote."
-          ],
+          "planKey": "individual-annual-eur",
+          "displayName": "Individual",
+          "summary": "Billed annually, per user.",
+          "featureHighlights": [],
           "detailsSourceUrl": "https://astutegraphics.com/pricing",
           "pricingUnit": "seat",
+          "priceStatus": "paid",
           "isFree": false,
-          "isComparePlan": false,
-          "nativeAmount": null,
-          "nativeCurrency": "USD",
-          "billingPeriod": "monthly",
-          "billingCommitment": null,
+          "isComparePlan": true,
+          "nativeAmount": 179,
+          "nativeCurrency": "EUR",
+          "billingPeriod": "annual",
+          "billingCommitment": "annual_prepaid",
           "taxInclusion": "ht",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedMarket": null,
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
+      ],
+      "location_sensitive": true,
+      "cautionsEn": [
+        "Four plugins remain free after the trial; not the premium collection.",
+        "Displayed EUR price before applicable tax; verify regional rates. Annual bundle is additional to Illustrator."
       ]
     },
     "toolTrimRating": {
@@ -20742,18 +20736,18 @@
       "puissance": 3,
       "reversibilite": 2,
       "evidence": {
-        "valeurAjoutee": "La collection complète de plugins coûte environ 149 $/an selon les sources disponibles, pour environ 18 à 21 outils spécialisés, bien que le chiffre exact n'ait pas été confirmé directement sur la page tarifs.",
+        "valeurAjoutee": "Quatre plugins gratuits après essai ; pack annuel 179 € HT affiché en euros, rentabilité non mesurée.",
         "simplicite": "Note neutre : le temps nécessaire pour apprendre la collection de plugins ne figure pas dans les sources relevées.",
         "utilisation": "Fournit des outils spécialisés d'édition vectorielle, de nettoyage et d'encrage directement dans Illustrator, comme annoncé.",
         "puissance": "Couvre un large éventail d'extensions spécialisées pour Illustrator (18 à 21 outils), mais reste une extension d'Illustrator plutôt qu'une application de design autonome.",
-        "reversibilite": "Selon la FAQ officielle sur l'abonnement, laisser l'abonnement expirer coupe l'accès à tous les plugins, sans repli indiqué."
+        "reversibilite": "Les outils premium dépendent de la licence ; quatre plugins restent gratuits selon l'éditeur. Export et édition des tracés à vérifier sur un projet."
       },
       "evidenceEn": {
-        "valeurAjoutee": "The full plugin collection costs roughly $149/year per the available sources, covering around 18-21 specialized tools, though the exact figure wasn't directly confirmed on the pricing page itself.",
+        "valeurAjoutee": "Four free plugins after trial; displayed €179 annual bundle before applicable tax, savings not measured.",
         "simplicite": "Neutral score: time needed to learn the plugin collection is not covered by the collected sources.",
         "utilisation": "Delivers specialized vector editing, cleanup and inking tools directly inside Illustrator, as advertised.",
         "puissance": "Covers a wide range of specialized Illustrator add-ons (18-21 tools), but remains an extension of Illustrator rather than a standalone design application.",
-        "reversibilite": "According to the official subscription FAQ, letting the subscription lapse ends access to all plugins, with no stated fallback."
+        "reversibilite": "Premium tools depend on licensing; four stay free according to the vendor. Check path editability and exports on a project."
       },
       "lastActivityVerifiedOn": null,
       "notedOn": "2026-09-25"
@@ -243923,31 +243917,31 @@
     "shortDescription": "Vectorworks est une plateforme CAO/BIM 3D avec des gammes spécialisées pour l'architecture, le paysage, l'éclairage et la scénographie.",
     "shortDescriptionEn": "Vectorworks is a 3D CAD/BIM platform with discipline-specific lines for architecture, landscape, lighting and scenic design.",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Plans payants affichés à prix promotionnel ; prix hors promotion non publié."
+      "free": "Pas d'offre professionnelle gratuite permanente.",
+      "paid": "Fundamentals, boutique US : 120 $/mois ou 1 080 $/an (90 $/mois équivalent). Autres éditions et marchés : vérifier le tarif."
     },
     "defaultMonthlyPrice": 0,
     "affiliateLink": "",
     "websiteUrl": "https://www.vectorworks.net",
     "logo": "",
     "category": "design-tools",
-    "longDescription": "Vectorworks modélise les projets en BIM natif avec des outils de documentation, répartis en quatre gammes : Architect, Landmark, Spotlight et Fundamentals, plus des services cloud en complément du poste de travail. Choisir entre abonnement et licence perpétuelle ajoute une décision que la plupart des outils CAO mono-produit ne demandent pas.\n\nPas de grille tarifaire publique : le coût dépend de la gamme, de la licence et de la région, réglé via un revendeur ou un devis ; les détenteurs de licence perpétuelle peuvent ajouter séparément le support Service Select, inclus pour les clients en abonnement. Convient à un architecte, paysagiste ou concepteur lumière/scénographe qui a besoin d'un BIM par discipline et qui peut passer par un devis.",
+    "longDescription": "Vectorworks regroupe des outils de CAO et BIM dans plusieurs éditions. Fundamentals couvre le dessin et la modélisation généralistes ; Architect ajoute le flux BIM pour le bâtiment, Landmark se concentre sur le paysage et Spotlight sur le spectacle, l'éclairage et la scénographie. Design Suite rassemble les usages des trois éditions spécialisées. Choisis selon les documents à produire, pas selon le nombre de fonctions.\n\nLa politique officielle prévoit désormais de nouvelles licences en abonnement mensuel ou annuel, avec commande directe en ligne sur la boutique américaine et partenaires locaux pour les autres marchés. La page US de Fundamentals affiche 120 USD par mois en mensuel ou 1 080 USD facturés pour l'année (équivalent 90 USD/mois). Ce n'est pas le tarif d'Architect, Spotlight, Landmark ni de l'offre française. Pour une mission de scénographie, vérifie le prix de Spotlight, les outils et modules spécifiques nécessaires et les conditions du partenaire local.\n\nLes licences perpétuelles déjà détenues restent distinctes des nouveaux abonnements. Certaines offres de conversion modifient les droits de la licence : vérifie les conditions de l'offre avant de l'échanger. Pour archiver un projet, conserve le fichier natif, les documents et formats utiles au client ; le File Viewer permet notamment la consultation et l'impression après annulation selon l'éditeur.",
     "verdict": {
       "keepIf": [
-        "Tu as besoin d'un BIM/CAO spécialisé par discipline (architecture, paysage, éclairage ou scénographie) et tu peux passer par un revendeur ou un devis."
+        "Tu produis régulièrement des plans et documents techniques dans une des disciplines couvertes."
       ],
       "avoidIf": [
-        "Tu veux un prix publié à comparer avant de parler au commercial, ou un seul outil CAO généraliste sans gammes spécialisées par discipline."
+        "Un outil généraliste répond à ton besoin de volumes ou de dessin sans documentation professionnelle."
       ],
-      "threshold": "Aucun prix public ne permet de fixer un seuil chiffré ; demande un devis à un revendeur ou au commercial pour la gamme et le type de licence voulus avant de comparer aux alternatives."
+      "threshold": "Compare le coût de l'édition adaptée à tes missions, la durée de production et le coût des modules nécessaires."
     },
     "pros": [
       "La création BIM native et la documentation de projet vivent dans le même fichier.",
       "Quatre gammes spécialisées visent directement l'architecture, le paysage, l'éclairage et la scénographie."
     ],
     "cons": [
-      "Pas de grille tarifaire publique ; chaque achat passe par un revendeur ou un devis commercial.",
-      "Choisir entre abonnement et licence perpétuelle, et entre quatre gammes de produits, ajoute de la complexité au départ."
+      "Les tarifs varient selon l'édition et le pays : Fundamentals n'est pas le prix de Spotlight.",
+      "Un abonnement professionnel récurrent et des modules spécialisés peuvent représenter un coût important."
     ],
     "useCases": [
       "Concevoir : modéliser un projet d'architecture ou de paysage en BIM natif et produire la documentation de projet depuis le même fichier.",
@@ -244006,87 +244000,108 @@
     "prescription_context_questions": [],
     "substitution_cluster_v2": "3d-software",
     "ogImageUrl": "/og-screenshots/vectorworks.jpg",
-    "description": "Plateforme 3D CAO intégrée pour architecture, paysagisme, design d'éclairage et scénographie. Offre BIM natif, outils de modélisation 3D avancés et documentation projet. Disponible en plusieurs variantes selon la spécialité : Architect, Landmark, Spotlight et Fundamentals.\n\nFonctions clés : BIM intégré pour architecture et design ; Modélisation 3D CAO avancée ; Outils de rendu et visualisation ; Intégration paysage, illumination et scénographie ; Gestion de projet collaborative ; Export vers multiples formats (IFC, DWG, DXF, PDF 3D, etc.).\n\nVectorworks est incontournable pour le BIM architecural professionnel ; pour du design occasionnel, SketchUp ou Blender suffisent.",
-    "longDescriptionEn": "Vectorworks models projects in native BIM with project documentation tools, split into four discipline-specific lines: Architect, Landmark, Spotlight and Fundamentals, plus cloud services alongside the desktop app. Choosing between a subscription or a perpetual license adds a decision most single-product CAD tools don't require.\n\nThere is no public price list: cost depends on the product line, license type (subscription or perpetual) and region, settled through a reseller or sales quote; perpetual-license holders can add the Vectorworks Service Select support plan separately, included free for subscription customers. It fits an architect, landscape or lighting/scenic designer who needs discipline-specific BIM and can go through a quote process to buy.",
+    "description": "Vectorworks regroupe des outils de CAO et BIM dans plusieurs éditions. Fundamentals couvre le dessin et la modélisation généralistes ; Architect ajoute le flux BIM pour le bâtiment, Landmark se concentre sur le paysage et Spotlight sur le spectacle, l'éclairage et la scénographie. Design Suite rassemble les usages des trois éditions spécialisées. Choisis selon les documents à produire, pas selon le nombre de fonctions.",
+    "longDescriptionEn": "Vectorworks combines CAD and BIM tools across several editions. Fundamentals covers general drafting and modeling; Architect adds building BIM workflows, Landmark targets landscape design, and Spotlight serves entertainment, lighting and scenic design. Design Suite combines the three specialist editions. Choose for the deliverables you need, not the number of features.\n\nThe official purchasing policy now offers new licenses as monthly or annual subscriptions, with direct online purchase in the US store and regional partners for other markets. US Fundamentals lists $120 billed monthly or $1,080 billed annually ($90/month equivalent). This is not the price of Architect, Spotlight, Landmark or the French offer. For a scenic design project, check Spotlight pricing, necessary specialist tools and modules, and local partner terms.\n\nExisting perpetual licenses remain separate from new subscriptions. Some conversion offers change ownership rights: check their conditions before exchanging a license. Archive native files and client-ready documents or exchange formats; the vendor says File Viewer can be used to view and print files after cancellation.",
     "pricingEn": {
-      "free": "No free plan.",
-      "paid": "Paid plans shown at promotional prices; regular price not published."
+      "free": "No permanent free professional plan.",
+      "paid": "US Fundamentals: $120/month or $1,080/year ($90/month equivalent). Check other editions and markets separately."
     },
     "pricing_v5": {
-      "verified_on": "2026-09-25",
-      "official_source_url": "https://www.vectorworks.net",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://www.vectorworks.net/en-US/fundamentals/buy",
       "source_domain": "vectorworks.net",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 0,
-      "compare_plan_name": "Prix non public",
-      "compare_plan_kind": "account",
+      "compare_price_monthly_eur": null,
+      "compare_plan_name": "Fundamentals",
+      "compare_plan_kind": "seat",
       "price_reliability": "high",
       "usage_sensitive": false,
       "cautions": [
-        "Pas de grille tarifaire publiée sur le site officiel ; un processus de revendeur ou de devis détermine le prix final selon la variante de produit, la région et le type de licence."
+        "Prix observés sur la boutique US de Fundamentals ; taxe non précisée. Vérifier autre édition et marché.",
+        "Nouveaux achats en abonnement ; les anciennes licences perpétuelles restent soumises à leurs conditions."
       ],
       "cautionsEn": [
-        "No published price list on the official site; a reseller/quote process determines the final price by product variant, region, and license type."
+        "Observed US Fundamentals prices; tax not specified. Check other editions and markets.",
+        "New purchases are subscriptions; existing perpetual licenses retain their applicable terms."
       ],
       "plans": [
         {
-          "planKey": "quote",
-          "displayName": "Subscription / Perpetual license (Architect, Landmark, Spotlight, Fundamentals variants)",
-          "summary": "Sur devis. Par utilisateur.",
-          "featureHighlights": [
-            "Le prix varie selon la gamme de produit (Architect, Landmark, Spotlight, Fundamentals) et selon l'abonnement ou la licence perpétuelle choisie ; pas publié comme un prix de liste fixe."
-          ],
-          "detailsSourceUrl": "https://www.vectorworks.net",
+          "planKey": "fundamentals-annual-usd",
+          "displayName": "Fundamentals",
+          "summary": "Facturé à l'année.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://www.vectorworks.net/en-US/fundamentals/buy",
           "pricingUnit": "seat",
+          "priceStatus": "paid",
           "isFree": false,
-          "isComparePlan": false,
-          "nativeAmount": null,
+          "isComparePlan": true,
+          "nativeAmount": 1080,
           "nativeCurrency": "USD",
-          "billingPeriod": "monthly",
-          "billingCommitment": null,
+          "billingPeriod": "annual",
+          "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "fundamentals-monthly-usd",
+          "displayName": "Fundamentals",
+          "summary": "Facturé chaque mois.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://www.vectorworks.net/en-US/fundamentals/buy",
+          "pricingUnit": "seat",
+          "priceStatus": "paid",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 120,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
-      ]
+      ],
+      "location_sensitive": true
     },
     "seo": {
-      "idealForFr": "Un architecte, paysagiste ou concepteur lumière/scénographe indépendant qui a besoin d'un BIM/CAO spécialisé par discipline, et qui peut passer par un devis pour acheter.",
-      "idealForEn": "An independent architect, landscape designer or lighting/scenic designer who needs discipline-specific BIM/CAD, and can go through a quote process to buy.",
+      "idealForFr": "Architectes, paysagistes et scénographes indépendants qui produisent des plans techniques et documents de projet.",
+      "idealForEn": "Independent architects, landscape and scenic designers delivering technical drawings and project documents.",
       "presentationTitleEn": "Vectorworks: CAD and BIM by discipline",
       "presentationTitleFr": "Vectorworks : CAO et BIM par métier",
-      "presentationMetaDescriptionEn": "Vectorworks is a 3D CAD and BIM platform with dedicated lines for architecture, landscape, lighting and scenic design, sold through resellers.",
-      "presentationMetaDescriptionFr": "Vectorworks est une plateforme de CAO 3D et BIM avec des versions dédiées à l'architecture, au paysage, à l'éclairage et à la scénographie.",
-      "prixTitleEn": "Vectorworks pricing: via reseller quote",
-      "prixTitleFr": "Prix de Vectorworks : sur devis revendeur",
-      "prixMetaDescriptionEn": "Vectorworks pricing: no published price list; a reseller quote sets the price by product line, region and subscription or perpetual license.",
-      "prixMetaDescriptionFr": "Prix de Vectorworks : aucune grille publiée ; un revendeur fixe le prix selon la version, la région et le choix abonnement ou licence perpétuelle.",
+      "presentationMetaDescriptionEn": "Vectorworks: specialist CAD and BIM editions for architecture, landscape and entertainment. Compare subscriptions and choose the right edition.",
+      "presentationMetaDescriptionFr": "Vectorworks : éditions CAO/BIM pour architecture, paysage et scénographie. Compare les abonnements et choisis l'édition adaptée.",
+      "prixTitleEn": "Vectorworks pricing: monthly vs annual subscription",
+      "prixTitleFr": "Prix Vectorworks : abonnement mensuel ou annuel",
+      "prixMetaDescriptionEn": "US Vectorworks Fundamentals pricing, monthly or annual billing. Check Architect, Spotlight and regional rates separately.",
+      "prixMetaDescriptionFr": "Prix Vectorworks Fundamentals sur la boutique US, facturation mensuelle ou annuelle. À distinguer d'Architect, Spotlight et du tarif local.",
       "altTitleEn": "Vectorworks alternatives: Revit, Archicad, SketchUp",
       "altTitleFr": "Alternatives à Vectorworks : Revit, Archicad, SketchUp",
-      "altMetaDescriptionEn": "Want a published price, or one general CAD tool? SketchUp Pro, AutoCAD, Revit and Archicad compared with Vectorworks on BIM and licensing.",
-      "altMetaDescriptionFr": "Envie d'un prix publié, ou d'un seul outil de CAO généraliste ? SketchUp Pro, AutoCAD, Revit et Archicad comparés à Vectorworks.",
+      "altMetaDescriptionEn": "Compare SketchUp, Revit, Archicad and Rhino for drawings, models and project documentation.",
+      "altMetaDescriptionFr": "Compare SketchUp, Revit, Archicad et Rhino selon tes plans, modèles et documents de projet.",
       "avisTitleEn": "Vectorworks review: CAD tuned to your trade",
       "avisTitleFr": "Avis Vectorworks : une CAO adaptée à votre métier",
-      "avisMetaDescriptionEn": "Vectorworks review, rated {rating}: BIM and documentation in one file, with lines for each design discipline; pricing goes through a reseller.",
-      "avisMetaDescriptionFr": "Avis Vectorworks, noté {rating} : BIM et documentation dans un seul fichier, avec une version par métier ; le prix passe par un revendeur."
+      "avisMetaDescriptionEn": "Vectorworks review, rated {rating}: CAD and BIM with specialist editions. Compare your deliverables and the cost of the right edition.",
+      "avisMetaDescriptionFr": "Vectorworks, noté {rating} : CAO et BIM avec des éditions spécifiques. Compare tes livrables et le coût de l'édition choisie."
     },
     "verdictEn": {
       "keepIf": [
-        "You need discipline-specific BIM/CAD (architecture, landscape, lighting or scenic design) and can go through a reseller or sales quote."
+        "You regularly deliver plans and technical documentation in a supported discipline."
       ],
       "avoidIf": [
-        "You want a published price to compare before talking to sales, or a single general-purpose CAD tool without discipline-specific lines."
+        "A general-purpose tool covers your modeling or drawing without professional documentation."
       ],
-      "threshold": "No public price exists to set a numeric threshold; get a reseller or sales quote for the specific product line and license type before comparing to alternatives."
+      "threshold": "Compare the right edition's cost against project duration, deliverables and any necessary modules."
     },
     "prosEn": [
       "Native BIM authoring and project documentation live in the same file.",
       "Four discipline-specific product lines target architecture, landscape, lighting and scenic design directly."
     ],
     "consEn": [
-      "No public price list; every purchase goes through a reseller or sales quote.",
-      "Choosing between subscription and perpetual license, and between four product lines, adds setup complexity upfront."
+      "Prices vary by edition and market: Fundamentals is not Spotlight pricing.",
+      "A recurring professional subscription and specialist modules can add significant cost."
     ],
     "useCasesEn": [
       "Design: model an architecture or landscape project in native BIM and produce project documentation from the same file.",
@@ -244101,39 +244116,63 @@
       "checkedOn": "2026-09-25"
     },
     "pricing_v5En": {
-      "compare_price_monthly_eur": 0,
-      "compare_plan_name": "Prix non public",
-      "compare_plan_kind": "account",
+      "compare_price_monthly_eur": null,
+      "compare_plan_name": "Fundamentals",
+      "compare_plan_kind": "seat",
       "price_reliability": "high",
       "verification_status": "official_explicit",
-      "verified_on": "2026-09-25",
-      "official_source_url": "https://www.vectorworks.net",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://www.vectorworks.net/en-US/fundamentals/buy",
       "source_domain": "vectorworks.net",
       "usage_sensitive": false,
       "cautions": [
-        "No published price list on the official site; a reseller/quote process determines the final price by product variant, region, and license type."
+        "Observed US Fundamentals prices; tax not specified. Check other editions and markets.",
+        "New purchases are subscriptions; existing perpetual licenses retain their applicable terms."
       ],
       "plans": [
         {
-          "planKey": "quote",
-          "displayName": "Subscription / Perpetual license (Architect, Landmark, Spotlight, Fundamentals variants)",
-          "summary": "Custom quote. Per user.",
-          "featureHighlights": [
-            "Pricing varies by product line (Architect, Landmark, Spotlight, Fundamentals) and by subscription vs. perpetual-license path; not published as a fixed list price."
-          ],
-          "detailsSourceUrl": "https://www.vectorworks.net",
+          "planKey": "fundamentals-annual-usd",
+          "displayName": "Fundamentals",
+          "summary": "Billed annually.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://www.vectorworks.net/en-US/fundamentals/buy",
           "pricingUnit": "seat",
+          "priceStatus": "paid",
           "isFree": false,
-          "isComparePlan": false,
-          "nativeAmount": null,
+          "isComparePlan": true,
+          "nativeAmount": 1080,
           "nativeCurrency": "USD",
-          "billingPeriod": "monthly",
-          "billingCommitment": null,
+          "billingPeriod": "annual",
+          "billingCommitment": "annual_prepaid",
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "fundamentals-monthly-usd",
+          "displayName": "Fundamentals",
+          "summary": "Billed monthly.",
+          "featureHighlights": [],
+          "detailsSourceUrl": "https://www.vectorworks.net/en-US/fundamentals/buy",
+          "pricingUnit": "seat",
+          "priceStatus": "paid",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 120,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "unknown",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
+      ],
+      "location_sensitive": true,
+      "cautionsEn": [
+        "Observed US Fundamentals prices; tax not specified. Check other editions and markets.",
+        "New purchases are subscriptions; existing perpetual licenses retain their applicable terms."
       ]
     },
     "toolTrimRating": {
@@ -244143,18 +244182,18 @@
       "puissance": 4,
       "reversibilite": 3,
       "evidence": {
-        "valeurAjoutee": "Note proche de la neutralité : sans grille tarifaire publique, le rapport coût-bénéfice d'une gamme et d'un type de licence donnés ne peut pas être jugé à partir des sources relevées.",
-        "simplicite": "Choisir entre abonnement et licence perpétuelle, et entre quatre gammes spécialisées par discipline, ajoute de la complexité avant un premier résultat utile.",
+        "valeurAjoutee": "Prix US Fundamentals observé ; le coût de l'édition adaptée dépend du marché et de la discipline.",
+        "simplicite": "Choix de l'édition et de la facturation, prise en main non testée par ToolTrim.",
         "utilisation": "Assure la modélisation 3D CAO/BIM intégrée et la documentation de projet pour l'architecture, le paysage, l'éclairage et la scénographie comme décrit.",
         "puissance": "La création BIM native et quatre gammes spécialisées par discipline couvrent un large éventail professionnel, comparable aux références de la catégorie.",
-        "reversibilite": "Note neutre : le format d'export et la portabilité des données hors de Vectorworks ne figurent pas dans les sources relevées."
+        "reversibilite": "L'éditeur documente File Viewer pour consulter et imprimer après annulation ; conserver les exports adaptés."
       },
       "evidenceEn": {
-        "valeurAjoutee": "Neutral-leaning score: with no public price list, the cost-versus-benefit of a given product line and license type cannot be judged from the collected sources.",
-        "simplicite": "Choosing between subscription and perpetual license, and between four discipline-specific product lines, adds setup complexity before a first useful result.",
+        "valeurAjoutee": "US Fundamentals pricing observed; actual cost depends on edition, market and discipline.",
+        "simplicite": "Edition and billing selection; usability not hands-on tested by ToolTrim.",
         "utilisation": "Delivers integrated 3D CAD/BIM modeling and project documentation across architecture, landscape, lighting and scenic design as described.",
         "puissance": "Native BIM authoring plus four discipline-specific product lines cover a broad professional range, comparable to category leaders.",
-        "reversibilite": "Neutral score: export format and data portability out of Vectorworks are not covered by the collected sources."
+        "reversibilite": "Vendor documents File Viewer for view/print after cancellation; retain relevant exports."
       },
       "lastActivityVerifiedOn": null,
       "notedOn": "2026-09-25"
