@@ -111,7 +111,7 @@ export function setHreflang(_path: string, _base = SEO_BASE) {
 }
 
 export function getAlternateLinks(path: string, base = SEO_BASE): [string, string][] {
-  const accountKinds: AccountPathKind[] = ['signin','signup','callback','reset','settings'];
+  const accountKinds: AccountPathKind[] = ['signin','signup','callback','reset','settings','assistant'];
   const accountKind = accountKinds.find(kind => path === accountPath('fr',kind) || path === accountPath('en',kind));
   if (accountKind) return [['fr', `${base}${accountPath('fr',accountKind)}`], ['en', `${base}${accountPath('en',accountKind)}`], ['x-default', `${base}${accountPath('en',accountKind)}`]];
   const cleanPath = path.replace(/^\/(fr|en)/, "");

@@ -153,6 +153,8 @@ const AccountAuthPage = lazy(() => import("@/pages/AccountAuthPage"));
 const AccountCallbackPage = lazy(() => import("@/pages/AccountCallbackPage"));
 const AccountRecoveryPage = lazy(() => import("@/pages/AccountRecoveryPage"));
 const AccountSettingsPage = lazy(() => import("@/pages/AccountSettingsPage"));
+const AssistantConsentPage = lazy(() => import("@/pages/AssistantConsentPage"));
+const AssistantConsentEntry = lazy(() => import("@/pages/AssistantConsentPage").then((page) => ({ default: page.AssistantConsentEntry })));
 
 export const LangLayout = () => {
   const { lang } = useParams<{ lang: string }>();
@@ -210,6 +212,7 @@ export const AppRoutes = () => {
   return (
   <Routes>
     <Route path="/" element={<Navigate to="/en" replace />} />
+    <Route path="/oauth/consent" element={<AssistantConsentEntry />} />
 
     {/* Legacy redirects */}
     <Route path="/methodology" element={<Navigate to="/en/transparency" replace />} />
@@ -310,6 +313,8 @@ export const AppRoutes = () => {
       <Route path="account/reset-password" element={<AccountRecoveryPage />} />
       <Route path="compte/parametres" element={<AccountSettingsPage />} />
       <Route path="account/settings" element={<AccountSettingsPage />} />
+      <Route path="compte/assistant" element={<AssistantConsentPage />} />
+      <Route path="account/assistant" element={<AssistantConsentPage />} />
       <Route path="v2" element={<RedirectV2ToHome />} />
     </Route>
     <Route path="*" element={<NotFound />} />

@@ -9,6 +9,8 @@ import { useTheme } from "@/hooks/useTheme";
 import { useCurrency, type Currency } from "@/hooks/useCurrency";
 import { useAccountExperience } from "@/components/account/AccountExperienceProvider";
 import AccountPageFrame from "@/components/account/AccountPageFrame";
+import ConnectedAssistants from "@/components/account/ConnectedAssistants";
+import { STACK_ASSISTANT_ENABLED } from "@/config/features";
 import AccountStackStatus from "@/components/account/AccountStackStatus";
 import { accountErrorMessage } from "@/components/account/accountMessages";
 import { accountPath } from "@/lib/accountPaths";
@@ -347,6 +349,7 @@ export default function AccountSettingsPage() {
                     : accountErrorMessage(reset, t)}
                 </p>
               )}
+              {STACK_ASSISTANT_ENABLED && <ConnectedAssistants key={account.user?.id} />}
             </div>
           </section>
           <section
