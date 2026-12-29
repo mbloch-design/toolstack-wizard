@@ -189,31 +189,10 @@ jobs:
       - name: Module CSS uses tokens only
         run: npm run lint:ds
 
-      - name: Storybook keeps only what lives
-        run: npm run audit:ds-usage
-
-      - name: Layout invariants, a11y and story tests
-        run: npm run test:ds
-
-      - name: Build Storybook
-        run: npm run build-storybook
-
-      - name: Typography rule on every story
-        run: npm run audit:typo-ds
-
-      - name: Visual comparison
-        run: npm run test:visual
-        env:
-          CI: "true"
-
-      - name: Visual differences
-        if: failure()
-        uses: actions/upload-artifact@v6
-        with:
-          name: visual-diff
-          path: visual/test-results/
-          retention-days: 7
-          if-no-files-found: ignore
+      # Storybook review, stories and snapshots are local-only. Keep the
+      # browser invariants/contrast and component tests independent of stories.
+      - name: Design system browser unit tests
+        run: npm run test:ds:ci
 
   rubrique-visual:
     name: Agents section references

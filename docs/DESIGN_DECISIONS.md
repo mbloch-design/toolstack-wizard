@@ -7,7 +7,7 @@ Ce que Michael a validé, refusé ou demandé, pour que rien ne se perde d'une r
 - Avant toute modification d'un module : relire les entrées qui le concernent.
 - Une règle de contenu (ce qu'un module doit toujours dire) devient aussi un test de contrat (`src/test/ma-stack/StackHeroParts.test.tsx`, bloc « content contract »).
 - Fin d'étape : un bilan gardé / perdu / à décider, ajouté en bas (« À arbitrer ») avant de commiter.
-- Storybook ne garde que le vivant : une proposition est supprimée ou promue à la décision ; `npm run audit:ds-usage` (CI) refuse un composant sans usage.
+- Storybook ne garde que le vivant : une proposition est supprimée ou promue à la décision ; `npm run audit:ds-usage` refuse localement un composant sans usage (hors CI depuis le 29/12/2026).
 
 ## Process et outils
 
@@ -17,7 +17,8 @@ Ce que Michael a validé, refusé ou demandé, pour que rien ne se perde d'une r
 | 09/11/2026 | « Continue dans le nettoyage, on fera une vraie repasse ensuite » | Migration fidèle d'abord, identité ensuite | |
 | 09/11/2026 | « On doit aller plus loin côté molécule » | Un module n'écrit jamais son bouton, lien, montant, étiquette ou puce : il importe la molécule | Storybook, Molécules |
 | 11/11/2026 | « Idem les molécules CTA », « Pourquoi tu n'as pas une logique de récupérer les molécules » | Toute interaction passe par une molécule (lien, bouton, puce, choix, sélecteur segmenté) ; le relevé de passe complète le vérifie | |
-| 11/11/2026 | « Fais des vrais cleans de Storybook au fur et à mesure » | Pas de story morte ; `audit:ds-usage` en CI | |
+| 11/11/2026 | « Fais des vrais cleans de Storybook au fur et à mesure » | Pas de story morte ; `audit:ds-usage` en CI à cette date | |
+| 29/12/2026 | « Arrêté story book, il ne reste que en locale » | Storybook, son audit d’usage, typographie et captures restent locaux. CI conserve les tests navigateur autonomes du système de design, lint des tokens et la validation des pages réelles, dont les captures agents. | `.github/workflows/preprod-ci.yml`, `vitest.ds-unit.config.ts` |
 
 ## Typographie et couleur
 
