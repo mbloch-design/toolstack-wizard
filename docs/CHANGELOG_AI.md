@@ -1,3 +1,8 @@
+## 2026-12-29 · Coquille · « Ma stack » seulement en haut à droite (branche `claude/copier-ma-stack`)
+
+- Décision de Michael : pas de « Ma stack » dans la barre latérale gauche. Le lien y était, en plus du bouton en haut à droite ; il est retiré. Au téléphone, l'onglet du bas reste.
+- `e2e/sidebar-preference.spec.ts` contrôle l'accès à neuf largeurs, barre ouverte et réduite ; à lancer avec les tests navigateur.
+
 ## 2026-12-29 · Ma stack · Copier ma stack pour mon assistant IA (branche `claude/copier-ma-stack`)
 
 - Sous « Mes outils », un bouton copie la stack en texte, en français ou en anglais : outils par coût, montants saisis distingués des prix du catalogue, usage, métier, doublons à revoir, liens vers les fiches. Sans compte ni service ; le tarif journalier et le prénom ne sont pas copiés, et la page le dit avant le clic.
