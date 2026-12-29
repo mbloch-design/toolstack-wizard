@@ -75828,7 +75828,7 @@
     "defaultMonthlyPrice": 13.74,
     "pricing": {
       "free": "Plan gratuit : Brouillons illimités, kits d'interface et modèles, 150 crédits IA par jour (500 max par mois)",
-      "paid": "Dès 16 $/mois, plan Professional (Full seat)."
+      "paid": "16 USD/mois par siège Professional Full, facturé à l’année."
     },
     "logo": "",
     "soloRelevance": "high",
@@ -75893,12 +75893,12 @@
       "idealForEn": "A designer who builds interfaces, prototypes and design systems and needs a shared file for handoff to developers.",
       "presentationTitleEn": "Figma: interface design and prototyping",
       "presentationTitleFr": "Figma : design d'interface et prototypage",
-      "presentationMetaDescriptionEn": "Figma designs interfaces and prototypes with live collaboration, components and Dev Mode handoff. Free for solo use, Professional from {price}/mo.",
-      "presentationMetaDescriptionFr": "Figma conçoit interfaces et prototypes en collaboration live, avec composants et passage aux devs via Dev Mode. Gratuit en solo, payant dès {price}/mois.",
-      "prixTitleEn": "Figma pricing: free, Professional {price}/mo",
-      "prixTitleFr": "Prix de Figma : gratuit, Professional à {price}/mois",
-      "prixMetaDescriptionEn": "Figma pricing: free for solo use, Professional at {price}/mo per Full seat. Organization and Enterprise are annual only; AI credits depend on seat type.",
-      "prixMetaDescriptionFr": "Prix de Figma : gratuit en solo, Professional à {price}/mois par place complète. Organization et Enterprise à l'année seulement ; crédits IA selon la place.",
+      "presentationMetaDescriptionEn": "Figma designs interfaces and prototypes with live collaboration, components and Dev Mode. Free tier; Professional Full at {price}/mo billed annually.",
+      "presentationMetaDescriptionFr": "Figma : interfaces, prototypes, collaboration et composants. Offre gratuite ; Professional Full à {price}/mois, facturé à l’année.",
+      "prixTitleEn": "Figma pricing: Full {price}/mo (annual)",
+      "prixTitleFr": "Prix de Figma : Full {price}/mois (annuel)",
+      "prixMetaDescriptionEn": "Figma pricing: free Starter, Professional Full at {price}/mo billed annually. Monthly billing differs; Dev and Collab seats cost less.",
+      "prixMetaDescriptionFr": "Prix de Figma : Starter gratuit, Professional Full à {price}/mois facturé à l’année. Tarif mensuel distinct ; sièges Dev et Collab moins chers.",
       "altTitleEn": "Figma alternatives: Canva, Framer, Adobe XD",
       "altTitleFr": "Alternatives à Figma : Canva, Framer, Adobe XD",
       "altMetaDescriptionEn": "Only need the odd visual mockup, not components and developer handoff? Canva, Framer, Adobe XD and InVision compared with Figma.",
@@ -76030,11 +76030,11 @@
           "nativeAmount": 16,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "monthly",
+          "billingCommitment": "annual_prepaid",
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
           "planKey": "professional-dev-seat",
@@ -76050,11 +76050,11 @@
           "nativeAmount": 12,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "monthly",
+          "billingCommitment": "annual_prepaid",
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
           "planKey": "organization-full-seat",
@@ -76137,7 +76137,7 @@
     },
     "pricingEn": {
       "free": "Free plan: Unlimited drafts, UI kits and templates, 150 AI credits/day (max 500/mo)",
-      "paid": "From $16/mo, Professional (Full seat) plan."
+      "paid": "USD 16/month equivalent per Professional Full seat, billed annually."
     },
     "force_silence": false,
     "description": "Plateforme de design d'interface et de collaboration en temps réel, dans le navigateur.\n\nFonctions clés : Design d'interface (composants, auto layout, édition vectorielle) ; FigJam (tableau blanc collaboratif) ; Dev Mode (inspection, export CSS/iOS/Android, handoff) ; Prototypage avancé (animations, variables, logique conditionnelle).\n\nFigma s'impose quand le design d'interface collaboratif et le prototypage priment ; pour du print ou du vectoriel pur, un outil dédié est plus adapté.",
@@ -76201,11 +76201,11 @@
           "nativeAmount": 16,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "monthly",
+          "billingCommitment": "annual_prepaid",
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
           "planKey": "professional-dev-seat",
@@ -76221,11 +76221,11 @@
           "nativeAmount": 12,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "monthly",
+          "billingCommitment": "annual_prepaid",
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
           "planKey": "organization-full-seat",

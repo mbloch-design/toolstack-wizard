@@ -33,6 +33,12 @@ export function buildToolFaqs(
     : "";
   // Same rule as the titles: the compare plan's own unit counts too.
   const oneTime = toolPriceFacts(tool).oneTime;
+  // Figma's advertised Professional Full rate is a monthly equivalent
+  // with annual invoicing. Keep visible FAQ and FAQPage JSON-LD aligned.
+  const figmaAnnual = (tool.slug || tool.id) === "figma"
+    && tool.pricing_v5?.plans?.some(p => p.planKey === "professional-full-seat" &&
+      p.isComparePlan && p.billingCommitment === "annual_prepaid" && p.billingPeriod === "monthly");
+
   const lifetimeLicense = /licence (?:à vie|perp[ée]tuelle)|lifetime|perpetual/i.test(`${tool.pricing_v5?.compare_plan_name || ""} ${tool.pricing?.paid || ""}`);
   const maxonAnnual = tool.pricing_v5?.source_domain === "maxon.net"
     ? tool.pricing_v5.plans?.find((entry) => entry.isComparePlan && entry.billingPeriod === "annual" && entry.nativeAmount != null)
@@ -70,7 +76,9 @@ export function buildToolFaqs(
     },
     {
       q: isFr ? `Combien coûte ${tool.name} ?` : `How much does ${tool.name} cost?`,
-      a: maxonAnnual
+      a: figmaAnnual
+        ? (isFr ? `${tool.name} propose Starter gratuitement. Le siège Professional Full est affiché à ${formatToolPrice(tool, displayPrice, "EUR", "fr").text}/mois, facturé à l’année. La facturation mensuelle a un tarif distinct.${verifiedSuffixFr}` : `${tool.name} offers free Starter. A Professional Full seat is ${formatToolPrice(tool, displayPrice, "USD", "en").text}/month equivalent, billed annually. Month-to-month pricing differs.${verifiedSuffixEn}`)
+        : maxonAnnual
         ? (isFr ? `${tool.name} coûte ${formatCurrencyAmount(maxonAnnual.nativeAmount!, maxonCurrency, "fr")} par an, avec paiement annuel anticipé. Le montant définitif dépend du pays et des taxes affichées au panier.${verifiedSuffixFr}` : `${tool.name} costs ${formatCurrencyAmount(maxonAnnual.nativeAmount!, maxonCurrency, "en")} per year, billed annually upfront. Final pricing depends on region and taxes at checkout.${verifiedSuffixEn}`)
         : tool.pricing_v5?.compare_plan_kind === "included"
         ? (isFr ? `${tool.name} est inclus dans ${tool.pricing_v5.compare_plan_name || "une suite"}. Aucun tarif individuel n'est confirmé. Vérifiez les conditions de la licence.` : `${tool.name} is included in ${tool.pricing_v5.compare_plan_name || "a suite"}. No standalone price is confirmed. Check the licence terms.`)
