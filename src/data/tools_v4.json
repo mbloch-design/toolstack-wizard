@@ -152625,79 +152625,73 @@
     "slug": "nomad-sculpt",
     "name": "Nomad Sculpt",
     "category": "creation",
-    "shortDescription": "Nomad Sculpt est une appli de sculpture et peinture 3D avec sculpture multirésolution, tessellation dynamique et matériaux PBR, vendue à l'achat unique par plateforme.",
-    "shortDescriptionEn": "Nomad Sculpt is a 3D sculpting and painting app with multires sculpting, dynamic tessellation and PBR materials, sold as a one-time purchase per platform.",
+    "shortDescription": "Sculpture et peinture 3D sur iPad, iPhone, Android, Windows et macOS, avec achat séparé par plateforme.",
+    "shortDescriptionEn": "3D sculpting and painting for iPad, iPhone, Android, Windows and macOS, purchased separately by platform.",
     "pricing": {
-      "free": "Pas de plan gratuit.",
-      "paid": "Dès 15 $ (licence à vie), plan Mobile license (iPad/iPhone/Android, per platform)."
+      "free": "Pas de plan gratuit complet ; démo ordinateur avec outils d’édition limités.",
+      "paid": "iPhone/iPad : 22,99 € sur l’App Store France, achat unique. Ordinateur : environ 35 $ US pour deux postes. Android : montant à vérifier dans la boutique ; chaque plateforme est achetée séparément."
     },
     "pricingEn": {
-      "free": "No free plan.",
-      "paid": "From $15 (lifetime license), Mobile license (iPad/iPhone/Android, per platform) plan."
+      "free": "No full free plan; desktop demo with limited editing tools.",
+      "paid": "iPhone/iPad: $19.99 on the US App Store, one-time purchase. Desktop: about US$35 for two computers. Android: check your store for pricing; each platform is purchased separately."
     },
     "defaultMonthlyPrice": 0,
     "affiliateLink": "https://nomadsculpt.com",
     "websiteUrl": "https://nomadsculpt.com",
     "logo": "",
-    "longDescription": "Nomad Sculpt, c'est la petite révolution de la sculpture 3D sur tablette. Pour un achat unique d'environ 15€ (sur iPad et Android), tu obtiens une application de sculpture étonnamment complète : topologie dynamique, calques, peinture PBR, rendu intégré, et un confort tactile qui rend la sculpture très intuitive. Pour le prix d'un sandwich, tu as 80 à 90% de l'expérience d'un ZBrush.\n\nÉvidemment, ce n'est pas un remplaçant total de ZBrush en production lourde : on reste sur mobile, sans certaines fonctions avancées, et pour un pipeline pro on exportera souvent vers ZBrush ou Blender pour la suite. Mais en termes de rapport qualité-prix, c'est imbattable.\n\nÀ qui ça s'adresse : aux hobbyistes, aux concept artists qui aiment crayonner des idées en 3D sur le canapé, aux débutants qui veulent apprendre la sculpture sans payer un abonnement, et même aux pros pour des esquisses rapides. Pour démarrer la sculpture 3D ou sculpter en mobilité, Nomad Sculpt est sans doute le meilleur point d'entrée du marché.",
-    "longDescriptionEn": "Nomad Sculpt is the little revolution of 3D sculpting on tablets. For a one-time purchase of around $15 (on iPad and Android), you get a surprisingly complete sculpting app: dynamic topology, layers, PBR painting, built-in rendering, and a touch comfort that makes sculpting very intuitive. For the price of a sandwich, you get 80 to 90% of a ZBrush experience.\n\nOf course, it's not a full replacement for ZBrush in heavy production: it's mobile, lacks some advanced features, and a pro pipeline will often export to ZBrush or Blender afterward. But in value terms, it's unbeatable.\n\nWho it's for: hobbyists, concept artists who like to sketch 3D ideas on the couch, beginners who want to learn sculpting without a subscription, and even pros for quick studies. To get into 3D sculpting or sculpt on the go, Nomad Sculpt is probably the best entry point on the market.",
+    "longDescription": "Nomad Sculpt permet de modeler un personnage ou un objet au stylet, puis de peindre ses matériaux PBR et d’éclairer la scène. Les outils de sculpture multirésolution, de remeshing et de décimation sont utiles lorsque tu veux passer d’une forme grossière à un modèle détaillé.\n\nIl existe aussi sur Windows et macOS : plus besoin de tablette. La licence ordinateur couvre deux ordinateurs ; l’achat iPhone/iPad est lié au compte App Store et ne débloque ni Android ni la version ordinateur. Commence par la démo ordinateur si tu veux tester tes projets avant de payer.\n\nPour une figurine, exporte en STL et contrôle l’échelle et le maillage dans ton slicer. Pour continuer dans Blender, exporte en glTF/GLB et vérifie les matériaux ; la sculpture ne remplace pas un pipeline complet de rigging et d’animation.",
+    "longDescriptionEn": "Nomad Sculpt lets you shape a character or object with a stylus, then paint PBR materials and light the scene. Multiresolution sculpting, remeshing and decimation help you move from a rough blockout to a detailed model.\n\nIt also runs on Windows and macOS, so a tablet is no longer required. One desktop licence covers two computers; an iPhone/iPad purchase belongs to your App Store account and does not unlock Android or desktop. Try the desktop demo with your own files before paying.\n\nFor a figurine, export to STL and check scale and mesh in your slicer. To continue in Blender, export glTF/GLB and inspect the materials; sculpting does not replace a full rigging and animation pipeline.",
     "verdict": {
       "keepIf": [
-        "Vous sculptez en 3D sur iPad ou tablette Android au stylet.",
-        "Vous voulez un outil pro sans abonnement.",
-        "Vous cherchez une alternative mobile abordable à ZBrush."
+        "Tu veux sculpter au stylet ou au bureau sans abonnement.",
+        "Tu privilégies les formes et matières au rigging ou à la CAO paramétrique."
       ],
       "avoidIf": [
-        "Vous travaillez uniquement sur desktop avec un pipeline lourd.",
-        "Vous avez besoin de CAO paramétrique plutôt que de sculpture.",
-        "Vous ne possédez pas de tablette compatible."
+        "Tu dois animer et rigger des personnages dans le même logiciel.",
+        "Tu as besoin d’un modèle paramétrique aux cotes précises."
       ],
-      "threshold": "Nomad Sculpt est idéal pour la sculpture 3D mobile ; pour un pipeline studio desktop complet, un logiciel de bureau reste préférable."
+      "threshold": "Nomad est un atelier de sculpture ; utilise Blender ou ton logiciel 3D de production pour animation et rigging."
     },
     "verdictEn": {
       "keepIf": [
-        "You sculpt in 3D on an iPad or Android tablet with a stylus.",
-        "You want a pro tool with no subscription.",
-        "You want an affordable mobile alternative to ZBrush."
+        "You want to sculpt with a stylus or at a desk without a subscription.",
+        "You prioritise shapes and materials over rigging or parametric CAD."
       ],
       "avoidIf": [
-        "You work only on desktop with a heavy pipeline.",
-        "You need parametric CAD rather than sculpting.",
-        "You don't own a compatible tablet."
+        "You need to animate and rig characters in the same software.",
+        "You need a dimension-constrained parametric model."
       ],
-      "threshold": "Nomad Sculpt is ideal for mobile 3D sculpting; for a full desktop studio pipeline, a desktop app is still better."
+      "threshold": "Nomad is a sculpting workspace; use Blender or your production 3D package for animation and rigging."
     },
     "pros": [
-      "Achat unique, sans abonnement.",
-      "Très abordable pour un outil pro.",
-      "Système de couches et PBR complets.",
-      "Optimisé pour le travail au stylet sur tablette."
+      "Achat unique plutôt qu’un abonnement.",
+      "Calques de sculpture et peinture, multirésolution et matériaux PBR.",
+      "Export STL pour l’impression et glTF/GLB pour la suite du pipeline."
     ],
     "prosEn": [
-      "One-time purchase, no subscription.",
-      "Very affordable for a pro tool.",
-      "Full layer system and PBR.",
-      "Optimized for stylus work on tablets."
+      "One-time purchase rather than a subscription.",
+      "Sculpting and painting layers, multiresolution and PBR materials.",
+      "STL export for printing and glTF/GLB for the next stage of production."
     ],
     "cons": [
-      "Limité aux appareils mobiles compatibles.",
-      "Moins puissant qu'un logiciel desktop haut de gamme.",
-      "Pas de version d'essai gratuite permanente."
+      "Nouvel achat en changeant de boutique ou de plateforme.",
+      "Sur iPhone/iPad, Quad Remesher est un achat intégré distinct.",
+      "Les scènes denses peuvent ralentir selon la mémoire et le matériel."
     ],
     "consEn": [
-      "Limited to compatible mobile devices.",
-      "Less powerful than high-end desktop software.",
-      "No permanent free trial version."
+      "A new purchase when switching store or platform.",
+      "On iPhone/iPad, Quad Remesher is a separate in-app purchase.",
+      "Dense scenes can slow down depending on device memory and hardware."
     ],
     "useCases": [
-      "Sculpter un personnage ou une créature sur iPad.",
-      "Créer un prototype 3D pour l'impression.",
-      "Peindre et rendre un modèle en PBR en mobilité."
+      "Sculpter une figurine et préparer son export STL.",
+      "Esquisser un personnage sur iPad puis finaliser dans Blender.",
+      "Peindre un prototype de produit en PBR avant d’en exporter le modèle."
     ],
     "useCasesEn": [
-      "Sculpt a character or creature on iPad.",
-      "Create a 3D prototype for printing.",
-      "Paint and render a model in PBR on the go."
+      "Sculpt a figurine and prepare its STL export.",
+      "Sketch a character on iPad and finish it in Blender.",
+      "Paint a product prototype in PBR before exporting the model."
     ],
     "covers": [
       "3d",
@@ -152725,23 +152719,23 @@
         "replaceEn": "Replace Nomad with an AI? No: generative 3D gives a starting shape, but fine detail control and artistic expression remain a human gesture AI doesn't replicate. Verdict: AI provides the base, Nomad does the work that matters.",
         "replaceFr": "Remplacer Nomad par une IA ? Non : la 3D générative donne une forme de départ, mais le contrôle fin du détail et de l'expression artistique reste un geste humain que l'IA ne reproduit pas. Verdict : l'IA fournit la base, Nomad fait le travail qui compte."
       },
-      "metaDescription": "Nomad Sculpt en 2026 : sculpture 3D sur iPad/Android pour ~15€ (achat unique). La meilleure alternative mobile à ZBrush ? Le verdict ToolTrim.",
-      "presentationTitleEn": "Nomad Sculpt: 3D sculpting on iPad and Android",
-      "presentationTitleFr": "Nomad Sculpt : sculpture 3D sur iPad et Android",
-      "presentationMetaDescriptionEn": "Nomad Sculpt is a 3D sculpting and painting app for tablets with multires, dynamic tessellation, layers and PBR. {price} once per platform.",
-      "presentationMetaDescriptionFr": "Nomad Sculpt est une appli de sculpture et peinture 3D pour tablettes, avec multirésolution, tessellation, calques et PBR. {price} une fois par plateforme.",
-      "prixTitleEn": "Nomad Sculpt price: {price} one-time",
-      "prixTitleFr": "Prix de Nomad Sculpt : {price} en achat unique",
-      "prixMetaDescriptionEn": "Nomad Sculpt pricing: {price} once per mobile platform, no subscription. Licenses don't carry across platforms, so iPad and desktop are paid separately.",
-      "prixMetaDescriptionFr": "Prix de Nomad Sculpt : {price} une fois par plateforme mobile, sans abonnement. La licence ne suit pas d'une plateforme à l'autre : chacune se paie.",
+      "metaDescription": "Nomad Sculpt : sculpture 3D sur iPad, Android, Windows et macOS, achat unique séparé par plateforme. Prix de l’App Store et de la licence ordinateur.",
+      "presentationTitleEn": "Nomad Sculpt: iPad, Android and desktop sculpting",
+      "presentationTitleFr": "Nomad Sculpt : sculpture 3D sur tablette et PC/Mac",
+      "presentationMetaDescriptionEn": "Sculpt and paint in 3D on iPad, Android, Windows or macOS. One-time purchase per store; desktop licence covers two computers.",
+      "presentationMetaDescriptionFr": "Sculpte et peins en 3D sur iPad, Android, Windows ou macOS. Achat unique par boutique ; la licence ordinateur couvre deux postes.",
+      "prixTitleEn": "Nomad Sculpt price: iPad, Android and desktop",
+      "prixTitleFr": "Prix Nomad Sculpt : iPad, Android et PC/Mac",
+      "prixMetaDescriptionEn": "US App Store $19.99 once; desktop licence about US$35 for two computers. Android price varies by store. Quad Remesher is extra on iOS.",
+      "prixMetaDescriptionFr": "22,99 € sur l’App Store France ; licence ordinateur environ 35 $ US pour deux postes. Vérifie le prix Android. Quad Remesher en supplément.",
       "altTitleEn": "Nomad Sculpt alternatives: ZBrush, Blender",
       "altTitleFr": "Alternatives à Nomad Sculpt : ZBrush, Blender",
-      "altMetaDescriptionEn": "Working on desktop with a heavy 3D pipeline? ZBrush and Blender compared with Nomad Sculpt on sculpting power, price and platforms.",
-      "altMetaDescriptionFr": "Vous travaillez sur ordinateur avec un pipeline 3D lourd ? ZBrush et Blender comparés à Nomad Sculpt sur la puissance, le prix et les plateformes.",
-      "avisTitleEn": "Nomad Sculpt review: pro sculpting, pocket price",
-      "avisTitleFr": "Avis Nomad Sculpt : la sculpture pro à petit prix",
-      "avisMetaDescriptionEn": "Nomad Sculpt review, rated {rating}: very affordable pro sculpting on a tablet with a stylus; less powerful than high-end desktop software.",
-      "avisMetaDescriptionFr": "Avis Nomad Sculpt, noté {rating} : une sculpture pro très abordable sur tablette avec stylet ; moins puissante qu'un logiciel haut de gamme sur ordinateur."
+      "altMetaDescriptionEn": "Compare Nomad Sculpt with Blender and ZBrush for sculpting, rigging, cost and device compatibility.",
+      "altMetaDescriptionFr": "Compare Nomad Sculpt avec Blender et ZBrush selon la sculpture, le rigging, le coût et la compatibilité.",
+      "avisTitleEn": "Nomad Sculpt review: sculpting on tablet or desktop",
+      "avisTitleFr": "Avis Nomad Sculpt : sculpter sur tablette ou PC/Mac",
+      "avisMetaDescriptionEn": "Nomad Sculpt rated {rating}: one-time purchase, PBR materials and STL export; separate store licences and optional Quad Remesher on iOS.",
+      "avisMetaDescriptionFr": "Nomad Sculpt, noté {rating} : achat unique, matériaux PBR et export STL ; licences par boutique et Quad Remesher en supplément sur iOS."
     },
     "alternatives": [
       "zbrush",
@@ -152769,28 +152763,28 @@
     "prescription_context_questions": [],
     "pricing_v5": {
       "cautions": [
-        "Pas de partage de licence entre plateformes : le desktop et chaque boutique mobile sont facturés séparément, donc un utilisateur sur iPad et desktop paie deux fois."
+        "Quad Remesher : achat intégré distinct à 17,99 € (App Store France).",
+        "Android : vérifier le montant dans Google Play ou AppGallery.",
+        "Achat séparé par boutique et plateforme ; une clé ordinateur ne débloque pas le mobile."
       ],
-      "verified_on": "2026-09-25",
-      "source_domain": "nomadsculpt.com",
+      "verified_on": "2026-12-29",
+      "source_domain": "apps.apple.com",
       "usage_sensitive": false,
       "compare_plan_kind": "one_time",
-      "compare_plan_name": "Mobile license (iPad/iPhone/Android, per platform)",
+      "compare_plan_name": "iPhone / iPad (App Store)",
       "price_reliability": "high",
-      "location_sensitive": false,
-      "official_source_url": "https://nomadsculpt.com",
+      "location_sensitive": true,
+      "official_source_url": "https://apps.apple.com/fr/app/nomad-sculpt/id1519508653",
       "verification_status": "official_explicit",
       "compare_price_monthly_eur": 0,
-      "cautionsEn": [
-        "No cross-platform license sharing: desktop and each mobile store purchase are billed separately, so a user on both iPad and desktop pays twice."
-      ],
       "plans": [
         {
           "planKey": "desktop",
           "displayName": "Desktop license (Windows/macOS)",
-          "summary": "Licence à vie, paiement unique.",
+          "summary": "Paiement unique, environ 35 $ US.",
           "featureHighlights": [
-            "Une licence couvre 2 ordinateurs (Windows x64 et/ou macOS universal). Pas de partage d'achat avec le mobile."
+            "Une clé couvre deux ordinateurs Windows/macOS ; activation réattribuable depuis le portail.",
+            "Démo ordinateur disponible, vérification de licence en ligne après 15 jours hors connexion."
           ],
           "detailsSourceUrl": "https://nomadsculpt.com",
           "pricingUnit": "one_time",
@@ -152802,34 +152796,35 @@
           "billingCommitment": null,
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
           "planKey": "mobile",
-          "displayName": "Mobile license (iPad/iPhone/Android, per platform)",
-          "summary": "Licence à vie, paiement unique.",
+          "displayName": "iPhone / iPad (App Store)",
+          "summary": "Achat unique.",
           "featureHighlights": [
-            "Acheté séparément selon la boutique (App Store, Google Play, Huawei AppGallery) ; la clé desktop ne débloque pas le mobile."
+            "App Store France ; Quad Remesher en supplément (17,99 €).",
+            "Licence liée au compte App Store. iOS/iPadOS 16 ou plus récent."
           ],
-          "detailsSourceUrl": "https://nomadsculpt.com",
+          "detailsSourceUrl": "https://apps.apple.com/fr/app/nomad-sculpt/id1519508653",
           "pricingUnit": "one_time",
           "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 15,
-          "nativeCurrency": "USD",
+          "nativeAmount": 22.99,
+          "nativeCurrency": "EUR",
           "billingPeriod": null,
           "billingCommitment": null,
-          "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "taxInclusion": "ttc",
+          "observedMarket": "FR",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
       ]
     },
     "substitution_cluster_v2": "3d-software",
     "ogImageUrl": "https://tooltrim.com/og-screenshots/nomad-sculpt.jpg",
-    "description": "Nomad Sculpt, c'est la petite révolution de la sculpture 3D sur tablette. Pour un achat unique d'environ 15€ (sur iPad et Android), tu obtiens une application de sculpture étonnamment complète : topologie dynamique, calques, peinture PBR, rendu intégré, et un confort tactile qui rend la sculpture très intuitive. Pour le prix d'un sandwich, tu as 80 à 90% de l'expérience d'un ZBrush.\n\nÉvidemment, ce n'est pas un remplaçant total de ZBrush en production lourde : on reste sur mobile, sans certaines fonctions avancées, et pour un pipeline pro on exportera souvent vers ZBrush ou Blender pour la suite. Mais en termes de rapport qualité-prix, c'est imbattable.\n\nÀ qui ça s'adresse : aux hobbyistes, aux concept artists qui aiment crayonner des idées en 3D sur le canapé, aux débutants qui veulent apprendre la sculpture sans payer un abonnement, et même aux pros pour des esquisses rapides. Pour démarrer la sculpture 3D ou sculpter en mobilité, Nomad Sculpt est sans doute le meilleur point d'entrée du marché.",
+    "description": "Nomad Sculpt permet de modeler un personnage ou un objet au stylet, puis de peindre ses matériaux PBR et d’éclairer la scène. Les outils de sculpture multirésolution, de remeshing et de décimation sont utiles lorsque tu veux passer d’une forme grossière à un modèle détaillé.\n\nIl existe aussi sur Windows et macOS : plus besoin de tablette. La licence ordinateur couvre deux ordinateurs ; l’achat iPhone/iPad est lié au compte App Store et ne débloque ni Android ni la version ordinateur. Commence par la démo ordinateur si tu veux tester tes projets avant de payer.\n\nPour une figurine, exporte en STL et contrôle l’échelle et le maillage dans ton slicer. Pour continuer dans Blender, exporte en glTF/GLB et vérifie les matériaux ; la sculpture ne remplace pas un pipeline complet de rigging et d’animation.",
     "decision_policy_v3": null,
     "force_silence": false,
     "lifecycle": {
@@ -152839,24 +152834,27 @@
     },
     "pricing_v5En": {
       "compare_price_monthly_eur": 0,
-      "compare_plan_name": "Mobile license (iPad/iPhone/Android, per platform)",
+      "compare_plan_name": "iPhone / iPad (App Store)",
       "compare_plan_kind": "one_time",
       "price_reliability": "high",
       "verification_status": "official_explicit",
-      "verified_on": "2026-09-25",
-      "official_source_url": "https://nomadsculpt.com",
-      "source_domain": "nomadsculpt.com",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://apps.apple.com/us/app/nomad-sculpt/id1519508653",
+      "source_domain": "apps.apple.com",
       "usage_sensitive": false,
       "cautions": [
-        "No cross-platform license sharing: desktop and each mobile store purchase are billed separately, so a user on both iPad and desktop pays twice."
+        "Quad Remesher: separate $15.99 in-app purchase (US App Store).",
+        "Android: check the price in Google Play or AppGallery.",
+        "Separate purchase by store and platform; desktop keys do not unlock mobile."
       ],
       "plans": [
         {
           "planKey": "desktop",
           "displayName": "Desktop license (Windows/macOS)",
-          "summary": "Lifetime license, one-time payment.",
+          "summary": "One-time purchase, about US$35.",
           "featureHighlights": [
-            "One license covers 2 computers (Windows x64 and/or macOS universal). No cross-platform purchases with mobile."
+            "One key covers two Windows/macOS computers; free and reassign activations in the portal.",
+            "Desktop demo available; the licence is checked online after up to 15 days offline."
           ],
           "detailsSourceUrl": "https://nomadsculpt.com",
           "pricingUnit": "one_time",
@@ -152868,30 +152866,32 @@
           "billingCommitment": null,
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
           "planKey": "mobile",
-          "displayName": "Mobile license (iPad/iPhone/Android, per platform)",
-          "summary": "Lifetime license, one-time payment.",
+          "displayName": "iPhone / iPad (App Store)",
+          "summary": "One-time purchase.",
           "featureHighlights": [
-            "Purchased separately per app store (App Store, Google Play, Huawei AppGallery); desktop key does not unlock mobile."
+            "US App Store; Quad Remesher costs extra ($15.99).",
+            "Licensed to your App Store account. Requires iOS/iPadOS 16 or later."
           ],
-          "detailsSourceUrl": "https://nomadsculpt.com",
+          "detailsSourceUrl": "https://apps.apple.com/us/app/nomad-sculpt/id1519508653",
           "pricingUnit": "one_time",
           "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 15,
+          "nativeAmount": 19.99,
           "nativeCurrency": "USD",
           "billingPeriod": null,
           "billingCommitment": null,
           "taxInclusion": "unknown",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
-      ]
+      ],
+      "location_sensitive": true
     },
     "toolTrimRating": {
       "valeurAjoutee": 4,
@@ -152900,25 +152900,25 @@
       "puissance": 4,
       "reversibilite": 3,
       "evidence": {
-        "valeurAjoutee": "Un outillage complet de sculpture 3D (sculpture multirésolution, tessellation dynamique, matériaux PBR) est disponible pour un paiement unique de 35 $ sur desktop ou 15 $ par plateforme mobile, sans abonnement.",
+        "valeurAjoutee": "Sculpture multirésolution et matériaux PBR pour un achat unique : 22,99 € sur l’App Store France ou environ 35 $ US sur ordinateur.",
         "simplicite": "Note neutre : le temps nécessaire pour un premier résultat utile ne figure pas dans les sources relevées.",
         "utilisation": "Assure sculpture multirésolution, tessellation dynamique et matériaux PBR comme décrit, avec un usage hors ligne jusqu'à 15 jours, sans contournement mentionné dans les faits.",
         "puissance": "Couvre un outillage complet de sculpture et peinture, plus des licences multi-postes et salle de classe, un large périmètre pour un outil 3D pensé mobile d'abord.",
-        "reversibilite": "Note neutre : l'export et la portabilité des données ne figurent pas dans les sources relevées."
+        "reversibilite": "Export STL et glTF/GLB documentés ; le transfert des matériaux doit être contrôlé dans le logiciel de destination."
       },
       "evidenceEn": {
-        "valeurAjoutee": "A full 3D sculpting toolset (multires sculpting, dynamic tessellation, PBR materials) is available for a one-time payment of $35 desktop or $15 per mobile platform, with no subscription.",
+        "valeurAjoutee": "Multiresolution sculpting and PBR materials for a single payment: $19.99 on the US App Store or around US$35 on desktop.",
         "simplicite": "Neutral score: time-to-first-result and onboarding difficulty are not covered by the collected sources.",
         "utilisation": "Delivers multires sculpting, dynamic tessellation and PBR materials as described, with offline use for up to 15 days, no workaround mentioned in the facts.",
         "puissance": "Covers a full sculpting and painting toolset plus multi-seat and classroom licensing, a broad range for a mobile-first 3D tool.",
-        "reversibilite": "Neutral score: data export and portability are not covered by the collected sources."
+        "reversibilite": "STL and glTF/GLB export documented; materials should be checked in the destination software."
       },
       "lastActivityVerifiedOn": null,
-      "notedOn": "2026-09-25"
+      "notedOn": "2026-12-29"
     },
     "tagline": {
       "fr": "Sculpture numérique 3D",
-      "en": "Mobile 3D sculpting"
+      "en": "3D sculpting and painting"
     },
     "research": {
       "dossier": "research/dossiers/nomad-sculpt.json",
@@ -270105,7 +270105,7 @@
       "plans": []
     },
     "pricing_v5En": {
-      "verified_on": "2026-09-28",
+      "verified_on": "2026-12-29",
       "source_domain": "maxon.net",
       "usage_sensitive": false,
       "location_sensitive": true,
@@ -270208,60 +270208,59 @@
     "timeGainedHoursPerMonth": null,
     "bundle_parent": "ae-red-giant",
     "host_app": "adobe-after-effects",
-    "shortDescription": "Déformer une image à partir d'un autre calque tout en séparant ses couleurs.",
-    "shortDescriptionEn": "Displace an image using another layer while separating its colours.",
-    "longDescription": "Chromatic Displacement est un plugin de Red Giant destiné à la postproduction. Sa fonction : déformer une image à partir d'un autre calque tout en séparant ses couleurs.\n\nCompare le résultat aux fonctions déjà présentes dans ton logiciel hôte. Le bon critère est le contrôle obtenu sur un plan réel, pas le nombre de presets disponibles.\n\nL'accès passe par Red Giant, également inclus dans Maxon One. Ce n'est pas un achat autonome facturé au prix de la suite. Vérifie la compatibilité du plugin avec la version exacte de ton logiciel. Archive les sources et un rendu final pour ne pas dépendre uniquement d'un projet lié au plugin.",
-    "longDescriptionEn": "Chromatic Displacement is a Red Giant postproduction plugin. Its purpose: displace an image using another layer while separating its colours.\n\nCompare the result with functions already available in your host. Judge control over a real shot rather than the number of available presets.\n\nAccess is through Red Giant, also included in Maxon One. This is not a standalone purchase priced at the cost of the suite. Check the plugin against your exact host version. Archive source material and a final render rather than relying only on a plugin-dependent project.",
+    "shortDescription": "Effet Red Giant qui déforme un calque selon le relief d’un autre et dissocie les couleurs pour simuler une réfraction.",
+    "shortDescriptionEn": "Red Giant effect that distorts a layer using another as a height map, with adjustable colour separation for refraction.",
+    "longDescription": "Chromatic Displacement sert à créer une réfraction colorée : par exemple, une vitre déformante, une ondulation de chaleur ou un titre qui semble traverser un liquide. Il utilise un second calque comme carte de hauteur, contrairement à la Carte de déplacement native d’After Effects. Le relief et la séparation chromatique se règlent indépendamment.\n\nPour révéler un logo, utilise le logo animé comme calque de déplacement et ajuste la dispersion des couleurs et l’adoucissement. Pour une distorsion simple sans réfraction, commence par la carte de déplacement native d’After Effects : pas besoin d’une suite supplémentaire.\n\nInclus dans Red Giant et Maxon One, sans tarif autonome confirmé. Maxon liste After Effects, Premiere Pro et Autograph comme hôtes compatibles ; vérifie la version exacte avant de souscrire. DaVinci Resolve n’est pas indiqué pour cet effet dans la matrice de compatibilité.",
+    "longDescriptionEn": "Chromatic Displacement creates coloured refraction: think distorted glass, a heat shimmer or a title passing through liquid. Unlike After Effects’ native Displacement Map, it treats a second layer as a height map. Distortion strength and colour spread are independently adjustable.\n\nFor a logo reveal, use the animated logo as the displacement layer, then tune the colour spread and softening. For simple distortion without refraction, start with After Effects’ built-in Displacement Map: no additional suite is needed.\n\nIncluded in Red Giant and Maxon One, with no confirmed standalone price. Maxon lists After Effects, Premiere Pro and Autograph as compatible hosts; check your exact version before subscribing. The plugin itself is not listed for DaVinci Resolve.",
     "pros": [
-      "Déformer une image à partir d'un autre calque tout en séparant ses couleurs.",
-      "Intégration au workflow du logiciel hôte compatible."
+      "Le calque de déplacement pilote à la fois le relief et la réfraction.",
+      "Réglages indépendants de dispersion chromatique et d’adoucissement.",
+      "Aucun achat supplémentaire si la licence Red Giant ou Maxon One le couvre."
     ],
     "prosEn": [
-      "Displace an image using another layer while separating its colours.",
-      "Works within a compatible host workflow."
+      "The map layer drives relief and refraction.",
+      "Separate controls for chroma spread and softening.",
+      "No additional purchase if your Red Giant or Maxon One licence includes it."
     ],
     "cons": [
-      "Licence de suite nécessaire ; aucun prix individuel confirmé.",
-      "Compatibilité variable selon le plugin et le logiciel hôte.",
-      "Projet éditable dépendant de la disponibilité du plugin."
+      "Licence de suite requise ; pas de prix autonome confirmé.",
+      "Pas de compatibilité listée pour DaVinci Resolve.",
+      "Un effet natif peut suffire pour une simple distorsion."
     ],
     "consEn": [
-      "Suite licence required; no individual price confirmed.",
-      "Compatibility varies by plugin and host application.",
-      "Editable projects depend on plugin availability."
+      "Suite licence required; no confirmed standalone price.",
+      "Not listed as compatible with DaVinci Resolve.",
+      "A native effect may suffice for simple distortion."
     ],
     "useCases": [
-      "Déformer une image à partir d'un autre calque tout en séparant ses couleurs."
+      "Révéler un logo en déformant les pixels de l’image de fond.",
+      "Simuler un champ de force, une réfraction ou une ondulation de chaleur."
     ],
     "useCasesEn": [
-      "Displace an image using another layer while separating its colours."
+      "Reveal a logo by displacing the background image pixels.",
+      "Simulate a force field, light refraction or a heat shimmer."
     ],
     "verdict": {
       "keepIf": [
-        "Déformer une image à partir d'un autre calque tout en séparant ses couleurs.",
-        "Cette fonction revient dans tes projets et ta licence de suite la couvre."
+        "Tu réalises régulièrement des effets de réfraction colorée.",
+        "Tu travailles dans un hôte compatible et disposes déjà de Red Giant ou Maxon One."
       ],
       "avoidIf": [
-        "Un effet natif répond déjà au besoin."
+        "Tu cherches seulement un déplacement géométrique simple ou travailles exclusivement dans Resolve."
       ],
-      "threshold": "Teste un plan réel avec la version exacte de ton logiciel avant de souscrire à une suite."
+      "threshold": "Compare d’abord l’effet Carte de déplacement natif à ton besoin de relief et de dispersion : la suite se justifie si tu réutilises vraiment ces effets."
     },
     "verdictEn": {
       "keepIf": [
-        "Displace an image using another layer while separating its colours.",
-        "This function recurs in your projects and your suite licence includes it."
+        "You regularly create coloured refraction effects.",
+        "You work in a compatible host and already have Red Giant or Maxon One."
       ],
       "avoidIf": [
-        "A native effect already meets the need."
+        "You only need basic geometric displacement or work exclusively in Resolve."
       ],
-      "threshold": "Test a real shot in your exact host version before subscribing to a suite."
+      "threshold": "Try the native Displacement Map first; the suite is worth considering when height-based distortion and chroma spread are recurring needs."
     },
-    "alternatives": [
-      "red-giant-depth-generator",
-      "red-giant-reflection",
-      "red-giant-lens-distortion-matcher",
-      "red-giant-shadow"
-    ],
+    "alternatives": [],
     "pricing": {
       "free": "Essai de la suite, pas une version gratuite permanente.",
       "paid": "Inclus dans Red Giant. Licence de suite requise ; pas de tarif autonome confirmé."
@@ -270271,7 +270270,7 @@
       "paid": "Included in Red Giant. Suite licence required; no standalone price confirmed."
     },
     "pricing_v5": {
-      "verified_on": "2026-09-28",
+      "verified_on": "2026-12-29",
       "source_domain": "maxon.net",
       "usage_sensitive": false,
       "location_sensitive": true,
@@ -270332,28 +270331,28 @@
       "https://mxwebnuxtprod01.blob.core.windows.net/media/images/VFX_Chromatic_Displacement_VFX.jpg"
     ],
     "seo": {
-      "metaDescription": "Chromatic Displacement : usages, licence, limites et avis ToolTrim. Déformer une image à partir d'un autre calque tout en séparant ses couleurs.",
-      "metaDescriptionEn": "Chromatic Displacement: uses, licensing, limitations and ToolTrim review. Displace an image using another layer while separating its colours.",
-      "idealForFr": "Déformer une image à partir d'un autre calque tout en séparant ses couleurs.",
-      "idealForEn": "Displace an image using another layer while separating its colours.",
-      "presentationTitleEn": "Chromatic Displacement: color-split displacement",
-      "presentationTitleFr": "Chromatic Displacement : déplacement et séparation couleur",
-      "presentationMetaDescriptionEn": "Chromatic Displacement is a Red Giant plugin to displace an image using another layer while separating its colors. It runs inside compatible host apps.",
-      "presentationMetaDescriptionFr": "Chromatic Displacement est un plugin Red Giant pour déformer une image à partir d'un autre calque tout en séparant ses couleurs.",
+      "metaDescription": "Effet de réfraction colorée pour After Effects, Premiere Pro et Autograph. Inclus dans Red Giant et Maxon One, pas de tarif autonome confirmé.",
+      "metaDescriptionEn": "Coloured refraction effect for After Effects, Premiere Pro and Autograph. Included in Red Giant and Maxon One, no confirmed standalone price.",
+      "idealForFr": "Réfraction colorée et révélations typographiques",
+      "idealForEn": "Coloured refraction and logo reveals",
+      "presentationTitleEn": "Chromatic Displacement for After Effects",
+      "presentationTitleFr": "Chromatic Displacement pour After Effects",
+      "presentationMetaDescriptionEn": "Create coloured refraction with a height map in After Effects, Premiere Pro or Autograph. Included in Red Giant; no standalone price confirmed.",
+      "presentationMetaDescriptionFr": "Crée une réfraction colorée dans After Effects, Premiere Pro ou Autograph. Inclus dans Red Giant, sans tarif autonome confirmé.",
       "prixTitleEn": "Chromatic Displacement pricing: included in Red Giant",
       "prixTitleFr": "Prix de Chromatic Displacement : inclus dans Red Giant",
       "prixMetaDescriptionEn": "Chromatic Displacement pricing: no standalone price confirmed; it comes with the Red Giant subscription, alongside the suite's other effects.",
       "prixMetaDescriptionFr": "Prix de Chromatic Displacement : pas de prix à l'unité confirmé ; il est inclus dans l'abonnement Red Giant, avec les autres effets de la suite.",
-      "altTitleEn": "Chromatic Displacement alternatives: Depth Generator",
-      "altTitleFr": "Alternatives à Chromatic Displacement : Depth Generator",
-      "altMetaDescriptionEn": "Is a native effect enough? Depth Generator, Reflection and built-in tools compared with Chromatic Displacement on result, control and licensing.",
-      "altMetaDescriptionFr": "Un effet natif suffit-il ? Depth Generator, Reflection et les outils intégrés comparés à Chromatic Displacement sur le rendu, le contrôle et la licence.",
+      "altTitleEn": "Chromatic Displacement vs native Displacement Map",
+      "altTitleFr": "Chromatic Displacement ou Carte de déplacement ?",
+      "altMetaDescriptionEn": "For simple displacement, try the built-in After Effects effect. Choose Chromatic Displacement for height-based refraction and colour spread.",
+      "altMetaDescriptionFr": "La Carte de déplacement native suffit pour une distorsion simple. Chromatic Displacement ajoute le relief et la dispersion colorée.",
       "avisTitleEn": "Chromatic Displacement review: is it worth it?",
       "avisTitleFr": "Avis Chromatic Displacement : ce que vaut l'effet",
       "avisMetaDescriptionEn": "Chromatic Displacement review, rated {rating}: color-split displacement within Red Giant; suite license required, performance not tested by ToolTrim.",
       "avisMetaDescriptionFr": "Avis Chromatic Displacement, noté {rating} : déplacement et séparation couleur dans Red Giant ; licence requise, performances non testées."
     },
-    "description": "Chromatic Displacement est un plugin de Red Giant destiné à la postproduction. Sa fonction : déformer une image à partir d'un autre calque tout en séparant ses couleurs.\n\nCompare le résultat aux fonctions déjà présentes dans ton logiciel hôte. Le bon critère est le contrôle obtenu sur un plan réel, pas le nombre de presets disponibles.\n\nL'accès passe par Red Giant, également inclus dans Maxon One. Ce n'est pas un achat autonome facturé au prix de la suite. Vérifie la compatibilité du plugin avec la version exacte de ton logiciel. Archive les sources et un rendu final pour ne pas dépendre uniquement d'un projet lié au plugin.",
+    "description": "Chromatic Displacement sert à créer une réfraction colorée : par exemple, une vitre déformante, une ondulation de chaleur ou un titre qui semble traverser un liquide. Il utilise un second calque comme carte de hauteur, contrairement à la Carte de déplacement native d’After Effects. Le relief et la séparation chromatique se règlent indépendamment.\n\nPour révéler un logo, utilise le logo animé comme calque de déplacement et ajuste la dispersion des couleurs et l’adoucissement. Pour une distorsion simple sans réfraction, commence par la carte de déplacement native d’After Effects : pas besoin d’une suite supplémentaire.\n\nInclus dans Red Giant et Maxon One, sans tarif autonome confirmé. Maxon liste After Effects, Premiere Pro et Autograph comme hôtes compatibles ; vérifie la version exacte avant de souscrire. DaVinci Resolve n’est pas indiqué pour cet effet dans la matrice de compatibilité.",
     "substitution_cluster_v2": "red-giant-compositing"
   },
   {
