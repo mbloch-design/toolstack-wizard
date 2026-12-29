@@ -90,7 +90,7 @@ export function Sidebar({ link: Link = PlainLink, logo, mark, home, expanded, on
           <Fragment key={item.id}>
             <Flyout on={!expanded && !!item.children} label={item.label} items={item.children} link={Link}><Folded on={!expanded && !item.children} label={item.label}><Link to={item.to} className={styles.sideLink} aria-current={item.current && !item.children ? "page" : undefined} data-section={item.section ? "" : undefined}
               aria-label={item.count ? `${item.label} · ${item.count}` : undefined}>
-              <span className={styles.sideIcon} aria-hidden="true" data-stack-target={item.id === "stack" ? "" : undefined}>{item.icon}{!expanded && <Count value={item.count ?? 0} />}</span>
+              <span className={styles.sideIcon} aria-hidden="true">{item.icon}{!expanded && <Count value={item.count ?? 0} />}</span>
               <span className={styles.sideLabel}>{item.label}</span>
               {expanded && <Count value={item.count ?? 0} />}
             </Link></Folded></Flyout>

@@ -1,3 +1,26 @@
+## 2026-12-29 · Agents · « Connecter mon assistant » (branche `claude/copier-ma-stack`)
+
+- Demande de Michael, d'après la fenêtre de Toolfolio, dans le style ToolTrim : trois étapes, un bouton qui copie la ligne, le guide. Bouton secondaire sur l'accueil, principal en haut d'Outils pour l'IA, et dans la page Ma stack. La fenêtre se charge au premier clic. Mesure : `assistant_connect_open`, `assistant_connect_copy`.
+- Guide lu par l'assistant : s'arrêter si ToolTrim répond déjà, ne suivre que sa partie, garder les autres réglages, ne dire « branché » qu'après un vrai appel.
+- « Inclure Ma stack », en lecture seule, construit et fermé : `docs/ASSISTANT_STACK.md`. Rien d'appliqué dans le Supabase en ligne.
+- Vérifié en local : tests API, base éphémère, page d'accord. Restent la construction complète, Storybook, le navigateur et un essai avec un vrai serveur OAuth.
+
+## 2026-12-29 · Coquille · « Ma stack » seulement en haut à droite (branche `claude/copier-ma-stack`)
+
+- Décision de Michael : pas de « Ma stack » dans la barre latérale gauche. Le lien y était, en plus du bouton en haut à droite ; il est retiré. Au téléphone, l'onglet du bas reste.
+- `e2e/sidebar-preference.spec.ts` contrôle l'accès à neuf largeurs, barre ouverte et réduite ; à lancer avec les tests navigateur.
+
+## 2026-12-29 · Ma stack · Copier ma stack pour mon assistant IA (branche `claude/copier-ma-stack`)
+
+- Sous « Mes outils », un bouton copie la stack en texte, en français ou en anglais : outils par coût, montants saisis distingués des prix du catalogue, usage, métier, doublons à revoir, liens vers les fiches. Sans compte ni service ; le tarif journalier et le prénom ne sont pas copiés, et la page le dit avant le clic.
+- `src/lib/stackExport.ts` (texte) et `src/test/ma-stack/stackExport.test.ts`. Mesure : `stack_copy_for_assistant`, avec le nombre d'outils seulement. Contrôle dans le navigateur à faire.
+
+## 2026-12-29 · Agents · Brancher ToolTrim en une ligne (branche `claude/project-thread-bu2174`)
+
+- `/agents/connect` s'ouvre sur une ligne à coller dans l'assistant, qui lit un guide public (`public/<langue>/agents/connect.md`) : demander l'accord, n'ajouter que ce serveur, vérifier, retirer. Les étapes à la main restent dessous.
+- La commande Claude Code passe en `--scope user` : sans cela, ToolTrim n'était branché que dans le dossier courant.
+- `src/test/agents/connectGuide.test.ts` garde le guide et la page d'accord. Construction et tests navigateur restent à passer.
+
 ## 2026-12-28 · Référencement · Huitième lot, skills sans code et MCP connus partout (branche `claude/agents-lot-2`, non poussée)
 
 - 9 skills officiels d'Anthropic : invoice-chase, proposal-builder, contract-review, social-content-engine, draft-content, email-sequence, competitive-brief, call-prep, frontend-design. Consignes lues en entier dans les dépôts d'origine, licence Apache-2.0, aucun essai.
@@ -112,6 +135,17 @@
 - Deux « vous » de la page de stack passent au « tu » (« Selon tes besoins », « Ce qui mérite ton attention »).
 - Les anciennes pages `/skills/kits/graphiste` et `/skills/kits/consultant` redirigent (307) vers la section de leur stack ; page, vue du système, story et `kits.json` retirés. Chaque skill porte la phrase de risque de sa fiche.
 - Tests : `technical-audit-regressions` lit l'état personnel v4 (les anciennes clés ne servent plus qu'à la migration) et ne cherche plus une phrase disparue de Ma stack.
+
+## 2026-12-26 · Agents · ToolTrim interrogeable depuis un assistant (S3, branche `claude/project-thread-bu2174`)
+
+- Demande de Michael : « ouvre les autre chantier pour être meilleur que toolfolio », puis « on est inter, pas que français » : le serveur et sa page existent à égalité en français et en anglais.
+- Serveur : `api/_mcp.ts`, cinq outils en lecture seule (`search_tools`, `get_tool`, `search_mcp_servers`, `get_mcp_server`, `search_skills`). Sans dépendance, sans session, sans compte, aucune question enregistrée. Il parle la révision MCP 2026-07-28 et celles de 2025.
+- `/api/mcp` est réécrit vers `/api/tool-md?resource=mcp` : Vercel Hobby s'arrête à 12 fonctions et le dépôt en a 12.
+- Données : `scripts/emit-mcp-catalogue.mjs` écrit `dist/mcp-catalogue.json` à la fin du build, avec les seules fiches du sitemap. Une nouvelle fiche publiée y entre sans rien faire.
+- Recherche : les deux langues à la fois ; un mot rare pèse plus ; « facturé par siège » n'est pas de la facturation. Sans résultat, le serveur le dit.
+- Page `/agents/connect` (story `Connect`), composants existants seulement ; un lien depuis les questions de `/mcp`.
+- Tests : `tests/api/tooltrim-mcp.test.ts`, sur les vraies données.
+
 
 ## 2026-12-04 · Coquille · Pied de page refait : « La feuille » et « La coupe » (branche `claude/project-thread-u8fs1e`)
 

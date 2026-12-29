@@ -1,0 +1,47 @@
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { CONNECT_ADDRESS, CONNECT_HOWTO, CONNECT_LINE, CONNECT_STACK_ADDRESS, CONNECT_STACK_LINE } from "@/data/agents/connectGuide";
+
+// The guide an assistant reads says the same thing as the page a person reads.
+describe.each(["fr", "en"] as const)("The guide to connect ToolTrim, in %s", (lang) => {
+  const guide = readFileSync(`public/${lang}/agents/connect.md`, "utf8");
+
+  it("is the page the one line points to", () => {
+    expect(CONNECT_LINE[lang]).toContain(`https://tooltrim.com/${lang}/agents/connect.md`);
+  });
+
+  it("holds the page's address and commands, and no other server", () => {
+    for (const { commands = [] } of Object.values(CONNECT_HOWTO)) for (const command of commands) expect(guide).toContain(command);
+    const servers = [...guide.matchAll(/https:\/\/[^\s`)]+/g)].map(([url]) => url).filter((url) => !url.includes("/agents/connect"));
+    expect(new Set(servers)).toEqual(new Set([CONNECT_ADDRESS]));
+  });
+
+  it("gives the page's steps for Claude and ChatGPT", () => {
+    const said = (text: string) => text.replace(/l'adresse ci-dessous|the address below/, `\`${CONNECT_ADDRESS}\``);
+    for (const client of ["claude", "chatgpt"] as const) for (const step of CONNECT_HOWTO[client].steps.slice(0, 2)) expect(guide).toContain(said(step[lang]));
+  });
+
+  it("asks for the person's agreement, and checks with a tool that exists", () => {
+    expect(guide).toMatch(lang === "fr" ? /attends son accord/ : /wait for their agreement/);
+    expect(readFileSync("api/_mcp.ts", "utf8")).toContain('name: "search_tools"');
+    expect(guide).toContain("`search_tools`");
+  });
+});
+
+// « Inclure Ma stack »: the guide the ticked box points to.
+describe.each(["fr", "en"] as const)("The guide to connect My stack, in %s", (lang) => {
+  const guide = readFileSync(`public/${lang}/agents/connect-stack.md`, "utf8");
+
+  it("is where the line leads, with its own address and no other server", () => {
+    expect(CONNECT_STACK_LINE[lang]).toContain(`https://tooltrim.com/${lang}/agents/connect-stack.md`);
+    const servers = [...guide.matchAll(/https:\/\/[^\s`)]+/g)].map(([url]) => url).filter((url) => !url.includes("/agents/connect"));
+    expect(new Set(servers)).toEqual(new Set([CONNECT_STACK_ADDRESS]));
+  });
+
+  it("asks for agreement, never for a secret, and checks with the tool that reads the stack", () => {
+    expect(guide).toMatch(lang === "fr" ? /attends son accord/ : /wait for their agreement/);
+    expect(guide).toMatch(lang === "fr" ? /Ne demande jamais de mot de passe/ : /Never ask for a password/);
+    expect(readFileSync("api/_mcp.ts", "utf8")).toContain('name: "read_my_stack"');
+    expect(guide).toContain("`read_my_stack`");
+  });
+});

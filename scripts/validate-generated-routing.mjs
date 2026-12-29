@@ -36,8 +36,8 @@ for (const url of urls) {
 // over-broad deployment rules still fail validation. Other App routes retain
 // their existing two-locale reachability check.
 const accountRouteLanguages = new Map([
-  ...['connexion', 'inscription', 'connexion/retour', 'compte/reinitialiser', 'compte/parametres'].map(route => [route, 'fr']),
-  ...['sign-in', 'sign-up', 'sign-in/callback', 'account/reset-password', 'account/settings'].map(route => [route, 'en']),
+  ...['connexion', 'inscription', 'connexion/retour', 'compte/reinitialiser', 'compte/parametres', 'compte/assistant'].map(route => [route, 'fr']),
+  ...['sign-in', 'sign-up', 'sign-in/callback', 'account/reset-password', 'account/settings', 'account/assistant'].map(route => [route, 'en']),
 ]);
 // Derive every explicit App route family; select a valid generated slug for
 // parameterized families, and check both localized direct-request paths.

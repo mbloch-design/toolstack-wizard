@@ -18,7 +18,7 @@ import { formatToolPrice, nativePriceFromTool, usdFromEur } from "./src/lib/curr
 import { hasEditorialSubstance } from "./src/lib/editorialSubstance";
 import { isToolSubpageIndexable } from "./src/lib/toolSubpageSeo";
 import { fitBrandedTitle } from "./src/lib/seoTitle";
-import { AGENT_SHEET_JSONLD_ID, AGENTS_JSONLD_ID, agentsIndexSeo, serverSeo, skillGuideSeo, skillSeo, aiToolsGuideSeo, type AgentsSeo } from "./src/lib/agentsSeo";
+import { AGENT_SHEET_JSONLD_ID, AGENTS_JSONLD_ID, agentsIndexSeo, serverSeo, skillGuideSeo, skillSeo, aiToolsGuideSeo, connectSeo, type AgentsSeo } from "./src/lib/agentsSeo";
 import { comparisonJsonLdScript, comparisonMetaDescription } from "./src/lib/comparisonSchema";
 import {
   appCategoryFor,
@@ -733,8 +733,8 @@ function sitemapPlugin(): Plugin {
           // An index changes when one of its sheets does: its lastmod is the latest verification it lists (step 9).
           const latest = (sheets: { verified_on: string }[]) => sheets.map((sheet) => sheet.verified_on).sort().at(-1);
           const indexDates: Record<string, string | undefined> = { agents: latest(agents.servers), mcp: latest(agents.servers), skills: latest(agents.skills) };
-          indexDates["skills/all"] = indexDates.skills; indexDates["agents/start"] = "2026-12-03"; indexDates["mcp/all"] = indexDates.mcp;
-          for (const segment of ["agents", "mcp", "mcp/all", "skills", "skills/all", "agents/start"]) addPair(`${BASE}/fr/${segment}`, `${BASE}/en/${segment}`, "weekly", "0.7", indexDates[segment]);
+          indexDates["skills/all"] = indexDates.skills; indexDates["agents/start"] = "2026-12-03"; indexDates["agents/connect"] = "2026-12-26"; indexDates["mcp/all"] = indexDates.mcp;
+          for (const segment of ["agents", "mcp", "mcp/all", "skills", "skills/all", "agents/start", "agents/connect"]) addPair(`${BASE}/fr/${segment}`, `${BASE}/en/${segment}`, "weekly", "0.7", indexDates[segment]);
           for (const s of agents.servers) addPair(`${BASE}/fr/mcp/${s.slug}`, `${BASE}/en/mcp/${s.slug}`, "monthly", "0.6", s.verified_on);
           const guideDocs = JSON.parse(fs.readFileSync(path.resolve(__dirname, "src/data/agents/guides.json"), "utf-8"));
           for (const n of guideDocs.needs.filter((x: any) => x.status === "ready")) addPair(`${BASE}/fr/skills/needs/${n.id}`, `${BASE}/en/skills/needs/${n.id}`, "monthly", "0.6", indexDates.skills);
@@ -1747,6 +1747,7 @@ function staticPrerenderPlugin(useCatalogProjectionForFiche: boolean): Plugin {
             SECTION_PAGES.push(
               ...(["all", "mcp", "mcp-all", "skills", "skills-all"] as const).map((view) => page(agentsIndexSeo(view, lang, agents), AGENTS_JSONLD_ID)),
               page(aiToolsGuideSeo(lang), AGENTS_JSONLD_ID),
+              page(connectSeo(lang), AGENTS_JSONLD_ID),
               // R4 (26/11/2026) : les besoins prêts et les guides d'éditeur.
               ...guides.needs.filter((n: any) => n.status === "ready").map((n: any) => page(skillGuideSeo("need", n, lang, agents.skills), AGENT_SHEET_JSONLD_ID)),
               ...guides.vendors.map((v: any) => page(skillGuideSeo("vendor", v, lang, agents.skills), AGENT_SHEET_JSONLD_ID)),

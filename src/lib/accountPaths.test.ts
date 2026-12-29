@@ -13,6 +13,8 @@ describe('account navigation', () => {
     expect(safeAccountReturnTo('https://tooltrim.test/en/tool/notion?tab=plans&code=secret&access_token=secret&refresh_token=secret&type=recovery#access_token=secret', 'fr', 'https://tooltrim.test')).toBe('/en/tool/notion?tab=plans');
     expect(safeAccountReturnTo('/fr/tools?category=design#results', 'en', 'https://tooltrim.test')).toBe('/fr/tools?category=design#results');
     expect(safeAccountReturnTo('/en/account/settings', 'en', 'https://tooltrim.test')).toBe('/en/account/settings');
+    // An assistant's request survives the sign-in; anything that looks like a credential does not.
+    expect(safeAccountReturnTo('/fr/compte/assistant?authorization_id=abc&code=secret', 'fr', 'https://tooltrim.test')).toBe('/fr/compte/assistant?authorization_id=abc');
   });
 });
 

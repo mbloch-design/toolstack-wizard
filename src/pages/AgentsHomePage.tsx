@@ -16,6 +16,8 @@ import MediaCard, { MediaCards } from "@/ds/MediaCard/MediaCard";
 import { ToolRow, ToolRows } from "@/ds/ToolSheet/ToolSheet";
 import { LinkArrow, TextButton, buttonAttrs, linkClass } from "@/ds/Button/Button";
 import PinToolButton from "@/components/PinToolButton";
+import ConnectAssistantButton from "@/components/agents/ConnectAssistantButton";
+import { Notice, NoticeText } from "@/ds/Notice/Notice";
 import { ClientMark } from "@/ds/AgentSheet/AgentSheet";
 import { AgentCards, AgentMore, AgentsCompare, AgentsTrust, SkillMark, type AgentCardData, type GuideLink } from "@/ds/SkillGuides/SkillGuides";
 import { atoms } from "@/ds/atoms";
@@ -171,6 +173,12 @@ const AgentsHomePage = () => {
             more={{ label: t("Autre", "Other") as string, icon: <ClientMark client="any" size={20} />, menuLabel: t("Autre assistant", "Another assistant") as string, closeLabel: t("Fermer", "Close") as string,
               options: [{ value: "copilot" as const, label: "Copilot", icon: <ClientMark client="copilot" size={20} /> },
                 { value: "other" as const, label: t("Un autre assistant", "Another assistant") as string, icon: <ClientMark client="any" size={20} /> }] }} />} />
+
+        {all && (
+          <Notice name="connect-assistant" title={t("ToolTrim dans ton assistant", "ToolTrim in your assistant")} actions={<ConnectAssistantButton place="agents" variant="primary" />}>
+            <NoticeText>{t("Demande-lui quel outil choisir : il répond avec nos avis, nos prix datés et nos pièges sourcés.", "Ask it which tool to pick: it answers with our verdicts, our dated prices and our sourced pitfalls.")}</NoticeText>
+          </Notice>
+        )}
 
         {all && featured.length > 0 && (
           <CatalogSection id="agents-featured-title" title={t("À la une", "Featured")}>

@@ -126,7 +126,7 @@ export function FileButton({ href, label, meta, variant = "secondary" }: { href:
  * The copy action (R4, 26/11/2026): the copy pictogram, the label, then « Copié » with a check for two seconds, said to screen readers
  * (aria-live). `value` may be fetched at the click (a file). `iconOnly`: the grey round button of a field, its label as its name.
  */
-export function ClipboardButton({ value, label, done, iconOnly = false, variant = "secondary", tip, onCopied }: { value: string | (() => Promise<string>); label: string; done: string; iconOnly?: boolean; /** The tooltip of the icon (« Copier »): short, the aria-label keeps the full name. */ tip?: string; variant?: "primary" | "secondary" | "raised" | "quiet"; /** Told once the text is in the clipboard (R5: the page counts the copies, the system never does). */ onCopied?: () => void }) {
+export function ClipboardButton({ value, label, done, iconOnly = false, variant = "secondary", size = "md", tip, onCopied }: { value: string | (() => Promise<string>); label: string; done: string; iconOnly?: boolean; /** The tooltip of the icon (« Copier »): short, the aria-label keeps the full name. */ tip?: string; variant?: "primary" | "secondary" | "raised" | "quiet"; size?: "md" | "lg"; /** Told once the text is in the clipboard (R5: the page counts the copies, the system never does). */ onCopied?: () => void }) {
   const [copied, setCopied] = useState(false);
   const copy = () => {
     void Promise.resolve(typeof value === "function" ? value() : value).then((text) => navigator.clipboard?.writeText(text)).then(() => { setCopied(true); onCopied?.(); window.setTimeout(() => setCopied(false), 2000); }).catch(() => undefined);
@@ -136,7 +136,7 @@ export function ClipboardButton({ value, label, done, iconOnly = false, variant 
     <>
       {iconOnly
         ? <IconButton tone="grey" size={32} label={copied ? done : label} title={copied ? `${done} ✓` : (tip ?? label)} icon={icon} onClick={copy} />
-        : <Button variant={variant} icon={icon} onClick={copy}>{copied ? done : label}</Button>}
+        : <Button variant={variant} size={size} icon={icon} onClick={copy}>{copied ? done : label}</Button>}
       <span className={styles.srOnly} aria-live="polite">{copied ? done : ""}</span>
     </>
   );

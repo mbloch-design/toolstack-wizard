@@ -23,7 +23,7 @@ import StackToolSheet from "@/components/stack/StackToolSheet";
 import StackFindings, { type Finding } from "@/components/stack/StackFindings";
 import ToolCard, { ToolCards, ToolGroups } from "@/ds/ToolCard/ToolCard";
 import { fallDuration } from "@/ds/Gesture/Gesture";
-import Button, { buttonAttrs, linkClass, TextButton } from "@/ds/Button/Button";
+import Button, { buttonAttrs, ClipboardButton, linkClass, TextButton } from "@/ds/Button/Button";
 import ToolSearch, { SearchField } from "@/ds/ToolSearch/ToolSearch";
 import Page from "@/ds/Page/Page";
 import { DecisionLog } from "@/ds/Decision/Decision";
@@ -33,7 +33,7 @@ import { comparisonPath } from "@/lib/comparisonLinks";
 import { decisionSavingInCurrency, latestRemovedStackDecisions } from "@/lib/stackDecisions";
 import { useLang } from "@/hooks/useLang";
 import { useStackPins } from "@/hooks/useStackPins";
-import { isFreshFromOnboarding, markOnboarded, useStackWelcome } from "@/components/stack/StackPersonalWelcome";
+import { isFreshFromOnboarding, markOnboarded, TRADE_LABELS, useStackWelcome } from "@/components/stack/StackPersonalWelcome";
 import StackWelcomeToast from "@/components/stack/StackWelcomeToast";
 import StackWelcome from "@/components/stack/StackWelcome";
 import StackOnboarding from "@/components/stack/StackOnboarding";
@@ -50,6 +50,8 @@ import { useCurrency } from "@/hooks/useCurrency";
 import { useStackPaidPlans, type PlanChoice } from "@/hooks/useStackPaidPlans";
 import { usablePlans } from "@/components/stack/StackCostEditor";
 import { stackMonthlyCost, toolMonthlyCost } from "@/lib/stackCost";
+import { stackForAssistant } from "@/lib/stackExport";
+import ConnectAssistantButton from "@/components/agents/ConnectAssistantButton";
 import { convertAmount, formatAmount } from "@/lib/currencyRates";
 import { pairKey, useStackDecisions } from "@/hooks/useStackDecisions";
 import { trackEvent } from "@/lib/analytics";
@@ -79,7 +81,7 @@ export default function CartPage() {
   const { tools, loading } = useToolSummaries();
   const { categories } = useCategories();
   const { state, persistenceStatus, pinTool, unpinTool, restoreTool, requiresAccount, replaceState } = useStackPins();
-  const { dailyRate } = useStackTrade();
+  const { dailyRate, trade } = useStackTrade();
   const inventoryHeadingRef = useRef<HTMLHeadingElement>(null);
   const { addToStack: sharedAddToStack, flyingSlug } = useAddToStack();
   const addToStack = (slug: string, name: string, options: Parameters<typeof sharedAddToStack>[2] = {}) => {
@@ -579,6 +581,16 @@ export default function CartPage() {
                               </ToolGroups>
             </>;
           })()}
+          {/* The stack as words for any assistant, with no account (29/12/2026). It says what leaves, before the click. */}
+          <Notice name="copy-for-assistant" title={t("Ma stack, pour mon assistant IA", "My stack, for my AI assistant")} actions={<>
+            <ConnectAssistantButton place="ma-stack" />
+            <ClipboardButton label={t("Copier ma stack", "Copy my stack")} done={t("Copié", "Copied")} onCopied={() => trackEvent("stack_copy_for_assistant", { tools: selectedTools.length })}
+              value={async () => stackForAssistant({ lang, currency, total: stackCost.total, trade: trade ? t(...TRADE_LABELS[trade]) : undefined, date: new Date(),
+                overlaps: overlapScore.pairs.map((pair) => [pair.a.name, pair.b.name]),
+                tools: [...selectedTools].sort((x, y) => monthlyOf(y) - monthlyOf(x)).map((tool) => { const level = usage[toolKey(tool)]; return { tool, area: mapTerritories.find((territory) => territory.tools.some((member) => member.id === tool.id))?.label,
+                  cost: toolMonthlyCost(tool, plans.isPaid, lang), usage: isUsageLevel(level) ? level : undefined }; }) })} /></>}>
+            <NoticeText>{t("Demandez-lui où économiser. Connectez-le à ToolTrim, ou copiez votre stack pour la coller dans la conversation. Le tarif journalier n'est pas copié.", "Ask it where to save money. Connect it to ToolTrim, or copy your stack to paste into the chat. The day rate is not copied.")}</NoticeText>
+          </Notice>
         </Section>
 
         <StackDiscovery key={`${reviewScope}:${reviewEpoch}`} candidates={recos} lang={lang} prefix={prefix}

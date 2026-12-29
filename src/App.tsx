@@ -36,6 +36,7 @@ const AiToolsGuidePage = lazy(() => import("@/pages/SkillGuidePages").then((m) =
 // The kits by trade joined their stack (26/12/2026); vercel.json redirects the same two addresses before the app loads.
 const KIT_STACKS: Record<string, string> = { graphiste: "designer-graphique-pro", consultant: "consultant-freelance-generaliste-solopreneur" };
 const SkillKitRedirect = () => { const { lang, id = "" } = useParams(); return <Navigate to={KIT_STACKS[id] ? `/${lang}/stacks/${KIT_STACKS[id]}#assistant-ia` : `/${lang}/skills`} replace />; };
+const ConnectPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.ConnectPage })));
 const SkillsStartRedirect = () => { const { lang } = useParams(); return <Navigate to={`/${lang}/agents/start`} replace />; };
 const SkillsHubPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillsHubPage })));
 const SkillsListPage = lazy(() => import("@/pages/SkillGuidePages").then((m) => ({ default: m.SkillsListPage })));
@@ -152,6 +153,8 @@ const AccountAuthPage = lazy(() => import("@/pages/AccountAuthPage"));
 const AccountCallbackPage = lazy(() => import("@/pages/AccountCallbackPage"));
 const AccountRecoveryPage = lazy(() => import("@/pages/AccountRecoveryPage"));
 const AccountSettingsPage = lazy(() => import("@/pages/AccountSettingsPage"));
+const AssistantConsentPage = lazy(() => import("@/pages/AssistantConsentPage"));
+const AssistantConsentEntry = lazy(() => import("@/pages/AssistantConsentPage").then((page) => ({ default: page.AssistantConsentEntry })));
 
 export const LangLayout = () => {
   const { lang } = useParams<{ lang: string }>();
@@ -209,6 +212,7 @@ export const AppRoutes = () => {
   return (
   <Routes>
     <Route path="/" element={<Navigate to="/en" replace />} />
+    <Route path="/oauth/consent" element={<AssistantConsentEntry />} />
 
     {/* Legacy redirects */}
     <Route path="/methodology" element={<Navigate to="/en/transparency" replace />} />
@@ -245,6 +249,7 @@ export const AppRoutes = () => {
       {/* Section agents (S1, 16/11/2026) : serveurs MCP et skills officiels ; remplace la page hôte « mcp ». */}
       <Route path="agents" element={<AgentsHubPage />} />
       <Route path="agents/start" element={<AiToolsGuidePage />} />
+      <Route path="agents/connect" element={<ConnectPage />} />
       <Route path="mcp" element={<AgentsIndexPage view="mcp" />} />
       <Route path="mcp/:slug" element={<AgentSheetPage kind="mcp" />} />
       {/* R4 (26/11/2026) : /skills est la page d'entrée « Les skills, en clair » ; la liste des skills des éditeurs est /skills/all. */}
@@ -308,6 +313,8 @@ export const AppRoutes = () => {
       <Route path="account/reset-password" element={<AccountRecoveryPage />} />
       <Route path="compte/parametres" element={<AccountSettingsPage />} />
       <Route path="account/settings" element={<AccountSettingsPage />} />
+      <Route path="compte/assistant" element={<AssistantConsentPage />} />
+      <Route path="account/assistant" element={<AssistantConsentPage />} />
       <Route path="v2" element={<RedirectV2ToHome />} />
     </Route>
     <Route path="*" element={<NotFound />} />
