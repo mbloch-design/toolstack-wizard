@@ -497,11 +497,11 @@
     "longDescriptionEn": "Shade combines media storage, search, metadata and review comments. Mounted drives let you work with files from local applications. Growth includes one workspace and 500 GB of active storage per seat; Enterprise expands capacity and access controls.\n\nToolTrim sees value in finding and sharing production media without multiplying copies. Test large formats, access times and permissions on a real project. Downloads and view/comment exports are documented but do not replace an independent backup. Price additional storage and validate original-file recovery before moving your entire media library.",
     "pricing": {
       "free": "Essai annoncé ; durée et conditions à confirmer.",
-      "paid": "Growth : 29,75 USD/siège/mois équivalent en facturation annuelle, 35 USD affichés comme référence. 500 Go de stockage actif par siège, jusqu’à 15 sièges. Enterprise sur devis. Stockage supplémentaire et taxes à confirmer."
+      "paid": "Growth : 29,75 $US/siège/mois facturés à l’année, ou 35 $US/siège/mois facturés au mois. 500 Go de stockage actif par siège. Enterprise sur devis. Stockage supplémentaire et taxes à confirmer."
     },
     "pricingEn": {
       "free": "Trial advertised; confirm duration and terms.",
-      "paid": "Growth: $29.75/seat/month equivalent with annual billing, $35 shown as the reference price. 500 GB active storage per seat, up to 15 seats. Enterprise by quote. Confirm extra storage and taxes."
+      "paid": "Growth: US$29.75/seat/month billed annually, or US$35/seat/month billed monthly. 500 GB of active storage per seat. Enterprise by quote. Confirm extra storage and taxes."
     },
     "pros": [
       "Recherche et revue dans la médiathèque.",
@@ -542,10 +542,10 @@
       "presentationTitleFr": "Shade : médiathèque IA pour équipes créatives",
       "presentationMetaDescriptionEn": "Shade is a shared media library for creative teams with AI search, review and comments, plus mounted drives. Growth from {price}/seat/mo yearly.",
       "presentationMetaDescriptionFr": "Shade est une médiathèque partagée pour équipes créatives, avec recherche IA, validation, commentaires et disques montés. Growth dès {price}/poste/mois.",
-      "prixTitleEn": "Shade pricing: Growth {price}/seat/mo",
-      "prixTitleFr": "Prix de Shade : Growth {price}/poste/mois",
-      "prixMetaDescriptionEn": "Shade pricing: Growth from {price}/seat/mo billed yearly, with 500 GB of active storage per seat for up to 15 seats; Enterprise is on quote.",
-      "prixMetaDescriptionFr": "Prix de Shade : Growth dès {price}/poste/mois à l'année, avec 500 Go de stockage actif par poste jusqu'à 15 postes ; Enterprise sur devis.",
+      "prixTitleEn": "Shade pricing: Growth {price}/seat/mo annually",
+      "prixTitleFr": "Prix de Shade : Growth {price}/siège/mois à l’année",
+      "prixMetaDescriptionEn": "Shade Growth: {price}/seat/mo billed annually or $35 monthly, 500 GB active storage per seat. Guests do not use paid seats.",
+      "prixMetaDescriptionFr": "Shade Growth : {price}/siège/mois à l’année ou 35 $US au mois, 500 Go actifs par siège. Les invités n’occupent pas de siège payant.",
       "altTitleEn": "Shade alternatives: Frame.io, Dropbox, Eagle",
       "altTitleFr": "Alternatives à Shade : Frame.io, Dropbox, Eagle",
       "altMetaDescriptionEn": "Would a simple shared folder do? Frame.io, Dropbox and Eagle compared with Shade on asset search, review and storage costs.",
@@ -558,13 +558,13 @@
     "defaultMonthlyPrice": 0,
     "pricing_v5": {
       "cautions": [
-        "Growth : 29,75 USD/siège/mois équivalent en facturation annuelle, 35 USD affichés comme référence. 500 Go de stockage actif par siège, jusqu’à 15 sièges. Enterprise sur devis. Stockage supplémentaire et taxes à confirmer."
+        "Le prix du stockage supplémentaire est à confirmer. Vérifie le plafond de sièges Growth auprès de l’éditeur."
       ],
-      "verified_on": "2026-09-27",
+      "verified_on": "2026-12-29",
       "source_domain": "shade.inc",
       "usage_sensitive": true,
       "compare_plan_kind": "paid",
-      "compare_plan_name": "Growth",
+      "compare_plan_name": "Growth (annuel)",
       "price_reliability": "high",
       "location_sensitive": true,
       "official_source_url": "https://shade.inc/pricing",
@@ -573,18 +573,35 @@
       "plans": [
         {
           "planKey": "growth",
-          "displayName": "Growth",
+          "displayName": "Growth (annuel)",
           "isFree": false,
           "isComparePlan": true,
           "nativeAmount": 29.75,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
-          "summary": "Growth : 29,75 USD/siège/mois équivalent en facturation annuelle, 35 USD affichés comme référence. 500 Go de stockage actif par siège, jusqu’à 15 sièges. Enterprise sur devis. Stockage supplémentaire et taxes à confirmer. Essai annoncé ; durée et conditions à confirmer.",
+          "summary": "29,75 $US/siège/mois facturés à l’année. 500 Go actifs par siège.",
           "detailsSourceUrl": "https://shade.inc/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "pricingUnit": "seat"
+        },
+        {
+          "planKey": "growth-monthly",
+          "displayName": "Growth (mensuel)",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 35,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "35 $US/siège/mois facturés au mois. 500 Go actifs par siège.",
+          "detailsSourceUrl": "https://shade.inc/pricing",
+          "taxInclusion": "unknown",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "pricingUnit": "seat"
         },
         {
           "planKey": "enterprise",
@@ -610,20 +627,30 @@
       "avoidIf": [
         "Un dossier partagé simple couvre votre besoin."
       ],
-      "threshold": "Testez les fichiers lourds, les permissions et la récupération des originaux avant migration."
+      "threshold": "Testez les fichiers lourds, les permissions et la récupération des originaux avant migration.",
+      "billingTraps": [
+        {
+          "title": "Faut-il payer une licence pour chaque client ?",
+          "text": "Non, si tes clients doivent simplement consulter des vidéos ou laisser des commentaires. Invite-les comme utilisateurs externes avec les permissions adaptées. Les invités ne consomment pas de siège payant, mais ne peuvent pas monter les lecteurs ShadeFS."
+        },
+        {
+          "title": "Quel budget pour trois monteurs ?",
+          "text": "Trois sièges Growth reviennent à 1 071 $ par an (29,75 $/siège/mois facturés à l’année), avec 1,5 To de stockage actif mutualisé. Au mois, ces trois sièges coûtent 105 $. Si tu as plusieurs téraoctets de rushes, demande le prix du stockage supplémentaire avant de transférer ta médiathèque."
+        }
+      ]
     },
     "useCases": [
       "Bibliothèque de médias partagée, recherche IA et revue pour équipes créatives."
     ],
     "pricing_v5En": {
       "cautions": [
-        "Growth: $29.75/seat/month equivalent with annual billing, $35 shown as the reference price. 500 GB active storage per seat, up to 15 seats. Enterprise by quote. Confirm extra storage and taxes."
+        "Confirm additional storage costs and the current Growth seat cap with the vendor."
       ],
-      "verified_on": "2026-09-27",
+      "verified_on": "2026-12-29",
       "source_domain": "shade.inc",
       "usage_sensitive": true,
       "compare_plan_kind": "paid",
-      "compare_plan_name": "Growth",
+      "compare_plan_name": "Growth (annual)",
       "price_reliability": "high",
       "location_sensitive": true,
       "official_source_url": "https://shade.inc/pricing",
@@ -632,18 +659,35 @@
       "plans": [
         {
           "planKey": "growth",
-          "displayName": "Growth",
+          "displayName": "Growth (annual)",
           "isFree": false,
           "isComparePlan": true,
           "nativeAmount": 29.75,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "annual_prepaid",
-          "summary": "Growth: $29.75/seat/month equivalent with annual billing, $35 shown as the reference price. 500 GB active storage per seat, up to 15 seats. Enterprise by quote. Confirm extra storage and taxes. Trial advertised; confirm duration and terms.",
+          "summary": "US$29.75/seat/month billed annually. 500 GB active storage per seat.",
           "detailsSourceUrl": "https://shade.inc/pricing",
           "taxInclusion": "unknown",
-          "observedOn": "2026-09-27",
-          "lastConfirmedOn": "2026-09-27"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "pricingUnit": "seat"
+        },
+        {
+          "planKey": "growth-monthly",
+          "displayName": "Growth (monthly)",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 35,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "summary": "US$35/seat/month billed monthly. 500 GB active storage per seat.",
+          "detailsSourceUrl": "https://shade.inc/pricing",
+          "taxInclusion": "unknown",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29",
+          "pricingUnit": "seat"
         },
         {
           "planKey": "enterprise",
@@ -669,7 +713,17 @@
       "avoidIf": [
         "A simple shared folder meets your need."
       ],
-      "threshold": "Test large files, permissions and original-file recovery before migrating."
+      "threshold": "Test large files, permissions and original-file recovery before migrating.",
+      "billingTraps": [
+        {
+          "title": "Do your clients need paid seats?",
+          "text": "No, if they only need access to shared footage or to leave feedback. Invite them as guests with appropriate permissions. Guests do not use paid seats, but they cannot mount drives through ShadeFS."
+        },
+        {
+          "title": "What should three editors budget?",
+          "text": "Three Growth seats cost $1,071 per year ($29.75 per seat per month billed annually), with 1.5 TB of pooled active storage. At the monthly rate, the same three seats cost $105 per month. If you have several terabytes of footage, ask for a storage quote before moving your library."
+        }
+      ]
     },
     "useCasesEn": [
       "Shared media library, AI search and review for creative teams."
@@ -32893,7 +32947,17 @@
         "Vous cherchez seulement un éditeur de newsletter sans gestion marketing.",
         "Vous supposez que SMS, CRM avancé et contacts illimités sont inclus au prix d’entrée."
       ],
-      "threshold": "Commencez gratuitement pour valider le flux. Passez à Starter pour dépasser le plafond quotidien, ou à Standard pour les tests A/B et l’automatisation élargie."
+      "threshold": "Commencez gratuitement pour valider le flux. Passez à Starter pour dépasser le plafond quotidien, ou à Standard pour les tests A/B et l’automatisation élargie.",
+      "billingTraps": [
+        {
+          "title": "5 000 emails suffisent-ils pour 1 200 contacts ?",
+          "text": "Quatre newsletters vers 1 200 abonnés représentent 4 800 emails, mais le premier palier Starter ou Standard, à 5 000 emails mensuels, ne permet de stocker que 500 contacts. Pour conserver les 1 200 abonnés, regarde le palier de 10 000 emails et 1 500 contacts. Si tu dépasses ensuite 1 500 contacts, Brevo indique un passage automatique au palier suivant."
+        },
+        {
+          "title": "Une newsletter urgente sur le gratuit ?",
+          "text": "Avec 1 000 destinataires et le quota de 300 emails par jour, les 300 premiers emails partent le premier jour et il faut relancer l’envoi vers les contacts restants les jours suivants. Compte quatre jours au minimum si tout le quota sert à cette campagne."
+        }
+      ]
     },
     "verdictEn": {
       "keepIf": [
@@ -32904,7 +32968,17 @@
         "You only need a newsletter editor without marketing operations.",
         "You expect SMS, advanced CRM and unlimited contacts at the entry price."
       ],
-      "threshold": "Start free to validate the workflow. Choose Starter to remove the daily send cap, or Standard for A/B testing and expanded automation."
+      "threshold": "Start free to validate the workflow. Choose Starter to remove the daily send cap, or Standard for A/B testing and expanded automation.",
+      "billingTraps": [
+        {
+          "title": "Are 5,000 emails enough for 1,200 contacts?",
+          "text": "Four newsletters to 1,200 subscribers require 4,800 emails, but the first Starter or Standard tier with 5,000 monthly sends only stores 500 contacts. To keep all 1,200, look at the 10,000-send tier with storage for 1,500 contacts. If you subsequently exceed 1,500 contacts, Brevo says it automatically moves you to the next tier."
+        },
+        {
+          "title": "Need a time-sensitive newsletter on Free?",
+          "text": "With 1,000 recipients and the 300-email daily quota, the first 300 emails go out on day one and you need to resend the campaign to remaining contacts on subsequent days. Allow at least four days if the whole quota is used for this campaign."
+        }
+      ]
     },
     "pros": [
       "Forfait gratuit permanent sans carte bancaire.",
@@ -88689,10 +88763,20 @@
         "Vous cherchez uniquement un outil d’envoi ponctuel sans automatisation.",
         "Vous attendez un CRM commercial complet au tarif d’entrée."
       ],
-      "threshold": "Testez un parcours complet et comparez le forfait requis à votre nombre de contacts, sans confondre le gratuit avec l’essai premium."
+      "threshold": "Testez un parcours complet et comparez le forfait requis à votre nombre de contacts, sans confondre le gratuit avec l’essai premium.",
+      "billingTraps": [
+        {
+          "title": "800 abonnés suffisent-ils pour le forfait de 1 000 contacts ?",
+          "text": "Pas forcément. Si 300 figurent aussi dans une deuxième liste, GetResponse compte 1 100 contacts. Le nombre maximal d’abonnés actifs et le total des contacts ajoutés pendant le mois entrent aussi dans le calcul. Supprimer des contacts après un import ne réduit donc pas automatiquement la facture. Utilise des segments plutôt que des listes dupliquées lorsque c’est possible."
+        },
+        {
+          "title": "Que se passe-t-il après 14 jours ?",
+          "text": "Le compte gratuit reste limité à 500 contacts et 2 500 emails par mois. Après les 14 jours d’accès premium, les workflows actifs s’arrêtent et les newsletters ne peuvent plus être programmées. Starter permet un workflow personnalisé ; Marketer est pertinent pour plusieurs automatisations."
+        }
+      ]
     },
     "pricing": {
-      "free": "Jusqu’à 500 contacts et 2 500 messages/mois. Essai premium de 14 jours sans carte bancaire.",
+      "free": "Compte gratuit permanent : 500 contacts et 2 500 emails/mois, avec 14 jours d’accès premium sans carte bancaire.",
       "paid": "Pour 1 000 abonnés : Starter 19 $US/mois, Marketer 59 $, Creator 69 $ en mensuel, hors taxes. Équivalents mensuels en annuel : 15,58 $, 48,38 $ et 56,58 $. Enterprise sur devis."
     },
     "affiliateLink": "https://try.getresponsetoday.com/k3g20w6hpboy",
@@ -88766,10 +88850,10 @@
     "slug": "getresponse",
     "shortDescriptionEn": "Email campaigns, automation and e-commerce journeys, with webinars and courses on selected plans.",
     "description": "GetResponse réunit newsletters, formulaires, pages de destination et automatisation marketing. L’intérêt est de relier l’acquisition d’un contact à une séquence de bienvenue, puis à des campagnes ciblées sans multiplier les outils. Les fonctions disponibles dépendent toutefois fortement du forfait : Starter inclut un workflow personnalisé, Marketer débloque les automatisations illimitées et les scénarios e-commerce, tandis que Creator ajoute notamment les webinaires et les cours.\n\nPour ToolTrim, le bon test consiste à construire votre parcours réel : formulaire, consentement, segmentation, séquence et suivi des résultats. Une équipe qui utilise seulement une newsletter peut ne pas avoir besoin des offres supérieures. Vérifiez le coût à la taille actuelle de votre liste et au palier suivant avant de migrer.\n\nLe forfait gratuit permet de conserver jusqu’à 500 contacts et d’envoyer 2 500 messages par mois. Il est distinct de l’essai premium de 14 jours sans carte bancaire. Les tarifs payants démarrent à 19 $US/mois pour 1 000 abonnés en paiement mensuel, hors taxes. Les contacts s’exportent en CSV ou XLSX ; les automatisations et configurations demandent une vérification séparée avant un changement d’outil.",
-    "longDescription": "GetResponse réunit newsletters, formulaires, pages de destination et automatisation marketing. L’intérêt est de relier l’acquisition d’un contact à une séquence de bienvenue, puis à des campagnes ciblées sans multiplier les outils. Les fonctions disponibles dépendent toutefois fortement du forfait : Starter inclut un workflow personnalisé, Marketer débloque les automatisations illimitées et les scénarios e-commerce, tandis que Creator ajoute notamment les webinaires et les cours.\n\nPour ToolTrim, le bon test consiste à construire votre parcours réel : formulaire, consentement, segmentation, séquence et suivi des résultats. Une équipe qui utilise seulement une newsletter peut ne pas avoir besoin des offres supérieures. Vérifiez le coût à la taille actuelle de votre liste et au palier suivant avant de migrer.\n\nLe forfait gratuit permet de conserver jusqu’à 500 contacts et d’envoyer 2 500 messages par mois. Il est distinct de l’essai premium de 14 jours sans carte bancaire. Les tarifs payants démarrent à 19 $US/mois pour 1 000 abonnés en paiement mensuel, hors taxes. Les contacts s’exportent en CSV ou XLSX ; les automatisations et configurations demandent une vérification séparée avant un changement d’outil.",
-    "longDescriptionEn": "GetResponse combines newsletters, forms, landing pages and marketing automation. Its value is connecting lead capture to welcome sequences and targeted campaigns without adding separate tools. Features vary substantially by plan: Starter includes one custom workflow, Marketer adds unlimited workflows and e-commerce journeys, while Creator adds webinars and courses.\n\nToolTrim recommends testing your actual journey: form, consent, segmentation, sequence and reporting. A team sending only newsletters may not need a higher tier. Check the price at your current list size and the next bracket before migrating.\n\nFree supports up to 500 contacts and 2,500 messages per month. It is separate from the 14-day premium trial without a credit card. Paid plans start at US$19/month for 1,000 subscribers with monthly billing, excluding taxes. Contacts can be exported as CSV or XLSX; check workflows and configuration separately before switching.",
+    "longDescription": "GetResponse réunit newsletters, formulaires, pages de destination et automatisation marketing. L’intérêt est de relier l’acquisition d’un contact à une séquence de bienvenue, puis à des campagnes ciblées sans multiplier les outils. Les fonctions disponibles dépendent toutefois fortement du forfait : Starter inclut un workflow personnalisé, Marketer débloque les automatisations illimitées et les scénarios e-commerce, tandis que Creator ajoute notamment les webinaires et les cours.\n\nPour ToolTrim, le bon test consiste à construire votre parcours réel : formulaire, consentement, segmentation, séquence et suivi des résultats. Une équipe qui utilise seulement une newsletter peut ne pas avoir besoin des offres supérieures. Vérifiez le coût à la taille actuelle de votre liste et au palier suivant avant de migrer.\n\nLe forfait gratuit permet de conserver jusqu’à 500 contacts et d’envoyer 2 500 messages par mois. Le compte gratuit comprend 14 jours d’accès premium sans carte bancaire ; les fonctions premium sont désactivées ensuite sans souscription. Les tarifs payants démarrent à 19 $US/mois pour 1 000 abonnés en paiement mensuel, hors taxes. Les contacts s’exportent en CSV ou XLSX ; les automatisations et configurations demandent une vérification séparée avant un changement d’outil.",
+    "longDescriptionEn": "GetResponse combines newsletters, forms, landing pages and marketing automation. Its value is connecting lead capture to welcome sequences and targeted campaigns without adding separate tools. Features vary substantially by plan: Starter includes one custom workflow, Marketer adds unlimited workflows and e-commerce journeys, while Creator adds webinars and courses.\n\nToolTrim recommends testing your actual journey: form, consent, segmentation, sequence and reporting. A team sending only newsletters may not need a higher tier. Check the price at your current list size and the next bracket before migrating.\n\nFree supports up to 500 contacts and 2,500 messages per month. The free account includes 14 days of premium access without a credit card; premium features are disabled afterwards unless you upgrade. Paid plans start at US$19/month for 1,000 subscribers with monthly billing, excluding taxes. Contacts can be exported as CSV or XLSX; check workflows and configuration separately before switching.",
     "pricingEn": {
-      "free": "Up to 500 contacts and 2,500 messages/month. 14-day premium trial without a credit card.",
+      "free": "Permanent free account: 500 contacts and 2,500 emails/month, with 14 days of premium access and no credit card.",
       "paid": "For 1,000 subscribers: Starter US$19/month, Marketer $59, Creator $69 billed monthly, excluding taxes. Annual billing equivalents: $15.58, $48.38 and $56.58/month. Enterprise is custom-priced."
     },
     "pricing_v5": {
@@ -88856,7 +88940,17 @@
         "You only need occasional broadcasts without automation.",
         "You expect a full sales CRM at the entry price."
       ],
-      "threshold": "Test a complete journey and price the required plan for your contact count. Free and the premium trial are different offers."
+      "threshold": "Test a complete journey and price the required plan for your contact count. Free and the premium trial are different offers.",
+      "billingTraps": [
+        {
+          "title": "Will 800 subscribers fit the 1,000-contact plan?",
+          "text": "Not necessarily. If 300 also belong to a second list, GetResponse counts 1,100 contacts. Billing also reflects the peak active subscriber count and contacts added during the billing month. Deleting contacts after an import does not automatically bring your bill back down. Use segments rather than duplicated lists where appropriate."
+        },
+        {
+          "title": "What happens after 14 days?",
+          "text": "The free account remains limited to 500 contacts and 2,500 emails per month. After 14 days of premium access, active workflows stop and newsletter scheduling is unavailable. Starter supports one custom workflow; consider Marketer for multiple automations."
+        }
+      ]
     },
     "pros": [
       "Formulaires, pages de destination et emails réunis.",
@@ -117569,7 +117663,17 @@
         "Vous attendez des appels illimités partout au seul prix de l’abonnement.",
         "Votre besoin est limité à des réunions vidéo ou à un CRM sans téléphonie."
       ],
-      "threshold": "Comparez abonnement, destinations, consommation et options. Validez la qualité audio, le routage et les conditions de portabilité avant de migrer."
+      "threshold": "Comparez abonnement, destinations, consommation et options. Validez la qualité audio, le routage et les conditions de portabilité avant de migrer.",
+      "billingTraps": [
+        {
+          "title": "200 minutes d’appels, vers quels pays ?",
+          "text": "Starter inclut 200 minutes sortantes par utilisateur et par mois vers les numéros locaux aux États-Unis, au Canada, au Royaume-Uni et en Australie. Un numéro inclus par utilisateur concerne les États-Unis, le Canada ou le Royaume-Uni. Pour une équipe qui appelle principalement des mobiles en France, chiffre les destinations et numéros nécessaires avant de souscrire."
+        },
+        {
+          "title": "Enregistrement et appel automatique : attention au forfait",
+          "text": "L’enregistrement des appels est une option Starter ; Advance l’inclut et donne accès au Power Dialer. Les 14 jours annoncés correspondent à une demande de remboursement de l’abonnement sous conditions, pas à un compte gratuit. Les communications et crédits ne sont pas couverts de la même façon."
+        }
+      ]
     },
     "alternatives": [
       "aircall",
@@ -117713,7 +117817,17 @@
         "You expect unlimited worldwide calls for the subscription price alone.",
         "You only need video meetings or a CRM without telephony."
       ],
-      "threshold": "Compare seats, destinations, usage and add-ons. Validate audio quality, routing and portability terms before migrating."
+      "threshold": "Compare seats, destinations, usage and add-ons. Validate audio quality, routing and portability terms before migrating.",
+      "billingTraps": [
+        {
+          "title": "200 outbound minutes: which destinations?",
+          "text": "Starter includes 200 outbound minutes per user per month to local numbers in the US, Canada, UK and Australia. One included number per user is for the US, Canada or UK. If your team mainly calls mobile numbers in France, calculate the relevant destination rates and number costs before subscribing."
+        },
+        {
+          "title": "Recording and dialling may require a higher plan",
+          "text": "Call recording is an add-on on Starter; Advance includes it and provides Power Dialer. The advertised 14 days refer to a subscription refund request subject to terms, not a free account. Calls and credits are not covered in the same way."
+        }
+      ]
     },
     "pros": [
       "Appels, SMS, messages vocaux et notes dans une boîte partagée.",
@@ -265362,7 +265476,17 @@
       "avoidIf": [
         "Vous exigez un hébergement indépendant avec export complet garanti."
       ],
-      "threshold": "Essayez votre page principale gratuitement avant de choisir le forfait et les outils clients."
+      "threshold": "Essayez votre page principale gratuitement avant de choisir le forfait et les outils clients.",
+      "billingTraps": [
+        {
+          "title": "Un site vitrine justifie-t-il le forfait à 78 $ ?",
+          "text": "Website à 24 $/mois permet de connecter un domaine et de retirer les publicités B12. Website + Client Engagement à 78 $/mois ajoute notamment les formulaires de qualification client, les contacts, l’email marketing et les signatures. L’écart est de 54 $ par mois : si tu as déjà ces outils, vérifie si Website et tes intégrations suffisent."
+        },
+        {
+          "title": "Le domaine est-il gratuit chaque année ?",
+          "text": "Non. Le domaine offert correspond à la première année d’enregistrement via IONOS ; le renouvellement est payé au registrar. Le compte Free sur sous-domaine et l’offre promotionnelle payante à 1 $ pour sept jours sont distincts."
+        }
+      ]
     },
     "verdictEn": {
       "keepIf": [
@@ -265372,7 +265496,17 @@
       "avoidIf": [
         "You require independent hosting with guaranteed full export."
       ],
-      "threshold": "Build your main page for free before choosing a plan and client tools."
+      "threshold": "Build your main page for free before choosing a plan and client tools.",
+      "billingTraps": [
+        {
+          "title": "Do you need the $78 plan for a brochure website?",
+          "text": "Website at $24/month connects a custom domain and removes B12 ads. Website + Client Engagement at $78/month adds client intake, contacts, email marketing and e-signatures. That is a $54 monthly difference: if you already have those tools, check whether Website and your integrations are enough."
+        },
+        {
+          "title": "Is the domain free every year?",
+          "text": "No. The included domain covers first-year registration via IONOS; subsequent renewal is paid to the registrar. The Free account on a subdomain and the paid $1 introductory offer for seven days are separate."
+        }
+      ]
     },
     "useCases": [
       "Site vitrine pour consultant ou indépendant.",
