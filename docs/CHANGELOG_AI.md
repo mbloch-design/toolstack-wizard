@@ -1,3 +1,8 @@
+## 2026-12-29 · Soumettre · « 5 critères » sans bande bleue (branche `claude/project-thread-gmdt7o`, local)
+
+- Michael : « bug de couleur de fond ». La bande bleu pâle, reste d'une ancienne version et présente aussi sur tooltrim.com, est retirée : la section est posée sur la feuille blanche.
+- « 3,8 » en français. Le texte de CommuteBar parlait d'appels ; il suit maintenant la fiche (travail sur Mac avant un trajet régulier).
+
 ## 2026-12-29 · Soumettre · La page après l'envoi gratuit vend le coupe-file (branche `claude/project-thread-gmdt7o`, local)
 
 - « {outil} fait la queue. » : deux cartes, file gratuite et coupe-file, avec leurs dates calculées, puis « Passer devant · 9 $ ». Remboursement, badge, nofollow et publication non garantie sont lisibles avant de payer. FR et EN.

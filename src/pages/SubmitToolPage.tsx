@@ -508,7 +508,7 @@ const SubmitForm = () => {
             <p>{t("Chacun appuyé sur des faits sourcés. Les acheteurs font confiance à une note qu’ils peuvent vérifier.", "Each backed by sourced facts. Buyers trust a score they can check.")}</p>
             <figure className="sp-score-evidence">
               <figcaption>{t("Pourquoi Puissance obtient 3/5", "Why Performance gets 3/5")}</figcaption>
-              <blockquote>{t("« Outil spécialisé couvrant horaires, alertes, itinéraires et trois modes de transport, mais sans navigation détaillée ni plateforme mobile. »", "“A focused utility covering schedules, alerts, routes, and three travel modes, but no turn-by-turn navigation or mobile platform.”")}</blockquote>
+              <blockquote>{t("«\u00a0Outil spécialisé couvrant horaires, alertes, itinéraires et trois modes de transport, mais sans navigation détaillée ni plateforme mobile.\u00a0»", "“A focused utility covering schedules, alerts, routes, and three travel modes, but no turn-by-turn navigation or mobile platform.”")}</blockquote>
               <cite>{t("Sources : commute.bar et conditions, consultées le 7 sept. 2026", "Sources: commute.bar and terms, checked Sept. 7, 2026")}</cite>
             </figure>
           </div>
@@ -516,14 +516,14 @@ const SubmitForm = () => {
             <div className="sp-score-head">
               <ToolLogo tool={{ name: "CommuteBar", slug: "commutebar", websiteUrl: "https://commute.bar/" }} size={44} />
               <div><span>{t("Exemple publié", "Published example")}</span><strong>CommuteBar</strong></div>
-              <div className="sp-score-total"><strong>3.8</strong><span>/5 · {t("Très bon", "Great")}</span></div>
+              <div className="sp-score-total"><strong>{t("3,8", "3.8")}</strong><span>/5 · {t("Très bon", "Great")}</span></div>
             </div>
             <ul className="sp-score-criteria">
               {([["Valeur ajoutée", "Added value", 4], ["Simplicité", "Simplicity", 4], ["Utilisation", "Fit for purpose", 4], ["Puissance", "Performance", 3], ["Réversibilité", "Reversibility", 4]] as const).map(([fr, en, value]) => (
                 <li key={en}><span>{t(fr, en)}</span><i style={{ "--sp-score": value / 5 } as React.CSSProperties} aria-hidden="true" /><strong>{value}</strong></li>
               ))}
             </ul>
-            <p className="sp-score-verdict">{t("Utile et simple pour les indépendants qui veulent rester concentrés pendant leurs appels. Sa note reste mesurée, car l’outil est spécialisé et réservé au Mac.", "Useful and simple for independent professionals who want to stay focused during calls. Its score stays measured because the product is specialized and Mac-only.")}</p>
+            <p className="sp-score-verdict">{t("Utile et simple si vous travaillez sur Mac avant un trajet régulier. Sa note reste mesurée, car l’outil est spécialisé et réservé au Mac.", "Useful and simple if you work on a Mac before a regular commute. Its score stays measured because the product is specialized and Mac-only.")}</p>
             <Link className="sp-score-link" to={`${prefix}/tool/commutebar`} target="_blank" rel="noopener" aria-label={t("Voir la fiche complète de CommuteBar (nouvel onglet)", "See CommuteBar’s full review (opens in a new tab)")}>{t("Voir la fiche complète", "See the full review")}<ArrowUpRight size={15} /></Link>
           </div>
         </aside>
