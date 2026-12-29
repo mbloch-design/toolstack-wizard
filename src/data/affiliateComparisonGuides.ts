@@ -23,6 +23,14 @@ export const comparisonOffers: Record<string, { name: string; url: string; affil
     { name: 'Kit', url: kitAffiliateUrl, affiliated: true },
     { name: 'GetResponse', url: 'https://try.getresponsetoday.com/k3g20w6hpboy', affiliated: true },
   ],
+  'mailchimp-vs-getresponse': [
+    { name: 'Mailchimp', url: 'https://mailchimp.com/', affiliated: false },
+    { name: 'GetResponse', url: 'https://try.getresponsetoday.com/k3g20w6hpboy', affiliated: true },
+  ],
+  'mailchimp-vs-brevo': [
+    { name: 'Mailchimp', url: 'https://mailchimp.com/', affiliated: false },
+    { name: 'Brevo', url: 'https://get.brevo.com/k11w0iqmh2r0-m7y3c', affiliated: true },
+  ],
   ...creativeOffers,
   ...websiteOffers,
   'getresponse-vs-brevo': [
