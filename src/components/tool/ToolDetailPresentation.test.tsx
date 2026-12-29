@@ -283,3 +283,24 @@ it("keeps an accepted CAD offer amount in its native currency in the actual pric
     /CA\$|CAD/,
   );
 });
+
+it('separates the official site from the paid CTA on the actual public fiche and attributes each actual destination', async () => {
+  const {trackEvent}=await import('@/lib/analytics');
+  loaders.summaries.mockReturnValue({tools:[]});
+  loaders.categories.mockReturnValue({categories:[]});
+  const Presentation = present();
+  const link='https://tidd.ly/fixture-token'; const official='https://example.com/';
+  const {container}=render(<MemoryRouter><Presentation tool={mapToolFromJson({...raw,websiteUrl:official,affiliateLink:link,longDescriptionEn:'Actual product description.',useCases:['Public tool workflow'],useCasesEn:['Public tool workflow']})} tools={[]} categories={[]} lang="en" currency="USD" subPage="presentation" privateMode={false}/></MemoryRouter>);
+  const hero=container.querySelector<HTMLAnchorElement>('.td-hero-site-link');
+  const source=container.querySelector<HTMLAnchorElement>('.td-editorial-official-link');
+  expect(hero).toHaveAttribute('href',link); expect(hero).toHaveAttribute('rel','sponsored noopener noreferrer');
+  expect(source).toHaveAttribute('href',official); expect(source?.getAttribute('rel')).not.toContain('sponsored');
+  expect(container.querySelector('#tool-affiliate-disclosure')).toHaveTextContent(/may receive a commission/);
+  hero?.addEventListener('click',e=>e.preventDefault());source?.addEventListener('click',e=>e.preventDefault());
+  fireEvent.click(hero!);fireEvent.click(source!);
+  const events=vi.mocked(trackEvent).mock.calls.filter(c=>c[0]==='outbound_tool_click');
+  expect(events).toHaveLength(2);
+  expect(events[0][1]).toMatchObject({is_affiliate:true,destination_domain:'tidd.ly',affiliate_network:'awin',cta_location:'tool_hero'});
+  expect(events[1][1]).toMatchObject({is_affiliate:false,destination_domain:'example.com',cta_location:'tool_facts_rail'});
+  expect(JSON.stringify(events)).not.toContain('fixture-token');
+});

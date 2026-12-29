@@ -71,6 +71,19 @@ describe('CookieConsent and GA4 advanced Consent Mode', () => {
     expect(commands.filter(c => c[1] === 'select_tool')).toHaveLength(1);
   });
 
+  it('gates one affiliate event and never emits link tokens, query or personal data', async () => {
+    await mount(); loadTag();
+    const { trackToolOutboundClick } = await import('@/lib/affiliateOutbound');
+    const payload = { href:'https://tidd.ly/fixture-secret?email=private@example.com', toolSlug:'pdf-agile', lang:'en', location:'comparison_offer', label:'visit_tool', isAffiliate:true, comparisonPair:'pdf-agile-vs-adobe-acrobat' };
+    trackToolOutboundClick(payload);
+    expect(commands.filter(c=>c[0]==='event' && c[1]==='outbound_tool_click')).toHaveLength(0);
+    click('Accepter'); trackToolOutboundClick(payload);
+    const events=commands.filter(c=>c[0]==='event' && c[1]==='outbound_tool_click');
+    expect(events).toHaveLength(1);
+    expect(events[0][2]).toMatchObject({tool_slug:'pdf-agile',affiliate_network:'awin',is_affiliate:true,destination_domain:'tidd.ly',comparison_pair:'pdf-agile-vs-adobe-acrobat'});
+    expect(JSON.stringify(events)).not.toMatch(/fixture-secret|private@example.com|https:\/\//);
+  });
+
   it('keeps limited page measurement after refusal', async () => {
     await mount();
     click('Refuser');

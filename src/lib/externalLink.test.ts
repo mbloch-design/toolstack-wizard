@@ -64,3 +64,26 @@ describe("relPourLienOutil", () => {
     },
   );
 });
+
+describe('affiliate destination classification', () => {
+  it('does not mark an ordinary identical URL as affiliate, even with a canonical trailing slash', async () => {
+    const { isAffiliateDestination } = await import('./externalLink');
+    expect(isAffiliateDestination('https://example.com/', 'https://example.com', 'https://example.com/')).toBe(false);
+    expect(relPourLienOutil('https://example.com/', 'https://example.com', 'https://example.com/')).not.toContain('sponsored');
+  });
+  it.each(['https://base44.pxf.io/c/example','https://www.awin1.com/cread.php?awinaffid=example','https://tidd.ly/example','https://partners.kit.com/example','https://join.shade.inc/example'])('recognizes a paid network URL even if catalogue fields are equal: %s', async href => {
+    const { isAffiliateDestination } = await import('./externalLink');
+    expect(isAffiliateDestination(href, href, href)).toBe(true);
+    expect(relPourLienOutil(href, href, href)).toContain('sponsored');
+  });
+  it('distinguishes official source from declared affiliate; rejects invalid href and spoofed platform hosts', async () => {
+    const { isAffiliateDestination, estLienRemunere, safeUntrackedSource } = await import('./externalLink');
+    const paid='https://try.example.com/token'; const official='https://example.com/pricing';
+    expect(isAffiliateDestination(paid,paid,official)).toBe(true);
+    expect(isAffiliateDestination(official,paid,official)).toBe(false);
+    expect(isAffiliateDestination('javascript:alert(1)','javascript:alert(1)',official)).toBe(false);
+    expect(estLienRemunere('https://tidd.ly.evil.example/path')).toBe(false);
+    expect(safeUntrackedSource(paid,paid,official)).toBeUndefined();
+    expect(safeUntrackedSource(official,paid,official)).toBe(official);
+  });
+});

@@ -17,6 +17,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import { setSeoTags, setMeta, setHreflang, setNoindex, cleanupSeo, SEO_BASE } from "@/lib/seo";
 import { isToolSubpageIndexable } from "@/lib/toolSubpageSeo";
 import { trackEvent } from "@/lib/analytics";
+import { trackToolOutboundClick } from "@/lib/affiliateOutbound";
 import { FEATURED_COMPARISONS } from "@/data/comparisons";
 import { getToolDomain, getDomainFromUrl, formatPriceLabel, isOneTimePrice, resolveVerdict, resolveToolOverview } from "@/lib/toolUtils";
 import { stripLeadingEmoji } from "@/lib/text";
@@ -63,7 +64,7 @@ import ToolExplorePanel from "@/components/tool/ToolExplorePanel";
 import ToolStackOverlapNote from "@/components/tool/ToolStackOverlapNote";
 import toolAccents from "@/data/toolAccents.json";
 import TapstitchDecision from "@/components/tool/TapstitchDecision";
-import { relPourLienOutil, safeExternalUrl } from "@/lib/externalLink";
+import { affiliateDisclosureText, isAffiliateDestination, relPourLienOutil, safeExternalUrl, safeUntrackedSource } from "@/lib/externalLink";
 import { splitRatingEvidence, collectRatingSources } from "@/lib/ratingEvidence";
 import { hasEditorialSubstance } from "@/lib/editorialSubstance";
 import { toolPageHeadingSuffix, toolSeoDescription, toolSeoTitle, type ToolSeoPage } from "@/lib/toolSeo";
@@ -456,6 +457,8 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
   const safeAffiliateUrl = safeExternalUrl(tool.affiliateLink);
   const safeWebsiteUrl = safeExternalUrl(tool.websiteUrl);
   const primaryCtaUrl = safeAffiliateUrl || safeWebsiteUrl;
+  const primaryIsAffiliate = isAffiliateDestination(primaryCtaUrl, safeAffiliateUrl, safeWebsiteUrl);
+  const officialWebsiteUrl = safeUntrackedSource(safeWebsiteUrl, safeAffiliateUrl, safeWebsiteUrl);
   const isFree        = displayPrice === 0 && !tool.pricing?.paid;
   const primaryCtaLabel = tool.slug === "tapstitch" ? t("Créer mon premier produit", "Create my first product") : (lang === "en" ? tool.affiliateCtaLabelEn : tool.affiliateCtaLabelFr) || t(`Visiter ${tool.name}`, `Visit ${tool.name}`);
   // The bottom bar already names the tool next to its logo: its button only
@@ -463,15 +466,11 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
   const mobileCtaLabel = tool.slug !== "tapstitch" && !(lang === "en" ? tool.affiliateCtaLabelEn : tool.affiliateCtaLabelFr)
     ? t("Visiter le site", "Visit site")
     : primaryCtaLabel;
-  const trackOutbound = (location: string, label: string) => !privateMode && trackEvent("outbound_tool_click", {
-    tool_slug: tool.slug || tool.id,
-    tool_name: tool.name,
-    cta_location: location,
-    cta_label: label,
-    destination_domain: getDomainFromUrl(primaryCtaUrl),
-    language: lang,
-    is_affiliate: Boolean(safeAffiliateUrl && primaryCtaUrl === safeAffiliateUrl),
-  });
+  const trackOutbound = (location: string, label: string, href = primaryCtaUrl, declaredAffiliate = safeAffiliateUrl) => {
+    if (privateMode || !href) return;
+    trackToolOutboundClick({ href, toolSlug: tool.slug || tool.id, lang, location, label,
+      isAffiliate: isAffiliateDestination(href, declaredAffiliate, safeWebsiteUrl) });
+  };
   const trackAlternative = (to: string, source: string) => !privateMode && trackEvent("alternative_click", { tool_slug: tool.slug || tool.id, to_slug: to, source });
   const hasFreeplan   = hasGenuineFreeTier(tool.pricing?.free);
   // Was `!!(tool.pricing?.free && tool.pricing?.paid)` — pure truthiness,
@@ -613,15 +612,8 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                 target="_blank"
                 rel={relPourLienOutil(primaryCtaUrl, tool.affiliateLink, tool.websiteUrl)}
                 className="td-localnav-cta"
-                onClick={() => !privateMode && trackEvent("outbound_tool_click", {
-                  tool_slug: tool.slug || tool.id,
-                  tool_name: tool.name,
-                  cta_location: "tool_local_nav",
-                  cta_label: primaryCtaLabel,
-                  destination_domain: getDomainFromUrl(primaryCtaUrl),
-                  language: lang,
-                  is_affiliate: Boolean(safeAffiliateUrl && primaryCtaUrl === safeAffiliateUrl),
-                })}
+                aria-describedby={primaryIsAffiliate ? "tool-affiliate-disclosure" : undefined}
+                onClick={() => trackOutbound("tool_local_nav", "visit_tool")}
               >
                 {primaryCtaLabel}
               </a>
@@ -693,21 +685,15 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                           target="_blank"
                           rel={relPourLienOutil(primaryCtaUrl, tool.affiliateLink, tool.websiteUrl)}
                           className="td-hero-site-link"
-                          onClick={() => !privateMode && trackEvent("outbound_tool_click", {
-                            tool_slug: tool.slug || tool.id,
-                            tool_name: tool.name,
-                            cta_location: "tool_hero",
-                            cta_label: primaryCtaLabel,
-                            destination_domain: getDomainFromUrl(primaryCtaUrl),
-                            language: lang,
-                            is_affiliate: Boolean(safeAffiliateUrl && primaryCtaUrl === safeAffiliateUrl),
-                          })}
+                          aria-describedby={primaryIsAffiliate ? "tool-affiliate-disclosure" : undefined}
+                          onClick={() => trackOutbound("tool_hero", "visit_tool")}
                         >
                           {primaryCtaLabel}
                           <ExternalLink aria-hidden />
                         </a>}
                         {!privateMode && <PinToolButton slug={tool.slug || tool.id} label={tool.name} t={t} labelMode="full" flyFrom=".td-hero-logo" />}
                         </div>
+                        {!authorMode && primaryIsAffiliate && <small id="tool-affiliate-disclosure" className="td-stack-note">{affiliateDisclosureText(lang)}</small>}
                         {!privateMode && <ToolStackOverlapNote tool={tool} prefix={prefix} lang={lang} t={t} />}
                       </div>
 
@@ -860,18 +846,10 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                     )}
                   </dl>
 
-                  {!authorMode && primaryCtaUrl && (
+                  {!authorMode && officialWebsiteUrl && (
                     <section className="td-editorial-fact-group">
                       <h3>{t("Lien", "Link")}</h3>
-                      <a className="td-editorial-official-link" href={primaryCtaUrl} target="_blank" rel={relPourLienOutil(primaryCtaUrl, tool.affiliateLink, tool.websiteUrl)} onClick={() => !privateMode && trackEvent("outbound_tool_click", {
-                        tool_slug: tool.slug || tool.id,
-                        tool_name: tool.name,
-                        cta_location: "tool_facts_rail",
-                        cta_label: "official_website",
-                        destination_domain: getDomainFromUrl(primaryCtaUrl),
-                        language: lang,
-                        is_affiliate: Boolean(safeAffiliateUrl && primaryCtaUrl === safeAffiliateUrl),
-                      })}>
+                      <a className="td-editorial-official-link" href={officialWebsiteUrl} target="_blank" rel={relPourLienOutil(officialWebsiteUrl, tool.affiliateLink, tool.websiteUrl)} onClick={() => trackOutbound("tool_facts_rail", "official_website", officialWebsiteUrl)}>
                         <span>{t("Site officiel", "Official website")}</span>
                         <ExternalLink aria-hidden />
                       </a>
@@ -993,7 +971,8 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                   <ToolPricingSection
                     tool={tool} displayPrice={displayPrice}
                     lang={lang} t={t} controlledCurrency={currency} editing={editing}
-                    onOfficialClick={() => trackOutbound("tool_pricing", "official_pricing")}
+                    onOfficialClick={(href) => trackOutbound("tool_pricing", "official_pricing", href)}
+                    onAffiliateClick={(href) => trackOutbound("tool_pricing_offer", "affiliate_offer", href, href)}
                   />
                   {editing?.block(["pricing", "pricingEn", "defaultMonthlyPrice", "pricing_v5", "pricing_v5En"], t("Sources, textes et paramètres tarifaires", "Pricing sources, descriptions and settings"), { advanced: true, omit: ["plans"] })}
                   {pricingDetail && <ToolPricingExtras detail={pricingDetail} toolName={tool.name} t={t} />}
@@ -1262,7 +1241,7 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                       )}
 
                       {!authorMode && primaryCtaUrl && <div className="td-decision-cta">
-                        <a className="td-decision-cta-main" href={primaryCtaUrl} target="_blank" rel={relPourLienOutil(primaryCtaUrl, tool.affiliateLink, tool.websiteUrl)} onClick={() => trackOutbound("tool_review", "decided_visit")}>
+                        <a className="td-decision-cta-main" aria-describedby={primaryIsAffiliate ? "tool-affiliate-disclosure" : undefined} href={primaryCtaUrl} target="_blank" rel={relPourLienOutil(primaryCtaUrl, tool.affiliateLink, tool.websiteUrl)} onClick={() => trackOutbound("tool_review", "decided_visit")}>
                           {t(`Ta décision est prise ? Visiter ${tool.name}`, `Decided? Visit ${tool.name}`)}<ExternalLink aria-hidden />
                         </a>
                         <Link className="td-decision-cta-alt" to={`${baseToolPath}/alternatives`} onClick={() => trackAlternative("alternatives_page", "tool_review")}>
@@ -1416,15 +1395,8 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
                   rel={relPourLienOutil(primaryCtaUrl, tool.affiliateLink, tool.websiteUrl)}
                   className="td-mobile-actionbar-cta"
                   aria-label={primaryCtaLabel}
-                  onClick={() => !privateMode && trackEvent("outbound_tool_click", {
-                    tool_slug: tool.slug || tool.id,
-                    tool_name: tool.name,
-                    cta_location: "tool_mobile_bar",
-                    cta_label: mobileCtaLabel,
-                    destination_domain: getDomainFromUrl(primaryCtaUrl),
-                    language: lang,
-                    is_affiliate: Boolean(safeAffiliateUrl && primaryCtaUrl === safeAffiliateUrl),
-                  })}
+                  aria-describedby={primaryIsAffiliate ? "tool-affiliate-disclosure" : undefined}
+                  onClick={() => trackOutbound("tool_mobile_bar", "visit_tool")}
                 >
                   <span>{mobileCtaLabel}</span>
                   <ExternalLink aria-hidden />
@@ -1434,9 +1406,10 @@ function ToolDetailPresentationContent({ tool, tools, categories, lang, currency
 
             {!authorMode && <div className="td-sidebar-mobile td-reading-actions">
               <h2 className="td-title">{t("Ta prochaine étape.", "Your next step.")}</h2>
-              {primaryCtaUrl && <a className="td-next-primary" href={primaryCtaUrl} target="_blank" rel={relPourLienOutil(primaryCtaUrl, tool.affiliateLink, tool.websiteUrl)} onClick={() => trackOutbound("tool_next_step", primaryCtaLabel)}>
+              {primaryCtaUrl && <a className="td-next-primary" href={primaryCtaUrl} target="_blank" rel={relPourLienOutil(primaryCtaUrl, tool.affiliateLink, tool.websiteUrl)} onClick={() => trackOutbound("tool_next_step", "visit_tool")}>
                 {primaryCtaLabel}<ExternalLink aria-hidden />
               </a>}
+              {primaryIsAffiliate && <small className="td-stack-note">{affiliateDisclosureText(lang)}</small>}
               {clusterTools[0] && <Link className="td-next-alt" to={`${prefix}/tool/${clusterTools[0].slug || clusterTools[0].id}`} onClick={() => trackAlternative(clusterTools[0].slug || clusterTools[0].id, "tool_next_step")}>
                 <ToolLogo tool={clusterTools[0]} size={28} />
                 <span>{t("Alternative la plus proche :", "Closest alternative:")} <strong>{clusterTools[0].name}</strong></span>
