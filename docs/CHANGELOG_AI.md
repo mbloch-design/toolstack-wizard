@@ -8,7 +8,7 @@
 - Migration renumérotée `20261229170000` à la réunion : `20261229150000` était déjà pris par la lecture de Ma stack par un assistant.
 - Données structurées des comparatifs : l'auteur est ToolTrim, sans nom de personne (Michael : « Non, rester anonyme »).
 - Aucun e-mail réel envoyé, aucune migration appliquée, aucun compte créé.
-- Vérifié : `typecheck`, `npx vitest run` (1 268), `test:api`, `test:ma-stack` (236), `test:accounts:db`, `test:alerts:db`, `lint:ds`, e2e Ma stack et barre latérale (16), e2e comptes (52 sur 53 : « late A response… » échoue aussi sans ces changements, sur `7bb25219`). Non lancé : `test:ds`.
+- Vérifié : `typecheck`, `npx vitest run` (1 268), `test:api`, `test:ma-stack` (236), `test:accounts:db`, `test:alerts:db`, `lint:ds`, e2e Ma stack et barre latérale (16), e2e comptes (53 : « late A response… » échouait déjà sur `7bb25219`, car il cliquait un écran d'accueil qui disparaît aussitôt après la déconnexion ; test corrigé, aucun défaut du site). Non lancé : `test:ds`.
 
 ## 2026-12-29 · Agents · « Connecter mon assistant » (branche `claude/copier-ma-stack`)
 
