@@ -9,9 +9,13 @@ Ce guide s'adresse à l'assistant qui le lit. ToolTrim est un catalogue d'outils
 
 ## Avant de commencer
 
-1. Si un serveur nommé `tooltrim` est déjà branché à cette adresse, ne l'ajoute pas une deuxième fois. Passe à la vérification.
-2. Dis à la personne ce que tu vas ajouter, et attends son accord avant de lancer une commande ou de changer un réglage.
-3. Ajoute seulement ce serveur. Ne touche à aucun autre réglage.
+1. Si tu as déjà l'outil `search_tools` de ToolTrim, appelle-le (voir « Vérifier »). S'il répond, dis que ToolTrim est branché et arrête-toi là.
+2. Si un serveur nommé `tooltrim` existe déjà à cette adresse, ne l'ajoute pas une deuxième fois. Passe à la vérification.
+3. Suis seulement la partie de l'application où tu tournes. Si tu ne sais pas laquelle, demande-le.
+4. Dis à la personne ce que tu vas ajouter, et attends son accord avant de lancer une commande ou de changer un réglage.
+5. Ajoute seulement ce serveur. Si tu dois modifier un fichier de réglages, ajoute ta ligne et garde tout le reste.
+
+ToolTrim a essayé la connexion avec Claude Code. Les étapes pour Codex, Claude et ChatGPT viennent de leur documentation, lue en décembre 2026 : si un écran a changé, suis leur documentation et dis-le.
 
 ## Claude Code
 
@@ -54,6 +58,8 @@ S'il accepte les serveurs MCP distants, ajoute un serveur HTTP nommé `tooltrim`
 ## Vérifier
 
 Une fois le serveur visible, appelle `search_tools` avec `query` = « facturation », `connects_to` = « claude » et `lang` = « fr ». Tu dois recevoir des outils avec un lien vers tooltrim.com. Sinon, donne l'erreur exacte à la personne, sans inventer de résultat.
+
+Un réglage enregistré n'est pas une connexion : dis que ToolTrim est branché seulement après cette réponse. Termine en une phrase : soit « ToolTrim est branché », avec une question à essayer, soit la seule étape qui reste à faire.
 
 ## Retirer
 

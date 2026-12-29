@@ -1,3 +1,10 @@
+## 2026-12-29 · Agents · « Connecter mon assistant » (branche `claude/copier-ma-stack`)
+
+- Demande de Michael, d'après la fenêtre de Toolfolio, dans le style ToolTrim : trois étapes, un bouton qui copie la ligne, le guide. Bouton secondaire sur l'accueil, principal en haut d'Outils pour l'IA, et dans la page Ma stack. La fenêtre se charge au premier clic. Mesure : `assistant_connect_open`, `assistant_connect_copy`.
+- Guide lu par l'assistant : s'arrêter si ToolTrim répond déjà, ne suivre que sa partie, garder les autres réglages, ne dire « branché » qu'après un vrai appel.
+- « Inclure Ma stack », en lecture seule, construit et fermé : `docs/ASSISTANT_STACK.md`. Rien d'appliqué dans le Supabase en ligne.
+- Vérifié en local : tests API, base éphémère, page d'accord. Restent la construction complète, Storybook, le navigateur et un essai avec un vrai serveur OAuth.
+
 ## 2026-12-29 · Coquille · « Ma stack » seulement en haut à droite (branche `claude/copier-ma-stack`)
 
 - Décision de Michael : pas de « Ma stack » dans la barre latérale gauche. Le lien y était, en plus du bouton en haut à droite ; il est retiré. Au téléphone, l'onglet du bas reste.

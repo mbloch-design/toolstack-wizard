@@ -9,9 +9,13 @@ This guide is written for the assistant reading it. ToolTrim is a catalogue of t
 
 ## Before you start
 
-1. If a server named `tooltrim` is already connected to this address, do not add it again. Go to the check.
-2. Tell the person what you are about to add, and wait for their agreement before you run a command or change a setting.
-3. Add this server only. Leave every other setting alone.
+1. If you already have ToolTrim's `search_tools` tool, call it (see the check below). If it answers, say ToolTrim is connected and stop there.
+2. If a server named `tooltrim` already exists at this address, do not add it again. Go to the check.
+3. Follow only the part for the application you are running in. If you do not know which one, ask.
+4. Tell the person what you are about to add, and wait for their agreement before you run a command or change a setting.
+5. Add this server only. If you have to edit a settings file, add your entry and keep everything else.
+
+ToolTrim has tried the connection with Claude Code. The steps for Codex, Claude and ChatGPT come from their documentation, read in December 2026: if a screen has changed, follow their documentation and say so.
 
 ## Claude Code
 
@@ -54,6 +58,8 @@ If it accepts remote MCP servers, add an HTTP server named `tooltrim` at the add
 ## Check
 
 Once the server is visible, call `search_tools` with `query` = "invoicing", `connects_to` = "claude" and `lang` = "en". You should get tools with a link to tooltrim.com. If not, give the person the exact error and do not invent a result.
+
+A saved setting is not a connection: say ToolTrim is connected only after this answer. End with one sentence: either “ToolTrim is connected”, with a question to try, or the single step that is left.
 
 ## Remove
 
