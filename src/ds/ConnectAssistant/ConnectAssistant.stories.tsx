@@ -35,9 +35,10 @@ export const AvecMaStack: Story = {
     await userEvent.click(canvas.getByRole("button", { name: lang === "en" ? "Connect the catalogue only" : "Brancher seulement le catalogue" }));
     await expect(canvas.getByText(lang === "en" ? "Ask your question" : /Pose ta question/)).toBeVisible();
     await userEvent.click(canvas.getByRole("button", { name: lang === "en" ? "Connect with My stack" : "Brancher avec Ma stack" }));
-    // The main button leans towards the pointer: leave it, so that the layout is measured at rest.
-    await userEvent.unhover(copy);
-    await waitFor(() => expect(["none", "0px"]).toContain(getComputedStyle(copy).translate));
+    // The main button is a new one once the choice changed, and leans towards the pointer: leave it, measure at rest.
+    const back = canvas.getByRole("button", { name: lang === "en" ? "Copy for my assistant" : "Copier pour mon assistant" });
+    await userEvent.unhover(back);
+    await waitFor(() => expect(["none", "0px"]).toContain(getComputedStyle(back).translate));
   },
 };
 
