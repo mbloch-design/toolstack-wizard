@@ -17581,15 +17581,15 @@ Sources:
     "website": "https://github.com/features/copilot",
     "category": "ai-general",
     "pricing": {
-      "free": "Gratuit : 5 messages/jour (allotment crédit gratuit), suggestions inline gratuites (pas crédit).",
-      "paid": "Free: 0 $ (5 crédits/jour) ; Pro: 10 $/mois (15 $ crédit inclus) ; Pro+: 39 $/mois (70 $ crédit inclus) ; Max: 100 $/mois (200 $ crédit inclus) ; Business: 19 $/seat/mois"
+      "free": "Plan gratuit : 2 000 complétions par mois, avec un usage limité du chat et de l'agent.",
+      "paid": "Pro : 10 $/mois (15 $ de crédits) ; Pro+ : 39 $/mois (70 $ de crédits) ; Max : 100 $/mois (200 $ de crédits) ; Business : 19 $/mois par personne."
     },
     "description_fr": "Assistant IA pour développeurs GitHub : auto-complétion inline, chat code, review, agent mode, et CLI. Juin 2026 : passage à facturation usage-based (crédits) ; suggestions inline gratuites sur tous les plans.",
     "description_en": "AI development assistant for GitHub: inline autocomplete, code chat, review, agent mode, and CLI. June 2026: moved to usage-based billing (credits); inline suggestions free on all plans.",
     "price_verified_on": "2026-07-24",
     "verdict_fr": {
       "keep_if": "Tu codes avec GitHub workflow",
-      "avoid_if": "Tu préfères Cursor ou autres éditeurs",
+      "avoid_if": "Tu veux un éditeur construit autour d'un agent, comme Grok Build (ex-Cursor)",
       "strengths": [
         "Autocomplétion inline totalement gratuite",
         "Intégration GitHub seamless (PRs, issues)",
@@ -17603,7 +17603,7 @@ Sources:
     },
     "verdict_en": {
       "keep_if": "You work with GitHub workflow",
-      "avoid_if": "You prefer Cursor or other editors",
+      "avoid_if": "You want an editor built around an agent, like Grok Build (ex-Cursor)",
       "strengths": [
         "Inline autocomplete is completely free",
         "Seamless GitHub integration (PRs, issues)",
@@ -18947,12 +18947,12 @@ Sources:
     "website": "https://grok.com",
     "category": "ai-general",
     "pricing": {
-      "free": "Plan gratuit : Utilisable gratuitement sur le web, iOS et Android avec des limites d'usage réduites ; les plafonds exacts de requêtes ne sont pas publiés sur la page tarifs officielle.",
-      "paid": "Dès 25 $/mois en paiement annuel, plan SuperGrok."
+      "free": "Plan gratuit : chat, images et Grok Build avec un usage limité ; les plafonds exacts ne sont pas publiés.",
+      "paid": "Dès 8 $/mois, plan Plus."
     },
     "description_fr": "Grok est l'assistant IA d'xAI avec recherche web et X en temps réel, raisonnement multi-agents et génération d'images et de vidéos intégrée.",
     "description_en": "Grok is xAI's AI assistant with real-time web and X search, multi-agent reasoning, and built-in image and video generation.",
-    "price_verified_on": "2026-10-07",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "3.6/5",
       "label": "Très bon",
@@ -18964,7 +18964,7 @@ Sources:
       ],
       "weaknesses": [
         "Les limites d'usage du palier gratuit ne sont pas publiées, ce qui rend difficile de savoir à l'avance quand une mise à niveau devient nécessaire",
-        "Les paliers supérieurs (Plus à 100 $/mois, Heavy à 300 $/mois) coûtent bien plus cher qu'un abonnement IA grand public classique"
+        "La vidéo, Grok Bot et les agents en ligne demandent Premium à 30 $/mois ; Plus ne les comprend pas"
       ]
     },
     "verdict_en": {
@@ -18978,7 +18978,7 @@ Sources:
       ],
       "weaknesses": [
         "The free tier's usage limits aren't published, making it hard to know in advance when an upgrade becomes necessary",
-        "The top tiers (Plus at $100/month, Heavy at $300/month) cost far more than a typical AI chatbot subscription"
+        "Video, Grok Bot and cloud agents need Premium at $30/month; Plus does not include them"
       ]
     }
   },
@@ -46178,8 +46178,8 @@ Sources:
       "free": "Gratuit avec 25 crédits/mois et accès Cascade",
       "paid": "Pro 15$/mois · Teams 30$/utilisateur/mois · Enterprise 60$/utilisateur"
     },
-    "description_fr": "Éditeur de code IA agentique — l'alternative à Cursor avec Cascade AI.",
-    "description_en": "Agentic AI code editor — the Cursor alternative with Cascade AI.",
+    "description_fr": "Éditeur de code IA agentique — l'alternative à Grok Build (ex-Cursor) avec Cascade AI.",
+    "description_en": "Agentic AI code editor — the Grok Build (ex-Cursor) alternative with Cascade AI.",
     "price_verified_on": "2026-05-08",
     "verdict_fr": {
       "keep_if": "Tu programmes quotidiennement",

@@ -64,7 +64,7 @@ for (const lang of ["fr", "en"]) for (const width of [390, 1440]) {
     fs.mkdirSync("/private/tmp/tooltrim-stack-budget", { recursive: true });
     await map.screenshot({ path: `/private/tmp/tooltrim-stack-budget/${lang}-${width}.png` });
     // An unpriced tool is hatched and opens its sheet to enter the price.
-    const unknown = map.locator("[data-tool-id]", { has: page.locator("[data-amount]", { hasText: /^(Prix \?|Price\?)$/ }) }).first();
+    const unknown = map.locator("[data-tool-id]", { has: page.locator("[data-amount]", { hasText: /^(Prix à préciser|Price to confirm)$/ }) }).first();
     await expect(unknown).toBeVisible();
     await unknown.click();
     await expect(page.locator("[data-drawer]")).toBeVisible();
