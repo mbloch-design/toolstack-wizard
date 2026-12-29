@@ -404,6 +404,7 @@
     {"source": "/en/account/assistant", "destination": "/client-only.html"},
     {"source": "/api/reviews", "destination": "/api/account-profile?resource=reviews"},
     {"source": "/api/stack-alerts", "destination": "/api/account-profile?resource=stack-alerts"},
+    {"source": "/api/assistants", "destination": "/api/account-profile?resource=assistants"},
     {"source": "/:lang(fr|en)/:page(search|back-office)", "destination": "/client-only.html"},
     {"source": "/submit", "destination": "/client-only.html"},
     {"source": "/:lang(fr|en)/comparatif/:slugPair", "destination": "/client-only.html"},

@@ -103,6 +103,7 @@ function ReviewItem({ review, lang, own, actions }: { review: ItemReview; lang: 
         <header className={styles.reviewHead}>
           <p className={styles.author}>{own ? t("Ton avis", "Your review") : name}</p>
           <p className={styles.meta}><Stars value={review.rating} /><span className={styles.visuallyHidden}>{t(`${review.rating} sur 5`, `${review.rating} out of 5`)}</span><time dateTime={review.updatedAt}>{date}</time></p>
+          {review.writtenBy === "assistant" && <p className={styles.note}>{t("Écrit par un assistant", "Written by an assistant")}</p>}
         </header>
         <p className={styles.body} lang={review.lang}>{review.body}</p>
         {own && review.hidden && <p className={styles.note}>{t("Masqué par la modération : toi seul le vois.", "Hidden by moderation: only you can see it.")}</p>}
@@ -154,6 +155,9 @@ export default function Reviews({ lang, itemName, state, signedIn, mine = null, 
           </p>
           <Stars value={average ?? 0} size="m" />
           <p className={styles.count}>{state.status === "loading" ? t("Chargement des avis…", "Loading reviews…") : count === 0 ? t("Aucun avis pour l'instant", "No reviews yet") : lang === "en" ? `${number(count)} review${count > 1 ? "s" : ""}` : `${number(count)} avis`}</p>
+          {!!data?.assistants.count && <p className={styles.note}>{lang === "en"
+            ? `Not counted: ${number(data.assistants.count)} review${data.assistants.count > 1 ? "s" : ""} written by an assistant, ${number(data.assistants.average ?? 0, 1)} out of 5`
+            : typo(`Non compté${data.assistants.count > 1 ? "s" : ""} : ${number(data.assistants.count)} avis écrit${data.assistants.count > 1 ? "s" : ""} par un assistant, ${number(data.assistants.average ?? 0, 1)} sur 5`)}</p>}
           <ul className={styles.bars} aria-label={t("Répartition des notes", "Rating breakdown")}>
             {[5, 4, 3, 2, 1].map((star) => {
               const value = data?.distribution[star as 1 | 2 | 3 | 4 | 5] ?? 0;

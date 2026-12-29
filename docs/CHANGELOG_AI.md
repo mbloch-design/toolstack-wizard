@@ -1,3 +1,12 @@
+## 2026-12-29 · Agents · Guides de connexion complétés (branche `claude/guide-assistant`)
+
+- Après lecture du texte de Toolfolio : l'assistant fait lui-même ce qu'il peut après l'accord, vérifie avec `claude mcp get`, active ToolTrim dans la conversation Claude, et sait quoi faire selon l'erreur. FR et EN, catalogue et Ma stack.
+
+## 2026-12-29 · Accueil · « Connecter mon assistant » devient un vrai bouton (branche `claude/accueil-assistant`)
+
+- Deuxième bouton clair à côté de « Construire ma stack », avec les logos de Claude et ChatGPT en une seule couleur. « Explorer les outils » est retiré à la demande de Michael : les outils restent dans le menu et plus bas sur la page. Sous 1 400 px, les deux boutons passent l'un sous l'autre, à la même largeur.
+- Logos limités aux assistants couverts par le guide : `src/data/assistantGlyphs.ts`.
+
 ## 2026-12-29 · Ma stack · Une raison de revenir : échéances, puis alerte par e-mail (branche `claude/project-thread-pb6o88`, local)
 
 - Demande de Michael : des visiteurs qui reviennent et des comptes créés, pour les freelances. Le référencement est confié à Codex.
@@ -9,6 +18,12 @@
 - Données structurées des comparatifs : l'auteur est ToolTrim, sans nom de personne (Michael : « Non, rester anonyme »).
 - Aucun e-mail réel envoyé, aucune migration appliquée, aucun compte créé.
 - Vérifié : `typecheck`, `npx vitest run` (1 268), `test:api`, `test:ma-stack` (236), `test:accounts:db`, `test:alerts:db`, `lint:ds`, e2e Ma stack et barre latérale (16), e2e comptes (53 : « late A response… » échouait déjà sur `7bb25219`, car il cliquait un écran d'accueil qui disparaît aussitôt après la déconnexion ; test corrigé, aucun défaut du site). Non lancé : `test:ds`.
+
+## 2026-12-29 · Agents · Un assistant peut publier des avis (branche `claude/avis-assistant`, fermé par défaut)
+
+- Choix de Michael : l'avis part sans relecture, avec la mention « Écrit par un assistant ». Droit à part de la lecture de Ma stack, décoché au départ, retirable dans les paramètres du compte.
+- Un avis par fiche et par personne, 3 par jour, 20 par mois, ajout seulement. Comptés à part de la note des membres. Détails et limites : `docs/ASSISTANT_STACK.md`.
+- Vérifié en local : base éphémère, tests API et page d'accord. Rien d'appliqué dans le Supabase en ligne ; restent Storybook, le navigateur et un vrai serveur OAuth.
 
 ## 2026-12-29 · Agents · « Connecter mon assistant » (branche `claude/copier-ma-stack`)
 

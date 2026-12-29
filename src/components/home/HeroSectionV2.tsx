@@ -4,6 +4,7 @@ import { ArrowRight } from "@/lib/icons";
 import { useLang } from "@/hooks/useLang";
 import { useStackPins } from "@/hooks/useStackPins";
 import { HERO_GLYPHS } from "@/data/heroGlyphs";
+import { ASSISTANT_GLYPHS } from "@/data/assistantGlyphs";
 import { useToolSummaries } from "@/hooks/useSupabaseData";
 import ToolLogo from "@/components/ToolLogo";
 import { useStackAccount } from "@/hooks/useStackAccount";
@@ -87,12 +88,11 @@ const HeroSectionV2 = () => {
                 {cartCount > 0 && <span className="hv2-cta-count" aria-hidden="true">{cartCount}</span>}
                 <ArrowRight className="hv2-cta-arrow" aria-hidden />
               </Link>
-              <Link to={`${prefix}/tools`} className="hv2-cta-secondary">
-                <span>{t("Explorer les outils", "Explore tools")}</span>
-                <ArrowRight className="hv2-cta-arrow" aria-hidden />
-              </Link>
               <ConnectAssistantButton place="home" render={(label, open) => (
-                <button type="button" className="hv2-cta-secondary" aria-haspopup="dialog" onClick={open}><span>{label}</span></button>
+                <button type="button" className="hv2-cta-assistant" aria-haspopup="dialog" onClick={open}>
+                  <span>{label}</span>
+                  <span className="hv2-assistant-marks" aria-hidden="true">{ASSISTANT_GLYPHS.map(({ name, path }) => <svg key={name} viewBox="0 0 24 24"><path d={path} /></svg>)}</span>
+                </button>
               )} />
             </div>
           </div>

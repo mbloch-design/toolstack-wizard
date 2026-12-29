@@ -634,7 +634,11 @@ export type Database = {
         Args: { p_owner: string; p_session: string; p_display_name: string | null }
         Returns: Json
       }
-      // Manually maintained from 20261229150000_assistant_stack_read.sql.
+      // Manually maintained from 20261229150000_assistant_stack_read.sql and 20261229160000_assistant_reviews.sql.
+      list_assistant_rights: { Args: { p_owner: string; p_session: string }; Returns: Json }
+      set_assistant_rights: { Args: { p_owner: string; p_session: string; p_client: string; p_read_stack: boolean; p_write_reviews: boolean }; Returns: undefined }
+      read_assistant_rights: { Args: { p_owner: string; p_session: string; p_client: string }; Returns: Json }
+      add_assistant_review: { Args: { p_owner: string; p_session: string; p_client: string; p_kind: string; p_slug: string; p_rating: number; p_body: string; p_lang: string }; Returns: undefined }
       read_stack_for_assistant: {
         Args: { p_owner: string; p_session: string; p_client: string }
         Returns: Json
