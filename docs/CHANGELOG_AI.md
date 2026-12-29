@@ -1,3 +1,8 @@
+## 2026-12-29 · Accueil · Titre et textes d'entrée au « tu » (branche `claude/project-thread-pb6o88`, local)
+
+- Décision de Michael : « Oui, tout au tu » pour l'accueil. Titre, sous-titre et textes des visiteurs de retour ou connectés. L'anglais et les boutons ne changent pas.
+- Le titre et la description Google (`HomePageV2`, `vite.config.ts`) restent au « vous » : le référencement est chez Codex. Les phrases qui décrivent les outils viennent du catalogue et ne changent pas.
+
 ## 2026-12-29 · Ma stack et comptes · Passage au « tu » (branche `claude/project-thread-pb6o88`, local)
 
 - La charte (`docs/tooltrim-strategy/08-editorial-guidelines.md`) demande « tu ». Ma stack, échéances, e-mail d'alerte et sa page d'arrêt, écrans de compte, accord donné à un assistant et titre des pistes tirées de Ma stack la suivent. L'anglais ne change pas.
