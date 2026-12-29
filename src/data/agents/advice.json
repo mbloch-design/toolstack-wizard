@@ -161,6 +161,38 @@
       "icon": "unpaid"
     }
   },
+  "beehiiv-mcp": {
+    "examples": [
+      {
+        "fr": "Quels numéros ont le mieux marché ?",
+        "en": "Which issues did best?"
+      }
+    ],
+    "for": {
+      "fr": "Tu publies ta newsletter, ou celle d'un client, sur beehiiv.",
+      "en": "You publish your newsletter, or a client's, on beehiiv."
+    },
+    "verdict": {
+      "fr": "L'offre gratuite suffit pour interroger tes chiffres, alors essaie. Pour écrire depuis l'assistant, compte une offre payante. Garde l'envoi dans beehiiv au début.",
+      "en": "The free plan is enough to question your figures, so try it. To write from the assistant, count on a paid plan. Keep sending inside beehiiv at first."
+    },
+    "situation": {
+      "title": {
+        "fr": "Comprendre ce qui plaît",
+        "en": "Understand what readers like"
+      },
+      "ask": {
+        "fr": "Analyse mes dix derniers numéros. Quels sujets et quels objets ont le mieux marché ?",
+        "en": "Analyse my last ten issues. Which topics and subject lines did best?"
+      },
+      "gain": {
+        "fr": "Les sujets à garder, chiffres à l'appui.",
+        "en": "The topics to keep, with figures."
+      },
+      "source": "https://www.beehiiv.com/features/mcp",
+      "icon": "data"
+    }
+  },
   "brevo-mcp": {
     "examples": [
       {
@@ -387,6 +419,38 @@
       },
       "source": "https://developers.deepl.com/docs/mcp",
       "icon": "doc"
+    }
+  },
+  "elevenlabs-mcp": {
+    "examples": [
+      {
+        "fr": "Lis ce texte avec une voix posée.",
+        "en": "Read this text in a calm voice."
+      }
+    ],
+    "for": {
+      "fr": "Tu produis des voix off, des podcasts ou des vidéos pour des clients.",
+      "en": "You produce voiceovers, podcasts or videos for clients."
+    },
+    "verdict": {
+      "fr": "Tu fais déjà tes voix off avec ElevenLabs ? Branche-le pour enchaîner les prises sans changer d'onglet. Fixe le texte avant de lancer, car chaque essai coûte des crédits.",
+      "en": "Do you already make voiceovers with ElevenLabs? Plug it in to run takes without switching tabs. Settle the text before you start, because every try costs credits."
+    },
+    "situation": {
+      "title": {
+        "fr": "La voix off d'une vidéo",
+        "en": "A video voiceover"
+      },
+      "ask": {
+        "fr": "Écris une voix off courte pour cette vidéo, puis lis-la avec une voix chaleureuse.",
+        "en": "Write a short voiceover for this video, then read it in a warm voice."
+      },
+      "gain": {
+        "fr": "Une voix à poser sur le montage.",
+        "en": "A voice ready to lay over the edit."
+      },
+      "source": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server",
+      "icon": "design"
     }
   },
   "figma-mcp-desktop": {
@@ -616,6 +680,70 @@
       "icon": "email"
     }
   },
+  "granola-mcp": {
+    "examples": [
+      {
+        "fr": "Qu'a-t-on décidé sur les prix ?",
+        "en": "What did we decide about pricing?"
+      }
+    ],
+    "for": {
+      "fr": "Tu prends déjà tes notes de réunion avec Granola.",
+      "en": "You already take your meeting notes with Granola."
+    },
+    "verdict": {
+      "fr": "Si tes réunions sont déjà dans Granola, branche-le : une question remplace dix notes à ouvrir. Commence avec l'offre gratuite. Passe à la payante si les citations exactes te manquent.",
+      "en": "If your meetings are already in Granola, plug it in: one question replaces ten notes to open. Start with the free plan. Move to a paid one if you miss exact quotes."
+    },
+    "situation": {
+      "title": {
+        "fr": "Le suivi après l'appel",
+        "en": "The follow-up after the call"
+      },
+      "ask": {
+        "fr": "À partir de l'appel d'aujourd'hui avec Studio Martin, écris l'e-mail de suivi. Je le relis avant de l'envoyer.",
+        "en": "From today's call with Studio Martin, write the follow-up email. I will review it before sending."
+      },
+      "gain": {
+        "fr": "Le suivi part pendant que c'est frais.",
+        "en": "The follow-up goes out while it is fresh."
+      },
+      "source": "https://claude.com/marketplace/plugins/granola",
+      "icon": "email"
+    }
+  },
+  "heygen-mcp": {
+    "examples": [
+      {
+        "fr": "Fais une courte vidéo sur mon offre.",
+        "en": "Make a short video about my offer."
+      }
+    ],
+    "for": {
+      "fr": "Tu fais des vidéos d'explication ou de formation, parfois en plusieurs langues.",
+      "en": "You make explainer or training videos, sometimes in several languages."
+    },
+    "verdict": {
+      "fr": "Pour des vidéos d'explication ou des traductions, HeyGen dans l'assistant t'évite bien des clics. Fais valider le script avant de lancer le rendu. Demande toujours l'accord de la personne filmée.",
+      "en": "For explainer videos or translations, HeyGen inside your assistant saves you many clicks. Get the script approved before you start rendering. Always ask for the consent of the person filmed."
+    },
+    "situation": {
+      "title": {
+        "fr": "Présenter une offre",
+        "en": "Present an offer"
+      },
+      "ask": {
+        "fr": "Écris un script court sur mon offre de refonte de site. Après mon accord, fais la vidéo.",
+        "en": "Write a short script about my website redesign offer. Once I approve, make the video."
+      },
+      "gain": {
+        "fr": "Une vidéo à mettre sur ta page.",
+        "en": "A video to put on your page."
+      },
+      "source": "https://developers.heygen.com/docs/mcp/claude",
+      "icon": "web"
+    }
+  },
   "hubspot-mcp": {
     "examples": [
       {
@@ -679,6 +807,38 @@
       },
       "source": "https://claude.com/marketplace/plugins/jotform",
       "icon": "form"
+    }
+  },
+  "kit-mcp": {
+    "examples": [
+      {
+        "fr": "Quels objets ont le mieux marché ?",
+        "en": "Which subject lines worked best?"
+      }
+    ],
+    "for": {
+      "fr": "Tu envoies ta newsletter avec Kit, sur une offre payante.",
+      "en": "You send your newsletter with Kit, on a paid plan."
+    },
+    "verdict": {
+      "fr": "Avec une offre Kit payante, branche-le d'abord pour comprendre ta liste. Les brouillons viennent ensuite. Relis chaque tri d'abonnés, car il change ta vraie liste.",
+      "en": "On a paid Kit plan, plug it in first to understand your list. Drafts come next. Review every subscriber change, because it alters your real list."
+    },
+    "situation": {
+      "title": {
+        "fr": "Trouver le bon objet",
+        "en": "Find the right subject line"
+      },
+      "ask": {
+        "fr": "Compare mes derniers envois. Quels types d'objet marchent le mieux ? Propose trois idées pour mardi.",
+        "en": "Compare my latest broadcasts. Which kinds of subject line work best? Suggest three ideas for Tuesday."
+      },
+      "gain": {
+        "fr": "Des idées tirées de tes propres chiffres.",
+        "en": "Ideas drawn from your own figures."
+      },
+      "source": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools",
+      "icon": "email"
     }
   },
   "linear-mcp": {
@@ -1324,6 +1484,38 @@
       "source": "https://docs.slack.dev/ai/slack-mcp-server/",
       "icon": "chat",
       "scene": "slack-catchup"
+    }
+  },
+  "squarespace-mcp": {
+    "examples": [
+      {
+        "fr": "Ce nom de domaine est-il libre ?",
+        "en": "Is this domain name available?"
+      }
+    ],
+    "for": {
+      "fr": "Tu vends en ligne avec Squarespace, ou tu cherches un nom de domaine.",
+      "en": "You sell online with Squarespace, or you are looking for a domain name."
+    },
+    "verdict": {
+      "fr": "Pour une boutique Squarespace, il est pratique au quotidien : commandes, contacts, produits. Pour les pages du site, reste dans l'éditeur. La recherche de domaine s'essaie sans compte.",
+      "en": "For a Squarespace store, it is handy day to day: orders, contacts, products. For the site's pages, stay in the editor. You can try the domain search without an account."
+    },
+    "situation": {
+      "title": {
+        "fr": "Nommer un nouveau projet",
+        "en": "Name a new project"
+      },
+      "ask": {
+        "fr": "Propose des noms pour un atelier de céramique et vérifie quels domaines sont libres.",
+        "en": "Suggest names for a ceramics studio and check which domains are free."
+      },
+      "gain": {
+        "fr": "Des noms que tu peux vraiment prendre.",
+        "en": "Names you can actually take."
+      },
+      "source": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant",
+      "icon": "web"
     }
   },
   "stripe-mcp": {

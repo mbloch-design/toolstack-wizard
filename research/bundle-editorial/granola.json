@@ -3,17 +3,32 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "Granola — meeting notes et pricing (site officiel)", "url": "https://www.granola.ai/pricing" }
+    {
+      "label": "Granola — meeting notes et pricing (site officiel)",
+      "url": "https://www.granola.ai/pricing"
+    }
   ],
   "facts": {
     "what": "Assistant IA pour notes réunion : capture audio du device, transcription IA, résumés structurés, action items, intégration Notion/HubSpot/Slack. Gratuit avec 30 jours historique.",
     "what_en": "AI meeting notes assistant: device audio capture, AI transcription, structured summaries, action items, and Notion/HubSpot/Slack integration. Free with 30-day history.",
     "pricing_model": "Tier gratuit avec accès core, Business (14 $/user/mois) avec historique illimité et intégrations, Enterprise (35 $/user/mois).",
-    "free_tier": { "exists": true, "detail": "Gratuit : notes IA pour réunions illimitées, max 30 jours d'historique." },
+    "free_tier": {
+      "exists": true,
+      "detail": "Gratuit : notes IA pour réunions illimitées, max 30 jours d'historique."
+    },
     "plans": [
-      { "name": "Free", "price": "0 $ (30 jours historique)" },
-      { "name": "Business", "price": "14 $/user/mois (historique illimité, intégrations)" },
-      { "name": "Enterprise", "price": "35 $/user/mois (SSO, API accès)" }
+      {
+        "name": "Free",
+        "price": "0 $ (30 jours historique)"
+      },
+      {
+        "name": "Business",
+        "price": "14 $/user/mois (historique illimité, intégrations)"
+      },
+      {
+        "name": "Enterprise",
+        "price": "35 $/user/mois (SSO, API accès)"
+      }
     ],
     "key_features": [
       "Capture audio device (pas serveur)",
@@ -21,7 +36,76 @@
       "Résumés structurés et action items",
       "Intégration Notion, HubSpot, Slack, Zapier",
       "Historique illimité (Business+)"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "Granola — documentation du serveur MCP",
+          "url": "https://docs.granola.ai/help-center/sharing/integrations/mcp"
+        },
+        {
+          "label": "Claude — connecteur Granola",
+          "url": "https://claude.com/marketplace/plugins/granola"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Granola MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docs_url": "https://docs.granola.ai/help-center/sharing/integrations/mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Chercher dans les réunions, les notes et les transcriptions",
+          "en": "Search meetings, notes and transcripts"
+        },
+        {
+          "kind": "write",
+          "fr": "Ranger et renommer une réunion, corriger un résumé, importer une transcription",
+          "en": "File and rename a meeting, correct a summary, import a transcript"
+        },
+        {
+          "kind": "send",
+          "fr": "Partager une note, après ta confirmation",
+          "en": "Share a note, once you confirm"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "gemini",
+          "how": "connector"
+        },
+        {
+          "assistant": "copilot",
+          "how": "connector"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "admin_controls"
+      ]
+    }
   },
   "fr": {
     "verdict": {
@@ -53,7 +137,11 @@
       "Créer base de savoir (notes historisées).",
       "Lier action items à tâches Notion."
     ],
-    "relevant_for": ["Teams Notion", "Startups budgétées", "Équipes produit/dev"]
+    "relevant_for": [
+      "Teams Notion",
+      "Startups budgétées",
+      "Équipes produit/dev"
+    ]
   },
   "en": {
     "verdict": {

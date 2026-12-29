@@ -1,0 +1,327 @@
+{
+  "slug": "beehiiv-mcp",
+  "name": "beehiiv MCP",
+  "publisher": "beehiiv",
+  "official": true,
+  "host_tool": "beehiiv",
+  "category": "email-productivity",
+  "summary": {
+    "fr": "Le serveur officiel de beehiiv est ouvert à toutes les offres. La gratuite permet de lire et d'analyser. Les offres payantes ajoutent les modifications, et les plus hautes l'envoi.",
+    "en": "beehiiv's official server is open to every plan. The free one lets you read and analyse. Paid plans add changes, and the higher ones add sending."
+  },
+  "card": {
+    "fr": "Les chiffres de ta newsletter, expliqués.",
+    "en": "Your newsletter figures, explained."
+  },
+  "meta_description": {
+    "fr": "beehiiv dans Claude, Cursor ou Codex : analyser ta newsletter, préparer un numéro, trier ton audience. Ce que chaque offre permet, jusqu'à l'envoi.",
+    "en": "beehiiv in Claude, Cursor or Codex: analyse your newsletter, prepare an issue, sort your audience. What each plan allows, all the way up to sending."
+  },
+  "examples": [
+    {
+      "fr": "Quels numéros ont le mieux marché ?",
+      "en": "Which issues did best?"
+    },
+    {
+      "fr": "D'où viennent mes désabonnements ?",
+      "en": "Where do my unsubscribes come from?"
+    },
+    {
+      "fr": "Propose un calendrier pour janvier.",
+      "en": "Suggest a calendar for January."
+    }
+  ],
+  "for": {
+    "fr": "Tu publies ta newsletter, ou celle d'un client, sur beehiiv.",
+    "en": "You publish your newsletter, or a client's, on beehiiv."
+  },
+  "not_for": {
+    "fr": "Tu n'as pas encore de lecteurs : il n'y a rien à analyser.",
+    "en": "You have no readers yet: there is nothing to analyse."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Ton rôle fixe l'accès",
+        "en": "Your role sets the access"
+      },
+      "icon": "account",
+      "fr": "L'assistant voit seulement ce que ton rôle permet dans beehiiv.",
+      "en": "The assistant only sees what your role allows in beehiiv."
+    },
+    {
+      "title": {
+        "fr": "Commence en lecture",
+        "en": "Start read-only"
+      },
+      "icon": "read",
+      "fr": "L'offre gratuite ne permet aucune modification. C'est un bon terrain pour essayer.",
+      "en": "The free plan allows no changes. It is a good place to try things out."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Toutes les offres, gratuite comprise. La gratuite est en lecture seule.",
+      "en": "Every plan, free included. The free one is read-only."
+    },
+    "advanced": {
+      "fr": "Lite ajoute les modifications. Pro et Enterprise ajoutent la programmation et l'envoi.",
+      "en": "Lite adds changes. Pro and Enterprise add scheduling and sending."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Résume mes derniers numéros.",
+        "en": "Sum up my latest issues."
+      },
+      {
+        "fr": "Quels segments se désabonnent le plus ?",
+        "en": "Which segments unsubscribe the most?"
+      },
+      {
+        "fr": "Montre les résultats de mon site.",
+        "en": "Show my website's results."
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée un brouillon « Test ToolTrim », sans le programmer.",
+        "en": "Create a “ToolTrim test” draft, without scheduling it."
+      },
+      "check": {
+        "fr": "Il faut une offre payante. Le brouillon apparaît dans beehiiv, supprime-le là-bas.",
+        "en": "You need a paid plan. The draft appears in beehiiv, delete it there."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "Un nouvel outil n'apparaît pas ? Dans Claude, choisis « Refresh tools list ».",
+      "en": "A new tool does not show up? In Claude, choose “Refresh tools list”."
+    },
+    {
+      "fr": "Une modification est refusée ? Vérifie ton offre, puis ton rôle dans l'espace de travail.",
+      "en": "A change is refused? Check your plan, then your role in the workspace."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.beehiiv.com/mcp. Le guide de connexion se trouve dans Settings > MCP, sur beehiiv.",
+      "en": "Server address: https://mcp.beehiiv.com/mcp. The connection guide is under Settings > MCP, in beehiiv."
+    },
+    {
+      "fr": "Pour plusieurs espaces, ajoute un connecteur par espace, avec ?account=1, ?account=2 à la fin.",
+      "en": "For several workspaces, add one connector each, ending in ?account=1, ?account=2."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "all",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Lire les numéros, l'audience, les résultats et le site",
+      "en": "Read issues, audience, results and website"
+    },
+    {
+      "kind": "write",
+      "fr": "Préparer un numéro, un segment, un sondage ou une automatisation",
+      "en": "Prepare an issue, a segment, a poll or an automation"
+    },
+    {
+      "kind": "send",
+      "fr": "Programmer ou envoyer un numéro, avec les offres Pro et Enterprise",
+      "en": "Schedule or send an issue, on the Pro and Enterprise plans"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "comparer deux numéros",
+        "en": "compare two issues"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "préparer un brouillon",
+        "en": "prepare a draft"
+      }
+    },
+    {
+      "kind": "send",
+      "examples": {
+        "fr": "programmer le numéro du jeudi",
+        "en": "schedule Thursday's issue"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "url"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [
+    "admin_controls"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans beehiiv, ouvre Settings > MCP et choisis Claude. Suis les étapes, puis autorise ton compte.",
+        "en": "In beehiiv, open Settings > MCP and choose Claude. Follow the steps, then authorise your account."
+      }
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.beehiiv.com/mcp"
+    }
+  ],
+  "clients": [
+    "claude",
+    "claude-code",
+    "cursor",
+    "Codex",
+    "chatgpt"
+  ],
+  "docs_url": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp",
+  "sources": [
+    {
+      "label": "beehiiv — démarrer avec le MCP",
+      "url": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp"
+    },
+    {
+      "label": "beehiiv — page du MCP",
+      "url": "https://www.beehiiv.com/features/mcp"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "L'offre gratuite suffit pour interroger tes chiffres, alors essaie. Pour écrire depuis l'assistant, compte une offre payante. Garde l'envoi dans beehiiv au début.",
+      "en": "The free plan is enough to question your figures, so try it. To write from the assistant, count on a paid plan. Keep sending inside beehiiv at first.",
+      "source": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp"
+    },
+    "intro": {
+      "fr": "Ton dernier numéro a perdu des lecteurs, et tu soupçonnes la blague du troisième paragraphe. Ici, tu compares les numéros au lieu de deviner. Le connecteur, c'est le lien entre ton assistant et beehiiv. Il accuse rarement la blague.",
+      "en": "Your last issue lost readers, and you suspect the joke in the third paragraph. Here, you compare issues instead of guessing. The connector is the link between your assistant and beehiiv. It rarely blames the joke."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Comprendre ce qui plaît",
+          "en": "Understand what readers like"
+        },
+        "ask": {
+          "fr": "Analyse mes dix derniers numéros. Quels sujets et quels objets ont le mieux marché ?",
+          "en": "Analyse my last ten issues. Which topics and subject lines did best?"
+        },
+        "gain": {
+          "fr": "Les sujets à garder, chiffres à l'appui.",
+          "en": "The topics to keep, with figures."
+        },
+        "source": "https://www.beehiiv.com/features/mcp",
+        "icon": "data"
+      },
+      {
+        "title": {
+          "fr": "Le calendrier du mois",
+          "en": "The month's calendar"
+        },
+        "ask": {
+          "fr": "Propose quatre sujets pour janvier, à partir de mes numéros les plus lus.",
+          "en": "Suggest four topics for January, based on my most read issues."
+        },
+        "gain": {
+          "fr": "Quatre idées qui ont déjà leur public.",
+          "en": "Four ideas with an audience already."
+        },
+        "source": "https://www.beehiiv.com/features/mcp",
+        "icon": "calendar"
+      },
+      {
+        "title": {
+          "fr": "La newsletter d'un client",
+          "en": "A client's newsletter"
+        },
+        "ask": {
+          "fr": "Prépare le bilan du mois pour mon client : lecteurs gagnés, perdus, meilleur numéro.",
+          "en": "Prepare the monthly review for my client: readers gained, lost, best issue."
+        },
+        "gain": {
+          "fr": "Un bilan prêt à commenter.",
+          "en": "A review ready to discuss."
+        },
+        "source": "https://www.beehiiv.com/features/mcp",
+        "icon": "meeting"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Un connecteur par client",
+          "en": "One connector per client"
+        },
+        "source": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp",
+        "icon": "title",
+        "fr": "Ajoute chaque espace séparément et donne-lui un nom clair. Précise ce nom dans ta demande.",
+        "en": "Add each workspace separately and give it a clear name. Mention that name in your request."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Une automatisation ne part pas ?",
+          "en": "An automation does not start?"
+        },
+        "fr": "L'assistant peut la construire, mais pas l'activer.",
+        "en": "The assistant can build it, but not turn it on.",
+        "workaround": {
+          "fr": "Ouvre-la dans beehiiv, relis chaque étape, puis active-la.",
+          "en": "Open it in beehiiv, review each step, then activate it."
+        },
+        "source": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp",
+        "community": false,
+        "icon": "settings"
+      },
+      {
+        "title": {
+          "fr": "Un numéro parti trop tôt ?",
+          "en": "An issue sent too soon?"
+        },
+        "fr": "Avec Pro ou Enterprise, l'assistant peut programmer et envoyer.",
+        "en": "On Pro or Enterprise, the assistant can schedule and send.",
+        "workaround": {
+          "fr": "Écris « brouillon seulement » dans ta demande, et envoie depuis beehiiv.",
+          "en": "Write “draft only” in your request, and send from beehiiv."
+        },
+        "source": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp",
+        "community": false,
+        "icon": "mail"
+      }
+    ],
+    "sources": [
+      {
+        "label": "beehiiv — démarrer avec le MCP",
+        "url": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp"
+      },
+      {
+        "label": "beehiiv — page du MCP",
+        "url": "https://www.beehiiv.com/features/mcp"
+      }
+    ]
+  }
+}

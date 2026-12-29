@@ -1,0 +1,368 @@
+{
+  "slug": "proposal-builder",
+  "name": "proposal-builder",
+  "display_name": {
+    "fr": "Proposition commerciale",
+    "en": "Proposal builder"
+  },
+  "publisher": "Anthropic",
+  "official": true,
+  "host_tool": "claude",
+  "server": null,
+  "category": "crm",
+  "summary": {
+    "fr": "Transformer tes notes de rendez-vous en proposition chiffrée.",
+    "en": "Turn your meeting notes into a costed proposal."
+  },
+  "use_case": {
+    "fr": "Part d'une transcription, de photos ou de notes, chiffre d'après tes anciens projets et rend un Word et un PDF.",
+    "en": "Starts from a transcript, photos or notes, prices from your past projects and returns a Word file and a PDF."
+  },
+  "example": {
+    "fr": "Voici mes notes d'appel avec Dupont et ma grille de tarifs. Prépare la proposition.",
+    "en": "Here are my call notes with Dupont and my rate card. Prepare the proposal."
+  },
+  "meta_description": {
+    "fr": "Skill officiel d'Anthropic : transforme tes notes de rendez-vous en proposition commerciale chiffrée avec tes propres tarifs, en Word et en PDF.",
+    "en": "Official Anthropic skill: turns your meeting notes into a proposal costed with your own rates, as a Word file and a PDF, ready for you to check."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre Personnaliser > Plugins (Customize > Plugins), puis l'onglet Découvrir (Discover). Choisis « Small Business » et clique sur « Add ».",
+        "en": "In Claude, open Customize > Plugins, then the Discover tab. Choose “Small Business” and click “Add”."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin install small-business@knowledge-work-plugins"
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude : le plugin Small Business, plus tes notes et ta grille de tarifs. Un modèle à toi donne un meilleur résultat.",
+    "en": "In Claude: the Small Business plugin, plus your notes and your rate card. A template of your own gives a better result."
+  },
+  "verified_on": "2026-12-28",
+  "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder",
+  "sources": [
+    {
+      "label": "Anthropic — skill proposal-builder (plugin small-business)",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder"
+    },
+    {
+      "label": "Claude — plugin Small Business",
+      "url": "https://claude.com/marketplace/plugins/small-business"
+    },
+    {
+      "label": "Aide Claude — utiliser les plugins",
+      "url": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Tes tarifs, pas une moyenne du marché : il part de tes anciens projets et n'invente aucun prix. La partie « non inclus » t'évite bien des discussions.",
+      "en": "Your rates, not a market average: it starts from your past projects and invents no price. The “not included” part saves you many arguments.",
+      "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder"
+    },
+    "what": {
+      "fr": "Il lit tes notes, relève ce qui manque, chiffre d'après tes projets passés et rédige la proposition sur ton modèle.",
+      "en": "It reads your notes and points out what is missing. Then it prices from your past projects and writes the proposal."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à passer d'un premier rendez-vous à une proposition que ton client peut signer.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to go from a first meeting to a proposal your client can sign."
+    },
+    "tagline": {
+      "fr": "De tes notes de rendez-vous à une proposition prête à signer.",
+      "en": "From your meeting notes to a proposal ready to sign."
+    },
+    "without": {
+      "fr": "tu passes ta soirée à recopier tes notes dans une vieille proposition.",
+      "en": "you spend your evening copying notes into an old proposal."
+    },
+    "with": {
+      "fr": "tu donnes tes notes et tes tarifs, l'assistant rend la proposition et te signale les risques à part.",
+      "en": "you give your notes and rates, the assistant returns the proposal and flags the risks to you separately."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Anthropic",
+        "en": "Published by Anthropic"
+      },
+      {
+        "fr": "Rend un Word et un PDF",
+        "en": "Returns a Word file and a PDF"
+      },
+      {
+        "fr": "Plugin à ajouter dans Claude",
+        "en": "Plugin to add in Claude"
+      }
+    ],
+    "verify": {
+      "fr": "Donne quelques notes sans tarif : il doit laisser le prix à compléter, jamais en inventer un.",
+      "en": "Give a few notes without a rate: it should leave the price to fill in, never invent one."
+    },
+    "for": {
+      "fr": "Tu vends des prestations sur mesure et chaque proposition te prend une soirée.",
+      "en": "You sell custom services and each proposal costs you an evening."
+    },
+    "not_for": {
+      "fr": "Tu vends toujours la même offre au même prix : un modèle suffit.",
+      "en": "You always sell the same offer at the same price: a template is enough."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Anthropic : plugin small-business, proposal-builder",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder"
+    },
+    "contains": [
+      {
+        "fr": "Lecture de transcriptions, mémos vocaux, photos, plans et appels d'offres.",
+        "en": "Reading of transcripts, voice memos, photos, drawings and tenders."
+      },
+      {
+        "fr": "Une méthode de prix fondée sur tes projets comparables.",
+        "en": "A pricing method based on your comparable projects."
+      },
+      {
+        "fr": "Une structure type si tu n'as pas de modèle.",
+        "en": "A standard structure if you have no template."
+      },
+      {
+        "fr": "Une partie « non inclus », écrite noir sur blanc.",
+        "en": "A “not included” part, in black and white."
+      },
+      {
+        "fr": "Une liste de risques pour toi seul, hors du document client.",
+        "en": "A list of risks for your eyes only, outside the client document."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Sans ancien projet ni grille de tarifs, les prix restent à remplir par toi.",
+        "en": "With no past project or rate card, the prices are left for you to fill in."
+      },
+      {
+        "fr": "DocuSign n'accepte pas le fichier directement : il faut un modèle déjà présent dans ton compte.",
+        "en": "DocuSign does not take the file directly: a template must already exist in your account."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Rédiger après un appel",
+          "en": "Write up after a call"
+        },
+        "ask": {
+          "fr": "Voici la transcription de mon appel et ma grille de tarifs. Prépare la proposition et dis-moi ce qui manque.",
+          "en": "Here is my call transcript and my rate card. Prepare the proposal and tell me what is missing."
+        },
+        "gain": {
+          "fr": "Une proposition à relire, pas à écrire.",
+          "en": "A proposal to review, not to write."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder",
+        "icon": "meeting"
+      },
+      {
+        "title": {
+          "fr": "Répondre à un appel d'offres",
+          "en": "Answer a tender"
+        },
+        "ask": {
+          "fr": "Lis cet appel d'offres, signale les demandes inhabituelles, puis rédige ma réponse sur mon modèle.",
+          "en": "Read this tender, flag the unusual requests, then draft my answer on my template."
+        },
+        "gain": {
+          "fr": "Les exigences coûteuses repérées avant.",
+          "en": "Costly demands spotted beforehand."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder",
+        "icon": "doc"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Joins une ancienne proposition",
+          "en": "Attach a past proposal"
+        },
+        "fr": "Donne une proposition que tu as déjà envoyée. Il reprend sa mise en page et ses tournures.",
+        "en": "Give a proposal you have already sent. It reuses its layout and wording.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder",
+        "icon": "brief"
+      },
+      {
+        "title": {
+          "fr": "Lis les risques d'abord",
+          "en": "Read the risks first"
+        },
+        "fr": "Lis d'abord sa note de risques : délai fragile, périmètre flou, paiement tardif. Le client ne voit pas cette note.",
+        "en": "Read its risk note first: a fragile deadline, a vague scope, late payment. The client does not see this note.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder",
+        "icon": "approve"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Un prix sans base ?",
+          "en": "A price with no basis?"
+        },
+        "fr": "Il doit citer les projets qui ont servi au calcul. Un seul projet comparable, c'est peu.",
+        "en": "It should name the projects used for the calculation. A single comparable project is thin.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder",
+        "icon": "amount",
+        "workaround": {
+          "fr": "Demande sur quoi repose chaque ligne avant d'envoyer.",
+          "en": "Ask what each line is based on before you send."
+        }
+      },
+      {
+        "title": {
+          "fr": "Copier le fichier seul suffit ?",
+          "en": "Is copying the file enough?"
+        },
+        "fr": "Non : il s'appuie sur des fiches communes au plugin, rangées hors de son dossier. Seul, il perd ces consignes.",
+        "en": "No: it relies on sheets shared across the plugin, kept outside its folder. On its own, it loses those instructions.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder",
+        "icon": "settings",
+        "workaround": {
+          "fr": "Ajoute le plugin Small Business entier depuis les réglages de Claude.",
+          "en": "Add the whole Small Business plugin from Claude's settings."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anthropic — skill proposal-builder (plugin small-business)",
+        "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder"
+      },
+      {
+        "label": "Claude — plugin Small Business",
+        "url": "https://claude.com/marketplace/plugins/small-business"
+      },
+      {
+        "label": "Aide Claude — utiliser les plugins",
+        "url": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude"
+      }
+    ]
+  },
+  "provenance": "official",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 3,
+  "checked_on": "2026-12-28",
+  "risk": {
+    "level": "network",
+    "fr": "Il peut lancer une signature ou créer une facture d'acompte, seulement après ton accord.",
+    "en": "It can start a signature or create a deposit invoice, only after your approval."
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout ton compte, avec le plugin Small Business (Personnaliser > Plugins). Dans Claude Code : avec la commande du dépôt.",
+    "en": "In Claude: for your whole account, with the Small Business plugin (Customize > Plugins). In Claude Code: with the repository's command."
+  },
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Proposition",
+      "en": "Proposal"
+    },
+    {
+      "fr": "Vente",
+      "en": "Sales"
+    },
+    {
+      "fr": "Documents",
+      "en": "Documents"
+    }
+  ],
+  "metrics": {
+    "read_on": "2026-12-28",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/proposal-builder"
+    },
+    "repo": "anthropics/knowledge-work-plugins",
+    "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "installs": 825,
+    "first_seen": "2026-09-15",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/proposal-builder/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/proposal-builder/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/proposal-builder/security/snyk",
+        "audited_on": "2026-12-21",
+        "level": "medium",
+        "reason": {
+          "fr": "il lit des transcriptions où d'autres parlent, et peut créer une facture d'acompte ou un lien de paiement",
+          "en": "it reads transcripts where others speak, and can create a deposit invoice or a payment link"
+        }
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il lit tes notes, transcriptions, photos ou appels d'offres, et nomme ce qui manque.",
+      "en": "It reads your notes, transcripts, photos or tenders, and names what is missing."
+    },
+    {
+      "fr": "Il chiffre d'après tes projets passés et n'invente aucun tarif.",
+      "en": "It prices from your past projects and invents no rate."
+    },
+    {
+      "fr": "Il rend un Word et un PDF, avec une partie « non inclus ».",
+      "en": "It returns a Word file and a PDF, with a “not included” part."
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-28",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [
+      "envoi en signature par DocuSign et facture d'acompte, si tu les as branchés et après ton accord"
+    ],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 38705,
+    "last_update": "2026-12-17",
+    "read_on": "2026-12-28"
+  },
+  "skill_md": {
+    "path": "/skill-files/proposal-builder/SKILL.md",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/proposal-builder/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 168
+  }
+}

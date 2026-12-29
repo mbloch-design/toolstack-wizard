@@ -27346,6 +27346,63 @@
           "observedOn": "2026-10-19"
         }
       ]
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "beehiiv — démarrer avec le MCP",
+          "url": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp"
+        },
+        {
+          "label": "beehiiv — page du MCP",
+          "url": "https://www.beehiiv.com/features/mcp"
+        }
+      ],
+      "servers": [
+        {
+          "name": "beehiiv MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docsUrl": "https://www.beehiiv.com/support/article/39255979546263-getting-started-with-the-beehiiv-mcp",
+          "mcpSlug": "beehiiv-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les numéros, l'audience, les résultats et le site",
+          "en": "Read issues, audience, results and website"
+        },
+        {
+          "kind": "write",
+          "fr": "Préparer un numéro, un segment, un sondage ou une automatisation",
+          "en": "Prepare an issue, a segment, a poll or an automation"
+        },
+        {
+          "kind": "send",
+          "fr": "Programmer ou envoyer un numéro, avec les offres Pro et Enterprise",
+          "en": "Schedule or send an issue, on the Pro and Enterprise plans"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "admin_controls"
+      ]
     }
   },
   {
@@ -69697,6 +69754,67 @@
       "dossier": "research/dossiers/elevenlabs.json",
       "researchedOn": "2026-09-25",
       "sources": 1
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "ElevenLabs — serveur MCP",
+          "url": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server"
+        },
+        {
+          "label": "ElevenLabs — serveur MCP des agents",
+          "url": "https://elevenlabs.io/docs/eleven-agents/operate/hosted-mcp"
+        }
+      ],
+      "servers": [
+        {
+          "name": "ElevenLabs MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "unknown",
+          "docsUrl": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server",
+          "mcpSlug": "elevenlabs-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les voix, les agents, les conversations et les transcriptions",
+          "en": "Read voices, agents, conversations and transcripts"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer une voix off, une image, une vidéo ou un son ; créer et modifier un agent",
+          "en": "Create a voiceover, an image, a video or a sound; create and edit an agent"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer un agent",
+          "en": "Delete an agent"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "admin_controls"
+      ]
     }
   },
   {
@@ -97566,7 +97684,77 @@
     "prescription_context_questions": [],
     "substitution_cluster_v2": "ai-note-taking",
     "decision_policy_v3": null,
-    "force_silence": false
+    "force_silence": false,
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Granola — documentation du serveur MCP",
+          "url": "https://docs.granola.ai/help-center/sharing/integrations/mcp"
+        },
+        {
+          "label": "Claude — connecteur Granola",
+          "url": "https://claude.com/marketplace/plugins/granola"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Granola MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "all",
+          "docsUrl": "https://docs.granola.ai/help-center/sharing/integrations/mcp",
+          "mcpSlug": "granola-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Chercher dans les réunions, les notes et les transcriptions",
+          "en": "Search meetings, notes and transcripts"
+        },
+        {
+          "kind": "write",
+          "fr": "Ranger et renommer une réunion, corriger un résumé, importer une transcription",
+          "en": "File and rename a meeting, correct a summary, import a transcript"
+        },
+        {
+          "kind": "send",
+          "fr": "Partager une note, après ta confirmation",
+          "en": "Share a note, once you confirm"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "gemini",
+          "how": "connector"
+        },
+        {
+          "assistant": "copilot",
+          "how": "connector"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation",
+        "admin_controls"
+      ]
+    }
   },
   {
     "id": "graphql",
@@ -102719,7 +102907,66 @@
     "ogImageUrl": "https://cdn.sanity.io/images/pdhqcmb1/production/170e1d983053e0d80a0e724303ac0787efd58551-1200x630.jpg?fit=max&fm=png",
     "galleryImages": [
       "https://cdn.sanity.io/images/pdhqcmb1/production/579e83ff34c4c832744efaedb9681d255e58dc13-1200x630.png?fit=max&fm=png"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "HeyGen — serveur MCP",
+          "url": "https://developers.heygen.com/docs/mcp"
+        },
+        {
+          "label": "HeyGen — connexion à Claude",
+          "url": "https://developers.heygen.com/docs/mcp/claude"
+        }
+      ],
+      "servers": [
+        {
+          "name": "HeyGen MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "unknown",
+          "docsUrl": "https://developers.heygen.com/docs/mcp",
+          "mcpSlug": "heygen-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Voir tes vidéos, tes avatars, tes voix et tes crédits",
+          "en": "See your videos, avatars, voices and credits"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer une vidéo, un avatar ou une voix ; traduire une vidéo",
+          "en": "Create a video, an avatar or a voice; translate a video"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer une vidéo, un avatar ou une traduction, sans retour possible",
+          "en": "Delete a video, an avatar or a translation, with no way back"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
+    }
   },
   {
     "id": "hibob",
@@ -116604,6 +116851,74 @@
         "puissance": "Unlimited visual automations on paid plans, focused on creator workflows. Source: https://help.kit.com/en/articles/5523023-how-to-create-your-first-kit-visual-automation (2026-10-19).",
         "reversibilite": "Subscriber CSV exports include tags and custom fields; journeys still need rebuilding elsewhere. Source: https://help.kit.com/en/articles/2502489-how-to-export-subscribers-in-kit (2026-10-19)."
       }
+    },
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Kit — connecter Kit à ton assistant",
+          "url": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools"
+        },
+        {
+          "label": "Kit — documentation du serveur MCP",
+          "url": "https://developers.kit.com/mcp/kit-mcp"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Kit MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "paid",
+          "planNote": "Offres Creator et Pro.",
+          "planNoteEn": "Creator and Pro plans.",
+          "docsUrl": "https://help.kit.com/en/articles/14827557-how-to-connect-the-kit-mcp-to-your-ai-tools",
+          "mcpSlug": "kit-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Lire les abonnés, les envois, les étiquettes et les résultats",
+          "en": "Read subscribers, broadcasts, tags and results"
+        },
+        {
+          "kind": "write",
+          "fr": "Étiqueter des abonnés, préparer un e-mail ou une séquence, modifier une page",
+          "en": "Tag subscribers, prepare an email or a sequence, edit a page"
+        },
+        {
+          "kind": "send",
+          "fr": "Préparer un envoi, à confirmer dans Kit",
+          "en": "Prepare a send, to be confirmed in Kit"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer une séquence ou une étiquette",
+          "en": "Delete a sequence or a tag"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "url"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": [
+        "human_confirmation"
+      ]
     }
   },
   {
@@ -219531,7 +219846,62 @@
     },
     "force_silence": false,
     "ogImageUrl": "https://static1.squarespace.com/static/5134cbefe4b0c6fb04df8065/t/6a8c4a1bc1eded3ace8618c3/1787578907734/Thumbnail.png?format=1500w",
-    "galleryImages": []
+    "galleryImages": [],
+    "agentAccess": {
+      "mcp": "official",
+      "verifiedOn": "2026-12-26",
+      "sources": [
+        {
+          "label": "Squarespace — connecter un assistant IA",
+          "url": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant"
+        },
+        {
+          "label": "Claude — connecteur Squarespace",
+          "url": "https://claude.com/marketplace/plugins/squarespace"
+        }
+      ],
+      "servers": [
+        {
+          "name": "Squarespace MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth",
+            "none"
+          ],
+          "access": "read_write",
+          "plan": "unknown",
+          "docsUrl": "https://support.squarespace.com/hc/en-us/articles/49678454269197-Connect-Squarespace-to-an-AI-assistant",
+          "mcpSlug": "squarespace-mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Chercher un domaine ; lire les commandes, les produits et les contacts",
+          "en": "Look for a domain; read orders, products and contacts"
+        },
+        {
+          "kind": "write",
+          "fr": "Ajouter un produit ou un contact ; mettre à jour une commande",
+          "en": "Add a product or a contact; update an order"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "connector"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
+    }
   },
   {
     "id": "stable-diffusion",

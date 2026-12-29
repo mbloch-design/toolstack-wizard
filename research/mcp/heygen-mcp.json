@@ -1,0 +1,338 @@
+{
+  "slug": "heygen-mcp",
+  "name": "HeyGen MCP",
+  "publisher": "HeyGen",
+  "official": true,
+  "host_tool": "heygen",
+  "category": "creation",
+  "summary": {
+    "fr": "Le serveur officiel de HeyGen laisse ton assistant créer une vidéo avec un avatar ou traduire une vidéo. Il utilise les crédits de ton offre HeyGen. Il peut aussi supprimer une vidéo pour de bon.",
+    "en": "HeyGen's official server lets your assistant create a video with an avatar or translate a video. It uses the credits in your HeyGen plan. It can also delete a video for good."
+  },
+  "card": {
+    "fr": "Une vidéo avec avatar, depuis la discussion.",
+    "en": "An avatar video, straight from the chat."
+  },
+  "meta_description": {
+    "fr": "HeyGen dans Claude ou ChatGPT : créer une vidéo avec avatar, traduire une vidéo, couper les hésitations. Les crédits utilisés et l'accord à demander.",
+    "en": "HeyGen in Claude or ChatGPT: create an avatar video, translate a video, cut filler words. Which credits it uses, and whose consent you need to ask for."
+  },
+  "examples": [
+    {
+      "fr": "Fais une courte vidéo sur mon offre.",
+      "en": "Make a short video about my offer."
+    },
+    {
+      "fr": "Traduis cette vidéo en espagnol.",
+      "en": "Translate this video into Spanish."
+    },
+    {
+      "fr": "Combien de crédits me reste-t-il ?",
+      "en": "How many credits do I have left?"
+    }
+  ],
+  "for": {
+    "fr": "Tu fais des vidéos d'explication ou de formation, parfois en plusieurs langues.",
+    "en": "You make explainer or training videos, sometimes in several languages."
+  },
+  "not_for": {
+    "fr": "Tes clients veulent te voir en vrai, sans avatar.",
+    "en": "Your clients want to see the real you, not an avatar."
+  },
+  "control": [
+    {
+      "title": {
+        "fr": "Connexion par ton compte",
+        "en": "Sign-in with your account"
+      },
+      "icon": "account",
+      "fr": "HeyGen ouvre sa page de connexion et te demande ton accord. Aucune clé à copier.",
+      "en": "HeyGen opens its sign-in page and asks for your approval. No key to copy."
+    },
+    {
+      "title": {
+        "fr": "Garde les demandes d'accord",
+        "en": "Keep the approval prompts"
+      },
+      "icon": "confirm",
+      "fr": "HeyGen propose de tout autoriser d'office dans Claude. Laisse plutôt Claude demander avant une création ou une suppression.",
+      "en": "HeyGen suggests always allowing everything in Claude. Let Claude ask before a creation or a deletion instead."
+    }
+  ],
+  "plan_words": {
+    "common": {
+      "fr": "Le serveur utilise les crédits déjà compris dans ton offre HeyGen.",
+      "en": "The server uses the credits already included in your HeyGen plan."
+    },
+    "advanced": {
+      "fr": "Pour Claude sur le web, HeyGen demande une offre Claude payante et conseille son offre Creator ou plus.",
+      "en": "For Claude on the web, HeyGen asks for a paid Claude plan and recommends its Creator plan or above."
+    }
+  },
+  "first_requests": {
+    "read": [
+      {
+        "fr": "Montre mes dernières vidéos.",
+        "en": "Show my latest videos."
+      },
+      {
+        "fr": "Liste mes avatars.",
+        "en": "List my avatars."
+      },
+      {
+        "fr": "Quels styles de vidéo sont proposés ?",
+        "en": "Which video styles are available?"
+      }
+    ],
+    "write": {
+      "ask": {
+        "fr": "Crée une vidéo très courte où un avatar public dit bonjour.",
+        "en": "Create a very short video where a public avatar says hello."
+      },
+      "check": {
+        "fr": "Elle apparaît dans Projects, sur HeyGen. Elle consomme des crédits.",
+        "en": "It appears under Projects, in HeyGen. It uses credits."
+      }
+    }
+  },
+  "troubleshoot": [
+    {
+      "fr": "La vidéo n'arrive pas ? Le rendu prend du temps : demande où en est la vidéo, sans relancer.",
+      "en": "The video does not arrive? Rendering takes time: ask how the video is doing, without starting again."
+    },
+    {
+      "fr": "Un type d'avatar est refusé ? Il n'est peut-être pas compris dans ton offre.",
+      "en": "An avatar type is refused? It may not be included in your plan."
+    }
+  ],
+  "tech_notes": [
+    {
+      "fr": "Adresse du serveur : https://mcp.heygen.com/mcp/v1/. Connexion par OAuth.",
+      "en": "Server address: https://mcp.heygen.com/mcp/v1/. Sign-in by OAuth."
+    },
+    {
+      "fr": "Pour ChatGPT et Codex, HeyGen conseille son plugin, qui ajoute ses skills vidéo.",
+      "en": "For ChatGPT and Codex, HeyGen recommends its plugin, which adds its video skills."
+    }
+  ],
+  "verified_on": "2026-12-26",
+  "transport": "remote",
+  "auth": [
+    "oauth"
+  ],
+  "access": "read_write",
+  "plan": "unknown",
+  "capabilities": [
+    {
+      "kind": "read",
+      "fr": "Voir tes vidéos, tes avatars, tes voix et tes crédits",
+      "en": "See your videos, avatars, voices and credits"
+    },
+    {
+      "kind": "write",
+      "fr": "Créer une vidéo, un avatar ou une voix ; traduire une vidéo",
+      "en": "Create a video, an avatar or a voice; translate a video"
+    },
+    {
+      "kind": "delete",
+      "fr": "Supprimer une vidéo, un avatar ou une traduction, sans retour possible",
+      "en": "Delete a video, an avatar or a translation, with no way back"
+    }
+  ],
+  "permissions": [
+    {
+      "kind": "read",
+      "examples": {
+        "fr": "vérifier les crédits restants",
+        "en": "check the remaining credits"
+      }
+    },
+    {
+      "kind": "write",
+      "examples": {
+        "fr": "traduire une vidéo de formation",
+        "en": "translate a training video"
+      }
+    },
+    {
+      "kind": "delete",
+      "examples": {
+        "fr": "supprimer une ancienne vidéo",
+        "en": "delete an old video"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "assistant": "claude",
+      "how": "url"
+    },
+    {
+      "assistant": "chatgpt",
+      "how": "plugin"
+    },
+    {
+      "assistant": "other",
+      "how": "url"
+    }
+  ],
+  "safeguards": [],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre Connectors > Manage connectors, puis « Add custom connector ». Nomme-le HeyGen, colle https://mcp.heygen.com/mcp/v1/ et connecte ton compte.",
+        "en": "In Claude, open Connectors > Manage connectors, then “Add custom connector”. Name it HeyGen, paste https://mcp.heygen.com/mcp/v1/ and connect your account."
+      }
+    },
+    {
+      "client": "chatgpt",
+      "type": "steps",
+      "value": {
+        "fr": "Dans ChatGPT, ouvre la liste des plugins, cherche HeyGen et connecte ton compte.",
+        "en": "In ChatGPT, open the plugin list, search for HeyGen and connect your account."
+      }
+    },
+    {
+      "client": "any",
+      "type": "url",
+      "value": "https://mcp.heygen.com/mcp/v1/"
+    }
+  ],
+  "clients": [
+    "claude",
+    "chatgpt",
+    "cursor",
+    "gemini",
+    "Codex",
+    "Manus"
+  ],
+  "docs_url": "https://developers.heygen.com/docs/mcp",
+  "sources": [
+    {
+      "label": "HeyGen — serveur MCP",
+      "url": "https://developers.heygen.com/docs/mcp"
+    },
+    {
+      "label": "HeyGen — connexion à Claude",
+      "url": "https://developers.heygen.com/docs/mcp/claude"
+    }
+  ],
+  "advice": {
+    "checked_on": "2026-12-26",
+    "verdict": {
+      "fr": "Pour des vidéos d'explication ou des traductions, HeyGen dans l'assistant t'évite bien des clics. Fais valider le script avant de lancer le rendu. Demande toujours l'accord de la personne filmée.",
+      "en": "For explainer videos or translations, HeyGen inside your assistant saves you many clicks. Get the script approved before you start rendering. Always ask for the consent of the person filmed.",
+      "source": "https://developers.heygen.com/docs/mcp"
+    },
+    "intro": {
+      "fr": "Tu as bafouillé onze fois devant la caméra, et le chat est passé à la douzième. Ici, tu écris le message et un avatar le dit. Le connecteur, c'est le lien entre ton assistant et HeyGen. Le chat, lui, reste gratuit.",
+      "en": "You stumbled eleven times in front of the camera, and the cat walked by on the twelfth. Here, you write the message and an avatar says it. The connector is the link between your assistant and HeyGen. The cat remains free of charge."
+    },
+    "situations": [
+      {
+        "title": {
+          "fr": "Présenter une offre",
+          "en": "Present an offer"
+        },
+        "ask": {
+          "fr": "Écris un script court sur mon offre de refonte de site. Après mon accord, fais la vidéo.",
+          "en": "Write a short script about my website redesign offer. Once I approve, make the video."
+        },
+        "gain": {
+          "fr": "Une vidéo à mettre sur ta page.",
+          "en": "A video to put on your page."
+        },
+        "source": "https://developers.heygen.com/docs/mcp/claude",
+        "icon": "web"
+      },
+      {
+        "title": {
+          "fr": "Une formation en deux langues",
+          "en": "Training in two languages"
+        },
+        "ask": {
+          "fr": "Traduis cette vidéo de formation en espagnol et garde le sens de chaque étape.",
+          "en": "Translate this training video into Spanish and keep the meaning of each step."
+        },
+        "gain": {
+          "fr": "Le client espagnol suit sans sous-titres.",
+          "en": "The Spanish client follows without subtitles."
+        },
+        "source": "https://developers.heygen.com/docs/mcp",
+        "icon": "doc"
+      },
+      {
+        "title": {
+          "fr": "Une prise pleine d'hésitations",
+          "en": "A take full of hesitation"
+        },
+        "ask": {
+          "fr": "Retire les hésitations et les longs silences de cette vidéo.",
+          "en": "Remove the filler words and long silences from this video."
+        },
+        "gain": {
+          "fr": "Une prise nette, sans recommencer.",
+          "en": "A clean take, without starting over."
+        },
+        "source": "https://developers.heygen.com/docs/mcp",
+        "icon": "design"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Pars d'un modèle",
+          "en": "Start from a template"
+        },
+        "source": "https://developers.heygen.com/docs/mcp",
+        "icon": "brand",
+        "fr": "Crée un modèle dans HeyGen, avec des zones à remplir. L'assistant change le texte et garde ta mise en page.",
+        "en": "Create a template in HeyGen, with areas to fill in. The assistant changes the text and keeps your layout."
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Le visage de quelqu'un d'autre ?",
+          "en": "Someone else's face?"
+        },
+        "fr": "Un avatar tiré d'une vraie personne demande son accord, par un lien que HeyGen lui envoie valider.",
+        "en": "An avatar made from a real person needs their consent, through a HeyGen link they approve.",
+        "workaround": {
+          "fr": "Demande cet accord avant le tournage, ou prends un avatar public.",
+          "en": "Ask for it before filming, or use a public avatar."
+        },
+        "source": "https://developers.heygen.com/docs/mcp",
+        "community": false,
+        "icon": "rights"
+      },
+      {
+        "title": {
+          "fr": "Une vidéo effacée par erreur ?",
+          "en": "A video deleted by mistake?"
+        },
+        "fr": "La suppression est définitive, fichiers compris.",
+        "en": "Deletion is permanent, files included.",
+        "workaround": {
+          "fr": "Refuse les suppressions dans la discussion et fais-les dans HeyGen.",
+          "en": "Refuse deletions in the chat and do them in HeyGen."
+        },
+        "source": "https://developers.heygen.com/docs/mcp",
+        "community": false,
+        "icon": "confirm"
+      }
+    ],
+    "sources": [
+      {
+        "label": "HeyGen — serveur MCP",
+        "url": "https://developers.heygen.com/docs/mcp"
+      },
+      {
+        "label": "HeyGen — connexion à Claude",
+        "url": "https://developers.heygen.com/docs/mcp/claude"
+      }
+    ]
+  }
+}

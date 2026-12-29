@@ -5350,7 +5350,15 @@
       "kit",
       "substack",
       "mailerlite"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "beehiiv-analytics",
@@ -13636,7 +13644,15 @@
       "descript",
       "suno"
     ],
-    "freeAlternative": "elevenlabs"
+    "freeAlternative": "elevenlabs",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "elfsight",
@@ -19169,7 +19185,15 @@
       "otter-ai",
       "tldv",
       "fireflies"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "graphql",
@@ -20203,7 +20227,15 @@
     ],
     "alternatives": [
       "synthesia"
-    ]
+    ],
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "hibob",
@@ -22942,7 +22974,15 @@
       "beehiiv",
       "substack"
     ],
-    "freeAlternative": "brevo"
+    "freeAlternative": "brevo",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "kixie",
@@ -43688,7 +43728,15 @@
       "Petites équipes",
       "Équipes marketing et opérations"
     ],
-    "prescription_quality": "question"
+    "prescription_quality": "question",
+    "agentAccess": {
+      "mcp": "official",
+      "transport": [
+        "remote"
+      ],
+      "access": "read_write",
+      "verifiedOn": "2026-12-26"
+    }
   },
   {
     "id": "stable-diffusion",

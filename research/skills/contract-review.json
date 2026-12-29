@@ -1,0 +1,366 @@
+{
+  "slug": "contract-review",
+  "name": "contract-review",
+  "display_name": {
+    "fr": "Relecture de contrat",
+    "en": "Contract review"
+  },
+  "publisher": "Anthropic",
+  "official": true,
+  "host_tool": "claude",
+  "server": null,
+  "category": "documents",
+  "summary": {
+    "fr": "Relire un contrat et repérer ce qui mérite une négociation.",
+    "en": "Review a contract and spot what is worth negotiating."
+  },
+  "use_case": {
+    "fr": "Lit un contrat ou un accord de confidentialité, classe les clauses à risque et propose d'autres formulations.",
+    "en": "Reads a contract or a non-disclosure agreement, ranks the risky clauses and suggests other wording."
+  },
+  "example": {
+    "fr": "Relis ce contrat de prestation, je suis le prestataire, et dis-moi ce que je dois négocier.",
+    "en": "Review this service contract, I am the supplier, and tell me what I should negotiate."
+  },
+  "meta_description": {
+    "fr": "Skill officiel d'Anthropic : relire un contrat avant de signer, repérer les clauses à risque et préparer ta négociation. Ne remplace pas un avocat.",
+    "en": "Official Anthropic skill: review a contract before you sign, spot the risky clauses and prepare your negotiation. It does not replace a lawyer."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre Personnaliser > Plugins (Customize > Plugins), puis l'onglet Découvrir (Discover). Choisis « Small Business » et clique sur « Add ».",
+        "en": "In Claude, open Customize > Plugins, then the Discover tab. Choose “Small Business” and click “Add”."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin install small-business@knowledge-work-plugins"
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude : le plugin Small Business et ton contrat, en fichier ou en texte collé.",
+    "en": "In Claude: the Small Business plugin and your contract, as a file or pasted text."
+  },
+  "verified_on": "2026-12-28",
+  "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review",
+  "sources": [
+    {
+      "label": "Anthropic — skill contract-review (plugin small-business)",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review"
+    },
+    {
+      "label": "Claude — plugin Small Business",
+      "url": "https://claude.com/marketplace/plugins/small-business"
+    },
+    {
+      "label": "Aide Claude — utiliser les plugins",
+      "url": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Chaque contrat mérite une seconde lecture : chaque clause gênante est citée, expliquée et reformulée. Ce n'est pas un avis juridique, et il te dit quoi montrer à un avocat.",
+      "en": "Before you sign, it is a good second read: each awkward clause is quoted, explained and reworded. It is not legal advice, and it tells you what to show a lawyer.",
+      "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review"
+    },
+    "what": {
+      "fr": "Il lit le contrat entier, annexes comprises, et classe les clauses en trois niveaux avec des idées de négociation.",
+      "en": "It reads the whole contract, schedules included, and sorts the clauses into three levels with negotiation ideas."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui donne une grille de relecture pensée pour une petite entreprise sans juriste.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one gives it a review grid made for a small business with no lawyer on staff."
+    },
+    "tagline": {
+      "fr": "Comprendre un contrat avant de le signer.",
+      "en": "Understand a contract before you sign it."
+    },
+    "without": {
+      "fr": "tu survoles les pages et tu signes en espérant que tout va bien.",
+      "en": "you skim the pages and sign, hoping all is well."
+    },
+    "with": {
+      "fr": "tu donnes le contrat, l'assistant te montre les clauses à négocier et comment le demander.",
+      "en": "you give the contract, the assistant shows you the clauses to negotiate and how to ask."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Anthropic",
+        "en": "Published by Anthropic"
+      },
+      {
+        "fr": "Un contrat en PDF, Word ou texte",
+        "en": "A contract in PDF, Word or text"
+      },
+      {
+        "fr": "Plugin à ajouter dans Claude",
+        "en": "Plugin to add in Claude"
+      }
+    ],
+    "verify": {
+      "fr": "Donne un contrat : la réponse doit citer les clauses exactes et finir par ce qu'un avocat devrait voir.",
+      "en": "Give a contract: the answer should quote the exact clauses and end with what a lawyer should see."
+    },
+    "for": {
+      "fr": "Tu reçois des contrats de clients et tu les signes seul.",
+      "en": "You receive client contracts and sign them on your own."
+    },
+    "not_for": {
+      "fr": "L'enjeu est lourd ou le litige a commencé : va voir un avocat.",
+      "en": "The stakes are high or a dispute has started: see a lawyer."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Anthropic : plugin small-business, contract-review",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review"
+    },
+    "contains": [
+      {
+        "fr": "Paiement, responsabilité, résiliation et propriété de ton travail.",
+        "en": "Payment, liability, termination and ownership of your work."
+      },
+      {
+        "fr": "Périmètre, exclusivité, confidentialité et renouvellement automatique.",
+        "en": "Scope, exclusivity, confidentiality and automatic renewal."
+      },
+      {
+        "fr": "Trois niveaux : à refuser, à négocier, à connaître.",
+        "en": "Three levels: push back, negotiate, be aware."
+      },
+      {
+        "fr": "Un plan de négociation, point par point.",
+        "en": "A negotiation plan, point by point."
+      },
+      {
+        "fr": "Une version Word avec les changements proposés.",
+        "en": "A Word version with the suggested changes."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "C'est une lecture d'affaires, pas un conseil juridique.",
+        "en": "It is a business read, not legal advice."
+      },
+      {
+        "fr": "Ses repères de marché ne tiennent pas compte de ton pays : précise le droit applicable.",
+        "en": "Its market norms do not account for your country: state the governing law."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Relire un contrat client",
+          "en": "Review a client contract"
+        },
+        "ask": {
+          "fr": "Relis ce contrat, je suis le prestataire. Cite les clauses gênantes et propose une autre formulation.",
+          "en": "Review this contract, I am the supplier. Quote the awkward clauses and suggest other wording."
+        },
+        "gain": {
+          "fr": "Les clauses à négocier, citées.",
+          "en": "The clauses to negotiate, quoted."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review",
+        "icon": "doc"
+      },
+      {
+        "title": {
+          "fr": "Vérifier un accord secret",
+          "en": "Check a confidentiality deal"
+        },
+        "ask": {
+          "fr": "Lis cet accord de confidentialité et dis-moi s'il m'empêche de travailler avec d'autres clients.",
+          "en": "Read this non-disclosure agreement and tell me whether it stops me working with other clients."
+        },
+        "gain": {
+          "fr": "Tes limites, en clair.",
+          "en": "Your limits, in plain words."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review",
+        "icon": "search"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Dis de quel côté tu es",
+          "en": "Say which side you are on"
+        },
+        "fr": "Prestataire ou acheteur : la même clause n'a pas le même sens. Donne ton rôle dès la demande.",
+        "en": "Supplier or buyer: the same clause does not mean the same thing. Give your role in the request.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review",
+        "icon": "brief"
+      },
+      {
+        "title": {
+          "fr": "Donne aussi les annexes",
+          "en": "Give the schedules too"
+        },
+        "fr": "Les clauses dangereuses se cachent souvent à la fin. Joins le document complet.",
+        "en": "Dangerous clauses often hide at the end. Attach the full document.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review",
+        "icon": "link"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Prêt à signer après lui ?",
+          "en": "Ready to sign after it?"
+        },
+        "fr": "Non : il termine toujours par les points à montrer à un avocat. Son avis reste celui d'une IA.",
+        "en": "No: it always ends with the points to show a lawyer. Its view remains that of an AI.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review",
+        "icon": "limit",
+        "workaround": {
+          "fr": "Garde ces points et pose-les à un professionnel avant de signer.",
+          "en": "Keep these points and put them to a professional before you sign."
+        }
+      },
+      {
+        "title": {
+          "fr": "Copier le fichier seul suffit ?",
+          "en": "Is copying the file enough?"
+        },
+        "fr": "Non : il s'appuie sur des fiches communes au plugin, rangées hors de son dossier. Seul, il perd ces consignes.",
+        "en": "No: it relies on sheets shared across the plugin, kept outside its folder. On its own, it loses those instructions.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review",
+        "icon": "settings",
+        "workaround": {
+          "fr": "Ajoute le plugin Small Business entier depuis les réglages de Claude.",
+          "en": "Add the whole Small Business plugin from Claude's settings."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anthropic — skill contract-review (plugin small-business)",
+        "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/contract-review"
+      },
+      {
+        "label": "Claude — plugin Small Business",
+        "url": "https://claude.com/marketplace/plugins/small-business"
+      },
+      {
+        "label": "Aide Claude — utiliser les plugins",
+        "url": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude"
+      }
+    ]
+  },
+  "provenance": "official",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 3,
+  "checked_on": "2026-12-28",
+  "risk": {
+    "level": "read_only",
+    "fr": "Il lit le contrat et propose une version corrigée. Il n'envoie rien à l'autre partie sans ton accord.",
+    "en": "It reads the contract and suggests a corrected version. It sends nothing to the other party without your approval."
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout ton compte, avec le plugin Small Business (Personnaliser > Plugins). Dans Claude Code : avec la commande du dépôt.",
+    "en": "In Claude: for your whole account, with the Small Business plugin (Customize > Plugins). In Claude Code: with the repository's command."
+  },
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Contrat",
+      "en": "Contract"
+    },
+    {
+      "fr": "Négociation",
+      "en": "Negotiation"
+    },
+    {
+      "fr": "Documents",
+      "en": "Documents"
+    }
+  ],
+  "metrics": {
+    "read_on": "2026-12-28",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/contract-review"
+    },
+    "repo": "anthropics/knowledge-work-plugins",
+    "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "installs": 3100,
+    "first_seen": "2026-01-31",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/contract-review/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/contract-review/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/contract-review/security/snyk",
+        "audited_on": "2026-12-18",
+        "level": "medium",
+        "reason": {
+          "fr": "il lit des contrats envoyés par d'autres : leur texte peut influencer l'IA",
+          "en": "it reads contracts sent by others: their text can steer the AI"
+        }
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il lit tout le contrat, annexes comprises, et cite les clauses exactes.",
+      "en": "It reads the whole contract, schedules included, and quotes the exact clauses."
+    },
+    {
+      "fr": "Il classe les risques et propose une autre formulation pour chacun.",
+      "en": "It ranks the risks and suggests other wording for each."
+    },
+    {
+      "fr": "Il finit par les points qui méritent un avocat.",
+      "en": "It ends with the points that deserve a lawyer."
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-28",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 38705,
+    "last_update": "2026-12-17",
+    "read_on": "2026-12-28"
+  },
+  "skill_md": {
+    "path": "/skill-files/contract-review/SKILL.md",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/contract-review/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 158
+  }
+}

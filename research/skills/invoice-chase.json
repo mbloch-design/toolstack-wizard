@@ -1,0 +1,368 @@
+{
+  "slug": "invoice-chase",
+  "name": "invoice-chase",
+  "display_name": {
+    "fr": "Relance de factures",
+    "en": "Invoice chaser"
+  },
+  "publisher": "Anthropic",
+  "official": true,
+  "host_tool": "claude",
+  "server": null,
+  "category": "finance",
+  "summary": {
+    "fr": "Relancer les factures en retard, avec le bon ton.",
+    "en": "Chase overdue invoices, in the right tone."
+  },
+  "use_case": {
+    "fr": "Repère les factures en retard, écarte celles qui semblent payées, puis rédige une relance adaptée à chaque client.",
+    "en": "Finds overdue invoices, sets aside those that look paid, then writes a reminder suited to each customer."
+  },
+  "example": {
+    "fr": "Relance mes clients en retard de paiement : un message chacun, sans rien envoyer.",
+    "en": "Chase my late-paying customers: one message each, without sending anything."
+  },
+  "meta_description": {
+    "fr": "Skill officiel d'Anthropic : relancer les factures en retard avec un ton adapté à chaque client. Rien ne part sans ton accord, même sans outil branché.",
+    "en": "Official Anthropic skill: chase overdue invoices in a tone suited to each customer. Nothing goes out without your approval, even with no tool connected."
+  },
+  "audience": "everyone",
+  "agents": [
+    "claude",
+    "claude-code"
+  ],
+  "install": [
+    {
+      "client": "claude",
+      "type": "steps",
+      "value": {
+        "fr": "Dans Claude, ouvre Personnaliser > Plugins (Customize > Plugins), puis l'onglet Découvrir (Discover). Choisis « Small Business » et clique sur « Add ».",
+        "en": "In Claude, open Customize > Plugins, then the Discover tab. Choose “Small Business” and click “Add”."
+      }
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin marketplace add anthropics/knowledge-work-plugins"
+    },
+    {
+      "client": "claude-code",
+      "type": "command",
+      "value": "claude plugin install small-business@knowledge-work-plugins"
+    }
+  ],
+  "requires": {
+    "fr": "Dans Claude : le plugin Small Business. Un export de tes factures en retard suffit, un outil de facturation branché évite l'export.",
+    "en": "In Claude: the Small Business plugin. An export of your overdue invoices is enough, a connected billing tool saves you the export."
+  },
+  "verified_on": "2026-12-28",
+  "docs_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase",
+  "sources": [
+    {
+      "label": "Anthropic — skill invoice-chase (plugin small-business)",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase"
+    },
+    {
+      "label": "Claude — plugin Small Business",
+      "url": "https://claude.com/marketplace/plugins/small-business"
+    },
+    {
+      "label": "Aide Claude — utiliser les plugins",
+      "url": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude"
+    }
+  ],
+  "advice": {
+    "verdict": {
+      "fr": "Relancer sans vexer un bon client, c'est tout l'intérêt : le ton suit son historique de paiement. Tu relis chaque message, et rien ne part sans ton accord.",
+      "en": "Chasing without upsetting a good customer is the whole point: the tone follows their payment history. You reread every message, and nothing goes out without your approval.",
+      "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase"
+    },
+    "what": {
+      "fr": "Il part de tes factures en retard, écarte les clients qui semblent avoir payé et rédige un message par client.",
+      "en": "It starts from your overdue invoices, sets aside customers who seem to have paid and writes one message per customer."
+    },
+    "intro": {
+      "fr": "Un skill, c'est une fiche de consignes que ton assistant relit avant de travailler. Celui-ci lui apprend à relancer tes factures en retard, du message amical au rappel ferme.",
+      "en": "A skill is a sheet of instructions your assistant rereads before it works. This one teaches it to chase your overdue invoices, from a friendly note to a firm reminder."
+    },
+    "tagline": {
+      "fr": "Une relance par client, au bon ton, que tu valides.",
+      "en": "One reminder per customer, in the right tone, that you approve."
+    },
+    "without": {
+      "fr": "tu repousses les relances, puis tu cherches tes mots pour chaque client.",
+      "en": "you put reminders off, then search for the right words for each customer."
+    },
+    "with": {
+      "fr": "tu donnes tes factures en retard, l'assistant te montre un tableau et un message par client.",
+      "en": "you give your overdue invoices, the assistant shows you a table and one message per customer."
+    },
+    "facts": [
+      {
+        "fr": "Publié par Anthropic",
+        "en": "Published by Anthropic"
+      },
+      {
+        "fr": "Marche avec un simple export",
+        "en": "Works with a simple export"
+      },
+      {
+        "fr": "Plugin à ajouter dans Claude",
+        "en": "Plugin to add in Claude"
+      }
+    ],
+    "verify": {
+      "fr": "Donne un export de factures en retard : tu dois voir un tableau, puis chaque message en entier.",
+      "en": "Give an export of overdue invoices: you should see a table, then each message in full."
+    },
+    "for": {
+      "fr": "Tu factures des clients et tu relances toujours trop tard.",
+      "en": "You invoice customers and always chase too late."
+    },
+    "not_for": {
+      "fr": "Ton outil de facturation envoie déjà des relances qui te conviennent.",
+      "en": "Your billing tool already sends reminders that suit you."
+    },
+    "origin": {
+      "label": "Dépôt GitHub d'Anthropic : plugin small-business, invoice-chase",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase"
+    },
+    "contains": [
+      {
+        "fr": "Tri des factures en retard et des paiements récents.",
+        "en": "Sorting of overdue invoices and recent payments."
+      },
+      {
+        "fr": "Trois tons : amical, neutre ou ferme, selon l'historique du client.",
+        "en": "Three tones: friendly, neutral or firm, based on the customer's history."
+      },
+      {
+        "fr": "Un seul message par client, même avec plusieurs factures.",
+        "en": "One message per customer, even with several invoices."
+      },
+      {
+        "fr": "Un tableau de contrôle avant tout envoi.",
+        "en": "A table to check before anything is sent."
+      },
+      {
+        "fr": "Des exemples de relance amicale et de relance ferme.",
+        "en": "Examples of a friendly and a firm reminder."
+      }
+    ],
+    "limits": [
+      {
+        "fr": "Hors PayPal, il prépare des brouillons d'e-mail : c'est toi qui les envoies.",
+        "en": "Outside PayPal, it prepares email drafts: you are the one who sends them."
+      },
+      {
+        "fr": "Avec peu de factures passées, il ne peut pas juger un client et reste sur un ton neutre.",
+        "en": "With few past invoices, it cannot judge a customer and keeps a neutral tone."
+      }
+    ],
+    "situations": [
+      {
+        "title": {
+          "fr": "Relancer sans outil branché",
+          "en": "Chase with no tool connected"
+        },
+        "ask": {
+          "fr": "Voici l'export de mes factures en retard. Prépare une relance par client et montre-moi le tableau d'abord.",
+          "en": "Here is my overdue invoice export. Prepare one reminder per customer and show me the table first."
+        },
+        "gain": {
+          "fr": "Des relances prêtes à envoyer.",
+          "en": "Reminders ready to send."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase",
+        "icon": "unpaid"
+      },
+      {
+        "title": {
+          "fr": "Regrouper plusieurs factures",
+          "en": "Group several invoices"
+        },
+        "ask": {
+          "fr": "Ce client a plusieurs factures en retard. Écris un seul message, ferme et poli, avec la liste et le total.",
+          "en": "This customer has several overdue invoices. Write a single message, firm and polite, with the list and the total."
+        },
+        "gain": {
+          "fr": "Un seul message, avec le total.",
+          "en": "A single message, with the total."
+        },
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase",
+        "icon": "invoice"
+      }
+    ],
+    "tips": [
+      {
+        "title": {
+          "fr": "Demande le tableau d'abord",
+          "en": "Ask for the table first"
+        },
+        "fr": "Demande d'abord le tableau : client, montant, retard et ton choisi. Corrige un ton là, avant de lire les messages.",
+        "en": "Ask for the table first: customer, amount, delay and chosen tone. Correct a tone there, before reading the messages.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase",
+        "icon": "approve"
+      },
+      {
+        "title": {
+          "fr": "Donne les paiements récents",
+          "en": "Give recent payments"
+        },
+        "fr": "Sans outil de paiement branché, ajoute tes derniers encaissements. Tu évites de relancer quelqu'un qui vient de payer.",
+        "en": "With no payment tool connected, add your latest payments received. You avoid chasing someone who has just paid.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase",
+        "icon": "invoice"
+      }
+    ],
+    "pitfalls": [
+      {
+        "title": {
+          "fr": "Un client a déjà payé ?",
+          "en": "Has a customer already paid?"
+        },
+        "fr": "Le rapprochement se fait par e-mail ou par nom. Avec un nom seul, il garde le client et te demande de vérifier.",
+        "en": "Matching is done by email or by name. With a name alone, it keeps the customer and asks you to check.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase",
+        "icon": "confirm",
+        "workaround": {
+          "fr": "Regarde les lignes marquées à vérifier avant de donner ton accord.",
+          "en": "Look at the rows marked to verify before you approve."
+        }
+      },
+      {
+        "title": {
+          "fr": "Copier le fichier seul suffit ?",
+          "en": "Is copying the file enough?"
+        },
+        "fr": "Non : il s'appuie sur des fiches communes au plugin, rangées hors de son dossier. Seul, il perd ces consignes.",
+        "en": "No: it relies on sheets shared across the plugin, kept outside its folder. On its own, it loses those instructions.",
+        "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase",
+        "icon": "settings",
+        "workaround": {
+          "fr": "Ajoute le plugin Small Business entier depuis les réglages de Claude.",
+          "en": "Add the whole Small Business plugin from Claude's settings."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anthropic — skill invoice-chase (plugin small-business)",
+        "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/invoice-chase"
+      },
+      {
+        "label": "Claude — plugin Small Business",
+        "url": "https://claude.com/marketplace/plugins/small-business"
+      },
+      {
+        "label": "Aide Claude — utiliser les plugins",
+        "url": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude"
+      }
+    ]
+  },
+  "provenance": "official",
+  "works_with": [
+    "claude_web",
+    "code_tool"
+  ],
+  "setup_minutes": 3,
+  "checked_on": "2026-12-28",
+  "risk": {
+    "level": "network",
+    "fr": "Il peut envoyer une relance par PayPal ou préparer des brouillons, seulement après ton accord.",
+    "en": "It can send a reminder through PayPal or prepare drafts, only after your approval."
+  },
+  "install_where": {
+    "fr": "Dans Claude : pour tout ton compte, avec le plugin Small Business (Personnaliser > Plugins). Dans Claude Code : avec la commande du dépôt.",
+    "en": "In Claude: for your whole account, with the Small Business plugin (Customize > Plugins). In Claude Code: with the repository's command."
+  },
+  "layout": "directory",
+  "tags": [
+    {
+      "fr": "Factures",
+      "en": "Invoices"
+    },
+    {
+      "fr": "Relance",
+      "en": "Reminders"
+    },
+    {
+      "fr": "E-mail",
+      "en": "Email"
+    }
+  ],
+  "metrics": {
+    "read_on": "2026-12-28",
+    "source": {
+      "label": "skills.sh",
+      "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/invoice-chase"
+    },
+    "repo": "anthropics/knowledge-work-plugins",
+    "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "installs": 2500,
+    "first_seen": "2026-05-13",
+    "audits": [
+      {
+        "name": "Gen Agent Trust Hub",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/invoice-chase/security/agent-trust-hub"
+      },
+      {
+        "name": "Socket",
+        "result": "pass",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/invoice-chase/security/socket"
+      },
+      {
+        "name": "Snyk",
+        "result": "warn",
+        "url": "https://www.skills.sh/anthropics/knowledge-work-plugins/invoice-chase/security/snyk",
+        "audited_on": "2026-12-21",
+        "level": "medium",
+        "reason": {
+          "fr": "il lit des données saisies par tes clients et touche à l'encaissement : relances et liens de paiement",
+          "en": "it reads data typed by your customers and deals with money collection: reminders and payment links"
+        }
+      }
+    ]
+  },
+  "summary_points": [
+    {
+      "fr": "Il repère les factures en retard et écarte les clients qui semblent avoir payé.",
+      "en": "It finds overdue invoices and sets aside customers who seem to have paid."
+    },
+    {
+      "fr": "Il choisit un ton amical, neutre ou ferme selon l'historique de chaque client.",
+      "en": "It picks a friendly, neutral or firm tone from each customer's history."
+    },
+    {
+      "fr": "Il te montre tout avant l'envoi : rien ne part sans ton accord.",
+      "en": "It shows you everything before sending: nothing goes out without your approval."
+    }
+  ],
+  "analysis": {
+    "checked_on": "2026-12-28",
+    "scripts": [],
+    "runs": [],
+    "packages": [],
+    "network": [
+      "envoi de relances par PayPal si tu l'as branché, après ton accord"
+    ],
+    "license": {
+      "id": "Apache-2.0",
+      "redistribute": true
+    },
+    "score": 100,
+    "grade": "A"
+  },
+  "vitality": {
+    "stars": 38705,
+    "last_update": "2026-12-17",
+    "read_on": "2026-12-28"
+  },
+  "skill_md": {
+    "path": "/skill-files/invoice-chase/SKILL.md",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/main/small-business/skills/invoice-chase/SKILL.md",
+    "license": "Apache-2.0",
+    "lines": 131
+  }
+}

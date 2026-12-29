@@ -1,3 +1,11 @@
+## 2026-12-28 · Référencement · Huitième lot, skills sans code et MCP connus partout (branche `claude/agents-lot-2`, non poussée)
+
+- 9 skills officiels d'Anthropic : invoice-chase, proposal-builder, contract-review, social-content-engine, draft-content, email-sequence, competitive-brief, call-prep, frontend-design. Consignes lues en entier dans les dépôts d'origine, licence Apache-2.0, aucun essai.
+- Les quatre skills du plugin Small Business s'appuient sur des fiches rangées hors de leur dossier : leur page propose le plugin entier, sans ZIP. Les cinq autres ont leur ZIP.
+- 6 fiches MCP : ElevenLabs, HeyGen, Kit, beehiiv, Granola, Squarespace. Documentations officielles lues le 28/12/2026, aucun essai. ElevenLabs, HeyGen et Squarespace ne citent pas d'offre minimale (`plan: unknown`).
+- Kit : sa page pour développeurs dit que l'assistant n'envoie jamais, son aide parle d'un envoi confirmé dans Kit. La fiche retient le point commun : rien ne part sans un clic dans Kit.
+- Reste à faire : construction et tests complets, puis fichiers llms.
+
 ## 2026-12-28 · Confiance · Ne rien afficher qu'on ne puisse prouver (branche `claude/project-thread-pb6o88`, local)
 
 - Demande de Michael : gagner en notoriété et en sérieux face à Toolfolio, son concurrent principal.

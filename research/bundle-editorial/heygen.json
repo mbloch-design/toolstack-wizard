@@ -3,19 +3,40 @@
   "author": "ToolTrim — Mike",
   "verified_on": "2026-07-24",
   "sources": [
-    { "label": "HeyGen — AI video avatar (site officiel)", "url": "https://heygen.com" }
+    {
+      "label": "HeyGen — AI video avatar (site officiel)",
+      "url": "https://heygen.com"
+    }
   ],
   "facts": {
     "what": "Générateur vidéo IA avec avatars humains : texte-vers-vidéo avec avatars réalistes, lip-sync, traduction multilingue, génération texte-vers-vidéo, Asset generation, et API pour developers.",
     "what_en": "AI video generator with human avatars: text-to-video with realistic avatars, lip-sync, multilingual translation, asset generation, and developer API.",
     "pricing_model": "Tier gratuit (3 vids/mois watermark), Creator (29 $/mois illimité), Pro (99 $/mois), Business (149 $/mois+). Système crédit pour assets (15 $/mois 300 credits).",
-    "free_tier": { "exists": true, "detail": "Gratuit : 3 vidéos/mois avec watermark HeyGen." },
+    "free_tier": {
+      "exists": true,
+      "detail": "Gratuit : 3 vidéos/mois avec watermark HeyGen."
+    },
     "plans": [
-      { "name": "Free", "price": "0 $ (3 vids/mois)" },
-      { "name": "Creator", "price": "29 $/mois (illimité sans watermark)" },
-      { "name": "Pro", "price": "99 $/mois (4K, avatars custom)" },
-      { "name": "Business", "price": "149 $/mois+ (features avancées)" },
-      { "name": "API", "price": "0,05 $/sec vidéo (3 $/min)" }
+      {
+        "name": "Free",
+        "price": "0 $ (3 vids/mois)"
+      },
+      {
+        "name": "Creator",
+        "price": "29 $/mois (illimité sans watermark)"
+      },
+      {
+        "name": "Pro",
+        "price": "99 $/mois (4K, avatars custom)"
+      },
+      {
+        "name": "Business",
+        "price": "149 $/mois+ (features avancées)"
+      },
+      {
+        "name": "API",
+        "price": "0,05 $/sec vidéo (3 $/min)"
+      }
     ],
     "key_features": [
       "Avatars humains réalistes avec lip-sync",
@@ -23,7 +44,65 @@
       "AI image + video generation",
       "Avatars custom et LiveAvatar",
       "API pour intégration"
-    ]
+    ],
+    "agent": {
+      "mcp": "official",
+      "verified_on": "2026-12-26",
+      "sources": [
+        {
+          "label": "HeyGen — serveur MCP",
+          "url": "https://developers.heygen.com/docs/mcp"
+        },
+        {
+          "label": "HeyGen — connexion à Claude",
+          "url": "https://developers.heygen.com/docs/mcp/claude"
+        }
+      ],
+      "servers": [
+        {
+          "name": "HeyGen MCP",
+          "transport": "remote",
+          "auth": [
+            "oauth"
+          ],
+          "access": "read_write",
+          "plan": "unknown",
+          "docs_url": "https://developers.heygen.com/docs/mcp"
+        }
+      ],
+      "capabilities": [
+        {
+          "kind": "read",
+          "fr": "Voir tes vidéos, tes avatars, tes voix et tes crédits",
+          "en": "See your videos, avatars, voices and credits"
+        },
+        {
+          "kind": "write",
+          "fr": "Créer une vidéo, un avatar ou une voix ; traduire une vidéo",
+          "en": "Create a video, an avatar or a voice; translate a video"
+        },
+        {
+          "kind": "delete",
+          "fr": "Supprimer une vidéo, un avatar ou une traduction, sans retour possible",
+          "en": "Delete a video, an avatar or a translation, with no way back"
+        }
+      ],
+      "setup": [
+        {
+          "assistant": "claude",
+          "how": "url"
+        },
+        {
+          "assistant": "chatgpt",
+          "how": "plugin"
+        },
+        {
+          "assistant": "other",
+          "how": "url"
+        }
+      ],
+      "safeguards": []
+    }
   },
   "fr": {
     "verdict": {
@@ -55,7 +134,11 @@
       "Dubber vidéos existantes multilingue.",
       "Générer contenu internal training auto."
     ],
-    "relevant_for": ["Marketing teams", "Équipes product", "Creators contenu"]
+    "relevant_for": [
+      "Marketing teams",
+      "Équipes product",
+      "Creators contenu"
+    ]
   },
   "en": {
     "verdict": {
