@@ -65,6 +65,13 @@
 - Kit : sa page pour développeurs dit que l'assistant n'envoie jamais, son aide parle d'un envoi confirmé dans Kit. La fiche retient le point commun : rien ne part sans un clic dans Kit.
 - Reste à faire : construction et tests complets, puis fichiers llms.
 
+## 29/12/2026 : Cursor devient Grok Build
+
+- Vérifié le 29/12/2026 sur les sites officiels : cursor.com affiche « Cursor is now Grok Build », et ses pages de documentation et de prix redirigent vers docs.grok.com et grok.com. Même produit, nouveau nom. La date du 30/11/2026 vient de la presse.
+- Fiche `cursor` : nom « Grok Build (ex-Cursor) », textes et SEO en français et en anglais, adresse inchangée. Prix des nouveaux clients : Plus à 8 $, Premium à 30 $, Super à 100 $, Ultra à 200 $. Les modèles tiers se paient en plus. Les anciens plans continuent sans être vendus.
+- Fiches MCP et skills : nom et source du client mis à jour. `~/.cursor/mcp.json` et le lien `cursor://` restent documentés par l'éditeur ; personne ne les a essayés depuis le changement.
+- Reste à faire : le comparatif avec GitHub Copilot, la page dev freelance et les stacks parlent encore de Cursor, avec un calcul d'économies devenu faux pour les nouveaux clients. La fiche `grok` affiche aussi d'anciens plans SuperGrok, qui ne sont plus vendus.
+
 ## 2026-12-28 · Confiance · Ne rien afficher qu'on ne puisse prouver (branche `claude/project-thread-pb6o88`, local)
 
 - Demande de Michael : gagner en notoriété et en sérieux face à Toolfolio, son concurrent principal.

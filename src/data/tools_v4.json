@@ -55713,16 +55713,16 @@
   },
   {
     "id": "cursor",
-    "name": "Cursor",
+    "name": "Grok Build (ex-Cursor)",
     "tool_type": "metier",
     "substitutable": false,
     "bundle_parent": null,
     "category": "ai-general",
-    "shortDescription": "Éditeur de code natif IA (fork de VS Code) avec éditions multi-fichiers Composer, mode Agent autonome et accès à plusieurs modèles de pointe.",
-    "defaultMonthlyPrice": 17.17,
+    "shortDescription": "Grok Build, l'ancien Cursor : éditeur de code IA basé sur VS Code, avec un agent qui modifie plusieurs fichiers et des modèles Grok inclus.",
+    "defaultMonthlyPrice": 6.87,
     "pricing": {
-      "free": "Plan gratuit : Plan Hobby : requêtes Agent limitées, accès à Composer, sans carte bancaire requise.",
-      "paid": "Dès 20 $/mois, plan Pro."
+      "free": "Plan gratuit : agent, chat et complétion avec un usage limité.",
+      "paid": "Dès 8 $/mois, plan Plus."
     },
     "covers": [
       "automatisation",
@@ -55743,15 +55743,15 @@
     "personas": [
       "THEO"
     ],
-    "affiliateLink": "https://cursor.com",
+    "affiliateLink": "https://grok.com/product/build",
     "verdict": {
       "keepIf": [
-        "Tu es développeur et tu veux un assistant IA avec un contexte complet sur la base de code et un mode agentique, pas seulement de l'autocomplétion ligne par ligne."
+        "Tu codes chaque jour et tu veux un agent qui lit tout ton projet, pas seulement une complétion ligne par ligne."
       ],
       "avoidIf": [
-        "Tu veux un coût fixe totalement prévisible, car un usage intensif des modèles de pointe déclenche une facturation au-delà du montant inclus dans le plan."
+        "Tu codes surtout avec Claude ou GPT : dans Grok Build, ils se paient en plus de l'abonnement, dès la première requête."
       ],
-      "threshold": "À 20 $/mois pour Pro, ça devient rentable dès que la limite de requêtes Agent du plan gratuit Hobby devient un frein quotidien."
+      "threshold": "À 8 $/mois, Plus suffit si les modèles Grok te conviennent. Pour Claude ou GPT, il faut Premium à 30 $/mois, plus un crédit prépayé."
     },
     "timeGainedHoursPerMonth": 12,
     "freeAlternative": null,
@@ -55760,40 +55760,44 @@
     "host_app": null,
     "ia_use_case": null,
     "slug": "cursor",
-    "shortDescriptionEn": "AI-native code editor (VS Code fork) with multi-file Composer edits, an autonomous Agent mode and access to several frontier models.",
-    "description": "Éditeur de code IA natif (basé VS Code) avec Composer (multi-fichiers), Agent mode, indexation codebase, accès aux modèles Claude/GPT-4o/Gemini et MCP intégré.\n\nFonctions clés : Édition multi-fichiers (Composer) ; Agent mode autonome (background tasks) ; Indexation et compréhension codebase ; Choix de modèles IA (Claude, GPT-4o, Gemini, o1) ; MCP natif pour outils externes.\n\nCursor s'impose pour développeurs VS Code qui veulent une IA intégrée ; pour un usage ponctuel, les extensions VS Code IA suffisent.",
-    "longDescription": "Cursor est un éditeur de code natif IA construit comme un fork de VS Code, avec Composer pour les éditions multi-fichiers et un mode Agent autonome. L'indexation de toute la base de code permet à l'IA de raisonner sur l'ensemble du projet, et le support natif MCP connecte des outils externes directement à l'éditeur.\n\nLe plan gratuit Hobby a des requêtes Agent limitées ; Pro coûte 20 $/mois pour des limites étendues et l'accès à plusieurs modèles de pointe (Claude, GPT, Gemini, Grok). Un usage important au-delà du montant inclus est facturé séparément, a posteriori. Il convient à un développeur qui veut un assistant de code IA comprenant toute la base de code, pas seulement l'autocomplétion d'un fichier.",
-    "longDescriptionEn": "Cursor is an AI-native code editor built as a VS Code fork, with Composer for multi-file edits and an autonomous Agent mode. Codebase-wide indexing lets the AI reason about the whole project rather than just the open file, and native MCP support connects external tools directly to the editor.\n\nThe free Hobby plan has limited Agent requests; Pro is $20/month for extended limits and access to multiple frontier models (Claude, GPT, Gemini, Grok). Heavy usage beyond a plan's included amount is billed separately, in arrears. It fits a developer who wants an AI coding assistant that understands the whole codebase, not just autocomplete in one file.",
+    "shortDescriptionEn": "Grok Build, formerly Cursor: an AI code editor built on VS Code, with an agent that edits several files and Grok models included.",
+    "description": "Grok Build est le nouveau nom de Cursor depuis le 30 novembre 2026. C'est un éditeur de code IA basé sur VS Code, avec un agent qui modifie plusieurs fichiers.\n\nFonctions clés : agent sur plusieurs fichiers ; compréhension du projet entier ; modèles Grok et Composer inclus ; Claude, GPT et Gemini en supplément ; serveurs MCP pour les outils externes.\n\nIl convient aux développeurs qui veulent une IA dans leur éditeur. Pour un usage ponctuel, une extension VS Code suffit.",
+    "longDescription": "Grok Build est le nouveau nom de Cursor depuis le 30 novembre 2026. Le produit reste le même : un éditeur de code IA basé sur VS Code, avec un agent qui travaille sur plusieurs fichiers. Il lit l'ensemble du projet et se branche à des outils externes par MCP. Tes réglages MCP restent dans le dossier .cursor.\n\nLes nouveaux clients passent par The X Subscription, un abonnement commun à Grok, Grok Build et X. Le plan gratuit est limité et Plus coûte 8 $/mois. Claude, GPT et Gemini ne sont plus compris : ils demandent Premium, à 30 $/mois, et se paient en plus au prix de leur API. Si tu avais déjà un plan Cursor, il continue au même prix tant que tu ne le changes pas.",
+    "longDescriptionEn": "Grok Build is the new name of Cursor since 30 November 2026. The product is the same: an AI code editor built on VS Code, with an agent that works across several files. It reads the whole project and connects to external tools through MCP. Your MCP settings stay in the .cursor folder.\n\nNew customers go through The X Subscription, one plan for Grok, Grok Build and X. The free plan is limited and Plus costs $8/month. Claude, GPT and Gemini are no longer included: they need Premium, at $30/month, and are paid on top at their API price. If you already had a Cursor plan, it continues at the same price until you change it.",
     "pricingEn": {
-      "free": "Free plan: Hobby plan: limited Agent requests, access to Composer, no credit card required.",
-      "paid": "From $20/mo, Pro plan."
+      "free": "Free plan: agent, chat and completion with limited usage.",
+      "paid": "From $8/mo, Plus plan."
     },
     "pricing_v5": {
       "cautions": [
-        "La tarification à l'usage permet de continuer au-delà de l'usage de modèle inclus, facturé a posteriori ; les prix excluent les taxes."
+        "Les modèles tiers (Claude, GPT, Gemini) se paient en plus, au prix de leur API, à partir de Premium.",
+        "Les anciens plans Cursor continuent pour leurs abonnés, mais ne sont plus vendus.",
+        "Les prix excluent les taxes."
       ],
-      "verified_on": "2026-09-25",
-      "source_domain": "cursor.com",
+      "verified_on": "2026-12-29",
+      "source_domain": "docs.grok.com",
       "usage_sensitive": false,
       "compare_plan_kind": "seat",
-      "compare_plan_name": "Pro",
+      "compare_plan_name": "Plus",
       "price_reliability": "high",
       "location_sensitive": false,
-      "official_source_url": "https://cursor.com/pricing",
+      "official_source_url": "https://docs.grok.com/x-subscription/pricing",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 17.17,
+      "compare_price_monthly_eur": 6.87,
       "cautionsEn": [
-        "Usage-based pricing allows continued access beyond included model usage, billed in arrears; prices exclude taxes."
+        "Third-party models (Claude, GPT, Gemini) are paid on top, at their API price, from Premium up.",
+        "Former Cursor plans continue for their subscribers but are no longer sold.",
+        "Prices exclude taxes."
       ],
       "plans": [
         {
-          "planKey": "hobby",
-          "displayName": "Hobby",
+          "planKey": "free",
+          "displayName": "Free",
           "summary": null,
           "featureHighlights": [
-            "Requêtes Agent limitées par mois"
+            "Agent, chat et complétion avec un usage limité"
           ],
-          "detailsSourceUrl": "https://cursor.com/pricing",
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
           "pricingUnit": "seat",
           "isFree": true,
           "isComparePlan": false,
@@ -55803,57 +55807,117 @@
           "billingCommitment": "monthly",
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
-          "planKey": "pro",
-          "displayName": "Pro",
-          "summary": "Par utilisateur.",
+          "planKey": "plus",
+          "displayName": "Plus",
+          "summary": null,
           "featureHighlights": [
-            "Limites Agent étendues et accès aux modèles de pointe"
+            "Modèles Grok et Composer inclus, sans agents cloud ni modèles tiers"
           ],
-          "detailsSourceUrl": "https://cursor.com/pricing",
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
           "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 20,
+          "nativeAmount": 8,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "premium",
+          "displayName": "Premium",
+          "summary": null,
+          "featureHighlights": [
+            "4 fois l'usage de Plus, agents cloud, modèles tiers payés en plus"
+          ],
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 30,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "ht",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "super",
+          "displayName": "Super",
+          "summary": null,
+          "featureHighlights": [
+            "15 fois l'usage de Plus et accès prioritaire aux heures chargées"
+          ],
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 100,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "ht",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "ultra",
+          "displayName": "Ultra",
+          "summary": null,
+          "featureHighlights": [
+            "50 fois l'usage de Plus et accès en premier aux nouveautés"
+          ],
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 200,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "ht",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
           "planKey": "teams",
           "displayName": "Teams",
-          "summary": "Par utilisateur.",
+          "summary": "Par utilisateur, siège Premium.",
           "featureHighlights": [
-            "Facturation et administration centralisées, marketplace d'équipe, agents cloud partagés, SSO SAML/OIDC"
+            "Facturation centralisée et niveaux de siège au choix"
           ],
-          "detailsSourceUrl": "https://cursor.com/pricing",
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
           "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 40,
+          "nativeAmount": 30,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
           "planKey": "enterprise",
           "displayName": "Enterprise",
-          "summary": "Sur devis. Par utilisateur.",
+          "summary": "Sur devis.",
           "featureHighlights": [
-            "Usage mutualisé, SCIM, contrôles d'accès, journaux d'audit, support prioritaire"
+            "Usage mutualisé, SCIM et journaux d'audit"
           ],
-          "detailsSourceUrl": "https://cursor.com/pricing",
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
           "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": false,
@@ -55863,12 +55927,12 @@
           "billingCommitment": null,
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
       ]
     },
-    "websiteUrl": "https://cursor.com",
+    "websiteUrl": "https://grok.com/product/build",
     "logo": "",
     "seo": {
       "aiAngle": {
@@ -55877,29 +55941,29 @@
           "github-copilot",
           "windsurf"
         ],
-        "augmentEn": "Cursor IS an AI product: it's a code editor that predicts, completes and rewrites from your natural-language instructions, with an agent able to edit multiple files at once. AI isn't an add-on here, it's the entire product.",
-        "augmentFr": "Cursor EST un produit IA : c'est un éditeur de code qui prédit, complète et réécrit à partir de tes instructions en langage naturel, avec un agent capable de modifier plusieurs fichiers d'un coup. L'IA n'est pas une option ici, c'est le produit entier.",
-        "replaceEn": "Replace Cursor with a general AI? No, it's already a specialized AI for code, with project context, repo indexing and terminal/Git integration that ChatGPT doesn't have natively. The real choice is between Cursor, GitHub Copilot and Windsurf. Verdict: Cursor doesn't replace a developer, but it has redefined what coding means in 2026.",
-        "replaceFr": "Remplacer Cursor par une IA généraliste ? Non, c'est déjà une IA spécialisée pour le code, avec le contexte du projet, l'indexation du repo et l'intégration terminal/Git que ChatGPT n'a pas nativement. Le vrai choix se joue entre Cursor, GitHub Copilot et Windsurf. Verdict : Cursor ne remplace pas un développeur, mais il a redéfini ce que veut dire coder en 2026."
+        "augmentEn": "Grok Build IS an AI product: the former Cursor completes and rewrites your code from natural-language instructions. Its agent can edit several files at once.",
+        "augmentFr": "Grok Build EST un produit IA : l'ancien Cursor complète et réécrit ton code à partir d'instructions en langage naturel. Son agent peut modifier plusieurs fichiers d'un coup.",
+        "replaceEn": "Replace Grok Build with a general AI? No, it knows your project and works directly in your files. The real choice is with GitHub Copilot, Windsurf or Claude Code. Verdict: it doesn't replace a developer, it takes repetitive work off their plate.",
+        "replaceFr": "Remplacer Grok Build par une IA généraliste ? Non, il connaît ton projet et travaille directement dans tes fichiers. Le vrai choix se joue avec GitHub Copilot, Windsurf ou Claude Code. Verdict : il ne remplace pas un développeur, il lui retire du travail répétitif."
       },
-      "idealForFr": "Développeurs qui veulent un éditeur de code natif IA avec du contexte sur toute la base de code et un mode Agent autonome, pas seulement de l'autocomplétion en ligne.",
-      "idealForEn": "Developers who want an AI-native coding editor with codebase-wide context and an autonomous Agent mode, not just inline autocomplete.",
-      "presentationTitleEn": "Cursor: the AI code editor with Agent mode",
-      "presentationTitleFr": "Cursor : l'éditeur de code IA avec mode Agent",
-      "presentationMetaDescriptionEn": "Cursor is an AI code editor built on VS Code, with codebase-wide context, multi-file edits, an Agent mode and several frontier models. Pro from {price}/mo.",
-      "presentationMetaDescriptionFr": "Cursor est un éditeur de code IA basé sur VS Code : contexte du projet entier, éditions multifichiers, mode Agent et plusieurs modèles. Dès {price}/mois.",
-      "prixTitleEn": "Cursor pricing: free Hobby, Pro {price}/mo",
-      "prixTitleFr": "Prix de Cursor : Hobby gratuit, Pro à {price}/mois",
-      "prixMetaDescriptionEn": "Cursor pricing: Hobby is free with limited Agent requests, Pro at {price}/mo includes a usage amount, and heavy model use beyond it is billed after.",
-      "prixMetaDescriptionFr": "Prix de Cursor : Hobby gratuit avec requêtes Agent limitées, Pro à {price}/mois inclut un volume d'usage, et l'usage au-delà est facturé ensuite.",
-      "altTitleEn": "Cursor alternatives: GitHub Copilot, Zed, Windsurf",
-      "altTitleFr": "Alternatives à Cursor : GitHub Copilot, Zed, Windsurf",
-      "altMetaDescriptionEn": "Want a flatter, more predictable AI coding bill than Cursor's usage overage? GitHub Copilot, Zed and Windsurf compared on price and features.",
-      "altMetaDescriptionFr": "Envie d'une facture plus prévisible que les dépassements à l'usage de Cursor ? GitHub Copilot, Zed et Windsurf comparés sur le prix et les fonctions.",
-      "avisTitleEn": "Cursor review: AI with your whole codebase",
-      "avisTitleFr": "Avis Cursor : l'IA qui connaît tout ton code",
-      "avisMetaDescriptionEn": "Cursor review, rated {rating}: real project context and an agent mode for daily coding; heavy frontier-model use can push the bill past Pro.",
-      "avisMetaDescriptionFr": "Avis Cursor, noté {rating} : un vrai contexte projet et un mode agent pour coder au quotidien ; un usage intensif des modèles fait dépasser Pro."
+      "idealForFr": "Développeurs qui veulent un éditeur de code avec un agent IA qui lit tout le projet, et que les modèles Grok satisfont.",
+      "idealForEn": "Developers who want a code editor with an AI agent that reads the whole project, and who are happy with Grok models.",
+      "presentationTitleEn": "Grok Build (formerly Cursor): the AI code editor",
+      "presentationTitleFr": "Grok Build (ex-Cursor) : l'éditeur de code IA",
+      "presentationMetaDescriptionEn": "Cursor is now called Grok Build. What changes for the AI code editor: the name, plans from {price}/mo, and Claude or GPT paid on top of your plan.",
+      "presentationMetaDescriptionFr": "Cursor s'appelle maintenant Grok Build. Ce qui change pour l'éditeur de code IA : le nom, les plans dès {price}/mois, et Claude ou GPT payés en plus.",
+      "prixTitleEn": "Grok Build (formerly Cursor) pricing: from {price}/mo",
+      "prixTitleFr": "Prix de Grok Build (ex-Cursor) : dès {price}/mois",
+      "prixMetaDescriptionEn": "Grok Build pricing, formerly Cursor: limited free plan, Plus at {price}/mo, Claude and GPT paid on top. Former Cursor plans continue as they are.",
+      "prixMetaDescriptionFr": "Prix de Grok Build, l'ancien Cursor : plan gratuit limité, Plus à {price}/mois, Claude et GPT en supplément. Les anciens plans Cursor continuent.",
+      "altTitleEn": "Cursor (Grok Build) alternatives: Copilot, Zed, Windsurf",
+      "altTitleFr": "Alternatives à Cursor (Grok Build) : Copilot, Zed",
+      "altMetaDescriptionEn": "Cursor became Grok Build, where Claude or GPT are paid on top. GitHub Copilot, Zed and Windsurf compared on price and features.",
+      "altMetaDescriptionFr": "Cursor est devenu Grok Build, et Claude ou GPT s'y paient en plus. GitHub Copilot, Zed et Windsurf comparés sur le prix et les fonctions.",
+      "avisTitleEn": "Grok Build (formerly Cursor) review: AI in your code",
+      "avisTitleFr": "Avis Grok Build (ex-Cursor) : l'IA dans ton code",
+      "avisMetaDescriptionEn": "Grok Build review, formerly Cursor, rated {rating}: an agent that reads your whole project for daily coding; Claude and GPT are paid on top.",
+      "avisMetaDescriptionFr": "Avis Grok Build, l'ancien Cursor, noté {rating} : un agent qui lit tout ton projet pour coder au quotidien ; Claude et GPT se paient en plus."
     },
     "articles": [],
     "soloRelevance": "high",
@@ -55918,35 +55982,35 @@
     ],
     "verdictEn": {
       "keepIf": [
-        "You're a developer who wants an AI assistant with full codebase context and an agentic mode, not just line-by-line autocomplete."
+        "You code every day and want an agent that reads your whole project, not just line-by-line completion."
       ],
       "avoidIf": [
-        "You want a fully predictable flat cost, since heavy frontier-model usage triggers billing beyond the plan's included amount."
+        "You mostly code with Claude or GPT: in Grok Build, they are paid on top of the subscription, from the first request."
       ],
-      "threshold": "At $20/month for Pro, it pays off once the free Hobby plan's Agent request limit becomes a daily blocker."
+      "threshold": "At $8/month, Plus is enough if Grok models suit you. For Claude or GPT, you need Premium at $30/month, plus prepaid credit."
     },
     "pros": [
-      "L'indexation de toute la base de code donne à l'IA un vrai contexte projet, pas seulement le fichier ouvert.",
-      "Accès à plusieurs modèles de pointe depuis une seule interface, avec support natif MCP pour les outils externes."
+      "L'agent lit l'ensemble du projet, pas seulement le fichier ouvert.",
+      "Les outils externes se branchent par MCP, et les réglages faits du temps de Cursor restent lus."
     ],
     "prosEn": [
-      "Codebase-wide indexing gives the AI real project context, not just the open file.",
-      "Access to several frontier models from one interface, with native MCP support for external tools."
+      "The agent reads the whole project, not just the open file.",
+      "External tools connect through MCP, and settings made in the Cursor days are still read."
     ],
     "cons": [
-      "Les limites de requêtes Agent du plan gratuit Hobby le rendent inadapté à un usage intensif quotidien.",
-      "La facturation à l'usage au-delà du montant inclus dans le plan peut ajouter un coût imprévisible."
+      "Le plan gratuit limite l'usage de l'agent : c'est trop peu pour coder toute la journée.",
+      "Claude, GPT et Gemini ne sont pas compris : ils se paient en plus, à partir du plan Premium."
     ],
     "consEn": [
-      "The free Hobby plan's Agent request limits make it unsuitable for daily heavy use.",
-      "Usage-based billing beyond the plan's included amount can add unpredictable cost."
+      "The free plan limits agent usage: too little to code all day.",
+      "Claude, GPT and Gemini are not included: they are paid on top, from the Premium plan up."
     ],
     "useCases": [
-      "Cas d'usage : utiliser le mode Agent pour implémenter une fonctionnalité multi-fichiers dans toute la base de code à partir d'une description en langage naturel, plutôt que d'éditer chaque fichier à la main.",
+      "Cas d'usage : demander à l'agent d'ajouter une fonction qui touche plusieurs fichiers, puis relire ses changements avant de les garder.",
       "Cas d'usage : connecter un outil externe via le support natif MCP pour que l'IA agisse directement sur les données du projet (suivi de tickets, base de données) depuis l'éditeur."
     ],
     "useCasesEn": [
-      "Use case: use Agent mode to implement a multi-file feature across the codebase from a natural-language description instead of editing each file by hand.",
+      "Use case: ask the agent to add a feature that touches several files, then review its changes before keeping them.",
       "Use case: connect an external tool via native MCP support so the AI can act on project data (issue tracker, database) directly from the editor."
     ],
     "downgradePlan": null,
@@ -55980,31 +56044,33 @@
     ],
     "lifecycle": {
       "status": "active",
-      "note": "cursor.sh now redirects to cursor.com.",
-      "checkedOn": "2026-09-25"
+      "note": "Cursor renamed Grok Build on 2026-11-30; docs and pricing pages now redirect to docs.grok.com and grok.com.",
+      "checkedOn": "2026-12-29"
     },
     "pricing_v5En": {
-      "compare_price_monthly_eur": 17.17,
-      "compare_plan_name": "Pro",
+      "compare_price_monthly_eur": 6.87,
+      "compare_plan_name": "Plus",
       "compare_plan_kind": "seat",
       "price_reliability": "high",
       "verification_status": "official_explicit",
-      "verified_on": "2026-09-25",
-      "official_source_url": "https://cursor.com/pricing",
-      "source_domain": "cursor.com",
+      "verified_on": "2026-12-29",
+      "official_source_url": "https://docs.grok.com/x-subscription/pricing",
+      "source_domain": "docs.grok.com",
       "usage_sensitive": false,
       "cautions": [
-        "Usage-based pricing allows continued access beyond included model usage, billed in arrears; prices exclude taxes."
+        "Third-party models (Claude, GPT, Gemini) are paid on top, at their API price, from Premium up.",
+        "Former Cursor plans continue for their subscribers but are no longer sold.",
+        "Prices exclude taxes."
       ],
       "plans": [
         {
-          "planKey": "hobby",
-          "displayName": "Hobby",
+          "planKey": "free",
+          "displayName": "Free",
           "summary": null,
           "featureHighlights": [
-            "Limited Agent requests per month"
+            "Agent, chat and completion with limited usage"
           ],
-          "detailsSourceUrl": "https://cursor.com/pricing",
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
           "pricingUnit": "seat",
           "isFree": true,
           "isComparePlan": false,
@@ -56014,57 +56080,117 @@
           "billingCommitment": "monthly",
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
-          "planKey": "pro",
-          "displayName": "Pro",
-          "summary": "Per user.",
+          "planKey": "plus",
+          "displayName": "Plus",
+          "summary": null,
           "featureHighlights": [
-            "Extended Agent limits and frontier model access"
+            "Grok and Composer models included, without cloud agents or third-party models"
           ],
-          "detailsSourceUrl": "https://cursor.com/pricing",
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
           "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": true,
-          "nativeAmount": 20,
+          "nativeAmount": 8,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "premium",
+          "displayName": "Premium",
+          "summary": null,
+          "featureHighlights": [
+            "4x Plus usage, cloud agents, third-party models paid on top"
+          ],
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 30,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "ht",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "super",
+          "displayName": "Super",
+          "summary": null,
+          "featureHighlights": [
+            "15x Plus usage and priority access at peak times"
+          ],
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 100,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "ht",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "ultra",
+          "displayName": "Ultra",
+          "summary": null,
+          "featureHighlights": [
+            "50x Plus usage and earliest access to new features"
+          ],
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 200,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "ht",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
           "planKey": "teams",
           "displayName": "Teams",
-          "summary": "Per user.",
+          "summary": "Per user, Premium seat.",
           "featureHighlights": [
-            "Centralized billing/admin, team marketplace, shared cloud agents, SAML/OIDC SSO"
+            "Centralised billing and a choice of seat tiers"
           ],
-          "detailsSourceUrl": "https://cursor.com/pricing",
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
           "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 40,
+          "nativeAmount": 30,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
           "planKey": "enterprise",
           "displayName": "Enterprise",
-          "summary": "Custom quote. Per user.",
+          "summary": "Custom quote.",
           "featureHighlights": [
-            "Pooled usage, SCIM, access controls, audit logs, priority support"
+            "Pooled usage, SCIM and audit logs"
           ],
-          "detailsSourceUrl": "https://cursor.com/pricing",
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
           "pricingUnit": "seat",
           "isFree": false,
           "isComparePlan": false,
@@ -56074,8 +56200,8 @@
           "billingCommitment": null,
           "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-09-25",
-          "lastConfirmedOn": "2026-09-25"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
       ]
     },
@@ -56086,17 +56212,17 @@
       "puissance": 5,
       "reversibilite": 3,
       "evidence": {
-        "valeurAjoutee": "Pro coûte 20 $/mois pour des limites Agent étendues et l'accès à plusieurs modèles de pointe depuis une seule interface, un bon retour pour l'outil de code quotidien d'un développeur.",
-        "simplicite": "En tant que fork de VS Code, il fonctionne immédiatement pour quiconque connaît déjà VS Code, sans carte bancaire requise pour essayer le plan gratuit Hobby.",
-        "utilisation": "Composer et le mode Agent réalisent des éditions multi-fichiers sur toute la base de code comme promis, sans nécessiter d'outil séparé pour raisonner sur l'ensemble du projet.",
-        "puissance": "Combine indexation de toute la base de code, mode Agent autonome, plusieurs modèles de pointe et support natif MCP dans un seul éditeur, un ensemble de fonctionnalités qui fait référence dans la catégorie.",
+        "valeurAjoutee": "Plus coûte 8 $/mois avec les modèles Grok inclus. Claude et GPT demandent Premium à 30 $/mois et se paient en plus.",
+        "simplicite": "Basé sur VS Code, il reprend des repères connus, et un plan gratuit permet de commencer.",
+        "utilisation": "L'agent modifie plusieurs fichiers et tient compte de tout le projet, sans outil séparé.",
+        "puissance": "Réunit compréhension du projet, agent autonome, choix de modèles et serveurs MCP dans un seul éditeur.",
         "reversibilite": "Note neutre : l'export des réglages ou le retour vers VS Code standard en gardant la base de code intacte ne figure pas dans les sources relevées."
       },
       "evidenceEn": {
-        "valeurAjoutee": "Pro is $20/month for extended Agent limits and access to multiple frontier models from one interface, a strong return for a developer's daily coding tool.",
-        "simplicite": "As a VS Code fork, it works immediately for anyone familiar with VS Code, with no credit card required to try the free Hobby plan.",
-        "utilisation": "Composer and Agent mode deliver codebase-wide, multi-file edits as promised, without needing a separate tool to reason about the whole project.",
-        "puissance": "Combines codebase-wide indexing, an autonomous Agent mode, multiple frontier models and native MCP support in one editor, a category-leading feature set.",
+        "valeurAjoutee": "Plus is $8/month with Grok models included. Claude and GPT need Premium at $30/month and are paid on top.",
+        "simplicite": "Built on VS Code, it keeps familiar landmarks, and a free plan lets you start.",
+        "utilisation": "The agent edits several files and takes the whole project into account, without a separate tool.",
+        "puissance": "Brings project understanding, an autonomous agent, a choice of models and MCP servers into one editor.",
         "reversibilite": "Neutral score: exporting settings or switching back to plain VS Code with the underlying codebase intact is not detailed in the collected sources."
       },
       "lastActivityVerifiedOn": null,
@@ -56108,8 +56234,8 @@
     },
     "research": {
       "dossier": "research/dossiers/cursor.json",
-      "researchedOn": "2026-09-25",
-      "sources": 1
+      "researchedOn": "2026-12-29",
+      "sources": 8
     }
   },
   {

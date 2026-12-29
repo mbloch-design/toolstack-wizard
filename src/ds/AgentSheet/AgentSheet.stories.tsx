@@ -60,7 +60,7 @@ const assertHeadings = async (root: HTMLElement) => {
 
 const times = (root: HTMLElement, text: RegExp) => ((root.textContent ?? "").match(new RegExp(text.source, "g")) ?? []).length;
 
-/** The head, then plugging, before any technique; each fact said once; the steps for Claude, then Cursor. */
+/** The head, then plugging, before any technique; each fact said once; the steps for Claude, then Grok Build. */
 export const Notion: Story = {
   ...server("notion", "Notion"),
   play: async ({ canvas, canvasElement, globals }) => {
@@ -122,10 +122,10 @@ export const Notion: Story = {
     // Tabs (step 8c): the assistants, then « Outil de code ▾ » and its menu.
     await expect(canvas.getByRole("tab", { name: /Claude/ })).toHaveAttribute("aria-selected", "true");
     await userEvent.click(canvas.getByRole("tab", { name: fr ? /Outil de code/ : /Coding tool/ }));
-    await userEvent.click(screen.getByRole("menuitemradio", { name: "Cursor" }));
+    await userEvent.click(screen.getByRole("menuitemradio", { name: "Grok Build (ex-Cursor)" }));
     await waitFor(() => expect(document.body.style.pointerEvents).not.toBe("none"));
     // A direct link is the step's main action; the copy goes just under it.
-    await expect(canvas.getByRole("link", { name: fr ? "Ouvrir dans Cursor" : "Open in Cursor" })).toHaveAttribute("href", expect.stringMatching(/^cursor:\/\/anysphere\.cursor-deeplink\/mcp\/install/));
+    await expect(canvas.getByRole("link", { name: fr ? "Ouvrir dans Grok Build (ex-Cursor)" : "Open in Grok Build (ex-Cursor)" })).toHaveAttribute("href", expect.stringMatching(/^cursor:\/\/anysphere\.cursor-deeplink\/mcp\/install/));
     await expect(canvas.getByRole("button", { name: fr ? "ou copier la configuration" : "or copy the configuration" })).toBeVisible();
     await userEvent.click(canvas.getByRole("tab", { name: /Cursor/ }));
     await userEvent.click(screen.getByRole("menuitemradio", { name: fr ? "Adresse du serveur (autre outil)" : "Server address (another tool)" }));

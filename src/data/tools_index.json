@@ -10914,7 +10914,7 @@
   {
     "id": "cursor",
     "slug": "cursor",
-    "name": "Cursor",
+    "name": "Grok Build (ex-Cursor)",
     "toolTrimRating": {
       "valeurAjoutee": 4,
       "simplicite": 4,
@@ -10925,26 +10925,26 @@
       "lastActivityVerifiedOn": null
     },
     "categoryId": "ai-general",
-    "shortDescription": "Éditeur de code natif IA (fork de VS Code) avec éditions multi-fichiers Composer, mode Agent autonome et accès à plusieurs modèles de pointe.",
-    "shortDescriptionEn": "AI-native code editor (VS Code fork) with multi-file Composer edits, an autonomous Agent mode and access to several frontier models.",
+    "shortDescription": "Grok Build, l'ancien Cursor : éditeur de code IA basé sur VS Code, avec un agent qui modifie plusieurs fichiers et des modèles Grok inclus.",
+    "shortDescriptionEn": "Grok Build, formerly Cursor: an AI code editor built on VS Code, with an agent that edits several files and Grok models included.",
     "pricing": {
-      "free": "Plan gratuit : Plan Hobby : requêtes Agent limitées, accès à Composer, sans carte bancaire requise.",
-      "paid": "Dès 20 $/mois, plan Pro."
+      "free": "Plan gratuit : agent, chat et complétion avec un usage limité.",
+      "paid": "Dès 8 $/mois, plan Plus."
     },
     "pricingEn": {
-      "free": "Free plan: Hobby plan: limited Agent requests, access to Composer, no credit card required.",
-      "paid": "From $20/mo, Pro plan."
+      "free": "Free plan: agent, chat and completion with limited usage.",
+      "paid": "From $8/mo, Plus plan."
     },
-    "defaultMonthlyPrice": 17.17,
-    "compareMonthlyPrice": 17.17,
+    "defaultMonthlyPrice": 6.87,
+    "compareMonthlyPrice": 6.87,
     "nativePrices": [
       {
-        "amount": 20,
+        "amount": 8,
         "currency": "USD",
         "period": "monthly"
       }
     ],
-    "affiliateLink": "https://cursor.com",
+    "affiliateLink": "https://grok.com/product/build",
     "ogImageUrl": "https://cursor.com/marketing-static/_next/image?url=https%3A%2F%2Fptht05hbb1ssoooe.public.blob.vercel-storage.com%2Fassets%2Fmisc%2Fasset-cc24ca462279ca23250c.jpg&w=3840&q=70",
     "tool_type": "metier",
     "substitution_cluster_v2": "ai-code-assistant",

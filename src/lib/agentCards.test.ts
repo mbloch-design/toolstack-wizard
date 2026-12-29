@@ -45,7 +45,7 @@ describe("skill cards (step 5)", () => {
     const skills = index as unknown as { slug: string; everyone: boolean; agents: string[]; publisher: string }[];
     const foot = (slug: string) => skillFoot(skills.find((skill) => skill.slug === slug)!, "fr");
     expect(foot("notion-skills")).toEqual([{ kind: "ready", text: "Sans installation" }]);
-    expect(foot("figma-use")).toEqual([{ kind: "install", text: "Dans Claude Code, Codex, Cursor" }]);
+    expect(foot("figma-use")).toEqual([{ kind: "install", text: "Dans Claude Code, Codex, Grok Build" }]);
     for (const skill of skills) {
       const text = skillFoot(skill, "fr").map((fact) => fact.text).join(" ");
       expect(text).not.toMatch(/Savoir-faire/);
