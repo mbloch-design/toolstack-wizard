@@ -4,6 +4,8 @@ import { useSearchParams } from "react-router-dom";
 import { Link } from "@/lib/routerLinks";
 import Breadcrumb from "@/components/Breadcrumb";
 import ToolLogo from "@/components/ToolLogo";
+import { FastTrackHint, FastTrackOffer, FastTrackReturn } from "@/components/FastTrack";
+import { fastTrackOpen, isFastTrackReturn } from "@/lib/fastTrackSite";
 import { useLang } from "@/hooks/useLang";
 import { ArrowRight, ArrowUpRight, Check, Clock, Copy, CreditCard, FileText, Gauge, Globe, Link2, Mail, Minus, PenLine, Scale, ShieldCheck, StarSolid, User } from "@/lib/icons";
 import { cleanupSeo, SEO_BASE, setHreflang, setSeoTags } from "@/lib/seo";
@@ -62,7 +64,7 @@ function readDrafts(): Submission[] {
   return drafts;
 }
 
-const SubmitToolPage = () => {
+const SubmitForm = () => {
   const { t, lang, prefix } = useLang();
   const [searchParams, setSearchParams] = useSearchParams();
   const [plan, setPlan] = useState<ReviewPlan>(null);
@@ -389,9 +391,10 @@ const SubmitToolPage = () => {
       <h1>{paid ? t("Votre fiche prioritaire est lancée.", "Your priority review is underway.") : t(`${submission.toolName || "Votre outil"} est dans la file de revue standard.`, `${submission.toolName || "Your tool"} is in the standard review queue.`)}</h1>
       <p>{paid
         ? t("Votre outil sera publié sous cinq jours ouvrés, sans badge requis. Le paiement n'influence ni le verdict ni le classement.", "Your tool will be published within five business days, with no badge required. Payment does not influence the verdict or ranking.")
-        : t("Compte environ 4 à 6 semaines : nous évaluons les outils dans l’ordre et ne publions que ceux que nous retenons. Gardez le badge sur votre site tant que votre demande est en attente.", "Allow about 4 to 6 weeks: we review tools in order and publish only the ones we select. Keep the badge on your site while your request is pending.")}</p>
+        : t("Comptez environ 4 à 6 semaines : nous évaluons les outils dans l’ordre et ne publions que ceux que nous retenons. Gardez le badge sur votre site tant que votre demande est en attente.", "Allow about 4 to 6 weeks: we review tools in order and publish only the ones we select. Keep the badge on your site while your request is pending.")}</p>
+      {!paid && fastTrackOpen && <div style={{ marginTop: "var(--space-xl)" }}><FastTrackOffer submissionId={submission.submissionId} toolUrl={submission.toolUrl} /></div>}
       {!paid && <aside className="sp-success-upsell" aria-labelledby="submit-success-upsell">
-        <h2 id="submit-success-upsell">{t("Vous voulez être en ligne sous 5 jours ouvrés ?", "Want it live within 5 business days?")}</h2>
+        <h2 id="submit-success-upsell">{t("Vous voulez être en ligne sous 5 jours ouvrés ?", "Want it live within 5 business days?")}</h2>
         <ul>
           <li><Link2 size={16} /><strong>{t("Lien dofollow depuis un site DR 43", "Dofollow link from a DR 43 site")}</strong></li>
           <li><Check size={16} />{t("Publication garantie, sans attente", "Publication guaranteed, no queue")}</li>
@@ -480,6 +483,7 @@ const SubmitToolPage = () => {
               <li><Minus size={16} />{t("Corrections factuelles après publication", "Fact fixes after publication")}</li>
               <li><Check size={16} />{t("Rédigée par notre équipe, note expliquée", "Written by our editors, score explained")}</li>
             </ul>
+            <FastTrackHint />
             <button type="button" className="sp-plan-free-link" onClick={() => choosePlan("free")}>{t("Rejoindre la revue standard →", "Join the standard review →")}</button>
           </article>
           <article className="sp-plan-card sp-plan-card--highlight">
@@ -626,6 +630,7 @@ const SubmitToolPage = () => {
           <details><summary>{t("Le lien est-il dofollow et permanent ?", "Is the link dofollow and permanent?")}</summary><p>{t(`Avec la fiche à ${price}, votre site officiel reçoit un lien dofollow ; les soumissions gratuites sont en nofollow. Le lien reste tant que la fiche est publiée et que l’URL demeure valide. ToolTrim peut mettre à jour ou retirer une fiche devenue obsolète ou non conforme.`, `With the ${price} review, your official site gets a dofollow link; free submissions are nofollow. It stays as long as the review is published and the URL is valid. ToolTrim may update or remove an outdated or non-compliant review.`)}</p></details>
           <details><summary>{t("Que vais-je recevoir exactement ?", "What exactly will I receive?")}</summary><p>{t("Une fiche complète rédigée par notre équipe : présentation, usages, tarifs, alternatives, note expliquée, verdict et lien vers votre site. Publiée en français et en anglais.", "A full review written by our editors: overview, use cases, pricing, alternatives, an explained score, our verdict and a link to your site. Published in French and English.")}</p></details>
           <details><summary>{t("Et si le délai de 5 jours est dépassé ?", "What if the 5-day deadline is missed?")}</summary><p>{t("Nous vous contactons directement et finalisons votre fiche en priorité. Les conditions de remboursement sont celles présentées par Creem au moment du paiement.", "We contact you directly and prioritise finishing your review. Refund terms are those shown by Creem at checkout.")}</p></details>
+          {fastTrackOpen && <details><summary>{t("À quoi sert le coupe-file ?", "What does the fast track do?")}</summary><p>{t("Une fois votre demande gratuite envoyée, vous pouvez la faire passer devant les autres pour 9 $, une seule fois. Nous répondons en 10 jours ouvrés et nous remboursons si votre outil n’est pas retenu. Le badge reste demandé, le lien reste en nofollow, et ni la publication ni la note n’en dépendent.", "Once your free request is sent, you can move it ahead of the others for $9, once. We answer within 10 business days and refund you if your tool is not selected. The badge is still required, the link stays nofollow, and neither publication nor score depends on it.")}</p></details>}
           <details><summary>{t("Puis-je mettre ma fiche à jour plus tard ?", "Can I update my review later?")}</summary><p>{t("Oui. Écrivez à contact@tooltrim.com avec ce qui a changé. Nous vérifions les mises à jour factuelles avant de les appliquer.", "Yes. Email contact@tooltrim.com with what changed. We verify factual updates before applying them.")}</p></details>
         </div>
       </section>
@@ -637,6 +642,12 @@ const SubmitToolPage = () => {
       </>}
     </div>
   </div>;
+};
+
+/** A fast-track payment comes back to the same address as the priority review, but it is about a request already sent. */
+const SubmitToolPage = () => {
+  const [searchParams] = useSearchParams();
+  return isFastTrackReturn(searchParams) ? <FastTrackReturn /> : <SubmitForm />;
 };
 
 export default SubmitToolPage;

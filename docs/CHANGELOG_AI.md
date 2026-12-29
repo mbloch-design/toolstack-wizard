@@ -1,3 +1,11 @@
+## 2026-12-29 · Soumission · Coupe-file à 9 $ pour l'offre gratuite (branche `claude/project-thread-gmdt7o`, local, éteint)
+
+- Décision de Michael : 9 $, réponse en 10 jours ouvrés, remboursé si l'outil est refusé. Le coupe-file vend la vitesse seulement ; la fiche à 29 $ reste la recommandée.
+- Proposé une fois la demande gratuite enregistrée, et en une ligne sous l'offre gratuite. L'ignorer ne change rien.
+- Paiement relu chez Creem par le serveur (`api/_fast-track.ts`, servi par `verify-payment` : toujours 12 fonctions). Back-office : section « Coupe-file », la plus urgente en premier.
+- Éteint tant que le produit Creem n'existe pas. Activation : `docs/EXPLOITATION_SOUMISSIONS.md`.
+- Vérifié : `typecheck`, `lint:ds`, tests API avec un vrai Redis local, tests de la page et du back-office, parcours FR et EN avec Creem simulé. Non lancés : construction complète, Storybook, e2e.
+
 ## 2026-12-29 · Ma stack · Une raison de revenir : échéances, puis alerte par e-mail (branche `claude/project-thread-pb6o88`, local)
 
 - Demande de Michael : des visiteurs qui reviennent et des comptes créés, pour les freelances. Le référencement est confié à Codex.

@@ -1,3 +1,4 @@
+import { fastTrackOpen } from "@/lib/fastTrackSite";
 import { useEffect } from "react";
 import { useLang } from "@/hooks/useLang";
 import { setSeoTags, setHreflang, cleanupSeo } from "@/lib/seo";
@@ -70,6 +71,10 @@ const TermsPage = () => {
                 "Le paiement ne constitue pas un droit automatique à la publication. Toute soumission reposant sur des informations fausses, incomplètes ou dissimulant la nature réelle du produit pourra être refusée ou retirée. Les frais correspondant au travail d'examen effectivement réalisé pourront être conservés dans les limites du droit applicable et des conditions de Creem.",
                 "Payment does not automatically entitle the submitter to publication. Submissions based on false or incomplete information, or that conceal the true nature of the product, may be rejected or removed. Fees corresponding to review work actually performed may be retained to the extent permitted by applicable law and Creem's terms."
               )}</p>
+              {fastTrackOpen && <p>{t(
+                "Le coupe-file accélère l'examen d'une soumission gratuite déjà envoyée : ToolTrim répond en dix jours ouvrés après le paiement. Il ne garantit ni la publication, ni un verdict favorable. Si l'outil n'est pas retenu, le coupe-file est intégralement remboursé, par exception au paragraphe précédent.",
+                "The fast track speeds up the review of a free submission already sent: ToolTrim answers within ten business days of payment. It guarantees neither publication nor a favorable verdict. If the tool is not selected, the fast track is fully refunded, as an exception to the previous paragraph."
+              )}</p>}
               <p>{t(
                 "Ces dispositions s'appliquent aux nouvelles commandes à compter de leur entrée en vigueur, sans préjudice des droits impératifs de l'acheteur.",
                 "These provisions apply to new orders from their effective date, without prejudice to the buyer's mandatory legal rights."

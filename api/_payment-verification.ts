@@ -17,12 +17,11 @@ const siteUrl = (value: unknown) => {
   } catch { throw invalid(); }
 };
 
-/** Read-only provider proof. This does not consume a checkout or deduplicate emails. */
-export async function verifySubmissionPayment(input: { checkoutId?: unknown; paymentReference?: unknown; toolUrl?: unknown }) {
-  const { checkoutId, paymentReference } = input;
-  if (typeof checkoutId !== "string" || !/^(?:ch|chk)_[A-Za-z0-9_-]{1,128}$/.test(checkoutId)
-    || typeof paymentReference !== "string" || !/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i.test(paymentReference)) throw invalid();
-  const toolUrl = siteUrl(input.toolUrl);
+export const validCheckoutId = (value: unknown): value is string => typeof value === "string" && /^(?:ch|chk)_[A-Za-z0-9_-]{1,128}$/.test(value);
+
+/** Read-only provider proof: a live, completed and paid checkout of this product. Returns its metadata. */
+export async function readPaidCheckout(checkoutId: unknown, product: string): Promise<Record<string, unknown>> {
+  if (!validCheckoutId(checkoutId) || !product) throw invalid();
   const key = process.env.CREEM_API_KEY;
   if (!key) throw unavailable();
   let checkout: Record<string, unknown>;
@@ -38,10 +37,17 @@ export async function verifySubmissionPayment(input: { checkoutId?: unknown; pay
     if (error instanceof PaymentVerificationError) throw error;
     throw unavailable();
   }
-  const metadata = record(checkout.metadata);
   if (checkout.id !== checkoutId || checkout.mode !== "prod" || checkout.status !== "completed"
-    || record(checkout.order).status !== "paid"
-    || productId(checkout.product) !== PRODUCT_ID
-    || metadata.tooltrim_submission_id !== paymentReference
-    || metadata.tooltrim_tool_url !== toolUrl) throw invalid();
+    || record(checkout.order).status !== "paid" || productId(checkout.product) !== product) throw invalid();
+  return record(checkout.metadata);
+}
+
+/** Priority review (29 $). This does not consume a checkout or deduplicate emails. */
+export async function verifySubmissionPayment(input: { checkoutId?: unknown; paymentReference?: unknown; toolUrl?: unknown }) {
+  const { checkoutId, paymentReference } = input;
+  if (!validCheckoutId(checkoutId) || typeof paymentReference !== "string"
+    || !/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i.test(paymentReference)) throw invalid();
+  const toolUrl = siteUrl(input.toolUrl);
+  const metadata = await readPaidCheckout(checkoutId, PRODUCT_ID);
+  if (metadata.tooltrim_submission_id !== paymentReference || metadata.tooltrim_tool_url !== toolUrl) throw invalid();
 }

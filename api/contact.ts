@@ -120,7 +120,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
   if(normalized){
     try{
-      const result=await reserveSubmission({version:1,submissionId:normalized.submissionId,fingerprint,checkoutId:normalized.checkoutId,state:'accepted',acceptedAt:Date.now(),jobs:buildSubmissionJobs(normalized)});
+      const result=await reserveSubmission({version:1,submissionId:normalized.submissionId,fingerprint,checkoutId:normalized.checkoutId,state:'accepted',acceptedAt:Date.now(),jobs:buildSubmissionJobs(normalized),tool:{name:normalized.toolName,url:normalized.toolUrl,lang:normalized.lang}});
       if(result.status==='conflict')return res.status(409).json({error:'submission_conflict'});
       try{await deliverSubmission(result.record.submissionId);}catch{/* Accepted request remains available for maintenance. */}
       return res.status(200).json({success:true});
