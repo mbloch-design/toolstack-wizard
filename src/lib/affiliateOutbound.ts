@@ -23,6 +23,6 @@ export function trackToolOutboundClick(input: {
     destination_domain: destination.hostname.replace(/^www\./i,''),
     language: input.lang === 'fr' ? 'fr' : 'en',
     is_affiliate: input.isAffiliate,
-    ...(input.isAffiliate ? {affiliate_network:affiliateNetworkFromUrl(safe)} : {}),
+    ...(input.isAffiliate ? {affiliate_network:affiliateNetworkFromUrl(safe, input.isAffiliate)} : {}),
   });
 }

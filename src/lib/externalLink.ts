@@ -141,10 +141,16 @@ const PARTNERSTACK_HOSTS = new Set([
 ]);
 const exactDomain = (host: string, root: string) => host === root || host.endsWith(`.${root}`);
 export type AffiliateNetwork = "awin" | "partnerstack" | "impact" | "unknown";
-export function affiliateNetworkFromUrl(url: string | null | undefined): AffiliateNetwork {
+export function affiliateNetworkFromUrl(url: string | null | undefined, confirmedPaid = false): AffiliateNetwork {
   const safe = safeExternalUrl(url);
   if (!safe) return "unknown";
-  const host = new URL(safe).hostname.toLowerCase();
+  const parsed = new URL(safe);
+  const host = parsed.hostname.toLowerCase();
+  // The dashboard verified this hosted Leadpages referral family. The host
+  // alone is not a paid-link signal: only label an independently confirmed
+  // paid click with its observed HTTPS referral path shape.
+  if (confirmedPaid && host === "try.leadpages.com" && parsed.protocol === "https:" && !parsed.port
+    && /^\/[a-z0-9]{12}\/?$/.test(parsed.pathname) && !parsed.search && !parsed.hash) return "partnerstack";
   if (["awin.com", "awin1.com", "tidd.ly"].some(root => exactDomain(host, root))) return "awin";
   if (PARTNERSTACK_HOSTS.has(host) || exactDomain(host, "partnerstack.com") || exactDomain(host, "partnerlinks.io")) return "partnerstack";
   if (["impact.com", "pxf.io", "sjv.io"].some(root => exactDomain(host, root))) return "impact";
