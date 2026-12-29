@@ -2,6 +2,10 @@ import { renderHook, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import type { ReactNode } from "react";
 import type { Tool } from "@/data/types";
+// This real public fixture is the DEV navigation source. Load it with the
+// other test fixtures so the route identity test measures navigation, not
+// cold compilation/evaluation of a 17 MiB JSON module. No app mock.
+import catalogue from "@/data/tools_v4.json";
 import { getToolShardKey, SsrToolContext, useToolBySlug } from "./useSupabaseData";
 
 vi.mock("@/integrations/supabase/client", () => ({ supabase: { from: vi.fn() } }));
@@ -17,6 +21,7 @@ describe("tool route identity", () => {
     expect(request).toHaveBeenCalledWith(`/assets/tool-catalog/${getToolShardKey("tapstitch")}.json`, { cache: "no-cache" });
   });
   it("restores the SSR record when navigating back from another listing", async () => {
+    expect(catalogue.some(tool => tool.slug === "tapstitch")).toBe(true);
     const gamma = { id: "gamma", slug: "gamma", name: "Gamma" } as Tool;
     const wrapper = ({ children }: { children: ReactNode }) => <SsrToolContext.Provider value={gamma}>{children}</SsrToolContext.Provider>;
     const { result, rerender } = renderHook(({ slug }) => useToolBySlug(slug), { wrapper, initialProps: { slug: "gamma" } });
