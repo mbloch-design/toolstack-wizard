@@ -11704,45 +11704,45 @@ Sources:
     }
   },
   {
-    "name": "Cursor",
+    "name": "Grok Build (ex-Cursor)",
     "slug": "cursor",
     "url_fr": "https://tooltrim.com/fr/tool/cursor",
     "url_en": "https://tooltrim.com/en/tool/cursor",
-    "website": "https://cursor.com",
+    "website": "https://grok.com/product/build",
     "category": "ai-general",
     "pricing": {
-      "free": "Plan gratuit : Plan Hobby : requêtes Agent limitées, accès à Composer, sans carte bancaire requise.",
-      "paid": "Dès 20 $/mois, plan Pro."
+      "free": "Plan gratuit : agent, chat et complétion avec un usage limité.",
+      "paid": "Dès 8 $/mois, plan Plus."
     },
-    "description_fr": "Éditeur de code natif IA (fork de VS Code) avec éditions multi-fichiers Composer, mode Agent autonome et accès à plusieurs modèles de pointe.",
-    "description_en": "AI-native code editor (VS Code fork) with multi-file Composer edits, an autonomous Agent mode and access to several frontier models.",
-    "price_verified_on": "2026-09-25",
+    "description_fr": "Grok Build, l'ancien Cursor : éditeur de code IA basé sur VS Code, avec un agent qui modifie plusieurs fichiers et des modèles Grok inclus.",
+    "description_en": "Grok Build, formerly Cursor: an AI code editor built on VS Code, with an agent that edits several files and Grok models included.",
+    "price_verified_on": "2026-12-29",
     "verdict_fr": {
       "score": "4/5",
       "label": "Excellent",
-      "keep_if": "Tu es développeur et tu veux un assistant IA avec un contexte complet sur la base de code et un mode agentique, pas seulement de l'autocomplétion ligne par ligne",
-      "avoid_if": "Tu veux un coût fixe totalement prévisible, car un usage intensif des modèles de pointe déclenche une facturation au-delà du montant inclus dans le plan",
+      "keep_if": "Tu codes chaque jour et tu veux un agent qui lit tout ton projet, pas seulement une complétion ligne par ligne",
+      "avoid_if": "Tu codes surtout avec Claude ou GPT : dans Grok Build, ils se paient en plus de l'abonnement, dès la première requête",
       "strengths": [
-        "L'indexation de toute la base de code donne à l'IA un vrai contexte projet, pas seulement le fichier ouvert",
-        "Accès à plusieurs modèles de pointe depuis une seule interface, avec support natif MCP pour les outils externes"
+        "L'agent lit l'ensemble du projet, pas seulement le fichier ouvert",
+        "Les outils externes se branchent par MCP, et les réglages faits du temps de Cursor restent lus"
       ],
       "weaknesses": [
-        "Les limites de requêtes Agent du plan gratuit Hobby le rendent inadapté à un usage intensif quotidien",
-        "La facturation à l'usage au-delà du montant inclus dans le plan peut ajouter un coût imprévisible"
+        "Le plan gratuit limite l'usage de l'agent : c'est trop peu pour coder toute la journée",
+        "Claude, GPT et Gemini ne sont pas compris : ils se paient en plus, à partir du plan Premium"
       ]
     },
     "verdict_en": {
       "score": "4/5",
       "label": "Excellent",
-      "keep_if": "You're a developer who wants an AI assistant with full codebase context and an agentic mode, not just line-by-line autocomplete",
-      "avoid_if": "You want a fully predictable flat cost, since heavy frontier-model usage triggers billing beyond the plan's included amount",
+      "keep_if": "You code every day and want an agent that reads your whole project, not just line-by-line completion",
+      "avoid_if": "You mostly code with Claude or GPT: in Grok Build, they are paid on top of the subscription, from the first request",
       "strengths": [
-        "Codebase-wide indexing gives the AI real project context, not just the open file",
-        "Access to several frontier models from one interface, with native MCP support for external tools"
+        "The agent reads the whole project, not just the open file",
+        "External tools connect through MCP, and settings made in the Cursor days are still read"
       ],
       "weaknesses": [
-        "The free Hobby plan's Agent request limits make it unsuitable for daily heavy use",
-        "Usage-based billing beyond the plan's included amount can add unpredictable cost"
+        "The free plan limits agent usage: too little to code all day",
+        "Claude, GPT and Gemini are not included: they are paid on top, from the Premium plan up"
       ]
     }
   },
