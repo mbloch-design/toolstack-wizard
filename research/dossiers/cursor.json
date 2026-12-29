@@ -12,7 +12,7 @@
     "changelogUrl": "https://grok.com/product/build/changelog",
     "urlStatus": "moved",
     "productStatus": "active",
-    "statusNote": "Same product, renamed on 2026-11-30. cursor.com still answers and says \"Cursor is now Grok Build\"; its docs and pricing pages redirect to docs.grok.com and grok.com.",
+    "statusNote": "Same product, renamed. cursor.com still answers and says \"Cursor is now Grok Build\"; its docs and pricing pages redirect to docs.grok.com and grok.com.",
     "formerName": "Cursor"
   },
   "sources": [
@@ -460,8 +460,8 @@
       "fr": "Grok Build, l'ancien Cursor : éditeur de code IA basé sur VS Code, avec un agent qui modifie plusieurs fichiers et des modèles Grok inclus."
     },
     "longDescription": {
-      "en": "Grok Build is the new name of Cursor since 30 November 2026. The product is the same: an AI code editor built on VS Code, with an agent that works across several files. It reads the whole project and connects to external tools through MCP. Your MCP settings stay in the .cursor folder.\n\nNew customers go through The X Subscription, one plan for Grok, Grok Build and X. The free plan is limited and Plus costs $8/month. Claude, GPT and Gemini are no longer included: they need Premium, at $30/month, and are paid on top at their API price. If you already had a Cursor plan, it continues at the same price until you change it.",
-      "fr": "Grok Build est le nouveau nom de Cursor depuis le 30 novembre 2026. Le produit reste le même : un éditeur de code IA basé sur VS Code, avec un agent qui travaille sur plusieurs fichiers. Il lit l'ensemble du projet et se branche à des outils externes par MCP. Tes réglages MCP restent dans le dossier .cursor.\n\nLes nouveaux clients passent par The X Subscription, un abonnement commun à Grok, Grok Build et X. Le plan gratuit est limité et Plus coûte 8 $/mois. Claude, GPT et Gemini ne sont plus compris : ils demandent Premium, à 30 $/mois, et se paient en plus au prix de leur API. Si tu avais déjà un plan Cursor, il continue au même prix tant que tu ne le changes pas."
+      "en": "Grok Build is the new name of Cursor. The product is the same: an AI code editor built on VS Code, with an agent that works across several files. It reads the whole project and connects to external tools through MCP. Your MCP settings stay in the .cursor folder.\n\nNew customers go through The X Subscription, one plan for Grok, Grok Build and X. The free plan is limited and Plus costs $8/month. Claude, GPT and Gemini are no longer included: they need Premium, at $30/month, and are paid on top at their API price. If you already had a Cursor plan, it continues at the same price until you change it.",
+      "fr": "Grok Build est le nouveau nom de Cursor. Le produit reste le même : un éditeur de code IA basé sur VS Code, avec un agent qui travaille sur plusieurs fichiers. Il lit l'ensemble du projet et se branche à des outils externes par MCP. Tes réglages MCP restent dans le dossier .cursor.\n\nLes nouveaux clients passent par The X Subscription, un abonnement commun à Grok, Grok Build et X. Le plan gratuit est limité et Plus coûte 8 $/mois. Claude, GPT et Gemini ne sont plus compris : ils demandent Premium, à 30 $/mois, et se paient en plus au prix de leur API. Si tu avais déjà un plan Cursor, il continue au même prix tant que tu ne le changes pas."
     },
     "pros": [
       {

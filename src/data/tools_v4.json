@@ -55761,9 +55761,9 @@
     "ia_use_case": null,
     "slug": "cursor",
     "shortDescriptionEn": "Grok Build, formerly Cursor: an AI code editor built on VS Code, with an agent that edits several files and Grok models included.",
-    "description": "Grok Build est le nouveau nom de Cursor depuis le 30 novembre 2026. C'est un éditeur de code IA basé sur VS Code, avec un agent qui modifie plusieurs fichiers.\n\nFonctions clés : agent sur plusieurs fichiers ; compréhension du projet entier ; modèles Grok et Composer inclus ; Claude, GPT et Gemini en supplément ; serveurs MCP pour les outils externes.\n\nIl convient aux développeurs qui veulent une IA dans leur éditeur. Pour un usage ponctuel, une extension VS Code suffit.",
-    "longDescription": "Grok Build est le nouveau nom de Cursor depuis le 30 novembre 2026. Le produit reste le même : un éditeur de code IA basé sur VS Code, avec un agent qui travaille sur plusieurs fichiers. Il lit l'ensemble du projet et se branche à des outils externes par MCP. Tes réglages MCP restent dans le dossier .cursor.\n\nLes nouveaux clients passent par The X Subscription, un abonnement commun à Grok, Grok Build et X. Le plan gratuit est limité et Plus coûte 8 $/mois. Claude, GPT et Gemini ne sont plus compris : ils demandent Premium, à 30 $/mois, et se paient en plus au prix de leur API. Si tu avais déjà un plan Cursor, il continue au même prix tant que tu ne le changes pas.",
-    "longDescriptionEn": "Grok Build is the new name of Cursor since 30 November 2026. The product is the same: an AI code editor built on VS Code, with an agent that works across several files. It reads the whole project and connects to external tools through MCP. Your MCP settings stay in the .cursor folder.\n\nNew customers go through The X Subscription, one plan for Grok, Grok Build and X. The free plan is limited and Plus costs $8/month. Claude, GPT and Gemini are no longer included: they need Premium, at $30/month, and are paid on top at their API price. If you already had a Cursor plan, it continues at the same price until you change it.",
+    "description": "Grok Build est le nouveau nom de Cursor. C'est un éditeur de code IA basé sur VS Code, avec un agent qui modifie plusieurs fichiers.\n\nFonctions clés : agent sur plusieurs fichiers ; compréhension du projet entier ; modèles Grok et Composer inclus ; Claude, GPT et Gemini en supplément ; serveurs MCP pour les outils externes.\n\nIl convient aux développeurs qui veulent une IA dans leur éditeur. Pour un usage ponctuel, une extension VS Code suffit.",
+    "longDescription": "Grok Build est le nouveau nom de Cursor. Le produit reste le même : un éditeur de code IA basé sur VS Code, avec un agent qui travaille sur plusieurs fichiers. Il lit l'ensemble du projet et se branche à des outils externes par MCP. Tes réglages MCP restent dans le dossier .cursor.\n\nLes nouveaux clients passent par The X Subscription, un abonnement commun à Grok, Grok Build et X. Le plan gratuit est limité et Plus coûte 8 $/mois. Claude, GPT et Gemini ne sont plus compris : ils demandent Premium, à 30 $/mois, et se paient en plus au prix de leur API. Si tu avais déjà un plan Cursor, il continue au même prix tant que tu ne le changes pas.",
+    "longDescriptionEn": "Grok Build is the new name of Cursor. The product is the same: an AI code editor built on VS Code, with an agent that works across several files. It reads the whole project and connects to external tools through MCP. Your MCP settings stay in the .cursor folder.\n\nNew customers go through The X Subscription, one plan for Grok, Grok Build and X. The free plan is limited and Plus costs $8/month. Claude, GPT and Gemini are no longer included: they need Premium, at $30/month, and are paid on top at their API price. If you already had a Cursor plan, it continues at the same price until you change it.",
     "pricingEn": {
       "free": "Free plan: agent, chat and completion with limited usage.",
       "paid": "From $8/mo, Plus plan."
@@ -56044,7 +56044,7 @@
     ],
     "lifecycle": {
       "status": "active",
-      "note": "Cursor renamed Grok Build on 2026-11-30; docs and pricing pages now redirect to docs.grok.com and grok.com.",
+      "note": "Cursor is now Grok Build; docs and pricing pages redirect to docs.grok.com and grok.com.",
       "checkedOn": "2026-12-29"
     },
     "pricing_v5En": {
@@ -98500,25 +98500,29 @@
     "websiteUrl": "https://grok.com",
     "shortDescription": "Grok est l'assistant IA d'xAI avec recherche web et X en temps réel, raisonnement multi-agents et génération d'images et de vidéos intégrée.",
     "shortDescriptionEn": "Grok is xAI's AI assistant with real-time web and X search, multi-agent reasoning, and built-in image and video generation.",
-    "longDescription": "Grok combine un assistant de chat avec recherche web et X en direct (avec citations), un raisonnement multi-agents pour les questions complexes, de la génération de code et d'images/vidéos (Grok Imagine, jusqu'en 2K et 15 secondes) dans un seul produit, sur web, iOS et Android.\n\nGratuit pour démarrer, limites non détaillées publiquement ; SuperGrok Lite coûte 10 $/mois (8,33 $ en annuel), SuperGrok à 30 $/mois (25 $ en annuel) ajoute Grok Bot et des limites plus élevées, et Plus (100 $/mois) et Heavy (300 $/mois) augmentent encore l'usage et la puissance multi-agents. Convient à un(e) créateur/créatrice de contenu qui veut une génération visuelle rapide et les tendances en temps réel.",
-    "longDescriptionEn": "Grok combines a chat assistant with live web and X search (with citations), multi-agent reasoning for complex questions, code generation, and image/video generation (Grok Imagine, up to 2K and 15-second clips) in one product, available on web, iOS and Android.\n\nIt's free to start, with limits not detailed publicly; SuperGrok Lite costs $10/month ($8.33 annual), SuperGrok $30/month ($25 annual) adds Grok Bot access and higher limits, and SuperGrok Plus ($100/month) and Heavy ($300/month) scale usage and multi-agent power further. It fits a content creator or power user who wants fast visual generation and real-time awareness of what's trending.",
-    "defaultMonthlyPrice": 21.47,
+    "longDescription": "Grok combine un assistant de chat avec recherche web et X en direct (avec citations), un raisonnement multi-agents pour les questions complexes, de la génération de code et d'images/vidéos (Grok Imagine, jusqu'en 2K et 15 secondes) dans un seul produit, sur web, iOS et Android.\n\nLe plan gratuit a un usage limité. Plus coûte 8 $/mois et couvre le chat, les images et Grok Build, l'ancien Cursor. La vidéo et Grok Bot commencent à Premium, à 30 $/mois. Super (100 $/mois) et Ultra (200 $/mois) augmentent l'usage. Les plans payants comprennent aussi des avantages X Premium, une fois ton compte X relié. Les anciens plans SuperGrok ne sont plus vendus, mais continuent pour leurs abonnés.",
+    "longDescriptionEn": "Grok combines a chat assistant with live web and X search (with citations), multi-agent reasoning for complex questions, code generation, and image/video generation (Grok Imagine, up to 2K and 15-second clips) in one product, available on web, iOS and Android.\n\nThe free plan has limited usage. Plus costs $8/month and covers chat, images and Grok Build, formerly Cursor. Video and Grok Bot start at Premium, $30/month. Super ($100/month) and Ultra ($200/month) raise usage. Paid plans also include X Premium benefits once you connect your X account. Older SuperGrok plans are no longer sold, but continue for their subscribers.",
+    "defaultMonthlyPrice": 6.87,
     "pricing_v5": {
       "cautions": [
-        "La facturation annuelle est affichée comme un montant annuel global (ex. 300 $/an pour SuperGrok) qui revient à un tarif mensuel effectif plus bas (Lite 8,33 $, SuperGrok 25 $, Plus 83,33 $, Heavy 250 $) par rapport au paiement mensuel."
+        "Le quota de la semaine est commun à Grok et à Grok Build.",
+        "Les anciens plans SuperGrok continuent pour leurs abonnés, mais ne sont plus vendus.",
+        "Les prix excluent les taxes."
       ],
-      "verified_on": "2026-10-07",
-      "source_domain": "grok.com",
+      "verified_on": "2026-12-29",
+      "source_domain": "docs.grok.com",
       "usage_sensitive": false,
       "compare_plan_kind": "account",
-      "compare_plan_name": "SuperGrok",
+      "compare_plan_name": "Plus",
       "price_reliability": "high",
       "location_sensitive": false,
-      "official_source_url": "https://grok.com/plans",
+      "official_source_url": "https://docs.grok.com/x-subscription/pricing",
       "verification_status": "official_explicit",
-      "compare_price_monthly_eur": 21.47,
+      "compare_price_monthly_eur": 6.87,
       "cautionsEn": [
-        "Annual billing is shown as a yearly lump sum (e.g. $300/year for SuperGrok) that works out to a lower effective monthly rate (Lite $8.33, SuperGrok $25, Plus $83.33, Heavy $250) versus paying month to month."
+        "The weekly allowance is shared by Grok and Grok Build.",
+        "Existing SuperGrok plans continue for their subscribers but are no longer sold.",
+        "Prices exclude taxes."
       ],
       "plans": [
         {
@@ -98526,9 +98530,9 @@
           "displayName": "Free",
           "summary": null,
           "featureHighlights": [
-            "Utilisable sur web, iOS et Android avec des limites d'usage réduites ; plafonds exacts non publiés."
+            "Chat, images et Grok Build avec un usage limité ; plafonds exacts non publiés."
           ],
-          "detailsSourceUrl": "https://x.ai",
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
           "pricingUnit": "account",
           "isFree": true,
           "isComparePlan": false,
@@ -98536,104 +98540,124 @@
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
-          "taxInclusion": "unknown",
+          "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-10-07",
-          "lastConfirmedOn": "2026-10-07"
-        },
-        {
-          "planKey": "lite",
-          "displayName": "SuperGrok Lite",
-          "summary": "10 $/mois sans engagement.",
-          "featureHighlights": [
-            "Conversations de chat 2x plus longues, mode Expert, accès au dernier modèle, création d'applications basique à partir d'un prompt."
-          ],
-          "detailsSourceUrl": "https://grok.com/plans",
-          "pricingUnit": "account",
-          "isFree": false,
-          "isComparePlan": false,
-          "nativeAmount": 8.33,
-          "nativeCurrency": "USD",
-          "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
-          "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-10-07",
-          "lastConfirmedOn": "2026-10-07"
-        },
-        {
-          "planKey": "supergrok",
-          "displayName": "SuperGrok",
-          "summary": "30 $/mois sans engagement.",
-          "featureHighlights": [
-            "Accès exclusif à Grok Bot, conversations 5x plus longues, limites de modèle plus élevées, génération vidéo IA HD 720p/30 secondes, mode vocal prolongé."
-          ],
-          "detailsSourceUrl": "https://grok.com/plans",
-          "pricingUnit": "account",
-          "isFree": false,
-          "isComparePlan": true,
-          "nativeAmount": 25,
-          "nativeCurrency": "USD",
-          "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
-          "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-10-07",
-          "lastConfirmedOn": "2026-10-07"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
           "planKey": "plus",
-          "displayName": "SuperGrok Plus",
-          "summary": "100 $/mois sans engagement.",
+          "displayName": "Plus",
+          "summary": "80 $ à l'année.",
           "featureHighlights": [
-            "Génération vidéo en 1080p, usage nettement plus élevé sur Chat/Imagine/Voix/Build, accès prioritaire aux heures de pointe."
+            "Chat, images, Grok Build avec les modèles Grok et accès à l'API. Pas de vidéo, de Grok Bot ni d'agents en ligne."
           ],
-          "detailsSourceUrl": "https://grok.com/plans",
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
           "pricingUnit": "account",
           "isFree": false,
-          "isComparePlan": false,
-          "nativeAmount": 83.33,
+          "isComparePlan": true,
+          "nativeAmount": 8,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
-          "taxInclusion": "unknown",
+          "billingCommitment": "monthly",
+          "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-10-07",
-          "lastConfirmedOn": "2026-10-07"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
-          "planKey": "heavy",
-          "displayName": "SuperGrok Heavy",
-          "summary": "300 $/mois sans engagement.",
+          "planKey": "premium",
+          "displayName": "Premium",
+          "summary": "300 $ à l'année.",
           "featureHighlights": [
-            "Usage le plus élevé à la vitesse la plus rapide, mode multi-agents pour les problèmes les plus complexes, X Premium+ inclus avec un compte X lié."
+            "4 fois l'usage de Plus. Ajoute la vidéo, Grok Bot et les agents en ligne."
           ],
-          "detailsSourceUrl": "https://grok.com/plans",
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
           "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 250,
+          "nativeAmount": 30,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
-          "taxInclusion": "unknown",
+          "billingCommitment": "monthly",
+          "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-10-07",
-          "lastConfirmedOn": "2026-10-07"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "super",
+          "displayName": "Super",
+          "summary": "1 000 $ à l'année.",
+          "featureHighlights": [
+            "15 fois l'usage de Plus et réponses plus rapides aux heures chargées."
+          ],
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 100,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "ht",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "ultra",
+          "displayName": "Ultra",
+          "summary": "2 000 $ à l'année.",
+          "featureHighlights": [
+            "50 fois l'usage de Plus et accès prioritaire aux heures chargées."
+          ],
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 200,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "ht",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "teams",
+          "displayName": "Teams",
+          "summary": null,
+          "featureHighlights": [
+            "Par personne, siège Premium ; sièges Super à 100 $ et Ultra à 200 $. Paiement mensuel seulement."
+          ],
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 30,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "ht",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
       ]
     },
     "pricingTiers": {
-      "free": "Gratuit — 10 requêtes/2h, modèles limités",
-      "paid": "SuperGrok Lite 9,21€/mois · SuperGrok 27,60€ · SuperGrok Heavy 276€"
+      "free": "Gratuit, avec un usage limité",
+      "paid": "Plus 8 $/mois · Premium 30 $/mois · Super 100 $/mois · Ultra 200 $/mois"
     },
     "pricing": {
-      "free": "Plan gratuit : Utilisable gratuitement sur le web, iOS et Android avec des limites d'usage réduites ; les plafonds exacts de requêtes ne sont pas publiés sur la page tarifs officielle.",
-      "paid": "Dès 25 $/mois en paiement annuel, plan SuperGrok."
+      "free": "Plan gratuit : chat, images et Grok Build avec un usage limité ; les plafonds exacts ne sont pas publiés.",
+      "paid": "Dès 8 $/mois, plan Plus."
     },
     "pricingEn": {
-      "free": "Free plan: Free to use on web, iOS and Android with reduced usage limits; exact query caps are not published on the official pricing page.",
-      "paid": "From $25/mo billed annually, SuperGrok plan."
+      "free": "Free plan: chat, images and Grok Build with limited usage; exact caps are not published.",
+      "paid": "From $8/mo, Plus plan."
     },
     "soloRelevance": "high",
     "teamRelevance": "medium",
@@ -98657,11 +98681,11 @@
     ],
     "cons": [
       "Les limites d'usage du palier gratuit ne sont pas publiées, ce qui rend difficile de savoir à l'avance quand une mise à niveau devient nécessaire.",
-      "Les paliers supérieurs (Plus à 100 $/mois, Heavy à 300 $/mois) coûtent bien plus cher qu'un abonnement IA grand public classique."
+      "La vidéo, Grok Bot et les agents en ligne demandent Premium à 30 $/mois ; Plus ne les comprend pas."
     ],
     "consEn": [
       "The free tier's usage limits aren't published, making it hard to know in advance when an upgrade becomes necessary.",
-      "The top tiers (Plus at $100/month, Heavy at $300/month) cost far more than a typical AI chatbot subscription."
+      "Video, Grok Bot and cloud agents need Premium at $30/month; Plus does not include them."
     ],
     "verdict": {
       "keepIf": [
@@ -98670,11 +98694,11 @@
       "avoidIf": [
         "Tu as surtout besoin de raisonnement sur de longs documents ou d'aide au code sans l'angle social temps réel : un assistant moins cher et plus spécialisé peut mieux convenir."
       ],
-      "threshold": "SuperGrok coûte 300 $/an en facturation annuelle (25 $/mois) ; ça se justifie dès que les limites du palier gratuit sont atteintes régulièrement pour la recherche temps réel ou la génération d'images/vidéos.",
+      "threshold": "Plus coûte 8 $/mois. Il se justifie si tu atteins souvent les limites du plan gratuit. Prends Premium à 30 $/mois seulement si tu as besoin de la vidéo ou de Grok Bot.",
       "billingTraps": [
         {
           "title": "Avant de payer",
-          "text": "Les plans annuels sont facturés en une fois (de 100 $ à 3 000 $ selon le palier) plutôt que mensuellement, donc annuler en cours d'année ne rembourse pas les mois non utilisés."
+          "text": "Tu as un ancien plan SuperGrok ? Tu peux le garder. Passer au nouvel abonnement est définitif : compare l'usage et le prix avant de changer."
         }
       ]
     },
@@ -98685,21 +98709,21 @@
       "avoidIf": [
         "You mainly need long-document reasoning or coding assistance without the real-time social angle: a cheaper, more specialized assistant may fit better."
       ],
-      "threshold": "SuperGrok costs $300/year billed annually ($25/month); worth it once the free tier's limits are hit regularly for real-time search or image/video generation.",
+      "threshold": "Plus costs $8/month. It is worth it if you often hit the free plan's limits. Take Premium at $30/month only if you need video or Grok Bot.",
       "billingTraps": [
         {
           "title": "Before you pay",
-          "text": "Annual plans are billed as one yearly charge ($100 to $3,000 depending on tier) rather than spread monthly, so cancelling mid-year does not refund the unused months."
+          "text": "On an older SuperGrok plan? You can keep it. Moving to the new subscription is permanent: compare usage and price before you switch."
         }
       ]
     },
     "useCases": [
       "Rechercher un sujet d'actualité : demander à Grok de chercher sur X et le web ce qui se passe en ce moment, avec citations, plutôt que de se fier à des données d'entraînement périmées.",
-      "Générer des visuels : créer une image ou une courte vidéo IA à partir d'un prompt texte pour un post, directement dans le chat."
+      "Générer des visuels : créer une image à partir d'un texte, directement dans le chat. La vidéo demande le plan Premium."
     ],
     "useCasesEn": [
       "Research a live topic: ask Grok to search X and the web for what's happening right now, with citations, instead of relying on stale training data.",
-      "Generate content assets: create a short AI image or video from a text prompt for a post, directly inside the chat."
+      "Generate visuals: create an image from a text prompt, directly in the chat. Video needs the Premium plan."
     ],
     "alternatives": [
       "chatgpt",
@@ -98726,17 +98750,17 @@
         "replaceEn": "Does Grok challenge other AI assistants? Its edge is real-time access to X data, relevant for monitoring or news content, less so for generic writing or coding tasks. Verdict: AI augments real-time monitoring, without dominating generalist use cases.",
         "replaceFr": "Grok challenge-t-il les autres assistants IA ? Son avantage est l'accès aux données en temps réel de X, pertinent pour de la veille ou du contenu d'actualité, moins pour des tâches génériques de rédaction ou de code. Verdict : l'IA augmente la veille en temps réel, sans dominer sur les usages généralistes."
       },
-      "metaDescription": "Grok SuperGrok à 27,60€/mois : l'IA d'xAI avec accès temps réel à X/Twitter. Vaut-il le coût face à ChatGPT ? Verdict honnête ToolTrim.",
+      "metaDescription": "Grok : recherche X et web en direct, images et code. Gratuit avec limites, Plus à 8 $/mois. À qui il convient, et quand payer.",
       "idealForFr": "Un(e) créateur/créatrice de contenu ou power user qui veut une génération rapide d'images/vidéos et une connaissance des tendances en temps réel depuis X et le web, dans un seul assistant.",
       "idealForEn": "A content creator or power user who wants fast image/video generation and real-time trend awareness from X and the web in one assistant.",
       "presentationTitleEn": "Grok: xAI's assistant with live X and web search",
       "presentationTitleFr": "Grok : l'assistant de xAI branché sur X et le web",
-      "presentationMetaDescriptionEn": "Grok is xAI's AI assistant with real-time X and web search, multi-agent reasoning and built-in image and video generation. Free tier, SuperGrok {price}/mo.",
-      "presentationMetaDescriptionFr": "Grok, l'assistant IA de xAI : recherche X et web en temps réel, raisonnement multi-agents, images et vidéos intégrées. Gratuit, SuperGrok {price}/mois.",
-      "prixTitleEn": "Grok pricing: free, SuperGrok {price}/mo",
-      "prixTitleFr": "Prix de Grok : gratuit, SuperGrok {price}/mois",
-      "prixMetaDescriptionEn": "Grok pricing: a free tier with unpublished limits, SuperGrok from {price}/mo on yearly billing, and much pricier Plus and Heavy tiers for power users.",
-      "prixMetaDescriptionFr": "Prix de Grok : un gratuit aux limites non publiées, SuperGrok dès {price}/mois en annuel, et des offres Plus et Heavy bien plus chères pour gros usages.",
+      "presentationMetaDescriptionEn": "Grok is an AI assistant with live X and web search, images and coding with Grok Build. Limited free plan, Plus {price}/mo, video from Premium.",
+      "presentationMetaDescriptionFr": "Grok, l'assistant IA branché sur X et le web en direct, avec images et code. Plan gratuit limité, Plus {price}/mois, vidéo dès Premium.",
+      "prixTitleEn": "Grok pricing: free, Plus {price}/mo",
+      "prixTitleFr": "Prix de Grok : gratuit, Plus {price}/mois",
+      "prixMetaDescriptionEn": "Grok pricing: limited free plan, Plus {price}/mo, then Premium, Super and Ultra. What each plan adds, and what happens to SuperGrok.",
+      "prixMetaDescriptionFr": "Prix de Grok : gratuit limité, Plus {price}/mois, puis Premium, Super et Ultra. Ce que chaque plan ajoute, et ce que devient SuperGrok.",
       "altTitleEn": "Grok alternatives: ChatGPT, Claude, Gemini",
       "altTitleFr": "Alternatives à Grok : ChatGPT, Claude, Gemini",
       "altMetaDescriptionEn": "Mainly need long documents or coding help, not live social trends? ChatGPT, Claude, Gemini and Perplexity compared with Grok on price.",
@@ -98747,7 +98771,7 @@
       "avisMetaDescriptionFr": "Avis Grok, noté {rating} : recherche X et web en direct avec sources, images et vidéo dans le même chat ; limites gratuites floues, offres hautes chères."
     },
     "ogImageUrl": "https://grok.com/icon-512x512.png",
-    "description": "Grok est l'assistant IA développé par xAI, la société d'Elon Musk. Sa principale différenciation vs ChatGPT ou Claude : l'accès en temps réel aux données de X (anciennement Twitter), ce qui en fait un outil puissant pour la veille d'actualité, l'analyse de tendances et les recherches sur des sujets récents.\n\nLe plan gratuit est limité (10 requêtes/2h). SuperGrok à 27,60€/mois débloque les modèles Grok 3, la génération d'images et les agents. Grok est aussi inclus dans X Premium à 7,37€/mois si tu utilises déjà X activement.\n\nÀ utiliser si tu veux un assistant IA avec une perspective sur l'actualité en temps réel. À éviter si tu cherches juste un assistant généraliste — ChatGPT ou Claude font mieux pour la plupart des tâches de bureau.",
+    "description": "Grok est un assistant IA qui cherche sur le web et sur X en temps réel, avec ses sources. Il répond, crée des images et aide à coder avec Grok Build, l'ancien Cursor.\n\nLe plan gratuit a un usage limité. Plus coûte 8 $/mois. La vidéo et Grok Bot demandent Premium, à 30 $/mois. Un seul quota par semaine sert à Grok et à Grok Build.\n\nÀ utiliser si tu suis l'actualité et les tendances sur X. À éviter si tu travailles surtout sur de longs documents : compare d'abord avec ChatGPT ou Claude.",
     "affiliateLink": null,
     "logo": null,
     "articles": [],
@@ -98779,30 +98803,33 @@
     "lifecycle": {
       "status": "active",
       "note": null,
-      "checkedOn": "2026-10-07"
+      "checkedOn": "2026-12-29"
     },
     "pricing_v5En": {
-      "compare_price_monthly_eur": 21.47,
-      "compare_plan_name": "SuperGrok",
-      "compare_plan_kind": "account",
-      "price_reliability": "high",
-      "verification_status": "official_explicit",
-      "verified_on": "2026-10-07",
-      "official_source_url": "https://grok.com/plans",
-      "source_domain": "grok.com",
-      "usage_sensitive": false,
       "cautions": [
-        "Annual billing is shown as a yearly lump sum (e.g. $300/year for SuperGrok) that works out to a lower effective monthly rate (Lite $8.33, SuperGrok $25, Plus $83.33, Heavy $250) versus paying month to month."
+        "The weekly allowance is shared by Grok and Grok Build.",
+        "Existing SuperGrok plans continue for their subscribers but are no longer sold.",
+        "Prices exclude taxes."
       ],
+      "verified_on": "2026-12-29",
+      "source_domain": "docs.grok.com",
+      "usage_sensitive": false,
+      "compare_plan_kind": "account",
+      "compare_plan_name": "Plus",
+      "price_reliability": "high",
+      "location_sensitive": false,
+      "official_source_url": "https://docs.grok.com/x-subscription/pricing",
+      "verification_status": "official_explicit",
+      "compare_price_monthly_eur": 6.87,
       "plans": [
         {
           "planKey": "free",
           "displayName": "Free",
           "summary": null,
           "featureHighlights": [
-            "Usable on web, iOS and Android with reduced usage limits; exact caps not published."
+            "Chat, images and Grok Build with limited usage; exact caps not published."
           ],
-          "detailsSourceUrl": "https://x.ai",
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
           "pricingUnit": "account",
           "isFree": true,
           "isComparePlan": false,
@@ -98810,90 +98837,110 @@
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
           "billingCommitment": "monthly",
-          "taxInclusion": "unknown",
+          "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-10-07",
-          "lastConfirmedOn": "2026-10-07"
-        },
-        {
-          "planKey": "lite",
-          "displayName": "SuperGrok Lite",
-          "summary": "$10/mo billed monthly.",
-          "featureHighlights": [
-            "2x longer chat conversations, Expert mode, access to the latest model, basic app-building from a prompt."
-          ],
-          "detailsSourceUrl": "https://grok.com/plans",
-          "pricingUnit": "account",
-          "isFree": false,
-          "isComparePlan": false,
-          "nativeAmount": 8.33,
-          "nativeCurrency": "USD",
-          "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
-          "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-10-07",
-          "lastConfirmedOn": "2026-10-07"
-        },
-        {
-          "planKey": "supergrok",
-          "displayName": "SuperGrok",
-          "summary": "$30/mo billed monthly.",
-          "featureHighlights": [
-            "Exclusive access to Grok Bot, 5x longer conversations, higher model limits, HD 720p/30-second AI video generation, extended voice mode."
-          ],
-          "detailsSourceUrl": "https://grok.com/plans",
-          "pricingUnit": "account",
-          "isFree": false,
-          "isComparePlan": true,
-          "nativeAmount": 25,
-          "nativeCurrency": "USD",
-          "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
-          "taxInclusion": "unknown",
-          "observedMarket": "US",
-          "observedOn": "2026-10-07",
-          "lastConfirmedOn": "2026-10-07"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
           "planKey": "plus",
-          "displayName": "SuperGrok Plus",
-          "summary": "$100/mo billed monthly.",
+          "displayName": "Plus",
+          "summary": "$80 billed yearly.",
           "featureHighlights": [
-            "1080p video generation, significantly higher usage across Chat/Imagine/Voice/Build, priority access during peak hours."
+            "Chat, images, Grok Build with Grok models, and API access. No video, Grok Bot or cloud agents."
           ],
-          "detailsSourceUrl": "https://grok.com/plans",
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
           "pricingUnit": "account",
           "isFree": false,
-          "isComparePlan": false,
-          "nativeAmount": 83.33,
+          "isComparePlan": true,
+          "nativeAmount": 8,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
-          "taxInclusion": "unknown",
+          "billingCommitment": "monthly",
+          "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-10-07",
-          "lastConfirmedOn": "2026-10-07"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         },
         {
-          "planKey": "heavy",
-          "displayName": "SuperGrok Heavy",
-          "summary": "$300/mo billed monthly.",
+          "planKey": "premium",
+          "displayName": "Premium",
+          "summary": "$300 billed yearly.",
           "featureHighlights": [
-            "Highest usage at the fastest speed, multi-agent team mode for the most complex problems, X Premium+ included when an X account is linked."
+            "4x Plus usage. Adds video, Grok Bot and cloud agents."
           ],
-          "detailsSourceUrl": "https://grok.com/plans",
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
           "pricingUnit": "account",
           "isFree": false,
           "isComparePlan": false,
-          "nativeAmount": 250,
+          "nativeAmount": 30,
           "nativeCurrency": "USD",
           "billingPeriod": "monthly",
-          "billingCommitment": "annual_prepaid",
-          "taxInclusion": "unknown",
+          "billingCommitment": "monthly",
+          "taxInclusion": "ht",
           "observedMarket": "US",
-          "observedOn": "2026-10-07",
-          "lastConfirmedOn": "2026-10-07"
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "super",
+          "displayName": "Super",
+          "summary": "$1,000 billed yearly.",
+          "featureHighlights": [
+            "15x Plus usage and faster responses at peak times."
+          ],
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 100,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "ht",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "ultra",
+          "displayName": "Ultra",
+          "summary": "$2,000 billed yearly.",
+          "featureHighlights": [
+            "50x Plus usage and priority access at peak times."
+          ],
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
+          "pricingUnit": "account",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 200,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "ht",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
+        },
+        {
+          "planKey": "teams",
+          "displayName": "Teams",
+          "summary": null,
+          "featureHighlights": [
+            "Per person, Premium seat; Super seats at $100 and Ultra at $200. Monthly billing only."
+          ],
+          "detailsSourceUrl": "https://docs.grok.com/x-subscription/pricing",
+          "pricingUnit": "seat",
+          "isFree": false,
+          "isComparePlan": false,
+          "nativeAmount": 30,
+          "nativeCurrency": "USD",
+          "billingPeriod": "monthly",
+          "billingCommitment": "monthly",
+          "taxInclusion": "ht",
+          "observedMarket": "US",
+          "observedOn": "2026-12-29",
+          "lastConfirmedOn": "2026-12-29"
         }
       ]
     },
@@ -98904,14 +98951,14 @@
       "puissance": 4,
       "reversibilite": 3,
       "evidence": {
-        "valeurAjoutee": "SuperGrok à 30 $/mois (25 $ en annuel) se situe au-dessus du tarif grand public type ; le principal différenciateur (recherche X en direct, multi-agents) est réel mais reste une niche plutôt qu'un besoin universel.",
+        "valeurAjoutee": "Plus, à 8 $/mois, couvre le chat, les images et Grok Build. La vidéo demande Premium à 30 $/mois. La recherche X en direct reste un besoin de niche.",
         "simplicite": "Gratuit pour démarrer sur web, iOS ou Android sans configuration au-delà de la connexion, selon les 3 étapes de la page d'accueil « Ouvrir Grok / Se connecter / Discuter ».",
         "utilisation": "Livre la recherche en temps réel annoncée, le raisonnement multi-agents et la génération d'images/vidéos directement dans le produit, selon la liste de fonctions officielle.",
         "puissance": "Combine recherche web/X en direct, raisonnement multi-agents, génération de code et d'images/vidéos dans un seul assistant, un périmètre plus large qu'un chatbot mono-usage.",
         "reversibilite": "Note neutre : l'export des conversations et la portabilité des données en cas d'annulation ne sont pas décrits sur les pages tarifs ou produit relevées."
       },
       "evidenceEn": {
-        "valeurAjoutee": "SuperGrok at $30/month ($25 annual) sits above mainstream AI-assistant pricing; the main differentiator (live X search, multi-agent) is real but a niche need rather than universal.",
+        "valeurAjoutee": "Plus, at $8/month, covers chat, images and Grok Build. Video needs Premium at $30/month. Live X search remains a niche need.",
         "simplicite": "Free to start on web, iOS or Android with no setup beyond signing in, per the homepage's 3-step 'Open Grok / Sign in / Start chatting'.",
         "utilisation": "Delivers the advertised real-time search, multi-agent reasoning and image/video generation directly in the product, per the official feature list.",
         "puissance": "Combines live web/X search, multi-agent reasoning, code generation and image/video generation in one assistant, a broader scope than a single-purpose chatbot.",
@@ -98927,7 +98974,7 @@
     "research": {
       "dossier": "research/dossiers/grok.json",
       "researchedOn": "2026-10-07",
-      "sources": 2
+      "sources": 4
     }
   },
   {

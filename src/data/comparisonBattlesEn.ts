@@ -562,9 +562,49 @@ const COMPARISON_BATTLE_EN: Record<string, string> = {
   "Add-ons et limites quand le site grandit.":
     "Add-ons and limits once the site grows.",
 
-  // ── GitHub Copilot vs Cursor ───────────────────────────────────────────
-  "Copilot s'adapte à votre workflow. Cursor vous demande de le reconstruire autour de l'IA.":
-    "Copilot fits your workflow. Cursor asks you to rebuild it around the AI.",
+  // ── GitHub Copilot vs Grok Build (ex-Cursor) ───────────────────────────
+  "Tu codes avec Claude ou GPT : commence par Copilot, ils puisent dans ses crédits inclus. Les modèles Grok te vont et tu acceptes un nouvel éditeur : essaie Grok Build, l'ancien Cursor.":
+    "You code with Claude or GPT: start with Copilot, they draw on its included credits. Grok models suit you and a new editor is fine: try Grok Build, formerly Cursor.",
+  "Tu veux garder ton éditeur, surtout sur Visual Studio, JetBrains ou Xcode":
+    "You want to keep your editor, especially Visual Studio, JetBrains or Xcode",
+  "Tu codes avec Claude ou GPT et tu veux les payer avec des crédits inclus":
+    "You code with Claude or GPT and want to pay for them with included credits",
+  "Ton travail passe par les tickets et les pull requests GitHub":
+    "Your work goes through GitHub issues and pull requests",
+  "Tu acceptes un nouvel éditeur, proche de VS Code":
+    "You are fine with a new editor, close to VS Code",
+  "Tu confies souvent des tâches entières à un agent":
+    "You often hand whole tasks to an agent",
+  "Les modèles Grok te conviennent sur ton propre projet":
+    "Grok models suit you on your own project",
+  "Tu lances des agents toute la journée et tu ne veux pas suivre des crédits.":
+    "You run agents all day and don't want to track credits.",
+  "Tu comptes sur lui pour remplacer ton abonnement Claude ou ChatGPT.":
+    "You count on it to replace your Claude or ChatGPT subscription.",
+  "Tu dépends d'une extension VS Code absente d'Open VSX.":
+    "You depend on a VS Code extension missing from Open VSX.",
+  "Ton contrat interdit d'envoyer du code vers un service en ligne.":
+    "Your contract forbids sending code to an online service.",
+  "Garder son éditeur, coder avec Claude ou GPT":
+    "Keeping your editor, coding with Claude or GPT",
+  "Déléguer à un agent, avec les modèles Grok":
+    "Delegating to an agent, with Grok models",
+  "Copilot dès 10 $/mois, Grok Build dès 8 $/mois":
+    "Copilot from $10/mo, Grok Build from $8/mo",
+  "Claude et GPT payés en plus chez Grok Build":
+    "Claude and GPT paid on top with Grok Build",
+  "Copilot : une extension. Grok Build : un nouvel éditeur.":
+    "Copilot: an extension. Grok Build: a new editor.",
+  "Copilot s'ajoute à ton éditeur. Grok Build, l'ancien Cursor, le remplace.":
+    "Copilot adds to your editor. Grok Build, formerly Cursor, replaces it.",
+  "Dans ton éditeur":
+    "Inside your editor",
+  "Un éditeur autour de l'agent":
+    "An editor around the agent",
+  "Pars des modèles que tu utilises et de ton éditeur, pas de la liste des fonctions.":
+    "Start from the models you use and your editor, not from the feature list.",
+  "Copilot par défaut":
+    "Copilot by default",
 
   // ── Libelles courts, releves sur le HTML servi ─────────────────────────
   "Adoption équipe":

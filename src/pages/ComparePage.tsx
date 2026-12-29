@@ -1063,541 +1063,548 @@ const NOTION_VS_AIRTABLE: CompareEditorialContent = {
   ],
 };
 
-/* ─── GitHub Copilot vs Cursor editorial content ─────────────────────────── */
+/* ─── GitHub Copilot vs Grok Build (ex-Cursor) editorial content ─────────────
+ * Rewritten on 29/12/2026: Cursor became Grok Build and both tools changed how they bill. Read that day:
+ *   https://github.com/features/copilot/plans, https://docs.github.com/en/copilot/get-started/plans
+ *   https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing
+ *   https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies (training)
+ *   https://docs.grok.com/x-subscription/pricing, …/usage-limits, …/spending-caps
+ *   https://docs.grok.com/build/agents-window/models-and-pricing, …/integrations/jetbrains, …/bugbot, …/rules
+ *   https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy, …/getting-started/migrate-vscode
+ */
 const GITHUB_COPILOT_VS_CURSOR: CompareEditorialContent = {
+  checkedAt: "2026-12-29",
   framing:
-    "Copilot s'installe en 2 minutes sans rien changer à votre éditeur. Cursor vous demande de changer d'IDE. Ce n'est pas une différence de features — c'est une question de jusqu'où vous voulez que l'IA entre dans votre façon de coder.",
+    "Cursor s'appelle maintenant Grok Build, et le calcul a changé. Copilot s'ajoute à ton éditeur et ses crédits servent aussi à Claude et GPT. Grok Build est un éditeur entier, dont l'abonnement couvre surtout les modèles Grok.",
   framingEn:
-    "Copilot installs in 2 minutes without changing your editor. Cursor asks you to switch IDEs. This isn't a feature difference — it's about how far you want AI to go in how you code.",
+    "Cursor is now called Grok Build, and the math has changed. Copilot adds to your editor, and its credits also cover Claude and GPT. Grok Build is a full editor whose subscription mostly covers Grok models.",
 
   aglanceHeroBrief:
-    "Sur JetBrains ou Visual Studio : Copilot, point final. Vous copiez-collez depuis l'interface d'un LLM vers votre éditeur tous les jours : Cursor résout ça nativement. Vous payez déjà Claude Pro ou ChatGPT Plus pour coder : Cursor les remplace probablement.",
+    "Tu codes avec Claude ou GPT : commence par Copilot, ils puisent dans ses crédits inclus. Les modèles Grok te vont et tu acceptes un nouvel éditeur : essaie Grok Build, l'ancien Cursor.",
 
   verdictShort:
-    "Solo sur VS Code, features entières, facture variable acceptable ? Cursor. JetBrains, Visual Studio, équipe ou budget fixe ? Copilot.",
+    "Tu veux garder ton éditeur, ou coder avec Claude et GPT ? Copilot. Tu veux un éditeur pensé autour d'un agent, et les modèles Grok te suffisent ? Grok Build.",
   verdictShortEn:
-    "Solo on VS Code, shipping entire features, comfortable with variable billing? Cursor. JetBrains, Visual Studio, team or fixed budget? Copilot.",
+    "Want to keep your editor, or code with Claude and GPT? Copilot. Want an editor built around an agent, and happy with Grok models? Grok Build.",
 
   finalRecommendation:
-    "Copilot par défaut pour les équipes, les agences, et quiconque est sur JetBrains ou Visual Studio. Si vous êtes solo sur VS Code et que vous copiez-collez depuis l'interface d'un LLM vers votre éditeur — Cursor résout ce problème et revient souvent moins cher que Copilot + ChatGPT Plus ensemble.",
+    "Commence par Copilot Pro : il reste dans ton éditeur et ses crédits couvrent plusieurs familles de modèles. Passe à Grok Build si tu délègues souvent des changements sur plusieurs fichiers et que les modèles Grok te conviennent. Ne le prends pas pour remplacer Claude ou ChatGPT : ces modèles s'y paient en plus.",
   finalRecommendationEn:
-    "Copilot by default for teams, agencies, and anyone on JetBrains or Visual Studio. If you're solo on VS Code and copy-pasting from an LLM web interface to your editor — Cursor solves that and often costs less than Copilot + ChatGPT Plus combined.",
+    "Start with Copilot Pro: it stays in your editor and its credits cover several model families. Move to Grok Build if you often hand over changes across several files and Grok models suit you. Don't take it to replace Claude or ChatGPT: those models are paid on top.",
 
   quickVerdictA:
-    "Votre équipe est sur JetBrains, IntelliJ ou Visual Studio. Ou vous avez un budget mensuel strict et n'avez pas envie de surveiller une facture variable.",
+    "Tu tiens à ton éditeur, tu travailles sur GitHub, ou tu veux Claude et GPT sans ouvrir un second compte.",
   quickVerdictAEn:
-    "Your team is on JetBrains, IntelliJ or Visual Studio. Or you have a strict monthly budget and don't want to track variable billing.",
+    "You like your editor, you work on GitHub, or you want Claude and GPT without opening a second account.",
   quickVerdictB:
-    "Vous êtes solo sur VS Code, vous modifiez plusieurs fichiers liés en même temps, et vous payez déjà ChatGPT Plus ou Claude Pro pour du code.",
+    "Tu acceptes de changer d'éditeur, tu confies souvent des changements à un agent, et les modèles Grok te suffisent.",
   quickVerdictBEn:
-    "You're solo on VS Code, edit multiple linked files at once, and already pay for ChatGPT Plus or Claude Pro for coding.",
+    "You are fine with changing editors, you often hand changes to an agent, and Grok models are enough for you.",
   quickVerdictAvoid:
-    "Vous travaillez dans des environnements de défense ou air-gapped sans accès cloud. Aucun des deux ne fonctionne dans ce contexte.",
+    "Ton contrat interdit d'envoyer du code vers un service en ligne. Les deux envoient des extraits de ton projet à des modèles hébergés.",
   quickVerdictAvoidEn:
-    "You work in defense or air-gapped environments without cloud access. Neither tool works in that context.",
+    "Your contract forbids sending code to an online service. Both send parts of your project to hosted models.",
 
-  verdictCardTitleA: "L'extension universelle",
-  verdictCardTitleAEn: "The universal extension",
+  verdictCardTitleA: "Dans ton éditeur",
+  verdictCardTitleAEn: "Inside your editor",
   verdictCardTextA:
-    "Votre IDE reste le même. Prix fixe, zéro friction d'adoption.",
+    "Tu gardes tes habitudes, et les crédits du mois servent à plusieurs modèles.",
   verdictCardTextAEn:
-    "Your IDE stays the same. Fixed price, zero adoption friction.",
-  verdictCardTitleB: "L'IDE IA natif",
-  verdictCardTitleBEn: "The AI-native IDE",
+    "You keep your habits, and the month's credits work with several models.",
+  verdictCardTitleB: "Un éditeur autour de l'agent",
+  verdictCardTitleBEn: "An editor around the agent",
   verdictCardTextB:
-    "Composer coordonne plusieurs fichiers à la fois. Pour un dev solo qui shippe, la différence est palpable.",
+    "Tu délègues une tâche entière, puis tu relis les changements dans les fichiers.",
   verdictCardTextBEn:
-    "Composer coordinates multiple files at once. For a solo dev shipping features, the difference is real.",
+    "You hand over a whole task, then review the changes in the files.",
   verdictWarning:
-    "Vous payez déjà Claude Pro ou ChatGPT Plus pour coder ? Cursor les intègre nativement. Cursor Pro (20$) + annuler Claude/ChatGPT revient souvent moins cher que Copilot (10$) + garder les deux.",
+    "Tu paies déjà Claude ou ChatGPT pour coder ? Grok Build ne les remplace plus. Claude et GPT demandent son plan Premium à 30 $/mois, et se paient en plus au prix de leur API.",
   verdictWarningEn:
-    "Already paying Claude Pro or ChatGPT Plus to code? Cursor includes both natively. Cursor Pro ($20) + canceling Claude/ChatGPT often costs less than Copilot ($10) + keeping both.",
+    "Already paying for Claude or ChatGPT to code? Grok Build no longer replaces them. Claude and GPT need its Premium plan at $30/mo, and are paid on top at their API price.",
 
   toolADesc:
-    "Copilot s'installe comme n'importe quelle extension — VS Code, JetBrains, Visual Studio. Vous ne changez rien à votre workflow, vous ajoutez de l'intelligence dessus. C'est son argument central : zéro friction d'adoption, prix fixe à 10$/mois, compatible avec l'IDE que votre équipe utilise déjà.",
+    "Copilot s'installe dans VS Code, Visual Studio, JetBrains, Xcode ou Eclipse. Il complète ton code, répond à tes questions et peut mener une tâche en mode agent. Pro coûte 10 $/mois et comprend 15 $ de crédits. La complétion n'en consomme pas ; les agents et les relectures, si.",
   toolADescEn:
-    "Copilot installs like any extension — VS Code, JetBrains, Visual Studio. You change nothing about your workflow, you layer intelligence on top. That's its core argument: zero adoption friction, fixed price at $10/mo, compatible with whatever IDE your team already uses.",
+    "Copilot installs in VS Code, Visual Studio, JetBrains, Xcode or Eclipse. It completes your code, answers questions and can run a task in agent mode. Pro costs $10/mo and includes $15 of credits. Completion uses none; agents and reviews do.",
   toolAUseCases: [
-    "Autocomplétion dans votre IDE actuel sans rien changer",
-    "Pull Requests générées de A à Z",
-    "Code reviews automatisées via GitHub Actions, le système d'automatisation intégré à GitHub",
-    "Équipes sur JetBrains (IntelliJ, WebStorm, PyCharm) ou Visual Studio. Cursor ne tourne pas sur ces IDEs, Copilot s'y installe en extension.",
-    "Budget mensuel fixe à 10$ sans variable",
+    "Compléter ton code sans quitter ton éditeur",
+    "Confier un ticket GitHub et recevoir une pull request à relire",
+    "Faire relire une pull request avant de la fusionner",
+    "Changer de modèle selon la tâche, Claude et GPT compris",
+    "Travailler sur JetBrains, Visual Studio ou Xcode",
   ],
   toolAUseCasesEn: [
-    "Autocomplete in your current IDE without changing anything",
-    "End-to-end Pull Request generation",
-    "Automated code reviews via GitHub Actions, GitHub's built-in automation system",
-    "Teams on JetBrains (IntelliJ, WebStorm, PyCharm) or Visual Studio. Cursor doesn't run on these IDEs, Copilot installs as an extension.",
-    "Fixed $10/mo budget without surprises",
+    "Complete your code without leaving your editor",
+    "Hand over a GitHub issue and get a pull request to review",
+    "Have a pull request reviewed before you merge it",
+    "Switch models by task, Claude and GPT included",
+    "Work in JetBrains, Visual Studio or Xcode",
   ],
 
   toolBDesc:
-    "Cursor n'est pas une extension — c'est un IDE entier, fork de VS Code, conçu dès le départ pour l'IA. Son outil Composer coordonne des modifications sur plusieurs fichiers simultanément, ce que Copilot ne fait pas aussi bien. Pour un développeur solo qui génère des features entières avec un agent, la différence est palpable. Le coût : vous changez d'éditeur et vous surveillez votre facture.",
+    "Grok Build est le nouveau nom de Cursor : un éditeur basé sur VS Code, avec un agent au centre. Tu décris une tâche, il modifie les fichiers et tu relis. Plus coûte 8 $/mois avec les modèles Grok et Composer. Les agents en ligne et les modèles tiers commencent à Premium, à 30 $/mois.",
   toolBDescEn:
-    "Cursor isn't an extension — it's a full IDE, a VS Code fork, designed from the ground up for AI. Its Composer tool coordinates changes across multiple files at once, something Copilot handles less fluidly. For a solo developer generating entire features with an agent, the difference is real. The cost: you switch editors and you watch your bill.",
+    "Grok Build is the new name of Cursor: an editor built on VS Code, with an agent at the centre. You describe a task, it edits the files and you review. Plus costs $8/mo with Grok and Composer models. Cloud agents and third-party models start at Premium, $30/mo.",
   toolBUseCases: [
-    "Modifications multi-fichiers coordonnées via Composer",
-    "Accès direct à Claude et GPT-4o sans copier-coller",
-    "Remplace ChatGPT Plus ou Claude Pro pour les tâches de code",
-    "Agents autonomes sur de gros refactors, dont Bugbot (détection automatique de bugs) et Cloud Agents (agents qui tournent sans supervision)",
-    "Ghost Mode, le mode sans cloud de Cursor : tout est traité sur votre machine, rien n'est envoyé à un serveur externe",
+    "Décrire une fonction et relire les changements dans plusieurs fichiers",
+    "Préparer un plan avec l'agent avant d'écrire du code",
+    "Lancer un agent en ligne pendant que tu fais autre chose, dès Premium",
+    "Faire relire tes pull requests par Bugbot, dès Premium",
+    "Garder tes réglages VS Code dans un éditeur centré sur l'agent",
   ],
   toolBUseCasesEn: [
-    "Coordinated multi-file edits via Composer",
-    "Direct access to Claude and GPT-4o without copy-pasting",
-    "Replaces ChatGPT Plus or Claude Pro for coding",
-    "Autonomous agents for large refactors, including Bugbot (automatic bug detection) and Cloud Agents (agents that run without supervision)",
-    "Ghost Mode, Cursor's cloud-free mode: everything processed on your machine, nothing sent to an external server",
+    "Describe a feature and review the changes across several files",
+    "Prepare a plan with the agent before writing code",
+    "Run a cloud agent while you do something else, from Premium up",
+    "Have Bugbot review your pull requests, from Premium up",
+    "Keep your VS Code settings in an editor centred on the agent",
   ],
 
   tableRows: [
-    { criterion: "Compatibilité IDE", criterionEn: "IDE compatibility",
-      toolA: "Tous les IDEs majeurs", toolAEn: "All major IDEs",
-      toolB: "Cursor uniquement (fork VS Code)", toolBEn: "Cursor only (VS Code fork)",
+    { criterion: "Éditeurs", criterionEn: "Editors",
+      toolA: "VS Code, Visual Studio, JetBrains, Xcode, Eclipse", toolAEn: "VS Code, Visual Studio, JetBrains, Xcode, Eclipse",
+      toolB: "Son propre éditeur ; agent aussi dans JetBrains, avec un plan payant", toolBEn: "Its own editor; agent also in JetBrains, on a paid plan",
       winner: "A", verdictLabel: "Copilot", verdictLabelEn: "Copilot" },
-    { criterion: "Manipulation multi-fichiers", criterionEn: "Multi-file editing",
-      toolA: "Partielle via mode agent", toolAEn: "Partial via agent mode",
-      toolB: "Native via Composer", toolBEn: "Native via Composer",
-      winner: "B", verdictLabel: "Cursor", verdictLabelEn: "Cursor" },
-    { criterion: "Modèle de prix", criterionEn: "Pricing model",
-      toolA: "Fixe à 10$/mois", toolAEn: "Fixed at $10/mo",
-      toolB: "Hybride : 20$/mois + consommation API", toolBEn: "Hybrid: $20/mo + API usage",
+    { criterion: "Travail de l'agent", criterionEn: "Agent work",
+      toolA: "Mode agent dans l'éditeur, agent en ligne lié à GitHub", toolAEn: "Agent mode in the editor, cloud agent tied to GitHub",
+      toolB: "Éditeur construit autour de l'agent", toolBEn: "Editor built around the agent",
+      winner: "B", verdictLabel: "Grok Build", verdictLabelEn: "Grok Build" },
+    { criterion: "Premier prix", criterionEn: "Entry price",
+      toolA: "Pro à 10 $/mois", toolAEn: "Pro at $10/mo",
+      toolB: "Plus à 8 $/mois", toolBEn: "Plus at $8/mo",
+      winner: "B", verdictLabel: "Grok Build", verdictLabelEn: "Grok Build" },
+    { criterion: "Claude et GPT", criterionEn: "Claude and GPT",
+      toolA: "Payés avec les crédits inclus", toolAEn: "Paid with the included credits",
+      toolB: "En plus, dès Premium à 30 $/mois", toolBEn: "On top, from Premium at $30/mo",
       winner: "A", verdictLabel: "Copilot", verdictLabelEn: "Copilot" },
-    { criterion: "Confidentialité du code", criterionEn: "Code privacy",
-      toolA: "Entraînement activé par défaut (opt-out requis)", toolAEn: "Training on by default (opt-out required)",
-      toolB: "Privacy Mode (données non stockées) et Ghost Mode (100% local) disponibles", toolBEn: "Privacy Mode (data not stored) and Ghost Mode (100% local) available",
-      winner: "B", verdictLabel: "Cursor", verdictLabelEn: "Cursor" },
-    { criterion: "Prise en main", criterionEn: "Setup",
-      toolA: "Extension : 2 minutes", toolAEn: "Extension: 2 minutes",
-      toolB: "Changement d'IDE requis", toolBEn: "IDE switch required",
-      winner: "A", verdictLabel: "Copilot", verdictLabelEn: "Copilot" },
-    { criterion: "Génération de PR", criterionEn: "PR generation",
-      toolA: "Oui, de A à Z", toolAEn: "Yes, end-to-end",
-      toolB: "Via Composer (multi-fichiers)", toolBEn: "Via Composer (multi-file)",
+    { criterion: "Code et entraînement", criterionEn: "Code and training",
+      toolA: "Utilisé par défaut en individuel, à désactiver", toolAEn: "Used by default on individual plans, can be turned off",
+      toolB: "Privacy Mode à activer en individuel", toolBEn: "Privacy Mode to turn on for individuals",
       winner: "tie", verdictLabel: "Égalité", verdictLabelEn: "Tie" },
+    { criterion: "Prise en main", criterionEn: "Setup",
+      toolA: "Une extension à ajouter", toolAEn: "An extension to add",
+      toolB: "Un éditeur à installer, réglages VS Code importables", toolBEn: "An editor to install, VS Code settings can be imported",
+      winner: "A", verdictLabel: "Copilot", verdictLabelEn: "Copilot" },
   ],
 
   prosA: [
-    "Fonctionne dans tous les IDEs — aucun changement d'environnement",
-    "Prix fixe à 10$/mois, aucune facture surprise",
-    "Pull requests générées de A à Z",
-    "Plan Business : données non utilisées pour l'entraînement, inclus d'office",
+    "S'ajoute à l'éditeur que tu utilises déjà",
+    "Les crédits inclus servent à plusieurs familles de modèles",
+    "La complétion ne consomme pas de crédits",
+    "Travaille directement avec les tickets et pull requests GitHub",
   ],
   prosAEn: [
-    "Works in all IDEs — no environment change",
-    "Fixed $10/mo, no surprise bill",
-    "End-to-end Pull Request generation",
-    "Business plan: data not used for training, included by default",
+    "Adds to the editor you already use",
+    "Included credits work with several model families",
+    "Completion uses no credits",
+    "Works directly with GitHub issues and pull requests",
   ],
   limitsA: [
-    "L'agent multi-fichiers reste moins fluide que Composer de Cursor",
-    "Plans individuels : entraînement sur vos données activé par défaut depuis 2026 — opt-out manuel requis",
-    "Code reviews automatisées consomment des minutes GitHub Actions payantes",
+    "Les agents et les relectures vident les crédits du mois",
+    "Les modèles les plus avancés, dont Opus, demandent Pro+ à 39 $/mois",
+    "En individuel, tes échanges peuvent entraîner les modèles si tu ne le refuses pas",
   ],
   limitsAEn: [
-    "Multi-file agent less fluid than Cursor's Composer",
-    "Individual plans: data training enabled by default since 2026 — manual opt-out required",
-    "Automated code reviews consume paid GitHub Actions minutes",
+    "Agents and reviews drain the month's credits",
+    "The most advanced models, including Opus, need Pro+ at $39/mo",
+    "On individual plans, your interactions can train models unless you opt out",
   ],
   prosB: [
-    "Composer : modifications multi-fichiers coordonnées par un agent, nativement",
-    "Intègre Claude et GPT-4o — remplace souvent ChatGPT Plus pour le code",
-    "Ghost Mode (100% local) pour les projets sous NDA",
-    "IDE pensé pour l'IA depuis le premier jour, pas adapté après coup",
+    "L'agent est au centre de l'éditeur, avec un plan à valider avant le code",
+    "Plus est le premier plan payant le moins cher des deux",
+    "Le quota inclus se renouvelle chaque semaine",
+    "Tes réglages, thèmes et raccourcis VS Code s'importent",
   ],
   prosBEn: [
-    "Composer: agent-coordinated multi-file edits, natively",
-    "Includes Claude and GPT-4o — often replaces ChatGPT Plus for coding",
-    "Ghost Mode (100% local) for NDA projects",
-    "IDE designed for AI from day one, not retrofitted",
+    "The agent sits at the centre of the editor, with a plan to approve before code",
+    "Plus is the cheaper entry plan of the two",
+    "The included allowance refills every week",
+    "Your VS Code settings, themes and shortcuts can be imported",
   ],
   limitsB: [
-    "Facturation variable : une session agent intensive peut coûter 10-20$ sans que vous le voyiez venir",
-    "Nécessite de changer d'IDE — incompatible avec JetBrains et Visual Studio",
-    "Les fichiers .cursorrules, la configuration propre à Cursor, ne migrent pas vers d'autres éditeurs. Vous créez une dépendance.",
-    "Bugbot facturé séparément des plans Pro et Pro+",
+    "Claude et GPT se paient dès la première requête, en plus de Premium",
+    "Le quota est partagé avec Grok : discuter dans l'un réduit l'autre",
+    "Les extensions viennent d'Open VSX, pas de la boutique de VS Code : certaines manquent",
+    "Le plan Plus n'a ni agents en ligne ni Bugbot",
   ],
   limitsBEn: [
-    "Variable billing: an intensive agent session can cost $10-20 without warning",
-    "Requires an IDE switch — incompatible with JetBrains and Visual Studio",
-    ".cursorrules files, Cursor's proprietary configuration, don't migrate to other editors. You're creating a dependency.",
-    "Bugbot billed separately from Pro and Pro+ plans",
+    "Claude and GPT are paid from the first request, on top of Premium",
+    "The allowance is shared with Grok: chatting in one reduces the other",
+    "Extensions come from Open VSX, not the VS Code marketplace: some are missing",
+    "The Plus plan has neither cloud agents nor Bugbot",
   ],
 
   decisionRows: [
-    { context: "Tu es sur JetBrains, IntelliJ ou Visual Studio",
-      contextEn: "You're on JetBrains, IntelliJ or Visual Studio",
-      choice: "GitHub Copilot — Cursor ne supporte pas ces IDEs",
-      choiceEn: "GitHub Copilot — Cursor doesn't support these IDEs" },
-    { context: "Tu veux un budget mensuel fixe sans variable",
-      contextEn: "You want a fixed monthly budget without variables",
+    { context: "Tu codes surtout avec Claude ou GPT",
+      contextEn: "You mostly code with Claude or GPT",
+      choice: "GitHub Copilot : ils puisent dans les crédits inclus",
+      choiceEn: "GitHub Copilot: they draw on the included credits" },
+    { context: "Tu travailles sur Visual Studio ou Xcode",
+      contextEn: "You work in Visual Studio or Xcode",
       choice: "GitHub Copilot",
       choiceEn: "GitHub Copilot" },
-    { context: "Tu modifies plusieurs fichiers liés en même temps tous les jours",
-      contextEn: "You edit multiple linked files at once every day",
-      choice: "Cursor — Composer est fait pour ça",
-      choiceEn: "Cursor — Composer is built for this" },
-    { context: "Tu copies-colles depuis Claude.ai ou ChatGPT vers ton éditeur tous les jours",
-      contextEn: "You copy-paste from Claude.ai or ChatGPT to your editor daily",
-      choice: "Cursor — Composer fait ça nativement",
-      choiceEn: "Cursor — Composer does this natively" },
-    { context: "Tu travailles en grande entreprise avec des contraintes de sécurité",
-      contextEn: "You work in a large company with security constraints",
-      choice: "GitHub Copilot Business",
-      choiceEn: "GitHub Copilot Business" },
-    { context: "Tu paies déjà ChatGPT Plus ou Claude Pro pour coder",
-      contextEn: "You already pay ChatGPT Plus or Claude Pro to code",
-      choice: "Cursor Pro — il les remplace, le calcul change",
-      choiceEn: "Cursor Pro — it replaces both, the math changes" },
+    { context: "Tu travailles sur JetBrains",
+      contextEn: "You work in JetBrains",
+      choice: "GitHub Copilot, plus simple ; l'agent Grok Build s'y ajoute aussi",
+      choiceEn: "GitHub Copilot, simpler; the Grok Build agent can be added too" },
+    { context: "Tu confies chaque jour des changements sur plusieurs fichiers",
+      contextEn: "You hand over changes across several files every day",
+      choice: "Grok Build, si les modèles Grok te conviennent",
+      choiceEn: "Grok Build, if Grok models suit you" },
+    { context: "Tu as encore un ancien plan Cursor",
+      contextEn: "You still have an older Cursor plan",
+      choice: "Garde-le et compare avant de changer : le passage est définitif",
+      choiceEn: "Keep it and compare before switching: the move is permanent" },
+    { context: "Tu paies déjà Claude ou ChatGPT pour coder",
+      contextEn: "You already pay for Claude or ChatGPT to code",
+      choice: "Essaie d'abord leur propre agent, Claude Code ou Codex",
+      choiceEn: "Try their own agent first, Claude Code or Codex" },
   ],
 
   decisiveCriteria: [
     {
-      title: "Compatibilité IDE",
-      titleEn: "IDE compatibility",
-      toolA: "Copilot s'installe en extension dans tous les IDEs — JetBrains, Visual Studio, VS Code, CLI.",
-      toolAEn: "Copilot installs as an extension in all IDEs — JetBrains, Visual Studio, VS Code, CLI.",
-      toolB: "Cursor est un fork de VS Code. JetBrains et Visual Studio ne sont pas supportés.",
-      toolBEn: "Cursor is a VS Code fork. JetBrains and Visual Studio are not supported.",
-      decision: "Sur JetBrains : décision prise. Copilot, point final.",
-      decisionEn: "On JetBrains: decision made. Copilot, full stop.",
+      title: "Les modèles que tu utilises",
+      titleEn: "The models you use",
+      toolA: "Les crédits du mois servent aux modèles de plusieurs éditeurs, dont Claude, GPT et Gemini.",
+      toolAEn: "The month's credits work with models from several vendors, including Claude, GPT and Gemini.",
+      toolB: "L'abonnement couvre les modèles Grok et Composer. Les autres se paient en plus, à partir de Premium.",
+      toolBEn: "The subscription covers Grok and Composer models. Others are paid on top, from Premium up.",
+      decision: "Tu tiens à Claude ou GPT : Copilot. Les modèles Grok te suffisent : Grok Build devient intéressant.",
+      decisionEn: "Attached to Claude or GPT: Copilot. Happy with Grok models: Grok Build gets interesting.",
     },
     {
-      title: "Modèle de prix",
-      titleEn: "Pricing model",
-      toolA: "Abonnement fixe à 10$/mois. Vous savez ce que vous payez avant de coder.",
-      toolAEn: "Fixed subscription at $10/mo. You know what you're paying before you code.",
-      toolB: "20$/mois + consommation selon les modèles. Une session agent peut coûter 10-20$ seule.",
-      toolBEn: "$20/mo + usage based on models. One agent session can cost $10-20 alone.",
-      decision: "Copilot si le budget est une contrainte. Cursor si vous supprimez votre abonnement Claude ou ChatGPT Plus — le calcul s'inverse.",
-      decisionEn: "Copilot if budget is a constraint. Cursor if you cancel your Claude or ChatGPT Plus sub — the math flips.",
+      title: "Ton éditeur",
+      titleEn: "Your editor",
+      toolA: "Copilot s'ajoute à VS Code, Visual Studio, JetBrains, Xcode et Eclipse.",
+      toolAEn: "Copilot adds to VS Code, Visual Studio, JetBrains, Xcode and Eclipse.",
+      toolB: "Grok Build est un éditeur à part, basé sur VS Code. Son agent se branche aussi à JetBrains avec un plan payant.",
+      toolBEn: "Grok Build is a separate editor built on VS Code. Its agent also connects to JetBrains on a paid plan.",
+      decision: "Si changer d'éditeur te coûte, la question est réglée : Copilot.",
+      decisionEn: "If changing editors is a burden, that settles it: Copilot.",
     },
     {
-      title: "Travail multi-fichiers",
-      titleEn: "Multi-file work",
-      toolA: "Possible via mode agent, mais moins fluide. Copilot coordonne moins bien des modifications liées entre plusieurs fichiers.",
-      toolAEn: "Possible via agent mode, but less fluid. Copilot handles linked changes across files less smoothly.",
-      toolB: "Composer est conçu pour ça. Il coordonne des modifications sur plusieurs fichiers simultanément, avec un contexte partagé.",
-      toolBEn: "Composer is built for this. It coordinates changes across multiple files at once, with shared context.",
-      decision: "Cursor si les refactors multi-fichiers sont quotidiens. Copilot si vous travaillez surtout fichier par fichier.",
-      decisionEn: "Cursor if multi-file refactors are daily. Copilot if you mostly work file by file.",
+      title: "La façon de payer",
+      titleEn: "How you pay",
+      toolA: "Pro donne 15 $ de crédits pour 10 $/mois. Une fois vides, tu changes de plan ou tu fixes un budget en plus.",
+      toolAEn: "Pro gives $15 of credits for $10/mo. Once empty, you change plan or set an extra budget.",
+      toolB: "Plus donne un quota chaque semaine pour 8 $/mois. Au-delà, tu achètes du crédit à l'avance, avec un plafond possible.",
+      toolBEn: "Plus gives a weekly allowance for $8/mo. Beyond it, you buy credit in advance, with an optional cap.",
+      decision: "Les deux ont une limite d'usage. Avant de payer plus, regarde quel outil tu vides en premier.",
+      decisionEn: "Both have a usage limit. Before paying more, see which one you empty first.",
     },
     {
-      title: "Confidentialité",
-      titleEn: "Privacy",
-      toolA: "Plans individuels (Free et Pro) : entraînement sur vos données activé par défaut depuis 2026. Opt-out manuel dans les paramètres GitHub.",
-      toolAEn: "Individual plans (Free and Pro): training on your data enabled by default since 2026. Manual opt-out in GitHub settings.",
-      toolB: "Privacy Mode désactive l'envoi de données. Ghost Mode traite tout en local — aucune donnée ne quitte votre machine.",
-      toolBEn: "Privacy Mode disables data sending. Ghost Mode processes everything locally — no data leaves your machine.",
-      decision: "Copilot Business pour les équipes (opt-out inclus d'office). Cursor Ghost Mode pour les projets sous NDA en solo.",
-      decisionEn: "Copilot Business for teams (opt-out included). Cursor Ghost Mode for solo NDA projects.",
+      title: "Ton code",
+      titleEn: "Your code",
+      toolA: "En individuel, GitHub peut utiliser tes échanges pour entraîner ses modèles. Tu peux le refuser. Business et Enterprise en sont exclus.",
+      toolAEn: "On individual plans, GitHub may use your interactions to train models. You can refuse. Business and Enterprise are excluded.",
+      toolB: "Avec Privacy Mode, ton code ne sert pas à l'entraînement. Il part quand même vers les modèles pour obtenir une réponse.",
+      toolBEn: "With Privacy Mode, your code is not used for training. It still goes to the models to get an answer.",
+      decision: "Dans les deux cas, règle ce point avant d'ouvrir le projet d'un client.",
+      decisionEn: "Either way, settle this before you open a client's project.",
     },
   ],
 
   tippingPoint: {
-    title: "Le moment où Cursor devient évident",
-    titleEn: "The moment Cursor becomes obvious",
+    title: "Le moment de passer à Grok Build",
+    titleEn: "When to move to Grok Build",
     defaultChoice:
-      "Copilot à 10$/mois. Compatible partout, prix fixe, zéro friction. C'est le point de départ raisonnable pour la majorité des développeurs.",
+      "Copilot Pro à 10 $/mois. Tu gardes ton éditeur et tu peux essayer plusieurs modèles avec les mêmes crédits.",
     defaultChoiceEn:
-      "Copilot at $10/mo. Compatible everywhere, fixed price, zero friction. The sensible starting point for most developers.",
+      "Copilot Pro at $10/mo. You keep your editor and can try several models with the same credits.",
     switchWhen:
-      "Le jour où vous réalisez que vous passez plus de temps à copier-coller entre l'interface d'un LLM et votre éditeur qu'à écrire du code. Composer fait exactement ça — sans changer de fenêtre.",
+      "Quand tu passes plus de temps à décrire et relire des tâches qu'à taper du code. L'agent devient alors ton outil principal, et un éditeur construit autour de lui prend son sens.",
     switchWhenEn:
-      "The day you realize you spend more time copy-pasting between an LLM web interface and your editor than actually writing code. Composer does exactly this — without switching windows.",
+      "When you spend more time describing and reviewing tasks than typing code. The agent is then your main tool, and an editor built around it makes sense.",
     signals: [
-      "vous copiez-collez depuis Claude.ai ou ChatGPT vers votre éditeur plusieurs fois par jour",
-      "vous faites des refactors sur 3+ fichiers liés et vous devez tout coordonner manuellement",
-      "vous travaillez sur VS Code et n'y êtes pas attaché à vie",
-      "vous payez déjà Claude Pro ou ChatGPT Plus pour coder — Cursor les remplace",
+      "tu confies plusieurs tâches par jour à un agent",
+      "tu as essayé les modèles Grok sur ton projet et le résultat te convient",
+      "tu travailles déjà sur VS Code et tes extensions existent sur Open VSX",
+      "tu utilises aussi Grok, dont le quota est commun",
     ],
     signalsEn: [
-      "you copy-paste from Claude.ai or ChatGPT to your editor multiple times a day",
-      "you refactor across 3+ linked files and handle all coordination manually",
-      "you mostly use VS Code and aren't attached to it long-term",
-      "you already pay Claude Pro or ChatGPT Plus for coding — Cursor replaces them",
+      "you hand several tasks a day to an agent",
+      "you tried Grok models on your project and the result suits you",
+      "you already work in VS Code and your extensions exist on Open VSX",
+      "you also use Grok, which shares the same allowance",
     ],
   },
 
   costReality: [
     {
-      label: "Prix de base",
-      labelEn: "Base price",
-      toolA: "Pro à 10$/mois (ou 8,33$ en annuel). Pro+ à 39$/mois.",
-      toolAEn: "Pro at $10/mo (or $8.33 annually). Pro+ at $39/mo.",
-      toolB: "Pro à 20$/mois. Pro+ à 60$/mois. Ultra à 200$/mois. Teams à 40$/utilisateur.",
-      toolBEn: "Pro at $20/mo. Pro+ at $60/mo. Ultra at $200/mo. Teams at $40/user.",
+      label: "Prix des plans",
+      labelEn: "Plan prices",
+      toolA: "Pro à 10 $/mois, Pro+ à 39 $, Max à 100 $. Business à 19 $ par personne.",
+      toolAEn: "Pro at $10/mo, Pro+ at $39, Max at $100. Business at $19 per person.",
+      toolB: "Plus à 8 $/mois, Premium à 30 $, Super à 100 $, Ultra à 200 $. Équipes dès 30 $ par personne.",
+      toolBEn: "Plus at $8/mo, Premium at $30, Super at $100, Ultra at $200. Teams from $30 per person.",
       recommendation:
-        "Copilot Pro est difficile à battre sur le prix brut. Mais si Cursor remplace votre abonnement Claude ou ChatGPT Plus, le calcul s'inverse : Cursor Pro (20$) vs Copilot (10$) + ChatGPT Plus (20$) = 10$ d'économies.",
+        "Compare Copilot Pro à Plus si les modèles Grok te vont. Compare-le à Premium si tu veux aussi Claude ou GPT : l'écart passe de 2 $ en moins à 20 $ en plus, avant leur usage.",
       recommendationEn:
-        "Copilot Pro is hard to beat on raw price. But if Cursor replaces your Claude or ChatGPT Plus sub, the math flips: Cursor Pro ($20) vs Copilot ($10) + ChatGPT Plus ($20) = $10 savings.",
+        "Compare Copilot Pro with Plus if Grok models suit you. Compare it with Premium if you also want Claude or GPT: the gap goes from $2 less to $20 more, before their usage.",
     },
     {
       label: "Plan gratuit",
       labelEn: "Free plan",
-      toolA: "50 requêtes premium par mois. Ça fond en une demi-matinée de développement sérieux.",
-      toolAEn: "50 premium requests/month. Gone in half a serious morning of development.",
-      toolB: "Juste suffisant pour tester l'interface quelques heures. Inexploitable au quotidien.",
-      toolBEn: "Just enough to test the interface for a few hours. Unusable daily.",
+      toolA: "2 000 complétions par mois, avec un usage limité du chat et de l'agent. Le modèle est choisi pour toi.",
+      toolAEn: "2,000 completions a month, with limited chat and agent usage. The model is chosen for you.",
+      toolB: "Agent, chat et complétion avec un usage limité, sur les modèles Grok et Composer.",
+      toolBEn: "Agent, chat and completion with limited usage, on Grok and Composer models.",
       recommendation:
-        "Les deux plans gratuits sont des freemium au sens strict. Pour un usage professionnel, prévoir un plan payant dès le départ.",
+        "Essaie les deux sur le même petit ticket avant de payer. C'est la comparaison la plus utile, et elle ne coûte rien.",
       recommendationEn:
-        "Both free plans are freemium in the strict sense. Budget for a paid plan from day one for any professional use.",
+        "Try both on the same small issue before paying. It is the most useful comparison, and it costs nothing.",
     },
     {
-      label: "Coût réel vs coût affiché",
-      labelEn: "Real cost vs listed price",
+      label: "Ce qui s'ajoute",
+      labelEn: "What adds up",
       toolA:
-        "Les code reviews automatisées consomment des minutes GitHub Actions payantes depuis juin 2026 — non incluses dans le forfait.",
+        "Quand les crédits sont vides, l'usage en plus n'est facturé que si tu fixes un budget.",
       toolAEn:
-        "Automated code reviews consume paid GitHub Actions minutes since June 2026 — not included in the subscription.",
+        "When credits run out, extra usage is only billed if you set a budget.",
       toolB:
-        "Les modèles frontières en mode manuel dévident vos crédits vite. Une session Cloud Agent sur un refactor complexe : comptez 10-20$ seule. Bugbot facturé en plus.",
+        "Claude, GPT et Gemini puisent dans un crédit prépayé dès la première requête. Bugbot y puise aussi, une fois ton quota vide.",
       toolBEn:
-        "Frontier models in manual mode drain credits fast. One Cloud Agent session on a complex refactor: budget $10-20 alone. Bugbot billed on top.",
+        "Claude, GPT and Gemini draw on prepaid credit from the first request. Bugbot draws on it too, once your allowance is empty.",
       recommendation:
-        "Sur Cursor : activez le mode Auto, il sélectionne les modèles les moins coûteux par défaut. Sur Copilot : vérifiez votre consommation GitHub Actions si vous utilisez les code reviews.",
+        "Commence sans budget en plus chez Copilot. Chez Grok Build, fixe un plafond mensuel et laisse la recharge automatique éteinte.",
       recommendationEn:
-        "On Cursor: enable Auto mode, it selects the cheapest models by default. On Copilot: check your GitHub Actions usage if you use code reviews.",
+        "Start with no extra budget on Copilot. On Grok Build, set a monthly cap and leave auto top-up off.",
     },
   ],
 
   tooltrimRisks: [
     {
-      mistake: "Ne pas faire l'opt-out sur Copilot individuel",
-      mistakeEn: "Not opting out on individual Copilot plans",
+      mistake: "Prendre Grok Build pour remplacer Claude ou ChatGPT",
+      mistakeEn: "Taking Grok Build to replace Claude or ChatGPT",
       consequence:
-        "Depuis 2026, GitHub utilise vos données de code pour entraîner ses modèles par défaut sur les plans Free et Pro.",
+        "C'était l'intérêt de Cursor. Pour un nouveau client, Claude et GPT ne sont plus compris dans l'abonnement.",
       consequenceEn:
-        "Since 2026, GitHub uses your code data to train its models by default on Free and Pro plans.",
+        "That was the appeal of Cursor. For a new customer, Claude and GPT are no longer included in the subscription.",
       recommendation:
-        "Allez dans vos paramètres GitHub → Copilot → désactivez 'Allow GitHub to use my code snippets' dès l'inscription. Ou prenez un plan Business.",
+        "Garde l'abonnement que tu utilises, et regarde d'abord son agent de code : Claude Code chez Claude, Codex chez ChatGPT.",
       recommendationEn:
-        "Go to GitHub settings → Copilot → disable 'Allow GitHub to use my code snippets' on signup. Or use a Business plan.",
+        "Keep the subscription you use, and look at its coding agent first: Claude Code with Claude, Codex with ChatGPT.",
     },
     {
-      mistake: "Payer Cursor + ChatGPT Plus + Claude Pro en même temps",
-      mistakeEn: "Paying Cursor + ChatGPT Plus + Claude Pro simultaneously",
+      mistake: "Quitter trop vite un ancien plan Cursor",
+      mistakeEn: "Leaving an older Cursor plan too fast",
       consequence:
-        "Beaucoup de développeurs cumulent 3 abonnements IA sans réaliser que Cursor en intègre deux nativement.",
+        "Les anciens plans continuent, mais ne sont plus vendus. Le passage au nouvel abonnement est définitif.",
       consequenceEn:
-        "Many developers stack 3 AI subscriptions without realizing Cursor natively includes two of them.",
+        "Older plans continue but are no longer sold. Moving to the new subscription is permanent.",
       recommendation:
-        "Si vous prenez Cursor, testez 1 mois sans ChatGPT Plus ni Claude Pro. Pour les tâches de code, Cursor les remplace dans la plupart des cas.",
+        "Regarde combien de Claude ou de GPT tu consommes aujourd'hui. Si c'est ton usage principal, reste sur ton plan.",
       recommendationEn:
-        "If you take Cursor, test 1 month without ChatGPT Plus and Claude Pro. For coding tasks, Cursor replaces them in most cases.",
+        "Check how much Claude or GPT you use today. If it is your main usage, stay on your plan.",
     },
     {
-      mistake: "Laisser un agent Cursor tourner sans surveiller",
-      mistakeEn: "Letting a Cursor agent run unsupervised",
+      mistake: "Ouvrir un projet client sans régler la confidentialité",
+      mistakeEn: "Opening a client project without setting privacy",
       consequence:
-        "Les Cloud Agents et Bugbot consomment des crédits API réels. Une boucle d'agent sur un refactor complexe peut coûter 20-50$ sans notification proactive.",
+        "En individuel, GitHub peut utiliser tes échanges avec Copilot pour entraîner ses modèles, extraits de code compris.",
       consequenceEn:
-        "Cloud Agents and Bugbot consume real API credits. An agent loop on a complex refactor can cost $20-50 with no proactive notification.",
+        "On individual plans, GitHub may use your Copilot interactions to train models, code snippets included.",
       recommendation:
-        "Activez le mode Auto (sélection automatique des modèles économiques) pour les sessions normales. Réservez les modèles frontières manuels aux refactors que vous supervisez activement.",
+        "Chez GitHub, désactive l'entraînement dans les réglages de Copilot. Chez Grok Build, active Privacy Mode dans les réglages généraux.",
       recommendationEn:
-        "Enable Auto mode for normal sessions. Reserve manual frontier models for refactors you're actively supervising.",
+        "On GitHub, turn off model training in the Copilot settings. In Grok Build, turn on Privacy Mode in the general settings.",
     },
   ],
 
   profiles: [
-    { persona: "Freelance solo sur VS Code", personaEn: "Solo freelancer on VS Code",
-      choice: "Cursor",
-      reason:
-        "Composer change concrètement la façon de travailler sur plusieurs fichiers. Si vous êtes sur VS Code et que vous générez des features entières, ce n'est pas une promesse — c'est un gain visible dès la première semaine.",
-      reasonEn:
-        "Composer concretely changes how you work across multiple files. If you're on VS Code and generating entire features, this isn't a promise — it's a visible gain from the first week.",
-      limit:
-        "Surveillez votre facture. Une semaine de travail intensif avec des agents peut coûter 30-50$ de plus que le forfait de base.",
-      limitEn:
-        "Watch your bill. One intense week with agents can cost $30-50 more than the base plan." },
-    { persona: "Développeur en agence", personaEn: "Agency developer",
+    { persona: "Freelance sur VS Code", personaEn: "Freelancer on VS Code",
       choice: "GitHub Copilot",
       reason:
-        "Budget prévisible, compatible avec tous les IDEs de l'équipe, plan Business avec opt-out d'entraînement inclus d'office. C'est l'outil sans discussion pour les équipes.",
+        "Tu ajoutes une extension et tu continues à travailler. Tu essaies plusieurs modèles sans payer un second service.",
       reasonEn:
-        "Predictable budget, compatible with all team IDEs, Business plan with training opt-out included by default. No debate needed for teams.",
+        "You add an extension and keep working. You try several models without paying for a second service.",
       limit:
-        "L'agent multi-fichiers reste moins fluide que Cursor. Pour des refactors complexes sur une grosse codebase, vous sentirez la différence.",
+        "Si tu lances des agents toute la journée, les crédits de Pro partent vite.",
       limitEn:
-        "Multi-file agent still less fluid than Cursor. For complex refactors on a large codebase, you'll feel the gap." },
-    { persona: "Développeur sous NDA strict", personaEn: "Strict NDA developer",
-      choice: "Cursor Ghost Mode",
+        "If you run agents all day, Pro's credits go fast." },
+    { persona: "Freelance qui délègue à l'agent", personaEn: "Freelancer who delegates to the agent",
+      choice: "Grok Build",
       reason:
-        "Ghost Mode traite tout en local — aucune donnée ne sort de votre machine. C'est la seule option pour les projets où le code ne peut pas toucher un serveur tiers.",
+        "L'éditeur est organisé autour de tes demandes et de la relecture des changements.",
       reasonEn:
-        "Ghost Mode processes everything locally — no data leaves your machine. The only viable option for projects where code can't touch a third-party server.",
+        "The editor is organised around your requests and the review of changes.",
       limit:
-        "Performances sensiblement réduites par rapport aux modèles cloud frontières. Vous échangez la confidentialité contre la qualité des suggestions.",
+        "Vérifie d'abord que les modèles Grok te conviennent : les autres font monter la facture.",
       limitEn:
-        "Noticeably lower performance than cloud frontier models. You trade privacy for suggestion quality." },
-    { persona: "Développeur sur JetBrains", personaEn: "JetBrains developer",
+        "Check first that Grok models suit you: the others push the bill up." },
+    { persona: "Petite équipe sur GitHub", personaEn: "Small team on GitHub",
       choice: "GitHub Copilot",
       reason:
-        "Cursor ne supporte pas JetBrains — ce n'est pas un manque de features, c'est une contrainte architecturale. Copilot est la seule option viable.",
+        "Business coûte 19 $ par personne, et GitHub n'utilise pas ces données pour entraîner ses modèles.",
       reasonEn:
-        "Cursor doesn't support JetBrains — not a missing feature, an architectural constraint. Copilot is the only viable option.",
+        "Business costs $19 per person, and GitHub does not use this data to train its models.",
       limit:
-        "Pas d'accès à Composer. Si vous en avez besoin, la seule alternative est de migrer votre workflow vers VS Code.",
+        "Les crédits sont mis en commun : une personne peut vider ceux de l'équipe.",
       limitEn:
-        "No access to Composer. If you need it, the only path is migrating your workflow to VS Code." },
+        "Credits are pooled: one person can empty the team's." },
+    { persona: "Abonné à un ancien plan Cursor", personaEn: "On an older Cursor plan",
+      choice: "Grok Build",
+      reason:
+        "Ton plan, ton prix et tes fonctions continuent tant que tu ne changes rien.",
+      reasonEn:
+        "Your plan, price and features continue as long as you change nothing.",
+      limit:
+        "Une fois passé au nouvel abonnement, tu ne peux pas revenir en arrière.",
+      limitEn:
+        "Once you move to the new subscription, you cannot go back." },
   ],
 
   pricingFraming:
-    "Copilot reste un abonnement logiciel classique. Cursor ressemble de plus en plus à un revendeur d'API cloud déguisé en éditeur de code.",
+    "Les deux vendent un abonnement avec une réserve d'usage. La différence tient à ce que cette réserve paie : plusieurs familles de modèles chez Copilot, les modèles Grok et Composer chez Grok Build.",
   pricingFramingEn:
-    "Copilot is still a classic software subscription. Cursor increasingly looks like a cloud API reseller disguised as a code editor.",
+    "Both sell a subscription with a usage allowance. The difference is what it pays for: several model families with Copilot, Grok and Composer models with Grok Build.",
 
   pricingToolANotes:
-    "Plan Free (gratuit, limité à 50 requêtes/mois). **Pro à 10$/mois** (8,33$ en annuel). Pro+ à **39$/mois**. Business et Enterprise avec confidentialité garantie.",
+    "Plan gratuit limité. **Pro à 10 $/mois** avec 15 $ de crédits. Pro+ à **39 $/mois** avec 70 $ de crédits. Max à **100 $/mois** avec 200 $ de crédits. Business à **19 $ par personne**.",
   pricingToolANotesEn:
-    "Free plan (limited to 50 requests/month). **Pro at $10/mo** ($8.33 annually). Pro+ at **$39/mo**. Business and Enterprise with guaranteed privacy.",
+    "Limited free plan. **Pro at $10/mo** with $15 of credits. Pro+ at **$39/mo** with $70 of credits. Max at **$100/mo** with $200 of credits. Business at **$19 per person**.",
 
   pricingToolBNotes:
-    "Plan Hobby gratuit mais inexploitable. **Pro à 20$/mois** + consommation variable. Pro+ à **60$/mois**. Ultra à **200$/mois**. Teams à **40$/utilisateur/mois**. Bugbot facturé séparément.",
+    "Plan gratuit limité. **Plus à 8 $/mois**, ou 80 $ à l'année. Premium à **30 $/mois**, avec 4 fois l'usage de Plus. Super à **100 $/mois**. Ultra à **200 $/mois**. Claude et GPT en plus, dès Premium.",
   pricingToolBNotesEn:
-    "Hobby free plan, unusable daily. **Pro at $20/mo** + variable consumption. Pro+ at **$60/mo**. Ultra at **$200/mo**. Teams at **$40/user/mo**. Bugbot billed separately.",
+    "Limited free plan. **Plus at $8/mo**, or $80 a year. Premium at **$30/mo**, with 4x Plus usage. Super at **$100/mo**. Ultra at **$200/mo**. Claude and GPT on top, from Premium up.",
 
   pricingReco:
-    "Si vous partez de zéro, Copilot Pro à 10$ est difficile à battre. Si vous prenez Cursor, testez d'abord sans ChatGPT Plus ni Claude Pro — pour les tâches de code, Cursor les remplace dans la plupart des cas. Calcul réel : Cursor Pro (20$) vs Copilot (10$) + ChatGPT Plus (20$) = 10$ d'économies pour un outil plus intégré.",
+    "Pour coder avec Claude ou GPT, Copilot Pro à 10 $/mois est le point de départ le plus simple. Pour coder avec Grok, Plus à 8 $/mois suffit pour commencer. Ne paie pas les deux : ils font le même travail.",
   pricingRecoEn:
-    "Starting from scratch, Copilot Pro at $10 is hard to beat. If you take Cursor, test it first without ChatGPT Plus or Claude Pro — for coding tasks, Cursor replaces them in most cases. Real math: Cursor Pro ($20) vs Copilot ($10) + ChatGPT Plus ($20) = $10 savings for a more integrated tool.",
+    "To code with Claude or GPT, Copilot Pro at $10/mo is the simplest starting point. To code with Grok, Plus at $8/mo is enough to begin. Don't pay for both: they do the same job.",
 
   chooseAIfList: [
-    "Votre équipe est sur JetBrains, Visual Studio ou un IDE non-VS Code",
-    "Vous avez besoin d'un budget mensuel fixe et prévisible",
-    "Vous travaillez dans une grande entreprise avec des contraintes de sécurité",
+    "Tu veux garder ton éditeur, surtout sur Visual Studio, JetBrains ou Xcode",
+    "Tu codes avec Claude ou GPT et tu veux les payer avec des crédits inclus",
+    "Ton travail passe par les tickets et les pull requests GitHub",
   ],
   chooseBIfList: [
-    "Vous êtes solo sur VS Code et modifiez plusieurs fichiers liés en même temps tous les jours",
-    "Vous copiez-collez depuis l'interface web d'un LLM vers votre éditeur régulièrement",
-    "Vous payez déjà ChatGPT Plus ou Claude Pro pour coder — Cursor les remplace",
+    "Tu acceptes un nouvel éditeur, proche de VS Code",
+    "Tu confies souvent des tâches entières à un agent",
+    "Les modèles Grok te conviennent sur ton propre projet",
   ],
   avoidAIfList: [
-    "Vous refusez de gérer un opt-out manuel pour protéger votre code (entraînement activé par défaut sur les plans individuels depuis 2026).",
+    "Tu lances des agents toute la journée et tu ne veux pas suivre des crédits.",
   ],
   avoidBIfList: [
-    "Vous avez un budget strict et fuyez la facturation variable.",
-    "Vous ne voulez pas quitter votre éditeur actuel, quel qu'il soit.",
+    "Tu comptes sur lui pour remplacer ton abonnement Claude ou ChatGPT.",
+    "Tu dépends d'une extension VS Code absente d'Open VSX.",
   ],
   avoidBothIfList: [
-    "Vous travaillez dans des environnements de défense ou air-gapped sans accès cloud. Les deux outils sont inutilisables dans ce contexte.",
+    "Ton contrat interdit d'envoyer du code vers un service en ligne.",
   ],
 
   criteriaIntro:
-    "Deux de ces quatre critères suffisent à trancher dans la quasi-totalité des cas. L'IDE que vous utilisez déjà et votre rapport à la facturation variable — tout le reste est secondaire. Les deux autres critères entrent en jeu selon votre contexte spécifique.",
+    "Commence par les deux premiers critères : les modèles que tu utilises et ton éditeur. Ils suffisent souvent à décider. Le prix et la confidentialité servent ensuite à vérifier ton choix.",
   criteriaIntroEn:
-    "Two of these four criteria are enough to decide in almost every case. The IDE you already use and your relationship to variable billing — everything else is secondary. The other two criteria come into play depending on your specific context.",
+    "Start with the first two criteria: the models you use and your editor. They are often enough to decide. Price and privacy then help you check your choice.",
 
   featuresIntro:
-    "Ce tableau répond à une seule question : dans votre situation, lequel des deux gagne ? Si plusieurs lignes pointent dans la même direction, votre décision est déjà prise. La colonne 'Verdict' résume l'essentiel.",
+    "Lis les lignes qui comptent pour ton travail, pas le total des points. Une seule peut suffire : si tu codes avec Claude, celle des modèles pèse plus que les autres.",
   featuresIntroEn:
-    "This table answers one question: in your situation, which one wins? If multiple rows point the same direction, your decision is already made. The Verdict column captures what matters.",
+    "Read the rows that matter for your work, not the total score. One can be enough: if you code with Claude, the models row weighs more than the others.",
 
   tippingIntro:
-    "La plupart des gens qui hésitent entre les deux outils ont déjà leur réponse — ils ne l'ont pas encore formulée clairement. Le seuil de bascule, c'est le moment où Cursor cesse d'être 'intéressant' et devient 'évident'. Voici comment l'identifier.",
+    "Copilot convient tant que tu écris toi-même l'essentiel du code. Voici les signes que l'agent a pris la première place.",
   tippingIntroEn:
-    "Most people who hesitate between the two tools already have their answer — they just haven't put it into words yet. The tipping point is the moment when Cursor stops being 'interesting' and becomes 'obvious'. Here's how to identify it.",
+    "Copilot works as long as you write most of the code yourself. Here are the signs that the agent has taken first place.",
 
   risksIntro:
-    "Ces trois erreurs arrivent souvent dans les 30 premiers jours. Elles ne concernent pas des cas rares — ce sont les retours les plus fréquents sur ces deux outils. Vaut mieux les connaître avant de payer.",
+    "Le changement de nom de Cursor cache un changement de prix. Ces trois points évitent une mauvaise surprise.",
   risksIntroEn:
-    "These three mistakes happen often in the first 30 days. They're not edge cases — they're the most common feedback we see on both tools. Better to know them before you pay.",
+    "Cursor's change of name hides a change of price. These three points avoid a bad surprise.",
 
   faqIntro:
-    "Les questions ci-dessous sont celles que les développeurs posent après avoir lu les pages de vente — pas avant. Ce sont les doutes qui subsistent quand on a déjà compris l'essentiel.",
+    "Les questions à te poser avant de changer d'éditeur ou d'abonnement.",
   faqIntroEn:
-    "The questions below are the ones developers ask after reading the sales pages — not before. They're the doubts that remain once you already understand the basics.",
+    "The questions to ask before you change editor or subscription.",
 
-  aglanceBestForA: "Équipes, JetBrains, budget fixe",
-  aglanceBestForB: "Solo VS Code, multi-fichiers, remplace ChatGPT Plus",
-  aglanceBudget: "Copilot 10$ fixe vs Cursor 20$ + variable",
-  aglanceRisk: "Facture Cursor variable — agent sans surveillance",
+  aglanceBestForA: "Garder son éditeur, coder avec Claude ou GPT",
+  aglanceBestForB: "Déléguer à un agent, avec les modèles Grok",
+  aglanceBudget: "Copilot dès 10 $/mois, Grok Build dès 8 $/mois",
+  aglanceRisk: "Claude et GPT payés en plus chez Grok Build",
   aglanceDefaultLabel: "Copilot par défaut",
-  aglanceLevel: "Copilot : extension en 2 min. Cursor : changement d'IDE.",
+  aglanceLevel: "Copilot : une extension. Grok Build : un nouvel éditeur.",
   aglanceHeroPromise:
-    "Copilot s'adapte à votre workflow. Cursor vous demande de le reconstruire autour de l'IA.",
-  aglancePositionA: "L'extension universelle",
-  aglancePositionB: "L'IDE IA natif",
+    "Copilot s'ajoute à ton éditeur. Grok Build, l'ancien Cursor, le remplace.",
+  aglancePositionA: "Dans ton éditeur",
+  aglancePositionB: "Un éditeur autour de l'agent",
   aglanceContract:
-    "Ne choisissez pas selon la liste de features. Choisissez selon votre IDE, votre budget, et si vous copiez-collez du code depuis une interface web tous les jours.",
+    "Pars des modèles que tu utilises et de ton éditeur, pas de la liste des fonctions.",
 
   quickDecisionTree: [
     {
-      condition: "Vous utilisez JetBrains ou un autre IDE",
-      conditionEn: "You use JetBrains or another IDE",
+      condition: "Tu codes avec Claude ou GPT",
+      conditionEn: "You code with Claude or GPT",
       answer: "Copilot",
       answerEn: "Copilot",
     },
     {
-      condition: "Vous voulez un budget fixe sans surprises",
-      conditionEn: "You want a predictable fixed budget",
+      condition: "Tu veux garder ton éditeur",
+      conditionEn: "You want to keep your editor",
       answer: "Copilot",
       answerEn: "Copilot",
     },
     {
-      condition: "Vous modifiez plusieurs fichiers liés chaque jour",
-      conditionEn: "You edit multiple linked files every day",
-      answer: "Cursor",
-      answerEn: "Cursor",
+      condition: "Tu délègues chaque jour à un agent",
+      conditionEn: "You delegate to an agent every day",
+      answer: "Grok Build",
+      answerEn: "Grok Build",
     },
     {
-      condition: "Vous payez déjà ChatGPT Plus pour coder",
-      conditionEn: "You already pay ChatGPT Plus for coding",
-      answer: "Cursor à la place",
-      answerEn: "Cursor instead",
+      condition: "Tu as un ancien plan Cursor",
+      conditionEn: "You have an older Cursor plan",
+      answer: "Garde-le et compare",
+      answerEn: "Keep it and compare",
     },
     {
-      condition: "Votre code est sous NDA strict",
-      conditionEn: "Your code is under strict NDA",
-      answer: "Cursor Ghost Mode",
-      answerEn: "Cursor Ghost Mode",
+      condition: "Tu paies déjà Claude ou ChatGPT",
+      conditionEn: "You already pay for Claude or ChatGPT",
+      answer: "Essaie leur agent de code",
+      answerEn: "Try their coding agent",
     },
   ],
 
   alternatives: [
-    { slug: "codeium", name: "Codeium (Windsurf)",
-      reason: "Alternative gratuite pour l'autocomplétion dans tous les IDEs. Sans abonnement obligatoire.",
-      reasonEn: "Free alternative for autocomplete in all IDEs. No mandatory subscription.",
-      price: "Gratuit" },
-    { slug: "tabnine", name: "Tabnine",
-      reason: "100% local pour les équipes qui refusent le cloud par principe ou par contrat.",
-      reasonEn: "100% local for teams that refuse cloud by principle or contract.",
-      price: "Gratuit / 12$/mois" },
+    { slug: "claude-code", name: "Claude Code",
+      reason: "L'agent de code d'Anthropic, compris dans Claude Pro. À regarder d'abord si tu paies déjà Claude.",
+      reasonEn: "Anthropic's coding agent, included in Claude Pro. Look at it first if you already pay for Claude." },
+    { slug: "codex", name: "Codex",
+      reason: "L'agent de code d'OpenAI, compris dans ChatGPT. À regarder d'abord si tu paies déjà ChatGPT.",
+      reasonEn: "OpenAI's coding agent, included in ChatGPT. Look at it first if you already pay for ChatGPT." },
   ],
 
   faq: [
     {
-      q: "Si je prends Cursor, est-ce que j'annule Claude Pro ?",
-      qEn: "If I get Cursor, should I cancel Claude Pro?",
-      a: "Probablement, pour les tâches de code. Cursor intègre Claude nativement — vous n'avez pas besoin d'ouvrir l'interface web. Pour d'autres usages (rédaction, analyse, conversations longues), Claude Pro reste utile. Testez 1 mois sans Claude Pro après avoir pris Cursor : vous verrez rapidement si vous y revenez.",
-      aEn: "Probably, for coding tasks. Cursor integrates Claude natively — no need to open the web interface. For other uses (writing, analysis, long conversations), Claude Pro stays useful. Test 1 month without Claude Pro after getting Cursor: you'll quickly see if you go back to it.",
+      q: "Cursor et Grok Build, est-ce le même outil ?",
+      qEn: "Are Cursor and Grok Build the same tool?",
+      a: "Oui. Le site de Cursor annonce que Cursor est maintenant Grok Build, et sa documentation a suivi. Tu peux encore croiser l'ancien nom : le dossier de réglages s'appelle toujours .cursor.",
+      aEn: "Yes. Cursor's own site says Cursor is now Grok Build, and its documentation has followed. You may still meet the old name: the settings folder is still called .cursor.",
     },
     {
-      q: "Combien coûte vraiment une journée active sur Cursor Pro ?",
-      qEn: "What does an active day on Cursor Pro actually cost?",
-      a: "En mode Auto (modèles légers par défaut), une journée normale rentre dans le forfait à 20$. Le problème vient des modèles frontières en mode manuel et des agents. Une session Cloud Agent sur un refactor complexe peut consommer 10-20$ seule. Si vous laissez Bugbot analyser tout votre codebase, c'est facturé en plus. Activez Auto et réservez les modèles lourds aux tâches que vous supervisez.",
-      aEn: "In Auto mode (lightweight models by default), a normal day fits within the $20 plan. The issue comes from manual frontier models and agents. One Cloud Agent session on a complex refactor can consume $10-20 alone. Running Bugbot on your whole codebase is billed on top. Enable Auto, reserve heavy models for tasks you're actively watching.",
+      q: "Si je prends Grok Build, est-ce que j'annule Claude Pro ?",
+      qEn: "If I get Grok Build, should I cancel Claude Pro?",
+      a: "Non, pas pour cette raison. Dans Grok Build, Claude demande le plan Premium et se paie en plus, au prix de son API. Si Claude est ton modèle principal, garde Claude Pro et essaie Claude Code, qui est compris dedans.",
+      aEn: "No, not for that reason. In Grok Build, Claude needs the Premium plan and is paid on top, at its API price. If Claude is your main model, keep Claude Pro and try Claude Code, which is included.",
     },
     {
-      q: "Copilot peut-il faire la même chose que Composer de Cursor ?",
-      qEn: "Can Copilot do the same thing as Cursor's Composer?",
-      a: "Partiellement. Copilot a un mode agent qui peut modifier plusieurs fichiers, mais le contexte partagé entre fichiers est moins robuste. Composer a été conçu pour ça depuis le premier jour — il coordonne les modifications avec un état global du projet. Pour des refactors simples sur 2-3 fichiers, Copilot suffit. Pour des refactors profonds sur une codebase entière, Cursor prend l'avantage.",
-      aEn: "Partially. Copilot has an agent mode that can edit multiple files, but shared context across files is less robust. Composer was designed for this from day one — it coordinates changes with a global project state. For simple refactors across 2-3 files, Copilot works fine. For deep refactors across an entire codebase, Cursor wins.",
+      q: "Que devient mon ancien plan Cursor ?",
+      qEn: "What happens to my older Cursor plan?",
+      a: "Il continue, au même prix et avec les mêmes fonctions, tant que tu ne le changes pas. Tu peux passer au nouvel abonnement quand tu veux, mais ce choix est définitif. Compare avant ta consommation de Claude et de GPT.",
+      aEn: "It continues, at the same price and with the same features, until you change it. You can move to the new subscription whenever you want, but that choice is permanent. Compare your Claude and GPT usage first.",
     },
     {
-      q: "Mes extensions VS Code marchent dans Cursor ?",
-      qEn: "Do my VS Code extensions work in Cursor?",
-      a: "La grande majorité, oui. Cursor est un fork de VS Code — le marketplace d'extensions est compatible. Quelques extensions payantes avec vérification de licence peuvent poser problème, mais c'est rare. Vos raccourcis, thèmes et configurations migrent aussi. La transition prend en général 1-2 jours pour retrouver son setup habituel.",
-      aEn: "The vast majority, yes. Cursor is a VS Code fork — the extension marketplace is compatible. A few paid extensions with license verification can cause issues, but it's rare. Your keybindings, themes and configs migrate too. The transition typically takes 1-2 days to get back to your usual setup.",
+      q: "Mes extensions VS Code marchent-elles dans Grok Build ?",
+      qEn: "Do my VS Code extensions work in Grok Build?",
+      a: "Beaucoup, mais pas toutes. Grok Build utilise le catalogue Open VSX, pas la boutique de VS Code. Tes réglages, thèmes et raccourcis s'importent. Cherche tes extensions indispensables sur Open VSX avant de changer.",
+      aEn: "Many, but not all. Grok Build uses the Open VSX registry, not the VS Code marketplace. Your settings, themes and shortcuts can be imported. Look for your must-have extensions on Open VSX before you switch.",
     },
     {
-      q: "GitHub Copilot s'entraîne-t-il vraiment sur mon code ?",
-      qEn: "Does GitHub Copilot really train on my code?",
-      a: "Sur les plans Free et Pro (individuels), oui par défaut depuis 2026. GitHub a modifié ses conditions pour utiliser les données des plans individuels pour l'entraînement de ses modèles, sauf opt-out explicite. Allez dans vos paramètres GitHub → Copilot → désactivez 'Allow GitHub to use my code snippets for product improvements'. Sur le plan Business, c'est désactivé par défaut.",
-      aEn: "On Free and Pro (individual) plans, yes by default since 2026. GitHub changed its terms to use individual plan data for model training, unless you explicitly opt out. Go to GitHub settings → Copilot → disable 'Allow GitHub to use my code snippets for product improvements'. On the Business plan, it's disabled by default.",
+      q: "GitHub Copilot s'entraîne-t-il sur mon code ?",
+      qEn: "Does GitHub Copilot train on my code?",
+      a: "Sur les plans individuels, GitHub peut utiliser tes échanges avec Copilot, extraits de code compris, depuis avril 2026. Tu peux le refuser dans les réglages de Copilot, sans perdre de fonction. Les plans Business et Enterprise ne sont pas concernés.",
+      aEn: "On individual plans, GitHub may use your Copilot interactions, code snippets included, since April 2026. You can refuse in the Copilot settings without losing any feature. Business and Enterprise plans are not affected.",
     },
   ],
 };
