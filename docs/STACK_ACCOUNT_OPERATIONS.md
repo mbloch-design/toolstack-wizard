@@ -76,7 +76,7 @@ Rien ne part tant que ces étapes ne sont pas faites, chacune avec l'accord de M
 4. Tâche quotidienne dans `vercel.json` : `"crons": [{ "path": "/api/account-profile?resource=stack-alerts&mode=daily", "schedule": "0 7 * * *" }]`. Volontairement absente pour l'instant.
 5. Essai sur le seul compte de Michael avant d'ouvrir à tous.
 
-L'envoi s'arrête à 80 messages par jour (`DAILY_LIMIT`), car l'offre gratuite de Resend en permet 100, partagés avec les autres e-mails du site ; le reste part le lendemain. Pour annoncer un prix, ajouter une ligne à `src/lib/priceChanges.ts` après lecture de la page officielle.
+L'envoi s'arrête à 60 messages par jour (`DAILY_LIMIT`) : l'offre gratuite de Resend en permet 100, partagés avec les inscriptions et les mots de passe, qui gardent ainsi 40 messages. Le surplus part le lendemain. Le 29/12, une capture de Michael montre le Custom SMTP de Supabase activé (smtp.resend.com, noreply@tooltrim.com) ; l'arrivée d'un e-mail d'inscription reste à essayer. Pour annoncer un prix, ajouter une ligne à `src/lib/priceChanges.ts` après lecture de la page officielle.
 
 ### Usage, métier et tarif journalier : migrations du 23 octobre 2026
 

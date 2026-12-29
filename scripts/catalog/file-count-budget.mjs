@@ -7,6 +7,9 @@
 // pages plus, for a skill, its SKILL.md; a guide writes FR, EN and at most one
 // CSS variant. Same rule as the tools: growth above the baseline is allowed,
 // a deletion never raises the ceiling. Measured: +31 files for 9 sheets and 2 guides.
+// 2026-12-29, baseline +10 (15,956 to 15,966): « Connecter mon assistant » adds 9 files that belong to no catalogue entry.
+// They are /fr and /en/agents/connect (2 index.html), their connect.md and connect-stack.md (4), mcp-catalogue.json (1),
+// and the ConnectAssistantWindow and AssistantConsentPage chunks (2). Measured: 16,251 files for a ceiling of 16,248.
 const SHEETS_BASELINE = 100;
 const GUIDES_BASELINE = 10;
 const FILES_PER_PAGE_PAIR = 3;
@@ -19,6 +22,6 @@ export function catalogueFileBudget(tools, { sheets = SHEETS_BASELINE, guides = 
     }
     return tool.slug;
   }));
-  return 15_956 + Math.max(0, slugs.size - 1_384) * 16
+  return 15_966 + Math.max(0, slugs.size - 1_384) * 16
     + (Math.max(0, sheets - SHEETS_BASELINE) + Math.max(0, guides - GUIDES_BASELINE)) * FILES_PER_PAGE_PAIR;
 }

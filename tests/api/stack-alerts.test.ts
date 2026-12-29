@@ -94,9 +94,9 @@ describe("the daily sending", () => {
     mocks.send.mockRejectedValueOnce(new Error("timeout")); expect((await daily()).body).toMatchObject({ failed: 1 }); expect(sent.size).toBe(1);
   });
   it("stops at the daily limit and leaves the others for the next day; a broken stack blocks nobody", async () => {
-    recipients = [{ ...person(0), state: {} }, ...Array.from({ length: 150 }, (_, i) => person(i + 1))];
+    recipients = [{ ...person(0), state: {} }, ...Array.from({ length: 110 }, (_, i) => person(i + 1))];
     expect((await daily()).body).toMatchObject({ sent: DAILY_LIMIT, skipped: 1 });
-    expect((await daily()).body).toMatchObject({ sent: 150 - DAILY_LIMIT });
+    expect((await daily()).body).toMatchObject({ sent: 110 - DAILY_LIMIT });
   });
 });
 
