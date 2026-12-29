@@ -19345,18 +19345,18 @@
     "shortDescription": "Grok est l'assistant IA d'xAI avec recherche web et X en temps réel, raisonnement multi-agents et génération d'images et de vidéos intégrée.",
     "shortDescriptionEn": "Grok is xAI's AI assistant with real-time web and X search, multi-agent reasoning, and built-in image and video generation.",
     "pricing": {
-      "free": "Plan gratuit : Utilisable gratuitement sur le web, iOS et Android avec des limites d'usage réduites ; les plafonds exacts de requêtes ne sont pas publiés sur la page tarifs officielle.",
-      "paid": "Dès 25 $/mois en paiement annuel, plan SuperGrok."
+      "free": "Plan gratuit : chat, images et Grok Build avec un usage limité ; les plafonds exacts ne sont pas publiés.",
+      "paid": "Dès 8 $/mois, plan Plus."
     },
     "pricingEn": {
-      "free": "Free plan: Free to use on web, iOS and Android with reduced usage limits; exact query caps are not published on the official pricing page.",
-      "paid": "From $25/mo billed annually, SuperGrok plan."
+      "free": "Free plan: chat, images and Grok Build with limited usage; exact caps are not published.",
+      "paid": "From $8/mo, Plus plan."
     },
-    "defaultMonthlyPrice": 21.47,
-    "compareMonthlyPrice": 21.47,
+    "defaultMonthlyPrice": 6.87,
+    "compareMonthlyPrice": 6.87,
     "nativePrices": [
       {
-        "amount": 25,
+        "amount": 8,
         "currency": "USD",
         "period": "monthly"
       }

@@ -11,7 +11,12 @@
 - Vérifié le 29/12/2026 sur les sites officiels : cursor.com affiche « Cursor is now Grok Build », et ses pages de documentation et de prix redirigent vers docs.grok.com et grok.com. Même produit, nouveau nom. La date du 30/11/2026 vient de la presse.
 - Fiche `cursor` : nom « Grok Build (ex-Cursor) », textes et SEO en français et en anglais, adresse inchangée. Prix des nouveaux clients : Plus à 8 $, Premium à 30 $, Super à 100 $, Ultra à 200 $. Les modèles tiers se paient en plus. Les anciens plans continuent sans être vendus.
 - Fiches MCP et skills : nom et source du client mis à jour. `~/.cursor/mcp.json` et le lien `cursor://` restent documentés par l'éditeur ; personne ne les a essayés depuis le changement.
-- Reste à faire : le comparatif avec GitHub Copilot, la page dev freelance et les stacks parlent encore de Cursor, avec un calcul d'économies devenu faux pour les nouveaux clients. La fiche `grok` affiche aussi d'anciens plans SuperGrok, qui ne sont plus vendus.
+- Comparatif GitHub Copilot / Grok Build réécrit en français et en anglais, adresse inchangée. L'ancien promettait un remplacement de Claude ou ChatGPT, un prix fixe chez Copilot et un mode 100 % local : tout est retiré.
+- Page dev freelance, stacks et page À propos : nouveau nom, et conseils corrigés sur Copilot, Claude et AGENTS.md. Les budgets des stacks n'ont pas été recalculés.
+- Fiche `grok` : plans Plus, Premium, Super et Ultra relevés sur docs.grok.com et grok.com. Les plans SuperGrok ne sont plus vendus.
+- Logo : cursor.com montre « Grok Build » avec le même cube. Il ne change pas.
+- La date du 30/11/2026 est retirée du site, faute de confirmation officielle.
+- Reste à faire : les fiches Copilot, Windsurf, Tabnine, Zed et Replit citent encore Cursor, et la fiche Copilot dit à tort que Cursor intègre Copilot. Deux articles aussi, dont un avec l'ancien prix.
 
 ## 2026-12-26 · Référencement · Septième lot, guide facturation et doublon monday.com (branche `claude/agents-lot-2`, non poussée)
 
