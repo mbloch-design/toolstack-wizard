@@ -20,8 +20,8 @@
         "fr": "Les meilleurs plugins After Effects en 2026"
       },
       "intro": {
-        "en": "Most After Effects plugins are sold as one-time licences, a few as subscriptions, and several are free with paid packs on top. That makes them hard to compare at a glance. This list ranks the plugins we researched on the same grid and states the entry price as the vendor publishes it.",
-        "fr": "La plupart des plugins After Effects se vendent en licence à vie, quelques-uns en abonnement, et plusieurs sont gratuits avec des packs payants par-dessus. Difficile de les comparer d'un coup d'œil. Cette liste classe les plugins étudiés sur la même grille et donne le prix d'entrée tel que l'éditeur l'affiche."
+        "en": "Choose an After Effects plugin for the task you need to solve. For UI animations destined for the web, start with Bodymovin. To transfer Figma or Illustrator artwork into After Effects, consider Overlord. For character rigging, Duik offers a free solution. Motion Bro and Animation Composer offer preset libraries for recurring motion graphics tasks.",
+        "fr": "Choisis un plugin After Effects en fonction de ton projet. Pour animer une interface destinée au web, commence par Bodymovin. Pour transférer des maquettes Figma ou Illustrator dans After Effects, regarde Overlord. Pour articuler et animer un personnage, Duik est une solution gratuite. Pour accélérer les animations récurrentes, Motion Bro et Animation Composer proposent des bibliothèques de presets."
       },
       "audience": {
         "en": "for motion designers and video editors",
@@ -37,12 +37,11 @@
         "ae-bao-boa",
         "ae-duik",
         "ae-newton4",
-        "magic-bullet",
         "ae-red-giant"
       ],
       "angle": {
-        "en": "The double spend to watch: Magic Bullet, Trapcode and Universe are all part of the Red Giant line sold by Maxon, so buying one suite on its own and later subscribing to Red Giant means paying twice for the same plugins. On the other side, Motion Bro's plugin is free and only its asset packs are paid: check which packs you would actually use before buying a bundle.",
-        "fr": "Le double paiement à surveiller : Magic Bullet, Trapcode et Universe font tous partie de la gamme Red Giant vendue par Maxon. Acheter une suite seule puis s'abonner à Red Giant, c'est payer deux fois les mêmes plugins. À l'inverse, le plugin Motion Bro est gratuit et seuls ses packs sont payants : vérifie quels packs tu utiliserais vraiment avant d'acheter un bundle."
+        "en": "Already subscribed to Maxon One? Magic Bullet, Trapcode and Universe are included in Red Giant, which is part of that subscription. Check what you already have before buying another colour grading, particle or transition plugin. Magic Bullet is therefore represented by the Red Giant suite in this comparison.",
+        "fr": "Tu utilises déjà Maxon One ? Magic Bullet, Trapcode et Universe sont inclus dans Red Giant, lui-même compris dans cet abonnement. Vérifie les outils auxquels tu as déjà accès avant d'acheter un autre plugin d'étalonnage, de particules ou de transitions. Magic Bullet est donc représenté par la suite Red Giant dans ce comparatif."
       }
     },
     {
@@ -144,8 +143,8 @@
         "fr": "Les meilleurs moteurs de rendu 3D en 2026"
       },
       "intro": {
-        "en": "Choosing a render engine is mostly choosing a hardware path and a host application. GPU engines reward a strong graphics card, CPU engines scale with cores, and each one supports a different set of 3D packages. This list covers final-frame production renderers; real-time visualisation tools for architecture are a different need.",
-        "fr": "Choisir un moteur de rendu, c'est surtout choisir une voie matérielle et un logiciel hôte. Les moteurs GPU récompensent une carte graphique puissante, les moteurs CPU suivent le nombre de cœurs, et chacun prend en charge des logiciels 3D différents. Cette liste couvre les moteurs de rendu final ; la visualisation temps réel pour l'architecture est un autre besoin."
+        "en": "Corona relies on the CPU for rendering, although some denoising features use the graphics card. Redshift and Octane support GPU-accelerated rendering. Cycles, included in Blender, can render on either the CPU or a supported graphics card. Check compatibility with your 3D software and hardware before investing in another production renderer: a cheaper licence isn't necessarily the better deal if it requires a new workstation.",
+        "fr": "Avec Corona, c'est principalement le processeur qui calcule le rendu, même si certaines fonctions de débruitage utilisent la carte graphique. Redshift et Octane exploitent l'accélération GPU. Cycles, intégré à Blender, permet de rendre sur le processeur ou sur une carte graphique compatible. Avant d'investir dans un nouveau moteur de rendu de production, vérifie sa compatibilité avec ton logiciel 3D et ton matériel : une licence moins chère n'est pas forcément le meilleur choix si elle implique le remplacement de ta station de travail."
       },
       "audience": {
         "en": "for freelance 3D artists",
@@ -159,8 +158,8 @@
         "blender"
       ],
       "angle": {
-        "en": "Before adding a render engine, check what you already pay for. Redshift comes at no extra cost with every Cinema 4D subscription and with Maxon One, and Blender ships the Cycles engine for free. Buying a second engine for the same host application is the most common way to pay twice for the same frame.",
-        "fr": "Avant d'ajouter un moteur de rendu, vérifie ce que tu paies déjà. Redshift est inclus sans surcoût dans tout abonnement Cinema 4D et dans Maxon One, et Blender embarque gratuitement le moteur Cycles. Acheter un second moteur pour le même logiciel hôte, c'est la façon la plus courante de payer deux fois la même image."
+        "en": "Redshift GPU is included on the workstation where your Cinema 4D subscription is activated. A freelancer rendering on that single machine doesn't need an additional Redshift licence. For two additional GPU render nodes, however, each needs its own licence. CPU rendering on Team Render nodes doesn't require these additional GPU licences.",
+        "fr": "Redshift GPU est inclus sur la station de travail qui utilise ton abonnement Cinema 4D. Pour un indépendant qui rend sur une seule machine, une licence Redshift supplémentaire n'est donc pas nécessaire. En revanche, si tu ajoutes deux ordinateurs dédiés au rendu GPU, chacun doit disposer de sa propre licence. Le rendu CPU sur les machines Team Render ne nécessite pas ces licences supplémentaires."
       },
       "ai": {
         "title": {
@@ -168,8 +167,8 @@
           "fr": "Ce que l'IA fait vraiment dans ces moteurs"
         },
         "intro": {
-          "en": "In render engines, AI mostly means denoising (cleaner images from fewer samples, so shorter renders) and, more recently, credits for generative features. Here is what each vendor's own pages state, and nothing more.",
-          "fr": "Dans un moteur de rendu, l'IA sert surtout au débruitage (une image propre avec moins d'échantillons, donc des rendus plus courts) et, plus récemment, à des crédits pour des fonctions génératives. Voici ce que disent les pages de chaque éditeur, et rien de plus."
+          "en": "Denoising can reduce visible grain without increasing the number of render samples. That doesn't mean every image will render faster: check fine textures and animation consistency before lowering the sampling settings.",
+          "fr": "Le débruitage peut réduire le grain d'une image sans augmenter le nombre d'échantillons calculés. Cela ne signifie pas que chaque rendu sera plus rapide : vérifie la restitution des textures fines et la stabilité de l'image en animation avant de diminuer les réglages d'échantillonnage."
         },
         "notes": {
           "octane-render": {
@@ -177,8 +176,20 @@
             "fr": "Un débruiteur IA et un système AI Light sont intégrés, tous deux inclus dans l'abonnement Studio+."
           },
           "corona-renderer": {
-            "en": "Corona Solo includes 100 Chaos AI credits a month; Premium includes five times as many.",
-            "fr": "Corona Solo inclut 100 crédits Chaos AI par mois ; Premium en inclut cinq fois plus."
+            "en": "Corona offers Intel and NVIDIA AI denoising in addition to its CPU-based Corona denoiser.",
+            "fr": "Corona propose des débruiteurs IA Intel et NVIDIA en complément de son débruiteur Corona sur processeur."
+          },
+          "blender": {
+            "en": "Cycles supports OpenImageDenoise and OptiX denoising, depending on hardware.",
+            "fr": "Cycles propose le débruitage avec OpenImageDenoise ou OptiX, selon le matériel."
+          },
+          "redshift": {
+            "en": "Redshift includes machine-learning denoisers such as OptiX and Open Image Denoise.",
+            "fr": "Redshift intègre des débruiteurs fondés sur l'apprentissage automatique, comme OptiX et Open Image Denoise."
+          },
+          "renderman": {
+            "en": "RenderMan offers a machine-learning denoiser developed with Disney Research.",
+            "fr": "RenderMan propose un débruiteur fondé sur l'apprentissage automatique, développé avec Disney Research."
           }
         },
         "none": {
