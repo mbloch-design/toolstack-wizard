@@ -6,6 +6,7 @@ export default defineConfig({
   plugins: [react()],
   test: {
     environment: "jsdom",
+    globalSetup: ["./src/test/ssrTransformWarmup.ts"],
     // Cold SSR module transforms and catalogue projection compete for CPU.
     // Serial files keep the existing per-test timeouts meaningful on shared runners.
     // Do not change coverage or timeout thresholds to compensate for contention.
